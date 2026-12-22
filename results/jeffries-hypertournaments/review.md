@@ -2,7 +2,7 @@
 
 ## Status
 
-Self-review on 11 December 2026. I have no independent mathematical review, Lean verification or referee report for this result. The [time-limited owner instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure. The [proof](proof.md) is independent of the code.
+Self-review on 11 December 2026. I have no independent mathematical review or referee report for this result. The later [Lean formalization](FORMALIZATION.md) proves both face counts. The [time-limited owner instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permitted the original written proof to be published with that disclosure. The [proof](proof.md) is independent of the code.
 
 ## Checks on the proof
 

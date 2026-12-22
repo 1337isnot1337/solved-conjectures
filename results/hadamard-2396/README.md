@@ -6,7 +6,7 @@
 
 **Automorphism obstruction for the whole order.** Any real Hadamard matrix of order 2396 must have an automorphism group of order coprime to 479, allowing signed row and column permutations. The proof rules out a cyclotomic norm in two ways. [Proof and arithmetic certificate](AUTOMORPHISMS.md)
 
-A binary Legendre pair on an abelian group of order 1197 would yield such a matrix. We bound its group of common multipliers by nine, allowing independent translations of the two rows. For a bordered quadruple of length 598, we also exclude a common order-eleven multiplier fixing the rows in suitable origins. Smaller symmetry groups and other constructions remain possible. The results are unrefereed and carry no priority claim. Their full Lean formalizations remain in progress; the verified automorphism theorem is described below. [Proof](PROOF.md)
+A binary Legendre pair on an abelian group of order 1197 would yield such a matrix. We bound its group of common multipliers by nine, allowing independent translations of the two rows. For a bordered quadruple of length 598, we also exclude a common order-eleven multiplier fixing the rows in suitable origins. Smaller symmetry groups and other constructions remain possible. No priority is claimed. Their full Lean formalizations remain in progress; the verified automorphism theorem is described below. [Proof](PROOF.md)
 
 For a third route, we show that a core with quotient of order four and the stipulated autocorrelations always admits a fixed border after normalization. At order 2396 this leaves 14 possible coset-sum patterns. A binary core realizing one of them with the required correlations is still needed. [Border reduction and attribution](BORDER.md)
 
@@ -32,7 +32,7 @@ cardinality of every subgroup quotient are not divisible by 479. The proof
 constructs the actual cycle labels, Fourier indicator matrix, two prime
 reductions, and forbidden norm integer. The 28-module closure passed strict
 sources, a 297-theorem standard-axiom audit, and unchanged pinned-kernel replay.
-[Complete theorem and receipt](../../docs/lean-status.md#complete-hadamard-order-479-automorphism-obstruction).
+[Complete theorem and receipt](../../docs/lean-checkpoints-1.md#complete-hadamard-order-479-automorphism-obstruction).
 
 Both norm proofs are checked in the actual cyclotomic field. The first
 constructs a Frobenius unit and root-of-unity twist and descends to the
@@ -40,12 +40,12 @@ quadratic norm equation. The independent ideal-class proof establishes the
 order-five class of every prime above 599 in the quadratic field and derives
 the contradiction from the relative norm. Its 15-module closure passed the
 same three gates, with 164 audited project theorems.
-[Independent ideal-class proof and receipt](../../docs/lean-status.md#complete-independent-ideal-class-norm-obstruction).
+[Independent ideal-class proof and receipt](../../docs/lean-checkpoints-1.md#complete-independent-ideal-class-norm-obstruction).
 
 The checked components also include the arithmetic exclusions, integral-basis
 coefficient argument, literal Fourier identities, signed normalization,
 unique quadratic subfield and its exact equal-parity description of integer
-coordinates. [Quadratic-model receipt](../../docs/lean-status.md#complete-quadratic-integer-model). These formalizations do not assert existence of a Hadamard matrix
+coordinates. [Quadratic-model receipt](../../docs/lean-checkpoints-1.md#complete-quadratic-integer-model). These formalizations do not assert existence of a Hadamard matrix
 at 2396.
 
 For an arbitrary finite abelian group with a subgroup of size 149 and index
@@ -56,7 +56,7 @@ the product coordinates, transports the rows and correlations, and identifies
 the full symmetry group and its orbit quotient. No splitting, normalization,
 or baseline-pattern enumeration is assumed. All 12 modules passed strict
 sources, a 216-theorem standard-axiom audit, and unchanged pinned-kernel replay.
-[Complete multiplier theorem and receipt](../../docs/lean-status.md#complete-fixed-border-multiplier-and-orbit-bounds).
+[Complete multiplier theorem and receipt](../../docs/lean-checkpoints-1.md#complete-fixed-border-multiplier-and-orbit-bounds).
 
 The finite-border transport is also checked. Starting from the finite
 certificate's explicit sign conditions and five matrix identities, two
@@ -66,7 +66,7 @@ sixteen-position layout is connected to the block-product layout. The
 exact closure passed a 66-theorem audit and independent kernel replay.
 The later literal-certificate and full-construction registrations below
 discharge those finite identities and the final Hadamard assembly.
-[Transport statement and receipt](../../docs/lean-status.md#fixed-border-certificate-transport).
+[Transport statement and receipt](../../docs/lean-checkpoints-1.md#fixed-border-certificate-transport).
 
 The actual row-normalization operations are also checked. Given one constant
 and three single-exception compression shapes, the theorem constructs a
@@ -75,7 +75,7 @@ resulting rows have the stated normalized compressions, remain sign-valued,
 and preserve every combined periodic autocorrelation. This two-module
 closure passed a 14-theorem audit and independent kernel replay. The later
 full-construction proof below derives its input shapes from the raw correlations.
-[Actual row operations and receipt](../../docs/lean-status.md#actual-row-normalization-from-compression-shapes).
+[Actual row operations and receipt](../../docs/lean-checkpoints-1.md#actual-row-normalization-from-compression-shapes).
 
 ## Reproduce the finite checks
 
@@ -112,14 +112,14 @@ identities, and constructs the final matrix. For subgroup size 149 it returns
 a sign matrix on `Fin 2396` with Gram matrix `2396 • 1`. The fourteen-pattern
 classification is also derived from the original rows, with the actual sign,
 translation, and permutation witnesses retained.
-[Construction and pattern receipts](../../docs/lean-status.md#complete-conditional-fixed-border-construction-and-fourteen-patterns).
+[Construction and pattern receipts](../../docs/lean-checkpoints-1.md#complete-conditional-fixed-border-construction-and-fourteen-patterns).
 
 For an actual length-1197 Legendre pair, the common-multiplier order is now
 proved to divide 27. The row sums, centering, group coordinates, and odd-order
 obstruction are all derived. An invariant quotient of order three is also
 constructed. The sharper bound of nine still requires exclusion of order 27
 through the finite quotient/no-lift packet.
-[Reduction receipts](../../docs/lean-status.md#checked-length-1197-reduction-to-order-27).
+[Reduction receipts](../../docs/lean-checkpoints-1.md#checked-length-1197-reduction-to-order-27).
 
 
 ## Actual Legendre-pair matrix and quotient transport
@@ -128,4 +128,10 @@ The actual two-row construction is checked for every finite abelian group: a Leg
 
 The quotient transport is also checked. From the actual centered rows and an order-27 subgroup of common multipliers, Lean derives the order-133 quotient rows, their bounds, weighted sums and correlations, and the order-21 layer constraints used by the finite no-lift argument. No abstract quotient-data certificate is assumed. The final exclusion of order 27 and the sharper multiplier bound of nine remain pending the complete finite certificate and final assembly.
 
-[Strict source, axiom-audit, and independent-kernel receipts](../../docs/lean-status.md#actual-legendre-pair-matrix-and-quotient-transport).
+[Strict source, axiom-audit, and independent-kernel receipts](../../docs/lean-checkpoints-2.md#actual-legendre-pair-matrix-and-quotient-transport).
+
+## Prove2Me submissions
+
+- [No factor 479 in the signed row-and-column automorphism group](../../integrations/prove2me/missions/hadamard-2396/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hadamard-2396.lean) · [@vincentmele](https://prove2.me/theorems/489902bf-4a63-5eb7-b8de-f3db1c8b815c?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

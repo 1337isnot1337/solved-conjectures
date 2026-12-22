@@ -1,0 +1,43 @@
+{
+  "name": "The independent-set cut inequality for Erdős 1033",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeButterflyCut.sharp_cut_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeButterflyCut",
+      "title": "The independent-set cut inequality for Erdős 1033 — definitions",
+      "file": "Definitions/Def_Prove2MeButterflyCut.lean",
+      "natural_language_statement": "The coefficient is isolated by a degree-seven polynomial and a rational interval. A vertex’s normalized degree is its number of neighbors divided by the graph order.",
+      "source": "Erdős problem 1033, https://www.erdosproblems.com/1033 and Wouter CvB, Lemma 2, https://woutercvb.github.io/Erdos1033_smalloptimization.pdf#page=2",
+      "tags": [
+        "degree-sums",
+        "extremal-graphs",
+        "independent-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "7add8980f4fd4266c036a1e49b78053a5e4f079d9c3a7babc2fbe0c42438be21"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeButterflyCut.sharp_cut_bound",
+      "title": "The independent-set cut inequality for Erdős 1033",
+      "file": "missions/erdos-1033-triangle-degree-sums/goal.lean",
+      "natural_language_statement": "Normalize degrees by n. Let a nonempty independent set have average normalized degree D ≥ 1/2. If every edge outside the set has normalized endpoint degree sum at most y−D, then the graph has at most n²/4 edges. Here y is the butterfly coefficient specified by its polynomial and isolating interval. [Original source](https://www.erdosproblems.com/1033) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1033-triangle-degree-sums/cut.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1033-triangle-degree-sums/REVIEW.md)",
+      "source": "Erdős problem 1033, https://www.erdosproblems.com/1033 and Wouter CvB, Lemma 2, https://woutercvb.github.io/Erdos1033_smalloptimization.pdf#page=2",
+      "tags": [
+        "degree-sums",
+        "extremal-graphs",
+        "independent-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "1193aea27816508f7690f18e8a7a84b7f32cdb6cb9d0cf72ffb9280b80ef88cf"
+    }
+  ]
+}

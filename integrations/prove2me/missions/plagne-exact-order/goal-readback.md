@@ -1,0 +1,1 @@
+Let h ≥ 2 be an integer and let A be a set of integers bounded below and sufficient at order h. For any x in A such that deleting x leaves a set sufficient at some positive order, the resulting set is sufficient at order h(h+1)/2+1.

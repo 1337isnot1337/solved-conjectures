@@ -13,7 +13,7 @@ On 27 November 2026, searches for the exact code together with “Open Problem 6
 3. The Python implementation evaluates direct minimax independently of the normalization, then verifies recurrence closure on 3,060 representatives. It separately verifies 169 bulk representatives.
 4. The independent C++ implementation stores both pairs of heap coordinates unsorted and evaluates moves bottom-up. It checked 294,849 direct labeled states and separately ran all 3,060 transfer checks. The bulk formulas themselves use the exact certificate, not any cutoff extrapolation.
 5. The two parameterized pairs in the proof have matching ordered residues, opposite outcomes, and gaps and minima tending to infinity. This verifies the claimed obstruction to the proposed simpler invariant.
-6. No Lean formalization or external refereeing is claimed.
+6. No external refereeing is claimed. See the later [Lean verification](../../docs/verification/shared-lean-20261218.md#liang03123).
 
 Reproduce the checks:
 

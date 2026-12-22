@@ -24,7 +24,7 @@ The conjecture is the unweighted assertion in §5.2 of Zhu's paper, immediately 
 
 ## Review and priority
 
-A separate internal audit checked the source normalization, derived the polynomial identity independently, and verified the strict interior counterexample. The [source audit](SOURCES.md) records primary and adjacent papers, both search engines, and public solution archives. No earlier disproof was located within the stated search scope. The notes remain unrefereed, with the source-access and indexing limits recorded explicitly.
+A separate internal audit checked the source normalization, derived the polynomial identity independently, and verified the strict interior counterexample. The [source audit](SOURCES.md) records primary and adjacent papers, both search engines, and public solution archives. No earlier disproof was located within the stated search scope. The audit lists the source-access and indexing limits.
 
 **Lean status:** The [Lean proof](../../lean/Conjectures/ZhuJacobiStirling.lean) formalizes the recurrence, the actual matrix determinant and polynomial identity, the coefficient −4, the full quantified conjecture and its negation, and the stated negative region over linearly ordered fields. Its standalone strict source check, all-owned axiom audit and stock-kernel replay passed. The combined repository gate for this registration is pending.
 
@@ -49,3 +49,9 @@ Research and review: [issue 163](https://github.com/1337isnot1337/solved-conject
 Issue #163 already published the identical symbolic negative minor. The newer Bessel-zero characterization of numerical Hamburger and Stieltjes moment parameters is retained without changing the Lean coverage of the earlier disproof.
 
 [Numerical moment classification](NUMERICAL-MOMENTS.md) · [Supplement audit](MOMENT-AUDIT.md)
+
+## Prove2Me submissions
+
+- [A negative coefficient in the first three-by-three minor](../../integrations/prove2me/missions/zhu-jacobi-stirling/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_60/hex_bb/Sol_Prove2MeZhuJacobiStirling_negative_coefficient.lean) · [@Yasufumi Nakata](https://prove2.me/submissions/775eb8bb-5fdd-47e6-975c-717ad0645aa2) · 2026-12-08
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

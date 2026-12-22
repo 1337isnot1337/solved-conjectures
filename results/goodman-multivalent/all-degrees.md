@@ -2,7 +2,9 @@
 
 [Goodman project](README.md) · [Source record](audit.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1516) · [Rational checks](check_energy.py)
 
-**Written proof, 12 December 2026.** [Author review and scope](all-degrees-audit.md). No independent review or Lean verification.
+**Written proof, 12 December 2026, corrected 18 December.**
+[Author review and correction](all-degrees-audit.md#correction-of-18-december-2026).
+The [Lean proof](README.md#lean-verification) verifies the theorem and sharpness.
 
 ## Theorem
 
@@ -61,9 +63,9 @@ the instantaneous driving direction and the second Taylor coefficient.
 We obtain two estimates. A weighted sum of squared coefficients works
 at every order. It handles products of logarithmic coefficients. To
 estimate a single coefficient we remove one factor of $`f/z`$. This
-introduces terms of the wrong sign in the energy calculation. We pay
-for them by comparing weighted compositions of two consecutive integers,
-using the variances of their numbers of parts of sizes zero and one.
+introduces terms of the wrong sign in the energy calculation. We bound
+them using Robertson's inequality for the square root of $`f/z`$ and
+the area theorem for its reciprocal.
 This gives a range that overlaps the [large-index estimate](linear.md).
 The proof uses the [quadratic](quadratic.md) and [cubic](cubic.md)
 theorems. It does not require an asymptotic threshold on the degree.
@@ -383,134 +385,185 @@ $`j+1`$ and the definition of $`Q_j`$,
 \tag{14}
 ```
 
-So it suffices to control the squared modulus of the right side
-of (14) with multiplier $`\tau_{j+1} M_j`$, where
+It suffices to control the squared modulus of the right side of
+(14), multiplied by $`\tau_{j+1}M_j`$, where
 
 ```math
- M_j=\frac{2 e_j h_j}{(d_j+e_j)^2}.
+ M_j=d_j h_j\left(\frac{d_j}{e_j}-1\right)
+       \frac{e_j^2}{(d_j+e_j)^2}
+     =\frac{2d_j e_j h_j}{(d_j+e_j)^2}.
 ```
 
-### Comparing the two direct coefficients
+The [original calculation](https://github.com/1337isnot1337/solved-conjectures/issues/1516#issuecomment-7837623667)
+omitted $`d_j`$. With that factor restored, the former test already
+exceeds one at $`p=3,j=0`$. We give a different comparison.
 
-Write $`u_i=[z^i]U/(i+1)`$ for $`i\ge0`$. Then $`u_0=1`$,
-$`u_1=A`$ and $`|u_i|\le1`$. On the ordered weak compositions
-$`x_1+\cdots+x_a=j`$ put probability $`\prod_i(x_i+1)/A_j`$.
-The product $`Y=\prod_i u_{x_i}`$ has expectation $`\alpha_j`$ and
-variance at most $`1-|\alpha_j|^2`$. Let $`X_i`$ count parts of size
-$`i`$. Write $`\sigma_{j,i}`$ for its standard deviation divided by
-its mean, whenever the latter is positive.
+### Two estimates for the source
 
-Weighting this distribution by $`X_0`$ and renormalizing selects a
-distinguished zero. The remaining $`a-1`$ parts have the same
-product weights at sum $`j`$. Starting instead at sum $`j+1`$ and
-weighting by $`X_1`$ selects a distinguished one with exactly the
-same law on the remaining parts. Thus the reweighted expectations
-of the products are $`w`$ and $`Aw`$ for the same $`|w|\le1`$.
-Cauchy–Schwarz applied to the covariance with the part count gives
+Write $`D=|\lambda-A|^2+3(1-|A|^2)`$. We need
 
 ```math
- |\lambda \alpha_j-\alpha_{j+1}|\le |\lambda-A|
- +\sigma_{j,0}\sqrt{1-|\alpha_j|^2}
- +\sigma_{j+1,1}\sqrt{1-|\alpha_{j+1}|^2}.
+ |B|^2 D \le G_p (1-|B|^2),\qquad
+ G_3=5/2,\quad G_p=3(2p-1)/p\quad(p\ge4).
+```
+
+For $`p\ge4`$ use $`|B|\le1`$ and keep both terms of $`9-|2A+\lambda|^2=2D`$ in the
+proof of (6). For $`p=3`$ let $`B_1=[z](1/f)`$. The area theorem
+gives $`|B_1|\le1`$. Since $`[v^3]H=4A^2+B_1`$, equation (4) gives
+
+```math
+ B=\frac{\lambda}{10}\big((2A+\lambda)^2+B_1\big),\qquad
+ |B|\le1-D/5 .
+```
+
+Now use $`2|B|^2\le 1+|B|`$.
+
+### Comparing consecutive coefficients
+
+Put $`r=2p-3`$, $`c=\sqrt{f/z}`$ with $`c(0)=1`$,
+$`c_i=[z^i]c`$ and $`1/c=1-Az+E`$. The series $`E`$ starts in
+degree two. We use [Robertson's inequality and the area theorem](quadratic.md#1-normalization-and-the-first-indices)
+for the odd square root and its exterior reciprocal. They give
+
+```math
+ \sum_{i=0}^k |c_i|^2\le k+1,\qquad
+ \sum_{i\ge2}(2i-1)|[z^i]E|^2\le1-|A|^2 .
+```
+
+Write $`L_s(i)=[z^i](1-z)^{-s}`$. Then
+$`A_i=L_{r+1}(i)`$ and $`[z^i]c^{r+1}=A_i\alpha_i`$.
+For $`s\ge1`$, multiply the coefficient inequality for the
+prefix sums of $`|c_i|^2`$ by $`(1-z)^{1-s}`$. This gives
+
+```math
+ \sum_{i=0}^k |c_i|^2 L_s(k-i)\le L_{s+1}(k).
+```
+
+If $`|[z^i]F|\le L_s(i)`$, Cauchy–Schwarz bounds
+$`|[z^k]cF|`$ by the geometric mean of this sum and
+$`\sum_{i=0}^k L_s(k-i)=L_{s+1}(k)`$. Starting with $`c^2=U`$
+and Bieberbach gives $`|[z^i]c^s|\le L_s(i)`$ for every $`s\ge2`$.
+
+Take $`k=j+1`$, $`s=r`$, $`F=c^r`$, and omit the term $`i=0`$
+in both sums. Each sum decreases by $`b=L_r(j+1)`$, leaving
+at most $`a=A_j`$. Thus for $`u=\alpha_{j+1}`$ and
+$`v=[z^{j+1}]c^r`$ we have $`|v|\le b`$ and
+$`|(a+b)u-v|\le a`$. Multiply the squared inequalities by $`a`$
+and $`b`$, respectively, and add. Completing the square gives
+
+```math
+ |v-bu|^2\le ab(1-|u|^2).
+```
+
+Here $`b/a=r/(j+1)`$. Also
+$`(1-Az)c^{r+1}=c^r-Ec^{r+1}`$. Extracting coefficient $`j+1`$
+and dividing by $`a`$ gives
+
+```math
+ \alpha_{j+1}-A\alpha_j=\frac{v-bu}{a}
+       -\frac{[z^{j+1}]Ec^{r+1}}{a}.
+```
+
+For the second term, Cauchy–Schwarz and the area bound give
+
+```math
+ |[z^{j+1}]Ec^{r+1}|^2\le
+ \frac{1-|A|^2}{3}\sum_{i=0}^{j-1} A_i^2
+ \le (1-|A|^2) A_j^2 T_j,\qquad
+ T_j=\frac{j^2}{3r(2j+r)} .
+```
+
+Indeed $`A_i/A_{i+1}=(i+1)/(r+i+1)\le j/(r+j)`$ for $`i\lt j`$.
+Sum the resulting geometric bound back from $`A_j`$. At $`j=0`$
+the sum is empty and $`\alpha_1=A`$. Consequently, with
+$`W_i=1-|\alpha_i|^2`$, $`D_0'=0`$ and $`D_j'=r/(j+1)`$ for
+$`j\ge1`$,
+
+```math
+ |\alpha_{j+1}-A\alpha_j|
+ \le\sqrt{D_j' W_{j+1}}+\sqrt{T_j(1-|A|^2)} .
 \tag{15}
 ```
 
-For the explicit variances put
-$`T(r,n)=[z^n](1-z)^{-2r}`$, zero for $`n<0`$,
-with $`T(0,n)`$ equal to one at zero and zero elsewhere. For a
-single specified slot the probability of size $`i`$ is
-$`P_{j,i}=(i+1)T(a-1,j-i)/A_j`$. Counting one and two
-distinguished slots gives
+Combine $`|\lambda-A|`$ and the last square root by
+Cauchy–Schwarz, using the factor three in $`D`$. The source
+estimate and $`|\alpha_j|\le1`$ give
 
 ```math
- \sigma_{j,i}^2=\frac{1}{a P_{j,i}}
-   +\frac{(a-1)A_j T(a-2,j-2i)}{a T(a-1,j-i)^2}-1 .
+ |\lambda V_j - V_{j+1}|
+ \le \sqrt{G_p(1+T_j/3)(1-|B|^2)}
+       +|B|\sqrt{D_j' W_{j+1}} .
 \tag{16}
 ```
 
 ### The scalar test
 
-Put $`W_j=1-|\alpha_j|^2`$, so
-$`L_j=1-|B|^2+|B|^2 W_j`$. By (6), (15), and $`V_j=B \alpha_j`$,
-the right side of (14) has modulus at most
-
-```math
- \gamma^{-1/2}\sqrt{1-|B|^2}
- +\sigma_{j,0}|B|\sqrt{W_j}
- +\sigma_{j+1,1}|B|\sqrt{W_{j+1}}
- +|Q_j|+\frac{|Q_{j+1}|}{q_{j+1}} .
-```
-
-We claim that in (13), for every $`0\le j\lt m`$,
+Set $`w_j=p A_j`$, $`\ell_1=5/2`$, $`u_0=5/3`$ and take
+all other $`\ell_j,u_j`$ equal to two. We claim that in (13)
+for every $`0\le j\lt m`$,
 
 ```math
  S_j=M_j\left(
- \frac{\gamma^{-1}+2\sigma_{j,0}^2+2q_j}{p A_j}
- +\frac{2\sigma_{j+1,1}^2+2/q_{j+1}}{p A_{j+1}}
- \right)\le1.
+ \frac{G_p(1+T_j/3)+\ell_j q_j}{w_j}
+ +\frac{D_j'+u_j/q_{j+1}}{w_{j+1}}
+ \right)\le1 .
 \tag{17}
 ```
 
-Indeed, given (17), weighted Cauchy–Schwarz bounds the square
-of the preceding five-term sum times $`M_j`$ by
+To see why this suffices, put $`P_i=|Q_i|^2/q_i`$ with $`P_0=0`$.
+Apply weighted Cauchy–Schwarz to the two terms of (16) and the
+two remaining moduli $`|Q_j|,|Q_{j+1}|/q_{j+1}`$ from (14).
+Using (17), the squared modulus of the right side of (14)
+times $`M_j`$ is at most
 
 ```math
- p A_j(1-|B|^2)+\frac12\sum_{i=j}^{j+1}
- p A_i\left(|B|^2 W_i+\frac{|Q_i|^2}{q_i}\right).
+ w_j(1-|B|^2)+w_{j+1}|B|^2W_{j+1}
+ +w_j P_j/\ell_j+w_{j+1}P_{j+1}/u_j .
 ```
 
-At $`j=0`$ simply omit the zero term $`Q_0`$. Multiply by
-$`\tau_{j+1}`$ and sum over $`j\lt m`$. The first term is used
-at most once per index, the other terms at most twice, each time
-with the factor one half. By (10) this costs at most the first sum
-in (11). Thus (11) has nonnegative right side, giving (12) for
-$`b=1`$ in (13).
+At $`j=0`$ omit the zero term. Multiply by $`\tau_{j+1}`$ and
+sum over $`j\lt m`$. For each $`i\ge1`$ the penalty shares
+$`1/u_{i-1}`$ and $`1/\ell_i`$ sum to one. In particular the
+first penalty contributes three fifths to index zero and two
+fifths to index one if both occur. The term $`|B|^2W_i`$
+occurs only at the preceding index. Since $`\tau_{i+1}\le\tau_i`$
+and $`L_i=1-|B|^2+|B|^2W_i`$, the first sum in (11) covers
+these costs. Thus (11) is nonnegative and integration gives (12).
 
 ### Proof of (17)
 
-For $`3\le p\le6`$ the following are the exact maxima. The
-[rational calculation](check_energy.py) uses only (7), (16)
-and (17). Start at $`h_0=1`$, calculate
-$`h_{j+1}=(p A_{j+1}+e_j h_j)/d_{j+1}`$, and use
-$`q_{j+1}=e_j h_j/(d_{j+1} h_{j+1})`$.
+For $`3\le p\le9`$ the [exact calculation](check_energy.py) uses
+(7) starting with $`h_0=1,q_0=0`$. It checks every index in the table.
 
-| $`p`$ | Indices $`j`$ | Maximum of $`S_j`$ |
-| --- | --- | --- |
-| 3 | 0 through 34 | $`6894377/8631360`$ |
-| 4 | 0 through 75 | $`115/432`$ |
-| 5 | 0 through 94 | $`539/3200`$ |
-| 6 | 0 through 113 | $`29/250`$ |
+| $`p`$ | Indices $`j`$ | Maximizing $`j`$ | Maximum of $`S_j`$ |
+| --- | --- | --- | --- |
+| 3 | 0 through 34 | 0 | $`95/96`$ |
+| 4 | 0 through 75 | 1 | $`26813/26880`$ |
+| 5 | 0 through 94 | 1 | $`259979/315000`$ |
+| 6 | 0 through 113 | 1 | $`269987/384912`$ |
+| 7 | 0 through 132 | 1 | $`716803/1177176`$ |
+| 8 | 0 through 151 | 1 | $`17889/33280`$ |
+| 9 | 0 through 170 | 1 | $`19309729/40153320`$ |
 
-For $`p\ge7`$, (7) gives $`h_j\le A_j`$ inductively, because
-$`j A_j=(2a+j-1)A_{j-1}\ge e_{j-1}A_{j-1}`$ for $`j\ge1`$.
-As $`0\le X_i\le a`$, we have
-$`\sigma_{j,i}^2\le P_{j,i}^{-1}-1`$. Also
-
-```math
- \frac{A_j}{A_{j+1}P_{j+1,1}}=\frac{1}{2P_{j,0}},
- \qquad
- \frac1{q_{j+1}}=1+\frac{p A_{j+1}}{e_j h_j}.
-```
-
-Using $`\gamma^{-1}<6`$, $`q_j\le1`$ and $`d_j+e_j=2(p+j-1)`$
-in (17) now gives
+For $`p\ge10`$, (7) gives $`h_j\le A_j`$ by induction, since
+$`(j+1)A_{j+1}=(r+j+1)A_j\ge e_j A_j`$. Also
+$`j\le19p\le12r`$ gives $`T_j\le2`$. Hence
 
 ```math
- S_j\le \frac{6+3/P_{j,0}}{2p(p+j-1)}
-            +\frac1{(p+j-1)^2}.
+ G_p(1+T_j/3)+\ell_j q_j\le6(1+2/3)+3=13 .
 ```
 
-In the first term we used $`e_j\le p+j-1`$. Since
+Now $`D_j' w_j\le w_{j+1}`$ and
+$`1/q_{j+1}=1+w_{j+1}/(e_j h_j)`$. Since $`u_j\le2`$ and
+$`w_j\le w_{j+1}`$, we obtain
 
 ```math
- P_{j,0}^{-1}=\left(1+\frac{j}{2p-3}\right)
-               \left(1+\frac{j}{2p-4}\right)
-       \le (1+j/p)^2,
+ S_j\le M_j\left(\frac{16}{w_j}+\frac{2}{e_j h_j}\right)
+ \le \frac8p+\frac{d_j}{(d_j-1)^2}\lt1 .
 ```
 
-and $`p+j-1\ge5(p+j)/6`$, $`1+j/p\le20`$, we get
-$`S_j\le3(6+60)/(5p^2)+1/(p-1)^2\lt 1`$. This finishes (17).
-
+The last step uses $`4d_j e_j\le(d_j+e_j)^2`$ and $`d_j\ge p\ge10`$.
+This proves (17).
 
 ## 5. Returning from the logarithm to the determinant
 

@@ -1,6 +1,8 @@
 # Four-valued binary Niho decimations
 
-**Partial classification for [issue 1856](https://github.com/1337isnot1337/solved-conjectures/issues/1856).** We classify the maximal fourth value, exclude a second infinite family of possible exceptions, and give a necessary parity test. The proof of the two infinite statements is written. The [bounded check](SIEVE.md) uses a short [C++ program](parity.cpp). There is no Lean formalization or independent review.
+**Partial classification for [issue 1856](https://github.com/1337isnot1337/solved-conjectures/issues/1856).** We classify the maximal fourth value, exclude a second infinite family of possible exceptions, and give a necessary parity test. The proof of the two infinite statements is written. The [bounded check](SIEVE.md) uses a short [C++ program](parity.cpp). There is no independent review.
+
+**Lean status:** partial. [`NihoFourValues.lean`](../../lean/Conjectures/NihoFourValues.lean) proves the necessary parity test from the four-valued Walsh hypothesis, using only the standard axioms. The two infinite classification statements and the bounded sieve are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Target and results
 

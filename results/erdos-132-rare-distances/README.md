@@ -16,7 +16,9 @@ rare distances. [Mehta](https://doi.org/10.5281/zenodo.24765427) previously prov
 
 [Read the proof](rate.md). For each long distance, repeatedly remove points with at most one neighbor at that distance. The main estimate bounds the **total** number of surviving edges across many distances at once. Lifting the original points to a paraboloid supplies a linear number of triples of reference points. Angular separation controls how often each triple can be used.
 
-[Erdős problem 132](https://www.erdosproblems.com/132) also asks about two rare distances for every $`n\ge5`$. Neither that all-orders assertion nor the proposed nearly linear growth follows here. [Sources and earlier results](rate-sources.md) · [Open question](https://github.com/1337isnot1337/solved-conjectures/issues/1407)
+[Erdős problem 132](https://www.erdosproblems.com/132) also asks about two rare distances for every $`n\ge5`$. Neither that all-orders assertion nor the proposed nearly linear growth follows here. [Sources and earlier results](rate-sources.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1407)
+
+[Jiacheng Shi’s registered Lean result](https://data.palomar-registry.org/entries/PALOMAR-2026-12-16-000044-v1.json) gives two rare distances for every $`n\ge5`$ and divergence of the minimum count. The power bound above supplies an explicit rate.
 
 ## Two rare lengths under incidence hypotheses
 

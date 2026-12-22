@@ -1,6 +1,6 @@
 # Four-way merging for locally Ramsey graphs
 
-**Upper bounds, 11 December 2026.** The [lower bound](LOWER.md) resolves the fixed-power question for [locally Ramsey graphs](README.md). This part treats constructions and the size of the largest homogeneous set. See the [source and scope notes](REVIEW.md).
+**Upper bounds, 11 December 2026.** The [lower bound](LOWER.md) resolves the fixed-power question for [locally Ramsey graphs](README.md). This part treats constructions and the size of the largest homogeneous set. See the [source and scope notes](REVIEW.md). Lean [verifies](../../lean/Conjectures/LocRamUpper.lean) Theorems 1 and 2.
 
 ## Results
 

@@ -21,9 +21,16 @@ The square of a Boolean sign is constant. Consequently each pair of distinct fre
 
 On $`2m`$ variables the maximum dimension of an affine family of bent functions is consequently $`\Theta(2^m)`$. The [last section](PROOF.md) gives the reduction and an explicit family of dimension $`2^{m+1}-1`$. The [companion proof](../plateaued-fourier-rank/PROOF.md) determines the exact maximum in [Carlet's Open problem 3](https://opencryptology.org/2020/1587/versions/20240114T061314Z.pdf#page=13) and the exact affine rank in the [plateaued spectrum question](https://doi.org/10.17377/semi.2016.13.105) using a sharper bound in terms of the Fourier denominator.
 
-## Verification
+## Lean verification
 
-**Self-checked written proof.** No independent review or Lean verification has been performed. The [review](REVIEW.md) records the source comparisons, the bounded search for earlier solutions, the proof checks and their limits. [Issue 1635](https://github.com/1337isnot1337/solved-conjectures/issues/1635) tracks the research.
+Lean proves both bounds for every Boolean sign on the dual of a finite binary vector space. The [normalized Walsh coefficients](../../lean/Conjectures/FourierSignInvert.lean) recover the sign by inversion. Sparsity counts every nonzero coefficient, including the constant coefficient when it is nonzero.
+
+* The [projection theorem](../../lean/Conjectures/FourierSignGain.lean) finds a nonzero subspace for all sufficiently large support sizes. The [dimension bound](../../lean/Conjectures/FourierSignDimension.lean) uses one constant for all spaces and all signs.
+* The [address examples](../../lean/Conjectures/FourierSignSharp.lean) have exactly $`4^m`$ frequencies of span dimension $`2^m+m`$ for every $`m`$. These examples match the order of the upper bound.
+* The [adaptive bound](../../lean/Conjectures/FourierSignDepth.lean) gives an actual [binary decision tree](../../lean/Conjectures/FourierDepthBasic.lean). Each internal node queries a single parity. Depth takes the larger cost of the two branches.
+* The minimum [fixed query count](../../lean/Conjectures/FourierFixedResult.lean) and [fixed-length one-way bit cost](../../lean/Conjectures/FourierFixedDimension.lean) for $`F(x+y)`$ both equal the dimension of the span. The sender may use an arbitrary deterministic encoding.
+
+The [Lean checks](https://github.com/1337isnot1337/solved-conjectures/issues/1635#issuecomment-7884084973) cover the two main theorems, sharpness and these two characterizations. The [review](REVIEW.md) records the source comparisons, the bounded search for earlier solutions, the proof checks and their limits. [Issue 1635](https://github.com/1337isnot1337/solved-conjectures/issues/1635) tracks the research.
 
 Run the [finite checks](check.py) with Python 3.12 and assertions enabled.
 

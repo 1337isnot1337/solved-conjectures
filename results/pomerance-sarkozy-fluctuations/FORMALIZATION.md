@@ -1,8 +1,16 @@
 # Lean scope for Pomerance–Sárközy's fluctuation conjecture
 
-The Lean formalization covers the two headline arithmetic limits for
+The Lean formalization covers the density-one conjecture and the two headline arithmetic limits for
 the counting function introduced in §3 of the original paper.
 [Written proof](PROOF.md) · [Erdős, Pomerance and Sárközy’s paper](https://combinatorica.hu/~p_erdos/1987-15.pdf)
+
+## Density-one conjecture
+
+The [single-set theorem](../../lean/Conjectures/PomeranceSarkozyDensityOneSet.lean)
+proves the error is little-o of the square root of the iterated logarithm
+on the set defined by the three-eighths power bound. Its complement has
+density zero by [tightness with a growing cutoff](../../lean/Conjectures/PomeranceSarkozyMovingTail.lean)
+and the quarter-power convergence below. [Compilation and kernel replay](../../docs/verification/shared-lean-20261218.md#pomerancesarkozydensityoneset).
 
 ## Headline arithmetic limits
 
@@ -26,12 +34,12 @@ uses a diagonal argument to obtain a single set of natural density one.
 The written proof also gives the second-moment asymptotic. The later
 sections record the Lean scope for the process and rare-deviation limits.
 
-All 99 modules in the import closure passed strict compilation and
+All 99 modules in the original two-limit check passed strict compilation and
 stock-kernel replay. The axiom audit checked 837 declarations, including
 701 theorems and 321 private declarations. It allows only `propext`,
 `Classical.choice`, and `Quot.sound`.
-[Exact replay receipt](verification/source-fluctuations/receipt.json) ·
-[Generated audit](verification/source-fluctuations/TargetAudit.lean) ·
+[Exact replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/source-fluctuations/receipt.json) ·
+[Generated audit](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/source-fluctuations/TargetAudit.lean) ·
 [Scope review](https://github.com/1337isnot1337/solved-conjectures/pull/900#issuecomment-7202023004)
 
 ## Finite arithmetic estimates
@@ -103,17 +111,17 @@ offsets and y is the positive prime cutoff.
 The headline proof uses this estimate at growing parameter values.
 The separate exact collision count `F(X)` is outside the result.
 
-[Strict build, all-owned audit and independent replay receipt](verification/finite-prime-tails/receipt.json)
+[Strict build, all-owned audit and independent replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/finite-prime-tails/receipt.json)
 
-[CRT and independent residue replay](verification/literal-crt-inclusions/receipt.json)
+[CRT and independent residue replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/literal-crt-inclusions/receipt.json)
 
-[Finite-window total-variation replay](verification/finite-window-tv/receipt.json)
+[Finite-window total-variation replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/finite-window-tv/receipt.json)
 
-[Residue, Bernoulli and Poisson comparison replay](verification/residue-poisson-comparisons/receipt.json)
+[Residue, Bernoulli and Poisson comparison replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/residue-poisson-comparisons/receipt.json)
 
-[Joint Poisson count law and moments replay](verification/poisson-count-law/receipt.json)
+[Joint Poisson count law and moments replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/poisson-count-law/receipt.json)
 
-[Literal arithmetic-to-Poisson event comparison replay](verification/literal-arithmetic-poisson-law/receipt.json)
+[Literal arithmetic-to-Poisson event comparison replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/literal-arithmetic-poisson-law/receipt.json)
 
 ## Threshold identities
 
@@ -127,7 +135,7 @@ reindexes the variance term by the positive difference of two atom
 indices. Neither identity assumes a local limit theorem, and neither
 establishes the Gaussian limit or the arithmetic density-one claim.
 
-[Threshold identities replay](verification/threshold-identities/receipt.json)
+[Threshold identities replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/threshold-identities/receipt.json)
 
 ## Reciprocal-prime input
 
@@ -140,7 +148,7 @@ logarithmic-kernel integrals. This is a supporting prime-mean estimate
 for the existing conjecture, not a new named result or a proof of its
 arithmetic limiting law.
 
-[Reciprocal-prime estimate replay](verification/prime-reciprocal-bound/receipt.json)
+[Reciprocal-prime estimate replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/prime-reciprocal-bound/receipt.json)
 
 ## Poisson difference limit
 
@@ -153,7 +161,7 @@ a probabilistic input to §4 of the written proof. It does not by
 itself prove convergence of the absolute first moment, the
 threshold-count variance asymptotic, or an arithmetic Gaussian law.
 
-[Poisson difference limit replay](verification/poisson-difference-normal/receipt.json)
+[Poisson difference limit replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/poisson-difference-normal/receipt.json)
 
 ## Non-identical Bernoulli array
 
@@ -165,7 +173,7 @@ scaled variance converges. This verifies a general Gaussian input
 to the stronger theorem in §4, not the limiting variance of the
 specific arithmetic statistic or its distribution.
 
-[Bernoulli-array Fourier replay](verification/bernoulli-array-fourier/receipt.json)
+[Bernoulli-array Fourier replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/bernoulli-array-fourier/receipt.json)
 
 ## Shifted tail and positive-part limit
 
@@ -178,7 +186,7 @@ identities for the covariance kernel. They do not yet certify
 convergence of the arithmetic process, tightness, or the Brownian
 corollary.
 
-[Shifted tail and positive-part replay](verification/shifted-tail-tools/receipt.json)
+[Shifted tail and positive-part replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/shifted-tail-tools/receipt.json)
 
 ## Bounded independent array limit
 
@@ -191,7 +199,7 @@ This is the array limit needed for linear combinations of endpoint
 variables. It does not yet verify the model's joint path law or its
 arithmetic transfer.
 
-[Bounded independent array replay](verification/bounded-array-law/receipt.json)
+[Bounded independent array replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/bounded-array-law/receipt.json)
 
 ## Continuous-path tightness criterion
 
@@ -203,7 +211,7 @@ mesh bound and tight values at zero then imply tightness in the uniform
 topology. This is the general criterion; the full arithmetic path-law
 application and Brownian convergence are not claimed here.
 
-[Continuous-path criterion replay](verification/grid-tightness/receipt.json)
+[Continuous-path criterion replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/grid-tightness/receipt.json)
 
 ## Finite marginals and the continuous-path limit
 
@@ -214,7 +222,7 @@ argument proves existence by taking a cluster law and does not assume
 a separate Gaussian-path extension. This is a criterion for the
 [process supplement](PROCESS.md), not yet its arithmetic application.
 
-[Continuous-path limit criterion replay](verification/path-weak-limit/receipt.json)
+[Continuous-path limit criterion replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/path-weak-limit/receipt.json)
 
 ## Bernoulli rare-deviation cumulant
 
@@ -226,7 +234,7 @@ The checked Taylor remainder is at most
 These are the pointwise analytic inputs; the cumulant limit and
 the arithmetic large-deviation principle are not claimed here.
 
-[Bernoulli cumulant replay](verification/rare-bernoulli-tools/receipt.json)
+[Bernoulli cumulant replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/rare-bernoulli-tools/receipt.json)
 
 ## Exact finite Bernoulli tilting
 
@@ -237,7 +245,7 @@ lower bounds, valid even for coordinates with success probability
 zero or one. This does not assert convergence or concentration under
 the tilt, or the arithmetic large-deviation principle.
 
-[Finite tilt replay](verification/bernoulli-tilt/receipt.json)
+[Finite tilt replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/bernoulli-tilt/receipt.json)
 
 ## Transfer of exponential event bounds
 
@@ -249,7 +257,7 @@ The proof includes closure of error bounds under finite sums and
 subexponential factors. This does not assert that the arithmetic
 replacement errors already meet those hypotheses.
 
-[Exponential transfer replay](verification/exponential-transfer/receipt.json)
+[Exponential transfer replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/exponential-transfer/receipt.json)
 
 ## Gaussian-profile Legendre rate
 
@@ -266,4 +274,4 @@ All 33 modules passed strict Lean compilation,
 the all-owned axiom audit (243 declarations,
 217 theorems, 92 private,
 11 named endpoints), and stock-kernel replay.
-[Gaussian-profile rate receipt](verification/rare-rate/receipt.json).
+[Gaussian-profile rate receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/rare-rate/receipt.json).

@@ -1,9 +1,11 @@
 # Two progression-free lists do not suffice
 
+**Unranked pending a priority check.** The [3 December Lean submission](https://github.com/humanfia/math/tree/5b62a82fd77d6819c0736aaa437f771603e1b040/erdos/erdos_197) by the account humanfia predates our [12 December written argument](https://github.com/1337isnot1337/solved-conjectures/issues/926#issuecomment-7657248736). See the [statement comparison and dates](AUDIT.md#earlier-public-submission).
+
 **Negative answer to [Erdős problem 197](https://www.erdosproblems.com/197).**
 Three lists are necessary and sufficient. This is a written proof
-with an [author audit and finite checks](AUDIT.md). It has no
-independent review, external refereeing or Lean verification.
+with an [author audit and finite checks](AUDIT.md). The written argument has had no
+independent review, external refereeing or local Lean verification.
 
 **Theorem.** If two one-sided lists between them contain each positive
 integer exactly once, then in one of them there are positions

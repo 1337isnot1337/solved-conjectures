@@ -10,7 +10,7 @@ The values below 1/6 are exactly (P−1)/(6P) for P ≥ 7 congruent to ±1 modul
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 
@@ -37,7 +37,7 @@ and the corresponding upper bound holds at every real time.
 The exact 11-module closure passed fresh strict compilation, an audit of all
 392 owned declarations including 30 private declarations, and independent
 stock-kernel replay of all 11 modules. All 15 required endpoints are theorems.
-[Exact scope](../../docs/lean-status.md#six-speed-spectrum-complete-realization) ·
+[Exact scope](../../docs/lean-checkpoints-2.md#six-speed-spectrum-complete-realization) ·
 [Raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/six-spectrum-realization-44527134869/receipt.json).
 
 The general pair-sum maximum theorem and displayed finite examples also have
@@ -84,7 +84,7 @@ These are component theorems. The unconditional plane-gap deduction and the
 remaining exhaustive classification are not supplied here; the six-speed
 spectrum result remains partially formalized.
 
-[Exact scope and evidence](../../docs/lean-status.md#rational-integer-point-lattices-and-six-speed-norm-components).
+[Exact scope and evidence](../../docs/lean-checkpoints-2.md#rational-integer-point-lattices-and-six-speed-norm-components).
 
 ### Conditional two-parameter radius estimate
 
@@ -94,7 +94,7 @@ If the actual plane value is at least `2/11` and the actual line value is strict
 
 The plane gap remains an assumption. This theorem does not classify the 78 maps or complete the six-speed spectrum.
 
-[Exact scope and evidence](../../docs/lean-status.md#conditional-two-parameter-radius-estimate).
+[Exact scope and evidence](../../docs/lean-checkpoints-2.md#conditional-two-parameter-radius-estimate).
 
 ### Six-speed norm bounds with the four-speed input discharged
 
@@ -102,7 +102,7 @@ The three new six-speed lattice norm bounds supply the proved four-speed runner 
 
 The new endpoints end in `_of_plane_gap`. They remove the explicit `hfour` input and retain `hplane : SixSpectrumNormGeometry.ContainingPlaneGap v`. The old endpoints keep their original signatures. These results do not prove the containing-plane gap or complete the six-speed classification.
 
-[Exact scope and evidence](../../docs/lean-status.md#six-speed-norm-bounds-with-the-four-speed-input-discharged).
+[Exact scope and evidence](../../docs/lean-checkpoints-2.md#six-speed-norm-bounds-with-the-four-speed-input-discharged).
 
 ### Actual rational-lattice quotient index
 
@@ -110,4 +110,4 @@ For a rational coordinate subspace E of dimension r, let L be its actual full in
 
 This identifies the integer determinant factor in the earlier Gram/covolume comparison with the actual finite lattice quotient. It does not discharge the containing-plane gap or complete the six-speed classification. The six-speed result remains partial.
 
-[Exact scope and evidence](../../docs/lean-status.md#actual-rational-lattice-quotient-index).
+[Exact scope and evidence](../../docs/lean-checkpoints-2.md#actual-rational-lattice-quotient-index).

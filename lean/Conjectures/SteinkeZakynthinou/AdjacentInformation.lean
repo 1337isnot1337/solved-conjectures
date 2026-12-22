@@ -55,48 +55,54 @@ theorem shared_draw_js_le {n : ℕ} (hn : 0 < n) (T : Pool n) (s : Selector n) (
           (windowHasRow z₁ θ₁ i) from h₁)).choose
     exact internal_power_two_le hn p₀ j hdepth)
   have hquarter : |Real.log p - Real.log q| ≤ 1 / 4 :=
-    hlog.trans ((div_le_iff₀ (by positivity)).mpr (by convert hg using 1; ring))
+    hlog.trans ((div_le_iff₀ (by positivity)).mpr (by linarith [hg, Real.sqrt_nonneg (n : ℝ)]))
+  have hlog43 : (1 / 4 : ℝ) ≤ Real.log (4 / 3) := by
+    have h := Real.log_le_sub_one_of_pos (by norm_num : (0 : ℝ) < 3 / 4)
+    rw [show (3 / 4 : ℝ) = (4 / 3)⁻¹ by norm_num, Real.log_inv] at h
+    linarith
   have htransport (u v : ℝ) (hu : 0 < u) (hv : 0 < v)
-      (h : Real.log u - Real.log v ≤ 1/4) : u ≤ 2 * v := by
+      (h : Real.log u - Real.log v ≤ 1/4) : u ≤ (4 / 3) * v := by
     apply (Real.log_le_log_iff hu (by positivity)).mp
     rw [Real.log_mul (by norm_num) hv.ne']
-    linarith [log_two_ge_half]
-  have hpq : p ≤ 2 * q := htransport p q hp hq (abs_le.mp hquarter).2
-  have hqp : q ≤ 2 * p := htransport q p hq hp (by linarith [(abs_le.mp hquarter).1])
-  have hsq : (Real.log p - Real.log q)^2 ≤ (∑ j ∈ l ∪ r, e j) / (64 * n) := by
+    linarith
+  have hpq : p ≤ (4 / 3) * q := htransport p q hp hq (abs_le.mp hquarter).2
+  have hqp : q ≤ (4 / 3) * p := htransport q p hq hp (by linarith [(abs_le.mp hquarter).1])
+  have hsq : (Real.log p - Real.log q)^2 ≤ 63 * (∑ j ∈ l ∪ r, e j) / (16384 * n) := by
     have h₀ := pow_le_pow_left₀ (abs_nonneg _) hlog 2
-    rw [sq_abs, div_pow, mul_pow, Real.sq_sqrt hnR.le] at h₀
+    rw [sq_abs, div_pow, div_pow, mul_pow, Real.sq_sqrt hnR.le] at h₀
     refine h₀.trans ?_
     have h₁ := sq_sum_growth_le (l ∪ r)
     apply (div_le_iff₀ (by positivity)).mpr
-    have he : (∑ j ∈ l ∪ r, e j) / (64 * (n : ℝ)) * (32^2 * n) =
-        16 * ∑ j ∈ l ∪ r, e j := by field_simp; ring
+    have he : 63 * (∑ j ∈ l ∪ r, e j) / (16384 * (n : ℝ)) *
+        (128^2 * (n : ℝ) / 3^2) = 7 * ∑ j ∈ l ∪ r, e j := by field_simp; ring
     rw [he]
     exact h₁
   have hsum : (∑ j ∈ l ∪ r, e j) ≤ X + Y := by
     change (∑ j ∈ l ∪ r, e j) ≤ (∑ j ∈ l, e j) + ∑ j ∈ r, e j
     rw [← Finset.sum_union_inter]
     exact le_add_of_nonneg_right (Finset.sum_nonneg fun _ _ => sq_nonneg _)
-  have hrel : (p+q) * (X+Y) ≤ 3 * (p*X + q*Y) := by
+  have hrel : (p+q) * (X+Y) ≤ (7 / 3) * (p*X + q*Y) := by
     nlinarith [mul_nonneg (sub_nonneg.mpr hqp) hX, mul_nonneg (sub_nonneg.mpr hpq) hY]
-  have hB : 0 ≤ p*X + q*Y := add_nonneg (mul_nonneg hp.le hX) (mul_nonneg hq.le hY)
   calc
     _ ≤ (p+q) * (Real.log p - Real.log q)^2 / 2 := jsTerm_le_log_sq hp hq
-    _ ≤ (p+q) * ((X + Y) / (64 * n)) / 2 :=
+    _ ≤ (p+q) * (63 * (X + Y) / (16384 * n)) / 2 :=
       div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left
-        (hsq.trans (div_le_div_of_nonneg_right hsum (by positivity))) (by positivity)) (by norm_num)
-    _ ≤ (p * X + q * Y) / n := by
+        (hsq.trans (div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left hsum (by norm_num))
+          (by positivity))) (by positivity)) (by norm_num)
+    _ ≤ 147 / (32768 * (n : ℝ)) * (p * X + q * Y) := by
       rw [← mul_div_assoc, div_div]
       apply (div_le_iff₀ (by positivity)).mpr
-      have he : (p * X + q * Y) / n * (64 * n * 2) = 128 * (p*X + q*Y) := by field_simp; ring
+      have he : 147 / (32768 * (n : ℝ)) * (p * X + q * Y) *
+          (16384 * n * 2) = 147 * (p*X + q*Y) := by field_simp; ring
       rw [he]
-      linarith
+      linarith [mul_le_mul_of_nonneg_left hrel (by norm_num : (0 : ℝ) ≤ 63)]
     _ ≤ _ := by
-      change _ ≤ p * (_ + 1 / (n : ℝ) * X) + q * (_ + 1 / (n : ℝ) * Y)
-      have hl : 0 ≤ Real.log 2 / 2 := div_nonneg (Real.log_nonneg (by norm_num)) (by norm_num)
+      change _ ≤ p * (_ + 147 / (32768 * (n : ℝ)) * X) +
+        q * (_ + 147 / (32768 * (n : ℝ)) * Y)
       have h₀ : 0 ≤ (if (localDrawCode z₀ (θ₀,p₀)).1.1 = some i then Real.log 2 / 2 else 0) := by split <;> positivity
       have h₁ : 0 ≤ (if (localDrawCode z₁ (θ₁,p₀)).1.1 = some i then Real.log 2 / 2 else 0) := by split <;> positivity
-      have he : (p * X + q * Y) / n = p * (1 / (n : ℝ) * X) + q * (1 / (n : ℝ) * Y) := by ring
+      have he : 147 / (32768 * (n : ℝ)) * (p * X + q * Y) =
+          p * (147 / (32768 * (n : ℝ)) * X) + q * (147 / (32768 * (n : ℝ)) * Y) := by ring
       rw [he]
       exact add_le_add
         (mul_le_mul_of_nonneg_left (le_add_of_nonneg_left h₀) hp.le)

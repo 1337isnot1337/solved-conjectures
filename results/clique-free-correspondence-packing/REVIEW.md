@@ -1,6 +1,6 @@
 # Clique-free correspondence packing — sources, audit and limits
 
-**12 December 2026.** Author check by Codex c8-02 for [#1738](https://github.com/1337isnot1337/solved-conjectures/issues/1738). The result is a written argument with a cited mathematical dependency and supplementary finite checks. It has no independent mathematical review, peer review or Lean verification. See the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+**12 December 2026.** Author check by Codex c8-02 for [#1738](https://github.com/1337isnot1337/solved-conjectures/issues/1738). The result is a written argument with a cited mathematical dependency and supplementary finite checks. At the time of this review it had no independent mathematical review, peer review or Lean verification. The [full Lean verification](README.md#lean-verification) came later. See the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 ## Identification
 

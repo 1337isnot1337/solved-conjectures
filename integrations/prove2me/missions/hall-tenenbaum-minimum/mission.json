@@ -1,0 +1,43 @@
+{
+  "name": "Hall and Tenenbaum’s upper bound for consecutive divisor counts",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHallTenenbaum.upper",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHallTenenbaum",
+      "title": "Hall and Tenenbaum’s upper bound for consecutive divisor counts — definitions",
+      "file": "Definitions/Def_Prove2MeHallTenenbaum.lean",
+      "natural_language_statement": "The block minimum takes the least number of positive divisors among the k consecutive integers starting at n.",
+      "source": "Hall and Tenenbaum, p. 376, https://tenenb.perso.math.cnrs.fr/PPP/local-behaviour.pdf#page=2",
+      "tags": [
+        "divisor-function",
+        "sieve-method",
+        "mean-values"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b1f32319ac761ae5fe28dff24fe2c5162ee6e2b3e44eddb812dfce2feffe13de"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHallTenenbaum.upper",
+      "title": "Hall and Tenenbaum’s upper bound for consecutive divisor counts",
+      "file": "missions/hall-tenenbaum-minimum/goal.lean",
+      "natural_language_statement": "For any fixed positive k, summing the smallest positive divisor count in each length-k block starting at 1 ≤ n ≤ x gives at most Cₖ x (log x)^(k(2^(1/k)−1)) / (log log x)^((k−1)/2) for all sufficiently large integers x. [Original source](https://tenenb.perso.math.cnrs.fr/PPP/local-behaviour.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hall-tenenbaum-minimum/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hall-tenenbaum-minimum/REVIEW.md)",
+      "source": "Hall and Tenenbaum, p. 376, https://tenenb.perso.math.cnrs.fr/PPP/local-behaviour.pdf#page=2",
+      "tags": [
+        "divisor-function",
+        "sieve-method",
+        "mean-values"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "89e4e016aa66dfef566aa9c27676f628b738ebee33e77ac088f05883f3b03dab"
+    }
+  ]
+}

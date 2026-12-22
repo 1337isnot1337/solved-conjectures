@@ -1,0 +1,43 @@
+{
+  "name": "Weetman finiteness for local μ = 1 and positive λ",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeWeetmanLocal.finite_of_local_mu_one",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeWeetmanLocal",
+      "title": "Weetman finiteness for local μ = 1 and positive λ — definitions",
+      "file": "Definitions/Def_Prove2MeWeetmanLocal.lean",
+      "natural_language_statement": "A local graph must be finite, connected, noncomplete and regular of degree k on v vertices. Distinct vertices have λ common neighbors when adjacent and one otherwise.",
+      "source": "Weetman, https://doi.org/10.1112/jlms/50.2.209 as stated in Chen, Conjecture 1.14, https://arxiv.org/pdf/2610.36620v2#page=7",
+      "tags": [
+        "strongly-regular-graphs",
+        "local-graphs",
+        "infinite-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "eceee82ea51515c2cf286de8e925f29db4ff201c6e155a0ce2585346f689354f"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeWeetmanLocal.finite_of_local_mu_one",
+      "title": "Weetman finiteness for local μ = 1 and positive λ",
+      "file": "missions/weetman-locally-strongly-regular/goal.lean",
+      "natural_language_statement": "A connected simple graph is finite if every open neighborhood induces a connected noncomplete strongly regular graph with the same finite parameters (v,k,λ,1), where λ > 0. Adjacent local vertices have λ common local neighbors and distinct nonadjacent ones have one. [Original source](https://doi.org/10.1112/jlms/50.2.209) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/weetman-locally-strongly-regular/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/weetman-locally-strongly-regular/REVIEW.md)",
+      "source": "Weetman, https://doi.org/10.1112/jlms/50.2.209 as stated in Chen, Conjecture 1.14, https://arxiv.org/pdf/2610.36620v2#page=7",
+      "tags": [
+        "strongly-regular-graphs",
+        "local-graphs",
+        "infinite-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c7d575defb364c0dfdb975877aef75ac798aad6a3f7efecf030fbec94c346861"
+    }
+  ]
+}

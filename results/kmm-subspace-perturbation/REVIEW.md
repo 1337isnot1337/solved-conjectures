@@ -89,8 +89,8 @@ corresponding normalized threshold. They test both local inequalities and the
 combined lower bound. These floating-point checks do not certify
 the theorem. No code is a dependency of the proof.
 
-Both proofs are self-checked. There has been no independent mathematical
-review or Lean formalization. The
+Lean verifies [both theorems and their sharpness](README.md#verification).
+There has been no independent mathematical review. The
 [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 was active at preparation.
 

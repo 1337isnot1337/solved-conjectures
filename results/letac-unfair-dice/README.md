@@ -6,7 +6,9 @@
 
 **Scope.** This is a partial result on Letac’s conjecture. The supports may have arbitrary gaps, and the probabilities have no degree or cardinality restrictions. In the unrestricted problem, a counterexample would have to make some sum in at least three ways. The proof uses the exact partner of a single term at a two-term sum.
 
-**Verification.** Written proof with self-review and [auxiliary checks](audit.md). No Lean formalization, independent review or external refereeing. [Research version](https://github.com/1337isnot1337/solved-conjectures/tree/285dd50f49ebb8b8bc5408d39df762c0f384abae/research/letac-unfair-dice)
+**Verification.** Written proof with self-review and [auxiliary checks](audit.md). No independent review or external refereeing. [Research version](https://github.com/1337isnot1337/solved-conjectures/tree/285dd50f49ebb8b8bc5408d39df762c0f384abae/research/letac-unfair-dice)
+
+**Lean status:** full. The [Lean module](../../lean/Conjectures/LetacUnfairDice.lean) proves the theorem for arbitrary finite integer supports and real probabilities. [Formalization scope](FORMALIZATION.md).
 
 ## Proof at a glance
 

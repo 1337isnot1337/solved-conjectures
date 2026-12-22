@@ -19,4 +19,6 @@ There is even a single countable algebraically independent set with countably in
 
 ## Verification and credit
 
-These are written proofs with author checks. No independent review or Lean verification of the new arguments is claimed. See the [scope, sources and review](REVIEW.md) and [issue 1540](https://github.com/1337isnot1337/solved-conjectures/issues/1540). Run `python3 -I -O -B verify.py` from this directory for exact checks of selected identities in the sign constructions.
+**Lean status:** full for the exact rate and the disproof in every dimension from two up, with only the standard axioms and no assumed theorem. The [Lean proof](FORMALIZATION.md) also covers the density identity, the sets of distances with a finite colouring and the [finite proof](finite.md). The transfer of colourings and the bound $`1+k/6`$ are not covered.
+
+The written proofs have author checks. No independent review of them is claimed. See the [scope, sources and review](REVIEW.md) and [issue 1540](https://github.com/1337isnot1337/solved-conjectures/issues/1540). Run `python3 -I -O -B verify.py` from this directory for exact checks of selected identities in the sign constructions.

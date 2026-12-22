@@ -23,8 +23,14 @@ Source: Óscar López Pouso and Javier Segura, *Uniform relations between the Ga
 
 The Legendre equation, weight formula, gamma-ratio asymptotics and prior general node/weight expansions are credited as existing mathematics. The contribution is their explicit contradiction to the published strict upper bounds. The two related assertions count as one package. The separate [Bessel-limit package](../lopez-pouso-segura-bessel/) concerns different limits and is compatible with this disproof.
 
-Status: complete proposed disproof, independently reviewed internally; unrefereed. No earlier explicit refutation was found in the documented search. A related inaccessible full text remains an explicit priority-audit limit.
+The complete disproof passed independent internal review. No earlier explicit refutation was found in the documented search. A related inaccessible full text remains an explicit priority-audit limit.
 
 **Lean status:** partial.
 
 The exact two-node disproof is checked in [`Conjectures.LopezPousoSegura`](../../lean/Conjectures/LopezPousoSegura.lean), including the roots, weights, cubic quadrature and both inequalities. Strict compilation and isolated kernel replay passed; the eventual-even-degree strengthening and combined repository gate remain pending.
+
+## Prove2Me submissions
+
+- [Both inequalities fail on the exact two-node rule](../../integrations/prove2me/missions/lopez-pouso-segura-quadrature/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_4e/hex_96/Sol_Prove2MeLopezPousoSeguraNodes_two_node_counterexamples.lean) · [@Nickrobbins95](https://prove2.me/submissions/4cf72ba7-1a98-45bf-81d9-fed281d216b7) · 2026-12-09
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

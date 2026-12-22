@@ -1,6 +1,6 @@
 # Erdős Matching Conjecture: a sharp matroid-basis subproblem
 
-**Structural partial result.** For basis families of matroids, the extremal matching problem reduces exactly to the full list of one-capacity Frankl families. For ordinary uniformity, comparing those candidates to the two Erdős endpoints reduces further to two adjacent ground-set sizes for each pair of parameters. The intermediate candidates are proved to lie below the star in the uniform range $`n\ge pr+p-2`$; their general endpoint comparison is not settled, and neither is the original conjecture. Direct written audit; no independent review, formal verification, or priority claim.
+**Partial result on the Erdős Matching Conjecture.** The matroid union theorem reduces the ordinary problem and the equal-rank rainbow minimum to a list of threshold families. The [endpoint comparison](ENDPOINTS.md) gives the exact bound for all ranks and matching sizes in this class. The [cover theorem](COVERS.md) extends the bound to unions under an additive condition. The unrestricted problem remains open.
 
 ## Exact rainbow optimization on basis families
 
@@ -39,7 +39,7 @@ F_t(n)=\sum_{j=t}^r\binom{pt-1}{j}\binom{n-pt+1}{r-j},\qquad 1\le t\le r.
 
 The maximum number of bases of an $`r`$-rank matroid with no matching of size $`p`$ is exactly $`\max_t F_t(n)`$. So is the largest possible **minimum** number of bases among $`p`$ rank-$`r`$ matroids without a rainbow matching. For the upper bound in the rainbow case, take the largest $`t_i=t\ge1`$ in the certificate and use $`m=\sum t_i-1\le pt-1`$; enlarging the common core to size $`pt-1`$ only enlarges that factor's containing family. For equality take all factors equal to a maximizing threshold matroid. The ordinary case is the equal-factor special case, and the threshold families have the desired matching obstruction by the same count. In the ordinary case equality forces the basis set to be one of the maximizing threshold families, since the containment certificate then has no room for a strict subset.
 
-The Erdős endpoints are $`F_1(n)=\binom nr-\binom{n-p+1}r`$ and $`F_r(n)=\binom{pr-1}r`$. Their dominance over every intermediate $`F_t`$ is precisely what remains to derive the conjectured formula on this class; no such dominance is assumed here.
+The Erdős endpoints are $`F_1(n)=\binom nr-\binom{n-p+1}r`$ and $`F_r(n)=\binom{pr-1}r`$. The [endpoint theorem](ENDPOINTS.md) shows that the larger of these two counts is the optimum.
 
 ## Two sizes suffice for the endpoint comparison
 
@@ -61,7 +61,7 @@ Let $`n_0`$ be the first integer at least $`pr-1`$ where $`F_1(n_0)\ge F_r(n_0)`
 F_t(n_0-1)\le F_r(n_0-1),\qquad F_t(n_0)\le F_1(n_0),
 ```
 
-omitting the first check if $`n_0=pr-1`$. For smaller $`n`$, $`F_t`$ is nondecreasing in $`n`$ by inclusion and the clique size is constant. For larger $`n`$, use the normalized single-crossing inequality. The reduction is uniform in the rank and matching parameter and does not assert the checks succeed.
+omitting the first check if $`n_0=pr-1`$. For smaller $`n`$, $`F_t`$ is nondecreasing in $`n`$ by inclusion and the clique size is constant. For larger $`n`$, use the normalized single-crossing inequality. The [endpoint proof](ENDPOINTS.md) uses the single-crossing inequality above without having to locate the precise crossover.
 
 ## Exact star range for the matroid case
 
@@ -79,7 +79,7 @@ For the first ratio, each of its $`b`$ descending-over-ascending factors is at m
 \sum_{j=2}^{p}(j-1)\binom pj x^j =1+(1+x)^{p-1}\big((p-1)x-1\big)=1,\qquad x=\frac1{p-1}.
 ```
 
-This proves the monotone list. In particular the unresolved endpoint comparison on this class is confined to the interval between $`pr-1`$ and $`pr+p-3`$, and the previous two-size reduction still applies there. For ground sets with $`n=pr+p-2`$, complementation of the core also gives $`F_t(n)+F_{r-t+1}(n)=\binom nr`$; the monotonicity proof does not rely on that symmetry.
+This proves the monotone list. [Shorter ground sets](ENDPOINTS.md) require a different argument. For ground sets with $`n=pr+p-2`$, complementation of the core also gives $`F_t(n)+F_{r-t+1}(n)=\binom nr`$; the monotonicity proof does not rely on that symmetry.
 
 ## Attribution and limits
 

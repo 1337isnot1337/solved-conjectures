@@ -17,4 +17,4 @@ A bank move changes the base by a single addition or removal, while an actual ba
 
 Run `python3 verify.py` to compare source recolouring reachability against actual host token slides, with general position determined independently by all-pairs BFS and distance equalities. The test quotients out interchangeable universal vertices but does not replace base-to-base slides by add/remove moves. It covers the free and supplied initial configurations, checks that the next greater robot count cannot accept, and includes false instances with frozen source colourings. The default sweep checked **164** instances (157 positive and 7 negative), with **291,507** host configuration orbits inspected. The four-colour source oracle enumerates proper colourings and single-site changes independently of the host.
 
-No Lean verification or external referee review is claimed.
+No external referee review is claimed. A [partial Lean formalization](FORMALIZATION.md) proves the correctness of the reduction.

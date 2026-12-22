@@ -1,0 +1,1 @@
+Let F be a finite field of order q with algebraic closure K. Let P over F be monic irreducible of degree d ≥ 1. For integers r ≥ 2 and s ≥ 0, take two length r+1 lists a,b over K supersingular for P whose initial coefficients coincide at a root of P. If (r−1)(d−1) ≤ s+1, the homomorphism space has cardinality q raised to the power r(s+1) − r(r−1)(d−1)/2.

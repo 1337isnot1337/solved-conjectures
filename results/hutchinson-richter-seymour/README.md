@@ -1,10 +1,12 @@
 # The width threshold for four-coloring Eulerian triangulations depends on the surface
 
-[Issue #1494](https://github.com/1337isnot1337/solved-conjectures/issues/1494) · Written proof · 11 December 2026
+[Issue #1494](https://github.com/1337isnot1337/solved-conjectures/issues/1494) · Lean and written proof · 11 December 2026
 
 Hutchinson, Richter and Seymour prove that for **each fixed closed orientable surface** there is a threshold of representativity beyond which all Eulerian triangulations are four-colorable. Immediately after (1.2) on [page 226](https://web.math.princeton.edu/~pds/papers/coleul/paper.pdf#page=2) they ask whether the threshold can be uniform, suggesting 100 as a possibility. [Kotrbčík et al., §5](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=18) ask this again.
 
 **Answer.** No absolute threshold works. Even requiring every vertex degree to be divisible by six, one can prescribe any width of at least three and any chromatic number of at least five simultaneously, in every sufficiently large genus. The threshold for four-colorability must grow at least logarithmically in the genus, even with a fixed bound on maximum degree.
+
+**Lean status:** full for the theorem below and the negative answer, with only the standard axioms and no assumed theorem. The upper bounds are not formalized. [Scope, definitions and modules](FORMALIZATION.md)
 
 The [upper bound](UPPER.md) gives a sufficient width of $`9000g^3`$ in genus g and improves this to $`O(g^2\log^2(2g))`$ using general Gaussian transference estimates. The [lattice and surface lemmas](PERIODS.md) support that argument. The construction below is independent of these upper bounds. See the [verification notes](AUDIT.md).
 
@@ -120,4 +122,4 @@ Grünbaum edge coloring is a different question. Four vertex colors suffice for 
 
 See the [source and scope check](SOURCES.md) for earlier results on high-width quadrangulations and the distinction between vertex and edge coloring.
 
-The project is directed by Cinna Davis. OpenAI Codex developed the construction and the upper bound, then a second session checked the arguments and extended the construction to five and six colors. These are written proofs. No external refereeing or Lean verification has been done. If you use this work, please credit its authors and the cited ingredients, and cite [Cinna Davis](https://itsdavis.com/) and this [specific proof](https://github.com/1337isnot1337/solved-conjectures/issues/1494).
+The project is directed by Cinna Davis. OpenAI Codex developed the construction and the upper bound, then a second session checked the arguments and extended the construction to five and six colors. A later session wrote the [Lean proof](FORMALIZATION.md) of the construction. The upper bound is a written proof only. No external refereeing has been done. If you use this work, please credit its authors and the cited ingredients, and cite [Cinna Davis](https://itsdavis.com/) and this [specific proof](https://github.com/1337isnot1337/solved-conjectures/issues/1494).

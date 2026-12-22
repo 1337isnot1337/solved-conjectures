@@ -10,7 +10,7 @@ Václav Kotesovec proposed the exponential base and a numerical prefactor for Se
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 
@@ -66,4 +66,10 @@ independent pinned-kernel replay passed.
 [Asymptotic receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/line-size-sharp-asymptotic-36b13722.json).
 
 This completes the stated note. [Checked components](LEAN_PLAN.md) ·
-[Exact formalized scope](../../docs/lean-status.md#complete-erdős-607-line-size-asymptotic).
+[Exact formalized scope](../../docs/lean-checkpoints-2.md#complete-erdős-607-line-size-asymptotic).
+
+## Prove2Me submissions
+
+- [Exact growth base and prefactor](../../integrations/prove2me/missions/erdos-607-line-sizes/goal.lean) · [Lean port](../../integrations/mission-proofs/live/erdos-607-line-sizes.lean) · [@vincentmele](https://prove2.me/theorems/838c8267-33ed-5aea-a5cf-8d307000022e?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

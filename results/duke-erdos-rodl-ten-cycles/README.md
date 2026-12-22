@@ -27,7 +27,15 @@ The [script](check.py) enumerates all graphs satisfying the routing hypotheses w
 
 For the converse we adapt the [Erdős–Frankl–Rödl line construction](https://www.renyi.hu/~p_erdos/1986-17.pdf) to growing line sizes and independently sample its lines. The [incidence tests](incidence.py) check 240 digit-sphere lines, every nonempty subfamily of a small 12-line example, a three-group cut vertex and a deliberately introduced triangle. The separation proof needs one left vertex per line. Only points are duplicated. All connectors used in the heavy-point argument must lie in the selected family. Discarding the requirement of an internal witness would invalidate that step.
 
-These written proofs have author checks and an [additional project review](review.md). They have no external independent review, Lean verification or peer review. Cinna Davis directed the project. OpenAI Codex developed the proofs and tests.
+These written proofs have author checks and an [additional project review](review.md). They have no external independent review or peer review.
+
+## Lean verification
+
+Lean proves the threshold whether we round the edge count up or down. For $`0\lt\beta\le1/2`$, the [positive theorem](../../lean/Conjectures/DukeErdosRodlTenCycles.lean) gives both cycle conditions, and the [clique examples](../../lean/Conjectures/TenCycleOptimal.lean) show that the order is sharp. For $`1/2\lt\beta\lt1`$, the [bipartite examples](../../lean/Conjectures/TenCycleResult.lean) bound the number of retained edges by $`4d^2 n^{-\eta}`$ for some $`\eta>0`$ depending only on $`\beta`$.
+
+The [verification record](https://github.com/1337isnot1337/solved-conjectures/issues/1484#issuecomment-7879980249) reports strict Lean elaboration. See the [formalization notes](FORMALIZATION.md) for the sampled construction and the scope of the check.
+
+Cinna Davis directed the project. OpenAI Codex developed the proofs and tests.
 
 ## Credit and citation
 

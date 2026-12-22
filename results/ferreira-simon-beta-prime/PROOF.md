@@ -1,6 +1,6 @@
 # Ferreira–Simon's conjecture
 
-Complete proposed proof of Conjecture 1 in Ferreira and Simon, *Convolution of beta prime distribution*, [arXiv:2108.09244v2](https://arxiv.org/pdf/2108.09244), printed page 20. The source and prior-resolution audit is separate.
+Proof of Conjecture 1 in Ferreira and Simon, *Convolution of beta prime distribution*, [arXiv:2108.09244v2](https://arxiv.org/pdf/2108.09244), printed page 20. The source and prior-resolution audit is separate.
 
 ## Statement
 

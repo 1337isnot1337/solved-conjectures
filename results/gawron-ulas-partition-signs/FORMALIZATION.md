@@ -6,7 +6,7 @@
 
 ## Verification
 
-The [receipt](verification/receipt.json) records strict Lean 4.35.0 compilation, the [all-owned transitive axiom audit](verification/TargetAudit.lean), and stock-kernel replay of the exact four-module closure. The audit covers 112 declarations, including 93 theorems and 67 private declarations. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gawron-ulas-partition-signs/verification/receipt.json) records strict Lean 4.35.0 compilation, the [all-owned transitive axiom audit](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gawron-ulas-partition-signs/verification/TargetAudit.lean), and stock-kernel replay of the exact four-module closure. The audit covers 112 declarations, including 93 theorems and 67 private declarations. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
 From the repository root, with the pinned Mathlib cache installed in `lean/`:
 

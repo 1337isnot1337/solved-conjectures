@@ -39,7 +39,7 @@ The [major-index supplement](../../docs/research-results/bressoud-goulden-major-
 | --- | --- |
 | [Proof](PROOF.md) | Complete Markdown transcription of the paper, including the six-pattern table, the infinite family (Proposition 4), the remarks and the declaration of AI use. |
 | [Lean root module](../../lean/Conjectures/BressoudGoulden.lean) | Four-module development; the statement is in [Statement.lean](../../lean/Conjectures/BressoudGoulden/Statement.lean). |
-| [Verification receipt](verification/receipt.json) · [Audit source](verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
+| [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/bressoud-goulden-unimodality/verification/receipt.json) · [Audit source](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/bressoud-goulden-unimodality/verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
 
 - Paper: Y. Smara, *A counterexample to the Bressoud–Goulden unimodality conjecture*, December 3, 2026, [DOI 10.5281/zenodo.24799614](https://doi.org/10.5281/zenodo.24799614).
 - Lean development: [github.com/Krabs-dev/bressoud-goulden-lean](https://github.com/Krabs-dev/bressoud-goulden-lean), archived as [DOI 10.5281/zenodo.24799713](https://doi.org/10.5281/zenodo.24799713).
@@ -49,7 +49,7 @@ The [major-index supplement](../../docs/research-results/bressoud-goulden-major-
 
 The formal statement `BressoudGoulden.Conjecture` in [Statement.lean](../../lean/Conjectures/BressoudGoulden/Statement.lean) defines tournaments on `Fin n`, the word set $`\mathcal M(a)`$ as the distinct permutations of the sorted word, $`\mathrm{INV}_T`$ and $`\mathrm{MAJ}_T`$ as sums over the two-letter subwords, the generating polynomials in $`\mathbb N[X]`$ and unimodality. It asserts that for every $`n`$, every tournament and every $`a`$ both polynomials are unimodal. The theorem `BressoudGoulden.main : ¬ BressoudGoulden.Conjecture` refutes it. The cardinality $`1680`$ and the coefficients $`234`$, $`232`$, $`234`$ are evaluated by the Lean kernel (`decide +kernel`) on an explicit enumeration that is proved to be duplicate-free and to equal $`\mathcal M(a)`$. The theorems `BressoudGoulden.family_coeff_symm`, `BressoudGoulden.family_coeff_diff` and `BressoudGoulden.family_not_unimodal` prove Proposition 4 symbolically in $`m`$. The remarks of the paper, including the computer search, are not formalized.
 
-The repository adapts the import paths of Smara’s archived development. For the three coefficient checks, it uses his lemma `BressoudGoulden.Family.inv_eq_invPair`, which proves for every word that summing inversions over two-letter subwords gives the same count as counting the inverted pairs directly. This lemma and its supporting lemma `pair_count` now appear before the three checks in [Counterexample.lean](../../lean/Conjectures/BressoudGoulden/Counterexample.lean). Lean rewrites the original coefficient goals with that equality and evaluates the direct counts in the kernel.
+This version narrows the imports of Smara’s archived development and uses his general inversion identity for both the counterexample and the family. The [general counting lemma](../../lean/Conjectures/BressoudGoulden/Lemmas.lean), `BressoudGoulden.inv_eq_invPair`, proves for every tournament and every word that the sum over two-letter subwords equals the direct count of inverted pairs. The [coefficient checks](../../lean/Conjectures/BressoudGoulden/Counterexample.lean) use this identity before evaluating the three counts in the kernel.
 
 From the repository root, with the pinned Mathlib installed, run:
 
@@ -64,16 +64,22 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/bressoud-goulden-unimodality-check
 ```
 
-The [receipt](verification/receipt.json) records the 9 December 2026 UTC run under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All five modules compiled under `-j1 -DwarningAsError=true`. The audit covered 401 declarations, including 341 theorems, eight private declarations and all five required endpoints. It found only `propext`, `Classical.choice` and `Quot.sound`. The stock `leanchecker` replayed the entire local import closure.
+The 14 December 2026 UTC verification run for [#1309](https://github.com/1337isnot1337/solved-conjectures/pull/1309) under `leanprover/lean4:v4.35.0` and the pinned Mathlib compiled all five modules under `-j1 -DwarningAsError=true`, audited 407 declarations (including 347 theorems, 8 private declarations and all five required endpoints) with only `propext`, `Classical.choice` and `Quot.sound`, and replayed the entire local import closure with stock `leanchecker` (superseding the archived 9 December [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/bressoud-goulden-unimodality/verification/receipt.json), which audited 401 declarations before the general lemma split).
 
-After running the target verifier, the following commands reproduce the two changed modules’ strict checks at the repository-wide build limit. The coefficient module completed in 52 seconds with 4.77 GiB peak resident memory on macOS arm64.
+Both the coefficient and family modules passed the strict `-M4500` checks below. [Smara reported](https://github.com/1337isnot1337/solved-conjectures/pull/1309) a peak resident memory of 2.90 GB for the coefficient module after narrowing its imports.
 
 ```sh
 cd lean
-lake env lean -j1 -M8192 -DwarningAsError=true Conjectures/BressoudGoulden/Counterexample.lean
-lake env lean -j1 -M8192 -DwarningAsError=true Conjectures/BressoudGoulden/Family.lean
+lake env lean -j1 -M4500 -DwarningAsError=true Conjectures/BressoudGoulden/Counterexample.lean
+lake env lean -j1 -M4500 -DwarningAsError=true Conjectures/BressoudGoulden/Family.lean
 ```
 
 ## Credit
 
 The paper's declaration of generative AI use states that the counterexample was found by autonomous research agents based on OpenAI Codex (GPT-6.2), which also produced the decomposition of the proof. Claude Opus 5.5 was used for an independent computer verification, for the Lean formalization and to assist with the drafting. Claude Fable 5.2 was used for a critical review and correction of the text and the formalization, for an independent recomputation of the numerical claims, including the search of Remark 7, and for Proposition 4. No AI tool is listed as an author. If you use this result, please cite [the paper](https://doi.org/10.5281/zenodo.24799614) and credit [@Krabs-dev](https://github.com/Krabs-dev).
+
+## Prove2Me submissions
+
+- [Failure of joint unimodality](../../integrations/prove2me/missions/bressoud-goulden-unimodality/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7c/hex_76/Sol_Prove2MeBressoudGoulden_not_conjecture.lean) · [@tbxy09](https://prove2.me/submissions/ef2efeed-040f-4ed8-b9d2-a76396792856) · 2026-12-09
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

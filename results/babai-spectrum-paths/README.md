@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Brute-force checks](verify.py) · [Issue #146](https://github.com/1337isnot1337/solved-conjectures/issues/146)
 
-**Status:** Elementary written proof, checked by brute force for $`n\le 14`$. It settles Conjecture 2.1 of Johnson, Kaya and Matzke for every $`n`$. The note is unrefereed.
+**Status:** Elementary written proof, checked by brute force for $`n\le 14`$. It settles Conjecture 2.1 of Johnson, Kaya and Matzke for every $`n`$.
 
 **Lean status:** complete for every `n ≥ 2` and `1 ≤ k < n`. [`BabaiPathSpectrum.spectrum_eq_interval`](../../lean/Conjectures/BabaiPathSpectrum.lean) proves both inclusions using the actual finite graph chromatic number. The construction of every allowed value is formalized without assuming the published realization theorem. Strict source compilation, an all-owned declaration/axiom audit, and independent stock-kernel replay passed. [Local validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json). The combined repository gate and hosted validation are separate checks.
 
@@ -40,3 +40,9 @@ The theorem for general $`n`$ is proved in Lean. The Python script supplies an i
 - [`BabaiPathSpectrum.lean`](../../lean/Conjectures/BabaiPathSpectrum.lean): the complete formalization.
 - [Validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json): exact checked source/object hashes, commands, and local scope.
 - [`verify.py`](verify.py): standard-library brute-force check.
+
+## Prove2Me submissions
+
+- [Exact path spectrum for every admissible size](../../integrations/prove2me/missions/babai-spectrum-paths/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_3e/hex_73/Sol_Prove2MeBabaiPathSpectrum_spectrum_eq_interval.lean) · [@ichxorya](https://prove2.me/submissions/911f5370-b12e-4e64-b068-d083c22d62bb) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

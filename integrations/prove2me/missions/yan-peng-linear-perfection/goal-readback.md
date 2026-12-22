@@ -1,0 +1,1 @@
+For each integer r ≥ 3 and all sufficiently large t, for every r-uniform family on t vertices in which distinct edges intersect in at most one vertex, the greatest attainable value is the falling factorial of t−1 of length r divided by (t−1)ʳ. The threshold depends only on r.

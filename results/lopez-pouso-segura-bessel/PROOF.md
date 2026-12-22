@@ -1,6 +1,6 @@
 # López Pouso–Segura's Bessel-weight conjectures
 
-Research draft, 2026-11-21. Proposed complete proofs of Conjectures 2, 5,
+21 November 2026. Proofs of Conjectures 2, 5,
 and 8 in Ó. López Pouso and J. Segura, *Uniform relations between the
 Gauss–Legendre nodes and weights*, Journal of Inequalities and Applications
 2025, 40, DOI [10.1186/s13660-025-03283-w](https://doi.org/10.1186/s13660-025-03283-w).

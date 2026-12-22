@@ -2,7 +2,9 @@
 
 On 14 December 2026 the copied CI receipts below (logs, declaration inventories, coverage receipts, evidence tarballs and Lean or Python source snapshots), the loose data files no check read, the one-off receipt scripts and six unreferenced Lean modules were removed from `main`. No current check read them: the remaining `verify.yml` steps, `lean.yml` with `ProofAudit`, and the other workflows check the current sources directly. Git history keeps every file, so each link below opens the item at the last `main` commit that held it. Where a receipt names its GitHub Actions run, the run is linked too; GitHub may since have expired that run's logs and artifacts.
 
-Do not add new receipts here. Link the workflow run and record the hashes you need in the result's Markdown instead (see [`AGENTS.md`](../../AGENTS.md)). The `markdown` check rejects new non-Markdown files under `docs/verification/` and new `.log` or `.tar.gz` files elsewhere.
+Do not add new receipts here. Link the workflow run and record the hashes you need in the result's Markdown instead (see [`AGENTS.md`](../../AGENTS.md)). The `markdown` check rejects new non-Markdown files under `docs/verification/` or `results/*/verification/` and new `.log` or `.tar.gz` files elsewhere.
+
+On 15 December 2026, a follow-up cleanup moved the non-Markdown logs, declaration inventories, JSON receipts and audit snapshots under `results/*/verification/` (678 files, 7.5 MB), the retired Lean candidate-pipeline scripts/manifests/receipts (524 files, 12.1 MB), retired Frankl cyclic/span-four candidate data (33 files, 10.1 MB), and `results/erdos-tuza-rainbow-triangles/six-weights.txt` (6.2 MB) into the [`repo-archives-2026-12-15` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/repo-archives-2026-12-15). Every moved file remains downloadable with verified `SHA256SUMS` and browseable at tag `repo-archives-2026-12-15` (`7ab4f7d87840`).
 
 Still here, because a current check or integration reads them: [`ruzsa-uniform-20261213/`](ruzsa-uniform-20261213/) (step `v063` of `verify.yml` checks its source hashes against the current Lean files), [`frankl-components-44516856625/`](frankl-components-44516856625/) (linked from the Prove2Me inventory), and the few files that kept data elsewhere in the repository names. The Markdown pages in this folder also stay.
 
@@ -219,7 +221,7 @@ These downloaded, preserved, validated or pruned the receipts above, or ran once
 
 ## Unreferenced Lean modules (6)
 
-No lakefile root, `scripts/verify_lean.sh` target or `ProofAudit` reaches these modules. Only `LonelinessFiveSpeedPlaneFiber1P1789` imports one of them (`LonelinessFiveSpeedScalarMask1789`), and no document, script or data file names any of them.
+No lakefile root, `scripts/verify_lean.sh` target or `ProofAudit` reaches these modules. Only `LonelinessFiveSpeedPlaneFiber1P1789` imports one of them (`LonelinessFiveSpeedScalarMask1789`), and no document, script or data file names any of them. They are also in the [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14), with 3,089 other modules that the accepted build does not import.
 
 - [`Conjectures.LonelinessEightSpeedFiniteSound`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessEightSpeedFiniteSound.lean)
 - [`Conjectures.LonelinessEightSpeedPrimeBounds`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessEightSpeedPrimeBounds.lean)

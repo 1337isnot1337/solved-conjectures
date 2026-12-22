@@ -21,6 +21,20 @@ The two proof files are meant to be read together. Particular points that can br
 4. **No low-degree vertices may be left over.** Every node, subdivision vertex and separate output occupies a left slot in a square array. Controls occupy additional slots in control arrays. The only new vertices are fillers in the blocks. Moving the unique conflict proves necessity of every marked edge, including those at repeated control slots.
 5. **The count is simultaneous.** First fix the finite array types. Then the digit-table bound determines the constant for the control arrays. Only after that choose the square-array size. The term from the square arrays' own outputs is linear in the number of rows while available positions grow quadratically. The order adjustment preserves the nominal tree sizes. The final Hajós joins use a bounded number of graphs.
 
+## Lean proof
+
+[`Erdos1032.minimum_degree_order`](../../lean/Conjectures/Erdos1032Result.lean) proves that for some absolute $`c>0`$ and every sufficiently large $`n`$, a four-critical graph on $`n`$ vertices attains the largest minimum degree $`g(n,4)`$ and
+
+```math
+c\frac{n}{\log n}\le g(n,4)\le 112\frac{n}{\log n}.
+```
+
+The [definition `Erdos917.Critical G 3`](../../lean/Conjectures/Erdos917Edges.lean) requires chromatic number four and a three-coloring of every proper spanning subgraph. It permits isolated vertices. The positive lower bound rules them out in a maximizing graph at every sufficiently large order.
+
+`Erdos1032.construction` supplies the colorings that force a conflict and move it to each marked edge. The [passage to all large orders](../../lean/Conjectures/Erdos1032JoinLower.lean) uses Hajós joins. [`Erdos1032.degree_bound`](../../lean/Conjectures/Erdos1032UpperFinal.lean) formalizes the upper estimate from Ethan Yang's argument.
+
+The [verification report](https://github.com/1337isnot1337/solved-conjectures/issues/1495#issuecomment-7882314359) records strict Lean elaboration of all 91 project modules with warnings as errors. The reported axiom lists for the construction, degree bound, upper estimate and final theorem contain only `propext`, `Classical.choice` and `Quot.sound`.
+
 ## Reproducible finite checks
 
 Run `python3 verify.py` with assertions enabled from this directory. The [checker](verify.py) uses the standard library. The homelab run on December 11, 2026 gave these results.
@@ -30,7 +44,7 @@ Run `python3 verify.py` with assertions enabled from this directory. The [checke
 - There were 6,072 single-conflict tests, including all palette permutations, positions in two-by-two arrays of four-by-four blocks, control choices, and all surjections from four nominal positions to two through four left positions. Additional tests reuse one control at three blocks.
 - The checker inspected 276 compatible rows of three blocks with the possible exclusions and occupancies, and checks the local color choices at the return arrows.
 
-These checks cover finite pieces. They do not instantiate the very large full graph or substitute for the size and coloring arguments. There is no independent mathematical review or Lean proof of the new construction.
+These checks cover finite pieces. They do not instantiate the very large full graph or substitute for the size and coloring arguments. No independent mathematical review is claimed.
 
 ## Bounded search for prior answers
 

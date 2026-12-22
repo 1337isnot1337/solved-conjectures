@@ -43,4 +43,9 @@ the accepted package, its required endpoint audit, and its kernel replay list.
 See the [exact statements and local receipts](LEAN.md), the
 [candidate checks](../../docs/lean-candidates.md), and the
 [Lean status report](../../docs/lean-status.md).
-The result remains unrefereed and lacks independent peer review.
+
+## Prove2Me submissions
+
+- [Total dominating pairs and the common minimum size](../../integrations/prove2me/missions/graffiti-pc-318/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_d9/Sol_Prove2MeGraffiti318_conjecture_318.lean) · [@ichxorya](https://prove2.me/submissions/ec0787a5-a14d-42df-b622-3c9519cca92d) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

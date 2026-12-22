@@ -1,8 +1,8 @@
 # Path-pairable graphs, sources and proof audit
 
-Author audit, 11 December 2026. The [proof](PROOF.md) is a proposed
-resolution of asymptotic sharpness. No independent review, external
-refereeing or Lean verification is claimed.
+Author audit of the [written proof](PROOF.md), 11 December 2026, with a
+later account of the Lean proof. No independent mathematical review or
+external refereeing is claimed.
 
 ## Source and scope
 
@@ -24,7 +24,7 @@ refereeing or Lean verification is claimed.
 * The claim here is for unrestricted simple undirected graphs, at all
   sufficiently large even orders. It does not impose a product form,
   planarity, prescribed degrees or an online service rule. It gives
-  the asymptotic minimum degree parameter with relative error tending
+  the least possible maximum degree with relative error tending
   to zero. For $`f(k)`$ the relative error statement is on its logarithm.
 * This is a different quantifier from [routing almost every request in
   the directed binary cube](https://github.com/1337isnot1337/solved-conjectures/issues/1479).
@@ -89,6 +89,32 @@ pairing at this degree.
 7. The reserve is universal over those matchings, including after
    relabelling to avoid the first graph. This resolves the dependence
    of the exceptional set on all earlier routing choices.
+
+## Lean proof
+
+[`PathPair.PathPairable`](../../lean/Conjectures/PathPairDefs.lean)
+requires the same graph to route every pairing of any subset of its
+vertices. The paths may share vertices and must have disjoint edge sets.
+At even order [`PathPair.complete_iff`](../../lean/Conjectures/PathPairExtend.lean)
+proves equivalence with routing every pairing of the full vertex set.
+
+In [the final theorems](../../lean/Conjectures/PathPairResult.lean),
+`PathPair.degree_asymptotic` takes the limit along even orders.
+`PathPair.order_asymptotic` proves $`\log f(k)\sim k\log k`$ for the
+[largest even order](../../lean/Conjectures/PathPairMaximum.lean) at maximum
+degree at most $`k`$. For all sufficiently large $`k`$,
+`PathPair.realizes_degree` gives a graph at that order with maximum
+degree exactly $`k`$.
+
+Lean uses [finite price selection](https://github.com/1337isnot1337/solved-conjectures/commit/969e3ebdd0beb5ecb0a24141fc32a111cbd7be03)
+to choose integral routes in place of the linear program and rounding
+in point 5. The distance argument pairs vertices across two halves by
+Hall's theorem.
+
+The [verification report](https://github.com/1337isnot1337/solved-conjectures/issues/1541#issuecomment-7881173149)
+records strict Lean elaboration with warnings as errors for the final
+98 modules and matching sources for their 32 project dependencies.
+The earlier commit records strict checks for the first 18 routing modules.
 
 ## Finite checks
 

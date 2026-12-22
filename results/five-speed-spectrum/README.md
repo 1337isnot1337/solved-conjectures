@@ -10,7 +10,7 @@ The values below 1/5 are exactly s/(5s+1) for positive integers s. Cordella’s 
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 
@@ -58,6 +58,6 @@ remains open. See the [four-speed proof](FOUR_SPEED_GAP_LEAN.md),
 - [Geometric plane classification](PLANE_REDUCTION_LEAN.md)
 - [Pigeonhole cutoffs](PIGEONHOLE_REDUCTION_LEAN.md)
 - [`generate_plane_certificates.py`](generate_plane_certificates.py)
-- [`generate_lean_examples.py`](generate_lean_examples.py)
+- [`generate_lean_examples.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/five-speed-spectrum/generate_lean_examples.py)
 - [`cover.json`](cover.json)
 - [`sieve.cpp`](sieve.cpp)

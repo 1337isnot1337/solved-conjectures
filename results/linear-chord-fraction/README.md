@@ -12,7 +12,7 @@ For every integer $d\ge1$, every $\varepsilon\gt0$ and every prescribed girth bo
 
 [Shubham Milind Phal and Gemini](https://github.com/shubhamphal/erdos-642/blob/c5de51e822b34a7128a7620ee8d7655c32449dd3/paper/erdos_642.pdf#page=2) previously ruled out one chord per vertex and explicitly left the positive-fraction question open. We use their construction. At each attachment we make the new piece’s left side small enough that the graph assembled so far controls the induced edges on all its vertices used by a cycle of the relevant length. We can then charge the cost of cutting just one piece to the paths left by that cut.
 
-**Lean status:** None. The proof is written and self-contained. The author audit and finite checks do not constitute independent review.
+**Lean status:** complete. [`LinearChordFraction.lean`](../../lean/Conjectures/LinearChordFraction.lean) proves the theorem for every $`d`$, $`\varepsilon`$ and girth bound, using only the standard axioms. See the [formalization scope](FORMALIZATION.md). The author audit, finite checks and Lean proof do not constitute independent mathematical review.
 
 <details>
 <summary>Citation and credit</summary>

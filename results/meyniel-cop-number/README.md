@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. [`MeynielGuardedTerritory.lean`](../../lean/Conjectures/MeynielGuardedTerritory.lean) proves the integral and fractional two-turn staging bounds from the staging assumptions using only the standard axioms. The guards are modelled by confining the robber to the territory. The other results are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
 
@@ -14,4 +14,4 @@ Capacitated staging gives a cop-number bound for already guarded territories, wi
 - [Sharp obstruction for fixed stages](SHARP-STAGE-MASS-OBSTRUCTION.md)
 - [Audit and prior work](AUDIT.md)
 
-Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+Direct written self-audit only; no independent mathematical review or priority claim. The two-turn staging bounds are [proved in Lean](FORMALIZATION.md).

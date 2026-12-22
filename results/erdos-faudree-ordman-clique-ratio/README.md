@@ -39,8 +39,11 @@ edge when combining local inequalities. Choosing cliques within
 neighborhoods lets one control that overlap.
 
 This is a computer-assisted written proof in Cinna Davis's project.
-No independent review, external refereeing or Lean verification is
-claimed. The result concerns the ratio only. The problem about the
+No independent review or external refereeing is claimed.
+
+The [Lean proof](../../lean/Conjectures/ErdosFaudreeOrdmanFinal.lean) establishes the limit and the strict inequality for infinitely many orders at the endpoint. The [formalization notes](FORMALIZATION.md) describe how the certificates differ from the written proof.
+
+The result concerns the ratio only. The problem about the
 difference and the exact maximum at each finite order are separate.
 
 <details>

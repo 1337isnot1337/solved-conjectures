@@ -20,7 +20,7 @@ For $`a=1/10`$ and $`b=9/10`$, Lean checks the five supporting half-planes and t
 
 ## Verification
 
-The independent research and publication runs strictly compiled and replayed nine project modules with the pinned Lean 4.35.0 stock kernel. Both audits covered 190 declarations, including 155 theorems, 46 private declarations and all 31 required endpoints. Only the three permitted axioms occur in the closure. The receipt lists the endpoints, proof and verifier hashes, commands, and counts. [Verification receipt](verification/covering-receipt.json).
+The independent research and publication runs strictly compiled and replayed nine project modules with the pinned Lean 4.35.0 stock kernel. Both audits covered 190 declarations, including 155 theorems, 46 private declarations and all 31 required endpoints. Only the three permitted axioms occur in the closure. The receipt lists the endpoints, proof and verifier hashes, commands, and counts. [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/meylender-thalmaier-truncated-square/verification/covering-receipt.json).
 
 Run these checks from the repository root.
 

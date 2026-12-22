@@ -1,0 +1,43 @@
+{
+  "name": "Shramov’s cubic p-Jordan bound with a characteristic subgroup",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "group-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeShramovJordan.cubic_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShramovJordan",
+      "title": "Shramov’s cubic p-Jordan bound with a characteristic subgroup — definitions",
+      "file": "Definitions/Def_Prove2MeShramovJordan.lean",
+      "natural_language_statement": "A subgroup is abelian if every pair of its elements commutes in the ambient group.",
+      "source": "Constantin Shramov, The Kourovka Notebook, 21st edition, Problem 21.121(b), https://arxiv.org/abs/1401.0300",
+      "tags": [
+        "finite-groups",
+        "jordan-property",
+        "characteristic-subgroups"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e97dc4a76af5abf6f18365e2bb49fc84304b485c4effe90a48683d145372a350"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShramovJordan.cubic_bound",
+      "title": "Shramov’s cubic p-Jordan bound with a characteristic subgroup",
+      "file": "missions/shramov-kourovka-21-121b-p-jordan/goal.lean",
+      "natural_language_statement": "For each prime p and integer J ≥ 1 there is a positive C, equal to one for J = 1, with the following property. If each finite subgroup of Γ of order prime to p has an abelian subgroup of index at most J, every finite subgroup G of Γ has a characteristic abelian subgroup of order prime to p and index at most C times the cube of the p-part of ∣G∣. [Original source](https://arxiv.org/abs/1401.0300) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/shramov-kourovka-21-121b-p-jordan/REVIEW.md)",
+      "source": "Constantin Shramov, The Kourovka Notebook, 21st edition, Problem 21.121(b), https://arxiv.org/abs/1401.0300",
+      "tags": [
+        "finite-groups",
+        "jordan-property",
+        "characteristic-subgroups"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a959a60d12c09f5076806ed9dcc28d7fbffe25881eee5fdcacd8390309db00d1"
+    }
+  ]
+}

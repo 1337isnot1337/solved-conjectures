@@ -8,7 +8,7 @@ The proof treats the first and last feasible counts of the larger part in the tw
 
 [Proof](PROOF.md) · [Literature check](NOVELTY.md) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/67)
 
-**Lean status:** partial. [`HornakTwoArm.lean`](../../lean/Conjectures/HornakTwoArm.lean) proves arbitrary vertex decomposability for tripods with a positive short arm of length at most two, conditional on source tests 1 and 5. [`HornakGroupGraph.lean`](../../lean/Conjectures/HornakGroupGraph.lean) proves every positive tripod partition containing a part larger than the positive short arm from those tests; [`HornakPath.lean`](../../lean/Conjectures/HornakPath.lean) unconditionally realizes partitions with a sublist summing to that arm. [`HornakMerge.lean`](../../lean/Conjectures/HornakMerge.lean) reduces the remaining all-small case to partitions with no mergeable noncentral pair; [`HornakSmallBalance.lean`](../../lean/Conjectures/HornakSmallBalance.lean) proves the unique-largest balancing step. The general all-small case, four-arm reduction, existence constructions and combined gate remain. Strict compilation, a 958-theorem full-chain axiom audit and isolated kernel replay passed.
+**Lean status:** full. [`HornakWozniakAVD.lean`](../../lean/Conjectures/HornakWozniakAVD.lean) proves both conjectures and the existence theorem, using the earlier `Hornak*` modules, with no assumed theorem. See the [formalization scope](FORMALIZATION.md).
 
 The standard-library check compares the arithmetic tests to direct partition searches on small trees and checks the local transfer by direct bin allocation. It also checks the admissibility of instances from the explicit construction.
 

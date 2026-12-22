@@ -10,3 +10,9 @@
 - [Discovery issue #854](https://github.com/1337isnot1337/solved-conjectures/issues/854)
 
 This is Conjecture 3 of the journal article and Conjecture 2.10 of the preprint. The separate conjecture that every graph has a terminal set is not resolved. The proof does not depend on the checker or on Lean; no external review is claimed.
+
+## Prove2Me submissions
+
+- [A Cartesian product with a six-vertex maximal set and arbitrarily large factor minima](../../integrations/prove2me/missions/welton-khudairi-tuite-lower-gp-product/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_00/hex_56/Sol_Prove2MeWeltonCompleteFactorLowerGP_complete_factor_gap.lean) · [@N3thunt3r69](https://prove2.me/submissions/72d61b67-0ed2-45e6-b90f-c19b0ed8d308) · 2026-12-18
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

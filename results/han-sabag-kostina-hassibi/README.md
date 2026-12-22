@@ -8,7 +8,7 @@ The Lyapunov positivity conjecture in [arXiv:2406.17196v2](https://arxiv.org/pdf
 
 All four possible source-to-channel assignments are treated with arbitrary nonzero encoder coefficients. A symbolic calculation also gives an open interval of channel gains with the same failure. The argument refutes the full universal matrix conjecture and does not depend on a numerical optimization, a sampled parameter range, or failure of an infimum to be attained.
 
-The claim concerns the stated matrix optimization. It does not assert a separate resolution of the general communication-code stabilization problem. These notes remain unrefereed.
+The claim concerns the stated matrix optimization. It does not assert a separate resolution of the general communication-code stabilization problem.
 
 ## Files
 
@@ -21,3 +21,9 @@ The claim concerns the stated matrix optimization. It does not assert a separate
 Run `python3 verify.py` with SymPy installed. The shared Lean module checks the full matrix counterexample, all four individual assignment infima and the open-family uniform gap.
 
 Research coordination: [issue 197](https://github.com/1337isnot1337/solved-conjectures/issues/197).
+
+## Prove2Me submissions
+
+- [The actual rational encoder beats the exact infimum of all sparse encoders](../../integrations/prove2me/missions/han-sabag-kostina-hassibi/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_6f/hex_83/Sol_Prove2MeHanSabagRationalTwoModeGap_exact_rational_gap.lean) · [@sakusakushiitake](https://prove2.me/submissions/1fe114bb-cd30-4a81-9850-bf8a498ff9ae) · 2026-12-10. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

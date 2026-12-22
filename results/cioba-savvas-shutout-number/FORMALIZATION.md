@@ -38,4 +38,4 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/cioba-savvas-shutout-check
 ```
 
-The [receipt](verification/receipt.json) binds the strict build (`-j1 -DwarningAsError=true`), the all-owned axiom audit (288 declarations, 241 theorems, 54 private declarations, only `propext`, `Classical.choice`, `Quot.sound`), and independent stock kernel replay (`leanchecker`) to the exact proof source and tools. It does not certify the repository-wide gate.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cioba-savvas-shutout-number/verification/receipt.json) binds the strict build (`-j1 -DwarningAsError=true`), the all-owned axiom audit (288 declarations, 241 theorems, 54 private declarations, only `propext`, `Classical.choice`, `Quot.sound`), and independent stock kernel replay (`leanchecker`) to the exact proof source and tools. It does not certify the repository-wide gate.

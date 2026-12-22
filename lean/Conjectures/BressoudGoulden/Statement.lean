@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.Algebra.Polynomial.Coeff
+import Mathlib.Data.List.Permutation
+import Mathlib.Data.Fintype.Prod
 
 /-!
 # The Bressoud–Goulden unimodality conjecture

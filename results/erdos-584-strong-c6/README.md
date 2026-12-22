@@ -16,7 +16,13 @@ A strong subgraph needs two common neighbors for every two active vertices on ei
 
 [Read the proof](proof.md) · [Check the argument and reproduce the finite tests](audit.md) · [Research history](https://github.com/1337isnot1337/solved-conjectures/issues/1347)
 
-**Verification.** Written proof and author self-audit. No independent review, journal refereeing or Lean verification is claimed. The [Python checks](check.py) test selected calculations. The proof uses no computational assumption.
+## Lean verification
+
+[`StrongSixShift.polynomial_gap`](../../lean/Conjectures/StrongSixAsymptotic.lean) proves the stated power saving. For each fixed β in the open interval above, Lean checks that one positive η works for all sufficiently large n. The [graph construction](../../lean/Conjectures/StrongSixLift.lean) counts both vertex classes toward n and gives exactly the stated number of edges.
+
+The [cycle condition](../../lean/Conjectures/StrongSixShift.lean) applies to the retained subgraph. Every required cycle uses retained edges, and a pair of incident edges must share a four-cycle. The result leaves the optimal exponent open.
+
+The [local verification](https://github.com/1337isnot1337/solved-conjectures/issues/1347#issuecomment-7877765611) rebuilt all 17 modules, audited their declarations and replayed them with the pinned Lean kernel. The [Python checks](check.py) test selected finite calculations separately.
 
 ## Credit and citation
 

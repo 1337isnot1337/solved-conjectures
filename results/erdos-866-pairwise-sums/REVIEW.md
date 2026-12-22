@@ -8,7 +8,7 @@ The growth question at seven remains open. The [earlier work of Koch](https://do
 
 ## Mathematical checks
 
-These are author checks on the written argument. No independent review or Lean verification of these results has taken place.
+These are author checks on the written argument. No independent review of these results has taken place. A [partial Lean formalization](FORMALIZATION.md) of the reduction was added later.
 
 * **Integer range.** The two added summands are centered on the average of the second and penultimate summands. Their indices differ even in the four-summand base case. To reflect an arbitrary witness in the stability proof we use the invariant sum interval $[2,2N]$. Reflecting the whole interval $[1,2N]$ by that rule would put 1 outside the range.
 * **Parity.** The sum of three labels modulo two gives the parity of every summand in the triple construction. The triple with one exceptional label and two majority labels has parity opposite to the quartet. In the single-class construction, the substitution $2x-1$ works for both even and odd $N$, including the final label when $N$ is odd.

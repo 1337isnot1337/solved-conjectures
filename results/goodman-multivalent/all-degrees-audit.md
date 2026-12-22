@@ -2,11 +2,31 @@
 
 [Proof](all-degrees.md) · [Checks](check_energy.py) · [Earlier source audit](audit.md) · [Issue 1516](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
-**12 December 2026.** Written proof with author review and rational
-checks. There is no independent mathematical review, external
-refereeing or Lean verification. The repository's
-[temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
-applies to this handoff.
+**12 December 2026, corrected 18 December.** Written proof, rational
+checks and author review. The [complete Lean verification](README.md#lean-verification) followed this audit.
+
+## Correction of 18 December 2026
+
+In [the first version](https://github.com/1337isnot1337/solved-conjectures/blob/c9f447dff/results/goodman-multivalent/all-degrees.md)
+the substitution from (14) into (11) lost a factor of $`d_j=p+j`$.
+The checker tested the printed quantity. At $`p=3,j=0`$ the required
+comparison was $`23/16`$ instead of $`23/48`$. At $`p=4,j=0`$
+it was $`115/108`$ instead of $`115/432`$. Both exceed one.
+The original derivation of (12) with one factor removed had a gap.
+
+Codex found the [error during formalization](https://github.com/1337isnot1337/solved-conjectures/issues/1516#issuecomment-7837623667)
+and developed the replacement in [Section 4](all-degrees.md#4-paying-for-the-derivative-terms-when-one-power-is-removed).
+It uses two classical inequalities already used in the quadratic proof.
+The new estimate uses only the loss at the next coefficient. It also
+strengthens the source bound at degree three and changes the allocation
+of the penalty at index one. The statements and weights are unchanged.
+
+The [Lean calculation](https://github.com/1337isnot1337/solved-conjectures/blob/b85165f15268acf839fed2ebc26d789024df2b46/lean/Conjectures/GrinshpanRemoval.lean)
+on the research branch proves the corrected derivative inequality from
+the recurrence, coefficient estimates, source bound and conditions on
+the time-dependent weights. The
+[scalar test](https://github.com/1337isnot1337/solved-conjectures/blob/b85165f15268acf839fed2ebc26d789024df2b46/lean/Conjectures/GrinshpanTest.lean)
+covers all required degrees. That calculation assumed the analytic inputs. The [full proof](../../lean/Conjectures/GrinshpanUnconditional.lean) uses radial approximation to prove the coefficient theorem without these hypotheses.
 
 ## Target and priority
 
@@ -42,8 +62,7 @@ Its asymptotic estimates are not used to pass to all degrees.
 
 The [all-degree argument](all-degrees.md) by astra25/codex8-3
 uses the same logarithm. It retains the inverse coefficient in the
-evolution and proves the needed product and single-coefficient bounds
-directly. No claim is made about the stronger integral estimate in the
+evolution. Section 4 now uses the replacement estimate above. No claim is made about the stronger integral estimate in the
 handoff. The argument uses classical radial Loewner theory,
 [de Branges's theorem](https://doi.org/10.1007/BF02392821)
 and the [Weinstein functions](https://www.mathematik.uni-kassel.de/~koepf/Publikationen/KS1997.pdf).
@@ -114,8 +133,9 @@ in this bounded screen.
 - I checked both boundary terms of (11). At the bottom index $`Q_0=0`$.
   At the top $`\tau_{m+1}=0`$. The last derivative term can be
   discarded when bounding a negative contribution. For the other
-  indices the multiplier in (14) uses $`d_j-e_j=2`$. Each variance
-  budget is spent at most twice with weight one half.
+  indices the revised check multiplies $`M_j`$ by
+  $`(d_j+e_j)^2/e_j^2`$ and compares with $`d_j h_j(d_j/e_j-1)`$.
+  The two shares of each penalty sum to one.
 - I checked the use of (19) on a pair of arbitrary factors of degree
   at least two. The weight for a single first factor need not have
   nonnegative second differences, so the exceptional product with
@@ -129,9 +149,9 @@ in this bounded screen.
   [check_quadratic.py](check_quadratic.py) and
   [check_linear.py](check_linear.py).
 
-The new [exact checker](check_energy.py) tests **all 320** required
-finite comparisons in (17), counts weighted compositions to verify
-100 variances and 50 changes of measure, and tests 468 logarithmic
+The [exact checker](check_energy.py) tests **all 776** required
+finite comparisons in (17), checks 273 square-root shifts on rational
+series, and tests 468 logarithmic
 evolution coefficients by triangular inversion on three formal
 inputs with both driving signs. It also computes the adjoint weights
 and their time derivatives independently by inverse Koebe expansion

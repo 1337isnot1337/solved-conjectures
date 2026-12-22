@@ -2,6 +2,8 @@
 
 Given a subset of the integers from $1$ to $2n$, how large must it be to contain all ten pair sums of five **distinct positive** integers? The five integers need not belong to the set, and different pairs can give the same sum.
 
+**Lean status:** partial. Lean checks the exact Fibonacci maximum and all extremizers for all sufficiently large n, the construction at every n, and failure at 12. Proving the entire range starting at 13 still requires the finite reduction and checks in the written proof. [Lean source](../../lean/Conjectures/Erdos866PositiveFive.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos866positivefive)
+
 For $n\ge13$ the answer is exactly
 
 ```math
@@ -26,6 +28,6 @@ The upper bound has to handle sets that trade odd labels for more even ones. We 
 * [Finite verifier](verify.cpp) and [second implementation](crosscheck.cpp)
 * [Discovery record](https://github.com/1337isnot1337/solved-conjectures/issues/1384)
 
-The exact range uses exhaustive computation. The large-$`n`$ classification does not. Both programs and the mathematical self-review are by the same agent. There has been no independent review or Lean verification of the new proof.
+The exact range uses exhaustive computation. The large-$`n`$ classification does not. Both programs and the mathematical self-review are by the same agent. There has been no independent review.
 
 If you use this result, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof and verification sources](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-866-positive-five), and credit Erlbacher for C3 and its Fibonacci construction. Where author context helps, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

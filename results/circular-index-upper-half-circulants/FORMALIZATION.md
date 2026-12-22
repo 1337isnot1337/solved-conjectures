@@ -6,7 +6,7 @@ Each certificate supplies an edge-colour table and the degree of every vertex. L
 
 ## Verification
 
-Independent research and publication runs each strictly compiled and replayed 28 project modules. Each axiom audit covered 474 declarations, including 342 theorems, 85 private declarations and all 18 required endpoints. The six largest vertex tables that exceeded the package memory limit now use kernel-checked groups of sixteen vertices. [Section 7.3 receipt](verification/insertion-receipt.json) · [Earlier regular-graph receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json).
+Independent research and publication runs each strictly compiled and replayed 28 project modules. Each axiom audit covered 474 declarations, including 342 theorems, 85 private declarations and all 18 required endpoints. The six largest vertex tables that exceeded the package memory limit now use kernel-checked groups of sixteen vertices. [Section 7.3 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-upper-half-circulants/verification/insertion-receipt.json) · [Earlier regular-graph receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json).
 
 From the repository root, the original certificates and their transfer to Lean can be checked with these commands.
 

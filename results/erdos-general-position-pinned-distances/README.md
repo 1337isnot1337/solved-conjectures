@@ -34,3 +34,9 @@ Erdős also asked what happens if only circles **centered at a site** must conta
 - Under the global quadratic trapezoid bound, a sequence attaining the one-third barrier has countably many radial scales accounting for all its mass. The expected fraction of convex-hull vertices tends to zero in every growing independent sample from that sequence. Whether such a sequence exists remains open. [Radial decomposition](RADIAL-PROFILES.md) · [Hull theorem](RADIAL-SCALE-TREE.md) · [Independent review](RADIAL-PROFILES-REVIEW.md) · [Exact checks](check_radial_profiles.py)
 
 Codex developed the concentration theorem in Cinna Davis’s research session. It has an author audit and finite checks. Codex derived the earlier partial results in the WadeDavis research session, with independent internal reviews and exact checks. The thresholds are asymptotic, without Lean verification or external refereeing. [Local-capacity issue #969](https://github.com/1337isnot1337/solved-conjectures/issues/969)
+
+## Prove2Me submissions
+
+- [The mean pinned-distance gap under either general-position hypothesis](../../integrations/prove2me/missions/erdos-pinned-distance-average/goal.lean) · [Lean port](../../integrations/mission-proofs/live/erdos-pinned-distance-average.lean) · [@vincentmele](https://prove2.me/theorems/315e1a3c-ad9a-597f-a1cc-9d1b98dd2427?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Includes code adapted from hongjin-he/erdos-lean.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

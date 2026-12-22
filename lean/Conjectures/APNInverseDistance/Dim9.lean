@@ -1,0 +1,132 @@
+import Conjectures.APNInverseDistance.Certificate
+
+/-! # Finite certificate for `n = 9`
+
+Concrete model of `𝔽_{2^9}` modulo `0x211` (constant term in the low bit), with
+packed exponential and logarithm tables for the generator `X` and the packed mask of the
+criterion `Good`.  All tables and counts are checked by kernel evaluation.
+Here `ℓ = m = 77`, the rows `(1, h)` attaining it are `h ∈ [28, 332, 336]`, and each such
+row carries a forced-pair obstruction.
+-/
+
+namespace APNInverseDistance
+
+/-- The concrete model of `𝔽_{2^9}`. -/
+def data9 : Data where
+  n := 9
+  m := 529
+  ex := 14115892667700129913177707476975096686789638738236496349950955415377390675994617514732359066125442231869087639299617507580695447401535916559255580876020755245474336539911695349468740164164904274887048337349111293370590255286041210662550571504966135387225899668130841253413906005485271403063214974574096106953277761543655125036619208977096566204572375322980113895369185703661302502964964304147416482645267027060398248854912401521097058331180024827375808734595305578358236841131844958125734413648747428345221760109381081826309657361509053238339314343066381815807826425542755959251109655508531841628520678285043486899468922472807914388375053475954383722276116820029676546768719022154849029276932318001301196426958459575940369647877032547355356035659729640885738609972170143189529647742478195160732557108565506900442629007468785378768997031862905918862868369107123180211007399113816834720643681291943693967100272765801826121793231536221273559751679875867377342284151189675451809137559553292442283916664245644418870870954289751604808896692971368052255243408579294077957474543944458657257173741387974345903273381548050242829034601246455355417487265303818558105794242766157627103867680508951395148789949881390093285331431713668652906316552712201861530169746230070260611661287972270464685044102147009261943740084226452584811808063810578786282208591075150208507846287054085846450897918572364801
+  lg := 10550951667145752303828499742568900411316670622440676226389605801504957615721576527190633750900253602417970310818360492053942182405605820960888238348881380041973321893710338402423840824269633456212673003162013295618409736559428478314304246777651044399798844319439098431714853134198437189475317736095702716180303433976146862576205597009136517147995961761522031988294157647044642219345701330622568196727691302437595102419693108720605545257760158162004093909380003344434674798567720730557532938851455370232584616246823174576810625048407775536512363318281970571738363188447092087516340260181564811079065262907776322275964544123883335287818144319933889998529600439073945807217866106722989756446796822434311573859604901760143487669309728506803836355135895915301984840874567479226789532960949042166332852023290596372767757853255460638797712140266236340540860219375005643160282246073288385161728318482762376722652394891049562958119342628889207416774525626061792057778174429342180565438933839043412618731368640370004203485213195025881414205023081907020485034208881495330289679986073652770551885884533740468693431308584932256116663232117697420986459544955386671939902415993590249537493211057914552437533008795399270949851654627875608585963646950765592248072675837639234204643499063958116985446325163809886652252265834825052101402651293362695876210655196672636231526128914276095116288229880977686528
+  gm := 9524879996855701250193080344883452019561621754402617123126542341880628025641264196741117721821012964604776075393242598304854191323232583193035236988249878
+
+/-! The check is split into separately kernel-evaluated pieces so that each declaration stays
+within the package memory limit: the table checks, the rows `(1, h)` in sixteen blocks of
+`32`, and the remaining conditions. -/
+
+set_option maxHeartbeats 0 in
+theorem data9_valid : data9.valid = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_0 :
+    (List.range' (0 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_1 :
+    (List.range' (1 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_2 :
+    (List.range' (2 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_3 :
+    (List.range' (3 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_4 :
+    (List.range' (4 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_5 :
+    (List.range' (5 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_6 :
+    (List.range' (6 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_7 :
+    (List.range' (7 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_8 :
+    (List.range' (8 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_9 :
+    (List.range' (9 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_10 :
+    (List.range' (10 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_11 :
+    (List.range' (11 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_12 :
+    (List.range' (12 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_13 :
+    (List.range' (13 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_14 :
+    (List.range' (14 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+set_option maxHeartbeats 0 in
+theorem data9_rows_15 :
+    (List.range' (15 * 32) 32).all (data9.rowCert 77 [28, 332, 336]) = true := by
+  decide +kernel
+
+theorem data9_rows : data9.rowsCert 77 [28, 332, 336] = true := by
+  have hQ : data9.Q = 16 * 32 := rfl
+  unfold Data.rowsCert
+  rw [hQ]
+  refine all_range_of_chunks _ 32 16 (fun i hi => ?_)
+  interval_cases i
+  exacts [data9_rows_0, data9_rows_1, data9_rows_2, data9_rows_3, data9_rows_4, data9_rows_5, data9_rows_6, data9_rows_7, data9_rows_8, data9_rows_9, data9_rows_10, data9_rows_11, data9_rows_12, data9_rows_13, data9_rows_14, data9_rows_15]
+
+set_option maxHeartbeats 0 in
+theorem data9_check :
+    data9.certCheck 77 [28, 332, 336] 28
+      [(28, [3, 445, 447], [178, 357, 470]), (332, [3, 273, 275], [110, 138, 229]), (336, [2, 360, 363], [30, 327, 344])] = true := by
+  unfold Data.certCheck
+  rw [data9_valid, data9_rows]
+  decide +kernel
+
+/-- **Dimension 9**: `d(I, G) ≥ ℓ + 2` for every APN map `G ≠ I` on a field of order `2^9`. -/
+theorem ell_add_two_le_dist_9 {F : Type*} [Field F] [Fintype F] [DecidableEq F] [CharP F 2]
+    (hcard : Fintype.card F = 2 ^ 9) {G : F → F} (hG : IsAPN G) (hne : G ≠ fun x => x⁻¹) :
+    ell F 9 + 2 ≤ (hammingDist G (fun x : F => x⁻¹) : ℤ) :=
+  ell_add_two_le_of_certCheck (D := data9) data9_check hcard (by decide) hG hne
+
+end APNInverseDistance

@@ -13,4 +13,6 @@ The BCC case also gives the all-parameter result for the dual type-A lattice in 
 - [Supplementary finite diagnostics](verify.py)
 - [Discovery and review, issue #371](https://github.com/1337isnot1337/solved-conjectures/issues/371)
 
-The proof does not use numerical testing. Internally reviewed; not Lean-formalized or externally refereed.
+The proof does not use numerical testing. Internally reviewed; not externally refereed.
+
+**Lean status:** full. [`BeterminColdSpots.lean`](../../lean/Conjectures/BeterminColdSpots.lean) proves the theorem for both checkerboard families in every dimension at least three and every positive Gaussian scale, with only the standard axioms and no assumed theorem. See the [formalization scope](FORMALIZATION.md).

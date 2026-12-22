@@ -1,6 +1,6 @@
 # Verification of the Sidon and transversal bounds
 
-**Written proof with finite case checks.** See the [theorem and argument](PROOF.md) and [source and scope record](SOURCES.md). The result has had author checks only, with no independent mathematical review, external refereeing or Lean verification. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission. The exact density in [Erdős 757](https://www.erdosproblems.com/757) remains open.
+**Written proof with finite case checks.** See the [theorem and argument](PROOF.md) and [source and scope record](SOURCES.md). The result has had author checks only, with no independent mathematical review, external refereeing or Lean verification. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission. See the [later claim of the sharp bound](README.md).
 
 ## Self-audit, 12 December 2026
 

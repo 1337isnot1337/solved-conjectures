@@ -2,7 +2,7 @@
 
 ## Status and exact scope
 
-This is a complete candidate proof of a fully polynomial randomized approximation scheme for the Perron root of every permanental compound of a nonnegative rational matrix. It was developed on 20 November 2026 during the investigation of Minc Problem 18. Two independent internal reviews found no gap in the argument. The result is unrefereed, and the literature audit remains separate from the mathematical proof.
+This is a complete candidate proof of a fully polynomial randomized approximation scheme for the Perron root of every permanental compound of a nonnegative rational matrix. It was developed on 20 November 2026 during the investigation of Minc Problem 18. Two independent internal reviews found no gap in the argument. The literature audit is separate from the proof.
 
 The theorem covers all matrix orders, all compound degrees, reducible matrices, and matrices with zero diagonal. It is an approximation theorem. It does not give an exact polynomial-time algorithm for the permanent or for an algebraic Perron root, and it does not solve Minc's characteristic-polynomial problem.
 

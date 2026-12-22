@@ -142,19 +142,39 @@ $`1-3t\le0`$. By (4),
 
 ### Paying for the remaining shift
 
-We need $`d(u_4)\le9\delta/2`$. In the notation of Section 1 of
-the quadratic proof, $`a_4=8A^3-4A B_1+B_2`$. The integral for
-$`B_2`$ gives $`\Re B_2\ge-6\delta`$. In fact the real loss of its
-first term from $`2/3`$ is at most
+We need $`d(u_4)\le9\delta/2`$. Multiplying the reciprocal series
+in [Section 1 of the quadratic proof](quadratic.md) by $`f`$ gives
+$`a_4=a_2^3-2a_2 B_1-B_2`$. The two reciprocal coefficients satisfy
 
 ```math
- 4\int_0^1 s\int_s^1(4|1-\lambda_s|^2+|1-\lambda_r|^2)\,dr\,ds
- \le6\delta ,
+ \Re B_2\le\delta+2(1-\Re B_1).
 ```
 
-by $`1-\Re(\lambda_s^2\lambda_r)\le4|1-\lambda_s|^2+|1-\lambda_r|^2`$,
-$`s(1-s)\le1/4`$ and $`r^2/2\le1/2`$. The subtracted term has
-modulus at most $`2/3`$. Thus $`4-\Re a_4\le8(1-A^3)+6\delta\le18\delta`$.
+Indeed, for $`|\lambda|=1`$ and $`x=\Re\lambda`$,
+
+```math
+ (1-\Re\lambda)+2(1-\Re\lambda^2)-(1-\Re\lambda^3)
+ =4(1-x)(1-x^2)\ge0.
+```
+
+The first integral for $`B_2`$, including its prefactor, has
+modulus at most $`2/3`$. Thus $`\Re B_2`$ is at most
+$`2\int_0^1 s^2(1-\Re\lambda_s^3)\,ds`$. Apply the identity
+above, using $`s^2\le1`$ in the first term and $`s^2\le s`$
+in the second, to obtain the claimed estimate.
+
+If $`a_2\ge1`$, it follows that
+
+```math
+ \begin{aligned}
+ 4-\Re a_4
+ &= (a_2^2+2a_2+2)\delta-2a_2(1-\Re B_1)+\Re B_2
+ \\ &\le 11\delta .
+ \end{aligned}
+```
+
+If $`a_2\lt1`$, Bieberbach gives $`4-\Re a_4\le8\lt8\delta`$.
+Dividing by four proves the required bound in both cases.
 
 The right side of (3) contains a baseline $`\lambda W\delta/2`$.
 After extracting that baseline, the pairs with a part of size one

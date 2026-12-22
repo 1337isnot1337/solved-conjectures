@@ -127,9 +127,9 @@ That gate checked 163 project theorems, 38 required endpoints, and every module 
 python3 scripts/verify_frankl_local_candidate.py mask-domains
 ```
 
-The [candidate input](../results/frankl-generator-families/width_four_weight_candidates.json)
+The [candidate input](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/frankl-generator-families/width_four_weight_candidates.json)
 contains all 9,088 original width-four rows in their reproduced order.
-The [provenance manifest](../results/frankl-generator-families/width_four_weight_candidates_manifest.json)
+The [provenance manifest](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/frankl-generator-families/width_four_weight_candidates_manifest.json)
 records the source and input hashes.
 The independent literal replay checks actual distinct local unions at periods seven, eight and nine.
 Its 27,264 row-period checks are computational evidence; they are not a full-data Lean proof.
@@ -201,5 +201,5 @@ statement while exposing eleven finite checks. The 48-case literal pilot,
 exact word coverage, mask/certificate equivalence, injective support transport
 and cached checker also passed their hosted gates. The finite graph, rank
 and complete weight tables remain unfinished. See the
-[scope and five receipts](lean-status.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026)
+[scope and five receipts](lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026)
 and [candidate orbit data](frankl-cyclic-weight-orbits.md).

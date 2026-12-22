@@ -1,0 +1,1 @@
+For every positive integer h put q = 4ʰ, G = −q²(−2)ʰ and d = q⁴+q³+q²+q−1. In every field of characteristic two with q⁵ elements and for every nonzero b, six times the count equals q⁵−2 plus 2G if b is a cube, or q⁵−2 minus G otherwise.

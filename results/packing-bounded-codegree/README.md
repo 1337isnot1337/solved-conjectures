@@ -26,7 +26,7 @@ This answers the request to improve the degree-product terms on pp. 738–739 of
 - [Source statement, mathematical credits and search limits](SOURCES.md)
 - [Self-audit and verification receipt](REVIEW.md) and [exact checks](check.py)
 
-**Verification.** Written proof and author self-audit, with finite cross-checks. No independent review or Lean verification. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1791).
+**Lean verification.** Lean proves both the [logarithmic bound for triples](../../lean/Conjectures/TripleResult.lean) and the [quadratic bound for pairs](../../lean/Conjectures/PackingBoundedCodegree.lean). For the latter one may take $`C_t=30000\,t`$. See the [formalization notes](FORMALIZATION.md) for the differences from the written arguments and the [verification report](https://github.com/1337isnot1337/solved-conjectures/issues/1791#issuecomment-7882897652) for the checks performed. The sharpness examples remain part of the written proof.
 
 ## Credit and citation
 

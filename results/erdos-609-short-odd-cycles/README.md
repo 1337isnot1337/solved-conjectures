@@ -14,4 +14,6 @@ The extra vertex matters. At $`2^k`$ vertices one can label the vertices by all 
 
 [Written proof](PROOF.md) · [Sources and self-audit](REVIEW.md) · [Exact arithmetic checks](verify.py) · [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1371)
 
-**Verification.** No Lean formalization. The argument was developed with OpenAI Codex and self-checked. It has not received independent mathematical review or external refereeing. The finite checks test the construction and are unnecessary for the theorem.
+**Lean status:** full. [`Erdos609ShortOddCycles.lean`](../../lean/Conjectures/Erdos609ShortOddCycles.lean) proves the bound $`L(k)\le16384k^2`$ for every $`k\ge1`$, using only the standard axioms and no published result as a hypothesis. See the [formalization scope](FORMALIZATION.md).
+
+**Verification.** The argument was developed with OpenAI Codex and self-checked. It has not received independent mathematical review or external refereeing. The finite checks test the construction and are unnecessary for the theorem.

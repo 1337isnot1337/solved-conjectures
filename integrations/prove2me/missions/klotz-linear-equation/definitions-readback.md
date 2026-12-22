@@ -1,0 +1,1 @@
+For an integer coefficient vector c, a solution-free set consists of positive integers and contains no tuple, repetitions allowed, with dot product zero against c. Its harmonic sum through N adds the reciprocals of its members from 1 through N. The optimum at N is the supremum of this sum over all solution-free sets.

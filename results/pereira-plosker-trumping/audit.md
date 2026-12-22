@@ -140,6 +140,7 @@ the resulting inequalities for the ten-entry example. These finite
 checks play no role in taking limits.
 
 The written arguments were self-checked. No independent mathematical
-review of the new work, external refereeing or Lean verification.
+review of the new work or external refereeing. The main theorems have
+since been [proved in Lean](FORMALIZATION.md).
 The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 applies.

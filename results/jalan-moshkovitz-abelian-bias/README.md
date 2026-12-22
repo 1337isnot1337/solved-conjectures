@@ -2,7 +2,7 @@
 
 [Problem and claim #1599](https://github.com/1337isnot1337/solved-conjectures/issues/1599) · [Construction](construction.md) · [Encoder](encoder.md) · [Lossless graphs](lossless.md)
 
-**Verification.** Written proofs with [author checks and reproducible tests](REVIEW.md). No independent review or Lean verification. See [the precise question and prior work](sources.md).
+**Verification.** Partial Lean verification covers the constant-bias existence theorem, the $`G^n`$ corollary, the generating property, the matching logarithmic lower bound, the constructive pipeline and selected amplification lemmas ([Lean entry point](../../lean/Conjectures/JalanMoshkovitzAbelianBias.lean), [formalization scope](FORMALIZATION.md)); polynomial-time bounds, permutation-input conversion and the end-to-end $`\epsilon\to0`$ amplification remain written proofs with [author checks and reproducible tests](REVIEW.md) and no independent mathematical review. See [the precise question and prior work](sources.md).
 
 [Jalan and Moshkovitz, *Near-Optimal Cayley Expanders for Abelian Groups*, FSTTCS 2021, §1.5](https://doi.org/10.4230/LIPIcs.FSTTCS.2021.24) ask for a construction of constant-bias subsets of $G^n$ of size $O(n\log |G|)$, uniformly over finite abelian groups.
 

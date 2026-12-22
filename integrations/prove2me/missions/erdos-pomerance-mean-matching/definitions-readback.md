@@ -1,0 +1,1 @@
+For the primes up to and including n, the required length at m is the least nonnegative integer h allowing each prime to be assigned a distinct multiple of itself in (m,m+h]. The mean averages this length over m from 1 through the product of those primes.

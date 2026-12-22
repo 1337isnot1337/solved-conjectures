@@ -12,6 +12,8 @@ This answers [Lê and Qiu’s Problem 3](https://home.olemiss.edu/~leth/papers/A
 
 The proof bounds larger sets by passing to the quotient in which the last proper sumset has no period. For pairs the weak order becomes a directed graph diameter. A translation after adjoining zero lets us apply known double-loop network estimates.
 
-**Verification.** The asymptotic proof is analytic. The stronger classification uses a computer-assisted check below 4,096. Run `python3 verify.py` in this directory with the standard library. There has been no Lean verification or independent mathematical review.
+**Verification.** The asymptotic proof is analytic. The stronger classification uses a computer-assisted check below 4,096. Run `python3 verify.py` in this directory with the standard library. There has been no independent mathematical review.
+
+**Lean status:** full. [`LeQiuExactRatio.lean`](../../lean/Conjectures/LeQiuExactRatio.lean) proves the whole theorem with no assumed hypothesis, using only the standard axioms: the asymptotic, the exact maximum and its maximizers from order ten onwards, the comparison with noncyclic groups, and the orders two to nine. The finite checks run in the Lean kernel. See the [formalization scope](FORMALIZATION.md).
 
 If you use the result, please cite [Cinna Davis’s project](https://itsdavis.com/) and the [proof](PROOF.md), credit the authors, and retain credit to [Lê and Qiu](https://doi.org/10.2140/involve.2025.18.737) for the problem and the earlier authors for the diameter bounds.

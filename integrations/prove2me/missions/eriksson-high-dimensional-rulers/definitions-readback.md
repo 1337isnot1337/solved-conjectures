@@ -1,0 +1,1 @@
+A ruler consists of integer vectors in the closed cube from 0 to N in each of d coordinates. Its differences must include every integer vector with each coordinate between −N and N inclusive. The mark count is the minimum cardinality of such a ruler.

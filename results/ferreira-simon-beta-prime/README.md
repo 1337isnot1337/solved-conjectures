@@ -1,6 +1,6 @@
 # Ferreira–Simon's conjecture
 
-Complete proposed proof of Conjecture 1 in *Convolution of beta prime distribution*: for every $`a>0`$ and $`0\lt b<1/2`$,
+Proof of Conjecture 1 in *Convolution of beta prime distribution*: for every $`a>0`$ and $`0\lt b<1/2`$,
 
 ```math
 B'_{a,b}+\widetilde B'_{a,b}
@@ -30,6 +30,6 @@ It checks substitutions, convergence excesses, rising-factorial duplication, and
 
 ## Status
 
-The complete written proof passed two independent mathematical reviews. It is not Lean-formalized. The exact symbolic checker passed. The source audit found no earlier resolution of this identity in the examined material; its limits are stated in `SOURCES.md`. The research reservation and checkpoints are in [issue #200](https://github.com/1337isnot1337/solved-conjectures/issues/200).
+The complete written proof passed two independent mathematical reviews. A later [Lean proof](FORMALIZATION.md) covers the whole theorem. The exact symbolic checker passed. The source audit found no earlier resolution of this identity in the examined material; its limits are stated in `SOURCES.md`. The research reservation and checkpoints are in [issue #200](https://github.com/1337isnot1337/solved-conjectures/issues/200).
 
 The paper's complete-monotonicity equivalence and its Mills-ratio conjecture are separate previously refuted assertions. Neither is counted here, and consequences of this distribution identity are not counted separately.

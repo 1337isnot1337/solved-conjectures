@@ -1,0 +1,1 @@
+For n complex n by n matrices Aᵢ, the mixed value is the coefficient of the product of all n variables, each to the first power, in the determinant of the matrix sum ∑ᵢ xᵢ Aᵢ. The variance sum adds the squared moduli of all entries of Aᵢ−I/n over all i, with I the identity matrix.

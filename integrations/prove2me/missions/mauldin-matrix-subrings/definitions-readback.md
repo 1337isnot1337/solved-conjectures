@@ -1,0 +1,1 @@
+The spectrum consists of the Hausdorff dimensions of sets of real 2 by 2 matrices containing zero and closed under subtraction and matrix multiplication, with measurable image in the four entry coordinates. The identity matrix need not belong.

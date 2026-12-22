@@ -28,7 +28,7 @@ The hard integers have three factors. For two of them, $`xyz`$ and $`x'y'z`$, cr
 
 Join the pairs $`(x,y')`$ and $`(x',y)`$ in two copies of the same set, and color the edge by $`z`$. The two vertex sets have equal size even if the first two factors range over very different scales. Around a cycle the ratios cancel. Distinct colors ensure that the resulting equality uses distinct integers. The proof applies [Janzer's rainbow cycle theorem](https://arxiv.org/abs/2006.01062) and controls the number of possible factors near the balanced scale by maximizing the largest one.
 
-**Lean status:** none. The result has a written proof and author-side checks. There has been no independent review. The finite checks are supplementary.
+**Lean status:** partial. [`Erdos425EvenProducts.lean`](../../lean/Conjectures/Erdos425EvenProducts.lean) proves the bound for every even order at least four, using only the standard axioms. Janzer’s rainbow cycle theorem and the Naor–Verstraëte cycle bound enter as explicit hypotheses. See the [formalization scope](FORMALIZATION.md). The result has a written proof and author-side checks. There has been no independent review. The finite checks are supplementary.
 
 ## Attribution
 

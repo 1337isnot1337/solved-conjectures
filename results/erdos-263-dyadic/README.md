@@ -30,7 +30,9 @@ An arbitrary error of size comparable to $E_n/\sqrt n$ can escape both tests if 
 
 [Original question and prior work](sources.md) · [Proof checks and limitations](review.md) · [Exact arithmetic script](verify.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1377)
 
-Written proofs by OpenAI Codex for Cinna Davis's collection. The finite calculations are supplemental. No Lean formalization. No independent mathematical review.
+Written proofs by OpenAI Codex for Cinna Davis's collection. The finite calculations are supplemental. No independent mathematical review.
+
+**Lean status:** partial. The [Lean module](../../lean/Conjectures/Erdos263Dyadic.lean) proves the square-root example for every real $`c\gt 0`$; the generalizations remain written. [Formalization scope](FORMALIZATION.md).
 
 <details>
 <summary>Citation and sources</summary>

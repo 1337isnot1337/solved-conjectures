@@ -1,0 +1,43 @@
+{
+  "name": "Exact vertical triple counts for Dobbertin graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDobbertinTriples.vertical_count",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDobbertinTriples",
+      "title": "Exact vertical triple counts for Dobbertin graphs — definitions",
+      "file": "Definitions/Def_Prove2MeDobbertinTriples.lean",
+      "natural_language_statement": "The triple count uses three-element subsets of the field whose elements sum to zero and whose dth powers sum to b. Each unordered triple is counted once.",
+      "source": "Kaleyski, Conjecture 21, https://doi.org/10.1007/s12095-019-00366-6 restated after Mihaila and Thornburgh, Proposition 5.3, https://arxiv.org/pdf/2509.02280#page=22",
+      "tags": [
+        "finite-fields",
+        "sidon-sets",
+        "additive-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "59a31d6892b562b68dee2246250f56b91ade7d44020f4fb01a88d9af3c136352"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDobbertinTriples.vertical_count",
+      "title": "Exact vertical triple counts for Dobbertin graphs",
+      "file": "missions/dobbertin-exclude-multiplicities/goal.lean",
+      "natural_language_statement": "Let q = 4^h with h ≥ 1, Q = q^5 and G = −q²(−2)^h. In the field of order Q, consider the graph of the power q⁴+q³+q²+q−1. The number of unordered triples of distinct graph points summing to (0,b) for b ≠ 0 is (Q−2+2G)/6 if b is a cube and (Q−2−G)/6 otherwise. [Original source](https://doi.org/10.1007/s12095-019-00366-6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dobbertin-exclude-multiplicities/TRANSFER.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dobbertin-exclude-multiplicities/FORMALIZATION.md)",
+      "source": "Kaleyski, Conjecture 21, https://doi.org/10.1007/s12095-019-00366-6 restated after Mihaila and Thornburgh, Proposition 5.3, https://arxiv.org/pdf/2509.02280#page=22",
+      "tags": [
+        "finite-fields",
+        "sidon-sets",
+        "additive-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "835eb88ae4c2f8802cfcd534eddc0cfe53b1b927c3dc0614882f64fb6f0e5f2e"
+    }
+  ]
+}

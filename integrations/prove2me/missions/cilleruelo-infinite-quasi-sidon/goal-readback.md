@@ -1,0 +1,1 @@
+There exists a strictly increasing sequence of positive integers indexed from zero with aᵢ ≤ C(i+1)² for some natural C and every index i, such that the size of the prefix sumset divided by N² tends to one half as N tends to infinity.

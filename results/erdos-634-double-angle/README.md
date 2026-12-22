@@ -2,7 +2,9 @@
 
 **Disproof.** An isosceles triangle of sides $`(1716,1716,3003)`$ can be tiled by 5,577 congruent triangles of sides $`(16,33,28)`$. Its scale is $`13\lt14`$ in the conjecture. The construction gives infinitely many primitive tile shapes and saves a positive fraction of the proposed threshold along a sequence of them.
 
-**Lean status:** none. Written proof and [exact checks](verify.py). No independent review. [Sources and proof checks](REVIEW.md). [Tracking issue 1557](https://github.com/1337isnot1337/solved-conjectures/issues/1557).
+**Lean status:** full. The parameterized dissection gives actual Euclidean tiles with the required sides, exact counts, full coverage and disjoint interiors. It includes both examples and the limiting scale ratio 7/4, disproving the double-angle exclusion. The general Erdős 634 problem remains open. [Lean source](../../lean/Conjectures/DoubleAngleDisproof.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#doubleangledisproof)
+
+Written proof and [exact checks](verify.py). No independent review. [Sources and proof checks](REVIEW.md). [Tracking issue 1557](https://github.com/1337isnot1337/solved-conjectures/issues/1557).
 
 ## The conjecture
 
@@ -17,6 +19,8 @@ The tile has sides $`(a,b,c)`$ opposite the angles $`(\alpha,\pi-3\alpha,2\alpha
 Vico Bonfioli conjectured that there is no such tiling for positive integral $`g\le 2v`$. See [the third conjecture in the open statements of the v6 main paper](https://github.com/ElVec1o/erdos634_primes_and_N200/blob/3680042ed966dd9b1ad052950b1e971fb2236e95/paper/erdos634_v6_main.tex#L596-L599) and [the definition of the target in the v5 supplement](https://github.com/ElVec1o/erdos634_primes_and_N200/blob/3680042ed966dd9b1ad052950b1e971fb2236e95/paper/erdos634_v5_supplement.tex#L19-L27). Reflections and vertices on the interiors of other tile edges are allowed.
 
 The question concerns the specified tile and target. We do not claim that any numerical count here was previously unknown for other shapes. The full classification of counts in [Erdős Problem 634](https://www.erdosproblems.com/634) remains outside the result.
+
+**Later extension.** [Ahraz Arifuddin](https://github.com/Foundation-0/incentre-lattices/pull/136) starts from the seven-triangle dissection here and gives a construction for every $`g\ge v+2\lceil u/(v-u)\rceil`$ in this family.
 
 ## The family
 

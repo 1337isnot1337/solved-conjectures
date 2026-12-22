@@ -12,4 +12,6 @@ A single basis at each order forces long gaps at every arity up to the lower bou
 
 [Proof](PROOF.md) · [Sources and review](REVIEW.md) · [Arithmetic checks](verify.py) · [Original question, page 2](https://www.cmls.polytechnique.fr/perso/plagne/Erdos-Burr.pdf#page=2)
 
-**Lean status.** No Lean formalization. The written argument received independent review within the research team. The finite checks illustrate the construction. External refereeing remains pending.
+**Lean status:** partial. [`HHPRestrictedSumsetGaps.lean`](../../lean/Conjectures/HHPRestrictedSumsetGaps.lean) proves the lower-bound construction unconditionally, using only the standard axioms. The upper bound and the limit are proved from the published Hegyvári–Hennecart–Plagne density theorem and Theorem 1 of Gao’s unrefereed manuscript, which enter as explicit hypotheses. See the [formalization scope](FORMALIZATION.md).
+
+The written argument received independent review within the research team. The finite checks illustrate the construction. External refereeing remains pending.

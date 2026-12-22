@@ -29,6 +29,6 @@ I found no earlier theorem giving this range or establishing the unrestricted fi
 
 ## Verification
 
-Written with OpenAI Codex for Cinna Davis's solved-conjectures project. The argument is self-checked under the [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). It uses no computer search or numerical certification. There is no independent review, external refereeing or Lean verification.
+Written with OpenAI Codex for Cinna Davis's solved-conjectures project. The argument is self-checked under the [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). It uses no computer search or numerical certification. The theorem is [proved in Lean](FORMALIZATION.md). There is no independent review or external refereeing.
 
 The checks covered the discarded tail in (1), the direction of the restriction to divisors, the uniform probability estimate when a cutoff bisects a prime group, and the primitive-set bound for varying finite optimizers. For the realization they covered the order of the finite-union and cutoff limits, the strict ratio gaps between different blocks, continuity at the two endpoints of the binary expansion, and both threshold choices, including coincident thresholds. In particular the estimate for the upper density after choosing $w$ uses the already fixed coefficient at $`(v,v)`$. It does not assume that the final finite coefficient can be attained by one infinite set.

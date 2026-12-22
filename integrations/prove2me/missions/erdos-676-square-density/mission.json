@@ -1,0 +1,43 @@
+{
+  "name": "Uniform concentration of square-modulus hit counts",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSquareHitCounts.concentration",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSquareHitCounts",
+      "title": "Uniform concentration of square-modulus hit counts — definitions",
+      "file": "Definitions/Def_Prove2MeSquareHitCounts.lean",
+      "natural_language_statement": "Mass is the sum of width divided by squared base. A hit uses a quotient at least a₀ and a nonnegative remainder below the width, and the exceptional fraction counts deviations at least η times the mass among integers 1 through X.",
+      "source": "Paul Erdős, problem 3, equation (3), p. 68, https://users.renyi.hu/~p_erdos/1979-22.pdf#page=2",
+      "tags": [
+        "square-moduli",
+        "density",
+        "concentration"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e4658581aa4051dc7331b946173c3b675425984a8417da1be7c96ce595226473"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSquareHitCounts.concentration",
+      "title": "Uniform concentration of square-modulus hit counts",
+      "file": "missions/erdos-676-square-density/goal.lean",
+      "natural_language_statement": "Fix a positive integer cutoff a₀ and let X be a positive integer. For a finite set I of bases m ≥ 2 and integer widths 0 ≤ wₘ ≤ m² put M = ∑ wₘ/m² and W = ∑ wₘ. Let C(n) count the bases with n = am²+b, a ≥ a₀, 0 ≤ b < wₘ. For M ≥ 1 and 0 < η ≤ 1, the fraction of n in [1,X] with ∣C(n)−M∣ ≥ ηM is at most a constant depending only on a₀ times (log(2+M)/M + W²/(XM²))/η². [Original source](https://users.renyi.hu/~p_erdos/1979-22.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-676-square-density/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-676-square-density/audit.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos676SquareDensity.lean)",
+      "source": "Paul Erdős, problem 3, equation (3), p. 68, https://users.renyi.hu/~p_erdos/1979-22.pdf#page=2",
+      "tags": [
+        "square-moduli",
+        "density",
+        "concentration"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2294b50d1f8468a19112ec9ae0c6d9de288f074cb38841477801dc24bd126473"
+    }
+  ]
+}

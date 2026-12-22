@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. [`BergeFulkersonForest.lean`](../../lean/Conjectures/BergeFulkersonForest.lean) proves the forest criterion from the matching and switch conditions using only the standard axioms. The other results on this page are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 Four packed matchings in the doubled graph can be completed using a copy-disjoint, parity-balanced forest of alternating switches. A minimum-cost certificate for compatible rectangles and a parity test for synchronizing provisional switch colors are included. The full conjecture remains open.
 
@@ -19,3 +19,5 @@ Four packed matchings in the doubled graph can be completed using a copy-disjoin
 [Prescribed-cycle completion](CYCLE-COMPLETION.md). Prescribed cycles can be completed exactly by a common radical and prefix tests; every perfect matching of a non-3-edge-colorable graph has label span at least three.
 
 [Universal boundary replacement](UNIVERSAL-BOUNDARY.md). Exact parity-preserving extensions at arbitrary arity.
+
+[Extending two given matchings](PRESCRIBED-PAIR.md) is NP-complete even when their symmetric difference is one circuit, a proper three-edge-coloring is supplied, and girth and cyclic edge-connectivity exceed any prescribed constant. Doubling the color classes gives an unrestricted cover. The [review](PRESCRIBED-PAIR-AUDIT.md) explains the distinction and the fixed-parameter construction.

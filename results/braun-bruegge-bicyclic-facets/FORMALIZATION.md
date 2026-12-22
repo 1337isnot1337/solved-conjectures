@@ -10,7 +10,7 @@ The finite part covers all 82,037 unordered positive triples with total length f
 
 ## Verification
 
-Cinna Davis's [research proof of the global maximum](https://github.com/1337isnot1337/solved-conjectures/commit/b8cab645) supplies the graph reductions. The joint gate checks the complete source closure of both theorems and replays it with the pinned stock Lean kernel. Lean audited all 2,396 project declarations across 96 modules, including 2,043 theorems and 1,254 private declarations. All 24 required endpoints passed. [Joint receipt](verification/lean-receipt.json).
+Cinna Davis's [research proof of the global maximum](https://github.com/1337isnot1337/solved-conjectures/commit/b8cab645) supplies the graph reductions. The joint gate checks the complete source closure of both theorems and replays it with the pinned stock Lean kernel. Lean audited all 2,396 project declarations across 96 modules, including 2,043 theorems and 1,254 private declarations. All 24 required endpoints passed. [Joint receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/braun-bruegge-bicyclic-facets/verification/lean-receipt.json).
 
 From the repository root, the following command repeats the strict build, declaration audit and stock-kernel replay. It uses the repository's pinned Lean toolchain and Mathlib dependencies.
 

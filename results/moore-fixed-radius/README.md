@@ -31,4 +31,14 @@ At diameter three the [trace norm bound](diameter-three/TRACE-NORM.md) improves 
 
 These results leave open the fixed-degree problems of Bollobás, the existence of a degree-57 Moore graph of diameter two and the best exponents of the gaps.
 
-Written proofs with supplementary checks of [walk polynomials](check.py) and [excess matrices](check_even.py). No Lean formalization, independent review or external refereeing is claimed.
+Written proofs with supplementary checks of [walk polynomials](check.py) and [excess matrices](check_even.py). The written proofs have no external referee report.
+
+## Lean verification
+
+The graph statements quantify over every nonempty finite simple graph. For each fixed radius, the degree threshold works for all such graphs. The proofs derive regularity when the gap is small.
+
+* [Even girth and bipartite diameter](../../lean/Conjectures/MooreEvenFinal.lean). For h = 4, 5, 6 the logarithmic bound applies to positive gaps. At h = 5 the proof also rules out equality in the Moore bound. At [every h ≥ 7](../../lean/Conjectures/MooreEvenResult.lean) both gaps grow at least as a positive power of the degree. The [bipartition](../../lean/Conjectures/MooreGapSmall.lean) follows from the girth and small excess hypotheses.
+* [Odd girth and unrestricted diameter](../../lean/Conjectures/MooreUniformResult.lean). For each fixed k ≥ 3, one positive exponent works for both excess and defect. Garbe has priority at k = 3 and 5. The formal proof treats these within the uniform argument using a trace estimate and a higher-order expansion of the cluster centres.
+* [Diameter three](../../lean/Conjectures/MooreNormResult.lean). The defect is at least a positive constant times the four-fifths power of the degree. The proof uses [path counts](../../lean/Conjectures/MooreRouteResult.lean) and [orthogonal matrix estimates](../../lean/Conjectures/MooreRectResult.lean). The linear lower bound remains open.
+
+For h ≥ 7 the formal argument uses [doubling identities](../../lean/Conjectures/MooreDoubleResult.lean) for simultaneous rational approximations. This avoids the appeal to Roth’s theorem in the written proof. At girth ten it works on both parts of the graph together. The [trace estimate](../../lean/Conjectures/MooreKernelTrace.lean) only counts nonzero eigenvalues.

@@ -1,0 +1,41 @@
+{
+  "name": "Sharp counting and size limits for minimal distinct covers",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMinimalDistinctCovers.sharp_limits",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMinimalDistinctCovers",
+      "title": "Sharp counting and size limits for minimal distinct covers — definitions",
+      "file": "Definitions/Def_Prove2MeMinimalDistinctCovers.lean",
+      "natural_language_statement": "A system assigns either no class or one residue to each modulus in [2,x]. Valid systems cover every integer and each class has a private integer, F counts such systems and k is the supremum of their sizes.",
+      "source": "Pedro Martins, The number of minimal covering systems with distinct moduli, Question 6.7, p. 26, https://zenodo.org/records/23427851",
+      "tags": [
+        "covering-systems",
+        "asymptotics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f496be9f1c0b38fc56581ff38f06be3b5820909eb942af2a2ba3febd0627e88b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMinimalDistinctCovers.sharp_limits",
+      "title": "Sharp counting and size limits for minimal distinct covers",
+      "file": "missions/erdos-1188-covering-systems/goal.lean",
+      "natural_language_statement": "For systems of residue classes covering all integers with distinct moduli from 2 through x, require each class to cover a private integer. Let F(x) count the systems with residues and k(x) be their largest number of classes. Both log F(x)/(x log x) and k(x)/x tend to 1 − log 2. [Original source](https://zenodo.org/records/23427851) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1188-covering-systems/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1188-covering-systems/audit.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos1188CoveringSystems.lean)",
+      "source": "Pedro Martins, The number of minimal covering systems with distinct moduli, Question 6.7, p. 26, https://zenodo.org/records/23427851",
+      "tags": [
+        "covering-systems",
+        "asymptotics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "05682b1173de8a9500cb65e0b52f937bdede604370cb38a931a5e751506dbf2f"
+    }
+  ]
+}

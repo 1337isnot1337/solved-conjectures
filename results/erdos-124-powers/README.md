@@ -26,9 +26,11 @@ two partial results for the [positive-cutoff question](https://www.erdosproblems
   in [Fan's Theorem 1.6](https://arxiv.org/html/2607.14071v7).
   [Proof](two-parts.md).
 
-**What remains open.** The density theorem allows an infinite, sparse
+**Scope of these proofs.** The density theorem allows an infinite, sparse
 set of exceptions. The second theorem does not apply to a family of
 reciprocal sum below two. We do not claim the conjecture in full.
+
+**Later result.** [Erdős Ledger](https://erdosledger.com/problems/124) reports approval of [Elias’s proof](https://conjectures.io/results/1d135701-6935-4607-853d-8f4d1301e859) of cofiniteness at every fixed positive cutoff for finite families of bases $`d_i\ge3`$ with gcd one and $`\sum_i 1/(d_i-1)\ge1`$. The denominator uses the base indexed by the summation variable. The split count above and the general sequence problem below are separate questions.
 
 ## Density for general sequences
 
@@ -39,8 +41,15 @@ square of each new term is eventually at most three times the sum of the
 earlier squares plus a fixed constant. This includes Ruzsa’s doubling
 theorem and allows unbounded jumps. Under the separate bounded-gap
 assumption, a [product estimate](product.md) permits the coefficient
-to increase by $`O(1/\log n)`$. The general question remains open.
-[Sources and checks](quadratic-checks.md).
+to increase by $`O(1/\log n)`$. [Sources and checks](quadratic-checks.md).
+
+The [window theorem](window.md) proves natural density when each
+new label is at most a constant times the previous sum divided by
+its logarithm. It also allows the quadratic bound to take over at
+other steps. For a given shift, different initial sums may use
+different representations of that shift. This leads to a restriction
+on any counterexample to the [general question](https://github.com/1337isnot1337/solved-conjectures/issues/1813),
+which remains open. [Scope and checks](window-audit.md).
 
 ## How the argument works
 

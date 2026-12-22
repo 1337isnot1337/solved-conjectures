@@ -1,6 +1,6 @@
 # Mazák–Zrubák conjecture on complete graphs minus an edge
 
-Independent semantic review of the verified Steps 1–3 checkpoint.
+Independent semantic review of the verified Steps 1–3 checkpoint. It predates the [complete Lean proof](FORMALIZATION.md).
 
 The parent agent read all ten new frozen source modules and compared their definitions and endpoints with the existing recorded proof. The graph is literally the complete simple graph with the selected unordered edge deleted; arbitrary finite vertex labels are retained. Separate lemmas prove its edge count, the two degree types, and the explicit upper circular coloring. The generic terminal reduction assumes the exact vertex and edge counts, which the graph lemmas supply when the deleted endpoints are distinct.
 

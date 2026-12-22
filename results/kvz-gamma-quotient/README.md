@@ -85,3 +85,9 @@ The verifier passes 115 exact rational checks. It verifies half-integer signs, i
 The target appears in Section 3, item 11 of [Karp–Vishnyakova–Zhang](https://arxiv.org/html/2408.01755v2), published in Results in Mathematics 80 (2025), 112, DOI [10.1007/s00025-025-02431-4](https://doi.org/10.1007/s00025-025-02431-4). No earlier complete resolution was found in the inspected sources. Internal reviews are complete; outside peer review is not claimed.
 
 Coordination: [issue 97](https://github.com/1337isnot1337/solved-conjectures/issues/97).
+
+## Prove2Me submissions
+
+- [Exact positive, zero and negative cases for each minor](../../integrations/prove2me/missions/kvz-gamma-quotient/goal.lean) · [Lean port](../../integrations/mission-proofs/live/kvz-gamma-quotient.lean) · [@vincentmele](https://prove2.me/theorems/09092e83-9f84-5cb9-b113-8d1525d1ccc8?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

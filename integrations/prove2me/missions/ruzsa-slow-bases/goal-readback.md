@@ -1,0 +1,1 @@
+For every real α with 0 < α ≤ 1 there are a set A of positive integers and constants c,C > 0 such that for every sufficiently large integer n the count is at least c times the scale and at most C times the scale.

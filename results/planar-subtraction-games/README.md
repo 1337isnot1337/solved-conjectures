@@ -4,4 +4,10 @@ A player faces two heaps and fifteen allowed subtractions. On one positive ratio
 
 [NHLOCAL](https://github.com/NHLOCAL) contributed the construction and proof with assistance from OpenAI ChatGPT (GPT-6.2). The repository wrote an independent exposition and checker and recorded a separate mathematical review. The contributor’s archive reports a successful Lean 4.19 verification. The repository has verified the written proof and finite arithmetic. [Contributor’s submission](https://github.com/1337isnot1337/solved-conjectures/issues/997) · [Source audit and formalization provenance](AUDIT.md) · [Independent review](REVIEW.md) · [Executable checks](check_planar_game.py) · [Focused tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1027)
 
-**Lean status:** none in the repository’s audited package.
+**Lean status:** full. All 15 moves are distinct and valid. The ray has the exact power-of-two pattern, has no eventual period, and neither outcome class is semilinear. [Lean source](../../lean/Conjectures/NHLocalPlanar.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#nhlocalplanar)
+
+## Prove2Me submissions
+
+- [Binomial parity at every point of the main residue](../../integrations/prove2me/missions/planar-subtraction-games/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f3/hex_7a/Sol_Prove2MePlanarSubtraction_exact_slice.lean) · [@mrfancypants](https://prove2.me/submissions/9fd4b06a-f4be-44fa-8a28-a86ab1c717eb) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

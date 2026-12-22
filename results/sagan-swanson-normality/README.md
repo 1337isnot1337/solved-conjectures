@@ -10,7 +10,9 @@ converge to the standard normal law after centering by their actual means and di
 
 The [complete proof](PROOF.md) uses the elementary and complete homogeneous symmetric-function expressions. Each coefficient distribution is represented exactly as a sum of independent uniform marks attached to Bernoulli or geometric counts, conditioned on the total count. A direct Fourier argument controls this conditioning event and proves the normal limit. Exponential tilting proves convergence of the actual moments. The limiting variance is strictly positive and has order $`n^3`$.
 
-This is a complete unrefereed result. Independent analytic, source/model, and root mathematical audits passed. The [literature and scope record](NOVELTY.md) describes the searches and distinguishes earlier results. No earlier resolution of the exact full conjecture was found; the search does not establish exclusive priority.
+The proof is complete. Independent analytic, source/model, and root mathematical audits passed. The [literature and scope record](NOVELTY.md) describes the searches and distinguishes earlier results. No earlier resolution of the exact full conjecture was found; the search does not establish exclusive priority.
+
+**Lean status:** full. [`SaganSwansonNormality.lean`](../../lean/Conjectures/SaganSwansonNormality.lean) proves Conjecture 7.8 for all four families, defined by their recurrences, with only the standard axioms and no assumed theorem. The uniform lattice local limit in the supplement below is not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Files and verification
 

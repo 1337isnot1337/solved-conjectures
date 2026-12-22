@@ -57,7 +57,7 @@ existence of a limiting ratio is claimed.
 The starting point is [21ybv, *Hitting all large maximal cliques*](https://doi.org/10.5281/zenodo.24820859),
 created 4 December 2026, and its
 [public proof files](https://github.com/21ybv/erdos-clique-transversals/tree/50f9ec5c3e6e93190800a8d1a999897003d31e40/proofs/611).
-This unrefereed, AI-assisted preprint gives an $\Omega_c(n/\log n)$
+This AI-assisted preprint gives an $\Omega_c(n/\log n)$
 lower bound in the first question, an $\Omega_c(\sqrt{n/\log n})$
 lower bound in the second, and a negative answer to a 3-uniform
 hypergraph analogue of the first question.

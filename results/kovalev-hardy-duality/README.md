@@ -1,6 +1,6 @@
 # Kovalev's conjecture
 
-This package gives a proposed complete disproof of Conjecture 6.1 in Leonid V. Kovalev's *Hardy-type norms of matrices*, [arXiv:2607.17373v1](https://arxiv.org/abs/2607.17373), printed page 9. It constructs positive diagonal counterexamples to the conjecture's lower inequality in every matrix order at least 500001. The argument is uniform in the order; no list of finite-dimensional checks is used.
+We disprove Conjecture 6.1 in Leonid V. Kovalev's *Hardy-type norms of matrices*, [arXiv:2607.17373v1](https://arxiv.org/abs/2607.17373), printed page 9. It constructs positive diagonal counterexamples to the conjecture's lower inequality in every matrix order at least 500001. The argument is uniform in the order; no list of finite-dimensional checks is used.
 
 The conjecture proposes two inequalities between a spherical fourth-moment norm and the dual of the spherical first-moment norm. A supporting functional, with the source's normalized trace pairing, gives matrices whose dual norm is exactly one. For an input with one large singular value and many equal small singular values, conditional Jensen and the variance of a chi-square average reduce the disputed bound to two fixed one-dimensional Gaussian integrals. Classical modified-Bessel formulas and elementary rational estimates then give a strictly positive separation from the conjectured constant.
 
@@ -31,4 +31,4 @@ Both checkers use only Python's standard library and exact rational arithmetic. 
 {20430400000000000000000000000000}>0.
 ```
 
-The first independent mathematical review and the separate source/priority audit passed. The argument remains unrefereed; internal review is not journal peer review. **Lean status:** partial. Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Theorems and receipt](FORMALIZATION.md). The current audit found no earlier resolution within its documented coverage.
+The first independent mathematical review and the separate source/priority audit passed. **Lean status:** full. Lean proves the violation in every matrix order at least 500001, for the norms of the source and with no assumed theorem. [Formalization scope](FORMALIZATION.md). The current audit found no earlier resolution within its documented coverage.

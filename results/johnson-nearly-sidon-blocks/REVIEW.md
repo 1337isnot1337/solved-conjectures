@@ -1,6 +1,6 @@
 # Sources, self-audit and finite checks
 
-These arguments were developed with OpenAI Codex under Cinna Davis's direction. This is the author's self-audit on 11 December 2026. The proof is written mathematics. There has been no independent mathematical review or Lean verification.
+These arguments were developed with OpenAI Codex under Cinna Davis's direction. This is the author's self-audit on 11 December 2026. The proof is written mathematics. There has been no independent mathematical review. The construction has a partial [Lean formalization](FORMALIZATION.md).
 
 ## Which question is answered?
 

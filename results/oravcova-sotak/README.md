@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Multiple colourings and local reduction](PACKING.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #109](https://github.com/1337isnot1337/solved-conjectures/issues/109)
 
-**Status:** Written proof with machine-checkable certificates. The proof is conditional on the four loneliness-spectrum classifications of this repository ([five](../../results/five-speed-spectrum/PROOF.md), [six](../../results/six-speed-spectrum/PROOF.md), [seven](../../results/seven-speed-spectrum/PROOF.md) and [eight](../../results/eight-speed-spectrum/PROOF.md) speeds). Those classifications are themselves computer-assisted and unrefereed. The note is unrefereed.
+**Status:** Written proof with machine-checkable certificates. The proof is conditional on the four loneliness-spectrum classifications of this repository ([five](../../results/five-speed-spectrum/PROOF.md), [six](../../results/six-speed-spectrum/PROOF.md), [seven](../../results/seven-speed-spectrum/PROOF.md) and [eight](../../results/eight-speed-spectrum/PROOF.md) speeds). Those classifications are themselves computer-assisted.
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv). Proof, certificates, verifier, and result package submitted in [PR #144](https://github.com/1337isnot1337/solved-conjectures/pull/144).
 
@@ -49,3 +49,9 @@ An independent brute-force scan, [`search/bruteforce_scan.py`](search/bruteforce
 - [`certificates.json`](certificates.json): the 65 table sets with their exact $L(D)$, the 62 periodic colourings, the three shortest non-colourable intervals, the loop certificates for the families A5, A6, W2 and W3, and the base loops for the two-parameter family.
 - [`verify.py`](verify.py): standard-library checker for everything in the certificate.
 - [`search/`](search): the SAT search scripts that produced the certificates, and the brute-force scan. None of them is needed to check the proof. See [`search/NOTES.md`](search/NOTES.md).
+
+## Prove2Me submissions
+
+- [The exact conditional classification at all four sizes](../../integrations/prove2me/missions/oravcova-sotak/goal.lean) · [Lean port](../../integrations/mission-proofs/live/oravcova-sotak.lean) · [@vincentmele](https://prove2.me/theorems/d9e4cc54-2388-50a2-a04b-a50f4514dbc1?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). @aadrianvv contributed the proof and certificates.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

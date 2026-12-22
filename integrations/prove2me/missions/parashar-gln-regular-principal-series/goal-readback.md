@@ -1,0 +1,1 @@
+For every nonnegative dimension n, commutative ring, diagonal vector c and n by n matrix x, both implications hold. For every upper triangular matrix m with diagonal c, the relation B(c)x = xm implies x is upper triangular. Also, if xB(c)−B(c)x vanishes on and below the diagonal, x is upper triangular.

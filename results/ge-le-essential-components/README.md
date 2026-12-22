@@ -2,7 +2,9 @@
 
 [Research thread #1563](https://github.com/1337isnot1337/solved-conjectures/issues/1563) · [Obstruction](polynomial.md) · [Integer construction](deterministic.md) · [Vector spaces](vector.md)
 
-**Verification.** Written proofs with [author checks](REVIEW.md) and [sources](sources.md). No independent review. No Lean formalization.
+**Verification.** Written proofs with [author checks](REVIEW.md) and [sources](sources.md). No independent review.
+
+**Lean status:** partial. [`GeLeEssentialComponents.lean`](../../lean/Conjectures/GeLeEssentialComponents.lean) proves the negative answer over every finite field, in Ge and Lê’s truncated form, for every finite list of generators. The integer and vector-space constructions are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## A negative answer to Ge and Lê
 

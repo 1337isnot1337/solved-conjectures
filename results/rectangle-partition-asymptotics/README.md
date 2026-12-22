@@ -8,7 +8,7 @@ This answers the part of Gajdzica–Zakarczemny’s Remark 5.9 where the shorter
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 
@@ -23,3 +23,9 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 ## Formalization
 
 Complete Lean verification of the uniform logarithmic asymptotic for every `w ≥ h` as `h → ∞`, counting integer-sided blocks at arbitrary real positions and identifying rotations and arrangements of the same multiset. Equivalently, the count is the exponential of the explicit leading term times a factor tending to one **in the exponent**. The real-to-grid bridge, cumulative partition estimate, packing reservations, and exact leading constant are proved internally. [Exact theorem](LEAN.md) · [Verification receipt](lean-verification-receipt.json) · [Status report](../../docs/lean-status.md).
+
+## Prove2Me submissions
+
+- [The count has the sharp leading constant uniformly in width](../../integrations/prove2me/missions/rectangle-partition-asymptotics/goal.lean) · [Lean port](../../integrations/mission-proofs/live/rectangle-partition-asymptotics.lean) · [@vincentmele](https://prove2.me/theorems/8356517e-c884-51d7-993b-6034f06c805f?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

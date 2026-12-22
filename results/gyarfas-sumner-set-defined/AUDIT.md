@@ -59,9 +59,8 @@ assumption.
 
 ## Audit of the finite argument
 
-Checked 12 December 2026. This is an author-side proof check, without
-independent review or Lean. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
-covers the independent review requirement.
+The author checked the written proof on 12 December 2026, before the [Lean proof](FORMALIZATION.md) for set-defined classes. There was no independent review. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
+covered the original publication.
 
 1. **Test and initial colors.** Removing repeated coordinates works
    only after splitting by their equality partition. The remaining
@@ -180,4 +179,4 @@ The source's current PDF matched v2.
   searches, without reading every proof body.
 
 I found no previous resolution of the arbitrary set-defined case in
-these sources. This is a bounded search and the proof is unrefereed.
+these sources.

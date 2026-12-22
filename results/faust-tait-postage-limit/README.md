@@ -4,6 +4,8 @@
 
 [Faust and Tait, v1, pp. 2, 3 and 5](https://arxiv.org/pdf/2507.23627v1#page=5) take the ambient group to be $`\mathbb Z`$. Write $`F_h^+(N)`$ for the classical version with nonnegative denominations. The [preprint was withdrawn](https://arxiv.org/abs/2507.23627) for a gap in the lower-bound proof. We take the question from that version and use none of its estimates. See also [Nathanson, Sections 3, 4 and 8](https://arxiv.org/abs/2605.26425) for the classical range functions and the distinction between the two settings.
 
+The [Lean proof](../../lean/Conjectures/PostageMain.lean) establishes convergence for every fixed order at least two in both conventions. It starts from a finite basis and transfers it to larger ranges. The identities for the constants and the restricted version below use the written argument.
+
 ## The theorem
 
 For $`S=[0,1]`$ or $`\mathbb R`$, define
@@ -74,4 +76,4 @@ For instance $`\gamma\lt0.6`$ gives $`e^\gamma\lt2`$, whereas $`\pi e\gt8`$. Hen
 
 ## Status
 
-Written proof developed with OpenAI Codex under the direction of Cinna Davis. The work is tracked in [issue 1642](https://github.com/1337isnot1337/solved-conjectures/issues/1642). No independent mathematical review or formal verification has taken place.
+Written proof developed with OpenAI Codex under the direction of Cinna Davis. The work is tracked in [issue 1642](https://github.com/1337isnot1337/solved-conjectures/issues/1642). The [formal proof of Conjecture 1.5](../../docs/verification/shared-lean-20261218.md#postagemain) passed the Lean axiom audit and kernel replay. There has been no independent mathematical review.

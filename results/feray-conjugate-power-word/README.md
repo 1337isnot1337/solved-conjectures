@@ -14,3 +14,11 @@
 - [Fixed-point contribution to the sharp rate](MIXING-REDUCTION.md#the-leading-term-in-total-variation)
 - [Lean verification issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585)
 - [Discovery issue #493](https://github.com/1337isnot1337/solved-conjectures/issues/493)
+
+## Prove2Me submissions
+
+- [Total variation tends to zero for the specified word](../../integrations/prove2me/missions/feray-conjugate-power-mixing/goal.lean) · [Lean port](../../integrations/mission-proofs/live/feray-conjugate-power-mixing.lean) · [@vincentmele](https://prove2.me/theorems/f21bdbd9-4fe2-5809-8f5a-443567f89df0?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The mission concerns the specified word in random permutations.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

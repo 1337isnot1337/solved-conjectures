@@ -2,7 +2,7 @@
 
 **Scope.** The [proof](PROOF.md) constructs one two-coloring with $`L(d)=O(\log d/\log\log d)`$. This excludes every fixed positive multiple of $`\log d`$ as an infinitely-often guarantee. It does not determine the optimal rate. The earlier [set characterization](https://doi.org/10.5281/zenodo.24974745) treats a different question.
 
-**Status on December 11, 2026.** These are checks by the author of the written argument. There has been no independent mathematical review, Lean formalization or external acceptance. The [owner's December 11 instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure during the stated week.
+**Status on December 11, 2026.** These are checks by the author of the written argument. There has been no independent mathematical review or external acceptance. The main theorem has since been [proved in Lean](FORMALIZATION.md). The [owner's December 11 instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure during the stated week.
 
 ## Source and duplicate audit
 

@@ -1,6 +1,6 @@
 # Liu and Mubayi’s conjecture on jumps below 4/9
 
-**Disproof.** For ordinary densities in simple 3-uniform hypergraphs, there is a non-jump strictly between $`0.33025`$ and $`0.331`$. In addition, a nondegenerate interval inside $`(0.4,0.405)`$ and a left neighborhood of $`4/9`$ consist of non-jumps. Each conclusion contradicts the lower assertion of [Liu and Mubayi, Conjecture 1.2](https://arxiv.org/pdf/2605.13567v1#page=3).
+**Disproof.** For ordinary densities in simple 3-uniform hypergraphs, there is a non-jump strictly between $`0.33025`$ and $`0.331`$. Each of the intervals $`(0.4,0.405)`$ and $`(5/12,3/7)`$ contains a closed interval of positive length consisting entirely of non-jumps. Every density sufficiently close to $`4/9`$ from below is also a non-jump. Each conclusion contradicts the lower assertion of [Liu and Mubayi, Conjecture 1.2](https://arxiv.org/pdf/2605.13567v1#page=3).
 
 [Below one third](CHAIN.md) · [Interval proof](PROOF.md) · [Tree estimates](TREE.md) · [Cut construction](CUTS.md) · [Sources and self-audit](REVIEW.md) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
 
@@ -14,8 +14,12 @@ A jump at a density would give a uniform improvement on a smaller subgraph whene
 
 ## Scope
 
-The first non-jump for triples remains undetermined, including the question at $`2/9`$. The two short numerical windows above locate one example and a subinterval respectively. We do not claim that either entire window consists of non-jumps. Liu and Mubayi proved that $`4/9`$ is a non-jump. Combined with [Li and Liu, Theorem 1.1(iii)](https://arxiv.org/abs/2610.07049v2), the interval proof extends the known terminal interval strictly below $`4/9`$.
+The first non-jump for triples remains undetermined, including the question at $`2/9`$. The bounds above locate an example and two subintervals. They leave open the status of other densities in those ranges. Liu and Mubayi proved that $`4/9`$ is a non-jump. Combined with [Li and Liu, Theorem 1.1(iii)](https://arxiv.org/abs/2610.07049v2), the interval proof extends the known terminal interval strictly below $`4/9`$.
 
-The interval and cut proofs are written arguments with optional [cross-checks](check.py). The chain proof uses an additional exact computation. None has had independent mathematical review, external refereeing or Lean verification.
+The written interval and cut arguments have optional [cross-checks](check.py). The chain proof uses an additional exact computation. These arguments have had no independent mathematical review or external refereeing.
+
+## Lean verification
+
+[`LiuMubayiNonjump.nonjump_intervals`](../../lean/Conjectures/MubayiResult.lean) proves all four conclusions above. The Lean proof uses finite trees and cones to obtain an interval inside $`(5/12,3/7)`$, strengthening the infinite sequence from the cut construction. The [verification record](https://github.com/1337isnot1337/solved-conjectures/issues/1546#issuecomment-7880160589) reports strict Lean compilation. See the [formalization notes](FORMALIZATION.md) for the proof and its scope.
 
 If you use this construction, please cite [Cinna Davis](https://itsdavis.com/) and [the proof for triples](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/liu-mubayi-nonjump), with credit to Liu and Mubayi for the original conjecture and endpoint theorem. For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

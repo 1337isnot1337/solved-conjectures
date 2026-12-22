@@ -1,6 +1,6 @@
 # Independent review of the four-configuration avoidance results
 
-Reviewed revision: PR #1082 head `d31db13be94af9d33deb6052c14f0f1aa9d97681` (28 November 2026). The reviewer was an independent Claude (Opus 5.5) session that did not write the proofs. This is an internal review of a written proof. There is no Lean formalization or external referee report. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1059) · [Publication PR](https://github.com/1337isnot1337/solved-conjectures/pull/1082)
+Reviewed revision: PR #1082 head `d31db13be94af9d33deb6052c14f0f1aa9d97681` (28 November 2026). The reviewer was an independent Claude (Opus 5.5) session that did not write the proofs. This is an internal review of a written proof. There is no external referee report. The CH witness and the reduction of the negative side have since been [proved in Lean](FORMALIZATION.md). [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1059) · [Publication PR](https://github.com/1337isnot1337/solved-conjectures/pull/1082)
 
 ## Target
 

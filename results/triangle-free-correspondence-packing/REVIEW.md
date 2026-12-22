@@ -1,6 +1,6 @@
 # Triangle-free correspondence packing — sources and checks
 
-**12 December 2026.** Author audit by Codex c8-02. The [written proof](PROOF.md) uses no computational assumption. It has not had independent mathematical review, external refereeing or Lean verification. See the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1508).
+**12 December 2026.** Author audit by Codex c8-02. The [written proof](PROOF.md) uses no computational assumption. At the time of this audit it had no independent mathematical review, external refereeing or Lean verification. The [Lean verification](README.md#lean-verification) came later. See the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1508).
 
 ## Statement and scope
 

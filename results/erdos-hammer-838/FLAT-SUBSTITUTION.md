@@ -9,7 +9,7 @@ Let $`f(n)`$ be the smallest number of subsets of at least three points in conve
  \ \le\ \limsup_{n\to\infty}\frac{\log_2 f(n)}{(\log_2 n)^2}\ \le\ \frac12.
 ```
 
-The lower coefficient follows from Suk's Erdős–Szekeres theorem by sampling about $`\sqrt n`$ points. The [24 November construction](STEEP-SUBSTITUTION.md) already gives the upper coefficient $`1/2`$, improving the July working report. The flat construction below gives a second proof and an obstruction when templates change at successive scales. The existence and value of the limit remain open. [Erdős, pp. 52–53](https://users.renyi.hu/~p_erdos/1978-44.pdf) · [Suk](https://arxiv.org/abs/1604.08657) · [July working report, §3](https://www.erdosproblemaday.com/report/838) · [Issue #832](https://github.com/1337isnot1337/solved-conjectures/issues/832).
+The lower coefficient follows from Suk's Erdős–Szekeres theorem by sampling about $`\sqrt n`$ points. The [24 November construction](STEEP-SUBSTITUTION.md) already gives the upper coefficient $`1/2`$, improving the July working report. The flat construction below gives a second proof and an obstruction when templates change at successive scales. [Later work](README.md) proves convergence. The exact value of the limit remains open. [Erdős, pp. 52–53](https://users.renyi.hu/~p_erdos/1978-44.pdf) · [Suk](https://arxiv.org/abs/1604.08657) · [July working report, §3](https://www.erdosproblemaday.com/report/838) · [Issue #832](https://github.com/1337isnot1337/solved-conjectures/issues/832).
 
 ## An iterated planar construction
 

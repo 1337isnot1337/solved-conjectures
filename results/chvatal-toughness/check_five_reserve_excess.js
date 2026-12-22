@@ -77,3 +77,55 @@ for(let t=4;t<=6;t++)for(let rep=0;rep<50;rep++){
  A(parents.every((_,v)=>root(v)===root(0)));audits++;
 }
 console.log('Five-reserve full-width cases: '+audits+' exact four-part low-excess slot models; '+critical+' active singleton-family observations; literal Hall and connected matchings passed.');
+
+// The published low-excess package now has both the five-reserve theorem for
+// small reserves and its six-reserve strengthening. Keep the package entry
+// point used by the repository's scoped verifier; run each extension in full.
+for (const file of [
+ 'check_six_reserve_full_closure.js',
+ 'check_six_reserve_packing.js',
+ 'check_four_singleton_closure.js',
+ 'check_five_two_singleton_closure.js',
+ 'check_six_reserve_singleton_boundary.js',
+ 'check_five_one_singleton.js',
+]) require('./' + file);
+
+// Endpoint transfers in the same Chvátal package; keep the repository-wide
+// step declaration unchanged and exercise the additions from its entry point.
+require('./check_mixed_clique_separator_shores.js');
+require('./check_fractional_prescribed_paths.js');
+
+require("./check_recursive_clique_separator_shores.js");
+
+require("./check_leaf_sponsored_nonclique.js");
+
+require("./check_laminar_two_factor_transfer.js");
+
+require("./check_bypass_reserve_factor.js");
+
+require("./check_triangle_free_factor_charges.js");
+
+require("./check_alternating_factor_quotients.js");
+
+require("./check_square_splice_obstruction.js");
+
+require("./check_private_cycle_bypass.js");
+
+require("./check_independent_fibre_hamilton.js");
+
+require("./check_simplicial_singleton_lifts.js");
+
+require("./check_paired_fibre_linkage.js");
+
+require("./check_fibre_connectivity_retention.js");
+
+require("./check_mixed_module_toughness.js");
+
+require("./check_exceptional_wide_core.js");
+require("./check_distributed_path_absorption.js");
+
+require("./check_oriented_blue_capacity.js");
+
+require("./check_saturated_interface_repair.js");
+require("./check_scarce_interface_reservation.js");
+require("./check_undirected_saturated_repair.js");

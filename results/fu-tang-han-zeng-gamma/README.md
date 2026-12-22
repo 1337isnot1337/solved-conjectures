@@ -30,7 +30,7 @@ The vanishing at $`t=-1`$ for odd $`n`$ and the identity $`G_{2m}(-1)=(-1)^m\gam
 | --- | --- |
 | [Proof](PROOF.md) | Complete Markdown transcription of the paper, including the numerical tables and the description of the formalization. |
 | [Lean root module](../../lean/Conjectures/FuTangHanZengGamma.lean) | Nine-module development; the statement is in [Statement.lean](../../lean/Conjectures/FuTangHanZengGamma/Statement.lean). |
-| [Verification receipt](verification/receipt.json) · [Audit source](verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
+| [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/fu-tang-han-zeng-gamma/verification/receipt.json) · [Audit source](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/fu-tang-han-zeng-gamma/verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
 
 - Paper: Y. Smara, *Gamma-positivity of the excedance polynomial of 123-avoiding derangements*, December 3, 2026, [DOI 10.5281/zenodo.24798526](https://doi.org/10.5281/zenodo.24798526).
 - Lean development: [github.com/Krabs-dev/ftz123-gamma-lean](https://github.com/Krabs-dev/ftz123-gamma-lean), archived as [DOI 10.5281/zenodo.24798586](https://doi.org/10.5281/zenodo.24798586).
@@ -60,8 +60,14 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
-The [receipt](verification/receipt.json) records a local run on 3 December 2026 under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All ten modules (nine proof modules and the root) compiled with `-j1 -DwarningAsError=true`. The all-owned audit covered 813 declarations, 713 theorems and 7 private declarations, with the four required endpoints present. Only `propext`, `Classical.choice` and `Quot.sound` occur. The stock `leanchecker` replay of the entire local import closure passed. The receipt does not certify the repository-wide `scripts/verify_lean.sh` gate, which was not run.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/fu-tang-han-zeng-gamma/verification/receipt.json) records a local run on 3 December 2026 under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All ten modules (nine proof modules and the root) compiled with `-j1 -DwarningAsError=true`. The all-owned audit covered 813 declarations, 713 theorems and 7 private declarations, with the four required endpoints present. Only `propext`, `Classical.choice` and `Quot.sound` occur. The stock `leanchecker` replay of the entire local import closure passed. The receipt does not certify the repository-wide `scripts/verify_lean.sh` gate, which was not run.
 
 ## Credit
 
 The paper's declaration of generative AI use states that the proof was found by autonomous research agents based on OpenAI Codex (GPT-6.2). Claude Opus 5.5 was used for critical review, computer verification, the Lean formalization and drafting. Claude Fable 5.2 was used for review and correction and for an independent recomputation of the numerical data. No AI tool is listed as an author. If you use this result, please cite [the paper](https://doi.org/10.5281/zenodo.24798526) and credit [@Krabs-dev](https://github.com/Krabs-dev).
+
+## Prove2Me submissions
+
+- [Nonnegative gamma coefficients and the even central coefficient](../../integrations/prove2me/missions/fu-tang-han-zeng-gamma/goal.lean) · [Lean port](../../integrations/mission-proofs/live/fu-tang-han-zeng-gamma.lean) · [@vincentmele](https://prove2.me/theorems/feab09db-2401-5f09-bcc9-aef9d86a3130?view=graph) · 2026-12-20. Port of [Yassine Smara’s proof and formalization](https://github.com/Krabs-dev/ftz123-gamma-lean/tree/33b1d65cf5176c705d2e3869170bbc657131e54a) (@Krabs-dev).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

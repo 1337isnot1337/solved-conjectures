@@ -1,6 +1,6 @@
 # Meyniel's conjecture: capacitated two-move staging in guarded territories
 
-**Status: a finite pursuit certificate, not a resolution of Meyniel's conjecture.** Direct written audit; no independent mathematical review, formal verification or claim of priority. The single-stage-point argument is an adaptation of the classical Lu–Peng and Wagner strategies.
+**Status: a finite pursuit certificate, not a resolution of Meyniel's conjecture.** The [Lean proof](FORMALIZATION.md) covers the two-turn bounds. The written audit makes no claim of independent review or priority. The single-stage-point argument is an adaptation of the classical Lu–Peng and Wagner strategies.
 
 We use the usual visible, alternating game on a finite connected graph $`G`$: all cops place themselves, the robber places himself, and then all cops move or stay on their turn before the robber moves or stays. Meyniel's conjecture is that $`c(G)=O(\sqrt{|V(G)|})`$ for all such graphs. The shorter-time restriction below applies only after a setup and is not part of the conjecture.
 

@@ -1,0 +1,1 @@
+Write c(A) for the number of components of the spanning subgraph with edge set A, including isolated vertices. For a graph with n vertices and edge set E, the Tutte value sums (x−1)^(c(A)−c(E)) times (y−1)^(size(A)+c(A)−n) over all subsets A of E. The short-cycle fraction counts vertices lying on a cycle of length at most L and divides by n.

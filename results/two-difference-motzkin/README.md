@@ -8,7 +8,7 @@ The exact character formula for any pair in any compact abelian group, including
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 
@@ -75,8 +75,14 @@ and independent replay; see the
 [relation-basis receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/motzkin-relations-244cbd23.json).
 
 This completes the stated result, including the evaluator and explicit
-witnesses. [Exact formalized scope](../../docs/lean-status.md#complete-two-difference-motzkin-theorem).
+witnesses. [Exact formalized scope](../../docs/lean-checkpoints-1.md#complete-two-difference-motzkin-theorem).
 
 ## Supporting files
 
 - [`exact.py`](exact.py)
+
+## Prove2Me submissions
+
+- [Measure supremum equals the character supremum](../../integrations/prove2me/missions/two-difference-motzkin/goal.lean) · [Lean port](../../integrations/mission-proofs/live/two-difference-motzkin.lean) · [@vincentmele](https://prove2.me/theorems/315c41d1-0fee-57e8-9e77-8444af901fd7?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Uses modules by Formal Frontier Agents from restricted-product-duality, group-theory and complex-analysis.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -8,7 +8,7 @@ OEIS A398581: the lexicographically first triple uniquely maximizes the last den
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 
@@ -23,3 +23,9 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 ## Formalization
 
 The stated result is marked formally verified. See [the status report](../../docs/lean-status.md) for checked scope and remaining dependencies.
+
+## Prove2Me submissions
+
+- [Lexicographic optimum uniquely maximizes the final denominator](../../integrations/prove2me/missions/batista-egyptian-fractions/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_50/hex_69/Sol_Prove2MeBatistaEgyptian_batista_congruence.lean) · [@entmoot](https://prove2.me/submissions/cc408743-af2c-4ffb-b37b-f4d6a3683c05) · 2026-12-12
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

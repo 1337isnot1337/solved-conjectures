@@ -4,7 +4,7 @@
 
 **The general conjecture remains open.** Start with any of the Goddyn–Wong simultaneous accelerations of the consecutive speeds $1,\ldots,p-1$, with $p\ge3$. Adjoin any two positive integer speeds. There is a time between $1/(p+2)$ and $1/p$ at which all the speeds are at least $1/(p+2)$ from the nearest integer after multiplication by that time. The two added speeds can be arbitrarily large. A three-speed example shows the limit of this prescribed-interval method. [Proof](PROOF.md) · [Goddyn and Wong, Theorems 2.3 and 3.1](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf)
 
-Run `python3 two_additions.py`. The verifier exhausts the finite cases left by the analytic bound using rational endpoints. It also checks the three-speed obstruction. The argument is unrefereed; no priority claim is made.
+Run `python3 two_additions.py`. The verifier exhausts the finite cases left by the analytic bound using rational endpoints. It also checks the three-speed obstruction. No priority is claimed.
 
 ## Lean verification
 
@@ -24,7 +24,7 @@ at `3/8`.
 The [exact 27-module gate](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44524198858/job/135562276051)
 passed fresh strict source checks, an all-owned declaration audit including
 private declarations, and stock-kernel replay of every module.
-[Scope and endpoints](../../docs/lean-status.md#complete-unrestricted-two-speed-insertion-theorem) ·
+[Scope and endpoints](../../docs/lean-checkpoints-2.md#complete-unrestricted-two-speed-insertion-theorem) ·
 [Raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/two-insertions-exact-44524198858/receipt.json) ·
 [Verification details](../../docs/two-insertion-component-verification.md).
 
@@ -34,3 +34,15 @@ Mathlib cache, reproduce the exact component gate with:
 ```sh
 python3 scripts/verify_two_insertions_exact.py
 ```
+
+## Residue stability with a bounded majority
+
+A separate [written theorem](RESIDUE-STABILITY.md) concerns one stationary runner and $`N-1`$ positive integer speeds. After a common dilation, the model consists of initial segments in residue classes modulo $`m=o(N)`$ with least prime divisor tending to infinity. A fixed majority has height at most $`CN`$ before dilation. The theorem allows a separated set of much faster runners and $`o(N)`$ edits.
+
+If the measure of times when all runners clear $`1/N`$ strictly tends to zero, the speed set differs from the dilated initial interval by $`o(N)`$ elements. A finite consequence uses Ren's local spectrum theorem. The [audit](RESIDUE-AUDIT.md) gives the precise dependence and checks. Both notes are unformalized and outside the two-insertion verification above.
+
+## Prove2Me submissions
+
+- [Common good time for every pair of positive integer speeds](../../integrations/prove2me/missions/lonely-runner-two-insertions/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_bc/hex_d5/Sol_Prove2MeTwoLonelyRunnerInsertions_two_insertions.lean) · [@sakusakushiitake](https://prove2.me/submissions/5c6ed1a7-bb91-4c56-bf8f-460fc283ed85) · 2026-12-10. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

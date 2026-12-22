@@ -1,6 +1,6 @@
 # Sources and adversarial checks for the sharp sumset bounds
 
-Cinna Davis directed this work with OpenAI Codex. This is a self-audit on 11 December 2026. The proof is written, with finite checks. There has been no independent mathematical review, external refereeing or Lean verification.
+Cinna Davis directed this work with OpenAI Codex. I checked the written proof on 11 December 2026. The [Lean record](../../../docs/verification/shared-lean-20261218.md#sumcurvemain) gives the statements, sources and commands for all three limits. There has been no independent mathematical review or external refereeing.
 
 ## Exact scope and attribution
 

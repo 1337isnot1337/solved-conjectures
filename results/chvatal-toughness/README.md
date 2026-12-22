@@ -53,3 +53,47 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Inward branching](SEPARATOR-CORE-BRANCHING.md) gives exact branch-preserving cuts that allow cyclic outside repairs. This is a written partial theorem, not independently reviewed.
 
 [Full-width low-excess separator theorem](SEPARATOR-FIVE-RESERVE-EXCESS.md) raises the incidence-excess limit from 4t−1 to 5t−1 for t≥4 in the balanced complete-interface model. Flexible split-seat matching and the terminal-part analysis are consolidated here. No independent review or unrestricted resolution.
+
+[Six-reserve separator theorem](SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md): for integer t≥12, width q≤2t+1 and incidence excess D≤6t−1, a connected even assignment exists in the balanced complete-interface model without any terminal-size restriction. The model assumptions remain essential to this proof. [Audit](SIX-RESERVE-AUDIT.md): no independent review or Lean.
+
+[Mixed-shore Hamiltonicity and prescribed ends](MIXED-CLIQUE-SEPARATOR-SHORES.md) apply at a clique separator with complete interfaces, allowing chordal and induced-2K2-free shores to mix. [Fractional Hamilton paths with prescribed ends](FRACTIONAL-PRESCRIBED-PATHS.md) exist in every 2-tough graph of order at least three by the cited chordal theorem and the fractional transfer. The proof gives fractional feasibility. [Audit and scope](ENDPOINT-TRANSFERS-AUDIT.md).
+
+[Recursive complete-interface stitching](RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) gives Hamiltonicity at toughness two for graphs of order at least three in the recursive class, at any finite decomposition depth. It uses the same cited chordal and induced-2K2-free inputs and does not assert such separators in arbitrary tough graphs.
+
+[Incomplete root interfaces](INCOMPLETE-MIXED-SHORE-INTERFACES.md): toughness 2+d suffices when each shore vertex misses at most d vertices of its own root boundary, with the stated local path-cover charge. The unrestricted conjecture remains open.
+
+[Incomplete interfaces at every level](INCOMPLETE-INTERFACES-BRANCHING-RANK.md): for positive branching rank r, toughness 3d+3+(2d+1)(r−1) suffices in the stated recursive class. Depth alone imposes no penalty. The [internal review](ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) covers these five endpoint and stitching arguments. The full conjecture remains open.
+
+[Leaf sponsorship](LEAF-SUPPORTED-INCOMPLETE-INTERFACES.md) removes depth and branching-rank dependence under explicit conditions. [Nonclique sponsored separators](LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) also allow missing edges within the separator, with a matching-preserving closure and a branch-proportional missing-degree corollary. Written partial results only, not independently reviewed.
+
+[Prescribed forests in spanning 2-factors](LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) need no structural separator hypothesis, but the factor need not be connected. [Laminar factor transfer](LAMINAR-TWO-FACTOR-TRANSFER.md) gives the exact weighted cut test and explains why a strictly fractional subtour vector need not be a mixture of actual 2-factors. The general transfer and connectedness remain open here. Written self-audit only.
+
+[Bypass reserves for prescribed factors](BYPASS-RESERVE-FACTOR-EXTENSION.md) allow arbitrarily large prescriptions under a bounded internal path-load hypothesis, and yield explicit removal-toughness bounds. There is no assertion of connectedness or a universal bypass certificate. Written self-audit only.
+
+[Sharp 2/3 subtour cap](SHARP-SUBTOUR-FACTOR-CAP.md): every larger uniform cap permits a strictly positive subtour vector outside the 2-factor hull on arbitrarily large complete graphs. This is a vector obstruction to a proof route, not a graph counterexample.
+
+[Simultaneous matching prescriptions](COLOR-AWARE-BYPASS-RESERVES.md) use colored bypass resilience to include and exclude matchings in the same spanning 2-factor at toughness 16 under a disjoint-interior bypass hypothesis. Written partial theorem, no independent review or general resolution.
+
+[Triangle-free spanning 2-factors at toughness 20](TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) need no structural graph assumption; the factor need not be connected. [Capped-subtour transfer](CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md) gives another sufficient condition on nonuniform weights. Both use Hartvigsen's tri-blossom criterion; written self-audit only.
+
+[Alternating factor quotients](ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) bound the number of components in a minimum-component factor and bound its induced-square components. The proof uses the bridge of a unique perfect matching and preserves a given lower bound on cycle length. No full resolution or independent review.
+
+[Exact square-splice batches](SQUARE-SPLICE-BATCH-OBSTRUCTION.md) are optimized by a perfect matching in the parity quotient. A triangle-free construction of unbounded toughness rules out a universal one-batch square-elimination rule, not square-free factors or Hamiltonicity themselves. Written self-audit only.
+
+[Private-cycle bypasses](PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) give spanning factors of prescribed minimum cycle length when local short-cycle incidence is bounded. In particular bounded four-cycle incidence gives a 2-connected spanning factor of degrees two or three at the stated toughness, not a Hamilton cycle. Written self-audit only.
+
+[Independent-fibre Hamiltonicity](INDEPENDENT-FIBRE-HAMILTON.md) proves Hamiltonicity and Hamilton-connectedness under a toughness bound for independent blow-ups with every fibre of size at least two. It also separates Hamiltonicity from bounded-degree deletion of all squares. Written self-audit only.
+
+[Simplicial singleton lifts](SIMPLICIAL-SINGLETON-LIFTS.md) allow arbitrarily many independent unit fibres with clique neighborhoods in the quotient of a 4-tough blow-up. The proof gives Hamilton cycles and prescribed-endpoint spanning paths, with an explicit limit of the all-leaves tree strategy. Written self-audit only.
+
+[Paired fibre linkage](PAIRED-FIBRE-LINKAGE.md) gives disjoint spanning paths between prescribed terminal pairs under width and toughness bounds, including bounded missing joins and a separator obstruction. Written self-audit only.
+
+[Per-interface robustness](FIBRE-CONNECTIVITY-RETENTION.md) gives a quantitative vertex-connectivity retention bound after induced path deletion and a sparse-support spanning linkage theorem with per-interface, rather than per-clone global, missing-edge budgets. Written self-audit only.
+
+[Mixed-module toughness](MIXED-MODULE-TOUGHNESS.md) establishes spanning cycles and prescribed-endpoint paths for complete substitutions of path-admissible modules mixed with modules of a fixed minimum independence ratio. Written self-audit only.
+
+[Exceptional wide cores](EXCEPTIONAL-WIDE-CORE.md) use Hall's theorem on minimum-cover endpoints to absorb an arbitrary exceptional set into prescribed spanning paths under stated bounds. [Distributed path absorption](DISTRIBUTED-PATH-ABSORPTION.md) handles unboundedly many supplied detours by same-fibre block contraction, or arbitrary cross-fibre ports by two-colour Euler splicing with complete joins. Written self-audit only.
+
+[Oriented blue capacity](ORIENTED-BLUE-CAPACITY.md) handles sparse prescribed cross-fibre ports even with incomplete joins, by directing marks into bounded receiving capacities and splicing into a reserved backbone. It also supports a designated detour path within prescribed spanning linkage. Written self-audit only.
+
+[Saturated interface repair](SATURATED-INTERFACE-REPAIR.md) repairs missing joins with a high-multiplicity directed routing certificate, admits scarce types under a separate endpoint reserve and connected support condition, and constructs unoriented quotas from scaffold toughness and width. Written self-audit only; neither certificate is guaranteed in arbitrary tough graphs. [Spectral pairing extension](SPECTRAL-PAIRING-EXTENSION.md) proves the same pairing property under sparse upper mixing and a relative minimum degree bound, including a four-cycle-free class without thick joins.

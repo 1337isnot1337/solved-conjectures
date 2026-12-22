@@ -1,0 +1,1 @@
+For every integer k ≥ 4 and every finite field E of characteristic two with 2^(2k) elements, the spread has exactly 2^k+1 members. A family of subsets of E is a cyclic code with these parameters if and only if it equals that spread.

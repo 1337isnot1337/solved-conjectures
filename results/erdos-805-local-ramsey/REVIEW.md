@@ -114,7 +114,7 @@ At a type B node the independent child set has at least the required order by th
 
 The [script](check.py) tests trimming and filling with 2,025 pairs of probability vectors on a nonuniform space. It builds the full joint table of six adaptive binary signals and four binary vertices with rational masses. It conditions on a joint event involving both the signals and the vertices, tests all four children and two proper subsets, and computes divergences from projected tables. It verifies the chain rule and both information budgets numerically to tolerance $`10^{-9}`$. This checks the accounting on a finite model. The binary signals in that test use only the mean constraints of the accounting argument. They are not asserted to attain the minimax guarantee. Lemmas 1–3 and the asymptotic tree argument are proved in the text.
 
-The authorship is Cinna Davis with OpenAI Codex. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. This is a self-review, with no independent review, peer review or Lean verification.
+The authorship is Cinna Davis with OpenAI Codex. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. This is a self-review, with no independent review or peer review. Lean [verifies](README.md#verification) the upper bounds. It also verifies the statement of the lower bound, through the external proof credited there. The written argument for the lower bound is not formalized.
 
 ## Checks of the upper bound
 
@@ -139,5 +139,5 @@ Self-review covered the following potential gaps.
    integrates the cost, then tests integer rounding and halving.
    The asymptotic estimates are proved in the text.
 
-This is an unrefereed written argument. No independent review or Lean
+No independent review or Lean
 verification of this work has taken place.

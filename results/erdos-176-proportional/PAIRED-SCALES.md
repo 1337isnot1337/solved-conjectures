@@ -173,4 +173,4 @@ By (3) with $`m=k`$, for sufficiently small $`\gamma`$ the log count of words is
 
 so we may take $`c_\varepsilon=\gamma^3/8`$. A union bound gives a single assignment working even for every integer start. This proves (1).
 
-**Verification.** Written argument with author checks. No independent review or Lean verification.
+**Verification.** Lean checks the [fixed-length theorem](../../lean/Conjectures/Erdos176Proportional.lean) with a smaller positive constant. No independent review.

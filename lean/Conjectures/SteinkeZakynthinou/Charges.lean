@@ -25,7 +25,7 @@ noncomputable def drawCharge {n : ℕ} (z : Sample n) (d : Draw n) (i : Fin n) :
   classical
   exact drawWeight z d *
     ((if (localDrawCode z d).1.1 = some i then Real.log 2 / 2 else 0) +
-      1 / (n : ℝ) * ∑ j ∈ ownDepths z d i, ((4 / 3 : ℝ) ^ j)^2)
+      147 / (32768 * (n : ℝ)) * ∑ j ∈ ownDepths z d i, ((4 / 3 : ℝ) ^ j)^2)
 
 noncomputable def ownCharge {n : ℕ} (z : Sample n) (i : Fin n) : ℝ :=
   ∑ d : Draw n, drawCharge z d i
@@ -112,7 +112,7 @@ theorem shared_draw_log_le {n : ℕ} (hn : 0 < n) (T : Pool n) (s : Selector n) 
       Real.log (drawWeight (branchSample T s i true) (θ₁,p))| ≤
       (∑ j ∈ ownDepths (branchSample T s i false) (θ₀,p) i ∪
         ownDepths (branchSample T s i true) (θ₁,p) i, (4 / 3 : ℝ)^j) /
-          (32 * Real.sqrt n) := by
+          (128 * Real.sqrt n / 3) := by
   classical
   let z₀ := branchSample T s i false
   let z₁ := branchSample T s i true
@@ -130,9 +130,9 @@ theorem shared_draw_log_le {n : ℕ} (hn : 0 < n) (T : Pool n) (s : Selector n) 
       (cycleIndex n ((sampleTree n).position p)) (shared_code_anchor T s i _ _ h) j
     rwa [← draw_shift_eq (θ₀,p), ← draw_shift_eq (θ₁,p)] at hh
   have hgap (j : ℕ) (hj : j < ((sampleTree n).spans p).length) :
-      |(((sampleTree n).spans p)[j]).gap c - (((sampleTree n).spans p)[j]).gap d| ≤ 8 :=
-    ((Tree.abs_gap_sub_le_of_leaf_le _ _ _ (by norm_num : (0 : ℝ) ≤ 3)
-      (fun q => hh _))).trans (by norm_num)
+      |(((sampleTree n).spans p)[j]).gap c - (((sampleTree n).spans p)[j]).gap d| ≤ 6 :=
+    (Tree.abs_gap_sub_le_of_leaf_le _ _ _ (by norm_num : (0 : ℝ) ≤ 3)
+      (fun q => hh _)).trans (by norm_num)
   have hlog := (sampleTree n).abs_log_probability_sub_le c d hn p active hgap
     (fun j hj h₀ => gap_eq_of_no_active_window T s i θ₀ θ₁ p h j hj h₀)
   have hM : (cycleSize n : ℝ) ≠ 0 := by positivity

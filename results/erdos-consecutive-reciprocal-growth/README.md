@@ -15,10 +15,12 @@ One dense interval contributes a constant to the reciprocal sum. The proof fits 
 
 [Written proof](reciprocal-growth.md) · [Sources and verification](reciprocal-sources.md) · [Finite checker](check_reciprocal_growth.py)
 
+**Lean status:** full. [`ErdosConsecutiveReciprocalGrowth.lean`](../../lean/Conjectures/ErdosConsecutiveReciprocalGrowth.lean) constructs the sequence and proves both bounds from a weak form of Ford’s divisor estimate. [`ErdosReciprocalGrowthDivisorBound.lean`](../../lean/Conjectures/ErdosReciprocalGrowthDivisorBound.lean) proves that form by an elementary argument. Only the standard axioms are used. See the [formalization scope](FORMALIZATION.md).
+
 ## Scope and verification
 
 The optimal order remains unknown. The example has logarithmic density zero. Both questions listed in [Erdős problem 839](https://www.erdosproblems.com/839) remain open in this work.
 
-This is a written disproof with no Lean verification or independent mathematical review. Run `python3 check_reciprocal_growth.py` in this directory to check symmetric replacements, their effect on consecutive windows and small examples of extending an admissible list. The proof is independent of these computations.
+This is a written disproof with no independent mathematical review. Run `python3 check_reciprocal_growth.py` in this directory to check symmetric replacements, their effect on consecutive windows and small examples of extending an admissible list. The proof is independent of these computations.
 
 If you use this construction, please credit Cinna Davis's project and OpenAI Codex, cite [itsdavis.com](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md), and credit Erdős for the question. For author context, see Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

@@ -4,10 +4,16 @@ Run with python3 scripts/test_build_site.py. Requires the builder's Pandoc 3.x.
 """
 import json
 from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
+from build_site import catalogue_scope, SCOPE_NOTES
+from build_site import pandoc_pool, parse_markdown, source_dates
 from check_readme_verification import parse_results
+from check_site import Page, search_metadata
 
 
 def doc(name, markdown):
@@ -128,6 +134,30 @@ class StatusChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Missing Lean status page'):
             b.check_authoritative_statuses(results)
 
+    def test_priority_and_later_work_are_unranked(self):
+        b, results = self.builder()
+        slug = 'erdos-197-two-set-permutations'
+        results[slug] = Result(slug, 'Two lists', 'Combinatorics', 'none', 'Claim', scope=catalogue_scope(slug))
+        self.assertIn('earlier public proof claim', SCOPE_NOTES[results[slug].scope])
+        partial = results['frankl-generator-families']
+        partial.scope = catalogue_scope(partial.slug, partial_category='Earlier partial results')
+        self.assertNotIn('open problem', SCOPE_NOTES[partial.scope])
+        b.check_authoritative_statuses(results)
+        self.assertEqual(partial.status, 'partial')
+        self.assertEqual(results[slug].status, 'none')
+
+    def test_ledger_link_to_progressions_keeps_the_site_prefix(self):
+        with TemporaryDirectory() as tmp:
+            b = Builder(Path(tmp), 'https://example.test/custom/', 1)
+            b.build_progressions_redirect()
+            page, = b.pages
+            self.assertTrue(page['noindex'])
+            self.assertEqual(page['route'], 'results/costello-elvin-interval-limit/PROGRESSIONS/')
+            html = (Path(tmp) / page['file']).read_text()
+            target = '/custom/results/costello-elvin-interval-limit/progressions/'
+            self.assertIn(f'<meta http-equiv="refresh" content="0; url={target}">', html)
+            self.assertIn(f'href="{target}"', html)
+
     def test_landing_status_is_explicit(self):
         self.assertEqual(landing_lean_status('**Lean status:** partial. See checked scope.'), 'partial')
         self.assertEqual(landing_lean_status('pending Lean formalization'), 'none')
@@ -142,15 +172,20 @@ class RankedReadme(unittest.TestCase):
 | Problem | Lean verification status | Problem | Lean verification status |
 | --- | --- | --- | --- |
 | **1.** [A](results/a/) | ✅ | **3.** [C](results/c/) | ⬜ |
-| **1.** [B](results/b/) | 🟡 | | |
+| **2.** [B](results/b/) | 🟡 | | |
 """
 
-    def test_column_major_rank_order_with_ties_and_odd_count(self):
-        expected = [(1, "a", "✅"), (1, "b", "🟡"), (3, "c", "⬜")]
+    def test_column_major_rank_order_with_odd_count(self):
+        expected = [(1, "a", "✅"), (2, "b", "🟡"), (3, "c", "⬜")]
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
         b.documents = {"README.md": doc("README.md", self.markdown)}
         self.assertEqual(b.readme_result_entries(), expected)
         self.assertEqual(parse_results("\n" + self.markdown), expected)
+
+    def test_reject_selected_results_section(self):
+        for heading in ("## Selected results", "### Selected Results"):
+            with self.subTest(heading=heading), self.assertRaisesRegex(ValueError, "Selected results"):
+                parse_results(f"{heading}\n\n- [A](results/a/)\n\n{self.markdown}")
 
     def test_partial_guide_preserves_unranked_order_after_ranked_pairs(self):
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
@@ -183,29 +218,34 @@ class RankedReadme(unittest.TestCase):
                 + table(entries[cut:]) + "\n</details>\n")
 
     def test_visible_table_then_dropdown_in_reading_order(self):
-        ranks = [1] * 45 + list(range(46, 61))
+        ranks = list(range(1, 61))
         markdown = self.two_tables(ranks, 50)
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
         b.documents = {"README.md": doc("README.md", markdown)}
         self.assertEqual([slug for _, slug, _ in b.readme_result_entries()], [f"r{i}" for i in range(60)])
         self.assertEqual([slug for _, slug, _ in parse_results("\n" + markdown)], [f"r{i}" for i in range(60)])
-        with self.assertRaisesRegex(ValueError, "tie boundary nearest"):
+        with self.assertRaisesRegex(ValueError, "first 50 entries"):
             parse_results("\n" + self.two_tables(ranks, 52))
 
-    def test_tie_split_between_tables_fails(self):
-        markdown = self.two_tables([1] * 45 + [46] * 10 + [56, 57], 50)
-        b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
-        b.documents = {"README.md": doc("README.md", markdown)}
-        with self.assertRaisesRegex(ValueError, "split between"):
-            b.readme_result_entries()
-        with self.assertRaisesRegex(ValueError, "split between"):
-            parse_results("\n" + markdown)
+    def test_tied_rank_fails_within_and_between_tables(self):
+        for ranks in (
+            [1, 1] + list(range(3, 61)),
+            list(range(1, 51)) + [50] + list(range(52, 61)),
+        ):
+            with self.subTest(ranks=ranks):
+                markdown = self.two_tables(ranks, 50)
+                b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
+                b.documents = {"README.md": doc("README.md", markdown)}
+                with self.assertRaisesRegex(ValueError, "Invalid.* rank"):
+                    b.readme_result_entries()
+                with self.assertRaisesRegex(ValueError, "Invalid.* rank"):
+                    parse_results("\n" + markdown)
 
     def test_invalid_rank_duplicate_and_missing_pair(self):
         for markdown in [
-            self.markdown.replace("**3.**", "**2.**"),
+            self.markdown.replace("**3.**", "**4.**"),
             self.markdown.replace("results/c/", "results/a/"),
-            self.markdown.replace("**1.** [B](results/b/) | 🟡", " | "),
+            self.markdown.replace("**2.** [B](results/b/) | 🟡", " | "),
             self.markdown.replace("⬜", "Not formalized"),
         ]:
             with self.subTest(markdown=markdown):
@@ -234,6 +274,92 @@ class LinkResolution(unittest.TestCase):
                     builder.resolve_link(href + '?view=all#results', source),
                     '/collection/?view=all#results',
                 )
+
+
+class PageValidation(unittest.TestCase):
+    def test_only_plain_formulas_skip_the_normal_parser(self):
+        def formula(body):
+            return ('<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML">'
+                    f'<semantics>{body}</semantics></math>')
+
+        plain = formula('<mrow><mi>A</mi><mo>+</mo><mn>1</mn></mrow>'
+                        '<annotation encoding="application/x-tex">A+1</annotation>')
+        content = (plain + formula('<mi id="term">T</mi>') +
+                   formula('<mi href="#term">T</mi>') +
+                   formula('<a id="eq" href="missing.html">source</a>') +
+                   '<script type="application/ld+json">{"name":"Equation"}</script>'
+                   '<a href="#eq">Equation</a>')
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "index.html"
+            path.write_text(content, encoding="utf-8")
+            page = Page(path)
+        self.assertEqual(page.math_count, 4)
+        self.assertEqual(page.ids, ["term", "eq"])
+        self.assertEqual(page.links, ["#term", "missing.html", "#eq"])
+        self.assertEqual(page.json_ld, [{"name": "Equation"}])
+
+    def test_search_metadata_handles_escapes_and_other_json_layouts(self):
+        fields = {"slug": "first", "scope": "partial", "status": "none"}
+        second = dict(fields, slug="second", status="full")
+        rows = [dict(fields, search='},{"slug":"second"} π'), dict(second, search="x")]
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "search.json"
+            for data in (json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n",
+                         json.dumps(rows, indent=2)):
+                path.write_text(data, encoding="utf-8")
+                self.assertEqual(search_metadata(path), [fields, second])
+            path.write_text('[{"slug":"oops",}]\n')
+            with self.assertRaises(json.JSONDecodeError):
+                search_metadata(path)
+
+
+class BatchConversion(unittest.TestCase):
+    def test_each_document_keeps_cli_defaults_and_independent_identifiers(self):
+        # The 76-column body needs explicit column widths at the CLI default.
+        table = "| Left | Right |\n| --- | --- |\n| " + "a" * 36 + " | " + "b" * 33 + " |\n"
+        with pandoc_pool(1) as convert:
+            if convert is None:
+                self.skipTest("Pandoc built without Lua")
+            for text in ("# Égalité\n\n" + table, "# Égalité\n\n$1+2$", "", "# Égalité"):
+                expected = read_markdown([], text=text)
+                actual = parse_markdown(convert("read", text.encode()))
+                self.assertEqual(actual, expected)
+                data = json.dumps(actual)
+                html = pandoc(["--from", "json", "--to", "html5", "--mathml", "--wrap=none"], text=data)
+                self.assertEqual(convert("render", data.encode()), html)
+
+    def test_worker_fails_on_unrenderable_math(self):
+        with pandoc_pool(1) as convert:
+            if convert is None:
+                self.skipTest("Pandoc built without Lua")
+            ast = read_markdown([], text=r"$\unsupportedtestcommand{x}$")
+            with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
+                convert("render", json.dumps(ast).encode())
+
+
+class SourceDates(unittest.TestCase):
+    def test_merge_changes_need_per_file_history(self):
+        with TemporaryDirectory() as folder, patch("build_site.ROOT", Path(folder)):
+            def git(*args):
+                return subprocess.check_output(
+                    ["git", "-c", "user.name=Test", "-c", "user.email=test@example.org", *args],
+                    cwd=folder, text=True).strip()
+
+            git("init", "-q", "-b", "main")
+            for name in ("stable.md", "feature.md"):
+                (Path(folder) / name).write_text("original")
+            git("add", ".")
+            git("commit", "-qm", "initial")
+            first = git("show", "-s", "--format=%cI")
+            git("checkout", "-qb", "other")
+            (Path(folder) / "feature.md").write_text("branch")
+            git("commit", "-qam", "feature")
+            git("checkout", "-q", "main")
+            git("merge", "--no-ff", "-qm", "merge", "other")
+            dates = source_dates({"stable.md", "feature.md", "untracked.md"})
+            self.assertEqual(dates["stable.md"], first)
+            self.assertFalse(dates.get("feature.md"))
+            self.assertNotIn("untracked.md", dates)
 
 
 class MathRendering(unittest.TestCase):

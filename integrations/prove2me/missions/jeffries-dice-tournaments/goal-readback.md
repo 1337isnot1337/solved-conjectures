@@ -1,0 +1,1 @@
+Let p be a nonnegative real function on the integers supported on a finite set S and summing to one there. If the imbalance vanishes at infinitely many positive integers n, then p(z) = p(−z) for every integer z and the imbalance vanishes at every positive integer n.

@@ -3,7 +3,7 @@
 The complete finite matrix passed source compilation, separate kernel replay,
 and the transitive axiom audit in [run 44446557652](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44446557652).
 Every checked source hash matched the local proof sources. The exact receipts
-are in [plane-certificate-receipts.json](plane-certificate-receipts.json).
+are in [plane-certificate-receipts.json](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/five-speed-spectrum/plane-certificate-receipts.json).
 The full finite calculation and its geometric composition are registered in
 the accepted root. The plane theorem retains `FourSpeedGap` as an explicit
 input; this is not the full five-speed classification. See

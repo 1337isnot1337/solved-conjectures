@@ -1,0 +1,111 @@
+"""Regression checks for the narrow additive proof path."""
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import audit_lean_all_owned as audit
+import lean_delta as d
+
+
+class DeltaTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.repo = Path(tmp.name)
+        self.git("init", "-q")
+        self.write("lean/Solitaire.lean", "")
+        self.write("lean/Conjectures/Base.lean", "import Mathlib.Data.Nat.Basic\n")
+        self.write(d.IMPORTS, "import Conjectures.Base\n")
+        self.write(d.AUDIT, "let required := #[`Base.x]\n  for name in required do\n")
+        self.write(d.VERIFY, "#!/bin/bash\nmodules=(\n  Conjectures.Base\n)\n# Build proof modules\n")
+        self.git("add", ".")
+        self.git("-c", "user.name=test", "-c", "user.email=test@example.org", "commit", "-qm", "base")
+        self.added = "lean/Conjectures/Extra.lean"
+        self.write(self.added, "import Conjectures.Base\n")
+        self.replace(d.IMPORTS, "Base\n", "Base\nimport Conjectures.Extra\n")
+        self.replace(d.AUDIT, "x]", "x,\n    `Extra.y']")
+        self.replace(d.VERIFY, "Base\n", "Base\n  Conjectures.Extra\n")
+        self.files = [self.added, d.IMPORTS, d.VERIFY, d.AUDIT, "docs/test.md"]
+
+    def git(self, *args):
+        subprocess.run(["git", *args], cwd=self.repo, check=True)
+
+    def write(self, path, content):
+        target = self.repo / path
+        target.parent.mkdir(exist_ok=True, parents=True)
+        target.write_text(content)
+
+    def replace(self, path, old, new):
+        self.write(path, (self.repo / path).read_text().replace(old, new))
+
+    def select(self, event="pull_request"):
+        with patch.object(d.plan, "check_layout"):
+            return d.select(self.repo, "HEAD", self.files, event)
+
+    def test_addition_checks_transitive_imports_and_primed_names(self):
+        mode, (roots, required) = self.select()
+        self.assertEqual(mode, "delta")
+        self.assertEqual(required, ["Extra.y'"])
+        body = (self.repo / d.AUDIT).read_text().split("#[", 1)[1].split("]", 1)[0]
+        self.assertEqual(audit._names(body), ["Base.x", *required])
+        self.assertIn("`Extra.y'", audit.audit_source(roots, required, []))
+        self.assertEqual(d.cache_inputs(self.repo / "lean", roots), ["Mathlib.Data.Nat.Basic"])
+        with self.assertRaises(ValueError):
+            audit.audit_source(roots, ["Extra.y' ]"], [])
+
+    def test_primed_names_preserve_spelling_and_reject_invalid_tokens(self):
+        self.assertEqual(audit._names("`Extra.y, `Extra.y', `Extra.y''"),
+                         ["Extra.y", "Extra.y'", "Extra.y''"])
+        for body in ("`Extra.y', `Extra.y'", "`Extra'.y", "`Extra.y'x", "`Extra.y' ]"):
+            with self.subTest(body=body), self.assertRaises(ValueError):
+                audit._names(body)
+
+    def test_new_licence_text_stays_additive(self):
+        self.write("lean/LICENSE-source", "terms\n")
+        self.files.append("lean/LICENSE-source")
+        self.assertEqual(self.select()[0], "delta")
+        self.git("add", "lean/LICENSE-source")
+        self.git("-c", "user.name=test", "-c", "user.email=test@example.org",
+                 "commit", "-qm", "licence", "--", "lean/LICENSE-source")
+        self.assertEqual(self.select()[0], "full")
+
+    def test_licence_text_alone_or_elsewhere_forces_full(self):
+        for path in ("lean/LICENSE", "lean/Conjectures/LICENSE-source", "lean/LICENSE-source.toml"):
+            self.files.append(path)
+            self.assertEqual(self.select()[0], "full")
+            self.files.pop()
+
+    def test_push_manual_and_schedule_keep_full_gate(self):
+        for event in ("push", "schedule", "workflow_dispatch"):
+            self.assertEqual(self.select(event)[0], "full")
+
+    def test_existing_edit_or_config_forces_full(self):
+        for path in ("lean/Conjectures/Base.lean", "lean/lakefile.toml", "scripts/replay_lean.py"):
+            self.files.append(path)
+            self.assertEqual(self.select()[0], "full")
+            self.files.pop()
+
+    def test_audit_body_or_script_edits_force_full(self):
+        for path in (d.AUDIT, d.VERIFY, d.IMPORTS):
+            original = (self.repo / path).read_text()
+            self.write(path, original + "other code\n")
+            self.assertEqual(self.select()[0], "full")
+            self.write(path, original)
+
+    def test_missing_registration_fails_before_compilation(self):
+        self.write("lean/Conjectures/Helper.lean", "")
+        self.files.append("lean/Conjectures/Helper.lean")
+        with self.assertRaisesRegex(ValueError, "Helper"):
+            self.select()
+
+    def test_workflow_only_does_not_override_proof_change(self):
+        self.files = [".github/workflows/lean.yml"]
+        self.assertEqual(self.select()[0], "smoke")
+        self.files.append(self.added)
+        self.assertEqual(self.select()[0], "full")
+
+
+if __name__ == "__main__":
+    unittest.main()

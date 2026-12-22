@@ -6,7 +6,7 @@
 
 The subdivided edge creates a degree-two vertex in the base. A graph obtained by adding edges to one of these covers to bring its minimum degree up to three already contains the cycle from the cover. The result places no restriction on general graphs outside this construction. For the broader problem see [Ducoffe and Dumitru](https://arxiv.org/abs/2609.28594). A [working paper claiming a general solution](https://zenodo.org/records/22019344) also exists. We have not verified that claim.
 
-Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The first checks every branch of the lattice certificate. The second builds the sharp example and checks its cycle lengths directly. The proof is unrefereed and carries no priority claim.
+Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The first checks every branch of the lattice certificate. The second builds the sharp example and checks its cycle lengths directly. The authors make no priority claim.
 
 The [stretched-rail corridor result](STRETCHED-RAIL-STRIP-CYCLES.md) is a separate written partial with exact-length witnesses, outside the formalized abelian-cover theorem.
 
@@ -88,7 +88,7 @@ through a homomorphism from integer chord-count vectors. The assignment
 Its four-module closure passed the same three gates, auditing 131 project
 theorems.
 [Normalization receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) ·
-[Full scope](../../docs/lean-status.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
+[Full scope](../../docs/lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
 
 
 `ErdosGyarfasUniversalMain.lean` proves the universal theorem for every
@@ -123,3 +123,9 @@ independent pinned-kernel replay.
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
 
 The [one-deletion closure](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md) settles the final simple planar profile of the marked-free six-genuine-short conformal layout, not the full conjecture.
+
+## Prove2Me submissions
+
+- [A short power-of-two cycle for every voltage assignment](../../integrations/prove2me/missions/erdos-gyarfas-abelian-covers/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_82/hex_fe/Sol_Prove2MeAbelianCoverPowerCycles_power_cycle_at_most_32.lean) · [@kaiyue](https://prove2.me/submissions/ac688614-8b28-4a72-9268-ccd7f9efea3a) · 2026-12-14
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

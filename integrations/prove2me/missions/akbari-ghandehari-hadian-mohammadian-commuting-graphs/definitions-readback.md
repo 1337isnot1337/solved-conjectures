@@ -1,0 +1,1 @@
+The graph of a unital ring has as vertices all elements that fail to commute with at least one element of the ring. Distinct vertices are adjacent exactly when they commute. Two rings, possibly in different type universes, have the same graph if a bijection of their vertex sets preserves adjacency in both directions.

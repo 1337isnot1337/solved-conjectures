@@ -1,0 +1,41 @@
+{
+  "name": "Simultaneous spectral and edge maxima under a chromatic constraint",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeChromaticExtrema.simultaneous_maxima",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeChromaticExtrema",
+      "title": "Simultaneous spectral and edge maxima under a chromatic constraint — definitions",
+      "file": "Definitions/Def_Prove2MeChromaticExtrema.lean",
+      "natural_language_statement": "Eligible graphs avoid (r+1)-cliques and have no coloring with r+k−1 colors. Eigenvalues use the open-neighborhood sum operator, edges count each pair once, and truncated natural subtraction includes zero in the maximum correction.",
+      "source": "Zhu and Lin, question before Theorem 1.4, https://arxiv.org/pdf/2605.14627v1#page=3",
+      "tags": [
+        "spectral-graph-theory",
+        "turan-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "69d3a7e18e665617d591852c9d10440d2e13e6f4a2c43e4cb64744f21a829c69"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChromaticExtrema.simultaneous_maxima",
+      "title": "Simultaneous spectral and edge maxima under a chromatic constraint",
+      "file": "missions/chromatic-turan-second-layer/goal.lean",
+      "natural_language_statement": "For fixed k ≥ 2 and 3r ≥ 4k, among sufficiently large n-vertex graphs with no (r+1)-clique and chromatic number at least r+k, the spectral radius maximizer is unique up to isomorphism and also maximizes the number of edges. Its edge count is tᵣ(n+k)−kn+k−binom(k,2)−max(0,4k−2r,16k−10r), with tᵣ the balanced r-partite count. [Original source](https://arxiv.org/pdf/2605.14627v1#page=3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chromatic-turan-second-layer/README.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chromatic-turan-second-layer/REVIEW.md)",
+      "source": "Zhu and Lin, question before Theorem 1.4, https://arxiv.org/pdf/2605.14627v1#page=3",
+      "tags": [
+        "spectral-graph-theory",
+        "turan-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "bb0923c107a59822d26c709a6b82c7b48cf4e6f31d64e15eee56b5684b02098e"
+    }
+  ]
+}

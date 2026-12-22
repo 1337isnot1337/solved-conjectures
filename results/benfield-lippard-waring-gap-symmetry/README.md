@@ -13,3 +13,9 @@ The [parity conjecture](../benfield-lippard-waring-gap-parity/) is separate. No 
 ## Lean status
 
 **Complete for the source formulation.** Lean proves both counterexamples with one cutoff for the entire gap set at each exponent. The proof uses the published Lean formalization of the fixed-length positive-power representation theorem. [Exact Lean scope and receipts](LEAN.md)
+
+## Prove2Me submissions
+
+- [Uniform stable gap sets at exponents 64 and 128](../../integrations/prove2me/missions/benfield-lippard-waring-gap-symmetry/goal.lean) · [Lean port](../../integrations/mission-proofs/live/benfield-lippard-waring-gap-symmetry.lean) · [@vincentmele](https://prove2.me/theorems/e227b5f9-6c55-5f00-92bb-17331b062339?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Includes work from the trureturing project and the waring-lean4 authors.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

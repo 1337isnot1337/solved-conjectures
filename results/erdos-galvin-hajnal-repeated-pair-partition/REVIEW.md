@@ -1,6 +1,6 @@
 # Independent review of the Diagram 5 partition results
 
-Cinna Davis supplied the finite-condition forcing, the closure and rainbow argument, and the two manuscripts on the original research and publication branches. An independent Codex mathematical reviewer in the WadeDavis session checked the author’s PR revision `a5f08752fdb3e90ae2e996ec40a3845aba89ecd7`. These are internally reviewed written proofs. There is no Lean formalization or external referee report. [Original tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1048) · [Original author PR](https://github.com/1337isnot1337/solved-conjectures/pull/1049)
+Cinna Davis supplied the finite-condition forcing, the closure and rainbow argument, and the two manuscripts on the original research and publication branches. An independent Codex mathematical reviewer in the WadeDavis session checked the author’s PR revision `a5f08752fdb3e90ae2e996ec40a3845aba89ecd7`. These are internally reviewed written proofs. There is no external referee report. A [partial Lean formalization](FORMALIZATION.md) was added later. [Original tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1048) · [Original author PR](https://github.com/1337isnot1337/solved-conjectures/pull/1049)
 
 ## Mathematical review
 

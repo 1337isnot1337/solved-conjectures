@@ -1,6 +1,6 @@
 # Review, sources, and scope
 
-Reviewed 27 November 2026. The original question asks whether ZFC proves the existence of a graph on the first uncountable cardinal with two uncountably chromatic complementary factors and a countably chromatic categorical product. The [finite-dimensional theorem](ORDER-DIMENSION.md) settles a restriction to a class of ordered graphs and gives a necessary condition on induced subgraphs of arbitrary witnesses. The original existence question is open. There is no Lean formalization or external referee report.
+Reviewed 27 November 2026. The original question asks whether ZFC proves the existence of a graph on the first uncountable cardinal with two uncountably chromatic complementary factors and a countably chromatic categorical product. The [finite-dimensional theorem](ORDER-DIMENSION.md) settles a restriction to a class of ordered graphs and gives a necessary condition on induced subgraphs of arbitrary witnesses. The original existence question is open. The subsequent [Lean verification](../../docs/verification/shared-lean-20261218.md#soukupmatching) covers the matching equivalence and leaf obstruction. There has been no external referee report.
 
 ## Attribution and prior results
 
