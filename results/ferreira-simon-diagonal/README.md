@@ -22,4 +22,4 @@ The analytic proof uses no numerical tests or computer algebra. The independent 
 
 The complete proof passed independent internal review. No earlier resolution was found in the sources checked. Search limits and a later paper available only through an extracted version are recorded explicitly. The endpoint limits and crossing consequence are not separate resolution claims.
 
-**Lean status:** partial. Lean proves strict monotonicity of the explicit Pollard density integral and checks termwise differentiation of the Mittag–Leffler series. The diagonal inequality follows under the local Pollard representation hypothesis.
+**Lean status:** full. Lean proves the diagonal inequality on the open interval $(0,1)$ with no assumed theorem. It also proves Pollard’s integral formula and both endpoint limits. The bound on the crossing point is not formalized. [Lean scope](FORMALIZATION.md).

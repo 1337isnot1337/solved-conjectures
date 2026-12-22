@@ -2108,12 +2108,13 @@
     {
       "id": "feray-conjugate-power-mixing",
       "title": "Féray’s conjugate-power word mixes to a uniform permutation",
-      "status": "written_unformalized",
+      "status": "lean_complete",
       "source": "https://ems.press/content/serial-article-files/53596?nt=1#page=66",
       "scope": "The total-variation distance between the law of σ τ σ² τ², with σ and τ independent uniform permutations on n letters, and the uniform law on the symmetric group tends to zero as n tends to infinity. The mission also states both numbered cycle limits and the sharp leading rate.",
       "difficulty": "advanced",
       "mission": "feray-conjugate-power-mixing",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/6b40ececdb62f3c5c2d31b5daab39d56165ec535/lean/Conjectures/FerayWordConclusions.lean",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/AUDIT.md",
       "catalogue": [
         "feray-conjugate-power-word"

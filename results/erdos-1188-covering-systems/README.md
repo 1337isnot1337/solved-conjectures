@@ -15,4 +15,4 @@ Minimality here concerns deleting the given classes. A smaller set of moduli may
 
 **Verification.** Written proof, self-audit and exact finite example. No independent mathematical review has occurred.
 
-**Lean status:** partial. [`Erdos1188CoveringSystems.lean`](../../lean/Conjectures/Erdos1188CoveringSystems.lean) proves the new lower bounds for $`F(x)`$ and $`k(x)`$ with no hypotheses, and derives both limits from Martins’s published upper bounds, which enter as an explicit hypothesis. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`Erdos1188CoveringSystems.lean`](../../lean/Conjectures/Erdos1188CoveringSystems.lean) proves the new lower bounds for $`F(x)`$ and $`k(x)`$, and [`Erdos1188MartinsUpperBound.lean`](../../lean/Conjectures/Erdos1188MartinsUpperBound.lean) proves Martins’s upper bounds and both limits. Only the standard axioms are used. The statement on prescribing large moduli in the proof’s last section is not formalized. See the [formalization scope](FORMALIZATION.md).

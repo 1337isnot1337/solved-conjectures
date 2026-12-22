@@ -4,7 +4,7 @@
 
 **Status:** Written proof for every even $`d\ge 6`$. It has been through one independent referee pass by a second model instance, which found no mathematical error; the justifications it asked for are included. The finite checks cover $`d=4`$ and $`d=6`$ only.
 
-**Lean status:** partial. [Steps 1–4 and all assertions of Lemma 5 are verified](FORMALIZATION.md), including the exact run rigidity, paired special columns and normal occurrence intervals. The final lower bound and equality are not verified in Lean.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem for every even $`d\ge 6`$, with no assumed theorem. The case $`d=4`$ is not formalized.
 
 Primary source: J. Mazák and F. Zrubák, *Circular chromatic index of small graphs*, [arXiv:2603.08822](https://arxiv.org/abs/2603.08822), Conjecture 2.
 
@@ -30,7 +30,7 @@ python3 results/circular-index-complete-minus-edge/verify.py
 
 Part A enumerates all 2160 proper 5-edge-colourings of $`K_5-e`$, finds the 180 with acyclic digraph, and checks on each the statements of Lemmas 2, 3, 4 and 5(1). Part B searches exhaustively, up to automorphisms of the graph, for edge orderings with the properties of Lemma 3. There are 3 for $`d=4`$, matching the 180 colourings of Part A, and none for $`d=6`$. The script takes about 10 to 20 seconds.
 
-The proof does not depend on any of the scripts. They check its statements on small cases. Our scripts cover $`d=6`$ directly; a run for $`d=8`$ was not completed. The computer check of Mazák and Zrubák covers $`d\le 12`$. The theorem for general $`d`$ rests on the written proof.
+The proof does not depend on any of the scripts. They check its statements on small cases. Our scripts cover $`d=6`$ directly; a run for $`d=8`$ was not completed. The computer check of Mazák and Zrubák covers $`d\le 12`$. The theorem for general $`d`$ rests on the written proof and the [Lean proof](FORMALIZATION.md).
 
 Optional checks, not run by CI:
 

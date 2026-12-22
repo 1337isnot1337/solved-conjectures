@@ -46,4 +46,4 @@ The original statement and main theorem in each potentially relevant Principia s
 
 Exact-source searches in Principia, KnowledgeSense, Pudim, Trureturing, Co-PEER, the cross-theory formal database, and `tamnd/math2` returned no indexed match for `2512.04940`. An additional `Lamperti Mittag` search of the probability/solution archives returned a source paper on stable mixtures and representations, with no matching diagonal conjecture statement in the displayed passage. Negative indexed queries are weaker evidence than reading a complete source and are recorded as such.
 
-No Lean verification was performed. Formalization archives were used only to find bibliographic records and ordinary mathematical manuscripts.
+No Lean verification was performed as part of this audit. Formalization archives were used only to find bibliographic records and ordinary mathematical manuscripts.
