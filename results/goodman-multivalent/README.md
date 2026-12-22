@@ -59,10 +59,15 @@ of earlier claims and the exact arithmetic in the
 [deletion](check_deletion.py) and [large-degree](check_degree.py) checks.
 [Open problem and research history](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
-The [verification record](all-degrees-audit.md#correction-of-18-december-2026)
-describes the partial Lean checks on the research branch. The analytic
-theorem has a written argument and author review. No independent
-review or external refereeing.
+## Lean verification
+
+The [coefficient theorem](../../lean/Conjectures/GrinshpanUnconditional.lean) takes any injective holomorphic function on the open unit disk and any complex polynomial of degree at most P. It proves the inequality above at every index n greater than P. The same module proves the determinant and several-variable versions for normalized functions.
+
+For each k from 1 through P, the [sharpness proof](../../lean/Conjectures/GrinshpanKoebeSharp.lean) gives a single polynomial for the Koebe function. Among the first P coefficients only the kth is nonzero. It equals one, and equality holds at every later index n greater than P. The [determinant](../../lean/Conjectures/GrinshpanDeterminant.lean) and [several-variable](../../lean/Conjectures/GrinshpanVandermonde.lean) equalities use the same extremal function.
+
+The Lean proof establishes the all-degree theorem. The earlier diagonal, linear, quadratic and cubic calculations are separate written arguments. Their audit notes describe those individual calculations.
+
+The [earlier formalization](../../lean/Conjectures/GrinshpanMain.lean) assumed analytic estimates. The new proof constructs approximating maps and passes to the limit coefficient by coefficient. The [verification run](https://github.com/1337isnot1337/solved-conjectures/issues/1516#issuecomment-7879049779) rebuilt 152 modules, audited every project declaration in that dependency set and replayed the proofs with the pinned Lean kernel. The written argument has not been externally refereed.
 
 <details>
 <summary>Citing this result</summary>
