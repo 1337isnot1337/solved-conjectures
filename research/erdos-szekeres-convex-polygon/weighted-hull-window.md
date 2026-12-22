@@ -1,8 +1,8 @@
-# Four consecutive intervals in the two-anchor sweep
+# Swap counts in the two-anchor sweep
 
 [Issue 394](https://github.com/1337isnot1337/solved-conjectures/issues/394) · [Erdős 107](https://www.erdosproblems.com/107) · 22 December 2026
 
-**Computer-assisted partial result.** In the [sweep between adjacent double anchors](weighted-hull-sweep.md), at least four consecutive projection intervals have both a 5-cup and a 5-cap. The earlier counting argument gives two when there are 21 ordinary points. The improvement uses only the two endpoint orders and the existing chain alternatives. It leaves the existence of such an obstruction and the heptagon conjecture open.
+**Computer-assisted partial result.** In the [sweep between adjacent double anchors](weighted-hull-sweep.md), with $`n\ge 21`$ ordinary points, at least $`3n-59`$ consecutive projection intervals have both a 5-cup and a 5-cap. This gives four intervals for 21 points and seven for 22. We also locate a point that must take part in at least three swaps. The improvement uses only the two endpoint orders and the existing chain alternatives. It leaves the existence of such an obstruction and the heptagon conjecture open.
 
 ## Endpoint reduction
 
@@ -41,7 +41,28 @@ The [Python generator](weighted-hull-window.py) prints a Boolean formula for eac
 - For fixed endpoints, set the cap and cup indicators true when the specified paths exist. The subscripts here count **edges**. Two- and three-edge caps are recorded directly. Prepending a falling edge to a cup gives a cup by observation 1. Record four-edge cups formed this way and their extensions to five edges. A five-edge cup gives a four-edge cup with the same ends by deletion. A further falling edge cannot precede a five-edge cup. Finally a cap and cup on the same ends, with edge counts $`2+5`$ or $`3+4`$, would give a convex heptagon. The two chains are on opposite sides of their chord, and each edge supports their union. These rules only require implications from actual paths.
 - For each of the two chains require a witness for its last four vertices, as above. The first chain needs a cup from $`r+2`$, the second a cap from $`r`$. The two witnesses may differ.
 
-All 16 formulas are unsatisfiable. Hence every restriction to 21 ordinary vertices sees at least **five** swaps between the same two intervals. In particular there are at least four consecutive intervals with both chains. For 22 vertices this also gives at least seven swaps. Deleting a vertex of degree at least two in the inversion graph leaves at least five edges. If all degrees were at most one there could be no reversed triple.
+All 16 formulas are unsatisfiable. Hence every restriction to 21 ordinary vertices sees at least **five** swaps between the same two intervals. In particular there are at least four consecutive intervals with both chains.
+
+## A point involved in at least three swaps
+
+There is a second restriction on the **same** interval of swaps. For every choice of 21 ordinary points, at least one exchanges order with three or more of the other twenty. This condition allows us to count swaps on larger sets.
+
+Suppose instead that the graph of falls on these 21 points has maximum degree two. A reversed triple is then an isolated triangle. Its vertices are consecutive in the first order, since a point between the two outer vertices would reverse with at least one of them. The same argument applies to the second order. Moreover, no falling pair can straddle that block. For $`i<j<k`$, a fall from $`i`$ to $`k`$ requires a fall from $`i`$ to $`j`$ or from $`j`$ to $`k`$. Thus for any fall from $`i`$ to $`k`$ there are at most two intervening vertices, one for each spare incidence at its ends.
+
+As before, take the first three vertices of a 6-cup in the first order. This gives the block $`r,r+1,r+2`$. The 6-cap in the second order can now start with a **different** block. For either chain, all its later vertices follow that whole block in both orders. Indeed, there are no falls joining the block to the outside, so the first edge leaving it rises. Increasing slopes in the appropriate chart give the rest.
+
+One more test uses both orders. Suppose $`i<j<k<l`$ form a cup in the first order and $`ij`$ rises. All three edges then rise. If $`h<l`$ and $`hl`$ falls, the order of these five points in the second projection is $`i,j,k,l,h`$. The last turn is positive, since the vector from $`k`$ to $`l`$ has two positive coordinates and the vector from $`l`$ to $`h`$ goes left and up. This would give a forbidden 5-cup in the second order.
+
+The option `--degree-two` keeps the turn, path and five-point tests above. It replaces the limit on the total number of falls by the degree bound and the restrictions just proved. At each vertex every three incident pairs have a clause prohibiting three falls. An incoming fall sets an indicator at its right endpoint for the four-point test. For the two long chains we choose the 6-cup block at $`r`$ and allow every possible starting block for the other chain. A chosen block forces two consecutive falls and at least one of the corresponding three-vertex tails. A configuration would satisfy these clauses by taking its actual chains.
+
+All 16 formulas are unsatisfiable. For $`n=21`$ the first test already gives at least five swaps. For larger sets choose any 21 vertices and delete one vertex of degree at least three. Its deletion removes at least three swaps. The original two endpoint orders restricted to any remaining 21 vertices still meet the hypotheses, so we can repeat down to 21. The resulting bounds are
+
+```math
+ \#\text{swaps}\ge 5+3(n-21)=3n-58,\qquad
+ \#\text{consecutive intervals with both chains}\ge 3n-59 .
+```
+
+For instance, 22 points require at least eight swaps and seven consecutive intervals with both chains.
 
 ## Reproduction
 
@@ -64,6 +85,10 @@ sha256sum r[01][0-9].cnf | sha256sum
 In a clean directory the last command gives `467a98dfa75b14b5c3c6d1ac8c59deadadbd90d19543316d01dd30433ee55a45`. The 16 files have 2,149,814 clauses in total. The checker verified 1,149,234 added clauses by reverse unit propagation. The control `python3 weighted-hull-window.py -n 8 0` is satisfiable. The control still requires the two long chains explicitly.
 
 In a separate check, an independent Codex reviewer examined the reduction and the clause families and regenerated the 16 input formulas. Among all 10,373 permutations of 21 positions with at most four inversions, 397 had a reversed triple. Each triple was unique, and in 36 cases we needed the coordinate exchange. The reviewer recovered the aggregate input hash above. That review did not replay the certificates.
+
+For the second test repeat the loop in another clean directory. Replace the generator line with `python3 weighted-hull-window.py --degree-two "$r" >"$b.cnf"`. The aggregate input hash is `7a50c43482188ffa4dcc522ab51baae088a862a4508add7781d5f40f4ec41aff`. These 16 files have 2,471,518 clauses. The checker verified 4,661,947 added clauses by reverse unit propagation. The eight-point control remains satisfiable with `--degree-two`. We checked 1,374 assignments from small coordinate examples against the clauses and verified that the original inputs were unchanged.
+
+A second review by the same Codex reviewer checked the extra geometric implications, the case split, the generator and the deletion argument. That review did not cover the certificate replay or the external theorem.
 
 The certificates concern these formulas. The geometric reduction is a pen-and-paper argument and has no formal verification. No priority claim is made.
 
