@@ -17545,7 +17545,14 @@ run_cmd do
     `EGHFourConfiguration.hasPrivateApex_iff,
     `EGHFourConfiguration.exists_twoBounded_coloring,
     `EGHFourConfiguration.exists_isProper_of_rainbowPartition,
-    `EGHFourConfiguration.no_system_on_omega1_of_rainbowPartition]
+    `EGHFourConfiguration.no_system_on_omega1_of_rainbowPartition,
+    `SaganSwansonNormality.sagan_swanson_conjecture_7_8,
+    `SaganSwansonNormality.four_normal_limits,
+    `SaganSwansonNormality.common_theorem_elementary,
+    `SaganSwansonNormality.common_theorem_complete,
+    `SaganSwansonNormality.stirling_eq_recurrence,
+    `SaganSwansonNormality.elementary_eq_esymm,
+    `SaganSwansonNormality.homogeneous_eq_hsymm]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

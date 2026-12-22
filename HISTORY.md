@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the Sagan–Swanson normality conjecture
+
+A new Lean module proves [Conjecture 7.8](results/sagan-swanson-normality/FORMALIZATION.md) of Sagan and Swanson’s paper on $`q`$-Stirling numbers in type B, with no assumed theorem. Let $`n,k\to\infty`$ with $`k/n\to\alpha\in(0,1)`$. The coefficient distributions of $`S[n,k]`$, $`c[n,k]`$, $`S_B[n,k]`$ and $`c_B[n,k]`$, standardized by their own means and standard deviations, converge to the standard normal distribution. The four polynomials are defined by their recurrences. The Lean proof follows the written one, but takes the limit of the moment generating functions. The uniform local limit in the supplement is not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the CH witness for the four-configuration avoidance problem
 
 A new Lean module proves the [positive half of the answer to Problem 9/C](results/erdos-galvin-hajnal-four-configuration-avoidance/FORMALIZATION.md) of Erdős, Galvin and Hajnal from CH, with no other hypothesis. In ZFC there is a triple system of chromatic number $`\aleph_1`$ on $`2^{\aleph_0}`$ vertices that contains none of $`T_1,T_3,T_4,T_9`$. Under CH it lives on $`\omega_1`$. The module also proves that no such system exists on $`\omega_1`$ if every pair coloring that uses each color at most twice admits a partition of $`\omega_1`$ into countably many rainbow sets. The consistency of that principle, the Cohen constructions and so the independence statement are not formalized, and the entry’s Lean status is partial. The module uses only the standard axioms.

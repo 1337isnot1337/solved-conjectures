@@ -3990,6 +3990,10 @@ Run `python3 results/defant-engen-miller-lassalle/interval_check.py` to verify t
 
 Run `python3 results/hkm-ehrhart/check_sturm.py` and `python3 results/hkm-ehrhart/check_interlace.py` to reproduce the two exact complete-multipartite counterexamples. The [proof](../results/hkm-ehrhart/STURM-CERTIFICATE.md) and [interlacing supplement](../results/hkm-ehrhart/INTERLACING-CL.md) give the mathematical derivation.
 
+## Sagan–Swanson conjecture
+
+The Lean module [`SaganSwansonNormality.lean`](../lean/Conjectures/SaganSwansonNormality.lean) proves the [asymptotic normality theorem](../results/sagan-swanson-normality/PROOF.md) for all four families. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sagan-swanson-normality/FORMALIZATION.md). Run `python3 results/sagan-swanson-normality/verify_model.py` for separate exact checks of the conditional models.
+
 ## Sagan–Wilson’s plactic centralizer conjecture
 
 The Lean module [`SaganWilsonPlacticStability.lean`](../lean/Conjectures/SaganWilsonPlacticStability.lean) proves both clauses of the [stability theorem](../results/sagan-wilson-plactic/PROOF.md). The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sagan-wilson-plactic/FORMALIZATION.md). Run `python3 results/sagan-wilson-plactic/check.py` for separate finite diagnostics.
