@@ -4,13 +4,7 @@
 
 **Partial result.** In a smallest weighted obstruction to the convex heptagon bound, at least 15 points are interior. If there are exactly 15, the hull is a triangle and each vertex has weight two. The argument below works for all polygon sizes at least seven. It leaves the unrestricted conjecture open.
 
-Use the [weighted formulation](weighted-obstructions.md). Fix # Two hull vertices in a weighted Erdős–Szekeres obstruction
-
-[Issue 394](https://github.com/1337isnot1337/solved-conjectures/issues/394) · [Erdős 107](https://www.erdosproblems.com/107) · 22 December 2026
-
-**Partial result.** In a smallest weighted obstruction to the convex heptagon bound, at least 15 points are interior. If there are exactly 15, the hull is a triangle and each vertex has weight two. The argument below works for all polygon sizes at least seven. It leaves the unrestricted conjecture open.
-
-Use the [weighted formulation](weighted-obstructions.md). s\ge3`$ and a finite planar set $P$ with no three points on a line. An anchor is a designated hull vertex of positive integer weight $`h\le s`$. Its mass is $`T(h)`$, where
+Use the [weighted formulation](weighted-obstructions.md). Fix $`s\ge3`$ and a finite planar set $P$ with no three points on a line. An anchor is a designated hull vertex of positive integer weight $`h\le s`$. Its mass is $`T(h)`$, where
 
 ```math
  B=2^{s-1}, \qquad T(h)=\sum_{j=0}^{h-1}\binom{s-1}{j},\qquad T(h)+T(s-h)=B.
