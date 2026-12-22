@@ -35,6 +35,12 @@ These are partial Lean proofs on the research branch. The [tracking note](https:
 
 [Quantitative bounds](Conjectures/PermExpandersAccounting.lean) covers dyadic batching, valency separation for the Johnson action under the stated size hypotheses, and scalar estimates for squaring and rounding. It leaves the group decomposition and the algorithmic argument open.
 
+The [complex regular representation](Conjectures/PermExpandersSpectral.lean) gives an independent bias argument. For a list with bias less than one, its support generates the group. On functions with mean zero the sum of squared displacements over the group is exactly twice the group order times the squared norm.
+
+[Simple coordinates](Conjectures/PermExpandersSyncGroups.lean) proves the selection step in [synchronization](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/permutation-group-expanders/synchronization.md). For surjections onto simple groups, the retained coordinates give a direct product isomorphic to the quotient by the intersection of **all** kernels. The proof lifts each coordinate separately and verifies commutation modulo that kernel. For a minimal normal subgroup $`F`$, at most $`\lfloor\log_2 |F|\rfloor`$ conjugates of a proper subgroup have trivial intersection. The first subgroup already cuts the order at least in half.
+
+The [finite group calculations](Conjectures/PermExpandersGroupTools.lean) include the odd-order collision rule, a centralizer bound and the exact inverse-pair correction. The subgroup alternative assumes $`|G|\ge L^L`$ with $`L\ge 2`$. It gives an element of order at least $`L`$ or a subgroup with order between $`L`$ and $`L^2`$. That size assumption limits its use in the [rounding argument](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/permutation-group-expanders/rounding.md).
+
 ## A planar distance estimate
 
 The angular integral in [Bessel.lean](Conjectures/Bessel.lean) is nonnegative on $`[0,1]`$ and bounded in absolute value by $`3/\sqrt{t}`$ for $`t\ge1`$. Split the integral at distance $`1/\sqrt{t}`$ from its endpoints and integrate by parts in the middle. If consecutive positive distances grow by a factor of at least four, [the geometric sum](Conjectures/BukhIndependentDistancesExt.lean) gives

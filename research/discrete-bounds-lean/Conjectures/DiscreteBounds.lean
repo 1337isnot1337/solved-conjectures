@@ -5,6 +5,9 @@ import Conjectures.FolkmanDensity
 import Conjectures.GyarfasNearlyBipartite
 import Conjectures.JalanMoshkovitzBiasCore
 import Conjectures.PermExpandersAccounting
+import Conjectures.PermExpandersGroupTools
+import Conjectures.PermExpandersSpectral
+import Conjectures.PermExpandersSyncGroups
 import Conjectures.PermutationGroupExpanders
 import Conjectures.RainbowCombinatorics
 import Conjectures.RainbowExtrema
