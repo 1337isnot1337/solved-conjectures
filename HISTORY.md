@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the equality case of the adjacency Nordhaus–Gaddum bound
+
+A new Lean module proves the equality case of the [adjacency Nordhaus–Gaddum bound](results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md) of Abreu, Brondani, de Lima and Oliveira. For a simple graph on $`n\ge2`$ vertices, equality holds exactly when $`n=4t`$ and the graph consists of four classes of size $`t`$ along a path, with cliques at the ends and independent sets inside. The module also determines the Seidel matrices of maximum spread at every order. A determinant calculation replaces the classification theorem of Haemers and Topcu that the written proof cites. With the inequality proved earlier, Conjecture 17 now has a complete Lean proof. The modules use only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
