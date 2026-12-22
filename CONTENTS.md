@@ -591,7 +591,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | No binary Sidon space of dimension $`k`$ in dimension $`2k`$ for $`k\ge4`$. At distance at least $`2k-2`$, the only cyclic code is the subfield spread. The maximum distance for a full-length orbit is $`2k-4`$. | Partial | [Proof](results/binary-sidon-spaces/PROOF.md) · [Review](results/binary-sidon-spaces/REVIEW.md) · [Checks](results/binary-sidon-spaces/check.py) · [Lean scope](results/binary-sidon-spaces/FORMALIZATION.md) |
+| [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | No binary Sidon space of dimension $`k`$ in dimension $`2k`$ for $`k\ge4`$. At distance at least $`2k-2`$, the only cyclic code is the subfield spread. The maximum distance for a full-length orbit is $`2k-4`$. | Complete | [Proof](results/binary-sidon-spaces/PROOF.md) · [Review](results/binary-sidon-spaces/REVIEW.md) · [Checks](results/binary-sidon-spaces/check.py) · [Lean scope](results/binary-sidon-spaces/FORMALIZATION.md) |
 
 ## APN maps and binary Sidon sets
 

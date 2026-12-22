@@ -17,4 +17,4 @@ This also rules out an unbounded family of binary spaces at the critical dimensi
 
 **Verification.** Written proof with exact algebraic and small-field cross-checks. No independent referee. The proof of nonexistence does not depend on the script.
 
-**Lean status:** partial. [`BinarySidonSpaces.lean`](../../lean/Conjectures/BinarySidonSpaces.lean) proves the nonexistence of binary Sidon spaces of dimension $`k`$ in dimension $`2k`$ for every $`k\ge4`$. The cyclic orbit code consequences are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`BinarySidonSpaces.lean`](../../lean/Conjectures/BinarySidonSpaces.lean) proves the nonexistence of binary Sidon spaces of dimension $`k`$ in dimension $`2k`$ for every $`k\ge4`$. [`BinarySidonCyclicCodes.lean`](../../lean/Conjectures/BinarySidonCyclicCodes.lean) proves the cyclic orbit code consequences and the examples in dimensions two and three. Only the standard axioms are used. See the [formalization scope](FORMALIZATION.md).

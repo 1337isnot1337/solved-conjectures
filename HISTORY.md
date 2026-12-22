@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the cyclic orbit code results at half dimension
+
+A new Lean module proves the consequences of the [nonexistence theorem for binary Sidon spaces](results/binary-sidon-spaces/FORMALIZATION.md) for cyclic codes. Let $`E`$ be the field with $`2^{2k}`$ elements and let $`k\ge4`$. The only cyclic code of $`k`$-dimensional binary subspaces of $`E`$ with distance at least $`2k-2`$ consists of the scalar copies of the subfield with $`2^k`$ elements, and it has $`2^k+1`$ members. The largest minimum distance of a full-length orbit is $`2k-4`$. The module also proves that $`E`$ has a binary Sidon space of dimension $`k`$ exactly when $`k\le3`$. The modules use only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

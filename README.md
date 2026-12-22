@@ -71,7 +71,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **78.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | ✅ | **225.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
 | **79.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **226.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **80.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **227.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
-| **81.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | 🟡 | **228.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
+| **81.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | ✅ | **228.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **82.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **229.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
 | **83.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | 🟡 | **230.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
 | **84.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ✅ | **231.** [Misère Domination Game](results/misere-domination-game/) | ✅ |
