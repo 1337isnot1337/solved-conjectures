@@ -3261,9 +3261,9 @@ The [analytic proof](../results/coulangeon-lazzarini-two-shells/PROOF.md) uses p
 
 The [Brown–Mol disproof](../results/brown-mol/PROOF.md) establishes an infinite tree counterfamily by an analytic local zero argument. Its checker verifies exact polynomial identities, independently enumerates the connected vertex sets of three small trees, and proves a separate Rouché certificate for a 1001-vertex example. The original infinite-family conclusion is analytic. Its [sharp threshold supplement](../results/brown-mol/THRESHOLD.md) uses an argument-principle proof and exact Bernstein bounds on 100 closed cells.
 
-The [Kovalev disproof](../results/kovalev-hardy-duality/PROOF.md) uses a supporting functional and analytic expectation bounds for every matrix order in its counterfamily. Its two independently written checkers verify the fixed rational comparisons in the proof, including the positive gap above the conjectured constant. They do not approximate Gaussian integrals or perform a finite-dimensional matrix search.
+The Lean module [`KovalevHardyDuality.lean`](../lean/Conjectures/KovalevHardyDuality.lean) proves the disproof of Kovalev’s Conjecture 6.1 in every matrix order at least 500001. The development is part of the `scripts/verify_lean.sh` package gate. The [Kovalev disproof](../results/kovalev-hardy-duality/PROOF.md) uses a supporting functional and analytic expectation bounds for every matrix order in its counterfamily. Its two independently written checkers verify the fixed rational comparisons in the proof, including the positive gap above the conjectured constant. They do not approximate Gaussian integrals or perform a finite-dimensional matrix search.
 
-Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Lean scope and receipt](../results/kovalev-hardy-duality/FORMALIZATION.md).
+Lean proves the violation in every matrix order at least 500001, for the norms of the source and with no assumed theorem. [Lean scope](../results/kovalev-hardy-duality/FORMALIZATION.md).
 
 ```bash
 python3 results/brown-mol/check.py

@@ -62,7 +62,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **69.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | ⬜ | **216.** [Malek's conjecture](results/malek-subpermanent/) | 🟡 |
 | **70.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | 🟡 | **217.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | 🟡 |
 | **71.** [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | 🟡 | **218.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
-| **72.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | 🟡 | **219.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
+| **72.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | 🟡 | **219.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **73.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | 🟡 | **220.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |
 | **74.** [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | 🟡 | **221.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |
 | **75.** [Johansen–Helleseth–Kholosha exponential-sum conjectures](results/johansen-helleseth-kholosha/) | ⬜ | **222.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ✅ |

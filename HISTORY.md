@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Complete Lean proof of the Kovalev disproof
+
+A new Lean module completes the [disproof of Kovalev’s Conjecture 6.1](results/kovalev-hardy-duality/FORMALIZATION.md). In every matrix order at least 500001, and in fact at least 1001, a positive diagonal matrix violates the lower of the two conjectured inequalities. The norms are averages over the uniform measure on the sphere, and the dual norm ranges over all real matrices. The Lean proof uses a different family of matrices from the written one, which avoids the Bessel-function estimates. It uses only the standard axioms and no assumed theorem. The upper inequality is not decided.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

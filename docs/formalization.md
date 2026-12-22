@@ -84,7 +84,7 @@ Lean proves the uniform count, existence from order 84, the limiting lower densi
 
 ## Kovalev’s Hardy-duality counterexample
 
-Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Lean scope and receipt](../results/kovalev-hardy-duality/FORMALIZATION.md).
+Lean proves the violation in every matrix order at least 500001, for the norms of the source and with no assumed theorem. [Lean scope](../results/kovalev-hardy-duality/FORMALIZATION.md).
 
 ## Dukes’s revstack interlacing conjecture
 
