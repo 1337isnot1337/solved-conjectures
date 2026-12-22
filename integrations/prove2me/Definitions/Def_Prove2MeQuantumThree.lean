@@ -2,6 +2,8 @@ import Mathlib
 
 namespace Prove2MeQuantumThree
 
+open scoped ComplexOrder
+
 abbrev Mat := Matrix (Fin 3) (Fin 3) ℂ
 
 def balanced (A : Fin 3 → Mat) : Prop :=

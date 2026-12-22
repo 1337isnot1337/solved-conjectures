@@ -35,7 +35,7 @@
       ],
       "readback": "goal-readback.md",
       "readback_model": "OpenAI Codex independent mission auditor",
-      "readback_sha256": "b82ce80dfe74d8a16fbbf3a02d03d0a0107acc52c3f1333634a14e954fc98aa8"
+      "readback_sha256": "f18aa4154a3a4039e445a46a031c8072c6ec2280624198d2086c712418d6ddca"
     }
   ]
 }

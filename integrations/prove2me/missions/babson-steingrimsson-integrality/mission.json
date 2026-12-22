@@ -20,7 +20,7 @@
       ],
       "readback": "definitions-readback.md",
       "readback_model": "OpenAI Codex independent mission auditor",
-      "readback_sha256": "0fccde553c5d40d819dab8387456a08c38678912a8111e79ffa7ed956c3e0461"
+      "readback_sha256": "b46ead1266adf20b0e21b8289d0e79803969e2d6da7e08ea2cc456011fc2381b"
     },
     {
       "kind": "theorem",
@@ -35,7 +35,7 @@
       ],
       "readback": "goal-readback.md",
       "readback_model": "OpenAI Codex independent mission auditor",
-      "readback_sha256": "dac89a2fed930af5bdfbf5b90aad927e8c02dac920ca7239235a0982deda0367"
+      "readback_sha256": "4c2a20e16685d0ff9ec0718cc20abd9da937349e3e50dc1fd91d2c9d609e5438"
     }
   ]
 }

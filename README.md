@@ -51,7 +51,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **58.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **205.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
 | **59.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **206.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
 | **60.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **207.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
-| **61.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ | **208.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
+| **61.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ✅ | **208.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
 | **62.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **209.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **63.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **210.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
 | **64.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **211.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |

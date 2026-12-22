@@ -1,1 +1,1 @@
-For every balanced triple the left side is at least 7/4 times the determinant product. For every real c > 7/4 some balanced triple has strictly positive determinant product and left side strictly less than c times that product.
+Every balanced triple satisfies L ≥ (7/4)P. For each real c > 7/4 there exists a balanced triple with P > 0 and L < cP.

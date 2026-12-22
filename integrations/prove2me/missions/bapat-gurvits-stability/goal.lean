@@ -1,6 +1,7 @@
 import Definitions.Def_Prove2MeBapatGurvits
 
 open Prove2MeBapatGurvits
+open scoped ComplexOrder
 
 theorem Prove2MeBapatGurvits.exponential_bound (n : ℕ) (hn : 2 ≤ n)
     (A : Fin n → Mat n) (hp : ∀ i, (A i).PosSemidef)

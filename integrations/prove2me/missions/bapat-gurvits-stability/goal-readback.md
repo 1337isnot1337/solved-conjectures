@@ -1,1 +1,1 @@
-For every integer n ≥ 2 and n positive semidefinite complex matrices of order n with individual traces one and sum equal to the identity, the mixed discriminant has imaginary part zero and real part at least n! divided by nⁿ times the exponential of the variance sum divided by 50.
+For every integer n ≥ 2, suppose each of n complex n by n matrices is positive semidefinite and has trace one, and their sum is the identity matrix. Then the mixed value has zero imaginary part and real part at least (n!/n^n) exp(V/50), where V is the variance sum.
