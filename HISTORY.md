@@ -2,7 +2,7 @@
 
 ## 22 December 2026 — One rank for each result
 
-Every result in the [Results table](README.md#results) now has its own rank from 1 to 343. The table previously had 52 distinct ranks, with as many as 55 results sharing one. Results that shared a rank were ordered by the completeness and generality of the answer, the standing of the problem, consequences beyond the source paper and sharpness. No result moved past one that already had a different rank. The visible table now holds the first 50 entries. The README checker and the site builder reject tied ranks.
+Every result in the [Results table](README.md) now has its own rank from 1 to 343. The table previously had 52 distinct ranks, with as many as 55 results sharing one. Results that shared a rank were ordered by the completeness and generality of the answer, the standing of the problem, consequences beyond the source paper and sharpness. No result moved past one that already had a different rank. The visible table now holds the first 50 entries. The README checker and the site builder reject tied ranks.
 
 ## 22 December 2026 — Twenty contributed Lean proofs
 
