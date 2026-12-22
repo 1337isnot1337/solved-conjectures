@@ -181,8 +181,7 @@ def main(argv=None):
             search_path[i] = str(staged)
         environment = os.environ.copy()
         environment["LEAN_PATH"] = os.pathsep.join(search_path)
-        # The full replay now covers over 5,400 modules. On hosted runners
-        # let the stock checker run two of its module tasks at a time.
+        # Allow two concurrent module tasks only for the full hosted replay.
         hosted = args.root is None and environment.get("GITHUB_ACTIONS") == "true"
         environment["LEAN_NUM_THREADS"] = "2" if hosted else "1"
         if args.root is None:
