@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean disproof of Chae and Lee’s dense sumset conjecture
+
+New Lean modules prove that [Chae and Lee’s Conjecture 5.1](results/chae-lee-threefold-sumsets/FORMALIZATION.md) is false, with no assumed theorem. For every odd $`k\ge3`$ and every large elementary abelian 2-group of order $`n`$, all subsets missing at most $`n^{2/(k+1)}`$ points, up to a power of $`\log n`$, are $`k`$-fold sumsets. The conjectured exponent is $`1/k`$. Even $`k`$ and the other families of groups are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of Yan–Peng’s disjoint-union conjecture
 
 New Lean modules prove the [disjoint-union theorem for Lagrangian-perfect hypergraphs](results/yan-peng-disjoint-unions/FORMALIZATION.md) with no assumed theorem. The union of two perfect $`r`$-graphs of orders at least $`r`$ is perfect whenever the total order is large in terms of $`r`$. The modules also prove the splitting theorem, the description of equality and the small-component corollary. The entry’s Lean status is now full. The modules use only the standard axioms.

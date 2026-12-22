@@ -8801,6 +8801,16 @@ modules=(
   Conjectures.YanPengDisjointUnions.Avoid
   Conjectures.YanPengDisjointUnions.SmallComponent
   Conjectures.YanPengDisjointUnions
+  Conjectures.ChaeLeeThreefoldSumsets.Prob
+  Conjectures.ChaeLeeThreefoldSumsets.Count
+  Conjectures.ChaeLeeThreefoldSumsets.Petals
+  Conjectures.ChaeLeeThreefoldSumsets.Sampling
+  Conjectures.ChaeLeeThreefoldSumsets.Numeric
+  Conjectures.ChaeLeeThreefoldSumsets.Cover
+  Conjectures.ChaeLeeThreefoldSumsets.Construction
+  Conjectures.ChaeLeeThreefoldSumsets.Binary
+  Conjectures.ChaeLeeThreefoldSumsets.Main
+  Conjectures.ChaeLeeThreefoldSumsets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
