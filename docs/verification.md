@@ -1284,7 +1284,7 @@ Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md
 
 ## Erdős similarity for two summands
 
-Run `python3 -I -B -O results/erdos-120-similarity/check_sumsets.py`. The [audit](../results/erdos-120-similarity/AUDIT.md) explains the exact phase, interval and probability checks. The [two-summand theorem](../results/erdos-120-similarity/SUMSETS.md) is a written partial result.
+The Lean module [`Erdos120Sumsets.lean`](../lean/Conjectures/Erdos120Sumsets.lean) proves the two-summand theorem and both examples. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-120-similarity/FORMALIZATION.md). Run `python3 -I -B -O results/erdos-120-similarity/check_sumsets.py`. The [audit](../results/erdos-120-similarity/AUDIT.md) explains the exact phase, interval and probability checks. The [two-summand theorem](../results/erdos-120-similarity/SUMSETS.md) is a written partial result.
 
 ## Growing totals in two harmonic intervals
 
@@ -1968,6 +1968,10 @@ Run `python3 results/soukup-complementary-graph-product/verify_grid_patterns.py`
 ## Fallat–Xing rank-two spread conjecture
 
 Run `python3 -I -B results/fallat-xing-spread/check_patterns.py` and `python3 -I -B results/fallat-xing-spread/check_split.py`. These standard-library scripts certify nine masks over 25 rational intervals and four Bernstein boxes with 33,462 coefficients each. Both are essential parts of the proposed computer-assisted proof. The [audit](../results/fallat-xing-spread/REVIEW.md) distinguishes the imported preprint results and auxiliary tests from the local certificates. No independent review or Lean verification.
+
+## Kovalev’s linear Lipschitz clustering questions
+
+The Lean module [`KovalevLipschitzClustering.lean`](../lean/Conjectures/KovalevLipschitzClustering.lean) proves the [retraction theorem](../results/kovalev-lipschitz-clustering/PROOF.md) for every real or complex normed space. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kovalev-lipschitz-clustering/FORMALIZATION.md).
 
 ## Kostrykin–Makarov–Motovilov subspace perturbation conjectures
 
@@ -3985,6 +3989,10 @@ Run `python3 results/defant-engen-miller-lassalle/interval_check.py` to verify t
 ## Higashitani–Kummer–Michałek exact witnesses
 
 Run `python3 results/hkm-ehrhart/check_sturm.py` and `python3 results/hkm-ehrhart/check_interlace.py` to reproduce the two exact complete-multipartite counterexamples. The [proof](../results/hkm-ehrhart/STURM-CERTIFICATE.md) and [interlacing supplement](../results/hkm-ehrhart/INTERLACING-CL.md) give the mathematical derivation.
+
+## Sagan–Wilson’s plactic centralizer conjecture
+
+The Lean module [`SaganWilsonPlacticStability.lean`](../lean/Conjectures/SaganWilsonPlacticStability.lean) proves both clauses of the [stability theorem](../results/sagan-wilson-plactic/PROOF.md). The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sagan-wilson-plactic/FORMALIZATION.md). Run `python3 results/sagan-wilson-plactic/check.py` for separate finite diagnostics.
 
 ## Sagan–Wilson coefficient mode certificate
 

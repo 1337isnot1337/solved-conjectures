@@ -108,7 +108,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **115.** [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | ⬜ | **262.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
 | **116.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ | **263.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
 | **117.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 | **264.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ✅ |
-| **118.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **265.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
+| **118.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **265.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
 | **119.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | ⬜ | **266.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ⬜ |
 | **120.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | 🟡 | **267.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
 | **121.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **268.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
@@ -119,7 +119,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **126.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ | **273.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |
 | **127.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | ⬜ | **274.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ |
 | **128.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ | **275.** [Dukes’s revstack interlacing conjecture](results/dukes-revstack/) | 🟡 |
-| **129.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ⬜ | **276.** [Almirón–Moyano-Fernández’s Wilf-module questions](results/almiron-moyano-wilf-module-questions/) | ✅ |
+| **129.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ✅ | **276.** [Almirón–Moyano-Fernández’s Wilf-module questions](results/almiron-moyano-wilf-module-questions/) | ✅ |
 | **130.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ | **277.** [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | 🟢 |
 | **131.** [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | 🟡 | **278.** [Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture](results/tengely-ulas-zygadlo/) | ✅ |
 | **132.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ | **279.** [Gawron–Ulas’s partition-sign nonperiodicity conjecture](results/gawron-ulas-partition-signs/) | ✅ |
