@@ -53,7 +53,7 @@ For this prime our tuple has no strict witness, so there is a signed permutation
 
 where the last inequality follows from $m=6p>288$. This contradiction forces parallelism. Primitivity and positivity yield the consecutive speeds. At $t=1/9$ these speeds attain $1/9$, and among $0,t,\ldots,8t$ two are always at circular distance at most $1/9$. This proves both directions.
 
-The classification is an unrefereed computer-assisted result without a Lean formalization. Run the verifier with Python 3.10 or later and a C++20 compiler from the repository root.
+The classification is a computer-assisted result without a Lean formalization. Run the verifier with Python 3.10 or later and a C++20 compiler from the repository root.
 
 ```sh
 python3 results/tight-eight-speeds/verify.py

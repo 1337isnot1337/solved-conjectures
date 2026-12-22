@@ -1,6 +1,6 @@
 # Barket et al.'s Cayley-diameter conjecture
 
-**Status:** false as stated, with an infinite counterexample family and a corrected exhaustive classification for the undirected diameter used in the source. Unrefereed; no claim of exclusive priority.
+**Status:** false as stated, with an infinite counterexample family and a corrected exhaustive classification for the undirected diameter used in the source. No exclusive priority is claimed.
 
 Rashid Barket, Enrico Grimaldi, Yacoub Hendi, Edward Hirst, Adam Onus, and Harmeet Singh, [*Learning the Graphical Nature of Symmetries*](https://arxiv.org/html/2607.12026v1), Conjecture 4.2, assert that if
 ```math

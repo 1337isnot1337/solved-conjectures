@@ -174,5 +174,4 @@ three-cell result. The separate negative-priority audit records the
 remaining search and archive limits.
 
 No finite numerical screen or Lean execution was used in this review.
-The first-moment input remains the explicitly credited unrefereed prior
-manuscript, whose written argument was checked in the earlier notes.
+The first-moment input remains the earlier manuscript, whose written argument was checked in the earlier notes.

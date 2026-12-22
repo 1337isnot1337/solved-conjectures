@@ -312,5 +312,5 @@ Together, (1) and (18)–(20) show that this balanced family has deficit of orde
 
 The underlying all-cell low-negative-correlation theorem and its [bounded negative-specific source audit](NEGATIVE_PRIOR_AUDIT.md) are the source boundary for this corollary. The weighted-distance lemma adds the quantitative transfer estimate; the small-positive-deficit localization is established explicitly in Section 3 rather than inferred from a no-worse-competitor argument.
 
-The prior balanced first-moment extremum and covariance identities remain credited to their public unrefereed source. The theorem does not cover all negative correlations, optimize the constants, or settle the full Standard Simplex conjecture. This addition creates no result-table entry and no resolution count.
+The prior balanced first-moment extremum and covariance identities remain credited to the earlier preprint. The theorem does not cover all negative correlations, optimize the constants, or settle the full Standard Simplex conjecture. This addition creates no result-table entry and no resolution count.
 

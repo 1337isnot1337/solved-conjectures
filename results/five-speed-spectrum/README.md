@@ -8,7 +8,7 @@ The values below 1/5 are exactly s/(5s+1) for positive integers s. Cordella’s 
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

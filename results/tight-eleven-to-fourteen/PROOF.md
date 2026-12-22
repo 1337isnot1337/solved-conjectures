@@ -58,4 +58,4 @@ At a node $x\bmod m$ enumerate all children $`y_i=x_i+m\epsilon_i`$ modulo $2m$.
 
 Every one of the 258 prime searches terminates. In every search the recorded directions are exactly the integer sets in the theorem for its respective number of speeds. Finally, their exact maxima can be computed at $t=j/(a+b)$ for two distinct speeds. They contain 1 and 2, so their maximum is below $1/2$. Every positive local maximum below $1/2$ has two active slopes of opposite signs, which forces such a denominator. The verifier obtains precisely $1/(k+1)$ in all five cases. [Binary lift code](lift.cpp) · [Arithmetic and exact maxima](verify.py)
 
-This is an unrefereed computer-assisted proof. Its new verifier replays the deductions from the prior modular sieve results. The cited papers and their archives supply the underlying exhaustive prime-level calculations.
+This is a computer-assisted proof. Its new verifier replays the deductions from the prior modular sieve results. The cited papers and their archives supply the underlying exhaustive prime-level calculations.

@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Issue #148](https://github.com/1337isnot1337/solved-conjectures/issues/148)
 
-**Status:** Written proof, computer-assisted in finitely many described places, all of which `verify.py` reproduces. It has been through one independent referee pass by a second model instance, which found no error; the minor gaps and notation remarks it raised are addressed in the note. The note is otherwise unrefereed.
+**Status:** Written proof, computer-assisted in finitely many described places, all of which `verify.py` reproduces. It has been through one independent referee pass by a second model instance, which found no error; the minor gaps and notation remarks it raised are addressed in the note.
 
 **Lean status:** none. No Lean formalization is included.
 

@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Issue #147](https://github.com/1337isnot1337/solved-conjectures/issues/147)
 
-**Status:** Written proof for every even $`d\ge 6`$. It has been through one independent referee pass by a second model instance, which found no mathematical error; the justifications it asked for are included. The note is otherwise unrefereed. The finite checks cover $`d=4`$ and $`d=6`$ only.
+**Status:** Written proof for every even $`d\ge 6`$. It has been through one independent referee pass by a second model instance, which found no mathematical error; the justifications it asked for are included. The finite checks cover $`d=4`$ and $`d=6`$ only.
 
 **Lean status:** partial. The actual real-coloring reduction and the Hall construction of a spanning edge order (Steps 1–3) have passed strict Lean builds, the complete declaration audit, and exact stock-kernel replay. The actual run/table construction, Steps 4–8, and the final circular-index equality remain outside this checkpoint. [Formalization scope](FORMALIZATION.md) · [Independent Lean review](LEAN_REVIEW.md). No complete formalization is counted.
 

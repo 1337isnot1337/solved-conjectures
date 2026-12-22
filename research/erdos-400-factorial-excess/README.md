@@ -1,6 +1,6 @@
 # The factorial excess of Erdős and Graham
 
-**Partial results for [Erdős 400](https://www.erdosproblems.com/400), [issue 1394](https://github.com/1337isnot1337/solved-conjectures/issues/1394).** The [two-factor proof](two-factors/README.md) gives the sharp typical and summatory asymptotics for $k=2$, with coefficient $1/\log 2$. It uses a [finite interval-arithmetic verification](two-factors/verify.py). The existence of both limiting coefficients for $k\ge3$ remains open. The results are unrefereed and have no independent mathematical review or Lean verification.
+**Partial results for [Erdős 400](https://www.erdosproblems.com/400), [issue 1394](https://github.com/1337isnot1337/solved-conjectures/issues/1394).** The [two-factor proof](two-factors/README.md) gives the sharp typical and summatory asymptotics for $k=2$, with coefficient $1/\log 2$. It uses a [finite interval-arithmetic verification](two-factors/verify.py). The existence of both limiting coefficients for $k\ge3$ remains open. The results have no independent mathematical review or Lean verification.
 
 ## Lower bounds with repeated summands
 

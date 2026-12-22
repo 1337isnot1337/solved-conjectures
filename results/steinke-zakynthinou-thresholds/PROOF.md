@@ -1,6 +1,6 @@
 # Proper agnostic threshold learning with constant conditional mutual information
 
-21 November 2026. Complete proposed proof, independently checked within
+21 November 2026. Proof, independently checked within
 this research effort. The [companion Lean theorem](../../lean/Conjectures/SteinkeZakynthinou.lean)
 proves the proper threshold prize statement with its own constants. The [source audit](PRIOR_AUDIT.md) found no earlier
 resolution of the exact separately rewarded threshold problem.
