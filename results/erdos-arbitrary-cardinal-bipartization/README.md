@@ -20,3 +20,11 @@ construction, not the separate exact-ℵ₁ question.
 The written proof has no external referee report. The finite replays check
 parts of the construction; the proof handles all graphs in the
 chosen shift family and the transfinite chromatic lower bound.
+
+## Prove2Me submissions
+
+- [Strict all-orders deletion bound above every infinite cardinal](../../integrations/prove2me/missions/erdos-arbitrary-cardinal-bipartization/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_fe/hex_c2/Sol_Prove2MeCardinalBipartization_small_finite_bipartization.lean) · [@Louis](https://prove2.me/submissions/a0a11583-d923-4c5f-ae13-92ac24602fd8) · 2026-12-02
+
+The general cardinal bound is distinct from the exact first-uncountable-cardinal question.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

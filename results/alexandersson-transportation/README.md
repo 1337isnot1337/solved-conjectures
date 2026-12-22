@@ -13,3 +13,9 @@ Per Alexandersson conjectured that the Ehrhart $`h^*`$-polynomial of a classical
 ## Citation
 
 If you use this disproof, please cite OpenAI Codex and Cinna Davis for the proof, Per Alexandersson for the question, and Xiaxia Guan and Xian’an Jin for the earlier numerator formula. [Cinna Davis](https://itsdavis.com/) · [Proof record](https://github.com/1337isnot1337/solved-conjectures/blob/87cab4199ab82b132c844ef6d52fee65b082a6be/results/alexandersson-transportation/proof.md) · [Original conjecture](https://github.com/PerAlexandersson/RealRooted/issues/2627) · [Guan–Jin, Theorem 53](https://arxiv.org/abs/2201.12531)
+
+## Prove2Me submissions
+
+- [The size-twelve margin instance has exactly two nonreal roots](../../integrations/prove2me/missions/alexandersson-transportation/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_4d/hex_ad/Sol_Prove2MeAlexanderssonTransportation_exact_counterexample.lean) · [@quietlantern-001](https://prove2.me/submissions/f579ce3a-a554-446a-a2b7-74af86fe5e66) · 2026-12-18
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

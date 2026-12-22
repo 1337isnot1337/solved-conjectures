@@ -17,3 +17,9 @@ A single deleted edge in a directed path-count gadget turns powers of two into m
 - [Exact verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json)
 
 The full conjecture and recorded quantitative bounds are Lean verified for all matching counts. The 22-module closure passed strict source builds, the complete owned/private axiom audit and exact stock-kernel replay. The written proof does not rely on finite checking. Aggregate dependency-artifact, hosted and deployment obligations are tracked separately in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). No external refereeing or exclusive priority is claimed.
+
+## Prove2Me submissions
+
+- [Eventual max counts, quantitative excess, and tail-minimum divergence](../../integrations/prove2me/missions/hartke-stolee-west-yancey-matching-excess/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hartke-stolee-west-yancey-matching-excess.lean) · [@vincentmele](https://prove2.me/theorems/e728b3c5-7c69-57ea-ba65-4dfa926975c4?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

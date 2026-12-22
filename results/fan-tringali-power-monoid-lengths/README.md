@@ -10,3 +10,9 @@ A finite grid gadget makes all atomic factorizations correspond to the maximal c
 - [Independent audit](AUDIT.md)
 - [Exact graph gadget checker](check.py)
 - [Discovery issue #414](https://github.com/1337isnot1337/solved-conjectures/issues/414)
+
+## Prove2Me submissions
+
+- [One subset realizes each spectrum in both monoids](../../integrations/prove2me/missions/fan-tringali-power-monoid-lengths/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_be/hex_e9/Sol_Prove2MeFanTringaliPowerLengths_same_spectrum_both_monoids.lean) · [@ichxorya](https://prove2.me/submissions/9ad1b77d-2238-439d-ac51-c4643bbdac30) · 2026-12-17. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

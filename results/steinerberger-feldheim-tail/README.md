@@ -11,3 +11,9 @@ The proof compares both proposed normalizations with a single explicit, uniform 
 - [Sharp integral rate test for convex log tails](CONVEX-HAZARD-RATE.md)
 - [Source scope and independent review](AUDIT.md)
 - [Discovery issue #396](https://github.com/1337isnot1337/solved-conjectures/issues/396)
+
+## Prove2Me submissions
+
+- [Both strict violations at every positive threshold](../../integrations/prove2me/missions/steinerberger-feldheim-tail/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_0c/hex_53/Sol_Prove2MeSteinerbergerFeldheimTail_both_uniform_violations.lean) · [@mrfancypants](https://prove2.me/submissions/07877c91-5391-4f05-9b49-7719357d5a3e) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

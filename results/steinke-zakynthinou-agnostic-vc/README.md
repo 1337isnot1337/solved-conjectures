@@ -67,3 +67,9 @@ The learner gives each training mistake a random weight and regularizes the entr
 To typeset the paper, run `tectonic paper.tex` in this directory. From the repository root, run `python3 scripts/verify_agnostic_vc.py --fetch-cache` with the pinned Lean toolchain available. It builds the theorem, elaborates all local proof files with warnings as errors, audits their declarations and replays their compiled proofs with the pinned kernel checker. The `verify.py` diagnostic separately checks selected finite-dimensional estimates. [Verification receipt](verification.json) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/240)
 
 The authors advertised **US$500** for a proof and **US$300** for a disproof of Conjecture 6. The measurable theorem is a partial result on that unrestricted question. The repository records no award. The real-threshold case has a separate result and prize. [Original statement and prize, §§2–3](https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf) · [Literature audit](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/bounty-continuation-2026-11-21/learning-information/vc-information-complexity-target.md) · [Threshold result](../steinke-zakynthinou-thresholds/)
+
+## Prove2Me submissions
+
+- [The same proper learner meets both exact fixed-pool bounds](../../integrations/prove2me/missions/steinke-zakynthinou-agnostic-vc/goal.lean) · [Lean port](../../integrations/mission-proofs/live/steinke-zakynthinou-agnostic-vc.lean) · [@vincentmele](https://prove2.me/theorems/e204f600-9eec-5188-8ece-09aa3ee3de9b?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -10,3 +10,9 @@ The lower bound comes from an explicit interval additive basis. The upper bound 
 - [Discovery issue #408](https://github.com/1337isnot1337/solved-conjectures/issues/408)
 
 - [Lean formalization and precise scope](LEAN.md)
+
+## Prove2Me submissions
+
+- [Uniform infinite counterexample family with exact genus and type](../../integrations/prove2me/missions/chappelon-ramirez-stamate-leaf-type/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_ea/hex_41/Sol_Prove2MeNumericalSemigroupLeafType_infinite_counterfamily.lean) · [@mrfancypants](https://prove2.me/submissions/6447034f-46f3-4816-964a-cc53c8afa49a) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
