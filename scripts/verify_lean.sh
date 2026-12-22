@@ -9582,6 +9582,24 @@ modules=(
   Conjectures.DensityFolkmanColoringHit
   Conjectures.DensityFolkmanColoringMain
   Conjectures.DensityFolkman
+  Conjectures.PermExpandersAccounting
+  Conjectures.PermExpandersSpectral
+  Conjectures.PermExpandersAbelian
+  Conjectures.PermExpandersAltFactor
+  Conjectures.PermExpandersGroupTools
+  Conjectures.PermExpandersToolsSq
+  Conjectures.PermExpandersToolsTree
+  Conjectures.PermExpandersTools
+  Conjectures.PermExpandersSync
+  Conjectures.PermExpandersAlternating
+  Conjectures.PermExpandersWreath
+  Conjectures.PermExpandersBlocks
+  Conjectures.PermExpandersCollision
+  Conjectures.PermExpandersPrimitive
+  Conjectures.PermExpandersMatrixRound
+  Conjectures.PermExpandersWalkOp
+  Conjectures.PermExpandersSignCorrect
+  Conjectures.PermExpandersMain
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

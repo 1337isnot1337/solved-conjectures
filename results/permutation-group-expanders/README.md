@@ -4,7 +4,7 @@
 
 This addresses the size problem of [Arvind, Mukhopadhyay, Nimbhorkar and Vasudev, §6](https://arxiv.org/pdf/1201.3181#page=11), including both solvable and general permutation groups. The order in the degree of the action is best possible. Independent swaps on $\lfloor n/2\rfloor$ disjoint pairs give an elementary abelian group requiring that many generators. The result makes no optimality claim for each individual group, for the dependence on $\log|G|$ alone or for the dependence on $\epsilon$.
 
-**Status.** Written argument with [author audit and finite cross-checks](REVIEW.md). There has been no independent review or Lean verification. [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1639) · [Sources and scope](sources.md)
+**Status.** Partial Lean verification covers the linear-size constant-gap and prescribed-bias expanding set theorems under explicit published `Prop` hypotheses, together with unconditional proofs of the Gabber–Galil bound, cyclic-product bias and the $`\lfloor n/2\rfloor`$ sharpness lower bound ([Lean entry point](../../lean/Conjectures/PermExpandersMain.lean), [formalization scope](FORMALIZATION.md)). Polynomial-time complexity and variable-$`\epsilon`$ asymptotics remain written proofs with [author audit and finite cross-checks](REVIEW.md) and no independent review. [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1639) · [Sources and scope](sources.md)
 
 ## What changes with the error
 

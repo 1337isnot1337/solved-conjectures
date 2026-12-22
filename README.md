@@ -34,7 +34,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **22.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ | **47.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ |
 | **23.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ | **48.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
 | **24.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ | **49.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ |
-| **25.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ | **50.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ |
+| **25.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | 🟡 | **50.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ |
 
 <details>
 <summary><strong>More ranked results</strong></summary>
