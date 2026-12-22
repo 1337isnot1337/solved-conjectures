@@ -22,6 +22,8 @@ Let $F(n)$ count the maximum possible number of unordered unit pairs among $n$ d
 
 The [elementary construction](MOMENTS.md#a-scale-using-one-fixed-interaction) gives $L\gtrsim\log n$ as $n\to\infty$. Thus for extremisers all three upper bounds improve from $O(A)$ to $o(A)$. These conclusions leave the growth of $F(n)$ open. In particular they do not show that the function defined by the integral is any easier to estimate than $F(n)$.
 
+[Theorem 6](BINARY.md) sharpens the integral estimate by keeping track of the two possible intersections of a pair of circles.
+
 ## An activation lemma
 
 Work in a finite simple graph in which two distinct vertices have at most two common neighbours. In one round, activate every vertex with at least three already active neighbours. Active vertices stay active.

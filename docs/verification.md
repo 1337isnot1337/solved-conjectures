@@ -13,16 +13,17 @@ also tests the combined imports and required declarations.
 
 ## Erdős’s planar unit-distance problem
 
-The [unit-distance proofs](../results/erdos-unit-distance-moments/) are written arguments. In a Python 3.12 environment with SymPy installed, run all four scripts with assertions enabled. The workflow uses SymPy 1.14.0.
+The [unit-distance proofs](../results/erdos-unit-distance-moments/) are written arguments. In a Python 3.12 environment with SymPy installed, run all five scripts with assertions enabled. The workflow uses SymPy 1.14.0.
 
 ```sh
 python3 -I -B results/erdos-unit-distance-moments/verify_moments.py
 python3 -I -B results/erdos-unit-distance-moments/verify_jacobian.py
 python3 -I -B results/erdos-unit-distance-moments/verify_anchors.py
 python3 -I -B results/erdos-unit-distance-moments/verify_trees.py
+python3 -I -B results/erdos-unit-distance-moments/verify_binary.py
 ```
 
-The first checks four determinants, six integrations and 256 ordered samples including collisions. The second checks the two-circle change of variables, 5,040 orders of seven points and 256 lattice displacements. The third checks 1,680 pairs of circles, 438 centre reconstructions and four weighted multiplication matrices. The fourth checks all 134,217,728 subsets of leaves at height three by grouping them into 667 classes. It also checks 16 pairs of embeddings on a scaled lattice. These examples do not evaluate the full moment formula or prove the general assertions.
+The first checks four determinants, six integrations and 256 ordered samples including collisions. The second checks the two-circle change of variables, 5,040 orders of seven points and 256 lattice displacements. The third checks 1,680 pairs of circles, 438 centre reconstructions and four weighted multiplication matrices. The fourth checks all 134,217,728 subsets of leaves at height three by grouping them into 667 classes. It also checks 16 pairs of embeddings on a scaled lattice. The fifth checks 65,536 binary overlap patterns at height four, 1,464 at greater heights, 256 maps with alternate parents and 5,160 paths of length five. These examples do not evaluate the full moment formula or prove the general assertions.
 
 ## Binary symmetric channel reliability
 

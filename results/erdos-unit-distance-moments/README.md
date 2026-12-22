@@ -32,10 +32,12 @@ The order of recovery also controls the algebra needed. Arbitrarily close to eac
 
 For a [smaller set of anchors](TREES.md), put $A=n(n-1)/F(n)$ and $L=F(m)/m$ for $m=\lfloor n^{1/3}\rfloor$ and large $n$. The improved upper bound is $O(A/\sqrt L)$ both for the number of known points needed and for the error in the integral estimate. To obtain the improvement, grow many small ternary trees of unit edges and control how their leaves overlap. Each vertex needs just three known neighbours for reconstruction, even in configurations containing many four-cycles.
 
+For the integral, [two earlier neighbours suffice](BINARY.md) when their directions are independent. The intersection of the two circles can have a second point. Keeping track of that alternative gives the stronger error $O(A/D)$, where $D$ is the maximum of $1$ and the densities $F(j)/j$ with $j\le n$ and $F(j)\le A$. For large $n$ we have $D\ge L$. The three-neighbour argument still gives unique reconstruction.
+
 ## Scope and checks
 
 The growth of the integral exponent as a function of $n$ is still unknown. These results leave the classical gap between upper and lower growth bounds open. We make no claim that the formulas settle the intended estimation problem.
 
-OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py), [anchor checks](verify_anchors.py) and [overlap checks](verify_trees.py) on small examples.
+OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py), [anchor checks](verify_anchors.py), [ternary overlap checks](verify_trees.py) and [binary overlap checks](verify_binary.py) on small examples.
 
 If you use these formulas, please cite OpenAI Codex and Cinna Davis, [the result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-unit-distance-moments) and [the project](https://itsdavis.com/).
