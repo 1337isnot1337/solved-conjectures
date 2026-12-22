@@ -14,6 +14,6 @@ The proof bounds larger sets by passing to the quotient in which the last proper
 
 **Verification.** The asymptotic proof is analytic. The stronger classification uses a computer-assisted check below 4,096. Run `python3 verify.py` in this directory with the standard library. There has been no independent mathematical review.
 
-**Lean status:** partial. [`LeQiuOrderRatio.lean`](../../lean/Conjectures/LeQiuOrderRatio.lean) proves the lower bound unconditionally and the upper bound and asymptotic from Kneser’s addition theorem, which enters as an explicit hypothesis. It uses only the standard axioms. The classification from order ten onwards and the finite check are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`LeQiuExactRatio.lean`](../../lean/Conjectures/LeQiuExactRatio.lean) proves the whole theorem with no assumed hypothesis, using only the standard axioms: the asymptotic, the exact maximum and its maximizers from order ten onwards, the comparison with noncyclic groups, and the orders two to nine. The finite checks run in the Lean kernel. See the [formalization scope](FORMALIZATION.md).
 
 If you use the result, please cite [Cinna Davis’s project](https://itsdavis.com/) and the [proof](PROOF.md), credit the authors, and retain credit to [Lê and Qiu](https://doi.org/10.2140/involve.2025.18.737) for the problem and the earlier authors for the diameter bounds.

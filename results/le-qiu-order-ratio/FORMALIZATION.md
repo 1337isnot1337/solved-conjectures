@@ -1,56 +1,77 @@
-# Lean formalization of the order ratio asymptotic
+# Lean formalization of the order ratio theorem
 
-The target is the main asymptotic of the [written proof](PROOF.md): for the cyclic group of order $n$,
+The whole theorem of the [written proof](PROOF.md) is proved in Lean with no unproved hypothesis. This includes the asymptotic, the exact maximum and its equality case for every order from ten onwards, the comparison with noncyclic groups, and the small orders.
 
-```math
-g(\mathbb Z/n\mathbb Z)=\sqrt{n/3}+O(n^{1/4}).
-```
+There are two modules.
 
-The module is [LeQiuOrderRatio.lean](../../lean/Conjectures/LeQiuOrderRatio.lean), namespace `LeQiuOrderRatio`. It checks with no `sorry`, no custom axioms and no `native_decide`. Every theorem below depends only on `propext`, `Classical.choice` and `Quot.sound`.
+- [LeQiuExactRatio.lean](../../lean/Conjectures/LeQiuExactRatio.lean), namespace `LeQiuExactRatio`, contains the final theorems.
+- [LeQiuOrderRatio.lean](../../lean/Conjectures/LeQiuOrderRatio.lean), namespace `LeQiuOrderRatio`, contains the definitions, the Wong–Coppersmith bound, the covering lemma for pairs and an asymptotic that assumes Kneser's theorem.
+
+Neither uses `sorry`, custom axioms or `native_decide`. The final theorems depend only on `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
 
-For a finite set `A` in an additive abelian group, `kfold A k` is the $k$-fold sumset $kA$ with repetition. It is defined recursively, with $`0A=\{0\}`$. `upTo A h` is the union of $iA$ over $0\le i\le h$. `IsStrongOrder A t` says $t$ is the least positive integer with $tA=G$. `IsWeakOrder A h` says $h$ is the least integer with $\bigcup_{i\le h}iA=G$. `ratioSet G` is the set of $t/h$ over all finite subsets with both orders finite, and `g G` is its supremum. In a finite group this set is finite (`ratioSet_finite`), so the supremum is the maximum in the source's definition. The main theorems use `ZMod n`.
+For a finite set `A` in an additive abelian group, `kfold A k` is the $k$-fold sumset $kA$ with repetition, and $`0A=\{0\}`$. `upTo A h` is the union of $iA$ over $0\le i\le h$. `IsStrongOrder A t` says $t$ is the least positive integer with $tA=G$. `IsWeakOrder A h` says $h$ is the least integer with $\bigcup_{i\le h}iA=G$. `ratioSet G` is the set of ratios $t/h$ over all finite subsets with both orders finite, and `g G` is its supremum. For a finite group `g_mem_ratioSet` proves that this supremum is attained, so it is the maximum in the source.
+
+`D n` is the least weak order among the pairs $`\{a,a+1\}`$ in $\mathbb Z/n\mathbb Z$. It is defined as an infimum of natural numbers, and `D_attained` proves that a pair attains it for $n\ge2$.
 
 ## Main theorems
+
+In `ratio_le`, `ratio_eq_iff` and `g_lt_of_not_isAddCyclic`, `G` is any finite abelian group and `Nat.card G` is its order. In the first two, `A` is a subset of `G`.
 
 **Lean excerpt**
 
 ```lean
-theorem g_asymptotic (hK : KneserHypothesis) (n : ℕ) (hn : 100000 ≤ n) :
+theorem ratio_le [Finite G] (hn : 10 ≤ Nat.card G) {A : Finset G} {t h : ℕ}
+    (ht : IsStrongOrder A t) (hw : IsWeakOrder A h) :
+    (t : ℝ) / h ≤ ((Nat.card G : ℝ) - 1) / D (Nat.card G)
+
+theorem ratio_eq_iff [Finite G] (hn : 10 ≤ Nat.card G) {A : Finset G} {t h : ℕ}
+    (ht : IsStrongOrder A t) (hw : IsWeakOrder A h) :
+    (t : ℝ) / h = ((Nat.card G : ℝ) - 1) / D (Nat.card G) ↔
+      (∃ a b : G, a ≠ b ∧ A = {a, b} ∧ AddSubgroup.zmultiples (b - a) = ⊤) ∧
+        h = D (Nat.card G)
+
+theorem g_eq {n : ℕ} (hn : 10 ≤ n) : g (ZMod n) = ((n : ℝ) - 1) / D n
+
+theorem g_lt_of_not_isAddCyclic [Finite G] {n : ℕ} (hcard : Nat.card G = n) (hn : 10 ≤ n)
+    (hG : ¬ IsAddCyclic G) : g G < g (ZMod n)
+
+theorem g_two : g (ZMod 2) = 1
+
+theorem g_small {n : ℕ} (h3 : 3 ≤ n) (h9 : n ≤ 9) :
+    g (ZMod n) = max 2 (((n : ℝ) - 1) / D n)
+
+theorem g_asymptotic (n : ℕ) (hn : 100000 ≤ n) :
     |g (ZMod n) - Real.sqrt ((n : ℝ) / 3)| ≤ 7 * (n : ℝ) ^ ((1 : ℝ) / 4)
 
-theorem g_isBigO (hK : KneserHypothesis) :
+theorem g_isBigO :
     ∃ C : ℝ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
       |g (ZMod n) - Real.sqrt ((n : ℝ) / 3)| ≤ C * (n : ℝ) ^ ((1 : ℝ) / 4)
 ```
 
-The two directions are proved separately.
-
-- `le_g` (unconditional): for $n\ge 100000$, $\sqrt{n/3}-7n^{1/4}\le g(\mathbb Z/n\mathbb Z)$.
-- `g_le` (assumes `KneserHypothesis`): for $n\ge3$, $g(\mathbb Z/n\mathbb Z)\le\sqrt{n/3}+1$.
-
-The supporting results are as follows.
-
-- `wong_coppersmith`: if every element of a finite abelian group $G$ is $ia+jb$ with $i+j\le h$, then $3\lvert G\rvert\le(h+2)^2$. It is proved from scratch through the minimum-distance diagram, which is shown to be the L-shaped region. `pair_weak_lower` restates it as $\sqrt{3n}-2\le h$ for every pair in $\mathbb Z/n\mathbb Z$.
-- `exists_consec_small_weak`: for $n\ge100000$ some pair $`\{a,a+1\}`$ has weak order at most $\sqrt{3n}+6n^{1/4}+15$. In place of Rødseth's theorem it uses an explicit L-shape with parameters $p$, $q=p+1$, $x$, $y$. It proves the covering lemma `cover_consec` and an integer parameter search `exists_params`. Rødseth's Theorem 3, the bound $D(n)<\sqrt{3n}+(3n)^{1/4}+5/2$ for $n>1200$ cited by the written proof, is not formalized; the weaker explicit bound suffices for the $O(n^{1/4})$ asymptotic.
-- `consec_strong`: $`\{a,a+1\}`$ has strong order $n-1$. `pair_strong_le`: every pair of finite strong order has strong order at most $n-1$. `pair_ratio_le` gives the unconditional pair bound $t/h\le\sqrt{n/3}+1$.
-- `large_set_bound` (assumes `KneserHypothesis`): if $\lvert A\rvert\ge3$, $t\ge2$ and $h\ge1$, then $2t\le n$ and $2t\le h^2+3h$. This is the written proof's quotient argument. It is carried out with the stabilizer $H$ of $(t-1)A$ and the $H$-periodic sets $iA+H$ inside $\mathbb Z/n\mathbb Z$. It uses $2t\le h^2+3h$, which is slightly weaker than the written bound $t\le\lfloor(h+1)^2/2\rfloor$ and suffices for the asymptotic.
-
-## The Kneser hypothesis
-
-Kneser's addition theorem is not in Mathlib, so `KneserHypothesis` states it as an explicit hypothesis. For every $n$ and nonempty $A,B\subseteq\mathbb Z/n\mathbb Z$, let $H$ be the stabilizer of $A+B$. Then
+In words, let $G$ be a finite abelian group of order $n\ge10$ and let $A$ have strong order $t$ and weak order $h$. Then
 
 ```math
-\lvert A+H\rvert+\lvert B+H\rvert\le\lvert A+B\rvert+\lvert H\rvert .
+\frac th\le\frac{n-1}{D(n)}.
 ```
 
-The stabilizer `stab S` is the set of $g$ with $`S+\{g\}=S`$. The hypothesis is used only in the upper bound, for sets of size at least three. Consequently `g_asymptotic`, `g_isBigO`, `g_le` and `large_set_bound` are conditional on it. The theorems `le_g`, `wong_coppersmith`, `pair_weak_lower`, `pair_ratio_le`, `pair_strong_le`, `exists_consec_small_weak` and `consec_strong` are unconditional.
+Equality holds exactly when $A$ has two elements whose difference generates $G$ and $h=D(n)$. So the cyclic group has maximum $(n-1)/D(n)$, each of its maximizers is such a pair, and every noncyclic group of the same order has a strictly smaller maximum.
+
+## The proof in Lean
+
+- `large_set_bound`: in every finite abelian group of order $n$, a set with at least three elements satisfies $2t\le n$ and $2t\le(h+1)^2$. For integer $t$ this is the written bound $t\le\min(\lfloor n/2\rfloor,\lfloor(h+1)^2/2\rfloor)$. The proof passes to the quotient by the stabilizer of $(t-1)A$, as in the written argument. It uses Kneser's theorem for all abelian groups, `kneser_general` in [PlagneExactOrder.lean](../../lean/Conjectures/PlagneExactOrder.lean), and `wong_coppersmith` when the image of $A$ has two elements.
+- `pair_generates` and `pair_orders`: if a pair has finite strong order, its difference generates the group. If the difference generates a group of order $n\ge2$, the strong order is $n-1$ and the weak order is at least $D(n)$.
+- `D_le_large`: if $n\ge10000$ and $r=\lfloor\sqrt n\rfloor$, then $D(n)\le2r-3$. Parameters in the covering lemma `cover_consec` are chosen explicitly. This replaces Rødseth's theorem, which is not formalized.
+- `beats_D`: for every $n\ge10$ other than 17 and 25, the pair ratio is larger than any ratio that `large_set_bound` allows. For $n\lt10000$ the kernel evaluates a search over the parameters of `cover_consec`. The orders 15, 35, 49 and 143 use explicit pairs.
+- `triples_17` and `triples_25`: at orders 17 and 25 the bound leaves one possible tie each, $(h,t)=(3,8)$ and $(4,12)$, and only for sets of three elements. The kernel checks all three-element subsets of the two cyclic groups, stored as bit patterns. `triple_exponent_five` handles the noncyclic group of order 25.
+- `g_small` needs no enumeration. For $n\le9$, `large_set_bound` gives $t\le2h$ for sets with at least three elements. The set of nonzero elements has strong order two and weak order one when $n\ge3$, by `two_le_g`.
+- `kneserHypothesis_holds` proves the hypothesis `KneserHypothesis` of the earlier module from `kneser_general`. The two asymptotic theorems then follow from their conditional versions there.
 
 ## Scope
 
-Covered: the main asymptotic with explicit constants. These are $C=7$ for $n\ge100000$, and the upper bound $\sqrt{n/3}+1$ holds for every $n\ge3$. The result is conditional only on the precisely stated Kneser theorem.
+Every part of the theorem in the written proof is covered. The finite checks are evaluated inside the Lean kernel and do not rely on [verify.py](verify.py).
 
-Not covered: the classification for $n\ge10$, that every maximizer is a pair with generating difference and that $g=(n-1)/D(n)$. Also not covered are the comparison with noncyclic abelian groups, the small values for $n\le9$ and the finite computation below 4,096 in [verify.py](verify.py). The exact written larger-set bound $t\le\min(\lfloor n/2\rfloor,\lfloor(h+1)^2/2\rfloor)$ is replaced by the weaker $2t\le\min(n,h^2+3h)$.
+Some intermediate statements of the written argument are not formalized because the Lean proof does not need them. These include Rødseth's bound $D(n)\lt\sqrt{3n}+(3n)^{1/4}+5/2$ for $n>1200$, the translation between steps $1,s$ and consecutive pairs, the test with $K(n)$ from the verifier, and the list of numerical values of the maximum for orders two to nine, of which only the value at two is stated in Lean.
 
-[Lean source](../../lean/Conjectures/LeQiuOrderRatio.lean)
+[Lean source](../../lean/Conjectures/LeQiuExactRatio.lean)

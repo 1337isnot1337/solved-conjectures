@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Complete Lean proof of the strong and weak order ratio
+
+A new Lean module proves the whole [theorem on the ratio of strong and weak orders](results/le-qiu-order-ratio/FORMALIZATION.md) with no assumed hypothesis. For every order $`n\ge10`$ the maximum over subsets of the cyclic group is $`(n-1)/D(n)`$, where $`D(n)`$ is the least weak order of a consecutive pair. Every maximizer is a pair with generating difference, and noncyclic abelian groups of the same order have a smaller maximum. Orders two to nine and the asymptotic are included. Kneser’s theorem, an assumption of the earlier module, comes from the module on Plagne’s conjecture. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the FCC/BCC cold-spot theorem
 
 A new Lean module proves the [cold-spot theorem](results/betermin-fcc-bcc-cold-spots/FORMALIZATION.md) for the checkerboard lattices $`D_n`$ and their duals in every dimension $`n\ge3`$: at every positive Gaussian scale the minimizing translations are exactly the deep holes, and both are listed explicitly. In dimension three these are the FCC and BCC lattices of Bétermin’s conjecture. The case of $`D_n`$ with $`n\ge4`$ was proved earlier by Yu Li and Qihang Wang ([doi:10.5281/zenodo.23567522](https://doi.org/10.5281/zenodo.23567522)). The module uses only the standard axioms and no assumed theorem.
