@@ -2,7 +2,7 @@
 
 **12 December 2026, author self-audit.** [Proof](proof.md) · [Source and attribution record](sources.md) · [Supplementary calculation](check.py) · [Issue 1151](https://github.com/1337isnot1337/solved-conjectures/issues/1151).
 
-The theorem is the existential assertion of [Erdős 1035](https://www.erdosproblems.com/1035) for finite simple graphs, with a spanning subgraph and a strict degree inequality. The proof is written. There has been no independent mathematical review, external refereeing or Lean verification. The finite calculations below test parts of the argument. They do not establish the asymptotic theorem.
+The theorem is the existential assertion of [Erdős 1035](https://www.erdosproblems.com/1035) for finite simple graphs, with a spanning subgraph and a strict degree inequality. The proof is written. There has been no independent mathematical review, external refereeing or Lean check of this argument. A [Lean proof by a different method](FORMALIZATION.md) covers the theorem. The finite calculations below test parts of the argument. They do not establish the asymptotic theorem.
 
 ## Dependencies and conditioning
 

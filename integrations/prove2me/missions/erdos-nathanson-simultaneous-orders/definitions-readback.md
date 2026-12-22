@@ -1,0 +1,1 @@
+A Sidon set has unique two-term sums up to reordering, allowing repetitions. Exact order h requires every sufficiently large integer to be a sum of h distinct members. For each positive j < h there must be arbitrarily large integers that are not sums of j members even with repetitions.

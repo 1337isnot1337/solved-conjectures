@@ -1,6 +1,6 @@
 # Orientations of high-chromatic graphs
 
-**Lean status:** none
+**Lean status:** partial. [`Erdos761Orientations.lean`](../../lean/Conjectures/Erdos761Orientations.lean) proves the order bound for a fixed number of colours and the bound for set-defined graphs, with only the standard axioms and no assumed theorem. The quantitative estimate, the disjoint-cycle bound and the limitation construction are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 **Partial results on [Erdős problem 761](https://www.erdosproblems.com/761).** Can we direct the edges of every graph of sufficiently high chromatic number so that any partition into a prescribed number of colours contains a monochromatic directed cycle? This is the ordinary Erdős–Neumann-Lara conjecture. It remains open, even for two colours.
 
@@ -23,4 +23,4 @@ python3 results/erdos-761-orientations/checks/check-forbidden-colour-record.py
 python3 results/erdos-761-orientations/recursive/check_covers.py
 ```
 
-The [record check](checks/check-forbidden-colour-record.py) enumerates all graphs, three-colour assignments and sample sets on four vertices. The [cover and insertion check](recursive/check_covers.py) tests finite instances of the other arguments. The theorems rest on the written proofs. No independent review or formal verification is claimed.
+The [record check](checks/check-forbidden-colour-record.py) enumerates all graphs, three-colour assignments and sample sets on four vertices. The [cover and insertion check](recursive/check_covers.py) tests finite instances of the other arguments. The theorems rest on the written proofs and, where the [formalization scope](FORMALIZATION.md) says so, on Lean. No independent review is claimed.

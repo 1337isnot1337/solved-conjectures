@@ -1,0 +1,43 @@
+{
+  "name": "A universal Tutte growth rate for locally tree-like regular graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRegularTutte.universal_limit",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRegularTutte",
+      "title": "A universal Tutte growth rate for locally tree-like regular graphs — definitions",
+      "file": "Definitions/Def_Prove2MeRegularTutte.lean",
+      "natural_language_statement": "The component count includes isolated vertices of the spanning subgraph. The Tutte evaluation uses the subset expansion, and the short-cycle fraction counts vertices on at least one simple cycle of length at most L.",
+      "source": "Bencs and Csikvári, Evaluations of Tutte polynomials of regular graphs, question after Theorem 1.3, https://arxiv.org/pdf/2105.06798#page=2",
+      "tags": [
+        "tutte-polynomial",
+        "regular-graphs",
+        "graph-limits"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "224e7cc0291c983ff52c14455836a5684d7a63ad8e77912debab00f64df3eae5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRegularTutte.universal_limit",
+      "title": "A universal Tutte growth rate for locally tree-like regular graphs",
+      "file": "missions/random-cluster-regular/goal.lean",
+      "natural_language_statement": "For fixed d ≥ 2 and x,y > 0, every sequence of simple d-regular graphs with orders n tending to infinity and o(n) vertices on cycles of length at most L for each fixed L has the same limit of the nth root of the Tutte evaluation T(x,y). [Original source](https://arxiv.org/pdf/2105.06798#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-cluster-regular/tutte.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-cluster-regular/AUDIT.md)",
+      "source": "Bencs and Csikvári, Evaluations of Tutte polynomials of regular graphs, question after Theorem 1.3, https://arxiv.org/pdf/2105.06798#page=2",
+      "tags": [
+        "tutte-polynomial",
+        "regular-graphs",
+        "graph-limits"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "12b47bd42b688aeeb09f4cb582e26ce56c5c85199b33243ed8a81391ab7f7cf8"
+    }
+  ]
+}

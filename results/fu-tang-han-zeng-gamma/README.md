@@ -65,3 +65,9 @@ The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87
 ## Credit
 
 The paper's declaration of generative AI use states that the proof was found by autonomous research agents based on OpenAI Codex (GPT-6.2). Claude Opus 5.5 was used for critical review, computer verification, the Lean formalization and drafting. Claude Fable 5.2 was used for review and correction and for an independent recomputation of the numerical data. No AI tool is listed as an author. If you use this result, please cite [the paper](https://doi.org/10.5281/zenodo.24798526) and credit [@Krabs-dev](https://github.com/Krabs-dev).
+
+## Prove2Me submissions
+
+- [Nonnegative gamma coefficients and the even central coefficient](../../integrations/prove2me/missions/fu-tang-han-zeng-gamma/goal.lean) · [Lean port](../../integrations/mission-proofs/live/fu-tang-han-zeng-gamma.lean) · [@vincentmele](https://prove2.me/theorems/feab09db-2401-5f09-bcc9-aef9d86a3130?view=graph) · 2026-12-20. Port of [Yassine Smara’s proof and formalization](https://github.com/Krabs-dev/ftz123-gamma-lean/tree/33b1d65cf5176c705d2e3869170bbc657131e54a) (@Krabs-dev).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

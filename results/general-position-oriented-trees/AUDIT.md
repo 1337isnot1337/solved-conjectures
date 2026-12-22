@@ -6,7 +6,7 @@
 - [Current survey §§5.9 and 6](https://arxiv.org/html/2501.19385v5#S6) still lists an oriented-tree formula as open and distinguishes it from the spectrum, which varies the orientation.
 - Searches on 2026-11-26 combined the exact problem and author terminology with “chain partition”, “antichain”, “recurrence”, “dynamic programming”, and “linear time”. They covered the papers and later survey, bibliographic and public repository searches, and adjacent directed-geodesic and poset literature. The tree formula was not found. This is a bounded priority screen, not a claim that a short reduction cannot have circulated privately.
 - The min–max theorem invoked is [Greene–Kleitman's 1976 theorem](https://doi.org/10.1016/0097-3165(76)90077-7), not a new theorem about arbitrary posets. [Felsner and Raghavan](https://ftp.cs.ucla.edu/tech-report/1993-reports/930014.pdf) study general weighted poset families; the proof here instead computes the weighted tree optimum in linear time from the original edges.
-- No Lean formalization or outside verification is claimed.
+- No outside verification is claimed. See the later [Lean verification](../../docs/verification/shared-lean-20261218.md#orientedtreechains) for the two identities.
 
 ## Exact independent checks
 

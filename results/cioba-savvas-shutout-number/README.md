@@ -7,3 +7,9 @@ This proves the intended exponential bound in [Conjecture 3.2 of Cioba–Savvas]
 [Proof](PROOF.md) · [Audit and priority search](AUDIT.md) · [Exact regression](verify.py) · [Lean formalization](FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cioba-savvas-shutout-number/verification/receipt.json) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/905)
 
 **Verification.** The four-module Lean proof checks the universal degree inequality and the extended-natural infimum bounds. The finite-valued formulation uses the published existence of a winning graph. The identification of local and global shutout numbers also uses the source paper. The scoped strict build, axiom audit, and kernel replay passed. [Lean scope](FORMALIZATION.md)
+
+## Prove2Me submissions
+
+- [The full explicit degree condition for Breaker](../../integrations/prove2me/missions/cioba-savvas-shutout-number/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_de/hex_35/Sol_Prove2MeShutoutBreakerStrategy_degree_condition.lean) · [@ichxorya](https://prove2.me/submissions/1d0c5d9c-c499-48ba-aa8f-07b021e97c2d) · 2026-12-17. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

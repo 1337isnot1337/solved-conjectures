@@ -77,3 +77,9 @@ lake env lean -j1 -M4500 -DwarningAsError=true Conjectures/BressoudGoulden/Famil
 ## Credit
 
 The paper's declaration of generative AI use states that the counterexample was found by autonomous research agents based on OpenAI Codex (GPT-6.2), which also produced the decomposition of the proof. Claude Opus 5.5 was used for an independent computer verification, for the Lean formalization and to assist with the drafting. Claude Fable 5.2 was used for a critical review and correction of the text and the formalization, for an independent recomputation of the numerical claims, including the search of Remark 7, and for Proposition 4. No AI tool is listed as an author. If you use this result, please cite [the paper](https://doi.org/10.5281/zenodo.24799614) and credit [@Krabs-dev](https://github.com/Krabs-dev).
+
+## Prove2Me submissions
+
+- [Failure of joint unimodality](../../integrations/prove2me/missions/bressoud-goulden-unimodality/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7c/hex_76/Sol_Prove2MeBressoudGoulden_not_conjecture.lean) · [@tbxy09](https://prove2.me/submissions/ef2efeed-040f-4ed8-b9d2-a76396792856) · 2026-12-09
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

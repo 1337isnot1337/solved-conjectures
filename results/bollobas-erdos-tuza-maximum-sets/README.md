@@ -9,7 +9,7 @@
 * [Overlapping copies on a generalized quadrangle](lines.md) give an $n$-vertex graph with $\alpha(G)=k$ and $n-h(G)\le C n^{2/3}k^{1/3}(\log(2k))^A$ for all $2\le k\le n$. Equivalently this is a uniform upper bound for the Erdős–Rogers function $f_{k,k+1}(n)$. Here $h(G)$ is the least number of vertices meeting every maximum independent set.
 * [Coloring checks](check_coloring.py) · [Incidence and lifting checks](check_lines.py)
 
-This is a written proof with author checks. There has been no independent review or Lean verification.
+This disproof (`density-folkman.md`, `lines.md`, `coloring.md`, `routing.md`) is proved unconditionally in Lean 4 ([Lean entry point](../../lean/Conjectures/DensityFolkman.lean), [formalization scope](FORMALIZATION.md)) using only the standard axioms, alongside the author checks above.
 
 ## What happens at a fixed independence ratio?
 
@@ -41,4 +41,4 @@ The [three-layer construction](proof.md) and [packing lemma](packing.md) give th
 
 This concerns **maximum-cardinality** independent sets. For inclusion-maximal sets see [Erdős #611](https://www.erdosproblems.com/611). Preservation under [random sampling](https://github.com/1337isnot1337/solved-conjectures/issues/1452) is a separate question.
 
-**Lean status:** none. The proof was self-reviewed. There was no independent mathematical review.
+**Lean status:** Complete and unconditional for Hàn–Rödl–Szabó Conjecture 1, the uniform hitting and Erdős–Rogers bounds, the coloring lemma and the routing lemma ([Lean entry point](../../lean/Conjectures/DensityFolkman.lean), [formalization scope](FORMALIZATION.md)). The separate open-question partial supplements above (`logarithms.md`, `regular.md`, `proof.md`) remain written with self-review and finite checks only.

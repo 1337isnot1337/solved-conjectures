@@ -1,6 +1,6 @@
 # Eventual uniqueness forces almost perfect additive complements
 
-**Written proof, 11 December 2026.** [Issue 1490](https://github.com/1337isnot1337/solved-conjectures/issues/1490) · [Scope and sources](REVIEW.md) · [An auxiliary result on differences](https://github.com/1337isnot1337/solved-conjectures/blob/5bd30c3f070700d466c8f98772fd3423b3cbb808/research/eventual-additive-complements/README.md). No independent review or formal verification is claimed.
+**Written proof, 11 December 2026.** [Issue 1490](https://github.com/1337isnot1337/solved-conjectures/issues/1490) · [Scope and sources](REVIEW.md) · [An auxiliary result on differences](https://github.com/1337isnot1337/solved-conjectures/blob/5bd30c3f070700d466c8f98772fd3423b3cbb808/research/eventual-additive-complements/README.md). No independent review is claimed. See the later [Lean verification](../../docs/verification/shared-lean-20261218.md#eventualcomplementlimit) for the full implication.
 
 **Theorem.** Let $A,B$ be infinite subsets of the nonnegative integers. Suppose that every sufficiently large integer has exactly one representation as $a+b$ with $a\in A$, $b\in B$. Write $A(n)$ and $B(n)$ for their counting functions through $n$ inclusive. Then
 ```math

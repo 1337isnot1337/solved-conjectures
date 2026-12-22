@@ -40,3 +40,9 @@ The theorem for general $`n`$ is proved in Lean. The Python script supplies an i
 - [`BabaiPathSpectrum.lean`](../../lean/Conjectures/BabaiPathSpectrum.lean): the complete formalization.
 - [Validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json): exact checked source/object hashes, commands, and local scope.
 - [`verify.py`](verify.py): standard-library brute-force check.
+
+## Prove2Me submissions
+
+- [Exact path spectrum for every admissible size](../../integrations/prove2me/missions/babai-spectrum-paths/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_3e/hex_73/Sol_Prove2MeBabaiPathSpectrum_spectrum_eq_interval.lean) · [@ichxorya](https://prove2.me/submissions/911f5370-b12e-4e64-b068-d083c22d62bb) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

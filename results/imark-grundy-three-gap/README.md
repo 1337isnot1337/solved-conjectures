@@ -4,4 +4,6 @@ In the game i-Mark with moves “subtract one”, “halve an even pile” and �
 
 [NHLOCAL](https://github.com/NHLOCAL) contributed the theorem, the certificates and a Lean 4.19 formalization, developed with OpenAI ChatGPT (GPT-6.2). The repository wrote its own checker and exposition. The review for this publication was done by a repository agent; there has been no independent human review. [Contributor’s submission](https://github.com/1337isnot1337/solved-conjectures/issues/997) · [Sources, priority and provenance](AUDIT.md) · [Checker](check_imark_gap.py) · [Certificate data](imark_windows.json)
 
-**Lean status:** none in the repository. The contributor’s Lean 4.19.0 development was not replayed here. The repository check is [`check_imark_gap.py`](check_imark_gap.py), which needs `python-sat` and takes about a minute.
+**Lean status:** full. The recurrence defines the Grundy values of the stated game. Every interval of 240 subsequent integers contains a value three, and no smaller uniform bound works. [Lean source](../../lean/Conjectures/NHLocalIMark.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#nhlocalimark)
+
+The repository check is [`check_imark_gap.py`](check_imark_gap.py), which needs `python-sat` and takes about a minute.

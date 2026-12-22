@@ -75,3 +75,10 @@ Run `python verify.py`. The recorded run passed all membership coefficients for 
 Run `python verify_events.py`. The recorded run passed 342 pairs of a fixed surjection and a marked set, involving 438,952 signed integer determinants. The implementation uses the source's interval events directly and does not use the adjugate or Bernoulli formulas. Both verifiers use only Python's standard library.
 
 Coordination and audit: [issue #85](https://github.com/1337isnot1337/solved-conjectures/issues/85). The Python verifiers remain independent finite checks; the Lean theorems cover the unrestricted stated parameters.
+
+## Prove2Me submissions
+
+- [Tree count for every fixed map and all admissible sizes](../../integrations/prove2me/missions/bernardi-morales-delta/goal.lean) · [Lean port](../../integrations/mission-proofs/live/bernardi-morales-delta.lean) · [@vincentmele](https://prove2.me/theorems/bae74df9-8d98-54ff-9102-f278dfeeb43b?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [All rows, surjections and subset tuples in Conjecture 28](../../integrations/prove2me/missions/bernardi-morales-event-determinant/goal.lean) · [Lean port](../../integrations/mission-proofs/live/bernardi-morales-event-determinant.lean) · [@vincentmele](https://prove2.me/theorems/d6400b92-3d8f-52a2-b35b-6e18203d0635?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

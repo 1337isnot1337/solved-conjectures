@@ -33,3 +33,11 @@ The finite separation uses Hall ratio at most $`4+\varepsilon`$ and a vector chr
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/836) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-hajnal-szemeredi-independence).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific result or proof you used](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-hajnal-szemeredi-independence).
+
+## Prove2Me submissions
+
+- [Countable coloring for graphs injecting into the reals](../../integrations/prove2me/missions/erdos-hajnal-szemeredi-independence/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7f/hex_22/Sol_Prove2MeErdosHajnalVectorColoring_finite_vector_bound.lean) · [@N3thunt3r69](https://prove2.me/submissions/b656fa4f-549e-4fa3-b6d9-53e6a88ccd6f) · 2026-12-18
+
+The submitted goal is the countable-coloring theorem under a vector-coloring hypothesis. It covers only part of the independence result.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

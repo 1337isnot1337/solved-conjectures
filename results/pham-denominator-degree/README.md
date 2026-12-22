@@ -89,3 +89,9 @@ of degree 10, which is divisible by the denominator of $H_P$. The dual's numerat
 - [`tests/`](tests/) — regression checks, including two published examples.
 
 The result is a counterexample to a specific 2022 conjectural equality, not a resolution of all denominator conjectures for Bulgarian Solitaire.
+
+## Prove2Me submissions
+
+- [The primitive word and the actual limiting series](../../integrations/prove2me/missions/pham-denominator-degree/goal.lean) · [Lean port](../../integrations/mission-proofs/live/pham-denominator-degree.lean) · [@vincentmele](https://prove2.me/theorems/82695111-39b5-5fd4-a96d-285906a880f7?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

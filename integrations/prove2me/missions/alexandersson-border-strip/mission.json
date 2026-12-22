@@ -1,0 +1,41 @@
+{
+  "name": "Alexandersson’s unsigned ribbon coefficients",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeUnsignedRibbons.coefficient_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeUnsignedRibbons",
+      "title": "Alexandersson’s unsigned ribbon coefficients — definitions",
+      "file": "Definitions/Def_Prove2MeUnsignedRibbons.lean",
+      "natural_language_statement": "A diagram is a down-set of the n by n grid. A history adds edge-connected strips without a 2×2 square, using a decreasing or equal sequence of lengths padded by zeros. The coefficient multiplies the unsigned count for the first shape by the signed count for the second and sums over weights.",
+      "source": "Alexandersson, MathOverflow question 353150, https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux",
+      "tags": [
+        "young-tableaux",
+        "symmetric-functions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6c30f18b133ba7af4a66ae2be2605674adbc6e305cf1bd1c961afb8de676848d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeUnsignedRibbons.coefficient_bound",
+      "title": "Alexandersson’s unsigned ribbon coefficients",
+      "file": "missions/alexandersson-border-strip/goal.lean",
+      "natural_language_statement": "For each pair of Young diagrams λ, ν of size n, sum over partitions μ of n the number of ribbon tableaux of λ of weight μ times the signed count for ν. The sum is nonnegative and for n ≥ 3 at least a third the product of their standard tableau counts. Add ribbons largest first. A ribbon is edge-connected with no 2×2 square and contributes sign (−1)^(rows−1). [Original source](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/alexandersson-border-strip/ALL-DEGREES.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/alexandersson-border-strip/AUDIT.md)",
+      "source": "Alexandersson, MathOverflow question 353150, https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux",
+      "tags": [
+        "young-tableaux",
+        "symmetric-functions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "de2b1758f562c83baaf5a298573f75f829ee36900cfbce309406fe6ca4fca3c2"
+    }
+  ]
+}

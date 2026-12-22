@@ -1,0 +1,41 @@
+{
+  "name": "Botsford’s sharp order for interval difference sets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeIntervalDifferences.sharp_order",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIntervalDifferences",
+      "title": "Botsford’s sharp order for interval difference sets — definitions",
+      "file": "Definitions/Def_Prove2MeIntervalDifferences.lean",
+      "natural_language_statement": "A distance is a positive difference between two selected integers. The count records distinct distance sets from subsets of the first m nonnegative integers.",
+      "source": "Elias Botsford, A lower bound for the number of cycle spectra of graphs, Section 16, p. 23, https://zenodo.org/records/22966207/files/bound_paper.pdf#page=23",
+      "tags": [
+        "difference-sets",
+        "counting"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5766e3fefad5f8bba3c5f8239afd97e79d3ac28e9d7566fea0df108ede8187f7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntervalDifferences.sharp_order",
+      "title": "Botsford’s sharp order for interval difference sets",
+      "file": "missions/botsford-cycle-spectra/goal.lean",
+      "natural_language_statement": "The number of distinct sets of positive differences realized by subsets of an interval of m consecutive integers lies between positive constant multiples of 2^(m/2) for all sufficiently large m. [Original source](https://zenodo.org/records/22966207/files/bound_paper.pdf#page=23) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/botsford-cycle-spectra/DIFFERENCES.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/botsford-cycle-spectra/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/BotsfordCycleSpectra.lean)",
+      "source": "Elias Botsford, A lower bound for the number of cycle spectra of graphs, Section 16, p. 23, https://zenodo.org/records/22966207/files/bound_paper.pdf#page=23",
+      "tags": [
+        "difference-sets",
+        "counting"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "49b53625c2a265ad516554ffd7179913d155665f89ed9ade13c71dabccd0c79e"
+    }
+  ]
+}

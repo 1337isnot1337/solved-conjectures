@@ -45,3 +45,9 @@ All 66 required endpoints passed. See the
 [original theorem](../../lean/Conjectures/VishnyakovaOriginal.lean), and
 [weighted theorem](../../lean/Conjectures/VishnyakovaTransform.lean).
 The combined repository gate remains a separate pending check.
+
+## Prove2Me submissions
+
+- [Uniform sharpened disk for every weight and degree](../../integrations/prove2me/missions/vishnyakova-root-radius/goal.lean) · [Lean port](../../integrations/mission-proofs/live/vishnyakova-root-radius.lean) · [@vincentmele](https://prove2.me/theorems/664f9d2e-4c96-50ae-a3c9-49c1cc390a42?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

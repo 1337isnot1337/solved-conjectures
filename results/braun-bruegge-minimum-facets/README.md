@@ -9,3 +9,9 @@
 - [Exhaustive independent order-six check](check_exhaustive.cpp)
 - [Independent audit and earlier work](AUDIT.md)
 - [Discovery issue #484](https://github.com/1337isnot1337/solved-conjectures/issues/484)
+
+## Prove2Me submissions
+
+- [Both lower bounds and the unique graph attaining equality](../../integrations/prove2me/missions/braun-bruegge-minimum-facets/goal.lean) · [Lean port](../../integrations/mission-proofs/live/braun-bruegge-minimum-facets.lean) · [@vincentmele](https://prove2.me/theorems/11101828-fde4-5802-a4fd-ec75db0ded1e?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -15,3 +15,9 @@ The proof works more generally for a summable union of scaled shifted-power sets
 - [Complete proof verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/receipt.json)
 - [Publication registration and source binding](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding.json)
 - [Discovery issue #418](https://github.com/1337isnot1337/solved-conjectures/issues/418)
+
+## Prove2Me submissions
+
+- [Every exponent pair in the conjecture](../../integrations/prove2me/missions/hajdu-sarkozy-shifted-products/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hajdu-sarkozy-shifted-products.lean) · [@vincentmele](https://prove2.me/theorems/ffa5a78d-f2d0-59b4-b186-b9478803bedc?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

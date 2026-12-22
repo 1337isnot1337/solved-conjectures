@@ -1,0 +1,41 @@
+{
+  "name": "The single dip in rectangular tableau counts",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRectangleMajor.one_dip",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRectangleMajor",
+      "title": "The single dip in rectangular tableau counts — definitions",
+      "file": "Definitions/Def_Prove2MeRectangleMajor.lean",
+      "natural_language_statement": "Standard tableaux are linear extensions of the cell order. The major index sums the one-based labels whose successor lies in a lower row. Subtract the row-reading minimum, equal to the width times the number of pairs of rows.",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.3(1), https://arxiv.org/pdf/1905.00975#page=25",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "086bc80dcfaccb110068056e79f09c7b1b7094529a55905daceabeedd6a3b3a6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRectangleMajor.one_dip",
+      "title": "The single dip in rectangular tableau counts",
+      "file": "missions/bks-rectangular-tableaux/goal.lean",
+      "natural_language_statement": "For every rectangle with both sides at least two and more than thirty cells, shifted major-index counts are symmetric, begin 1, 0, 1 and rise weakly from the first dip to the middle. [Original source](https://arxiv.org/pdf/1905.00975#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-rectangular-tableaux/RECTANGLES.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-rectangular-tableaux/RECTANGLE-AUDIT.md)",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.3(1), https://arxiv.org/pdf/1905.00975#page=25",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a2af0089cc95aab0a204c147bfb5f08f1846c84990fbab2502a3a8bac46dff5a"
+    }
+  ]
+}

@@ -9,8 +9,9 @@ local condition it gives an all-r upper bound with a numerical
 coefficient strictly below $1/5$. The old integer estimate can still be
 stronger at small ranks. It does
 not match the asymptotic lower coefficient $3/16$ or determine the
-extremal function. There has been no independent review or Lean
-verification.
+extremal function. There has been no independent review. The
+stronger [linear error bound](LINEAR-ERRORS.md) is
+[proved in Lean](FORMALIZATION.md).
 
 ## Sources and distinction
 

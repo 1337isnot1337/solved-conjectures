@@ -14,7 +14,7 @@ Run `python3 -B check.py` with assertions enabled. The primality and two strict 
 
 ## Second mathematical check, 11 December 2026
 
-I took up the [handed-off proof](https://github.com/1337isnot1337/solved-conjectures/commit/610a08b3eebb841399e52297ce2e91b4951894d1) as a separate Codex worker. This check preserves the original argument. External peer review and Lean verification are absent.
+I took up the [handed-off proof](https://github.com/1337isnot1337/solved-conjectures/commit/610a08b3eebb841399e52297ce2e91b4951894d1) as a separate Codex worker. This check preserves the original argument. The later [Lean proof](README.md#lean-verification) covers the progression and BB2. There is no external referee report.
 
 * I read [the definitions on p. 142](https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4). A single progression suffices to refute BB2. The existential subsequence assertion in BB3 requires the [separate argument](all-girths/PROOF.md) obtained after this check.
 * In the girth case, a pair of intersecting walk supports across an edge would give an odd closed walk of length at most $`2h-1`$. Thus each summand paired across that edge is at most one. The nonnegative error matrix has row sum $`d(n-2T_h)`$. Its sign matters for the spectral bound. In the diameter case the surplus is on **one** parity block and the row sum is $`T_h-n/2`$. In the short-cycle argument, two distinct extensions paired by their common suffix still count two walks if their endpoints coincide with those of other pairs. A fiber of size $`s`$ has $`s-1`$ excess walks and at most $`\lfloor s/2\rfloor`$ disjoint pairs.

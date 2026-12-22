@@ -333,6 +333,11 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Blázsik–Lemons one-intersection conjecture": "blazsik-lemons-one-intersection",
+    "Erdős’s bounded blocking-set problem": "erdos-bounded-blocking-set",
+    "Komjáth’s property B problem": "komjath-property-b",
+    "Erdős–Purdy block-size multiplicity": "erdos-block-size-multiplicity",
+    "Multicolor Steiner triple system sail problem": "multicolor-steiner-sail",
     "Searles’ Fibonacci conjecture": "searles-counterexample",
     "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
@@ -1176,7 +1181,6 @@ class Builder:
             rows = [row[1] for body in table["c"][4] for row in body[3]]
             if not rows or any(len(row) != 4 for row in rows):
                 raise ValueError("README result rows need four columns")
-            before = len(entries)
             for offset in (0, 2):
                 for index, row in enumerate(rows):
                     problem, verification = row[offset][-1], row[offset + 1][-1]
@@ -1189,10 +1193,8 @@ class Builder:
                     if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
                         raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
                     rank = int(match[1])
-                    if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                        raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
-                    if before and len(entries) == before and rank == entries[-1][0]:
-                        raise ValueError(f"README tied rank {rank} is split between tables")
+                    if rank != len(entries) + 1:
+                        raise ValueError(f"Invalid README rank for {slug}: {rank}, expected {len(entries) + 1}")
                     if slug in seen:
                         raise ValueError(f"Duplicate README result row: {slug}")
                     seen.add(slug)
@@ -1601,12 +1603,30 @@ class Builder:
             # These written supplements fall outside the parent entry’s formalization.
             page_status = result.status
             if document.source in {
+                "results/cameron-clow-co-diamond-path-perfect/HALL-CONSTRUCTION.md",
+                "results/cameron-clow-co-diamond-path-perfect/HAMILTONIAN.md",
+                "results/cameron-clow-twok2-free-path-perfect/SELECTORS.md",
+                "results/de-berg-sadhukhan-spieksma-one-stable-domination/EXTENSIONS.md",
+                "results/erdos-611-clique-transversals/BASE.md",
+                "results/erdos-611-clique-transversals/INDUCED-BICLIQUES.md",
+                "results/erdos-611-clique-transversals/PROOF.md",
+                "results/erdos-611-clique-transversals/RECURSION-LIMIT.md",
+                "results/erdos-611-clique-transversals/TWO-MEASURES.md",
+                "results/erdos-arbitrary-cardinal-bipartization/SHIFT-EXPONENT-SHARP.md",
+                "results/gyarfas-one-intersection/STARS.md",
+                "results/komjath-property-b/WITNESSES.md",
+                "results/plambeck-siegel-03312/FOUR-HEAPS.md",
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION.md",
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
                 "results/lonely-runner-two-insertions/RESIDUE-STABILITY.md",
                 "results/lonely-runner-two-insertions/RESIDUE-AUDIT.md",
             }:
                 page_status = "none"
+            if document.source in {
+                "results/pomerance-sarkozy-fluctuations/DEVIATIONS.md",
+                "results/pomerance-sarkozy-fluctuations/PROCESS.md",
+            }:
+                page_status = "partial"
             status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'

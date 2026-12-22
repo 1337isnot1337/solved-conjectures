@@ -1,0 +1,43 @@
+{
+  "name": "Uniform block divergence for signed nearly maximal sumsets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSignedBlocks.uniform_divergence",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSignedBlocks",
+      "title": "Uniform block divergence for signed nearly maximal sumsets — definitions",
+      "file": "Definitions/Def_Prove2MeSignedBlocks.lean",
+      "natural_language_statement": "The signed set consists of all sums of r elements minus sums of s elements, allowing repetitions and empty sums. A start at step d is an element whose predecessor at distance d is absent.",
+      "source": "Erdős, Sárközy and Sós, Problem 5, p. 346, https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=18 and Jamar Johnson, version 2, https://doi.org/10.5281/zenodo.24808802",
+      "tags": [
+        "sumsets",
+        "sidon-sets",
+        "arithmetic-progressions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "625491540f584838f77b362e1781b71d7b127194f93dcfbb36c4b19cfcf3fdc9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSignedBlocks.uniform_divergence",
+      "title": "Uniform block divergence for signed nearly maximal sumsets",
+      "file": "missions/johnson-nearly-sidon-blocks/goal.lean",
+      "natural_language_statement": "Fix nonnegative r,s with h = r+s ≥ 2. Let A be a sequence of finite integer sets with sizes n tending to infinity and ∣rA−sA∣ asymptotic to nʰ/(r!s!), with repetitions allowed and 0A = {0}. For every bound B, eventually for every positive step d there are more than B elements x of rA−sA with x−d absent. [Original source](https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=18) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/johnson-nearly-sidon-blocks/divergence.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/johnson-nearly-sidon-blocks/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/JohnsonNearlySidonBlocks.lean)",
+      "source": "Erdős, Sárközy and Sós, Problem 5, p. 346, https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=18 and Jamar Johnson, version 2, https://doi.org/10.5281/zenodo.24808802",
+      "tags": [
+        "sumsets",
+        "sidon-sets",
+        "arithmetic-progressions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d5788740c718fcf4e0b79fcddd063049bdb30ad7f18d14d7c3b8728ca8f1485f"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "A linear hub bound for Rosa’s triangular cactus conjecture",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRosaHub.linear",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRosaHub",
+      "title": "A linear hub bound for Rosa’s triangular cactus conjecture — definitions",
+      "file": "Definitions/Def_Prove2MeRosaHub.lean",
+      "natural_language_statement": "Each step attaches two new vertices to an earlier vertex and joins them. The near-graceful cases replace the top difference 3n by 3n+1.",
+      "source": "Rosa’s triangular cactus conjecture and Dyer, Payne, Shalaby and Wicks, Section 5, https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=19",
+      "tags": [
+        "graph-labeling",
+        "triangular-cacti"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d27ceb14a7a6d228ceacce970d47ab4bb0c03cd958175d467ca1d66a0c0f9820"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRosaHub.linear",
+      "title": "A linear hub bound for Rosa’s triangular cactus conjecture",
+      "file": "missions/rosa-skolem-pivots/goal.lean",
+      "natural_language_statement": "For an order-n triangular cactus with a prescribed hub missing m ≥ 1 triangles and n at least 50m + 49, give an injective labelling with the hub at zero and exactly Rosa’s required edge differences. [Original source](https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=19) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rosa-skolem-pivots/linear.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rosa-skolem-pivots/audit.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rosa-skolem-pivots/FORMALIZATION.md)",
+      "source": "Rosa’s triangular cactus conjecture and Dyer, Payne, Shalaby and Wicks, Section 5, https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=19",
+      "tags": [
+        "graph-labeling",
+        "triangular-cacti"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "56b577853bef379589226d6717146ed396dc1abd22a953c44f5761f374d56b50"
+    }
+  ]
+}

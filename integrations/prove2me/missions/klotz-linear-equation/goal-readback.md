@@ -1,0 +1,1 @@
+For every integer k ≥ 1, every vector of k integer coefficients and every real ε > 0, there exist a solution-free set A and a real d such that its harmonic sum through N divided by log N tends to d. The limsup of the optimum divided by log N is at most d+ε.

@@ -1,6 +1,6 @@
 # Erdős and Graham’s factorial-sum divisibility problem
 
-**Partial result on [Erdős #404](https://www.erdosproblems.com/404).** Written proofs by OpenAI Codex for Cinna Davis’s collection, with [author’s checks](review.md). No Lean formalization. No independent mathematical review. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1143) · [Research record](https://github.com/1337isnot1337/solved-conjectures/tree/c96d939451296021e5f5a09cd1dc12fc012bfac7/research/erdos-404-factorial-sums) · [Sources and priority](sources.md)
+**Partial result on [Erdős #404](https://www.erdosproblems.com/404).** Written proofs by OpenAI Codex for Cinna Davis’s collection, with [author’s checks](review.md). No independent mathematical review. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1143) · [Research record](https://github.com/1337isnot1337/solved-conjectures/tree/c96d939451296021e5f5a09cd1dc12fc012bfac7/research/erdos-404-factorial-sums) · [Sources and priority](sources.md)
 
 Erdős and Graham ask how divisible a sum of distinct factorials can be when the first term is prescribed. For a prime $`p`$ and a positive integer $`a`$ put
 
@@ -10,6 +10,8 @@ Erdős and Graham ask how divisible a sum of distinct factorials can be when the
 ```
 
 All sums are finite, with positive signs. Taking just $`a!`$ is allowed.
+
+**Lean status:** partial. [`Erdos404FactorialSums.lean`](../../lean/Conjectures/Erdos404FactorialSums.lean) and its submodules prove the first lower bound below and the short-product theorem behind it, with only the standard axioms and no assumed theorem. The density theorem is not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Two lower bounds
 

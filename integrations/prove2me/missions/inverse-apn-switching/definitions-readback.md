@@ -1,0 +1,1 @@
+An affine binary map is a bijection e of K² satisfying e(x+y)+e(0) = e(x)+e(y) for all x,y. The four-point condition requires that whenever four members, possibly repeated, sum to zero, the first equals one of the other three.

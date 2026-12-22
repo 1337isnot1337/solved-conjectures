@@ -1,0 +1,43 @@
+{
+  "name": "Affine orbit recognition for the inverse graph",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAffineOrbitRecognition.orbit_criterion",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAffineOrbitRecognition",
+      "title": "Affine orbit recognition for the inverse graph — definitions",
+      "file": "Definitions/Def_Prove2MeAffineOrbitRecognition.lean",
+      "natural_language_statement": "A binary affine coordinate change is a bijection whose translate fixing zero is additive. The point set excludes quadruples of four distinct points summing to zero.",
+      "source": "Edel and Pott, Problem 4, https://www.yvesedel.de/Papers/switch.pdf#page=13 and Theorem 2 of the written proof",
+      "tags": [
+        "finite-geometry",
+        "finite-fields",
+        "affine-equivalence"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c8f1d9c23dca4efef52977bcda1561f63e70e095c37835977582bf61fb7f8276"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAffineOrbitRecognition.orbit_criterion",
+      "title": "Affine orbit recognition for the inverse graph",
+      "file": "missions/inverse-apn-switching/goal.lean",
+      "natural_language_statement": "In a field K of size 2ⁿ for odd n ≥ 5, take a set of 2ⁿ points in K² containing no four distinct points summing to zero. Some affine change of binary coordinates makes this set stable under (x,y) ↦ (αx,α⁻¹y) for a generator α of K× exactly when an affine change carries it onto the graph of inversion, including the origin. [Original source](https://www.yvesedel.de/Papers/switch.pdf#page=13) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/inverse-apn-switching/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/inverse-apn-switching/AUDIT.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/InverseAPNSwitching.lean)",
+      "source": "Edel and Pott, Problem 4, https://www.yvesedel.de/Papers/switch.pdf#page=13 and Theorem 2 of the written proof",
+      "tags": [
+        "finite-geometry",
+        "finite-fields",
+        "affine-equivalence"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "844abf555d4c08b50d77bc6ff2f46d691f2c96c6717fa62af26f55bc00d1d2b1"
+    }
+  ]
+}

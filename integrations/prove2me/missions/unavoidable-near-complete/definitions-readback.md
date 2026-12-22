@@ -1,0 +1,1 @@
+An unavoidable pattern is an r-uniform family on n vertices that can be carried by a permutation of the vertices into each r-uniform family with exactly e members. For m = 0 the estimate is n^r. For m > 0 it is the smaller of n^r and n^(r+1) log(n)/m.

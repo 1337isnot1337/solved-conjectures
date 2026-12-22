@@ -1,6 +1,6 @@
 # Bollobás–Erdős–Tuza conjecture and Erdős #611
 
-**Lean status:** none.
+**Lean status:** full. For every fixed c strictly between zero and one some graphs require a linear number of vertices to meet their maximal cliques even when each such clique has size at least c times the graph order. The construction works for every sufficiently large order. The threshold has linear order, with its leading constant open. The earlier bounds for special graph classes remain separate. [Lean source](../../lean/Conjectures/Erdos611AllCliques.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos611allcliques)
 
 **Both questions of [Erdős #611](https://www.erdosproblems.com/611).** In a graph $`G`$ let $`q(G)`$ be the smallest size of a maximal clique and $`T(G)`$ the fewest vertices meeting every maximal clique. Here maximality is by inclusion. For every fixed $`0<c<1`$ the following hold.
 
@@ -38,3 +38,11 @@ Thus no fixed power saving is possible. A second theorem gives a transversal of 
 - [Independent review of the earlier results, primary sources and reproducible checks](AUDIT.md)
 
 If you use these results, please credit the problem authors and Cinna Davis’s proof, cite [the project](https://itsdavis.com/) and link the relevant argument for [the counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md) or [the threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/THRESHOLD.md).
+
+## Prove2Me submissions
+
+- [No fixed power saving in a transversal bound](../../integrations/prove2me/missions/erdos-611-clique-transversals/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_1b/hex_a2/Sol_Prove2MeBollobasErdosTuzaTransversals_near_linear_lower_bound.lean) · [@soup](https://prove2.me/submissions/25696f7d-f317-4a4d-81d2-ae41c8912f99) · 2026-12-18
+
+This goal gives a near-linear lower bound. The current result proves a stronger linear lower bound.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

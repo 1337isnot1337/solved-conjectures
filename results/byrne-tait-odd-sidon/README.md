@@ -40,3 +40,9 @@ python3 scripts/verify_lean_target.py \
   --out .candidate-artifacts/byrne-tait-odd-sidon
 python3 results/byrne-tait-odd-sidon/verify.py
 ```
+
+## Prove2Me submissions
+
+- [Explicit density bound in any finite group with an abelian subgroup](../../integrations/prove2me/missions/byrne-tait-odd-sidon/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f6/hex_9b/Sol_Prove2MeByrneTaitNonnormalSidon_explicit_density.lean) · [@kaiyue](https://prove2.me/submissions/2d67be51-abd9-4c11-ae47-f17bac9992b5) · 2026-12-14
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

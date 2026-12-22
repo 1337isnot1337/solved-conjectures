@@ -34,4 +34,9 @@ unnumbered conjectural statement.
 
 **Verification.** Complete proposed written proof, self-checked with
 supplementary exact algebra tests. No independent mathematical
-review, external refereeing or Lean verification.
+review or external refereeing.
+
+**Lean status:** full.
+[`SimonTricomiWronskian.lean`](../../lean/Conjectures/SimonTricomiWronskian.lean)
+proves the theorem for every order with only the standard axioms and no
+assumed hypotheses. See the [formalization scope](FORMALIZATION.md).

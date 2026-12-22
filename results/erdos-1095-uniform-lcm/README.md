@@ -2,6 +2,8 @@
 
 The only exceptions are **2, 3 and 6**. For every integer $`k\ge7`$, there is an integer $`n`$ strictly between $`k+1`$ and the least common multiple of $`1,\ldots,k`$ such that every prime divisor of $`\binom nk`$ exceeds $`k`$. The inequality also holds at 4 and 5. [Complete proof](PROOF.md)
 
+**Lean status:** partial. For 2 ≤ k ≤ 5566 the only exceptions are 2, 3 and 6. For k ≥ 104000000 the sieve proves existence assuming an explicit Chebyshev estimate. The intervening range and the estimate remain outside this shared Lean check. [Lean source](../../lean/Conjectures/Erdos1095Ranges.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos1095ranges)
+
 Ecklund, Erdős and Selfridge introduced the least such integer $`g(k)`$ in 1974. On page 649 they suggested that $`g(k)<\mathrm{lcm}(1,\ldots,k)`$ throughout the range. Their table on page 647 already shows the small exceptions. In September 2026, Ethan Yang proved the inequality for every sufficiently large index and formalized that theorem in Lean. The result here makes the cutoff explicit and determines the entire exceptional set. The growth rate of $`g(k)`$ and the successive-ratio conjectures in Erdős problem 1095 remain open. [1974 paper](https://users.renyi.hu/~p_erdos/1974-01.pdf) · [Yang’s proof](https://github.com/ethn-y/erdos-1095-lean) · [Problem 1095](https://www.erdosproblems.com/1095)
 
 A finite sieve based on Yang’s construction works for every $`k\ge4{,}000{,}000`$. Below that point, 740 interval certificates prove the required sieve estimates and 448 explicit witnesses cover the smallest range. The proof has received independent AI-agent review. Our proof of the exact classification uses computer-assisted bounds. [Review and source audit](REVIEW.md) · [Integer sieve verifier](bridge.py) · [Witness verifier](witnesses.py) · [Witness data](cert.txt)
@@ -9,3 +11,11 @@ A finite sieve based on Yang’s construction works for every $`k\ge4{,}000{,}00
 **External Lean proof.** [@bhiaibogf’s accepted Lean submission](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) covers all three exceptions. It draws on Ethan Yang’s sieve and uses different finite cutoffs. Two analytic dependencies lack solution files in the export inspected here. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 If you use this classification, please cite Cinna Davis’s project and the result record. Credit Ecklund, Erdős and Selfridge for the question and Ethan Yang for the eventual theorem and sieve construction. [Project](https://itsdavis.com/) · [Result source](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-1095-uniform-lcm)
+
+## Prove2Me submissions
+
+- [The binomial bound holds exactly outside three indices](../../integrations/prove2me/missions/erdos-1095-uniform-lcm/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_55/hex_95/Sol_Prove2MeErdos1095_exact_exceptions.lean) · [@bhiaibogf](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) · 2026-12-11. Includes Ethan Yang’s sieve. See the [analytic dependency](../../integrations/mission-proofs/SUPPORT.md#schoenfeld-bound).
+
+The mission classifies the three exceptions 2, 3 and 6.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

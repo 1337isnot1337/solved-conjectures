@@ -1,0 +1,1 @@
+For every integer n ≥ 5 there is a nonnegative real d strictly below the benchmark and a family of n+1 subsets of real Euclidean n-space covering its closed unit ball such that any two points in the same subset are at distance at most d.

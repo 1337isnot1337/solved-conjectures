@@ -1,0 +1,1 @@
+For each integer k ≥ 3 there are a real C > 0 and an integer N ≥ 1 such that, whenever n ≥ N is coprime to k, any subset T of the residues modulo n of size at most n^(2/(k+1)) exp(−C(log n)^(2/3)) has complement equal to the set of all repeated k-term sums of some subset A of the residues.

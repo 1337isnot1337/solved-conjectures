@@ -26,6 +26,6 @@ The key is to sample frequencies by adding integer multiples of the reciprocal o
 
 [Mora Cuellar, Iosevich, Kulkarni, Rojas Aravena and Yavicoli, Theorem 2](https://arxiv.org/pdf/2607.03584v2) allow an arbitrary infinite summand when the other contains a lacunary sequence of at most exponential decay. The theorem above allows much faster decay and finite configurations at changing scales. The [comparison](AUDIT.md) also treats their two counting criteria.
 
-The [original conjecture](https://users.renyi.hu/~p_erdos/1974-27.pdf#page=8) concerns every infinite set. The two-summand question for arbitrary $`X,Y`$ and the original conjecture remain open here. Avoiding a sumset gives no avoidance conclusion for a summand by itself. In particular we do not settle the reciprocal factorial sequence alone. Written argument with author checks only. No independent review or Lean verification.
+The [original conjecture](https://users.renyi.hu/~p_erdos/1974-27.pdf#page=8) concerns every infinite set. The two-summand question for arbitrary $`X,Y`$ and the original conjecture remain open here. Avoiding a sumset gives no avoidance conclusion for a summand by itself. In particular we do not settle the reciprocal factorial sequence alone. Written argument with author checks only. No independent review.
 
-**Lean status:** none.
+**Lean status:** full. [`Erdos120Sumsets.lean`](../../lean/Conjectures/Erdos120Sumsets.lean) proves the general theorem and both examples above, with only the standard axioms and no assumed theorem. The similarity problem itself remains open. See the [formalization scope](FORMALIZATION.md).

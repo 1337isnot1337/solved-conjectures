@@ -1,8 +1,12 @@
 # Source and proof audit
 
-Cinna Davis directed this work with OpenAI Codex. This is a self-audit on 12 December 2026. The proof has no independent mathematical review, external refereeing or formal verification. [Issue 1642](https://github.com/1337isnot1337/solved-conjectures/issues/1642) records the claim, [combinatorial construction](https://github.com/1337isnot1337/solved-conjectures/tree/805c8ab4fdad329f1b5f97d5d1be5e54934679ed/research/faust-tait-postage-limit) and [initial full proof](https://github.com/1337isnot1337/solved-conjectures/tree/f8920af96fef8f759d525e4bcfe13a2ad2e3cafa/research/faust-tait-postage-limit).
+Cinna Davis directed this work with OpenAI Codex. This is a self-audit on 12 December 2026. The written proof has no independent mathematical review or external refereeing. [Issue 1642](https://github.com/1337isnot1337/solved-conjectures/issues/1642) records the claim, [combinatorial construction](https://github.com/1337isnot1337/solved-conjectures/tree/805c8ab4fdad329f1b5f97d5d1be5e54934679ed/research/faust-tait-postage-limit) and [initial full proof](https://github.com/1337isnot1337/solved-conjectures/tree/f8920af96fef8f759d525e4bcfe13a2ad2e3cafa/research/faust-tait-postage-limit).
 
 The initial checkpoint repeated a passage in `limit.md` when inserting the repair formula. This copy removes the duplicate and restores the inline delimiter. I checked the section sequence separately from the standard documentation checks.
+
+## Formal verification, 18 December 2026
+
+The [Lean statement](../../lean/Conjectures/PostageMain.lean) fixes the order before taking the limit. I checked the definitions of the minimum, the range and the sign condition against Conjecture 1.5. Each target can use a denomination more than once. Zero padding permits any number of summands up to the given order. The [formal argument](../../docs/verification/shared-lean-20261218.md#postagemain) proves convergence by comparing two finite ranges. The variational formulas, sharp bounds, large-order limit, restricted bases and finite brackets below are outside this check. This was a self-audit.
 
 ## Target, history and scope
 

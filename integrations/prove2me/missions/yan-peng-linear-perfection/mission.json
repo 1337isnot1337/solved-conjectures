@@ -1,0 +1,43 @@
+{
+  "name": "Yan and Peng’s exact Lagrangian density for linear hypergraphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeYanPengDensity.exact_value",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeYanPengDensity",
+      "title": "Yan and Peng’s exact Lagrangian density for linear hypergraphs — definitions",
+      "file": "Definitions/Def_Prove2MeYanPengDensity.lean",
+      "natural_language_statement": "A hypergraph is a finite set of vertex subsets, each of size r for an r-uniform system. The value set collects r! times the sum of edge weight products over all probability vectors on all finite hosts admitting no injective copy of the pattern.",
+      "source": "Yan and Peng, Conjecture 1.5(1), https://arxiv.org/pdf/1810.13077v1#page=4",
+      "tags": [
+        "hypergraphs",
+        "lagrangian-density",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "472cc3bd6a03988c442a36858149e1872d6c252c7a9cd7d7d42e67e8a593325a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeYanPengDensity.exact_value",
+      "title": "Yan and Peng’s exact Lagrangian density for linear hypergraphs",
+      "file": "missions/yan-peng-linear-perfection/goal.lean",
+      "natural_language_statement": "For every r ≥ 3 and all sufficiently large t depending only on r, each linear r-uniform hypergraph F on t vertices has normalized Lagrangian density (t−1) falling r divided by (t−1)^r. The density maximizes r! times the sum of edge weight products over finite F-free r-uniform hosts with vertex probabilities. [Original source](https://arxiv.org/pdf/1810.13077v1#page=4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/yan-peng-linear-perfection/GENERAL.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/yan-peng-linear-perfection/GENERAL-AUDIT.md)",
+      "source": "Yan and Peng, Conjecture 1.5(1), https://arxiv.org/pdf/1810.13077v1#page=4",
+      "tags": [
+        "hypergraphs",
+        "lagrangian-density",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c42e0fc10482fd61f58060ccfa973135a0d802ccb998a43432062aec4cc48ea8"
+    }
+  ]
+}

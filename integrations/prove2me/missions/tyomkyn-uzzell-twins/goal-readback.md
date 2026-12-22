@@ -1,0 +1,1 @@
+For each integer r ≥ 2 there are C > 0 and a threshold N such that for every n ≥ N, each eligible simple graph of order n has deficit at least cost minus Cn and some eligible graph of order n has deficit at most cost plus Cn.

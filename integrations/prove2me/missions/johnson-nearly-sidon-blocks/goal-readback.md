@@ -1,0 +1,1 @@
+Fix nonnegative integers r,s with r+s ≥ 2. For any sequence of finite integer sets whose sizes tend to infinity, suppose the signed set size times r!s! divided by the original size to the power r+s tends to one. For each natural B, eventually every positive integer step has more than B starts, with the same threshold for all steps.

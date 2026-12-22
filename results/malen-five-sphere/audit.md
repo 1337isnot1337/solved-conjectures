@@ -28,7 +28,7 @@ I checked both repository catalogues, open and closed issues and PRs, the claims
 * **Stability.** Operator-norm continuity follows by squaring the self-adjoint difference. The row and column estimates apply to integrable, possibly unbounded kernels. Density-one cores are taken only after using the zero pair integral at the limiting parameter.
 * **Finite checks.** Run `python3 -I -O -B verify.py` here. The [script](verify.py) uses rational coordinates to check the local derivatives at 68 angular samples, both equations and the opposite signs for 2,258 transverse pairs, and the boundary convention on 88 forbidden chords. These are illustrative checks. The proof is analytic and independent of the program.
 
-The argument has author review under the [owner's temporary instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review, external refereeing or Lean verification of the new proof has taken place.
+The argument has author review under the [owner's temporary instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review or external refereeing of the new proof has taken place. Lean [verifies the theorem](README.md#verification) by a variant of it.
 
 ## Publication checks on 12 December 2026
 

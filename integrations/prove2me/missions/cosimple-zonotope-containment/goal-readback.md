@@ -1,0 +1,1 @@
+For every integer k ≥ 2 and nonnegative integer D, some dimension d ≥ D admits a cosimple family U of d+k vectors with the following rigidity. Whenever a translate of the zonotope of any finite cosimple family W in dimension d lies in the zonotope of U, there is a bijection from the indices of W to those of U matching each vector up to sign.

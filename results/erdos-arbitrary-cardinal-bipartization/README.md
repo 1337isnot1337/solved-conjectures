@@ -2,6 +2,8 @@
 
 The written proof passed independent mathematical review within the repository.
 
+**Lean status:** full. The finite bipartization bound holds for the stated arbitrary infinite cardinal and every positive tolerance. The additional question about exact size ℵ₁ is separate. Sharpness for a fixed shift order is also outside this check. [Lean source](../../lean/Conjectures/CardinalBipartization.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#cardinalbipartization)
+
 For every positive real exponent increment and every infinite
 cardinal, there is a graph whose chromatic number exceeds that
 cardinal, but whose every nonempty finite subgraph can be made bipartite
@@ -20,3 +22,11 @@ construction, not the separate exact-ℵ₁ question.
 The written proof has no external referee report. The finite replays check
 parts of the construction; the proof handles all graphs in the
 chosen shift family and the transfinite chromatic lower bound.
+
+## Prove2Me submissions
+
+- [Strict all-orders deletion bound above every infinite cardinal](../../integrations/prove2me/missions/erdos-arbitrary-cardinal-bipartization/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_fe/hex_c2/Sol_Prove2MeCardinalBipartization_small_finite_bipartization.lean) · [@Louis](https://prove2.me/submissions/a0a11583-d923-4c5f-ae13-92ac24602fd8) · 2026-12-02
+
+The general cardinal bound is distinct from the exact first-uncountable-cardinal question.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

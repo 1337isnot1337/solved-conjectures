@@ -1,6 +1,6 @@
 # Yan–Peng’s disjoint-union conjecture
 
-**Lean status:** none.
+**Lean status:** full. [`YanPengDisjointUnions.lean`](../../lean/Conjectures/YanPengDisjointUnions.lean) and its submodules prove the theorem, the splitting theorem, the description of equality and the small-component corollary, with only the standard axioms and no assumed theorem. See the [formalization scope](FORMALIZATION.md).
 
 For each fixed $`r\ge3`$, two Lagrangian-perfect $`r`$-uniform hypergraphs of orders $`a,b\ge r`$ have a Lagrangian-perfect disjoint union whenever **their total order is sufficiently large**. In the normalization of the authors, the density of this union is
 
@@ -16,7 +16,7 @@ The [last section](PROOF.md#7-a-small-component-of-arbitrary-structure) allows o
 
 [Source, attribution, self-audit and bounded prior search](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1865)
 
-This is a written proof with finite arithmetic checks. It has had no independent mathematical review, external refereeing or Lean verification.
+This is a written proof with finite arithmetic checks. It has had no independent mathematical review or external refereeing.
 
 ```bash
 python3 results/yan-peng-disjoint-unions/check.py

@@ -1,0 +1,41 @@
+{
+  "name": "Fallat–Xing spread and a rank-two maximizer",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFallatXing.spread_maximum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFallatXing",
+      "title": "Fallat–Xing spread and a rank-two maximizer — definitions",
+      "file": "Definitions/Def_Prove2MeFallatXing.lean",
+      "natural_language_statement": "Eigenvalues have nonzero real eigenvectors. The extremizer has a in the leading k by k block and ones elsewhere, and valueSq is the proposed squared spread.",
+      "source": "Fallat and Xing, Conjecture 2.7, https://doi.org/10.1080/03081087.2012.703189",
+      "tags": [
+        "symmetric-matrices",
+        "eigenvalues"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b844b24adb43ea578276365c2d8b834cea9af977ab645a4c8c99c19a9684d385"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFallatXing.spread_maximum",
+      "title": "Fallat–Xing spread and a rank-two maximizer",
+      "file": "missions/fallat-xing-spread/goal.lean",
+      "natural_language_statement": "Let n ≥ 2 and −1 ≤ a < 1. Among all real symmetric n by n matrices with every entry in [a,1], the largest squared eigenvalue difference is n²+(1−a)(2nk−(3+a)k²), where k is a nearest integer to n/(3+a). A rank-two maximizer has a in a principal k by k block and ones elsewhere. [Original source](https://doi.org/10.1080/03081087.2012.703189) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/fallat-xing-spread/README.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/fallat-xing-spread/REVIEW.md)",
+      "source": "Fallat and Xing, Conjecture 2.7, https://doi.org/10.1080/03081087.2012.703189",
+      "tags": [
+        "symmetric-matrices",
+        "eigenvalues"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "79eb1933294f58801f8e60b022bdff507d0310581f27f8f13c6bbc32fb7d712a"
+    }
+  ]
+}

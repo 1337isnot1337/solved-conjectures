@@ -1,0 +1,43 @@
+{
+  "name": "Ruzsa’s two-sided sublogarithmic additive bases",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRuzsaSlowBases.stable",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRuzsaSlowBases",
+      "title": "Ruzsa’s two-sided sublogarithmic additive bases — definitions",
+      "file": "Definitions/Def_Prove2MeRuzsaSlowBases.lean",
+      "natural_language_statement": "The count records every possible first summand between zero and n whose complement also belongs to A. The comparison function is log n divided by (log log n)^α.",
+      "source": "Ruzsa (1989), pp. 77–78, (2.13) and Problem 2.8, https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76",
+      "tags": [
+        "additive-bases",
+        "representation-functions",
+        "additive-number-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6793941779f52e218c643ec212e5c335a56aee630b34d77dd68e016fde778dc2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRuzsaSlowBases.stable",
+      "title": "Ruzsa’s two-sided sublogarithmic additive bases",
+      "file": "missions/ruzsa-slow-bases/goal.lean",
+      "natural_language_statement": "For each fixed real 0 < α ≤ 1 there is a set A of positive integers such that the ordered representation count for n as a sum of two elements of A lies between two positive constant multiples of log n / (log log n)^α for all sufficiently large n. The diagonal counts once. [Original source](https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ruzsa-slow-bases/endpoint/solution.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ruzsa-slow-bases/endpoint/review.md)",
+      "source": "Ruzsa (1989), pp. 77–78, (2.13) and Problem 2.8, https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76",
+      "tags": [
+        "additive-bases",
+        "representation-functions",
+        "additive-number-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "07839d4d5c87bd1100cbe539593da11464abd038cd03758ae31c0c8c1d0de986"
+    }
+  ]
+}

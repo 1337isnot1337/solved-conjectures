@@ -106,4 +106,5 @@ positive, zero, negative integer and negative noninteger starting
 indices. All four determinants were nonzero in every case. This is
 an indexing and normalization check. The general identity,
 continuation and sign argument are proved analytically. No
-independent review or Lean verification was performed.
+independent review was performed. The theorem now has a
+[Lean proof](FORMALIZATION.md).

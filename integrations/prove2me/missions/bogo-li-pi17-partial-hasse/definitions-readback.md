@@ -1,0 +1,1 @@
+Over a field with parameter u, set a=10+5u, b=−10−6u, c=3+u, d=−(827+529u)/4, e=816+544u, f=−(4597+2943u)/2 and g=9214+5882u. The polynomial in X with coefficients in t is the product of X+at+b, X+bt+a and X³+c(t+1)X²+(d(t+1)²+et)X+f(t+1)³+gt(t+1).

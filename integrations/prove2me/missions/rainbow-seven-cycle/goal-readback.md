@@ -1,0 +1,1 @@
+There exist c > 0 and N such that for all integers n ≥ N, odd ℓ with 7 ≤ ℓ ≤ cn and integers 1 ≤ j ≤ cn, set E = floor(n²/4)+j. A feasible pair exists with p least possible. Over all n-vertex simple graphs with at least E edges, the minimum of the largest family size is E−binom(q+1,2) for this pair.
