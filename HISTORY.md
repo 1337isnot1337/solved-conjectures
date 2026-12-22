@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the strict star theorem for double partitions
+
+New Lean modules prove the [main theorem of the Holroyd–Talbot entry](results/holroyd-talbot/FORMALIZATION.md) with no assumed theorem. In every disjoint union of at least three complete multipartite graphs with at least two parts each, a heaviest intersecting family of independent sets is a full star up to and including the boundary $`2r=\mu`$. The independent-trace inequality, the signed-lift theorems and the near-extremal construction are also proved. The clique-tree and recognition theorems are not formalized, so the entry’s Lean status is partial. The unrestricted conjecture remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — Prove2Me proofs
 
 The [mission archive](integrations/mission-proofs/) now links 132 solutions for 130 completed goals to 126 results. It also includes [36 supporting proofs](integrations/mission-proofs/SUPPORT.md). Each result links the submitted statement and Lean source, with separate credit for ports of earlier proofs. Prove2Me checked these submissions. The shared Lean package and its verification badges are unchanged.

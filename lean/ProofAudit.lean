@@ -17291,7 +17291,30 @@ run_cmd do
     `BinomialSidon.efficient_of_increasing,
     `BinomialSidon.weighted_lower,
     `BinomialSidon.weighted_upper,
-    `BinomialSidon.weighted_quantitative]
+    `BinomialSidon.weighted_quantitative,
+    `HolroydTalbotDoublePartitions.strict_weighted_star,
+    `HolroydTalbotDoublePartitions.strict_weighted_star_components,
+    `HolroydTalbotDoublePartitions.strict_star_uniform,
+    `HolroydTalbotDoublePartitions.minMaximalIndep_multipartiteUnion,
+    `HolroydTalbotDoublePartitions.allocation,
+    `HolroydTalbotDoublePartitions.independent_trace_bound,
+    `HolroydTalbotDoublePartitions.independent_trace_star_bound,
+    `HolroydTalbotDoublePartitions.independent_trace_strict,
+    `HolroydTalbotDoublePartitions.signedLift_star,
+    `HolroydTalbotDoublePartitions.signedLift_two_iff,
+    `HolroydTalbotDoublePartitions.signedLift_two_nonstar_iff,
+    `HolroydTalbotDoublePartitions.dictator,
+    `HolroydTalbotDoublePartitions.exFamily_isIntersecting,
+    `HolroydTalbotDoublePartitions.exFamily_no_trace,
+    `HolroydTalbotDoublePartitions.exG_minMaximalIndep,
+    `HolroydTalbotDoublePartitions.exZ_star_max,
+    `HolroydTalbotDoublePartitions.exFamily_card_threshold,
+    `HolroydTalbotDoublePartitions.exFamily_card_strict,
+    `HolroydTalbotDoublePartitions.exZ_star_large,
+    `HolroydTalbotDoublePartitions.hasIndepTrace_of_card_le_three,
+    `HolroydTalbotDoublePartitions.oneEdge_no_trace_iff,
+    `HolroydTalbotDoublePartitions.deletion_bound,
+    `HolroydTalbotDoublePartitions.deletion_bound_attained]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
