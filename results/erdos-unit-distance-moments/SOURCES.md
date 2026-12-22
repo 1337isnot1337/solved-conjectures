@@ -1,0 +1,50 @@
+# What the unit-distance counts measure
+
+[Research issue 2766](https://github.com/1337isnot1337/solved-conjectures/issues/2766) · [Moment formula](MOMENTS.md)
+
+## Target
+
+Erdős asked for estimates of the maximum multiplicity of a positive distance in [On some problems of elementary and combinatorial geometry, p. 103](https://www.renyi.hu/~p_erdos/1975-25.pdf#page=5). He singled out dimensions two and three. Rescaling gives [Erdős problem 1085](https://www.erdosproblems.com/1085). The [1946 paper](https://doi.org/10.1080/00029890.1946.11991674) treats the planar problem.
+
+This investigation concerns the plane. Count each pair once and require the points to be distinct. [ProofAtlas, entry 104 in v36](https://www.proofatlas.ai/open-problems/#problem-erdos-unit-distance-problem-in-the-plane) asks for both a uniform exact rule and an independently defined scale within constant factors. A general test of graph realizability would leave the enumeration problem. A formula might compute each integer yet provide little insight into its growth. Assess these questions separately.
+
+## Which results are close?
+
+* [Erdős 90](https://www.erdosproblems.com/90) asks about near-linear growth. A construction with a fixed positive exponent gain disproves that prediction. The [exponent tracker](https://github.com/teorth/optimizationproblems/blob/main/constants/84a.md) and [its December update](https://github.com/teorth/optimizationproblems/pull/1090) track improvements. A lower bound on a limsup need hold only along a subsequence.
+* [A power saving for planar unit distances](https://doi.org/10.83295/9z5f-vny9) gives an exponent strictly below $4/3$. [Chen and Wang](https://hexagonmath.org/abs/2611.00452v1) give an explicit saving. The upper and lower exponents still differ. I use neither bound as an input.
+* [OEIS A186705](https://oeis.org/A186705) concerns the same integers. Compare [the small-set paper](https://arxiv.org/abs/2412.11914v2) and the [December report on small planar maxima](https://hexagonmath.org/abs/2612.05573v1), which reports values for 25 through 28. These searches go much further in practice than the formula here. I have not rerun their computations.
+* The [formal-conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1085.lean) separates the variants. Palomar records the [classical planar upper bound](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000013), [lower bounds](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000002) and [a higher-dimensional upper bound](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000059). [Justin Sun Prize 494](https://github.com/TheJustinSunPrize/awards/pull/494) concerns dimension at least four. [The proposed all-dimension task](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/7776/files) specifies low-dimensional inequalities. Its task statement supplies no all-size planar formula.
+* I also screened [a rank-based claim](https://doi.org/10.5281/zenodo.23189467), [a proposed exponent criterion](https://doi.org/10.5281/zenodo.24056491) and [a claim of machine verification](https://doi.org/10.5281/zenodo.25105731). I found no verified all-size planar answer in the descriptions. Theorem names and project titles alone cannot establish that the hypotheses or conclusion match.
+
+## Search scope on 22 December 2026
+
+I checked both repository branches, issue and PR histories, the problem forum, [Erdős Problem a Day](https://erdosproblemaday.com/), [the tracker](https://michaelmallo.github.io/erdos-tracker/), [OpenAI Math](https://github.com/openai/math), arXiv, OpenAlex, Crossref, DataCite, Hexagon, Palomar and public GitHub records. The latter included Mathlib, Formalpedia, Open Math Agents, formal-conjectures, Omega, Principia and personal repositories. The two original papers gave 675 distinct forward citation records in the OpenAlex responses, of which 385 included abstract text. The general search produced 379 distinct normalized titles and a further search by method produced 462. These sets overlap.
+
+Search terms included unit and repeated distances, maximum multiplicity, planar point sets, the exact sequence, point-circle incidences, optimal configurations, polynomial optimization, moments, partition functions, contact graphs and separation of realizations. [Polynomial optimization and moments](https://doi.org/10.1007/978-3-031-38659-6) are established methods. The question here is whether one explicit product and degree bound can control all collapses simultaneously.
+
+This was a bounded screen of titles, available abstracts, statements, discussions and selected papers. Some records lack abstracts, searches can miss new submissions and not all venues were accessible. In particular, the Conjectures.io catalogue timed out in this campaign. No priority claim or independent verification follows from this screen.
+
+## Related methods
+
+For the [singular integral](SINGULARITY.md) I screened a further 708 normalized titles and the 380 available abstracts, with overlap. The queries combined planar unit distances with rigidity, the Jacobian, Gibbs weights, crystallization, partition functions and singular integrals. For the finite argument I combined polynomial optimization with integration, powers and moments.
+
+[Polynomial maxima via continuous generating functions](https://arxiv.org/abs/1601.04118) concerns approximation on a polytope. In our problem the contact count jumps, and even approximation by smooth contact kernels can reward collisions. The separation step controls those tuples before taking a moment. [The rigidity reduction for dense point sets](https://doi.org/10.4230/LIPIcs.SoCG.2026.83) concerns a possible improvement in the upper exponent. [Rigidity of unit-distance graphs](https://arxiv.org/abs/2610.06246) also treats drawings with extra constraints. The two-circle argument in Theorem 3 needs only two independent directions at each selected vertex. It imposes no rigidity hypothesis on the whole graph.
+
+The proof uses the standard Tarski–Seidenberg theorem on projections of semialgebraic sets to justify a limit. The elementary lattice construction supplies a classical lower bound. Neither is claimed as a new result. I found no matching all-size calculation or estimate of the difference from this integral in the records examined. That is a report of the search, with the coverage limits above.
+
+## Review and small checks
+
+OpenAI Codex developed the arguments. A separate OpenAI Codex session reviewed [the first two theorems](https://github.com/1337isnot1337/solved-conjectures/blob/dd0306761c17f0df32e7c8729462db289e762ca5/research/erdos-unit-distance-moments/MOMENTS.md) on 22 December 2026. It checked the face reductions including vertices, leading coefficients, the zero-penalty limit, the powers in the coefficient argument, the rounding margins, packing, the annular event and the subset-sum bound. It reported no mathematical gap and suggested spelling out the finite factor-two comparison using the first moment. It did not audit priority or decide acceptance of either scale. The same independent reviewer then read [Theorem 3](https://github.com/1337isnot1337/solved-conjectures/blob/0d768696e4d3a4aa27a8b913e7576f526a5ed927/research/erdos-unit-distance-moments/SINGULARITY.md) in a separate pass. The review covered the degree count after replacement, the ordering argument, the two sheets of the squared-distance substitution, compactification, the weak integral estimate and the signs along the growing cutoff. It also checked the elementary prime count, displacements and grid estimate. It found no gap and suggested two clarifications, now included, about negative exponents on a fixed box and the choice of the grid constant. Its copy differed from the linked draft only in Markdown math delimiters.
+
+From this directory, run the following with Python 3 and SymPy 1.12, with assertions enabled.
+
+```sh
+python3 verify_moments.py
+python3 verify_jacobian.py
+```
+
+The first script checked four face determinants, six rational integrations and 256 ordered samples including collisions. The second checked the two-circle Jacobian and inversion identity, all 5,040 orders of a seven-point triangular grid example, and 256 different equal-length displacements. Both ran successfully on 22 December 2026. They test small algebraic and combinatorial examples. They do not compute the massive cutoff or certify the general inequalities. No Lean verification or external refereeing is claimed.
+
+## Repository comparison before publication
+
+The [reviewed research version](https://github.com/1337isnot1337/solved-conjectures/commit/c4d797c5801cd22fc348f9164a52e11a32eed676) has a single tracking issue, [2766](https://github.com/1337isnot1337/solved-conjectures/issues/2766). I checked the [publication catalogue](https://github.com/1337isnot1337/solved-conjectures/tree/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88), research files, issue and PR records for the paper identifiers, problem number, sequence and descriptions of maximal repeated distances. The nearby entries cover forbidden distances, incidences with unit circles, equilateral sets in a different metric, pinned distances or convex polyhedra. None counts all unit pairs of arbitrary distinct planar points by these moments. The statements here are specific to the plane. We list the result as partial while the growth of the planar maximum in familiar terms remains unresolved.

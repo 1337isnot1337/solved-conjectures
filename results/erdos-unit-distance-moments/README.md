@@ -1,0 +1,33 @@
+# Counting planar unit distances by polynomial moments
+
+**Partial result on [Erdős problem 1085](https://www.erdosproblems.com/1085).** Given $n$ distinct points in the plane, how many unordered pairs can be exactly one unit apart? Write $F(n)$ for the largest possible count. Rescaling the picture gives the same question for any prescribed positive distance.
+
+A narrow tolerance around distance one can be misleading. Put half the points in each of two tiny clusters one unit apart. Almost all the cross pairs pass the test, even though very few need be at exactly the right distance. The proofs below use a weight that vanishes as points collide.
+
+## What the formulas give
+
+The [finite formula](MOMENTS.md#the-finite-formula) computes $F(n)$ for each $n$ by rational arithmetic on polynomial coefficients. A separation estimate controls all possible collisions at once. It gives both optimality and existence of a tuple attaining the computed count. The degrees are enormous. This procedure is impractical even for small sets.
+
+A different estimate uses one fixed interaction. For independent standard Gaussian points $X_1,\dots,X_n$ in the plane let $`r_{ij}=\|X_i-X_j\|^2`$. Define
+
+```math
+ g(n)=\lim_{t\downarrow0}
+ \frac{\log\mathbb E\prod_{i\lt j}
+ \dfrac{\exp(-1/r_{ij})}{t+(r_{ij}-1)^2}}{\log(1/t)} .
+```
+
+At zero squared distance the factor is zero. The [limit exists and is rational](SINGULARITY.md). For $n\ge2$ the difference $n+g(n)-F(n)$ is at least $3/2$. For some absolute $c>0$ it is
+
+```math
+ O\left(n\exp\left(-c\,\frac{\log n}{\log\log n}\right)\right)
+```
+
+as $n$ grows. In particular, adding $n$ to the integral exponent recovers the maximum up to sublinear error. The key estimate integrates over two distances at a time. Their Jacobian accounts for the loss when the two circles approach tangency.
+
+## Scope and checks
+
+The growth of the integral exponent as a function of $n$ is still unknown. These results leave the classical gap between upper and lower growth bounds open. We make no claim that the formulas settle the intended estimation problem.
+
+OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py) and [geometric checks](verify_jacobian.py) on small examples.
+
+If you use these formulas, please cite OpenAI Codex and Cinna Davis, [the result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-unit-distance-moments) and [the project](https://itsdavis.com/).

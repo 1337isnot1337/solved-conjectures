@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Moments for planar unit distances
+
+A [polynomial moment formula](results/erdos-unit-distance-moments/) recovers the maximum number of unit pairs among any given number of distinct planar points. A fixed Gaussian interaction gives an estimate with sublinear error after adding back the number of points. This partial result leaves the classical growth gap open. A separate Codex session [reviewed the arguments](results/erdos-unit-distance-moments/SOURCES.md).
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

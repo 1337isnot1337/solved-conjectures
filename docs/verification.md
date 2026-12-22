@@ -11,6 +11,17 @@ also tests the combined imports and required declarations.
 
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
 
+## Erdős’s planar unit-distance problem
+
+The [unit-distance proofs](../results/erdos-unit-distance-moments/) are written arguments. In a Python 3.12 environment with SymPy installed, run both scripts with assertions enabled. The workflow uses SymPy 1.14.0.
+
+```sh
+python3 -I -B results/erdos-unit-distance-moments/verify_moments.py
+python3 -I -B results/erdos-unit-distance-moments/verify_jacobian.py
+```
+
+The first checks four determinants, six integrations and 256 ordered samples including collisions. The second checks the two-circle change of variables, 5,040 orders of seven points and 256 lattice displacements. Neither proves the limiting estimate or evaluates the full moment formula.
+
 ## Binary symmetric channel reliability
 
 Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
