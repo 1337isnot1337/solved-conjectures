@@ -1,0 +1,43 @@
+{
+  "name": "Maximum independent sets after fair sampling in regular graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAFKKRegular.regular_survival",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAFKKRegular",
+      "title": "Maximum independent sets after fair sampling in regular graphs — definitions",
+      "file": "Definitions/Def_Prove2MeAFKKRegular.lean",
+      "natural_language_statement": "An independent set has no internal edges. The survival count is the number of vertex subsets that contain an independent set of the prescribed size.",
+      "source": "Alon, Friedgut, Kalai and Kindler, Conjecture 2.9, https://arxiv.org/pdf/2208.06858v2#page=7 and Bai, Chang and Yan, Lemma 3.1, https://arxiv.org/pdf/2608.18963v1#page=5",
+      "tags": [
+        "independent-sets",
+        "random-induced-subgraphs",
+        "regular-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c099046656605a9c63ed235daca2e4b3d0fafdce249cbcd8d7334de643cddbbc"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAFKKRegular.regular_survival",
+      "title": "Maximum independent sets after fair sampling in regular graphs",
+      "file": "missions/afkk-random-induced-subgraphs/goal.lean",
+      "natural_language_statement": "For every ε > 0 there are arbitrarily large n-vertex regular graphs of degree n/2 with independence number n/16384 for which a uniformly chosen vertex subset contains a maximum independent set with probability at least 1−ε. [Original source](https://arxiv.org/pdf/2208.06858v2#page=7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/afkk-random-induced-subgraphs/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/afkk-random-induced-subgraphs/audit.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/afkk-random-induced-subgraphs/FORMALIZATION.md)",
+      "source": "Alon, Friedgut, Kalai and Kindler, Conjecture 2.9, https://arxiv.org/pdf/2208.06858v2#page=7 and Bai, Chang and Yan, Lemma 3.1, https://arxiv.org/pdf/2608.18963v1#page=5",
+      "tags": [
+        "independent-sets",
+        "random-induced-subgraphs",
+        "regular-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "145e664fccecd39bf1f395a75d3c3e39151d89d85ff837613a12fe9c3f67b823"
+    }
+  ]
+}

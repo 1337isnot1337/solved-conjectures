@@ -1,0 +1,41 @@
+{
+  "name": "Sharp typical deletion order in every infinite abelian group",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "group-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTypicalDeletion.sharp_order",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTypicalDeletion",
+      "title": "Sharp typical deletion order in every infinite abelian group — definitions",
+      "file": "Definitions/Def_Prove2MeTypicalDeletion.lean",
+      "natural_language_statement": "Order at most h means a cofinite sumset of some exact length from 1 through h. A typical bound applies to every such basis outside a finite exceptional set of its elements, each considered for singleton deletion.",
+      "source": "Bienvenu, Girard and Lê, Section 1.4, p. 9, https://ems.press/content/serial-article-files/37164?nt=1#page=9 and Lambert, Lê and Plagne, Theorem 7, https://arxiv.org/pdf/1508.02662#page=5",
+      "tags": [
+        "additive-bases",
+        "abelian-groups"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c6676072e8d6a3a3cf099e982a09703a5b0559add3b5407edecd51452000d86b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTypicalDeletion.sharp_order",
+      "title": "Sharp typical deletion order in every infinite abelian group",
+      "file": "missions/grekos-group-orders/goal.lean",
+      "natural_language_statement": "In every infinite abelian group and for h ≥ 2, the least uniform order bound valid after all but finitely many singleton deletions from each basis of order at most h is 2h−1. Having order at most h means that for some positive length at most h, the exact sumset allowing repetitions is cofinite. [Original source](https://ems.press/content/serial-article-files/37164?nt=1#page=9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-group-orders/uniform.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-group-orders/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GrekosGroupOrders.lean)",
+      "source": "Bienvenu, Girard and Lê, Section 1.4, p. 9, https://ems.press/content/serial-article-files/37164?nt=1#page=9 and Lambert, Lê and Plagne, Theorem 7, https://arxiv.org/pdf/1508.02662#page=5",
+      "tags": [
+        "additive-bases",
+        "abelian-groups"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f9d019f478af20d616974f3797606f85fa0d6a010d33dc5116e4377a53f0a59b"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Fix a real c with 0 < c < 1. For all sufficiently large odd positive integers t, put N = floor(ct). Among subsets of the integers from 1 through N avoiding t, the positive even integers through N form the unique set of maximum size.

@@ -1,0 +1,1 @@
+For all integers a,b ≥ 2 with ab > 30, there is a nonnegative integer d such that the shifted coefficients vanish beyond d and the coefficient at k equals that at d−k for 0 ≤ k ≤ d. They start with 1, 0, 1 and the coefficient at k is at least that at k−1 whenever 2 ≤ k and 2k ≤ d.

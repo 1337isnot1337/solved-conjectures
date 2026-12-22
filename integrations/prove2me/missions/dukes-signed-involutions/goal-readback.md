@@ -1,0 +1,1 @@
+For every n ≥ 4 and every independent choice of p and q in {0,1}, the counts of signed involutions with number of negative entries congruent to p modulo two and length 2j+q are unimodal as j runs over the nonnegative integers.

@@ -1,0 +1,45 @@
+{
+  "name": "Divergence of the four fixed-degree Moore gaps",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMooreGaps.divergence",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMooreGaps",
+      "title": "Divergence of the four fixed-degree Moore gaps — definitions",
+      "file": "Definitions/Def_Prove2MeMooreGaps.lean",
+      "natural_language_statement": "The girth test bounds the length of every simple cycle from below. The diameter test requires a walk of length at most h between every pair of vertices.",
+      "source": "Eze and Jajcay, BB2 and BB3, https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4",
+      "tags": [
+        "cages",
+        "girth",
+        "degree-diameter",
+        "moore-bound"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "7626860f11288f81942bd77f4d76b390c619cd3fb4740672a7f9df8f7d2b8588"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMooreGaps.divergence",
+      "title": "Divergence of the four fixed-degree Moore gaps",
+      "file": "missions/bermond-bollobas-cages/goal.lean",
+      "natural_language_statement": "Fix d ≥ 3 and let T sum the first h powers of d−1 starting with exponent zero, M = 1+dT. Uniformly as h grows, nonempty finite simple graphs with minimum degree at least d and girth at least 2h+1 or 2h have orders exceeding M or 2T respectively by a diverging gap. Graphs with maximum degree at most d and diameter at most h fall short of M by a diverging gap, and of 2T if bipartite. [Original source](https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bermond-bollobas-cages/all-girths/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bermond-bollobas-cages/all-girths/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/CageMassResult.lean)",
+      "source": "Eze and Jajcay, BB2 and BB3, https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4",
+      "tags": [
+        "cages",
+        "girth",
+        "degree-diameter",
+        "moore-bound"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "9b119730f8f55388506b1e0b6f5322efe25ae6eb67673a4bff8cc383f9bc3844"
+    }
+  ]
+}

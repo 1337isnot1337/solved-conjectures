@@ -1,0 +1,43 @@
+{
+  "name": "Counting distinct difference sets in prime cyclic groups",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePrimeDifferences.asymptotic_count",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePrimeDifferences",
+      "title": "Counting distinct difference sets in prime cyclic groups — definitions",
+      "file": "Definitions/Def_Prove2MePrimeDifferences.lean",
+      "natural_language_statement": "The count is the cardinality of the family of all distinct outputs A−A in the cyclic group of order p as A varies over all subsets.",
+      "source": "Sargsyan, Theorem 1 at k = l = 1, https://arxiv.org/pdf/1207.6374#page=1 and Green and Ruzsa’s related sumset prediction, https://people.maths.ox.ac.uk/greenbj/papers/sumsets-sumfreesets.pdf#page=7",
+      "tags": [
+        "additive-combinatorics",
+        "difference-sets",
+        "cyclic-groups"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2b363a2cb0c8e2ffce4936bca8079b2d89efc8002aceb80504260c21c82d57cd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrimeDifferences.asymptotic_count",
+      "title": "Counting distinct difference sets in prime cyclic groups",
+      "file": "missions/green-ruzsa-prime-sumsets/goal.lean",
+      "natural_language_statement": "For primes p = 4m+2e+1 with e either zero or one, the number of distinct sets A−A in Z/pZ divided by (2m+e)2^m is within C 2^(−ηm) of cₑ for all sufficiently large m, with absolute positive c₀,c₁,C,η. [Original source](https://arxiv.org/pdf/1207.6374#page=1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/green-ruzsa-prime-sumsets/DIFFERENCES.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/green-ruzsa-prime-sumsets/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/green-ruzsa-prime-sumsets/FORMALIZATION.md)",
+      "source": "Sargsyan, Theorem 1 at k = l = 1, https://arxiv.org/pdf/1207.6374#page=1 and Green and Ruzsa’s related sumset prediction, https://people.maths.ox.ac.uk/greenbj/papers/sumsets-sumfreesets.pdf#page=7",
+      "tags": [
+        "additive-combinatorics",
+        "difference-sets",
+        "cyclic-groups"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8049743498d196d9f8e5db2bb38b859529f01defe0ffbb4f6f70fe74bbde9bd2"
+    }
+  ]
+}

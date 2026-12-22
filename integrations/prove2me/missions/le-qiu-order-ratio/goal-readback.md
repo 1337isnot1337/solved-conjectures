@@ -1,0 +1,1 @@
+Let n ≥ 10 and let A be a subset of the integers modulo n with both orders t and h. If u h ≤ t v for every subset with both orders u and v, then A consists of two distinct elements a and b such that every residue is a nonnegative multiple of b−a.

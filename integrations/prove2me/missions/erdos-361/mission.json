@@ -1,0 +1,41 @@
+{
+  "name": "Matijasevick’s unique odd-target extremizer",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeOddTargetExtremizer.unique_extremizer",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeOddTargetExtremizer",
+      "title": "Matijasevick’s unique odd-target extremizer — definitions",
+      "file": "Definitions/Def_Prove2MeOddTargetExtremizer.lean",
+      "natural_language_statement": "Avoidance forbids a subset with sum exactly t, with no repeated element. The comparison set consists of even positive integers through N.",
+      "source": "Mateo Matijasevick, Conjecture 9.4, https://arxiv.org/abs/2611.17205v1",
+      "tags": [
+        "subset-sums",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d8057562cae207ec9dd50456b47f4ad496d9fb5aa2152a3b3fa68112d01b5cfd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOddTargetExtremizer.unique_extremizer",
+      "title": "Matijasevick’s unique odd-target extremizer",
+      "file": "missions/erdos-361/goal.lean",
+      "natural_language_statement": "For every real 0 < c < 1 and all sufficiently large odd integers t, the even integers from 1 through ⌊ct⌋ form the unique largest subset of that interval with no subset sum equal to t. [Original source](https://arxiv.org/abs/2611.17205v1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos361OddTarget.lean)",
+      "source": "Mateo Matijasevick, Conjecture 9.4, https://arxiv.org/abs/2611.17205v1",
+      "tags": [
+        "subset-sums",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a715bf50de1ea0c3bd97b4a3f3aa43c43ee0cd0d72d1c991da37af7ca927c94f"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "The unique binary cyclic code at distance 2k−2",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBinaryCyclicCode.classification",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBinaryCyclicCode",
+      "title": "The unique binary cyclic code at distance 2k−2 — definitions",
+      "file": "Definitions/Def_Prove2MeBinaryCyclicCode.lean",
+      "natural_language_statement": "A binary k-space is an additive subset containing zero with 2^k elements. A cyclic code is closed under nonzero scalar multiplication, and the spread is the orbit of the fixed points of x ↦ x^(2^k).",
+      "source": "Gluesing-Luerssen, Morrison and Troha, p. 12, https://arxiv.org/pdf/1403.1218#page=12",
+      "tags": [
+        "finite-fields",
+        "subspace-codes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b4eafbcbc122f76fbb599aec284fccfcc85c10f6ede8c05825653b6e5f230491"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBinaryCyclicCode.classification",
+      "title": "The unique binary cyclic code at distance 2k−2",
+      "file": "missions/binary-sidon-spaces/goal.lean",
+      "natural_language_statement": "For k ≥ 4 in the field of 2^(2k) elements, a family of subsets is a nonempty cyclic code of binary k-spaces at minimum distance at least 2k−2 exactly when it consists of all nonzero scalar translates of the subfield of order 2^k. Every such code has 2^k+1 members. Binary spaces are encoded by additive closure, zero and cardinality, and distinct members intersect in at most two points. [Original source](https://arxiv.org/pdf/1403.1218#page=12) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/binary-sidon-spaces/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/binary-sidon-spaces/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/BinarySidonSpaces.lean)",
+      "source": "Gluesing-Luerssen, Morrison and Troha, p. 12, https://arxiv.org/pdf/1403.1218#page=12",
+      "tags": [
+        "finite-fields",
+        "subspace-codes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8329568a1c83d146baa70a94f7fcfdfec0bbddd2dae9e841ba8f34cea5eddec4"
+    }
+  ]
+}

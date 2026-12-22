@@ -1,0 +1,1 @@
+A finite-entropy probability sequence is nonnegative, indexed by the natural numbers, sums to one and has summable terms −xᵢ log xᵢ with zero contributing zero. Entropy sums these terms. Mass above t sums the entries at least exp(−t). The excess of x and c at p sums the positive parts of xᵢcⱼ−p over all ordered index pairs.

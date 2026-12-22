@@ -1,0 +1,41 @@
+{
+  "name": "Unavoidable hypergraphs at near-complete density",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeNearComplete.order_of_magnitude",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNearComplete",
+      "title": "Unavoidable hypergraphs at near-complete density — definitions",
+      "file": "Definitions/Def_Prove2MeNearComplete.lean",
+      "natural_language_statement": "A pattern is unavoidable when every host of the prescribed size contains its image under some permutation of the n vertices. The estimate uses the number of missing edges and takes the value n^r if none are missing.",
+      "source": "Bucić, Draganić, Sudakov and Tran, Question 6.5, https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=29",
+      "tags": [
+        "hypergraphs",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ef301a3239a6f73842680ba9376f7bc451353a0963489f4eff79c64afff74b46"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNearComplete.order_of_magnitude",
+      "title": "Unavoidable hypergraphs at near-complete density",
+      "file": "missions/unavoidable-near-complete/goal.lean",
+      "natural_language_statement": "Fix r ≥ 3 and 0 < δ < 1. Among all simple r-graphs on n vertices with e ≥ δ binom(n,r) edges, the largest number of edges in a single pattern occurring in every host is within constant factors of min(n^r, n^(r+1) log n/m), with m = binom(n,r) − e missing edges. Use n^r at m = 0. Constants depend only on r and δ. [Original source](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=29) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/unavoidable-near-complete/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/unavoidable-near-complete/sources.md)",
+      "source": "Bucić, Draganić, Sudakov and Tran, Question 6.5, https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=29",
+      "tags": [
+        "hypergraphs",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "38cb91f0c293abf67e8a729953714b158d9cb08fa8f04dd9b57bc82b2c50d93f"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Optimal leading gap bound for finite-order Poisson correlations",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePoissonOrders.finite_order_gaps",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePoissonOrders",
+      "title": "Optimal leading gap bound for finite-order Poisson correlations — definitions",
+      "file": "Definitions/Def_Prove2MePoissonOrders.lean",
+      "natural_language_statement": "The statistic counts ordered injective tuples among the first N terms with each offset from the first point in a prescribed half-open interval, divided by N. Poissonian correlations through k impose mean spacing one and convergence to the product of interval lengths at every order from two to k.",
+      "source": "Aistleitner, Blomer and Radziwiłł, §1.6, p. 48, https://ems.press/content/serial-article-files/42560#page=8",
+      "tags": [
+        "poisson-correlations",
+        "spacing-statistics",
+        "bounded-gaps"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "716b5cc5550bdff4f1431a3590ef3991b151da1d6d7d9648cc7d9bfd73fa48b5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePoissonOrders.finite_order_gaps",
+      "title": "Optimal leading gap bound for finite-order Poisson correlations",
+      "file": "missions/poisson-correlations-bounded-gaps/goal.lean",
+      "natural_language_statement": "For every integer k ≥ 2, some strictly increasing nonnegative real sequence of mean spacing one has Poissonian correlations through order k and eventual gaps at most k/2+C√(k log k), with C absolute. Every strictly increasing nonnegative sequence of mean spacing one with these correlations has limsup gap at least ⌈k/2⌉. [Original source](https://ems.press/content/serial-article-files/42560#page=8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/poisson-correlations-bounded-gaps/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/poisson-correlations-bounded-gaps/FORMALIZATION.md)",
+      "source": "Aistleitner, Blomer and Radziwiłł, §1.6, p. 48, https://ems.press/content/serial-article-files/42560#page=8",
+      "tags": [
+        "poisson-correlations",
+        "spacing-statistics",
+        "bounded-gaps"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a3a442353080f6609498559a3cf20b95c5c43cf7e194807df3abfc90a187cf6e"
+    }
+  ]
+}

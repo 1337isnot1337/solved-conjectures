@@ -1,0 +1,41 @@
+{
+  "name": "Bapat–Gurvits stability with a dimension-free constant",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBapatGurvits.exponential_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBapatGurvits",
+      "title": "Bapat–Gurvits stability with a dimension-free constant — definitions",
+      "file": "Definitions/Def_Prove2MeBapatGurvits.lean",
+      "natural_language_statement": "The mixed discriminant is the coefficient of the product of all variables in the determinant of the matrix pencil. The distance sums squared complex moduli of entrywise differences from I/n over the entire tuple.",
+      "source": "Lluis Eriksson, Section 8, problem 1, https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15",
+      "tags": [
+        "mixed-discriminants",
+        "stability"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "34442e82fc77303b676a02f1f005abc112d482402a56edacc6565ed5e00ca46b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBapatGurvits.exponential_bound",
+      "title": "Bapat–Gurvits stability with a dimension-free constant",
+      "file": "missions/bapat-gurvits-stability/goal.lean",
+      "natural_language_statement": "For n ≥ 2 let Aᵢ be n complex positive semidefinite matrices of order n, each of trace one, summing to the identity. The squarefree coefficient of det(∑ zᵢAᵢ) is real and at least (n!/nⁿ) exp(V/50), where V is the sum of the squared Frobenius distances from I/n. [Original source](https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bapat-gurvits-stability/stability.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bapat-gurvits-stability/AUDIT.md)",
+      "source": "Lluis Eriksson, Section 8, problem 1, https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15",
+      "tags": [
+        "mixed-discriminants",
+        "stability"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f18aa4154a3a4039e445a46a031c8072c6ec2280624198d2086c712418d6ddca"
+    }
+  ]
+}

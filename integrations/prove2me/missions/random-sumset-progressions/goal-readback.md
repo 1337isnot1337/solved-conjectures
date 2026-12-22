@@ -1,0 +1,1 @@
+For every integer k ≥ 4 and every real ε > 0, for all sufficiently large primes N and every real q in [0,1], the absolute difference between the miss probability and the comparison value is strictly less than ε.

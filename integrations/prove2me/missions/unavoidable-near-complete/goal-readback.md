@@ -1,0 +1,1 @@
+For each integer r ≥ 3 and real 0 < δ < 1 there are positive constants c and C and a threshold N. For every n ≥ N and integer e between δ times binomial(n,r) and binomial(n,r) inclusive, write m = binomial(n,r)−e. Some unavoidable pattern has at least c times the estimate for n,r,m members, and every unavoidable pattern has at most C times that estimate.

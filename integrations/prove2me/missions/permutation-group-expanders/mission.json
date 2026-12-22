@@ -1,0 +1,27 @@
+{
+  "name": "Symmetric linear-size expanders for permutation groups",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "group-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePermutationExpander.linear_symmetric_set",
+  "items": [
+    {
+      "kind": "theorem",
+      "name": "Prove2MePermutationExpander.linear_symmetric_set",
+      "title": "Symmetric linear-size expanders for permutation groups",
+      "file": "missions/permutation-group-expanders/goal.lean",
+      "natural_language_statement": "For each 0 < ε < 1 there is a constant C such that every permutation group on n ≥ 1 points has a nonempty inverse-closed subset of at most Cn elements whose right averaging operator contracts every real mean-zero function in ℓ² by a factor at most ε. [Original source](https://arxiv.org/pdf/1201.3181#page=11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/permutation-group-expanders/accuracy.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/permutation-group-expanders/REVIEW.md)",
+      "source": "Arvind, Mukhopadhyay, Nimbhorkar and Vasudev, §6, https://arxiv.org/pdf/1201.3181#page=11",
+      "tags": [
+        "permutation-groups",
+        "cayley-graphs",
+        "spectral-gap"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a01f7db53e06e2a6a0f4f51ba1f79314e811b5f02e84e7721a66b84a5017e778"
+    }
+  ]
+}

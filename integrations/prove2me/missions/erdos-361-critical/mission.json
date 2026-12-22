@@ -1,0 +1,41 @@
+{
+  "name": "Erdős–Graham integer cutoffs for forbidden subset sums",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeIntegerCutoffs.exact_size",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIntegerCutoffs",
+      "title": "Erdős–Graham integer cutoffs for forbidden subset sums — definitions",
+      "file": "Definitions/Def_Prove2MeIntegerCutoffs.lean",
+      "natural_language_statement": "Admissible sets consist of positive integers satisfying ka < t, and every subset has sum different from t. The size formula uses natural division and N = floor((t−1)/k).",
+      "source": "Erdős and Graham, 1980, printed p. 59, https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55",
+      "tags": [
+        "subset-sums",
+        "additive-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6999c583419f1738fdfe93a5f7caae322984f81294d4c84b52d7e2e135bf77d7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntegerCutoffs.exact_size",
+      "title": "Erdős–Graham integer cutoffs for forbidden subset sums",
+      "file": "missions/erdos-361-critical/goal.lean",
+      "natural_language_statement": "Fix an integer k ≥ 1 and let t be sufficiently large. Among sets of positive integers strictly below t/k with no subset summing to t, the maximum size is floor(t/2) for k = 1. For k ≥ 2 put N = floor((t−1)/k) and q equal to the least positive nondivisor of t. The maximum is floor(N/q)+q−2 if q ≤ k and N−floor((t−binom(k+1,2))/(k+1))+k−1 otherwise. [Original source](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361-critical/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361-critical/REVIEW.md)",
+      "source": "Erdős and Graham, 1980, printed p. 59, https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55",
+      "tags": [
+        "subset-sums",
+        "additive-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "fe5f106ab419e7e4839774eb9d72ceb8fb6b042622a5b7037864cae986ed3a4e"
+    }
+  ]
+}

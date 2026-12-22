@@ -23,18 +23,18 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **11.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **36.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ |
 | **12.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ | **37.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
 | **13.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **38.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ✅ |
-| **14.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **39.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ |
+| **14.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | 🟡 | **39.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ |
 | **15.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ✅ | **40.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
 | **16.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **41.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
 | **17.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ | **42.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ |
 | **18.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ | **43.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ |
 | **19.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ✅ | **44.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
-| **20.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **45.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
+| **20.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ✅ | **45.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
 | **21.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ | **46.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ |
 | **22.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ | **47.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ |
 | **23.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ | **48.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
 | **24.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ | **49.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ |
-| **25.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ | **50.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ |
+| **25.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | 🟡 | **50.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ |
 
 <details>
 <summary><strong>More ranked results</strong></summary>
@@ -51,7 +51,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **58.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **205.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
 | **59.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **206.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
 | **60.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **207.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
-| **61.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ | **208.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
+| **61.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ✅ | **208.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
 | **62.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **209.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **63.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **210.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
 | **64.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **211.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |

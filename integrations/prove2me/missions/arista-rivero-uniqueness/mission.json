@@ -1,0 +1,41 @@
+{
+  "name": "Arista–Rivero uniqueness for the renewal density equation",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRenewalUniqueness.density_unique",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRenewalUniqueness",
+      "title": "Arista–Rivero uniqueness for the renewal density equation — definitions",
+      "file": "Definitions/Def_Prove2MeRenewalUniqueness.lean",
+      "natural_language_statement": "The jointly measurable process starts at zero with right-continuous paths and left limits almost surely, and each increment has the corresponding stationary law independently of any finite past. A solution is a nonnegative measurable density normalized on the positive ray whose tail agrees almost everywhere there with its renewal integral weighted by exponential survival.",
+      "source": "Jonas Arista and Víctor Rivero, after Theorem 3, https://arxiv.org/pdf/1510.01809v1#page=8 and introduction, https://arxiv.org/pdf/1510.01809v2#page=3",
+      "tags": [
+        "levy-processes",
+        "renewal-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2db6efd1256df1eb19d05925370faf0104c82dcc9a0c3a8d0daa9111f6034a24"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRenewalUniqueness.density_unique",
+      "title": "Arista–Rivero uniqueness for the renewal density equation",
+      "file": "missions/arista-rivero-uniqueness/goal.lean",
+      "natural_language_statement": "Let X be a real Lévy process with independent killing rate q ≥ 0, drifting to minus infinity if q = 0. If two probability densities k on the positive half-line solve ∫ from t to infinity k(x) dx = ∫ k(t exp(−y)) U(dy) for almost every positive t, they coincide almost everywhere there. U is the renewal measure of the killed process. [Original source](https://arxiv.org/pdf/1510.01809v1#page=8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/arista-rivero-uniqueness/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/arista-rivero-uniqueness/audit.md)",
+      "source": "Jonas Arista and Víctor Rivero, after Theorem 3, https://arxiv.org/pdf/1510.01809v1#page=8 and introduction, https://arxiv.org/pdf/1510.01809v2#page=3",
+      "tags": [
+        "levy-processes",
+        "renewal-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2c35372f80f47bf61e0aa582a0d5fcebbcc754f8a99a211d1e63b113664b8c28"
+    }
+  ]
+}

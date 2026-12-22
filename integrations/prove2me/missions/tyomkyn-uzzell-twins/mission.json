@@ -1,0 +1,41 @@
+{
+  "name": "Sharp Turán deficits for twin-free saturated graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTwinDeficit.sharp_deficit",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTwinDeficit",
+      "title": "Sharp Turán deficits for twin-free saturated graphs — definitions",
+      "file": "Definitions/Def_Prove2MeTwinDeficit.lean",
+      "natural_language_statement": "Eligible graphs are inclusion-maximal among graphs with no (r+1)-clique and have distinct open neighborhoods. The deficit subtracts the edge count from that of the balanced complete r-partite graph, and cost uses natural logarithms with the base conversion included.",
+      "source": "Tyomkyn and Uzzell, Problem 5.1, https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22",
+      "tags": [
+        "extremal-graph-theory",
+        "saturation"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ee2a6c6837ead8a930bbbce80b9a8a3b658dce7f159d025a97ba82ab8057cc80"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTwinDeficit.sharp_deficit",
+      "title": "Sharp Turán deficits for twin-free saturated graphs",
+      "file": "missions/tyomkyn-uzzell-twins/goal.lean",
+      "natural_language_statement": "For each fixed r ≥ 2, the least deficit from the balanced r-partite Turán edge count among maximal K_(r+1)-free graphs on n vertices with distinct open neighborhoods is cᵣ n log₂ n + Oᵣ(n). The constant is 1 for r = 2, 2/log₂ 6 for r = 3 and 1/log₂(r−1) for r ≥ 4. [Original source](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/tyomkyn-uzzell-twins/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/tyomkyn-uzzell-twins/REVIEW.md)",
+      "source": "Tyomkyn and Uzzell, Problem 5.1, https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22",
+      "tags": [
+        "extremal-graph-theory",
+        "saturation"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b773de25648b009e7fb08ddb996552f02e0ea41b8ce3da131db4087dd267acc4"
+    }
+  ]
+}

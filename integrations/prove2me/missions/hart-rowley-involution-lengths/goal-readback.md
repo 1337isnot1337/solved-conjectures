@@ -1,0 +1,1 @@
+For every triple of nonnegative integers m,a,b, take signed involutions on 2m+a+b positions with a positive fixed points and b negative fixed points. The sequence counting them by length 2j + ((m+b) mod 2), as j ranges from zero upward, is unimodal.

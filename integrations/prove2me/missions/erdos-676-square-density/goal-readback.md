@@ -1,0 +1,1 @@
+For each positive integer a₀ there exists a real K > 0 valid for every finite set I of integers m ≥ 2, weights 0 ≤ w(m) ≤ m² of integer value, positive integer X and real 0 < η ≤ 1 with M ≥ 1. Writing W for the sum of the weights over I, the tail probability is at most (K/η²)(log(2+M)/M + W²/(XM²)).

@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Marbles on a self-avoiding walk.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Lean proof of linear-size expanding sets for permutation groups.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

@@ -1,0 +1,1 @@
+For every ε > 0 and natural N there are integers n > N and k with n = 16384k and a simple graph on n vertices with every degree equal to n/2 and independence number exactly k. At least (1−ε)2ⁿ vertex subsets contain an independent set of size k.

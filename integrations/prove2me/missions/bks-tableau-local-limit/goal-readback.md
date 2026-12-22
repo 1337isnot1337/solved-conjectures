@@ -1,0 +1,1 @@
+There is an absolute C > 0 such that for every straight diagram of size n with longest line L and positive major-index standard deviation σ, and every integer k, the absolute difference between the probability of major index k and exp(−(k−μ)²/(2σ²))/(√(2π) σ) is at most C/(σ(n−L)), where μ is the mean index.

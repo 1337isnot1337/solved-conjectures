@@ -1,0 +1,1 @@
+Edges are counted once and the Turán count is that of the balanced complete r-partite graph. Eligible graphs avoid cliques of size r+1 and cannot be colored with r+k−1 colors. Eigenvalues use the adjacency matrix and nonzero real eigenvectors. The correction is the maximum of zero, 4k−2r and 16k−10r.
