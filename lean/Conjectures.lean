@@ -2537,3 +2537,4 @@ import Conjectures.LocRamLower
 import Conjectures.SphereFiveMain
 import Conjectures.MauldinCircleOrigami
 import Conjectures.KlotzLogarithmicDensity
+import Conjectures.Erdos616LocalTransversals

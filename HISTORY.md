@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Erdős 616 upper bound
+
+A new Lean module proves the [local transversal bound](results/erdos-616-local-transversals/FORMALIZATION.md) $`\lceil(r+2)/(5+10^{-8})\rceil`$ for every $`r\ge3`$, with no unproved hypotheses and for families of any size. The optimal bound remains open. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of Klotz’s logarithmic density classification
 
 A new Lean module proves the [exact range](results/klotz-logarithmic-density/FORMALIZATION.md) of the three logarithmic densities for nonempty homogeneous systems, $`0\le a\le b\le c\lt1`$, with no unproved hypotheses. Both the existence of the finite limit and the realization of every triple by forbidden pairs are included. The module uses only the standard axioms.

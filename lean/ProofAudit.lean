@@ -16975,7 +16975,9 @@ run_cmd do
     `MauldinCircleOrigami.lowerBoxDim_eq_liminf_real,
     `KlotzLogarithmicDensity.klotz_range,
     `KlotzLogarithmicDensity.klotz_realization,
-    `KlotzLogarithmicDensity.klotz_exact_range]
+    `KlotzLogarithmicDensity.klotz_exact_range,
+    `Erdos616LocalTransversals.lt_of_lt_transversalNumber,
+    `Erdos616LocalTransversals.transversalNumber_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
