@@ -717,7 +717,7 @@ Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the 
 
 ## Weetman’s finiteness conjecture
 
-Run `python3 results/weetman-locally-strongly-regular/check.py` from the repository root. The check uses rational arithmetic for the neighborhood estimates and an alternative polynomial calculation for the final contradiction. The [written proof](../results/weetman-locally-strongly-regular/PROOF.md) supplies the counting and spectral arguments. The [self-audit](../results/weetman-locally-strongly-regular/REVIEW.md) gives the sources and the exact limits of the check.
+The Lean module [`WeetmanLocalFinite.lean`](../lean/Conjectures/WeetmanLocalFinite.lean) and its submodules prove the case $`\mu=1`$ and two ranges with $`\mu\ge2`$. See the [formalization scope](../results/weetman-locally-strongly-regular/FORMALIZATION.md). Run `python3 results/weetman-locally-strongly-regular/check.py` from the repository root. The check uses rational arithmetic for the neighborhood estimates and an alternative polynomial calculation for the final contradiction. The [written proof](../results/weetman-locally-strongly-regular/PROOF.md) supplies the counting and spectral arguments. The [self-audit](../results/weetman-locally-strongly-regular/REVIEW.md) gives the sources and the exact limits of the check.
 
 ## Van Doorn–Liu–Tang’s eventual uniqueness question
 

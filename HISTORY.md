@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Weetman’s finiteness conjecture for one local common neighbor
+
+New Lean modules prove that a connected [locally strongly regular graph](results/weetman-locally-strongly-regular/FORMALIZATION.md) with local parameter $`\mu=1`$ is finite, for every $`\lambda`$ and with no assumed theorem. This includes the case $`\lambda\gt0`$ of the written proof. For $`\mu\ge2`$ they prove finiteness when $`\lambda\le\mu`$ or $`\lambda^2\le k`$, and under a condition on the local eigenvalues. The remaining parameters with $`\mu\ge2`$, settled in Chen’s paper, are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the Horňák–Woźniak conjectures
 
 A new Lean module proves [both conjectures of Horňák and Woźniak](results/hornak-wozniak/FORMALIZATION.md) with no assumed theorem: admissible tripods, and admissible four-arm trees with a one-edge arm whose tripod is admissible, are arbitrarily vertex decomposable. It also proves the existence theorem for every prescribed shortest arm. The earlier modules left open the case where every part is small and the four-arm case. The new one replaces the quoted reduction by a proved one. It uses only the standard axioms.

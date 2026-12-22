@@ -9637,6 +9637,16 @@ modules=(
   Conjectures.AFKKSamplingConsequences
   Conjectures.Erdos676Concentration
   Conjectures.HornakWozniakAVD
+  Conjectures.WeetmanLocalFinite.Growth
+  Conjectures.WeetmanLocalFinite.Diameter
+  Conjectures.WeetmanLocalFinite.Curvature
+  Conjectures.WeetmanLocalFinite.CurvatureNumeric
+  Conjectures.WeetmanLocalFinite.Link
+  Conjectures.WeetmanLocalFinite.MuGeTwo
+  Conjectures.WeetmanLocalFinite.Numeric
+  Conjectures.WeetmanLocalFinite.Operator
+  Conjectures.WeetmanLocalFinite.Radial
+  Conjectures.WeetmanLocalFinite
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

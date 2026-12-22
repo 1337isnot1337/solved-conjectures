@@ -17878,7 +17878,11 @@ run_cmd do
     `HornakWozniakAVD.threeTests_of_admissible,
     `HornakWozniakAVD.tree_eq_graph,
     `HornakWozniakAVD.avd_of_partitionable,
-    `HornakWozniakAVD.existence_tests]
+    `HornakWozniakAVD.existence_tests,
+    `WeetmanLocalFinite.isLocallySRG_iff,
+    `WeetmanLocalFinite.finite_of_mu_eq_one,
+    `WeetmanLocalFinite.finite_of_mu_ge_two_of_lambda_small,
+    `WeetmanLocalFinite.finite_of_mu_ge_two_of_eigenvalues]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
