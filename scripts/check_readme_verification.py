@@ -18,21 +18,15 @@ def cells(line: str) -> list[str]:
     return [part.strip() for part in parts[1:-1]]
 
 
-TOP_TARGET = 50
-
-
-def top_size(ranks: list[int]) -> int:
-    """Entries in the visible table: the tie boundary nearest TOP_TARGET (fewer on a tie)."""
-    bounds = [i + 1 for i in range(len(ranks)) if i + 1 == len(ranks) or ranks[i + 1] != ranks[i]]
-    return min(bounds, key=lambda bound: (abs(bound - TOP_TARGET), bound))
+VISIBLE = 50
 
 
 def parse_results(readme: str) -> list[tuple[int, str, str]]:
-    """Return (competition rank, slug, emoji) in reading order.
+    """Return (rank, slug, emoji) in reading order.
 
-    The Results section holds a visible table with the top-ranked entries and, when more
-    entries exist, a second table inside a <details> dropdown. Each table is read down its
-    left half, then its right half.
+    Ranks run 1, 2, 3, ... with no ties. The Results section holds a visible table with
+    the top-ranked entries and, when more entries exist, a second table inside a <details>
+    dropdown. Each table is read down its left half, then its right half.
     """
     _, heading, section = readme.partition("\n## Results\n")
     section = section.split("\n## ", 1)[0]
@@ -53,7 +47,7 @@ def parse_results(readme: str) -> list[tuple[int, str, str]]:
     entries = []
     seen = set()
     sizes = []
-    for table_index, (_, table) in enumerate(blocks):
+    for _, table in blocks:
         if (
             len(table) < 3
             or cells(table[0]) != HEADINGS
@@ -73,17 +67,15 @@ def parse_results(readme: str) -> list[tuple[int, str, str]]:
                 rank, slug = int(match[1]), match[2]
                 if slug in seen:
                     raise ValueError(f"Duplicate README result: {slug}")
-                if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                    raise ValueError(f"Invalid competition rank {rank} for {slug} at position {len(entries) + 1}")
-                if table_index and len(entries) == before and entries and rank == entries[-1][0]:
-                    raise ValueError(f"Tied rank {rank} is split between the visible table and the dropdown")
+                if rank != len(entries) + 1:
+                    raise ValueError(f"Invalid rank {rank} for {slug} at position {len(entries) + 1}; ties are not allowed")
                 seen.add(slug)
                 entries.append((rank, slug, status))
         sizes.append(len(entries) - before)
 
-    expected = top_size([rank for rank, _, _ in entries])
+    expected = min(VISIBLE, len(entries))
     if sizes[0] != expected:
-        raise ValueError(f"The visible Results table must end at the tie boundary nearest {TOP_TARGET} entries: {expected} entries, not {sizes[0]}")
+        raise ValueError(f"The visible Results table must hold the first {expected} entries, not {sizes[0]}")
     if (len(blocks) == 2) != (expected < len(entries)):
         raise ValueError("Put every entry after the visible table in one dropdown table")
     if len(blocks) == 2:
