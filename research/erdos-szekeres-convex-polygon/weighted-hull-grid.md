@@ -4,7 +4,7 @@
 
 **Partial result.** In the [weighted problem](weighted-obstructions.md) with adjacent double anchors and weight limit six, one can destroy every six-cup in the first order by deleting at most **four** ordinary points. This improves the [bound of six deletions](weighted-four-caps.md#deleting-second-points). The proof includes a finite case check.
 
-Consequently the number of ordinary points is at most **24**, using [Michael Schroeder, Theorem 5.2](https://zenodo.org/records/22842891) as an input. I have not replayed the certificates for that theorem. The target is 20. Even ruling out 21 points in this subproblem would leave other cases of the convex heptagon problem.
+Consequently the number of ordinary points is at most **24**, using [Michael Schroeder, Theorem 5.2](https://zenodo.org/records/22842891) as an input. See the [certificate check](#check-of-the-input-to-the-bound-of-24) below. The target is 20. Even ruling out 21 points in this subproblem would leave other cases of the convex heptagon problem.
 
 ## From cups to paths
 
@@ -77,3 +77,23 @@ At most four vertices therefore meet all the initial triples. Delete them. The r
 OpenAI Codex developed the path argument and the finite check. Claude Opus 5.6 reviewed the reduction, the code and the use of Theorem 5.2 on 22 December 2026. It found no mathematical gap and suggested the two consequences above. I corrected a link to the five-point extension. The proof uses the falling-edge rule when extending a cup. No extra clause forcing the signs of all falling triples is needed.
 
 On the homelab, Python checked all ten branches. Separately, CaDiCaL 2.1.2 with `--lrat --no-binary` gave an unsatisfiability certificate for the same clauses. `lrat-trim` 0.2.1-rc3 with `-S --rup` verified 4,897 additions. The DIMACS file has SHA-256 `e3fe50f040a1602e01578ac46e70705cc4f41897321a1d861cc5916a5917b44b`. These runs check the finite inference. The geometric interpretation of the clauses is the argument above. There is no independent human review or Lean formalization.
+
+### Why the residual theorem is different
+
+[Schroeder, Theorem 4.3](https://zenodo.org/records/22842891) gives a five-point transversal under a separate hypothesis. The residual set there excludes any point ending a five-cup and starting a four-cap. The double-anchor hypotheses allow this junction. For example, give the eight ordinary points abscissae $1,\ldots,8$ and respective ordinates
+
+```math
+1000,\ 100,\ 10,\ 1,\ 0,\ 11,\ 20,\ 28.
+```
+
+The slopes between consecutive points are $-900,-90,-9,-1,11,9,8$. Thus point five ends a five-cup and starts a four-cap. The [exact hull check](weighted-four-caps.py) verifies general position and all $8+2\binom85+\binom83=176$ weight-seven selections with the two double anchors. Conversely the path argument above uses the two coordinate orders supplied by the anchors. The case of an arbitrary residual set in Theorem 4.3 remains separate.
+
+### Check of the input to the bound of 24
+
+I used Theorem 5.2 as a published input. On 22 December 2026 I checked the following parts of its upper-bound certificate in [Schroeder's archive](https://zenodo.org/records/22842891), SHA-256 `706786a26ec7537396c069fcedf89ab298618e0064a4be5944e96982e85a5fc2`.
+
+1. Taking the encoded primitive clauses as given, a separate Python program checked the 402 local seed proofs and the two stages of propositional deductions. The seed proofs took 407 additions and the two stages took 40,694 and 110,553. They used 10,904,450 hints altogether. Every inferred clause was checked by propagating units to a contradiction.
+2. Selecting the 91,720 clauses in `ES7CoverageData`, renumbering the 35 hole variables, reconstructing the 1,448 clauses counting nine holes and adding the padding tautology gave exactly the 93,169 rows of `ES7CoverageLiteral`.
+3. `lrat-trim` 0.2.1-rc3 with `-S --rup` checked all 381,647 additions against those rows, both on the original LRAT text and with the single redundant hint identified in the paper removed. The original LRAT text has SHA-256 `8bef8a29ea7ef165d73bf826bf5c318e47fe341ae60a127a34f276e940d8a53f`.
+
+These checks cover the Boolean deductions. For the geometric interpretation and validity of the primitive clauses I rely on the paper and its Lean development, which uses `native_decide`. I have not rebuilt that development.

@@ -160,6 +160,15 @@ def main():
     check_weight(sample, [((0, -1, 0), 2), ((-1, 0, 0), 2)], 6)
     second_points(sample)
 
+    # The weighted assumptions allow the residual junction from Schroeder 4.3.
+    ys = (1000, 100, 10, 1, 0, 11, 20, 28)
+    points = [(x, y, 1) for x, y in enumerate(ys, 1)]
+    assert all(det(*triple) > 0 for triple in combinations(points[:5], 3))
+    assert all(det(*triple) < 0 for triple in combinations(points[4:], 3))
+    checked = check_weight(points, [((0, -1, 0), 2), ((-1, 0, 0), 2)], 6)
+    assert checked == 176
+    print("junction selections", checked)
+
 
 if __name__ == "__main__":
     main()
