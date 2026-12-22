@@ -1180,7 +1180,6 @@ class Builder:
             rows = [row[1] for body in table["c"][4] for row in body[3]]
             if not rows or any(len(row) != 4 for row in rows):
                 raise ValueError("README result rows need four columns")
-            before = len(entries)
             for offset in (0, 2):
                 for index, row in enumerate(rows):
                     problem, verification = row[offset][-1], row[offset + 1][-1]
@@ -1193,10 +1192,8 @@ class Builder:
                     if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
                         raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
                     rank = int(match[1])
-                    if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                        raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
-                    if before and len(entries) == before and rank == entries[-1][0]:
-                        raise ValueError(f"README tied rank {rank} is split between tables")
+                    if rank != len(entries) + 1:
+                        raise ValueError(f"Invalid README rank for {slug}: {rank}, expected {len(entries) + 1}")
                     if slug in seen:
                         raise ValueError(f"Duplicate README result row: {slug}")
                     seen.add(slug)
