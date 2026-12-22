@@ -1389,6 +1389,8 @@ Read the [two-index proof](../results/ma-zalcman/) and its [source audit](../res
 
 ## Grinshpan’s coefficient conjecture
 
+Lean proves the [polynomial, determinant and several-variable inequalities](../lean/Conjectures/GrinshpanUnconditional.lean) and sharpness. Goodman’s unrestricted multivalent conjecture remains open. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/goodman-multivalent/README.md).
+
 From the repository root, run the following commands with Python assertions enabled.
 
 ```sh
@@ -1399,7 +1401,7 @@ python3 -B results/goodman-multivalent/check_deletion.py
 python3 -B results/goodman-multivalent/check_degree.py
 ```
 
-The [all-degree checker](../results/goodman-multivalent/check_energy.py) verifies all 776 finite inequalities in the corrected proof. It also checks the multiplier in (14), the penalty shares and sample identities for the square root, logarithmic evolution and energy. The quadratic and linear checks cover the numerical comparisons used in the proof. The last two scripts reproduce checks of the earlier partial results. See the [audit](../results/goodman-multivalent/all-degrees-audit.md) for the analytic arguments and limits of verification.
+The [all-degree checker](../results/goodman-multivalent/check_energy.py) verifies all 776 finite inequalities in the corrected proof. It also checks the multiplier in (14), the penalty shares and sample identities for the square root, logarithmic evolution and energy. The [earlier Lean calculation](../lean/Conjectures/GrinshpanMain.lean) assumed the analytic estimates now supplied by the [full proof](../results/goodman-multivalent/README.md#lean-verification). The quadratic and linear checks cover the numerical comparisons used in the proof. The last two scripts reproduce checks of the earlier partial results. See the [audit](../results/goodman-multivalent/all-degrees-audit.md) for the analytic arguments and limits of verification.
 
 ## Fox–Sudakov’s eight-cycle exponent question
 
@@ -1786,7 +1788,7 @@ python3 results/audenaert-norm-compression/check_entropy.py
 
 ## The fixed-power question for locally Ramsey graphs
 
-Run `python3 results/erdos-805-local-ramsey/check.py`. It checks balancing on a nonuniform probability space, information accounting on a four-child experiment, and the overlap, exponent and rounding estimates for the construction. The [lower bound](../results/erdos-805-local-ramsey/LOWER.md) and [upper bounds](../results/erdos-805-local-ramsey/PROOF.md) are written proofs. See the [source audit](../results/erdos-805-local-ramsey/REVIEW.md) for the earlier cubic result and the scope of the new bounds.
+Run `python3 results/erdos-805-local-ramsey/check.py`. It checks balancing on a nonuniform probability space, information accounting on a four-child experiment, and the overlap, exponent and rounding estimates for the construction. Lean proves the [lower bound](../lean/Conjectures/LocRamLower.lean) and the [upper bounds](../lean/Conjectures/LocRamUpper.lean). The formal lower bound uses Methuku’s proof of a stronger estimate, and the [argument written here](../results/erdos-805-local-ramsey/LOWER.md) is separate. See the [source audit](../results/erdos-805-local-ramsey/REVIEW.md) for the earlier cubic result and the scope of the new bounds.
 
 ## Erdős’s minimum-length unit-fraction conjecture
 
@@ -1969,14 +1971,16 @@ Run `python3 -I -B results/fallat-xing-spread/check_patterns.py` and `python3 -I
 
 ## Kostrykin–Makarov–Motovilov subspace perturbation conjectures
 
-The [proofs](../results/kmm-subspace-perturbation/proof.md) are analytic. Neither uses a computational step. The following optional checks use SymPy 1.14.0 and NumPy 2.2.6 in CI.
+Lean proves [both theorems](../lean/Conjectures/KMMResult.lean) for possibly unbounded operators and their [sharpness](../lean/Conjectures/KMMSharp.lean). The shared check runs through `scripts/verify_lean.sh`. See the [scope](../results/kmm-subspace-perturbation/README.md#verification).
+
+The [written proofs](../results/kmm-subspace-perturbation/proof.md) are analytic. Neither uses a computational step. The following optional checks use SymPy 1.14.0 and NumPy 2.2.6 in CI.
 
 ```sh
 python3 -I -B results/kmm-subspace-perturbation/check_identities.py
 python3 -I -B results/kmm-subspace-perturbation/stress.py
 ```
 
-The first checks nine algebraic identities and rational examples of the reciprocal sum bound. The second tests the two local inequalities and the combined lower bound for 1024 matrices in each perturbation class. The [audit](../results/kmm-subspace-perturbation/REVIEW.md) records hypotheses and verification limits. No independent mathematical review or Lean formalization.
+The first checks nine algebraic identities and rational examples of the reciprocal sum bound. The second tests the two local inequalities and the combined lower bound for 1024 matrices in each perturbation class. The [audit](../results/kmm-subspace-perturbation/REVIEW.md) records hypotheses and verification limits. No independent mathematical review.
 
 ## Sharp GTZ bound for six equal-norm rows
 
@@ -3546,7 +3550,9 @@ Read the [proof](../results/saxton-yu/PROOF.md) and [source and proof audit](../
 
 ## Perron root of permanental compounds
 
-Run `python3 results/perron-root-permanental-compounds/verify.py` with assertions enabled. It uses only the Python standard library and checks 126 exact cyclic-permanent identities, 81 Newton inequalities and 2,048 support/zero-root comparisons. These finite checks validate the reduction formulas. They do not implement the permanent approximation sampler or prove the FPRAS's unbounded scope; those claims depend on the [written proof](../results/perron-root-permanental-compounds/proof.md), Gurvits's theorem and the Jerrum–Sinclair–Vigoda theorem. The result has no Lean verification or computer-assisted proof badge.
+The [finite-tape algorithm](../lean/Conjectures/CompoundTraceFpras.lean) includes a matching sampler, exact zero detection and a polynomial bound on binary and indexed operations for every tape. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/perron-root-permanental-compounds/README.md).
+
+Run `python3 results/perron-root-permanental-compounds/verify.py` with assertions enabled. It uses only the Python standard library and checks 126 exact cyclic-permanent identities, 81 Newton inequalities and 2,048 support/zero-root comparisons. These finite checks validate the reduction formulas. The [written proof](../results/perron-root-permanental-compounds/proof.md) cites Gurvits’s theorem and the Jerrum–Sinclair–Vigoda theorem. The [earlier Lean reduction](../lean/Conjectures/CompoundTraceMain.lean) assumes accuracy of the permanent calls. The [full algorithm](../results/perron-root-permanental-compounds/README.md#lean-verification) supplies the matching sampler and proves a polynomial bound on binary and indexed operations for every tape.
 
 ## Malek's conjecture
 

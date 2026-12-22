@@ -45,35 +45,32 @@ theorem and Bieberbach. It remains to control the first multiplier.
 
 ## 1. Two small indices
 
-For $`m=2,3,4`$ the quantity
-$`a_2[z^m] f^2-(m-1)a_m`$ is respectively
-$`0,2B_1,4a_2B_1-3B_2`$. Each is bounded in modulus by its Koebe
-value. For the last one, the integral formulas in Section 1 of the
-quadratic proof give
+The reciprocal series in the [quadratic proof](quadratic.md)
+gives $`a_3=a_2^2-B_1`$ and $`a_4=a_2^3-2a_2 B_1-B_2`$.
+Expanding the adjacent powers directly yields
 
 ```math
- 4a_2B_1-3B_2
- =\int_0^1 s\lambda_s^2
- \left(16\int_0^s\lambda_t\,dt+4\int_s^1\lambda_t\,dt\right)ds
-   +6\int_0^1 s^2\lambda_s^3\,ds .
+ \begin{aligned}
+ [z^4](a_2 f^3-f^2)&=2B_1,
+ \\ {[z^5]}(a_2 f^3-f^2)&=2a_2^3+3a_2 B_1+2B_2 .
+ \end{aligned}
 ```
 
-All weights are positive and setting the directions to one gives
-eight. Equivalently the [one-part estimate (3)](linear.md) holds
-at these three sizes with multiplier $`2/(m-1)`$. This follows by
-taking real parts after multiplication by a unit number, then by
-affinity for factors in the unit disk.
-
-When $`n=4,5`$, a composition of $`n`$ into two positive parts has
-both parts at most four. Apply that estimate, selecting a part $`m`$
-with probability $`(m-1)/(n-2)`$ as in the [adjacent-powers
-argument](linear.md). Each ordered triple is produced by merging
-either of its two adjacent pairs in reverse. Its multiplier is
-$`4/(n-2)\le2`$, so
+At index four the modulus is at most two. At index five, use
+$`\Re B_2\le9\delta`$ and $`|B_2|^2\le4\delta`$ from Section 1
+of the quadratic proof. They give
 
 ```math
- |[z^n](a_2 f^3-f^2)|\le2V-W .
+ |16A^3+2B_2|^2
+ \le256A^6+(576A^3+16)\delta\le256.
 ```
+
+For the last inequality, put $`S=\sum_{j=0}^5 A^j`$. Then
+$`256(1-A^6)=128\delta S`$. Pairing terms at indices $`j`$ and
+$`5-j`$ gives $`S\ge6A^{5/2}\ge6A^3`$. Since also $`S\ge1`$,
+$`128S\ge576A^3+16`$. Adding $`3|a_2 B_1|\le6`$ bounds
+the modulus at index five by 22. These two bounds are exactly
+$`2V-W`$ at their respective indices.
 
 Write the first series of (1) as
 $`a_2(a_2 f^3-f^2)+B_1 f^3+f`$. The assertion follows.
