@@ -17568,7 +17568,15 @@ run_cmd do
     `BuysOccupancyAsymptotic.Mission.pointwise,
     `BuysOccupancyAsymptotic.Mission.uniform_asymptotic,
     `BuysOccupancyAsymptotic.Mission.occupancy_eq,
-    `BuysOccupancyAsymptotic.Mission.W_eq_lambertW]
+    `BuysOccupancyAsymptotic.Mission.W_eq_lambertW,
+    `TuranAugmentedPentagonDensity.augmented_density_bounds,
+    `TuranAugmentedPentagonDensity.augmented_density_lower,
+    `TuranAugmentedPentagonDensity.augmented_density_upper,
+    `TuranAugmentedPentagonDensity.augmented_pentagon_density_bounds,
+    `TuranAugmentedPentagonDensity.augmented_density_isTheta,
+    `TuranAugmentedPentagonDensity.contains_augmentation_iff,
+    `TuranAugmentedPentagonDensity.exists_box,
+    `TuranAugmentedPentagonDensity.counting_inequality]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

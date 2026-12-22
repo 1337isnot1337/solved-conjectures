@@ -2621,3 +2621,4 @@ import Conjectures.EGHFourConfiguration
 import Conjectures.SaganSwansonNormality
 import Conjectures.McCreaSingleCrossover
 import Conjectures.BuysOccupancyAsymptotic
+import Conjectures.TuranAugmentedPentagonDensity

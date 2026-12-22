@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the augmented pentagon density bounds
+
+A new Lean module completes the proof of the [density theorem](results/turan-augmented-pentagon/FORMALIZATION.md) for augmented graphs. For every finite graph of chromatic number three and every uniformity $`r\ge2`$, the Turán density of the augmented hypergraph exists and lies between $`1/(728r)`$ and $`1/r`$. The density of the augmented pentagon therefore has order $`1/r`$, which answers the question of Pikhurko, Yang and Zhu. The lower bound comes from the construction that was formalized earlier. The facts that the written proof recalls for the upper bound are proved as well. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the asymptotic average-degree occupancy conjecture
 
 A new Lean module proves [Conjecture 12](results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md) of Buys, van den Heuvel and Kang with no assumed theorem. For every $`\varepsilon\gt0`$, the average size of an independent set in a triangle-free graph with $`n`$ vertices and sufficiently large average degree $`d`$ is at least $`(1-\varepsilon)n\log(d)/d`$. The same bound is proved for the hard-core model, uniformly for all fugacities up to one. The proof starts from the pointwise bound that was formalized earlier. The free-energy argument, a second proof of the same statement, is not formalized. The module uses only the standard axioms.
