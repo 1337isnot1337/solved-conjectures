@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of cosimple zonotope examples of every excess
+
+A new Lean module proves the general part of the [answer to Question 1.17 of Blanco, Criado and Santos](results/cosimple-zonotope-containment/FORMALIZATION.md). For every $k\ge2$ there are cosimple lattice zonotopes with $d+k$ generators in arbitrarily large dimensions $d$ that contain no strong lonely runner zonotope of dimension $d$, even after translation. Every spanning cosimple list of nonzero lattice vectors whose zonotope has a translate inside consists of the original generators up to signs and order. The 36-dimensional example was proved earlier. The module uses only the standard axioms and no assumed theorem.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
