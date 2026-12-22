@@ -6,4 +6,4 @@ This proves Problem 6 of Erdős, Galvin and Hajnal in ZFC. Their original paper 
 
 OpenAI Codex and Cinna Davis developed the proof. The written argument received independent mathematical review in the repository. The finite checks replay colour profiles, list-colouring decisions and template invariants. [Independent review](REVIEW.md) · [Prior-resolution audit](AUDIT.md) · [Shared finite checker](../../scripts/check_rainbow_star.py) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1021)
 
-**Lean status:** none.
+**Lean status:** partial. Lean proves Problem 6, including continuum many same-color neighbors for each label and exclusion of all short odd closed walks. The construction works for every infinite color type with palette and vertex count two raised to its cardinal. The exact chromatic number, biclique and connected Cayley refinements remain written. [Lean source](../../lean/Conjectures/ContinuumStarProblemSix.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#continuumstarproblemsix)

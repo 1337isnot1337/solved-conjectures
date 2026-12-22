@@ -71,7 +71,7 @@ are registered from their exact passing receipts. The earlier finite geometry,
 tuple, formal-series, profile, and Euler components were already registered.
 All line-size tasks remain available as regression gates; they no longer
 represent an outstanding mathematical obligation for this note.
-[Exact result and receipts](lean-status.md#complete-erdős-607-line-size-asymptotic).
+[Exact result and receipts](lean-checkpoints-2.md#complete-erdős-607-line-size-asymptotic).
 
 The Motzkin `evaluator`, `rational-intervals`, and `relations` tasks have passed
 all three strict gates and are registered with their exact receipts. These
@@ -82,7 +82,7 @@ audit, and independent replay of its exact closure.
 
 The Motzkin `character-window` closure has now passed all three strict gates and
 is registered in the accepted package. Its exact five-module/53-theorem scope
-and receipt are recorded in [the accepted status](lean-status.md#exact-fixed-character-window-witness).
+and receipt are recorded in [the accepted status](lean-checkpoints-1.md#exact-fixed-character-window-witness).
 The task remains available as a regression gate.
 
 The prime-257 minimum-pair-20 split support certificate is registered from its
@@ -106,4 +106,4 @@ finite quotient/no-lift packet, and two-row construction remain candidates.
 ## Actual Legendre-pair matrix and quotient transport
 
 The `construction` and `quotient-data` Legendre tasks are accepted components after their exact strict-source, axiom-audit, and independent-kernel receipts passed. Their scopes are the actual two-row Hadamard matrix and transport from centered order-27-invariant rows to the actual finite quotient data. The full quotient enumeration/no-lift packet and the final multiplier bound of nine remain candidates.
-[Verification record](lean-status.md#actual-legendre-pair-matrix-and-quotient-transport).
+[Verification record](lean-checkpoints-2.md#actual-legendre-pair-matrix-and-quotient-transport).

@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Twenty contributed Lean proofs.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Lean proof that no uniform width gives four colors.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 
@@ -1242,7 +1242,7 @@ python3 scripts/verify_hadamard_border_normalization_candidate.py main
 ```
 
 The accepted-package root, required-theorem audit, and replay list contain
-all thirteen modules. [Exact statements and receipts](lean-status.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
+all thirteen modules. [Exact statements and receipts](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
 
 [Sharp example receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/erdos-gyarfas-sharp-main-c6735b93.json) ·
 [Voltage receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) ·
@@ -1284,7 +1284,7 @@ trichotomy without a classification premise. Its two new modules and seven
 new required declarations are registered from the unchanged receipt, after
 comparison of all 52 recorded paths. This closes the last stated Motzkin
 obligation; the earlier equality, evaluator, complexity bounds, and explicit
-witnesses are already registered. [Exact scope and receipt](lean-status.md#complete-two-difference-motzkin-theorem).
+witnesses are already registered. [Exact scope and receipt](lean-checkpoints-1.md#complete-two-difference-motzkin-theorem).
 
 
 ## Complete fixed-border construction and length-1197 reduction
@@ -1303,7 +1303,7 @@ formalization obligations. Four exact `e25e0dcd` component receipts cover
 17/1441, 9/164, 22/282, and 2/11 modules/audited project theorems; the closures
 overlap. All fifty recorded paths match, and 31 new modules with
 17 required declarations are registered. The accepted prebuild now contains
-787 proof modules and two roots. [Exact scope and receipts](lean-status.md#complete-conditional-fixed-border-construction-and-fourteen-patterns).
+787 proof modules and two roots. [Exact scope and receipts](lean-checkpoints-1.md#complete-conditional-fixed-border-construction-and-fourteen-patterns).
 The full merged gate remains separate; Li remains last.
 
 ## Complete Frankl high-girth bound — 19 November 2026
@@ -1324,7 +1324,7 @@ remains separate. Cyclic span-four verification continues in issue 20; the
 Frankl directory and the overall campaign remain incomplete. Li remains last.
 
 [Exact receipt](verification/frankl-components-44516856625/high-girth-theorem.json) ·
-[Scope](lean-status.md#complete-frankl-high-girth-frequency-theorem).
+[Scope](lean-checkpoints-2.md#complete-frankl-high-girth-frequency-theorem).
 
 
 ## Complete Erdős 607 asymptotic
@@ -1340,7 +1340,7 @@ to this problem; the closure supplies them.
 
 The exact unchanged receipts are archived after comparison of all 93 recorded
 paths. This registers 44 proof modules and 20 required endpoints, for
-878 accepted proof modules plus two roots. [Exact statement and receipts](lean-status.md#complete-erdős-607-line-size-asymptotic).
+878 accepted proof modules plus two roots. [Exact statement and receipts](lean-checkpoints-2.md#complete-erdős-607-line-size-asymptotic).
 The full merged gate remains separate. Li remains last.
 
 
@@ -1351,7 +1351,7 @@ The actual two-row construction is checked for every finite abelian group: a Leg
 The quotient transport is also checked. From the actual centered rows and an order-27 subgroup of common multipliers, Lean derives the order-133 quotient rows, their bounds, weighted sums and correlations, and the order-21 layer constraints used by the finite no-lift argument. No abstract quotient-data certificate is assumed. The final exclusion of order 27 and the sharper multiplier bound of nine remain pending the complete finite certificate and final assembly.
 
 Both exact closures at `20e04e589d227086cc926579fc70806594d8f817` passed strict source checks with warnings treated as errors, the standard-axiom whitelist audit, and independent pinned-kernel replay. The 29 distinct source, verification-script, workflow and toolchain-pin paths in the two receipts were checked against current main before registration. 8 previously unregistered proof modules and 13 named endpoints are added; the accepted prebuild list grows from 878 to 886 proof modules, plus the two roots. Verification of the merged accepted package remains a separate gate.
-[Exact endpoints and receipts](lean-status.md#actual-legendre-pair-matrix-and-quotient-transport).
+[Exact endpoints and receipts](lean-checkpoints-2.md#actual-legendre-pair-matrix-and-quotient-transport).
 
 ## Complete two-speed insertion result, 19 November 2026
 
@@ -1372,7 +1372,7 @@ were authenticated before registration. Eighteen new proof modules and
 49 required endpoints are registered, with all 27 source hashes guarded.
 The accepted prebuild list now contains 904 proof modules plus two roots.
 The merged-package gate remains separate. Li remains last.
-[Exact scope](lean-status.md#complete-unrestricted-two-speed-insertion-theorem).
+[Exact scope](lean-checkpoints-2.md#complete-unrestricted-two-speed-insertion-theorem).
 
 ## Six-speed realization direction, 19 November 2026
 
@@ -1386,7 +1386,7 @@ stock-kernel replay targets. All 15 required endpoints are theorems.
 Two proof modules and 13 endpoints are registered, with all checked source
 blobs guarded; the accepted list has 906 proof modules plus two roots.
 The universal six-speed classification and merged-package gate remain separate.
-[Scope and original evidence](lean-status.md#six-speed-spectrum-complete-realization).
+[Scope and original evidence](lean-checkpoints-2.md#six-speed-spectrum-complete-realization).
 
 ## Complete fixed-hyperplane theorem
 
@@ -1466,7 +1466,7 @@ that condition as sufficient. All 12 modules passed strict source checking,
 the all-owned/private standard-axiom audit (421 declarations), eight required
 endpoint checks, and exact stock-kernel replay in job 135607998981 of run
 44537865221. The unchanged evidence was authenticated from the original ZIP.
-[Scope and receipt](lean-status.md#six-speed-spectrum-reduced-fraction-arithmetic).
+[Scope and receipt](lean-checkpoints-2.md#six-speed-spectrum-reduced-fraction-arithmetic).
 The universal classification and merged-package check remain separate.
 
 
@@ -1505,7 +1505,7 @@ The Renault foundation checkpoint passed its fresh source, complete owned/privat
 
 The prime-307 pilot at `7bfbeef3715b82f33bae00493f05c72d7a6978e4` passed the same verification stages for minimum-pair roots 2 and 153. It preserves the original checker propositions and uses a proved equality to the faster counted-bit implementation. Full coverage for primes 271, 307, and 313 remains active. No whole-prime certificate or unconditional six-speed classification follows from this pilot.
 
-Both unchanged receipts and their authenticated source, audit, control, and log evidence are preserved under [verification/renault-foundations-44549206241](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/renault-foundations-44549206241) and [verification/p307-pilot-44540677853](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/p307-pilot-44540677853). Exact counts, run links, and scope are recorded in [the Lean status](lean-status.md#renault-foundations-and-six-speed-prime-pilot-19-november-2026). Accepted registries and result-completion markers are unchanged.
+Both unchanged receipts and their authenticated source, audit, control, and log evidence are preserved under [verification/renault-foundations-44549206241](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/renault-foundations-44549206241) and [verification/p307-pilot-44540677853](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/p307-pilot-44540677853). Exact counts, run links, and scope are recorded in [the Lean status](lean-checkpoints-2.md#renault-foundations-and-six-speed-prime-pilot-19-november-2026). Accepted registries and result-completion markers are unchanged.
 
 ## Conditional critical-seven classification checkpoint
 

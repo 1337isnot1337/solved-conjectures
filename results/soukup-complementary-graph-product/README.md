@@ -1,6 +1,6 @@
 # Soukup’s complementary graph product problem
 
-**Lean status:** none in the shared package. See the separately checked mission below.
+**Lean status:** partial. The matching-component equivalence and leaf obstruction are formalized. The set-theoretic construction and consistency results remain written. [Lean source](../../lean/Conjectures/SoukupMatching.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#soukupmatching)
 
 Lajos Soukup asks whether ZFC proves the existence of a graph on the first uncountable cardinal whose graph and complement are both uncountably chromatic while their categorical product is countably chromatic. In this product, two ordered pairs are adjacent when their first coordinates are adjacent in the graph and their second coordinates are adjacent in its complement. The general ZFC question remains open. [Soukup, Problem 1.4](https://arxiv.org/html/2610.08027v1#S1) · [Earlier handout, Problem 8.1](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=3)
 

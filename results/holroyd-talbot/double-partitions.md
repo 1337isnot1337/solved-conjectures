@@ -17,7 +17,7 @@ Indeed a maximal admissible set takes a whole part from every block.
 
 ## Theorem 2
 
-Let an unanchored double partition have width $q\ge 3$. Let $J$ be a nonempty set of positive ranks with maximum $r$, where $2r\le\mu$. Give each rank $k\in J$ an arbitrary positive weight $\lambda_k$. Then **every maximum-weight intersecting family of admissible sets of the admitted ranks is a full star**. Its center can be chosen in a largest part of some block. In particular the ordinary rank-$`r`$ conclusion is strict even at $2r=\mu$.
+Let an unanchored double partition have width $q\ge 3$. Let $J$ be a nonempty set of positive ranks with maximum $r$, where $2r\le\mu$. Give each rank $k\in J$ an arbitrary positive weight $\lambda_k$. Then **every maximum-weight intersecting family of admissible sets of the admitted ranks is a full star**. For $r\ge2$ its center lies in a largest part of its block. For $r=1$ every single point is the center of a maximum star, and it can be chosen in a largest part. In particular the ordinary rank-$`r`$ conclusion is strict even at $2r=\mu$.
 
 The lower bound on width matters to this strict statement. Take two blocks, each partitioned into two triples, and $r=3$. Use all admissible triples having at least two elements in a fixed part. This intersecting family has $1+3\cdot6=19$ members and no common point. All stars have size $1+2\cdot6+2\binom{3}{2}=19$. The two-block theorem cited above gives maximality.
 
