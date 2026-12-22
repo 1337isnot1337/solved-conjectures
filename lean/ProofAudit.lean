@@ -16961,7 +16961,23 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `Erdos357Greedy.greedy_isLeast,
+    `Erdos357Greedy.greedy_distinctSums,
+    `Erdos357Greedy.greedy_strictMono,
+    `Erdos357Greedy.greedy_one,
+    `Erdos357Greedy.greedy_unique,
+    `Erdos357Greedy.greedy_le_cubic,
+    `Erdos357Greedy.crossing_isGreatest,
+    `Erdos357Greedy.large_jump_forces_small_prefix,
+    `Erdos357Greedy.greedy_after_crossing_nat,
+    `Erdos357Greedy.greedy_after_crossing,
+    `Erdos357Greedy.greedy_isBigO_of_superquadratic,
+    `Erdos357Greedy.greedy_subsequence_bound,
+    `Erdos357Greedy.greedy_isLittleO_cubic_iff,
+    `Erdos357Greedy.greedy_log_sum_bound,
+    `Erdos357Greedy.greedy_log_sum_isBigO,
+    `Erdos357Greedy.greedy_large_indices_log_density_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

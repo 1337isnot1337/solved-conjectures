@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of logarithmic subcubic growth for a greedy sequence
+
+A new Lean module proves the [greedy-sequence theorem](results/erdos-357-distinct-consecutive-sums/FORMALIZATION.md) for distinct consecutive sums with no assumed theorem. The sum of $`a_n/n^4`$ up to $`X`$ is $`O(\log\log X)`$, and the indices with $`a_n\ge\eta n^3`$ have logarithmic density zero. The finite lower bound and the other notes on Erdős problem 357 are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.
