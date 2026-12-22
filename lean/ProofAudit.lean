@@ -17895,7 +17895,21 @@ run_cmd do
     `AristaRiveroUniqueness.densityEquation_unique_unkilled,
     `AristaRiveroUniqueness.stability_formula,
     `AristaRiveroUniqueness.stability,
-    `AristaRiveroUniqueness.stability_density]
+    `AristaRiveroUniqueness.stability_density,
+    `BellSkandera.bell_skandera,
+    `BellSkandera.realizable_irreducible,
+    `BellSkandera.realizable_of_irreducible,
+    `BellSkandera.realizable_poly_of_minShadow_le,
+    `BellSkandera.realizable_of_minShadow_le,
+    `BellSkandera.shadow_of_irreducible,
+    `BellSkandera.arith_bounds,
+    `BellSkandera.newton,
+    `BellSkandera.newton_nat,
+    `BellSkandera.approx_quarter,
+    `BellSkandera.approx_const,
+    `BellSkandera.minShadow_psi,
+    `BellSkandera.window_large,
+    `BellSkandera.window_terminal]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the Bell–Skandera conjecture
+
+New Lean modules prove the [Bell–Skandera conjecture](results/bell-skandera/FORMALIZATION.md) in every degree with no assumed theorem. If a polynomial has natural number coefficients, constant term one and only real zeros, its coefficients count the faces of a finite simplicial complex. The sufficiency half of the Kruskal–Katona theorem, Newton’s inequalities, a trace bound of Smyth’s type and bounds in the style of Shing and Xie are proved in the form needed. A finite check of cells replaces the interpolation. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of Arista and Rivero’s uniqueness conjecture
 
 A new Lean module proves [Arista and Rivero’s uniqueness conjecture](results/arista-rivero-uniqueness/FORMALIZATION.md) with no assumed theorem. For a real Lévy process that is killed at an independent exponential time or not killed, a probability measure on the positive half-line solves the renewal equation exactly when the exponential functional is almost surely finite and has this law. So two probability densities that solve the density equation agree almost everywhere. The module also proves the stability estimate for Laplace transforms. It uses only the standard axioms.

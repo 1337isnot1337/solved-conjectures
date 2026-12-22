@@ -9648,6 +9648,24 @@ modules=(
   Conjectures.WeetmanLocalFinite.Radial
   Conjectures.WeetmanLocalFinite
   Conjectures.AristaRiveroUniqueness
+  Conjectures.BellSkandera.Interval
+  Conjectures.BellSkandera.CertData
+  Conjectures.BellSkandera.Analytic
+  Conjectures.BellSkandera.Complex
+  Conjectures.BellSkandera.Rounding
+  Conjectures.BellSkandera.Cascade
+  Conjectures.BellSkandera.Approx
+  Conjectures.BellSkandera.Newton
+  Conjectures.BellSkandera.RealRooted
+  Conjectures.BellSkandera.Arith
+  Conjectures.BellSkandera.Dual
+  Conjectures.BellSkandera.Factor
+  Conjectures.BellSkandera.LinearBound
+  Conjectures.BellSkandera.Window
+  Conjectures.BellSkandera.WindowData
+  Conjectures.BellSkandera.WindowCheck
+  Conjectures.BellSkandera.Normalized
+  Conjectures.BellSkandera
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
