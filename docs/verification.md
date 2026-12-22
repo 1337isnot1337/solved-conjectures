@@ -1000,7 +1000,7 @@ For the [diameter-three supplement](../results/moore-fixed-radius/diameter-three
 
 ## Erdős’s square-modulus density question
 
-The Lean module [`Erdos676SquareDensity.lean`](../lean/Conjectures/Erdos676SquareDensity.lean) proves the density criterion and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-676-square-density/FORMALIZATION.md). Run `python3 results/erdos-676-square-density/check.py` for the finite checks of the pair counts, compatible residues, progression bound and truncation losses. The [proof](../results/erdos-676-square-density/proof.md) is analytic and uses no computation. The [audit](../results/erdos-676-square-density/audit.md) records the endpoints and the limits of these checks.
+The Lean module [`Erdos676Concentration.lean`](../lean/Conjectures/Erdos676Concentration.lean) proves the uniform concentration estimate and both corollaries. The Lean module [`Erdos676SquareDensity.lean`](../lean/Conjectures/Erdos676SquareDensity.lean) proves the density criterion and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-676-square-density/FORMALIZATION.md). Run `python3 results/erdos-676-square-density/check.py` for the finite checks of the pair counts, compatible residues, progression bound and truncation losses. The [proof](../results/erdos-676-square-density/proof.md) is analytic and uses no computation. The [audit](../results/erdos-676-square-density/audit.md) records the endpoints and the limits of these checks.
 
 ## Erdős’s jump problem for triples
 

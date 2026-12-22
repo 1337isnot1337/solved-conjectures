@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the concentration estimate for Erdős’s square-modulus question
+
+A new Lean module proves [Theorem 2 and Corollaries 3 and 4](results/erdos-676-square-density/FORMALIZATION.md) with no assumed theorem. They are the uniform bound for the number of hitting bases of a random integer, the strong law for a random profinite integer, and the count of one-sided approximations with square denominators for almost every real number. Theorem 1 was formalized earlier, so all numbered results of the written proof are now covered. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean disproofs of Conjectures 2.8 and 5.1 of Alon, Friedgut, Kalai and Kindler
 
 A new Lean module completes the [formalization](results/afkk-random-induced-subgraphs/FORMALIZATION.md) with no assumed theorem. It disproves Conjecture 2.8 for the positively associated laws, for the strictly positively associated laws and for the binomial law alone. It disproves Conjecture 5.1, also with a cover in place of a partition. It proves the version for regular graphs of degree half their order. An earlier module disproved Conjecture 2.9. The new module uses only the standard axioms.

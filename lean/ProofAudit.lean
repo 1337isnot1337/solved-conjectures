@@ -17761,7 +17761,20 @@ run_cmd do
     `AFKKSamplingConsequences.upper_switching,
     `AFKKSamplingConsequences.succ_switching,
     `AFKKSamplingConsequences.regular_graphs,
-    `AFKKSamplingConsequences.regular_version]
+    `AFKKSamplingConsequences.regular_version,
+    `Erdos676Concentration.erdos676_concentration,
+    `Erdos676Concentration.erdos676_concentration_cutoff,
+    `Erdos676Concentration.second_moment_uniform,
+    `Erdos676Concentration.maximal_inequality,
+    `Erdos676Concentration.residue_maximal,
+    `Erdos676Concentration.strong_law_of_maximal,
+    `Erdos676Concentration.strong_law_uniformResidues,
+    `Erdos676Concentration.ProfiniteInt.haar_residue,
+    `Erdos676Concentration.ProfiniteInt.uniformResidues,
+    `Erdos676Concentration.erdos676_strong_law_profinite,
+    `Erdos676Concentration.rational_maximal,
+    `Erdos676Concentration.real_maximal,
+    `Erdos676Concentration.erdos676_metric]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
