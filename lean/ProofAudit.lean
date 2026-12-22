@@ -17539,7 +17539,16 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `ErdosReciprocalGrowthDivisorBound.erdos_consecutive_reciprocal_growth,
+    `ErdosReciprocalGrowthDivisorBound.erdos_consecutive_reciprocal_growth_unbounded,
+    `ErdosReciprocalGrowthDivisorBound.fordHypothesis,
+    `ErdosReciprocalGrowthDivisorBound.exists_fordBound,
+    `ErdosReciprocalGrowthDivisorBound.divisorExponent_pos,
+    `ErdosReciprocalGrowthDivisorBound.sum_pow_omegaLE_le,
+    `ErdosReciprocalGrowthDivisorBound.sum_pow_omegaLE_le_of_le_one,
+    `ErdosReciprocalGrowthDivisorBound.card_many_prime_factors_le,
+    `ErdosReciprocalGrowthDivisorBound.card_hasDivIn_few_prime_factors_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — unconditional Lean proof of the reciprocal growth theorem
+
+A new Lean module proves the divisor estimate that the [reciprocal growth theorem](results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md) took from a paper of Ford. With $`\delta=1-(1+\log\log2)/\log2`$ there is a constant $`C`$ such that at most $`CZ/(\log y)^\delta`$ positive integers up to $`Z`$ have a divisor in $`(y,8y]`$, for all $`y\ge2`$ and $`Z\ge y^2`$. The proof is elementary and does not use Ford’s theorem. Together with the earlier construction, the theorem now holds in Lean with no hypothesis: some increasing sequence of positive integers, no term of which is a sum of two or more consecutive terms, has reciprocal sum of exact order $`(\log\log x)^2`$. The modules use only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
