@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the FCC/BCC cold-spot theorem
+
+A new Lean module proves the [cold-spot theorem](results/betermin-fcc-bcc-cold-spots/FORMALIZATION.md) for the checkerboard lattices $`D_n`$ and their duals in every dimension $`n\ge3`$: at every positive Gaussian scale the minimizing translations are exactly the deep holes, and both are listed explicitly. In dimension three these are the FCC and BCC lattices of Bétermin’s conjecture. The case of $`D_n`$ with $`n\ge4`$ was proved earlier by Yu Li and Qihang Wang ([doi:10.5281/zenodo.23567522](https://doi.org/10.5281/zenodo.23567522)). The module uses only the standard axioms and no assumed theorem.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
