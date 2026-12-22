@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the asymptotic average-degree occupancy conjecture
+
+A new Lean module proves [Conjecture 12](results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md) of Buys, van den Heuvel and Kang with no assumed theorem. For every $`\varepsilon\gt0`$, the average size of an independent set in a triangle-free graph with $`n`$ vertices and sufficiently large average degree $`d`$ is at least $`(1-\varepsilon)n\log(d)/d`$. The same bound is proved for the hard-core model, uniformly for all fugacities up to one. The proof starts from the pointwise bound that was formalized earlier. The free-energy argument, a second proof of the same statement, is not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
