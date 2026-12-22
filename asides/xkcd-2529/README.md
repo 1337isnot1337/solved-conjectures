@@ -41,6 +41,16 @@ With the spacing fixed, the [expected maximum grows at least logarithmically](..
 
 For a fixed number of marks of at least two, the [mean tends to two](../../lean/Conjectures/Asides/Xkcd2529Means.lean) as the spacing increases. The sharp growth rate at fixed spacing remains open here. A [separate quantitative estimate](../../lean/Conjectures/Asides/Xkcd2529Conditional.lean) assumes both `CountInput` and `SpreadInput`. The [moment approximation](../../lean/Conjectures/Asides/Xkcd2529Queries.lean) bounds error and query counts. It gives no bit-operation bound.
 
+## Reading the proofs
+
+Write $`F(N,K)=\mathbb E[M]`$ for the mean with spacing $`N`$ and $`K`$ marks.
+
+* [Exact counts](counting.md) derives the finite formula and explains the four possible triples in the drawing’s 16-step model.
+* [Long walks and wide spacing](limits.md) explains why the two limits differ. The [lattice estimates](lattice.md) give the three facts about self-avoiding walks used in the proof.
+* [Perfect lines](perfect.md) counts walks with every marble on one line. The [finite-state calculation](sweep.md) handles spacings three and four, including visits out of order.
+* [Approximation](approximation.md) uses line counts to estimate the mean. Its running-time analysis is separate from the formal results.
+* [The proof index](verification.md) links the main claims to their Lean declarations and distinguishes the two conditional estimates.
+
 ## Reproduce the counts
 
 [exact.csv](exact.csv) contains all 66 pairs with a walk length of at most 20. The Python checker joins two half-walks. The C++ program enumerates walks directly. A second [four-mark check](four.cpp) tests all triples without symmetry reduction. Their time and memory requirements grow quickly.
