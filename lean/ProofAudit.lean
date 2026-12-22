@@ -17710,7 +17710,17 @@ run_cmd do
     `FerreiraSimonBetaPrime.self_convolution,
     `FerreiraSimonBetaPrime.laws_isProbabilityMeasure,
     `FerreiraSimonBetaPrime.isProbabilityMeasure_betaPrime,
-    `FerreiraSimonBetaPrime.isProbabilityMeasure_beta]
+    `FerreiraSimonBetaPrime.isProbabilityMeasure_beta,
+    `CircularCompleteMinusEdgeIndex.index_after_one_deletion,
+    `CircularCompleteMinusEdgeIndex.circularChromaticIndex_graph,
+    `CircularCompleteMinusEdgeIndex.radius_ge,
+    `CircularCompleteMinusEdgeIndex.no_linearEdgeOrder,
+    `CircularCompleteMinusEdgeIndex.no_staircase_system,
+    `CircularCompleteMinusEdgeIndex.normal_staircases,
+    `CircularCompleteMinusEdgeIndex.two_crossings,
+    `CircularCompleteMinusEdgeIndex.boundary_rows_ne,
+    `CircularCompleteMinusEdgeIndex.colorable_iff,
+    `CircularCompleteMinusEdgeIndex.circleIndex_eq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
