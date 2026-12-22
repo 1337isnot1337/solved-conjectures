@@ -13,3 +13,9 @@ Run `python3 results/wang-yang-fuss-narayana/check.py` from the repository root 
 If you use this proof or its verifier, please credit OpenAI Codex and Cinna Davis, cite the project and this specific proof, and cite Yi Wang and Arthur L. B. Yang for the original conjecture. [Cinna Davis](https://itsdavis.com/) · [Proof record](https://github.com/1337isnot1337/solved-conjectures/tree/70c8a566ab84b4e986e09e87c0ff53ae7a98c2c5/results/wang-yang-fuss-narayana) · [Original paper](https://doi.org/10.1016/j.disc.2018.01.012)
 
 If you use the Lean verification, please also credit Adam Benazouz and cite his original formalization. [Lean contribution](https://github.com/1337isnot1337/solved-conjectures/pull/840).
+
+## Prove2Me submissions
+
+- [Four totally nonnegative triangles and two strictly totally positive squares](../../integrations/prove2me/missions/wang-yang-fuss-narayana/goal.lean) · [Lean port](../../integrations/mission-proofs/live/wang-yang-fuss-narayana.lean) · [@vincentmele](https://prove2.me/theorems/79706034-9003-5c1e-8a53-386490d7fbf7?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Adam Benazouz contributed the Lean files in [PR #840](https://github.com/1337isnot1337/solved-conjectures/pull/840).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

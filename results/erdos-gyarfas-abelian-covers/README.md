@@ -123,3 +123,9 @@ independent pinned-kernel replay.
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
 
 The [one-deletion closure](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md) settles the final simple planar profile of the marked-free six-genuine-short conformal layout, not the full conjecture.
+
+## Prove2Me submissions
+
+- [A short power-of-two cycle for every voltage assignment](../../integrations/prove2me/missions/erdos-gyarfas-abelian-covers/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_82/hex_fe/Sol_Prove2MeAbelianCoverPowerCycles_power_cycle_at_most_32.lean) · [@kaiyue](https://prove2.me/submissions/ac688614-8b28-4a72-9268-ccd7f9efea3a) · 2026-12-14
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

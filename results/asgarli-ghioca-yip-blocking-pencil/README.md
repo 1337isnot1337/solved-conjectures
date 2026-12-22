@@ -13,3 +13,9 @@ For [Frobenius exponents](FROBENIUS.md), the shift parameters must meet every af
 A [bound for arbitrary reflexive curve families](REFLEXIVE.md) gives the same optimal logarithmic order in characteristic greater than the component degrees. Here there is no common leading-coefficient assumption. It combines Entin's geometric monodromy theorem with an explicit degree bound on the variety of ordered roots.
 
 If you use this result, please credit its authors, cite [Cinna Davis’s site](https://itsdavis.com/) and link to the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/9b4a0058c4ebad025eb14f22e9d8b1c67ee581d2/results/asgarli-ghioca-yip-blocking-pencil/PROOF.md) and [Asgarli, Ghioca and Yip’s question](https://doi.org/10.1007/s10623-026-01958-z). When author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+
+## Prove2Me submissions
+
+- [Uniform logarithmic order over all finite fields](../../integrations/prove2me/missions/asgarli-ghioca-yip-blocking-pencil/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_0d/hex_71/Sol_Prove2MeProjectiveBlockingPencil_logarithmic_order.lean) · [@ichxorya](https://prove2.me/submissions/7e12247d-24ba-4788-a90d-44992556496c) · 2026-12-17. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

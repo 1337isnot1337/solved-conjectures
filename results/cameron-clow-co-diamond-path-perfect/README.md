@@ -21,3 +21,9 @@ Erdős–Hajnal odd-cycle problem.
 - [Tracking issue #1002](https://github.com/1337isnot1337/solved-conjectures/issues/1002)
 
 No Lean verification was performed.
+
+## Prove2Me submissions
+
+- [Exact co-diamond-free path-perfect assertion](../../integrations/prove2me/missions/cameron-clow-co-diamond-path-perfect/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f8/hex_67/Sol_Prove2MeCoDiamondPathPerfect_co_diamond_path_perfect.lean) · [@N3thunt3r69](https://prove2.me/submissions/f3526cf6-e6bc-45a4-b8b1-6b39abfd45ee) · 2026-12-18
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

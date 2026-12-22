@@ -19,3 +19,9 @@ The construction can be chosen closed in the space of infinite subsets. The ordi
 **Review of the earlier two-occurrence construction.** Independent proof review of that construction is pending. The stable-core theorem above has its own independent review. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/846) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/komjath-property-b).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komjath-property-b/PROOF.md).
+
+## Prove2Me submissions
+
+- [A closed family with Property B and no two-occurrence coloring](../../integrations/prove2me/missions/komjath-property-b/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_8d/hex_63/Sol_Prove2MeKomjathTwoOccurrenceObstruction_closed_counterexample.lean) · [@mrfancypants](https://prove2.me/submissions/2a5f239e-1d71-4f91-8da3-e1ceed7d954e) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -9,3 +9,9 @@
 **Stronger theorem:** [The signs have exact relative density 1/2 on every arithmetic progression](EXACT_DENSITY.md).
 
 **Lean status: complete for original Conjecture 5.8.** [Source-matched proof and verification receipt](LEAN.md). Both exception sets satisfy the full finite-prefix estimates; strict compilation, all-owned axiom audit, and independent kernel replay passed for the three-module closure. The stronger exact-density theorem is not formalized here.
+
+## Prove2Me submissions
+
+- [Positive lower density in both residue classes](../../integrations/prove2me/missions/gawron-miska-ulas-thue-morse-sign-density/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_8c/hex_b7/Sol_Prove2MeThueMorsePositiveExceptions_both_lower_density_bounds.lean) · [@mrfancypants](https://prove2.me/submissions/29a833c1-6abc-4128-b6b9-0554e2f803d5) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

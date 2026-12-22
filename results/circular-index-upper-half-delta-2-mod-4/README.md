@@ -56,3 +56,9 @@ Optional checks, not run by CI. [`review/`](review) contains the referee report 
 - [`verify.py`](verify.py): standard-library check of Theorems 1 and 1′ for $`6\le g\le60`$ and of the certificates of Proposition 2.
 - [`certificates.json`](certificates.json): the $`g=6`$ base and the colourings of $`K_n-tK_2`$.
 - [`review/`](review): the referee report and scripts.
+
+## Prove2Me submissions
+
+- [Exact indices in the one- and two-block families](../../integrations/prove2me/missions/circular-index-upper-half-delta-2-mod-4/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-delta-2-mod-4.lean) · [@vincentmele](https://prove2.me/theorems/743c1eff-f548-5605-b048-8c4de13b901b?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). The construction is due to @aadrianvv.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

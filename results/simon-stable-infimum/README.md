@@ -22,3 +22,9 @@ The proof is analytic and probabilistic. It uses no numerical evidence, finite-c
 The complete proof passed independent internal review. No earlier full resolution was found in the documented search. The classical stable factorization, Mellin transform and implication from an independent mean-one multiplier to convex order are credited as prior mathematics. The source audit records the search's limits.
 
 **Lean status:** none.
+
+## Prove2Me submissions
+
+- [Every permitted pair of indices and every integrable convex test](../../integrations/prove2me/missions/simon-stable-infimum/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_2a/hex_29/Sol_Prove2MeSimonStableInfimum_convex_order.lean) · [@soup](https://prove2.me/submissions/b1834127-f32b-445f-a9e6-a8c300a23868) · 2026-12-18
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -14,3 +14,9 @@ A determinant forbids four-cycles in thin multiplicative intervals. Summing the 
 - [Publication verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json)
 - [Original frozen lane receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-power-perturbations/verification/lane/receipt.json)
 - [Discovery issue #416](https://github.com/1337isnot1337/solved-conjectures/issues/416)
+
+## Prove2Me submissions
+
+- [Sparse perturbations of all nonzero shifted powers](../../integrations/prove2me/missions/hajdu-sarkozy-shifted-power-perturbations/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hajdu-sarkozy-shifted-power-perturbations.lean) · [@vincentmele](https://prove2.me/theorems/b5f489f4-f2d5-5914-bede-57067af6deed?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

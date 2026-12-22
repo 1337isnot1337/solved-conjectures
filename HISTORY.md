@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Prove2Me proofs
+
+The [mission archive](integrations/mission-proofs/) now links 132 solutions for 130 completed goals to 126 results. It also includes [36 supporting proofs](integrations/mission-proofs/SUPPORT.md). Each result links the submitted statement and Lean source, with separate credit for ports of earlier proofs. Prove2Me checked these submissions. The shared Lean package and its verification badges are unchanged.
+
 ## 22 December 2026 — One rank for each result
 
 Every result in the [Results table](README.md) now has its own rank from 1 to 343. The table previously had 52 distinct ranks, with as many as 55 results sharing one. Results that shared a rank were ordered by the completeness and generality of the answer, the standing of the problem, consequences beyond the source paper and sharpness. No result moved past one that already had a different rank. The visible table now holds the first 50 entries. The README checker and the site builder reject tied ranks.

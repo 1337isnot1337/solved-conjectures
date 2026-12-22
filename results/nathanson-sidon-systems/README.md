@@ -10,3 +10,9 @@ The proof uses integer place values adjusted to the fixed coefficients. A second
 - [Discovery issue #798](https://github.com/1337isnot1337/solved-conjectures/issues/798)
 
 **Lean status:** full. Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Theorems and receipt](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [Uniform lower bound with multiplicity one](../../integrations/prove2me/missions/nathanson-sidon-systems/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_c4/hex_d1/Sol_Prove2MeNathansonSidon_unrestricted_lower_bound.lean) · [@mrfancypants](https://prove2.me/submissions/7278a2b9-89ed-496b-a73c-7d54c6a16ea0) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

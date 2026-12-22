@@ -15,3 +15,9 @@ Disproof of [Conjecture 7.3](https://arxiv.org/html/2605.28474v1#S7.SS2) and its
 - [Discovery and attribution: issue #111](https://github.com/1337isnot1337/solved-conjectures/issues/111)
 
 Run `python3 verify_counterexample.py` with SymPy 1.14.0 installed. Both exact recursions and the symbolic sign certificate passed. Lean verifies the full family, including the matroid and its two dual polynomials. The result passed internal review. No priority is claimed. The two related assertions count as one result. The supplement proves that dual Chow real-rootedness holds for all matroids of rank r exactly when r ≤ 4. With the later rank-four counterexample, interlacing holds exactly when r ≤ 3.
+
+## Prove2Me submissions
+
+- [Counterexample family for both dual Chow real-rootedness assertions](../../integrations/prove2me/missions/caiolo-ferroni-hoster/goal.lean) · [Lean port](../../integrations/mission-proofs/live/caiolo-ferroni-hoster.lean) · [@vincentmele](https://prove2.me/theorems/bdd1a9d2-6455-405b-99bc-8474e7805701?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). The construction method is due to Bérczi, Coron, Eur and Li.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

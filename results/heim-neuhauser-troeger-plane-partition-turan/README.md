@@ -12,3 +12,9 @@ A Fourier sign comparison proves the large-index range uniformly. Exact rational
 - [Discovery and review, issue #388](https://github.com/1337isnot1337/solved-conjectures/issues/388)
 
 The written proof uses exact arithmetic. Lean verifies the inequality throughout the stated real-parameter and index ranges. External refereeing remains open.
+
+## Prove2Me submissions
+
+- [The strict inequality at every real parameter x≥1 and n≥12](../../integrations/prove2me/missions/heim-neuhauser-troeger-plane-partition-turan/goal.lean) · [Lean port](../../integrations/mission-proofs/live/heim-neuhauser-troeger-plane-partition-turan.lean) · [@vincentmele](https://prove2.me/theorems/c5e2c2b7-49b9-5549-b108-79849dcaeae5?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
