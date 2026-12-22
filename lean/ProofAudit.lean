@@ -16961,7 +16961,25 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `EdgePolytopeEhrhart.ferroni_higashitani_conjecture_4_9_i_false,
+    `EdgePolytopeEhrhart.connected_edgePolytopes_not_ehrhart_positive,
+    `EdgePolytopeEhrhart.connected_family_not_ehrhart_positive,
+    `EdgePolytopeEhrhart.disjoint_family_not_ehrhart_positive,
+    `EdgePolytopeEhrhart.isEhrhartPolynomial_disjointCliques,
+    `EdgePolytopeEhrhart.isEhrhartPolynomial_hubCliques,
+    `EdgePolytopeEhrhart.finite_latticePoints,
+    `EdgePolytopeEhrhart.mem_edgeLattice_hubCliques,
+    `EdgePolytopeEhrhart.mem_affineSpan_int_hubCliques,
+    `EdgePolytopeEhrhart.hubCliques_spanning,
+    `EdgePolytopeEhrhart.connected_family_growth,
+    `EdgePolytopeEhrhart.disjoint_family_growth,
+    `EdgePolytopeEhrhart.fourCliques_14_linear,
+    `EdgePolytopeEhrhart.disjoint_14_14_14_13_linear,
+    `EdgePolytopeEhrhart.fourHub_15_linear,
+    `EdgePolytopeEhrhart.hub_15_15_15_14_linear,
+    `EdgePolytopeEhrhart.fourCliques_15_two_negative,
+    `EdgePolytopeEhrhart.fourHub_16_two_negative]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
