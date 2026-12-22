@@ -16,6 +16,8 @@ The conclusion also holds with arbitrary positive weights on a set of ranks up t
 
 [Conjecture 12 of Holroyd and Talbot](https://arxiv.org/pdf/math/0307073) concerns all finite graphs. The hypotheses here leave the [general case](https://github.com/1337isnot1337/solved-conjectures/issues/348) open. This entry is outside the ranked solutions table.
 
-Written proofs with an author audit and finite cross-checks. No Lean formalization. No independent review or external refereeing.
+Written proofs with an author audit and finite cross-checks. No independent review or external refereeing.
+
+**Lean status:** partial. [`HolroydTalbotDoublePartitions.lean`](../../lean/Conjectures/HolroydTalbotDoublePartitions.lean) and its submodules prove the strict weighted theorem above, with only the standard axioms and no assumed theorem. They also cover the independent traces, the signed lifts and the near-extremal construction. The clique-separator and recognition theorems are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 For arbitrary base families in the separate signed-set strictness problem, see [Borg’s signed-set result](../borg-signed-set-strictness/). The unrestricted graph conjecture here remains open.

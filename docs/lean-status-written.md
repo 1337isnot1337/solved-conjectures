@@ -193,7 +193,6 @@ This table tracks written results without a registered proof in the shared Lean 
 | Erdős’s primitive sets at prescribed scales | Not formalized | [Counting and frequency theorems](../results/erdos-primitive-sequence/). |
 | Erdős–Ruzsa prime covers and sparse Jacobsthal gaps | Not formalized | [Missing primes and sparse gaps](../results/erdos-ruzsa-prime-covers/). |
 | Lehmer and Lehmer’s problem on consecutive power residues | Not formalized | Written partial result for odd prime exponents and a general product criterion. The [finite checks](../results/erdos-436-power-residue-triples/dec-review.md) cover counting and residues. |
-| Holroyd–Talbot and unanchored double partitions | Not formalized | [Strict weighted star theorem](../results/holroyd-talbot/). |
 | Erdős–Sós on gaps between triangle Ramsey numbers | Not formalized | The [written proof](../results/erdos-544-ramsey-gaps/) gives a uniform gap of four for $`k\ge4`$. The divergence question remains open. |
 | Erdős–Graham 349 on geometric floors | Not formalized | Written residue and strong completeness criteria below the plastic constant. [Checks and scope](../results/erdos-349-geometric-completeness/AUDIT.md). |
 | Komornik’s upper gap conjecture | Not formalized | Scaled spectra, universal expansions without exact overlaps and [uniform counts and sharp gaps for Garsia bases](../results/komornik-upper-gaps/expanding-bases.md). [Checks and scope](../results/komornik-upper-gaps/AUDIT.md). |

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the strict star theorem for double partitions
+
+New Lean modules prove the [main theorem of the Holroyd–Talbot entry](results/holroyd-talbot/FORMALIZATION.md) with no assumed theorem. In every disjoint union of at least three complete multipartite graphs with at least two parts each, a heaviest intersecting family of independent sets is a full star up to and including the boundary $`2r=\mu`$. The independent-trace inequality, the signed-lift theorems and the near-extremal construction are also proved. The clique-tree and recognition theorems are not formalized, so the entry’s Lean status is partial. The unrestricted conjecture remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — One rank for each result
 
 Every result in the [Results table](README.md) now has its own rank from 1 to 343. The table previously had 52 distinct ranks, with as many as 55 results sharing one. Results that shared a rank were ordered by the completeness and generality of the answer, the standing of the problem, consequences beyond the source paper and sharpness. No result moved past one that already had a different rank. The visible table now holds the first 50 entries. The README checker and the site builder reject tied ranks.

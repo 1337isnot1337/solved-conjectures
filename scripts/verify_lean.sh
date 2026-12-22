@@ -8831,6 +8831,21 @@ modules=(
   Conjectures.PereiraPloskerTrumping.Slope
   Conjectures.PereiraPloskerTrumping.Vectors
   Conjectures.PereiraPloskerTrumping
+  Conjectures.HolroydTalbotDoublePartitions.Compress
+  Conjectures.HolroydTalbotDoublePartitions.Efron
+  Conjectures.HolroydTalbotDoublePartitions.Hodge
+  Conjectures.HolroydTalbotDoublePartitions.Exterior
+  Conjectures.HolroydTalbotDoublePartitions.Cyclic
+  Conjectures.HolroydTalbotDoublePartitions.Tilt
+  Conjectures.HolroydTalbotDoublePartitions.Star
+  Conjectures.HolroydTalbotDoublePartitions.Trace
+  Conjectures.HolroydTalbotDoublePartitions.Count
+  Conjectures.HolroydTalbotDoublePartitions.Core
+  Conjectures.HolroydTalbotDoublePartitions.Graph
+  Conjectures.HolroydTalbotDoublePartitions.IndependentTrace
+  Conjectures.HolroydTalbotDoublePartitions.SignedLift
+  Conjectures.HolroydTalbotDoublePartitions.TraceObstruction
+  Conjectures.HolroydTalbotDoublePartitions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
