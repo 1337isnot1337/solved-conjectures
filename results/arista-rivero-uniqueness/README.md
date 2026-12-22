@@ -25,5 +25,7 @@ equation yields at most $`2\varepsilon`$ error in the Laplace transform.
 
 [Source comparison and proof checks](audit.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1894)
 
-This is an analytic proof. No independent review, external refereeing
-or Lean verification is claimed.
+This is an analytic proof. No independent review or external refereeing
+is claimed.
+
+**Lean status:** full. [`AristaRiveroUniqueness.lean`](../../lean/Conjectures/AristaRiveroUniqueness.lean) proves the theorem and the stability estimate with no assumed theorem. See the [formalization scope](FORMALIZATION.md).

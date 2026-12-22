@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Arista and Rivero’s uniqueness conjecture
+
+A new Lean module proves [Arista and Rivero’s uniqueness conjecture](results/arista-rivero-uniqueness/FORMALIZATION.md) with no assumed theorem. For a real Lévy process that is killed at an independent exponential time or not killed, a probability measure on the positive half-line solves the renewal equation exactly when the exponential functional is almost surely finite and has this law. So two probability densities that solve the density equation agree almost everywhere. The module also proves the stability estimate for Laplace transforms. It uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of Weetman’s finiteness conjecture for one local common neighbor
 
 New Lean modules prove that a connected [locally strongly regular graph](results/weetman-locally-strongly-regular/FORMALIZATION.md) with local parameter $`\mu=1`$ is finite, for every $`\lambda`$ and with no assumed theorem. This includes the case $`\lambda\gt0`$ of the written proof. For $`\mu\ge2`$ they prove finiteness when $`\lambda\le\mu`$ or $`\lambda^2\le k`$, and under a condition on the local eigenvalues. The remaining parameters with $`\mu\ge2`$, settled in Chen’s paper, are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
