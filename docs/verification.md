@@ -2825,7 +2825,7 @@ The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab
 
 ## Arista–Rivero's uniqueness conjecture
 
-The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check the normalization, change variables in the renewal equation and integrate against an exponential density. The same factor from the Jacobian must occur in the conditional integral and the exponent of the survival weight. The [self-check](../results/arista-rivero-uniqueness/audit.md) covers infinite means and a deterministic process with a point-mass law.
+The Lean module [`AristaRiveroUniqueness.lean`](../lean/Conjectures/AristaRiveroUniqueness.lean) proves the uniqueness theorem and the stability estimate. See the [formalization scope](../results/arista-rivero-uniqueness/FORMALIZATION.md). The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check the normalization, change variables in the renewal equation and integrate against an exponential density. The same factor from the Jacobian must occur in the conditional integral and the exponent of the survival weight. The [self-check](../results/arista-rivero-uniqueness/audit.md) covers infinite means and a deterministic process with a point-mass law.
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 

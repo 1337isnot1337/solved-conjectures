@@ -839,7 +839,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound. | Not formalized | [Proof](results/arista-rivero-uniqueness/proof.md) · [Sources and checks](results/arista-rivero-uniqueness/audit.md) |
+| [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound. | Complete | [Proof](results/arista-rivero-uniqueness/proof.md) · [Sources and checks](results/arista-rivero-uniqueness/audit.md) · [Lean scope](results/arista-rivero-uniqueness/FORMALIZATION.md) |
 
 ## Matching excess and plane-partition polynomials
 
