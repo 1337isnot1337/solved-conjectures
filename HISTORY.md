@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the triangular quadruple conjecture
+
+New Lean modules prove [Conjecture 1.3 of Filipin, Fujita and Jurasić](results/filipin-fujita-jurasic-triangular-dn-quadruples/FORMALIZATION.md) with no assumed theorem. For every odd positive integer $`k`$ with $`p=4k\pm1`$ prime and $`n=(p^2-1)/8`$, no triangular $`D(n)`$-quadruple contains $`n`$ and $`2n`$. The proof keeps the written plan of Pell descent, Padé–Rickert approximation and strong divisibility. The finite cases are checked by the Lean kernel and do not use the Python verifier. The composite supplement is not formalized. The modules use only the standard axioms.
+
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 
 [FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the next 27 formalizations with Claude Opus 5.6. They complete 25 entries. The Erdős–Galvin–Hajnal independence result and Weetman’s finiteness conjecture remain partially formalized.
