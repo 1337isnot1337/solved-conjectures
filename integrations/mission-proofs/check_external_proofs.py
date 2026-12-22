@@ -75,7 +75,13 @@ def main():
                 print(error.stdout)
                 raise
             check_axioms(result.stdout, theorem)
-        subprocess.run(["leanchecker", *modules], cwd=ROOT, env=env, check=True)
+        # Check that all declarations can coexist, then bound peak replay memory.
+        joint = build / "AllMissions.lean"
+        joint.write_text("".join(f"import {name}\n" for name in modules), encoding="utf-8")
+        compile_lean(build, env, joint)
+        for name in modules:
+            print(f"Replaying {name}", flush=True)
+            subprocess.run(["leanchecker", name], cwd=ROOT, env=env, check=True)
 
 
 if __name__ == "__main__":

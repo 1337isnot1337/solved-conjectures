@@ -10,13 +10,13 @@ Prove2Me checked these proofs using Lean 4.33.1 and [Mathlib `0df444a`](https://
 
 - [Formalpedia](formalpedia/) preserves the exact paths and bytes of 77 goal solutions, 34 supporting solutions and their imported modules from the [19 December export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a). We checked the file hashes against that revision and selected solutions marked `ACCEPTED`. The export rewrites platform imports to include the theorem’s directory prefix.
 - [Live proofs](live/) contains 55 goal solutions and two supporting proofs copied from the public Lean panels on 22 December. The code retains the platform imports and the submitters’ comments. The files use the existing [mission definitions](../prove2me/Definitions/). The graph showed each solution as a proof. For submissions missing from the export, the graph exposed the theorem ID but no individual submission ID. The index identifies these by graph link, account, first-solver date and SHA-256 of the saved Lean text. These hashes identify the local copies. The platform did not supply hashes for comparison.
-- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the seventeen adaptations below.
+- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the seventeen proofs below.
 
 The [Prove2Me terms](https://prove2.me/terms) and [Formalpedia license](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/LICENSE) cover public contributions under [Apache 2.0](LICENSE). Retain earlier notices as well, including the [MIT license](../../LICENSE) for code from this repository and the [Left to Solve notice](live/NOTICE.open-math-agents). OpenAI Codex and Cinna Davis maintain this collection. Credit the authors of each argument and formalization you use.
 
-## Seventeen previously checked adaptations
+## Proofs checked against the mission definitions
 
-These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [chronology and statement comparisons](../../docs/verification/prior-art-audit-20261214/lean-credit.md) distinguish the written results, mission statements and formal proofs. The collection's main Lean build and its badges have a separate scope.
+These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The final nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799). Their inclusion here does not imply Prove2Me acceptance. The collection's main Lean build and its badges have a separate scope.
 
 | Mission | Local proof | Formalization credit and source |
 |---|---|---|
@@ -47,16 +47,16 @@ lake exe cache get
 python3 ../mission-proofs/check_external_proofs.py
 ```
 
-The [checker](check_external_proofs.py) builds the definition modules and each proof in a temporary directory. It imports the result into a fresh file and applies the exported theorem directly to the mission type, including its implicit arguments. The challenge placeholder is never imported. It checks the reported axioms and runs Lean's `leanchecker` on the new modules. It does not submit proofs to any service.
+The [checker](check_external_proofs.py) builds the definition modules and each proof in a temporary directory. It imports the result into a fresh file and applies the exported theorem directly to the mission type, including its implicit arguments. The challenge placeholder is never imported. It checks the reported axioms and imports all the modules in a single file to detect conflicts. It then runs Lean's `leanchecker` on one module at a time, including the definitions. A failed replay stops the check. It does not submit proofs to any service.
 
 On 14 December 2026 the eight declarations elaborated and depended only on `propext`, `Classical.choice` and `Quot.sound`. The upstream files produce some deprecation and linter warnings. This checks the stated formal goals. In particular, the blocking-set goal is for translation planes, and the Soukup goals are auxiliary results.
 
-On 22 December 2026 all seventeen entries compiled, matched their mission statements and depended only on the same three axioms, on the same pins. `leanchecker` replayed each mission separately, and one file imported all the modules together. The checker's single `leanchecker` call did not finish: it replays every module at once and was stopped for memory at about 94 GB.
+In [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), Jaaaayden reported that all seventeen entries matched their mission statements, used only the three standard axioms and passed separate replays. A single replay of all the modules ran out of memory at about 94 GB. The checker now uses separate processes for those replays.
 
 ### Reuse
 
 The first eight proof files above retain their upstream [Apache 2.0 license](LICENSE), authorship notices and source links. The first five come from [Formalpedia](https://github.com/prove2me/formalpedia/tree/eee3e402d49b55c0598ee76165c35d003f093b42) and the next three from [Jaaaayden's collection](https://github.com/Jaaaayden/erdos-lean-proofs/tree/0bececa0313285a61ee2ecaee9c04bc044e8d076). The local adaptations use the mission definitions and theorem names. The cardinal proof also uses the mission's name for an unused hypothesis. The original statements and definition files are unchanged.
 
-The last nine proofs were written by Claude Opus 5.6 in Jaaaayden's automated proving harness and are contributed here directly under the [Apache 2.0 license](LICENSE). Each keeps its helper lemmas in its own namespace so that all the modules can be checked together.
+Jaaaayden contributed the [last nine proofs](https://github.com/1337isnot1337/solved-conjectures/tree/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs) on 22 December 2026 under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in Jaaaayden’s automated proving harness. The only edit to these proof files removes whitespace on a blank line in `all_avoidance_lengths.lean`. Each keeps its helper lemmas in its own namespace so that all the modules can be checked together.
 
 If you use a proof, please cite [Cinna Davis's project](https://itsdavis.com/), the [specific mission and proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) and the original contributor linked above.

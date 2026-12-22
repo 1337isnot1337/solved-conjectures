@@ -24,3 +24,7 @@ python3 verify.py
 Expected final status: `ALL_CONTINUOUS_INTERVAL_CHECKS_PASSED`.
 
 The complete proof, independent mathematical review, independent root replay, and independent current prior-resolution audit have passed. The priority audit found no prior resolution within its documented coverage. This is a proposed new proof, with essential computer assistance; it has not been formally verified or externally peer reviewed.
+
+## External Lean proof of the mission goal
+
+[Positivity and the right-hand limit at zero for the normalized kernel](../../integrations/prove2me/missions/roos-seiringer-kernel/goal.lean) · [Lean proof](../../integrations/mission-proofs/positive_kernel.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The mission fixes $`\mu=1`$. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -7,3 +7,7 @@ The proof passes to a scaled entire limit. A strict Hurwitz minor forces a zero 
 - [Complete proof](PROOF.md)
 - [Independent audit and prior-work scope](AUDIT.md)
 - [Discovery issue #419](https://github.com/1337isnot1337/solved-conjectures/issues/419)
+
+## External Lean proof of the mission goal
+
+[Infinitely many distinct zeros in the open right half-plane](../../integrations/prove2me/missions/darcais-distinct-right-half-plane-zeros/goal.lean) · [Lean proof](../../integrations/mission-proofs/infinitely_many_distinct_zeros.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The mission asks for infinitude. The positive-proportion conclusion is separate. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

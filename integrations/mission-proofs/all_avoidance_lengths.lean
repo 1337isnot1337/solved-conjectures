@@ -2851,7 +2851,7 @@ lemma hs_exp {u l : ℕ →₀ ℕ} (h : IsHS u l) (M : ℕ) (hM : l 0 ≤ M) (h
   have h6 : (u - shS l).degree = 0 := by omega
   rw [Finsupp.degree_eq_zero_iff] at h6
   rw [h4, h6, add_zero]
-  
+
 open Classical in
 lemma coeff_top (q : ℕ) (l : ℕ →₀ ℕ) (hl : IsPt l) (M : ℕ) (hM : l 0 ≤ M) (e : ℕ →₀ ℕ) (he : e q = 0) :
     (Sch (q+1) l).coeff (e + Finsupp.single q M) = if l 0 = M then (Sch q (shS l)).coeff e else 0 := by
