@@ -1512,7 +1512,7 @@ python3 results/erdos-761-orientations/checks/check-forbidden-colour-record.py
 python3 results/erdos-761-orientations/recursive/check_covers.py
 ```
 
-The first checks the grouping and expected sample cost on 82,944 records. The second checks the fractional cover on 10,752 ordered pairs, the matching lemma on 4,165 matrices and the grid insertion on 38,874 direction words. See the [written proofs and scope](../results/erdos-761-orientations/) and [audit](../results/erdos-761-orientations/audit.md). Erdős 761 remains open.
+The Lean module [`Erdos761Orientations.lean`](../lean/Conjectures/Erdos761Orientations.lean) proves the fixed-palette order bound and the set-defined bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-761-orientations/FORMALIZATION.md). The first checks the grouping and expected sample cost on 82,944 records. The second checks the fractional cover on 10,752 ordered pairs, the matching lemma on 4,165 matrices and the grid insertion on 38,874 direction words. See the [written proofs and scope](../results/erdos-761-orientations/) and [audit](../results/erdos-761-orientations/audit.md). Erdős 761 remains open.
 
 ## Four-valued binary Niho decimations
 

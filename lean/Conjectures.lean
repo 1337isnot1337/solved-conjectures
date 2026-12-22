@@ -2546,3 +2546,4 @@ import Conjectures.TuranGrowingFacets
 import Conjectures.Erdos1192QuadraticEnergy
 import Conjectures.Erdos301Density
 import Conjectures.Erdos357Greedy
+import Conjectures.Erdos761Orientations
