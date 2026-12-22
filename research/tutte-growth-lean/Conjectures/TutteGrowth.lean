@@ -1,5 +1,3 @@
-import Conjectures.TutteGrowth.Polynomial
-import Conjectures.TutteGrowth.Girth
-import Conjectures.TutteGrowth.Field
+import Conjectures.TutteGrowth.Endpoint
 
-/-! Signed root recursion and the local limit on high-girth regular graphs. -/
+/-! Root messages, finite identities and the pointwise pressure derivative. -/
