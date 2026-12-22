@@ -47,7 +47,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **54.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ✅ | **201.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
 | **55.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **202.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
 | **56.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **203.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |
-| **57.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **204.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ⬜ |
+| **57.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **204.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ✅ |
 | **58.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **205.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
 | **59.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **206.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
 | **60.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **207.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |

@@ -2609,3 +2609,4 @@ import Conjectures.HolroydTalbotDoublePartitions
 import Conjectures.SpanningCubeMain
 import Conjectures.HutchinsonRichterSeymour
 import Conjectures.Erdos1194PerfectDifferences
+import Conjectures.FranklGeherSagdeevTothStrictConvexity

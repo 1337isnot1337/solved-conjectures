@@ -17338,7 +17338,11 @@ run_cmd do
     `Erdos1194PerfectDifferences.card_Disc_le,
     `Erdos1194PerfectDifferences.prows_short,
     `Erdos1194PerfectDifferences.close_levels_no_repeated_difference,
-    `Erdos1194PerfectDifferences.high_part_injective]
+    `Erdos1194PerfectDifferences.high_part_injective,
+    `FranklGeherSagdeevTothStrictConvexity.strict_convex_counterexample,
+    `FranklGeherSagdeevTothStrictConvexity.strictConvexSpace_counterexample,
+    `FranklGeherSagdeevTothStrictConvexity.exists_arc_norm,
+    `FranklGeherSagdeevTothStrictConvexity.exists_strictNorm]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

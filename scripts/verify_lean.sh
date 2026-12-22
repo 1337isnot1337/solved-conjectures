@@ -9138,6 +9138,7 @@ modules=(
   Conjectures.Erdos1194PerfectDifferences.Omit
   Conjectures.Erdos1194PerfectDifferences.Construct
   Conjectures.Erdos1194PerfectDifferences
+  Conjectures.FranklGeherSagdeevTothStrictConvexity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

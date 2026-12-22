@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the strictly convex coloring counterexample
+
+A new Lean module proves the [counterexample to the conjecture of Frankl, Gehér, Sagdeev and Tóth](results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md) with no assumed theorem. There are a strictly convex norm on real five-space and a bounded countably infinite set such that every coloring by the natural numbers has an isometric copy of the set that misses a color. Adam Benazouz contributed the written proof. The Lean proof makes every parameter explicit and builds the norm from an $`\ell^4`$ term and a supremum of linear functionals. The notes on strictly convex planes and polynomial norms are not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the power saving for perfect difference sets
 
 New Lean modules prove the [endpoint bound for Erdős problem 1194](results/erdos-1194-perfect-differences/FORMALIZATION.md) with no assumed theorem. One set of positive integers represents every $`n\ge1`$ exactly once as a difference, with larger endpoint $`O(n^{2.9999})`$. The Lean proof uses fixed polynomial projections and finite counting in place of random fields and isomorphisms. The counting function of the set is not formalized, so the entry’s Lean status is partial. The optimal exponent remains open. The modules use only the standard axioms.
