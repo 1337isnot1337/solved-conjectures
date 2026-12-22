@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of Klotz’s logarithmic density classification
+
+A new Lean module proves the [exact range](results/klotz-logarithmic-density/FORMALIZATION.md) of the three logarithmic densities for nonempty homogeneous systems, $`0\le a\le b\le c\lt1`$, with no unproved hypotheses. Both the existence of the finite limit and the realization of every triple by forbidden pairs are included. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof for Mauldin’s circle subgroup problem
 
 A new Lean module proves the [quantitative theorem](results/mauldin-circle-origami/FORMALIZATION.md) with no unproved hypotheses: a circle subgroup that forces lower box dimension one in every countable cover, while the field it generates has Hausdorff dimension zero in every finite power. The ring and origami statements are included. The closing consequence, which rests on theorems of other authors, is not formalized. The module uses only the standard axioms.

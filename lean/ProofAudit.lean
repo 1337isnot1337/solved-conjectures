@@ -16972,7 +16972,10 @@ run_cmd do
     `MauldinCircleOrigami.mauldin_problem_4_8,
     `MauldinCircleOrigami.exists_circle_subgroup_dimH_origamiSet_eq_zero,
     `MauldinCircleOrigami.isLeast_covering_number,
-    `MauldinCircleOrigami.lowerBoxDim_eq_liminf_real]
+    `MauldinCircleOrigami.lowerBoxDim_eq_liminf_real,
+    `KlotzLogarithmicDensity.klotz_range,
+    `KlotzLogarithmicDensity.klotz_realization,
+    `KlotzLogarithmicDensity.klotz_exact_range]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
