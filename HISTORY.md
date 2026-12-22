@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the equality case of the adjacency Nordhaus–Gaddum bound
+
+A new Lean module proves the equality case of the [adjacency Nordhaus–Gaddum bound](results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md) of Abreu, Brondani, de Lima and Oliveira. For a simple graph on $`n\ge2`$ vertices, equality holds exactly when $`n=4t`$ and the graph consists of four classes of size $`t`$ along a path, with cliques at the ends and independent sets inside. The module also determines the Seidel matrices of maximum spread at every order. A determinant calculation replaces the classification theorem of Haemers and Topcu that the written proof cites. With the inequality proved earlier, Conjecture 17 now has a complete Lean proof. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the sharp constants for minimal covering systems
 
 A new Lean module proves Martins’s upper bounds for [minimal covering systems with distinct moduli](results/erdos-1188-covering-systems/FORMALIZATION.md), which the earlier Lean proof took as a hypothesis. For every integer $`x\ge2`$ it gives $`k(x)\le(1-\log2)x+24x/\log x`$ and $`\log F(x)\le(1-\log2)x\log x+25x`$. With the lower bounds proved earlier, both limits in Martins’s Question 6.7 now hold in Lean with no hypothesis. The module also proves that systems omitting at least $`\varepsilon x`$ of the eligible moduli are rare, which is the first consequence in the last section of the written proof. The statement there on prescribing large moduli is not formalized. The modules use only the standard axioms.

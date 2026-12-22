@@ -17611,7 +17611,19 @@ run_cmd do
     `Erdos1188MartinsUpperBound.k_le_explicit,
     `Erdos1188MartinsUpperBound.log_F_le_explicit,
     `Erdos1188MartinsUpperBound.proportion_omitting_le,
-    `Erdos1188MartinsUpperBound.logb_H_le]
+    `Erdos1188MartinsUpperBound.logb_H_le,
+    `AbreuBrondaniEqualityCase.equality_iff,
+    `AbreuBrondaniEqualityCase.sharp_bound,
+    `AbreuBrondaniEqualityCase.iso_pathBlowup_of_equality,
+    `AbreuBrondaniEqualityCase.equality_of_iso_pathBlowup,
+    `AbreuBrondaniEqualityCase.balanced_twoBlock_of_equality,
+    `AbreuBrondaniEqualityCase.seidel_spread_sq_eq_iff,
+    `AbreuBrondaniEqualityCase.twoBlock_of_extremal,
+    `AbreuBrondaniEqualityCase.spread_equality,
+    `AbreuBrondaniEqualityCase.second_change_last,
+    `AbreuBrondaniEqualityCase.exists_twoBlock,
+    `AbreuBrondaniEqualityCase.quotient_algebra,
+    `AbreuBrondaniEqualityCase.lambda2_congr]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

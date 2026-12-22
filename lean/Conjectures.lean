@@ -2625,3 +2625,4 @@ import Conjectures.TuranAugmentedPentagonDensity
 import Conjectures.BinarySidonCyclicCodes
 import Conjectures.ErdosReciprocalGrowthDivisorBound
 import Conjectures.Erdos1188MartinsUpperBound
+import Conjectures.AbreuBrondaniEqualityCase
