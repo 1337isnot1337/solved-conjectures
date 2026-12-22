@@ -18,11 +18,22 @@ These are partial Lean proofs on the research branch. The [tracking note](https:
 * [Linear hypergraphs](Conjectures/YanPengLinearPerfection.lean) proves the clique lower bound in [Yan and Peng's question](https://github.com/1337isnot1337/solved-conjectures/issues/1648). For a pair-covering family the exact Lagrangian density would also give the bound for the normalized edge count $`r! |E| / n^r`$, attained on balanced multipartite examples. The Lagrangian upper bound remains a hypothesis.
 * [Slow bases](Conjectures/RuzsaSlowBases.lean) combines finite stages given support and representation estimates. It also proves carry determination, counts roots of a two-parabola equation and splits an exponential moment. Constructing the stages at the [proposed rate](https://github.com/1337isnot1337/solved-conjectures/issues/1533) remains open in Lean.
 
+### Positive summands and the endpoint estimates
+
+[Ordered representations](Conjectures/RuzsaCounts.lean) identifies the finite count with a set of pairs. For an arbitrary set both summands must be positive. When every member is positive the extra conditions can be dropped. This distinction matters for sets containing zero.
+
+* [Carries](Conjectures/RuzsaTransfer.lean) shows that equal digit bins and equal residues for a common incoming carry determine the quotient. The transfer calculation gives a congruence for the neighboring digit.
+* [Root separation](Conjectures/RuzsaRoots.lean) treats two solutions to the weighted quadratic over a field. The integer determinant estimate uses a separate divisibility hypothesis.
+* [Coloring](Conjectures/RuzsaColoring.lean) gives a common safe cut, affine lifting and score inequalities.
+* [Moments and boxes](Conjectures/RuzsaMoments.lean) gives the convexity estimates, the submatching expansion and a bound on the error in a truncated box sum. These estimates still need to be assembled into the full construction.
+
 ## Expanding sets
 
 [Permutation groups](Conjectures/PermutationGroupExpanders.lean) connects bias to generation and proves the normal extension step, the estimate for skipping identities, and a two-sided estimate for adjoining inverses. The recurrence gives $`T(n)\le 2CBn`$ for $`n\ge1`$ when $`2^a\ge 2C`$. A nonterminal step must have positive child size at most $`n/2^a`$. No estimate on $`T(0)`$ is assumed. This proves part of [the analysis](https://github.com/1337isnot1337/solved-conjectures/issues/1639). A full construction of the generating lists is still needed.
 
 [The abelian bias lemmas](Conjectures/JalanMoshkovitzBiasCore.lean) give a phase triangle inequality, a disjoint-pair selection argument, a symmetrization bound, the crowded-incidence inequality and a lower bound for even walk polynomials. The list balancing and register schedule lemmas are partial steps toward [the construction](https://github.com/1337isnot1337/solved-conjectures/issues/1599).
+
+[Quantitative bounds](Conjectures/PermExpandersAccounting.lean) covers dyadic batching, valency separation for the Johnson action under the stated size hypotheses, and scalar estimates for squaring and rounding. It leaves the group decomposition and the algorithmic argument open.
 
 ## A planar distance estimate
 

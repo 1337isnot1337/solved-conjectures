@@ -4,12 +4,18 @@ import Conjectures.CageSpectrum
 import Conjectures.FolkmanDensity
 import Conjectures.GyarfasNearlyBipartite
 import Conjectures.JalanMoshkovitzBiasCore
+import Conjectures.PermExpandersAccounting
 import Conjectures.PermutationGroupExpanders
 import Conjectures.RainbowCombinatorics
 import Conjectures.RainbowExtrema
 import Conjectures.RainbowSevenCycle
 import Conjectures.RainbowWalks
+import Conjectures.RuzsaColoring
+import Conjectures.RuzsaCounts
+import Conjectures.RuzsaMoments
+import Conjectures.RuzsaRoots
 import Conjectures.RuzsaSlowBases
+import Conjectures.RuzsaTransfer
 import Conjectures.YanPengLinearPerfection
 
 /-! Intermediate estimates for the discrete problems listed in the candidate README. -/
