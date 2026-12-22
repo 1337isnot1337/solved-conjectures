@@ -21,7 +21,13 @@ For [Erdős 1033](https://github.com/1337isnot1337/solved-conjectures/issues/136
 * [Both top-edge certificates](Conjectures/Erdos1033TopEdge.lean) apply on the closed parameter triangle. The regularity estimate uses $`u<m`$.
 * In the [two-block calculation](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/erdos-1033-triangle-degree-sums/two-block-scalar.md), [completion of squares](Conjectures/Erdos1033TwoBlockScalar.lean) reduces the analytic case to a quartic. The [sign proof](Conjectures/Erdos1033Quartic.lean) uses the four intervals between $`0,1,r,8,100`$ that would contain distinct roots if the value at $`r\in[1,8]`$ were positive. That contradicts the zero discriminant.
 
-The general graph lower bound, the remaining finite certificates and the rounded upper construction are outside this checkpoint.
+The [upper construction](Conjectures/Erdos1033UpperBound.lean) now gives an explicit threshold. For every integer $`n\ge 1000`$ there is a simple graph on $`n`$ vertices with more than $`n^2/4`$ edges in which every triangle has degree sum at most $`yn+300`$.
+
+1. The [four parts](Conjectures/Erdos1033Butterfly.lean) are disjoint finite types. In the $`AX`$ rectangle, [consecutive runs](Conjectures/Erdos1033Runs.lean) fill out whole periods of the columns and part of a final period. Inside $`W`$ the [circulant](Conjectures/Erdos1033Circulant.lean) gives each vertex the same number of neighbors on either side.
+2. The [floors](Conjectures/Erdos1033Rounding.lean) leave room for the circulant. The [degree loss](Conjectures/Erdos1033DegreeBounds.lean) is at most ten in each of the first three parts. Each vertex in $`W`$ gains at least 97, and no vertex gains more than 100.
+3. The [total degree](Conjectures/Erdos1033Orders.lean) is strictly greater than $`n^2/2`$. The only triangle types are $`APX`$, $`AWW`$ and $`WWW`$. Their ideal degree sums are $`yn`$, $`yn`$ and $`3tn<yn`$, respectively. Relabeling preserves every degree.
+
+The general graph lower bound and the remaining finite certificates are outside this checkpoint.
 
 ## Density bounds
 
