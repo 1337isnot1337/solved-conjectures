@@ -1615,7 +1615,7 @@ Run `python3 -I -B results/abelian-planar-difference-sets/check_rank.py` and `py
 
 ## Erdős’s problem on perfect difference sets
 
-Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
+The Lean module [`Erdos1194PerfectDifferences.lean`](../lean/Conjectures/Erdos1194PerfectDifferences.lean) and its submodules prove the endpoint bound with exponent $`2.9999`$. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1194-perfect-differences/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
 
 ## Hegyvári–Hennecart–Plagne bounded-gap threshold
 

@@ -10,7 +10,11 @@ a_n\ll n^{2.9999}
 
 for every positive integer $`n`$. The exponent saving is $`1/10000`$. The set has $`A(x)\asymp x^{1/2.9999}`$ elements up to $`x`$, and the largest endpoint needed for differences up to $`N`$ has order $`N^{2.9999}`$. This [answers the subsidiary R1 existence question](density.md). The optimal endpoint exponent in the original problem is still between two and $`2.9999`$. The finer [monotone growth envelopes](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean) remain open.
 
-The result has a written proof and is not formalized in Lean. It has had a direct mathematical audit without independent review. [Audit and finite checks](audit.md) · [Checker](check.py)
+The result has a written proof. It has had a direct mathematical audit without independent review.
+
+**Lean status:** partial. [`Erdos1194PerfectDifferences.lean`](../../lean/Conjectures/Erdos1194PerfectDifferences.lean) and its submodules prove the endpoint bound displayed above, with only the standard axioms and no assumed theorem. Finite counting replaces the random choices of the written proof. The [counting function](density.md) is not formalized. See the [formalization scope](FORMALIZATION.md).
+
+[Audit and finite checks](audit.md) · [Checker](check.py)
 
 ## Proof
 

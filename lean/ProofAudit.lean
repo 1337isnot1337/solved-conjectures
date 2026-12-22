@@ -17318,7 +17318,27 @@ run_cmd do
     `SpanningCube.spanning_hypercube,
     `SpanningCube.large_placements,
     `WidthSurface.prescribed_width_and_chromatic_number,
-    `WidthSurface.no_uniform_width]
+    `WidthSurface.no_uniform_width,
+    `Erdos1194PerfectDifferences.erdos1194_exponent_2_9999,
+    `Erdos1194PerfectDifferences.primaryOf,
+    `Erdos1194PerfectDifferences.exists_perfect_of_primary,
+    `Erdos1194PerfectDifferences.stageOK_rows,
+    `Erdos1194PerfectDifferences.close_cross_ne,
+    `Erdos1194PerfectDifferences.same_level_inj,
+    `Erdos1194PerfectDifferences.cross_big_pt,
+    `Erdos1194PerfectDifferences.card_not_Lab_le,
+    `Erdos1194PerfectDifferences.pattern_count,
+    `Erdos1194PerfectDifferences.far_expect,
+    `Erdos1194PerfectDifferences.card_Sat_le,
+    `Erdos1194PerfectDifferences.fwd_expect,
+    `Erdos1194PerfectDifferences.far_W_le,
+    `Erdos1194PerfectDifferences.short_expect,
+    `Erdos1194PerfectDifferences.short_bound,
+    `Erdos1194PerfectDifferences.exists_good,
+    `Erdos1194PerfectDifferences.card_Disc_le,
+    `Erdos1194PerfectDifferences.prows_short,
+    `Erdos1194PerfectDifferences.close_levels_no_repeated_difference,
+    `Erdos1194PerfectDifferences.high_part_injective]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

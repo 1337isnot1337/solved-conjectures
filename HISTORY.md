@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the power saving for perfect difference sets
+
+New Lean modules prove the [endpoint bound for Erdős problem 1194](results/erdos-1194-perfect-differences/FORMALIZATION.md) with no assumed theorem. One set of positive integers represents every $`n\ge1`$ exactly once as a difference, with larger endpoint $`O(n^{2.9999})`$. The Lean proof uses fixed polynomial projections and finite counting in place of random fields and isomorphisms. The counting function of the set is not formalized, so the entry’s Lean status is partial. The optimal exponent remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof that no uniform width gives four colors
 
 New Lean modules prove the negative answer to [Hutchinson, Richter and Seymour’s question](results/hutchinson-richter-seymour/FORMALIZATION.md) with no assumed theorem. For every width $`r\ge3`$ and chromatic number $`k\ge5`$, all large genera have triangulations with exactly these values and all degrees divisible by six. The proof replaces Thomassen’s five-list-color theorem with a direct coloring in layers. The upper bounds on a sufficient width remain written proofs. The modules use only the standard axioms.

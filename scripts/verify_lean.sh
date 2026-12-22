@@ -9116,6 +9116,28 @@ modules=(
   Conjectures.WidthSurfaceGirth
   Conjectures.WidthSurfacePad
   Conjectures.HutchinsonRichterSeymour
+  Conjectures.Erdos1194PerfectDifferences.CloseLevels
+  Conjectures.Erdos1194PerfectDifferences.Reduction
+  Conjectures.Erdos1194PerfectDifferences.Assembly
+  Conjectures.Erdos1194PerfectDifferences.Schedule
+  Conjectures.Erdos1194PerfectDifferences.Digits
+  Conjectures.Erdos1194PerfectDifferences.Endpoints
+  Conjectures.Erdos1194PerfectDifferences.Separation
+  Conjectures.Erdos1194PerfectDifferences.SameLevel
+  Conjectures.Erdos1194PerfectDifferences.SameLevelEnd
+  Conjectures.Erdos1194PerfectDifferences.CloseCross
+  Conjectures.Erdos1194PerfectDifferences.CloseCrossEnd
+  Conjectures.Erdos1194PerfectDifferences.Count
+  Conjectures.Erdos1194PerfectDifferences.Pattern
+  Conjectures.Erdos1194PerfectDifferences.FarBasic
+  Conjectures.Erdos1194PerfectDifferences.FarCount
+  Conjectures.Erdos1194PerfectDifferences.FarSat
+  Conjectures.Erdos1194PerfectDifferences.FarFwd
+  Conjectures.Erdos1194PerfectDifferences.Short
+  Conjectures.Erdos1194PerfectDifferences.Good
+  Conjectures.Erdos1194PerfectDifferences.Omit
+  Conjectures.Erdos1194PerfectDifferences.Construct
+  Conjectures.Erdos1194PerfectDifferences
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
