@@ -9092,6 +9092,30 @@ modules=(
   Conjectures.SpanningCubeMatch
   Conjectures.SpanningCubeLarge
   Conjectures.SpanningCubeMain
+  Conjectures.WidthSurfaceBasic
+  Conjectures.WidthSurfaceHex
+  Conjectures.WidthSurfaceDisk
+  Conjectures.WidthSurfaceFill
+  Conjectures.WidthSurfaceGlue
+  Conjectures.WidthSurfaceCount
+  Conjectures.WidthSurfaceTrail
+  Conjectures.WidthSurfaceCycle
+  Conjectures.WidthSurfaceColor
+  Conjectures.WidthSurfaceWord
+  Conjectures.WidthSurfaceEar
+  Conjectures.WidthSurfaceTorus
+  Conjectures.WidthSurfaceRing
+  Conjectures.WidthSurfaceChain
+  Conjectures.WidthSurfaceNet
+  Conjectures.WidthSurfaceBase
+  Conjectures.WidthSurfaceGood
+  Conjectures.WidthSurfaceBuild
+  Conjectures.WidthSurfaceMain
+  Conjectures.WidthSurfaceBernoulli
+  Conjectures.WidthSurfaceRandom
+  Conjectures.WidthSurfaceGirth
+  Conjectures.WidthSurfacePad
+  Conjectures.HutchinsonRichterSeymour
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

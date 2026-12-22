@@ -652,7 +652,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | No uniform width guarantees four colors. For every width at least three and chromatic number at least five, examples exist in every sufficiently large genus with all degrees divisible by six. | ⬜ Not formalized | [Construction](results/hutchinson-richter-seymour/README.md) · [Genus bounds](results/hutchinson-richter-seymour/GROWTH.md) · [Review](results/hutchinson-richter-seymour/AUDIT.md) |
+| [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | No uniform width guarantees four colors. For every width at least three and chromatic number at least five, examples exist in every sufficiently large genus with all degrees divisible by six. | Complete | [Lean proof](results/hutchinson-richter-seymour/FORMALIZATION.md) · [Construction](results/hutchinson-richter-seymour/README.md) · [Genus bounds](results/hutchinson-richter-seymour/GROWTH.md) · [Review](results/hutchinson-richter-seymour/AUDIT.md) |
 
 ## Grünbaum colorings of even triangulations
 

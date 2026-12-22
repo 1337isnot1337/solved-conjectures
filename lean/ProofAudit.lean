@@ -17316,7 +17316,9 @@ run_cmd do
     `HolroydTalbotDoublePartitions.deletion_bound,
     `HolroydTalbotDoublePartitions.deletion_bound_attained,
     `SpanningCube.spanning_hypercube,
-    `SpanningCube.large_placements]
+    `SpanningCube.large_placements,
+    `WidthSurface.prescribed_width_and_chromatic_number,
+    `WidthSurface.no_uniform_width]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
