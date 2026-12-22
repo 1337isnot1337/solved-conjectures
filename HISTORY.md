@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the two-summand theorem for the Erdős similarity problem
+
+A new Lean module proves the [partial result on Erdős 120](results/erdos-120-similarity/FORMALIZATION.md) with no assumed theorem. Suppose $`X`$ contains arbitrarily large finite blocks whose points are not too close together, in the precise sense stated there, and let $`Y`$ be any infinite set of reals. For every $`\eta\gt0`$ one compact subset of $`[0,1]`$ of measure greater than $`1-\eta`$ contains no translate of $`t(X+Y)`$ or $`t(X-Y)`$ for any real $`t\ne0`$. The module also proves both examples, including $`X=\{1/n!:n\ge1\}`$. The similarity problem remains open. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the two-representation construction for Erdős 158
 
 New Lean modules prove the [main partial results on Erdős problem 158](results/erdos-158-two-representations/FORMALIZATION.md) with no assumed theorem. One infinite set of positive integers has at most two representations of every integer and counting function between $`x^{\sqrt6-2}\exp(-C\sqrt{\log x})`$ and $`x^{\sqrt6-2}`$ for all large $`x`$. The digit restriction on a counterexample at square-root density is also proved. The box estimate in several coordinates is not formalized, so the entry’s Lean status is partial. The square-root question remains open. The modules use only the standard axioms.

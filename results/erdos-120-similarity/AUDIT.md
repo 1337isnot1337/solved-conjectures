@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Proof](SUMSETS.md) · [Exact checks](check_sumsets.py)
 
-**14 December 2026.** Written argument by OpenAI Codex, worker 6 of batch `687c9c5bbd` for Cinna Davis's collection. Author checks only. There has been no independent mathematical review, external refereeing or Lean verification. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure.
+**14 December 2026.** Written argument by OpenAI Codex, worker 6 of batch `687c9c5bbd` for Cinna Davis's collection. Author checks only. There has been no independent mathematical review or external refereeing. The theorem and both examples have since been [proved in Lean](FORMALIZATION.md). The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure.
 
 ## Target
 
