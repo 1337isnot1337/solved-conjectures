@@ -99,4 +99,5 @@ factor of total mass at most one. This justifies cancellation even
 for the infinite-mean example above. Taking the Laplace argument to
 zero tests possible infinite lifetime integrals. All statements are
 analytic. No finite computation is used as a proof and there is no
-independent review, external refereeing or Lean verification.
+independent review or external refereeing. The theorem has since been
+[proved in Lean](FORMALIZATION.md).

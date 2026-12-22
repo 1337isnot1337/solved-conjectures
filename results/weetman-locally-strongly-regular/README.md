@@ -8,6 +8,8 @@ The [proof](PROOF.md) covers the remaining case $`\mu=1`$ and $`\lambda>0`$ of [
 
 [Sources and self-audit](REVIEW.md) · [Exact algebra check](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1636)
 
-Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit and supplementary rational checks. No independent mathematical review, Lean verification or external refereeing.
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit and supplementary rational checks. No independent mathematical review or external refereeing.
+
+**Lean status:** partial. [`WeetmanLocalFinite.lean`](../../lean/Conjectures/WeetmanLocalFinite.lean) and its submodules prove the case $`\mu=1`$ for every $`\lambda`$, which includes the case proved here, and two ranges with $`\mu\ge2`$. No theorem is assumed. The remaining parameters with $`\mu\ge2`$, covered by Chen’s published theorem, are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 If you use this result, please credit G. M. Weetman for the question and Kaizhe Chen for the $`\mu>1`$ case. Cite [Cinna Davis](https://itsdavis.com/) and [the argument in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weetman-locally-strongly-regular/PROOF.md). For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

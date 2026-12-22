@@ -38,7 +38,7 @@ whole checksum fits into a linear number of residues.
 This is a self-reviewed written proof. Independent review and refereeing
 have not been performed.
 
-**Lean status:** partial. [`TuranAugmentedPentagon.lean`](../../lean/Conjectures/TuranAugmentedPentagon.lean) proves the construction and its edge count for all $`n\ge r\ge2`$. The density limit and the cited upper bound are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`TuranAugmentedPentagon.lean`](../../lean/Conjectures/TuranAugmentedPentagon.lean) proves the construction and its edge count for all $`n\ge r\ge2`$. [`TuranAugmentedPentagonDensity.lean`](../../lean/Conjectures/TuranAugmentedPentagonDensity.lean) proves both density bounds, including the upper bound that the written proof cites. Only the standard axioms are used. See the [formalization scope](FORMALIZATION.md).
 
 The finite checks are
 diagnostics. From the repository root run

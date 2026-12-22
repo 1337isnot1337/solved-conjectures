@@ -11,7 +11,7 @@ E_{\alpha,\beta}(z)=\sum_{n=0}^{\infty}\frac{z^n}{\Gamma(\alpha n+\beta)},
 \qquad E_\alpha=E_{\alpha,1}.
 ```
 
-Ferreira and Simon, *Mittag-Leffler functions and convex ordering*, [arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940), Remark 5(b), printed page 14, conjecture that the diagonal value at minus one increases with the parameter throughout the unit interval.
+Ferreira and Simon, *Mittag-Leffler functions and convex ordering*, [arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940), Remark 5(b), printed page 14, conjecture that the diagonal value at minus one increases with the parameter on the open interval $(0,1)$.
 
 **Theorem.** For every pair of real parameters satisfying $`0<\alpha<\beta<1`$, one has
 
@@ -200,4 +200,4 @@ The Pollard density and the sine quantile are classical. The proof includes the 
 
 This assertion is distinct from the mean-normalized convex ordering proved in the source's Theorem C and from its Remark 7(b) stochastic-order conjecture. The latter has a separate Poisson-series proof in this research campaign. The present proof does not depend on it.
 
-The [source audit](SOURCES.md) records searches for an earlier resolution of this exact assertion and the limits of those searches. No Lean work is performed.
+The [source audit](SOURCES.md) records searches for an earlier resolution of this exact assertion and the limits of those searches. This written proof does not rely on the later [Lean formalization](FORMALIZATION.md).
