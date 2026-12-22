@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the Sagan–Swanson normality conjecture
+
+A new Lean module proves [Conjecture 7.8](results/sagan-swanson-normality/FORMALIZATION.md) of Sagan and Swanson’s paper on $`q`$-Stirling numbers in type B, with no assumed theorem. Let $`n,k\to\infty`$ with $`k/n\to\alpha\in(0,1)`$. The coefficient distributions of $`S[n,k]`$, $`c[n,k]`$, $`S_B[n,k]`$ and $`c_B[n,k]`$, standardized by their own means and standard deviations, converge to the standard normal distribution. The four polynomials are defined by their recurrences. The Lean proof follows the written one, but takes the limit of the moment generating functions. The uniform local limit in the supplement is not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the two-summand theorem for the Erdős similarity problem
 
 A new Lean module proves the [partial result on Erdős 120](results/erdos-120-similarity/FORMALIZATION.md) with no assumed theorem. Suppose $`X`$ contains arbitrarily large finite blocks whose points are not too close together, in the precise sense stated there, and let $`Y`$ be any infinite set of reals. For every $`\eta\gt0`$ one compact subset of $`[0,1]`$ of measure greater than $`1-\eta`$ contains no translate of $`t(X+Y)`$ or $`t(X-Y)`$ for any real $`t\ne0`$. The module also proves both examples, including $`X=\{1/n!:n\ge1\}`$. The similarity problem remains open. The module uses only the standard axioms.

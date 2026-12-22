@@ -104,7 +104,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **111.** [Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture](results/ferroni-pagaria-vecchi-type-b/) | ✅ | **258.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
 | **112.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **259.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
 | **113.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **260.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
-| **114.** [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | ⬜ | **261.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ⬜ |
+| **114.** [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | ⬜ | **261.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ✅ |
 | **115.** [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | ⬜ | **262.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
 | **116.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ | **263.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
 | **117.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 | **264.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ✅ |

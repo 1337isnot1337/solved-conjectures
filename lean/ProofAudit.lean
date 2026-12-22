@@ -17361,7 +17361,14 @@ run_cmd do
     `Erdos120Sumsets.hasSpreadBlocks_factorial,
     `Erdos120Sumsets.hasSpreadBlocks_two_rpow,
     `Erdos120Sumsets.exists_compact_avoiding_factorial_sumsets,
-    `Erdos120Sumsets.exists_compact_avoiding_two_rpow_sumsets]
+    `Erdos120Sumsets.exists_compact_avoiding_two_rpow_sumsets,
+    `SaganSwansonNormality.sagan_swanson_conjecture_7_8,
+    `SaganSwansonNormality.four_normal_limits,
+    `SaganSwansonNormality.common_theorem_elementary,
+    `SaganSwansonNormality.common_theorem_complete,
+    `SaganSwansonNormality.stirling_eq_recurrence,
+    `SaganSwansonNormality.elementary_eq_esymm,
+    `SaganSwansonNormality.homogeneous_eq_hsymm]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
