@@ -36,10 +36,10 @@ Sizes, licences and toolchains were read from the repositories on 22 December 20
 - [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), [Principia Math](https://github.com/PrincipiaMathOrg/math-solutions) and the [Formalpedia export of Prove2Me](https://github.com/prove2me/formalpedia) for proofs of open problems.
 - The repositories of [Axiom](https://github.com/AxiomMath), [Math Inc.](https://github.com/math-inc), [Plasma](https://github.com/plasma-ai) and [Formal Frontier](https://github.com/FormalFrontier).
 
-**Projects on one subject.**
+**Projects on one subject.** Some are still in progress, so look for `sorry` in the files you need.
 
 - Additive and extremal combinatorics: [LeanCamCombi](https://github.com/YaelDillies/LeanCamCombi), [LeanAPAP](https://github.com/YaelDillies/LeanAPAP), [PFR](https://github.com/teorth/pfr).
-- Planar graphs and list coloring: [lean-planar-graphs](https://github.com/bsniegowski/lean-planar-graphs), [planar-list-colouring](https://github.com/jtraverso/planar-list-colouring).
+- Planar graphs and list coloring: [planar-list-colouring](https://github.com/jtraverso/planar-list-colouring).
 - Real-rooted polynomials and interlacing: [RealRooted](https://github.com/PerAlexandersson/RealRooted).
 - Analytic number theory: [PrimeNumberTheoremAnd](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd).
 - Harmonic analysis and probability: [Carleson](https://github.com/fpvandoorn/carleson), [Brownian motion](https://github.com/RemyDegenne/brownian-motion).
@@ -60,6 +60,14 @@ For the large libraries, download only the list of files and read single files w
 git clone --depth 1 --filter=blob:none --no-checkout https://github.com/TauCetiProject/TauCeti
 git -C TauCeti ls-tree -r --name-only HEAD | grep -i moorebound
 git -C TauCeti show HEAD:TauCeti/Combinatorics/SimpleGraph/MooreBound.lean
+```
+
+To search inside files, check out one folder first. Running `git grep` on the clone above downloads every file separately and is very slow.
+
+```bash
+git -C TauCeti sparse-checkout set --no-cone '/TauCeti/Combinatorics/'
+git -C TauCeti checkout -q HEAD
+grep -rnE '^theorem .*moore' -i TauCeti/TauCeti/Combinatorics
 ```
 
 ## Reusing what you find
