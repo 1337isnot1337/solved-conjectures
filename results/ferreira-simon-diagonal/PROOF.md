@@ -11,7 +11,7 @@ E_{\alpha,\beta}(z)=\sum_{n=0}^{\infty}\frac{z^n}{\Gamma(\alpha n+\beta)},
 \qquad E_\alpha=E_{\alpha,1}.
 ```
 
-Ferreira and Simon, *Mittag-Leffler functions and convex ordering*, [arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940), Remark 5(b), printed page 14, conjecture that the diagonal value at minus one increases with the parameter throughout the unit interval.
+Ferreira and Simon, *Mittag-Leffler functions and convex ordering*, [arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940), Remark 5(b), printed page 14, conjecture that the diagonal value at minus one increases with the parameter on the open interval $(0,1)$.
 
 **Theorem.** For every pair of real parameters satisfying $`0<\alpha<\beta<1`$, one has
 
