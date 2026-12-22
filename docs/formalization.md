@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Lean proof of the exact exponential rate for forbidden distances.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Marbles on a self-avoiding walk.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 
@@ -2054,3 +2054,7 @@ property, the finite spine-record counts, the critical offspring and
 spine weights, the exact Schröder enumeration, and the conditional transfer from hit records to the
 finite-instance probabilities.
 [Lean scope and receipt](../results/separable-derangements-limit/FORMALIZATION.md).
+
+## Unranked aside on self-avoiding walks
+
+In the [xkcd 2529 aside](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529), the [root module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/Asides/Xkcd2529.lean) brings together a transfer rule, the four-mark example and two limits. At fixed spacing the expected share tends to zero. At a fixed number of at least two marks, the expected maximum tends to two as the spacing grows. The optimal rate at fixed spacing is open here.
