@@ -182,6 +182,11 @@ class RankedReadme(unittest.TestCase):
         self.assertEqual(b.readme_result_entries(), expected)
         self.assertEqual(parse_results("\n" + self.markdown), expected)
 
+    def test_reject_selected_results_section(self):
+        for heading in ("## Selected results", "### Selected Results"):
+            with self.subTest(heading=heading), self.assertRaisesRegex(ValueError, "Selected results"):
+                parse_results(f"{heading}\n\n- [A](results/a/)\n\n{self.markdown}")
+
     def test_partial_guide_preserves_unranked_order_after_ranked_pairs(self):
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
         b.documents = {

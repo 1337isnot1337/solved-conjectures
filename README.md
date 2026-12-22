@@ -4,22 +4,9 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/).
 
-## Selected results
-
-- [Erdős problem 176](results/erdos-176-proportional/). On intervals of superexponential length in $`k`$, a two-coloring can keep every $`k`$-term progression nearly balanced.
-- [Fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/). A fast linear map nearly preserves all pairwise distances across the full parameter range.
-- [Ruzsa’s uniform sets](results/ruzsa-uniform-progressions/). At small enough density $`p`$, Fourier-uniform sets can have four-term progression density below $`p^b`$ for any fixed $`b>0`$. Lean verified.
-- [Steinke–Zakynthinou’s threshold problem](results/steinke-zakynthinou-thresholds/). A proper threshold learner with conditional mutual information at most 3.83 nats. Lean verified.
-
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
-
-✅ Fully Lean-verified · 🟡 Partially Lean-verified · 🟢 Partial Lean verification plus a computer-assisted proof · ⬜ No Lean verification
-
-The badges cover the Lean proofs in this repository. [External proofs and mission checks](docs/verification/prior-art-audit-20261214/lean-credit.md) · [Erdős priority and Lean updates](docs/verification/erdos-ledger-20261220.md)
-
-★ marks independent confirmation from outside the project. [Verification notes](docs/partial-results.md#verification-notes)
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
@@ -203,6 +190,12 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **197.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ |  |  |
 
 </details>
+
+✅ Fully Lean-verified · 🟡 Partially Lean-verified · 🟢 Partial Lean verification plus a computer-assisted proof · ⬜ No Lean verification
+
+The badges cover the Lean proofs in this repository. [External proofs and mission checks](docs/verification/prior-art-audit-20261214/lean-credit.md) · [Erdős priority and Lean updates](docs/verification/erdos-ledger-20261220.md)
+
+★ marks independent confirmation from outside the project. [Verification notes](docs/partial-results.md#verification-notes)
 
 ## Checking a proof
 
