@@ -200,4 +200,4 @@ The Pollard density and the sine quantile are classical. The proof includes the 
 
 This assertion is distinct from the mean-normalized convex ordering proved in the source's Theorem C and from its Remark 7(b) stochastic-order conjecture. The latter has a separate Poisson-series proof in this research campaign. The present proof does not depend on it.
 
-The [source audit](SOURCES.md) records searches for an earlier resolution of this exact assertion and the limits of those searches. No Lean work is performed.
+The [source audit](SOURCES.md) records searches for an earlier resolution of this exact assertion and the limits of those searches. This written proof does not rely on the later [Lean formalization](FORMALIZATION.md).

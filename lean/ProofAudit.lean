@@ -17695,7 +17695,18 @@ run_cmd do
     `SaganWilsonPlacticModeLimit.centralizerCount_eq_sum_row,
     `SaganWilsonPlacticModeLimit.packedCount_le,
     `SaganWilsonPlacticModeLimit.eventually_le_total,
-    `SaganWilsonPlacticModeLimit.eventually_tail]
+    `SaganWilsonPlacticModeLimit.eventually_tail,
+    `FerreiraSimonPollard.diagonal_strictMono,
+    `FerreiraSimonPollard.strict_increase,
+    `FerreiraSimonPollard.pollard_formula,
+    `FerreiraSimonPollard.pollardRepresentation,
+    `FerreiraSimonPollard.diagonal_tendsto_zero,
+    `FerreiraSimonPollard.diagonal_tendsto_exp_neg_one,
+    `FerreiraSimonPollard.integral_density_mul_inv,
+    `FerreiraSimonPollard.integral_density,
+    `FerreiraSimonPollard.eq_zero_of_laplace_eq_zero,
+    `FerreiraSimonPollard.diagonal_eq_densityIntegral,
+    `FerreiraSimonPollard.continuous_mittagLeffler_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

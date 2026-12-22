@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the diagonal Mittag–Leffler conjecture
+
+A new Lean module proves [Ferreira and Simon’s diagonal conjecture](results/ferreira-simon-diagonal/FORMALIZATION.md) with no assumed theorem. The value $`E_{a,a}(-1)`$ of the Mittag–Leffler function is strictly increasing in $`a`$ on $`(0,1)`$. The module proves Pollard’s integral formula, which the earlier module assumed, and the limits $`0`$ and $`1/e`$ at the ends of the interval. It uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the asymptotic modes of plactic centralizer coefficients
 
 A new Lean module proves the [asymptotic position of every mode](results/sagan-wilson-plactic-mode/FORMALIZATION.md) of the plactic centralizer coefficients with no assumed theorem. Every mode $`k_n`$ satisfies $`k_n/n\to1/(2\log2)`$, both for the coefficients of Sagan and Wilson and for the numbers of packed centralizer words. Their Conjecture 7.3(d) therefore fails for all sufficiently large $`n`$. The failure at length ten was proved earlier. The module proves the facts about the plactic monoid that the written proof cites. It uses only the standard axioms.
