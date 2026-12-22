@@ -17563,7 +17563,26 @@ run_cmd do
     `JalanMoshkovitz.projExponent_ge,
     `JalanMoshkovitz.amplification_word_count_ineqs,
     `JalanMoshkovitz.exists_collision_free_assignment,
-    `JalanMoshkovitz.amplification_symmetrize_bias]
+    `JalanMoshkovitz.amplification_symmetrize_bias,
+    `RainbowSevenCycle.scarce_walks_lemma,
+    `RainbowSevenCycle.walk_to_cycle_cleaning,
+    `RainbowSevenCycle.weighted_hajnal_lemma,
+    `RainbowSevenCycle.joint_clique_edge_bound,
+    `RainbowSevenCycle.exists_large_joint_clique,
+    `RainbowSevenCycle.anticomplete_defect_lemma,
+    `RainbowSevenCycle.core_inequality,
+    `RainbowSevenCycle.weighted_walk_theorem,
+    `RainbowSevenCycle.exists_unique_density_param,
+    `RainbowSevenCycle.fiveClique_density_upper,
+    `RainbowSevenCycle.sharp_seven_cycle_density_curve,
+    `RainbowSevenCycle.unified_linear_stability,
+    `RainbowSevenCycle.threshold_linear_stability,
+    `RainbowSevenCycle.threshold_qualitative_stability,
+    `RainbowSevenCycle.threshold_above_compatible_family,
+    `RainbowSevenCycle.threshold_palette_linear_error,
+    `RainbowSevenCycle.exact_odd_cycle_threshold,
+    `RainbowSevenCycle.exact_one_extra_edge_threshold,
+    `RainbowSevenCycle.exact_seven_cycle_one_extra_edge]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
