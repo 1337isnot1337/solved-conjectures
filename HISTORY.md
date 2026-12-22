@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Simon’s Tricomi determinant conjecture
+
+A new Lean module proves [Simon’s conjecture](results/simon-tricomi-wronskian/FORMALIZATION.md) with no assumed hypotheses: for every order and all positive parameters above the staircase, the weighted Tricomi determinant is positive and strictly decreasing on the positive half-line. The derivative identity is proved algebraically for Hankel matrices, without analytic continuation. The entry’s Lean status is now full. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the Erdős 554 partial results
 
 New Lean modules prove the [odd-cycle Ramsey results](results/erdos-554-odd-cycle-ratios/FORMALIZATION.md) with no assumed theorem: the triangle lower bound $`(c\sqrt k/(\log k)^3)^k`$, the vanishing ratio for every fixed odd cycle of length at least seven, and the five-cycle bound $`\sqrt{k!}\exp(O(\sqrt k))`$. The five-cycle ratio remains open. The modules use only the standard axioms.

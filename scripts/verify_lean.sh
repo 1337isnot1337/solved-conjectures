@@ -8720,6 +8720,7 @@ modules=(
   Conjectures.Erdos554OddCycleRatios.Five
   Conjectures.Erdos554OddCycleRatios.Cycle
   Conjectures.Erdos554OddCycleRatios
+  Conjectures.SimonTricomiWronskian
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

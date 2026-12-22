@@ -16998,7 +16998,16 @@ run_cmd do
     `Erdos554OddCycleRatios.oddCycle_ratio_tendsto_zero,
     `Erdos554OddCycleRatios.multicolorRamsey_five_le_prod,
     `Erdos554OddCycleRatios.multicolorRamsey_five_le_factorial,
-    `Erdos554OddCycleRatios.multicolorRamsey_oddCycle_le]
+    `Erdos554OddCycleRatios.multicolorRamsey_oddCycle_le,
+    `SimonTricomiWronskian.simon_tricomi_conjecture,
+    `SimonTricomiWronskian.aboveStaircase_iff,
+    `SimonTricomiWronskian.simon_tricomi_determinant,
+    `SimonTricomiWronskian.simon_tricomi_logDeriv_lt,
+    `SimonTricomiWronskian.simonDet_derivative_identity,
+    `SimonTricomiWronskian.simonDet_tendsto,
+    `SimonTricomiWronskian.simonRatio_strictAntiOn,
+    `SimonTricomiWronskian.simonRatio_eq_factorial,
+    `SimonTricomiWronskian.simonRatio_tendsto]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
