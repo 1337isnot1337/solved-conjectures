@@ -17024,7 +17024,24 @@ run_cmd do
     `Erdos1192QuadraticEnergy.energy_threshold_iff_cubic,
     `Erdos1192QuadraticEnergy.energy_lower_bound_union,
     `Erdos1192QuadraticEnergy.digit_energy_lower_bound_int,
-    `Erdos1192QuadraticEnergy.digit_energy_lower_bound_zmod]
+    `Erdos1192QuadraticEnergy.digit_energy_lower_bound_zmod,
+    `Erdos301Density.fmax_spec,
+    `Erdos301Density.limsup_fmax_div_eq_Cinf,
+    `Erdos301Density.log_mean_abs_dev_tendsto_zero,
+    `Erdos301Density.sum_pos_dev_le,
+    `Erdos301Density.summable_pos_dev,
+    `Erdos301Density.summable_exceptional,
+    `Erdos301Density.comparison_function,
+    `Erdos301Density.sum_abs_sub_Bfun_le,
+    `Erdos301Density.summable_abs_sub_Bfun,
+    `Erdos301Density.avoidsDilates_hereditary,
+    `Erdos301Density.unitFree_hereditary,
+    `Erdos301Density.erdos301_limsup,
+    `Erdos301Density.erdos301_log_mean,
+    `Erdos301Density.erdos301_summable_exceptional,
+    `Erdos301Density.erdos301_sum_pos_dev_le,
+    `Erdos301Density.erdos301_comparison_function,
+    `Erdos301Density.erdos301_sum_abs_sub_Bfun_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
