@@ -56,14 +56,7 @@ It follows from the first theorem and two equalities, `FD_eq_countD` for $`k\ge1
 The Lean proof uses the rate functions of PROOF.md, but reaches them without a local limit theorem.
 
 1. A partition with largest part $`L`$ is a vector of multiplicities $`p_1,\dots,p_L`$, and its perimeter plus one is $`\sum_i(p_i+1)`$. `V mark r L j` is the sum of $`r^{\sum_i(p_i+1)}`$ over all vectors of length $`L`$ with $`j`$ marked entries. Splitting off the last entry gives the recurrences `V_succ_zero` and `V_succ_succ`.
-2. Let $`F`$ be $`F_D`$ or $`F_O`$ from PROOF.md, equations (2) and (4), and let $`0\lt r\lt1`$ with $`S(r)\lt1`$ or $`g(r)\lt1`$ respectively. If $`N_j(n)`$ is the corresponding count, then for all $`n`$ and $`j`$
-
-   ```math
-   N_j(n)\,r^{n+1}\le C(n+1)F(r)^j,\qquad
-   r^2F(r)^j\le\sum_{m\ge0}N_j(m)\,r^{m+1},
-   ```
-
-   where $`C`$ depends only on $`k`$ and $`r`$, and the second bound holds whenever the series converges. These are `upper_D`, `upper_O`, `lower_D` and `lower_O`.
+2. Let $`F`$ be $`F_D`$ or $`F_O`$ from PROOF.md, equations (2) and (4), and let $`0\lt r\lt1`$ with $`S(r)\lt1`$ or $`g(r)\lt1`$ respectively. If $`N_j(n)`$ is the corresponding count, then for all $`n`$ and $`j`$ we have $`N_j(n)\,r^{n+1}\le C(n+1)F(r)^j`$ and $`r^2F(r)^j\le\sum_{m\ge0}N_j(m)\,r^{m+1}`$. Here $`C`$ depends only on $`k`$ and $`r`$, and the second bound holds whenever the series converges. These are `upper_D`, `upper_O`, `lower_D` and `lower_O`.
 3. For $`j\ge1`$ the counts are nondecreasing in $`n`$, because one can add a copy of the smallest marked part (`cnt_mono`).
 4. `Growth.tendsto_log` turns these facts into the growth rate. Let $`\rho`$ be the saddle point for the density $`x`$. At a point $`r`$ slightly below $`\rho`$, the bounds at $`\rho`$ and at a point below $`r`$ show that perimeters above $`n`$, and perimeters well below $`n`$, contribute a negligible part of the series. By step 3 the remaining terms are controlled by the count at $`n`$ itself.
 5. `exists_rate_FD` and `exists_rate_FO` give equations (11) and (15): for $`0\lt x\lt1/(k+1)`$ the limit of $`\frac1n\log\mathrm{FD}_{\lfloor xn\rfloor,k}(n)`$ exists, and likewise for $`\mathrm{FO}`$. Each limit is continuous in $`x`$, increases strictly up to $`x=2^{-k-1}`$ or $`x=1/(4k)`$ respectively, equals $`\log2`$ there, and decreases strictly afterwards.
