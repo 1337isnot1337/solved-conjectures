@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of attainment for the Ćurgus–Mascioni root-matching distance
+
+A new Lean module proves all four parts of the [answer to the question of Ćurgus and Mascioni](results/curgus-mascioni-frechet/FORMALIZATION.md) with no assumed theorem. For every differential operator with constant coefficients and nonzero constant term, the largest root-matching distance over polynomials of bounded degree is attained. The limit at infinite root diameter is the optimum in lower degree. The quadratic example of nonuniqueness and the value and extremizers of the cubic example are proved too. The module uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
