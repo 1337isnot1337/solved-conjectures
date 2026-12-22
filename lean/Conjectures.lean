@@ -2617,6 +2617,8 @@ import Conjectures.Erdos120Sumsets
 import Conjectures.LimitShapeMain
 import Conjectures.BukhRate
 import Conjectures.Asides.Xkcd2529
+import Conjectures.JalanMoshkovitzAbelianBias
+import Conjectures.RainbowSevenCycle
 import Conjectures.EGHFourConfiguration
 import Conjectures.SaganSwansonNormality
 import Conjectures.McCreaSingleCrossover

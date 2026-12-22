@@ -9520,6 +9520,47 @@ modules=(
   Conjectures.Asides.Xkcd2529Economy
   Conjectures.Asides.Xkcd2529Queries
   Conjectures.Asides.Xkcd2529
+  Conjectures.JalanMoshkovitzCore
+  Conjectures.JalanMoshkovitzScalar
+  Conjectures.JalanMoshkovitzMargulis
+  Conjectures.JalanMoshkovitzLossless
+  Conjectures.JalanMoshkovitzEncoder
+  Conjectures.JalanMoshkovitzGroups
+  Conjectures.JalanMoshkovitzConstantBias
+  Conjectures.JalanMoshkovitzEnumeration
+  Conjectures.JalanMoshkovitzLayers
+  Conjectures.JalanMoshkovitzRegisters
+  Conjectures.JalanMoshkovitzAmplification
+  Conjectures.JalanMoshkovitzAbelianBias
+  Conjectures.RainbowSevenCycleDefs
+  Conjectures.RainbowSevenCycleCombinatorics
+  Conjectures.RainbowSevenCycleSpectralLimit
+  Conjectures.RainbowSevenCycleCleaning
+  Conjectures.RainbowSevenCycleJointClique
+  Conjectures.RainbowSevenCycleWalkClocks
+  Conjectures.RainbowSevenCycleWalkCore
+  Conjectures.RainbowSevenCycleCutVertex
+  Conjectures.RainbowSevenCycleFiveClique
+  Conjectures.RainbowSevenCycleDensity
+  Conjectures.RainbowSevenCycleStabHelpers
+  Conjectures.RainbowSevenCycleStabBipFam
+  Conjectures.RainbowSevenCycleBipartite
+  Conjectures.RainbowSevenCycleStabVar
+  Conjectures.RainbowSevenCycleQualStab
+  Conjectures.RainbowSevenCycleStabCorePaths
+  Conjectures.RainbowSevenCycleStabPaths
+  Conjectures.RainbowSevenCycleStabCharge
+  Conjectures.RainbowSevenCycleStabCore
+  Conjectures.RainbowSevenCycleLinearStab
+  Conjectures.RainbowSevenCycleExactHelpers
+  Conjectures.RainbowSevenCycleExactSetup
+  Conjectures.RainbowSevenCycleExactLabel
+  Conjectures.RainbowSevenCycleExactRemoval
+  Conjectures.RainbowSevenCycleExactBoundAux
+  Conjectures.RainbowSevenCycleExactBoundParts
+  Conjectures.RainbowSevenCycleExactBound
+  Conjectures.RainbowSevenCycleExactCrossing
+  Conjectures.RainbowSevenCycle
   Conjectures.EGHFourConfiguration
   Conjectures.SaganSwansonNormality
   Conjectures.McCreaSingleCrossover

@@ -536,7 +536,7 @@ The Lean module [`AFKKSamplingConsequences.lean`](../lean/Conjectures/AFKKSampli
 
 ## Rainbow seven-cycle densities and exact odd-cycle thresholds
 
-Run `python3 results/rainbow-seven-cycle/check.py` to check the five-clique formula, enumerate small weighted graphs, compare block capacities, test neighborhood counts and search for simple cycles through prescribed edge pairs. See the [exact theorem](../results/rainbow-seven-cycle/EXACT.md), [density theorem](../results/rainbow-seven-cycle/WALKS.md), [stability proof](../results/rainbow-seven-cycle/PROOF.md), [spectral cleaning](../results/rainbow-seven-cycle/CLEANING.md) and [self-review](../results/rainbow-seven-cycle/REVIEW.md) for the universal claims and dependencies.
+Run `python3 results/rainbow-seven-cycle/check.py` to check the five-clique formula, enumerate small weighted graphs, compare block capacities, test neighborhood counts and search for simple cycles through prescribed edge pairs. The [Lean modules](../lean/Conjectures/RainbowSevenCycle.lean) prove Questions 1–5 and the exact odd-cycle threshold and extremal characterization unconditionally without using Szemerédi’s regularity lemma; see the [formalization scope](../results/rainbow-seven-cycle/FORMALIZATION.md), [exact theorem](../results/rainbow-seven-cycle/EXACT.md), [density theorem](../results/rainbow-seven-cycle/WALKS.md), [stability proof](../results/rainbow-seven-cycle/PROOF.md), [spectral cleaning](../results/rainbow-seven-cycle/CLEANING.md) and [self-review](../results/rainbow-seven-cycle/REVIEW.md).
 
 ## Liu–Mubayi’s conjecture on jumps below 4/9
 
@@ -3536,7 +3536,7 @@ Run `python3 results/circular-index-upper-half-delta-3-mod-4/verify.py` with ass
 
 ## Jalan–Moshkovitz’s constant-bias problem
 
-Run `python3 -I -O -B results/jalan-moshkovitz-abelian-bias/check_construction.py` to test the scalar lists, mixed-radix phases, group coordinates, quotient packing and local expansion estimates. Run `python3 -I -O -B results/jalan-moshkovitz-abelian-bias/check_walk.py` to check the schedule, register images, trace identities, word recovery and collision conditions. These are finite tests. See the [construction](../results/jalan-moshkovitz-abelian-bias/construction.md), [amplification proof](../results/jalan-moshkovitz-abelian-bias/amplification.md) and [author audit](../results/jalan-moshkovitz-abelian-bias/REVIEW.md).
+Run `python3 -I -O -B results/jalan-moshkovitz-abelian-bias/check_construction.py` to test the scalar lists, mixed-radix phases, group coordinates, quotient packing and local expansion estimates. Run `python3 -I -O -B results/jalan-moshkovitz-abelian-bias/check_walk.py` to check the schedule, register images, trace identities, word recovery and collision conditions. These are finite tests. The [Lean modules](../lean/Conjectures/JalanMoshkovitzAbelianBias.lean) prove the constant-bias existence theorem, the $`G^n`$ corollary, the generating property and the logarithmic lower bound unconditionally, plus selected amplification lemmas; see the [formalization scope](../results/jalan-moshkovitz-abelian-bias/FORMALIZATION.md), [construction](../results/jalan-moshkovitz-abelian-bias/construction.md), [amplification proof](../results/jalan-moshkovitz-abelian-bias/amplification.md) and [author audit](../results/jalan-moshkovitz-abelian-bias/REVIEW.md).
 
 ## Expanding generators for arbitrary permutation groups
 
