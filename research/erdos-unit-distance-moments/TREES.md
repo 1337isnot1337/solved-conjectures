@@ -50,7 +50,7 @@ Inside the neighbourhood of $P$ the second rule excludes at most two candidates 
 
 The tree is induced. Moreover, **every** common neighbour of any three distinct vertices of the tree belongs to the tree. Indeed, when the last of the three was placed, the only possible such neighbour was its parent by the third rule.
 
-Independently mark each vertex of the augmented graph as a seed with probability $p=Cq^{-3/2}$, where $C=576$. Given the seeds let $Z$ be the probability over the embedding that all the leaves are seeds. On $Z>0$, activation from the seeds reaches $v$ within $h$ rounds. With $R$ the number of common leaf images of two independent embeddings at $v$,
+Independently of the two embeddings and of all other seed choices, make each vertex of the augmented graph a seed with probability $p=Cq^{-3/2}$, where $C=576$. Given the seeds let $Z$ be the probability over the embedding that all the leaves are seeds. On $Z>0$, activation from the seeds reaches $v$ within $h$ rounds. With $R$ the number of common leaf images of two independent embeddings at $v$,
 
 ```math
  \mathbb E Z=p^M,\qquad
@@ -109,7 +109,7 @@ For all sufficiently large $q$ the number of lists for a given $t$ is at most $`
 * For $t\le3$ and $\eta=0$, nonempty selection forces $t\ge1$. Otherwise every internal position has zero or three marked children and any selected leaf forces marks all the way to the root. The contribution here is $O(q^{-7/16})$.
 * For $t\le3$ and $\eta=1$, start at a marked child of the root and follow all marked children downwards. Each internal position reached has two or three marked children. At most $t$ levels contain any branching into two. Thus $r\ge 3^{h-1}(2/3)^t>M/12$ and $2^{-r}\le q^{-5}$. This covers even the case of complete overlap.
 
-This proves $`\Pr(Z=0)\le \mathrm{Var}(Z)/(\mathbb E Z)^2=O(q^{-1/4})`$. Repeat the seed experiment six times independently and take the union. Add as seeds all vertices of $U$ failing in all six experiments. The expected number of seeds in $U$, including those additions, is $O(sq^{-3/2})$. Choose a realisation attaining at most that bound.
+This proves $`\Pr(Z=0)\le \mathrm{Var}(Z)/(\mathbb E Z)^2=O(q^{-1/4})`$. Repeat the seed experiment six times independently and take the union. Add as seeds all vertices of $U$ failing in all six experiments. The expected number of seeds in $U$, including those additions, is $O(sq^{-3/2})$. Choose a realisation attaining at most that bound. Use the union, including the additions, from the start of this stage.
 
 Discard all seeds outside $U$. In the original graph every vertex of $B$ is active after one real round. Every vertex of $U\setminus B$ has only real neighbours in the augmented graph. By induction, all real activations in that graph are reproduced in the original one with at most one round of delay. This proves the lemma.
 
