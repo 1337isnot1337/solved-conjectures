@@ -269,7 +269,7 @@ Lean proves the marked counting recurrence and its bijection with actual parking
 
 ## Ferreira–Simon’s diagonal Mittag–Leffler conjecture
 
-Lean proves strict monotonicity of the explicit Pollard density integral and checks termwise differentiation of the Mittag–Leffler series. The diagonal inequality follows under the local Pollard representation hypothesis. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
+Lean proves the diagonal inequality on the whole unit interval with no assumed theorem. It also proves Pollard’s integral formula and both endpoint limits. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
 
 ## Revised Tan–Zhou conjecture
 

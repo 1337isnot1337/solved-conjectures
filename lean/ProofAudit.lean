@@ -17539,7 +17539,18 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `FerreiraSimonPollard.diagonal_strictMono,
+    `FerreiraSimonPollard.strict_increase,
+    `FerreiraSimonPollard.pollard_formula,
+    `FerreiraSimonPollard.pollardRepresentation,
+    `FerreiraSimonPollard.diagonal_tendsto_zero,
+    `FerreiraSimonPollard.diagonal_tendsto_exp_neg_one,
+    `FerreiraSimonPollard.integral_density_mul_inv,
+    `FerreiraSimonPollard.integral_density,
+    `FerreiraSimonPollard.eq_zero_of_laplace_eq_zero,
+    `FerreiraSimonPollard.diagonal_eq_densityIntegral,
+    `FerreiraSimonPollard.continuous_mittagLeffler_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

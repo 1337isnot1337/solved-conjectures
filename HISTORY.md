@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the diagonal Mittag–Leffler conjecture
+
+A new Lean module proves [Ferreira and Simon’s diagonal conjecture](results/ferreira-simon-diagonal/FORMALIZATION.md) with no assumed theorem. The value $`E_{a,a}(-1)`$ of the Mittag–Leffler function is strictly increasing in $`a`$ on $`(0,1)`$. The module proves Pollard’s integral formula, which the earlier module assumed, and the limits $`0`$ and $`1/e`$ at the ends of the interval. It uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
