@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the dimension-free Bapat–Gurvits stability bound
+
+New Lean modules prove the [stability bound for mixed discriminants](results/bapat-gurvits-stability/FORMALIZATION.md) with constant 1/50 in every dimension at least two, with no assumed theorem. This answers Eriksson’s question. The permanent bound for doubly stochastic matrices is proved too. The written proof quotes a theorem on ternary determinantal representations. The Lean proof replaces it by a convexity statement for the roots of stable forms. The more general bound for balanced real stable polynomials is not formalized. The modules use only the standard axioms.
+
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 
 [FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the next 27 formalizations with Claude Opus 5.6. They complete 25 entries. The Erdős–Galvin–Hajnal independence result and Weetman’s finiteness conjecture remain partially formalized.

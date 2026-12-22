@@ -35,4 +35,6 @@ This result answers the full mixed-discriminant question. The diagonal specializ
 
 The proof was developed by OpenAI Codex in Cinna Davis’s [solved-conjectures project](https://github.com/1337isnot1337/solved-conjectures) during research on Lih–Wang. The question is due to Lluis Eriksson. The [audit](AUDIT.md) identifies the earlier theorems and the limitations of the priority search.
 
-**Verification.** Written proof with author checks. There has been no independent review and no Lean formalization. Run `python3 check_stability.py` in this directory for exact checks of the identities and examples. These checks play no role in the proof.
+**Verification.** Written proof with author checks. There has been no independent review of the written proof. Run `python3 check_stability.py` in this directory for exact checks of the identities and examples. These checks play no role in the proof.
+
+**Lean status:** full. [`BapatGurvitsStability.lean`](../../lean/Conjectures/BapatGurvitsStability.lean) and its submodules prove the mixed-discriminant bound and the permanent bound with no assumed theorem, by a route that avoids ternary determinantal representations. The more general bound for balanced real stable polynomials is not formalized. See the [formalization scope](FORMALIZATION.md).
