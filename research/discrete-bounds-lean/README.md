@@ -8,6 +8,10 @@ These are partial Lean proofs on the research branch. The [tracking note](https:
 * [Rainbow cycles](Conjectures/RainbowSevenCycle.lean) bounds a compatible edge family by the palette size, transports compatibility to a larger graph and excludes crossing a cut vertex in a simple cycle. The extremal estimates in [the four questions](https://github.com/1337isnot1337/solved-conjectures/issues/1470) require more.
 * [Arbitrary girth](Conjectures/BermondBollobasAllGirthsPolys.lean) gives the degree and leading coefficient of the walk polynomials, a range estimate from tree sphere sizes, and truncated logarithmic energy inequalities. These are additional ingredients for [the fixed-degree cage problem](https://github.com/1337isnot1337/solved-conjectures/issues/1543). The full spectral argument is still missing.
 
+[Cyclic indexing](Conjectures/RainbowExtrema.lean) gives a second description of rainbow cycles with indices modulo the cycle length. It proves the palette bound and defines the extremal functions. [Charge and variance](Conjectures/RainbowCombinatorics.lean) proves a lower bound on the edge weight after reweighting by degree. It holds for every real parameter. The four-set estimate assumes the four label implications. [Walk estimates](Conjectures/RainbowWalks.lean) constructs a common closed walk of length seven under the clique hypotheses. A step is still needed to obtain a simple cycle.
+
+[The spectral estimates](Conjectures/CageSpectrum.lean) pair adjacency and error eigenvalues in the four girth and diameter settings. They also cover the trigonometric identity for the walk polynomials, the lower bound outside the spectral band and monotonicity of the Kesten–McKay density as a function of the squared argument. The product estimate assumes a lower bound on the product. The counting argument assumes equal fiber sizes. The graph-sequence argument for [the cage question](https://github.com/1337isnot1337/solved-conjectures/issues/1543) still needs these hypotheses established in context.
+
 ## Density bounds
 
 * [Density Folkman numbers](Conjectures/FolkmanDensity.lean) converts a uniform bound on hitting maximum independent sets into a graph on at most $`B r^3 k (\log(2k))^B`$ vertices. The hypothesis `UniformHittingSpec` is the missing input to that result. The file also proves the vertex lower bound and estimates for balanced clique blow-ups and the relay construction. See [the hitting-set problem](https://github.com/1337isnot1337/solved-conjectures/issues/1631).
@@ -17,6 +21,8 @@ These are partial Lean proofs on the research branch. The [tracking note](https:
 ## Expanding sets
 
 [Permutation groups](Conjectures/PermutationGroupExpanders.lean) connects bias to generation and proves the normal extension step, the estimate for skipping identities, and a two-sided estimate for adjoining inverses. The recurrence gives $`T(n)\le 2CBn`$ for $`n\ge1`$ when $`2^a\ge 2C`$. A nonterminal step must have positive child size at most $`n/2^a`$. No estimate on $`T(0)`$ is assumed. This proves part of [the analysis](https://github.com/1337isnot1337/solved-conjectures/issues/1639). A full construction of the generating lists is still needed.
+
+[The abelian bias lemmas](Conjectures/JalanMoshkovitzBiasCore.lean) give a phase triangle inequality, a disjoint-pair selection argument, a symmetrization bound, the crowded-incidence inequality and a lower bound for even walk polynomials. The list balancing and register schedule lemmas are partial steps toward [the construction](https://github.com/1337isnot1337/solved-conjectures/issues/1599).
 
 ## A planar distance estimate
 
