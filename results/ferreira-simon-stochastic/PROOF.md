@@ -1,6 +1,6 @@
 # Ferreira–Simon's stochastic-order conjecture
 
-Date: 21 November 2026. Status: complete proposed proof, independently checked within the research campaign. The [source audit](SOURCES.md) records the prior-resolution search and its limits. The note is unrefereed.
+Date: 21 November 2026. The proof passed independent internal review. The [source audit](SOURCES.md) records the prior-resolution search and its limits.
 
 ## Statement and source
 

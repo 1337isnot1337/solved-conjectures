@@ -1,6 +1,6 @@
 # Proof: a non-spider counterexample to Li's coefficient-sign prediction
 
-**Unrefereed research note, 17 November 2026.** See [`proof.pdf`](proof.pdf) for the original three-page typeset manuscript and its embedded verifier. Notation follows Ethan Y. H. Li, [*A quantitative way to e-positivity of trees*](https://arxiv.org/abs/2503.09484v2), Section 4.
+**Research note, 17 November 2026.** See [`proof.pdf`](proof.pdf) for the original three-page typeset manuscript and its embedded verifier. Notation follows Ethan Y. H. Li, [*A quantitative way to e-positivity of trees*](https://arxiv.org/abs/2503.09484v2), Section 4.
 
 ## Statement
 

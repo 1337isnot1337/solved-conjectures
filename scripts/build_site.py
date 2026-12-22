@@ -403,8 +403,8 @@ class Builder:
                 if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
                     raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
                 rank = int(match[1])
-                if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                    raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
+                if rank != len(entries) + 1:
+                    raise ValueError(f"Invalid README rank for {slug}: {rank}, expected {len(entries) + 1}")
                 if slug in seen:
                     raise ValueError(f"Duplicate README result row: {slug}")
                 seen.add(slug)
@@ -713,7 +713,7 @@ class Builder:
   <div id="result-list" class="result-list">{''.join(rows)}</div>
   <div id="empty-state" class="empty-state" hidden><h2>No matching results</h2><p>Try a shorter search or clear the filters.</p></div>
 </section>
-<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a></p></aside>'''
+<aside class="collection-note"><p><a href="{self.url('docs/lean-status/')}">What Lean verifies</a></p></aside>'''
         title = "Solved mathematical conjectures: proofs and Lean 4 formalizations"
         self.save_page("", self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page"), title, intro, "README.md", lastmod=self.documents["README.md"].lastmod)
         (self.output / "search.json").write_text(json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n")

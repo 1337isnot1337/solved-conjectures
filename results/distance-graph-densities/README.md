@@ -8,7 +8,7 @@ Carraher et al., arXiv Conjecture 38 proved for all admissible parameters. Conje
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

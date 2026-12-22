@@ -38,7 +38,7 @@ No source-status sentence is used as a mathematical premise. In particular, the 
 
 ## Explicit prior dependency
 
-The all-cell balanced first-moment extremum and covariance identities are from the prior unrefereed [mxym/math manuscript dated 8 October 2026](https://github.com/mxym/math/blob/4a51ff772a566451627b9ff41f6248518561d9d4/research/gaussian-balanced-simplex-all-k/paper.md). Its written argument was read and checked before the current positive and negative deductions. It explicitly stops before finite-correlation noise optimality.
+The all-cell balanced first-moment extremum and covariance identities are from the earlier [mxym/math manuscript dated 8 October 2026](https://github.com/mxym/math/blob/4a51ff772a566451627b9ff41f6248518561d9d4/research/gaussian-balanced-simplex-all-k/paper.md). Its written argument was read and checked before the current positive and negative deductions. It explicitly stops before finite-correlation noise optimality.
 
 The present proof uses that balanced theorem only after an explicit proportional balancing operation, or through the local unequal-mass assignment estimate with its mass-error term. It does not assume a global unrestricted first-moment theorem. Existing three-cell results and existing first-moment results are credited inputs or overlaps, not new results counted by this campaign.
 

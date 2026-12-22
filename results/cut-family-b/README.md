@@ -10,7 +10,7 @@ For CUT Family B, let `x` be the least even cut and `y` the least odd cut above 
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

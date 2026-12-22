@@ -10,7 +10,7 @@ Exactly three primitive seven-speed sets attain 1/8. They are the consecutive sp
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

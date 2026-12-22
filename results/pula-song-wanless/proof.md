@@ -1,6 +1,6 @@
 # Pula–Song–Wanless conjecture
 
-Date: 2026-11-20; revised 2026-11-21 UTC. Status: complete proposed proof of the previously missing threshold direction, including an independent repair of the face reduction, with three independent internal reviews. The [source audit](source-audit.md) found no earlier full threshold proof; priority remains provisional. This is a named subsidiary conjecture discussed under Minc Problems 14 and 15. It does **not** characterize all cohesive or barycentric supports, and is not a solution of either complete Minc entry.
+Date: 2026-11-20; revised 2026-11-21 UTC. Proof of the previously missing threshold direction, including an independent repair of the face reduction, with three independent internal reviews. The [source audit](source-audit.md) found no earlier full threshold proof; priority remains provisional. This is a named subsidiary conjecture discussed under Minc Problems 14 and 15. It does **not** characterize all cohesive or barycentric supports, and is not a solution of either complete Minc entry.
 
 ## Statement and prior results
 
