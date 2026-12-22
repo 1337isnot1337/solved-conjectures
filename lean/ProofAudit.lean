@@ -17092,7 +17092,17 @@ run_cmd do
     `Erdos404FactorialSums.subset_sums_cover,
     `Erdos404FactorialSums.fixed_start_witness,
     `Erdos404FactorialSums.fixed_start,
-    `Erdos404FactorialSums.f_one_gt_pow]
+    `Erdos404FactorialSums.f_one_gt_pow,
+    `TrifferenceFourthMoment.weighted_fourth_moment,
+    `TrifferenceFourthMoment.card_incident_le,
+    `TrifferenceFourthMoment.sum_norm_pairSum_sq_le,
+    `TrifferenceFourthMoment.signed_triple_bound,
+    `TrifferenceFourthMoment.offDiagonal_bound,
+    `TrifferenceFourthMoment.tilted_offDiagonal_bound,
+    `TrifferenceFourthMoment.incidence_matching_example,
+    `TrifferenceFourthMoment.incidence_base_two_optimal,
+    `TrifferenceFourthMoment.weighted_fourth_moment_length,
+    `TrifferenceFourthMoment.signed_triple_bound_length]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

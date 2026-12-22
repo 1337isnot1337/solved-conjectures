@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the weighted fourth moment for trifferent codes
+
+A new Lean module proves the [weighted fourth-moment estimate](results/trifference/FORMALIZATION.md) for trifferent codes with no assumed theorem, together with the bounds on the signed triple sum and the off-diagonal polynomial. The entry’s Lean status is now full for this partial result. No new rate bound follows, and the growth rate remains open. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the fixed-start bound for factorial sums
 
 New Lean modules prove the [fixed-start theorem for Erdős problem 404](results/erdos-404-factorial-sums/FORMALIZATION.md) with no assumed theorem. For large primes $`p`$ and every first term up to $`p/2`$, some sum of distinct factorials has $`p`$-adic valuation larger than any fixed power of $`p`$. The density theorem for varying starts is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
