@@ -32,6 +32,8 @@ In particular, for an absolute $c>0$,
 
 Thus the exponent loses $n+o(n)$ from the count. This determines the leading term of the loss even though we do not know the leading term of the count as an elementary function of $n$.
 
+[Theorem 4](ANCHORS.md) improves the error to $O(n^2/F(n))$ by choosing an order in two-round stages. It reuses the integration argument below.
+
 ## Why two contacts save one power
 
 First we prove (3) with the upper limit in place of the limit. The lower inequality is the annulus estimate in [Theorem 2](MOMENTS.md#a-scale-using-one-fixed-interaction). For the upper one, fix $r,q$ and abbreviate $F=F(n)$ and $E=r+3n/(q+1)$.

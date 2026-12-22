@@ -24,10 +24,16 @@ At zero squared distance the factor is zero. The [limit exists and is rational](
 
 as $n$ grows. In particular, adding $n$ to the integral exponent recovers the maximum up to sublinear error. The key estimate integrates over two distances at a time. Their Jacobian accounts for the loss when the two circles approach tangency.
 
+## How many positions determine the rest?
+
+Suppose we know which pairs have unit distance. Three known neighbours determine a fourth point as the centre of their circle. The [anchor argument](ANCHORS.md) shows that for any graph attaining $F(n)$ one can start with $O(n^2/F(n))$ known points and recover every other point by this rule.
+
+The order of recovery also controls the algebra needed. Arbitrarily close to each extremal configuration there are configurations with the same unit pairs and all coordinates in **one number field** of degree at most $\exp(O(n^2/F(n)))$. This bound is subexponential in $n$. The argument gives the sharper error $n+g(n)-F(n)=O(n^2/F(n))$ for the integral as well.
+
 ## Scope and checks
 
 The growth of the integral exponent as a function of $n$ is still unknown. These results leave the classical gap between upper and lower growth bounds open. We make no claim that the formulas settle the intended estimation problem.
 
-OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py) and [geometric checks](verify_jacobian.py) on small examples.
+OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py) and [anchor checks](verify_anchors.py) on small examples.
 
 If you use these formulas, please cite OpenAI Codex and Cinna Davis, [the result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-unit-distance-moments) and [the project](https://itsdavis.com/).

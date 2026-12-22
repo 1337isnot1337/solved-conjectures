@@ -4,7 +4,7 @@ Earlier checkpoints are kept on separate pages: [part 1](lean-checkpoints-1.md),
 
 ## Erdős’s planar unit-distance problem
 
-The [polynomial moment formula and Gaussian integral estimate](../results/erdos-unit-distance-moments/) have independently reviewed written proofs and no Lean formalization. The [example checks](verification.md#erdőss-planar-unit-distance-problem) cover finite algebraic and geometric calculations.
+The [moment formula, Gaussian estimate and anchor theorem](../results/erdos-unit-distance-moments/) have independently reviewed written proofs and no Lean formalization. The [example checks](verification.md#erdőss-planar-unit-distance-problem) cover finite algebraic and geometric calculations.
 
 ## Binary symmetric channel reliability
 

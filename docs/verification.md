@@ -13,14 +13,15 @@ also tests the combined imports and required declarations.
 
 ## Erdős’s planar unit-distance problem
 
-The [unit-distance proofs](../results/erdos-unit-distance-moments/) are written arguments. In a Python 3.12 environment with SymPy installed, run both scripts with assertions enabled. The workflow uses SymPy 1.14.0.
+The [unit-distance proofs](../results/erdos-unit-distance-moments/) are written arguments. In a Python 3.12 environment with SymPy installed, run all three scripts with assertions enabled. The workflow uses SymPy 1.14.0.
 
 ```sh
 python3 -I -B results/erdos-unit-distance-moments/verify_moments.py
 python3 -I -B results/erdos-unit-distance-moments/verify_jacobian.py
+python3 -I -B results/erdos-unit-distance-moments/verify_anchors.py
 ```
 
-The first checks four determinants, six integrations and 256 ordered samples including collisions. The second checks the two-circle change of variables, 5,040 orders of seven points and 256 lattice displacements. Neither proves the limiting estimate or evaluates the full moment formula.
+The first checks four determinants, six integrations and 256 ordered samples including collisions. The second checks the two-circle change of variables, 5,040 orders of seven points and 256 lattice displacements. The third checks 1,680 pairs of circles, 438 centre reconstructions and four weighted multiplication matrices. These examples do not evaluate the full moment formula or prove the general assertions.
 
 ## Binary symmetric channel reliability
 

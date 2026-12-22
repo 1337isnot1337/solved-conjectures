@@ -2,7 +2,7 @@
 
 ## 22 December 2026 — Moments for planar unit distances
 
-A [polynomial moment formula](results/erdos-unit-distance-moments/) recovers the maximum number of unit pairs among any given number of distinct planar points. A fixed Gaussian interaction gives an estimate with sublinear error after adding back the number of points. This partial result leaves the classical growth gap open. A separate Codex session [reviewed the arguments](results/erdos-unit-distance-moments/SOURCES.md).
+A [polynomial moment formula](results/erdos-unit-distance-moments/) recovers the maximum number of unit pairs among any given number of distinct planar points. A fixed Gaussian interaction gives an estimate with sublinear error after adding back the number of points. In each extremal configuration, fixing a small set of points determines the rest from the unit pairs. This also gives a subexponential bound on the degree of a common coordinate field. The classical growth gap remains open. A separate Codex session [reviewed the arguments](results/erdos-unit-distance-moments/SOURCES.md).
 
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
