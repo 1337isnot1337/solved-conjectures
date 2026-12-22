@@ -3251,7 +3251,7 @@ Run `python3 results/pantone-bona-second-smallest-terminal/verify.py` for exact 
 
 ## Bétermin FCC/BCC cold spots
 
-The [all-scale proof](../results/betermin-fcc-bcc-cold-spots/PROOF.md) uses parity projection, Jacobi products and a strict concavity argument. The proof does not depend on numerical testing. Run `python3 results/betermin-fcc-bcc-cold-spots/verify.py` for finite Gaussian comparisons and exact rational distance checks, including the corrected BCC representative.
+The Lean module [`BeterminColdSpots.lean`](../lean/Conjectures/BeterminColdSpots.lean) proves the cold-spot theorem for the checkerboard lattices and their duals in every dimension at least three. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/betermin-fcc-bcc-cold-spots/FORMALIZATION.md). The [all-scale proof](../results/betermin-fcc-bcc-cold-spots/PROOF.md) uses parity projection, Jacobi products and a strict concavity argument. The proof does not depend on numerical testing. Run `python3 results/betermin-fcc-bcc-cold-spots/verify.py` for finite Gaussian comparisons and exact rational distance checks, including the corrected BCC representative.
 
 ## Coulangeon–Lazzarini two-shell refutation
 

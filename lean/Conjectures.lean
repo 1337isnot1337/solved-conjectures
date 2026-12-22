@@ -2627,3 +2627,4 @@ import Conjectures.ErdosReciprocalGrowthDivisorBound
 import Conjectures.Erdos1188MartinsUpperBound
 import Conjectures.AbreuBrondaniEqualityCase
 import Conjectures.JeffriesHypertournamentsPolynomial
+import Conjectures.BeterminColdSpots

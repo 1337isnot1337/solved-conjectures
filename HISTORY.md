@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the FCC/BCC cold-spot theorem
+
+A new Lean module proves the [cold-spot theorem](results/betermin-fcc-bcc-cold-spots/FORMALIZATION.md) for the checkerboard lattices $`D_n`$ and their duals in every dimension $`n\ge3`$: at every positive Gaussian scale the minimizing translations are exactly the deep holes, and both are listed explicitly. In dimension three these are the FCC and BCC lattices of Bétermin’s conjecture. The case of $`D_n`$ with $`n\ge4`$ was proved earlier by Yu Li and Qihang Wang ([doi:10.5281/zenodo.23567522](https://doi.org/10.5281/zenodo.23567522)). The module uses only the standard axioms and no assumed theorem.
+
 ## 22 December 2026 — Lean proof of the polynomial face bound for hypertournament dice
 
 A new Lean module proves the polynomial face bound of the [hypertournament dice theorem](results/jeffries-hypertournaments/FORMALIZATION.md). For fixed $`r`$, dice with $`O_r(n^r)`$ faces realize any prescribed weak orders of win counts on every group of two to $`r`$ players. The number of faces does not depend on the prescription. Together with the earlier module, which proves the count $`g(r)\cdot n!`$, both face counts of the written theorem are now verified. The module uses only the standard axioms and no assumed theorem.

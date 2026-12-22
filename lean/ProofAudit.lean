@@ -17632,7 +17632,18 @@ run_cmd do
     `JeffriesHypertournamentsPolynomial.sum_coeff,
     `JeffriesHypertournamentsPolynomial.monomial_symm,
     `JeffriesHypertournamentsPolynomial.auxVal_bijective,
-    `JeffriesHypertournamentsPolynomial.faces_le]
+    `JeffriesHypertournamentsPolynomial.faces_le,
+    `BeterminColdSpots.universal_cold_spots,
+    `BeterminColdSpots.coldSpot_dualCheckerboard_even,
+    `BeterminColdSpots.coldSpot_dualCheckerboard_odd,
+    `BeterminColdSpots.coldSpot_checkerboard_three,
+    `BeterminColdSpots.coldSpot_checkerboard_four,
+    `BeterminColdSpots.coldSpot_checkerboard_ge_five,
+    `BeterminColdSpots.deepHole_checkerboard_iff,
+    `BeterminColdSpots.deepHole_dualCheckerboard_iff,
+    `BeterminColdSpots.mem_dualCheckerboard_iff,
+    `BeterminColdSpots.quartic_identity,
+    `BeterminColdSpots.jacobi_limit]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
