@@ -1,6 +1,6 @@
-import Conjectures.TutteGrowth.Limit
-import Conjectures.TutteGrowth.Net
-import Conjectures.TutteGrowth.Deriv
+import Conjectures.TutteGrowth.Seq.Limit
+import Conjectures.TutteGrowth.Seq.Net
+import Conjectures.TutteGrowth.Seq.Deriv
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus

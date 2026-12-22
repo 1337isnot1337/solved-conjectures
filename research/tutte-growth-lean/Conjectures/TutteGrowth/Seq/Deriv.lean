@@ -1,5 +1,5 @@
-import Conjectures.TutteGrowth.Box
-import Conjectures.TutteGrowth.Fixed
+import Conjectures.TutteGrowth.Seq.Box
+import Conjectures.TutteGrowth.Seq.Fixed
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 

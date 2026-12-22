@@ -1,5 +1,5 @@
 import Conjectures.TutteGrowth.Hull
-import Conjectures.TutteGrowth.Near
+import Conjectures.TutteGrowth.Seq.Near
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.FieldSimp

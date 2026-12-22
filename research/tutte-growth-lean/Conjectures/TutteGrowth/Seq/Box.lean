@@ -1,4 +1,4 @@
-import Conjectures.TutteGrowth.Local
+import Conjectures.TutteGrowth.Seq.Local
 
 /-!
 # Weights in the unit interval

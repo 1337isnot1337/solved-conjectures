@@ -1,5 +1,5 @@
-import Conjectures.TutteGrowth.Fixed
-import Conjectures.TutteGrowth.Local
+import Conjectures.TutteGrowth.Seq.Fixed
+import Conjectures.TutteGrowth.Seq.Local
 import Mathlib.Analysis.SpecificLimits.Basic
 
 /-!

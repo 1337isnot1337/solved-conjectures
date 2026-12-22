@@ -1,4 +1,4 @@
-import Conjectures.TutteGrowth.Box
+import Conjectures.TutteGrowth.Seq.Box
 
 /-!
 # Growth of balls and nets of pins
