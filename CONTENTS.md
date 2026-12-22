@@ -495,7 +495,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | For each fixed $`r\ge3`$, the disjoint union of two Lagrangian-perfect $`r`$-graphs of orders at least $`r`$ is perfect whenever the sum of the orders is sufficiently large. A separate corollary allows any fixed pattern as the smaller constituent. | ⬜ Not formalized | [Splitting proof](results/yan-peng-disjoint-unions/PROOF.md) · [Sources and audit](results/yan-peng-disjoint-unions/AUDIT.md) · [Finite checks](results/yan-peng-disjoint-unions/check.py) |
+| [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | For each fixed $`r\ge3`$, the disjoint union of two Lagrangian-perfect $`r`$-graphs of orders at least $`r`$ is perfect whenever the sum of the orders is sufficiently large. A separate corollary allows any fixed pattern as the smaller constituent. | Complete | [Splitting proof](results/yan-peng-disjoint-unions/PROOF.md) · [Sources and audit](results/yan-peng-disjoint-unions/AUDIT.md) · [Finite checks](results/yan-peng-disjoint-unions/check.py) · [Lean scope](results/yan-peng-disjoint-unions/FORMALIZATION.md) |
 
 ## Lagrangian and Turán densities of linear hypergraphs
 

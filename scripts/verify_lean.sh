@@ -8786,6 +8786,21 @@ modules=(
   Conjectures.Erdos187Cohen.Pert
   Conjectures.Erdos187Cohen.Finite
   Conjectures.Erdos187Cohen
+  Conjectures.YanPengDisjointUnions.Basic
+  Conjectures.YanPengDisjointUnions.Lagrange
+  Conjectures.YanPengDisjointUnions.Expansion
+  Conjectures.YanPengDisjointUnions.Sums
+  Conjectures.YanPengDisjointUnions.Rounding
+  Conjectures.YanPengDisjointUnions.Exchange
+  Conjectures.YanPengDisjointUnions.Estimates
+  Conjectures.YanPengDisjointUnions.Large
+  Conjectures.YanPengDisjointUnions.Comparable
+  Conjectures.YanPengDisjointUnions.Small
+  Conjectures.YanPengDisjointUnions.SmallSplit
+  Conjectures.YanPengDisjointUnions.Splitting
+  Conjectures.YanPengDisjointUnions.Avoid
+  Conjectures.YanPengDisjointUnions.SmallComponent
+  Conjectures.YanPengDisjointUnions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

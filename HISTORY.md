@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Yan–Peng’s disjoint-union conjecture
+
+New Lean modules prove the [disjoint-union theorem for Lagrangian-perfect hypergraphs](results/yan-peng-disjoint-unions/FORMALIZATION.md) with no assumed theorem. The union of two perfect $`r`$-graphs of orders at least $`r`$ is perfect whenever the total order is large in terms of $`r`$. The modules also prove the splitting theorem, the description of equality and the small-component corollary. The entry’s Lean status is now full. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the coloring for Cohen’s question
 
 New Lean modules prove the [negative answer to Cohen’s logarithmic question](results/erdos-187-cohen/FORMALIZATION.md) in Erdős problem 187. One two-coloring of the integers has monochromatic progressions of length $`O(\log d/\log\log d)`$ for every large common difference $`d`$. No external theorem is assumed, and the entry’s Lean status is now full. The optimal rate remains open. The modules use only the standard axioms.
