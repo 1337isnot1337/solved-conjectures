@@ -4,6 +4,14 @@
 
 A new Lean module proves [Conjecture 7.8](results/sagan-swanson-normality/FORMALIZATION.md) of Sagan and Swanson’s paper on $`q`$-Stirling numbers in type B, with no assumed theorem. Let $`n,k\to\infty`$ with $`k/n\to\alpha\in(0,1)`$. The coefficient distributions of $`S[n,k]`$, $`c[n,k]`$, $`S_B[n,k]`$ and $`c_B[n,k]`$, standardized by their own means and standard deviations, converge to the standard normal distribution. The four polynomials are defined by their recurrences. The Lean proof follows the written one, but takes the limit of the moment generating functions. The uniform local limit in the supplement is not formalized. The module uses only the standard axioms.
 
+## 22 December 2026 — Lean proof of the exact rate for forbidden distances
+
+New Lean modules prove the [exact exponential rate](results/bukh-independent-distances/FORMALIZATION.md) for the number of colours that $`k`$ dilates of a compact set of distances can force, in every dimension from two up and with no assumed theorem. Bukh’s question on algebraically independent distances therefore has a complete Lean disproof, with $`m^{-k}`$ colours on a finite set of points. The rigidity theorem is adapted from Plasma AI’s formalization of Erdős problem 173, which extends work of OpenAI. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the criterion for planar limit shapes
+
+New Lean modules prove the [criterion for limit shapes](results/fpp-limit-shapes/FORMALIZATION.md) of planar first-passage percolation with no assumed theorem. A compact convex set occurs for independent, identically distributed edge times exactly when it passes finite rational tests at every precision, for one fixed class. The lists of polygons come from an executable definition, and Lean proves that its search stops. The shape theorem is adapted from the Lean Pool project of Scott Armstrong, Ahmed Bou-Rabee and Justin Leder. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the two-summand theorem for the Erdős similarity problem
 
 A new Lean module proves the [partial result on Erdős 120](results/erdos-120-similarity/FORMALIZATION.md) with no assumed theorem. Suppose $`X`$ contains arbitrarily large finite blocks whose points are not too close together, in the precise sense stated there, and let $`Y`$ be any infinite set of reals. For every $`\eta\gt0`$ one compact subset of $`[0,1]`$ of measure greater than $`1-\eta`$ contains no translate of $`t(X+Y)`$ or $`t(X-Y)`$ for any real $`t\ne0`$. The module also proves both examples, including $`X=\{1/n!:n\ge1\}`$. The similarity problem remains open. The module uses only the standard axioms.

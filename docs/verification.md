@@ -2350,7 +2350,7 @@ Run `python3 results/fractional-general-position-square-grids/verify.py --limit 
 
 ## Bukh’s algebraically independent distance conjecture
 
-The Lean modules [`BukhIndependentDistances`](../lean/Conjectures/BukhIndependentDistances.lean) formalize the finite proof in dimension three and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-independent-distances/FORMALIZATION.md). Run `python3 -I -O -B results/bukh-independent-distances/verify.py` for the sign involutions, a number-field example, height counts and numerical inequalities. The [finite proof in dimension three](../results/bukh-independent-distances/finite.md) is self-contained. The [plane argument](../results/bukh-independent-distances/planar.md), [real-distance transfer](../results/bukh-independent-distances/transfer.md) and [exact exponential rate](../results/bukh-independent-distances/growth.md) are written proofs using the one-parameter rigidity theorem of Plasma AI. See the [author review](../results/bukh-independent-distances/REVIEW.md).
+The Lean modules [`BukhRate`](../lean/Conjectures/BukhRate.lean) prove the exact rate and [`BukhIndependentDistances`](../lean/Conjectures/BukhIndependentDistances.lean) the finite proof in dimension three. They are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-independent-distances/FORMALIZATION.md). Run `python3 -I -O -B results/bukh-independent-distances/verify.py` for the sign involutions, a number-field example, height counts and numerical inequalities. The [finite proof in dimension three](../results/bukh-independent-distances/finite.md) is self-contained. The [plane argument](../results/bukh-independent-distances/planar.md), [real-distance transfer](../results/bukh-independent-distances/transfer.md) and [exact exponential rate](../results/bukh-independent-distances/growth.md) have written proofs using the one-parameter rigidity theorem of Plasma AI. See the [author review](../results/bukh-independent-distances/REVIEW.md).
 
 ## Erdős’s one-third pinned-distance conjecture
 
@@ -4028,7 +4028,7 @@ Read the [theorem](../results/random-cluster-regular/), [signed argument](../res
 
 ## Realizable limit shapes in planar first-passage percolation
 
-Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. No external refereeing or Lean verification.
+Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. The [Lean proof](../results/fpp-limit-shapes/FORMALIZATION.md) is part of the `scripts/verify_lean.sh` package gate. No external refereeing.
 
 ## Féray’s cycle limits for positive non-power words
 
