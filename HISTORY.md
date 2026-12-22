@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the Horňák–Woźniak conjectures
+
+A new Lean module proves [both conjectures of Horňák and Woźniak](results/hornak-wozniak/FORMALIZATION.md) with no assumed theorem: admissible tripods, and admissible four-arm trees with a one-edge arm whose tripod is admissible, are arbitrarily vertex decomposable. It also proves the existence theorem for every prescribed shortest arm. The earlier modules left open the case where every part is small and the four-arm case. The new one replaces the quoted reduction by a proved one. It uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

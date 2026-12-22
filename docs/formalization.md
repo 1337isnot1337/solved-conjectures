@@ -660,6 +660,10 @@ The landing page previously described surjectivity and statistic preservation as
 
 Both modules are registered in the shared imports, required endpoints, and kernel list. Their complete result-level verification is distinct from the combined repository gate and hosted CI, which are not claimed by these local receipts.
 
+## Horňák–Woźniak conjectures, 22 December 2026
+
+`HornakWozniakAVD` proves both conjectures and the existence theorem with no assumed theorem. It covers the all-small case and the four-arm case that the checkpoints below list as remaining. [Scope](../results/hornak-wozniak/FORMALIZATION.md).
+
 ## Horňák–Woźniak short arms of length at most two, 21 November 2026
 
 Lean proves arbitrary vertex decomposability when the positive short arm has length at most two, assuming source tests 1 and 5. It also proves the unique-largest balancing step for a star with any number of arms. Strict compilation, a 958-theorem full-chain axiom audit and isolated kernel replay passed; the combined gate is pending.
