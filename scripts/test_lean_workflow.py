@@ -93,6 +93,8 @@ class LeanWorkflowTests(unittest.TestCase):
             self.assertIn('LEAN_NUM_THREADS: "1"', source)
         self.assertIn("concurrency:", self.workflow.split("\njobs:\n")[0])
         self.assertIn("python3 scripts/test_lean_workflow.py", self.jobs["plan"])
+        self.assertIn("python3 scripts/test_lean_all_owned.py", self.jobs["plan"])
+        self.assertIn("python3 scripts/test_replay_lean.py", self.jobs["plan"])
 
     def test_restore_requires_eight_disjoint_archives_from_this_run(self):
         final = self.jobs["lean"]
