@@ -3,8 +3,7 @@
 [Proof](all-degrees.md) · [Checks](check_energy.py) · [Earlier source audit](audit.md) · [Issue 1516](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
 **12 December 2026, corrected 18 December.** Written proof, rational
-checks and author review. No independent mathematical review, external
-refereeing or complete Lean proof.
+checks and author review. The [complete Lean verification](README.md#lean-verification) followed this audit.
 
 ## Correction of 18 December 2026
 
@@ -27,8 +26,7 @@ on the research branch proves the corrected derivative inequality from
 the recurrence, coefficient estimates, source bound and conditions on
 the time-dependent weights. The
 [scalar test](https://github.com/1337isnot1337/solved-conjectures/blob/b85165f15268acf839fed2ebc26d789024df2b46/lean/Conjectures/GrinshpanTest.lean)
-covers all required degrees. The analytic inputs, including the Loewner
-representation and the de Branges inequalities, remain outside Lean.
+covers all required degrees. That calculation assumed the analytic inputs. The [full proof](../../lean/Conjectures/GrinshpanUnconditional.lean) uses radial approximation to prove the coefficient theorem without these hypotheses.
 
 ## Target and priority
 

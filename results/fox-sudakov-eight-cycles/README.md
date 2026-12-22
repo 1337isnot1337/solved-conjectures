@@ -15,13 +15,15 @@ In 1984 Duke, Erdős and Rödl asked how many edges a graph always retains if ea
 
 The classification concerns a quadratic guarantee in $`m/n`$. A separate transition at $`3/4`$ determines when any unbounded guarantee is possible.
 
+**Lean proof.** [`EightCycle.ordinary_threshold` and `EightCycle.incident_threshold`](../../lean/Conjectures/EightCycleThreshold.lean) prove both classifications. [`EightCycle.converse`](../../lean/Conjectures/EightCycleConverse.lean) gives bipartite examples for each fixed $`1/3\lt\beta\lt1`$. They have exactly $`\lceil n^{2-\beta}\rceil`$ edges for every sufficiently large n. The [Lean checks](audit.md#lean-checks) also cover the orders in the table and the transition at $`3/4`$.
+
 ## Why the bound fails
 
 The [proof](polynomial.md) first replaces each vertex of a high-girth graph by vertices labelled with pairs of polynomials, then gives each labelled vertex a second set of copies. A subgraph meeting the cycle condition projects to a tree of radius at most two. If many branches are used, interpolation forces paths between leaves on different branches to pass through the same polynomial label at the center. The two arcs of a simple eight-cycle must use two distinct copies of it. A [matrix construction](https://github.com/1337isnot1337/solved-conjectures/blob/e44a22f399c10238a1b14481fe79ce3375a6b3cd/research/erdos-584-strong-c6/proof.md) bounds how many branches can satisfy this requirement. Random thinning controls the remaining case of few branches.
 
 The [sparse proof](sparse.md) converts families of paths into subgraphs with internal witness cycles. It gives a lower bound of order $`1+\min\{d,d^4/n\}`$ for $`d=m/n`$. The matching upper bound through degree of order $`n^{1/3}`$ uses a random graph and, at degree of order $`n^{1/4}`$, an adaptation of [Conlon’s random algebraic method](https://arxiv.org/abs/1411.0856).
 
-See the [sources and self-audit](audit.md) and the finite checks for [cycles](check.py), [polynomials](polynomial.py), [center labels](center.py) and [incident-edge routing](strong.py). These are written proofs with author checks only. No independent review or Lean verification is claimed.
+See the [sources and self-audit](audit.md) and the finite checks for [cycles](check.py), [polynomials](polynomial.py), [center labels](center.py) and [incident-edge routing](strong.py).
 
 ## Credit and citation
 
