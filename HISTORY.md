@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Complete Lean proof of the strong and weak order ratio
+
+A new Lean module proves the whole [theorem on the ratio of strong and weak orders](results/le-qiu-order-ratio/FORMALIZATION.md) with no assumed hypothesis. For every order $`n\ge10`$ the maximum over subsets of the cyclic group is $`(n-1)/D(n)`$, where $`D(n)`$ is the least weak order of a consecutive pair. Every maximizer is a pair with generating difference, and noncyclic abelian groups of the same order have a smaller maximum. Orders two to nine and the asymptotic are included. Kneser’s theorem, an assumption of the earlier module, comes from the module on Plagne’s conjecture. The module uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

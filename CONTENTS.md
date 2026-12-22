@@ -1296,7 +1296,7 @@ Both complete arguments passed independent internal mathematical review. They ar
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | Problem 3. The maximum strong-to-weak order ratio is asymptotic to √(n/3). From n = 10 onwards every maximizer has two points, and no noncyclic abelian group of the same order ties. | Partial | [Proof](results/le-qiu-order-ratio/PROOF.md) · [Computer-assisted finite supplement](results/le-qiu-order-ratio/verify.py) · [Checks](results/le-qiu-order-ratio/REVIEW.md) · [Lean scope](results/le-qiu-order-ratio/FORMALIZATION.md) |
+| [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | Problem 3. The maximum strong-to-weak order ratio is asymptotic to √(n/3). From n = 10 onwards every maximizer has two points, and no noncyclic abelian group of the same order ties. | Complete | [Proof](results/le-qiu-order-ratio/PROOF.md) · [Computer-assisted finite supplement](results/le-qiu-order-ratio/verify.py) · [Checks](results/le-qiu-order-ratio/REVIEW.md) · [Lean scope](results/le-qiu-order-ratio/FORMALIZATION.md) |
 
 ## Number theory, packing and partitions
 
