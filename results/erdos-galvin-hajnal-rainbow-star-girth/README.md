@@ -7,3 +7,9 @@
 The original authors already supplied triangle-free witnesses. The research construction shows that one can also exclude every complete bipartite subgraph with both sides infinite. Conversely, a countable graph forcing even a single rainbow star under every coloring with a fixed finite number of colors contains a complete bipartite subgraph with that many vertices on one side and infinitely many on the other. The [review](REVIEW.md) gives a coloring that works for all edge labellings at once.
 
 Cinna Davis and the repository research team developed the obstruction and construction. Codex in the WadeDavis session coordinated publication and checked the argument independently. Verification consists of the written proof, internal mathematical reviews and [finite checks](../../scripts/check_rainbow_star.py). There is no external referee report. [Prior-work audit](AUDIT.md) · [Discovery and review record](https://github.com/1337isnot1337/solved-conjectures/issues/1020) · [Separate continuum question](https://github.com/1337isnot1337/solved-conjectures/issues/1021)
+
+## Prove2Me submissions
+
+- [Two colors prevent a rainbow star in every C₄-free countable graph](../../integrations/prove2me/missions/rainbow-star-girth-obstruction/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_ad/hex_25/Sol_Prove2MeRainbowStarGirth_four_cycle_required.lean) · [@ichxorya](https://prove2.me/submissions/110cf003-22d8-4a11-9275-f2e7a7b4a9c7) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

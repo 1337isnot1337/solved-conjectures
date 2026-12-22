@@ -129,3 +129,9 @@ The actual two-row construction is checked for every finite abelian group: a Leg
 The quotient transport is also checked. From the actual centered rows and an order-27 subgroup of common multipliers, Lean derives the order-133 quotient rows, their bounds, weighted sums and correlations, and the order-21 layer constraints used by the finite no-lift argument. No abstract quotient-data certificate is assumed. The final exclusion of order 27 and the sharper multiplier bound of nine remain pending the complete finite certificate and final assembly.
 
 [Strict source, axiom-audit, and independent-kernel receipts](../../docs/lean-checkpoints-2.md#actual-legendre-pair-matrix-and-quotient-transport).
+
+## Prove2Me submissions
+
+- [No factor 479 in the signed row-and-column automorphism group](../../integrations/prove2me/missions/hadamard-2396/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hadamard-2396.lean) · [@vincentmele](https://prove2.me/theorems/489902bf-4a63-5eb7-b8de-f3db1c8b815c?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

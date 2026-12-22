@@ -47,3 +47,9 @@ and [the status report](../../docs/lean-status.md).
 - [`LEAN_PLAN.md`](LEAN_PLAN.md)
 - [`generate_lean_certificates.py`](generate_lean_certificates.py)
 - [`generate_weight_certificates.py`](generate_weight_certificates.py)
+
+## Prove2Me submissions
+
+- [One exact Grundy function for both cut sets](../../integrations/prove2me/missions/cut-arithmetic-periodicity/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_23/hex_0d/Sol_Prove2MeCutArithmeticPeriodicity_both_games_exact.lean) · [@mrfancypants](https://prove2.me/submissions/87827f6a-fdaa-46f5-9ab8-6ca60511e4df) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

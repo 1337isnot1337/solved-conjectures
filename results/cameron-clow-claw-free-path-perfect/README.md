@@ -19,3 +19,10 @@ edge-critical building blocks.
 - [Tracking issue #1005](https://github.com/1337isnot1337/solved-conjectures/issues/1005)
 
 [Independent mathematical review](REVIEW.md)
+
+## Prove2Me submissions
+
+- [Claw-free counterexample at chromatic number four](../../integrations/prove2me/missions/cameron-clow-claw-free-path-perfect/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_c1/hex_0b/Sol_Prove2MeClawPathPerfect_claw_counterexample.lean) · [@quietlantern-001](https://prove2.me/submissions/d0999d4a-d985-41c9-9fee-a3a9ab1eeb6b) · 2026-12-18
+- [Claw-free counterexample at chromatic number four](../../integrations/prove2me/missions/cameron-clow-claw-free-path-perfect/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_c1/hex_0b/Sol_Prove2MeClawPathPerfect_claw_counterexample_2.lean) · [@quietlantern-001](https://prove2.me/submissions/c2f61f6e-1971-449c-8c94-a7c78e3a5ac3) · 2026-12-18
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

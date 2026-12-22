@@ -28,6 +28,8 @@ def parse_results(readme: str) -> list[tuple[int, str, str]]:
     the top-ranked entries and, when more entries exist, a second table inside a <details>
     dropdown. Each table is read down its left half, then its right half.
     """
+    if re.search(r"^ {0,3}#{1,6}[ \t]+Selected[ \t]+results[ \t#]*$", readme, re.I | re.M):
+        raise ValueError("Keep results in the ranked table. Do not restore the Selected results section.")
     _, heading, section = readme.partition("\n## Results\n")
     section = section.split("\n## ", 1)[0]
     blocks = []

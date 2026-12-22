@@ -49,3 +49,9 @@ Research and review: [issue 163](https://github.com/1337isnot1337/solved-conject
 Issue #163 already published the identical symbolic negative minor. The newer Bessel-zero characterization of numerical Hamburger and Stieltjes moment parameters is retained without changing the Lean coverage of the earlier disproof.
 
 [Numerical moment classification](NUMERICAL-MOMENTS.md) · [Supplement audit](MOMENT-AUDIT.md)
+
+## Prove2Me submissions
+
+- [A negative coefficient in the first three-by-three minor](../../integrations/prove2me/missions/zhu-jacobi-stirling/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_60/hex_bb/Sol_Prove2MeZhuJacobiStirling_negative_coefficient.lean) · [@Yasufumi Nakata](https://prove2.me/submissions/775eb8bb-5fdd-47e6-975c-717ad0645aa2) · 2026-12-08
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

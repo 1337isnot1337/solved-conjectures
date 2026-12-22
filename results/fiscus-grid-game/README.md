@@ -18,3 +18,9 @@ python3 check_minimax.py
 ```
 
 The first script checks the written strategy; the second computes the game values independently. The [formal proof](FORMALIZATION.md) checks the minimax equations with the stock Lean kernel.
+
+## Prove2Me submissions
+
+- [First-player win and the exact set of winning openings](../../integrations/prove2me/missions/fiscus-grid-game/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_91/hex_ce/Sol_Prove2MeFiscusGridGame_counterexample_and_openings.lean) · [@ichxorya](https://prove2.me/submissions/cfc42dce-cb5d-4c2f-b1e8-2508c48f5794) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

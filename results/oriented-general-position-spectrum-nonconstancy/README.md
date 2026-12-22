@@ -9,3 +9,9 @@ This settles [Conjecture 4.3 of Chandran–Di Stefano–Erskine–Haritha–Thom
 [Proof](PROOF.md) · [Audit and literature search](AUDIT.md) · [Executable check](verify.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/903)
 
 **Verification:** Complete written proof, with a separate argument audit and exhaustive finite regression. No external refereeing.
+
+## Prove2Me submissions
+
+- [Orientation-independent general position exactly at maximum degree at most one](../../integrations/prove2me/missions/oriented-general-position-spectrum-nonconstancy/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_94/hex_eb/Sol_Prove2MeOrientedGPSpectrum_singleton_iff_max_degree_one.lean) · [@ichxorya](https://prove2.me/submissions/69df0f32-a1c4-406d-b20a-377a2d2cca60) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

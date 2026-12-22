@@ -7,3 +7,9 @@ Every red–blue coloring of the blocks of a Steiner triple system of order at l
 [Proof](PROOF.md) · [Source and priority audit](AUDIT.md) · [Exact enumeration](verify.py) · [Independent review](https://github.com/1337isnot1337/solved-conjectures/issues/813#issuecomment-7191264504) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/813)
 
 If you use this theorem, please credit the authors of the work you use and cite both [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/steiner-triple-system-sail/PROOF.md). Cite [Granath, Gyárfás, Hardee, Watson and Wu](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf) and [Gyárfás’s survey](https://real.mtak.hu/162708/1/ejc40.pdf) for the original problem.
+
+## Prove2Me submissions
+
+- [Quantitative all-orders monochromatic sail bound](../../integrations/prove2me/missions/steiner-triple-system-sail/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_4c/hex_19/Sol_Prove2MeSteinerSailSupersaturation_monochromatic_sail_bound.lean) · [@ichxorya](https://prove2.me/submissions/53d4c4fd-5c2d-4725-8b0b-34243002ba12) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -18,3 +18,9 @@ which path-perfectness can fail.
 - [Independent review](REVIEW.md)
 - [Fixed-chromatic-number family from prior selector gadgets](SELECTORS.md)
 - [Finite checks](verify.py)
+
+## Prove2Me submissions
+
+- [Unbounded-order counterexamples with both forbidden induced graphs](../../integrations/prove2me/missions/cameron-clow-twok2-free-path-perfect/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_2c/hex_c4/Sol_Prove2MeTwoKTwoPathPerfect_counterfamily.lean) · [@ichxorya](https://prove2.me/submissions/aab0b1ce-c8e3-4b01-9635-66bc4c7040d7) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

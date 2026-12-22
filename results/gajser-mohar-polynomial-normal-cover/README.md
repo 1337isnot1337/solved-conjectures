@@ -18,3 +18,9 @@ determine their two-parameter extremal function or sharp constants.
 
 This is a written proof with finite regression
 checks on its constructions.
+
+## Prove2Me submissions
+
+- [Order upper bound and matching growth degree](../../integrations/prove2me/missions/gajser-mohar-polynomial-normal-cover/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_b2/hex_b4/Sol_Prove2MeNormalGraphCoverOrder_sharp_polynomial_degree.lean) · [@ichxorya](https://prove2.me/submissions/5fd56c2f-8ba4-4d86-a19a-d40e33ba8450) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

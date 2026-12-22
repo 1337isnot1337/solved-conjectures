@@ -22,3 +22,11 @@ The written proof is combinatorial.
 
 - [Independent mathematical review](REVIEW.md)
 - [Sharp dependence on the error tolerance](SHARP-RECOURSE.md)
+
+## Prove2Me submissions
+
+- [Uniformly bounded recourse at any tolerance for degree two](../../integrations/prove2me/missions/de-berg-sadhukhan-spieksma-stable-domination-threshold/goal.lean) · [Lean port](../../integrations/mission-proofs/live/de-berg-sadhukhan-spieksma-stable-domination-threshold.lean) · [@vincentmele](https://prove2.me/theorems/a11cdda7-3b27-5c44-866b-bd0779fcbea1?view=graph) · 2026-12-20. Port of [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/tree/0bececa0313285a61ee2ecaee9c04bc044e8d076), written with Claude Opus 5.5 and adapted here.
+
+This proves the degree-two scheme. The degree-three lower bound is separate.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

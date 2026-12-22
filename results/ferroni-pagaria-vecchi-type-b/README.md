@@ -12,3 +12,11 @@
 - [Research issue #776](https://github.com/1337isnot1337/solved-conjectures/issues/776)
 
 The written proof is all-rank and does not depend on the computational check.
+
+## Prove2Me submissions
+
+- [Negative simple roots and strict consecutive-rank interlacing](../../integrations/prove2me/missions/ferroni-pagaria-vecchi-type-b/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_79/hex_ec/Sol_Prove2MeTypeB_negative_simple_roots.lean) · [@Louis](https://prove2.me/submissions/625ebfdd-3f41-4b87-89da-3a813a6ff723) · 2026-12-02
+
+The proof covers all positive ranks, including simple negative roots and strict interlacing.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

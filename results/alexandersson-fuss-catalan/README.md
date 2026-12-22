@@ -44,3 +44,9 @@ Conjecture sources:
 - https://www.symmetricfunctions.com/realRootedCatalan.htm
 
 Coordination and review: [issue #95](https://github.com/1337isnot1337/solved-conjectures/issues/95).
+
+## Prove2Me submissions
+
+- [The nonconstant enumerator has one simple zero and a prescribed number of simple negative zeros](../../integrations/prove2me/missions/alexandersson-fuss-catalan/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_50/hex_6e/Sol_Prove2MeAlexanderssonFussCatalanSimpleRoots_simple_negative_roots.lean) · [@ichxorya](https://prove2.me/submissions/6f98a5b2-729f-424d-8962-435cc73de852) · 2026-12-17. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

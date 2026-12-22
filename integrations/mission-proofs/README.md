@@ -1,4 +1,20 @@
-# External proofs of eight missions
+# External Lean proofs
+
+The [goal index](GOALS.md) lists 132 solutions for the 130 completed missions in [Solved by Cinna](https://prove2.me/collections/solved-by-cinna?status=completed) on 22 December 2026. They cover 126 catalogue entries. The claw and Lassalle goals each have two solutions. The [supporting proofs](SUPPORT.md) include 36 more submissions used by those solutions.
+
+Follow the statement link to see exactly what a proof covers. A mission can ask for a lemma, a special case or an earlier bound. The account on the submission identifies the contributor to Prove2Me. Some contributors ported proofs that other people had already written. The result pages, source headers and index give those credits separately.
+
+## Sources and verification
+
+Prove2Me checked these proofs using Lean 4.33.1 and [Mathlib `0df444a`](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). We relied on that verification and did not rerun Lean for this import. The collection’s README badges still describe the shared `lean/` package.
+
+- [Formalpedia](formalpedia/) preserves the exact paths and bytes of 77 goal solutions, 34 supporting solutions and their imported modules from the [19 December export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a). We checked the file hashes against that revision and selected solutions marked `ACCEPTED`. The export rewrites platform imports to include the theorem’s directory prefix.
+- [Live proofs](live/) contains 55 goal solutions and two supporting proofs copied from the public Lean panels on 22 December. The code retains the platform imports and the submitters’ comments. The files use the existing [mission definitions](../prove2me/Definitions/). The graph showed each solution as a proof. For submissions missing from the export, the graph exposed the theorem ID but no individual submission ID. The index identifies these by graph link, account, first-solver date and SHA-256 of the saved Lean text. These hashes identify the local copies. The platform did not supply hashes for comparison.
+- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the eight adaptations below.
+
+The [Prove2Me terms](https://prove2.me/terms) and [Formalpedia license](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/LICENSE) cover public contributions under [Apache 2.0](LICENSE). Retain earlier notices as well, including the [MIT license](../../LICENSE) for code from this repository and the [Left to Solve notice](live/NOTICE.open-math-agents). OpenAI Codex and Cinna Davis maintain this collection. Credit the authors of each argument and formalization you use.
+
+## Eight previously checked adaptations
 
 These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [chronology and statement comparisons](../../docs/verification/prior-art-audit-20261214/lean-credit.md) distinguish the written results, mission statements and formal proofs. The collection's main Lean build and its badges have a separate scope.
 
@@ -13,7 +29,7 @@ These proofs use the [mission definitions](../prove2me/Definitions/) in the neig
 | [multicolor-steiner-sail/linear-threshold](../prove2me/missions/multicolor-steiner-sail/linear-threshold.lean) | [linear_threshold](linear_threshold.lean) | [Jaaaayden, using Claude Opus 5.5](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeMulticolorSteinerSails/linear_threshold.lean) |
 | [de-berg-sadhukhan-spieksma-stable-domination-threshold/goal](../prove2me/missions/de-berg-sadhukhan-spieksma-stable-domination-threshold/goal.lean) | [degree_two_scheme](degree_two_scheme.lean) | [Jaaaayden, using Claude Opus 5.5](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeStableDominationThreshold/degree_two_scheme.lean) |
 
-## Reproduce the checks
+### Reproduce the checks
 
 From the [Prove2Me package](../prove2me/README.md) with Elan and Python 3.11 or newer, use the pinned Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`.
 
@@ -26,7 +42,7 @@ The [checker](check_external_proofs.py) builds the definition modules and each p
 
 On 14 December 2026 the eight declarations elaborated and depended only on `propext`, `Classical.choice` and `Quot.sound`. The upstream files produce some deprecation and linter warnings. This checks the stated formal goals. In particular, the blocking-set goal is for translation planes, and the Soukup goals are auxiliary results.
 
-## Reuse
+### Reuse
 
 The eight proof files above retain their upstream [Apache 2.0 license](LICENSE), authorship notices and source links. The first five come from [Formalpedia](https://github.com/prove2me/formalpedia/tree/eee3e402d49b55c0598ee76165c35d003f093b42) and the last three from [Jaaaayden's collection](https://github.com/Jaaaayden/erdos-lean-proofs/tree/0bececa0313285a61ee2ecaee9c04bc044e8d076). The local adaptations use the mission definitions and theorem names. The cardinal proof also uses the mission's name for an unused hypothesis. The original statements and definition files are unchanged.
 

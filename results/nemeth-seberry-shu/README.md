@@ -28,3 +28,9 @@ Run from the repository root:
 ```bash
 python3 docs/nss/sanity_check.py --output /tmp/nss-sanity-results.json
 ```
+
+## Prove2Me submissions
+
+- [Quadratic lower bound on distinct permanent values](../../integrations/prove2me/missions/nemeth-seberry-shu-permanent-values/goal.lean) · [Lean port](../../integrations/mission-proofs/live/nemeth-seberry-shu-permanent-values.lean) · [@vincentmele](https://prove2.me/theorems/4c3cce2c-7130-5b5a-9f17-812ce4e9ea08?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Cinna Davis formalized the disproof by OpenAI Codex and Cinna Davis.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
