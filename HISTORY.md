@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of attainment for the Ćurgus–Mascioni root-matching distance
+
+A new Lean module proves all four parts of the [answer to the question of Ćurgus and Mascioni](results/curgus-mascioni-frechet/FORMALIZATION.md) with no assumed theorem. For every differential operator with constant coefficients and nonzero constant term, the largest root-matching distance over polynomials of bounded degree is attained. The limit at infinite root diameter is the optimum in lower degree. The quadratic example of nonuniqueness and the value and extremizers of the cubic example are proved too. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the Mazák–Zrubák conjecture on complete graphs minus an edge
 
 A new Lean module proves [Conjecture 2 of Mazák and Zrubák](results/circular-index-complete-minus-edge/FORMALIZATION.md) with no assumed theorem. For every even $`d\ge6`$ the complete graph on $`d+1`$ vertices with one edge removed has circular chromatic index $`d+1`$. Earlier modules proved Steps 1–4 and Lemma 5. The new one proves the boundary comparisons, the contradiction and the final equality. It uses only the standard axioms.

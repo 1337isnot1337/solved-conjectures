@@ -298,7 +298,7 @@ The original Question 6.1 disproof and the uniform positive-damping strengthenin
 
 ## Ćurgus–Mascioni’s Fréchet root-matching extremizer question
 
-Partial for the full entry. Lean verifies the exact nonuniqueness counterexample, all root multiplicities and the all-quadratic upper bound. General attainment remains unformalized. [Lean scope](../results/curgus-mascioni-frechet/FORMALIZATION.md).
+Lean proves general attainment, the lower-degree limit at infinity, the quadratic nonuniqueness example, and the value and extremizers of the cubic example, with no assumed theorem. [Lean scope](../results/curgus-mascioni-frechet/FORMALIZATION.md).
 
 ## Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 

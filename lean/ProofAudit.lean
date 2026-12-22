@@ -17720,7 +17720,19 @@ run_cmd do
     `CircularCompleteMinusEdgeIndex.two_crossings,
     `CircularCompleteMinusEdgeIndex.boundary_rows_ne,
     `CircularCompleteMinusEdgeIndex.colorable_iff,
-    `CircularCompleteMinusEdgeIndex.circleIndex_eq]
+    `CircularCompleteMinusEdgeIndex.circleIndex_eq,
+    `CurgusMascioniExtremizer.attainment,
+    `CurgusMascioniExtremizer.loss_at_infinity,
+    `CurgusMascioniExtremizer.quadratic_nonuniqueness,
+    `CurgusMascioniExtremizer.cubic_example,
+    `CurgusMascioniExtremizer.maxShift_isGreatest,
+    `CurgusMascioniExtremizer.bottleneck_le_iff,
+    `CurgusMascioniExtremizer.limit_eq,
+    `CurgusMascioniExtremizer.differential_limitPoly,
+    `CurgusMascioniExtremizer.exists_matching,
+    `CurgusMascioniExtremizer.cluster_le,
+    `CurgusMascioniExtremizer.exists_dominating,
+    `CurgusMascioniExtremizer.exists_far]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

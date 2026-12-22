@@ -2800,7 +2800,7 @@ The unchanged original proof and two extension modules passed pinned strict Lean
 
 ## Ćurgus–Mascioni’s Fréchet root-matching extremizer question
 
-[Scoped checks](../results/curgus-mascioni-frechet/FORMALIZATION.md) for the nonuniqueness counterexample passed: pinned strict compilation, all-owned transitive axiom audit and stock kernel replay. Aggregate CI is separate.
+The Lean module [`CurgusMascioniExtremizer.lean`](../lean/Conjectures/CurgusMascioniExtremizer.lean) proves all four parts of the answer. [Scoped checks](../results/curgus-mascioni-frechet/FORMALIZATION.md) for the nonuniqueness counterexample passed: pinned strict compilation, all-owned transitive axiom audit and stock kernel replay. Aggregate CI is separate.
 
 ## Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 

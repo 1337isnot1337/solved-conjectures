@@ -2636,3 +2636,4 @@ import Conjectures.SaganWilsonPlacticModeLimit
 import Conjectures.FerreiraSimonPollard
 import Conjectures.FerreiraSimonBetaPrime
 import Conjectures.CircularCompleteMinusEdgeIndex
+import Conjectures.CurgusMascioniExtremizer
