@@ -761,7 +761,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | There is a strictly convex norm on real five-space and a fixed countably infinite set such that every coloring with countably infinitely many colors has an isometric copy missing a color. The separate two-color question remains open. [Adam Benazouz contributed the counterexample and proof](https://github.com/1337isnot1337/solved-conjectures/pull/961). | Not formalized | [Proof](results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md) · [Review](results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md) · [Issue #856](https://github.com/1337isnot1337/solved-conjectures/issues/856) |
+| [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | There is a strictly convex norm on real five-space and a fixed countably infinite set such that every coloring with countably infinitely many colors has an isometric copy missing a color. The separate two-color question remains open. [Adam Benazouz contributed the counterexample and proof](https://github.com/1337isnot1337/solved-conjectures/pull/961). | Complete | [Proof](results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md) · [Review](results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md) · [Issue #856](https://github.com/1337isnot1337/solved-conjectures/issues/856) · [Lean scope](results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md) |
 
 ## Projective rigidity of planar measures
 

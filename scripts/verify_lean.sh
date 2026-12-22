@@ -8831,6 +8831,7 @@ modules=(
   Conjectures.PereiraPloskerTrumping.Slope
   Conjectures.PereiraPloskerTrumping.Vectors
   Conjectures.PereiraPloskerTrumping
+  Conjectures.FranklGeherSagdeevTothStrictConvexity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

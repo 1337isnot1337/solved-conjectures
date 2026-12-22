@@ -2249,7 +2249,7 @@ The standard-library [Stanley checkers](research-results/stanley-tree-subdivisio
 
 ## Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture
 
-Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` for exact height identities and rational curvature and support bounds. The [review](../results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md) distinguishes these checks from the full written argument.
+The Lean module [`FranklGeherSagdeevTothStrictConvexity.lean`](../lean/Conjectures/FranklGeherSagdeevTothStrictConvexity.lean) proves the counterexample in five-space. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md). Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` for exact height identities and rational curvature and support bounds. The [review](../results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md) distinguishes these checks from the full written argument.
 
 ## Bonfioli’s double-angle tiling conjecture
 

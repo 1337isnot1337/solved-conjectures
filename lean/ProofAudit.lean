@@ -17151,7 +17151,11 @@ run_cmd do
     `PereiraPloskerTrumping.conjecture_dini,
     `PereiraPloskerTrumping.conjecture_holomorphic,
     `PereiraPloskerTrumping.topSum_eq_sum_range_of_equiv,
-    `PereiraPloskerTrumping.majorized_comp_equiv]
+    `PereiraPloskerTrumping.majorized_comp_equiv,
+    `FranklGeherSagdeevTothStrictConvexity.strict_convex_counterexample,
+    `FranklGeherSagdeevTothStrictConvexity.strictConvexSpace_counterexample,
+    `FranklGeherSagdeevTothStrictConvexity.exists_arc_norm,
+    `FranklGeherSagdeevTothStrictConvexity.exists_strictNorm]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

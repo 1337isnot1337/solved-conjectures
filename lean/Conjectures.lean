@@ -2555,3 +2555,4 @@ import Conjectures.Erdos187Cohen
 import Conjectures.YanPengDisjointUnions
 import Conjectures.ChaeLeeThreefoldSumsets
 import Conjectures.PereiraPloskerTrumping
+import Conjectures.FranklGeherSagdeevTothStrictConvexity

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the strictly convex coloring counterexample
+
+A new Lean module proves the [counterexample to the conjecture of Frankl, Gehér, Sagdeev and Tóth](results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md) with no assumed theorem. There are a strictly convex norm on real five-space and a bounded countably infinite set such that every coloring by the natural numbers has an isometric copy of the set that misses a color. Adam Benazouz contributed the written proof. The Lean proof makes every parameter explicit and builds the norm from an $`\ell^4`$ term and a supremum of linear functionals. The notes on strictly convex planes and polynomial norms are not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Prove2Me proofs
 
 The [mission archive](integrations/mission-proofs/) now links 132 solutions for 130 completed goals to 126 results. It also includes [36 supporting proofs](integrations/mission-proofs/SUPPORT.md). Each result links the submitted statement and Lean source, with separate credit for ports of earlier proofs. Prove2Me checked these submissions. The shared Lean package and its verification badges are unchanged.
