@@ -52,7 +52,7 @@ Complete for Conjectures 3.2 and 3.3 of Cioba–Savvas (2015). Over arbitrary fi
 
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
-Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. The asymptotic mode theorem remains in the written proof. [Formalization and receipt](../results/sagan-wilson-plactic-mode/FORMALIZATION.md).
+Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. Lean also proves that every mode of both rows divided by the length tends to 1/(2 log 2), with no assumed theorem, so the conjecture fails for all sufficiently large lengths. [Formalization and receipt](../results/sagan-wilson-plactic-mode/FORMALIZATION.md).
 
 ## Alexandersson’s graphical dist conjecture
 

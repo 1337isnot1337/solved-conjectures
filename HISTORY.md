@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the asymptotic modes of plactic centralizer coefficients
+
+A new Lean module proves the [asymptotic position of every mode](results/sagan-wilson-plactic-mode/FORMALIZATION.md) of the plactic centralizer coefficients with no assumed theorem. Every mode $`k_n`$ satisfies $`k_n/n\to1/(2\log2)`$, both for the coefficients of Sagan and Wilson and for the numbers of packed centralizer words. Their Conjecture 7.3(d) therefore fails for all sufficiently large $`n`$. The failure at length ten was proved earlier. The module proves the facts about the plactic monoid that the written proof cites. It uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the revstack interlacing conjecture for every order
 
 New Lean modules prove [Dukes’s Conjecture 5.6](results/dukes-revstack/FORMALIZATION.md) for every $`n\ge3`$: the negative roots of consecutive penultimate-pass revstack descent polynomials are simple and strictly interlace. Earlier modules cover the enumeration, the transitions through $`127\to128`$ and the induction step. The new ones prove the analytic estimate for every $`n\ge128`$, with the pole expansion taken from the modules on Rossi’s permutohedron conjecture. They use only the standard axioms and no assumed theorem.

@@ -17685,7 +17685,17 @@ run_cmd do
     `DukesRevstackAllOrders.dukes_conjecture,
     `DukesRevstackAllOrders.negative_roots_interlace,
     `DukesRevstackAllOrders.remainderDominated,
-    `DukesRevstackAllOrders.Mission.revPoly_eq]
+    `DukesRevstackAllOrders.Mission.revPoly_eq,
+    `SaganWilsonPlacticModeLimit.every_mode_limit,
+    `SaganWilsonPlacticModeLimit.isCoefficientRow_iff,
+    `SaganWilsonPlacticModeLimit.coefficient_mode_limit,
+    `SaganWilsonPlacticModeLimit.eventually_not_mode_at_half,
+    `SaganWilsonPlacticModeLimit.centralizesOne_iff,
+    `SaganWilsonPlacticModeLimit.row_eq_repCount,
+    `SaganWilsonPlacticModeLimit.centralizerCount_eq_sum_row,
+    `SaganWilsonPlacticModeLimit.packedCount_le,
+    `SaganWilsonPlacticModeLimit.eventually_le_total,
+    `SaganWilsonPlacticModeLimit.eventually_tail]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -113,7 +113,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **120.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ | **267.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
 | **121.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **268.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
 | **122.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 | **269.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
-| **123.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | 🟡 | **270.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |
+| **123.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | 🟡 | **270.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |
 | **124.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ✅ | **271.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ✅ |
 | **125.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | 🟡 | **272.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |
 | **126.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ | **273.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |
