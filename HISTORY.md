@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the asymptotic average-degree occupancy conjecture
+
+A new Lean module proves [Conjecture 12](results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md) of Buys, van den Heuvel and Kang with no assumed theorem. For every $`\varepsilon\gt0`$, the average size of an independent set in a triangle-free graph with $`n`$ vertices and sufficiently large average degree $`d`$ is at least $`(1-\varepsilon)n\log(d)/d`$. The same bound is proved for the hard-core model, uniformly for all fugacities up to one. The proof starts from the pointwise bound that was formalized earlier. The free-energy argument, a second proof of the same statement, is not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of McCrea’s single-crossover conjecture
 
 A new Lean module proves [Conjecture 9.2](results/mccrea-single-crossover/FORMALIZATION.md) of McCrea’s paper on fixed-perimeter Franklin statistics, with no assumed theorem. For every $`k\ge3`$ there is exactly one transition density between $`2^{-k-1}`$ and $`1/(4k)`$. Within this interval, more partitions of perimeter $`n`$ are eventually counted by the multiplicity statistic at each fixed density below the transition, and by the divisibility statistic at each fixed density above it. The Lean proof needs only the exponential growth rates of the two counts. It replaces the local limit argument of the written proof with elementary bounds. The module uses only the standard axioms.
