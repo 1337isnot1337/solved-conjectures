@@ -6,14 +6,14 @@ Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cin
 
 ## Selected results
 
-- [Steinke–Zakynthinou’s threshold problem](results/steinke-zakynthinou-thresholds/). A proper threshold learner with conditional mutual information at most 3.83 nats. Lean verified.
 - [Erdős problem 176](results/erdos-176-proportional/). On intervals of superexponential length in $`k`$, a two-coloring can keep every $`k`$-term progression nearly balanced.
-- [Ruzsa’s uniform sets](results/ruzsa-uniform-progressions/). At small enough density $`p`$, Fourier-uniform sets can have four-term progression density below $`p^b`$ for any fixed $`b>0`$. Lean verified.
 - [Fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/). A fast linear map nearly preserves all pairwise distances across the full parameter range.
+- [Ruzsa’s uniform sets](results/ruzsa-uniform-progressions/). At small enough density $`p`$, Fourier-uniform sets can have four-term progression density below $`p^b`$ for any fixed $`b>0`$. Lean verified.
+- [Steinke–Zakynthinou’s threshold problem](results/steinke-zakynthinou-thresholds/). A proper threshold learner with conditional mutual information at most 3.83 nats. Lean verified.
 
 ## Results
 
-Ranks reflect mathematical significance, breadth and consequences. Tied entries share a rank. Read each table down the left half, then the right.
+Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
 
 ✅ Fully Lean-verified · 🟡 Partially Lean-verified · 🟢 Partial Lean verification plus a computer-assisted proof · ⬜ No Lean verification
 
@@ -23,184 +23,184 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
-| **1.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **10.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ✅ |
-| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **10.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ |
-| **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **10.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ |
-| **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **10.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
-| **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
-| **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ |
-| **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ |
-| **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ |
-| **5.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **10.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |
-| **10.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **10.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
-| **10.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **10.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
-| **10.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ✅ | **10.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ |
-| **10.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ✅ | **10.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ |
-| **10.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **10.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ |
-| **10.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **10.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ |
-| **10.** [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | ✅ | **10.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | 🟡 |
-| **10.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **10.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ |
-| **10.** [Unavoidable hypergraphs in the dense range](results/unavoidable-hypergraphs/) | ✅ | **10.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ |
-| **10.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **10.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
-| **10.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **10.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ |
-| **10.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ⬜ | **10.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ |
-| **10.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ | **10.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ✅ |
-| **10.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **10.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ |
-| **10.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **10.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ |
-| **10.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **10.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ |
-| **10.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ | **10.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
-| **10.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **10.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ⬜ |
-| **10.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **10.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ |
-| **10.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **10.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ |
-| **10.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **10.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ |
-| **10.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **10.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 |
-| **10.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **10.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ |
+| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **26.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ |
+| **2.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **27.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ✅ |
+| **3.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **28.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ✅ |
+| **4.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **29.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ |
+| **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **30.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ✅ |
+| **6.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **31.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ |
+| **7.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **32.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |
+| **8.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **33.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ |
+| **9.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **34.** [Unavoidable hypergraphs in the dense range](results/unavoidable-hypergraphs/) | ✅ |
+| **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ | **35.** [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | ✅ |
+| **11.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **36.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ |
+| **12.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ | **37.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
+| **13.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **38.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ✅ |
+| **14.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **39.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ |
+| **15.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ⬜ | **40.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
+| **16.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **41.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
+| **17.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ | **42.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ |
+| **18.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ | **43.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ |
+| **19.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ⬜ | **44.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
+| **20.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **45.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
+| **21.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ | **46.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ |
+| **22.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ | **47.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | 🟡 |
+| **23.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ | **48.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
+| **24.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ | **49.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ |
+| **25.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ | **50.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ |
 
 <details>
 <summary><strong>More ranked results</strong></summary>
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
-| **65.** [Erdős–Tuza’s rainbow disjoint-triangles problem](results/erdos-tuza-rainbow-triangles/) | ⬜ | **203.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
-| **65.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | ⬜ | **203.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
-| **65.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **203.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
-| **65.** [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | ✅ | **203.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |
-| **65.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **203.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
-| **65.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | 🟡 | **203.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
-| **65.** [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | 🟡 | **203.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ⬜ |
-| **65.** [Johansen–Helleseth–Kholosha exponential-sum conjectures](results/johansen-helleseth-kholosha/) | ⬜ | **203.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
-| **65.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | ✅ | **203.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ⬜ |
-| **65.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **203.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ⬜ |
-| **65.** [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | 🟡 | **215.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |
-| **65.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **215.** [Malek's conjecture](results/malek-subpermanent/) | ⬜ |
-| **65.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | 🟡 | **215.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ⬜ |
-| **65.** [Unavoidable hypergraphs near complete density](results/unavoidable-near-complete/) | ⬜ | **215.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ⬜ |
-| **65.** [Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))](results/shramov-kourovka-21-121b-p-jordan/) | ⬜ | **215.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ⬜ |
-| **65.** [Bell–Skandera conjecture](results/bell-skandera/) | ⬜ | **215.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ⬜ |
-| **65.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | ⬜ | **215.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ⬜ |
-| **65.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ⬜ | **215.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
-| **65.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | 🟡 | **215.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
-| **65.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **215.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
-| **65.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ✅ | **215.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
-| **65.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | 🟡 | **215.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
-| **65.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | 🟡 | **227.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
-| **65.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **228.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
-| **65.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **229.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
-| **65.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ⬜ | **230.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
-| **65.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **231.** [Misère Domination Game](results/misere-domination-game/) | ✅ |
-| **65.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **232.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ⬜ |
-| **65.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | 🟡 | **232.** [Friman–Nivasch’s Grundy-value-three gap question for i-Mark](results/imark-grundy-three-gap/) | ⬜ |
-| **65.** [Grekos’s typical order problem](results/grekos-typical-order/) | 🟡 | **234.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ✅ |
-| **65.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | 🟡 | **235.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | ⬜ |
-| **65.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **235.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
-| **65.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | ⬜ | **235.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ⬜ |
-| **65.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **238.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ⬜ |
-| **65.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | 🟡 | **239.** [General position number of oriented trees](results/general-position-oriented-trees/) | ⬜ |
-| **65.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ⬜ | **240.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ⬜ |
-| **65.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ⬜ | **241.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
-| **65.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ⬜ | **241.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
-| **65.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 | **241.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
-| **104.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **241.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | 🟡 |
-| **104.** [Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture](results/ferroni-pagaria-vecchi-type-b/) | ⬜ | **241.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
-| **104.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **241.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ⬜ |
-| **104.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | 🟡 | **241.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
-| **104.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | 🟡 | **241.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
-| **104.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **249.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ⬜ |
-| **104.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **249.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ✅ |
-| **104.** [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | ⬜ | **249.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ⬜ |
-| **104.** [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | ⬜ | **249.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ⬜ |
-| **104.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | ⬜ | **249.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
-| **104.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 | **249.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
-| **104.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ | **249.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
-| **104.** [Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture](results/ferroni-higashitani-edge-polytope-ehrhart/) | ✅ | **249.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
-| **104.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ⬜ | **257.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
-| **104.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **257.** [Brown–Cameron’s independence-root sector and stability problems](results/brown-cameron-stability/) | ✅ |
-| **104.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | 🟡 | **257.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
-| **104.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | ⬜ | **257.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
-| **121.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ⬜ | **261.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
-| **121.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | ⬜ | **261.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
-| **121.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | 🟡 | **261.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ⬜ |
-| **121.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ⬜ | **261.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ⬜ |
-| **121.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ | **265.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ⬜ |
-| **121.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ⬜ | **265.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
-| **121.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | 🟡 | **265.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
-| **121.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | ⬜ | **265.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | 🟡 |
-| **121.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ | **265.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
-| **121.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **265.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |
-| **121.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **271.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ⬜ |
-| **121.** [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | 🟡 | **272.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |
-| **121.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 | **273.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |
-| **121.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ | **274.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ |
-| **121.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **275.** [Dukes’s revstack interlacing conjecture](results/dukes-revstack/) | 🟡 |
-| **121.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 | **275.** [Almirón–Moyano-Fernández’s Wilf-module questions](results/almiron-moyano-wilf-module-questions/) | ✅ |
-| **121.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | 🟡 | **277.** [Gawron–Miska–Ulas’s Thue–Morse valuation conjecture](results/gawron-miska-ulas-thue-morse-valuation/) | ✅ |
-| **121.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | 🟡 | **277.** [Sobolewski–Ulas’s binary-partition exception regularity conjecture](results/sobolewski-ulas-exception-regularity/) | 🟡 |
-| **121.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | 🟡 | **277.** [Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture](results/tengely-ulas-zygadlo/) | ⬜ |
-| **121.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | ⬜ | **277.** [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | ⬜ |
-| **121.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ | **277.** [Gawron–Ulas’s partition-sign nonperiodicity conjecture](results/gawron-ulas-partition-signs/) | ✅ |
-| **121.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | 🟡 | **277.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
-| **121.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | 🟡 | **283.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
-| **121.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 | **283.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture](results/separable-derangements-asymptotic/) | ⬜ |
-| **121.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 | **283.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | 🟡 |
-| **121.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 | **286.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
-| **147.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 | **286.** [Bevan’s two-coin asymptotic (OEIS A165885)](results/bevan-two-coin-asymptotic/) | ✅ |
-| **147.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ⬜ | **286.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
-| **147.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ⬜ | **286.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
-| **147.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ⬜ | **290.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
-| **147.** [Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question](results/gyarfas-one-intersection/) | ⬜ | **290.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
-| **147.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ⬜ | **290.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ⬜ |
-| **147.** [Keszegh–Pálvölgyi’s Property S conjecture](results/keszegh-palvolgyi-property-s/) | ⬜ | **293.** [Meylender–Thalmaier’s truncated-square conjecture](results/meylender-thalmaier-truncated-square/) | 🟡 |
-| **147.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 | **293.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |
-| **147.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | 🟡 | **293.** [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/) | ✅ |
-| **147.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ✅ | **293.** [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/) | 🟡 |
-| **147.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | ⬜ | **297.** [Braun–Bruegge’s bicyclic facet conjectures](results/braun-bruegge-bicyclic-facets/) | ✅ |
-| **147.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ✅ | **297.** [Braun–Bruegge’s minimum facet conjecture](results/braun-bruegge-minimum-facets/) | ✅ |
-| **159.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **297.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
-| **159.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ⬜ | **300.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
-| **159.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ⬜ | **300.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ⬜ |
-| **159.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ⬜ | **300.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | 🟡 |
-| **163.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ⬜ | **300.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ⬜ |
-| **163.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ⬜ | **300.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ⬜ |
-| **163.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | 🟡 | **305.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ⬜ |
-| **166.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ✅ | **305.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | 🟡 |
-| **166.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | 🟡 | **305.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | 🟡 |
-| **166.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ | **305.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
-| **166.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **305.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
-| **166.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ | **310.** [McCrea's conjecture](results/mccrea-single-crossover/) | ⬜ |
-| **166.** [Ulas’s disjoint-block square-product conjecture](results/ulas-disjoint-square-blocks/) | ✅ | **310.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
-| **166.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | 🟡 | **310.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
-| **166.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ | **310.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | 🟡 |
-| **166.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **314.** [Generalized Bulgarian solitaire limit shapes](results/l-solitaire-limit-shapes/) | ✅ |
-| **166.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ⬜ | **314.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
-| **166.** [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | ⬜ | **314.** [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | ✅ |
-| **166.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ⬜ | **314.** [Zhu's generalized Jacobi–Stirling conjecture](results/zhu-jacobi-stirling/) | ✅ |
-| **166.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ | **318.** [Spivey's three-player War](results/spivey-multiplayer-war/) | ✅ |
-| **166.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ | **318.** [Larsson–Saha–Yokoo’s Figure 17 question](results/lsy-figure-17-arithmetic-additive/) | ✅ |
-| **166.** [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | ✅ | **318.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
-| **166.** [Billey–Konvalinka–Swanson’s skew-tableau normality conjecture](results/bks-skew-normality/) | ⬜ | **318.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
-| **166.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ⬜ | **318.** [Graffiti.pc Conjecture 318](results/graffiti-pc-318/) | ✅ |
-| **166.** [Billey–Konvalinka–Swanson’s tableau local limit conjecture](results/bks-tableau-local-limit/) | ⬜ | **318.** [Baricz–Pogány's asymptotic-coefficient positivity conjecture](results/baricz-pogany-coefficients/) | ✅ |
-| **166.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ | **318.** [Johnson–Kaya–Matzke conjecture on Babai spectra of paths](results/babai-spectrum-paths/) | ✅ |
-| **166.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | ⬜ | **318.** [Logarithmic asymptotic for growing rectangles](results/rectangle-partition-asymptotics/) | ✅ |
-| **166.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ⬜ | **326.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
-| **166.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ | **326.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
-| **166.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | 🟡 | **326.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | 🟡 |
-| **166.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | 🟡 | **326.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | 🟡 |
-| **166.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ✅ | **326.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | 🟡 |
-| **166.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | ⬜ | **326.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | 🟡 |
-| **166.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ⬜ | **332.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
-| **193.** [Claesson–Dukes–Steingrímsson’s stack-sorting conjecture](results/claesson-dukes-steingrimsson-stack-sorting/) | ⬜ | **332.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
-| **193.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | ⬜ | **334.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
-| **193.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ | **334.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
-| **193.** [Revised Tan–Zhou conjecture](results/revised-tan-zhou-luroth/) | ✅ | **334.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
-| **193.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ | **334.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
-| **193.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ | **338.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |
-| **193.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ | **339.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
-| **193.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ | **339.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
-| **193.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | ⬜ | **339.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
-| **193.** [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | ⬜ | **342.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
-| **203.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ | **343.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
-| **203.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |  |  |
+| **51.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ | **198.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | ⬜ |
+| **52.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **199.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
+| **53.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ | **200.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
+| **54.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ | **201.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
+| **55.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **202.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
+| **56.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **203.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |
+| **57.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **204.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ⬜ |
+| **58.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **205.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
+| **59.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **206.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
+| **60.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **207.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
+| **61.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ | **208.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
+| **62.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **209.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
+| **63.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **210.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
+| **64.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **211.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
+| **65.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **212.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ⬜ |
+| **66.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | 🟡 | **213.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
+| **67.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **214.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ⬜ |
+| **68.** [Bell–Skandera conjecture](results/bell-skandera/) | ⬜ | **215.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |
+| **69.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | ⬜ | **216.** [Malek's conjecture](results/malek-subpermanent/) | ⬜ |
+| **70.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | 🟡 | **217.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ⬜ |
+| **71.** [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | 🟡 | **218.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
+| **72.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | 🟡 | **219.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
+| **73.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | 🟡 | **220.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ⬜ |
+| **74.** [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | 🟡 | **221.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ⬜ |
+| **75.** [Johansen–Helleseth–Kholosha exponential-sum conjectures](results/johansen-helleseth-kholosha/) | ⬜ | **222.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ⬜ |
+| **76.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **223.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ⬜ |
+| **77.** [Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))](results/shramov-kourovka-21-121b-p-jordan/) | ⬜ | **224.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
+| **78.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | 🟡 | **225.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
+| **79.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **226.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
+| **80.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **227.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
+| **81.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | 🟡 | **228.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
+| **82.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **229.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
+| **83.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | 🟡 | **230.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
+| **84.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ⬜ | **231.** [Misère Domination Game](results/misere-domination-game/) | ✅ |
+| **85.** [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | ✅ | **232.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ⬜ |
+| **86.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | ✅ | **233.** [Friman–Nivasch’s Grundy-value-three gap question for i-Mark](results/imark-grundy-three-gap/) | ⬜ |
+| **87.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ✅ | **234.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ✅ |
+| **88.** [Unavoidable hypergraphs near complete density](results/unavoidable-near-complete/) | ⬜ | **235.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | ⬜ |
+| **89.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ⬜ | **236.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
+| **90.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **237.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ⬜ |
+| **91.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **238.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ⬜ |
+| **92.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **239.** [General position number of oriented trees](results/general-position-oriented-trees/) | ⬜ |
+| **93.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | 🟡 | **240.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ⬜ |
+| **94.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ⬜ | **241.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
+| **95.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | ⬜ | **242.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ⬜ |
+| **96.** [Grekos’s typical order problem](results/grekos-typical-order/) | 🟡 | **243.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
+| **97.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | ⬜ | **244.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
+| **98.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ⬜ | **245.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
+| **99.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **246.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
+| **100.** [Erdős–Tuza’s rainbow disjoint-triangles problem](results/erdos-tuza-rainbow-triangles/) | ⬜ | **247.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
+| **101.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ⬜ | **248.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | 🟡 |
+| **102.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **249.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ⬜ |
+| **103.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 | **250.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ⬜ |
+| **104.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **251.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
+| **105.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ⬜ | **252.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
+| **106.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | 🟡 | **253.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
+| **107.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **254.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
+| **108.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | 🟡 | **255.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ✅ |
+| **109.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | ⬜ | **256.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ⬜ |
+| **110.** [Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture](results/ferroni-higashitani-edge-polytope-ehrhart/) | ✅ | **257.** [Brown–Cameron’s independence-root sector and stability problems](results/brown-cameron-stability/) | ✅ |
+| **111.** [Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture](results/ferroni-pagaria-vecchi-type-b/) | ⬜ | **258.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
+| **112.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **259.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
+| **113.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **260.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
+| **114.** [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | ⬜ | **261.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ⬜ |
+| **115.** [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | ⬜ | **262.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
+| **116.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ | **263.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
+| **117.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 | **264.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ⬜ |
+| **118.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **265.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
+| **119.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | ⬜ | **266.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ⬜ |
+| **120.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | 🟡 | **267.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
+| **121.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **268.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | 🟡 |
+| **122.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 | **269.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
+| **123.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | 🟡 | **270.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |
+| **124.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | 🟡 | **271.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ⬜ |
+| **125.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | 🟡 | **272.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |
+| **126.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ | **273.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |
+| **127.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | ⬜ | **274.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ |
+| **128.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ | **275.** [Dukes’s revstack interlacing conjecture](results/dukes-revstack/) | 🟡 |
+| **129.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ⬜ | **276.** [Almirón–Moyano-Fernández’s Wilf-module questions](results/almiron-moyano-wilf-module-questions/) | ✅ |
+| **130.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ | **277.** [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | ⬜ |
+| **131.** [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | 🟡 | **278.** [Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture](results/tengely-ulas-zygadlo/) | ⬜ |
+| **132.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ | **279.** [Gawron–Ulas’s partition-sign nonperiodicity conjecture](results/gawron-ulas-partition-signs/) | ✅ |
+| **133.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | ⬜ | **280.** [Sobolewski–Ulas’s binary-partition exception regularity conjecture](results/sobolewski-ulas-exception-regularity/) | 🟡 |
+| **134.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **281.** [Gawron–Miska–Ulas’s Thue–Morse valuation conjecture](results/gawron-miska-ulas-thue-morse-valuation/) | ✅ |
+| **135.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **282.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
+| **136.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 | **283.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
+| **137.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | 🟡 | **284.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture](results/separable-derangements-asymptotic/) | ⬜ |
+| **138.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 | **285.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | 🟡 |
+| **139.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | 🟡 | **286.** [Bevan’s two-coin asymptotic (OEIS A165885)](results/bevan-two-coin-asymptotic/) | ✅ |
+| **140.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 | **287.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
+| **141.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | ⬜ | **288.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
+| **142.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ⬜ | **289.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
+| **143.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | 🟡 | **290.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
+| **144.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ⬜ | **291.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
+| **145.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | 🟡 | **292.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ⬜ |
+| **146.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 | **293.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |
+| **147.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ⬜ | **294.** [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/) | ✅ |
+| **148.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 | **295.** [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/) | 🟡 |
+| **149.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 | **296.** [Meylender–Thalmaier’s truncated-square conjecture](results/meylender-thalmaier-truncated-square/) | 🟡 |
+| **150.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | 🟡 | **297.** [Braun–Bruegge’s minimum facet conjecture](results/braun-bruegge-minimum-facets/) | ✅ |
+| **151.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | ⬜ | **298.** [Braun–Bruegge’s bicyclic facet conjectures](results/braun-bruegge-bicyclic-facets/) | ✅ |
+| **152.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ⬜ | **299.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
+| **153.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ⬜ | **300.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
+| **154.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ⬜ | **301.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ⬜ |
+| **155.** [Keszegh–Pálvölgyi’s Property S conjecture](results/keszegh-palvolgyi-property-s/) | ⬜ | **302.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | 🟡 |
+| **156.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ✅ | **303.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ⬜ |
+| **157.** [Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question](results/gyarfas-one-intersection/) | ⬜ | **304.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ⬜ |
+| **158.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ✅ | **305.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
+| **159.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ⬜ | **306.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | 🟡 |
+| **160.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **307.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ⬜ |
+| **161.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ⬜ | **308.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
+| **162.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ⬜ | **309.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | 🟡 |
+| **163.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | 🟡 | **310.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
+| **164.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ⬜ | **311.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | 🟡 |
+| **165.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ⬜ | **312.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
+| **166.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ⬜ | **313.** [McCrea's conjecture](results/mccrea-single-crossover/) | ⬜ |
+| **167.** [Billey–Konvalinka–Swanson’s skew-tableau normality conjecture](results/bks-skew-normality/) | ⬜ | **314.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
+| **168.** [Billey–Konvalinka–Swanson’s tableau local limit conjecture](results/bks-tableau-local-limit/) | ⬜ | **315.** [Generalized Bulgarian solitaire limit shapes](results/l-solitaire-limit-shapes/) | ✅ |
+| **169.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ⬜ | **316.** [Zhu's generalized Jacobi–Stirling conjecture](results/zhu-jacobi-stirling/) | ✅ |
+| **170.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ✅ | **317.** [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | ✅ |
+| **171.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **318.** [Johnson–Kaya–Matzke conjecture on Babai spectra of paths](results/babai-spectrum-paths/) | ✅ |
+| **172.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ | **319.** [Graffiti.pc Conjecture 318](results/graffiti-pc-318/) | ✅ |
+| **173.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ | **320.** [Logarithmic asymptotic for growing rectangles](results/rectangle-partition-asymptotics/) | ✅ |
+| **174.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | 🟡 | **321.** [Baricz–Pogány's asymptotic-coefficient positivity conjecture](results/baricz-pogany-coefficients/) | ✅ |
+| **175.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ | **322.** [Larsson–Saha–Yokoo’s Figure 17 question](results/lsy-figure-17-arithmetic-additive/) | ✅ |
+| **176.** [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | ⬜ | **323.** [Spivey's three-player War](results/spivey-multiplayer-war/) | ✅ |
+| **177.** [Ulas’s disjoint-block square-product conjecture](results/ulas-disjoint-square-blocks/) | ✅ | **324.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
+| **178.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ✅ | **325.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
+| **179.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ | **326.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | 🟡 |
+| **180.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **327.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | 🟡 |
+| **181.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ | **328.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
+| **182.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ⬜ | **329.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | 🟡 |
+| **183.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ | **330.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
+| **184.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | 🟡 | **331.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | 🟡 |
+| **185.** [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | ✅ | **332.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
+| **186.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | 🟡 | **333.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
+| **187.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | ⬜ | **334.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
+| **188.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ⬜ | **335.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
+| **189.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ | **336.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
+| **190.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | 🟡 | **337.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
+| **191.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | ⬜ | **338.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |
+| **192.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ⬜ | **339.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
+| **193.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | ⬜ | **340.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
+| **194.** [Revised Tan–Zhou conjecture](results/revised-tan-zhou-luroth/) | ✅ | **341.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
+| **195.** [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | ⬜ | **342.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
+| **196.** [Claesson–Dukes–Steingrímsson’s stack-sorting conjecture](results/claesson-dukes-steingrimsson-stack-sorting/) | ⬜ | **343.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
+| **197.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ |  |  |
 
 </details>
 
