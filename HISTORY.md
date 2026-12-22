@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean disproofs of Conjectures 2.8 and 5.1 of Alon, Friedgut, Kalai and Kindler
+
+A new Lean module completes the [formalization](results/afkk-random-induced-subgraphs/FORMALIZATION.md) with no assumed theorem. It disproves Conjecture 2.8 for the positively associated laws, for the strictly positively associated laws and for the binomial law alone. It disproves Conjecture 5.1, also with a cover in place of a partition. It proves the version for regular graphs of degree half their order. An earlier module disproved Conjecture 2.9. The new module uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

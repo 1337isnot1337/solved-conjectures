@@ -17539,7 +17539,22 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `AFKKSamplingConsequences.not_AFKKConjecture28,
+    `AFKKSamplingConsequences.not_AFKKConjecture28_strict,
+    `AFKKSamplingConsequences.not_AFKKConjecture28_binomial,
+    `AFKKSamplingConsequences.not_AFKKConjecture28_of_class,
+    `AFKKSamplingConsequences.epsStar_eq_zero,
+    `AFKKSamplingConsequences.gap_arbitrarily_small,
+    `AFKKSamplingConsequences.mixLaw_covariance,
+    `AFKKSamplingConsequences.not_AFKKConjecture51,
+    `AFKKSamplingConsequences.not_AFKKConjecture51Weak,
+    `AFKKSamplingConsequences.AFKKConjecture51.weak,
+    `AFKKSamplingConsequences.card_neighbors_switching,
+    `AFKKSamplingConsequences.upper_switching,
+    `AFKKSamplingConsequences.succ_switching,
+    `AFKKSamplingConsequences.regular_graphs,
+    `AFKKSamplingConsequences.regular_version]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
