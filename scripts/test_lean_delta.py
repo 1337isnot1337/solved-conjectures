@@ -48,10 +48,19 @@ class DeltaTests(unittest.TestCase):
         mode, (roots, required) = self.select()
         self.assertEqual(mode, "delta")
         self.assertEqual(required, ["Extra.y'"])
+        body = (self.repo / d.AUDIT).read_text().split("#[", 1)[1].split("]", 1)[0]
+        self.assertEqual(audit._names(body), ["Base.x", *required])
         self.assertIn("`Extra.y'", audit.audit_source(roots, required, []))
         self.assertEqual(d.cache_inputs(self.repo / "lean", roots), ["Mathlib.Data.Nat.Basic"])
         with self.assertRaises(ValueError):
             audit.audit_source(roots, ["Extra.y' ]"], [])
+
+    def test_primed_names_preserve_spelling_and_reject_invalid_tokens(self):
+        self.assertEqual(audit._names("`Extra.y, `Extra.y', `Extra.y''"),
+                         ["Extra.y", "Extra.y'", "Extra.y''"])
+        for body in ("`Extra.y', `Extra.y'", "`Extra'.y", "`Extra.y'x", "`Extra.y' ]"):
+            with self.subTest(body=body), self.assertRaises(ValueError):
+                audit._names(body)
 
     def test_new_licence_text_stays_additive(self):
         self.write("lean/LICENSE-source", "terms\n")
