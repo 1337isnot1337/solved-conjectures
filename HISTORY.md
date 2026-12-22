@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — unconditional Lean proof of the reciprocal growth theorem
+
+A new Lean module proves the divisor estimate that the [reciprocal growth theorem](results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md) took from a paper of Ford. With $`\delta=1-(1+\log\log2)/\log2`$ there is a constant $`C`$ such that at most $`CZ/(\log y)^\delta`$ positive integers up to $`Z`$ have a divisor in $`(y,8y]`$, for all $`y\ge2`$ and $`Z\ge y^2`$. The proof is elementary and does not use Ford’s theorem. Together with the earlier construction, the theorem now holds in Lean with no hypothesis: some increasing sequence of positive integers, no term of which is a sum of two or more consecutive terms, has reciprocal sum of exact order $`(\log\log x)^2`$. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the cyclic orbit code results at half dimension
 
 A new Lean module proves the consequences of the [nonexistence theorem for binary Sidon spaces](results/binary-sidon-spaces/FORMALIZATION.md) for cyclic codes. Let $`E`$ be the field with $`2^{2k}`$ elements and let $`k\ge4`$. The only cyclic code of $`k`$-dimensional binary subspaces of $`E`$ with distance at least $`2k-2`$ consists of the scalar copies of the subfield with $`2^k`$ elements, and it has $`2^k+1`$ members. The largest minimum distance of a full-length orbit is $`2k-4`$. The module also proves that $`E`$ has a binary Sidon space of dimension $`k`$ exactly when $`k\le3`$. The modules use only the standard axioms.

@@ -2623,3 +2623,4 @@ import Conjectures.McCreaSingleCrossover
 import Conjectures.BuysOccupancyAsymptotic
 import Conjectures.TuranAugmentedPentagonDensity
 import Conjectures.BinarySidonCyclicCodes
+import Conjectures.ErdosReciprocalGrowthDivisorBound

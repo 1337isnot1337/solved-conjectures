@@ -15,7 +15,7 @@ One dense interval contributes a constant to the reciprocal sum. The proof fits 
 
 [Written proof](reciprocal-growth.md) · [Sources and verification](reciprocal-sources.md) · [Finite checker](check_reciprocal_growth.py)
 
-**Lean status:** partial. [`ErdosConsecutiveReciprocalGrowth.lean`](../../lean/Conjectures/ErdosConsecutiveReciprocalGrowth.lean) constructs the sequence and proves both bounds, using only the standard axioms. A weakened form of Ford’s published divisor estimate enters as an explicit hypothesis and is not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`ErdosConsecutiveReciprocalGrowth.lean`](../../lean/Conjectures/ErdosConsecutiveReciprocalGrowth.lean) constructs the sequence and proves both bounds from a weak form of Ford’s divisor estimate. [`ErdosReciprocalGrowthDivisorBound.lean`](../../lean/Conjectures/ErdosReciprocalGrowthDivisorBound.lean) proves that form by an elementary argument. Only the standard axioms are used. See the [formalization scope](FORMALIZATION.md).
 
 ## Scope and verification
 
