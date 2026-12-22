@@ -28,6 +28,13 @@ REQUIRED = [
     "TutteGrowth.root_step_decay",
     "TutteGrowth.rootMap_error",
     "TutteGrowth.response_mono",
+    "TutteGrowth.fixed_unique_below",
+    "TutteGrowth.fixed_unique",
+    "TutteGrowth.leastRoot_spec",
+    "TutteGrowth.leastRoot_le",
+    "TutteGrowth.tree_squeeze",
+    "TutteGrowth.leastRoot_endpoint",
+    "TutteGrowth.pressure_factor_pos",
 ]
 
 

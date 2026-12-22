@@ -64,6 +64,44 @@ needed at successive deletions still requires proof.
 [TreeMap.lean](Conjectures/TutteGrowth/TreeMap.lean) proves an exact difference
 formula for $`f`$, monotonicity and the interval bounds for $`z f(t)^k`$.
 
+## Choosing the tree limit
+
+Suppose $`w>0`$, $`-1-w<c\le 1`$ and $`0<z<1`$. For $`k`$ children with the
+same incoming ratio $`t`$, the outgoing ratio is $`z f(t)^k`$. Start with any
+value in the unit interval at the leaves. Even if this value changes with the depth,
+the ratio at the root tends to the unique fixed point in that interval.
+
+[FixedPoint.lean](Conjectures/TutteGrowth/FixedPoint.lean) proves uniqueness.
+At every positive fixed point, $`\log t-k\log f(t)=\log z`$. The derivative of the
+left side has the sign of
+
+```math
+ Q(t)=(1+w+ct)(1+(c+w)t)-kw(1+w+c)t.
+```
+
+For $`0<x<y\le 1`$,
+
+```math
+ yQ(x)-xQ(y)=(y-x)(1+w-c(c+w)xy)>0.
+```
+
+Two fixed points would give a zero of the derivative between them. Since the
+left side of the logarithmic equation reaches zero at one, the derivative would
+have to become positive again. The inequality rules this out.
+
+[Iteration.lean](Conjectures/TutteGrowth/Iteration.lean) bounds every such iteration
+by the ones started at zero and one. The two bounds are monotone and converge to
+fixed points, hence to the same value. This is the scalar part of the argument.
+To use it for regular graphs one still needs to control the errors and the
+possibly different messages from the children.
+
+At $`z=1`$ uniqueness can fail. [Field.lean](Conjectures/TutteGrowth/Field.lean)
+proves that the least fixed point tends to the least endpoint fixed point as the
+field increases to one. Each finite lower iterate is continuous there. Taking
+their supremum gives the lower bound, and monotonicity in the field gives the upper
+bound. When $`-1-w<c<-1`$ and $`k\ge 2`$, the least fixed point $`r`$ stays below
+$`-1/c`$ even at the endpoint. In particular $`1+cz f(r)^{k+1}>0`$.
+
 ## Reproduction
 
 From a checkout with the pinned Mathlib dependencies built, run
@@ -81,6 +119,6 @@ The candidate does not change the accepted package or its verification status.
 
 OpenAI Codex and Cinna Davis continued the formalization begun by Claude Opus 5.6.
 Claude wrote the first five modules through the connection bound. OpenAI Codex
-checked and corrected those files, added the single-edge recursion and estimates
-and ran the audit and replay. The written result has its own authorship record.
+checked and corrected those files, added the single-edge recursion, the error estimates
+and the scalar convergence proof and ran the audit and replay. The written result has its own authorship record.
 If you use this formalization, please cite the repository and the relevant commit.
