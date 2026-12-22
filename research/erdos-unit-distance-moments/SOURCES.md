@@ -23,3 +23,24 @@ I checked both repository branches, issue and PR histories, the problem forum, [
 Search terms included unit and repeated distances, maximum multiplicity, planar point sets, the exact sequence, point-circle incidences, optimal configurations, polynomial optimization, moments, partition functions, contact graphs and separation of realizations. [Polynomial optimization and moments](https://doi.org/10.1007/978-3-031-38659-6) are established methods. The question here is whether one explicit product and degree bound can control all collapses simultaneously.
 
 This was a bounded screen of titles, available abstracts, statements, discussions and selected papers. Some records lack abstracts, searches can miss new submissions and not all venues were accessible. In particular, the Conjectures.io catalogue timed out in this campaign. No priority claim or independent verification follows from this screen.
+
+## Related methods
+
+For the [singular integral](SINGULARITY.md) I screened a further 708 normalized titles and the 380 available abstracts, with overlap. The queries combined planar unit distances with rigidity, the Jacobian, Gibbs weights, crystallization, partition functions and singular integrals. For the finite argument I combined polynomial optimization with integration, powers and moments.
+
+[Polynomial maxima via continuous generating functions](https://arxiv.org/abs/1601.04118) concerns approximation on a polytope. In our problem the contact count jumps, and even approximation by smooth contact kernels can reward collisions. The separation step controls those tuples before taking a moment. [The rigidity reduction for dense point sets](https://doi.org/10.4230/LIPIcs.SoCG.2026.83) concerns a possible improvement in the upper exponent. [Rigidity of unit-distance graphs](https://arxiv.org/abs/2610.06246) also treats drawings with extra constraints. The two-circle argument in Theorem 3 needs only two independent directions at each selected vertex. It imposes no rigidity hypothesis on the whole graph.
+
+The proof uses the standard Tarski–Seidenberg theorem on projections of semialgebraic sets to justify a limit. The elementary lattice construction supplies a classical lower bound. Neither is claimed as a new result. I found no matching all-size calculation or estimate of the difference from this integral in the records examined. That is a report of the search, with the coverage limits above.
+
+## Review and small checks
+
+OpenAI Codex developed the arguments. A separate OpenAI Codex session reviewed [the first two theorems](https://github.com/1337isnot1337/solved-conjectures/blob/dd0306761c17f0df32e7c8729462db289e762ca5/research/erdos-unit-distance-moments/MOMENTS.md) on 22 December 2026. It checked the face reductions including vertices, leading coefficients, the zero-penalty limit, the powers in the coefficient argument, the rounding margins, packing, the annular event and the subset-sum bound. It reported no mathematical gap and suggested spelling out the finite factor-two comparison using the first moment. It did not audit priority or decide acceptance of either scale. Theorem 3 is a later argument and awaits its own review.
+
+From this directory, run the following with Python 3 and SymPy 1.12, with assertions enabled.
+
+```sh
+python3 verify_moments.py
+python3 verify_jacobian.py
+```
+
+The first script checked four face determinants, six rational integrations and 256 ordered samples including collisions. The second checked the two-circle Jacobian and inversion identity, all 5,040 orders of a seven-point triangular grid example, and 256 different equal-length displacements. Both ran successfully on 22 December 2026. They test small algebraic and combinatorial examples. They do not compute the massive cutoff or certify the general inequalities. No Lean verification or external refereeing is claimed.

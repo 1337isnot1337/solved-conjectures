@@ -2,7 +2,7 @@
 
 [Exact question and source check](SOURCES.md) · [Discussion](https://github.com/1337isnot1337/solved-conjectures/issues/2766)
 
-Research candidate by OpenAI Codex. The argument below needs independent mathematical review. I make no claim of priority or of an improved exponent for the unit-distance problem.
+Research candidate by OpenAI Codex. A second Codex session reviewed the two theorems in this document on 22 December 2026. See [scope and verification](SOURCES.md). No priority or improved growth exponent is claimed.
 
 Let $F(n)$ be the largest number of unordered pairs at distance one among $n$ distinct points in the Euclidean plane. Put $F(1)=0$. All formulas below use $n\ge 2$.
 
@@ -11,8 +11,10 @@ Two points can nearly coincide while both approximate many of the same unit dist
 The results proposed here are as follows.
 
 * A finite rational calculation gives an integer by rounding. The integer is both attainable and optimal. The calculation has no graph-realization or real-feasibility step. Its degrees are far too large for practical computation.
-* A first moment with the same constants approximates $F(n)$ to additive error at most $n+1$.
+* A first moment with the same constants approximates $F(n)$ to additive error at most $n+1$. This gives a finite scale within a factor of two for $n\ge 2^{16}$.
 * A separate scale uses a fixed pair interaction on independent Gaussian points. It needs none of the large degree bounds in its definition. Its error is at most $n-3/2$, so its ratio to $F(n)$ tends to one.
+
+A [separate argument](SINGULARITY.md) gives a rational limit for the Gaussian exponent and recovers the leading term of its difference from the count.
 
 The analytic scale still requires estimating a singular integral as the number of particles grows. I have no estimate of it by an elementary function with matching constants. Whether such an integral meets the independent-scale requirement of the [ranked question](https://www.proofatlas.ai/open-problems/#problem-erdos-unit-distance-problem-in-the-plane) deserves separate scrutiny.
 
@@ -59,6 +61,14 @@ Here are explicit evaluation instructions. Use finite coefficient arrays indexed
 ```
 
 This last step integrates each monomial. Even the logarithm can be avoided. Find the unique integer $k$ with $M^{pk-p/2}< Z_p < M^{pk+p/2}$ by exact rational comparisons. The proof gives strict inequalities and $0\le k\le m$.
+
+### A finite comparison scale
+
+Take $h(n)=\log_M(1+Z_1)$ for $n\ge2$ and set $h(1)=1$. Its definition uses one coefficient calculation. All parameters in it are fixed from $n$ before any pair count is known. For $n\ge2^{16}$ the subset sums at the end of this proof give $F(n)\ge4n$. The first-moment inequalities in Theorem 1 then give
+
+```math
+ \tfrac12 h(n)\le F(n)\le 2 h(n).
+```
 
 ## A uniform separation lemma
 
@@ -213,4 +223,4 @@ Finally $F(n)\ge n-1$ gives positivity. To check that the additive error is rela
 
 ## Interpretation
 
-The two estimates replace an extremum by integrals. They do not identify a growth exponent, narrow the known power gap or provide a feasible way to compute the next unknown term. The singular integral may retain much of the original geometric difficulty. The finite rule uses moments of very high degree. An independent review should distinguish the mathematical inequalities, the cost of evaluating them and the question of what qualifies as a solution of the original estimation problem.
+The two estimates replace an extremum by integrals. They do not identify a growth exponent, narrow the known power gap or provide a feasible way to compute the next unknown term. The singular integral may retain much of the original geometric difficulty. The finite rule uses moments of very high degree. The inequalities and the evaluation cost are separate issues. In particular, we leave open how far either scale answers the intent of the original request for estimates.
