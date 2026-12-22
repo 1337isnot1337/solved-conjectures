@@ -1,0 +1,1 @@
+Feasible nonnegative integers p,q satisfy q ≤ p, p+q+1 = n and E ≤ binom(p+1,2)+binom(q+1,2). A family is a subset of edges in which each distinct pair lies together on some simple cycle of length ℓ, potentially different for each pair.

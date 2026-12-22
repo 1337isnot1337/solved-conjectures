@@ -1,0 +1,1 @@
+There is a positive integer B such that for every pair of integers r,k ≥ 2 some simple graph has positive order n divisible by r, with n ≤ B r³ k (log(2k))ᴮ using the natural logarithm. It has no clique of size k+1, and every subset of at least n/r vertices contains a clique of size k.

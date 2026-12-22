@@ -1,0 +1,1 @@
+A vertex subset has rank at least zero if nonempty. It has rank at least d+1 if some vertex of the graph splits it into neighbors and nonneighbors both of rank at least d. Containment is an injection on vertices preserving adjacency and nonadjacency.

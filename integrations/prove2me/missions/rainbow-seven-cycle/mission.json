@@ -1,0 +1,43 @@
+{
+  "name": "Exact pairwise edge threshold for odd cycles",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeOddCyclePairs.exact_minimum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeOddCyclePairs",
+      "title": "Exact pairwise edge threshold for odd cycles — definitions",
+      "file": "Definitions/Def_Prove2MeOddCyclePairs.lean",
+      "natural_language_statement": "A feasible pair gives two clique sizes p+1 and q+1 sharing one vertex with enough edges in total. The family sizes count edge sets in which each distinct pair occurs together on a simple cycle, represented by distinct vertices in cyclic order.",
+      "source": "Plasma AI, The seven-cycle case of the maximal anti-Ramsey conjecture, §8, https://github.com/plasma-ai/erdos-809/blob/eb385a88c1c98f88cafcc7d833abfb86d63b8bfc/paper/c7_threshold.pdf#page=11",
+      "tags": [
+        "odd-cycles",
+        "anti-ramsey",
+        "extremal-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ff13e90d47ea75b13eaf34657d04aac5a6648c91a6f487b5b111159034c62051"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOddCyclePairs.exact_minimum",
+      "title": "Exact pairwise edge threshold for odd cycles",
+      "file": "missions/rainbow-seven-cycle/goal.lean",
+      "natural_language_statement": "For an absolute c > 0, large n, odd 7 ≤ ℓ ≤ cn and 1 ≤ j ≤ cn, put E = ⌊n²/4⌋+j. Minimize p ≥ q ≥ 0 with p+q = n−1 and binomial(p+1,2)+binomial(q+1,2) ≥ E. Among graphs of order n with at least E edges, the minimum size of a largest edge family in which every pair lies on a common simple ℓ-cycle is E−binomial(q+1,2). [Original source](https://github.com/plasma-ai/erdos-809/blob/eb385a88c1c98f88cafcc7d833abfb86d63b8bfc/paper/c7_threshold.pdf#page=11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rainbow-seven-cycle/EXACT.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rainbow-seven-cycle/REVIEW.md)",
+      "source": "Plasma AI, The seven-cycle case of the maximal anti-Ramsey conjecture, §8, https://github.com/plasma-ai/erdos-809/blob/eb385a88c1c98f88cafcc7d833abfb86d63b8bfc/paper/c7_threshold.pdf#page=11",
+      "tags": [
+        "odd-cycles",
+        "anti-ramsey",
+        "extremal-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6f1333f5ff7d77c14264a3b31987523e4b4a3e0a7c4f6a90ec55e46fbef6d31f"
+    }
+  ]
+}

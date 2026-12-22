@@ -1,0 +1,41 @@
+{
+  "name": "A normal limit criterion for skew tableaux",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSkewMajor.normal_iff",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSkewMajor",
+      "title": "A normal limit criterion for skew tableaux — definitions",
+      "file": "Definitions/Def_Prove2MeSkewMajor.lean",
+      "natural_language_statement": "Standard tableaux are linear extensions of the cell order. The major index sums the one-based labels whose successor lies in a lower row. Skew diagrams are order-convex. The distribution is uniform over the standard tableaux.",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.6, https://arxiv.org/pdf/1905.00975#page=26",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ec2b2cdefd0cd430db0bc26ae959227c48e680a0b08a83765e9741c5e40476e4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSkewMajor.normal_iff",
+      "title": "A normal limit criterion for skew tableaux",
+      "file": "missions/bks-skew-normality/goal.lean",
+      "natural_language_statement": "For skew diagrams with eventually positive major-index variance, the standardized major index tends in distribution to the standard Gaussian exactly when the number of cells outside a longest row or column tends to infinity. [Original source](https://arxiv.org/pdf/1905.00975#page=26) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-skew-normality/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-skew-normality/AUDIT.md)",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.6, https://arxiv.org/pdf/1905.00975#page=26",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b88d691bb36ba40e4ba7041514240338c8fb590104a48415c1be768fb2183ddf"
+    }
+  ]
+}

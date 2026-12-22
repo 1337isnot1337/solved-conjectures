@@ -1,0 +1,41 @@
+{
+  "name": "Avoiding consecutive sums with large reciprocal mass",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeReciprocalGrowth.large_mass",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeReciprocalGrowth",
+      "title": "Avoiding consecutive sums with large reciprocal mass — definitions",
+      "file": "Definitions/Def_Prove2MeReciprocalGrowth.lean",
+      "natural_language_statement": "The mass sums reciprocal terms strictly below the real cutoff. Positivity and strict increase make the index bound by the ceiling sufficient.",
+      "source": "Erdős, Some of my forgotten problems in number theory, (19)–(20), https://hrj.episciences.org/125/pdf#page=9",
+      "tags": [
+        "consecutive-sums",
+        "additive-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "00e71e9399f161138a0350a4f4de672e24db4b80b8fcdc0685ee90016024f474"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeReciprocalGrowth.large_mass",
+      "title": "Avoiding consecutive sums with large reciprocal mass",
+      "file": "missions/erdos-consecutive-reciprocal-growth/goal.lean",
+      "natural_language_statement": "Construct one increasing sequence of positive integers avoiding all sums of at least two consecutive terms, with reciprocal mass below x of order (log log x)² for all sufficiently large x. [Original source](https://hrj.episciences.org/125/pdf#page=9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ErdosConsecutiveReciprocalGrowth.lean)",
+      "source": "Erdős, Some of my forgotten problems in number theory, (19)–(20), https://hrj.episciences.org/125/pdf#page=9",
+      "tags": [
+        "consecutive-sums",
+        "additive-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "9c823738d817a0177dcc85d1855898d3829ee178da4fe75fcb573a20f096a5cf"
+    }
+  ]
+}

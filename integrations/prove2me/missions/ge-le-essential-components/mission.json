@@ -1,0 +1,41 @@
+{
+  "name": "One-shift density gain from a sparse integer component",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeIntegerComponents.one_shift",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIntegerComponents",
+      "title": "One-shift density gain from a sparse integer component — definitions",
+      "file": "Definitions/Def_Prove2MeIntegerComponents.lean",
+      "natural_language_statement": "The prefix frequency is the proportion of [1,n] in the set. Its least value over all nonempty prefixes through N is the finite analogue of Schnirelmann density.",
+      "source": "Ge and Lê, Essential components in vector spaces over finite fields, p. 2, https://home.olemiss.edu/~leth/papers/essential_components.pdf#page=2 and Erdős problem 38, https://www.erdosproblems.com/38",
+      "tags": [
+        "additive-combinatorics",
+        "essential-components"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "acd4d30e1c0f548e39b201b5b777c5632b6feb64e05b708fab0a5ea5fe49bf0c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntegerComponents.one_shift",
+      "title": "One-shift density gain from a sparse integer component",
+      "file": "missions/ge-le-essential-components/goal.lean",
+      "natural_language_statement": "For each positive integer r there is one set H of nonnegative integers, containing zero and every power of two, with Oᵣ((log x)^(1+1/r)) elements through x. Given A ⊆ ℕ and N ≥ 1, let α be the minimum proportion of A in [1,m] over 1 ≤ m ≤ N. Some positive b in H gives A ∪ (A+b) proportion at least α + α(1−α)/(3072(r+2)) in [1,N]. [Original source](https://home.olemiss.edu/~leth/papers/essential_components.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ge-le-essential-components/deterministic.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ge-le-essential-components/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GeLeEssentialComponents.lean)",
+      "source": "Ge and Lê, Essential components in vector spaces over finite fields, p. 2, https://home.olemiss.edu/~leth/papers/essential_components.pdf#page=2 and Erdős problem 38, https://www.erdosproblems.com/38",
+      "tags": [
+        "additive-combinatorics",
+        "essential-components"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5aad9b046b7847948c4dc653ad6f58221afa0fac7c51b611de1f33a5604caadf"
+    }
+  ]
+}

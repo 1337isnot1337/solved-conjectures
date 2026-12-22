@@ -1,0 +1,41 @@
+{
+  "name": "A Sidon basis with exact order after every finite deletion",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFiniteDeletion.exact_jump",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFiniteDeletion",
+      "title": "A Sidon basis with exact order after every finite deletion — definitions",
+      "file": "Definitions/Def_Prove2MeFiniteDeletion.lean",
+      "natural_language_statement": "The Sidon condition compares unordered pairs with repetitions. The order predicate requires eventual coverage by distinct terms and infinitely many failures at every smaller positive order even with repetitions.",
+      "source": "Erdős and Nathanson, 1980, p. 155, https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2",
+      "tags": [
+        "additive-bases",
+        "sidon-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "51bbe591683222b1c45178aed31aaee237aaafdc5258ec7f3f451abd3696d1d9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFiniteDeletion.exact_jump",
+      "title": "A Sidon basis with exact order after every finite deletion",
+      "file": "missions/erdos-nathanson-simultaneous-orders/goal.lean",
+      "natural_language_statement": "For each h ≥ 4 there is a Sidon set A of nonnegative integers containing zero, of least asymptotic order h, whose least order becomes h+2 after deleting any nonempty finite subset. At the least orders, all sufficiently large integers have representations by distinct terms. The lower bounds allow repetitions. [Original source](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-nathanson-simultaneous-orders/construction.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-nathanson-simultaneous-orders/REVIEW.md)",
+      "source": "Erdős and Nathanson, 1980, p. 155, https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2",
+      "tags": [
+        "additive-bases",
+        "sidon-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d168a0b0067edd740e56646fb5c4bb4cb95c1578fdf331751e047e384b96004d"
+    }
+  ]
+}

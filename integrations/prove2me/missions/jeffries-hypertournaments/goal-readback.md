@@ -1,0 +1,1 @@
+For each integer r ≥ 2 there is a natural C such that for every integer n ≥ r and every rank assignment there exist a positive integer F ≤ C n^r and a layered array with F layers. For every subset S of size s between two and r inclusive, each player in S has exactly F^s divided by s plus that player’s score in S wins.

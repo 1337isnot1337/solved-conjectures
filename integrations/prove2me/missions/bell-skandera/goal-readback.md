@@ -1,0 +1,1 @@
+For every polynomial with nonnegative integer coefficients and constant coefficient one whose complex roots are all real, there is a finite family of finite subsets of the natural numbers closed under taking all subsets. For every nonnegative integer j, the number of members of size j is the coefficient of degree j.

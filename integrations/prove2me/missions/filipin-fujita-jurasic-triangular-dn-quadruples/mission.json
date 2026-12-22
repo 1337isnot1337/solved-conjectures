@@ -1,0 +1,41 @@
+{
+  "name": "The nonextendible triangular pair for primes of the form 4k ± 1",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTriangularPairs.prime_obstruction",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTriangularPairs",
+      "title": "The nonextendible triangular pair for primes of the form 4k ± 1 — definitions",
+      "file": "Definitions/Def_Prove2MeTriangularPairs.lean",
+      "natural_language_statement": "Each product of two distinct entries plus n must be a triangular number. Cardinality four imposes distinctness.",
+      "source": "Filipin, Fujita and Jurasić, Conjecture 1.3, https://arxiv.org/abs/2611.25270",
+      "tags": [
+        "diophantine-tuples",
+        "triangular-numbers"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "49c3cc7af63155ce8adaf4af7aad7fdd01cf9ffd5bab998b0764083ca07ad32a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTriangularPairs.prime_obstruction",
+      "title": "The nonextendible triangular pair for primes of the form 4k ± 1",
+      "file": "missions/filipin-fujita-jurasic-triangular-dn-quadruples/goal.lean",
+      "natural_language_statement": "If k is odd and positive, p = 4k ± 1 is prime and n = (p²−1)/8, then no triangular D(n)-quadruple of distinct positive integers contains n and 2n. [Original source](https://arxiv.org/abs/2611.25270) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md)",
+      "source": "Filipin, Fujita and Jurasić, Conjecture 1.3, https://arxiv.org/abs/2611.25270",
+      "tags": [
+        "diophantine-tuples",
+        "triangular-numbers"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "671bf47c93a909b7847ade661b0c320306332c858b09b3ea9fa68844e263b9b7"
+    }
+  ]
+}

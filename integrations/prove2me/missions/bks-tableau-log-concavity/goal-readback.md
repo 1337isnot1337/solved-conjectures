@@ -1,0 +1,1 @@
+There are real constants 0 < c < C such that for every sufficiently large natural n, the fraction of shapes of size n failing major-index coefficient log-concavity is at least exp(−C√n) and at most exp(−c√n).

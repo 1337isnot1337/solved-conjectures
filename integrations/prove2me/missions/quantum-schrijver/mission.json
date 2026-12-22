@@ -1,0 +1,41 @@
+{
+  "name": "The sharp quantum Schrijver factor in order three",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeQuantumThree.sharp_factor",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeQuantumThree",
+      "title": "The sharp quantum Schrijver factor in order three — definitions",
+      "file": "Definitions/Def_Prove2MeQuantumThree.lean",
+      "natural_language_statement": "Balance requires three positive semidefinite trace-one matrices summing to the identity. The mixed discriminant sums determinants over column assignments by permutations, using real parts for both sides of the inequality.",
+      "source": "Eriksson, Problem 8.2, first part, p. 19, https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19",
+      "tags": [
+        "mixed-discriminants",
+        "positive-semidefinite-matrices"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "71198934af592e49331faa3a44fcbae9c66c8af7c0b75be8a3b9db6df549f3ee"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeQuantumThree.sharp_factor",
+      "title": "The sharp quantum Schrijver factor in order three",
+      "file": "missions/quantum-schrijver/goal.lean",
+      "natural_language_statement": "For three Hermitian positive semidefinite matrices Aᵢ of order three with trace one and sum I, the mixed discriminant D of the matrices Aᵢ(I−Aᵢ) is at least 7/4 times the product of det(I−Aᵢ). No larger factor works uniformly. D is the coefficient of z₁z₂z₃ in the determinant of the corresponding linear pencil. [Original source](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/quantum-schrijver/sharp-three.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/quantum-schrijver/AUDIT.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/QuantumSchrijver.lean)",
+      "source": "Eriksson, Problem 8.2, first part, p. 19, https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19",
+      "tags": [
+        "mixed-discriminants",
+        "positive-semidefinite-matrices"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a61fb922c6e54d993850e5182a7cdb5e6b251be8d15f0ab1dc55e43d0498fb76"
+    }
+  ]
+}

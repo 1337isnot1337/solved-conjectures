@@ -1,0 +1,1 @@
+For every integer j ≥ 4, there is a statistic whose mean for all sufficiently large n equals a rational polynomial in n of degree exactly j. A single list of patterns of lengths at most 7j−2 evaluates to twice the statistic on every permutation of every size, yet no list with the same length bound evaluates to the statistic itself on all such permutations.

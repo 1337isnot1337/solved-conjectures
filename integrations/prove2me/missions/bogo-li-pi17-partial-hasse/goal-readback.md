@@ -1,0 +1,1 @@
+For every prime p other than 2 and 17, every field of characteristic p and every u satisfying u²=u+4, put h=(p−1)/2 and D=5h. In the h-th power of the family polynomial, the coefficient of Xᵏ tʲ vanishes for j+k > D and otherwise equals the coefficient of Xᵏ t^(D−k−j), for every pair of nonnegative integers j,k.

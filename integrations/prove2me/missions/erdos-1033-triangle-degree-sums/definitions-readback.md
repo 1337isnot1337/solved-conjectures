@@ -1,0 +1,1 @@
+Normalized degree is degree divided by the number of vertices. The coefficient y is required to lie strictly between 1.46387722696 and 1.46387722697 and satisfy 384y⁷ + 1744y⁶ − 832y⁵ − 86712y⁴ + 379016y³ − 697963y² + 617212y − 215708 = 0.

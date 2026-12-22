@@ -1,0 +1,1 @@
+There is an absolute real C > 0 such that for each integer k ≥ 2 some sequence meeting these conditions has all sufficiently late consecutive gaps at most k/2+C√(k log k), using the natural logarithm. For every such order k, every sequence meeting the Poisson conditions and every ε > 0, arbitrarily late consecutive gaps are strictly greater than ceil(k/2)−ε.

@@ -1,0 +1,1 @@
+For finite I and nonnegative integer weights w, the mass M sums w(m)/m² over m in I. The hit count at n counts those m in I admitting n = am²+b with integers a ≥ a₀ and 0 ≤ b < w(m). The tail probability is the fraction of integers 1 through X whose hit count differs from M by at least ηM in absolute value.

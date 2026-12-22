@@ -1,0 +1,41 @@
+{
+  "name": "A uniform local limit for tableau major index",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTableauLocal.uniform_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTableauLocal",
+      "title": "A uniform local limit for tableau major index — definitions",
+      "file": "Definitions/Def_Prove2MeTableauLocal.lean",
+      "natural_language_statement": "Standard tableaux are linear extensions of the cell order. The major index sums the one-based labels whose successor lies in a lower row. Straight shapes are lower sets. The longest line may be a row or a column.",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.5, https://arxiv.org/pdf/1905.00975#page=25",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "4b46f8564bf73dbcf0277adb98279fa737ee5ad61f0a1d963ea58e41c3e55415"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTableauLocal.uniform_bound",
+      "title": "A uniform local limit for tableau major index",
+      "file": "missions/bks-tableau-local-limit/goal.lean",
+      "natural_language_statement": "One absolute positive constant bounds the local Gaussian error times the standard deviation and the number of cells off a longest line, for every straight shape of positive variance and every integer. [Original source](https://arxiv.org/pdf/1905.00975#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-local-limit/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-local-limit/AUDIT.md)",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.5, https://arxiv.org/pdf/1905.00975#page=25",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8a50f35b9e4c4a879dbac2fc2a3df39d2bbcc7ee34a4ded1630f4888f8fb0b96"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+For every simple graph on n vertices with a nonempty independent set A of average normalized degree D ≥ 1/2, and every coefficient y as specified, suppose that every edge with both endpoints outside A has endpoint normalized degrees summing to at most y−D. Then four times the edge count is at most n².

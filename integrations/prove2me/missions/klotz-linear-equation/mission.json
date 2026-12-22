@@ -1,0 +1,41 @@
+{
+  "name": "Klotz’s logarithmic density for one equation",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeKlotzApproximation.density_approximation",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeKlotzApproximation",
+      "title": "Klotz’s logarithmic density for one equation — definitions",
+      "file": "Definitions/Def_Prove2MeKlotzApproximation.lean",
+      "natural_language_statement": "A free set is a set of positive integers with no solution even when variables repeat. The harmonic sum includes the endpoint N, and its supremum is taken afresh over all free sets for each N.",
+      "source": "Klotz, p. 23, https://matwbn.icm.edu.pl/ksiazki/aa/aa32/aa3213.pdf#page=5",
+      "tags": [
+        "logarithmic-density",
+        "additive-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2e9c1f27cdf67a0bd6f1170bb600adea719ac0f3eaf3e09b19e411d932b4a342"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeKlotzApproximation.density_approximation",
+      "title": "Klotz’s logarithmic density for one equation",
+      "file": "missions/klotz-linear-equation/goal.lean",
+      "natural_language_statement": "For any positive number of integer coefficients, let L(N) be the supremum over solution-free sets A of positive integers of H(A,N), their reciprocal sum through N. Repetitions are allowed in solutions of the homogeneous equation. For every ε > 0, some single free A has an ordinary logarithmic density, the limit of H(A,N)/log N, at least limsup L(N)/log N minus ε. [Original source](https://matwbn.icm.edu.pl/ksiazki/aa/aa32/aa3213.pdf#page=5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/klotz-linear-equation/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/klotz-linear-equation/audit.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/KlotzLinearEquation.lean)",
+      "source": "Klotz, p. 23, https://matwbn.icm.edu.pl/ksiazki/aa/aa32/aa3213.pdf#page=5",
+      "tags": [
+        "logarithmic-density",
+        "additive-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "0aebdf7da15e10d17b38edb1df05c849bf17a80772681b13bb2a3fdd272208a0"
+    }
+  ]
+}

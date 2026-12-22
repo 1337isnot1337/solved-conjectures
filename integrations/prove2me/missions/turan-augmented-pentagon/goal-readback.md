@@ -1,0 +1,1 @@
+For any integer r ≥ 2, any finite simple graph F of chromatic number exactly three and any real ε > 0, all sufficiently large n have the following property. Every family of r-element subsets of an n-element set avoiding such a copy has at most (1/r + ε) times binomial(n,r) members.

@@ -1,0 +1,1 @@
+For every balanced triple the left side is at least 7/4 times the determinant product. For every real c > 7/4 some balanced triple has strictly positive determinant product and left side strictly less than c times that product.

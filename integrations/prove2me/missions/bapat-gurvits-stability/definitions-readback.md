@@ -1,0 +1,1 @@
+For n complex square matrices of order n, the mixed discriminant is the coefficient of the product of all n variables in the determinant of their linear combination with these variables as coefficients. The variance sum adds the squared absolute values of all entries of each matrix minus I/n, across all matrices.

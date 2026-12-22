@@ -1,0 +1,1 @@
+For a finite set of integers A, the signed set consists of sums of r members minus sums of s members, with repetitions allowed and empty sums equal to zero. For a step d, a start is an element of the signed set whose predecessor at distance d is absent.

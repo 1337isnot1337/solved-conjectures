@@ -1,0 +1,43 @@
+{
+  "name": "Small witnesses against the density Folkman conjecture",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDensityFolkman.small_witness",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDensityFolkman",
+      "title": "Small witnesses against the density Folkman conjecture — definitions",
+      "file": "Definitions/Def_Prove2MeDensityFolkman.lean",
+      "natural_language_statement": "A clique is a finite vertex set in which every two distinct vertices are adjacent.",
+      "source": "Hàn, Rödl and Szabó, Section 5, Conjecture 1, https://page.mi.fu-berlin.de/szabo/PDF/folkman.pdf#page=18",
+      "tags": [
+        "folkman-numbers",
+        "cliques",
+        "ramsey-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2bd3e32cce2c843cc0974fb4540ec204698f72f242bdc25aec76b56f0e6b777a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDensityFolkman.small_witness",
+      "title": "Small witnesses against the density Folkman conjecture",
+      "file": "missions/bollobas-erdos-tuza-maximum-sets/goal.lean",
+      "natural_language_statement": "For an absolute positive integer B and all integers r,k ≥ 2, there exists a graph of positive order n divisible by r, with n ≤ B r³ k log(2k)^B, no clique of order k+1 and a k-clique in every set of at least n/r vertices. [Original source](https://page.mi.fu-berlin.de/szabo/PDF/folkman.pdf#page=18) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bollobas-erdos-tuza-maximum-sets/density-folkman.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bollobas-erdos-tuza-maximum-sets/lines-review.md)",
+      "source": "Hàn, Rödl and Szabó, Section 5, Conjecture 1, https://page.mi.fu-berlin.de/szabo/PDF/folkman.pdf#page=18",
+      "tags": [
+        "folkman-numbers",
+        "cliques",
+        "ramsey-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c0e6dd38ce26d04665b9152fa111e103311e193ef6f71b938cadc8a50c3e791f"
+    }
+  ]
+}
