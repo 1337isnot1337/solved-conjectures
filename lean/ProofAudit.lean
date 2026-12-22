@@ -16961,7 +16961,21 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `ExtraspecialDavenport.volkmann_formula_false,
+    `ExtraspecialDavenport.exists_productOneFree_3357,
+    `ExtraspecialDavenport.smallDavenport_ge_3357,
+    `ExtraspecialDavenport.volkmann_formula_fails_of_ge,
+    `ExtraspecialDavenport.smallDavenport_lower_bound,
+    `ExtraspecialDavenport.smallDavenport_extraspecial_lower_bound,
+    `ExtraspecialDavenport.smallDavenport_eq_of_volkmann_upper_bound,
+    `ExtraspecialDavenport.lower_bound_propagation,
+    `ExtraspecialDavenport.smallDavenport_bddAbove,
+    `ExtraspecialDavenport.exists_card_eq_smallDavenport,
+    `ExtraspecialDavenport.Extraspecial.card_eq,
+    `ExtraspecialDavenport.Extraspecial.exponent_eq,
+    `ExtraspecialDavenport.Extraspecial.card_center,
+    `ExtraspecialDavenport.Extraspecial.commutator_eq_center]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

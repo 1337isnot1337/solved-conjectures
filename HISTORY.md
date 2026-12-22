@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the rank-1,673 disproof of Volkmann’s formula
+
+A new Lean module proves this project’s [disproof of Volkmann’s small Davenport formula](results/extraspecial-davenport/FORMALIZATION.md) at rank 1,673 and the lower bound $`4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$. The kernel checks the finite certificate. The exact value takes Volkmann’s upper bound as an explicit hypothesis, so the entry’s Lean status is partial. Volkmann independently disproved the formula, later at rank 31. The module uses only the standard axioms.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.

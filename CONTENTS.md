@@ -433,7 +433,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Volkmann’s small Davenport conjecture](results/extraspecial-davenport/) | Andreas Volkmann independently disproved the all-rank formula at [rank 166](https://doi.org/10.5281/zenodo.25151812) and then [rank 31](https://doi.org/10.5281/zenodo.25222814). Our rank-1,673 construction gives $`d(E_s\times C_3^r)=4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$. Volkmann’s rank-31 lists extend the formula to $`s+r\ge33`$. | ⬜ Not formalized | [Explicit proof](results/extraspecial-davenport/PROOF.md) · [Realization theorem](results/extraspecial-davenport/REALIZATION.md) · [Submission history](https://doi.org/10.5281/zenodo.25220790) · [Audit](results/extraspecial-davenport/REVIEW.md) · [Verifier](results/extraspecial-davenport/check.py) |
+| [Volkmann’s small Davenport conjecture](results/extraspecial-davenport/) | Andreas Volkmann independently disproved the all-rank formula at [rank 166](https://doi.org/10.5281/zenodo.25151812) and then [rank 31](https://doi.org/10.5281/zenodo.25222814). Our rank-1,673 construction gives $`d(E_s\times C_3^r)=4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$. Volkmann’s rank-31 lists extend the formula to $`s+r\ge33`$. | Partial | [Explicit proof](results/extraspecial-davenport/PROOF.md) · [Realization theorem](results/extraspecial-davenport/REALIZATION.md) · [Submission history](https://doi.org/10.5281/zenodo.25220790) · [Audit](results/extraspecial-davenport/REVIEW.md) · [Verifier](results/extraspecial-davenport/check.py) · [Lean scope](results/extraspecial-davenport/FORMALIZATION.md) |
 
 ## Finite subgroups and p-Jordan groups
 
