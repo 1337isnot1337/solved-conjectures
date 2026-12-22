@@ -1643,7 +1643,7 @@ Run `python3 -I -B results/erdos-963-dissociated-subsets/checks.py` from the rep
 
 ## Cohen’s logarithmic question on monochromatic progressions
 
-Run `python3 -I -O -B results/erdos-187-cohen/verify.py` to exercise the grid, box and cut arguments on 4,400 progressions. The construction for arbitrarily many levels is in the [written proof](../results/erdos-187-cohen/PROOF.md). [Checks and limitations](../results/erdos-187-cohen/CHECKS.md)
+The Lean module [`Erdos187Cohen.lean`](../lean/Conjectures/Erdos187Cohen.lean) and its submodules prove the coloring bound and the negative answer to Cohen’s question. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-187-cohen/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-187-cohen/verify.py` to exercise the grid, box and cut arguments on 4,400 progressions. The construction for arbitrarily many levels is in the [written proof](../results/erdos-187-cohen/PROOF.md). [Checks and limitations](../results/erdos-187-cohen/CHECKS.md)
 
 ## Frankl–Füredi's zero-or-two problem
 

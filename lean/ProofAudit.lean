@@ -16961,7 +16961,11 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `Erdos187Cohen.exists_coloring_progression_bound,
+    `Erdos187Cohen.exists_coloring_maxLength_bound,
+    `Erdos187Cohen.exists_coloring_maxLength_little_o,
+    `Erdos187Cohen.cohen_logarithmic_guarantee_false]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the coloring for Cohen’s question
+
+New Lean modules prove the [negative answer to Cohen’s logarithmic question](results/erdos-187-cohen/FORMALIZATION.md) in Erdős problem 187. One two-coloring of the integers has monochromatic progressions of length $`O(\log d/\log\log d)`$ for every large common difference $`d`$. No external theorem is assumed, and the entry’s Lean status is now full. The optimal rate remains open. The modules use only the standard axioms.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.
