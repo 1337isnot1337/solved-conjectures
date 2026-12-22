@@ -44,3 +44,15 @@ python3 verify_jacobian.py
 ```
 
 The first script checked four face determinants, six rational integrations and 256 ordered samples including collisions. The second checked the two-circle Jacobian and inversion identity, all 5,040 orders of a seven-point triangular grid example, and 256 different equal-length displacements. Both ran successfully on 22 December 2026. They test small algebraic and combinatorial examples. They do not compute the massive cutoff or certify the general inequalities. No Lean verification or external refereeing is claimed.
+
+## Anchors and fields of definition
+
+[Theorem 4](ANCHORS.md) concerns the same planar maximum. Three contacts determine a centre. The question is how few initial points can determine all the others in a graph close to the maximum. The earlier ordering argument pays for vertices regardless of their neighbours' other contacts. The two-round method exploits the bound of two common neighbours, then uses different degree weights for the different stages.
+
+[Contagious Sets in Expanders](https://doi.org/10.1137/1.9781611973730.131) studies activation by an initial set and a threshold on the number of active neighbours. Its examples involve girth or expansion assumptions. Here triangles and four-cycles are allowed, the degrees may vary, and a replacement inequality comes from the extremal problem itself. The proof includes its own local activation estimate.
+
+I checked records for [rigidity of unit-distance graphs](https://arxiv.org/abs/2610.06246), [realizations of Hamming graphs](https://arxiv.org/abs/2609.13757), and [coordinate fields of two particular graphs](https://arxiv.org/abs/2607.19995). These works address different families or properties. A [separate abstract](https://arxiv.org/abs/2601.18831) discusses complete bipartite configurations and an exponent improvement. In the distinct planar setting even two vertices have at most two common neighbours. An argument requiring a copy of $K_{3,3}$ cannot apply.
+
+On 22 December 2026 I searched OpenAlex, Crossref and DataCite for variants of the unit-distance question with rigidity, trilateration, activation, contagious sets, coordinate fields, algebraic degree and realisation. The activation and field searches returned 446 and 386 distinct normalized titles respectively, with abstracts for 252 and 201. The lists overlap. I screened titles and the relevant available abstracts. I found no matching result on pinning and joint degree as a function of the extremal number of edges. This is a bounded search, and it does not certify originality.
+
+[The exact checks](verify_anchors.py) cover 1,680 pairs of circles in six fans, 438 centre reconstructions on hexagonal patches of the triangular lattice and four multiplication matrices for a polynomial with weights 1 and 2. All passed with Python 3.12 and SymPy 1.14.0. They test examples only.
