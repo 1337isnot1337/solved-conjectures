@@ -2,7 +2,7 @@
 
 [Statement and proof](PROOF.md) · [Checks](check.py) · [Issue 1865](https://github.com/1337isnot1337/solved-conjectures/issues/1865)
 
-**12 December 2026 UTC.** Author self-audit of the written proof. No independent mathematical review, external refereeing or Lean verification. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) concerns publication procedure.
+**12 December 2026 UTC.** Author self-audit of the written proof. No independent mathematical review or external refereeing. The theorems have since been [proved in Lean](FORMALIZATION.md). The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) concerns publication procedure.
 
 ## Target and contribution
 

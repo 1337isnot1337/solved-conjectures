@@ -1342,7 +1342,7 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 ## Yan–Peng disjoint-union conjecture
 
-Run `python3 results/yan-peng-disjoint-unions/check.py` for exact-fraction examples of the sampling weights, random and deterministic rounding, and cancellation after deleting a set from a weighted host. See the [proof](../results/yan-peng-disjoint-unions/PROOF.md) and [scope of the checks](../results/yan-peng-disjoint-unions/AUDIT.md). The large-order theorem is a written argument with an author self-audit. No independent mathematical review or Lean verification.
+The Lean module [`YanPengDisjointUnions.lean`](../lean/Conjectures/YanPengDisjointUnions.lean) and its submodules prove the disjoint-union theorem for all sufficiently large total orders. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/yan-peng-disjoint-unions/FORMALIZATION.md). Run `python3 results/yan-peng-disjoint-unions/check.py` for exact-fraction examples of the sampling weights, random and deterministic rounding, and cancellation after deleting a set from a weighted host. See the [proof](../results/yan-peng-disjoint-unions/PROOF.md) and [scope of the checks](../results/yan-peng-disjoint-unions/AUDIT.md). The large-order theorem has an author self-audit and no independent mathematical review.
 
 ## Yan–Peng linear hypergraph conjecture
 
