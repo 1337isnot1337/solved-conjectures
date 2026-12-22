@@ -96,6 +96,20 @@ theorem root_tendsto (hw : 0 < w) (hk : 1 ≤ k) {R : ℝ → ℝ}
         linarith, by linarith⟩)
     exact (h.least s hs.1 (hs.2.trans ht1.le) (by dsimp only at he; linarith)).trans hs.2
 
+theorem rate_zero_pos (hw : 0 < w) (hk : 1 ≤ k) (h₀ : 0 < t) (h₁ : t < 1) :
+    0 < rate (k + 1) w (-1 - w) t := by
+  have h1r : 0 < 1 - t := by linarith
+  have h1w : 0 < 1 + w := by linarith
+  rw [← cx_zero (w := w)]
+  have eJ : fJ w (cx w 0) t = (1 + w) * (1 - t) ^ 2 := by
+    rw [fJ, fA_cx_zero, fB_cx_zero, cx_zero]; ring
+  have pJ : 0 < fJ w (cx w 0) t := by rw [eJ]; positivity
+  refine div_pos ?_ (mul_pos hw (Real.rpow_pos_of_pos pJ _))
+  rw [fA_cx_zero, fB_cx_zero, cx_zero, mul_pow]
+  have h₂ : 1 + w < (1 + w) ^ (k + 1) := lt_self_pow₀ (by linarith) (by omega)
+  have h₃ := pow_pos h1r (k + 1)
+  nlinarith
+
 /-- The rate at `x = 0`, `y = 1 + w`. -/
 theorem rate_tendsto_zero (hw : 0 < w) (hk : 2 ≤ k) {R : ℝ → ℝ}
     (hR : ∀ x, 0 < x → IsRoot w (cx w x) k (R x)) :
@@ -117,17 +131,13 @@ theorem rate_tendsto_zero (hw : 0 < w) (hk : 2 ≤ k) {R : ℝ → ℝ}
   have eJ : fJ w (cx w 0) (root₀ w k) = (1 + w) * (1 - root₀ w k) ^ 2 := by
     rw [fJ, fA_cx_zero, fB_cx_zero, cx_zero]; ring
   have pJ : 0 < fJ w (cx w 0) (root₀ w k) := by rw [eJ]; positivity
-  have pN : 0 < fA w (cx w 0) (root₀ w k) ^ (k + 1) +
-      cx w 0 * fB w (cx w 0) (root₀ w k) ^ (k + 1) := by
-    rw [fA_cx_zero, fB_cx_zero, cx_zero, mul_pow]
-    have h₂ : 1 + w < (1 + w) ^ (k + 1) := lt_self_pow₀ (by linarith) (by omega)
-    have h₃ := pow_pos h1r (k + 1)
-    nlinarith
   have hlim : Tendsto (fun x => rate (k + 1) w (cx w x) (R x)) (𝓝[>] 0)
       (𝓝 (rate (k + 1) w (cx w 0) (root₀ w k))) := by
     refine Tendsto.div ((hA.pow _).add (hx.mul (hB.pow _))) (tendsto_const_nhds.mul
       (hJ.rpow_const (.inl pJ.ne'))) (mul_pos hw (Real.rpow_pos_of_pos pJ _)).ne'
-  exact hlim.log (div_pos pN (mul_pos hw (Real.rpow_pos_of_pos pJ _))).ne'
+  refine hlim.log (ne_of_gt ?_)
+  rw [cx_zero]
+  exact rate_zero_pos hw (by omega) h₀ h₁
 
 namespace RegularSeq
 
