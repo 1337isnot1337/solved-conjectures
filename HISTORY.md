@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the unit-fraction density theorem
+
+New Lean modules prove the [density theorem for Erdős problem 301](results/erdos-301-density/FORMALIZATION.md) with no assumed theorem: the upper limit equals the infimum of the finite divisor bounds, and the exceptional sizes have finite logarithmic weight. The theorem covers every hereditary condition preserved by common division. The removal, transfer and numerical results are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.

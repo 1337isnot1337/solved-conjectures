@@ -1243,7 +1243,7 @@ These check exact probability laws, ranks of residue matrices and interpolation 
 
 ## Erdős’s all-length unit-fraction problem
 
-Run `python3 results/erdos-301-density/check_density.py` for exact subset-sum maxima, the prime decompositions through 16 and two finite divisor bounds. The [proof](../results/erdos-301-density/proof.md) gives the upper limit and controls exceptional sizes. The [source notes](../results/erdos-301-density/prior-art.md) distinguish the result from existing bounds and from the two-summand problem.
+The Lean module [`Erdos301Density.lean`](../lean/Conjectures/Erdos301Density.lean) and its submodules prove the density theorem for Erdős 301. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-301-density/FORMALIZATION.md). Run `python3 results/erdos-301-density/check_density.py` for exact subset-sum maxima, the prime decompositions through 16 and two finite divisor bounds. The [proof](../results/erdos-301-density/proof.md) gives the upper limit and controls exceptional sizes. The [source notes](../results/erdos-301-density/prior-art.md) distinguish the result from existing bounds and from the two-summand problem.
 
 Run `python3 results/erdos-301-density/check_trees.py` for the [compatible-split theorem](../results/erdos-301-density/tree-removal.md). It reconstructs branch sums and checks the exponent margins on small trees. The [audit](../results/erdos-301-density/tree-audit.md) distinguishes these finite calculations from the written argument and the remaining crossing case.
 

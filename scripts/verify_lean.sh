@@ -8677,6 +8677,18 @@ modules=(
   Conjectures.LocallyRamseyShortSlots
   Conjectures.LocallyRamseyShortLemmaTwo
   Conjectures.LocRamLower
+  Conjectures.Erdos301Density.Basic
+  Conjectures.Erdos301Density.Mertens
+  Conjectures.Erdos301Density.Divisors
+  Conjectures.Erdos301Density.Bounds
+  Conjectures.Erdos301Density.Limsup
+  Conjectures.Erdos301Density.Bonferroni
+  Conjectures.Erdos301Density.Sieve
+  Conjectures.Erdos301Density.Kernel
+  Conjectures.Erdos301Density.Decomp
+  Conjectures.Erdos301Density.Comparison
+  Conjectures.Erdos301Density.ComparisonReal
+  Conjectures.Erdos301Density
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
