@@ -17582,7 +17582,25 @@ run_cmd do
     `RainbowSevenCycle.threshold_palette_linear_error,
     `RainbowSevenCycle.exact_odd_cycle_threshold,
     `RainbowSevenCycle.exact_one_extra_edge_threshold,
-    `RainbowSevenCycle.exact_seven_cycle_one_extra_edge]
+    `RainbowSevenCycle.exact_seven_cycle_one_extra_edge,
+    `DensityFolkman.vertexFolkman_card_lower,
+    `DensityFolkman.vertexFolkman_of_densityFolkman,
+    `DensityFolkman.exists_gq_lifted_graph,
+    `DensityFolkman.global_accounting_bound,
+    `DensityFolkman.valiant_brebner_routing_lemma,
+    `DensityFolkman.sparseAssignment_of_tuz,
+    `DensityFolkman.sparseAssignment_unconditional,
+    `DensityFolkman.ColoringSetup.fColor_proper,
+    `DensityFolkman.ColoringSetup.hasIndepNum_FGraph,
+    `DensityFolkman.ColoringSetup.hasHittingAtLeast_FGraph,
+    `DensityFolkman.coloringLemma_of_tuz,
+    `DensityFolkman.coloringLemma_unconditional,
+    `DensityFolkman.uniformHitting_unconditional,
+    `DensityFolkman.erdosRogers_uniform,
+    `DensityFolkman.densityFolkman_main,
+    `DensityFolkman.han_rodl_szabo_conjecture1_disproof,
+    `DensityFolkman.uniformHitting_of_tuz,
+    `DensityFolkman.densityFolkman_main_of_tuz]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

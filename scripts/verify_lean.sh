@@ -9561,6 +9561,27 @@ modules=(
   Conjectures.RainbowSevenCycleExactBound
   Conjectures.RainbowSevenCycleExactCrossing
   Conjectures.RainbowSevenCycle
+  Conjectures.DensityFolkmanDefs
+  Conjectures.DensityFolkmanSymplectic
+  Conjectures.DensityFolkmanWp
+  Conjectures.DensityFolkmanLinesTools
+  Conjectures.DensityFolkmanLinesColor
+  Conjectures.DensityFolkmanLinesProb
+  Conjectures.DensityFolkmanLinesMain
+  Conjectures.DensityFolkmanAccounting
+  Conjectures.DensityFolkmanRouting
+  Conjectures.DensityFolkmanCircuit
+  Conjectures.DensityFolkmanCircBuild
+  Conjectures.DensityFolkmanExpander
+  Conjectures.DensityFolkmanColoringGraph
+  Conjectures.DensityFolkmanColoringBuild
+  Conjectures.DensityFolkmanColoringSize
+  Conjectures.DensityFolkmanColoringAlphaCert
+  Conjectures.DensityFolkmanColoringAlpha
+  Conjectures.DensityFolkmanColoringMatch
+  Conjectures.DensityFolkmanColoringHit
+  Conjectures.DensityFolkmanColoringMain
+  Conjectures.DensityFolkman
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
