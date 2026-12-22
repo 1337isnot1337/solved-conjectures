@@ -4,7 +4,7 @@
 
 **Written proof, 12 December 2026, corrected 18 December.**
 [Author review and correction](all-degrees-audit.md#correction-of-18-december-2026).
-No independent review or complete Lean verification.
+The [Lean proof](README.md#lean-verification) verifies the theorem and sharpness.
 
 ## Theorem
 
