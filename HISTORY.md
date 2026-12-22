@@ -4,6 +4,14 @@
 
 A new Lean module proves the [positive half of the answer to Problem 9/C](results/erdos-galvin-hajnal-four-configuration-avoidance/FORMALIZATION.md) of Erdős, Galvin and Hajnal from CH, with no other hypothesis. In ZFC there is a triple system of chromatic number $`\aleph_1`$ on $`2^{\aleph_0}`$ vertices that contains none of $`T_1,T_3,T_4,T_9`$. Under CH it lives on $`\omega_1`$. The module also proves that no such system exists on $`\omega_1`$ if every pair coloring that uses each color at most twice admits a partition of $`\omega_1`$ into countably many rainbow sets. The consistency of that principle, the Cohen constructions and so the independence statement are not formalized, and the entry’s Lean status is partial. The module uses only the standard axioms.
 
+## 22 December 2026 — Lean proof of the exact rate for forbidden distances
+
+New Lean modules prove the [exact exponential rate](results/bukh-independent-distances/FORMALIZATION.md) for the number of colours that $`k`$ dilates of a compact set of distances can force, in every dimension from two up and with no assumed theorem. Bukh’s question on algebraically independent distances therefore has a complete Lean disproof, with $`m^{-k}`$ colours on a finite set of points. The rigidity theorem is adapted from Plasma AI’s formalization of Erdős problem 173, which extends work of OpenAI. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the criterion for planar limit shapes
+
+New Lean modules prove the [criterion for limit shapes](results/fpp-limit-shapes/FORMALIZATION.md) of planar first-passage percolation with no assumed theorem. A compact convex set occurs for independent, identically distributed edge times exactly when it passes finite rational tests at every precision, for one fixed class. The lists of polygons come from an executable definition, and Lean proves that its search stops. The shape theorem is adapted from the Lean Pool project of Scott Armstrong, Ahmed Bou-Rabee and Justin Leder. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the two-summand theorem for the Erdős similarity problem
 
 A new Lean module proves the [partial result on Erdős 120](results/erdos-120-similarity/FORMALIZATION.md) with no assumed theorem. Suppose $`X`$ contains arbitrarily large finite blocks whose points are not too close together, in the precise sense stated there, and let $`Y`$ be any infinite set of reals. For every $`\eta\gt0`$ one compact subset of $`[0,1]`$ of measure greater than $`1-\eta`$ contains no translate of $`t(X+Y)`$ or $`t(X-Y)`$ for any real $`t\ne0`$. The module also proves both examples, including $`X=\{1/n!:n\ge1\}`$. The similarity problem remains open. The module uses only the standard axioms.

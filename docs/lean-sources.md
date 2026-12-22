@@ -41,6 +41,7 @@ Sizes, licences and toolchains were read from the repositories on 22 December 20
 
 - Additive and extremal combinatorics: [LeanCamCombi](https://github.com/YaelDillies/LeanCamCombi), [LeanAPAP](https://github.com/YaelDillies/LeanAPAP), [PFR](https://github.com/teorth/pfr).
 - Planar graphs and list coloring: [planar-list-colouring](https://github.com/jtraverso/planar-list-colouring).
+- Distance graphs of the plane, rigidity of rotation averages and invariant means: [erdos-173](https://github.com/plasma-ai/erdos-173), which extends files of OpenAI’s collection.
 - Real-rooted polynomials and interlacing: [RealRooted](https://github.com/PerAlexandersson/RealRooted).
 - Analytic number theory: [PrimeNumberTheoremAnd](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd).
 - Harmonic analysis and probability: [Carleson](https://github.com/fpvandoorn/carleson), [Brownian motion](https://github.com/RemyDegenne/brownian-motion).
