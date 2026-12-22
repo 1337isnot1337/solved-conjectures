@@ -16961,7 +16961,18 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `Erdos1192QuadraticEnergy.energy_lower_bound,
+    `Erdos1192QuadraticEnergy.graph_energy_lower,
+    `Erdos1192QuadraticEnergy.graph_energy_upper,
+    `Erdos1192QuadraticEnergy.graph_energy_upper_cubic,
+    `Erdos1192QuadraticEnergy.graph_threshold_sharp,
+    `Erdos1192QuadraticEnergy.graph_threshold_sharp_cubic,
+    `Erdos1192QuadraticEnergy.energy_threshold_iff,
+    `Erdos1192QuadraticEnergy.energy_threshold_iff_cubic,
+    `Erdos1192QuadraticEnergy.energy_lower_bound_union,
+    `Erdos1192QuadraticEnergy.digit_energy_lower_bound_int,
+    `Erdos1192QuadraticEnergy.digit_energy_lower_bound_zmod]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
