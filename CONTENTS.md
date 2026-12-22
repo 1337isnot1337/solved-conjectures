@@ -755,7 +755,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | Constructs convex-hull-preserving finite-subset retractions with a dimension-free linear Lipschitz bound, uniformly for every target size. | Not formalized | [Proof](results/kovalev-lipschitz-clustering/PROOF.md) · [Audit](results/kovalev-lipschitz-clustering/AUDIT.md) |
+| [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | Constructs convex-hull-preserving finite-subset retractions with a dimension-free linear Lipschitz bound, uniformly for every target size. | Complete | [Proof](results/kovalev-lipschitz-clustering/PROOF.md) · [Audit](results/kovalev-lipschitz-clustering/AUDIT.md) · [Lean scope](results/kovalev-lipschitz-clustering/FORMALIZATION.md) |
 
 ## Strictly convex normed coloring
 

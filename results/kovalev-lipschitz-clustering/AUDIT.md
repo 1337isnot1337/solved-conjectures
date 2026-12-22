@@ -4,4 +4,4 @@ The exact targets are [Kovalev, arXiv:2610.31555, Questions 6.5 and 6.6](https:/
 
 Independent derivations checked branch contraction, the derivative telescoping, continuity across collisions, the moving-cut estimate, and Hausdorff stability. The explicit general bound is 2+32(n−1); the asymptotic order is optimal uniformly over target sizes for every nonzero normed space. The separate shorter proof in the consecutive case and the normed-space theorem both extend to spaces with a Lipschitz Wasserstein barycenter.
 
-No Lean verification, external review or absolute priority claim is made.
+The retraction theorem has since been [proved in Lean](FORMALIZATION.md). No external review or absolute priority claim is made.

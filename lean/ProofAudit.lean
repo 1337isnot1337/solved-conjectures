@@ -17348,7 +17348,10 @@ run_cmd do
     `Erdos158TwoRepresentations.Boxes.digit_restriction,
     `Erdos158TwoRepresentations.Boxes.digit_restriction_two,
     `Erdos158TwoRepresentations.Boxes.exceptional_scales,
-    `Erdos158TwoRepresentations.Boxes.counterexample_digit_dependence]
+    `Erdos158TwoRepresentations.Boxes.counterexample_digit_dependence,
+    `KovalevLipschitzClustering.linear_retraction,
+    `KovalevLipschitzClustering.linear_retraction_sharper,
+    `KovalevLipschitzClustering.linear_retraction_complex]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

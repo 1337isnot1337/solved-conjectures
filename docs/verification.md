@@ -1969,6 +1969,10 @@ Run `python3 results/soukup-complementary-graph-product/verify_grid_patterns.py`
 
 Run `python3 -I -B results/fallat-xing-spread/check_patterns.py` and `python3 -I -B results/fallat-xing-spread/check_split.py`. These standard-library scripts certify nine masks over 25 rational intervals and four Bernstein boxes with 33,462 coefficients each. Both are essential parts of the proposed computer-assisted proof. The [audit](../results/fallat-xing-spread/REVIEW.md) distinguishes the imported preprint results and auxiliary tests from the local certificates. No independent review or Lean verification.
 
+## Kovalev’s linear Lipschitz clustering questions
+
+The Lean module [`KovalevLipschitzClustering.lean`](../lean/Conjectures/KovalevLipschitzClustering.lean) proves the [retraction theorem](../results/kovalev-lipschitz-clustering/PROOF.md) for every real or complex normed space. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kovalev-lipschitz-clustering/FORMALIZATION.md).
+
 ## Kostrykin–Makarov–Motovilov subspace perturbation conjectures
 
 Lean proves [both theorems](../lean/Conjectures/KMMResult.lean) for possibly unbounded operators and their [sharpness](../lean/Conjectures/KMMSharp.lean). The shared check runs through `scripts/verify_lean.sh`. See the [scope](../results/kmm-subspace-perturbation/README.md#verification).
