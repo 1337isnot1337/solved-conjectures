@@ -9,7 +9,7 @@ Greg Malen asks in [Section 5 of *Measurable Chromatic Number of Spheres*](https
  \qquad\big(1/\sqrt3-\epsilon\lt r\le1/\sqrt3\big).
 ```
 
-In particular one can take $`r=1/\sqrt3`$. More generally, if $`r\ge1/\sqrt3`$ and $`r\ne1/\sqrt2`$, any four unit-distance-independent Borel sets on $`S^2(r)`$ leave a set of positive area uncovered. Here and below we allow a colour class to be empty. Measurability is with respect to completed surface area. The proof does not determine whether four arbitrary colours suffice at the displayed radius.
+In particular one can take $`r=1/\sqrt3`$. More generally, if $`r\ge1/\sqrt3`$ and $`r\ne1/\sqrt2`$, any four unit-distance-independent Borel sets on $`S^2(r)`$ leave a set of positive area uncovered. Here and below we allow a colour class to be empty. Measurability is with respect to completed surface area. The proof does not determine whether four arbitrary colours suffice at the displayed radius. Lean [verifies the theorem](README.md#verification) by a variant of this argument.
 
 The upper bound of five at $`1/\sqrt3`$ is due to Straus, as [Simmons records on pages 473–474](https://doi.org/10.1017/S1446788700019315). Malen's Theorem 1.1 gives the lower bound of five for many larger radii. At the radius needed here each point on a circle of unit-distance neighbours has exactly one neighbour on that circle, its antipode there. Two colours work on one such circle. We show that a positive-length family of these circles cannot all use just two colours. This gives enough control of the colours around **every** point of the sphere to rule out four.
 

@@ -8677,6 +8677,28 @@ modules=(
   Conjectures.LocallyRamseyShortSlots
   Conjectures.LocallyRamseyShortLemmaTwo
   Conjectures.LocRamLower
+  Conjectures.SphereFiveSplit
+  Conjectures.SphereFivePullback
+  Conjectures.SphereFiveQuat
+  Conjectures.SphereFiveTangent
+  Conjectures.SphereFiveNonsing
+  Conjectures.SphereFiveLocal
+  Conjectures.SphereFiveColour
+  Conjectures.SphereFiveThreeA
+  Conjectures.SphereFiveNeighbour
+  Conjectures.SphereFiveThreeB
+  Conjectures.SphereFiveNear
+  Conjectures.SphereFiveAngle
+  Conjectures.SphereFiveWeak
+  Conjectures.SphereFiveCompact
+  Conjectures.SphereFiveLimit
+  Conjectures.SphereFiveTopology
+  Conjectures.SphereFiveLift
+  Conjectures.SphereFiveNoFour
+  Conjectures.SphereFiveInterval
+  Conjectures.SphereFiveColouring
+  Conjectures.SphereFiveHopf
+  Conjectures.SphereFiveMain
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

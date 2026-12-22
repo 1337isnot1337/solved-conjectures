@@ -16961,7 +16961,12 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `SphereFive.measChromatic_eq_five,
+    `SphereFive.four_leave_area,
+    `SphereFive.four_leave_area_near,
+    `SphereFive.five_suffice,
+    `SphereFive.area_sphere]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
