@@ -1,6 +1,6 @@
 # Erdős–Purdy conjecture
 
-**Lean status:** none in the shared package. See the separately checked mission below.
+**Lean status:** partial. A point-transitive abelian action gives a block size of multiplicity at least the number of points. The projective-plane and other design estimates remain written. [Lean source](../../lean/Conjectures/PurdyAbelian.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#purdyabelian)
 
 In a nontrivial pairwise balanced design on $`v`$ points with a point-transitive abelian automorphism group, at least $`v`$ blocks have one size. A power improvement over the square-root lower bound also holds for finite noncollinear point sets in a projective plane over any field. For $`O(v)`$ blocks cut from boundedly many quadratic layers in large characteristic, a size occurs $`\Omega(v^{3/4})`$ times on any positive-density point set, and $`\Omega(v)`$ times on full rows of positive density.
 

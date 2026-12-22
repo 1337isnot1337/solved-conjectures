@@ -2,7 +2,7 @@
 
 Research date: 20 November 2026 (America/Chicago).
 
-Status: complete proposed proof. Two independent internal reviews found no mathematical gap; the bounded source audit found no prior full endpoint theorem. This is the named all-degree extension attributed to Malek in Cheon and Wanless's discussion of Minc Conjecture 3. It is a subsidiary in the Minc source chain, not a second resolution of the already proved permanent case. No Lean verification is part of this work.
+Status: complete proposed proof. Two independent internal reviews found no mathematical gap; the bounded source audit found no prior full endpoint theorem. This is the named all-degree extension attributed to Malek in Cheon and Wanless's discussion of Minc Conjecture 3. It is a subsidiary in the Minc source chain, not a second resolution of the already proved permanent case. A later [Lean check](../../docs/verification/shared-lean-20261218.md#malekslice) covers scalar steps of the argument.
 
 ## Statement
 

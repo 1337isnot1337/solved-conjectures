@@ -24,7 +24,7 @@ at `3/8`.
 The [exact 27-module gate](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44524198858/job/135562276051)
 passed fresh strict source checks, an all-owned declaration audit including
 private declarations, and stock-kernel replay of every module.
-[Scope and endpoints](../../docs/lean-status.md#complete-unrestricted-two-speed-insertion-theorem) ·
+[Scope and endpoints](../../docs/lean-checkpoints-2.md#complete-unrestricted-two-speed-insertion-theorem) ·
 [Raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/two-insertions-exact-44524198858/receipt.json) ·
 [Verification details](../../docs/two-insertion-component-verification.md).
 

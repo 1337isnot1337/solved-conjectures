@@ -6,6 +6,8 @@ One fixes a conjugacy class. The other collects **all** involutions
 of odd length, including in reducible groups. They have different answers
 according to the arguments here.
 
+**Lean status:** partial. In the order-96 Coxeter system with one edge labeled six and three isolated vertices the first five odd counts are 5, 9, 8, 9, 1. This refutes Conjecture 6.2(ii). Part (i) and the classification remain written. [Lean source](../../lean/Conjectures/HartRowleyOdd.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#hartrowleyodd)
+
 ## Part (ii) has a counterexample of order 96
 
 Take a diagram with a single edge labelled 6 and three isolated
@@ -61,7 +63,7 @@ A further Clang 17 run with undefined-behavior checks reproduced the
 GCC 13 moment output for all 223,181 triples byte for byte. The
 [part (ii) audit](ODD-AUDIT.md) covers the disproof separately.
 These are author checks. Neither argument has independent mathematical
-review or Lean verification.
+review. The shared Lean proof covers the disproof in part (ii).
 
 * [Class calculation and proof files](https://github.com/1337isnot1337/solved-conjectures/tree/2ad745f6309b4cfd51b30693a5d84c44cb0557de/research/hart-rowley-type-b) · [Issue #1641](https://github.com/1337isnot1337/solved-conjectures/issues/1641)
 * [Odd profiles and computation](https://github.com/1337isnot1337/solved-conjectures/tree/18275009ef70163a1855a8e41171b07a835f5cec/research/hart-rowley-odd-involutions) · [Issue #1683](https://github.com/1337isnot1337/solved-conjectures/issues/1683)

@@ -4,6 +4,18 @@
 
 New Lean modules prove the [endpoint bound for Erdős problem 1194](results/erdos-1194-perfect-differences/FORMALIZATION.md) with no assumed theorem. One set of positive integers represents every $`n\ge1`$ exactly once as a difference, with larger endpoint $`O(n^{2.9999})`$. The Lean proof uses fixed polynomial projections and finite counting in place of random fields and isomorphisms. The counting function of the set is not formalized, so the entry’s Lean status is partial. The optimal exponent remains open. The modules use only the standard axioms.
 
+## 22 December 2026 — Lean proof that no uniform width gives four colors
+
+New Lean modules prove the negative answer to [Hutchinson, Richter and Seymour’s question](results/hutchinson-richter-seymour/FORMALIZATION.md) with no assumed theorem. For every width $`r\ge3`$ and chromatic number $`k\ge5`$, all large genera have triangulations with exactly these values and all degrees divisible by six. The proof replaces Thomassen’s five-list-color theorem with a direct coloring in layers. The upper bounds on a sufficient width remain written proofs. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of Erdős’s spanning hypercube theorem
+
+New Lean modules prove the [positive answer to Erdős 1035](results/erdos-1035-spanning-hypercube/FORMALIZATION.md) with no assumed theorem. One constant $`c\gt 0`$ works in every dimension $`d`$: minimum degree above $`(1-c)2^d`$ on $`2^d`$ vertices forces a spanning hypercube. The modules follow the argument in [Howe, Huffman, Kohlmeyer and Kruer’s paper](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf), which differs from the written proof here. The entry’s Lean status is now full. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the strict star theorem for double partitions
+
+New Lean modules prove the [main theorem of the Holroyd–Talbot entry](results/holroyd-talbot/FORMALIZATION.md) with no assumed theorem. In every disjoint union of at least three complete multipartite graphs with at least two parts each, a heaviest intersecting family of independent sets is a full star up to and including the boundary $`2r=\mu`$. The independent-trace inequality, the signed-lift theorems and the near-extremal construction are also proved. The clique-tree and recognition theorems are not formalized, so the entry’s Lean status is partial. The unrestricted conjecture remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — Prove2Me proofs
 
 The [mission archive](integrations/mission-proofs/) now links 132 solutions for 130 completed goals to 126 results. It also includes [36 supporting proofs](integrations/mission-proofs/SUPPORT.md). Each result links the submitted statement and Lean source, with separate credit for ports of earlier proofs. Prove2Me checked these submissions. The shared Lean package and its verification badges are unchanged.
@@ -15,6 +27,12 @@ Every result in the [Results table](README.md) now has its own rank from 1 to 34
 ## 22 December 2026 — Twenty contributed Lean proofs
 
 [FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the twenty Lean proofs described in the next twenty entries, in pull requests [#2715](https://github.com/1337isnot1337/solved-conjectures/pull/2715), [#2716](https://github.com/1337isnot1337/solved-conjectures/pull/2716), [#2717](https://github.com/1337isnot1337/solved-conjectures/pull/2717), [#2718](https://github.com/1337isnot1337/solved-conjectures/pull/2718), [#2719](https://github.com/1337isnot1337/solved-conjectures/pull/2719), [#2720](https://github.com/1337isnot1337/solved-conjectures/pull/2720), [#2722](https://github.com/1337isnot1337/solved-conjectures/pull/2722), [#2723](https://github.com/1337isnot1337/solved-conjectures/pull/2723), [#2724](https://github.com/1337isnot1337/solved-conjectures/pull/2724), [#2725](https://github.com/1337isnot1337/solved-conjectures/pull/2725), [#2726](https://github.com/1337isnot1337/solved-conjectures/pull/2726), [#2727](https://github.com/1337isnot1337/solved-conjectures/pull/2727), [#2728](https://github.com/1337isnot1337/solved-conjectures/pull/2728), [#2729](https://github.com/1337isnot1337/solved-conjectures/pull/2729), [#2730](https://github.com/1337isnot1337/solved-conjectures/pull/2730), [#2731](https://github.com/1337isnot1337/solved-conjectures/pull/2731), [#2732](https://github.com/1337isnot1337/solved-conjectures/pull/2732), [#2733](https://github.com/1337isnot1337/solved-conjectures/pull/2733), [#2734](https://github.com/1337isnot1337/solved-conjectures/pull/2734) and [#2735](https://github.com/1337isnot1337/solved-conjectures/pull/2735). Ten cover everything their entry states. The other ten cover part of it.
+
+## 22 December 2026 — Lean proofs for 50 more results
+
+Lean covers 33 of these entries in full and 17 in part. The [report](docs/verification/shared-lean-20261218.md) gives the exact scope, sources and checking command for each. Among the complete ones are the arbitrary-cardinal [bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/), the [Lassalle refinement](results/defant-engen-miller-lassalle/), [Pomerance and Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/), the [double-angle tiling](results/erdos-634-double-angle/) and the [binomial equation exponents](results/binomial-sidon/). For [Erdős 1035](results/erdos-1035-spanning-hypercube/) the shared proof still takes the large-dimension construction as a hypothesis.
+
+The [Lean status](docs/lean-status.md) page now links to its older checkpoints instead of listing each one.
 
 ## 22 December 2026 — Lean proof of the countable trumping criterion and boundary counterexamples
 

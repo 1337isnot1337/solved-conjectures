@@ -1,6 +1,6 @@
 # Audit of the independent-trace and separator results
 
-12 December 2026. This is an author check of a written argument. There has been no independent mathematical review, external refereeing or Lean verification. The repository owner's [temporary review permission](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) covers the missing independent review.
+12 December 2026. This is an author check of a written argument. There has been no independent mathematical review or external refereeing. The main theorems have since been [proved in Lean](FORMALIZATION.md). The repository owner's [temporary review permission](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) covers the missing independent review.
 
 ## Statements and source match
 

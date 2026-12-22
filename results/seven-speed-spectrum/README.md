@@ -18,4 +18,4 @@ The new seven-coordinate critical-plane and large-norm statements supply Renault
 
 The quantitative results concern positive primitive natural speed vectors with Euclidean norm at least `7 * 42^10`. Below loneliness `1/7`, such a vector is a permutation of `[1,2,3,4,5,6,7*s]` for an integer `s >= 1`, and its loneliness is `s/(7*s+1)`. The family equivalence puts the strict loneliness inequality on the left side of its equivalence. No separate distinctness premise is added. The six-speed classification remains an assumption; these implications do not establish the full seven-speed classification.
 
-[Exact scope and evidence](../../docs/lean-status.md#seven-coordinate-implications-with-the-five-speed-input-discharged).
+[Exact scope and evidence](../../docs/lean-checkpoints-2.md#seven-coordinate-implications-with-the-five-speed-input-discharged).

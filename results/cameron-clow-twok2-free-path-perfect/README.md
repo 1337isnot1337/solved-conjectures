@@ -2,6 +2,8 @@
 
 **Status:** Disproved.
 
+**Lean status:** full. Arbitrarily large vertex-critical graphs free of induced 2K₂ and P₅ have chromatic number one above their path span. This refutes both path-perfectness claims. The separate fixed-chromatic-number construction is outside this check. [Lean source](../../lean/Conjectures/TwoKTwoPathPerfect.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#twoktwopathperfect)
+
 Cameron and Clow conjectured that excluding an induced pair of
 disjoint edges forces a graph to be path-perfect. The proof gives
 infinitely many vertex-critical counterexamples. In each, the

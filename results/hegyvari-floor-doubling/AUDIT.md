@@ -4,4 +4,4 @@
 
 Independent audit checked the exact source hypotheses of the transport and carry theorems, stable bits for non-dyadic ratios, the new integer-part mark in the odd-ratio case, and the passage from indexed sums to distinct values after deletion. The argument uses the work of Kohlmeyer and Kruer as a cited theorem and does not reverify their Lean formalization.
 
-No Lean, external review or absolute priority claim is made.
+No external review or absolute priority is claimed. The later [Lean verification](../../docs/verification/shared-lean-20261218.md#hegyvarifloordoublingequivalence) covers the reductions and obstructions.
