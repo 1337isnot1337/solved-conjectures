@@ -17539,7 +17539,31 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `JalanMoshkovitz.jalan_moshkovitz_constant_bias,
+    `JalanMoshkovitz.jalan_moshkovitz_constant_bias_product,
+    `JalanMoshkovitz.generates_of_bias_lt_one,
+    `JalanMoshkovitz.log_lower_bound,
+    `JalanMoshkovitz.exists_scalar_rational_test,
+    `JalanMoshkovitz.exists_scalar_int_test,
+    `JalanMoshkovitz.margulis_quad_bound,
+    `JalanMoshkovitz.exists_lossless_family,
+    `JalanMoshkovitz.exists_universal_encoder,
+    `JalanMoshkovitz.exists_invariant_factor_equiv,
+    `JalanMoshkovitz.exists_large_factors_separating_list,
+    `JalanMoshkovitz.exists_small_factors_separating_list,
+    `JalanMoshkovitz.exists_small_group_symmetric_subset,
+    `JalanMoshkovitz.exists_independent_block_partition,
+    `JalanMoshkovitz.layers_block_translation_bias,
+    `JalanMoshkovitz.spectral_bound_of_trace_asymptotic,
+    `JalanMoshkovitz.two_step_nonbacktracking_eigenvalue_le,
+    `JalanMoshkovitz.subgroup_eq_top_of_surj_simple_distinct_card,
+    `JalanMoshkovitz.IntQuat.eq_or_neg_of_proportional_toMat,
+    `JalanMoshkovitz.regSchedule_sublist_hasUniqueAdjPair,
+    `JalanMoshkovitz.projExponent_ge,
+    `JalanMoshkovitz.amplification_word_count_ineqs,
+    `JalanMoshkovitz.exists_collision_free_assignment,
+    `JalanMoshkovitz.amplification_symmetrize_bias]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

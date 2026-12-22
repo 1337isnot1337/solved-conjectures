@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of constant-bias sets for finite abelian groups
+
+Twelve new Lean modules prove the [constant-bias existence theorem and logarithmic lower bound](results/jalan-moshkovitz-abelian-bias/FORMALIZATION.md) for Jalan–Moshkovitz’s constant-bias problem with no assumed theorem. There are absolute constants $`0\le\rho\lt1`$ and $`C\gt0`$ such that every nontrivial finite abelian group $`H`$ contains a nonempty symmetric generating subset $`S`$ of size at most $`C\log\lvert H\rvert`$ whose bias on every nontrivial character is at most $`\rho`$, yielding size at most $`C n\log\lvert G\rvert`$ on $`G^n`$. The modules also formalize the Gabber–Galil bound, lossless-expander family, recursive encoder, invariant-factor decomposition and several lemmas from the variable-error amplification argument. Polynomial-time complexity bounds, permutation-input conversion and the end-to-end $`\epsilon\to0`$ amplification assembly remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
