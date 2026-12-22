@@ -1,0 +1,32 @@
+/-
+Copyright (c) 2026 Scott Armstrong and Ahmed Bou-Rabee. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Scott Armstrong, Ahmed Bou-Rabee
+Source: https://github.com/LeanPool/lean-pool at 255c9f3c82f134464a161d2385fe3f61f53b3318,
+  LeanPool/FPPLimitShape/CurvatureVariance/Statements/Space/PtNorm.lean. Changed here: the module keywords and import paths.
+  See ../LICENSE-lean-pool.
+-/
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Conjectures.FPPLimitShape.CurvatureVariance.Statements.Space.Pt
+
+/-!
+# `CurvatureVariance.PtNorm`
+
+One of the definitions in which the statements of this library are written: the main theorem
+`CurvatureVariance.lintegral_exp_passageTime_le` (Theorem `thm:main`), its corollary
+`CurvatureVariance.evariance_passageTime_floorVertex_le_uniform`, the theorem at one direction
+`CurvatureVariance.evariance_passageTime_floorVertex_le`, the results the paper cites and their
+companions. Each statement and each definition is in a file of its own, and depends only on Mathlib
+and on these definitions.
+-/
+
+open MeasureTheory ProbabilityTheory Filter Set
+open scoped NNReal ENNReal Topology
+
+namespace CurvatureVariance
+
+/-- The norms on `ℝ^d`: the seminorms that vanish only at `0` (the introduction). -/
+abbrev PtNorm (m : ℕ) : Type := {μ : Seminorm ℝ (Pt m) // ∀ x, μ x = 0 → x = 0}
+
+end CurvatureVariance
