@@ -3271,7 +3271,7 @@ These scripts use only the Python standard library and exact integer or rational
 
 ## Pereira–Plosker and exact countable catalysts
 
-The [proof](../results/pereira-plosker-trumping/PROOF.md) and [boundary analysis](../results/pereira-plosker-trumping/) are analytic. The [exact check](../results/pereira-plosker-trumping/check.py) covers six signed blocks and 65 rounded catalyst coefficients. It uses the Python standard library. The [audit](../results/pereira-plosker-trumping/audit.md) explains what remains outside those computations.
+The Lean module [`PereiraPloskerTrumping.lean`](../lean/Conjectures/PereiraPloskerTrumping.lean) and its submodules prove the multiplier and catalyst criteria, the counterexamples and the Dini case. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pereira-plosker-trumping/FORMALIZATION.md). The [proof](../results/pereira-plosker-trumping/PROOF.md) and [boundary analysis](../results/pereira-plosker-trumping/) are analytic. The [exact check](../results/pereira-plosker-trumping/check.py) covers six signed blocks and 65 rounded catalyst coefficients. It uses the Python standard library. The [audit](../results/pereira-plosker-trumping/audit.md) explains what remains outside those computations.
 
 ```bash
 python3 results/pereira-plosker-trumping/check.py

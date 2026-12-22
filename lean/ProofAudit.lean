@@ -16961,7 +16961,23 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `PereiraPloskerTrumping.countable_catalyst_iff,
+    `PereiraPloskerTrumping.exists_catalyst,
+    `PereiraPloskerTrumping.catalyst_necessity,
+    `PereiraPloskerTrumping.countable_catalyst_iff_of_slope,
+    `PereiraPloskerTrumping.positive_multiplier,
+    `PereiraPloskerTrumping.GenDirichlet.hasPositiveMultiplier_iff,
+    `PereiraPloskerTrumping.GenDirichlet.sufficiency,
+    `PereiraPloskerTrumping.exists_counterexample,
+    `PereiraPloskerTrumping.conjecture_false_halfPlane,
+    `PereiraPloskerTrumping.exists_vector_counterexample,
+    `PereiraPloskerTrumping.exists_vector_counterexample_of_modulus,
+    `PereiraPloskerTrumping.GenDirichlet.integrable_cumulative_of_dini,
+    `PereiraPloskerTrumping.conjecture_dini,
+    `PereiraPloskerTrumping.conjecture_holomorphic,
+    `PereiraPloskerTrumping.topSum_eq_sum_range_of_equiv,
+    `PereiraPloskerTrumping.majorized_comp_equiv]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

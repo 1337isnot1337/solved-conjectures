@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the countable trumping criterion and boundary counterexamples
+
+New Lean modules prove the [main results on Pereira and Plosker’s trumping conjecture](results/pereira-plosker-trumping/FORMALIZATION.md) with no assumed theorem. They cover the exact criterion for a countable catalyst between probability vectors of finite entropy, the multiplier criterion for Dirichlet series, the counterexamples for a continuous boundary derivative, and the positive Dini and holomorphic cases. The note on the entropy of catalysts is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.

@@ -1025,7 +1025,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | A continuous nonzero boundary derivative permits counterexamples. Dini control suffices, including a simple zero of a holomorphic extension. An exact criterion constructs countable catalysts and distinguishes those of finite entropy. | Not formalized | [Proof](results/pereira-plosker-trumping/PROOF.md) · [Counterexamples](results/pereira-plosker-trumping/counterexample.md) · [Dini estimate](results/pereira-plosker-trumping/dini.md) · [Catalyst entropy](results/pereira-plosker-trumping/catalysts.md) · [Sources and checks](results/pereira-plosker-trumping/audit.md) |
+| [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | A continuous nonzero boundary derivative permits counterexamples. Dini control suffices, including a simple zero of a holomorphic extension. An exact criterion constructs countable catalysts and distinguishes those of finite entropy. | Partial | [Proof](results/pereira-plosker-trumping/PROOF.md) · [Counterexamples](results/pereira-plosker-trumping/counterexample.md) · [Dini estimate](results/pereira-plosker-trumping/dini.md) · [Catalyst entropy](results/pereira-plosker-trumping/catalysts.md) · [Sources and checks](results/pereira-plosker-trumping/audit.md) · [Lean scope](results/pereira-plosker-trumping/FORMALIZATION.md) |
 
 ## Exponential functionals of Lévy processes
 
