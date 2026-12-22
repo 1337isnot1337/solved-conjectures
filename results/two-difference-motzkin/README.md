@@ -75,7 +75,7 @@ and independent replay; see the
 [relation-basis receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/motzkin-relations-244cbd23.json).
 
 This completes the stated result, including the evaluator and explicit
-witnesses. [Exact formalized scope](../../docs/lean-status.md#complete-two-difference-motzkin-theorem).
+witnesses. [Exact formalized scope](../../docs/lean-checkpoints-1.md#complete-two-difference-motzkin-theorem).
 
 ## Supporting files
 

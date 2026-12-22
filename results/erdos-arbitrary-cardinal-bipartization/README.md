@@ -2,6 +2,8 @@
 
 The written proof passed independent mathematical review within the repository.
 
+**Lean status:** full. The finite bipartization bound holds for the stated arbitrary infinite cardinal and every positive tolerance. The additional question about exact size ℵ₁ is separate. Sharpness for a fixed shift order is also outside this check. [Lean source](../../lean/Conjectures/CardinalBipartization.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#cardinalbipartization)
+
 For every positive real exponent increment and every infinite
 cardinal, there is a graph whose chromatic number exceeds that
 cardinal, but whose every nonempty finite subgraph can be made bipartite

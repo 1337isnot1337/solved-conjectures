@@ -1,6 +1,6 @@
 # Blázsik–Lemons one-intersection conjecture
 
-**Lean status:** none.
+**Lean status:** partial. The single-type rainbow-block theorem covers every common block size at least two. The other sufficient conditions for multiple types remain written. [Lean source](../../lean/Conjectures/RainbowBlocks.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#rainbowblocks)
 
 Let $k$ be even and positive. Cover the edges of a finite hypergraph by $k$ types, each with no one-point intersections between its edges. All edges have size at least two. A proper weak $k$-coloring exists in each of the following cases.
 

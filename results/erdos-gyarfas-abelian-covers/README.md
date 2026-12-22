@@ -88,7 +88,7 @@ through a homomorphism from integer chord-count vectors. The assignment
 Its four-module closure passed the same three gates, auditing 131 project
 theorems.
 [Normalization receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) ·
-[Full scope](../../docs/lean-status.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
+[Full scope](../../docs/lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
 
 
 `ErdosGyarfasUniversalMain.lean` proves the universal theorem for every

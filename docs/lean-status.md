@@ -1,5 +1,7 @@
 # Lean verification status
 
+Earlier checkpoints are kept on separate pages: [part 1](lean-checkpoints-1.md), [part 2](lean-checkpoints-2.md), [part 3](lean-checkpoints-3.md) and [part 4](lean-checkpoints-4.md).
+
 ## Binary symmetric channel reliability
 
 The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
@@ -192,10 +194,6 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 The [numeral-language and prescribed-subset results](../results/erdos-turan-additive-basis/) have written proofs. The example checks cover grammar substitutions and read-once paths. The [Lean proof](../results/erdos-turan-additive-basis/FORMALIZATION.md) covers reflected patterns.
 
-## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
-
-[Read checkpoint](lean-checkpoints-4.md#erdősszekeres-convex-polygon-conjecture-ordered-cluster-profiles).
-
 ## Strict illumination from a nearly cubical projection
 
 [Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). The projection theorem and its qualitative stability corollary are written proofs. No external review or Lean formalization. The unrestricted conjecture remains open.
@@ -230,29 +228,9 @@ The [numeral-language and prescribed-subset results](../results/erdos-turan-addi
 
 The [earlier substitution comparison](../results/reed-chromatic-substitution-surplus/PROOF.md), [eventual inheritance theorem](../results/reed-chromatic-substitution-surplus/modules.md), [stability theorem](../results/reed-chromatic-substitution-surplus/exceptional.md) and [effective cutoff](../results/reed-chromatic-substitution-surplus/cutoff.md) are written partial results without formalization. See the [review and scope](../results/reed-chromatic-substitution-surplus/SUBSTITUTION-AUDIT.md) for the supporting lemmas and finite checks.
 
-## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
-
-[Read checkpoint](lean-checkpoints-4.md#lovászs-hamiltonian-path-conjecture-alternating-endpoint-lifts).
-
 ## Self-avoiding walks on the square lattice
 
 The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7718594878) reviewed the proof and corrected the long-piece estimate. No Lean formalization or external review. The exact connective constant remains open.
-
-## Aharoni–Berger conjecture: two-pattern cycle blocks
-
-[Read checkpoint](lean-checkpoints-4.md#aharoniberger-conjecture-two-pattern-cycle-blocks).
-
-## Rota’s basis conjecture (flag-block transfer)
-
-[Read checkpoint](lean-checkpoints-4.md#rotas-basis-conjecture-flag-block-transfer).
-
-## 1/3–2/3 conjecture (method theorem)
-
-[Read checkpoint](lean-checkpoints-4.md#1323-conjecture-method-theorem).
-
-## Szymanski endpoint-switch certificate (method boundary)
-
-[Read checkpoint](lean-checkpoints-4.md#szymanski-endpoint-switch-certificate-method-boundary).
 
 ## List Edge-Coloring (method barrier)
 
@@ -262,21 +240,9 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 
 [Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md); no Lean formalization. The full conjecture remains open.
 
-## Tutte 3-flow terminal pairing (partial theorem)
-
-[Read checkpoint](lean-checkpoints-4.md#tutte-3-flow-terminal-pairing-partial-theorem).
-
-## Berge–Fulkerson parity-switch forests (partial theorem)
-
-[Read checkpoint](lean-checkpoints-4.md#bergefulkerson-parity-switch-forests-partial-theorem).
-
 ## Tuza's shared-edge interface criterion (partial theorem)
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
-
-## Caccetta–Häggkvist deficient-vertex equality (partial theorem)
-
-[Read checkpoint](lean-checkpoints-4.md#caccettahäggkvist-deficient-vertex-equality-partial-theorem).
 
 ## Bressoud–Goulden’s unimodality conjecture
 
@@ -286,21 +252,9 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-2).
 
-## Erdős–Selfridge least-common-multiple exceptions
-
-[Read checkpoint](lean-checkpoints-3.md#erdősselfridge-least-common-multiple-exceptions).
-
-## Shapiro’s separated generators
-
-[Read checkpoint](lean-checkpoints-3.md#shapiros-separated-generators).
-
 ## Erdős–Hajnal conjecture
 
 The [purity equivalence](../results/erdos-hajnal-lifts/) has a written argument only. See the [written status table](lean-status-written.md). No Lean verification.
-
-## Erdős–Hajnal local triangles and global cliques (partial theorem)
-
-[Read checkpoint](lean-checkpoints-3.md#erdőshajnal-local-triangles-and-global-cliques-partial-theorem).
 
 ## Blázsik–Lemons one-intersection conjecture
 
@@ -318,33 +272,13 @@ The [purity equivalence](../results/erdos-hajnal-lifts/) has a written argument 
 
 [Read the full verification receipt](lean-status-companion-receipts.md#receipt-1).
 
-## Erdős–Szekeres on the least binomial gcd
-
-[Read checkpoint](lean-checkpoints-4.md#erdősszekeres-on-the-least-binomial-gcd).
-
-## Mubayi’s non-jump interval question
-
-[Read checkpoint](lean-checkpoints-3.md#mubayis-non-jump-interval-question).
-
 ## Heinig’s Andrásfai bipartification conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-6).
 
-## Erdős’s arbitrary-cardinal bipartization conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#erdőss-arbitrary-cardinal-bipartization-conjecture).
-
-## Tree reconstruction after long subdivisions
-
-[Read checkpoint](lean-checkpoints-2.md#tree-reconstruction-after-long-subdivisions).
-
 ## Cioba–Savvas shutout number conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-7).
-
-## Universal Gaussian cold spots of dual type A
-
-[Read checkpoint](lean-checkpoints-3.md#universal-gaussian-cold-spots-of-dual-type-a).
 
 ## Gaussian cold spots of type-A root lattices
 
@@ -361,150 +295,6 @@ The [purity equivalence](../results/erdos-hajnal-lifts/) has a written argument 
 ## Pattern packing and four-cycle partial results
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-11).
-
-## Transversals of maximum independent sets
-
-[Read checkpoint](lean-checkpoints-4.md#transversals-of-maximum-independent-sets).
-
-## Book domination roots and monophonic circulants
-
-[Read checkpoint](lean-checkpoints-3.md#book-domination-roots-and-monophonic-circulants).
-
-## Erdős–Sauer decomposition conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#erdőssauer-decomposition-conjecture).
-
-## Written results from the November 26 group
-
-[Read checkpoint](lean-checkpoints-4.md#written-results-from-the-november-26-group).
-
-## Wang–Yang's Fuss–Narayana conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#wangyangs-fussnarayana-conjecture).
-
-## Circular-index certificates within the package memory limit
-
-[Read checkpoint](lean-checkpoints-3.md#circular-index-certificates-within-the-package-memory-limit).
-
-## Burstein’s A218225 enumeration conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#bursteins-a218225-enumeration-conjecture).
-
-## Pomerance–Sárközy’s fluctuation conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#pomerancesárközys-fluctuation-conjecture).
-
-## Novelli–Thibon's conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#novellithibons-conjecture).
-
-## Gamma moments, log-concavity and real zeros for weighted complete graphs
-
-[Read checkpoint](lean-checkpoints-3.md#gamma-moments-log-concavity-and-real-zeros-for-weighted-complete-graphs).
-
-## Defant–Engen–Miller’s Lassalle refinement conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#defantengenmillers-lassalle-refinement-conjecture).
-
-## Sobolewski–Ulas’s binary-partition exception regularity conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#sobolewskiulass-binary-partition-exception-regularity-conjecture).
-
-## McNamara–Steingrímsson’s interval rank-unimodality conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#mcnamarasteingrímssons-interval-rank-unimodality-conjecture).
-
-## Seven upper-half circular chromatic index certificates
-
-[Read checkpoint](lean-checkpoints-3.md#seven-upper-half-circular-chromatic-index-certificates).
-
-## Revised Tan–Zhou conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#revised-tanzhou-conjecture).
-
-## Nuttall's conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#nuttalls-conjecture).
-
-## Németh–Seberry–Shu conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#némethseberryshu-conjecture).
-
-## Burstein’s descent-top shape-Wilf conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#bursteins-descent-top-shape-wilf-conjecture).
-
-## Benfield–Lippard’s stable Waring-gap parity conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#benfieldlippards-stable-waring-gap-parity-conjecture).
-
-## Ćurgus–Mascioni’s Fréchet root-matching extremizer question
-
-[Read checkpoint](lean-checkpoints-3.md#ćurgusmascionis-fréchet-root-matching-extremizer-question).
-
-## Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#ferronimoralespanovas-cylindric-ehrhart-positivity-conjecture).
-
-## Csordas–Vishnyakova conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#csordasvishnyakova-conjecture).
-
-## Ma–Tang’s random subset-sum threshold conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#matangs-random-subset-sum-threshold-conjecture).
-
-## Gravgaard–Lee’s Lüroth diameter question
-
-[Read checkpoint](lean-checkpoints-3.md#gravgaardlees-lüroth-diameter-question).
-
-## Ulas’s disjoint-block square-product conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#ulass-disjoint-block-square-product-conjecture).
-
-## Braun–Bruegge’s minimum facet conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#braunbruegges-minimum-facet-conjecture).
-
-## Feldheim–Feldheim’s weighted tail conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#feldheimfeldheims-weighted-tail-conjecture).
-
-## Hajdu–Sárközy’s shifted-product total primitivity conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#hajdusárközys-shifted-product-total-primitivity-conjecture).
-
-## Fractional powers of geometric sums and sharp coefficient-segment bounds
-
-[Read checkpoint](lean-checkpoints-3.md#fractional-powers-of-geometric-sums-and-sharp-coefficient-segment-bounds).
-
-## Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#gravgaardlees-mixed-upperlower-lüroth-conjecture).
-
-## Coulangeon–Lazzarini’s two-shell conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#coulangeonlazzarinis-two-shell-conjecture).
-
-## Gravgaard–Lee’s mixed Lüroth sumset
-
-[Read checkpoint](lean-checkpoints-3.md#gravgaardlees-mixed-lüroth-sumset).
-
-## Gravgaard–Lee’s large-digit Lüroth sumset
-
-[Read checkpoint](lean-checkpoints-3.md#gravgaardlees-large-digit-lüroth-sumset).
-
-## Hajdu–Sárközy’s shifted-power perturbation conjecture
-
-[Read checkpoint](lean-checkpoints-3.md#hajdusárközys-shifted-power-perturbation-conjecture).
-
-## Parking-function excedance certificate
-
-[Read checkpoint](lean-checkpoints-3.md#parking-function-excedance-certificate).
-
-## Steinke–Zakynthinou’s agnostic VC learning conjecture
-
-[Read checkpoint](lean-checkpoints-2.md#steinkezakynthinous-agnostic-vc-learning-conjecture).
 
 ## Steinke–Zakynthinou threshold theorem
 
@@ -552,6 +342,53 @@ Results without Lean formalization are listed in [Written results without Lean f
 | --- | --- | --- |
 | Ulam decompositions of two odd-uniform hypergraphs | Complete | The [odd-uniform bounds](../lean/Conjectures/UlamOddResult.lean) give the partition and common-piece orders for two systems of each fixed odd uniformity at least five. [Scope](../results/ulam-odd-decompositions/README.md) |
 | Ulam decompositions of triple systems | Complete | The [triple-system bounds](../lean/Conjectures/UlamUniversal.lean) give the worst-case order for every fixed number of systems at least two. For two systems the [common-piece estimate](../lean/Conjectures/UlamCommon.lean) is also proved. [Scope](../results/ulam-triple-decompositions/README.md) |
+| Liang’s 0.3123 slice problem | Complete | For 0.3123 the reduction modulo seven gives an exact outcome table and the bulk rule for [1, 2, x, y] from smaller heap 13. It also rules out a residues-only rule with a large-gap cutoff. [Proof](../lean/Conjectures/Liang03123.lean) · [Details](verification/shared-lean-20261218.md#liang03123) |
+| Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture | Complete | For every prescribed residue class modulo a positive integer, arbitrarily large parameters admit arbitrarily many distinct solutions. This proves Conjecture 3.3. Quantitative refinements are separate. [Proof](../lean/Conjectures/TengelyUlasZygadlo.lean) · [Details](verification/shared-lean-20261218.md#tengelyulaszygadlo) |
+| Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures | Complete | All 15 moves are distinct and valid. The ray has the exact power-of-two pattern, has no eventual period, and neither outcome class is semilinear. [Proof](../lean/Conjectures/NHLocalPlanar.lean) · [Details](verification/shared-lean-20261218.md#nhlocalplanar) |
+| van Doorn–Monticone–Nathanson’s signed three-stamp problem | Complete | At every positive k the optimum range for h = 60k − 1 and all extremal signed three-element sets are verified. Other classes of h remain outside this theorem. [Proof](../lean/Conjectures/NHLocalStamps.lean) · [Details](verification/shared-lean-20261218.md#nhlocalstamps) |
+| Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question | Complete | The cyclic design on 511 points has blocks of size seven, unique pair coverage, translation symmetry and a bijective nonzero binary labeling with zero sum in every block. [Proof](../lean/Conjectures/NHLocalSteiner511.lean) · [Details](verification/shared-lean-20261218.md#nhlocalsteiner511) |
+| Friman–Nivasch’s Grundy-value-three gap question for i-Mark | Complete | The recurrence defines the Grundy values of the stated game. Every interval of 240 subsequent integers contains a value three, and no smaller uniform bound works. [Proof](../lean/Conjectures/NHLocalIMark.lean) · [Details](verification/shared-lean-20261218.md#nhlocalimark) |
+| Erdős’s arbitrary-cardinal bipartization conjecture | Complete | The finite bipartization bound holds for the stated arbitrary infinite cardinal and every positive tolerance. The additional question about exact size ℵ₁ is separate. Sharpness for a fixed shift order is also outside this check. [Proof](../lean/Conjectures/CardinalBipartization.lean) · [Details](verification/shared-lean-20261218.md#cardinalbipartization) |
+| Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture | Complete | At every positive rank the type B polynomials have the prescribed number of simple negative roots, with strict interlacing between consecutive ranks. [Proof](../lean/Conjectures/TypeBInterlacing.lean) · [Details](verification/shared-lean-20261218.md#typebinterlacing) |
+| Cameron–Clow’s 2K₂-free path-perfect conjecture | Complete | Arbitrarily large vertex-critical graphs free of induced 2K₂ and P₅ have chromatic number one above their path span. This refutes both path-perfectness claims. The separate fixed-chromatic-number construction is outside this check. [Proof](../lean/Conjectures/TwoKTwoPathPerfect.lean) · [Details](verification/shared-lean-20261218.md#twoktwopathperfect) |
+| Blázsik–Lemons one-intersection conjecture | Partial | The single-type rainbow-block theorem covers every common block size at least two. The other sufficient conditions for multiple types remain written. [Proof](../lean/Conjectures/RainbowBlocks.lean) · [Details](verification/shared-lean-20261218.md#rainbowblocks) |
+| Erdős’s bounded blocking-set problem | Complete | For the spread model over a finite field, the blocking set meets every line including the line at infinity within the stated bound. This covers the translation-plane result only. [Proof](../lean/Conjectures/SpreadPlane.lean) · [Details](verification/shared-lean-20261218.md#spreadplane) |
+| Gajser–Mohar’s polynomial normal-cover conjecture | Complete | The finite upper and matching lower growth bounds give the sharp polynomial degree for normal graph covers with fixed clique bound. [Proof](../lean/Conjectures/NormalGraphCoverOrder.lean) · [Details](verification/shared-lean-20261218.md#normalgraphcoverorder) |
+| Oriented general position spectrum nonconstancy conjecture | Complete | All orientations of a finite simple graph have the same general position number exactly when every vertex has at most one neighbor. This includes the connected case. [Proof](../lean/Conjectures/OrientedGPSpectrum.lean) · [Details](verification/shared-lean-20261218.md#orientedgpspectrum) |
+| Komjáth’s property B problem | Complete | Property B is equivalent to Property B of the surviving family at every ordinal stage. All discarded edges have pairwise disjoint cofinite tails. A separate closed example admits a proper coloring but forbids two occurrences of each color per edge. The minimal transversal supplement remains written. [Proof](../lean/Conjectures/KomjathObstruction.lean) · [Details](verification/shared-lean-20261218.md#komjathobstruction) |
+| Erdős–Purdy block-size multiplicity | Partial | A point-transitive abelian action gives a block size of multiplicity at least the number of points. The projective-plane and other design estimates remain written. [Proof](../lean/Conjectures/PurdyAbelian.lean) · [Details](verification/shared-lean-20261218.md#purdyabelian) |
+| Soukup’s complementary graph product problem | Partial | The matching-component equivalence and leaf obstruction are formalized. The set-theoretic construction and consistency results remain written. [Proof](../lean/Conjectures/SoukupMatching.lean) · [Details](verification/shared-lean-20261218.md#soukupmatching) |
+| Permutation digraph general position conjecture | Complete | The three-marker bound strictly improves the proposed value for every k ≥ 3 and d ≥ 2k. The uniform upper and lower density bounds are also verified. [Proof](../lean/Conjectures/PermutationDigraphGP.lean) · [Details](verification/shared-lean-20261218.md#permutationdigraphgp) |
+| Plambeck–Siegel infinite quotient conjecture for 0.3312 | Complete | In 0.3312 the heaps of sizes 22 + 6i are pairwise inequivalent. Explicit two-heap contexts distinguish each pair, giving an infinite misère quotient. The four-heap supplement remains written. [Proof](../lean/Conjectures/PlambeckSiegel03312.lean) · [Details](verification/shared-lean-20261218.md#plambecksiegel03312) |
+| Erdős–Galvin–Hajnal’s rainbow-star girth problem | Complete | A countable witness must contain a four-cycle. A triangle-free witness exists even when infinite bicliques are forbidden. [Proof](../lean/Conjectures/RainbowStarGirth.lean) · [Details](verification/shared-lean-20261218.md#rainbowstargirth) |
+| de Berg–Sadhukhan–Spieksma’s stable domination threshold | Partial | Every positive tolerance admits a bounded-recourse approximation scheme at maximum degree two. The degree-three obstruction remains written. [Proof](../lean/Conjectures/StableDominationThreshold.lean) · [Details](verification/shared-lean-20261218.md#stabledominationthreshold) |
+| Multicolor Steiner triple system sail problem | Partial | The deterministic independence-number bound for a sail-free coloring of a linear triple system holds for each positive number of colors. The random-system density theorem and packing results remain written. [Proof](../lean/Conjectures/MulticolorSteinerSails.lean) · [Details](verification/shared-lean-20261218.md#multicolorsteinersails) |
+| General position number of oriented trees | Complete | For every orientation of a finite tree, the general position number equals the least sum of chain sizes truncated at two. The weighted edge-label identity is also verified. The runtime and reconstruction claims for the separate recurrence remain written. [Proof](../lean/Conjectures/OrientedTreeChains.lean) · [Details](verification/shared-lean-20261218.md#orientedtreechains) |
+| Cameron–Clow’s co-diamond path-perfect conjecture | Complete | Every induced subgraph of a finite co-diamond-free graph has path span equal to its chromatic number. The Hamiltonian strengthening remains written. [Proof](../lean/Conjectures/CoDiamondPathPerfect.lean) · [Details](verification/shared-lean-20261218.md#codiamondpathperfect) |
+| Erdős–Sós on gaps between triangle Ramsey numbers | Complete | The four-vertex construction proves R(3, k + 1) − R(3, k) ≥ 4 for every k ≥ 4. This is the published lower bound. Unbounded gaps remain open here. [Proof](../lean/Conjectures/RamseyGapFour.lean) · [Details](verification/shared-lean-20261218.md#ramseygapfour) |
+| Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question | Complete | For every odd k ≥ 3 and s ≥ 2 the constructed 2s-uniform hypergraph has weak chromatic number k + 1 and one-intersection chromatic number k. The chromatic Ramsey number for a two-edge star is exactly k + 2. The wider star classification remains written. [Proof](../lean/Conjectures/GyarfasRamsey.lean) · [Details](verification/shared-lean-20261218.md#gyarfasramsey) |
+| de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture | Complete | One strategy for every finite vertex-arrival sequence dominates at each step, adds at most one vertex without removing any, and satisfies the stated approximation ratio in terms of arrival degree. The outlier and model extensions remain written. [Proof](../lean/Conjectures/OneStableDomination.lean) · [Details](verification/shared-lean-20261218.md#onestabledomination) |
+| Cameron–Clow’s claw-free path-perfect conjecture | Complete | A finite claw-free graph has chromatic number four and path span three, disproving the conjecture. [Proof](../lean/Conjectures/ClawPathPerfect.lean) · [Details](verification/shared-lean-20261218.md#clawpathperfect) |
+| Babson–Steingrímsson’s higher-degree integrality question | Partial | Lean proves that an integer-valued statistic bounded by 2(n + 1)⁴ has a nonnegative half-integral expression using length-26 vincular patterns. No expression with nonnegative integer coefficients and patterns of length at most 26 gives the same statistic. The exact mean and higher-degree family remain written. [Proof](../lean/Conjectures/VincularPermutation.lean) · [Details](verification/shared-lean-20261218.md#vincularpermutation) |
+| Erdős–Selfridge least-common-multiple exceptions | Partial | For 2 ≤ k ≤ 5566 the only exceptions are 2, 3 and 6. For k ≥ 104000000 the sieve proves existence assuming an explicit Chebyshev estimate. The intervening range and the estimate remain outside this shared Lean check. [Proof](../lean/Conjectures/Erdos1095Ranges.lean) · [Details](verification/shared-lean-20261218.md#erdos1095ranges) |
+| Hart–Rowley’s involution length profile conjectures | Partial | In the order-96 Coxeter system with one edge labeled six and three isolated vertices the first five odd counts are 5, 9, 8, 9, 1. This refutes Conjecture 6.2(ii). Part (i) and the classification remain written. [Proof](../lean/Conjectures/HartRowleyOdd.lean) · [Details](verification/shared-lean-20261218.md#hartrowleyodd) |
+| Searles’ Fibonacci conjecture | Partial | The eight-atom certificate has 35 distinct flippable pairs, exceeding Fibonacci number 34. Each flip has a positive representation and a checked wall witness. The geometric identification with simplex facets remains written. [Proof](../lean/Conjectures/SearlesCertificate.lean) · [Details](verification/shared-lean-20261218.md#searlescertificate) |
+| Erdős’s spanning hypercube problem | Partial | The Hall criterion on unused vertices is equivalent to a spanning cube. A uniform bound in all large dimensions suffices for every dimension and finite vertex type. The shared proof takes the large-dimension construction as a hypothesis. [Proof](../lean/Conjectures/Erdos1035Spanning.lean) · [Details](verification/shared-lean-20261218.md#erdos1035spanning) |
+| Malek's conjecture | Partial | The scalar bounds in the slice argument and the strict comparison from the two estimates are checked. Their matrix hypotheses and the full equality classification remain written. [Proof](../lean/Conjectures/MalekSlice.lean) · [Details](verification/shared-lean-20261218.md#malekslice) |
+| Ferreira–Simon's stochastic-order conjecture | Complete | For arbitrary positive stable laws given by their Laplace transforms, all real tail probabilities of the normalized inverse variables are nonincreasing on the open unit interval. The stronger simultaneous coupling and endpoint limits remain written. [Proof](../lean/Conjectures/FerreiraSimonOrder.lean) · [Details](verification/shared-lean-20261218.md#ferreirasimonorder) |
+| Hegyvári’s conjecture | Partial | Both obstructions to strong completeness are proved for the actual values. For an admissible pair of positive parameters the distinct-value assertion after finite deletions is equivalent to indexed completeness on every common tail. The positive indexed theorem remains a hypothesis. [Proof](../lean/Conjectures/HegyvariFloorDoublingEquivalence.lean) · [Details](verification/shared-lean-20261218.md#hegyvarifloordoublingequivalence) |
+| Zeng’s unscaled interlacing question | Complete | All unscaled consecutive Narayana rows have strictly interlacing negative roots on the full parameter interval. The proof gives the stronger factor q² and accounts for every root in the ordered lists. [Proof](../lean/Conjectures/ZengUnscaledInterlacing.lean) · [Details](verification/shared-lean-20261218.md#zengunscaledinterlacing) |
+| Hegyvári–Hennecart–Plagne’s restricted-gap conjecture | Complete | For every h at least 27 the constructed infinite set of positive integers has cofinite exact restricted sums precisely at order h and at all orders from h + 2 onward. The two consecutive limsup gaps are one and two. [Proof](../lean/Conjectures/HHPGapSpectrum.lean) · [Details](verification/shared-lean-20261218.md#hhpgapspectrum) |
+| Keszegh–Pálvölgyi’s Property S conjecture | Complete | There is a 481-vertex directed hypergraph with Property S and no proper two-coloring. There are also uniform counterexamples at every size from 26,569 onward. All heads and tails are nonempty. [Proof](../lean/Conjectures/PropertySUniform.lean) · [Details](verification/shared-lean-20261218.md#propertysuniform) |
+| Van Doorn–Liu–Tang’s eventual uniqueness question | Complete | For any two infinite sets of nonnegative integers with unique representations on a tail, the liminf of the excess of the product of their counts over the argument is finite. Both infinite endpoints are excluded. There is no independent review of the written or formal proof. [Proof](../lean/Conjectures/EventualComplementLimit.lean) · [Details](verification/shared-lean-20261218.md#eventualcomplementlimit) |
+| Erlbacher’s five-positive-summand conjecture | Partial | Lean checks the exact Fibonacci maximum and all extremizers for all sufficiently large n, the construction at every n, and failure at 12. Proving the entire range starting at 13 still requires the finite reduction and checks in the written proof. [Proof](../lean/Conjectures/Erdos866PositiveFive.lean) · [Details](verification/shared-lean-20261218.md#erdos866positivefive) |
+| Erdős–Galvin–Hajnal’s continuum rainbow-star problem | Partial | Lean proves Problem 6, including continuum many same-color neighbors for each label and exclusion of all short odd closed walks. The construction works for every infinite color type with palette and vertex count two raised to its cardinal. The exact chromatic number, biclique and connected Cayley refinements remain written. [Proof](../lean/Conjectures/ContinuumStarProblemSix.lean) · [Details](verification/shared-lean-20261218.md#continuumstarproblemsix) |
+| Zhang’s uncountable triple rainbow problem | Complete | Lean proves the prescribed pair collision on the first uncountable ordinal, the two-element fiber bound, and no uncountable rainbow for every finite arity at least three. Question 5.4 is separate. [Proof](../lean/Conjectures/ZhangRainbowArities.lean) · [Details](verification/shared-lean-20261218.md#zhangrainbowarities) |
+| Erdős–Galvin–Hajnal’s half-overlap hypergraph problem | Partial | Lean resolves Problem 11 for every width at least two. The entire existence range, including odd uniformities, holds at every successor of an infinite regular cardinal. The separate consistency and nonexistence results in the threshold table remain outside this check. [Proof](../lean/Conjectures/EGHHalfOverlap.lean) · [Details](verification/shared-lean-20261218.md#eghhalfoverlap) |
+| Kneser’s theorem for rectangular lower density | Complete | A single set in the positive quadrant has the stated lower-density gap, full upper sumset density and arbitrarily large filled squares. Both conclusions of Question 16.4 fail, even allowing errors of zero upper rectangular density. [Proof](../lean/Conjectures/RectangularKneser.lean) · [Details](verification/shared-lean-20261218.md#rectangularkneser) |
+| Bonfioli’s double-angle tiling conjecture | Complete | The parameterized dissection gives actual Euclidean tiles with the required sides, exact counts, full coverage and disjoint interiors. It includes both examples and the limiting scale ratio 7/4, disproving the double-angle exclusion. The general Erdős 634 problem remains open. [Proof](../lean/Conjectures/DoubleAngleDisproof.lean) · [Details](verification/shared-lean-20261218.md#doubleangledisproof) |
+| The lower oriented general position NP-hardness conjecture | Partial | In every finite graph with two distinct leaves, the orientations of general position number two are in bijection with the ordered Hamilton paths. This proves the identity reduction. The complexity results and running times remain written. [Proof](../lean/Conjectures/LowerOrientedReduction.lean) · [Details](verification/shared-lean-20261218.md#lowerorientedreduction) |
+| The binomial equation conjecture of Deng, Tidor and Zhao | Complete | The six- and ten-term exponents are exactly three and five, using cancellation at each value. The quantitative single-set construction and counting bound hold for signed forms of arity at least two under the strict suffix gcd condition. The eight-term conjecture remains open. [Proof](../lean/Conjectures/BinomialSidonWeighted.lean) · [Details](verification/shared-lean-20261218.md#binomialsidonweighted) |
 | Kostrykin–Makarov–Motovilov subspace perturbation conjectures | Complete | Lean proves [both strict angle bounds](../lean/Conjectures/KMMResult.lean) for possibly unbounded self-adjoint operators, existence and uniqueness of the spectral projections, and [sharpness](../lean/Conjectures/KMMSharp.lean) in dimension two. The best pointwise angle bound is a separate question. [Scope](../results/kmm-subspace-perturbation/README.md#verification) |
 | Perron root of permanental compounds | Complete | The [finite-tape algorithm](../lean/Conjectures/CompoundTraceFpras.lean) includes a matching sampler, exact zero detection and a polynomial bound on binary and indexed operations for every tape. [Scope](../results/perron-root-permanental-compounds/README.md) |
 | Grinshpan’s coefficient conjecture | Complete | Lean proves the [polynomial, determinant and several-variable inequalities](../lean/Conjectures/GrinshpanUnconditional.lean) and sharpness. Goodman’s unrestricted multivalent conjecture remains open. [Scope](../results/goodman-multivalent/README.md) |
@@ -610,7 +447,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Bevan’s two-coin asymptotic (OEIS A165885) | Complete | [Lean](../lean/Conjectures/BevanTwoCoin.lean) defines $`a(n)`$ as the least sum of a finite set of positive integers paying every amount up to $`n`$ with at most two coins, and proves $`a(n)/n^{4/3}\to\frac34\sqrt[3]{2}`$. NHLOCAL’s Lean 4.19 original was ported with the renamings recorded in the [audit](../results/bevan-two-coin-asymptotic/AUDIT.md). |
 | Erdős–Galvin–Hajnal’s repeated-pair partition problem | Partial | `EGHRepeatedPairPartition.pairRainbow_implies_arrowT6` proves the [positive direction](../results/erdos-galvin-hajnal-repeated-pair-partition/README.md) $`\aleph_1\to(\aleph_1,T_6)^3`$ from the two-bounded pair-rainbow relation, the explicit hypothesis `PairRainbow`. The combinatorics of the new forcing are proved as plain poset theorems with no hypotheses: free amalgamation keeps the canonical property and omits $`T_5`$ and $`T_6`$, the Δ-system lemma, the Knaster and ccc properties on $`\omega_1`$, and the density step. Forcing metatheory, the consistency of the rainbow relation and the independence conclusion are not formalized. [Scope](../results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md) |
 | Xu–Zhou’s diameter–Laplacian conjecture | Complete for Conjecture 1.1 | Lean proves the original all-parameter bound for the actual connected simple graph and the closed interval, with eigenvalue multiplicity. It also proves attainment for unbounded `c` using `4*t+1` layers and `t` doubled layers. [Lean scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md). |
-| Pomerance–Sárközy’s fluctuation conjecture | Partial | The quarter-root Gaussian law and the square-root convergence in probability hold for the original count on the full uniform sample. The written proof supplies the single density-one set and the second-moment asymptotic. [Lean scope](../results/pomerance-sarkozy-fluctuations/FORMALIZATION.md#headline-arithmetic-limits). |
+| Pomerance–Sárközy’s fluctuation conjecture | Complete | The actual count has square-root little-o error on one set of natural density one. This proves the named conjecture and complements the quarter-root Gaussian law. The separate second-moment asymptotic remains written. The process and rare-deviation supplements have partial Lean proofs. [Proof](../lean/Conjectures/PomeranceSarkozyDensityOneSet.lean) · [Details](verification/shared-lean-20261218.md#pomerancesarkozydensityoneset) |
 | Ulas’s disjoint-block square-product conjecture | Complete | Original Conjecture 4 and the stronger common-length theorem at every positive length. The nine-module strict build, owned-declaration axiom audit, and kernel replay passed. [Scope](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ulas-disjoint-square-blocks/verification/receipt.json). |
 | Mobile general position complexity | Partial | `MobileGPComplexity.mobAtLeast_iff_reconf` and its three companions prove the correctness of the [reduction](../results/mobile-general-position-complexity/README.md) for finite graphs with two proper four-colourings. A proper four-colouring reachability instance is a yes-instance if and only if the host graph meets the mobile general position threshold, also with a supplied initial set and for complete mobility. For a nonempty source graph, `host_structure` proves that the host is connected, has diameter two and has a majority of universal vertices. PSPACE membership and hardness, the polynomial size of the reduction and the cited Bonsma–Cereceda theorem are not formalized. [Scope](../results/mobile-general-position-complexity/FORMALIZATION.md) |
 | Revised Tan–Zhou conjecture | Complete | Exact Hausdorff dimension with unreduced Lüroth denominators and every lower order, including zero and infinity. Strict compilation, all-owned axiom audit, and stock-kernel replay passed. [Lean formalization](../results/revised-tan-zhou-luroth/FORMALIZATION.md) · [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/revised-tan-zhou-luroth/verification/receipt.json). |
@@ -627,10 +464,10 @@ Results without Lean formalization are listed in [Written results without Lean f
 | McNamara–Steingrímsson’s interval rank-unimodality conjecture | Complete | Original Conjecture 9.4, with the exact three literal rank counts and strict dip. [Lean proof and receipt](../results/mcnamara-steingrimsson-rank-unimodality/FORMALIZATION.md). |
 | Strict growth for rectangular density | Partial | `BulinskiRectangularDensity.finite_growth` and `infinite_growth` prove the [quantitative strict growth](../results/bulinski-rectangular-density/PROOF.md) $`d_R(A+rB)\ge\alpha+\frac{\beta-\alpha}{\beta-s}(s^{1-q}\beta^q-s)\gt\alpha`$ for finite and growing boxes with $`0\in B`$, $`0\lt r\lt k`$ and $`0\lt\alpha\lt\beta`$, from Bulinski’s truncated Plünnecke inequality, the explicit hypothesis `TruncatedPlunnecke`. `finite_comparison` and `infinite_comparison` prove $`d_R\le H(d_T)`$ with no hypotheses. Sharpness of the comparison, the case $`\beta\le\alpha`$ and the [row estimates](../results/bulinski-rectangular-density/ROWS.md) are not formalized. [Scope](../results/bulinski-rectangular-density/FORMALIZATION.md) |
 | Shumyatsky’s conjugate prime-spectrum conjecture | Partial | Lean proves the exact finite-group statement under four explicit finite-simple-group automorphism and generation inputs. It checks the abelian and nonabelian reductions, actual factor actions, local lifts under those hypotheses, and Gaschütz’s lifting lemma. [Scope and receipts](../results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md). |
-| Dukes’s revstack interlacing conjecture | Partial | Lean proves the literal Eulerian enumeration for every order at least three and the first strict root interlacing transition. The uniform root estimates remain in the written proof. [Lean scope](../results/dukes-revstack/FORMALIZATION.md). |
+| Dukes’s revstack interlacing conjecture | Partial | Lean proves the enumeration for all orders from three on and the 125 consecutive strict interlacings from 3→4 through 127→128. The uniform analytic estimate for larger orders remains in the written proof. [Lean scope](../results/dukes-revstack/FORMALIZATION.md). |
 | Almirón–Moyano-Fernández’s Wilf-module questions | Complete | Lean proves the threshold-two counterexample family, all six normalized module clauses, the gap-antichain classification and the exact thresholds over every two-generated semigroup. [Scope and receipt](../results/almiron-moyano-wilf-module-questions/LEAN.md). |
 | Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations | Partial | `PoissonCorrelationsBoundedGaps.main_theorem` proves the [main theorem](../results/poisson-correlations-bounded-gaps/PROOF.md) with no hypotheses for the explicit sequence. It is strictly increasing with $`\gamma_N/N\to1`$, every gap is less than 3 and the limsup of the gaps is 3. The ordered pair and triple correlations converge to the Poisson values for all bounded intervals. The finite-order bounds on $`G_k`$ and the interpolation note are not formalized. [Scope](../results/poisson-correlations-bounded-gaps/FORMALIZATION.md) |
-| Defant–Engen–Miller’s Lassalle refinement conjecture | Partial | Lean checks all 53 base rows, the eventual interval and error bounds, and the Bessel root bracket. The exact permutation conjecture follows conditionally on the count bridge and classical Bessel product data. [Lean scope](../results/defant-engen-miller-lassalle/FORMALIZATION.md). · [External Lean](verification/prior-art-audit-20261214/lean-credit.md) |
+| Defant–Engen–Miller’s Lassalle refinement conjecture | Complete | The stack-sorting counts agree with the coefficient recurrence. The uniform estimate and the checked finite ranges prove the original log-concavity conjecture and strict inequality at every interior index. [Proof](../lean/Conjectures/LassalleComplete.lean) · [Details](verification/shared-lean-20261218.md#lassallecomplete) |
 | Sagan–Wilson’s plactic coefficient-mode conjecture | Partial | Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. The asymptotic mode theorem remains in the written proof. [Lean scope](../results/sagan-wilson-plactic-mode/FORMALIZATION.md) |
 | Juhnke’s arbitrary-step lattice-path log-concavity conjecture | Complete | Log-concavity and unimodality of the literal original path counts for every dimension `d ≥ 2` and every step count. All 18 modules passed strict compilation, the all-owned audit (577 declarations, 502 theorems), and stock-kernel replay. [Scope and receipt](../results/juhnke-lattice-paths/LEAN-AUDIT.md). |
 | Brown–Cameron’s independence-root sector and stability problems | Complete | `BrownCameronStability.brown_cameron_stability` proves the [theorem](../results/brown-cameron-stability/PROOF.md) using only the standard axioms. For every fixed $`0\lt p\lt1`$ the limsup over $`n`$ of the probability that the independence polynomial of $`G(n,p)`$ has a root with positive real part is at least $`1-e^{-(1-p)^2}`$. The limsup of the probability that its coefficients are not log-concave is at least $`1-e^{-(1-p)}`$. The root obstruction, second-moment concentration and avoidance estimate are all proved. [Scope](../results/brown-cameron-stability/FORMALIZATION.md) |
@@ -844,326 +681,6 @@ Results without Lean formalization are listed in [Written results without Lean f
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
-## Complete gamma-quotient theorem
-
-[Read checkpoint](lean-checkpoints-1.md#complete-gamma-quotient-theorem).
-
-## Complete Chow interlacing theorem
-
-[Read checkpoint](lean-checkpoints-1.md#complete-chow-interlacing-theorem).
-
-## Complete root-radius theorems
-
-[Read checkpoint](lean-checkpoints-1.md#complete-root-radius-theorems).
-
-## Formalizations of previously resolved results
-
-[Read checkpoint](lean-checkpoints-1.md#formalizations-of-previously-resolved-results).
-
-## War
-
-[Read checkpoint](lean-checkpoints-1.md#war).
-
-## Exact denominator certificates
-
-[Read checkpoint](lean-checkpoints-1.md#exact-denominator-certificates).
-
-## Complete Egyptian-fraction theorem
-
-[Read checkpoint](lean-checkpoints-1.md#complete-egyptian-fraction-theorem).
-
-## CUT Family B
-
-[Read checkpoint](lean-checkpoints-1.md#cut-family-b).
-
-## Reverse-solitaire dynamics
-
-[Read checkpoint](lean-checkpoints-1.md#reverse-solitaire-dynamics).
-
-## Exact loneliness certificates
-
-[Read checkpoint](lean-checkpoints-1.md#exact-loneliness-certificates).
-
-## Reproduce
-
-[Read checkpoint](lean-checkpoints-1.md#reproduce).
-
-## Validation receipt, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#validation-receipt-18-november-2026).
-
-## Completed Batista checkpoint, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#completed-batista-checkpoint-18-november-2026).
-
-## CUT automata foundations
-
-[Read checkpoint](lean-checkpoints-1.md#cut-automata-foundations).
-
-## Binary-semantics checkpoint, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#binary-semantics-checkpoint-18-november-2026).
-
-## Complete padding and lower-value semantics
-
-[Read checkpoint](lean-checkpoints-1.md#complete-padding-and-lower-value-semantics).
-
-## Complete two-pile certificate
-
-[Read checkpoint](lean-checkpoints-1.md#complete-two-pile-certificate).
-
-## Numerical error languages
-
-[Read checkpoint](lean-checkpoints-1.md#numerical-error-languages).
-
-## Finite decision tests and paused continuation
-
-[Read checkpoint](lean-checkpoints-1.md#finite-decision-tests-and-paused-continuation).
-
-## Resumed campaign, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#resumed-campaign-18-november-2026).
-
-## Complete general CUT decision test
-
-[Read checkpoint](lean-checkpoints-1.md#complete-general-cut-decision-test).
-
-## Checked analytic solitaire transfer
-
-[Read checkpoint](lean-checkpoints-1.md#checked-analytic-solitaire-transfer).
-
-## Complete symmetric four-point densities
-
-[Read checkpoint](lean-checkpoints-1.md#complete-symmetric-four-point-densities).
-
-## General finite CUT decision theorem
-
-[Read checkpoint](lean-checkpoints-1.md#general-finite-cut-decision-theorem).
-
-## Checked five-speed components
-
-[Read checkpoint](lean-checkpoints-1.md#checked-five-speed-components).
-
-## Local extension validation, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#local-extension-validation-18-november-2026).
-
-## Exact density theorems
-
-[Read checkpoint](lean-checkpoints-1.md#exact-density-theorems).
-
-## Common loneliness interface
-
-[Read checkpoint](lean-checkpoints-1.md#common-loneliness-interface).
-
-## Rectangle combinatorial inputs
-
-[Read checkpoint](lean-checkpoints-1.md#rectangle-combinatorial-inputs).
-
-## Gap-five and gap-seven character classification
-
-[Read checkpoint](lean-checkpoints-1.md#gap-five-and-gap-seven-character-classification).
-
-## Complete Haralambis theorem, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#complete-haralambis-theorem-18-november-2026).
-
-## Combined verified checkpoint, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#combined-verified-checkpoint-18-november-2026).
-
-## Additive integration, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#additive-integration-19-november-2026).
-
-## Complete distance-graph classifications, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#complete-distance-graph-classifications-18-november-2026).
-
-## Rectangle components, 18 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#rectangle-components-18-november-2026).
-
-## Two-direction plane reduction
-
-[Read checkpoint](lean-checkpoints-1.md#two-direction-plane-reduction).
-
-## Complete Pham denominator result, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#complete-pham-denominator-result-19-november-2026).
-
-## Checked finite Motzkin theorem, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#checked-finite-motzkin-theorem-19-november-2026).
-
-## Pham and finite Motzkin integration receipt
-
-[Read checkpoint](lean-checkpoints-1.md#pham-and-finite-motzkin-integration-receipt).
-
-## Complete rectangle asymptotic, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#complete-rectangle-asymptotic-19-november-2026).
-
-## Finite planes and coordinate cutoffs, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#finite-planes-and-coordinate-cutoffs-19-november-2026).
-
-## Combined rectangle and plane integration, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#combined-rectangle-and-plane-integration-19-november-2026).
-
-## Complete concrete CUT games, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#complete-concrete-cut-games-19-november-2026).
-
-## Erdős 607 checked foundations, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#erdős-607-checked-foundations-19-november-2026).
-
-## Hosted verification of the Pham/finite-Motzkin checkpoint
-
-[Read checkpoint](lean-checkpoints-1.md#hosted-verification-of-the-phamfinite-motzkin-checkpoint).
-
-## CUT and line-size foundation integration, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#cut-and-line-size-foundation-integration-19-november-2026).
-
-## Graph theorem, runner families, and deterministic hyperplane registration
-
-[Read checkpoint](lean-checkpoints-1.md#graph-theorem-runner-families-and-deterministic-hyperplane-registration).
-
-## Concurrent registration union
-
-[Read checkpoint](lean-checkpoints-1.md#concurrent-registration-union).
-
-## Erdős 607 geometry and analytic profile, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#erdős-607-geometry-and-analytic-profile-19-november-2026).
-
-## Complete four-speed gap and runner bound
-
-[Read checkpoint](lean-checkpoints-1.md#complete-four-speed-gap-and-runner-bound).
-
-## General compact Motzkin equality, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#general-compact-motzkin-equality-19-november-2026).
-
-## Relation formulas, Euler correction, and finite tuple reconstruction
-
-[Read checkpoint](lean-checkpoints-1.md#relation-formulas-euler-correction-and-finite-tuple-reconstruction).
-
-## Exact generating function and cyclic Motzkin formulas, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#exact-generating-function-and-cyclic-motzkin-formulas-19-november-2026).
-
-## Full hosted verification of the 397-module checkpoint
-
-[Read checkpoint](lean-checkpoints-1.md#full-hosted-verification-of-the-397-module-checkpoint).
-
-## Hosted replay of the four-speed integration snapshot
-
-[Read checkpoint](lean-checkpoints-1.md#hosted-replay-of-the-four-speed-integration-snapshot).
-
-## Five-speed finite certificate checkpoint, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#five-speed-finite-certificate-checkpoint-19-november-2026).
-
-## Five-speed root candidate and component gates, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#five-speed-root-candidate-and-component-gates-19-november-2026).
-
-## Frankl counting components — 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#frankl-counting-components--19-november-2026).
-
-## Frankl large-generator theorem — 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#frankl-large-generator-theorem--19-november-2026).
-
-## Hadamard automorphism arithmetic
-
-[Read checkpoint](lean-checkpoints-1.md#hadamard-automorphism-arithmetic).
-
-## Hadamard automorphism Fourier component
-
-[Read checkpoint](lean-checkpoints-1.md#hadamard-automorphism-fourier-component).
-
-## Hadamard automorphism permutation component
-
-[Read checkpoint](lean-checkpoints-1.md#hadamard-automorphism-permutation-component).
-
-## Hadamard quadratic field and class-order component
-
-[Read checkpoint](lean-checkpoints-1.md#hadamard-quadratic-field-and-class-order-component).
-
-## Hadamard cyclotomic norm obstruction
-
-[Read checkpoint](lean-checkpoints-1.md#hadamard-cyclotomic-norm-obstruction).
-
-## Complete Hadamard order-479 automorphism obstruction
-
-[Read checkpoint](lean-checkpoints-1.md#complete-hadamard-order-479-automorphism-obstruction).
-
-## Complete independent ideal-class norm obstruction
-
-[Read checkpoint](lean-checkpoints-1.md#complete-independent-ideal-class-norm-obstruction).
-
-## Complete quadratic integer model
-
-[Read checkpoint](lean-checkpoints-1.md#complete-quadratic-integer-model).
-
-## Frankl local certificate checkers — 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#frankl-local-certificate-checkers--19-november-2026).
-
-## Frankl FC and small cyclic components — 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#frankl-fc-and-small-cyclic-components--19-november-2026).
-
-## Frankl mask checker and exact domains — 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#frankl-mask-checker-and-exact-domains--19-november-2026).
-
-## Complete fixed-border multiplier and orbit bounds
-
-[Read checkpoint](lean-checkpoints-1.md#complete-fixed-border-multiplier-and-orbit-bounds).
-
-## Frankl cyclic assembly and weight helpers — 19 November 2026
-
-[Read checkpoint](lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026).
-
-## Written bounded-defect shore theorem
-
-[Read checkpoint](lean-checkpoints-4.md#written-bounded-defect-shore-theorem).
-
-## Complete sharp 95-vertex example and arbitrary-voltage normalization
-
-[Read checkpoint](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
-
-## Fixed-border certificate transport
-
-[Read checkpoint](lean-checkpoints-1.md#fixed-border-certificate-transport).
-
-## Actual row normalization from compression shapes
-
-[Read checkpoint](lean-checkpoints-1.md#actual-row-normalization-from-compression-shapes).
-
-## Exact fixed character-window witness
-
-[Read checkpoint](lean-checkpoints-1.md#exact-fixed-character-window-witness).
-
-## Exact Motzkin evaluator and explicit rational intervals
-
-[Read checkpoint](lean-checkpoints-1.md#exact-motzkin-evaluator-and-explicit-rational-intervals).
-
-## Prime-257 minimum-pair-20 support certificate
-
-[Read checkpoint](lean-checkpoints-1.md#prime-257-minimum-pair-20-support-certificate).
-
-## Checked order-11 fiber component
-
-[Read checkpoint](lean-checkpoints-1.md#checked-order-11-fiber-component).
-
 ## Written stretched-rail corridor theorem
 
 The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) is a written unranked structural partial with a physical-witness replay; it is separate from the Lean-verified abelian-cover theorem.
@@ -1178,209 +695,9 @@ The [marked-edge and six-defect restrictions](../results/erdos-gyarfas-abelian-c
 
 The [cuts, conformal cycles and rail results](../results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) are written partial results with finite checks only.
 
-## Complete literal finite-border certificate
-
-[Read checkpoint](lean-checkpoints-1.md#complete-literal-finite-border-certificate).
-
-## Complete length-598 order-eleven obstruction
-
-[Read checkpoint](lean-checkpoints-1.md#complete-length-598-order-eleven-obstruction).
-
-## Complete two-difference Motzkin theorem
-
-[Read checkpoint](lean-checkpoints-1.md#complete-two-difference-motzkin-theorem).
-
-## Complete conditional fixed-border construction and fourteen patterns
-
-[Read checkpoint](lean-checkpoints-1.md#complete-conditional-fixed-border-construction-and-fourteen-patterns).
-
-## Checked length-1197 reduction to order 27
-
-[Read checkpoint](lean-checkpoints-1.md#checked-length-1197-reduction-to-order-27).
-
-### Exact receipts and registration
-
-[Read checkpoint](lean-checkpoints-1.md#exact-receipts-and-registration).
-
-## Complete Frankl high-girth frequency theorem
-
-[Read checkpoint](lean-checkpoints-2.md#complete-frankl-high-girth-frequency-theorem).
-
-## Complete Erdős 607 line-size asymptotic
-
-[Read checkpoint](lean-checkpoints-2.md#complete-erdős-607-line-size-asymptotic).
-
-## Actual Legendre-pair matrix and quotient transport
-
-[Read checkpoint](lean-checkpoints-2.md#actual-legendre-pair-matrix-and-quotient-transport).
-
-## Complete unrestricted two-speed insertion theorem
-
-[Read checkpoint](lean-checkpoints-2.md#complete-unrestricted-two-speed-insertion-theorem).
-
-## Six-speed spectrum: complete realization
-
-[Read checkpoint](lean-checkpoints-2.md#six-speed-spectrum-complete-realization).
-
-## Complete fixed-hyperplane theorem
-
-[Read checkpoint](lean-checkpoints-2.md#complete-fixed-hyperplane-theorem).
-
-## Conditional nine-through-thirteen speed norm reduction
-
-[Read checkpoint](lean-checkpoints-2.md#conditional-nine-through-thirteen-speed-norm-reduction).
-
-## Six-speed spectrum reduced fraction arithmetic
-
-[Read checkpoint](lean-checkpoints-2.md#six-speed-spectrum-reduced-fraction-arithmetic).
-
-### Six-speed sporadic values and denominator bounds
-
-[Read checkpoint](lean-checkpoints-2.md#six-speed-sporadic-values-and-denominator-bounds).
-
-### Seven- and eight-speed spectrum realizations and exact candidate bounds
-
-[Read checkpoint](lean-checkpoints-2.md#seven--and-eight-speed-spectrum-realizations-and-exact-candidate-bounds).
-
-## Five-runner lower-bound candidate
-
-[Read checkpoint](lean-checkpoints-2.md#five-runner-lower-bound-candidate).
-
-### Higher-speed triangle consequences under primitive classification
-
-[Read checkpoint](lean-checkpoints-2.md#higher-speed-triangle-consequences-under-primitive-classification).
-
-## Renault foundations and six-speed prime pilot, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#renault-foundations-and-six-speed-prime-pilot-19-november-2026).
-
-## Critical seven-coordinate planes and large-norm family
-
-[Read checkpoint](lean-checkpoints-2.md#critical-seven-coordinate-planes-and-large-norm-family).
-
-### Accepted seven-speed low-gap input for the eight-coordinate argument
-
-[Read checkpoint](lean-checkpoints-2.md#accepted-seven-speed-low-gap-input-for-the-eight-coordinate-argument).
-
-### Accepted six-plane direction coverage and certificate chunk joins
-
-[Read checkpoint](lean-checkpoints-2.md#accepted-six-plane-direction-coverage-and-certificate-chunk-joins).
-
-### Six-speed norm geometry from an explicit plane gap
-
-[Read checkpoint](lean-checkpoints-2.md#six-speed-norm-geometry-from-an-explicit-plane-gap).
-
-## Product-plane integer speed bridge (2026-11-19)
-
-[Read checkpoint](lean-checkpoints-2.md#product-plane-integer-speed-bridge-2026-11-19).
-
-## Five-speed norm and prime avoidance, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#five-speed-norm-and-prime-avoidance-19-november-2026).
-
-## Six-coordinate plane semantics (19 November 2026)
-
-[Read checkpoint](lean-checkpoints-2.md#six-coordinate-plane-semantics-19-november-2026).
-
-## Unconditional five-speed bound and primitive transport, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#unconditional-five-speed-bound-and-primitive-transport-19-november-2026).
-
-## Six-speed finite-field prime-product reduction (2026-11-19)
-
-[Read checkpoint](lean-checkpoints-2.md#six-speed-finite-field-prime-product-reduction-2026-11-19).
-
-## Conditional gcd shift test (19 November 2026)
-
-[Read checkpoint](lean-checkpoints-2.md#conditional-gcd-shift-test-19-november-2026).
-
-### Six-speed first-cover support reduction: accepted component
-
-[Read checkpoint](lean-checkpoints-2.md#six-speed-first-cover-support-reduction-accepted-component).
-
-### Accepted six-plane membership-to-family bridge
-
-[Read checkpoint](lean-checkpoints-2.md#accepted-six-plane-membership-to-family-bridge).
-
-## Complete tight-five classification and independent finite lower bound (19 November 2026)
-
-[Read checkpoint](lean-checkpoints-2.md#complete-tight-five-classification-and-independent-finite-lower-bound-19-november-2026).
-
-## Modular support, unit orbits and literal binary lifts, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#modular-support-unit-orbits-and-literal-binary-lifts-19-november-2026).
-
-## Seven-speed norm and reduced prime sets, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#seven-speed-norm-and-reduced-prime-sets-19-november-2026).
-
-## Order-nine automorphism subgroups and orbits
-
-[Read checkpoint](lean-checkpoints-2.md#order-nine-automorphism-subgroups-and-orbits).
-
-## Initial cut pilot and prime-251 binary lifts, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#initial-cut-pilot-and-prime-251-binary-lifts-19-november-2026).
-
-## Rational integer-point lattices and six-speed norm components
-
-[Read checkpoint](lean-checkpoints-2.md#rational-integer-point-lattices-and-six-speed-norm-components).
-
-## Prime filtering and proved runner classes, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#prime-filtering-and-proved-runner-classes-19-november-2026).
-
-## Conditional two-parameter radius estimate
-
-[Read checkpoint](lean-checkpoints-2.md#conditional-two-parameter-radius-estimate).
-
-## Six-speed norm bounds with the four-speed input discharged
-
-[Read checkpoint](lean-checkpoints-2.md#six-speed-norm-bounds-with-the-four-speed-input-discharged).
-
-## Seven-coordinate implications with the five-speed input discharged
-
-[Read checkpoint](lean-checkpoints-2.md#seven-coordinate-implications-with-the-five-speed-input-discharged).
-
-## Four-input prime filtering, 19 November 2026
-
-[Read checkpoint](lean-checkpoints-2.md#four-input-prime-filtering-19-november-2026).
-
-## Li coefficient-sign counterexample
-
-[Read checkpoint](lean-checkpoints-2.md#li-coefficient-sign-counterexample).
-
-## Actual rational-lattice quotient index
-
-[Read checkpoint](lean-checkpoints-2.md#actual-rational-lattice-quotient-index).
-
-## Complete Wright log-concavity disproof
-
-[Read checkpoint](lean-checkpoints-2.md#complete-wright-log-concavity-disproof).
-
-## Fan–Tringali’s power-monoid length-set conjecture
-
-[Read checkpoint](lean-checkpoints-2.md#fantringalis-power-monoid-length-set-conjecture).
-
-## Hartke–Stolee–West–Yancey matching-excess conjecture
-
-[Read checkpoint](lean-checkpoints-2.md#hartkestoleewestyancey-matching-excess-conjecture).
-
 ## Simultaneous Ulam decompositions in higher uniformity (partial result)
 
 Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) include the [one-fewer-input case](../results/ulam-multiple-decompositions/one-less.md) and use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1731) with [supplemental finite checks](../results/ulam-multiple-decompositions/sources.md). The [growing-gap theorem](../results/ulam-multiple-decompositions/band.md) and its [extension](../results/ulam-multiple-decompositions/half.md) have analytic proofs. The [two-fewer-input case](../results/ulam-multiple-decompositions/two.md) includes computer-assisted ordering lemmas for [five-sets](../results/ulam-multiple-decompositions/five.md) and [six-sets](../results/ulam-multiple-decompositions/six.md).
-
-## Turán numbers of generalized stars (partial result)
-
-[Read checkpoint](lean-checkpoints-4.md#turán-numbers-of-generalized-stars-partial-result).
-
-## Bollobás–Eldridge–Catlin matched clusters (partial results)
-
-[Read checkpoint](lean-checkpoints-4.md#bollobáseldridgecatlin-matched-clusters-partial-results).
-
-## Behzad–Vizing Total Colouring Conjecture (partial)
-
-[Read checkpoint](lean-checkpoints-4.md#behzadvizing-total-colouring-conjecture-partial).
 
 ## Behzad–Vizing reserved edge palette supplement
 
@@ -1409,10 +726,6 @@ Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) i
 ## Behzad–Vizing clique-hole crossing supplement
 
 [Read the full verification receipt](lean-status-companion-receipts.md#receipt-8).
-
-## Behzad–Vizing logarithmic two-sided Hall supplement
-
-[Read checkpoint](lean-checkpoints-4.md#behzadvizing-logarithmic-two-sided-hall-supplement).
 
 ## Holroyd–Talbot trace limits and signed lifts
 

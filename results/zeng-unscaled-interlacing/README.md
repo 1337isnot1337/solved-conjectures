@@ -1,6 +1,6 @@
 # Zeng’s unscaled interlacing question
 
-**Lean status:** none.
+**Lean status:** full. All unscaled consecutive Narayana rows have strictly interlacing negative roots on the full parameter interval. The proof gives the stronger factor q² and accounts for every root in the ordered lists. [Lean source](../../lean/Conjectures/ZengUnscaledInterlacing.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#zengunscaledinterlacing)
 
 Jiang Zeng asks whether consecutive original rows of his two-parameter Narayana kernel have strictly interlacing negative zeros. The [proof](proof.md) gives a stronger bound for every degree, every $0<q<1$ and every $\theta>-1$. If $r_{n,i}$ is the $`i`$th smallest root magnitude, then
 

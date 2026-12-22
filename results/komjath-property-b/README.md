@@ -2,13 +2,13 @@
 
 **Later resolution (note added 29 November 2026).** Komjáth's question was answered affirmatively after the results on this page. A Lean proof of the `formal-conjectures` statement of Erdős Problem 602 was merged in [`lefttosolve2/open-math-agents` pull request 43816](https://github.com/lefttosolve2/open-math-agents/pull/43816) on 28 November 2026. It is AI-generated and has not been reviewed by people. The results here were posted first, on 26 November 2026. If that proof is correct, every such family has property B, so the stable-core reduction is no longer needed. The two-occurrence obstruction is unaffected.
 
-**Lean status:** none.
+**Lean status:** full. Property B is equivalent to Property B of the surviving family at every ordinal stage. All discarded edges have pairwise disjoint cofinite tails. A separate closed example admits a proper coloring but forbids two occurrences of each color per edge. The minimal transversal supplement remains written. [Lean source](../../lean/Conjectures/KomjathObstruction.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#komjathobstruction)
 
-For the ordinary property B question, repeatedly discard an edge if every infinite subset of it contains a finite pattern occurring in at most countably many remaining edges. Cinna Davis proved that the whole family admits a proper two-coloring exactly when the surviving core does. This applies through arbitrary ordinal stages. The question for an arbitrary nonempty core remains open. [Core theorem](LOW-CODEGREE-PEELING.md) · [Independent review and sources](PEELING-REVIEW.md) · [Finite recoloring checks](verify_core_repair.py)
+For the ordinary property B question, repeatedly discard an edge if every infinite subset of it contains a finite pattern occurring in at most countably many remaining edges. Cinna Davis proved that the whole family admits a proper two-coloring exactly when the surviving core does. This applies through arbitrary ordinal stages. The core theorem alone leaves the case of a nonempty core undecided. [Core theorem](LOW-CODEGREE-PEELING.md) · [Independent review and sources](PEELING-REVIEW.md) · [Finite recoloring checks](verify_core_repair.py)
 
 There is an almost-disjoint family of infinite sets on a countable ground set, with no singleton intersections, that admits a proper two-coloring yet defeats every attempt to put two points of each color in every edge.
 
-The construction can be chosen closed in the space of infinite subsets. The ordinary property B question asks for one point of each color per edge and remains open. The positive case with bounded higher-order intersections uses the minimal-transversal theorem of Csernák and Soukup. [Komjáth’s question as recorded by Erdős](https://www.erdosproblems.com/602)
+The construction can be chosen closed in the space of infinite subsets. The ordinary property B question asks for one point of each color per edge. The positive case with bounded higher-order intersections uses the minimal-transversal theorem of Csernák and Soukup. [Komjáth’s question as recorded by Erdős](https://www.erdosproblems.com/602)
 
 ## Proofs
 

@@ -49,4 +49,4 @@ The two final receipts are archived unchanged, and all 93 recorded source,
 gate, and pinned-input paths were compared before registration. Their required
 endpoints are in `ProofAudit`; every newly imported proof module is in the
 sequential prebuild list. The full merged-package gate remains separate.
-[Precise statement and verification record](../../docs/lean-status.md#complete-erdős-607-line-size-asymptotic).
+[Precise statement and verification record](../../docs/lean-checkpoints-2.md#complete-erdős-607-line-size-asymptotic).

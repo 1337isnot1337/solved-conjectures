@@ -66,4 +66,4 @@ independent pinned-kernel replay passed.
 [Asymptotic receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/line-size-sharp-asymptotic-36b13722.json).
 
 This completes the stated note. [Checked components](LEAN_PLAN.md) ·
-[Exact formalized scope](../../docs/lean-status.md#complete-erdős-607-line-size-asymptotic).
+[Exact formalized scope](../../docs/lean-checkpoints-2.md#complete-erdős-607-line-size-asymptotic).
