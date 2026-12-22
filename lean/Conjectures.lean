@@ -2550,3 +2550,4 @@ import Conjectures.Erdos761Orientations
 import Conjectures.ExtraspecialDavenport
 import Conjectures.Erdos404FactorialSums
 import Conjectures.TrifferenceFourthMoment
+import Conjectures.EdgePolytopeEhrhart

@@ -8759,6 +8759,19 @@ modules=(
   Conjectures.Erdos404FactorialSums.FixedStart
   Conjectures.Erdos404FactorialSums
   Conjectures.TrifferenceFourthMoment
+  Conjectures.EdgePolytopeEhrhart.Geometry
+  Conjectures.EdgePolytopeEhrhart.Series
+  Conjectures.EdgePolytopeEhrhart.Count
+  Conjectures.EdgePolytopeEhrhart.Coefficient
+  Conjectures.EdgePolytopeEhrhart.Analysis
+  Conjectures.EdgePolytopeEhrhart.Checker
+  Conjectures.EdgePolytopeEhrhart.Check
+  Conjectures.EdgePolytopeEhrhart.RangeDisjoint
+  Conjectures.EdgePolytopeEhrhart.RangeHub
+  Conjectures.EdgePolytopeEhrhart.Tail
+  Conjectures.EdgePolytopeEhrhart.Sign
+  Conjectures.EdgePolytopeEhrhart.Explicit
+  Conjectures.EdgePolytopeEhrhart
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

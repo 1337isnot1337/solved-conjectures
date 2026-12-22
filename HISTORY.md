@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the edge-polytope Ehrhart counterexamples
+
+New Lean modules prove the [disproof of Ferroni–Higashitani’s Conjecture 4.9(i)](results/ferroni-higashitani-edge-polytope-ehrhart/FORMALIZATION.md), including for connected graphs. The connected family has a negative linear Ehrhart coefficient for every $`a\ge15`$ and $`4K_a`$ for every $`a\ge14`$. The lattice counts are proved for every dilate of the real convex hull. The entry’s Lean status is now full. Conjecture 4.9(ii) remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the weighted fourth moment for trifferent codes
 
 A new Lean module proves the [weighted fourth-moment estimate](results/trifference/FORMALIZATION.md) for trifferent codes with no assumed theorem, together with the bounds on the signed triple sum and the off-diagonal polynomial. The entry’s Lean status is now full for this partial result. No new rate bound follows, and the growth rate remains open. The module uses only the standard axioms.
