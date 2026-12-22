@@ -16966,7 +16966,13 @@ run_cmd do
     `SphereFive.four_leave_area,
     `SphereFive.four_leave_area_near,
     `SphereFive.five_suffice,
-    `SphereFive.area_sphere]
+    `SphereFive.area_sphere,
+    `MauldinCircleOrigami.exists_circle_subgroup,
+    `MauldinCircleOrigami.exists_circle_subgroup_dimH_field_eq_zero,
+    `MauldinCircleOrigami.mauldin_problem_4_8,
+    `MauldinCircleOrigami.exists_circle_subgroup_dimH_origamiSet_eq_zero,
+    `MauldinCircleOrigami.isLeast_covering_number,
+    `MauldinCircleOrigami.lowerBoxDim_eq_liminf_real]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

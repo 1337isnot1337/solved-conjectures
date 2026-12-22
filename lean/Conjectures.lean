@@ -2535,3 +2535,4 @@ import Conjectures.CompoundTraceFpras
 import Conjectures.KMMSharp
 import Conjectures.LocRamLower
 import Conjectures.SphereFiveMain
+import Conjectures.MauldinCircleOrigami

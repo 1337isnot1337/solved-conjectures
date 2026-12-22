@@ -2513,7 +2513,7 @@ The Lean module [`InverseAPNSwitching.lean`](../lean/Conjectures/InverseAPNSwitc
 
 ## Mauldin’s circle subgroup problem
 
-Run `python3 results/mauldin-circle-origami/check.py` from the repository root. The finite check tests missing labels and local extension counts through six stages with short blocks. The [proof](../results/mauldin-circle-origami/PROOF.md) handles arbitrary scales, countable covers and rational images. See the [self-audit](../results/mauldin-circle-origami/REVIEW.md) for the uses of compactness and prior theorems.
+The Lean module [`MauldinCircleOrigami.lean`](../lean/Conjectures/MauldinCircleOrigami.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mauldin-circle-origami/FORMALIZATION.md). Run `python3 results/mauldin-circle-origami/check.py` from the repository root. The finite check tests missing labels and local extension counts through six stages with short blocks. The [proof](../results/mauldin-circle-origami/PROOF.md) handles arbitrary scales, countable covers and rational images. See the [self-audit](../results/mauldin-circle-origami/REVIEW.md) for the uses of compactness and prior theorems.
 
 ## Degree and girth in Terwilliger’s finiteness conjecture
 

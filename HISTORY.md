@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof for Mauldin’s circle subgroup problem
+
+A new Lean module proves the [quantitative theorem](results/mauldin-circle-origami/FORMALIZATION.md) with no unproved hypotheses: a circle subgroup that forces lower box dimension one in every countable cover, while the field it generates has Hausdorff dimension zero in every finite power. The ring and origami statements are included. The closing consequence, which rests on theorems of other authors, is not formalized. The module uses only the standard axioms.
+
 ## 21 December 2026 — Verify the five-colour sphere
 
 The [Lean proof](results/malen-five-sphere/README.md#verification) shows that the two-sphere has measurable chromatic number five for unit distance at every radius in an interval that ends at $`1/\sqrt3`$. It also covers the statement about four measurable colours at all larger radii except $`1/\sqrt2`$, and Straus’s five-colouring.
