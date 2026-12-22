@@ -8811,6 +8811,26 @@ modules=(
   Conjectures.ChaeLeeThreefoldSumsets.Binary
   Conjectures.ChaeLeeThreefoldSumsets.Main
   Conjectures.ChaeLeeThreefoldSumsets
+  Conjectures.PereiraPloskerTrumping.Multiplier
+  Conjectures.PereiraPloskerTrumping.Rounding
+  Conjectures.PereiraPloskerTrumping.Core
+  Conjectures.PereiraPloskerTrumping.Smoothing
+  Conjectures.PereiraPloskerTrumping.Laplace
+  Conjectures.PereiraPloskerTrumping.Tauber
+  Conjectures.PereiraPloskerTrumping.Majorization
+  Conjectures.PereiraPloskerTrumping.Catalyst
+  Conjectures.PereiraPloskerTrumping.Criterion
+  Conjectures.PereiraPloskerTrumping.Dirichlet
+  Conjectures.PereiraPloskerTrumping.Conjecture
+  Conjectures.PereiraPloskerTrumping.Plancherel
+  Conjectures.PereiraPloskerTrumping.Cutoff
+  Conjectures.PereiraPloskerTrumping.Dini
+  Conjectures.PereiraPloskerTrumping.Affirmative
+  Conjectures.PereiraPloskerTrumping.Blocks
+  Conjectures.PereiraPloskerTrumping.Counterexample
+  Conjectures.PereiraPloskerTrumping.Slope
+  Conjectures.PereiraPloskerTrumping.Vectors
+  Conjectures.PereiraPloskerTrumping
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

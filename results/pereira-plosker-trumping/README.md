@@ -61,5 +61,12 @@ general characterization when the right derivative fails to exist
 finitely. The [source audit](audit.md) credits the prior repository
 argument and records a priority limit on the general positive
 convolution method. [Finite exact checks](check.py) supplement the
-proofs. No independent review of the new arguments, external
-refereeing or Lean verification.
+proofs. No independent review of the new arguments or external
+refereeing.
+
+**Lean status:** partial. [`PereiraPloskerTrumping.lean`](../../lean/Conjectures/PereiraPloskerTrumping.lean)
+and its submodules prove the multiplier and catalyst criteria, the
+counterexamples and the Dini and holomorphic cases, with only the
+standard axioms and no assumed theorem. The [catalyst entropy
+note](catalysts.md) is not formalized. See the
+[formalization scope](FORMALIZATION.md).

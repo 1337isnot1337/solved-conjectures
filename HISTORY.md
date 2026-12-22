@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the countable trumping criterion and boundary counterexamples
+
+New Lean modules prove the [main results on Pereira and Plosker’s trumping conjecture](results/pereira-plosker-trumping/FORMALIZATION.md) with no assumed theorem. They cover the exact criterion for a countable catalyst between probability vectors of finite entropy, the multiplier criterion for Dirichlet series, the counterexamples for a continuous boundary derivative, and the positive Dini and holomorphic cases. The note on the entropy of catalysts is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean disproof of Chae and Lee’s dense sumset conjecture
 
 New Lean modules prove that [Chae and Lee’s Conjecture 5.1](results/chae-lee-threefold-sumsets/FORMALIZATION.md) is false, with no assumed theorem. For every odd $`k\ge3`$ and every large elementary abelian 2-group of order $`n`$, all subsets missing at most $`n^{2/(k+1)}`$ points, up to a power of $`\log n`$, are $`k`$-fold sumsets. The conjectured exponent is $`1/k`$. Even $`k`$ and the other families of groups are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
