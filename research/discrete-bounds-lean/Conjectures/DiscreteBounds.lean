@@ -37,6 +37,11 @@ import Conjectures.RuzsaMoments
 import Conjectures.RuzsaRoots
 import Conjectures.RuzsaSlowBases
 import Conjectures.RuzsaTransfer
+import Conjectures.SimplexCoverAmbient
+import Conjectures.SimplexCoverCell
+import Conjectures.SimplexCoverDefs
+import Conjectures.SimplexCoverFaces
+import Conjectures.SimplexCoverSupport
 import Conjectures.YanPengLinearPerfection
 
 /-! Intermediate estimates for the discrete problems listed in the candidate README. -/
