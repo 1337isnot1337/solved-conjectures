@@ -135,6 +135,23 @@ scalar convergence and then the radius using the finite-depth result.
 This proves the local statement for fixed interior fields. A limit for the
 normalized logarithm of the graph sum requires a separate integration argument.
 
+## Finite graph identities
+
+[Polynomial.lean](Conjectures/TutteGrowth/Polynomial.lean) uses Mathlib connected
+components to count components in each spanning subgraph. It proves the
+rank-nullity conversion between the Tutte polynomial and the random-cluster sum.
+At the origin the terms cancel in pairs if the graph has an edge. For a bridge
+the cancellation holds along the axis $`x=0`$. The bridge theorem explicitly
+requires membership in the edge set.
+
+There is also a finite obstruction to the unrestricted angular maximization in
+[the written comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-cluster-regular/limit.md).
+At $`d=4`$, $`q=17/16`$ and $`w=1`$, the angle $`\pi/2`$ gives $`4097/289`$.
+Every nonempty finite simple 4-regular graph has normalized random-cluster
+value at most $`17/4`$. The file also proves the derivative of the Bethe
+expression and a change of parameter. The component-count formula and the
+setoid sums used in the local limit are defined separately here.
+
 ## Reproduction
 
 From a checkout with the pinned Mathlib dependencies built, run
@@ -153,5 +170,5 @@ The candidate does not change the accepted package or its verification status.
 OpenAI Codex and Cinna Davis continued the formalization begun by Claude Opus 5.6.
 Claude wrote the first five modules through the connection bound. OpenAI Codex
 checked and corrected those files, added the single-edge recursion, the error estimates
-and the convergence proofs for trees and graphs, then ran the audit and replay. The written result has its own authorship record.
+and the convergence proofs for trees and graphs, then ran the audit and replay. The separate polynomial and angular calculations were begun with Gemini 4 Neon in Antigravity and repaired by OpenAI Codex. The written result has its own authorship record.
 If you use this formalization, please cite the repository and the relevant commit.

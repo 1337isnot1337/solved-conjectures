@@ -1,22 +1,12 @@
-"""Check the candidate against the repository's Lean environment in a fresh directory."""
+"""Compile, audit and kernel-check all local modules in this candidate."""
 
-from graphlib import TopologicalSorter
-import os
 from pathlib import Path
-import shutil
-import subprocess
 import sys
-import tempfile
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[1]
-SCRIPTS = REPO / "scripts"
-sys.path.insert(0, str(SCRIPTS))
+sys.path.insert(0, str(HERE.parent))
+from check_candidate import verify
 
-import audit_lean_all_owned as audit
-import replay_lean as replay
-
-ROOT = "Conjectures.TutteGrowth"
 REQUIRED = [
     "TutteGrowth.cs_split",
     "TutteGrowth.hull",
@@ -48,49 +38,17 @@ REQUIRED = [
     "TutteGrowth.Regime.ordinary_limit",
     "TutteGrowth.geometry_of_girth",
     "TutteGrowth.Regime.regular_limit",
+    "RandomClusterRegular.hasDerivAt_betheF",
+    "RandomClusterRegular.reciprocal_fixed_point_iff",
+    "RandomClusterRegular.bethe_line_at_one_rewrite",
+    "RandomClusterRegular.angular_counterexample_value",
+    "RandomClusterRegular.angular_reparametrization_eq_betheF",
+    "RandomClusterRegular.tutte_mul_eq_randomCluster",
+    "RandomClusterRegular.randomCluster_four_regular_rpow_lt_angular",
+    "RandomClusterRegular.tutte_at_x_zero_eq_zero_of_bridge",
+    "RandomClusterRegular.tutte_at_origin_eq_zero",
 ]
 
 
-def verify(work):
-    shutil.copytree(HERE / "Conjectures", work / "Conjectures")
-    shutil.copyfile(REPO / "lean/lean-toolchain", work / "lean-toolchain")
-    build = work / ".lake/build/lib/lean"
-    build.mkdir(parents=True)
-    project = (REPO / "lean/.lake/build/lib/lean").resolve()
-    paths = [Path(p).resolve() for p in os.environ["LEAN_PATH"].split(os.pathsep) if p]
-    search = [str(build)] + [str(p) for p in paths if p != project]
-    env = dict(os.environ, LEAN_PATH=os.pathsep.join(search), LEAN_NUM_THREADS="1")
-
-    def run(*cmd, **kwargs):
-        return subprocess.run(cmd, cwd=work, env=env, check=True, **kwargs)
-
-    run("lean", "--version")
-    files = {
-        ".".join(path.relative_to(work).with_suffix("").parts): path
-        for path in sorted((work / "Conjectures").rglob("*.lean"))
-    }
-    modules = sorted(replay.local_closure(work, {ROOT}))
-    if set(modules) != files.keys():
-        raise ValueError("Some candidate modules are outside the root import closure")
-    dependencies = {m: set(replay.imports_of(files[m])) & files.keys() for m in modules}
-    lean = ["lean", "-j1", "-DmaxHeartbeats=200000", "-DwarningAsError=true"]
-    for m in TopologicalSorter(dependencies).static_order():
-        source = files[m].relative_to(work)
-        target = build / source.with_suffix(".olean")
-        target.parent.mkdir(exist_ok=True, parents=True)
-        print("Checking", m, flush=True)
-        run(*lean, "-o", target, source)
-
-    spec = {"modules": modules, "required": REQUIRED, "legacy_prefixes": []}
-    modern = {m: next(replay.header_tokens(files[m].read_text()), None) == "module"
-              for m in modules}
-    script = work / "Audit.lean"
-    script.write_text(audit.audit_source(modules, REQUIRED, []))
-    result = run(*lean, script, text=True, stdout=subprocess.PIPE)
-    print(audit.validate_log(result.stdout, spec, modern)["summary"], flush=True)
-    run(sys.executable, "-B", SCRIPTS / "replay_lean.py", "--lean-dir", work, "--root", ROOT)
-
-
 if __name__ == "__main__":
-    with tempfile.TemporaryDirectory(prefix="tutte-lean-") as tmp:
-        verify(Path(tmp))
+    verify(HERE, "Conjectures.TutteGrowth", REQUIRED)

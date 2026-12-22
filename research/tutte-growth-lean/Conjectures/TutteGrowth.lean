@@ -1,3 +1,4 @@
+import Conjectures.TutteGrowth.Polynomial
 import Conjectures.TutteGrowth.Girth
 import Conjectures.TutteGrowth.Field
 
