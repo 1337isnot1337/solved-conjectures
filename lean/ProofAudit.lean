@@ -16961,7 +16961,17 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `TrifferenceFourthMoment.weighted_fourth_moment,
+    `TrifferenceFourthMoment.card_incident_le,
+    `TrifferenceFourthMoment.sum_norm_pairSum_sq_le,
+    `TrifferenceFourthMoment.signed_triple_bound,
+    `TrifferenceFourthMoment.offDiagonal_bound,
+    `TrifferenceFourthMoment.tilted_offDiagonal_bound,
+    `TrifferenceFourthMoment.incidence_matching_example,
+    `TrifferenceFourthMoment.incidence_base_two_optimal,
+    `TrifferenceFourthMoment.weighted_fourth_moment_length,
+    `TrifferenceFourthMoment.signed_triple_bound_length]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

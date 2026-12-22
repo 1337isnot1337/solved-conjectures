@@ -300,4 +300,4 @@ estimate for every projection, then compares the fourth moment at $t=1/2$
 computed by direct character sums with the projected energies and checks (1),
 with both constant and nonuniform complex weights.
 These finite checks complement the written argument. See the [internal review and comparison with the original papers](REVIEW.md).
-There is no Lean verification.
+The estimates have a [Lean proof](FORMALIZATION.md).

@@ -17,7 +17,7 @@ Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity
 
 ## Trifference and the weighted fourth moment
 
-Run `python3 -I -B results/trifference/check.py` and `python3 -I -B results/trifference/check_transfer.py`. The [projection check](../results/trifference/check.py) tests two choices of weights on 111 small codes. The [transfer check](../results/trifference/check_transfer.py) compares the two polynomial expansions and the survival normalization in 662 exact evaluations. The [proof](../results/trifference/MOMENT.md) is independent of these examples.
+The Lean module [`TrifferenceFourthMoment.lean`](../lean/Conjectures/TrifferenceFourthMoment.lean) proves the weighted fourth-moment estimate and its consequences and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/trifference/FORMALIZATION.md). Run `python3 -I -B results/trifference/check.py` and `python3 -I -B results/trifference/check_transfer.py`. The [projection check](../results/trifference/check.py) tests two choices of weights on 111 small codes. The [transfer check](../results/trifference/check_transfer.py) compares the two polynomial expansions and the survival normalization in 662 exact evaluations. The [proof](../results/trifference/MOMENT.md) is independent of these examples.
 
 ## Hadamard conjecture: sparse cut certificates and compression
 
