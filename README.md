@@ -23,7 +23,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **11.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **36.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ |
 | **12.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ | **37.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
 | **13.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **38.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ✅ |
-| **14.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **39.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ |
+| **14.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | 🟡 | **39.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ |
 | **15.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ✅ | **40.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
 | **16.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **41.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
 | **17.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ | **42.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ |
