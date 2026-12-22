@@ -14,7 +14,7 @@ Start with equal win counts in all games. A finite-field construction assigns ea
 
 The proof is self-reviewed. There is no independent review. The construction does not determine the minimum number of faces.
 
-**Lean status:** partial. [`JeffriesHypertournaments.lean`](../../lean/Conjectures/JeffriesHypertournaments.lean) proves Conjecture 6.27 with exactly $`g(r)\cdot n!`$ faces for every $`n`$ and $`r\ge2`$, using only the standard axioms. The polynomial face bound for fixed $`r`$ is not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`JeffriesHypertournaments.lean`](../../lean/Conjectures/JeffriesHypertournaments.lean) proves Conjecture 6.27 with exactly $`g(r)\cdot n!`$ faces for every $`n`$ and $`r\ge2`$. [`JeffriesHypertournamentsPolynomial.lean`](../../lean/Conjectures/JeffriesHypertournamentsPolynomial.lean) proves it with $`O_r(n^r)`$ faces for every $`n\ge1`$ and $`r\ge2`$. Only the standard axioms are used. See the [formalization scope](FORMALIZATION.md).
 
 ## Citation
 

@@ -797,7 +797,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | A single set of fair dice realizes arbitrary weak orders of winning probabilities on every group of two through $r$ players. The construction gives the exact factorial budget in Conjecture 6.27 and a polynomial alternative for fixed $r$. | Partial | [Proof](results/jeffries-hypertournaments/proof.md) · [Sources](results/jeffries-hypertournaments/prior-art.md) · [Checks](results/jeffries-hypertournaments/review.md) · [Lean scope](results/jeffries-hypertournaments/FORMALIZATION.md) |
+| [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | A single set of fair dice realizes arbitrary weak orders of winning probabilities on every group of two through $r$ players. The construction gives the exact factorial budget in Conjecture 6.27 and a polynomial alternative for fixed $r$. | Complete | [Proof](results/jeffries-hypertournaments/proof.md) · [Sources](results/jeffries-hypertournaments/prior-art.md) · [Checks](results/jeffries-hypertournaments/review.md) · [Lean scope](results/jeffries-hypertournaments/FORMALIZATION.md) |
 
 ## Word-count games
 

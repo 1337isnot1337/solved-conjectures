@@ -17623,7 +17623,16 @@ run_cmd do
     `AbreuBrondaniEqualityCase.second_change_last,
     `AbreuBrondaniEqualityCase.exists_twoBlock,
     `AbreuBrondaniEqualityCase.quotient_algebra,
-    `AbreuBrondaniEqualityCase.lambda2_congr]
+    `AbreuBrondaniEqualityCase.lambda2_congr,
+    `JeffriesHypertournamentsPolynomial.jeffries_conjecture_6_27_polynomial,
+    `JeffriesHypertournamentsPolynomial.exists_dice_exact_polynomial,
+    `JeffriesHypertournamentsPolynomial.core_exact,
+    `JeffriesHypertournamentsPolynomial.short_balance,
+    `JeffriesHypertournamentsPolynomial.sum_perm,
+    `JeffriesHypertournamentsPolynomial.sum_coeff,
+    `JeffriesHypertournamentsPolynomial.monomial_symm,
+    `JeffriesHypertournamentsPolynomial.auxVal_bijective,
+    `JeffriesHypertournamentsPolynomial.faces_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

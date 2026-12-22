@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the polynomial face bound for hypertournament dice
+
+A new Lean module proves the polynomial face bound of the [hypertournament dice theorem](results/jeffries-hypertournaments/FORMALIZATION.md). For fixed $`r`$, dice with $`O_r(n^r)`$ faces realize any prescribed weak orders of win counts on every group of two to $`r`$ players. The number of faces does not depend on the prescription. Together with the earlier module, which proves the count $`g(r)\cdot n!`$, both face counts of the written theorem are now verified. The module uses only the standard axioms and no assumed theorem.
+
 ## 22 December 2026 — Lean proof of the equality case of the adjacency Nordhaus–Gaddum bound
 
 A new Lean module proves the equality case of the [adjacency Nordhaus–Gaddum bound](results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md) of Abreu, Brondani, de Lima and Oliveira. For a simple graph on $`n\ge2`$ vertices, equality holds exactly when $`n=4t`$ and the graph consists of four classes of size $`t`$ along a path, with cliques at the ends and independent sets inside. The module also determines the Seidel matrices of maximum spread at every order. A determinant calculation replaces the classification theorem of Haemers and Topcu that the written proof cites. With the inequality proved earlier, Conjecture 17 now has a complete Lean proof. The modules use only the standard axioms.
