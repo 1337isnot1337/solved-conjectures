@@ -6,7 +6,7 @@ We also obtain a quantitative bound under a different hypothesis. If every gener
 
 Run `python3 tree_messages.py` and `python3 message_audit.py` for the frequency bound. Run `python3 span_four.py` here with NumPy, SciPy and a C++20 compiler. It constructs the overlap graph and checks every claimed weight vector by explicitly enumerating the compatible unions. No priority is claimed.
 
-**Lean status:** Partial. Both frequency bounds are fully formalized: `518208/1000000` under incidence girth at least sixteen for every `k ≥ 3`, and `657/1000` under linearity for `k ≥ 15`. The full cyclic span-four formalization remains incomplete. The [high-girth receipt](../../docs/verification/frankl-components-44516856625/high-girth-theorem.json) records its exact 64-module strict-source, all-owned-axiom, and stock-kernel checks. See the [authoritative scope and remaining gaps](../../docs/lean-status.md#complete-frankl-high-girth-frequency-theorem).
+**Lean status:** Partial. Both frequency bounds are fully formalized: `518208/1000000` under incidence girth at least sixteen for every `k ≥ 3`, and `657/1000` under linearity for `k ≥ 15`. The full cyclic span-four formalization remains incomplete. The [high-girth receipt](../../docs/verification/frankl-components-44516856625/high-girth-theorem.json) records its exact 64-module strict-source, all-owned-axiom, and stock-kernel checks. See the [authoritative scope and remaining gaps](../../docs/lean-checkpoints-2.md#complete-frankl-high-girth-frequency-theorem).
 
 The integer local checker and its maximal-cover equivalent have passed strict Lean source checks, the axiom audit, and independent kernel replay. These theorems establish checker semantics and soundness. The finite window weight tables remain a separate obligation. [Checker scope and reproduction](../../docs/frankl-fc-formalization.md#local-maximal-cover-checker)
 
@@ -19,5 +19,5 @@ assembly, a 48-case short-period weight pilot, and exact injective transport.
 The complete finite tables remain pending. The
 [orbit scope](../../docs/frankl-cyclic-weight-orbits.md) distinguishes checked
 generic theorems from candidate data; the
-[formalization status](../../docs/lean-status.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026)
+[formalization status](../../docs/lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026)
 records all five hosted receipts.

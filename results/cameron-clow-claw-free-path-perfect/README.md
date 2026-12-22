@@ -5,6 +5,8 @@ four in which the vertices of every path span a graph
 of chromatic number at most three. The least forbidden-star
 leaf count in Cameron and Clow's Problem 7.1 is three.
 
+**Lean status:** full. A finite claw-free graph has chromatic number four and path span three, disproving the conjecture. [Lean source](../../lean/Conjectures/ClawPathPerfect.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#clawpathperfect)
+
 The construction gives a 52-vertex line graph and an
 infinite family. A Hamilton path would require a dominating
 trail to negotiate three branches with only two endpoints.
@@ -15,8 +17,6 @@ edge-critical building blocks.
 - [Original source and prior-work audit](SOURCES.md)
 - [Exact witness checker](verify.py)
 - [Tracking issue #1005](https://github.com/1337isnot1337/solved-conjectures/issues/1005)
-
-No Lean verification was performed.
 
 [Independent mathematical review](REVIEW.md)
 

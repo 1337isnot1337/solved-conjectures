@@ -10,7 +10,7 @@
 
 ## Checks of the argument
 
-This is an author audit. **No independent mathematical review, external refereeing or Lean verification has taken place.** The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
+This is an author audit. **This audit predates the [Lean check of the exact spectrum](../../docs/verification/shared-lean-20261218.md#hhpgapspectrum).** No independent mathematical review or external refereeing is claimed. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
 
 - The fifth summand repeats a specific index. The digit calculation forces equality of the same two words in every column. The largest possible column is 44, just below the next number congruent to 22. Equal alphabets at different indices are kept separate by the labels.
 - The count modulo $`q`$ isolates five words at a missing target, even when larger words could in principle appear. A matched omitted value equals the label sum over the integers. Congruence alone could shift the word target by one or more and invalidate the argument.

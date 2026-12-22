@@ -27,7 +27,7 @@ Run `python3 check.py` in this directory. The [script](check.py) uses the Python
 1. It checks the small cases by retaining every feasible choice of the next digit. Starting at $`r_n=n`$, the two successors at step $`j`$ are $`2r_{j-1}`$ and $`2r_{j-1}-j`$. A zero finishes the representation. A finite continuation needs $`0\lt r_j\lt j+2`$ because the entire infinite remaining tail has scaled weight $`j+2`$. The search through index 320 covers all cases with $`2\le k\le7`$. Indeed, the first $`k`$ available terms have the largest possible sum, so $`n\le2^{k+1}-k-2\le247`$. For $`M\ge320`$, the increasing function $`M-7\log_2(2M)`$ exceeds 250, contradicting the gap estimate. The six solution counts are 1, 6, 2, 4, 5 and 5.
 2. For $`2\le k\le320`$ the script solves the equation directly for each possible omission, using the denominator and first moment of the remaining shifts. The resulting sets agree with both classification rules on all 51,359 choices.
 
-These are cross-checks of a written proof. The finite runs do not establish the unrestricted progression theorem. There is no Lean verification or independent referee review. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
+These are cross-checks of a written proof. The finite runs do not establish the unrestricted progression theorem. There has been no independent referee review. See the later [Lean verification](../../docs/verification/shared-lean-20261218.md#tengelyulaszygadlo). The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
 
 ## Bounded prior-resolution search, 12 December 2026
 

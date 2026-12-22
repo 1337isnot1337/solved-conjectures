@@ -2,6 +2,8 @@
 
 [Proof](PROOF.md) · [Witness table](witnesses.csv) · [Source and review](PUBLICATION-REVIEW.md) · [Original contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1312)
 
+**Lean status:** partial. The eight-atom certificate has 35 distinct flippable pairs, exceeding Fibonacci number 34. Each flip has a positive representation and a checked wall witness. The geometric identification with simplex facets remains written. [Lean source](../../lean/Conjectures/SearlesCertificate.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#searlescertificate)
+
 **Counterexample by [@farilyaz](https://github.com/farilyaz).**
 The eight positive weights
 
@@ -26,7 +28,7 @@ The [proof](PROOF.md) uses a finite integer certificate. The contributor's
 flipped orders. A [second checker](check_walls.py) tests every comparison
 on an explicit point of each proposed facet. Both checks passed.
 The [independent reading](PUBLICATION-REVIEW.md) was internal to this
-project. There is no Lean formalization in this repository and no external refereeing.
+project. There has been no external refereeing.
 The contributor's [separate formal work](https://github.com/farilyaz/MathProofs/tree/61082fc8258430363ce9f41dd2bdd6e5c6b07da9/conjectures/searles-counterexample)
 was outside this review.
 

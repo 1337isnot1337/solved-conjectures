@@ -1,5 +1,7 @@
 # Tengely–Ulas–Zygadło on the Erdős–Graham equation
 
+**Lean status:** full. For every prescribed residue class modulo a positive integer, arbitrarily large parameters admit arbitrarily many distinct solutions. This proves Conjecture 3.3. Quantitative refinements are separate. [Lean source](../../lean/Conjectures/TengelyUlasZygadlo.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#tengelyulaszygadlo)
+
 For fixed $`k\ge2`$, let $`N(k)`$ count solutions in positive integers of
 
 ```math
@@ -15,4 +17,4 @@ For fixed $`k\ge2`$, let $`N(k)`$ count solutions in positive integers of
 
 The source is [Tengely, Ulas and Zygadło, *On a Diophantine equation of Erdős and Graham* (2020)](https://doi.org/10.1016/j.jnt.2020.05.006). These results leave open both the existence of a finite representation for every prescribed $`n`$ and the rational continuum question in [Erdős 261](https://www.erdosproblems.com/261).
 
-**Verification.** Written proof and exact arithmetic checks, including a replay of the small cases. No independent referee review or Lean verification. The [November multiplicity proof](https://github.com/1337isnot1337/solved-conjectures/blob/a20b6adc35040d411a6a977eeb2e57267895d4d8/research/erdos-261-binary-representations/fixed-term-multiplicity.md) is the source of the one-omission construction. The quantitative result, classification and sharp bounds are the December extension.
+**Verification.** Written proof and exact arithmetic checks, including a replay of the small cases. No independent referee review. The [November multiplicity proof](https://github.com/1337isnot1337/solved-conjectures/blob/a20b6adc35040d411a6a977eeb2e57267895d4d8/research/erdos-261-binary-representations/fixed-term-multiplicity.md) is the source of the one-omission construction. The quantitative result, classification and sharp bounds are the December extension.

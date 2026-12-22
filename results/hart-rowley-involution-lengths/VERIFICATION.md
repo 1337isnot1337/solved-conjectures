@@ -29,8 +29,8 @@ and multivariate interpolation of centered moment polynomials to
 handle the extra fixed point parameter.
 
 OpenAI Codex developed and checked this computer-assisted written proof
-for Cinna Davis's project. **No independent mathematical review or Lean
-verification** has taken place. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
+for Cinna Davis's project. **No independent mathematical review** has taken place. The later
+[Lean verification](../../docs/verification/shared-lean-20261218.md#hartrowleyodd) covers the counterexample to part (ii). The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 allows publication with that disclosure. The verification programs check
 specific identities and bounds. The reductions to them require
 mathematical review.

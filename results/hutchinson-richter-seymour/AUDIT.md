@@ -2,7 +2,7 @@
 
 11 December 2026 · [Tracking issue #1494](https://github.com/1337isnot1337/solved-conjectures/issues/1494)
 
-Cinna Davis directed the research. OpenAI Codex developed the [original construction and transference argument](https://github.com/1337isnot1337/solved-conjectures/tree/71332ebe40351b7d8d4ccdd4814fc808ff1275f1/research/hutchinson-richter-seymour). A second Codex session reviewed those proofs and extended the construction down to five colors. The additions have self-review only. There has been no independent human review, external refereeing or Lean verification. The tests do not enter the proofs.
+Cinna Davis directed the research. OpenAI Codex developed the [original construction and transference argument](https://github.com/1337isnot1337/solved-conjectures/tree/71332ebe40351b7d8d4ccdd4814fc808ff1275f1/research/hutchinson-richter-seymour). A second Codex session reviewed those proofs and extended the construction down to five colors. The additions have self-review only. There has been no independent human review or external refereeing. A later [Lean proof](FORMALIZATION.md) covers the theorem on the lower bound and exact chromatic number, by a variant of this construction. The upper bound has no Lean verification. The tests do not enter the proofs.
 
 ## Lower bound and exact chromatic number
 
