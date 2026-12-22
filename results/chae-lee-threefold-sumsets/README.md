@@ -33,4 +33,6 @@ A [separate upper bound](UPPER.md) gives $f_k(G)\le n^{1/2+o(1)}$ using the writ
 * [Author’s proof audit and computational checks](AUDIT.md) and [finite check program](check_construction.py)
 * [Discovery and publication record, issue 1471](https://github.com/1337isnot1337/solved-conjectures/issues/1471)
 
-**Status.** Written disproof with an author’s audit. No independent mathematical review or Lean verification is claimed.
+**Status.** Written disproof with an author’s audit. No independent mathematical review is claimed.
+
+**Lean status:** partial. [`ChaeLeeThreefoldSumsets.lean`](../../lean/Conjectures/ChaeLeeThreefoldSumsets.lean) and its submodules prove that Conjecture 5.1 is false, with only the standard axioms and no assumed theorem. They prove the binary bound above for every odd $`k\ge3`$. Even $`k`$, cyclic groups and elementary abelian groups of odd characteristic are not formalized. See the [formalization scope](FORMALIZATION.md).

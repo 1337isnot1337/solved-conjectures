@@ -16961,7 +16961,13 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `ChaeLeeThreefoldSumsets.chaeLee_conjecture_5_1_false,
+    `ChaeLeeThreefoldSumsets.fk_upper_bound_fails,
+    `ChaeLeeThreefoldSumsets.fk_lower_exponent_two,
+    `ChaeLeeThreefoldSumsets.sumset_of_few_holes_exponent_two,
+    `ChaeLeeThreefoldSumsets.construction,
+    `ChaeLeeThreefoldSumsets.sampling_num]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

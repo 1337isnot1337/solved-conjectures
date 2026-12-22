@@ -709,7 +709,7 @@ Read the [coefficient proof](../results/sokal-domb/BULK.md) with its [contour es
 
 ## Chae–Lee’s dense sumset conjecture
 
-Run `python3 -I -B results/chae-lee-threefold-sumsets/check_construction.py` with assertions enabled. It exhausts mixed-sum exclusions in five small groups and computes exact cyclic thresholds. The limiting exponents use the [written proof](../results/chae-lee-threefold-sumsets/). See the [audit](../results/chae-lee-threefold-sumsets/AUDIT.md) for the checks and the separate dependency of the upper bound.
+The Lean module [`ChaeLeeThreefoldSumsets.lean`](../lean/Conjectures/ChaeLeeThreefoldSumsets.lean) and its submodules prove the disproof of Conjecture 5.1 through binary vector spaces. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chae-lee-threefold-sumsets/FORMALIZATION.md). Run `python3 -I -B results/chae-lee-threefold-sumsets/check_construction.py` with assertions enabled. It exhausts mixed-sum exclusions in five small groups and computes exact cyclic thresholds. The limiting exponents use the [written proof](../results/chae-lee-threefold-sumsets/). See the [audit](../results/chae-lee-threefold-sumsets/AUDIT.md) for the checks and the separate dependency of the upper bound.
 
 ## Zhu–Lin’s spectral Turán problem with two extra colors
 
