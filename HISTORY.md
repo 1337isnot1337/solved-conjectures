@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the CH witness for the four-configuration avoidance problem
+
+A new Lean module proves the [positive half of the answer to Problem 9/C](results/erdos-galvin-hajnal-four-configuration-avoidance/FORMALIZATION.md) of Erdős, Galvin and Hajnal from CH, with no other hypothesis. In ZFC there is a triple system of chromatic number $`\aleph_1`$ on $`2^{\aleph_0}`$ vertices that contains none of $`T_1,T_3,T_4,T_9`$. Under CH it lives on $`\omega_1`$. The module also proves that no such system exists on $`\omega_1`$ if every pair coloring that uses each color at most twice admits a partition of $`\omega_1`$ into countably many rainbow sets. The consistency of that principle, the Cohen constructions and so the independence statement are not formalized, and the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the two-summand theorem for the Erdős similarity problem
 
 A new Lean module proves the [partial result on Erdős 120](results/erdos-120-similarity/FORMALIZATION.md) with no assumed theorem. Suppose $`X`$ contains arbitrarily large finite blocks whose points are not too close together, in the precise sense stated there, and let $`Y`$ be any infinite set of reals. For every $`\eta\gt0`$ one compact subset of $`[0,1]`$ of measure greater than $`1-\eta`$ contains no translate of $`t(X+Y)`$ or $`t(X-Y)`$ for any real $`t\ne0`$. The module also proves both examples, including $`X=\{1/n!:n\ge1\}`$. The similarity problem remains open. The module uses only the standard axioms.
