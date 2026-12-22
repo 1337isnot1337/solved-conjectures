@@ -17539,7 +17539,11 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `FerreiraSimonBetaPrime.self_convolution,
+    `FerreiraSimonBetaPrime.laws_isProbabilityMeasure,
+    `FerreiraSimonBetaPrime.isProbabilityMeasure_betaPrime,
+    `FerreiraSimonBetaPrime.isProbabilityMeasure_beta]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

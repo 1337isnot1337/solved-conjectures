@@ -1,6 +1,6 @@
 # Independent root review
 
-Reviewed 21 November 2026. The complete proof passes this independent mathematical review. This note records the derivation checks and the final source checks separately. The result is an ordinary written proof, without Lean verification; the accompanying exact algebra script is supplementary.
+Reviewed 21 November 2026. The complete proof passes this independent mathematical review. This note records the derivation checks and the final source checks separately. The review covers the ordinary written proof, not the later [Lean proof](FORMALIZATION.md); the accompanying exact algebra script is supplementary.
 
 ## Statement and parameter range
 

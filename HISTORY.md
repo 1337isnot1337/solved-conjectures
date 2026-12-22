@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the beta-prime convolution identity
+
+A new Lean module proves [Ferreira and Simon’s beta-prime identity](results/ferreira-simon-beta-prime/FORMALIZATION.md) with no assumed theorem. For every $`a\gt0`$ and $`0\lt b\lt1/2`$ the sum of two independent beta-prime variables with parameters $`a,b`$ has the law stated in their conjecture. The Lean proof compares moments of negative order and uses no hypergeometric function. The module uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
