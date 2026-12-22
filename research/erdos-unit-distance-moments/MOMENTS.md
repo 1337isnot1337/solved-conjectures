@@ -16,7 +16,7 @@ The results proposed here are as follows.
 
 A [separate argument](SINGULARITY.md) gives a rational limit for the Gaussian exponent and recovers the leading term of its difference from the count.
 
-The analytic scale still requires estimating a singular integral as the number of particles grows. I have no estimate of it by an elementary function with matching constants. Whether such an integral meets the independent-scale requirement of the [ranked question](https://www.proofatlas.ai/open-problems/#problem-erdos-unit-distance-problem-in-the-plane) deserves separate scrutiny.
+The analytic scale requires estimating a singular integral as the number of particles grows. I have no estimate of it by an elementary function with matching constants. Whether such an integral meets the independent-scale requirement of the [ranked question](https://www.proofatlas.ai/open-problems/#problem-erdos-unit-distance-problem-in-the-plane) deserves separate scrutiny.
 
 ## The finite formula
 
