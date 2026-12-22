@@ -25,7 +25,13 @@ problem, including the augmented triangle, and the fixed-cap leading
 constant in the arithmetic problem remain separate. The proof does
 not treat the [augmented pentagon](https://github.com/1337isnot1337/solved-conjectures/issues/1356).
 
-**Lean status:** none. Written proof with supplementary finite checks. No
-Lean verification or independent mathematical review is claimed.
+**Lean status:** partial.
+[`TuranGrowingFacets.lean`](../../lean/Conjectures/TuranGrowingFacets.lean)
+proves the density theorem in the full range with only the standard axioms and
+no assumed theorem. The corollary on prime multiples is not formalized. See the
+[formalization scope](FORMALIZATION.md).
+
+Written proof with supplementary finite checks. No independent mathematical
+review is claimed.
 Run `python3 verify.py` in this directory with a standard Python 3.12+
 installation. The proof does not depend on the script.

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the growing-facets Turán density
+
+A new Lean module proves that any $`k`$ facets on $`r+1`$ vertices ([scope](results/turan-growing-facets/FORMALIZATION.md)) have Turán density asymptotic to $`k/r`$ as $`k`$ grows, uniformly for $`k\le r+1`$ and with relative error $`O(k^{-1/10})`$. It assumes no theorem: a direct construction covers the range where the written proof cites Pikhurko, Yang and Zhu. The corollary on prime multiples is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of Simon’s Tricomi determinant conjecture
 
 A new Lean module proves [Simon’s conjecture](results/simon-tricomi-wronskian/FORMALIZATION.md) with no assumed hypotheses: for every order and all positive parameters above the staircase, the weighted Tricomi determinant is positive and strictly decreasing on the positive half-line. The derivative identity is proved algebraically for Hankel matrices, without analytic continuation. The entry’s Lean status is now full. The module uses only the standard axioms.

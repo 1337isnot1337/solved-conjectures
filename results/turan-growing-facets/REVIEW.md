@@ -2,8 +2,8 @@
 
 **11 December 2026.** This is a self-audit of the written argument in
 [the proof](PROOF.md), with exact tests on small instances. There was
-no independent mathematical review, external refereeing or Lean
-verification. The [research record](https://github.com/1337isnot1337/solved-conjectures/issues/1365)
+no independent mathematical review or external refereeing. The density
+theorem now has a [Lean proof](FORMALIZATION.md). The [research record](https://github.com/1337isnot1337/solved-conjectures/issues/1365)
 tracks the result. The proof was developed by OpenAI Codex in Cinna
 Davis's research project.
 

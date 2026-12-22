@@ -2542,3 +2542,4 @@ import Conjectures.ConwayNinetyNineTransport
 import Conjectures.ErdosMinimumOverlapMoments.PublishedMixtures
 import Conjectures.Erdos554OddCycleRatios
 import Conjectures.SimonTricomiWronskian
+import Conjectures.TuranGrowingFacets
