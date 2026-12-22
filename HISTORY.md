@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of logarithmic subcubic growth for a greedy sequence
+
+A new Lean module proves the [greedy-sequence theorem](results/erdos-357-distinct-consecutive-sums/FORMALIZATION.md) for distinct consecutive sums with no assumed theorem. The sum of $`a_n/n^4`$ up to $`X`$ is $`O(\log\log X)`$, and the indices with $`a_n\ge\eta n^3`$ have logarithmic density zero. The finite lower bound and the other notes on Erdős problem 357 are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the unit-fraction density theorem
 
 New Lean modules prove the [density theorem for Erdős problem 301](results/erdos-301-density/FORMALIZATION.md) with no assumed theorem: the upper limit equals the infimum of the finite divisor bounds, and the exceptional sizes have finite logarithmic weight. The theorem covers every hereditary condition preserved by common division. The removal, transfer and numerical results are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.

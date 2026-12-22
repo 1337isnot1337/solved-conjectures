@@ -36,6 +36,8 @@ There is a limit to what short sums alone can prove. [Rounded exponential marks]
 
 ## Verification and credit
 
-**Lean status:** none. Written arguments with finite Python cross-checks. No independent mathematical review or refereeing. The scripts do not prove the asymptotic statements. See [issue 1349](https://github.com/1337isnot1337/solved-conjectures/issues/1349) for the research history.
+**Lean status:** partial. [`Erdos357Greedy.lean`](../../lean/Conjectures/Erdos357Greedy.lean) proves every result in the [greedy note](greedy.md) with only the standard axioms and no assumed theorem. The finite lower bound and the other notes are not formalized. See the [formalization scope](FORMALIZATION.md).
+
+Written arguments with finite Python cross-checks. No independent mathematical review or refereeing. The scripts do not prove the asymptotic statements. See [issue 1349](https://github.com/1337isnot1337/solved-conjectures/issues/1349) for the research history.
 
 If you use these results, please credit these notes by Cinna Davis with Codex, cite [Cinna Davis's project site](https://itsdavis.com/) and link to [this package](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-357-distinct-consecutive-sums) or the specific proof you use. Please also cite the original problems and results used. Cinna's [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles give additional author context.
