@@ -175,7 +175,7 @@ theorem exists_chord_modulus : ∃ Ψ : ℂ → ℝ, Continuous Ψ ∧ Ψ 0 = 0 
       |∫ p, (Φ (ex p.1 - ex p.2 + δ) - Φ (ex p.1 - ex p.2)) ∂arc.prod arc| ≤ Ψ δ := by
   have : Fact ((1 : ℝ≥0∞) ≠ ∞) := ⟨ENNReal.one_ne_top⟩
   let h : ℂ → ℝ := fun y => (chordLaw.rnDeriv volume y).toReal
-  have hi : Integrable h := 
+  have hi : Integrable h :=
     integrable_toReal_of_lintegral_ne_top (Measure.measurable_rnDeriv _ _).aemeasurable
       (Measure.lintegral_rnDeriv_lt_top chordLaw volume).ne
   let H : Lp ℝ 1 (volume : Measure ℂ) := hi.toL1 h
