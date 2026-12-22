@@ -1,0 +1,43 @@
+{
+  "name": "Weak unimodality for every generalized q-Bessel multiplicity vector",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBesselBoxes.unimodal",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBesselBoxes",
+      "title": "Weak unimodality for every generalized q-Bessel multiplicity vector — definitions",
+      "file": "Definitions/Def_Prove2MeBesselBoxes.lean",
+      "natural_language_statement": "For each distinct part a, delete one copy and multiply the smaller polynomial by the q-integers indexed from N−1 down to N−a+1, where N is the sum of the parts. The empty multiset gives one.",
+      "source": "Kurşungöz, Conjecture 4, https://arxiv.org/pdf/2502.17117v1#page=9",
+      "tags": [
+        "q-bessel",
+        "unimodality",
+        "polynomials"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2029c7418d4dcf0c0ffac89ea6fee5302888a79d44f403ba86f0d610fe65da7c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBesselBoxes.unimodal",
+      "title": "Weak unimodality for every generalized q-Bessel multiplicity vector",
+      "file": "missions/kursungoz-generalized-q-bessel/goal.lean",
+      "natural_language_statement": "For any nonempty multiset of positive parts, the polynomial given by the reversed generalized q-Bessel recurrence has weakly unimodal coefficients. [Original source](https://arxiv.org/pdf/2502.17117v1#page=9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kursungoz-generalized-q-bessel/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kursungoz-generalized-q-bessel/VERIFICATION.md)",
+      "source": "Kurşungöz, Conjecture 4, https://arxiv.org/pdf/2502.17117v1#page=9",
+      "tags": [
+        "q-bessel",
+        "unimodality",
+        "polynomials"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "91419a7c0872e8b2e6de8ecd9e6385a43e02160a89374995ae67568b457b3243"
+    }
+  ]
+}

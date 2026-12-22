@@ -1,0 +1,41 @@
+{
+  "name": "Oscillation of Rivero’s exponential-functional tail ratio",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRiveroOscillation.separated_limits",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRiveroOscillation",
+      "title": "Oscillation of Rivero’s exponential-functional tail ratio — definitions",
+      "file": "Definitions/Def_Prove2MeRiveroOscillation.lean",
+      "natural_language_statement": "A Lévy process is jointly measurable, starts at zero, has right-continuous paths with left limits almost surely and stationary increments independent of each finite past. The ratio divides the probability that the integral of exp(X) exceeds exp(x) by the probability of ever exceeding x at positive time.",
+      "source": "Víctor Rivero, equation (3), https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2",
+      "tags": [
+        "levy-processes",
+        "tail-probabilities"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "1f30461bc96811f428488cf736066cd757d172886ce99a25c923e25e44491c84"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRiveroOscillation.separated_limits",
+      "title": "Oscillation of Rivero’s exponential-functional tail ratio",
+      "file": "missions/rivero-tail-equivalence/goal.lean",
+      "natural_language_statement": "There exists an unkilled real Lévy process starting at zero and drifting to minus infinity for which the ratio of the tail of its exponential functional at exp(x) to the tail of its all-time supremum at x has limits below 13 and above 131 along x = 2^(n²)−1 and x = 2^(n²)+1 respectively. The supremum tail is positive at every real threshold. [Original source](https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rivero-tail-equivalence/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rivero-tail-equivalence/audit.md)",
+      "source": "Víctor Rivero, equation (3), https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2",
+      "tags": [
+        "levy-processes",
+        "tail-probabilities"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "59af68380b6761552e7679190547ca969437bf360d2ea57bb841d6331261e29a"
+    }
+  ]
+}

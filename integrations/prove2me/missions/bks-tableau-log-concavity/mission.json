@@ -1,0 +1,41 @@
+{
+  "name": "How often do tableau counts fail log-concavity?",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTableauLogConcave.two_sided",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTableauLogConcave",
+      "title": "How often do tableau counts fail log-concavity? — definitions",
+      "file": "Definitions/Def_Prove2MeTableauLogConcave.lean",
+      "natural_language_statement": "Standard tableaux are linear extensions of the cell order. The major index sums the one-based labels whose successor lies in a lower row. Partitions of n are lower sets of size n in an n by n grid.",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.4, https://arxiv.org/pdf/1905.00975#page=25",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "209e1ba475a913eb80026dcd3687b7df24e1c7a02e56a464f51bcd5606e2dbbe"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTableauLogConcave.two_sided",
+      "title": "How often do tableau counts fail log-concavity?",
+      "file": "missions/bks-tableau-log-concavity/goal.lean",
+      "natural_language_statement": "Among equally likely partitions of n, the probability of any failure of log-concavity of the major-index counts lies between exp(−C√n) and exp(−c√n) for absolute C > c > 0 and all sufficiently large n. [Original source](https://arxiv.org/pdf/1905.00975#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-log-concavity/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-log-concavity/AUDIT.md)",
+      "source": "Billey, Konvalinka and Swanson, Conjecture 8.4, https://arxiv.org/pdf/1905.00975#page=25",
+      "tags": [
+        "standard-tableaux",
+        "major-index"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "080334053a5b4a3eb775dab8ceaa9684f363d8ff108eca1c2af138f7302bb47f"
+    }
+  ]
+}

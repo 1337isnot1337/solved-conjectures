@@ -16,6 +16,77 @@
       ]
     },
     {
+      "id": "ackelsberg-richter-density-freiman",
+      "title": "Ackelsberg–Richter density Freiman theorem with separate widths",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2604.12864v1#page=114",
+      "scope": "For K ≥ 1 there are D and C depending only on K. If a set A of positive integers has natural density α > 0 and the lower density of A+A is at most Kα < 1, a centered Bohr set of at most D frequencies contains all of A and has natural density at most Cα. Each frequency has its own positive tolerance.",
+      "difficulty": "advanced",
+      "mission": "ackelsberg-richter-density-freiman",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-freiman/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-freiman/REVIEW.md",
+      "catalogue": [
+        "ackelsberg-richter-density-freiman"
+      ]
+    },
+    {
+      "id": "ackelsberg-richter-density-stability",
+      "title": "Density-preserving repair of near-extremal sumsets",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2604.12864v1#page=113",
+      "scope": "Fix positive natural densities α and β with σ = α+β < 1. For every ε > 0 there is δ > 0. Suppose A and B are sets of positive integers of those densities, B meets every residue class, and A+B has density in [σ,σ+δ] along a sequence tending to infinity. One can preserve the individual densities and achieve ordinary sumset density σ, changing each set by density at most ε along one common subsequence.",
+      "difficulty": "advanced",
+      "mission": "ackelsberg-richter-density-stability",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-stability/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-stability/REVIEW.md",
+      "catalogue": [
+        "ackelsberg-richter-density-stability"
+      ]
+    },
+    {
+      "id": "afkk-random-induced-subgraphs",
+      "title": "Maximum independent sets after fair sampling in regular graphs",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/2208.06858v2#page=7",
+      "scope": "For every ε > 0 there are arbitrarily large n-vertex regular graphs of degree n/2 with independence number n/16384 for which a uniformly chosen vertex subset contains a maximum independent set with probability at least 1−ε.",
+      "difficulty": "advanced",
+      "mission": "afkk-random-induced-subgraphs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/afkk-random-induced-subgraphs/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/afkk-random-induced-subgraphs/audit.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/afkk-random-induced-subgraphs/FORMALIZATION.md",
+      "catalogue": [
+        "afkk-random-induced-subgraphs"
+      ]
+    },
+    {
+      "id": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+      "title": "Recognizing matrix rings by their commuting graphs",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1016/j.laa.2004.05.001",
+      "scope": "For every finite field F and m ≥ 2, if the commuting graph of a unital ring R is isomorphic to that of the m by m matrix ring over F, then the rings are isomorphic. The vertices are noncentral elements and edges join distinct commuting elements.",
+      "difficulty": "advanced",
+      "mission": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md",
+      "catalogue": [
+        "akbari-ghandehari-hadian-mohammadian-commuting-graphs"
+      ]
+    },
+    {
+      "id": "alexandersson-border-strip",
+      "title": "Alexandersson’s unsigned ribbon coefficients",
+      "status": "written_unformalized",
+      "source": "https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux",
+      "scope": "For each pair of Young diagrams λ, ν of size n, sum over partitions μ of n the number of ribbon tableaux of λ of weight μ times the signed count for ν. The sum is nonnegative and for n ≥ 3 at least a third the product of their standard tableau counts. Add ribbons largest first. A ribbon is edge-connected with no 2×2 square and contributes sign (−1)^(rows−1).",
+      "difficulty": "advanced",
+      "mission": "alexandersson-border-strip",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/alexandersson-border-strip/ALL-DEGREES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/alexandersson-border-strip/AUDIT.md",
+      "catalogue": [
+        "alexandersson-border-strip"
+      ]
+    },
+    {
       "id": "alexandersson-fuss-catalan",
       "title": "Exact simple-root count for the refined Fuss–Dyck enumerator",
       "status": "lean_complete",
@@ -106,6 +177,20 @@
       ]
     },
     {
+      "id": "arista-rivero-uniqueness",
+      "title": "Arista–Rivero uniqueness for the renewal density equation",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1510.01809v1#page=8",
+      "scope": "Let X be a real Lévy process with independent killing rate q ≥ 0, drifting to minus infinity if q = 0. If two probability densities k on the positive half-line solve ∫ from t to infinity k(x) dx = ∫ k(t exp(−y)) U(dy) for almost every positive t, they coincide almost everywhere there. U is the renewal measure of the killed process.",
+      "difficulty": "advanced",
+      "mission": "arista-rivero-uniqueness",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/arista-rivero-uniqueness/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/arista-rivero-uniqueness/audit.md",
+      "catalogue": [
+        "arista-rivero-uniqueness"
+      ]
+    },
+    {
       "id": "asgarli-ghioca-yip-blocking-pencil",
       "title": "Asgarli–Ghioca–Yip sharp logarithmic order for blocking pencils",
       "status": "lean_complete",
@@ -147,6 +232,35 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BabaiPathSpectrum.lean",
       "catalogue": [
         "babai-spectrum-paths"
+      ]
+    },
+    {
+      "id": "babson-steingrimsson-integrality",
+      "title": "Failure of integral pattern representations in every mean degree above three",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2612.05763v1#Thmtheorem7",
+      "scope": "For every j at least four, construct a natural-valued statistic on permutations whose mean eventually agrees with a degree-j polynomial. Twice the statistic must have a nonnegative integer pattern expression of lengths at most 7j−2, while the statistic itself must have none at this cutoff.",
+      "difficulty": "advanced",
+      "mission": "babson-steingrimsson-integrality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/babson-steingrimsson-integrality/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/babson-steingrimsson-integrality/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/VincularPermutation.lean",
+      "catalogue": [
+        "babson-steingrimsson-integrality"
+      ]
+    },
+    {
+      "id": "bapat-gurvits-stability",
+      "title": "Bapat–Gurvits stability with a dimension-free constant",
+      "status": "written_unformalized",
+      "source": "https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15",
+      "scope": "For n ≥ 2 let Aᵢ be n complex positive semidefinite matrices of order n, each of trace one, summing to the identity. The squarefree coefficient of det(∑ zᵢAᵢ) is real and at least (n!/nⁿ) exp(V/50), where V is the sum of the squared Frobenius distances from I/n.",
+      "difficulty": "advanced",
+      "mission": "bapat-gurvits-stability",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bapat-gurvits-stability/stability.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bapat-gurvits-stability/AUDIT.md",
+      "catalogue": [
+        "bapat-gurvits-stability"
       ]
     },
     {
@@ -193,6 +307,20 @@
       ]
     },
     {
+      "id": "bell-skandera",
+      "title": "Bell and Skandera’s simplicial face numbers",
+      "status": "written_unformalized",
+      "source": "https://www.lehigh.edu/~mas906/papers/logc.pdf#page=8",
+      "scope": "For a polynomial with nonnegative integer coefficients, constant coefficient one and all complex roots real, there is a finite family of finite sets closed under subsets with exactly the coefficient of z^j faces of size j at every j ≥ 0.",
+      "difficulty": "advanced",
+      "mission": "bell-skandera",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bell-skandera/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bell-skandera/CHECKS.md",
+      "catalogue": [
+        "bell-skandera"
+      ]
+    },
+    {
       "id": "benfield-lippard-waring-gap-parity",
       "title": "Benfield–Lippard stable Waring-gap parity",
       "status": "written_lean_incomplete",
@@ -220,6 +348,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/WaringGapSymmetryUniform.lean",
       "catalogue": [
         "benfield-lippard-waring-gap-symmetry"
+      ]
+    },
+    {
+      "id": "bermond-bollobas-cages",
+      "title": "Divergence of the four fixed-degree Moore gaps",
+      "status": "written_lean_incomplete",
+      "source": "https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4",
+      "scope": "Fix d ≥ 3 and let T sum the first h powers of d−1 starting with exponent zero, M = 1+dT. Uniformly as h grows, nonempty finite simple graphs with minimum degree at least d and girth at least 2h+1 or 2h have orders exceeding M or 2T respectively by a diverging gap. Graphs with maximum degree at most d and diameter at most h fall short of M by a diverging gap, and of 2T if bipartite.",
+      "difficulty": "advanced",
+      "mission": "bermond-bollobas-cages",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bermond-bollobas-cages/all-girths/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bermond-bollobas-cages/all-girths/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/CageMassResult.lean",
+      "catalogue": [
+        "bermond-bollobas-cages"
       ]
     },
     {
@@ -265,6 +408,77 @@
       ]
     },
     {
+      "id": "binary-sidon-spaces",
+      "title": "The unique binary cyclic code at distance 2k−2",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/1403.1218#page=12",
+      "scope": "For k ≥ 4 in the field of 2^(2k) elements, a family of subsets is a nonempty cyclic code of binary k-spaces at minimum distance at least 2k−2 exactly when it consists of all nonzero scalar translates of the subfield of order 2^k. Every such code has 2^k+1 members. Binary spaces are encoded by additive closure, zero and cardinality, and distinct members intersect in at most two points.",
+      "difficulty": "advanced",
+      "mission": "binary-sidon-spaces",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/binary-sidon-spaces/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/binary-sidon-spaces/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/BinarySidonSpaces.lean",
+      "catalogue": [
+        "binary-sidon-spaces"
+      ]
+    },
+    {
+      "id": "bks-rectangular-tableaux",
+      "title": "The single dip in rectangular tableau counts",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1905.00975#page=25",
+      "scope": "For every rectangle with both sides at least two and more than thirty cells, shifted major-index counts are symmetric, begin 1, 0, 1 and rise weakly from the first dip to the middle.",
+      "difficulty": "advanced",
+      "mission": "bks-rectangular-tableaux",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-rectangular-tableaux/RECTANGLES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-rectangular-tableaux/RECTANGLE-AUDIT.md",
+      "catalogue": [
+        "bks-rectangular-tableaux"
+      ]
+    },
+    {
+      "id": "bks-skew-normality",
+      "title": "A normal limit criterion for skew tableaux",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1905.00975#page=26",
+      "scope": "For skew diagrams with eventually positive major-index variance, the standardized major index tends in distribution to the standard Gaussian exactly when the number of cells outside a longest row or column tends to infinity.",
+      "difficulty": "advanced",
+      "mission": "bks-skew-normality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-skew-normality/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-skew-normality/AUDIT.md",
+      "catalogue": [
+        "bks-skew-normality"
+      ]
+    },
+    {
+      "id": "bks-tableau-local-limit",
+      "title": "A uniform local limit for tableau major index",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1905.00975#page=25",
+      "scope": "One absolute positive constant bounds the local Gaussian error times the standard deviation and the number of cells off a longest line, for every straight shape of positive variance and every integer.",
+      "difficulty": "advanced",
+      "mission": "bks-tableau-local-limit",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-local-limit/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-local-limit/AUDIT.md",
+      "catalogue": [
+        "bks-tableau-local-limit"
+      ]
+    },
+    {
+      "id": "bks-tableau-log-concavity",
+      "title": "How often do tableau counts fail log-concavity?",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1905.00975#page=25",
+      "scope": "Among equally likely partitions of n, the probability of any failure of log-concavity of the major-index counts lies between exp(−C√n) and exp(−c√n) for absolute C > c > 0 and all sufficiently large n.",
+      "difficulty": "advanced",
+      "mission": "bks-tableau-log-concavity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-log-concavity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bks-tableau-log-concavity/AUDIT.md",
+      "catalogue": [
+        "bks-tableau-log-concavity"
+      ]
+    },
+    {
       "id": "blazsik-lemons-one-intersection",
       "title": "Rainbow weak colorings for hypergraphs with no one-point intersections",
       "status": "written_unformalized",
@@ -289,6 +503,49 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blitvic-kammoun-steingrimsson-packing-cutoff/AUDIT.md",
       "catalogue": [
         "blitvic-kammoun-steingrimsson-packing-cutoff"
+      ]
+    },
+    {
+      "id": "bogo-li-pi17-partial-hasse",
+      "title": "Coefficient reciprocity in the genus-two family of Bogo and Li",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2601.16944",
+      "scope": "In prime characteristic p other than 2 or 17, let cₖ be the coefficient of Xᵏ in the family quintic raised to (p−1)/2. Its coefficients in the parameter are symmetric about degree (5(p−1)/2−k)/2 and vanish beyond twice this degree.",
+      "difficulty": "advanced",
+      "mission": "bogo-li-pi17-partial-hasse",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bogo-li-pi17-partial-hasse/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bogo-li-pi17-partial-hasse/REVIEW.md",
+      "catalogue": [
+        "bogo-li-pi17-partial-hasse"
+      ]
+    },
+    {
+      "id": "bollobas-erdos-tuza-maximum-sets",
+      "title": "Small witnesses against the density Folkman conjecture",
+      "status": "written_unformalized",
+      "source": "https://page.mi.fu-berlin.de/szabo/PDF/folkman.pdf#page=18",
+      "scope": "For an absolute positive integer B and all integers r,k ≥ 2, there exists a graph of positive order n divisible by r, with n ≤ B r³ k log(2k)^B, no clique of order k+1 and a k-clique in every set of at least n/r vertices.",
+      "difficulty": "advanced",
+      "mission": "bollobas-erdos-tuza-maximum-sets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bollobas-erdos-tuza-maximum-sets/density-folkman.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bollobas-erdos-tuza-maximum-sets/lines-review.md",
+      "catalogue": [
+        "bollobas-erdos-tuza-maximum-sets"
+      ]
+    },
+    {
+      "id": "botsford-cycle-spectra",
+      "title": "Botsford’s sharp order for interval difference sets",
+      "status": "written_lean_incomplete",
+      "source": "https://zenodo.org/records/22966207/files/bound_paper.pdf#page=23",
+      "scope": "The number of distinct sets of positive differences realized by subsets of an interval of m consecutive integers lies between positive constant multiples of 2^(m/2) for all sufficiently large m.",
+      "difficulty": "advanced",
+      "mission": "botsford-cycle-spectra",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/botsford-cycle-spectra/DIFFERENCES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/botsford-cycle-spectra/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/BotsfordCycleSpectra.lean",
+      "catalogue": [
+        "botsford-cycle-spectra"
       ]
     },
     {
@@ -538,6 +795,21 @@
       ]
     },
     {
+      "id": "chae-lee-threefold-sumsets",
+      "title": "Dense iterated sumsets in cyclic groups",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/2610.08629v2#page=20",
+      "scope": "Fix k ≥ 3. There are C > 0 and N such that for all n ≥ N coprime to k, every subset of ℤ/nℤ missing at most n^(2/(k+1)) exp(−C(log n)^(2/3)) points is the sum of k copies of one set. Summands may repeat.",
+      "difficulty": "advanced",
+      "mission": "chae-lee-threefold-sumsets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chae-lee-threefold-sumsets/GEOMETRY.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chae-lee-threefold-sumsets/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ChaeLeeThreefoldSumsets.lean",
+      "catalogue": [
+        "chae-lee-threefold-sumsets"
+      ]
+    },
+    {
       "id": "chappelon-ramirez-stamate-leaf-type",
       "title": "Chappelon–Ramírez Alfonsín–Stamate leaf-type counterexamples at infinitely many genera",
       "status": "written_lean_incomplete",
@@ -681,6 +953,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/README.md",
       "catalogue": [
         "chow-conjecture"
+      ]
+    },
+    {
+      "id": "chromatic-turan-second-layer",
+      "title": "Simultaneous spectral and edge maxima under a chromatic constraint",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2605.14627v1#page=3",
+      "scope": "For fixed k ≥ 2 and 3r ≥ 4k, among sufficiently large n-vertex graphs with no (r+1)-clique and chromatic number at least r+k, the spectral radius maximizer is unique up to isomorphism and also maximizes the number of edges. Its edge count is tᵣ(n+k)−kn+k−binom(k,2)−max(0,4k−2r,16k−10r), with tᵣ the balanced r-partite count.",
+      "difficulty": "advanced",
+      "mission": "chromatic-turan-second-layer",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chromatic-turan-second-layer/README.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chromatic-turan-second-layer/REVIEW.md",
+      "catalogue": [
+        "chromatic-turan-second-layer"
+      ]
+    },
+    {
+      "id": "cilleruelo-infinite-quasi-sidon",
+      "title": "A quadratic-growth quasi-sum-Sidon sequence",
+      "status": "written_unformalized",
+      "source": "https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2",
+      "scope": "There is a strictly increasing sequence of positive integers whose term at index i is bounded by C(i+1)² for a fixed C, and for which the sumset of the first N terms, allowing repetition, has cardinality divided by N² tending to 1/2.",
+      "difficulty": "advanced",
+      "mission": "cilleruelo-infinite-quasi-sidon",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/cilleruelo-infinite-quasi-sidon/README.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/cilleruelo-infinite-quasi-sidon/REVIEW.md",
+      "catalogue": [
+        "cilleruelo-infinite-quasi-sidon"
       ]
     },
     {
@@ -838,6 +1138,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-continuum-rainbow-star/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-continuum-rainbow-star"
+      ]
+    },
+    {
+      "id": "cosimple-zonotope-containment",
+      "title": "Rigid cosimple lattice zonotopes with arbitrary generator excess",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2603.24784v4",
+      "scope": "For each k ≥ 2 there are arbitrarily large dimensions d with a full-dimensional cosimple lattice zonotope generated by d+k nonparallel segments such that every full-dimensional cosimple lattice zonotope it contains up to translation has the same reduced generators up to signs and order.",
+      "difficulty": "advanced",
+      "mission": "cosimple-zonotope-containment",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/cosimple-zonotope-containment/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/cosimple-zonotope-containment/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/CosimpleZonotopeContainment.lean",
+      "catalogue": [
+        "cosimple-zonotope-containment"
       ]
     },
     {
@@ -1056,6 +1371,35 @@
       ]
     },
     {
+      "id": "djellout-yang-hayashi-yoshida-ldp",
+      "title": "The asymmetric two-gap bound for the Hayashi–Yoshida estimator",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2612.07201",
+      "scope": "For every correlation strictly between −1 and 1 and every two positive ratios of gap lengths, a unit direction of the normalized two-gap quadratic form attains at least half the overhang factor. For positive b and t this factor is ((1+ρ)+t+ρt²/(1+ρ))/(1+t/(2(1+ρ))).",
+      "difficulty": "advanced",
+      "mission": "djellout-yang-hayashi-yoshida-ldp",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/djellout-yang-hayashi-yoshida-ldp/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md",
+      "catalogue": [
+        "djellout-yang-hayashi-yoshida-ldp"
+      ]
+    },
+    {
+      "id": "dobbertin-exclude-multiplicities",
+      "title": "Exact vertical triple counts for Dobbertin graphs",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.1007/s12095-019-00366-6",
+      "scope": "Let q = 4^h with h ≥ 1, Q = q^5 and G = −q²(−2)^h. In the field of order Q, consider the graph of the power q⁴+q³+q²+q−1. The number of unordered triples of distinct graph points summing to (0,b) for b ≠ 0 is (Q−2+2G)/6 if b is a cube and (Q−2−G)/6 otherwise.",
+      "difficulty": "advanced",
+      "mission": "dobbertin-exclude-multiplicities",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dobbertin-exclude-multiplicities/TRANSFER.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dobbertin-exclude-multiplicities/FORMALIZATION.md",
+      "catalogue": [
+        "dobbertin-exclude-multiplicities"
+      ]
+    },
+    {
       "id": "dospolova-germanskov-zaporozhets",
       "title": "Factorial intrinsic-volume sequences violate the Dospolova–Germanskov–Zaporozhets characterization",
       "status": "written_lean_incomplete",
@@ -1071,6 +1415,20 @@
       ]
     },
     {
+      "id": "dukes-involution-inversions",
+      "title": "Step-two log-concavity for inversions in involutions",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/math/0412222#page=11",
+      "scope": "For involutions on n letters including the identity, n at least four, the inversion counts are log-concave separately on the two parities. Classify the four equality cases.",
+      "difficulty": "advanced",
+      "mission": "dukes-involution-inversions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dukes-involution-inversions/INVERSION.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dukes-involution-inversions/AUDIT.md",
+      "catalogue": [
+        "dukes-involution-inversions"
+      ]
+    },
+    {
       "id": "dukes-revstack",
       "title": "Strict interlacing of the penultimate-pass revstack descent polynomials",
       "status": "written_lean_incomplete",
@@ -1083,6 +1441,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dukes-revstack/FORMALIZATION.md",
       "catalogue": [
         "dukes-revstack"
+      ]
+    },
+    {
+      "id": "dukes-signed-involutions",
+      "title": "Parity unimodality for signed involutions",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/math/0412222#page=11",
+      "scope": "For every n at least four, fix separately the parity of the number of negative entries and the parity of the type D length formula extended to both sign classes. The length counts of signed involutions in each of the four cases are weakly unimodal.",
+      "difficulty": "advanced",
+      "mission": "dukes-signed-involutions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dukes-signed-involutions/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dukes-signed-involutions/VERIFICATION.md",
+      "catalogue": [
+        "dukes-signed-involutions"
       ]
     },
     {
@@ -1115,6 +1487,20 @@
       ]
     },
     {
+      "id": "erdos-1033-triangle-degree-sums",
+      "title": "The independent-set cut inequality for Erdős 1033",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/1033",
+      "scope": "Normalize degrees by n. Let a nonempty independent set have average normalized degree D ≥ 1/2. If every edge outside the set has normalized endpoint degree sum at most y−D, then the graph has at most n²/4 edges. Here y is the butterfly coefficient specified by its polynomial and isolating interval.",
+      "difficulty": "advanced",
+      "mission": "erdos-1033-triangle-degree-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1033-triangle-degree-sums/cut.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1033-triangle-degree-sums/REVIEW.md",
+      "catalogue": [
+        "erdos-1033-triangle-degree-sums"
+      ]
+    },
+    {
       "id": "erdos-1095-uniform-lcm",
       "title": "The exact Erdős–Selfridge exceptions to the binomial least-common-multiple bound",
       "status": "written_unformalized",
@@ -1129,6 +1515,21 @@
       ]
     },
     {
+      "id": "erdos-1188-covering-systems",
+      "title": "Sharp counting and size limits for minimal distinct covers",
+      "status": "written_lean_incomplete",
+      "source": "https://zenodo.org/records/23427851",
+      "scope": "For systems of residue classes covering all integers with distinct moduli from 2 through x, require each class to cover a private integer. Let F(x) count the systems with residues and k(x) be their largest number of classes. Both log F(x)/(x log x) and k(x)/x tend to 1 − log 2.",
+      "difficulty": "advanced",
+      "mission": "erdos-1188-covering-systems",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1188-covering-systems/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-1188-covering-systems/audit.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos1188CoveringSystems.lean",
+      "catalogue": [
+        "erdos-1188-covering-systems"
+      ]
+    },
+    {
       "id": "erdos-23-vega",
       "title": "The weighted Erdős bipartization bound for Vega-template preimages",
       "status": "written_unformalized",
@@ -1140,6 +1541,35 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-23-vega/REVIEW.md",
       "catalogue": [
         "erdos-23-vega"
+      ]
+    },
+    {
+      "id": "erdos-361",
+      "title": "Matijasevick’s unique odd-target extremizer",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2611.17205v1",
+      "scope": "For every real 0 < c < 1 and all sufficiently large odd integers t, the even integers from 1 through ⌊ct⌋ form the unique largest subset of that interval with no subset sum equal to t.",
+      "difficulty": "advanced",
+      "mission": "erdos-361",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos361OddTarget.lean",
+      "catalogue": [
+        "erdos-361"
+      ]
+    },
+    {
+      "id": "erdos-361-critical",
+      "title": "Erdős–Graham integer cutoffs for forbidden subset sums",
+      "status": "written_unformalized",
+      "source": "https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55",
+      "scope": "Fix an integer k ≥ 1 and let t be sufficiently large. Among sets of positive integers strictly below t/k with no subset summing to t, the maximum size is floor(t/2) for k = 1. For k ≥ 2 put N = floor((t−1)/k) and q equal to the least positive nondivisor of t. The maximum is floor(N/q)+q−2 if q ≤ k and N−floor((t−binom(k+1,2))/(k+1))+k−1 otherwise.",
+      "difficulty": "advanced",
+      "mission": "erdos-361-critical",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361-critical/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361-critical/REVIEW.md",
+      "catalogue": [
+        "erdos-361-critical"
       ]
     },
     {
@@ -1171,6 +1601,21 @@
       ]
     },
     {
+      "id": "erdos-676-square-density",
+      "title": "Uniform concentration of square-modulus hit counts",
+      "status": "written_lean_incomplete",
+      "source": "https://users.renyi.hu/~p_erdos/1979-22.pdf#page=2",
+      "scope": "Fix a positive integer cutoff a₀ and let X be a positive integer. For a finite set I of bases m ≥ 2 and integer widths 0 ≤ wₘ ≤ m² put M = ∑ wₘ/m² and W = ∑ wₘ. Let C(n) count the bases with n = am²+b, a ≥ a₀, 0 ≤ b < wₘ. For M ≥ 1 and 0 < η ≤ 1, the fraction of n in [1,X] with ∣C(n)−M∣ ≥ ηM is at most a constant depending only on a₀ times (log(2+M)/M + W²/(XM²))/η².",
+      "difficulty": "advanced",
+      "mission": "erdos-676-square-density",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-676-square-density/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-676-square-density/audit.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos676SquareDensity.lean",
+      "catalogue": [
+        "erdos-676-square-density"
+      ]
+    },
+    {
       "id": "erdos-85-four-cycle-threshold",
       "title": "A superlinear affine-polarity deletion barrier for Erdős Problem 85",
       "status": "written_unformalized",
@@ -1182,6 +1627,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-85-four-cycle-threshold/AUDIT.md",
       "catalogue": [
         "erdos-85-four-cycle-threshold"
+      ]
+    },
+    {
+      "id": "erdos-866-positive-five",
+      "title": "Five positive summands from the sharp cutoff 13",
+      "status": "written_lean_incomplete",
+      "source": "https://github.com/demonstrandum-research/artifacts/blob/ec4b50507451094cd0e3710ceb9d9f1838aa58a0/problems/p4-erdos866/paper/draft-866.pdf",
+      "scope": "For each n ≥ 13, every subset of {1,…,2n} with more than n+z(n) elements contains all pair sums of five distinct positive integers, where z(n) counts distinct positive Fibonacci numbers through n. The summands need not be in the subset and pair sums may coincide.",
+      "difficulty": "advanced",
+      "mission": "erdos-866-positive-five",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-866-positive-five/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-866-positive-five/review.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos866PositiveFive.lean",
+      "catalogue": [
+        "erdos-866-positive-five"
       ]
     },
     {
@@ -1222,6 +1682,21 @@
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-bounded-blocking-set/PROOF.md",
       "catalogue": [
         "erdos-bounded-blocking-set"
+      ]
+    },
+    {
+      "id": "erdos-consecutive-reciprocal-growth",
+      "title": "Avoiding consecutive sums with large reciprocal mass",
+      "status": "written_lean_incomplete",
+      "source": "https://hrj.episciences.org/125/pdf#page=9",
+      "scope": "Construct one increasing sequence of positive integers avoiding all sums of at least two consecutive terms, with reciprocal mass below x of order (log log x)² for all sufficiently large x.",
+      "difficulty": "advanced",
+      "mission": "erdos-consecutive-reciprocal-growth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ErdosConsecutiveReciprocalGrowth.lean",
+      "catalogue": [
+        "erdos-consecutive-reciprocal-growth"
       ]
     },
     {
@@ -1364,6 +1839,20 @@
       ]
     },
     {
+      "id": "erdos-nathanson-simultaneous-orders",
+      "title": "A Sidon basis with exact order after every finite deletion",
+      "status": "written_unformalized",
+      "source": "https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2",
+      "scope": "For each h ≥ 4 there is a Sidon set A of nonnegative integers containing zero, of least asymptotic order h, whose least order becomes h+2 after deleting any nonempty finite subset. At the least orders, all sufficiently large integers have representations by distinct terms. The lower bounds allow repetitions.",
+      "difficulty": "advanced",
+      "mission": "erdos-nathanson-simultaneous-orders",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-nathanson-simultaneous-orders/construction.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-nathanson-simultaneous-orders/REVIEW.md",
+      "catalogue": [
+        "erdos-nathanson-simultaneous-orders"
+      ]
+    },
+    {
       "id": "erdos-pinned-distance-average",
       "title": "A positive gap above one third for mean pinned distances",
       "status": "lean_complete",
@@ -1392,6 +1881,21 @@
       ]
     },
     {
+      "id": "erdos-pomerance-mean-matching",
+      "title": "The first correction to the prime matching mean",
+      "status": "written_lean_incomplete",
+      "source": "https://math.dartmouth.edu/~carlp/PDF/matching.pdf#page=13",
+      "scope": "Let g(n) be the mean over starting points m in one primorial period of the least integer h for which each prime up to n has a distinct multiple in (m,m+h]. Then (2n−g(n))/(n log n)^(2/3) tends to 24^(1/3) Γ(4/3).",
+      "difficulty": "advanced",
+      "mission": "erdos-pomerance-mean-matching",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-pomerance-mean-matching/PRIMES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-pomerance-mean-matching/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-pomerance-mean-matching/FORMALIZATION.md",
+      "catalogue": [
+        "erdos-pomerance-mean-matching"
+      ]
+    },
+    {
       "id": "erdos-triangle-free-bipartization-open",
       "title": "Erdős Problem 23 on bipartization of triangle-free graphs",
       "status": "open",
@@ -1400,6 +1904,35 @@
       "difficulty": "research",
       "mission": "erdos-triangle-free-bipartization-open",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-23-vega/README.md"
+    },
+    {
+      "id": "erdos-tuza-rainbow-triangles",
+      "title": "Erdős–Tuza disjoint rainbow triangles",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1016/S0167-5060(08)70377-7",
+      "scope": "In a six-coloring of the edges of the complete graph on 6d+1 vertices with exactly d edges of each color at every vertex and d ≥ 104, two vertex-disjoint triangles together use all six colors.",
+      "difficulty": "advanced",
+      "mission": "erdos-tuza-rainbow-triangles",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-tuza-rainbow-triangles/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-tuza-rainbow-triangles/audit.md",
+      "catalogue": [
+        "erdos-tuza-rainbow-triangles"
+      ]
+    },
+    {
+      "id": "eriksson-high-dimensional-rulers",
+      "title": "Eriksson’s sparse-ruler limit with exponential rate",
+      "status": "written_lean_incomplete",
+      "source": "https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/versions/v1/",
+      "scope": "Let F(d,N) be the fewest integer points of [0,N]ᵈ whose differences cover all integer vectors in [−N,N]ᵈ. For every positive d, F(d,N)/N^(d/2) has a limit c. The gap √2 − c/2^(d/2) lies between zero and √2 exp(−d/7682400).",
+      "difficulty": "advanced",
+      "mission": "eriksson-high-dimensional-rulers",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/eriksson-high-dimensional-rulers/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/eriksson-high-dimensional-rulers/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ErikssonHighDimensionalRulers.lean",
+      "catalogue": [
+        "eriksson-high-dimensional-rulers"
+      ]
     },
     {
       "id": "erz-big-descent-schur",
@@ -1413,6 +1946,35 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erz-big-descent-schur/AUDIT.md",
       "catalogue": [
         "erz-big-descent-schur"
+      ]
+    },
+    {
+      "id": "extraspecial-davenport",
+      "title": "Quadratic separation and ternary realization",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.5281/zenodo.25151812",
+      "scope": "For A a subset of the nonzero vectors in F₃ⁿ, no polynomial of total degree at most two equals one at zero and vanishes on A if and only if for some k ≥ 0 there are 2k+3 columns in F₃ⁿ ⊕ F₃ᵏ such that every nonempty selection summing to zero in the second component has first-component sum in A.",
+      "difficulty": "advanced",
+      "mission": "extraspecial-davenport",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/extraspecial-davenport/REALIZATION.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/extraspecial-davenport/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ExtraspecialDavenport.lean",
+      "catalogue": [
+        "extraspecial-davenport"
+      ]
+    },
+    {
+      "id": "fallat-xing-spread",
+      "title": "Fallat–Xing spread and a rank-two maximizer",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1080/03081087.2012.703189",
+      "scope": "Let n ≥ 2 and −1 ≤ a < 1. Among all real symmetric n by n matrices with every entry in [a,1], the largest squared eigenvalue difference is n²+(1−a)(2nk−(3+a)k²), where k is a nearest integer to n/(3+a). A rank-two maximizer has a in a principal k by k block and ones elsewhere.",
+      "difficulty": "advanced",
+      "mission": "fallat-xing-spread",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/fallat-xing-spread/README.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/fallat-xing-spread/REVIEW.md",
+      "catalogue": [
+        "fallat-xing-spread"
       ]
     },
     {
@@ -1571,6 +2133,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferroni-pagaria-vecchi-type-b/AUDIT.md",
       "catalogue": [
         "ferroni-pagaria-vecchi-type-b"
+      ]
+    },
+    {
+      "id": "filipin-fujita-jurasic-triangular-dn-quadruples",
+      "title": "The nonextendible triangular pair for primes of the form 4k ± 1",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2611.25270",
+      "scope": "If k is odd and positive, p = 4k ± 1 is prime and n = (p²−1)/8, then no triangular D(n)-quadruple of distinct positive integers contains n and 2n.",
+      "difficulty": "advanced",
+      "mission": "filipin-fujita-jurasic-triangular-dn-quadruples",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md",
+      "catalogue": [
+        "filipin-fujita-jurasic-triangular-dn-quadruples"
       ]
     },
     {
@@ -1733,6 +2309,21 @@
       ]
     },
     {
+      "id": "ge-le-essential-components",
+      "title": "One-shift density gain from a sparse integer component",
+      "status": "written_lean_incomplete",
+      "source": "https://home.olemiss.edu/~leth/papers/essential_components.pdf#page=2",
+      "scope": "For each positive integer r there is one set H of nonnegative integers, containing zero and every power of two, with Oᵣ((log x)^(1+1/r)) elements through x. Given A ⊆ ℕ and N ≥ 1, let α be the minimum proportion of A in [1,m] over 1 ≤ m ≤ N. Some positive b in H gives A ∪ (A+b) proportion at least α + α(1−α)/(3072(r+2)) in [1,N].",
+      "difficulty": "advanced",
+      "mission": "ge-le-essential-components",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ge-le-essential-components/deterministic.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ge-le-essential-components/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GeLeEssentialComponents.lean",
+      "catalogue": [
+        "ge-le-essential-components"
+      ]
+    },
+    {
       "id": "general-position-nordhaus-gaddum",
       "title": "Independent general-position Nordhaus–Gaddum bounds",
       "status": "written_unformalized",
@@ -1849,6 +2440,66 @@
       ]
     },
     {
+      "id": "green-ruzsa-prime-sumsets",
+      "title": "Counting distinct difference sets in prime cyclic groups",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/1207.6374#page=1",
+      "scope": "For primes p = 4m+2e+1 with e either zero or one, the number of distinct sets A−A in Z/pZ divided by (2m+e)2^m is within C 2^(−ηm) of cₑ for all sufficiently large m, with absolute positive c₀,c₁,C,η.",
+      "difficulty": "advanced",
+      "mission": "green-ruzsa-prime-sumsets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/green-ruzsa-prime-sumsets/DIFFERENCES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/green-ruzsa-prime-sumsets/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/green-ruzsa-prime-sumsets/FORMALIZATION.md",
+      "catalogue": [
+        "green-ruzsa-prime-sumsets"
+      ]
+    },
+    {
+      "id": "grekos-group-orders",
+      "title": "Sharp typical deletion order in every infinite abelian group",
+      "status": "written_lean_incomplete",
+      "source": "https://ems.press/content/serial-article-files/37164?nt=1#page=9",
+      "scope": "In every infinite abelian group and for h ≥ 2, the least uniform order bound valid after all but finitely many singleton deletions from each basis of order at most h is 2h−1. Having order at most h means that for some positive length at most h, the exact sumset allowing repetitions is cofinite.",
+      "difficulty": "advanced",
+      "mission": "grekos-group-orders",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-group-orders/uniform.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-group-orders/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GrekosGroupOrders.lean",
+      "catalogue": [
+        "grekos-group-orders"
+      ]
+    },
+    {
+      "id": "grekos-typical-order",
+      "title": "Grekos’s lower bound after a single deletion",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.5281/zenodo.8346384",
+      "scope": "Construct one set of nonnegative integers A such that every sufficiently large integer is a sum of exactly three members of A, yet for infinitely many b in A, infinitely many integers fail to be sums of four members of A after deleting b. Repetitions are allowed.",
+      "difficulty": "advanced",
+      "mission": "grekos-typical-order",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-typical-order/lower.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-typical-order/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GrekosTypicalOrder.lean",
+      "catalogue": [
+        "grekos-typical-order"
+      ]
+    },
+    {
+      "id": "grunbaum-even-double-torus",
+      "title": "The 18-triangle lower bound on the double torus",
+      "status": "written_lean_incomplete",
+      "source": "https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3",
+      "scope": "Every connected orientable loopless triangulation of Euler characteristic −2 with all vertex degrees even and no Grünbaum coloring has at least 18 triangles. Parallel edges are allowed. A Grünbaum coloring uses all three edge colors on each triangle.",
+      "difficulty": "advanced",
+      "mission": "grunbaum-even-double-torus",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grunbaum-even-double-torus/MINIMA.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grunbaum-even-double-torus/EVEN-AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GrunbaumEvenDoubleTorus.lean",
+      "catalogue": [
+        "grunbaum-even-double-torus"
+      ]
+    },
+    {
       "id": "gyarfas-nearly-bipartite",
       "title": "A 330-vertex reduction for Gyárfás’s nearly bipartite graph conjecture",
       "status": "written_unformalized",
@@ -1874,6 +2525,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/FORMALIZATION.md",
       "catalogue": [
         "gyarfas-planar-degree-repetition"
+      ]
+    },
+    {
+      "id": "gyarfas-sumner-set-defined",
+      "title": "Polynomial Gyárfás–Sumner for bounded neighborhood dimension",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2302.08922",
+      "scope": "For any fixed finite forest F and nonnegative integer D there are constants C and k such that each finite graph with neighborhood Littlestone dimension at most D and no induced F can be colored with C(w+1)^k colors whenever its clique number is at most w. The dimension measures successive binary tests of membership in open neighborhoods.",
+      "difficulty": "advanced",
+      "mission": "gyarfas-sumner-set-defined",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/gyarfas-sumner-set-defined/edge-stable/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/gyarfas-sumner-set-defined/edge-stable/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GyarfasSumnerSetDefined.lean",
+      "catalogue": [
+        "gyarfas-sumner-set-defined"
       ]
     },
     {
@@ -1935,6 +2601,20 @@
       ]
     },
     {
+      "id": "hall-tenenbaum-minimum",
+      "title": "Hall and Tenenbaum’s upper bound for consecutive divisor counts",
+      "status": "written_unformalized",
+      "source": "https://tenenb.perso.math.cnrs.fr/PPP/local-behaviour.pdf#page=2",
+      "scope": "For any fixed positive k, summing the smallest positive divisor count in each length-k block starting at 1 ≤ n ≤ x gives at most Cₖ x (log x)^(k(2^(1/k)−1)) / (log log x)^((k−1)/2) for all sufficiently large integers x.",
+      "difficulty": "advanced",
+      "mission": "hall-tenenbaum-minimum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hall-tenenbaum-minimum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hall-tenenbaum-minimum/REVIEW.md",
+      "catalogue": [
+        "hall-tenenbaum-minimum"
+      ]
+    },
+    {
       "id": "han-sabag-kostina-hassibi",
       "title": "A rational two-mode encoder with a strict sparse-power gap",
       "status": "lean_complete",
@@ -1993,6 +2673,21 @@
       ]
     },
     {
+      "id": "hart-rowley-involution-lengths",
+      "title": "Coxeter lengths inside a signed involution class",
+      "status": "written_lean_incomplete",
+      "source": "https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=18",
+      "scope": "Fix the numbers of transpositions and of positive and negative fixed points in type B. Counts by Coxeter length in the parity of the class rise weakly to a mode and fall weakly afterwards.",
+      "difficulty": "advanced",
+      "mission": "hart-rowley-involution-lengths",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hart-rowley-involution-lengths/CLASS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hart-rowley-involution-lengths/VERIFICATION.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/HartRowleyOdd.lean",
+      "catalogue": [
+        "hart-rowley-involution-lengths"
+      ]
+    },
+    {
       "id": "hartke-stolee-west-yancey-matching-excess",
       "title": "Hartke–Stolee–West–Yancey divergence of the perfect-matching excess tail",
       "status": "lean_complete",
@@ -2005,6 +2700,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HartkeMatchingExcess.lean",
       "catalogue": [
         "hartke-stolee-west-yancey-matching-excess"
+      ]
+    },
+    {
+      "id": "hegarty-essential-subsets",
+      "title": "Hegarty’s asymptotic for essential subsets in integer bases",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/0807.0463v1#page=3",
+      "scope": "For fixed k ≥ 2, the maximum E(h,k) of the number of essential k-subsets in a positive integer basis of exact order h is asymptotic to R^(−k/(k+1)) (k+1) k^(1/(k+1)) / k² times (hᵏ/log h)^(1/(k+1)). Here R is the liminf of the least directed diameter of the cyclic group of order N with k nonzero generators divided by k N^(1/k).",
+      "difficulty": "advanced",
+      "mission": "hegarty-essential-subsets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hegarty-essential-subsets/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hegarty-essential-subsets/REVIEW.md",
+      "catalogue": [
+        "hegarty-essential-subsets"
       ]
     },
     {
@@ -2112,6 +2821,95 @@
       ]
     },
     {
+      "id": "inverse-apn-switching",
+      "title": "Affine orbit recognition for the inverse graph",
+      "status": "written_lean_incomplete",
+      "source": "https://www.yvesedel.de/Papers/switch.pdf#page=13",
+      "scope": "In a field K of size 2ⁿ for odd n ≥ 5, take a set of 2ⁿ points in K² containing no four distinct points summing to zero. Some affine change of binary coordinates makes this set stable under (x,y) ↦ (αx,α⁻¹y) for a generator α of K× exactly when an affine change carries it onto the graph of inversion, including the origin.",
+      "difficulty": "advanced",
+      "mission": "inverse-apn-switching",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/inverse-apn-switching/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/inverse-apn-switching/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/InverseAPNSwitching.lean",
+      "catalogue": [
+        "inverse-apn-switching"
+      ]
+    },
+    {
+      "id": "jalan-moshkovitz-abelian-bias",
+      "title": "Symmetric small-bias subsets at vanishing error",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.4230/LIPIcs.FSTTCS.2021.24",
+      "scope": "For a finite abelian group of order N > 1 and any 0 < ε < 1, there is a nonempty symmetric subset with every nontrivial character mean of modulus at most ε. Its size is at most C log(N) ε⁻² exp(C√(R log R)), where R = ⌈log₂(8/ε)⌉ and C is absolute.",
+      "difficulty": "advanced",
+      "mission": "jalan-moshkovitz-abelian-bias",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jalan-moshkovitz-abelian-bias/amplification.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jalan-moshkovitz-abelian-bias/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jalan-moshkovitz-abelian-bias/FORMALIZATION.md",
+      "catalogue": [
+        "jalan-moshkovitz-abelian-bias"
+      ]
+    },
+    {
+      "id": "jeffries-dice-tournaments",
+      "title": "Infinitely many tied comparisons force a symmetric law",
+      "status": "written_lean_incomplete",
+      "source": "https://mathweb.ucsd.edu/~ronspubs/18_01_nontransitive.pdf#page=8",
+      "scope": "For any bounded integer-valued random variable, suppose that sums of n independent copies have equal probabilities of being positive and negative for infinitely many positive n. Then the original distribution is symmetric about zero and equality holds for every positive n.",
+      "difficulty": "advanced",
+      "mission": "jeffries-dice-tournaments",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-dice-tournaments/ties.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-dice-tournaments/review.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/JeffriesDiceTournaments.lean",
+      "catalogue": [
+        "jeffries-dice-tournaments"
+      ]
+    },
+    {
+      "id": "jeffries-hypertournaments",
+      "title": "Polynomial-size dice realizing simultaneous hypertournament scores",
+      "status": "written_lean_incomplete",
+      "source": "https://hdl.handle.net/20.500.12876/Ewpa01Ov",
+      "scope": "For 2 ≤ r ≤ n, prescribe integer ranks, allowing ties, independently in every group of 2 to r players. There are fair dice with a common F = Oᵣ(nʳ) faces and distinct labels 1 through nF, one per die in each successive block of n labels. For each player in each group of size s, the number of winning rolls is Fˢ/s plus the number ranked below that player minus the number ranked above.",
+      "difficulty": "advanced",
+      "mission": "jeffries-hypertournaments",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-hypertournaments/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-hypertournaments/review.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/JeffriesHypertournaments.lean",
+      "catalogue": [
+        "jeffries-hypertournaments"
+      ]
+    },
+    {
+      "id": "johansen-helleseth-kholosha",
+      "title": "GCD invariance of the Johansen–Helleseth–Kholosha Gold sum",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1109/TIT.2009.2032854",
+      "scope": "For positive n and k, the sum over nonzero x of (−1) raised to the absolute trace of x^(2^k+1)+x⁻¹ in the field of order 2^n is unchanged on replacing k by gcd(n,k).",
+      "difficulty": "advanced",
+      "mission": "johansen-helleseth-kholosha",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/johansen-helleseth-kholosha/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/johansen-helleseth-kholosha/AUDIT.md",
+      "catalogue": [
+        "johansen-helleseth-kholosha"
+      ]
+    },
+    {
+      "id": "johnson-nearly-sidon-blocks",
+      "title": "Uniform block divergence for signed nearly maximal sumsets",
+      "status": "written_lean_incomplete",
+      "source": "https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=18",
+      "scope": "Fix nonnegative r,s with h = r+s ≥ 2. Let A be a sequence of finite integer sets with sizes n tending to infinity and ∣rA−sA∣ asymptotic to nʰ/(r!s!), with repetitions allowed and 0A = {0}. For every bound B, eventually for every positive step d there are more than B elements x of rA−sA with x−d absent.",
+      "difficulty": "advanced",
+      "mission": "johnson-nearly-sidon-blocks",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/johnson-nearly-sidon-blocks/divergence.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/johnson-nearly-sidon-blocks/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/JohnsonNearlySidonBlocks.lean",
+      "catalogue": [
+        "johnson-nearly-sidon-blocks"
+      ]
+    },
+    {
       "id": "johnson-pfaffian",
       "title": "Johnson’s matching bound for log-convex Pfaffian kernels",
       "status": "lean_complete",
@@ -2156,6 +2954,36 @@
       ]
     },
     {
+      "id": "klotz-linear-equation",
+      "title": "Klotz’s logarithmic density for one equation",
+      "status": "written_lean_incomplete",
+      "source": "https://matwbn.icm.edu.pl/ksiazki/aa/aa32/aa3213.pdf#page=5",
+      "scope": "For any positive number of integer coefficients, let L(N) be the supremum over solution-free sets A of positive integers of H(A,N), their reciprocal sum through N. Repetitions are allowed in solutions of the homogeneous equation. For every ε > 0, some single free A has an ordinary logarithmic density, the limit of H(A,N)/log N, at least limsup L(N)/log N minus ε.",
+      "difficulty": "advanced",
+      "mission": "klotz-linear-equation",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/klotz-linear-equation/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/klotz-linear-equation/audit.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/KlotzLinearEquation.lean",
+      "catalogue": [
+        "klotz-linear-equation"
+      ]
+    },
+    {
+      "id": "kohonen-extremal-symmetry",
+      "title": "A quantitative obstruction to restricted two-stamp bases",
+      "status": "written_lean_incomplete",
+      "source": "https://www.maths.tcd.ie/EMIS/journals/JIS/VOL17/Kohonen2/kohonen5.pdf#page=2",
+      "scope": "Let A contain K ≥ 100000 nonnegative integers. If A+A contains every integer from zero through N, with N ≥ 0.403 K², then more than 0.000004 K members of A exceed 0.500001 N. Summands may coincide.",
+      "difficulty": "advanced",
+      "mission": "kohonen-extremal-symmetry",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kohonen-extremal-symmetry/restricted.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kohonen-extremal-symmetry/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/KohonenExtremalSymmetry.lean",
+      "catalogue": [
+        "kohonen-extremal-symmetry"
+      ]
+    },
+    {
       "id": "komjath-property-b",
       "title": "A closed almost-disjoint obstruction to two points of each color per edge",
       "status": "written_unformalized",
@@ -2195,6 +3023,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/kovalev-lipschitz-clustering/AUDIT.md",
       "catalogue": [
         "kovalev-lipschitz-clustering"
+      ]
+    },
+    {
+      "id": "kursungoz-generalized-q-bessel",
+      "title": "Weak unimodality for every generalized q-Bessel multiplicity vector",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2502.17117v1#page=9",
+      "scope": "For any nonempty multiset of positive parts, the polynomial given by the reversed generalized q-Bessel recurrence has weakly unimodal coefficients.",
+      "difficulty": "advanced",
+      "mission": "kursungoz-generalized-q-bessel",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kursungoz-generalized-q-bessel/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kursungoz-generalized-q-bessel/VERIFICATION.md",
+      "catalogue": [
+        "kursungoz-generalized-q-bessel"
       ]
     },
     {
@@ -2251,6 +3093,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/REVIEW.md",
       "catalogue": [
         "langi-wang-convex-tiling"
+      ]
+    },
+    {
+      "id": "le-qiu-order-ratio",
+      "title": "Every maximizer of the cyclic order ratio has two elements",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.2140/involve.2025.18.737",
+      "scope": "For every cyclic group of order at least ten, any basis attaining the largest ratio of strong to weak order has two elements and their difference generates the group.",
+      "difficulty": "advanced",
+      "mission": "le-qiu-order-ratio",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/le-qiu-order-ratio/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/le-qiu-order-ratio/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/LeQiuOrderRatio.lean",
+      "catalogue": [
+        "le-qiu-order-ratio"
       ]
     },
     {
@@ -2427,6 +3284,20 @@
       ]
     },
     {
+      "id": "mauldin-matrix-subrings",
+      "title": "Mauldin’s dimension spectrum of matrix subrings",
+      "status": "written_unformalized",
+      "source": "https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=6",
+      "scope": "A nonnegative extended real d occurs as the Hausdorff dimension of a Borel subring of the real two-by-two matrices exactly when d ≤ 1 or d is 2, 3 or 4. The subring need not contain the identity.",
+      "difficulty": "advanced",
+      "mission": "mauldin-matrix-subrings",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/mauldin-matrix-subrings/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/mauldin-matrix-subrings/REVIEW.md",
+      "catalogue": [
+        "mauldin-matrix-subrings"
+      ]
+    },
+    {
       "id": "mccrea-single-crossover",
       "title": "McCrea’s unique crossover for fixed-perimeter partition statistics",
       "status": "written_unformalized",
@@ -2482,6 +3353,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/FORMALIZATION.md",
       "catalogue": [
         "meylender-thalmaier-truncated-square"
+      ]
+    },
+    {
+      "id": "micheli-papikian-drinfeld-isogeny-stabilization",
+      "title": "Sharp stabilization of supersingular Drinfeld homomorphism spaces",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2604.17080v2",
+      "scope": "Take two supersingular rank-r Drinfeld modules over an algebraic closure of the field with q elements, with the same characteristic map whose kernel is generated by a monic irreducible polynomial of degree d ≥ 1. For r ≥ 2 and s ≥ max(0,(r−1)(d−1)−1), their homomorphisms of τ-degree at most s form a space of cardinality q^(r(s+1)−r(r−1)(d−1)/2), counting zero.",
+      "difficulty": "advanced",
+      "mission": "micheli-papikian-drinfeld-isogeny-stabilization",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md",
+      "catalogue": [
+        "micheli-papikian-drinfeld-isogeny-stabilization"
       ]
     },
     {
@@ -2729,6 +3614,35 @@
       ]
     },
     {
+      "id": "parashar-gln-regular-principal-series",
+      "title": "Two triangular rigidity statements for regular principal series",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2611.35876",
+      "scope": "Over any commutative ring, the upper bidiagonal matrix with specified diagonal and unit superdiagonal can intertwine an upper triangular matrix with the same ordered diagonal only through an upper triangular matrix. A strictly upper triangular commutator forces the same conclusion.",
+      "difficulty": "advanced",
+      "mission": "parashar-gln-regular-principal-series",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/parashar-gln-regular-principal-series/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/parashar-gln-regular-principal-series/REVIEW.md",
+      "catalogue": [
+        "parashar-gln-regular-principal-series"
+      ]
+    },
+    {
+      "id": "pereira-plosker-trumping",
+      "title": "When does a countable catalyst have finite Shannon entropy?",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/1405.2845#page=7",
+      "scope": "Suppose probability vectors x,y have finite entropy with H(x) > H(y), and x has strictly smaller power sums for every exponent above 1. Put U(t) equal to the mass of y entries at least exp(−t) minus that of x entries at least exp(−t). A finite-entropy probability vector c with x⊗c majorized by y⊗c exists exactly when t max(0,−U(t)) is integrable on the positive half-line.",
+      "difficulty": "advanced",
+      "mission": "pereira-plosker-trumping",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/pereira-plosker-trumping/catalysts.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/pereira-plosker-trumping/audit.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/PereiraPloskerTrumping.lean",
+      "catalogue": [
+        "pereira-plosker-trumping"
+      ]
+    },
+    {
       "id": "permanental-compound-trace-bound",
       "title": "A uniform trace bound for permanental compounds",
       "status": "written_unformalized",
@@ -2757,6 +3671,20 @@
       ]
     },
     {
+      "id": "permutation-group-expanders",
+      "title": "Symmetric linear-size expanders for permutation groups",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1201.3181#page=11",
+      "scope": "For each 0 < ε < 1 there is a constant C such that every permutation group on n ≥ 1 points has a nonempty inverse-closed subset of at most Cn elements whose right averaging operator contracts every real mean-zero function in ℓ² by a factor at most ε.",
+      "difficulty": "advanced",
+      "mission": "permutation-group-expanders",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/permutation-group-expanders/accuracy.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/permutation-group-expanders/REVIEW.md",
+      "catalogue": [
+        "permutation-group-expanders"
+      ]
+    },
+    {
       "id": "pham-denominator-degree",
       "title": "A primitive length-ten Bulgarian-solitaire orbit with denominator degree five",
       "status": "lean_complete",
@@ -2768,6 +3696,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/DenominatorTheorem.lean",
       "catalogue": [
         "pham-denominator-degree"
+      ]
+    },
+    {
+      "id": "plagne-exact-order",
+      "title": "Plagne’s bound on exact order after one deletion",
+      "status": "written_lean_incomplete",
+      "source": "https://aif.centre-mersenne.org/item/10.5802/aif.2064.pdf#page=5",
+      "scope": "Let h ≥ 2 and A be a set of integers bounded below such that every sufficiently large integer is a sum of exactly h elements of A. If deleting one element leaves an exact asymptotic basis of some positive order, then exactly h(h+1)/2 + 1 summands from the remainder suffice for all sufficiently large integers. Repetitions are allowed.",
+      "difficulty": "advanced",
+      "mission": "plagne-exact-order",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/plagne-exact-order/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/plagne-exact-order/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/PlagneExactOrder.lean",
+      "catalogue": [
+        "plagne-exact-order"
       ]
     },
     {
@@ -2795,6 +3738,21 @@
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/planar-subtraction-games/PROOF.md",
       "catalogue": [
         "planar-subtraction-games"
+      ]
+    },
+    {
+      "id": "poisson-correlations-bounded-gaps",
+      "title": "Optimal leading gap bound for finite-order Poisson correlations",
+      "status": "written_lean_incomplete",
+      "source": "https://ems.press/content/serial-article-files/42560#page=8",
+      "scope": "For every integer k ≥ 2, some strictly increasing nonnegative real sequence of mean spacing one has Poissonian correlations through order k and eventual gaps at most k/2+C√(k log k), with C absolute. Every strictly increasing nonnegative sequence of mean spacing one with these correlations has limsup gap at least ⌈k/2⌉.",
+      "difficulty": "advanced",
+      "mission": "poisson-correlations-bounded-gaps",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/poisson-correlations-bounded-gaps/FINITE-ORDER.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/poisson-correlations-bounded-gaps/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/poisson-correlations-bounded-gaps/FORMALIZATION.md",
+      "catalogue": [
+        "poisson-correlations-bounded-gaps"
       ]
     },
     {
@@ -2844,6 +3802,36 @@
       ]
     },
     {
+      "id": "quantum-schrijver",
+      "title": "The sharp quantum Schrijver factor in order three",
+      "status": "written_lean_incomplete",
+      "source": "https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19",
+      "scope": "For three Hermitian positive semidefinite matrices Aᵢ of order three with trace one and sum I, the mixed discriminant D of the matrices Aᵢ(I−Aᵢ) is at least 7/4 times the product of det(I−Aᵢ). No larger factor works uniformly. D is the coefficient of z₁z₂z₃ in the determinant of the corresponding linear pencil.",
+      "difficulty": "advanced",
+      "mission": "quantum-schrijver",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/quantum-schrijver/sharp-three.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/quantum-schrijver/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/QuantumSchrijver.lean",
+      "catalogue": [
+        "quantum-schrijver"
+      ]
+    },
+    {
+      "id": "rainbow-seven-cycle",
+      "title": "Exact pairwise edge threshold for odd cycles",
+      "status": "lean_complete",
+      "source": "https://github.com/plasma-ai/erdos-809/blob/eb385a88c1c98f88cafcc7d833abfb86d63b8bfc/paper/c7_threshold.pdf#page=11",
+      "scope": "For an absolute c > 0, large n, odd 7 ≤ ℓ ≤ cn and 1 ≤ j ≤ cn, put E = ⌊n²/4⌋+j. Minimize p ≥ q ≥ 0 with p+q = n−1 and binomial(p+1,2)+binomial(q+1,2) ≥ E. Among graphs of order n with at least E edges, the minimum size of a largest edge family in which every pair lies on a common simple ℓ-cycle is E−binomial(q+1,2).",
+      "difficulty": "advanced",
+      "mission": "rainbow-seven-cycle",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rainbow-seven-cycle/EXACT.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rainbow-seven-cycle/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/0a4cfe71af39a197b112bf55075b8e3b4f1ec0f6/lean/Conjectures/RainbowSevenCycle.lean",
+      "catalogue": [
+        "rainbow-seven-cycle"
+      ]
+    },
+    {
       "id": "rainbow-star-girth-obstruction",
       "title": "Erdős–Galvin–Hajnal rainbow stars have sharp girth four",
       "status": "written_unformalized",
@@ -2855,6 +3843,34 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-rainbow-star-girth"
+      ]
+    },
+    {
+      "id": "random-cluster-regular",
+      "title": "A universal Tutte growth rate for locally tree-like regular graphs",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2105.06798#page=2",
+      "scope": "For fixed d ≥ 2 and x,y > 0, every sequence of simple d-regular graphs with orders n tending to infinity and o(n) vertices on cycles of length at most L for each fixed L has the same limit of the nth root of the Tutte evaluation T(x,y).",
+      "difficulty": "advanced",
+      "mission": "random-cluster-regular",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-cluster-regular/tutte.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-cluster-regular/AUDIT.md",
+      "catalogue": [
+        "random-cluster-regular"
+      ]
+    },
+    {
+      "id": "random-sumset-progressions",
+      "title": "Fixed-length progression thresholds in random sumsets",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2509.02561v1#page=17",
+      "scope": "For each fixed k ≥ 4, choose a subset A of a cyclic group of prime order N by independent inclusion with probability q. Put c = q N^(1/2+1/k). Uniformly over q, the probability that A+A has no k-term arithmetic progression of distinct elements equals exp(−c^(2k)/2^(k+1) − 1_{k=4} 2c⁴/3) + o(1) as N tends to infinity.",
+      "difficulty": "advanced",
+      "mission": "random-sumset-progressions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-sumset-progressions/FIXED-LENGTH.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-sumset-progressions/AUDIT.md",
+      "catalogue": [
+        "random-sumset-progressions"
       ]
     },
     {
@@ -2887,6 +3903,20 @@
       ]
     },
     {
+      "id": "rivero-tail-equivalence",
+      "title": "Oscillation of Rivero’s exponential-functional tail ratio",
+      "status": "written_unformalized",
+      "source": "https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2",
+      "scope": "There exists an unkilled real Lévy process starting at zero and drifting to minus infinity for which the ratio of the tail of its exponential functional at exp(x) to the tail of its all-time supremum at x has limits below 13 and above 131 along x = 2^(n²)−1 and x = 2^(n²)+1 respectively. The supremum tail is positive at every real threshold.",
+      "difficulty": "advanced",
+      "mission": "rivero-tail-equivalence",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rivero-tail-equivalence/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rivero-tail-equivalence/audit.md",
+      "catalogue": [
+        "rivero-tail-equivalence"
+      ]
+    },
+    {
       "id": "roos-seiringer-kernel",
       "title": "Roos–Seiringer radial Dirichlet kernel positivity",
       "status": "written_unformalized",
@@ -2898,6 +3928,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/roos-seiringer-kernel/ROOT_REVIEW.md",
       "catalogue": [
         "roos-seiringer-kernel"
+      ]
+    },
+    {
+      "id": "rosa-skolem-pivots",
+      "title": "A linear hub bound for Rosa’s triangular cactus conjecture",
+      "status": "written_lean_incomplete",
+      "source": "https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=19",
+      "scope": "For an order-n triangular cactus with a prescribed hub missing m ≥ 1 triangles and n at least 50m + 49, give an injective labelling with the hub at zero and exactly Rosa’s required edge differences.",
+      "difficulty": "advanced",
+      "mission": "rosa-skolem-pivots",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rosa-skolem-pivots/linear.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rosa-skolem-pivots/audit.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/rosa-skolem-pivots/FORMALIZATION.md",
+      "catalogue": [
+        "rosa-skolem-pivots"
       ]
     },
     {
@@ -2913,6 +3958,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rossi-permutohedron-roots/FORMALIZATION.md",
       "catalogue": [
         "rossi-permutohedron-roots"
+      ]
+    },
+    {
+      "id": "ruzsa-slow-bases",
+      "title": "Ruzsa’s two-sided sublogarithmic additive bases",
+      "status": "written_unformalized",
+      "source": "https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76",
+      "scope": "For each fixed real 0 < α ≤ 1 there is a set A of positive integers such that the ordered representation count for n as a sum of two elements of A lies between two positive constant multiples of log n / (log log n)^α for all sufficiently large n. The diagonal counts once.",
+      "difficulty": "advanced",
+      "mission": "ruzsa-slow-bases",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ruzsa-slow-bases/endpoint/solution.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ruzsa-slow-bases/endpoint/review.md",
+      "catalogue": [
+        "ruzsa-slow-bases"
       ]
     },
     {
@@ -2956,6 +4015,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic-mode/FORMALIZATION.md",
       "catalogue": [
         "sagan-wilson-plactic-mode"
+      ]
+    },
+    {
+      "id": "searles-counterexample",
+      "title": "Thirty-five facets of an eight-atom probability chamber",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.1007/s11083-012-9274-0",
+      "scope": "Show that the probability chamber defined by the eight listed weights has at least 35 distinct faces of affine dimension six, exceeding the conjectured bound of 34.",
+      "difficulty": "advanced",
+      "mission": "searles-counterexample",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/searles-counterexample/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/searles-counterexample/PUBLICATION-REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/SearlesCertificate.lean",
+      "catalogue": [
+        "searles-counterexample"
       ]
     },
     {
@@ -3032,6 +4106,20 @@
       ]
     },
     {
+      "id": "shramov-kourovka-21-121b-p-jordan",
+      "title": "Shramov’s cubic p-Jordan bound with a characteristic subgroup",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/1401.0300",
+      "scope": "For each prime p and integer J ≥ 1 there is a positive C, equal to one for J = 1, with the following property. If each finite subgroup of Γ of order prime to p has an abelian subgroup of index at most J, every finite subgroup G of Γ has a characteristic abelian subgroup of order prime to p and index at most C times the cube of the p-part of ∣G∣.",
+      "difficulty": "advanced",
+      "mission": "shramov-kourovka-21-121b-p-jordan",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/shramov-kourovka-21-121b-p-jordan/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/shramov-kourovka-21-121b-p-jordan/REVIEW.md",
+      "catalogue": [
+        "shramov-kourovka-21-121b-p-jordan"
+      ]
+    },
+    {
       "id": "shumyatsky-conjugate-prime-spectrum",
       "title": "Shumyatsky’s conjugate pair with the full group prime spectrum",
       "status": "written_lean_incomplete",
@@ -3072,6 +4160,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simon-stable-infimum/AUDIT.md",
       "catalogue": [
         "simon-stable-infimum"
+      ]
+    },
+    {
+      "id": "simplex-sphere-cover",
+      "title": "Beating the simplex diameter in every dimension at least five",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1505.04952#page=9",
+      "scope": "In every ambient dimension n ≥ 5 the closed Euclidean unit ball has a cover by n+1 sets whose pairwise distances within each set are bounded by a common d strictly below √(2+2√(rs/((r+1)(s+1)))), where r and s are the floor and ceiling of n/2.",
+      "difficulty": "advanced",
+      "mission": "simplex-sphere-cover",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/simplex-sphere-cover/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/simplex-sphere-cover/sources.md",
+      "catalogue": [
+        "simplex-sphere-cover"
       ]
     },
     {
@@ -3421,6 +4523,21 @@
       ]
     },
     {
+      "id": "turan-augmented-pentagon",
+      "title": "An upper bound for augmented three-chromatic graphs",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/2610.11757v2#page=23",
+      "scope": "For r ≥ 2 and every fixed three-chromatic graph F, an r-uniform hypergraph on sufficiently many vertices avoiding the augmentation of F has edge density at most 1/r + ε, for each ε > 0. The augmentation adds the same r−2 new vertices to every edge of F. Copies need not be induced.",
+      "difficulty": "advanced",
+      "mission": "turan-augmented-pentagon",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/turan-augmented-pentagon/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/turan-augmented-pentagon/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/TuranAugmentedPentagon.lean",
+      "catalogue": [
+        "turan-augmented-pentagon"
+      ]
+    },
+    {
       "id": "two-difference-motzkin",
       "title": "Exact two-difference Motzkin density in compact abelian groups",
       "status": "lean_complete",
@@ -3432,6 +4549,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/MotzkinCompact.lean",
       "catalogue": [
         "two-difference-motzkin"
+      ]
+    },
+    {
+      "id": "tyomkyn-uzzell-twins",
+      "title": "Sharp Turán deficits for twin-free saturated graphs",
+      "status": "written_unformalized",
+      "source": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22",
+      "scope": "For each fixed r ≥ 2, the least deficit from the balanced r-partite Turán edge count among maximal K_(r+1)-free graphs on n vertices with distinct open neighborhoods is cᵣ n log₂ n + Oᵣ(n). The constant is 1 for r = 2, 2/log₂ 6 for r = 3 and 1/log₂(r−1) for r ≥ 4.",
+      "difficulty": "advanced",
+      "mission": "tyomkyn-uzzell-twins",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/tyomkyn-uzzell-twins/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/tyomkyn-uzzell-twins/REVIEW.md",
+      "catalogue": [
+        "tyomkyn-uzzell-twins"
       ]
     },
     {
@@ -3447,6 +4578,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/UlasDisjointSquareBlocks.lean",
       "catalogue": [
         "ulas-disjoint-square-blocks"
+      ]
+    },
+    {
+      "id": "unavoidable-near-complete",
+      "title": "Unavoidable hypergraphs at near-complete density",
+      "status": "written_unformalized",
+      "source": "https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=29",
+      "scope": "Fix r ≥ 3 and 0 < δ < 1. Among all simple r-graphs on n vertices with e ≥ δ binom(n,r) edges, the largest number of edges in a single pattern occurring in every host is within constant factors of min(n^r, n^(r+1) log n/m), with m = binom(n,r) − e missing edges. Use n^r at m = 0. Constants depend only on r and δ.",
+      "difficulty": "advanced",
+      "mission": "unavoidable-near-complete",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/unavoidable-near-complete/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/unavoidable-near-complete/sources.md",
+      "catalogue": [
+        "unavoidable-near-complete"
       ]
     },
     {
@@ -3491,6 +4636,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/WangYangFussNarayana.lean",
       "catalogue": [
         "wang-yang-fuss-narayana"
+      ]
+    },
+    {
+      "id": "weetman-locally-strongly-regular",
+      "title": "Weetman finiteness for local μ = 1 and positive λ",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1112/jlms/50.2.209",
+      "scope": "A connected simple graph is finite if every open neighborhood induces a connected noncomplete strongly regular graph with the same finite parameters (v,k,λ,1), where λ > 0. Adjacent local vertices have λ common local neighbors and distinct nonadjacent ones have one.",
+      "difficulty": "advanced",
+      "mission": "weetman-locally-strongly-regular",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/weetman-locally-strongly-regular/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/weetman-locally-strongly-regular/REVIEW.md",
+      "catalogue": [
+        "weetman-locally-strongly-regular"
       ]
     },
     {
@@ -3548,6 +4707,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/XuZhouDiameter.lean",
       "catalogue": [
         "xu-zhou-laplacian-diameter"
+      ]
+    },
+    {
+      "id": "yan-peng-linear-perfection",
+      "title": "Yan and Peng’s exact Lagrangian density for linear hypergraphs",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1810.13077v1#page=4",
+      "scope": "For every r ≥ 3 and all sufficiently large t depending only on r, each linear r-uniform hypergraph F on t vertices has normalized Lagrangian density (t−1) falling r divided by (t−1)^r. The density maximizes r! times the sum of edge weight products over finite F-free r-uniform hosts with vertex probabilities.",
+      "difficulty": "advanced",
+      "mission": "yan-peng-linear-perfection",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/yan-peng-linear-perfection/GENERAL.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/yan-peng-linear-perfection/GENERAL-AUDIT.md",
+      "catalogue": [
+        "yan-peng-linear-perfection"
       ]
     },
     {

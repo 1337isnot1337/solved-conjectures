@@ -1,0 +1,1 @@
+A copy uses a fixed core of r−2 vertices and an injective placement of all vertices of F outside that core. For every edge of F, adjoining its two placed endpoints to the core must give a member of H.

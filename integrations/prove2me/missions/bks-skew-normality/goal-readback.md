@@ -1,0 +1,1 @@
+For any sequence of skew diagrams with eventually positive major-index standard deviation, the standardized cumulative probabilities converge to the standard normal cumulative distribution at every real argument if and only if the number of cells outside a longest row or column tends to infinity.

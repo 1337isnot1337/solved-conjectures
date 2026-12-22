@@ -1,0 +1,41 @@
+{
+  "name": "Every maximizer of the cyclic order ratio has two elements",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCyclicOrders.maximizers",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCyclicOrders",
+      "title": "Every maximizer of the cyclic order ratio has two elements — definitions",
+      "file": "Definitions/Def_Prove2MeCyclicOrders.lean",
+      "natural_language_statement": "Strong order requires exactly k summands, with repetition. Weak order allows any number up to k, including zero. Both orders must exist.",
+      "source": "Lê and Qiu, Problem 3, https://doi.org/10.2140/involve.2025.18.737",
+      "tags": [
+        "additive-bases",
+        "cyclic-groups"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "04c184c2ff38109dab480f0e1859160b0d1e7f090e3d28dd76487cd85bae2055"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCyclicOrders.maximizers",
+      "title": "Every maximizer of the cyclic order ratio has two elements",
+      "file": "missions/le-qiu-order-ratio/goal.lean",
+      "natural_language_statement": "For every cyclic group of order at least ten, any basis attaining the largest ratio of strong to weak order has two elements and their difference generates the group. [Original source](https://doi.org/10.2140/involve.2025.18.737) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/le-qiu-order-ratio/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/le-qiu-order-ratio/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/LeQiuOrderRatio.lean)",
+      "source": "Lê and Qiu, Problem 3, https://doi.org/10.2140/involve.2025.18.737",
+      "tags": [
+        "additive-bases",
+        "cyclic-groups"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "7f3b578209b40ba7ce708dc3feb80997d5a1e3cd2660c2cf5dc1e1ed99d88ed9"
+    }
+  ]
+}

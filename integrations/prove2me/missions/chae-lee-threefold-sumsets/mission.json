@@ -1,0 +1,41 @@
+{
+  "name": "Dense iterated sumsets in cyclic groups",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeChaeLeeCyclic.dense_sumsets",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeChaeLeeCyclic",
+      "title": "Dense iterated sumsets in cyclic groups — definitions",
+      "file": "Definitions/Def_Prove2MeChaeLeeCyclic.lean",
+      "natural_language_statement": "The omitted points form T. Membership in the k-fold sumset uses a function on k indices, allowing the same summand at several indices.",
+      "source": "Chae and Lee, Conjecture 5.1, p. 20, https://arxiv.org/pdf/2610.08629v2#page=20",
+      "tags": [
+        "additive-combinatorics",
+        "cyclic-groups"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "874f61ef58beceb97074e3387e3be5c04a7e443717597591ba58174c7da68dd1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChaeLeeCyclic.dense_sumsets",
+      "title": "Dense iterated sumsets in cyclic groups",
+      "file": "missions/chae-lee-threefold-sumsets/goal.lean",
+      "natural_language_statement": "Fix k ≥ 3. There are C > 0 and N such that for all n ≥ N coprime to k, every subset of ℤ/nℤ missing at most n^(2/(k+1)) exp(−C(log n)^(2/3)) points is the sum of k copies of one set. Summands may repeat. [Original source](https://arxiv.org/pdf/2610.08629v2#page=20) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chae-lee-threefold-sumsets/GEOMETRY.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/chae-lee-threefold-sumsets/AUDIT.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ChaeLeeThreefoldSumsets.lean)",
+      "source": "Chae and Lee, Conjecture 5.1, p. 20, https://arxiv.org/pdf/2610.08629v2#page=20",
+      "tags": [
+        "additive-combinatorics",
+        "cyclic-groups"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "12554e8cf754615b57d8e2c1fc973cfd93a476d48582d700dc5acac3dc27ee3b"
+    }
+  ]
+}

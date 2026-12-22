@@ -1,0 +1,43 @@
+{
+  "name": "Fixed-length progression thresholds in random sumsets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRandomSumsetAP.fixed_lengths",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRandomSumsetAP",
+      "title": "Fixed-length progression thresholds in random sumsets — definitions",
+      "file": "Definitions/Def_Prove2MeRandomSumsetAP.lean",
+      "natural_language_statement": "A progression has k distinct terms in the cyclic group and each term is the sum of two selected residues, possibly equal. The no-progression probability sums Bernoulli weights over subsets and the comparison function includes the exceptional correction at k = 4.",
+      "source": "Noga Alon and Huy Tuan Pham, Random Cayley graphs and random sumsets, Section 5, p. 17, https://arxiv.org/pdf/2509.02561v1#page=17",
+      "tags": [
+        "random-sets",
+        "sumsets",
+        "arithmetic-progressions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b3fd3cdcbff512ff7182115b8c44a63d01a01361ede234d21a7b55395de895d8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRandomSumsetAP.fixed_lengths",
+      "title": "Fixed-length progression thresholds in random sumsets",
+      "file": "missions/random-sumset-progressions/goal.lean",
+      "natural_language_statement": "For each fixed k ≥ 4, choose a subset A of a cyclic group of prime order N by independent inclusion with probability q. Put c = q N^(1/2+1/k). Uniformly over q, the probability that A+A has no k-term arithmetic progression of distinct elements equals exp(−c^(2k)/2^(k+1) − 1_{k=4} 2c⁴/3) + o(1) as N tends to infinity. [Original source](https://arxiv.org/pdf/2509.02561v1#page=17) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-sumset-progressions/FIXED-LENGTH.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/random-sumset-progressions/AUDIT.md)",
+      "source": "Noga Alon and Huy Tuan Pham, Random Cayley graphs and random sumsets, Section 5, p. 17, https://arxiv.org/pdf/2509.02561v1#page=17",
+      "tags": [
+        "random-sets",
+        "sumsets",
+        "arithmetic-progressions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "3ce545d6ff3d4edae0d6258dbbdf8f341a9e46fbd5c2873bfa4fa12848fb7b5c"
+    }
+  ]
+}

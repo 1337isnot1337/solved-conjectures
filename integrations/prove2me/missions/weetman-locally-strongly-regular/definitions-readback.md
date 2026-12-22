@@ -1,0 +1,1 @@
+The local parameters v,k,ℓ specify a connected noncomplete finite simple graph on v vertices of degree k at every vertex. Adjacent vertices have ℓ common neighbors and distinct nonadjacent vertices have one.

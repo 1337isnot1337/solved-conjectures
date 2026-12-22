@@ -1,0 +1,43 @@
+{
+  "name": "Beating the simplex diameter in every dimension at least five",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSimplexCover.improve_ball_cover",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSimplexCover",
+      "title": "Beating the simplex diameter in every dimension at least five — definitions",
+      "file": "Definitions/Def_Prove2MeSimplexCover.lean",
+      "natural_language_statement": "The benchmark is the regular-simplex cell diameter on the unit sphere in dimension n, computed from the floor and ceiling of n/2.",
+      "source": "Kalai, Some old and new problems in combinatorial geometry I, §4.4 after Problem 4.5, https://arxiv.org/pdf/1505.04952#page=9",
+      "tags": [
+        "sphere-covering",
+        "euclidean-geometry",
+        "regular-simplex"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d078724c94ad41e8226042e6bf09a10c9ffb579987c6ebad52f409084ffc6027"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSimplexCover.improve_ball_cover",
+      "title": "Beating the simplex diameter in every dimension at least five",
+      "file": "missions/simplex-sphere-cover/goal.lean",
+      "natural_language_statement": "In every ambient dimension n ≥ 5 the closed Euclidean unit ball has a cover by n+1 sets whose pairwise distances within each set are bounded by a common d strictly below √(2+2√(rs/((r+1)(s+1)))), where r and s are the floor and ceiling of n/2. [Original source](https://arxiv.org/pdf/1505.04952#page=9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/simplex-sphere-cover/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/simplex-sphere-cover/sources.md)",
+      "source": "Kalai, Some old and new problems in combinatorial geometry I, §4.4 after Problem 4.5, https://arxiv.org/pdf/1505.04952#page=9",
+      "tags": [
+        "sphere-covering",
+        "euclidean-geometry",
+        "regular-simplex"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "44bdb6ba590c4d8f08e8af4376ba75693889d090257b0b7ce0f9805651ba8142"
+    }
+  ]
+}

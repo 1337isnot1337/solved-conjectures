@@ -1,0 +1,41 @@
+{
+  "name": "Coefficient reciprocity in the genus-two family of Bogo and Li",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHasseCoefficients.cartier_reciprocity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHasseCoefficients",
+      "title": "Coefficient reciprocity in the genus-two family of Bogo and Li — definitions",
+      "file": "Definitions/Def_Prove2MeHasseCoefficients.lean",
+      "natural_language_statement": "The quintic is the product of the two linear factors and the cubic of Section 5.3, with parameter represented by an inner polynomial variable. The scalar u satisfies u² = u + 4.",
+      "source": "Bogo and Li, Section 5.3, https://arxiv.org/abs/2601.16944",
+      "tags": [
+        "polynomials",
+        "finite-fields"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2183c7d121525a3647aae8c721bb2b43753b3da1d4460ca51eeabe471d342052"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHasseCoefficients.cartier_reciprocity",
+      "title": "Coefficient reciprocity in the genus-two family of Bogo and Li",
+      "file": "missions/bogo-li-pi17-partial-hasse/goal.lean",
+      "natural_language_statement": "In prime characteristic p other than 2 or 17, let cₖ be the coefficient of Xᵏ in the family quintic raised to (p−1)/2. Its coefficients in the parameter are symmetric about degree (5(p−1)/2−k)/2 and vanish beyond twice this degree. [Original source](https://arxiv.org/abs/2601.16944) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bogo-li-pi17-partial-hasse/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bogo-li-pi17-partial-hasse/REVIEW.md)",
+      "source": "Bogo and Li, Section 5.3, https://arxiv.org/abs/2601.16944",
+      "tags": [
+        "polynomials",
+        "finite-fields"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e6068b42c2481ed0a94cb11f638924bdef8a749c22429640c3b736ab935e61ea"
+    }
+  ]
+}

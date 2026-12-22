@@ -1,0 +1,43 @@
+{
+  "name": "Step-two log-concavity for inversions in involutions",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDukesOrdinary.step_two",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDukesOrdinary",
+      "title": "Step-two log-concavity for inversions in involutions — definitions",
+      "file": "Definitions/Def_Prove2MeDukesOrdinary.lean",
+      "natural_language_statement": "An inversion is a strictly ordered pair of indices whose images are in reverse order.",
+      "source": "Dukes, Conjecture 4.1(ii), https://arxiv.org/pdf/math/0412222#page=11",
+      "tags": [
+        "involutions",
+        "inversions",
+        "log-concavity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "7179e905af263c74d7652aa43d178f75c798af874879d05d554712d9dc551753"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDukesOrdinary.step_two",
+      "title": "Step-two log-concavity for inversions in involutions",
+      "file": "missions/dukes-involution-inversions/goal.lean",
+      "natural_language_statement": "For involutions on n letters including the identity, n at least four, the inversion counts are log-concave separately on the two parities. Classify the four equality cases. [Original source](https://arxiv.org/pdf/math/0412222#page=11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dukes-involution-inversions/INVERSION.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/dukes-involution-inversions/AUDIT.md)",
+      "source": "Dukes, Conjecture 4.1(ii), https://arxiv.org/pdf/math/0412222#page=11",
+      "tags": [
+        "involutions",
+        "inversions",
+        "log-concavity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "517a2c7b9cbc082db2042c773000a55782c407cacde6e02c4d50e3bf8ec676c2"
+    }
+  ]
+}

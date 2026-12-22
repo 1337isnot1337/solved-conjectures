@@ -1,0 +1,1 @@
+For every finite field F, every integer m ≥ 2 and every unital ring R, if the graph of R is isomorphic to that of the full m by m matrix ring over F, then R is isomorphic as a ring to that matrix ring. No separate finiteness hypothesis is imposed on R.

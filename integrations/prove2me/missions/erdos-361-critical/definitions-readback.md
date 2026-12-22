@@ -1,0 +1,1 @@
+An admissible set is a finite set of positive integers a with ka < t and with no subset summing to t. Put N = ⌊(t−1)/k⌋. The proposed size is ⌊t/2⌋ when k = 1, otherwise ⌊N/q⌋+q−2 when q ≤ k, and otherwise N−⌊(t−binomial(k+1,2))/(k+1)⌋+k−1. All subtractions use natural numbers, truncating at zero.

@@ -1,0 +1,41 @@
+{
+  "name": "Recognizing matrix rings by their commuting graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMatrixRingRecognition.recognition",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMatrixRingRecognition",
+      "title": "Recognizing matrix rings by their commuting graphs — definitions",
+      "file": "Definitions/Def_Prove2MeMatrixRingRecognition.lean",
+      "natural_language_statement": "A noncentral element has some witness to failure of commutation. A graph isomorphism is a bijection on such elements preserving and reflecting adjacency, which requires distinctness and commutation.",
+      "source": "Akbari, Ghandehari, Hadian and Mohammadian, On commuting graphs of semisimple rings, 2004, pp. 345–355, https://doi.org/10.1016/j.laa.2004.05.001",
+      "tags": [
+        "matrix-rings",
+        "commuting-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "316ed997c211f6debfe49fdf4edd89b8728e80397e89531d150642d315969143"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMatrixRingRecognition.recognition",
+      "title": "Recognizing matrix rings by their commuting graphs",
+      "file": "missions/akbari-ghandehari-hadian-mohammadian-commuting-graphs/goal.lean",
+      "natural_language_statement": "For every finite field F and m ≥ 2, if the commuting graph of a unital ring R is isomorphic to that of the m by m matrix ring over F, then the rings are isomorphic. The vertices are noncentral elements and edges join distinct commuting elements. [Original source](https://doi.org/10.1016/j.laa.2004.05.001) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md)",
+      "source": "Akbari, Ghandehari, Hadian and Mohammadian, On commuting graphs of semisimple rings, 2004, pp. 345–355, https://doi.org/10.1016/j.laa.2004.05.001",
+      "tags": [
+        "matrix-rings",
+        "commuting-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "909177c731a43ee55b79bc443700d1dcbe45327df16655043c99e38a7c5c21ed"
+    }
+  ]
+}

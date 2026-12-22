@@ -1,0 +1,1 @@
+For every positive integer k there is C > 0 such that for all sufficiently large integers x, the sum of the block minima for starting points n from 1 through x is at most Cx times (log x)^(k(2^(1/k)−1)) divided by (log log x)^((k−1)/2). Both logarithms are natural.

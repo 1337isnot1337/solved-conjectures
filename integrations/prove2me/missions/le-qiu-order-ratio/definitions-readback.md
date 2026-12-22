@@ -1,0 +1,1 @@
+A residue is represented at length k if it is a sum of exactly k members of the set, with repetitions allowed and the empty sum equal to zero. The first order t is the least positive common length representing every residue. The second order h is the least nonnegative bound allowing a possibly different length for each residue.

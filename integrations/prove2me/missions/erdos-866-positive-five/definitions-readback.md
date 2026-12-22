@@ -1,0 +1,1 @@
+The Fibonacci count is the number of distinct positive Fibonacci values at most n. The pair-sum condition asks for five distinct positive integers such that every sum of two different ones belongs to A.

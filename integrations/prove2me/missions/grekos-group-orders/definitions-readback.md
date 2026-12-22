@@ -1,0 +1,1 @@
+Order at most h means that for some fixed positive k ≤ h all but finitely many group elements are sums of exactly k members of the set, with repetition allowed. A typical bound b requires that for every set of order at most h all but finitely many of its members can be deleted individually leaving order at most b.
