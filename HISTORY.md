@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Verify the five-colour sphere
+
+The [Lean proof](results/malen-five-sphere/README.md#verification) shows that the two-sphere has measurable chromatic number five for unit distance at every radius in an interval that ends at $`1/\sqrt3`$. It also covers the statement about four measurable colours at all larger radii except $`1/\sqrt2`$, and Straus’s five-colouring.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.
