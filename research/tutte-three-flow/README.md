@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+For a finite simple four-clique-free quintic graph with the [paired diamond decomposition](TWO-DISTINCT-DONORS-SUFFICE-IN-ARBITRARILY-COUPLED-DIAMOND-NETWORKS.md), a nowhere-zero three-flow exists if each component of the twice-active graph that receives inputs has a positive signed cycle, a single input or at least two distinct donor banks.
+
 A quintic piece with $`q`$ arbitrarily bundled contacts and $`f`$ monochromatic ordinary edges has an exact boundary representative on at most $`\max(\lfloor q/2\rfloor,\lfloor(q+22)/3\rfloor)`$ sites whenever its internal cyclic width exceeds $`\max(2q,14q+3f-12)`$. For larger pieces one connected contraction leaves at most $`q`$ sites and a forest outside the contracted vertex. In the forest case, groups of up to three contacts at mutual distance three give every balanced word, and distance two can fail. [Physical contraction preserving every ternary boundary word](A-FOREST-AND-ONE-VERTEX-PRESERVE-THE-FULL-TERNARY-BOUNDARY.md).
 
 Tutte’s conjecture is equivalent to checking the specified five-edge-connected wirings of a single fifteen-vertex, five-port piece. A separate simultaneous choice of physical links serves all odd minimum cuts when the cuts have the stated coverage. [Fixed fifteen-vertex realization](EVERY-FIVE-EDGE-CONNECTED-GRAPH-HAS-A-SIMPLE-QUINTIC-THREE-LABEL-REALIZATION.md#one-fixed-fifteen-vertex-region-suffices-for-the-equivalence). [Simultaneous links on minimum cuts](CHOOSING-TERNARY-REGION-LINKS-ON-ALL-ODD-MINIMUM-CUTS.md).
