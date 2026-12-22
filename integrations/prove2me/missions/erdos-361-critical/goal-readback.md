@@ -1,0 +1,1 @@
+For each positive integer k and all sufficiently large integers t, take q to be the smallest positive integer that does not divide t. The proposed size is attained by an admissible set and no admissible set has more members.

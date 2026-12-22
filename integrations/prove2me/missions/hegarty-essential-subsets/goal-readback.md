@@ -1,0 +1,1 @@
+For each integer k ≥ 2 there is a natural-valued function E(h) that for every sufficiently large h is the greatest attainable count. As h tends to infinity, E(h) divided by (h^k/log h)^(1/(k+1)) tends to R^(−k/(k+1)) times (k+1)/k² times k^(1/(k+1)).

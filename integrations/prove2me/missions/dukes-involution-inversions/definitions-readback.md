@@ -1,0 +1,1 @@
+An inversion of a permutation w of the integers from 0 through n−1 is a pair i < j with w(j) < w(i). The count a(n,k) records permutations squaring to the identity with exactly k inversions, allowing fixed points.

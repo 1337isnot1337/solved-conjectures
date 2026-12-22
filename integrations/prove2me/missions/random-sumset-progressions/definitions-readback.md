@@ -1,0 +1,1 @@
+A subset A of the first N nonnegative integers succeeds if its sumset modulo N, allowing repeated summands, contains k distinct terms of an arithmetic progression. The miss probability sums q^size times (1−q)^(N−size) over failing sets. Put c = q N^(1/2+1/k). The comparison value is exp(−c^(2k)/2^(k+1)), with an extra term −2c⁴/3 in the exponent only when k = 4.

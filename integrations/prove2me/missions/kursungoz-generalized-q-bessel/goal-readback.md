@@ -1,0 +1,1 @@
+For every such function P with nonnegative integer coefficients and every nonempty multiset A of positive integers, there is a nonnegative index m such that the coefficients of P(A) are weakly increasing up to m and weakly decreasing from m onward, including the trailing zeros.

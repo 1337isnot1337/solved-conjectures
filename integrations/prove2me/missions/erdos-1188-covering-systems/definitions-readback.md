@@ -1,0 +1,1 @@
+For each modulus from 2 through x one can omit it or choose a single residue class. A valid system covers all integers and every chosen class contains an integer covered by no other chosen class. F(x) counts valid systems and k(x) is the supremum of their numbers of chosen classes.

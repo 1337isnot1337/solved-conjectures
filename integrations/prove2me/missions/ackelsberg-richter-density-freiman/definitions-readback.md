@@ -1,0 +1,1 @@
+Frequency through n counts members among 1 through n and divides by n. A Bohr set consists of positive integers n such that, for every coordinate i, nθᵢ is within ρᵢ of an integer, with equality allowed.

@@ -1,0 +1,41 @@
+{
+  "name": "Grekos’s lower bound after a single deletion",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGrekosConstruction.infinitely_many_deletions",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGrekosConstruction",
+      "title": "Grekos’s lower bound after a single deletion — definitions",
+      "file": "Definitions/Def_Prove2MeGrekosConstruction.lean",
+      "natural_language_statement": "Coverage means that from some threshold onward each natural number is a sum of exactly h elements. An indexed tuple allows repeated summands.",
+      "source": "Grekos, Sections 5 and 6, https://doi.org/10.5281/zenodo.8346384",
+      "tags": [
+        "additive-bases",
+        "sumsets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "fac92fb44d36efa19db7c2dd0ea5f18dc0ba755fd25d718103a10f5189910bc2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGrekosConstruction.infinitely_many_deletions",
+      "title": "Grekos’s lower bound after a single deletion",
+      "file": "missions/grekos-typical-order/goal.lean",
+      "natural_language_statement": "Construct one set of nonnegative integers A such that every sufficiently large integer is a sum of exactly three members of A, yet for infinitely many b in A, infinitely many integers fail to be sums of four members of A after deleting b. Repetitions are allowed. [Original source](https://doi.org/10.5281/zenodo.8346384) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-typical-order/lower.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grekos-typical-order/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GrekosTypicalOrder.lean)",
+      "source": "Grekos, Sections 5 and 6, https://doi.org/10.5281/zenodo.8346384",
+      "tags": [
+        "additive-bases",
+        "sumsets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "3dd7c255af19db67a0c6bb852394bee6ec43bf43cade8e37221a3c8f850750f6"
+    }
+  ]
+}

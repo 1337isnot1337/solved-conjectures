@@ -1,0 +1,41 @@
+{
+  "name": "An upper bound for augmented three-chromatic graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAugmentedUpper.upper_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAugmentedUpper",
+      "title": "An upper bound for augmented three-chromatic graphs — definitions",
+      "file": "Definitions/Def_Prove2MeAugmentedUpper.lean",
+      "natural_language_statement": "A copy uses an injective map of graph vertices disjoint from a fixed set of r−2 vertices. Each graph edge together with the fixed set must be a hyperedge.",
+      "source": "Pikhurko, Yang and Zhu, Open Problem 6.1, https://arxiv.org/pdf/2610.11757v2#page=23",
+      "tags": [
+        "hypergraphs",
+        "turan-density"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a7a537cfe89eec8b7c5e9fe82453f1c2c24eb0e2b62bdc66181333966a2d2180"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAugmentedUpper.upper_bound",
+      "title": "An upper bound for augmented three-chromatic graphs",
+      "file": "missions/turan-augmented-pentagon/goal.lean",
+      "natural_language_statement": "For r ≥ 2 and every fixed three-chromatic graph F, an r-uniform hypergraph on sufficiently many vertices avoiding the augmentation of F has edge density at most 1/r + ε, for each ε > 0. The augmentation adds the same r−2 new vertices to every edge of F. Copies need not be induced. [Original source](https://arxiv.org/pdf/2610.11757v2#page=23) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/turan-augmented-pentagon/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/turan-augmented-pentagon/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/TuranAugmentedPentagon.lean)",
+      "source": "Pikhurko, Yang and Zhu, Open Problem 6.1, https://arxiv.org/pdf/2610.11757v2#page=23",
+      "tags": [
+        "hypergraphs",
+        "turan-density"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c013b5d53c380eeec9a9860f7c61490ac42b1e1c8f3ed0ccdf5cf522cfd086ca"
+    }
+  ]
+}

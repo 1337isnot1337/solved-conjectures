@@ -1,0 +1,43 @@
+{
+  "name": "Infinitely many tied comparisons force a symmetric law",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRecurringTies.infinite_ties",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRecurringTies",
+      "title": "Infinitely many tied comparisons force a symmetric law — definitions",
+      "file": "Definitions/Def_Prove2MeRecurringTies.lean",
+      "natural_language_statement": "A finite support and real probability masses describe an integer law. Imbalance sums the product probabilities over ordered n-tuples, with weight one for positive totals, minus one for negative totals and zero for ties.",
+      "source": "Joe Buhler, Ron Graham and Al Hales, Maximally Nontransitive Dice, Remark 1, p. 394, https://mathweb.ucsd.edu/~ronspubs/18_01_nontransitive.pdf#page=8",
+      "tags": [
+        "random-walks",
+        "dice",
+        "symmetry"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "30422acac4be60320132df9da4ad5aedb5554e13851a03fce725c392616a9d10"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRecurringTies.infinite_ties",
+      "title": "Infinitely many tied comparisons force a symmetric law",
+      "file": "missions/jeffries-dice-tournaments/goal.lean",
+      "natural_language_statement": "For any bounded integer-valued random variable, suppose that sums of n independent copies have equal probabilities of being positive and negative for infinitely many positive n. Then the original distribution is symmetric about zero and equality holds for every positive n. [Original source](https://mathweb.ucsd.edu/~ronspubs/18_01_nontransitive.pdf#page=8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-dice-tournaments/ties.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-dice-tournaments/review.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/JeffriesDiceTournaments.lean)",
+      "source": "Joe Buhler, Ron Graham and Al Hales, Maximally Nontransitive Dice, Remark 1, p. 394, https://mathweb.ucsd.edu/~ronspubs/18_01_nontransitive.pdf#page=8",
+      "tags": [
+        "random-walks",
+        "dice",
+        "symmetry"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b16614c166e549c1f69715f7f12d8dd9f76846ac9d1371be8734f42b911e67c2"
+    }
+  ]
+}

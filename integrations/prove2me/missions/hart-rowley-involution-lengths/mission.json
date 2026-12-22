@@ -1,0 +1,43 @@
+{
+  "name": "Coxeter lengths inside a signed involution class",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHartRowleySigned.class_profile",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHartRowleySigned",
+      "title": "Coxeter lengths inside a signed involution class — definitions",
+      "file": "Definitions/Def_Prove2MeHartRowleySigned.lean",
+      "natural_language_statement": "Signs agree on a two-cycle. Type B length adds the number of negative entries to the inversion and negative-sum pair counts. The fixed point counts specify the class in a fixed rank.",
+      "source": "Hart and Rowley, Conjecture 6.2(i), https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=18",
+      "tags": [
+        "involutions",
+        "coxeter-groups",
+        "unimodality"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8f80020c88aee734bdb9d0d436e072731edff060f9b77eedca451409912b3084"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHartRowleySigned.class_profile",
+      "title": "Coxeter lengths inside a signed involution class",
+      "file": "missions/hart-rowley-involution-lengths/goal.lean",
+      "natural_language_statement": "Fix the numbers of transpositions and of positive and negative fixed points in type B. Counts by Coxeter length in the parity of the class rise weakly to a mode and fall weakly afterwards. [Original source](https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=18) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hart-rowley-involution-lengths/CLASS.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/hart-rowley-involution-lengths/VERIFICATION.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/HartRowleyOdd.lean)",
+      "source": "Hart and Rowley, Conjecture 6.2(i), https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=18",
+      "tags": [
+        "involutions",
+        "coxeter-groups",
+        "unimodality"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ca30f1bfdd299dfae99eac0ed6a59deebf5f7b6762eb3fb76b118b56a55c4bb4"
+    }
+  ]
+}

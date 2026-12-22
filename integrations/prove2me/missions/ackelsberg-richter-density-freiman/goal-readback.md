@@ -1,0 +1,1 @@
+For every real K ≥ 1 there are a natural number D and a positive real C such that whenever a set A of positive integers has natural density α > 0 with Kα < 1 and the lower density of A+A is at most Kα, A is contained in a Bohr set with at most D real frequencies and individually positive widths. This Bohr set has natural density at most Cα.

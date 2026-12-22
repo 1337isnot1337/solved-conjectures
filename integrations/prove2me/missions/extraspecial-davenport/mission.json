@@ -1,0 +1,41 @@
+{
+  "name": "Quadratic separation and ternary realization",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTernaryRealization.realization_iff",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTernaryRealization",
+      "title": "Quadratic separation and ternary realization — definitions",
+      "file": "Definitions/Def_Prove2MeTernaryRealization.lean",
+      "natural_language_statement": "Vectors use coordinates modulo three. Selections are nonempty sets of column indices, and a separating polynomial has total degree at most two, value one at zero and value zero on the specified set.",
+      "source": "Volkmann, rank-166 manuscript, §5, https://doi.org/10.5281/zenodo.25151812",
+      "tags": [
+        "zero-sum-theory",
+        "finite-fields"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "672c2c9a0426ee5c97dcf7c13044c5921bad6d12eaa1a787dbefdc92b11faa80"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTernaryRealization.realization_iff",
+      "title": "Quadratic separation and ternary realization",
+      "file": "missions/extraspecial-davenport/goal.lean",
+      "natural_language_statement": "For A a subset of the nonzero vectors in F₃ⁿ, no polynomial of total degree at most two equals one at zero and vanishes on A if and only if for some k ≥ 0 there are 2k+3 columns in F₃ⁿ ⊕ F₃ᵏ such that every nonempty selection summing to zero in the second component has first-component sum in A. [Original source](https://doi.org/10.5281/zenodo.25151812) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/extraspecial-davenport/REALIZATION.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/extraspecial-davenport/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ExtraspecialDavenport.lean)",
+      "source": "Volkmann, rank-166 manuscript, §5, https://doi.org/10.5281/zenodo.25151812",
+      "tags": [
+        "zero-sum-theory",
+        "finite-fields"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "9e3a427331b01031ca227871bb030b6ab77dc334caa64ca3e4fd7f08db140b6b"
+    }
+  ]
+}

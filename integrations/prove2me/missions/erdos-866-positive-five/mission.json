@@ -1,0 +1,41 @@
+{
+  "name": "Five positive summands from the sharp cutoff 13",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePositiveFive.all_orders",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePositiveFive",
+      "title": "Five positive summands from the sharp cutoff 13 — definitions",
+      "file": "Definitions/Def_Prove2MePositiveFive.lean",
+      "natural_language_statement": "The Fibonacci count filters the positive integers through n for membership in the Fibonacci sequence, counting 1 only once. The five witnesses are distinct positive integers and every pair of different indices must have its sum in the given set.",
+      "source": "John Erlbacher, Conjecture C3, §9.3, https://github.com/demonstrandum-research/artifacts/blob/ec4b50507451094cd0e3710ceb9d9f1838aa58a0/problems/p4-erdos866/paper/draft-866.pdf",
+      "tags": [
+        "fibonacci-numbers",
+        "pair-sums"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ecef9d585adda7b25cd756ba258887170490414247dd8f9d34e97266f0812dcd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePositiveFive.all_orders",
+      "title": "Five positive summands from the sharp cutoff 13",
+      "file": "missions/erdos-866-positive-five/goal.lean",
+      "natural_language_statement": "For each n ≥ 13, every subset of {1,…,2n} with more than n+z(n) elements contains all pair sums of five distinct positive integers, where z(n) counts distinct positive Fibonacci numbers through n. The summands need not be in the subset and pair sums may coincide. [Original source](https://github.com/demonstrandum-research/artifacts/blob/ec4b50507451094cd0e3710ceb9d9f1838aa58a0/problems/p4-erdos866/paper/draft-866.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-866-positive-five/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-866-positive-five/review.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/Erdos866PositiveFive.lean)",
+      "source": "John Erlbacher, Conjecture C3, §9.3, https://github.com/demonstrandum-research/artifacts/blob/ec4b50507451094cd0e3710ceb9d9f1838aa58a0/problems/p4-erdos866/paper/draft-866.pdf",
+      "tags": [
+        "fibonacci-numbers",
+        "pair-sums"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2c25b070138c304486720c139387ce7992aa2c797671f2bbdfdbd4f0879b59c9"
+    }
+  ]
+}

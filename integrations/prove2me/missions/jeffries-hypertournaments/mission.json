@@ -1,0 +1,41 @@
+{
+  "name": "Polynomial-size dice realizing simultaneous hypertournament scores",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePolynomialHypertournaments.polynomial_scores",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePolynomialHypertournaments",
+      "title": "Polynomial-size dice realizing simultaneous hypertournament scores — definitions",
+      "file": "Definitions/Def_Prove2MePolynomialHypertournaments.lean",
+      "natural_language_statement": "Higher natural ranks are stronger and equal ranks tie. Each layer places one distinct label per die in its block of n labels, wins count assignments of one face per player giving a strict maximum, and the signed score counts lower ranks minus higher ranks.",
+      "source": "Joel Andrew Jeffries, Generalizations of Schütte’s property with applications to dice games, Conjecture 6.27, p. 94, https://hdl.handle.net/20.500.12876/Ewpa01Ov",
+      "tags": [
+        "hypertournaments",
+        "dice"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8bbf054572523578233415530836644fddb6a3bf2d1b1eaedf3427585bde5f91"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePolynomialHypertournaments.polynomial_scores",
+      "title": "Polynomial-size dice realizing simultaneous hypertournament scores",
+      "file": "missions/jeffries-hypertournaments/goal.lean",
+      "natural_language_statement": "For 2 ≤ r ≤ n, prescribe integer ranks, allowing ties, independently in every group of 2 to r players. There are fair dice with a common F = Oᵣ(nʳ) faces and distinct labels 1 through nF, one per die in each successive block of n labels. For each player in each group of size s, the number of winning rolls is Fˢ/s plus the number ranked below that player minus the number ranked above. [Original source](https://hdl.handle.net/20.500.12876/Ewpa01Ov) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-hypertournaments/proof.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jeffries-hypertournaments/review.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/JeffriesHypertournaments.lean)",
+      "source": "Joel Andrew Jeffries, Generalizations of Schütte’s property with applications to dice games, Conjecture 6.27, p. 94, https://hdl.handle.net/20.500.12876/Ewpa01Ov",
+      "tags": [
+        "hypertournaments",
+        "dice"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8ec4e58926557af96c858f1156519ae3aa5bdedee5dede8878b62df02dbfeff3"
+    }
+  ]
+}

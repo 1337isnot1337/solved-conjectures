@@ -1,0 +1,43 @@
+{
+  "name": "Ackelsberg–Richter density Freiman theorem with separate widths",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDensityFreiman.separate_widths",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDensityFreiman",
+      "title": "Ackelsberg–Richter density Freiman theorem with separate widths — definitions",
+      "file": "Definitions/Def_Prove2MeDensityFreiman.lean",
+      "natural_language_statement": "Prefix frequency counts positive integers through n and divides by n. The centered Bohr set tests each product of a frequency and a positive integer for distance at most its assigned tolerance from some integer.",
+      "source": "Ethan Ackelsberg and Florian K. Richter, Question 16.10, https://arxiv.org/pdf/2604.12864v1#page=114",
+      "tags": [
+        "additive-combinatorics",
+        "natural-density",
+        "bohr-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6739f269932a4870553e73103f6a32a365dee4c00a8d5e18d9e586845e6cf1a2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDensityFreiman.separate_widths",
+      "title": "Ackelsberg–Richter density Freiman theorem with separate widths",
+      "file": "missions/ackelsberg-richter-density-freiman/goal.lean",
+      "natural_language_statement": "For K ≥ 1 there are D and C depending only on K. If a set A of positive integers has natural density α > 0 and the lower density of A+A is at most Kα < 1, a centered Bohr set of at most D frequencies contains all of A and has natural density at most Cα. Each frequency has its own positive tolerance. [Original source](https://arxiv.org/pdf/2604.12864v1#page=114) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-freiman/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-freiman/REVIEW.md)",
+      "source": "Ethan Ackelsberg and Florian K. Richter, Question 16.10, https://arxiv.org/pdf/2604.12864v1#page=114",
+      "tags": [
+        "additive-combinatorics",
+        "natural-density",
+        "bohr-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "9cf8cf8d1de294b0896ac2b7c6f7f88e8b939380a17f918f8b976f9ddb5983e2"
+    }
+  ]
+}
