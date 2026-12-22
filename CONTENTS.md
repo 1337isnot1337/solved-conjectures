@@ -549,7 +549,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | At independence ratio 1/8192 a uniform random vertex subset retains the full independence number with probability tending to one. One counterexample to Conjectures 2.8, 2.9 and 5.1, with a regular version. Levine’s game remains open. | Partial | [Proof](results/afkk-random-induced-subgraphs/proof.md), [audit](results/afkk-random-induced-subgraphs/audit.md), [checks](results/afkk-random-induced-subgraphs/verify.py) · [Lean scope](results/afkk-random-induced-subgraphs/FORMALIZATION.md) |
+| [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | At independence ratio 1/8192 a uniform random vertex subset retains the full independence number with probability tending to one. One counterexample to Conjectures 2.8, 2.9 and 5.1, with a regular version. Levine’s game remains open. | Complete | [Proof](results/afkk-random-induced-subgraphs/proof.md), [audit](results/afkk-random-induced-subgraphs/audit.md), [checks](results/afkk-random-induced-subgraphs/verify.py) · [Lean scope](results/afkk-random-induced-subgraphs/FORMALIZATION.md) |
 
 ## Counting sumsets modulo a prime
 

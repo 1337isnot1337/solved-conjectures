@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean disproofs of Conjectures 2.8 and 5.1 of Alon, Friedgut, Kalai and Kindler
+
+A new Lean module completes the [formalization](results/afkk-random-induced-subgraphs/FORMALIZATION.md) with no assumed theorem. It disproves Conjecture 2.8 for the positively associated laws, for the strictly positively associated laws and for the binomial law alone. It disproves Conjecture 5.1, also with a cover in place of a partition. It proves the version for regular graphs of degree half their order. An earlier module disproved Conjecture 2.9. The new module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the counterexamples to Alexandersson’s graphical dist conjecture
 
 Lean modules now prove both parts of the [counterexample to Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/FORMALIZATION.md) with no assumed theorem. For every even $`r\ge2`$ a connected chordal graph of width two has a graphical dist polynomial with at least $`r`$ distinct nonreal zeros. The orientation count of the 71-vertex graph is proved in full, and its polynomial has exactly two nonreal zeros. Both had been verified only in part. The modules use only the standard axioms.

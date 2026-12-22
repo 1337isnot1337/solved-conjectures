@@ -2638,3 +2638,4 @@ import Conjectures.FerreiraSimonBetaPrime
 import Conjectures.CircularCompleteMinusEdgeIndex
 import Conjectures.CurgusMascioniExtremizer
 import Conjectures.GraphicalDistFamily
+import Conjectures.AFKKSamplingConsequences
