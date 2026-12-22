@@ -23,7 +23,7 @@ python3 verify.py
 
 Expected final status: `ALL_CONTINUOUS_INTERVAL_CHECKS_PASSED`.
 
-The complete proof, independent mathematical review, independent root replay, and independent current prior-resolution audit have passed. The priority audit found no prior resolution within its documented coverage. This is a proposed new proof, with essential computer assistance; it has not been formally verified or externally peer reviewed.
+The complete proof, independent mathematical review, independent root replay, and independent current prior-resolution audit have passed. The priority audit found no prior resolution within its documented coverage. The proof uses computer assistance and awaits external peer review. The shared Lean package does not cover the general theorem. The external proof below treats the normalized kernel.
 
 ## External Lean proof of the mission goal
 

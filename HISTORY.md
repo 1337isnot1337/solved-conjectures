@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Nine Lean proofs on the mission definitions
+
+[Jaaaayden](https://github.com/Jaaaayden) contributed [nine proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2799) written with Claude Opus 5.6. The [mission proof index](integrations/mission-proofs/README.md#proofs-checked-against-the-mission-definitions) links each proof to its precise statement. All 17 entries passed the type and axiom checks, a joint import and separate kernel replays. The shared Lean package and its verification badges are unchanged.
+
 ## 22 December 2026 — Lean proof of linear-size expanding sets for permutation groups
 
 Eighteen new Lean modules formalize the [linear-size expanding generating set theorems for arbitrary permutation groups](results/permutation-group-expanders/FORMALIZATION.md). `PermExpanders.perm_group_good_list` and `perm_group_linear_expander_set` construct $`O(n)`$-size good lists and inverse-closed sets with two-sided eigenvalue gap below $`(1+\sqrt{3/4})/2\lt19/20`$ for every subgroup of $`\mathop{\mathrm{Sym}}(n)`$, taking Kassabov’s grid-shift Kazhdan bound and Maróti’s primitive group classification as explicit `Prop` hypotheses while proving `gabberGalilBound_holds` (via `Conjectures.JalanMoshkovitzMargulis`), the cyclic-product constant-bias theorem and the $`\lfloor n/2\rfloor`$ generator lower bound unconditionally. `perm_group_prescribed_bias_set` and `perm_group_quarter_expander_set` obtain arbitrary fixed bias $`\epsilon\gt0`$ and the headline $`1/4`$ bound under three additional explicit `Prop` hypotheses (`GoldenThompsonIneq`, `FeitThompsonOddOrder` and `PrescribedWalkScaffold`). Polynomial-time bounds and explicit variable-$`\epsilon`$ asymptotics remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
