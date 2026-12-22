@@ -403,8 +403,8 @@ class Builder:
                 if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
                     raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
                 rank = int(match[1])
-                if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                    raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
+                if rank != len(entries) + 1:
+                    raise ValueError(f"Invalid README rank for {slug}: {rank}, expected {len(entries) + 1}")
                 if slug in seen:
                     raise ValueError(f"Duplicate README result row: {slug}")
                 seen.add(slug)

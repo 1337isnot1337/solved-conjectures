@@ -19,7 +19,7 @@ def cells(line: str) -> list[str]:
 
 
 def parse_results(readme: str) -> list[tuple[int, str, str]]:
-    """Return (competition rank, slug, emoji) in column-major order."""
+    """Return (rank, slug, emoji) in column-major order. Ranks run 1, 2, 3, ... with no ties."""
     _, heading, section = readme.partition("\n## Results\n")
     table = section.lstrip("\n").split("\n\n", 1)[0].splitlines()
     if (
@@ -43,8 +43,8 @@ def parse_results(readme: str) -> list[tuple[int, str, str]]:
             rank, slug = int(match[1]), match[2]
             if slug in seen:
                 raise ValueError(f"Duplicate README result: {slug}")
-            if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                raise ValueError(f"Invalid competition rank {rank} for {slug} at position {len(entries) + 1}")
+            if rank != len(entries) + 1:
+                raise ValueError(f"Invalid rank {rank} for {slug} at position {len(entries) + 1}; ties are not allowed")
             seen.add(slug)
             entries.append((rank, slug, status))
     return entries
