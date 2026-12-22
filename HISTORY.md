@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the minimum-overlap moment theorem
+
+New Lean modules prove the [window-moment theorem](results/erdos-36-minimum-overlap/FORMALIZATION.md) for the continuous minimum-overlap constant with no assumed hypotheses: the two-sided estimate, the $`n^{-2/3}`$ rate, the reconstruction and the two-prefix test. Kernel-checked integer computations exclude every reweighting of the 262 published profiles at cap 0.382. The value of the constant remains open. The modules use only the standard axioms.
+
 ## 21 December 2026 — Lean proof of edge transport in Conway’s 99-graph problem
 
 New Lean modules prove that in any strongly regular graph with parameters $`(99,14,1,2)`$ parallel moves across squares [connect all 1,386 ordered edges](results/conway-99-transport/FORMALIZATION.md). They also prove that the real matrices supported on edges and the diagonal and commuting with adjacency are the combinations of adjacency and the identity. The covers, ranks and binary incidence results are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.

@@ -16980,7 +16980,19 @@ run_cmd do
     `Erdos616LocalTransversals.transversalNumber_le,
     `ConwayNinetyNineTransport.edge_transport,
     `ConwayNinetyNineTransport.dart_transport,
-    `ConwayNinetyNineTransport.commuting_iff_mem_span]
+    `ConwayNinetyNineTransport.commuting_iff_mem_span,
+    `ErdosMinimumOverlapMoments.moment_sandwich,
+    `ErdosMinimumOverlapMoments.moment_rate,
+    `ErdosMinimumOverlapMoments.moment_rate_explicit,
+    `ErdosMinimumOverlapMoments.reconstruction_spec,
+    `ErdosMinimumOverlapMoments.secant_sandwich,
+    `ErdosMinimumOverlapMoments.central_overlap_bound,
+    `ErdosMinimumOverlapMoments.central_overlap_eq_of_native,
+    `ErdosMinimumOverlapMoments.two_prefix_test,
+    `ErdosMinimumOverlapMoments.published_mixture_moment_gt,
+    `ErdosMinimumOverlapMoments.published_mixture_gram_ne,
+    `ErdosMinimumOverlapMoments.published_example_cap,
+    `ErdosMinimumOverlapMoments.published_example_gram_ne]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
