@@ -30,10 +30,12 @@ Suppose we know which pairs have unit distance. Three known neighbours determine
 
 The order of recovery also controls the algebra needed. Arbitrarily close to each extremal configuration there are configurations with the same unit pairs and all coordinates in **one number field** of degree at most $\exp(O(n^2/F(n)))$. This bound is subexponential in $n$. The argument gives the sharper error $n+g(n)-F(n)=O(n^2/F(n))$ for the integral as well.
 
+For a [smaller set of anchors](TREES.md), put $A=n(n-1)/F(n)$ and $L=F(m)/m$ for $m=\lfloor n^{1/3}\rfloor$ and large $n$. The improved upper bound is $O(A/\sqrt L)$ both for the number of known points needed and for the error in the integral estimate. To obtain the improvement, grow many small ternary trees of unit edges and control how their leaves overlap. Each vertex needs just three known neighbours for reconstruction, even in configurations containing many four-cycles.
+
 ## Scope and checks
 
 The growth of the integral exponent as a function of $n$ is still unknown. These results leave the classical gap between upper and lower growth bounds open. We make no claim that the formulas settle the intended estimation problem.
 
-OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py) and [anchor checks](verify_anchors.py) on small examples.
+OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py), [anchor checks](verify_anchors.py) and [overlap checks](verify_trees.py) on small examples.
 
 If you use these formulas, please cite OpenAI Codex and Cinna Davis, [the result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-unit-distance-moments) and [the project](https://itsdavis.com/).

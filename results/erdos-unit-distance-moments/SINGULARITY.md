@@ -32,7 +32,7 @@ In particular, for an absolute $c>0$,
 
 Thus the exponent loses $n+o(n)$ from the count. This determines the leading term of the loss even though we do not know the leading term of the count as an elementary function of $n$.
 
-[Theorem 4](ANCHORS.md) improves the error to $O(n^2/F(n))$ by choosing an order in two-round stages. It reuses the integration argument below.
+[Theorem 4](ANCHORS.md) improves the error to $O(n^2/F(n))$ by choosing an order in two-round stages. It reuses the integration argument below. [Theorem 5](TREES.md) then improves the error to $o(n^2/F(n))$.
 
 ## Why two contacts save one power
 

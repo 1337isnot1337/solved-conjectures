@@ -16,6 +16,8 @@ Three distinct points on a circle determine its centre by rational operations on
 
 In particular, every extremal graph has a realisation in degree $\exp(O(n^2/F))$. This is subexponential in $n$ since $F/n$ tends to infinity by the [subset-sum construction](MOMENTS.md#a-scale-using-one-fixed-interaction). At any size with $F\ge n^{1+\alpha}$ the anchor count, the logarithm of the degree bound and the error in part 3 are all $O(n^{1-\alpha})$ for extremal graphs. No uniform power improvement to either known extremal bound is claimed here.
 
+[Theorem 5](TREES.md) improves these estimates by allowing more activation rounds and controlling the overlap of the resulting trees.
+
 ## A two-round argument
 
 Call a vertex active as soon as its position is known. A round activates every vertex with at least three neighbours active before that round. We may also choose some vertices as anchors at the start of a stage. An anchor is immediately active. Two different vertices have at most two common neighbours, since two distinct unit circles meet in at most two points.
