@@ -18,6 +18,7 @@ The [owner's standing instructions](https://github.com/1337isnot1337/solved-conj
 
 - Run all computational work remotely on homelab, including searches, experiments, builds, tests, proof checks and Lean runs. Use the laptop only for coordination and remote control. If homelab is unavailable, report and resolve the blocker before resuming computation.
 - After solving a problem, complete its verification, publication and handoff under the rules below. Then choose a distinct open problem, check existing claims and continue. Repeat indefinitely.
+- Give every result in the README Results table its own definitive rank, numbered 1 to N with no ties. This is a permanent owner rule from 22 December 2026. When adding a result, choose its exact place, renumber every result below it and give the reason in the pull request. If two results are hard to compare, decide which ranks higher. Never share a rank, leave a placement open or change the checker to allow ties. The **README order** paragraph below says how to settle close calls.
 
 # Required publication and issue reconciliation
 
