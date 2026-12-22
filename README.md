@@ -27,15 +27,15 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **10.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ |
 | **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **10.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ |
 | **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **10.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
-| **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ |
-| **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ |
+| **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
+| **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ |
 | **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ |
 | **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ |
 | **5.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **10.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |
 | **10.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **10.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
 | **10.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **10.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
-| **10.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ⬜ | **10.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ |
-| **10.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ⬜ | **10.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ |
+| **10.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ✅ | **10.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ |
+| **10.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ✅ | **10.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ |
 | **10.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **10.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ |
 | **10.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **10.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ⬜ |
 | **10.** [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | ✅ | **10.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | 🟡 |
@@ -51,10 +51,10 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **10.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ | **10.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
 | **10.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **10.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ⬜ |
 | **10.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **10.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ |
-| **10.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **10.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ |
+| **10.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **10.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ |
 | **10.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **10.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ |
 | **10.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **10.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 |
-| **10.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **10.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ⬜ |
+| **10.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **10.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ |
 
 <details>
 <summary><strong>More ranked results</strong></summary>
