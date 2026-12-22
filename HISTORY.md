@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the rank-1,673 disproof of Volkmann’s formula
+
+A new Lean module proves this project’s [disproof of Volkmann’s small Davenport formula](results/extraspecial-davenport/FORMALIZATION.md) at rank 1,673 and the lower bound $`4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$. The kernel checks the finite certificate. The exact value takes Volkmann’s upper bound as an explicit hypothesis, so the entry’s Lean status is partial. Volkmann independently disproved the formula, later at rank 31. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of two orientation bounds for high-chromatic graphs
 
 A new Lean module proves [two bounds on Erdős problem 761](results/erdos-761-orientations/FORMALIZATION.md) with no assumed theorem: the sublogarithmic order bound for every fixed number of acyclic colours, and the near-linear bound for graphs defined by equalities between coordinates. The limitation construction is not formalized, so the entry’s Lean status is partial. The Erdős–Neumann-Lara conjecture remains open. The module uses only the standard axioms.

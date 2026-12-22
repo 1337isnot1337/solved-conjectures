@@ -33,4 +33,6 @@ python3 results/extraspecial-davenport/check.py --emit > group-rows.txt
 
 The second command writes one group element per line. In each row the first four digits are the symplectic vector, the next 1,673 are the radical coordinates and the final digit is the height. Repeated rows represent separate occurrences.
 
-See the [source record and self-audit](REVIEW.md) and [issue 1573](https://github.com/1337isnot1337/solved-conjectures/issues/1573). This project’s proofs have had no independent mathematical review or Lean verification.
+See the [source record and self-audit](REVIEW.md) and [issue 1573](https://github.com/1337isnot1337/solved-conjectures/issues/1573). This project’s proofs have had no independent mathematical review.
+
+**Lean status:** partial. [`ExtraspecialDavenport.lean`](../../lean/Conjectures/ExtraspecialDavenport.lean) proves the disproof at rank 1,673 and the lower bound $`4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$, with only the standard axioms. The kernel checks the finite certificate. The exact value takes Volkmann’s upper bound as an explicit hypothesis. The realization theorem and the rank-31 lists are not formalized. See the [formalization scope](FORMALIZATION.md).

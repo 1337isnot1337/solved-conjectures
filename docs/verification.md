@@ -741,7 +741,7 @@ Run from the repository root with Python 3.12 or later.
 python3 results/extraspecial-davenport/check.py
 ```
 
-The [verifier](../results/extraspecial-davenport/check.py) reads [1,646 equations](../results/extraspecial-davenport/equations.txt), enumerates their 3,738 nonempty Boolean solutions and checks the orders of the forced noncentral terms. Add `--emit` to print all 3,357 group elements. See the [finite proof](../results/extraspecial-davenport/PROOF.md), [written realization argument](../results/extraspecial-davenport/REALIZATION.md) and [self-audit](../results/extraspecial-davenport/REVIEW.md).
+The Lean module [`ExtraspecialDavenport.lean`](../lean/Conjectures/ExtraspecialDavenport.lean) proves the disproof of Volkmann’s formula and the lower bound, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/extraspecial-davenport/FORMALIZATION.md). The [verifier](../results/extraspecial-davenport/check.py) reads [1,646 equations](../results/extraspecial-davenport/equations.txt), enumerates their 3,738 nonempty Boolean solutions and checks the orders of the forced noncentral terms. Add `--emit` to print all 3,357 group elements. See the [finite proof](../results/extraspecial-davenport/PROOF.md), [written realization argument](../results/extraspecial-davenport/REALIZATION.md) and [self-audit](../results/extraspecial-davenport/REVIEW.md).
 
 ## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))
 
