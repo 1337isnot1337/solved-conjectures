@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the Horňák–Woźniak conjectures
+
+A new Lean module proves [both conjectures of Horňák and Woźniak](results/hornak-wozniak/FORMALIZATION.md) with no assumed theorem: admissible tripods, and admissible four-arm trees with a one-edge arm whose tripod is admissible, are arbitrarily vertex decomposable. It also proves the existence theorem for every prescribed shortest arm. The earlier modules left open the case where every part is small and the four-arm case. The new one replaces the quoted reduction by a proved one. It uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the concentration estimate for Erdős’s square-modulus question
 
 A new Lean module proves [Theorem 2 and Corollaries 3 and 4](results/erdos-676-square-density/FORMALIZATION.md) with no assumed theorem. They are the uniform bound for the number of hitting bases of a random integer, the strong law for a random profinite integer, and the count of one-sided approximations with square denominators for almost every real number. Theorem 1 was formalized earlier, so all numbered results of the written proof are now covered. The module uses only the standard axioms.

@@ -17774,7 +17774,24 @@ run_cmd do
     `Erdos676Concentration.erdos676_strong_law_profinite,
     `Erdos676Concentration.rational_maximal,
     `Erdos676Concentration.real_maximal,
-    `Erdos676Concentration.erdos676_metric]
+    `Erdos676Concentration.erdos676_metric,
+    `HornakWozniakAVD.admissible_tripods,
+    `HornakWozniakAVD.admissible_four_arms,
+    `HornakWozniakAVD.avd_trees_with_prescribed_arm,
+    `HornakWozniakAVD.avd_tripod_of_threeTests,
+    `HornakWozniakAVD.avd_four_arms_of_threeTests,
+    `HornakWozniakAVD.pack_of_tests,
+    `HornakWozniakAVD.Pack.balance,
+    `HornakWozniakAVD.Pack.balance_large,
+    `HornakWozniakAVD.two_bins,
+    `HornakWozniakAVD.regular_base,
+    `HornakWozniakAVD.exceptional_base,
+    `HornakWozniakAVD.large_pack,
+    `HornakWozniakAVD.terminal_pack,
+    `HornakWozniakAVD.threeTests_of_admissible,
+    `HornakWozniakAVD.tree_eq_graph,
+    `HornakWozniakAVD.avd_of_partitionable,
+    `HornakWozniakAVD.existence_tests]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
