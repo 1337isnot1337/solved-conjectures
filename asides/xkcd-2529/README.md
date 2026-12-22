@@ -1,8 +1,8 @@
 # Marbles on a self-avoiding walk
 
-In the middle puzzle of [Randall Munroe’s xkcd 2529](https://xkcd.com/2529/), three of the four marbles in the drawing lie on one line. How often does that happen? Of the 17,245,332 walks of length 16, exactly 5,333,360 put three marbles on the best line. Another 240,500 put all four on it.
+In the middle puzzle of [Randall Munroe’s xkcd 2529](https://xkcd.com/2529/), three of the four marbles in the drawing lie on one line. How often does that happen if we stop at the fourth marble? Of the 17,245,332 walks of length 16, exactly 5,333,360 put three marbles on the best line. Another 240,500 put all four on it.
 
-This is an unranked aside. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2573) records the interpretation and earlier simulations.
+This is an unranked aside. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2573) records the interpretation and earlier simulations. The [mathematical review](REVIEW.md) checks the drawing, probability law and bounds.
 
 ## Which walks count?
 
@@ -18,7 +18,7 @@ For $`N=K=4`$, the full distribution is
 | 3 | 5,333,360 |
 | 4 | 240,500 |
 
-The weighted sum is 40,305,024. Dividing by 17,245,332 gives an expected maximum of $`1{,}119{,}584/479{,}037`$, about 2.3372. The [illustration proof](../../lean/Conjectures/Asides/Xkcd2529Illustration.lean) also checks the path shown in the puzzle.
+The weighted sum is 40,305,024. Dividing by 17,245,332 gives an expected maximum of $`1{,}119{,}584/479{,}037`$, about 2.3372. The [illustration proof](../../lean/Conjectures/Asides/Xkcd2529Illustration.lean) checks the first 16 steps in the drawing. The path continues past the fourth mark.
 
 ## An exact calculation for any spacing
 
@@ -39,11 +39,11 @@ The [walk definition](../../lean/Conjectures/Asides/Xkcd2529Walk.lean), [line te
 
 With the spacing fixed, the [expected maximum grows at least logarithmically](../../lean/Conjectures/Asides/Xkcd2529Log.lean) in the number of marbles. Its [expected share of all the marbles tends to zero](../../lean/Conjectures/Asides/Xkcd2529Means.lean), uniformly over positive spacings. For any fixed positive fraction, the [probability of reaching that fraction](../../lean/Conjectures/Asides/Xkcd2529Uniform.lean) is at most $`e^{-cK}`$ for some $`c>0`$ and all sufficiently large $`K`$, independently of the spacing.
 
-The sharp growth rate remains open here. A [separate quantitative estimate](../../lean/Conjectures/Asides/Xkcd2529Conditional.lean) assumes both `CountInput` and `SpreadInput`. The [moment approximation](../../lean/Conjectures/Asides/Xkcd2529Queries.lean) bounds error and query counts. It gives no bit-operation bound.
+For a fixed number of marks of at least two, the [mean tends to two](../../lean/Conjectures/Asides/Xkcd2529Means.lean) as the spacing increases. The sharp growth rate at fixed spacing remains open here. A [separate quantitative estimate](../../lean/Conjectures/Asides/Xkcd2529Conditional.lean) assumes both `CountInput` and `SpreadInput`. The [moment approximation](../../lean/Conjectures/Asides/Xkcd2529Queries.lean) bounds error and query counts. It gives no bit-operation bound.
 
 ## Reproduce the counts
 
-[exact.csv](exact.csv) contains all 66 pairs with a walk length of at most 20. The Python checker joins two half-walks. The C++ program enumerates walks directly. Their time and memory requirements grow quickly.
+[exact.csv](exact.csv) contains all 66 pairs with a walk length of at most 20. The Python checker joins two half-walks. The C++ program enumerates walks directly. A second [four-mark check](four.cpp) tests all triples without symmetry reduction. Their time and memory requirements grow quickly.
 
 Run these commands from this folder with Python 3, a C++17 compiler and Boost headers. Keep Python assertions enabled.
 
@@ -55,13 +55,17 @@ python3 -B check.py
 g++ -std=c++17 -O3 marbles.cpp -o marbles
 python3 -B table.py ./marbles 20 > regenerated.csv
 cmp exact.csv regenerated.csv
+g++ -std=c++17 -O3 four.cpp -o four
+./four
 ```
 
 ## Check the proof files
 
 The [December 16 source](https://github.com/1337isnot1337/solved-conjectures/tree/05576aa6fbf4bdafd77b30b4e00cf385d2bd467c/lean/Conjectures/Asides) passed a Lean 4.35.0 build and stock-kernel replay for [this target](../../lean/Conjectures/Asides/Xkcd2529.lean). The audit covered 178 project modules and 3,799 declarations, including 549 private declarations and 2,759 theorems. It required 157 named endpoints. The permitted axioms were `propext`, `Classical.choice` and `Quot.sound`. The [original receipt](https://github.com/1337isnot1337/solved-conjectures/issues/2573#issuecomment-7784748766) has SHA-256 `242e9112d4bcb194f2b74d90e7cbcead91fdf1c9429d3a599dd2cec47827d029`. These checks cover this target’s imports only.
 
-Run `python3 -B verify.py` to compare the 178 source files, Lean configuration, manifest and three checking scripts with that record. This step only compares hashes. For a fresh build with Elan installed, run the following from this folder. It checks the full import closure and explicitly requires the nine named results listed in [verify.py](verify.py).
+Run `python3 -B verify.py` to check the 178 source files, Lean configuration, manifest and three checking scripts. It also checks the import closure, all [157 required names](endpoints.txt) and the generated Lean audit. The checker recognizes both the December 16 inputs and the [later audit parser](https://github.com/1337isnot1337/solved-conjectures/commit/45447dd21b85e0378197e51d23c2eacc1f73c767). That change permits names with trailing primes. Both versions must generate exactly the same audit for this target.
+
+This first step runs no Lean code. To rebuild, audit and replay the complete import closure with Elan installed, run the following from this folder.
 
 ```sh
 (cd ../../lean && lake exe cache get)
