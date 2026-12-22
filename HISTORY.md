@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Sagan–Wilson’s plactic centralizer conjecture
+
+A new Lean module proves [both clauses of the conjecture](results/sagan-wilson-plactic/FORMALIZATION.md) with no assumed theorem. Let $`u`$ be a word on the positive integers with largest letter $`m`$. The words that commute with $`u^k`$ in the plactic monoid are the same for all $`k\ge m(m+1)/2+2`$, and they are the words that commute with some positive power of $`u`$. The module also proves the facts about Johnson and Kambites’s tropical representation that the written proof cites. It uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the two-representation construction for Erdős 158
 
 New Lean modules prove the [main partial results on Erdős problem 158](results/erdos-158-two-representations/FORMALIZATION.md) with no assumed theorem. One infinite set of positive integers has at most two representations of every integer and counting function between $`x^{\sqrt6-2}\exp(-C\sqrt{\log x})`$ and $`x^{\sqrt6-2}`$ for all large $`x`$. The digit restriction on a counterexample at square-root density is also proved. The box estimate in several coordinates is not formalized, so the entry’s Lean status is partial. The square-root question remains open. The modules use only the standard axioms.
