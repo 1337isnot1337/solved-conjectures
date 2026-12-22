@@ -9532,6 +9532,35 @@ modules=(
   Conjectures.JalanMoshkovitzRegisters
   Conjectures.JalanMoshkovitzAmplification
   Conjectures.JalanMoshkovitzAbelianBias
+  Conjectures.RainbowSevenCycleDefs
+  Conjectures.RainbowSevenCycleCombinatorics
+  Conjectures.RainbowSevenCycleSpectralLimit
+  Conjectures.RainbowSevenCycleCleaning
+  Conjectures.RainbowSevenCycleJointClique
+  Conjectures.RainbowSevenCycleWalkClocks
+  Conjectures.RainbowSevenCycleWalkCore
+  Conjectures.RainbowSevenCycleCutVertex
+  Conjectures.RainbowSevenCycleFiveClique
+  Conjectures.RainbowSevenCycleDensity
+  Conjectures.RainbowSevenCycleStabHelpers
+  Conjectures.RainbowSevenCycleStabBipFam
+  Conjectures.RainbowSevenCycleBipartite
+  Conjectures.RainbowSevenCycleStabVar
+  Conjectures.RainbowSevenCycleQualStab
+  Conjectures.RainbowSevenCycleStabCorePaths
+  Conjectures.RainbowSevenCycleStabPaths
+  Conjectures.RainbowSevenCycleStabCharge
+  Conjectures.RainbowSevenCycleStabCore
+  Conjectures.RainbowSevenCycleLinearStab
+  Conjectures.RainbowSevenCycleExactHelpers
+  Conjectures.RainbowSevenCycleExactSetup
+  Conjectures.RainbowSevenCycleExactLabel
+  Conjectures.RainbowSevenCycleExactRemoval
+  Conjectures.RainbowSevenCycleExactBoundAux
+  Conjectures.RainbowSevenCycleExactBoundParts
+  Conjectures.RainbowSevenCycleExactBound
+  Conjectures.RainbowSevenCycleExactCrossing
+  Conjectures.RainbowSevenCycle
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
