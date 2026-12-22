@@ -2630,3 +2630,4 @@ import Conjectures.JeffriesHypertournamentsPolynomial
 import Conjectures.BeterminColdSpots
 import Conjectures.LeQiuExactRatio
 import Conjectures.CosimpleZonotopeFamily
+import Conjectures.KovalevHardyDuality

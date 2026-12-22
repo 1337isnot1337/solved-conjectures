@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Complete Lean proof of the Kovalev disproof
+
+A new Lean module completes the [disproof of Kovalev’s Conjecture 6.1](results/kovalev-hardy-duality/FORMALIZATION.md). In every matrix order at least 500001, and in fact at least 1001, a positive diagonal matrix violates the lower of the two conjectured inequalities. The norms are averages over the uniform measure on the sphere, and the dual norm ranges over all real matrices. The Lean proof uses a different family of matrices from the written one, which avoids the Bessel-function estimates. It uses only the standard axioms and no assumed theorem. The upper inequality is not decided.
+
 ## 22 December 2026 — Lean proof of cosimple zonotope examples of every excess
 
 A new Lean module proves the general part of the [answer to Question 1.17 of Blanco, Criado and Santos](results/cosimple-zonotope-containment/FORMALIZATION.md). For every $k\ge2$ there are cosimple lattice zonotopes with $d+k$ generators in arbitrarily large dimensions $d$ that contain no strong lonely runner zonotope of dimension $d$, even after translation. Every spanning cosimple list of nonzero lattice vectors whose zonotope has a translate inside consists of the original generators up to signs and order. The 36-dimensional example was proved earlier. The module uses only the standard axioms and no assumed theorem.

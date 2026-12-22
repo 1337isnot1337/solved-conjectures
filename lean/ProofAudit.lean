@@ -17669,7 +17669,19 @@ run_cmd do
     `CosimpleZonotopeFamily.U_reduced,
     `CosimpleZonotopeFamily.zonotope_eq_translate,
     `CosimpleZonotopeFamily.strongLonelyRunner_cosimple,
-    `CosimpleZonotopeFamily.definitions_agree]
+    `CosimpleZonotopeFamily.definitions_agree,
+    `KovalevHardyDuality.uniform_diagonal_violation,
+    `KovalevHardyDuality.uniform_diagonal_violation_sphere,
+    `KovalevHardyDuality.diagonal_violation,
+    `KovalevHardyDuality.diagonal_violation_sphere,
+    `KovalevHardyDuality.conjecture_false,
+    `KovalevHardyDuality.sphereHardy_eq,
+    `KovalevHardyDuality.sphereDual_eq,
+    `KovalevHardyDuality.isLUB_dualHone,
+    `KovalevHardyDuality.isLUB_sphereDual,
+    `KovalevHardyDuality.integral_radius_mul_unit,
+    `KovalevHardyDuality.le_intB,
+    `KovalevHardyDuality.one_le_intA_intB]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
