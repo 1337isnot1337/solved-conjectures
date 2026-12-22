@@ -1,5 +1,7 @@
 # Lehmer’s Mahler measure conjecture
 
+For algebraic units of small positive logarithmic Mahler measure, the [count of integer cube pairs in a prime-period ideal](counting-integer-cube-pairs-in-a-prime-period-ideal.md) gives the collision exponent to any fixed order for almost all primes in the specified window. A uniform positive lower bound for that exponent would imply Lehmer’s conjecture. The estimate leaves this lower bound open.
+
 Averaging Fourier errors over nearby powers extends the integral-point theorem to all totally real trace signatures. For a bounded-measure unit primitive on its norm-one line, a different dominated integral output must have degree at least $`\gg_V n^{1/3}/\log^{28}(3n)`$ over the trace field. An estimate depending on the largest conjugate radius applies on the native order even for a nonprimitive power. [Averaged strict records and the first small nonzero trace](averaged-primitive-trace-records-in-totally-real-trace-fields.md).
 
 For a Salem number of trace degree $`n`$ there is a power whose conjugates give a rigid convex hull when the measure is small. In the native field its only integral point is that power trace. More generally, a different dominated algebraic integer must generate an extension of degree $`d`$ over the native trace field with $`M d^{3/2}\gg\sqrt n/\log^{45}(3n)`$. The proof gives the sharp archimedean cost of averaging the expanding conjugate. [The convex hull, output field and denominator](one-salem-trace-power-forces-a-large-output-degree-or-denominator.md).
