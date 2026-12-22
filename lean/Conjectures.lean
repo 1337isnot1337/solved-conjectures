@@ -2543,3 +2543,4 @@ import Conjectures.ErdosMinimumOverlapMoments.PublishedMixtures
 import Conjectures.Erdos554OddCycleRatios
 import Conjectures.SimonTricomiWronskian
 import Conjectures.TuranGrowingFacets
+import Conjectures.Erdos1192QuadraticEnergy

@@ -1653,7 +1653,7 @@ The Lean module [`FranklFurediZeroTwo.lean`](../lean/Conjectures/FranklFurediZer
 
 Run `python3 results/erdos-1192-quadratic-energy/check_signed.py` to compare quotient-ring enumeration and interpolation and to check the shared branch equation in three binary fields. The [signed translates audit](../results/erdos-1192-quadratic-energy/SIGNED-REVIEW.md) gives the optional C++ command for larger counts. The limiting densities follow from the written proof.
 
-Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare six moment counts with split-form enumeration, exhaust signed affine frames in a small plane, and check the average energy of a family of cubic graphs. These are checks of the [partial theorem](../results/erdos-1192-quadratic-energy/PROOF.md). They do not test eventual coverage.
+The Lean module [`Erdos1192QuadraticEnergy.lean`](../lean/Conjectures/Erdos1192QuadraticEnergy.lean) and its submodules prove the graph theorem. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1192-quadratic-energy/FORMALIZATION.md). Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare six moment counts with split-form enumeration, exhaust signed affine frames in a small plane, and check the average energy of a family of cubic graphs. These are checks of the [partial theorem](../results/erdos-1192-quadratic-energy/PROOF.md). They do not test eventual coverage.
 
 ## Szymanski’s hypercube routing conjecture
 

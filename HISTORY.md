@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the polynomial graph energy theorem
+
+New Lean modules prove the [graph theorem for Erdős problem 1192](results/erdos-1192-quadratic-energy/FORMALIZATION.md) with no assumed theorem: the energy lower bound near quadratic images, matching polynomial graphs at every number of nonquadratic coordinates, and the cubic refinement. The signed translates theorem is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the growing-facets Turán density
 
 A new Lean module proves that any $`k`$ facets on $`r+1`$ vertices ([scope](results/turan-growing-facets/FORMALIZATION.md)) have Turán density asymptotic to $`k/r`$ as $`k`$ grows, uniformly for $`k\le r+1`$ and with relative error $`O(k^{-1/10})`$. It assumes no theorem: a direct construction covers the range where the written proof cites Pikhurko, Yang and Zhu. The corollary on prime multiples is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

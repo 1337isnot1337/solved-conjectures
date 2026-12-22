@@ -116,4 +116,4 @@ Encode vectors as integers in base $p$ with digits in $`[0,p-1]`$. For any fixed
 
 ## Checks and limits
 
-[check_algebra.py](check_algebra.py) counts the two-moment fibers on small fields, checks the row-space count independently, checks frame recovery, and exhausts a small family to test the averaging formula. The numerical checks do not establish an asymptotic estimate. This is a self-checked partial result with no Lean verification or independent review.
+[check_algebra.py](check_algebra.py) counts the two-moment fibers on small fields, checks the row-space count independently, checks frame recovery, and exhausts a small family to test the averaging formula. The numerical checks do not establish an asymptotic estimate. This is a self-checked partial result with no independent review. The theorem has a [Lean proof](FORMALIZATION.md).
