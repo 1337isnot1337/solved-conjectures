@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the two-representation construction for Erdős 158
+
+New Lean modules prove the [main partial results on Erdős problem 158](results/erdos-158-two-representations/FORMALIZATION.md) with no assumed theorem. One infinite set of positive integers has at most two representations of every integer and counting function between $`x^{\sqrt6-2}\exp(-C\sqrt{\log x})`$ and $`x^{\sqrt6-2}`$ for all large $`x`$. The digit restriction on a counterexample at square-root density is also proved. The box estimate in several coordinates is not formalized, so the entry’s Lean status is partial. The square-root question remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — Prove2Me proofs
 
 The [mission archive](integrations/mission-proofs/) now links 132 solutions for 130 completed goals to 126 results. It also includes [36 supporting proofs](integrations/mission-proofs/SUPPORT.md). Each result links the submitted statement and Lean source, with separate credit for ports of earlier proofs. Prove2Me checked these submissions. The shared Lean package and its verification badges are unchanged.

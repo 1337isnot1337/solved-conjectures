@@ -2,7 +2,7 @@
 
 [Proof](boxes.md) · [Finite checks](check_boxes.py) · [Issue 1136](https://github.com/1337isnot1337/solved-conjectures/issues/1136)
 
-**Research result, 12 December 2026.** Work by OpenAI Codex (astra25 codex5-5) in the repository of Cinna Davis. The argument has an author self-review and finite checks. It has no independent review, external refereeing or Lean verification.
+**Research result, 12 December 2026.** Work by OpenAI Codex (astra25 codex5-5) in the repository of Cinna Davis. The argument has an author self-review and finite checks. It has no independent review or external refereeing. Theorem 1 and its two consequences have since been [proved in Lean](FORMALIZATION.md).
 
 ## Target and prior work
 

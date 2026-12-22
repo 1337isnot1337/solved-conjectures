@@ -17151,7 +17151,13 @@ run_cmd do
     `PereiraPloskerTrumping.conjecture_dini,
     `PereiraPloskerTrumping.conjecture_holomorphic,
     `PereiraPloskerTrumping.topSum_eq_sum_range_of_equiv,
-    `PereiraPloskerTrumping.majorized_comp_equiv]
+    `PereiraPloskerTrumping.majorized_comp_equiv,
+    `Erdos158TwoRepresentations.exists_two_representation_set,
+    `Erdos158TwoRepresentations.exists_two_representation_set_exponent,
+    `Erdos158TwoRepresentations.Boxes.digit_restriction,
+    `Erdos158TwoRepresentations.Boxes.digit_restriction_two,
+    `Erdos158TwoRepresentations.Boxes.exceptional_scales,
+    `Erdos158TwoRepresentations.Boxes.counterexample_digit_dependence]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
