@@ -55,6 +55,12 @@ import Conjectures.SimplexCoverReflect
 import Conjectures.SimplexCoverRepeat
 import Conjectures.SimplexCoverSigns
 import Conjectures.SimplexCoverSupport
+import Conjectures.YanPengCells
 import Conjectures.YanPengLinearPerfection
+import Conjectures.YanPengOptimum
+import Conjectures.YanPengQuadratic
+import Conjectures.YanPengSteiner
+import Conjectures.YanPengTuran
+import Conjectures.YanPengVariation
 
 /-! Intermediate estimates for the discrete problems listed in the candidate README. -/

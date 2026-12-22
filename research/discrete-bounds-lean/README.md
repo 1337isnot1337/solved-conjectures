@@ -62,8 +62,22 @@ If the normalized deficit converges, the limit is at least $`67/130`$. Existence
 ## Density bounds
 
 * [Density Folkman numbers](Conjectures/FolkmanDensity.lean) converts a uniform bound on hitting maximum independent sets into a graph on at most $`B r^3 k (\log(2k))^B`$ vertices. The hypothesis `UniformHittingSpec` is the missing input to that result. The file also proves the vertex lower bound and estimates for balanced clique blow-ups and the relay construction. See [the hitting-set problem](https://github.com/1337isnot1337/solved-conjectures/issues/1631).
-* [Linear hypergraphs](Conjectures/YanPengLinearPerfection.lean) proves the clique lower bound in [Yan and Peng's question](https://github.com/1337isnot1337/solved-conjectures/issues/1648). For a pair-covering family the exact Lagrangian density would also give the bound for the normalized edge count $`r! |E| / n^r`$, attained on balanced multipartite examples. The Lagrangian upper bound remains a hypothesis.
+* [Linear hypergraphs](Conjectures/YanPengLinearPerfection.lean) proves the clique lower bound in [Yan and Peng's question](https://github.com/1337isnot1337/solved-conjectures/issues/1648). The upper bound remains open in this formalization.
 * [Slow bases](Conjectures/RuzsaSlowBases.lean) combines finite stages given support and representation estimates. It also proves carry determination, counts roots of a two-parabola equation and splits an exponential moment. Constructing the stages at the [proposed rate](https://github.com/1337isnot1337/solved-conjectures/issues/1533) remains open in Lean.
+
+### Linear hypergraphs and Steiner systems
+
+Suppose every pair in a family on $`t\ge 2`$ vertices belongs to an edge, and assume the Lagrangian density equals $`(t-1)_r/(t-1)^r`$. Then the [ordinary Turán density](Conjectures/YanPengTuran.lean) has the same value. On $n$ vertices the lower bound uses $`t-1`$ equal parts of size $`\lfloor n/(t-1)\rfloor`$ and allows extra vertices. The proof takes the limit of the edge count divided by $`\binom nr`$. The [Steiner case](Conjectures/YanPengSteiner.lean) includes exact counts for vertex degrees and the number of edges.
+
+The [pair links](Conjectures/YanPengCells.lean) give the edge probability with two draws fixed. Let $x$ be a positive maximizing probability vector, $P$ the edge probability and $c$ any real vector. The [variation argument](Conjectures/YanPengVariation.lean) compares the polynomial at $`x+zc`$ with
+
+```math
+ P\left(1+z\sum_i c_i\right)^r.
+```
+
+After normalization the comparison has a local maximum at zero. Differentiating twice proves that the matrix with entries $`1-h(u,v)`$ is positive semidefinite, where $h$ is the pair link. Consequently [the square root of the pair link obeys the triangle inequality](Conjectures/YanPengOptimum.lean) on the support. The proof also yields the missing-mass identity in [the cell argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yan-peng-linear-perfection/CELLS.md).
+
+The [quadratic-range estimates](Conjectures/YanPengQuadratic.lean) bound the number of vertices removed in the pruning step, partition edges by disjoint traces and sum bounds over dyadic levels. These checks leave the embedding argument and the Lagrangian upper bound unproved in Lean.
 
 ### Maximum independent sets
 
