@@ -1,9 +1,9 @@
-# The signed correction when deleting a root edge
+# Root messages on high-girth regular graphs
 
 This is a partial Lean formalization for [the Tutte growth problem](https://github.com/1337isnot1337/solved-conjectures/issues/1937).
 It covers finite identities and estimates used in the
 [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-cluster-regular/signed.md).
-The limit on high-girth regular graphs and the boundary cases remain open in Lean.
+The pressure limit and the full Tutte growth result remain open in Lean.
 
 ## One edge at a time
 
@@ -91,9 +91,7 @@ have to become positive again. The inequality rules this out.
 
 [Iteration.lean](Conjectures/TutteGrowth/Iteration.lean) bounds every such iteration
 by the ones started at zero and one. The two bounds are monotone and converge to
-fixed points, hence to the same value. This is the scalar part of the argument.
-To use it for regular graphs one still needs to control the errors and the
-possibly different messages from the children.
+fixed points, hence to the same value.
 
 At $`z=1`$ uniqueness can fail. [Field.lean](Conjectures/TutteGrowth/Field.lean)
 proves that the least fixed point tends to the least endpoint fixed point as the
@@ -101,6 +99,41 @@ field increases to one. Each finite lower iterate is continuous there. Taking
 their supremum gives the lower bound, and monotonicity in the field gives the upper
 bound. When $`-1-w<c<-1`$ and $`k\ge 2`$, the least fixed point $`r`$ stays below
 $`-1/c`$ even at the endpoint. In particular $`1+cz f(r)^{k+1}>0`$.
+
+## The local limit
+
+Let $`G`$ be a finite connected simple $`d`$-regular graph with all weights
+equal to $`z`$. Fix $`w>0`$, $`-1-w<c\le 1`$ with $`c\ne 0`$, and $`0<z<1`$.
+Write $`r`$ for the unique solution in $`[0,1]`$ of
+$`r=z f(r)^{d-1}`$ for $`d\ge 1`$. Then, uniformly over all vertices,
+
+```math
+ \rho(v) \longrightarrow z f(r)^d \qquad (\mathop{\mathrm{girth}}(G)\longrightarrow\infty).
+```
+
+[Regime.regular_limit](Conjectures/TutteGrowth/Girth.lean) gives a single
+girth threshold for each tolerance, independent of the graph and its order.
+It uses Mathlib's extended girth, which is infinite for forests. One can take
+$`K=\max(1,|(c+w)/c|)`$ in the hypotheses. At degree zero the ratio is just $`z`$.
+
+Here is why the same two scalar iterations still give bounds. After deleting
+an edge the root can stay in place or move across that edge. In the first
+case the other endpoint gets a mark. In the second case the old root is pinned
+to zero. [Marks.lean](Conjectures/TutteGrowth/Marks.lean) tracks the marked
+vertices and the components that no longer contain the root. At each step the
+available radius decreases by one. Within that radius a small class meets at
+most one mark, and the product of a large class is small by the weight bound.
+
+[Stability.lean](Conjectures/TutteGrowth/Stability.lean) bounds each step's
+error even for an incoming ratio outside the unit interval.
+[Comparison.lean](Conjectures/TutteGrowth/Comparison.lean) first fixes a depth
+and shows that the root ratio lies arbitrarily close to the interval obtained
+from the two extreme boundary values. The required radius may depend on that
+depth and the number of marks.
+[Limit.lean](Conjectures/TutteGrowth/Limit.lean) chooses the depth using
+scalar convergence and then the radius using the finite-depth result.
+This proves the local statement for fixed interior fields. A limit for the
+normalized logarithm of the graph sum requires a separate integration argument.
 
 ## Reproduction
 
@@ -120,5 +153,5 @@ The candidate does not change the accepted package or its verification status.
 OpenAI Codex and Cinna Davis continued the formalization begun by Claude Opus 5.6.
 Claude wrote the first five modules through the connection bound. OpenAI Codex
 checked and corrected those files, added the single-edge recursion, the error estimates
-and the scalar convergence proof and ran the audit and replay. The written result has its own authorship record.
+and the convergence proofs for trees and graphs, then ran the audit and replay. The written result has its own authorship record.
 If you use this formalization, please cite the repository and the relevant commit.

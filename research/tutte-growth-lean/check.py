@@ -35,6 +35,19 @@ REQUIRED = [
     "TutteGrowth.tree_squeeze",
     "TutteGrowth.leastRoot_endpoint",
     "TutteGrowth.pressure_factor_pos",
+    "TutteGrowth.Geometry.stay",
+    "TutteGrowth.Geometry.move",
+    "TutteGrowth.Marks.stay",
+    "TutteGrowth.Marks.move",
+    "TutteGrowth.Marks.star",
+    "TutteGrowth.Marks.valid",
+    "TutteGrowth.Marks.step_error",
+    "TutteGrowth.Regime.stable",
+    "TutteGrowth.Regime.iteration",
+    "TutteGrowth.Regime.local_limit",
+    "TutteGrowth.Regime.ordinary_limit",
+    "TutteGrowth.geometry_of_girth",
+    "TutteGrowth.Regime.regular_limit",
 ]
 
 
