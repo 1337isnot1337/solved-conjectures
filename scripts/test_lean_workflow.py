@@ -29,14 +29,14 @@ class LeanWorkflowTests(unittest.TestCase):
         cls.stage = (ROOT / ".github/workflows/lean-prebuild.yml").read_text()
         cls.jobs = jobs(cls.workflow)
 
-    def test_four_independent_groups_build_sequentially_per_runner(self):
+    def test_eight_independent_groups_build_sequentially_per_runner(self):
         job = self.jobs["prebuild"]
         self.assertIn("    needs: plan\n", job)
         self.assertIn("    uses: ./.github/workflows/lean-prebuild.yml\n", job)
         self.assertIn("      fail-fast: false\n", job)
-        self.assertIn("        shard: [0, 1, 2, 3]\n", job)
+        self.assertIn("        shard: [0, 1, 2, 3, 4, 5, 6, 7]\n", job)
         self.assertIn("      shard: ${{ matrix.shard }}\n", job)
-        self.assertIn('scripts/verify_lean.sh --prebuild-group "$SHARD" 4', self.stage)
+        self.assertIn('scripts/verify_lean.sh --prebuild-group "$SHARD" 8', self.stage)
         self.assertNotIn("actions/download-artifact", self.stage)
         self.assertNotIn("strategy:", self.stage)
 
@@ -94,7 +94,7 @@ class LeanWorkflowTests(unittest.TestCase):
         self.assertIn("concurrency:", self.workflow.split("\njobs:\n")[0])
         self.assertIn("python3 scripts/test_lean_workflow.py", self.jobs["plan"])
 
-    def test_restore_requires_four_disjoint_archives_from_this_run(self):
+    def test_restore_requires_eight_disjoint_archives_from_this_run(self):
         final = self.jobs["lean"]
         script = textwrap.dedent(final.split("RUN_ID: ${{ github.run_id }}", 1)[1]
                                  .split("run: |", 1)[1].split("\n      - ", 1)[0])
@@ -116,16 +116,16 @@ class LeanWorkflowTests(unittest.TestCase):
                                       env={**os.environ, "RUNNER_TEMP": temp, "RUN_ID": "42"},
                                       capture_output=True, text=True)
 
-            for index in range(3):
+            for index in range(7):
                 archive(index, index)
             self.assertNotEqual(restore("missing").returncode, 0)
-            archive(3, 1)
+            archive(7, 1)
             self.assertNotEqual(restore("collision").returncode, 0)
-            archive(3, 3)
+            archive(7, 7)
             result = restore("ok")
             self.assertEqual(result.returncode, 0, result.stderr)
             names = {f.stem for f in (root / "ok/lean/.lake/build/lib/lean").glob("*.olean")}
-            self.assertEqual(names, {"0", "1", "2", "3"})
+            self.assertEqual(names, {str(i) for i in range(8)})
 
 
 class ImportGroupTests(unittest.TestCase):
