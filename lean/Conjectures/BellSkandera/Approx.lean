@@ -252,7 +252,7 @@ lemma approx_cascade {p a : ℕ} (hpa : p ≤ a) {l : ℝ} (hl : (a + 2 : ℝ) /
   rw [add_sub_cancel, h3] at hch
   push_cast at *
   have hm0 : (0 : ℝ) ≤ m := by positivity
-  have hly : (y + 1) / (p + 1) ≤ l := 
+  have hly : (y + 1) / (p + 1) ≤ l :=
     le_trans (div_le_div_of_nonneg_right (by linarith) hp1.le) hl
   have h6 : (p + 1 : ℝ) * n + V ≤ j * m := by
     have h7 : V * (p + 1) ≤ m * (p + j + 1 - p * (y - (p + j))) := by rw [hVa]; linarith
