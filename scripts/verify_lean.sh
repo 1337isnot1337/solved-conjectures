@@ -9545,6 +9545,15 @@ modules=(
   Conjectures.FerreiraSimonBetaPrime
   Conjectures.CircularCompleteMinusEdgeIndex
   Conjectures.CurgusMascioniExtremizer
+  Conjectures.GraphicalDistFamily.Basic
+  Conjectures.GraphicalDistFamily.Core
+  Conjectures.GraphicalDistFamily.Star
+  Conjectures.GraphicalDistFamily.Limit
+  Conjectures.GraphicalDistFamily.Asymptotics
+  Conjectures.GraphicalDistFamily.Clique
+  Conjectures.GraphicalDistFamily.Count
+  Conjectures.GraphicalDistFamily.Witness
+  Conjectures.GraphicalDistFamily
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

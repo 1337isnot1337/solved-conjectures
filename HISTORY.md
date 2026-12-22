@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the counterexamples to Alexandersson’s graphical dist conjecture
+
+Lean modules now prove both parts of the [counterexample to Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/FORMALIZATION.md) with no assumed theorem. For every even $`r\ge2`$ a connected chordal graph of width two has a graphical dist polynomial with at least $`r`$ distinct nonreal zeros. The orientation count of the 71-vertex graph is proved in full, and its polynomial has exactly two nonreal zeros. Both had been verified only in part. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of attainment for the Ćurgus–Mascioni root-matching distance
 
 A new Lean module proves all four parts of the [answer to the question of Ćurgus and Mascioni](results/curgus-mascioni-frechet/FORMALIZATION.md) with no assumed theorem. For every differential operator with constant coefficients and nonzero constant term, the largest root-matching distance over polynomials of bounded degree is attained. The limit at infinite root diameter is the optimum in lower degree. The quadratic example of nonuniqueness and the value and extremizers of the cubic example are proved too. The module uses only the standard axioms.

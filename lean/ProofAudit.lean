@@ -17732,7 +17732,21 @@ run_cmd do
     `CurgusMascioniExtremizer.exists_matching,
     `CurgusMascioniExtremizer.cluster_le,
     `CurgusMascioniExtremizer.exists_dominating,
-    `CurgusMascioniExtremizer.exists_far]
+    `CurgusMascioniExtremizer.exists_far,
+    `GraphicalDistFamily.arbitrarily_many_roots,
+    `GraphicalDistFamily.explicit_witness,
+    `GraphicalDistFamily.witness_counts,
+    `GraphicalDistFamily.dist_witnessGraph,
+    `GraphicalDistFamily.dist_witness,
+    `GraphicalDistFamily.witness_eq,
+    `GraphicalDistFamily.distPolynomial_eq_map,
+    `GraphicalDistFamily.family_roots,
+    `GraphicalDistFamily.first_limit,
+    `GraphicalDistFamily.second_limit,
+    `GraphicalDistFamily.dist_familyGraph,
+    `GraphicalDistFamily.familyGraph_connected,
+    `GraphicalDistFamily.familyGraph_chordal,
+    `GraphicalDistFamily.clique_count]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
