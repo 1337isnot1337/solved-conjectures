@@ -2606,3 +2606,4 @@ import Conjectures.DoubleAngleDisproof
 import Conjectures.LowerOrientedReduction
 import Conjectures.BinomialSidonWeighted
 import Conjectures.HolroydTalbotDoublePartitions
+import Conjectures.SpanningCubeMain

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Erdős’s spanning hypercube theorem
+
+New Lean modules prove the [positive answer to Erdős 1035](results/erdos-1035-spanning-hypercube/FORMALIZATION.md) with no assumed theorem. One constant $`c\gt 0`$ works in every dimension $`d`$: minimum degree above $`(1-c)2^d`$ on $`2^d`$ vertices forces a spanning hypercube. The modules follow the argument in [Howe, Huffman, Kohlmeyer and Kruer’s paper](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf), which differs from the written proof here. The entry’s Lean status is now full. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the strict star theorem for double partitions
 
 New Lean modules prove the [main theorem of the Holroyd–Talbot entry](results/holroyd-talbot/FORMALIZATION.md) with no assumed theorem. In every disjoint union of at least three complete multipartite graphs with at least two parts each, a heaviest intersecting family of independent sets is a full star up to and including the boundary $`2r=\mu`$. The independent-trace inequality, the signed-lift theorems and the near-extremal construction are also proved. The clique-tree and recognition theorems are not formalized, so the entry’s Lean status is partial. The unrestricted conjecture remains open. The modules use only the standard axioms.

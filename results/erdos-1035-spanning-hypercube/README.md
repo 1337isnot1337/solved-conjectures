@@ -2,7 +2,7 @@
 
 **Positive answer to [Erdős 1035](https://www.erdosproblems.com/1035).** There is a constant $`c>0`$, independent of $`d`$, such that every graph on exactly $`2^d`$ vertices with minimum degree greater than $`(1-c)2^d`$ contains a spanning $`d`$-dimensional cube.
 
-**Lean status:** partial. The Hall criterion on unused vertices is equivalent to a spanning cube. A uniform bound in all large dimensions suffices for every dimension and finite vertex type. The shared proof takes the large-dimension construction as a hypothesis. [Lean source](../../lean/Conjectures/Erdos1035Spanning.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos1035spanning)
+**Lean status:** full. [`spanning_hypercube`](../../lean/Conjectures/SpanningCubeMain.lean) proves the theorem in every dimension, with only the standard axioms and no assumed theorem. It follows the argument in [Howe, Huffman, Kohlmeyer and Kruer’s paper](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf), not the written proof here. [Scope, credit and modules](FORMALIZATION.md)
 
 **External Lean proof.** [Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/README.md#related-work) cite this project’s strategy and contemporaneous proof. Their [Lean proof](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/Erdos1035.lean#L6018-L6025) uses uniform completions and joint moments to prove the same theorem. The argument here uses a weighted permutation and pair measures. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 

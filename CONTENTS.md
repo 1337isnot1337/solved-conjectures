@@ -609,7 +609,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | A constant upper bound on the fraction of missing neighbors at each vertex suffices for a spanning cube on exactly $`2^d`$ vertices in every dimension. | Partial | [Proof](results/erdos-1035-spanning-hypercube/proof.md) · [Self-audit](results/erdos-1035-spanning-hypercube/audit.md) · [Sources](results/erdos-1035-spanning-hypercube/sources.md) · [Finite checks](results/erdos-1035-spanning-hypercube/check.py) · [External Lean](docs/verification/prior-art-audit-20261214/lean-credit.md) · [Lean scope](docs/verification/shared-lean-20261218.md#erdos1035spanning) |
+| [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | A constant upper bound on the fraction of missing neighbors at each vertex suffices for a spanning cube on exactly $`2^d`$ vertices in every dimension. | Complete | [Proof](results/erdos-1035-spanning-hypercube/proof.md) · [Self-audit](results/erdos-1035-spanning-hypercube/audit.md) · [Sources](results/erdos-1035-spanning-hypercube/sources.md) · [Finite checks](results/erdos-1035-spanning-hypercube/check.py) · [External Lean](docs/verification/prior-art-audit-20261214/lean-credit.md) · [Lean proof](results/erdos-1035-spanning-hypercube/FORMALIZATION.md) |
 
 ## Arithmetic progressions in uniform sets
 

@@ -9077,6 +9077,21 @@ modules=(
   Conjectures.HolroydTalbotDoublePartitions.SignedLift
   Conjectures.HolroydTalbotDoublePartitions.TraceObstruction
   Conjectures.HolroydTalbotDoublePartitions
+  Conjectures.SpanningCubeLaw
+  Conjectures.SpanningCubeHall
+  Conjectures.SpanningCubeBridge
+  Conjectures.SpanningCubeClocks
+  Conjectures.SpanningCubeColumns
+  Conjectures.SpanningCubeDesign
+  Conjectures.SpanningCubePlacement
+  Conjectures.SpanningCubeHeights
+  Conjectures.SpanningCubeScores
+  Conjectures.SpanningCubeSelect
+  Conjectures.SpanningCubeLevels
+  Conjectures.SpanningCubeLists
+  Conjectures.SpanningCubeMatch
+  Conjectures.SpanningCubeLarge
+  Conjectures.SpanningCubeMain
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

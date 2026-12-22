@@ -719,11 +719,11 @@ python3 scripts/verify_lean_target.py --root Conjectures.SearlesCertificate --ou
 
 ## Erdos1035Spanning
 
-**[Erdős’s spanning hypercube problem](../../results/erdos-1035-spanning-hypercube/) · Partial** · [Source](../../lean/Conjectures/Erdos1035Spanning.lean) · [Record #1151](https://github.com/1337isnot1337/solved-conjectures/issues/1151)
+**[Erdős’s spanning hypercube problem](../../results/erdos-1035-spanning-hypercube/) · Complete** · [Source](../../lean/Conjectures/Erdos1035Spanning.lean) · [Record #1151](https://github.com/1337isnot1337/solved-conjectures/issues/1151)
 
-The Hall criterion on unused vertices is equivalent to a spanning cube. A uniform bound in all large dimensions suffices for every dimension and finite vertex type. The shared proof takes the large-dimension construction as a hypothesis.
+The Hall criterion on unused vertices is equivalent to a spanning cube. A uniform bound in all large dimensions suffices for every dimension and finite vertex type. This module takes the large-dimension construction as a hypothesis. The later [SpanningCube modules](../../results/erdos-1035-spanning-hypercube/FORMALIZATION.md) prove it and complete the result.
 
-The shared proof works with an explicit bijection and a unique changed coordinate. The [external proof by Howe, Huffman, Kohlmeyer and Kruer](https://github.com/Ghuffy1/erdos-1035/tree/a02763479f438d594f013702d746c251490cf29b) is separate.
+The module works with an explicit bijection and a unique changed coordinate. The [external proof by Howe, Huffman, Kohlmeyer and Kruer](https://github.com/Ghuffy1/erdos-1035/tree/a02763479f438d594f013702d746c251490cf29b) is separate.
 
 Checked 1 project module with source digest `bce72440ca8a96d96efa166643f250d386d05c87752f2d9d09c8ee902e3b9e7a`.
 
@@ -738,8 +738,7 @@ unchanged, together with a [conversion to arbitrary finite vertex types](https:/
 This includes their construction of a uniform positive constant and gives
 an explicit bijection preserving all one-bit changes. The audit checked
 all 781 declarations in the two modules, including 239 private ones.
-The reported scope of the shared library remains partial. The complete
-proof uses a different argument and is distributed separately under
+This external proof is distributed separately under
 the [authors’ terms](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/NOTICE.md).
 
 To repeat the separate check, run this in a fresh checkout after the setup above.

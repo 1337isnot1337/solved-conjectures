@@ -17314,7 +17314,9 @@ run_cmd do
     `HolroydTalbotDoublePartitions.hasIndepTrace_of_card_le_three,
     `HolroydTalbotDoublePartitions.oneEdge_no_trace_iff,
     `HolroydTalbotDoublePartitions.deletion_bound,
-    `HolroydTalbotDoublePartitions.deletion_bound_attained]
+    `HolroydTalbotDoublePartitions.deletion_bound_attained,
+    `SpanningCube.spanning_hypercube,
+    `SpanningCube.large_placements]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

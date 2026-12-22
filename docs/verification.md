@@ -587,7 +587,7 @@ Run `python3 results/clique-free-correspondence-packing/check.py` to check the e
 
 ## Erdős’s spanning hypercube problem
 
-Run `python3 results/erdos-1035-spanning-hypercube/check.py` to check the local height rule, the pair-list sampling identities and the weighted cycle reversals on small examples. The [proof](../results/erdos-1035-spanning-hypercube/proof.md) gives the general estimates. The [audit](../results/erdos-1035-spanning-hypercube/audit.md) records the limits of these checks.
+Run `python3 results/erdos-1035-spanning-hypercube/check.py` to check the local height rule, the pair-list sampling identities and the weighted cycle reversals on small examples. The [proof](../results/erdos-1035-spanning-hypercube/proof.md) gives the general estimates. The [audit](../results/erdos-1035-spanning-hypercube/audit.md) records the limits of these checks. The [Lean proof](../results/erdos-1035-spanning-hypercube/FORMALIZATION.md) of the theorem is part of the `scripts/verify_lean.sh` package gate.
 
 ## Ruzsa’s question on progressions in uniform sets
 
