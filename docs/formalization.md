@@ -56,7 +56,7 @@ Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centraliz
 
 ## Alexandersson’s graphical dist conjecture
 
-Lean verifies the 71-vertex graph and its 310 edges, the triangle insertion law, exactly two nonreal roots of the computed coefficient polynomial, and every limiting root for each positive even order. The full orientation-count identity and convergence to the graph family remain in the written proof. [Formal scope and receipt](../results/alexandersson-graphical-dist/FORMALIZATION.md).
+Lean proves both counterexamples with no assumed theorem: connected chordal graphs of width two with at least $`r`$ distinct nonreal zeros for every even $`r\ge2`$, and the 71-vertex graph with its full orientation count. [Formal scope](../results/alexandersson-graphical-dist/FORMALIZATION.md).
 
 ## Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture
 

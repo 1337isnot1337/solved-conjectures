@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the counterexamples to Alexandersson’s graphical dist conjecture
+
+Lean modules now prove both parts of the [counterexample to Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/FORMALIZATION.md) with no assumed theorem. For every even $`r\ge2`$ a connected chordal graph of width two has a graphical dist polynomial with at least $`r`$ distinct nonreal zeros. The orientation count of the 71-vertex graph is proved in full, and its polynomial has exactly two nonreal zeros. Both had been verified only in part. The modules use only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

@@ -17539,7 +17539,21 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `GraphicalDistFamily.arbitrarily_many_roots,
+    `GraphicalDistFamily.explicit_witness,
+    `GraphicalDistFamily.witness_counts,
+    `GraphicalDistFamily.dist_witnessGraph,
+    `GraphicalDistFamily.dist_witness,
+    `GraphicalDistFamily.witness_eq,
+    `GraphicalDistFamily.distPolynomial_eq_map,
+    `GraphicalDistFamily.family_roots,
+    `GraphicalDistFamily.first_limit,
+    `GraphicalDistFamily.second_limit,
+    `GraphicalDistFamily.dist_familyGraph,
+    `GraphicalDistFamily.familyGraph_connected,
+    `GraphicalDistFamily.familyGraph_chordal,
+    `GraphicalDistFamily.clique_count]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
