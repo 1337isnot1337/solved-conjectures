@@ -8747,6 +8747,17 @@ modules=(
   Conjectures.Erdos357Greedy
   Conjectures.Erdos761Orientations
   Conjectures.ExtraspecialDavenport
+  Conjectures.Erdos404FactorialSums.Moments
+  Conjectures.Erdos404FactorialSums.Functionals
+  Conjectures.Erdos404FactorialSums.Matrices
+  Conjectures.Erdos404FactorialSums.Roots
+  Conjectures.Erdos404FactorialSums.Stretch
+  Conjectures.Erdos404FactorialSums.RunLemma
+  Conjectures.Erdos404FactorialSums.Covering
+  Conjectures.Erdos404FactorialSums.Asymptotic
+  Conjectures.Erdos404FactorialSums.Transfer
+  Conjectures.Erdos404FactorialSums.FixedStart
+  Conjectures.Erdos404FactorialSums
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

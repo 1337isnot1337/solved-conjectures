@@ -17086,7 +17086,13 @@ run_cmd do
     `ExtraspecialDavenport.Extraspecial.card_eq,
     `ExtraspecialDavenport.Extraspecial.exponent_eq,
     `ExtraspecialDavenport.Extraspecial.card_center,
-    `ExtraspecialDavenport.Extraspecial.commutator_eq_center]
+    `ExtraspecialDavenport.Extraspecial.commutator_eq_center,
+    `Erdos404FactorialSums.small_run_length,
+    `Erdos404FactorialSums.cover_explicit,
+    `Erdos404FactorialSums.subset_sums_cover,
+    `Erdos404FactorialSums.fixed_start_witness,
+    `Erdos404FactorialSums.fixed_start,
+    `Erdos404FactorialSums.f_one_gt_pow]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

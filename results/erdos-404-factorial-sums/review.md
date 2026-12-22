@@ -1,6 +1,6 @@
 # Author's checks of the two factorial-sum bounds
 
-**11 December 2026.** These are written partial results on [Erdős #404](https://www.erdosproblems.com/404), with [source comparison](sources.md). I checked the proofs and the computations below. No independent mathematical review or Lean verification has been performed.
+**11 December 2026.** These are written partial results on [Erdős #404](https://www.erdosproblems.com/404), with [source comparison](sources.md). I checked the proofs and the computations below. No independent mathematical review has been performed. The fixed-start theorem has since been [proved in Lean](FORMALIZATION.md).
 
 ## What needs checking in the argument
 

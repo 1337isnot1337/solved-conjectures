@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the fixed-start bound for factorial sums
+
+New Lean modules prove the [fixed-start theorem for Erdős problem 404](results/erdos-404-factorial-sums/FORMALIZATION.md) with no assumed theorem. For large primes $`p`$ and every first term up to $`p/2`$, some sum of distinct factorials has $`p`$-adic valuation larger than any fixed power of $`p`$. The density theorem for varying starts is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the rank-1,673 disproof of Volkmann’s formula
 
 A new Lean module proves this project’s [disproof of Volkmann’s small Davenport formula](results/extraspecial-davenport/FORMALIZATION.md) at rank 1,673 and the lower bound $`4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$. The kernel checks the finite certificate. The exact value takes Volkmann’s upper bound as an explicit hypothesis, so the entry’s Lean status is partial. Volkmann independently disproved the formula, later at rank 31. The module uses only the standard axioms.

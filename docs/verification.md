@@ -1226,7 +1226,7 @@ The Lean module [`KlotzLogarithmicDensity.lean`](../lean/Conjectures/KlotzLogari
 
 ## Erdős and Graham’s factorial-sum divisibility problem
 
-Run `python3 -I -O -B results/erdos-404-factorial-sums/check-identities.py` to check small Hankel matrices, determinant transitions and the integrated Fourier inequality on translation orbits. The [author's audit](../results/erdos-404-factorial-sums/review.md) gives the counts and limits of these checks. The proofs are written arguments.
+The Lean module [`Erdos404FactorialSums.lean`](../lean/Conjectures/Erdos404FactorialSums.lean) and its submodules prove the fixed-start theorem for Erdős 404. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-404-factorial-sums/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-404-factorial-sums/check-identities.py` to check small Hankel matrices, determinant transitions and the integrated Fourier inequality on translation orbits. The [author's audit](../results/erdos-404-factorial-sums/review.md) gives the counts and limits of these checks. The proofs are written arguments.
 
 ## Erdős–Graham on approximation by unit fractions
 
