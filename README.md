@@ -73,7 +73,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **80.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **227.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
 | **81.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | 🟡 | **228.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **82.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **229.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
-| **83.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | 🟡 | **230.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
+| **83.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | ✅ | **230.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
 | **84.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ✅ | **231.** [Misère Domination Game](results/misere-domination-game/) | ✅ |
 | **85.** [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | ✅ | **232.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ✅ |
 | **86.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | ✅ | **233.** [Friman–Nivasch’s Grundy-value-three gap question for i-Mark](results/imark-grundy-three-gap/) | ✅ |

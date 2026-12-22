@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the augmented pentagon density bounds
+
+A new Lean module completes the proof of the [density theorem](results/turan-augmented-pentagon/FORMALIZATION.md) for augmented graphs. For every finite graph of chromatic number three and every uniformity $`r\ge2`$, the Turán density of the augmented hypergraph exists and lies between $`1/(728r)`$ and $`1/r`$. The density of the augmented pentagon therefore has order $`1/r`$, which answers the question of Pikhurko, Yang and Zhu. The lower bound comes from the construction that was formalized earlier. The facts that the written proof recalls for the upper bound are proved as well. The modules use only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
