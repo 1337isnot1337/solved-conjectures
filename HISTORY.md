@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the two-summand theorem for the Erdős similarity problem
+
+A new Lean module proves the [partial result on Erdős 120](results/erdos-120-similarity/FORMALIZATION.md) with no assumed theorem. Suppose $`X`$ contains arbitrarily large finite blocks whose points are not too close together, in the precise sense stated there, and let $`Y`$ be any infinite set of reals. For every $`\eta\gt0`$ one compact subset of $`[0,1]`$ of measure greater than $`1-\eta`$ contains no translate of $`t(X+Y)`$ or $`t(X-Y)`$ for any real $`t\ne0`$. The module also proves both examples, including $`X=\{1/n!:n\ge1\}`$. The similarity problem remains open. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of Sagan–Wilson’s plactic centralizer conjecture
 
 A new Lean module proves [both clauses of the conjecture](results/sagan-wilson-plactic/FORMALIZATION.md) with no assumed theorem. Let $`u`$ be a word on the positive integers with largest letter $`m`$. The words that commute with $`u^k`$ in the plactic monoid are the same for all $`k\ge m(m+1)/2+2`$, and they are the words that commute with some positive power of $`u`$. The module also proves the facts about Johnson and Kambites’s tropical representation that the written proof cites. It uses only the standard axioms.

@@ -17355,7 +17355,13 @@ run_cmd do
     `SaganWilsonPlacticStability.alphabet_only_threshold,
     `SaganWilsonPlacticStability.centralizer_power_eq_iUnion,
     `SaganWilsonPlacticStability.sagan_wilson_stability,
-    `SaganWilsonPlacticStability.kEq_of_W_eq]
+    `SaganWilsonPlacticStability.kEq_of_W_eq,
+    `Erdos120Sumsets.exists_compact_avoiding_sumsets,
+    `Erdos120Sumsets.hasSpreadBlocks_iff,
+    `Erdos120Sumsets.hasSpreadBlocks_factorial,
+    `Erdos120Sumsets.hasSpreadBlocks_two_rpow,
+    `Erdos120Sumsets.exists_compact_avoiding_factorial_sumsets,
+    `Erdos120Sumsets.exists_compact_avoiding_two_rpow_sumsets]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
