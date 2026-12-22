@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Weetman’s finiteness conjecture for one local common neighbor
+
+New Lean modules prove that a connected locally strongly regular graph with [local parameter $`\mu=1`$](results/weetman-locally-strongly-regular/FORMALIZATION.md) is finite, for every $`\lambda`$ and with no assumed theorem. This includes the case $`\lambda\gt0`$ of the written proof. For $`\mu\ge2`$ they prove finiteness when $`\lambda\le\mu`$ or $`\lambda^2\le k`$, and under a condition on the local eigenvalues. The remaining parameters with $`\mu\ge2`$, settled in Chen’s paper, are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the seven-cycle density curve and exact odd-cycle thresholds
 
 Twenty-nine new Lean modules prove all five questions and the exact odd-cycle threshold in [`results/rainbow-seven-cycle/`](results/rainbow-seven-cycle/FORMALIZATION.md) with no assumed theorem. Spectral cleaning (`scarce_walks_lemma` and `walk_to_cycle_cleaning`) avoids Szemerédi’s regularity lemma, using spectral coordinates, Prokhorov compactness, an $`L^2`$ kernel and dyadic martingale convergence. Above edge density $`1/4`$, both the minimum rainbow palette and the minimum largest pairwise-compatible family divided by $`n^2`$ converge to $`q-s^3`$ where $`q=1/2-3s^2+4s^3`$. At $`\lfloor n^2/4\rfloor+1`$ edges, linear stability holds uniformly for all odd $`7\le\ell\le c_0 n`$, yielding the $`O(n)`$ palette error, qualitative stability and compatible-family bound. For $`1\le j\le cn`$ extra edges and odd $`7\le\ell\le cn`$, `exact_odd_cycle_threshold` determines both exact minima and characterizes all extremal graphs as the balanced two-clique cut-vertex hosts. The modules use only the standard axioms.

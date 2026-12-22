@@ -17582,7 +17582,11 @@ run_cmd do
     `RainbowSevenCycle.threshold_palette_linear_error,
     `RainbowSevenCycle.exact_odd_cycle_threshold,
     `RainbowSevenCycle.exact_one_extra_edge_threshold,
-    `RainbowSevenCycle.exact_seven_cycle_one_extra_edge]
+    `RainbowSevenCycle.exact_seven_cycle_one_extra_edge,
+    `WeetmanLocalFinite.isLocallySRG_iff,
+    `WeetmanLocalFinite.finite_of_mu_eq_one,
+    `WeetmanLocalFinite.finite_of_mu_ge_two_of_lambda_small,
+    `WeetmanLocalFinite.finite_of_mu_ge_two_of_eigenvalues]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
