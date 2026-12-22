@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of two orientation bounds for high-chromatic graphs
+
+A new Lean module proves [two bounds on Erdős problem 761](results/erdos-761-orientations/FORMALIZATION.md) with no assumed theorem: the sublogarithmic order bound for every fixed number of acyclic colours, and the near-linear bound for graphs defined by equalities between coordinates. The limitation construction is not formalized, so the entry’s Lean status is partial. The Erdős–Neumann-Lara conjecture remains open. The module uses only the standard axioms.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.

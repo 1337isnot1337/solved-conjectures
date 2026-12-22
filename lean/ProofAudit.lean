@@ -16961,7 +16961,22 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `Erdos761Orientations.local_biclique_cover_bound,
+    `Erdos761Orientations.local_biclique_cover_bound_asymptotic,
+    `Erdos761Orientations.fractional_biclique_cover_bound,
+    `Erdos761Orientations.fractional_biclique_cover_bound_asymptotic,
+    `Erdos761Orientations.bounded_induced_matching_cover_bound,
+    `Erdos761Orientations.bounded_induced_matching_cover_bound_asymptotic,
+    `Erdos761Orientations.bipartite_subgraph_cover_bound,
+    `Erdos761Orientations.low_rank_cover_bound,
+    `Erdos761Orientations.exists_uniform_orientation,
+    `Erdos761Orientations.set_defined_orientation_bound,
+    `Erdos761Orientations.set_defined_maxDichromaticNumber_bound,
+    `Erdos761Orientations.deletion_estimate,
+    `Erdos761Orientations.fixed_palette_order_bound,
+    `Erdos761Orientations.fixed_palette_exponential_bound,
+    `Erdos761Orientations.maxDichromaticNumber_unbounded_of_log_chromatic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
