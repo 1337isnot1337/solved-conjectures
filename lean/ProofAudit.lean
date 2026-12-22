@@ -17382,7 +17382,13 @@ run_cmd do
     `BukhRate.exists_maxChromatic_le,
     `BukhRate.exists_eq_maxChromatic,
     `BukhRate.exists_eq_maxChromaticIndep,
-    `BukhRate.PlaneField.residual]
+    `BukhRate.PlaneField.residual,
+    `McCreaSingleCrossover.mccrea_single_crossover,
+    `McCreaSingleCrossover.unique_crossover,
+    `McCreaSingleCrossover.exists_rate_FD,
+    `McCreaSingleCrossover.exists_rate_FO,
+    `McCreaSingleCrossover.isPartition_iff_natPartition,
+    `McCreaSingleCrossover.finite_perimeter]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

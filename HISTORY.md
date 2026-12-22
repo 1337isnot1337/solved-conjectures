@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of McCrea’s single-crossover conjecture
+
+A new Lean module proves [Conjecture 9.2](results/mccrea-single-crossover/FORMALIZATION.md) of McCrea’s paper on fixed-perimeter Franklin statistics, with no assumed theorem. For every $`k\ge3`$ there is exactly one transition density between $`2^{-k-1}`$ and $`1/(4k)`$. Within this interval, more partitions of perimeter $`n`$ are eventually counted by the multiplicity statistic at each fixed density below the transition, and by the divisibility statistic at each fixed density above it. The Lean proof needs only the exponential growth rates of the two counts. It replaces the local limit argument of the written proof with elementary bounds. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the exact rate for forbidden distances
 
 New Lean modules prove the [exact exponential rate](results/bukh-independent-distances/FORMALIZATION.md) for the number of colours that $`k`$ dilates of a compact set of distances can force, in every dimension from two up and with no assumed theorem. Bukh’s question on algebraically independent distances therefore has a complete Lean disproof, with $`m^{-k}`$ colours on a finite set of points. The rigidity theorem is adapted from Plasma AI’s formalization of Erdős problem 173, which extends work of OpenAI. The modules use only the standard axioms.
