@@ -50,9 +50,19 @@ Run from the repository root with ordinary Python 3.10 or later:
 python3 results/perron-root-permanental-compounds/verify.py
 ```
 
-The standard-library verifier checks 126 exact cyclic trace identities, 81 Newton inequalities and 2,048 exact support/degree cases. The checks test the finite reductions. The general theorem depends on the written proof and its cited theorems. The Jerrum–Sinclair–Vigoda sampler is not implemented here; no practical runtime claim is made.
+The standard-library verifier checks 126 exact cyclic trace identities, 81 Newton inequalities and 2,048 exact support/degree cases. The checks test the finite reductions. The Python verifier omits the sampler. The [Lean implementation](#lean-verification) includes it.
 
-No Lean formalization is included.
+## Lean verification
+
+The [Lean proof of the trace bounds](../../lean/Conjectures/CompoundTraceEstimate.lean) uses weighted matchings. It applies to all nonnegative real matrices and all positive powers. Lean also checks [log-concavity in the degree](../../lean/Conjectures/CompoundTraceConcavity.lean), the [assignment test for a zero root](../../lean/Conjectures/CompoundTraceAssignment.lean) and the [rational matrices used for the permanent calls](../../lean/Conjectures/CompoundTraceQuery.lean).
+
+The [complete algorithm](../../lean/Conjectures/CompoundTraceFpras.lean) uses a finite tape of fair bits. It works for every degree from zero to the order of the matrix. It solves the [assignment problem](../../lean/Conjectures/CompoundTraceAssignRun.lean) and computes an exact [zero flag](../../lean/Conjectures/CompoundTraceAssignWork.lean). The [earlier reduction](../../lean/Conjectures/CompoundTraceMain.lean) assumed accuracy of the permanent calls.
+
+The [integer permanent sampler](../../lean/Conjectures/CompoundTraceJSVPackets.lean) supplies these calls. For any nonnegative integer matrix, the [estimate](../../lean/Conjectures/CompoundTraceJSVPositive.lean) lies between three quarters and five quarters of the permanent with probability at least three quarters. The argument uses a [matching walk](../../lean/Conjectures/CompoundTraceJSVPoincare.lean) and [adaptive estimates](../../lean/Conjectures/CompoundTraceJSVUpdate.lean). Repetition and a median give the requested confidence for the final answer.
+
+**What the cost bound counts.** The input supplies an enumeration of the indices, the matrix order and the binary field widths. The proof charges binary arithmetic and random bits. It treats indexed reads, writes and control operations as primitives. In particular, the walk [computes the two integer weights](../../lean/Conjectures/CompoundTraceJSVWeightCost.lean) and [compares a random word with the acceptance threshold](../../lean/Conjectures/CompoundTraceJSVTestCost.lean) on each move. A single polynomial bounds the work on every tape, including runs that miss the accuracy target. The parameter includes the matrix order, the largest entry width, the two precision field lengths, the ceiling of the reciprocal accuracy and the bit length of the ceiling of the reciprocal failure probability. This is a bound in the stated computation model. It gives no timing guarantee for Lean’s evaluator.
+
+The [verification record](https://github.com/1337isnot1337/solved-conjectures/issues/140#issuecomment-7883193756) covers strict Lean compilation and the axiom audit for all declarations across 181 project modules. Only the standard axioms were allowed.
 
 ## Files
 

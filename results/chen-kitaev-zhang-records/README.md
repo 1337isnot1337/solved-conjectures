@@ -31,3 +31,9 @@ Only Python's standard library is required. The script checks all polynomial ide
 Joanna N. Chen, Sergey Kitaev and Philip B. Zhang, *Distributions of statistics on separable permutations*, Discrete Applied Mathematics 355 (2024), 169–179, [doi:10.1016/j.dam.2024.05.004](https://doi.org/10.1016/j.dam.2024.05.004), [author manuscript](https://arxiv.org/html/2404.18517v1), original Conjectures 1 and 3.
 
 Research and review: [issue 157](https://github.com/1337isnot1337/solved-conjectures/issues/157).
+
+## Prove2Me submissions
+
+- [Four full distributions with a maximum at two](../../integrations/prove2me/missions/chen-kitaev-zhang-records/goal.lean) · [Lean port](../../integrations/mission-proofs/live/chen-kitaev-zhang-records.lean) · [@vincentmele](https://prove2.me/theorems/39880122-1345-53ff-9458-f2b9960b7b36?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Includes the [trureturing proof of the tail bound](https://github.com/the-omega-institute/trureturing/tree/bba1aad31d92f0ac31774c3a7e7c04a3db945c56).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

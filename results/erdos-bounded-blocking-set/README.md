@@ -1,6 +1,6 @@
 # Erdős’s bounded blocking-set problem
 
-**Lean status:** none in the shared package. See the separately checked mission below.
+**Lean status:** full. For the spread model over a finite field, the blocking set meets every line including the line at infinity within the stated bound. This covers the translation-plane result only. [Lean source](../../lean/Conjectures/SpreadPlane.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#spreadplane)
 
 Translation planes of bounded dimension over a kernel field of bounded characteristic have blocking sets meeting each line in a uniformly bounded number of points.
 
@@ -17,3 +17,11 @@ The bound is uniform over the extension degree and the choice of spread. The pro
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/803) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-bounded-blocking-set).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-bounded-blocking-set/PROOF.md).
+
+## Prove2Me submissions
+
+- [A uniform secant bound for every spread](../../integrations/prove2me/missions/erdos-bounded-blocking-set/goal.lean) · [Lean port](../../integrations/mission-proofs/live/erdos-bounded-blocking-set.lean) · [@vincentmele](https://prove2.me/theorems/0a8d5845-9409-5351-b271-5cbfae1718eb?view=graph) · 2026-12-20. Port of [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/tree/0bececa0313285a61ee2ecaee9c04bc044e8d076), written with Claude Opus 5.5 and adapted here.
+
+This goal concerns translation planes with fixed kernel parameters.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

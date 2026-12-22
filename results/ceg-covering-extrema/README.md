@@ -4,7 +4,7 @@
 
 For large orders the maximizing systems have a particularly simple form. Each has a core and a fixed set of r−1 core points. Each outside point belongs to exactly one edge, obtained by adjoining it to the fixed set. Every core r-set missing a member of the fixed set is forced. All remaining core edges are optional. The [classification and count](structure.md) apply for n−r+1 ≥ max(74, 2r²). For example, there are exactly 59 isomorphism classes of maximizing triple systems on 80 points.
 
-This is a written proof with [finite computer checks](verify.py). It has had no independent mathematical review, external refereeing or Lean verification. See the [source and self-review record](sources.md).
+[Lean verifies the extrema and both equality tests](../../lean/Conjectures/CoverProductMain.lean). The additional classification and count in the preceding paragraph remain written. See the [verification record](../../docs/verification/shared-lean-20261218.md#coverproductmain) and [finite checks](verify.py). There has been no independent mathematical review or external refereeing. See the [source and self-review record](sources.md).
 
 ## Question and scope
 

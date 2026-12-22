@@ -1,6 +1,6 @@
 # Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture
 
-**Lean status:** none.
+**Lean status:** full. [`FranklGeherSagdeevTothStrictConvexity.lean`](../../lean/Conjectures/FranklGeherSagdeevTothStrictConvexity.lean) proves the counterexample below, with only the standard axioms and no assumed theorem. The earlier notes on strictly convex planes and polynomial norms are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 There is a strictly convex norm on real five-space and a fixed countably infinite set such that every coloring with countably infinitely many colors has an isometric copy missing a color. This does not resolve the separate two-color question.
 

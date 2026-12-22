@@ -201,5 +201,5 @@ statement while exposing eleven finite checks. The 48-case literal pilot,
 exact word coverage, mask/certificate equivalence, injective support transport
 and cached checker also passed their hosted gates. The finite graph, rank
 and complete weight tables remain unfinished. See the
-[scope and five receipts](lean-status.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026)
+[scope and five receipts](lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026)
 and [candidate orbit data](frankl-cyclic-weight-orbits.md).

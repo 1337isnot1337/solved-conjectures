@@ -105,3 +105,9 @@ The default (full) mode runs both methods for all 40 certificates. `--quick` run
 ## Citation
 
 If you use these results, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/shifted-lonely-runner-counterexamples/) or [original source](SOURCE-CHECK.md) you relied on. Credit the authors of each construction. For author context, you can link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337) profiles.
+
+## Prove2Me submissions
+
+- [Exact quantified certificate scope for forty sizes](../../integrations/prove2me/missions/shifted-lonely-runner-counterexamples/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_c5/hex_60/Sol_Prove2MeShiftedRunnerCertificates_uniform_margin_each_size.lean) · [@ichxorya](https://prove2.me/submissions/7c7d7a46-2283-4931-a01b-bb93e34f10a6) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

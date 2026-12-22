@@ -11,3 +11,9 @@ Cinna Davis constructs the higher-dimensional examples from Ajtai’s planar arr
 **Verification.** Independently reviewed written proof with two exact Python checks. No external referee report is recorded. [Proof](PROOF.md) · [Independent review and replay instructions](REVIEW.md) · [Planar verifier](verify-planar-gadget.py) · [Cube bound verifier](verify_lift.py)
 
 **Lean status:** complete. [`DallaraDumitrescuCubeCovering.lean`](../../lean/Conjectures/DallaraDumitrescuCubeCovering.lean) proves the bound for every $`d\ge3`$, using only the standard axioms. See the [formalization scope](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [An explicit deficit below the fraction two to the negative dimension](../../integrations/prove2me/missions/dallara-dumitrescu-cube-covering/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_ab/hex_fc/Sol_Prove2MeCubeCovering_strict_cube_covering.lean) · [@N3thunt3r69](https://prove2.me/submissions/e2fc8efd-107a-4244-8ff4-f1001d0f8453) · 2026-12-18
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

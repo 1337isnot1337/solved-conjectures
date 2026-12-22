@@ -172,15 +172,20 @@ class RankedReadme(unittest.TestCase):
 | Problem | Lean verification status | Problem | Lean verification status |
 | --- | --- | --- | --- |
 | **1.** [A](results/a/) | ✅ | **3.** [C](results/c/) | ⬜ |
-| **1.** [B](results/b/) | 🟡 | | |
+| **2.** [B](results/b/) | 🟡 | | |
 """
 
-    def test_column_major_rank_order_with_ties_and_odd_count(self):
-        expected = [(1, "a", "✅"), (1, "b", "🟡"), (3, "c", "⬜")]
+    def test_column_major_rank_order_with_odd_count(self):
+        expected = [(1, "a", "✅"), (2, "b", "🟡"), (3, "c", "⬜")]
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
         b.documents = {"README.md": doc("README.md", self.markdown)}
         self.assertEqual(b.readme_result_entries(), expected)
         self.assertEqual(parse_results("\n" + self.markdown), expected)
+
+    def test_reject_selected_results_section(self):
+        for heading in ("## Selected results", "### Selected Results"):
+            with self.subTest(heading=heading), self.assertRaisesRegex(ValueError, "Selected results"):
+                parse_results(f"{heading}\n\n- [A](results/a/)\n\n{self.markdown}")
 
     def test_partial_guide_preserves_unranked_order_after_ranked_pairs(self):
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
@@ -213,29 +218,34 @@ class RankedReadme(unittest.TestCase):
                 + table(entries[cut:]) + "\n</details>\n")
 
     def test_visible_table_then_dropdown_in_reading_order(self):
-        ranks = [1] * 45 + list(range(46, 61))
+        ranks = list(range(1, 61))
         markdown = self.two_tables(ranks, 50)
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
         b.documents = {"README.md": doc("README.md", markdown)}
         self.assertEqual([slug for _, slug, _ in b.readme_result_entries()], [f"r{i}" for i in range(60)])
         self.assertEqual([slug for _, slug, _ in parse_results("\n" + markdown)], [f"r{i}" for i in range(60)])
-        with self.assertRaisesRegex(ValueError, "tie boundary nearest"):
+        with self.assertRaisesRegex(ValueError, "first 50 entries"):
             parse_results("\n" + self.two_tables(ranks, 52))
 
-    def test_tie_split_between_tables_fails(self):
-        markdown = self.two_tables([1] * 45 + [46] * 10 + [56, 57], 50)
-        b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
-        b.documents = {"README.md": doc("README.md", markdown)}
-        with self.assertRaisesRegex(ValueError, "split between"):
-            b.readme_result_entries()
-        with self.assertRaisesRegex(ValueError, "split between"):
-            parse_results("\n" + markdown)
+    def test_tied_rank_fails_within_and_between_tables(self):
+        for ranks in (
+            [1, 1] + list(range(3, 61)),
+            list(range(1, 51)) + [50] + list(range(52, 61)),
+        ):
+            with self.subTest(ranks=ranks):
+                markdown = self.two_tables(ranks, 50)
+                b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
+                b.documents = {"README.md": doc("README.md", markdown)}
+                with self.assertRaisesRegex(ValueError, "Invalid.* rank"):
+                    b.readme_result_entries()
+                with self.assertRaisesRegex(ValueError, "Invalid.* rank"):
+                    parse_results("\n" + markdown)
 
     def test_invalid_rank_duplicate_and_missing_pair(self):
         for markdown in [
-            self.markdown.replace("**3.**", "**2.**"),
+            self.markdown.replace("**3.**", "**4.**"),
             self.markdown.replace("results/c/", "results/a/"),
-            self.markdown.replace("**1.** [B](results/b/) | 🟡", " | "),
+            self.markdown.replace("**2.** [B](results/b/) | 🟡", " | "),
             self.markdown.replace("⬜", "Not formalized"),
         ]:
             with self.subTest(markdown=markdown):

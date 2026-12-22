@@ -21,4 +21,6 @@ For the five-cycle we also obtain
 
 This removes an exponential loss in the previous upper bound. A random ordering uses two-edge walks whose last edge belongs to no triangle of its colour. The comparison with the triangle lower bound still has a polylogarithmic gap in the bases.
 
-Both proofs are analytic. Run `python3 -I -O -B verify.py` from this directory to check all 987 nonempty lists of up to three summaries in the specified three-time example, and all 5,778 pairs and 204,156 triples of an explicit colouring of 108 histories. The script also tests the neighbourhood and witness properties on all 13,922 labelled six-vertex graphs containing no five-cycle. There is no Lean formalization or independent review.
+Both proofs are analytic. Run `python3 -I -O -B verify.py` from this directory to check all 987 nonempty lists of up to three summaries in the specified three-time example, and all 5,778 pairs and 204,156 triples of an explicit colouring of 108 histories. The script also tests the neighbourhood and witness properties on all 13,922 labelled six-vertex graphs containing no five-cycle. There is no independent review.
+
+**Lean status:** full for the partial results above. [`Erdos554OddCycleRatios.lean`](../../lean/Conjectures/Erdos554OddCycleRatios.lean) and its submodules prove the triangle bound, the ratio limit and the five-cycle bound with only the standard axioms and no assumed theorem. The five-cycle ratio remains open. See the [formalization scope](FORMALIZATION.md).

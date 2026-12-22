@@ -2,7 +2,7 @@
 
 [Proof](PROOF.md) · [Sources and author audit](AUDIT.md) · [Finite checks](check.py) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935)
 
-**Written proof, 14 December 2026.** Over a field of characteristic zero, if every set of $k$ rows of a matrix meets at least $2k-1$ columns in nonzero entries, some square submatrix using every row has nonzero permanent. The proof allows arbitrary signs and complex coefficients. It gives the full weighted statement of [Yu, L7.3](https://www.preprints.org/manuscript/202603.0035).
+**Written proof, 14 December 2026. [Lean proof](../../lean/Conjectures/SaxtonMain.lean), 18 December 2026.** Over a field of characteristic zero, if every set of $k$ rows of a matrix meets at least $2k-1$ columns in nonzero entries, some square submatrix using every row has nonzero permanent. The proof allows arbitrary signs and complex coefficients. It gives the full weighted statement of [Yu, L7.3](https://www.preprints.org/manuscript/202603.0035).
 
 Let $u_i$ be linear forms and let $a_i$ be positive integers. If for every nonempty set $S$ of rows
 
@@ -25,7 +25,7 @@ The [proof](PROOF.md) gives all three deductions. They are consequences of one t
 
 Read the matrix by columns, turning each column into a linear polynomial in the row coordinates. The desired coefficient can be read as a torus integral. The product of all the column polynomials can have severe cancellations. Support expansion controls its order along the coordinate subspaces. At other intersections of hyperplanes the torus volume form itself has extra vanishing in a logarithmic frame. Together these facts let us express the volume period using the column product and logarithmic differentials. The period is nonzero, forcing a surviving coefficient.
 
-**Verification.** The author ran the finite checks and a [second AI worker reviewed the proof](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657). No external refereeing or Lean verification. The [audit](AUDIT.md) separates the geometric inputs from the finite arithmetic checks.
+**Verification.** The author ran the finite checks and a [second AI worker reviewed the proof](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657). A [separate Lean proof](../../docs/verification/shared-lean-20261218.md#saxtonmain) gives the weighted result, the matrix consequences and both bounds on essential covers using polynomial differential forms. It passed compilation, an axiom audit and kernel replay. The formal proof has no independent review. No external refereeing. The [audit](AUDIT.md) separates the geometric inputs from the finite arithmetic checks.
 
 ## Citation
 

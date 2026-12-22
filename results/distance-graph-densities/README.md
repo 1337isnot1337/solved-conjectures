@@ -31,3 +31,10 @@ Complete Lean formalization. The `ThreeDistanceGraph` modules prove the density 
 - [`CLASSIFICATION.md`](CLASSIFICATION.md)
 - [`counterexample.py`](counterexample.py)
 - [`verify.cpp`](verify.cpp)
+
+## Prove2Me submissions
+
+- [Exact independence and circle values over the full family](../../integrations/prove2me/missions/distance-graph-gap-5/goal.lean) · [Lean port](../../integrations/mission-proofs/live/distance-graph-gap-5.lean) · [@vincentmele](https://prove2.me/theorems/64f89ef6-f1fd-5532-ac41-75aff75628c0?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Exact independence and circle values over the full family](../../integrations/prove2me/missions/distance-graph-gap-7/goal.lean) · [Lean port](../../integrations/mission-proofs/live/distance-graph-gap-7.lean) · [@vincentmele](https://prove2.me/theorems/1ad11dec-3840-52c8-b0c0-3a5b5d38eadb?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

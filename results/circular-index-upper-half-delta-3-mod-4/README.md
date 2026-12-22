@@ -65,3 +65,9 @@ Optional checks, not run by CI, all standard library and locating their files re
 - [`certificates.json`](certificates.json): base matchings, insertion colours and blocks for $`6\le g\le14`$.
 - [`indep_check.py`](indep_check.py): independent all-pairs re-check.
 - [`review/`](review): the referee report, log and scripts.
+
+## Prove2Me submissions
+
+- [All parameters g≥6 give Δ+2/3 at degree Δ=4g+3](../../integrations/prove2me/missions/circular-index-upper-half-delta-3-mod-4/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-delta-3-mod-4.lean) · [@vincentmele](https://prove2.me/theorems/e3598f97-e33e-555e-b55b-a5adc78bc395?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). @aadrianvv contributed the construction and certificates.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -48,8 +48,9 @@ def select(repo, base, files, event):
     if event != "pull_request" or not shared <= inputs:
         return "full", None
     added = inputs - shared
-    if not added or any(not re.fullmatch(r"lean/Conjectures/[A-Za-z0-9_/]+\.lean", p)
-                        or (repo / p).is_symlink() for p in added):
+    notices = {p for p in added if re.fullmatch(r"lean/(LICENSE|NOTICE)-[A-Za-z0-9-]+", p)}
+    if added == notices or any(not re.fullmatch(r"lean/Conjectures/[A-Za-z0-9_/]+\.lean", p)
+                               for p in added - notices) or any((repo / p).is_symlink() for p in added):
         return "full", None
 
     def git(*args):
@@ -68,7 +69,7 @@ def select(repo, base, files, event):
     modules = records(VERIFY, "\n)\n# Build proof modules", r"\n  (Conjectures\.[A-Za-z0-9_.]+)")
     if not imports or not required or not modules:
         return "full", None
-    expected = {p[5:-5].replace("/", ".") for p in added}
+    expected = {p[5:-5].replace("/", ".") for p in added - notices}
     if not set(imports) <= expected:
         return "full", None
     if set(modules) != expected:

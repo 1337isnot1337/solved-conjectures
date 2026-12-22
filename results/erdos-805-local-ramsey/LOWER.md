@@ -1,6 +1,6 @@
 # A superpolynomial lower bound for locally Ramsey graphs
 
-Cinna Davis with OpenAI Codex, 11 December 2026. Written proof, with [review notes](REVIEW.md).
+Cinna Davis with OpenAI Codex, 11 December 2026. Written proof, with [review notes](REVIEW.md). Lean [verifies the theorem](../../lean/Conjectures/LocRamLower.lean) by a different argument.
 
 Let $`r=\lceil\log_2 n\rceil`$. Color the pairs of an $`n`$-element set red and blue. A set is locally Ramsey at order $`r`$ if it contains a red clique of order $`r`$ and a blue clique of order $`r`$. Let $`m(n)`$ be the least $`m`$ for which there is a coloring in which **every** set of size $`m`$ has this property. All unmarked logarithms below are natural.
 

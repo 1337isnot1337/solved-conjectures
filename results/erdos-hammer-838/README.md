@@ -38,3 +38,9 @@ Run `python3 results/erdos-hammer-838/check_clusters.py` to check the marked cha
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/832) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-hammer-838).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hammer-838/BINARY-LIMIT.md).
+
+## Prove2Me submissions
+
+- [The actual binary order-type limit has the exact recurrence and exponent](../../integrations/prove2me/missions/erdos-hammer-838/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_3c/Sol_Prove2MeErdosHammerConvexDensities_binary_probability.lean) · [@soup](https://prove2.me/submissions/1d3489be-8acd-4628-9ddc-61757c98f6eb) · 2026-12-18
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

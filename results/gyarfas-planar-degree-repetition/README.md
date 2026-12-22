@@ -7,3 +7,9 @@ For every integer $n\ge16$, there is a noncollinear set of $n$ rational affine p
 [Construction and proof](PROOF.md) · [Source and proof audit](AUDIT.md) · [Exact line counter](verify.py) · [Independent review](https://github.com/1337isnot1337/solved-conjectures/issues/785#issuecomment-7187694961) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/785)
 
 If you use this construction, please credit the authors of the work you use and cite both [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-planar-degree-repetition/PROOF.md). Cite [Gyárfás’s original paper](https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf) for the question.
+
+## Prove2Me submissions
+
+- [The all-order construction with exact degree counts](../../integrations/prove2me/missions/gyarfas-planar-degree-repetition/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_cc/hex_9d/Sol_Prove2MeGyarfasPlanarDegree_exact_spectrum_and_multiplicity.lean) · [@mrfancypants](https://prove2.me/submissions/1060076c-1f12-48e1-a7f7-2b8205f02d60) · 2026-12-15
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

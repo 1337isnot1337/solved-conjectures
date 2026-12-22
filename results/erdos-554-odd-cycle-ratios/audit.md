@@ -40,4 +40,4 @@ I rechecked the project branches, issues, PRs, the problem pages and the venues 
 
 The [verifier](verify.py) uses separate finite parameters $`B=2`$ to exercise the rules. It checks the adaptive policy on all 987 lists described on the landing page and builds three blocks with four missing colours each. The example uses fixed complementary guesses, with 648 edges left for the adaptive strategy. It checks the prefix condition on each edge and searches all triples for any monochromatic triangle. These tests do not verify the asymptotic estimates or replace their proof.
 
-This is an author audit. There is no claim of independent mathematical review, peer acceptance or kernel verification.
+This is an author audit. There is no claim of independent mathematical review or peer acceptance. The main results have a [Lean formalization](FORMALIZATION.md).

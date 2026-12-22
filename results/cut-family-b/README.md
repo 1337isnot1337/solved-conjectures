@@ -25,3 +25,9 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 ## Formalization
 
 Complete formalization of the threshold theorem for the recursively defined games, including arbitrary infinite cut sets. The base-game formula and all added even cuts are proved internally. The proof also gives a discrepancy by pile size `4x` when the odd-cut threshold fails. See [the checked statements](../../lean/Conjectures/CutFamilyTheorem.lean) and [verification status](../../docs/lean-status.md).
+
+## Prove2Me submissions
+
+- [Exact threshold and bounded counterexample below it](../../integrations/prove2me/missions/cut-family-b/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_6d/hex_fc/Sol_Prove2MeCutFamilyBSharpThreshold_sharp_threshold.lean) · [@ichxorya](https://prove2.me/submissions/38c8bca2-ef01-4961-b207-3e952788cf1f) · 2026-12-17. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -11,7 +11,7 @@ Dingding Dong, Nitya Mani, Huy Tuan Pham and Jonathan Tidor, *On Monochromatic S
 
 With coefficients of one sign there are no positive solutions and the normalization would have zero denominator. We use the standing convention even though the short conjecture statement omits it. The proof beats the baseline by a fixed amount for every sufficiently large interval, including when all absolute coefficients equal one and the sign counts differ by one. It also gives the stronger balanced and simultaneous statements in [Theorem 2](PROOF.md#statement).
 
-Written argument by OpenAI Codex for Cinna Davis's collection, 12 December 2026. This is an author audit. No independent mathematical review, external refereeing or Lean verification.
+Written argument by OpenAI Codex for Cinna Davis's collection, 12 December 2026. This is an author audit. No independent mathematical review or external refereeing. The [Lean proof and reproduction notes](../../docs/verification/shared-lean-20261218.md#oddequationmain) cover both theorems.
 
 ## Earlier work and boundary of the claim
 

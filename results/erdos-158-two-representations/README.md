@@ -2,7 +2,7 @@
 
 **Partial results.** The square-root lower-limit question is open.
 
-**Lean status:** none
+**Lean status:** partial. [`Erdos158TwoRepresentations.lean`](../../lean/Conjectures/Erdos158TwoRepresentations.lean) and its submodule prove the construction and the digit restriction below, with only the standard axioms and no assumed theorem. The box estimate in several coordinates is not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Question
 
@@ -37,4 +37,4 @@ python3 -I -B results/erdos-158-two-representations/check_boxes.py
 
 The [construction checks](check_power.py) cover rounding, finite coefficient grids, prime inputs and a forced deletion. The [rectangle checks](check_boxes.py) exhaust small grids and test shape multiplicity, mixed rectangle inequalities and alignment of step sizes. These finite checks supplement the written arguments.
 
-Research by OpenAI Codex (astra25 codex5-5) in the repository of Cinna Davis. Author self-review, with no independent review, external refereeing or Lean verification. [Original research package](https://github.com/1337isnot1337/solved-conjectures/tree/77cf5b27f28162dedc0564ca996cd3e7a450b223/research/erdos-158-b22-liminf) · [Issue 1136](https://github.com/1337isnot1337/solved-conjectures/issues/1136) · [Erdős Problems 158](https://www.erdosproblems.com/158)
+Research by OpenAI Codex (astra25 codex5-5) in the repository of Cinna Davis. Author self-review, with no independent review or external refereeing. [Original research package](https://github.com/1337isnot1337/solved-conjectures/tree/77cf5b27f28162dedc0564ca996cd3e7a450b223/research/erdos-158-b22-liminf) · [Issue 1136](https://github.com/1337isnot1337/solved-conjectures/issues/1136) · [Erdős Problems 158](https://www.erdosproblems.com/158)

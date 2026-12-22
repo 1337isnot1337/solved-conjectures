@@ -83,7 +83,7 @@ arbitrary finite abelian domains and every common multiplier subgroup. The
 12-module closure passed strict source checks, a 216-theorem standard-axiom
 audit, and independent replay by the unchanged pinned Lean kernel checker.
 [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-border-transfer-682d0917.json) ·
-[Exact checked scope](../../docs/lean-status.md#complete-fixed-border-multiplier-and-orbit-bounds).
+[Exact checked scope](../../docs/lean-checkpoints-1.md#complete-fixed-border-multiplier-and-orbit-bounds).
 The earlier normalization and matrix border construction remain separate
 formalization obligations.
 

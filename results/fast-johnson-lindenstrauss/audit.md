@@ -1,6 +1,8 @@
 # Source and proof audit
 
-**12 December 2026.** [Theorem](README.md) · [Submatrix proof](power.md) · [Embedding argument](embedding.md) · [Issue #1726](https://github.com/1337isnot1337/solved-conjectures/issues/1726). Written argument and author checks. No independent mathematical review, external refereeing or Lean verification. The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) is in force on this date.
+**12 December 2026.** [Theorem](README.md) · [Submatrix proof](power.md) · [Embedding argument](embedding.md) · [Issue #1726](https://github.com/1337isnot1337/solved-conjectures/issues/1726). Written argument and author checks. No independent mathematical review or external refereeing. The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) is in force on this date.
+
+**18 December 2026.** The [Lean proof and replay commands](../../docs/verification/shared-lean-20261218.md#fastjlmain) cover the full embedding and restricted isometry statements. The [submatrix theorem](../../lean/Conjectures/FastJLMain.lean) chooses a good rotation in every power-of-two order, so the distribution can put probability one on it. The formal argument does not estimate the success probability of the specific random layers in the written proof.
 
 ## Target and attribution
 

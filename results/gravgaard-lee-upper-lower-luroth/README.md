@@ -8,3 +8,9 @@ Lean formalization is complete for every threshold `k ≥ 2`. The [final theorem
 - [Independent constructive proof](DIRECT-REFINEMENT.md)
 - [Independent audit and prior work](AUDIT.md)
 - [Discovery issue #458](https://github.com/1337isnot1337/solved-conjectures/issues/458)
+
+## Prove2Me submissions
+
+- [Exact upper/lower interval for every threshold](../../integrations/prove2me/missions/gravgaard-lee-upper-lower-luroth/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_90/hex_dd/Sol_Prove2MeUpperLowerLurothInterval_exact_interval.lean) · [@もち](https://prove2.me/submissions/32eaf4a3-848f-47a8-8844-98bab1f96803) · 2026-12-09
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

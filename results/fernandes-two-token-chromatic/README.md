@@ -21,3 +21,9 @@ and not complete, with chromatic number six, while its two-token graph has
 chromatic number five. The theorem `not_conjectureA1` refutes the statement
 for all finite graphs. The arbitrarily large join counterexamples are not
 formalized. The proof has independent project review, not external refereeing.
+
+## Prove2Me submissions
+
+- [An eleven-vertex graph with a strictly lower two-token chromatic number](../../integrations/prove2me/missions/fernandes-two-token-chromatic/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_b1/hex_b7/Sol_Prove2MeTokenChromatic_counterexample.lean) · [@frknbls](https://prove2.me/submissions/a42bd82c-7210-4b3a-bcd8-3ddf746f71c0) · 2026-12-02
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

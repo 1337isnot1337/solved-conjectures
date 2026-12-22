@@ -1,6 +1,8 @@
 # Erdős–Galvin–Hajnal’s half-overlap hypergraph problem
 
-**Affirmative in ZFC for every uniformity in the original problem.** Cinna Davis proved the result by applying a strong coloring of ordinal pairs. The written proof received independent internal review. There is no Lean formalization.
+**Affirmative in ZFC for every uniformity in the original problem.** Cinna Davis proved the result by applying a strong coloring of ordinal pairs. The written proof received independent internal review.
+
+**Lean status:** partial. Lean resolves Problem 11 for every width at least two. The entire existence range, including odd uniformities, holds at every successor of an infinite regular cardinal. The separate consistency and nonexistence results in the threshold table remain outside this check. [Lean source](../../lean/Conjectures/EGHHalfOverlap.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#eghhalfoverlap)
 
 [Original Problem 11](https://www.renyi.hu/~p_erdos/1975-24.pdf) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1040)
 

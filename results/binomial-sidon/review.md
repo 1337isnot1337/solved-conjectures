@@ -33,4 +33,4 @@ I found no earlier proof for either row, or for the general construction in (3).
 
 Run `python3 -I -B verify.py` with Python 3.12 or later. On 11 December 2026 the [script](verify.py) decoded all 15,625 triples for each of $`(u,L)=(1,2)`$ and $`(2,1)`$ in the six-term example, and 200 reproducible longer samples with $`(u,L)=(6,9)`$. It also constructed a 16-element set by applying three layers to the binary form $`(2,3)`$. It checked all $`16^5=1{,}048{,}576`$ ordered inputs of the ten-term example by separating the positive difference sets of the two partial sumsets after checking injectivity of each partial sum.
 
-These are exact checks on finite examples. The proof uses no computation. I performed a self-review. There is no independent mathematical review, external refereeing or Lean verification.
+These are exact checks on finite examples. The proof uses no computation. I performed a self-review. This self-review predates the [Lean verification](../../docs/verification/shared-lean-20261218.md#binomialsidonweighted). There has been no independent mathematical review or external refereeing.
