@@ -106,7 +106,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **104.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | 🟡 | **241.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
 | **104.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | 🟡 | **241.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
 | **104.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **249.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ⬜ |
-| **104.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **249.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ⬜ |
+| **104.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **249.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ✅ |
 | **104.** [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | ⬜ | **249.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ⬜ |
 | **104.** [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | ⬜ | **249.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ⬜ |
 | **104.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | ⬜ | **249.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |

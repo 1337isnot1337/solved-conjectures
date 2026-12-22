@@ -3356,7 +3356,7 @@ python3 results/chen-khare-sahi-jack/independent_gram_check.py
 python3 results/chen-khare-sahi-jack/lean_certificate.py
 ```
 
-The [proof of Simon's Tricomi determinant conjecture](../results/simon-tricomi-wronskian/PROOF.md) is analytic. The [exact regression](../results/simon-tricomi-wronskian/check_identity.py) checks the differentiated determinant identity on 78 rational arrays through order six. The [self-audit](../results/simon-tricomi-wronskian/audit.md) explains the two shifts of the moment index and the boundary cases.
+The Lean module [`SimonTricomiWronskian.lean`](../lean/Conjectures/SimonTricomiWronskian.lean) proves Simon’s Tricomi determinant conjecture and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/simon-tricomi-wronskian/FORMALIZATION.md). The [proof of Simon's Tricomi determinant conjecture](../results/simon-tricomi-wronskian/PROOF.md) is analytic. The [exact regression](../results/simon-tricomi-wronskian/check_identity.py) checks the differentiated determinant identity on 78 rational arrays through order six. The [self-audit](../results/simon-tricomi-wronskian/audit.md) explains the two shifts of the moment index and the boundary cases.
 
 ```bash
 python3 results/simon-tricomi-wronskian/check_identity.py

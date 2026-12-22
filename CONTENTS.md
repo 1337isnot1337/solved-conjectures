@@ -1111,7 +1111,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Result | Finding | Lean | Evidence |
 | :--- | :--- | :---: | :--- |
-| [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | The weighted determinant has strictly negative derivative for every order and all positive parameters above Simon's staircase, including the boundary. A ratio identity gives the sign even when the first moment diverges. | Not formalized | [Proof](results/simon-tricomi-wronskian/PROOF.md) · [Source comparison and self-audit](results/simon-tricomi-wronskian/audit.md) · [Exact check](results/simon-tricomi-wronskian/check_identity.py) |
+| [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | The weighted determinant has strictly negative derivative for every order and all positive parameters above Simon's staircase, including the boundary. A ratio identity gives the sign even when the first moment diverges. | Complete | [Proof](results/simon-tricomi-wronskian/PROOF.md) · [Source comparison and self-audit](results/simon-tricomi-wronskian/audit.md) · [Exact check](results/simon-tricomi-wronskian/check_identity.py) · [Lean scope](results/simon-tricomi-wronskian/FORMALIZATION.md) |
 
 ## Mittag–Leffler functions and stochastic ordering
 

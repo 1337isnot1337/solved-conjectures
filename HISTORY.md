@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Simon’s Tricomi determinant conjecture
+
+A new Lean module proves [Simon’s conjecture](results/simon-tricomi-wronskian/FORMALIZATION.md) with no assumed hypotheses: for every order and all positive parameters above the staircase, the weighted Tricomi determinant is positive and strictly decreasing on the positive half-line. The derivative identity is proved algebraically for Hankel matrices, without analytic continuation. The entry’s Lean status is now full. The module uses only the standard axioms.
+
 ## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
 The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.
