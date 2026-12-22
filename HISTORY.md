@@ -4,6 +4,26 @@
 
 A new Lean module proves the [local transversal bound](results/erdos-616-local-transversals/FORMALIZATION.md) $`\lceil(r+2)/(5+10^{-8})\rceil`$ for every $`r\ge3`$, with no unproved hypotheses and for families of any size. The optimal bound remains open. The module uses only the standard axioms.
 
+## 21 December 2026 — Verify both bounds for locally Ramsey graphs
+
+The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.
+
+## 21 December 2026 — Verify the subspace perturbation thresholds
+
+The [Lean proof](results/kmm-subspace-perturbation/README.md#verification) establishes the thresholds $`d/2`$ and $`\sqrt3\,d/2`$ of Kostrykin, Makarov and Motovilov for possibly unbounded self-adjoint operators. It constructs the spectral projections, proves that they are unique and gives a two-dimensional example of sharpness for each threshold.
+
+## 20 December 2026 — Verify Grinshpan’s coefficient inequalities and the permanental compound algorithm
+
+The [coefficient proof](results/goodman-multivalent/README.md#lean-verification) supplies the analytic estimates required by the earlier reduction and establishes Grinshpan’s inequalities.
+
+The [permanental compound algorithm](results/perron-root-permanental-compounds/README.md#lean-verification) now includes the permanent sampler, support test and a polynomial bound on the counted operations.
+
+## 20 December 2026 — Verify the eight-cycle thresholds and four-critical degree order
+
+The [four-critical construction](results/erdos-1032-order/REVIEW.md#lean-proof) matches Ethan Yang’s upper bound in order of growth and gives attainment at each sufficiently large order.
+
+The [eight-cycle proof](results/fox-sudakov-eight-cycles/audit.md#lean-checks) verifies both exponent classifications. It includes Li’s ordinary positive theorem and determines the sparse order through the transition at three quarters.
+
 ## 20 December 2026 — Verify fixed-radius Moore bounds and the fixed-degree progression in Lean
 
 The [Moore bounds](results/moore-fixed-radius/README.md#lean-verification) include the positive-gap cases at girths eight and twelve, the exclusion of equality at ten, and the power bounds at higher even girths. They also cover bipartite diameter, the uniform odd-girth and diameter estimates, and the four-fifths defect bound at diameter three. The linear defect question remains open.

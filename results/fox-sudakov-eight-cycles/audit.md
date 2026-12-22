@@ -1,6 +1,6 @@
 # Sources and proof audit
 
-The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/64684c3a34f5c08d4012df7aaaae50803b18bdf3/research/fox-sudakov-eight-cycles) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1391) record the progression from a sparse estimate to the full exponent classification. The proofs have author checks only. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent review, Lean verification or peer review.
+The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/64684c3a34f5c08d4012df7aaaae50803b18bdf3/research/fox-sudakov-eight-cycles) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1391) record the progression from a sparse estimate to the full exponent classification. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The written proofs have had author checks only, with no independent review or refereeing.
 
 ## Sources and scope
 
@@ -14,6 +14,17 @@ On 11 December 2026 I searched the authors, source identifiers, problem number, 
 The project comparison covered the catalogues on both branches, research notes, issues and PRs. It located the screening notes and the separate strong six-cycle project. The external search covered the Omega tracker and dev problem tree, Principia Math source, Lee Marshall’s results and releases, formal-conjectures, Mathlib, Open Math Agents, Justin Sun Prize submissions, personal repositories, graph-theory-AI, open-problems-catalog and count-ex-machina. Some large tree and search results were truncated. I found no earlier matching sparse law in this bounded search. It cannot certify novelty.
 
 Before promotion I repeated the paper, author, source identifier, forum, deposit, citation and GitHub searches. The two research packages were the only matching proof projects here. The cited 2026 arXiv versions were still current in the records I could access. The prepublication OpenAlex search and Li citation request to Semantic Scholar were rate-limited. For Wikipedia I used the earlier successful check after a repeat request was refused. Some broad results were truncated. These are bounded checks.
+
+## Lean checks
+
+The [threshold check](https://github.com/1337isnot1337/solved-conjectures/issues/1391#issuecomment-7880864387) covers the [ordinary and incident-edge classifications](../../lean/Conjectures/EightCycleThreshold.lean). [`EightCycle.positive`](../../lean/Conjectures/EightCycleExponent.lean) proves the incident-edge guarantee for $`n\ge 32^6`$ when $`\beta\le 1/3`$ and $`m\ge n^{2-\beta}`$. [`EightCycle.converse`](../../lean/Conjectures/EightCycleConverse.lean) rules out even the ordinary quadratic guarantee for $`1/3\lt\beta\lt1`$.
+
+The [sparse check](https://github.com/1337isnot1337/solved-conjectures/issues/1391#issuecomment-7881039779) covers the following results for ordinary connectivity.
+
+* [`EightCycle.sparse_lower`](../../lean/Conjectures/EightCyclePathLower.lean) proves the bound $`f_4(n,m)\ge c(1+\min\{d,d^4/n\})`$ for $`d=m/n`$ and every positive edge count. [`EightCycle.sparse_order`](../../lean/Conjectures/EightCycleSparseFinal.lean) proves $`f_4(n,m)=\Theta(1+d^4/n)`$ for $`m/n=\Theta(n^\alpha)`$ at each fixed $`0\lt\alpha\le 1/3`$. For $`\alpha\lt1/3`$, the Lean proof uses a [finite-field construction](../../lean/Conjectures/EightCyclePlaneEndpoint.lean) that avoids the Lang–Weil estimate used in the written proof.
+* At $`m=\lceil n^{2-\beta}\rceil`$, [`EightCycle.dense_order`](../../lean/Conjectures/EightCycleDenseSharp.lean), [`EightCycle.middle_order` and `EightCycle.constant_order`](../../lean/Conjectures/EightCycleSparseFinal.lean) give the three matching orders in the [table](README.md). [`EightCycle.unbounded_iff`](../../lean/Conjectures/EightCycleOrders.lean) proves that an unbounded guarantee is possible exactly when $`\beta\lt3/4`$ in the range $`0\lt\beta\lt1`$. The sharp order remains open for $`1/3\lt\beta\lt2/3`$.
+
+Lean accepted [25 new threshold modules](https://github.com/1337isnot1337/solved-conjectures/commit/e72a37633e0bd8fc2a8296694e90ddcbfdcad5aa) and [53 new sparse modules](https://github.com/1337isnot1337/solved-conjectures/commit/19eb9b2fd28d5d0003d2cd9441ed3fa602325fbc) under strict checks. Neither record reports a separate kernel replay.
 
 ## Points checked in the written arguments
 

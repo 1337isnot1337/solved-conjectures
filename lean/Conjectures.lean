@@ -2525,4 +2525,13 @@ import Conjectures.MooreEvenFinal
 import Conjectures.MooreEvenResult
 import Conjectures.MooreNormResult
 import Conjectures.CageMassEnd
+import Conjectures.EightCycleGuarantee
+import Conjectures.Erdos1032Result
+import Conjectures.EightCycleSparseFinal
+import Conjectures.CompoundTraceMain
+import Conjectures.GrinshpanMain
+import Conjectures.GrinshpanUnconditional
+import Conjectures.CompoundTraceFpras
+import Conjectures.KMMSharp
+import Conjectures.LocRamLower
 import Conjectures.Erdos616LocalTransversals
