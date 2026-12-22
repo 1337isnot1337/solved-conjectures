@@ -58,7 +58,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **65.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **212.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | 🟢 |
 | **66.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | 🟡 | **213.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
 | **67.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **214.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ✅ |
-| **68.** [Bell–Skandera conjecture](results/bell-skandera/) | ⬜ | **215.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |
+| **68.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **215.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |
 | **69.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | ⬜ | **216.** [Malek's conjecture](results/malek-subpermanent/) | 🟡 |
 | **70.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | 🟡 | **217.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | 🟡 |
 | **71.** [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | 🟡 | **218.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |

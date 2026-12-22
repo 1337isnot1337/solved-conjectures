@@ -17582,7 +17582,21 @@ run_cmd do
     `RainbowSevenCycle.threshold_palette_linear_error,
     `RainbowSevenCycle.exact_odd_cycle_threshold,
     `RainbowSevenCycle.exact_one_extra_edge_threshold,
-    `RainbowSevenCycle.exact_seven_cycle_one_extra_edge]
+    `RainbowSevenCycle.exact_seven_cycle_one_extra_edge,
+    `BellSkandera.bell_skandera,
+    `BellSkandera.realizable_irreducible,
+    `BellSkandera.realizable_of_irreducible,
+    `BellSkandera.realizable_poly_of_minShadow_le,
+    `BellSkandera.realizable_of_minShadow_le,
+    `BellSkandera.shadow_of_irreducible,
+    `BellSkandera.arith_bounds,
+    `BellSkandera.newton,
+    `BellSkandera.newton_nat,
+    `BellSkandera.approx_quarter,
+    `BellSkandera.approx_const,
+    `BellSkandera.minShadow_psi,
+    `BellSkandera.window_large,
+    `BellSkandera.window_terminal]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

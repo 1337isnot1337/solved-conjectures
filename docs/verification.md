@@ -2602,7 +2602,7 @@ For every integer maximum degree from eight, Lean constructs a finite simple gra
 
 ## Bell–Skandera conjecture
 
-Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
+The Lean module [`BellSkandera.lean`](../lean/Conjectures/BellSkandera.lean) and its submodules prove the theorem in every degree. See the [formalization scope](../results/bell-skandera/FORMALIZATION.md). Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
 
 ## Alexandersson’s border-strip conjecture
 

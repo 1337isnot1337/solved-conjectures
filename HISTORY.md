@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the Bell–Skandera conjecture
+
+New Lean modules prove the [Bell–Skandera conjecture](results/bell-skandera/FORMALIZATION.md) in every degree with no assumed theorem. If a polynomial has natural number coefficients, constant term one and only real zeros, its coefficients count the faces of a finite simplicial complex. The sufficiency half of the Kruskal–Katona theorem, Newton’s inequalities, a trace bound of Smyth’s type and bounds in the style of Shing and Xie are proved in the form needed. A finite check of cells replaces the interpolation. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the seven-cycle density curve and exact odd-cycle thresholds
 
 Twenty-nine new Lean modules prove all five questions and the exact odd-cycle threshold in [`results/rainbow-seven-cycle/`](results/rainbow-seven-cycle/FORMALIZATION.md) with no assumed theorem. Spectral cleaning (`scarce_walks_lemma` and `walk_to_cycle_cleaning`) avoids Szemerédi’s regularity lemma, using spectral coordinates, Prokhorov compactness, an $`L^2`$ kernel and dyadic martingale convergence. Above edge density $`1/4`$, both the minimum rainbow palette and the minimum largest pairwise-compatible family divided by $`n^2`$ converge to $`q-s^3`$ where $`q=1/2-3s^2+4s^3`$. At $`\lfloor n^2/4\rfloor+1`$ edges, linear stability holds uniformly for all odd $`7\le\ell\le c_0 n`$, yielding the $`O(n)`$ palette error, qualitative stability and compatible-family bound. For $`1\le j\le cn`$ extra edges and odd $`7\le\ell\le cn`$, `exact_odd_cycle_threshold` determines both exact minima and characterizes all extremal graphs as the balanced two-clique cut-vertex hosts. The modules use only the standard axioms.
