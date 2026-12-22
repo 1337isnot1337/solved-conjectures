@@ -1,8 +1,13 @@
 # Lean formalization of the square-modulus density criterion
 
-The module `Erdos676SquareDensity` formalizes [Theorem 1](proof.md) completely, together with the reciprocal-sum specializations of Erdős's question. Everything is proved from elementary counting in Lean. No published result is assumed, and there are no hypotheses standing in for the argument. The only axioms are `propext`, `Classical.choice` and `Quot.sound`.
+Two modules formalize all the numbered results of the [written proof](proof.md).
 
-[Lean source](../../lean/Conjectures/Erdos676SquareDensity.lean)
+- `Erdos676SquareDensity` proves Theorem 1, together with the reciprocal-sum specializations of Erdős's question. [Lean source](../../lean/Conjectures/Erdos676SquareDensity.lean)
+- `Erdos676Concentration` proves Theorem 2, Corollary 3 and Corollary 4. It imports the first module and uses its definitions and counting lemmas. [Lean source](../../lean/Conjectures/Erdos676Concentration.lean)
+
+No published result is assumed, and there are no hypotheses standing in for the argument. The only axioms are `propext`, `Classical.choice` and `Quot.sound`.
+
+# Theorem 1: the density criterion
 
 ## Definitions
 
@@ -59,18 +64,89 @@ The formal estimates differ from the written ones only in bookkeeping. Each fini
 
 where $Z(n)$ counts the truncated hits at bases in $I$. Choosing $t$ small, $R$ large and then $M$ large gives relative variance below any $\varepsilon$, which is all that Theorem 1 needs.
 
-## Not covered
+These estimates suffice for Theorem 1 but not for Theorem 2, because the additive constant called $`C_I`$ in this display depends on $`I`$, $`R`$ and $`t`$ in an unspecified way. (In Theorem 2 the notation $`C_I(n)`$ means the number of hits.) The second module proves the uniform version.
 
-- Theorem 2, the uniform estimate (2) with error $\log(2+M)/M+W^2/(XM^2)$ for $I\subseteq[2,Y]$ with $Y$ allowed to grow with $X$, is not formalized in that form. `second_moment` is a weaker estimate for a fixed finite family, with an unspecified constant $C$ that depends on $I$, $R$ and $t$, and it should not be described as Theorem 2.
-- Corollary 3 (strong law for random profinite integers) and Corollary 4 (one-sided approximation by square denominators for Lebesgue-almost every real) are not formalized.
-- The comparison with the Duffin–Schaeffer route in [the audit](audit.md) is not formalized.
+# Theorem 2 and Corollaries 3 and 4
 
-## Checking
+## Definitions in the second module
 
-Build the module under the default lakefile settings, which include `-M4500`:
+- `dens w m` is $`d_m=w_m/m^2`$.
+- `hitCount w a0 I n` is $`C_I(n)`$, the number of $`m\in I`$ with a hit (1).
+- `UniformResidues μ z` says that $`z`$ gives a residue $`z_h(\omega)`$ in `ZMod h` for every $`h\ge1`$, with three properties. Each event $`z_h=a`$ is measurable. Each residue $`a`$ modulo $`h`$ has measure exactly $`1/h`$. If $`h`$ divides $`k`$, then $`z_k`$ reduces to $`z_h`$.
+- `ProfiniteInt` is the set of families $`(x_h)_{h\ge1}`$ in the product of all `ZMod h` that are consistent under divisibility. It is a closed subgroup of a compact group. `ProfiniteInt.haar` is its normalized Haar measure, and `ProfiniteInt.residue h` is reduction modulo $`h`$.
 
-```text
-cd lean && lake build Conjectures.Erdos676SquareDensity
+## Theorem 2
+
+**Lean excerpt**
+
+```lean
+theorem erdos676_concentration (a0 : ℕ) (ha0 : 1 ≤ a0) :
+    ∃ C : ℝ, 0 < C ∧ ∀ (X Y : ℕ) (I : Finset ℕ) (w : ℕ → ℕ) (η : ℝ),
+      1 ≤ X → I ⊆ Icc 2 Y → (∀ m ∈ I, w m ≤ m ^ 2) → 1 ≤ ∑ m ∈ I, dens w m →
+      0 < η → η ≤ 1 →
+      (((Icc 1 X).filter (fun n =>
+          η * ∑ m ∈ I, dens w m ≤ |(hitCount w a0 I n : ℝ) - ∑ m ∈ I, dens w m|)).card : ℝ) ≤
+        C * X / η ^ 2 * (Real.log (2 + ∑ m ∈ I, dens w m) / (∑ m ∈ I, dens w m) +
+          (∑ m ∈ I, (w m : ℝ)) ^ 2 / (X * (∑ m ∈ I, dens w m) ^ 2))
 ```
 
-`lake env lean -DwarningAsError=true Conjectures/Erdos676SquareDensity.lean` also succeeds. `#print axioms` reports `[propext, Classical.choice, Quot.sound]` for every main theorem above and for `second_moment`. The module is not yet imported by `lean/Conjectures.lean`.
+This is the estimate (2) multiplied by $`X`$. The constant is chosen after $`a_0`$ and before all other data. The proof gives $`C=8a_0+152`$. `erdos676_concentration_cutoff` inserts $`W\le Y^2M`$, so that the second error term becomes $`Y^4/X`$.
+
+`second_moment_uniform` is the estimate (7) with explicit constants, as a sum over $`1\le n\le X`$. It holds for every $`R\ge1`$ and every finite family of bases, without the condition $`M\ge1`$.
+
+## Corollary 3
+
+**Lean excerpt**
+
+```lean
+theorem erdos676_strong_law_profinite (w : ℕ → ℕ) (hw : ∀ m, 2 ≤ m → w m ≤ m ^ 2)
+    (hM : Tendsto (fun Y => ∑ m ∈ Icc 2 Y, dens w m) atTop atTop) (ε : ℝ) (hε : 0 < ε) :
+    ∀ᵐ z ∂ProfiniteInt.haar, ∃ K : ℝ, ∀ Y : ℕ,
+      |(((Icc 2 Y).filter (fun m => (z.residue (m ^ 2)).val < w m)).card : ℝ) -
+          ∑ m ∈ Icc 2 Y, dens w m| ≤
+        K * (√(∑ m ∈ Icc 2 Y, dens w m) *
+          Real.log (2 + ∑ m ∈ Icc 2 Y, dens w m) ^ (2 + ε))
+```
+
+For each $`\varepsilon\gt0`$ and almost every $`z`$ there is one constant $`K`$, depending on $`z`$ and $`\varepsilon`$, that works for **every** cutoff $`Y`$, including those with $`M_Y\lt1`$. When $`M_Y=0`$ all widths up to $`Y`$ vanish and both sides are zero.
+
+`strong_law_uniformResidues` is the same statement for any measure space with a family satisfying `UniformResidues`. `ProfiniteInt.uniformResidues` proves that Haar measure satisfies it, so the random variable exists and is not a hypothesis. The written proof describes the variable by independent uniform digits. Lean uses Haar measure on consistent residues instead and does not prove the digit description. The argument only needs uniform, consistent reductions.
+
+## Corollary 4
+
+**Lean excerpt**
+
+```lean
+theorem erdos676_metric (h : ℕ → ℕ) (hinj : Function.Injective h) (hpos : ∀ i, 0 < h i)
+    (δ : ℕ → ℝ) (hδ0 : ∀ i, 0 ≤ δ i) (hδ1 : ∀ i, δ i ≤ 1)
+    (hS : Tendsto (fun N => ∑ i ∈ range N, δ i) atTop atTop) (ε : ℝ) (hε : 0 < ε) :
+    ∀ᵐ x : ℝ, ∃ K : ℝ, ∀ N : ℕ,
+      |(((range N).filter (fun i => Int.fract ((h i : ℝ) ^ 2 * x) < δ i)).card : ℝ) -
+          ∑ i ∈ range N, δ i| ≤
+        K * (√(∑ i ∈ range N, δ i) * Real.log (2 + ∑ i ∈ range N, δ i) ^ (2 + ε))
+```
+
+The distinct positive integers $`h_i`$ come in any order, the $`\delta_i`$ are arbitrary reals in $`[0,1]`$, and "almost every" refers to Lebesgue measure on the real line. Indices start at $`0`$, so `range N` is the first $`N`$ terms. One $`K`$, depending on $`x`$ and $`\varepsilon`$, works for every $`N`$.
+
+## How the second module follows the written argument
+
+- **Pairs.** The integral in (5) is replaced by a sum over the thresholds $`t=2^{-k}`$ (`dyadic_threshold`, `sum_roomErr_le`), using the weight bound of the first module at each threshold. For (6), `count_same_le` counts the common offsets and `sum_sameErr_le` sums over the larger reduced base $`v\le R`$, which gives the factor $`1+\log R`$.
+- **Maximal inequality.** `maximal_inequality` is the bin argument, with the dyadic decomposition proved directly in `dyadic_chain`. It uses $`2^{j+1}`$ bins, so that mass exactly $`2^j`$ needs no separate case.
+- **Residues.** The written proof truncates the residue tests themselves. Lean applies the maximal inequality to truncated hits of integers $`1\le n\le X`$ and lets $`X\to\infty`$ through multiples of a common multiple $`L`$ of the squares. The tests are periodic modulo $`L`$, and the endpoint errors disappear in the limit. The result is `residue_maximal`, a bound for the residues modulo $`L`$ with no truncation in its statement.
+- **Borel–Cantelli.** `strong_law_of_maximal` turns the finite estimates into an almost sure bound. It serves both corollaries.
+- **Real numbers.** `rational_maximal` is the change of variables $`z_0=\lfloor L^2x\rfloor`$ for widths with a common denominator. `real_maximal` approximates general widths from below inside each finite estimate, with total error at most $`1`$ in the expected count and a small exceptional measure. The written proof makes one approximation for the whole sequence and uses Borel–Cantelli a second time. Integer translations extend the result from the unit interval to the real line.
+
+# Not covered
+
+- The description of a random profinite integer by independent uniform digits, as explained under Corollary 3.
+- The comparison with the Duffin–Schaeffer route in [the audit](audit.md).
+
+# Checking
+
+Build the modules under the default lakefile settings, which include `-M4500`:
+
+```text
+cd lean && lake build Conjectures.Erdos676SquareDensity Conjectures.Erdos676Concentration
+```
+
+`lake env lean -DwarningAsError=true` also succeeds on both files. `#print axioms` reports `[propext, Classical.choice, Quot.sound]` for every main theorem above.

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the concentration estimate for Erdős’s square-modulus question
+
+A new Lean module proves [Theorem 2 and Corollaries 3 and 4](results/erdos-676-square-density/FORMALIZATION.md) with no assumed theorem. They are the uniform bound for the number of hitting bases of a random integer, the strong law for a random profinite integer, and the count of one-sided approximations with square denominators for almost every real number. Theorem 1 was formalized earlier, so all numbered results of the written proof are now covered. The module uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
