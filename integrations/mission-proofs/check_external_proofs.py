@@ -22,6 +22,15 @@ MISSIONS = [
     "erdos-bounded-blocking-set/goal",
     "multicolor-steiner-sail/linear-threshold",
     "de-berg-sadhukhan-spieksma-stable-domination-threshold/goal",
+    "darcais-distinct-right-half-plane-zeros/goal",
+    "chern-fu-lin-joint-eulerian/goal",
+    "erz-big-descent-schur/goal",
+    "fractional-general-position-square-grids/goal",
+    "weighted-complement-connectivity/goal",
+    "roos-seiringer-kernel/goal",
+    "chen-parity-free-exact-one-marker/goal",
+    "braun-bruegge-fixed-matching-facets/goal",
+    "de-verclos-projective-rigidity/goal",
 ]
 
 
