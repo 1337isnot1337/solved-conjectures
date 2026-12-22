@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the sharp constants for minimal covering systems
+
+A new Lean module proves Martins’s upper bounds for [minimal covering systems with distinct moduli](results/erdos-1188-covering-systems/FORMALIZATION.md), which the earlier Lean proof took as a hypothesis. For every integer $`x\ge2`$ it gives $`k(x)\le(1-\log2)x+24x/\log x`$ and $`\log F(x)\le(1-\log2)x\log x+25x`$. With the lower bounds proved earlier, both limits in Martins’s Question 6.7 now hold in Lean with no hypothesis. The module also proves that systems omitting at least $`\varepsilon x`$ of the eligible moduli are rare, which is the first consequence in the last section of the written proof. The statement there on prescribing large moduli is not formalized. The modules use only the standard axioms.
+
 ## 22 December 2026 — unconditional Lean proof of the reciprocal growth theorem
 
 A new Lean module proves the divisor estimate that the [reciprocal growth theorem](results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md) took from a paper of Ford. With $`\delta=1-(1+\log\log2)/\log2`$ there is a constant $`C`$ such that at most $`CZ/(\log y)^\delta`$ positive integers up to $`Z`$ have a divisor in $`(y,8y]`$, for all $`y\ge2`$ and $`Z\ge y^2`$. The proof is elementary and does not use Ford’s theorem. Together with the earlier construction, the theorem now holds in Lean with no hypothesis: some increasing sequence of positive integers, no term of which is a sum of two or more consecutive terms, has reciprocal sum of exact order $`(\log\log x)^2`$. The modules use only the standard axioms.
