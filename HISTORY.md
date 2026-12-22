@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the asymptotic modes of plactic centralizer coefficients
+
+A new Lean module proves the [asymptotic position of every mode](results/sagan-wilson-plactic-mode/FORMALIZATION.md) of the plactic centralizer coefficients with no assumed theorem. Every mode $`k_n`$ satisfies $`k_n/n\to1/(2\log2)`$, both for the coefficients of Sagan and Wilson and for the numbers of packed centralizer words. Their Conjecture 7.3(d) therefore fails for all sufficiently large $`n`$. The failure at length ten was proved earlier. The module proves the facts about the plactic monoid that the written proof cites. It uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
