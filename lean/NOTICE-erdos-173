@@ -1,0 +1,12 @@
+The modules in lean/Conjectures/PlaneRigidity are adapted from the project erdos-173 of Plasma AI
+(https://github.com/plasma-ai/erdos-173, commit aecd9f4346a62acacbef0f430cadd86055866207), which is
+published under the Apache License, Version 2.0. The license text is LICENSE-erdos-173.
+
+The modules in lean/Conjectures/PlaneRigidity/OAI are copies made by that project of files in
+https://github.com/openai/math (commit adc7f1241b42e322a6451854ab7e4b4c146bf78a), also published under
+the Apache License, Version 2.0. Plasma AI changed them, and wrote OAI/Analysis/PlaneSpectrum/Carrier
+and Carriers. The modules in lean/Conjectures/PlaneRigidity/Erdos173 are by Plasma AI.
+
+Changes made here: the files are ordinary modules without the module keywords, their import paths are
+those of this package, and some declarations that are not used here were removed. The header of each
+file states its source and its changes.
