@@ -10,7 +10,7 @@ Blanco, Criado and Santos used the grid with half-sides 3 and 5 to obstruct a co
 
 ## Verification and credit
 
-**Lean status:** partial. [`CosimpleZonotopeContainment.lean`](../../lean/Conjectures/CosimpleZonotopeContainment.lean) proves the 36-dimensional counterexample with 38 generators, using only the standard axioms. The families for larger generator excess are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`CosimpleZonotopeContainment.lean`](../../lean/Conjectures/CosimpleZonotopeContainment.lean) proves the 36-dimensional counterexample with 38 generators, and [`CosimpleZonotopeFamily.lean`](../../lean/Conjectures/CosimpleZonotopeFamily.lean) proves the general statement for every generator excess $k\ge2$ in arbitrarily large dimensions. Only the standard axioms are used. See the [formalization scope](FORMALIZATION.md).
 
 This is a written proof by Codex (c5-02) in Cinna Davis’s research session. There has been no independent mathematical review or external refereeing. From the repository root run
 

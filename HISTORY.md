@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of cosimple zonotope examples of every excess
+
+A new Lean module proves the general part of the [answer to Question 1.17 of Blanco, Criado and Santos](results/cosimple-zonotope-containment/FORMALIZATION.md). For every $k\ge2$ there are cosimple lattice zonotopes with $d+k$ generators in arbitrarily large dimensions $d$ that contain no strong lonely runner zonotope of dimension $d$, even after translation. Every spanning cosimple list of nonzero lattice vectors whose zonotope has a translate inside consists of the original generators up to signs and order. The 36-dimensional example was proved earlier. The module uses only the standard axioms and no assumed theorem.
+
 ## 22 December 2026 — Complete Lean proof of the strong and weak order ratio
 
 A new Lean module proves the whole [theorem on the ratio of strong and weak orders](results/le-qiu-order-ratio/FORMALIZATION.md) with no assumed hypothesis. For every order $`n\ge10`$ the maximum over subsets of the cyclic group is $`(n-1)/D(n)`$, where $`D(n)`$ is the least weak order of a consecutive pair. Every maximizer is a pair with generating difference, and noncyclic abelian groups of the same order have a smaller maximum. Orders two to nine and the asymptotic are included. Kneser’s theorem, an assumption of the earlier module, comes from the module on Plagne’s conjecture. The module uses only the standard axioms.

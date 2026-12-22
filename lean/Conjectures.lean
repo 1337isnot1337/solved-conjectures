@@ -2629,3 +2629,4 @@ import Conjectures.AbreuBrondaniEqualityCase
 import Conjectures.JeffriesHypertournamentsPolynomial
 import Conjectures.BeterminColdSpots
 import Conjectures.LeQiuExactRatio
+import Conjectures.CosimpleZonotopeFamily
