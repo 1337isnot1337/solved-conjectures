@@ -18,6 +18,14 @@ These are partial Lean proofs on the research branch. The [tracking note](https:
 * [Linear hypergraphs](Conjectures/YanPengLinearPerfection.lean) proves the clique lower bound in [Yan and Peng's question](https://github.com/1337isnot1337/solved-conjectures/issues/1648). For a pair-covering family the exact Lagrangian density would also give the bound for the normalized edge count $`r! |E| / n^r`$, attained on balanced multipartite examples. The Lagrangian upper bound remains a hypothesis.
 * [Slow bases](Conjectures/RuzsaSlowBases.lean) combines finite stages given support and representation estimates. It also proves carry determination, counts roots of a two-parabola equation and splits an exponential moment. Constructing the stages at the [proposed rate](https://github.com/1337isnot1337/solved-conjectures/issues/1533) remains open in Lean.
 
+### Maximum independent sets
+
+The [finite graph proof](Conjectures/DensityFolkmanDefs.lean) uses Mathlib’s clique and independent-set definitions. It proves the complement translation, the balanced blow-up estimates and the [conditional Folkman bounds](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/bollobas-erdos-tuza-maximum-sets/density-folkman.md) with the lower and upper bounds on the same graph. The logarithmic exponent in the assumed estimate is a natural number here.
+
+The [incidence argument](Conjectures/DensityFolkmanSymplectic.lean) checks both directions of the [lifting step](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/bollobas-erdos-tuza-maximum-sets/lines.md). A nonempty independent set in the lift maps injectively to one in the base graph at a common point. In the other direction, choosing one available preimage per vertex lifts an independent set into the prescribed subset. With at least one line the independence number is exactly $`s`$ if the base graph has independence number $`s`$ and the incidence maps are injective with independent images. The incidence axioms and the variance bound are hypotheses. The file also proves the count of exceptional points from that variance bound.
+
+The [routing calculations](Conjectures/DensityFolkmanAccounting.lean) count blocked slots at senders and relays. They characterize strict order on selected leaves by the existence of cuts in the binary tree. The last cancellation uses the total charge inequality as an input. Constructing the network and proving the uniform hitting estimate remain open in Lean.
+
 ### Positive summands and the endpoint estimates
 
 [Ordered representations](Conjectures/RuzsaCounts.lean) identifies the finite count with a set of pairs. For an arbitrary set both summands must be positive. When every member is positive the extra conditions can be dropped. This distinction matters for sets containing zero.

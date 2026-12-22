@@ -1,6 +1,9 @@
 import Conjectures.BermondBollobasAllGirthsPolys
 import Conjectures.Bessel
 import Conjectures.CageSpectrum
+import Conjectures.DensityFolkmanAccounting
+import Conjectures.DensityFolkmanDefs
+import Conjectures.DensityFolkmanSymplectic
 import Conjectures.FolkmanDensity
 import Conjectures.GyarfasNearlyBipartite
 import Conjectures.JalanMoshkovitzBiasCore
