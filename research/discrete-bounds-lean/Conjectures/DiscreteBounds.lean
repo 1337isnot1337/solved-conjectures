@@ -38,9 +38,17 @@ import Conjectures.RuzsaRoots
 import Conjectures.RuzsaSlowBases
 import Conjectures.RuzsaTransfer
 import Conjectures.SimplexCoverAmbient
+import Conjectures.SimplexCoverAxis
 import Conjectures.SimplexCoverCell
+import Conjectures.SimplexCoverCube
 import Conjectures.SimplexCoverDefs
 import Conjectures.SimplexCoverFaces
+import Conjectures.SimplexCoverLayers
+import Conjectures.SimplexCoverMargin
+import Conjectures.SimplexCoverOdd
+import Conjectures.SimplexCoverOpposite
+import Conjectures.SimplexCoverReflect
+import Conjectures.SimplexCoverSigns
 import Conjectures.SimplexCoverSupport
 import Conjectures.YanPengLinearPerfection
 

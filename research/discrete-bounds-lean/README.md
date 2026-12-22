@@ -37,7 +37,15 @@ For [the covering problem](https://github.com/1337isnot1337/solved-conjectures/i
 * [Disjoint supports](Conjectures/SimplexCoverSupport.lean) gives a Cauchy–Schwarz estimate for arbitrary centered vectors, including zero. The [transfer argument](Conjectures/SimplexCoverCell.lean) allocates each coordinate excess to the vector with the larger coordinate, then subtracts the mean of the transfer. The two resulting vectors have disjoint excesses. Their sum is unchanged and the sum of their squared norms cannot decrease. This proves the diameter bound without differentiating at an extremal pair.
 * [An orthonormal basis](Conjectures/SimplexCoverAmbient.lean) identifies the centered hyperplane with $`\mathbb R^n`$. The $`n+1`$ spherical cells cover the unit sphere and each has diameter exactly $`D_n`$ for $`n\ge2`$. [Radial extension](Conjectures/SimplexCoverDefs.lean) gives a cover of the unit ball of diameter at most $`D_n`$ in each part. In the normalization of the paper, $`u_{\rm sphere}\le u_{\rm ball}\le D_n/2`$.
 
-These lemmas do not decide optimality among all covers or prove the asymptotic deficit.
+### Eight sets in four dimensions
+
+The [four-dimensional example](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/simplex-sphere-cover/limit.md) uses eight sets in antipodal pairs. It is separate from the five-set minimax problem.
+
+* Start with the [deformed corners](Conjectures/SimplexCoverCube.lean) of a four-dimensional cube. The [covering proof](Conjectures/SimplexCoverLayers.lean) subtracts a multiple of the corner until a coordinate reaches zero. Subtracting each lowest positive level then expresses the remainder as a nonnegative combination of partial corners.
+* The [coordinate estimates](Conjectures/SimplexCoverSigns.lean) bound the inner products of the generators. If two signs agree at a second coordinate, use [reflection in the distinguished axis](Conjectures/SimplexCoverReflect.lean). Otherwise use the [midpoint axis](Conjectures/SimplexCoverAxis.lean). The [resulting inequality](Conjectures/SimplexCoverOpposite.lean) gives $`x\cdot y\ge-63/130`$ for unit vectors from one set.
+* [Odd extension](Conjectures/SimplexCoverOdd.lean) gives a real 1-Lipschitz function from the signed norm on each pair of cones. For every vector $`x\in\mathbb R^4`$, one of the four functions satisfies $`|f_i(x)|\ge \sqrt{67/260}\,\|x\|`$. In particular [the squared absolute margin](Conjectures/SimplexCoverMargin.lean) is at least $`67/260`$.
+
+The proofs here do not establish optimality among all covers or the existence of an asymptotic constant.
 
 ## Density bounds
 
