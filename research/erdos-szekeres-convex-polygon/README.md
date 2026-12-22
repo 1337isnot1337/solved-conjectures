@@ -4,7 +4,7 @@
 
 [Convex quotients with arbitrary cluster slopes](arbitrary-slopes.md) extends the sharp size bound to mixed orientations at a convex quotient for sufficiently large polygon bounds, assuming the local joint estimate. [Finite checks](check_slopes.py) cover an example and the paired mass estimate.
 
-[Minimal weighted obstructions](weighted-obstructions.md) reduces the unrestricted problem at each fixed polygon size to configurations satisfying deletion, half-plane and cluster constraints.
+[Minimal weighted obstructions](weighted-obstructions.md) reduces the unrestricted problem at each fixed polygon size to configurations satisfying deletion, half-plane and cluster constraints. [Two hull vertices](weighted-hull-pairs.md) bounds the number of interior points from below. The [computer-assisted triangle exclusion](weighted-hull-triangle.md) raises the bound to 19 for a smallest weighted obstruction to the heptagon formula.
 
 ## Target and sources
 
