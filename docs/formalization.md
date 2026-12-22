@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Lean proof that no uniform width gives four colors.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Lean proof of the criterion for limit shapes in planar first-passage percolation.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

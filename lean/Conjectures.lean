@@ -2611,3 +2611,4 @@ import Conjectures.HutchinsonRichterSeymour
 import Conjectures.Erdos1194PerfectDifferences
 import Conjectures.FranklGeherSagdeevTothStrictConvexity
 import Conjectures.Erdos158TwoRepresentations
+import Conjectures.LimitShapeMain

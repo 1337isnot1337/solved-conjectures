@@ -4016,7 +4016,7 @@ Read the [theorem](../results/random-cluster-regular/), [signed argument](../res
 
 ## Realizable limit shapes in planar first-passage percolation
 
-Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. No external refereeing or Lean verification.
+Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. The [Lean proof](../results/fpp-limit-shapes/FORMALIZATION.md) is part of the `scripts/verify_lean.sh` package gate. No external refereeing.
 
 ## Féray’s cycle limits for positive non-power words
 

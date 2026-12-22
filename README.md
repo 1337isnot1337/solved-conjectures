@@ -28,7 +28,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **16.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **41.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
 | **17.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ | **42.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ |
 | **18.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ | **43.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ |
-| **19.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ⬜ | **44.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
+| **19.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ✅ | **44.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
 | **20.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **45.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
 | **21.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ | **46.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ |
 | **22.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ | **47.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | 🟡 |

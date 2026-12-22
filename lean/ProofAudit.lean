@@ -17348,7 +17348,17 @@ run_cmd do
     `Erdos158TwoRepresentations.Boxes.digit_restriction,
     `Erdos158TwoRepresentations.Boxes.digit_restriction_two,
     `Erdos158TwoRepresentations.Boxes.exceptional_scales,
-    `Erdos158TwoRepresentations.Boxes.counterexample_digit_dependence]
+    `Erdos158TwoRepresentations.Boxes.counterexample_digit_dependence,
+    `LimitShapes.isLimitShape_iff,
+    `LimitShapes.class_iff,
+    `LimitShapes.exists_near_polygon,
+    `LimitShapes.exists_near_law,
+    `LimitShapes.exists_near_eventually,
+    `LimitShapes.exists_failed_test,
+    `LimitShapes.polygons_ne_nil,
+    `LimitShapes.gauge_le_of_low,
+    `LimitShapes.mean_le_of_up,
+    `LimitShapes.exists_stage]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

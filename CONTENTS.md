@@ -1205,7 +1205,7 @@ Both complete arguments passed independent internal mathematical review. They ar
 
 | Result | Finding | Lean | Evidence |
 | :--- | :--- | :---: | :--- |
-| [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | A compact convex set occurs for i.i.d. square-lattice times under the shape theorem hypotheses exactly when its support values pass finite rational tests at all precisions for one fixed class index. The construction gives certified two-sided approximations to each entire class. | ⬜ Not formalized | [Proof](results/fpp-limit-shapes/PROOF.md) · [Scope and audit](results/fpp-limit-shapes/AUDIT.md) |
+| [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | A compact convex set occurs for i.i.d. square-lattice times under the shape theorem hypotheses exactly when its support values pass finite rational tests at all precisions for one fixed class index. The construction gives certified two-sided approximations to each entire class. | Complete | [Lean proof](results/fpp-limit-shapes/FORMALIZATION.md) · [Proof](results/fpp-limit-shapes/PROOF.md) · [Scope and audit](results/fpp-limit-shapes/AUDIT.md) |
 
 ## Graph theory and discrete geometry
 
