@@ -32,6 +32,7 @@ Sizes, licences and toolchains were read from the repositories on 22 December 20
 
 **Proof collections.**
 
+- [Lean Pool](https://github.com/LeanPool/lean-pool) collects 589 finished projects on many subjects in one build, under Apache 2.0. Its rules allow no `sorry` and only the standard axioms. Search it by subject and by theorem name, for example for percolation, first-passage percolation or graph minors.
 - [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) for statements and definitions. Most of its theorems have no proof.
 - [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), [Principia Math](https://github.com/PrincipiaMathOrg/math-solutions) and the [Formalpedia export of Prove2Me](https://github.com/prove2me/formalpedia) for proofs of open problems.
 - The repositories of [Axiom](https://github.com/AxiomMath), [Math Inc.](https://github.com/math-inc), [Plasma](https://github.com/plasma-ai) and [Formal Frontier](https://github.com/FormalFrontier).

@@ -1,6 +1,6 @@
 # Erdős’s bounded blocking-set problem
 
-**Lean status:** none in the shared package. See the separately checked mission below.
+**Lean status:** full. For the spread model over a finite field, the blocking set meets every line including the line at infinity within the stated bound. This covers the translation-plane result only. [Lean source](../../lean/Conjectures/SpreadPlane.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#spreadplane)
 
 Translation planes of bounded dimension over a kernel field of bounded characteristic have blocking sets meeting each line in a uniformly bounded number of points.
 

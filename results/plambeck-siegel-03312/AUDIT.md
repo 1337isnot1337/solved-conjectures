@@ -15,7 +15,7 @@ Search completed 27 November 2026: queries combined the exact code with “infin
 3. Ran the exact Python checker: 9,570 representative states exhaust the finite closure condition, 277 cases exhaust the two-heap row shift, and the singleton witness bits and supplementary diagonal bits pass. No assumed algebraic-periodicity data are read.
 4. Implemented a separate C++ dynamic program storing **ordered** triples with independent moves and direct bottom-up recurrence. It checked the 9,570 transfer states separately and compared the resulting outcome rule against 3,307,949 ordered triples. The cube comparison is an independent implementation audit, not the reason the result extends to all sizes.
 5. Checked the pairwise separation proof, which works for every earlier–later pair, rather than inferring infinitude from a comparison only with the next heap. The arithmetic classes used for the contexts are unbounded.
-6. No Lean formalization or external expert adjudication is claimed.
+6. There has been no external expert adjudication. The later [Lean verification](../../docs/verification/shared-lean-20261218.md#plambecksiegel03312) proves the infinite quotient.
 
 Reproduce from this directory:
 

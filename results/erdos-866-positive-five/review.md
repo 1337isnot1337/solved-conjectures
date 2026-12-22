@@ -1,6 +1,6 @@
 # Verification record for C3
 
-The original [proof](proof.md), programs and author audit date from 11 December 2026. A separate code review on 12 December caught a circular bound in the second program. No mathematical refereeing is claimed. No Lean proof is claimed. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) allows publication with that limitation disclosed.
+The original [proof](proof.md), programs and author audit date from 11 December 2026. A separate code review on 12 December caught a circular bound in the second program. No mathematical refereeing is claimed. The later [Lean verification](../../docs/verification/shared-lean-20261218.md#erdos866positivefive) covers the eventual formula, the extremizers on a tail and failure at 12. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) allows publication with that limitation disclosed.
 
 ## Reproduction
 
