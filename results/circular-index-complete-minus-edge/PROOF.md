@@ -1,6 +1,6 @@
 # Circular chromatic index of a complete graph minus an edge (Mazák–Zrubák, Conjecture 2)
 
-**Status:** text proof, not formalised. It has been through one independent referee pass (a second model instance, report summarised under *Verification*). The finite checks in `verify.py`, `verify_sat.py` and `review/` agree with it.
+**Status:** text proof, with a later [Lean formalization](FORMALIZATION.md) of the theorem. It has been through one independent referee pass (a second model instance, report summarised under *Verification*). The finite checks in `verify.py`, `verify_sat.py` and `review/` agree with it.
 
 ## Statement
 

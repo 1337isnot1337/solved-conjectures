@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the Mazák–Zrubák conjecture on complete graphs minus an edge
+
+A new Lean module proves [Conjecture 2 of Mazák and Zrubák](results/circular-index-complete-minus-edge/FORMALIZATION.md) with no assumed theorem. For every even $`d\ge6`$ the complete graph on $`d+1`$ vertices with one edge removed has circular chromatic index $`d+1`$. Earlier modules proved Steps 1–4 and Lemma 5. The new one proves the boundary comparisons, the contradiction and the final equality. It uses only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
