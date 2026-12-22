@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the sharp constants for minimal covering systems
+
+A new Lean module proves Martins’s upper bounds for [minimal covering systems with distinct moduli](results/erdos-1188-covering-systems/FORMALIZATION.md), which the earlier Lean proof took as a hypothesis. For every integer $`x\ge2`$ it gives $`k(x)\le(1-\log2)x+24x/\log x`$ and $`\log F(x)\le(1-\log2)x\log x+25x`$. With the lower bounds proved earlier, both limits in Martins’s Question 6.7 now hold in Lean with no hypothesis. The module also proves that systems omitting at least $`\varepsilon x`$ of the eligible moduli are rare, which is the first consequence in the last section of the written proof. The statement there on prescribing large moduli is not formalized. The modules use only the standard axioms.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
