@@ -88,7 +88,7 @@ Lean proves the violation in every matrix order at least 500001, for the norms o
 
 ## Dukes’s revstack interlacing conjecture
 
-Lean proves the literal Eulerian enumeration for every order at least three and the first strict root interlacing transition. The uniform root estimates remain in the written proof. [Theorems and receipt](../results/dukes-revstack/FORMALIZATION.md).
+Lean proves strict interlacing for every order from three on, with no assumed theorem. Exact finite checks cover the transitions through 127→128 and an analytic estimate covers the later ones. [Scope](../results/dukes-revstack/FORMALIZATION.md).
 
 ## Nathanson’s linear-form Sidon systems
 

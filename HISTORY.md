@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the revstack interlacing conjecture for every order
+
+New Lean modules prove [Dukes’s Conjecture 5.6](results/dukes-revstack/FORMALIZATION.md) for every $`n\ge3`$: the negative roots of consecutive penultimate-pass revstack descent polynomials are simple and strictly interlace. Earlier modules cover the enumeration, the transitions through $`127\to128`$ and the induction step. The new ones prove the analytic estimate for every $`n\ge128`$, with the pole expansion taken from the modules on Rossi’s permutohedron conjecture. They use only the standard axioms and no assumed theorem.
+
 ## 22 December 2026 — Complete Lean proof of the Kovalev disproof
 
 A new Lean module completes the [disproof of Kovalev’s Conjecture 6.1](results/kovalev-hardy-duality/FORMALIZATION.md). In every matrix order at least 500001, and in fact at least 1001, a positive diagonal matrix violates the lower of the two conjectured inequalities. The norms are averages over the uniform measure on the sphere, and the dual norm ranges over all real matrices. The Lean proof uses a different family of matrices from the written one, which avoids the Bessel-function estimates. It uses only the standard axioms and no assumed theorem. The upper inequality is not decided.

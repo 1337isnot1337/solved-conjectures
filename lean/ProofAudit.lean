@@ -17681,7 +17681,11 @@ run_cmd do
     `KovalevHardyDuality.isLUB_sphereDual,
     `KovalevHardyDuality.integral_radius_mul_unit,
     `KovalevHardyDuality.le_intB,
-    `KovalevHardyDuality.one_le_intA_intB]
+    `KovalevHardyDuality.one_le_intA_intB,
+    `DukesRevstackAllOrders.dukes_conjecture,
+    `DukesRevstackAllOrders.negative_roots_interlace,
+    `DukesRevstackAllOrders.remainderDominated,
+    `DukesRevstackAllOrders.Mission.revPoly_eq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
