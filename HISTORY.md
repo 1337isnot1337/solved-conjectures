@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the cyclic orbit code results at half dimension
+
+A new Lean module proves the consequences of the [nonexistence theorem for binary Sidon spaces](results/binary-sidon-spaces/FORMALIZATION.md) for cyclic codes. Let $`E`$ be the field with $`2^{2k}`$ elements and let $`k\ge4`$. The only cyclic code of $`k`$-dimensional binary subspaces of $`E`$ with distance at least $`2k-2`$ consists of the scalar copies of the subfield with $`2^k`$ elements, and it has $`2^k+1`$ members. The largest minimum distance of a full-length orbit is $`2k-4`$. The module also proves that $`E`$ has a binary Sidon space of dimension $`k`$ exactly when $`k\le3`$. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the augmented pentagon density bounds
 
 A new Lean module completes the proof of the [density theorem](results/turan-augmented-pentagon/FORMALIZATION.md) for augmented graphs. For every finite graph of chromatic number three and every uniformity $`r\ge2`$, the Turán density of the augmented hypergraph exists and lies between $`1/(728r)`$ and $`1/r`$. The density of the augmented pentagon therefore has order $`1/r`$, which answers the question of Pikhurko, Yang and Zhu. The lower bound comes from the construction that was formalized earlier. The facts that the written proof recalls for the upper bound are proved as well. The modules use only the standard axioms.

@@ -17576,7 +17576,19 @@ run_cmd do
     `TuranAugmentedPentagonDensity.augmented_density_isTheta,
     `TuranAugmentedPentagonDensity.contains_augmentation_iff,
     `TuranAugmentedPentagonDensity.exists_box,
-    `TuranAugmentedPentagonDensity.counting_inequality]
+    `TuranAugmentedPentagonDensity.counting_inequality,
+    `BinarySidonCyclicCodes.isGreatest_ncard_cyclicCode,
+    `BinarySidonCyclicCodes.cyclicCode_iff_spread,
+    `BinarySidonCyclicCodes.existsUnique_cyclicCode,
+    `BinarySidonCyclicCodes.ncard_spread,
+    `BinarySidonCyclicCodes.isGreatest_minDist_orbit,
+    `BinarySidonCyclicCodes.minDist_orbit_quadSpace,
+    `BinarySidonCyclicCodes.isSidonSpace_iff,
+    `BinarySidonCyclicCodes.exists_isSidonSpace_iff,
+    `BinarySidonCyclicCodes.sidonSpace_two,
+    `BinarySidonCyclicCodes.sidonSpace_three,
+    `BinarySidonCyclicCodes.galoisField_cyclicCode,
+    `BinarySidonCyclicCodes.galoisField_isGreatest_minDist_orbit]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

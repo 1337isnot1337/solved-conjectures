@@ -2622,3 +2622,4 @@ import Conjectures.SaganSwansonNormality
 import Conjectures.McCreaSingleCrossover
 import Conjectures.BuysOccupancyAsymptotic
 import Conjectures.TuranAugmentedPentagonDensity
+import Conjectures.BinarySidonCyclicCodes
