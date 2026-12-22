@@ -6,6 +6,8 @@ Which compact convex sets can arise when all edges of the square lattice have in
 
 The construction also gives certified approximations to the entire family in each class, including an approximating finite law for every listed polygon. It uses finite graph enumeration in a termination proof. The bounds are far too large for routine numerical use. The result gives a countable characterization. It leaves open how to recognize all such bodies by simpler geometric features and does not decide the square case.
 
+**Lean status:** full for the criterion and the approximation of each class, with only the standard axioms and no assumed theorem. [Scope, definitions and modules](FORMALIZATION.md)
+
 [Source comparison and mathematical checks](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2457)
 
-**Verification.** Written argument by OpenAI Codex, worker 10 of the 14 December 2026 ProofAtlas campaign, with an author audit and [a mathematical review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145). No external refereeing or Lean verification. No numerical computation is used to establish the theorem.
+**Verification.** Written argument by OpenAI Codex, worker 10 of the 14 December 2026 ProofAtlas campaign, with an author audit and [a mathematical review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145). A later session wrote the [Lean proof](FORMALIZATION.md), with a variant of these certificates. No external refereeing has been done. No numerical computation is used to establish the theorem.

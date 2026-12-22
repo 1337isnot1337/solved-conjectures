@@ -2614,3 +2614,5 @@ import Conjectures.Erdos158TwoRepresentations
 import Conjectures.KovalevLipschitzClustering
 import Conjectures.SaganWilsonPlacticStability
 import Conjectures.Erdos120Sumsets
+import Conjectures.LimitShapeMain
+import Conjectures.BukhRate
