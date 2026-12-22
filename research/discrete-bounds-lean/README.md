@@ -45,7 +45,19 @@ The [four-dimensional example](https://github.com/1337isnot1337/solved-conjectur
 * The [coordinate estimates](Conjectures/SimplexCoverSigns.lean) bound the inner products of the generators. If two signs agree at a second coordinate, use [reflection in the distinguished axis](Conjectures/SimplexCoverReflect.lean). Otherwise use the [midpoint axis](Conjectures/SimplexCoverAxis.lean). The [resulting inequality](Conjectures/SimplexCoverOpposite.lean) gives $`x\cdot y\ge-63/130`$ for unit vectors from one set.
 * [Odd extension](Conjectures/SimplexCoverOdd.lean) gives a real 1-Lipschitz function from the signed norm on each pair of cones. For every vector $`x\in\mathbb R^4`$, one of the four functions satisfies $`|f_i(x)|\ge \sqrt{67/260}\,\|x\|`$. In particular [the squared absolute margin](Conjectures/SimplexCoverMargin.lean) is at least $`67/260`$.
 
-The proofs here do not establish optimality among all covers or the existence of an asymptotic constant.
+### Repeating the four-dimensional example
+
+Split $`n=4q+r`$ coordinates into $`q`$ [blocks of four](Conjectures/SimplexCoverBlocks.lean) and $`r`$ singletons. All blocks admit the same margin $`a=\sqrt{67/260}`$. Set $`t=a/(\sqrt{q+r}+2)`$. There are $`n`$ [positive levels](Conjectures/SimplexCoverLevels.lean) and one extra set on which every function is at most $`t`$. Two points in the same set satisfy $`\|x+y\|\ge 2t`$. This gives [covers of the sphere and ball](Conjectures/SimplexCoverRepeat.lean) with largest diameter at most $`2-t^2`$.
+
+For either normalized optimum $`u_n`$, the [deficit estimate](Conjectures/SimplexCoverDeficit.lean) is
+
+```math
+ n(1-u_n)\ge \frac{67}{130}\left(1-\frac{8}{\sqrt{n}+8}\right)^2.
+```
+
+The right side tends to $`67/130`$. The corresponding deficit for the regular simplex is at most $`1/2`$ in every positive dimension. The new covers therefore [improve on that benchmark](Conjectures/SimplexCoverImprovement.lean) in every sufficiently large dimension. The proof of this last statement does not need a limit for the optimum.
+
+If the normalized deficit converges, the limit is at least $`67/130`$. Existence, the upper bound for the limit, optimality in low dimensions and improvement in **every** dimension from five onward remain outside these checks.
 
 ## Density bounds
 
