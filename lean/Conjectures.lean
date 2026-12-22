@@ -2540,3 +2540,4 @@ import Conjectures.KlotzLogarithmicDensity
 import Conjectures.Erdos616LocalTransversals
 import Conjectures.ConwayNinetyNineTransport
 import Conjectures.ErdosMinimumOverlapMoments.PublishedMixtures
+import Conjectures.Erdos554OddCycleRatios

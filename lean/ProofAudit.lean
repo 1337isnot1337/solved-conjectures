@@ -16992,7 +16992,13 @@ run_cmd do
     `ErdosMinimumOverlapMoments.published_mixture_moment_gt,
     `ErdosMinimumOverlapMoments.published_mixture_gram_ne,
     `ErdosMinimumOverlapMoments.published_example_cap,
-    `ErdosMinimumOverlapMoments.published_example_gram_ne]
+    `ErdosMinimumOverlapMoments.published_example_gram_ne,
+    `Erdos554OddCycleRatios.multicolorRamsey_le_iff,
+    `Erdos554OddCycleRatios.multicolorRamsey_triangle_lower,
+    `Erdos554OddCycleRatios.oddCycle_ratio_tendsto_zero,
+    `Erdos554OddCycleRatios.multicolorRamsey_five_le_prod,
+    `Erdos554OddCycleRatios.multicolorRamsey_five_le_factorial,
+    `Erdos554OddCycleRatios.multicolorRamsey_oddCycle_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

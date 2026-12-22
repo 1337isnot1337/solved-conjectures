@@ -1680,7 +1680,7 @@ These standard-library checks compare the written partial theorem with exact ind
 
 ## Erdős–Graham odd-cycle Ramsey ratios
 
-Run `python3 -I -O -B results/erdos-554-odd-cycle-ratios/verify.py` for 987 short lists and the 108-vertex test colouring. The same script checks the neighbourhood and witness properties for all 13,922 labelled six-vertex graphs without a five-cycle. Both the [triangle construction](../results/erdos-554-odd-cycle-ratios/triangle.md) and the [five-cycle upper bound](../results/erdos-554-odd-cycle-ratios/five.md) have analytic proofs. See the [scope and audit](../results/erdos-554-odd-cycle-ratios/audit.md).
+The Lean module [`Erdos554OddCycleRatios.lean`](../lean/Conjectures/Erdos554OddCycleRatios.lean) and its submodules prove the main bounds and the ratio limit. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-554-odd-cycle-ratios/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-554-odd-cycle-ratios/verify.py` for 987 short lists and the 108-vertex test colouring. The same script checks the neighbourhood and witness properties for all 13,922 labelled six-vertex graphs without a five-cycle. Both the [triangle construction](../results/erdos-554-odd-cycle-ratios/triangle.md) and the [five-cycle upper bound](../results/erdos-554-odd-cycle-ratios/five.md) have analytic proofs. See the [scope and audit](../results/erdos-554-odd-cycle-ratios/audit.md).
 
 ## Erdős’s problem on Sidon subsets of cubes
 
