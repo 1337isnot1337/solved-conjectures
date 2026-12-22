@@ -122,6 +122,8 @@ jobs:
             archive="$RUNNER_TEMP/lean-prebuild/lean-prebuild-$RUN_ID-$shard/build.tar"
             # Missing archives and overlapping outputs are both errors.
             tar --keep-old-files -xf "$archive" -C lean
+            # Free the runner copy before expanding the next archive.
+            unlink "$archive"
           done
       - name: Audit all project axioms and recheck compiled proofs
         if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'

@@ -116,14 +116,19 @@ class LeanWorkflowTests(unittest.TestCase):
                                       env={**os.environ, "RUNNER_TEMP": temp, "RUN_ID": "42"},
                                       capture_output=True, text=True)
 
-            for index in range(7):
-                archive(index, index)
-            self.assertNotEqual(restore("missing").returncode, 0)
-            archive(7, 1)
-            self.assertNotEqual(restore("collision").returncode, 0)
-            archive(7, 7)
-            result = restore("ok")
+            for case in ("missing", "collision", "ok"):
+                for index in range(7):
+                    archive(index, index)
+                if case != "missing":
+                    archive(7, 1 if case == "collision" else 7)
+                result = restore(case)
+                if case != "ok":
+                    self.assertNotEqual(result.returncode, 0, case)
+                if case == "collision":
+                    self.assertTrue((root / "collision/lean/.lake/build/lib/lean/1.olean").is_file())
+                    self.assertTrue((root / "lean-prebuild/lean-prebuild-42-7/build.tar").is_file())
             self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertFalse(list((root / "lean-prebuild").glob("*/build.tar")))
             names = {f.stem for f in (root / "ok/lean/.lake/build/lib/lean").glob("*.olean")}
             self.assertEqual(names, {str(i) for i in range(8)})
 
