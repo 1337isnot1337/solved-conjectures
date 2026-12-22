@@ -16977,7 +16977,10 @@ run_cmd do
     `KlotzLogarithmicDensity.klotz_realization,
     `KlotzLogarithmicDensity.klotz_exact_range,
     `Erdos616LocalTransversals.lt_of_lt_transversalNumber,
-    `Erdos616LocalTransversals.transversalNumber_le]
+    `Erdos616LocalTransversals.transversalNumber_le,
+    `ConwayNinetyNineTransport.edge_transport,
+    `ConwayNinetyNineTransport.dart_transport,
+    `ConwayNinetyNineTransport.commuting_iff_mem_span]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -8702,6 +8702,12 @@ modules=(
   Conjectures.MauldinCircleOrigami
   Conjectures.KlotzLogarithmicDensity
   Conjectures.Erdos616LocalTransversals
+  Conjectures.ConwayNinetyNineTransport.Basic
+  Conjectures.ConwayNinetyNineTransport.Levels
+  Conjectures.ConwayNinetyNineTransport.Exceptional
+  Conjectures.ConwayNinetyNineTransport.Unordered
+  Conjectures.ConwayNinetyNineTransport.Ordered
+  Conjectures.ConwayNinetyNineTransport
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
