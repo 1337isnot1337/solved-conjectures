@@ -17120,7 +17120,11 @@ run_cmd do
     `EdgePolytopeEhrhart.fourHub_15_linear,
     `EdgePolytopeEhrhart.hub_15_15_15_14_linear,
     `EdgePolytopeEhrhart.fourCliques_15_two_negative,
-    `EdgePolytopeEhrhart.fourHub_16_two_negative]
+    `EdgePolytopeEhrhart.fourHub_16_two_negative,
+    `Erdos187Cohen.exists_coloring_progression_bound,
+    `Erdos187Cohen.exists_coloring_maxLength_bound,
+    `Erdos187Cohen.exists_coloring_maxLength_little_o,
+    `Erdos187Cohen.cohen_logarithmic_guarantee_false]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

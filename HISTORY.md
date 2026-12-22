@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the coloring for Cohen’s question
+
+New Lean modules prove the [negative answer to Cohen’s logarithmic question](results/erdos-187-cohen/FORMALIZATION.md) in Erdős problem 187. One two-coloring of the integers has monochromatic progressions of length $`O(\log d/\log\log d)`$ for every large common difference $`d`$. No external theorem is assumed, and the entry’s Lean status is now full. The optimal rate remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the edge-polytope Ehrhart counterexamples
 
 New Lean modules prove the [disproof of Ferroni–Higashitani’s Conjecture 4.9(i)](results/ferroni-higashitani-edge-polytope-ehrhart/FORMALIZATION.md), including for connected graphs. The connected family has a negative linear Ehrhart coefficient for every $`a\ge15`$ and $`4K_a`$ for every $`a\ge14`$. The lattice counts are proved for every dilate of the real convex hull. The entry’s Lean status is now full. Conjecture 4.9(ii) remains open. The modules use only the standard axioms.
