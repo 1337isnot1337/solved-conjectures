@@ -2534,3 +2534,4 @@ import Conjectures.GrinshpanUnconditional
 import Conjectures.CompoundTraceFpras
 import Conjectures.KMMSharp
 import Conjectures.LocRamLower
+import Conjectures.TuranGrowingFacets

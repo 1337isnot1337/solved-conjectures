@@ -1580,7 +1580,7 @@ The Lean module [`Erdos866PairwiseSums.lean`](../lean/Conjectures/Erdos866Pairwi
 
 ## Turán density on one more vertex than the uniformity
 
-Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.
+The Lean module [`TuranGrowingFacets.lean`](../lean/Conjectures/TuranGrowingFacets.lean) proves the density theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/turan-growing-facets/FORMALIZATION.md). Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.
 
 ## Strict growth for rectangular density
 

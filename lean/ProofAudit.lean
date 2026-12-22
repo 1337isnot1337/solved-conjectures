@@ -16961,7 +16961,13 @@ run_cmd do
     `LocRam.above_every_power,
     `LocRam.threshold_bounds,
     `LocRam.fixed_power,
-    `LocRam.power_hundred]
+    `LocRam.power_hundred,
+    `TuranGrowingFacets.turanDensity_facets_bounds,
+    `TuranGrowingFacets.turanDensity_facets_uniform,
+    `TuranGrowingFacets.turanDensity_facets_tendsto,
+    `TuranGrowingFacets.tendsto_turanDensity,
+    `TuranGrowingFacets.not_contains_iff,
+    `TuranGrowingFacets.exists_facets]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
