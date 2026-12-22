@@ -17342,7 +17342,13 @@ run_cmd do
     `FranklGeherSagdeevTothStrictConvexity.strict_convex_counterexample,
     `FranklGeherSagdeevTothStrictConvexity.strictConvexSpace_counterexample,
     `FranklGeherSagdeevTothStrictConvexity.exists_arc_norm,
-    `FranklGeherSagdeevTothStrictConvexity.exists_strictNorm]
+    `FranklGeherSagdeevTothStrictConvexity.exists_strictNorm,
+    `Erdos158TwoRepresentations.exists_two_representation_set,
+    `Erdos158TwoRepresentations.exists_two_representation_set_exponent,
+    `Erdos158TwoRepresentations.Boxes.digit_restriction,
+    `Erdos158TwoRepresentations.Boxes.digit_restriction_two,
+    `Erdos158TwoRepresentations.Boxes.exceptional_scales,
+    `Erdos158TwoRepresentations.Boxes.counterexample_digit_dependence]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

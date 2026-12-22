@@ -2554,7 +2554,7 @@ Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 posi
 
 ## Erdős 158 on infinite sets with at most two representations
 
-Run `python3 -I -B results/erdos-158-two-representations/check_power.py` and `python3 -I -B results/erdos-158-two-representations/check_boxes.py`. The first tests the rounding rule, high-digit coincidences, forced deletion and prime inputs. The second verifies the finite entropy, partition, translate and rectangle inequalities on small instances. The [partial results](../results/erdos-158-two-representations/README.md) use written arguments for the infinite statements.
+The Lean module [`Erdos158TwoRepresentations.lean`](../lean/Conjectures/Erdos158TwoRepresentations.lean) and its submodule prove the construction and the digit restriction. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-158-two-representations/FORMALIZATION.md). Run `python3 -I -B results/erdos-158-two-representations/check_power.py` and `python3 -I -B results/erdos-158-two-representations/check_boxes.py`. The first tests the rounding rule, high-digit coincidences, forced deletion and prime inputs. The second verifies the finite entropy, partition, translate and rectangle inequalities on small instances. The [partial results](../results/erdos-158-two-representations/README.md) use written arguments for the infinite statements.
 
 ## Erdős–Pach on rare distances
 
