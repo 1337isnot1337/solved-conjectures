@@ -3405,7 +3405,7 @@ The [López Pouso–Segura checker](../results/lopez-pouso-segura-bessel/verify.
 python3 results/lopez-pouso-segura-bessel/verify.py
 ```
 
-The [McCrea checker](../results/mccrea-single-crossover/verify.py) independently enumerates profile words and checks both generating-function rewrites and mean values. It uses only the Python standard library; the full parameter claim is proved in the accompanying note.
+The Lean module [`McCreaSingleCrossover.lean`](../lean/Conjectures/McCreaSingleCrossover.lean) proves McCrea’s Conjecture 9.2 for every modulus at least three. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mccrea-single-crossover/FORMALIZATION.md). The [McCrea checker](../results/mccrea-single-crossover/verify.py) independently enumerates profile words and checks both generating-function rewrites and mean values. It uses only the Python standard library; the full parameter claim is proved in the accompanying note.
 
 ```bash
 python3 results/mccrea-single-crossover/verify.py

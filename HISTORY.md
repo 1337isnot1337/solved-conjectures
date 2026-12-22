@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of McCrea’s single-crossover conjecture
+
+A new Lean module proves [Conjecture 9.2](results/mccrea-single-crossover/FORMALIZATION.md) of McCrea’s paper on fixed-perimeter Franklin statistics, with no assumed theorem. For every $`k\ge3`$ there is exactly one transition density between $`2^{-k-1}`$ and $`1/(4k)`$. Within this interval, more partitions of perimeter $`n`$ are eventually counted by the multiplicity statistic at each fixed density below the transition, and by the divisibility statistic at each fixed density above it. The Lean proof needs only the exponential growth rates of the two counts. It replaces the local limit argument of the written proof with elementary bounds. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the Sagan–Swanson normality conjecture
 
 A new Lean module proves [Conjecture 7.8](results/sagan-swanson-normality/FORMALIZATION.md) of Sagan and Swanson’s paper on $`q`$-Stirling numbers in type B, with no assumed theorem. Let $`n,k\to\infty`$ with $`k/n\to\alpha\in(0,1)`$. The coefficient distributions of $`S[n,k]`$, $`c[n,k]`$, $`S_B[n,k]`$ and $`c_B[n,k]`$, standardized by their own means and standard deviations, converge to the standard normal distribution. The four polynomials are defined by their recurrences. The Lean proof follows the written one, but takes the limit of the moment generating functions. The uniform local limit in the supplement is not formalized. The module uses only the standard axioms.

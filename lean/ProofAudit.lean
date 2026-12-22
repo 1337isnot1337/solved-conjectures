@@ -17552,7 +17552,13 @@ run_cmd do
     `SaganSwansonNormality.common_theorem_complete,
     `SaganSwansonNormality.stirling_eq_recurrence,
     `SaganSwansonNormality.elementary_eq_esymm,
-    `SaganSwansonNormality.homogeneous_eq_hsymm]
+    `SaganSwansonNormality.homogeneous_eq_hsymm,
+    `McCreaSingleCrossover.mccrea_single_crossover,
+    `McCreaSingleCrossover.unique_crossover,
+    `McCreaSingleCrossover.exists_rate_FD,
+    `McCreaSingleCrossover.exists_rate_FO,
+    `McCreaSingleCrossover.isPartition_iff_natPartition,
+    `McCreaSingleCrossover.finite_perimeter]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
