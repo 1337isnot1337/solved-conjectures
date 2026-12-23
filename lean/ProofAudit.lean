@@ -17957,7 +17957,20 @@ run_cmd do
     `JeffriesDiceTournaments.Ties.hardStep,
     `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
     `GrekosTypicalOrder.S_three_eq_five,
-    `GrekosTypicalOrder.gapLabelsStatement]
+    `GrekosTypicalOrder.gapLabelsStatement,
+    `Erdos349.erdos349_algebraic,
+    `Erdos349.algebraic_complete_iff,
+    `Erdos349.algebraic_ultimately_periodic,
+    `Erdos349.distinct_values,
+    `Erdos349.rational_base,
+    `Erdos349.strong_complete_iff_of_ratio,
+    `Erdos349.real_bases_mod_six,
+    `Erdos349.fixed_base,
+    `Erdos349.fixed_multiplier,
+    `Erdos349.distinct_values_deleted,
+    `Erdos349.distinct_values_strong,
+    `Erdos349.rational_complete_iff,
+    `Erdos349.five_quarters_complete_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

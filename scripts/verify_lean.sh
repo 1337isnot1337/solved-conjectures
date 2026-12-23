@@ -9847,6 +9847,14 @@ modules=(
   Conjectures.GrekosTypicalOrder.GapHook5
   Conjectures.GrekosTypicalOrder.GapHook6
   Conjectures.GrekosTypicalOrder.GapDone
+  Conjectures.Erdos349Completeness.Thick
+  Conjectures.Erdos349Completeness.Criterion
+  Conjectures.Erdos349Completeness.Partition
+  Conjectures.Erdos349Completeness.Spectral
+  Conjectures.Erdos349Completeness.Pisot
+  Conjectures.Erdos349Completeness.Algebraic
+  Conjectures.Erdos349Completeness.Countable
+  Conjectures.Erdos349Completeness
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -1778,6 +1778,8 @@ The word checks test letter counts and all two-letter projections. The ceiling c
 
 ## Sums of geometric powers
 
+The partial theorem on [geometric floors](../results/erdos-349-geometric-completeness/) is proved in [`Erdos349Completeness.lean`](../lean/Conjectures/Erdos349Completeness.lean) and its submodules, which are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-349-geometric-completeness/FORMALIZATION.md).
+
 Run these standard-library checks with assertions enabled.
 
 ```sh
