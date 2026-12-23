@@ -63,6 +63,17 @@ Here one integrates the constant term and uses $s=u/t$ for the excess. Split the
 
 The equality on the last line uses the derivative of the product. All its factors are nonnegative on this interval.
 
+### A second derivation of the integral estimate
+
+The [Lean proof](Erdos609Moment.lean) works directly with the uniform coordinates. It bounds the contribution of a nonminimum coordinate without using the infinite series. For $0\le x\le 1/2$, the degree-two Taylor estimate gives $e^x\le 1+x+2x^2/3$. Thus for $0<t\le u$,
+
+```math
+e^{t^2/(2u^2)}\le 1+\frac{t^2}{2u^2}+\frac{t^4}{6u^4}
+=\frac{d}{du}\left(u-\frac{t^2}{2u}-\frac{t^4}{18u^3}\right).
+```
+
+The primitive is $4t/9$ at $u=t$ and at most $1/w_j$ at $u=1/w_j$. This gives the same factor bound $1-4w_jt/9$ after multiplying by the density $w_j$. Each choice of minimum index contributes a product integral over the remaining coordinates. Counting ties in multiple terms preserves the upper bound.
+
 ## Parameters for Sections 3 and 4
 
 For $1\le k\le13$, we have $2^k+1\le64k^2$. If every colour were bipartite, a choice of bipartition in each colour would distinguish all vertices by $k$ bits. This is impossible, so an odd cycle exists and the order bound suffices.
@@ -92,4 +103,18 @@ Here $\sinh x/x\le(1-x^2)^{-1}$ for $0<x<1$ by the power series. The strengthene
 
 ## Verification
 
-Run `python3 -I -B research/erdos-609-short-odd-cycles/check_coefficient.py` from the repository root. The [checker](check_coefficient.py) uses rational Taylor bounds for the exponentials, verifies the two probability estimates and their monotonicity, and checks the small cases and the cost. This is a written proof with arithmetic checks. The integral argument and the improved theorem have no independent review or Lean verification here.
+Run `python3 -I -B research/erdos-609-short-odd-cycles/check_coefficient.py` from the repository root. The [checker](check_coefficient.py) uses rational Taylor bounds for the exponentials, verifies the two probability estimates and their monotonicity, and checks the small cases and the cost.
+
+**Partial Lean verification.** For any nonempty finite list of positive weights, `Erdos609Moment.uniform_moment_le` proves integrability and the bound $15/4$ for the exponential moment of $\sum_j(\min_i T_i/T_j)^2$ at parameter $1/2$. The integral uses the box of independent uniforms above and its normalising density $\prod_i w_i$. The reduction to that box from the original weights, the other sections and the complete $64k^2$ conclusion remain written arguments. There has been no independent mathematical review.
+
+To check the standalone research module, run the following from `lean/` with the pinned Mathlib dependencies available.
+
+```sh
+mkdir -p .lake/build/lib/lean
+lake env lean -j2 -M4500 -DwarningAsError=true -R ../research/erdos-609-short-odd-cycles \
+  -o .lake/build/lib/lean/Erdos609Moment.olean \
+  ../research/erdos-609-short-odd-cycles/Erdos609Moment.lean
+lake env leanchecker -v Erdos609Moment
+```
+
+The axiom reports for `moment_integral_le` and `uniform_moment_le` list only `propext`, `Classical.choice` and `Quot.sound`.
