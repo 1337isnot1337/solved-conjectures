@@ -110,6 +110,10 @@ Lean constructs a minimal extendable bipartite counterexample for every stated e
 
 Lean proves the uniform count, existence from order 84, the limiting lower density of 1/49, the one-color disjoint packing with limiting lower rate 1/4802, and the fixed disjoint-union Ramsey consequence. [Ramsey theorems](../lean/Conjectures/SteinerSailTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-steiner-sails-20261126/receipt.json).
 
+## Erdős 158 and rectangle multiplicity
+
+**Partial Lean verification on research.** The [rectangle count](../research/erdos-158-b22-liminf/RECTANGLES.md) gives exact translate maxima for sets with at most three unordered representations per sum. Under the cap of two, it proves a sharp coefficient for nondegenerate rectangles. The lower-density question remains open.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).

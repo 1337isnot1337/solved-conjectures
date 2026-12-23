@@ -108,6 +108,10 @@ Lean proves the uniform count, existence from order 84, the limiting lower densi
 
 Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Real inequalities and moment calculation](../lean/Conjectures/KovalevHardySeparation.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-kovalev-hardy-separation-20261126/receipt.json).
 
+## Erdős 158 and rectangle multiplicity
+
+[RectangleCopies.lean](../research/erdos-158-b22-liminf/RectangleCopies.lean) proves the gap rule and constructs attaining sets. [ChartCount.lean](../research/erdos-158-b22-liminf/ChartCount.lean) counts positive normalized steps and proves equality for four points under the cap of two. The [proof and replay](../research/erdos-158-b22-liminf/RECTANGLES.md) use the published digit charts.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).
