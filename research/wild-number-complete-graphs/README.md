@@ -10,6 +10,8 @@ The [earlier large-order result](../../results/wild-number-complete-graphs/) and
 
 The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of the six ordinary vertices with no triple colour and at most four double colours meeting the root. Each has at least six admissible splits. Finding a successful completion on the last nine vertices remains open.
 
+[Best split scores](start-cuts.md) use the pairs missed by doubles to score all ten cuts. At any fixed root at least 108 six-sets admit a score at most 48, and at least 904 admit a score at most 49.
+
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.
 
 ## The test
