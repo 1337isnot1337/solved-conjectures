@@ -2,7 +2,7 @@
 
 ## 22 December 2026 · Matijasevick’s odd-target conjecture
 
-The [Lean proof of Conjecture 9.4](results/erdos-361/FORMALIZATION.md) now proves the sparse case of Freiman’s lemma from the existing proof of Kneser’s theorem. This removes the last extra hypothesis.
+[ahrazzle](https://github.com/1337isnot1337/solved-conjectures/pull/2804) used Kneser’s theorem to prove the sparse case of Freiman’s lemma. The [Lean proof of Conjecture 9.4](results/erdos-361/FORMALIZATION.md) now holds without that extra hypothesis.
 
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 

@@ -4,6 +4,8 @@ The target is Corollary 2 of the [written proof](PROOF.md), which is [Conjecture
 
 **Lean status.** Lean proves Corollary 2 without an extra hypothesis. [FreimanSparse.lean](../../lean/Conjectures/FreimanSparse.lean) proves `freimanSparseLemma_holds` from [Kneser's theorem](../../lean/Conjectures/PlagneExactOrder.lean), `PlagneExactOrder.kneserHypothesis_holds`.
 
+Claude Opus 5.5 contributed the [conditional Lean proof](https://github.com/1337isnot1337/solved-conjectures/commit/7d1cfb92a38a68541ac0d4c77b3c93d5f8794de6). In [PR #2804](https://github.com/1337isnot1337/solved-conjectures/pull/2804), [ahrazzle](https://github.com/ahrazzle) [proved the sparse lemma and removed that hypothesis](https://github.com/1337isnot1337/solved-conjectures/commit/5064a184a996ca1158318c068de558675bd45e09).
+
 **Review status.** The [written proof](README.md) has no independent review. An earlier check tested the sparse lemma on all 7,409 qualifying sets with $l\le14$. The Lean proof now covers every qualifying set.
 
 [Lean source](../../lean/Conjectures/Erdos361OddTarget.lean) (module `Conjectures.Erdos361OddTarget`, namespace `Erdos361OddTarget`).
@@ -59,7 +61,7 @@ The proof follows the $q=2$ case of Sections 1–3 of the written proof, with ex
 
 ### Sparse case of Freiman's lemma
 
-Reduce the set modulo its largest element. Only the two endpoints coincide. Kneser's theorem bounds the number of residue classes in the sumset. The original set and its translate by the maximum supply two representatives for each original class.
+Reduce the set modulo its largest element. Only the two endpoints coincide. Kneser's theorem bounds the number of residue classes in the sumset. The original set and its translate by the maximum supply $2|A|-1$ distinct sums over the original classes. Zero has the representatives $0,l,2l$, and each other original class has two.
 
 If the sumset fills the group, this count suffices. Otherwise, choose a coset of the stabilizer that meets the sumset but misses the original classes. The stabilizer consists of shifts preserving the sumset. Adding the two parts of the original set that contribute to this coset gives the extra integer sums needed for the bound.
 
