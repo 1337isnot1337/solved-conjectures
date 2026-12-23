@@ -36,7 +36,7 @@ private lemma pair_product (hp : 0 < p) (hp1 : p ≤ 1)
 
 private lemma near_difference {a b : ℝ} (ha : 0 ≤ a) (hb : 0 ≤ b)
     (hab : a * b ≤ (1 / 1000) ^ 2) (h : 1 / 4 ≤ a ∨ 1 / 4 ≤ b) :
-    1 / 5 ≤ |a - b| ∧ a + b ≤ 10001 / 10000 * |a - b| := by
+    2 / 9 ≤ |a - b| ∧ a + b ≤ 10001 / 10000 * |a - b| := by
   rcases h with h | h
   · have hsmall : b ≤ 1 / 250000 := by nlinarith
     constructor <;> linarith [le_abs_self (a - b)]
@@ -47,7 +47,7 @@ private lemma near_center (hp : 0 < p) (hp1 : p ≤ 1) (hnear : 1 / 2 ≤ p ^ 12
     (hδ : p ^ L ≤ 1 / 1000)
     (hno : ∀ v (c : G.Walk v v), c.IsCycle → Odd c.length → L < c.length)
     {x y : V} (w : G.Walk x y) (hw : w.length ≤ 128) (l : V → ℝ) (hy : 1 ≤ l y) :
-    1 / 5 ≤ |uv G p l x y| ∧ l y ^ 2 * mass G p x y ≤ 10001 / 10000 * |uv G p l x y| := by
+    2 / 9 ≤ |uv G p l x y| ∧ l y ^ 2 * mass G p x y ≤ 10001 / 10000 * |uv G p l x y| := by
   obtain ⟨hr, hd⟩ := pd_le w
   have h : (1 : ℝ) / 4 ≤ pw G p w.length.bodd x y ^ 2 := by
     simp only [pw, hr, ite_true]
@@ -69,12 +69,12 @@ private lemma row_dominates (s : Centers G n) (x : V) (hp : 0 < p) (hp1 : p ≤ 
     (hnear : 1 / 2 ≤ p ^ 128) (hδ : p ^ L ≤ 1 / 1000)
     (hno : ∀ v (c : G.Walk v v), c.IsCycle → Odd c.length → L < c.length)
     (l : V → ℝ) (hl : ∀ z ∈ s.points, 1 ≤ l z)
-    (hs : ∀ z ∈ s.points, l z ^ 2 * p ^ L ≤ 1 / 16)
+    (hs : ∀ z ∈ s.points, l z ^ 2 * p ^ L ≤ 1 / 9)
     (r : ℝ) (hr : 0 ≤ r) (hr2 : r ^ 2 = ∑ z, uv G p l x z ^ 2) :
-    1 / 5 ≤ r ∧ ∀ z ∈ s.points, l z ^ 2 * mass G p x z ≤ 10001 / 10000 * r := by
+    2 / 9 ≤ r ∧ ∀ z ∈ s.points, l z ^ 2 * mass G p x z ≤ 10001 / 10000 * r := by
   obtain ⟨y, hy, w, hw⟩ := s.near x
   obtain ⟨hbig, hsame⟩ := near_center hp hp1 hnear hδ hno w hw l (hl y hy)
-  have hbig2 : 1 / 25 ≤ uv G p l x y ^ 2 := by
+  have hbig2 : 4 / 81 ≤ uv G p l x y ^ 2 := by
     have hb := pow_le_pow_left₀ (by norm_num) hbig 2
     rw [sq_abs] at hb
     linarith
@@ -93,7 +93,7 @@ private lemma row_dominates (s : Centers G n) (x : V) (hp : 0 < p) (hp1 : p ≤ 
     rw [hr2, ← sum_pair (f := fun u => uv G p l x u ^ 2) h]
     exact sum_le_univ_sum_of_nonneg fun _ => sq_nonneg _
   have hcross : l z ^ 4 * (pw G p false x z ^ 2 * pw G p true x z ^ 2) ≤
-      (1 / 16) ^ 2 := by
+      (1 / 9) ^ 2 := by
     refine (mul_le_mul_of_nonneg_left (pair_product hp hp1 hno x z) (by positivity)).trans ?_
     have hpow := pow_le_pow_left₀ (by positivity) (hs z hz) 2
     linarith
@@ -170,7 +170,7 @@ lemma Centers.row_bound (s : Centers G n) (x : V) (hp : 0 < p) (hp1 : p ≤ 1)
     (hnear : 1 / 2 ≤ p ^ 128) (hδ : p ^ L ≤ 1 / 1000)
     (hno : ∀ v (c : G.Walk v v), c.IsCycle → Odd c.length → L < c.length)
     (u : Fin (n + 1) → ℝ) (hu : ∀ j, 0 < u j) (hu1 : ∀ j, u j ≤ 1)
-    (hs : ∀ j, (u j)⁻¹ ^ 2 * p ^ L ≤ 1 / 16)
+    (hs : ∀ j, (u j)⁻¹ ^ 2 * p ^ L ≤ 1 / 9)
     (r : ℝ) (hr : 0 ≤ r) (hr2 : r ^ 2 = ∑ z, uv G p (s.label u) x z ^ 2) :
     0 < r ∧ (∑ z, (Fv G p (s.label u) true x z ^ 2 +
       Fv G p (s.label u) false x z ^ 2)) / r ≤
@@ -178,7 +178,7 @@ lemma Centers.row_bound (s : Centers G n) (x : V) (hp : 0 < p) (hp1 : p ≤ 1)
   have hl (z) (hz : z ∈ s.points) : 1 ≤ s.label u z := by
     rw [label, ite_eq_left hz]
     exact (one_le_inv₀ (hu _)).mpr (hu1 _)
-  have hs' (z) (hz : z ∈ s.points) : s.label u z ^ 2 * p ^ L ≤ 1 / 16 := by
+  have hs' (z) (hz : z ∈ s.points) : s.label u z ^ 2 * p ^ L ≤ 1 / 9 := by
     rw [label, ite_eq_left hz]
     exact hs _
   obtain ⟨hr', hdom⟩ := row_dominates s x hp hp1 hnear hδ hno (s.label u) hl hs' r hr hr2

@@ -6,7 +6,7 @@ import Erdos609Rows
 import Erdos609Centered
 
 /-!
-# A monochromatic odd cycle of length at most 24 k²
+# A monochromatic odd cycle of length at most 23 k²
 
 The graph and matrix construction and the final Cauchy factorisation are
 adapted from the repository's Erdős 609 proof at revision 771568fb.
@@ -54,7 +54,7 @@ private lemma small_cover (hk : 1 ≤ k) (hl : k < 12)
     (hV : Fintype.card V = 2 ^ k + 1) (G : Fin k → SimpleGraph V)
     (hcover : ∀ x y, x ≠ y → ∃ i, (G i).Adj x y)
     (hno : ∀ i v (c : (G i).Walk v v), c.IsCycle → Odd c.length →
-      24 * k ^ 2 < c.length) : False := by
+      23 * k ^ 2 < c.length) : False := by
   have : Nonempty V := Fintype.card_pos_iff.mp (by rw [hV]; positivity)
   have h (i : Fin k) (v) (c : (G i).Walk v v) (hc : c.IsCycle) (ho : Odd c.length) :
       False := by
@@ -75,15 +75,15 @@ private lemma small_cover (hk : 1 ≤ k) (hl : k < 12)
 /-- One array of weights works in every row of every graph. -/
 private lemma choose_rows (hk : 12 ≤ k) (hV : Fintype.card V = 2 ^ k + 1)
     (G : Fin k → SimpleGraph V) (hno : ∀ i v (c : (G i).Walk v v),
-      c.IsCycle → Odd c.length → 24 * k ^ 2 < c.length) :
+      c.IsCycle → Odd c.length → 23 * k ^ 2 < c.length) :
     ∃ l : Fin k → V → ℝ, (∀ i x, 0 < nn G (decay k) l i x) ∧
       ∀ x, (∑ i, (∑ z, (Fv (G i) (decay k) (l i) true x z ^ 2 +
         Fv (G i) (decay k) (l i) false x z ^ 2)) / nn G (decay k) l i x) ≤
-          10001 / 10000 * (419 * k / 100) := by
+          10001 / 10000 * (817 * k / 200) := by
   have hcard : Fintype.card V = 64 * slots k + 1 := by rw [hV, slots_eq hk]
   let s (i : Fin k) := Classical.choice (sparse_centers (G i) hcard)
   set p := decay k
-  set δ := p ^ (24 * k ^ 2)
+  set δ := p ^ (23 * k ^ 2)
   set d := cutoff k
   have hp : 0 < p := decay_pos k
   have hδ : 0 < δ := pow_pos hp _
@@ -95,9 +95,9 @@ private lemma choose_rows (hk : 12 ≤ k) (hV : Fintype.card V = 2 ^ k + 1)
   have hu' (i j) : d < u i j ∧ u i j ≤ 1 := hu i j (Set.mem_univ j)
   have hpos (i j) := hd.trans (hu' i j).1
   let l (i : Fin k) := (s i).label (u i)
-  have hs (i j) : (u i j)⁻¹ ^ 2 * δ ≤ 1 / 16 := by
+  have hs (i j) : (u i j)⁻¹ ^ 2 * δ ≤ 1 / 9 := by
     have hu2 := pow_le_pow_left₀ hd.le (hu' i j).1.le 2
-    have hlow : δ ≤ d ^ 2 / 16 := far_term hk
+    have hlow : δ ≤ d ^ 2 / 9 := far_term hk
     rw [inv_pow, inv_mul_le_iff₀ (pow_pos (hpos i j) 2)]
     linarith
   have rows (i x) := (s i).row_bound x hp (decay_le k) (near_term hk)
@@ -109,15 +109,15 @@ private lemma choose_rows (hk : 12 ≤ k) (hV : Fintype.card V = 2 ^ k + 1)
   rw [← Finset.mul_sum]
   exact mul_le_mul_of_nonneg_left (hscore x) (by norm_num)
 
-/-- The uniform coefficient-24 theorem for covers by k simple graphs. -/
-theorem exists_short_odd_cycle_of_cover_24 (k : ℕ) (hk : 1 ≤ k)
+/-- The uniform coefficient-23 theorem for covers by k simple graphs. -/
+theorem exists_short_odd_cycle_of_cover_23 (k : ℕ) (hk : 1 ≤ k)
     (hV : Fintype.card V = 2 ^ k + 1) (G : Fin k → SimpleGraph V)
     (hcover : ∀ x y, x ≠ y → ∃ i, (G i).Adj x y) :
     ∃ i : Fin k, ∃ v : V, ∃ c : (G i).Walk v v,
-      c.IsCycle ∧ Odd c.length ∧ c.length ≤ 24 * k ^ 2 := by
+      c.IsCycle ∧ Odd c.length ∧ c.length ≤ 23 * k ^ 2 := by
   by_contra hcon
   have hno : ∀ i v (c : (G i).Walk v v), c.IsCycle → Odd c.length →
-      24 * k ^ 2 < c.length := by
+      23 * k ^ 2 < c.length := by
     intro i v c hc ho
     exact lt_of_not_ge fun h => hcon ⟨i, v, c, hc, ho, h⟩
   rcases lt_or_ge k 12 with hl | hl
@@ -128,7 +128,7 @@ theorem exists_short_odd_cycle_of_cover_24 (k : ℕ) (hk : 1 ≤ k)
   have hp1 : p ≤ 1 := decay_le k
   set βc := (1 - p ^ 2) / p with hβdef
   have hβ0 : 0 ≤ βc := div_nonneg (sub_nonneg.mpr (pow_le_one₀ hp0.le hp1)) hp0.le
-  have hβle : βc ≤ 2 * (1001 / 1000) / (17 * k) := beta_cost hl
+  have hβle : βc ≤ 2 * (1001 / 1000) * 50 / (829 * k) := beta_cost hl
   obtain ⟨lv, hn, hsum⟩ := choose_rows hl hV G hno
   -- the Cauchy factorization
   obtain ⟨M, B, hB⟩ := cauchy_factor_all (fun i x => nn G p lv i x) (fun i x => hn i x)
@@ -152,14 +152,14 @@ theorem exists_short_odd_cycle_of_cover_24 (k : ℕ) (hk : 1 ≤ k)
       ring
     simp_rw [hF]
     rw [← Finset.mul_sum]
-    have hsum' : ∑ i, F i ≤ 10001 / 10000 * (419 * k / 100) := hsum x
+    have hsum' : ∑ i, F i ≤ 10001 / 10000 * (817 * k / 200) := hsum x
     have hk0 : (0 : ℝ) < k := by exact_mod_cast hk
     calc
-      _ ≤ βc / 2 * (10001 / 10000 * (419 * k / 100)) :=
+      _ ≤ βc / 2 * (10001 / 10000 * (817 * k / 200)) :=
         mul_le_mul_of_nonneg_left hsum' (by positivity)
-      _ ≤ (2 * (1001 / 1000) / (17 * k)) / 2 * (10001 / 10000 * (419 * k / 100)) :=
+      _ ≤ (2 * (1001 / 1000) * 50 / (829 * k)) / 2 * (10001 / 10000 * (817 * k / 200)) :=
         mul_le_mul_of_nonneg_right (by linarith) (by positivity)
-      _ = 4194609419 / 17000000000 := by field_simp; ring
+      _ = 8178987817 / 33160000000 := by field_simp; ring
       _ ≤ 617 / 2500 := by norm_num
   have hcard := card_le_of_centered_factorization (ι := Fin k) (I := Idx V M) (V := V)
     (fun i x y => (G i).Adj x y) hcover (OmS V M)
@@ -170,16 +170,16 @@ theorem exists_short_odd_cycle_of_cover_24 (k : ℕ) (hk : 1 ≤ k)
   omega
 
 /-- Every k-edge-colouring of the complete graph on 2 ^ k + 1 vertices has a
-monochromatic odd cycle of length at most 24 k². -/
-theorem erdos609_short_odd_cycle_24 (k : ℕ) (hk : 1 ≤ k)
+monochromatic odd cycle of length at most 23 k². -/
+theorem erdos609_short_odd_cycle_23 (k : ℕ) (hk : 1 ≤ k)
     (hV : Fintype.card V = 2 ^ k + 1) (C : TopEdgeLabeling V (Fin k)) :
     ∃ i : Fin k, ∃ v : V, ∃ c : (C.labelGraph i).Walk v v,
-      c.IsCycle ∧ Odd c.length ∧ c.length ≤ 24 * k ^ 2 :=
-  exists_short_odd_cycle_of_cover_24 k hk hV (fun i => C.labelGraph i)
+      c.IsCycle ∧ Odd c.length ∧ c.length ≤ 23 * k ^ 2 :=
+  exists_short_odd_cycle_of_cover_23 k hk hV (fun i => C.labelGraph i)
     (fun x y hxy => ⟨C.get x y hxy, (TopEdgeLabeling.labelGraph_adj x y).mpr ⟨hxy, rfl⟩⟩)
 
 end
 end Erdos609ShortOddCycles
 
-#print axioms Erdos609ShortOddCycles.exists_short_odd_cycle_of_cover_24
-#print axioms Erdos609ShortOddCycles.erdos609_short_odd_cycle_24
+#print axioms Erdos609ShortOddCycles.exists_short_odd_cycle_of_cover_23
+#print axioms Erdos609ShortOddCycles.erdos609_short_odd_cycle_23

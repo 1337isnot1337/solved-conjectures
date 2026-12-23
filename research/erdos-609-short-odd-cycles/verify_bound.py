@@ -35,15 +35,15 @@ def check_statements():
         signature = main.split(f"theorem {name} ", 1)[1].split(":=", 1)[0]
         if signature.count("16384 * k ^ 2") != 1:
             raise RuntimeError(f"Unexpected original statement for {name}")
-        goal = signature.replace("16384 * k ^ 2", "24 * k ^ 2")
-        code += f"\nexample {goal}:=\n  {name}_24 {args}\n"
+        goal = signature.replace("16384 * k ^ 2", "23 * k ^ 2")
+        code += f"\nexample {goal}:=\n  {name}_23 {args}\n"
     return code
 
 
 def check_axioms(output):
     allowed = {"propext", "Classical.choice", "Quot.sound"}
     for name in TARGETS:
-        full = f"Erdos609ShortOddCycles.{name}_24"
+        full = f"Erdos609ShortOddCycles.{name}_23"
         match = re.search(rf"'{re.escape(full)}' depends on axioms:\s*\[([^\]]*)\]", output)
         if not match or not {s.strip() for s in match[1].split(",")} <= allowed:
             raise RuntimeError(f"Missing or unexpected axiom report for {full}")
@@ -80,7 +80,7 @@ def verify(work):
         if module.name == "Erdos609Full":
             check_axioms(result.stdout)
     subprocess.run([*lean, "Check.lean"], cwd=work, env=env, check=True)
-    print("Both published types checked with coefficient 24.", flush=True)
+    print("Both published types checked with coefficient 23.", flush=True)
     env["LEAN_NUM_THREADS"] = "1"
     targets = [".".join(m.parts) for m in modules]
     subprocess.run(["leanchecker", "-v", *targets], cwd=work, env=env, check=True)

@@ -54,7 +54,7 @@ private lemma score_int {w : Fin (n + 1) → ℝ} (hw : ∀ j, 0 < w j)
 Truncating the latter only decreases the integral. -/
 theorem score_bound {w : Fin (n + 1) → ℝ} (hw : ∀ j, 0 < w j)
     {d : ℝ} (hd : 0 < d) :
-    (∫ u in cube n d, exp (score w u / 2)) ≤ 15 / 4 := by
+    (∫ u in cube n d, exp (score w u / 2)) ≤ 11 / 3 := by
   let A := Matrix.toLin' (Matrix.diagonal w)
   have hA (t : Fin (n + 1) → ℝ) (i) : A t i = w i * t i := by
     simp [A, Matrix.diagonal_toLin']
@@ -91,17 +91,17 @@ theorem score_bound {w : Fin (n + 1) → ℝ} (hw : ∀ j, 0 < w j)
 per colour before taking the k-th power, allowing a larger cutoff d. -/
 theorem choose_uniforms {V : Type*} [Fintype V] (w : Fin k → V → Fin (n + 1) → ℝ)
     (hw : ∀ i x j, 0 < w i x j) {d : ℝ} (hd : 0 < d) (hd1 : d ≤ 1)
-    (hsize : ((n : ℝ) + 1) * d ≤ 1 / 14)
-    (hbudget : (Fintype.card V : ℝ) * (15 / 4) ^ k < (13 / 14) ^ k * exp (419 * k / 200)) :
+    (hsize : ((n : ℝ) + 1) * d ≤ 1 / 21)
+    (hbudget : (Fintype.card V : ℝ) * (11 / 3) ^ k < (20 / 21) ^ k * exp (817 * k / 400)) :
     ∃ u : Fin k → Fin (n + 1) → ℝ, (∀ i, u i ∈ cube n d) ∧
-      ∀ x, ∑ i, score (w i x) (u i) ≤ 419 * k / 100 := by
+      ∀ x, ∑ i, score (w i x) (u i) ≤ 817 * k / 200 := by
   let μ : Measure (Fin (n + 1) → ℝ) := volume.restrict (cube n d)
   have : IsFiniteMeasure μ := by
     constructor
     simp only [μ, Measure.restrict_apply_univ, cube_volume]
     exact ENNReal.pow_lt_top ENNReal.ofReal_lt_top
   let ν := Measure.pi (fun _ : Fin k => μ)
-  have hmass : (13 / 14) ^ k ≤ ν.real Set.univ := by
+  have hmass : (20 / 21) ^ k ≤ ν.real Set.univ := by
     rw [measureReal_def, Measure.pi_univ, ENNReal.toReal_prod]
     simp only [μ, Measure.restrict_apply_univ, cube_volume, ENNReal.toReal_pow,
       ENNReal.toReal_ofReal (sub_nonneg.mpr hd1), prod_const, card_univ, Fintype.card_fin]
@@ -116,16 +116,16 @@ theorem choose_uniforms {V : Type*} [Fintype V] (w : Fin k → V → Fin (n + 1)
     Integrable.fintype_prod (μ := fun _ : Fin k => μ)
       (f := fun i u => exp (score (w i x) u / 2))
       (fun i => (score_int (hw i x) hd).integrable)
-  have hf' (x : V) : (∫ u, f x u ∂ν) ≤ (15 / 4) ^ k := by
+  have hf' (x : V) : (∫ u, f x u ∂ν) ≤ (11 / 3) ^ k := by
     unfold f ν
     rw [integral_fintype_prod_eq_prod (μ := fun _ : Fin k => μ)
       (fun i u => exp (score (w i x) u / 2))]
     calc
-      _ ≤ ∏ _i : Fin k, (15 / 4 : ℝ) :=
+      _ ≤ ∏ _i : Fin k, (11 / 3 : ℝ) :=
         prod_le_prod₀ (fun i _ => integral_nonneg fun _ => (exp_pos _).le)
           (fun i _ => score_bound (hw i x) hd)
       _ = _ := by rw [prod_const, card_univ, Fintype.card_fin]
-  have hsum : (∫ u, ∑ x, f x u ∂ν) < (13 / 14) ^ k * exp (419 * k / 200) := by
+  have hsum : (∫ u, ∑ x, f x u ∂ν) < (20 / 21) ^ k * exp (817 * k / 400) := by
     rw [integral_finsetSum _ (fun i _ => hf i)]
     refine lt_of_le_of_lt (sum_le_sum (fun i _ => hf' i)) ?_
     simpa using hbudget
@@ -133,9 +133,9 @@ theorem choose_uniforms {V : Type*} [Fintype V] (w : Fin k → V → Fin (n + 1)
   have hu : ∀ᵐ u ∂ν, ∀ i, u i ∈ cube n d :=
     Measure.ae_pi_le_pi (Filter.eventually_pi (p := fun _ u => u ∈ cube n d)
       (fun _ => ae_restrict_mem (cube_measurable d)))
-  have lower : ∀ᵐ u ∂ν, exp (419 * k / 200) ≤ ∑ x, f x u := by
+  have lower : ∀ᵐ u ∂ν, exp (817 * k / 400) ≤ ∑ x, f x u := by
     filter_upwards [hu] with u h
-    have hx : ¬ ∀ x, ∑ i, score (w i x) (u i) ≤ 419 * k / 100 :=
+    have hx : ¬ ∀ x, ∑ i, score (w i x) (u i) ≤ 817 * k / 200 :=
       fun h' => hn ⟨u, h, h'⟩
     push Not at hx
     obtain ⟨x, hx⟩ := hx

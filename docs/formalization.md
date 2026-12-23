@@ -2,7 +2,7 @@
 
 ## Partial results in separate Lean packages
 
-For [Erdős 609](https://github.com/1337isnot1337/solved-conjectures/issues/1371), the [research proof](../research/erdos-609-short-odd-cycles/coefficient.md#formal-argument) gives a monochromatic odd cycle of length at most $24k^2$ for every positive colour count. [Separated centres](../research/erdos-609-short-odd-cycles/Erdos609Centers.lean) allow weight indices to be shared across components. The [replay script](../research/erdos-609-short-odd-cycles/verify_bound.py) reuses the published graph and matrix modules at a fixed revision.
+For [Erdős 609](https://github.com/1337isnot1337/solved-conjectures/issues/1371), the [research proof](../research/erdos-609-short-odd-cycles/coefficient.md#formal-argument) gives a monochromatic odd cycle of length at most $23k^2$ for every positive colour count. [Separated centres](../research/erdos-609-short-odd-cycles/Erdos609Centers.lean) allow weight indices to be shared across components. The [replay script](../research/erdos-609-short-odd-cycles/verify_bound.py) reuses the published graph and matrix modules at a fixed revision.
 
 For [the regular-graph Tutte limit](https://github.com/1337isnot1337/solved-conjectures/issues/1937), the [signed root proof](../research/tutte-growth-lean/README.md) follows the pins and exceptional weights after each edge deletion. The comparison first fixes a tree depth and then chooses a sufficiently large radius. The local limit is uniform in the graph and the root at each fixed interior field. Integrating the limit and controlling the boundary are separate tasks.
 

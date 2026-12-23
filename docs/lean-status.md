@@ -2,7 +2,7 @@
 
 ## Erdős 609 on research
 
-The [research proof](../research/erdos-609-short-odd-cycles/Erdos609Full.lean) establishes the uniform upper bound $24k^2$ for edge colourings and overlapping graph covers. The [standalone verifier](../research/erdos-609-short-odd-cycles/coefficient.md#reproduction) checks both statements against the earlier theorem types, audits the axioms and replays all fifteen proof modules. The asymptotic order remains unresolved here.
+The [research proof](../research/erdos-609-short-odd-cycles/Erdos609Full.lean) establishes the uniform upper bound $23k^2$ for edge colourings and overlapping graph covers. The [standalone verifier](../research/erdos-609-short-odd-cycles/coefficient.md#reproduction) checks both statements against the earlier theorem types, audits the axioms and replays all fifteen proof modules. The asymptotic order remains unresolved here.
 
 ## Root messages and discrete estimates on research
 

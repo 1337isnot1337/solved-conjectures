@@ -24,20 +24,23 @@ noncomputable section
 
 /-- A polynomial bound on the range of exponents in a nonminimum coordinate. -/
 lemma exp_small {x : ℝ} (hx : 0 ≤ x) (hx' : x ≤ 1 / 2) :
-    exp x ≤ 1 + x + (2 / 3) * x ^ 2 := by
-  have h := Real.exp_bound' hx (by linarith) (n := 3) (by decide)
+    exp x ≤ 1 + x + (3 / 5) * x ^ 2 := by
+  have h := Real.exp_bound' hx (by linarith) (n := 5) (by decide)
   norm_num [sum_range_succ, Nat.factorial] at h
-  nlinarith [mul_le_mul_of_nonneg_right hx' (sq_nonneg x)]
+  have h₃ := mul_le_mul_of_nonneg_right hx' (sq_nonneg x)
+  have h₄ := mul_le_mul_of_nonneg_right hx' (pow_nonneg hx 3)
+  have h₅ := mul_le_mul_of_nonneg_right hx' (pow_nonneg hx 4)
+  linarith [sq_nonneg x]
 
-private def upper (t u : ℝ) := 1 + (t / u) ^ 2 / 2 + (t / u) ^ 4 / 6
+private def upper (t u : ℝ) := 1 + (t / u) ^ 2 / 2 + 3 * (t / u) ^ 4 / 20
 
-private def primitive (t u : ℝ) := u - (t ^ 2 / 2) / u - (t ^ 4 / 18) / u ^ 3
+private def primitive (t u : ℝ) := u - (t ^ 2 / 2) / u - (t ^ 4 / 20) / u ^ 3
 
 private lemma upper_deriv {t u : ℝ} (hu : 0 < u) :
     HasDerivAt (primitive t) (upper t u) u := by
   have hd := hasDerivAt_id' u
   have h₁ := (hasDerivAt_const u (t ^ 2 / 2)).div hd hu.ne'
-  have h₂ := (hasDerivAt_const u (t ^ 4 / 18)).div (hd.pow 3) (pow_ne_zero 3 hu.ne')
+  have h₂ := (hasDerivAt_const u (t ^ 4 / 20)).div (hd.pow 3) (pow_ne_zero 3 hu.ne')
   convert (hd.sub h₁).sub h₂ using 1
   · rfl
   unfold upper
@@ -54,7 +57,7 @@ lemma factor_nonneg {w : ℝ} (hw : 0 < w) (t : ℝ) : 0 ≤ factor w t :=
 
 /-- Integrating the polynomial bound gives a linear majorant in the minimum. -/
 lemma factor_le {w t : ℝ} (hw : 0 < w) (ht : 0 < t) (h : t ≤ 1 / w) :
-    factor w t ≤ 1 - 4 / 9 * w * t := by
+    factor w t ≤ 1 - 9 / 20 * w * t := by
   have hu : ∀ u ∈ Set.Icc t (1 / w), u ≠ 0 :=
     fun _ hu => (ht.trans_le hu.1).ne'
   have hf : IntervalIntegrable (fun u => exp ((t / u) ^ 2 / 2)) volume t (1 / w) := by
@@ -77,7 +80,7 @@ lemma factor_le {w t : ℝ} (hw : 0 < w) (ht : 0 < t) (h : t ≤ 1 / w) :
     rw [Set.uIcc_of_le h]
     exact fun _ h' => upper_deriv (ht.trans_le h'.1)
   rw [intervalIntegral.integral_eq_sub_of_hasDerivAt hd hg] at hb
-  have h₁ : primitive t t = 4 / 9 * t := by unfold primitive; field_simp; ring
+  have h₁ : primitive t t = 9 / 20 * t := by unfold primitive; field_simp; ring
   have h₂ : primitive t (1 / w) ≤ 1 / w := by
     unfold primitive
     exact (sub_le_self _ (by positivity)).trans (sub_le_self _ (by positivity))
@@ -85,7 +88,7 @@ lemma factor_le {w t : ℝ} (hw : 0 < w) (ht : 0 < t) (h : t ≤ 1 / w) :
   rw [← intervalIntegral.integral_of_le h]
   rw [h₁] at hb
   calc
-    _ ≤ w * (1 / w - 4 / 9 * t) := mul_le_mul_of_nonneg_left
+    _ ≤ w * (1 / w - 9 / 20 * t) := mul_le_mul_of_nonneg_left
       (hb.trans (sub_le_sub h₂ le_rfl)) hw.le
     _ = _ := by field_simp
 
@@ -107,7 +110,7 @@ def density (w : ι → ℝ) (t : ℝ) : ℝ :=
   ∑ i, w i * ∏ j ∈ univ.erase i, factor (w j) t
 
 private def envelope (w : ι → ℝ) (t : ℝ) : ℝ :=
-  ∑ i, w i * ∏ j ∈ univ.erase i, (1 - 4 / 9 * w j * t)
+  ∑ i, w i * ∏ j ∈ univ.erase i, (1 - 9 / 20 * w j * t)
 
 private lemma density_bounds {w : ι → ℝ} (hw : ∀ i, 0 < w i)
     {t : ℝ} (ht : 0 < t) (h : ∀ i, t ≤ 1 / w i) :
@@ -121,11 +124,11 @@ private lemma density_bounds {w : ι → ℝ} (hw : ∀ i, 0 < w i)
 
 -- Differentiating the product keeps each possible minimum index exactly once.
 private lemma envelope_deriv (w : ι → ℝ) (t : ℝ) :
-    HasDerivAt (fun x => ∏ i, (1 - 4 / 9 * w i * x)) (-(4 / 9) * envelope w t) t := by
+    HasDerivAt (fun x => ∏ i, (1 - 9 / 20 * w i * x)) (-(9 / 20) * envelope w t) t := by
   have d : ∀ i ∈ (univ : Finset ι),
-      HasDerivAt (fun x => 1 - 4 / 9 * w i * x) (-(4 / 9 * w i)) t := by
+      HasDerivAt (fun x => 1 - 9 / 20 * w i * x) (-(9 / 20 * w i)) t := by
     intro i _
-    simpa using (((hasDerivAt_id' t).const_mul (4 / 9 * w i)).const_sub (1 : ℝ))
+    simpa using (((hasDerivAt_id' t).const_mul (9 / 20 * w i)).const_sub (1 : ℝ))
   convert HasDerivAt.fun_finsetProd d using 1
   unfold envelope
   rw [Finset.mul_sum]
@@ -139,7 +142,7 @@ The upper endpoint h can be any common lower bound on the support lengths. -/
 theorem moment_integral_le {w : ι → ℝ} (hw : ∀ i, 0 < w i)
     {h : ℝ} (h0 : 0 ≤ h) (hh : ∀ i, h ≤ 1 / w i) :
     IntervalIntegrable (density w) volume 0 h ∧
-    exp (1 / 2) * (∫ t in (0 : ℝ)..h, density w t) ≤ 15 / 4 := by
+    exp (1 / 2) * (∫ t in (0 : ℝ)..h, density w t) ≤ 11 / 3 := by
   have he : Continuous (envelope w) := by unfold envelope; fun_prop
   have hi := he.intervalIntegrable 0 h (μ := volume)
   have hm : Measurable (density w) := by
@@ -156,20 +159,20 @@ theorem moment_integral_le {w : ι → ℝ} (hw : ∀ i, 0 < w i)
   have hle := intervalIntegral.integral_mono_on_of_le_Ioo h0 hd hi
     (fun t ht => (density_bounds hw ht.1 (fun i => ht.2.le.trans (hh i))).2)
   have hft := intervalIntegral.integral_eq_sub_of_hasDerivAt
-    (fun t _ => envelope_deriv w t) (hi.const_mul (-(4 / 9)))
+    (fun t _ => envelope_deriv w t) (hi.const_mul (-(9 / 20)))
   rw [intervalIntegral.integral_const_mul] at hft
   simp only [mul_zero, sub_zero, prod_const_one] at hft
-  have hp : 0 ≤ ∏ i, (1 - 4 / 9 * w i * h) := by
+  have hp : 0 ≤ ∏ i, (1 - 9 / 20 * w i * h) := by
     apply prod_nonneg
     intro i _
     have hwi := (le_div_iff₀ (hw i)).mp (hh i)
     linarith
-  have bound : (∫ t in (0 : ℝ)..h, density w t) ≤ 9 / 4 := by linarith
-  have half : exp (1 / 2) ≤ 5 / 3 := by
+  have bound : (∫ t in (0 : ℝ)..h, density w t) ≤ 20 / 9 := by linarith
+  have half : exp (1 / 2) ≤ 33 / 20 := by
     linarith [exp_small (x := 1 / 2) (by norm_num) le_rfl]
   calc
-    _ ≤ exp (1 / 2) * (9 / 4) := mul_le_mul_of_nonneg_left bound (exp_pos _).le
-    _ ≤ 15 / 4 := by linarith
+    _ ≤ exp (1 / 2) * (20 / 9) := mul_le_mul_of_nonneg_left bound (exp_pos _).le
+    _ ≤ 11 / 3 := by linarith
 
 /-! Pass from a product of uniform distributions to the scalar integral.
 Counting a tie in more than one slice is harmless for this upper bound. -/
@@ -324,10 +327,10 @@ private lemma bound_on_box {w : Fin (n + 1) → ℝ} (hw : ∀ i, 0 < w i)
       (fun j _ => slice_nonneg hw h j _) (mem_univ i)) (exp_pos _).le
 
 /-- For independent T i uniform on (0, 1 / w i], the exponential moment of
-sum (min T / T i) ^ 2 at 1 / 2 is at most 15 / 4. The product is the box density. -/
+sum (min T / T i) ^ 2 at 1 / 2 is at most 11 / 3. The product is the box density. -/
 theorem uniform_moment_le {w : Fin (n + 1) → ℝ} (hw : ∀ i, 0 < w i) :
     IntegrableOn (fun x => exp (ratio x / 2)) (box w) ∧
-    (∏ i, w i) * (∫ x in box w, exp (ratio x / 2)) ≤ 15 / 4 := by
+    (∏ i, w i) * (∫ x in box w, exp (ratio x / 2)) ≤ 11 / 3 := by
   let h := univ.inf' univ_nonempty (fun i => 1 / w i)
   obtain ⟨j, _, hj⟩ := exists_mem_eq_inf' univ_nonempty (fun i => 1 / w i)
   have h0 : 0 ≤ h := by
