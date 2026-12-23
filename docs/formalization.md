@@ -68,6 +68,10 @@ Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centraliz
 
 Lean proves the root comparison for indices 6–50 at every real parameter at least one. It constructs the unique positive saddle, proves Fourier inversion for the ordinary coefficients, and reduces strict log-concavity at every index from 501 onward to two explicit inequalities. [Reduction](../lean/Conjectures/OrdinaryDarcaisFourierReduction.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-ordinary-darcais-fourier-20261126/receipt.json).
 
+## Rota’s basis conjecture for adapted rows
+
+The [adapted-row proof](../research/rota-basis-conjecture/RotaAdapted.lean) contracts consecutive flag sets, enumerates each quotient base by its rank and recovers permutations of the original input slots after the prescribed-block transfer. The [verification note](../research/rota-basis-conjecture/ADAPTED-ROWS.md) lists the order and quotient hypotheses.
+
 ## Alexandersson’s graphical dist conjecture
 
 Lean verifies the 71-vertex graph and its 310 edges, the triangle insertion law, exactly two nonreal roots of the computed coefficient polynomial, and every limiting root for each positive even order. The full orientation-count identity and convergence to the graph family remain in the written proof. [Lean root and graph theorems](../lean/Conjectures/GraphicalDistTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-graphical-dist-20261126/receipt.json).
