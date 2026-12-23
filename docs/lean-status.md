@@ -90,6 +90,10 @@ Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, an
 
 Adam Benazouz formalized all six matrices in Conjecture 4.1 for every integer parameter at least two. Two independent strict builds, transitive axiom audits and stock-kernel runs verified 322 declarations across five modules and all seven registered endpoints. [Theorems](../lean/Conjectures/WangYangFussNarayana.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-wang-yang-fuss-narayana-20261126/receipt.json) · [Original contribution](https://github.com/1337isnot1337/solved-conjectures/pull/840).
 
+## Conway’s 99-graph and the two real square spans
+
+**Partial Lean verification on research.** Assuming the strongly regular parameters (99, 14, 1, 2), the [two square spans](../research/conway-99-transport/SQUARES.md) are the real cycle space of dimension 595 and the unsigned incidence kernel of dimension 594. Existence of the graph remains open.
+
 ## Square-root-logarithmic growth of nonreal transportation roots
 
 Lean proves the full-support counterexample and the square-root-logarithmic growth of nonreal roots, counted with multiplicity, for the Ehrhart numerators of the actual lattice polytopes. [Complete theorem](../lean/Conjectures/TransportationGrowthTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-transportation-growth-20261126/receipt.json).
