@@ -1,6 +1,6 @@
 # Erdős #158: infinite sets with at most two representations
 
-Tracking issue: #1136.
+[Tracking issue 1136](https://github.com/1337isnot1337/solved-conjectures/issues/1136) · [Digit rectangles](boxes.md) · [Lean proof of the refined rectangle count](RECTANGLES.md)
 
 **Problem ([Erdős #158](https://www.erdosproblems.com/158); Erdős, Sárközy and Sós, *On sum sets of Sidon sets I*, J. Number Theory 47 (1994), Problem 9).** Let $`A\subset\mathbb N`$ be infinite, and suppose every $`n`$ has at most two representations $`n=a+b`$ with $`a\le b`$ and $`a,b\in A`$. Such a set is called a $`B_2[2]`$ set. Must
 
