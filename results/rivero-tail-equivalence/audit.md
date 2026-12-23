@@ -76,7 +76,7 @@ no assertion that every proof has been indexed.
 This is a written counterexample and a general comparison by the
 repository's Cinna Davis / Codex research campaign. No independent
 review of these arguments, external refereeing or Lean verification
-is claimed. The earlier arithmetic review does not cover these proofs.
+is claimed for the written arguments. The earlier arithmetic review does not cover these proofs. A later [Lean proof](FORMALIZATION.md) disproves the conjecture with a simpler process.
 
 The [main argument](proof.md) uses a cutoff on the **marks**, before
 adding Gaussian noise. It bounds the entire path up to the first such
