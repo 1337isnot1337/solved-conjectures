@@ -2655,3 +2655,8 @@ import Conjectures.RiveroTailOscillation
 import Conjectures.DukesSignedInvolutions
 import Conjectures.RandomClusterRegular
 import Conjectures.JeffriesDiceTournaments.TiesHardStep
+import Conjectures.GrekosTypicalOrder.GapDone
+import Conjectures.GrekosTypicalOrder.GapCM
+import Conjectures.GrekosTypicalOrder.ChangeModulus
+import Conjectures.GrekosTypicalOrder.ClassSize
+import Conjectures.GrekosTypicalOrder.ClassWindowMany

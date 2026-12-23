@@ -26,7 +26,7 @@ I screened the target before the claim and repeated the search before preparing 
 
 ## Self-review
 
-There has been no independent review, journal refereeing or formal verification. The following are the critical checks in the written proof.
+The written proof has had no independent review or journal refereeing. $`S(3)=5`$ for subsets of $`\mathbb N`$ is proved in Lean. See the [formalization scope](FORMALIZATION.md). The following are the critical checks in the written proof.
 
 1. The upper bound uses only the replacement $`a+x=p+q`$ with all three other terms different from $`a`$. At most two appearances of $`a`$ need replacement for a sufficiently large target. The two missing sums are chosen in order. Nothing requires a common sequence of omissions.
 2. In the thinning lemma, the number of protected vertices depends on $`L`$. Their deleted neighbors are above $`J`$. The threshold $`J`$ is therefore chosen after $`L`$, before the new labels. The difference exclusions remove only boundedly many pairs per sum. The infinitely many finer residue requirements use summable tail bounds separately.
