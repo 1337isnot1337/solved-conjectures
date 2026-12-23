@@ -17935,7 +17935,12 @@ run_cmd do
     `UnavoidableNearComplete.lift_unavoidable,
     `UnavoidableNearComplete.exists_core,
     `UnavoidableNearComplete.common_neighbours,
-    `UnavoidableNearComplete.packed_pattern]
+    `UnavoidableNearComplete.packed_pattern,
+    `RiveroTailOscillation.separated_limits,
+    `RiveroTailOscillation.separated_limits_nonarithmetic,
+    `RiveroTailOscillation.ratio_not_convergent,
+    `RiveroTailOscillation.tendsto_tail_div,
+    `RiveroTailOscillation.levy_proc]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean disproof of Rivero's tail-equivalence conjecture
+
+New Lean modules [disprove the conjecture](results/rivero-tail-equivalence/FORMALIZATION.md) with no assumed theorem. For a compound Poisson process that drifts to minus infinity, the ratio of the two tails has limits below 13 and above 131 along two sequences. The process is simpler than the written one: it has no Brownian part and its jump law is discrete. The process with Brownian noise and the general two-sided bound are not formalized. The modules use only the standard axioms.
+
 ## 23 December 2026 — Lean proof of the near-complete unavoidable hypergraph estimate
 
 A new Lean module proves the [two-sided estimate](results/unavoidable-near-complete/FORMALIZATION.md) for the largest unavoidable r-uniform hypergraph near complete density, with no assumed theorem. This answers Question 6.5 of Bucić, Draganić, Sudakov and Tran. The written proof quotes a graph theorem of Bucić, Draganić and Sudakov; the Lean proof replaces the needed case by a direct argument. The complementary estimate is not formalized. The module uses only the standard axioms.
