@@ -1,5 +1,7 @@
 # Lean formalization of the dice construction and of the recurrence obstruction
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of the recurrence theorem with Claude Sonnet 5.5 in [PR #2826](https://github.com/1337isnot1337/solved-conjectures/pull/2826). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/6a56648169d6b013f2035dd715849a17ebb5ea13) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51327606945/job/158566570039).
+
 The target is the finite theorem in the [written proof](proof.md): for any number $n$ of dice, any horizon $m$ and any antisymmetric prescription of a winner or a tie for each pair and each roll count from 1 to $m$, one set of fair dice with positive integer labels and a common number of faces realizes it. The module proves this theorem and the stronger exact-margin statement. The recurrence obstruction of [ties.md](ties.md) is also formalized, in the modules `lean/Conjectures/JeffriesDiceTournaments/Ties*.lean`, which the main module imports; see the section on the recurrence obstruction below.
 
 [Lean source](../../lean/Conjectures/JeffriesDiceTournaments.lean)
@@ -44,7 +46,7 @@ The construction is a component-wise lexicographic variant of the paper's single
 
 ## The recurrence obstruction
 
-`JeffriesDiceTournaments.Ties.jeffries_dice_ties` (in [`TiesHardStep.lean`](../../lean/Conjectures/JeffriesDiceTournaments/TiesHardStep.lean)) is the statement of `ties.md` for one bounded integer-valued law: if `p` is a finitely supported probability law on the integers, for example the law of the difference of one roll of each of two dice, and `imbalance S p n` is $\Pr(S_n>0)-\Pr(S_n<0)$ for the sum of $n$ independent copies, then infinitely many ties force a tie at every roll count. The passage from two dice to their difference law (see [review.md](review.md)) is not part of the Lean statement. The definition of `imbalance` is identical to the Prove2Me mission definition, and the mission goal `Prove2MeRecurringTies.infinite_ties` follows from `jeffries_dice_ties` by unfolding.
+`JeffriesDiceTournaments.Ties.jeffries_dice_ties` (in [`TiesHardStep.lean`](../../lean/Conjectures/JeffriesDiceTournaments/TiesHardStep.lean)) is the main assertion of `ties.md` for one bounded integer-valued law: if `p` is a finitely supported probability law on the integers, for example the law of the difference of one roll of each of two dice, and `imbalance S p n` is $\Pr(S_n>0)-\Pr(S_n<0)$ for the sum of $n$ independent copies, then infinitely many ties force a tie at every roll count. The passage from two dice to their difference law (see [review.md](review.md)) is not part of the Lean statement. The definition of `imbalance` is identical to the Prove2Me mission definition, and the mission goal `Prove2MeRecurringTies.infinite_ties` follows from `jeffries_dice_ties` by unfolding.
 
 **Lean excerpt**
 
@@ -59,7 +61,7 @@ The proof reduces to `hardStep : HardStep` (a mean-zero nonsymmetric law has eve
 
 ## Coverage
 
-The finite theorem of the written proof is fully formalized, in the stronger exact-margin form and with strict majority for prescribed wins. The construction differs from the paper's in its details but proves the same statement. The module does not give bounds on the number of faces. The recurrence theorem of [ties.md](ties.md) is fully formalized as `jeffries_dice_ties`, with no assumed hypotheses beyond those in the statement. No step of the written proof was found to be wrong.
+The finite theorem of the written proof is fully formalized, in the stronger exact-margin form and with strict majority for prescribed wins. The construction differs from the paper's in its details but proves the same statement. The module does not give bounds on the number of faces. `jeffries_dice_ties` proves the main assertion of the theorem in [ties.md](ties.md) with no assumed hypotheses: infinitely many ties force symmetry and a tie at every roll count. The last assertion there, that the sign is otherwise eventually constant on each residue class, is not formalized. Lean proves only that the imbalance is eventually nonzero. No step of the written proof was found to be wrong.
 
 ## Checks
 

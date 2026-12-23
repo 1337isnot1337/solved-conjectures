@@ -873,7 +873,8 @@ algebra verifier. There is no Lean formalization.
 The [argument](../results/dukes-signed-involutions/PROOF.md) uses exact initial rows before
 applying the uniform Fourier bounds. The [verification record](../results/dukes-signed-involutions/VERIFICATION.md)
 explains which signed statistic is used and how the finite check
-The Lean module [`DukesSignedInvolutions.lean`](../lean/Conjectures/DukesSignedInvolutions.lean) and its submodules prove Conjecture 4.1(iv) and (v). See the [formalization scope](../results/dukes-signed-involutions/FORMALIZATION.md). feeds the induction. The Python checks use only the standard library.
+feeds the induction. The Python checks use only the standard library.
+The Lean module [`DukesSignedInvolutions.lean`](../lean/Conjectures/DukesSignedInvolutions.lean) and its submodules prove Conjecture 4.1(iv) and (v). See the [formalization scope](../results/dukes-signed-involutions/FORMALIZATION.md).
 For the second implementation use a C++20 compiler and GMP with its
 C++ bindings. Keep assertions enabled in both languages.
 
@@ -4038,7 +4039,7 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 ## Bencs–Csikvári’s Tutte limit for regular graphs
 
-The Lean module [`RandomClusterRegular.lean`](../lean/Conjectures/RandomClusterRegular.lean) and its submodules prove that the limit exists, including the axes. See the [formalization scope](../results/random-cluster-regular/FORMALIZATION.md). Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The explicit formulas rest on the written proofs.
+The Lean module [`RandomClusterRegular.lean`](../lean/Conjectures/RandomClusterRegular.lean) and its submodules prove that the limit exists, including the axes, with bridgeless graphs required on $`x=0`$. See the [formalization scope](../results/random-cluster-regular/FORMALIZATION.md). Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The explicit formulas rest on the written proofs.
 
 ## Realizable limit shapes in planar first-passage percolation
 

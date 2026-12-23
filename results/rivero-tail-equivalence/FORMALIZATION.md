@@ -1,5 +1,7 @@
 # Lean formalization of the oscillating tail ratio
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of the discrete counterexample to convergence with Claude Sonnet 5.6 in [PR #2806](https://github.com/1337isnot1337/solved-conjectures/pull/2806). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/b39369d3f84d48f1aca83a51a5aaa958603ddb75) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51223629237/job/158219750982).
+
 The Lean module proves that [Rivero's tail-equivalence conjecture](README.md) fails, with the two levels and the constants 13 and 131 of the result page. The main statement is `RiveroTailOscillation.separated_limits`. It has no unproved hypotheses. The Lévy process in Lean is simpler than the one in [proof.md](proof.md): it has no Brownian part and its jump law is discrete.
 
 **Lean excerpt**

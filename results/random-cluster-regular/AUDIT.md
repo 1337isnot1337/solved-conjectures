@@ -55,7 +55,7 @@ Worker 4 checked both source PDFs, the Durham abstract, both project branches an
 
 ## Review of the extension
 
-Worker 4 read the two arguments together and checked the following points against the equations. This was an internal project check. There was no independent referee report, external refereeing.
+Worker 4 read the two arguments together and checked the following points against the equations. This was an internal project check. There was no independent referee report or external refereeing.
 
 1. **Signs.** On the deletion and contraction trees $A(t)>0$ for $t\le z\lt1$. A child can contribute a negative factor only through a negative message. Retaining exactly those children recursively bounds the absolute product by the mass factor on a connected set times its label factors. A positive product with a multiplier of magnitude above one needs two labels, so the separation assumption applies. This gives the upper bound on the message before using the positive weights $W_0$ to average it over trees. There is no positivity assumption on the unpinned partition sum.
 2. **Coefficient extraction.** In [Section 3](signed.md#3-bounding-the-signed-reconnection-error) a component meeting only labels outside the selected set contributes one. It cannot meet an active label. Contracted paths can merge prescribed blocks, so the coefficient sums over all coarsenings. In descending order of coarseness the diagonal coefficient is $c^{|\pi|}\ne0$. Every edge forced in a tree separates two pinned sides until contracted. This is what permits comparison with the fully pinned sum, even though unlabelled component factors can have either sign.

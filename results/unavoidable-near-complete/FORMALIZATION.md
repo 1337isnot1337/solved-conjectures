@@ -1,5 +1,7 @@
 # Lean formalization of the near-complete estimate
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of the two-sided estimate in Question 6.5 with Claude Sonnet 5.6 in [PR #2805](https://github.com/1337isnot1337/solved-conjectures/pull/2805). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/cdfad035800e468b01df14aa36b42294404c53b4) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51223499167/job/158219206390).
+
 [Lean source](../../lean/Conjectures/UnavoidableNearComplete.lean) · [Statement](README.md) · [Written proof](proof.md)
 
 The module proves the main theorem of the [README](README.md), with no unproved hypothesis. The graph theorem of Bucić, Draganić and Sudakov that the written proof quotes is not assumed. The case that is needed is replaced by a direct argument proved in the module.

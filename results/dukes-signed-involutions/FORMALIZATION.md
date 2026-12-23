@@ -1,5 +1,7 @@
 # Lean formalization
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of both type D parity statements with Claude Sonnet 5.6 in [PR #2808](https://github.com/1337isnot1337/solved-conjectures/pull/2808). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/9a7884d2ff19e2b5803349d50bb32837fedf793b) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51234011816/job/158254230296).
+
 The unimodality statement of Dukes, Conjecture 4.1(iv) and (v), is checked in Lean for every
 $`n\ge 4`$.
 

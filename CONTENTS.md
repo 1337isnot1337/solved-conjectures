@@ -792,7 +792,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | Fair integer dice realize every finite sequence of pairwise majorities, including prescribed ties. For bounded integer-valued dice, a pair that ties infinitely often always ties. This answers Jeffries’s question and both readings of Buhler, Graham and Hales’s question. | Complete | [Finite construction](results/jeffries-dice-tournaments/proof.md) · [Recurrence proof](results/jeffries-dice-tournaments/ties.md) · [Sources](results/jeffries-dice-tournaments/prior-art.md) · [Checks](results/jeffries-dice-tournaments/review.md) · [Lean scope](results/jeffries-dice-tournaments/FORMALIZATION.md) |
+| [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | Fair integer dice realize every finite sequence of pairwise majorities, including prescribed ties. For bounded integer-valued dice, a pair that ties infinitely often always ties. This answers Jeffries’s question and both readings of Buhler, Graham and Hales’s question. In Lean, the passage from two dice to their difference law and the eventual sign on each residue class are not formalized. | Complete | [Finite construction](results/jeffries-dice-tournaments/proof.md) · [Recurrence proof](results/jeffries-dice-tournaments/ties.md) · [Sources](results/jeffries-dice-tournaments/prior-art.md) · [Checks](results/jeffries-dice-tournaments/review.md) · [Lean scope](results/jeffries-dice-tournaments/FORMALIZATION.md) |
 
 ## Hypertournaments
 

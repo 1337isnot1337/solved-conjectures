@@ -1,5 +1,7 @@
 # Lean formalization: existence of the limit, including the axes
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of the existence of the limit with Claude Sonnet 5.6 in [PR #2817](https://github.com/1337isnot1337/solved-conjectures/pull/2817). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/77a8e93d0a4d428fdb5e13e4e4ad307a127b5ba5) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51243959226/job/158287047770).
+
 Source: [RandomClusterRegular.lean](../../lean/Conjectures/RandomClusterRegular.lean).
 
 This formalizes existence and sequence independence of the limit in the [theorem](README.md): for all $`x\gt0`$, $`y\ge0`$ (so $`y=0`$ with $`x\gt0`$ is covered), on the line $`x=0`$ with $`y\gt0`$ for bridgeless graphs, and at the origin. It does not formalize any explicit formula for the limit.
