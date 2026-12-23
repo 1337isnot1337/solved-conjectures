@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the dimension-free Bapat–Gurvits stability bound
+
+New Lean modules prove the [stability bound for mixed discriminants](results/bapat-gurvits-stability/FORMALIZATION.md) with constant 1/50 in every dimension at least two, with no assumed theorem. This answers Eriksson’s question. The permanent bound for doubly stochastic matrices is proved too. The written proof quotes a theorem on ternary determinantal representations. The Lean proof replaces it by a convexity statement for the roots of stable forms. The more general bound for balanced real stable polynomials is not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2800) contributed the Lean proof with Claude Opus 5.6.
+
 ## 22 December 2026 — Nine Lean proofs on the mission definitions
 
 [Jaaaayden](https://github.com/Jaaaayden) contributed [nine proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2799) written with Claude Opus 5.6. The [mission proof index](integrations/mission-proofs/README.md#proofs-checked-against-the-mission-definitions) links each proof to its precise statement. All 17 entries passed the type and axiom checks, a joint import and separate kernel replays. The shared Lean package and its verification badges are unchanged.

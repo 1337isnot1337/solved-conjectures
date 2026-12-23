@@ -17909,7 +17909,15 @@ run_cmd do
     `BellSkandera.approx_const,
     `BellSkandera.minShadow_psi,
     `BellSkandera.window_large,
-    `BellSkandera.window_terminal]
+    `BellSkandera.window_terminal,
+    `BapatGurvitsStability.exponential_bound,
+    `BapatGurvitsStability.permanent_bound,
+    `BapatGurvitsStability.mixed_diagonal,
+    `BapatGurvitsStability.posDef_bound,
+    `BapatGurvitsStability.capacity,
+    `BapatGurvitsStability.step,
+    `BapatGurvitsStability.TPos.sum_rts_le,
+    `BapatGurvitsStability.compare_diag]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

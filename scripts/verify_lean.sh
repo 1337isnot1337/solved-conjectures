@@ -9666,6 +9666,17 @@ modules=(
   Conjectures.BellSkandera.WindowCheck
   Conjectures.BellSkandera.Normalized
   Conjectures.BellSkandera
+  Conjectures.BapatGurvitsStability.Line
+  Conjectures.BapatGurvitsStability.Majorization
+  Conjectures.BapatGurvitsStability.Stable
+  Conjectures.BapatGurvitsStability.Roots
+  Conjectures.BapatGurvitsStability.Local
+  Conjectures.BapatGurvitsStability.Elimination
+  Conjectures.BapatGurvitsStability.Step
+  Conjectures.BapatGurvitsStability.Capacity
+  Conjectures.BapatGurvitsStability.Compare
+  Conjectures.BapatGurvitsStability.Pencil
+  Conjectures.BapatGurvitsStability
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

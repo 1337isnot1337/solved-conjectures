@@ -1136,7 +1136,7 @@ Both complete arguments passed independent internal mathematical review. They ar
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | For Hermitian positive semidefinite matrices summing to the identity with trace one each, the log excess over the minimum controls the sum of squared Frobenius deviations with constant 1/50 in every dimension. The proof applies to balanced real stable polynomials. | ⬜ Not formalized | [Proof](results/bapat-gurvits-stability/stability.md) · [Sources and audit](results/bapat-gurvits-stability/AUDIT.md) · [Exact checks](results/bapat-gurvits-stability/check_stability.py) |
+| [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | For Hermitian positive semidefinite matrices summing to the identity with trace one each, the log excess over the minimum controls the sum of squared Frobenius deviations with constant 1/50 in every dimension. The proof applies to balanced real stable polynomials. | Complete | [Proof](results/bapat-gurvits-stability/stability.md) · [Sources and audit](results/bapat-gurvits-stability/AUDIT.md) · [Exact checks](results/bapat-gurvits-stability/check_stability.py) · [Lean scope](results/bapat-gurvits-stability/FORMALIZATION.md) |
 
 ## Permanent rank and essential covers
 
