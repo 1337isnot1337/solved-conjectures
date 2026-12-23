@@ -9691,6 +9691,42 @@ modules=(
   Conjectures.TriangularDnQuadruples.Link
   Conjectures.TriangularDnQuadruples.Small
   Conjectures.TriangularDnQuadruples
+  Conjectures.JeffriesDiceTournaments.Ties
+  Conjectures.JeffriesDiceTournaments.TiesAlgebra
+  Conjectures.JeffriesDiceTournaments.TiesPole
+  Conjectures.JeffriesDiceTournaments.TiesIntegral
+  Conjectures.JeffriesDiceTournaments.TiesTail
+  Conjectures.JeffriesDiceTournaments.TiesCoord
+  Conjectures.JeffriesDiceTournaments.TiesAxis
+  Conjectures.JeffriesDiceTournaments.TiesKernel
+  Conjectures.JeffriesDiceTournaments.TiesWPath
+  Conjectures.JeffriesDiceTournaments.TiesPointwise
+  Conjectures.JeffriesDiceTournaments.TiesPath
+  Conjectures.JeffriesDiceTournaments.TiesArc
+  Conjectures.JeffriesDiceTournaments.TiesLocal
+  Conjectures.JeffriesDiceTournaments.TiesLeading
+  Conjectures.JeffriesDiceTournaments.TiesLaplace
+  Conjectures.JeffriesDiceTournaments.TiesLaplaceQ
+  Conjectures.JeffriesDiceTournaments.TiesEndgame
+  Conjectures.JeffriesDiceTournaments.TiesTailBound
+  Conjectures.JeffriesDiceTournaments.TiesVanishA
+  Conjectures.JeffriesDiceTournaments.TiesVanishB
+  Conjectures.JeffriesDiceTournaments.TiesAperiodic
+  Conjectures.JeffriesDiceTournaments.TiesAlternative
+  Conjectures.JeffriesDiceTournaments.TiesSigma
+  Conjectures.JeffriesDiceTournaments.TiesKernelR
+  Conjectures.JeffriesDiceTournaments.TiesGlobal
+  Conjectures.JeffriesDiceTournaments.TiesKb
+  Conjectures.JeffriesDiceTournaments.TiesGen
+  Conjectures.JeffriesDiceTournaments.TiesBridge
+  Conjectures.JeffriesDiceTournaments.TiesVanishHalf
+  Conjectures.JeffriesDiceTournaments.TiesEven
+  Conjectures.JeffriesDiceTournaments.TiesHardAperiodic
+  Conjectures.JeffriesDiceTournaments.TiesReduce
+  Conjectures.JeffriesDiceTournaments.TiesThreshold
+  Conjectures.JeffriesDiceTournaments.TiesSpan
+  Conjectures.JeffriesDiceTournaments.TiesPeriodic
+  Conjectures.JeffriesDiceTournaments.TiesHardStep
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
