@@ -17926,7 +17926,13 @@ run_cmd do
     `TriangularDnQuadruples.rickert_gap,
     `TriangularDnQuadruples.approx_bound,
     `TriangularDnQuadruples.window_real,
-    `TriangularDnQuadruples.zone_empty]
+    `TriangularDnQuadruples.zone_empty,
+    `RandomClusterRegular.universal_limit,
+    `RandomClusterRegular.universal_limit_of_pos,
+    `RandomClusterRegular.universal_limit_of_one_le,
+    `RandomClusterRegular.universal_limit_axis,
+    `RandomClusterRegular.universal_limit_origin,
+    `RandomClusterRegular.universal_limit_bridgeless]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

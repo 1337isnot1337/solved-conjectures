@@ -41,7 +41,7 @@ Reading the proof requires no numerical assumption. The main points checked were
 
 Run `python3 -I -B check.py` in this directory. The script uses standard-library rational arithmetic. It checks 128 root deletions with and without boundary marks, including cycles and a complete graph where children can reconnect, 64 logarithmic derivative identities by summing edge configurations, the exact tree recursion on a six-vertex tree, 360 parameter sets for scalar formulas, and the angular counterexample. These are finite consistency checks. They do not prove convergence.
 
-No external review or Lean verification has been performed. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) was in effect when preparing the package.
+No external review has been performed. Existence of the limit has since been [verified in Lean](FORMALIZATION.md); the explicit formulas are not. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) was in effect when preparing the package.
 
 ## Positive quadrant and axes, 14 December 2026
 
@@ -55,7 +55,7 @@ Worker 4 checked both source PDFs, the Durham abstract, both project branches an
 
 ## Review of the extension
 
-Worker 4 read the two arguments together and checked the following points against the equations. This was an internal project check. There was no independent referee report, external refereeing or Lean verification.
+Worker 4 read the two arguments together and checked the following points against the equations. This was an internal project check. There was no independent referee report, external refereeing.
 
 1. **Signs.** On the deletion and contraction trees $A(t)>0$ for $t\le z\lt1$. A child can contribute a negative factor only through a negative message. Retaining exactly those children recursively bounds the absolute product by the mass factor on a connected set times its label factors. A positive product with a multiplier of magnitude above one needs two labels, so the separation assumption applies. This gives the upper bound on the message before using the positive weights $W_0$ to average it over trees. There is no positivity assumption on the unpinned partition sum.
 2. **Coefficient extraction.** In [Section 3](signed.md#3-bounding-the-signed-reconnection-error) a component meeting only labels outside the selected set contributes one. It cannot meet an active label. Contracted paths can merge prescribed blocks, so the coefficient sums over all coarsenings. In descending order of coarseness the diagonal coefficient is $c^{|\pi|}\ne0$. Every edge forced in a tree separates two pinned sides until contracted. This is what permits comparison with the fully pinned sum, even though unlabelled component factors can have either sign.

@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean proof of the Tutte limit for regular graphs
+
+New Lean modules prove that [the growth rate of the Tutte polynomial exists](results/random-cluster-regular/FORMALIZATION.md) on regular graphs with few short cycles and does not depend on the sequence, for $`x,y\gt0`$, on the axes for bridgeless graphs, and at the origin. No theorem is assumed. The explicit formulas are not formalized. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the triangular quadruple conjecture
 
 New Lean modules prove [Conjecture 1.3 of Filipin, Fujita and Jurasić](results/filipin-fujita-jurasic-triangular-dn-quadruples/FORMALIZATION.md) with no assumed theorem. For every odd positive integer $`k`$ with $`p=4k\pm1`$ prime and $`n=(p^2-1)/8`$, no triangular $`D(n)`$-quadruple contains $`n`$ and $`2n`$. The proof keeps the written plan of Pell descent, Padé–Rickert approximation and strong divisibility. The finite cases are checked by the Lean kernel and do not use the Python verifier. The composite supplement is not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2801) contributed the Lean proof with Claude Opus 5.6.

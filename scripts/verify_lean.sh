@@ -9691,6 +9691,24 @@ modules=(
   Conjectures.TriangularDnQuadruples.Link
   Conjectures.TriangularDnQuadruples.Small
   Conjectures.TriangularDnQuadruples
+  Conjectures.RandomClusterRegular.Interpolation
+  Conjectures.RandomClusterRegular.Activities
+  Conjectures.RandomClusterRegular.TwoSpin
+  Conjectures.RandomClusterRegular.FreeEnergy
+  Conjectures.RandomClusterRegular.Comparison
+  Conjectures.RandomClusterRegular.SignedBase
+  Conjectures.RandomClusterRegular.SignedMarks
+  Conjectures.RandomClusterRegular.SignedForest
+  Conjectures.RandomClusterRegular.SignedError
+  Conjectures.RandomClusterRegular.SignedBound
+  Conjectures.RandomClusterRegular.SignedRec
+  Conjectures.RandomClusterRegular.SignedNode
+  Conjectures.RandomClusterRegular.SignedGraph
+  Conjectures.RandomClusterRegular.SignedEnd
+  Conjectures.RandomClusterRegular.Base
+  Conjectures.RandomClusterRegular.SignedFinal
+  Conjectures.RandomClusterRegular.Axis
+  Conjectures.RandomClusterRegular
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
