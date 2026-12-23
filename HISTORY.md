@@ -130,6 +130,10 @@ Twenty-nine new Lean modules prove all five questions and the exact odd-cycle th
 
 Twelve new Lean modules prove the [constant-bias existence theorem and logarithmic lower bound](results/jalan-moshkovitz-abelian-bias/FORMALIZATION.md) for Jalan–Moshkovitz’s constant-bias problem with no assumed theorem. There are absolute constants $`0\le\rho\lt1`$ and $`C\gt0`$ such that every nontrivial finite abelian group $`H`$ contains a nonempty symmetric generating subset $`S`$ of size at most $`C\log\lvert H\rvert`$ whose bias on every nontrivial character is at most $`\rho`$, yielding size at most $`C n\log\lvert G\rvert`$ on $`G^n`$. The modules also formalize the Gabber–Galil bound, lossless-expander family, recursive encoder, invariant-factor decomposition and several lemmas from the variable-error amplification argument. Polynomial-time complexity bounds, permutation-input conversion and the end-to-end $`\epsilon\to0`$ amplification assembly remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
 
+## 22 December 2026 — Moments for planar unit distances
+
+A [polynomial moment formula](results/erdos-unit-distance-moments/) recovers the maximum number of unit pairs among any given number of distinct planar points. A fixed Gaussian interaction gives an estimate with sublinear error after adding back the number of points. In each extremal configuration, fixing a small set of points determines the rest from the unit pairs. This also gives a subexponential bound on the degree of a common coordinate field. The classical growth gap remains open. A separate Codex session [reviewed the arguments](results/erdos-unit-distance-moments/SOURCES.md).
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.

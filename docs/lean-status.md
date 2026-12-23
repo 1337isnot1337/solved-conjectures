@@ -2,6 +2,10 @@
 
 Earlier checkpoints are kept on separate pages: [part 1](lean-checkpoints-1.md), [part 2](lean-checkpoints-2.md), [part 3](lean-checkpoints-3.md) and [part 4](lean-checkpoints-4.md).
 
+## Erdős’s planar unit-distance problem
+
+The [moment formula, Gaussian estimate and anchor theorem](../results/erdos-unit-distance-moments/) have independently reviewed written proofs and no Lean formalization. The [example checks](verification.md#erdőss-planar-unit-distance-problem) cover finite algebraic and geometric calculations.
+
 ## Binary symmetric channel reliability
 
 The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
