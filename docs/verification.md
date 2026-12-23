@@ -3718,6 +3718,15 @@ bash scripts/verify_lean.sh
 
 The script builds each accepted module sequentially, builds the shared root imports, runs `ProofAudit.lean` with warnings treated as errors, and independently rechecks the listed compiled modules with `leanchecker`. The audit covers private declarations as well as public theorems, and rejects project axioms even when unused. Sequential builds keep large finite reductions from competing for memory. [The Lean workflow](../.github/workflows/lean.yml) runs the same audit in CI.
 
+The full CI run uses eight runners for the module builds. Modules that share
+a local import stay together, and each runner builds its group one module at a
+time. Each group uploads only its project build directory. The final job
+requires all eight groups from the same run and stops if any file would
+overwrite another. It builds the aggregate roots, runs the complete audit
+and gives the stock checker two threads for the full replay. Each stage must pass
+before the full check can succeed. The aggregate build and audit use a
+12 GiB limit without changing the checked-in Lake configuration.
+
 `scripts/replay_lean.py` checks that the replay list exactly matches the project
 source-import closure. It stages those compiled objects, including their server
 and private data, and replaces only the project entry in Lean's import path.

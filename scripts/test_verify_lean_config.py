@@ -49,7 +49,7 @@ mock_lake() {
         source = (ROOT / "lean/lakefile.toml").read_text()
         result, captured, _ = self.run_setup(source)
         self.assertEqual(result.returncode, 73, result.stderr)
-        expected = source.replace('"-M4500"', '"-M8192"').replace(
+        expected = source.replace('"-M4500"', '"-M12288"').replace(
             'name = "ProofAudit"\n', 'name = "ProofAudit"\n'
             'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
         self.assertEqual(captured, expected)
