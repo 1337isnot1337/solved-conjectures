@@ -17,10 +17,15 @@ def verify_constants():
     assert 13 + c + b == Q(1480, 80)
     assert (1040 + 7 * 10) * 4 == 3 * 1480
     s = Q(1)
+    weights = [10000]
     for d in range(1, 27):
         s = (1 + d * (d - 1) * s) / (1 + d * d)
-        assert s > Q(1, 10)
+        weights.append((10000 + d * (d - 1) * weights[-1]) // (1 + d * d))
+        assert Q(1, 10) < Q(weights[-1], 10000) <= s
+    drops = [a - b for a, b in zip(weights, weights[1:])]
+    assert drops == sorted(drops, reverse=True) and min(weights) == 1011
     print("Minimum low-degree slack", min(slack), "and s(26)", float(s))
+    return weights
 
 
 def graphs(n):
@@ -35,9 +40,10 @@ def graphs(n):
             yield [a | ((mask >> i & 1) << (n - 1)) for i, a in enumerate(g)] + [mask]
 
 
-def check(g):
+def check(g, weights, *, tight=False):
     n = len(g)
     edges = [(i, j) for i, j in combinations(range(n), 2) if g[i] >> j & 1]
+    assert all(g[i] & g[j] == 0 for i, j in edges)
     residual, degrees = {}, {}
     for m in range(1 << n):
         if any(m >> i & 1 and m >> j & 1 for i, j in edges):
@@ -46,6 +52,11 @@ def check(g):
         residual[m] = h
         degrees[m] = [(g[i] & h).bit_count() for i in range(n) if h >> i & 1]
     a = max(m.bit_count() for m in residual)
+    assert 6 * n <= len(edges) + 13 * a
+    assert sum(weights[row.bit_count()] for row in g) <= 10000 * a
+    if tight:
+        assert (n, len(edges), a) == (13, 26, 4)
+        assert 6 * n == len(edges) + 13 * a
     mass = sum(m.bit_count() for m in residual)
     count = len(residual)
     assert sum(map(len, degrees.values())) == mass
@@ -88,13 +99,16 @@ def check(g):
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions.")
-    verify_constants()
+    weights = verify_constants()
     sets = total = 0
     for n, expected in enumerate([1, 2, 7, 41, 388, 5789], 1):
         cnt = 0
         for g in graphs(n):
             cnt += 1
-            sets += check(g)
+            sets += check(g, weights)
         assert cnt == expected, (n, cnt)
         total += cnt
     print("Verified", total, "labelled triangle-free graphs,", sets, "independent sets.")
+    # The 4-regular circulant on 13 vertices attains the edge bound.
+    g = [sum(1 << ((i + j) % 13) for j in (-5, -1, 1, 5)) for i in range(13)]
+    print("Edge equality at order 13,", check(g, weights, tight=True), "independent sets.")

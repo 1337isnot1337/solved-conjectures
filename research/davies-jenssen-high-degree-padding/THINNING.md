@@ -68,20 +68,38 @@ as required. For $n\le10\alpha$, the right side of the proposed bound on $1480m$
 
 ## Degree and order
 
-Apply [Shearer’s degree-sequence lower bound](https://research.ibm.com/publications/a-note-on-the-independence-number-of-triangle-free-graphs-ii) as in the published proof. With $s(0)=1$ and $s(d)=(1+d(d-1)s(d-1))/(1+d^2)$, one has $\alpha\ge\sum_v s(\deg v)$. Through degree 26 every $s(d)>1/10$. If a vertex instead has degree at least 27, its neighbours give $\alpha\ge27$, which suffices for $n\le270$.
+For maximum degree at most 26 we prove a finite version of [Shearer’s degree-sequence bound](https://research.ibm.com/publications/a-note-on-the-independence-number-of-triangle-free-graphs-ii). Scale the weights by 10,000 and round down at every step. Use $f(0)=10000$ and, for $1\le d\le26$,
+
+```math
+f(d)=\left\lfloor\frac{10000+d(d-1)f(d-1)}{1+d^2}\right\rfloor,\qquad
+g(d)=f(d-1)-f(d).
+```
+
+The [integer table](TriangleDegreeWeights.lean) satisfies $f(d)\ge1011$, with $g$ nonincreasing on the positive degrees. Direct checks also give $(d+1)f(d)\le10000+d(d-1)g(d)$, taking $g(0)=0$.
+
+Let $W$ be the sum of $f(d_v)$ over vertices. Delete a vertex $v$ with its neighbours. Each path $v,u,y$ with $y\ne v$ ends outside the deleted set by triangle-freeness. It accounts for one unit of degree lost at $y$, which increases the weight there by at least $g(d_y)$. Over all choices of $v$, the [total gain](TriangleDegreeSum.lean) is at least
+
+```math
+\sum_{u\to y}(d_u-1)g(d_y)\ge\sum_y d_y(d_y-1)g(d_y).
+```
+
+Here each edge contributes both orientations. Pairing them proves the inequality since $(d_u-d_y)(g(d_y)-g(d_u))\ge0$. The deleted vertices cost $\sum_v(d_v+1)f(d_v)$ in total. Thus some closed-neighbourhood deletion costs at most 10,000 net. Induction from the empty graph, adjoining the chosen vertex to an independent set in the remainder, gives $1011n\le W\le10000\alpha$. In particular $n\le10\alpha$.
+
+For $n\le270$ it remains to consider a vertex of degree at least 27. Its neighbours form an independent set, so $\alpha\ge27$ suffices.
 
 ## Check and limits
 
-Run `python3 -I -B check_thinning.py` from this directory. The [checker](check_thinning.py) uses rational arithmetic for the constants and integer weights for all pairs $J\subseteq I$ on 6,228 labelled triangle-free graphs of orders one through six. It verifies the exact vertex identity, edge inequality, starting identities and final bound on 139,728 independent sets. The conjecture at arbitrary independence density is still outside this result. Independent mathematical review is pending.
+Run `python3 -I -B check_thinning.py` from this directory. The [checker](check_thinning.py) verifies the rational estimates, regenerates the integer weights and tests the edge and weight bounds. It checks the starting identities, the exact vertex identity, the edge inequality and the final bound by summing over all pairs $J\subseteq I$ on 6,228 labelled triangle-free graphs of orders one through six, with 139,728 independent sets. A separate test on the circulant of order 13 with steps $\pm1,\pm5$ finds 183 independent sets, $\alpha=4$ and 26 edges. This attains the minimum-edge bound. The conjecture at arbitrary independence density remains outside this result. Independent mathematical review is pending.
 
 ## Lean verification
 
-The proof extends the [published module](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/lean/Conjectures/TriangleFreeIndependenceRatio.lean) without changing its definitions. All three updated statements are **conditional on the same explicit hypothesis** `RadziszowskiKreherBound`, the minimum-edge theorem cited above. The degree and order consequences using Shearer are written corollaries.
+The proof extends the [published module](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/lean/Conjectures/TriangleFreeIndependenceRatio.lean) with its definitions unchanged. The [edge proof](EDGE-BOUND.md) supplies the published `RadziszowskiKreherBound` through [`Edge.radziszowskiKreher`](TriangleEdgeBound.lean). The main statements require no additional mathematical hypothesis.
 
 1. [TriangleFreeThinning](TriangleFreeThinning.lean) sums over independent sets without normalising the outer sum. It weights each surviving subset $J$ of $I$ by $(19/200)^{|I|}(181/19)^{|J|}$. The lemma `group_disjoint` proves the regrouping identity for arbitrary excluded sets.
 2. [TriangleFreeResidual](TriangleFreeResidual.lean) counts the possible insertions for one vertex exactly and bounds them at an edge by ignoring cross edges.
 3. [TriangleFreeCounts](TriangleFreeCounts.lean) sums the vertex and edge estimates. It counts each edge in both directions, consistently with the published `rk_residual`.
-4. [TriangleFreeTenth](TriangleFreeTenth.lean) proves the pointwise inequality, the improved linear bound, its cleared-denominator form and the density corollary in the namespace `TriangleFreeIndependenceRatio.Thinning`. The scalar proof uses the natural predecessor $d-1$ in the degree cost. At $d=0$ the cost is multiplied by zero.
+4. [TriangleFreeTenth](TriangleFreeTenth.lean) proves the pointwise inequality and applies the edge theorem directly. The results in `TriangleFreeIndependenceRatio.Thinning` are `linear_bound`, its cleared-denominator form `linear_bound_nat` and `four_thirds_of_density`. The scalar proof uses the natural predecessor $d-1$ in the degree cost. At $d=0$ the cost is multiplied by zero.
+5. [TriangleFreeDegrees](TriangleFreeDegrees.lean) proves `four_thirds_of_degree` and `four_thirds_of_order` from the finite degree argument above.
 
 ### Reproduction
 
@@ -93,4 +111,4 @@ lake exe cache get Mathlib.Combinatorics.SimpleGraph.Clique Mathlib.Combinatoric
 lake env python3 -I -B ../research/davies-jenssen-high-degree-padding/verify_thinning.py
 ```
 
-The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). The verifier compiled all five modules with warnings as errors in a fresh directory, compared the three theorem types with the published signatures after changing the numerical constants, and replayed all five modules with `leanchecker`. The three axiom reports list only `propext`, `Classical.choice` and `Quot.sound`. The edge theorem is an argument of the Lean theorems, so it does not appear in the axiom reports.
+The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). The verifier checks the toolchain and Mathlib revision and compiles the published module and 15 extension modules in a fresh directory with warnings as errors. It checks the full edge statement, compares three signatures with their published versions after changing the constants and removing the edge premise, and checks the two corollaries separately. All six axiom reports listed only `propext`, `Classical.choice` and `Quot.sound`. Kernel replay with `leanchecker` passed for all 16 modules.

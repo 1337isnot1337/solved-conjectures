@@ -1,10 +1,11 @@
 import TriangleFreeCounts
+import TriangleEdgeBound
 
 /-!
 # The independence ratio at density at least one tenth
 
-The only external mathematical input is the same Radziszowski–Kreher
-edge inequality used by the published proof. All calculations are rational.
+TriangleEdgeBound supplies the Radziszowski–Kreher inequality to the
+unchanged residual lemma from the published proof.
 -/
 
 open Finset SimpleGraph
@@ -63,14 +64,14 @@ def vertices (G : SimpleGraph V) :=
 def cost (G : SimpleGraph V) :=
   ∑ K ∈ indepSets G, ∑ v ∈ avail G K, (nbr G K v).card * price (nbr G K v).card
 
-lemma residual_sum (hRK : RadziszowskiKreherBound.{u}) (hG : G.CliqueFree 3) :
+lemma residual_sum (hG : G.CliqueFree 3) :
     12 * vertices G + 26 * ((1-x) * mass G) ≤
       cost G + (indepSets G).card * (26 * (G.indepNum : ℚ)) := by
   have h : total G (fun J => 12 * ((avail G J).card : ℚ) + 26 * (J.card : ℚ)) ≤
       total G (fun J => (∑ v ∈ avail G J, ((nbr G J v).card : ℚ)) +
         26 * (G.indepNum : ℚ)) := by
     refine total_mono fun J hJ => ?_
-    exact_mod_cast rk_residual hRK hG hJ
+    exact_mod_cast rk_residual Edge.radziszowskiKreher hG hJ
   rw [total_add, total_add, total_mul, total_mul, total_const, total_size, total_avail hG] at h
   exact h.trans (add_le_add_left (total_degree_le G) _)
 
@@ -98,8 +99,8 @@ lemma sum_scalar [Nonempty V] (hG : G.CliqueFree 3) :
   exact sum_lt_sum (fun u _ => (scalar (nbr G I u).card).le)
     ⟨v, hv, scalar (nbr G I v).card⟩
 
-/-- The strengthened linear estimate, conditional on the published edge bound. -/
-theorem linear_bound_of_radziszowskiKreher (hRK : RadziszowskiKreherBound.{u})
+/-- The strengthened linear estimate for all nonempty finite triangle-free graphs. -/
+theorem linear_bound
     [Nonempty V] (hG : G.CliqueFree 3) :
     1480 * meanIndepSize G < 7 * (Fintype.card V : ℚ) + 1040 * (G.indepNum : ℚ) := by
   have hN : (0:ℚ) < ((indepSets G).card : ℚ) := by
@@ -107,32 +108,28 @@ theorem linear_bound_of_radziszowskiKreher (hRK : RadziszowskiKreherBound.{u})
   have hmean : meanIndepSize G = mass G / (indepSets G).card := by
     simp [meanIndepSize, mass]
   rw [hmean, mul_div_assoc', div_lt_iff₀ hN]
-  linarith only [residual_sum hRK hG, sum_scalar hG]
+  linarith only [residual_sum hG, sum_scalar hG]
 
 /-- Equivalent count with denominators cleared. -/
-theorem linear_bound_nat_of_radziszowskiKreher (hRK : RadziszowskiKreherBound.{u})
+theorem linear_bound_nat
     [Nonempty V] (hG : G.CliqueFree 3) :
     1480 * ∑ I ∈ indepSets G, I.card <
       (7 * Fintype.card V + 1040 * G.indepNum) * (indepSets G).card := by
   have hN : (0:ℚ) < ((indepSets G).card : ℚ) := by
     exact_mod_cast Finset.card_pos.mpr ⟨∅, empty_mem_indepSets⟩
-  have h := linear_bound_of_radziszowskiKreher hRK hG
+  have h := linear_bound hG
   rw [meanIndepSize, mul_div_assoc', div_lt_iff₀ hN] at h
   exact_mod_cast h
 
 /-- At independence density at least one tenth the four-thirds inequality
-holds strictly, with the same external input as the linear estimate. -/
-theorem four_thirds_of_density_of_radziszowskiKreher (hRK : RadziszowskiKreherBound.{u})
+holds strictly. -/
+theorem four_thirds_of_density
     [Nonempty V] (hG : G.CliqueFree 3)
     (hdens : (1 : ℚ) / 10 ≤ (G.indepNum : ℚ) / (Fintype.card V : ℚ)) :
     4 * meanIndepSize G / 3 < (G.indepNum : ℚ) := by
   have hn : (0 : ℚ) < (Fintype.card V : ℚ) := by exact_mod_cast Fintype.card_pos
   rw [div_le_div_iff₀ (by norm_num) hn] at hdens
-  linarith [linear_bound_of_radziszowskiKreher hRK hG]
-
-#print axioms TriangleFreeIndependenceRatio.Thinning.linear_bound_of_radziszowskiKreher
-#print axioms TriangleFreeIndependenceRatio.Thinning.linear_bound_nat_of_radziszowskiKreher
-#print axioms TriangleFreeIndependenceRatio.Thinning.four_thirds_of_density_of_radziszowskiKreher
+  linarith [linear_bound hG]
 
 end
 end TriangleFreeIndependenceRatio.Thinning

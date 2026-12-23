@@ -2,7 +2,7 @@
 
 ## Partial results in separate Lean packages
 
-The [triangle-free thinning argument](../research/davies-jenssen-high-degree-padding/THINNING.md#lean-verification) proves the four-thirds bound at independence density at least $1/10$ in Lean, conditional on the published Radziszowski–Kreher edge inequality. The [standalone verifier](../research/davies-jenssen-high-degree-padding/verify_thinning.py) checks all three updated statements against the earlier theorem types and replays the five modules.
+The [triangle-free thinning argument](../research/davies-jenssen-high-degree-padding/THINNING.md#lean-verification) proves the four-thirds bound at independence density at least $1/10$ in Lean. The proof now supplies the published Radziszowski–Kreher edge bound and verifies the degree and order corollaries. The [standalone verifier](../research/davies-jenssen-high-degree-padding/verify_thinning.py) checks six theorem signatures and their axioms and replays all 16 modules.
 
 For [the regular-graph Tutte limit](https://github.com/1337isnot1337/solved-conjectures/issues/1937), the [signed root proof](../research/tutte-growth-lean/README.md) follows the pins and exceptional weights after each edge deletion. The comparison first fixes a tree depth and then chooses a sufficiently large radius. The local limit is uniform in the graph and the root at each fixed interior field. Integrating the limit and controlling the boundary are separate tasks.
 
