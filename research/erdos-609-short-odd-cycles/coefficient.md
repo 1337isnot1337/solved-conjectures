@@ -1,16 +1,12 @@
-# Short monochromatic odd cycles with a uniform coefficient of 32
+# A monochromatic odd cycle of length at most 24 times the square of the colour count
 
-**Theorem.** For every integer $k\ge1$, every $k$-edge-colouring of the complete graph on $2^k+1$ vertices contains a monochromatic odd cycle of length at most
+**Theorem.** For every integer $k\ge1$, every $k$-edge-colouring of the complete graph on $2^k+1$ vertices contains a monochromatic odd cycle of length at most $24k^2$. More generally, if $k$ simple graphs on these vertices cover all pairs of distinct vertices, then one of the graphs contains such a cycle. The graphs may overlap.
 
-```math
-\min\{32k^2,\ 24k^2+104k\}.
-```
+This upper bound addresses [#1371](https://github.com/1337isnot1337/solved-conjectures/issues/1371), [Erdős and Graham, question (iii), p. 526](https://users.renyi.hu/~p_erdos/1975-23.pdf#page=12). The order of growth in [Erdős 609](https://www.erdosproblems.com/609) remains unresolved here. The [earlier argument](quadratic-upper.md) and its [published Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/FORMALIZATION.md) give $16384k^2$. The [previous research revision](https://github.com/Clear1nsight/solved-conjectures/blob/9580527eb4015081dabe38b17483e5cd12a2e398/research/erdos-609-short-odd-cycles/coefficient.md) gave $`\min\{32k^2,24k^2+104k\}`$.
 
-The same conclusion holds for $k$ simple graphs covering every pair of vertices, even if they overlap. The two bounds agree at $k=13$. The second is stronger for $k>13$.
+**What removes the linear term.** The previous revision used a random weight at every vertex. Large weights forced a longer distance cutoff to control cancellation between the two parity labels. We now select centres that are far apart but still cover the graph within 128 steps. Centres in separate components can share a weight. This allows a smaller upper limit on the weights while retaining the same volume estimate. A nearby centre keeps the signed norm large even where the vertex itself has weight zero.
 
-This is an upper bound for [#1371](https://github.com/1337isnot1337/solved-conjectures/issues/1371), [Erdős and Graham, question (iii), p. 526](https://users.renyi.hu/~p_erdos/1975-23.pdf#page=12). The order of growth in [Erdős 609](https://www.erdosproblems.com/609) remains unresolved here. The [earlier argument](quadratic-upper.md) and its [published Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/FORMALIZATION.md) give $16384k^2$. The uniform estimate halves the [previous research bound](https://github.com/Clear1nsight/solved-conjectures/blob/9713121885acb7029b9d2d90f65bd4ea5e8c575d/research/erdos-609-short-odd-cycles/coefficient.md) of $64k^2$.
-
-The proof reuses the factorisation in Section 4 of the earlier argument and the exponential moment from the previous revision. Three changes give the improvement. We subtract the diagonal **inside each partial Gram matrix**, estimate the retained volume separately in each colour, and use a second signed coordinate to absorb the cancellation at a maximising centre.
+The dimension and moment estimates below are retained from the previous revision. The new part starts at [Sparse centres](#sparse-centres).
 
 ## Dimension estimate
 
@@ -106,91 +102,116 @@ e^{t^2/(2u^2)}\le 1+\frac{t^2}{2u^2}+\frac{t^4}{6u^4}
 
 The primitive is $4t/9$ at $u=t$ and at most $1/w_j$ at $u=1/w_j$. This gives the same factor bound $1-4w_jt/9$ after multiplying by the density $w_j$. Each choice of minimum index contributes a product integral over the remaining coordinates. Counting ties in multiple terms preserves the upper bound.
 
-## Weights and signed rows
+## Sparse centres
 
-For $1\le k\le12$, the number $N=2^k+1$ of vertices is at most both proposed bounds. If every colour graph were bipartite, the $k$ choices of parts would distinguish all vertices by $k$ bits, which is impossible. Thus there is an odd cycle, and its length is at most $N$.
+Write $N=2^k+1$. For $1\le k\le11$, we have $N\le24k^2$. If all colour graphs were bipartite, the choices of sides of the $k$ bipartitions would distinguish the vertices by $k$ bits. Since $N>2^k$, some graph contains an odd cycle and its length is at most $N$.
 
-Suppose $k\ge13$ and no colour graph has an odd cycle of length at most $L=24k^2+104k$. Set
-
-```math
-p=e^{-1/(17k)},\qquad q=p^2,\qquad
-d=\frac1{14N},\qquad \delta=p^L.
-```
-
-We need three inequalities, proved in [Erdos609Estimates.lean](Erdos609Estimates.lean).
+Suppose $k\ge12$ and no colour graph contains an odd cycle of length at most $L=24k^2$. Define
 
 ```math
- N(15/4)^k < (13/14)^k e^{419k/200},\qquad
- 3(14N)^2\le e^{(24k+104)/17},\qquad q\ge9/10.
+ m=2^{k-6}+1,\qquad p=e^{-1/(17k)},\qquad q=p^2,\qquad
+ d=\frac4{2^k},\qquad \delta=p^L.
 ```
 
-For the first, $e^{419/200}>81/10$ suffices at $k=13$. The left side grows by a factor less than $2(15/4)$ per step, while $(13/14)(81/10)>2(15/4)$. For the second, at $k=13$ use $3(14\cdot8193)^2<(131/20)^{13}$ and $e^{32/17}>131/20$. Each subsequent step multiplies the left side by less than four and the right side by $e^{24/17}>4$. These three exponential lower bounds follow by keeping terms through degree seven in the Taylor series. Finally $p\ge1-1/(17k)$ gives the third inequality. In particular $\delta\le d^2/3$.
+**Packing lemma.** In each colour graph we can choose a set $S$ of centres with indices in $[m]$ such that every vertex is within 128 steps of a centre, and no vertex can reach two distinct centres with the same index.
 
-In each colour let $d_+(x,z),d_-(x,z)$ be the shortest even and odd walk lengths from $x$ to $z$, using infinity when absent. Set $q^\infty=0$. Define the positive coefficients
+Choose a maximal set of centres at pairwise distance greater than 128, allowing infinite distance. Maximality gives the covering property. For each centre that can reach another centre, take a simple path to one such centre. The first 64 vertices of the path, counting the starting vertex, are distinct. These sets of 64 vertices are pairwise disjoint, since an intersection would give a walk of length at most 126 between two centres. Hence there are at most $\lfloor N/64\rfloor=2^{k-6}$ such centres. Give them distinct indices. All remaining centres can share the last index, because each is alone in its component.
+
+For example, at $k=12$ a single colour graph can consist of a cycle of length 3457 and 640 isolated vertices. On the cycle take the centres $0,129,\ldots,3225$. The last gap is 232, so every cycle vertex lies within 116 steps of a centre. The 26 cycle centres and 640 isolated centres need only 27 indices. This example illustrates the packing lemma for one graph.
+
+### Parameters
+
+The [numerical estimates](Erdos609Estimates.lean) give
 
 ```math
- b_{ixz}=\max\{\delta,\ q^{d_+(x,z)}+q^{d_-(x,z)}\},
+ md=\frac1{16}+\frac4{2^k}\le\frac1{14},\qquad
+ \delta=e^{-24k/17}\le 4^{-k}=\frac{d^2}{16}\le\frac1{1000},\qquad
+ p^{128}\ge\frac12.
 ```
 
-where the distances refer to colour $i$. Choose independent uniform coordinates $U_{iz}$ on $(0,1]$ and put $X_{iz}=U_{iz}^{-2}$. Use the same array for every vertex. Write $M_{ix}=\max_z b_{ixz}X_{iz}$ and $Y_{ix}=\sum_z b_{ixz}X_{iz}/M_{ix}$.
+Indeed $e^{24/17}>4$ and $128/(17k)\le2/3$ with $e^{2/3}<2$. We also have
+
+```math
+ N(15/4)^k < (13/14)^k e^{419k/200}.
+```
+
+Use $e^{419/200}>81/10$. The inequality holds with this lower estimate at $k=12$. At each step the left side grows by a factor less than $2(15/4)$, while $(13/14)(81/10)>2(15/4)$. All the exponential estimates follow from Taylor bounds.
 
 ### One choice for every vertex
 
-Integrate on the smaller cube $d<U_{iz}\le1$ for all $i,z$. **For each colour** the volume is $(1-d)^N\ge1-Nd=13/14$, so the whole cube has volume at least $(13/14)^k$. For fixed $x$, independence across colours and the moment lemma bound the full-cube integral of $\exp(\sum_i Y_{ix}/2)$ by $(15/4)^k$. Restricting the integral only decreases it. Summing over vertices, the integral on the smaller cube is at most $N(15/4)^k$, strictly less than its volume times $e^{419k/200}$. There is therefore a single point in the smaller cube with
+Write $S_i$ for the centres in colour $i$ and $j_i(z)$ for the index of centre $z$. For a fixed row $i,x$ let $d_+(x,z),d_-(x,z)$ be the shortest even and odd walk lengths from $x$ to $z$ in colour $i$, using infinity when absent and $q^\infty=0$. Put
 
 ```math
- 1\le X_{iz}\le d^{-2}\quad\text{for all }i,z,\qquad
+ A_z=q^{d_+(x,z)},\quad B_z=q^{d_-(x,z)},\qquad
+ b_{ixj}=\max\left\{\delta,\ \sum_{\substack{z\in S_i\\j_i(z)=j}}(A_z+B_z)\right\}.
+```
+
+The packing lemma ensures that at most one summand is nonzero for a fixed $i,x,j$. The floor $\delta$ keeps unused indices positive for the moment estimate.
+
+Choose independent uniforms $U_{ij}$ on $(0,1]$ and put $X_{ij}=U_{ij}^{-2}$. Write $M_{ix}=\max_j b_{ixj}X_{ij}$ and $Y_{ix}=\sum_j b_{ixj}X_{ij}/M_{ix}$. Restrict the integral to $d<U_{ij}\le1$ for all $i,j$. For each colour the retained volume is $(1-d)^m\ge1-md\ge13/14$. For fixed $x$, independence across colours and the moment lemma bound the full-cube integral of $\exp(\sum_i Y_{ix}/2)$ by $(15/4)^k$. Restricting the domain only decreases it. Summing over vertices gives an integral strictly less than the retained volume times $e^{419k/200}$. At some point of this smaller cube the sum of exponentials is less than $e^{419k/200}$. Thus the same array satisfies
+
+```math
+ 1\le X_{ij}\le d^{-2}\quad\text{for all }i,j,\qquad
  \sum_i Y_{ix}\le\frac{419k}{100}\quad\text{for all }x.
 ```
 
-### Recovering the signed norm
+### Controlling cancellation
 
-Fix $i,x$, suppress $i$ and set $a_z=X_z q^{d_+(x,z)}$, $b_z=X_z q^{d_-(x,z)}$ for the two weighted terms. Their difference is the signed label $u_x(z)$ of [Section 3](quadratic-upper.md#3-signed-labels-from-a-double-cover). When both distances are finite their sum exceeds $L$, since otherwise the two walks would make a short odd closed walk. Hence in all cases
+Fix $i,x$ and give centre $z$ weight $W_z=X_{i,j_i(z)}$. Give all other vertices weight zero. The signed label from [Section 3](quadratic-upper.md#3-signed-labels-from-a-double-cover) is $u_x(z)=W_z(A_z-B_z)$. Set $`n_x=\|u_x\|_2`$. When both parity distances are finite, their sum exceeds $L$. A smaller or equal sum would give an odd closed walk of length at most $L$, which contains an odd cycle of at most that length. Therefore $A_zB_z\le q^L=\delta^2$ in all cases.
+
+Choose a centre $y$ within 128 steps of $x$. One of $A_y,B_y$ is at least $q^{128}\ge1/4$, so the other is at most $4\delta^2\le1/250000$. Consequently
 
 ```math
- a_z b_z\le (X_z p^L)^2\le 1/9,\qquad
- (a_z+b_z)^2=u_x(z)^2+4a_z b_z\le u_x(z)^2+4/9.
+ |u_x(y)|\ge1/5,\qquad
+ W_y(A_y+B_y)\le\frac{10001}{10000}|u_x(y)|.
 ```
 
-Whenever either term is at least $9/10$, the other is at most $10/81$, so $u_x(z)^2\ge4/9$. This holds at the centre $x$ because $a_x\ge1$, and at every neighbour $y$ of $x$ because $b_y=X_yq\ge9/10$.
-
-Thus the norm $`n_x=\|u_x\|_2`$ bounds $a_z+b_z$ at **every** centre. For $z\ne x$, add the squared coordinate at $x$ to the one at $z$. For $z=x$, use a neighbour instead. If there is no neighbour then $b_x=0$ and there is no cancellation. In addition $n_x\ge 2/3$ while $\delta X_z\le1/3$. It follows that $n_x\ge M_{ix}$, including the clipped coefficients. The ratio in the exact factorisation satisfies
+For a different centre $z$, use $W_z\delta\le1/16$ and the distinct coordinate $y$ to get
 
 ```math
- R_{ix}=\frac{\sum_z(a_z+b_z)}{n_x}\le Y_{ix}.
+ W_z^2(A_z+B_z)^2
+ =u_x(z)^2+4W_z^2 A_zB_z
+ \le u_x(z)^2+\frac1{64}
+ \le u_x(z)^2+u_x(y)^2\le n_x^2.
+```
+
+Since $\delta X_{ij}\le1/16$ and each index has at most one contributing centre, it follows that $M_{ix}\le(10001/10000)n_x$. Grouping the numerator by index now gives
+
+```math
+ R_{ix}=\frac{\sum_z W_z(A_z+B_z)}{n_x}
+ \le\frac{\sum_j b_{ixj}X_{ij}}{n_x}
+ \le\frac{10001}{10000}Y_{ix}.
 ```
 
 ### Final cost
 
-The [factorisation in Section 4](quadratic-upper.md#4-exact-factorization-on-the-edges) applies with these weights. At every vertex,
+The [factorisation in Section 4](quadratic-upper.md#4-exact-factorization-on-the-edges) applies unchanged. For each noncentre $z$, coordinate $z$ vanishes on both sides of the label identity, and all row norms are positive by the nearby-centre estimate. At every vertex,
 
 ```math
  \sum_i r_{ix}
  =\sinh(1/(17k))\sum_i R_{ix}
- \le \frac{1001}{1000}\frac1{17k}\frac{419k}{100}
- =\frac{419419}{1700000}<\frac{617}{2500}.
+ \le \frac{1001}{1000}\frac1{17k}\frac{10001}{10000}\frac{419k}{100}
+ =\frac{4194609419}{17000000000}<\frac{617}{2500}.
 ```
 
-Here $\sinh(t)/t\le(1-t^2)^{-1}<1001/1000$ for $0<t\le1/221$, by the power series. The dimension estimate gives $N\le2^k$, a contradiction. Since $24k^2+104k\le32k^2$ when $k\ge13$, this proves both bounds.
+Here $\sinh(t)/t\le(1-t^2)^{-1}<1001/1000$ for $0<t\le1/204$, by the power series. The dimension estimate gives $N\le2^k$, a contradiction.
 
 ## Verification
 
-Run `python3 -I -B research/erdos-609-short-odd-cycles/check_coefficient.py` from the repository root. The [checker](check_coefficient.py) uses exact rational arithmetic for the small cases, exponential bounds, induction steps, signed-coordinate estimates and cost inequalities.
+Run `python3 -I -B research/erdos-609-short-odd-cycles/check_coefficient.py` from the repository root. The [checker](check_coefficient.py) checks the cycle example and uses exact rational arithmetic for the small cases, exponential bounds, induction steps, signed-coordinate estimates and cost inequalities.
 
 ### Formal argument
 
-The [Lean proof](Erdos609Full.lean) uses the namespace `Erdos609ShortOddCycles`. The two theorems with suffix `_refined` give one odd cycle satisfying both bounds. Those with suffix `_32` state the uniform quadratic bound in the same form as the published result.
+The [Lean proof](Erdos609Full.lean) establishes `Erdos609ShortOddCycles.erdos609_short_odd_cycle_24` for edge colourings and `Erdos609ShortOddCycles.exists_short_odd_cycle_of_cover_24` for overlapping graph covers. Both conclusions require `SimpleGraph.Walk.IsCycle`, odd length and the bound $24k^2$ for every $k\ge1$.
 
-| Setting | Combined bound | Uniform bound |
-| --- | --- | --- |
-| Edge colouring | `erdos609_short_odd_cycle_refined` | `erdos609_short_odd_cycle_32` |
-| Cover by simple graphs | `exists_short_odd_cycle_of_cover_refined` | `exists_short_odd_cycle_of_cover_32` |
-
-All four conclusions require `SimpleGraph.Walk.IsCycle` and odd length. The proofs discharge all auxiliary estimates in Lean. The [dimension proof](Erdos609Centered.lean) performs the diagonal subtraction by polarization. The [moment lemma](Erdos609Moment.lean) and [weight selection](Erdos609Weights.lean) use the uniform coordinates directly. The [estimates](Erdos609Estimates.lean) include the transition at $k=13$. The [support patch](support.patch) allows real square roots of the weights and separates the published rank count for reuse, retaining the original dimension theorem.
+- [Erdos609Centers.lean](Erdos609Centers.lean) constructs separated centres and proves that their indices are unique among centres reachable from any given vertex.
+- [Erdos609Rows.lean](Erdos609Rows.lean) groups the labels by index, proves the lower bound on the signed norm, and relates the resulting ratio to the score on the smaller box.
+- [Erdos609Estimates.lean](Erdos609Estimates.lean) discharges the numerical estimates from $k=12$ onwards and checks all smaller cases.
+- The [dimension proof](Erdos609Centered.lean), [moment lemma](Erdos609Moment.lean) and [simultaneous weight choice](Erdos609Weights.lean) are unchanged from the previous revision. The [support patch](support.patch) allows real square roots of the weights and separates the published rank count for reuse, retaining the original dimension theorem.
 
 ### Reproduction
 
-The [verification script](verify_bound.py) reads eight support modules from [the published source at `771568fb`](https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/lean/Conjectures/Erdos609ShortOddCycles). It patches three of them in a temporary directory. The five unchanged modules provide the graph, tensor, Clifford, block and Cauchy lemmas. The script compiles these eight and the five research modules with warnings as errors. It reads both theorem types from the published `Main.lean` and checks each with both new length bounds, keeping the original hypotheses and cycle predicate.
+The [verification script](verify_bound.py) reads eight support modules from [the published source at `771568fb`](https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/lean/Conjectures/Erdos609ShortOddCycles). It patches three of them in a temporary directory. The five unchanged modules provide the graph, tensor, Clifford, block and Cauchy lemmas. The script compiles these eight and the seven research modules with warnings as errors. It reads both theorem types from the published `Main.lean` and checks each with only the coefficient changed from 16384 to 24. The hypotheses and cycle predicate are unchanged.
 
 Use a checkout containing this research revision and commit `771568fb6027580e55cb890dc08eb4b76682cced`. If that commit is missing from a shallow clone, first run `git fetch https://github.com/1337isnot1337/solved-conjectures.git 771568fb6027580e55cb890dc08eb4b76682cced`. From the repository root, with Python 3.10+ and the pinned Lean toolchain, run the following. The cache step is only needed if Mathlib is not already built.
 
@@ -200,4 +221,4 @@ lake exe cache get
 lake env python3 -I -B ../research/erdos-609-short-odd-cycles/verify_bound.py
 ```
 
-The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). All four final theorems use only `propext`, `Classical.choice` and `Quot.sound`. The verifier rejects unexpected axiom reports and runs `leanchecker` on all thirteen proof modules. The shared package is unchanged. This research result awaits independent mathematical review.
+The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). Both final theorems use only `propext`, `Classical.choice` and `Quot.sound`. The verifier rejects unexpected axiom reports and runs `leanchecker` on all fifteen proof modules. The shared package is unchanged. This research result awaits independent mathematical review.
