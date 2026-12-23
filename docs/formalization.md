@@ -11,6 +11,8 @@ The [Strong Target extension](../research/strong-target/VERIFICATION.md) verifie
 
 The [discrete estimates](../research/discrete-bounds-lean/README.md) give statement-by-statement scope and missing hypotheses for the [graph and distance checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7955869392). The simple-quotient calculation verifies commutation modulo the original kernel. The graph lift has both the projection and the section, conditional on the given geometry. The Folkman bound still assumes a uniform hitting estimate, and the multipartite calculation uses a Lagrangian density equality. The planar circle integral supplements the existing proof of the independent-distance rate.
 
+For [metric lines of aspect ratio at most two](../research/chen-chvatal/SHARP-ORDER.md), the [standalone Lean verification](../research/chen-chvatal/VERIFICATION.md) proves matching lower and upper orders for all $n\ge 2$. A separate statement check counts lines as subsets of the original metric space.
+
 ## Majority three-coloring of finite tournaments
 
 [The formal proof](../lean/Conjectures/MajorityTournament.lean) handles low outdegrees by induction. On each remaining tournament, cyclic shifts yield a coloring of score at most 18 and at most four changes repair it. [The verification guide](../research/majority-three-coloring/LEAN.md) explains the kernel-checked integer bounds, repair certificates and exact scope for [issue 1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).
