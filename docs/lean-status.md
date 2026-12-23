@@ -4,6 +4,10 @@
 
 [The Tutte candidate](../research/tutte-growth-lean/README.md) proves a uniform local limit at fixed interior fields, the finite rank-nullity conversion, and an angular comparison. The pressure limit and the endpoint arguments remain open. [The discrete estimates](../research/discrete-bounds-lean/README.md) cover intermediate statements on cycles, cages, Folkman numbers, expanding sets, linear hypergraphs, slowly growing bases and a planar Bessel estimate. They now include selection of simple quotients and an exact independence number for the lifted graph under the stated incidence hypotheses. Each package has its own clean-build and kernel replay command. These partial proofs are outside the published Lean package.
 
+## Metric lines of aspect ratio at most two on research
+
+**Complete Lean proof of the restricted sharp order.** For $n\ge 2$, the [minimum number of distinct lines](../research/chen-chvatal/MetricLinesAudit.lean) is of order $n^{4/3}$, even allowing universal lines. The [verification notes](../research/chen-chvatal/VERIFICATION.md) give the finite bounds and local kernel replay. The unrestricted Chen–Chvátal problem remains outside this proof.
+
 ## Majority three-coloring of finite tournaments
 
 **Complete Lean proof of the tournament case.** [The theorem](../lean/Conjectures/MajorityTournament.lean) gives a coloring with no violations and imposes no balance condition. The [verification guide](../research/majority-three-coloring/LEAN.md) gives the checks and the differences from the written calculation. The unrestricted digraph conjecture and a formal running-time bound are outside this result.
