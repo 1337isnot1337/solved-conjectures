@@ -9677,6 +9677,20 @@ modules=(
   Conjectures.BapatGurvitsStability.Compare
   Conjectures.BapatGurvitsStability.Pencil
   Conjectures.BapatGurvitsStability
+  Conjectures.TriangularDnQuadruples.Pell
+  Conjectures.TriangularDnQuadruples.Reduction
+  Conjectures.TriangularDnQuadruples.PartialFraction
+  Conjectures.TriangularDnQuadruples.Binom
+  Conjectures.TriangularDnQuadruples.RickertAlg
+  Conjectures.TriangularDnQuadruples.Rickert
+  Conjectures.TriangularDnQuadruples.Approx
+  Conjectures.TriangularDnQuadruples.Forms
+  Conjectures.TriangularDnQuadruples.Large
+  Conjectures.TriangularDnQuadruples.Size
+  Conjectures.TriangularDnQuadruples.Zone
+  Conjectures.TriangularDnQuadruples.Link
+  Conjectures.TriangularDnQuadruples.Small
+  Conjectures.TriangularDnQuadruples
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

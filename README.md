@@ -182,7 +182,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **189.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ | **336.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
 | **190.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ✅ | **337.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
 | **191.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | ⬜ | **338.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |
-| **192.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ⬜ | **339.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
+| **192.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ✅ | **339.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
 | **193.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | ⬜ | **340.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
 | **194.** [Revised Tan–Zhou conjecture](results/revised-tan-zhou-luroth/) | ✅ | **341.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
 | **195.** [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | ⬜ | **342.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |

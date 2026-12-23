@@ -17917,7 +17917,16 @@ run_cmd do
     `BapatGurvitsStability.capacity,
     `BapatGurvitsStability.step,
     `BapatGurvitsStability.TPos.sum_rts_le,
-    `BapatGurvitsStability.compare_diag]
+    `BapatGurvitsStability.compare_diag,
+    `TriangularDnQuadruples.prime_obstruction,
+    `TriangularDnQuadruples.no_pellSolution,
+    `TriangularDnQuadruples.pellSolution_of_quadruple,
+    `TriangularDnQuadruples.no_small,
+    `TriangularDnQuadruples.no_large,
+    `TriangularDnQuadruples.rickert_gap,
+    `TriangularDnQuadruples.approx_bound,
+    `TriangularDnQuadruples.window_real,
+    `TriangularDnQuadruples.zone_empty]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
