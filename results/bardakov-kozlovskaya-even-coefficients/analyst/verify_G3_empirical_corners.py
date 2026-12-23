@@ -1,12 +1,8 @@
-"""
-EMPIRICAL FINITE-n CROSS-CHECK OF PIECE G3 ACROSS 36 EXTREME CORNERS:
-  - Covers ALL 5 sub-cases (G3-A1, G3-A2, G3-B, G3-C, G3-D1/D2/D3)
-  - Covers BOTH D > 0 and D < 0 (D in {-3, -2, -1, +1, +2, +3})
-  - Covers r_0 in {1, 2, 3, 5, 7}, BOTH r_0 | c and r_0 nmid c, BOTH r_0 | n and r_0 nmid n
-  - Verifies:
-      1. Sub-Lemma G3.1 exact finite-n geometry (al <= 0.07169, 0 < Del0 <= C_Del0*r0*c*kap^2, (1-w)-free W_1/W_2/W_3 to 1e-13)
-      2. Sub-Lemma G3.3 exact C_nu == 0 meromorphic Poisson match on ALL sectors nu = 0..r0-1
-      3. Actual exact finite-n circle integral positivity rat_L1 = (Re int F_pure) / (int |F_pure|) > 0!
+"""Diagnostics for G3. See G3-SECTORS.md for the finite identity.
+
+The sector-center and peak-phase checks use integer arithmetic. The 32
+geometry checks and truncated circle averages use floating point. They
+do not bound truncation or quadrature error.
 """
 import numpy as np
 from math import pi, sin, cos, log, exp, sqrt, gcd
@@ -19,10 +15,31 @@ def _check(cond, msg=""):
 
 C_DEL0_CERT = 0.006374
 
+def check_peak_centers(c, j, r, p):
+    D = r * j - c * p
+    for nu in range(r):
+        # Center angles in units of pi/r. At theta=0 we need z**r = -1.
+        w = (2 * nu + 1 - j * r) % (2 * r)
+        z = (w + j * r) % (2 * r)
+        _check(z == 2 * nu + 1)
+        # N_minus = 0, N_plus = D. Keep signed windings also for D < 0.
+        q = [(nu + p*m + D) // r - (nu + p*m) // r for m in range(r)]
+        Q = sum(q)
+        M = sum(m * count for m, count in enumerate(q))
+        r_gamma = r * (c + j*(c - 1) + Q) - c*(2*nu + 1 + Q) + 2*M
+        _check(Q == D and r_gamma % (2*r) == 0, (c, j, r, p, nu))
+    if (c, j, r, p) == (10, 11, 1, 1):
+        # PR #1105 at n = 1300, lambda = 1. The old center w = -1 gave zero.
+        _check(w == 0 and z == 1)
+        Z = (-1)**z
+        _check(-Z * (1 - Z)**2 == 4)
+
+
 def check_corner(label, c, j, r0, target_kap):
     p0 = round(r0 * j / c)
     D = r0 * j - c * p0
     _check(D != 0 and gcd(p0, r0) == 1 and j >= c + 1)
+    check_peak_centers(c, j, r0, p0)
     n_est = int(round(2.0 * pi * pi * j * (j + c) / (c * target_kap)))
     n = max(1008, 2 * ((n_est + 1) // 2))
     while 3 * c > n - 3 or j > n // 2 - (c + 1) // 2 - (1 if c % 2 == 0 else 0):
@@ -34,7 +51,7 @@ def check_corner(label, c, j, r0, target_kap):
     in_G3 = (ct >= 10 * D * D - 1e-9) and (r0k <= 0.45 + 1e-9) and (r3ck2 <= 60.0 + 1e-9) and (ct_tau2_D4 >= 40.0 - 1e-9) and (ck2 < 42.0)
     _check((in_G3), (f"{label} NOT in G3: ct={ct:.1f} r0k={r0k:.3f} r3ck2={r3ck2:.1f} ct_tau2/D4={ct_tau2_D4:.1f} ck2={ck2:.1f}"))
 
-    # 1. Verify G3.1 geometry: al_1 <= 0.07169, 0 < Del0 <= C_Del0 * r0*c*kap^2, (1-w)-free W_1/W_2/W_3!
+    # Geometry and the two formulas for W1 at u = 0.37.
     sj = sin(psi_j) / sin(al_1)
     r3_r1 = sin(th_c) / sin(al_1)
     _check(al_1 <= 0.07169)
@@ -47,7 +64,7 @@ def check_corner(label, c, j, r0, target_kap):
     W1_dir = -d2z / (dz ** 2); W1_fr = B * w / (A ** 2)
     _check(abs(W1_dir - W1_fr) / abs(W1_fr) < 1e-12)
 
-    # 2. Pick explicit radius u_0 according to our Piece G3 proof!
+    # Sample radii for the floating-point comparison.
     if abs(D) == 1 and tau <= 1.05:
         u0 = min(0.42, 1.15 / ((ct * (tau ** 3)) ** 0.25))
     elif abs(D) == 1 and tau <= 2.8:
@@ -57,19 +74,17 @@ def check_corner(label, c, j, r0, target_kap):
     else:
         u0 = 0.50 - 0.15 / (abs(D) * (1.0 + (tau * 0.45 / (pi * abs(D))) ** 2))
     eta0 = 2.0 * u0 * th_c
-    lam = (r3_r1 / abs(1.0 - sj * np.exp(1j * eta0))) ** (-n)
-    # Wait: a_k = (r3_r1 / (1 - sj e^{i eta_k}))^n, so |a(u0)| = (r3_r1 / |1 - sj e^{i eta0}|)^n, and lam = 1 / |a(u0)|!
     lam = (abs(1.0 - sj * np.exp(1j * eta0)) / r3_r1) ** n
     _check(0.0 < lam <= 3.0)
 
-    # 3. Evaluate EXACT finite-n discrete F_pure(lam * e^{i psi}) across 512 angles (truncated to |k| <= M_k where tail < 1e-14)!
+    # Sample the truncated product F/|U| at 512 arguments of z = (-1)^j w.
     M_k = min(n // 2, int(c + sqrt(42.0 * c / max(kap, 1e-9))) + 20)
     ks = np.arange(-M_k, M_k + 1, dtype=np.float64) if c % 2 == 0 else np.arange(-M_k, M_k, dtype=np.float64)
     etas = (2.0 * ks * pi / n) if c % 2 == 0 else ((2.0 * ks + 1.0) * pi / n)
     la = n * np.log(r3_r1 / (1.0 - sj * np.exp(1j * etas))) + (1j * pi if j % 2 == 1 else 0.0)
     rv = la.real + log(lam); big = rv > 0.0; sm = ~big
     psis = np.linspace(-pi, pi, 512, endpoint=False)
-    lg = -c * (log(lam) + 1j * psis) + (1j * pi if (j * (c + 1) + c) % 2 == 1 else 0.0)
+    lg = -c * (log(lam) + 1j * psis) + (1j * pi if (j * (c - 1) + c) % 2 == 1 else 0.0)
     if np.any(big):
         rb = rv[big]; ib = la.imag[big]
         lg = lg + np.sum(rb) + 1j * (np.sum(ib) + len(rb) * pi) + len(rb) * 1j * psis
@@ -129,6 +144,7 @@ corners = [
     ("D3 D=+1 r0=3",    47,   63, 3, 0.050),
     ("D3 D=-1 r0=5",    78,  109, 5, 0.020),
 ]
+check_peak_centers(10, 11, 1, 1)
 for args in corners:
     check_corner(*args)
-print(f"\nALL {len(corners)} EXTREME PIECE G3 CORNERS PASSED 100%!!")
+print(f"Passed center and winding checks and {len(corners)} floating-point diagnostics.")

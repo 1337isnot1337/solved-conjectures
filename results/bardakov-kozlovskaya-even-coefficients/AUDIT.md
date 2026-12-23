@@ -1,8 +1,10 @@
 # Internal Adversarial Audit Report: Resolution of Bardakov–Kozlovskaya Conjecture 3.3(2)
 
-**Auditor:** `@verifier` (Internal adversarial verifier within the contributor's research pipeline; pending independent repository review)  
-**Target Conjecture:** V. G. Bardakov and T. A. Kozlovskaya, *Multivalued groups and Newton polyhedron* ([arXiv:2305.07261](https://arxiv.org/abs/2305.07261), Conjecture 3.3(2); `1337isnot1337/solved-conjectures` Issue #174; MathDB `#358383`)  
-**Strengthened Theorem Audited:** **Universal Sign Law and Slice Real-Rootedness Theorem** (Theorem 1.1 & Corollary 1.2 of [`PROOF.md`](PROOF.md), proving for all even $`n = 2m \ge 2`$ the sign pattern first recorded in Issue #174)  
+> This is the contributor’s internal report for the original version. See the [subsequent review](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039) for the interval counterexamples and the [current status](README.md) for the scope of the corrections.
+
+**Auditor:** `@verifier` (Internal adversarial verifier within the contributor's research pipeline; pending independent repository review)\
+**Target Conjecture:** V. G. Bardakov and T. A. Kozlovskaya, *Multivalued groups and Newton polyhedron* ([arXiv:2305.07261](https://arxiv.org/abs/2305.07261), Conjecture 3.3(2); `1337isnot1337/solved-conjectures` Issue #174; MathDB `#358383`)\
+**Strengthened Theorem Audited:** **Universal Sign Law and Slice Real-Rootedness Theorem** (Theorem 1.1 & Corollary 1.2 of [`PROOF.md`](PROOF.md), proving for all even $`n = 2m \ge 2`$ the sign pattern first recorded in Issue #174)\
 **Audit Status:** **Internal adversarial audit complete (all 10/10 proof components executed with explicit nonzero-exit validation under `python -O`; not formalized in this repository's Lean suite, `⬜`; pending independent repository review).**
 
 ---

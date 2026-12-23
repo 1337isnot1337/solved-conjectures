@@ -8,7 +8,7 @@ Ultra-fast 100% exact integer certification engine for Bardakov-Kozlovskaya Conj
 2. Divide-and-conquer Kronecker polynomial multiplication (O(d log d) bit packing/unpacking).
 3. Multi-core parallelism via ProcessPoolExecutor.
 
-Certifies ALL even n = 86, 88, ..., 140 (extending our n = 2..84 certification cleanly to n <= 140!).
+Checks the even degrees 86 through 130. The earlier programs cover 2 through 84.
 """
 
 from __future__ import annotations
@@ -256,6 +256,7 @@ def compute_elementary_coeffs_fast(n: int) -> Dict[Tuple[int, int, int], int]:
         d = new_d
         c += 1
 
+    bk.check_indices(n, out)
     return out
 
 
@@ -307,6 +308,8 @@ def main():
 
     results.sort()
     tot_c = sum(r[1] for r in results)
+    _check(sorted(r[0] for r in results) == targets, "Missing or repeated even degree")
+    _check(tot_c == 23953, f"Unexpected count at n=86..130: {tot_c}")
     tot_z = sum(r[2] for r in results)
     tot_sb = sum(r[3] for r in results)
     print(f"\nSUMMARY even n = 86..130 ({tot_c} exact integer coefficients, wall time {time.perf_counter()-t0:.2f}s):")

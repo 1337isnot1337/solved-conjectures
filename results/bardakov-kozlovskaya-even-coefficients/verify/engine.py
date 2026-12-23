@@ -9,8 +9,8 @@ Exact definition (Bardakov-Kozlovskaya 2023, p. 5; proof.md eq. (1)-(2)):
 where alpha^n = x, beta^n = y, zeta = e^{2*pi*i/n}, e_1 = x+y+z, e_2 = xy+yz+zx, e_3 = xyz.
 
 Independent cross-verification:
-  1. Direct SymPy resultant Res_u(u^n - x, (t + u)^n - (-1)^n y) for n = 1, 2, 3, 4, 6, 8.
-  2. Direct Buchstaber-Kornev n x n circulant-type determinant for n = 2, 3, 4, 6.
+  1. Direct SymPy resultant Res_u(u^n - x, (t + u)^n - (-1)^n y) for n = 1, 2, 3, 4, 6.
+  2. Direct Buchstaber-Kornev n x n circulant-type determinant for n = 1, 2, 3, 4, 6.
   3. Fast exact Newton-identity + O(n^3) symmetric-basis conversion to elementary basis
      e_1^a e_2^b e_3^c, pushed far beyond n = 40 (e.g., all even n = 2..80)!
 
@@ -205,6 +205,13 @@ def sym2_to_s1s2(coeffs: List[int]) -> List[int]:
     return Q
 
 
+def check_indices(n, coeffs):
+    """Check the index set before testing its values, including possible zeros."""
+    expected = {(n - 2 * b - 3 * c, b, c)
+                for c in range(n // 3 + 1) for b in range((n - 3 * c) // 2 + 1)}
+    _check(set(coeffs) == expected, f"Incorrect coefficient support at n={n}")
+
+
 def compute_elementary_coeffs(n: int) -> Dict[Tuple[int, int, int], int]:
     """
     Compute ALL exact integer coefficients c_{a,b,c}^{(n)} (a+2b+3c=n) of p_n(x,y,z)
@@ -320,6 +327,7 @@ def compute_elementary_coeffs(n: int) -> Dict[Tuple[int, int, int], int]:
         d = new_d
         c += 1
 
+    check_indices(n, out)
     return out
 
 

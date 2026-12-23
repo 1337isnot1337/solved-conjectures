@@ -5,7 +5,7 @@
      checked directly against exact integer coefficients c_{a,b,c}^{(2m)} for all strictly interior (c,j) at n = 14, 18.
   2. Exact Cauchy integral identity (Lemma 4.5):
        (1 / (2*pi)) * int_{-pi}^{pi} B(e^{i phi}) dphi = 2 - (-1)^j * (2 * g(th_c) * dy'(0) - dz'(0))
-     checked to 45+ digits at representative points in all 6 subcases of Regime 1 at n = 84.
+     checked to 45+ digits at representative points in all 6 subcases of Regime 1 at n = 84 or 88.
 All checks use explicit nonzero-exit validation (active under `python -O`).
 """
 
@@ -193,16 +193,16 @@ def main():
                 checked += 1
         print(f"  n={n}: ALL {checked} strictly interior (c,j) MATCH EXACT INTEGER Q_c TO < 1e-50 RELATIVE ERROR!")
 
-    print("\n=== TEST 2: EXACT CAUCHY INTEGRAL IDENTITY FOR B(w) (Lemma 4.5) AT n = 84 (ALL 6 SUBCASES) ===")
-    samples_84 = [
+    print("\n=== TEST 2: EXACT CAUCHY INTEGRAL IDENTITY FOR B(w) (Lemma 4.5) AT n = 84 OR 88 (ALL 6 SUBCASES) ===")
+    samples = [
         ("1A", 84, 5, 10),
         ("1B-I", 84, 15, 17),
         ("1B-IIa", 84, 18, 19),
         ("1B-IIb", 84, 24, 25),
-        ("1B-IIIe", 84, 26, 27),
+        ("1B-IIIe", 88, 28, 29),
         ("1B-IIIo", 84, 27, 28),
     ]
-    for label, n, c, j in samples_84:
+    for label, n, c, j in samples:
         M = 180
         tot_B = mp.mpc(0)
         tot_full = mp.mpc(0)
@@ -221,7 +221,7 @@ def main():
         err = abs(B_num - B_exact)
         _check(err < mp.mpf("1e-45"), f"CAUCHY B_avg MISMATCH at {label}: {err}")
         _check(full_num > 0, f"Full integral nonpositive at {label}: {full_num}")
-        print(f"  {label:8s} (84,{c:2d},{j:2d}): B_avg={mp.nstr(B_exact, 10)}, |num-exact|={mp.nstr(err, 4)}, true_avg_int={mp.nstr(full_num, 8)} > 0 PASS")
+        print(f"  {label:8s} ({n},{c:2d},{j:2d}): B_avg={mp.nstr(B_exact, 10)}, |num-exact|={mp.nstr(err, 4)}, true_avg_int={mp.nstr(full_num, 8)} > 0 PASS")
 
     print("\nALL 80-DIGIT MPMATH EXACT IDENTITY TESTS PASSED WITH ZERO DISCREPANCY.")
 

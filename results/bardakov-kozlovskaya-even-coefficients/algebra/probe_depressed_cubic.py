@@ -1,6 +1,6 @@
 """
 Exact symbolic verification of Theorems 3.1, 3.2, 3.3, and 3.4:
-  - Theorem 3.1: Depressed-Cubic Resultant (m = 1..6, both 3 nmid m and m = 3K).
+  - Theorem 3.1: Depressed-Cubic Resultant (m = 1..9, both 3 nmid m and m = 3K).
   - Theorem 3.2: Half-Size Lucas-Chebyshev Resultant P_{2m}(1+q-p, q, p) = Res_u(L_{2m}(u)+u^{2m}-q, u^{2m}-p) (m = 1..6).
   - Theorem 3.3: Boundary c = 0 formula Q_0^{(2m)}(e1, e2) = (e1^2 - 4 e2)^m (m = 1..6).
   - Theorem 3.4: Exact trigonometric derivative identities and sign alternation of h_a(theta) and h_b(theta) (m = 1..12).
@@ -103,9 +103,9 @@ def main():
         if n <= 16 or n == 24:
             print(f"  n={n:2d}: bad_layers = {bad} PASS")
 
-    print("\n=== 2. Exact SymPy check of Theorem 3.1 (Depressed-Cubic Resultant, m = 1..6) ===")
+    print("\n=== 2. Exact SymPy check of Theorem 3.1 (Depressed-Cubic Resultant, m = 1..9) ===")
     u, U, e1, e2, eta, p, q = sp.symbols("u U e1 e2 eta p q")
-    for m in range(1, 7):
+    for m in range(1, 10):
         n = 2 * m
         coeffs = saved[n]
         P_target = sp.expand(sum(v * e1**a * e2**b * (eta**m) ** c for (a, b, c), v in coeffs.items()))
@@ -122,13 +122,15 @@ def main():
             Sig_U = sum((-1) ** j * sp.Rational(m, m - j) * sp.binomial(2 * m - 2 * j, j) * U ** (2 * K - j) * eta**j for j in range(2 * K + 1))
             R_K = sp.expand(sp.resultant(Pi_U - e1, Sig_U - e2, U))
             R_poly = sp.Poly(R_K, eta)
-            A0 = sum(c_ * eta**d_ for (d_,), c_ in R_poly.terms() if d_ % 3 == 0)
-            A1 = sum(c_ * eta**d_ for (d_,), c_ in R_poly.terms() if d_ % 3 == 1)
-            A2 = sum(c_ * eta**d_ for (d_,), c_ in R_poly.terms() if d_ % 3 == 2)
-            prod3 = sp.expand(A0**3 + A1**3 + A2**3 - 3 * A0 * A1 * A2)
+            # R_K is a polynomial in eta^K. Take the norm over the three
+            # values of eta^K satisfying z^3 = e3, including K divisible by 3.
+            _check(all(d % K == 0 for (d,), _ in R_poly.terms()), f"Unexpected exponent at m={m}")
+            z = sp.Symbol("z")
+            S_K = sum(coeff * z**(d // K) for (d,), coeff in R_poly.terms())
+            prod3 = sp.expand(sp.resultant(z**3 - eta**m, S_K, z))
             ok = sp.expand(prod3 - P_target) == 0
             _check(ok, f"Theorem 3.1 (m=3K) failed at m={m}")
-            print(f"  m={m} (n={n}, K={K}): prod_{{w^3=1}} R_K(e1, e2, w*eta) == P_{n}(e1, e2, eta^{m}) PASS")
+            print(f"  m={m} (n={n}, K={K}): Res_z(z^3 - eta^{m}, S_K) == P_{n}(e1, e2, eta^{m}) PASS")
 
     print("\n=== 3. Exact SymPy check of Theorem 3.2 (Half-Size Lucas-Chebyshev Resultant, m = 1..6) & Theorem 3.3 (c=0) ===")
     t = sp.Symbol("t")

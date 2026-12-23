@@ -13,8 +13,8 @@ Partition of Regime 1 (n >= 84 even, 2 <= c <= (n-3)/3, c+1 <= j <= m - ceil(c/2
 Part 1 certifies ALL 6 closed-form margins (zero loops over n, c, j) in 50-digit outward-rounded
 `mpmath.iv` for BOTH k0 = 3.0 AND the load-bearing threshold k0 = 2.5 (including the R_y > 1/2
 subcase and strict Rouché & small-root monotonicity side-conditions).
-Part 2 cross-checks EVERY SINGLE intermediate inequality in EVERY subcase against ALL 13,006
-strictly interior points for n in [84, 86, 88, 90, 100, 160, 320].
+Part 2 checks the applicable intermediate bounds at 13,006 strictly interior
+points with kappa >= 2.5 for n in [84, 86, 88, 90, 100, 160, 320].
 All checks use explicit nonzero-exit validation (active under `python -O`).
 """
 
@@ -92,6 +92,7 @@ def solve_rouche_iv(p_mod_ub, Rz_Ry_ub, Ry_omt_ub, omt_lb):
     _check(lhs_y.a > Rz_Ry_ub.b, f"Strict Rouché y FAILED: {lhs_y.a} <= {Rz_Ry_ub.b}")
 
     dy = iv.mpf(((u_y + rho_x) / (1 - rho_x)).b)
+    _check(dy.b < 1, f"Rouché logarithm out of range: {dy}")
     dz = iv.mpf((1 / (((1 - rho_x) ** 3) * (1 - dy)) - 1).b)
     return rho_x, dy, dz
 
@@ -120,9 +121,9 @@ def eval_closed_iv(label, k_min, c_min, theta_max, dx, dy, dz, t1_ub, LmC_Ldy_ub
     margin = Bmin_lb - M1 * (2 + R_bdy)
     _check(margin.a > 0, f"50-dps iv margin nonpositive for {label}: {margin}")
     print(
-        f"  {label:24s}: s_sm<={float(s_sm.b):.4f}, s_lg<={float(s_lg.b):.4f}, Soff~<={float(s_off_t.b):.4f}, "
-        f"t1<={float(t1_ub.b):.4f}, t2<={float(t2.b):.4f}, M1<={float(M1.b):.4f}, "
-        f"Rbdy<={float(R_bdy.b):.4f}, Bmin>={float(Bmin_lb.a):.4f} ==> IV MARGIN_LB = {float(margin.a):+.6f}"
+        f"  {label:24s}: s_sm~{float(s_sm.b):.4f}, s_lg~{float(s_lg.b):.4f}, Soff~~{float(s_off_t.b):.4f}, "
+        f"t1~{float(t1_ub.b):.4f}, t2~{float(t2.b):.4f}, M1~{float(M1.b):.4f}, "
+        f"Rbdy~{float(R_bdy.b):.4f}, Bmin~{float(Bmin_lb.a):.4f} ==> IV MARGIN_LB ~ {float(margin.a):+.6f}"
     )
     return dict(
         label=label,
@@ -159,7 +160,7 @@ def compute_all_closed_bounds_iv(k0_str: str):
     r3_r2_max = iv.sin(iv.mpf("0.15") * iv.pi) / sin_psi_min
     Rz_Ry_Rygt = r3_r2_max ** n_iv
     _check((n_iv * n_iv * Rz_Ry_Rygt).b < mp.mpf("1e-22"), f"Case 1A R_y > 1/2 check failed: {Rz_Ry_Rygt}")
-    print(f"  [1A R_y > 1/2 subcase]   r3/r2 <= {float(r3_r2_max.b):.5f} => Rz/Ry <= {float(Rz_Ry_Rygt.b):.3e} (n^2*Rz/Ry < 1e-22) PASS")
+    print("  [1A R_y > 1/2 subcase]   n^2*Rz/Ry < 1e-22 PASS")
 
     # CASE 1A (R_y <= 1/2): 2 <= c <= 0.15*n, kappa >= k0
     Rz_Ry_1A = iv.exp(-iv.pi * iv_cot(iv.mpf("0.15") * iv.pi + iv.pi / (2 * n_iv)))
@@ -295,7 +296,31 @@ def compute_all_closed_bounds_iv(k0_str: str):
                                     t1_o, LmC_III * L_dy_o, r2_r3_Ldy_o, t2_quad_o, Bmin_o)
     res["1B-IIIo"]["extra"] = dict(Rz_Ry=float(Rz_Ry_III.b), Ry=float(Ry_III_o.b), Rz=float(Rz_III_o.b), sa1=float(sa1_III.b), sa2=float(sa2_III.b))
 
+    # The proof prints outward decimal bounds. Check them separately from
+    # the full-precision expressions above, including the rounded base in 1A.
+    for value, cap in (
+        (cot_max, "0.3510"), (r3_r2_max, "0.48114"),
+        (iv.mpf("0.48114") ** n_iv, "2.046e-27"), (Rz_Ry_1A, "0.00277"),
+        (Rz_Ry_1BI, "0.02660"), (Ry_1BI_even, "0.22126"),
+        (Rz_Ry_IIa, "0.04850"), (Ry_IIa, "7.5e-5"), (r2r3_IIa, "1.073"),
+        (Rz_Ry_IIb, "0.1288"), (Ry_IIb, "0.00642"), (LmC_III, "0.7638"),
+        (Ry_III_e, "0.03591"), (Rz_III_e, "0.004691"),
+        (4 * iv.exp(-5 * iv.pi * cot_345), "0.00098"),
+        (Ry_III_o, "0.18950"), (Rz_III_o, "0.02660"),
+        (3 * iv.exp(-3 * iv.pi * cot_345), "0.02042"),
+    ):
+        _check(value.b < iv.mpf(cap).a, f"Printed upper bound {cap} fails for {value}")
+    _check(k_1B.a > iv.mpf("5.0832").b and k_IIb.a > iv.mpf("5.44139").b)
+    # At (84,21,22) the former 1B-IIa bound 0.04579 excludes the true ratio.
+    ratio = (iv.sin(21 * iv.pi / 84) / iv.sin(22 * iv.pi / 84)) ** 84
+    _check(iv.mpf("0.04579").b < ratio.a and ratio.b < Rz_Ry_IIa.a)
+    print("Printed Regime 1 bounds and the 1B-IIa endpoint regression passed")
+
     worst = min(v["margin_iv"].a for v in res.values())
+    floor = {"3.0": "0.4699", "2.5": "0.07479"}.get(k0_str)
+    if floor is not None:
+        _check(worst > iv.mpf(floor).b, f"Margin does not exceed {floor}")
+        print(f"  Certified minimum exceeds {floor}")
     print(f"  >>> 50-DPS IV GLOBAL WORST CLOSED-FORM MARGIN (k0={k0_str}): {float(worst):+.6f} <<<")
     return res, worst
 
@@ -436,7 +461,7 @@ def cross_check_every_lemma(res, k0: float, n_list=(84, 86, 88, 90, 100, 160, 32
                     _check(sum_a1 / n <= B["extra"]["sa1"] + 1e-12, f"sa1 FAIL at {tag}")
                     _check(sum_a2 / n <= B["extra"]["sa2"] + 1e-12, f"sa2 FAIL at {tag}")
 
-    print(f"  PASSED ALL 17 LEMMA CHECKS ACROSS ALL {total} STRICTLY INTERIOR POINTS.")
+    print(f"  PASSED APPLICABLE CHECKS AT {total} STRICTLY INTERIOR POINTS (kappa >= {k0}).")
     print(f"  Subcase distribution: {counts}")
 
 
@@ -448,7 +473,7 @@ def main():
     _check(worst30 > mp.mpf("0.45"), f"k0=3.0 iv margin too small: {worst30}")
     _check(worst25 > mp.mpf("0.07"), f"k0=2.5 load-bearing iv margin too small: {worst25}")
     print(
-        f"\n=== REGIME 1 (k0=3.0 margin >= {float(worst30):+.6f}, load-bearing k0=2.5 margin >= {float(worst25):+.6f}, "
+        f"\n=== REGIME 1 (k0=3.0 margin > 0.4699, load-bearing k0=2.5 margin > 0.07479, "
         f"ALL EVEN n >= {N0}) CERTIFIED IN 50-DPS IV WITH ZERO VIOLATIONS ==="
     )
 

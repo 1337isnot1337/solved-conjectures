@@ -4350,12 +4350,15 @@ The same entry point runs the recursive clique-separator allocation budget repla
 
 ## Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
 
-External contribution by Atharvsinh Jadav (`@Atharvsinh-codez`, with Gemini 4 Neon Extra High; no Lean formalization registered in this repository, `⬜`). Requires Python 3 with `mpmath`, `sympy`, `numpy`, and `scipy`. All verification checks use explicit nonzero-exit guards (no `assert` statements or `AssertionError` control flow) and remain active under `python3 -O`. See [PROOF.md](../results/bardakov-kozlovskaya-even-coefficients/PROOF.md), [REGIME2_DERIVATIONS.md](../results/bardakov-kozlovskaya-even-coefficients/REGIME2_DERIVATIONS.md), and [AUDIT.md](../results/bardakov-kozlovskaya-even-coefficients/AUDIT.md).
+Atharvsinh Jadav (`@Atharvsinh-codez`) prepared the original candidate with Gemini 4 Neon Extra High. The [review](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039) identified incorrect bounds. The [revisions](../results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) by OpenAI Codex include counterexamples and new derivations. Successful runs check the stated calculations. The analytic argument still needs review. No Lean formalization is registered (⬜).
 
-Fast load-bearing smoke suite (boundary theorems 3.1–3.5, 80-digit Theorem 4.2 identity check, 50-digit outward-rounded Regime 1 at both $`\kappa_0 = 3.0`$ and $`\kappa_0 = 2.5`$, and 50-digit Regime 2 sub-regimes 2A and 2C; ~20 seconds):
+See the [proposed proof](../results/bardakov-kozlovskaya-even-coefficients/PROOF.md) and [Regime 2 derivations](../results/bardakov-kozlovskaya-even-coefficients/REGIME2_DERIVATIONS.md). The [original audit](../results/bardakov-kozlovskaya-even-coefficients/AUDIT.md) predates these revisions. Use Python 3.10 or later with `mpmath`, `sympy`, `numpy` and `scipy`. Start each command block at the repository root. The programs keep their checks enabled under `python3 -O`.
+
+The first group checks the boundary identities, the circle integral, the Regime 1 estimates and subcases 2A and 2C. The partition program also checks two midpoint counterexamples and classifies the Regime 2 points through degree 300.
 
 ```sh
 cd results/bardakov-kozlovskaya-even-coefficients
+python3 -O verify/check_coverage.py
 python3 -O algebra/probe_depressed_cubic.py
 python3 -O algebra/verify_c1_and_probe_c2.py
 python3 -O algebra/verify_exact_identities_mp.py
@@ -4364,7 +4367,7 @@ python3 -O analyst/certify_R2_1_and_2A_iv.py
 python3 -O analyst/certify_R2_3_iv.py
 ```
 
-Full certification (exact integer base $`n = 2..60`$ via `engine.py`, $`n = 62..84`$ via `stress_to_84.py`, $`n = 86..130`$ via `fast_certify_140.py`, plus all remaining 50-digit `mpmath.iv` Regime 2 master certifiers G2, G1, G3-ABC, and G3-D):
+The second group checks exact integer coefficients for even degrees through 130, followed by the interval estimates for G2, G1 and G3.
 
 ```sh
 cd results/bardakov-kozlovskaya-even-coefficients
@@ -4373,8 +4376,9 @@ python3 -O verify/stress_to_84.py
 python3 -O verify/fast_certify_140.py
 python3 -O algebra/certify_G2_D0.py
 python3 -O algebra/certify_G1_minor.py
+python3 -O analyst/check_G3_return.py
 python3 -O analyst/certify_G3_ABC_full_iv.py
 python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
 ```
 
-Optional empirical diagnostic (non-load-bearing, outside the proof chain): `python3 -O analyst/verify_G3_empirical_corners.py`.
+For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
