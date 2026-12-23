@@ -1,5 +1,7 @@
 # Strong Target Conjecture
 
+The [disjoint-path argument](ROUTING.md) extends the strong target bound to all graphs with a universal vertex, all joins, and other graphs satisfying a local common-neighbour condition.
+
 Status: **partial result, not a solution of the unrestricted conjecture.**
 
 The graph is finite, simple and connected. A configuration C and demand D are nonnegative integer functions on the vertices. A pebbling move consumes two pebbles at one endpoint of an edge and delivers one at the other. Let π(G,D) be the least mass guaranteeing that every configuration can satisfy D. Let π_t(G)=max_r π(G,t e_r), t=|D|≥1, and s=|supp D|.
