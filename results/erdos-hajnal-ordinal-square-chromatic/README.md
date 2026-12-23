@@ -11,3 +11,7 @@ A later theorem characterizes every possible vertex order for the two chromatic 
 **Lean status:** none.
 
 [Proof](PROOF.md) · [Source audit](AUDIT.md) · [Review and extension](REVIEW.md) · [Erdős’s original problem](https://www.renyi.hu/~p_erdos/1969-13.pdf#page=3) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/971)
+
+## External Lean proof of the mission goal
+
+[Two successive cardinals and the exact mixed ordinal powers](../../integrations/prove2me/missions/erdos-hajnal-ordinal-square-chromatic/goal.lean) · [Lean proof](../../integrations/mission-proofs/mixed_orders.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. Whether a graph on the cardinal with the smaller chromatic number exists remains open. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

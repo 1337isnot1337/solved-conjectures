@@ -31,6 +31,18 @@ MISSIONS = [
     "chen-parity-free-exact-one-marker/goal",
     "braun-bruegge-fixed-matching-facets/goal",
     "de-verclos-projective-rigidity/goal",
+    "langi-wang-convex-tiling/unbounded-upper-mean",
+    "erdos-hajnal-ordinal-square-chromatic/goal",
+    "erdos-hammer-838/extremal-density",
+    "lambie-hanson-uhrik-disjoint-type-guessing/goal",
+    "pula-song-wanless-permanent-threshold/cohesive-below-threshold",
+    "steinerberger-flat-torus-length/unstable-length",
+    "blitvic-kammoun-steingrimsson-packing-cutoff/goal",
+    "erdos-23-vega/sparse-improvement",
+    "erdos-85-four-cycle-threshold/goal",
+    "fan-interval-riesz-capacity/goal",
+    "steinerberger-small-average-eigenfunction-norms/two-sphere-bound",
+    "pantone-bona-asymptotic/all-pattern-lengths",
 ]
 
 

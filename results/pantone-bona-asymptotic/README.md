@@ -10,3 +10,7 @@ The argument refines the authors’ front–tail decomposition to count each per
 - [Discovery and review, issue #377](https://github.com/1337isnot1337/solved-conjectures/issues/377)
 
 The asymptotic proof does not rely on finite checks. A [shorter tableau proof](tableau-proof.md) also gives an exact hook sum. That sum leads to a separate [proof of the authors’ guessed differential equation](ode-proof.md) by rational-function certificates. No Lean verification or external refereeing is claimed.
+
+## External Lean proof of a mission statement
+
+[Largest-terminal asymptotic for every fixed length](../../integrations/prove2me/missions/pantone-bona-asymptotic/all-pattern-lengths.lean) · [Lean proof](../../integrations/mission-proofs/all_pattern_lengths.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.5. It compares the class with the avoiders of an increasing pattern; the conjecture's form also needs Regev's asymptotic for those, which the proof does not formalize. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

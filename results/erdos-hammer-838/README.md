@@ -44,3 +44,7 @@ If you use these results, please credit the authors of the original problem and 
 - [The actual binary order-type limit has the exact recurrence and exponent](../../integrations/prove2me/missions/erdos-hammer-838/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_3c/Sol_Prove2MeErdosHammerConvexDensities_binary_probability.lean) · [@soup](https://prove2.me/submissions/1d3489be-8acd-4628-9ddc-61757c98f6eb) · 2026-12-18
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of a mission statement
+
+[Minimum limiting density has decay exponent at least one half](../../integrations/prove2me/missions/erdos-hammer-838/extremal-density.lean) · [Lean proof](../../integrations/mission-proofs/extremal_density.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the decay bound for the minimum limiting density, not the binary-limit goal above. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -46,3 +46,7 @@ python3 results/pula-song-wanless/verify.py
 ```
 
 The script checks generic symbolic derivative and crossing identities, 72 coefficient ODE/variance cases, 48 permanent-counting identities against an independent subset dynamic program, and 42 exact barycenter inequalities. These checks detect algebra or parameter-convention errors; they are not a finite substitute for the all-parameter proof.
+
+## External Lean proof of a mission statement
+
+[Full-support minimizer below the threshold](../../integrations/prove2me/missions/pula-song-wanless-permanent-threshold/cohesive-below-threshold.lean) · [Lean proof](../../integrations/mission-proofs/cohesive_below_threshold.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
