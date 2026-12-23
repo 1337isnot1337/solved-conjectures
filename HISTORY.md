@@ -36,6 +36,10 @@ New Lean modules prove the [stability bound for mixed discriminants](results/bap
 
 [Jaaaayden](https://github.com/Jaaaayden) contributed [nine proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2799) written with Claude Opus 5.6. The [mission proof index](integrations/mission-proofs/README.md#proofs-checked-against-the-mission-definitions) links each proof to its precise statement. All 17 entries passed the type and axiom checks, a joint import and separate kernel replays. The shared Lean package and its verification badges are unchanged.
 
+## 22 December 2026 · Matijasevick’s odd-target conjecture
+
+[ahrazzle](https://github.com/1337isnot1337/solved-conjectures/pull/2804) used Kneser’s theorem to prove the sparse case of Freiman’s lemma. The [Lean proof of Conjecture 9.4](results/erdos-361/FORMALIZATION.md) now holds without that extra hypothesis.
+
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 
 [FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the next 27 formalizations with Claude Opus 5.6. They complete 25 entries. The Erdős–Galvin–Hajnal independence result and Weetman’s finiteness conjecture remain partially formalized.
