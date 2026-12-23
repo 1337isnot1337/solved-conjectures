@@ -34,6 +34,9 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 ## Two omissions at near-minimum cuts on research
 
 The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#checks-and-scope) verifies the selection of two disjoint traces, a full boundary pairing in each block and the splice budget. The graph routing and cycle replacement are written proofs.
+## Erdős 23 with a bipartite remainder on research
+
+[The weighted pentagon proof](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) checks the minimum-product bound, equality criteria and the transfer to graphs that become bipartite on deleting a vertex. The general triangle-free case remains open.
 
 ## Majority three-coloring of regular digraphs
 

@@ -17,6 +17,7 @@ The [discrete estimates](../research/discrete-bounds-lean/README.md) give statem
 
 For [metric lines of aspect ratio at most two](../research/chen-chvatal/SHARP-ORDER.md), the [standalone Lean verification](../research/chen-chvatal/VERIFICATION.md) proves matching lower and upper orders for all $n\ge 2$. A separate statement check counts lines as subsets of the original metric space.
 The [regular path expansion](../research/favaron-genest-kouider/README.md#checks-and-formal-scope) verifies the endpoint count and the degree-five splice in Lean. The argument for arbitrary odd primes uses the seating theorem.
+The [pentagon cuts for Erdős 23](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) verify the weighted bipartite-remainder argument at odd girth five. The proof also checks sharpness and characterizes equality with missing edges for a specified map to the pentagon.
 
 ## Majority three-coloring of finite tournaments
 
