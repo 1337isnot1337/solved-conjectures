@@ -27,4 +27,4 @@ In the second regime the fractional loss of possible edges after deleting vertic
 
 Run `python3 check.py` here. The [finite checks](check.py) verify 131,072 pair transfers on every graph on six vertices in uniformities three through six, including reconstruction from the pair shadow. They check the average common-link inequality by exact integer arithmetic on 96,917 degree-multiset and subset-size combinations with up to eleven vertices in a class and six tuples in the others. These checks supplement the analytic proof.
 
-Author checks only. No independent mathematical review, external refereeing or Lean verification.
+Author checks only. No independent mathematical review or external refereeing. The main theorem has since been [proved in Lean](FORMALIZATION.md).

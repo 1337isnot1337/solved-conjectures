@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean proof of the near-complete unavoidable hypergraph estimate
+
+A new Lean module proves the [two-sided estimate](results/unavoidable-near-complete/FORMALIZATION.md) for the largest unavoidable r-uniform hypergraph near complete density, with no assumed theorem. This answers Question 6.5 of Bucić, Draganić, Sudakov and Tran. The written proof quotes a graph theorem of Bucić, Draganić and Sudakov; the Lean proof replaces the needed case by a direct argument. The complementary estimate is not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 
 [FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the next 27 formalizations with Claude Opus 5.6. They complete 25 entries. The Erdős–Galvin–Hajnal independence result and Weetman’s finiteness conjecture remain partially formalized.

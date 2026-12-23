@@ -9666,6 +9666,7 @@ modules=(
   Conjectures.BellSkandera.WindowCheck
   Conjectures.BellSkandera.Normalized
   Conjectures.BellSkandera
+  Conjectures.UnavoidableNearComplete
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

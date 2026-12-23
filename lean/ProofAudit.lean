@@ -17909,7 +17909,16 @@ run_cmd do
     `BellSkandera.approx_const,
     `BellSkandera.minShadow_psi,
     `BellSkandera.window_large,
-    `BellSkandera.window_terminal]
+    `BellSkandera.window_terminal,
+    `UnavoidableNearComplete.order_of_magnitude,
+    `UnavoidableNearComplete.largest_unavoidable_order,
+    `UnavoidableNearComplete.upper_bound,
+    `UnavoidableNearComplete.exists_dominating,
+    `UnavoidableNearComplete.place,
+    `UnavoidableNearComplete.lift_unavoidable,
+    `UnavoidableNearComplete.exists_core,
+    `UnavoidableNearComplete.common_neighbours,
+    `UnavoidableNearComplete.packed_pattern]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
