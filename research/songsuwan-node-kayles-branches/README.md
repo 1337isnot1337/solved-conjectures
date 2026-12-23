@@ -1,6 +1,6 @@
 # Songsuwan’s Node-Kayles branch-periodicity conjecture
 
-[Conjecture 2, arXiv:2512.24221v2](https://arxiv.org/html/2512.24221v2#S4) · [Issue #822](https://github.com/1337isnot1337/solved-conjectures/issues/822). **Partial:** the full conjecture remains open.
+[Conjecture 2, arXiv:2512.24221v2](https://arxiv.org/html/2512.24221v2#S4) · [Issue #822](https://github.com/1337isnot1337/solved-conjectures/issues/822). **Conjecture 2 is false in general.** [Tomás Correia](https://github.com/Toolbloxindex/solved-problems/tree/v1.6.0/results/songsuwan-node-kayles-counterexample) gave a 291-vertex counterexample. [Scott Schubr](https://research.luminaryoddities.org/LO-2026-0605/v/1) subsequently gave a 33-vertex tree host. The [counterexamples](#counterexamples-to-conjecture-2) leave the restricted result below intact.
 
 ## Period two when the only connected quiet residual is a leaf
 
@@ -45,4 +45,12 @@ Suppose all smaller-host sequences are 2-periodic from index $`B\ge1`$. For $`k\
 
 For a general branch, a quiet move can leave a nontrivial smaller rooted graph still attached. Making the move twice then appends two such graphs. Only in the leaf case does a known universal capping lemma return to the identical comparison state. It is not valid to discard pairs of arbitrary rooted graphs: Songsuwan's Twin Lemma requires a condition on the host and its quietly reachable states. Thus this argument does not say that arbitrary level-regular branches can be capped.
 
-I searched the exact titles, author, manuscript/arXiv versions, and references on rooted attachments and repeated impartial games. Songsuwan's source gives the leaf case for every host and the depth-two formula for special level-regular hosts; the proof here covers the wider root-or-leaf residual condition for arbitrary hosts. No complete follow-up for Conjecture 2 was located.
+Songsuwan gives the leaf case for every host and the depth-two formula for special level-regular hosts. The proof above covers the wider root-or-leaf residual condition for arbitrary hosts. The following example explains why the condition matters.
+
+## Counterexamples to Conjecture 2
+
+Songsuwan quantifies over every host graph and attachment vertex for each fixed level-regular rooted tree. [Correia's counterexample](https://github.com/Toolbloxindex/solved-problems/tree/v1.6.0/results/songsuwan-node-kayles-counterexample) uses a host with cycles. Restricting the host to a tree still fails, as shown in [Schubr, *A tree counterexample to Songsuwan's Conjecture 2 on Node-Kayles*](https://research.luminaryoddities.org/LO-2026-0605/v/1).
+
+In the notation above, take the host $G$ to be a spider with arm lengths $3,6,6,8,9$ edges, centre $u$ and $1+3+6+6+8+9=33$ vertices. Let $H$ be the five-vertex path rooted at an endpoint. Its four branching numbers are all one. Each copy adds an arm of length five, counting the joining edge.
+
+Schubr gives Grundy values $8$ at $k=4j+3$ and $9$ at $k=4j+5$ for every integer $j\ge 0$. The indices differ by two and can be arbitrarily large, contradicting eventual period two. To see exactly where the restricted argument stops, label the branch from its root as $v_1,\ldots,v_5$. Playing at $v_5$ deletes $v_4,v_5$ and leaves the path on $v_1,v_2,v_3$ attached at $u$. This move preserves the root without isolating it.
