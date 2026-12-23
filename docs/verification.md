@@ -528,7 +528,7 @@ For the [list extension](../results/proper-conflict-free-coloring/LIST.md) run `
 
 ## Unavoidable hypergraphs near complete density
 
-Run `python3 results/unavoidable-near-complete/check.py` to test the [pair transfer and common-link inequality](../results/unavoidable-near-complete/proof.md) on small graphs and degree multisets. The [source audit](../results/unavoidable-near-complete/sources.md) explains the graph theorem used in the proof.
+The Lean module [`UnavoidableNearComplete.lean`](../lean/Conjectures/UnavoidableNearComplete.lean) proves the two-sided estimate. See the [formalization scope](../results/unavoidable-near-complete/FORMALIZATION.md). Run `python3 results/unavoidable-near-complete/check.py` to test the [pair transfer and common-link inequality](../results/unavoidable-near-complete/proof.md) on small graphs and degree multisets. The [source audit](../results/unavoidable-near-complete/sources.md) explains the graph theorem used in the proof.
 
 ## Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)
 

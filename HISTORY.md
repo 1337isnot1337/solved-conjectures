@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean proof of the near-complete unavoidable hypergraph estimate
+
+A new Lean module proves the [two-sided estimate](results/unavoidable-near-complete/FORMALIZATION.md) for the largest unavoidable r-uniform hypergraph near complete density, with no assumed theorem. This answers Question 6.5 of Bucić, Draganić, Sudakov and Tran. The written proof quotes a graph theorem of Bucić, Draganić and Sudakov; the Lean proof replaces the needed case by a direct argument. The complementary estimate is not formalized. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the triangular quadruple conjecture
 
 New Lean modules prove [Conjecture 1.3 of Filipin, Fujita and Jurasić](results/filipin-fujita-jurasic-triangular-dn-quadruples/FORMALIZATION.md) with no assumed theorem. For every odd positive integer $`k`$ with $`p=4k\pm1`$ prime and $`n=(p^2-1)/8`$, no triangular $`D(n)`$-quadruple contains $`n`$ and $`2n`$. The proof keeps the written plan of Pell descent, Padé–Rickert approximation and strong divisibility. The finite cases are checked by the Lean kernel and do not use the Python verifier. The composite supplement is not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2801) contributed the Lean proof with Claude Opus 5.6.

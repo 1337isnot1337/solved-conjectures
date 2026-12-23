@@ -17926,7 +17926,16 @@ run_cmd do
     `TriangularDnQuadruples.rickert_gap,
     `TriangularDnQuadruples.approx_bound,
     `TriangularDnQuadruples.window_real,
-    `TriangularDnQuadruples.zone_empty]
+    `TriangularDnQuadruples.zone_empty,
+    `UnavoidableNearComplete.order_of_magnitude,
+    `UnavoidableNearComplete.largest_unavoidable_order,
+    `UnavoidableNearComplete.upper_bound,
+    `UnavoidableNearComplete.exists_dominating,
+    `UnavoidableNearComplete.place,
+    `UnavoidableNearComplete.lift_unavoidable,
+    `UnavoidableNearComplete.exists_core,
+    `UnavoidableNearComplete.common_neighbours,
+    `UnavoidableNearComplete.packed_pattern]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
