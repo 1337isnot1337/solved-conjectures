@@ -532,7 +532,7 @@ For two systems compare the [labelled embedding](../results/ulam-triple-decompos
 
 ## Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture
 
-The Lean module [`AFKKRandomInducedSubgraphs.lean`](../lean/Conjectures/AFKKRandomInducedSubgraphs.lean) proves the construction and disproves Conjecture 2.9; it is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/afkk-random-induced-subgraphs/FORMALIZATION.md). Run `python3 results/afkk-random-induced-subgraphs/verify.py` to check the slot constraints, small independence numbers, thinning distribution and constant estimates. The [proof](../results/afkk-random-induced-subgraphs/proof.md) supplies the probabilistic induction.
+The Lean module [`AFKKSamplingConsequences.lean`](../lean/Conjectures/AFKKSamplingConsequences.lean) disproves Conjectures 2.8 and 5.1 and proves the regular version. The Lean module [`AFKKRandomInducedSubgraphs.lean`](../lean/Conjectures/AFKKRandomInducedSubgraphs.lean) proves the construction and disproves Conjecture 2.9; it is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/afkk-random-induced-subgraphs/FORMALIZATION.md). Run `python3 results/afkk-random-induced-subgraphs/verify.py` to check the slot constraints, small independence numbers, thinning distribution and constant estimates. The [proof](../results/afkk-random-induced-subgraphs/proof.md) supplies the probabilistic induction.
 
 ## Rainbow seven-cycle densities and exact odd-cycle thresholds
 
@@ -550,7 +550,7 @@ The [ten-cycle proof](../lean/Conjectures/TenCycleResult.lean) gives the quadrat
 
 ## Pikhurko–Yang–Zhu’s augmented pentagon problem
 
-The Lean module [`TuranAugmentedPentagon.lean`](../lean/Conjectures/TuranAugmentedPentagon.lean) proves the finite construction for all $`n\ge r\ge2`$ and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/turan-augmented-pentagon/FORMALIZATION.md). Run `python3 -I -B results/turan-augmented-pentagon/verify_checksum.py` with Python 3.12 and its standard library. This checks the effect of inserting a vertex, separation between bins, exact averages for small uniformities and bipartiteness of links in finite examples. The [written proof](../results/turan-augmented-pentagon/PROOF.md) is independent of these checks. See the [source comparison and self-audit](../results/turan-augmented-pentagon/REVIEW.md).
+The Lean module [`TuranAugmentedPentagonDensity.lean`](../lean/Conjectures/TuranAugmentedPentagonDensity.lean) proves the two density bounds. The Lean module [`TuranAugmentedPentagon.lean`](../lean/Conjectures/TuranAugmentedPentagon.lean) proves the finite construction for all $`n\ge r\ge2`$. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/turan-augmented-pentagon/FORMALIZATION.md). Run `python3 -I -B results/turan-augmented-pentagon/verify_checksum.py` with Python 3.12 and its standard library. This checks the effect of inserting a vertex, separation between bins, exact averages for small uniformities and bipartiteness of links in finite examples. The [written proof](../results/turan-augmented-pentagon/PROOF.md) is independent of these checks. See the [source comparison and self-audit](../results/turan-augmented-pentagon/REVIEW.md).
 
 ## Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions
 
@@ -717,7 +717,7 @@ Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the 
 
 ## Weetman’s finiteness conjecture
 
-Run `python3 results/weetman-locally-strongly-regular/check.py` from the repository root. The check uses rational arithmetic for the neighborhood estimates and an alternative polynomial calculation for the final contradiction. The [written proof](../results/weetman-locally-strongly-regular/PROOF.md) supplies the counting and spectral arguments. The [self-audit](../results/weetman-locally-strongly-regular/REVIEW.md) gives the sources and the exact limits of the check.
+The Lean module [`WeetmanLocalFinite.lean`](../lean/Conjectures/WeetmanLocalFinite.lean) and its submodules prove the case $`\mu=1`$ and two ranges with $`\mu\ge2`$. See the [formalization scope](../results/weetman-locally-strongly-regular/FORMALIZATION.md). Run `python3 results/weetman-locally-strongly-regular/check.py` from the repository root. The check uses rational arithmetic for the neighborhood estimates and an alternative polynomial calculation for the final contradiction. The [written proof](../results/weetman-locally-strongly-regular/PROOF.md) supplies the counting and spectral arguments. The [self-audit](../results/weetman-locally-strongly-regular/REVIEW.md) gives the sources and the exact limits of the check.
 
 ## Van Doorn–Liu–Tang’s eventual uniqueness question
 
@@ -1000,7 +1000,7 @@ For the [diameter-three supplement](../results/moore-fixed-radius/diameter-three
 
 ## Erdős’s square-modulus density question
 
-The Lean module [`Erdos676SquareDensity.lean`](../lean/Conjectures/Erdos676SquareDensity.lean) proves the density criterion and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-676-square-density/FORMALIZATION.md). Run `python3 results/erdos-676-square-density/check.py` for the finite checks of the pair counts, compatible residues, progression bound and truncation losses. The [proof](../results/erdos-676-square-density/proof.md) is analytic and uses no computation. The [audit](../results/erdos-676-square-density/audit.md) records the endpoints and the limits of these checks.
+The Lean module [`Erdos676Concentration.lean`](../lean/Conjectures/Erdos676Concentration.lean) proves the uniform concentration estimate and both corollaries. The Lean module [`Erdos676SquareDensity.lean`](../lean/Conjectures/Erdos676SquareDensity.lean) proves the density criterion and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-676-square-density/FORMALIZATION.md). Run `python3 results/erdos-676-square-density/check.py` for the finite checks of the pair counts, compatible residues, progression bound and truncation losses. The [proof](../results/erdos-676-square-density/proof.md) is analytic and uses no computation. The [audit](../results/erdos-676-square-density/audit.md) records the endpoints and the limits of these checks.
 
 ## Erdős’s jump problem for triples
 
@@ -1083,7 +1083,7 @@ Run `python3 -B results/bermond-bollobas-cages/check.py` for exact prime and exp
 
 ## Binary Sidon spaces and cyclic orbit codes at half dimension
 
-The Lean module [`BinarySidonSpaces.lean`](../lean/Conjectures/BinarySidonSpaces.lean) proves the nonexistence theorem for every $`k\ge4`$ and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/binary-sidon-spaces/FORMALIZATION.md). Run `python3 -B results/binary-sidon-spaces/check.py` with assertions enabled. The standard-library script expands the ten-row determinant over the binary field with independent coefficients. It checks the extreme terms, the power-sum and translation supports for dimensions 4 through 14, and the positive examples in dimensions two and three. The [proof](../results/binary-sidon-spaces/PROOF.md) handles arbitrary dimensions without a computer search. See the [source and review record](../results/binary-sidon-spaces/REVIEW.md).
+The Lean module [`BinarySidonCyclicCodes.lean`](../lean/Conjectures/BinarySidonCyclicCodes.lean) proves the results on cyclic orbit codes. The Lean module [`BinarySidonSpaces.lean`](../lean/Conjectures/BinarySidonSpaces.lean) proves the nonexistence theorem for every $`k\ge4`$. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/binary-sidon-spaces/FORMALIZATION.md). Run `python3 -B results/binary-sidon-spaces/check.py` with assertions enabled. The standard-library script expands the ten-row determinant over the binary field with independent coefficients. It checks the extreme terms, the power-sum and translation supports for dimensions 4 through 14, and the positive examples in dimensions two and three. The [proof](../results/binary-sidon-spaces/PROOF.md) handles arbitrary dimensions without a computer search. See the [source and review record](../results/binary-sidon-spaces/REVIEW.md).
 
 ## Carlet’s linear structure question for APN maps
 
@@ -1206,11 +1206,11 @@ Run `python3 results/hhp-gap-monotonicity/verify.py` for the digit and label che
 
 ## Erdős’s reciprocal growth question for consecutive sums
 
-The Lean module [`ErdosConsecutiveReciprocalGrowth.lean`](../lean/Conjectures/ErdosConsecutiveReciprocalGrowth.lean) proves the theorem from a weakened form of Ford’s estimate as an explicit hypothesis and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md). Run `python3 results/erdos-consecutive-reciprocal-growth/check_reciprocal_growth.py` to check the symmetric repairs, their effect on consecutive sums and small admissible extensions. The [proof](../results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) establishes the infinite construction without computation. See the [scope and prior work](../results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md).
+The Lean module [`ErdosReciprocalGrowthDivisorBound.lean`](../lean/Conjectures/ErdosReciprocalGrowthDivisorBound.lean) proves the divisor estimate that the construction needs and the unconditional theorem. The Lean module [`ErdosConsecutiveReciprocalGrowth.lean`](../lean/Conjectures/ErdosConsecutiveReciprocalGrowth.lean) proves the construction. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md). Run `python3 results/erdos-consecutive-reciprocal-growth/check_reciprocal_growth.py` to check the symmetric repairs, their effect on consecutive sums and small admissible extensions. The [proof](../results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) establishes the infinite construction without computation. See the [scope and prior work](../results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md).
 
 ## Lê–Qiu’s order ratio for cyclic groups
 
-The Lean module [`LeQiuOrderRatio.lean`](../lean/Conjectures/LeQiuOrderRatio.lean) proves the lower bound unconditionally and the asymptotic from Kneser’s theorem, an explicit hypothesis, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/le-qiu-order-ratio/FORMALIZATION.md). Run `python3 results/le-qiu-order-ratio/verify.py` using only the standard library. The [asymptotic proof](../results/le-qiu-order-ratio/PROOF.md) is analytic. The stronger all-orders result uses a separate finite check below 4,096, including 2,980 triples for possible ties. See the [source and verification record](../results/le-qiu-order-ratio/REVIEW.md).
+The Lean module [`LeQiuExactRatio.lean`](../lean/Conjectures/LeQiuExactRatio.lean) proves the whole theorem, including the finite range, with no assumed hypothesis. The Lean module [`LeQiuOrderRatio.lean`](../lean/Conjectures/LeQiuOrderRatio.lean) proves the lower bound unconditionally and the asymptotic from Kneser’s theorem, an explicit hypothesis there. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/le-qiu-order-ratio/FORMALIZATION.md). Run `python3 results/le-qiu-order-ratio/verify.py` using only the standard library. The [asymptotic proof](../results/le-qiu-order-ratio/PROOF.md) is analytic. The stronger all-orders result uses a separate finite check below 4,096, including 2,980 triples for possible ties. See the [source and verification record](../results/le-qiu-order-ratio/REVIEW.md).
 
 ## Shiu’s harmonic denominator counting conjecture
 
@@ -2024,7 +2024,7 @@ Run `python3 results/komjath-property-b/verify_core_repair.py` to check each leg
 
 ## Mean independent-set size at given average degree
 
-The Lean module [`BuysOccupancyLambert.lean`](../lean/Conjectures/BuysOccupancyLambert.lean) proves the pointwise theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md). Run `python3 results/buys-van-den-heuvel-kang-occupancy/verify.py` from the repository root. It enumerates 443 triangle-free graphs at four fugacities and checks the score covariances and conditional star probabilities exactly. The variance and free-energy bounds are also checked numerically. For the [pointwise proof](../results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md), run `python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py` to replay the exact rational certificate and the finite-graph checks. The asymptotic conclusion also follows from the [written proof](../results/buys-van-den-heuvel-kang-occupancy/PROOF.md). [Review](../results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)
+The Lean module [`BuysOccupancyAsymptotic.lean`](../lean/Conjectures/BuysOccupancyAsymptotic.lean) proves the asymptotic Conjecture 12. The Lean module [`BuysOccupancyLambert.lean`](../lean/Conjectures/BuysOccupancyLambert.lean) proves the pointwise theorem. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md). Run `python3 results/buys-van-den-heuvel-kang-occupancy/verify.py` from the repository root. It enumerates 443 triangle-free graphs at four fugacities and checks the score covariances and conditional star probabilities exactly. The variance and free-energy bounds are also checked numerically. For the [pointwise proof](../results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md), run `python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py` to replay the exact rational certificate and the finite-graph checks. The asymptotic conclusion also follows from the [written proof](../results/buys-van-den-heuvel-kang-occupancy/PROOF.md). [Review](../results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)
 
 ## Balan–Jiang factorization constant
 
@@ -2061,7 +2061,7 @@ The Lean module [`EGHRepeatedPairPartition.lean`](../lean/Conjectures/EGHRepeate
 
 ## Erdős–Galvin–Hajnal’s four-configuration avoidance problem
 
-Read the [CH proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/CH-WITNESS.md), the [one-Cohen proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/ONE-COHEN.md) and the [independent review](../results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-four-configuration-avoidance/check_path_selection.py` to check, on every ordered system of up to seven vertices, that the base and top selection rules with unique paths exclude all four configurations (2,268 systems), plus 5,000 seeded record-selection tests. `check_amalgamation.py` checks free unions and marked-triple extensions on small supports, and `check_sealed_projections.py` checks the projection union used in the Cohen-product note. None of them tests a stationary-set, forcing or transfinite step.
+The Lean module [`EGHFourConfiguration.lean`](../lean/Conjectures/EGHFourConfiguration.lean) proves the ZFC theorem behind the CH witness and the reduction of the negative side to a rainbow partition principle. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-four-configuration-avoidance/FORMALIZATION.md). Read the [CH proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/CH-WITNESS.md), the [one-Cohen proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/ONE-COHEN.md) and the [independent review](../results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-four-configuration-avoidance/check_path_selection.py` to check, on every ordered system of up to seven vertices, that the base and top selection rules with unique paths exclude all four configurations (2,268 systems), plus 5,000 seeded record-selection tests. `check_amalgamation.py` checks free unions and marked-triple extensions on small supports, and `check_sealed_projections.py` checks the projection union used in the Cohen-product note. None of them tests a stationary-set, forcing or transfinite step.
 
 ## Erdős–Galvin–Hajnal’s link-path partition problem
 
@@ -2171,7 +2171,7 @@ The Lean module [`JeffriesDiceTournaments.lean`](../lean/Conjectures/JeffriesDic
 
 ## Jeffries’s hypertournament conjecture
 
-The Lean module [`JeffriesHypertournaments.lean`](../lean/Conjectures/JeffriesHypertournaments.lean) proves Conjecture 6.27 and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-hypertournaments/FORMALIZATION.md). Run `python3 results/jeffries-hypertournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-hypertournaments/verify.py) counts all pair and triple wins on four dice and checks isolated transfers in groups through size five. The [general proof](../results/jeffries-hypertournaments/proof.md) is independent of the code. See the [verification record](../results/jeffries-hypertournaments/review.md) for the exact instances and limitations.
+The Lean module [`JeffriesHypertournamentsPolynomial.lean`](../lean/Conjectures/JeffriesHypertournamentsPolynomial.lean) proves the polynomial face bound. The Lean module [`JeffriesHypertournaments.lean`](../lean/Conjectures/JeffriesHypertournaments.lean) proves Conjecture 6.27. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-hypertournaments/FORMALIZATION.md). Run `python3 results/jeffries-hypertournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-hypertournaments/verify.py) counts all pair and triple wins on four dice and checks isolated transfers in groups through size five. The [general proof](../results/jeffries-hypertournaments/proof.md) is independent of the code. See the [verification record](../results/jeffries-hypertournaments/review.md) for the exact instances and limitations.
 
 ## Finite planar subtraction games
 
@@ -2261,7 +2261,7 @@ Run `python3 -I -O -B results/erdos-634-double-angle/verify.py` at the repositor
 
 ## Cosimple zonotope containment
 
-The Lean module [`CosimpleZonotopeContainment.lean`](../lean/Conjectures/CosimpleZonotopeContainment.lean) proves the 36-dimensional counterexample and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cosimple-zonotope-containment/FORMALIZATION.md). Read the [width and grouping proof](../results/cosimple-zonotope-containment/PROOF.md). Run `python3 -I -O -B results/cosimple-zonotope-containment/check.py` with standard Python to cross-check the grid of half-sides 3 and 5. The [audit](../results/cosimple-zonotope-containment/AUDIT.md) explains the 530 triples, the coverage of all 76 signed points and the exclusion of primitive differences with at most two ordered representations. The proof for arbitrary generator excess is independent of computation.
+The Lean module [`CosimpleZonotopeFamily.lean`](../lean/Conjectures/CosimpleZonotopeFamily.lean) proves the general statement for every generator excess at least two. The Lean module [`CosimpleZonotopeContainment.lean`](../lean/Conjectures/CosimpleZonotopeContainment.lean) proves the 36-dimensional counterexample. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cosimple-zonotope-containment/FORMALIZATION.md). Read the [width and grouping proof](../results/cosimple-zonotope-containment/PROOF.md). Run `python3 -I -O -B results/cosimple-zonotope-containment/check.py` with standard Python to cross-check the grid of half-sides 3 and 5. The [audit](../results/cosimple-zonotope-containment/AUDIT.md) explains the 530 triples, the coverage of all 76 signed points and the exclusion of primitive differences with at most two ordered representations. The proof for arbitrary generator excess is independent of computation.
 
 ## Circular windows in convex tilings
 
@@ -2299,7 +2299,7 @@ The Lean module [`MobileGPComplexity.lean`](../lean/Conjectures/MobileGPComplexi
 
 ## Second adjacency eigenvalues and Seidel spread
 
-The Lean module [`AbreuBrondaniAdjacencyNG.lean`](../lean/Conjectures/AbreuBrondaniAdjacencyNG.lean) proves the conjectured bound and the sharp Seidel spread bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md). Run `python3 results/abreu-brondani-adjacency-nordhaus-gaddum/verify.py`. It checks all 1,098 labeled graphs of orders two through five, all 1,022 threshold creation words through order ten and the 256 switching sign choices of the order-eight extremal Seidel matrix. Characteristic polynomials and rational root counts certify the comparisons. [Proof](../results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Independent review](../results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md)
+The Lean module [`AbreuBrondaniEqualityCase.lean`](../lean/Conjectures/AbreuBrondaniEqualityCase.lean) proves the characterization of equality. The Lean module [`AbreuBrondaniAdjacencyNG.lean`](../lean/Conjectures/AbreuBrondaniAdjacencyNG.lean) proves the conjectured bound and the sharp Seidel spread bound. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md). Run `python3 results/abreu-brondani-adjacency-nordhaus-gaddum/verify.py`. It checks all 1,098 labeled graphs of orders two through five, all 1,022 threshold creation words through order ten and the 256 switching sign choices of the order-eight extremal Seidel matrix. Characteristic polynomials and rational root counts certify the comparisons. [Proof](../results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Independent review](../results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md)
 
 ## Normalized Nordhaus–Gaddum upper gap
 
@@ -2448,7 +2448,7 @@ Run `python3 results/erdos-611-clique-transversals/check.py`, `python3 results/e
 
 ## Alexandersson’s graphical dist conjecture
 
-Run `python3 results/alexandersson-graphical-dist/check.py` and `python3 results/alexandersson-graphical-dist/check_unions.py`. Subset inversion and direct vertex insertion yield identical coefficients. Both verifiers also compare with literal enumeration on small ordered graphs. [Exact counting proof](../results/alexandersson-graphical-dist/proof.md) · [Independent review](../results/alexandersson-graphical-dist/review.md). Lean verifies the 71-vertex graph and its 310 edges, the triangle insertion law, exactly two nonreal roots of the computed coefficient polynomial, and every limiting root for each positive even order. The full orientation-count identity and convergence to the graph family remain in the written proof. [Formal scope and receipt](../results/alexandersson-graphical-dist/FORMALIZATION.md).
+The Lean proof is in [`GraphicalDistFamily.lean`](../lean/Conjectures/GraphicalDistFamily.lean) and the modules it imports. Run `python3 results/alexandersson-graphical-dist/check.py` and `python3 results/alexandersson-graphical-dist/check_unions.py`. Subset inversion and direct vertex insertion yield identical coefficients. Both verifiers also compare with literal enumeration on small ordered graphs. [Exact counting proof](../results/alexandersson-graphical-dist/proof.md) · [Independent review](../results/alexandersson-graphical-dist/review.md). Lean proves both counterexamples with no assumed theorem: connected chordal graphs of width two with at least $`r`$ distinct nonreal zeros for every even $`r\ge2`$, and the 71-vertex graph with its full orientation count. [Formal scope](../results/alexandersson-graphical-dist/FORMALIZATION.md).
 
 ## Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture
 
@@ -2602,7 +2602,7 @@ For every integer maximum degree from eight, Lean constructs a finite simple gra
 
 ## Bell–Skandera conjecture
 
-Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
+The Lean module [`BellSkandera.lean`](../lean/Conjectures/BellSkandera.lean) and its submodules prove the theorem in every degree. See the [formalization scope](../results/bell-skandera/FORMALIZATION.md). Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
 
 ## Alexandersson’s border-strip conjecture
 
@@ -2644,7 +2644,7 @@ Run `python3 results/erdos-361-critical/check.py` from the repository root to ch
 
 ## Martins’s sharp counting question for minimal covering systems
 
-The Lean module [`Erdos1188CoveringSystems.lean`](../lean/Conjectures/Erdos1188CoveringSystems.lean) proves the lower bounds unconditionally and the limits from Martins’s upper bounds as a hypothesis; it is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1188-covering-systems/FORMALIZATION.md). Run `python3 -I -B results/erdos-1188-covering-systems/check.py` with assertions enabled. This checks the two-group construction by exact congruences, including all 512 individual assignments and 81 private integers after minimization. The [self-audit](../results/erdos-1188-covering-systems/audit.md) describes the finite scope and separately checks the limiting argument. There has been no independent review or Lean verification.
+The Lean module [`Erdos1188MartinsUpperBound.lean`](../lean/Conjectures/Erdos1188MartinsUpperBound.lean) proves Martins’s upper bounds and both limits. The Lean module [`Erdos1188CoveringSystems.lean`](../lean/Conjectures/Erdos1188CoveringSystems.lean) proves the lower bounds. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1188-covering-systems/FORMALIZATION.md). Run `python3 -I -B results/erdos-1188-covering-systems/check.py` with assertions enabled. This checks the two-group construction by exact congruences, including all 512 individual assignments and 81 private integers after minimization. The [self-audit](../results/erdos-1188-covering-systems/audit.md) describes the finite scope and separately checks the limiting argument. There has been no independent review.
 
 ## Klotz’s logarithmic density question for one linear equation
 
@@ -2769,7 +2769,7 @@ The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab
 
 ## Ferreira–Simon’s diagonal Mittag–Leffler conjecture
 
-The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ferreira-simon-diagonal/verification/receipt.json) records the strict build, all-owned axiom audit, and stock-kernel replay of the one-module closure of `Conjectures.FerreiraSimonDiagonal`. The checked scope is partial. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
+The Lean module [`FerreiraSimonPollard.lean`](../lean/Conjectures/FerreiraSimonPollard.lean) proves Pollard’s formula and the complete conjecture. The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ferreira-simon-diagonal/verification/receipt.json) records the strict build, all-owned axiom audit, and stock-kernel replay of the one-module closure of `Conjectures.FerreiraSimonDiagonal`. That module alone is partial. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
 
 ## Revised Tan–Zhou conjecture
 
@@ -2800,7 +2800,7 @@ The unchanged original proof and two extension modules passed pinned strict Lean
 
 ## Ćurgus–Mascioni’s Fréchet root-matching extremizer question
 
-[Scoped checks](../results/curgus-mascioni-frechet/FORMALIZATION.md) for the nonuniqueness counterexample passed: pinned strict compilation, all-owned transitive axiom audit and stock kernel replay. Aggregate CI is separate.
+The Lean module [`CurgusMascioniExtremizer.lean`](../lean/Conjectures/CurgusMascioniExtremizer.lean) proves all four parts of the answer. [Scoped checks](../results/curgus-mascioni-frechet/FORMALIZATION.md) for the nonuniqueness counterexample passed: pinned strict compilation, all-owned transitive axiom audit and stock kernel replay. Aggregate CI is separate.
 
 ## Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 
@@ -2825,7 +2825,7 @@ The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab
 
 ## Arista–Rivero's uniqueness conjecture
 
-The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check the normalization, change variables in the renewal equation and integrate against an exponential density. The same factor from the Jacobian must occur in the conditional integral and the exponent of the survival weight. The [self-check](../results/arista-rivero-uniqueness/audit.md) covers infinite means and a deterministic process with a point-mass law.
+The Lean module [`AristaRiveroUniqueness.lean`](../lean/Conjectures/AristaRiveroUniqueness.lean) proves the uniqueness theorem and the stability estimate. See the [formalization scope](../results/arista-rivero-uniqueness/FORMALIZATION.md). The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check the normalization, change variables in the renewal equation and integrate against an exponential density. The same factor from the Jacobian must occur in the conditional integral and the exponent of the survival weight. The [self-check](../results/arista-rivero-uniqueness/audit.md) covers infinite means and a deterministic process with a point-mass law.
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 
@@ -3191,7 +3191,7 @@ For the [bounded-defect shore theorem](../results/erdos-gyarfas-abelian-covers/B
 The [Dospolova–Germanskov–Zaporozhets disproof](../results/dospolova-germanskov-zaporozhets/PROOF.md) is analytic throughout. The strict Gaussian-range argument applies to every nontrivial Gaussian-bounded compact, including bounded discontinuous processes; Vitale's published normalized intrinsic-volume limit excludes every sequence c^k/k! with positive c. Three [independent reviews](../results/dospolova-germanskov-zaporozhets/ROOT_REVIEW.md) check the separability argument, strictness and normalization. The source audit credits Vitale and Long, and actual image inspection resolved an OCR ambiguity in an earlier inequality. There is no numerical verifier or new workflow step for this proof.
 
 
-The [Ferreira–Simon stochastic-order proof](../results/ferreira-simon-stochastic/PROOF.md) and [diagonal Mittag–Leffler proof](../results/ferreira-simon-diagonal/PROOF.md) establish their full real-parameter statements by integral identities and pointwise comparisons. Neither depends on numerical tests, finite enumeration or computer algebra. Their separate [stochastic audit](../results/ferreira-simon-stochastic/AUDIT.md) and [diagonal audit](../results/ferreira-simon-diagonal/AUDIT.md) reconstruct the argument and check normalization, domains, strictness and convergence. The diagonal result now has a separate partial Lean verification; the stochastic-order argument is still presented as a written proof. Source and priority review are documented separately in each package.
+The [Ferreira–Simon stochastic-order proof](../results/ferreira-simon-stochastic/PROOF.md) and [diagonal Mittag–Leffler proof](../results/ferreira-simon-diagonal/PROOF.md) establish their full real-parameter statements by integral identities and pointwise comparisons. Neither depends on numerical tests, finite enumeration or computer algebra. Their separate [stochastic audit](../results/ferreira-simon-stochastic/AUDIT.md) and [diagonal audit](../results/ferreira-simon-diagonal/AUDIT.md) reconstruct the argument and check normalization, domains, strictness and convergence. The diagonal result now has a complete Lean verification; the stochastic-order argument is still presented as a written proof. Source and priority review are documented separately in each package.
 
 For [stretched rails](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py`. The replay checks expanded physical edges, exact lengths and the signed parity distinction; it is not a premise of the proof.
 
@@ -3251,7 +3251,7 @@ Run `python3 results/pantone-bona-second-smallest-terminal/verify.py` for exact 
 
 ## Bétermin FCC/BCC cold spots
 
-The [all-scale proof](../results/betermin-fcc-bcc-cold-spots/PROOF.md) uses parity projection, Jacobi products and a strict concavity argument. The proof does not depend on numerical testing. Run `python3 results/betermin-fcc-bcc-cold-spots/verify.py` for finite Gaussian comparisons and exact rational distance checks, including the corrected BCC representative.
+The Lean module [`BeterminColdSpots.lean`](../lean/Conjectures/BeterminColdSpots.lean) proves the cold-spot theorem for the checkerboard lattices and their duals in every dimension at least three. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/betermin-fcc-bcc-cold-spots/FORMALIZATION.md). The [all-scale proof](../results/betermin-fcc-bcc-cold-spots/PROOF.md) uses parity projection, Jacobi products and a strict concavity argument. The proof does not depend on numerical testing. Run `python3 results/betermin-fcc-bcc-cold-spots/verify.py` for finite Gaussian comparisons and exact rational distance checks, including the corrected BCC representative.
 
 ## Coulangeon–Lazzarini two-shell refutation
 
@@ -3261,9 +3261,9 @@ The [analytic proof](../results/coulangeon-lazzarini-two-shells/PROOF.md) uses p
 
 The [Brown–Mol disproof](../results/brown-mol/PROOF.md) establishes an infinite tree counterfamily by an analytic local zero argument. Its checker verifies exact polynomial identities, independently enumerates the connected vertex sets of three small trees, and proves a separate Rouché certificate for a 1001-vertex example. The original infinite-family conclusion is analytic. Its [sharp threshold supplement](../results/brown-mol/THRESHOLD.md) uses an argument-principle proof and exact Bernstein bounds on 100 closed cells.
 
-The [Kovalev disproof](../results/kovalev-hardy-duality/PROOF.md) uses a supporting functional and analytic expectation bounds for every matrix order in its counterfamily. Its two independently written checkers verify the fixed rational comparisons in the proof, including the positive gap above the conjectured constant. They do not approximate Gaussian integrals or perform a finite-dimensional matrix search.
+The Lean module [`KovalevHardyDuality.lean`](../lean/Conjectures/KovalevHardyDuality.lean) proves the disproof of Kovalev’s Conjecture 6.1 in every matrix order at least 500001. The development is part of the `scripts/verify_lean.sh` package gate. The [Kovalev disproof](../results/kovalev-hardy-duality/PROOF.md) uses a supporting functional and analytic expectation bounds for every matrix order in its counterfamily. Its two independently written checkers verify the fixed rational comparisons in the proof, including the positive gap above the conjectured constant. They do not approximate Gaussian integrals or perform a finite-dimensional matrix search.
 
-Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Lean scope and receipt](../results/kovalev-hardy-duality/FORMALIZATION.md).
+Lean proves the violation in every matrix order at least 500001, for the norms of the source and with no assumed theorem. [Lean scope](../results/kovalev-hardy-duality/FORMALIZATION.md).
 
 ```bash
 python3 results/brown-mol/check.py
@@ -3368,7 +3368,7 @@ The Lean module [`SimonTricomiWronskian.lean`](../lean/Conjectures/SimonTricomiW
 python3 results/simon-tricomi-wronskian/check_identity.py
 ```
 
-The [Ferreira–Simon beta-prime proof](../results/ferreira-simon-beta-prime/PROOF.md) is a complete analytic Mellin-transform argument for the full parameter range. Its [two](../results/ferreira-simon-beta-prime/ALGEBRA_REVIEW.md) [independent reviews](../results/ferreira-simon-beta-prime/ROOT_REVIEW.md) check the normalization, domains, positive-series interchanges, and uniqueness step. The standard-library script checks 18 exact identities in formal parameters; these are supplementary algebra checks, not a finite-parameter proof.
+The Lean module [`FerreiraSimonBetaPrime.lean`](../lean/Conjectures/FerreiraSimonBetaPrime.lean) proves the whole theorem by a different route. [Lean scope](../results/ferreira-simon-beta-prime/FORMALIZATION.md). The [Ferreira–Simon beta-prime proof](../results/ferreira-simon-beta-prime/PROOF.md) is a complete analytic Mellin-transform argument for the full parameter range. Its [two](../results/ferreira-simon-beta-prime/ALGEBRA_REVIEW.md) [independent reviews](../results/ferreira-simon-beta-prime/ROOT_REVIEW.md) check the normalization, domains, positive-series interchanges, and uniqueness step. The standard-library script checks 18 exact identities in formal parameters; these are supplementary algebra checks, not a finite-parameter proof.
 
 ```bash
 python3 results/ferreira-simon-beta-prime/verify.py
@@ -3405,7 +3405,7 @@ The [López Pouso–Segura checker](../results/lopez-pouso-segura-bessel/verify.
 python3 results/lopez-pouso-segura-bessel/verify.py
 ```
 
-The [McCrea checker](../results/mccrea-single-crossover/verify.py) independently enumerates profile words and checks both generating-function rewrites and mean values. It uses only the Python standard library; the full parameter claim is proved in the accompanying note.
+The Lean module [`McCreaSingleCrossover.lean`](../lean/Conjectures/McCreaSingleCrossover.lean) proves McCrea’s Conjecture 9.2 for every modulus at least three. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mccrea-single-crossover/FORMALIZATION.md). The [McCrea checker](../results/mccrea-single-crossover/verify.py) independently enumerates profile words and checks both generating-function rewrites and mean values. It uses only the Python standard library; the full parameter claim is proved in the accompanying note.
 
 ```bash
 python3 results/mccrea-single-crossover/verify.py
@@ -3574,7 +3574,7 @@ Run `python3 results/pula-song-wanless/verify.py` with assertions enabled and Sy
 
 ## Mazák–Zrubák complete graphs minus an edge
 
-Run `python3 results/circular-index-complete-minus-edge/verify.py` with assertions enabled. The standard-library script enumerates the 2160 proper 5-edge-colourings of `K_5-e`, checks Lemmas 2, 3, 4 and 5(1) on the 180 with acyclic digraph, and shows that no edge ordering with the properties of Lemma 3 exists for `d=6`. The optional `verify_sat.py` and `review/sat_levels.py` check `d=6` directly from the definition, need `python-sat`, and are not run by CI; the other `review/` scripts are the referee pass's independent checks. The [written proof](../results/circular-index-complete-minus-edge/PROOF.md) covers every even `d >= 6`; no script completed `d=8`. The [scoped Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/receipt.json) covers Steps 1–3. The [Step 4 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/step-four/receipt.json) covers actual run rigidity. The [paired-column receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/paired-columns/receipt.json) checks the first two Step 5 assertions. The [occurrence-interval receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/actual-table/receipt.json) checks the third. The final equality remains outside the Lean scope.
+The [Lean formalization](../results/circular-index-complete-minus-edge/FORMALIZATION.md) proves the conjecture in full. Run `python3 results/circular-index-complete-minus-edge/verify.py` with assertions enabled. The standard-library script enumerates the 2160 proper 5-edge-colourings of `K_5-e`, checks Lemmas 2, 3, 4 and 5(1) on the 180 with acyclic digraph, and shows that no edge ordering with the properties of Lemma 3 exists for `d=6`. The optional `verify_sat.py` and `review/sat_levels.py` check `d=6` directly from the definition, need `python-sat`, and are not run by CI; the other `review/` scripts are the referee pass's independent checks. The [written proof](../results/circular-index-complete-minus-edge/PROOF.md) covers every even `d >= 6`; no script completed `d=8`. The [scoped Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/receipt.json) covers Steps 1–3. The [Step 4 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/step-four/receipt.json) covers actual run rigidity. The [paired-column receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/paired-columns/receipt.json) checks the first two Step 5 assertions. The [occurrence-interval receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/actual-table/receipt.json) checks the third. The final module [`CircularCompleteMinusEdgeIndex.lean`](../lean/Conjectures/CircularCompleteMinusEdgeIndex.lean) proves Steps 6–8 and the equality. The receipts do not cover it.
 
 ## Circular chromatic index of complete graphs minus a few edges
 
@@ -3736,7 +3736,7 @@ The two `results/bernardi-morales-delta/` verifiers use only the Python standard
 
 `results/sonntag-teichert/verify.py` enumerates the minimal dominating sets of every labelled tournament through order six and every labelled oriented graph through order five. It also checks the two-star construction. The [proof](../results/sonntag-teichert/PROOF.md) covers every order.
 
-`results/hornak-wozniak/verify.py` compares the five arithmetic tests against direct allocation of prescribed parts on small trees and checks the local transfer lemma by enumerating allocations. The [written proof](../results/hornak-wozniak/PROOF.md) covers both conjectures. The optional [symbolic check](../results/hornak-wozniak/verify_symbolic.py) uses `z3-solver` for the local endpoint implications.
+The Lean module [`HornakWozniakAVD.lean`](../lean/Conjectures/HornakWozniakAVD.lean) proves both conjectures of Horňák and Woźniak and the existence theorem. See the [formalization scope](../results/hornak-wozniak/FORMALIZATION.md). `results/hornak-wozniak/verify.py` compares the five arithmetic tests against direct allocation of prescribed parts on small trees and checks the local transfer lemma by enumerating allocations. The [written proof](../results/hornak-wozniak/PROOF.md) covers both conjectures. The optional [symbolic check](../results/hornak-wozniak/verify_symbolic.py) uses `z3-solver` for the local endpoint implications.
 
 `results/erdos-granville-pomerance-spiro/verify.py` checks finite instances of the quadratic-root bounds, the bilinear congruence lift and local sieve counts, and the cofactor identities in the [written partial result](../results/erdos-granville-pomerance-spiro/). The asymptotic statements use the analytic proofs.
 
@@ -3962,9 +3962,9 @@ The two polynomial pseudo-remainders must both report exact zero. The program bo
 
 ## Dukes revstack interlacing exact bridge
 
-Run `python3 results/dukes-revstack/check.py` from the repository root. Exact rational sign isolation establishes all transitions 3→4 through 127→128. The [analytic proof](../results/dukes-revstack/PROOF.md) proves all later transitions.
+The Lean module [`DukesRevstackAllOrders.lean`](../lean/Conjectures/DukesRevstackAllOrders.lean) proves Dukes’s Conjecture 5.6 for every order from three on. The development is part of the `scripts/verify_lean.sh` package gate. Run `python3 results/dukes-revstack/check.py` from the repository root. Exact rational sign isolation establishes all transitions 3→4 through 127→128. The [analytic proof](../results/dukes-revstack/PROOF.md) proves all later transitions.
 
-Lean proves the enumeration for all orders from three on and the 125 consecutive strict interlacings from 3→4 through 127→128. The uniform analytic estimate for larger orders remains in the written proof. [Lean verification](../results/dukes-revstack/FORMALIZATION.md).
+Lean proves strict interlacing for every order from three on, with no assumed theorem. Exact finite checks cover the transitions through 127→128 and an analytic estimate covers the later ones. [Lean verification](../results/dukes-revstack/FORMALIZATION.md).
 
 ## Chow type-D Eulerian exact bridge
 
@@ -3990,13 +3990,17 @@ Run `python3 results/defant-engen-miller-lassalle/interval_check.py` to verify t
 
 Run `python3 results/hkm-ehrhart/check_sturm.py` and `python3 results/hkm-ehrhart/check_interlace.py` to reproduce the two exact complete-multipartite counterexamples. The [proof](../results/hkm-ehrhart/STURM-CERTIFICATE.md) and [interlacing supplement](../results/hkm-ehrhart/INTERLACING-CL.md) give the mathematical derivation.
 
+## Sagan–Swanson conjecture
+
+The Lean module [`SaganSwansonNormality.lean`](../lean/Conjectures/SaganSwansonNormality.lean) proves the [asymptotic normality theorem](../results/sagan-swanson-normality/PROOF.md) for all four families. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sagan-swanson-normality/FORMALIZATION.md). Run `python3 results/sagan-swanson-normality/verify_model.py` for separate exact checks of the conditional models.
+
 ## Sagan–Wilson’s plactic centralizer conjecture
 
 The Lean module [`SaganWilsonPlacticStability.lean`](../lean/Conjectures/SaganWilsonPlacticStability.lean) proves both clauses of the [stability theorem](../results/sagan-wilson-plactic/PROOF.md). The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sagan-wilson-plactic/FORMALIZATION.md). Run `python3 results/sagan-wilson-plactic/check.py` for separate finite diagnostics.
 
 ## Sagan–Wilson coefficient mode certificate
 
-Run `python3 results/sagan-wilson-plactic-mode/check.py` to verify the exact length-ten witness. The [proof](../results/sagan-wilson-plactic-mode/PROOF.md) also gives the general asymptotic position independently of the finite check. The [Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sagan-wilson-plactic-mode/verification/receipt.json) records strict compilation, the complete axiom audit and stock-kernel replay. Run `python3 results/sagan-wilson-plactic-mode/check_tableaux.py` for the direct insertion comparison.
+The Lean module [`SaganWilsonPlacticModeLimit.lean`](../lean/Conjectures/SaganWilsonPlacticModeLimit.lean) proves the asymptotic mode theorem. [Lean scope](../results/sagan-wilson-plactic-mode/FORMALIZATION.md). The receipt linked below covers only the counterexample at length ten. Run `python3 results/sagan-wilson-plactic-mode/check.py` to verify the exact length-ten witness. The [proof](../results/sagan-wilson-plactic-mode/PROOF.md) also gives the general asymptotic position independently of the finite check. The [Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sagan-wilson-plactic-mode/verification/receipt.json) records strict compilation, the complete axiom audit and stock-kernel replay. Run `python3 results/sagan-wilson-plactic-mode/check_tableaux.py` for the direct insertion comparison.
 
 ## Bicyclic facets and complete-graph specialization
 

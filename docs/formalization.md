@@ -52,11 +52,11 @@ Complete for Conjectures 3.2 and 3.3 of Cioba–Savvas (2015). Over arbitrary fi
 
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
-Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. The asymptotic mode theorem remains in the written proof. [Formalization and receipt](../results/sagan-wilson-plactic-mode/FORMALIZATION.md).
+Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. Lean also proves that every mode of both rows divided by the length tends to 1/(2 log 2), with no assumed theorem, so the conjecture fails for all sufficiently large lengths. [Formalization and receipt](../results/sagan-wilson-plactic-mode/FORMALIZATION.md).
 
 ## Alexandersson’s graphical dist conjecture
 
-Lean verifies the 71-vertex graph and its 310 edges, the triangle insertion law, exactly two nonreal roots of the computed coefficient polynomial, and every limiting root for each positive even order. The full orientation-count identity and convergence to the graph family remain in the written proof. [Formal scope and receipt](../results/alexandersson-graphical-dist/FORMALIZATION.md).
+Lean proves both counterexamples with no assumed theorem: connected chordal graphs of width two with at least $`r`$ distinct nonreal zeros for every even $`r\ge2`$, and the 71-vertex graph with its full orientation count. [Formal scope](../results/alexandersson-graphical-dist/FORMALIZATION.md).
 
 ## Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture
 
@@ -84,11 +84,11 @@ Lean proves the uniform count, existence from order 84, the limiting lower densi
 
 ## Kovalev’s Hardy-duality counterexample
 
-Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Lean scope and receipt](../results/kovalev-hardy-duality/FORMALIZATION.md).
+Lean proves the violation in every matrix order at least 500001, for the norms of the source and with no assumed theorem. [Lean scope](../results/kovalev-hardy-duality/FORMALIZATION.md).
 
 ## Dukes’s revstack interlacing conjecture
 
-Lean proves the literal Eulerian enumeration for every order at least three and the first strict root interlacing transition. The uniform root estimates remain in the written proof. [Theorems and receipt](../results/dukes-revstack/FORMALIZATION.md).
+Lean proves strict interlacing for every order from three on, with no assumed theorem. Exact finite checks cover the transitions through 127→128 and an analytic estimate covers the later ones. [Scope](../results/dukes-revstack/FORMALIZATION.md).
 
 ## Nathanson’s linear-form Sidon systems
 
@@ -217,7 +217,7 @@ Complete for Conjecture 6.16. Lean counts the literal ordered faces, verifies th
 
 ## Mazák–Zrubák conjecture on complete graphs minus an edge
 
-Partial. Lean verifies the actual graph and order, run rigidity and all assertions of Lemma 5, including the normal occurrence intervals. The boundary comparisons and final equality are outside this scope. [Scope and receipt](../results/circular-index-complete-minus-edge/FORMALIZATION.md).
+Lean proves the conjecture for every even degree at least six and every deleted edge, with no assumed theorem. [Scope and receipts](../results/circular-index-complete-minus-edge/FORMALIZATION.md).
 
 ## Seven upper-half circular chromatic index certificates
 
@@ -269,7 +269,7 @@ Lean proves the marked counting recurrence and its bijection with actual parking
 
 ## Ferreira–Simon’s diagonal Mittag–Leffler conjecture
 
-Lean proves strict monotonicity of the explicit Pollard density integral and checks termwise differentiation of the Mittag–Leffler series. The diagonal inequality follows under the local Pollard representation hypothesis. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
+Lean proves the diagonal inequality on the open interval $(0,1)$ with no assumed theorem. It also proves Pollard’s integral formula and both endpoint limits. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
 
 ## Revised Tan–Zhou conjecture
 
@@ -298,7 +298,7 @@ The original Question 6.1 disproof and the uniform positive-damping strengthenin
 
 ## Ćurgus–Mascioni’s Fréchet root-matching extremizer question
 
-Partial for the full entry. Lean verifies the exact nonuniqueness counterexample, all root multiplicities and the all-quadratic upper bound. General attainment remains unformalized. [Lean scope](../results/curgus-mascioni-frechet/FORMALIZATION.md).
+Lean proves general attainment, the lower-degree limit at infinity, the quadratic nonuniqueness example, and the value and extremizers of the cubic example, with no assumed theorem. [Lean scope](../results/curgus-mascioni-frechet/FORMALIZATION.md).
 
 ## Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 
@@ -659,6 +659,10 @@ The landing page previously described surjectivity and statistic preservation as
 `BariczPogany.source_recurrence_unique` and `source_recurrence_conjecture` make the source recurrence and its all-degree inequality explicit. The complete module passed strict sources, an all-owned audit of 65 declarations and seven required endpoints, and stock-kernel replay. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/baricz-receipt.json). The prior 2.5 GB strict attempt exhausted its memory cap; the unchanged source passed at the package's existing 4.5 GB cap.
 
 Both modules are registered in the shared imports, required endpoints, and kernel list. Their complete result-level verification is distinct from the combined repository gate and hosted CI, which are not claimed by these local receipts.
+
+## Horňák–Woźniak conjectures, 22 December 2026
+
+`HornakWozniakAVD` proves both conjectures and the existence theorem with no assumed theorem. It covers the all-small case and the four-arm case that the checkpoints below list as remaining. [Scope](../results/hornak-wozniak/FORMALIZATION.md).
 
 ## Horňák–Woźniak short arms of length at most two, 21 November 2026
 

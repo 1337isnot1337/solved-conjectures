@@ -15,4 +15,6 @@ First factor the polynomial over the integers. Joins of complexes put the factor
 * When the next normalized coefficient is at most $21/25$ times the current one, a construction with disjoint simplices works. The rounding loss in the proportion of smaller faces is at most one third.
 * For larger ratios, two integer resultants give a lower bound on the value at one. Newton’s inequalities turn it into bounds on individual coefficients. Interpolation gives the discrete inequalities apart from a short table in degrees four through seven.
 
-Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [script](check_constants.py) checks the numerical inequalities and the table with exact arithmetic. The [argument](PROOF.md) proves why those checks suffice. No Lean verification, independent review or external refereeing is claimed.
+Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [script](check_constants.py) checks the numerical inequalities and the table with exact arithmetic. The [argument](PROOF.md) proves why those checks suffice. No independent review or external refereeing is claimed.
+
+**Lean status:** full. [`BellSkandera.lean`](../../lean/Conjectures/BellSkandera.lean) and its submodules prove the theorem in every degree with no assumed theorem. The equivalent Mu–Welker inequalities are not stated in Lean. See the [formalization scope](FORMALIZATION.md).

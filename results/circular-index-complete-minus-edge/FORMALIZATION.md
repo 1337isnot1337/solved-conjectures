@@ -2,23 +2,14 @@
 
 ## Scope
 
-This is an incomplete Lean formalization of the existing entry. The checked
-checkpoint proves Steps 1–3 of [the recorded argument](PROOF.md): a real circular
-edge coloring below the integer threshold yields a linear order of the actual
-edge set, with consecutive incidence and the required cyclic color pattern.
-It does not yet prove the circular chromatic index equality. Its contribution
-to the count of complete formalizations is zero.
+The Lean development proves the Theorem of [the written proof](PROOF.md) in full:
+for every even $`d\ge 6`$, the complete graph $`K_{d+1}`$ with any one edge
+removed has circular chromatic index $`d+1`$. No step is assumed.
 
-The original target is Conjecture 2 of Ján Mazák and Filip Zrubák,
+This is Conjecture 2 of Ján Mazák and Filip Zrubák,
 *Circular chromatic index of small graphs*,
-[arXiv:2603.08822v1](https://arxiv.org/abs/2603.08822v1), 9 March 2026:
-for every even integer `d >= 6`, deleting any one edge from `K_(d+1)` leaves
-circular chromatic index `d+1`. The formal development uses arbitrary finite
-vertex types and actual `SimpleGraph` edges. The intended final parameter is
-`n = 2*h-1 = d+1`, so the original range is `h >= 4`.
-
-The accepted repository proof is credited to **@aadrianvv**. Its exact source
-for this checkpoint is
+[arXiv:2603.08822v1](https://arxiv.org/abs/2603.08822v1), 9 March 2026.
+The written proof is by the GitHub user aadrianvv. Steps 1–5 were formalized from
 [`PROOF.md` at research `be913b1896316b5b0f08658b1b531cb0b260652e`](https://github.com/1337isnot1337/solved-conjectures/blob/be913b1896316b5b0f08658b1b531cb0b260652e/results/circular-index-complete-minus-edge/PROOF.md),
 SHA-256 `617f5250c6d0f453fd3d3e605bba2d88ffce870e4e68d197d819f667177388e6`.
 The source's literature search was bounded to 21 November 2026. This
@@ -26,19 +17,70 @@ formalization does not establish a broader priority claim. Guichard's theorem
 is credited in that source through Zhu's survey; Guichard's original paper was
 not directly read. The direction used here is proved in Lean, not assumed.
 
-## Actual objects and terminal statement
+The final module is
+[`CircularCompleteMinusEdgeIndex.lean`](../../lean/Conjectures/CircularCompleteMinusEdgeIndex.lean).
+It imports the 41 modules `CircularCompleteMinusEdge*` that prove Steps 1–5.
 
-The reused `CircularIndex.RealCircularEdgeColoring G r` is an actual function
-from `G.edgeSet` to the interval `[0,r)`. Incident distinct edges have absolute
-color difference at least `1` and at most `r-1`. The circular index is the infimum
-of the set of radii admitting such a coloring.
+## Main theorems
 
-The ten new modules end at
-[`real_coloring_gives_linear_order`](../../lean/Conjectures/CircularCompleteMinusEdgeOrder.lean).
-Its hypotheses are `h >= 2`, an actual finite graph with `2*h-1` vertices and
-`(2*h-1)*(h-1)-1` edges, a nonempty edge type, a real circular coloring, and
-`r < 2*h-1`. Its conclusion supplies an actual proper coloring `C'` and a
-`LinearEdgeOrder C'`. The latter contains an equivalence
+The first theorem is the statement of the
+[Prove2Me mission](../../integrations/prove2me/missions/circular-index-complete-minus-edge/goal.lean),
+with [its definitions](../../integrations/prove2me/Definitions/Def_Prove2MeCircularMinusEdge.lean)
+restated in the namespace `CircularCompleteMinusEdgeIndex`.
+
+**Lean excerpt**
+
+```lean
+theorem index_after_one_deletion (d : ℕ) (hd : 6 ≤ d) (he : Even d) (u v : Fin (d+1))
+    (hne : u ≠ v) : circleIndex (deleted (d+1) {s(u,v)}) = (d : ℝ)+1
+```
+
+The second is the same equality for every finite vertex type with $`d+1`$ elements,
+with the repository's own definitions of the index and of the graph.
+
+**Lean excerpt**
+
+```lean
+theorem circularChromaticIndex_graph {V : Type*} [Fintype V] (d : ℕ) (hd : 6 ≤ d) (he : Even d)
+    (hV : Fintype.card V = d+1) (u v : V) (huv : u ≠ v) :
+    CircularIndex.circularChromaticIndex (graph u v) = (d : ℝ)+1
+```
+
+## What the definitions model
+
+- `Colorable G r` says that $`r\ge 1`$ and that there is a function from the edge set
+  of `G` to the real interval $`[0,r)`$ such that any two distinct edges with a common
+  vertex have colours whose difference has absolute value at least $`1`$ and at most
+  $`r-1`$. `CircularIndex.RealCircularEdgeColoring G r` is the same data as a structure;
+  `colorable_iff` proves the equivalence. Its proof is taken from
+  `CirculantBridge.colorable_iff` in
+  [the circulant mission proof](../../integrations/mission-proofs/live/circular-index-upper-half-circulants.lean).
+- `circleIndex G` and `CircularIndex.circularChromaticIndex G` are the infimum of the
+  set of all such real radii. `circleIndex_eq` proves that they are equal.
+- `deleted (d+1) {s(u,v)}` is the graph on `Fin (d+1)` in which distinct vertices are
+  adjacent unless they are $`u`$ and $`v`$. `graph u v` is
+  `(⊤ : SimpleGraph V).deleteEdges {s(u, v)}`.
+
+## Proof correspondence
+
+Throughout $`h=d/2+1\ge 4`$, so the graph has $`2h-1=d+1`$ vertices.
+
+| Part of the proof | Modules | Checked mathematical content |
+| --- | --- | --- |
+| Step 1 | `Acyclic` | Floors a real circular coloring; an explicit real potential proves the cyclic-color relation well-founded. This is the needed direction of Guichard's theorem. |
+| Step 2 | `Matchings`, `Classes`, `Rotation`, `Sources` | Cardinalities of the color classes, the unique deficient class rotated to color zero, the missing vertices, and the unique source and sink. |
+| Step 3 | `Transversals`, `Levels`, `Path`, `Order` | A spanning path of the color relation and the resulting linear order of the edge set. |
+| Upper bound | `Graph` | Edge count and degrees of the graph, and an explicit coloring of radius $`d+1`$. |
+| Step 4 | `StepFour` and the modules it imports that are not listed above | Run counts, gap lengths and the distinguished vertex $`b`$. |
+| Step 5, Lemma 5 | `ActualTable` and the modules it imports that are not listed above | The special columns, first positions and row intervals. |
+| Steps 5–8 | `Index` | Boundary rows (B) and (O), Lemma 6, Lemma 7, the contradiction, and the equality. |
+
+### Steps 1–3
+
+[`real_coloring_gives_linear_order`](../../lean/Conjectures/CircularCompleteMinusEdgeOrder.lean)
+takes $`h\ge2`$, a finite graph with $`2h-1`$ vertices and $`(2h-1)(h-1)-1`$ edges, a
+nonempty edge type, and a real circular coloring of radius less than $`2h-1`$. It gives
+a proper coloring `C'` and a `LinearEdgeOrder C'`, which contains an equivalence
 
 **Lean excerpt**
 
@@ -46,144 +88,107 @@ Its hypotheses are `h >= 2`, an actual finite graph with `2*h-1` vertices and
 G.edgeSet ≃ Fin (Fintype.card G.edgeSet)
 ```
 
-and proves that every directed consecutive-color adjacency increases the
-position, consecutive positions are incident, and the color of each edge is
-its position plus one modulo `2*h-1`. There is no assumed Hamiltonian order,
-acyclic certificate, expansion axiom, or numerical screen in this endpoint.
-The result is stated for every graph with these actual counts; the separate
-[graph module](../../lean/Conjectures/CircularCompleteMinusEdgeGraph.lean)
-proves the required counts for `(top : SimpleGraph V).deleteEdges {s(u,v)}`
-when `u != v`. It also constructs an actual coloring giving the elementary
-upper bound. The lower bound is still missing.
+such that every arc of the color relation increases the position, consecutive positions
+are incident, and the color of an edge is its position plus one modulo $`2h-1`$.
 
-## Proof correspondence
+The formal Step 3 replaces the level counting of the written proof by Hall's theorem.
+The expansion conditions give bijections between successive color classes. The selected
+arcs have indegree one except at the source and outdegree one except at the sink, and
+well-foundedness excludes a second component, so they form one path through all edges.
+An [independent source and statement review](LEAN_REVIEW.md) covers the ten modules of
+Steps 1–3 only, as they stood when nothing later was formalized.
 
-| Modules | Checked mathematical content |
-| --- | --- |
-| `Acyclic` | Floors a real circular coloring; the explicit real potential decreases along the reversed cyclic-color relation, proving well-foundedness. This is the needed direction of Step 1. |
-| `Matchings`, `Classes`, `Rotation` | Actual endpoint coverage and Hall transversals; cardinalities of the actual color fibers; the unique deficient class; rotation putting it at color zero. |
-| `Sources`, `Transversals` | The exact three-versus-one missing-vertex conditions, unique source and sink, endpoint expansion, and the source/sink deficits needed by Hall. |
-| `Levels`, `Path` | Finite well-founded levels, predecessor and coverage facts, and a spanning path from an injective successor map with exactly one source and sink. Every original arc increases the resulting order. |
-| `Graph`, `Order` | Actual complete-minus-edge cardinalities and upper coloring; assembly of the all-edge order from any hypothesized smaller real radius. |
+### Step 4
 
-The formal Step 3 is a finite Hall reformulation of the source's level
-argument. This adaptation is proved, not added as an extra premise. The
-expansion conditions give bijections between successive full matching classes;
-the last full class with its sink removed maps bijectively to the deficient
-class; and the deficient class maps to the first full class with precisely the
-source omitted. The selected finite digraph has indegree one except at the
-source and outdegree one except at the sink. Well-foundedness excludes a
-separate cycle or component. Its path contains every actual edge. Any original
-arc pointing backwards would create a directed cycle, so all original arcs
-increase the path order. The source and sink exclusions are explicit in the
-Lean construction.
+[`actual_deleted_edge_run_rigidity`](../../lean/Conjectures/CircularCompleteMinusEdgeStepFour.lean)
+proves for $`h\ge4`$ that the gaps between successive positions of a normal vertex are
+$`1`$ or $`2h`$, that exactly one normal vertex $`b`$ is at the first and at the last
+position, that $`b`$ has $`h-1`$ runs and every other normal vertex $`h-2`$, and that the
+two special vertices $`u`$ and $`v`$ are never at two consecutive positions.
+Property (M) is `LinearEdgeOrder.adj_iff_unique_common_position`.
 
-An [independent source and statement review](LEAN_REVIEW.md) checked all ten
-new frozen modules against Steps 1–3 and found no scope mismatch. The review
-also records the generic graph hypotheses rather than treating the final
-complete-minus-edge specialization as an implicit assumption.
+### Step 5
 
-## Verification on main
+[`actual_normal_occurrence_intervals`](../../lean/Conjectures/CircularCompleteMinusEdgeActualTable.lean)
+gives the special columns, two in each half and invariant under translation by $`h`$, and
+for each normal vertex its first position and the interval of rows in every column it
+visits, each interval beginning in the row where the previous one ends.
 
-This checkpoint restores the exact ten proof files from
+In the final module, `normal_staircases` writes the row intervals of a vertex as one
+function: in column $`c`$ the vertex occupies the rows from `F c` to `F (c+1)`. For
+a wrapped vertex the column index continues past $`2h-1`$: column $`c\ge 2h`$ of the
+staircase is column $`c-2h`$ of the table, with rows one larger than those given by `F`.
+The index is shifted by one against $`\rho_c`$ of the written proof, and the conventions of
+(R) for the first and last column become the values of `F` at its two ends.
+`no_linearEdgeOrder` also proves that every nonspecial column is the first position of a
+normal vertex other than $`b`$, for this vertex $`b`$.
+
+### Steps 6–8
+
+`no_staircase_system` contains these steps as a statement about functions on the natural
+numbers, without any graph.
+
+- **(B).** `boundary_rows_ne` proves that different vertices cross a boundary in different
+  rows. Only this injectivity and the range of the rows are used. The rows of $`b`$ in
+  Lemma 6 then follow by counting the rows below and above.
+- **(O) and Lemma 6.** `two_crossings` finds two different columns with a common row
+  whenever one staircase starts and ends weakly below another but exceeds it in between.
+  It is applied to $`x_p`$ and $`b`$, and to $`b`$ and $`x_{p+h}`$, so the second half of
+  Lemma 6 needs no separate argument.
+- **Lemma 7.** `eq_of_injOn_of_le` and `eq_of_injOn_of_ge` say that an injective self-map
+  of a finite set of naturals which never decreases, or never increases, a value is the
+  identity. Of part (2) only the rows of the unwrapped vertices $`x_p`$ are proved, since
+  Step 8 uses no others.
+- **Step 8.** The vertices of the two smallest elements of $`P`$ have two common positions.
+
+`radius_ge` concludes that every circular coloring of the graph has radius at least
+$`2h-1`$. The equality follows with the upper bound.
+
+## What is not covered
+
+The case $`d=4`$, where the value is $`9/2`$, is not formalized. The
+finite checks by the Python scripts and the results on graphs with several deleted edges
+are separate.
+
+## Verification
+
+`lake build Conjectures.CircularCompleteMinusEdgeIndex` succeeds with the pinned toolchain
+(Lean 4.35.0). `#print axioms` lists only `propext`, `Classical.choice` and `Quot.sound`
+for both main theorems.
+
+The following receipts were recorded for Steps 1–5 when those modules were added. They
+do not include the final module.
+
+### Steps 1–3
+
+The ten proof files are those of
 [the checked archival commit](https://github.com/1337isnot1337/solved-conjectures/blob/acf92b0ec3296007e27f0ced3f5c143f3e1e6425/results/circular-index-complete-minus-edge/FORMALIZATION.md).
 The [original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/original-receipt.json) has SHA-256
-`274987ac5b90724de1be2ff3a401efa84cf533143c05d5af319759662faa307e` and is preserved unchanged, along with its audit and raw kernel log.
-The original steps, audit inventory and verification controls also remain in
+`274987ac5b90724de1be2ff3a401efa84cf533143c05d5af319759662faa307e`.
+The original steps, audit inventory and verification controls are in
 [the archived evidence directory](https://github.com/1337isnot1337/solved-conjectures/blob/acf92b0ec3296007e27f0ced3f5c143f3e1e6425/docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/).
 
-The independent pinned build on the same sixteen source files checked the
-complete import closure, including six unchanged dependencies. Its
-[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/receipt.json) records 526 owned declarations,
-417 theorems, 0 private declarations,
-all 12 required endpoints. The original stock replay is reused only because all sixteen newly built object files, the compiler and checker match the replayed bytes exactly. The binding receipt claims no new stock replay.
-Only `propext`, `Classical.choice`, and `Quot.sound` are allowed.
+A second pinned build of the same sixteen source files, six of them dependencies, has its own
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/receipt.json) with 526 owned declarations and 417 theorems. A
+per-module stock-kernel replay of all sixteen modules followed: see the
+[completion receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/independent-replay.json)
+and the [raw replay log](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/independent-kernel.log).
 
-The independent build subsequently completed a fresh per-module stock-kernel
-replay of all sixteen modules. See its [separate completion receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/independent-replay.json)
-and [raw replay log](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/independent-kernel.log). The closure
-and theorem scope are unchanged.
+### Literal runs at each vertex (Step 4)
 
-The files are registered in `scripts/verify_lean.sh` and `lean/ProofAudit.lean`.
-The receipts verify this specific closure; they do not claim the entire
-repository gate passed. No legacy workflow or separate executable driver was added.
-
-## Remaining obligations
-
-This frozen checkpoint stops after Step 3. The following work is not included
-in its receipt:
-
-1. Step 4: actual vertex runs, gap saturation, and the distinguished vertex.
-2. Step 5: special-column counts and paired starts, construction of cuts from
-   actual incident-edge traces, and the table's unique-meeting and boundary
-   bijection properties.
-3. Steps 6–7: boundary separation, ranks, and the forced junction positions.
-4. Step 8: two distinct normal vertices forced to meet at two positions.
-5. Assembly of the no-smaller-real-coloring theorem and the infimum lower
-   bound, giving the full equality for every even `d >= 6`.
-
-Later draft modules are deliberately outside this frozen checkpoint and its
-verification claim. The exceptional `d=4` value and the distinct supplements
-in the complete-minus-a-few-edges entry are also outside this formalization.
-
-## Literal runs at each vertex (Step 4)
-
-The [Step 4 module](../../lean/Conjectures/CircularCompleteMinusEdgeStepFour.lean)
-verifies run rigidity for the actual all-edge order of the complete graph
-with one edge removed, in the written range `h ≥ 4`. Lean proves that two
-distinct adjacent vertices have exactly one common position, that each
-position starts the stipulated number of runs, and that the total is
-`N+1`. At a normal vertex the missing hue gives the increasing position
-list and the exact gap residues. Saturating the global run bounds proves
-that the normal gaps are either 1 or `2h`, that a normal vertex occupies
-both endpoint positions, and that the two special vertices have no
-consecutive appearances. This uses @aadrianvv’s written Step 4, for
-the conjecture of Ján Mazák and Filip Zrubák.
-
-All 24 modules passed strict Lean compilation,
-the all-owned axiom audit (669 declarations,
-549 theorems, 31 private,
-9 named endpoints), and pinned stock-kernel replay.
+All 24 modules passed strict compilation, the axiom audit (669 declarations, 549 theorems,
+31 private, 9 named endpoints) and a stock-kernel replay.
 [Step 4 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/step-four/receipt.json).
-Steps 5–8 and the final lower bound and equality remain outside this checkpoint.
 
-## Special column pairing and normal starts (Step 5)
+### Special column pairing and normal starts (Step 5)
 
-The [actual column checkpoint](../../lean/Conjectures/CircularCompleteMinusEdgeSpecialColumnPairs.lean)
-verifies the first two assertions of the written Step 5. Lean proves that
-the two special vertices occupy whole columns of the actual edge
-table, exactly two per half. Translating by half the period preserves
-the special columns. The first positions of normal non-endpoint
-vertices are in exact bijection with the nonspecial columns; the
-formal witness is an actual occurrence with no earlier occurrence.
-The proof also tracks the final occurrence modulo the period and
-proves its column is nonspecial.
-
-The full 39-module strict build, every-owned
-axiom audit (816 declarations,
-688 theorems, 53 private,
-9 named endpoints), and fresh stock-kernel replay passed.
+The 39-module build, the axiom audit (816 declarations, 688 theorems, 53 private, 9 named
+endpoints) and a stock-kernel replay passed.
 [Paired-column receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/paired-columns/receipt.json).
-The row-interval structure in Step 5(3), Steps 6–8, and the final index
-equality are not asserted here. Credit remains with @aadrianvv for the
-written argument and Ján Mazák and Filip Zrubák for the conjecture.
 
-## Normal occurrence intervals and transitions (Step 5(3))
+### Normal occurrence intervals and transitions (Step 5(3))
 
-The [literal table theorem](../../lean/Conjectures/CircularCompleteMinusEdgeActualTable.lean)
-verifies the third assertion of the written Step 5. For each normal
-vertex Lean gives its first position and all occurrence intervals.
-The number of unit steps is h except at the endpoint vertex, where
-it is h−1. For each possible unit-step count, the jump coordinate
-lies in a closed integer interval. The upper endpoint equals the
-next lower endpoint. Lean identifies precisely the actual edges
-at consecutive positions sharing the vertex, and proves that in
-a special column the interval is a singleton.
-
-All 47 scoped modules passed strict Lean and stock-kernel replay.
-The audit covers 891 declarations,
-758 theorems, 53 private
+All 47 modules, the 41 modules of Steps 1–5 and six dependencies, passed strict compilation
+and a stock-kernel replay. The audit covers 891 declarations, 758 theorems, 53 private
 declarations and 11 named endpoints, with standard axioms only.
 [Occurrence-interval receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/actual-table/receipt.json).
-The boundary bijections following Lemma 5, Steps 6–8, and the final
-circular-index equality remain separate.

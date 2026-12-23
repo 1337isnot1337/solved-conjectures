@@ -1,8 +1,11 @@
 # Lean formalization of the hypertournament dice theorem
 
-The target is [Jeffries's Conjecture 6.27](prior-art.md) in the strengthened form of the [written proof](proof.md): for every $r\ge 2$, all prescribed weak orders on all groups of $2$ through $r$ players are realized at once by $n$ fair dice with $g(r) n!$ faces. The final statement is `JeffriesHypertournaments.jeffries_conjecture_6_27`. The construction and its balance are proved in Lean for all $n$ and $r$. No step is taken as a hypothesis.
+The target is [Jeffries's Conjecture 6.27](prior-art.md) in the strengthened form of the [written proof](proof.md): for every $r\ge 2$, all prescribed weak orders on all groups of $2$ through $r$ players are realized at once by $n$ fair dice. The written theorem gives two face counts, and each has its own Lean module.
 
-[Lean source](../../lean/Conjectures/JeffriesHypertournaments.lean)
+* [`JeffriesHypertournaments`](../../lean/Conjectures/JeffriesHypertournaments.lean) proves the result with exactly $g(r) n!$ faces. Its final statement is `JeffriesHypertournaments.jeffries_conjecture_6_27`.
+* [`JeffriesHypertournamentsPolynomial`](../../lean/Conjectures/JeffriesHypertournamentsPolynomial.lean) proves it for $n\ge 1$ with $0\lt F\le C(r) n^r$ faces. Its final statement is `JeffriesHypertournamentsPolynomial.jeffries_conjecture_6_27_polynomial`.
+
+The constructions and their balance are proved in Lean for all $n$ and all $r\ge 2$ in these ranges. No step is taken as a hypothesis.
 
 ## Definitions
 
@@ -18,7 +21,7 @@ def wins {n F : ℕ} (lab : Fin n → Fin F → ℕ) (S : Finset (Fin n)) (i : F
     ∃ k : S, (k : Fin n) = i ∧ ∀ j : S, j ≠ k → lab j (f j) < lab k (f k))).card
 ```
 
-## Main theorems
+## Main theorems with $g(r) n!$ faces
 
 `jeffries_conjecture_6_27` says that there is a function $g$ with the following property. Let $n$ and $r\ge 2$ be given, together with a relation that is total and transitive on each group of size $2$ through $r$. Then there are dice with $g(r) n!$ faces each. Their labels are positive and pairwise distinct across all faces of all dice. On every such group the win counts satisfy $W_i(S)\le W_j(S)$ exactly when `R S i j` holds.
 
@@ -66,9 +69,56 @@ theorem exists_dice_exact :
 g(r)=(L+1)\,L\,r^2\,(r!)^{r-1}\,2^{8E^2},\qquad L=2^{r-1}-1,\quad E=r(r-1).
 ```
 
-Each of the four theorems depends only on `propext`, `Classical.choice` and `Quot.sound`.
+## Main theorems with polynomially many faces
 
-## The formalized construction
+`exists_dice_exact_polynomial` is the exact score formula with $F=O_r(n^r)$. There is a function $C$ such that for every $n\ge 1$ and $r\ge 2$ some $F$ with $0\lt F\le C(r) n^r$ works for all rank functions at once: $F$ is chosen before `ρ`. The three conclusions are those of `exists_dice_exact`. Layer $a$ uses the labels $na+1$ through $na+n$, one per die, all labels are distinct, and the score formula holds with this $F$.
+
+**Lean excerpt**
+
+```lean
+theorem exists_dice_exact_polynomial :
+    ∃ C : ℕ → ℕ, ∀ n r : ℕ, 1 ≤ n → 2 ≤ r → ∃ F : ℕ, 0 < F ∧ F ≤ C r * n ^ r ∧
+      ∀ ρ : Finset (Fin n) → Fin n → ℕ, ∃ lab : Fin n → Fin F → ℕ,
+        (∀ v (a : Fin F), n * (a : ℕ) + 1 ≤ lab v a ∧ lab v a ≤ n * (a : ℕ) + n) ∧
+        (∀ v (a : Fin F) w b, lab v a = lab w b → v = w ∧ a = b) ∧
+        ∀ S : Finset (Fin n), 2 ≤ S.card → S.card ≤ r → ∀ i ∈ S,
+          (wins lab S i : ℤ) * S.card
+            = (F : ℤ) ^ S.card
+              + S.card * (((S.filter (fun j => ρ S j < ρ S i)).card : ℤ)
+                - (S.filter (fun j => ρ S i < ρ S j)).card)
+```
+
+`jeffries_conjecture_6_27_polynomial` is the form of the conjecture with total and transitive relations, again with $F$ chosen before the relations.
+
+**Lean excerpt**
+
+```lean
+theorem jeffries_conjecture_6_27_polynomial :
+    ∃ C : ℕ → ℕ, ∀ n r : ℕ, 1 ≤ n → 2 ≤ r → ∃ F : ℕ, 0 < F ∧ F ≤ C r * n ^ r ∧
+      ∀ R : Finset (Fin n) → Fin n → Fin n → Prop,
+        (∀ S : Finset (Fin n), 2 ≤ S.card → S.card ≤ r →
+          (∀ i ∈ S, ∀ j ∈ S, R S i j ∨ R S j i) ∧
+          (∀ i ∈ S, ∀ j ∈ S, ∀ k ∈ S, R S i j → R S j k → R S i k)) →
+        ∃ lab : Fin n → Fin F → ℕ,
+          (∀ v a, 0 < lab v a) ∧
+          (∀ v a w b, lab v a = lab w b → v = w ∧ a = b) ∧
+          ∀ S : Finset (Fin n), 2 ≤ S.card → S.card ≤ r → ∀ i ∈ S, ∀ j ∈ S,
+            (wins lab S i ≤ wins lab S j ↔ R S i j)
+```
+
+The face count and the constant used in the proof are
+
+```math
+F=(L+1)\,L\,r^2\,(r!)^{r-1}\,q^r,\qquad C(r)=(L+1)\,L\,r^2\,(r!)^{r-1}\,(2(r+1))^r,
+```
+
+where $L=2^{r-1}-1$ and $q=2^a$ with $a=\lfloor\log_2(n+r)\rfloor+1$. Hence $n+r\lt q\le 2(r+1)n$ for $n\ge 1$.
+
+The theorems named in this section and the previous one, including `core_exact` in both modules, depend only on `propext`, `Classical.choice` and `Quot.sound`.
+
+## The formalized constructions
+
+### The module with $g(r) n!$ faces
 
 The Lean proof follows the written argument: balanced layers, then signed switches that move one win inside one group, then inclusion–exclusion over prefix sets. Several details differ from the written construction.
 
@@ -76,12 +126,22 @@ The Lean proof follows the written argument: balanced layers, then signed switch
 * Players are embedded injectively as distinct nonzero field elements (the field has more than $n$ elements, so not every nonzero element is a player), and $0$ is the single auxiliary point. The switch polynomial for a group of size $s$ is $X^{r-s}\prod_{v\in S}(X-\iota v)$.
 * The switches use $r^2$ intervals indexed by ordered slot pairs and $L=2^{r-1}-1$ scales. Each scale is a region of $N$ consecutive layers. The signs of the dilations follow the Thue–Morse sequence.
 
+### The module with polynomially many faces
+
+This module imports the first one and reuses its games, polynomial family, uniformity lemmas, switch polynomials and slot orders. The layout, the placement and effect of the switches, and the scores are proved again for an abstract balanced block (`Block`). The new part is the block of Section 2 of the written proof (`shortBlock`), which has $q^r (r!)^{r-1}$ layers.
+
+* A local index is $b+q^r e$. The $r$ base-$`q`$ digits of $b$ give the values of the polynomial at $r$ auxiliary points outside the players. The digit-sum class of $e$ modulo $r!$ gives the permutation of the slots.
+* `short_balance` is the balance claim on every arithmetic progression. For fixed $b$ the Prouhet classes replace the indicator that player $i$ is last by the share of $i$ in the maximum (`sum_perm`). For fixed $e$ the power of the layer index is expanded in the digits of $b$. Each monomial involves at most $k$ auxiliary points, so the values there and on $A$ are uniform by interpolation (`monomial_symm`, `sum_coeff`).
+* The players and the auxiliary points are $n+r$ distinct nonzero field elements. The switch polynomial is again $X^{r-s}\prod_{v\in S}(X-\iota v)$, with $0$ in place of the auxiliary point $d_1$ of the written proof. The layout with $r^2$ intervals and $L$ scales is that of the first module.
+
 ## Coverage
 
-The formalization covers the full theorem for every $n$ and every $r\ge 2$. It gives exactly $g(r) n!$ faces, distinct positive labels with one label per die in each block of $n$ consecutive integers, and the exact score formula, so ties in a prescription give exactly equal win counts. The case $n\lt r$ is included, and so is $n=0$.
+The two modules together cover the full written theorem, for every $r\ge 2$. Both give distinct positive labels with one label per die in each block of $n$ consecutive integers, and the exact score formula, so ties in a prescription give exactly equal win counts.
+
+* The count of exactly $g(r) n!$ faces is proved for every $n$, including $n\lt r$ and $n=0$.
+* The bound $F=O_r(n^r)$ is proved for every $n\ge 1$, including $n\lt r$. For $n=0$ the bound would force $F=0$.
 
 Not covered:
 
-* The polynomial alternative $F=O_r(n^r)$ of the written proof is not formalized. Because the Prouhet classes run over the whole index set, the block length in the Lean construction is $(q^r r!)^{r-1}$. This gives $O_r(n^{r(r-1)})$ faces before the factorial is introduced.
 * The written proof does not determine the minimum number of faces, and neither does the formalization.
-* The Lean statement uses counts of winning face tuples. The step from these counts to probabilities for fair, independent dice is the elementary identity above. It is not restated in measure-theoretic language.
+* The Lean statements use counts of winning face tuples. The step from these counts to probabilities for fair, independent dice is the elementary identity above. It is not restated in measure-theoretic language.

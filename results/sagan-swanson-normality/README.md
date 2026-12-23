@@ -12,6 +12,8 @@ The [complete proof](PROOF.md) uses the elementary and complete homogeneous symm
 
 The proof is complete. Independent analytic, source/model, and root mathematical audits passed. The [literature and scope record](NOVELTY.md) describes the searches and distinguishes earlier results. No earlier resolution of the exact full conjecture was found; the search does not establish exclusive priority.
 
+**Lean status:** full. [`SaganSwansonNormality.lean`](../../lean/Conjectures/SaganSwansonNormality.lean) proves Conjecture 7.8 for all four families, defined by their recurrences, with only the standard axioms and no assumed theorem. The uniform lattice local limit in the supplement below is not formalized. See the [formalization scope](FORMALIZATION.md).
+
 ## Files and verification
 
 - [PROOF.md](PROOF.md): self-contained conditional-limit proof and all four parameter specializations.

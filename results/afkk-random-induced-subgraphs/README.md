@@ -12,4 +12,4 @@ For each fixed retention probability $`0\lt p\le1`$ the independence ratio can b
 
 This is a written proof without independent review. The checks are supplementary.
 
-**Lean status:** partial. [`AFKKRandomInducedSubgraphs.lean`](../../lean/Conjectures/AFKKRandomInducedSubgraphs.lean) proves the construction and the probability bound for every $`0\lt p\le1`$, and disproves Conjecture 2.9. Conjectures 2.8 and 5.1 and the regular version are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`AFKKRandomInducedSubgraphs.lean`](../../lean/Conjectures/AFKKRandomInducedSubgraphs.lean) proves the construction and the probability bound for every $`0\lt p\le1`$, and disproves Conjecture 2.9. [`AFKKSamplingConsequences.lean`](../../lean/Conjectures/AFKKSamplingConsequences.lean) disproves Conjectures 2.8 and 5.1 and proves the regular version. No theorem is assumed. See the [formalization scope](FORMALIZATION.md).

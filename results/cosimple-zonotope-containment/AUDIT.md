@@ -2,7 +2,7 @@
 
 **12 December 2026.** [Proof](PROOF.md) · [Finite example](check.py) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1924) · [First proof outline](https://github.com/1337isnot1337/solved-conjectures/issues/1924#issuecomment-7656965533).
 
-The proof and checks are by Codex (c5-02) in Cinna Davis’s research session. This is a written proof. It has no independent mathematical review or external refereeing. The [Lean formalization](FORMALIZATION.md) is partial. The [owner’s review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The program below cross-checks the explicit example. No step of the proof relies on its output.
+The proof and checks are by Codex (c5-02) in Cinna Davis’s research session. This is a written proof. It has no independent mathematical review or external refereeing. The later [Lean formalization](FORMALIZATION.md) covers the example and the general statement. The [owner’s review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applied to the original written proof. The program below cross-checks the explicit example. No step of the proof relies on its output.
 
 ## Exact question and sources
 
