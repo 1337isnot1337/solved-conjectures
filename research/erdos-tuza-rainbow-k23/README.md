@@ -8,6 +8,8 @@ This is a case of [Erdős–Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(
 
 **[Four common neighborhoods](FOUR-TWINS.md), 14 December 2026.** For $d\ge300$ a counterexample must have a set of at least $1+n/15000$ vertices whose neighborhoods in four fixed colors agree outside each pair. The proof counts overlapping partitions of the colors into two triples and compares two counts of colored four-cycles. Two colors can still vary.
 
+**[Corrected split moments](SPLIT-MOMENTS.md).** The upper bound with transitivity allowing color permutations improves to 205 vertices. For $d\ge300$ the lower bound for a class with four common color neighborhoods improves to $1+n/2800$.
+
 ## A product bound for missing colors
 
 A *book* on spine $xy$ consists of the edge $xy$ and the four edges from $x,y$ to two further distinct vertices. Write $U_i(x)$ for the set of $y$ for which there is a rainbow book on $xy$ missing color $i$. Put $b_i(x)=\lvert U_i(x)\rvert$. We count possible spine partners, regardless of how many choices there are for the other two vertices.
