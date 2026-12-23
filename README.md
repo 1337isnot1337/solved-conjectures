@@ -227,7 +227,7 @@ For a specific result, include its title, directory and the commit or release yo
 
 ### Contributor credits
 
-Credit **Atharvsinh Jadav** ([@Atharvsinh-codez](https://github.com/Atharvsinh-codez), [athrix.me](https://athrix.me/)) for the [even-order sign and separation argument](results/bardakov-kozlovskaya-even-coefficients/), prepared with Gemini 4 Neon Extra High. See the [original preprint](https://doi.org/10.5281/zenodo.24601452), [author’s archive](https://github.com/Atharvsinh-codez/conjectures) and [corrections by OpenAI Codex](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md).
+Credit **Atharvsinh Jadav** ([@Atharvsinh-codez](https://github.com/Atharvsinh-codez), [athrix.me](https://athrix.me/)) for the [even-order sign and separation argument](results/bardakov-kozlovskaya-even-coefficients/), prepared with Gemini 4 Neon Extra High. See the [original preprint](https://doi.org/10.5281/zenodo.24601452), [author’s archive](https://github.com/Atharvsinh-codez/conjectures) and [corrections by OpenAI Codex](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md). The written proof relies on interval arithmetic and has been reviewed only by AI systems. [Kornev’s Theorem 6.3.1](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1) proves the sign law separately.
 
 Credit [@farilyaz](https://github.com/farilyaz) for the [counterexample to Searles’ Fibonacci conjecture](results/searles-counterexample/), its proof and the integer certificates in [the original submission](https://github.com/1337isnot1337/solved-conjectures/pull/1312).
 

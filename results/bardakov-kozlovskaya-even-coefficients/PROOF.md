@@ -650,7 +650,7 @@ We separate the analytic estimates from the numerical bounds in [the interval ve
 
 and universal linear saddle-shift phase drift $`\varepsilon_{\text{shift}} \le -\frac{\pi N_0}{4}\log(1 - \varepsilon_{\text{rad}}/N_0) \le 7.854\times 10^{-5}`$.
 
-> **Theorem 5.5. Proposed bound for the full integral in G2.**
+> **Theorem 5.5 (Bound for the full integral in G2).**
 > Combining Lemmas G2.1–G2.7 with the modulus and phase estimates for $`1 + e^{u + i\psi}`$ (using local per-bin $`\mathcal{R}_{\text{non-}q}(\psi)`$ on $`I_{\text{pos}}`$ and $`I_{\text{mid}}`$, subdivided up to $`H = 60`$ plus analytic Gaussian scaling for $`H \ge 60`$, and subtracting $`E_{\text{cubic}}`$ directly in [`algebra/certify_G2_D0.py`](algebra/certify_G2_D0.py)), the **full exact cubic-root integral** on $`|w| = \tilde{\lambda}`$ satisfies for EVERY $`(n, c, j)`$ in Box G2:
 >
 > ```math
@@ -737,14 +737,14 @@ The phase $`\Gamma_\nu`$ is an even integer on the peak $`|\mathop{\mathrm{Im}}\
 
 The estimate for D uses the [absolute phase error](REGIME2_DERIVATIONS.md#54-absolute-phase-in-the-g3-d-comparison). The real part of the exponent is normalized at $`u_0`$. The phase comparison uses its zeros at $`0`$ and $`1/2`$.
 
-> **Theorem 6.1. Proposed G3 bound.** The target for every strictly interior triple in G3 is
+> **Theorem 6.1 (G3 bound).** Every strictly interior triple in G3 satisfies
 >
 > ```math
 > \frac{\mathop{\mathrm{Re}}\int_{-\pi}^{\pi}F_{\mathrm{full}}(\tilde{\lambda}e^{i\phi})\,d\phi}
 > {\int_{-\pi}^{\pi}|F_{\mathrm{pure}}(\lambda_*e^{i\phi})|\,d\phi}>0.05.
 > ```
 >
-> This would give $`(-1)^j Q_c^{(2m)}(1,u_j)>0`$. The [review record](REVIEW.md) distinguishes the interval calculations from the analytic steps connecting them to this inequality.
+> Hence $`(-1)^j Q_c^{(2m)}(1,u_j)>0`$. The proof combines the analytic steps in the linked notes with interval arithmetic. The [review record](REVIEW.md) separates the two.
 
 ---
 

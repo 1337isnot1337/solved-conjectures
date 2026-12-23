@@ -2249,7 +2249,7 @@ The [result page](results/csordas-vishnyakova/) and [proof](results/csordas-vish
 
 ## 28 November 2026 — Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
 
-[Atharvsinh Jadav](https://github.com/Atharvsinh-codez) submitted a [computer-assisted argument](https://doi.org/10.5281/zenodo.24601452) with Gemini 4 Neon Extra High in [PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105). It concerns nonvanishing and the sign law for every even order and strict separation of the interior roots from order 132. The [review](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) records the December corrections, numerical checks and the scope of [Kornev’s separate sign theorem](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1).
+[Atharvsinh Jadav](https://github.com/Atharvsinh-codez) submitted a [computer-assisted argument](https://doi.org/10.5281/zenodo.24601452) with Gemini 4 Neon Extra High in [PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105). It concerns nonvanishing and the sign law for every even order and strict separation of the interior roots from order 132. The [review](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) records the December corrections, numerical checks and the scope of [Kornev’s separate sign theorem](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1). The proof relies on interval arithmetic and has been reviewed only by AI systems.
 
 ## 28 November 2026 — Stanley reconstruction with one bare vertex
 
