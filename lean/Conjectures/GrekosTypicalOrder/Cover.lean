@@ -17,7 +17,7 @@ namespace GrekosTypicalOrder
 open Finset Classical
 
 theorem exists_pair_of_rich {I : Finset ℕ} {ok : ℕ → ℕ → ℕ → ℕ → Prop} {lo hi : ℕ} {Ex : Finset ℕ}
-    {f : ℕ → ℕ → ℕ} (h : Rich I ok lo hi Ex f) {k s : ℕ} (hk : 0 < k) (hspec : ∃ i < k, ∃ j < k, ok k i j s ∧ s ≡ i + j [MOD k])
+    {f : ℕ → ℕ → ℕ} (h : Rich I ok lo hi Ex f) {k s : ℕ} (_hk : 0 < k) (hspec : ∃ i < k, ∃ j < k, ok k i j s ∧ s ≡ i + j [MOD k])
     (hs1 : lo ≤ s) (hs2 : s ≤ hi) (hs3 : s ∉ Ex) (hf : 1 ≤ f k s) :
     ∃ u ∈ I, ∃ v ∈ I, u + v = s := by
   obtain ⟨i, hi, j, hj, hok, hsij⟩ := hspec
