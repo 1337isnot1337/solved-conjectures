@@ -2,7 +2,7 @@
 
 [ProofAtlas rank 93](https://www.proofatlas.ai/open-problems/#problem-erdos-hajnal-conjecture) · [Erdős problem 61](https://www.erdosproblems.com/61) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/332)
 
-**Lean status:** none. Written partial result. The general conjecture remains open.
+**Lean status:** partial. The [relaxed and ordinary lift theorems](FORMALIZATION.md) are formalized in Lean; the equivalence of purity with the polynomial bound is not. Written partial result. The general conjecture remains open.
 
 The [Erdős–Hajnal conjecture](https://doi.org/10.1016/0166-218X(89)90045-0)
 asks whether, for every fixed finite simple graph $H$, every nonempty graph

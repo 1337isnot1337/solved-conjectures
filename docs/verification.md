@@ -1906,7 +1906,7 @@ The first two scripts check rational reflections, slice profiles, sign counts an
 
 ## Erdős–Hajnal conjecture
 
-Read the [relaxed lift proof](../results/erdos-hajnal-lifts/free-lifts.md) and [purity equivalence](../results/erdos-hajnal-lifts/sparse-reduction.md) with the [source and review notes](../results/erdos-hajnal-lifts/AUDIT.md). Check the pair replay, complement choices in the class descent, trimmed error sums and order of exponent choices. The [ordinary lift theorem](../results/erdos-hajnal-lifts/iterated-lifts.md) has a separate finite game argument. No computation enters the proofs.
+Read the [relaxed lift proof](../results/erdos-hajnal-lifts/free-lifts.md) and [purity equivalence](../results/erdos-hajnal-lifts/sparse-reduction.md) with the [source and review notes](../results/erdos-hajnal-lifts/AUDIT.md). Check the pair replay, complement choices in the class descent, trimmed error sums and order of exponent choices. The [ordinary lift theorem](../results/erdos-hajnal-lifts/iterated-lifts.md) has a separate finite game argument. No computation enters the proofs. Both lift theorems are proved in [`ErdosHajnalLifts.lean`](../lean/Conjectures/ErdosHajnalLifts.lean) and its submodules, which are part of the `scripts/verify_lean.sh` package gate; the purity equivalence is not. See the [formalization scope](../results/erdos-hajnal-lifts/FORMALIZATION.md).
 
 ## Erdős–Hajnal local triangles and global cliques
 

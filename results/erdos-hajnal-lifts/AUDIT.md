@@ -46,4 +46,4 @@ Further searches on 15 December covered ordinary graphs, purity, lifts,
 generalized niceness and polynomial Rödl. They found no earlier matching
 general purity implication. The polynomial Rödl and viral equivalences
 and path results are prior work. This is an internal mathematical review.
-There is no external refereeing, computational proof step or Lean verification.
+There is no external refereeing or computational proof step. The two lift theorems have since been [proved in Lean](FORMALIZATION.md); the rest has no Lean verification.
