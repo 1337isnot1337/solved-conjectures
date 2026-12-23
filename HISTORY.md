@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean proof of the Tutte limit for regular graphs
+
+New Lean modules prove that [the growth rate of the Tutte polynomial exists](results/random-cluster-regular/FORMALIZATION.md) on regular graphs with few short cycles and does not depend on the sequence, for $`x,y\gt0`$, on the axes for bridgeless graphs, and at the origin. No theorem is assumed. The explicit formulas are not formalized. The modules use only the standard axioms.
+
 ## 23 December 2026 — Lean proof of Dukes’s parity conjectures for signed involutions
 
 New Lean modules [prove Conjecture 4.1(iv) and (v)](results/dukes-signed-involutions/FORMALIZATION.md) for every $`n\ge4`$, with no assumed theorem. Ranks up to 160 are checked by kernel computation and larger ranks by a Fourier estimate whose constants differ from the written proof. The type B statements are not formalized. The modules use only the standard axioms.

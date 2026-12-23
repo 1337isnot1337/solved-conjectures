@@ -25,7 +25,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **13.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **38.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ✅ |
 | **14.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | 🟡 | **39.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ |
 | **15.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ✅ | **40.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
-| **16.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **41.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
+| **16.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **41.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ✅ |
 | **17.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ | **42.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ |
 | **18.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ | **43.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ |
 | **19.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ✅ | **44.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |

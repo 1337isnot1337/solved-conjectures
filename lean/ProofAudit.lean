@@ -17946,7 +17946,13 @@ run_cmd do
     `DukesSignedInvolutions.errorBound,
     `DukesSignedInvolutions.windowIneq_of_errorBound,
     `DukesSignedInvolutions.both_parities_of_window_from_161,
-    `DukesSignedInvolutions.gf_rec]
+    `DukesSignedInvolutions.gf_rec,
+    `RandomClusterRegular.universal_limit,
+    `RandomClusterRegular.universal_limit_of_pos,
+    `RandomClusterRegular.universal_limit_of_one_le,
+    `RandomClusterRegular.universal_limit_axis,
+    `RandomClusterRegular.universal_limit_origin,
+    `RandomClusterRegular.universal_limit_bridgeless]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
