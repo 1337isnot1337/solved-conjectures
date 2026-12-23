@@ -19,6 +19,10 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 
 **Partial Lean proof on research.** The [regular family](../lean/Conjectures/MajorityRegular.lean) covers degrees 0 through 4, degree 6, every degree at least 77 and a [marked-arc criterion at degree five](../lean/Conjectures/MajorityRegular/Marked.lean). The [verification guide](../research/majority-three-coloring/REGULAR-LEAN.md) explains the reduction to 36 odd degrees from 5 through 75. [Question 4](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open.
 
+## Strong Target pebbling on research
+
+For graphs satisfying the [common-neighbour condition](../research/strong-target/ROUTING.md#statement), [Lean proves](../research/strong-target/StrongTarget.lean) the full support discount $\pi(G,D)+s\le\pi_t(G)+1$ and the exact single-target threshold. The [move equivalence](../research/strong-target/PebblingSemantics.lean) checks the interpretation of both least masses. All 11 modules passed [local kernel replay](../research/strong-target/VERIFICATION.md#reproduction). General graphs remain outside this result.
+
 ## Féray’s positive non-power words
 
 **Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
