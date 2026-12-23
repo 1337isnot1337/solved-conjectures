@@ -17,7 +17,7 @@ In a $`B_2[g]`$ set, every integer has at most $`g`$ unordered representations a
 
 For two starts $`z\lt w`$, pair each point $`z+x`$ with $`w+d+e-x`$ for $`x\in\{0,d,e,d+e\}`$. The sum is fixed. The first three pairs have strictly increasing smaller entries. This proves uniqueness under the cap of two, as in the [written reflection argument](boxes.md#why-the-number-of-representations-matters).
 
-Under the cap of three, the last pair must coincide with an earlier unordered pair. The only possible gaps are $`w-z=d`$ and $`w-z=e`$. Thus three starts must be $`z,z+d,z+e`$, and applying the gap rule to the last two forces $`e=2d`$. Conversely, two copies starting at $`1,1+d`$ use at most six points. When $`e=2d`$, six consecutive terms of the progression starting at 1 with step $`d`$ give three copies. For a fixed sum distinct unordered representations are disjoint and at most one is diagonal, so six points always suffice for the cap of three.
+Under the cap of three, the last pair must coincide with an earlier unordered pair. The only possible gaps are $`w-z=d`$ and $`w-z=e`$. Thus three starts must be $`z,z+d,z+e`$, and applying the gap rule to the last two forces $`e=2d`$. Conversely, two copies starting at $`1,1+d`$ use at most six points. When $`e=2d`$, six consecutive terms of the progression starting at 1 with step $`d`$ give three copies. For a fixed sum distinct unordered representations are disjoint and at most one is diagonal, so $`r`$ representations of one sum use at least $`2r-1`$ points. Any set of at most six points therefore satisfies the cap of three.
 
 ## Counting in the digit charts
 

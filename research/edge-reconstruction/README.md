@@ -151,9 +151,11 @@ is open in this work.
 Direct written argument by OpenAI Codex for Cinna Davis, 14 December
 2026. The local signed equation is the ordinary counting identity
 behind the Nash-Williams method. Exact priority of the consequences
-has not been established. The original research note records no independent
-review. The [five-position Lean proof](CANCELLATION.md)
-checks cancellation from the signed identities in the published reduction.
+has not been established. The written argument has had no independent
+review. Parts 1–3 have since been proved in Lean on the publication branch
+([scope](https://github.com/1337isnot1337/solved-conjectures/blob/1ea657114da93b36ff5a5b780c601d69a7ad281c/results/edge-reconstruction/FORMALIZATION.md)).
+The [five-position Lean proof](CANCELLATION.md) checks only the cancellation
+from the signed identities in the published reduction.
 
 [Further reduction](REDUCTION.md) shows that the path case must occur
 whenever either second layer contains an edge, including mixed edges.
