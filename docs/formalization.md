@@ -108,6 +108,10 @@ Lean proves the uniform count, existence from order 84, the limiting lower densi
 
 Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Real inequalities and moment calculation](../lean/Conjectures/KovalevHardySeparation.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-kovalev-hardy-separation-20261126/receipt.json).
 
+## Erdős 1158 and the binary rank obstruction
+
+[BinaryBoxes.lean](../research/erdos-1158-four-dimensional-box/BinaryBoxes.lean) bounds the order of the binary offset Latin square by eight, verifies an attaining square and applies the plane and rank reductions from the published Lean module to all three splits of a four-part scalar lift.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).

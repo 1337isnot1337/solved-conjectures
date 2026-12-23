@@ -2,6 +2,8 @@
 
 [Research thread #1472](https://github.com/1337isnot1337/solved-conjectures/issues/1472) · [Sources and scope](sources.md) · [Author checks](REVIEW.md) · [Finite examples](verify.py)
 
+[Binary rank obstruction in Lean](BINARY.md) covers dimensions six and seven over the field of order two and gives a sharp bound for the auxiliary Latin square.
+
 What prevents a sharp three-dimensional construction from giving the conjectured exponent in four dimensions? The finite-difference lines extend to every odd extension degree. A rank obstruction appears when two arrays are paired.
 
 * **Four parts.** For four sets of size $q^{d+1}$, write each vertex as a label from a set of size $q^d$ and one free field coordinate. Add the four field coordinates to a table of the four labels and set the sum equal to zero. For $d\ge6$, every box-free table must have rank at least $d+1$ after centering across **each** split into two pairs. In particular no pairing of two arbitrary seven-dimensional arrays with arbitrary pair offsets yields the exponent $31/8$ in this way. [Rank theorem](paired.md) · [Dimension seven](seven.md) · [Explicit boxes](witness.py)

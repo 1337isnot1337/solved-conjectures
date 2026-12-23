@@ -110,6 +110,10 @@ Lean constructs a minimal extendable bipartite counterexample for every stated e
 
 Lean proves the uniform count, existence from order 84, the limiting lower density of 1/49, the one-color disjoint packing with limiting lower rate 1/4802, and the fixed disjoint-union Ramsey consequence. [Ramsey theorems](../lean/Conjectures/SteinerSailTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-steiner-sails-20261126/receipt.json).
 
+## Erdős 1158 and the binary rank obstruction
+
+**Partial Lean verification on research.** The [binary rank theorem](../research/erdos-1158-four-dimensional-box/BINARY.md) adds dimensions six and seven over the two-element field. The larger even fields in those dimensions and the unrestricted extremal exponent remain outside this verification.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).
