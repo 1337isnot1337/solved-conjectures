@@ -30,5 +30,10 @@ error caused by restricting the parity of their signs.
 * [Tracking issue #1684](https://github.com/1337isnot1337/solved-conjectures/issues/1684).
 
 This is a computer-assisted written proof with author checks. No
-independent mathematical review or Lean verification.
+independent mathematical review.
+
+**Lean status:** full for Conjecture 4.1(iv) and (v). [`DukesSignedInvolutions.lean`](../../lean/Conjectures/DukesSignedInvolutions.lean)
+and its submodules prove both parity statements for every $`n\ge4`$, with only
+the standard axioms and no assumed theorem. The type B statements are not
+formalized. See the [formalization scope](FORMALIZATION.md).
 [Research commit](https://github.com/1337isnot1337/solved-conjectures/tree/51d26992644bd8358863842c552fab873db53d90/research/dukes-signed-involutions).

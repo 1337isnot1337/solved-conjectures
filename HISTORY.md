@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean proof of Dukes’s parity conjectures for signed involutions
+
+New Lean modules [prove Conjecture 4.1(iv) and (v)](results/dukes-signed-involutions/FORMALIZATION.md) for every $`n\ge4`$, with no assumed theorem. Ranks up to 160 are checked by kernel computation and larger ranks by a Fourier estimate whose constants differ from the written proof. The type B statements are not formalized. The modules use only the standard axioms.
+
 ## 23 December 2026 — Lean disproof of Rivero's tail-equivalence conjecture
 
 New Lean modules [disprove the conjecture](results/rivero-tail-equivalence/FORMALIZATION.md) with no assumed theorem. For a compound Poisson process that drifts to minus infinity, the ratio of the two tails has limits below 13 and above 131 along two sequences. The process is simpler than the written one: it has no Brownian part and its jump law is discrete. The process with Brownian noise and the general two-sided bound are not formalized. The modules use only the standard axioms.

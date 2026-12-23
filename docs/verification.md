@@ -873,7 +873,7 @@ algebra verifier. There is no Lean formalization.
 The [argument](../results/dukes-signed-involutions/PROOF.md) uses exact initial rows before
 applying the uniform Fourier bounds. The [verification record](../results/dukes-signed-involutions/VERIFICATION.md)
 explains which signed statistic is used and how the finite check
-feeds the induction. The Python checks use only the standard library.
+The Lean module [`DukesSignedInvolutions.lean`](../lean/Conjectures/DukesSignedInvolutions.lean) and its submodules prove Conjecture 4.1(iv) and (v). See the [formalization scope](../results/dukes-signed-involutions/FORMALIZATION.md). feeds the induction. The Python checks use only the standard library.
 For the second implementation use a C++20 compiler and GMP with its
 C++ bindings. Keep assertions enabled in both languages.
 

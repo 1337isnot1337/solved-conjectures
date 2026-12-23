@@ -178,7 +178,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **185.** [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | ✅ | **332.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
 | **186.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | 🟡 | **333.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
 | **187.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 | **334.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
-| **188.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ⬜ | **335.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
+| **188.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ✅ | **335.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
 | **189.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ | **336.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
 | **190.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ✅ | **337.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
 | **191.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | ⬜ | **338.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |

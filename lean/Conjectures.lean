@@ -2652,3 +2652,4 @@ import Conjectures.BapatGurvitsStability
 import Conjectures.TriangularDnQuadruples
 import Conjectures.UnavoidableNearComplete
 import Conjectures.RiveroTailOscillation
+import Conjectures.DukesSignedInvolutions

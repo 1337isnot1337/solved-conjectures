@@ -17940,7 +17940,13 @@ run_cmd do
     `RiveroTailOscillation.separated_limits_nonarithmetic,
     `RiveroTailOscillation.ratio_not_convergent,
     `RiveroTailOscillation.tendsto_tail_div,
-    `RiveroTailOscillation.levy_proc]
+    `RiveroTailOscillation.levy_proc,
+    `DukesSignedInvolutions.both_parities,
+    `DukesSignedInvolutions.both_parities_le_160,
+    `DukesSignedInvolutions.errorBound,
+    `DukesSignedInvolutions.windowIneq_of_errorBound,
+    `DukesSignedInvolutions.both_parities_of_window_from_161,
+    `DukesSignedInvolutions.gf_rec]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
