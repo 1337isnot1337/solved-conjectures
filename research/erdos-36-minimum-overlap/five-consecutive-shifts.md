@@ -1,0 +1,113 @@
+# Five consecutive maximizing shifts are necessary for finite attainment
+
+**Research candidate, December 23 UTC.** Let $`a`$ be a binary word with $`n`$ red and $`n`$ blue unit cells on a board of length $`L=2n`$. Extend the red indicator $`a`$ and the blue indicator $`b=1-a`$ separately by zero. Put
+```math
+c_k=\sum_i a_i b_{i+k},\qquad m=\max_{k\in\mathbb Z}c_k,\qquad K=\{k:c_k=m\}.
+```
+
+**Theorem.** If $`K`$ contains no five consecutive integers, a balanced fractional profile on the same board has peak strictly below $`m`$. Consequently $`m/n`$ exceeds the limiting minimum overlap $`\mu`$. If every color run has length divisible by $`d`$, attainment would require an entire maximizing interval of length at least $`4d`$ in original units. Apply the theorem after dividing the lengths by $`d`$, then interpolate and dilate.
+
+The [previous theorem, part 2](four-consecutive-shifts.md) supplies ordinary distance exchanges except when four shifts tie on each sign and the ends have solid opposite colors for at least two cells each. Reflect if necessary so the word begins with `11` and ends with `00`. We handle these ends for every arrangement of the ties, including partitions passing the [endpoint test](plateau-exchanges.md#a-necessary-condition-on-sums-of-maximizing-shifts). The passage from a fractional profile to the strict inequality for $`\mu`$ uses the continuous characterization in [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704). See also [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) and [Haugland](https://arxiv.org/abs/1609.08000).
+
+## The move
+
+An ordinary distance exchange $`V_s`$ adds to each point the sum of the differences between its neighbors' original red heights and its own, counting only neighbors on the board at distance $`s`$. All exchanges below use the original colors. Write $`e_j`$ for the indicator of native cell $`j`$, numbered from zero. Set
+```math
+\begin{aligned}
+D&=4078,\qquad T=373,\\
+g&=a+(629V_{1/2}+315V_1+869V_{3/2})/D,\\
+f&=g+(T/D)(e_{L-2}-e_1).
+\end{aligned}
+```
+The last term takes red from the second cell at the left and gives it to the second cell at the right. The difference of indicators equals $`V_{L-2}-V_{L-1}`$. **This representation uses a negative weight.** The [complement construction](end-depths.md) for small perturbations does not directly implement these fixed amplitudes at arbitrary board size. If both end runs have length exactly two and $`L\ge8`$, the same difference equals $`V_{L-3}`$ because the two outer pairs at that distance have matching colors. This gives an ordinary nonnegative combination in that case.
+
+Subdivide into $`N=2L`$ half cells. Let $`A,B`$ be the repeated bits and $`G=Dg`$ on this grid. Allow any four real numbers $`0\le u_i\le T`$ for $`0\le i\le3`$. From $`G`$ form $`F`$ by subtracting $`u_i`$ at $`i`$ and adding it at $`N-1-i`$. Our choice for $`Df`$ is
+```math
+u^*=(0,0,T,T).
+```
+All transfers balance. The short moves change a height in numerator units by at most $`2(629+315+869)=3626`$, inward from its original value of zero or $`D`$. Even adding $`T`$ in the same direction keeps the result in the box. Define
+```math
+R_F(q)=\sum_{i\in I,\,i+q\in I}F_i(D-F_{i+q}),
+\qquad S=2D^2=33260168,
+```
+where $`I=\{0,\ldots,N-1\}`$ is the board. The overlap at shift $`q/2`$ is $`R_F(q)/S`$. It is affine between consecutive half-grid shifts, so it suffices to check the integer numerators.
+
+We prove $`R_{Df}(q)\le Sm-155`$ for every signed lag whenever there are no five consecutive maxima. For the proof below assume $`m\ge4`$, hence $`N\ge16`$. If $`m\le3`$, [White, Theorem 1](https://arxiv.org/pdf/2201.05704#page=2) gives $`n\le7`$ since $`m/n\ge\mu\gt0.379`$. The [checker](check_five_shift_condition.py) verifies the inequality directly for every balanced word with the stated ends and no five consecutive maxima through 16 cells. The [earlier short-word replay](plateau-exchanges.md#exact-replay-and-the-remaining-case) also gives ordinary exchanges in the small residual cases.
+
+## Interior lags
+
+Write the fine-grid kernel at offsets $`-3,\ldots,3`$ as
+```math
+H=(869,315,629,452,629,315,869).
+```
+With $`*`$ denoting convolution and $`X^\vee_i=X_{N-1-i}`$, the full-line extensions satisfy
+```math
+F=H*A+P+U^\vee,\qquad D\mathbf1_{[0,N)}-F=H*B+U+P^\vee,
+```
+where, at offsets $`-3,\ldots,3`$,
+```math
+\begin{aligned}
+P&=(-869,-1184,-1813,1813-u_0,1184-u_1,869-u_2,-u_3),\\
+U&=(0,0,0,u_0,u_1,u_2,u_3).
+\end{aligned}
+```
+Indeed the first three entries of $`P`$ remove the convolution outside the board. The next three restore the missing same-color neighbors before the transfer. The opposite end has the colors reversed.
+
+For $`4\le q\le N-8`$ and sign $`\epsilon`$, write $`q=2k+\phi`$ with $`\phi=0,1`$. In $`R_F(q)`$ the terms $`U^\vee`$ in red and $`U`$ in blue cannot contribute. Their partners would be outside the board, and the two discarded terms cannot pair with one another. In $`R_F(-q)`$ put blue first at lag $`q`$ and discard the two $`P`$ corrections by the same argument. The retained corrections at opposite ends are at least $`N-7`$ apart. Thus we have a common convolution term and two linear boundary terms.
+
+The convolution term is $`\sum_{j=-3}^4 w_{\phi,j}c_{\epsilon(k+j)}`$. For each offset $`s`$ of $`H*H`$, write $`s+\phi=2h+r`$ with $`r=0,1`$. Its weight contributes $`2-r`$ copies at $`h`$ and $`r`$ copies at $`h+1`$, since each original bit was repeated twice. The rows are
+```math
+\begin{aligned}
+w_0&=(2057792,4114170,6241408,8433428,6241408,4114170,2057792,0),\\
+w_1&=(755161,3042528,5329722,7502673,7502673,5329722,3042528,755161).
+\end{aligned}
+```
+Both sum to $`S`$. Every five successive entries in the list of deficits $`m-c_{\epsilon(k+j)}`$ include a positive integer, even across zero or beyond the board. For a lower bound on the loss from $`Sm`$, replace each positive deficit by one and minimize the dot product over the eight-bit masks hitting each of the four five-place windows.
+
+For a left correction $`X`$, group the coefficients of $`H*X`$ by $`\lfloor(s+\phi)/2\rfloor`$ at offset $`s`$. Indeed $`\sum_i X_i(H*B)_{i+q}=\sum_s(H*X)_s B_{q+s}`$ by symmetry, and the repeated bits agree within a group. Each group contributes at most the positive part of its sum. Reflection gives the same bound for the right term, even if the original bits used by the two terms overlap. Use $`X=P`$ for positive shifts and $`X=U`$ for negative shifts.
+
+| Phase | Least loss | Both positive-shift corrections at most | Both negative-shift corrections at most | Least slack |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | 6171962 | 6171604 | 6084376 | 358 |
+| 1 | 6084883 | 6084728 | 6084376 | 155 |
+
+Here $`u=u^*`$. For example, the phase-one groups for $`P`$ are $`(-755161,-3797689,-755277,-765769,-48,3042364,-10608)`$. Only one sum is positive. For $`U`$ the bound is $`4TD`$ in both phases. This proves strict descent at all interior lags.
+
+## The other lags work for every transfer
+
+For $`q\gt N-8`$ there are at most seven pairs on either sign, so $`R_F(\pm q)\le7D^2`$. At $`0\le q\le3`$ first use $`G`$, with $`u=0`$. The convolution loss from $`c_0=0`$ alone is at least $`4w_{\phi,-k}`$. For positive shifts and zero, the same grouping with $`P`$ at $`u=0`$ gives at most 9755152 for phase zero and 10616254 for phase one. There is no product of the two end corrections. For negative shifts, the left term now pairs $`P_i`$ with $`(H*B)_{i-q}`$. The latter vanishes at indices at most zero because blue starts at index four or later. The only possible positive contribution has $`q=1,i=2`$, at most $`869^2`$ per end.
+
+Changing a product of two factors in $`[0,D]`$ increases it by at most $`D`$ times the sum of their positive increments. At positive lag or zero only $`4-q`$ increased right red cells and $`4-q`$ increased left blue cells can participate. Add at most $`2(4-q)TD`$. At negative lags add at most $`8TD`$. In each case the total is smaller than $`4w_{\phi,-k}`$ by more than 155, as the checker verifies. This finishes the proof.
+
+## An exact test for ordinary exchanges, with no run-length bound
+
+Keep the solid opposite ends and $`m\ge4`$. For every interior lag the exact excess over the original peak in numerator units is
+```math
+E_{\epsilon q}(u)=R_G(\epsilon q)-Sm+
+\sum_{i=0}^3u_i\big(G_{q+i}-G_{N-1-q-i}-\epsilon D\big).
+```
+No two changed cells pair at such lags. Subtracting the two products affected by each depth gives the formula. The preceding small- and large-lag bounds apply without any condition on $`K`$.
+
+For nonincreasing $`u`$, take $`u_4=0`$ and add ordinary distances $`L-(i+1)/2`$ with weights $`(u_i-u_{i+1})/D`$ to the short move. Each such distance transfers one unit at the first $`i+1`$ depths before weighting. The allowed vectors are the convex hull of five prefixes $`p_h`$, equal to $`T`$ on the first $`h`$ depths and zero elsewhere, $`0\le h\le4`$. Form the matrix with rows indexed by signed interior lags and entries $`E_{\epsilon q}(p_h)`$.
+
+Either a convex combination of its columns is strictly negative in every row, giving an ordinary exchange, or a probability distribution on **at most five signed interior lags** gives a nonnegative average in each column. Indeed, in the four-dimensional simplex intersect the strict row half-spaces with the simplex. If the intersection is empty, finite Helly gives at most five already inconsistent rows. The finite minimax theorem on those rows gives the distribution. The converse follows by averaging. This alternative concerns only the specified family of moves.
+
+If no five consecutive shifts maximize, an obstructing distribution must charge both signs. The zero prefix works on all negative rows and the full prefix on all positive rows, by comparison with $`u^*`$ and the signs of the coefficients. More precisely, if $`\beta_i`$ denotes the distributional average of the coefficient of $`u_i`$, then
+```math
+\beta_0+\beta_1\ge155/T,\qquad \beta_2+\beta_3\le-155/T.
+```
+Compare the full and empty prefixes respectively with the strictly improving vector $`u^*`$.
+
+For the [54-cell example](end-depths.md) beginning `11001111`, the five column maxima are $`2265715,106791,-2057543,248536,2966587`$. The prefix of length two works although both extreme prefixes fail. The [52-cell control](clustered-shifts.md) already improves at the empty prefix.
+
+## Checks and scope
+
+```sh
+python3 -I -O -B check_five_shift_condition.py
+python3 -I -O -B check_four_shift_condition.py
+python3 -I -O -B check_plateau_exchanges.py
+```
+
+The new checker reuses the [clustered-shift calculation](check_clustered_shifts.py), independently groups the boundary coefficients and tests the exact overlap formula on 1,275 balanced words with the oriented ends through 16 cells and three larger examples. The eight-bit computation controls the interior at every length. The small-word check is needed only for $`m\le3`$.
+
+The bounded December 23 priority check covered the sources above, the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/), [bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html), the [previous audit](review.md), both permanent branches and [campaign history](https://github.com/1337isnot1337/solved-conjectures/issues/1278). The [earlier exchange work](https://github.com/1337isnot1337/solved-conjectures/pull/1308) supplied the reduction and stencil method. The second-cell transfer and the five-prefix test are proposed here. Independent mathematical review is pending. A nonnegative combination for every word, finite attainment with longer plateaus, and the exact value of $`\mu`$ remain open.
