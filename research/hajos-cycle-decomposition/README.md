@@ -2,13 +2,15 @@
 
 **Status** · Open. This note proves a four-edge-cut reduction. The general conjecture remains open. [Issue #501](https://github.com/1337isnot1337/solved-conjectures/issues/501)
 
+**Near-minimum cuts.** The [two-omission argument](TWO-OMISSIONS.md) extends the [routed splice](routed-even-cut.md) to cuts two above global edge connectivity with at most one repeated endpoint on each shore, for connectivity at least four. It treats both odd and even shore weights.
+
 ## Target and sources
 
 Every nonempty finite simple even graph on $n$ vertices should admit an edge partition into at most $\lfloor(n-1)/2\rfloor$ simple cycles. Here even means every vertex has even degree. The connected and disconnected formulations are equivalent by taking the union of the component decompositions, since the sum of the component budgets is at most the budget of the full graph.
 
 Lovász recorded Hajós’ original bound $\lfloor n/2\rfloor$ in *On covering of graphs* (1968), pp. 231–236. The equivalence with the sharp formulation is due to Dean. In the only differing case, a counterexample at order $2k$ to the sharp bound would require at least $k$ cycles. Identify one vertex in two disjoint copies. Every simple cycle lies in one copy, so the resulting graph on $4k-1$ vertices would require at least $2k$ cycles and violate the original bound. [Lovász](https://www.researchgate.net/publication/268652766_On_covering_of_graphs), [Dean](https://doi.org/10.1002/jgt.3190100307), [Fuchs, Gellert and Heinrich, §1](https://doi.org/10.1002/jgt.22516)
 
-Fan and Xu proved the projective-planar and $K_6^-$-minor-free cases and developed a reduction for a weighted multigraph formulation. Xu proved a connectivity restriction for counterexamples minimal under those reductions. Kim’s October 2026 preprint on Erdős–Gallai yields $O(n)$ cycles for these graphs. Searches on 2026-11-24 for the sharp bound, minimum counterexamples, and four-edge cuts found no full resolution or earlier proof of the reduction below. Priority remains provisional. [Fan and Xu](https://doi.org/10.1016/S0012-365X(01)00290-4), [Xu](https://sysmath.cjoe.ac.cn/jssc/CN/lexeme/showArticleByLexeme.do?articleID=44766), [Kim, v2](https://arxiv.org/abs/2610.07840v2)
+Fan and Xu proved the projective-planar case and the case of graphs with no $K_6^-$ minor and developed a reduction for a weighted multigraph formulation. Xu proved a connectivity restriction for counterexamples minimal under those reductions. Kim’s October 2026 preprint on Erdős–Gallai yields $O(n)$ cycles for these graphs. Searches on 2026-11-24 for the sharp bound, minimum counterexamples, and four-edge cuts found no full resolution or earlier proof of the reduction below. Priority remains provisional. [Fan and Xu](https://doi.org/10.1016/S0012-365X(01)00290-4), [Xu](https://sysmath.cjoe.ac.cn/jssc/CN/lexeme/showArticleByLexeme.do?articleID=44766), [Kim, v2](https://arxiv.org/abs/2610.07840v2)
 
 ## Four-edge-cut reduction
 

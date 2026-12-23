@@ -4,6 +4,8 @@
 
 For [the regular-graph Tutte limit](https://github.com/1337isnot1337/solved-conjectures/issues/1937), the [signed root proof](../research/tutte-growth-lean/README.md) follows the pins and exceptional weights after each edge deletion. The comparison first fixes a tree depth and then chooses a sufficiently large radius. The local limit is uniform in the graph and the root at each fixed interior field. Integrating the limit and controlling the boundary are separate tasks.
 
+For [near-minimum cuts in the Hajós problem](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md), [Lean](../research/hajos-cycle-decomposition/TwoOmissions.lean) checks the path and boundary counts, the paired omissions and the floor inequality. The proof uses global minimum-cut routing.
+
 The [discrete estimates](../research/discrete-bounds-lean/README.md) give statement-by-statement scope and missing hypotheses for the [graph and distance checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7955869392). The simple-quotient calculation verifies commutation modulo the original kernel. The graph lift has both the projection and the section, conditional on the given geometry. The Folkman bound still assumes a uniform hitting estimate, and the multipartite calculation uses a Lagrangian density equality. The planar circle integral supplements the existing proof of the independent-distance rate.
 
 ## Majority three-coloring of finite tournaments
