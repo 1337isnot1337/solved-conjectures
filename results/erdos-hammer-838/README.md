@@ -2,7 +2,7 @@
 
 **Related earlier work (note added 29 November 2026).** Nikol Savova's [`erdos-838-convex-subsets`](https://github.com/NikolSavova/erdos-838-convex-subsets), created 24 September 2026, already proves the upper coefficient one half, $`\limsup\log_2 f(N)/(\log_2 N)^2\le1/2`$. Its iterated order-type blow-ups come with exact substitution formulas for caps, cups and convex subsets. Cite it for that coefficient and the substitution counts. The binary-limit probability and the density exponent in this folder are not in it.
 
-**Lean status:** none.
+**Lean status:** none in the shared package.
 
 The binary Erdős–Szekeres order-type limit has convex-subset probability $`2^{-k^2/4+O(k\log k)}`$. Balanced substitutions give a quadratic exponent of at least one half for the minimum limiting density.
 
@@ -44,3 +44,7 @@ If you use these results, please credit the authors of the original problem and 
 - [The actual binary order-type limit has the exact recurrence and exponent](../../integrations/prove2me/missions/erdos-hammer-838/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_3c/Sol_Prove2MeErdosHammerConvexDensities_binary_probability.lean) · [@soup](https://prove2.me/submissions/1d3489be-8acd-4628-9ddc-61757c98f6eb) · 2026-12-18
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of a mission statement
+
+[Minimum limiting density has decay exponent at least one half](../../integrations/prove2me/missions/erdos-hammer-838/extremal-density.lean) · [Lean proof](../../integrations/mission-proofs/extremal_density.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the decay bound for the minimum limiting density, not the binary-limit goal above. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -8,3 +8,7 @@
 - [Sharp companion bounds on S²](TWO-SPHERE.md)
 - [Independent audit and scope](AUDIT.md)
 - [Discovery issue #494](https://github.com/1337isnot1337/solved-conjectures/issues/494)
+
+## External Lean proof of a mission statement
+
+[Sharp cumulative growth with exponent 7/8 on the two-sphere](../../integrations/prove2me/missions/steinerberger-small-average-eigenfunction-norms/two-sphere-bound.lean) · [Lean proof](../../integrations/mission-proofs/two_sphere_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the two-sphere companion bound. The mission goal is on the three-sphere. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

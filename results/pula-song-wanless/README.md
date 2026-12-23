@@ -4,7 +4,7 @@
 
 Proof of the named conjecture for every positive integer `m` and every integer `n>1`. Three internal reviews found no remaining mathematical gap. No earlier complete threshold proof was found in the public sources inspected; the source audit states the access and priority limits.
 
-**Lean status:** none. The scripts check formulas. The proof works for all parameters without relying on those checks.
+**Lean status:** none in the shared package. The scripts check formulas. The proof works for all parameters without relying on those checks.
 
 ## Result
 
@@ -46,3 +46,7 @@ python3 results/pula-song-wanless/verify.py
 ```
 
 The script checks generic symbolic derivative and crossing identities, 72 coefficient ODE/variance cases, 48 permanent-counting identities against an independent subset dynamic program, and 42 exact barycenter inequalities. These checks detect algebra or parameter-convention errors; they are not a finite substitute for the all-parameter proof.
+
+## External Lean proof of a mission statement
+
+[Full-support minimizer below the threshold](../../integrations/prove2me/missions/pula-song-wanless-permanent-threshold/cohesive-below-threshold.lean) · [Lean proof](../../integrations/mission-proofs/cohesive_below_threshold.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the previously known cohesive direction, not the threshold and uniqueness theorem proved here. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
