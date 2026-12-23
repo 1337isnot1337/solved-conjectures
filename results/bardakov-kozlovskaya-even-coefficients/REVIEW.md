@@ -69,13 +69,13 @@ The six runs of the [D checker](analyst/certify_G3_D_full_iv.py) used `--part D1
 The four main programs and two shared G3 modules used in this replay have the following SHA-256 digests. These refer to the revised files. The [original audit](AUDIT.md) identifies the earlier ones.
 
 - [certify_G1_minor.py](algebra/certify_G1_minor.py)
-  `793e82efff32fe000d7474892f1ab68fa7161f50fdcad0afe16404b5b1d138fa`
+  `3d5055da6b514b3fd95ba93ca8c0c80f0bc625e3ec288a5a64da2556f21e59ea`
 - [certify_G2_D0.py](algebra/certify_G2_D0.py)
   `7b23411a7e0bb6d6059490fcf2ea8321dff18444fad6519d8f763d35511702c3`
 - [certify_G3_ABC_full_iv.py](analyst/certify_G3_ABC_full_iv.py)
   `841376058d5b8757166cc5b7c8d54e2d70056b6163407a478a2cd5f3909da354`
 - [certify_G3_D_full_iv.py](analyst/certify_G3_D_full_iv.py)
-  `5b3725d2e238175aa2254726286bfaf3c97ba4f6866c82f1eb4ae2f6de1ad3a2`
+  `9fd17ed28010460f15f2f74bbb74410341a496e1476eb7beb8348ab459610fbe`
 - [g3_poles.py](analyst/g3_poles.py)
   `2ae02f94a4f2ba98d09e1139cef5d1262b2f557e6e7730c89741c48987ed4725`
 - [g3_annulus.py](analyst/g3_annulus.py)
