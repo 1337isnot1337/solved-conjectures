@@ -51,6 +51,9 @@ The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#c
 ## Strong Target pebbling on research
 
 For graphs satisfying the [common-neighbour condition](../research/strong-target/ROUTING.md#statement), [Lean proves](../research/strong-target/StrongTarget.lean) the full support discount $\pi(G,D)+s\le\pi_t(G)+1$ and the exact single-target threshold. The [move equivalence](../research/strong-target/PebblingSemantics.lean) checks the interpretation of both least masses. All 11 modules passed [local kernel replay](../research/strong-target/VERIFICATION.md#reproduction). General graphs remain outside this result.
+## Meyniel’s conjecture and two-turn staging
+
+**Partial Lean verification on research.** [The two-turn capture bound](../research/meyniel-guarded-staging/README.md) works for fractional stage assignments. It gives 19 cops for a guarded territory of 35 vertices with eight stages. The proof assumes confinement and initial placement.
 
 ## Féray’s positive non-power words
 
