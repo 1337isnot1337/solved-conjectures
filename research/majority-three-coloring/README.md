@@ -8,6 +8,8 @@ For the computer-assisted proof, start with the [three lemmas and reproduction c
 
 **[Regular digraphs (Question 4)](REGULAR.md).** Every regular degree at least 77 works for lists of three colors. The [Lean proofs](REGULAR-LEAN.md) cover degrees 0–4, 6 and at least 77, plus a [degree-five condition](REGULAR-DIGONS.md). Degrees five and six also have equitable colorings through order 17. For minimum outdegree at least 73, [repairing an initial coloring](CAPACITY-REPAIR.md) gives majority choice from arbitrary lists of three through order 4,874. At regular degree 73, [bounds on intersections or a partition into small groups](OVERLAP.md) suffice at arbitrary order for three common colors. The [short-walk theorem](REGULAR-WALKS.md) gives one sufficient hypothesis for all degrees. The regular question remains open in general.
 
+**[Disjoint target blocks](TARGET-BLOCKS.md).** Suppose every vertex has outdegree 73 and at least 64 out-neighbors in one of a disjoint family of 73-element sets. There are at least $2.96083^n$ majority choices from arbitrary lists of three, with no bound on indegree or order. The target may vary with the vertex. The same argument gives smaller exponential bounds at 62 and 63 hits.
+
 ## Original equitable bounds
 
 **Theorem.** Every tournament has an equitable three-coloring with at most two violations. If its minimum outdegree is at least $12$, at most one violation is needed. If it is at least $28$, none are needed. In addition, every $n$-vertex digraph with minimum outdegree greater than $7n/17$ has an equitable majority three-coloring.
