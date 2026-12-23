@@ -2180,10 +2180,6 @@ The [polynomial graph theorem](results/erdos-1192-quadratic-energy/) gives a sha
 
 [Read the history for 1–8 December](docs/history-2026-12-01-08.md), including the proof records, attribution changes and verification updates.
 
-## 29 November 2026 — Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
-
-[Atharvsinh Jadav](https://github.com/Atharvsinh-codez) submitted a [computer-assisted argument](https://doi.org/10.5281/zenodo.24601452) with Gemini 4 Neon Extra High in [PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105). It concerns nonvanishing and the sign law for every even order and strict separation of the interior roots from order 132. The [review](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) records the December corrections, numerical checks and the scope of [Kornev’s separate sign theorem](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1).
-
 ## 29 November 2026 — Partial results checked for earlier work
 
 The prior-resolution audit also screened the 32 entries listed as partial results on open problems.
@@ -2222,6 +2218,10 @@ A [prior-resolution audit of all 198 ranked results](docs/verification/prior-art
 ## 29 November 2026 — Csordas–Vishnyakova conjecture scope
 
 The [result page](results/csordas-vishnyakova/) and [proof](results/csordas-vishnyakova/PROOF.md#4-scope-and-the-role-of-the-growth-assumption) now explain that Conjecture 3.6 omits the genus hypothesis on purpose. The paper removes that hypothesis for the generalized real and complex Laguerre inequalities and conjectures the same for Cardon’s criterion. The counterexample shows that the extension fails for p(z)=z⁴+z²+1, while the paper’s Theorem 2.3 already covers p(z)=1+z². The result, its rank and its verification status are unchanged.
+
+## 28 November 2026 — Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
+
+[Atharvsinh Jadav](https://github.com/Atharvsinh-codez) submitted a [computer-assisted argument](https://doi.org/10.5281/zenodo.24601452) with Gemini 4 Neon Extra High in [PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105). It concerns nonvanishing and the sign law for every even order and strict separation of the interior roots from order 132. The [review](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) records the December corrections, numerical checks and the scope of [Kornev’s separate sign theorem](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1).
 
 ## 28 November 2026 — Stanley reconstruction with one bare vertex
 
