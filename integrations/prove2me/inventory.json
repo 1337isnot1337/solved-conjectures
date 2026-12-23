@@ -264,6 +264,20 @@
       ]
     },
     {
+      "id": "bardakov-kozlovskaya-even-slices",
+      "title": "Coefficient and sample signs for even-order multivalued groups",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2305.07261v1",
+      "scope": "For each even n ≥ 2, the integer coefficients of weighted degree n have sign (−1)^(b(c+1)+c). For n ≥ 132, 2 ≤ c, 3c+3 ≤ n and c < j with 2j+c < n, the value of the c-slice at sample j has sign (−1)^j. Both signs are strict.",
+      "difficulty": "advanced",
+      "mission": "bardakov-kozlovskaya-even-slices",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/595f307e78a10df37c37a212e6cee35f5f6bdec6/results/bardakov-kozlovskaya-even-coefficients/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/595f307e78a10df37c37a212e6cee35f5f6bdec6/results/bardakov-kozlovskaya-even-coefficients/REVIEW.md",
+      "catalogue": [
+        "bardakov-kozlovskaya-even-coefficients"
+      ]
+    },
+    {
       "id": "baricz-pogany-coefficients",
       "title": "Strict positivity of the Baricz–Pogány asymptotic coefficient differences",
       "status": "lean_complete",
