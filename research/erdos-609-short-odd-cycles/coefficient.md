@@ -105,16 +105,25 @@ Here $\sinh x/x\le(1-x^2)^{-1}$ for $0<x<1$ by the power series. The strengthene
 
 Run `python3 -I -B research/erdos-609-short-odd-cycles/check_coefficient.py` from the repository root. The [checker](check_coefficient.py) uses rational Taylor bounds for the exponentials, verifies the two probability estimates and their monotonicity, and checks the small cases and the cost.
 
-**Partial Lean verification.** For any nonempty finite list of positive weights, `Erdos609Moment.uniform_moment_le` proves integrability and the bound $15/4$ for the exponential moment of $\sum_j(\min_i T_i/T_j)^2$ at parameter $1/2$. The integral uses the box of independent uniforms above and its normalising density $\prod_i w_i$. The reduction to that box from the original weights, the other sections and the complete $64k^2$ conclusion remain written arguments. There has been no independent mathematical review.
+**Full Lean verification of the upper bound.** [Erdos609Full.lean](Erdos609Full.lean) proves `Erdos609ShortOddCycles.erdos609_short_odd_cycle_64` for every $k\ge1$ and every edge colouring as stated above. Its covering form, `exists_short_odd_cycle_of_cover_64`, allows the colour graphs to overlap, provided they cover every pair of distinct vertices. The odd cycle is a `SimpleGraph.Walk.IsCycle` in a single colour. Neither theorem assumes a probability bound or a result from the written proof. The verification concerns the upper bound. The growth order remains open.
 
-To check the standalone research module, run the following from `lean/` with the pinned Mathlib dependencies available.
+### Formal argument
+
+- For $1\le k\le13$, the order of the graph already suffices. If no colour contains an odd cycle, parity from a chosen representative of each connected component gives an injection into the $k$-bit strings.
+- For $k\ge14$, the [moment estimate](Erdos609Moment.lean) applies to any finite nonempty box of independent uniform coordinates. The [weight selection](Erdos609Weights.lean) uses the change of variables $T_j=U_j/w_j$ and integrates over the smaller cube where $e^{-k}<U_j\le1$. This bounds the reciprocal weights $X_j=U_j^{-2}$ by $e^{2k}$. In the product over all colours the truncated domain has volume at least $3/4$. The integral of the sum of the exponential scores over all vertices is strictly less than $(3/4)e^{17k/8}$. Hence a single choice works at every vertex. The [numerical estimates](Erdos609Estimates.lean) prove these inequalities for the whole range.
+- To keep all $w_j$ positive even across components, the graph argument takes $w_j^2$ to be the larger of $b_{xj}$ and $\delta=q^{32k^2}$. For the two summands $a,b$ of $b_{xj}$, one is at most $\delta$. Therefore $\max(\delta,a+b)\le |a-b|+2\delta$. Since $\delta X_j\le 1/400$, this still gives the factor $200/199$. The resulting cost is at most $1309/7960$.
+- The [patch](coefficient-64.patch) generalises the existing signed labels to real square roots of weights and raises the dimension lemma's cost allowance to $1/6$. In the coordinate proof the diagonal error is at most $3/16$ and the other error factor is at most $2/5$. Iterating the frame bound gives a constant below $2+1/40$, whose product with $2/5$ is less than $1-3/16$. The original kernel and dimension arguments then apply.
+
+### Reproduction
+
+The [verification script](verify_64.py) reads eight support modules from [the published source at `771568fb`](https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/lean/Conjectures/Erdos609ShortOddCycles). It patches three of them in a temporary directory. The five unchanged modules provide the graph, tensor, Clifford, block and Cauchy lemmas. The script compiles these eight and the four research modules with warnings as errors. It also reads both theorem types from the published `Main.lean` and checks that the new proofs inhabit those types with only the coefficient changed.
+
+Use a checkout containing this research revision and commit `771568fb6027580e55cb890dc08eb4b76682cced`. If that commit is missing from a shallow clone, first run `git fetch https://github.com/1337isnot1337/solved-conjectures.git 771568fb6027580e55cb890dc08eb4b76682cced`. From the repository root, with Python 3.10+ and the pinned Lean toolchain, run the following. The cache step is only needed if Mathlib is not already built.
 
 ```sh
-mkdir -p .lake/build/lib/lean
-lake env lean -j2 -M4500 -DwarningAsError=true -R ../research/erdos-609-short-odd-cycles \
-  -o .lake/build/lib/lean/Erdos609Moment.olean \
-  ../research/erdos-609-short-odd-cycles/Erdos609Moment.lean
-lake env leanchecker -v Erdos609Moment
+cd lean
+lake exe cache get
+lake env python3 -I -B ../research/erdos-609-short-odd-cycles/verify_64.py
 ```
 
-The axiom reports for `moment_integral_le` and `uniform_moment_le` list only `propext`, `Classical.choice` and `Quot.sound`.
+The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). Both final theorems use only `propext`, `Classical.choice` and `Quot.sound`. The verifier rejects unexpected axiom reports and runs `leanchecker` on all twelve proof modules. The shared package is unchanged. This research result awaits independent mathematical review.

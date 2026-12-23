@@ -288,7 +288,7 @@ def ratio (x : Fin (n + 1) → ℝ) : ℝ :=
 private lemma box_measurable (w : Fin (n + 1) → ℝ) : MeasurableSet (box w) :=
   MeasurableSet.univ_pi fun _ => measurableSet_Ioc
 
-private lemma ratio_measurable : Measurable (ratio (n := n)) := by
+lemma ratio_measurable : Measurable (ratio (n := n)) := by
   have hm : Continuous (fun x : Fin (n + 1) → ℝ => univ.inf' univ_nonempty x) :=
     Continuous.finset_inf'_apply (f := fun (j : Fin (n + 1)) (x : Fin (n + 1) → ℝ) => x j) univ_nonempty
       (fun i _ => continuous_apply i)
