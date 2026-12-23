@@ -41,7 +41,7 @@ Let $r$ be the smallest fixed point in $[0,1]$ of $t\mapsto (B(t)/A(t))^{d-1}$. 
 
 * [Signed interpolation](signed.md) proves the formula for $0\le x\lt1$. Here a sum over edge subsets has terms of both signs. Deleting and contracting down to trees controls the cancellation when branches meet again. Pinning one vertex per component allows integration up to the desired endpoint.
 * [Component interpolation](pressure.md) and [the random-cluster limit](limit.md) handle $0\lt q\lt2$. The [Tutte conversion and connectivity argument](tutte.md) include $x=1$, where the direct conversion degenerates.
-* The [source audit](AUDIT.md) and [checks](check.py) distinguish the proof from finite consistency tests. Written proof, no Lean verification or external refereeing. No independent referee report.
+* The [source audit](AUDIT.md) and [checks](check.py) distinguish the proof from finite consistency tests. Written proof; existence of the limit is [verified in Lean](FORMALIZATION.md), with bridgeless graphs on $`x=0`$, $`y\gt0`$; the explicit formulas are not. No external refereeing. No independent referee report.
 
 The [Durham seminar of 2 April 2026](https://www.maths.dur.ac.uk/seminars/pastseminars.html#107968) announced work of Borbényi, Bencs, Csikvári and Csóka on the free energy for $q>1$. We claim no priority for that overlap. The fixed-point expression in [Section 4.1 of the random-cluster paper](https://real.mtak.hu/191052/1/s00220-022-04552-1.pdf#page=44) gives the correct limit for $1\lt q\lt2$. The [printed angular maximum needs a smaller interval](limit.md#why-the-printed-angular-interval-fails). We count the full Tutte result once.
 

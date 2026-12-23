@@ -141,8 +141,8 @@ uses explicit fill values and asserts the initial entries and
 endpoints. The Python calculation is independent of this issue.
 
 OpenAI Codex developed the proof and performed these checks for
-Cinna Davis’s project on 12 December 2026 UTC. There is **no
-independent mathematical review or Lean verification**.
+Cinna Davis’s project on 12 December 2026 UTC. There is **no independent mathematical review**. Lean covers only Conjecture
+4.1(iv) and (v); see [the formalization](FORMALIZATION.md).
 
 ## Earlier work and search limits
 
