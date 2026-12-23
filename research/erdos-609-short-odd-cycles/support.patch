@@ -1,0 +1,131 @@
+--- a/Conjectures/Erdos609ShortOddCycles/Construction.lean
++++ b/Conjectures/Erdos609ShortOddCycles/Construction.lean
+@@ -29,7 +29,7 @@
+ section Construction
+
+ variable {V : Type*} [Fintype V] [DecidableEq V] {k : ℕ}
+-  (G : Fin k → SimpleGraph V) (p : ℝ) (lv : Fin k → V → ℕ)
++  (G : Fin k → SimpleGraph V) (p : ℝ) (lv : Fin k → V → ℝ)
+
+ /-- The norm `n_{ix} = ‖u_{ix}‖₂`. -/
+ noncomputable def nn (i : Fin k) (x : V) : ℝ :=
+--- a/Conjectures/Erdos609ShortOddCycles/Dimension.lean
++++ b/Conjectures/Erdos609ShortOddCycles/Dimension.lean
+@@ -341,18 +341,16 @@
+   rw [Finset.sum_eq_single x (fun y _ hy => by simp [Ne.symm hy]) (by simp)]
+   simp
+
+-/-- **Section 1 of the proof.** A factorization on the edges with small total cost at each
+-vertex forces `|V| ≤ 2^|ι|`. -/
+-theorem card_le_of_factorization (adj : ι → V → V → Prop)
++private theorem kernel_of_factorization (adj : ι → V → V → Prop)
+     (hcover : ∀ x y, x ≠ y → ∃ i, adj i x y) (Ωs : Finset I) (hΩ : 0 < Ωs.card)
+     (P α β : ι → V → Matrix I I ℝ) (r : ι → V → ℝ)
+     (hPs : ∀ i x, (P i x)ᵀ = P i x) (hPi : ∀ i x, P i x * P i x = P i x)
+-    (hPsupp : ∀ i x a b, a ∉ Ωs → P i x a b = 0)
+     (htr : ∀ i x, ∑ a ∈ Ωs, P i x a a = (Ωs.card : ℝ) / 2)
+     (hedge : ∀ i x y, adj i x y → P i x * (α i x)ᵀ * β i y * P i y = P i x * P i y)
+     (hα : ∀ i x, Bnd (α i x) (r i x)) (hβ : ∀ i x, Bnd (β i x) (r i x))
+     (hr0 : ∀ i x, 0 ≤ r i x) (hr : ∀ x, ∑ i, r i x ≤ 1 / 8) :
+-    Fintype.card V ≤ 2 ^ Fintype.card ι := by
++    ∀ w : V → (ι → I) → ℝ, (∀ x, Pk P x *ᵥ w x = w x) →
++      ∑ x, w x = 0 → ∀ x, w x = 0 := by
+   classical
+   set α' : ι → V → Matrix I I ℝ := fun i x => -α i x with hα'def
+   have hα' : ∀ i x, Bnd (α' i x) (r i x) := fun i x => (hα i x).neg
+@@ -405,7 +403,18 @@
+   set c := 12 / 7 + K / 3 ^ m with hc
+   have hcpos : 0 < c := by positivity
+   have hlt : c * (1 / 3) < 1 - 1 / 7 := by rw [hc]; nlinarith
+-  have hker := kernel_zero P hPs hPi α' β r hα' hβ hr0 Ωs hΩ htr hoff hcpos (hiter m) hδ hε hlt
++  exact kernel_zero P hPs hPi α' β r hα' hβ hr0 Ωs hΩ htr hoff hcpos (hiter m) hδ hε hlt
++
++/-- The dimension count given injectivity of summation on the ranges. -/
++theorem card_le_of_kernel (Ωs : Finset I) (hΩ : 0 < Ωs.card)
++    (P : ι → V → Matrix I I ℝ)
++    (hPs : ∀ i x, (P i x)ᵀ = P i x) (hPi : ∀ i x, P i x * P i x = P i x)
++    (hPsupp : ∀ i x a b, a ∉ Ωs → P i x a b = 0)
++    (htr : ∀ i x, ∑ a ∈ Ωs, P i x a a = (Ωs.card : ℝ) / 2)
++    (hker : ∀ w : V → (ι → I) → ℝ, (∀ x, Pk P x *ᵥ w x = w x) →
++      ∑ x, w x = 0 → ∀ x, w x = 0) :
++    Fintype.card V ≤ 2 ^ Fintype.card ι := by
++  classical
+   -- dimension count
+   by_contra hN
+   rw [not_le] at hN
+@@ -518,6 +527,21 @@
+   ext1
+   exact this
+
++/-- **Section 1 of the proof.** A factorization on the edges with small total cost at each
++vertex forces `|V| ≤ 2^|ι|`. -/
++theorem card_le_of_factorization (adj : ι → V → V → Prop)
++    (hcover : ∀ x y, x ≠ y → ∃ i, adj i x y) (Ωs : Finset I) (hΩ : 0 < Ωs.card)
++    (P α β : ι → V → Matrix I I ℝ) (r : ι → V → ℝ)
++    (hPs : ∀ i x, (P i x)ᵀ = P i x) (hPi : ∀ i x, P i x * P i x = P i x)
++    (hPsupp : ∀ i x a b, a ∉ Ωs → P i x a b = 0)
++    (htr : ∀ i x, ∑ a ∈ Ωs, P i x a a = (Ωs.card : ℝ) / 2)
++    (hedge : ∀ i x y, adj i x y → P i x * (α i x)ᵀ * β i y * P i y = P i x * P i y)
++    (hα : ∀ i x, Bnd (α i x) (r i x)) (hβ : ∀ i x, Bnd (β i x) (r i x))
++    (hr0 : ∀ i x, 0 ≤ r i x) (hr : ∀ x, ∑ i, r i x ≤ 1 / 8) :
++    Fintype.card V ≤ 2 ^ Fintype.card ι := by
++  exact card_le_of_kernel Ωs hΩ P hPs hPi hPsupp htr
++    (kernel_of_factorization adj hcover Ωs hΩ P α β r hPs hPi htr hedge hα hβ hr0 hr)
++
+ end Final
+
+ end Erdos609ShortOddCycles
+--- a/Conjectures/Erdos609ShortOddCycles/Labels.lean
++++ b/Conjectures/Erdos609ShortOddCycles/Labels.lean
+@@ -12,7 +12,7 @@
+ * `pf G p b x z = s(d_b(x,z)) p^{d_b(x,z)}`;
+ * `mu G p x z = max(pw false, pw true)`, the square root of the larger summand of `b_{xz}`;
+ * `uv G p lv x z = X_z (q^{d_+} - q^{d_-})` and `Fv G p lv b x z = √X_z s(d_b) q^{d_b/2}`,
+-  with `X_z = 4^{lv z}`.
++  with `X_z = (lv z)^2`.
+
+ `uv_edge` is the identity `u_x(z) + u_y(z) = β (f_+(x,z) f_-(y,z) + f_-(x,z) f_+(y,z))`.
+ -/
+@@ -26,7 +26,7 @@
+
+ section Labels
+
+-variable {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V) (p : ℝ) (lv : V → ℕ)
++variable {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V) (p : ℝ) (lv : V → ℝ)
+
+ open Classical in
+ /-- `p^{d_b(x,z)}`, or `0` if `z` is not reachable from `x` by a walk of parity `b`. -/
+@@ -40,11 +40,11 @@
+ /-- `max(p^{d_+(x,z)}, p^{d_-(x,z)})`. -/
+ noncomputable def mu (x z : V) : ℝ := max (pw G p false x z) (pw G p true x z)
+
+-/-- The signed label `u_x(z) = X_z (p^{2 d_+(x,z)} - p^{2 d_-(x,z)})`, `X_z = 4^{lv z}`. -/
+-noncomputable def uv (x z : V) : ℝ := ((2 : ℝ) ^ lv z) ^ 2 * (pw G p false x z ^ 2 - pw G p true x z ^ 2)
++/-- The signed label `u_x(z) = X_z (p^{2 d_+(x,z)} - p^{2 d_-(x,z)})`, `X_z = (lv z)^2`. -/
++noncomputable def uv (x z : V) : ℝ := (lv z) ^ 2 * (pw G p false x z ^ 2 - pw G p true x z ^ 2)
+
+-/-- `f_b(x,z) = 2^{lv z} s(d_b(x,z)) p^{d_b(x,z)}`. -/
+-noncomputable def Fv (b : Bool) (x z : V) : ℝ := (2 : ℝ) ^ lv z * pf G p b x z
++/-- `f_b(x,z) = (lv z) s(d_b(x,z)) p^{d_b(x,z)}`. -/
++noncomputable def Fv (b : Bool) (x z : V) : ℝ := lv z * pf G p b x z
+
+ variable {G p}
+
+@@ -55,7 +55,7 @@
+   · rfl
+
+ theorem Fv_sq (b : Bool) (x z : V) :
+-    Fv G p lv b x z ^ 2 = ((2 : ℝ) ^ lv z) ^ 2 * pw G p b x z ^ 2 := by
++    Fv G p lv b x z ^ 2 = (lv z) ^ 2 * pw G p b x z ^ 2 := by
+   rw [Fv, mul_pow, pf_sq]
+
+ theorem pw_nonneg (hp : 0 ≤ p) (b : Bool) (x z : V) : 0 ≤ pw G p b x z := by
+@@ -98,7 +98,7 @@
+   have h1 := pw_edge hp h z
+   have h2 := pw_edge hp h.symm z
+   unfold uv Fv
+-  linear_combination ((2 : ℝ) ^ lv z) ^ 2 * h1 + ((2 : ℝ) ^ lv z) ^ 2 * h2
++  linear_combination (lv z) ^ 2 * h1 + (lv z) ^ 2 * h2
+
+ /-- Without odd cycles of length at most `2T`, one of the two distances exceeds `T`. -/
+ theorem pw_small (hp : 0 ≤ p) (hp1 : p ≤ 1) {T : ℕ}

@@ -2,9 +2,29 @@
 
 ## Partial results in separate Lean packages
 
+For [Erdős 609](https://github.com/1337isnot1337/solved-conjectures/issues/1371), the [research proof](../research/erdos-609-short-odd-cycles/coefficient.md#formal-argument) gives a monochromatic odd cycle of length at most $23k^2$ for every positive colour count. [Separated centres](../research/erdos-609-short-odd-cycles/Erdos609Centers.lean) allow weight indices to be shared across components. The [replay script](../research/erdos-609-short-odd-cycles/verify_bound.py) reuses the published graph and matrix modules at a fixed revision.
+
+The [triangle-free thinning argument](../research/davies-jenssen-high-degree-padding/THINNING.md#lean-verification) proves the four-thirds bound at independence density at least $1/10$ in Lean. The proof now supplies the published Radziszowski–Kreher edge bound and verifies the degree and order corollaries. The [standalone verifier](../research/davies-jenssen-high-degree-padding/verify_thinning.py) checks six theorem signatures and their axioms and replays all 16 modules.
+
+The [switching supplement](../research/switching-main-eigenvalues/FORCED.md#reproduction-and-scope) verifies a test for whether a binary functional avoids every forbidden fibre. The test is exact when at most four constraints survive elimination, which covers block dimensions summing to at most nine. The passage from graphs to this model is a written proof.
+
+The [cyclic packing proof](../research/ryser-brualdi-stein/CYCLIC-PACKING.md) translates pairs of diagonals and applies the existing binary extension theorem to each pair. Symbol counts use a cyclic shift, so the base order can be even or composite.
+
 For [the regular-graph Tutte limit](https://github.com/1337isnot1337/solved-conjectures/issues/1937), the [signed root proof](../research/tutte-growth-lean/README.md) follows the pins and exceptional weights after each edge deletion. The comparison first fixes a tree depth and then chooses a sufficiently large radius. The local limit is uniform in the graph and the root at each fixed interior field. Integrating the limit and controlling the boundary are separate tasks.
 
+The [Strong Target extension](../research/strong-target/VERIFICATION.md) verifies simultaneous pebbling demands for graphs satisfying a common-neighbour condition. The [standalone verifier](../research/strong-target/verify_routing.py) checks the formal statements, audits 14 axiom reports and replays all 11 modules, including the exact single-target formula and the conversion from integer move counts to legal moves.
+
+For [near-minimum cuts in the Hajós problem](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md), [Lean](../research/hajos-cycle-decomposition/TwoOmissions.lean) checks the path and boundary counts, the paired omissions and the floor inequality. The proof uses global minimum-cut routing.
+
+The [three-type floor criterion](../research/efx-additive-goods/THREE-TYPE-FLOOR.md) uses the line completion theorem and a finite perturbation preserving every strict bundle comparison. The perturbation step establishes existence even for zero rows.
+
 The [discrete estimates](../research/discrete-bounds-lean/README.md) give statement-by-statement scope and missing hypotheses for the [graph and distance checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7955869392). The simple-quotient calculation verifies commutation modulo the original kernel. The graph lift has both the projection and the section, conditional on the given geometry. The Folkman bound still assumes a uniform hitting estimate, and the multipartite calculation uses a Lagrangian density equality. The planar circle integral supplements the existing proof of the independent-distance rate.
+
+For [metric lines of aspect ratio at most two](../research/chen-chvatal/SHARP-ORDER.md), the [standalone Lean verification](../research/chen-chvatal/VERIFICATION.md) proves matching lower and upper orders for all $n\ge 2$. A separate statement check counts lines as subsets of the original metric space.
+
+The [regular path expansion](../research/favaron-genest-kouider/README.md#checks-and-formal-scope) verifies the endpoint count and the degree-five splice in Lean. The argument for arbitrary odd primes is a written proof using the seating theorem.
+
+The [pentagon cuts for Erdős 23](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) verify the weighted bipartite-remainder argument at odd girth five. The proof also checks sharpness and characterizes equality with missing edges for a specified map to the pentagon.
 
 ## Majority three-coloring of finite tournaments
 
@@ -17,6 +37,10 @@ The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines a
 ## Ruzsa’s question on progressions in uniform sets
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../research/deng-tidor-zhao-symmetric-progressions/coloring/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
+
+## Meyniel’s conjecture and two-turn staging
+
+The [triangular-budget proof](../research/meyniel-guarded-staging/MeynielTriangular.lean) uses greedy deletion, assigns each vertex to a minimum-price stage in its support and rounds only once. The [argument and replay](../research/meyniel-guarded-staging/README.md) give an exact maximum over integral load vectors.
 
 ## Féray’s positive non-power words
 
@@ -44,6 +68,10 @@ Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centraliz
 
 Lean proves the root comparison for indices 6–50 at every real parameter at least one. It constructs the unique positive saddle, proves Fourier inversion for the ordinary coefficients, and reduces strict log-concavity at every index from 501 onward to two explicit inequalities. [Reduction](../lean/Conjectures/OrdinaryDarcaisFourierReduction.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-ordinary-darcais-fourier-20261126/receipt.json).
 
+## Rota’s basis conjecture: conditional flag transfer from adapted rows
+
+The [adapted-row proof](../research/rota-basis-conjecture/RotaAdapted.lean) contracts consecutive flag sets, enumerates each quotient base by its rank and recovers permutations of the original input slots after the prescribed-block transfer. The [verification note](../research/rota-basis-conjecture/ADAPTED-ROWS.md) lists the order and quotient hypotheses.
+
 ## Alexandersson’s graphical dist conjecture
 
 Lean verifies the 71-vertex graph and its 310 edges, the triangle insertion law, exactly two nonreal roots of the computed coefficient polynomial, and every limiting root for each positive even order. The full orientation-count identity and convergence to the graph family remain in the written proof. [Lean root and graph theorems](../lean/Conjectures/GraphicalDistTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-graphical-dist-20261126/receipt.json).
@@ -67,6 +95,10 @@ Lean proves the original counterexample from the integer points of a full-suppor
 ## Mallik–Diwan–Kothari degree-count conjecture
 
 Lean constructs a minimal extendable bipartite counterexample for every stated even order and verifies its exact edge and degree counts. Explicit permutations identify the original 16-vertex search witness with the smallest family member. [Counterexample family](../lean/Conjectures/MallikDegreeTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-mallik-degree-20261126/receipt.json).
+
+## Berge–Fulkerson covers and labelled edge copies
+
+The [doubled-graph proof](../research/berge-fulkerson/BergeLifts.lean) assigns the two matching positions containing each edge bijectively to its two copies. It reuses the existing projection for the converse implication. The [proof and replay](../research/berge-fulkerson/LABELLED-LIFTS.md) explain how the count treats repeated matchings.
 
 ## The Steiner triple system sail problem
 

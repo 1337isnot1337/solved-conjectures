@@ -1,6 +1,8 @@
 # Switching conjecture for main eigenvalues
 
-**Status: partial progress, not a resolution.** Research issue [#306](https://github.com/1337isnot1337/solved-conjectures/issues/306). Written mathematical proofs, with exact computational diagnostics for the modular criterion; not Lean verified. Priority and independent specialist review remain unestablished.
+**Partial results for [issue #306](https://github.com/1337isnot1337/solved-conjectures/issues/306).** The spectral arguments have written proofs and the modular criterion has exact computational checks. The general switching conjecture remains open. Priority and independent specialist review remain unestablished.
+
+**Modular refinement.** [Forced binary equations](FORCED.md) decide the mod-4 certificate whenever at most four constraints survive per component, including every graph through order nine. [Lean](ForcedModFour.lean) verifies the affine decision theorem. A failed certificate leaves the switching question open.
 
 **December 12 update.** The [rank criterion and general bound](KOSZUL.md) give a switching missing at most half the simple integer eigenvalues, rounded down, with every other eigenvalue main. In particular the missing count is at most a constant times the cube root of the number of edges. For trees a [different argument](SQUARES.md) hits every eigenvalue with rational square. The [finite reduction](FINITE.md) shows how to add further conditions of sufficiently large dimension. It also gives decision procedures for individual graphs and for all graphs or all trees within a given maximum degree bound. The sizes of the universal tests can be enormous.
 
