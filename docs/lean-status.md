@@ -25,6 +25,10 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 
 **Complete Lean proof of the tournament case.** [The theorem](../lean/Conjectures/MajorityTournament.lean) gives a coloring with no violations and imposes no balance condition. The [verification guide](../research/majority-three-coloring/LEAN.md) gives the checks and the differences from the written calculation. The unrestricted digraph conjecture and a formal running-time bound are outside this result.
 
+## Two omissions at near-minimum cuts on research
+
+The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#checks-and-scope) verifies the selection of two disjoint traces, a full boundary pairing in each block and the splice budget. The graph routing and cycle replacement are written proofs.
+
 ## Majority three-coloring of regular digraphs
 
 **Partial Lean proof on research.** The [regular family](../lean/Conjectures/MajorityRegular.lean) covers degrees 0 through 4, degree 6, every degree at least 77 and a [marked-arc criterion at degree five](../lean/Conjectures/MajorityRegular/Marked.lean). The [verification guide](../research/majority-three-coloring/REGULAR-LEAN.md) explains the reduction to 36 odd degrees from 5 through 75. [Question 4](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open.
