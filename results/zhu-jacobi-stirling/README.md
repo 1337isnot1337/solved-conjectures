@@ -25,7 +25,7 @@ The conjecture is the unweighted assertion in §5.2 of Zhu's paper, immediately 
 ## Review and priority
 
 A separate internal audit checked the source normalization, derived the polynomial identity independently, and verified the strict interior counterexample. The [source audit](SOURCES.md) records primary and adjacent papers, both search engines, and public solution archives. No earlier disproof was located within the stated search scope. The audit lists the source-access and indexing limits.
-
+**Independent result.** Joshua W. Davis found the same 3 by 3 counterexample independently on 10 November 2026 and posted it on 21 November 2026: [Hankel positivity of row polynomials of column-weight triangles](https://doi.org/10.5281/zenodo.24332239). The paper derives it from a general statement. For any triangle with T(n,k) = T(n-1,k-1) + w_k T(n-1,k), the top coefficient of the leading k by k Hankel determinant is the Hankel determinant of the forward differences of the weights at 0. For a quadratic weight with leading coefficient A that is -4A^2 at size 3, so every quadratic weight fails. The central factorial and Legendre–Stirling row polynomials are examples.
 **Lean status:** The [Lean proof](../../lean/Conjectures/ZhuJacobiStirling.lean) formalizes the recurrence, the actual matrix determinant and polynomial identity, the coefficient −4, the full quantified conjecture and its negation, and the stated negative region over linearly ordered fields. Its standalone strict source check, all-owned axiom audit and stock-kernel replay passed. The combined repository gate for this registration is pending.
 
 ## Reproduce
