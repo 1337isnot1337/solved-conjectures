@@ -1,6 +1,6 @@
 # Sources, scope and self-audit
 
-Research record for [issue 1636](https://github.com/1337isnot1337/solved-conjectures/issues/1636), 12 December 2026. This is a self-audit of the [written proof](PROOF.md). There has been no independent mathematical review, Lean verification or external refereeing. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure.
+Research record for [issue 1636](https://github.com/1337isnot1337/solved-conjectures/issues/1636), 12 December 2026. This is a self-audit of the [written proof](PROOF.md). There has been no independent mathematical review or external refereeing. The case $`\mu=1`$ has since been [proved in Lean](FORMALIZATION.md). The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permitted the original written proof to be published with that disclosure.
 
 ## Question and attribution
 

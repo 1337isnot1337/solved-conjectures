@@ -26,7 +26,7 @@ The search, including a further check for the squared bound, used Erdős/Erdos 8
 
 ## Checks and attribution
 
-The written proof was developed for Cinna Davis's solved-conjectures project with OpenAI Codex. The proof has been self-checked. No independent review, Lean verification or external refereeing is claimed. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+The written proof was developed for Cinna Davis's solved-conjectures project with OpenAI Codex. The proof has been self-checked. The theorem has a [Lean proof](FORMALIZATION.md). No independent review or external refereeing is claimed. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 The self-check covered the pair count and the dyadic stopping rule, the distinction between altered terms and altered prefix sums, the two endpoints per length per exceptional prefix, and the range of Ford's estimate. It also covered sums crossing prior intervals, sums crossing from the old prefix, the first point and its suffix exclusions, the geometric recursion and the all-cutoff passage. In particular the divisibility test applies to a window even if some of its interior terms have changed, provided both prefix sums agree with the reference list.
 

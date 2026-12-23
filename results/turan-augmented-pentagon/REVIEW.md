@@ -3,8 +3,8 @@
 **11 December 2026.** [Proof](PROOF.md) · [Finite checks](verify_checksum.py) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1356)
 
 This is a self-reviewed written solution. There has been no independent
-mathematical review or external refereeing. The construction has a partial
-[Lean formalization](FORMALIZATION.md). The work was
+mathematical review or external refereeing. Both density bounds have a
+[Lean proof](FORMALIZATION.md). The work was
 developed by OpenAI Codex in Cinna Davis's research project. The scripts
 test the construction on finite cases. No computer calculation is needed
 for the proof.

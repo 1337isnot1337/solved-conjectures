@@ -12,7 +12,7 @@ The proof allows the bases to share arbitrarily large factors. If two hits force
 
 This answers the **almost-all** question in [problem 3 on page 68](https://users.renyi.hu/~p_erdos/1979-22.pdf#page=2), including the strict printed endpoints and arbitrary widths in (3). A single interval containing every residue gives eventual representation by itself. The [prime-only problem](https://www.erdosproblems.com/676), eventual coverage with all integer bases, and a power saving for the exceptional count are separate questions.
 
-**Lean status:** partial. [`Erdos676SquareDensity.lean`](../../lean/Conjectures/Erdos676SquareDensity.lean) proves the density criterion (Theorem 1) for arbitrary widths, including the divergent case, using only the standard axioms. The quantitative concentration is not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** full. [`Erdos676SquareDensity.lean`](../../lean/Conjectures/Erdos676SquareDensity.lean) proves the density criterion (Theorem 1) for arbitrary widths, including the divergent case, using only the standard axioms. [`Erdos676Concentration.lean`](../../lean/Conjectures/Erdos676Concentration.lean) proves the quantitative concentration, the strong law for random consistent residues and the approximation statement for almost every real number. No theorem is assumed. See the [formalization scope](FORMALIZATION.md).
 
 **Verification.** Written proof with finite cross-checks. No independent mathematical review.
 
