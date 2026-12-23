@@ -1,5 +1,7 @@
 # Caccetta–Häggkvist conjecture
 
+**[Directed triangles and second neighbors from mean overlap](mean-overlap.md).** This separate counting argument gives local and graph-wide lower bounds on directed triangles under an intersection hypothesis. It also gives a sufficient condition and a witness count for [Sullivan’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1663) on irregular orientations.
+
 Status: unresolved. Research checkpoint, 2026-11-23 CST. No solved-conjecture entry and no Lean verification claimed. Issue [#302](https://github.com/1337isnot1337/solved-conjectures/issues/302).
 
 ## Target and literature
