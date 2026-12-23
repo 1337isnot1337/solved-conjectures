@@ -19,3 +19,7 @@ For an even integer $`q`$, each leave component of a $`q`$-regular four-cycle-fr
 [Polarity deletion bound](PROOF.md) · [Leave-component theorem](LEAVE.md) · [Independent review](AUDIT.md) · [Path-count verifier](check_affine_paths.py) · [Research issue #835](https://github.com/1337isnot1337/solved-conjectures/issues/835)
 
 If you use this result, please credit the problem authors and Cinna Davis’s proof, and cite [the project](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-85-four-cycle-threshold/PROOF.md).
+
+## External Lean proof of the mission goal
+
+[Every regular four-cycle-free graph requires superlinear deletion distance](../../integrations/prove2me/missions/erdos-85-four-cycle-threshold/goal.lean) · [Lean proof](../../integrations/mission-proofs/affine_deletion_barrier.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. Whether any graph satisfying its hypotheses exists is open, so the statement may be vacuous. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

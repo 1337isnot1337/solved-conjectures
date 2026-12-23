@@ -11,3 +11,7 @@
 - [Independent review](REVIEW.md)
 
 This settles the hyperbolic extension in the negative for smooth functions and gives a positive qualitative group result, not a classification of all Riemannian manifolds. The real-analytic hyperbolic case is open. The independent internal review passed. No Lean verification is included.
+
+## External Lean proof of a mission statement
+
+[Explicit higher-dimensional analytic family with exact growing optimal length](../../integrations/prove2me/missions/steinerberger-flat-torus-length/unstable-length.lean) · [Lean proof](../../integrations/mission-proofs/unstable_length.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The smoothness bound that makes this family an obstruction is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -34,3 +34,7 @@ The bound holds on every Vega template and all homomorphic preimages, for all te
 - [Written proof](PROOF.md)
 - [Independent AI review and sources for the Vega theorem](REVIEW.md)
 - [Exact rational arithmetic checks](verify.py)
+
+## External Lean proof of a mission statement
+
+[Improved bound at edge mass at most 4/25](../../integrations/prove2me/missions/erdos-23-vega/sparse-improvement.lean) · [Lean proof](../../integrations/mission-proofs/sparse_improvement.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is one bound in a sparse regime, not Erdős Problem 23. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
