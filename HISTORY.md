@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 · Matijasevick’s odd-target conjecture
+
+The [Lean proof of Conjecture 9.4](results/erdos-361/FORMALIZATION.md) now proves the sparse case of Freiman’s lemma from the existing proof of Kneser’s theorem. This removes the last extra hypothesis.
+
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 
 [FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the next 27 formalizations with Claude Opus 5.6. They complete 25 entries. The Erdős–Galvin–Hajnal independence result and Weetman’s finiteness conjecture remain partially formalized.

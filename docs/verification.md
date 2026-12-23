@@ -1132,7 +1132,7 @@ The Lean module [`GrunbaumEvenDoubleTorus.lean`](../lean/Conjectures/GrunbaumEve
 
 ## Matijasevick’s odd-target conjecture
 
-The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 from the sparse case of Freiman’s lemma, an explicit hypothesis, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-361/FORMALIZATION.md). Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
+The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 using [the proof of the sparse Freiman lemma](../lean/Conjectures/FreimanSparse.lean). The package check includes both modules. See the [formalization scope](../results/erdos-361/FORMALIZATION.md). Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
 
 ## Ackelsberg–Richter’s Freiman theorem for density
 

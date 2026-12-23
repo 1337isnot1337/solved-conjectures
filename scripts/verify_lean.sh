@@ -4584,6 +4584,7 @@ modules=(
   Conjectures.NihoFourValues
   Conjectures.ShiuHarmonicDenominators
   Conjectures.LeQiuOrderRatio
+  Conjectures.FreimanSparse
   Conjectures.Erdos361OddTarget
   Conjectures.AbreuBrondaniAdjacencyNG
   Conjectures.PlagneExactOrder

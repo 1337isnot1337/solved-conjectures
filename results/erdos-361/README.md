@@ -26,7 +26,7 @@ The difficulty is to control the elements that disappear in a density estimate. 
 
 ## Scope and credit
 
-**Lean status:** partial. [`Erdos361OddTarget.lean`](../../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 and the size formula, using only the standard axioms. The sparse case of Freiman’s published $`3k-3`$ lemma enters as an explicit hypothesis and is not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status.** [Lean proves Conjecture 9.4](../../lean/Conjectures/Erdos361OddTarget.lean) and the size formula. The [sparse case of Freiman’s lemma](../../lean/Conjectures/FreimanSparse.lean) follows from Kneser’s theorem. The uniform extension above remains outside the [formalization](FORMALIZATION.md).
 
 This is a written proof without independent review or external refereeing. The finite checks illustrate the argument. [Erdős problem 361](https://www.erdosproblems.com/361) asks more generally about arbitrary cutoff ratios. The irregularity question has prior solutions. The result here settles the specified conjecture and ranges, leaving other cutoffs outside the theorem.
 

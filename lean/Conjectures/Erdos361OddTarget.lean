@@ -1,15 +1,11 @@
+import Conjectures.FreimanSparse
 import Mathlib.Combinatorics.Additive.Corner.Roth
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Matijasevick's odd-target conjecture (Erdős problem 361, Conjecture 9.4)
 
-**Conditional formalization.** Every statement for `0 < c < 1` takes the hypothesis
-`hF : FreimanSparseLemma` (Freiman's `3k - 3` lemma, sparse case), which is not proved here;
-the theorem names carry the suffix `_of_freimanSparse` to say so. Only `F_self_of_odd`
-(the case `c = 1`) is unconditional.
-
-Assuming that hypothesis: for fixed `0 < c < 1` and all sufficiently large odd `t`, the
+For fixed `0 < c < 1` and all sufficiently large odd `t`, the
 even numbers in `{1, …, ⌊ct⌋}` form the unique largest set of distinct positive integers up to `⌊ct⌋`
 with no subset summing to `t`; hence `F(⌊ct⌋, t) = ⌊⌊ct⌋/2⌋`. At `c = 1` the size formula
 holds for every odd `t` (`F_self_of_odd`, unconditional).
@@ -20,9 +16,8 @@ The proof follows the `q = 2` case of `results/erdos-361/PROOF.md`:
 * midpoint replacement turns sums with repetition into subset sums (`replacement`);
 * an additive core (`core`) shows that a set of popular elements containing an odd number
   represents `t`.  Here, in place of Lev's interval theorem used in the written proof, we use
-  Freiman's lemma `|A + A| ≥ 3|A| - 3` (sparse case), which is **not** in Mathlib and enters
-  as the explicit hypothesis `FreimanSparseLemma`; the dense case is proved
-  (`card_add_dense`);
+  `freimanSparseLemma_holds` from `Conjectures.FreimanSparse` for the sparse case
+  and `card_add_dense` for the dense case;
 * complementary pairs of nearly all even numbers then exclude every odd element (`rep`).
 -/
 open Finset Pointwise
@@ -285,14 +280,6 @@ lemma nsmul_mono_of_zero_mem {B : Finset ℕ} (h0 : 0 ∈ B) {a b : ℕ} (hab : 
   | succ k ih => rw [succ_nsmul]; exact mem_add.2 ⟨0, ih, 0, h0, rfl⟩
 
 
-/-- **Freiman's lemma, sparse case** (Freiman 1959): if `A ⊆ [0, l]` contains `0` and `l`, the
-elements of `A` have no common divisor other than `1`, and `l ≥ 2|A| - 2`, then
-`|A + A| ≥ 3|A| - 3`. This published theorem is not in Mathlib and is not proved in this
-file; it is used as an explicit hypothesis. -/
-def FreimanSparseLemma : Prop :=
-  ∀ (A : Finset ℕ) (l : ℕ), 0 ∈ A → l ∈ A → (∀ a ∈ A, a ≤ l) →
-    (∀ d : ℕ, (∀ a ∈ A, d ∣ a) → d = 1) → 2 * A.card ≤ l + 2 → 3 * A.card ≤ (A + A).card + 3
-
 lemma card_le_of_bound {X : Finset ℕ} {M : ℕ} (hX : ∀ x ∈ X, x ≤ M) : X.card ≤ M + 1 := by
   have : X ⊆ range (M + 1) := fun x hx => mem_range.2 (Nat.lt_succ_of_le (hX x hx))
   simpa using card_le_card this
@@ -300,7 +287,7 @@ lemma card_le_of_bound {X : Finset ℕ} {M : ℕ} (hX : ∀ x ∈ X, x ≤ M) : 
 /-- **Additive core.** A set `B ⊆ [0, L]` with `0, L ∈ B`, no common divisor, and
 more than about a third of `[0, L]`, has every `t` in a suitable range among its
 `2^(J+2)`-fold sums. -/
-lemma core (hF : FreimanSparseLemma) (B : Finset ℕ) (L J t : ℕ) (h0 : 0 ∈ B) (hL : L ∈ B)
+lemma core (B : Finset ℕ) (L J t : ℕ) (h0 : 0 ∈ B) (hL : L ∈ B)
     (hB : ∀ b ∈ B, b ≤ L) (hg : ∀ d : ℕ, (∀ b ∈ B, d ∣ b) → d = 1) (h3 : L + 5 < 3 * B.card)
     (ht1 : t ≤ 2 ^ J * L) (ht2 : 2 * (L + 1) ≤ t + 2 * B.card)
     (ht3 : 2 * (2 * L + 4) ≤ t + 6 * B.card) : t ∈ 2 ^ (J + 2) • B := by
@@ -312,7 +299,7 @@ lemma core (hF : FreimanSparseLemma) (B : Finset ℕ) (L J t : ℕ) (h0 : 0 ∈ 
     rw [← two_pow_nsmul_succ] at hmem
     exact nsmul_mono_of_zero_mem h0 (Nat.pow_le_pow_right (by norm_num) (by omega)) hmem
   · push Not at hden
-    have hFr := hF B L h0 hL hB hg hden
+    have hFr := freimanSparseLemma_holds B L h0 hL hB hg hden
     have hX : ∀ x ∈ B + B, x ≤ 2 * L := mem_add_le hB
     have hXc := card_le_of_bound hX
     obtain ⟨h1, -, -, -, h5⟩ := dense_iter (B + B) (2 * L) hX (mem_add.2 ⟨0, h0, 0, h0, rfl⟩)
@@ -697,7 +684,7 @@ lemma le_sub_of_mul {Q N t a : ℕ} (hQ : 1 ≤ Q) (hNt : N ≤ t) (ha : t ≤ Q
 /-- **Finite form of the theorem.** Under explicit finite hypotheses on `N`, `t` and the
 size of the unpopular part (which Roth's theorem supplies), every set `A ⊆ [1, N]` with
 `|A| ≥ ⌊N/2⌋` avoiding the odd sum `t` is the set of even numbers. -/
-lemma eq_evens_of_finite_of_freimanSparse (hF : FreimanSparseLemma) (N t Q Q' J : ℕ)
+lemma eq_evens_of_finite (N t Q Q' J : ℕ)
     (A : Finset ℕ)
     (hQ : 1 ≤ Q) (hJ : 8 * Q' ≤ 2 ^ J) (hNt : N ≤ t) (ha : t ≤ Q * (t - N))
     (hb : t ≤ Q' * (N + 1)) (hN : 200 * Q * (Q' + 1) + 200 ≤ N) (ht : Odd t)
@@ -768,7 +755,7 @@ lemma eq_evens_of_finite_of_freimanSparse (hF : FreimanSparseLemma) (N t Q Q' J 
             rw [hk1, hk2, heq]
         have : N / d ≤ N / 3 := Nat.div_le_div_left hd3 (by norm_num)
         omega
-    have hcore := core hF B L J t (mem_insert_self 0 G) (mem_insert_of_mem hLG)
+    have hcore := core B L J t (mem_insert_self 0 G) (mem_insert_of_mem hLG)
       (by
         intro b hb
         rcases mem_insert.1 hb with rfl | hb
@@ -874,10 +861,10 @@ lemma unpopular_small (A : Finset ℕ) (N h Q : ℕ) (hQ : 1 ≤ Q) (hh : 1 ≤ 
   have e : 100 * Q * (h * I.card) = 100 * Q * h * I.card := by ring
   omega
 
-/-- **Eventual structure of large avoiding sets** (conditional on Freiman's lemma). For
+/-- **Eventual structure of large avoiding sets**. For
 fixed `0 < c < 1` and all sufficiently large odd `t`, every `A ⊆ {1, …, ⌊ct⌋}` with
 `|A| ≥ ⌊⌊ct⌋/2⌋` and no subset summing to `t` is the set of even numbers. -/
-theorem eventually_eq_evens_of_freimanSparse (hF : FreimanSparseLemma) (c : ℝ) (hc0 : 0 < c)
+theorem eventually_eq_evens (c : ℝ) (hc0 : 0 < c)
     (hc1 : c < 1) :
     ∃ T : ℕ, ∀ t : ℕ, T ≤ t → Odd t → ∀ A : Finset ℕ, A ⊆ Icc 1 ⌊c * t⌋₊ →
       AvoidsSum t A → ⌊c * t⌋₊ / 2 ≤ A.card → A = evens ⌊c * t⌋₊ := by
@@ -925,13 +912,13 @@ theorem eventually_eq_evens_of_freimanSparse (hF : FreimanSparseLemma) (c : ℝ)
     exact_mod_cast this
   have hu := unpopular_small A N h Q hQ1 (Nat.one_le_two_pow) hA
     (le_trans (le_max_right _ _) (hN1N.trans (Nat.le_succ N)))
-  exact eq_evens_of_finite_of_freimanSparse hF N t Q Q' J A hQ1 hJ' hNt ha hb
+  exact eq_evens_of_finite N t Q Q' J A hQ1 hJ' hNt ha hb
     (le_trans (le_max_left _ _) hN1N) ht hA hav hcard hu
 
-/-- **Matijasevick's Conjecture 9.4, `0 < c < 1`** (conditional on Freiman's lemma). For every
+/-- **Matijasevick's Conjecture 9.4, `0 < c < 1`**. For every
 fixed `0 < c < 1` and all sufficiently large odd `t`, `F(⌊ct⌋, t) = ⌊⌊ct⌋/2⌋`, and the even
 numbers in `{1, …, ⌊ct⌋}` form the unique largest set with no subset summing to `t`. -/
-theorem matijasevick_conjecture_9_4_of_freimanSparse (hF : FreimanSparseLemma) (c : ℝ)
+theorem matijasevick_conjecture_9_4 (c : ℝ)
     (hc0 : 0 < c) (hc1 : c < 1) :
     ∃ T : ℕ, ∀ t : ℕ, T ≤ t → Odd t →
       F ⌊c * t⌋₊ t = ⌊c * t⌋₊ / 2 ∧
@@ -939,7 +926,7 @@ theorem matijasevick_conjecture_9_4_of_freimanSparse (hF : FreimanSparseLemma) (
         (evens ⌊c * t⌋₊).card = F ⌊c * t⌋₊ t) ∧
       ∀ A : Finset ℕ, A ⊆ Icc 1 ⌊c * t⌋₊ → AvoidsSum t A → A.card = F ⌊c * t⌋₊ t →
         A = evens ⌊c * t⌋₊ := by
-  obtain ⟨T, hT⟩ := eventually_eq_evens_of_freimanSparse hF c hc0 hc1
+  obtain ⟨T, hT⟩ := eventually_eq_evens c hc0 hc1
   refine ⟨T, fun t hTt ht => ?_⟩
   set N := ⌊c * t⌋₊
   have hFeq : F N t = N / 2 := by
@@ -957,18 +944,15 @@ theorem matijasevick_conjecture_9_4_of_freimanSparse (hF : FreimanSparseLemma) (
   intro A hA hav hAc
   exact hT t hTt ht A hA hav (by rw [hAc, hFeq])
 
-/-- **The size formula for `0 < c ≤ 1`** (conditional on Freiman's lemma). The hypothesis `hF`
-is used only in the branch `c < 1`; the case `c = 1` needs no hypothesis and is stated
-unconditionally as `F_self_of_odd`. -/
-theorem size_formula_of_freimanSparse (hF : FreimanSparseLemma) (c : ℝ) (hc0 : 0 < c)
+/-- **The size formula for `0 < c ≤ 1`.** At `c = 1`, `F_self_of_odd` applies to every odd target. -/
+theorem size_formula (c : ℝ) (hc0 : 0 < c)
     (hc1 : c ≤ 1) :
     ∃ T : ℕ, ∀ t : ℕ, T ≤ t → Odd t → F ⌊c * t⌋₊ t = ⌊c * t⌋₊ / 2 := by
   rcases lt_or_eq_of_le hc1 with hc1 | rfl
-  · obtain ⟨T, hT⟩ := matijasevick_conjecture_9_4_of_freimanSparse hF c hc0 hc1
+  · obtain ⟨T, hT⟩ := matijasevick_conjecture_9_4 c hc0 hc1
     exact ⟨T, fun t hTt ht => (hT t hTt ht).1⟩
   · refine ⟨0, fun t _ ht => ?_⟩
     simp only [one_mul, Nat.floor_natCast]
     exact F_self_of_odd ht
 
 end Erdos361OddTarget
-
