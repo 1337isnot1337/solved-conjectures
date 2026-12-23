@@ -17926,7 +17926,9 @@ run_cmd do
     `TriangularDnQuadruples.rickert_gap,
     `TriangularDnQuadruples.approx_bound,
     `TriangularDnQuadruples.window_real,
-    `TriangularDnQuadruples.zone_empty]
+    `TriangularDnQuadruples.zone_empty,
+    `GrekosTypicalOrder.S_three_eq_five,
+    `GrekosTypicalOrder.gapLabelsStatement]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
