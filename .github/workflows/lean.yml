@@ -31,7 +31,7 @@ on:
   schedule:
     - cron: '41 3 * * *'
   workflow_dispatch:
-# Serialize the complete artifact chain, not just its final audit. A newer push
+# Serialize complete runs of the same ref, not just its final audit. A newer push
 # or pull request commit cancels the superseded run; scheduled and manual runs
 # queue instead, so each one finishes.
 concurrency:
@@ -55,36 +55,28 @@ jobs:
           python3 scripts/test_verify_lean_config.py
           python3 scripts/test_lean_workflow.py
           python3 scripts/test_lean_delta.py
+          python3 scripts/test_lean_all_owned.py
+          python3 scripts/test_replay_lean.py
       - name: Check conservative diff and layout controls
         run: python3 scripts/plan_accepted_lean.py --self-test
       - id: plan
         run: python3 scripts/plan_accepted_lean.py
       - id: scope
         run: python3 scripts/lean_delta.py
-  prebuild-0:
+  prebuild:
     needs: plan
     # Reject invalid registrations before provisioning any Lean runner.
     if: ${{ success() && needs.plan.outputs.run != 'false' && needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke' }}
+    # Separate machines keep independent reductions out of each other's memory.
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     uses: ./.github/workflows/lean-prebuild.yml
     with:
-      shard: 0
-  prebuild-1:
-    needs: prebuild-0
-    uses: ./.github/workflows/lean-prebuild.yml
-    with:
-      shard: 1
-  prebuild-2:
-    needs: prebuild-1
-    uses: ./.github/workflows/lean-prebuild.yml
-    with:
-      shard: 2
-  prebuild-3:
-    needs: prebuild-2
-    uses: ./.github/workflows/lean-prebuild.yml
-    with:
-      shard: 3
+      shard: ${{ matrix.shard }}
   lean:
-    needs: [plan, prebuild-3]
+    needs: [plan, prebuild]
     # Run even after a failed prebuild so the required check fails, not skips.
     if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false' || needs.plan.outputs.mode == 'smoke') }}
     runs-on: ubuntu-latest
@@ -96,10 +88,10 @@ jobs:
         env:
           PLAN_RESULT: ${{ needs.plan.result }}
         run: test "$PLAN_RESULT" = success
-      - name: Require successful prebuild chain
+      - name: Require all prebuild groups
         if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         env:
-          PREBUILD_RESULT: ${{ needs.prebuild-3.result }}
+          PREBUILD_RESULT: ${{ needs.prebuild.result }}
         run: test "$PREBUILD_RESULT" = success
       - uses: actions/checkout@v4
         with:
@@ -120,11 +112,25 @@ jobs:
       - uses: actions/download-artifact@v4
         if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         with:
-          name: lean-prebuild-${{ github.run_id }}-3
+          pattern: lean-prebuild-${{ github.run_id }}-*
           path: ${{ runner.temp }}/lean-prebuild
       - name: Restore project build
         if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
-        run: tar -xf "$RUNNER_TEMP/lean-prebuild/build.tar" -C lean
+        env:
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          df -h "$RUNNER_TEMP"
+          free -h
+          for shard in 0 1 2 3 4 5 6 7; do
+            archive="$RUNNER_TEMP/lean-prebuild/lean-prebuild-$RUN_ID-$shard/build.tar"
+            # Missing archives and overlapping outputs are both errors.
+            tar --keep-old-files -xf "$archive" -C lean
+            # Free the runner copy before expanding the next archive.
+            unlink "$archive"
+          done
+          df -h "$RUNNER_TEMP"
+          free -h
       - name: Audit all project axioms and recheck compiled proofs
         if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         run: scripts/verify_lean.sh --finalize

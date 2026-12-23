@@ -181,7 +181,9 @@ def main(argv=None):
             search_path[i] = str(staged)
         environment = os.environ.copy()
         environment["LEAN_PATH"] = os.pathsep.join(search_path)
-        environment["LEAN_NUM_THREADS"] = "1"
+        # Allow two concurrent module tasks only for the full hosted replay.
+        hosted = args.root is None and environment.get("GITHUB_ACTIONS") == "true"
+        environment["LEAN_NUM_THREADS"] = "2" if hosted else "1"
         if args.root is None:
             print(f"Replaying {len(args.modules)} accepted proof modules and "
                   f"{len(PROJECT_NAMESPACES)} roots", flush=True)

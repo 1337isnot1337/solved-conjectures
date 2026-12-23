@@ -132,6 +132,12 @@ class ProtocolTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 audit.validate_log(log(records), spec, modern)
 
+    def test_required_names_keep_trailing_primes(self):
+        names = ["Example.result", "Example.result'", "Example.result''"]
+        self.assertEqual(audit._names(", ".join(chr(96) + n for n in names)), names)
+        with self.assertRaises(ValueError):
+            audit._names("`Example.result', `Example.result'")
+
     def test_required_name_parser_rejects_code_and_duplicates(self):
         tick = chr(96)
         self.assertEqual(audit._names(tick + "Example.one, " + tick + "Example.two"),

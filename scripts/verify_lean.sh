@@ -17,7 +17,7 @@ if source.count(old) != 1:
 audit = 'name = "ProofAudit"\n'
 if source.count(audit) != 1:
     raise SystemExit("Unexpected ProofAudit configuration; review the full-audit override")
-source = source.replace(old, 'moreLeanArgs = ["-j1", "-M8192"]')
+source = source.replace(old, 'moreLeanArgs = ["-j1", "-M12288"]')
 source = source.replace(audit, audit +
                         'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
 Path(sys.argv[1]).write_text(source)
@@ -9854,7 +9854,17 @@ modules=(
 # checks the complete roots, axiom audit and kernel replay.
 prebuilds=("${modules[@]}")
 prebuild_only=false
-if [[ "${1:-}" == --prebuild-shard ]]; then
+if [[ "${1:-}" == --prebuild-group ]]; then
+  if (( $# != 3 )); then
+    echo 'Usage: --prebuild-group INDEX COUNT (zero-based)' >&2
+    exit 2
+  fi
+  # Capture the exit status before mapfile. A failed plan must stop the job.
+  group=$(python3 ../scripts/plan_lean_prebuild.py "$2" "$3" "${modules[@]}")
+  [[ -n "$group" ]] || exit 1
+  mapfile -t prebuilds <<< "$group"
+  prebuild_only=true
+elif [[ "${1:-}" == --prebuild-shard ]]; then
   if (( $# != 3 )) || [[ ! "$2" =~ ^[0-9]{1,6}$ || ! "$3" =~ ^[0-9]{1,6}$ ]]; then
     echo 'Usage: --prebuild-shard INDEX COUNT (zero-based)' >&2
     exit 2
