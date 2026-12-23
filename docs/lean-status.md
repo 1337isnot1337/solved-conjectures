@@ -14,6 +14,9 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 ## Metric lines of aspect ratio at most two on research
 
 **Complete Lean proof of the restricted sharp order.** For $n\ge 2$, the [minimum number of distinct lines](../research/chen-chvatal/MetricLinesAudit.lean) is of order $n^{4/3}$, even allowing universal lines. The [verification notes](../research/chen-chvatal/VERIFICATION.md) give the finite bounds and local kernel replay. The unrestricted Chen–Chvátal problem remains outside this proof.
+## Vertex expansion in degree five on research
+
+[The split-path proof](../research/favaron-genest-kouider/PrimeExpansion.lean) checks lengths, simplicity and exact undirected edge multiplicities under an arbitrary bijection of the five attachments. The [prime-degree construction](../research/favaron-genest-kouider/README.md) and the extraction of the fragments are written arguments.
 
 ## Majority three-coloring of finite tournaments
 
