@@ -12,6 +12,10 @@
 
 **Partial Lean proof on research.** The [regular family](../lean/Conjectures/MajorityRegular.lean) covers degrees 0 through 4, degree 6, every degree at least 77 and a [marked-arc criterion at degree five](../lean/Conjectures/MajorityRegular/Marked.lean). The [verification guide](../research/majority-three-coloring/REGULAR-LEAN.md) explains the reduction to 36 odd degrees from 5 through 75. [Question 4](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open.
 
+## Meyniel’s conjecture and two-turn staging
+
+**Partial Lean verification on research.** [The two-turn capture bound](../research/meyniel-guarded-staging/README.md) works for fractional stage assignments. It gives 19 cops for a guarded territory of 35 vertices with eight stages. The proof assumes confinement and initial placement.
+
 ## Féray’s positive non-power words
 
 **Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
