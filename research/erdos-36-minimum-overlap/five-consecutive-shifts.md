@@ -14,9 +14,9 @@ The [previous theorem, part 2](four-consecutive-shifts.md) supplies ordinary dis
 An ordinary distance exchange $`V_s`$ adds to each point the sum of the differences between its neighbors' original red heights and its own, counting only neighbors on the board at distance $`s`$. All exchanges below use the original colors. Write $`e_j`$ for the indicator of native cell $`j`$, numbered from zero. Set
 ```math
 \begin{aligned}
-D&=4078,\qquad T=373,\\
-g&=a+(629V_{1/2}+315V_1+869V_{3/2})/D,\\
-f&=g+(T/D)(e_{L-2}-e_1).
+D&=4078,\qquad T=373,
+\\ g&=a+(629V_{1/2}+315V_1+869V_{3/2})/D,
+\\ f&=g+(T/D)(e_{L-2}-e_1).
 \end{aligned}
 ```
 The last term takes red from the second cell at the left and gives it to the second cell at the right. The difference of indicators equals $`V_{L-2}-V_{L-1}`$. **This representation uses a negative weight.** The [complement construction](end-depths.md) for small perturbations does not directly implement these fixed amplitudes at arbitrary board size. If both end runs have length exactly two and $`L\ge8`$, the same difference equals $`V_{L-3}`$ because the two outer pairs at that distance have matching colors. This gives an ordinary nonnegative combination in that case.
@@ -47,8 +47,8 @@ F=H*A+P+U^\vee,\qquad D\mathbf1_{[0,N)}-F=H*B+U+P^\vee,
 where, at offsets $`-3,\ldots,3`$,
 ```math
 \begin{aligned}
-P&=(-869,-1184,-1813,1813-u_0,1184-u_1,869-u_2,-u_3),\\
-U&=(0,0,0,u_0,u_1,u_2,u_3).
+P&=(-869,-1184,-1813,1813-u_0,1184-u_1,869-u_2,-u_3),
+\\ U&=(0,0,0,u_0,u_1,u_2,u_3).
 \end{aligned}
 ```
 Indeed the first three entries of $`P`$ remove the convolution outside the board. The next three restore the missing same-color neighbors before the transfer. The opposite end has the colors reversed.
@@ -58,8 +58,8 @@ For $`4\le q\le N-8`$ and sign $`\epsilon`$, write $`q=2k+\phi`$ with $`\phi=0,1
 The convolution term is $`\sum_{j=-3}^4 w_{\phi,j}c_{\epsilon(k+j)}`$. For each offset $`s`$ of $`H*H`$, write $`s+\phi=2h+r`$ with $`r=0,1`$. Its weight contributes $`2-r`$ copies at $`h`$ and $`r`$ copies at $`h+1`$, since each original bit was repeated twice. The rows are
 ```math
 \begin{aligned}
-w_0&=(2057792,4114170,6241408,8433428,6241408,4114170,2057792,0),\\
-w_1&=(755161,3042528,5329722,7502673,7502673,5329722,3042528,755161).
+w_0&=(2057792,4114170,6241408,8433428,6241408,4114170,2057792,0),
+\\ w_1&=(755161,3042528,5329722,7502673,7502673,5329722,3042528,755161).
 \end{aligned}
 ```
 Both sum to $`S`$. Every five successive entries in the list of deficits $`m-c_{\epsilon(k+j)}`$ include a positive integer, even across zero or beyond the board. For a lower bound on the loss from $`Sm`$, replace each positive deficit by one and minimize the dot product over the eight-bit masks hitting each of the four five-place windows.
