@@ -9666,6 +9666,17 @@ modules=(
   Conjectures.BellSkandera.WindowCheck
   Conjectures.BellSkandera.Normalized
   Conjectures.BellSkandera
+  Conjectures.BapatGurvitsStability.Line
+  Conjectures.BapatGurvitsStability.Majorization
+  Conjectures.BapatGurvitsStability.Stable
+  Conjectures.BapatGurvitsStability.Roots
+  Conjectures.BapatGurvitsStability.Local
+  Conjectures.BapatGurvitsStability.Elimination
+  Conjectures.BapatGurvitsStability.Step
+  Conjectures.BapatGurvitsStability.Capacity
+  Conjectures.BapatGurvitsStability.Compare
+  Conjectures.BapatGurvitsStability.Pencil
+  Conjectures.BapatGurvitsStability
   Conjectures.TriangularDnQuadruples.Pell
   Conjectures.TriangularDnQuadruples.Reduction
   Conjectures.TriangularDnQuadruples.PartialFraction

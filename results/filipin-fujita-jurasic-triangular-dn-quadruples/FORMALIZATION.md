@@ -1,5 +1,7 @@
 # Lean formalization of the triangular $`D(n)`$-quadruple theorem
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of the prime case of Conjecture 1.3 with Claude Opus 5.6 in [PR #2801](https://github.com/1337isnot1337/solved-conjectures/pull/2801). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/53bd93f7923bea33d0d2a90710ae10dee740669f) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51189258300/job/158103978780).
+
 The target is Conjecture 1.3 of Filipin–Fujita–Jurasić ([arXiv:2611.25270](https://arxiv.org/abs/2611.25270)), proved in Theorem 1 of the [written proof](PROOF.md). The final statement is `TriangularDnQuadruples.prime_obstruction`. Its statement matches the goal file `integrations/prove2me/missions/filipin-fujita-jurasic-triangular-dn-quadruples/goal.lean` word for word, and the definition `quadruple` is copied from that mission's definition file into the namespace `TriangularDnQuadruples`.
 
 **Lean excerpt**

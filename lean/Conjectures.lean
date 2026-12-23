@@ -2648,4 +2648,5 @@ import Conjectures.HornakWozniakAVD
 import Conjectures.WeetmanLocalFinite
 import Conjectures.AristaRiveroUniqueness
 import Conjectures.BellSkandera
+import Conjectures.BapatGurvitsStability
 import Conjectures.TriangularDnQuadruples

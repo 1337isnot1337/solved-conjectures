@@ -1920,6 +1920,90 @@
       ]
     },
     {
+      "id": "erdos-unit-anchors",
+      "title": "Anchors and a common number field for planar unit graphs",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1975-25.pdf#page=5",
+      "scope": "Write A=n(n−1)/F(n). For every n ≥ 2 and every configuration d edges short of the maximum F(n), at most C(A+√(Ad)) exceptions suffice in an ordering with three earlier unit neighbours. The rank is at least twice the number of other vertices. The same bound controls the log degree needed for arbitrarily close realizations. The integral excess is between 3/2 and CA.",
+      "difficulty": "advanced",
+      "mission": "erdos-unit-anchors",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/ANCHORS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SOURCES.md",
+      "catalogue": [
+        "erdos-unit-distance-moments"
+      ]
+    },
+    {
+      "id": "erdos-unit-binary",
+      "title": "Two independent unit directions at almost every vertex",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1975-25.pdf#page=5",
+      "scope": "For n ≥ 2 let A=n(n−1)/F(n) and D=max({1} ∪ {F(j)/j | 1 ≤ j ≤ n and F(j) ≤ A}). For a deficit d, at most C(A/D+min(d/D,√(Ad))) exceptions suffice in an ordering with two earlier unit neighbours in independent directions. Rank is at least twice the number of other vertices. The integral excess lies between 3/2 and CA/D.",
+      "difficulty": "advanced",
+      "mission": "erdos-unit-binary",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/BINARY.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SOURCES.md",
+      "catalogue": [
+        "erdos-unit-distance-moments"
+      ]
+    },
+    {
+      "id": "erdos-unit-dyadic",
+      "title": "A fixed Gaussian interaction approximates the planar unit count",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1975-25.pdf#page=5",
+      "scope": "For n ≥ 2 the dyadic logarithmic limsup lies between F(n)−n+3/2 and F(n), where F(n) is the planar unit-distance maximum. The ratio of F(n) to the limsup tends to one.",
+      "difficulty": "advanced",
+      "mission": "erdos-unit-dyadic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/MOMENTS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SOURCES.md",
+      "catalogue": [
+        "erdos-unit-distance-moments"
+      ]
+    },
+    {
+      "id": "erdos-unit-gaussian",
+      "title": "Rationality of the planar unit-distance integral exponent",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1975-25.pdf#page=5",
+      "scope": "For each n ≥ 2 a rational g is the full right-hand logarithmic exponent. The excess n+g−F(n) is at least 3/2 and at most r+3n/(q+1) whenever 1 ≤ r ≤ n, q ≥ 1 and F(r) ≥ 2qr, with r and q integers.",
+      "difficulty": "advanced",
+      "mission": "erdos-unit-gaussian",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SINGULARITY.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SOURCES.md",
+      "catalogue": [
+        "erdos-unit-distance-moments"
+      ]
+    },
+    {
+      "id": "erdos-unit-moments",
+      "title": "Recovering the maximum planar unit count from a polynomial moment",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1975-25.pdf#page=5",
+      "scope": "For n ≥ 2 the specified high moment is positive. Dividing its base-M logarithm by 2n+2 and rounding gives the exact maximum F(n). The base-M logarithm of one plus the first moment lies strictly between F(n)−n−1 and F(n)+2.",
+      "difficulty": "advanced",
+      "mission": "erdos-unit-moments",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/MOMENTS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SOURCES.md",
+      "catalogue": [
+        "erdos-unit-distance-moments"
+      ]
+    },
+    {
+      "id": "erdos-unit-ternary",
+      "title": "Smaller determining sets from three earlier unit neighbours",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1975-25.pdf#page=5",
+      "scope": "For n ≥ 8 set A=n(n−1)/F(n), m=⌊n^(1/3)⌋, L=max(1,F(m)/m), H(u)=1+log log(3+u) and e=min(d/L,√(Ad)), with d the deficit from F(n). The exceptional count for three earlier unit neighbours is at most C(A/√L+e), with rank at least twice the remaining count. Log degree is at most C(AH(L)/√L+e). The integral excess lies between 3/2 and CA/√L.",
+      "difficulty": "advanced",
+      "mission": "erdos-unit-ternary",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/TREES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SOURCES.md",
+      "catalogue": [
+        "erdos-unit-distance-moments"
+      ]
+    },
+    {
       "id": "eriksson-high-dimensional-rulers",
       "title": "Eriksson’s sparse-ruler limit with exponential rate",
       "status": "written_lean_incomplete",
@@ -2024,12 +2108,13 @@
     {
       "id": "feray-conjugate-power-mixing",
       "title": "Féray’s conjugate-power word mixes to a uniform permutation",
-      "status": "written_unformalized",
+      "status": "lean_complete",
       "source": "https://ems.press/content/serial-article-files/53596?nt=1#page=66",
       "scope": "The total-variation distance between the law of σ τ σ² τ², with σ and τ independent uniform permutations on n letters, and the uniform law on the symmetric group tends to zero as n tends to infinity. The mission also states both numbered cycle limits and the sharp leading rate.",
       "difficulty": "advanced",
       "mission": "feray-conjugate-power-mixing",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/6b40ececdb62f3c5c2d31b5daab39d56165ec535/lean/Conjectures/FerayWordConclusions.lean",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/AUDIT.md",
       "catalogue": [
         "feray-conjugate-power-word"

@@ -246,4 +246,4 @@ Sum over $`i`$. By (4) with $`g(R)=R^{-1}`$, the terms linear in $`d_j`$ and the
 
 Finally, $`c_n\ge1/48`$. Cauchy–Schwarz and (12) give $`U(p,\mathbf1)\le50(L+c_n U(p,y))`$ for every $`y`$. Combining with (11) proves (1). To remove full support replace the input $`z`$ of $`p`$ by $`(1-\epsilon)z+\epsilon Jz`$ for $`0\lt\epsilon\lt1`$. This preserves stability and balance and makes all coefficients positive. Pass to the limit in the exponentiated inequality. The case $`n=1`$ is immediate.
 
-The [exact checks](check_stability.py) exercise the two trace calculations, scalar constants, complex Hermitian tuples and stable polynomial examples. The proof is independent of these computations. There is no independent review or Lean verification.
+The [exact checks](check_stability.py) exercise the two trace calculations, scalar constants, complex Hermitian tuples and stable polynomial examples. The proof is independent of these computations. There is no independent review. The mixed-discriminant bound and (2) have since been [proved in Lean](FORMALIZATION.md). The general bound (1) has not.
