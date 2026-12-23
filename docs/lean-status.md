@@ -54,6 +54,10 @@ Lean proves the original counterexample from the integer points of a full-suppor
 
 Lean constructs a minimal extendable bipartite counterexample for every stated even order and verifies its exact edge and degree counts. Explicit permutations identify the original 16-vertex search witness with the smallest family member. [Counterexample family](../lean/Conjectures/MallikDegreeTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-mallik-degree-20261126/receipt.json).
 
+## Berge–Fulkerson covers and labelled edge copies
+
+**Partial Lean verification on research.** [The equivalence and count](../research/berge-fulkerson/LABELLED-LIFTS.md) give exactly $`2^{\lvert E\rvert}`$ labelled lifts of a fixed indexed cover. Existence on every bridgeless cubic graph remains open.
+
 ## The Steiner triple system sail problem
 
 Lean proves the uniform count, existence from order 84, the limiting lower density of 1/49, the one-color disjoint packing with limiting lower rate 1/4802, and the fixed disjoint-union Ramsey consequence. [Ramsey theorems](../lean/Conjectures/SteinerSailTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-steiner-sails-20261126/receipt.json).
