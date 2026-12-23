@@ -4,6 +4,10 @@
 
 [The Tutte candidate](../research/tutte-growth-lean/README.md) proves a uniform local limit at fixed interior fields, the finite rank-nullity conversion, and an angular comparison. The pressure limit and the endpoint arguments remain open. [The discrete estimates](../research/discrete-bounds-lean/README.md) cover intermediate statements on cycles, cages, Folkman numbers, expanding sets, linear hypergraphs, slowly growing bases and a planar Bessel estimate. They now include selection of simple quotients and an exact independence number for the lifted graph under the stated incidence hypotheses. Each package has its own clean-build and kernel replay command. These partial proofs are outside the published Lean package.
 
+## Vertex expansion in degree five on research
+
+[The split-path proof](../research/favaron-genest-kouider/PrimeExpansion.lean) checks lengths, simplicity and exact undirected edge multiplicities under an arbitrary bijection of the five attachments. The [prime-degree construction](../research/favaron-genest-kouider/README.md) and the extraction of the fragments are written arguments.
+
 ## Majority three-coloring of finite tournaments
 
 **Complete Lean proof of the tournament case.** [The theorem](../lean/Conjectures/MajorityTournament.lean) gives a coloring with no violations and imposes no balance condition. The [verification guide](../research/majority-three-coloring/LEAN.md) gives the checks and the differences from the written calculation. The unrestricted digraph conjecture and a formal running-time bound are outside this result.
