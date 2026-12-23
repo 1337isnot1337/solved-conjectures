@@ -3,20 +3,27 @@
 ## Partial results in separate Lean packages
 
 For [Erdős 609](https://github.com/1337isnot1337/solved-conjectures/issues/1371), the [research proof](../research/erdos-609-short-odd-cycles/coefficient.md#formal-argument) gives a monochromatic odd cycle of length at most $23k^2$ for every positive colour count. [Separated centres](../research/erdos-609-short-odd-cycles/Erdos609Centers.lean) allow weight indices to be shared across components. The [replay script](../research/erdos-609-short-odd-cycles/verify_bound.py) reuses the published graph and matrix modules at a fixed revision.
+
 The [triangle-free thinning argument](../research/davies-jenssen-high-degree-padding/THINNING.md#lean-verification) proves the four-thirds bound at independence density at least $1/10$ in Lean. The proof now supplies the published Radziszowski–Kreher edge bound and verifies the degree and order corollaries. The [standalone verifier](../research/davies-jenssen-high-degree-padding/verify_thinning.py) checks six theorem signatures and their axioms and replays all 16 modules.
-The [switching supplement](../research/switching-main-eigenvalues/FORCED.md#reproduction-and-scope) verifies when binary linear constraints admit a functional avoiding every forbidden fibre. This decides the mod-4 certificate within the stated dimension bound.
+
+The [switching supplement](../research/switching-main-eigenvalues/FORCED.md#reproduction-and-scope) verifies a test for whether a binary functional avoids every forbidden fibre. The test is exact when at most four constraints survive elimination, which covers block dimensions summing to at most nine. The passage from graphs to this model is a written proof.
+
 The [cyclic packing proof](../research/ryser-brualdi-stein/CYCLIC-PACKING.md) translates pairs of diagonals and applies the existing binary extension theorem to each pair. Symbol counts use a cyclic shift, so the base order can be even or composite.
 
 For [the regular-graph Tutte limit](https://github.com/1337isnot1337/solved-conjectures/issues/1937), the [signed root proof](../research/tutte-growth-lean/README.md) follows the pins and exceptional weights after each edge deletion. The comparison first fixes a tree depth and then chooses a sufficiently large radius. The local limit is uniform in the graph and the root at each fixed interior field. Integrating the limit and controlling the boundary are separate tasks.
 
 The [Strong Target extension](../research/strong-target/VERIFICATION.md) verifies simultaneous pebbling demands for graphs satisfying a common-neighbour condition. The [standalone verifier](../research/strong-target/verify_routing.py) checks the formal statements, audits 14 axiom reports and replays all 11 modules, including the exact single-target formula and the conversion from integer move counts to legal moves.
+
 For [near-minimum cuts in the Hajós problem](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md), [Lean](../research/hajos-cycle-decomposition/TwoOmissions.lean) checks the path and boundary counts, the paired omissions and the floor inequality. The proof uses global minimum-cut routing.
+
 The [three-type floor criterion](../research/efx-additive-goods/THREE-TYPE-FLOOR.md) uses the line completion theorem and a finite perturbation preserving every strict bundle comparison. The perturbation step establishes existence even for zero rows.
 
 The [discrete estimates](../research/discrete-bounds-lean/README.md) give statement-by-statement scope and missing hypotheses for the [graph and distance checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7955869392). The simple-quotient calculation verifies commutation modulo the original kernel. The graph lift has both the projection and the section, conditional on the given geometry. The Folkman bound still assumes a uniform hitting estimate, and the multipartite calculation uses a Lagrangian density equality. The planar circle integral supplements the existing proof of the independent-distance rate.
 
 For [metric lines of aspect ratio at most two](../research/chen-chvatal/SHARP-ORDER.md), the [standalone Lean verification](../research/chen-chvatal/VERIFICATION.md) proves matching lower and upper orders for all $n\ge 2$. A separate statement check counts lines as subsets of the original metric space.
-The [regular path expansion](../research/favaron-genest-kouider/README.md#checks-and-formal-scope) verifies the endpoint count and the degree-five splice in Lean. The argument for arbitrary odd primes uses the seating theorem.
+
+The [regular path expansion](../research/favaron-genest-kouider/README.md#checks-and-formal-scope) verifies the endpoint count and the degree-five splice in Lean. The argument for arbitrary odd primes is a written proof using the seating theorem.
+
 The [pentagon cuts for Erdős 23](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) verify the weighted bipartite-remainder argument at odd girth five. The proof also checks sharpness and characterizes equality with missing edges for a specified map to the pentagon.
 
 ## Majority three-coloring of finite tournaments

@@ -3,12 +3,15 @@
 ## Erdős 609 on research
 
 The [research proof](../research/erdos-609-short-odd-cycles/Erdos609Full.lean) establishes the uniform upper bound $23k^2$ for edge colourings and overlapping graph covers. The [standalone verifier](../research/erdos-609-short-odd-cycles/coefficient.md#reproduction) checks both statements against the earlier theorem types, audits the axioms and replays all fifteen proof modules. The asymptotic order remains unresolved here.
+
 ## Triangle-free independence ratio on research
 
 For nonempty finite triangle-free graphs, the [strengthened linear bound](../research/davies-jenssen-high-degree-padding/TriangleFreeTenth.lean) gives $1480m<7n+1040\alpha$ and the four-thirds inequality for $n\le10\alpha$. Lean proves the [Radziszowski–Kreher edge inequality](../research/davies-jenssen-high-degree-padding/EDGE-BOUND.md) used in the argument and the [cases of maximum degree at most 26 or order at most 270](../research/davies-jenssen-high-degree-padding/TriangleFreeDegrees.lean). [Local kernel replay](../research/davies-jenssen-high-degree-padding/THINNING.md#reproduction) passed for all 16 modules. The unrestricted four-thirds conjecture remains open here.
+
 ## Binary constraints for switching on research
 
 [The forced-equation test](../research/switching-main-eigenvalues/FORCED.md) has a [Lean proof](../research/switching-main-eigenvalues/ForcedModFour.lean) of the elimination and counting criterion, including the four-event and dimension bounds. The passage from integer spectral lattices to the binary model remains a written argument.
+
 ## Cyclic Latin squares on research
 
 [The Lean proof](../research/ryser-brualdi-stein/CYCLIC-PACKING.md) verifies the disjoint connected 2-plexes and four disjoint near-transversals per pair of diagonals in arbitrary binary extensions. The general Ryser–Brualdi–Stein conjecture remains open.
@@ -20,9 +23,11 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 ## Metric lines of aspect ratio at most two on research
 
 **Complete Lean proof of the restricted sharp order.** For $n\ge 2$, the [minimum number of distinct lines](../research/chen-chvatal/MetricLinesAudit.lean) is of order $n^{4/3}$, even allowing universal lines. The [verification notes](../research/chen-chvatal/VERIFICATION.md) give the finite bounds and local kernel replay. The unrestricted Chen–Chvátal problem remains outside this proof.
+
 ## Vertex expansion in degree five on research
 
 [The split-path proof](../research/favaron-genest-kouider/PrimeExpansion.lean) checks lengths, simplicity and exact undirected edge multiplicities under an arbitrary bijection of the five attachments. The [prime-degree construction](../research/favaron-genest-kouider/README.md) and the extraction of the fragments are written arguments.
+
 ## Three-type EFX allocations on research
 
 [The floor criterion](../research/efx-additive-goods/THREE-TYPE-FLOOR.md) is verified in Lean for arbitrary inventories. With positive primitive values the complete EFX allocation weakly improves any initial partial EFX allocation. With zeros the conclusion is existence.
@@ -34,9 +39,10 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 ## Two omissions at near-minimum cuts on research
 
 The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#checks-and-scope) verifies the selection of two disjoint traces, a full boundary pairing in each block and the splice budget. The graph routing and cycle replacement are written proofs.
+
 ## Erdős 23 with a bipartite remainder on research
 
-[The weighted pentagon proof](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) checks the minimum-product bound, equality criteria and the transfer to graphs that become bipartite on deleting a vertex. The general triangle-free case remains open.
+[The weighted pentagon proof](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) checks the minimum-product bound, equality criteria and the transfer to triangle-free graphs that become bipartite on deleting a vertex. The general triangle-free case remains open.
 
 ## Majority three-coloring of regular digraphs
 

@@ -7,7 +7,7 @@ The [quadratic upper bound](quadratic-upper.md) applies to every colouring. It u
 
 For constructions with one odd cycle label per colour a [linear upper bound](cycle-labels.md) holds, including the case when deleting a vertex makes each individual colour bipartite. A [separate obstruction](weight-path-obstruction.md) rules out a class of label assignments that record a position determined by the total weight of the binary word and the number of ones already read.
 
-The [refined upper bound](coefficient.md) gives $23k^2$ for every positive colour count. Separated centres let us reuse weight indices across components, removing the previous linear term. The [complete Lean proof](Erdos609Full.lean) also covers overlapping colour graphs. The [verification guide](coefficient.md#reproduction) describes the standalone build, comparison against the [published theorem with coefficient 16,384](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/FORMALIZATION.md), axiom audit and kernel replay.
+The [refined upper bound](coefficient.md) gives $23k^2$ for every positive colour count. Separated centres let us reuse weight indices across components. The [complete Lean proof](Erdos609Full.lean) also covers overlapping colour graphs. The [verification guide](coefficient.md#reproduction) describes the standalone build, comparison against the [published theorem with coefficient 16,384](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/FORMALIZATION.md), axiom audit and kernel replay.
 
 ## What an expansion must do
 

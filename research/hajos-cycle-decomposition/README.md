@@ -2,7 +2,7 @@
 
 **Status** · Open. This note proves a four-edge-cut reduction. The general conjecture remains open. [Issue #501](https://github.com/1337isnot1337/solved-conjectures/issues/501)
 
-**Near-minimum cuts.** The [two-omission argument](TWO-OMISSIONS.md) extends the [routed splice](routed-even-cut.md) to cuts two above global edge connectivity with at most one repeated endpoint on each shore, for connectivity at least four. It treats both odd and even shore weights.
+**Near-minimum cuts.** The [two-omission argument](TWO-OMISSIONS.md) extends the [routed splice](routed-even-cut.md) to cuts two above the global edge connectivity $\lambda$ with at least $\lambda+1$ distinct endpoints on each shore, for $\lambda\ge4$. It treats both odd and even shore weights.
 
 ## Target and sources
 

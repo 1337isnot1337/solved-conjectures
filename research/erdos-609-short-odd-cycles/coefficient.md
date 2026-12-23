@@ -212,7 +212,7 @@ The [Lean proof](Erdos609Full.lean) establishes `Erdos609ShortOddCycles.erdos609
 - [Erdos609Centers.lean](Erdos609Centers.lean) constructs separated centres and proves that their indices are unique among centres reachable from any given vertex.
 - [Erdos609Rows.lean](Erdos609Rows.lean) groups the labels by index, proves the lower bound on the signed norm, and relates the resulting ratio to the score on the smaller box.
 - [Erdos609Estimates.lean](Erdos609Estimates.lean) discharges the numerical estimates from $k=12$ onwards and checks all smaller cases.
-- The [moment lemma](Erdos609Moment.lean) proves the $11/3$ bound used in the [simultaneous weight choice](Erdos609Weights.lean). The [dimension proof](Erdos609Centered.lean) is unchanged. The [support patch](support.patch) allows real square roots of the weights and separates the published rank count for reuse, retaining the original dimension theorem.
+- The [moment lemma](Erdos609Moment.lean) proves the $11/3$ bound used in the [simultaneous weight choice](Erdos609Weights.lean). The [dimension proof](Erdos609Centered.lean) raises the permitted total cost per vertex from the published $1/8$ to $617/2500$. The [support patch](support.patch) allows real square roots of the weights and separates the published rank count for reuse, retaining the original dimension theorem.
 
 ### Reproduction
 
