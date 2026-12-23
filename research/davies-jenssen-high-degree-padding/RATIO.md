@@ -1,5 +1,7 @@
 # Enlarging a random independent set in a triangle-free graph
 
+The [thinning argument](THINNING.md) extends the four-thirds guarantee to independence density at least $1/10$, including all orders through 270 and all maximum degrees through 26. The [Lean proof](THINNING.md#lean-verification) includes the [minimum-edge step](EDGE-BOUND.md) and both corollaries.
+
 [Davies, Jenssen, Perkins and Roberts, Conjecture 1](https://arxiv.org/pdf/1606.01043v2#page=10) asks if $`a\ge4m/3`$, where $`a`$ is the independence number of a triangle-free graph and $`m`$ is the mean size of a uniformly random independent set, including the empty set. We give two partial results for finite simple graphs of order $`n\ge1`$.
 
 * We prove $`289m\lt n+208a`$. Thus $`a>4m/3`$ whenever $`a/n\ge4/35`$. In particular this covers all maximum degrees at most 21 and all orders at most 192.

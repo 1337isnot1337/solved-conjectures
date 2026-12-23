@@ -3,6 +3,9 @@
 ## Erdős 609 on research
 
 The [research proof](../research/erdos-609-short-odd-cycles/Erdos609Full.lean) establishes the uniform upper bound $23k^2$ for edge colourings and overlapping graph covers. The [standalone verifier](../research/erdos-609-short-odd-cycles/coefficient.md#reproduction) checks both statements against the earlier theorem types, audits the axioms and replays all fifteen proof modules. The asymptotic order remains unresolved here.
+## Triangle-free independence ratio on research
+
+For nonempty finite triangle-free graphs, the [strengthened linear bound](../research/davies-jenssen-high-degree-padding/TriangleFreeTenth.lean) gives $1480m<7n+1040\alpha$ and the four-thirds inequality for $n\le10\alpha$. Lean proves the [Radziszowski–Kreher edge inequality](../research/davies-jenssen-high-degree-padding/EDGE-BOUND.md) used in the argument and the [cases of maximum degree at most 26 or order at most 270](../research/davies-jenssen-high-degree-padding/TriangleFreeDegrees.lean). [Local kernel replay](../research/davies-jenssen-high-degree-padding/THINNING.md#reproduction) passed for all 16 modules. The unrestricted four-thirds conjecture remains open here.
 
 ## Root messages and discrete estimates on research
 
