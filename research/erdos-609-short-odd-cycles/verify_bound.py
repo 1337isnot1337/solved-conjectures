@@ -1,4 +1,4 @@
-"""Rebuild and replay the standalone coefficient-64 proof. Run under lake env."""
+"""Rebuild and replay the standalone odd-cycle proof. Run under lake env."""
 import os
 from pathlib import Path
 import re
@@ -12,7 +12,11 @@ ROOT = HERE.parents[1]
 BASE = "771568fb6027580e55cb890dc08eb4b76682cced"
 PREFIX = Path("Conjectures/Erdos609ShortOddCycles")
 SUPPORT = ("Tensor", "Graph", "Clifford", "Blocks", "Cauchy", "Dimension", "Labels", "Construction")
-LOCAL = ("Erdos609Moment", "Erdos609Estimates", "Erdos609Weights", "Erdos609Full")
+LOCAL = ("Erdos609Moment", "Erdos609Estimates", "Erdos609Weights", "Erdos609Centered", "Erdos609Full")
+BOUNDS = {
+    "32": "32 * k ^ 2",
+    "refined": "min (32 * k ^ 2) (24 * k ^ 2 + 104 * k)",
+}
 TARGETS = {
     "exists_short_odd_cycle_of_cover": "k hk hV G hcover",
     "erdos609_short_odd_cycle": "k hk hV C",
@@ -25,25 +29,27 @@ def original(module):
 
 
 def check_statements():
-    """Use the published types verbatim with just the numeral changed."""
+    """Use the published types verbatim with only the length bound changed."""
     main = original("Main")
     code = "import Erdos609Full\nopen SimpleGraph Erdos609ShortOddCycles\n"
     for name, args in TARGETS.items():
         signature = main.split(f"theorem {name} ", 1)[1].split(":=", 1)[0]
         if signature.count("16384 * k ^ 2") != 1:
             raise RuntimeError(f"Unexpected original statement for {name}")
-        goal = signature.replace("16384 * k ^ 2", "64 * k ^ 2")
-        code += f"\nexample {goal}:=\n  {name}_64 {args}\n"
+        for suffix, bound in BOUNDS.items():
+            goal = signature.replace("16384 * k ^ 2", bound)
+            code += f"\nexample {goal}:=\n  {name}_{suffix} {args}\n"
     return code
 
 
 def check_axioms(output):
     allowed = {"propext", "Classical.choice", "Quot.sound"}
     for name in TARGETS:
-        full = f"Erdos609ShortOddCycles.{name}_64"
-        match = re.search(rf"'{re.escape(full)}' depends on axioms:\s*\[([^\]]*)\]", output)
-        if not match or not {s.strip() for s in match[1].split(",")} <= allowed:
-            raise RuntimeError(f"Missing or unexpected axiom report for {full}")
+        for suffix in BOUNDS:
+            full = f"Erdos609ShortOddCycles.{name}_{suffix}"
+            match = re.search(rf"'{re.escape(full)}' depends on axioms:\s*\[([^\]]*)\]", output)
+            if not match or not {s.strip() for s in match[1].split(",")} <= allowed:
+                raise RuntimeError(f"Missing or unexpected axiom report for {full}")
 
 
 def verify(work):
@@ -51,7 +57,7 @@ def verify(work):
     modules = [PREFIX / name for name in SUPPORT]
     for module in modules:
         (work / module.with_suffix(".lean")).write_text(original(module.name), encoding="utf-8")
-    subprocess.run(["git", "apply", "--no-index", HERE / "coefficient-64.patch"],
+    subprocess.run(["git", "apply", "--no-index", HERE / "support.patch"],
                    cwd=work, check=True)
     for name in LOCAL:
         shutil.copyfile(HERE / f"{name}.lean", work / f"{name}.lean")
@@ -77,7 +83,7 @@ def verify(work):
         if module.name == "Erdos609Full":
             check_axioms(result.stdout)
     subprocess.run([*lean, "Check.lean"], cwd=work, env=env, check=True)
-    print("Both coefficient-64 statements match the published types.", flush=True)
+    print("All four statements match the published types with the new length bounds.", flush=True)
     env["LEAN_NUM_THREADS"] = "1"
     targets = [".".join(m.parts) for m in modules]
     subprocess.run(["leanchecker", "-v", *targets], cwd=work, env=env, check=True)

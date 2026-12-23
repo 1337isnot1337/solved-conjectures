@@ -1,28 +1,60 @@
-# A bound of 64 times the square of the number of colours
+# Short monochromatic odd cycles with a uniform coefficient of 32
 
-**Theorem.** For every integer $k\ge1$, every $k$-colouring of the edges of the complete graph on $2^k+1$ vertices contains a monochromatic odd cycle of length at most $64k^2$.
-
-This is a constant improvement for [#1371](https://github.com/1337isnot1337/solved-conjectures/issues/1371), [Erdős and Graham, question (iii), p. 526](https://users.renyi.hu/~p_erdos/1975-23.pdf#page=12). The asymptotic order in [Erdős 609](https://www.erdosproblems.com/609) remains open here. The [earlier proof](quadratic-upper.md) and its [published version](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/PROOF.md) give $16384k^2$. The [existing Lean verification](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/FORMALIZATION.md) applies to that earlier bound.
-
-The main change is a stronger exponential moment, obtained by integrating first over the coordinate with largest weighted value. We also keep a larger cost allowance in the dimension argument. References to sections below are to [the earlier proof](quadratic-upper.md).
-
-## Cost allowance in Section 1
-
-Under the hypotheses on the isometries and factorisations there, the dimension bound still follows when $\max_x\sum_i r_{ix}\le1/6$. Indeed, for the block diagonal matrix $L$ the singular values in the block at $x$ lie between $\prod_i (1-r_{ix})\ge1-\sum_i r_{ix}$ and $\prod_i(1+r_{ix})\le\exp(\sum_i r_{ix})$. Thus
+**Theorem.** For every integer $k\ge1$, every $k$-edge-colouring of the complete graph on $2^k+1$ vertices contains a monochromatic odd cycle of length at most
 
 ```math
-\frac56 \|z\|\le \|Lz\|\le e^{1/6}\|z\|\le\frac65\|z\|.
+\min\{32k^2,\ 24k^2+104k\}.
 ```
 
-For the Gram matrix $G$, the same expansion and partial trace estimate give
+The same conclusion holds for $k$ simple graphs covering every pair of vertices, even if they overlap. The two bounds agree at $k=13$. The second is stronger for $k>13$.
+
+This is an upper bound for [#1371](https://github.com/1337isnot1337/solved-conjectures/issues/1371), [Erdős and Graham, question (iii), p. 526](https://users.renyi.hu/~p_erdos/1975-23.pdf#page=12). The order of growth in [Erdős 609](https://www.erdosproblems.com/609) remains unresolved here. The [earlier argument](quadratic-upper.md) and its [published Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/FORMALIZATION.md) give $16384k^2$. The uniform estimate halves the [previous research bound](https://github.com/Clear1nsight/solved-conjectures/blob/9713121885acb7029b9d2d90f65bd4ea5e8c575d/research/erdos-609-short-odd-cycles/coefficient.md) of $64k^2$.
+
+The proof reuses the factorisation in Section 4 of the earlier argument and the exponential moment from the previous revision. Three changes give the improvement. We subtract the diagonal **inside each partial Gram matrix**, estimate the retained volume separately in each colour, and use a second signed coordinate to absorb the cancellation at a maximising centre.
+
+## Dimension estimate
+
+Keep the hypotheses and notation of [Section 1](quadratic-upper.md#1-a-dimension-bound-with-nonuniform-costs). We show that the dimension conclusion still holds when the nonnegative costs satisfy
+
 ```math
-\|L-G\|\le\left(\max_x\prod_i(1+2r_{ix})-1\right)\|G\|
-\le(e^{1/3}-1)\|G\|\le\frac25\|G\|.
+\max_x\sum_i r_{ix}\le \frac{617}{2500}.
 ```
 
-Specifically the two squared sums for $A_S$ and $B_S$ in Section 1 are each bounded by the product-minus-one factor times the squared norm of the input. Cauchy–Schwarz gives the displayed bound. It follows that $`\|G\|\le2`$ and $`\|L-G\|\le4/5<5/6`$. Hence $G$ has trivial kernel, which forces the number of vertices to be at most $2^k$ by the same dimension count.
+Write $G$ for the Gram matrix of the tensor product isometries, with vertex blocks $`G_{xy}=\bigotimes_i U_{ix}^*U_{iy}`$. Suppose $`\|G\|\le c`$ with $c\ge2$. For a nonempty set $S$ of colours put $J=[k]\setminus S$. The partial trace argument gives $0\preceq G_J\preceq 2^{|S|}cI$. Its diagonal blocks are identities. Consequently
 
-## Moment bound replacing Section 2
+```math
+\|G_J-I\|\le 2^{|S|}c-1.
+```
+
+Indeed the eigenvalues after subtraction lie in $`[-1,2^{|S|}c-1]`$, and the upper endpoint is at least one.
+
+As before, $`L_{xy}=\bigotimes_i(U_{ix}^*U_{iy}-A_{ix}^* B_{iy})`$ vanishes for $x\ne y$ because some colour covers the pair. Expand $L$ and remove its diagonal blocks **term by term**. The empty term becomes $G-I$. For nonempty $S$, the term with the second factor taken exactly in $S$ becomes, up to sign and tensor order,
+
+```math
+ A_S^*(I\otimes(G_J-I))B_S.
+```
+
+Here $A_S,B_S$ are the block diagonal maps from Section 1. Subtracting the identity in the middle removes precisely the original diagonal of this term. The sum of all the resulting terms vanishes. For any vector $z=(z_x)_x$, both squared norms $`\|A_Sz\|^2`$ and $`\|B_Sz\|^2`$ are at most $`\sum_x\|z_x\|^2\prod_{i\in S}r_{ix}`$. Hence
+
+```math
+\begin{aligned}
+|\langle z,(G-I)z\rangle|
+&\le\sum_x\|z_x\|^2\sum_{\varnothing\ne S\subseteq[k]}
+ (2^{|S|}c-1)\prod_{i\in S}r_{ix}
+\\ &=\sum_x\|z_x\|^2\left[c\left(\prod_i(1+2r_{ix})-1\right)
+ -\left(\prod_i(1+r_{ix})-1\right)\right].
+\end{aligned}
+```
+
+Put $a=\prod_i(1+r_{ix})$. Then $1\le a\le e^{617/2500}<32/25$ and $\prod_i(1+2r_{ix})\le a^2$. The expression in brackets is at most $c(a^2-1)-(a-1)$, increasing in $a$ on this interval. Thus
+
+```math
+\|G-I\|\le g(c):=\frac{399}{625}c-\frac7{25}.
+```
+
+To avoid assuming the desired norm bound, start with $K=|V|+1$ and $`\|G\|\le2+K`$, since the frame operator is a sum of $|V|$ projections. Each bound $c\ge2$ gives $`\|G\|\le1+g(c)`$. Since $g(2)=623/625$ and $399/625<2/3$, induction gives $`\|G\|\le 2+K(2/3)^m`$ for every $m$. Take $m$ so large that $K(2/3)^m<1/500$. Now $g(2+1/500)<1$, so $G$ has trivial kernel. Each vertex contributes a subspace with $2^{-k}$ times the ambient dimension, and these subspaces are in direct sum. This proves $|V|\le2^k$.
+
+## Exponential moment
 
 Take finitely many nonnegative coefficients $b_i$ with at least one positive. Drop any zero terms. Let $X_i$ be independent on $[1,\infty)$ with $\Pr(X_i>t)=t^{-1/2}$ for $t\ge1$. Put
 
@@ -74,56 +106,98 @@ e^{t^2/(2u^2)}\le 1+\frac{t^2}{2u^2}+\frac{t^4}{6u^4}
 
 The primitive is $4t/9$ at $u=t$ and at most $1/w_j$ at $u=1/w_j$. This gives the same factor bound $1-4w_jt/9$ after multiplying by the density $w_j$. Each choice of minimum index contributes a product integral over the remaining coordinates. Counting ties in multiple terms preserves the upper bound.
 
-## Parameters for Sections 3 and 4
+## Weights and signed rows
 
-For $1\le k\le13$, we have $2^k+1\le64k^2$. If every colour were bipartite, a choice of bipartition in each colour would distinguish all vertices by $k$ bits. This is impossible, so an odd cycle exists and the order bound suffices.
+For $1\le k\le12$, the number $N=2^k+1$ of vertices is at most both proposed bounds. If every colour graph were bipartite, the $k$ choices of parts would distinguish all vertices by $k$ bits, which is impossible. Thus there is an odd cycle, and its length is at most $N$.
 
-Let $k\ge14$ and suppose there is no monochromatic odd cycle up to length $64k^2$. Set $N=2^k+1$, $a=1/(13k)$ and $q=e^{-a}$. As in Section 3 at least one of the two double-cover distances $d_\pm(x,z)$ exceeds $32k^2$ for each colour and each pair $x,z$. Otherwise the projected paths would give a monochromatic odd closed walk of length at most $64k^2$.
-
-Take the same independent weights $X_{iz}$ indexed by colours and centres, shared by all vertices within a colour. At each vertex $x$ and colour $i$ apply the lemma over centres $z$ with coefficients $b_{xz}=q^{d_+(x,z)}+q^{d_-(x,z)}$, taking $q^\infty=0$. The centre $x$ has coefficient at least one. Write $M_{ix}$ for the maximum weighted coefficient and $Y_{ix}$ for the ratio from the lemma.
-
-The probability of some weight exceeding $e^{2k}$ is at most $kNe^{-k}$. For each fixed $x$ the ratios are independent across colours. By the lemma and Markov's inequality, the probability that some vertex has $\sum_i Y_{ix}>17k/4$ is at most $N((15/4)e^{-17/8})^k$. Both bounds are below $1/4$ at $k=14$ and decrease thereafter. Indeed $N$ grows by a factor below two per step, and $e>27/10$, $e^{17/8}>83/10$. Fix a choice avoiding both failures.
-
-Suppress the colour index. The smaller summand of every $b_{xz}X_z$ is at most
-```math
-e^{2k}q^{32k^2}=\exp(-6k/13)<1/400.
-```
-
-At a maximising centre the absolute difference of the summands is thus at least $M_x-1/200$. As $M_x\ge1$, the signed label norm $n_x$ is at least $(199/200)M_x$. Consequently the Section 3 ratio $R_{ix}$ is at most $(200/199)Y_{ix}$.
-
-The exact factorisation of Section 4 applies unchanged. Its cost summed over colours at each vertex is at most
+Suppose $k\ge13$ and no colour graph has an odd cycle of length at most $L=24k^2+104k$. Set
 
 ```math
-\sinh(1/(26k))\frac{200}{199}\frac{17k}{4}
-\le\frac{1001}{1000}\frac1{26}\frac{200}{199}\frac{17}{4}
-=\frac{1309}{7960}<\frac16.
+p=e^{-1/(17k)},\qquad q=p^2,\qquad
+d=\frac1{14N},\qquad \delta=p^L.
 ```
 
-Here $\sinh x/x\le(1-x^2)^{-1}$ for $0<x<1$ by the power series. The strengthened dimension bound gives $N\le2^k$, a contradiction.
+We need three inequalities, proved in [Erdos609Estimates.lean](Erdos609Estimates.lean).
+
+```math
+ N(15/4)^k < (13/14)^k e^{419k/200},\qquad
+ 3(14N)^2\le e^{(24k+104)/17},\qquad q\ge9/10.
+```
+
+For the first, $e^{419/200}>81/10$ suffices at $k=13$. The left side grows by a factor less than $2(15/4)$ per step, while $(13/14)(81/10)>2(15/4)$. For the second, at $k=13$ use $3(14\cdot8193)^2<(131/20)^{13}$ and $e^{32/17}>131/20$. Each subsequent step multiplies the left side by less than four and the right side by $e^{24/17}>4$. These three exponential lower bounds follow by keeping terms through degree seven in the Taylor series. Finally $p\ge1-1/(17k)$ gives the third inequality. In particular $\delta\le d^2/3$.
+
+In each colour let $d_+(x,z),d_-(x,z)$ be the shortest even and odd walk lengths from $x$ to $z$, using infinity when absent. Set $q^\infty=0$. Define the positive coefficients
+
+```math
+ b_{ixz}=\max\{\delta,\ q^{d_+(x,z)}+q^{d_-(x,z)}\},
+```
+
+where the distances refer to colour $i$. Choose independent uniform coordinates $U_{iz}$ on $(0,1]$ and put $X_{iz}=U_{iz}^{-2}$. Use the same array for every vertex. Write $M_{ix}=\max_z b_{ixz}X_{iz}$ and $Y_{ix}=\sum_z b_{ixz}X_{iz}/M_{ix}$.
+
+### One choice for every vertex
+
+Integrate on the smaller cube $d<U_{iz}\le1$ for all $i,z$. **For each colour** the volume is $(1-d)^N\ge1-Nd=13/14$, so the whole cube has volume at least $(13/14)^k$. For fixed $x$, independence across colours and the moment lemma bound the full-cube integral of $\exp(\sum_i Y_{ix}/2)$ by $(15/4)^k$. Restricting the integral only decreases it. Summing over vertices, the integral on the smaller cube is at most $N(15/4)^k$, strictly less than its volume times $e^{419k/200}$. There is therefore a single point in the smaller cube with
+
+```math
+ 1\le X_{iz}\le d^{-2}\quad\text{for all }i,z,\qquad
+ \sum_i Y_{ix}\le\frac{419k}{100}\quad\text{for all }x.
+```
+
+### Recovering the signed norm
+
+Fix $i,x$, suppress $i$ and set $a_z=X_z q^{d_+(x,z)}$, $b_z=X_z q^{d_-(x,z)}$ for the two weighted terms. Their difference is the signed label $u_x(z)$ of [Section 3](quadratic-upper.md#3-signed-labels-from-a-double-cover). When both distances are finite their sum exceeds $L$, since otherwise the two walks would make a short odd closed walk. Hence in all cases
+
+```math
+ a_z b_z\le (X_z p^L)^2\le 1/9,\qquad
+ (a_z+b_z)^2=u_x(z)^2+4a_z b_z\le u_x(z)^2+4/9.
+```
+
+Whenever either term is at least $9/10$, the other is at most $10/81$, so $u_x(z)^2\ge4/9$. This holds at the centre $x$ because $a_x\ge1$, and at every neighbour $y$ of $x$ because $b_y=X_yq\ge9/10$.
+
+Thus the norm $`n_x=\|u_x\|_2`$ bounds $a_z+b_z$ at **every** centre. For $z\ne x$, add the squared coordinate at $x$ to the one at $z$. For $z=x$, use a neighbour instead. If there is no neighbour then $b_x=0$ and there is no cancellation. In addition $n_x\ge 2/3$ while $\delta X_z\le1/3$. It follows that $n_x\ge M_{ix}$, including the clipped coefficients. The ratio in the exact factorisation satisfies
+
+```math
+ R_{ix}=\frac{\sum_z(a_z+b_z)}{n_x}\le Y_{ix}.
+```
+
+### Final cost
+
+The [factorisation in Section 4](quadratic-upper.md#4-exact-factorization-on-the-edges) applies with these weights. At every vertex,
+
+```math
+ \sum_i r_{ix}
+ =\sinh(1/(17k))\sum_i R_{ix}
+ \le \frac{1001}{1000}\frac1{17k}\frac{419k}{100}
+ =\frac{419419}{1700000}<\frac{617}{2500}.
+```
+
+Here $\sinh(t)/t\le(1-t^2)^{-1}<1001/1000$ for $0<t\le1/221$, by the power series. The dimension estimate gives $N\le2^k$, a contradiction. Since $24k^2+104k\le32k^2$ when $k\ge13$, this proves both bounds.
 
 ## Verification
 
-Run `python3 -I -B research/erdos-609-short-odd-cycles/check_coefficient.py` from the repository root. The [checker](check_coefficient.py) uses rational Taylor bounds for the exponentials, verifies the two probability estimates and their monotonicity, and checks the small cases and the cost.
-
-**Full Lean verification of the upper bound.** [Erdos609Full.lean](Erdos609Full.lean) proves `Erdos609ShortOddCycles.erdos609_short_odd_cycle_64` for every $k\ge1$ and every edge colouring as stated above. Its covering form, `exists_short_odd_cycle_of_cover_64`, allows the colour graphs to overlap, provided they cover every pair of distinct vertices. The odd cycle is a `SimpleGraph.Walk.IsCycle` in a single colour. Neither theorem assumes a probability bound or a result from the written proof. The verification concerns the upper bound. The growth order remains open.
+Run `python3 -I -B research/erdos-609-short-odd-cycles/check_coefficient.py` from the repository root. The [checker](check_coefficient.py) uses exact rational arithmetic for the small cases, exponential bounds, induction steps, signed-coordinate estimates and cost inequalities.
 
 ### Formal argument
 
-- For $1\le k\le13$, the order of the graph already suffices. If no colour contains an odd cycle, parity from a chosen representative of each connected component gives an injection into the $k$-bit strings.
-- For $k\ge14$, the [moment estimate](Erdos609Moment.lean) applies to any finite nonempty box of independent uniform coordinates. The [weight selection](Erdos609Weights.lean) uses the change of variables $T_j=U_j/w_j$ and integrates over the smaller cube where $e^{-k}<U_j\le1$. This bounds the reciprocal weights $X_j=U_j^{-2}$ by $e^{2k}$. In the product over all colours the truncated domain has volume at least $3/4$. The integral of the sum of the exponential scores over all vertices is strictly less than $(3/4)e^{17k/8}$. Hence a single choice works at every vertex. The [numerical estimates](Erdos609Estimates.lean) prove these inequalities for the whole range.
-- To keep all $w_j$ positive even across components, the graph argument takes $w_j^2$ to be the larger of $b_{xj}$ and $\delta=q^{32k^2}$. For the two summands $a,b$ of $b_{xj}$, one is at most $\delta$. Therefore $\max(\delta,a+b)\le |a-b|+2\delta$. Since $\delta X_j\le 1/400$, this still gives the factor $200/199$. The resulting cost is at most $1309/7960$.
-- The [patch](coefficient-64.patch) generalises the existing signed labels to real square roots of weights and raises the dimension lemma's cost allowance to $1/6$. In the coordinate proof the diagonal error is at most $3/16$ and the other error factor is at most $2/5$. Iterating the frame bound gives a constant below $2+1/40$, whose product with $2/5$ is less than $1-3/16$. The original kernel and dimension arguments then apply.
+The [Lean proof](Erdos609Full.lean) uses the namespace `Erdos609ShortOddCycles`. The two theorems with suffix `_refined` give one odd cycle satisfying both bounds. Those with suffix `_32` state the uniform quadratic bound in the same form as the published result.
+
+| Setting | Combined bound | Uniform bound |
+| --- | --- | --- |
+| Edge colouring | `erdos609_short_odd_cycle_refined` | `erdos609_short_odd_cycle_32` |
+| Cover by simple graphs | `exists_short_odd_cycle_of_cover_refined` | `exists_short_odd_cycle_of_cover_32` |
+
+All four conclusions require `SimpleGraph.Walk.IsCycle` and odd length. The proofs discharge all auxiliary estimates in Lean. The [dimension proof](Erdos609Centered.lean) performs the diagonal subtraction by polarization. The [moment lemma](Erdos609Moment.lean) and [weight selection](Erdos609Weights.lean) use the uniform coordinates directly. The [estimates](Erdos609Estimates.lean) include the transition at $k=13$. The [support patch](support.patch) allows real square roots of the weights and separates the published rank count for reuse, retaining the original dimension theorem.
 
 ### Reproduction
 
-The [verification script](verify_64.py) reads eight support modules from [the published source at `771568fb`](https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/lean/Conjectures/Erdos609ShortOddCycles). It patches three of them in a temporary directory. The five unchanged modules provide the graph, tensor, Clifford, block and Cauchy lemmas. The script compiles these eight and the four research modules with warnings as errors. It also reads both theorem types from the published `Main.lean` and checks that the new proofs inhabit those types with only the coefficient changed.
+The [verification script](verify_bound.py) reads eight support modules from [the published source at `771568fb`](https://github.com/1337isnot1337/solved-conjectures/tree/771568fb6027580e55cb890dc08eb4b76682cced/lean/Conjectures/Erdos609ShortOddCycles). It patches three of them in a temporary directory. The five unchanged modules provide the graph, tensor, Clifford, block and Cauchy lemmas. The script compiles these eight and the five research modules with warnings as errors. It reads both theorem types from the published `Main.lean` and checks each with both new length bounds, keeping the original hypotheses and cycle predicate.
 
 Use a checkout containing this research revision and commit `771568fb6027580e55cb890dc08eb4b76682cced`. If that commit is missing from a shallow clone, first run `git fetch https://github.com/1337isnot1337/solved-conjectures.git 771568fb6027580e55cb890dc08eb4b76682cced`. From the repository root, with Python 3.10+ and the pinned Lean toolchain, run the following. The cache step is only needed if Mathlib is not already built.
 
 ```sh
 cd lean
 lake exe cache get
-lake env python3 -I -B ../research/erdos-609-short-odd-cycles/verify_64.py
+lake env python3 -I -B ../research/erdos-609-short-odd-cycles/verify_bound.py
 ```
 
-The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). Both final theorems use only `propext`, `Classical.choice` and `Quot.sound`. The verifier rejects unexpected axiom reports and runs `leanchecker` on all twelve proof modules. The shared package is unchanged. This research result awaits independent mathematical review.
+The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). All four final theorems use only `propext`, `Classical.choice` and `Quot.sound`. The verifier rejects unexpected axiom reports and runs `leanchecker` on all thirteen proof modules. The shared package is unchanged. This research result awaits independent mathematical review.
