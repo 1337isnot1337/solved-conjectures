@@ -2,7 +2,7 @@
 
 **Related earlier work (note added 29 November 2026).** Walters and collaborators' Erdős 85 Lean development, [release `erdos85-paper-v1`](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean) of 12 October 2026, already proves without `sorry` that in a regular candidate every component of the leave, their second-order defect graph, has order divisible by $`q`$ and contains exactly $`|C|/q`$ neighbors of every vertex. Cite that work for these component-balance identities. The affine-polarity deletion bound is not in it.
 
-**Lean status:** none.
+**Lean status:** none in the shared package.
 
 ## New partial results on changes of order
 

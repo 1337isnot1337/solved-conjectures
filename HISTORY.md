@@ -2,7 +2,7 @@
 
 ## 23 December 2026 — Lean proof of the lower bound for Grekos’s typical order problem
 
-New Lean modules prove the [lower-bound construction](results/grekos-typical-order/FORMALIZATION.md) of Grekos’s typical order problem, so that $`S(3)=5`$ holds for subsets of $`\mathbb N`$ with no assumed theorem. The conditional statement of the root module is superseded. The reduction from integer sets bounded below and the extension to infinite abelian groups are not formalized. The modules use only the standard axioms.
+New Lean modules prove the [lower-bound construction](results/grekos-typical-order/FORMALIZATION.md) of Grekos’s typical order problem, so that $`S(3)=5`$ holds for subsets of $`\mathbb N`$ with no assumed theorem. The conditional statement of the root module is superseded. The reduction from integer sets bounded below and the extension to infinite abelian groups are not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2836) contributed the Lean proof with Claude Sonnet 5.5.
 
 ## 23 December 2026 — Lean proof of the recurrence theorem for dice ties
 

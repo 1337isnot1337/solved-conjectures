@@ -10,7 +10,7 @@
 - [Prior-art audit](AUDIT.md): literature checks and limits of the claims.
 - [Independent review](REVIEW.md)
 
-This settles the hyperbolic extension in the negative for smooth functions and gives a positive qualitative group result, not a classification of all Riemannian manifolds. The real-analytic hyperbolic case is open. The independent internal review passed. No Lean verification is included.
+This settles the hyperbolic extension in the negative for smooth functions and gives a positive qualitative group result, not a classification of all Riemannian manifolds. The real-analytic hyperbolic case is open. The independent internal review passed. The shared Lean package does not cover this result.
 
 ## External Lean proof of a mission statement
 
