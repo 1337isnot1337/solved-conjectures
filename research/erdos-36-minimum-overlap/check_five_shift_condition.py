@@ -126,8 +126,99 @@ def check_word(a):
     return no_five, m
 
 
+def check_gap_test():
+    """Exclude two patterns of near-symmetry by ordinary nonnegative distances."""
+    # (short coefficients, common numerator transfer, denominator, sign at risk,
+    #  expected (minimum loss, positive bound, negative bound, masks, local pairs))
+    for short, t, d, sign, expected in [
+        (
+            SHORT,
+            186,
+            D,
+            1,
+            [(6171962, 6661180, 6068064, 4, 12), (6084883, 6828922, 6068064, 3, 18)],
+        ),
+        (
+            (9, 5, 11),
+            3,
+            56,
+            -1,
+            [(1130, 1126, 1344, 4, 228), (1127, 1124, 1344, 7, 351)],
+        ),
+    ]:
+        a, b, c = short
+        h = a + b + c
+        require(2 * h + t <= d, "ordinary box")
+        case = Case("11", "00", 2, d, (*short, 0), (0, 0, 0, t))
+        base = Case("11", "00", 2, d, (*short, 0), (0, 0, 0, 0))
+        kernel = smoothing_kernel(case)[1:-1]
+        residual = (
+            [-c, -c - b, -h, h - t, c + b - t, c - t, -t]
+            if sign == 1
+            else [0] * 3 + [t] * 4
+        )
+        for phase, full in enumerate(stencils(case)):
+            row = full[1 : 8 + phase]
+            require(sum(row) == 2 * d * d, "ordinary mass")
+            for k in range(2):
+                q = 2 * k + phase
+                loss = 4 * row[3 - k]
+                require(
+                    loss > allowance(base, phase)[0] + 2 * (4 - q) * t * d,
+                    "near positive",
+                )
+                if q:
+                    require(
+                        loss > (2 * c * c if q == 1 else 0) + 8 * t * d, "near negative"
+                    )
+            plus, minus = allowance(case, phase)
+            cap = max(plus, minus)
+            require(4 * row[1] > cap, "k=2 contains zero")
+            coeff = grouped(kernel, residual, phase)
+            require(2 * sum(max(0, v) for v in coeff) == cap, "correction")
+            masks = []
+            least = sum(row)
+            for z in product(range(2), repeat=len(row)):
+                if not all(any(z[i : i + 5]) for i in range(len(z) - 4)):
+                    continue
+                loss = sum(w * x for w, x in zip(row, z))
+                least = min(loss, least)
+                if loss <= cap:
+                    starts = [i for i in range(len(z) - 3) if not any(z[i : i + 4])]
+                    require(len(starts) == 1, "unique four-run")
+                    masks.append(
+                        (loss, starts[0], [i for i, x in enumerate(z) if not x])
+                    )
+            require((minus if sign == 1 else plus) < least, "other sign safe")
+            pairs = 0
+            for eta in product((-1, 0, 1), repeat=7):
+                corr = sum(x * (1 - sign * y) for x, y in zip(coeff, eta))
+                for loss, start, contacts in masks:
+                    if corr < loss:
+                        continue
+                    pairs += 1
+                    heights = [sign * sum(eta[:j]) for j in range(len(row))]
+                    low = min(heights[j] for j in contacts)
+                    gaps = [v - low for v in heights[start : start + 4]]
+                    if sign == 1:
+                        require(eta[:4] == (1,) * 4 and eta[5] == -1, "mirror colors")
+                        require(
+                            any(
+                                all(x >= y for x, y in zip(gaps, p))
+                                for p in [(0, 1, 2, 3), (3, 4, 3, 2)]
+                            ),
+                            "positive gaps",
+                        )
+                    else:
+                        require(gaps[0] >= 2 and gaps[1] >= 1, "negative gaps")
+            result = (least, plus, minus, len(masks), pairs)
+            require(result == expected[phase], "ordinary table")
+            print("ordinary denominator", d, "phase", phase, result)
+
+
 def main():
     check_tables()
+    check_gap_test()
     small = total = 0
     for length in range(4, 17, 2):
         for middle in combinations(range(2, length - 2), length // 2 - 2):
@@ -159,6 +250,21 @@ def main():
         ]
         print(len(a), "cells, central excesses", excess)
         require(min(excess[:5]) < 0, "ordinary example")
+        if len(a) == 54:
+            counts = correlate_heights(a, 1)
+            middle = len(a) - 1
+            gaps = [
+                [m - counts[middle - k - j] for j in range(4)]
+                for k in range(1, len(a) - 3)
+                if min(counts[middle + k : middle + k + 4]) == m
+            ]
+            require(gaps == [[1, 0, 0, 1], [2, 3, 2, 1]], "positive reflected gaps")
+            ordinary = exchanged(
+                fine, D, [(1, 629), (2, 315), (3, 869), (len(fine) - 4, 186)]
+            )
+            require(
+                max(correlate_heights(ordinary, D)) < m * SCALE, "ordinary gap test"
+            )
 
 
 if __name__ == "__main__":

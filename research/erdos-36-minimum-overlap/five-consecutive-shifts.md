@@ -100,6 +100,49 @@ Compare the full and empty prefixes respectively with the strictly improving vec
 
 For the [54-cell example](end-depths.md) beginning `11001111`, the five column maxima are $`2265715,106791,-2057543,248536,2966587`$. The prefix of length two works although both extreme prefixes fail. The [52-cell control](clustered-shifts.md) already improves at the empty prefix.
 
+## Two ordinary exchanges force gaps at the reflected shifts
+
+Assume again that no five consecutive shifts maximize. For a four-member run at signed shifts $`\epsilon(r+j)`$, $`j=0,1,2,3`$, with $`r>0`$ and $`\epsilon=\pm1`$, call
+```math
+(m-c_{-\epsilon(r+j)})_{j=0}^3
+```
+its reflected gaps, in order of increasing magnitude. Orient the solid opposite ends as above.
+
+**Corollary.** If no nonnegative distance combination improves the full peak, both of the following must occur.
+
+- Some positive four-member run has reflected gaps at least $`(0,1,2,3)`$ or at least $`(3,4,3,2)`$ coordinatewise.
+- Some negative four-member run has reflected gaps at least $`(2,1,0,0)`$ coordinatewise.
+
+The previous reduction and the short-word replay let us assume solid opposite ends and $`m\ge4`$. Consider two ordinary moves with coefficients at distances $`1/2,1,3/2,L-2`$ respectively,
+```math
+(629,315,869,186)/4078,\qquad (9,5,11,3)/56.
+```
+In each case the last distance moves equal amounts at all four depths. Use the preceding proof with short numerators $`a',b',c'`$, common transfer $`t`$ and denominator $`d`$. In the kernel and end corrections replace $`869,1184,1813`$ by $`c',b'+c',a'+b'+c'`$ respectively, and form the kernel with central entry $`d-2(a'+b'+c')`$. The box, small-lag and large-lag estimates still hold, using $`c'`$ in place of 869 in the small negative-lag estimate. The checker verifies these inequalities.
+
+| Denominator | Phase | Least loss | Positive bound | Negative bound | Masks | Mask and color pairs |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4078 | 0 | 6171962 | 6661180 | 6068064 | 4 | 12 |
+| 4078 | 1 | 6084883 | 6828922 | 6068064 | 3 | 18 |
+| 56 | 0 | 1130 | 1126 | 1344 | 4 | 228 |
+| 56 | 1 | 1127 | 1124 | 1344 | 7 | 351 |
+
+The first move is strict on every negative lag. The second is strict on every positive lag. Thus failure of each requires an interior row of its other sign $`\epsilon`$. Write the magnitude as $`q=2k+\phi`$. The case $`k=2`$ is impossible since four times the weight of $`c_0`$ exceeds both bounds. For $`k\ge3`$ the seven cells from $`k-3`$ through $`k+3`$ are on the board.
+
+Here are the finite details giving the last two columns. Retain the $`7+\phi`$ nonzero weights, at offsets starting at $`-3`$. A mask $`z`$ marks precisely the nonmaximizing knots by ones. Keep only masks that hit every window of five and whose dot product with the weights is at most the larger correction bound. Each retained mask has exactly one run of four zeros. Index the mask from zero and put $`s=k-3`$. For $`0\le i\le6`$, let
+```math
+\eta_i=a_{s+i}-a_{L-1-s-i}.
+```
+If $`v_i`$ are the seven grouped coefficients for the sign being tested, the two corrections sum **exactly** to $`\sum_i v_i(1-\epsilon\eta_i)`$. At positive lag the left correction sees the blue bit and the right correction sees the reflected red bit. Negative lag interchanges the colors. Keep the pair only if this sum reaches the mask loss. Enumerating all $`3^7`$ possible color differences for each mask gives the last column.
+
+Finally $`c_j-c_{-j}`$ is the red mass in the first $`j`$ cells minus that in the last $`j`$. Hence $`\epsilon(c_{s+i}-c_{-s-i})`$ differs from $`h_i=\epsilon\sum_{j\lt i,\,j\ge0}\eta_j`$ by a constant. At the zero positions of the mask the former equals the reflected gap and is nonnegative. The gaps are therefore bounded below by
+```math
+h_i-\min_{j:z_j=0} h_j .
+```
+On the four-zero run these four bounds dominate the claimed vector alternatives in every retained pair. In the positive calculation every retained pair further satisfies $`\eta_0=\eta_1=\eta_2=\eta_3=1`$ and $`\eta_5=-1`$. These are finite integer comparisons in `check_gap_test`. Each missing pattern gives a specific improving ordinary move. The presence of both patterns would leave other moves to test.
+
+For example, on the 54-cell word above the two positive runs have reflected gaps $`(1,0,0,1)`$ and $`(2,3,2,1)`$. Neither meets the positive requirement. This word passes the endpoint test and the earlier density tests.
+
+
 ## Checks and scope
 
 ```sh
@@ -110,4 +153,4 @@ python3 -I -O -B check_plateau_exchanges.py
 
 The new checker reuses the [clustered-shift calculation](check_clustered_shifts.py), independently groups the boundary coefficients and tests the exact overlap formula on 1,275 balanced words with the oriented ends through 16 cells and three larger examples. The eight-bit computation controls the interior at every length. The small-word check is needed only for $`m\le3`$.
 
-The bounded December 23 priority check covered the sources above, the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/), [bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html), the [previous audit](review.md), both permanent branches and [campaign history](https://github.com/1337isnot1337/solved-conjectures/issues/1278). The [earlier exchange work](https://github.com/1337isnot1337/solved-conjectures/pull/1308) supplied the reduction and stencil method. The second-cell transfer and the five-prefix test are proposed here. Independent mathematical review is pending. A nonnegative combination for every word, finite attainment with longer plateaus, and the exact value of $`\mu`$ remain open.
+The bounded December 23 priority check covered the sources above, the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/), [bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html), the [previous audit](review.md), both permanent branches and [campaign history](https://github.com/1337isnot1337/solved-conjectures/issues/1278). The [earlier exchange work](https://github.com/1337isnot1337/solved-conjectures/pull/1308) supplied the reduction and stencil method. The second-cell transfer, five-prefix test and reflected-gap conditions are proposed here. Independent mathematical review is pending. A nonnegative combination for every word, finite attainment with longer plateaus, and the exact value of $`\mu`$ remain open.
