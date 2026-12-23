@@ -1,6 +1,6 @@
 # Source and proof audit for dimension-free stability
 
-**12 December 2026.** This is an author audit of the [written proof](stability.md) for [issue 1698](https://github.com/1337isnot1337/solved-conjectures/issues/1698). No independent mathematical review or Lean verification has been obtained. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission. No computation is needed to make the argument work.
+**12 December 2026.** This is an author audit of the [written proof](stability.md) for [issue 1698](https://github.com/1337isnot1337/solved-conjectures/issues/1698). No independent mathematical review has been obtained. The mixed-discriminant bound has since been [proved in Lean](FORMALIZATION.md). The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission. No computation is needed to make the argument work.
 
 ## What the source asks
 
