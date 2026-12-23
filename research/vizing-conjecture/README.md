@@ -2,6 +2,8 @@
 
 **Status.** Partial result. Connected graphs realize the symmetric extremal segment of the current aggregate bound. The conjecture for unrestricted pairs remains open. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/594)
 
+[Equality in one-sided saturation](SATURATION.md) proves a strict inequality for suitable fiber expansions and compares it with the fractional packing bound.
+
 ## Statement and sources
 
 For all finite nonempty simple graphs $`G,H`$, Vizing conjectured that $`\gamma(G\square H)\ge\gamma(G)\gamma(H)`$, where $`\gamma`$ is the domination number and $`\square`$ is the Cartesian product. Vizing’s 1968 paper states the exact question in §3, p. 133 of the English translation, under the name external stability number, and points to his 1963 paper. [Vizing, Some unsolved problems in graph theory](https://doi.org/10.1070/RM1968v023n06ABEH001252)
