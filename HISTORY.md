@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean disproof of Rivero's tail-equivalence conjecture
+
+New Lean modules [disprove the conjecture](results/rivero-tail-equivalence/FORMALIZATION.md) with no assumed theorem. For a compound Poisson process that drifts to minus infinity, the ratio of the two tails has limits below 13 and above 131 along two sequences. The process is simpler than the written one: it has no Brownian part and its jump law is discrete. The process with Brownian noise and the general two-sided bound are not formalized. The modules use only the standard axioms.
+
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 
 [FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the next 27 formalizations with Claude Opus 5.6. They complete 25 entries. The Erdős–Galvin–Hajnal independence result and Weetman’s finiteness conjecture remain partially formalized.

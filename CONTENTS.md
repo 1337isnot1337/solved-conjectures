@@ -1031,7 +1031,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131. For any drifting process able to reach positive levels, the ratio stays between positive finite constants. | Not formalized | [Counterexample](results/rivero-tail-equivalence/proof.md) · [General bound](results/rivero-tail-equivalence/comparison.md) · [Source audit](results/rivero-tail-equivalence/audit.md) |
+| [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131. For any drifting process able to reach positive levels, the ratio stays between positive finite constants. Lean proves the failure of convergence for a compound Poisson process without Brownian noise; the general bound is not formalized. | Complete | [Counterexample](results/rivero-tail-equivalence/proof.md) · [General bound](results/rivero-tail-equivalence/comparison.md) · [Source audit](results/rivero-tail-equivalence/audit.md) · [Lean scope](results/rivero-tail-equivalence/FORMALIZATION.md) |
 
 ## Radial kernels in BCS theory
 

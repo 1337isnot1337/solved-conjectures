@@ -17909,7 +17909,12 @@ run_cmd do
     `BellSkandera.approx_const,
     `BellSkandera.minShadow_psi,
     `BellSkandera.window_large,
-    `BellSkandera.window_terminal]
+    `BellSkandera.window_terminal,
+    `RiveroTailOscillation.separated_limits,
+    `RiveroTailOscillation.separated_limits_nonarithmetic,
+    `RiveroTailOscillation.ratio_not_convergent,
+    `RiveroTailOscillation.tendsto_tail_div,
+    `RiveroTailOscillation.levy_proc]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

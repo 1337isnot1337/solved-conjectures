@@ -3285,7 +3285,7 @@ python3 results/pereira-plosker-trumping/check.py
 
 ## Rivero's tail-equivalence conjecture
 
-The [profile argument](../results/rivero-tail-equivalence/proof.md) and [occupation estimate](../results/rivero-tail-equivalence/comparison.md) are analytic. The [standard-library check](../results/rivero-tail-equivalence/check.py) uses rational bounds to check the constants in (2) and (7), including the separated limits at offsets −1 and 1. The [audit](../results/rivero-tail-equivalence/audit.md) records the source scope and verification limits.
+The Lean module [`RiveroTailOscillation.lean`](../lean/Conjectures/RiveroTailOscillation.lean) and its submodules disprove the conjecture for a compound Poisson process. See the [formalization scope](../results/rivero-tail-equivalence/FORMALIZATION.md). The [profile argument](../results/rivero-tail-equivalence/proof.md) and [occupation estimate](../results/rivero-tail-equivalence/comparison.md) are analytic. The [standard-library check](../results/rivero-tail-equivalence/check.py) uses rational bounds to check the constants in (2) and (7), including the separated limits at offsets −1 and 1. The [audit](../results/rivero-tail-equivalence/audit.md) records the source scope and verification limits.
 
 ```bash
 python3 results/rivero-tail-equivalence/check.py
