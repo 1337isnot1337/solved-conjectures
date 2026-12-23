@@ -92,6 +92,8 @@ For nonincreasing $`u`$, take $`u_4=0`$ and add ordinary distances $`L-(i+1)/2`$
 
 Either a convex combination of its columns is strictly negative in every row, giving an ordinary exchange, or a probability distribution on **at most five signed interior lags** gives a nonnegative average in each column. Indeed, in the four-dimensional simplex intersect the strict row half-spaces with the simplex. If the intersection is empty, finite Helly gives at most five already inconsistent rows. The finite minimax theorem on those rows gives the distribution. The converse follows by averaging. This alternative concerns only the specified family of moves.
 
+The same test covers arbitrary real additional distances in $`[L-2,L]`$ with total weight at most $`T/D`$. Such a mixture moves a nonincreasing amount at each depth. Average that amount separately in each half cell. At the interior half-grid lags the short profile is constant on every partner half cell, and two changed cells never pair. Thus these averages preserve all interior rows exactly. The resulting step profile passes the outer-lag bounds automatically. Conversely the five prefixes are allowed real-distance moves. This gives an exact feasibility test in this range, including for arbitrary nonnegative measures of distances under the weight cap.
+
 If no five consecutive shifts maximize, an obstructing distribution must charge both signs. The zero prefix works on all negative rows and the full prefix on all positive rows, by comparison with $`u^*`$ and the signs of the coefficients. More precisely, if $`\beta_i`$ denotes the distributional average of the coefficient of $`u_i`$, then
 ```math
 \beta_0+\beta_1\ge155/T,\qquad \beta_2+\beta_3\le-155/T.
@@ -143,6 +145,52 @@ On the four-zero run these four bounds dominate the claimed vector alternatives 
 For example, on the 54-cell word above the two positive runs have reflected gaps $`(1,0,0,1)`$ and $`(2,3,2,1)`$. Neither meets the positive requirement. This word passes the endpoint test and the earlier density tests.
 
 
+## An endpoint-test example with a sharp threshold for real distances
+
+Consider the word
+```text
+1110010000000111111000000100000001000100000000111111111111110100010000001111111111111111101111111110000001000011001000
+```
+It has $`n=59`$, $`m=29`$ and maximizing shifts
+```math
+-52,-51,-50,-48,-47,-46,-45,-43,\quad 10,11,14,16,17,18,19,21.
+```
+Maximizing pairs use 58 red and 59 blue endpoints, so $`29/58+29/59\lt1`$. Both four-member runs survive the reflected-gap conditions. The two ordinary moves in the corollary raise the peak by $`739912/33260168`$ and $`217/(2\cdot56^2)`$ respectively.
+
+**Threshold.** Fix the short profile $`g`$ from the first construction. Allow any nonnegative combination of additional distances in $`[L-r,L]`$, at any feasible amplitude. For $`0\le r\le3`$, strict improvement over the original word is possible exactly when
+```math
+r>r_*=\frac{4271587866}{1441640663}=2.9630045\ldots .
+```
+Thus no mixture of the five prefixes works, even if the cap on the long weights is lifted. At $`r=3`$ the single additional weight $`124/4078`$ at $`L-3`$ gives a margin $`13388/33260168`$. With the short coefficients free, the much simpler move $`a+V_6/2`$ has peak $`107/4`$ uniquely at shift $`-42`$. This example distinguishes the families of moves. Its initial ratio already exceeds [Haugland's bound](https://arxiv.org/abs/1609.08000).
+
+**Necessity.** Use half-cell coordinates for both depth and lag and the same numerator scale $`S`$ as above. The two end runs each have length three in original units. An additional distance $`L-z/2`$ with weight $`t/D`$ subtracts $`t`$ from the leftmost strip of length $`z`$ and adds it to the rightmost such strip in numerator units. For $`0\le z\le6`$ the changes are linear at signed fine lags $`35,-95`$ because no two transferred cells interact there. The excesses over $`Sm`$ for this move are
+```math
+3020644-tB(z),\qquad -6084883+8156tz,
+```
+where $`B(0)=0`$ and the slopes of $`B`$ on the six successive unit intervals are
+```math
+1738,\quad2368,\quad3626,\quad4530,\quad5788,\quad6418.
+```
+These entries come from the interior formula at the six depths. Sum the changes for a mixture, or integrate for a nonnegative measure. The average $`B(z)/z`$ is nondecreasing for $`z>0`$. Strict improvement on both rows therefore requires
+```math
+\frac{B(2r)}{2r}>\frac{3020644\cdot8156}{6084883}
+```
+for $`r>0`$, since each term in the mixture has $`z\le2r`$. The equality lies on the last segment at $`2r_*`$. The null distance transfer at $`r=0`$ cannot improve the positive row.
+
+**Sufficiency.** Take $`z=5+x`$ with $`0\lt x\lt1`$ and $`t=6084883/(8156z)`$. At $`z=2r_*`$ the two displayed rows have zero excess. We verify strict slack everywhere else at the breakpoints. Here $`t\lt126`$ and the terminal cells have more than 126 units of transfer room. For absolute fine lags through six, the largest initial excess of $`G`$ plus $`12\cdot126D`$ is negative. This allowance bounds every increase, by integrating the positive increments of the two factors. For absolute lags at least $`N-12`$ there are at most twelve units of paired length.
+
+For an integer $`6\le q\lt N-12`$ fix the sign $`\epsilon`$, put $`Y_q=R_G(\epsilon q)-Sm`$ and set $`v_i=G_{q+i}-G_{N-1-q-i}-\epsilon D`$ for $`0\le i\le5`$. At absolute fine lags $`q`$ and $`q+1-x`$ the respective excesses are
+```math
+\begin{aligned}
+&Y_q+t(v_0+v_1+v_2+v_3+v_4+xv_5),
+\\ &xY_q+(1-x)Y_{q+1}+t(xv_0+v_1+v_2+v_3+v_4+v_5).
+\end{aligned}
+```
+Indeed the coefficient for fractional lag $`q+y`$ is the integral of the piecewise constant row over $`[y,y+5+x]`$, with one entry per unit. The only interior breakpoint is $`y=1-x`$. There is no interaction between two changes throughout this range. Of the 872 listed values the checker finds only the two specified equalities. All others are below $`-11581`$.
+
+Increase $`z`$ slightly while keeping $`tz`$ constant. The positive row is now strict and the negative row remains at equality. Decrease $`t`$ slightly to make the latter strict as well. All other listed values remain strict by continuity, including those at moving breakpoints. Affine interpolation between successive breakpoints proves descent at every real shift. Such a choice is available for every $`r>r_*`$.
+
+
 ## Checks and scope
 
 ```sh
@@ -151,6 +199,6 @@ python3 -I -O -B check_four_shift_condition.py
 python3 -I -O -B check_plateau_exchanges.py
 ```
 
-The new checker reuses the [clustered-shift calculation](check_clustered_shifts.py), independently groups the boundary coefficients and tests the exact overlap formula on 1,275 balanced words with the oriented ends through 16 cells and three larger examples. The eight-bit computation controls the interior at every length. The small-word check is needed only for $`m\le3`$.
+The new checker reuses the [clustered-shift calculation](check_clustered_shifts.py), independently groups the boundary coefficients and tests the exact overlap formula on 1,275 balanced words with the oriented ends through 16 cells and four larger examples. The eight-bit computation controls the interior at every length. The small-word check is needed only for $`m\le3`$.
 
-The bounded December 23 priority check covered the sources above, the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/), [bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html), the [previous audit](review.md), both permanent branches and [campaign history](https://github.com/1337isnot1337/solved-conjectures/issues/1278). The [earlier exchange work](https://github.com/1337isnot1337/solved-conjectures/pull/1308) supplied the reduction and stencil method. The second-cell transfer, five-prefix test and reflected-gap conditions are proposed here. Independent mathematical review is pending. A nonnegative combination for every word, finite attainment with longer plateaus, and the exact value of $`\mu`$ remain open.
+The bounded December 23 priority check covered the sources above, the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/), [bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html), the [previous audit](review.md), both permanent branches and [campaign history](https://github.com/1337isnot1337/solved-conjectures/issues/1278). The [earlier exchange work](https://github.com/1337isnot1337/solved-conjectures/pull/1308) supplied the reduction and stencil method. The second-cell transfer, five-prefix test, reflected-gap conditions and sharp example are proposed here. The 118-cell example was found by simulated annealing subject to the two local lag patterns. Its proof uses only the displayed word and exact arithmetic. Independent mathematical review is pending. A nonnegative combination for every word, finite attainment with longer plateaus, and the exact value of $`\mu`$ remain open.

@@ -2,6 +2,7 @@
 """Exact integer checks for the end transfers in five-consecutive-shifts.md."""
 
 import sys
+from fractions import Fraction
 from itertools import combinations, product
 from pathlib import Path
 
@@ -216,9 +217,109 @@ def check_gap_test():
             print("ordinary denominator", d, "phase", phase, result)
 
 
+def check_cutoff():
+    """Continuous terminal-distance cutoff for the 118-cell example."""
+    word = "1110010000000111111000000100000001000100000000111111111111110100010000001111111111111111101111111110000001000011001000"
+    a = list(map(int, word))
+    length = len(a)
+    require(
+        length == 118 and sum(a) == 59 and a[:3] == [1] * 3 and a[-3:] == [0] * 3,
+        "word",
+    )
+    counts = correlate_heights(a, 1)
+    m = max(counts)
+    contacts = [q for q, c in enumerate(counts, 1 - length) if c == m]
+    require(
+        m == 29
+        and contacts
+        == [-52, -51, -50, -48, -47, -46, -45, -43, 10, 11, 14, 16, 17, 18, 19, 21],
+        "contacts",
+    )
+    pairs = [
+        (i, i + k)
+        for i in range(length)
+        for k in contacts
+        if 0 <= i + k < length and a[i] and not a[i + k]
+    ]
+    r, b = (len(set(col)) for col in zip(*pairs))
+    require((r, b) == (58, 59) and m * (r + b) <= r * b, "endpoint counts")
+    fine = subdivide(a, 2)
+    n = len(fine)
+    short = list(enumerate(SHORT, 1))
+    g = exchanged(fine, D, short)
+    base = [x - SCALE * m for x in correlate_heights(g, D)]
+
+    def at(q):
+        return base[n - 1 + q]
+
+    def slope(q, sign):
+        return [g[q + i] - g[n - 1 - q - i] - sign * D for i in range(6)]
+
+    drops = [-x for x in slope(35, 1)]
+    require((at(35), at(-95)) == (3020644, -6084883), "binding excesses")
+    require(drops == [1738, 2368, 3626, 4530, 5788, 6418], "positive row")
+    require(slope(95, -1) == [8156] * 6, "negative row")
+    target = Fraction(at(35) * 8156, -at(-95))
+    x = (5 * target - sum(drops[:5])) / (drops[5] - target)
+    t = Fraction(-at(-95), 8156) / (5 + x)
+    require((5 + x) / 2 == Fraction(4271587866, 1441640663) and 0 < x < 1, "threshold")
+    require(0 < t < 126 < min(g[:6] + [D - y for y in g[-6:]]), "strict transfer room")
+    require(
+        max(at(j) for j in range(-6, 7)) + 12 * 126 * D < 0 and 12 * D * D < SCALE * m,
+        "outside",
+    )
+    knots = []
+    for sign in (1, -1):
+        for q in range(6, n - 12):
+            v = slope(q, sign)
+            y = at(sign * q)
+            z = at(sign * (q + 1))
+            knots.append((sign * q, 0, y + t * (sum(v[:5]) + x * v[5])))
+            knots.append(
+                (sign * q, 1, x * y + (1 - x) * z + t * (x * v[0] + sum(v[1:])))
+            )
+    require(
+        [(q, j) for q, j, v in knots if v >= 0] == [(35, 0), (-95, 0)],
+        "only two contacts",
+    )
+    require(
+        max(v for _, _, v in knots) == 0
+        and max(v for _, _, v in knots if v < 0) < -11581,
+        "strict remaining knots",
+    )
+    for terms, excess in [
+        (short + [(n - 6, 124)], -13388),
+        (short + [(n - 4, 186)], 739912),
+    ]:
+        require(
+            max(correlate_heights(exchanged(fine, D, terms), D)) - SCALE * m == excess,
+            "ordinary transfer",
+        )
+    other = exchanged(fine, 56, [(1, 9), (2, 5), (3, 11), (n - 4, 3)])
+    require(
+        max(correlate_heights(other, 56)) - 2 * 56**2 * m == 217,
+        "second ordinary transfer",
+    )
+    single = correlate_heights(exchanged(a, 2, [(6, 1)]), 2)
+    require(
+        max(single) == 107
+        and [k for k, y in enumerate(single, 1 - length) if y == 107] == [-42],
+        "single distance",
+    )
+    require(check_word(a) == (True, 29), "signed transfer")
+    print(
+        "118-cell terminal reach",
+        (5 + x) / 2,
+        "threshold knots",
+        len(knots),
+        "single distance peak 107/4",
+    )
+
+
 def main():
     check_tables()
     check_gap_test()
+    check_cutoff()
     small = total = 0
     for length in range(4, 17, 2):
         for middle in combinations(range(2, length - 2), length // 2 - 2):
