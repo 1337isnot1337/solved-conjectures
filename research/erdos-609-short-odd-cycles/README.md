@@ -7,6 +7,8 @@ The [quadratic upper bound](quadratic-upper.md) applies to every colouring. It u
 
 For constructions with one odd cycle label per colour a [linear upper bound](cycle-labels.md) holds, including the case when deleting a vertex makes each individual colour bipartite. A [separate obstruction](weight-path-obstruction.md) rules out a class of label assignments that record a position determined by the total weight of the binary word and the number of ones already read.
 
+The [refined upper bound](coefficient.md) gives $64k^2$ by integrating over the largest weighted coordinate. The [published Lean theorem](https://github.com/1337isnot1337/solved-conjectures/blob/771568fb6027580e55cb890dc08eb4b76682cced/results/erdos-609-short-odd-cycles/FORMALIZATION.md) covers the earlier coefficient of 16,384. The refinement has a written proof and rational arithmetic checks.
+
 ## What an expansion must do
 
 Use the path labels $`1,\ldots,2n`$ for an input coordinate of half-length $`n`$. A pair is served if its labels differ by one in some coordinate. A boundary row has a first or last label in at least one coordinate.
