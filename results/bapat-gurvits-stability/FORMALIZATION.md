@@ -1,5 +1,7 @@
 # Lean formalization of the stability bound for mixed discriminants
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of the mixed-discriminant and permanent bounds with Claude Opus 5.6 in [PR #2800](https://github.com/1337isnot1337/solved-conjectures/pull/2800). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/85b98405b45e888d0eadd2a4665f6b8da6c26c52) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51189250129/job/158103971118).
+
 The Lean module proves the mixed-discriminant theorem of [README.md](README.md) with the constant $`1/50`$, for every order $`n\ge2`$. The main statement is `BapatGurvitsStability.exponential_bound`. It has no unproved hypotheses.
 
 **Lean excerpt**
