@@ -17955,7 +17955,9 @@ run_cmd do
     `RandomClusterRegular.universal_limit_bridgeless,
     `JeffriesDiceTournaments.Ties.jeffries_dice_ties,
     `JeffriesDiceTournaments.Ties.hardStep,
-    `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep]
+    `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
+    `GrekosTypicalOrder.S_three_eq_five,
+    `GrekosTypicalOrder.gapLabelsStatement]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
