@@ -128,6 +128,10 @@ Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 posi
 
 The finite circular-index certificates for degrees 49, 50, 51, 53, 55 and 59 now verify their vertex tables in groups of sixteen. All six modules passed the normal Lake build under the configured 4.5 GB limit. The joint finite, stored-graph and all-degree proof suites also passed strict compilation, full axiom audit and stock-kernel replay twice. [Finite certificates](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/finite/receipt.json) · [Stored insertions](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/stored/receipt.json) · [All degrees](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/all/receipt.json).
 
+## Five-position cancellation in edge reconstruction
+
+[FivePosition.lean](../research/edge-reconstruction/FivePosition.lean) swaps the first two positions in the signed equation to prove that twice every tree weight is zero. The [note and replay](../research/edge-reconstruction/CANCELLATION.md) cover the converse and the integer specialization. The result is conditional on the two displayed identities.
+
 ## Gyárfás’s construction at every order
 
 For every order from 16, Lean constructs noncollinear rational points in the real plane, proves optimal maximum degree multiplicity two and determines the entire interval of distinct degrees. [Lean theorem](../lean/Conjectures/GyarfasPlanarUniform.lean) · [Kernel receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-gyarfas-planar-uniform-20261126/receipt.json).
