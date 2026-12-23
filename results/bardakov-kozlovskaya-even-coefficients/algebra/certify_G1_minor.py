@@ -1991,14 +1991,38 @@ def B2_sq_s1_lookup(sq_s1_list, X_lb_iv):
     return sq_s1_list[idx]
 
 fib_B2_j2 = [(3, 2), (5, 3), (8, 5), (13, 8), (21, 13), (34, 21)]
-def B2_earlier_split_iv(D1_tilde_iv, tb_iv, unbounded_Dt=False):
-    """
-    Exact split of B2 earlier levels at d = 1 (divide by d for d >= 1), coupling j = 0 AND j = 1!
-      - Under a_{k1} = 1, splits on a_{k1-1} = 1 vs a_{k1-1} >= 2:
-          * a_{k1-1} = 1 => theta_{k1-1} > 1/2 => theta_{k1} = 1/(1+theta_{k1-1}) < 2/3 => t_{k1-1} < (2/3)*(Dt/(Dt+1))*tb!
-          * a_{k1-1} >= 2 => D_{k1-2} >= (3*Dt+2)*d and D_{k1-1}/D_{k1-2} < 2/5 (and <= (Dt+1)/(3*Dt+2) for B2a)!
-      - ear_age2: k_1 >= 1 with a_{k1} >= 2 (q_{k1} >= 2)
-      - When unbounded_Dt=True (for Dt >= 12), every increasing t-ratio Dt/(a*Dt+b) is replaced by its sup 1/a (#98 item 3)!
+def B2_previous_errors(N, a_lo, b_lo):
+    # A=E_{k-1}/d=a_{k+1}N+h, B=E_{k-2}/d=a_k A+N with h>=1.
+    A = a_lo * N + 1
+    return A, b_lo * A + N
+
+def check_B2_indices():
+    # (n,c,j), last low index, (N,h), actual previous errors (incl. E_{-1}).
+    for (_, c, j), k, NH, prev in (
+        ((1024, 8, 11), 1, (2, 1), (3, 8)),
+        ((1200, 13, 18), 1, (3, 2), (5, 13)),
+        ((2048, 13, 18), 2, (2, 1), (3, 5)),
+    ):
+        errors = [c, min(j % c, c - j % c)]
+        digits = []
+        while errors[-1]:
+            a, rem = divmod(errors[-2], errors[-1])
+            digits.append(a)
+            errors.append(rem)
+        _check(errors[-2] == 1 and tuple(errors[k+1:k+3]) == NH)
+        _check((errors[k], errors[k-1]) == prev)
+        a, b = digits[k], digits[k-1]
+        A, B = B2_previous_errors(NH[0], min(a, 4), min(b, 2))
+        _check(A <= prev[0] and B <= prev[1])
+        _check(prev[0] == a * NH[0] + NH[1] and prev[1] == b * prev[0] + NH[0])
+
+check_B2_indices()
+
+def B2_earlier_split_iv(D1_tilde_iv, tb_iv, a_lo, unbounded_Dt=False):
+    """Bound previous levels in units of 1/d for b=a_k equal to 1 or at least 2.
+
+    The current digit is a=a_{k+1} >= a_lo. The same bounds apply to
+    B2a and B2b. At N >= 12 replace N/(f*N+g) by its supremum 1/f.
     """
     s_j2 = ZERO
     for f1, f0 in fib_B2_j2:
@@ -2008,41 +2032,97 @@ def B2_earlier_split_iv(D1_tilde_iv, tb_iv, unbounded_Dt=False):
     den8 = iv.mpf(55) * D1_tilde_iv + iv.mpf(34)
     t_rat8 = (ONE / iv.mpf(55)) if unbounded_Dt else (D1_tilde_iv / den8)
     s_j2 += (ONE / den8) * C_Phi_quad * ((t_rat8 * tb_iv) ** 2) / (ONE - ONE / (iv.mpf('1.5') ** 3))
-    # --- Case a_{k1} = 1, Subcase (1a) a_{k1-1} = 1: theta_{k1} < 2/3 => t_{k1-1} < (2/3)*(Dt/(Dt+1))*tb! ---
-    t_rat_1 = ONE if unbounded_Dt else (D1_tilde_iv / (D1_tilde_iv + ONE))
-    t_rat_2 = HALF if unbounded_Dt else (D1_tilde_iv / (TWO * D1_tilde_iv + ONE))
-    t_j0_1a = (TWO / iv.mpf(3)) * t_rat_1 * tb_iv
-    r_D_a_1a = (D1_tilde_iv + ONE) / (TWO * D1_tilde_iv + ONE)
-    j0_1a_a = level_a1_exact_iv(D1_tilde_iv + ONE, TWO * D1_tilde_iv + ONE, D1_tilde_iv, r_D_a_1a, t_j0_1a)
-    j0_1a_b = level_a1_exact_iv(D1_tilde_iv + ONE, TWO * D1_tilde_iv + ONE, D1_tilde_iv, TWO / iv.mpf(3), t_j0_1a)
-    # j = 1 under a_{k1-1} = 1: D_{k1-2} >= 2*Dt+1, D_{k1-3} >= 3*Dt+2, t_{k1-2} < 0.5*(Dt/(2*Dt+1))*tb:
-    r_D_j1_a = (TWO / iv.mpf(3)) if unbounded_Dt else ((TWO * D1_tilde_iv + ONE) / (iv.mpf(3) * D1_tilde_iv + TWO))
-    j1_1a_a = level_a1_exact_iv(TWO * D1_tilde_iv + ONE, iv.mpf(3) * D1_tilde_iv + TWO, D1_tilde_iv + ONE,
-                                r_D_j1_a, HALF * t_rat_2 * tb_iv)
-    j1_1a_b = level_a1_exact_iv(TWO * D1_tilde_iv + ONE, iv.mpf(3) * D1_tilde_iv + TWO, TWO * D1_tilde_iv,
-                                TWO / iv.mpf(3), HALF * t_rat_2 * tb_iv)
-    # --- Case a_{k1} = 1, Subcase (1b) a_{k1-1} >= 2: D_{k1-2} >= 3*Dt+2, D_{k1-1}/D_{k1-2} < 2/5 (<= (Dt+1)/(3*Dt+2) in B2a)! ---
-    den_12 = iv.mpf(3) * D1_tilde_iv + TWO
-    t_rat_32 = (ONE / iv.mpf(3)) if unbounded_Dt else (D1_tilde_iv / den_12)
-    t_j0_1b = t_rat_1 * tb_iv
-    j0_1b_a = level_a1_exact_iv(D1_tilde_iv + ONE, den_12, D1_tilde_iv, (D1_tilde_iv + ONE) / den_12, t_j0_1b)
-    j0_1b_b = level_a1_exact_iv(D1_tilde_iv + ONE, den_12, D1_tilde_iv, TWO / iv.mpf(5), t_j0_1b)
-    j1_1b = (ONE / den_12) * Phi_level_amin_ub_iv(t_rat_32 * tb_iv, 2)
-    ear_a1_a = iv_max_ub(j0_1a_a + j1_1a_a, j0_1b_a + j1_1b) + s_j2
-    ear_a1_b = iv_max_ub(j0_1a_b + j1_1a_b, j0_1b_b + j1_1b) + s_j2
-    # --- Case a_{k1} >= 2 (D_{k1-1} >= 2*Dt+1, D_{k1-2} >= 3*Dt+1, q_{k1-2}/q_{k1} < 1/2): ---
-    den_ge2 = TWO * D1_tilde_iv + ONE
-    j0_age2 = (ONE / den_ge2) * Phi_level_amin_ub_iv(t_rat_2 * tb_iv, 2)
-    den_g1 = iv.mpf(3) * D1_tilde_iv + ONE
-    t_rat_31 = (ONE / iv.mpf(3)) if unbounded_Dt else (D1_tilde_iv / den_g1)
-    # Since D_{k1-1} < D_{k1-2}, D_{k1-1}/D_{k1-2}^2 < 1/D_{k1-2} <= 1/den_g1 = den_g1/den_g1^2 (valid for ALL a_{k1} >= 2!):
-    j1_g_1 = level_a1_exact_iv(den_g1, iv.mpf(5) * D1_tilde_iv + TWO, den_g1,
-                               TWO / iv.mpf(3), HALF * t_rat_31 * tb_iv)
-    den_g2 = iv.mpf(5) * D1_tilde_iv + TWO
-    t_rat_52 = (ONE / iv.mpf(5)) if unbounded_Dt else (D1_tilde_iv / den_g2)
-    j1_g_2 = (ONE / den_g2) * Phi_level_amin_ub_iv(t_rat_52 * tb_iv, 2)
-    ear_age2 = j0_age2 + iv_max_ub(j1_g_1, j1_g_2) + s_j2
-    return iv_ub(ear_a1_a), iv_ub(ear_a1_b), iv_ub(ear_age2)
+    def earlier(b_lo):
+        A, B = B2_previous_errors(D1_tilde_iv, a_lo, b_lo)
+        # For i=k-1 and k-2, respectively, a_{i+1}t_i is at most
+        # N*tb/A and (q_{k-1}/q_k)*N*tb/B, with q_{k-1}/q_k <= 1/b_lo.
+        rA = ONE / a_lo if unbounded_Dt else D1_tilde_iv / A
+        rB = ONE / (b_lo * a_lo + 1) if unbounded_Dt else D1_tilde_iv / B
+        first = Phi_level_amin_ub_iv(rA * tb_iv, b_lo) / A
+        second = Phi_level_ub_iv(rB * tb_iv / b_lo) / B
+        return iv_ub(first + second + s_j2)
+    return earlier(1), earlier(2)
+
+def B2_inverse(N, h):
+    # The consecutive normalized errors N and h are coprime.
+    u = (-pow(h, -1, N)) % N
+    v = (1 + u*h) // N
+    _check(v*N - u*h == 1)
+    return u, v
+
+def check_B2_residues():
+    # q=c here. Recover the inverse of j mod q up to the common sign.
+    for c, j, N, h, qk, qnext in ((8, 11, 2, 1, 2, 3), (13, 18, 3, 2, 2, 3),
+                                  (13, 18, 2, 1, 3, 5)):
+        u, v = B2_inverse(N, h)
+        z = u*qnext + v*qk
+        _check(N*qnext + h*qk == c and (z*j) % c in (1, c-1))
+        for m in range(1, 25):
+            exact = sorted(r for r in range(1, c) for sign in (-1, 1)
+                           if (r*j - sign*m) % c == 0)
+            _check(exact == sorted(r for r in (m*z % c, -m*z % c) if r))
+            if c == 8 and m == 4:
+                _check(exact == [4, 4])  # two signs, Fourier indices 5 and 6
+
+check_B2_residues()
+
+def B2_residue_sum(N, h, a, x2lo, x2hi, ta, tb):
+    """All signs and all frequencies for 1 <= r < q, in units of 1/d.
+
+    Use x=q_{k-1}/q_k on closed cells of width 1/16. With W=N(a+x)+h,
+    the inverse of j/d modulo q, divided by q, is +/- (u(a+x)+v)/W
+    modulo one. Its unsigned representative before reduction decreases
+    with x. See G1-CONTINUED-FRACTIONS.md for the proof and pair tail.
+    """
+    u, v = B2_inverse(N, h)
+    def endpoint(i):
+        return u*(16*a+i) + 16*v, N*(16*a+i) + 16*h
+    ans = ZERO
+    limit = 24
+    for left in range(8*x2lo, max(8*x2lo + 1, 8*x2hi)):
+        right = min(left + 1, 8*x2hi)
+        p0, w0 = endpoint(left)
+        p1, w1 = endpoint(right)
+        _check(0 <= left <= right <= 16 and p1*w0 <= p0*w1)
+        # Z = X/(2*pi) = N W t. These expressions use exact integer endpoints.
+        zlo = ta * (N*w0) / 16
+        zhi = tb * (N*w1) / 16
+        quad = C_quad_iv * zhi**2
+        cost = quad / (3*limit**3)
+        for m in range(1, limit+1):
+            offset = (m*p1) // w1
+            lo = m*p1 - offset*w1
+            hi = m*p0 - offset*w0
+            _check(0 <= lo < w1 and hi*w1 >= lo*w0)
+            pair = quad / m**4
+            if hi <= w0:
+                # Bound each of rho and 1-rho. At zero only use the
+                # quadratic bound, which remains valid by continuity.
+                direct = ZERO
+                for low, high in ((iv.mpf(lo)/w1, iv.mpf(hi)/w0),
+                                  (iv.mpf(w0-hi)/w0, iv.mpf(w1-lo)/w1)):
+                    piece = pair * high
+                    if low.a > 0:
+                        piece = iv_min_ub(piece, H_ub_iv(low*zlo/m, high*zhi/m) / (low*m*m))
+                    direct += piece
+                pair = iv_min_ub(pair, direct)
+            # A wrap across an integer retains the unsplit quadratic bound.
+            cost += pair
+        ans = iv_max_ub(ans, Cpk_iv * cost)
+    return ans
+
+def B2_refine(total, outside, d_iv, N, a, th_lo2, th_hi2, ta, tb, single):
+    # Both methods enclose the same complete sum. Only refine large bounds
+    # for small exact digits. The comparison cutoff merely selects work.
+    if N > 6 or a > 4 or total.b <= mp.mpf('1.21'):
+        return iv_ub(total)
+    hs = [1] if single else [h for h in range(2, N) if math.gcd(N, h) == 1]
+    _check(bool(hs))
+    best = ZERO
+    for h in hs:
+        bound = B2_residue_sum(N, h, a, th_lo2, th_hi2, ta, tb)
+        best = iv_max_ub(best, bound)
+    return iv_min_ub(total, outside + best / d_iv)
 
 def semi_B2a_exact_Dt_iv(a_int, ta, tb, Dt_iv, D1_iv):
     """
@@ -2137,7 +2217,9 @@ for it in range(len(t2_edges_iv) - 1):
     ss_k0_a = [semi_only_q_decomp(a1, ta, tb) for a1 in range(1, 31)]
     ss_k0_nohk = [x[0] for x in ss_k0_a]
     ss_k0_hk   = [eval_sr_hk_from_decomp(x[1], ZERO, ONE, ONE) for x in ss_k0_a]
-    earl_split = {Dt: B2_earlier_split_iv(iv.mpf(Dt), tb, unbounded_Dt=(Dt == 12)) for Dt in range(2, 13)}
+    # Use the current digit through 3 and a common lower endpoint thereafter.
+    earl_split = {(N, a): B2_earlier_split_iv(iv.mpf(N), tb, a, unbounded_Dt=(N == 12))
+                  for N in range(2, 13) for a in range(1, 5)}
 
     for d_val, exact_d in [(1, True), (2, True), (3, True), (4, True), (5, False)]:
         d_iv = iv.mpf(d_val)
@@ -2148,10 +2230,10 @@ for it in range(len(t2_edges_iv) - 1):
             Dt_iv = iv.mpf(Dt)
             D1_true = d_val * Dt
             D1_iv = iv.mpf(D1_true)
-            ear_a1_a_1, ear_a1_1, ear_age2_1 = earl_split[Dt]
             D_fac_b = Dt_iv / (Dt_iv - ONE)  # exact lower bound D_{k1}/D_{k2} >= Dt/(Dt-1) in B2b!
             # All integers a1 = 1 .. 30:
             for a1 in range(1, 31):
+                ear_a1_1, ear_age2_1 = earl_split[Dt, min(a1, 4)]
                 a1_iv = iv.mpf(a1)
                 M1_lo_base = a1_iv / D1_iv
                 M1_hi_a_base = (a1_iv + ONE) / D1_iv + ONE / (Dt_iv * D1_iv)
@@ -2208,7 +2290,7 @@ for it in range(len(t2_edges_iv) - 1):
                 # Full exact coupled 3-branch split over (k_1 = 0 [only a1>=2], k_1>=1 & a_{k1}>=2, k_1>=2 & a_{k1}=1)!
                 k1_cases = [
                     (ear_age2_1 / d_iv, ear_age2_1 / d_iv, 2 * a1 + 1, (2 * a1 + 1) * D1_true, a1_iv,        0, 1, False, False),
-                    (ear_a1_a_1 / d_iv, ear_a1_1 / d_iv,   3 * a1 + 2, (3 * a1 + 2) * D1_true, a1_iv + HALF, 1, 2, True,  False),
+                    (ear_a1_1 / d_iv,   ear_a1_1 / d_iv,   3 * a1 + 2, (3 * a1 + 2) * D1_true, a1_iv + HALF, 1, 2, True,  False),
                 ]
                 if a1 >= 2:
                     k1_cases.append((ZERO, ZERO, a1, a1 * D1_true, a1_iv, 0, 0, False, True))
@@ -2242,7 +2324,8 @@ for it in range(len(t2_edges_iv) - 1):
                         L_k1_a = iv_max_ub(L_k1_a, c13 + sr_no_a_c)
                     t2_a = iv_max_lb(iv.mpf('1.5'), Dt_iv * qr_c * ta)
                     hi_a = hi_levels_with_k1_cap_iv(t2_a, d_val, q2_c, d_val, True, D1_iv, ta, a1, q_ratio_lb=qr_c)
-                    va = iv_max_ub(va, iv_ub(sq_c + L_k1_a + ear_ca + kn_c + hi_a))
+                    va = iv_max_ub(va, B2_refine(sq_c + L_k1_a + ear_ca + kn_c + hi_a, sq_c, d_iv,
+                                             Dt, a1, th_lo2, th_hi2, ta, tb, True))
                     # --- B2b (only Dt >= 3): D_{k2} >= 2*d => M_1 >= (a_1 + theta_{k1})/D_1 + 2/(Dt*D_1); at Dt=3, D_{k2}=2*d EXACT! ---
                     if Dt >= 3:
                         num_M_b_lo = (2 * a1 + th_lo2) * Dt + 4
@@ -2272,7 +2355,8 @@ for it in range(len(t2_edges_iv) - 1):
                             rest_dt3 = (rest_a1_unit_tab[t_idx_b] / iv.mpf(3 * d_val)
                                         + rest_uncond_get(TWO * t2_b, d_val, d_val, allow_a1=False))
                             hi_b = iv_min_ub(hi_b, cs_dt3 + rest_dt3)
-                        vb = iv_max_ub(vb, iv_ub(sq_c + L_k1_b + ear_cb + kn_c + hi_b))
+                        vb = iv_max_ub(vb, B2_refine(sq_c + L_k1_b + ear_cb + kn_c + hi_b, sq_c, d_iv,
+                                                 Dt, a1, th_lo2, th_hi2, ta, tb, False))
                 if va.b > max_B2a.b:
                     max_B2a = va
                     info_B2a = (f'd={d_val}' if exact_d else f'd>={d_val}', fmt(ta, 3), fmt(tb, 3), Dt, a1, fmt(va, 4))
@@ -2288,6 +2372,7 @@ for it in range(len(t2_edges_iv) - 1):
             else:
                 a_blocks = [(31, True)]
             for a_lo_blk, has_b1 in a_blocks:
+                ear_a1_1, ear_age2_1 = earl_split[Dt, 4]
                 a_iv = iv.mpf(a_lo_blk)
                 M1_lo = a_iv / D1_iv
                 allow_b3 = ((FOUR_PI2 * M1_lo * (ta ** 2)).a <= C_TAU.b) if exact_d else True
@@ -2345,8 +2430,8 @@ for it in range(len(t2_edges_iv) - 1):
         D12_t = iv.mpf(12)
         D12_true = 12 * d_val
         D12_iv = iv.mpf(D12_true)
-        _ear_a1_a_12, ear_a1_12, ear_age2_12 = earl_split[12]
         for a1_lo, a1_hi_flag in [(1, 1), (2, 2), (3, 5), (6, 15), (16, 24), (25, 60), (61, 120), (121, None)]:
+            ear_a1_12, ear_age2_12 = earl_split[12, min(a1_lo, 4)]
             a_iv = iv.mpf(a1_lo)
             M1_hi_12 = (iv.mpf(a1_hi_flag + 2) / D12_iv) if a1_hi_flag is not None else None
             b1 = C0_iv * (iv_min_ub(M_G3, M1_hi_12) if M1_hi_12 is not None else M_G3) * hm

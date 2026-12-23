@@ -227,7 +227,7 @@ For a specific result, include its title, directory and the commit or release yo
 
 ### Contributor credits
 
-Credit **Atharvsinh Jadav** ([@Atharvsinh-codez](https://github.com/Atharvsinh-codez), [athrix.me](https://athrix.me/)) for the [proposed proof of Bardakov–Kozlovskaya’s Conjecture 3.3(2)](results/bardakov-kozlovskaya-even-coefficients/) and its 50-digit interval-arithmetic verification package ([Zenodo DOI 10.5281/zenodo.24601452](https://doi.org/10.5281/zenodo.24601452); full archive at [`Atharvsinh-codez/conjectures`](https://github.com/Atharvsinh-codez/conjectures)), prepared with Gemini 4 Neon Extra High.
+Credit **Atharvsinh Jadav** ([@Atharvsinh-codez](https://github.com/Atharvsinh-codez), [athrix.me](https://athrix.me/)) for the [even-order sign and separation argument](results/bardakov-kozlovskaya-even-coefficients/), prepared with Gemini 4 Neon Extra High. See the [original preprint](https://doi.org/10.5281/zenodo.24601452), [author’s archive](https://github.com/Atharvsinh-codez/conjectures) and [corrections by OpenAI Codex](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md).
 
 Credit [@farilyaz](https://github.com/farilyaz) for the [counterexample to Searles’ Fibonacci conjecture](results/searles-counterexample/), its proof and the integer certificates in [the original submission](https://github.com/1337isnot1337/solved-conjectures/pull/1312).
 

@@ -1,9 +1,9 @@
-# Proposed sign law and slice real-rootedness argument for Bardakov–Kozlovskaya Conjecture 3.3(2)
+# Sign law and slice real-rootedness for Bardakov–Kozlovskaya Conjecture 3.3(2)
 
 **Authors:** Atharvsinh Jadav, with the Gemini 4 Neon Extra High Multi-Agent Research Swarm\
 **Target Problem:** V. G. Bardakov and T. A. Kozlovskaya, *Multivalued groups and Newton polyhedron*, [arXiv:2305.07261](https://arxiv.org/abs/2305.07261) (May 2023), Conjecture 3.3(2); *Sibirskie Elektronnye Matematicheskie Izvestiya* **20**:2 (2023), 1590–1596, DOI `10.33048/semi.2023.20.097`\
 **Tracking:** `1337isnot1337/solved-conjectures` [Issue #174](https://github.com/1337isnot1337/solved-conjectures/issues/174) · [MathDB #358383](https://mathdb.com/p/358383/conjecture-on-coefficients-of-multivalued-group-polynomials)\
-**Review status.** This is a proposed computer-assisted proof. The [internal audit](AUDIT.md) predates the [review counterexamples](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039). See the [landing page](README.md) for the scope of this argument and Kornev’s separate proof. The corrections in this branch are under review. There is no registered Lean formalization here.
+**Review status.** This computer-assisted proof includes the [revised estimates and checks](REVIEW.md). The [internal audit](AUDIT.md) predates the [review counterexamples](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039). See the [landing page](README.md) for the scope of this argument and Kornev’s separate proof. Separate OpenAI Codex sessions reviewed the corrections. There is no registered Lean formalization here.
 
 ---
 
@@ -25,7 +25,7 @@ This argument proposes a sign law and a root location theorem. The sign pattern 
 
 The stronger claim is that for every $`n = 2m \ge 132`$ and every interior slice $`2 \le c \le \lfloor (2m-3)/3 \rfloor`$, the univariate $`c`$-slice polynomial $`Q_c^{(2m)}(1, u) := \sum_{b=0}^{\lfloor (2m-3c)/2 \rfloor} c_{2m-3c-2b, b, c}^{(2m)}\, u^b`$ is **strictly simple real-rooted**, with all roots positive when $`c`$ is even and all roots negative when $`c`$ is odd, strictly separated by an explicit universal family of trigonometric sample points $`u_j`$.
 
-The argument first checks all $`33{,}417`$ coefficients through degree $`130`$ by integer arithmetic. Two resultant formulas handle the boundary families. For interior slices the proposed proof reduces the signs at specific sample points to the positivity of a circle integral. Section 4 treats $`\kappa\ge2.5`$ and Sections 5–6 treat $`\kappa<2.5`$. The [review record](REVIEW.md) describes the corrections and the estimates that remain under review.
+The argument first checks all $`33{,}417`$ coefficients through degree $`130`$ by integer arithmetic. Two resultant formulas handle the boundary families. For interior slices the proof reduces the signs at specific sample points to the positivity of a circle integral. Section 4 treats $`\kappa\ge2.5`$ and Sections 5–6 treat $`\kappa<2.5`$. The [review record](REVIEW.md) describes the corrections, the independent AI review and the numerical replay.
 
 ---
 
@@ -76,8 +76,8 @@ P_{2m}(e_1, e_2, e_3) = \sum_{c=0}^{\lfloor 2m/3 \rfloor} Q_c^{(2m)}(e_1, e_2)\,
 >    - *(Interior slices, $`n \ge 132`$):* For every even $`n = 2m \ge 132`$ and every $`2 \le c \le \lfloor (2m-3)/3 \rfloor`$, the degree-$`D_c`$ univariate polynomial $`Q_c^{(2m)}(1, u)`$ has $`D_c`$ **simple real roots**: all strictly positive in $`(0, +\infty)`$ (with at least $`D_c - 1`$ strictly inside $`(0, 1/4)`$) when $`c`$ is even, and all strictly negative in $`(-\infty, 0)`$ when $`c`$ is odd. These roots are strictly interleaved by the universal trigonometric sample points $`u_j`$ of Theorem 4.1.
 >    - *(All four boundary slices, all even $`n = 2m \ge 2`$):* $`Q_0^{(2m)}(1, u) = (1 - 4u)^m`$; the $`a = 0`$ slice $`e_2^{-m} P_{2m}(0, e_2, e_3)`$ has $`\lfloor m/3 \rfloor`$ simple strictly positive real roots in $`e_3^2/e_2^3`$; the $`b = 0`$ slice $`e_1^{-2m} P_{2m}(e_1, 0, e_3)`$ has $`\lfloor 2m/3 \rfloor`$ simple strictly positive real roots in $`e_3/e_1^3`$; and for $`c = 1`$, $`c_{2m-3-2b, b, 1}^{(2m)} = 2m\bigl((-4)^{b+1}\binom{m-1}{b+1} - \gamma_{b+1}\bigr) < 0`$ for all $`0 \le b \le m - 2`$, where $`\gamma_r > 4^r \binom{m-1}{r}`$ for $`1\le r\le m-1`$. Here the $`\gamma_r`$ are the elementary symmetric functions of the positive reciprocal-pair parameters of the simple negative-real-rooted palindromic polynomial $`A_{2m-1}^{(2m)}(u)`$.
 
-> **Corollary 1.2 (Complete Resolution of Bardakov–Kozlovskaya Conjecture 3.3).**\
-> For every even integer $`n = 2m \ge 2`$ and every $`(a, b, c) \in \mathbb{Z}_{\ge 0}^3`$ with $`a + 2b + 3c = 2m`$, we have $`c_{a,b,c}^{(2m)} \ne 0`$. Together with Part (1) (prime-power divisibility, which follows as a short corollary of the Wendt determinant formula of Buchstaber and Kornev [arXiv:2505.04296, Sb. Math. 217:8 (2026)], who prove the determinant formula and $`n^4`$-divisibility for prime orders $`n \ge 5`$, as recorded in Issue #174), this completely resolves Conjecture 3.3 of Bardakov and Kozlovskaya (2023).
+> **Corollary 1.2 (Bardakov–Kozlovskaya Conjecture 3.3(2)).**\
+> For every even integer $`n = 2m \ge 2`$ and every $`(a, b, c) \in \mathbb{Z}_{\ge 0}^3`$ with $`a + 2b + 3c = 2m`$, we have $`c_{a,b,c}^{(2m)} \ne 0`$. This is the even-order nonvanishing assertion. Part (1) is a separate divisibility problem.
 
 ### 1.3 Cases and numerical bounds
 
@@ -621,7 +621,7 @@ We separate the analytic estimates from the numerical bounds in [the interval ve
 - **Lemma G2.2 (Saddle $`\Lambda_* = \lambda_*^q`$ & Curvature $`H_q^+`$ via 2nd-Order Euler–Maclaurin):**\
   Define $`G_q^+(W) := \prod_{k=0}^{n-1}(1 + |b(x_k)|^q W)`$ and let $`\Lambda_* = \lambda_*^q > 0`$ solve $`M_q^+(\Lambda_*) := \frac{1}{q}\sum_{k=0}^{n-1}\sigma(u_k) = d`$ with curvature $`H_q^+(\Lambda) := \frac{1}{q}\sum_{k=0}^{n-1} h(u_k)`$ ($`u_k := q\log(\lambda|b(x_k)|)`$, $`\sigma(u) = (1+e^{-u})^{-1}`$, $`h(u) = e^u/(1+e^u)^2`$). The [full-period estimate](REGIME2_DERIVATIONS.md) accounts for the endpoints at $`Q(L)=.20`$ and the remaining tail. Using $`|B_2(\{x\})/2| \le 1/12`$, the global bound $`|u''(x)| \le C_{u''}\frac{2q\kappa}{c}`$, and 50-digit `iv` enclosures $`J_{\sqrt{}}(\sigma) \le 0.49970`$, $`J_{\sqrt{}}(h) \le 0.41159`$ (with explicit $`\Lambda\cdot\text{tail\_sum\_Q20}`$), direct discrete sums on $`c \in \{2, \dots, 10\}`$ (which cover every $`q = 1`$ point with $`\kappa \ge \sqrt{42/11} \approx 1.9540`$) plus 30 narrow $`T`$-bins on $`[0.425, 14.0]`$ and an exact FTC tail on $`T \ge 14.0`$ certify:
   - *Subcase 2a ($`q = 1, c \in \{2, \dots, 10\}`$):* $`H_1^+(\Lambda_*) \ge 0.68924`$.
-  - *Subcase 2b ($`q = 1, c \ge 11 \implies \kappa < \sqrt{42/11} < 1.9541 < 2.0`$):* $`\Lambda_* \in [0.5716, 2.163]`$, $`H_{\text{cont,end}} \ge 0.84276`$, $`\max\text{disc}_H \le 0.24292 \implies H_1^+(\Lambda_*) \ge 0.62019`$.
+  - *Subcase 2b ($`q = 1, c \ge 11 \implies \kappa < \sqrt{42/11} < 1.9541 < 2.0`$):* $`\Lambda_* \in [0.5716, 2.163]`$, $`H_{\text{cont,end}} \ge 0.84276`$, and $`\max\text{disc}_H \le 0.24292`$. Subtract the error from the endpoint bound within each bin. The minimum of those differences gives $`H_1^+(\Lambda_*) \ge 0.62019`$.
   - *Subcase 2c ($`q \ge 2, d \ge 2`$):* $`\Lambda_* \in [0.5518, 1.804]`$, $`H_{\text{cont,end}} \ge 0.85843`$, $`\max\text{disc}_H \le 0.095148 \implies H_q^+(\Lambda_*) \ge 0.59427`$.
 
   Pre-widening every $`\Lambda`$-interval by $`e^{\pm\delta_{\text{rad}}}`$ ($`\delta_{\text{rad}} = 0.35\cdot 10^{-4} \ge |\log(\tilde{\Lambda}/\Lambda_*)|`$) gives bounds at the annulus radius $`\tilde{\lambda}`$ (Lemma G2.7), with $`H_1^+(\tilde{\Lambda}) \ge 0.62017`$, $`H_q^+(\tilde{\Lambda}) \ge 0.59425`$, and $`H_{\text{cont,end}}(\tilde{\Lambda}) \ge 0.85840`$ in Subcase 2c.
@@ -704,7 +704,7 @@ Finally, using exact $`\kappa = \kappa_{\text{trig}} = 2\pi\frac{r_1 r_2}{r_3} <
 
 Since $`j\ge c+1`$ and $`\tilde c\ge10D^2`$, the relation $`p_0-r_0=(r_0(j-c)-D)/c`$ implies $`p_0\ge r_0\ge1`$. The bounds $`s_j>1/2`$, $`\alpha_1<.072`$ and $`n^3(R_z/R_y)^{131/132}<1.3\cdot10^{-22}`$ follow from the G3 assumptions as shown in the [sector calculation](G3-SECTORS.md) and [annulus estimate](G3-ANNULUS.md).
 
-The proposed reduction has four components. See [Section 5](REGIME2_DERIVATIONS.md) for the integration by parts and box parameters. The two interval programs are [A–C](analyst/certify_G3_ABC_full_iv.py) and [D](analyst/certify_G3_D_full_iv.py).
+The reduction has four components. See [Section 5](REGIME2_DERIVATIONS.md) for the integration by parts and box parameters. The two interval programs are [A–C](analyst/certify_G3_ABC_full_iv.py) and [D](analyst/certify_G3_D_full_iv.py).
 
 1. **[Choice of contour for G3](G3-ANNULUS.md).** All trial radii satisfy $`0<\lambda_*\le3`$. The two boundary roots have the same modulus, so the $`n`$ roots forbid at most $`n-1`$ moduli. Of $`n`$ equal intervals in $`\lambda_*[1-10^{-5}/n,1+10^{-5}/n]`$, choose one whose interior contains no forbidden modulus. At its midpoint $`\tilde{\lambda}`$, exact cancellation of the prefactor and the mean-modulus bound on $`w^c F_{\mathrm{pure}}(w)`$ and its reversed polynomial give
 
@@ -757,7 +757,7 @@ Fix any even integer $`n = 2m \ge 2`$ and any $`(a, b, c) \in \mathbb{Z}_{\ge 0}
 - If $`n \ge 132`$ and $`c = 0`$, $`a = 0`$, $`b = 0`$, or $`c = 1`$ (which includes all $`c > \lfloor (n-3)/3 \rfloor`$), Theorems 3.3–3.5 give the exact sign law (and simple real-rootedness of the $`a = 0`$ and $`b = 0`$ slices).
 - If $`n \ge 132`$ and $`2 \le c \le \lfloor (n - 3)/3 \rfloor`$, every strictly interior sample index $`j \in \mathcal{J}_{n, c}`$ falls into either Regime 1 ($`\kappa \ge 2.5`$, Theorem 4.6) or one of the five overlapping Regime 2 sub-regimes established by the Zero-Crevice Partition (Section 1.3): Sub-regime 2A (Theorem 5.2), Sub-regime 2C-Upgrade (Theorem 5.3), Piece G2 (Theorem 5.5), Piece G1 (Theorem 5.6), or Piece G3 (Theorem 6.1). In every case, $`(-1)^j Q_c^{(2m)}(1, u_j) > 0`$. By Theorem 4.1, $`Q_c^{(2m)}(1, u)`$ has $`D_c`$ simple real roots of the stated sign, and every coefficient $`c_{a,b,c}^{(2m)}`$ is nonzero with exact sign $`(-1)^{b(c+1)+c}`$.
 
-Subject to the analytic estimates above, these cases exhaust Theorem 1.1 and Corollary 1.2. See the [open review items](REVIEW.md).
+These cases exhaust the admissible indices and prove Theorem 1.1. Its sign law implies Corollary 1.2. See the [review and verification record](REVIEW.md).
 
 ### 7.2 Verification scripts
 

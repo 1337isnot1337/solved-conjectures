@@ -1,6 +1,6 @@
 # Self-Contained Analytic Derivations for Regime 2 ($`\kappa < 2.5`$, $`n \ge 132`$)
 
-These notes accompany the proposed proof in Sections 5 and 6 of [PROOF.md](PROOF.md). The interval scripts check inequalities on boxes. The analytic reductions from the theorem to those boxes require separate review. The links below identify the new arguments for the two signs of the Fourier mode and the finite sector phase.
+These notes accompany the proof in Sections 5 and 6 of [PROOF.md](PROOF.md). The interval scripts check inequalities on boxes. The [review record](REVIEW.md) covers the analytic reductions from the theorem to those boxes. The links below identify the new arguments for the two signs of the Fourier mode and the finite sector phase.
 
 Throughout this document, fix even $`n = 2m \ge 132`$, an interior slice $`2 \le c \le \lfloor (n - 3)/3 \rfloor`$, a strictly interior sample index $`j \in \mathcal{J}_{n,c} = \{c + 1, \dots, m - \lceil c/2 \rceil - \mathbf{1}_{c \text{ even}}\}`$, and
 
@@ -924,7 +924,7 @@ F_{\mathrm{pure}}(w_\nu)
 
 The calculation specifies the logarithms in $`\Psi_{\mathrm{fin}}`$ and determines $`\Gamma_\nu`$ by counting endpoint windings. The phase factor is one on $`|\mathop{\mathrm{Im}}\zeta(-u_0)|+|\theta|\lt\pi`$, using the **unwrapped** imaginary part. Elsewhere use the modulus bound. The same positive factor $`|U|`$ and Jacobian $`1/r_0`$ occur in both integrals and cancel in their ratio.
 
-2. **Residues.** The [two signs of the Fourier index](G3-SECTORS.md#all-fourier-modes-by-residues) use interior and exterior residues respectively. The latter include the term $`-n\log(1-(-1)^c s_j^n)`$. The total absolute error from this term and the roots with $`|\mathop{\mathrm{Im}} u|\ge r_0/2`$ is [less than $`1.4\cdot10^{-11}`$](G3-SECTORS.md#uniform-remainder-beyond-the-strip). It fits within the allowance $`100e^{-9\pi}/(1-e^{-9\pi})`$ alone. The remaining roots require [separate height and counting bounds](G3-NEAR-POLES.md).
+2. **Residues.** The [two signs of the Fourier index](G3-SECTORS.md#all-fourier-modes-by-residues) use interior and exterior residues respectively. The latter include the term $`-n\log(1-(-1)^c s_j^n)`$. The total absolute error from this term and the roots with $`|\mathop{\mathrm{Im}} u|\ge r_0/2`$ is [bounded](G3-SECTORS.md#uniform-remainder-beyond-the-strip) by $`1.4\cdot10^{-11}`$. It fits within the allowance $`100e^{-9\pi}/(1-e^{-9\pi})`$ alone. The remaining roots require [separate height and counting bounds](G3-NEAR-POLES.md).
 
 3. **Passage from $`(n, c, j, r_0, D)`$ to the G3-A/B/C/D boxes (`make_params` in `certify_G3_D_full_iv.py`):** On any box $`(\tau \in [\tau_a, \tau_b],\, \tilde{c} \in [\tilde{c}_{\mathrm{lo}}, \tilde{c}_{\mathrm{hi}}])`$ with $`|D| = 1`$:
    - From $`\tau = \tilde{c} r_0 (r_0\kappa) \le 0.45\,\tilde{c}_{\mathrm{hi}} r_0`$, the integer $`r_0`$ satisfies $`r_0 \ge r_{0,\min} := \lceil \tau_a / (0.45\,\tilde{c}_{\mathrm{hi}}) \rceil`$;

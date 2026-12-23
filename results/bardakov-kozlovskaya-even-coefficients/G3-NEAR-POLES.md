@@ -1,6 +1,6 @@
 # The remaining poles in G3
 
-This proposed repair was prepared with Codex during [review of PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039). It uses Atharvsinh Jadav’s notation. The argument awaits independent review.
+OpenAI Codex prepared this correction during [review of PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039). It uses Atharvsinh Jadav’s notation. See the [review record](REVIEW.md) for the scope of the checks.
 
 This argument uses the notation in [G3-SECTORS.md](G3-SECTORS.md) and accompanies [analyst/g3_poles.py](analyst/g3_poles.py). It applies to the poles with $`|\Im u|\lt r/2`$. It establishes multiplicities and error bounds given the saddle brackets and the lower bounds on the peak parameter used by the calling routines. Those brackets and lower bounds require their own proofs.
 

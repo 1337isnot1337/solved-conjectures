@@ -1,6 +1,6 @@
 # Finite sector identity and far poles in G3
 
-This proposed repair was prepared with Codex during [review of PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039). It uses Atharvsinh Jadav’s notation. The argument awaits independent review.
+OpenAI Codex prepared this correction during [review of PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039). It uses Atharvsinh Jadav’s notation. See the [review record](REVIEW.md) for the scope of the checks.
 
 This replaces the zero-constant and shifted-line arguments in G3.3. It gives an exact identity in each sector, including the real normalization, and a uniform bound for the omitted poles. The estimates of the poles **inside** the strip and the subsequent box inequalities are separate.
 

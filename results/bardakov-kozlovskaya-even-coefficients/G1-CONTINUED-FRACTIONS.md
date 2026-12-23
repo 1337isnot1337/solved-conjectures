@@ -344,18 +344,40 @@ errors $`a_s,a_s+1`$. For a lower cutoff on $`a_s`$, both
 $`(1+a_s/(a_s+1))/(a_s+1)`$ and
 $`(a_s/(a_s+1))xt_k/a_s`$ decrease for fixed upper bound on $`xt_k`$.
 
-In B2 the first four normalized errors backwards are
-$`N,bN+h,e(bN+h)+N`$ and at least $`(e+1)(bN+h)+N`$,
-where $`b=a_k,e=a_{k-1}`$ when these digits exist.
-At $`b=e=1`$ one has $`x<2/3`$.
-For $`b=1`$ the first backward ratio
-$`(N+h)/(e(N+h)+N)`$ is at most $`2/3`$ for $`e=1`$ and
-$`2/5`$ for $`e\ge2`$. Use $`h=1`$ to sharpen B2a.
-The following ratio for $`e=1`$ is at most $`2/3`$ for any $`b`$.
-Also $`q_{k-2}/q_k\le1/2`$. This gives the first two steps
-in `B2_earlier_split_iv`. On $`N\ge12`$ bound $`N/(fN+g)`$ by
-$`1/f`$. Terms of the form $`N/(fN+g)^2`$ used here decrease
-for $`N\ge12`$, since $`g\le f`$.
+In B2 put $`b=a_k`$ and $`e=a_{k-1}`$ when these digits exist.
+Reading backwards from $`k`$, the errors in units of $`d`$ are
+
+```math
+N,\qquad A'=aN+h,\qquad B'=bA'+N,\qquad eB'+A'.
+```
+
+The first step uses $`a=a_{k+1}`$, even though the level to be
+bounded has digit $`b`$. For example, at $`(n,c,j)=(1024,8,11)`$
+the digits are $`2,1,2`$. With $`k=1`$ the first two errors are
+$`2,3`$, whereas $`bN+h=5`$. The check `check_B2_indices`
+also covers $`(1200,13,18)`$ and $`(2048,13,18)`$ at different
+indices of the same continued fraction.
+
+For each digit block use a lower bound $`a_0`$ on $`a`$,
+taking the lower endpoint or $`4`$, whichever is smaller.
+Split $`b=1`$ and $`b\ge2`$, with lower endpoint $`b_0`$.
+Then $`A'\ge A_0=a_0N+1`$ and $`B'\ge B_0=b_0A_0+N`$
+since $`h\ge1`$ in both B2a and B2b. Also $`x\le1/b_0`$.
+Write $`\Phi_{\ge m}(z)`$ for the preceding level table with
+minimum digit $`m`$, on the range $`a_{i+1}t_i\le z`$.
+The contributions at $`i=k-1,k-2`$ together are at most
+
+```math
+\frac{1}{d}\left[
+\frac{\Phi_{\ge b_0}(Nt_{\rm hi}/A_0)}{A_0}
++\frac{\Phi_{\ge 1}(Nt_{\rm hi}/(b_0B_0))}{B_0}
+\right].
+```
+
+Indeed $`q_{i+1}/q_k`$ equals $`1`$ and $`x`$, respectively.
+A missing level costs zero. In `B2_earlier_split_iv`, on the
+unbounded block $`N\ge12`$, replace $`N/(fN+g)`$ in the argument
+by $`1/f`$ and $`1/(fN+g)`$ outside by $`1/(12f+g)`$.
 
 Thereafter lower-bound successive errors by adding the previous two,
 as permitted by the recurrence. In B2 the resulting bounds start at
@@ -364,6 +386,63 @@ The quadratic bound gives inverse cubes of these lower bounds.
 After the explicitly summed steps the additive sequence has ratios in
 $`[3/2,2]`$, an invariant interval under $`r\mapsto1+1/r`$.
 This proves the geometric tails even if there are fewer levels.
+
+## Direct residue calculation for short B2 blocks
+
+For some small digits the preceding estimates lose too much by treating
+levels separately. There is a second way to sum **all** nonzero
+frequencies for $`1\le r<q`$. In this range $`q`$ does not divide
+$`r`$, so there are no zero frequencies. Keep $`S_q`$ and the terms
+with $`r\ge q`$ unchanged. Take the smaller of the two complete bounds.
+The test against $`1.21`$ only decides when to compute the second one.
+
+Put $`W=N(a+x)+h=q/q_k`$ and $`Z=X/(2\pi)=NWt`$. The Euclidean
+algorithm gives $`\gcd(N,h)=1`$, since the successive normalized
+errors end at $`1,0`$. Choose integers $`u,v`$ with $`vN-uh=1`$.
+By the signs of the two successive errors, the products of $`j/d`$
+with $`q_k,q_{k+1}`$ are congruent to $`N,-h`$ modulo $`q`$, up to a
+common sign. Thus $`u q_{k+1}+v q_k`$ is an inverse up to sign.
+Dividing by $`q`$ gives the function
+
+```math
+g(x)=\frac{u(a+x)+v}{W},\qquad g'(x)=-\frac{1}{W^2}.
+```
+
+For each positive integer $`m`$, the two frequencies $`\pm dm`$
+require $`r/q=\rho`$ and $`1-\rho`$, where $`\rho=\{m g(x)\}`$.
+If $`\rho=0`$, neither residue occurs. When $`\rho=1/2`$ both
+frequencies occur at the same harmonic and both are counted.
+For either fraction $`w>0`$ the formula for $`P`$ gives
+
+```math
+P(qw,dm)=\frac{C}{d}\frac{H(wZ/m)}{wm^2}
+\le\frac{C}{d}\frac{QZ^2w}{m^4}.
+```
+
+The pair therefore costs at most $`CQZ^2/(dm^4)`$. For $`m>24`$
+the sum of $`m^{-4}`$ is at most $`1/(3\cdot24^3)`$ by integration.
+
+`B2_residue_sum` divides the current range of $`x`$ into closed
+intervals with endpoints in sixteenths. The case $`x=0`$ uses the
+singleton. On each cell evaluate the two endpoints of $`mg`$ by
+integer products. Subtract the floor of the minimum. If the new upper
+endpoint exceeds one, retain the pair bound. Otherwise take the two
+enclosing intervals for $`w`$ and bound each term above by the quadratic
+expression. When $`w_{\rm lo}>0`$ one may also use
+
+```math
+\frac{C}{d}\,
+\frac{\sup\{H(s):w_{\rm lo}Z_{\rm lo}/m\le s
+                       \le w_{\rm hi}Z_{\rm hi}/m\}}{w_{\rm lo}m^2}.
+```
+
+If an endpoint is an integer, the actual pair there contributes zero.
+Using either adjacent interval can only overcount. The checker takes
+the maximum over cells and, in B2b, over all coprime $`2\le h<N`$.
+The resulting bound already includes non-nearest frequencies below
+$`q`$, so it replaces their estimate along with the level estimates.
+`check_B2_residues` compares the two residues to direct enumeration
+for the three indexing examples above.
 
 ## High levels and their tails
 

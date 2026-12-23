@@ -1549,7 +1549,12 @@ def exact_R3_W3_D1(G, ta, tb, u_max, ct_min, Del0):
     return iv.mpf(mv)
 
 def curv_W3_small_u_iv(ta, tb, u_max, ct_lo, th_factor_pi=iv.mpf(2), R3_pre=None):
-    """50-digit iv enclosure [c_lo, c_hi] of -Re Psi_fin''(th) / (tau/(2*pi^2)) on u0 in [0, u_max], |th| <= th_factor_pi*pi*u0."""
+    """Enclose -Re Psi_fin''(th) / (tau/(2*pi^2)) for 0 < u0 <= u_max.
+
+    Stay strictly before the first hit on either side. The default covers
+    that interval. For th_factor_pi <= 1.5 also require
+    |th| <= th_factor_pi*pi*u0.
+    """
     _check((u_max.b <= mp.mpf('0.52')), (f"curv_W3 u_max > 0.52: {u_max}"))
     G, c_min, r0ck2, Del0 = make_params(ta, tb, ct_lo)
     R3 = exact_R3_W3_D1(G, ta, tb, u_max, ct_lo, Del0) if R3_pre is None else R3_pre
