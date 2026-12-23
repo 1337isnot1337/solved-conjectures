@@ -1,6 +1,8 @@
 # Erdős's triangle-free bipartization conjecture
 
-**Partial results.** The weighted $`N^2/25`$ deletion bound holds on each of the following classes. Here $N$ denotes total vertex mass and edges have product weights. The unrestricted [Erdős Problem 23](https://www.erdosproblems.com/23) remains open. None of these results is counted as a solution of that conjecture. No Lean formalization or external refereeing.
+**Partial results.** The weighted $`N^2/25`$ deletion bound holds on each of the following classes. Here $N$ denotes total vertex mass and edges have product weights. The unrestricted [Erdős Problem 23](https://www.erdosproblems.com/23) remains open. None of these results is counted as a solution of that conjecture. There is no external referee report.
+
+**Lean status:** none in the shared package.
 
 ## Three-colourable graphs
 
@@ -37,4 +39,4 @@ The bound holds on every Vega template and all homomorphic preimages, for all te
 
 ## External Lean proof of a mission statement
 
-[Improved bound at edge mass at most 4/25](../../integrations/prove2me/missions/erdos-23-vega/sparse-improvement.lean) · [Lean proof](../../integrations/mission-proofs/sparse_improvement.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is one bound in a sparse regime, not Erdős Problem 23. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Improved bound at edge mass at most 4/25](../../integrations/prove2me/missions/erdos-23-vega/sparse-improvement.lean) · [Lean proof](../../integrations/mission-proofs/sparse_improvement.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is one bound in a sparse regime for graphs that map to the ordered Vega-type templates, not Erdős Problem 23. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

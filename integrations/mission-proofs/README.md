@@ -16,7 +16,7 @@ The [Prove2Me terms](https://prove2.me/terms) and [Formalpedia license](https://
 
 ## Proofs checked against the mission definitions
 
-These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), and the last twelve came directly from the same contributor in a later pull request. Their inclusion here does not imply Prove2Me acceptance. The collection's main Lean build and its badges have a separate scope.
+These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), and the last twelve came directly from the same contributor in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818). Their inclusion here does not imply Prove2Me acceptance. The collection's main Lean build and its badges have a separate scope.
 
 | Mission | Local proof | Formalization credit and source |
 |---|---|---|
@@ -73,6 +73,6 @@ The first eight proof files above retain their upstream [Apache 2.0 license](LIC
 
 Jaaaayden contributed the [next nine proofs](https://github.com/1337isnot1337/solved-conjectures/tree/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs) on 22 December 2026 under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in Jaaaayden’s automated proving harness. The only edit to these proof files removes whitespace on a blank line in `all_avoidance_lengths.lean`. Each keeps its helper lemmas in its own namespace so that all the modules can be checked together.
 
-Jaaaayden contributed the last twelve proofs in a later pull request under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 11 of them and Claude Opus 5.5 wrote `all_pattern_lengths`, in the same harness. Seven prove side statements of their missions rather than the goal. They follow the same layout, with trailing whitespace removed.
+Jaaaayden contributed the last twelve proofs in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 11 of them and Claude Opus 5.5 wrote `all_pattern_lengths`, in the same harness. Seven prove side statements of their missions rather than the goal. They follow the same layout, with trailing whitespace removed.
 
 If you use a proof, please cite [Cinna Davis's project](https://itsdavis.com/), the [specific mission and proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) and the original contributor linked above.
