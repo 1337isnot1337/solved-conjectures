@@ -51,9 +51,10 @@ The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#c
 ## Strong Target pebbling on research
 
 For graphs satisfying the [common-neighbour condition](../research/strong-target/ROUTING.md#statement), [Lean proves](../research/strong-target/StrongTarget.lean) the full support discount $\pi(G,D)+s\le\pi_t(G)+1$ and the exact single-target threshold. The [move equivalence](../research/strong-target/PebblingSemantics.lean) checks the interpretation of both least masses. All 11 modules passed [local kernel replay](../research/strong-target/VERIFICATION.md#reproduction). General graphs remain outside this result.
+
 ## Meyniel’s conjecture and two-turn staging
 
-**Partial Lean verification on research.** [The two-turn capture bound](../research/meyniel-guarded-staging/README.md) works for fractional stage assignments. It gives 19 cops for a guarded territory of 35 vertices with eight stages. The proof assumes confinement and initial placement.
+**Partial Lean verification on research.** [The two-turn capture bound](../research/meyniel-guarded-staging/README.md) works for fractional stage assignments. For a guarded territory of 35 vertices, each within distance two of one of eight stages, 19 additional cops suffice. The cost of confining the robber and of reaching the initial positions is not counted. Meyniel’s conjecture remains open.
 
 ## Féray’s positive non-power words
 
@@ -73,9 +74,9 @@ Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centraliz
 
 Lean proves the root comparison for indices 6–50 at every real parameter at least one. It constructs the unique positive saddle, proves Fourier inversion for the ordinary coefficients, and reduces strict log-concavity at every index from 501 onward to two explicit inequalities. [Reduction](../lean/Conjectures/OrdinaryDarcaisFourierReduction.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-ordinary-darcais-fourier-20261126/receipt.json).
 
-## Rota’s basis conjecture for adapted rows
+## Rota’s basis conjecture: conditional flag transfer from adapted rows
 
-**Partial Lean verification on research.** [The transfer from adapted rows](../research/rota-basis-conjecture/ADAPTED-ROWS.md) preserves row occurrences and produces injectively indexed column bases. It retains the scheduling constraints and the square Rota hypothesis for each nonunit quotient.
+**Partial Lean verification on research.** [The transfer from adapted rows](../research/rota-basis-conjecture/ADAPTED-ROWS.md) preserves row occurrences and produces injectively indexed column bases. It retains the scheduling constraints and the square Rota hypothesis for each nonunit quotient. The general conjecture remains open.
 
 ## Alexandersson’s graphical dist conjecture
 
