@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean proof of the recurrence theorem for dice ties
+
+New Lean modules prove the [recurrence theorem](results/jeffries-dice-tournaments/FORMALIZATION.md): for a finitely supported probability law on the integers, infinitely many roll counts with equal chances of a positive and a negative sum force the law to be symmetric and force a tie at every roll count. This completes the Lean verification of the entry. The proof follows the written argument, with a local argument in place of the continuation for two special phases. The reduction from two dice to their difference law is not part of the Lean statement. The modules use only the standard axioms.
+
 ## 23 December 2026 — Lean proof of the Tutte limit for regular graphs
 
 New Lean modules prove that [the growth rate of the Tutte polynomial exists](results/random-cluster-regular/FORMALIZATION.md) on regular graphs with few short cycles and does not depend on the sequence, for $`x,y\gt0`$, on the axes for bridgeless graphs, and at the origin. No theorem is assumed. The explicit formulas are not formalized. The modules use only the standard axioms.
