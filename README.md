@@ -86,7 +86,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **93.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | 🟡 | **240.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
 | **94.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ⬜ | **241.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ✅ |
 | **95.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | 🟡 | **242.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
-| **96.** [Grekos’s typical order problem](results/grekos-typical-order/) | 🟡 | **243.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ⬜ |
+| **96.** [Grekos’s typical order problem](results/grekos-typical-order/) | ✅ | **243.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ⬜ |
 | **97.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | 🟢 | **244.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
 | **98.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ✅ | **245.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
 | **99.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **246.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
