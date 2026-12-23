@@ -4,6 +4,26 @@
 
 New Lean modules prove the [lower-bound construction](results/grekos-typical-order/FORMALIZATION.md) of Grekos’s typical order problem, so that $`S(3)=5`$ holds for subsets of $`\mathbb N`$ with no assumed theorem. The conditional statement of the root module is superseded. The reduction from integer sets bounded below and the extension to infinite abelian groups are not formalized. The modules use only the standard axioms.
 
+## 23 December 2026 — Lean proof of the recurrence theorem for dice ties
+
+New Lean modules prove the [recurrence theorem](results/jeffries-dice-tournaments/FORMALIZATION.md): for a finitely supported probability law on the integers, infinitely many roll counts with equal chances of a positive and a negative sum force the law to be symmetric and force a tie at every roll count. The eventual sign on each residue class is not formalized. The proof follows the written argument, with a local argument in place of the continuation for two special phases. The reduction from two dice to their difference law is not part of the Lean statement. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2826) contributed the Lean proof with Claude Sonnet 5.5.
+
+## 23 December 2026 — Lean proof of the Tutte limit for regular graphs
+
+New Lean modules prove that [the growth rate of the Tutte polynomial exists](results/random-cluster-regular/FORMALIZATION.md) on regular graphs with few short cycles and does not depend on the sequence, for $`x,y\gt0`$, on the axes for bridgeless graphs, and at the origin. No theorem is assumed. The explicit formulas are not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2817) contributed the Lean proof with Claude Sonnet 5.6.
+
+## 23 December 2026 — Lean proof of Dukes’s parity conjectures for signed involutions
+
+New Lean modules [prove Conjecture 4.1(iv) and (v)](results/dukes-signed-involutions/FORMALIZATION.md) for every $`n\ge4`$, with no assumed theorem. Ranks up to 160 are checked by kernel computation and larger ranks by a Fourier estimate whose constants differ from the written proof. The type B statements are not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2808) contributed the Lean proof with Claude Sonnet 5.6.
+
+## 23 December 2026 — Lean disproof of Rivero's tail-equivalence conjecture
+
+New Lean modules [disprove the conjecture](results/rivero-tail-equivalence/FORMALIZATION.md) with no assumed theorem. For a compound Poisson process that drifts to minus infinity, the ratio of the two tails has limits below 13 and above 131 along two sequences. The process is simpler than the written one: it has no Brownian part and its jump law is discrete. The process with Brownian noise and the general two-sided bound are not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2806) contributed the Lean proof with Claude Sonnet 5.6.
+
+## 23 December 2026 — Lean proof of the near-complete unavoidable hypergraph estimate
+
+A new Lean module proves the [two-sided estimate](results/unavoidable-near-complete/FORMALIZATION.md) for the largest unavoidable r-uniform hypergraph near complete density, with no assumed theorem. This answers Question 6.5 of Bucić, Draganić, Sudakov and Tran. The written proof quotes a graph theorem of Bucić, Draganić and Sudakov; the Lean proof replaces the needed case by a direct argument. The complementary estimate is not formalized. The module uses only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2805) contributed the Lean proof with Claude Sonnet 5.6.
+
 ## 22 December 2026 — Lean proof of the triangular quadruple conjecture
 
 New Lean modules prove [Conjecture 1.3 of Filipin, Fujita and Jurasić](results/filipin-fujita-jurasic-triangular-dn-quadruples/FORMALIZATION.md) with no assumed theorem. For every odd positive integer $`k`$ with $`p=4k\pm1`$ prime and $`n=(p^2-1)/8`$, no triangular $`D(n)`$-quadruple contains $`n`$ and $`2n`$. The proof keeps the written plan of Pell descent, Padé–Rickert approximation and strong divisibility. The finite cases are checked by the Lean kernel and do not use the Python verifier. The composite supplement is not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2801) contributed the Lean proof with Claude Opus 5.6.

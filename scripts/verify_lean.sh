@@ -9691,6 +9691,76 @@ modules=(
   Conjectures.TriangularDnQuadruples.Link
   Conjectures.TriangularDnQuadruples.Small
   Conjectures.TriangularDnQuadruples
+  Conjectures.UnavoidableNearComplete
+  Conjectures.RiveroTailOscillation.Model
+  Conjectures.RiveroTailOscillation.Moments
+  Conjectures.RiveroTailOscillation.Tail
+  Conjectures.RiveroTailOscillation.Functionals
+  Conjectures.RiveroTailOscillation.Process
+  Conjectures.RiveroTailOscillation
+  Conjectures.DukesSignedInvolutions.Recurrence
+  Conjectures.DukesSignedInvolutions.Reduction
+  Conjectures.DukesSignedInvolutions.Checker
+  Conjectures.DukesSignedInvolutions.Fourier
+  Conjectures.DukesSignedInvolutions.ErrorCore
+  Conjectures.DukesSignedInvolutions.ErrorBound
+  Conjectures.DukesSignedInvolutions.Ranks128
+  Conjectures.DukesSignedInvolutions.Ranks160
+  Conjectures.DukesSignedInvolutions
+  Conjectures.RandomClusterRegular.Interpolation
+  Conjectures.RandomClusterRegular.Activities
+  Conjectures.RandomClusterRegular.TwoSpin
+  Conjectures.RandomClusterRegular.FreeEnergy
+  Conjectures.RandomClusterRegular.Comparison
+  Conjectures.RandomClusterRegular.SignedBase
+  Conjectures.RandomClusterRegular.SignedMarks
+  Conjectures.RandomClusterRegular.SignedForest
+  Conjectures.RandomClusterRegular.SignedError
+  Conjectures.RandomClusterRegular.SignedBound
+  Conjectures.RandomClusterRegular.SignedRec
+  Conjectures.RandomClusterRegular.SignedNode
+  Conjectures.RandomClusterRegular.SignedGraph
+  Conjectures.RandomClusterRegular.SignedEnd
+  Conjectures.RandomClusterRegular.Base
+  Conjectures.RandomClusterRegular.SignedFinal
+  Conjectures.RandomClusterRegular.Axis
+  Conjectures.RandomClusterRegular
+  Conjectures.JeffriesDiceTournaments.Ties
+  Conjectures.JeffriesDiceTournaments.TiesAlgebra
+  Conjectures.JeffriesDiceTournaments.TiesPole
+  Conjectures.JeffriesDiceTournaments.TiesIntegral
+  Conjectures.JeffriesDiceTournaments.TiesTail
+  Conjectures.JeffriesDiceTournaments.TiesCoord
+  Conjectures.JeffriesDiceTournaments.TiesAxis
+  Conjectures.JeffriesDiceTournaments.TiesKernel
+  Conjectures.JeffriesDiceTournaments.TiesWPath
+  Conjectures.JeffriesDiceTournaments.TiesPointwise
+  Conjectures.JeffriesDiceTournaments.TiesPath
+  Conjectures.JeffriesDiceTournaments.TiesArc
+  Conjectures.JeffriesDiceTournaments.TiesLocal
+  Conjectures.JeffriesDiceTournaments.TiesLeading
+  Conjectures.JeffriesDiceTournaments.TiesLaplace
+  Conjectures.JeffriesDiceTournaments.TiesLaplaceQ
+  Conjectures.JeffriesDiceTournaments.TiesEndgame
+  Conjectures.JeffriesDiceTournaments.TiesTailBound
+  Conjectures.JeffriesDiceTournaments.TiesVanishA
+  Conjectures.JeffriesDiceTournaments.TiesVanishB
+  Conjectures.JeffriesDiceTournaments.TiesAperiodic
+  Conjectures.JeffriesDiceTournaments.TiesAlternative
+  Conjectures.JeffriesDiceTournaments.TiesSigma
+  Conjectures.JeffriesDiceTournaments.TiesKernelR
+  Conjectures.JeffriesDiceTournaments.TiesGlobal
+  Conjectures.JeffriesDiceTournaments.TiesKb
+  Conjectures.JeffriesDiceTournaments.TiesGen
+  Conjectures.JeffriesDiceTournaments.TiesBridge
+  Conjectures.JeffriesDiceTournaments.TiesVanishHalf
+  Conjectures.JeffriesDiceTournaments.TiesEven
+  Conjectures.JeffriesDiceTournaments.TiesHardAperiodic
+  Conjectures.JeffriesDiceTournaments.TiesReduce
+  Conjectures.JeffriesDiceTournaments.TiesThreshold
+  Conjectures.JeffriesDiceTournaments.TiesSpan
+  Conjectures.JeffriesDiceTournaments.TiesPeriodic
+  Conjectures.JeffriesDiceTournaments.TiesHardStep
   Conjectures.GrekosTypicalOrder.Thinning
   Conjectures.GrekosTypicalOrder.ThinningIx
   Conjectures.GrekosTypicalOrder.ManyPairs
