@@ -36,7 +36,7 @@ This proof does not discard leaves in pairs indiscriminately: a dominated center
 With no live core target, the empty position is winning and the outcomes alternate starting at $k=0$. There are two cases with one live core target.
 
 - If it is $v$, a leaf move leaves the empty-core game at $k-1$. Playing $v$ clears everything. Any other legal core move leaves the empty-core game at $k$. These options are two-periodic for positive $k$.
-- If the live target is $x\ne v$ and $x$ is outside the closed neighbourhood of $v$, playing $v$ leaves just $x$, a losing position. If $x$ is adjacent to $v$, playing $v$ loses immediately. Clearing $x$ alone leaves the empty-core game with $k$ leaves, and a leaf alone leaves the one-target state at $k-1$. Since $w_0=0$ in this case, the next player wins exactly at odd positive $k$.
+- If the live target is $x\ne v$, then $w_0=0$. If $x$ is outside the closed neighbourhood of $v$, playing $v$ leaves the opponent just $x$, a losing position, so the next player wins at every positive $k$. If $x$ is adjacent to $v$, playing $v$ loses immediately. Clearing $x$ alone leaves the empty-core game with $k$ leaves, and a leaf alone leaves the one-target state at $k-1$. In this adjacent case the next player wins exactly at odd positive $k$.
 
 Now take $m\ge2$ and induct on $m$. If $v$ is live, the leaf child has $m-1$ live core targets and $k-1$ leaves. All other options either remove all leaves or reduce the core at fixed $k$. Thus $k\ge m$ suffices.
 

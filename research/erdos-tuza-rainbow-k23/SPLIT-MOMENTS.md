@@ -2,7 +2,7 @@
 
 Partial result for [#1827](https://github.com/1337isnot1337/solved-conjectures/issues/1827), the [balanced six-color problem](README.md). Suppose $n=6d+1$, each color has degree $d>0$ at each vertex, and there is no rainbow $`K_{2,3}`$. The following strengthen the [symmetry bounds](SYMMETRY.md) and [four-neighborhood count](FOUR-TWINS.md).
 
-- The largest class in any binary split into two triples of colors has size $m\ge\max((n+29)/60,(n-31)/40)$.
+- Let $m$ be the largest class size over all ten binary splits of the colors into two triples. Then $m\ge\max((n+29)/60,(n-31)/40)$, so some split has a class this large.
 - For every color-preserving group the gcd of the vertex orbit sizes is at most **43**. With vertex transitivity allowing color permutations, $n\le205$.
 - For $d\ge300$ at least $n^2/750$ ordered pairs of distinct vertices agree in at least four color neighborhoods outside the pair. Some fixed four colors admit a common class of size at least $1+n/2800$.
 

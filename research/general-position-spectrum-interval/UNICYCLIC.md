@@ -28,6 +28,6 @@ Now reverse every edge of the branch attached via $x$, including its edge to $p$
 
 ## Computational check
 
-Run `python3 -I -B check_unicyclic.py`. Rooted trees are enumerated as unordered multisets of branches and cycle decorations up to rotations and reflections. For each graph the checker enumerates all orientations, computes directed distances by breadth-first search and tests vertex sets directly. It checks the spectrum and, when there are attachments, the individual reorientations and upper-range constructions.
+From the repository root run `python3 -I -B research/general-position-spectrum-interval/check_unicyclic.py`. Rooted trees are enumerated as unordered multisets of branches and cycle decorations up to rotations and reflections. For each graph the checker enumerates all orientations, computes directed distances by breadth-first search and tests vertex sets directly. It checks the spectrum and, when there are attachments, the individual reorientations and upper-range constructions.
 
 The run covered 143 isomorphism types and 28,040 orientations on three through eight vertices. This is a finite regression for the written proof. The proof is informal and awaits independent review. The interval question for unrestricted graphs remains outside this result.
