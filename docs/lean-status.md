@@ -9,6 +9,9 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 ## Binary constraints for switching on research
 
 [The forced-equation test](../research/switching-main-eigenvalues/FORCED.md) has a [Lean proof](../research/switching-main-eigenvalues/ForcedModFour.lean) of the elimination and counting criterion, including the four-event and dimension bounds. The passage from integer spectral lattices to the binary model remains a written argument.
+## Cyclic Latin squares on research
+
+[The Lean proof](../research/ryser-brualdi-stein/CYCLIC-PACKING.md) verifies the disjoint connected 2-plexes and four disjoint near-transversals per pair of diagonals in arbitrary binary extensions. The general Ryser–Brualdi–Stein conjecture remains open.
 
 ## Root messages and discrete estimates on research
 
