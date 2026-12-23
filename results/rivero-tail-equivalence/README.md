@@ -32,5 +32,7 @@ continues to apply under its own hypotheses.
 
 [Sources, attribution and self-check](audit.md) · [Exact checks of the constants](check.py) · [Issue 195](https://github.com/1337isnot1337/solved-conjectures/issues/195)
 
-Written proofs, without independent review of this work, external
-refereeing or Lean verification.
+Written proofs, without independent review of this work or external
+refereeing. The failure of convergence, with the constants 13 and 131, is
+[proved in Lean](FORMALIZATION.md) for a simpler compound Poisson process.
+The process with Brownian noise and the general comparison are not formalized.

@@ -2650,3 +2650,8 @@ import Conjectures.AristaRiveroUniqueness
 import Conjectures.BellSkandera
 import Conjectures.BapatGurvitsStability
 import Conjectures.TriangularDnQuadruples
+import Conjectures.UnavoidableNearComplete
+import Conjectures.RiveroTailOscillation
+import Conjectures.DukesSignedInvolutions
+import Conjectures.RandomClusterRegular
+import Conjectures.JeffriesDiceTournaments.TiesHardStep

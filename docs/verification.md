@@ -528,7 +528,7 @@ For the [list extension](../results/proper-conflict-free-coloring/LIST.md) run `
 
 ## Unavoidable hypergraphs near complete density
 
-Run `python3 results/unavoidable-near-complete/check.py` to test the [pair transfer and common-link inequality](../results/unavoidable-near-complete/proof.md) on small graphs and degree multisets. The [source audit](../results/unavoidable-near-complete/sources.md) explains the graph theorem used in the proof.
+The Lean module [`UnavoidableNearComplete.lean`](../lean/Conjectures/UnavoidableNearComplete.lean) proves the two-sided estimate. See the [formalization scope](../results/unavoidable-near-complete/FORMALIZATION.md). Run `python3 results/unavoidable-near-complete/check.py` to test the [pair transfer and common-link inequality](../results/unavoidable-near-complete/proof.md) on small graphs and degree multisets. The [source audit](../results/unavoidable-near-complete/sources.md) explains the graph theorem used in the proof.
 
 ## Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)
 
@@ -874,6 +874,7 @@ The [argument](../results/dukes-signed-involutions/PROOF.md) uses exact initial 
 applying the uniform Fourier bounds. The [verification record](../results/dukes-signed-involutions/VERIFICATION.md)
 explains which signed statistic is used and how the finite check
 feeds the induction. The Python checks use only the standard library.
+The Lean module [`DukesSignedInvolutions.lean`](../lean/Conjectures/DukesSignedInvolutions.lean) and its submodules prove Conjecture 4.1(iv) and (v). See the [formalization scope](../results/dukes-signed-involutions/FORMALIZATION.md).
 For the second implementation use a C++20 compiler and GMP with its
 C++ bindings. Keep assertions enabled in both languages.
 
@@ -2181,7 +2182,7 @@ The seeded replay tests the residual-flow step, not the entire theorem. No Lean 
 
 ## Prescribed dice tournaments and recurring ties
 
-The Lean module [`JeffriesDiceTournaments.lean`](../lean/Conjectures/JeffriesDiceTournaments.lean) proves the finite construction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-dice-tournaments/FORMALIZATION.md). Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
+The Lean modules `JeffriesDiceTournaments/Ties*.lean` prove the recurrence theorem of [ties.md](../results/jeffries-dice-tournaments/ties.md) as `JeffriesDiceTournaments.Ties.jeffries_dice_ties`; they are imported by the module below. The Lean module [`JeffriesDiceTournaments.lean`](../lean/Conjectures/JeffriesDiceTournaments.lean) proves the finite construction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-dice-tournaments/FORMALIZATION.md). Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
 
 ## Jeffries’s hypertournament conjecture
 
@@ -3299,7 +3300,7 @@ python3 results/pereira-plosker-trumping/check.py
 
 ## Rivero's tail-equivalence conjecture
 
-The [profile argument](../results/rivero-tail-equivalence/proof.md) and [occupation estimate](../results/rivero-tail-equivalence/comparison.md) are analytic. The [standard-library check](../results/rivero-tail-equivalence/check.py) uses rational bounds to check the constants in (2) and (7), including the separated limits at offsets −1 and 1. The [audit](../results/rivero-tail-equivalence/audit.md) records the source scope and verification limits.
+The Lean module [`RiveroTailOscillation.lean`](../lean/Conjectures/RiveroTailOscillation.lean) and its submodules disprove the conjecture for a compound Poisson process. See the [formalization scope](../results/rivero-tail-equivalence/FORMALIZATION.md). The [profile argument](../results/rivero-tail-equivalence/proof.md) and [occupation estimate](../results/rivero-tail-equivalence/comparison.md) are analytic. The [standard-library check](../results/rivero-tail-equivalence/check.py) uses rational bounds to check the constants in (2) and (7), including the separated limits at offsets −1 and 1. The [audit](../results/rivero-tail-equivalence/audit.md) records the source scope and verification limits.
 
 ```bash
 python3 results/rivero-tail-equivalence/check.py
@@ -4038,7 +4039,7 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 ## Bencs–Csikvári’s Tutte limit for regular graphs
 
-Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The limiting assertions rest on the written proofs. No Lean verification.
+The Lean module [`RandomClusterRegular.lean`](../lean/Conjectures/RandomClusterRegular.lean) and its submodules prove that the limit exists, including the axes, with bridgeless graphs required on $`x=0`$. See the [formalization scope](../results/random-cluster-regular/FORMALIZATION.md). Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The explicit formulas rest on the written proofs.
 
 ## Realizable limit shapes in planar first-passage percolation
 
