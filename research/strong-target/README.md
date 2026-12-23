@@ -1,6 +1,6 @@
 # Strong Target Conjecture
 
-The [disjoint-path argument](ROUTING.md) extends the strong target bound to all graphs with a universal vertex, all joins, and other graphs satisfying a local common-neighbour condition.
+The [disjoint-path argument](ROUTING.md) extends the strong target bound to all graphs with a universal vertex, all joins, and other graphs satisfying a local common-neighbour condition. The [Lean proof and verification notes](VERIFICATION.md) cover the support discount, the exact single-target threshold and the graph families in that extension.
 
 Status: **partial result, not a solution of the unrestricted conjecture.**
 

@@ -114,9 +114,44 @@ def check(g, t):
     return tested
 
 
+def check_cycle_example():
+    """Compare the two demands in the worked example on the complement of C6."""
+    g = tuple(sum(1 << ((i + d) % 6) for d in (2, 3, 4)) for i in range(6))
+    assert qualifies(g) and connectivity(g) == 3
+
+    def move(c, x, y):
+        assert c[x] >= 2 and g[x] >> y & 1
+        child = list(c)
+        child[x] -= 2
+        child[y] += 1
+        return tuple(child)
+
+    c = (0, 5, 0, 1, 1, 1)
+    for x, y in [(1, 3), (3, 0), (1, 5), (5, 2)]:
+        c = move(c, x, y)
+    assert c == (1, 1, 1, 0, 1, 0)
+
+    pending = [(0, 7, 1, 0, 0, 0)]
+    seen = set(pending)
+    while pending:
+        c = pending.pop()
+        for x, count in enumerate(c):
+            if count < 2:
+                continue
+            for y in range(6):
+                if g[x] >> y & 1:
+                    child = move(c, x, y)
+                    if child not in seen:
+                        pending.append(child)
+                        seen.add(child)
+    assert len(seen) == 76 and max(c[0] for c in seen) == 1
+    print("C6 complement: split demand met, one-root obstruction verified on 76 states.")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions.")
+    check_cycle_example()
     total = tested = extra = smaller = without_universal = 0
     for n, number in [(3, 4), (4, 11), (5, 34), (6, 156)]:
         family = graphs(n)
