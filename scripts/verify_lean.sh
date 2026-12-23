@@ -9691,6 +9691,15 @@ modules=(
   Conjectures.TriangularDnQuadruples.Link
   Conjectures.TriangularDnQuadruples.Small
   Conjectures.TriangularDnQuadruples
+  Conjectures.DukesSignedInvolutions.Recurrence
+  Conjectures.DukesSignedInvolutions.Reduction
+  Conjectures.DukesSignedInvolutions.Checker
+  Conjectures.DukesSignedInvolutions.Fourier
+  Conjectures.DukesSignedInvolutions.ErrorCore
+  Conjectures.DukesSignedInvolutions.ErrorBound
+  Conjectures.DukesSignedInvolutions.Ranks128
+  Conjectures.DukesSignedInvolutions.Ranks160
+  Conjectures.DukesSignedInvolutions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

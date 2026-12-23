@@ -951,7 +951,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | Proposed proof of Conjecture 4.1(iv) and (v). Each parity of the type D statistic is unimodal in each sign sector. For type B the only failure is the known even profile at rank six. | Not formalized. Computer-assisted proof. | [Proof](results/dukes-signed-involutions/PROOF.md) · [Source, checks and scope](results/dukes-signed-involutions/VERIFICATION.md) |
+| [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | Proposed proof of Conjecture 4.1(iv) and (v). Each parity of the type D statistic is unimodal in each sign sector. For type B the only failure is the known even profile at rank six. Lean covers the type D statement, not the type B one. | Complete | [Proof](results/dukes-signed-involutions/PROOF.md) · [Source, checks and scope](results/dukes-signed-involutions/VERIFICATION.md) · [Lean scope](results/dukes-signed-involutions/FORMALIZATION.md) |
 
 ## Restricted permutations
 

@@ -1,5 +1,9 @@
 # History
 
+## 23 December 2026 — Lean proof of Dukes’s parity conjectures for signed involutions
+
+New Lean modules [prove Conjecture 4.1(iv) and (v)](results/dukes-signed-involutions/FORMALIZATION.md) for every $`n\ge4`$, with no assumed theorem. Ranks up to 160 are checked by kernel computation and larger ranks by a Fourier estimate whose constants differ from the written proof. The type B statements are not formalized. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the triangular quadruple conjecture
 
 New Lean modules prove [Conjecture 1.3 of Filipin, Fujita and Jurasić](results/filipin-fujita-jurasic-triangular-dn-quadruples/FORMALIZATION.md) with no assumed theorem. For every odd positive integer $`k`$ with $`p=4k\pm1`$ prime and $`n=(p^2-1)/8`$, no triangular $`D(n)`$-quadruple contains $`n`$ and $`2n`$. The proof keeps the written plan of Pell descent, Padé–Rickert approximation and strong divisibility. The finite cases are checked by the Lean kernel and do not use the Python verifier. The composite supplement is not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2801) contributed the Lean proof with Claude Opus 5.6.
