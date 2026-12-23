@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Binary constraints for switching on research
+
+[The forced-equation test](../research/switching-main-eigenvalues/FORCED.md) has a [Lean proof](../research/switching-main-eigenvalues/ForcedModFour.lean) of the elimination and counting criterion, including the four-event and dimension bounds. The passage from integer spectral lattices to the binary model remains a written argument.
+
 ## Root messages and discrete estimates on research
 
 [The Tutte candidate](../research/tutte-growth-lean/README.md) proves a uniform local limit at fixed interior fields, the finite rank-nullity conversion, and an angular comparison. The pressure limit and the endpoint arguments remain open. [The discrete estimates](../research/discrete-bounds-lean/README.md) cover intermediate statements on cycles, cages, Folkman numbers, expanding sets, linear hypergraphs, slowly growing bases and a planar Bessel estimate. They now include selection of simple quotients and an exact independence number for the lifted graph under the stated incidence hypotheses. Each package has its own clean-build and kernel replay command. These partial proofs are outside the published Lean package.
