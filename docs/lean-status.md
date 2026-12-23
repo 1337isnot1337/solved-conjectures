@@ -23,6 +23,9 @@ For nonempty finite triangle-free graphs, the [strengthened linear bound](../res
 ## Vertex expansion in degree five on research
 
 [The split-path proof](../research/favaron-genest-kouider/PrimeExpansion.lean) checks lengths, simplicity and exact undirected edge multiplicities under an arbitrary bijection of the five attachments. The [prime-degree construction](../research/favaron-genest-kouider/README.md) and the extraction of the fragments are written arguments.
+## Three-type EFX allocations on research
+
+[The floor criterion](../research/efx-additive-goods/THREE-TYPE-FLOOR.md) is verified in Lean for arbitrary inventories. With positive primitive values the complete EFX allocation weakly improves any initial partial EFX allocation. With zeros the conclusion is existence.
 
 ## Majority three-coloring of finite tournaments
 
