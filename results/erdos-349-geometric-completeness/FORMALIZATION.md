@@ -38,9 +38,11 @@ Modules: [`Erdos349Completeness.lean`](../../lean/Conjectures/Erdos349Completene
   `exists_selection`, `exists_sparse`).
 - Siegel's theorem that no Pisot number lies below the plastic constant (`no_small_pisot`).
 
-The algebraic argument differs from the written one in two places. Integrality comes from a
+The algebraic argument differs from the written one in three places. Integrality comes from a
 finitely generated module of complex numbers stable under multiplication by the base. The
-errors are shown to be summable, which replaces the Cesàro mean-square argument.
+errors are shown to be summable, which replaces the Cesàro mean-square argument. That no
+coefficient vanishes follows from divisibility by the minimal polynomial, in place of Galois
+automorphisms.
 
 ## Not formalized
 
