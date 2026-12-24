@@ -1,15 +1,15 @@
-# Five starts of score at most 46 at every prescribed root
+# Six starts of score at most 46 at every prescribed root
 
-**Partial theorem for [#155](https://github.com/1337isnot1337/solved-conjectures/issues/155).** Fix any one-factorization of $`K_{16}`$ and any root $`z`$. At least **five distinct six-sets** $`S`$ among the other fifteen vertices satisfy both conditions.
+**Partial theorem for [#155](https://github.com/1337isnot1337/solved-conjectures/issues/155).** Fix any one-factorization of $`K_{16}`$ and any root $`z`$. At least **six distinct six-sets** $`S`$ among the other fifteen vertices satisfy both conditions.
 
 1. No colour has three edges in $`\{z\}\cup S`$.
 2. Some legal split of $`S`$ into two triples has score at most **46**.
 
-At order 15 the conjecture asks whether every minimum proper edge colouring of $`K_{15}`$ admits ten edges whose union with each colour class is connected. The theorem applies to the prescribed root adjoined in the [order-15 reduction](README.md). The [previous bounds](start-cuts.md) in [#2809](https://github.com/1337isnot1337/solved-conjectures/pull/2809) give larger counts at higher thresholds, 108 at 48 and 904 at 49. The improvement here is the guaranteed score.
+At order 15 the conjecture asks whether every minimum proper edge colouring of $`K_{15}`$ admits ten edges whose union with each colour class is connected. The theorem applies to the prescribed root adjoined in the [order-15 reduction](README.md). The [previous bounds](start-cuts.md) in [#2809](https://github.com/1337isnot1337/solved-conjectures/pull/2809) give larger counts at higher thresholds, 108 at 48 and 904 at 49. [PR #2864](https://github.com/1337isnot1337/solved-conjectures/pull/2864) proved five at 46. This refinement changes the integer prices in the growth argument and counts the contributions of the two ordinary-double rows more carefully. A [separate argument](exchanges.md) guarantees at least one set at 45 and gives sufficient conditions for completion.
 
 We use [Krystian Boruszewski's endgame](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/README.md). A score of at most 39 suffices for completion. There are [additional tests for higher scores](https://github.com/NOELOO6/wild-number/tree/main/cases/k15/endgame). The present bound leaves open how to complete a split on the last nine vertices. Order 15 of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6) remains open here.
 
-**Prior work checked on 24 December 2026.** I compared the statement with the original paper, the [published cases](../../results/wild-number-complete-graphs/), the linked issue and pull requests, the research notes and [Boruszewski's order-15 results](https://github.com/NOELOO6/wild-number/tree/main/cases/k15). I found no earlier guarantee at 46 for every prescribed root. The new step is to bound how many extensions of the same five-set can all have high scores.
+**Prior work checked on 24 December 2026.** I compared the statement with the original paper, the [published cases](../../results/wild-number-complete-graphs/), the linked issue and pull requests, the research notes and [Boruszewski's order-15 results](https://github.com/NOELOO6/wild-number/tree/main/cases/k15). The previous guarantee at 46 was five qualifying six-sets in #2864. The extension argument bounds how many extensions of the same five-set can all have high scores.
 
 ## Extending a five-set
 
@@ -63,9 +63,11 @@ Each row assigns a nonnegative fee to certain slots and a charge $`q`$ for each 
 
 The finite check takes every allowed assignment, forms the doubles and tests all ten splits. A new double has endpoints given by its old edge, the old vertex of the slot and the new vertex. An assignment with $`b`$ blanks pays $`(2-b)q`$ plus its slot fees. Every high assignment costs at least $`t`$. In every row $`B<6t`$, proving the claim. This argument uses the ten extensions together even though the finite test examines them one at a time.
 
+**Extra room in rows 10 and 11.** When neither old double meets the root, the respective budgets 4 and 9 are strictly below $`5t`$ in both rows. At most four valid extensions can be high. Thus any such five-set has at least **two** good extensions.
+
 ## Getting enough five-sets
 
-We prove $`\sum_C w(C)\ge25`$. Use [Cinna Davis's rooted profile argument](rooted-starts.md), recording the reward after **five** ordinary vertices and keeping the sixth step for its constraints.
+We prove $`\sum_C w(C)\ge26`$. Use [Cinna Davis's rooted profile argument](rooted-starts.md), recording the reward after **five** ordinary vertices and keeping the sixth step for its constraints.
 
 Order six distinct ordinary vertices uniformly. At size $`k`$ write $`A_i`$ for the number of colours having $`i`$ edges among the ordinary vertices chosen so far and no edge from the root to them. Use $`B_i`$ when the root edge is present. The profile is
 
@@ -92,19 +94,31 @@ G=p(x)\cdot[U(x)-(15-k)m]+q(y)\cdot[D(y)-(k+1)m]
 
 has mean zero. This uses separate conditioning for the two terms.
 
-[WildGrowth.lean](WildGrowth.lean) lists a lower potential $`L`$ and the two price vectors at each profile needed. At size six, missing rows have zero prices and $`L=80777`$. Set $`R(y)=0`$ except at size five, where it equals $`w(C)`$. At that step $`A_3+B_2>0`$ means a colour has three edges, and otherwise $`d=A_2+B_1`$. The prices were found by linear programming. Only the following exact integer inequalities enter the proof.
+[WildGrowth.lean](WildGrowth.lean) lists a lower potential $`L`$ and the two price vectors at each profile needed. At size six, missing rows have zero prices and $`L=83978`$. Set $`R(y)=0`$ except at size five, where it equals $`w(C)`$. At that step $`A_3+B_2>0`$ means a colour has three edges, and otherwise $`d=A_2+B_1`$. The prices were found by linear programming. Only the following exact integer inequalities enter the proof.
 
-- The initial profile $`(15,0,0,0,0,0,0)`$ has $`L=0`$. Every terminal profile has $`L\ge80777`$.
+- The initial profile $`(15,0,0,0,0,0,0)`$ has $`L=0`$. Every terminal profile has $`L\ge83978`$.
 - On every enumerated transition, $`L(y)\le L(x)+G+10^7R(y)`$.
 
 Sum over the six steps and take expectations. The first five vertices form a uniform five-set. Equivalently, each such set occurs in $`5!\cdot10=1200`$ of the $`3603600`$ paths. Hence
 
 ```math
-10^7\sum_C w(C)\ \ge\ \binom{15}{5}\,80777
-=242573331 > 24\cdot10^7.
+10^7\sum_C w(C)\ \ge\ \binom{15}{5}\,83978
+=252185934 > 25\cdot10^7.
 ```
 
-The integer sum is at least 25. Each qualifying six-set arises from at most six five-sets, one per deletion. Thus there are at least $`\lceil25/6\rceil=5`$ distinct qualifying sets.
+The integer sum is at least 26.
+
+## How many times can a start be counted?
+
+Count good extensions of positive-weight five-sets. Give each incidence two units, except that a five-set in row 10 or 11 contributes one unit per good extension. Every five-set contributes at least $`2w(C)`$ units, by the extra room in those two rows. The total is at least 52.
+
+Fix a good six-set $`S`$. At most six five-sets contribute to it. If at most five do, they contribute at most ten units. Suppose all six do. Let $`b`$ be the number of doubles on the rooted seven-set, $`h`$ of them meeting the root. We have $`b\ge6`$ since 21 edges use at most 15 colours. Sum the numbers of remaining doubles after deleting each ordinary vertex. A root double survives three deletions and an ordinary double survives two. All six resulting five-sets have positive weight, so
+
+```math
+12\ \ge\ 3h+2(b-h)=2b+h\ \ge\ 12.
+```
+
+Thus $`h=0`$ and all six five-sets have exactly two ordinary doubles. They contribute only six units in total. In every case a good six-set receives at most ten units. Since $`52>5\cdot10`$, at least six distinct good sets exist. In the equality case of the displayed inequality, each ordinary vertex is missed by two ordinary doubles. Each vertex is then incident to four ordinary double edges, so the three ordinary edges outside them form a perfect matching. This also meets the [score-42 test](exchanges.md#completion-tests-on-the-ordinary-edges).
 
 ## Verification and scope
 
@@ -116,14 +130,15 @@ cd lean
 lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh
 ```
 
-The Python replay reads the two tables from the Lean files. It uses the existing [move generator](start.py) to minimize the total cost with reward over 6,201 transitions and 304 terminal profiles. It obtains 80,777. Separately it enumerates all 1,147,458 allowed assignments across the eleven representatives, including 4,364 high ones. It also checks the cases with zero and one old double that use all absent colours.
+The Python replay reads the two tables from the Lean files. It uses the existing [move generator](start.py) to minimize the total cost with reward over 6,201 transitions and 304 terminal profiles. It obtains 83,978. Separately it enumerates all 1,147,458 allowed assignments across the eleven representatives, including 4,364 high ones. It also checks the cases with zero and one old double that use all absent colours.
 
-As a check on interpretation, the replay uses [the three examples](anchor.py), including [Boruszewski's score-40 example](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/score40-trap.json). For each surviving split it counts blocked triples on the nine remaining vertices directly from the matchings, with multiplicity by colour. It compares this count with the score formula and checks the claimed extension bound for each five-set. The numbers of qualifying six-sets at root 0 are 1,960 for binary, 2,010 for cyclic and 2,106 for the score-40 example. These examples play no role in the universal bound.
+As a check on interpretation, the replay uses [the three examples](anchor.py), including [Boruszewski's score-40 example](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/score40-trap.json). For each surviving split it counts blocked triples on the nine remaining vertices directly from the matchings, with multiplicity by colour. It compares this count with the score formula and checks the claimed extension bound for each five-set. The numbers of six-sets at score at most 46 at root 0 are 1,960 for binary, 2,010 for cyclic and 2,106 for the score-40 example. These examples play no role in the universal bound.
 
-The [Lean replay](verify_extensions.sh) builds three research modules, audits the theorem axioms and runs `leanchecker`.
+The [Lean replay](verify_extensions.sh) builds four research modules, audits the theorem axioms and runs `leanchecker`.
 
 - [WildExtensions](WildExtensions.lean) checks the relabellings, budgets and local tests by kernel reduction. It packs assignments into bits. In a column of radix $`r`$ and stride $`s`$ (product of earlier radices), digit $`i`$ has a run of $`s`$ ones starting at $`is`$ in every block of length $`rs`$. For $`N`$ assignments this mask is $`2^{is}(2^s-1)(2^N-1)/(2^{rs}-1)`$. The test removes repetitions and excludes any underpriced assignment for which all ten splits are illegal or score at least 47.
-- [WildGrowth](WildGrowth.lean) checks the initial row, transition inequalities, presence of successor rows before size six and terminal bound by kernel reduction.
+- [WildGrowth](WildGrowth.lean) checks the initial row, transition inequalities, presence of successor rows before size six and terminal bound by kernel reduction. Its theorem `sixSteps` chains six successful transition checks.
 - [WildCount](WildCount.lean) proves the charge bound, path summation and final double count for finite sets under explicit hypotheses.
+- [WildCuts](WildCuts.lean) checks the splitting criteria in [the companion note](exchanges.md).
 
-The interpretation of the encodings in a factorization, the slot capacities, the conditional counting identities and the chaining of the transition inequalities along a path are written arguments. The full graph theorem has no end-to-end Lean proof here. No independent mathematical review is claimed.
+The interpretation of the encodings in a factorization, the slot capacities, the conditional counting identities and the identification of each actual step with an enumerated transition are written arguments. The full graph theorem has no end-to-end Lean proof here. No independent mathematical review is claimed.
