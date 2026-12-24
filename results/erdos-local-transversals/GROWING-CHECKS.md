@@ -28,7 +28,7 @@ The [fixed-seven supplement](https://github.com/1337isnot1337/solved-conjectures
 * **Order of construction.** The groups at a level are formed only after deleting the frequent repetitions for that level. The proof never replaces an earlier group by a smaller group. Such a replacement could invalidate the inference from the weight before crossing to the size of the set that must be avoided. A later exceptional set can be used at an earlier ideal because the lemma quantifies over all such sets.
 * **Reaching an ideal.** Each chosen node accounts for a different vertex of the candidate in its retained group. That fact still holds on every subideal, so the residual set there has exactly the expected size if it survives. Occurrences of one vertex in incomparable groups are allowed. A repeated column in a target ideal is handled directly.
 * **Random rows.** Independence is used within a fixed row. The weight through the first crossing includes the crossing node before its match is exposed. All prerequisites of the exposed eligible nodes are in the previously selected ideal. One auxiliary edge therefore controls all those pools. The exponential estimate is unconditional, avoiding any assumption of independence after restricting the number of selected nodes or duplicate count. The moment bound pays for all requests on a bad row.
-* **Strength of evidence.** This is a written proof with author checks. There has been no independent mathematical review, external refereeing or Lean verification.
+* **Strength of evidence.** This is a written proof with author checks. There has been no independent mathematical review or external refereeing. A later [Lean formalization](FORMALIZATION.md) covers Theorems 1 and 2.
 
 ## Reproduction
 

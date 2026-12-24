@@ -9906,6 +9906,14 @@ modules=(
   Conjectures.GTZSixRowsCore
   Conjectures.GTZSixRows
   Conjectures.GTZSixRowsSharp
+  Conjectures.LocalTransversalAsymptotics.Basic
+  Conjectures.LocalTransversalAsymptotics.Incidence
+  Conjectures.LocalTransversalAsymptotics.Core
+  Conjectures.LocalTransversalAsymptotics.Tree
+  Conjectures.LocalTransversalAsymptotics.Random
+  Conjectures.LocalTransversalAsymptotics.Rows
+  Conjectures.LocalTransversalAsymptotics.Witness
+  Conjectures.LocalTransversalAsymptotics.Main
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
