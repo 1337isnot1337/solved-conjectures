@@ -2672,3 +2672,6 @@ import Conjectures.SearlesFacets
 import Conjectures.GTZSixRowsSharp
 import Conjectures.LocalTransversalAsymptotics.Main
 import Conjectures.RandomCayleyIndependence
+import Conjectures.SzymanskiAlmostAll.Main
+import Conjectures.SylverCoinage16
+import Conjectures.PropertyBCodegreeAsymptotic

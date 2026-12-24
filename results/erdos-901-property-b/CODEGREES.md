@@ -218,7 +218,7 @@ probabilities is less than $1/4$. With local lemma parameters twice
 the event probabilities, every product of complementary parameters
 over neighbors is at least $1/2$. The asymmetric Lovász local lemma
 gives positive probability of avoiding all events. This contradicts
-the assumption on $H$, proving (1).
+the assumption on $H$, proving the size bound for $J$.
 
 ## Sources and scope
 
@@ -236,7 +236,8 @@ edge-degree bounds with a uniformity threshold depending on that cap.
 The conclusion here concerns growing subsets, all prefixes and
 internal degrees after deletion. The [research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
 records the literature checks. This is an author-checked written
-argument, without independent review or Lean verification.
+argument without independent review. A [Lean formalization](FORMALIZATION.md)
+proves the statements on this page, the finite form for every $`n\ge512`$.
 
 
 Run `python3 check_codegrees.py` for the finite diagnostics. They use

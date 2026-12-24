@@ -1,5 +1,17 @@
 # History
 
+## 24 December 2026 — Lean proof of the Property B internal codegree theorem
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2876](https://github.com/1337isnot1337/solved-conjectures/pull/2876) prove the [internal codegree theorem](results/erdos-901-property-b/FORMALIZATION.md) for small families without a proper two-coloring, its asymptotic form and the large intersection of two edges, with no assumed theorem. The exact intersection theorems are not formalized, and the minimum size in Erdős Problem 901 remains open. The modules use only the standard axioms.
+
+## 24 December 2026 — Lean proof of the Sylver Coinage fixed-reply and finite-memory theorems
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2875](https://github.com/1337isnot1337/solved-conjectures/pull/2875) prove the [restrictions on strategies after the opening 16](results/sylver-coinage-16/FORMALIZATION.md): the classification of fixed replies for two generators with even gcd, the three-round obstruction, and the failure of every finite-memory strategy within 100 rounds. Hutchings’s theorem is proved, not assumed. The winner after 16 remains open. The modules use only the standard axioms.
+
+## 24 December 2026 — Lean proof of almost-all routing for hypercube permutations
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2874](https://github.com/1337isnot1337/solved-conjectures/pull/2874) prove the [almost-all routing theorem](results/szymanski-almost-all/FORMALIZATION.md): for every permutation of the $`n`$-cube, one distribution on routings serves each request with probability at least $`1-Cn^{-1/1000000}`$, with an absolute constant $`C`$. The weighted and partial-permutation forms are included. The side notes are not formalized, and Szymanski’s conjecture remains open. The modules use only the standard axioms.
+
 ## 24 December 2026 — Lean proof of the random Cayley graph and forbidden-sums theorems
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2872](https://github.com/1337isnot1337/solved-conjectures/pull/2872) prove the [forbidden-sums theorem, the random-generator bounds and the resampling estimates](results/random-cayley-independence/FORMALIZATION.md). The low-degree inequality (5) takes the projection identity as a hypothesis. The application to sets that are not sumsets is not formalized, and both full conjectures remain open. The modules use only the standard axioms.

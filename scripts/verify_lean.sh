@@ -9939,6 +9939,36 @@ modules=(
   Conjectures.RandomCayleyIndependence.Thinning
   Conjectures.RandomCayleyIndependence.Weights
   Conjectures.RandomCayleyIndependence
+  Conjectures.SzymanskiAlmostAll.Abstract
+  Conjectures.SzymanskiAlmostAll.Cube
+  Conjectures.SzymanskiAlmostAll.Drift
+  Conjectures.SzymanskiAlmostAll.Estimates
+  Conjectures.SzymanskiAlmostAll.Legs
+  Conjectures.SzymanskiAlmostAll.Main
+  Conjectures.SzymanskiAlmostAll.Packing
+  Conjectures.SzymanskiAlmostAll.Walk
+  Conjectures.SylverCoinage16.Basic
+  Conjectures.SylverCoinage16.Classify
+  Conjectures.SylverCoinage16.Columns
+  Conjectures.SylverCoinage16.Corollaries
+  Conjectures.SylverCoinage16.Exceptions
+  Conjectures.SylverCoinage16.FiniteMemory
+  Conjectures.SylverCoinage16.Fixed
+  Conjectures.SylverCoinage16.Layers
+  Conjectures.SylverCoinage16.Memory
+  Conjectures.SylverCoinage16.Multiples
+  Conjectures.SylverCoinage16.OddGame
+  Conjectures.SylverCoinage16.Orders
+  Conjectures.SylverCoinage16.Pairing
+  Conjectures.SylverCoinage16.Residues
+  Conjectures.SylverCoinage16.ThreeRounds
+  Conjectures.SylverCoinage16.Translation
+  Conjectures.SylverCoinage16
+  Conjectures.PropertyBProb
+  Conjectures.PropertyBExposure
+  Conjectures.PropertyBCompletion
+  Conjectures.PropertyBCodegree
+  Conjectures.PropertyBCodegreeAsymptotic
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
