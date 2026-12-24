@@ -18051,6 +18051,7 @@ run_cmd do
     `Green12Spectral.Host.one_le_bound,
     `Green12Variance.green12_variance_bound,
     `Green12Variance.green12_of_moment_condition,
+    `PlanarPathPairableFourRouting.four_vertex_routing,
     `Conjectures.QuadraticTriplicate.card_changeSpace_ne_two,
     `Conjectures.QuadraticTriplicate.card_changeSpace_ne_four,
     `Conjectures.QuadraticTriplicate.finrank_changeSpace,

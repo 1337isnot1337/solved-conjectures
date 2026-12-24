@@ -10000,6 +10000,11 @@ modules=(
   Conjectures.Green12Variance.Triple
   Conjectures.Green12Variance
   Conjectures.Green12Spectral
+  Conjectures.PlanarPathPairableRoutingCore
+  Conjectures.PlanarPathPairableRoutingDefs
+  Conjectures.PlanarPathPairableRoutingStepsA
+  Conjectures.PlanarPathPairableRoutingStepsB
+  Conjectures.PlanarPathPairableRoutingMain
   Conjectures.QuadraticTriplicate.Basic
   Conjectures.QuadraticTriplicate.Cases
   Conjectures.QuadraticTriplicate.Change

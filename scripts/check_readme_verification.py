@@ -1,5 +1,6 @@
 """Check the public README's ranked, emoji-only, four-column results tables."""
 
+from collections import Counter
 from pathlib import Path
 import re
 import sys
@@ -88,10 +89,25 @@ def parse_results(readme: str) -> list[tuple[int, str, str]]:
     return entries
 
 
+def status_line(entries: list[tuple[int, str, str]]) -> str:
+    """Return the count line that stands above the Results heading."""
+    count = Counter(status for _, _, status in entries)
+    return (f"**Lean proofs of the {len(entries)} ranked results:** ✅ {count['✅']} verified · "
+            f"🟡🟢 {count['🟡'] + count['🟢']} partial · ⬜ {count['⬜']} none")
+
+
+def check_counts(readme: str, entries: list[tuple[int, str, str]]) -> None:
+    expected = status_line(entries)
+    if readme.partition("\n## Results\n")[0].splitlines().count(expected) != 1:
+        raise ValueError(f"Update the Lean count line above the Results heading to:\n{expected}")
+
+
 def main() -> int:
-    readme = Path(__file__).resolve().parents[1] / "README.md"
+    path = Path(__file__).resolve().parents[1] / "README.md"
     try:
-        entries = parse_results(readme.read_text(encoding="utf-8"))
+        readme = path.read_text(encoding="utf-8")
+        entries = parse_results(readme)
+        check_counts(readme, entries)
     except ValueError as error:
         print(error, file=sys.stderr)
         return 1

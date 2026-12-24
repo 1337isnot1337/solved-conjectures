@@ -4,6 +4,10 @@
 
 New Lean modules prove the [projection theorem, the local criterion and part of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), with only the standard axioms. Part of the radical test is not formalized, and both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
 
+## 24 December 2026 — Lean proof of the four-vertex routing fact for path-pairable planar graphs
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2882](https://github.com/1337isnot1337/solved-conjectures/pull/2882) prove the [four-vertex routing fact](results/planar-path-pairable-degree/FORMALIZATION.md) used in the four-hub bound $`n/2+3`$, with no assumed theorem. For supply and demand multigraphs on four vertices, if every cut has at least as much supply as demand and every combined degree is even, then edge-disjoint paths in the supply graph meet all demands. The degree bounds are not formalized, and the exact minimum degree remains open. The modules use only the standard axioms.
+
 ## 24 December 2026 — Lean proofs of the Green 12 spectral and low-moment bounds
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2878](https://github.com/1337isnot1337/solved-conjectures/pull/2878) prove the [spectral and low-moment bounds](results/green-12-abelian-mobius-ladder/FORMALIZATION.md) for the ten-vertex Möbius ladder, with no assumed theorem. A set of density $`p`$ in an abelian group of order $`N`$ has at least $`p^{15}N^{10}`$ labelled ladders if every nonconstant Fourier coefficient has magnitude at most $`7p^2/10`$, or if a condition on three low moments holds. The spectral theorem covers finite weighted biregular hosts and every odd ladder length from five. The quarter-density theorem, the rooted bound and the sparse examples are not formalized, and Green’s Problem 12 remains open. The modules use only the standard axioms.
