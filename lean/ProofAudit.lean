@@ -18027,12 +18027,6 @@ run_cmd do
     `RandomCayleyIndependence.polynomial_scores,
     `RandomCayleyIndependence.polynomial_scores_probability,
     `RandomCayleyIndependence.selection_low_degree,
-    `Green12Spectral.green12_spectral,
-    `Green12Spectral.green12_spectral_all,
-    `Green12Spectral.Host.spectral_ladder,
-    `Green12Spectral.Host.one_le_bound,
-    `Green12Variance.green12_variance_bound,
-    `Green12Variance.green12_of_moment_condition,
     `SzymanskiRouting.almost_every_request,
     `SzymanskiRouting.Serves.exists_weighted,
     `SzymanskiRouting.almost_every_request_card,
@@ -18050,7 +18044,13 @@ run_cmd do
     `PropertyB.deg_of_goodList,
     `PropertyB.codegree_asymptotic,
     `PropertyB.codegree_example,
-    `PropertyB.two_edges_large_intersection]
+    `PropertyB.two_edges_large_intersection,
+    `Green12Spectral.green12_spectral,
+    `Green12Spectral.green12_spectral_all,
+    `Green12Spectral.Host.spectral_ladder,
+    `Green12Spectral.Host.one_le_bound,
+    `Green12Variance.green12_variance_bound,
+    `Green12Variance.green12_of_moment_condition]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

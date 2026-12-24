@@ -170,4 +170,5 @@ criterion without the Fourier term or the $x^2$ term.
 The estimates for arbitrarily large primes and the separation from
 the optimized operator test use the proof above. The finite checks
 do not establish those limits. These are author checks only.
-No independent review or Lean verification is claimed.
+No independent review is claimed. The [variance theorem](VARIANCE.md)
+has a [Lean proof](FORMALIZATION.md). The examples on this page do not.

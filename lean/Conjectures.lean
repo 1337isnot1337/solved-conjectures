@@ -2672,7 +2672,7 @@ import Conjectures.SearlesFacets
 import Conjectures.GTZSixRowsSharp
 import Conjectures.LocalTransversalAsymptotics.Main
 import Conjectures.RandomCayleyIndependence
-import Conjectures.Green12Spectral
 import Conjectures.SzymanskiAlmostAll.Main
 import Conjectures.SylverCoinage16
 import Conjectures.PropertyBCodegreeAsymptotic
+import Conjectures.Green12Spectral

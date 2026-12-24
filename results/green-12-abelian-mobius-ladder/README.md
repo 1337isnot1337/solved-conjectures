@@ -5,7 +5,7 @@
 [Exact checks](verify.py) · [Scope and sources](SOURCES.md) ·
 [Rooted operator bound](MOMENT.md) · [Comparison and checks](MOMENT-AUDIT.md)
 
-**Lean status:** partial. The spectral and low-moment bounds are formalized; the quarter-density theorem and the rooted bound are not. [Lean scope](FORMALIZATION.md) Written proof and supplementary exact checks. [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/349fd6c16ecf487de834f4b94002fb07ea5f6699)
+**Lean status:** partial. The spectral theorem and the low-moment bound are formalized; the quarter-density theorem, the rooted bound, the flexible test and the sparse examples are not. [Lean scope](FORMALIZATION.md). Written proof and supplementary exact checks. [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/349fd6c16ecf487de834f4b94002fb07ea5f6699)
 
 **Quarter-density theorem, 12 December 2026.** The [new operator
 proof](QUARTER.md) establishes Sidorenko's inequality for every
