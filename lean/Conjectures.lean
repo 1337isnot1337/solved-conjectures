@@ -2660,3 +2660,4 @@ import Conjectures.GrekosTypicalOrder.GapCM
 import Conjectures.GrekosTypicalOrder.ChangeModulus
 import Conjectures.GrekosTypicalOrder.ClassSize
 import Conjectures.GrekosTypicalOrder.ClassWindowMany
+import Conjectures.KoiranRealTau

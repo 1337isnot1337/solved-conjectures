@@ -9847,6 +9847,17 @@ modules=(
   Conjectures.GrekosTypicalOrder.GapHook5
   Conjectures.GrekosTypicalOrder.GapHook6
   Conjectures.GrekosTypicalOrder.GapDone
+  Conjectures.KoiranRealTau.Analysis
+  Conjectures.KoiranRealTau.ArctanLower
+  Conjectures.KoiranRealTau.Points
+  Conjectures.KoiranRealTau.Dominance
+  Conjectures.KoiranRealTau.Counting
+  Conjectures.KoiranRealTau.Exponents
+  Conjectures.KoiranRealTau.FiniteDiff
+  Conjectures.KoiranRealTau.Encode
+  Conjectures.KoiranRealTau.Signs
+  Conjectures.KoiranRealTau.Assemble
+  Conjectures.KoiranRealTau
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
