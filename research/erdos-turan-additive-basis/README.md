@@ -1,5 +1,7 @@
 # Erdős–Turán additive basis conjecture
 
+The [quantitative mixed representation theorem](SINGLE-SET.md) gives a fixed set with ordered self cap four and a lower bound for mixed counts against every order-two basis. Its Lean proof also covers a growing range of affine copies.
+
 The [finite matching theorem](TARGET-MATCHING.md) permits a full-target decoder after enlarging each of two finite bases within boundedly many translates. It gives bijections of operands and of targets, with a compatible representation for every target. The construction does not bound sums between stages.
 
 The [mixed digit obstruction](MIXED-CARRIES.md) shows that bounded integer representation counts force exponentially many carry choices for a projected sum in a field-based construction. The codes may mix both coordinates. The finite matching theorem uses the entire field sum. [ProofAtlas rank 374](https://www.proofatlas.ai/open-problems/#problem-erdos-turan-conjecture-on-additive-bases)

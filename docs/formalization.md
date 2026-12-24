@@ -34,6 +34,10 @@ The [pentagon cuts for Erdős 23](../research/erdos-triangle-free-bipartization/
 
 The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines an incident degree argument with a pivotal probability estimate. The latter counts exact levels, checks an integer certificate at degree 85 and extends the bound to all larger degrees. [Averaging over nine positions](../research/majority-three-coloring/REGULAR-83.md) gives degrees 83 and 84. A [weighted comparison for lists](../research/majority-three-coloring/REGULAR-79.md) covers degrees 79 through 82. A [paired list estimate](../research/majority-three-coloring/REGULAR-LEAN.md#the-paired-comparison-at-77-and-78) gives degrees 77 and 78. The [degree-five proof](../lean/Conjectures/MajorityRegular/Marked.lean) applies when selected single arcs satisfy a local inequality, in particular when every vertex belongs to a digon. The [guide](../research/majority-three-coloring/REGULAR-LEAN.md) records formal coverage and the remaining hypotheses.
 
+## Erdős–Turán and quantitative mixed representations
+
+[Tags.lean](../research/erdos-turan-additive-basis/Tags.lean) constructs a fixed set with ordered self cap exactly four. [MixedTransfer.lean](../research/erdos-turan-additive-basis/MixedTransfer.lean) turns local density into mixed representations. [SingleSet.lean](../research/erdos-turan-additive-basis/SingleSet.lean) proves the square-root logarithmic estimate for all large real cutoffs, simultaneously over a growing range of affine copies.
+
 ## Ruzsa’s question on progressions in uniform sets
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../research/deng-tidor-zhao-symmetric-progressions/coloring/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
