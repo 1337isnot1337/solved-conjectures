@@ -108,6 +108,10 @@ Lean proves the uniform count, existence from order 84, the limiting lower densi
 
 Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Real inequalities and moment calculation](../lean/Conjectures/KovalevHardySeparation.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-kovalev-hardy-separation-20261126/receipt.json).
 
+## Erdős 158 and rectangle multiplicity
+
+[RectangleCopies.lean](../research/erdos-158-b22-liminf/RectangleCopies.lean) proves the gap rule and constructs attaining sets. [ChartCount.lean](../research/erdos-158-b22-liminf/ChartCount.lean) counts positive normalized steps and proves equality for four points under the cap of two. The [proof and replay](../research/erdos-158-b22-liminf/RECTANGLES.md) use the published digit charts. The lower-density question remains open.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).
@@ -123,6 +127,10 @@ Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 posi
 ## Circular-index certificates within the package memory limit
 
 The finite circular-index certificates for degrees 49, 50, 51, 53, 55 and 59 now verify their vertex tables in groups of sixteen. All six modules passed the normal Lake build under the configured 4.5 GB limit. The joint finite, stored-graph and all-degree proof suites also passed strict compilation, full axiom audit and stock-kernel replay twice. [Finite certificates](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/finite/receipt.json) · [Stored insertions](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/stored/receipt.json) · [All degrees](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/all/receipt.json).
+
+## Five-position cancellation in edge reconstruction
+
+[FivePosition.lean](../research/edge-reconstruction/FivePosition.lean) swaps the first two positions in the signed equation to prove that twice every tree weight is zero. The [note and replay](../research/edge-reconstruction/CANCELLATION.md) cover the converse and the integer specialization. The result is conditional on the two displayed identities.
 
 ## Gyárfás’s construction at every order
 
@@ -185,6 +193,10 @@ Lean proves the sharp facet maximum for every finite connected simple bicyclic g
 ## Braun–Bruegge’s minimum facet conjecture
 
 Lean proves both global minimum clauses of Conjecture 2 for the actual facets of the symmetric edge polytope. It establishes the exact even and odd formulas and the equality criterion up to graph isomorphism. The scoped gate passed for 19 modules, all 433 owned declarations and 30 required endpoints, followed by pinned kernel replay. The matching-number refinement remains a written supplement. [Lean theorem](../lean/Conjectures/BraunBrueggeMinimum.lean) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-braun-bruegge-complete-20261124/receipt.json)
+
+## Erdős 866 and separation at seven summands
+
+[QuartetSpacing.lean](../research/erdos-866-pairwise-sums/QuartetSpacing.lean) counts ordered pairs by midpoint and excludes a compatible triple of the other parity. Both endpoint constraints enter the [separation and packing bounds](../research/erdos-866-pairwise-sums/SPACING.md) for integer summands.
 
 ## Ma–Tang’s random subset-sum threshold conjecture
 

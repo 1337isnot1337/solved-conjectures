@@ -110,6 +110,10 @@ Lean constructs a minimal extendable bipartite counterexample for every stated e
 
 Lean proves the uniform count, existence from order 84, the limiting lower density of 1/49, the one-color disjoint packing with limiting lower rate 1/4802, and the fixed disjoint-union Ramsey consequence. [Ramsey theorems](../lean/Conjectures/SteinerSailTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-steiner-sails-20261126/receipt.json).
 
+## Erdős 158 and rectangle multiplicity
+
+**Partial Lean verification on research.** The [rectangle count](../research/erdos-158-b22-liminf/RECTANGLES.md) gives exact translate maxima for sets with at most three unordered representations per sum. Under the cap of two, it proves a sharp coefficient for nondegenerate rectangles. The lower-density question remains open.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).
@@ -125,6 +129,10 @@ Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 posi
 ## Circular-index certificates within the package memory limit
 
 The finite circular-index certificates for degrees 49, 50, 51, 53, 55 and 59 now verify their vertex tables in groups of sixteen. All six modules passed the normal Lake build under the configured 4.5 GB limit. The joint finite, stored-graph and all-degree proof suites also passed strict compilation, full axiom audit and stock-kernel replay twice. [Finite certificates](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/finite/receipt.json) · [Stored insertions](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/stored/receipt.json) · [All degrees](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-bounded-20261126/all/receipt.json).
+
+## Five-position cancellation in edge reconstruction
+
+**Partial Lean verification on research.** The [cancellation theorem](../research/edge-reconstruction/CANCELLATION.md) assumes two signed identities on five labels. The weights vanish for every solution exactly when the coefficient group has no nonzero element of order two. The graph-deck derivation remains a separate step.
 
 ## Gyárfás’s construction at every order
 
@@ -185,6 +193,10 @@ Lean proves the sharp facet maximum for every finite connected simple bicyclic g
 ## Braun–Bruegge’s minimum facet conjecture
 
 Lean proves both global minimum clauses of Conjecture 2 for the actual facets of the symmetric edge polytope. It establishes the exact even and odd formulas and the equality criterion up to graph isomorphism. The scoped gate passed for 19 modules, all 433 owned declarations and 30 required endpoints, followed by pinned kernel replay. The matching-number refinement remains a written supplement. [Lean theorem](../lean/Conjectures/BraunBrueggeMinimum.lean) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-braun-bruegge-complete-20261124/receipt.json)
+
+## Erdős 866 and separation at seven summands
+
+**Partial Lean verification on research.** The [finite spacing result](../research/erdos-866-pairwise-sums/SPACING.md) gives a quartet avoiding prescribed values and bounds the tail in one parity class. It assumes a sufficiently populated band and the stated orientation. The full rigidity theorem remains outside this proof.
 
 ## Ma–Tang’s random subset-sum threshold conjecture
 
