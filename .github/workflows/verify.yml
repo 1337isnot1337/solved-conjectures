@@ -2410,3 +2410,21 @@ jobs:
           node results/chvatal-toughness/check_one_ternary_merge.js
           node results/chvatal-toughness/check_four_singleton_bridge.js
           node results/chvatal-toughness/check_five_reserve_excess.js
+      - name: Check even-order multivalued-group coefficients and interval estimates
+        if: ${{ !contains(steps.scope.outputs.skip, ',v563,') }}
+        run: |
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/verify/engine.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/verify/check_coverage.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/algebra/probe_depressed_cubic.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/algebra/verify_c1_and_probe_c2.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/algebra/verify_exact_identities_mp.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/algebra/verify_regime1_complete.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_R2_1_and_2A_iv.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_R2_3_iv.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/verify/stress_to_84.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/verify/fast_certify_140.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/algebra/certify_G2_D0.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/algebra/certify_G1_minor.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/check_G3_return.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_ABC_full_iv.py
+          python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_D_full_iv.py --part all --workers 2

@@ -2279,6 +2279,10 @@ A [prior-resolution audit of all 198 ranked results](docs/verification/prior-art
 
 The [result page](results/csordas-vishnyakova/) and [proof](results/csordas-vishnyakova/PROOF.md#4-scope-and-the-role-of-the-growth-assumption) now explain that Conjecture 3.6 omits the genus hypothesis on purpose. The paper removes that hypothesis for the generalized real and complex Laguerre inequalities and conjectures the same for Cardon’s criterion. The counterexample shows that the extension fails for p(z)=z⁴+z²+1, while the paper’s Theorem 2.3 already covers p(z)=1+z². The result, its rank and its verification status are unchanged.
 
+## 28 November 2026 — Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
+
+[Atharvsinh Jadav](https://github.com/Atharvsinh-codez) submitted a [computer-assisted argument](https://doi.org/10.5281/zenodo.24601452) with Gemini 4 Neon Extra High in [PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105). It concerns nonvanishing and the sign law for every even order and strict separation of the interior roots from order 132. The [review](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) records the December corrections, numerical checks and the scope of [Kornev’s separate sign theorem](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1). The proof relies on interval arithmetic and has been reviewed only by AI systems.
+
 ## 28 November 2026 — Stanley reconstruction with one bare vertex
 
 A second reconstruction holds in arbitrary diameter. Exactly one nonleaf vertex may lack leaf neighbors, provided one integer of at least three divides every other nonleaf vertex’s number of leaf neighbors plus one. The proof recovers the rooted core from forests with zero or one singleton component. The general tree-isomorphism conjecture remains open. [Theorem](docs/research-results/stanley-tree-subdivisions/BARE-ROOT.md) · [Scope and review](docs/research-results/stanley-tree-subdivisions/BARE-ROOT-REVIEW.md).
