@@ -6,7 +6,7 @@ and [issue 1655](https://github.com/1337isnot1337/solved-conjectures/issues/1655
 The upper bound uses a [finite price certificate](fullcells.py).
 See [reproduction and author audit](REVIEW.md).
 
-**Lean status:** partial. Only the four-vertex routing fact of Section 3 is formalized; the degree bounds and constructions are not. [Lean scope](FORMALIZATION.md) No independent review is claimed.
+**Lean status:** partial. Only the four-vertex routing fact of Section 3 is formalized; the degree bounds and constructions are not. [Lean scope](FORMALIZATION.md). No independent review is claimed.
 
 A simple undirected graph of even order is path-pairable if every partition
 of its vertices into pairs can be joined by pairwise edge-disjoint paths.
@@ -210,7 +210,10 @@ So some assignment satisfies the cut condition everywhere.
 
 ## 3. Integral routing on four hubs
 
-We include the elementary four-vertex fact needed to finish. Let
+We include the elementary four-vertex fact needed to finish. It is a
+special case of a multiflow theorem of Lomonosov
+([Naves and Sebő, Theorem 19](https://hal.science/hal-00313948/document#page=16)),
+and it has a [Lean proof](FORMALIZATION.md). Let
 two loopless multigraphs on four vertices represent supplies and
 demands. Suppose all cuts have sufficient supply and every vertex
 has even combined degree. Then the demands can be met by

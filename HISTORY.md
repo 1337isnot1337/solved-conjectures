@@ -2,7 +2,7 @@
 
 ## 24 December 2026 — Lean proof of the four-vertex routing fact for path-pairable planar graphs
 
-A new Lean module proves the [four-vertex routing fact](results/planar-path-pairable-degree/FORMALIZATION.md) used in the four-hub bound, with only the standard axioms. The degree bounds are not formalized, and the problem remains open.
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2882](https://github.com/1337isnot1337/solved-conjectures/pull/2882) prove the [four-vertex routing fact](results/planar-path-pairable-degree/FORMALIZATION.md) used in the four-hub bound $`n/2+3`$, with no assumed theorem. For supply and demand multigraphs on four vertices, if every cut has at least as much supply as demand and every combined degree is even, then edge-disjoint paths in the supply graph meet all demands. The degree bounds are not formalized, and the exact minimum degree remains open. The modules use only the standard axioms.
 
 ## 24 December 2026 — Lean proofs of the Green 12 spectral and low-moment bounds
 
