@@ -18050,7 +18050,23 @@ run_cmd do
     `Green12Spectral.Host.spectral_ladder,
     `Green12Spectral.Host.one_le_bound,
     `Green12Variance.green12_variance_bound,
-    `Green12Variance.green12_of_moment_condition]
+    `Green12Variance.green12_of_moment_condition,
+    `Conjectures.QuadraticTriplicate.card_changeSpace_ne_two,
+    `Conjectures.QuadraticTriplicate.card_changeSpace_ne_four,
+    `Conjectures.QuadraticTriplicate.finrank_changeSpace,
+    `Conjectures.QuadraticTriplicate.project_invariant,
+    `Conjectures.QuadraticTriplicate.exF_triplicate,
+    `Conjectures.QuadraticTriplicate.exJ_rot,
+    `Conjectures.QuadraticTriplicate.exF_card,
+    `Conjectures.QuadraticTriplicate.Triplicate.fibresCompat_sum_zero,
+    `Conjectures.QuadraticTriplicate.Triplicate.local_criterion,
+    `Conjectures.QuadraticTriplicate.local_criterion_full,
+    `Conjectures.QuadraticTriplicate.neighbour_bound,
+    `Conjectures.QuadraticTriplicate.Triplicate.cond1_imp_cond2,
+    `Conjectures.QuadraticTriplicate.Triplicate.cond2_imp_cond1,
+    `Conjectures.QuadraticTriplicate.Triplicate.cond2_imp_cond3,
+    `Conjectures.QuadraticTriplicate.Triplicate.cond3_imp_cond4,
+    `Conjectures.QuadraticTriplicate.Triplicate.exists_u]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

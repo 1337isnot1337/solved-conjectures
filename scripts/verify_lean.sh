@@ -10000,6 +10000,19 @@ modules=(
   Conjectures.Green12Variance.Triple
   Conjectures.Green12Variance
   Conjectures.Green12Spectral
+  Conjectures.QuadraticTriplicate.Basic
+  Conjectures.QuadraticTriplicate.Cases
+  Conjectures.QuadraticTriplicate.Change
+  Conjectures.QuadraticTriplicate.Compat
+  Conjectures.QuadraticTriplicate.DimTwo
+  Conjectures.QuadraticTriplicate.F4
+  Conjectures.QuadraticTriplicate.Local
+  Conjectures.QuadraticTriplicate.Main
+  Conjectures.QuadraticTriplicate.Pairs
+  Conjectures.QuadraticTriplicate.Radicals
+  Conjectures.QuadraticTriplicate.Three
+  Conjectures.QuadraticTriplicate.Weight
+  Conjectures.QuadraticTriplicate
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
