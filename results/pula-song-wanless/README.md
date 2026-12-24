@@ -53,4 +53,4 @@ The script checks generic symbolic derivative and crossing identities, 72 coeffi
 
 ## External Lean proof of the mission goal
 
-[Unique permanent minimizer at and above the threshold](../../integrations/prove2me/missions/pula-song-wanless-permanent-threshold/goal.lean) · [Lean proof](../../integrations/mission-proofs/threshold_unique_minimizer.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Unique permanent minimizer at and above the threshold](../../integrations/prove2me/missions/pula-song-wanless-permanent-threshold/goal.lean) · [Lean proof](../../integrations/mission-proofs/threshold_unique_minimizer.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the direction at and above the threshold, including equality. The cohesive direction below it has the separate proof above. Neither statement covers the claim that the support is not barycentric below the threshold. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

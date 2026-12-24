@@ -10,4 +10,4 @@
 
 ## External Lean proof of the mission goal
 
-[Simultaneous strong norm growth for a single choice of bases](../../integrations/prove2me/missions/han-spherical-harmonic-saturation/goal.lean) · [Lean proof](../../integrations/mission-proofs/simultaneous_bases.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Simultaneous strong norm growth for a single choice of bases](../../integrations/prove2me/missions/han-spherical-harmonic-saturation/goal.lean) · [Lean proof](../../integrations/mission-proofs/simultaneous_bases.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers every sphere dimension at least two and every $p>2$, including infinity. The extension to finitely many witness families is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
