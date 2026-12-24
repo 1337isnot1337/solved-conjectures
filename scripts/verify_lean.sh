@@ -2978,6 +2978,7 @@ modules=(
   Conjectures.LonelinessPrimeFilteringFourFinite
   Conjectures.LonelinessPrimeFilteringFourArithmetic
   Conjectures.LiBasic
+  Conjectures.LiStructure
   Conjectures.LiChromatic
   Conjectures.LiEliminate
   Conjectures.LiDualFull
