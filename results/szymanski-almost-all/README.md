@@ -25,7 +25,7 @@ into a set of disjoint paths. The main estimate controls how much weight
 can build up on routes using the same pair of resources.
 
 The exponent was chosen for the proof. The estimate is asymptotic and
-can leave many requests unrouted. The exact conjecture remains open here.
+can leave many requests unrouted. This argument improves on one half only when $`n`$ has more than 370,000 digits. The exact conjecture remains open here.
 
 [Endpoint-switch limit](ENDPOINT-SWITCH.md): when routing is restricted to switching into and out of one half at the two endpoint ports, the certificate is exponentially rare. This does not obstruct unrestricted paths.
 
@@ -37,6 +37,9 @@ can leave many requests unrouted. The exact conjecture remains open here.
 
 [Repetition cosets](REPETITION-COSETS.md) can instead route independent, arbitrarily large patches of requests when their coordinate blocks share a compatible order.
 
-**Lean status:** none. Written proof and finite checks. No independent
-mathematical review is claimed. Run `python3 -I -B verify.py` in this
+**Lean status:** partial. The almost-all routing theorem, with its weighted
+and partial-permutation forms, is formalized; the side notes are not.
+[Lean scope](FORMALIZATION.md)
+
+No independent mathematical review is claimed. Run `python3 -I -B verify.py` in this
 directory with Python 3.12 or later.

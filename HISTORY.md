@@ -1,5 +1,21 @@
 # History
 
+## 24 December 2026 — Lean proofs of the Green 12 spectral and low-moment bounds
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2878](https://github.com/1337isnot1337/solved-conjectures/pull/2878) prove the [spectral and low-moment bounds](results/green-12-abelian-mobius-ladder/FORMALIZATION.md) for the ten-vertex Möbius ladder, with no assumed theorem. A set of density $`p`$ in an abelian group of order $`N`$ has at least $`p^{15}N^{10}`$ labelled ladders if every nonconstant Fourier coefficient has magnitude at most $`7p^2/10`$, or if a condition on three low moments holds. The spectral theorem covers finite weighted biregular hosts and every odd ladder length from five. The quarter-density theorem, the rooted bound and the sparse examples are not formalized, and Green’s Problem 12 remains open. The modules use only the standard axioms.
+
+## 24 December 2026 — Lean proof of the Property B internal codegree theorem
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2876](https://github.com/1337isnot1337/solved-conjectures/pull/2876) prove the [internal codegree theorem](results/erdos-901-property-b/FORMALIZATION.md) for small families without a proper two-coloring, its asymptotic form and the large intersection of two edges, with no assumed theorem. The exact intersection theorems are not formalized, and the minimum size in Erdős Problem 901 remains open. The modules use only the standard axioms.
+
+## 24 December 2026 — Lean proof of the Sylver Coinage fixed-reply and finite-memory theorems
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2875](https://github.com/1337isnot1337/solved-conjectures/pull/2875) prove the [restrictions on strategies after the opening 16](results/sylver-coinage-16/FORMALIZATION.md): the classification of fixed replies for two generators with even gcd, the three-round obstruction, and the failure of every finite-memory strategy within 100 rounds. Hutchings’s theorem is proved, not assumed. The winner after 16 remains open. The modules use only the standard axioms.
+
+## 24 December 2026 — Lean proof of almost-all routing for hypercube permutations
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2874](https://github.com/1337isnot1337/solved-conjectures/pull/2874) prove the [almost-all routing theorem](results/szymanski-almost-all/FORMALIZATION.md): for every permutation of the $`n`$-cube, one distribution on routings serves each request with probability at least $`1-Cn^{-1/1000000}`$, with an absolute constant $`C`$. The weighted and partial-permutation forms are included. The side notes are not formalized, and Szymanski’s conjecture remains open. The modules use only the standard axioms.
+
 ## 24 December 2026 — Lean proof of the random Cayley graph and forbidden-sums theorems
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2872](https://github.com/1337isnot1337/solved-conjectures/pull/2872) prove the [forbidden-sums theorem, the random-generator bounds and the resampling estimates](results/random-cayley-independence/FORMALIZATION.md). The low-degree inequality (5) takes the projection identity as a hypothesis. The application to sets that are not sumsets is not formalized, and both full conjectures remain open. The modules use only the standard axioms.
@@ -75,6 +91,10 @@ New Lean modules prove the [stability bound for mixed discriminants](results/bap
 ## 22 December 2026 — Nine Lean proofs on the mission definitions
 
 [Jaaaayden](https://github.com/Jaaaayden) contributed [nine proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2799) written with Claude Opus 5.6. The [mission proof index](integrations/mission-proofs/README.md#proofs-checked-against-the-mission-definitions) links each proof to its precise statement. All 17 entries passed the type and axiom checks, a joint import and separate kernel replays. The shared Lean package and its verification badges are unchanged.
+
+## 22 December 2026 · Matijasevick’s odd-target conjecture
+
+[ahrazzle](https://github.com/1337isnot1337/solved-conjectures/pull/2804) used Kneser’s theorem to prove the sparse case of Freiman’s lemma. The [Lean proof of Conjecture 9.4](results/erdos-361/FORMALIZATION.md) now holds without that extra hypothesis.
 
 ## 22 December 2026 — Twenty-seven contributed Lean formalizations
 

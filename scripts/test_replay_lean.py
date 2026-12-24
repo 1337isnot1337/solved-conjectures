@@ -2,10 +2,15 @@
 """Offline protocol tests; the checker itself is mocked, never replaced in use."""
 
 from pathlib import Path
+import contextlib
 import importlib.util
+import io
+import json
 import os
 import subprocess
+import sys
 import tempfile
+import textwrap
 import unittest
 from unittest.mock import patch
 
@@ -110,6 +115,87 @@ class ReplayTests(unittest.TestCase):
         self.assertEqual(len(seen), 1)
         self.assertFalse(seen[0].exists())
         self.assertEqual((self.build / "Conjectures/B.olean").read_bytes(), b"fixture")
+
+    def replay_with(self, args, **variables):
+        """Run main with a stand-in checker that lists what its prefixes select."""
+        bin_dir = Path(self.tmp.name) / "bin"
+        bin_dir.mkdir(exist_ok=True)
+        checker = bin_dir / "leanchecker"
+        checker.write_text(f"#!{sys.executable}\n" + textwrap.dedent("""\
+            import json, os, sys
+            from pathlib import Path
+            staged = Path(os.environ["LEAN_PATH"].split(os.pathsep)[0])
+            names = sorted(".".join(p.relative_to(staged).with_suffix("").parts)
+                           for p in staged.rglob("*.olean"))
+            chosen = [m for m in names if m.split(".")[0] in sys.argv[2:]]
+            with open(os.environ["RUNS"], "a") as log:
+                print(json.dumps([names, sys.argv[1:], os.environ["LEAN_NUM_THREADS"]]), file=log)
+            chosen = chosen[int(os.environ.get("DROP", 0)):] + os.environ.get("ADD", "").split()
+            print("\\n".join("replaying " + m for m in chosen))
+            sys.exit(int(os.environ.get("STATUS", 0)))
+            """))
+        checker.chmod(0o755)
+        runs = Path(self.tmp.name) / "runs"
+        runs.write_text("")
+        env = {"LEAN_PATH": str(self.build), "RUNS": str(runs), "GITHUB_ACTIONS": "false",
+               "PATH": f"{bin_dir}{os.pathsep}{os.environ['PATH']}", **variables}
+        with patch.dict(os.environ, env), patch.object(replay, "BUILD_GROUPS", 2), \
+                contextlib.redirect_stdout(io.StringIO()):
+            replay.main(["--lean-dir", str(self.lean), *args])
+        self.assertEqual(list((self.lean / ".lake/build").glob("accepted-replay-*")), [])
+        return [json.loads(line) for line in runs.read_text().splitlines()]
+
+    def test_full_replay_runs_one_process_per_group(self):
+        first, second = [["Conjectures.A", "Conjectures.B"], ["-v", "Conjectures"]], \
+            [["Solitaire.Base"], ["-v", "Solitaire"]]
+        self.assertEqual(self.replay_with(self.modules), [first + ["1"], second + ["1"]])
+        # Neither the caller nor a hosted runner may raise the thread count.
+        self.assertEqual(self.replay_with(self.modules, GITHUB_ACTIONS="true",
+                                          LEAN_NUM_THREADS="8"),
+                         [first + ["1"], second + ["1"]])
+        for index, expected in enumerate((first, second)):
+            self.assertEqual(self.replay_with(["--group", str(index), "2", *self.modules]),
+                             [expected + ["1"]])
+
+    def test_every_module_must_be_replayed_once(self):
+        for variables in ({"DROP": "1"}, {"ADD": "Conjectures.A"},
+                          {"ADD": "Conjectures.CachedExtra"}):
+            with self.subTest(variables), \
+                    self.assertRaisesRegex(SystemExit, "Incomplete kernel replay"):
+                self.replay_with(["--group", "0", "2", *self.modules], **variables)
+        with self.assertRaises(SystemExit) as failure:
+            self.replay_with(self.modules, STATUS="7")
+        self.assertEqual(failure.exception.code, 7)
+
+    def test_coverage_check_runs_no_checker_and_fails_closed(self):
+        self.assertEqual(self.replay_with(["--covered-by", "2", *self.modules]), [])
+        with self.assertRaisesRegex(SystemExit, "Replay/import mismatch"):
+            self.replay_with(["--covered-by", "2", *self.modules[:-1]])
+        for args in (["--group", "2", "2"], ["--group", "0", "9"], ["--covered-by", "0"],
+                     ["--covered-by", "9"], ["--covered-by", "2", "--group", "0", "2"]):
+            with self.subTest(args), contextlib.redirect_stderr(io.StringIO()), \
+                    self.assertRaises(SystemExit) as failure:
+                self.replay_with([*args, "--", *self.modules])
+            self.assertTrue(failure.exception.code)
+
+    def test_aggregate_roots_may_only_import(self):
+        (self.lean / "Conjectures.lean").write_text(
+            "-- note\nimport Conjectures.A\n\ntheorem x : True := trivial\n")
+        for args in (self.modules, ["--group", "0", "2", *self.modules],
+                     ["--covered-by", "2", *self.modules]):
+            with self.assertRaisesRegex(SystemExit, "only imports"):
+                self.replay_with(args)
+
+    def test_root_replay_stays_single_threaded(self):
+        env = {"LEAN_PATH": str(self.build), "GITHUB_ACTIONS": "true"}
+        with patch.dict(os.environ, env), patch.object(replay.subprocess, "run") as checker:
+            checker.return_value.returncode = 7
+            with self.assertRaises(SystemExit) as failure:
+                replay.main(["--lean-dir", str(self.lean), "--root", "Conjectures.A"])
+            self.assertEqual(failure.exception.code, 7)
+            checker.assert_called_once()
+            self.assertEqual(checker.call_args.kwargs["env"]["LEAN_NUM_THREADS"], "1")
+            self.assertEqual(checker.call_args.args[0], replay.checker_command(["Conjectures"]))
 
     def test_missing_object_fails_before_checker(self):
         (self.build / "Conjectures/B.olean").unlink()

@@ -2448,6 +2448,7 @@ import Conjectures.Erdos789SimultaneousCongruences
 import Conjectures.NihoFourValues
 import Conjectures.ShiuHarmonicDenominators
 import Conjectures.LeQiuOrderRatio
+import Conjectures.FreimanSparse
 import Conjectures.Erdos361OddTarget
 import Conjectures.AbreuBrondaniAdjacencyNG
 import Conjectures.PlagneExactOrder
@@ -2671,3 +2672,7 @@ import Conjectures.SearlesFacets
 import Conjectures.GTZSixRowsSharp
 import Conjectures.LocalTransversalAsymptotics.Main
 import Conjectures.RandomCayleyIndependence
+import Conjectures.SzymanskiAlmostAll.Main
+import Conjectures.SylverCoinage16
+import Conjectures.PropertyBCodegreeAsymptotic
+import Conjectures.Green12Spectral

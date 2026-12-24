@@ -1147,7 +1147,7 @@ The Lean module [`GrunbaumEvenDoubleTorus.lean`](../lean/Conjectures/GrunbaumEve
 
 ## Matijasevick’s odd-target conjecture
 
-The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 from the sparse case of Freiman’s lemma, an explicit hypothesis, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-361/FORMALIZATION.md). Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
+The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 using [the proof of the sparse Freiman lemma](../lean/Conjectures/FreimanSparse.lean). The package check includes both modules. See the [formalization scope](../results/erdos-361/FORMALIZATION.md). Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
 
 ## Ackelsberg–Richter’s Freiman theorem for density
 
@@ -1567,7 +1567,7 @@ Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/verify.py`. The che
 
 Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_moment.py` to check the [rooted inequality](../results/green-12-abelian-mobius-ladder/MOMENT.md) on small binary hosts and reproduce the [indicator and weight comparisons](../results/green-12-abelian-mobius-ladder/MOMENT-AUDIT.md).
 
-Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py` for the [quarter-density certificates](../results/green-12-abelian-mobius-ladder/QUARTER-CHECKS.md) and `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py` for the [sparse separation examples](../results/green-12-abelian-mobius-ladder/VARIANCE-CHECKS.md). The general inequality remains open.
+Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py` for the [quarter-density certificates](../results/green-12-abelian-mobius-ladder/QUARTER-CHECKS.md) and `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py` for the [sparse separation examples](../results/green-12-abelian-mobius-ladder/VARIANCE-CHECKS.md). [Lean](../results/green-12-abelian-mobius-ladder/FORMALIZATION.md) proves the spectral theorem and the low-moment bound as part of the `scripts/verify_lean.sh` package gate; the quarter-density theorem and the rooted bound are not formalized. The general inequality remains open.
 
 ## Erdős’s primorial gap problem
 
@@ -1672,7 +1672,7 @@ The Lean module [`Erdos1192QuadraticEnergy.lean`](../lean/Conjectures/Erdos1192Q
 
 ## Szymanski’s hypercube routing conjecture
 
-Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md). The [endpoint-switch note](../results/szymanski-almost-all/ENDPOINT-SWITCH.md) includes the port reconstruction, factorial estimates and exact 2-SAT comparisons. The [residual rematching proof](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) uses Euler circuit insertion and a spanning forest, with no computational premise. Check the forest-component invariant and the adjacent-setting successor exchange; neither has independent review or Lean verification. For the [exchange-distance example](../results/szymanski-almost-all/EXCHANGE-DISTORTION.md), check the four-switch obstruction and the single-bridge Cartesian-product rule. The proof of the unbounded family does not rely on finite search. The [antipodal repair note](../results/szymanski-almost-all/ANTIPODAL-REPAIR.md) checks the local cyclic splice and the tree-cut pattern count in writing, with explicit finite route and coordinate-order checks linked separately. For the [four-start theorem](../results/szymanski-almost-all/FOUR-START.md), run `python3 -I -B results/szymanski-almost-all/check_szymanski_four_start.py`. It derives and checks all 96 compressed cases, reconstructing the unchanged routes and checking the entire directed-arc packing. The lift is a written argument; an extra repeated-column and constant-column replay is supplementary. In the [coset extension](../results/szymanski-almost-all/REPETITION-COSETS.md), verify ownership of each block segment by its baseline start, the subdivision converse for one frozen coset, and independence of compatible prefix patches.
+Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md). The [endpoint-switch note](../results/szymanski-almost-all/ENDPOINT-SWITCH.md) includes the port reconstruction, factorial estimates and exact 2-SAT comparisons. The [residual rematching proof](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) uses Euler circuit insertion and a spanning forest, with no computational premise. Check the forest-component invariant and the adjacent-setting successor exchange; neither has independent review or Lean verification. For the [exchange-distance example](../results/szymanski-almost-all/EXCHANGE-DISTORTION.md), check the four-switch obstruction and the single-bridge Cartesian-product rule. The proof of the unbounded family does not rely on finite search. The [antipodal repair note](../results/szymanski-almost-all/ANTIPODAL-REPAIR.md) checks the local cyclic splice and the tree-cut pattern count in writing, with explicit finite route and coordinate-order checks linked separately. For the [four-start theorem](../results/szymanski-almost-all/FOUR-START.md), run `python3 -I -B results/szymanski-almost-all/check_szymanski_four_start.py`. It derives and checks all 96 compressed cases, reconstructing the unchanged routes and checking the entire directed-arc packing. The lift is a written argument; an extra repeated-column and constant-column replay is supplementary. In the [coset extension](../results/szymanski-almost-all/REPETITION-COSETS.md), verify ownership of each block segment by its baseline start, the subdivision converse for one frozen coset, and independence of compatible prefix patches. [Lean](../results/szymanski-almost-all/FORMALIZATION.md) proves the almost-all routing theorem as part of the `scripts/verify_lean.sh` package gate.
 
 ## Rank and affine obstructions for the Erdős box problem
 
@@ -2021,11 +2021,11 @@ Run `python3 results/bourin-crossed-heinz/verify_common_shift.py` for the exact 
 
 Run `python3 -I -B results/sylver-coinage-16/check_layers.py` for the two tables and the transition bound in the [finite-memory obstruction](../results/sylver-coinage-16/memory.md). This check does not decide the winner.
 
-Run `python3 results/sylver-coinage-16/check_columns.py` with assertions enabled. The [column argument](../results/sylver-coinage-16/columns.md) is general. This [finite check](../results/sylver-coinage-16/audit.md) tests all periodic matchings for 94 small pairs of coprime generators and detects ten feasible pairs. It does not play out the game.
+Run `python3 results/sylver-coinage-16/check_columns.py` with assertions enabled. The [column argument](../results/sylver-coinage-16/columns.md) is general. This [finite check](../results/sylver-coinage-16/audit.md) tests all periodic matchings for 94 small pairs of coprime generators and detects ten feasible pairs. It does not play out the game. [Lean](../results/sylver-coinage-16/FORMALIZATION.md) proves the headline theorems as part of the `scripts/verify_lean.sh` package gate.
 
 ## Erdős–Lovász Property B problem
 
-Run `python3 results/erdos-901-property-b/check_codegrees.py`. It checks the deletion and adaptive exposure argument on an eight-vertex example and compares two exact computations of the rank integral. The [proof](../results/erdos-901-property-b/CODEGREES.md) establishes the asymptotic codegree theorem. [Scope and sources](../results/erdos-901-property-b/AUDIT.md) record the limits of the finite checks.
+Run `python3 results/erdos-901-property-b/check_codegrees.py`. It checks the deletion and adaptive exposure argument on an eight-vertex example and compares two exact computations of the rank integral. The [proof](../results/erdos-901-property-b/CODEGREES.md) establishes the asymptotic codegree theorem. [Scope and sources](../results/erdos-901-property-b/AUDIT.md) record the limits of the finite checks. [Lean](../results/erdos-901-property-b/FORMALIZATION.md) proves the internal codegree theorem as part of the `scripts/verify_lean.sh` package gate; the exact intersection theorems are not formalized.
 
 For the [exact intersection results](../results/erdos-901-property-b/CONTACT-AUDIT.md), the following examples check saturation and sampling probabilities, repeated labels and deletion counts, and the balanced restriction and load estimates.
 
@@ -3719,6 +3719,16 @@ bash scripts/verify_lean.sh
 ```
 
 The script builds each accepted module sequentially, builds the shared root imports, runs `ProofAudit.lean` with warnings treated as errors, and independently rechecks the listed compiled modules with `leanchecker`. The audit covers private declarations as well as public theorems, and rejects project axioms even when unused. Sequential builds keep large finite reductions from competing for memory. [The Lean workflow](../.github/workflows/lean.yml) runs the same audit in CI.
+
+The full CI run uses eight runners for the module builds. Modules that share
+a local import stay together, and each runner builds its group one module at a
+time. It then runs the stock checker on that group, also one module at a time, and
+requires that every module was replayed exactly once. Each group uploads only its project
+build directory. The final job requires all eight groups from the same run and
+stops if any file would overwrite another. It builds the aggregate roots, runs
+the complete audit and checks that the groups contain every accepted module.
+Each stage must pass before the full check can succeed. The aggregate build and audit use a
+12 GiB limit without changing the checked-in Lake configuration.
 
 `scripts/replay_lean.py` checks that the replay list exactly matches the project
 source-import closure. It stages those compiled objects, including their server
