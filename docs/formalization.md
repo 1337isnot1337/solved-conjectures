@@ -42,6 +42,10 @@ The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines a
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../research/deng-tidor-zhao-symmetric-progressions/coloring/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
 
+## Frankl’s graph formulation and sharp conditional path thresholds
+
+[PathWords.lean](../research/frankl-conditional-path-occupancy/PathWords.lean) counts completions and propagates the two finite inequalities. [PathFibres.lean](../research/frankl-conditional-path-occupancy/PathFibres.lean) identifies the count with maximal independent sets in each exterior trace. [PathExamples.lean](../research/frankl-conditional-path-occupancy/PathExamples.lean) gives bipartite witnesses for sharpness.
+
 ## Meyniel’s conjecture and two-turn staging
 
 The [triangular-budget proof](../research/meyniel-guarded-staging/MeynielTriangular.lean) uses greedy deletion, assigns each vertex to a minimum-price stage in its support and rounds only once. The [argument and replay](../research/meyniel-guarded-staging/README.md) give an exact maximum over integral load vectors.
