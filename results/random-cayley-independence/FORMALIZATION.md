@@ -1,17 +1,20 @@
 # Lean formalization
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof with Claude Sonnet 5.6 in [PR #2872](https://github.com/1337isnot1337/solved-conjectures/pull/2872). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/0da278b7a88294f69c19bb9647a4a4bf8c6a6bc6) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51558060805/job/159346264277).
+
 The modules in [`lean/Conjectures/RandomCayleyIndependence/`](../../lean/Conjectures/RandomCayleyIndependence/) (root file [`RandomCayleyIndependence.lean`](../../lean/Conjectures/RandomCayleyIndependence.lean)) formalize the main theorems of this package. They use only Mathlib, with no `sorry`, no custom axioms and no native computation. Each main theorem depends only on `propext`, `Classical.choice` and `Quot.sound`.
 
 **Formalized**
 
-- The forbidden-sums theorem of [FORBIDDEN-SUMS.md](FORBIDDEN-SUMS.md): for every finite abelian group `G` of order `n` and every `1 <= t <= n` there is `T` of size `t` such that `|A| > (n/t) 2^(C E)` implies `T + (A +^ A) = G` (`ForbiddenSums.forbidden_sums_hit`), and every independent set of the sum graph of `T` has size at most `(n/t) 2^(C E)` (`forbidden_sums_independence`). Here `C = 1800000`, `E = L^(2/3) (log_2 (2L))^(1/3)` and `L = log_2 (2n)`. Because of the size of `C`, the bound improves on the trivial one only for astronomically large `n`.
+- The forbidden-sums theorem of [FORBIDDEN-SUMS.md](FORBIDDEN-SUMS.md): for every finite abelian group `G` of order `n` and every `1 <= t <= n` there is `T` of size `t` such that `|A| > (n/t) 2^(C E)` implies `T + (A +^ A) = G` (`ForbiddenSums.forbidden_sums_hit`), and every independent set of the sum graph of `T` has size at most `(n/t) 2^(C E)` (`forbidden_sums_independence`). Here `E = L^(2/3) (log_2 (2L))^(1/3)` and `L = log_2 (2n)`. The Lean statements assert that an absolute constant `C > 0` exists; the proof takes `C = 1800000`. With that value the bound is below the trivial bound `n` only if `log_2 (2n)` exceeds `4 * 10^20`, even for `t = n`.
 - The rectangle theorem of [PROOF.md](PROOF.md) and its corollaries for random entangled graphs, Cayley and Cayley sum graphs, and empty rectangles.
 - The fixed-weights, overlap and polynomial-score estimates of [RESAMPLING.md](RESAMPLING.md). The projection inequality (5) takes the projection identity as a hypothesis.
 
 **Not formalized**
 
 - The application to `f_2(G)`, and the corollary `n - n^(1/2+o(1))` for non-sumsets, which uses the external lower bound of Chae and Lee.
-- The undirected Latin-square graph, the retention consequence, the degree bound attributed to Wein, and the sharpness example "Dependence on degree".
+- The undirected Latin-square graph, the retention consequence, the comparison with Wein's normalization and the resulting bound `k <= p^(-1) log^(O(1)) (2n)`, and the sharpness example "Dependence on degree".
+- Empty rectangles for colourings of bounded local degree (`empty_rectangle` assumes a proper colouring), and selection rules with auxiliary randomness (`overlap_resample` treats deterministic rules).
 
 ## Modules
 
@@ -24,7 +27,7 @@ The modules in [`lean/Conjectures/RandomCayleyIndependence/`](../../lean/Conject
 - `Weights`: `weight_sq_le`, the fixed-weights estimate.
 - `Selections`: `overlap_resample`, `polynomial_scores`, `polynomial_scores_probability`, `selection_low_degree`.
 - `ForbiddenSumsCode`: for `p` prime, a family of `N` vectors in `F_p^d` indexed by a finite type with `|{u : a_u . m = 0}| <= (1/p + eta) N` for every nonzero `m` (`exists_code`), by a counting argument.
-- `ForbiddenSumsDesign`: weak designs, `exists_design`: rows `e_i` of size `l` in a set of size `4 l (log_2 r + 1)` with `sum_{j<i} 2^{|e_i meet e_j|} <= r - 1`.
+- `ForbiddenSumsDesign`: weak designs, `exists_design`: rows `e_i` of size `l` in a set of size `4 l^2 (log_2 r + 1)` with `sum_{j<i} 2^{|e_i meet e_j|} <= r - 1`.
 - `ForbiddenSumsDecode`: `list_decode`, the Johnson-type bound `(|M| + 1) h^2 < 2` for a code with pairwise agreement at most `1/p + eta`, `eta <= h^2/2`.
 - `ForbiddenSumsHybrid`: `hybrid`, the hybrid argument: if at least half the seeds give images of size at most `p^r/2`, some output coordinate is predicted from the previous ones with advantage `1/(4 r p)` over the trivial rate `1/p`.
 - `ForbiddenSumsReconstruct`: seed merging and `reconstruct`, a predictor of advantage `2h` for the design-seeded linear maps forces `|U| h^3 <= 2 p^(r-1)`.
@@ -39,7 +42,7 @@ The forbidden-sums proof follows the written one, with different constants and a
 
 ## Statements
 
-Bits have mean `p` (`Pr p` and `Ex p` are over `γ → Bool` with the product law); `selectedCount col ξ A B` counts edges of `A × B` whose colour is selected, `edgeCount` counts all edges, and `logN α β = log (2 (|α| + |β|))`. In the random-colour theorems types live in any universe; the forbidden-sums theorems are stated for `G : Type`.
+Bits have mean `p` (`Pr p` and `Ex p` are over `γ → Bool` with the product law); `selectedCount col ξ A B` counts edges of `A × B` whose colour is selected, `edgeCount` counts all edges, and `logN α β = log (2 (|α| + |β|))` with the natural logarithm. In the random-colour theorems types live in any universe; the forbidden-sums theorems are stated for `G : Type`.
 
 **Lean excerpt**
 
@@ -67,8 +70,10 @@ theorem rectangle_estimate (col : α → β → Option γ) (hcol : IsProper col)
 ## Differences from the written proofs
 
 - The prediction step uses a half-step constant in the multiplicative weights potential, and the noncommutative Khintchine inequality is proved directly from a trace exchange inequality in place of the matrix Bernstein inequality of Tropp (Mathlib has neither Golden–Thompson nor matrix Bernstein). The first estimate in (4) of RESAMPLING.md is therefore obtained from a Khintchine moment bound plus symmetrisation and a degree moment bound, with explicit constants.
-- All constants are explicit. Polynomial scores are given directly in centred monomials, which avoids the multilinear reduction of the written proof; `selection_low_degree` assumes the orthogonal projection identity instead of defining the projection.
+- All constants are explicit. They are large: `cayley_independence` improves on the trivial bound only for `n` above about `10^18`, and `weightConst` is about `8 * 10^34`. Polynomial scores are given directly in centred monomials, which avoids the multilinear reduction of the written proof; `selection_low_degree` assumes the orthogonal projection identity instead of defining the projection.
 
 ## Credit and duplicate check
 
 The mathematics is from the package in this directory, building on Alon–Pham, the matrix learning methods of Aaronson et al., Conlon–Fox–Pham–Yepremyan, and Wang, Trevisan and Raz–Reingold–Vadhan for the forbidden sums part. No Lean file for this slug was found on `main`, `research` or in open pull requests.
+
+An agent reviewed the statements adversarially against the written proofs; this is not independent human review.

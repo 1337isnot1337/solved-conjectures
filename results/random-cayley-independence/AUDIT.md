@@ -37,4 +37,4 @@ python3 -I -B check_layers.py
 python3 -I -B check_sharing.py
 ```
 
-The first returned 384 verified binomial increments and 2,340 extremal threshold sums. The second returned 17,928 mixed-radix triples, 11,664 translated pairs of lists and 729 additions modulo nine. These tests exercise the finite calculations. The probability bounds, existence of the code and uniform asymptotic estimates are written arguments.
+The first returned 384 verified binomial increments and 2,340 extremal threshold sums. The second returned 17,928 mixed-radix triples, 11,664 translated pairs of lists and 729 additions modulo nine. These tests exercise the finite calculations. The scripts do not test the probability bounds, the existence of the code or the uniform asymptotic estimates. These have written proofs, and the [Lean scope](FORMALIZATION.md) lists which are formalized.

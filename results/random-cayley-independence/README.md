@@ -32,7 +32,7 @@ For a proposed rectangle, the number of times a colour occurs is a quadratic for
 
 The proofs are written arguments. The first check below uses exact rational arithmetic for 384 binomial increments and 2,340 threshold sums, including predictions at both endpoints of the admissible interval. It checks finite examples of two identities used in the proof. No independent review or external refereeing is claimed.
 
-**Lean status:** partial. The forbidden-sums theorem, the random-generator theorems and the resampling estimates are formalized; the consequences that rest on external bounds and some side remarks are not. [Lean scope](FORMALIZATION.md)
+**Lean status:** partial. The forbidden-sums theorem, the random-generator theorems and the resampling estimates are formalized, with inequality (5) conditional on the projection identity. The application to sets that are not sumsets and some side remarks are not. [Lean scope](FORMALIZATION.md)
 
 ```sh
 python3 -I -B check_thinning.py
