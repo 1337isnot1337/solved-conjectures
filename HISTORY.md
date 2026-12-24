@@ -2,7 +2,7 @@
 
 ## 24 December 2026 — Lean proofs for order-three symmetry in quadratic 3-to-1 functions
 
-New Lean modules prove the [projection theorem, the local criterion and part of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), with only the standard axioms. Part of the radical test is not formalized, and both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
+[@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proofs with Claude Sonnet 5.6 in [PR #2881](https://github.com/1337isnot1337/solved-conjectures/pull/2881). The [formalization](results/quadratic-triplicate-functions/FORMALIZATION.md) proves the two-bit projection theorem and the compatible-neighbour criterion. The implication from a good input to a symmetry in the radical test remains a written proof. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
 
 ## 24 December 2026 — Lean proof of the four-vertex routing fact for path-pairable planar graphs
 
