@@ -120,6 +120,10 @@ Lean proves all three original questions, the lower bound from the two largest a
 
 Lean bounds the degree spectrum in every finite linear space, rules out the proposed square-root deficit and proves the same linear bound for real planar point sets. [Lean proof](../lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean) · [Kernel receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-erdos-gyarfas-spectrum-20261126/receipt.json).
 
+## Vizing’s domination conjecture and equality in saturation
+
+[Saturation.lean](../research/vizing-conjecture/Saturation.lean) proves the weighted projection bound and shows why equality forces a nontrivial join when the partner domination number is below its order and every fiber has at least that size. [PackingExample.lean](../research/vizing-conjecture/PackingExample.lean) computes the earlier packing parameter for a clique with a private leaf per vertex.
+
 ## Fiscus–Hurlbert–Myzelev–Pence’s even-grid conjecture
 
 Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 positions and identifies all four winning openings. [Lean proof](../lean/Conjectures/FiscusGridCounterexample.lean) · [Kernel receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-fiscus-ladder-20261126/receipt.json).
