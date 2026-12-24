@@ -1,6 +1,6 @@
 # Audit of the bounds on Cayley graphs
 
-**Author's checks, 11 December 2026.** These are partial results. There has been no independent review, external refereeing or Lean verification. The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The [research commit](https://github.com/1337isnot1337/solved-conjectures/tree/702da91b92c31c90afb404441943be0cf81340c4/research/random-cayley-independence) contains both proofs and the checks. See the [source screen](SOURCES.md) and [tracking discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1378).
+**Author's checks, 11 December 2026.** These are partial results. There has been no independent review or external refereeing. A later [Lean formalization](FORMALIZATION.md) covers the main theorems. The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The [research commit](https://github.com/1337isnot1337/solved-conjectures/tree/702da91b92c31c90afb404441943be0cf81340c4/research/random-cayley-independence) contains both proofs and the checks. See the [source screen](SOURCES.md) and [tracking discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1378).
 
 ## Random colours
 
@@ -20,7 +20,7 @@
 
 ## Independent sets under resampling, 12 December 2026
 
-[Research version](https://github.com/1337isnot1337/solved-conjectures/commit/b8db12a4eb35378e742222b0fb5da04745250a7b) · [Proof](RESAMPLING.md) · [Checks](check_sharing.py). Author checks only, under the same owner exception. No independent review or Lean verification.
+[Research version](https://github.com/1337isnot1337/solved-conjectures/commit/b8db12a4eb35378e742222b0fb5da04745250a7b) · [Proof](RESAMPLING.md) · [Checks](check_sharing.py). Author checks only, under the same owner exception. No independent review; see the [Lean scope](FORMALIZATION.md).
 
 * In the fixed-weight argument the order of the weights is independent of the sampled colours. The rectangle estimate is used on each predetermined block. Its exceptional probability is small enough after multiplying by the square of the block size. The geometric tail is why the final bound does not depend on the number of vertices.
 * For the two samples, conditioning on their common colours leaves the two fresh vectors independent. Each output uses only its own graph. This last condition rules out choosing a maximum independent set in the union and using it twice.
@@ -37,4 +37,4 @@ python3 -I -B check_layers.py
 python3 -I -B check_sharing.py
 ```
 
-The first returned 384 verified binomial increments and 2,340 extremal threshold sums. The second returned 17,928 mixed-radix triples, 11,664 translated pairs of lists and 729 additions modulo nine. These tests exercise the finite calculations. The probability bounds, existence of the code and uniform asymptotic estimates are written arguments.
+The first returned 384 verified binomial increments and 2,340 extremal threshold sums. The second returned 17,928 mixed-radix triples, 11,664 translated pairs of lists and 729 additions modulo nine. These tests exercise the finite calculations. The scripts do not test the probability bounds, the existence of the code or the uniform asymptotic estimates. These have written proofs, and the [Lean scope](FORMALIZATION.md) lists which are formalized.

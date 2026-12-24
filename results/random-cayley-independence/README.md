@@ -1,6 +1,6 @@
 # Sparse random Cayley graphs and forbidden sums
 
-**Partial results, 11 December 2026.** There is no Lean formalization. The [author’s audit](AUDIT.md) records the scope and checks.
+**Partial results, 11 December 2026.** The [author’s audit](AUDIT.md) records the scope and checks.
 
 **Prescribed number of generators.** [The construction](FORBIDDEN-SUMS.md) gives, for every finite abelian group of order $n$ and every $1\le t\le n$, a set of $t$ forbidden sums with independence at most
 
@@ -30,7 +30,9 @@ The [original chromatic number question](https://web.math.princeton.edu/~nalon/P
 
 For a proposed rectangle, the number of times a colour occurs is a quadratic form in a normalized vector. A matrix prediction algorithm describes the large multiplicities using few signed colour indices. Independent thinning of the two vertex sets handles the others. Counting each surviving colour up to twice makes the residual increment quadratic at small multiplicities. This removes a logarithmic loss from summing over the levels and gives relative error with an additive term.
 
-The proofs are written arguments. The first check below uses exact rational arithmetic for 384 binomial increments and 2,340 threshold sums, including predictions at both endpoints of the admissible interval. It checks finite examples of two identities used in the proof. No independent review, Lean verification or external refereeing is claimed.
+The proofs are written arguments. The first check below uses exact rational arithmetic for 384 binomial increments and 2,340 threshold sums, including predictions at both endpoints of the admissible interval. It checks finite examples of two identities used in the proof. No independent review or external refereeing is claimed.
+
+**Lean status:** partial. The forbidden-sums theorem, the random-generator theorems and the resampling estimates are formalized, with inequality (5) conditional on the projection identity. The application to sets that are not sumsets and some side remarks are not. [Lean scope](FORMALIZATION.md)
 
 ```sh
 python3 -I -B check_thinning.py

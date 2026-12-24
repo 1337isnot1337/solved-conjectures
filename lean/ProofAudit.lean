@@ -18012,7 +18012,20 @@ run_cmd do
     `GTZSixRows.attained,
     `LocalTransversalAsymptotics.theorem_two,
     `LocalTransversalAsymptotics.theorem_one_upper,
-    `LocalTransversalAsymptotics.theorem_one_lower]
+    `LocalTransversalAsymptotics.theorem_one_lower,
+    `RandomCayleyIndependence.ForbiddenSums.forbidden_sums_hit,
+    `RandomCayleyIndependence.ForbiddenSums.forbidden_sums_independence,
+    `RandomCayleyIndependence.rectangle_estimate,
+    `RandomCayleyIndependence.rectangle_estimate_degree,
+    `RandomCayleyIndependence.independence_bound,
+    `RandomCayleyIndependence.cayley_independence,
+    `RandomCayleyIndependence.sum_graph_independence,
+    `RandomCayleyIndependence.empty_rectangle,
+    `RandomCayleyIndependence.weight_sq_le,
+    `RandomCayleyIndependence.overlap_resample,
+    `RandomCayleyIndependence.polynomial_scores,
+    `RandomCayleyIndependence.polynomial_scores_probability,
+    `RandomCayleyIndependence.selection_low_degree]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
