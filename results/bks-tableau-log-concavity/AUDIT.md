@@ -36,4 +36,4 @@ I found no prior resolution in the [bounded search recorded at #1700](https://gi
 - [Billey and Swanson](https://arxiv.org/abs/2305.07620) study the broader class of cyclotomic generating functions. Their Conjecture 48 about factors is a different question.
 - The [ordinary involution inversion argument](https://github.com/1337isnot1337/solved-conjectures/blob/ce703150d0bebe3e7908c0067f042cac239682ae/research/dukes-involution-inversions/INVERSION.md) also tilts to test a second difference. Here the quotient of geometric products requires separate estimates at the frequencies near roots of unity. Neither the matching model nor a finite certificate is used.
 
-OpenAI Codex developed the proposed argument for Cinna Davis’s project. Author checks only. No independent mathematical review or Lean verification.
+OpenAI Codex developed the proposed argument for Cinna Davis’s project. Author checks only. No independent mathematical review. The shared Lean package does not cover this result. The [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) is recorded separately.
