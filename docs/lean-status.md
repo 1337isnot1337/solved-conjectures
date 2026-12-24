@@ -2,21 +2,9 @@
 
 Earlier checkpoints are kept on separate pages: [part 1](lean-checkpoints-1.md), [part 2](lean-checkpoints-2.md), [part 3](lean-checkpoints-3.md) and [part 4](lean-checkpoints-4.md).
 
-## Erdős’s planar unit-distance problem
-
-The [moment formula, Gaussian estimate and anchor theorem](../results/erdos-unit-distance-moments/) have independently reviewed written proofs and no Lean formalization. The [example checks](verification.md#erdőss-planar-unit-distance-problem) cover finite algebraic and geometric calculations.
-
-## Binary symmetric channel reliability
-
-The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
-
 ## Trifference and the weighted fourth moment
 
 The [weighted estimate](../results/trifference/) has a [written review](../results/trifference/REVIEW.md) and finite checks. It has a [Lean proof](../results/trifference/FORMALIZATION.md).
-
-## Hadamard conjecture: sparse cut certificates and compression
-
-[Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
 
 ## Friedgut–Kalai Fourier entropy–influence conjecture
 
@@ -34,14 +22,6 @@ The [written proof](../results/sample-compression-votes/PROOF.md) gives sharp bo
 
 The [superlinear construction](../results/koiran-real-tau/LOWER.md) has a [Lean proof](../results/koiran-real-tau/FORMALIZATION.md). The upper bounds, including the [sharp bound for divisibility chains](../results/koiran-real-tau/PROOF.md), are written only. The [exact checks](../results/koiran-real-tau/check.py) cover examples.
 
-## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
-
-[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
-
-## Stanley’s pure O-sequence conjecture
-
-The [half-weight, large-cogirth and flat theorems](../results/stanley-pure-o-sequence/) are written partial results with [finite checks](verification.md#stanleys-pure-o-sequence-conjecture). Their status is recorded in the [written results table](lean-status-written.md).
-
 ## Bencs–Csikvári’s Tutte limit for regular graphs
 
 Lean proves that the [Tutte growth rate](../results/random-cluster-regular/) exists, with bridgeless graphs required on the axis $`x=0`$. The explicit formulas have a written proof and [finite checks](../results/random-cluster-regular/AUDIT.md) only. [Scope](../results/random-cluster-regular/FORMALIZATION.md)
@@ -54,41 +34,9 @@ The [geometric criterion](../results/fpp-limit-shapes/) has a complete [Lean pro
 
 Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems. The [joint free-group extension](../results/feray-nonpower-words/JOINT-CYCLES.md) has a [Lean proof](../results/feray-nonpower-words/JOINT-LEAN.md) for fixed finite families of nonidentity words, including inverses, powers and shared generators.
 
-## Abelian planar difference sets
-
-The [partial theorems](../results/abelian-planar-difference-sets/) are written proofs without Lean verification. The [audit](../results/abelian-planar-difference-sets/AUDIT.md) describes the finite arithmetic checks and the remaining cyclic case.
-
 ## Gyárfás–Sumner for caterpillars
 
 The [caterpillar supplement](../results/gyarfas-sumner-set-defined/combs/README.md) has a written proof, internal review and finite checks. It has no Lean verification. The general conjecture remains open.
-
-## Conforti–Cornuéjols replication in rank three
-
-The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the three sufficient conditions have a written proof only. See the [written status table](lean-status-written.md).
-
-## Tuza’s conjecture: single-spine triangles
-
-[Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
-
-## Mixing profiles from a prescribed vertex of a regular expander
-
-The [profile classification and cover transfer](../results/transitive-expander-cutoff/) have written proofs and an [internal review](../results/transitive-expander-cutoff/AUDIT.md). There is no Lean formalization.
-
-## Ramsey growth, balanced colourings and stability
-
-The [covering and stability theorems](../results/erdos-77-ramsey-limit/) have written proofs and an [internal review](../results/erdos-77-ramsey-limit/audit.md). There is no Lean formalization.
-
-## Shannon capacity and the limits of finite product tests
-
-The [reduction and finite test bounds](../results/shannon-capacity/) have written proofs and an [internal review](../results/shannon-capacity/AUDIT.md). There is no Lean formalization.
-
-## Relay channels, initial slope and exponential converse
-
-The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
-
-## Five-cycle double cover conjectures: exact cubic boundary replacements
-
-[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
 
 ## Markov uniqueness and large prime powers
 
@@ -98,155 +46,21 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-13).
 
-## Rota’s basis conjecture: common-reference exchange distance
-
-[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
-
-## Erdős–Nešetřil conjecture
-
-The [component and extension theorems](../results/erdos-nesetril/) have written proofs. See the [written status table](lean-status-written.md). No Lean verification.
-
 ## Harary’s edge reconstruction conjecture
 
 The [Lean formalization](../results/edge-reconstruction/FORMALIZATION.md) proves the minimum-degree layers and the four-vertex path conditions, including the stripping of isolated vertices. The [spectral conditions](../results/edge-reconstruction/RESOLVENT.md) have written proofs only.
-
-## GNRS conjecture for edge sums
-
-The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finite checks](../results/gnrs-edge-sums/audit.md). Its [status](lean-status-written.md) is not formalized.
-
-## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
-
-[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
-
-## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
-
-[Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
-
-## Square-lattice hard-core model
-
-The [two tests for a return to uniqueness](../results/hard-core-square/) have written proofs and finite checks. The [written status table](lean-status-written.md) records the scope. There is no Lean verification.
-
-## Periodic De Gregorio regularity
-
-The [necessary conditions for blowup](../results/de-gregorio-circle/) have written proofs only. The [written status table](lean-status-written.md) records the remaining global question.
-
-## Local stability of the Gaussian tetrahedron
-
-[Written four-cell theorem](../results/standard-simplex/). The proof has no Lean verification or external review. The [written-results table](lean-status-written.md) records its local scope.
-
-## Frankl’s conjecture: conditional occupancy along induced paths
-
-[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
-
-## Stanley’s tree-isomorphism conjecture: joint core reconstruction
-
-[Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
-
-## Ryser’s Latin square conjecture
-
-The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
-
-## Erdős Matching Conjecture: matroid basis families
-
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification.
-
-## Alon–Tarsi conjecture: fixed autotopism strata
-
-[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
-
-## Kelly–Ulam reconstruction conjecture: non-main spectral width
-
-[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
-
-## Linear arboricity conjecture: anchored independent blow-ups
-
-[Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
-
-## Berge’s strong path-partition conjecture: directed cographs
-
-[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
-
-## Linial’s path-partition conjecture: joins and substitutions
-
-[Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
-
-## Gallai’s path decomposition conjecture: signed endpoint absorption
-
-[Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
-
-## Loebl–Komlós–Sós conjecture: high-degree cores
-
-[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
-
-## Gallai’s path decomposition conjecture: uniform independent blow-ups
-
-[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
-
-## Erdős–Lovász Property B problem
-
-The [internal codegree and exact intersection theorems](../results/erdos-901-property-b/) have written proofs and small exact checks. The [supplementary audit](../results/erdos-901-property-b/CONTACT-AUDIT.md) includes a colorable example. There is no Lean verification.
 
 ## Erdős similarity for two summands
 
 The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay of one summand. The [exact checks](../results/erdos-120-similarity/check_sumsets.py) illustrate the argument. It has a [Lean proof](../results/erdos-120-similarity/FORMALIZATION.md) and no independent review. Erdős 120 remains open.
 
-## Online bipartite matching in random vertex order
-
-The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. A second AI worker reviewed the argument. No Lean verification.
-
 ## Erdős–Turán additive basis conjecture
 
 The [numeral-language and prescribed-subset results](../results/erdos-turan-additive-basis/) have written proofs. The example checks cover grammar substitutions and read-once paths. The [Lean proof](../results/erdos-turan-additive-basis/FORMALIZATION.md) covers reflected patterns.
 
-## Strict illumination from a nearly cubical projection
-
-[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). The projection theorem and its qualitative stability corollary are written proofs. No external review or Lean formalization. The unrestricted conjecture remains open.
-
-## Illumination conjecture: mixed smooth products
-
-[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). No Lean formalization or independent review. Restricted product result only.
-
-[Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). No Lean formalization or independent review.
-
-## Gyárfás–Lehel tree packing conjecture: nested-label recognition
-
-[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). No Lean formalization or independent review. Structural result only.
-
-[Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). No Lean formalization or independent review.
-
-## Woodall’s conjecture: balanced single-sink interfaces
-
-[Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). No Lean formalization or independent review. Exact structural reduction; the unrestricted conjecture remains open.
-
-## Cereceda’s conjecture: weighted recoloring fibers
-
-[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). No Lean formalization or independent review. Unrestricted Cereceda remains open.
-
-[Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). No Lean formalization or independent review.
-
-## Vizing’s domination conjecture: representative-cross projections
-
-[Written proof and audit](../results/vizing-representative-projections/PROOF.md). No Lean formalization or independent review. Exact restricted theorem, not an unrestricted resolution.
-
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-15).
-
-## Self-avoiding walks on the square lattice
-
-The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7718594878) reviewed the proof and corrected the long-piece estimate. No Lean formalization or external review. The exact connective constant remains open.
-
-## List Edge-Coloring (method barrier)
-
-[Written proof and audit](../results/list-edge-coloring/PROOF.md); no Lean formalization. The [absorbing-bands theorem](../results/list-edge-coloring/ABSORBING-BANDS.md) and [prefix-slack theorem](../results/list-edge-coloring/PREFIX-SLACK.md) are written only as well. The full conjecture remains open.
-
-## Hajós cycle decomposition (partial theorem)
-
-[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md); no Lean formalization. The full conjecture remains open.
-
-## Tuza's shared-edge interface criterion (partial theorem)
-
-[Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
 
 ## Bressoud–Goulden’s unimodality conjecture
 
