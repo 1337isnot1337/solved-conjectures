@@ -1,7 +1,7 @@
 import Std
 
 /-!
-# Checking the score-46 extension prices
+# Local price bounds and enumeration of stars avoiding score 45
 
 Each bit of a natural number represents one assignment of old single colours
 or blanks to the six new edges. The theorem statements evaluate these finite
@@ -88,30 +88,36 @@ def ends (r : Row) (all : Nat) (cs : List Column) : List Column :=
 
 def twoOrMore (x : Nat) : Bool := x &&& (x - 1) != 0
 
-def hard (ds : List Column) (h : Counts) (a : Nat) : Nat :=
+def hard (at45 : Bool) (ds : List Column) (h : Counts) (a : Nat) : Nat :=
   let b := 126 ^^^ a
   let blocked := ds.foldl (fun m c => m ||| selectBits c
     (fun e => e == a + 1 || e == b + 1)) 0
   let j := tally (ds.map fun c => selectBits c fun e =>
     e &&& 1 == 0 && twoOrMore (e &&& a) && twoOrMore (e &&& b))
-  -- h + 3j ≥ 11, with at most six rooted doubles.
-  blocked ||| j.four ||| (j.three &&& h.two) ||| (j.two &&& h.five)
+  -- A legal split misses the target at h + 3j ≥ 10 or ≥ 11, respectively.
+  if at45 then blocked ||| j.four ||| (j.three &&& h.one) ||| (j.two &&& h.four)
+  else blocked ||| j.four ||| (j.three &&& h.two) ||| (j.two &&& h.five)
 
-def noViolation (r : Row) (blanks : Option Nat) : Bool :=
-  let all := ones (vertices.foldl (fun t i => t * (choices r i).length) 1)
-  let cs := columns r all
+def lengthOf (r : Row) := vertices.foldl (fun t i => t * (choices r i).length) 1
+
+def unresolved (r : Row) (at45 : Bool) (all : Nat) (cs : List Column) (wanted : Nat) : Nat :=
   let repeated := edges.foldl (fun m e =>
     m ||| (tally (cs.map fun c => selectBits c (· == e))).two) 0
   let ds := ends r all cs
   let h := tally (ds.map fun c => selectBits c fun e => e &&& 1 != 0)
+  let candidates := wanted &&& (all ^^^ repeated)
+  [14, 22, 26, 28, 38, 42, 44, 50, 52, 56].foldl
+    (fun m a => m &&& hard at45 ds h a) candidates
+
+def noViolation (r : Row) (blanks : Option Nat) : Bool :=
+  let all := ones (lengthOf r)
+  let cs := columns r all
   let wanted := match blanks with
     | none => underpriced r all cs
     | some n =>
       let b := tally (cs.map (selectBits · (· == 0)))
       if n == 0 then all ^^^ b.one else b.one ^^^ b.two
-  let candidates := wanted &&& (all ^^^ repeated)
-  [14, 22, 26, 28, 38, 42, 44, 50, 52, 56].foldl
-    (fun m a => m &&& hard ds h a) candidates == 0
+  unresolved r false all cs wanted == 0
 
 def check (r : Row) : Bool :=
   r.target > 0 && r.target ≤ 5 &&
@@ -202,5 +208,74 @@ def rows : List Row :=
   [row1, row2, row3, row4, row5, row6, row7, row8, row9, row10, row11]
 
 theorem covers : rows.foldl (fun m r => m ||| orbit r) 0 = allPatterns := by decide +kernel
+
+-- With one old double, use the 45 target and charge for at most one
+-- unused colour. Every underpriced valid extension must attain the target.
+def singleCheck (r : Row) : Bool :=
+  let all := ones (lengthOf r)
+  let cs := columns r all
+  let b := tally (cs.map (selectBits · (· == 0)))
+  let t := tally (r.fees.flatMap fun (i, e, w) => List.replicate w (lookup cs i e))
+  let cheap := ((all ^^^ b.one) &&& below all t (r.target - r.unused)) |||
+    ((b.one ^^^ b.two) &&& below all t r.target)
+  4 * r.unused + (r.fees.map (·.2.2)).sum < 7 * r.target &&
+    r.target > 0 && r.target ≤ 5 &&
+    r.fees.all (fun (i, e, _) => i < 6 && e != 0 && (choices r (vertices[i]?.getD 0)).contains e) &&
+    unresolved r true all cs cheap == 0
+
+theorem rainbow45 :
+    let r : Row := ⟨(0, 0), (0, 0), 1, 0, []⟩
+    let all := ones (lengthOf r)
+    let cs := columns r all
+    let blanks := (tally (cs.map (selectBits · (· == 0)))).one
+    unresolved r true all cs (all ^^^ blanks) = 0 := by decide +kernel
+
+theorem root45 : singleCheck
+    ⟨(3, 12), (0, 0), 1, 1, [(1, 9, 1), (3, 48, 1)]⟩ = true := by decide +kernel
+
+theorem ordinary45 : singleCheck
+    ⟨(6, 24), (0, 0), 3, 1,
+     [(0, 34, 1), (0, 36, 1), (0, 40, 1), (0, 48, 1),
+      (1, 12, 1), (1, 20, 1), (2, 10, 1), (2, 18, 1),
+      (3, 18, 1), (3, 20, 1), (4, 10, 1), (4, 12, 1),
+      (5, 3, 1), (5, 5, 1), (5, 9, 1), (5, 17, 1)]⟩ = true := by decide +kernel
+
+-- Sum bits in 32-bit blocks by successively adding adjacent fields.
+-- Reduction modulo 2^32 - 1 then adds the blocks. The total number
+-- of possible assignments is at most 11^6, below that modulus.
+def population (n bits : Nat) : Nat :=
+  let pad := ones (((n + 31) / 32) * 32)
+  let total := [1, 2, 4, 8, 16].foldl (fun x s =>
+    let mask := pad / ((1 <<< s) + 1)
+    (x &&& mask) + ((x >>> s) &&& mask)) bits
+  total % ones 32
+
+def starCount (r : Row) : Nat :=
+  let n := lengthOf r
+  let all := ones n
+  let cs := columns r all
+  let b := tally (cs.map (selectBits · (· == 0)))
+  let bad := unresolved r true all cs (all ^^^ b.three)
+  -- One or two blanks can be filled in two ways. No blank gives one way.
+  population n bad + population n (bad &&& b.one)
+
+theorem stars1 : starCount row1 = 2098 := by decide +kernel
+theorem stars2 : starCount row2 = 3113 := by decide +kernel
+theorem stars3 : starCount row3 = 3429 := by decide +kernel
+theorem stars4 : starCount row4 = 2826 := by decide +kernel
+theorem stars5 : starCount row5 = 4460 := by decide +kernel
+theorem stars6 : starCount row6 = 2462 := by decide +kernel
+theorem stars7 : starCount row7 = 3854 := by decide +kernel
+theorem stars8 : starCount row8 = 2751 := by decide +kernel
+theorem stars9 : starCount row9 = 1850 := by decide +kernel
+theorem stars10 : starCount row10 = 820 := by decide +kernel
+theorem stars11 : starCount row11 = 4452 := by decide +kernel
+
+-- The two rows with no old double meeting the root pay for
+-- at most four high extensions, improving the multiplicity bound.
+theorem ordinaryBudgets :
+    [row10, row11].all (fun r =>
+      8 * r.unused + (r.fees.map (·.2.2)).sum < 5 * r.target) = true := by
+  decide +kernel
 
 end WildExtensions

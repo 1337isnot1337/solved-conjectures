@@ -12,7 +12,7 @@ The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of
 
 [Best split scores](start-cuts.md) use the pairs missed by doubles to score all ten cuts. At any fixed root at least 108 six-sets admit a score at most 48, and at least 904 admit a score at most 49.
 
-[Extending five-sets](extensions.md) gives at least five six-sets with a legal split of score at most 46 at every prescribed root. A score of at most 39 suffices for completion.
+[Exchanging a core vertex](exchanges.md) guarantees a legal split of score at most 45 at every prescribed root. At least [six distinct six-sets reach 46 or better](extensions.md). The [completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) give ten wild edges for several edge patterns at scores 40, 41 and 42. A score of at most 39 always suffices for completion, so the general order-15 case remains open.
 
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.
 

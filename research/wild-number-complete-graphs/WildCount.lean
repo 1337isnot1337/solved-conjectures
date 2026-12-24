@@ -4,7 +4,7 @@ import Mathlib.Data.Finset.Card
 import Mathlib.Tactic.Linarith
 
 /-!
-# From local prices and path costs to five starts
+# From local prices and path costs to six starts
 
 The finite incidence hypotheses are explicit. The interpretation of a path, a slot and
 an extension in a one-factorization is the written part of the argument.
@@ -15,13 +15,13 @@ open Finset
 
 /-- Across the high-scoring extensions, the total charge on each slot is at most
 its capacity. This includes the two absent colours as one pooled slot. -/
-theorem atMostFive {Y J : Type} (high : Finset Y) (slots : Finset J)
-    (charge : Y → J → ℕ) (cap : J → ℕ) (t : ℕ)
+theorem chargeBound {Y J : Type} (high : Finset Y) (slots : Finset J)
+    (charge : Y → J → ℕ) (cap : J → ℕ) (t n : ℕ)
     (cost : ∀ y ∈ high, t ≤ ∑ j ∈ slots, charge y j)
     (capacity : ∀ j ∈ slots, (∑ y ∈ high, charge y j) ≤ cap j)
-    (budget : (∑ j ∈ slots, cap j) < 6 * t) :
-    high.card ≤ 5 := by
-  have h : high.card * t < 6 * t := calc
+    (budget : (∑ j ∈ slots, cap j) < (n + 1) * t) :
+    high.card ≤ n := by
+  have h : high.card * t < (n + 1) * t := calc
     _ = ∑ _ ∈ high, t := by simp
     _ ≤ ∑ y ∈ high, ∑ j ∈ slots, charge y j := sum_le_sum cost
     _ = ∑ j ∈ slots, ∑ y ∈ high, charge y j := sum_comm
@@ -38,8 +38,8 @@ theorem incidences {P X : Type} [DecidableEq X]
     (maps : ∀ p ∈ paths, core p ∈ cores)
     (fibres : ∀ x ∈ cores, (paths.filter fun p => core p = x).card = 1200)
     (centred : ∑ p ∈ paths, cost p = 0)
-    (bound : ∀ p ∈ paths, 80777 ≤ cost p + 10000000 * w (core p)) :
-    25 ≤ ∑ x ∈ cores, w x := by
+    (bound : ∀ p ∈ paths, 83978 ≤ cost p + 10000000 * w (core p)) :
+    26 ≤ ∑ x ∈ cores, w x := by
   have hw : (∑ p ∈ paths, w (core p)) = 1200 * ∑ x ∈ cores, w x := by
     rw [← sum_fiberwise_of_maps_to maps, mul_sum]
     refine sum_congr rfl fun x hx => ?_
@@ -52,30 +52,85 @@ theorem incidences {P X : Type} [DecidableEq X]
   norm_num at h
   omega
 
-/-- Different extensions can yield the same six-set. Bound this multiplicity
-before counting the six-sets. -/
-theorem fiveStarts {X Y : Type} [DecidableEq Y]
-    (cores : Finset X) (starts : Finset Y) (extensions : X → Finset Y) (w : X → ℤ)
-    (mass : 25 ≤ ∑ x ∈ cores, w x)
-    (enough : ∀ x ∈ cores, w x ≤ ((extensions x).card : ℤ))
+/-- If all six deletions have at most two doubles then each has exactly two.
+Here t counts doubles before deletion and h counts those meeting the root. -/
+theorem tight {X : Type} (D : Finset X) (d : X → ℕ) (h t : ℕ)
+    (card : D.card = 6) (many : 6 ≤ t) (small : ∀ x ∈ D, d x ≤ 2)
+    (hits : ∑ x ∈ D, d x = 2*t + h) :
+    h = 0 ∧ t = 6 ∧ ∀ x ∈ D, d x = 2 := by
+  have upper := sum_le_sum small
+  simp [card] at upper
+  refine ⟨by omega, by omega, ?_⟩
+  intro x hx
+  by_contra ne
+  have lt : ∑ y ∈ D, d y < ∑ _ ∈ D, (2 : ℕ) :=
+    sum_lt_sum small ⟨x, hx, lt_of_le_of_ne (small x hx) ne⟩
+  simp [card] at lt
+  omega
+
+/-- An ordinary two-double core can pay one unit per extension. All
+other contributing cores pay two. If six cores contribute to a start,
+the preceding lemma puts all six in the first class. -/
+theorem sixStarts {X Y : Type} [DecidableEq Y]
+    (cores : Finset X) (starts : Finset Y) (extensions : X → Finset Y)
+    (w fee : X → ℤ)
+    (mass : 26 ≤ ∑ x ∈ cores, w x)
+    (enough : ∀ x ∈ cores, 2 * w x ≤ (extensions x).card * fee x)
     (maps : ∀ x ∈ cores, extensions x ⊆ starts)
-    (mult : ∀ y ∈ starts, (cores.filter fun x => y ∈ extensions x).card ≤ 6) :
-    5 ≤ starts.card := by
-  have h : (∑ x ∈ cores, w x) ≤ (starts.card : ℤ) * 6 := calc
-    _ ≤ ∑ x ∈ cores, ((extensions x).card : ℤ) := sum_le_sum enough
-    _ = ∑ x ∈ cores, ∑ y ∈ starts, if y ∈ extensions x then (1 : ℤ) else 0 := by
+    (maxFee : ∀ x ∈ cores, fee x ≤ 2)
+    (mult : ∀ y ∈ starts, (cores.filter fun x => y ∈ extensions x).card ≤ 6)
+    (full : ∀ y ∈ starts, (cores.filter fun x => y ∈ extensions x).card = 6 →
+      ∀ x ∈ cores, y ∈ extensions x → fee x = 1) :
+    6 ≤ starts.card := by
+  have bound (y : Y) (hy : y ∈ starts) :
+      ∑ x ∈ cores, (if y ∈ extensions x then fee x else 0) ≤ 10 := by
+    rw [← sum_filter]
+    by_cases he : (cores.filter fun x => y ∈ extensions x).card = 6
+    · have h : ∀ x ∈ cores.filter (fun x => y ∈ extensions x), fee x = 1 :=
+        fun x hx => full y hy he x (mem_filter.mp hx).1 (mem_filter.mp hx).2
+      rw [sum_congr rfl h]
+      simp [he]
+    · have h : ∀ x ∈ cores.filter (fun x => y ∈ extensions x), fee x ≤ 2 :=
+        fun x hx => maxFee x (mem_filter.mp hx).1
+      refine (sum_le_sum h).trans ?_
+      have := mult y hy
+      simp
+      omega
+  have h : 2 * (∑ x ∈ cores, w x) ≤ (starts.card : ℤ) * 10 := calc
+    _ = ∑ x ∈ cores, 2 * w x := mul_sum _ _ _
+    _ ≤ ∑ x ∈ cores, (extensions x).card * fee x := sum_le_sum enough
+    _ = ∑ x ∈ cores, ∑ y ∈ starts, if y ∈ extensions x then fee x else 0 := by
       refine sum_congr rfl fun x hx => ?_
       have he : starts.filter (· ∈ extensions x) = extensions x := by
         ext y
         exact mem_filter.trans ⟨fun h => h.2, fun h => ⟨maps x hx h, h⟩⟩
       rw [← sum_filter, he]
       simp
-    _ = ∑ y ∈ starts, ∑ x ∈ cores, if y ∈ extensions x then (1 : ℤ) else 0 := sum_comm
-    _ ≤ ∑ _ ∈ starts, (6 : ℤ) := by
-      refine sum_le_sum fun y hy => ?_
-      rw [← sum_filter]
-      simpa using (show ((cores.filter fun x => y ∈ extensions x).card : ℤ) ≤ 6 by
-        exact_mod_cast mult y hy)
+    _ = ∑ y ∈ starts, ∑ x ∈ cores, if y ∈ extensions x then fee x else 0 := sum_comm
+    _ ≤ ∑ _ ∈ starts, (10 : ℤ) := sum_le_sum bound
     _ = _ := by simp
   omega
+
+/-- Any choice of six exterior vertices includes at least two of the
+six mates in a colour absent from the core. -/
+theorem twoUses {X : Type} [DecidableEq X] (outside stars mates : Finset X)
+    (n : outside.card = 10) (a : stars ⊆ outside) (b : mates ⊆ outside)
+    (s : stars.card = 6) (m : mates.card = 6) :
+    2 ≤ (stars ∩ mates).card := by
+  have h := card_le_card (union_subset a b)
+  have eq := card_union_add_card_inter stars mates
+  omega
+
+/-- The forced-edge rejection used by the pair search. A proper
+colouring at the common endpoint gives an injective colour function. -/
+theorem noRepeatedForced {V C : Type} (domain : V → Finset C)
+    (colour : V → C) (inj : Function.Injective colour)
+    (allowed : ∀ v, colour v ∈ domain v) {x y : V} (ne : x ≠ y) (c : C)
+    (hx : domain x = {c}) (hy : domain y = {c}) : False := by
+  have left := allowed x
+  have right := allowed y
+  rw [hx, mem_singleton] at left
+  rw [hy, mem_singleton] at right
+  exact ne (inj (left.trans right.symm))
+
 end WildCount

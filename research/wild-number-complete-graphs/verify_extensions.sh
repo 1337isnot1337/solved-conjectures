@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run with lake env from lean/. Build only the three research modules.
+# Run with lake env from lean/. Build only the four research modules.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 work=$(mktemp -d)
@@ -8,7 +8,7 @@ cd "$work"
 export LEAN_PATH="$work:$LEAN_PATH"
 export LEAN_NUM_THREADS=1
 
-modules=(WildExtensions WildGrowth WildCount)
+modules=(WildExtensions WildGrowth WildCount WildCuts)
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
     lean -s64000 -j1 -M4300 -DwarningAsError=true -o "$module.olean" "$module.lean"
@@ -20,6 +20,6 @@ for module in "${modules[@]}"; do
     awk -v m="$module" '/^theorem / { print "#print axioms " m "." $2 }' "$module.lean" >> Audit.lean
 done
 lean -j1 -DwarningAsError=true Audit.lean | tee audit.txt
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 32
-test "$(grep -Ec "depends on axioms: \\[propext(, Classical.choice, Quot.sound)?\\]$" audit.txt)" -eq 32
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 55
+test "$(grep -Ec "does not depend on any axioms$|depends on axioms: \\[propext(, Classical.choice, Quot.sound)?\\]$" audit.txt)" -eq 55
 leanchecker -v "${modules[@]}"
