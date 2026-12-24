@@ -1,10 +1,10 @@
 # Multicolor Steiner triple system sail problem
 
-**Lean status:** partial. The deterministic independence-number bound for a sail-free coloring of a linear triple system holds for each positive number of colors. The random-system density theorem and packing results remain written. [Lean source](../../lean/Conjectures/MulticolorSteinerSails.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#multicolorsteinersails)
+**Lean status:** partial. The deterministic independence-number bound for a sail-free coloring of a linear triple system holds for each positive number of colors. The shared package does not cover the random-system density theorem or the packing results. [Lean source](../../lean/Conjectures/MulticolorSteinerSails.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#multicolorsteinersails)
 
 For every fixed number of colors, almost every Steiner triple system has a positive density of monochromatic sails in every vertex subset of fixed positive density, simultaneously for all block colorings.
 
-**External Lean proof.** [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeMulticolorSteinerSails/linear_threshold.lean#L418) covers the deterministic upper bound. The random-system statement and the 45-color construction remain separate. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
+**External Lean proof.** [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeMulticolorSteinerSails/linear_threshold.lean#L418) covers the deterministic upper bound. A [second external Lean proof](#external-lean-proof-of-the-mission-goal) covers the random-system statement. Neither covers the 45-color construction. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 A deterministic bound also gives nearly spanning disjoint sail packings in systems with a sufficiently small independence number. The arbitrary-host multicolor question remains open. The previously settled two-color question has a [separate proof](../steiner-triple-system-sail/PROOF.md). [Granath, Gyárfás, Hardee, Watson and Wu](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf)
 
@@ -26,3 +26,7 @@ An opposite conclusion holds for systems with a common group labeling in which t
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/852) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/multicolor-steiner-sail).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and the specific source you use, such as the [random-host proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multicolor-steiner-sail/random-systems.md) or the [45-color construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multicolor-steiner-sail/mixed-fields.md).
+
+## External Lean proof of the mission goal
+
+[All colorings and all dense vertex subsets simultaneously](../../integrations/prove2me/missions/multicolor-steiner-sail/goal.lean) · [Lean proof](../../integrations/mission-proofs/random_steiner_density.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers the random-system theorem: for every fixed number of colors and every fixed density, almost every labeled Steiner triple system has a positive density of monochromatic sails in every vertex subset of at least that density, simultaneously for all block colorings. The packing results and the arbitrary-host multicolor question are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -1,6 +1,6 @@
 # Independent mathematical and arithmetic review of the connected-complement extension
 
-27 November 2026 UTC. The WadeDavis research session used separate proof-development and review agents. The review covers the exact minimum and equality family for all connected complementary pairs, strengthening the authors' diameter-three conjecture. The [theorem](CONNECTED-EXTENSION.md) and [diameter-two lemma](DIAMETER-TWO-GAP.md) state their respective hypotheses. This is a computer-assisted internal review. Lean formalization and external peer review are outstanding.
+27 November 2026 UTC. The WadeDavis research session used separate proof-development and review agents. The review covers the exact minimum and equality family for all connected complementary pairs, strengthening the authors' diameter-three conjecture. The [theorem](CONNECTED-EXTENSION.md) and [diameter-two lemma](DIAMETER-TWO-GAP.md) state their respective hypotheses. This is a computer-assisted internal review. External peer review is outstanding. The shared Lean package does not cover this result. The [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) is recorded separately.
 
 ## Structural coverage and spectral bounds
 

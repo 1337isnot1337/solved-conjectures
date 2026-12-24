@@ -71,6 +71,13 @@ MISSIONS = [
     "malek-subpermanent/goal",
     "steinerberger-small-average-eigenfunction-norms/goal",
     "steinerberger-hyperbolic-geodesic-nonattainment/goal",
+    "barrett-evans-hall-kempton-dandelion/goal",
+    "mobile-general-position-complexity/goal",
+    "merlini-sala-sala/goal",
+    "wang-yang/goal",
+    "multicolor-steiner-sail/goal",
+    "bks-tableau-log-concavity/goal",
+    "bks-tableau-local-limit/goal",
 ]
 
 
