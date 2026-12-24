@@ -17957,7 +17957,15 @@ run_cmd do
     `JeffriesDiceTournaments.Ties.hardStep,
     `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
     `GrekosTypicalOrder.S_three_eq_five,
-    `GrekosTypicalOrder.gapLabelsStatement]
+    `GrekosTypicalOrder.gapLabelsStatement,
+    `Searles.flippable_count,
+    `Searles.flip_representable,
+    `Searles.closure_region,
+    `Searles.setOf_isFacet,
+    `Searles.chamber_facet_count,
+    `Searles.many_facets,
+    `Searles.finrank_chamber,
+    `Searles.searles_prediction_false]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

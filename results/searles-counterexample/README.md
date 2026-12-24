@@ -2,7 +2,7 @@
 
 [Proof](PROOF.md) · [Witness table](witnesses.csv) · [Source and review](PUBLICATION-REVIEW.md) · [Original contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1312)
 
-**Lean status:** partial. The eight-atom certificate has 35 distinct flippable pairs, exceeding Fibonacci number 34. Each flip has a positive representation and a checked wall witness. The geometric identification with simplex facets remains written. [Lean source](../../lean/Conjectures/SearlesCertificate.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#searlescertificate)
+**Lean status:** full. Lean proves that the order has exactly 35 flippable pairs, all 35 flips representable, and a chamber with exactly 35 facets. [Lean source](../../lean/Conjectures/SearlesFacets.lean) · [Scope](FORMALIZATION.md) · [Certificate record and credit](../../docs/verification/shared-lean-20261218.md#searlescertificate)
 
 **Counterexample by [@farilyaz](https://github.com/farilyaz).**
 The eight positive weights

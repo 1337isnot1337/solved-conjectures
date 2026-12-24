@@ -705,9 +705,9 @@ python3 scripts/verify_lean_target.py --root Conjectures.HartRowleyOdd --out "$o
 
 ## SearlesCertificate
 
-**[Searles’ Fibonacci conjecture](../../results/searles-counterexample/) · Partial** · [Source](../../lean/Conjectures/SearlesCertificate.lean) · [Record #1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312)
+**[Searles’ Fibonacci conjecture](../../results/searles-counterexample/) · Complete** · [Source](../../lean/Conjectures/SearlesCertificate.lean) · [Record #1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312)
 
-The eight-atom certificate has 35 distinct flippable pairs, exceeding Fibonacci number 34. Each flip has a positive representation and a checked wall witness. The geometric identification with simplex facets remains written.
+The eight-atom certificate has 35 distinct flippable pairs, exceeding Fibonacci number 34. Each flip has a positive representation and a checked wall witness. The identification with simplex facets was later proved in [`SearlesFacets`](../../lean/Conjectures/SearlesFacets.lean); see the [scope](../../results/searles-counterexample/FORMALIZATION.md).
 
 The [original Lean proof and certificate by @farilyaz](https://github.com/farilyaz/MathProofs/blob/61082fc8258430363ce9f41dd2bdd6e5c6b07da9/conjectures/searles-counterexample/SearlesCertificate.lean) use eight-bit subset masks. All 35 rows match the [published integers](../../results/searles-counterexample/witnesses.csv). The additional finite-set argument checks distinctness and the Fibonacci comparison.
 

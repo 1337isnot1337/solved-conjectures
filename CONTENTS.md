@@ -470,7 +470,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Finding | Lean | Evidence |
 | :--- | :--- | :---: | :--- |
-| [Searles’ Fibonacci conjecture](results/searles-counterexample/) | An eight-atom order has 35 flippable pairs and 35 chamber facets, exceeding the predicted 34 for both maxima. [@farilyaz](https://github.com/farilyaz) supplied the proof and integer certificate. | Partial | [Proof](results/searles-counterexample/PROOF.md) · [Review](results/searles-counterexample/PUBLICATION-REVIEW.md) · [Flip check](results/searles-counterexample/verify.py) · [Wall check](results/searles-counterexample/check_walls.py) · [Lean scope](docs/verification/shared-lean-20261218.md#searlescertificate) |
+| [Searles’ Fibonacci conjecture](results/searles-counterexample/) | An eight-atom order has 35 flippable pairs and 35 chamber facets, exceeding the predicted 34 for both maxima. [@farilyaz](https://github.com/farilyaz) supplied the proof and integer certificate. | Complete | [Proof](results/searles-counterexample/PROOF.md) · [Review](results/searles-counterexample/PUBLICATION-REVIEW.md) · [Flip check](results/searles-counterexample/verify.py) · [Wall check](results/searles-counterexample/check_walls.py) · [Certificate record](docs/verification/shared-lean-20261218.md#searlescertificate) · [Lean scope](results/searles-counterexample/FORMALIZATION.md) |
 
 ## Ehrhart theory of graph edge polytopes
 
