@@ -18010,7 +18010,10 @@ run_cmd do
     `Searles.searles_prediction_false,
     `GTZSixRows.exists_good_rows,
     `GTZSixRows.exists_better_rows,
-    `GTZSixRows.attained]
+    `GTZSixRows.attained,
+    `LocalTransversalAsymptotics.theorem_two,
+    `LocalTransversalAsymptotics.theorem_one_upper,
+    `LocalTransversalAsymptotics.theorem_one_lower]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
