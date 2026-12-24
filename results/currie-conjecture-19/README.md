@@ -48,4 +48,4 @@ Optional checks, not run by CI: [`review/`](review) contains the standard-librar
 
 ## External Lean proof of the mission goal
 
-[Exact complexity and unattained exponent for every listed morphism](../../integrations/prove2me/missions/currie-conjecture-19/goal.lean) · [Lean proof](../../integrations/mission-proofs/all_source_images.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Exact complexity and unattained exponent for every listed morphism](../../integrations/prove2me/missions/currie-conjecture-19/goal.lean) · [Lean proof](../../integrations/mission-proofs/all_source_images.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers all twenty words of the journal and arXiv versions, including the exact value of the critical exponent. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

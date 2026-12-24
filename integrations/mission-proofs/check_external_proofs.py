@@ -85,7 +85,8 @@ def main():
             # Re-elaborate the original goal outside the proof file. Check the
             # exported constant directly, including every implicit parameter.
             header, statement = goal.split(f"theorem {theorem} ", 1)
-            binders, conclusion = statement.split(":\n", 1)
+            # The statement's colon ends a line, or stands on a one-line statement.
+            binders, conclusion = re.split(r":\n|^: |(?<=\)) : ", statement, maxsplit=1)
             body = conclusion.rstrip().removesuffix(":= by sorry")
             target = f"∀ {binders.strip()},\n{body}" if binders.strip() else body
             # A dotted declaration elaborates inside its namespace (e.g. Vector).

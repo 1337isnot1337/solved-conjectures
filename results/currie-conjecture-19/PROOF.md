@@ -1,6 +1,6 @@
 # Conjecture 19 of Currie (EJC 33(3) #P3.31): complexity 2n+1 and critical exponent mu for the listed morphic images
 
-Status: **proved** -- text proof, computer-assisted in finitely many described places (all reproduced by `verify.py`), one independent model referee pass, not formalised.
+Status: **proved** -- text proof, computer-assisted in finitely many described places (all reproduced by `verify.py`), one independent model referee pass, not formalised in the shared Lean package.
 Both versions of the conjecture (journal Conjecture 19, arXiv v3 Conjecture 1) are covered.
 
 ## Statement
