@@ -4366,3 +4366,38 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Oriented blue capacity](../results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) has a written self-audit and an [end-to-end bounded replay](../results/chvatal-toughness/check_oriented_blue_capacity.js) of markings, splices, and physical repair. No independent review or Lean verification.
 
 [Saturated interface repair](../results/chvatal-toughness/SATURATED-INTERFACE-REPAIR.md) has a written self-audit, [undirected switch replay](../results/chvatal-toughness/check_undirected_saturated_repair.js), [same-interface repair replay](../results/chvatal-toughness/check_saturated_interface_repair.js) and [scarce-quota replay](../results/chvatal-toughness/check_scarce_interface_reservation.js). [Spectral pairing extension](../results/chvatal-toughness/SPECTRAL-PAIRING-EXTENSION.md) uses a written audit of all hypotheses of the cited directed Hamiltonicity theorem. No independent review or Lean verification.
+
+## Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
+
+Atharvsinh Jadav (`@Atharvsinh-codez`) prepared the original candidate with Gemini 4 Neon Extra High. The [review](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039) identified incorrect bounds. The [revisions](../results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) by OpenAI Codex include counterexamples and new derivations. Successful runs check the stated calculations. Separate OpenAI Codex sessions reviewed the analytic argument and its interval bounds. No Lean formalization is registered (⬜).
+
+See the [proof](../results/bardakov-kozlovskaya-even-coefficients/PROOF.md) and [Regime 2 derivations](../results/bardakov-kozlovskaya-even-coefficients/REGIME2_DERIVATIONS.md). The [original audit](../results/bardakov-kozlovskaya-even-coefficients/AUDIT.md) predates these revisions. Use Python 3.10 or later with `mpmath`, `sympy`, `numpy` and `scipy`. Start each command block at the repository root. The programs keep their checks enabled under `python3 -O`.
+
+The first group checks the boundary identities, the circle integral, the Regime 1 estimates and subcases 2A and 2C. The partition program also checks two midpoint counterexamples and classifies the Regime 2 points through degree 300.
+
+```sh
+cd results/bardakov-kozlovskaya-even-coefficients
+python3 -O verify/check_coverage.py
+python3 -O algebra/probe_depressed_cubic.py
+python3 -O algebra/verify_c1_and_probe_c2.py
+python3 -O algebra/verify_exact_identities_mp.py
+python3 -O algebra/verify_regime1_complete.py
+python3 -O analyst/certify_R2_1_and_2A_iv.py
+python3 -O analyst/certify_R2_3_iv.py
+```
+
+The second group checks exact integer coefficients for even degrees through 130, followed by the interval estimates for G2, G1 and G3.
+
+```sh
+cd results/bardakov-kozlovskaya-even-coefficients
+python3 -O verify/engine.py
+python3 -O verify/stress_to_84.py
+python3 -O verify/fast_certify_140.py
+python3 -O algebra/certify_G2_D0.py
+python3 -O algebra/certify_G1_minor.py
+python3 -O analyst/check_G3_return.py
+python3 -O analyst/certify_G3_ABC_full_iv.py
+python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
+```
+
+For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
