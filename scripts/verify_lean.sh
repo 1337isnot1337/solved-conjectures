@@ -10000,6 +10000,11 @@ modules=(
   Conjectures.Green12Variance.Triple
   Conjectures.Green12Variance
   Conjectures.Green12Spectral
+  Conjectures.PlanarPathPairableRoutingCore
+  Conjectures.PlanarPathPairableRoutingDefs
+  Conjectures.PlanarPathPairableRoutingStepsA
+  Conjectures.PlanarPathPairableRoutingStepsB
+  Conjectures.PlanarPathPairableRoutingMain
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

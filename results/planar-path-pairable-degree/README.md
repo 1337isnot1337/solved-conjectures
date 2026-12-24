@@ -6,7 +6,7 @@ and [issue 1655](https://github.com/1337isnot1337/solved-conjectures/issues/1655
 The upper bound uses a [finite price certificate](fullcells.py).
 See [reproduction and author audit](REVIEW.md).
 
-**Lean status:** none. No independent review is claimed.
+**Lean status:** partial. Only the four-vertex routing fact of Section 3 is formalized; the degree bounds and constructions are not. [Lean scope](FORMALIZATION.md) No independent review is claimed.
 
 A simple undirected graph of even order is path-pairable if every partition
 of its vertices into pairs can be joined by pairwise edge-disjoint paths.
