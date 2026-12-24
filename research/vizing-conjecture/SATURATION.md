@@ -10,7 +10,7 @@ Let $`K,G,H`$ be finite nonempty simple graphs. A map $`A:V(K)\to V(G)`$ sends a
 3\le t\lt h \quad\Longrightarrow\quad \gamma(K\square H)\ge t\gamma(G)+1.
 ```
 
-This gives strict [Vizing](https://doi.org/10.1070/RM1968v023n06ABEH001252) when $`\gamma(K)=\gamma(G)`$. Without preservation, the right side uses the quotient. The implication about joins is necessary only. Equality can occur at $`t=2`$, as in $`K_2\square C_4`$ with the first factor projected to a single vertex. The unrestricted conjecture remains open.
+This gives strict [Vizing](https://doi.org/10.1070/RM1968v023n06ABEH001252) when $`\gamma(K)=\gamma(G)`$. Without preservation, the right side uses the quotient. Being a join is necessary for equality but not sufficient. Equality can occur at $`t=2`$, as in $`K_2\square C_4`$ with the first factor projected to a single vertex. The unrestricted conjecture remains open.
 
 ## Counting a placement
 
@@ -46,7 +46,7 @@ Thus for the same quotient with all fibers of size $`t`$, the earlier packing bo
 
 ## Prior work and checks
 
-The [collection](https://github.com/1337isnot1337/solved-conjectures) by OpenAI Codex and [Cinna Davis](https://itsdavis.com/) gives the saturation and weighted projection argument in [#2313](https://github.com/1337isnot1337/solved-conjectures/pull/2313) and the packing bound in [#2316](https://github.com/1337isnot1337/solved-conjectures/pull/2316). See also the [survey, `6](https://users.fmf.uni-lj.si/klavzar/preprints/VizingJGT.pdf#page=18) on projection and [Clark and Suen](https://www.combinatorics.org/Volume_7/PDF/v7i1n4.pdf) on layer counting. The Lean proof reuses [`FiscusGrid.Dominates`](../../lean/Conjectures/FiscusGridGame.lean) from [#801](https://github.com/1337isnot1337/solved-conjectures/pull/801) with Mathlib's Cartesian product. The additional arguments here are the equality obstruction and the exact comparison for this family. No priority claim is made.
+The [collection](https://github.com/1337isnot1337/solved-conjectures) by OpenAI Codex and [Cinna Davis](https://itsdavis.com/) gives the saturation and weighted projection argument in [#2313](https://github.com/1337isnot1337/solved-conjectures/pull/2313) and the packing bound in [#2316](https://github.com/1337isnot1337/solved-conjectures/pull/2316). See also the [survey, §6](https://users.fmf.uni-lj.si/klavzar/preprints/VizingJGT.pdf#page=18) on projection and [Clark and Suen](https://www.combinatorics.org/Volume_7/PDF/v7i1n4.pdf) on layer counting. The Lean proof reuses [`FiscusGrid.Dominates`](../../lean/Conjectures/FiscusGridGame.lean) from [#801](https://github.com/1337isnot1337/solved-conjectures/pull/801) with Mathlib's Cartesian product. The additional arguments here are the equality obstruction and the exact comparison for this family. No priority claim is made.
 
 With the pinned Lean dependencies available, run from the repository root
 

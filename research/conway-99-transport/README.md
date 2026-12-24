@@ -13,6 +13,6 @@
 
 The proof assumes no symmetries of the graph. Its existence remains open. The [earlier triangle-exterior work](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-99-triangle) studies a different question.
 
-Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. There is no Lean formalization, independent mathematical review or external refereeing.
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. Lean covers the [two real square spans](SQUARES.md) and, in the [published module](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-99-transport/FORMALIZATION.md), edge transport and the commuting matrices. The covers and the integral and odd-characteristic ranks are not formalized. There is no independent mathematical review or external refereeing.
 
 If you use the result, please cite [Cinna Davis](https://itsdavis.com/) and the [proof in this repository](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-99-transport). For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
