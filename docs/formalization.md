@@ -111,6 +111,9 @@ Lean proves the pointwise transfer inequality, the dimension threshold, the four
 ## Erdős 158 and rectangle multiplicity
 
 [RectangleCopies.lean](../research/erdos-158-b22-liminf/RectangleCopies.lean) proves the gap rule and constructs attaining sets. [ChartCount.lean](../research/erdos-158-b22-liminf/ChartCount.lean) counts positive normalized steps and proves equality for four points under the cap of two. The [proof and replay](../research/erdos-158-b22-liminf/RECTANGLES.md) use the published digit charts. The lower-density question remains open.
+## Erdős 1158 and the binary rank obstruction
+
+[BinaryBoxes.lean](../research/erdos-1158-four-dimensional-box/BinaryBoxes.lean) bounds the order of the binary offset Latin square by eight, verifies an attaining square and applies the plane and rank reductions from the published Lean module to all three splits of a four-part scalar lift.
 
 ## Nathanson’s linear-form Sidon systems
 

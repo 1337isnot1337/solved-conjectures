@@ -113,6 +113,9 @@ Lean proves the uniform count, existence from order 84, the limiting lower densi
 ## Erdős 158 and rectangle multiplicity
 
 **Partial Lean verification on research.** The [rectangle count](../research/erdos-158-b22-liminf/RECTANGLES.md) gives exact translate maxima for sets with at most three unordered representations per sum. Under the cap of two, it proves a sharp coefficient for nondegenerate rectangles. The lower-density question remains open.
+## Erdős 1158 and the binary rank obstruction
+
+**Partial Lean verification on research.** The [binary rank theorem](../research/erdos-1158-four-dimensional-box/BINARY.md) adds dimensions six and seven over the two-element field. The larger even fields in those dimensions and the unrestricted extremal exponent remain outside this verification.
 
 ## Nathanson’s linear-form Sidon systems
 
