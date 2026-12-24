@@ -60,7 +60,7 @@ Lean proves both counterexamples with no assumed theorem: connected chordal grap
 
 ## Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture
 
-Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Formal proof and verification receipt](../results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
+Lean proves the whole counterexample family: for every $`s\ge3`$ the graph on $`15s`$ vertices needs exactly $`\lceil13s/2\rceil`$ independent monophonic colors, its complement needs exactly $`9s`$, and the product exceeds $`((15s+1)/2)^2`$. The general subdivision lemma and the bound for arbitrary 3-connected cubic graphs are not formalized. [Formal proof and verification receipt](../results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
 
 ## Wang–Yang's Fuss–Narayana conjecture
 

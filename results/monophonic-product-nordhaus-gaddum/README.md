@@ -7,6 +7,6 @@
 - [Exact independent finite checker](verify.py), run with `python3 verify.py`
 - [Discovery issue #847](https://github.com/1337isnot1337/solved-conjectures/issues/847)
 
-This resolves the monophonic product assertion of Conjecture 9.3, not either general-position assertion. The proof uses the classical Watkins–Mesner cycle theorem and does not depend on the checker. Outside refereeing remains open.
+This resolves the monophonic product assertion of Conjecture 9.3, not either general-position assertion. The written proof uses the classical Watkins–Mesner cycle theorem and does not depend on the checker. Outside refereeing remains open.
 
 **Lean status:** full. Lean verifies the whole counterexample family for every prism length $`s\ge3`$, with both exact color counts. [Formal scope and verification receipt](FORMALIZATION.md).
