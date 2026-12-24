@@ -44,6 +44,10 @@ The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#c
 
 [The weighted pentagon proof](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) checks the minimum-product bound, equality criteria and the transfer to triangle-free graphs that become bipartite on deleting a vertex. The general triangle-free case remains open.
 
+## Bermond–Thomassen and the exact digon threshold
+
+**Partial Lean verification on research.** The [exact degree–order threshold](../research/bermond-thomassen-digons/ENDPOINTS.md) characterizes when a minimum out-degree forces a given number of disjoint two-cycles. The conjecture allows longer cycles and remains open.
+
 ## Majority three-coloring of regular digraphs
 
 **Partial Lean proof on research.** The [regular family](../lean/Conjectures/MajorityRegular.lean) covers degrees 0 through 4, degree 6, every degree at least 77 and a [marked-arc criterion at degree five](../lean/Conjectures/MajorityRegular/Marked.lean). The [verification guide](../research/majority-three-coloring/REGULAR-LEAN.md) explains the reduction to 36 odd degrees from 5 through 75. [Question 4](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open.
