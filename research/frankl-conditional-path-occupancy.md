@@ -1,6 +1,6 @@
 # Frankl's conjecture: conditional occupancy along induced paths
 
-**Status.** Restricted theorem in the graph formulation of Frankl's union-closed sets conjecture. Direct written audit only. No independent mathematical review, formal verification, or priority claim. The unrestricted conjecture remains open.
+**Status.** Restricted theorem in the graph formulation of Frankl's union-closed sets conjecture. The [finite Lean proof and sharp thresholds](frankl-conditional-path-occupancy/FINITE.md) cover statements 1 and 2 below and improve the strict threshold to 14 vertices. Statement 3 has a written proof. Independent review is pending. No priority claim. The unrestricted conjecture remains open.
 
 ## Statements
 

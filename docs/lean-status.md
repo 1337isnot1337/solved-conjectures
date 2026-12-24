@@ -52,6 +52,10 @@ The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#c
 
 For graphs satisfying the [common-neighbour condition](../research/strong-target/ROUTING.md#statement), [Lean proves](../research/strong-target/StrongTarget.lean) the full support discount $\pi(G,D)+s\le\pi_t(G)+1$ and the exact single-target threshold. The [move equivalence](../research/strong-target/PebblingSemantics.lean) checks the interpretation of both least masses. All 11 modules passed [local kernel replay](../research/strong-target/VERIFICATION.md#reproduction). General graphs remain outside this result.
 
+## Frankl’s graph formulation and sharp conditional path thresholds
+
+**Partial Lean verification on research.** The [conditional path theorem](../research/frankl-conditional-path-occupancy/FINITE.md) gives the exact thresholds of 11 and 14 vertices for an adjacent pair with probabilities at most one half and strictly below one half, respectively. The pair is fixed across exterior traces. The weighted limit and the full union-closed sets conjecture are outside this verification.
+
 ## Meyniel’s conjecture and two-turn staging
 
 **Partial Lean verification on research.** [The two-turn capture bound](../research/meyniel-guarded-staging/README.md) works for fractional stage assignments. For a guarded territory of 35 vertices, each within distance two of one of eight stages, 19 additional cops suffice. The cost of confining the robber and of reaching the initial positions is not counted. Meyniel’s conjecture remains open.
