@@ -16,10 +16,21 @@ A color class of size at least three therefore exhausts a subdivision star. The 
 
 ## The infinite family
 
-For every prism length $s\ge3$, Lean proves that the subdivided graph has $15s$ vertices and its complement needs exactly $9s$ independent monophonic colors. The subdivision vertices form a clique in the complement. Pairing each original port with the subdivision vertex of its outgoing triangle edge colors the complement optimally. The all-order formula $\lceil13s/2\rceil$ for the original graph remains in the written proof. [General construction](../../lean/Conjectures/MonophonicPrismConstruction.lean) · [Written family proof](PROOF.md).
+For every prism length $s\ge3$, Lean proves the whole theorem of the written proof: the subdivided graph has $15s$ vertices, it needs exactly $\lceil13s/2\rceil$ independent monophonic colors (written in Lean as the natural quotient `(13 * s + 1) / 2`), its complement needs exactly $9s$, and the product exceeds $((15s+1)/2)^2$. The endpoint is `MonophonicProduct.expanded_prism_family_counterexample`. [Family theorem](../../lean/Conjectures/MonophonicPrismFamily.lean) · [General construction](../../lean/Conjectures/MonophonicPrismConstruction.lean) · [Written family proof](PROOF.md).
+
+**Lean excerpt**
+
+```lean
+theorem family_primal_exact (hs : 3 ≤ s) :
+    ChromaticNumber (subdivision s) ((13 * s + 1) / 2)
+```
+
+The Lean argument for the lower bound does not use the Watkins–Mesner theorem. The length-three graph, whose 45 checked paths are described above, sits inside every longer member as an induced subgraph once three edges are lengthened into paths. Induced paths lift along such a subdivision. Any three vertices of a longer graph can be placed in such a copy by choosing three of its columns, so they either lie on a common induced path or are the three subdivision vertices at one port (`MonophonicProduct.family_triple`). Color classes of size three are then whole port stars, at most one per triangle. The upper coloring uses the $2s$ stars at the forward ports and pairs up all other vertices. [Lifting argument](../../lean/Conjectures/MonophonicPrismLift.lean).
+
+The general subdivision lemma and the bound for arbitrary 3-connected cubic graphs stated in the written proof are not formalized. They are not needed for the family theorem.
 
 The original independent enumerator checked 322,899 induced-path states, 18,570 terminal orientations and 262,144 possible star-center sets. Its exact chromatic numbers agree with the Lean proof. [Independent checker](verify.py).
 
-Two independent runs strictly compiled all 19 modules. Each audited 231 declarations, including 164 theorems, 6 private declarations and all 107 registered endpoints. Both passed stock Lean kernel replay with only propositional extensionality, classical choice and quotient soundness in the axiom audit. [Kernel verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/monophonic-product-nordhaus-gaddum/verification/lean-receipt.json).
+For the length-three case and the complement count, two independent runs strictly compiled all 19 modules. Each audited 231 declarations, including 164 theorems, 6 private declarations and all 107 registered endpoints. Both passed stock Lean kernel replay with only propositional extensionality, classical choice and quotient soundness in the axiom audit. The two family modules were added later: they compile with warnings as errors, and `family_triple`, `family_primal_exact` and `expanded_prism_family_counterexample` use only those three axioms. `leanchecker` replay of the two modules passed. They are imported by `lean/Conjectures.lean` and registered in `lean/ProofAudit.lean` and `scripts/verify_lean.sh`. An agent reviewed the statements adversarially against the written claims; this is not independent human review. [Kernel verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/monophonic-product-nordhaus-gaddum/verification/lean-receipt.json).
 
 If you use the counterexample, please cite Cinna Davis’s project and the specific proof or certificate you used, and credit Chandran S.V., Di Stefano, Haritha S., Thomas and Tuite for the original conjecture. [Project](https://itsdavis.com/) · [Proof record](https://github.com/1337isnot1337/solved-conjectures/blob/f28ae784/results/monophonic-product-nordhaus-gaddum/PROOF.md) · [Original conjecture](https://arxiv.org/html/2408.13494v2#S9).
