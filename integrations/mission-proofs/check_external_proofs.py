@@ -57,6 +57,7 @@ MISSIONS = [
     "claesson-dukes-steingrimsson-stack-sorting/goal",
     "malek-subpermanent/proper-degree-equality",
     "erdos-granville-pomerance-spiro/dominant-family-density",
+    "builder-blocker-general-position-complexity/goal",
 ]
 
 
