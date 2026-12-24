@@ -2,7 +2,7 @@
 
 ## 24 December 2026 — Lean proof of the facet count in the Searles counterexample
 
-A new Lean module proves that the eight-atom order has [exactly 35 flippable pairs and 35 chamber facets](results/searles-counterexample/FORMALIZATION.md), building on @farilyaz’s certificate, with only the standard axioms.
+A new Lean module by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2865](https://github.com/1337isnot1337/solved-conjectures/pull/2865) proves that the eight-atom order has [exactly 35 flippable pairs and 35 chamber facets](results/searles-counterexample/FORMALIZATION.md), with no assumed theorem. Both counts exceed the predicted 34. The exact maxima on eight atoms are not determined. The counterexample and its integer certificate are by [@farilyaz](https://github.com/farilyaz). The module uses only the standard axioms.
 
 ## 24 December 2026 — Lean proof of the full monophonic product counterexample family
 

@@ -1,5 +1,7 @@
 # Lean formalization of the eight-atom Searles counterexample
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof of the flippable-pair and facet counts with Claude Sonnet 5.6 in [PR #2865](https://github.com/1337isnot1337/solved-conjectures/pull/2865). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/5198da63300918b76f25b8e1041313cbf798e770) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51494249675/job/159137512374).
+
 The integer certificate and its first Lean check are by [@farilyaz](https://github.com/farilyaz) and are in [`SearlesCertificate`](../../lean/Conjectures/SearlesCertificate.lean). The module [`SearlesFacets`](../../lean/Conjectures/SearlesFacets.lean) imports it and connects it with the sets, orders and facets of the [proof](PROOF.md). No hypothesis is assumed.
 
 ## Definitions
@@ -29,7 +31,7 @@ The facet argument differs from the appeal to Proposition 1 of the source in the
 
 ## Coverage
 
-The assertions of the result are covered: 35 flippable pairs, all 35 flips representable, and exactly 35 facets. These give the two lower bounds, at least 35 for the maximum number of flippable pairs and for the maximum number of facets on eight atoms, and so contradict both Fibonacci formulas. The exact values of the two maxima, their equality and other numbers of atoms are not determined here or in the written proof.
+The assertions of the result are covered: 35 flippable pairs, all 35 flips representable, and exactly 35 facets. These give the two lower bounds, at least 35 for the maximum number of flippable pairs and for the maximum number of facets on eight atoms, and so contradict both Fibonacci formulas. The two maxima are not defined in Lean; the passage from this one order to the lower bounds is immediate. The exact values of the two maxima, their equality and other numbers of atoms are not determined here or in the written proof.
 
 ## Checks
 
