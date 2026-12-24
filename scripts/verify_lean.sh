@@ -9914,6 +9914,30 @@ modules=(
   Conjectures.LocalTransversalAsymptotics.Rows
   Conjectures.LocalTransversalAsymptotics.Witness
   Conjectures.LocalTransversalAsymptotics.Main
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsChain
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsCode
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsCore
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsCost
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsDecode
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsDesign
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsExtractor
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsFinal
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsHybrid
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsLayer
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsNum
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsRadix
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsReconstruct
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsStructure
+  Conjectures.RandomCayleyIndependence.ForbiddenSumsTotal
+  Conjectures.RandomCayleyIndependence.Independence
+  Conjectures.RandomCayleyIndependence.Predict
+  Conjectures.RandomCayleyIndependence.Prob
+  Conjectures.RandomCayleyIndependence.Rectangle
+  Conjectures.RandomCayleyIndependence.Selections
+  Conjectures.RandomCayleyIndependence.Spectral
+  Conjectures.RandomCayleyIndependence.Thinning
+  Conjectures.RandomCayleyIndependence.Weights
+  Conjectures.RandomCayleyIndependence
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the random Cayley graph and forbidden-sums theorems
+
+New Lean modules prove the [forbidden-sums theorem and the random-generator bounds](results/random-cayley-independence/FORMALIZATION.md), with only the standard axioms. Some consequences remain unformalized, and both full conjectures remain open.
+
 ## 24 December 2026 — Lean proof of the large-sample local transversal bounds
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2870](https://github.com/1337isnot1337/solved-conjectures/pull/2870) prove the [sharp large-sample asymptotic](results/erdos-local-transversals/FORMALIZATION.md) for local transversals of every fixed size and the witness theorem behind it, with no assumed theorem. The two-point bound, the partition construction and the fixed-seven theorem are not formalized, and the fixed-sample questions of Erdős 644 remain open. The modules use only the standard axioms.

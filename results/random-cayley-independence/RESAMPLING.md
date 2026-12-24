@@ -163,4 +163,4 @@ The bound applies to polynomial scores that can depend on all the bits. The appl
 
 The [source screen](SOURCES.md) and [12 December follow-up](https://github.com/1337isnot1337/solved-conjectures/issues/1378#issuecomment-7650510470) were supplemented with searches for noise sensitivity, correlated Cayley graphs, weighted independence and low-degree algorithms. The [Erdős–Rényi result of Wein](https://arxiv.org/abs/2010.06563) addresses a different model and a sharper constant. I found no previous version of (1) or (2) for locally bounded colourings in this limited search.
 
-Run `python3 -I -B check_sharing.py` in this directory. The [exact checks](check_sharing.py) cover 20 joint laws, 4,096 input and mask pairs for the polynomial lift, and 40 projection examples. The proof is written and has no independent mathematical review or Lean verification.
+Run `python3 -I -B check_sharing.py` in this directory. The [exact checks](check_sharing.py) cover 20 joint laws, 4,096 input and mask pairs for the polynomial lift, and 40 projection examples. The proof is written and has no independent mathematical review; see the [Lean scope](FORMALIZATION.md).
