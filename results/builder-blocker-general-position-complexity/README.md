@@ -6,4 +6,8 @@ This resolves both parts of [Klavžar, Tian and Tuite, Conjecture 11](https://do
 
 [Proof](PROOF.md) · [Audit and priority search](AUDIT.md) · [Exact minimax checker](verify.py) · [Tracking issue #916](https://github.com/1337isnot1337/solved-conjectures/issues/916)
 
-**Verification:** Complete written proof and an exact minimax regression. No Lean formalization or external referee review is claimed.
+**Verification:** Complete written proof and an exact minimax regression. The shared Lean package does not cover this result. There is no external referee report.
+
+## External Lean proof of the mission goal
+
+[PSPACE-completeness when Builder starts and when Blocker starts](../../integrations/prove2me/missions/builder-blocker-general-position-complexity/goal.lean) · [Lean proof](../../integrations/mission-proofs/both_starters.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6 and Claude Opus 5.5. This covers PSPACE-completeness in the standard sense, for Turing machines with polynomial space and polynomial-time many-one reductions from every PSPACE language, for both starting players. The input language is graphs of diameter two with the threshold in unary, so hardness holds already there. Membership for graphs of larger diameter is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
