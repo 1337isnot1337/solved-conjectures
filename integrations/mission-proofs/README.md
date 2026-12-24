@@ -65,6 +65,8 @@ On 14 December 2026 the eight declarations elaborated and depended only on `prop
 
 On 22 December 2026 we ran the [revised checker](check_external_proofs.py) on all 17 mission entries with Lean 4.33.1 and [Mathlib at 0df444a](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). All 17 declarations matched the original goal types and used only the three standard axioms listed above. All 33 definition and proof modules imported together and each passed a separate kernel replay.
 
+On 23 December 2026 we ran the same checker on all 29 mission entries with the same Lean and Mathlib versions. All 29 declarations matched the original goal types and used only the three standard axioms. All 57 definition and proof modules imported together and each passed a separate kernel replay.
+
 Jaaaayden [reported](https://github.com/1337isnot1337/solved-conjectures/pull/2799) that a single replay of all modules ran out of memory at about 94 GB. The separate processes keep the joint import check and limit how many modules the checker replays at once.
 
 ### Reuse
