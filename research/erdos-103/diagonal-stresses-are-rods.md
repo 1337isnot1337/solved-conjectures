@@ -1,8 +1,12 @@
-# Every diagonal diameter stress is a small fan of unit rods
+# Singleton boundary splits force a fan of unit rods
 
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This classifies the second alternative of the [convex-dual positivity theorem](convex-dual-stress-positivity.md), without assuming that the diameter graph is a matching.
 
-**Theorem.** If a nonzero nonnegative diameter equilibrium has diagonal cable transfer matrix $`R=M^{-1}`$, its positive unit support is a union of full straight unit rods, one for each positive diameter, with one common pivot site whenever there is more than one rod. Its contact weights on the rod for cable $`i`$ are all $`D\mu_i`$, where $`D`$ is the diameter. There are at most three positive cables; if the pivot is an original diameter anchor there are at most two.
+**Theorem.** If a nonzero nonnegative diameter equilibrium has a boundary resistance metric on its cable ports that is a sum of singleton splits only, its positive unit support is a union of full straight unit rods, one for each positive diameter, with one common pivot site whenever there is more than one rod. Its contact weights on the rod for cable $`i`$ are all $`D\mu_i`$, where $`D`$ is the diameter. There are at most three positive cables; if the pivot is an original diameter anchor there are at most two.
+
+**Why the hypothesis matters.** A singleton contributes to only one diagonal entry of the transfer matrix $`R`$. The equilibrium identity $`RMD=D`$ from the positivity theorem, with a nonzero diameter vector in each row of $`D`$, then gives $`R=M^{-1}`$. With two cables the matrix of diameter vectors is invertible, so this equality holds even without the singleton hypothesis.
+
+For example, take a unit square with unit multipliers on its four sides and both diagonals. The two side vectors at each vertex sum to the diagonal vector there, so the forces balance. In the contact network, opposite vertices have resistance $`1`$ and neighbours have resistance $`3/4`$, by the parallel paths around the square. In a sum of singleton splits all three pairings of four ports give the same sum of resistances. Here one pairing gives $`2`$ and another gives $`3/2`$. The diagonals have length $`\sqrt 2`$ and cannot be straight chains of unit edges.
 
 ## Singleton resistances prohibit disjoint terminal paths
 
@@ -33,4 +37,4 @@ For scalar values $`f`$ on a rod $`x_0,\ldots,x_D`$, its signed energy equals
  \mu_i\left(D\sum_{j=0}^{D-1}(f(x_{j+1})-f(x_j))^2-
                        (f(x_D)-f(x_0))^2\right).
 ```
-By equality in Cauchy–Schwarz it vanishes exactly when the values are affine along the rod. Thus a zero-energy stationarity velocity in the whole diagonal support is affine on each rod, with the common pivot velocity automatically consistent, as required for the existing common-pivot jet construction.
+By equality in Cauchy–Schwarz it vanishes exactly when the values are affine along the rod. Thus a zero-energy stationarity velocity on this support is affine on each rod, with the common pivot velocity automatically consistent, as required for the existing common-pivot jet construction.
