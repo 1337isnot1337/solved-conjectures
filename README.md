@@ -4,6 +4,8 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/).
 
+**Lean proofs of the 344 ranked results:** ✅ 216 verified · 🟡🟢 64 partial · ⬜ 64 none
+
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
