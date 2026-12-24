@@ -2666,3 +2666,4 @@ import Conjectures.SwitchingMainEigenvalues
 import Conjectures.KoiranRealTau
 import Conjectures.LiStructure
 import Conjectures.ModularLinearHashing
+import Conjectures.MonophonicPrismFamily

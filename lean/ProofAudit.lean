@@ -17995,7 +17995,10 @@ run_cmd do
     `ModularLinearHashing.proposition,
     `ModularLinearHashing.common_neighbor,
     `ModularLinearHashing.all_directions,
-    `ModularLinearHashing.all_directions_quarter]
+    `ModularLinearHashing.all_directions_quarter,
+    `MonophonicProduct.family_triple,
+    `MonophonicProduct.family_primal_exact,
+    `MonophonicProduct.expanded_prism_family_counterexample]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the full monophonic product counterexample family
+
+New Lean modules prove the [all-order color count](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md), so the counterexample family to the monophonic product conjecture is formalized for every prism length, with only the standard axioms.
+
 ## 24 December 2026 — Lean proof of the small-prime bounds for modular linear hashing
 
 A new Lean module proves the [small-prime bounds](results/modular-linear-hashing/FORMALIZATION.md) for the expected maximum load, with explicit constants and only the standard axioms. The large-prime and real-hashing bounds are not covered. [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the proof in [PR #2861](https://github.com/1337isnot1337/solved-conjectures/pull/2861).
