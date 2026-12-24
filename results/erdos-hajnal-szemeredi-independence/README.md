@@ -1,6 +1,6 @@
 # Erdős–Hajnal–Szemerédi independence-ratio problem
 
-**Lean status:** none.
+**Lean status:** none in the shared package.
 
 The [1982 question, Problem 2 on page 120](https://users.renyi.hu/~p_erdos/1982-11.pdf#page=4) asks for a graph of order and chromatic number $\aleph_1$ with a uniform positive independence fraction on all finite vertex sets.
 
@@ -41,3 +41,7 @@ If you use these results, please credit the authors of the original problem and 
 The submitted goal is the countable-coloring theorem under a vector-coloring hypothesis. It covers only part of the independence result.
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of a mission statement
+
+[Hall ratio at most 4+ε with growing vector chromatic number](../../integrations/prove2me/missions/erdos-hajnal-szemeredi-independence/hall-separation.lean) · [Lean proof](../../integrations/mission-proofs/hall_separation.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the finite separation of Hall ratio and vector chromatic number, not the 1982 independence question. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

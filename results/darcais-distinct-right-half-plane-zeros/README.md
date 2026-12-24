@@ -11,3 +11,7 @@ The proof passes to a scaled entire limit. A strict Hurwitz minor forces a zero 
 ## External Lean proof of the mission goal
 
 [Infinitely many distinct zeros in the open right half-plane](../../integrations/prove2me/missions/darcais-distinct-right-half-plane-zeros/goal.lean) · [Lean proof](../../integrations/mission-proofs/infinitely_many_distinct_zeros.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The mission asks for infinitude. The positive-proportion conclusion is separate. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of a mission statement
+
+[Quantitative location on a set of indices of positive lower density](../../integrations/prove2me/missions/darcais-distinct-right-half-plane-zeros/positive-density-scale.lean) · [Lean proof](../../integrations/mission-proofs/positive_density_scale.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

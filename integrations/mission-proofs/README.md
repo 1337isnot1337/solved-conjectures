@@ -10,13 +10,13 @@ Prove2Me checked these proofs using Lean 4.33.1 and [Mathlib `0df444a`](https://
 
 - [Formalpedia](formalpedia/) preserves the exact paths and bytes of 77 goal solutions, 34 supporting solutions and their imported modules from the [19 December export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a). We checked the file hashes against that revision and selected solutions marked `ACCEPTED`. The export rewrites platform imports to include the theorem’s directory prefix.
 - [Live proofs](live/) contains 55 goal solutions and two supporting proofs copied from the public Lean panels on 22 December. The code retains the platform imports and the submitters’ comments. The files use the existing [mission definitions](../prove2me/Definitions/). The graph showed each solution as a proof. For submissions missing from the export, the graph exposed the theorem ID but no individual submission ID. The index identifies these by graph link, account, first-solver date and SHA-256 of the saved Lean text. These hashes identify the local copies. The platform did not supply hashes for comparison.
-- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the 29 proofs below.
+- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the 39 proofs below.
 
 The [Prove2Me terms](https://prove2.me/terms) and [Formalpedia license](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/LICENSE) cover public contributions under [Apache 2.0](LICENSE). Retain earlier notices as well, including the [MIT license](../../LICENSE) for code from this repository and the [Left to Solve notice](live/NOTICE.open-math-agents). OpenAI Codex and Cinna Davis maintain this collection. Credit the authors of each argument and formalization you use.
 
 ## Proofs checked against the mission definitions
 
-These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), and the last twelve came directly from the same contributor in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818). Their inclusion here does not imply Prove2Me acceptance. The collection's main Lean build and its badges have a separate scope.
+These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), the next twelve came directly from the same contributor in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818), and the last ten in [PR #2860](https://github.com/1337isnot1337/solved-conjectures/pull/2860). Their inclusion here does not imply Prove2Me acceptance. The collection's main Lean build and its badges have a separate scope.
 
 | Mission | Local proof | Formalization credit and source |
 |---|---|---|
@@ -49,6 +49,16 @@ These proofs use the [mission definitions](../prove2me/Definitions/) in the neig
 | [fan-interval-riesz-capacity/goal](../prove2me/missions/fan-interval-riesz-capacity/goal.lean) | [sharp_ratio](sharp_ratio.lean) | Jaaaayden, using Claude Opus 5.6 |
 | [steinerberger-small-average-eigenfunction-norms/two-sphere-bound](../prove2me/missions/steinerberger-small-average-eigenfunction-norms/two-sphere-bound.lean) | [two_sphere_bound](two_sphere_bound.lean) | Jaaaayden, using Claude Opus 5.6 |
 | [pantone-bona-asymptotic/all-pattern-lengths](../prove2me/missions/pantone-bona-asymptotic/all-pattern-lengths.lean) | [all_pattern_lengths](all_pattern_lengths.lean) | Jaaaayden, using Claude Opus 5.5 |
+| [han-spherical-harmonic-saturation/goal](../prove2me/missions/han-spherical-harmonic-saturation/goal.lean) | [simultaneous_bases](simultaneous_bases.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [langi-wang-convex-tiling/goal](../prove2me/missions/langi-wang-convex-tiling/goal.lean) | [lower_mean](lower_mean.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [pantone-bona-asymptotic/goal](../prove2me/missions/pantone-bona-asymptotic/goal.lean) | [explicit_leading_term](explicit_leading_term.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [steinerberger-flat-torus-length/goal](../prove2me/missions/steinerberger-flat-torus-length/goal.lean) | [exact_attainment](exact_attainment.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [steinerberger-one-sided-delay-rigidity/goal](../prove2me/missions/steinerberger-one-sided-delay-rigidity/goal.lean) | [all_nonresonant_periods](all_nonresonant_periods.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [pula-song-wanless-permanent-threshold/goal](../prove2me/missions/pula-song-wanless-permanent-threshold/goal.lean) | [threshold_unique_minimizer](threshold_unique_minimizer.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [darcais-distinct-right-half-plane-zeros/positive-density-scale](../prove2me/missions/darcais-distinct-right-half-plane-zeros/positive-density-scale.lean) | [positive_density_scale](positive_density_scale.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [de-berg-sadhukhan-spieksma-stable-domination-threshold/subcubic-barrier](../prove2me/missions/de-berg-sadhukhan-spieksma-stable-domination-threshold/subcubic-barrier.lean) | [subcubic_barrier](subcubic_barrier.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [erdos-hajnal-ordinal-square-chromatic/pure-powers](../prove2me/missions/erdos-hajnal-ordinal-square-chromatic/pure-powers.lean) | [pure_powers](pure_powers.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [erdos-hajnal-szemeredi-independence/hall-separation](../prove2me/missions/erdos-hajnal-szemeredi-independence/hall-separation.lean) | [hall_separation](hall_separation.lean) | Jaaaayden, using Claude Opus 5.6 |
 
 ### Reproduce the checks
 
@@ -75,6 +85,8 @@ The first eight proof files above retain their upstream [Apache 2.0 license](LIC
 
 Jaaaayden contributed the [next nine proofs](https://github.com/1337isnot1337/solved-conjectures/tree/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs) on 22 December 2026 under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in Jaaaayden’s automated proving harness. The only edit to these proof files removes whitespace on a blank line in `all_avoidance_lengths.lean`. Each keeps its helper lemmas in its own namespace so that all the modules can be checked together.
 
-Jaaaayden contributed the last twelve proofs in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 11 of them and Claude Opus 5.5 wrote `all_pattern_lengths`, in the same harness. Seven prove side statements of their missions rather than the goal. They follow the same layout, with trailing whitespace removed.
+Jaaaayden contributed the next twelve proofs in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 11 of them and Claude Opus 5.5 wrote `all_pattern_lengths`, in the same harness. Seven prove side statements of their missions rather than the goal. They follow the same layout, with trailing whitespace removed.
+
+Jaaaayden contributed the last ten proofs in [PR #2860](https://github.com/1337isnot1337/solved-conjectures/pull/2860) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in the same harness. Four prove side statements of their missions rather than the goal. They follow the same layout, with trailing whitespace removed.
 
 If you use a proof, please cite [Cinna Davis's project](https://itsdavis.com/), the [specific mission and proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) and the original contributor linked above.
