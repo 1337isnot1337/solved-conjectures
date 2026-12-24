@@ -18050,7 +18050,8 @@ run_cmd do
     `Green12Spectral.Host.spectral_ladder,
     `Green12Spectral.Host.one_le_bound,
     `Green12Variance.green12_variance_bound,
-    `Green12Variance.green12_of_moment_condition]
+    `Green12Variance.green12_of_moment_condition,
+    `PlanarPathPairableFourRouting.four_vertex_routing]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
