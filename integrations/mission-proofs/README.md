@@ -110,6 +110,8 @@ The last of the 44 entries was added on 24 December. We ran the checker on it wi
 
 The last 13 of the 57 entries were also added on 24 December. We ran the checker on those 13 with the same Lean and Mathlib versions: all 13 declarations matched the original goal types and used only the three standard axioms, and their 26 definition and proof modules imported together and each passed a separate kernel replay. The contributor reports that all 57 entries and 104 modules passed in one run ([PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880)); we did not repeat that combined run.
 
+The last seven of the 64 entries were also added on 24 December. We ran the checker on those seven with the same Lean and Mathlib versions: all seven declarations matched the original goal types and used only the three standard axioms, and their 14 definition and proof modules imported together and each passed a separate kernel replay. The contributor reports that all 64 entries and 117 modules passed in one run ([PR #2884](https://github.com/1337isnot1337/solved-conjectures/pull/2884)); we did not repeat that combined run.
+
 Jaaaayden [reported](https://github.com/1337isnot1337/solved-conjectures/pull/2799) that a single replay of all modules ran out of memory at about 94 GB. The separate processes keep the joint import check and limit how many modules the checker replays at once.
 
 ### Reuse
