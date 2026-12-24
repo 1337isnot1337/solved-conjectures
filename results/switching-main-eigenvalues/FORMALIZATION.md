@@ -29,3 +29,7 @@ The degree estimate is proved in the cochain form, which allows dependent forms,
 Lean 4.35 with the pinned Mathlib. The four files compile with `-DwarningAsError=true`, and `lake build Conjectures.SwitchingMainEigenvalues` succeeds. `#print axioms` for the theorems listed above reports only `propext`, `Classical.choice` and `Quot.sound`. The sources contain no `sorry`, `admit`, `native_decide`, `axiom` or `unsafe`.
 
 The module is imported by `lean/Conjectures.lean` and registered in `lean/ProofAudit.lean` and `scripts/verify_lean.sh`. An agent reviewed the statements adversarially against the written proof. This is not independent human review.
+
+## Related Lean
+
+Google DeepMind’s [formalization of arXiv:2609.27046](https://github.com/google-deepmind/formal-papers-2026/tree/f9d1bd914e884d4f49573abc7aa3f2ba82fec413/arxiv/2609.27046) defines switching and main eigenvalues, states the conjecture and proves asymptotic theorems of that paper. It does not contain the bound proved here, and nothing from it is used. The search for other Lean was limited.

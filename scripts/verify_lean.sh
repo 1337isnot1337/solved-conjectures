@@ -9898,6 +9898,7 @@ modules=(
   Conjectures.KoiranRealTau.Signs
   Conjectures.KoiranRealTau.Assemble
   Conjectures.KoiranRealTau
+  Conjectures.LiStructure
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

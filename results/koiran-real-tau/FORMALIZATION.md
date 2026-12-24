@@ -1,11 +1,11 @@
 # Lean formalization: unrestricted gaps (headline theorem of `LOWER.md`)
 
-Status: the first theorem of the landing page ("Unrestricted gaps", `LOWER.md`) is fully
-formalized in Lean 4 with Mathlib, with no `sorry`, no custom axioms and no native
-computation. `#print axioms KoiranRealTau.koiran_real_tau` reports only `propext`,
+Status: the first theorem of the landing page ("Unrestricted gaps", `LOWER.md`) is
+formalized in Lean 4 with Mathlib, with the `{0,1}` coefficients expressed as distinct
+subset sums. There is no `sorry`, no custom axiom and no native computation. `#print axioms KoiranRealTau.koiran_real_tau` reports only `propext`,
 `Classical.choice` and `Quot.sound`.
 
-Source: `lean/Conjectures/KoiranRealTau.lean` (main theorem) and the modules in
+Source: [`lean/Conjectures/KoiranRealTau.lean`](../../lean/Conjectures/KoiranRealTau.lean) (main theorem) and the modules in
 `lean/Conjectures/KoiranRealTau/`: `Analysis`, `Exponents`, `FiniteDiff`, `Encode`,
 `ArctanLower`, `Points`, `Dominance`, `Counting`, `Signs`, `Assemble`.
 
@@ -57,6 +57,8 @@ positive real roots. This is the `(2/pi^2 - o(1)) k log k` lower bound of `LOWER
 - `COMPARABLE.md` (upper bound for comparable exponents) and the divisibility-chain and
   dyadic theorems of `PROOF.md`.
 - The equivalence of distinct subset sums with `{0,1}` coefficients is not stated as a Lean theorem.
+- Koiran's real tau conjecture itself, which remains open. The theorem rules out a linear root
+  bound in the expression size and is compatible with a polynomial bound.
 
 ## Checks
 

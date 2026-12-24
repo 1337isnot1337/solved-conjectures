@@ -2,11 +2,11 @@
 
 ## 24 December 2026 — Lean proof of the superlinear lower bound for Koiran’s two-product problem
 
-New Lean modules prove that two products of unit binomials can differ by a polynomial with [order $`k\log k`$ positive roots](results/koiran-real-tau/FORMALIZATION.md), with only the standard axioms. The upper bounds and the conjecture are not covered.
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2857](https://github.com/1337isnot1337/solved-conjectures/pull/2857) prove that two products of unit binomials can differ by a polynomial with [order $`k\log k`$ positive roots](results/koiran-real-tau/FORMALIZATION.md), with only the standard axioms. The upper bounds and the conjecture are not covered.
 
 ## 24 December 2026 — Lean proof of the general bound for switching main eigenvalues
 
-New Lean modules prove the [general bound](results/switching-main-eigenvalues/FORMALIZATION.md): one switching misses at most half of the simple integer eigenvalues. The finite reductions, the tree theorem and the conjecture itself are not covered. The modules use only the standard axioms.
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2852](https://github.com/1337isnot1337/solved-conjectures/pull/2852) prove the [general bound](results/switching-main-eigenvalues/FORMALIZATION.md): one switching misses at most half of the simple integer eigenvalues. The finite reductions, the tree theorem and the conjecture itself are not covered. The modules use only the standard axioms.
 
 ## 23 December 2026 — Lean proof of the partial theorem on Erdős–Graham 349
 

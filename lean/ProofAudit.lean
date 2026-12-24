@@ -17978,7 +17978,17 @@ run_cmd do
     `Conjectures.SwitchingMainEigenvalues.exists_prod_ne_zero,
     `Conjectures.SwitchingMainEigenvalues.exists_sign_hitting,
     `Conjectures.SwitchingMainEigenvalues.exact_of_lt_rank,
-    `KoiranRealTau.koiran_real_tau]
+    `KoiranRealTau.koiran_real_tau,
+    `Li.rankOf_eq_dist,
+    `Li.degree_eight,
+    `Li.branch_vertex_iff,
+    `Li.branch_vertices,
+    `Li.mem_sideA_iff_dist_odd,
+    `Li.mem_sideB_iff_dist_even,
+    `Li.oddDistanceVertices_eq_sideA,
+    `Li.evenDistanceVertices_eq_sideB,
+    `Li.card_oddDistanceVertices,
+    `Li.card_evenDistanceVertices]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
