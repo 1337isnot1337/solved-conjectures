@@ -9847,6 +9847,34 @@ modules=(
   Conjectures.GrekosTypicalOrder.GapHook5
   Conjectures.GrekosTypicalOrder.GapHook6
   Conjectures.GrekosTypicalOrder.GapDone
+  Conjectures.ErdosHajnalLifts.Defs
+  Conjectures.ErdosHajnalLifts.Compact
+  Conjectures.ErdosHajnalLifts.Count
+  Conjectures.ErdosHajnalLifts.Dens
+  Conjectures.ErdosHajnalLifts.Descend
+  Conjectures.ErdosHajnalLifts.Fixed
+  Conjectures.ErdosHajnalLifts.GameDefs
+  Conjectures.ErdosHajnalLifts.GameLemmas
+  Conjectures.ErdosHajnalLifts.GameWins
+  Conjectures.ErdosHajnalLifts.GameAux
+  Conjectures.ErdosHajnalLifts.GameSub
+  Conjectures.ErdosHajnalLifts.GamePrefix
+  Conjectures.ErdosHajnalLifts.GameMain
+  Conjectures.ErdosHajnalLifts.GameWin
+  Conjectures.ErdosHajnalLifts.RealBasic
+  Conjectures.ErdosHajnalLifts.RealStable
+  Conjectures.ErdosHajnalLifts.RealErase
+  Conjectures.ErdosHajnalLifts.RealAdd
+  Conjectures.ErdosHajnalLifts.RealPlay
+  Conjectures.ErdosHajnalLifts.RealGoal
+  Conjectures.ErdosHajnalLifts.Restrict
+  Conjectures.ErdosHajnalLifts.Iterated
+  Conjectures.ErdosHajnalLifts.Power
+  Conjectures.ErdosHajnalLifts.Stabilize
+  Conjectures.ErdosHajnalLifts.Relaxed
+  Conjectures.ErdosHajnalLifts.RelaxedInf
+  Conjectures.ErdosHajnalLifts.RelaxedThm
+  Conjectures.ErdosHajnalLifts
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

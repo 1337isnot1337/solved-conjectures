@@ -17957,7 +17957,9 @@ run_cmd do
     `JeffriesDiceTournaments.Ties.hardStep,
     `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
     `GrekosTypicalOrder.S_three_eq_five,
-    `GrekosTypicalOrder.gapLabelsStatement]
+    `GrekosTypicalOrder.gapLabelsStatement,
+    `EHLifts.relaxed_lift_theorem,
+    `EHLifts.iterated_lift_theorem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
