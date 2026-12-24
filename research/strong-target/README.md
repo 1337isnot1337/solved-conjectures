@@ -1,5 +1,7 @@
 # Strong Target Conjecture
 
+The [disjoint-path argument](ROUTING.md) extends the strong target bound to all graphs with a universal vertex, all joins, and other graphs satisfying a local common-neighbour condition. The [Lean proof and verification notes](VERIFICATION.md) cover the support discount, the exact single-target threshold and the graph families in that extension.
+
 Status: **partial result, not a solution of the unrestricted conjecture.**
 
 The graph is finite, simple and connected. A configuration C and demand D are nonnegative integer functions on the vertices. A pebbling move consumes two pebbles at one endpoint of an edge and delivers one at the other. Let π(G,D) be the least mass guaranteeing that every configuration can satisfy D. Let π_t(G)=max_r π(G,t e_r), t=|D|≥1, and s=|supp D|.
@@ -133,14 +135,14 @@ This is an explicit sufficient condition on arbitrary graphs, not an equivalent 
 
 ## 4. Scope and audit
 
-- Only the complete multipartite family and demands satisfying (5) on general graphs are established.
+- On this page, only the complete multipartite family and demands satisfying (5) on general graphs are established. [ROUTING.md](ROUTING.md) extends the class.
 - The proof uses exact integer pair counts; no fractional transport or unproved optimization assumption.
 - Direct delivery never draws on reserved pebbles, and initially deficient vertices remain excluded from surplus counts during stage one.
 - The relay construction cannot reuse a pair-output: each comes from an initial disjoint surplus pair in P. It uses vertices outside P only; all needed cross-part edges exist.
 - The cases p<k and p+q<2k need not be mutually exclusive, but their union covers failure of (3).
 - The universal cover bound uses a published theorem only for strictly positive demands. The cancellation step does not assume that extra pebbles are immobile.
 - The unrestricted Strong Target Conjecture, and a fortiori Graham's conjecture, are not resolved by this work.
-- Attribution: original conjectures and prior results belong to their respective authors. The proofs here were developed in this session; novelty and priority of the intermediate results remain uncertain. No external review or Lean verification is claimed.
+- Attribution: original conjectures and prior results belong to their respective authors. The proofs here were developed in this session; novelty and priority of the intermediate results remain uncertain. No external review is claimed. The Lean proof in [VERIFICATION.md](VERIFICATION.md) covers the complete multipartite theorem as a special case, but not section 3.
 
 References:
 - https://arxiv.org/abs/2112.09753

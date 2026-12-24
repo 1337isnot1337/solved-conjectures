@@ -2,6 +2,8 @@
 
 **Status.** Partial result. Connected graphs realize the symmetric extremal segment of the current aggregate bound. The conjecture for unrestricted pairs remains open. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/594)
 
+[Equality in one-sided saturation](SATURATION.md) proves a strict inequality for suitable fiber expansions and compares it with the fractional packing bound.
+
 ## Statement and sources
 
 For all finite nonempty simple graphs $`G,H`$, Vizing conjectured that $`\gamma(G\square H)\ge\gamma(G)\gamma(H)`$, where $`\gamma`$ is the domination number and $`\square`$ is the Cartesian product. Vizing’s 1968 paper states the exact question in §3, p. 133 of the English translation, under the name external stability number, and points to his 1963 paper. [Vizing, Some unsolved problems in graph theory](https://doi.org/10.1070/RM1968v023n06ABEH001252)
@@ -77,4 +79,4 @@ The separate bound from the fractional parameter is due to Fisher, and the one f
 
 The symbolic audit checks the local witness for integral domination, the matching-count bound, and both directions of the packing and fractional-weight certificates. The product projection counts second coordinates once within each clique, charges inserted coordinates to distinct centers, and uses disjoint first-coordinate sets across blocks. The independent-set proof covers any center in the independent set through the joined center clique.
 
-Run `python3 research/vizing-conjecture/verify.py` from the repository root. Exact enumeration confirmed that at block sizes six and eight the maximum number of perfect matchings in a forbidden set is two, across 945 and 196,980 forbidden sets containing a matching, respectively. The checker also tested interpolation for 1,053 input fractions. The general statements follow from the written proof. The unrestricted conjecture remains open. The partial result has no formal verification or independent review.
+Run `python3 research/vizing-conjecture/verify.py` from the repository root. Exact enumeration confirmed that at block sizes six and eight the maximum number of perfect matchings in a forbidden set is two, across 945 and 196,980 forbidden sets containing a matching, respectively. The checker also tested interpolation for 1,053 input fractions. The general statements follow from the written proof. The unrestricted conjecture remains open. The construction on this page has no formal verification or independent review.
