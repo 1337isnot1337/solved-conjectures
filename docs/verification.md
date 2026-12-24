@@ -2003,7 +2003,7 @@ The first checks nine algebraic identities and rational examples of the reciproc
 
 ## Sharp GTZ bound for six equal-norm rows
 
-The [written proof](../results/gtz-real-submatrices/sharp.md) includes an attaining frame. Run `python3 -I -B results/gtz-real-submatrices/check_sharp.py` for the rational estimates and `python3 -I -B results/gtz-real-submatrices/check_identities.py` with SymPy 1.14.0 for the paired block identities. These checks cover the algebra and bounds. The spectral and combinatorial arguments have no independent review or Lean verification.
+The [written proof](../results/gtz-real-submatrices/sharp.md) includes an attaining frame. Run `python3 -I -B results/gtz-real-submatrices/check_sharp.py` for the rational estimates and `python3 -I -B results/gtz-real-submatrices/check_identities.py` with SymPy 1.14.0 for the paired block identities. These checks cover the algebra and bounds. [Lean](../results/gtz-real-submatrices/FORMALIZATION.md) covers the sharp bound and its attainment, not the equality classification, and is part of the `scripts/verify_lean.sh` package gate. There has been no independent review.
 
 ## Bourin’s crossed-Heinz inequality
 

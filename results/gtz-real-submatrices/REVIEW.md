@@ -1,6 +1,6 @@
 # Scope and checks for the sharp constant
 
-**11 December 2026.** This is a self-checked written result. There has been no independent mathematical review or Lean verification of the new argument. [The proof](sharp.md) and [paired block calculation](blocks.md) address the precise minimax question for six equal-norm rows and three orthonormal columns over the reals.
+**11 December 2026.** This is a self-checked written result. There has been no independent mathematical review of the new argument. A later [Lean formalization](FORMALIZATION.md) covers the sharp bound and its attainment, not the equality classification. [The proof](sharp.md) and [paired block calculation](blocks.md) address the precise minimax question for six equal-norm rows and three orthonormal columns over the reals.
 
 ## Source comparison
 

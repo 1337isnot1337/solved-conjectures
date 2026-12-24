@@ -17957,7 +17957,10 @@ run_cmd do
     `JeffriesDiceTournaments.Ties.hardStep,
     `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
     `GrekosTypicalOrder.S_three_eq_five,
-    `GrekosTypicalOrder.gapLabelsStatement]
+    `GrekosTypicalOrder.gapLabelsStatement,
+    `GTZSixRows.exists_good_rows,
+    `GTZSixRows.exists_better_rows,
+    `GTZSixRows.attained]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
