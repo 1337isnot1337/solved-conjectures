@@ -58,6 +58,19 @@ MISSIONS = [
     "malek-subpermanent/proper-degree-equality",
     "erdos-granville-pomerance-spiro/dominant-family-density",
     "builder-blocker-general-position-complexity/goal",
+    "akbari-ghandehari-hadian-mohammadian-commuting-graphs/goal",
+    "simplex-sphere-cover/goal",
+    "tyomkyn-uzzell-twins/goal",
+    "random-sumset-progressions/goal",
+    "erdos-unit-dyadic/goal",
+    "erdos-1033-triangle-degree-sums/goal",
+    "soukup-induced-matching-short-orders/goal",
+    "bogo-li-pi17-partial-hasse/goal",
+    "djellout-yang-hayashi-yoshida-ldp/goal",
+    "parashar-gln-regular-principal-series/goal",
+    "malek-subpermanent/goal",
+    "steinerberger-small-average-eigenfunction-norms/goal",
+    "steinerberger-hyperbolic-geodesic-nonattainment/goal",
 ]
 
 

@@ -24,4 +24,8 @@ The earlier [independent-set inequality](cut.md), [structure at equality](extrem
 
 [Verification commands and self-audit](REVIEW.md) · [Sources and prior work](sources.md) · [Research issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361)
 
-Computer-assisted proof by OpenAI Codex in Cinna Davis’s research project. The proof here has had no independent mathematical review, external refereeing or local Lean verification. The finite checks use exact integer or rational arithmetic. The result does not rely on any earlier numerical flag-algebra lower bound.
+Computer-assisted proof by OpenAI Codex in Cinna Davis’s research project. The proof here has had no independent mathematical review or external refereeing, and the shared Lean package does not cover it. The finite checks use exact integer or rational arithmetic. The result does not rely on any earlier numerical flag-algebra lower bound.
+
+## External Lean proof of the mission goal
+
+[The independent-set cut inequality for Erdős 1033](../../integrations/prove2me/missions/erdos-1033-triangle-degree-sums/goal.lean) · [Lean proof](../../integrations/mission-proofs/sharp_cut_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the cut inequality for an independent set of high mean degree, a lemma of the written proof. Erdős Problem 1033 itself is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -25,3 +25,7 @@ A ZFC description of the product color classes gives a countable family of regre
 This is a component lemma for matchable pairs. The general ZFC question is separate.
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of the mission goal
+
+[Every countable edge coloring contains an induced monochromatic infinite matching](../../integrations/prove2me/missions/soukup-induced-matching-short-orders/goal.lean) · [Lean proof](../../integrations/mission-proofs/induced_matching.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is a ZFC necessary condition for a witness: every uncountable restriction contains a monochromatic induced matching. Whether a witness exists is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

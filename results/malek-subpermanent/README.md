@@ -25,3 +25,7 @@ Both internal reviews found no mathematical gap. The exact checker uses only Pyt
 ## External Lean proof of a mission statement
 
 [Equality for every proper degree at least two](../../integrations/prove2me/missions/malek-subpermanent/proper-degree-equality.lean) · [Lean proof](../../integrations/mission-proofs/proper_degree_equality.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the equality case for 2 ≤ k < n. The inequality itself is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of the mission goal
+
+[All-degree inequality for the negative endpoint transform](../../integrations/prove2me/missions/malek-subpermanent/goal.lean) · [Lean proof](../../integrations/mission-proofs/negative_transform.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers the endpoint inequality for every $`0\le k\le n`$; the case $`k=n`$ is the permanent inequality. The equality cases are the separate proof above. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

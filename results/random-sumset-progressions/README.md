@@ -1,6 +1,6 @@
 # The longest arithmetic progression in a random sumset
 
-**Proposed solution to the all-density question of Alon and Pham.** No Lean formalization, independent review or external refereeing. [Issue 1416](https://github.com/1337isnot1337/solved-conjectures/issues/1416) · [Sources and related work](SOURCES.md) · [Checks](AUDIT.md)
+**Proposed solution to the all-density question of Alon and Pham.** No independent review or external refereeing. The shared Lean package does not cover this result. [Issue 1416](https://github.com/1337isnot1337/solved-conjectures/issues/1416) · [Sources and related work](SOURCES.md) · [Checks](AUDIT.md)
 
 At the end of [*Random Cayley graphs and random sumsets*, §5, p. 17](https://arxiv.org/pdf/2509.02561v1#page=17), Alon and Pham ask for the typical length of the longest progression in $A+A$ at **every** inclusion probability, preferably to relative error tending to zero. They use the group of prime order. A deterministic relative estimate cannot hold for all probabilities, since at some thresholds even two different **positive** lengths have nonvanishing probability. We give the threshold laws there and the relative asymptotic throughout the range of growing lengths.
 
@@ -60,3 +60,7 @@ where $Z$ is standard normal, $G$ is standard Gumbel with distribution function 
 4. A positive finite limit of $H$ gives $M/N\to1$ by [the fixed-count analysis](TRANSITION.md), and $B/N\to1$. For $H\to0$ use Markov's inequality. These cases suffice by subsequence extraction, first for $H$ and then for $\log H/\log N$ when $H$ grows. No regularity of $q(N)$ is required.
 
 **Scope and credit.** The result concerns prime cyclic groups. It does not address all densities in the integer-interval counterpart. [Talia’s November 2026 manuscript](https://projectdiderot.com/papers/5d057251-728d-4e8b-924e-f2970a01c19d) already treats the fixed square-root and logarithmic scales, and its supplement treats broader ranges. Its finite expansion and run analysis are important inputs. The new parts here include the fixed-length laws, the conditional limit for arbitrarily slowly growing numbers of holes, the resulting change in fluctuation law and the assembly at all probabilities. See the [prior-work comparison](SOURCES.md).
+
+## External Lean proof of the mission goal
+
+[Fixed-length progression thresholds in random sumsets](../../integrations/prove2me/missions/random-sumset-progressions/goal.lean) · [Lean proof](../../integrations/mission-proofs/fixed_lengths.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers each fixed length $`k\ge4`$ and prime $`N`$: the limit, uniform in the density, of the probability that the sumset of a random subset has no $`k`$-term progression. It is a limit with no rate, in the sparse range only. The full all-density question of Alon and Pham is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
