@@ -1,6 +1,6 @@
 # A power saving for modular linear hashing in small prime universes
 
-**Partial theorem.** This is an author-checked argument for [Zamir's modular linear hashing problem](https://arxiv.org/pdf/2608.23502v2#page=16). There has been no independent review or Lean verification. See the [source and audit notes](audit.md) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1536).
+**Partial theorem.** This is an author-checked argument for [Zamir's modular linear hashing problem](https://arxiv.org/pdf/2608.23502v2#page=16). There has been no independent review. The theorems have since been [proved in Lean](FORMALIZATION.md). See the [source and audit notes](audit.md) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1536).
 
 ## 1. Result
 

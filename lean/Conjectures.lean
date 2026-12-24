@@ -2665,3 +2665,4 @@ import Conjectures.Erdos349Completeness
 import Conjectures.SwitchingMainEigenvalues
 import Conjectures.KoiranRealTau
 import Conjectures.LiStructure
+import Conjectures.ModularLinearHashing

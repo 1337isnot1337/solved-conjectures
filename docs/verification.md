@@ -1887,7 +1887,7 @@ python3 -O -B results/random-order-online-matching/check_perfect.py
 
 ## Zamir’s modular linear hashing problem
 
-Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. No independent review or Lean verification.
+Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. The small-prime bounds are proved in [`ModularLinearHashing.lean`](../lean/Conjectures/ModularLinearHashing.lean), part of the `scripts/verify_lean.sh` package gate. No independent review.
 
 ## Shapiro’s separated generators
 
