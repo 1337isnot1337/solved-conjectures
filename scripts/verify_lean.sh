@@ -9964,6 +9964,11 @@ modules=(
   Conjectures.SylverCoinage16.ThreeRounds
   Conjectures.SylverCoinage16.Translation
   Conjectures.SylverCoinage16
+  Conjectures.PropertyBProb
+  Conjectures.PropertyBExposure
+  Conjectures.PropertyBCompletion
+  Conjectures.PropertyBCodegree
+  Conjectures.PropertyBCodegreeAsymptotic
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -1484,7 +1484,7 @@ python3 -I -B results/erdos-810-typical-latin/check_latin_exponent.py
 python3 -I -O -B results/erdos-810-typical-latin/check_commutation.py
 ```
 
-The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [matrix check](../results/erdos-810-typical-latin/COMMUTATION.md#scope-and-checks) compares the trace and operator estimates on 4,096 templates and tests all identifications on one small cyclic example. The [proofs](../results/erdos-810-typical-latin/) give the asymptotic statements. There is no Lean verification.
+The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [matrix check](../results/erdos-810-typical-latin/COMMUTATION.md#scope-and-checks) compares the trace and operator estimates on 4,096 templates and tests all identifications on one small cyclic example. The [proofs](../results/erdos-810-typical-latin/) give the asymptotic statements. [Lean](../results/erdos-901-property-b/FORMALIZATION.md) proves the internal codegree theorem as part of the `scripts/verify_lean.sh` package gate; the exact intersection theorems are not formalized.
 
 ## Square-free cubes with three endpoint labels
 

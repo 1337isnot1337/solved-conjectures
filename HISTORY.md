@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the Property B internal codegree theorem
+
+New Lean modules prove the [internal codegree theorem](results/erdos-901-property-b/FORMALIZATION.md), with only the standard axioms. The exact-intersection theorems are not formalized, and the minimum size in Erdős Problem 901 remains open.
+
 ## 24 December 2026 — Lean proof of the Sylver Coinage fixed-reply and finite-memory theorems
 
 New Lean modules prove the [restrictions on strategies after the opening 16](results/sylver-coinage-16/FORMALIZATION.md), with only the standard axioms. The winner remains open.

@@ -18039,7 +18039,12 @@ run_cmd do
     `SylverCoinage16.no_two_rounds_pow,
     `SylverCoinage16.sixteen_odd_reply,
     `SylverCoinage16.no_finite_memory,
-    `SylverCoinage16.hutchings]
+    `SylverCoinage16.hutchings,
+    `PropertyB.codegree,
+    `PropertyB.deg_of_goodList,
+    `PropertyB.codegree_asymptotic,
+    `PropertyB.codegree_example,
+    `PropertyB.two_edges_large_intersection]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
