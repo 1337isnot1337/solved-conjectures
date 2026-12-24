@@ -2675,3 +2675,4 @@ import Conjectures.RandomCayleyIndependence
 import Conjectures.SzymanskiAlmostAll.Main
 import Conjectures.SylverCoinage16
 import Conjectures.PropertyBCodegreeAsymptotic
+import Conjectures.Green12Spectral

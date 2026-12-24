@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proofs of the Green 12 spectral and low-moment bounds
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2878](https://github.com/1337isnot1337/solved-conjectures/pull/2878) prove the [spectral and low-moment bounds](results/green-12-abelian-mobius-ladder/FORMALIZATION.md) for the ten-vertex Möbius ladder, with no assumed theorem. A set of density $`p`$ in an abelian group of order $`N`$ has at least $`p^{15}N^{10}`$ labelled ladders if every nonconstant Fourier coefficient has magnitude at most $`7p^2/10`$, or if a condition on three low moments holds. The spectral theorem covers finite weighted biregular hosts and every odd ladder length from five. The quarter-density theorem, the rooted bound and the sparse examples are not formalized, and Green’s Problem 12 remains open. The modules use only the standard axioms.
+
 ## 24 December 2026 — Lean proof of the Property B internal codegree theorem
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2876](https://github.com/1337isnot1337/solved-conjectures/pull/2876) prove the [internal codegree theorem](results/erdos-901-property-b/FORMALIZATION.md) for small families without a proper two-coloring, its asymptotic form and the large intersection of two edges, with no assumed theorem. The exact intersection theorems are not formalized, and the minimum size in Erdős Problem 901 remains open. The modules use only the standard axioms.
