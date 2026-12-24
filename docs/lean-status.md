@@ -976,6 +976,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 Research checkpoint. Lean checks all 448 witness rows and classifies the bound through index 100,000, with exactly the exceptions 2, 3 and 6. It also checks the 740 finite-sieve blocks and the arithmetic consequence of the integer margin. The sieve estimates and witness-existence argument beyond 100,000 remain open formalization tasks. [Scope and commands](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
 
+## Erdős–Turán and quantitative mixed representations
+
+**Partial Lean verification on research.** The [quantitative reflected-pattern theorem](../research/erdos-turan-additive-basis/SINGLE-SET.md) verifies the conclusion of Section 4 with constant 1/29 for natural logarithms using a different encoding. The self-count corollary assumes the basis contains a specified affine copy. The unrestricted conjecture remains open.
+
 ## Ruzsa’s question on progressions in uniform sets
 
 Complete. Lean proves [both theorems and Problem 3.2](../lean/Conjectures/RuzsaUniform.lean), including exact cardinalities, the simultaneous limit superior and the nonzero Fourier fourth moment. [Proof and audit](../research/deng-tidor-zhao-symmetric-progressions/coloring/audit.md) · [Receipt](verification/ruzsa-uniform-20261213/receipt.json). The result is published on `main` as [`results/ruzsa-uniform-progressions`](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/ruzsa-uniform-progressions), which this branch does not carry, so it has no row in the summary table above.
