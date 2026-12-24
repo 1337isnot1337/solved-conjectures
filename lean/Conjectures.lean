@@ -2668,3 +2668,4 @@ import Conjectures.LiStructure
 import Conjectures.ModularLinearHashing
 import Conjectures.MonophonicPrismFamily
 import Conjectures.SearlesFacets
+import Conjectures.GTZSixRowsSharp

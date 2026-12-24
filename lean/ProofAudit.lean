@@ -18006,7 +18006,10 @@ run_cmd do
     `Searles.chamber_facet_count,
     `Searles.many_facets,
     `Searles.finrank_chamber,
-    `Searles.searles_prediction_false]
+    `Searles.searles_prediction_false,
+    `GTZSixRows.exists_good_rows,
+    `GTZSixRows.exists_better_rows,
+    `GTZSixRows.attained]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
