@@ -1828,9 +1828,10 @@ coefficient proves that this tree is not elementary-positive.
 The original Python dynamic program and the vertex-deletion contribution
 argument remain alternative explanations. The formal development proves the
 main conclusions independently; it does not certify those Python programs
-or every numerical step of the alternative argument. The separate graph-
-distance and branching source `LiStructure` is outside this 44-module
-acceptance. Its dedicated verification closure also includes `LiBasic`.
+or every numerical step of the alternative argument. The [separate structure supplement](../results/li-coefficient-sign/LEAN.md#graph-distance-and-branch-vertices)
+proves that the ranks are actual distances, that the only branch vertices
+are 0 and 8, and that the distance classes have sizes 16 and 15.
+Its two-module check shares `LiBasic` with the original 44-module proof.
 
 [Theorem inventory, scope and attribution](../results/li-coefficient-sign/LEAN.md).
 The complete merged accepted-package gate remains separate. Earlier dated
