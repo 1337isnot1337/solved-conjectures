@@ -6,7 +6,7 @@
 
 **Status:** Written proof, computer-assisted in finitely many described places, all of which `verify.py` reproduces. It has been through one independent referee pass by a second model instance, which found no error; the minor gaps and notation remarks it raised are addressed in the note. [Referee report](https://github.com/1337isnot1337/solved-conjectures/issues/148#issuecomment-7057873740)
 
-**Lean status:** none. No Lean formalization is included.
+**Lean status:** none in the shared package.
 
 Primary source: J. D. Currie, *Words with factor complexity $`2n+1`$ and minimal critical exponent*, Electron. J. Combin. 33(3) (2026), #P3.31, [DOI 10.37236/14527](https://doi.org/10.37236/14527), Conjecture 19 (Figures 3 and 4); the same conjecture is Conjecture 1 (Figures 1 and 2) of [arXiv:2507.09387v3](https://arxiv.org/abs/2507.09387v3).
 
@@ -45,3 +45,7 @@ Optional checks, not run by CI: [`review/`](review) contains the standard-librar
 - [`PROOF.md`](PROOF.md): statement, reduction to three words, lemmas, proof, verification summary, referee pass and sources.
 - [`verify.py`](verify.py): standard-library check of the computer-assisted steps, with brute-force cross-checks.
 - [`review/`](review): the referee pass's independent scripts.
+
+## External Lean proof of the mission goal
+
+[Exact complexity and unattained exponent for every listed morphism](../../integrations/prove2me/missions/currie-conjecture-19/goal.lean) · [Lean proof](../../integrations/mission-proofs/all_source_images.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

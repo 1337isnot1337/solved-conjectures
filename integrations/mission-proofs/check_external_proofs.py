@@ -53,6 +53,10 @@ MISSIONS = [
     "de-berg-sadhukhan-spieksma-stable-domination-threshold/subcubic-barrier",
     "erdos-hajnal-ordinal-square-chromatic/pure-powers",
     "erdos-hajnal-szemeredi-independence/hall-separation",
+    "currie-conjecture-19/goal",
+    "claesson-dukes-steingrimsson-stack-sorting/goal",
+    "malek-subpermanent/proper-degree-equality",
+    "erdos-granville-pomerance-spiro/dominant-family-density",
 ]
 
 

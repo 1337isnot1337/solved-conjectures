@@ -12,4 +12,8 @@ This proves [Conjecture 2.4](https://arxiv.org/abs/0812.0143v2) in *Permutations
 - [Review, prior work and attribution](AUDIT.md)
 - [Reproduce the enumeration, arithmetic and base cases](verify.ps1)
 
-**Lean status:** not formalized.
+**Lean status:** not formalized in the shared package.
+
+## External Lean proof of the mission goal
+
+[Exact formula at every order n≥8](../../integrations/prove2me/missions/claesson-dukes-steingrimsson-stack-sorting/goal.lean) · [Lean proof](../../integrations/mission-proofs/count_at_most_n_minus_five.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the form with at most n − 5 passes. The exact-depth form is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
