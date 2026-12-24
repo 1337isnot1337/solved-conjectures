@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the large-sample local transversal bounds
+
+New Lean modules prove Theorems 1 and 2 on [local transversals](results/erdos-local-transversals/FORMALIZATION.md) for every fixed cover size, with only the standard axioms. The other results on the page are not formalized.
+
 ## 24 December 2026 — Lean proof of the sharp six-row GTZ bound
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2869](https://github.com/1337isnot1337/solved-conjectures/pull/2869) prove the sharp bound for [six equal-norm rows](results/gtz-real-submatrices/FORMALIZATION.md), its attainment and a strict improvement when no two rows are orthogonal. The classification of equality cases is not formalized, and the general conjecture remains open. The modules use only the standard axioms.
