@@ -24,6 +24,10 @@ and congruence steps on finite ranges.
 python3 results/erdos-granville-pomerance-spiro/verify.py
 ```
 
-**Lean status:** None.
+**Lean status:** none in the shared package.
 
 [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/47)
+
+## External Lean proof of a mission statement
+
+[Natural density of the two dominant primes](../../integrations/prove2me/missions/erdos-granville-pomerance-spiro/dominant-family-density.lean) · [Lean proof](../../integrations/mission-proofs/dominant_family_density.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6 and Claude Opus 5.5. This is the natural density (log 2)² of the family in the first row of the table. The preimage conclusion for that family is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

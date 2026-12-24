@@ -1,6 +1,6 @@
 # Malek's conjecture
 
-**Lean status:** partial. The scalar bounds in the slice argument and the strict comparison from the two estimates are checked. Their matrix hypotheses and the full equality classification remain written. [Lean source](../../lean/Conjectures/MalekSlice.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#malekslice)
+**Lean status:** partial. The scalar bounds in the slice argument and the strict comparison from the two estimates are checked. Their matrix hypotheses and the full equality classification are not in the shared package. [Lean source](../../lean/Conjectures/MalekSlice.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#malekslice)
 
 For every nonnegative doubly stochastic matrix $`A`$ of order $`n\ge2`$ and every subpermanent degree $`0\le k\le n`$,
 
@@ -21,3 +21,7 @@ This is the historical conjecture attributed to Malek in Cheon–Wanless's 2005 
 - [Coordination issue](https://github.com/1337isnot1337/solved-conjectures/issues/145)
 
 Both internal reviews found no mathematical gap. The exact checker uses only Python's standard library and tests scalar proof identities, not a finite set of matrices. Priority remains uncertain. A [Lean check](../../docs/verification/shared-lean-20261218.md#malekslice) covers scalar steps of the argument.
+
+## External Lean proof of a mission statement
+
+[Equality for every proper degree at least two](../../integrations/prove2me/missions/malek-subpermanent/proper-degree-equality.lean) · [Lean proof](../../integrations/mission-proofs/proper_degree_equality.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the equality case for 2 ≤ k < n. The inequality itself is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
