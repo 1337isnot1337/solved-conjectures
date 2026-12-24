@@ -30,6 +30,10 @@ The [pentagon cuts for Erdős 23](../research/erdos-triangle-free-bipartization/
 
 [The formal proof](../lean/Conjectures/MajorityTournament.lean) handles low outdegrees by induction. On each remaining tournament, cyclic shifts yield a coloring of score at most 18 and at most four changes repair it. [The verification guide](../research/majority-three-coloring/LEAN.md) explains the kernel-checked integer bounds, repair certificates and exact scope for [issue 1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).
 
+## Bermond–Thomassen and the exact digon threshold
+
+[DegreeOrder.lean](../research/bermond-thomassen-digons/DegreeOrder.lean) reduces the matching obstruction to two endpoint inequalities. [Omissions.lean](../research/bermond-thomassen-digons/Omissions.lean) assigns missing arcs by Hall’s theorem. [ExtremalDigons.lean](../research/bermond-thomassen-digons/ExtremalDigons.lean) builds both extremal examples and proves the equivalence for every admissible order and minimum out-degree.
+
 ## Majority three-coloring of regular digraphs
 
 The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines an incident degree argument with a pivotal probability estimate. The latter counts exact levels, checks an integer certificate at degree 85 and extends the bound to all larger degrees. [Averaging over nine positions](../research/majority-three-coloring/REGULAR-83.md) gives degrees 83 and 84. A [weighted comparison for lists](../research/majority-three-coloring/REGULAR-79.md) covers degrees 79 through 82. A [paired list estimate](../research/majority-three-coloring/REGULAR-LEAN.md#the-paired-comparison-at-77-and-78) gives degrees 77 and 78. The [degree-five proof](../lean/Conjectures/MajorityRegular/Marked.lean) applies when selected single arcs satisfy a local inequality, in particular when every vertex belongs to a digon. The [guide](../research/majority-three-coloring/REGULAR-LEAN.md) records formal coverage and the remaining hypotheses.
