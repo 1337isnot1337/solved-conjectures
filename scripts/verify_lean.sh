@@ -9939,6 +9939,14 @@ modules=(
   Conjectures.RandomCayleyIndependence.Thinning
   Conjectures.RandomCayleyIndependence.Weights
   Conjectures.RandomCayleyIndependence
+  Conjectures.SzymanskiAlmostAll.Abstract
+  Conjectures.SzymanskiAlmostAll.Cube
+  Conjectures.SzymanskiAlmostAll.Drift
+  Conjectures.SzymanskiAlmostAll.Estimates
+  Conjectures.SzymanskiAlmostAll.Legs
+  Conjectures.SzymanskiAlmostAll.Main
+  Conjectures.SzymanskiAlmostAll.Packing
+  Conjectures.SzymanskiAlmostAll.Walk
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

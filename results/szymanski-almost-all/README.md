@@ -37,6 +37,9 @@ can leave many requests unrouted. The exact conjecture remains open here.
 
 [Repetition cosets](REPETITION-COSETS.md) can instead route independent, arbitrarily large patches of requests when their coordinate blocks share a compatible order.
 
-**Lean status:** none. Written proof and finite checks. No independent
-mathematical review is claimed. Run `python3 -I -B verify.py` in this
+**Lean status:** partial. The almost-all routing theorem, with its weighted
+and partial-permutation forms, is formalized; the side notes are not.
+[Lean scope](FORMALIZATION.md)
+
+No independent mathematical review is claimed. Run `python3 -I -B verify.py` in this
 directory with Python 3.12 or later.
