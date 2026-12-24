@@ -55,7 +55,7 @@ Take a symmetric integer comparison digit $`U`$ with probabilities at the absolu
                     =\frac{u^2(2-u)(30-u)}{720}\ge0 .
 ```
 
-This proves the two-coordinate comparison without a compactness choice for $`m`$. The [exact arithmetic check](verify_prime_period_cube_pairs.py) also compares direct word-pair and lattice-overlap counts in quadratic prime-period quotients.
+This digit has $`\psi(\pi)=0`$. The direct bound $`\psi(t)\ge\cos^4(t/2)\ge0`$ suffices for the product comparison in (2). Strict positivity was used above to choose $`m`$ by compactness. The [exact arithmetic check](verify_prime_period_cube_pairs.py) also compares direct word-pair and lattice-overlap counts in quadratic prime-period quotients.
 
 ## Matching moments in the stable companion
 
