@@ -25,6 +25,12 @@ jobs:
         env:
           SHARD: ${{ inputs.shard }}
         run: scripts/verify_lean.sh --prebuild-group "$SHARD" 8
+      # One checker process for the whole package exhausts a runner's memory.
+      # The final job accepts only groups that were replayed here.
+      - name: Replay this group in the kernel
+        env:
+          SHARD: ${{ inputs.shard }}
+        run: scripts/verify_lean.sh --replay-group "$SHARD" 8
       # Archive only project outputs; each runner fetches its own Mathlib cache.
       - name: Archive project build
         run: tar -cf "$RUNNER_TEMP/build.tar" -C lean .lake/build

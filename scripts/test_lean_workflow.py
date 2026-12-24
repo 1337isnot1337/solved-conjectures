@@ -36,7 +36,11 @@ class LeanWorkflowTests(unittest.TestCase):
         self.assertIn("      fail-fast: false\n", job)
         self.assertIn("        shard: [0, 1, 2, 3, 4, 5, 6, 7]\n", job)
         self.assertIn("      shard: ${{ matrix.shard }}\n", job)
-        self.assertIn('scripts/verify_lean.sh --prebuild-group "$SHARD" 8', self.stage)
+        steps = [self.stage.index(step) for step in (
+            'run: scripts/verify_lean.sh --prebuild-group "$SHARD" 8\n',
+            'run: scripts/verify_lean.sh --replay-group "$SHARD" 8\n',
+            "- name: Archive project build", "- uses: actions/upload-artifact@v4")]
+        self.assertEqual(steps, sorted(steps))
         self.assertNotIn("actions/download-artifact", self.stage)
         self.assertNotIn("strategy:", self.stage)
 
@@ -54,7 +58,7 @@ class LeanWorkflowTests(unittest.TestCase):
         self.assertIn("PREBUILD_RESULT: ${{ needs.prebuild.result }}", final)
         self.assertIn('run: test "$PREBUILD_RESULT" = success', final)
         self.assertLess(final.index('test "$PREBUILD_RESULT"'), final.index("actions/checkout"))
-        self.assertIn("run: scripts/verify_lean.sh --finalize", final)
+        self.assertIn("run: scripts/verify_lean.sh --finalize 8\n", final)
         for source in (self.workflow, self.stage):
             self.assertNotIn("continue-on-error:", source)
 
@@ -67,7 +71,7 @@ class LeanWorkflowTests(unittest.TestCase):
         self.assertIn('run: python3 scripts/lean_delta.py "$MODE"', final)
         self.assertIn("if: " + scoped, final)
         for step in ("Require all prebuild groups", "actions/download-artifact@v4",
-                     "Restore project build", "Audit all project axioms and recheck compiled proofs"):
+                     "Restore project build", "Audit all project axioms and require every group replay"):
             self.assertIn(step + "\n        if: " + full, final)
 
     def test_artifacts_are_current_run_only_and_support_failed_job_reruns(self):

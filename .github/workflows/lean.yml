@@ -131,6 +131,6 @@ jobs:
           done
           df -h "$RUNNER_TEMP"
           free -h
-      - name: Audit all project axioms and recheck compiled proofs
+      - name: Audit all project axioms and require every group replay
         if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
-        run: scripts/verify_lean.sh --finalize
+        run: scripts/verify_lean.sh --finalize 8

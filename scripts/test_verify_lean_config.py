@@ -79,13 +79,31 @@ mock_lake() {
 
     def test_finalize_preserves_all_final_gates(self):
         source = (ROOT / "lean/lakefile.toml").read_text()
-        result, _, commands = self.run_setup(source, fail_build=False, args=("--finalize",))
+        result, _, commands = self.run_setup(source, fail_build=False, args=("--finalize", "8"))
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(len(commands), 3)
         self.assertEqual(commands[0], "build")
         self.assertEqual(commands[1],
                          "env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean")
-        self.assertTrue(commands[2].startswith("env python3 ../scripts/replay_lean.py "))
+        self.assertTrue(commands[2].startswith(
+            "env python3 ../scripts/replay_lean.py --covered-by 8 "))
+        self.assertEqual(commands[2].split()[5:], self.registered())
+
+    def registered(self):
+        source = (ROOT / "scripts/verify_lean.sh").read_text()
+        return source.split("modules=(\n", 1)[1].split("\n)\n", 1)[0].split()
+
+    def test_group_replay_runs_only_the_checker(self):
+        source = (ROOT / "lean/lakefile.toml").read_text()
+        result, _, commands = self.run_setup(
+            source, fail_build=False, args=("--replay-group", "3", "8"))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(len(commands), 1)
+        self.assertTrue(commands[0].startswith(
+            "env python3 ../scripts/replay_lean.py --group 3 8 "))
+        self.assertEqual(commands[0].split()[6:], self.registered())
+        result, _, _ = self.run_setup(source, args=("--replay-group", "3", "8"))
+        self.assertEqual(result.returncode, 73, result.stderr)
 
     def test_finalize_stops_on_failed_gate(self):
         source = (ROOT / "lean/lakefile.toml").read_text()
@@ -93,7 +111,7 @@ mock_lake() {
         for command, expected in (("build", ["build"]), (audit, ["build", audit])):
             with self.subTest(command=command):
                 result, _, commands = self.run_setup(
-                    source, fail_build=False, args=("--finalize",), fail_command=command)
+                    source, fail_build=False, args=("--finalize", "8"), fail_command=command)
                 self.assertEqual(result.returncode, 74, result.stderr)
                 self.assertEqual(commands, expected)
 
@@ -102,7 +120,8 @@ mock_lake() {
         for args in (("--prebuild-shard",), ("--prebuild-shard", "0", "0"),
                      ("--prebuild-shard", "4", "4"), ("--prebuild-shard", "-1", "4"),
                      ("--prebuild-shard", "x", "4"), ("--prebuild-shard", "0", "999999"),
-                     ("--finalize", "extra")):
+                     ("--finalize",), ("--finalize", "extra"), ("--finalize", "0"),
+                     ("--finalize", "8", "extra"), ("--replay-group", "0")):
             with self.subTest(args=args):
                 result, _, commands = self.run_setup(source, fail_build=False, args=args)
                 self.assertNotEqual(result.returncode, 0)

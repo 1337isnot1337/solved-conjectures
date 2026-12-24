@@ -9880,9 +9880,18 @@ elif [[ "${1:-}" == --prebuild-shard ]]; then
   end=$(( ${#modules[@]} * (index + 1) / count ))
   prebuilds=("${modules[@]:start:end-start}")
   prebuild_only=true
+elif [[ "${1:-}" == --replay-group ]]; then
+  if (( $# != 3 )); then
+    echo 'Usage: --replay-group INDEX COUNT (zero-based)' >&2
+    exit 2
+  fi
+  # Replay the objects that --prebuild-group built with the same arguments.
+  lake env python3 ../scripts/replay_lean.py --group "$2" "$3" "${modules[@]}"
+  exit 0
 elif [[ "${1:-}" == --finalize ]]; then
-  if (( $# != 1 )); then
-    echo '--finalize takes no arguments' >&2
+  # COUNT build groups, each already built and replayed, are in place.
+  if (( $# != 2 )) || [[ ! "$2" =~ ^[1-9][0-9]{0,5}$ ]]; then
+    echo 'Usage: --finalize COUNT' >&2
     exit 2
   fi
   prebuilds=()
@@ -9908,6 +9917,11 @@ if [[ "$prebuild_only" == true ]]; then
 fi
 lake build
 lake env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
-# Stage exactly the accepted objects, then use the unchanged pinned checker
-# on the two project namespaces. This avoids one full path scan per module.
-lake env python3 ../scripts/replay_lean.py "${modules[@]}"
+# Stage exactly the accepted objects, then run the unchanged pinned checker on
+# each build group. Hosted groups have done this already; check that they cover
+# every accepted module.
+if [[ "${1:-}" == --finalize ]]; then
+  lake env python3 ../scripts/replay_lean.py --covered-by "$2" "${modules[@]}"
+else
+  lake env python3 ../scripts/replay_lean.py "${modules[@]}"
+fi
