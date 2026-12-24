@@ -6,11 +6,35 @@ Let $`G`$ be a minimum-order, minimum-edge counterexample, and let $`x`$ have de
 
 If two different paths of one optimum end at the two respective ports, extend the two paths to $`x`$. If one path ends at $`u`$ and avoids $`v`$, extend it along the whole ear. Both contradict minimality. Hence all ending paths at either port in an optimum pass through the opposite port. Mixed parity in $`H`$ is impossible: expose the even-degree port on at least two ending paths, and the odd-degree port has an endpoint in every partition, allowing distinct ending paths.
 
-## Eliminating odd/odd by a published path-cycle lemma
+## The support chord is not a bridge
 
-If both ports are odd, the absence of distinct ending paths forces both to be the ends of a single path $`P`$ in any optimum. Together with the ear this closes a cycle $`C`$. Some other path $`Q`$ meets $`P`$: if none did, connectedness would make $`H`$ a path, contrary to $`p(H)=k`$ with $`|V(H)|\ge3`$. The new vertex $`x`$ has degree two in $`C\cup Q`$, so [Arumugam–Hamid–Abraham, Lemma 18](https://doi.org/10.1155/2013/721051) partitions that union into two paths. Replace $`P,Q`$ by these two, contradicting the counterexample. Thus both ports are even in $`H`$. They cannot both be exposed in one optimum, as either positive even endpoint count permits the distinct-path extension.
+Suppose $`uv`$ is a bridge of $`H`$. The ports have the same parity in $`H`$ by the preceding argument.
 
-The chord $`uv`$ is not a bridge of $`H`$. If it were, each port would have odd degree on its side. Join one endpoint path on each side along $`uv`$, and add the ear as one path, so the cost is at most the sum of the smaller ceilings. As the side orders sum to $`2k-1`$, this sum is $`k`$. Finally suppose a port, say $`u`$, has degree two in $`H`$, with other neighbor $`w`$. Since $`uv`$ is not a bridge, deleting $`u`$ leaves $`H-u`$ connected. If $`vw`$ is absent, add it to $`H-u`$, use an inductive partition on $`2k-2`$ vertices, replace $`vw`$ in its covering path by $`v-x-u-w`$, and cover $`uv`$ separately. If $`vw`$ is present, in the partition of $`H-u`$ replace that edge by $`v-u-w`$ and add a path $`w-v-x-u`$. Both give at most $`k`$ paths in $`G`$. The remaining lock therefore needs both ports of degree at least four in $`H`$ and odd degree at least five in $`G`$.
+If both degrees are even, each port has odd degree in its component of $`H-uv`$. Partition each component inductively. Each partition has a path ending at its port. Joining these two paths across $`uv`$ saves one path, enough to add the ear $`u-x-v`$. The two orders sum to $`2k-1`$, so their ceilings sum to $`k`$.
+
+If both degrees are odd, each optimum of $`H`$ has a path joining the ports, since both are exposed and distinct ending paths are impossible. The bridge forces this path to be the single edge $`uv`$. By connectivity and $`|V(H)|\ge3`$, some other path $`Q`$ meets a port, say $`u`$. It avoids $`v`$ because it avoids the bridge. Split $`Q`$ at $`u`$, allowing a half of length zero. From the first half continue along $`uv`$ and from the other along $`u-x-v`$. These two simple paths replace $`Q`$ and the singleton while covering the ear. Both parity cases contradict $`p(G)>k`$.
+
+This excludes degree one at either port in $`H`$. Finally suppose a port, say $`u`$, has degree two in $`H`$, with other neighbor $`w`$. Since $`uv`$ is not a bridge, deleting $`u`$ leaves $`H-u`$ connected. If $`vw`$ is absent, add it to $`H-u`$, use an inductive partition on $`2k-2`$ vertices, replace $`vw`$ in its covering path by $`v-x-u-w`$, and cover $`uv`$ separately. If $`vw`$ is present, in the partition of $`H-u`$ replace that edge by $`v-u-w`$ and add a path $`w-v-x-u`$. Both give at most $`k`$ paths in $`G`$. Thus the two neighbors of $`x`$ have the same degree parity in $`G`$. Either both degrees are even and at least four, or both are odd and at least five.
+
+## Correction of 24 December 2026
+
+An earlier argument invoked [Arumugam, Hamid and Abraham, Lemma 18](https://doi.org/10.1155/2013/721051) to exclude odd degrees at both ports in $`H`$. We withdraw that exclusion. The inference used here was that a cycle $`C`$ and an edge-disjoint path $`Q`$ meeting it can always be partitioned together into two simple paths if some cycle vertex lies outside $`Q`$. The following examples disprove that inference, even if $`Q`$ must contain the chord joining the neighbors of the omitted vertex in the second example.
+
+Use vertices $`0,\pm1,\ldots,\pm m`$. Each row gives consecutive vertices of the indicated walk.
+
+```text
+m = 5
+C   0  1  2  4  3  5 -5 -3 -4 -2 -1  0
+Q   5  4  1  3  2 -2 -3 -1 -4 -5
+
+m = 6
+C   0  1  2  3  4  5  6 -6 -5 -4 -3 -2 -1  0
+Q   6  4  2  5  3  1 -1 -3 -5 -2 -4 -6
+```
+
+There are $`4m`$ edges, so two paths would both have to be Hamiltonian. Each would use one edge at $`0`$ and hence start there. Their other ends must be $`m`$ and $`-m`$, the two odd-degree vertices. The first steps lead to opposite signs. After leaving $`0`$ there are just two edges between signs, one of which joins $`m`$ to $`-m`$. If either path ends on its starting side, both do, and each needs both crossing edges to visit the other side. Otherwise each crosses exactly once. The path crossing from $`m`$ to $`-m`$ or vice versa then enters its destination side at its final vertex and misses every other vertex there. This proves the impossibility. Splitting the cycle at a single edge and retaining $`Q`$ gives three paths.
+
+These examples address only the inference about the union. They satisfy Gallai's bound. Claude Opus 5.6 researchers found the examples and checked the replacement arguments for Cinna Davis. Codex wrote the corrections and ran the finite checks. The checker exhausts two-path partitions of the two examples. Its separate tests on sampled contacts give no general absorption theorem.
 
 ## Walecki partitions with a free marked path
 

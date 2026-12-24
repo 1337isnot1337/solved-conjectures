@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check small-contact switches and the marked Walecki construction."""
+"""Check two obstructions, sampled contacts and the marked Walecki construction."""
 from itertools import combinations
 from random import Random
 
@@ -121,6 +121,25 @@ def two_cover(host):
     return any(dfs(v, {v}, 0) for v in adj)
 
 
+def check_absorption_obstructions():
+    for m, cycle, path in [
+        (5, [0, 1, 2, 4, 3, 5, -5, -3, -4, -2, -1, 0],
+         [5, 4, 1, 3, 2, -2, -3, -1, -4, -5]),
+        (6, [0, 1, 2, 3, 4, 5, 6, -6, -5, -4, -3, -2, -1, 0],
+         [6, 4, 2, 5, 3, 1, -1, -3, -5, -2, -4, -6]),
+    ]:
+        vertices = set(range(-m, m + 1))
+        assert cycle[0] == cycle[-1] == 0 and len(cycle) == 2*m + 2
+        assert set(cycle) == vertices and (cycle[1], cycle[-2]) == (1, -1)
+        assert len(path) == 2*m and set(path) == vertices - {0}
+        assert (path[0], path[-1]) == (m, -m)
+        assert ((-1, 1) in edges(path)) == (m == 6)
+        host = edges(cycle) | edges(path)
+        assert len(host) == 4*m
+        assert not two_cover(host)
+        covers([cycle[:-1], cycle[-2:], path], host)
+
+
 def contacts():
     rng = Random(5838)
     counts = [0]*6
@@ -143,5 +162,7 @@ def contacts():
 
 
 if __name__ == "__main__":
+    check_absorption_obstructions()
+    print("11- and 13-vertex path-cycle obstructions need three paths")
     print(f"{dense()} dense marked constructions passed")
-    print(f"1500 path-cycle contacts checked by number of extra contacts: {contacts()}")
+    print(f"1500 sampled path-cycle contacts checked by number of extra contacts: {contacts()}")
