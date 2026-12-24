@@ -1,7 +1,8 @@
 # Sources and audit of the hypercube routing bound
 
 Author audit dated 11 December 2026. This is a partial result, with no
-independent review, refereeing or Lean verification.
+independent review or refereeing. A later [Lean formalization](FORMALIZATION.md)
+covers the almost-all routing theorem.
 
 ## Source comparison
 

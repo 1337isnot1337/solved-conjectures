@@ -18025,7 +18025,11 @@ run_cmd do
     `RandomCayleyIndependence.overlap_resample,
     `RandomCayleyIndependence.polynomial_scores,
     `RandomCayleyIndependence.polynomial_scores_probability,
-    `RandomCayleyIndependence.selection_low_degree]
+    `RandomCayleyIndependence.selection_low_degree,
+    `SzymanskiRouting.almost_every_request,
+    `SzymanskiRouting.Serves.exists_weighted,
+    `SzymanskiRouting.almost_every_request_card,
+    `SzymanskiRouting.almost_every_partial_request]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
