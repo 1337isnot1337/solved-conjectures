@@ -2661,3 +2661,4 @@ import Conjectures.GrekosTypicalOrder.ChangeModulus
 import Conjectures.GrekosTypicalOrder.ClassSize
 import Conjectures.GrekosTypicalOrder.ClassWindowMany
 import Conjectures.ErdosHajnalLifts
+import Conjectures.Erdos349Completeness
