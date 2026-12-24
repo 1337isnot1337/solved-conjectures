@@ -18,7 +18,7 @@ Curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). External contr
 | **6.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | 🟡 | **44.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
 | **7.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **45.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | 🟡 |
 | **8.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **46.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | ⬜ |
-| **9.** [Johnson's conjecture](results/johnson-pfaffian/) | 🟡 | **47.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ⬜ |
+| **9.** [Johnson's conjecture](results/johnson-pfaffian/) | 🟡 | **47.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
 | **10.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | ⬜ | **48.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | ⬜ |
 | **11.** [Erdős Problem 607: line-size sets](results/erdos-607-line-sizes/) | ✅ | **49.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | 🟡 |
 | **12.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **50.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ⬜ |

@@ -12,6 +12,8 @@ The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of
 
 [Best split scores](start-cuts.md) use the pairs missed by doubles to score all ten cuts. At any fixed root at least 108 six-sets admit a score at most 48, and at least 904 admit a score at most 49.
 
+[Extending five-sets](extensions.md) gives at least five six-sets with a legal split of score at most 46 at every prescribed root. A score of at most 39 suffices for completion.
+
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.
 
 ## The test

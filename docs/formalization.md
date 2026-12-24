@@ -30,13 +30,25 @@ The [pentagon cuts for Erdős 23](../research/erdos-triangle-free-bipartization/
 
 [The formal proof](../lean/Conjectures/MajorityTournament.lean) handles low outdegrees by induction. On each remaining tournament, cyclic shifts yield a coloring of score at most 18 and at most four changes repair it. [The verification guide](../research/majority-three-coloring/LEAN.md) explains the kernel-checked integer bounds, repair certificates and exact scope for [issue 1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).
 
+## Bermond–Thomassen and the exact digon threshold
+
+[DegreeOrder.lean](../research/bermond-thomassen-digons/DegreeOrder.lean) reduces the matching obstruction to two endpoint inequalities. [Omissions.lean](../research/bermond-thomassen-digons/Omissions.lean) assigns missing arcs by Hall’s theorem. [ExtremalDigons.lean](../research/bermond-thomassen-digons/ExtremalDigons.lean) builds both extremal examples and proves the equivalence for every admissible order and minimum out-degree.
+
 ## Majority three-coloring of regular digraphs
 
 The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines an incident degree argument with a pivotal probability estimate. The latter counts exact levels, checks an integer certificate at degree 85 and extends the bound to all larger degrees. [Averaging over nine positions](../research/majority-three-coloring/REGULAR-83.md) gives degrees 83 and 84. A [weighted comparison for lists](../research/majority-three-coloring/REGULAR-79.md) covers degrees 79 through 82. A [paired list estimate](../research/majority-three-coloring/REGULAR-LEAN.md#the-paired-comparison-at-77-and-78) gives degrees 77 and 78. The [degree-five proof](../lean/Conjectures/MajorityRegular/Marked.lean) applies when selected single arcs satisfy a local inequality, in particular when every vertex belongs to a digon. The [guide](../research/majority-three-coloring/REGULAR-LEAN.md) records formal coverage and the remaining hypotheses.
 
+## Erdős–Turán and quantitative mixed representations
+
+[Tags.lean](../research/erdos-turan-additive-basis/Tags.lean) constructs a fixed set with ordered self cap exactly four. [MixedTransfer.lean](../research/erdos-turan-additive-basis/MixedTransfer.lean) turns local density into mixed representations. [SingleSet.lean](../research/erdos-turan-additive-basis/SingleSet.lean) proves the square-root logarithmic estimate for all large real cutoffs, simultaneously over a growing range of affine copies.
+
 ## Ruzsa’s question on progressions in uniform sets
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../research/deng-tidor-zhao-symmetric-progressions/coloring/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
+
+## Frankl’s graph formulation and sharp conditional path thresholds
+
+[PathWords.lean](../research/frankl-conditional-path-occupancy/PathWords.lean) counts completions and propagates the two finite inequalities. [PathFibres.lean](../research/frankl-conditional-path-occupancy/PathFibres.lean) identifies the count with maximal independent sets in each exterior trace. [PathExamples.lean](../research/frankl-conditional-path-occupancy/PathExamples.lean) gives bipartite witnesses for sharpness.
 
 ## Meyniel’s conjecture and two-turn staging
 
@@ -84,6 +96,10 @@ Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, an
 
 Adam Benazouz formalized all six matrices in Conjecture 4.1 for every integer parameter at least two. Two independent strict builds, transitive axiom audits and stock-kernel runs verified 322 declarations across five modules and all seven registered endpoints. [Theorems](../lean/Conjectures/WangYangFussNarayana.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-wang-yang-fuss-narayana-20261126/receipt.json) · [Original contribution](https://github.com/1337isnot1337/solved-conjectures/pull/840).
 
+## Conway’s 99-graph and the two real square spans
+
+[SquareSpans.lean](../research/conway-99-transport/SquareSpans.lean) combines the ordered transport theorem with a maximum argument for signed and unsigned incidence. [SquareDimensions.lean](../research/conway-99-transport/SquareDimensions.lean) counts the edge coordinates and computes the two incidence ranks by duality.
+
 ## Square-root-logarithmic growth of nonreal transportation roots
 
 Lean proves the full-support counterexample and the square-root-logarithmic growth of nonreal roots, counted with multiplicity, for the Ehrhart numerators of the actual lattice polytopes. [Complete theorem](../lean/Conjectures/TransportationGrowthTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-transportation-growth-20261126/receipt.json).
@@ -112,6 +128,10 @@ Lean proves the pointwise transfer inequality, the dimension threshold, the four
 
 [RectangleCopies.lean](../research/erdos-158-b22-liminf/RectangleCopies.lean) proves the gap rule and constructs attaining sets. [ChartCount.lean](../research/erdos-158-b22-liminf/ChartCount.lean) counts positive normalized steps and proves equality for four points under the cap of two. The [proof and replay](../research/erdos-158-b22-liminf/RECTANGLES.md) use the published digit charts. The lower-density question remains open.
 
+## Erdős 1158 and the binary rank obstruction
+
+[BinaryBoxes.lean](../research/erdos-1158-four-dimensional-box/BinaryBoxes.lean) bounds the order of the binary offset Latin square by eight, verifies an attaining square and applies the plane and rank reductions from the published Lean module to all three splits of a four-part scalar lift.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).
@@ -119,6 +139,10 @@ Lean proves all three original questions, the lower bound from the two largest a
 ## Erdős–Gyárfás’s point-degree spectrum conjecture
 
 Lean bounds the degree spectrum in every finite linear space, rules out the proposed square-root deficit and proves the same linear bound for real planar point sets. [Lean proof](../lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean) · [Kernel receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-erdos-gyarfas-spectrum-20261126/receipt.json).
+
+## Vizing’s domination conjecture and equality in saturation
+
+[Saturation.lean](../research/vizing-conjecture/Saturation.lean) proves the weighted projection bound and shows why equality forces a nontrivial join when the partner domination number is below its order and every fiber has at least that size. [PackingExample.lean](../research/vizing-conjecture/PackingExample.lean) computes the earlier packing parameter for a clique with a private leaf per vertex.
 
 ## Fiscus–Hurlbert–Myzelev–Pence’s even-grid conjecture
 

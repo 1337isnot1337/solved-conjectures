@@ -44,6 +44,10 @@ The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#c
 
 [The weighted pentagon proof](../research/erdos-triangle-free-bipartization/PENTAGON-CUTS.md) checks the minimum-product bound, equality criteria and the transfer to triangle-free graphs that become bipartite on deleting a vertex. The general triangle-free case remains open.
 
+## Bermond–Thomassen and the exact digon threshold
+
+**Partial Lean verification on research.** The [exact degree–order threshold](../research/bermond-thomassen-digons/ENDPOINTS.md) characterizes when a minimum out-degree forces a given number of disjoint two-cycles. The conjecture allows longer cycles and remains open.
+
 ## Majority three-coloring of regular digraphs
 
 **Partial Lean proof on research.** The [regular family](../lean/Conjectures/MajorityRegular.lean) covers degrees 0 through 4, degree 6, every degree at least 77 and a [marked-arc criterion at degree five](../lean/Conjectures/MajorityRegular/Marked.lean). The [verification guide](../research/majority-three-coloring/REGULAR-LEAN.md) explains the reduction to 36 odd degrees from 5 through 75. [Question 4](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open.
@@ -51,6 +55,10 @@ The [Hajós supplement](../research/hajos-cycle-decomposition/TWO-OMISSIONS.md#c
 ## Strong Target pebbling on research
 
 For graphs satisfying the [common-neighbour condition](../research/strong-target/ROUTING.md#statement), [Lean proves](../research/strong-target/StrongTarget.lean) the full support discount $\pi(G,D)+s\le\pi_t(G)+1$ and the exact single-target threshold. The [move equivalence](../research/strong-target/PebblingSemantics.lean) checks the interpretation of both least masses. All 11 modules passed [local kernel replay](../research/strong-target/VERIFICATION.md#reproduction). General graphs remain outside this result.
+
+## Frankl’s graph formulation and sharp conditional path thresholds
+
+**Partial Lean verification on research.** The [conditional path theorem](../research/frankl-conditional-path-occupancy/FINITE.md) gives the exact thresholds of 11 and 14 vertices for an adjacent pair with probabilities at most one half and strictly below one half, respectively. The pair is fixed across exterior traces. The weighted limit and the full union-closed sets conjecture are outside this verification.
 
 ## Meyniel’s conjecture and two-turn staging
 
@@ -90,6 +98,10 @@ Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, an
 
 Adam Benazouz formalized all six matrices in Conjecture 4.1 for every integer parameter at least two. Two independent strict builds, transitive axiom audits and stock-kernel runs verified 322 declarations across five modules and all seven registered endpoints. [Theorems](../lean/Conjectures/WangYangFussNarayana.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-wang-yang-fuss-narayana-20261126/receipt.json) · [Original contribution](https://github.com/1337isnot1337/solved-conjectures/pull/840).
 
+## Conway’s 99-graph and the two real square spans
+
+**Partial Lean verification on research.** Assuming the strongly regular parameters (99, 14, 1, 2), the [two square spans](../research/conway-99-transport/SQUARES.md) are the real cycle space of dimension 595 and the unsigned incidence kernel of dimension 594. Existence of the graph remains open.
+
 ## Square-root-logarithmic growth of nonreal transportation roots
 
 Lean proves the full-support counterexample and the square-root-logarithmic growth of nonreal roots, counted with multiplicity, for the Ehrhart numerators of the actual lattice polytopes. [Complete theorem](../lean/Conjectures/TransportationGrowthTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-transportation-growth-20261126/receipt.json).
@@ -114,6 +126,10 @@ Lean proves the uniform count, existence from order 84, the limiting lower densi
 
 **Partial Lean verification on research.** The [rectangle count](../research/erdos-158-b22-liminf/RECTANGLES.md) gives exact translate maxima for sets with at most three unordered representations per sum. Under the cap of two, it proves a sharp coefficient for nondegenerate rectangles. The lower-density question remains open.
 
+## Erdős 1158 and the binary rank obstruction
+
+**Partial Lean verification on research.** The [binary rank theorem](../research/erdos-1158-four-dimensional-box/BINARY.md) adds dimensions six and seven over the two-element field. The larger even fields in those dimensions and the unrestricted extremal exponent remain outside this verification.
+
 ## Nathanson’s linear-form Sidon systems
 
 Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Sharp limit theorems](../lean/Conjectures/NathansonSidonSharpTheorems.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nathanson-sidon-sharp-20261126/receipt.json).
@@ -121,6 +137,10 @@ Lean proves all three original questions, the lower bound from the two largest a
 ## Erdős–Gyárfás’s point-degree spectrum conjecture
 
 Lean bounds the degree spectrum in every finite linear space, rules out the proposed square-root deficit and proves the same linear bound for real planar point sets. [Lean proof](../lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean) · [Kernel receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-erdos-gyarfas-spectrum-20261126/receipt.json).
+
+## Vizing’s domination conjecture and equality in saturation
+
+**Partial Lean verification on research.** The [strict quotient bound](../research/vizing-conjecture/SATURATION.md) applies when every fiber has size at least the partner domination number, which must be at least three and below the partner order. Strict Vizing follows for domination-preserving quotients. The general conjecture remains open.
 
 ## Fiscus–Hurlbert–Myzelev–Pence’s even-grid conjecture
 
@@ -355,7 +375,7 @@ proofs are documented separately in the catalogue and result package.
 | Johnson's conjecture | Partial | Lean defines the actual Pfaffian as a signed sum over matchings, proves its diagonal scaling and cyclic rotation identities, checks the source bound for all matchings on four ordered nodes, and proves the product-improving, span-decreasing local uncrossing step. Lean also proves the all-order source kernel interval-factor decomposition, the interval twin-vertex pigeonhole lemma and the endpoint deduction from nonnegative prefix sums. Lean constructs the adjacent-vertex involution on canonical matchings and proves it has no fixed points off the matched adjacent edge. Over any commutative ring, Lean proves crossing-parity reversal, cancellation off the adjacent edge for twin rows, and the full twin-row deletion identity after relabeling the residual matchings to the smaller standard vertex set. Lean also proves the sparse-support alternative: an uncovered vertex gives zero, otherwise the interval matrix has a deletable twin pair and reduces to a smaller interval matrix with grouped coefficients. Lean proves coefficientwise nonnegativity and homogeneity of the interval-matrix Pfaffian polynomial in every even order, and nonnegativity for arbitrary nonnegative real interval coefficients. Lean also proves nonnegativity of the bordered prefix matching sums. Lean proves the first-row expansion and an endpoint bound in terms of the final prefix difference. Lean identifies that difference with the smaller principal Pfaffian and proves the source endpoint inequality for every positive even order. The general matching induction and the full repository gate remain open. |
 | Brown–Mol's conjecture | Complete | Lean proves the explicit 1001-vertex counterexample and that all sufficiently large members of the literal tree family have diameter four and a nonzero subtree root in the forbidden disk. It counts actual connected induced vertex sets and establishes the infinite family through local analytic inverses and logarithmic derivatives. Strict standalone compilation, all-owned axiom audit and stock-kernel replay passed; the combined repository gate is pending. |
 | Ekhad–Zeilberger’s most unfair bet conjecture | Not formalized | Written proof of the extremal bound, with a finite exact comparison of pairs. |
-| Kauers–Koutschan recurrence conjecture | Not formalized | Written proof and exact symbolic verification of both recurrences for all lengths. |
+| Kauers–Koutschan recurrence conjecture | Complete | Lean proves [Conjecture 10](../lean/Conjectures/KauersKoutschanConjecture.lean) for the actual A189281 permutation count and the published order-eight operator at every natural index, and the [order-thirteen supplement](../lean/Conjectures/KauersKoutschanSupplement.lean) for the same count. An [operator check](../research/a189281-operator-audit/README.md) matches the factored form to the expanded recurrence. [Scope and receipts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kauers-koutschan-recurrence/FORMALIZATION.md). |
 | Kovalev's conjecture | Partial | Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Real inequalities and moment calculation](../lean/Conjectures/KovalevHardySeparation.lean) · [Research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/3c444518c43bae6653a91259924040b191daaf31/docs/verification/lean-kovalev-hardy-separation-20261126/receipt.json). |
 | Roos–Seiringer's conjecture | Not formalized | Complete proposed computer-assisted proof of the full radial Dirichlet kernel assertion. Analytic tails and an essential exact certificate over 184 closed intervals cover the entire positive real axis; source scaling covers all positive chemical potentials. Two independent mathematical/code reviews, a separate priority audit and full replays passed. The unaveraged kernel is outside the claim. No Lean formalization is claimed. |
 | Dospolova–Germanskov–Zaporozhets's conjecture | Partial | Lean checks the positive factorial family, exact ultra-log-concavity and scaled ratios, countable-limit step, and strict expected sample range for an actual Gaussian process under almost-sure boundedness and deterministic local-range-limit assumptions. Intrinsic volumes, determinism of those local limits, and Vitale's limiting theorem remain unformalized. Strict source compilation, isolated kernel replay and endpoint axiom checks passed; full repository gate pending. |
@@ -955,6 +975,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 ## Erdős–Selfridge least-common-multiple witnesses
 
 Research checkpoint. Lean checks all 448 witness rows and classifies the bound through index 100,000, with exactly the exceptions 2, 3 and 6. It also checks the 740 finite-sieve blocks and the arithmetic consequence of the integer margin. The sieve estimates and witness-existence argument beyond 100,000 remain open formalization tasks. [Scope and commands](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
+
+## Erdős–Turán and quantitative mixed representations
+
+**Partial Lean verification on research.** The [quantitative reflected-pattern theorem](../research/erdos-turan-additive-basis/SINGLE-SET.md) verifies the conclusion of Section 4 with constant 1/29 for natural logarithms using a different encoding. The self-count corollary assumes the basis contains a specified affine copy. The unrestricted conjecture remains open.
 
 ## Ruzsa’s question on progressions in uniform sets
 
