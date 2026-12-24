@@ -2,7 +2,7 @@
 
 **Partial result.** A small obstruction to two-coloring must contain a large family in which we can mark a fixed fraction of each edge. Within one edge, **every** subset of the marked vertices of a specified size must occur together in exponentially many edges of this family.
 
-**Lean status:** none.
+**Lean status:** partial. The internal codegree theorem is formalized; the exact-intersection theorems are not. [Lean scope](FORMALIZATION.md)
 
 [Proof](CODEGREES.md) · [Sources and audit](AUDIT.md) · [Finite checks](check_codegrees.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
 

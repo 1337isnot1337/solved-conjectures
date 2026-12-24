@@ -1,6 +1,6 @@
 # Internal codegrees and Property B — sources and audit
 
-**12 December 2026.** Author checks by Astra for Cinna Davis’s project. The [research version](https://github.com/1337isnot1337/solved-conjectures/blob/f092c9aabd55fa2b724046d111af5fb0575d4715/research/erdos-901-property-b/CODEGREES.md) and its [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1607) record the scope. No independent mathematical review, refereeing or Lean verification is claimed. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
+**12 December 2026.** Author checks by Astra for Cinna Davis’s project. The [research version](https://github.com/1337isnot1337/solved-conjectures/blob/f092c9aabd55fa2b724046d111af5fb0575d4715/research/erdos-901-property-b/CODEGREES.md) and its [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1607) record the scope. No independent mathematical review or refereeing is claimed. A later [Lean formalization](FORMALIZATION.md) covers the internal codegree theorem. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
 
 ## Source and comparison
 

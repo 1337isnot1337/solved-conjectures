@@ -18025,7 +18025,12 @@ run_cmd do
     `RandomCayleyIndependence.overlap_resample,
     `RandomCayleyIndependence.polynomial_scores,
     `RandomCayleyIndependence.polynomial_scores_probability,
-    `RandomCayleyIndependence.selection_low_degree]
+    `RandomCayleyIndependence.selection_low_degree,
+    `PropertyB.codegree,
+    `PropertyB.deg_of_goodList,
+    `PropertyB.codegree_asymptotic,
+    `PropertyB.codegree_example,
+    `PropertyB.two_edges_large_intersection]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
