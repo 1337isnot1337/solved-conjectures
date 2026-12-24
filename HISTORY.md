@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the Sylver Coinage fixed-reply and finite-memory theorems
+
+New Lean modules prove the [restrictions on strategies after the opening 16](results/sylver-coinage-16/FORMALIZATION.md), with only the standard axioms. The winner remains open.
+
 ## 24 December 2026 — Lean proof of the random Cayley graph and forbidden-sums theorems
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2872](https://github.com/1337isnot1337/solved-conjectures/pull/2872) prove the [forbidden-sums theorem, the random-generator bounds and the resampling estimates](results/random-cayley-independence/FORMALIZATION.md). The low-degree inequality (5) takes the projection identity as a hypothesis. The application to sets that are not sumsets is not formalized, and both full conjectures remain open. The modules use only the standard axioms.
