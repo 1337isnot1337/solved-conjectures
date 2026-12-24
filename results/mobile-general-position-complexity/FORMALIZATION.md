@@ -61,6 +61,8 @@ For complete mobility, a labelled run projects to an ordinary run (`project_run`
 
 ## Not formalized
 
+This list is about the module above. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) with its own definitions covers PSPACE-completeness of the threshold, supplied-start and completely mobile threshold problems on diameter-two graphs in which more than half of the vertices are universal.
+
 - PSPACE membership, PSPACE-hardness and the polynomial size and constructibility of $`H`$ and of the start set. Mathlib has no complexity classes. The reduction's correctness is proved; its efficiency is not.
 - The PSPACE-completeness of four-colouring reachability (Bonsma and Cereceda). It is only cited, and no Lean statement depends on it.
 - The remark that the reduction transfers superpolynomial shortest recolouring distances to shortest schedules.
