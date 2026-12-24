@@ -64,11 +64,11 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 
 [Connector rings and bridge trees](CONNECTOR-RINGS.md) give exact gluing costs across edge cuts. The formula applies to ear subdivisions and constrains degree-one and degree-two supports in a smallest counterexample. See the [direct checker](verify_connector_rings.py).
 
-[Degree-two triangle contacts](DEGREE-TWO-CONTACTS.md) show that the two neighbors of any degree-two vertex in a smallest counterexample have odd degree at least five. Marked Walecki partitions also absorb a new triangle ear on any existing edge of an odd clique with a matching or star deleted, within the stated deletion bound.
+[Degree-two triangle contacts](DEGREE-TWO-CONTACTS.md) show that the two neighbors of any degree-two vertex in a smallest counterexample have degrees of the same parity, each at least four. The correction of 24 December 2026 withdraws the earlier odd-degree conclusion and gives two counterexamples to the path-cycle inference used there. Marked Walecki partitions also absorb a new triangle ear on any existing edge of an odd clique with a matching or star deleted, within the stated deletion bound.
 
 [Reserved-tree pairing](RESERVED-TREE-PAIRING.md) removes low-degree vertices in pairs while keeping a spanning tree. If there are two or more such vertices, the core of a smallest counterexample has an edge cut of size at most two and admits a sparse quotient with at most one support per part.
 
-[Two-edge closures and terminal parity](TWO-EDGE-CLOSURES.md) give inductive savings from closing paths on both sides, narrow the tight odd-side case to even-degree ports, and identify when a cut of the core remains a two-edge cut after restoring the low-degree vertices.
+[Two-edge closures and terminal parity](TWO-EDGE-CLOSURES.md) give inductive savings from closing paths on both sides, require even degrees at both distinct ports on each tight odd side when both sides are tight and odd, and identify when a cut of the core remains a two-edge cut after restoring the low-degree vertices.
 
 [Copy amplifiers](COPY-AMPLIFIERS.md) turn a tight odd side with a simultaneous endpoint lock into a counterexample on twice its order. A patterned one-factorization controls the path count to bounded additive error for an arbitrary list of marked ports, allowing repetitions.
 
