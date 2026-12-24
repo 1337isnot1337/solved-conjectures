@@ -14,4 +14,4 @@ The proof passes to a scaled entire limit. A strict Hurwitz minor forces a zero 
 
 ## External Lean proof of a mission statement
 
-[Quantitative location on a set of indices of positive lower density](../../integrations/prove2me/missions/darcais-distinct-right-half-plane-zeros/positive-density-scale.lean) · [Lean proof](../../integrations/mission-proofs/positive_density_scale.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Quantitative location on a set of indices of positive lower density](../../integrations/prove2me/missions/darcais-distinct-right-half-plane-zeros/positive-density-scale.lean) · [Lean proof](../../integrations/mission-proofs/positive_density_scale.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the positive-proportion conclusion. The scaled limit along multiples of primes is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
