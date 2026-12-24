@@ -1147,7 +1147,7 @@ The Lean module [`GrunbaumEvenDoubleTorus.lean`](../lean/Conjectures/GrunbaumEve
 
 ## Matijasevick’s odd-target conjecture
 
-The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 from the sparse case of Freiman’s lemma, an explicit hypothesis, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-361/FORMALIZATION.md). Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
+The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 using [the proof of the sparse Freiman lemma](../lean/Conjectures/FreimanSparse.lean). The package check includes both modules. See the [formalization scope](../results/erdos-361/FORMALIZATION.md). Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
 
 ## Ackelsberg–Richter’s Freiman theorem for density
 
@@ -3719,6 +3719,16 @@ bash scripts/verify_lean.sh
 ```
 
 The script builds each accepted module sequentially, builds the shared root imports, runs `ProofAudit.lean` with warnings treated as errors, and independently rechecks the listed compiled modules with `leanchecker`. The audit covers private declarations as well as public theorems, and rejects project axioms even when unused. Sequential builds keep large finite reductions from competing for memory. [The Lean workflow](../.github/workflows/lean.yml) runs the same audit in CI.
+
+The full CI run uses eight runners for the module builds. Modules that share
+a local import stay together, and each runner builds its group one module at a
+time. It then runs the stock checker on that group, also one module at a time, and
+requires that every module was replayed exactly once. Each group uploads only its project
+build directory. The final job requires all eight groups from the same run and
+stops if any file would overwrite another. It builds the aggregate roots, runs
+the complete audit and checks that the groups contain every accepted module.
+Each stage must pass before the full check can succeed. The aggregate build and audit use a
+12 GiB limit without changing the checked-in Lake configuration.
 
 `scripts/replay_lean.py` checks that the replay list exactly matches the project
 source-import closure. It stages those compiled objects, including their server

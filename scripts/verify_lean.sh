@@ -17,7 +17,7 @@ if source.count(old) != 1:
 audit = 'name = "ProofAudit"\n'
 if source.count(audit) != 1:
     raise SystemExit("Unexpected ProofAudit configuration; review the full-audit override")
-source = source.replace(old, 'moreLeanArgs = ["-j1", "-M8192"]')
+source = source.replace(old, 'moreLeanArgs = ["-j1", "-M12288"]')
 source = source.replace(audit, audit +
                         'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
 Path(sys.argv[1]).write_text(source)
@@ -4584,6 +4584,7 @@ modules=(
   Conjectures.NihoFourValues
   Conjectures.ShiuHarmonicDenominators
   Conjectures.LeQiuOrderRatio
+  Conjectures.FreimanSparse
   Conjectures.Erdos361OddTarget
   Conjectures.AbreuBrondaniAdjacencyNG
   Conjectures.PlagneExactOrder
@@ -9945,7 +9946,17 @@ modules=(
 # checks the complete roots, axiom audit and kernel replay.
 prebuilds=("${modules[@]}")
 prebuild_only=false
-if [[ "${1:-}" == --prebuild-shard ]]; then
+if [[ "${1:-}" == --prebuild-group ]]; then
+  if (( $# != 3 )); then
+    echo 'Usage: --prebuild-group INDEX COUNT (zero-based)' >&2
+    exit 2
+  fi
+  # Capture the exit status before mapfile. A failed plan must stop the job.
+  group=$(python3 ../scripts/plan_lean_prebuild.py "$2" "$3" "${modules[@]}")
+  [[ -n "$group" ]] || exit 1
+  mapfile -t prebuilds <<< "$group"
+  prebuild_only=true
+elif [[ "${1:-}" == --prebuild-shard ]]; then
   if (( $# != 3 )) || [[ ! "$2" =~ ^[0-9]{1,6}$ || ! "$3" =~ ^[0-9]{1,6}$ ]]; then
     echo 'Usage: --prebuild-shard INDEX COUNT (zero-based)' >&2
     exit 2
@@ -9960,9 +9971,18 @@ if [[ "${1:-}" == --prebuild-shard ]]; then
   end=$(( ${#modules[@]} * (index + 1) / count ))
   prebuilds=("${modules[@]:start:end-start}")
   prebuild_only=true
+elif [[ "${1:-}" == --replay-group ]]; then
+  if (( $# != 3 )); then
+    echo 'Usage: --replay-group INDEX COUNT (zero-based)' >&2
+    exit 2
+  fi
+  # Replay the objects that --prebuild-group built with the same arguments.
+  lake env python3 ../scripts/replay_lean.py --group "$2" "$3" "${modules[@]}"
+  exit 0
 elif [[ "${1:-}" == --finalize ]]; then
-  if (( $# != 1 )); then
-    echo '--finalize takes no arguments' >&2
+  # COUNT build groups, each already built and replayed, are in place.
+  if (( $# != 2 )) || [[ ! "$2" =~ ^[1-9][0-9]{0,5}$ ]]; then
+    echo 'Usage: --finalize COUNT' >&2
     exit 2
   fi
   prebuilds=()
@@ -9988,6 +10008,11 @@ if [[ "$prebuild_only" == true ]]; then
 fi
 lake build
 lake env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
-# Stage exactly the accepted objects, then use the unchanged pinned checker
-# on the two project namespaces. This avoids one full path scan per module.
-lake env python3 ../scripts/replay_lean.py "${modules[@]}"
+# Stage exactly the accepted objects, then run the unchanged pinned checker on
+# each build group. Hosted groups have done this already; check that they cover
+# every accepted module.
+if [[ "${1:-}" == --finalize ]]; then
+  lake env python3 ../scripts/replay_lean.py --covered-by "$2" "${modules[@]}"
+else
+  lake env python3 ../scripts/replay_lean.py "${modules[@]}"
+fi

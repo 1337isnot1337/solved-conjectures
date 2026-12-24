@@ -3,7 +3,7 @@ on:
   workflow_call:
     inputs:
       shard:
-        description: Zero-based index in the four sequential prebuild stages
+        description: Zero-based index of the independent import group
         required: true
         type: number
 jobs:
@@ -21,29 +21,20 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Select preceding stage
-        id: previous
-        env:
-          SHARD: ${{ inputs.shard }}
-        run: |
-          case "$SHARD" in 0|1|2|3) ;; *) exit 1 ;; esac
-          echo "shard=$((SHARD - 1))" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
-        if: ${{ inputs.shard > 0 }}
-        with:
-          name: lean-prebuild-${{ github.run_id }}-${{ steps.previous.outputs.shard }}
-          path: ${{ runner.temp }}/lean-prebuild
-      - name: Restore project build
-        if: ${{ inputs.shard > 0 }}
-        run: tar -xf "$RUNNER_TEMP/lean-prebuild/build.tar" -C lean
       - name: Build sequential project shard
         env:
           SHARD: ${{ inputs.shard }}
-        run: scripts/verify_lean.sh --prebuild-shard "$SHARD" 4
+        run: scripts/verify_lean.sh --prebuild-group "$SHARD" 8
+      # One checker process for the whole package exhausts a runner's memory.
+      # The final job accepts only groups that were replayed here.
+      - name: Replay this group in the kernel
+        env:
+          SHARD: ${{ inputs.shard }}
+        run: scripts/verify_lean.sh --replay-group "$SHARD" 8
       # Archive only project outputs; each runner fetches its own Mathlib cache.
       - name: Archive project build
         run: tar -cf "$RUNNER_TEMP/build.tar" -C lean .lake/build
-      # A failed-job rerun reuses successful stages from this same run.
+      # A failed-job rerun reuses successful groups from this same run.
       - uses: actions/upload-artifact@v4
         with:
           name: lean-prebuild-${{ github.run_id }}-${{ inputs.shard }}
