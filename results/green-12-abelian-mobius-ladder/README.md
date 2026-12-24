@@ -5,7 +5,7 @@
 [Exact checks](verify.py) · [Scope and sources](SOURCES.md) ·
 [Rooted operator bound](MOMENT.md) · [Comparison and checks](MOMENT-AUDIT.md)
 
-**Lean status:** none. Written proof and supplementary exact checks. [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/349fd6c16ecf487de834f4b94002fb07ea5f6699)
+**Lean status:** partial. The spectral and low-moment bounds are formalized; the quarter-density theorem and the rooted bound are not. [Lean scope](FORMALIZATION.md) Written proof and supplementary exact checks. [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/349fd6c16ecf487de834f4b94002fb07ea5f6699)
 
 **Quarter-density theorem, 12 December 2026.** The [new operator
 proof](QUARTER.md) establishes Sidorenko's inequality for every
@@ -30,8 +30,7 @@ $`x_i+y_j\in A`$ for $`j=i,i+1,i+2`$ modulo five. We prove this if
 every nonconstant Fourier coefficient of the indicator has magnitude
 at most $`7p^2/10`$, with Fourier coefficients normalized by $N$.
 The proof covers arbitrary biregular hosts under a spectral condition
-and all odd ladder lengths from five onward. No independent review or
-Lean verification is claimed.
+and all odd ladder lengths from five onward. No independent review is claimed.
 
 ## A rooted sufficient condition
 

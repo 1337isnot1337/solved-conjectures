@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proofs of the Green 12 spectral and low-moment bounds
+
+New Lean modules prove the [spectral and low-moment bounds](results/green-12-abelian-mobius-ladder/FORMALIZATION.md) for the Möbius ladder, with only the standard axioms. The quarter-density theorem is not formalized, and Green’s Problem 12 remains open.
+
 ## 24 December 2026 — Lean proof of the random Cayley graph and forbidden-sums theorems
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2872](https://github.com/1337isnot1337/solved-conjectures/pull/2872) prove the [forbidden-sums theorem, the random-generator bounds and the resampling estimates](results/random-cayley-independence/FORMALIZATION.md). The low-degree inequality (5) takes the projection identity as a hypothesis. The application to sets that are not sumsets is not formalized, and both full conjectures remain open. The modules use only the standard axioms.

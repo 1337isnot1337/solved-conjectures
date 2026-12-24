@@ -9939,6 +9939,37 @@ modules=(
   Conjectures.RandomCayleyIndependence.Thinning
   Conjectures.RandomCayleyIndependence.Weights
   Conjectures.RandomCayleyIndependence
+  Conjectures.Green12Spectral.Abelian
+  Conjectures.Green12Spectral.Conv
+  Conjectures.Green12Spectral.Decomp
+  Conjectures.Green12Spectral.Eig
+  Conjectures.Green12Spectral.Final
+  Conjectures.Green12Spectral.Fourier
+  Conjectures.Green12Spectral.Hs
+  Conjectures.Green12Spectral.Interp
+  Conjectures.Green12Spectral.KA
+  Conjectures.Green12Spectral.Main
+  Conjectures.Green12Spectral.Neg
+  Conjectures.Green12Spectral.RT
+  Conjectures.Green12Spectral.SVD
+  Conjectures.Green12Spectral.Scalar
+  Conjectures.Green12Spectral.Setting
+  Conjectures.Green12Spectral.Top
+  Conjectures.Green12Spectral.Trace
+  Conjectures.Green12Spectral.Tri
+  Conjectures.Green12Variance.Assembly
+  Conjectures.Green12Variance.Five
+  Conjectures.Green12Variance.Kernel
+  Conjectures.Green12Variance.Link
+  Conjectures.Green12Variance.Main
+  Conjectures.Green12Variance.Moments
+  Conjectures.Green12Variance.Monomials
+  Conjectures.Green12Variance.Pentagon
+  Conjectures.Green12Variance.Pi
+  Conjectures.Green12Variance.Skew
+  Conjectures.Green12Variance.Triple
+  Conjectures.Green12Variance
+  Conjectures.Green12Spectral
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
