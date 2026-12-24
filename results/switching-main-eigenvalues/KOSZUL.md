@@ -99,4 +99,4 @@ The direct inputs are spectral grouping, the elementary calculation for the Kosz
 
 The [search record](https://github.com/1337isnot1337/solved-conjectures/issues/306#issuecomment-7655785043) includes related special cases and limitations. Further searches used simple integer eigenvalues, simultaneous switching, power savings, permanental rank, independent transversals, orthogonal subspaces and Koszul complexes. The product criterion is related to [Yu’s lower bound on permanent rank, discussed by Kisley and Shader](https://cot.mathres.org/archives/2123). A nonzero permanent in an unspecified submatrix does not prescribe one row from each block. I found no prior switching result with this conclusion in the bounded search. The proof here is self-contained.
 
-This AI-assisted proof has author checks. There is no independent mathematical review, external refereeing or Lean verification.
+This AI-assisted proof has author checks. There is no independent mathematical review or external refereeing. The bound has since been [proved in Lean](FORMALIZATION.md).
