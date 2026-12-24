@@ -16,7 +16,7 @@ This proof was developed in [Cinna Davis's project](https://itsdavis.com/) with 
 
 ## Mathematical checks
 
-These checks are by the worker completing the proof. There is no independent review or Lean verification.
+These checks are by the worker completing the proof. There is no independent review. The shared Lean package does not cover this result. The [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) is recorded separately.
 
 1. **Size of the error.** The core theorem with deficit $`O_r(n\log n)`$ loses $`O_r(n^{1-1/r}\log n)`$ vertices. Multiplying this loss by another logarithm still gives $`o(n)`$. Balancing the parts costs a relative error of $`o(1/\log n)`$. Edges between two high-degree outside vertices assigned to one part would give a forbidden clique. Thus the error from internal edges is linear or smaller even when the square of the number of outside vertices is large.
 2. **Minimality.** The unseen clique witnessing a missed outside vertex can contain several other outside vertices. Each of them is seen by the very core vertex whose cover is being tested. Shrinking to a minimal unseen clique must retain the missed vertex. This is what permits a sum over minimal covers only.

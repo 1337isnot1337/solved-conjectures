@@ -38,6 +38,12 @@ For the integral, [two earlier neighbours suffice](BINARY.md) when their directi
 
 The growth of the integral exponent as a function of $n$ is still unknown. These results leave the classical gap between upper and lower growth bounds open. We make no claim that the formulas settle the intended estimation problem.
 
-OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no Lean formalization or external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py), [anchor checks](verify_anchors.py), [ternary overlap checks](verify_trees.py) and [binary overlap checks](verify_binary.py) on small examples.
+OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py), [anchor checks](verify_anchors.py), [ternary overlap checks](verify_trees.py) and [binary overlap checks](verify_binary.py) on small examples.
+
+**Lean status:** none in the shared package.
 
 If you use these formulas, please cite OpenAI Codex and Cinna Davis, [the result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-unit-distance-moments) and [the project](https://itsdavis.com/).
+
+## External Lean proof of the mission goal
+
+[A fixed Gaussian interaction approximates the planar unit count](../../integrations/prove2me/missions/erdos-unit-dyadic/goal.lean) · [Lean proof](../../integrations/mission-proofs/dyadic_estimate.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers the Gaussian estimate with additive error $`n-3/2`$ for every $`n\ge2`$ and the ratio limit, with the exponent taken as an upper limit along $`t=2^{-j}`$. The existence and rationality of the limit $`g(n)`$, the sharper estimates on this page and any growth rate for the unit distance problem are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

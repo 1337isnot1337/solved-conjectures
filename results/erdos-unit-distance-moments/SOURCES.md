@@ -43,7 +43,7 @@ python3 verify_moments.py
 python3 verify_jacobian.py
 ```
 
-The first script checked four face determinants, six rational integrations and 256 ordered samples including collisions. The second checked the two-circle Jacobian and inversion identity, all 5,040 orders of a seven-point triangular grid example, and 256 different equal-length displacements. Both ran successfully on 22 December 2026. They test small algebraic and combinatorial examples. They do not compute the massive cutoff or certify the general inequalities. No Lean verification or external refereeing is claimed.
+The first script checked four face determinants, six rational integrations and 256 ordered samples including collisions. The second checked the two-circle Jacobian and inversion identity, all 5,040 orders of a seven-point triangular grid example, and 256 different equal-length displacements. Both ran successfully on 22 December 2026. They test small algebraic and combinatorial examples. They do not compute the massive cutoff or certify the general inequalities. The shared Lean package does not cover these results, and no external refereeing is claimed. The [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of a form of the Gaussian estimate is recorded separately.
 
 ## Anchors and fields of definition
 

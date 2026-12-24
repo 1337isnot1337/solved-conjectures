@@ -22,6 +22,10 @@ The proof starts with a large complete multipartite subgraph. To distinguish ver
 3. [Matching examples](CONSTRUCTIONS.md) use an outside vertex shared by many cliques from four parts onward.
 4. [Sources and checks](REVIEW.md) gives credit for the [two- and three-part arguments](https://github.com/1337isnot1337/solved-conjectures/issues/1514#issuecomment-7635825934) and explains the [finite checks](check_twins.py).
 
-**Scope and verification.** Written proof with finite checks. No independent review or Lean formalization. The exact minimum number of vertices with twins in Question 5.3 is a separate problem.
+**Scope and verification.** Written proof with finite checks. No independent review. The shared Lean package does not cover this result. The exact minimum number of vertices with twins in Question 5.3 is a separate problem.
 
 Please credit Mykhaylo Tyomkyn and Andrew J. Uzzell for the problem and Popielarz, Sahasrabudhe and Snyder for the structural input. For this proof, cite [Cinna Davis's project](https://itsdavis.com/) and [the research record](https://github.com/1337isnot1337/solved-conjectures/issues/1514).
+
+## External Lean proof of the mission goal
+
+[Sharp Turán deficits for twin-free saturated graphs](../../integrations/prove2me/missions/tyomkyn-uzzell-twins/goal.lean) · [Lean proof](../../integrations/mission-proofs/sharp_deficit.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers the two-sided bound, up to a linear error, on the least Turán deficit of a twin-free maximal $`K_{r+1}`$-free graph, for each $`r\ge2`$ and all large $`n`$. It gives the supremum the source asks for. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

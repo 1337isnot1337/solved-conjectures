@@ -1,6 +1,6 @@
 # Scope, proof audit and checks
 
-**11 December 2026.** This is an author’s audit of a proposed written solution. It has no independent review, Lean verification or external refereeing. The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The [source comparison](SOURCES.md) records earlier results and access limits.
+**11 December 2026.** This is an author’s audit of a proposed written solution. It has no independent review or external refereeing. The shared Lean package does not cover this result. The [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) is recorded separately. The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The [source comparison](SOURCES.md) records earlier results and access limits.
 
 ## Does the answer cover the stated question?
 

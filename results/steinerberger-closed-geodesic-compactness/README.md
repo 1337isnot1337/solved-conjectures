@@ -19,3 +19,7 @@ This settles the hyperbolic extension in the negative for smooth functions and g
 ## External Lean proof of the mission goal
 
 [Attainment for every continuous periodic function](../../integrations/prove2me/missions/steinerberger-flat-torus-length/goal.lean) · [Lean proof](../../integrations/mission-proofs/exact_attainment.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is attainment on the standard flat tori of every dimension. The hyperbolic counterexample, the length bound and the other manifolds are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of the mission goal
+
+[Positive unattained supremum, approximated by simple closed geodesics](../../integrations/prove2me/missions/steinerberger-hyperbolic-geodesic-nonattainment/goal.lean) · [Lean proof](../../integrations/mission-proofs/nonattaining_base_function.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers every torsion-free cocompact Fuchsian group: a smooth invariant mean-zero function whose absolute closed-geodesic averages have a positive supremum that no closed geodesic attains, with simple closed geodesics approaching it and a uniform gap at bounded length. The real-analytic case is not part of the statement and remains open. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

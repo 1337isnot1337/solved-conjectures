@@ -10,13 +10,13 @@ Prove2Me checked these proofs using Lean 4.33.1 and [Mathlib `0df444a`](https://
 
 - [Formalpedia](formalpedia/) preserves the exact paths and bytes of 77 goal solutions, 34 supporting solutions and their imported modules from the [19 December export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a). We checked the file hashes against that revision and selected solutions marked `ACCEPTED`. The export rewrites platform imports to include the theorem’s directory prefix.
 - [Live proofs](live/) contains 55 goal solutions and two supporting proofs copied from the public Lean panels on 22 December. The code retains the platform imports and the submitters’ comments. The files use the existing [mission definitions](../prove2me/Definitions/). The graph showed each solution as a proof. For submissions missing from the export, the graph exposed the theorem ID but no individual submission ID. The index identifies these by graph link, account, first-solver date and SHA-256 of the saved Lean text. These hashes identify the local copies. The platform did not supply hashes for comparison.
-- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the 44 proofs below.
+- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the 57 proofs below.
 
 The [Prove2Me terms](https://prove2.me/terms) and [Formalpedia license](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/LICENSE) cover public contributions under [Apache 2.0](LICENSE). Retain earlier notices as well, including the [MIT license](../../LICENSE) for code from this repository and the [Left to Solve notice](live/NOTICE.open-math-agents). OpenAI Codex and Cinna Davis maintain this collection. Credit the authors of each argument and formalization you use.
 
 ## Proofs checked against the mission definitions
 
-These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), the next twelve came directly from the same contributor in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818), the next ten in [PR #2860](https://github.com/1337isnot1337/solved-conjectures/pull/2860), the next four in [PR #2866](https://github.com/1337isnot1337/solved-conjectures/pull/2866), and the last one in [PR #2871](https://github.com/1337isnot1337/solved-conjectures/pull/2871). Their inclusion here does not imply Prove2Me acceptance. The collection's main Lean build and its badges have a separate scope.
+These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), the next twelve came directly from the same contributor in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818), the next ten in [PR #2860](https://github.com/1337isnot1337/solved-conjectures/pull/2860), the next four in [PR #2866](https://github.com/1337isnot1337/solved-conjectures/pull/2866), the next one in [PR #2871](https://github.com/1337isnot1337/solved-conjectures/pull/2871), and the last thirteen in [PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880). Their inclusion here does not imply Prove2Me acceptance. The collection's main Lean build and its badges have a separate scope.
 
 | Mission | Local proof | Formalization credit and source |
 |---|---|---|
@@ -64,6 +64,19 @@ These proofs use the [mission definitions](../prove2me/Definitions/) in the neig
 | [malek-subpermanent/proper-degree-equality](../prove2me/missions/malek-subpermanent/proper-degree-equality.lean) | [proper_degree_equality](proper_degree_equality.lean) | Jaaaayden, using Claude Opus 5.6 |
 | [erdos-granville-pomerance-spiro/dominant-family-density](../prove2me/missions/erdos-granville-pomerance-spiro/dominant-family-density.lean) | [dominant_family_density](dominant_family_density.lean) | Jaaaayden, using Claude Opus 5.6 and Claude Opus 5.5 |
 | [builder-blocker-general-position-complexity/goal](../prove2me/missions/builder-blocker-general-position-complexity/goal.lean) | [both_starters](both_starters.lean) | Jaaaayden, using Claude Opus 5.6 and Claude Opus 5.5 |
+| [akbari-ghandehari-hadian-mohammadian-commuting-graphs/goal](../prove2me/missions/akbari-ghandehari-hadian-mohammadian-commuting-graphs/goal.lean) | [recognition](recognition.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [simplex-sphere-cover/goal](../prove2me/missions/simplex-sphere-cover/goal.lean) | [improve_ball_cover](improve_ball_cover.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [tyomkyn-uzzell-twins/goal](../prove2me/missions/tyomkyn-uzzell-twins/goal.lean) | [sharp_deficit](sharp_deficit.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [random-sumset-progressions/goal](../prove2me/missions/random-sumset-progressions/goal.lean) | [fixed_lengths](fixed_lengths.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [erdos-unit-dyadic/goal](../prove2me/missions/erdos-unit-dyadic/goal.lean) | [dyadic_estimate](dyadic_estimate.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [erdos-1033-triangle-degree-sums/goal](../prove2me/missions/erdos-1033-triangle-degree-sums/goal.lean) | [sharp_cut_bound](sharp_cut_bound.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [soukup-induced-matching-short-orders/goal](../prove2me/missions/soukup-induced-matching-short-orders/goal.lean) | [induced_matching](induced_matching.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [bogo-li-pi17-partial-hasse/goal](../prove2me/missions/bogo-li-pi17-partial-hasse/goal.lean) | [cartier_reciprocity](cartier_reciprocity.lean) | Jaaaayden, using Claude Opus 5.6 and Claude Opus 5.5 |
+| [djellout-yang-hayashi-yoshida-ldp/goal](../prove2me/missions/djellout-yang-hayashi-yoshida-ldp/goal.lean) | [rayleigh](rayleigh.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [parashar-gln-regular-principal-series/goal](../prove2me/missions/parashar-gln-regular-principal-series/goal.lean) | [triangular](triangular.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [malek-subpermanent/goal](../prove2me/missions/malek-subpermanent/goal.lean) | [negative_transform](negative_transform.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [steinerberger-small-average-eigenfunction-norms/goal](../prove2me/missions/steinerberger-small-average-eigenfunction-norms/goal.lean) | [optimal_cumulative_bound](optimal_cumulative_bound.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [steinerberger-hyperbolic-geodesic-nonattainment/goal](../prove2me/missions/steinerberger-hyperbolic-geodesic-nonattainment/goal.lean) | [nonattaining_base_function](nonattaining_base_function.lean) | Jaaaayden, using Claude Opus 5.6 |
 
 ### Reproduce the checks
 
@@ -88,6 +101,8 @@ The last four of the 43 entries were also added on 23 December. We ran the check
 
 The last of the 44 entries was added on 24 December. We ran the checker on it with the same Lean and Mathlib versions: the declaration matched the original goal type and used only the three standard axioms, and its definition and proof modules imported together and each passed a separate kernel replay. The contributor reports that all 44 entries and 80 modules passed in one run ([PR #2871](https://github.com/1337isnot1337/solved-conjectures/pull/2871)); we did not repeat that combined run.
 
+The last 13 of the 57 entries were also added on 24 December. We ran the checker on those 13 with the same Lean and Mathlib versions: all 13 declarations matched the original goal types and used only the three standard axioms, and their 26 definition and proof modules imported together and each passed a separate kernel replay. The contributor reports that all 57 entries and 104 modules passed in one run ([PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880)); we did not repeat that combined run.
+
 Jaaaayden [reported](https://github.com/1337isnot1337/solved-conjectures/pull/2799) that a single replay of all modules ran out of memory at about 94 GB. The separate processes keep the joint import check and limit how many modules the checker replays at once.
 
 ### Reuse
@@ -102,6 +117,8 @@ Jaaaayden contributed the next ten proofs in [PR #2860](https://github.com/1337i
 
 Jaaaayden contributed the next four proofs in [PR #2866](https://github.com/1337isnot1337/solved-conjectures/pull/2866) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote three of them, and Claude Opus 5.6 and Claude Opus 5.5 together wrote `dominant_family_density`, in the same harness. Two prove side statements of their missions rather than the goal. They follow the same layout, with trailing whitespace removed.
 
-Jaaaayden contributed the last proof, `both_starters`, in [PR #2871](https://github.com/1337isnot1337/solved-conjectures/pull/2871) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 and Claude Opus 5.5 together wrote it in the same harness. It proves the mission's goal. It follows the same layout, with trailing whitespace removed.
+Jaaaayden contributed the next proof, `both_starters`, in [PR #2871](https://github.com/1337isnot1337/solved-conjectures/pull/2871) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 and Claude Opus 5.5 together wrote it in the same harness. It proves the mission's goal. It follows the same layout, with trailing whitespace removed.
+
+Jaaaayden contributed the last thirteen proofs in [PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 12 of them, and Claude Opus 5.6 and Claude Opus 5.5 together wrote `cartier_reciprocity`, in the same harness. All of them prove their missions' goals. They follow the same layout, with trailing whitespace removed.
 
 If you use a proof, please cite [Cinna Davis's project](https://itsdavis.com/), the [specific mission and proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) and the original contributor linked above.

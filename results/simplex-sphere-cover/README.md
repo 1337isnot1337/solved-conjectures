@@ -31,4 +31,8 @@ Thus the regular-simplex constant $`1/2`$ is strictly suboptimal even to leading
 
 **Scope.** This refutes universal optimality. The exact optimum for $`n\ge5`$ and the sharp asymptotic constant remain open. The result concerns covers of the sphere and ball. It makes no claim about the Borsuk number of arbitrary bounded sets.
 
-**Verification.** The proofs are analytic. The author checked the argument and tested the local calculations in dimensions four through nine, all generator pairs in the cube construction and the constants and subgraph cases in the four-dimensional proof. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review or Lean verification.
+**Verification.** The proofs are analytic. The author checked the argument and tested the local calculations in dimensions four through nine, all generator pairs in the cube construction and the constants and subgraph cases in the four-dimensional proof. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review. The shared Lean package does not cover this result.
+
+## External Lean proof of the mission goal
+
+[Beating the simplex diameter in every dimension at least five](../../integrations/prove2me/missions/simplex-sphere-cover/goal.lean) · [Lean proof](../../integrations/mission-proofs/improve_ball_cover.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers every dimension $`n\ge5`$. It is stated for the unit ball, which gives the sphere. The four-dimensional sharpness result and the asymptotic deficit are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

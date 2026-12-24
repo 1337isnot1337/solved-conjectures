@@ -153,7 +153,7 @@ This table tracks written results without a registered proof in the shared Lean 
 
 ### Erdős’s planar unit-distance problem
 
-The [moment formula, Gaussian estimate and anchor theorem](../results/erdos-unit-distance-moments/) have independently reviewed written proofs and no Lean formalization. The [example checks](verification.md#erdőss-planar-unit-distance-problem) cover finite algebraic and geometric calculations.
+The [moment formula, Gaussian estimate and anchor theorem](../results/erdos-unit-distance-moments/) have independently reviewed written proofs and no formalization in the shared Lean package. An [external Lean proof](../results/erdos-unit-distance-moments/README.md#external-lean-proof-of-the-mission-goal) covers a form of the Gaussian estimate. The [example checks](verification.md#erdőss-planar-unit-distance-problem) cover finite algebraic and geometric calculations.
 
 ### Binary symmetric channel reliability
 
