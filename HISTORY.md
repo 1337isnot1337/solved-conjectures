@@ -2,7 +2,7 @@
 
 ## 24 December 2026 — Lean proof of the small-prime bounds for modular linear hashing
 
-A new Lean module proves the [small-prime bounds](results/modular-linear-hashing/FORMALIZATION.md) for the expected maximum load, with explicit constants and only the standard axioms. The large-prime and real-hashing bounds are not covered.
+A new Lean module proves the [small-prime bounds](results/modular-linear-hashing/FORMALIZATION.md) for the expected maximum load, with explicit constants and only the standard axioms. The large-prime and real-hashing bounds are not covered. [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the proof in [PR #2861](https://github.com/1337isnot1337/solved-conjectures/pull/2861).
 
 ## 24 December 2026 — Lean proof of the superlinear lower bound for Koiran’s two-product problem
 
