@@ -149,8 +149,10 @@ class ReplayTests(unittest.TestCase):
         first, second = [["Conjectures.A", "Conjectures.B"], ["-v", "Conjectures"]], \
             [["Solitaire.Base"], ["-v", "Solitaire"]]
         self.assertEqual(self.replay_with(self.modules), [first + ["1"], second + ["1"]])
-        self.assertEqual(self.replay_with(self.modules, GITHUB_ACTIONS="true"),
-                         [first + ["2"], second + ["2"]])
+        # Neither the caller nor a hosted runner may raise the thread count.
+        self.assertEqual(self.replay_with(self.modules, GITHUB_ACTIONS="true",
+                                          LEAN_NUM_THREADS="8"),
+                         [first + ["1"], second + ["1"]])
         for index, expected in enumerate((first, second)):
             self.assertEqual(self.replay_with(["--group", str(index), "2", *self.modules]),
                              [expected + ["1"]])

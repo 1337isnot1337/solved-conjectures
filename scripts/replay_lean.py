@@ -245,9 +245,8 @@ def main(argv=None):
                 search_path[i] = tmp
             environment = os.environ.copy()
             environment["LEAN_PATH"] = os.pathsep.join(search_path)
-            # Allow two concurrent module tasks only for the hosted replay.
-            hosted = args.root is None and environment.get("GITHUB_ACTIONS") == "true"
-            environment["LEAN_NUM_THREADS"] = "2" if hosted else "1"
+            # Two large certificates replayed at once exhaust a hosted runner's memory.
+            environment["LEAN_NUM_THREADS"] = "1"
             if args.root is None:
                 print(f"Replaying {len(group)} of {len(args.modules)} accepted proof modules",
                       flush=True)

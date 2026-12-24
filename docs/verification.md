@@ -3722,8 +3722,8 @@ The script builds each accepted module sequentially, builds the shared root impo
 
 The full CI run uses eight runners for the module builds. Modules that share
 a local import stay together, and each runner builds its group one module at a
-time. It then runs the stock checker on that group with two threads and requires
-that every module was replayed exactly once. Each group uploads only its project
+time. It then runs the stock checker on that group, also one module at a time, and
+requires that every module was replayed exactly once. Each group uploads only its project
 build directory. The final job requires all eight groups from the same run and
 stops if any file would overwrite another. It builds the aggregate roots, runs
 the complete audit and checks that the groups contain every accepted module.
