@@ -362,9 +362,9 @@ cd lean
 lake env python3 ../scripts/verify_li_structure.py --out ../li-structure-evidence
 ```
 
-The [workflow](../../.github/workflows/lean-li-structure.yml) archives
-the sources, compiled objects, audit, logs and receipt. Only a successful
-run produces a completed receipt. This creates fresh evidence for
+The [hosted run](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51480673900) of
+23 December 2026 passed. Its [workflow](https://github.com/1337isnot1337/solved-conjectures/blob/895b178a5eb8d374708d441e5553a85437e34320/.github/workflows/lean-li-structure.yml),
+now retired, archived the sources, compiled objects, audit, logs and receipt. This is fresh evidence for
 [issue 41](https://github.com/1337isnot1337/solved-conjectures/issues/41).
 It leaves the original 44-module certificate and the earlier hosted
 structure run as separate historical records.
