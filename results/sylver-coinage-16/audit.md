@@ -34,7 +34,7 @@ python3 results/sylver-coinage-16/check_columns.py
 
 The [checker](check_columns.py) independently constructs the reduced monoids by addition. For all 94 coprime pairs $2\le a\lt b\le21$ with $a\le12$ it asks whether an $a$-periodic matching of integer indices can preserve every pair's union of two translates. It tests either sign of every gap. For each partial choice it compares the least indices of the two-ray sets in each matched column. A common shift by $a$ preserves all tests. The ten feasible inputs have $a=2$, with $b$ odd from 3 to 21. The checker needs neither the orientation parity nor the circular drop argument. These finite cases only cross-check the proof, which covers all parameters.
 
-The [research receipt](https://github.com/1337isnot1337/solved-conjectures/issues/1769#issuecomment-7649531820) records the original checks. No independent mathematical review, external refereeing or Lean verification is claimed.
+The [research receipt](https://github.com/1337isnot1337/solved-conjectures/issues/1769#issuecomment-7649531820) records the original checks. No independent mathematical review or external refereeing is claimed. A later [Lean formalization](FORMALIZATION.md) covers the headline theorems.
 
 ## Finite memory
 

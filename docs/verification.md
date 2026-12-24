@@ -2021,7 +2021,7 @@ Run `python3 results/bourin-crossed-heinz/verify_common_shift.py` for the exact 
 
 Run `python3 -I -B results/sylver-coinage-16/check_layers.py` for the two tables and the transition bound in the [finite-memory obstruction](../results/sylver-coinage-16/memory.md). This check does not decide the winner.
 
-Run `python3 results/sylver-coinage-16/check_columns.py` with assertions enabled. The [column argument](../results/sylver-coinage-16/columns.md) is general. This [finite check](../results/sylver-coinage-16/audit.md) tests all periodic matchings for 94 small pairs of coprime generators and detects ten feasible pairs. It does not play out the game.
+Run `python3 results/sylver-coinage-16/check_columns.py` with assertions enabled. The [column argument](../results/sylver-coinage-16/columns.md) is general. This [finite check](../results/sylver-coinage-16/audit.md) tests all periodic matchings for 94 small pairs of coprime generators and detects ten feasible pairs. It does not play out the game. [Lean](../results/sylver-coinage-16/FORMALIZATION.md) proves the headline theorems as part of the `scripts/verify_lean.sh` package gate.
 
 ## Erdős–Lovász Property B problem
 

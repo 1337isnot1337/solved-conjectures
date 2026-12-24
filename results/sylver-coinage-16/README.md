@@ -2,7 +2,7 @@
 
 [Conway's first problem](https://oeis.org/A248380/a248380.pdf#page=1) asks who wins with optimal play after the opening 16. This is also [Guy's fourth question](https://sicherman.net/sylver/20q.html). The answer remains open. This note gives a restriction on either side's strategy in the infinite positions after that opening.
 
-**Partial result.** Written proof with a [finite cross-check and source audit](audit.md). No Lean formalization or independent mathematical review.
+**Partial result.** Written proof with a [finite cross-check and source audit](audit.md). A [Lean formalization](FORMALIZATION.md) covers the headline theorems. No independent mathematical review.
 
 ## Allowing finite memory
 
@@ -47,4 +47,6 @@ Thus only whole pairs disappear. Playing one member cannot take away its partner
 
 The claim, source versions and bounded literature search are recorded in [issue 1769](https://github.com/1337isnot1337/solved-conjectures/issues/1769). The [December work on replies 42 and 70](https://github.com/Winston6399/sylver-coinage-16-42-70/blob/f52080c1b68e85e092f3793c4f7620bc1eb8da69/paper/main.tex) proves winning responses on particular branches. Its paired moves and comparisons between winning moves at a single position do not require a common response function through successive rounds. We found no previous classification of the fixed-reply property in the sources checked.
 
-Written partial result for the opening problem. No independent review, external refereeing or Lean verification is claimed.
+**Lean status:** partial. The headline theorems are formalized and the winner is open. [Lean scope](FORMALIZATION.md)
+
+Written partial result for the opening problem. No independent review or external refereeing is claimed.

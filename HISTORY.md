@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the Sylver Coinage fixed-reply and finite-memory theorems
+
+New Lean modules prove the [restrictions on strategies after the opening 16](results/sylver-coinage-16/FORMALIZATION.md), with only the standard axioms. The winner remains open.
+
 ## 24 December 2026 — Lean proof of almost-all routing for hypercube permutations
 
 New Lean modules prove that [almost every request](results/szymanski-almost-all/FORMALIZATION.md) of any hypercube permutation can be routed, with only the standard axioms. Szymanski’s conjecture remains open.

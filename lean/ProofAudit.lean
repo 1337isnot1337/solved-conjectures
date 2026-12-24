@@ -18030,7 +18030,16 @@ run_cmd do
     `SzymanskiRouting.almost_every_request,
     `SzymanskiRouting.Serves.exists_weighted,
     `SzymanskiRouting.almost_every_request_card,
-    `SzymanskiRouting.almost_every_partial_request]
+    `SzymanskiRouting.almost_every_partial_request,
+    `SylverCoinage16.fixedReply_two_iff,
+    `SylverCoinage16.fixedReply_four_six,
+    `SylverCoinage16.fixedReply_eight_twelve,
+    `SylverCoinage16.no_three_rounds,
+    `SylverCoinage16.no_two_rounds_opening,
+    `SylverCoinage16.no_two_rounds_pow,
+    `SylverCoinage16.sixteen_odd_reply,
+    `SylverCoinage16.no_finite_memory,
+    `SylverCoinage16.hutchings]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
