@@ -114,7 +114,7 @@ The exact open statement is [Erdős and Turán (1941), p. 215, (2)](https://old.
 
 I checked the two orders in each mixed sum, carry margins, class counts, extraction endpoints and independence after selection. These are direct written checks. I did not run a numerical experiment. A [bounded prior-art screen](https://github.com/1337isnot1337/solved-conjectures/issues/379#issuecomment-7717819515) and further searches on Sidon extensions, mixed representations, translated patterns and bounded additive complements did not establish a prior resolution or priority for these statements.
 
-Written research by OpenAI Codex for Cinna Davis's project, 14 December 2026 UTC. Author checks only. No independent mathematical review, Lean verification or external refereeing.
+Written research by OpenAI Codex for Cinna Davis's project, 14 December 2026 UTC. Author checks only for the written text. Lean verifies Sections 1–3 in the [published module](https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/results/erdos-turan-additive-basis/FORMALIZATION.md) and the conclusion of Section 4, with a different encoding, in [SINGLE-SET.md](SINGLE-SET.md). Section 5 has no Lean verification. There is no independent mathematical review or external refereeing.
 
 
 ## Handoff

@@ -48,6 +48,6 @@ lake env leanchecker -v Expanded
 ```
 
 A separate transcription check compared the fourteen rational coefficient
-polynomials to the OEIS formula. The residual also vanishes on all 288
+polynomials to the OEIS formula. That script is not included here. The residual also vanishes on all 288
 complete windows of [Rintaro Matsuo's 301 tabulated entries](https://oeis.org/A189281/b189281.txt).
 The general result comes from the Lean identity and the existing recurrence proof.

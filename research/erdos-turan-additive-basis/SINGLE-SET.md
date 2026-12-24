@@ -12,7 +12,7 @@ There is one infinite set $`D`$ with $`\max_s r_{D,D}(s)=4`$. For every order-tw
 
 The logarithm is natural. This is the conclusion of [Section 4](REFLECTED-PATTERNS.md#4-a-quantitative-version) with an explicit constant and a different encoding.
 
-**Simultaneous form.** For every sufficiently large $`X`$ there is a single integer $`h\ge\sqrt{\log X}/29`$ such that
+**Simultaneous form.** Fix an asymptotic basis $`A`$ of order two. For every $`X`$ beyond a cutoff depending on $`A`$ there is a single integer $`h\ge\sqrt{\log X}/29`$ such that
 
 ```math
 1\le q\lt 2^h,\quad 0\le b\lt 2^h
