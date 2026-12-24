@@ -284,10 +284,6 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
 
-### Erdős–Lovász Property B problem
-
-The [internal codegree and exact intersection theorems](../results/erdos-901-property-b/) have written proofs and small exact checks. The [supplementary audit](../results/erdos-901-property-b/CONTACT-AUDIT.md) includes a colorable example. There is no Lean verification.
-
 ### Online bipartite matching in random vertex order
 
 The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. A second AI worker reviewed the argument. No Lean verification.

@@ -1484,7 +1484,7 @@ python3 -I -B results/erdos-810-typical-latin/check_latin_exponent.py
 python3 -I -O -B results/erdos-810-typical-latin/check_commutation.py
 ```
 
-The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [matrix check](../results/erdos-810-typical-latin/COMMUTATION.md#scope-and-checks) compares the trace and operator estimates on 4,096 templates and tests all identifications on one small cyclic example. The [proofs](../results/erdos-810-typical-latin/) give the asymptotic statements. [Lean](../results/erdos-901-property-b/FORMALIZATION.md) proves the internal codegree theorem as part of the `scripts/verify_lean.sh` package gate; the exact intersection theorems are not formalized.
+The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [matrix check](../results/erdos-810-typical-latin/COMMUTATION.md#scope-and-checks) compares the trace and operator estimates on 4,096 templates and tests all identifications on one small cyclic example. The [proofs](../results/erdos-810-typical-latin/) give the asymptotic statements. There is no Lean verification.
 
 ## Square-free cubes with three endpoint labels
 
@@ -2025,7 +2025,7 @@ Run `python3 results/sylver-coinage-16/check_columns.py` with assertions enabled
 
 ## Erdős–Lovász Property B problem
 
-Run `python3 results/erdos-901-property-b/check_codegrees.py`. It checks the deletion and adaptive exposure argument on an eight-vertex example and compares two exact computations of the rank integral. The [proof](../results/erdos-901-property-b/CODEGREES.md) establishes the asymptotic codegree theorem. [Scope and sources](../results/erdos-901-property-b/AUDIT.md) record the limits of the finite checks.
+Run `python3 results/erdos-901-property-b/check_codegrees.py`. It checks the deletion and adaptive exposure argument on an eight-vertex example and compares two exact computations of the rank integral. The [proof](../results/erdos-901-property-b/CODEGREES.md) establishes the asymptotic codegree theorem. [Scope and sources](../results/erdos-901-property-b/AUDIT.md) record the limits of the finite checks. [Lean](../results/erdos-901-property-b/FORMALIZATION.md) proves the internal codegree theorem as part of the `scripts/verify_lean.sh` package gate; the exact intersection theorems are not formalized.
 
 For the [exact intersection results](../results/erdos-901-property-b/CONTACT-AUDIT.md), the following examples check saturation and sampling probabilities, repeated labels and deletion counts, and the balanced restriction and load estimates.
 

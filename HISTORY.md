@@ -2,15 +2,15 @@
 
 ## 24 December 2026 — Lean proof of the Property B internal codegree theorem
 
-New Lean modules prove the [internal codegree theorem](results/erdos-901-property-b/FORMALIZATION.md), with only the standard axioms. The exact-intersection theorems are not formalized, and the minimum size in Erdős Problem 901 remains open.
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2876](https://github.com/1337isnot1337/solved-conjectures/pull/2876) prove the [internal codegree theorem](results/erdos-901-property-b/FORMALIZATION.md) for small families without a proper two-coloring, its asymptotic form and the large intersection of two edges, with no assumed theorem. The exact intersection theorems are not formalized, and the minimum size in Erdős Problem 901 remains open. The modules use only the standard axioms.
 
 ## 24 December 2026 — Lean proof of the Sylver Coinage fixed-reply and finite-memory theorems
 
-New Lean modules prove the [restrictions on strategies after the opening 16](results/sylver-coinage-16/FORMALIZATION.md), with only the standard axioms. The winner remains open.
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2875](https://github.com/1337isnot1337/solved-conjectures/pull/2875) prove the [restrictions on strategies after the opening 16](results/sylver-coinage-16/FORMALIZATION.md): the classification of fixed replies for two generators with even gcd, the three-round obstruction, and the failure of every finite-memory strategy within 100 rounds. Hutchings’s theorem is proved, not assumed. The winner after 16 remains open. The modules use only the standard axioms.
 
 ## 24 December 2026 — Lean proof of almost-all routing for hypercube permutations
 
-New Lean modules prove that [almost every request](results/szymanski-almost-all/FORMALIZATION.md) of any hypercube permutation can be routed, with only the standard axioms. Szymanski’s conjecture remains open.
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2874](https://github.com/1337isnot1337/solved-conjectures/pull/2874) prove the [almost-all routing theorem](results/szymanski-almost-all/FORMALIZATION.md): for every permutation of the $`n`$-cube, one distribution on routings serves each request with probability at least $`1-Cn^{-1/1000000}`$, with an absolute constant $`C`$. The weighted and partial-permutation forms are included. The side notes are not formalized, and Szymanski’s conjecture remains open. The modules use only the standard axioms.
 
 ## 24 December 2026 — Lean proof of the random Cayley graph and forbidden-sums theorems
 

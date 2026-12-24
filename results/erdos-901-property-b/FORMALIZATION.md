@@ -1,7 +1,8 @@
 # Lean formalization: Erdős–Lovász Property B (partial result)
 
-This covers the repository's partial result for Erdős Problem 901. It does not
-resolve the problem, whose order of magnitude stays open.
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof with Claude Sonnet 5.6 in [PR #2876](https://github.com/1337isnot1337/solved-conjectures/pull/2876). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/11474c2057673933e91c5c8fc7a109db0d1e8b4a) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51587397892/job/159444244826).
+
+This covers the internal codegree theorem, one part of the repository's partial result for Erdős Problem 901. The order of the minimum size stays open. The theorems use only `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Formalized
 
@@ -9,13 +10,16 @@ The internal codegree theorem of `CODEGREES.md`, for finite vertex types and
 uniform families with no proper two-colouring (`PropertyB.NotTwoColorable`).
 
 - `PropertyB.codegree` in `lean/Conjectures/PropertyBCodegree.lean`: the finite
-  ordered-prefix form, for every `n ≥ 512` and `0 < β < 1`. No bound on the
-  number of edges is assumed. The subfamily has at least `2^n / (1024 n^a)`
-  edges, `a = 1/(2-β)`, and each of its edges has a list of `⌊β n⌋` distinct
-  vertices satisfying the degree bounds `2^(n-j) / (n^5 (N choose t))`.
+  ordered-prefix form, for every `n ≥ 512` and `0 < β < 1`. The subfamily `J` has
+  at least `2^n / (1024 n^a)` edges, `a = 1/(2-β)`. Each of its edges has a list
+  of `k = ⌊β n⌋` distinct vertices such that, for all `1 ≤ t ≤ j ≤ k`, every
+  `t`-subset of the first `j` lies in at least `2^(n-j) / (n^5 (N choose t))`
+  edges of `J`. Here `N = n + ⌈8 k R / τ⌉`, `R = 2 |H| / 2^n` and
+  `τ = n^(-a) / (128 √(log n))`, as in `CODEGREES.md`. No bound on `|H|` is
+  assumed, but `N` grows with `|H|`, so the degree bound weakens.
 - `PropertyB.deg_of_goodList` in
-  `lean/Conjectures/PropertyBCodegreeAsymptotic.lean`: those bounds give the
-  exponential codegree bound at any scale `c > 0`, so the same subfamily and
+  `lean/Conjectures/PropertyBCodegreeAsymptotic.lean`: for at most `2^n n^α`
+  edges, those bounds give the exponential codegree bound at any scale `c > 0`, so the same subfamily and
   lists serve all scales.
 - `PropertyB.codegree_asymptotic`: the asymptotic statement for families with
   at most `2^n n^α` edges, `α ≥ 0`, with the `o(1)` written as an arbitrary
@@ -24,6 +28,8 @@ uniform families with no proper two-colouring (`PropertyB.NotTwoColorable`).
   `c = 1/5`, exponent `1/6 - ε`.
 - `PropertyB.two_edges_large_intersection`: two different edges meet in at
   least `(1/(α+1/2) - ε) n / log₂ n` vertices.
+
+By the known lower bound in [AUDIT.md](AUDIT.md), no family satisfies the asymptotic hypotheses for `α < 1/2` and large `n`. None is known for `1/2 ≤ α < 2`. The degree exponent is positive only for `c < (1-β)/(α+a)`.
 
 Supporting modules: `PropertyBProb.lean` (finite product measures and the
 asymmetric local lemma), `PropertyBExposure.lean` (deletion witnesses and
@@ -44,9 +50,7 @@ finite set and adds events excluding ties between two free vertices.
 
 ## Credit
 
-The question is due to Erdős and Lovász (1975, p. 610). The written results are
-from Cinna Davis's project, with research and drafting credit as recorded in
-the repository's notes. The completion step adapts the first/last conflict and
+Erdős and Lovász (1975, p. 610) suggested the order `n 2^n`. The written theorem is from Cinna Davis's project, with author checks by Astra ([audit](AUDIT.md)). The completion step adapts the first/last conflict and
 central interval method of Cherkashin and Kozik (arXiv:1310.1368).
 
 An agent reviewed the statements adversarially against the written proofs; this is not independent human review.

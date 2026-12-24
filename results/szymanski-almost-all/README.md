@@ -25,7 +25,7 @@ into a set of disjoint paths. The main estimate controls how much weight
 can build up on routes using the same pair of resources.
 
 The exponent was chosen for the proof. The estimate is asymptotic and
-can leave many requests unrouted. The exact conjecture remains open here.
+can leave many requests unrouted. This argument improves on one half only when $`n`$ has more than 370,000 digits. The exact conjecture remains open here.
 
 [Endpoint-switch limit](ENDPOINT-SWITCH.md): when routing is restricted to switching into and out of one half at the two endpoint ports, the certificate is exponentially rare. This does not obstruct unrestricted paths.
 
