@@ -21,6 +21,6 @@ Sandi Klavžar, Jing Tian and James Tuite, [*Builder–Blocker general position 
 
 The included checker computes all host distances by BFS, tests each forbidden triple by the original metric definition, and compares the host's exact alternating minimax values against independent-set play computed by neighborhood deletion. It additionally checks the isolated-edge and star transfers. Compression only merges indistinguishable moves within the known twin padding classes; it does not assume whether an opening is optimal or what a given triple does.
 
-The standard-library run checks 1,159 labeled inputs: every labeled nonempty graph through five vertices and 60 seeded graphs of six through ten vertices. With NetworkX's optional atlas, an additional 1,252 nonempty representatives through seven vertices pass. This is corroboration of the written all-input reductions, not a finite proof of hardness. No Lean or external peer review is claimed.
+The standard-library run checks 1,159 labeled inputs: every labeled nonempty graph through five vertices and 60 seeded graphs of six through ten vertices. With NetworkX's optional atlas, an additional 1,252 nonempty representatives through seven vertices pass. This is corroboration of the written all-input reductions, not a finite proof of hardness. The shared Lean package does not cover this result, and no external peer review is claimed. The [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) is recorded separately.
 
 [Tracking issue #916](https://github.com/1337isnot1337/solved-conjectures/issues/916)
