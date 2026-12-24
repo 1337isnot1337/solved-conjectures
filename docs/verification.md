@@ -53,7 +53,7 @@ The Lean module [`SampleCompressionVotes.lean`](../lean/Conjectures/SampleCompre
 
 ## Koiran’s real τ-conjecture for two products
 
-Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses only the standard library. The [script](../results/koiran-real-tau/check.py) checks a reciprocal unit-binomial example at three rational points, counts positive roots in the first two sharp examples, and checks additional products and clearing identities. See the [superlinear construction](../results/koiran-real-tau/LOWER.md), [comparable-gap theorem](../results/koiran-real-tau/COMPARABLE.md) and [divisibility-chain bound](../results/koiran-real-tau/PROOF.md). See the [audit](../results/koiran-real-tau/AUDIT.md) for scope and sources.
+Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses only the standard library. The [script](../results/koiran-real-tau/check.py) checks a reciprocal unit-binomial example at three rational points, counts positive roots in the first two sharp examples, and checks additional products and clearing identities. The lower bound is proved in [`KoiranRealTau.lean`](../lean/Conjectures/KoiranRealTau.lean) and its submodules, part of the `scripts/verify_lean.sh` package gate. See the [superlinear construction](../results/koiran-real-tau/LOWER.md), [comparable-gap theorem](../results/koiran-real-tau/COMPARABLE.md) and [divisibility-chain bound](../results/koiran-real-tau/PROOF.md). See the [audit](../results/koiran-real-tau/AUDIT.md) for scope and sources.
 
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
@@ -713,7 +713,7 @@ The Lean module [`KusnerL1Symmetry.lean`](../lean/Conjectures/KusnerL1Symmetry.l
 
 ## Switching for main eigenvalues
 
-Read the [rank proof](../results/switching-main-eigenvalues/KOSZUL.md) for the bound in terms of simple integer eigenvalues. The [finite reduction](../results/switching-main-eigenvalues/FINITE.md) proves the deletion criterion, the algorithm for a given graph and the universal reductions at fixed degree. The proofs do not depend on running the resulting universal tests.
+Read the [rank proof](../results/switching-main-eigenvalues/KOSZUL.md) for the bound in terms of simple integer eigenvalues. The [finite reduction](../results/switching-main-eigenvalues/FINITE.md) proves the deletion criterion, the algorithm for a given graph and the universal reductions at fixed degree. The proofs do not depend on running the resulting universal tests. The general bound is proved in [`SwitchingMainEigenvalues.lean`](../lean/Conjectures/SwitchingMainEigenvalues.lean) and its submodules, part of the `scripts/verify_lean.sh` package gate.
 
 Read the [proof for eigenvalues with rational square](../results/switching-main-eigenvalues/SQUARES.md) and run `python3 -I -O -B results/switching-main-eigenvalues/check_squares.py`. The [script](../results/switching-main-eigenvalues/check_squares.py) checks all unlabelled trees of orders three through twelve and the 28 small grids used in the proof.
 
@@ -1778,6 +1778,8 @@ The word checks test letter counts and all two-letter projections. The ceiling c
 
 ## Sums of geometric powers
 
+The partial theorem on [geometric floors](../results/erdos-349-geometric-completeness/) is proved in [`Erdos349Completeness.lean`](../lean/Conjectures/Erdos349Completeness.lean) and its submodules, which are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-349-geometric-completeness/FORMALIZATION.md).
+
 Run these standard-library checks with assertions enabled.
 
 ```sh
@@ -1885,7 +1887,7 @@ python3 -O -B results/random-order-online-matching/check_perfect.py
 
 ## Zamir’s modular linear hashing problem
 
-Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. No independent review or Lean verification.
+Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. The small-prime bounds are proved in [`ModularLinearHashing.lean`](../lean/Conjectures/ModularLinearHashing.lean), part of the `scripts/verify_lean.sh` package gate. No independent review.
 
 ## Shapiro’s separated generators
 
@@ -1906,7 +1908,7 @@ The first two scripts check rational reflections, slice profiles, sign counts an
 
 ## Erdős–Hajnal conjecture
 
-Read the [relaxed lift proof](../results/erdos-hajnal-lifts/free-lifts.md) and [purity equivalence](../results/erdos-hajnal-lifts/sparse-reduction.md) with the [source and review notes](../results/erdos-hajnal-lifts/AUDIT.md). Check the pair replay, complement choices in the class descent, trimmed error sums and order of exponent choices. The [ordinary lift theorem](../results/erdos-hajnal-lifts/iterated-lifts.md) has a separate finite game argument. No computation enters the proofs.
+Read the [relaxed lift proof](../results/erdos-hajnal-lifts/free-lifts.md) and [purity equivalence](../results/erdos-hajnal-lifts/sparse-reduction.md) with the [source and review notes](../results/erdos-hajnal-lifts/AUDIT.md). Check the pair replay, complement choices in the class descent, trimmed error sums and order of exponent choices. The [ordinary lift theorem](../results/erdos-hajnal-lifts/iterated-lifts.md) has a separate finite game argument. No computation enters the proofs. Both lift theorems are proved in [`ErdosHajnalLifts.lean`](../lean/Conjectures/ErdosHajnalLifts.lean) and its submodules, which are part of the `scripts/verify_lean.sh` package gate; the purity equivalence is not. See the [formalization scope](../results/erdos-hajnal-lifts/FORMALIZATION.md).
 
 ## Erdős–Hajnal local triangles and global cliques
 
@@ -2479,7 +2481,7 @@ The [Lean verification receipt](https://github.com/1337isnot1337/solved-conjectu
 
 ## Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture
 
-Run `python3 results/monophonic-product-nordhaus-gaddum/verify.py` to verify all triples in the 45-vertex witness, enumerate 262,144 possible star-center sets, and check exact optimal independent monophonic colorings with 20 and 27 colors. The [written proof](../results/monophonic-product-nordhaus-gaddum/PROOF.md) covers the infinite family without the enumeration. [Source and review](../results/monophonic-product-nordhaus-gaddum/AUDIT.md). Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Formal proof and verification receipt](../results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
+Run `python3 results/monophonic-product-nordhaus-gaddum/verify.py` to verify all triples in the 45-vertex witness, enumerate 262,144 possible star-center sets, and check exact optimal independent monophonic colorings with 20 and 27 colors. The [written proof](../results/monophonic-product-nordhaus-gaddum/PROOF.md) covers the infinite family without the enumeration. [Source and review](../results/monophonic-product-nordhaus-gaddum/AUDIT.md). Lean verifies the whole counterexample family for every prism length $`s\ge3`$, with both exact color counts. [Formal proof and verification receipt](../results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
 
 ## Gyárfás’s nearly bipartite graph conjecture
 
@@ -3563,7 +3565,7 @@ The Lean module [`BapatGurvitsStability.lean`](../lean/Conjectures/BapatGurvitsS
 
 ## Searles’ Fibonacci conjecture
 
-Read the [proof](../results/searles-counterexample/PROOF.md) and [review](../results/searles-counterexample/PUBLICATION-REVIEW.md). Run `python3 -I -B results/searles-counterexample/verify.py` to check the translated adjacencies and 35 flipped orders. Then run `python3 -I -B results/searles-counterexample/check_walls.py` to check 3280 oriented comparisons at each of the 35 wall points. Both scripts require assertions enabled and use the [same witness table](../results/searles-counterexample/witnesses.csv).
+Read the [proof](../results/searles-counterexample/PROOF.md) and [review](../results/searles-counterexample/PUBLICATION-REVIEW.md). Run `python3 -I -B results/searles-counterexample/verify.py` to check the translated adjacencies and 35 flipped orders. Then run `python3 -I -B results/searles-counterexample/check_walls.py` to check 3280 oriented comparisons at each of the 35 wall points. Both scripts require assertions enabled and use the [same witness table](../results/searles-counterexample/witnesses.csv). The facet theorem is proved in [`SearlesFacets.lean`](../lean/Conjectures/SearlesFacets.lean), part of the `scripts/verify_lean.sh` package gate.
 
 ## Saxton–Yu’s permanent conjecture
 
@@ -3720,11 +3722,12 @@ The script builds each accepted module sequentially, builds the shared root impo
 
 The full CI run uses eight runners for the module builds. Modules that share
 a local import stay together, and each runner builds its group one module at a
-time. Each group uploads only its project build directory. The final job
-requires all eight groups from the same run and stops if any file would
-overwrite another. It builds the aggregate roots, runs the complete audit
-and gives the stock checker two threads for the full replay. Each stage must pass
-before the full check can succeed. The aggregate build and audit use a
+time. It then runs the stock checker on that group with two threads and requires
+that every module was replayed exactly once. Each group uploads only its project
+build directory. The final job requires all eight groups from the same run and
+stops if any file would overwrite another. It builds the aggregate roots, runs
+the complete audit and checks that the groups contain every accepted module.
+Each stage must pass before the full check can succeed. The aggregate build and audit use a
 12 GiB limit without changing the checked-in Lake configuration.
 
 `scripts/replay_lean.py` checks that the replay list exactly matches the project
@@ -4375,3 +4378,38 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Oriented blue capacity](../results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) has a written self-audit and an [end-to-end bounded replay](../results/chvatal-toughness/check_oriented_blue_capacity.js) of markings, splices, and physical repair. No independent review or Lean verification.
 
 [Saturated interface repair](../results/chvatal-toughness/SATURATED-INTERFACE-REPAIR.md) has a written self-audit, [undirected switch replay](../results/chvatal-toughness/check_undirected_saturated_repair.js), [same-interface repair replay](../results/chvatal-toughness/check_saturated_interface_repair.js) and [scarce-quota replay](../results/chvatal-toughness/check_scarce_interface_reservation.js). [Spectral pairing extension](../results/chvatal-toughness/SPECTRAL-PAIRING-EXTENSION.md) uses a written audit of all hypotheses of the cited directed Hamiltonicity theorem. No independent review or Lean verification.
+
+## Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
+
+Atharvsinh Jadav (`@Atharvsinh-codez`) prepared the original candidate with Gemini 4 Neon Extra High. The [review](https://github.com/1337isnot1337/solved-conjectures/pull/1105#pullrequestreview-6426432039) identified incorrect bounds. The [revisions](../results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) by OpenAI Codex include counterexamples and new derivations. Successful runs check the stated calculations. Separate OpenAI Codex sessions reviewed the analytic argument and its interval bounds. No Lean formalization is registered (⬜).
+
+See the [proof](../results/bardakov-kozlovskaya-even-coefficients/PROOF.md) and [Regime 2 derivations](../results/bardakov-kozlovskaya-even-coefficients/REGIME2_DERIVATIONS.md). The [original audit](../results/bardakov-kozlovskaya-even-coefficients/AUDIT.md) predates these revisions. Use Python 3.10 or later with `mpmath`, `sympy`, `numpy` and `scipy`. Start each command block at the repository root. The programs keep their checks enabled under `python3 -O`.
+
+The first group checks the boundary identities, the circle integral, the Regime 1 estimates and subcases 2A and 2C. The partition program also checks two midpoint counterexamples and classifies the Regime 2 points through degree 300.
+
+```sh
+cd results/bardakov-kozlovskaya-even-coefficients
+python3 -O verify/check_coverage.py
+python3 -O algebra/probe_depressed_cubic.py
+python3 -O algebra/verify_c1_and_probe_c2.py
+python3 -O algebra/verify_exact_identities_mp.py
+python3 -O algebra/verify_regime1_complete.py
+python3 -O analyst/certify_R2_1_and_2A_iv.py
+python3 -O analyst/certify_R2_3_iv.py
+```
+
+The second group checks exact integer coefficients for even degrees through 130, followed by the interval estimates for G2, G1 and G3.
+
+```sh
+cd results/bardakov-kozlovskaya-even-coefficients
+python3 -O verify/engine.py
+python3 -O verify/stress_to_84.py
+python3 -O verify/fast_certify_140.py
+python3 -O algebra/certify_G2_D0.py
+python3 -O algebra/certify_G1_minor.py
+python3 -O analyst/check_G3_return.py
+python3 -O analyst/certify_G3_ABC_full_iv.py
+python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
+```
+
+For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.

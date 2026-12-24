@@ -1,6 +1,6 @@
 # Audit of the modular linear hashing bound
 
-**11 December 2026.** Author audit of two related partial theorems. No independent mathematical review, external refereeing or Lean verification. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
+**11 December 2026.** Author audit of two related partial theorems. No independent mathematical review or external refereeing. The small-prime theorems have since been [proved in Lean](FORMALIZATION.md). The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
 
 ## Source match and credit
 

@@ -9848,6 +9848,62 @@ modules=(
   Conjectures.GrekosTypicalOrder.GapHook5
   Conjectures.GrekosTypicalOrder.GapHook6
   Conjectures.GrekosTypicalOrder.GapDone
+  Conjectures.ErdosHajnalLifts.Defs
+  Conjectures.ErdosHajnalLifts.Compact
+  Conjectures.ErdosHajnalLifts.Count
+  Conjectures.ErdosHajnalLifts.Dens
+  Conjectures.ErdosHajnalLifts.Descend
+  Conjectures.ErdosHajnalLifts.Fixed
+  Conjectures.ErdosHajnalLifts.GameDefs
+  Conjectures.ErdosHajnalLifts.GameLemmas
+  Conjectures.ErdosHajnalLifts.GameWins
+  Conjectures.ErdosHajnalLifts.GameAux
+  Conjectures.ErdosHajnalLifts.GameSub
+  Conjectures.ErdosHajnalLifts.GamePrefix
+  Conjectures.ErdosHajnalLifts.GameMain
+  Conjectures.ErdosHajnalLifts.GameWin
+  Conjectures.ErdosHajnalLifts.RealBasic
+  Conjectures.ErdosHajnalLifts.RealStable
+  Conjectures.ErdosHajnalLifts.RealErase
+  Conjectures.ErdosHajnalLifts.RealAdd
+  Conjectures.ErdosHajnalLifts.RealPlay
+  Conjectures.ErdosHajnalLifts.RealGoal
+  Conjectures.ErdosHajnalLifts.Restrict
+  Conjectures.ErdosHajnalLifts.Iterated
+  Conjectures.ErdosHajnalLifts.Power
+  Conjectures.ErdosHajnalLifts.Stabilize
+  Conjectures.ErdosHajnalLifts.Relaxed
+  Conjectures.ErdosHajnalLifts.RelaxedInf
+  Conjectures.ErdosHajnalLifts.RelaxedThm
+  Conjectures.ErdosHajnalLifts
+  Conjectures.Erdos349Completeness.Thick
+  Conjectures.Erdos349Completeness.Criterion
+  Conjectures.Erdos349Completeness.Partition
+  Conjectures.Erdos349Completeness.Spectral
+  Conjectures.Erdos349Completeness.Pisot
+  Conjectures.Erdos349Completeness.Algebraic
+  Conjectures.Erdos349Completeness.Countable
+  Conjectures.Erdos349Completeness
+  Conjectures.SwitchingMainEigenvalues.Koszul
+  Conjectures.SwitchingMainEigenvalues.Blocks
+  Conjectures.SwitchingMainEigenvalues.Spectral
+  Conjectures.SwitchingMainEigenvalues
+  Conjectures.KoiranRealTau.Analysis
+  Conjectures.KoiranRealTau.ArctanLower
+  Conjectures.KoiranRealTau.Points
+  Conjectures.KoiranRealTau.Dominance
+  Conjectures.KoiranRealTau.Counting
+  Conjectures.KoiranRealTau.Exponents
+  Conjectures.KoiranRealTau.FiniteDiff
+  Conjectures.KoiranRealTau.Encode
+  Conjectures.KoiranRealTau.Signs
+  Conjectures.KoiranRealTau.Assemble
+  Conjectures.KoiranRealTau
+  Conjectures.LiStructure
+  Conjectures.ModularLinearHashing
+  Conjectures.MonophonicPrismLift
+  Conjectures.MonophonicPrismFamily
+  Conjectures.SearlesFacets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

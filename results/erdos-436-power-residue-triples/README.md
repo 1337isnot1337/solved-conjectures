@@ -2,7 +2,7 @@
 
 **Partial result on [Erdős #436](https://www.erdosproblems.com/436).** Written proofs by OpenAI Codex for Cinna Davis’s collection. No Lean formalization. No independent mathematical review. [Author's checks](dec-review.md) · [Sources and priority](dec-sources.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1144) · [Research package](https://github.com/1337isnot1337/solved-conjectures/tree/8cc27d68677f3d101dde3cf63bbcadfd67fccef2/research/erdos-436-power-residue-triples)
 
-How far must one search modulo a large prime $`p`$ before finding three consecutive nonzero $`k`$th powers? Write $`r(k,3,p)`$ for the least starting integer, with value $`\infty`$ if there is no run. Lehmer and Lehmer asked about the largest possible delay as the prime grows. Whether $`\limsup_{p\to\infty} r(k,3,p)`$ is finite for every odd $`k`$ remains open, including at $`k=5`$.
+How far must one search modulo a large prime $`p`$ before finding three consecutive nonzero $`k`$th powers? Write $`r(k,3,p)`$ for the least starting integer, with value $`\infty`$ if there is no run. Lehmer and Lehmer asked about the largest possible delay as the prime grows. On 21 December 2026, after the results below were published here, [Alexander J. D. Russell registered a Lean proof](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000112&version=1) that $`\limsup_{p\to\infty} r(k,3,p)`$ is finite for every odd $`k\ge3`$. How it grows with $`k`$ remains open. The [research note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-436-power-residue-triples/README.md) lists the work it builds on.
 
 ## Exceptional primes
 

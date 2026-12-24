@@ -43,6 +43,20 @@ MISSIONS = [
     "fan-interval-riesz-capacity/goal",
     "steinerberger-small-average-eigenfunction-norms/two-sphere-bound",
     "pantone-bona-asymptotic/all-pattern-lengths",
+    "han-spherical-harmonic-saturation/goal",
+    "langi-wang-convex-tiling/goal",
+    "pantone-bona-asymptotic/goal",
+    "steinerberger-flat-torus-length/goal",
+    "steinerberger-one-sided-delay-rigidity/goal",
+    "pula-song-wanless-permanent-threshold/goal",
+    "darcais-distinct-right-half-plane-zeros/positive-density-scale",
+    "de-berg-sadhukhan-spieksma-stable-domination-threshold/subcubic-barrier",
+    "erdos-hajnal-ordinal-square-chromatic/pure-powers",
+    "erdos-hajnal-szemeredi-independence/hall-separation",
+    "currie-conjecture-19/goal",
+    "claesson-dukes-steingrimsson-stack-sorting/goal",
+    "malek-subpermanent/proper-degree-equality",
+    "erdos-granville-pomerance-spiro/dominant-family-density",
 ]
 
 
@@ -71,7 +85,8 @@ def main():
             # Re-elaborate the original goal outside the proof file. Check the
             # exported constant directly, including every implicit parameter.
             header, statement = goal.split(f"theorem {theorem} ", 1)
-            binders, conclusion = statement.split(":\n", 1)
+            # The statement's colon ends a line, or stands on a one-line statement.
+            binders, conclusion = re.split(r":\n|^: |(?<=\)) : ", statement, maxsplit=1)
             body = conclusion.rstrip().removesuffix(":= by sorry")
             target = f"∀ {binders.strip()},\n{body}" if binders.strip() else body
             # A dotted declaration elaborates inside its namespace (e.g. Vector).

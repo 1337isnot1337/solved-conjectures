@@ -1,5 +1,33 @@
 # History
 
+## 24 December 2026 — Lean proof of the facet count in the Searles counterexample
+
+A new Lean module by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2865](https://github.com/1337isnot1337/solved-conjectures/pull/2865) proves that the eight-atom order has [exactly 35 flippable pairs and 35 chamber facets](results/searles-counterexample/FORMALIZATION.md), with no assumed theorem. Both counts exceed the predicted 34. The exact maxima on eight atoms are not determined. The counterexample and its integer certificate are by [@farilyaz](https://github.com/farilyaz). The module uses only the standard axioms.
+
+## 24 December 2026 — Lean proof of the full monophonic product counterexample family
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2863](https://github.com/1337isnot1337/solved-conjectures/pull/2863) prove the [color count for every prism length](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md), so the whole counterexample family to the monophonic product conjecture is formalized with no assumed theorem. The general subdivision lemma and the bound for arbitrary 3-connected cubic graphs are not formalized. The modules use only the standard axioms.
+
+## 24 December 2026 — Lean proof of the small-prime bounds for modular linear hashing
+
+A new Lean module proves the [small-prime bounds](results/modular-linear-hashing/FORMALIZATION.md) for the expected maximum load, with explicit constants and only the standard axioms. The large-prime and real-hashing bounds are not covered. [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the proof in [PR #2861](https://github.com/1337isnot1337/solved-conjectures/pull/2861).
+
+## 24 December 2026 — Lean proof of the superlinear lower bound for Koiran’s two-product problem
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2857](https://github.com/1337isnot1337/solved-conjectures/pull/2857) prove that two products of unit binomials can differ by a polynomial with [order $`k\log k`$ positive roots](results/koiran-real-tau/FORMALIZATION.md), with only the standard axioms. The upper bounds and the conjecture are not covered.
+
+## 24 December 2026 — Lean proof of the general bound for switching main eigenvalues
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2852](https://github.com/1337isnot1337/solved-conjectures/pull/2852) prove the [general bound](results/switching-main-eigenvalues/FORMALIZATION.md): one switching misses at most half of the simple integer eigenvalues. The finite reductions, the tree theorem and the conjecture itself are not covered. The modules use only the standard axioms.
+
+## 23 December 2026 — Lean proof of the partial theorem on Erdős–Graham 349
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2847](https://github.com/1337isnot1337/solved-conjectures/pull/2847) prove the [partial theorem](results/erdos-349-geometric-completeness/FORMALIZATION.md) on completeness of geometric floor sequences below the plastic constant, with only the standard axioms and no assumed theorem. Erdős–Graham 349 remains open.
+
+## 23 December 2026 — Lean proofs of two lift theorems for the Erdős–Hajnal conjecture
+
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2846](https://github.com/1337isnot1337/solved-conjectures/pull/2846) prove the [relaxed lift theorem](results/erdos-hajnal-lifts/FORMALIZATION.md) used in the purity reduction for the Erdős–Hajnal conjecture and its companion for ordinary lifts, with only the standard axioms and no assumed theorem. The equivalence of purity with the polynomial bound is not formalized, so the entry’s Lean status is partial.
+
 ## 23 December 2026 — Lean proof of the lower bound for Grekos’s typical order problem
 
 New Lean modules prove the [lower-bound construction](results/grekos-typical-order/FORMALIZATION.md) of Grekos’s typical order problem, so that $`S(3)=5`$ holds for subsets of $`\mathbb N`$ with no assumed theorem. The conditional statement of the root module is superseded. The reduction from integer sets bounded below and the extension to infinite abelian groups are not formalized. The modules use only the standard axioms. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2836) contributed the Lean proof with Claude Sonnet 5.5.
@@ -2254,6 +2282,10 @@ A [prior-resolution audit of all 198 ranked results](docs/verification/prior-art
 ## 29 November 2026 — Csordas–Vishnyakova conjecture scope
 
 The [result page](results/csordas-vishnyakova/) and [proof](results/csordas-vishnyakova/PROOF.md#4-scope-and-the-role-of-the-growth-assumption) now explain that Conjecture 3.6 omits the genus hypothesis on purpose. The paper removes that hypothesis for the generalized real and complex Laguerre inequalities and conjectures the same for Cardon’s criterion. The counterexample shows that the extension fails for p(z)=z⁴+z²+1, while the paper’s Theorem 2.3 already covers p(z)=1+z². The result, its rank and its verification status are unchanged.
+
+## 28 November 2026 — Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
+
+[Atharvsinh Jadav](https://github.com/Atharvsinh-codez) submitted a [computer-assisted argument](https://doi.org/10.5281/zenodo.24601452) with Gemini 4 Neon Extra High in [PR #1105](https://github.com/1337isnot1337/solved-conjectures/pull/1105). It concerns nonvanishing and the sign law for every even order and strict separation of the interior roots from order 132. The [review](results/bardakov-kozlovskaya-even-coefficients/REVIEW.md) records the December corrections, numerical checks and the scope of [Kornev’s separate sign theorem](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1). The proof relies on interval arithmetic and has been reviewed only by AI systems.
 
 ## 28 November 2026 — Stanley reconstruction with one bare vertex
 

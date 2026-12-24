@@ -11,3 +11,7 @@ Cinna Davis wrote the proof. The project independently reviewed the mathematics 
 ## External Lean proof of a mission statement
 
 [An admissible tiling with arbitrarily large circular side averages](../../integrations/prove2me/missions/langi-wang-convex-tiling/unbounded-upper-mean.lean) · [Lean proof](../../integrations/mission-proofs/unbounded_upper_mean.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of the mission goal
+
+[Lower average at most six and infinitely many low-sided polygons](../../integrations/prove2me/missions/langi-wang-convex-tiling/goal.lean) · [Lean proof](../../integrations/mission-proofs/lower_mean.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the lower limit for geometric sides. Lángi and Wang count edges split at junctions, which can be more, so the statement is weaker than their question. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

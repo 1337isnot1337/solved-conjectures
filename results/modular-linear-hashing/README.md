@@ -6,7 +6,7 @@
 ```
 This saves a fixed power over the cube-root exponent for $`p\le n^{5/3-\epsilon}`$, for each fixed $`\epsilon>0`$. I also obtain absolute $`C`$ and $`\delta>0`$ giving $`O(n^{1/3-\delta})`$ for $`p\ge n^C`$, and the latter bound for real linear hashing with arbitrary distinct integer keys. The interval of intermediate prime sizes is still open. Whether the worst-case expectation over all primes grows at least as a fixed positive power of $`n`$ remains open.
 
-**Lean status:** none. Written proof and finite checks. No independent mathematical review or external refereeing.
+**Lean status:** partial. The small-prime bounds are [formalized in Lean](FORMALIZATION.md); the large-prime and real-hashing bounds are not. Written proof and finite checks. No independent mathematical review or external refereeing.
 
 [Small primes and progressions](proof.md) · [Large primes and real hashing](large.md) · [Sources and audit](audit.md) · [Pair counts](check.py) · [Walk checks](walk_check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1536)
 
