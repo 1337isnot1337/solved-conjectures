@@ -163,9 +163,9 @@ are part of the proof. The count of eight is the cardinality of genuine
 partitions proved through a bijection, not just the length of a candidate
 list.
 
-The bipartition cardinalities 16 and 15 are proved in `LiBasic`. The listed
-rank parity is a proper two-colouring. The development does not separately
-export an equality identifying `rankOf` with graph distance.
+The original `LiBasic` proof gives a proper two-colouring by rank parity
+with class sizes 16 and 15. The [structure supplement](#graph-distance-and-branch-vertices)
+identifies these classes by distance from vertex 0.
 
 The Python dynamic program and the vertex-deletion proof in
 [`PROOF.md`](PROOF.md) are alternative arguments. The development does not prove
@@ -301,10 +301,8 @@ compressed and encoded bytes, and commands to verify their recovery.
 | Accepted registries | This registration adds the exact 44 imports, 44 prebuild/replay entries, and 71 required theorem names |
 | PR #35 ancestry | Original aadrianvv head `fb700255fed86b6ac29b4980ff4704fa46adab63` retained as a merge parent |
 
-The separate `LiStructure` graph-distance and branching source added after
-the checked snapshot is outside this 44-module scope. Its dedicated
-two-module verification closure includes `LiBasic`. It retains candidate
-status and does not change this acceptance inventory.
+The [structure supplement](#graph-distance-and-branch-vertices) postdates
+this snapshot. The 44-module acceptance record above is unchanged.
 
 The original [run 44599210697, job 135825706963](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44599210697/job/135825706963)
 produced artifact `14568527194`, ZIP SHA-256
@@ -340,3 +338,27 @@ the independent review SHA-256 is
 `8f14f2f5844973ea3d432b741185e01a8385841fc0d8f8b90e7181e88f5d6aee`.
 The supplement retains the original source-build and stock-replay evidence;
 it does not claim to have repeated those stages.
+
+## Graph distance and branch vertices
+
+[Cinna Davis's original supplement](https://github.com/1337isnot1337/solved-conjectures/commit/f4599a87838a74d08388b30dc70454d77494bcfd)
+is restored verbatim in [LiStructure.lean](../../lean/Conjectures/LiStructure.lean).
+It imports [LiBasic.lean](../../lean/Conjectures/LiBasic.lean). The proof
+bounds each vertex's rank by the length of any walk to 0. Following the
+parent edges gives the opposite bound. Thus `Li.rankOf_eq_dist` identifies
+the stored rank with graph distance. The only vertices of degree above
+two are 0 and 8, and vertex 8 has degree three. Odd distances pick out
+the 16 vertices in `sideA`, even distances the 15 vertices in `sideB`.
+
+The [two-module check](https://github.com/1337isnot1337/solved-conjectures/blob/567bd5b7c333a4a76fb85b700e1a82800917588c/scripts/verify_li_structure.py) on the research branch pins both
+sources, rebuilds in an empty directory, audits every owned declaration
+and reachable serialized proof variant, and runs the stock kernel checker
+once per module. All ten required theorems are also listed in
+[ProofAudit.lean](../../lean/ProofAudit.lean).
+
+The [hosted run](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51480673900) of
+23 December 2026 passed. Its [workflow](https://github.com/1337isnot1337/solved-conjectures/blob/895b178a5eb8d374708d441e5553a85437e34320/.github/workflows/lean-li-structure.yml),
+now retired, archived the sources, compiled objects, audit, logs and receipt. This is fresh evidence for
+[issue 41](https://github.com/1337isnot1337/solved-conjectures/issues/41).
+It leaves the original 44-module certificate and the earlier hosted
+structure run as separate historical records.

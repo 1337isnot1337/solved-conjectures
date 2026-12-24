@@ -2660,4 +2660,12 @@ import Conjectures.GrekosTypicalOrder.GapCM
 import Conjectures.GrekosTypicalOrder.ChangeModulus
 import Conjectures.GrekosTypicalOrder.ClassSize
 import Conjectures.GrekosTypicalOrder.ClassWindowMany
+import Conjectures.ErdosHajnalLifts
+import Conjectures.Erdos349Completeness
+import Conjectures.SwitchingMainEigenvalues
+import Conjectures.KoiranRealTau
+import Conjectures.LiStructure
+import Conjectures.ModularLinearHashing
+import Conjectures.MonophonicPrismFamily
+import Conjectures.SearlesFacets
 import Conjectures.GTZSixRowsSharp
