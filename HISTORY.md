@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the facet count in the Searles counterexample
+
+A new Lean module proves that the eight-atom order has [exactly 35 flippable pairs and 35 chamber facets](results/searles-counterexample/FORMALIZATION.md), building on @farilyaz’s certificate, with only the standard axioms.
+
 ## 24 December 2026 — Lean proof of the full monophonic product counterexample family
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2863](https://github.com/1337isnot1337/solved-conjectures/pull/2863) prove the [color count for every prism length](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md), so the whole counterexample family to the monophonic product conjecture is formalized with no assumed theorem. The general subdivision lemma and the bound for arbitrary 3-connected cubic graphs are not formalized. The modules use only the standard axioms.

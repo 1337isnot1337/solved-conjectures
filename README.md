@@ -55,7 +55,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **62.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **209.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **63.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **210.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
 | **64.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **211.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
-| **65.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **212.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | 🟢 |
+| **65.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **212.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |
 | **66.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ✅ | **213.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
 | **67.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **214.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ✅ |
 | **68.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **215.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |

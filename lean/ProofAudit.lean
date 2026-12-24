@@ -17998,7 +17998,15 @@ run_cmd do
     `ModularLinearHashing.all_directions_quarter,
     `MonophonicProduct.family_triple,
     `MonophonicProduct.family_primal_exact,
-    `MonophonicProduct.expanded_prism_family_counterexample]
+    `MonophonicProduct.expanded_prism_family_counterexample,
+    `Searles.flippable_count,
+    `Searles.flip_representable,
+    `Searles.closure_region,
+    `Searles.setOf_isFacet,
+    `Searles.chamber_facet_count,
+    `Searles.many_facets,
+    `Searles.finrank_chamber,
+    `Searles.searles_prediction_false]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
