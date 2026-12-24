@@ -15,3 +15,7 @@ A later theorem characterizes every possible vertex order for the two chromatic 
 ## External Lean proof of the mission goal
 
 [Two successive cardinals and the exact mixed ordinal powers](../../integrations/prove2me/missions/erdos-hajnal-ordinal-square-chromatic/goal.lean) · [Lean proof](../../integrations/mission-proofs/mixed_orders.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The theorem is conditional on a graph of the smaller chromatic number on the cardinal itself. Whether ZFC proves that such a graph exists remains open. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of a mission statement
+
+[At regular κ only positive finite powers occur](../../integrations/prove2me/missions/erdos-hajnal-ordinal-square-chromatic/pure-powers.lean) · [Lean proof](../../integrations/mission-proofs/pure_powers.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The theorem is an equivalence for orders of cardinality κ. A graph exists on the order exactly when the order is a positive finite power of κ and a corresponding graph exists on κ itself. It reduces the question to that cardinal and does not answer it. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

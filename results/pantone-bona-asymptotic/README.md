@@ -13,4 +13,8 @@ The asymptotic proof does not rely on finite checks. A [shorter tableau proof](t
 
 ## External Lean proof of a mission statement
 
-[Largest-terminal asymptotic for every fixed length](../../integrations/prove2me/missions/pantone-bona-asymptotic/all-pattern-lengths.lean) · [Lean proof](../../integrations/mission-proofs/all_pattern_lengths.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.5. It compares the class with the avoiders of an increasing pattern. The proof establishes Regev’s asymptotic for those only up to an unevaluated positive constant, so the conjecture’s explicit constant is not formalized. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Largest-terminal asymptotic for every fixed length](../../integrations/prove2me/missions/pantone-bona-asymptotic/all-pattern-lengths.lean) · [Lean proof](../../integrations/mission-proofs/all_pattern_lengths.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.5. It compares the class with the avoiders of an increasing pattern. The proof establishes Regev’s asymptotic for those only up to an unevaluated positive constant, so it does not give the explicit constant above. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of the mission goal
+
+[Exact leading term for the original length-five conjecture](../../integrations/prove2me/missions/pantone-bona-asymptotic/goal.lean) · [Lean proof](../../integrations/mission-proofs/explicit_leading_term.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The original conjecture asks only that some constant exists. This proof gives the explicit constant $625\sqrt3/(192\pi)$ for length five. The explicit constants for other pattern lengths are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -43,6 +43,16 @@ MISSIONS = [
     "fan-interval-riesz-capacity/goal",
     "steinerberger-small-average-eigenfunction-norms/two-sphere-bound",
     "pantone-bona-asymptotic/all-pattern-lengths",
+    "han-spherical-harmonic-saturation/goal",
+    "langi-wang-convex-tiling/goal",
+    "pantone-bona-asymptotic/goal",
+    "steinerberger-flat-torus-length/goal",
+    "steinerberger-one-sided-delay-rigidity/goal",
+    "pula-song-wanless-permanent-threshold/goal",
+    "darcais-distinct-right-half-plane-zeros/positive-density-scale",
+    "de-berg-sadhukhan-spieksma-stable-domination-threshold/subcubic-barrier",
+    "erdos-hajnal-ordinal-square-chromatic/pure-powers",
+    "erdos-hajnal-szemeredi-independence/hall-separation",
 ]
 
 
