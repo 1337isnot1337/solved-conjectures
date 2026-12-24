@@ -17977,7 +17977,8 @@ run_cmd do
     `Conjectures.SwitchingMainEigenvalues.all_main_of_simpleIntegers_le_one,
     `Conjectures.SwitchingMainEigenvalues.exists_prod_ne_zero,
     `Conjectures.SwitchingMainEigenvalues.exists_sign_hitting,
-    `Conjectures.SwitchingMainEigenvalues.exact_of_lt_rank]
+    `Conjectures.SwitchingMainEigenvalues.exact_of_lt_rank,
+    `KoiranRealTau.koiran_real_tau]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

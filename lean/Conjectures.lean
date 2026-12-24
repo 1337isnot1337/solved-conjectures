@@ -2663,3 +2663,4 @@ import Conjectures.GrekosTypicalOrder.ClassWindowMany
 import Conjectures.ErdosHajnalLifts
 import Conjectures.Erdos349Completeness
 import Conjectures.SwitchingMainEigenvalues
+import Conjectures.KoiranRealTau
