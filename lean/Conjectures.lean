@@ -1696,6 +1696,7 @@ import Conjectures.LonelinessPrimeFilteringFourTransport
 import Conjectures.LonelinessPrimeFilteringFourFinite
 import Conjectures.LonelinessPrimeFilteringFourArithmetic
 import Conjectures.LiBasic
+import Conjectures.LiStructure
 import Conjectures.LiChromatic
 import Conjectures.LiEliminate
 import Conjectures.LiDualFull

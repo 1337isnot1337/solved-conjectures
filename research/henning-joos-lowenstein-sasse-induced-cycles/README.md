@@ -6,6 +6,10 @@
 
 The [short-factor theorem](SHORT-FACTORS.md) proves the bound if the vertices partition into triangles and squares, allowing chords and bridges. Any triangle in the chosen factor forces strict inequality. For the [square-factor case](SQUARES.md), the connected equality graphs are exactly the [joined three-square examples](TIGHT-FAMILY.md), including the original example. The [mixed](check_short_factors.py) and [square](check_squares.py) checks compare these statements with exact cycle-space optima.
 
+## Completions of subcubic graphs
+
+For a connected core with degrees two and three and at least one degree-three vertex, the [long-edge criterion](LONG-EDGES.md) characterises when induced cycles can retain every edge between degree-three vertices. If the graph of subdivided chains on those vertices has $c$ components, all of even order, the [cubic completion](CUBIC-COMPLETION.md) exceeds the half-order bound by at least $c$ vertices. A [finite check](check_long_edges.py) compares the construction and exact constrained optimum with direct vertex-set enumeration.
+
 ## The bridge part is exactly a one-terminal inequality
 
 Call $H$ a one-terminal graph if it is finite, connected, simple, and cubic except at a specified vertex $x$ of degree two. Define $a(H)$ to be the largest size of an induced 2-regular vertex set avoiding $x$, and $m(H)=c_{\rm ind}(H)$ with no restriction. Include the empty set for the calculation of these maxima.

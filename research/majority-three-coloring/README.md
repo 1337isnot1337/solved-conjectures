@@ -10,6 +10,8 @@ For the computer-assisted proof, start with the [three lemmas and reproduction c
 
 **[Disjoint target blocks](TARGET-BLOCKS.md).** Suppose every vertex has outdegree 73 and at least 64 out-neighbors in one of a disjoint family of 73-element sets. There are at least $2.96083^n$ majority choices from arbitrary lists of three, with no bound on indegree or order. The target may vary with the vertex. The same argument gives smaller exponential bounds at 62 and 63 hits.
 
+**[Overlapping target blocks](OVERLAPPING-TARGETS.md).** At 62 hits, each vertex may belong to two target sets. The resulting list coloring extends any prescription of up to three distinct colors on as many vertices per block and gives at least $6^{n/111}$ choices.
+
 ## Original equitable bounds
 
 **Theorem.** Every tournament has an equitable three-coloring with at most two violations. If its minimum outdegree is at least $12$, at most one violation is needed. If it is at least $28$, none are needed. In addition, every $n$-vertex digraph with minimum outdegree greater than $7n/17$ has an equitable majority three-coloring.

@@ -1,13 +1,20 @@
 # Lehmer–Lehmer's consecutive power residue triples problem
 
-## December 2026 update
+## Finiteness for odd exponents, 21 December 2026
 
-**Partial result.** For fixed odd prime exponent k, the [exceptional-prime density bound](dec-density.md) gives an exponent arbitrarily close to one in every fixed reduced progression. The proof uses a [finite-distance criterion for logarithmic correlations](dec-entropy.md). The same criterion gives an [ordinary-average theorem at almost all scales](dec-scales.md) for products at infinite distance from all fixed twisted characters. The full uniform triple problem remains open. See [issue #1144](https://github.com/1337isnot1337/solved-conjectures/issues/1144) for the claim, the [source comparisons](dec-sources.md) for priority and the [author review](dec-review.md) for limits and reproducible checks. No independent mathematical review or formal verification.
+[Alexander J. D. Russell’s registered Lean proof](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000112&version=1) answers the question in [#1144](https://github.com/1337isnot1337/solved-conjectures/issues/1144). For every odd $`k`$ at least three, $`\Lambda(k,3)<\infty`$. Equivalently, for each such $`k`$ there is a bound on the first run of three nonzero $`k`$th power residues that works for all sufficiently large primes. The bound may depend on $`k`$. Its growth in part (iii) of [Erdős 436](https://www.erdosproblems.com/436) remains open.
+
+The [solution](https://github.com/AlexxRussell/erdos-436-parts-ii-palomar/blob/390af4092413f2f48b383e03a6c1e70369fdd96b/Erdos436Solution.lean#L31-L62) supplies the analytic input to the reduction using Brice Pouly’s work and the Lean proof of Dirichlet GRH credited to Levent Alpöge and Anthropic. [Russell’s account](https://github.com/AlexxRussell/erdos-436-parts-ii-palomar/tree/390af4092413f2f48b383e03a6c1e70369fdd96b#scope-and-prior-work) also credits Plasma AI, Eldar Sufiyanov and Yair Lavi for earlier steps.
+
+The [challenge](https://github.com/AlexxRussell/erdos-436-parts-ii-palomar/blob/390af4092413f2f48b383e03a6c1e70369fdd96b/Erdos436Challenge.lean#L46-L86) agrees with [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/436.lean#L52-L89) on the residue predicate, first run, prime limsup and statement of `erdos_436.parts.ii`. The [Palomar verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50790106272) records acceptance by Lean 4.37.0, `con-ron` and `nanoda`. We checked the statement and the archived report against the [registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-21-000112-v1.json). The kernel checks are Palomar’s. The notes below record the earlier partial results here.
+
+## December 2026 partial result
+
+**Partial result.** For fixed odd prime exponent k, the [exceptional-prime density bound](dec-density.md) gives an exponent arbitrarily close to one in every fixed reduced progression. The proof uses a [finite-distance criterion for logarithmic correlations](dec-entropy.md). The same criterion gives an [ordinary-average theorem at almost all scales](dec-scales.md) for products at infinite distance from all fixed twisted characters. See [issue #1144](https://github.com/1337isnot1337/solved-conjectures/issues/1144) for the claim, the [source comparisons](dec-sources.md) for priority and the [author review](dec-review.md) for limits and reproducible checks. No independent mathematical review or formal verification.
 
 ## November 2026 note
 
-**Status: partial result.** The question (is $\Lambda(k,3)$ finite for every odd $k$?) is not resolved, not
-even for $k=5$. What is proved: (1) the standard reduction $`\Lambda(k,3)=\sup_f r(f)`$ over completely
+**November scope.** These arguments left finiteness open even for $k=5$. What is proved: (1) the standard reduction $`\Lambda(k,3)=\sup_f r(f)`$ over completely
 multiplicative $`f:\mathbb N\to\mu_k`$, where $r(f)$ is the first $n$ with $f(n)=f(n+1)=f(n+2)=1$;
 (2) unconditionally, for every odd $k$, every such $f$ that *pretends* to be a Dirichlet character has runs
 of positive lower density, so a counterexample must be non-pretentious (both facts are standard and were
@@ -30,7 +37,7 @@ Known (as listed on the problem page): $`\Lambda(k,2)<\infty`$ for all $k$ (Hild
 proof via Hindman's theorem by Dietzel, arXiv:1810.01518); $\Lambda(2,2)=9$, $\Lambda(3,2)=77$,
 $\Lambda(4,2)=1224$, $\Lambda(5,2)=7888$, $\Lambda(6,2)=202124$, $\Lambda(7,2)=1649375$; $\Lambda(3,3)=23532$
 (Lehmer–Lehmer–Mills–Selfridge 1962, by machine); $\Lambda(k,3)=\infty$ for even $k$ (Lehmer–Lehmer); and
-$\Lambda(k,m)=\infty$ for $m\ge 4$ (Graham 1964). The odd case $k\ge 5$ of the second question is open.
+$\Lambda(k,m)=\infty$ for $m\ge 4$ (Graham 1964). The odd case $k\ge 5$ was open at the time of this note.
 
 Notation. $`\mu_k`$ is the group of $`k`$th roots of unity, $`\zeta=e^{2\pi i/k}`$. For a completely multiplicative
 $`f:\mathbb N\to\mu_k`$ let

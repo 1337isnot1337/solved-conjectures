@@ -58,7 +58,7 @@ Each entry links to the proof and lists what Lean verifies.
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | A Schur-character formula for signed adjacency blocks proves the specified order-eight and order-thirteen recurrences for all permutation lengths. | Not formalized | [Proof](results/kauers-koutschan-recurrence/PROOF.md) · [Polynomial identities](results/kauers-koutschan-recurrence/verify.py) · [Issue 218](https://github.com/1337isnot1337/solved-conjectures/issues/218) |
+| [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | A Schur-character formula for signed adjacency blocks proves the specified order-eight and order-thirteen recurrences for all permutation lengths. | Complete Lean for both operators | [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kauers-koutschan-recurrence/FORMALIZATION.md) · [Proof](results/kauers-koutschan-recurrence/PROOF.md) · [Polynomial identities](results/kauers-koutschan-recurrence/verify.py) · [Issue 218](https://github.com/1337isnot1337/solved-conjectures/issues/218) |
 
 ## Pfaffian matching bounds
 

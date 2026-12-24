@@ -1,6 +1,8 @@
 # Chen–Chvátal conjecture
 
-**Status: unrestricted conjecture unresolved.** This checkpoint proves the conjecture for the entire class of finite metrics with aspect ratio at most two, using a written reduction and small exhaustive exact checks. It also gives a superlinear lower bound for this class. This is not a full resolution of the named conjecture and is not counted as one. No Lean verification or independent refereeing claimed. Priority unconfirmed.
+The [sharp-order extension](SHARP-ORDER.md) strengthens Theorem B below to $\Theta(n^{4/3})$ under the same aspect-ratio hypothesis, even when a universal line exists. The [Lean proof](VERIFICATION.md) covers the sharp order, including a construction for every size.
+
+**Status: unrestricted conjecture unresolved.** This checkpoint proves the conjecture for the entire class of finite metrics with aspect ratio at most two, using a written reduction and small exhaustive exact checks. It also gives a superlinear lower bound for this class. This is not a full resolution of the named conjecture and is not counted as one. The finite reduction for Theorem A remains a written proof with computational checks. Independent refereeing and priority are unconfirmed.
 
 Research issue [#304](https://github.com/1337isnot1337/solved-conjectures/issues/304), 2026-11-23 CST.
 
