@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proof of the general bound for switching main eigenvalues
+
+New Lean modules prove the [general bound](results/switching-main-eigenvalues/FORMALIZATION.md): one switching misses at most half of the simple integer eigenvalues. The finite reductions, the tree theorem and the conjecture itself are not covered. The modules use only the standard axioms.
+
 ## 23 December 2026 — Lean proof of the partial theorem on Erdős–Graham 349
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2847](https://github.com/1337isnot1337/solved-conjectures/pull/2847) prove the [partial theorem](results/erdos-349-geometric-completeness/FORMALIZATION.md) on completeness of geometric floor sequences below the plastic constant, with only the standard axioms and no assumed theorem. Erdős–Graham 349 remains open.

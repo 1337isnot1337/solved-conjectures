@@ -17972,7 +17972,12 @@ run_cmd do
     `Erdos349.distinct_values_deleted,
     `Erdos349.distinct_values_strong,
     `Erdos349.rational_complete_iff,
-    `Erdos349.five_quarters_complete_iff]
+    `Erdos349.five_quarters_complete_iff,
+    `Conjectures.SwitchingMainEigenvalues.exists_switching,
+    `Conjectures.SwitchingMainEigenvalues.all_main_of_simpleIntegers_le_one,
+    `Conjectures.SwitchingMainEigenvalues.exists_prod_ne_zero,
+    `Conjectures.SwitchingMainEigenvalues.exists_sign_hitting,
+    `Conjectures.SwitchingMainEigenvalues.exact_of_lt_rank]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
