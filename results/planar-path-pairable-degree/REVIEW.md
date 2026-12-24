@@ -2,8 +2,8 @@
 
 Cinna Davis directed this project. Codex developed the proofs,
 wrote the verifiers and conducted the following author audit on
-12 December 2026. There has been no independent review, external
-refereeing or Lean verification. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
+12 December 2026. There has been no independent review or external
+refereeing. A later [Lean formalization](FORMALIZATION.md) covers only the four-vertex routing fact. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 applies to this partial result.
 
 ## Statement and attribution
