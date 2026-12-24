@@ -126,4 +126,4 @@ The [Lean replay](verify_extensions.sh) builds three research modules, audits th
 - [WildGrowth](WildGrowth.lean) checks the initial row, transition inequalities, presence of successor rows before size six and terminal bound by kernel reduction.
 - [WildCount](WildCount.lean) proves the charge bound, path summation and final double count for finite sets under explicit hypotheses.
 
-The interpretation of the encodings in a factorization, the slot capacities and the conditional counting identities are written arguments. The full graph theorem has no end-to-end Lean proof here. No independent mathematical review is claimed.
+The interpretation of the encodings in a factorization, the slot capacities, the conditional counting identities and the chaining of the transition inequalities along a path are written arguments. The full graph theorem has no end-to-end Lean proof here. No independent mathematical review is claimed.
