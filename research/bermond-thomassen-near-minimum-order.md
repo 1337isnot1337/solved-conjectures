@@ -1,6 +1,6 @@
 # Bermond–Thomassen conjecture: sharp digon threshold and a larger triangle-rescue range
 
-**Status: structural partial.** The universal conjecture remains open; direct written self-audit only, no independent review, formalization, or priority claim.
+**Status: structural partial.** The universal conjecture remains open. Both numbered statements have a [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/881379f2e434ec64d831e08d3cca420ffdb59c87/lean/Conjectures/BermondThomassenDigons.lean). There is no independent review or priority claim.
 
 Let $`D`$ be a nonempty finite simple loopless digraph, allowing opposite arcs. Write $`d=2k-1`$ and $`n=d+r`$ with $`\delta^+(D)\ge d`$; necessarily $`r\ge1`$. A digon is a directed cycle of length two.
 

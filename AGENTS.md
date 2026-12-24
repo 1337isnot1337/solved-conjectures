@@ -74,6 +74,7 @@ If the exact conjecture is already resolved, keep its original catalogue row, at
 
 - The root `README.md` Results table must have four columns with exact headings `Problem | Lean verification status | Problem | Lean verification status`. Each populated pair has a bold rank, a link to the result directory, and exactly one of `✅`, `🟢`, `🟡`, `⬜`. Read the pairs column-major (all left, then all right). Each rank equals the entry's 1-based position, with no ties. Only the final right pair may be empty, for an odd result count. Plain-text status labels are invalid.
 - Use `✅` for full Lean verification, `🟢` for partial Lean verification with a computer-assisted proof, `🟡` for partial Lean verification, and `⬜` for results without Lean verification or a computer-assisted proof. A written proof with scripts that cross-check calculations belongs under `⬜` when it has no Lean verification. Describe the checks in `CONTENTS.md` or the result's landing page.
+- The line above `## Results` counts the table's emojis as verified (`✅`), partial (`🟡` and `🟢`) and none (`⬜`). Update it with every row or status change. The checker on `main` prints the expected line.
 - Before publishing any change to the Results table, run `python3 scripts/check_readme_verification.py` on the exact README being published. This applies to Git pushes and GitHub API edits. Fix every reported row before publishing.
 
 # Formalization campaign

@@ -2,6 +2,8 @@
 
 [Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources and self-audit](REVIEW.md) · [Finite checks](check.py)
 
+[Lean proof of the two real square spans](SQUARES.md) verifies Section 4 of the ordered-edge argument, including the dimensions 595 and 594.
+
 **Partial result.** Suppose a graph on 99 points has exactly one common neighbor for each adjacent pair and two for each distinct nonadjacent pair. Start at an edge with an arrow drawn on it. Move to the opposite edge of a square, keeping the arrow parallel. **All 1,386 ordered edges must be reachable**, including the initial edge with its arrow reversed.
 
 1. [Unordered edges](PROOF.md). Parity of a polynomial of a Laplacian forces all 693 edges into one component under opposite-edge moves.
@@ -11,6 +13,6 @@
 
 The proof assumes no symmetries of the graph. Its existence remains open. The [earlier triangle-exterior work](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-99-triangle) studies a different question.
 
-Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. There is no Lean formalization, independent mathematical review or external refereeing.
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. Lean covers the [two real square spans](SQUARES.md) and, in the [published module](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-99-transport/FORMALIZATION.md), edge transport and the commuting matrices. The covers and the integral and odd-characteristic ranks are not formalized. There is no independent mathematical review or external refereeing.
 
 If you use the result, please cite [Cinna Davis](https://itsdavis.com/) and the [proof in this repository](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-99-transport). For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

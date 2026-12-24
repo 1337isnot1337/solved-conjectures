@@ -1,6 +1,8 @@
 # The general position spectrum interval conjecture
 
-**Partial result for Conjecture 4.30:** the complete orientation spectrum is an interval for every forest. More generally, the spectrum restricted to acyclic orientations is an interval for every distance-hereditary graph, and its upper endpoint agrees with the unrestricted upper endpoint. The lower endpoint can differ for cyclic graphs. We also give an exact formula and linear-time recurrence for the general position number of any oriented tree, as requested in the tree clause of Problem 5.2 of the [same paper](https://arxiv.org/html/2604.15909v1). The full interval conjecture for arbitrary graphs is not claimed.
+**Partial result for Conjecture 4.30:** the complete orientation spectrum is an interval for every pseudoforest. This page proves it for forests, and [UNICYCLIC.md](UNICYCLIC.md) adds the unicyclic components. More generally, the spectrum restricted to acyclic orientations is an interval for every distance-hereditary graph, and its upper endpoint agrees with the unrestricted upper endpoint. The lower endpoint can differ for cyclic graphs. We also give an exact formula and linear-time recurrence for the general position number of any oriented tree, as requested in the tree clause of Problem 5.2 of the [same paper](https://arxiv.org/html/2604.15909v1). The full interval conjecture for arbitrary graphs is not claimed.
+
+The [unicyclic case](UNICYCLIC.md) extends the unrestricted interval result to every pseudoforest by taking sums over components.
 
 ## Source forcing
 

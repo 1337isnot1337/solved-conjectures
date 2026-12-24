@@ -4,7 +4,7 @@
 
 For seven distinct integer summands, all sufficiently large extremal sets contain even numbers from only one class modulo four. This still holds within $N^\theta$ elements of maximum size for any fixed $0\lt\theta\lt1/48$. At the maximum, only a bounded number of odd numbers can be absent. The proof reduces the problem to five pairwise averages. The sharp growth order is unknown.
 
-[Integer stability proof](rigidity.md) · [Verification and scope](REVIEW.md) · [Finite checks](verify.py). Written proof, no Lean formalization.
+[Integer stability proof](rigidity.md) · [Verification and scope](REVIEW.md) · [Finite checks](verify.py) · [Partial Lean proof of the quartet and spacing steps](SPACING.md). The full stability result has a written proof.
 
 ## Definitions and results
 
