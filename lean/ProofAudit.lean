@@ -17957,7 +17957,14 @@ run_cmd do
     `JeffriesDiceTournaments.Ties.hardStep,
     `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
     `GrekosTypicalOrder.S_three_eq_five,
-    `GrekosTypicalOrder.gapLabelsStatement]
+    `GrekosTypicalOrder.gapLabelsStatement,
+    `ModularLinearHashing.expected_max_load,
+    `ModularLinearHashing.expected_progression_hits,
+    `ModularLinearHashing.expected_max_load_small_prime,
+    `ModularLinearHashing.proposition,
+    `ModularLinearHashing.common_neighbor,
+    `ModularLinearHashing.all_directions,
+    `ModularLinearHashing.all_directions_quarter]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
