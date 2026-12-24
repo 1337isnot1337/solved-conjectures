@@ -48,6 +48,6 @@ For $`r=2`$ and $`p=7`$, a [separate theorem](fixed-seven/README.md) proves the 
 
 Neither the proposed coefficient $`3/4`$ for **arbitrary** families at seven members nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
 
-**Lean status:** partial. Theorems 1 and 2 of the [general proof](GROWING.md) are formalized; the exactly-$`p`$ variant, the two-point bound, the partition construction and the fixed-seven theorem are not. [Lean scope](FORMALIZATION.md)
+**Lean status:** partial. Theorems 1 and 2 of the [general proof](GROWING.md) are formalized; the exactly-$`p`$ variant, the sharpness of Theorem 2, the two-point bound, the partition construction and the fixed-seven theorem are not. [Lean scope](FORMALIZATION.md)
 
 The arguments are written proofs with author checks. There has been no independent mathematical review or external refereeing.

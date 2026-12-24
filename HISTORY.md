@@ -2,7 +2,7 @@
 
 ## 24 December 2026 — Lean proof of the large-sample local transversal bounds
 
-New Lean modules prove Theorems 1 and 2 on [local transversals](results/erdos-local-transversals/FORMALIZATION.md) for every fixed cover size, with only the standard axioms. The other results on the page are not formalized.
+New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2870](https://github.com/1337isnot1337/solved-conjectures/pull/2870) prove the [sharp large-sample asymptotic](results/erdos-local-transversals/FORMALIZATION.md) for local transversals of every fixed size and the witness theorem behind it, with no assumed theorem. The two-point bound, the partition construction and the fixed-seven theorem are not formalized, and the fixed-sample questions of Erdős 644 remain open. The modules use only the standard axioms.
 
 ## 24 December 2026 — Lean proof of the sharp six-row GTZ bound
 

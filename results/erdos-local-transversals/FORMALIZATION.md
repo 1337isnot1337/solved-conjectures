@@ -1,5 +1,7 @@
 # Lean formalization of the sharp large-sample bounds
 
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof with Claude Sonnet 5.6 in [PR #2870](https://github.com/1337isnot1337/solved-conjectures/pull/2870). The [submitted revision](https://github.com/1337isnot1337/solved-conjectures/commit/761f003b4ce25d37de2d889e38883e06776c72f6) passed the [Lean audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51534449285/job/159268425069).
+
 Theorem 1 and Theorem 2 of [the written proof](GROWING.md) are formalized in Lean 4 with Mathlib. The other results on [the landing page](README.md) are not covered.
 
 ## Headline statements
@@ -29,7 +31,7 @@ All are in the namespace `LocalTransversalAsymptotics`, in [Main.lean](../../lea
 
 * The maximality argument over subsequences is replaced by a finite number of augmentation steps. The core has size at most `2 k` rather than `k`, so no trimming is needed.
 * Random sampling in the core lemma is replaced by a greedy cover and an average over subsets.
-* Some auxiliary constants differ. For example a node has at most `5 L q` children in place of `3 L q`.
+* Some auxiliary constants differ. For example each ideal is the prerequisite set of at most `5 L q` nodes in place of `3 L q`, because the core can have `2 k` points.
 
 ## Not covered
 
