@@ -20,7 +20,7 @@ The [weighted estimate](../results/trifference/) has a [written review](../resul
 
 ## Friedgut–Kalai Fourier entropy–influence conjecture
 
-[Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-14).
 
 ## Černý’s conjecture for swaps and directed three-cycles
 
@@ -96,7 +96,7 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 
 ## Ryser–Brualdi–Stein near-transversals
 
-The [last binary extension theorem](../results/ryser-brualdi-stein/README.md#last-binary-extension) is [formalized in Lean](../results/ryser-brualdi-stein/FORMALIZATION.md): exactly $`2^{m+1}`$ block near-transversals for each omitted cell of a connected 2-plex, four disjoint ones, at least $`2m\cdot 2^{m+1}`$ near-transversals in all, and the cyclic example of prime order. The affine transfer theorem, the Hamiltonian lifts and the towers remain written. The [checks](../results/ryser-brualdi-stein/AUDIT.md) cover small instances and the four witnesses in the [Hamiltonian extension](../results/ryser-brualdi-stein/CYCLES.md). No independent review.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-13).
 
 ## Rota’s basis conjecture: common-reference exchange distance
 
@@ -230,7 +230,7 @@ The [numeral-language and prescribed-subset results](../results/erdos-turan-addi
 
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
-The [earlier substitution comparison](../results/reed-chromatic-substitution-surplus/PROOF.md), [eventual inheritance theorem](../results/reed-chromatic-substitution-surplus/modules.md), [stability theorem](../results/reed-chromatic-substitution-surplus/exceptional.md) and [effective cutoff](../results/reed-chromatic-substitution-surplus/cutoff.md) are written partial results without formalization. See the [review and scope](../results/reed-chromatic-substitution-surplus/SUBSTITUTION-AUDIT.md) for the supporting lemmas and finite checks.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-15).
 
 ## Self-avoiding walks on the square lattice
 
@@ -732,7 +732,7 @@ The [cuts, conformal cycles and rail results](../results/erdos-gyarfas-abelian-c
 
 ## Simultaneous Ulam decompositions in higher uniformity (partial result)
 
-Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) include the [one-fewer-input case](../results/ulam-multiple-decompositions/one-less.md) and use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1731) with [supplemental finite checks](../results/ulam-multiple-decompositions/sources.md). The [growing-gap theorem](../results/ulam-multiple-decompositions/band.md) and its [extension](../results/ulam-multiple-decompositions/half.md) have analytic proofs. The [two-fewer-input case](../results/ulam-multiple-decompositions/two.md) includes computer-assisted ordering lemmas for [five-sets](../results/ulam-multiple-decompositions/five.md) and [six-sets](../results/ulam-multiple-decompositions/six.md).
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-12).
 
 ## Behzad–Vizing reserved edge palette supplement
 
