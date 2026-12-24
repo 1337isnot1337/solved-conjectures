@@ -1,5 +1,9 @@
 # History
 
+## 24 December 2026 — Lean proofs for order-three symmetry in quadratic 3-to-1 functions
+
+[@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proofs with Claude Sonnet 5.6 in [PR #2881](https://github.com/1337isnot1337/solved-conjectures/pull/2881). The [formalization](results/quadratic-triplicate-functions/FORMALIZATION.md) proves the two-bit projection theorem and the compatible-neighbour criterion. The implication from a good input to a symmetry in the radical test remains a written proof. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
+
 ## 24 December 2026 — Lean proof of the four-vertex routing fact for path-pairable planar graphs
 
 New Lean modules by [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) in [PR #2882](https://github.com/1337isnot1337/solved-conjectures/pull/2882) prove the [four-vertex routing fact](results/planar-path-pairable-degree/FORMALIZATION.md) used in the four-hub bound $`n/2+3`$, with no assumed theorem. For supply and demand multigraphs on four vertices, if every cut has at least as much supply as demand and every combined degree is even, then edge-disjoint paths in the supply graph meet all demands. The degree bounds are not formalized, and the exact minimum degree remains open. The modules use only the standard axioms.

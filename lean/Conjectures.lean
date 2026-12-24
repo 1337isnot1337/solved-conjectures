@@ -2677,3 +2677,4 @@ import Conjectures.SylverCoinage16
 import Conjectures.PropertyBCodegreeAsymptotic
 import Conjectures.Green12Spectral
 import Conjectures.PlanarPathPairableRoutingMain
+import Conjectures.QuadraticTriplicate

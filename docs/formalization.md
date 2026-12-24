@@ -1,6 +1,10 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Lean proof of linear-size expanding sets for permutation groups.
+[Recent Lean proofs and their scope](../HISTORY.md).
+
+## Order-three symmetry in quadratic 3-to-1 functions
+
+The [Lean proofs](../results/quadratic-triplicate-functions/FORMALIZATION.md) cover the two-bit projection theorem, its dimension-four counterexample and the compatible-neighbour criterion. The radical test is partial. The step from a good input to an order-three symmetry remains open in Lean.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

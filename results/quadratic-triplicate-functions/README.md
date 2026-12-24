@@ -21,7 +21,7 @@ I used the [published version, Definitions 4–6 and Conjectures 1 and 2, pp. 48
 
 The [12 December 2026 issue record](https://github.com/1337isnot1337/solved-conjectures/issues/1885) describes the bounded prior-work screen on both repository branches, issues, PRs, citing papers, author pages, preprint and proof databases and other project venues. I also checked projected symmetry, switching, normal spreads, radical partitions and order-three self-equivalence. I found no prior determination of these criteria. The [single-change problem](https://github.com/1337isnot1337/solved-conjectures/issues/1613), [APN powers](https://github.com/1337isnot1337/solved-conjectures/issues/1722) and [plateaued exclude multiplicities](https://github.com/1337isnot1337/solved-conjectures/issues/1753) concern distances or representation counts.
 
-**Lean status:** none.
+**Lean status:** partial. [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) formalized the projection theorem, the local criterion and part of the radical test with Claude Sonnet 5.6. The implication from condition 4 to condition 2 remains a written proof. [Lean scope and checks](FORMALIZATION.md)
 
 ## Author checks
 
@@ -38,4 +38,4 @@ The [second proof](RADICALS.md) counts witnesses, proves a stability lemma for q
 
 Run `python3 -I -B check_radicals.py` for two additional checks. First, in dimension five, a change of basis reduces all proposed exceptional sets of size less than eight to a list of 604 sets with possible repetitions. Solving the full linear constraints for quadratic maps with zero constant term gives dimension six in 600 cases and seven in the four allowing a correction. There are 3,720 distinct correction supports before the change of basis. Second, on four input bits the check enumerates all 4,096 mask triples per function. The cube has no balanced form. Two controls that violate the singleton hypothesis give 948 and 840 balanced forms, with total radical sizes 5,376 and 4,800 respectively. The checker compares the direct radical witnesses against the pair test. These controls test the counting identity alone.
 
-Written by OpenAI Codex in Cinna Davis's research session. Author checks only, with no independent review, external refereeing or Lean verification.
+OpenAI Codex wrote and checked the original proofs in Cinna Davis’s research session. The written proofs have had no independent human review.
