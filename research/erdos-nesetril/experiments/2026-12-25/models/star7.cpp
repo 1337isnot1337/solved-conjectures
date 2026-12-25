@@ -198,7 +198,7 @@ void process(const G& g,int n,Edge *data,int c,int h,int *arms,int k,U keep){
     ++hi;
     if(obj>best){
      printf("new %.6f B=%.6f J=%d arms=%u [",obj/(2.*UNIT),W/(1.*UNIT),J,valid);
-     for(int x=6;x<n;x++)printf(" %x",g.adj[x]&31);
+     for(int x=6;x<n;x++)printf(" %llx",g.adj[x]&31);
      printf(" ] edges:");
      for(int j=0;j<c;j++)if(keep&bit(j))printf(" %d-%d(%d)",data[j].a,data[j].b,g.loss(data[j]));
      printf("\n");fflush(stdout);best=obj;
