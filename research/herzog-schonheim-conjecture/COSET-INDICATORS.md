@@ -44,7 +44,7 @@ Evaluate the relation at that point. The coefficients of the members with fiber 
 
 Given any nonempty distinct-size family in $G$, take its largest fiber-size stratum, of size $q^s$. In $Q$ these members have distinct sizes. The private-point property selects a quotient point belonging to exactly one of them. In that fiber, its intersection $B$ is the only largest-size member. All remaining intersections with $B$ cover at most $d\sum_{j=0}^{s-1}q^j$ points. This is strictly less than $q^s$ since $q-1\ge d$, with the sum empty for $s=0$. A point of $B$ outside that union is private in $G$.
 
-Consequently a finite tower can start from any quotient with private points and then add successive normal prime-power kernels, each prime greater than the current number of distinct subgroup orders. This yields Herzog–Schönheim for every member of the tower. The source R004 gives the private-point input for $A_5$, so the tower can start with a nonsolvable quotient. No claim is made that these towers exhaust the known positive cases. [Steps Unbounded R004, private points for $A_5$](https://stepsunbounded.com/results/R004/)
+Consequently a finite tower can start from any quotient with private points and then add successive normal prime-power kernels, each prime greater than the current number of distinct subgroup orders. This yields Herzog–Schönheim for every member of the tower. The source R004 gives the private-point input for $A_5$, so the tower can start with a nonsolvable quotient. No claim is made that these towers exhaust the known positive cases. [Steps Unbounded R004](https://stepsunbounded.com/results/R004/), private points for $A_5$
 
 ## 4. Same-characteristic ascension
 

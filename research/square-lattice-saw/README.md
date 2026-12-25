@@ -1,12 +1,14 @@
 # Finite boxes and the connective constant
 
-[Issue 2462](https://github.com/1337isnot1337/solved-conjectures/issues/2462) · [Locality and quantitative rate](LOCALITY.md) · [Source and scope](SOURCES.md) · [Small checks](check.py)
+[Issue 2462](https://github.com/1337isnot1337/solved-conjectures/issues/2462) · Locality and quantitative rate at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/square-lattice-saw/LOCALITY.md · Source and scope at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/square-lattice-saw/SOURCES.md · Small checks at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/square-lattice-saw/check.py
 
 **Partial result, 14 December 2026.** [ProofAtlas 405 on 14 December](https://www.proofatlas.ai/open-problems/#problem-exact-value-of-the-connective-constant-of-the-square-lattice) asks for the exact square-lattice connective constant. Its value remains open here. We bound the error of replacing the whole lattice by a tube or a finite collection of box polynomials. The proof applies to every fixed dimension $d\ge2$.
 
 Let $c_n$ count nearest-neighbor self-avoiding walks of length $n$ from zero in $`\mathbb Z^d`$. Write $`\mu=\lim c_n^{1/n}`$. In the tube $`\mathbb Z\times\{0,\ldots,m-1\}^{d-1}`$ let $\mu_m$ be the analogous rate with the maximum over starting vertices. Both limits exist by submultiplicativity. All logarithms are to base two.
 
-**22 December.** [Cutting at coordinate excursions](EXCURSIONS.md) improves the planar comparison to an error smaller than inverse width, using Lu’s new displacement estimate. The finite comparison there needs no external displacement estimate.
+**25 December.** The research notes on confinement, periodic identifications and excursion scales have different hypotheses and review histories. See https://github.com/1337isnot1337/solved-conjectures/blob/research/research/square-lattice-saw/CONFINEMENT-AUDIT.md for the statements and checks. The square-lattice value remains open.
+
+**22 December.** Cutting at coordinate excursions at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/square-lattice-saw/EXCURSIONS.md improves the planar comparison to an error smaller than inverse width, using Lu’s new displacement estimate. The finite comparison there needs no external displacement estimate.
 
 ## Theorem
 
@@ -92,7 +94,13 @@ Let $t,k$ be positive integers. Let $L$ count internal pieces with at least $t$ 
  z^n (2A_t)^{-K} w^{-2dL} \le C'_w.
 ```
 
-Indeed the short and long alternatives at an internal piece have normalized total weights at most $1/2$ and $1/(2A_t)$ respectively. Their sum is at most $3/4$, so we may sum geometrically over the number of internal pieces. As before, both outer pieces cost a bounded factor for fixed $w$.
+Indeed the short alternative at an internal piece has normalized total weight at most $1/2$. The long alternative has normalized total weight at most
+
+```math
+ \frac{B}{2A_t w^{2d}}=\frac{1}{2(2t+1)^{2d}}\le\frac14.
+```
+
+Their sum is at most $3/4$, so we may sum geometrically over the number of internal pieces. As before, both outer pieces cost a bounded factor for fixed $w$.
 
 Take a uniform $n$-step walk independently of the offset. By the arithmetic-geometric mean inequality first over walks, then averaging logarithms over offsets,
 

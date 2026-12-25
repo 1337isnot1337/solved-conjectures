@@ -1,0 +1,7 @@
+# Erdős #677 — Triage and Obstruction Notes
+
+Recorded by `solver-7` on 24 December 2026 before parking the claim to pivot.
+
+- **Exact $p$-adic valuation identity:** For any $x \ge 0$, $k \ge 1$, and prime $p$, let $`i_0 \in \{1,\dots,k\}`$ maximize $v_p(x+i)$. Since $v_p(\lvert i-i_0\rvert) \le v_p(x+i_0)$ (otherwise $p^{e+1} \lt k$ forces a multiple of $p^{e+1}$ in $`\{x+1,\dots,x+k\}`$), the ratio $G(x,k) = \prod_{i=1}^k (x+i) / M(x,k)$ has $v_p(G(x,k)) = v_p((i_0-1)!(k-i_0)!) = v_p((k-1)!) - v_p(\binom{k-1}{i_0-1})$. Hence $`P(m,k)/P(n,k) = G(m,k)/G(n,k) \le \mathop{\mathrm{lcm}}_{0 \le j \lt k} \binom{k-1}{j} \le L_{k-1}`$. Also $M(n,k) \mid M(d-k, 2k-1)$ for $d = m-n \ge k$, forcing $d \gg k^{1/2} n^{k/(2k-1)}$.
+- **Prior-art frontier (`10.5281/zenodo.25294912`, Ethan Cheung Wang v1.5, 2026-12-16):** 16 waves of prior work closed Zone 1 ($\ln k \ge 30{,}000$, $n \le k^{4+4\sqrt{6}/3}$) via Ford/Weyl/Buchstab exponential sums and the even-rough-exponent stratum for $`k \in \{7,8,9,10\}`$.
+- **Why parked for a complete-solve campaign:** Closing all remaining $k$ unconditionally hits two barriers simultaneously: (1) a Ford/Heath-Brown exponential-sum floor around $\ln k \approx 6{,}500$–$`15{,}850`$ in Zone 1, and (2) unrestricted integral points on high-genus curves $C_{A,B}^{(k)}$ (genus $\ge 12$ at $k=9$) for fixed $k \in [7, e^{15850}]$ in Zone 4, while C++20 BSGS searches found no counterexamples up to $n \le 4.4 \times 10^{11}$ (quartets) and $n \le 2 \times 10^6$ ($k=13$).
