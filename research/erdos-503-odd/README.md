@@ -154,3 +154,25 @@ in all three dimensions. This leaves $`\kappa=3`$. We can normalize its squared 
 Thus the largest set with at most two distances has at most $`B+1`$ points in each of the three dimensions. Neither $`d`$ nor $`d-1`$ in these cases is an odd square minus three. By Yi's Corollary 1.5 at https://arxiv.org/abs/2611.05421 the isosceles maximum is the larger of the two-distance maximum and $`B+1`$. This gives the claimed values.
 
 For the lower bound explicitly, take the $`B`$ vectors $`e_i+e_j`$ for $`1\le i<j\le d+1`$ in the affine hyperplane of coordinate sum two and adjoin their centroid. Distances among the vectors take only two values, and the centroid is equidistant from all of them. We do not determine whether the two-distance maximum alone is $`B`$ or $`B+1`$.
+
+## The full odd range from 25 to 45
+
+Combining the theorem with two earlier results gives the following uniform statement. For every odd $`d\ge 11`$ and $`ab\equiv 2\pmod4`$ as above, squared distances in $`\{2a,2b\}`$ allow at most $`B+1`$ points. The three inputs are as follows.
+
+* For $`d\equiv 1\pmod4`$ this is the quadratic obstruction of Lopez at https://github.com/Javilop/erdos-503-isosceles/blob/285cd1213bbd1e37275da950b72650414719cc3d/paper.tex.
+* For $`d\equiv 7\pmod8`$ it is Lee and Yu, Theorem 1.2 at https://arxiv.org/abs/2612.35306.
+* For $`d\equiv 3\pmod8`$ it is the theorem proved here.
+
+For every odd $`25\le d\le45`$ the preceding ratio calculation applies since $`96<d(48-d)`$ on this interval. The only odd squares minus three near this range are $`22`$ and $`46`$, so Yi's Corollary 1.5 again applies. Consequently
+
+```math
+I(d)=\binom{d+1}{2}+1\qquad (25\le d\le45,\ d\text{ odd}).
+```
+
+Lopez already states the six values in dimensions $`25,29,33,37,41,45`$. Dimensions $`31,39`$ follow directly from the cited results of Lee and Yu, Bu et al. and Yi. The remaining three dimensions use the argument here. The restriction on $`ab`$ is essential to this proof, so extending the range to higher odd dimensions would require handling further squared-distance ratios.
+
+## Verification and scope
+
+OpenAI Codex developed this argument for Cinna Davis on 25 December 2026. One Codex agent found the integral relation argument from the binary moment conditions. A separate Codex agent checked the quadratic identity, the rank comparison with one extra coordinate, the integral contradiction, the three numerical bounds and the hypotheses of the cited results. The authoring agent checked the combined argument. These are internal written checks. No Lean verification or external review is claimed.
+
+The prior-work check included https://www.erdosproblems.com/forum/thread/503, https://erdosledger.com/problems/503, the papers above and related public repository records. The search did not establish priority. The full question at https://www.erdosproblems.com/503 is still open.
