@@ -1,12 +1,12 @@
 # Erdős 560 and the diagonal size Ramsey number
 
-The strongest result here is an upper bound for the unrestricted problem. For each fixed $`c<3+2\sqrt2`$ and all sufficiently large $`n`$, we obtain
+The strongest result here is an upper bound for the unrestricted problem. For some absolute $`c>0`$ and all sufficiently large $`n`$, we obtain
 
 ```math
-\widehat r(K_{n,n})\le \frac e2 n^3 2^n\left(1-\frac c{\sqrt n}\right).
+\widehat r(K_{n,n})\le \frac e2 n^3 2^n\left(1-c\sqrt{\frac{\log n}{n}}\right).
 ```
 
-The proof at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/UPPER.md uses a cubic moment inequality in successive common neighborhoods. The result improves the second term of the classical construction. It does not determine the order of growth.
+The proof at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/MOMENTS.md uses interpolation and high moments to control overlaps between samples of rows. An independent, shorter argument at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/UPPER.md gives a relative saving of $`a/\sqrt n`$ for any fixed $`a<3+2\sqrt2`$. The result improves the second term of the classical construction. It does not determine the order of growth.
 
 The weighted counting argument at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/STARS.md locates the limit of a single fixed average of star counts. The argument below concerns a separate obstacle for constructions in the other direction.
 
