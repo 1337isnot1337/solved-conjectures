@@ -2,6 +2,8 @@
 
 **Status** · Open. This note gives a sufficient covering condition for eliminating exceptional dilations and a counterexample to deducing that condition from near-linear Hausdorff gauges and Fourier nullity. [Issue #532](https://github.com/1337isnot1337/solved-conjectures/issues/532)
 
+**25 December 2026.** [Binary digit restrictions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-similarity/DIGITS.md) force arbitrarily small copies of the doubly exponential pattern at almost every allowed center. This holds for a prescribed set of observable digits of density one. The argument leaves unrestricted measurable sets open.
+
 **14 December 2026.** The [two-summand theorem](OVERVIEW.md) allows one summand to be any infinite set if the other has arbitrarily large finite blocks with log diameter-to-gap ratio $`o(m^2/\log m)`$ at block size $m$. This includes the reciprocal factorials plus any infinite set. [Proof](SUMSETS.md) · [Source comparison](AUDIT.md) · [Checks](check_sumsets.py)
 
 The [ratio-list extension](RATIO-LISTS.md) treats a different class, including arbitrarily long finite geometric blocks with variable ratios tending to zero at any rate, again with an arbitrary infinite second summand. [Rational checks](check_lists.py)
