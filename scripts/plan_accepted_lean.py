@@ -234,6 +234,33 @@ def plan(lean, changed):
     return result
 
 
+def _git(repo, *args):
+    return subprocess.run(["git", *args], cwd=repo, check=True,
+                          stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                          timeout=30).stdout
+
+
+def diff_base(repo, event_name, event, expected_head=None):
+    """Return the commit that a push or PR event is compared with, or raise."""
+    base = event.get("before") if event_name == "push" else event["pull_request"]["base"]["sha"]
+    if not isinstance(base, str) or not COMMIT.fullmatch(base) or set(base) == {"0"}:
+        raise ValueError("The diff base is absent, invalid, or a new-branch zero SHA")
+    if expected_head is None:
+        return base
+    if not COMMIT.fullmatch(expected_head):
+        raise ValueError("Invalid expected checkout SHA")
+    if _git(repo, "rev-parse", "HEAD").decode("ascii").strip().lower() != expected_head.lower():
+        raise ValueError("Checkout differs from the event SHA")
+    pr_head = (event["pull_request"].get("head") or {}).get("sha") if event_name == "pull_request" else None
+    if pr_head:
+        # GitHub's base SHA can lag behind the base branch, so a depth-2 checkout may lack it.
+        # Use the first parent instead, but only if HEAD is GitHub's merge of this PR's head.
+        parents = _git(repo, "rev-list", "--parents", "-n", "1", "HEAD").decode("ascii").split()[1:]
+        if len(parents) == 2 and parents[1] == pr_head:
+            return parents[0]
+    return base
+
+
 def changed_files(repo, event_name, event_path, expected_head=None):
     """Read push/PR changes without fetching; unavailable history runs all gates."""
     if event_name not in ("push", "pull_request"):
@@ -242,37 +269,9 @@ def changed_files(repo, event_name, event_path, expected_head=None):
         if event_path is None:
             raise ValueError("GitHub event payload is unavailable")
         event = json.loads(event_path.read_text(encoding="utf-8"))
-        base = event.get("before") if event_name == "push" else event["pull_request"]["base"]["sha"]
-        if not isinstance(base, str) or not COMMIT.fullmatch(base) or set(base) == {"0"}:
-            raise ValueError("The diff base is absent, invalid, or a new-branch zero SHA")
-
-        def git(*args):
-            return subprocess.run(["git", *args], cwd=repo, check=True,
-                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                                  timeout=30).stdout
-
-        if expected_head is not None:
-            if not COMMIT.fullmatch(expected_head):
-                raise ValueError("Invalid expected checkout SHA")
-            head = git("rev-parse", "HEAD").decode("ascii").strip().lower()
-            if head != expected_head.lower():
-                raise ValueError("Checkout differs from the event SHA")
-            if event_name == "pull_request":
-                # pull_request.base.sha can lag behind the base tip when the base branch moves,
-                # disappearing from a depth-2 checkout. Compare against HEAD^1 only when HEAD
-                # is verified to be GitHub's two-parent merge commit for pull_request.head.sha.
-                pr_head = event["pull_request"].get("head")
-                pr_head_sha = pr_head.get("sha") if isinstance(pr_head, dict) else None
-                if (isinstance(pr_head_sha, str) and COMMIT.fullmatch(pr_head_sha)
-                        and set(pr_head_sha) != {"0"}):
-                    tokens = git("rev-list", "--parents", "-n", "1", "HEAD").decode("ascii").split()
-                    parents = [sha.lower() for sha in tokens[1:]]
-                    if (tokens and tokens[0].lower() == head and len(parents) == 2
-                            and COMMIT.fullmatch(parents[0])
-                            and parents[1] == pr_head_sha.lower()):
-                        base = parents[0]
-        git("cat-file", "-e", base + "^{commit}")
-        raw = git("diff", "--no-ext-diff", "--no-textconv", "--no-renames",
+        base = diff_base(repo, event_name, event, expected_head)
+        _git(repo, "cat-file", "-e", base + "^{commit}")
+        raw = _git(repo, "diff", "--no-ext-diff", "--no-textconv", "--no-renames",
                   "--name-only", "-z", base, "HEAD", "--")
         if raw and not raw.endswith(b"\0"):
             raise ValueError("Git did not return a NUL-terminated path list")

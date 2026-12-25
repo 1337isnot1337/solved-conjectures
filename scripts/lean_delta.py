@@ -122,11 +122,11 @@ def verify(repo, targets):
 def main():
     event = os.environ["GITHUB_EVENT_NAME"]
     path = Path(os.environ["GITHUB_EVENT_PATH"])
-    files, _ = plan.changed_files(ROOT, event, path, os.environ["GITHUB_SHA"])
+    head = os.environ["GITHUB_SHA"]
+    files, _ = plan.changed_files(ROOT, event, path, head)
     mode, targets = "full", None
     if files:
-        payload = json.loads(path.read_text())
-        base = payload["before"] if event == "push" else payload["pull_request"]["base"]["sha"]
+        base = plan.diff_base(ROOT, event, json.loads(path.read_text()), head)
         mode, targets = select(ROOT, base, files, event)
     print("Verification mode", mode, flush=True)
     if len(sys.argv) == 1:

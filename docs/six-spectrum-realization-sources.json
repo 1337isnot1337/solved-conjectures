@@ -42,7 +42,7 @@
     "scripts/replay_lean.py": "119d3d747c182ba5d0ea471d4f09f4eac69dea3fd22e2e9de2c01b63e999ce4b",
     "scripts/audit_lean_all_owned.py": "5e5f0d69d178d24f893f6db88eb418425b598a69c5c4f000bba104d575c9ec18",
     "scripts/build_lean_parallel.py": "f51a45a530ff89a2407c49ec3bd8c17368cc85f375b35dd6ef6744fe462f60f0",
-    "scripts/plan_accepted_lean.py": "188d9498095972213a170463ca3eac4c3fe6f1b0bdb6dc353cbeff9f4f6036c9"
+    "scripts/plan_accepted_lean.py": "5b222913b34576c3e5244ec03e8f16ac50b46d3e9c6100ef895d73bf915f70d2"
   },
   "configuration_sha256": {
     "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",

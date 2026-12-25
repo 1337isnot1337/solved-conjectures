@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Protocol tests; synthetic records are not Lean verification evidence."""
 import copy
+import hashlib
 import importlib
 import json
 import unittest
+from pathlib import Path
 
 import audit_lean_all_owned as audit
 
@@ -131,6 +133,16 @@ class FocusedGateTests(unittest.TestCase):
                      "verify_six_spectrum_realization", "verify_two_insertions_exact"):
             with self.subTest(name=name):
                 importlib.import_module(name)
+
+    def test_gate_pins_match_the_current_files(self):
+        # A gate refuses to start when a file it pins has changed. If the change is safe for the
+        # gate, update the hash in the named JSON file in the same commit.
+        root = Path(__file__).resolve().parents[1]
+        for name in ("seven-spectrum-norm-exact", "six-spectrum-realization", "two-insertions-exact-theorem"):
+            model = json.loads((root / f"docs/{name}-sources.json").read_text())
+            for path, digest in {**model["configuration_sha256"], **model["helper_sha256"]}.items():
+                with self.subTest(sources=name, path=path):
+                    self.assertEqual(hashlib.sha256((root / path).read_bytes()).hexdigest(), digest)
 
 
 if __name__ == "__main__":
