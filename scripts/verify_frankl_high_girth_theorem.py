@@ -3,15 +3,15 @@
 from __future__ import annotations
 import argparse
 import json
-from types import SimpleNamespace
 import verify_frankl_orbit_batches as gate
 
 ROOT = gate.ROOT
 INVENTORY = "docs/frankl-high-girth-theorem-sources.json"
-GATE_INPUTS = tuple(dict.fromkeys((*gate.GATE_INPUTS, INVENTORY,
-    "scripts/verify_frankl_high_girth_theorem.py",
-    ".github/workflows/lean-frankl-high-girth-theorem.yml",
-)))
+GATE_INPUTS = (
+    INVENTORY, "scripts/verify_frankl_high_girth_theorem.py",
+    "scripts/verify_frankl_orbit_batches.py", "scripts/replay_lean.py",
+    "lean/lean-toolchain", "lean/lakefile.toml", "lean/lake-manifest.json",
+)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -92,22 +92,13 @@ def main():
     }:
         raise ValueError("Unexpected high-girth theorem closure")
     required = inventory["required_endpoints"]
-    group = {"id": "high-girth-theorem", "rows": 0,
-             "roots": [inventory["root"]], "private_chunks": 0}
-    gate.group_spec = lambda _manifest, _name: (group, modules, required, [])
-    gate.GATE_INPUTS = GATE_INPUTS
-    old_write = gate.write_receipt
-    def write_receipt(stage, receipt):
-        receipt["scope"] = inventory["scope"]
-        receipt["reviewed_inventory"] = inventory
-        old_write(stage, receipt)
-    gate.write_receipt = write_receipt
+    group = {"id": "high-girth-theorem", "roots": [inventory["root"]]}
+    stage = ROOT / ".candidate-artifacts/frankl-high-girth-theorem"
     try:
-        gate.run_group(SimpleNamespace(group="high-girth-theorem",
-            artifact_dir=ROOT / ".candidate-artifacts/frankl-high-girth-theorem",
-            runtime=None, jobs=args.jobs), {})
+        gate.run_group(group, modules, required, [], GATE_INPUTS, stage, args.jobs,
+                       scope=inventory["scope"], reviewed_inventory=inventory)
     except BaseException:
-        for logfile in sorted((ROOT / ".candidate-artifacts/frankl-high-girth-theorem" / "logs").glob("*.source.log")):
+        for logfile in sorted((stage / "logs").glob("*.source.log")):
             diagnostics = logfile.read_text(errors="replace")
             if "error" in diagnostics or "warning" in diagnostics:
                 print("SOURCE DIAGNOSTICS: " + logfile.name, flush=True)

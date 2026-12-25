@@ -45,7 +45,9 @@ def select(repo, base, files, event):
         return "full", None
     inputs = {f for f in files if not f.endswith(".md") or
               f.startswith(("lean/", "scripts/", ".github/"))}
-    if inputs and inputs <= CONTROLS:
+    # The planner skips Lean for files it doesn't know, so a changed control needs its own check.
+    others = sorted(inputs - CONTROLS)
+    if inputs & CONTROLS and not (others and plan.select(repo, others, event)["run_full"]):
         return "smoke", SMOKE
     shared = {IMPORTS, AUDIT, VERIFY}
     if not shared <= inputs:
@@ -122,11 +124,11 @@ def verify(repo, targets):
 def main():
     event = os.environ["GITHUB_EVENT_NAME"]
     path = Path(os.environ["GITHUB_EVENT_PATH"])
-    files, _ = plan.changed_files(ROOT, event, path, os.environ["GITHUB_SHA"])
+    head = os.environ["GITHUB_SHA"]
+    files, _ = plan.changed_files(ROOT, event, path, head)
     mode, targets = "full", None
     if files:
-        payload = json.loads(path.read_text())
-        base = payload["before"] if event == "push" else payload["pull_request"]["base"]["sha"]
+        base = plan.diff_base(ROOT, event, json.loads(path.read_text()), head)
         mode, targets = select(ROOT, base, files, event)
     print("Verification mode", mode, flush=True)
     if len(sys.argv) == 1:
