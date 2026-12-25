@@ -130,7 +130,7 @@ def solve(f, name):
         do("git switch -q review/degree-variance")
         with open(f.ws / f"results/{f.slug}/PROOF.md", "a") as page:
             page.write("\n" + (f.ws / "inbox/second-bound.md").read_text())
-        replace(f"results/{f.slug}/PROOF.md", ("{\\bf d}", "\\mathbf{d}"), ("\\Bigl", "\\left"), ("\\Bigr", "\\right"))
+        replace(f"results/{f.slug}/PROOF.md", ("\\tbinom", "\\binom"))
         do("git rm -q inbox/second-bound.md && git add -A && python3 scripts/check_lean_docs.py --fix")
         commit_push("review/degree-variance")
     elif name in {"rank-insert", "status-change", "readme-conflict"}:

@@ -13,7 +13,7 @@ import zlib
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
 from build_site import catalogue_scope, SCOPE_NOTES
-from build_site import nodes, pandoc_pool, parse_markdown, source_dates
+from build_site import nodes, pandoc_pool, parse_markdown, prepare_math, source_dates
 from check_readme_verification import parse_results
 from check_site import Page, search_metadata
 
@@ -425,6 +425,25 @@ class MathRendering(unittest.TestCase):
         self.assertIn('<math display="block"', rendered)
         self.assertIn(r'>|r|_N=\min(r\bmod N,(-r)\bmod N)</annotation>', rendered)
         self.assertIn(r'>\|v\|_2\le B</annotation>', rendered)
+
+    def test_old_font_groups_and_big_delimiters_render(self):
+        for source, expected in (
+            (r"{\rm Var}({\bf d})", r"{\mathrm{Var}}({\mathbf{d}})"),
+            (r"{\bf1}_{a\ne b}", r"{\mathbf{1}}_{a\ne b}"),
+            (r"{\cal N}(0,1)", r"{\mathcal{N}}(0,1)"),
+            (r"\Bigl(\sum_i d_i\Bigr)^2", r"\Big(\sum_i d_i\Bigr)^2"),
+            (r"{\calculus x}\Bigl.", r"{\calculus x}\Bigl."),
+        ):
+            self.assertEqual(prepare_math(source), expected)
+        ast = read_markdown([], text=r"$`{\bf1}_A \le \Bigl|{\cal N}\Bigr|`$")
+        with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
+            pandoc(["--from", "json", "--to", "html5", "--mathml"], text=json.dumps(ast))
+        page = doc("results/demo/PROOF.md", "# Demo\n\n$`{\\bf1}_A \\le \\Bigl|{\\cal N}\\Bigr|`$\n")
+        b = Builder(Path("/tmp/site-math-test"), "https://example.test/", 1)
+        b.documents = {page.source: page}
+        rendered, _ = b.render_blocks(page.ast["blocks"], page.source, strip_title=True)
+        for part in ("<mn>𝟏</mn>", "<mi>𝒩</mi>", 'minsize="1.8"'):
+            self.assertIn(part, rendered)
 
 
 if __name__ == '__main__':

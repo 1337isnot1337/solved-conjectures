@@ -5,13 +5,13 @@
 Let m≥2. Take q≥2 distinct, strictly convexly positioned centers in increasing x-order. At each nonextreme center choose its upper or lower support type, as given by its side of the convex hull. At either extreme choose either type that admits a strict supporting line, meaning all the other centers are strictly below it for upper type and strictly above it for lower type. A small block around a center is supported if: the blocks occupy disjoint consecutive x-intervals; all three-distinct-block orientation signs equal those of the centers; and every line determined by two points of a block has all points in every other block strictly below it for upper type and strictly above it for lower type. The outward chain size of a block is its longest cap for upper type and longest cup for lower type. A singleton has outward size one. Write s_i for the actual outward sizes.
 
 Assume each block admits the sharp local bound below (in particular each may be an appropriately compressed Baek–Balko decomposable set) and the union has no (m+1) points in convex position. Fix integer minimum outward sizes l_i≥1. Write L for their sum and D=m−L. If D<0, no such supported configuration exists. Otherwise, define
-~~~math
+```math
 F(s)=\sum_{j=0}^{s-1}\binom{m-1}{j}\qquad (1\le s\le m).
-~~~
+```
 For q≥3, the exact maximum number of points is
-~~~math
+```math
 \sum_{i=1}^{q}F(l_i)+F(l_*+D)-F(l_*),
-~~~
+```
 where l_* is the largest minimum size. If D>0, equality requires all the surplus D to go to a single block whose minimum is l_*, and every block to attain its local bound F(s_i). These conditions also suffice. If D=0, equality requires simply that every block attain its local bound. For q=2 the exact maximum is 2^(m−1), and equality requires s_1+s_2=m and both local bounds to be attained.
 
 In particular, with no minimum beyond one, q≥3 gives the sharp total F(m−q+1)+q−1, strictly below 2^(m−1). Every extremizer in that class has at most one nonsingleton block. If all q blocks are nonsingletons (equivalently all l_i=2), the exact total when 2q≤m is F(m−2q+2)+(q−1)m. The theorem applies to arbitrary q and arbitrary lower quotas, not a finite-order check.
@@ -25,9 +25,9 @@ The single-block inequality is |B_i|≤F(s_i) when it avoids m+1 points in conve
 ## Optimizing the block sizes and proving rigidity
 
 The preceding steps reduce the upper bound to the integer problem of maximizing the sum of F(s_i) subject to s_i≥l_i and sum s_i≤m. At a maximum the sum equals m, since otherwise a unit can be added with strict increase. For q≥3 choose a coordinate j with largest current s_j. If a different coordinate i has a unit above its quota, transfer one unit from i to j. Put u=s_i and v=s_j. Then u≤v and u+v≤m−1 because there is at least one more positive coordinate. The gain is
-~~~math
+```math
 \binom{m-1}{v}-\binom{m-1}{u-1}>0.
-~~~
+```
 For strictness, both v and its mirror index m−1−v are at least u, and the binomial sequence increases strictly from index u−1 to u on the lower half whenever those inequalities hold. This works even across the central plateau. Thus all surplus must go to one coordinate at a maximum.
 
 For D>0, the gain of selecting a quota z is the sum W(z) of the D consecutive binomial terms from index z to index z+D−1. The shift difference W(z+1)−W(z) equals binomial(m−1,z+D) minus binomial(m−1,z). This is positive if 2z+D<m−1, zero if equal, and negative if greater, by symmetry and the strict lower-half increase. Also W(z)=W(m−D−z). For distinct quotas x<y, the other positive quotas ensure x+y+D≤m−1. Thus y is strictly between x and its mirror position m−D−x. The first unit step right of x is strictly increasing since 2x+D<m−1, and symmetry plus the shift rule show W(y)>W(x). The single receiving coordinate therefore must have largest quota. This proves the complete maximizing profile; if any individual block misses its bound, the total cannot be maximal.

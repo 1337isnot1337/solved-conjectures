@@ -1011,6 +1011,12 @@ def portable_tags(formula: str) -> str:
     return TAG.sub(lambda match: "\\qquad(\\text{" + match.group(1) + "})", formula)
 
 
+def prepare_math(formula: str) -> str:
+    """Rewrite TeX that GitHub renders and Pandoc rejects: ``{\\bf x}``, ``\\Bigl`` and ``\\tag``."""
+    formula = re.sub(r"\{\\(rm|bf|cal)(?![A-Za-z])\s*([^{}]+)\}", r"{\\math\1{\2}}", formula)
+    return portable_tags(re.sub(r"\\Bigl(?![A-Za-z]|\s*\.)", r"\\Big", formula))
+
+
 def pandoc(arguments, *, text=None) -> str:
     result = subprocess.run(["pandoc", *arguments], input=text, capture_output=True, text=True)
     check_pandoc(result.stderr, result.returncode)
@@ -1478,10 +1484,7 @@ class Builder:
                 if node["c"][0] <= 3:
                     toc.append((node["c"][0], node["c"][1][0], clean_text(plain(node))))
             elif node.get("t") == "Math":
-                # Pandoc's math reader accepts modern \mathrm, while the
-                # source notes also use TeX's equivalent scoped \rm form.
-                node["c"][1] = re.sub(r"\{\\rm\s+([^{}]+)\}", lambda match: "{\\mathrm{" + match.group(1) + "}}", node["c"][1])
-                node["c"][1] = portable_tags(node["c"][1])
+                node["c"][1] = prepare_math(node["c"][1])
         data = json.dumps(ast, ensure_ascii=False, separators=(",", ":"))
         if self.convert:
             rendered = self.convert("render", data.encode())

@@ -76,11 +76,11 @@ class Formulas(unittest.TestCase):
     def test_site_formulas_that_pandoc_rejects_are_all_listed(self):
         with TemporaryDirectory() as folder:
             page = Path(folder) / "PROOF.md"
-            page.write_text("Let $`{\\bf d}`$ and $`{\\rm Var}(x)`$.\n\n```math\n\\Bigl(x\\Bigr)\n```\n")
+            page.write_text("Let $`\\tbinom{n}{2}`$ and $`{\\bf d}`$.\n\n```math\n\\Bigl(x\\Bigr)\\dbinom{n}{2}\n```\n")
             found = preflight.rejected_formulas(page)
             self.assertEqual(len(found), 2)
-            self.assertIn("\\bf", found[0])
-            self.assertIn("\\Bigl", found[1])
+            self.assertIn("\\tbinom", found[0])
+            self.assertIn("\\dbinom", found[1])
             page.write_text("Let $`\\mathbf{d}`$ and $`\\left(x\\right)`$.\n")
             self.assertEqual(preflight.rejected_formulas(page), [])
 
@@ -137,8 +137,8 @@ class Run(unittest.TestCase):
         self.assertIn("site check", ran)
 
     def test_the_site_build_is_skipped_when_a_formula_would_stop_it(self):
-        (self.root / "README.md").write_text("Let $`{\\bf d}`$.\n")
-        code, ran, output = self.preflight(["README.md"], rejected=["{\\bf d}"])
+        (self.root / "README.md").write_text("Let $`\\tbinom{n}{2}`$.\n")
+        code, ran, output = self.preflight(["README.md"], rejected=["\\tbinom{n}{2}"])
         self.assertEqual((code, ran[-1]), (1, "site tests"))
         self.assertIn("README.md: the site cannot render this formula", output)
 

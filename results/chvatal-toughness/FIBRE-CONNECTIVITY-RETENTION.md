@@ -5,11 +5,11 @@
 ## Connectivity retention in an inhomogeneous scaffold
 
 Let X be the independent blow-up of a connected simple quotient J with at least two vertices, replacing v by an independent fibre of size b(v). From X, delete edges to obtain Y. For each fibre v, suppose every clone from any adjacent fibre has at most d(v) missing neighbors in fibre v. This is a bound into one named fibre, not on a clone's total missing degree. Now delete at most r(v) clones from each fibre of Y and call the result Y'. If b(v)−r(v)≥2d(v)+1 for every v, then
-~~~math
+```math
 \kappa(Y')\ge \theta\,\kappa(X)\ge\theta\,\kappa(Y),
 \qquad
 \theta=\min_v\frac{b(v)-r(v)-2d(v)}{b(v)}.
-~~~
+```
 Use the convention that vertex-connectivity minimizes deletions that disconnect or leave at most one vertex, with value zero for disconnected graphs. The minima and assumptions are over all quotient fibres.
 
 To prove the first inequality, take any residual vertex cut S of Y'. A fibre is called thin here if at most 2d(v) clones survive after both deletions. Let D be the set of thin fibres; the other fibres are thick. For v in D, the number of deleted clones charged to S in that fibre is at least b(v)−r(v)−2d(v)≥θ b(v). Thus deleting all original fibres on D from X costs at most |S|/θ.
@@ -23,10 +23,10 @@ In the remaining case the thick subgraph is connected and some survivor belongs 
 ## Simultaneous induced path removals
 
 For any p≥1 prescribed terminal pairs with all 2p terminals distinct, assume b(v)−2p≥2d(v)+1 in every fibre. There exist p vertex-disjoint induced paths in Y joining the prescribed pairs such that, after deleting every path vertex,
-~~~math
+```math
 \kappa\left(Y-\bigcup_{i=1}^{p}V(P_i)\right)
 \ge \min_v\frac{b(v)-2p-2d(v)}{b(v)}\;\kappa(Y).
-~~~
+```
 To construct the paths, reserve all terminals. In nonadjacent different fibres lift a shortest quotient path, choosing each new clone adjacent to its predecessor and, on the final internal step, to the last terminal. In adjacent fibres use the terminal edge when present, and otherwise alternate between the two fibres in three edges; the absent terminal edge is the only possible chord. In the same fibre use a common neighbor in a neighboring fibre. Each route uses at most two clones in any fibre. Immediately before any internal assignment there are at least b(v)−2p+1 free clones in that fibre, since the pending occurrence is included in the bound of 2p reserved or eventually assigned positions. At most 2d(v) fail the two adjacency conditions, even when the two assigned neighbors lie in different fibres. The chosen paths are induced by the quotient shortest-path property, the absence of intra-fibre edges, or the missing-terminal-edge check above. They avoid all other terminals and are pairwise disjoint. Apply the retention theorem with r(v)=2p. In the uniform exact case the retained factor is 1−2p/m. Taking p=1 gives a structured case of vertex deletion as in the Lovász problem, not a general solution or a claim about the separate edge-deletion theorem.
 
 ## Sparse quotient support upgrades the spanning linkage theorem

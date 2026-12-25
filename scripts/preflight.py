@@ -15,7 +15,7 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-from build_site import ROOT, nodes, pandoc, portable_tags, read_markdown
+from build_site import ROOT, nodes, pandoc, prepare_math, read_markdown
 from check_github_math import repeated_opening
 
 SITE_INPUT = re.compile(
@@ -102,7 +102,7 @@ def rejected_formulas(path):
     found = []
     for node in nodes(read_markdown([str(path)])["blocks"]):
         if node.get("t") == "Math":
-            node["c"][1] = portable_tags(re.sub(r"\{\\rm\s+([^{}]+)\}", r"{\\mathrm{\1}}", node["c"][1]))
+            node["c"][1] = prepare_math(node["c"][1])
             found.append(node)
     document = {"pandoc-api-version": [1, 23], "meta": {}, "blocks": [{"t": "Para", "c": [node]} for node in found]}
     try:
@@ -184,8 +184,7 @@ def main():
     if any(SITE_INPUT.match(name) for name in changed):
         rejected = [(name, problem) for name in filter(SITE_PAGE.match, pages) for problem in rejected_formulas(ROOT / name)]
         for name, problem in rejected:
-            print(f"{name}: the site cannot render this formula. Use \\mathbf{{x}} for {{\\bf x}} and "
-                  f"\\left( \\right) for \\Bigl( \\Bigr): {problem}")
+            print(f"{name}: the site cannot render this formula. Replace the TeX that Pandoc names below: {problem}")
         good &= run("site tests", "scripts/test_build_site.py")
         if rejected:
             good = False
