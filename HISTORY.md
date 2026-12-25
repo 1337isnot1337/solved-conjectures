@@ -1,5 +1,9 @@
 # History
 
+## 25 December 2026 — A lower bound for the Property B problem
+
+For sufficiently large $n$, every $n$-uniform hypergraph without a proper two-coloring has more than $`10^{-12}\,2^n\sqrt{n/\log\log n}`$ edges. OpenAI Codex and Cinna Davis give a [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED.md) by integrating a capped second moment over the random order. This strengthens the general lower bound while leaving the order in [Erdős 901](https://www.erdosproblems.com/901) open. The [review and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED-AUDIT.md) cover a written proof. The existing Lean formalization covers the separate codegree result.
+
 ## 24 December 2026 — Lean proofs for order-three symmetry in quadratic 3-to-1 functions
 
 [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proofs with Claude Sonnet 5.6 in [PR #2881](https://github.com/1337isnot1337/solved-conjectures/pull/2881). The [formalization](results/quadratic-triplicate-functions/FORMALIZATION.md) proves the two-bit projection theorem and the compatible-neighbour criterion. The implication from a good input to a symmetry in the radical test remains a written proof. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
