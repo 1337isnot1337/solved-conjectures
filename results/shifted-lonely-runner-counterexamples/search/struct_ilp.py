@@ -1,4 +1,4 @@
-import sys, time
+import sys
 from gen_ilp import attempt, report
 def smooth(x, P):
     for p in P:

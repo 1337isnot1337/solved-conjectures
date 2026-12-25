@@ -1,6 +1,6 @@
 """Exercise the three reductions of ceiling.md, then check the whole word."""
 from collections import Counter
-from itertools import combinations, pairwise, product
+from itertools import combinations, product
 from random import Random
 
 from check_fractional import cost, cuts, join

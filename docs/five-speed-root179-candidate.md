@@ -23,7 +23,8 @@ table, cache module, composition helper, and first part module (bases 2, 3,
 `root-quick179` task checks all 14 targets and their 44-module local closure,
 including all 50 required theorem names.
 
-Reproduce the generated root modules from the repository root:
+Reproduce the generated root modules from the repository root.
+[`generate_lean_root_quick.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/five-speed-spectrum/generate_lean_root_quick.py) was removed on 15 December 2026. Run this command in a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840):
 
 ```bash
 python3 results/five-speed-spectrum/generate_lean_root_quick.py \

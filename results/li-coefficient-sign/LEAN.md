@@ -215,8 +215,10 @@ author attribution.
 
 The development uses Lean 4.35.0 and Mathlib revision
 `56a005855ea17e0b0958f73ec801ae140b0a1679`, pinned in
-[`lean/lake-manifest.json`](../../lean/lake-manifest.json). With that Lean
-toolchain installed, run from the repository root:
+[`lean/lake-manifest.json`](../../lean/lake-manifest.json). The gate scripts were
+removed on 15 December 2026. Use a checkout of commit [`a08606c7186f`](https://github.com/1337isnot1337/solved-conjectures/tree/a08606c7186f),
+the last where their pinned hashes match. With that Lean toolchain installed,
+run from the repository root:
 
 ```sh
 cd lean
@@ -257,7 +259,7 @@ It downloads the exact original baseline archive, authenticates every member,
 rechecks the 25 contracts, and audits every reachable serialized occurrence
 against the same compiled objects. It preserves that original archive in a
 second artifact. To reproduce the supplement locally, download baseline
-artifact `14568527194` as `li-exact-original.zip`, then run:
+artifact `14568527194` as `li-exact-original.zip`, then run these at the same commit:
 
 ```sh
 python3 scripts/authenticate_li_hosted44.py --archive li-exact-original.zip --output-dir .candidate-artifacts/li-hosted44-original

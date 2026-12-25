@@ -5,7 +5,7 @@ proper for the distance set W u {r} (no two positions at a distance in the set c
 with z[0:w] == u == z[l:l+w].  Loops at the same state concatenate; a loop of length p gives a
 p-periodic proper colouring of G(Z, W u {r}), which is also proper for W u {x} whenever x = +-r mod p.
 """
-import sys, itertools, json, math
+import sys, json, math
 from pysat.solvers import Cadical153
 
 def proper_word(z, D):

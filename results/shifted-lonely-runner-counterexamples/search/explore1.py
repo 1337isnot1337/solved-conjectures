@@ -1,5 +1,4 @@
 from core import *
-import numpy as np
 # u-time base 1..N zero shifts; remove one speed k; measure uncovered at delta=1/(N+1) and 1/N-eps
 for N in (30, 50, 80):
     out=[]

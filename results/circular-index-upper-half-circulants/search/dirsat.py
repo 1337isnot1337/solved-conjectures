@@ -8,7 +8,6 @@ Usage: python3 dirsat.py n p q [timeout] [key=val ...]
   keys: deg=<list of exact degrees by vertex or 'reg'>, mindeg=<int>, sym=0/1, solver=name
 """
 import sys, time, threading
-from math import gcd
 from pysat.formula import CNF, IDPool
 from pysat.card import CardEnc, EncType
 from pysat.solvers import Solver

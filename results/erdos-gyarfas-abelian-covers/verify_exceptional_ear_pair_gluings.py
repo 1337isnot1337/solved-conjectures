@@ -1,7 +1,7 @@
 from itertools import combinations, permutations
 from functools import lru_cache
 from collections import defaultdict, Counter
-from verify_exceptional_ear_exit_routing import LEFT, RIGHT, MACRO, ledger
+from verify_exceptional_ear_exit_routing import LEFT, MACRO, ledger
 
 def edge_list(arcs, joins):
     J={right:left for left,right in joins}

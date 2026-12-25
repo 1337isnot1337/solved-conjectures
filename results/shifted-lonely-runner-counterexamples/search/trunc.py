@@ -1,5 +1,4 @@
 from rule_anneal import gaps_of
-import numpy as np
 def cfg(N, reph, add, rem):
     sp = {k: 0.0 for k in range(2, 2*N+1, 2)}
     for r in rem: sp.pop(r, None)

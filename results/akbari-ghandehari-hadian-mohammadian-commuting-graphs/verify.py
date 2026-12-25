@@ -11,7 +11,6 @@ explicit commutative subalgebras), never mirroring the proof.
 
 from collections import deque
 from itertools import product
-import math
 import random
 
 
@@ -20,10 +19,6 @@ def mat_mul_mod(A, B, m, p):
         tuple(sum(A[i][k] * B[k][j] for k in range(m)) % p for j in range(m))
         for i in range(m)
     )
-
-
-def mat_eq(A, B):
-    return A == B
 
 
 def test_M3_F2_raw_graph():

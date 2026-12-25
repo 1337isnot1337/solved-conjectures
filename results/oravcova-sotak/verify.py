@@ -13,8 +13,9 @@ every check passed.  The groups follow the section "Verification" of PROOF.md.
    times); it must equal the listed value and be below 1/k.  The five- and
    six-speed tables are compared with an independent transcription, typed into
    this file from results/{five,six}-speed-spectrum/PROOF.md.  The seven- and
-   eight-speed tables are compared with ../../results/*/sporadic.txt when those
-   files exist (otherwise a note is printed and that comparison is skipped).
+   eight-speed tables are compared with ../../results/*/sporadic.txt.  A missing
+   file is a failure inside the repository.  A copy of this folder on its own
+   prints a note and skips that comparison.
 2. Sporadic colourings ("Listed sets" in the proof of Theorem A).  Exactly the
    three sets of items 2 and 3 of Theorem A are marked non-colourable; each of
    the other 62 words w of period p satisfies w[n] != w[(n + d) mod p] for all n
@@ -252,6 +253,8 @@ def group_tables(cert):
     for key, word in (("7", "seven"), ("8", "eight")):
         path = os.path.join(HERE, "..", "..", "results", "%s-speed-spectrum" % word, "sporadic.txt")
         if not os.path.exists(path):
+            check(not os.path.isdir(os.path.join(HERE, "..", "..", "results")),
+                  "%s is missing from the repository" % os.path.normpath(path))
             notes.append("%s not found, k=%s comparison skipped" % (os.path.normpath(path), key))
             continue
         repo = set()

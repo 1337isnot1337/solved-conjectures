@@ -63,7 +63,7 @@ The bounds force the alternating sequence r,0,r,0,... . Since m is odd, t_(m-1)=
 
     q(m-1+k),
 
-attained by deleting every P_i and one side of each added bipartite component. The local full-rank correction bound is only q(m-1). For fixed m,q, their ratio is unbounded as k grows.
+attained by deleting every P_i and one side of each added bipartite component. The local full-rank correction bound is only q(m-1). For fixed m,q, their ratio is unbounded as k grows. [An exhaustive check](check_efs_obstruction.py) confirms this minimum and (k+1)q above on seven small graphs.
 
 This connected family already retains the literal connected heavy pair-trace reservoir; no complementation is necessary. It is a counterexample family to the proposed strengthening “connected full-rank reservoirs suffice for globally bounded-cost correction,” not to any theorem as stated in the source. It supports a precise research decision: global lifting cannot be established by freezing an arbitrary rank-rich core; core exchange or a genuinely global residue condition is indispensable.
 
