@@ -1,21 +1,18 @@
-# The equality case for two distances in dimensions three modulo eight
+# Isosceles sets in dimensions 27, 35 and 43
 
-Write $`d=8s+3`$, $`s\ge1`$, $`B=d(d+1)/2`$ and $`N=B+2`$. Let $`a<b`$ be positive integers with $`ab\equiv2\pmod4`$. Suppose $`N`$ points in $`\mathbb R^d`$ have all their nonzero squared distances in $`\{2a,2b\}`$.
+Let $`I(d)`$ be the maximum number of points in $`\mathbb R^d`$ such that among the three distances of any triple at least two are equal. This is the convention of Erdős problem 503 at https://www.erdosproblems.com/503. We obtain
 
-Translate one point to zero and take the integer span of the points. We prove the following necessary conditions.
+```math
+I(27)=379,\qquad I(35)=631,\qquad I(43)=947.
+```
 
-* The lattice has rank $`d`$. Its Gram matrix $`G`$ has rank $`d-1`$ modulo two.
-* If $`v`$ is any integral lift in the lattice of the unique nonzero vector in the radical of the reduced Gram form, then
-  $`|v|^2\equiv2(a+b)\pmod8`$. In particular the Gram determinant is divisible by two but not four.
-* Modulo the radical, the reduced point set has no repetitions. In symplectic coordinates its first three moments vanish in characteristic two, and its fourth moments are determined by the alternating form.
+The all-dimensions question remains open. The new step here concerns sets with only two distances in total.
 
-For squared distances $`4,6`$ the norm condition reads $`|v|^2\equiv2\pmod8`$. These conditions are restrictions on possible equality cases. We do not exclude every such lattice.
+**Theorem.** Let $`d=8s+3`$ with $`s\ge1`$ an integer, and put $`B=d(d+1)/2`$. Suppose $`a<b`$ are positive integers with $`ab\equiv2\pmod4`$. Every set in $`\mathbb R^d`$ whose nonzero squared distances belong to $`\{2a,2b\}`$ has at most $`B+1`$ points.
 
-## Why the equality case matters
+Lee and Yu, Theorems 1.2 and 2.4 at https://arxiv.org/abs/2612.35306, give the upper bound $`B+2`$ under these hypotheses. The quadratic refinement by Javi Lopez at https://github.com/Javilop/erdos-503-isosceles/blob/285cd1213bbd1e37275da950b72650414719cc3d/paper.tex treats $`d\equiv1\pmod4`$. Here we keep relations whose first moment may be nonzero along the remaining radical direction. This produces an extra binary coordinate. At the critical size it forces the evaluations of the constant and all homogeneous quadratic monomials to have full row rank modulo two. An integral relation on these same evaluations then gives the contradiction.
 
-Lee and Yu, Theorems 1.2 and 2.4 at https://arxiv.org/abs/2612.35306, give the upper bound $`N`$ under the hypotheses above. The quadratic refinement by Javi Lopez at https://github.com/Javilop/erdos-503-isosceles/blob/285cd1213bbd1e37275da950b72650414719cc3d/paper.tex rules out certain equality cases for $`d\equiv1\pmod4`$. Here we keep relations whose first moment may be nonzero along the remaining radical direction. This produces one extra binary coordinate and a nonsingular quadratic form at the critical size.
-
-For Erdős 503 at https://www.erdosproblems.com/503 the dimensions of interest here are $`27,35,43`$. By Yi's Corollary 1.5 at https://arxiv.org/abs/2611.05421 the isosceles maximum in these dimensions is the larger of $`B+1`$ and the two-distance maximum. The Johnson bound and the relative bound in https://arxiv.org/abs/2610.40367, together with the Larman–Rogers–Seidel ratio theorem, leave only the squared-distance ratio $`2:3`$ at size $`B+2`$. We give the ratio calculation below. Ruling out the remaining equality case would determine the isosceles maximum in these dimensions.
+Suppose for a contradiction that there are $`N=B+2`$ points, taking a subset of that size if necessary.
 
 ## One free coordinate
 
@@ -75,7 +72,7 @@ q(w):=\frac{\mathop{\mathrm{wt}}(w)}2\bmod2
 =Q(T(w))+g u\ell(T(w))+\gamma u .
 ```
 
-## Rank and the sign of the sum
+## A nonsingular form with one extra coordinate
 
 The polar form of $`q`$ on even words is the dot product. Its rank on $`W_0`$ is at least $`N-2d=p+1`$. But $`q`$ factors through
 
@@ -84,37 +81,65 @@ The polar form of $`q`$ on even words is the dot product. Its rank on $`W_0`$ is
 w\longmapsto(T(w),z\cdot w),
 ```
 
-of target dimension $`p+1`$. Hence $`\Psi`$ is surjective, the polar form on the target is nonsingular and $`\ker\Psi=U_0\subseteq W_0`$. Indeed the kernel lies in $`W_0\cap W_0^\perp`$ and has dimension $`d`$. Also $`q`$ vanishes on $`U_0`$. Nonsingularity forces $`g`$ odd since otherwise the extra coordinate pairs with nothing.
+of target dimension $`p+1`$. Hence $`\Psi`$ is surjective, the target polar form is nonsingular and $`\ker\Psi=U_0\subseteq W_0`$. Indeed the kernel lies in $`W_0\cap W_0^\perp`$ and has dimension $`d`$. Nonsingularity forces $`g`$ odd since otherwise the extra coordinate pairs with nothing. We will not need the value of $`\gamma`$.
 
-For a binary quadratic form use the sign of the sum of $`(-1)^q`$ over its space. On the space of all even words the sum is $`\Re(1+\mathrm i)^N`$. Translating by $`u_0\in U_0`$ multiplies a summand at $`w`$ by $`(-1)^{u_0\cdot w}`$. Averaging translations over $`U_0`$ therefore retains just the sum over $`W_0`$, which is $`2^d`$ times the target sum. Its sign is $`(-1)^s`$ since $`N=32s^2+28s+8`$.
+Set $`P_0(A,B)=P(A,B)+\ell(A)\ell(B)`$. It pairs each elementary matrix with the one obtained by exchanging both indices with their symplectic partners. Thus $`P_0(J,A)=\ell(A)`$ and $`\ell(J)=1`$ since $`m`$ is odd. In particular $`P(J,A)=0`$. The target polar form therefore pairs $`(J,0)`$ with $`(A,u)`$ to give $`u`$.
 
-On $`V`$ write $`P_0(A,B)=P(A,B)+\ell(A)\ell(B)`$. By the displayed formula for $`P`$, $`P_0`$ pairs each elementary matrix with the one obtained by exchanging both indices with their symplectic partners. Thus $`P_0`$ is nonsingular, $`P_0(J,A)=\ell(A)`$ and $`\ell(J)=1`$. In particular $`J`$ is in the radical of $`P`$. In the target the plane spanned by $`(J,0)`$ and $`(0,1)`$ is orthogonal to $`(\ker\ell,0)`$. Its generators pair to one and have quadratic values $`m(m+1)/2=1\bmod2`$ and $`\gamma`$, respectively. Its sum is $`2(-1)^\gamma`$.
-
-It remains to compute the sign on $`\ker\ell`$. The elementary pairs between two distinct exchange blocks break into orthogonal planes with zero quadratic values on their paired basis vectors, contributing positive factors. On the $`m`$ coordinates within the exchange blocks we restrict to even weight $`j`$. The quadratic value is $`j+\binom j2\equiv j/2\pmod2`$. The sum over this part is $`\Re(1+\mathrm i)^m`$ with sign $`(-1)^s`$ since $`m=4s+1`$.
-
-Multiplying signs forces $`\gamma=0`$. As $`g`$ is odd this means $`g\equiv a+b\pmod4`$, proving the norm condition for the last basis vector. Replacing it by any other lift adds twice a lattice vector. Its norm squared changes by a multiple of eight since its inner products are even and the lattice is even. Expanding the determinant along the last row and column gives $`\det G\equiv2\pmod4`$.
-
-## Projected point coordinates
-
-If $`y_i=y_j`$ for distinct indices, the word supported on $`i,j`$ is in $`W_0`$ and has $`T=0`$. The quadratic identity with $`\gamma=0`$ would give it quadratic value zero, whereas its weight is two. So the projected points are all distinct.
-
-Since $`U_0=\ker\Psi`$, the coordinate rows of $`Y`$ have even weight, their pairwise products sum to zero, and $`T`$ applied to any coordinate row is zero. Thus all their products of degrees one through three sum to zero over the points. Also $`z\in W_0`$ because $`z`$ is orthogonal to $`\ker\Psi=U_0`$. The target polar form pairs $`(J,0)`$ with $`(A,u)`$ to give $`u`$. Therefore $`\Psi(z)=(J,0)`$ by nonsingularity, and $`\mathop{\mathrm{wt}}(z)\equiv2\pmod4`$.
-
-Let $`Y_i`$ now denote coordinate row $`i`$ and use coordinatewise multiplication. The word $`Y_iY_j`$ is in $`W_0`$. Its pairing with a word of image $`(A,u)`$ is $`A_{ij}`$. Let $`i^*,j^*`$ denote the partners of $`i,j`$ under $`J`$. The target vector representing this functional for $`i\ne j`$ is
+The row $`z`$ lies in $`W_0`$ since it is orthogonal to $`\ker\Psi=U_0`$. Its pairing with any $`w\in W_0`$ is the last entry of $`\Psi(w)`$. Therefore $`\Psi(z)=(J,0)`$ by nonsingularity. In particular
 
 ```math
-\Psi(Y_iY_j)=(S_{i^*j^*}+J_{ij}J,\ J_{ij}).
+T(z)=J,\qquad \mathop{\mathrm{wt}}(z)\equiv 2\pmod4.
 ```
 
-Indeed the first entry has contraction zero, and substitution in the polar form gives $`A_{ij}`$. Thus for any four coordinate indices,
+Indeed $`Q(J)=m+\binom m2=1\bmod2`$ by the elementary matrix formulas and $`m=4s+1`$. Also all products of one, two or three coordinate rows of $`Y`$ have even weight. This follows from $`U_0\subseteq W_0`$ and $`T(U_0)=0`$.
+
+## An evaluation matrix of corank one
+
+Take the integral matrix $`E`$ with columns indexed by the points and rows evaluating the constant one and all homogeneous quadratic monomials in the $`d`$ lattice coordinates, including the squares. It has $`1+B=N-1`$ rows. Modulo two they are
 
 ```math
-\sum_{\nu=1}^N y_{\nu,i}y_{\nu,j}y_{\nu,k}y_{\nu,l}
-= J_{ik}J_{jl}+J_{il}J_{jk}+J_{ij}J_{kl}
-\quad\text{in }\mathbb F_2.
+\mathbf1,\qquad Y_i,\qquad z,\qquad Y_iY_j\ (i\lt j),\qquad zY_i,
 ```
 
-Here $`y_{\nu,i}`$ is coordinate $`i`$ of column $`y_\nu`$. Repeated indices give zero by the lower moments. The formula for the image also shows that $`Y_iY_j`$ has weight divisible by four, since $`Q(S_{i^*j^*})=J_{ij}`$ and $`Q(J)=1`$.
+where $`Y_i`$ now denotes coordinate row $`i`$ and products are coordinatewise. All rows have even weight by the preceding paragraph and $`z\in W_0`$.
+
+We claim that these rows are independent over $`\mathbb F_2`$. Pair a relation with each $`Y_j`$. All groups except the last pair to zero by the vanishing moments. The last group gives the matrix $`T(z)=J`$, so the coefficients of $`zY_i`$ vanish. Now pair the remaining relation with arbitrary $`w\in W_0`$. The constant and the $`Y_i`$ pair to zero, while the pairings with $`z`$ and $`Y_iY_j`$ give exactly the independent coordinates of $`\Psi(w)`$. Surjectivity forces all their coefficients to vanish. The constant and $`Y_i`$ are independent by the lattice generation property.
+
+Consequently $`E`$ also has rank $`N-1`$ over the rationals, and its binary kernel is spanned by the all-ones column. A primitive integral vector $`c`$ spanning its rational kernel therefore has **every entry odd**. It satisfies
+
+```math
+\sum_i c_i=0,\qquad \sum_i c_i v_i v_i^{\mathsf T}=0,\qquad
+\sum_i c_i q_i=0 ,
+```
+
+the last equality following by taking a trace. This is a new choice of $`c`$. Its first moment need not vanish.
+
+## The integral relation contradicts the weight of the last row
+
+Put $`M=\sum_i c_i v_i`$ and $`R=\sum_i c_i q_i v_i`$. We first have $`GR\equiv0\pmod2`$. Indeed $`q_i`$ modulo two is a sum of a linear function of $`(y_i,z_i)`$ and a quadratic function of $`y_i`$ alone. This follows by expanding the integral half-norm, since the off-diagonal entries of the last row of $`G`$ are even. The first $`2m`$ coordinates of $`R`$ thus vanish modulo two, using oddness of the $`c_i`$, the vanishing moments through degree three and $`Yz^{\mathsf T}=0`$. The last coordinate is killed by $`G`$ modulo two.
+
+Label the translated origin by $`0`$. For fixed $`i`$ sum the identity $`(u_{ij}-a)(u_{ij}-b)=ab\,\delta_{ij}`$ with weights $`c_j`$, then subtract the equation at $`i=0`$. The terms involving $`\sum c_j`$, $`\sum c_j q_j`$ and $`\sum c_j v_jv_j^{\mathsf T}`$ vanish. The constant $`\sum c_j q_j^2`$ cancels. This leaves
+
+```math
+ab(c_i-c_0)=(a+b-2q_i)v_i^{\mathsf T}GM-2v_i^{\mathsf T}GR .
+```
+
+The left side is divisible by four, and so is the last term. Since $`a+b-2q_i`$ is odd, $`v_i^{\mathsf T}GM`$ is divisible by four for every $`i`$. The $`v_i`$ generate $`\mathbb Z^d`$, hence $`GM`$ is entrywise divisible by four. Divide the display by four and reduce modulo two. As $`ab/2`$ is odd,
+
+```math
+\frac{c_i-c_0}{2}\equiv
+v_i^{\mathsf T}\left(\frac{GM}{4}-\frac{GR}{2}\right)\pmod2 .
+```
+
+Thus the reduction of $`b'=(c-\mathbf1)/2`$ lies in the span of $`\mathbf1`$, the rows of $`Y`$ and $`z`$. All of them are orthogonal to $`z`$, including $`z`$ itself. On the other hand the last diagonal entry of the vanishing second moment gives
+
+```math
+0=\sum_i c_i(v_i)_d^2
+\equiv \mathop{\mathrm{wt}}(z)+2 b'\cdot z
+\equiv 2\pmod4 ,
+```
+
+since a square modulo four equals the parity of its base. This contradiction proves the theorem.
 
 ## Ratio calculation in dimensions 27, 35 and 43
 
@@ -124,4 +149,8 @@ A one-distance set has at most $`d+1`$ points. At size $`B+2>2d+3`$ the Larman�
 |X|\le (d+1)\frac{x-1}{x-d-1}\le \frac{48(d+1)}{48-d}\lt B
 ```
 
-in all three dimensions. This leaves $`\kappa=3`$. We can normalize its squared distances to $`4,6`$, so the restrictions proved above apply with $`a=2,b=3`$.
+in all three dimensions. This leaves $`\kappa=3`$. We can normalize its squared distances to $`4,6`$, contradicting the theorem with $`a=2,b=3`$.
+
+Thus the largest set with at most two distances has at most $`B+1`$ points in each of the three dimensions. Neither $`d`$ nor $`d-1`$ in these cases is an odd square minus three. By Yi's Corollary 1.5 at https://arxiv.org/abs/2611.05421 the isosceles maximum is the larger of the two-distance maximum and $`B+1`$. This gives the claimed values.
+
+For the lower bound explicitly, take the $`B`$ vectors $`e_i+e_j`$ for $`1\le i<j\le d+1`$ in the affine hyperplane of coordinate sum two and adjoin their centroid. Distances among the vectors take only two values, and the centroid is equidistant from all of them. We do not determine whether the two-distance maximum alone is $`B`$ or $`B+1`$.
