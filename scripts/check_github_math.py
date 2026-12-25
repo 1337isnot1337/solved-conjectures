@@ -13,7 +13,7 @@ import sys
 import time
 
 from build_site import ROOT, nodes, read_markdown
-from check_lean_docs import change_base
+from check_lean_docs import MARKDOWN, change_base
 
 
 RENDERER = re.compile(r'<math-renderer\b[^>]*\bjs-(inline|display)-math\b[^>]*>(.*?)</math-renderer>', re.S)
@@ -135,6 +135,158 @@ def check_document(source):
     return None
 
 
+# Explanations for formulas that GitHub drops or shows as code.
+ESCAPED_DOLLAR = "\ue000"
+CODE_OR_ESCAPE = re.compile(r"(?<!`)(`+)(?!`)(?:(?!(?<!`)\1(?!`)).)*?(?<!`)\1(?!`)|\\\\|\\\$", re.DOTALL)
+SPANS = {"link_close": "link", "em_close": "italic span"}
+REPEATED_OPENING_MSG = ("the page's opening is repeated here. JavaScript's replace() turns $` in a replacement "
+                        "string into the text before the match, so pass a function instead")
+
+
+def repeated_opening(source):
+    """Yield (line, message) when JavaScript replace() pasted the page's opening mid-document."""
+    title = source.split("\n", 1)[0]
+    if not title.startswith("# "):
+        return
+    opening = re.match(r"# [^\n]+\n+[^\n]+", source)
+    pos = len(title) + 1
+    while True:
+        again = source.find(title + "\n", pos)
+        if again < 0:
+            return
+        pos = again + 1
+        if again > 0 and source[again - 1] == "#":
+            continue
+        if opening and again >= opening.end() and source.startswith(opening.group(0), again):
+            yield source.count("\n", 0, again) + 1, REPEATED_OPENING_MSG
+            return
+        if source[again - 1] != "\n" and source[len(title):again].strip() and source.startswith(source[:again], again):
+            yield source.count("\n", 0, again) + 1, REPEATED_OPENING_MSG
+            return
+
+
+def _mask_escaped_dollars(text):
+    return CODE_OR_ESCAPE.sub(lambda m: ESCAPED_DOLLAR if m.group(0) == r"\$" else m.group(0), text)
+
+
+def _scan_inline(content):
+    """Return (has_inline_math, causes) by pairing inline math spans left-to-right."""
+    parsed = MARKDOWN.parseInline(_mask_escaped_dollars(content), {})
+    children = parsed[0].children or [] if parsed else []
+    has_inline = False
+    causes = []
+    i, pos = 0, 0
+    while i < len(children):
+        tok = children[i]
+        if tok.type != "text":
+            i += 1
+            pos = 0
+            continue
+        text = tok.content
+        dollar = text.find("$", pos)
+        if dollar < 0:
+            i += 1
+            pos = 0
+            continue
+        if dollar + 1 < len(text) and text[dollar + 1] == "$":
+            pos = dollar + 2
+            while pos < len(text) and text[pos] == "$":
+                pos += 1
+            continue
+        # Dollar-backtick inline math: $`...`$
+        if (dollar == len(text) - 1
+                and i + 2 < len(children)
+                and children[i + 1].type == "code_inline"
+                and children[i + 2].type == "text"
+                and children[i + 2].content.startswith("$")):
+            formula = children[i + 1].content.replace(ESCAPED_DOLLAR, "$")
+            has_inline = True
+            i, pos = i + 2, 1
+            if pos == len(children[i].content) and i + 1 < len(children) and children[i + 1].type in SPANS:
+                span = SPANS[children[i + 1].type]
+                causes.append(f"GitHub drops the formula {formula} because it ends the {span}. "
+                              f"Put the formula outside the {span}, or put text or punctuation after it")
+            continue
+        # Plain single-dollar inline math: $...$
+        prev_ch = text[dollar - 1] if dollar > 0 else ""
+        if prev_ch and (prev_ch.isalnum() or prev_ch in "_$\\"):
+            pos = dollar + 1
+            continue
+        if dollar + 1 < len(text):
+            if text[dollar + 1].isspace():
+                pos = dollar + 1
+                continue
+        elif i + 1 >= len(children) or children[i + 1].type != "em_open":
+            i += 1
+            pos = 0
+            continue
+        j, jpos = i, dollar + 1
+        parts, saw_em, closed = [], False, False
+        while j < len(children):
+            t = children[j]
+            if t.type == "text":
+                ttext = t.content
+                end = ttext.find("$", jpos)
+                if end >= 0:
+                    before = ttext[end - 1] if end > jpos else (parts[-1][-1] if parts and parts[-1] else "")
+                    after = ttext[end + 1] if end + 1 < len(ttext) else ""
+                    if (before and not before.isspace() and before != "$"
+                            and not (after and (after.isalnum() or after in "_$"))):
+                        parts.append(ttext[jpos:end])
+                        closed = True
+                        i, pos = j, end + 1
+                    break
+                parts.append(ttext[jpos:])
+                j += 1
+                jpos = 0
+            elif t.type in ("em_open", "em_close"):
+                saw_em = True
+                parts.append(t.markup or "_")
+                j += 1
+                jpos = 0
+            elif t.type in ("softbreak", "hardbreak"):
+                parts.append(" ")
+                j += 1
+                jpos = 0
+            else:
+                break
+        if not closed:
+            pos = dollar + 1
+            continue
+        formula = "".join(parts).replace(ESCAPED_DOLLAR, "$")
+        has_inline = True
+        if saw_em:
+            causes.append(f"Markdown reads _ or * in the formula {formula} as italics. Write it as $`...`$")
+        if pos == len(children[i].content) and i + 1 < len(children) and children[i + 1].type in SPANS:
+            span = SPANS[children[i + 1].type]
+            causes.append(f"GitHub drops the formula {formula} because it ends the {span}. "
+                          f"Put the formula outside the {span}, or put text or punctuation after it")
+    return has_inline, causes
+
+
+def dropped_formulas(source):
+    """Yield (line, message) for math that GitHub shows as code or runs into later text."""
+    yield from repeated_opening(source)
+    lists, displays, mixed = [], [], set()
+    for token in MARKDOWN.parse(source):
+        if token.type in {"bullet_list_open", "ordered_list_open"}:
+            lists.append(token.map[0])
+        elif token.type in {"bullet_list_close", "ordered_list_close"}:
+            lists.pop()
+        elif token.type == "fence" and token.info.strip().lower() == "math" and lists:
+            displays.append((lists[0], token.map[0] + 1))
+        elif token.type == "inline":
+            has_inline, causes = _scan_inline(token.content)
+            if lists and has_inline:
+                mixed.add(lists[0])
+            for cause in causes:
+                yield token.map[0] + 1, cause
+    for start, line in displays:
+        if start in mixed:
+            yield line, ("GitHub shows this math fence as code because its list also has inline math. "
+                         r"Write it as $`\displaystyle ...`$ or move it out of the list")
+
+
 # GitHub's renderer can change, so a pass counts for a week.
 PASS_LIFETIME = 7 * 24 * 3600
 
@@ -205,6 +357,8 @@ def main():
         if error:
             failures += 1
             print(f'{name}: {error}', file=sys.stderr)
+            for line, cause in dropped_formulas(source):
+                print(f'{name}:{line}: {cause}', file=sys.stderr)
         elif passes:
             passes.record(source)
     print(f'Checked GitHub math rendering for {len(paths)} Markdown files.')
