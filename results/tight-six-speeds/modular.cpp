@@ -19,13 +19,14 @@ template<int count>
 struct Sieve {
     int p, n, words;
     bool emit;
-    std::vector<Bits> witnessed, later;
+    std::vector<Bits> witnessed, compatible;
     std::vector<std::vector<int>> ratio;
     std::set<std::array<int,count>> baseline;
     std::array<int,count> prefix{1};
+    std::vector<std::array<int,count>> found;
 
     Sieve(int prime, int denominator, bool list) : p(prime), n(p/2), words(n/64+1), emit(list),
-        witnessed(n+1), later(n+1), ratio(n+1,std::vector<int>(n+1)) {
+        witnessed(n+1), compatible(n+1), ratio(n+1,std::vector<int>(n+1)) {
         if (p<53 || words>blocks) throw std::runtime_error("unsupported modulus");
         for (int i=2; i*i<=p; ++i)
             if (p%i==0) throw std::runtime_error("modulus is composite");
@@ -51,50 +52,64 @@ struct Sieve {
         return std::min(x,p-x);
     }
 
-    bool visit(int size, const Bits& eligible, const Bits& times) {
-        int start=prefix[size-1]/64;
+    // Collect every pairwise compatible completion of the prefix by eligible
+    // speeds that leaves no witness. For each remaining time such a completion
+    // contains a speed that is not witnessed then, so take the time with the
+    // fewest of those speeds and branch only on them. Dropping each one from
+    // later branches finds every set once.
+    void visit(int size, Bits eligible, const Bits& times) {
         if (size==count-1) {
-            Bits survivors=eligible;
             for (int w=0; w<words; ++w) {
                 Word ts=times[w];
                 while (ts) {
                     int t=64*w+std::countr_zero(ts);
                     ts &= ts-1;
                     Word live=0;
-                    for (int h=start; h<words; ++h)
-                        live |= (survivors[h] &= ~witnessed[t][h]);
-                    if (!live) return true;
+                    for (int h=0; h<words; ++h)
+                        live |= (eligible[h] &= ~witnessed[t][h]);
+                    if (!live) return;
                 }
             }
-            for (int w=start; w<words; ++w) {
-                Word left=survivors[w];
+            for (int w=0; w<words; ++w) {
+                Word left=eligible[w];
                 while (left) {
                     prefix[count-1]=64*w+std::countr_zero(left);
                     left &= left-1;
-                    if (emit) {
-                        for (int speed : prefix) std::cout << speed << ' ';
-                        std::cout << '\n';
-                    } else if (!baseline.contains(prefix)) return false;
+                    found.push_back(prefix);
+                    std::sort(found.back().begin(),found.back().end());
                 }
             }
-            return true;
+            return;
         }
-        for (int w=start; w<words; ++w) {
-            Word left=eligible[w];
-            while (left) {
-                int a=64*w+std::countr_zero(left);
-                left &= left-1;
-                Bits next{}, common{};
-                Word live=0;
-                for (int h=w; h<words; ++h)
-                    live |= (next[h]=eligible[h]&later[a][h]);
-                if (!live) continue;
-                for (int h=0; h<words; ++h) common[h]=times[h]&witnessed[a][h];
-                prefix[size]=a;
-                if (!visit(size+1,next,common)) return false;
+        Bits branch=eligible;
+        int fewest=n+1;
+        for (int w=0; w<words; ++w) {
+            Word ts=times[w];
+            while (ts) {
+                int t=64*w+std::countr_zero(ts), blockers=0;
+                ts &= ts-1;
+                for (int h=0; h<words; ++h) blockers+=std::popcount(eligible[h]&~witnessed[t][h]);
+                if (blockers>=fewest) continue;
+                fewest=blockers;
+                for (int h=0; h<words; ++h) branch[h]=eligible[h]&~witnessed[t][h];
             }
         }
-        return true;
+        for (int w=0; w<words; ++w) {
+            while (branch[w]) {
+                int a=64*w+std::countr_zero(branch[w]);
+                branch[w] &= branch[w]-1;
+                eligible[w] &= ~(Word(1)<<(a%64));
+                Bits next{}, common{};
+                Word live=0;
+                for (int h=0; h<words; ++h) {
+                    live |= (next[h]=eligible[h]&compatible[a][h]);
+                    common[h]=times[h]&witnessed[a][h];
+                }
+                if (!live) continue;
+                prefix[size]=a;
+                visit(size+1,next,common);
+            }
+        }
     }
 
     bool check() {
@@ -109,13 +124,21 @@ struct Sieve {
                 }
             if (options.size()<count-2) continue;
             for (int a:options) {
-                later[a].fill(0);
+                compatible[a].fill(0);
                 for (int e:options)
-                    if (e>a && ratio[a][e]>=b) later[a][e/64] |= Word(1)<<(e%64);
+                    if (ratio[a][e]>=b) compatible[a][e/64] |= Word(1)<<(e%64);
             }
             for (int w=0; w<words; ++w) times[w]=witnessed[1][w]&witnessed[b][w];
             prefix[1]=b;
-            if (!visit(2,eligible,times)) return false;
+            found.clear();
+            visit(2,eligible,times);
+            std::sort(found.begin(),found.end());
+            for (const auto& speeds:found) {
+                if (emit) {
+                    for (int speed : speeds) std::cout << speed << ' ';
+                    std::cout << '\n';
+                } else if (!baseline.contains(speeds)) return false;
+            }
         }
         return true;
     }
