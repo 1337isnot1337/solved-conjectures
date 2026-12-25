@@ -881,12 +881,15 @@ def escape(value: object) -> str:
 
 
 def nodes(value):
-    if isinstance(value, dict):
-        yield value
-        yield from nodes(value.get("c", []))
-    elif isinstance(value, list):
-        for item in value:
-            yield from nodes(item)
+    """Yield every AST node in document order. A caller may edit the node it holds."""
+    stack = [value]
+    while stack:
+        value = stack.pop()
+        if isinstance(value, dict):
+            yield value
+            value = value.get("c")
+        if isinstance(value, list):
+            stack.extend(item for item in reversed(value) if isinstance(item, (dict, list)))
 
 
 def plain(value, *, skip_links=False) -> str:
@@ -936,24 +939,47 @@ def git(*args: str) -> str:
 
 
 def source_dates(sources):
-    """Batch the unambiguous cases of git log -1 --format=%cI -- PATH.
+    """Match git log -1 --format=%cI -- PATH for every source in one pass.
 
-    A path unchanged from a merge's first parent follows that parent. When
-    the merge changes the path, Git may instead follow another parent. Leave
-    those cases (and any missing or quoted names) for the per-file query.
+    Like Git, follow each path back from HEAD until a commit changes it. A
+    merge that keeps the version of a parent is followed to the first such
+    parent. Any other merge changed the path itself. Untracked and unusually
+    named files are left out for the per-file query.
     """
-    history = git("-c", "core.quotePath=true", "log", "--first-parent",
-                  "--diff-merges=first-parent", "--name-only", "--no-renames",
-                  "--format=%x00%cI%x20%P", "HEAD", "--")
-    dates = {}
-    date = ""
-    for line in history.split("\n"):
-        if line.startswith("\0"):
-            date, _, parents = line[1:].partition(" ")
-            if " " in parents:
-                date = ""
+    commits = [line.split(" ") for line in
+               git("log", "--topo-order", "--format=%H %P %cI", "HEAD", "--").splitlines()]
+    pairs = [(commit, parent) for commit, *parents, _ in commits for parent in parents]
+    history = subprocess.run(
+        ["git", "-C", str(ROOT), "-c", "core.quotePath=true", "diff-tree", "--stdin", "--always",
+         "--root", "-r", "--name-only", "--no-renames"],
+        input="".join(f"{commit} {parent}".strip() + "\n" for commit, parent in pairs), capture_output=True, text=True)
+    changes, names = [], None
+    headers = {commit for commit, *_ in commits}
+    for line in history.stdout.splitlines():
+        if line in headers:
+            names = set()
+            changes.append(names)
         elif line in sources:
-            dates.setdefault(line, date)
+            names.add(line)
+    if history.returncode or not changes or len(changes) != len(pairs):
+        return {}
+    changed = dict(zip(pairs, changes))
+    dates = {}
+    waiting = {commits[0][0]: set(sources)}
+    for commit, *parents, date in commits:
+        paths = waiting.pop(commit, None)
+        for parent in parents:
+            if not paths:
+                break
+            differ = paths & changed[commit, parent]
+            paths -= differ
+            if parent in waiting:
+                waiting[parent] |= paths
+            else:
+                waiting[parent] = paths
+            paths = differ
+        if paths:
+            dates.update(dict.fromkeys(paths, date))
     return dates
 
 
