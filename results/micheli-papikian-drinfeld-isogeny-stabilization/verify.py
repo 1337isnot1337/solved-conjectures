@@ -477,13 +477,10 @@ def run_part1():
     p_poly = [2, 1, 0, 0, 1]  # T^4 + T + 2
     t = next(x for x in range(F.size) if sum(0 for _ in ()) == 0 and
              eval_poly_at_drinfeld_q(p_poly, [x], 1, F) == [])
-    # Find supersingular modules phi_T = t + g1*tau + tau^2
-    # Remember g1 = x0^(-1/(q+1))? Even easier: scan g1 in F_{3^8} is only 6561 elements!
-    # Actually phi_T = t + g1*tau + tau^2 is supersingular iff H_p(1/g1^(q+1)) = 0,
-    # and we only need representatives: test g1 in a subset or all 6561 (takes ~0.5s).
+    # Find supersingular modules phi_T = t + g1*tau + tau^2 by testing all 6561 values g1 in F_{3^8}.
     ss = []
-    # Note: c * (t + g1 tau + tau^2) * c^-1 scales g1 by c^(1-q) = c^(-2) for c in F_9^* (size 8),
-    # so g1^4 determines the class! We can test g1 = 0 plus powers of gen with index mod 2 (still fast).
+    # c * (t + g1 tau + tau^2) * c^-1 scales g1 by c^(1-q) = c^(-2) for c in F_9^*, so g1^4
+    # determines the class. dedup_iso_classes_q keeps one module from each class.
     for g1 in range(F.size):
         phi_T = [t, g1, 1]
         if is_ss_monic_q(phi_T, p_poly, 2, 4, 1, F):
@@ -826,9 +823,9 @@ class CyclicDivAlg:
         r = self.r
         Q = self.Q
         # Column j is x * pi^j expressed in right-F'-basis {1, pi, ..., pi^(r-1)}:
-        # x * pi^j = sum_i x[i] pi^(i+j) = sum_i pi^(i+j) sigma^{-(i+j)}(x[i])
-        # Wait: pi * c = sigma(c) * pi => c * pi^m = pi^m * sigma^{-m}(c).
-        # Let's build the r x r matrix M over K(T):
+        # x * pi^j = sum_i x[i] pi^(i+j) = sum_i pi^(i+j) sigma^{-(i+j)}(x[i]),
+        # because pi * c = sigma(c) * pi gives c * pi^m = pi^m * sigma^{-m}(c).
+        # Build the r x r matrix M over K(T):
         M = [[Q.ZERO] * r for _ in range(r)]
         for j in range(r):
             for i in range(r):
@@ -1137,39 +1134,23 @@ def build_right_order_from_ideal(I_basis, D):
     Given an A-basis of a left O_0-ideal I with T*O_0 subset I subset O_0
     and [O_0 : I] = p^r, compute an A-basis of its right order
         O_R(I) = {x in D : I * x subset I}.
-    Note: T * O_0 subset O_R(I) subset T^(-1) * O_0!
-    Wait: even simpler, T * O_R(I) subset O_0 (since T * I_basis subset T * O_0,
-    and I * x subset I subset O_0 => T * O_0 * x subset I * x subset O_0 => T * x in O_0)!
-    So O_R(I) = {T^(-1) * y : y in O_0, I * y subset T * I}!
-    Notice T^2 * O_0 subset T * I subset T * O_0 subset O_0, so we just solve
-    linear equations over F_p for y in O_0 / T^2 * O_0 such that I * y subset T * I!
+    Here T * O_0 subset O_R(I) subset T^(-1) * O_0 (proved below), so T * O_R(I) subset O_0 and
+        O_R(I) = {T^(-1) * y : y in O_0, I * y subset T * I}.
+    Since T^2 * O_0 subset T * I subset T * O_0 subset O_0, it is enough to solve
+    linear equations over F_p for y in O_0 / T^2 * O_0 such that I * y subset T * I.
     """
     r = D.r
     p = D.p
     K = D.K
     Q = D.Q
     m = r * r
-    # Express every element of D as coords in I_basis!
-    # Wait: even simpler! I * y subset T * I  iff  (T^(-1) * u) * y in I  for all u in I_basis?
-    # Let M_I be the m x m matrix whose columns are I_basis in O0_basis coordinates (entries in F_p[T]).
-    # Actually, we ALREADY know how to invert m x m matrices over F_p(T)!
-    # Write each u_i in O0-coords, invert M_I over F_p(T) to test membership in I:
-    # z in I  iff  (M_I^-1 * coords(z)) has all entries in F_p[T] (denominator == 1)!
-    # And x in O_R(I)  iff  for every u_i in I_basis, u_i * x in I!
-    # Since T * O_0 subset I subset O_0, we have T * O_0 subset O_R(I) subset T^(-1) * O_0,
-    # so y = T * x satisfies T^2 * O_0 subset y in O_0!
-    # Even simpler: T * O_0 subset O_R(I) (since I * T * O_0 = T * I * O_0 ... wait: I is a LEFT O_0-ideal, NOT right!).
-    # Careful! T * O_0 is NOT necessarily in O_R(I), wait:
-    # If x in T * O_0, write x = T * z (z in O_0). Then I * x = T * I * z subset T * O_0 * O_0 = T * O_0 subset I!!
-    # YES!! T * O_0 subset O_R(I) subset T^(-1) * O_0!!
-    # Proof:
-    # 1. I * (T * O_0) = T * (I * O_0) subset T * O_0 subset I  =>  T * O_0 subset O_R(I)!
-    # 2. If x in O_R(I), then (T * O_0) * x subset I * x subset I subset O_0  =>  T * x in O_0  =>  x in T^(-1) * O_0!
-    # So letting L = T * O_R(I), we have T^2 * O_0 subset L subset O_0, with [O_0 : L] = p^(r^2)!
-    # Condition for y in O_0 to lie in L (= T * O_R(I)):
-    #   I * y subset T * I!
-    # Since I subset O_0, for y in T^2 * O_0 we have I * y subset T^2 * O_0 subset T * I automatically!
-    # So L / T^2 * O_0 is a subspace of O_0 / T^2 * O_0 (dim 2*m over F_p)!
+    # Proof that T * O_0 subset O_R(I) subset T^(-1) * O_0:
+    # 1. I * (T * O_0) = T * (I * O_0) subset T * O_0 subset I, so T * O_0 subset O_R(I).
+    # 2. If x in O_R(I), then (T * O_0) * x subset I * x subset I subset O_0, so x in T^(-1) * O_0.
+    # Hence L = T * O_R(I) satisfies T^2 * O_0 subset L subset O_0, with [O_0 : L] = p^(r^2).
+    # An element y of O_0 lies in L iff I * y subset T * I. Every y in T^2 * O_0 does, because
+    # I * y subset T^2 * O_0 subset T * I. So L / T^2 * O_0 is a subspace of O_0 / T^2 * O_0,
+    # which has dimension 2*m over F_p.
 
     O0_basis = []
     for b in range(r):
@@ -1198,8 +1179,8 @@ def build_right_order_from_ideal(I_basis, D):
         return coords
 
     # Build membership test for T * I inside O_0 mod T^2 * O_0:
-    # T * I / T^2 * O_0 is spanned over F_p by {T * u mod T^2 : u in I_basis} (dim m - r inside O_0 / T^2 O_0)!
-    # Wait: T * I has index p^(m + r) in O_0, so dim_{F_p}(T * I / T^2 O_0) = 2*m - (m + r) = m - r!
+    # T * I / T^2 * O_0 is spanned over F_p by {T * u mod T^2 : u in I_basis}. T * I has index
+    # p^(m + r) in O_0, so this space has dimension 2*m - (m + r) = m - r.
     # Find a basis of linear functionals (orthogonal complement) on O_0 / T^2 O_0 vanishing on T * I!
     def to_mod_T2_vec(x):
         vec = []
@@ -1285,13 +1266,10 @@ def build_right_order_from_ideal(I_basis, D):
             null_combos.append(combo)
     assert len(null_combos) == m, f"Expected dim m={m} for L/T^2 O_0, got {len(null_combos)}"
 
-    # Convert null_combos to lifts in L subset O_0, then extract an A-basis of L
-    # (note L contains T^2 * O_0, and L / T^2 O_0 has dim m, wait: L is an A-lattice of rank m!)
-    # Careful! An F_p-basis of L / T^2 O_0 is NOT automatically an A-basis of L!
-    # How to get an A-basis of L from L / T^2 O_0?
-    # Build the A-submodule generated by lifts + T^2 * O_0 using our ultrametric SMB reducer?
-    # Wait: even cleaner! Compute the F_p[T]-Hermite normal form (column reduction over F_p[T])
-    # of the 2*m generating vectors (m lifts + m vectors T^2 * O0_basis) in O0_basis coordinates!
+    # Convert null_combos to lifts in L subset O_0, then extract an A-basis of L.
+    # L is an A-lattice of rank m, but an F_p-basis of L / T^2 O_0 need not be an A-basis of L.
+    # So compute the Hermite normal form over F_p[T] of the 2*m generating vectors
+    # (m lifts + m vectors T^2 * O0_basis) in O0_basis coordinates.
     L_gens = []
     for combo in null_combos:
         y = D.zero()
