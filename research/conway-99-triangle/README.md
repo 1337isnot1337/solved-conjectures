@@ -2,6 +2,8 @@
 
 [Tracking issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources and scope](SOURCES.md) · [Integer verifier](check_prisms.py)
 
+[Minimum size of a subgraph with nine prism partners per triangle](PRISM-CORE.md) gives a separate necessary condition on selected triangles.
+
 **Partial result, 11 December 2026.** This is a reconstruction theorem for a putative strongly regular graph with parameters $`(99,14,1,2)`$. Existence remains open. The finite support test is computer-assisted. This note has no independent review or Lean verification.
 
 Fix a triangle $`T`$. Its three vertices have disjoint sets of twelve neighbors off the triangle, called fibers. Their union $`U`$ induces a cubic graph. Each vertex has one neighbor in each fiber, including its own. The other 60 vertices form the exterior $`W`$. Each sees two points of each fiber, and each point of $`U`$ sees ten exterior vertices. These assertions follow by counting common neighbors with the vertices of $`T`$. Write $`E`$ for the adjacency matrix on $`W`$ and $`B`$ for the incidence matrix with rows in $`W`$ and columns in $`U`$.
