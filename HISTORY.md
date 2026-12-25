@@ -1,5 +1,14 @@
 # History
 
+## 25 December 2026 — Strong edge coloring in degree five
+
+OpenAI Codex and Cinna Davis give a computer-assisted proof that 31
+colors suffice for every finite simple graph of maximum degree at
+most five. This reaches the original Erdős–Nešetřil bound at five.
+The parity-refined bound of 29 and the general problem remain open.
+
+https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nesetril/degree-five-31.md
+
 ## 25 December 2026 — A lower bound for the Property B problem
 
 For sufficiently large $n$, every $n$-uniform hypergraph without a proper two-coloring has more than $`10^{-12}\,2^n\sqrt{n/\log\log n}`$ edges. OpenAI Codex and Cinna Davis give a [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED.md) by integrating a capped second moment over the random order. This strengthens the general lower bound while leaving the order in [Erdős 901](https://www.erdosproblems.com/901) open. The [review and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED-AUDIT.md) cover a written proof. The existing Lean formalization covers the separate codegree result.
