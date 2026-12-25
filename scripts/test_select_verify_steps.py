@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Select the steps this pull request can affect
+      - name: Select this shard's steps
         id: scope
         run: python3 scripts/select_verify_steps.py
 """
@@ -83,27 +83,27 @@ class SelectorTests(unittest.TestCase):
         self.assertEqual(steps["v003"].roots, {"results/beta/"})
         self.assertEqual(steps["v004"].roots, {"results/gamma/"})
         self.assertIn("scripts/shared_check.py", steps["v007"].files)
-        self.assertEqual(steps["v008"].always, "names no repository path")
+        self.assertEqual(steps["v008"].always, "")
 
     def test_a_package_change_runs_its_steps_and_what_they_rely_on(self):
         # beta's verifier imports a local module that uses the pinned module.
         keys, reason = self.run_keys(["results/beta/helper.py"])
-        self.assertEqual((keys, reason), (["v001", "v003", "v008"], ""))
+        self.assertEqual((keys, reason), (["v001", "v003"], ""))
         # alpha's verifier reads one file in beta.
         keys, reason = self.run_keys(["results/beta/data.json"])
-        self.assertEqual((keys, reason), (["v001", "v002", "v003", "v008"], ""))
+        self.assertEqual((keys, reason), (["v001", "v002", "v003"], ""))
 
     def test_code_a_step_never_runs_adds_no_requirement(self):
         keys, _ = self.run_keys(["results/gamma/verify.py"])
-        self.assertEqual(keys, ["v001", "v004", "v008"])
+        self.assertEqual(keys, ["v004"])
 
     def test_a_shared_temporary_path_pulls_in_its_writer(self):
         keys, _ = self.run_keys(["results/epsilon/read.py"])
-        self.assertEqual(keys, ["v001", "v005", "v006", "v008"])
+        self.assertEqual(keys, ["v005", "v006"])
 
     def test_unrelated_changes_skip_every_attributed_step(self):
         keys, reason = self.run_keys(["results/omega/README.md"])
-        self.assertEqual((keys, reason), (["v001", "v008"], ""))
+        self.assertEqual((keys, reason), ([], ""))
 
     def test_full_runs(self):
         cases = {
@@ -124,13 +124,13 @@ class SelectorTests(unittest.TestCase):
         environment = self.base.replace("    runs-on:", "    env:\n      X: 1\n    runs-on:")
         self.assertIn("outside its triggers", self.run_keys([], environment)[1])
         triggers = self.base.replace("'results/**'", "'results/**', 'docs/**'")
-        self.assertEqual(self.run_keys(["results/gamma/verify.py"], triggers), (["v001", "v004", "v008"], ""))
+        self.assertEqual(self.run_keys(["results/gamma/verify.py"], triggers), (["v004"], ""))
 
     def test_inserted_steps(self):
         new = step("v009", "Check theta", "python3 results/theta/verify.py results/zeta/input.txt")
         head = self.base.replace(STEPS[4], new + STEPS[4])
         keys, reason = self.run_keys(["results/theta/verify.py"], head)
-        self.assertEqual((keys, reason), (["v001", "v007", "v008", "v009"], ""))
+        self.assertEqual((keys, reason), (["v007", "v009"], ""))
         for body in ("python3 -m pip install sympy", "echo X=1 >> \"$GITHUB_ENV\"",
                      "python3 results/theta/v.py \"$RUNNER_TEMP/delta.txt\""):
             head = self.base.replace(STEPS[4], step("v009", "Check theta", body) + STEPS[4])
@@ -144,6 +144,65 @@ class SelectorTests(unittest.TestCase):
         _, blocks = selector.split_workflow(head)
         steps = {s.key: s for s in selector.analyse(blocks, self.repo)}
         self.assertEqual(steps["v002"].always, "installs mystery")
+
+    def test_only_a_plain_install_of_known_packages_waits_to_be_needed(self):
+        for body in ("echo ready", "pip install numpy && echo ready", "pip install numpy\necho ready",
+                     "pip install $(cat list.txt)", "sudo apt-get update -qq"):
+            head = self.base + step("v009", "Prepare", body)
+            _, blocks = selector.split_workflow(head)
+            self.assertTrue(selector.analyse(blocks, self.repo)[-1].always, body)
+
+    def shards(self, workflow, count, changed=None):
+        """Return the keys each shard is assigned and the keys it executes."""
+        if changed is None:
+            steps = selector.analyse(selector.split_workflow(workflow)[1], self.repo)
+            run = set(range(len(steps)))
+        else:
+            _, run, steps, _ = selector.select(workflow, workflow, changed, self.repo)
+        assigned, executes = selector.assign(steps, run, count)
+        self.assertEqual(sorted(i for part in assigned for i in part), sorted(run))
+        return [[[steps[i].key for i in sorted(part) if steps[i].key] for part in parts]
+                for parts in (assigned, executes)]
+
+    def test_shards_partition_the_steps_and_repeat_only_what_they_rely_on(self):
+        everything = [f"v{n:03d}" for n in range(1, 9)]
+        for count in range(1, 12):
+            assigned, executes = self.shards(self.base, count)
+            self.assertEqual(sorted(k for part in assigned for k in part), everything, count)
+            for own, run in zip(assigned, executes):
+                self.assertLessEqual(set(own), set(run))
+                # beta imports NumPy, and epsilon reads what delta wrote.
+                for needed, user in (("v001", "v003"), ("v005", "v006")):
+                    if user in run:
+                        self.assertLess(run.index(needed), run.index(user))
+                self.assertLessEqual(set(run) - set(own), {"v001", "v005"})
+        self.assertEqual(self.shards(self.base, 1)[1], [everything])
+
+    def test_a_new_step_joins_exactly_one_shard(self):
+        head = self.base + step("v009", "Check theta", "python3 results/theta/verify.py")
+        assigned, _ = self.shards(head, 3)
+        self.assertEqual(sum(part.count("v009") for part in assigned), 1)
+
+    def test_steps_of_one_package_and_steps_with_one_key_share_a_shard(self):
+        head = (self.base + step("v009", "Check gamma again", "python3 results/gamma/verify.py --again")
+                + step("v002", "Check iota", "python3 results/iota/verify.py"))
+        for count in (2, 5, 9):
+            assigned, _ = self.shards(head, count)
+            self.assertTrue(any({"v004", "v009"} <= set(part) for part in assigned))
+            self.assertTrue(any(part.count("v002") == 2 for part in assigned))
+
+    def test_unkeyed_steps_and_unknown_installs_run_in_every_shard(self):
+        head = self.base + step("v009", "Install it", "pip install mystery")
+        steps = selector.analyse(selector.split_workflow(head)[1], self.repo)
+        _, executes = selector.assign(steps, set(range(len(steps))), 4)
+        shared = {s.index for s in steps if s.key in (None, "v009")}
+        self.assertEqual(len(shared), 3)
+        self.assertTrue(all(shared <= part for part in executes))
+
+    def test_a_scoped_pull_request_is_sharded_too(self):
+        assigned, executes = self.shards(self.base, 4, ["results/beta/data.json"])
+        self.assertEqual(sorted(k for part in assigned for k in part), ["v001", "v002", "v003"])
+        self.assertEqual(sum(bool(part) for part in executes), 2)
 
     def test_missing_and_repeated_keys_only_warn(self):
         unkeyed = STEPS[2].replace("        if: ${{ !contains(steps.scope.outputs.skip, ',v003,') }}\n", "")
@@ -181,13 +240,17 @@ class WorkflowTests(unittest.TestCase):
                              "malformed scope condition; copy a neighbouring step's if: line:\n" + block[:300])
             self.assertLessEqual(len(found), 1, "more than one scope condition:\n" + block[:300])
 
-    def test_the_selector_runs_only_on_pull_requests_and_fails_open(self):
+    def test_every_shard_runs_and_a_failure_fails_the_workflow(self):
         text = (ROOT / selector.WORKFLOW).read_text(encoding="utf-8")
-        block = re.search(r"      - name: Select the steps this pull request can affect\n(?:        .*\n)+", text)
+        block = re.search(r"      - name: Select this shard's steps\n(?:        .*\n)+", text)
         self.assertIsNotNone(block)
         self.assertIn("        id: scope\n", block.group(0))
-        self.assertIn("        if: github.event_name == 'pull_request'\n", block.group(0))
-        self.assertIn("        continue-on-error: true\n", block.group(0))
+        self.assertNotIn("        if:", block.group(0))
+        self.assertIn("github.event_name == 'pull_request' && '--base=HEAD^1' || '--all'", block.group(0))
+        count = int(re.search(r'--shard "\$SHARD" (\d+)\n', block.group(0)).group(1))
+        self.assertIn("        shard: " + str(list(range(count))) + "\n", text)
+        self.assertIn("      fail-fast: false\n", text)
+        self.assertNotIn("continue-on-error", text)
 
 
 if __name__ == "__main__":
