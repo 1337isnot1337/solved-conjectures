@@ -15,6 +15,18 @@ suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
 2^n\sqrt{n/\log n}\ \ll\ m(n)\ \ll\ n^2 2^n.
 ```
 
+## A logarithmic gain in the lower bound
+
+The [random-order argument with pivotal vertices](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/LOG-GAIN.md) gives the following candidate bound for all sufficiently large $n$.
+
+```math
+ m(n)>2^n\frac{\sqrt n}{(\log n)^{19/40}}.
+```
+
+The proof compares two ways of exposing an edge and its neighbors after an initial round of adaptive queries. This would improve the power of the logarithm in the general lower bound. It leaves the order asked for in Erdős 901 open.
+
+## A necessary intersection condition
+
 **Partial result.** Fix $`0\lt\epsilon\lt1`$ and $`A\ge3`$. If a
 non-two-colorable family has at most $`n^{1-\epsilon}2^n`$ edges,
 even after deleting any $`2^n/16`$ or fewer edges the surviving
