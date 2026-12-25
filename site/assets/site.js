@@ -8,7 +8,7 @@
   const rows = [...document.querySelectorAll(".result-row")];
   const count = document.getElementById("results-count");
   const empty = document.getElementById("empty-state");
-  const clearButtons = [...document.querySelectorAll("#clear-filters, [data-clear-filters]")];
+  const clearButtons = [...document.querySelectorAll("#clear-filters")];
 
   // Fold accents so Erdős is also discoverable with an ordinary Latin keyboard.
   const normalize = value => String(value || "")

@@ -9,10 +9,7 @@ from itertools import combinations_with_replacement
 
 from verify_centroid import multiply, truncate
 from verify_centroid_edge import require, rooted_shapes
-from verify_long_subdivision import (
-    canonical_free, extend, factor, forest_data, largest_index,
-    order, signature, strip_stem,
-)
+from verify_long_subdivision import canonical_free, extend, factor, forest_data, largest_index, order, signature
 
 
 @cache

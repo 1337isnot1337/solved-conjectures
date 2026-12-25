@@ -5,7 +5,7 @@ from functools import cache
 from itertools import combinations, permutations
 
 from verify_balanced_paths import change_basis, clean
-from verify_centroid import multiply, quotient, truncate
+from verify_centroid import multiply, quotient
 from verify_centroid_edge import require
 from verify_long_subdivision import factor
 

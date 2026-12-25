@@ -10078,8 +10078,12 @@ elif (( $# > 0 )); then
     fi
   done
 fi
-for module in "${prebuilds[@]}"; do
-  lake build "$module"
+# Lake loads the package and checks every Mathlib trace on each call, so name
+# many modules per call. LEAN_NUM_THREADS=1 still runs one Lean process at a
+# time, and the first failed batch stops the run.
+batch=100
+for ((start = 0; start < ${#prebuilds[@]}; start += batch)); do
+  lake build "${prebuilds[@]:start:batch}"
 done
 if [[ "$prebuild_only" == true ]]; then
   echo 'Prebuild checkpoint complete; full verification is still required.'

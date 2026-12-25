@@ -13,7 +13,7 @@ Standard library only. Five variables, degree five, alpha = 2/3 (target tau = 3/
 
 from collections import Counter
 from fractions import Fraction as Q
-from itertools import permutations, product
+from itertools import permutations
 from math import factorial, prod
 
 N = 5

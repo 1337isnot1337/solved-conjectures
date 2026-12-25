@@ -4,7 +4,6 @@ Push exact integer verification of Bardakov-Kozlovskaya Conjecture 3.3(2) & sign
 small-c closed-form extraction / divisibility / sign-margin diagnostics).
 """
 
-import math
 import os
 import sys
 import time
@@ -47,11 +46,8 @@ def main():
     for n in range(4, 22, 2):
         coeffs = bk.compute_elementary_coeffs(n)
         val0 = coeffs[(n - 3, 0, 1)]
-        # Check relation to 2^n, 3^n, binom, etc.
-        # Note: at y=z=0, p_n(x,0,0)=x^n; what is [e_1^{n-3} e_3] p_n(x,y,z)?
-        # Remember: at c=1, e_1^{n-3} e_3 is the ONLY term containing x^{n-2} y z that isn't in c=0!
-        # Wait: c=0 is (e_1^2 - 4 e_2)^{n/2}! Its coeff of x^{n-2} y z is easy to compute!
-        # Let's check exact ratios and prime factors!
+        # Compare the coefficient of e_1^{n-3} e_3 with n^2 and 4^n. The c=0 part of p_n is
+        # (e_1^2 - 4 e_2)^{n/2}, and e_1^{n-3} e_3 is the only other term containing x^{n-2} y z.
         print(f"  n={n:2d}: c_{{n-3,0,1}} = {val0:15d},  -val/(n^2) = {-val0/(n*n):.4f},  -val/(4^n) = {-val0/(4**n):.6f}")
 
     # 3. Push even n = 62..84 (all even n!) and check nonvanishing + exact sign law (-1)^{b(c+1)+c}!

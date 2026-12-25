@@ -2,7 +2,7 @@
 
 from collections import Counter
 from itertools import permutations, product
-from math import gcd, isqrt, lcm, prod
+from math import isqrt, lcm, prod
 
 
 def primes(n):

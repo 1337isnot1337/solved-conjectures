@@ -1,5 +1,4 @@
 from redund import *
-from fractions import Fraction as F
 N = 96; d = 1/(N+1)
 def cfg(N, reph, add, rem=()):
     sp = {k: 0.0 for k in range(2, 2*N+1, 2)}

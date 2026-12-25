@@ -7,7 +7,7 @@ branch or one of the two exact branches for d = 0 and d = 1.
 """
 
 from itertools import combinations
-from z3 import And, If, Int, Ints, Not, Or, SolverFor, Sum, sat, unsat
+from z3 import And, If, Ints, Not, Or, SolverFor, Sum, sat, unsat
 
 i, m, offset = Ints("i m offset")
 j = i + 1

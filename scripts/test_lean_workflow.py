@@ -9,8 +9,10 @@ import tarfile
 import tempfile
 import textwrap
 import unittest
+from unittest.mock import patch
 
 from plan_accepted_lean import always_full
+import plan_lean_prebuild
 from plan_lean_prebuild import partition, plan
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -138,6 +140,23 @@ class LeanWorkflowTests(unittest.TestCase):
             names = {f.stem for f in (root / "ok/lean/.lake/build/lib/lean").glob("*.olean")}
             self.assertEqual(names, {str(i) for i in range(8)})
 
+    def test_a_failed_nightly_run_is_reported_once(self):
+        job = self.jobs["report"]
+        self.assertIn("needs: [plan, prebuild, lean]", job)
+        self.assertIn("!cancelled() && github.event_name == 'schedule' && needs.lean.result != 'success'", job)
+        script = textwrap.dedent(job.split("run: |\n", 1)[1])
+        with tempfile.TemporaryDirectory() as temp:
+            log = Path(temp) / "log"
+            fake = Path(temp) / "gh"
+            fake.write_text('#!/bin/bash\n[[ $2 == list ]] && printf %s "$OPEN" || printf "%s\\n" "$2 $3" >> "$LOG"\n')
+            fake.chmod(0o755)
+            for number, call in (("", "create --title"), ("12", "comment 12")):
+                log.write_text("")
+                subprocess.run(["bash", "-c", script], check=True, env={
+                    "PATH": f"{temp}:{os.environ['PATH']}", "OPEN": number, "LOG": str(log),
+                    "GITHUB_SHA": "abc", "RUN_URL": "https://example.test/run", "TITLE": "Failing"})
+                self.assertEqual(log.read_text().splitlines(), [call])
+
 
 class ImportGroupTests(unittest.TestCase):
     def test_shared_dependencies_and_stable_ties(self):
@@ -147,6 +166,19 @@ class ImportGroupTests(unittest.TestCase):
         expected = [["L", "Base", "R", "Extra"], ["X", "Y", "Z"]]
         self.assertEqual(partition(modules, graph, 2), expected)
         self.assertEqual(partition(modules, dict(reversed(list(graph.items()))), 2), expected)
+
+    def test_measured_seconds_move_components_but_never_drop_one(self):
+        modules = ["A", "B", "C", "D", "E"]
+        graph = {"A": set(), "B": {"A"}, "C": set(), "D": set(), "E": set()}
+        self.assertEqual(partition(modules, graph, 2), [["A", "B", "E"], ["C", "D"]])
+        slow = {"D": 1000, "Retired": 9000}
+        with patch.object(plan_lean_prebuild, "COMPONENT_SECONDS", slow):
+            groups = partition(modules, graph, 2)
+        self.assertEqual(groups, [["D"], ["A", "B", "C", "E"]])
+        with patch.object(plan_lean_prebuild, "COMPONENT_SECONDS", slow), \
+                patch.object(plan_lean_prebuild, "GROUP_MODULES", 3):
+            groups = partition(modules, graph, 2)
+        self.assertEqual(groups, [["D", "E"], ["A", "B", "C"]])
 
     def test_malformed_groups_fail_closed(self):
         for modules, graph, count in (

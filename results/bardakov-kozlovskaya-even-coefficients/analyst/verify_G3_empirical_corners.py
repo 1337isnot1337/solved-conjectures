@@ -5,7 +5,7 @@ geometry checks and truncated circle averages use floating point. They
 do not bound truncation or quadrature error.
 """
 import numpy as np
-from math import pi, sin, cos, log, exp, sqrt, gcd
+from math import pi, sin, log, exp, sqrt, gcd
 
 
 def _check(cond, msg=""):

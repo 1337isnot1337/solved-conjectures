@@ -65,6 +65,8 @@ modules and its 285-theorem ownership audit, and prime arithmetic passed all
 21 modules and its 463-theorem audit, with independent replay in
 [run 44461710960](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44461710960).
 
+[`verify_loneliness_extensions.py`](https://github.com/1337isnot1337/solved-conjectures/blob/972f1b34bded/scripts/verify_loneliness_extensions.py) was removed on 15 December 2026. Run these commands in a checkout of commit [`972f1b34bded`](https://github.com/1337isnot1337/solved-conjectures/tree/972f1b34bded).
+
 Inspect one closure without starting Lean:
 
 ```sh

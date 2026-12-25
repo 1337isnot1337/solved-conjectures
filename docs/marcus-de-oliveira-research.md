@@ -64,7 +64,7 @@ The rank-two determinant lemma gives exactly
     det(A+V(u)BV(u)*)
        = z [ t u + (s−2t) + (1−s+t) u^{-1} ].
 
-Indeed multiply the matrix inside the determinant on the right by V(u). The resulting matrix is C+(u−1)(Aww*+ww*B), whose determinant is z[1+(u−1)s+(u−1)²t]; det V(u)=u. This proves the displayed identity.
+Indeed multiply the matrix inside the determinant on the right by V(u). The resulting matrix is C+(u−1)(Aww*+ww*B), whose determinant is z[1+(u−1)s+(u−1)²t]; det V(u)=u. This proves the displayed identity. [An exact check](check_moc_phase_identity.py) confirms it for one pair of matrices in each dimension from 2 to 5.
 
 Thus every rank-one phase orbit has an elliptical (possibly degenerate) determinant image. If u=1 is a maximizer of the real support functional with angle theta, the following two conditions hold for every unit w:
 

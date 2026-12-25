@@ -1,7 +1,8 @@
 name: verify conjecture results
 on:
   # Pull requests run the steps their change can affect. Pushes to main and
-  # research, the nightly schedule and manual runs run every step.
+  # research, the nightly schedule and manual runs run every step. The shards
+  # below divide the steps; scripts/select_verify_steps.py assigns them.
   push:
     branches: [main, research]
     paths: &computations
@@ -45,20 +46,26 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    strategy:
+      # Every shard reports, and any failed shard fails the workflow.
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
       - name: Test the step selector
         run: python3 scripts/test_select_verify_steps.py
-      - name: Select the steps this pull request can affect
+      - name: Select this shard's steps
         id: scope
-        if: github.event_name == 'pull_request'
-        # A selector failure leaves the skip list empty, so every step runs.
-        continue-on-error: true
         # HEAD^1 is the merge commit's first parent. pull_request.base.sha goes
         # stale when the base branch moves and is then absent from this checkout.
-        run: python3 scripts/select_verify_steps.py --base HEAD^1
+        # A selector failure fails the shard, so no step is skipped silently.
+        env:
+          SCOPE: ${{ github.event_name == 'pull_request' && '--base=HEAD^1' || '--all' }}
+          SHARD: ${{ matrix.shard }}
+        run: python3 scripts/select_verify_steps.py "$SCOPE" --shard "$SHARD" 8
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -1605,6 +1612,12 @@ jobs:
           "$out/moments" > "$out/moments.txt"
           python3 check_low.py "$out/moments.txt"
           python3 check_samples.py "$out/moments.txt"
+      - name: Install GMP headers, python-flint and SymPy for later steps
+        if: ${{ !contains(steps.scope.outputs.skip, ',v564,') }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libgmp-dev
+          python3 -m pip install python-flint==0.9.0 sympy==1.14.0 mpmath==1.3.0
       - name: Check Pantone–Bóna third-largest-terminal enumeration
         if: ${{ !contains(steps.scope.outputs.skip, ',v305,') }}
         run: python3 results/pantone-bona-third-largest-terminal/verify.py
@@ -1942,6 +1955,9 @@ jobs:
           python results/lonely-runner-two-insertions/two_additions.py
           python results/erdos-gyarfas-abelian-covers/verify.py
           python results/erdos-gyarfas-abelian-covers/sharpness.py
+      - name: Install NumPy, SciPy and SymPy for later steps
+        if: ${{ !contains(steps.scope.outputs.skip, ',v565,') }}
+        run: python3 -m pip install numpy==2.2.6 scipy==1.15.3 sympy==1.14.0 mpmath==1.3.0
       - name: Check Erdős–Gyárfás exterior matching and acyclic cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v384,') }}
         run: |

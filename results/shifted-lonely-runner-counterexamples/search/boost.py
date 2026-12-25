@@ -3,7 +3,6 @@ writes achain_n.json whenever exact gamma improves."""
 import sys, os, subprocess, time, json
 from hyb import slp, certify, log
 HERE = '/home/claude/slr_ideas'
-from fractions import Fraction as F
 n, tries = int(sys.argv[1]), int(sys.argv[2])
 MARG = [float(x) for x in os.environ.get('BMARG', '1.0,1.4,0.7').split(',')]; T0S = os.environ.get('BT0', '4,8').split(',')
 from a3chain_lib import load_base
