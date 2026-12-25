@@ -3,8 +3,10 @@
 
 import argparse
 from difflib import SequenceMatcher
+import hashlib
 import html
 import json
+from pathlib import Path
 import re
 import subprocess
 import sys
@@ -133,6 +135,44 @@ def check_document(source):
     return None
 
 
+# GitHub's renderer can change, so a pass counts for a week.
+PASS_LIFETIME = 7 * 24 * 3600
+
+
+class Passes:
+    """Documents that already passed in this clone, stored in its .git directory.
+
+    A result depends on the document, the checker, Pandoc and GitHub's renderer. The key
+    covers the first three. A fresh checkout, as in CI, starts empty and renders everything.
+    """
+
+    def __init__(self):
+        common = subprocess.check_output(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'],
+                                         cwd=ROOT, text=True).strip()
+        self.directory = Path(common, 'github-math-passes')
+        self.directory.mkdir(exist_ok=True)
+        self.checker = hashlib.sha256(subprocess.check_output(['pandoc', '--version']))
+        for name in ('check_github_math.py', 'build_site.py'):
+            self.checker.update(Path(__file__).with_name(name).read_bytes())
+
+    def entry(self, source):
+        key = self.checker.copy()
+        key.update(source.encode())
+        return self.directory / key.hexdigest()
+
+    def recent(self, source):
+        try:
+            return time.time() - self.entry(source).stat().st_mtime < PASS_LIFETIME
+        except FileNotFoundError:
+            return False
+
+    def record(self, source):
+        try:
+            self.entry(source).touch()
+        except OSError:
+            pass  # An earlier run made the directory, and .git is read-only now.
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--changed-since', help='check Markdown changed on HEAD since it left this commit or branch')
@@ -144,10 +184,19 @@ def main():
         command = ['git', 'ls-files', '-z']
     tracked = subprocess.check_output([*command, '--', '*.md', '*.markdown', '*.mdx'], cwd=ROOT).decode()
     paths = tracked.split('\0')[:-1]
-    failures = 0
+    passes = None
+    if command[1] == 'diff':  # A check of the whole tree always asks GitHub again.
+        try:
+            passes = Passes()
+        except OSError:
+            pass  # .git is read-only in some sandboxes.
+    failures = reused = 0
     for name in paths:
         source = (ROOT / name).read_text(encoding='utf-8')
         if not any(marker in source for marker in ('$', 'math', r'\(', r'\[')):
+            continue
+        if passes and passes.recent(source):
+            reused += 1
             continue
         try:
             error = check_document(source)
@@ -156,7 +205,11 @@ def main():
         if error:
             failures += 1
             print(f'{name}: {error}', file=sys.stderr)
+        elif passes:
+            passes.record(source)
     print(f'Checked GitHub math rendering for {len(paths)} Markdown files.')
+    if reused:
+        print(f'{reused} of them passed here within the last week and were not sent again.')
     return bool(failures)
 
 

@@ -31,6 +31,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install markdown-it-py==4.2.0
       - run: python scripts/test_check_lean_docs.py
+      - run: python tests/test_change_base.py
       - name: Check changed Markdown on pull requests and every file otherwise
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && 'HEAD^1' || '' }}
@@ -99,6 +100,7 @@ jobs:
           pandoc --version | head -n 1
       - run: python3 -m pip install markdown-it-py==4.2.0
       - run: python3 scripts/test_check_github_math.py
+      - run: python3 tests/test_github_math_passes.py
       - name: Compare source equations with GitHub Markdown output
         env:
           GH_TOKEN: ${{ github.token }}
