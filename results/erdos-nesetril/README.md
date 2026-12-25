@@ -14,6 +14,21 @@ asks whether the following number of colors always suffices.
  B(d)=d^2+\lfloor d/2\rfloor^2 .
 ```
 
+## The degree-five case of the original bound
+
+Every finite simple graph of maximum degree at most five has a strong
+edge coloring with at most **31 colors**. For maximum degree five this
+is the original upper bound $5d^2/4$ rounded down. The sharper target
+is 29. There is no restriction on the number of vertices or edges.
+
+The proof reserves one color to meet certain cliques in the square of
+the line graph. It then measures how much the remaining edges can use
+that color. Two exhaustive C++20 checks are part of the proof.
+
+https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nesetril/degree-five-31.md
+
+https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nesetril/AUDIT.md#degree-five
+
 ## A bound for components of limited size
 
 For **even** $d$, the [component theorem](PROOF.md#the-resulting-bounds)

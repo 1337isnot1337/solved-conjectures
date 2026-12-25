@@ -107,6 +107,13 @@ The first two check the algebraic dimensions, degree bounds and hyperplane const
 
 ## Erdős–Nešetřil conjecture
 
+The 31-color proof for maximum degree five requires both finite
+checks. The first enumerates red edge sets. The second uses the
+complete output of the first. See the commands, the expected counts
+and the proof of exhaustiveness at
+
+https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nesetril/degree-five-31.md#reproduction
+
 Check the [reciprocal clique lemma and center counts](../results/erdos-nesetril/PROOF.md) with the [input and review notes](../results/erdos-nesetril/AUDIT.md). For the Graph Atlas examples use Python 3.12 and NetworkX 3.7.
 
 ```sh

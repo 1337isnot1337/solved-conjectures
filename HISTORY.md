@@ -1,5 +1,14 @@
 # History
 
+## 25 December 2026 — Strong edge coloring in degree five
+
+OpenAI Codex and Cinna Davis give a computer-assisted proof that 31
+colors suffice for every finite simple graph of maximum degree at
+most five. This reaches the original Erdős–Nešetřil bound at five.
+The parity-refined bound of 29 and the general problem remain open.
+
+https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nesetril/degree-five-31.md
+
 ## 24 December 2026 — Lean proofs for order-three symmetry in quadratic 3-to-1 functions
 
 [@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proofs with Claude Sonnet 5.6 in [PR #2881](https://github.com/1337isnot1337/solved-conjectures/pull/2881). The [formalization](results/quadratic-triplicate-functions/FORMALIZATION.md) proves the two-bit projection theorem and the compatible-neighbour criterion. The implication from a good input to a symmetry in the radical test remains a written proof. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
