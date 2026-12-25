@@ -16,7 +16,6 @@ Every check is an assert; the script prints 'ALL CHECKS PASSED' at the end.
 """
 import sys, time
 from fractions import Fraction as Fr
-from itertools import permutations
 
 NB = int(sys.argv[1]) if len(sys.argv) > 1 else 300
 T0 = time.time()

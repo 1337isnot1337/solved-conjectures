@@ -1,6 +1,6 @@
 import sys, time
 from lns import solve_gaps
-from core import uncovered_float, gamma_float
+from core import gamma_float
 def smooth(x, P=(2, 3)):
     for p in P:
         while x % p == 0: x //= p

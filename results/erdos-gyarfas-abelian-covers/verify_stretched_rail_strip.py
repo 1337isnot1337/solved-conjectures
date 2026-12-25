@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Witness replay for unequal vertical lengths and signed rung returns."""
-from collections import deque
 from math import comb
 from random import Random
 

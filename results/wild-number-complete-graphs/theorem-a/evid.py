@@ -1,4 +1,4 @@
-import sys,random,time,numpy as np,n1f,fast
+import sys, random, numpy as np, n1f, fast
 lo,hi=int(sys.argv[1]),int(sys.argv[2]); per=int(sys.argv[3])
 rng=np.random.default_rng(11)
 for n in range(lo,hi+1,2):

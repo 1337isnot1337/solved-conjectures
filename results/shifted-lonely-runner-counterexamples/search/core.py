@@ -50,11 +50,6 @@ def uncovered_float(v, s, delta, return_gaps=False):
     if return_gaps: return tot, list(zip(a, b))
     return tot
 
-def fvals(v, s, t):
-    v = np.asarray(v, dtype=np.float64); s = np.asarray(s, dtype=np.float64)
-    ph = s[None, :] + np.outer(t, v)
-    return np.abs(ph - np.round(ph)).min(axis=1)
-
 def gamma_float(v, s, delta_hint=None):
     """float gamma via bisection on uncovered measure (fast), refined: gamma = inf{delta: covered}."""
     lo, hi = 0.0, 0.5

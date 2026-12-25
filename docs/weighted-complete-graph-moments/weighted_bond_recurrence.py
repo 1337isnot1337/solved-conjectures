@@ -1,7 +1,5 @@
 from functools import lru_cache
 from collections import defaultdict
-from math import comb
-import random
 
 @lru_cache(None)
 def parts(n, cap=None):

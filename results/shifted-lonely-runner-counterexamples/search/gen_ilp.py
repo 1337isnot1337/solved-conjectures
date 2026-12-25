@@ -1,6 +1,6 @@
 import sys, time
 from lns import solve_gaps
-from core import uncovered_float, gamma_float
+from core import gamma_float
 def menu_e(d, rich=False):
     base = [0, 0.5]
     offs = [0, d, -d, d/2, -d/2, 2*d, -2*d] + ([1.5*d, -1.5*d, d/4, -d/4] if rich else [])

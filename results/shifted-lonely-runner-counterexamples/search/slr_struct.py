@@ -1,9 +1,8 @@
-import sys, time, json, math
+import sys
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import numpy as np
-from fractions import Fraction as F
-from slr import anneal, gamma_exact
-from slr3 import slp, local_maxima
+from slr import anneal
+from slr3 import slp
 def explore(n, g, tries=8, iters=200000):
     v = list(range(1, n+1)); N = n + g
     target = 1.0/(N+1)

@@ -3,7 +3,6 @@
 from fractions import Fraction as F
 from math import comb,factorial,isqrt
 from functools import lru_cache
-from bisect import bisect_left
 
 K=1200
 N=501

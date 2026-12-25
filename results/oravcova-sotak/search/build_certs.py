@@ -1,5 +1,5 @@
 """Assemble certificates.json for the distance-graph note from the probe data, validating everything on the way."""
-import json, math, os, sys
+import json, math, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.join(HERE, '..', '..', '..')   # repository root when this folder is research/oravcova-sotak/search
 from fractions import Fraction

@@ -1,27 +1,7 @@
 """Finite cross-checks; the proof does not depend on this replay."""
-from itertools import combinations, combinations_with_replacement, product
+from itertools import combinations
 from functools import lru_cache
 from random import Random
-
-def parts(n):
-    def rec(prefix):
-        if len(prefix) == n:
-            yield prefix
-        else:
-            for i in range(max(prefix)+2):
-                yield from rec(prefix+(i,))
-    yield from rec((0,))
-
-def blocks_after(d, edges):
-    p = list(range(d))
-    def root(i):
-        while p[i] != i:
-            i = p[i]
-        return i
-    for edge in edges:
-        for j in edge[1:]:
-            p[root(j)] = root(edge[0])
-    return len({root(i) for i in range(d)})
 
 def original(d, edges, m):
     colors = [i for i in range(d) for _ in range(m[i])]
@@ -46,45 +26,6 @@ def original(d, edges, m):
             rem ^= b
         return False
     return tour(1,0)
-
-def quotient(d, edges, m):
-    for choices in product(*(tuple(combinations_with_replacement(e,2)) for e in edges)):
-        degrees=[0]*d
-        for a,b in choices:
-            degrees[a]+=1
-            degrees[b]+=1
-        if all(2 <= v <= 2*c and v%2==0 for v,c in zip(degrees,m)):
-            if blocks_after(d,choices)==1:
-                return True
-    return False
-
-def main():
-    rng=Random(5687)
-    cuts=quotients=positives=0
-    for _ in range(850):
-        d=rng.randint(2,4)
-        k=rng.randint(2,7)
-        edges=tuple(tuple(i for i in range(d) if mask>>i&1) for mask in
-                    (rng.randrange(1,1<<d) for _ in range(k)))
-        for q in (1,2,3):
-            by_parts=all(sum(len({p[i] for i in e})>1 for e in edges)>=q*(max(p)+1)
-                         for p in parts(d) if max(p)>0)
-            by_deleted=True
-            for msk in range(1<<k):
-                c=blocks_after(d,[e for j,e in enumerate(edges) if not (msk>>j&1)])
-                if c>1 and msk.bit_count()<q*c:
-                    by_deleted=False
-                    break
-            assert by_parts==by_deleted,(edges,q)
-            cuts+=1
-        m=tuple(rng.randint(1,2) for _ in range(d))
-        if k+sum(m)>12: continue
-        expected=original(d,edges,m)
-        assert quotient(d,edges,m)==expected,(edges,m)
-        positives+=expected
-        quotients+=1
-    print(f"Checked {cuts} cut equivalences and {quotients} literal Hamilton vs Euler equivalences ({positives} yes).")
-
 
 def outerplanar_replay():
     rng=Random(65198)

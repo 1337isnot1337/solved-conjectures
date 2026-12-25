@@ -1,4 +1,4 @@
-import sys, subprocess, time, os, json
+import sys, subprocess, time, os
 from fractions import Fraction as F
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from slr import gamma_exact

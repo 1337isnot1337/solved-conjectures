@@ -7,7 +7,6 @@ import sys, time, json, subprocess, os
 sys.path.insert(0, '/home/claude/probes'); sys.path.insert(0, '/home/claude/slr4')
 from slr3 import slp
 from focus import certify
-from fractions import Fraction as F
 HERE = '/home/claude/slr5'
 MARG = [float(x) for x in os.environ.get('MARG', '0.3,0.5,0.15').split(',')]
 GM = int(os.environ.get('GM', '4')); MULT = float(os.environ.get('MULT', '0.2')); T0S = os.environ.get('T0', '4,8').split(','); RESET = int(os.environ.get('RESET', '12')); T1 = os.environ.get('T1', '0.5')

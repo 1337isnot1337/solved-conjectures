@@ -1,5 +1,4 @@
 """Finite independent checks of the label cleanup and divided cut bound."""
-from collections import Counter
 from fractions import Fraction
 from itertools import product, combinations
 from math import comb
