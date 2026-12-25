@@ -2,6 +2,8 @@
 
 Let $`\Delta(X)`$ be the set of positive distances determined by a finite planar point set $`X`$, and let $`f(n)`$ be the least possible size of $`\Delta(X)`$ for $`|X|=n`$. Erdős asked at https://www.erdosproblems.com/91 whether all sufficiently large $`n`$ have at least two non-similar minimizers. The remaining difficulty is where $`f(n+1)>f(n)`$. We give an obstruction to uniqueness at such an increase.
 
+The count at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-91-minimizers/PLATEAUS.md gives at least a constant times $`\sqrt n`$ similarity classes whenever $`f(n)=f(n+1)`$ for large $`n`$. A separate argument at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-91-minimizers/CHOICES.md gives at least $`\lceil t/2\rceil`$ different squared-distance sums from $`t`$ independent replacements.
+
 ## Result
 
 Suppose $`f(n)=k<f(n+1)`$. Take $`n`$ sufficiently large, or just assume $`n>8(k+1)`$. Suppose a set $`Y`$ of $`n+r`$ points, $`r\ge1`$, determines exactly $`k+1`$ distances. Fix one of those distances $`d`$. Put an edge between points at distance $`d`$ to form a graph $`H`$ on $`Y`$ with $`e`$ edges.
