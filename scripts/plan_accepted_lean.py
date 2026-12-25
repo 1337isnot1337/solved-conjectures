@@ -26,7 +26,7 @@ ROOT_PATHS = {f"lean/{name}.lean" for name in ROOTS}
 GATE_INPUTS = {
     ".github/workflows/lean.yml", "scripts/verify_lean.sh",
     "scripts/replay_lean.py", "scripts/plan_accepted_lean.py",
-    "scripts/plan_lean_candidates.py", "scripts/verify_lean_candidate.py",
+    "scripts/verify_lean_candidate.py",
     "scripts/test_plan_accepted_lean.py", "scripts/test_replay_lean.py",
     "lean/lean-toolchain", "lean/lakefile.toml", "lean/lake-manifest.json",
 }
@@ -234,6 +234,33 @@ def plan(lean, changed):
     return result
 
 
+def _git(repo, *args):
+    return subprocess.run(["git", *args], cwd=repo, check=True,
+                          stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                          timeout=30).stdout
+
+
+def diff_base(repo, event_name, event, expected_head=None):
+    """Return the commit that a push or PR event is compared with, or raise."""
+    base = event.get("before") if event_name == "push" else event["pull_request"]["base"]["sha"]
+    if not isinstance(base, str) or not COMMIT.fullmatch(base) or set(base) == {"0"}:
+        raise ValueError("The diff base is absent, invalid, or a new-branch zero SHA")
+    if expected_head is None:
+        return base
+    if not COMMIT.fullmatch(expected_head):
+        raise ValueError("Invalid expected checkout SHA")
+    if _git(repo, "rev-parse", "HEAD").decode("ascii").strip().lower() != expected_head.lower():
+        raise ValueError("Checkout differs from the event SHA")
+    pr_head = (event["pull_request"].get("head") or {}).get("sha") if event_name == "pull_request" else None
+    if pr_head:
+        # GitHub's base SHA can lag behind the base branch, so a depth-2 checkout may lack it.
+        # Use the first parent instead, but only if HEAD is GitHub's merge of this PR's head.
+        parents = _git(repo, "rev-list", "--parents", "-n", "1", "HEAD").decode("ascii").split()[1:]
+        if len(parents) == 2 and parents[1] == pr_head:
+            return parents[0]
+    return base
+
+
 def changed_files(repo, event_name, event_path, expected_head=None):
     """Read push/PR changes without fetching; unavailable history runs all gates."""
     if event_name not in ("push", "pull_request"):
@@ -242,22 +269,9 @@ def changed_files(repo, event_name, event_path, expected_head=None):
         if event_path is None:
             raise ValueError("GitHub event payload is unavailable")
         event = json.loads(event_path.read_text(encoding="utf-8"))
-        base = event.get("before") if event_name == "push" else event["pull_request"]["base"]["sha"]
-        if not isinstance(base, str) or not COMMIT.fullmatch(base) or set(base) == {"0"}:
-            raise ValueError("The diff base is absent, invalid, or a new-branch zero SHA")
-
-        def git(*args):
-            return subprocess.run(["git", *args], cwd=repo, check=True,
-                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                                  timeout=30).stdout
-
-        if expected_head is not None:
-            if not COMMIT.fullmatch(expected_head):
-                raise ValueError("Invalid expected checkout SHA")
-            if git("rev-parse", "HEAD").decode("ascii").strip().lower() != expected_head.lower():
-                raise ValueError("Checkout differs from the event SHA")
-        git("cat-file", "-e", base + "^{commit}")
-        raw = git("diff", "--no-ext-diff", "--no-textconv", "--no-renames",
+        base = diff_base(repo, event_name, event, expected_head)
+        _git(repo, "cat-file", "-e", base + "^{commit}")
+        raw = _git(repo, "diff", "--no-ext-diff", "--no-textconv", "--no-renames",
                   "--name-only", "-z", base, "HEAD", "--")
         if raw and not raw.endswith(b"\0"):
             raise ValueError("Git did not return a NUL-terminated path list")
@@ -443,13 +457,12 @@ def main(argv=None):
         files, reason = changed_files(args.repo.resolve(), args.event_name, args.event_path,
                                      os.environ.get("GITHUB_SHA"))
     decision = select(args.repo, files, args.event_name, reason)
-    # Keep the existing workflow/output API while retaining the explicit name.
     decision["run"] = decision["run_full"]
     print(json.dumps(decision, indent=2, sort_keys=True))
     if output := os.environ.get("GITHUB_OUTPUT"):
         with open(output, "a", encoding="utf-8") as stream:
             value = str(decision["run"]).lower()
-            stream.write("run=" + value + "\nrun_full=" + value + "\n")
+            stream.write("run=" + value + "\n")
     return 0
 
 

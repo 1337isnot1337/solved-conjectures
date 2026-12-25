@@ -72,11 +72,15 @@ jobs:
       - name: Check Saxton–Yu coefficient identities and essential cube covers
         if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
         run: python3 -I -B results/saxton-yu/check.py
-      - name: Check strong coloring inequalities on the Graph Atlas
+      - name: Check the Graph Atlas inequalities and the 31-color theorem
         if: ${{ !contains(steps.scope.outputs.skip, ',v561,') }}
         run: |
           python3 -m pip install networkx==3.7
           python3 -B results/erdos-nesetril/verify.py
+          g++ -std=c++20 -O3 -march=native results/erdos-nesetril/enumerate_31.cpp -o "$RUNNER_TEMP/enumerate_31"
+          g++ -std=c++20 -O3 -march=native results/erdos-nesetril/check_overlap.cpp -o "$RUNNER_TEMP/check_overlap"
+          "$RUNNER_TEMP/enumerate_31" > "$RUNNER_TEMP/degree-five-models.txt"
+          "$RUNNER_TEMP/check_overlap" < "$RUNNER_TEMP/degree-five-models.txt"
       - name: Check square-lattice disagreement and insertion identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v553,') }}
         run: |
@@ -605,6 +609,9 @@ jobs:
         run: |
           python3 results/soukup-complementary-graph-product/verify_grid_patterns.py
           python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py
+      - name: Check Property B capped second moment and exposure
+        if: ${{ !contains(steps.scope.outputs.skip, ',v566,') }}
+        run: python3 -I -B -O results/erdos-901-property-b/check_capped.py
       - name: Check Property B codegrees and rank integrals
         if: ${{ !contains(steps.scope.outputs.skip, ',v114,') }}
         run: python3 results/erdos-901-property-b/check_codegrees.py

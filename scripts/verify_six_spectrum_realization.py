@@ -19,7 +19,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MODEL = "docs/six-spectrum-realization-sources.json"
 OWN_INPUTS = (
     "scripts/verify_six_spectrum_realization.py",
-    ".github/workflows/lean-six-spectrum-realization.yml",
     MODEL,
 )
 FACETS = (".olean", ".olean.private", ".olean.server", ".ir", ".ir.sig")

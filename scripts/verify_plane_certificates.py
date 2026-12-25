@@ -74,15 +74,18 @@ run_cmd do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   let env ← getEnv
-  let mut count : Nat := 0
+  let mut theorems : Nat := 0
+  let mut others : Nat := 0
   for (name, info) in env.constants.toList do
     if name.toString.startsWith "Loneliness.PlaneCertificate." then
-      if let .thmInfo _ := info then
-        count := count + 1
-        for axiomName in ← collectAxioms name do
-          unless allowed.contains axiomName do
-            throwError "Unapproved axiom {{axiomName}} in {{name}}"
-  logInfo m!"PASS: {{count}} plane-certificate theorem declarations use only permitted logical axioms"
+      if info.isTheorem then
+        theorems := theorems + 1
+      else
+        others := others + 1
+      for axiomName in ← collectAxioms name do
+        unless allowed.contains axiomName do
+          throwError "Unapproved axiom {{axiomName}} in {{name}}"
+  logInfo m!"PASS: {{theorems}} plane-certificate theorems and {{others}} other declarations use only permitted logical axioms"
 ''')
     run("lake", "env", "lean", "-j1", "-M4500", "-DwarningAsError=true", str(audit))
     receipt = {

@@ -398,7 +398,9 @@ The proof covers all positive ranks, including simple negative roots and strict 
 
 [Total variation tends to zero for the specified word](../prove2me/missions/feray-conjugate-power-mixing/goal.lean) · [Result](../../results/feray-conjugate-power-word/) · [Theorem graph](https://prove2.me/theorems/f21bdbd9-4fe2-5809-8f5a-443567f89df0?view=graph) · [Statement sources](../prove2me/missions/feray-conjugate-power-mixing/mission.json)
 
-The mission concerns the specified word in random permutations.
+The archived submission preserves its original header. Cinna Davis contributed the [written proof](https://github.com/1337isnot1337/solved-conjectures/commit/04d615ed8a4d64e96ea0540d914038014e9b787f) and the [first Lean lemmas](https://github.com/1337isnot1337/solved-conjectures/commit/042170e34ad7ec622949128fb9f602abffbc4d13) identifying the fibers used in the counting argument. Wade Davis (@WadeDavis) completed the [Lean proof of all four conclusions](https://github.com/1337isnot1337/solved-conjectures/commit/6b40ececdb62f3c5c2d31b5daab39d56165ec535) with OpenAI Codex. These are the two cycle limits, convergence in total variation and its sharp rate.
+
+For the Prove2Me goal, @vincentmele adapted the proof to Lean 4.33.1 and showed that the platform and repository definitions of total variation agree by reflexivity. The submitted theorem `solution` then applies `total_variation_mixing` for the word στσ²τ².
 
 - [@vincentmele](https://prove2.me/theorems/f21bdbd9-4fe2-5809-8f5a-443567f89df0?view=graph) · 2026-12-20 · [Lean proof](live/feray-conjugate-power-mixing.lean). Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). File SHA-256 `8abf0124be7c98fae0d734736aacebb69fc0567039ba324f65e428263f2558c3`.
 

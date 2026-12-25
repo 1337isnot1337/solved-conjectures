@@ -225,7 +225,8 @@ run_cmd do
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   let ownedModules : Array String := #[{owned_modules}]
   let env ← getEnv
-  let mut count : Nat := 0
+  let mut theorems : Nat := 0
+  let mut others : Nat := 0
   for (name, info) in env.constants.toList do
     let owned := match env.getModuleIdxFor? name |>.bind (env.header.modules[·]?) with
       | some mod => ownedModules.contains mod.module.toString
@@ -234,12 +235,14 @@ run_cmd do
       if let .axiomInfo _ := info then
         unless allowed.contains name do
           throwError "Unapproved project axiom {{name}}"
-      if let .thmInfo _ := info then
-        count := count + 1
-        for axiomName in ← collectAxioms name do
-          unless allowed.contains axiomName do
-            throwError "Unapproved axiom {{axiomName}} in {{name}}"
-  logInfo m!"PASS: {{count}} imported project theorems use only standard axioms"
+      if info.isTheorem then
+        theorems := theorems + 1
+      else
+        others := others + 1
+      for axiomName in ← collectAxioms name do
+        unless allowed.contains axiomName do
+          throwError "Unapproved axiom {{axiomName}} in {{name}}"
+  logInfo m!"PASS: {{theorems}} imported project theorems and {{others}} other declarations use only standard axioms"
 '''
     path = LEAN / ".lake" / f"CandidateAudit-{task}.lean"
     path.parent.mkdir(parents=True, exist_ok=True)
