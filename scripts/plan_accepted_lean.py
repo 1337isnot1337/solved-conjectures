@@ -254,8 +254,23 @@ def changed_files(repo, event_name, event_path, expected_head=None):
         if expected_head is not None:
             if not COMMIT.fullmatch(expected_head):
                 raise ValueError("Invalid expected checkout SHA")
-            if git("rev-parse", "HEAD").decode("ascii").strip().lower() != expected_head.lower():
+            head = git("rev-parse", "HEAD").decode("ascii").strip().lower()
+            if head != expected_head.lower():
                 raise ValueError("Checkout differs from the event SHA")
+            if event_name == "pull_request":
+                # pull_request.base.sha can lag behind the base tip when the base branch moves,
+                # disappearing from a depth-2 checkout. Compare against HEAD^1 only when HEAD
+                # is verified to be GitHub's two-parent merge commit for pull_request.head.sha.
+                pr_head = event["pull_request"].get("head")
+                pr_head_sha = pr_head.get("sha") if isinstance(pr_head, dict) else None
+                if (isinstance(pr_head_sha, str) and COMMIT.fullmatch(pr_head_sha)
+                        and set(pr_head_sha) != {"0"}):
+                    tokens = git("rev-list", "--parents", "-n", "1", "HEAD").decode("ascii").split()
+                    parents = [sha.lower() for sha in tokens[1:]]
+                    if (tokens and tokens[0].lower() == head and len(parents) == 2
+                            and COMMIT.fullmatch(parents[0])
+                            and parents[1] == pr_head_sha.lower()):
+                        base = parents[0]
         git("cat-file", "-e", base + "^{commit}")
         raw = git("diff", "--no-ext-diff", "--no-textconv", "--no-renames",
                   "--name-only", "-z", base, "HEAD", "--")
