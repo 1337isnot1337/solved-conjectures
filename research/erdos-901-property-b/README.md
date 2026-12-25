@@ -20,7 +20,7 @@ suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
 The [capped second moment argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/CAPPED.md) gives the following **research candidate** for all sufficiently large $n$.
 
 ```math
- m(n)>10^{-12}\,2^n\frac{\sqrt n}{\log\log n}.
+ m(n)>10^{-12}\,2^n\sqrt{\frac{n}{\log\log n}}.
 ```
 
 A failed coloring supplies many witnesses in the random order. After exposing high-degree vertices we redraw the remaining ranks on the failing edge. The number $U$ of edges now contained in the early set increases. Integrating the derivative of the expectation of $`U^2/(n+U)`$ bounds the total contribution over all cuts. The order asked for in Erdős 901 remains open.

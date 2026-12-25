@@ -5,7 +5,7 @@ OpenAI Codex and Cinna Davis · 25 December 2026 · [Erdős 901](https://www.erd
 **Research candidate.** Write $m(n)$ for the minimum number of edges in a finite $n$-uniform hypergraph without a proper two-coloring. For all sufficiently large $n$,
 
 ```math
- m(n)>10^{-12}\,2^n\frac{\sqrt n}{\log\log n}.                           \tag{1}
+ m(n)>10^{-12}\,2^n\sqrt{\frac{n}{\log\log n}}.                           \tag{1}
 ```
 
 All logarithms are natural. The constant is chosen to simplify the estimates. This leaves the order $`n2^n`$ suggested by [Erdős and Lovász, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2) open.
@@ -17,13 +17,13 @@ We use the [random greedy order of Cherkashin and Kozik](https://arxiv.org/pdf/1
 Suppose a non-two-colorable family has $m$ edges with
 
 ```math
- L=\log n,\qquad b=\log L,\qquad M=m2^{-n}\le10^{-12}\sqrt n/b,\qquad
- k_0=\lceil n/(4b)\rceil,\qquad J=\lfloor k_0/8\rfloor .
+ L=\log n,\qquad b=\log L,\qquad M=m2^{-n}\le10^{-12}\sqrt{n/b},\qquad
+ k_0=\lceil n/(4b)\rceil .
 ```
 
 Give the vertices independent uniform ranks $T_i$ in $`[0,1]`$. In increasing order give each vertex the positive sign unless that would complete an all-positive edge, in which case give it the negative sign. An all-negative edge $F$ must result. Each $`i\in F`$ has a witness edge meeting $F$ just at $i$ with all other vertices earlier, since these were already positive. Call the other $`n-1`$ vertices of any edge meeting $F$ just at $i$ a link at $i$.
 
-Write $`l=1/2-L/(4n)`$ and $`h=1/2+L/(4n)`$. The probability of any edge entirely below $l$ is at most $`ml^n\le M/\sqrt n=o(1)`$. Otherwise every failing $F$ has minimum at least $l$, by its first witness.
+Write $`l=1/2-L/(4n)`$ and $`h=1/2+(L-\log b)/(4n)`$. The probability of any edge entirely below $l$ is at most $`ml^n\le M/\sqrt n=o(1)`$. Otherwise every failing $F$ has minimum at least $l$, by its first witness.
 
 Fix $F$ and condition on outside ranks. For each $`i\in F`$ let $b_i$ be the earliest completion time of any link at $i$, clamped to $`[l,h]`$, with value $h$ if no link exists. A failing $F$ of minimum at least $l$ requires $`T_i\ge b_i`$ for every $`i\in F`$. Put
 
@@ -36,7 +36,7 @@ At a cut $`l\le y\lt h`$ call a vertex early if its rank is at most $y$. Let $Z_
 ```math
  \sum_F\mathbb E R
  \le m(1-h)^n+\sum_F d_F\int_l^h y^{n-1}(1-y)^{n-1}\,dy
- =O(L/b^2).
+ =O(L/b).
 ```
 
 We may discard occurrences of all $`T_i\ge b_i`$ with $`P\lt R/L`$ at total cost $`\sum_F\mathbb E R/L=o(1)`$, since the conditional probability of these rank inequalities is $P$.
@@ -68,7 +68,7 @@ Since $`0\le y-b_k\le1/n`$ and $`p\ge1/3`$, we have
  P\le e^6(k/n)^4(1-b_k)^n\le e^9(k/n)^4 p^n .
 ```
 
-Thus we can discard $`y\ge h`$ at cost at most $`e^9 m(1-h)^n=o(1)`$. Given all $`T_i\ge b_i`$, the ranks in $F$ are independent uniforms on their respective intervals $`[b_i,1]`$. The probability that some rank in $F$ is below $y_0$ is then at most
+Thus we can discard $`y\ge h`$ at cost at most $`e^9 m(1-h)^n\le e^9 M\sqrt{b/n}\le e^9\cdot10^{-12}`$. Given all $`T_i\ge b_i`$, the ranks in $F$ are independent uniforms on their respective intervals $`[b_i,1]`$. The probability that some rank in $F$ is below $y_0$ is then at most
 
 ```math
  \sum_{b_i\lt y_0}\left(1-\frac{p_0}{1-b_i}\right)
@@ -77,11 +77,17 @@ Thus we can discard $`y\ge h`$ at cost at most $`e^9 m(1-h)^n=o(1)`$. Given all 
 
 by $`1-1/x\le\log x\le x^n/n`$ for $`x\ge1`$. Multiplying by $P$ and summing costs $`O(\sum_F\mathbb E R/L)=o(1)`$.
 
-Use only the $`O(L)`$ grid points in $`[l,h)`$. Say $F$ is admissible at $y$ if this is its chosen point, $`P\ge R/L`$ and all $`T_i\ge\max(b_i,y_0)`$ on $F$. With probability tending to one some edge is admissible. Every such edge has at least $k$ active vertices, since $`b_k\le y\lt h`$.
+Use only the $`O(L)`$ grid points in $`[l,h)`$. Say $F$ is admissible at $y$ if this is its chosen point, $`P\ge R/L`$ and all $`T_i\ge\max(b_i,y_0)`$ on $F$. The probability of at least one admissible edge is at least $`1-e^9\cdot10^{-12}-o(1)`$. Every such edge has at least $k$ active vertices, since $`b_k\le y\lt h`$.
 
 ## 2. Adaptive queries
 
-At each cut separately, query vertices one at a time. A query records whether $`T_i>y_0`$ and whether $`T_i\le y`$. No exact rank is recorded. Write $j_F$ for the number of queried members of $F$ and set
+For each $`k_0\le k\le n`$ take the unique $`a\in\{1,1/2,1/4,\ldots\}`$ with $`an/2\lt k\le an`$. There are $`O(\log b)`$ possible scales. Use a separate procedure for each grid point and scale, with
+
+```math
+ J=\lfloor an/16\rfloor,\qquad d=d_a=10^{10}b/(an).
+```
+
+All procedures use the same ranks. Their histories are kept separate. In each, query vertices one at a time. A query records whether $`T_i>y_0`$ and whether $`T_i\le y`$. No exact rank is recorded. Write $j_F$ for the number of queried members of $F$ and set
 
 ```math
  Y_F=p_0^{-j_F}\mathbf1_{\{\text{all queried vertices of }F\text{ exceed }y_0\}},
@@ -89,15 +95,15 @@ At each cut separately, query vertices one at a time. A query records whether $`
  W_i=\frac1{mS}\sum_{F\ni i}Y_F .
 ```
 
-Query any unqueried vertex with $`W_i>d=10^{10}b^2/n`$, by a fixed rule using only the first answers. Stop when none remains. Thus the terminal masses $`\mu(F)=Y_F/(mS)`$ have sum at most one and assign at most $d$ to edges through each unqueried vertex.
+Query any unqueried vertex with $`W_i>d`$, by a fixed rule using only the first answers. Stop when none remains. Thus the terminal masses $`\mu(F)=Y_F/(mS)`$ have sum at most one and assign at most $d$ to edges through each unqueried vertex.
 
-We claim that with probability tending to one no admissible $F$ reaches $J$ queries of its own vertices. First, write $W$ for the selected pre-query mass at each step and $`X=\mathbf1_{\{T_i>y_0\}}/p_0-1`$. The multiplier of $S$ is $`1+WX`$. Under the original law $S$ is a martingale starting at two. Write
+We claim that with probability tending to one no admissible $F$ reaches $J$ queries of its own vertices at its chosen point and scale. First, write $W$ for the selected pre-query mass at each step and $`X=\mathbf1_{\{T_i>y_0\}}/p_0-1`$. The multiplier of $S$ is $`1+WX`$. Under the original law $S$ is a martingale starting at two. Write
 
 ```math
  H=\sum\big(WX-\log(1+WX)\big),\qquad Q=\sum W^2 .
 ```
 
-For large $n$, $`0.4\le p_0\le0.6`$, so $`2/3\le |X|\le1.5`$. The process $`\sqrt S\exp(H/16)`$ is a supermartingale. Its multiplier $`(1+z)^{7/16}e^{z/16}`$ at $`z=WX`$ is concave for $`-1\lt z\le1.5`$ and equals one at zero. Indeed, the sign of its second derivative is the sign of $`(8+z)^2-112`$ on that interval. Also $`z-\log(1+z)\ge z^2/5`$ there, so $`Q\le12H`$. Since $`S\ge1`$, the maximal inequalities and a union bound over the grid show that with probability tending to one, throughout all the queries at every cut,
+For large $n$, $`0.4\le p_0\le0.6`$, so $`2/3\le |X|\le1.5`$. The process $`\sqrt S\exp(H/16)`$ is a supermartingale. Its multiplier $`(1+z)^{7/16}e^{z/16}`$ at $`z=WX`$ is concave for $`-1\lt z\le1.5`$ and equals one at zero. Indeed, the sign of its second derivative is the sign of $`(8+z)^2-112`$ on that interval. Also $`z-\log(1+z)\ge z^2/5`$ there, so $`Q\le12H`$. Since $`S\ge1`$, the maximal inequalities and a union bound over the grid and scales show that with probability tending to one, throughout all the queries at every cut,
 
 ```math
  \log S\le B,\qquad H\le B,\qquad Q\le12 B,\qquad B=240 b.        \tag{2}
@@ -131,42 +137,60 @@ Let $`\sigma_E`$ be the first time $`A_E>Jd/4`$, or infinity if absent. By optio
 
 The first inequality uses that $`\{\sigma_E\le\tau_F\}`$ is known at $`\sigma_E`$ and drops other restrictions. All actual query times are bounded by the number of vertices.
 
-For large $n$ we have $`Jd\ge10^8 b`$, so both exponential bounds are $`O(L^{-10})`$. The total probability after summing over cuts and dividing the witness count by $`k_0/2`$ is at most
+For large $n$ we have $`Jd\ge10^8 b`$, so both exponential bounds are $`O(L^{-10})`$. The total probability after summing over cuts and dividing the witness count by $`k_0/2`$ at each scale is at most
 
 ```math
  O\left(L\, m^2 y^{n-1}p_0^n L^{-10}/k_0\right)
  \le O\left(L^2 M^2 L^{-10}/k_0\right)=o(1),
 ```
 
-using $`y^{n-1}p_0^n\le4^{1-n} L`$ uniformly. This proves the claim.
+using $`y^{n-1}p_0^n\le4^{1-n} L`$ uniformly. The bound remains negligible after multiplication by the number of scales. This proves the claim.
 
 ## 3. An ordinary sample after the queries
 
-The expected number of edges entirely below $h$ is at most $`M\sqrt n\le 10^{-12} n/b`$. By Markov’s inequality, the probability that more than $`k_0/64`$ edges are entirely early at any cut is at most $`256\cdot10^{-12}`$. At a fixed cut we bound the probability that an admissible $F$ with $`j_F\le J`$ exists together with this bound.
+The expected number of edges entirely below $h$ is at most $`M\sqrt{n/b}\le 10^{-12} n/b`$. By Markov’s inequality, the probability that more than $`k_0/64`$ edges are entirely early at any cut is at most $`256\cdot10^{-12}`$. At a fixed cut and scale we bound the probability that an admissible $F$ with $`j_F\le J`$ exists with this scale and with this bound.
 
-Condition on a terminal query history. The queried ranks are independent uniforms in the reported intervals, and the unqueried ranks are fresh uniforms. Fix $F$ with $`j_F\le J`$ and $`Y_F>0`$. Condition also on all ranks outside $F$. The probability of admissibility is at most
+Condition only on the first answer to each query in a terminal history. This determines the entire list of queries. The queried ranks are independent uniforms on the indicated sides of $y_0$, and the unqueried ranks are fresh uniforms. Fix $F$ with $`j_F\le J`$ and $`Y_F>0`$. Condition also on all ranks outside $F$. The probability of admissibility at this cut and scale is at most
 
 ```math
- P p^{-j_F}\le e^{10}(k/n)^4 p^n Y_F                                             \tag{3}
+ P p_0^{-j_F}\le e^9 (k/n)^4 p^n Y_F                             \tag{3}
 ```
 
-when $y$ was chosen, and zero otherwise. Indeed an unqueried $i$ contributes at most $`1-b_i`$. A queried member in $`(y_0,y]`$ can contribute only when $`b_i\le y`$, so its contribution is at most $`(1-b_i)/p`$. A queried member above $y$ satisfies the same bound by uniformity there. Finally $`(p_0/p)^J=\exp(Jb/n)\le e`$.
+when $y$ and $a$ were chosen, and zero otherwise. An unqueried $i$ contributes at most $`1-b_i`$ and a queried member of $F$ contributes at most $`(1-b_i)/p_0`$. Keeping only the first answers lets us use $p_0$ in this denominator even for the larger scales.
 
 Keep two necessary conditions on the outside ranks after (3).
 
-* At least $`k/2`$ unqueried members of $F$ have an early link disjoint from $F$.
-* At most $`k_0/64`$ early edges avoid the unqueried members of $F$. Their status depends only on the outside ranks and the recorded answers.
+* At least $`k/2`$ unqueried members of $F$ have an early link disjoint from $F$. Indeed $`J\le k/8`$.
+* At most $`k_0/64`$ early edges are disjoint from $F$.
 
-Draw all ranks from their ordinary conditional laws given the history, including the unused ranks on $F$. For any fixed qualifying outside ranks, select $`\lceil k/2\rceil`$ vertices and links from the first condition using the outside data alone. Their unqueried ranks are now independently early with probability $`y\ge0.4`$. With probability at least $`1/2`$ at least $`k/8`$ of them are early for large $n$. Their corresponding edges are distinct and meet $F$ at different singleton contacts.
+Draw all ranks from their ordinary conditional laws given the first answers, including the unused ranks on $F$. For any fixed qualifying outside ranks, select $`\lceil k/2\rceil`$ vertices and links from the first condition using the outside data alone. Their unqueried ranks are now independently early with probability $`y\ge0.4`$. With probability at least $`1/2`$ at least $`k/8`$ of them are early for large $n$. Their corresponding edges are distinct and meet $F$ at different singleton contacts.
 
-Let $A$ be the early set in this ordinary sample, $U$ the number of edges contained in $A$, and $m_x$ the number of those edges containing $x$. It follows that in bounding the probability of the two outside conditions we may pay a factor two and require in this sample
+We must also account for edges which become early through a queried vertex of $F$. Let $D_F$ count the early edges in this sample that contain such a vertex. For any fixed $E,F$,
+
+```math
+ \mathbb E\big[Y_F\mathbf1_{\{E\text{ early, some query in }E\cap F\}}\big]
+ \le y^n\rho,\qquad \rho=\frac{y-y_0}{yp_0}=O(b/n).
+```
+
+Indeed, for this expectation we may record the second answers as well. Given that full history the probability that $E$ is early is $`y^n X_E`$. The product $`X_EY_F`$ has conditional mean multiplier $`\rho`$ on the first common query, a decision made before its answer. Before that step the product is a martingale and afterwards a supermartingale. Optional sampling proves the bound, also when $E,F$ have several common vertices.
+
+Consequently, after paying a factor two for the redraw, the contribution of samples with $`D_F>k_0/64`$ is at most
+
+```math
+ 128 e^9 p^n\sum_F\mathbb E[Y_F D_F]/k_0
+ \le 128 e^9 M^2 \rho/k_0 .
+```
+
+This is $`O(b/n)`$ per cut and scale and sums to $o(1)$. Use $`D_F\le k_0/64`$ on the remaining samples.
+
+Let $A$ be the early set in this ordinary sample, $U$ the number of edges contained in $A$, and $m_x$ the number of those edges containing $x$. The successful redraw on the remaining samples gives
 
 ```math
  U\ge k/8,\qquad U-m_x\ge k/16\quad(x\in F),\qquad
  \sum_{\substack{x\in F\\x\ \mathrm{unqueried}}}m_x\ge U/2 .       \tag{4}
 ```
 
-The last inequality holds since at most $`k_0/64`$ early edges avoid those vertices. The sample law is the same for every $F$.
+The last inequality holds since at most $`k_0/32`$ early edges avoid those vertices. Each such edge either avoids $F$ or contributes to $D_F$. The sample law is the same for every $F$.
 
 Use a common scale $n$ even though $k$ can vary with $F$ and the outside ranks. Put
 
@@ -182,17 +206,17 @@ For each $F$ satisfying (4),
  \ge\frac{n U}{2(n+U)}\,\frac{k}{16n+k}\ge\frac{k^2}{306n}.
 ```
 
-Here $`U\ge k/8`$ and $`k\le n`$. Since $`(k/n)^4\le(k/n)^2`$, the terminal degree cap therefore gives, pointwise in the ordinary sample,
+Here $`U\ge k/8`$ and $`k\le n`$. Since $`(k/n)^4\le a^2(k/n)^2`$, the terminal degree cap therefore gives, pointwise in the ordinary sample,
 
 ```math
  \sum_{F\text{ satisfying (4)}}(k(F)/n)^4\mu(F)
- \le\frac{306d}{n}\Gamma(A).
+ \le\frac{306 a^2 d}{n}\Gamma(A).
 ```
 
-The sum is over edges for which $k(F)$ was defined. We may keep all restrictions depending only on the history and outside ranks in the redraw argument, since the unused ranks have their ordinary laws. Summing (3) over $F$, paying the factor two and averaging over histories bounds the probability at this cut by
+The sum is over edges for which $k(F)$ was defined. We may keep all restrictions depending only on the history and outside ranks in the redraw argument, since the unused ranks have their ordinary laws. Summing (3) over $F$, paying the factor two and averaging over histories bounds the remaining contribution at this cut and scale by
 
 ```math
- 612 e^{10} m p^n\,\frac{d}{n}\,\mathbb E[S\Gamma(A)] .           \tag{5}
+ 612 e^9 m p^n\,\frac{a^2 d}{n}\,\mathbb E[S\Gamma(A)] .           \tag{5}
 ```
 
 ## 4. Removing the weight of the queries
@@ -234,14 +258,14 @@ Use zero for the summand at $`U=0`$. The derivative counts the loss upon deletin
  = [y^{-n}f(y)]_l^h\le m .
 ```
 
-Averaging the sum of (5) over the shifted grid contributes $n$ times the integral over $`[l,h]`$. As $`y^n p^n\le4^{-n}`$, the total probability is at most
+Averaging the sum of (5) over the shifted grid contributes $n$ times the integral over $`[l,h]`$. As $`y^n p^n\le4^{-n}`$, summing this bound over scales gives at most
 
 ```math
- 10^8 m d\int_l^h (1-y)^n \mathbb E\Gamma(A)\,dy
- \le 10^8 M^2 d\le 10^{-6}.
+ 10^8 m \sum_a a^2 d_a\int_l^h (1-y)^n \mathbb E\Gamma(A)\,dy
+ \le 10^8 M^2 \sum_a a^2 d_a\le 2\cdot10^{-6}.
 ```
 
-We used $`3\cdot612 e^{10}\lt 10^8`$. By Sections 1 and 2 and the simultaneous early-edge bound in Section 3, this event has probability at least $`1-256\cdot10^{-12}-o(1)`$. This contradiction proves (1).
+We used $`3\cdot612 e^9\lt 10^8`$ and $`\sum_a a^2 d_a\le2\cdot10^{10}b/n`$. By Sections 1 and 2 and the simultaneous early-edge bound in Section 3, even after the redraw error the probability to be covered is at least $`1-(256+e^9)\cdot10^{-12}-o(1)`$. This contradiction proves (1).
 
 The [finite verifier](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_capped.py) checks the derivative identity and the factor of two for nested families of triples on five vertices at three scales. It also checks the joint distribution in the adaptive coupling on the Fano plane. These examples do not verify the asymptotic estimates.
 
