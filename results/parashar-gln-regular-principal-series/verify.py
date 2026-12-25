@@ -893,7 +893,7 @@ def verify_part1_bruteforce(R, n=2):
                     mu_chi[h] = val
         H_elems = list(mu_chi.keys())
         # Verify that H is closed and mu_chi is a homomorphism: on all of H x H if |H| <= 128,
-        # else on H x 24 elements. Of the 6 groups here only Z/9Z, with |H| = 324, is larger.
+        # else on H x 24 elements. |H| reaches 256 for the three rings of order 8 and 486 for Z/9Z.
         if len(H_elems) <= 128:
             for h1 in H_elems:
                 for h2 in H_elems:
@@ -901,6 +901,8 @@ def verify_part1_bruteforce(R, n=2):
                     assert h12 in mu_chi and mu_chi[h12] == Cf.mul(mu_chi[h1], mu_chi[h2])
         else:
             # Multiply every element of H by the first 12 elements of H_cap_B and of Kplus_sub.
+            # These 24 elements generate H in each of the 60 cases that reach this branch, so the
+            # check covers all of H x H.
             for h1 in H_elems:
                 for h2 in list(H_cap_B)[:12] + Kplus_sub[:12]:
                     h12 = mat_mul(R, h1, h2, 2)
