@@ -66,7 +66,7 @@ class Run(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
 
-    def preflight(self, changed, status="", failing=()):
+    def preflight(self, changed, status="", failing=(), rejected=()):
         def git(*arguments):
             return {"merge-base": "abc\n", "diff": "".join(name + "\0" for name in changed), "status": status,
                     "rev-list": "2\n" if "origin/main..HEAD" in arguments else "1\n"}[arguments[0]]
@@ -77,7 +77,7 @@ class Run(unittest.TestCase):
             return name not in failing
         with patch.object(preflight, "git", git), patch.object(preflight, "run", run), patch("sys.argv", ["preflight.py"]), \
                 patch.object(preflight, "ROOT", self.root), patch.object(preflight.shutil, "which", return_value="found"), \
-                patch.object(preflight, "rejected_formulas", return_value=[]), redirect_stdout(StringIO()) as output:
+                patch.object(preflight, "rejected_formulas", return_value=rejected), redirect_stdout(StringIO()) as output:
             return preflight.main(), ran, output.getvalue()
 
     def test_only_the_checks_that_apply_are_run(self):
@@ -91,6 +91,12 @@ class Run(unittest.TestCase):
         code, ran, _ = self.preflight(["README.md"], failing={"markdown", "verification-emojis", "site tests"})
         self.assertEqual(code, 1)
         self.assertIn("site check", ran)
+
+    def test_the_site_build_is_skipped_when_a_formula_would_stop_it(self):
+        (self.root / "README.md").write_text("Let $`{\\bf d}`$.\n")
+        code, ran, output = self.preflight(["README.md"], rejected=["{\\bf d}"])
+        self.assertEqual((code, ran[-1]), (1, "site tests"))
+        self.assertIn("README.md: the site cannot render this formula", output)
 
     def test_a_formula_that_both_readers_drop_still_fails(self):
         (self.root / "NOTE.md").write_text("See [the $`a`$](b.md).\n")

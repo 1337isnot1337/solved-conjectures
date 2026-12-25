@@ -89,15 +89,18 @@ def main():
     if "README.md" in changed:
         good &= run("verification-emojis", "scripts/check_readme_verification.py")
     if any(SITE_INPUT.match(name) for name in changed):
-        for name in filter(SITE_PAGE.match, pages):
-            for problem in rejected_formulas(ROOT / name):
-                good = False
-                print(f"{name}: the site cannot render this formula. Use \\mathbf{{x}} for {{\\bf x}} and "
-                      f"\\left( \\right) for \\Bigl( \\Bigr): {problem}")
-        with TemporaryDirectory() as folder:
-            good &= (run("site tests", "scripts/test_build_site.py")
-                     & (run("site build", "scripts/build_site.py", "--base-url", "https://itsdavis.com/solved-conjectures/", "--output", folder)
-                        and run("site check", "scripts/check_site.py", folder)))
+        rejected = [(name, problem) for name in filter(SITE_PAGE.match, pages) for problem in rejected_formulas(ROOT / name)]
+        for name, problem in rejected:
+            print(f"{name}: the site cannot render this formula. Use \\mathbf{{x}} for {{\\bf x}} and "
+                  f"\\left( \\right) for \\Bigl( \\Bigr): {problem}")
+        good &= run("site tests", "scripts/test_build_site.py")
+        if rejected:
+            good = False
+            print("SKIPPED site build and site check: the build stops at the formulas above")
+        else:
+            with TemporaryDirectory() as folder:
+                good &= (run("site build", "scripts/build_site.py", "--base-url", "https://itsdavis.com/solved-conjectures/", "--output", folder)
+                         and run("site check", "scripts/check_site.py", folder))
     print("Ready to push." if good else "Fix the problems above, commit and run this again.")
     return 0 if good else 1
 
