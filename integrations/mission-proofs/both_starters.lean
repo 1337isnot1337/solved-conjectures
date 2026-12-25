@@ -15,7 +15,26 @@ open Prove2MeBuilderBlockerGeneralPosition
 
 open scoped BigOperators
 
+/-!
+# Builder–Blocker general position game: PSPACE-complete for both starters
+
+Written proof: `results/builder-blocker-general-position-complexity/PROOF.md`. Steps in file order:
+
+1. Node Kayles score game (`zN`). On the gadget graph `HV` of a CNF formula, the maximizer forces
+   size at least `L` when the quantified formula `QT` is true, and the minimizer forces less when it
+   is false (`zbL`).
+2. The written proof's host graphs `BH` (Builder starts) and `KH` (Blocker starts); the forcing
+   threshold moves from `L` to `M + L` on `BH` and to `L + 1` on `KH` (`jT`, `jU`).
+3. Hardness: acceptance by a space-bounded machine becomes a quantified CNF formula by repeated
+   squaring, and `zbb` computes the host graph in polynomial time (`jF`, `j5`, `j6`).
+4. Membership: a machine checks the input and runs a depth-first minimax search (`dfs`).
+
+The written proof cites PSPACE-hardness of Node Kayles; this file proves it for `HV` instead.
+-/
+
 namespace Prove2MeBuilderBlockerGeneralPosition.Proof_both_starters
+
+/-! ## Short aliases for Mathlib lemmas used below -/
 
 open Turing
 alias Qa:=Iff.rfl
@@ -182,6 +201,8 @@ alias XQ:=List.range_eq_range'
 alias XR:=Function.update_self
 alias XS:=List.flatMap_append
 alias XT:=Finset.card_disjSum
+/-! ## Basic lemmas: walks, the unary code and single machine steps -/
+
 lemma j3 {n:ℕ}(E:Fin n→Fin n→Prop){u v w:Fin n}{a b:ℕ}(h1:Walk E u v a)(h2:Walk E v w b):Walk E u w (a+b):=by
  obtain⟨p,he,ha,hp⟩:=h1;obtain⟨q,hc,hd,hq⟩:=h2
  refine⟨λ i↦if h:i.val≤ a then p ⟨i.val,by omega⟩ else q ⟨i.val - a,by omega⟩,
@@ -343,6 +364,8 @@ lemma YU (M:Machine)(c:Configuration M)
    | .write s=>c.1.Tape.write s⟩,headAfter a c.2):=by
  obtain⟨⟨q,T⟩,hd⟩:=c
  simp only at h;cases a<;>simp[next,TM0.step,h]
+/-! ## Wrapping a finite-state `TM0` machine as a `Machine` (`yc`) and composing machines (`yQ`) -/
+
 noncomputable def zH (Λ:Type)[Fintype Λ][Inhabited Λ]: {e:Λ≃ Fin (Fintype.card Λ - 1+1) // e default=0}:=by
  classical
  have hc:Fintype.card Λ - 1+1=Fintype.card Λ:=by
@@ -473,6 +496,11 @@ lemma zO {Γ Λ:Type}[Inhabited Γ][Inhabited Λ](δ:TM0.Machine Γ Λ)(t:ℕ): 
   ·rw[e]at h;have h1:=ih c c1 e;have h2:=Yw δ c1 c' h;omega
 lemma js (extra:ℕ)(Λ:Type)[Inhabited Λ](w:List Bool)(i:ℕ): (TM0.init (w.map (symbol extra)):TM0.Cfg (Alphabet extra) Λ).Tape.nth i = (w[i]?.map (symbol extra)).getD none:=by
  rw[←Tape.right₀_nth];simp only[TM0.init,Tape.mk₁,Tape.mk₂];rw[Tape.mk'_right₀,Wg,Xs,WJ];rfl
+/-! ## The Node Kayles score game and the formula gadget graph `HV`
+
+`zN L good p b S`: from the set `S` with `b` to move, player `p` can force a final
+size satisfying `good`. `zg` is the independent-set move rule. -/
+
 inductive zN {α:Type} [DecidableEq α] (L:Finset α→α→Prop)(good:ℕ→Prop)(p:Bool):
   Bool→Finset α→Prop
  | done {b:Bool}{S:Finset α}:(∀v,¬L S v)→ good S.card→zN L good p b S
@@ -599,6 +627,8 @@ def yu {N L:ℕ}{C:Type}[DecidableEq (HV N L C)](i:ℕ)(a:ℕ→Bool):Finset (HV
  (Finset.univ.filter (λ j:Fin N↦j.val< i)).image (λ j↦HV.lit j (a j))
 lemma yn {N L:ℕ}{C:Type}[DecidableEq (HV N L C)](i:ℕ)(a:ℕ→Bool)(v:HV N L C):v∈yu i a↔∃j:Fin N,j.val< i∧v = .lit j (a j):=by
  simp[yu,WD]
+-- `QT N Φ r a`: `Φ` with its last `r` of `N` variables quantified alternately (∃ innermost), the rest from `a`.
+
 def QT (N:ℕ)(Φ:(ℕ→Bool)→Prop):ℕ→(ℕ→Bool)→Prop
  | 0,a=>Φ a
  | r+1,a=>if r%2=0 then ∃b,QT N Φ r (Function.update a (N-(r+1)) b)
@@ -766,6 +796,8 @@ lemma jO {N L:ℕ}{C:Type}[Finite C][DecidableEq (HV N L C)]{inc:C→Fin N→Boo
   ·simp only[HA,HR];grind
   ·rw[jP];intro t ht;simp only[HA,HR];grind
   ·intro s l hx;simp only[HA,HR];grind
+-- `zbL`: a true quantified CNF formula lets the maximizer force size at least `L` on `HV`; a false one lets the minimizer force less.
+
 def zbB {N:ℕ}{C:Type}(inc:C→Fin N→Bool→Prop)(a:ℕ→Bool):Prop:=
  ∀c,∃j:Fin N,inc c j (a j)
 lemma YX {N L:ℕ}{C:Type}[DecidableEq (HV N L C)](inc:C→Fin N→Bool→Prop)(i:Fin N)(a:ℕ→Bool)(b:Bool): zg (HA inc) (yu i.val a:Finset (HV N L C)) (.lit i b):=by
@@ -827,6 +859,10 @@ lemma zbL {N L:ℕ}{C:Type}[Finite C][DecidableEq (HV N L C)]{inc:C→Fin N→Bo
     push Not at h
     obtain⟨b,hb⟩:=h;refine .move (.lit i b) (by simp;omega) (ha b) ?_
     rw[hg,hf _ rfl];exact(ih _ (by omega)).2 hb
+/-! ## The host graphs `BH` (`K_M` joined with the complement) and `KH` (one vertex `none` joined to everything, `M` leaves)
+
+`CL` is the general position move rule on a graph of diameter two (`zp`). -/
+
 def CL {W:Type}(G:W→ W→Prop)(S:Finset W)(v:W):Prop:=
  v∉S∧∀u∈S,∀w∈S,u≠w→ G v u→(G v w↔G u w)
 def BH {V:Type}(M:ℕ)(A:V→V→Prop):Fin M ⊕ V→Fin M ⊕ V→Prop
@@ -1077,6 +1113,8 @@ lemma zN.map_equiv {W W':Type}[DecidableEq W][DecidableEq W'](e:W≃ W'){A:W→ 
  | wait hb hf _ ih=>
   obtain⟨v,hv⟩:=hf;refine .wait hb ⟨e v,(hl _ _).2 hv⟩ (λ w hw↦?_)
   obtain⟨w,rfl⟩:=e.surjective w;rw[hd];exact ih w ((hl _ _).1 hw)
+/-! ## From the move rule `CL` to the definitions' `Legal` and `Force`; the two starter cases `jT` and `jU` -/
+
 lemma zp {n:ℕ}(G:SimpleGraph (Fin n))(hG:DiameterTwo G)(S:Finset (Fin n))(hS:GeneralPosition G.Adj S)(v:Fin n):Legal G S v↔CL G.Adj S v:=by
  constructor
  ·rintro⟨h1,h2⟩;exact⟨h1,(zU G hG S hS v h1).1 h2⟩
@@ -1166,6 +1204,8 @@ lemma jU {N L M:ℕ}{C:Type}[Finite C]{inc:C→Fin N→Bool→Prop}(hNL:N+5<L)(h
  ·intro hF;by_contra hq;have:=zN.map_equiv e hG (zaz (M:=M) ha (z5 inc) (by omega) (hg.2 hq))
   rw[WO]at this;exact yg G hD _ this (yr G) n (by simp) hF
  ·intro hq;have:=zN.map_equiv e hG (zbw ha (z5 inc) hM (hg.1 hq));rw[WO]at this;exact jf G hD _ this (yr G) n (by simp)
+/-! ## Rearranging blocks of quantifiers in `QT` -/
+
 lemma zcd (N:ℕ)(Φ:(ℕ→Bool)→Prop)(r:ℕ)(x:ℕ→Bool):∀(q:ℕ)(a:ℕ→Bool),r+ q≤ N →(∀a',(∀j,(j< N-(r+q)∨N-r≤j)→ a' j=a j) →(∀j,N-(r+q)≤j→ j< N-r→(N-1-j)%2=0→ a' j=x j)→ QT N Φ r a') → QT N Φ (r+q) a:=by
  intro q
  induction q with
@@ -1217,6 +1257,11 @@ lemma jw {N:ℕ}{Φ:(ℕ→Bool)→Prop}{s s':ℕ}(h:s≤ s')(h':s'≤ N)(y a:�
  have e2:N - (N-s')=s':=by omega
  rw[e]at H;have:=zbz N Φ (N-s') y (s'-s) a (by omega) H
  rwa [e1,e2]at this
+/-! ## Acceptance by a space-bounded machine as a quantified CNF formula
+
+`SqR` is reachability by repeated squaring (`zby`); `yK` is the local update of one tape cell;
+`Cls` and `zr` are the clauses (`zay`). -/
+
 structure zC (Q:Type)(N m:ℕ) where
  s1:ℕ→ℕ
  s2:ℕ→ℕ
@@ -1773,6 +1818,10 @@ lemma zay (M:Machine){W m N:ℕ}(e:Fin W≃ Fin m× zb M)(l:zC (Fin W) N m)(z0:F
    ·rw[Qn h];exact taut
   | stp p s1 s2 s3 τ=>
    exact zbS M e l z0 a h4 p s1 s2 s3 τ
+/-! ## Polynomial-time computation: a machine that streams over the input with pointer registers
+
+`za P`: the property `P` is decided by a finite automaton reading the input with pointer positions marked. -/
+
 def zQ {Γ Λ:Type}[Inhabited Γ][Inhabited Λ](δ:TM0.Machine Γ Λ)(T:ℕ)(q:Λ)(tp:Tape Γ)(q':Λ)(tp':Tape Γ):Prop:=
  ∀h:ℤ,∃h':ℤ,∃t≤ T,(zf δ)^[t] (some (⟨q,tp⟩,h))=some (⟨q',tp'⟩,h')
 lemma zQ.refl {Γ Λ:Type}[Inhabited Γ][Inhabited Λ](δ:TM0.Machine Γ Λ)(q:Λ)(tp:Tape Γ):zQ δ 0 q tp q tp:=λ h↦⟨h,0,Q7,rfl⟩
@@ -2500,6 +2549,8 @@ lemma yC {Γ:Type}[Inhabited Γ](a b:List Γ):∀L:ListBlank Γ,zm L (a ++ b)=zm
  induction a with
  | nil=>intro L;rfl
  | cons x t ih=>intro L;exact ih _
+/-! ## Padding the input (`zs`, `S0M`), the polynomial time bound (`Ys`) and two-stage maps (`zal`) -/
+
 inductive S0 (c0:ℕ):Type
  | go (first odd:Bool)
  | mvgo (odd:Bool)
@@ -2741,6 +2792,8 @@ lemma zal {A2:Type}[Finite A2](c0:ℕ)(hc0:0<c0){R1 R2:ℕ}(f1:List (Option Bool
  obtain⟨h',t,ht,e⟩:=tot 0;refine⟨t,Ys c0 R1 R2 w.length x.length u.length t hg hc ht,_,e,?_,?_⟩
  ·simp only[ja];exact hy
  ·intro i;show(tpL L2 (res.map (symbol _))).right₀.nth i=_;unfold tpL;rw[Tape.mk'_right₀,Wg,Xs,WJ];rfl
+/-! ## Numbering the formula's variables (`je`, `sc`; injective by `zaL`) -/
+
 abbrev JT (g:ℕ):=Option (Fin 4× Fin g×Bool)
 def je (m g δ:ℕ)(t:JT g)(i p:ℕ):ℕ:=
  match t with
@@ -2861,6 +2914,8 @@ lemma zaL {m g δ:ℕ}(hd:δ≤1)(s s':Option (Fin (8*(m*g*m)+δ))): SE (sc m g 
  ·simp[SE,sc]
  ·simp[SE,sc]
  ·rename_i a b;have:=Y2 (m:=m) (g:=g) hd a b a.isLt b.isLt;simp only[SE,sc,Option.some.injEq];exact this.trans (W8.symm)
+/-! ## Clause and vertex types of the output graph (`CT`, `VT`) and its adjacency (`HL`, `AA`) -/
+
 inductive CT (M:Machine):Type
  | cpA (c:zb M)(a s:Bool)
  | cpB (c:zb M)(a s:Bool)
@@ -3669,6 +3724,8 @@ lemma zaR {M:Machine}{g:ℕ}(κ:zb M≃ Fin g){m δ:ℕ}(hd:δ≤1)(hm:1< m)(x:H
  obtain⟨_,a1,a2,a3⟩:=zR κ hd hm x;unfold TV;simp only[a1,a2,Qw,Qd];cases x with
  | bon s l=>cases s<;>simp[hvc,sc]
  | _=>simp[hvc]
+/-! ## The reduction `zbb`: polynomial time (`jF`) and correct for each starter (`j5`, `j6`) -/
+
 noncomputable def gM (M:Machine):ℕ:=Fintype.card (zb M)
 noncomputable def kM (M:Machine):zb M≃ Fin (gM M):=Fintype.equivFin _
 noncomputable def KM (M:Machine):ℕ:=Nat.card (VT M (gM M))
@@ -3852,6 +3909,10 @@ lemma j6 (M:Machine)(C d:ℕ){w:List Bool}{t:ℕ}{c:Configuration M}(h:Halted M 
  rw[hi,hl]
  have hL:=zaK u.length (gM M) 1 h8 Q7;have hU:u.length^3+1≤ u.length^8:=Nat.pow_lt_pow_right hd (by omega)
  exact jW M h hb (eK (kM M) u.length) ho hm hT hW hc hL hU G ev hG
+/-! ## Membership: machines that rewrite the tape one finite-state pass at a time
+
+`yj`: a language decided by such passes is in `InPSPACE`. -/
+
 inductive SLt (B σ τ:Type):Type
  | fwd (s:σ)
  | bk (c:B)
@@ -4343,6 +4404,10 @@ lemma za.exP {A:Type}{R:ℕ}{P:List A→(Fin (R+1)→ℕ)→Prop}(h:za P): za (�
   ·exact absurd h1 (Set.notMem_empty _)
   ·exact⟨q,by omega,(hb x _ (hq q (by omega))).1 ha⟩
  ·rintro⟨q,h1,h2⟩;exact⟨_,(key x p 0 s0 ∅ _).2 (Qj ⟨q,by omega,by omega,rfl⟩),(hb x _ (hq q h1)).2 h2⟩
+/-! ## The minimax search machine
+
+State `SS`: input bits `lt`, program counter `pc` and marker tracks `tr`; `stp` is one step. -/
+
 inductive Pc where
  | ini|p0|pk|pc (fl:Bool)|ts (tn fd:Bool)|nx (tn fd:Bool)|rt (tn r:Bool)|sr (tn r:Bool)
  | hl (r:Bool)
@@ -5004,6 +5069,8 @@ def Fv (n k:ℕ)(m:ℕ→ℕ→Bool):ℕ→Bool→ List ℕ→Prop
  | f+1,tn,l=>((¬∃v,lgl n m l v)∧k≤ l.length)∨((∃v,lgl n m l v)∧if tn then
    ∃v,lgl n m l v∧Fv n k m f false (l ++ [v]) else ∀v,lgl n m l v→Fv n k m f true (l ++ [v]))
 lemma zbD (n k:ℕ)(m:ℕ→ℕ→Bool)(f:ℕ)(tn:Bool)(l:List ℕ): Fv n k m (f+1) tn l↔((¬∃v,lgl n m l v)∧k≤ l.length)∨((∃v,lgl n m l v)∧if tn then ∃v,lgl n m l v∧Fv n k m f false (l ++ [v]) else ∀v,lgl n m l v→Fv n k m f true (l ++ [v])):=Qa
+-- `dfs`: the search ends with the answer `Fv`; `zbU` equates `Fv` with `Force`.
+
 lemma dfs {bs:Bool}{L:ℕ}{lt:ℕ→Option Bool}{n k:ℕ}{m:ℕ→ℕ→Bool}(h:Vd L lt n m k): ∀f l tn,Lv n l→ n≤ l.length+ f →∃r,Rc bs (enc L lt n k (.ts tn false) 0 0 l) (enc L lt n k (.rt tn r) 0 0 l)∧(r=true↔Fv n k m f tn l):=by
  have hn:=h.hn;intro f;induction f with
  | zero=>
@@ -5074,6 +5141,8 @@ lemma zat {n:ℕ}(G:SimpleGraph (Fin n))(k:ℕ):∀f tn S,Force G k f tn S→ k�
   ·cases tn
    ·exact ih _ _ (h v hv)
    ·obtain⟨v,_,h⟩:=h;exact ih _ _ h
+-- `bdg` marks a bad pair (loop, asymmetry or distance above two); `j1`: `GOk` holds exactly for simple graphs of diameter two.
+
 def bdg (n:ℕ)(m:ℕ→ℕ→Bool)(v p:ℕ):Prop:=
  (v=p∧m v p=true)∨(¬(m v p=true↔m p v=true)) ∨
    ¬(v=p∨m v p=true∨∃u,u<n∧m u v=true∧m u p=true)
@@ -5533,6 +5602,8 @@ lemma zaX (w:List Bool):stt w=ist (zs 2 w).length (λ i↦w[i]?):=by
  ·rw[Qs (by simpa using h)];simp[h]
  ·rw[QU (by simpa using h),Wc h,Xy]
   split_ifs<;>rfl
+/-! ## Membership and hardness for both starters -/
+
 lemma language_inPSPACE (builderStarts:Bool): InPSPACE (language builderStarts):=by
  classical
  refine yX builderStarts _ (λ w↦?_)
