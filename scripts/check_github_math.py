@@ -165,6 +165,12 @@ class Passes:
         except FileNotFoundError:
             return False
 
+    def record(self, source):
+        try:
+            self.entry(source).touch()
+        except OSError:
+            pass  # An earlier run made the directory, and .git is read-only now.
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -198,7 +204,7 @@ def main():
             failures += 1
             print(f'{name}: {error}', file=sys.stderr)
         elif passes:
-            passes.entry(source).touch()
+            passes.record(source)
     print(f'Checked GitHub math rendering for {len(paths)} Markdown files.')
     if reused:
         print(f'{reused} of them passed here within the last week and were not sent again.')

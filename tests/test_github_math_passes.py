@@ -60,11 +60,17 @@ class Passes(TestCase):
             os.utime(entry, (old, old))
         self.assertEqual(self.renders('--changed-since', 'HEAD^'), 1)
 
-
     def test_works_without_a_place_to_record_passes(self):
         (self.root / '.git/github-math-passes').write_text('')
         for _ in range(2):
             self.assertEqual(self.renders('--changed-since', 'HEAD^'), 1)
+
+    def test_a_folder_that_became_read_only_does_not_fail_the_check(self):
+        (self.root / '.git/github-math-passes').mkdir()
+        with patch.object(Path, 'touch', side_effect=PermissionError):
+            for _ in range(2):
+                self.assertEqual(self.renders('--changed-since', 'HEAD^'), 1)
+                self.assertFalse(self.failed)
 
 
 if __name__ == '__main__':
