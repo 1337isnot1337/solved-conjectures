@@ -91,7 +91,7 @@ At the end of each block start one child with depth $i+1$ and parameter $q+r$. G
 
 Omit children of zero weight. The endpoint of a block is a stopping time because the next $W$ and the decision to stop are predictable. Every path to any fixed node label thus queries fresh ranks adaptively without looking at any other branch. All branches use the same original ranks. An edge may be counted more than once.
 
-If $`Q\le B`$ throughout the round, this covers every eligible $F$ in the node. Indeed, if it reaches its $(J+1)$-st query, follow the dyadic intervals containing that step's $Q$ value, starting from $`(0,B]`$. At level zero there are no steps before the interval. At level $R_*$ there are exactly $J$ queries in $F$ before the interval, since $`B2^{-R_*}\lt d^2`$ and consecutive values are separated by more than $d^2$. The increase at each refinement counts the queries in $F$ in the left half when the designated step lies in the right half, and is zero otherwise. Since $`\sum_{r\ge1}1/(2r^2)\lt1`$, one of these left halves gives the requisite child. Eligibility implies $`Y_F>0`$ all along. At any counted terminal history or leaf the total queried in $F$ is at most $`\sum_{i\ge0} an/(128\,2^i)=an/64`$.
+If $`Q\le B`$ throughout the round, this covers every eligible $F$ in the node. Indeed, if it reaches its $(J+1)$-st query, follow the dyadic intervals containing that step's $Q$ value, starting from $`(0,B]`$. At level zero there are no steps before the interval. At level $`R_*`$ there are exactly $J$ queries in $F$ before the interval, since $`B2^{-R_*}\lt d^2`$ and consecutive values are separated by more than $d^2$. The increase at each refinement counts the queries in $F$ in the left half when the designated step lies in the right half, and is zero otherwise. Since $`\sum_{r\ge1}1/(2r^2)\lt1`$, one of these left halves gives the requisite child. Eligibility implies $`Y_F>0`$ all along. At any counted terminal history or leaf the total queried in $F$ is at most $`\sum_{i\ge0} an/(128\,2^i)=an/64`$.
 
 ## 3. Why the children have small weight
 
@@ -228,8 +228,8 @@ Average the grid sum of (7) over its uniform shift. This gives $n$ times the int
 ```math
  \begin{aligned}
  10^8 M^2\sum_{\text{expanded labels}} a^2 d e^{-400s}
- &\le 10^{24} c^2 \sum_{j,s\ge0} 2^{-j}(1+j+s) 8^s e^{-400s}\\
- &\le 5\cdot 10^{24}c^2 .
+ &\le 10^{24} c^2 \sum_{j,s\ge0} 2^{-j}(1+j+s) 8^s e^{-400s}
+ \\ &\le 5\cdot 10^{24}c^2 .
  \end{aligned}
 ```
 
