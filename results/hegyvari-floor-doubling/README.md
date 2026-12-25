@@ -9,3 +9,7 @@
 - [Complete proof](PROOF.md)
 - [Independent audit and prior work](AUDIT.md)
 - [Discovery issue #446](https://github.com/1337isnot1337/solved-conjectures/issues/446)
+
+## External Lean proof of a mission statement
+
+[Strong completeness on every eligible rational-ratio line](../../integrations/prove2me/missions/hegyvari-floor-doubling/rational-ratio.lean) · [Lean proof](../../integrations/mission-proofs/rational_ratio.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the rational-ratio case: for positive $`\alpha,\beta`$ whose ratio is rational and not an integer power of two, and which are not both dyadic, the two-ray set is strongly complete. Irrational ratios are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

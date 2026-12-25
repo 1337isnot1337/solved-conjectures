@@ -46,3 +46,7 @@ If you use these results, please credit the problem authors and Cinna Davis’s 
 This goal gives a near-linear lower bound. The current result proves a stronger linear lower bound.
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of a mission statement
+
+[A sublinear transversal bound for induced-biclique-free graphs](../../integrations/prove2me/missions/erdos-611-clique-transversals/induced-biclique-upper-bound.lean) · [Lean proof](../../integrations/mission-proofs/induced_biclique_upper_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. For fixed $`s,t\ge2`$ and $`0<c<1`$, every sufficiently large $`n`$-vertex graph with no induced $`K_{s,t}`$ has a set of $`O_{c,s,t}(n/\log\log n)`$ vertices meeting every inclusion-maximal independent set of size at least $`cn`$. It says nothing about graphs containing an induced $`K_{s,t}`$, and the near-linear lower bound, the mission goal, is not part of it. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
