@@ -53,6 +53,9 @@ jobs:
       - name: Replay the original proof against the pilot statement
         if: matrix.shard == 0
         run: python check_pilot_proof.py
+      - name: Test the sync script
+        if: matrix.shard == 0
+        run: python -m unittest test_sync.py
       - name: Check this shard's curated statements
         env:
           SHARD: ${{ matrix.shard }}
