@@ -103,3 +103,7 @@ Primary source: Hong Chen, Apoorva Khare and Siddhartha Sahi,
 [arXiv:2509.19649v2](https://arxiv.org/html/2509.19649v2), Conjecture 5,
 equation (5.7). Coordination and discovery history are in
 [issue #201](https://github.com/1337isnot1337/solved-conjectures/issues/201).
+
+## External Lean proof of a mission statement
+
+[The same obstruction for every common rectangular translate](../../integrations/prove2me/missions/chen-khare-sahi-macdonald/all-rectangular-translates.lean) · [Lean proof](../../integrations/mission-proofs/all_rectangular_translates.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. For every $`r\ge0`$, at $`q=1/10`$ and $`t=9/10`$, this specializes to three variables the monic dominance-triangular family orthogonal for the stable Hall pairing in degree $`6+3r`$ and shows that the normalized difference for $`(r+4,r+2,r)`$ and $`(r+4,r+1,r+1)`$ lies outside the full real Muirhead semiring. The shared module `ChenKhareSahiSaturation.lean` already proves this nonmembership for every rectangular translate of the three-variable eigenfunctions (`shifted_counterexamples`); what this statement adds is that the same holds for the family defined by stable Hall orthogonality itself when $`r>0`$, an identification the formalization scope above leaves unestablished. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

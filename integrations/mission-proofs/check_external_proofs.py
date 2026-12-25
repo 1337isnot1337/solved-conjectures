@@ -78,6 +78,17 @@ MISSIONS = [
     "multicolor-steiner-sail/goal",
     "bks-tableau-log-concavity/goal",
     "bks-tableau-local-limit/goal",
+    "fmp-cylindric/relaxed-seam-counterexample",
+    "ferroni-higashitani-early-interior-ehrhart/unbounded-ratio",
+    "erdos-611-clique-transversals/induced-biclique-upper-bound",
+    "chen-khare-sahi-macdonald/all-rectangular-translates",
+    "hegyvari-floor-doubling/rational-ratio",
+    "lopez-pouso-segura-bessel/e-negative-decreasing",
+    "lopez-pouso-segura-bessel/k-positive-increasing",
+    "lopez-pouso-segura-quadrature/eventual-even-failure",
+    "meylender-thalmaier-truncated-square/strict-universal-bound",
+    "soukup-induced-matching-short-orders/no-short-open-decoder",
+    "steinerberger-greedy-fourier/exact-frequency",
 ]
 
 
