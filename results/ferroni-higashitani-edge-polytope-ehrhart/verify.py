@@ -45,7 +45,7 @@ def rref_solve_nonneg(A_cols, b_vec, cand_cols):
     # Build matrix incrementally via Gaussian elimination in exact Fraction
     basis_rows = []   # echelon rows of length (len(selected))
     pivots = []
-    # Actually: just run RREF on [A_cand | b] directly!
+    # Run RREF on [A_cand | b].
     m = len(cand_cols)
     M = [[Fraction(A_cols[c][r]) for c in cand_cols] + [Fraction(b_vec[r])] for r in range(n)]
     piv_cols = []

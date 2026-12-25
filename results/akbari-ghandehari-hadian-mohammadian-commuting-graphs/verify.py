@@ -334,10 +334,8 @@ def test_twisted_local_matrix_ring_lemma6b():
     frob = [0, 1, 3, 2]
 
     # L element is (a, b) representing a + u*b, with a, b in F_4.
-    # Multiplication: (a + u*b)(c + u*d) = ac + u*(frob(a)*d + b*c) since a*u = u*frob(a)?
-    # Wait: (a + u*b)(c + u*d) = ac + a*u*d + u*b*c + u*b*u*d
-    # Since a*u = u*frob(a) and u^2 = 0:
-    # = ac + u*(frob(a)*d + b*c).
+    # Since a*u = u*frob(a) and u^2 = 0, multiplication is
+    # (a + u*b)(c + u*d) = ac + a*u*d + u*b*c + u*b*u*d = ac + u*(frob(a)*d + b*c).
     def L_add(x, y):
         return (x[0] ^ y[0], x[1] ^ y[1])
 
