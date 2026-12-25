@@ -1,5 +1,5 @@
 """
-Blazing-fast exact integer verification engine for Bardakov-Kozlovskaya Conjecture 3.3(2)
+Exact integer verification engine for Bardakov-Kozlovskaya Conjecture 3.3(2)
 (Issue #174, arXiv:2305.07261, MathDB #358383).
 
 Exact definition (Bardakov-Kozlovskaya 2023, p. 5; proof.md eq. (1)-(2)):
@@ -11,58 +11,26 @@ where alpha^n = x, beta^n = y, zeta = e^{2*pi*i/n}, e_1 = x+y+z, e_2 = xy+yz+zx,
 Independent cross-verification:
   1. Direct SymPy resultant Res_u(u^n - x, (t + u)^n - (-1)^n y) for n = 1, 2, 3, 4, 6.
   2. Direct Buchstaber-Kornev n x n circulant-type determinant for n = 1, 2, 3, 4, 6.
-  3. Fast exact Newton-identity + O(n^3) symmetric-basis conversion to elementary basis
-     e_1^a e_2^b e_3^c, pushed far beyond n = 40 (e.g., all even n = 2..80)!
+  3. Exact Newton identities and conversion to the elementary basis e_1^a e_2^b e_3^c,
+     for all even n = 2..60.
 
-Fast O(n^3) exact conversion from p_n(x, y, z) = sum_{j=0}^n (-1)^j E_j(x, y) z^{n-j} to c_{a,b,c}:
+Exact conversion from p_n(x, y, z) = sum_{j=0}^n (-1)^j E_j(x, y) z^{n-j} to c_{a,b,c}:
   Write f_k(x, y) = (-1)^{n-k} E_{n-k}(x, y) (symmetric in x, y of degree n-k).
   Step A: Convert each f_k(x, y) to the 2-variable elementary basis s_1 = x+y, s_2 = x*y:
             f_k(x, y) = sum_{2q <= n-k} A[k][q] s_1^{n-k-2q} s_2^q
-          using exact peeling (just O(n^2) per k => O(n^3) total).
-  Step B: Notice e_3 = z * s_2, e_1 = s_1 + z, e_2 = s_2 + s_1 * z!
-          To extract c_{a,b,c} for c = 0, 1, ..., floor(n/3) in O(n^3) TOTAL:
-          Actually, substitute s_1 = e_1 - z and s_2 = e_2 - s_1*z = e_2 - e_1*z + z^2?
-          Even simpler & faster: peel by c = 0, 1, ..., floor(n/3) directly in (s_1, s_2, z)!
-          Wait: at z = 0, e_3 = 0, e_1 = s_1, e_2 = s_2 => the z^0 slice of R_c(s_1, s_2, z)
-          IS ALREADY Q_c(e_1, e_2) = sum_{a+2b=n-3c} c_{a,b,c} s_1^a s_2^b WITH ZERO CONVERSION!!
-          WAIT A SECOND!! CHECK THAT!!
-          At z = 0: e_1 = s_1, e_2 = s_2, e_3 = 0!
-          So R_c(s_1, s_2, 0) = sum_{b} c_{n-3c-2b, b, c} s_1^{n-3c-2b} s_2^b DIRECTLY!!
-          And then to update R_{c+1} = (R_c - Q_c(s_1+z, s_2+s_1*z)) / (z*s_2):
-          even cleaner — we can expand Q_c(s_1 + z, s_2 + s_1*z) in O(n^3)? Wait:
-          Better yet! Substitute s_2 -> 0? No, for c=0..n/3, we only need
-          the coefficient of s_2^q z^k (since degree in s_1 is fixed by homogeneity p = n - 2q - k)!
-          Let's check: expanding Q_c(s_1 + z, s_2 + s_1*z) takes ONLY O((n-3c)^3) operations?
-          Wait: Q_c(e_1, e_2) = sum_{b=0}^{m} c_b e_1^{d-2b} e_2^b has m <= n/2 terms;
-          writing u = s_1, v = s_2, z:
-            Q_c(u+z, v+u*z) = sum_b c_b (u+z)^{d-2b} (v+u*z)^b!
-          Using Horner in (u+z) or precomputing powers of (u+z) and (v+u*z), wait:
-          since homogeneity fixes u-degree from (v-deg q, z-deg k), each polynomial
-          R(u, v, z) of homogeneous degree d is just a 2D array T[q][k] (where u-deg = d - 2q - k)!
-          And multiplying by e_1 = u + z just maps T[q][k] -> T[q][k] + T[q][k-1],
-          multiplying by e_2 = v + u*z just maps T[q][k] -> T[q-1][k] + T[q][k-1]!
-          SO EVALUATING Q_c(e_1, e_2) BY HORNER IN e_2 AND e_1 TAKES ONLY O(d^2 * (d/2))?
-          EVEN BETTER! By evaluating in e_2 using Horner:
-            H = 0
-            for b from d//2 down to 0:
-              H = H * e_2 + c_b * e_1^{d - 2b}
-          At step b, H has degree <= 2*(d//2 - b), and multiplying H by e_2 = v + uz is ONLY
-          adding two shifted 2D arrays — O(d^2) operations per b, so O(d^3) per c? Wait:
-          Can we do ALL c AT ONCE in O(n^3) TOTAL instead of O(n^4)?
-          YES!! REVERSE DIRECTION (or exact triangular solve by z-degree / s_2-degree):
-          Look at the 2D array T[q][k] = [u^{n-2q-k} v^q z^k] p_n!
-          Wait: we don't even need O(n^3) for n <= 80 if we check timing — wait:
-          AT n = 80, sum_{c=0}^{26} (80-3c)^3 / 12 ~ 10^6 additions (NOT even multiplications!!
-          Just integer additions T[q-1][k] + T[q][k-1]!!)!
-          WAIT A SECOND!!
-          Multiplying by e_1 = u + z and e_2 = v + uz uses **ZERO MULTIPLICATIONS — PURE ADDITIONS**!!
-          Let's verify that!
-            In (u, v, z) with homogeneous degree d:
-            - Adding c_b * (u+z)^{d-2b} is just adding c_b * binom(d-2b, k) to row q=0!
-            - Multiplying a 2D table by e_2 = v + u*z is literally:
-              new[q][k] = old[q-1][k] + old[q][k-1]  (ONE integer addition per cell, ZERO multiplications!!).
-          And dividing R_c - Q_c(e_1, e_2) by e_3 = v * z is literally shifting T[q+1][k+1] -> T[q][k] (ZERO arithmetic!!)!
-          OMG!! THAT MEANS CONVERTING p_n TO ALL c_{a,b,c} TAKES ~0.05 SECONDS EVEN AT n = 80!!
+          by exact peeling, which takes O(n^2) operations per k.
+  Step B: Write u = s_1 and v = s_2, so e_1 = u + z, e_2 = v + u*z and e_3 = v*z.
+          Store a homogeneous polynomial of degree d as T[q][k] = [u^{d-2q-k} v^q z^k].
+          Start with R_0 = p_n and peel off c = 0, 1, ..., floor(n/3), with d = n - 3c:
+            - At z = 0 we have e_1 = u, e_2 = v and e_3 = 0. So the k = 0 column of R_c gives
+                Q_c(e_1, e_2) = sum_b c_{d-2b, b, c} e_1^{d-2b} e_2^b.
+            - Expand Q_c by Horner in e_2. For b from floor(d/2) down to 0:
+                H = H * e_2 + c_{d-2b, b, c} * e_1^{d-2b}.
+              Multiplying by e_2 = v + u*z needs one addition per entry:
+                new[q][k] = old[q-1][k] + old[q][k-1].
+              The other term adds c_{d-2b, b, c} * binom(d-2b, k) to row q = 0.
+            - R_{c+1} = (R_c - Q_c(e_1, e_2)) / e_3. Dividing by e_3 = v*z moves
+              T[q+1][k+1] to T[q][k].
 """
 
 from __future__ import annotations
@@ -107,10 +75,8 @@ def poly_mul_int(a: List[int], b: List[int]) -> List[int]:
     half = 1 << (B - 1)
     mask = (1 << B) - 1
 
-    # Pack signed polynomial using standard trick: evaluate at X = 2^B
-    # Careful with negative coefficients: split into pos and neg OR simply accumulate
-    # signed sum: A = sum a[i] * 2^{B*i}, then extract balanced digits!
-    # Note: A can be negative overall; handle sign cleanly!
+    # Pack the signed polynomial by evaluating it at X = 2^B, then extract balanced digits.
+    # The packed product can be negative, so its sign is handled separately.
     def pack(p: List[int]) -> int:
         acc = 0
         for x in reversed(p):
@@ -253,23 +219,11 @@ def compute_elementary_coeffs(n: int) -> Dict[Tuple[int, int, int], int]:
             # Check by doing the subtraction and asserting all zeros
             pass
 
-        # Compute H = Q_c(u+z, v+u*z) = sum_{b=0}^m cb[b] (u+z)^{d-2b} (v+u*z)^b
-        # Using Horner from b = m down to 0:
-        #   At step b, current H has homogeneous degree d_cur = d - 2*b (starts at d - 2m, increases by 2 each step).
-        #   Actually: Q_c(e_1, e_2) = e_1^{d-2m} * [ (...((cb[m]*e_2 + cb[m-1]*e_1^2)*e_2 + ...) ) ]?
-        #   NO, even simpler:
-        #     H starts at cb[m] * (u+z)^{d - 2m} (only q=0 row, length d-2m+1).
-        #     Wait: if H = sum_{r=0}^{s} cb[m-r] e_1^{2r + rem} e_2^{s-r}, then multiplying H by e_2 and adding
-        #     cb[b] * e_1^{d - 2b} builds Q_c(e_1, e_2) cleanly!
-        #     Let's check:
-        #       b = m:     H = cb[m] * e_1^{d - 2m}  (homog deg d - 2m? NO, if we multiply by e_2 next, deg becomes d-2m+2!)
-        #       Wait: b=m needs e_2^m * e_1^{d-2m}, b=m-1 needs e_2^{m-1} * e_1^{d-2m+2}!
-        #       Check: if H_0 = cb[m] * e_1^{d-2m} (deg d-2m),
-        #       then H_1 = H_0 * e_2 + cb[m-1] * e_1^{d-2m+2} (deg d-2m+2)!
-        #       then H_2 = H_1 * e_2 + cb[m-2] * e_1^{d-2m+4} (deg d-2m+4)!
-        #       ...
-        #       H_m = sum_{j=0}^m cb[m-j] e_1^{d-2m+2j} e_2^{m-j} = sum_{b=0}^m cb[b] e_1^{d-2b} e_2^b !!
-        #     EXACT!! AND EVERY STEP ONLY USES ADDITIONS FOR * e_2!!
+        # Compute H = Q_c(u+z, v+u*z) = sum_{b=0}^m cb[b] (u+z)^{d-2b} (v+u*z)^b by Horner in e_2:
+        #   H_0 = cb[m] * e_1^{d-2m} has degree d - 2m and only a q = 0 row.
+        #   H_j = H_{j-1} * e_2 + cb[m-j] * e_1^{d-2m+2j} has degree d - 2m + 2j.
+        #   H_m = sum_{j=0}^m cb[m-j] e_1^{d-2m+2j} e_2^{m-j} = sum_{b=0}^m cb[b] e_1^{d-2b} e_2^b.
+        # Multiplying by e_2 uses only additions.
         deg_h = d - 2 * m
         # H[q][k] for 0 <= q <= (m - b), 0 <= k <= deg_h - 2*q
         c_top = cb[m]
@@ -355,25 +309,14 @@ def cross_verify_small_n():
         _check((sp.expand(p_res - p_eng) == 0), (f"Mismatch vs SymPy resultant at n={n}!"))
 
         # Method C: Buchstaber-Kornev n x n circulant-type determinant (arXiv:2505.04296 Thm 4)
-        # Diagonal: z + (-1)^{n+1} x + y; off-diag entry (i, j) (0-indexed):
-        # For (t+u)^n - (-1)^n y = 0 mod u^n - x, the multiplication matrix of (t+u)^n in Q[u]/(u^n-x)
-        # has entries M_{i,j} = C(n, (i-j) mod n) * t^{n - ((i-j) mod n)} * (x if i < j else 1) ...
-        # Wait: let's write the exact multiplication matrix of z - (-1)^n (u + v)^n where u^n=x, v^n=y
-        # Actually M = (z - (-1)^n (x + y)) I - (-1)^n sum_{r=1}^{n-1} C(n, r) * (shift matrix for u^r v^{n-r})!
-        # Let A be the companion matrix of u^n - x (A^n = x I), B = beta I (actually scale basis by beta^i):
-        # On basis 1, u/v, ..., (u/v)^{n-1}: multiplication by (u + v)^n = v^n (1 + u/v)^n = y (1 + S)^n
-        # where S^n = x/y I! So det(z I - (-1)^n y (I + S)^n) = p_n(x, y, z)!
-        # Let's clear denominators: on basis v^{n-1}, v^{n-2}u, ..., u^{n-1}:
-        # (u + v)^n = sum_{r=0}^n C(n, r) u^r v^{n-r}; note u^r v^{n-r} acts by shifting index by r mod n,
-        # multiplying by x if wrap-around, and by y if NOT wrap-around? Wait:
-        # Check on basis e_j = u^j v^{n-1-j}:
-        #   (u^r v^{n-r}) * (u^j v^{n-1-j}) = u^{j+r} v^{2n-1-j-r}.
-        #   - If j + r < n:  = y * u^{j+r} v^{n-1-(j+r)} = y * e_{j+r}!
-        #   - If j + r >= n: = x * u^{j+r-n} v^{n-1-(j+r-n)} = x * e_{j+r-n}!
-        # Check r=0: y * e_j; r=n: x * e_j! So diagonal is z - (-1)^n (x + y) = z + (-1)^{n+1}(x + y)?
-        # Wait: check sign for n=3! p_3(x,y,z) = (x+y+z)^3 - 27xyz: diagonal of z + x + y gives (x+y+z)^3!
-        # Check for n=2: p_2(x,y,z) = (x+y+z)^2 - 4(xy+yz+zx) = z^2 - 2z(x+y) + (x-y)^2:
-        #   z - (x+y) on diagonal, off-diag -2y (lower) and -2x (upper) => (z-x-y)^2 - 4xy = z^2 - 2z(x+y) + (x-y)^2! EXACT!!
+        # p_n(x, y, z) = det(z I - (-1)^n N), where N is multiplication by
+        #   (u + v)^n = sum_{r=0}^n C(n, r) u^r v^{n-r},   u^n = x, v^n = y,
+        # on the basis e_j = u^j v^{n-1-j}, 0 <= j < n. Each term shifts the basis:
+        #   (u^r v^{n-r}) * e_j = u^{j+r} v^{2n-1-j-r} = y * e_{j+r}    if j + r < n,
+        #                                              = x * e_{j+r-n}  if j + r >= n.
+        # The terms r = 0 and r = n give the diagonal entry z - (-1)^n (x + y).
+        # For n = 2 the off-diagonal entries are -2y (lower) and -2x (upper), and the determinant
+        # is (z-x-y)^2 - 4xy = z^2 - 2z(x+y) + (x-y)^2 = p_2(x, y, z).
         M = sp.zeros(n, n)
         sgn_n = (-1)**n
         for j in range(n):
