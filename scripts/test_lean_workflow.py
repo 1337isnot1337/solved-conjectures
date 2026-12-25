@@ -9,8 +9,10 @@ import tarfile
 import tempfile
 import textwrap
 import unittest
+from unittest.mock import patch
 
 from plan_accepted_lean import always_full
+import plan_lean_prebuild
 from plan_lean_prebuild import partition, plan
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -147,6 +149,19 @@ class ImportGroupTests(unittest.TestCase):
         expected = [["L", "Base", "R", "Extra"], ["X", "Y", "Z"]]
         self.assertEqual(partition(modules, graph, 2), expected)
         self.assertEqual(partition(modules, dict(reversed(list(graph.items()))), 2), expected)
+
+    def test_measured_seconds_move_components_but_never_drop_one(self):
+        modules = ["A", "B", "C", "D", "E"]
+        graph = {"A": set(), "B": {"A"}, "C": set(), "D": set(), "E": set()}
+        self.assertEqual(partition(modules, graph, 2), [["A", "B", "E"], ["C", "D"]])
+        slow = {"D": 1000, "Retired": 9000}
+        with patch.object(plan_lean_prebuild, "COMPONENT_SECONDS", slow):
+            groups = partition(modules, graph, 2)
+        self.assertEqual(groups, [["D"], ["A", "B", "C", "E"]])
+        with patch.object(plan_lean_prebuild, "COMPONENT_SECONDS", slow), \
+                patch.object(plan_lean_prebuild, "GROUP_MODULES", 3):
+            groups = partition(modules, graph, 2)
+        self.assertEqual(groups, [["D", "E"], ["A", "B", "C"]])
 
     def test_malformed_groups_fail_closed(self):
         for modules, graph, count in (
