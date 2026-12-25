@@ -8,7 +8,7 @@ Let $`A`$ be a set of nonnegative integers. Let $`r(n)`$ count ordered represent
  \rho=\limsup_{x\uparrow 1}(1-x)\sum_{n\notin A+A}x^n .
 ```
 
-**Theorem.** If $`\rho\le 0.253`$, then $`\limsup r(n)\ge6`$. If $`\rho\le0.007`$, then $`\limsup r(n)\ge8`$. Upper natural density may replace upper Abel density in both statements, by summation by parts.
+**Theorem.** If $`\rho\le 0.253`$, then $`\limsup r(n)\ge6`$. If $`\rho\le0.007`$, then $`\limsup r(n)\ge8`$. Upper natural density may replace upper Abel density in both statements, by summation by parts. Section 5 strengthens each conclusion to a uniform positive lower bound for the mean square contributed by the indicated tail.
 
 [Li and Zhang, Theorem 1](https://arxiv.org/abs/2605.30922) obtained six below $`7/32`$ in upper natural density. [Jana Hesse, Theorem 1.1 and Section 6](https://github.com/azxer-gif/erdos-turan-lower-bound-8/blob/17cf026ab0fbc9e91d472743cad5284777e017f6/erdos-turan-lower-bound-8-v0.1.0.pdf) obtained thresholds of about 0.247761 and 0.006317 and identified an obstacle to reaching a quarter in her finite analytic relaxations. We use her logarithmic averaging and derivative matrices. The additional constraints keep track of **which two representations have the same sum**. In particular, each ordered pair with unequal entries contributes two prescribed terms to a joint measure. The first bound crosses a quarter. Neither bound settles [Erdős and Turán's unboundedness question, p. 215](https://old.renyi.hu/~p_erdos/1944-02.pdf#page=5).
 
@@ -146,7 +146,36 @@ This is a contradiction in each case. The floating-point optimization used to fi
 * https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/cap4-n7.json
 * https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/cap6-n7.json
 
-## 5. Why higher degrees alone do not give ten
+## 5. A lower mean without an upper bound on the counts
+
+In fact for each row there is an absolute $`c_D>0`$ such that every $`A`$ with $`\rho\le\rho_0`$ satisfies
+
+```math
+ \liminf_{X\to\infty}\frac1X
+ \sum_{\substack{n\le X\\ r(n)\ge D+2}}r(n)^2\ge c_D .
+```
+
+Here the constants are qualitative. One cannot deduce positive density of the tail from this statement alone.
+
+Suppose there were no uniform positive bound. For arbitrarily large integers $`j`$ we could choose a set with $`\rho\le\rho_0`$ and arbitrarily large $`X\ge j^8`$ such that the displayed sum is at most $`X/j^4`$. Put $`T=\log j`$, rounding down only the exponent of the angular cutoff $`h`$. Average as before on
+
+```math
+ j/X\le y\le j^2/X,\qquad \frac{dy}{Ty}.
+```
+
+We can insist that the Abel mass of the omissions is at most $`\rho_0+1/j`$ at every one of these scales, since we choose $`X`$ after choosing the set. Truncate the set at $`X/2`$ and use its actual counts and series below. The counts through $`X/2`$ are unchanged and there are no sums above $`X`$. This costs at most $`O(e^{-j})`$ in the omission bound. The total square mass through $`X`$ is $`O(X)`$ before and after truncation, hence the truncated set has $`O(\sqrt X)`$ elements by Cauchy–Schwarz.
+
+In forming moment limits one can now give the empty measure to every sum of odd multiplicity or multiplicity above $`D`$. Indeed the sum of squares on all such exceptional levels is at most
+
+```math
+ X/j^4+O_D(\sqrt X).
+```
+
+The first term covers the large levels and the second counts the remaining diagonal sums. Multiplying by $`y`$ gives $`o(1)`$ uniformly. This proves negligible Abel mass and negligible contribution to every moment of Sections 1 and 2. More explicitly for angular estimates, dropping exceptional frequencies in any product $`F_iF_j`$ or any $`G_i`$ changes its squared error norm by at most a constant times this last bound, by Parseval and boundedness of $`x^m e^{-x}`$ for fixed $`m`$. The products after dropping these frequencies have bounded norms. Their inner products with either angular weight therefore change by $`o(1)`$. Use the unaltered factors in all Gram matrices and the clipped coefficients only in computing their limits.
+
+The shift estimate for (3) still holds since $`Ty\to0`$, and the endpoint estimate still costs $`O(1/T)`$. To see that the actual $`D_i`$ remain bounded, square the defining sum and bound it by a constant times $`2y\sum_n r(n)e^{-yn}`$, using $`(yn)^{2i}e^{-yn}=O_i(1)`$. The regular levels contribute a bounded amount. For the exceptional ones apply Cauchy–Schwarz with their unweighted square sum above and $`\sum_n e^{-2yn}=O(1/y)`$. This also bounds the derivative integration endpoints. Thus the full system, including (1) and (2), holds in the limit. The same two rational certificates give a contradiction.
+
+## 6. Why higher degrees alone do not give ten
 
 The constraints above admit the following model at $`D=8`$ with no omissions, even if the degree cutoff is removed. This is a model of the moment inequalities. It gives no set of integers.
 
