@@ -14,7 +14,7 @@ The question at https://www.erdosproblems.com/560 asks for the size Ramsey numbe
 
 A count of distinct column vectors alone gives only the lower bound $`\log_2(\beta n2^n/(n-1))`$ on rank, since every vector can occur at most $`n-1`$ times. We obtain a linear excess by repeatedly choosing a block of rows subject to one parity constraint. The constraint raises the fraction of surviving columns. We must also keep almost all of the chosen rows linearly independent so that this operation can be repeated in smaller quotients.
 
-This is a restriction on possible colorings. It leaves the unrestricted size Ramsey problem open.
+This is a restriction on possible colorings. It leaves the unrestricted size Ramsey problem open. A second note at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/STARS.md gives the threshold, to within one column, for forcing by a fixed weighted average of common-neighbor counts.
 
 ## A parity estimate
 
