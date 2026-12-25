@@ -1659,6 +1659,20 @@
       ]
     },
     {
+      "id": "erdos-901-property-b",
+      "title": "An iterated-logarithm lower bound for Property B",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2",
+      "scope": "For all sufficiently large positive integers n, every finite n-uniform hypergraph with no proper two-coloring has strictly more than 10⁻¹² · 2ⁿ · √(n / log log n) edges. Both logarithms are natural.",
+      "difficulty": "advanced",
+      "mission": "erdos-901-property-b",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/0b445174afdbe076f46cc546207b28c0e59e7453/research/erdos-901-property-b/CAPPED.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/0b445174afdbe076f46cc546207b28c0e59e7453/research/erdos-901-property-b/CAPPED-AUDIT.md",
+      "catalogue": [
+        "erdos-901-property-b"
+      ]
+    },
+    {
       "id": "erdos-arbitrary-cardinal-bipartization",
       "title": "Erdős’s arbitrary-cardinal bipartization conjecture",
       "status": "written_unformalized",

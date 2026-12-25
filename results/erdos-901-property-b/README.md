@@ -1,8 +1,10 @@
 # Erdős–Lovász Property B problem
 
-**Partial result.** A small obstruction to two-coloring must contain a large family in which we can mark a fixed fraction of each edge. Within one edge, **every** subset of the marked vertices of a specified size must occur together in exponentially many edges of this family.
+**Partial result.** For sufficiently large $n$, every $n$-uniform hypergraph without a proper two-coloring has more than $`10^{-12}\,2^n\sqrt{n/\log\log n}`$ edges. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED.md) uses a capped second moment in a random ordering. [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED-AUDIT.md)
 
-**Lean status:** partial. The internal codegree theorem is formalized; the exact-intersection theorems are not. [Lean scope](FORMALIZATION.md)
+A small obstruction to two-coloring must contain a large family in which we can mark a fixed fraction of each edge. Within one edge, **every** subset of the marked vertices of a specified size must occur together in exponentially many edges of this family.
+
+**Lean status:** partial. The internal codegree theorem is formalized; the new lower bound and the exact-intersection theorems have written proofs only. [Lean scope](FORMALIZATION.md)
 
 [Proof](CODEGREES.md) · [Sources and audit](AUDIT.md) · [Finite checks](check_codegrees.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
 
@@ -10,7 +12,19 @@
 
 [Erdős Problem 901](https://www.erdosproblems.com/901) asks for the order of the minimum number $m(n)$ of edges in an $n$-uniform hypergraph of chromatic number three. This is also the minimum for failure of Property B, the existence of a coloring with two colors in which no edge is monochromatic. Indeed in an edge-minimal obstruction one can delete an edge, two-color the remainder and use a third color on one vertex of the deleted edge, for $`n\ge2`$.
 
-[Erdős and Lovász, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2) suggested order $`n2^n`$. The structural result below leaves this question open.
+[Erdős and Lovász, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2) suggested order $`n2^n`$. The order remains open.
+
+## Lower bound on the number of edges
+
+The [capped second moment proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED.md) gives
+
+```math
+ m(n)>10^{-12}\,2^n\sqrt{\frac{n}{\log\log n}}
+```
+
+for all sufficiently large $n$. Relative to the [Radhakrishnan–Srinivasan bound](https://doi.org/10.1002/%28SICI%291098-2418%28200001%2916%3A1%3C4%3A%3AAID-RSA2%3E3.0.CO%3B2-2), this improves the order of the lower estimate by a factor $`\sqrt{\log n/\log\log n}`$. The small constant is chosen for the proof.
+
+Expose vertices of high conditional degree during a random greedy coloring. For a possible failing edge, integrate over the unexamined ranks on that edge and then draw them again independently. These fresh ranks complete many early edges meeting the failing edge in just one vertex. Counting how many early edges disappear when one vertex is removed bounds the probability of this event across all rank thresholds.
 
 ## What the codegree theorem forces
 
