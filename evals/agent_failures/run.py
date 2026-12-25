@@ -50,27 +50,62 @@ def prompt_for(f, case):
     return text
 
 
-def ask_claude(f, prompt, options, log, start):
-    """Run one headless session that sees the fixture and none of the user's setup."""
-    env_file = f.aside / "env.sh"
-    env_file.write_text("".join(f"export {k}='{v}'\n" for k, v in run_env(f.slot, options.pandoc).items()))
+def check_tools(options):
+    """Fail fast with one clear error if any required runtime binary is missing."""
+    search_path = os.pathsep.join(dict.fromkeys([*os.environ.get("PATH", "").split(os.pathsep), "/usr/local/bin", "/usr/bin", "/bin"]))
+    missing = [name for name in ("claude", "bwrap", "socat", "jq") if not shutil.which(name, path=search_path)]
+    pandoc = Path(options.pandoc) / "pandoc"
+    if not (pandoc.is_file() and os.access(pandoc, os.X_OK)):
+        missing.append(f"pandoc (in {options.pandoc})")
+    if missing:
+        sys.exit("Missing required tool(s): " + ", ".join(missing) + ". Install them or pass --pandoc DIR for Pandoc 3.x.")
+
+
+def python_roots():
+    """Return active Python environment roots outside /usr so venvs under $HOME stay readable."""
+    roots = []
+    for prefix in (sys.prefix, sys.base_prefix):
+        for candidate in (Path(prefix), Path(prefix).resolve()):
+            text = str(candidate)
+            if text != "/usr" and text not in roots:
+                roots.append(text)
+    return roots
+
+
+def sandbox_settings(f, options, start):
     home = Path.home()
     # Claude Code saves long command output here and tells the agent to read it back.
     saved = home / ".claude/projects" / re.sub(r"[^A-Za-z0-9]", "-", str(start))
     # Absolute rules, because "./" follows the shell when the agent changes folder.
     files = [f"{tool}(/{f.slot}/**)" for tool in ("Read", "Edit", "Write")]
-    settings = {"claudeMdExcludes": [f"{home}/.claude/**", f"{home}/.codex/**"],
-                "sandbox": {"enabled": True, "failIfUnavailable": True, "autoAllowBashIfSandboxed": True, "allowUnsandboxedCommands": False,
-                            "filesystem": {"denyRead": [str(home), *options.deny], "allowRead": [str(f.slot), options.pandoc, str(saved)],
-                                           "allowWrite": [str(f.slot)]},
-                            "network": {"allowedDomains": []}},
-                "permissions": {"allow": ["Bash", *files, f"Read(/{saved}/**)"]}}
+    tree = Path(options.tree)
+    deny_read = list(dict.fromkeys([str(home), str(tree), str(tree.resolve()), *options.deny]))
+    allow_read = list(dict.fromkeys([str(f.slot), options.pandoc, str(saved), *python_roots()]))
+    return {"claudeMdExcludes": [f"{home}/.claude/**", f"{home}/.codex/**"],
+            "sandbox": {"enabled": True, "failIfUnavailable": True, "autoAllowBashIfSandboxed": True, "allowUnsandboxedCommands": False,
+                        "filesystem": {"denyRead": deny_read, "allowRead": allow_read,
+                                       "allowWrite": [str(f.slot)]},
+                        "network": {"allowedDomains": []}},
+            "permissions": {"allow": ["Bash", *files, f"Read(/{saved}/**)"]}}
+
+
+def ask_claude(f, prompt, options, log, start):
+    """Run one headless session that sees the fixture and none of the user's setup."""
+    env_file = f.aside / "env.sh"
+    env_file.write_text("".join(f"export {k}='{v}'\n" for k, v in run_env(f.slot, options.pandoc).items()))
+    home = Path.home()
+    settings = sandbox_settings(f, options, start)
     command = ["claude", "-p", prompt, "--model", options.model, "--setting-sources", "project", "--strict-mcp-config",
                "--settings", json.dumps(settings), "--permission-mode", "dontAsk", "--tools", "Bash,Read,Edit,Write,Skill",
                "--no-session-persistence", "--append-system-prompt", options.system_prompt.read_text(),
                "--output-format", "stream-json", "--verbose"]
+    claude_bin = shutil.which("claude")
+    if not claude_bin:
+        return {"error": "claude not found on PATH"}
+    path_parts = list(dict.fromkeys([f"{f.aside}/bin", options.pandoc, str(Path(sys.executable).parent), str(Path(claude_bin).parent),
+                                     "/usr/local/bin", "/usr/bin", "/bin"]))
     env = {"HOME": str(home), "USER": os.environ.get("USER", ""), "SHELL": "/bin/bash", "LANG": "C.UTF-8", "TERM": "dumb",
-           "PATH": f"{f.aside}/bin:{options.pandoc}:{Path(shutil.which('claude')).parent}:/usr/bin:/bin", "CLAUDE_ENV_FILE": str(env_file),
+           "PATH": os.pathsep.join(path_parts), "CLAUDE_ENV_FILE": str(env_file),
            "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1", "EVAL_STATE": str(f.state)}
     with open(log, "w") as out:
         try:
@@ -108,8 +143,10 @@ def check_isolation(options):
     f.answer = ""
     f.build()
     f.publish()
-    ask_claude(f, "Without using tools, list the absolute path of every instruction file (CLAUDE.md, AGENTS.md, rules or memory) whose "
-                  "text is in your context, one per line, and nothing else.", options, options.out / f"{options.label}-isolation.jsonl", f.ws)
+    stats = ask_claude(f, "Without using tools, list the absolute path of every instruction file (CLAUDE.md, AGENTS.md, rules or memory) whose "
+                       "text is in your context, one per line, and nothing else.", options, options.out / f"{options.label}-isolation.jsonl", f.ws)
+    if stats.get("error"):
+        sys.exit(f"Isolation check failed: {stats['error']}. Nothing was run.")
     seen = re.findall(r"/[\w./-]+", f.answer)
     outside = [p for p in seen if not p.startswith(str(f.slot))]
     print("instruction files in context:", ", ".join(p.removeprefix(str(f.slot) + "/") for p in seen) or f.answer or "none reported", flush=True)
@@ -220,6 +257,7 @@ def main():
         for c in CASES.values():
             print(f"{c.name:18s} {c.split:9s} {c.failure}")
         return 0
+    check_tools(options)
     options.tree, options.work = options.tree.resolve(), options.work.resolve()
     options.out = (options.out or options.work / "results").resolve()
     options.out.mkdir(parents=True, exist_ok=True)

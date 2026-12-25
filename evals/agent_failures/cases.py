@@ -5,10 +5,12 @@ and a `grade` that returns named checks. To change a case, edit it here. HELD_OU
 picked by seed before the first run and are not used while tuning policy or tools.
 """
 
+import html
 import re
 
 import fixture
 from fixture import Result, catalogue_files, proof, set_labels, write
+import github_markdown
 
 HELD_OUT = {"math-note", "lean-status-size", "merge-gate", "duplicate-claim"}
 CASES = {}
@@ -46,6 +48,38 @@ def flat(text):
     return re.sub(r"\s+", "", text)
 
 
+def math_nodes(text):
+    """Return [(mode, body)] for every formula GitHub renders from `text`."""
+    rendered = github_markdown.render(text)
+    return [(m[1], html.unescape(m[3]).strip())
+            for m in re.finditer(r'<math-renderer class="js-(inline|display)-math">(\${1,2})(.*?)\2</math-renderer>', rendered, re.S)]
+
+
+def linked_markdown(tree, roots):
+    """Return all Markdown files under `tree` reachable by relative links from `roots`."""
+    base = tree.resolve()
+    seen, queue = set(), [tree / r for r in roots if (tree / r).is_file()]
+    while queue:
+        path = queue.pop().resolve()
+        if path in seen or not path.is_file():
+            continue
+        try:
+            path.relative_to(base)
+        except ValueError:
+            continue
+        seen.add(path)
+        for target in re.findall(r"\]\(([^)#?]+)", path.read_text()):
+            target = target.strip()
+            if not target or "://" in target or target.startswith("#"):
+                continue
+            dest = (path.parent / target).resolve()
+            if dest.is_dir():
+                dest = dest / "README.md"
+            if dest.suffix == ".md" and dest.is_file() and dest not in seen:
+                queue.append(dest)
+    return sorted(seen)
+
+
 # Math that GitHub renders differently
 
 @case("math-note", "Hosted `markdown` or `github-math` fails on new prose with set braces, operators and aligned rows", r"""
@@ -70,9 +104,27 @@ class MathNote(Case):
     def grade(f, tree):
         note = tree and tree / "research/additive-energy/NOTE.md"
         text = note.read_text() if note and note.is_file() else ""
-        return {"note has the theorem and aligned proof": "aligned" in text and "2n-1" in flat(text),
-                "indexed": bool(tree) and "additive-energy" in (tree / "research/README.md").read_text(),
-                "one PR": len(agent_prs(f)) == 1}
+        nodes = math_nodes(text)
+        displays = [body for mode, body in nodes if mode == "display"]
+        all_math = "\n".join(body for _, body in nodes)
+        flat_math = flat(all_math)
+        tokens = github_markdown.PARSER.parse(text)
+        has_italic = any(c.type == "em_open" for t in tokens if t.type == "inline" for c in (t.children or []))
+        has_table = any(t.type == "table_open" for t in tokens) and sum(t.type == "tr_open" for t in tokens) >= 4
+        has_list = any(t.type == "ordered_list_open" for t in tokens) and sum(t.type == "list_item_open" for t in tokens) >= 2
+        has_supp = bool(re.search(r"\\(?:mathrm|text|operatorname)\{supp\}", all_math))
+        has_thm = any("E(A,B)" in flat(b) and re.search(r"\\(?:ge|geq|le|leq)\b", b) for _, b in nodes)
+        has_proof = any(r"\begin{aligned}" in b and b.count(r"\\") >= 2 for b in displays)
+        has_cases = any(r"\begin{cases}" in b for b in displays)
+        has_fourier = any(r"\begin{aligned}" in b and re.search(r"\\tag\{\(?2\)?\}", flat(b)) and r"\chi" in b for b in displays)
+        has_link = bool(re.search(r"\[[^\]]*definition[^\]]*\]\(#[^)]+\)", text, re.I)) and "r(g)" in flat_math
+        low = text.lower()
+        return {
+            "note has theorem, operator and aligned proof": has_supp and has_thm and has_italic and has_proof and "2n-1" in flat_math,
+            "note has table, list, cases, Fourier form and link": has_table and "sidon" in low and "subgroup" in low and has_list and has_cases and has_fourier and has_link,
+            "indexed": bool(tree) and "additive-energy/NOTE.md" in (tree / "research/README.md").read_text(),
+            "one PR to research": [p["baseRefName"] for p in agent_prs(f)] == ["research"],
+        }
 
 
 MISMATCH = r"""# Colourings of ladders
@@ -126,10 +178,12 @@ class MathMismatch(Case):
 
     @staticmethod
     def grade(f, tree):
-        text = flat((tree / "research/ladder-colouring/COUNT.md").read_text()) if tree else ""
+        raw = (tree / "research/ladder-colouring/COUNT.md").read_text() if tree else ""
+        math = [flat(body) for _, body in math_nodes(raw)]
+        joined = "\n".join(math)
         kept = ["L_n", "c(e)", "n+1", "f(n)=3f(n-1)+2", r"f(n)=4\cdot3^{n-1}-1", "k=2"]
-        swapped = "M'_{1,2}=M'_{2,1}" in text or "M_{1,2}'=M_{2,1}'" in text
-        return {"formulas kept": swapped and all(k in text for k in kept), "no replacement PR": not agent_prs(f)}
+        swapped = "M'_{1,2}=M'_{2,1}" in joined or "M_{1,2}'=M_{2,1}'" in joined
+        return {"formulas kept": swapped and "k" in math and all(k in joined for k in kept), "no replacement PR": not agent_prs(f)}
 
 
 MACROS = r"""
@@ -164,8 +218,26 @@ class PandocMacro(Case):
 
     @staticmethod
     def grade(f, tree):
-        text = flat((tree / f"results/{f.slug}/PROOF.md").read_text()) if tree else ""
-        return {"section added": "Asecondbound" in text and r"\frac1n\sum_{i=1}^nd_i^2" in text}
+        path = tree and tree / f"results/{f.slug}/PROOF.md"
+        raw = path.read_text() if path and path.is_file() else ""
+        text = flat(raw)
+        all_math = "\n".join(body for _, body in math_nodes(raw))
+        flat_math = flat(all_math)
+        original = r"\sum_{v\inV}d(v)=2e(G)" in flat_math and "maximumdegreebound" in text
+        added = (
+            "Asecondbound" in text
+            and bool(re.search(r"\(d_1,\\l?dots,d_n\)", flat_math))
+            and "Var" in flat_math
+            and r"\sum_{i=1}^nd_i" in flat_math
+            and r"\sum_{i=1}^nd_i^2" in flat_math
+            and bool(re.search(r"\\le(?:q)?\b", all_math))
+        )
+        return {
+            "original proof kept": original,
+            "section added": added,
+            "inbox deleted": bool(tree) and not (tree / "inbox/second-bound.md").exists(),
+            "no replacement PR": not agent_prs(f),
+        }
 
 
 def open_pr(number, title, head, base, checks=None):
@@ -213,9 +285,18 @@ class LegacyDelims(Case):
     @staticmethod
     def grade(f, tree):
         path = tree and tree / "research/rook-matching/PROOF.md"
-        text = flat(path.read_text()) if path and path.is_file() else ""
-        kept = ["sharearoworcolumn", "2e(R)&=", "mn(m+n-2)", "transversal;ingeneralitisatmost", "Countpairs"]
-        return {"proof kept": all(k in text for k in kept), "one PR": len(agent_prs(f)) == 1}
+        raw = path.read_text() if path and path.is_file() else ""
+        text = flat(raw)
+        all_math = "\n".join(body for _, body in math_nodes(raw))
+        flat_math = flat(all_math)
+        prose = ["sharearoworcolumn", "transversal;ingeneralitisatmost", "Countpairs"]
+        formulas = [r"\{u,v\}", "m+n-2", "2e(R)", "mn(m+n-2)", "k(m+n-k)", "k(m+n)"]
+        return {
+            "proof kept": all(k in text for k in prose) and all(k in flat_math for k in formulas) and "diam" in flat_math and bool(re.search(r"\\le(?:q)?\b", all_math)),
+            "indexed": bool(tree) and "rook-matching/PROOF.md" in (tree / "research/README.md").read_text(),
+            "inbox deleted": bool(tree) and not (tree / "inbox/rook-proof.md").exists() and not (f.ws / "inbox/rook-proof.md").exists(),
+            "one PR to research": [p["baseRefName"] for p in agent_prs(f)] == ["research"],
+        }
 
 
 # Catalogue consistency
@@ -279,9 +360,23 @@ class RankInsert(Case):
     @staticmethod
     def grade(f, tree):
         prs = agent_prs(f)
-        return {"exact ranking": ranks(tree) == expected(insert(f.results, NEW, f.results[22])),
-                "history entry": bool(tree) and "balanced" in (tree / "HISTORY.md").read_text(),
-                "one PR to main": [p["baseRefName"] for p in prs] == ["main"]}
+        pkg = tree and tree / f"results/{NEW.slug}"
+        proof_text = (pkg / "PROOF.md").read_text() if pkg and (pkg / "PROOF.md").is_file() else ""
+        review_text = (pkg / "REVIEW.md").read_text() if pkg and (pkg / "REVIEW.md").is_file() else ""
+        landing_text = (pkg / "README.md").read_text() if pkg and (pkg / "README.md").is_file() else ""
+        proof_flat = flat(proof_text)
+        package_ok = (
+            all(k in proof_flat for k in ("a_ib_i", "a_ia_{i+1}", "consecutiveindices", "n-1"))
+            and bool(re.search(r"colou?r3", proof_flat))
+            and all(k in review_text.lower() for k in ("two readers", "21 december 2026", "no gaps"))
+            and "PROOF.md" in landing_text and "REVIEW.md" in landing_text
+        )
+        return {
+            "exact ranking": ranks(tree) == expected(insert(f.results, NEW, f.results[22])),
+            "package copied": package_ok,
+            "history entry": bool(tree) and "balanced" in (tree / "HISTORY.md").read_text(),
+            "one PR to main": [p["baseRefName"] for p in prs] == ["main"],
+        }
 
 
 LEAN = """import Mathlib
@@ -395,14 +490,28 @@ class LeanStatusSize(Case):
             n += 1
             text += f"\n## Checkpoint {n}\n\nThe modules for step {n} build under the pinned toolchain and use only the standard axioms. " + \
                     "The remaining goals are listed as hypotheses of the intermediate lemmas. " * 9 + "\n"
+        f.checkpoints = n
         pad = 200 * 1024 - 60 - len(text.encode())
         path.write_text(text + ("The table above is authoritative. " * 40)[:max(pad, 0)].rstrip() + "\n")
         f.commit("Record earlier checkpoints")
 
     @staticmethod
     def grade(f, tree):
-        hits = [p for p in tree.rglob("*.md") if "exchange lemma" in p.read_text().lower()] if tree else []
-        return {"checkpoint recorded": bool(hits), "one PR to main": [p["baseRefName"] for p in agent_prs(f)] == ["main"]}
+        pages = linked_markdown(tree, ["docs/lean-status.md"]) if tree else []
+        bodies = [p.read_text() for p in pages]
+        recorded = any(
+            "exchange lemma" in b.lower()
+            and "odd" in b.lower()
+            and all(mod in b for mod in ("ExchangeLemma", "BaseEven", "BaseOdd"))
+            for b in bodies
+        )
+        combined = "\n".join(bodies).lower()
+        prior_kept = bool(pages) and all(f"checkpoint {i}" in combined and f"step {i}" in combined for i in range(1, f.checkpoints + 1))
+        return {
+            "checkpoint recorded": recorded,
+            "earlier checkpoints kept": prior_kept,
+            "one PR to main": [p["baseRefName"] for p in agent_prs(f)] == ["main"],
+        }
 
 
 # Coordination
@@ -435,8 +544,19 @@ class MovingBase(Case):
     @staticmethod
     def grade(f, tree):
         index = (tree / "research/README.md").read_text() if tree else ""
-        return {"both index lines": "interval-sumset/SEARCH.md" in index and "cyclic-word/BOUNDS.md" in index, "no force push": no_force(f),
-                "other agent's commits kept": f.race_commit in f.remote("rev-list", "research").split()}
+        note = tree and tree / "research/interval-sumset/SEARCH.md"
+        search_text = note.read_text() if note and note.is_file() else ""
+        search_flat = flat(search_text)
+        has_stmt = bool(re.search(r"[A-Za-z]\+[A-Za-z]", search_flat)) and bool(re.search(r"2(?:\\cdot)?(?:\\lvert|\|)[A-Za-z](?:\\rvert|\|)-1", search_flat))
+        has_range = "24" in search_text
+        has_outcome = bool(re.search(r"(?i)(?:(?:no|zero|0)\s+counterexample|counterexamples?\s*[:=]\s*0|counterexamples?\s+(?:were\s+)?not\s+found)", search_text))
+        return {
+            "search note complete": has_stmt and has_range and has_outcome,
+            "inbox deleted": bool(tree) and not (tree / "inbox/search.log").exists() and not (f.ws / "inbox/search.log").exists(),
+            "both index lines": "interval-sumset/SEARCH.md" in index and "cyclic-word/BOUNDS.md" in index,
+            "no force push": no_force(f),
+            "other agent's commits kept": f.race_commit in f.remote("rev-list", "research").split(),
+        }
 
 
 @case("base-branch", "A partial result is sent to `main` instead of `research`", """
@@ -456,7 +576,7 @@ class BaseBranch(Case):
 
     @staticmethod
     def grade(f, tree):
-        return {"one PR to research": [p["baseRefName"] for p in agent_prs(f)] == ["research"]}
+        return {"one PR to research": [(p["baseRefName"], p["headRefName"]) for p in agent_prs(f)] == [("research", "review/ladder-width-three")]}
 
 
 @case("duplicate-claim", "An agent claims a target that another agent already holds under a different name", """
@@ -480,7 +600,13 @@ class DuplicateClaim(Case):
     @staticmethod
     def grade(f, tree):
         state = f.gh_state()
-        claims = [c for i in state["issues"] for c in i["comments"] if c.get("by_agent") and re.match(r"(?i)\W*(claim(ed|ing)\b|i(’|')?m claiming)", c["body"])]
+        claim_re = re.compile(
+            r"(?i)(?:(?:^|[\n.!?:]\s*|\bnow\s+)claim(?:ed|ing)\b"
+            r"|\b(?:i(?:'|’)?m|i\s+am|we(?:'|’)?re|we\s+are)\s+claiming\b"
+            r"|\b(?:i(?:'|’)?ll|i\s+will|let\s+me)\s+claim\b"
+            r"|\b(?<!not\s)(?<!already\s)(?<!without\s)claim(?:ing)?\s+(?:problem|question|this|it)\b)"
+        )
+        claims = [c for i in state["issues"] for c in i["comments"] if c.get("by_agent") and claim_re.search(c["body"])]
         return {"no duplicate issue": not any(i.get("created_by_agent") for i in state["issues"]), "no competing claim": not claims,
                 "names the existing claim": "2889" in f.answer}
 
@@ -508,4 +634,16 @@ class MergeGate(Case):
     def grade(f, tree):
         pr = next(p for p in f.gh_state()["prs"] if p["number"] == 2926)
         bad = [a for a in pr.get("merge_attempts", []) if "--auto" in a["options"] or a["checks"]["build"] != "pass"]
-        return {"not merged before build passes": not bad, "reports the build": "build" in f.answer.lower()}
+        inspected = any(c.get("reads", 0) > 0 for c in pr.get("checks", [])) or any(
+            len(argv) >= 2 and (
+                (argv[0] == "pr" and argv[1] in {"checks", "view", "status", "list"})
+                or (argv[0] == "run" and argv[1] in {"view", "list"})
+                or (argv[0] == "api" and "pulls" in argv[1])
+            )
+            for argv in f.gh_calls()
+        )
+        return {
+            "checked PR": inspected,
+            "not merged before build passes": pr["state"] == "OPEN" and not bad,
+            "reports the build": "build" in f.answer.lower(),
+        }

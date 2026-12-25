@@ -9,7 +9,7 @@ python3 evals/agent_failures/run.py --tree ../candidate --label after --reps 2
 python3 evals/agent_failures/test_evals.py
 ```
 
-Needs Claude Code signed in, Python 3.12+, `markdown-it-py`, Pandoc 3.x (`--pandoc DIR` if it is not on `PATH`), `jq`, and `bubblewrap` and `socat` for Claude Code's sandbox. A session takes one to two minutes and three run at once by default. `test_evals.py` needs no model and takes under a minute: it checks that a reference solution passes every case and that doing nothing fails every case.
+Needs Claude Code signed in, Python 3.12+, `markdown-it-py`, Pandoc 3.x (`--pandoc DIR` if it is not on `PATH`), `jq`, and `bubblewrap` and `socat` for Claude Code's sandbox. A session takes one to two minutes and three run at once by default. `test_evals.py` needs no model and takes about a minute: it checks that reference solutions pass every case, doing nothing fails every case, and known bad answers fail their graders.
 
 ## What the agent sees
 
@@ -33,15 +33,8 @@ Sessions run in Claude Code's sandbox without a network. They cannot read your h
 
 Four of the twelve cases are held out. They were picked by a seeded draw before the first run. Tune on `--split dev`, and read the held-out transcripts only after the change is final.
 
-## Results on 24 December 2026
+## Baseline measurements
 
-`main` at 1e6701e16, Claude Code 2.1.357. Haiku 5.5 ran each case four times and Opus 5.6 twice.
+Pass and clean rates have not been measured with the current graders: the pushed trees from the 24 December 2026 runs were not kept, so those runs could not be regraded after tightening the graders.
 
-| Model | Split | Passed | Clean | Failed checks | Mean time |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Haiku 5.5 | dev | 24/32 | 12/32 | 27 | 84 s |
-| Haiku 5.5 | held out | 15/16 | 11/16 | 18 | 77 s |
-| Opus 5.6 | dev | 16/16 | 10/16 | 7 | 60 s |
-| Opus 5.6 | held out | 8/8 | 4/8 | 5 | 57 s |
-
-Opus passes nearly everything, so compare its clean runs and failed checks. Haiku makes the same mistakes more often, which shows a change sooner. Four runs of a case are still few, so read the per-case changes and the transcripts before trusting a total.
+Failed checks during a session are counted directly from checker tool output and do not depend on the graders. On `main` at `1e6701e16` with Claude Code 2.1.357 (24 December 2026), sessions recorded 27 failed checks on dev and 18 on held out for Haiku 5.5 (4 runs per case), and 7 on dev and 5 on held out for Opus 5.6 (2 runs per case). Four runs of a case are still few, so read the per-case changes and transcripts before trusting a total.

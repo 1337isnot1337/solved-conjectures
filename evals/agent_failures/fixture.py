@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 
 HERE = Path(__file__).resolve().parent
 COPIED = ["AGENTS.md", "CLAUDE.md", ".claude", "site", "scripts"]
@@ -296,7 +297,9 @@ class Fixture:
 
 
 def run_env(slot, pandoc):
-    return {"PATH": f"{slot}/.eval/bin:{pandoc}:/usr/bin:/bin", "HOME": str(slot), "TMPDIR": f"{slot}/.eval/tmp",
+    py_bin = str(Path(sys.executable).parent)
+    path = os.pathsep.join(dict.fromkeys([f"{slot}/.eval/bin", pandoc, py_bin, "/usr/local/bin", "/usr/bin", "/bin"]))
+    return {"PATH": path, "HOME": str(slot), "TMPDIR": f"{slot}/.eval/tmp",
             "LANG": "C.UTF-8",
             # The sandbox hides ~/.gitconfig behind an unreadable stand-in when the session starts in the home folder.
             "GIT_CONFIG_NOSYSTEM": "1", "GIT_CONFIG_GLOBAL": "/dev/null", "EVAL_STATE": f"{slot}/.eval/state", "PYTHONDONTWRITEBYTECODE": "1"}
