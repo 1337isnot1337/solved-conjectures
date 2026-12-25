@@ -4,7 +4,6 @@ Push exact integer verification of Bardakov-Kozlovskaya Conjecture 3.3(2) & sign
 small-c closed-form extraction / divisibility / sign-margin diagnostics).
 """
 
-import math
 import os
 import sys
 import time

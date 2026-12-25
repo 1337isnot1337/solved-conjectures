@@ -3,7 +3,6 @@
 # y[e][k] <=> L(e) >= k), with L(f) >= L(e)+1 for every arc e -> f.  A finite digraph is acyclic iff such an L exists.
 import sys, time, itertools
 from pysat.solvers import Solver
-from pysat.card import CardEnc
 def run(d, extra_sym=True):
     n = d+1; E = [(a, b) for a in range(n) for b in range(a+1, n) if (a, b) != (0, 1)]; N = len(E)
     top = [0]

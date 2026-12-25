@@ -2,7 +2,7 @@
 n odd; rho=n%3; F fixed block of size 0,4,5 (rainbow). N=n-|F| random part.
 Per-vertex weight W(mu) <= W1 + WF  (see REPORT).  Condition: W <= (1-xmax)*ln(mu)."""
 from fractions import Fraction as Fr
-from math import comb, factorial, log
+from math import comb, factorial
 def splits(j): return factorial(3*j)//(factorial(j)*6**j)
 def qlist(N,jmax):
     out=[Fr(1)]; p=Fr(1)

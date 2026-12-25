@@ -1,6 +1,5 @@
 """Exact defect-budget and truncated negative-variation checks."""
 from collections import Counter, defaultdict
-from itertools import combinations
 from math import comb
 from verify_marked_visibility import normal_forms, small_trees
 

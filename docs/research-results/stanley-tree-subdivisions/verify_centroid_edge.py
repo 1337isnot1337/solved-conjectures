@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Exact small-tree checks for the balanced-edge and branch moment identities."""
 
-from collections import Counter
 from itertools import combinations_with_replacement
 from math import comb
 

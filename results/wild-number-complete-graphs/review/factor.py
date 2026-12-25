@@ -2,7 +2,6 @@
 Representation: col[a][b] = u, the colour of edge ab, where colours are identified with the
 vertex they miss (each vertex misses exactly one colour in a near-1-factorization).
 mate[u][x] = partner of x in colour u, or -1 if x == u."""
-import random, itertools
 
 def cyclic(n):
     inv2 = pow(2, -1, n)

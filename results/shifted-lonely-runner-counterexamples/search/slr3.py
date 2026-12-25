@@ -1,5 +1,5 @@
 """anneal (grid) -> sequential-LP polish (true minimax) for shifted lonely runner with speeds v."""
-import sys, time, json, math, random
+import sys, time, json
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import numpy as np
 from scipy.optimize import linprog

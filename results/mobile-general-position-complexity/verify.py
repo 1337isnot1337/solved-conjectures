@@ -4,7 +4,6 @@
 All true mobile moves are enumerated after quotienting interchangeable universal
 vertices. Geodesic tests use host BFS, not the clique-reconfiguration argument.
 """
-from collections import deque
 from itertools import combinations, product
 from random import Random
 import sys

@@ -142,14 +142,6 @@ def truncated(p, nmax):
     return (list(p) + [0]*(nmax+1))[:nmax+1]
 
 
-def compose(p, q, nmax):
-    result = [0]*(nmax+1)
-    for x in reversed(p):
-        result = truncated(mul(result, q), nmax)
-        result[0] += x
-    return result
-
-
 N = 60
 R = schroder(N)
 F1 = mul([0, 1], add([1], R))

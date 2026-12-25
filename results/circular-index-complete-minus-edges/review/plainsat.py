@@ -7,7 +7,7 @@ Optional (--win): implied constraint: for each j, the edges with colours j..j+q-
 floor(n/2) of them (sequential counter).
 usage: python3 plainsat.py n p q a1 b1 a2 b2 ... [--win] [--solver NAME]"""
 import sys, time
-from pysat.formula import CNF, IDPool
+from pysat.formula import IDPool
 from pysat.card import CardEnc, EncType
 from pysat.solvers import Solver
 args=sys.argv[1:]; win='--win' in args; solver='cadical153'

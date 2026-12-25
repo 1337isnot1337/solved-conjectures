@@ -1,5 +1,5 @@
 """Harvest n = n0.. with a3s cold runs; merge each new n (padding used when E > gap). usage: harvest.py n0 nmax maxtries"""
-import sys, os, subprocess, time, json, glob
+import sys, os, subprocess, time, json
 from fractions import Fraction as F
 from hyb import slp, certify, log
 HERE = '/home/claude/slr_ideas'; OFF = '/mnt/user-data/outputs/shifted-lonely-runner/certificates.json'

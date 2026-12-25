@@ -8,9 +8,7 @@ Result: chi'_c = (p + Dq)/q = Delta' + r/q with Delta' = 2rg + D (if some vertex
 
 Usage: python3 cycins.py q r g D [timeout] [spacing]
 """
-import sys, time, threading
-from math import gcd
-from pysat.formula import CNF, IDPool
+import sys, time
 from pysat.card import CardEnc, EncType
 from pysat.solvers import Solver
 import cycsat

@@ -1,6 +1,6 @@
 """Check signed cancellation ranks directly on finite edge-weighted trees."""
 from collections import Counter, defaultdict
-from itertools import combinations, product
+from itertools import product
 
 from verify_height_relation_kernel import extend_trees, insert_row
 

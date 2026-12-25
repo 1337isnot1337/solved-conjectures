@@ -1,6 +1,6 @@
-import sys, json, math, time
+import sys, json, math
 import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from family import semigroup, periodic_colouring
+from family import semigroup
 def forms(s, t): return (s, t, s + t, 2*s + t, 3*s + t, 3*s + 2*t)
 def Dset(s, t): return tuple(sorted(set(abs(x) for x in forms(s, t))))
 def orbit(b):

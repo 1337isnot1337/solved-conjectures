@@ -1,4 +1,4 @@
-from itertools import combinations, product, permutations
+from itertools import combinations, permutations
 from random import Random
 from collections import Counter
 
