@@ -15,6 +15,8 @@ or the whole workflow:
   docs/research-results/<slug>/, docs/verification/<run>/, docs/<dir>/, or
   the exact file under lean/ and scripts/), its working directory, and every
   existing file, glob or package that the package's non-Markdown files name.
+  Code that names another package and one of its files as separate words, as
+  in HERE.parent / "tight-six-speeds" / "modular.cpp", counts as naming it.
 * A step with no repository path, or one that installs a package this script
   does not know, always runs. A step that only installs known packages runs
   when a selected step relies on it.
@@ -94,6 +96,7 @@ IMPLIES = {"scipy": {"numpy"}, "sympy": {"mpmath"}}
 INSTALLED = {provided for provided, _ in PACKAGES.values()} | {"mpmath"}
 PIP_INSTALL = re.compile(r"\bpip3? +install\b([^\n]*)")
 APT_INSTALL = re.compile(r"\bapt(?:-get)? +install\b([^\n]*)")
+WORD = re.compile(r"\w[\w.-]*")
 CODE_FILE = re.compile(r"[\w./-]*[\w-]\.(?:py|pyx|sh|c|cc|cpp|cxx|h|hh|hpp|sage|gp|ps1)\b")
 C_INCLUDE = re.compile(r'^\s*#\s*include\s*"([^"]+)"', re.M)
 PY_IMPORT = re.compile(r"^[ \t]*(?:from[ \t]+([A-Za-z_]\w*)|import[ \t]+([A-Za-z_][\w., \t]*))", re.M)
@@ -200,6 +203,7 @@ class Repository:
             if path.endswith(".py"):
                 self.modules.setdefault(posixpath.basename(path)[:-3], []).append(path)
         self._text: dict[str, str] = {}
+        self._mentioned: dict[str, set[str]] = {}
 
     def read(self, path: str) -> str:
         if path not in self._text:
@@ -208,6 +212,17 @@ class Repository:
             except OSError:
                 self._text[path] = ""
         return self._text[path]
+
+    def mentioned(self, path: str) -> set[str]:
+        """Files of other results packages when code has both names as words."""
+        if path not in self._mentioned:
+            words = set(WORD.findall(self.read(path)))
+            self._mentioned[path] = {
+                other for word in words if f"results/{word}" in self.dirs and not path.startswith(f"results/{word}/")
+                for other in self.under(f"results/{word}/")
+                if not other.endswith(TEXT_SKIP)
+                and (posixpath.basename(other) in words or posixpath.basename(other).removesuffix(".py") in words)}
+        return self._mentioned[path]
 
     def under(self, root: str) -> list[str]:
         if any(c in GLOB for c in root):
@@ -293,6 +308,8 @@ def analyse(blocks: list[str], repo: Repository) -> list[Step]:
                     add_dependency(step, token, repo)
                 for token in RELATIVE.findall(content):
                     add_dependency(step, posixpath.join(base, token), repo)
+                if path.endswith(CODE):
+                    step.files |= repo.mentioned(path)
         workdirs = [clean(w) for w in WORKDIR.findall(text)]
         code = [step.text] + [repo.read(f) for f in executed(step, workdirs, own_roots, repo)]
         step.primary, step.pulled, unknown = installs(step.text)

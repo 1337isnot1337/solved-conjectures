@@ -85,6 +85,14 @@ class SelectorTests(unittest.TestCase):
         self.assertIn("scripts/shared_check.py", steps["v007"].files)
         self.assertEqual(steps["v008"].always, "")
 
+    def test_a_path_built_from_parts_is_an_input(self):
+        (self.repo.root / "results/gamma/verify.py").write_text(
+            "from pathlib import Path\nHERE = Path(__file__).resolve().parent\n"
+            "print((HERE.parent / 'zeta' / 'input.txt').read_text())\n")
+        self.assertIn("v004", self.run_keys(["results/zeta/input.txt"])[0])
+        self.assertNotIn("v002", self.run_keys(["results/zeta/input.txt"])[0])
+        self.assertNotIn("v004", self.run_keys(["results/zeta/other.txt"])[0])
+
     def test_a_package_change_runs_its_steps_and_what_they_rely_on(self):
         # beta's verifier imports a local module that uses the pinned module.
         keys, reason = self.run_keys(["results/beta/helper.py"])
@@ -239,6 +247,20 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual(block.count("steps.scope.outputs.skip"), len(found),
                              "malformed scope condition; copy a neighbouring step's if: line:\n" + block[:300])
             self.assertLessEqual(len(found), 1, "more than one scope condition:\n" + block[:300])
+
+    def test_shared_programs_run_every_verifier_that_compiles_them(self):
+        names = [path.relative_to(ROOT).as_posix() for path in ROOT.glob("results/*-speed*/*") if path.is_file()]
+        _, blocks = selector.split_workflow((ROOT / selector.WORKFLOW).read_text(encoding="utf-8"))
+        steps = selector.analyse([block for block in blocks if "-speed" in block], selector.Repository(ROOT, names))
+        for shared, users in (
+            ("tight-six-speeds/modular.cpp", "six-speed-spectrum tight-seven-speeds tight-eight-speeds "
+                                             "tight-nine-speeds seven-speed-spectrum eight-speed-spectrum"),
+            ("five-speed-spectrum/sieve.cpp", "six-speed-spectrum"),
+            ("tight-eight-speeds/lifts.cpp", "tight-nine-speeds"),
+            ("seven-speed-spectrum/lift.cpp", "eight-speed-spectrum"),
+        ):
+            packages = {root for step in steps if selector.matches(step, f"results/{shared}") for root in step.own}
+            self.assertLessEqual({f"results/{user}/" for user in users.split()}, packages, shared)
 
     def test_every_shard_runs_and_a_failure_fails_the_workflow(self):
         text = (ROOT / selector.WORKFLOW).read_text(encoding="utf-8")
