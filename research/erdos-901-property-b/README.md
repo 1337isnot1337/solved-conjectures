@@ -29,6 +29,12 @@ The [finite verifier](https://github.com/1337isnot1337/solved-conjectures/blob/r
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/LOG-GAIN.md) and the [two-threshold argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/STRONGER.md) give weaker bounds by comparing individual links. The [earlier verifier](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_log_gain.py) checks finite identities in the first version.
 
+The [independent review](https://github.com/1337isnot1337/solved-conjectures/blob/0b445174afdbe076f46cc546207b28c0e59e7453/research/erdos-901-property-b/CAPPED-AUDIT.md) covers the choice of scale, both stopping estimates, the coupling, the final integral and the constants.
+
+## A degree condition without the iterated logarithm
+
+The [two-family inequality](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/SIGNED.md) implies that a family without Property B with $`m\le 2^n\sqrt n`$ edges and maximum vertex degree $`\Delta`$ has $`m\Delta\gg4^n`$. For each fixed $D>0$, families with $`\Delta\le Dm/n`$ therefore require $`m\gg_D2^n\sqrt n`$ edges. This argument uses an additional logarithmic term in the potential and permits different families of edges for the two colors.
+
 ## A necessary intersection condition
 
 **Partial result.** Fix $`0\lt\epsilon\lt1`$ and $`A\ge3`$. If a
