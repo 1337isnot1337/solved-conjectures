@@ -57,7 +57,7 @@ has a one-dimensional common $ABC$ centroid. To see this, compare each
 coefficient of $D_{i,j}$ in the equality of the $A$ and $C$ actions.
 The $C$ action must preserve the line spanned by $C_{i,j}$, since the
 $A$ action leaves that $C$ basis vector unchanged. The $A$ action
-must preserve the block $A_i=\mathop{\mathrm{span}}_k A_{i,k}$, since the
+must preserve the block $`A_i=\mathop{\mathrm{span}}_k A_{i,k}`$, since the
 $C$ action leaves the $A$ block unchanged. Similarly the $B$ action
 preserves each $B_j$, and there is a scalar $\lambda_{ij}$ such that
 

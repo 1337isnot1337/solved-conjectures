@@ -53,11 +53,13 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/170
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `additive combinatorics` · OEIS: `A046693` · Primary sources: Rédei (1948), Erdős–Gál `[ErGa48]`, Leech `[Le56]`, Wichmann `[Wi63]`, Bernshteyn–Tait (2019), Pegg `[Pe20]`.
-- **Exact Statement**:
-  > Let $`F(N)`$ be the smallest possible size of $`A\subset \{0,1,\ldots,N\}`$ such that $`\{0,1,\ldots,N\}\subset A-A`$. Find the value of
-  > ```math
-  > \lim_{N\to \infty}\frac{F(N)}{N^{1/2}}.
-  > ```
+**Exact Statement**:
+
+> Let $`F(N)`$ be the smallest possible size of $`A\subset \{0,1,\ldots,N\}`$ such that $`\{0,1,\ldots,N\}\subset A-A`$. Find the value of
+> ```math
+> \lim_{N\to \infty}\frac{F(N)}{N^{1/2}}.
+> ```
+
 - **Known Bounds & Obstacle**: Erdős–Gál (1948) proved existence of the limit $c$. Known: $1.5602\ldots \le c \le \sqrt{3} \approx 1.73205$ (lower bound Leech 1956, slightly improved by $\sim 10^{-3}$ in the unrestricted version by Bernshteyn–Tait 2019; upper bound Wichmann 1963; Pegg 2020 gives computational evidence for $`\sqrt{3}`$). Standard $`L^2`$/autocorrelation bounds stall near $1.56\text{--}1.60$ because they ignore $0\text{-}1$ integrality and boundary concentration.
 - **Promising Attack Angle**: Higher-order autocorrelation / SDP relaxations with $`3`$-difference and modular-residue constraints to push the lower bound toward $\sqrt{3}$, paired with homelab search over structured multi-block / almost-periodic ruler constructions to test whether Wichmann's $\sqrt{3}$ can be beaten.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; absent from `solved-conjectures` `main`/`research`/open issues/PRs — only cited as 1D background in `results/eriksson-high-dimensional-rulers`; absent from concurrent local campaigns, concurrent local campaigns, concurrent local campaigns, Wave-1 claims).
@@ -66,15 +68,17 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/33
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `number theory`, `additive basis` · OEIS: `N/A` · Primary sources: Erdős (1956), Moser `[Mo65]`, Cilleruelo `[Ci93]`, Habsieger `[Ha95]`, Balasubramanian–Ramana `[BaRa01]`.
-- **Exact Statement**:
-  > Let $A\subset\mathbb{N}$ be such that every large integer can be written as $n^2+a$ for some $a\in A$ and $n\geq 0$. What is the smallest possible value of
-  > ```math
-  > \limsup \frac{\lvert A\cap\{1,\ldots,N\}\rvert}{N^{1/2}}?
-  > ```
-  > Is
-  > ```math
-  > \liminf \frac{\lvert A\cap\{1,\ldots,N\}\rvert}{N^{1/2}}>1?
-  > ```
+**Exact Statement**:
+
+> Let $A\subset\mathbb{N}$ be such that every large integer can be written as $n^2+a$ for some $a\in A$ and $n\geq 0$. What is the smallest possible value of
+> ```math
+> \limsup \frac{\lvert A\cap\{1,\ldots,N\}\rvert}{N^{1/2}}?
+> ```
+> Is
+> ```math
+> \liminf \frac{\lvert A\cap\{1,\ldots,N\}\rvert}{N^{1/2}}>1?
+> ```
+
 - **Known Bounds & Obstacle**: The second question was proved affirmatively: $\liminf |A\cap[1,N]|/N^{1/2} \ge 4/\pi \approx 1.2732$ (Cilleruelo 1993, Habsieger 1995, Balasubramanian–Ramana 2001). The main open question is the minimal possible $\limsup$: van Doorn gave $\le 2\varphi^{5/2} \approx 6.66$, refined in a Sep 2026 forum construction to $\le 13\sqrt{2}/4 \approx 4.596$.
 - **Promising Attack Angle**: Optimize multiscale geometric-ratio and modular-residue (mod 4 / mod 8) square-covering constructions on homelab to push the upper bound well below $4.596$, paired with $`L^2`$/Bessel/modular Fourier bounds to lift the lower bound on $\limsup$ strictly above $4/\pi$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; zero overlap with `solved-conjectures`, `ACTIVE_SIBLING_EXCLUSIONS.txt`, `targets_existing.json`, or Wave-1 claims).
@@ -83,11 +87,13 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/241
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: **$100** · Tags: `additive combinatorics`, `sidon sets` · OEIS: `A387704` · Primary sources: Bose–Chowla `[BoCh62]`, Erdős `[Er61, Er69, Er70b, Er70c, Er73, Er77c]`, Erdős–Graham `[ErGr80]`, Green `[Gr01]`, Guy `[Gu04, C11]`.
-- **Exact Statement**:
-  > Let $`f(N)`$ be the maximum size of $`A\subseteq \{1,\ldots,N\}`$ such that the sums $a+b+c$ with $a,b,c\in A$ are all distinct (aside from the trivial coincidences). Is it true that
-  > ```math
-  > f(N)\sim N^{1/3}?
-  > ```
+**Exact Statement**:
+
+> Let $`f(N)`$ be the maximum size of $`A\subseteq \{1,\ldots,N\}`$ such that the sums $a+b+c$ with $a,b,c\in A$ are all distinct (aside from the trivial coincidences). Is it true that
+> ```math
+> f(N)\sim N^{1/3}?
+> ```
+
 - **Known Bounds & Obstacle**: Bose–Chowla (1962) proved $f(N) \ge (1+o(1))N^{1/3}$. Green (2001) proved $f(N) \le ((7/2)^{1/3}+o(1))N^{1/3} \approx 1.5183 N^{1/3}$ via Fourier analysis. Pure $L^2$ Fourier bounds on $`1_A * 1_A * 1_{-A}`$ leave the $(7/2)^{1/3}$ gap.
 - **Promising Attack Angle**: Optimize Beurling–Selberg / Fejér-type trigonometric kernels combined with localized interval-slicing second-moment inequalities on $A+A$ (Lindström/Cilleruelo-style) and higher-energy/$`L^p`$ inequalities to break Green's $(7/2)^{1/3}$ constant toward $1$; concurrently test modular non-Bose-Chowla constructions for disproof.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; distinct from infinite $B_3$ problem #41; zero overlap with `solved-conjectures` or local campaigns).
@@ -110,11 +116,13 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/5
 - **ProofAtlas Rank**: **#387** (`Erdős problem 5: limit points of normalized prime gaps`)
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `number theory`, `primes` · OEIS: `A001223` · Primary sources: Erdős `[Er55c, Er57, Er61, Er65b, Er85c]`, Westzynthius `[We31]`, Goldston–Pintz–Yıldırım `[GPY09]`, Banks–Freiberg–Maynard `[BFM16]`, Merikoski `[Me20]`.
-- **Exact Statement**:
-  > Let $C\geq 0$. Is there an infinite sequence of $n_i$ such that
-  > ```math
-  > \lim_{i\to \infty}\frac{p_{n_i+1}-p_{n_i}}{\log n_i}=C?
-  > ```
+**Exact Statement**:
+
+> Let $C\geq 0$. Is there an infinite sequence of $n_i$ such that
+> ```math
+> \lim_{i\to \infty}\frac{p_{n_i+1}-p_{n_i}}{\log n_i}=C?
+> ```
+
 - **Known Bounds & Obstacle**: $0$ and $\infty$ are limit points (GPY 2009, Westzynthius 1931); Banks–Freiberg–Maynard (2016) showed $\ge 1/8$ of $`[0,\infty)`$ lies in the limit-point set $L$; Pintz (2016) found an interval $[0,c] \subseteq L$; Merikoski (2020) pushed the lower density of $L$ to $\ge 1/3$ (4-element difference property). Maynard–Tao sieves produce $m$ primes in an admissible $`k`$-tuple without excluding interior primes in a prescribed sub-gap.
 - **Promising Attack Angle**: Combine Maynard–Tao weights with Erdős–Rankin-style covering sieves on intermediate residues to reduce Merikoski's 4-tuple obstruction to 3 (forcing density $\ge 1/2$ in $`[0,\infty)`$) or expand the explicit continuous interval $[0, c_0] \subseteq L$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; ProofAtlas Top 500 #387; zero overlap with `solved-conjectures` or local campaigns).
@@ -133,12 +141,14 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/377
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `number theory`, `binomial coefficients` · OEIS: `N/A` · Primary sources: Erdős–Graham–Ruzsa–Straus `[EGRS75]`, Erdős `[Er79]`, Erdős–Graham `[ErGr80]`, Guy `[Gu04, B33]`.
-- **Exact Statement**:
-  > Is there some absolute constant $C>0$ such that
-  > ```math
-  > \sum_{p\leq n}1_{p\nmid \binom{2n}{n}}\frac{1}{p}\leq C
-  > ```
-  > for all $n$ (where the summation is restricted to primes $`p\leq n`$)?
+**Exact Statement**:
+
+> Is there some absolute constant $C>0$ such that
+> ```math
+> \sum_{p\leq n}1_{p\nmid \binom{2n}{n}}\frac{1}{p}\leq C
+> ```
+> for all $n$ (where the summation is restricted to primes $`p\leq n`$)?
+
 - **Known Bounds & Obstacle**: By Kummer's theorem, $p \nmid \binom{2n}{n} \iff$ every base-$`p`$ digit of $n$ is $< p/2$. EGRS (1975) showed $`f(n) = \gamma_0 + o(1)`$ for almost all $n$ ($`\gamma_0 = \sum_{k \ge 2} (\log k)/2^k`$) and proved $f(n) \le c \log\log n$ for some $c < 1$ uniformly. Controlling simultaneous base-$`p`$ digit bounds across medium primes $p \in [(\log n)^A, n]$ is the obstacle.
 - **Promising Attack Angle**: Dual attack via Kummer's digit criterion: (1) Test disproof by explicit CRT/greedy-digit constructions of $n$ forcing all base-$`p`$ digits $< p/2$ for dense prime sets; (2) Apply large sieve / Fourier analysis of $`\prod_j 1_{[0,1/2)}(\{n/p^j\})`$ to prove $`f(n) = o(\log\log n)`$ (settling EGRS's secondary conjecture) or $f(n) \le C$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; zero overlap with `solved-conjectures` or local campaigns).
@@ -171,11 +181,13 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/572
 - **ProofAtlas Rank**: **#247** (`Asymptotic Turan Numbers of Even Cycles`)
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `graph theory`, `turan number`, `cycles` · OEIS: `A402872` · Primary sources: Erdős `[Er38, Er64c]`, Benson `[Be66]`, Bondy–Simonovits `[BoSi74]`, Lazebnik–Ustimenko–Woldar `[LUW95, LUW99]`.
-- **Exact Statement**:
-  > Show that for $k\geq 3$
-  > ```math
-  > \mathrm{ex}(n;C_{2k})\gg n^{1+\frac{1}{k}}.
-  > ```
+**Exact Statement**:
+
+> Show that for $k\geq 3$
+> ```math
+> \mathrm{ex}(n;C_{2k})\gg n^{1+\frac{1}{k}}.
+> ```
+
 - **Known Bounds & Obstacle**: Bondy–Simonovits (1974) proved $\mathrm{ex}(n; C_{2k}) \ll k n^{1+1/k}$. Matching lower bounds exist ONLY for $`k \in \{2, 3, 5\}`$ (generalized polygons, Benson 1966). Best general lower bound is Lazebnik–Ustimenko–Woldar (1995), $n^{1+2/(3k-3+\nu)}$ (giving $n^{6/5}$ vs conjectured $n^{5/4}$ at the first open case $k=4$, $`C_8`$).
 - **Promising Attack Angle**: Target $k=4$ ($`C_8`$) and $k=7$ ($`C_{14}`$) by explicitly exploiting that $`C_8`$-free graphs MAY contain $C_4$ and $C_6$ (unlike LUW high-girth graphs!): Bukh-style random algebraic graphs over $\mathbb{F}_q$ or non-abelian Cayley/Sidon-product constructions avoiding $C_8$ while allowing shorter cycles.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; ProofAtlas Top 500 #247; zero overlap with `solved-conjectures` or local campaigns).
@@ -194,11 +206,13 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/714
 - **ProofAtlas Rank**: **#176** (`Zarankiewicz Problem for K_{t,t}-Free Bipartite Graphs`)
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `graph theory`, `turan number` · OEIS: `A400308` · Primary sources: Kővári–Sós–Turán `[KST54]`, Erdős `[Er64c, Er67b, Er69, Er75, Er81]`, Brown `[Br66]`, Erdős–Rényi–Sós `[ERS66]`.
-- **Exact Statement**:
-  > Is it true that
-  > ```math
-  > \mathrm{ex}(n; K_{r,r}) \gg n^{2-1/r}?
-  > ```
+**Exact Statement**:
+
+> Is it true that
+> ```math
+> \mathrm{ex}(n; K_{r,r}) \gg n^{2-1/r}?
+> ```
+
 - **Known Bounds & Obstacle**: Kővári–Sós–Turán (1954) gives $\mathrm{ex}(n; K_{r,r}) \ll n^{2-1/r}$. Matching lower bounds exist ONLY for $r=2$ and $r=3$ (Brown 1966 / ERS 1966). Norm graphs only settle $K_{r, s}$ for $s > (r-1)!$; at $r=4$ ($`K_{4,4}`$), the best lower bound is $n^{5/3}$ (from $`K_{3,3}`$-free graphs!) vs conjectured $n^{7/4}$.
 - **Promising Attack Angle**: Focus on $r=4$ ($`K_{4,4}`$) via algebraic incidence varieties over $\mathbb{F}_q^4$ (Hermitian/Schubert/norm hypersurfaces or low-degree Bukh random algebraic equations with controlled intersection multiplicity) to break $n^{5/3}$ toward $n^{7/4}$ or push $`s(4)`$ down from $7$ toward $4$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; ProofAtlas Top 500 #176; zero overlap with `solved-conjectures` or local campaigns).
@@ -211,11 +225,13 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/159
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: **$100** · Tags: `graph theory`, `ramsey theory` · OEIS: `A403258` · Primary sources: Spencer `[Sp77]`, Erdős `[Er78, Er81, Er84d]`, Erdős–Faudree–Rousseau–Schelp `[EFRS78]`.
-- **Exact Statement**:
-  > There exists some constant $c>0$ such that
-  > ```math
-  > R(C_4,K_n) \ll n^{2-c}.
-  > ```
+**Exact Statement**:
+
+> There exists some constant $c>0$ such that
+> ```math
+> R(C_4,K_n) \ll n^{2-c}.
+> ```
+
 - **Known Bounds & Obstacle**: $`\frac{n^{3/2}}{(\log n)^{3/2}} \ll R(C_4, K_n) \ll \frac{n^2}{(\log n)^2}`$ (Spencer 1977; Szemerédi in EFRS 1978). Equivalently, must every $`N`$-vertex $`C_4`$-free graph have independence number $\alpha(G) \gg N^{1/2+\epsilon}$? Standard triangle-free independence methods use only that neighborhoods are matchings, ignoring global $`C_4`$-freeness.
 - **Promising Attack Angle**: Adapt the hard-core model / Shearer entropy / nibble method specifically to $`C_4`$-free graphs (using the strict codegree $\le 1$ property of second neighborhoods) to break $\alpha(G) \gg \sqrt{N}\log N$; or test algebraic/polarity $`C_4`$-free graphs (with random vertex thinning) for a disproof approaching $n^{2-o(1)}$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; zero overlap with `solved-conjectures` or local campaigns).
@@ -302,12 +318,14 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/68
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `number theory`, `irrationality` · OEIS: `A331373` · Primary sources: Erdős `[Er88c]`.
-- **Exact Statement**:
-  > Is
-  > ```math
-  > \sum_{n\geq 2}\frac{1}{n!-1}
-  > ```
-  > irrational?
+**Exact Statement**:
+
+> Is
+> ```math
+> \sum_{n\geq 2}\frac{1}{n!-1}
+> ```
+> irrational?
+
 - **Known Bounds & Obstacle**: Equivalent to $`\sum_{k\ge 1}\sum_{n\ge 2} (n!)^{-k}`$. Naive common-denominator irrationality criteria fail because $`L_N = \mathrm{lcm}_{2\le n\le N}(n!-1)`$ satisfies $\log L_N \gtrsim \frac{2\sqrt{2}}{3} N^{3/2}\log N$, far exceeding $(N+1)!-1$.
 - **Promising Attack Angle**: Construct sharper rational / Hermite–Padé approximations to $`\sum_{k\ge 1}\sum_{n\ge 2} (n!)^{-k}`$ via Siegel's lemma, or exploit $`p`$-adic congruence rigidity ($`n!-1 \equiv -1 \pmod p`$ for all $`n \ge p`$) to derive a contradiction from rationality $a/b$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; zero overlap with `solved-conjectures`, `ACTIVE_SIBLING_EXCLUSIONS.txt`, `targets_existing.json`, or Wave-1 claims).
@@ -316,12 +334,14 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/563
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `graph theory`, `ramsey theory`, `hypergraphs` (Set Systems / Discrepancy) · OEIS: `possible` · Primary sources: Erdős–Spencer, Erdős `[Er90b]`.
-- **Exact Statement**:
-  > Let $`F(n,\alpha)`$ denote the smallest $m$ such that there exists a $`2`$-colouring of the edges of $K_n$ so that every $X\subseteq [n]$ with $\lvert X\rvert\geq m$ contains more than $\alpha \binom{\lvert X\rvert}{2}$ many edges of each colour. Prove that, for every $0\leq \alpha< 1/2$,
-  > ```math
-  > F(n,\alpha)\sim c_\alpha\log n
-  > ```
-  > for some constant $c_\alpha$ depending only on $\alpha$.
+**Exact Statement**:
+
+> Let $`F(n,\alpha)`$ denote the smallest $m$ such that there exists a $`2`$-colouring of the edges of $K_n$ so that every $X\subseteq [n]$ with $\lvert X\rvert\geq m$ contains more than $\alpha \binom{\lvert X\rvert}{2}$ many edges of each colour. Prove that, for every $0\leq \alpha< 1/2$,
+> ```math
+> F(n,\alpha)\sim c_\alpha\log n
+> ```
+> for some constant $c_\alpha$ depending only on $\alpha$.
+
 - **Known Bounds & Obstacle**: Probabilistic method gives $`c_1(\alpha)\log n < F(n,\alpha) < c_2(\alpha)\log n`$ for every $0 \le \alpha < 1/2$. At $\alpha=0$ this recovers the diagonal Ramsey constant (#77), but for strictly positive $`\alpha \in (0, 1/2)`$ (especially near $`1/2`$), discrepancy large-deviations and blow-up subadditivity offer distinct leverage.
 - **Promising Attack Angle**: Target $`\alpha \in (0, 1/2)`$ via lex-product / blow-up subadditivity (testing Fekete-type convergence for $`\alpha > 0`$) and entropy / container / Janson-inequality sharpenings of the ratio $`c_2(\alpha)/c_1(\alpha)`$ (including exact leading asymptotics as $`\alpha \to 1/2^-`$).
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; clean corrected wording of #162; zero overlap with `solved-conjectures`, `ACTIVE_SIBLING_EXCLUSIONS.txt`, `targets_existing.json`, or Wave-1 claims).
@@ -330,11 +350,13 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/724
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `combinatorics` (Designs / Set Systems) · OEIS: `A001438` · Primary sources: Bose–Parker–Shrikhande `[BPS60]`, Chowla–Erdős–Straus `[CES60]`, Wilson `[Wi74]`, Erdős `[Er81]`, Beth `[Be83c]`.
-- **Exact Statement**:
-  > Let $`f(n)`$ be the maximum number of mutually orthogonal Latin squares of order $n$. Is it true that
-  > ```math
-  > f(n) \gg n^{1/2}?
-  > ```
+**Exact Statement**:
+
+> Let $`f(n)`$ be the maximum number of mutually orthogonal Latin squares of order $n$. Is it true that
+> ```math
+> f(n) \gg n^{1/2}?
+> ```
+
 - **Known Bounds & Obstacle**: $f(n) \ge 2$ for $n \ge 7$ (BPS 1960); $f(n) \gg n^{1/91}$ (CES 1960), $n^{1/17}$ (Wilson 1974), and $n^{1/14.8}$ (Beth 1983). The 43-year-old $1/14.8$ record relies on 1983 rough-number sieve bounds coupled with classical Wilson transversal-design truncation.
 - **Promising Attack Angle**: Plug modern Harman-sieve / Baker–Harman–Pintz rough-number gap bounds into multi-truncated transversal design / group-divisible-design recursions (Colbourn–Dinitz / Wojtas) to break the 1983 exponent $1/14.8$ significantly (toward $1/10$ or better), and explore whether Keevash/absorption randomized design existence yields a direct power-law leap toward $n^{1/2}$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; distinct from Ryser's transversal conjecture issue #357; zero overlap with `solved-conjectures` or local campaigns).
@@ -343,12 +365,14 @@ All **24 targets** (4 per domain across 6 mathematical domains) were verified ag
 - **URL**: https://www.erdosproblems.com/975
 - **ProofAtlas Rank**: None
 - **Prizes / Tags / OEIS**: Prize: none · Tags: `number theory`, `divisors`, `polynomials` · OEIS: `A147807` · Primary sources: van der Corput `[Va39]`, Erdős `[Er52b, Er65b]`, Hooley `[Ho63]`, McKee `[Mc95, Mc97, Mc99]`, Lapkova `[La18]`.
-- **Exact Statement**:
-  > Let $f\in \mathbb{Z}[x]$ be an irreducible non-constant polynomial such that $f(n)\geq 1$ for all large $n\in\mathbb{N}$. Does there exist a constant $c=c(f)>0$ such that
-  > ```math
-  > \sum_{n\leq X} \tau(f(n))\sim cX\log X,
-  > ```
-  > where $\tau$ is the divisor function?
+**Exact Statement**:
+
+> Let $f\in \mathbb{Z}[x]$ be an irreducible non-constant polynomial such that $f(n)\geq 1$ for all large $n\in\mathbb{N}$. Does there exist a constant $c=c(f)>0$ such that
+> ```math
+> \sum_{n\leq X} \tau(f(n))\sim cX\log X,
+> ```
+> where $\tau$ is the divisor function?
+
 - **Known Bounds & Obstacle**: $`X \log X \ll_f \sum_{n \le X} \tau(f(n)) \ll_f X \log X`$ (van der Corput 1939; Erdős 1952). Exact asymptotic proved for ALL irreducible quadratics ($`\deg f = 2`$) by Hooley (1963), where $\sqrt{f(n)} \ll X$ fits within level of distribution $X$. For $\deg f = d \ge 3$, divisors up to $X^{d/2}$ exceed the naive level of distribution $X$; even $f(n) = n^3 + 2$ is open.
 - **Promising Attack Angle**: Attack $\deg f = 3$ (specifically pure/cyclic cubics $f(n) = n^3 + k$ or abelian cubic norm forms $`N_{K/\mathbb{Q}}(n-\alpha)`$) using hyperbola splitting at $X$ plus automorphic/bilinear/Duke–Friedlander–Iwaniec estimates in the narrow excess range $d \in [X, X^{3/2}]$, and establish sharp unconditional explicit lower/upper constant ratios narrowing the middle-divisor band $d \in [X, X^{d-1}]$ for general $d \ge 3$.
 - **Collision Check**: Clean (`status: open`, `unformalized`, `0` proof claims; `status.tsv: available`; zero overlap with `solved-conjectures` or local campaigns).

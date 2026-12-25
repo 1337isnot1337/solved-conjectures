@@ -14,7 +14,7 @@ In scaled coordinates write $Z=qz$, $C=qc$. Subtract the norm equation at the fi
 
 ## Counting generators uniformly in the field
 
-The label is positive unless it consists only of $z=c$, so assume $w\ne0$. Since conjugation permutes field embeddings, the absolute integer $|\mathop{\mathrm{Norm}}_{F/\mathbb Q}(w)|$ is fixed by $w\bar w$ and is at most $H^{2D}$. For a rational prime with exponent $e$ in this integer, the number of exponent choices among primes above it is at most $(e+1)^{2D}$ by ideal factorization and the norm formula. Thus the number of possible principal ideals of the integer norm is bounded by a divisor-function power, which is $O_{D,A,\varepsilon}(L^{\varepsilon/2})$ by the standard divisor bound with sufficiently small exponent.
+The label is positive unless it consists only of $z=c$, so assume $w\ne0$. Since conjugation permutes field embeddings, the absolute integer $`|\mathop{\mathrm{Norm}}_{F/\mathbb Q}(w)|`$ is fixed by $w\bar w$ and is at most $H^{2D}$. For a rational prime with exponent $e$ in this integer, the number of exponent choices among primes above it is at most $(e+1)^{2D}$ by ideal factorization and the norm formula. Thus the number of possible principal ideals of the integer norm is bounded by a divisor-function power, which is $`O_{D,A,\varepsilon}(L^{\varepsilon/2})`$ by the standard divisor bound with sufficiently small exponent.
 
 For any one ideal, compare every generator to a fixed generator from the circle. Their ratios are units. Every conjugate of every circle generator has absolute value at least $H^{-(2D-1)}$ (other conjugates are at most $H$ and the nonzero integer norm is at least one). Thus the log absolute conjugate vectors of the ratios lie in a cube of side $O_D(\log H)$.
 
