@@ -11,6 +11,7 @@ import sys
 import time
 
 from build_site import ROOT, nodes, read_markdown
+from check_lean_docs import change_base
 
 
 RENDERER = re.compile(r'<math-renderer\b[^>]*\bjs-(inline|display)-math\b[^>]*>(.*?)</math-renderer>', re.S)
@@ -134,10 +135,11 @@ def check_document(source):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--changed-since', help='check Markdown changed between this commit and HEAD')
+    parser.add_argument('--changed-since', help='check Markdown changed on HEAD since it left this commit or branch')
     args = parser.parse_args()
     if args.changed_since and args.changed_since.strip('0'):
-        command = ['git', 'diff', '--name-only', '--diff-filter=ACMR', '-z', args.changed_since, 'HEAD']
+        command = ['git', 'diff', '--name-only', '--diff-filter=ACMR', '-z',
+                   change_base(ROOT, args.changed_since), 'HEAD']
     else:
         command = ['git', 'ls-files', '-z']
     tracked = subprocess.check_output([*command, '--', '*.md', '*.markdown', '*.mdx'], cwd=ROOT).decode()
