@@ -102,7 +102,8 @@ records five strict source checks, the 66-theorem axiom audit, and independent k
 A separate [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-maximal-cover-local.json) records the earlier isolated check.
 The full merged-package check remains separate.
 
-Run its separate candidate gate with:
+Its separate candidate gate, [`verify_frankl_local_candidate.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/scripts/verify_frankl_local_candidate.py), was removed on 15 December 2026.
+In a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840), run:
 
 ```sh
 python3 scripts/verify_frankl_local_candidate.py maximal-cover
@@ -122,6 +123,7 @@ It proves code bounds, exact decoded powerset coverage, and distinct inside code
 The two modules are registered after their
 [ten-module hosted gate](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-mask-domains-a632fc82.json).
 That gate checked 163 project theorems, 38 required endpoints, and every module with the stock kernel.
+To repeat it, run this in a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840):
 
 ```sh
 python3 scripts/verify_frankl_local_candidate.py mask-domains
@@ -149,6 +151,9 @@ The finite checks use ordinary kernel reduction.
 They use no `sorry`, extra axiom, or native-computation axiom.
 
 ## Reproduce the checks
+
+[`verify_frankl_fc_candidate.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/scripts/verify_frankl_fc_candidate.py) and [`generate_lean_fc_masks.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/frankl-generator-families/generate_lean_fc_masks.py) were removed on 15 December 2026.
+Use a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840) for every command in this section.
 
 From the repository root, run the combined candidate gate:
 

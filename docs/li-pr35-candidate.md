@@ -44,8 +44,9 @@ checks the mathematical certificates.
 
 ## Exact verification gate
 
-`scripts/verify_li_exact.py` reads the sealed manifest in
-`docs/li-exact-sources.json`. It checks all 44 sources from a fresh project
+The gate was removed on 15 December 2026.
+[`verify_li_exact.py`](https://github.com/1337isnot1337/solved-conjectures/blob/a08606c7186f/scripts/verify_li_exact.py) reads the sealed manifest in
+[`li-exact-sources.json`](https://github.com/1337isnot1337/solved-conjectures/blob/a08606c7186f/docs/li-exact-sources.json). It checks all 44 sources from a fresh project
 object directory with warnings treated as errors. Independent source branches
 continue after a compilation failure; dependent sources are blocked. Any
 failure prevents entry into the acceptance stages. Once every source passes,

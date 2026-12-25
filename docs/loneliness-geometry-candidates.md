@@ -76,6 +76,8 @@ does not include the other candidates in the table.
   six-speed probe failed at a separate source lemma and has no numerical
   verification receipt from this run.
 
+[`verify_loneliness_geometry.py`](https://github.com/1337isnot1337/solved-conjectures/blob/780d449ff71c/scripts/verify_loneliness_geometry.py) was removed on 15 December 2026. Run these commands in a checkout of commit [`780d449ff71c`](https://github.com/1337isnot1337/solved-conjectures/tree/780d449ff71c).
+
 To inspect a closure without running Lean:
 
 ```sh

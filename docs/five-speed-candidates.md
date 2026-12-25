@@ -78,7 +78,10 @@ prime-product lifts, the 200 line reductions, and the final bounded direction
 certificates. The accepted five-speed cutoff and critical-plane reduction are
 separate prerequisites. Li has not been started.
 
-Run one candidate family from the repository root with:
+Run one candidate family from the repository root with the command below. Its Lean
+sources moved to a [release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) on
+14 December 2026, and [`verify_five_speed_candidates.py`](https://github.com/1337isnot1337/solved-conjectures/blob/780d449ff71c/scripts/verify_five_speed_candidates.py) was removed a day later. Use a
+checkout of commit [`780d449ff71c`](https://github.com/1337isnot1337/solved-conjectures/tree/780d449ff71c), which has both.
 
 ```bash
 python3 scripts/verify_five_speed_candidates.py relations

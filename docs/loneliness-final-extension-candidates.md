@@ -55,6 +55,8 @@ The hyperplane subspace theorem is separate from exact quasipolynomial
 counting. No eventual counting statement is substituted for an all-positive-
 integer statement, and no general Ehrhart theorem is assumed.
 
+[`verify_loneliness_final_extensions.py`](https://github.com/1337isnot1337/solved-conjectures/blob/780d449ff71c/scripts/verify_loneliness_final_extensions.py) was removed on 15 December 2026. Run these commands in a checkout of commit [`780d449ff71c`](https://github.com/1337isnot1337/solved-conjectures/tree/780d449ff71c).
+
 Inspect a task without running Lean:
 
 ```sh
