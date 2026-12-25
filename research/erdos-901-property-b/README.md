@@ -36,6 +36,10 @@ bound in this note.
 [Proof](PROOF.md) · [Finite checks](check_restrictions.py) ·
 [Issue and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
 
+## Near-minimum obstructions on quadratically many vertices
+
+For each fixed $`0\lt\epsilon\le1`$, the [quadratic compression theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/QUADRATIC.md) gives a non-two-colorable family with at most $`(1+\epsilon)m(n)`$ edges on $`O(n^2\epsilon^{-1}\log(e/\epsilon))`$ vertices. In particular, the minimum on $`n^2`$ vertices has the same order as the unrestricted minimum. The order itself remains open. The proof uses a sequence of sets with increasing requirements on the density of both colors. The [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_quadratic.py) cover the projection, extensions and balanced coloring probabilities.
+
 ## An internal codegree condition
 
 [Ordered prefixes and their proof](CODEGREES.md) · [Finite checks](check_codegrees.py)
