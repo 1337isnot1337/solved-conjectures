@@ -1,0 +1,1 @@
+You are on the project's work host, so run every check here. There is no network beyond the `origin` remote. `gh` reaches this project's issues, pull requests, checks and Markdown API. Work alone and finish in one go: nobody can answer questions.
