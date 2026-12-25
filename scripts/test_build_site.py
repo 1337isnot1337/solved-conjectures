@@ -3,6 +3,7 @@
 Run with python3 scripts/test_build_site.py. Requires the builder's Pandoc 3.x.
 """
 import json
+import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
@@ -11,7 +12,7 @@ from unittest.mock import patch
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
 from build_site import catalogue_scope, SCOPE_NOTES
-from build_site import pandoc_pool, parse_markdown, source_dates
+from build_site import nodes, pandoc_pool, parse_markdown, source_dates
 from check_readme_verification import parse_results
 from check_site import Page, search_metadata
 
@@ -326,29 +327,50 @@ class BatchConversion(unittest.TestCase):
                 convert("render", json.dumps(ast).encode())
 
 
+class NodeOrder(unittest.TestCase):
+    def test_document_order_follows_edits_to_the_yielded_node(self):
+        tree = [{"t": "A", "c": [1, {"t": "B"}, [{"t": "C", "c": "x"}]]}, {"t": "D", "c": [{"t": "E"}]}]
+        seen = []
+        for node in nodes(tree):
+            seen.append(node["t"])
+            if node["t"] == "D":
+                node["c"] = [{"t": "F"}]
+        self.assertEqual(seen, ["A", "B", "C", "D", "F"])
+
+
 class SourceDates(unittest.TestCase):
-    def test_merge_changes_need_per_file_history(self):
+    def test_dates_match_git_log_across_merges(self):
         with TemporaryDirectory() as folder, patch("build_site.ROOT", Path(folder)):
+            commits = iter(range(1, 9))
+
             def git(*args):
+                date = f"2026-01-0{next(commits)}T00:00:00Z" if args[0] == "commit" else "2026-01-01T00:00:00Z"
                 return subprocess.check_output(
                     ["git", "-c", "user.name=Test", "-c", "user.email=test@example.org", *args],
-                    cwd=folder, text=True).strip()
+                    cwd=folder, text=True, env={**os.environ, "GIT_COMMITTER_DATE": date}).strip()
 
             git("init", "-q", "-b", "main")
             for name in ("stable.md", "feature.md"):
                 (Path(folder) / name).write_text("original")
             git("add", ".")
             git("commit", "-qm", "initial")
-            first = git("show", "-s", "--format=%cI")
             git("checkout", "-qb", "other")
             (Path(folder) / "feature.md").write_text("branch")
-            git("commit", "-qam", "feature")
+            (Path(folder) / "both.md").write_text("branch")
+            git("add", ".")
+            git("commit", "-qm", "feature")
             git("checkout", "-q", "main")
-            git("merge", "--no-ff", "-qm", "merge", "other")
-            dates = source_dates({"stable.md", "feature.md", "untracked.md"})
-            self.assertEqual(dates["stable.md"], first)
-            self.assertFalse(dates.get("feature.md"))
-            self.assertNotIn("untracked.md", dates)
+            (Path(folder) / "main.md").write_text("main")
+            git("add", ".")
+            git("commit", "-qm", "main")
+            # The merge itself changes both.md, so Git dates it by the merge.
+            git("merge", "--no-ff", "--no-commit", "other")
+            (Path(folder) / "both.md").write_text("merged")
+            git("commit", "-qam", "merge")
+            names = {"stable.md", "feature.md", "main.md", "both.md"}
+            dates = source_dates(names | {"untracked.md"})
+            self.assertEqual(dates, {name: git("log", "-1", "--format=%cI", "--", name) for name in names})
+            self.assertEqual(len(set(dates.values())), 4)
 
 
 class MathRendering(unittest.TestCase):
