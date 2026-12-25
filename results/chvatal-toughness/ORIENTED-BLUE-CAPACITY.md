@@ -33,9 +33,9 @@ The transitions give one backbone circuit or trail and residual circuits. No tra
 Pin each visit incident with red to its actual port. Each such visit has only one red incidence. In the path case pin the two free end visits to their prescribed unused physical vertices. No blue step connects two pins: residual blue edges were marked at most at one end, and no backbone edge meets a red pin. The only two possible pinned backbone ends cannot be joined directly along the backbone trail, since they are its two ends and that trail spans more than one edge.
 
 Process fibres in a reverse four-degeneracy order of the **blue** support, ignoring red edges because their ports and exterior path interiors are already fixed. At v let a_v be the number of unpinned positions and unused clones; a_v=b(v)−R(v)−e(v)≥7b(v)/8−2. A free position forbids at most 2d clones from its already assigned blue neighbors. A free clone is forbidden at at most
-~~~math
+```math
 8d+\left\lceil b(v)/4\right\rceil +2
-~~~
+```
 positions: at most 8d from the at most four earlier core fibres, since at most d nonneighbors per interface each occurs once and borders at most two positions; at most ceil(b(v)/4) from red pins in later fibres because each such blue edge is a chosen arc received at v; and at most two from prescribed unused endpoints in later fibres, since each borders only one position. This counts all already assigned neighbors, including the pinned ones in unprocessed fibres. Since b(v)≥16d+8, the sum of the row and column forbidden bounds is at most a_v. The usual side-size Hall argument supplies a bijection: a row set of size at most a_v−2d has that many neighbors from one row, and any larger set cannot be missed by a column. Assign those clones and continue.
 
 Every remaining blue edge is checked when its second port is assigned. Each red edge expands along its supplied path, all positions receive distinct physical vertices, and every exterior vertex is covered once. This proves both assertions.

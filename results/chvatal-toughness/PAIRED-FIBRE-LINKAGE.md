@@ -5,9 +5,9 @@
 ## Statement
 
 Let X be an independent blow-up of a finite simple quotient J with at least two vertices. The fibre at v has b(v) vertices; write m for the least b(v). Between two adjacent fibres all joins are present in X. Let Y be obtained from X by deleting a set of edges of maximum degree d, a global missing-edge bound per clone. Let p≥1 and put q=m−2(p−1). If
-~~~math
+```math
 q\ge 4d+2,\qquad \tau(X)\ge \frac{2m}{q-1},
-~~~
+```
 then for any p prescribed pairs of distinct vertices, with all 2p terminals distinct, Y has pairwise vertex-disjoint paths joining the prescribed pairs whose union spans Y. Any one pair can be designated in advance as the last; all other paths can be chosen induced. The toughness condition is on the complete scaffold; the same bound on Y would suffice since adding edges cannot lower toughness.
 
 In particular, without missing joins, 4-toughness of X suffices if m≥4p−2. This is not a statement about arbitrary tough graphs or about a partition into spanning induced paths.
@@ -27,9 +27,9 @@ No walk uses more than two occurrences of any fibre. All reserved terminals and 
 Remove the routed paths. The remaining scaffold X' has the same quotient and sizes b'(v)≥b(v)−2(p−1)≥(q/m)b(v). All fibres have at least q vertices. To check toughness of X', it suffices to consider cuts deleting whole fibres. Indeed, for a cut let D be the set of wholly deleted fibres. The surviving clones in each nonsingleton quotient component of J−D remain connected through complete joins, and surviving clones at isolated quotient vertices form singleton components. Restoring partial deletions preserves the first count and only increases the second, while reducing the cut size. Thus if a partial cut has at least two components, its full-fibre subcut has at least as many.
 
 For any full-fibre cut D leaving at least two components in X', deleting D in X leaves at least as many. Its deletion cost in X' is at least q/m times its deletion cost in X. Consequently
-~~~math
+```math
 \tau(X')\ge \frac{q}{m}\tau(X)\ge \frac{2q}{q-1}.
-~~~
+```
 The independent-fibre theorem now gives a spanning path in X' with the designated ends, since the actual minimum fibre size is at least q. Its quotient sequence can be lifted in Y' instead, applying the earlier matching repair on the original fibre positions: after the end clones are fixed, a free position or free clone has at most 2d forbidden partners, and there are at least q−2≥4d free positions even if both ends share a fibre. That repair only needs the Euler sequence and the missing-degree bound, not toughness of Y'. The resulting last path spans exactly the residual vertices and completes the linkage.
 
 ## A linear width obstruction

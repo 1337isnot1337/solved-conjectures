@@ -26,13 +26,13 @@ The completed connected multigraph contains the tree. An Euler tour or endpoint-
 Write n(v)=|V(H_v)| and, for a module classified by independence, α(v)=α(H_v)≥λ n(v). Because a clique is Hamilton-connected, a module with α(v)=1 may always be classified as path-admissible; hence assume α(v)≥2 on the independence side. Replace each path-admissible module by a clique of size n(v). Replace every other module by an independent fibre of size a(v)=α(v). For a prescribed-end path use the same sizes unless both ends lie in the same independence-classified module v, where set a(v)=min(n(v),α(v)+1). Let w(v) be the compressed fibre size, so w(v)≥λ n(v) in every module.
 
 Fix a full-fibre cut D of the compressed scaffold and write I for the independence-classified vertices that are isolated in J−D; let j count every other component of J−D (including isolated clique modules). The compressed component count is C=j+Σ_{v∈I}a(v). In the original substituted graph remove all modules in D and, in each v∈I, keep only a fixed maximum independent set. The resulting component count is j+Σ_{v∈I}α(v): nonsingleton quotient components stay connected by the joins and isolated path-admissible modules are connected. If C≥2 that original count is at least two, since α(v)≥2 when a(v)>α(v). At original toughness t this cut gives
-~~~math
+```math
 n(D)+\sum_{v\in I}(n(v)-\alpha(v))\ge t\Bigl(j+\sum_{v\in I}\alpha(v)\Bigr).
-~~~
+```
 Using w(D)≥λ n(D) and n(v)≤α(v)/λ yields
-~~~math
+```math
 w(D)\ge \lambda t j+(\lambda(t+1)-1)\sum_{v\in I}\alpha(v).
-~~~
+```
 The right side is at least 4C if t≥5/λ−1 when a=α, or t≥7/λ−1 when one a is increased, because a≤3α/2. Full-fibre cuts suffice for toughness of this mixed scaffold: restoring partial deletions cannot join distinct surviving quotient components, split or merge the single component of an isolated clique fibre, or decrease the count of surviving isolated independent clones. The deletion cost only decreases upon restoration. Thus the compressed scaffold is 4-tough.
 
 Finally, any minimum path cover of a graph by vertex-disjoint paths has at most α paths: endpoints from distinct paths cannot be adjacent since the paths could be concatenated; take one endpoint of each. In a prescribed-end module require the e specified terminals to be endpoints of distinct cover paths. There is always such a cover by singletons. In a minimum constrained cover, choose an endpoint of each nonterminal path and, if e≥1, a free endpoint of one terminal path. A nonterminal path can be merged with any other nonterminal path or with this one terminal path whenever the chosen ends are adjacent. At a terminal singleton an added incident edge still leaves its terminal an endpoint. Thus the selected ends are independent, and the constrained cover has at most α+max(0,e−1) paths. If needed, split paths to get exactly a(v) paths without disturbing the required endpoints or putting two ends in one path.

@@ -7,9 +7,9 @@
 Let X be an independent blow-up scaffold of a connected simple quotient J of order at least two. The fibre V_v has b(v) vertices. In a core graph H remove some inter-fibre edges of X so that every core vertex misses at most d neighbors in each adjacent fibre. A larger graph G contains H and a prescribed family of pairwise vertex-disjoint paths whose two distinct ends are in one fibre each, with all interiors outside H. Suppose the interiors exactly cover V(G)−V(H). No restriction is imposed on the lengths or number of these paths, or on additional edges of G. Distinct paths can use the same fibre, but may not reuse any physical port.
 
 Let k(v) be the number of prescribed paths based at fibre v, a(v)=b(v)−k(v), a=min_v a(v), and η=min_v a(v)/b(v). For p≥1 put q=a−2(p−1). Suppose
-~~~math
+```math
 q\ge 20d+4,\qquad \tau(X)\ge \frac{2a}{\eta(q-1)}.
-~~~
+```
 For any p prescribed terminal pairs drawn from endpoints of distinct contraction blocks (defined below), there is a spanning linkage in G that uses every prescribed path as a consecutive segment. All 2p terminals must occupy distinct blocks. In particular for p=1 with a≥20d+4 and τ(X)≥8, there is a Hamilton cycle in G using every prescribed path, with no hypothesis on the total count of paths. The cycle assertion does not need the existence of unused ports.
 
 For each prescribed path identify a two-port block made of its endpoints, and make every other core vertex a singleton block. The blocks partition each fibre into sets of size one or two. Give the blocks their own quotient scaffold X' with the same J and a(v) blocks at v. Construct W by retaining a join between two adjacent-fibre blocks only when all original edges between their port vertices are present in H. This conservative criterion allows either orientation of each later path expansion. For any block P of size at most two and another adjacent fibre, at most 2d blocks in that fibre fail to be complete to P: each missing target block contains an original nonneighbor of one of the at most two ports of P, and the target blocks are disjoint. The bound applies per interface, regardless of how many fibres are adjacent.
@@ -23,9 +23,9 @@ For the cycle assertion, η≥1/2 since k(v)≤b(v)/2, and 8η≥4≥2a/(a−1).
 There is a different construction when no joins are missing. Let X be a complete independent-fibre scaffold of toughness at least six, every fibre of size at least six. Prescribe arbitrary disjoint exterior paths with distinct ports anywhere in X (including pairs in different quotient fibres, even nonadjacent ones). Assume their interiors cover the exterior of the core. Then there is a Hamilton cycle containing every prescribed path as a consecutive segment. There is also a spanning path containing them between any two prescribed distinct **unused core vertices**.
 
 Give each detour a red quotient edge, including loops if both ports have the same fibre. Let R(v) count its red incidences, which are exactly the distinct occupied ports in fibre v; a loop gives two. For the cycle let e(v)=0, and for the path let e(v) count the specified unused endpoints in fibre v. In either case R(v)≤b(v)−e(v). We seek blue edges only along the actual quotient joins, in a multiset of degree
-~~~math
+```math
 B(v)=2b(v)-e(v)-R(v)\ge b(v).
-~~~
+```
 
 Use an [Ellingham–Nam–Voss](https://doi.org/10.1002/jgt.10019) tree in the quotient with degree cap f(v)=floor(b(v)/2)+1. To verify its cut condition, for every full-fibre cut D let C(D) be its number of scaffold components. If C(D)≥2 then the sum of f(v)−2 on D is at least b(D)/4≥(6/4)C(D), enough to cover the quotient component count. If C(D)≤1 the additive two in the tree theorem suffices. Subtract one blue copy of that tree. The remaining blue demand r(v)=B(v)−d_T(v) is at least b(v)/3 for b(v)≥6 and at most 2b(v). Its sum is even: e sums to zero or two and both the red incidence sum and the tree degree sum are even.
 
