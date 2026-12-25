@@ -53,10 +53,10 @@ struct Sieve {
     }
 
     // Collect every pairwise compatible completion of the prefix by eligible
-    // speeds that leaves no witness. Such a completion contains a speed not
-    // witnessed at any one remaining time, so branch only on those speeds at
-    // the time with the fewest. Dropping each from later branches finds every
-    // set once.
+    // speeds that leaves no witness. For each remaining time such a completion
+    // contains a speed that is not witnessed then, so take the time with the
+    // fewest of those speeds and branch only on them. Dropping each one from
+    // later branches finds every set once.
     void visit(int size, Bits eligible, const Bits& times) {
         if (size==count-1) {
             for (int w=0; w<words; ++w) {
