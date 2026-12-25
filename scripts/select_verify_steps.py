@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Select the verify.yml steps that a pull request can affect.
+"""Select the verify.yml steps that a pull request can affect, and shard them.
 
 Each verifier step in .github/workflows/verify.yml carries
 
@@ -7,8 +7,8 @@ Each verifier step in .github/workflows/verify.yml carries
 
 On a pull request this script writes ``skip=,vA,vB,...`` to GITHUB_OUTPUT for
 the steps whose inputs the change does not touch. Push, schedule and manual
-runs never call it, so their skip list is empty and every step runs. Every
-doubt also runs the step, or the whole workflow:
+runs pass ``--all``, which selects every step. Every doubt also runs the step,
+or the whole workflow:
 
 * A step runs when a changed path is inside one of its inputs. Its inputs are
   the package of every repository path in its block (results/<slug>/,
@@ -16,7 +16,8 @@ doubt also runs the step, or the whole workflow:
   the exact file under lean/ and scripts/), its working directory, and every
   existing file, glob or package that the package's non-Markdown files name.
 * A step with no repository path, or one that installs a package this script
-  does not know, always runs.
+  does not know, always runs. A step that only installs known packages runs
+  when a selected step relies on it.
 * A selected step also selects the earlier steps it relies on: the latest
   step that installs (or pins) a Python module, library or tool that the code
   the step runs uses without the step installing it by name, and the first
@@ -33,8 +34,21 @@ doubt also runs the step, or the whole workflow:
   change to this selector or its test, and a change to a scripts/ file that
   some step reads.
 
-The script only chooses which unchanged steps to skip. It never changes a
-step's command, order or environment.
+``--shard I N`` splits the selected steps over N parallel jobs. Every job
+computes the same plan from the workflow file, so a new step joins a shard
+without being registered anywhere:
+
+* Each selected step is assigned to exactly one shard. The script stops, and
+  the job fails, if a step is unassigned, assigned twice, or separated from an
+  earlier step it relies on.
+* Steps whose commands name the same package stay together, in order.
+* A shard repeats the earlier steps that its own steps rely on. Steps without
+  a key, and steps that install an unknown package, run in every shard.
+* SECONDS only balances the shards. A stale or missing entry costs time, not
+  coverage.
+
+The script only chooses which steps a job skips. It never changes a step's
+command, order or environment.
 """
 
 from __future__ import annotations
@@ -53,7 +67,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ".github/workflows/verify.yml"
 SELF = ("scripts/select_verify_steps.py", "scripts/test_select_verify_steps.py")
-SETUP_STEPS = ("Test the step selector", "Select the steps this pull request can affect")
+SETUP_STEPS = ("Test the step selector", "Select this shard's steps")
 
 STEP_START = "      - "
 STEP_BODY = "        "
@@ -72,7 +86,7 @@ CODE = (".py", ".pyx", ".sh", ".c", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", 
 PACKAGES = {
     "z3-solver": ("z3", ()), "cvc5": ("cvc5", ()), "python-sat": ("pysat", ()),
     "networkx": ("networkx", ()), "python-flint": ("flint", ()),
-    "sympy": ("sympy", ("mpmath",)), "numpy": ("numpy", ()),
+    "sympy": ("sympy", ("mpmath",)), "mpmath": ("mpmath", ()), "numpy": ("numpy", ()),
     "scipy": ("scipy", ("numpy",)),
     "libboost-dev": ("boost", ()), "nauty": ("nauty", ()), "libgmp-dev": ("gmp", ()),
 }
@@ -85,6 +99,7 @@ C_INCLUDE = re.compile(r'^\s*#\s*include\s*"([^"]+)"', re.M)
 PY_IMPORT = re.compile(r"^[ \t]*(?:from[ \t]+([A-Za-z_]\w*)|import[ \t]+([A-Za-z_][\w., \t]*))", re.M)
 ENVIRONMENT = re.compile(r"GITHUB_ENV|GITHUB_PATH|\bsudo\b|\bpip3? +install\b|\bapt(?:-get)? +install\b")
 ASSIGNMENT = re.compile(r"^[ \t]*(?:export[ \t]+)?([A-Za-z_]\w*)=([^\s$;`|&()]+)[ \t]*$", re.M)
+INSTALL_LINE = re.compile(r"(?:sudo +)?(?:apt(?:-get)? +(?:update|install)|python3? +-m +pip +install|pip3? +install)\b[^;&|<>`$()]*")
 STANDARD = set(sys.stdlib_module_names)
 DYN_IMPORT = re.compile(r"(?:__import__|import_module)\(\s*['\"]([A-Za-z_]\w*)")
 NATIVE = {
@@ -93,6 +108,21 @@ NATIVE = {
     "nauty": re.compile(r"\bnauty|\bgeng\b"),
 }
 
+# Median seconds on GitHub's hosted runners over 19 complete runs, 15-24
+# December 2026, for steps of at least 20 seconds. Other steps average 2.
+SECONDS = {
+    "v426": 1341, "v563": 1092, "v453": 542, "v304": 522, "v438": 439, "v429": 397,
+    "v058": 355, "v119": 328, "v308": 309, "v196": 210, "v451": 182, "v413": 179,
+    "v311": 126, "v383": 124, "v312": 116, "v434": 110, "v425": 105, "v106": 102,
+    "v260": 94, "v424": 93, "v163": 85, "v467": 83, "v428": 82, "v348": 79,
+    "v369": 77, "v261": 62, "v291": 58, "v004": 56, "v427": 55, "v128": 51,
+    "v303": 47, "v062": 46, "v232": 46, "v379": 44, "v174": 42, "v491": 41,
+    "v162": 40, "v398": 38, "v059": 32, "v392": 32, "v384": 31, "v091": 29,
+    "v470": 27, "v142": 26, "v153": 26, "v277": 25, "v167": 24, "v200": 24,
+    "v390": 24, "v455": 24, "v437": 23, "v430": 21, "v060": 20,
+}
+DEFAULT_SECONDS = 2
+
 
 @dataclass
 class Step:
@@ -100,6 +130,7 @@ class Step:
     text: str
     name: str = ""
     key: str | None = None
+    own: frozenset[str] = frozenset()
     roots: set[str] = field(default_factory=set)
     files: set[str] = field(default_factory=set)
     globs: set[str] = field(default_factory=set)
@@ -251,6 +282,7 @@ def analyse(blocks: list[str], repo: Repository) -> list[Step]:
             else:
                 step.files.add(root)
         own_roots = sorted(step.roots)
+        step.own = frozenset(own_roots)
         for root in own_roots:
             for path in repo.under(root):
                 if path.endswith(TEXT_SKIP):
@@ -269,10 +301,19 @@ def analyse(blocks: list[str], repo: Repository) -> list[Step]:
         step.temps = set(TEMP.findall(step.text))
         if unknown:
             step.always = "installs " + ", ".join(sorted(unknown))
-        elif not (step.roots or step.files or step.globs):
+        elif not (step.roots or step.files or step.globs or only_installs(step)):
             step.always = "names no repository path"
         steps.append(step)
     return steps
+
+
+def only_installs(step: Step) -> bool:
+    """Whether a step's whole command is a plain install of known packages."""
+    _, marker, command = step.text.partition("\n        run:")
+    lines = [line.strip() for line in command.removeprefix(" |").splitlines()]
+    lines = [line for line in lines if line and not line.startswith("#")]
+    return bool(marker and lines and (step.primary or step.pulled)
+                and all(INSTALL_LINE.fullmatch(line) for line in lines))
 
 
 def executed(step: Step, workdirs: list[str], roots: list[str], repo: Repository) -> set[str]:
@@ -435,6 +476,64 @@ def select(base_text: str, head_text: str, changed: list[str], repo: Repository)
     return skip, run, steps, ""
 
 
+def assign(steps: list[Step], run: set[int], count: int) -> tuple[list[set[int]], list[set[int]]]:
+    """Split the selected steps over count shards.
+
+    Return the steps assigned to each shard, which partition ``run``, and the
+    steps each shard executes: its own, the earlier steps they rely on, and the
+    steps that every shard runs.
+    """
+    if count < 1:
+        raise ValueError("expected at least one shard")
+    needs = requirements(steps)
+
+    def closed(indices: set[int]) -> set[int]:
+        found, pending = set(indices), list(indices)
+        while pending:
+            for required in needs[pending.pop()] - found:
+                found.add(required)
+                pending.append(required)
+        return found
+
+    def seconds(indices: set[int]) -> int:
+        return sum(SECONDS.get(steps[i].key or "", DEFAULT_SECONDS) for i in indices)
+
+    # Join steps that share a key, or a package their commands name.
+    parent = {i: i for i in run}
+
+    def find(i: int) -> int:
+        while parent[i] != i:
+            i = parent[i]
+        return i
+
+    first: dict[str, int] = {}
+    for i in sorted(run):
+        for label in sorted(steps[i].own | ({steps[i].key} if steps[i].key else set())):
+            a, b = find(first.setdefault(label, i)), find(i)
+            parent[max(a, b)] = min(a, b)
+    units: dict[int, set[int]] = {}
+    for i in sorted(run):
+        units.setdefault(find(i), set()).add(i)
+
+    # Heaviest first, to the shard that ends up with the least work. A unit
+    # that a shard already repeats as a requirement belongs to that shard.
+    everywhere = {i for i in run if steps[i].key is None or steps[i].always.startswith("installs ")}
+    assigned: list[set[int]] = [set() for _ in range(count)]
+    executes = [closed(everywhere) for _ in range(count)]
+    for unit in sorted(units.values(), key=lambda u: (-seconds(u), min(u))):
+        shard = min(range(count), key=lambda k: (not unit <= executes[k] or unit <= everywhere,
+                                                 seconds(executes[k] | closed(unit)), k))
+        assigned[shard] |= unit
+        executes[shard] |= closed(unit)
+
+    if sorted(i for part in assigned for i in part) != sorted(run):
+        raise RuntimeError("the shards do not contain every selected step exactly once")
+    for part, everything in zip(assigned, executes):
+        if not part <= everything or closed(everything) != everything:
+            raise RuntimeError("a shard is missing a step it relies on")
+    return assigned, executes
+
+
 def key_problems(steps: list[Step]) -> tuple[list[str], str]:
     """Warnings about missing or repeated keys, and the next free key."""
     keys = [s.key for s in steps if s.key]
@@ -460,9 +559,16 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n", 1)[0])
     parser.add_argument("--base", default="HEAD^1",
                         help="commit to compare with HEAD (default: the merge base parent)")
+    parser.add_argument("--all", action="store_true",
+                        help="select every step instead of comparing with a base commit")
+    parser.add_argument("--shard", nargs=2, type=int, metavar=("INDEX", "COUNT"), default=(0, 1),
+                        help="skip the steps that belong to the other zero-based shards")
     parser.add_argument("--list", action="store_true",
                         help="print every step's inputs instead of selecting")
     args = parser.parse_args()
+    shard, count = args.shard
+    if not 0 <= shard < count:
+        parser.error("--shard needs 0 <= INDEX < COUNT")
     repo = Repository(ROOT, tracked_files())
     head_text = (ROOT / WORKFLOW).read_text(encoding="utf-8")
     if args.list:
@@ -478,18 +584,28 @@ def main() -> int:
             print("warning: " + warning, file=sys.stderr)
         print(f"next free key: {free}", file=sys.stderr)
         return 0
-    base_text = git("show", f"{args.base}:{WORKFLOW}").decode("utf-8")
-    raw = git("diff", "--no-renames", "--name-only", "-z", args.base, "HEAD", "--")
-    changed = [p for p in raw.decode("utf-8").split("\0") if p]
-    skip, run, steps, reason = select(base_text, head_text, changed, repo)
+    if args.all:
+        steps = analyse(split_workflow(head_text)[1], repo)
+        run, reason = set(range(len(steps))), "every step was requested"
+    else:
+        base_text = git("show", f"{args.base}:{WORKFLOW}").decode("utf-8")
+        raw = git("diff", "--no-renames", "--name-only", "-z", args.base, "HEAD", "--")
+        changed = [p for p in raw.decode("utf-8").split("\0") if p]
+        print(f"{len(changed)} changed files.")
+        _, run, steps, reason = select(base_text, head_text, changed, repo)
+    assigned, executes = assign(steps, run, count)
+    mine = executes[shard]
+    skip = {s.key for s in steps if s.key} - {steps[i].key for i in mine}
     warnings, free = key_problems(steps)
     for warning in warnings:
         print(f"::warning file={WORKFLOW}::{warning}; the next free key is {free}")
-    print(f"{len(changed)} changed files; running {len(run)} of {len(steps)} steps.")
+    print(f"Running {len(run)} of {len(steps)} steps in {count} shards, each step assigned once.")
     print("Full run: " + reason if reason else "Skipping steps whose inputs did not change.")
+    print(f"Shard {shard} of {count} runs {len(assigned[shard])} assigned steps "
+          f"and repeats {len(mine - assigned[shard])} that they rely on.")
     for step in steps:
-        if step.index in run and step.key:
-            print(f"  run {step.key}: {step.name}")
+        if step.index in mine and step.key:
+            print(f"  run {step.key}: {step.name}" + ("" if step.index in assigned[shard] else " (repeated)"))
     output = os.environ.get("GITHUB_OUTPUT")
     if output:
         with open(output, "a", encoding="utf-8") as handle:

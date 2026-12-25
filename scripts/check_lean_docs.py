@@ -372,19 +372,31 @@ def changed_markdown(status):
     return [name for name in names if (ROOT / name).is_file()]
 
 
+def change_base(root, commit):
+    """The commit that HEAD's change starts from, given a base branch or commit.
+
+    Comparing directly with a base branch that has moved on also reports the base's
+    newer commits, and a Lean file added there looks deleted here. Without a merge base,
+    as in some shallow clones, compare with the commit itself.
+    """
+    result = subprocess.run(["git", "merge-base", commit, "HEAD"], cwd=root, capture_output=True, text=True)
+    return result.stdout.strip() or commit
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--fix", action="store_true",
                         help="repair legacy delimiters, dollar-sign math, damaged TeX escapes and "
                              "GitHub-rejected math in place, then check")
     parser.add_argument("--changed-since", metavar="COMMIT",
-                        help="check only Markdown changed between this commit and HEAD "
+                        help="check only Markdown changed on HEAD since it left this commit or branch "
                              "(empty: every file)")
     arguments = parser.parse_args()
     names = None
     if arguments.changed_since and arguments.changed_since.strip("0"):
         status = subprocess.check_output(
-            ["git", "diff", "--no-renames", "--name-status", "-z", arguments.changed_since, "HEAD"],
+            ["git", "diff", "--no-renames", "--name-status", "-z",
+             change_base(ROOT, arguments.changed_since), "HEAD"],
             cwd=ROOT).decode("utf-8").rstrip("\0")
         names = changed_markdown(status) if status else []
     if names is None:

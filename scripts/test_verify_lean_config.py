@@ -73,9 +73,26 @@ mock_lake() {
                 source, fail_build=False, args=("--prebuild-shard", str(index), "4"))
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertTrue(commands)
-            self.assertTrue(all(command.startswith("build ") for command in commands))
-            combined.extend(commands)
-        self.assertEqual(combined, complete[:-3])
+            combined.extend(self.built(commands))
+        self.assertEqual(combined, self.registered())
+        self.assertEqual(self.built(complete[:-3]), self.registered())
+
+    def built(self, commands):
+        """The modules named by prebuild commands, in order."""
+        self.assertTrue(all(command.startswith("build ") for command in commands))
+        return [module for command in commands for module in command.split()[1:]]
+
+    def test_prebuild_batches_one_thread_and_stops_at_a_failed_batch(self):
+        source = (ROOT / "lean/lakefile.toml").read_text()
+        self.assertIn("\nexport LEAN_NUM_THREADS=1\n", (ROOT / "scripts/verify_lean.sh").read_text())
+        result, _, commands = self.run_setup(source, fail_build=False)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        sizes = [len(command.split()) - 1 for command in commands[:-3]]
+        self.assertEqual(set(sizes[:-1]), {100})
+        self.assertLessEqual(sizes[-1], 100)
+        result, _, failed = self.run_setup(source, fail_build=False, fail_command=commands[1])
+        self.assertEqual(result.returncode, 74, result.stderr)
+        self.assertEqual(failed, commands[:2])
 
     def test_finalize_preserves_all_final_gates(self):
         source = (ROOT / "lean/lakefile.toml").read_text()
