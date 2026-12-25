@@ -33,7 +33,7 @@ The additional searches included Omega and its problem records, Principia, Lee M
 Run from the repository root.
 
 ```sh
-python3 -I -O -B research/erdos-1109-squarefree-sumsets/check_slicing.py
+python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
 ```
 
 [The script](check_slicing.py) checked 16,613 weighted laws by rounding fourth roots upwards with integer arithmetic. It also tested 12,141 set and prime pairs for slicing and Hölder, 3,038 quadruples in crowded intervals for the determinant and curve identities, and 251 exact choices of the energy exponent for the optimization. Wider intervals in the finite sample produce actual crowded bins. These checks do not test an asymptotic point count or substitute for the proof.

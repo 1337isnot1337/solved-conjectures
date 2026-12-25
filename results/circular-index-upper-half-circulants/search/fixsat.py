@@ -1,7 +1,6 @@
 """Perfect (p,q)-edge-colouring of a GIVEN graph on n = 2m+1 vertices (|E|*q == p*m), by SAT.
 Classes are matchings of k = m/q edges; every q consecutive classes form a matching.
 Function solve(n, E, p, q, timeout) -> ('sat', classes) | ('unsat', None) | ('timeout', None)."""
-import sys, time
 from math import gcd
 from fractions import Fraction
 from pysat.formula import CNF, IDPool

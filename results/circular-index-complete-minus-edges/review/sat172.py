@@ -1,5 +1,5 @@
 # Own SAT model: search a (17,2)-edge-colouring of K_9 - F for each 3-edge F (Table row n=9 upper bound).
-import itertools, time, sys, json
+import itertools, time, json
 from pysat.solvers import Solver
 from pysat.card import CardEnc, EncType
 from pysat.formula import IDPool

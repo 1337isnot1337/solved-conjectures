@@ -29,7 +29,3 @@ def sizes(n):
     t=n//3; s=[3]*t
     for i in range(n-3*t): s[i]+=1
     return s
-def random_partition(n,rnd,sz=None):
-    sz=sz or sizes(n); p=list(range(n)); rnd.shuffle(p); out=[]; i=0
-    for s in sz: out.append(p[i:i+s]); i+=s
-    return out

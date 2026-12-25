@@ -1,4 +1,4 @@
-from itertools import combinations, permutations
+from itertools import combinations
 
 def sets(V):
     return [set(s) for k in range(len(V)+1) for s in combinations(V,k)]

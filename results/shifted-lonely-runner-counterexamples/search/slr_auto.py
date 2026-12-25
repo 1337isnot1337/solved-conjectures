@@ -1,7 +1,6 @@
 """Find and exactly certify a counterexample to the shifted LRC for n runners with speeds 1..n."""
-import sys, time, json, math, random
+import sys, time, json
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
-import numpy as np
 from fractions import Fraction as F
 from slr import anneal, gamma_exact
 from slr3 import slp

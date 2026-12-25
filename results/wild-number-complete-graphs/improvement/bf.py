@@ -3,9 +3,8 @@ for each z in V\\F and each j, the number of DISTINCT partial matchings M (j tri
 in the event family E1 u E2 must not exceed the formula.  Also checks conn() and the
 decomposition (every partition with a disconnected Q_u contains an event of the family)."""
 import itertools, random, sys
-from math import comb
 from factor import cyclic, random_nf, check, mates
-from counts import conn, params, T, C, E1, E2
+from counts import conn, params, E1, E2
 
 def splits(X):
     X = sorted(X)

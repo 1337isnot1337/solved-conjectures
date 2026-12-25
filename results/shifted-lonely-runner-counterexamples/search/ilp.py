@@ -1,5 +1,5 @@
 """Set-cover MILP over candidate (speed, shift) pairs at fixed delta."""
-import numpy as np, time, sys
+import numpy as np, time
 from scipy.optimize import milp, LinearConstraint, Bounds
 from scipy.sparse import csr_matrix, coo_matrix
 

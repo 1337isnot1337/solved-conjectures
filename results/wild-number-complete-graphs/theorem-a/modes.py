@@ -1,4 +1,4 @@
-import sys, numpy as np, random, n1f, fast
+import numpy as np, random, n1f, fast
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 from collections import Counter

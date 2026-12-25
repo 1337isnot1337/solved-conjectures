@@ -1,6 +1,6 @@
 """Test the tree and two-tour alternatives in forest.md, using Python with assertions."""
 from collections import Counter
-from itertools import combinations, pairwise, permutations, product
+from itertools import pairwise, permutations, product
 from random import Random
 
 from check_fractional import cost, cuts

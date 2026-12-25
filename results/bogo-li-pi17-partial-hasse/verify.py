@@ -95,22 +95,6 @@ def bq(a, b, denom=1):
     return Q17(Fraction(a, denom), Fraction(b, denom))
 
 
-def factor_int(n):
-    n = abs(int(n))
-    if n <= 1:
-        return {n: 1}
-    res = {}
-    d = 2
-    while d * d <= n:
-        while n % d == 0:
-            res[d] = res.get(d, 0) + 1
-            n //= d
-        d += 1
-    if n > 1:
-        res[n] = res.get(n, 0) + 1
-    return res
-
-
 def is_2_17_unit_norm(q):
     """Check that q in Q(sqrt(17))^* has norm +/- 2^a 17^b."""
     nm = q.norm()

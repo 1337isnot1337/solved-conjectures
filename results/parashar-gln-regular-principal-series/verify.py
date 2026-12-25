@@ -376,11 +376,10 @@ class ChainRing:
         N = self.p
         for o in u_ords:
             N = lcm(N, o)
-        # For additive character psi: we need psi on varpi^{l-1} O_l to equal zeta_p^{Tr(x)}!
-        # Find an exact homomorphism psi: (O_l, +) -> Z[zeta_M]^* agreeing with zeta_p^{Tr(x)} on varpi^{l-1} O_l.
-        # Note exp(O_l, +) = p^k (divisor of p^l).
-        # Let's check if we need a bigger N only when explicitly constructing psi (Part 1);
-        # For Part 2 we only need psi on F_q (order p), which already divides N!
+        # psi must equal zeta_p^{Tr(x)} on varpi^{l-1} O_l, so find an exact homomorphism
+        # psi: (O_l, +) -> Z[zeta_M]^* that agrees with it there. exp(O_l, +) = p^k divides p^l.
+        # Only Part 1 constructs psi and may need a larger N. Part 2 needs psi only on F_q,
+        # where its values have order dividing p, and p divides N.
         C = CycloRing(N)
 
         u_chars = []
@@ -628,20 +627,15 @@ def is_regular_fq(A, n, fq):
 
 def compute_reg_coeffs_exact(n, fq):
     """
-    Compute exact integer coefficients
+    Compute the exact integer coefficients
       c(Y) = sum_{A in M_n(F_q) regular} zeta_p^{-Tr_{F_q/F_p}(tr(A Y))}
-    for all Y in M_n(F_q), purely in integer arithmetic!
-    Note: since A regular <==> a*A regular for all a in F_p^*, c(Y) is ALWAYS an EXACT INTEGER:
-    for each A, sum_{a in F_p^*} zeta_p^{-a * t} = (p-1 if t==0 else -1), so
-      c(Y) = #{A reg : Tr(tr(AY)) == 0} * 1 - (1/(p-1)) * #{A reg : Tr(tr(AY)) != 0} ...
-    More directly: c(Y) = (p * #{A reg : Tr(tr(AY)) == 0} - #reg) / (p - 1) if p > 1!
-    CHECK THAT IDENTITY!!
-    Let N_0 = #{A reg : Tr(tr(AY)) == 0}, and for each r in F_p^*, N_r = #{A reg : Tr(tr(AY)) == r}.
-    Because a * A is regular for all a in F_p^*, N_1 = N_2 = ... = N_{p-1} = (#reg - N_0) / (p - 1)!
-    And sum_{r=1}^{p-1} zeta_p^{-r} = -1!
-    Therefore:
-      c(Y) = N_0 * 1 + ((#reg - N_0) / (p - 1)) * (-1) = (p * N_0 - #reg) / (p - 1) !!
-    We STILL check N_1 == N_2 == ... == N_{p-1} explicitly for every Y!
+    for all Y in M_n(F_q), purely in integer arithmetic.
+
+    For r in F_p let N_r = #{A regular : Tr(tr(AY)) == r}. For a in F_p^*, the matrix a * A is
+    regular exactly when A is, so N_1 = N_2 = ... = N_{p-1} = (#reg - N_0) / (p - 1).
+    Since sum_{r=1}^{p-1} zeta_p^{-r} = -1,
+      c(Y) = N_0 - (#reg - N_0) / (p - 1) = (p * N_0 - #reg) / (p - 1).
+    The code still checks N_1 == N_2 == ... == N_{p-1} for every Y.
     """
     p, q = fq.p, fq.q
     reg_mats = []
@@ -770,33 +764,23 @@ def verify_part1_bruteforce(R, n=2):
         conj_classes.append((rep, len(cl), cl))
     assert sum(sz for _, sz, _ in conj_classes) == len(G)
 
-    # Precompute conjugates h^{-1} g h in B for each class rep g!
-    # Actually: |{h in G : h^{-1} g h in B}| with the diagonal of h^{-1} g h!
-    # To be even cleaner and faster: for each element b in B, its G-conjugates cover class rep g
-    # with multiplicity |G| / |class(g)| * |class(g) cap B| / |B| ...
-    # Even simpler and 100% direct: for each g in class_reps, list all (diag0, diag1) of h^{-1} g h in B
-    # as h ranges over ALL G! Wait: |G| <= 3888, |conj_classes| <= 120 -> 400k ops? No, invert the loop!
-    # Map every element x in G to its class index!
+    # Map every element x in G to its class index.
     elem_to_cid = {}
     for cid, (rep, sz, cl) in enumerate(conj_classes):
         for x in cl:
             elem_to_cid[x] = cid
     # For Ind_H^G(mu) on class rep g_cid:
     # chi_{Ind}(g_cid) = (1/|H|) * sum_{h in G: h^{-1} g h in H} mu(h^{-1} g h)
-    #                  = (|G| / (|H| * |class(g)|)) * sum_{x in H cap class(g)} mu(x) !!
-    # (Exact identity: each x in class(g) has |G|/|class(g)| elements h in G with h^{-1} g h == x!)
-    # Let's double check that identity on B!
-    # For every g in G: #{h in G : h^{-1} g h = x} = |C_G(g)| = |G| / |class(g)| (if x in class(g), else 0).
-    # So sum_{h in G: h^{-1} g h in H} mu(h^{-1} g h) = (|G| / |class(g)|) * sum_{x in H cap class(g)} mu(x).
-    # Dividing by |H| gives (|G| / (|H| * |class(g)|)) * sum_{x in H cap class(g)} mu(x) — 100% EXACT!
+    #                  = (|G| / (|H| * |class(g)|)) * sum_{x in H cap class(g)} mu(x),
+    # because #{h in G : h^{-1} g h = x} = |C_G(g)| = |G| / |class(g)| for every x in class(g).
 
     # Precompute class buckets of B
     B_by_cid = [[] for _ in range(len(conj_classes))]
     for b in B:
         B_by_cid[elem_to_cid[b]].append(b)
 
-    # Precompute for each class rep g_cid, the list of (cid(g * k), cval) for k in k_top_list!
-    # Wait: Tr(g * e_reg | V) = (1/|K_top|) sum_k c(k) chi_V(g * k)!
+    # For each class rep g_cid, precompute the list of (cid(g * k), cval) for k in k_top_list, since
+    # Tr(g * e_reg | V) = (1/|K_top|) sum_k c(k) chi_V(g * k).
     class_ereg_map = []
     for cid, (rep, sz, _) in enumerate(conj_classes):
         # Aggregate integer weights by target cid!
@@ -841,9 +825,9 @@ def verify_part1_bruteforce(R, n=2):
     for i1, i2 in itertools.product(range(len(u_chars_f)), repeat=2):
         ch1, ch2 = u_chars_f[i1], u_chars_f[i2]
 
-        # 1. Exact character of I(chi) on every conjugacy class (scaled by 1, exact Z[zeta]!)
-        # Note: |G| / (|B| * sz) might not be integer for individual classes, so keep scaled by |B| * |G|?
-        # Actually, chi_Ind(g) is ALWAYS an algebraic integer in Z[zeta_N], so (|G| * sum) is divisible by |B| * sz!
+        # 1. Exact character of I(chi) on every conjugacy class, in Z[zeta].
+        # |G| / (|B| * sz) might not be an integer, but chi_Ind(g) is an algebraic integer in
+        # Z[zeta_N], so |G| * sum is divisible by |B| * sz.
         chi_I = []
         for cid, (rep, sz, _) in enumerate(conj_classes):
             s = Cf.zero
@@ -908,15 +892,17 @@ def verify_part1_bruteforce(R, n=2):
                 else:
                     mu_chi[h] = val
         H_elems = list(mu_chi.keys())
-        # Verify H is closed and mu_chi is a homomorphism on a comprehensive check
-        # (full H x H if |H| <= 128, else all generators/random pairs; here |H| <= 128 for all 6 groups except Z/9Z where |H|=324!)
+        # Verify that H is closed and mu_chi is a homomorphism: on all of H x H if |H| <= 128,
+        # else on H x 24 elements. |H| reaches 256 for the three rings of order 8 and 486 for Z/9Z.
         if len(H_elems) <= 128:
             for h1 in H_elems:
                 for h2 in H_elems:
                     h12 = mat_mul(R, h1, h2, 2)
                     assert h12 in mu_chi and mu_chi[h12] == Cf.mul(mu_chi[h1], mu_chi[h2])
         else:
-            # Verify on every element of H against a spanning set (H_cap_B union Kplus_sub)
+            # Multiply every element of H by the first 12 elements of H_cap_B and of Kplus_sub.
+            # These 24 elements generate H in each of the 60 cases that reach this branch, so the
+            # check covers all of H x H.
             for h1 in H_elems:
                 for h2 in list(H_cap_B)[:12] + Kplus_sub[:12]:
                     h12 = mat_mul(R, h1, h2, 2)
@@ -1400,22 +1386,19 @@ def verify_part3_gl4(ring_kind):
         orbits.append(members)
     num_orbs = len(orbits)
 
-    # Notice: for ALL 16 characters chi = (e_0, e_1, e_2, e_3) in {0, 1}^4 (where chi_i(3) = (-1)^{e_i}):
-    # A B-orbit is valid for chi iff around every cycle the parity of dot(e, diff_bits) is 0!
-    # Precompute for each orbit: exact valid-mask & sign-vector for each of the 16 chis!
-    # Wait: even simpler, loop over the 16 chis (16 * 20,160 ops is tiny in Python/numpy)!
-    # First precompute k^{-1} * g0 for EVERY orbit rep g0 and all 32,768 nonzero-c Y's!
-    # k^{-1} = I + 2 Y (since -2 == 2 in both Z/4Z and F_2[t]/(t^2)!)
-    K_mats = (np.eye(4, dtype=np.uint8)[None, :, :] | (nz_Y_mats << 1))  # exact I + 2Y (since I & 2Y == 0? CAREFUL on diagonal!)
-    # Fix diagonal: I + 2Y in both Z/4Z and F_2[t]/(t^2): 1 + 2*1 = 3, 1 + 2*0 = 1, 0 + 2*y = 2*y!
-    # Wait: 1 | 2 == 3 and 1 | 0 == 1 and 0 | 2 == 2! So bitwise OR IS exact for I + 2Y in BOTH rings!
-    # Double check: (1 + 2) mod 4 = 3 = 1|2, (1 + t) in F_2[t]/(t^2) = 3 = 1|2!
+    # Write chi = (e_0, e_1, e_2, e_3) in {0, 1}^4, where chi_i(3) = (-1)^{e_i}. A B-orbit is
+    # valid for chi iff the parity of dot(e, diff_bits) is 0 around every cycle. The loop over
+    # the 16 characters below tests this.
+    # First precompute k^{-1} * g0 for every orbit rep g0 and all 32,768 Y with c(Y) != 0.
+    # k^{-1} = I + 2 Y (since -2 == 2 in both Z/4Z and F_2[t]/(t^2))
+    K_mats = (np.eye(4, dtype=np.uint8)[None, :, :] | (nz_Y_mats << 1))  # exact I + 2Y
+    # Bitwise OR gives I + 2Y in both rings: 1 | 2 = 3 encodes 1 + 2 mod 4 and also 1 + t,
+    # while 1 | 0 = 1 and 0 | 2 = 2.
     K_size = 65536
     orb_reps = [orb[0] for orb in orbits]
 
-    # Wait: for each of the 16 chis, compute basis of V^{(B, chi)} FIRST (takes ~0.3s total),
-    # and compute the exact integer matrix M = K_size * E by looping over valid orbits!
-    # Precompute orb_k_action ONCE for all orbits!
+    # Compute the action of every k^{-1} on the orbit reps once. The loop over the 16 characters
+    # then finds a basis of V^{(B, chi)} and builds the exact integer matrix M = K_size * E.
     orb_idx2 = []
     orb_bdiag = []
     for oi, g0_idx in enumerate(orb_reps):
@@ -1428,8 +1411,7 @@ def verify_part3_gl4(ring_kind):
     dim_stats = {}
     for chi_bits in itertools.product((0, 1), repeat=4):
         chi_arr = np.array(chi_bits, dtype=np.int8)
-        # Precompute sign (+1/-1) for each generator transition on all cosets?
-        # Compute sign parity per transition:
+        # Sign (+1/-1) of each generator transition on all cosets:
         gen_signs = [1 - 2 * ((db @ chi_arr) & 1) for db in b_diff_bits]  # int8 in {+1, -1}
 
         basis_vecs = []

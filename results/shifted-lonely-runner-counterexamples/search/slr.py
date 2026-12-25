@@ -1,7 +1,7 @@
 """Probe C: shifted lonely runner.  gamma(v;s) = max_t min_i || s_i + v_i t ||.
 Counterexample to sLRC for n runners:  gamma(v;s) < 1/(n+1)."""
 from fractions import Fraction as F
-import numpy as np, math, random, time, sys
+import numpy as np, math, random
 
 def gamma_exact(v, s):
     """exact value for rational shifts s (Fractions).  Maximum of the lower envelope occurs where two

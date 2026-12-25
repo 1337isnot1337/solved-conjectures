@@ -1,6 +1,5 @@
 # Lemma 0 candidate fractions p/q (lowest terms) with q<=m, p<=N, in [N/m, upper)
 from fractions import Fraction as Fr
-from math import gcd
 def cands(n,t,upper):
     m=(n-1)//2; N=m*n-t; lo=Fr(N,m); s=set()
     for q in range(1,m+1):

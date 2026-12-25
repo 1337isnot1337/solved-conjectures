@@ -48,8 +48,8 @@ Bisect the longest of the three box intervals for $`x,H,M`$ at its rational midp
 The checker uses rational arithmetic, upward-rounded upper bounds and downward-rounded lower bounds for square roots. It raises an error on every unresolved terminal box. Running it over the 44 orders closed 1,638 terminal boxes and both degree branches in each. Of the 3,276 branch certificates, 1,084 used the extremal matching, 616 used the complete-pair inequality, 998 used the first- or second-leaf contradiction, and 578 used degree, maximum or coordinate bounds. No enumeration of graphs is required. [Exact checker](verify_finite_interval.py)
 
 ```sh
-python3 research/barrett-evans-hall-kempton-dandelion/verify_finite_interval.py
-python3 research/barrett-evans-hall-kempton-dandelion/verify_effective_interval.py 65
+python3 results/barrett-evans-hall-kempton-dandelion/verify_finite_interval.py
+python3 results/barrett-evans-hall-kempton-dandelion/verify_effective_interval.py 65
 ```
 
 An independent Codex reviewer checked the normalized row bound, the four-extrema matching, all cross-edge inequalities, the directions of the interval estimates, the cubic root isolation and the shared leaf argument. The reviewer reran all 44 orders and reproduced the 3,276 branch closures. This certificate is internally reviewed and computer-assisted. It has no Lean formalization or external referee report.
