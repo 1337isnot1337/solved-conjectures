@@ -1,0 +1,89 @@
+# Erdős Ledger Live Screen (2026-12-24) — Unexcluded Open / Open (Lean) Problems >= 601
+
+- Total screened: 168
+- **DO NOT TOUCH — SETTLED** (`proved`/`disproved`/`solved`): 52 -> `[620, 643, 653, 671, 725, 774, 776, 790, 796, 802, 824, 859, 883, 885, 928, 935, 936, 943, 952, 968, 971, 973, 978, 995, 996, 1002, 1016, 1039, 1040, 1054, 1057, 1062, 1070, 1083, 1087, 1110, 1111, 1112, 1117, 1131, 1132, 1133, 1139, 1144, 1150, 1155, 1162, 1163, 1177, 1182, 1199, 1220]`
+- **HIGH RISK — FULL CLAIM PENDING** (`claimed` full scope): 18 -> `[638, 662, 768, 786, 821, 870, 875, 876, 906, 956, 1038, 1059, 1122, 1143, 1151, 1152, 1212, 1221]`
+- **PARTIAL/OTHER** (still open overall, verify): 11 -> `[686, 817, 856, 983, 1061, 1088, 1097, 1156, 1170, 1201, 1207]`
+- **CLEANLY OPEN IN ERDOSLEDGER**: 87
+
+## Cleanly Open by Band
+- **1001-1100** (12): `[1003, 1004, 1029, 1052, 1055, 1056, 1063, 1065, 1072, 1073, 1074, 1093]`
+- **1101+** (12): `[1103, 1106, 1135, 1137, 1157, 1178, 1181, 1184, 1203, 1208, 1209, 1210]`
+- **601-700** (19): `[604, 626, 629, 635, 661, 663, 667, 668, 669, 675, 680, 681, 683, 684, 687, 688, 691, 693, 695]`
+- **701-800** (9): `[704, 712, 714, 724, 731, 766, 770, 787, 792]`
+- **801-900** (17): `[820, 826, 827, 828, 829, 830, 831, 849, 852, 853, 855, 872, 878, 879, 890, 891, 893]`
+- **901-1000** (18): `[912, 913, 929, 932, 933, 938, 939, 942, 945, 950, 953, 959, 961, 962, 972, 975, 976, 979]`
+
+## Settled Details
+- `#620` (solved): Morris, Sahasrabudhe and Verstraëte's determination of the order
+- `#643` (solved): Zhang's proof of Füredi's bound for t equal to 3
+- `#653` (proved): gus's Lean construction certified by Conjectures.io
+- `#671` (proved): QuietMethod: a re-derivation with k^2+1 samples per stage
+- `#725` (solved): Godsil–McKay asymptotic for all sublinear k
+- `#774` (proved): 
+- `#776` (solved): The threshold at r equal to 4 is 12
+- `#790` (solved): Korsky's lower bound of order n over log squared n
+- `#796` (proved): Snyder's Lean proof that the normalized residual converges
+- `#802` (proved): OpenAI's logarithmic independence bound for clique-free graphs
+- `#824` (proved): Yao Xu's Lean proof of the bound through smooth successor primes
+- `#859` (disproved): Kruer and Kohlmeyer's Lean disproof of the density asymptotic
+- `#883` (proved): The odd-cycle threshold for every n, with a Lean development
+- `#885` (disproved): A Lean proof of the case k = 4 by an explicit witness
+- `#928` (proved): Joint Dickman law for consecutive integers
+- `#935` (proved): Feng and coauthors' Pell construction for the second question
+- `#936` (proved): Powerful values of k^n + r under the abc conjecture
+- `#943` (proved): N^(2/5+o(1)) bound on representations as a sum of two powerful numbers
+- `#952` (disproved): OpenAI: no bounded-step walk to infinity on the Gaussian primes
+- `#968` (proved): OpenAI's positive lower density of indices where p_n/n increases
+- `#971` (proved): Li's Lean proof that many classes have a late least prime
+- `#973` (disproved): Tan, Wang, Huang and Chen's residual bound for exterior power sums
+- `#978` (proved): Positive density of (k-2)-power-free values in every degree k at least 4
+- `#995` (solved): Ho's large partial sums for a lacunary dilate
+- `#996` (disproved): Yang's bounded indicator counterexample
+- `#1002` (proved): Wang's Cauchy limit with a Lean 4 formalization
+- `#1016` (solved): KNT's proof that h(n) equals log_2 n plus log_* n plus O(1)
+- `#1039` (proved): Sharp asymptotic inradius pi over 2n
+- `#1040` (solved): shlummi's Lean-verified threshold assertion
+- `#1054` (solved): A Lean proof of all three parts of Problem 1054
+- `#1057` (proved): JenW1N and gus's Lean proof that C(x) = x^{1-o(1)}
+- `#1062` (solved): A finite formula and an irrational limit
+- `#1070` (solved): Dúcz and Varga's unit-distance graph with independence ratio below 1/4
+- `#1083` (proved): OpenAI's constant-factor distinct-distances bound in d dimensions
+- `#1087` (proved): Repeated distances
+- `#1110` (solved): Positive lower density of representable integers for (7,2) and (4,3)
+- `#1111` (disproved): Liu and Meng's triangle-free counterexample
+- `#1112` (solved): Land's dichotomy, a ratio exists exactly when d_2 is at least k + 1
+- `#1117` (solved): Gu: at most 2k maximum modulus points off a countable set of radii
+- `#1131` (solved): Plasma AI's Lean proof of the sharp first-order asymptotic
+- `#1132` (proved): Plasma AI's unbounded excess of the Lebesgue function for nested nodes
+- `#1133` (proved): Yang's quantitative robust obstruction at the optimal exponential scale
+- `#1139` (proved): Xu's Lean proof from the Green-Tao linear-forms theorem
+- `#1144` (proved): Normalized partial sums of a random sign function almost surely have infinite limsup
+- `#1150` (disproved): OpenAI's real-sign polynomials with asymptotically minimal maximum
+- `#1155` (proved): OpenAI's sharp constant for the terminal leave of random triangle removal
+- `#1162` (solved): Plasma AI's Lean formalization of the subgroup count and order law
+- `#1163` (solved): Plasma AI's Lean theorems on the order of a uniformly random subgroup
+- `#1177` (solved): Li's exact spectra of triple systems avoiding a fixed one
+- `#1182` (solved): Kataria, n + ⌊(n − 1)/6⌋ ≤ F(n) for n ≥ 4 and F(n) ≤ 5.03n for large n
+- `#1199` (proved): An affirmative answer for two colors, claimed in a 2026 preprint
+- `#1220` (independent): Bae's non-provability of the universal relation
+
+## Full Claim Pending Details
+- `#638` (claimed): Saturnino's hereditary counterexample, a forum-posted note
+- `#662` (claimed): Snyder's oblique-lattice counterexamples to the small-distance question
+- `#768` (claimed): Li's exact decay constant for the Sylow divisor condition
+- `#786` (claimed): Li's negative answers for distinct-factor product sets
+- `#821` (claimed): Totient fibers larger than n to the one minus epsilon
+- `#870` (claimed): Turturean answers the question no for every order k at least 3
+- `#875` (claimed): Mazur's admissible sequence with gaps at most n to the 3 plus 2 root 2
+- `#876` (claimed): Korsky's characterization of the attainable gaps of sum-free sequences
+- `#906` (claimed): He: a sparse Fock series answering the question yes
+- `#956` (claimed): Chojecki's parabolic-cap construction of order n^(4/3)
+- `#1038` (claimed): Budala's clean-room proof with quantitative near-minimizers
+- `#1059` (claimed): Land's prime avoiding a sparse set of shifts
+- `#1122` (claimed): Additive functions decreasing on a density-zero set are logarithms
+- `#1143` (claimed): The fewest multiples of u primes in a block of length between 2p_u and 3p_u is ceil(2 sqrt u)
+- `#1151` (claimed): Chojecki's classification of Chebyshev–Lagrange cluster sets
+- `#1152` (claimed): Gu's almost-everywhere divergence with sublinear excess degree
+- `#1212` (claimed): Li's infinite path in the composite-restricted visible lattice
+- `#1221` (claimed): All three mean-normalized consecutive-gap divergences

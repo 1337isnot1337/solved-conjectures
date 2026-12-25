@@ -15,6 +15,34 @@ suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
 2^n\sqrt{n/\log n}\ \ll\ m(n)\ \ll\ n^2 2^n.
 ```
 
+## A proposed square-root bound
+
+The [unreviewed draft](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/ROUNDS.md) proposes $`m(n)>10^{-18}2^n\sqrt n`$ for all sufficiently large $n$. It restarts the query procedure on smaller families of edges. The main points to review are the choice of stopping times, the probability estimate across all branches and the conditional law of the ranks at a restart.
+
+The [finite checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_rounds.py) tests the dyadic covering argument and a change of measure in small examples. The [published partial result](https://github.com/1337isnot1337/solved-conjectures/blob/bc442581c0553d9904910a2cf6bb2c48d3c9c080/results/erdos-901-property-b/CAPPED.md) retains the iterated logarithm.
+
+## A lower bound with an iterated logarithm
+
+The [capped second moment argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/CAPPED.md) gives the following **published partial bound** for all sufficiently large $n$.
+
+```math
+ m(n)>10^{-12}\,2^n\sqrt{\frac{n}{\log\log n}}.
+```
+
+A failed coloring supplies many witnesses in the random order. After exposing high-degree vertices we redraw the remaining ranks on the failing edge. The number $U$ of edges now contained in the early set increases. Integrating the derivative of the expectation of $`U^2/(n+U)`$ bounds the total contribution over all cuts. The order asked for in Erdős 901 remains open.
+
+The [finite verifier](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_capped.py) checks the derivative identity, the comparison for nested families and the adaptive coupling. These checks do not certify the asymptotic argument.
+
+The [first version](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/LOG-GAIN.md) and the [two-threshold argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/STRONGER.md) give weaker bounds by comparing individual links. The [earlier verifier](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_log_gain.py) checks finite identities in the first version.
+
+The [independent review](https://github.com/1337isnot1337/solved-conjectures/blob/0b445174afdbe076f46cc546207b28c0e59e7453/research/erdos-901-property-b/CAPPED-AUDIT.md) covers the choice of scale, both stopping estimates, the coupling, the final integral and the constants.
+
+## A degree condition without the iterated logarithm
+
+The [two-family inequality](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/SIGNED.md) implies that a family without Property B with $`m\le 2^n\sqrt n`$ edges and maximum vertex degree $`\Delta`$ has $`m\Delta\gg4^n`$. For each fixed $D>0$, families with $`\Delta\le Dm/n`$ therefore require $`m\gg_D2^n\sqrt n`$ edges. This argument uses an additional logarithmic term in the potential and permits different families of edges for the two colors.
+
+## A necessary intersection condition
+
 **Partial result.** Fix $`0\lt\epsilon\lt1`$ and $`A\ge3`$. If a
 non-two-colorable family has at most $`n^{1-\epsilon}2^n`$ edges,
 even after deleting any $`2^n/16`$ or fewer edges the surviving
@@ -35,6 +63,30 @@ bound in this note.
 
 [Proof](PROOF.md) · [Finite checks](check_restrictions.py) ·
 [Issue and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
+
+## A strict gain in the lower-bound constant
+
+The [random-order argument with partial exposure](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/STRICT.md) gives, for all sufficiently large $n$,
+
+```math
+ m(n)>2^n\sqrt{\frac{(1+10^{-150})n}{2\log n}}.
+```
+
+The change is in the constant. The proof compares stopped second moments with the correlation polynomial of the exposed edges. [Exact finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_strict.py) cover the update identities, the polynomial and the numerical margins.
+
+## Covering the remaining colorings
+
+The [alteration bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/ALTERATION.md) groups colorings left by an initial random sample and covers each group by one edge. It improves lower-order terms in the upper bound while leaving the leading coefficient unchanged.
+
+```math
+ \frac{m(n)}{2^n}\le\frac{e\log 2}{4}(n^2-n)-e\log n-\frac e2\log\log n+O(1).
+```
+
+[Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_alteration.py) cover layer counts, matching coefficients and group weights.
+
+## Near-minimum obstructions on quadratically many vertices
+
+For each fixed $`0\lt\epsilon\le1`$, the [quadratic compression theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/QUADRATIC.md) gives a non-two-colorable family with at most $`(1+\epsilon)m(n)`$ edges on $`O(n^2\epsilon^{-1}\log(e/\epsilon))`$ vertices. In particular, the minimum on $`n^2`$ vertices has the same order as the unrestricted minimum. The order itself remains open. The proof uses a sequence of sets with increasing requirements on the density of both colors. The [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_quadratic.py) cover the projection, extensions and balanced coloring probabilities.
 
 ## An internal codegree condition
 

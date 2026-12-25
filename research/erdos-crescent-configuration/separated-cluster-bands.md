@@ -14,20 +14,25 @@ A fixed-distance graph has degree at most three. For any cross-block edge betwee
 
 * The $dn(n-dn)$ edges from the smallest block all have rank at most $3dn$. Dividing the resulting inequality by $dn$ gives $dn\ge(2n-3)/11$. In particular every block has mass at least $0.18$.
 * All cross-block edges have rank at most $3bn$. Consequently
-  ~~~math
-  1-a^2-b^2-c^2-d^2\le 9b^2+3b/n.
-  ~~~
-  The sum of squares is at most $0.46^2+3(0.18)^2=0.3088$: with every entry at least $0.18$, the maximum concentrates all excess mass in one entry. If $b\le 0.276$, the right side is at most $0.686412<0.6912$. Thus $b>0.276$.
+
+~~~math
+1-a^2-b^2-c^2-d^2\le 9b^2+3b/n.
+~~~
+
+The sum of squares is at most $0.46^2+3(0.18)^2=0.3088$: with every entry at least $0.18$, the maximum concentrates all excess mass in one entry. If $b\le 0.276$, the right side is at most $0.686412<0.6912$. Thus $b>0.276$.
 * Cross-block edges touching either of the two smallest blocks have rank at most $3cn$. Counting them without double-counting the edges between the small blocks gives
-  ~~~math
-  c(1-c)+d(1-c-d)\le 4.5c^2+1.5c/n.
-  ~~~
-  For fixed $c$, the left side's $d$-term is increasing on $0.18\le d\le c$, because $1-c-2d\ge 1-3c\ge0$. (The third largest mass $c$ is at most $1/3$.) Substituting $d=0.18$ gives $5.5c^2-0.82c-0.1476+1.5c/n\ge0$. This polynomial is increasing for $c\ge0.18$. At $c=0.25$ it is at most $-0.008475$, so $c>0.25$.
+
+~~~math
+c(1-c)+d(1-c-d)\le 4.5c^2+1.5c/n.
+~~~
+
+For fixed $c$, the left side's $d$-term is increasing on $0.18\le d\le c$, because $1-c-2d\ge 1-3c\ge0$. (The third largest mass $c$ is at most $1/3$.) Substituting $d=0.18$ gives $5.5c^2-0.82c-0.1476+1.5c/n\ge0$. This polynomial is increasing for $c\ge0.18$. At $c=0.25$ it is at most $-0.008475$, so $c>0.25$.
 * Now $a=1-b-c-d<0.294$, and $2b\le 1-c-d<0.57$. The sum of squares of four masses in $[0.18,0.30]$ with total one is at most $0.30^2+0.30^2+0.22^2+0.18^2=0.2608$. To see this, move mass from the smaller to the larger of two interior entries until one reaches an endpoint; convexity does not decrease the sum of squares. At most one interior entry remains, giving the listed entries in some order. Hence the all-cross-edge inequality would require $0.7392\le 9(0.285)^2+3(0.285)/1000=0.73188$, a contradiction.
 
 ## Allowing collisions between center distances
 
 Suppose distances are divided into disjoint bands: a short band for within-block edges only, and one band for each distinct positive intercenter distance. Every cross-block edge lies in the band of its block pair, but several pairs may have the same band. Let $G_L$ on the block indices have precisely the pairs in band $L$ as edges. Let $\tau_L$ be the minimum total size of a vertex cover of $G_L$. Every length in that band has rank at most $3\tau_L$: all of its edges touch at least one of the cover's points. For any collection $J$ of cross bands, putting $K=\min(n-1,3\max_{L\in J}\tau_L)$ gives the necessary inequality
+
 ~~~math
 \sum_{L\in J}\sum_{ij\in E(G_L)}s_i s_j\le K(K+1)/2,
 ~~~
