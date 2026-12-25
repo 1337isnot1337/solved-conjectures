@@ -3829,7 +3829,7 @@ proof edits, missing diffs, manual runs and nightly runs use the full gate.
 Changes confined to the scoped workflow controls get a smoke test using
 Liang’s slice-period proof. A malformed registration fails before the build.
 A newer push or pull-request commit cancels a superseded run on the same
-branch. The nightly run checks all of `main`.
+branch. The nightly run checks all of `main` and opens an issue if it fails.
 
 A skipped job is not a new proof receipt. Modules outside the accepted
 closure have no hosted check; their focused verifiers in `scripts/` run

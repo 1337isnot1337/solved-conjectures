@@ -138,6 +138,23 @@ class LeanWorkflowTests(unittest.TestCase):
             names = {f.stem for f in (root / "ok/lean/.lake/build/lib/lean").glob("*.olean")}
             self.assertEqual(names, {str(i) for i in range(8)})
 
+    def test_a_failed_nightly_run_is_reported_once(self):
+        job = self.jobs["report"]
+        self.assertIn("needs: [plan, prebuild, lean]", job)
+        self.assertIn("!cancelled() && github.event_name == 'schedule' && needs.lean.result != 'success'", job)
+        script = textwrap.dedent(job.split("run: |\n", 1)[1])
+        with tempfile.TemporaryDirectory() as temp:
+            log = Path(temp) / "log"
+            fake = Path(temp) / "gh"
+            fake.write_text('#!/bin/bash\n[[ $2 == list ]] && printf %s "$OPEN" || printf "%s\\n" "$2 $3" >> "$LOG"\n')
+            fake.chmod(0o755)
+            for number, call in (("", "create --title"), ("12", "comment 12")):
+                log.write_text("")
+                subprocess.run(["bash", "-c", script], check=True, env={
+                    "PATH": f"{temp}:{os.environ['PATH']}", "OPEN": number, "LOG": str(log),
+                    "GITHUB_SHA": "abc", "RUN_URL": "https://example.test/run", "TITLE": "Failing"})
+                self.assertEqual(log.read_text().splitlines(), [call])
+
 
 class ImportGroupTests(unittest.TestCase):
     def test_shared_dependencies_and_stable_ties(self):
