@@ -18,7 +18,7 @@ The orientation proof here also applies when $`n>AB-1`$: for $`q>0`$ the F suppl
 
 ## Obtain the fixed part surplus from a cap-scale population
 
-Use the [moderate-degree extraction with threshold $`\theta=\tau/8`$](bec-moderate-degree-near-clique-packing.md). In any extraction step of residual maximum degree at least $`(1-\tau/2)A`$, no moderate vertex is in the core: its degree there is above $`(1-\tau)A`$. Each such step takes $`\Omega(A)`$ vertices and can contain only a fixed number of moderate vertices as satellites. Thus the number of moderate vertices captured early is at most $`K_1 n/A`$ for a fixed $`K_1`$ after the pivot parameters are chosen.
+Use the [moderate-degree extraction](bec-moderate-degree-near-clique-packing.md) with threshold $`\theta=\tau/8`$. In any extraction step of residual maximum degree at least $`(1-\tau/2)A`$, no moderate vertex is in the core: its degree there is above $`(1-\tau)A`$. Each such step takes $`\Omega(A)`$ vertices and can contain only a fixed number of moderate vertices as satellites. Thus the number of moderate vertices captured early is at most $`K_1 n/A`$ for a fixed $`K_1`$ after the pivot parameters are chosen.
 
 The remaining moderate vertices go to parts of size at most $`(1-\tau/3)A`$ (late pivot blocks and grouped residual vertices). Write $`S`$ for the number of such moderate vertices. Since $`n=AB+O(A+B)`$ and the caps are comparable, $`S\ge(K-K_2)A`$ for fixed $`K_2`$. All other vertices lie in parts of size at most $`A+u`$. Consequently the total number of parts is at least
 

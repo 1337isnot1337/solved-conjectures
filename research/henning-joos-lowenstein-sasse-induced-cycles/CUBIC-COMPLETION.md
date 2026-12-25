@@ -11,7 +11,7 @@ The empty selection is permitted. In particular, if $S$ has minimum degree at le
 
 ## A sharp rooted attachment
 
-Take the [three-square graph $B$ and a safe interface edge $xy$](TIGHT-FAMILY.md). Subdivide $xy$ by a new root $z$ to obtain the 13-vertex one-terminal graph $H$. With $z$ avoided the optimum is six because $H-z=B-xy$. With $z$ included its two neighbors must be selected. Suppressing $z$ and restoring $xy$ then gives an induced 2-regular set of $B$, so the optimum in this state is at most seven. It is exactly seven: choose the six-cycle of $B$ that uses one port per side in every block and crosses the designated interface on $xy$, and subdivide that edge in the cycle. Thus $a(H)=6$ and $m(H)=7$. In particular the rooted inequality in the [bridge reduction](README.md) is sharp, and joining two copies of $H$ at their roots gives a 26-vertex tight cubic graph with a bridge.
+Take the [three-square graph](TIGHT-FAMILY.md) $B$ and a safe interface edge $xy$. Subdivide $xy$ by a new root $z$ to obtain the 13-vertex one-terminal graph $H$. With $z$ avoided the optimum is six because $H-z=B-xy$. With $z$ included its two neighbors must be selected. Suppressing $z$ and restoring $xy$ then gives an induced 2-regular set of $B$, so the optimum in this state is at most seven. It is exactly seven: choose the six-cycle of $B$ that uses one port per side in every block and crosses the designated interface on $xy$, and subdivide that edge in the cycle. Thus $a(H)=6$ and $m(H)=7$. In particular the rooted inequality in the [bridge reduction](README.md) is sharp, and joining two copies of $H$ at their roots gives a 26-vertex tight cubic graph with a bridge.
 
 ## Completion and its objective
 

@@ -25,10 +25,12 @@ Here is the needed binary Chevalley–Warning argument. Over $\mathbb F_2$, the 
 ## Consequences
 
 1. **No bounded-degree construction.** Suppose the degrees of the binary-digit polynomials on the initial dyadic blocks of a colouring of the positive integers are bounded by $r$, assigning the colour at 0 arbitrarily if needed. This includes any global degree-at-most-$`r`$ Boolean polynomial in the digits, including an infinite coefficient array evaluated only on finite binary expansions. Set $N=m(B+1)=O_r(m^{r+1})$ and apply the lemma for every $m$. The resulting differences are unbounded and satisfy
-   ```math
-     L_c(d)\ \ge\ 2^{a_r(\log_2 d)^{1/(r+1)}}
-   ```
-   for some $a_r>0$. This exceeds every fixed power of $\log d$ along those differences. In particular, exclusive-or of arbitrary per-position binary digit functions cannot yield a logarithmic upper bound. Exclusive-or of arbitrary functions on bounded-length digit windows fails for the same reason, even when the functions vary with position.
+
+```math
+  L_c(d)\ \ge\ 2^{a_r(\log_2 d)^{1/(r+1)}}
+```
+
+for some $a_r>0$. This exceeds every fixed power of $\log d$ along those differences. In particular, exclusive-or of arbitrary per-position binary digit functions cannot yield a logarithmic upper bound. Exclusive-or of arbitrary functions on bounded-length digit windows fails for the same reason, even when the functions vary with position.
 
 2. **Growing degree is necessary.** Suppose $L_c(d)\le C\log_2 d$ for every sufficiently large $d$. For any $\epsilon>0$ and all sufficiently large $N$, the polynomial for the colour on every aligned dyadic block of length $2^N$ must have degree greater than $(1/2-\epsilon)\log_2 N$. To prove this, take $m=\lceil\log_2 N+2\log_2\log_2 N\rceil$ and suppose the block has degree at most $r=\lfloor(1/2-\epsilon)\log_2 N\rfloor$, for $0<\epsilon<1/2$. Fix $1/2-\epsilon<\rho<1/2$. The binomial bound gives $S(m,r)\le2^{m H_2(\rho)}$, where $H_2$ is binary entropy. Indeed each term with $j\le \rho m$ has binomial probability multiplier $\rho^j(1-\rho)^{m-j}\ge2^{-m H_2(\rho)}$, and the probabilities sum to at most one. Hence $m(B+1)=N^{H_2(\rho)+o(1)}$ or smaller, and $H_2(\rho)<1$. The lemma yields an arbitrarily large difference with $\log_2 d<N$ but length $2^m>C N$, contradiction.
 
