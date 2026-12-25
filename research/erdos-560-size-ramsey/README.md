@@ -1,4 +1,16 @@
-# Binary rank and the diagonal size Ramsey problem
+# Erdős 560 and the diagonal size Ramsey number
+
+The strongest result here is an upper bound for the unrestricted problem. For each fixed $`c<3+2\sqrt2`$ and all sufficiently large $`n`$, we obtain
+
+```math
+\widehat r(K_{n,n})\le \frac e2 n^3 2^n\left(1-\frac c{\sqrt n}\right).
+```
+
+The proof at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/UPPER.md uses a cubic moment inequality in successive common neighborhoods. The result improves the second term of the classical construction. It does not determine the order of growth.
+
+The weighted counting argument at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/STARS.md locates the limit of a single fixed average of star counts. The argument below concerns a separate obstacle for constructions in the other direction.
+
+## Binary rank of avoiding colorings
 
 For every fixed pair of positive constants $`\alpha,\beta`$, there is a constant $`\delta>0`$ with the following property for all sufficiently large $`n`$. Suppose a red–blue matrix has at least $`\alpha n^2`$ rows and at least $`\beta n 2^n`$ columns. If it has no constant $`n`$ by $`n`$ submatrix, then
 
@@ -14,7 +26,7 @@ The question at https://www.erdosproblems.com/560 asks for the size Ramsey numbe
 
 A count of distinct column vectors alone gives only the lower bound $`\log_2(\beta n2^n/(n-1))`$ on rank, since every vector can occur at most $`n-1`$ times. We obtain a linear excess by repeatedly choosing a block of rows subject to one parity constraint. The constraint raises the fraction of surviving columns. We must also keep almost all of the chosen rows linearly independent so that this operation can be repeated in smaller quotients.
 
-This is a restriction on possible colorings. It leaves the unrestricted size Ramsey problem open. A second note at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/STARS.md gives the threshold, to within one column, for forcing by a fixed weighted average of common-neighbor counts.
+This is a restriction on possible colorings. It leaves the unrestricted size Ramsey problem open.
 
 ## A parity estimate
 
