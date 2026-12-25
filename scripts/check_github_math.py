@@ -13,7 +13,7 @@ import sys
 import time
 
 from build_site import ROOT, nodes, read_markdown
-from check_lean_docs import change_base
+from check_lean_docs import MARKDOWN, change_base
 
 
 RENDERER = re.compile(r'<math-renderer\b[^>]*\bjs-(inline|display)-math\b[^>]*>(.*?)</math-renderer>', re.S)
@@ -135,6 +135,45 @@ def check_document(source):
     return None
 
 
+# Formulas that GitHub drops, as they look after the Markdown is rendered.
+DROPPED = re.compile(r"\$(?:<code>((?:(?!</code>).)*)</code>|([^\s$<](?:[^$<]*[^\s$<])?))\$</(a|em)>", re.DOTALL)
+INLINE = re.compile(r"\$(<code>|[^\s$<][^$]*(?<!\s)\$)")
+ITALIC = re.compile(r"(?<![\w$\\>-])\$(?![\s$<])([^$]*?</?em>[^$]*)(?<!\s)\$(?![\w$])")
+SPANS = {"a": "link", "em": "italic span"}
+
+
+def dropped_formulas(source):
+    """Yield (line, message) for math that GitHub shows as code or runs into later text."""
+    title = source.split("\n", 1)[0]
+    again = source.find(title, len(title)) if title.startswith("# ") else -1
+    if again >= 0:
+        yield source.count("\n", 0, again) + 1, ("the page's opening is repeated here. JavaScript's replace() turns $` in a replacement "
+                                                 "string into the text before the match, so pass a function instead")
+    lists, displays, mixed = [], [], set()
+    for token in MARKDOWN.parse(source):
+        if token.type in {"bullet_list_open", "ordered_list_open"}:
+            lists.append(token.map[0])
+        elif token.type in {"bullet_list_close", "ordered_list_close"}:
+            lists.pop()
+        elif token.type == "fence" and token.info.strip() == "math" and lists:
+            displays.append((lists[0], token.map[0] + 1))
+        elif token.type == "inline":
+            markup = MARKDOWN.renderer.renderInline(token.children, MARKDOWN.options, {})
+            if lists and INLINE.search(markup):
+                mixed.add(lists[0])
+            for match in DROPPED.finditer(markup):
+                span = SPANS[match[3]]
+                yield token.map[0] + 1, (f"GitHub drops the formula {match[1] or match[2]} because it ends the {span}. "
+                                         f"Put the formula outside the {span}, or put text or punctuation after it")
+            for match in ITALIC.finditer(markup):
+                yield token.map[0] + 1, (f"Markdown reads _ or * in the formula {re.sub('</?em>', '_', match[1])} as italics. "
+                                         "Write it as $`...`$")
+    for start, line in displays:
+        if start in mixed:
+            yield line, ("GitHub shows this math fence as code because its list also has inline math. "
+                         r"Write it as $`\displaystyle ...`$ or move it out of the list")
+
+
 # GitHub's renderer can change, so a pass counts for a week.
 PASS_LIFETIME = 7 * 24 * 3600
 
@@ -205,6 +244,8 @@ def main():
         if error:
             failures += 1
             print(f'{name}: {error}', file=sys.stderr)
+            for line, cause in dropped_formulas(source):
+                print(f'{name}:{line}: {cause}', file=sys.stderr)
         elif passes:
             passes.record(source)
     print(f'Checked GitHub math rendering for {len(paths)} Markdown files.')
