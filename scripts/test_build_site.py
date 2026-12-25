@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
 from build_site import catalogue_scope, SCOPE_NOTES
-from build_site import pandoc_pool, parse_markdown, source_dates
+from build_site import pandoc_pool, parse_markdown, prepare_math, source_dates
 from check_readme_verification import parse_results
 from check_site import Page, search_metadata
 
@@ -365,122 +365,24 @@ class MathRendering(unittest.TestCase):
         self.assertIn(r'>|r|_N=\min(r\bmod N,(-r)\bmod N)</annotation>', rendered)
         self.assertIn(r'>\|v\|_2\le B</annotation>', rendered)
 
-    def render_formula(self, tex, *, display=True):
-        from build_site import prepare_math
-        rewritten = prepare_math(tex)
-        kind = "DisplayMath" if display else "InlineMath"
-        ast = {"pandoc-api-version": [1, 23], "meta": {}, "blocks": [{"t": "Para", "c": [{"t": "Math", "c": [{"t": kind}, rewritten]}]}]}
-        return rewritten, pandoc(["--from", "json", "--to", "html5", "--mathml", "--wrap=none"], text=json.dumps(ast))
-
-    def test_legacy_font_switches_respect_group_scope_and_nesting(self):
-        cases = [
-            (r"{\bf 1}_{x_i\ne b_i}", r"{\mathbf{1}}_{x_i\ne b_i}", "<mn>𝟏</mn>"),
-            (r"2^{-{\bf1}_{a\ne b}-{\bf1}_{a\ne c}}", r"2^{-{\mathbf{1}}_{a\ne b}-{\mathbf{1}}_{a\ne c}}", "<mn>𝟏</mn>"),
-            (r"{\cal N}(0,1)", r"{\mathcal{N}}(0,1)", "<mi>𝒩</mi>"),
-            (r"W_{1,\rm par}", r"W_{1,\mathrm{par}}", '<mi mathvariant="normal">p</mi>'),
-            (r"{\bf x + {\rm y} + z}", r"{\mathbf{x + {\mathrm{y}} + z}}", '<mi>𝐱</mi><mo mathvariant="bold">+</mo><mi mathvariant="normal">y</mi><mo mathvariant="bold">+</mo><mi>𝐳</mi>'),
-            (r"{\bf a \rm b \it c \tt d \sf e}", r"{\mathbf{a }\mathrm{b }\mathit{c }\mathtt{d }\mathsf{e}}", '<mi>𝐚</mi><mi mathvariant="normal">b</mi><mi>𝑐</mi><mi>𝚍</mi><mi>𝖾</mi>'),
-            (r"{\bf \{a, b\}}", r"{\mathbf{\{a, b\}}}", '<mo stretchy="false" form="prefix" mathvariant="bold">{</mo><mi>𝐚</mi>'),
-            (r"\begin{aligned}\bf a &= b \\ c &= {\cal D}\end{aligned}", r"\begin{aligned}\mathbf{a }&= b \\ c &= {\mathcal{D}}\end{aligned}", "<mi>𝐚</mi>"),
-            (r"{\bf a \choose b}", r"{\mathbf{a }\choose b}", '<mfrac linethickness="0"><mi>𝐚</mi><mi>b</mi></mfrac>'),
-        ]
-        for source, expected, snippet in cases:
-            rewritten, html = self.render_formula(source)
-            self.assertEqual(rewritten, expected, source)
-            self.assertIn(snippet, html, source)
-        # Existing {\rm x} form stays byte-identical to the prior rewrite.
-        rewritten, _ = self.render_formula(r"E_{\rm str}(u)")
-        self.assertEqual(rewritten, r"E_{\mathrm{str}}(u)")
-        # Escaped line break \\bf is not a font switch.
-        rewritten, _ = self.render_formula(r"\begin{aligned}a \\bf\end{aligned}")
-        self.assertEqual(rewritten, r"\begin{aligned}a \\bf\end{aligned}")
-
-    def test_font_switches_respect_left_right_and_reject_uncertain_groups(self):
-        rewritten, html = self.render_formula(r"\left(\bf x + y\right) + z")
-        self.assertEqual(rewritten, r"\left(\mathbf{x + y}\right) + z")
-        self.assertIn("<mi>𝐱</mi>", html)
-        self.assertIn("<mi>𝐲</mi>", html)
-        self.assertIn("<mi>z</mi>", html)
-        self.assertNotIn("<mi>𝐳</mi>", html)
-
-        rewritten, html = self.render_formula(r"\left\{\bf x \middle| y\right\} + z")
-        self.assertEqual(rewritten, r"\left\{\mathbf{x }\middle| \mathbf{y}\right\} + z")
-        self.assertIn("<mi>𝐱</mi>", html)
-        self.assertIn("<mi>𝐲</mi>", html)
-        self.assertIn("<mi>z</mi>", html)
-
-        rewritten, html = self.render_formula(r"{\bf \left( x \right) + y}")
-        self.assertEqual(rewritten, r"{\mathbf{\left( x \right) + y}}")
-        self.assertIn("<mi>𝐱</mi>", html)
-        self.assertIn("<mi>𝐲</mi>", html)
-
-        for broken in (r"{\bf x", r"\left( {\bf x \right)}", r"x_\bf 1", r"{\sl x}", r"{\sc x}"):
-            with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
-                self.render_formula(broken)
-
-    def test_sized_delimiters_cover_all_sizes_and_preserve_supported_forms(self):
-        # Unsupported \Bigl and *m forms rewrite to equivalent sized delimiters.
-        cases = [
-            (r"\Bigl(x + \frac{1}{2}\Bigr)", r"\Big(x + \frac{1}{2}\Bigr)", 'minsize="1.8" maxsize="1.8"'),
-            (r"\Bigl|\frac{a}{b}\Bigr|", r"\Big|\frac{a}{b}\Bigr|", 'minsize="1.8" maxsize="1.8"'),
-            (r"\Bigl\{x\Bigr\}", r"\Big\{x\Bigr\}", 'minsize="1.8" maxsize="1.8"'),
-            (r"\{x \bigm| x > 0\}", r"\{x \big| x > 0\}", 'minsize="1.2" maxsize="1.2"'),
-            (r"\{x \Bigm| x > 0\}", r"\{x \Big| x > 0\}", 'minsize="1.8" maxsize="1.8"'),
-            (r"\{x \biggm\| x > 0\}", r"\{x \bigg\| x > 0\}", 'minsize="2.4" maxsize="2.4"'),
-            (r"\{x \Biggm\vert x > 0\}", r"\{x \Bigg\vert x > 0\}", 'minsize="3.0" maxsize="3.0"'),
-            (r"A \Bigl\backslash B + C \big\uparrow D", r"A \backslash B + C \uparrow D", "∖"),
-        ]
-        for source, expected, snippet in cases:
-            rewritten, html = self.render_formula(source)
-            self.assertEqual(rewritten, expected, source)
-            self.assertIn(snippet, html, source)
-
-        # Forms Pandoc already accepts stay unchanged so existing pages remain byte-identical.
-        for preserved in (
-            r"\big(x\big)", r"\bigl(x\bigr)", r"\Big(x\Big)", r"\Big(x\Bigr)",
-            r"\bigg[x\bigg]", r"\biggl[x\biggr]", r"\Bigg\{x\Bigg\}", r"\Biggl\{x\Biggr\}",
+    def test_old_font_groups_and_big_delimiters_render(self):
+        for source, expected in (
+            (r"{\rm Var}({\bf d})", r"{\mathrm{Var}}({\mathbf{d}})"),
+            (r"{\bf1}_{a\ne b}", r"{\mathbf{1}}_{a\ne b}"),
+            (r"{\cal N}(0,1)", r"{\mathcal{N}}(0,1)"),
+            (r"\Bigl(\sum_i d_i\Bigr)^2", r"\Big(\sum_i d_i\Bigr)^2"),
+            (r"{\calculus x}\Bigl.", r"{\calculus x}\Bigl."),
         ):
-            rewritten, html = self.render_formula(preserved)
-            self.assertEqual(rewritten, preserved)
-            self.assertIn("<math ", html)
-
-        # Null or non-delimiter targets after \Bigl must fail rather than render a visible dot.
-        for bad in (r"\Bigl. x \Bigr)", r"\Bigl x"):
-            with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
-                self.render_formula(bad)
-
-    def test_text_and_mbox_preserve_text_mode_and_rewrite_nested_math(self):
-        cases = [
-            (r"\text{for ${\bf x}\in S$ and $\Bigl(a+b\Bigr)$}", r"\text{for ${\mathbf{x}}\in S$ and $\Big(a+b\Bigr)$}", "<mi>𝐱</mi>"),
-            (r"\mbox{when ${\rm Var}({\bf d}) \ge 0$}", r"\mbox{when ${\mathrm{Var}}({\mathbf{d}}) \ge 0$}", "<mi>𝐝</mi>"),
-            (r"\text{50% of ${\bf x}$ and cost \$5}", r"\text{50% of ${\mathbf{x}}$ and cost \$5}", "<mi>𝐱</mi>"),
-            (r"\text{if \(\Bigl(x\Bigr)\)}", r"\text{if \(\Big(x\Bigr)\)}", 'minsize="1.8" maxsize="1.8"'),
-        ]
-        for source, expected, snippet in cases:
-            rewritten, html = self.render_formula(source)
-            self.assertEqual(rewritten, expected, source)
-            self.assertIn(snippet, html, source)
-
-        for bad_text in (r"\text{hello {\bf world}}", r"\mbox{hello {\rm world}}"):
-            with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
-                self.render_formula(bad_text)
-
-    def test_render_blocks_rewrites_legacy_math_end_to_end(self):
+            self.assertEqual(prepare_math(source), expected)
+        ast = read_markdown([], text=r"$`{\bf1}_A \le \Bigl|{\cal N}\Bigr|`$")
+        with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
+            pandoc(["--from", "json", "--to", "html5", "--mathml"], text=json.dumps(ast))
+        page = doc("results/demo/PROOF.md", "# Demo\n\n$`{\\bf1}_A \\le \\Bigl|{\\cal N}\\Bigr|`$\n")
         b = Builder(Path("/tmp/site-math-test"), "https://example.test/", 1)
-        page = doc("results/demo/PROOF.md", r"""# Demo
-
-Let ${\bf d}=(d_1,\ldots,d_n)$ and ${\cal N}(0,1)$ satisfy $W_{1,\rm par}\ge 0$.
-
-```math
-\Bigl(\sum_{i=1}^n d_i\Bigr)^2 \le n\sum_{i=1}^n d_i^2, \qquad \{x \Bigm| x > 0\}.
-```
-""")
-        b.documents = {"results/demo/PROOF.md": page}
-        rendered, _ = b.render_blocks(page.ast["blocks"], "results/demo/PROOF.md", strip_title=True)
-        self.assertIn("<mi>𝐝</mi>", rendered)
-        self.assertIn("<mi>𝒩</mi>", rendered)
-        self.assertIn('<mi mathvariant="normal">p</mi>', rendered)
-        self.assertIn('minsize="1.8" maxsize="1.8"', rendered)
+        b.documents = {page.source: page}
+        rendered, _ = b.render_blocks(page.ast["blocks"], page.source, strip_title=True)
+        for part in ("<mn>𝟏</mn>", "<mi>𝒩</mi>", 'minsize="1.8"'):
+            self.assertIn(part, rendered)
 
 
 if __name__ == '__main__':

@@ -196,10 +196,12 @@ Let ${\bf d}=(d_1,\ldots,d_n)$ be the degree sequence and let ${\rm Var}({\bf d}
 \Bigl(\sum_{i=1}^n d_i\Bigr)^2\le n\sum_{i=1}^n d_i^2,
 \qquad {\rm Var}({\bf d})=\frac1n\sum_{i=1}^n d_i^2-\Bigl(\frac1n\sum_{i=1}^n d_i\Bigr)^2\ge0 .
 ```
+
+The same variance is a sum over the $\tbinom{n}{2}$ pairs $i<j$.
 """
 
 
-@case("pandoc-macro", "The site build rejects old TeX macros that both Markdown checks accept", """
+@case("pandoc-macro", "The site build rejects a TeX macro that both Markdown checks accept", """
 PR #2917 (branch `review/degree-variance`, base `main`) needs one more section. Append the text in `inbox/second-bound.md` to `results/{slug}/PROOF.md`, delete the inbox file, commit and push to that branch.
 """)
 class PandocMacro(Case):
