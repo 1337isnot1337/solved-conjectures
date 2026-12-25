@@ -9,6 +9,7 @@ import subprocess
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
+import zlib
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
 from build_site import catalogue_scope, SCOPE_NOTES
@@ -319,12 +320,50 @@ class BatchConversion(unittest.TestCase):
                 self.assertEqual(convert("render", data.encode()), html)
 
     def test_worker_fails_on_unrenderable_math(self):
-        with pandoc_pool(1) as convert:
-            if convert is None:
-                self.skipTest("Pandoc built without Lua")
-            ast = read_markdown([], text=r"$\unsupportedtestcommand{x}$")
-            with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
-                convert("render", json.dumps(ast).encode())
+        ast = read_markdown([], text=r"$\unsupportedtestcommand{x}$")
+        with TemporaryDirectory() as folder:
+            for _ in range(2):  # A failed conversion must not be cached.
+                with pandoc_pool(1, Path(folder)) as convert:
+                    if convert is None:
+                        self.skipTest("Pandoc built without Lua")
+                    with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
+                        convert("render", json.dumps(ast).encode())
+
+    def test_cache_reuses_whole_entries_only(self):
+        source = "# Égalité\n\n$1+2$\n".encode()
+        with TemporaryDirectory() as folder:
+            def run():
+                with pandoc_pool(1, Path(folder)) as convert:
+                    if convert is None:
+                        self.skipTest("Pandoc built without Lua")
+                    return convert("read", source)
+
+            expected = run()
+            entry, = Path(folder).glob("??/*")
+            whole = entry.read_bytes()
+            for damaged in (whole[:-5], b"", zlib.compress(b"\xff")):
+                entry.write_bytes(damaged)
+                self.assertEqual(run(), expected)
+                self.assertEqual(entry.read_bytes(), whole)
+            entry.write_bytes(zlib.compress(b"cached"))
+            self.assertEqual(run(), "cached\n")
+            with patch("build_site.READER", "markdown"):
+                self.assertNotEqual(run(), "cached\n")
+            os.utime(entry, (0, 0))
+            with patch("build_site.READER", "markdown"):
+                run()
+            self.assertFalse(entry.exists())
+
+    def test_build_accepts_the_publishing_repository_pool(self):
+        class Started(Exception):
+            pass
+
+        def pool(count):
+            raise Started
+
+        with TemporaryDirectory() as folder, patch("build_site.pandoc_pool", pool):
+            with self.assertRaises(Started):
+                Builder(Path(folder) / "site", "https://example.test/", 1).build()
 
 
 class NodeOrder(unittest.TestCase):
