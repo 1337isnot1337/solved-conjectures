@@ -9,10 +9,11 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from contextlib import ExitStack, contextmanager
+from contextlib import ExitStack, contextmanager, suppress
 from dataclasses import dataclass, field
 import html
 import functools
+import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -23,9 +24,11 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unicodedata
 from urllib.parse import quote, unquote, urlsplit
 import xml.etree.ElementTree as ET
+import zlib
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -997,24 +1000,80 @@ def check_pandoc(stderr, status):
         print(stderr.strip(), file=sys.stderr)
 
 
+class ConversionCache:
+    """Pandoc output on disk, keyed by everything that determines it.
+
+    A conversion depends only on the Pandoc version, the worker script, the
+    reader, the mode and the input bytes. A changed input has a new key, so
+    entries never need invalidating, only pruning once they fall out of use.
+    An unreadable or damaged entry counts as a miss. The directory must hold
+    nothing else, because pruning deletes its old files.
+    """
+
+    UNUSED_DAYS = 14
+
+    def __init__(self, directory: Path, *identity: bytes):
+        self.directory = directory
+        self.identity = b"".join(hashlib.sha256(part).digest() for part in identity)
+
+    def path(self, mode: str, data: bytes) -> Path:
+        name = hashlib.sha256(self.identity + mode.encode() + b"\0" + data).hexdigest()
+        return self.directory / name[:2] / name[2:]
+
+    def get(self, path: Path) -> bytes | None:
+        try:
+            output = zlib.decompress(path.read_bytes())
+        except (OSError, zlib.error):
+            return None
+        with suppress(OSError):
+            os.utime(path)
+        return output
+
+    def put(self, path: Path, output: bytes):
+        # Replace atomically: other builds may share the directory.
+        temporary = None
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+                temporary = stream.name
+                stream.write(zlib.compress(output, 1))
+            os.replace(temporary, path)
+        except OSError:
+            if temporary:
+                Path(temporary).unlink(missing_ok=True)
+
+    def prune(self):
+        oldest = time.time() - self.UNUSED_DAYS * 86400
+        for path in self.directory.glob("??/*"):
+            with suppress(OSError):
+                if path.stat().st_mtime < oldest:
+                    path.unlink()
+
+
 @contextmanager
-def pandoc_pool(count):
+def pandoc_pool(count, cache_directory=None):
     """Amortize process startup across documents, keeping separate Pandoc reads."""
     version = subprocess.check_output(["pandoc", "--version"], text=True)
     if "+lua" not in version:
         yield None
         return
+    worker = ROOT / "site/pandoc-worker.lua"
+    cache = cache_directory and ConversionCache(
+        cache_directory, version.encode(), worker.read_bytes(), READER.encode())
     available = LifoQueue()
     with ExitStack() as stack:
         for _ in range(count):
             # A file keeps large diagnostics from blocking the output pipe.
             errors = stack.enter_context(tempfile.TemporaryFile(buffering=0))
             proc = stack.enter_context(subprocess.Popen(
-                ["pandoc", "lua", str(ROOT / "site/pandoc-worker.lua"), READER],
+                ["pandoc", "lua", str(worker), READER],
                 stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=errors))
             available.put((proc, errors))
 
         def convert(mode, data):
+            path = cache and cache.path(mode, data)
+            if path and (output := cache.get(path)) is not None:
+                return output.decode() + "\n"
             proc, errors = available.get()
             try:
                 proc.stdin.write(f"{mode} {len(data)}\n".encode() + data)
@@ -1032,6 +1091,8 @@ def pandoc_pool(count):
                     errors.seek(0)
                     errors.truncate()
                     check_pandoc(diagnostic, 0)
+                elif path:  # Repeat any diagnostic on the next build.
+                    cache.put(path, output)
                 return output.decode() + "\n"
             finally:
                 available.put((proc, errors))
@@ -1043,6 +1104,8 @@ def pandoc_pool(count):
             status = proc.wait()
             errors.seek(0)
             check_pandoc(errors.read().decode(), status)
+    if cache:
+        cache.prune()
 
 
 def read_markdown(arguments, *, text=None) -> dict:
@@ -1085,11 +1148,12 @@ class Result:
 
 
 class Builder:
-    def __init__(self, output: Path, base_url: str, workers: int):
+    def __init__(self, output: Path, base_url: str, workers: int, cache: Path | None = None):
         self.output = output.resolve()
         self.base_url = base_url.rstrip("/") + "/"
         self.base_path = urlsplit(self.base_url).path
         self.workers = workers
+        self.cache = cache
         self.convert = None
         self.documents: dict[str, Document] = {}
         self.groups: dict[str, list[Document]] = {}
@@ -1699,7 +1763,7 @@ class Builder:
         elif any(self.output.iterdir()):
             raise ValueError(f"Output must be empty or contain a prior build-manifest.json: {self.output}")
         (self.output / ".site-build-in-progress").write_text("solved-conjectures static site build\n")
-        with pandoc_pool(self.workers) as self.convert:
+        with pandoc_pool(self.workers, self.cache) as self.convert:
             self.read_sources()
             self.read_results()
             with ThreadPoolExecutor(max_workers=self.workers) as pool:
@@ -1739,12 +1803,16 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "_site")
     parser.add_argument("--base-url", default=DEFAULT_URL, help="Absolute public site URL including its project path")
     parser.add_argument("--workers", type=int, default=min(8, os.cpu_count() or 2))
+    parser.add_argument("--no-cache", action="store_true", help="Convert every document again. Hosted CI always does")
     args = parser.parse_args()
     if urlsplit(args.base_url).scheme not in {"http", "https"}:
         parser.error("--base-url must be an absolute HTTP(S) URL")
     if args.workers < 1:
         parser.error("--workers must be positive")
-    Builder(args.output, args.base_url, args.workers).build()
+    cache = None
+    if not args.no_cache and not os.environ.get("CI"):
+        cache = Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "solved-conjectures-site"
+    Builder(args.output, args.base_url, args.workers, cache).build()
 
 
 if __name__ == "__main__":
