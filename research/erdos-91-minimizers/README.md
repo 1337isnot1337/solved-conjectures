@@ -4,6 +4,8 @@ Let $`\Delta(X)`$ be the set of positive distances determined by a finite planar
 
 The count at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-91-minimizers/PLATEAUS.md gives at least a constant times $`\sqrt n`$ similarity classes whenever $`f(n)=f(n+1)`$ for large $`n`$. A separate argument at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-91-minimizers/CHOICES.md gives at least $`\lceil t/2\rceil`$ different squared-distance sums from $`t`$ independent replacements.
 
+A different criterion at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-91-minimizers/SCALES.md applies even to disjoint minimizers. If a larger configuration realizes fewer than $`f(n)+c n^{1/3}`$ distances, for an absolute $`c>0`$, two minimizing $`n`$-subsets with different distance sets cannot be similar.
+
 ## Result
 
 Suppose $`f(n)=k<f(n+1)`$. Take $`n`$ sufficiently large, or just assume $`n>8(k+1)`$. Suppose a set $`Y`$ of $`n+r`$ points, $`r\ge1`$, determines exactly $`k+1`$ distances. Fix one of those distances $`d`$. Put an edge between points at distance $`d`$ to form a graph $`H`$ on $`Y`$ with $`e`$ edges.
