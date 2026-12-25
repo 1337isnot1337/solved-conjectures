@@ -9,10 +9,11 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from contextlib import ExitStack, contextmanager
+from contextlib import ExitStack, contextmanager, suppress
 from dataclasses import dataclass, field
 import html
 import functools
+import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -23,9 +24,11 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unicodedata
 from urllib.parse import quote, unquote, urlsplit
 import xml.etree.ElementTree as ET
+import zlib
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -881,12 +884,15 @@ def escape(value: object) -> str:
 
 
 def nodes(value):
-    if isinstance(value, dict):
-        yield value
-        yield from nodes(value.get("c", []))
-    elif isinstance(value, list):
-        for item in value:
-            yield from nodes(item)
+    """Yield every AST node in document order. A caller may edit the node it holds."""
+    stack = [value]
+    while stack:
+        value = stack.pop()
+        if isinstance(value, dict):
+            yield value
+            value = value.get("c")
+        if isinstance(value, list):
+            stack.extend(item for item in reversed(value) if isinstance(item, (dict, list)))
 
 
 def plain(value, *, skip_links=False) -> str:
@@ -936,24 +942,47 @@ def git(*args: str) -> str:
 
 
 def source_dates(sources):
-    """Batch the unambiguous cases of git log -1 --format=%cI -- PATH.
+    """Match git log -1 --format=%cI -- PATH for every source in one pass.
 
-    A path unchanged from a merge's first parent follows that parent. When
-    the merge changes the path, Git may instead follow another parent. Leave
-    those cases (and any missing or quoted names) for the per-file query.
+    Like Git, follow each path back from HEAD until a commit changes it. A
+    merge that keeps the version of a parent is followed to the first such
+    parent. Any other merge changed the path itself. Untracked and unusually
+    named files are left out for the per-file query.
     """
-    history = git("-c", "core.quotePath=true", "log", "--first-parent",
-                  "--diff-merges=first-parent", "--name-only", "--no-renames",
-                  "--format=%x00%cI%x20%P", "HEAD", "--")
-    dates = {}
-    date = ""
-    for line in history.split("\n"):
-        if line.startswith("\0"):
-            date, _, parents = line[1:].partition(" ")
-            if " " in parents:
-                date = ""
+    commits = [line.split(" ") for line in
+               git("log", "--topo-order", "--format=%H %P %cI", "HEAD", "--").splitlines()]
+    pairs = [(commit, parent) for commit, *parents, _ in commits for parent in parents]
+    history = subprocess.run(
+        ["git", "-C", str(ROOT), "-c", "core.quotePath=true", "diff-tree", "--stdin", "--always",
+         "--root", "-r", "--name-only", "--no-renames"],
+        input="".join(f"{commit} {parent}".strip() + "\n" for commit, parent in pairs), capture_output=True, text=True)
+    changes, names = [], None
+    headers = {commit for commit, *_ in commits}
+    for line in history.stdout.splitlines():
+        if line in headers:
+            names = set()
+            changes.append(names)
         elif line in sources:
-            dates.setdefault(line, date)
+            names.add(line)
+    if history.returncode or not changes or len(changes) != len(pairs):
+        return {}
+    changed = dict(zip(pairs, changes))
+    dates = {}
+    waiting = {commits[0][0]: set(sources)}
+    for commit, *parents, date in commits:
+        paths = waiting.pop(commit, None)
+        for parent in parents:
+            if not paths:
+                break
+            differ = paths & changed[commit, parent]
+            paths -= differ
+            if parent in waiting:
+                waiting[parent] |= paths
+            else:
+                waiting[parent] = paths
+            paths = differ
+        if paths:
+            dates.update(dict.fromkeys(paths, date))
     return dates
 
 
@@ -982,6 +1011,12 @@ def portable_tags(formula: str) -> str:
     return TAG.sub(lambda match: "\\qquad(\\text{" + match.group(1) + "})", formula)
 
 
+def prepare_math(formula: str) -> str:
+    """Rewrite TeX that GitHub renders and Pandoc rejects: ``{\\bf x}``, ``\\Bigl`` and ``\\tag``."""
+    formula = re.sub(r"\{\\(rm|bf|cal)(?![A-Za-z])\s*([^{}]+)\}", r"{\\math\1{\2}}", formula)
+    return portable_tags(re.sub(r"\\Bigl(?![A-Za-z]|\s*\.)", r"\\Big", formula))
+
+
 def pandoc(arguments, *, text=None) -> str:
     result = subprocess.run(["pandoc", *arguments], input=text, capture_output=True, text=True)
     check_pandoc(result.stderr, result.returncode)
@@ -997,24 +1032,80 @@ def check_pandoc(stderr, status):
         print(stderr.strip(), file=sys.stderr)
 
 
+class ConversionCache:
+    """Pandoc output on disk, keyed by everything that determines it.
+
+    A conversion depends only on the Pandoc version, the worker script, the
+    reader, the mode and the input bytes. A changed input has a new key, so
+    entries never need invalidating, only pruning once they fall out of use.
+    An unreadable or damaged entry counts as a miss. The directory must hold
+    nothing else, because pruning deletes its old files.
+    """
+
+    UNUSED_DAYS = 14
+
+    def __init__(self, directory: Path, *identity: bytes):
+        self.directory = directory
+        self.identity = b"".join(hashlib.sha256(part).digest() for part in identity)
+
+    def path(self, mode: str, data: bytes) -> Path:
+        name = hashlib.sha256(self.identity + mode.encode() + b"\0" + data).hexdigest()
+        return self.directory / name[:2] / name[2:]
+
+    def get(self, path: Path) -> str | None:
+        try:
+            output = zlib.decompress(path.read_bytes()).decode()
+        except (OSError, zlib.error, UnicodeDecodeError):
+            return None
+        with suppress(OSError):
+            os.utime(path)
+        return output
+
+    def put(self, path: Path, output: bytes):
+        # Replace atomically: other builds may share the directory.
+        temporary = None
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+                temporary = stream.name
+                stream.write(zlib.compress(output, 1))
+            os.replace(temporary, path)
+        except OSError:
+            if temporary:
+                Path(temporary).unlink(missing_ok=True)
+
+    def prune(self):
+        oldest = time.time() - self.UNUSED_DAYS * 86400
+        for path in self.directory.glob("??/*"):
+            with suppress(OSError):
+                if path.stat().st_mtime < oldest:
+                    path.unlink()
+
+
 @contextmanager
-def pandoc_pool(count):
+def pandoc_pool(count, cache_directory=None):
     """Amortize process startup across documents, keeping separate Pandoc reads."""
     version = subprocess.check_output(["pandoc", "--version"], text=True)
     if "+lua" not in version:
         yield None
         return
+    worker = ROOT / "site/pandoc-worker.lua"
+    cache = cache_directory and ConversionCache(
+        cache_directory, version.encode(), worker.read_bytes(), READER.encode())
     available = LifoQueue()
     with ExitStack() as stack:
         for _ in range(count):
             # A file keeps large diagnostics from blocking the output pipe.
             errors = stack.enter_context(tempfile.TemporaryFile(buffering=0))
             proc = stack.enter_context(subprocess.Popen(
-                ["pandoc", "lua", str(ROOT / "site/pandoc-worker.lua"), READER],
+                ["pandoc", "lua", str(worker), READER],
                 stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=errors))
             available.put((proc, errors))
 
         def convert(mode, data):
+            path = cache and cache.path(mode, data)
+            if path and (output := cache.get(path)) is not None:
+                return output + "\n"
             proc, errors = available.get()
             try:
                 proc.stdin.write(f"{mode} {len(data)}\n".encode() + data)
@@ -1032,6 +1123,8 @@ def pandoc_pool(count):
                     errors.seek(0)
                     errors.truncate()
                     check_pandoc(diagnostic, 0)
+                elif path:  # Repeat any diagnostic on the next build.
+                    cache.put(path, output)
                 return output.decode() + "\n"
             finally:
                 available.put((proc, errors))
@@ -1043,6 +1136,8 @@ def pandoc_pool(count):
             status = proc.wait()
             errors.seek(0)
             check_pandoc(errors.read().decode(), status)
+    if cache:
+        cache.prune()
 
 
 def read_markdown(arguments, *, text=None) -> dict:
@@ -1085,11 +1180,12 @@ class Result:
 
 
 class Builder:
-    def __init__(self, output: Path, base_url: str, workers: int):
+    def __init__(self, output: Path, base_url: str, workers: int, cache: Path | None = None):
         self.output = output.resolve()
         self.base_url = base_url.rstrip("/") + "/"
         self.base_path = urlsplit(self.base_url).path
         self.workers = workers
+        self.cache = cache
         self.convert = None
         self.documents: dict[str, Document] = {}
         self.groups: dict[str, list[Document]] = {}
@@ -1388,10 +1484,7 @@ class Builder:
                 if node["c"][0] <= 3:
                     toc.append((node["c"][0], node["c"][1][0], clean_text(plain(node))))
             elif node.get("t") == "Math":
-                # Pandoc's math reader accepts modern \mathrm, while the
-                # source notes also use TeX's equivalent scoped \rm form.
-                node["c"][1] = re.sub(r"\{\\rm\s+([^{}]+)\}", lambda match: "{\\mathrm{" + match.group(1) + "}}", node["c"][1])
-                node["c"][1] = portable_tags(node["c"][1])
+                node["c"][1] = prepare_math(node["c"][1])
         data = json.dumps(ast, ensure_ascii=False, separators=(",", ":"))
         if self.convert:
             rendered = self.convert("render", data.encode())
@@ -1699,7 +1792,8 @@ class Builder:
         elif any(self.output.iterdir()):
             raise ValueError(f"Output must be empty or contain a prior build-manifest.json: {self.output}")
         (self.output / ".site-build-in-progress").write_text("solved-conjectures static site build\n")
-        with pandoc_pool(self.workers) as self.convert:
+        # The publishing repository replaces pandoc_pool with a one-argument version that has its own cache.
+        with pandoc_pool(self.workers, *([self.cache] if self.cache else [])) as self.convert:
             self.read_sources()
             self.read_results()
             with ThreadPoolExecutor(max_workers=self.workers) as pool:
@@ -1739,12 +1833,16 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "_site")
     parser.add_argument("--base-url", default=DEFAULT_URL, help="Absolute public site URL including its project path")
     parser.add_argument("--workers", type=int, default=min(8, os.cpu_count() or 2))
+    parser.add_argument("--no-cache", action="store_true", help="Convert every document again. Hosted CI always does")
     args = parser.parse_args()
     if urlsplit(args.base_url).scheme not in {"http", "https"}:
         parser.error("--base-url must be an absolute HTTP(S) URL")
     if args.workers < 1:
         parser.error("--workers must be positive")
-    Builder(args.output, args.base_url, args.workers).build()
+    cache = None
+    if not args.no_cache and not os.environ.get("CI"):
+        cache = Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "solved-conjectures-site"
+    Builder(args.output, args.base_url, args.workers, cache).build()
 
 
 if __name__ == "__main__":

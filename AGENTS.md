@@ -1,3 +1,7 @@
+# Before every push
+
+Commit, then run `python3 scripts/preflight.py` and fix what it reports. Run it first, too, when `markdown`, `github-math`, `verification-emojis` or `build` fails on a pull request. It runs those documentation, math, README and site checks for your branch, lists every problem at once and says why GitHub or the site drops a formula; it does not run `verify.yml`'s verifiers or Lean. It needs Pandoc 3.x and a signed-in `gh`.
+
 # Branches: research and publication
 
 ## Owner's temporary review exception

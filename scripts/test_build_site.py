@@ -3,15 +3,17 @@
 Run with python3 scripts/test_build_site.py. Requires the builder's Pandoc 3.x.
 """
 import json
+import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
+import zlib
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
 from build_site import catalogue_scope, SCOPE_NOTES
-from build_site import pandoc_pool, parse_markdown, source_dates
+from build_site import nodes, pandoc_pool, parse_markdown, prepare_math, source_dates
 from check_readme_verification import parse_results
 from check_site import Page, search_metadata
 
@@ -318,37 +320,96 @@ class BatchConversion(unittest.TestCase):
                 self.assertEqual(convert("render", data.encode()), html)
 
     def test_worker_fails_on_unrenderable_math(self):
-        with pandoc_pool(1) as convert:
-            if convert is None:
-                self.skipTest("Pandoc built without Lua")
-            ast = read_markdown([], text=r"$\unsupportedtestcommand{x}$")
-            with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
-                convert("render", json.dumps(ast).encode())
+        ast = read_markdown([], text=r"$\unsupportedtestcommand{x}$")
+        with TemporaryDirectory() as folder:
+            for _ in range(2):  # A failed conversion must not be cached.
+                with pandoc_pool(1, Path(folder)) as convert:
+                    if convert is None:
+                        self.skipTest("Pandoc built without Lua")
+                    with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
+                        convert("render", json.dumps(ast).encode())
+
+    def test_cache_reuses_whole_entries_only(self):
+        source = "# Égalité\n\n$1+2$\n".encode()
+        with TemporaryDirectory() as folder:
+            def run():
+                with pandoc_pool(1, Path(folder)) as convert:
+                    if convert is None:
+                        self.skipTest("Pandoc built without Lua")
+                    return convert("read", source)
+
+            expected = run()
+            entry, = Path(folder).glob("??/*")
+            whole = entry.read_bytes()
+            for damaged in (whole[:-5], b"", zlib.compress(b"\xff")):
+                entry.write_bytes(damaged)
+                self.assertEqual(run(), expected)
+                self.assertEqual(entry.read_bytes(), whole)
+            entry.write_bytes(zlib.compress(b"cached"))
+            self.assertEqual(run(), "cached\n")
+            with patch("build_site.READER", "markdown"):
+                self.assertNotEqual(run(), "cached\n")
+            os.utime(entry, (0, 0))
+            with patch("build_site.READER", "markdown"):
+                run()
+            self.assertFalse(entry.exists())
+
+    def test_build_accepts_the_publishing_repository_pool(self):
+        class Started(Exception):
+            pass
+
+        def pool(count):
+            raise Started
+
+        with TemporaryDirectory() as folder, patch("build_site.pandoc_pool", pool):
+            with self.assertRaises(Started):
+                Builder(Path(folder) / "site", "https://example.test/", 1).build()
+
+
+class NodeOrder(unittest.TestCase):
+    def test_document_order_follows_edits_to_the_yielded_node(self):
+        tree = [{"t": "A", "c": [1, {"t": "B"}, [{"t": "C", "c": "x"}]]}, {"t": "D", "c": [{"t": "E"}]}]
+        seen = []
+        for node in nodes(tree):
+            seen.append(node["t"])
+            if node["t"] == "D":
+                node["c"] = [{"t": "F"}]
+        self.assertEqual(seen, ["A", "B", "C", "D", "F"])
 
 
 class SourceDates(unittest.TestCase):
-    def test_merge_changes_need_per_file_history(self):
+    def test_dates_match_git_log_across_merges(self):
         with TemporaryDirectory() as folder, patch("build_site.ROOT", Path(folder)):
+            commits = iter(range(1, 9))
+
             def git(*args):
+                date = f"2026-01-0{next(commits)}T00:00:00Z" if args[0] == "commit" else "2026-01-01T00:00:00Z"
                 return subprocess.check_output(
                     ["git", "-c", "user.name=Test", "-c", "user.email=test@example.org", *args],
-                    cwd=folder, text=True).strip()
+                    cwd=folder, text=True, env={**os.environ, "GIT_COMMITTER_DATE": date}).strip()
 
             git("init", "-q", "-b", "main")
             for name in ("stable.md", "feature.md"):
                 (Path(folder) / name).write_text("original")
             git("add", ".")
             git("commit", "-qm", "initial")
-            first = git("show", "-s", "--format=%cI")
             git("checkout", "-qb", "other")
             (Path(folder) / "feature.md").write_text("branch")
-            git("commit", "-qam", "feature")
+            (Path(folder) / "both.md").write_text("branch")
+            git("add", ".")
+            git("commit", "-qm", "feature")
             git("checkout", "-q", "main")
-            git("merge", "--no-ff", "-qm", "merge", "other")
-            dates = source_dates({"stable.md", "feature.md", "untracked.md"})
-            self.assertEqual(dates["stable.md"], first)
-            self.assertFalse(dates.get("feature.md"))
-            self.assertNotIn("untracked.md", dates)
+            (Path(folder) / "main.md").write_text("main")
+            git("add", ".")
+            git("commit", "-qm", "main")
+            # The merge itself changes both.md, so Git dates it by the merge.
+            git("merge", "--no-ff", "--no-commit", "other")
+            (Path(folder) / "both.md").write_text("merged")
+            git("commit", "-qam", "merge")
+            names = {"stable.md", "feature.md", "main.md", "both.md"}
+            dates = source_dates(names | {"untracked.md"})
+            self.assertEqual(dates, {name: git("log", "-1", "--format=%cI", "--", name) for name in names})
+            self.assertEqual(len(set(dates.values())), 4)
 
 
 class MathRendering(unittest.TestCase):
@@ -364,6 +425,25 @@ class MathRendering(unittest.TestCase):
         self.assertIn('<math display="block"', rendered)
         self.assertIn(r'>|r|_N=\min(r\bmod N,(-r)\bmod N)</annotation>', rendered)
         self.assertIn(r'>\|v\|_2\le B</annotation>', rendered)
+
+    def test_old_font_groups_and_big_delimiters_render(self):
+        for source, expected in (
+            (r"{\rm Var}({\bf d})", r"{\mathrm{Var}}({\mathbf{d}})"),
+            (r"{\bf1}_{a\ne b}", r"{\mathbf{1}}_{a\ne b}"),
+            (r"{\cal N}(0,1)", r"{\mathcal{N}}(0,1)"),
+            (r"\Bigl(\sum_i d_i\Bigr)^2", r"\Big(\sum_i d_i\Bigr)^2"),
+            (r"{\calculus x}\Bigl.", r"{\calculus x}\Bigl."),
+        ):
+            self.assertEqual(prepare_math(source), expected)
+        ast = read_markdown([], text=r"$`{\bf1}_A \le \Bigl|{\cal N}\Bigr|`$")
+        with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
+            pandoc(["--from", "json", "--to", "html5", "--mathml"], text=json.dumps(ast))
+        page = doc("results/demo/PROOF.md", "# Demo\n\n$`{\\bf1}_A \\le \\Bigl|{\\cal N}\\Bigr|`$\n")
+        b = Builder(Path("/tmp/site-math-test"), "https://example.test/", 1)
+        b.documents = {page.source: page}
+        rendered, _ = b.render_blocks(page.ast["blocks"], page.source, strip_title=True)
+        for part in ("<mn>𝟏</mn>", "<mi>𝒩</mi>", 'minsize="1.8"'):
+            self.assertIn(part, rendered)
 
 
 if __name__ == '__main__':

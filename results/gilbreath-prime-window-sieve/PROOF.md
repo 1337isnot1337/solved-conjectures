@@ -7,12 +7,12 @@ Let p_i be the i-th prime and use i≥2 throughout. Set a_i=(p_(i+1)−p_i)/2−
 ## An upper bound at distinct right endpoints
 
 In a window of k successive normalized gaps, prescribe s conditions, each requiring an entry of its difference triangle to lie in a target set of at most T_j integers. The s entries must have distinct right endpoints on the top row. All depths and k are fixed, but the target sets may depend on X. Let N(X) count starts p_i≤X satisfying the conditions. For 2≤H≤X and X sufficiently large in k,
-~~~math
+```math
 N(X)\ll_k
 \frac{X}{H}+\sqrt X+
 \frac{X H^{k-s}}{(\log X)^{k+1}}
 \left(1+\log\log(3H)\right)^{k+1}\prod_{j=1}^s T_j.
-~~~
+```
 A target may also be specified as a function of the gaps strictly preceding its own right endpoint, provided its cardinality bound is unchanged. The statement does not assert independence.
 
 **Long spans.** For fixed k, the prime number theorem ensures p_(π(X)+k)≤2X for large X. The sum of p_(i+k)−p_i over i≥2 with p_i≤X is at most 2kX: in the sum of the windows, each underlying prime gap occurs at most k times. Thus there are at most 2kX/H starts with span greater than H. Discard also starts below √X at cost at most √X.
@@ -24,9 +24,9 @@ A target may also be specified as a function of the gaps strictly preceding its 
 For q not dividing Δ the local factor is (1−K/q)/(1−1/q)^K≤1. For q dividing Δ it is at most (1−1/q)^(-K). Put L=max(3,log(3Δ)). By the standard Mertens product estimate, primes q≤L contribute at most a K-dependent constant times (log L)^K. For primes q>L dividing Δ, the sum of 1/q is at most log(Δ)/(L log L), since there are at most log(Δ)/log L such primes. Their contribution is bounded in K. Since Δ≤H raised to the number of pairs, the singular series is at most a constant depending on K times (1+log log(3H))^K. Multiply the uniform per-template estimate by the template count to finish.
 
 **Consequences.** For a fixed depth r and length w≥1, a row block of w consecutive entries has k=r+w gaps and w distinct right endpoints. With each entry restricted to a bounded set (such as 0 alone, or a fixed pair 0,d), take s=w and H=(log X)^(1+w/(r+1)). Among primes p_i≤X the fraction of such starts is at most a constant in the fixed parameters times
-~~~math
+```math
 (\log X)^{-w/(r+1)}(1+\log\log\log X)^{r+w+1}.
-~~~
+```
 Here and below X is sufficiently large that the iterated logarithms are defined. Allowing a single arbitrary d≥2 in the condition that all w entries lie in {0,d}, for w≥2, leaves at least w−1 conditions. For a block not all zero, choose the index of the first nonzero entry; earlier entries are constrained to zero, that one is free and determines d, and later entries must lie in {0,d}. All these are chronological tests allowed above. Treat the all-zero block separately; taking the union over w possible first nonzero positions gives the same bound with exponent (w−1)/(r+2) in place of w/(r+1). In particular a typical entry at any fixed depth exceeds any fixed bound, though there may be exceptional windows at large starts.
 
 ## Arbitrarily large exact lacunary windows

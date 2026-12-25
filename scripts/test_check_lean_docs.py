@@ -26,6 +26,8 @@ class LeanDocsTests(unittest.TestCase):
         self.assertFalse(self.check("```math\nx^2\n```\n"))
         self.assertIn("on separate lines", self.check("```x^2```math\n")[0][1])
         self.assertIn("unclosed math", self.check("```math\nx^2\n")[0][1])
+        self.assertIn("plain text", self.check("We get\n~~~math\nx^2\n~~~\n")[0][1])
+        self.assertFalse(self.check("We get\n\n~~~math\nx^2\n~~~\n"))
 
     def test_legacy_math_and_code_literals(self):
         self.assertTrue(self.check(r"Given \(x>0\), ..." + "\n"))

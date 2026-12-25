@@ -37,9 +37,9 @@ Use the quotient Euler sequence from above, but label its occurrences by matchin
 For any fixed toughness target t, choose a triangle-free J of toughness at least max(4,t), using [Alon, Tough Ramsey graphs without short cycles](https://web.math.princeton.edu/~nalon/PDFS/tough.pdf), Theorem 1.2. Its uniform m-fold independent blow-up is also triangle-free and has toughness at least that of J. Indeed, for any cut let D be the set of wholly deleted fibres. If c(J−D) is at least two, the number of surviving components is at most m c(J−D), while at least m|D| vertices were removed. If J−D is connected of order at least two, the surviving blow-up stays connected. If J−D is a single vertex, the ratio is at least |V(J)|−1 whenever a cut is counted. Since J has nonadjacent vertices, its toughness is at most (|V(J)|−2)/2. The empty survivor is not a cut being counted. Thus the blow-ups are Hamiltonian by the preceding result.
 
 However each original edge supplies a complete m-by-m bipartite graph. If F hits every square of X, its removal on that biclique leaves a square-free graph of minimum degree at least d=m−Δ(F) when Δ(F) is at most m. Any two vertices on one side have at most one common neighbor, so counting pairs in opposite-side neighborhoods gives m times d(d−1)/2 at most m(m−1)/2. Consequently
-~~~math
+```math
 \Delta(F)\ge m-\left\lfloor\frac{1+\sqrt{4m-3}}{2}\right\rfloor.
-~~~
+```
 For Δ(F) larger than m the bound is automatic. The required maximum deletion degree is unbounded at each prescribed toughness, even on triangle-free graphs that have a Hamilton cycle. Thus the bounded-degree deletion route in [private-cycle bypasses](PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) has a genuine input limitation, not an obstruction to the factor itself.
 
 ## Attribution and audit

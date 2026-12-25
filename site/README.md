@@ -27,6 +27,8 @@ python3 scripts/check_site.py /tmp/solved-conjectures-site
 
 The output directory must be empty or contain an earlier build from this generator. Generated files are not committed.
 
+Local builds keep finished Pandoc conversions in `~/.cache/solved-conjectures-site` (or under `XDG_CACHE_HOME`), so a rebuild converts only the documents that changed. Entries unused for 14 days are removed. `--no-cache` converts every document again. Builds with `CI` set, including the published site, never use the cache.
+
 For a local preview at the server root, set the preview URL during the build:
 
 ```sh

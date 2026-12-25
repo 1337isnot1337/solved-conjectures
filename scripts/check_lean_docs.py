@@ -119,6 +119,8 @@ def check_document(root, path, source):
 
         if token.type == "fence":
             start, end = token.map
+            if token.markup[0] == "~" and start and lines[start - 1].strip(" >\t"):
+                yield start + 1, "open this block with ``` or add a blank line above; the site shows it as plain text"
             info = token.info.strip().lower().split()
             if not info or info[0] not in {"lean", "lean4", "math"}:
                 continue

@@ -5,13 +5,13 @@
 Use [Shan's terminology](https://arxiv.org/html/2611.12519v1#S2.SS1): Hamilton p-linked means that every p prescribed pairs of distinct terminals can be joined by pairwise disjoint paths that together span the graph. For p=1 this is Hamilton-connectedness. Write π(H) for the minimum number of disjoint paths covering a graph H, with isolated vertices allowed and π(empty)=0.
 
 **Theorem.** Let Z be an arbitrary set of k vertices in a t-tough graph G and let H=G−Z. Suppose H is an independent blow-up scaffold with some cross edges missing, with at least two quotient vertices, minimum fibre width m, and at most d missing neighbors per clone into **each adjacent fibre**. The missing-degree bound is not global. Fix p≥1 and put
-~~~math
+```math
 s_* = \min\{k,\pi(G[Z])+2p\},\qquad q=m-2(p+s_*-1).
-~~~
+```
 If q≥10d+4 and
-~~~math
+```math
 t\ge\frac{k}{2}+\max\left\{p+1,\frac{2m}{q-1}\right\},
-~~~
+```
 then G is Hamilton p-linked. For any particular prescribed pairs, s_* can be replaced by the actual minimum path-cover size of the exceptional set after excluding the prescribed terminals. The first bound on t pays for arbitrary real ports; the second pays for the spanning linkage in H. No assumptions on edges within Z or between Z and H are made other than those implied by overall toughness.
 
 ## Pay for the physical ports
@@ -21,9 +21,9 @@ Fix 2p distinct terminals and call their set T. First reserve all terminals in H
 Find any minimum path cover of G[Z−T], with s paths. Endpoints of different paths in this cover are nonadjacent: an edge between endpoints would allow concatenating the two paths and contradict minimality. Request two core ports per path, one at either end, or two different neighbors of the same vertex for a singleton path.
 
 Consider any nonempty set of port requests. Write U for the actual exceptional endpoints involved and j for the number of cover paths involved. The number of selected requests is at most 2j and |U| is at least j, even with repeated demands at singleton paths. If j=1, the one or two requests have enough available neighbors after deleting R, by the same degree bound above. For j≥2 remove N_H(U) together with Z−U. No surviving core vertex sees U, and no different cover paths have adjacent endpoints in U. Hence at least j components survive. Toughness gives
-~~~math
+```math
 |N_H(U)|\ge t j-k+|U|\ge (t+1)j-k.
-~~~
+```
 Deleting the reserved set reduces this count by at most 2p. Since (t−1)j≥k+2p for j≥2 under the theorem's t bound, at least 2j candidate neighbors remain, enough for the selected requests. Hall's theorem supplies simultaneous distinct physical ports. This uses nonadjacency of endpoints of different minimum-cover paths, not independence of the whole exceptional set.
 
 ## Stitch by paired spanning linkage

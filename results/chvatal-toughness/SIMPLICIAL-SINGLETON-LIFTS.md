@@ -13,9 +13,9 @@ For a set D⊆B, any vertex of A not isolated by deleting D has its surviving ne
 ## The quotient tree, including prescribed endpoints
 
 For a cycle take e(v)=0 everywhere. For a path between two different specified clones, let e(v) count the specified clones at v, so the total is two. On J[B], request tree degree bounds
-~~~math
+```math
 f(v)=b(v)+1-c(v)-e(v).
-~~~
+```
 If all these bounds are at least two, apply [Ellingham–Nam–Voss, Theorem 6](https://doi.org/10.1002/jgt.10019). Their allowance on D, namely two plus the sum of f(v)−2 over D, is at least the sum of ceil(b(v)/2)−1 over D. The summand is at least b(v)/4 for every b(v)≥3, so this allowance covers the core component count when it is at least two. When it is at most one, the allowance is at least two since every f(v) is at least two.
 
 The only exception has both specified endpoints in one core fibre v of size three or four, making f(v)=1. Since deleting that fibre costs at most four, the remaining core cannot have two components (their separation would require at least eight deletions in X). It is nonempty. If it has one vertex, the core tree is the unique edge and satisfies the bounds. Otherwise choose a core neighbor u of v, delete v, and lower the bound at u by one in the remaining connected core. The adjusted bounds are all at least two. Their tree allowance for D⊆B−{v} is at least 1+b(D)/4. If J[B]−(D union {v}) has at least two components, the earlier toughness estimate bounds its count by (b(D)+b(v))/4, no larger than this allowance. For at most one component the allowance works as well. Attach v as a leaf at u after applying the tree theorem on the smaller core.
@@ -27,9 +27,9 @@ Now attach each singleton as a leaf at its assigned neighbor. The resulting span
 The desired quotient degrees are 2b(v)−e(v). Subtract the tree degrees and call the residual r(v). A singleton endpoint has residual zero; a singleton not an endpoint has residual one; and each core vertex has residual between b(v)−1 and 2b(v)−1. The total is even. Let Z be the set of zero residuals, consisting of at most two singleton endpoints; omit those vertices only from the residual matching problem. By [Tutte completion on residual fibres](TUTTE-PADDING.md), for each D⊆V(J)−Z the sum of r(v) over D must cover the sum of residual weights of singleton components of J−(D union Z), plus one unit for each nonsingleton component of odd residual weight.
 
 Write C for the number of components after deleting in X all fibres at D union Z. It counts each surviving singleton quotient vertex with its original weight b(v) and each nonsingleton quotient component once. The required residual total is at most 2C. If C≥2, then b(D)+|Z|≥4C, so b(D)≥6. Every residual at D is at least two thirds of its original weight (true also for the positive singleton residuals), and hence the available total is at least
-~~~math
+```math
 \frac23 b(D)\ge \frac{b(D)+2}{2}\ge 2C.
-~~~
+```
 If C=1, the demand is at most one because either the quotient survivor is a nonsingleton component, or its sole vertex is a unit fibre with residual one. For nonempty D there is at least one unit available. For empty D, a sole unit survivor is impossible since no core vertices were removed with Z; the nonsingleton survivor has even total residual. If C=0 nothing is required.
 
 A residual multiset exists by the certificate. Its union with the tree is connected and has the target degrees. For the cycle, assign distinct clones to cyclic occurrences in an Euler tour. For the path, use an Euler trail if the two endpoint fibres differ, or count the first and last occurrences of a rooted Euler tour separately if they coincide. The resulting sequence uses exactly the specified quota at every fibre and lifts to a spanning path between the indicated distinct clones. Every consecutive pair has a complete join in X. This uses toughness of X itself, not a toughness assumption on the quotient or the graph obtained by removing the unit fibres.
