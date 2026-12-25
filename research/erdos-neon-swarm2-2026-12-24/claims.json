@@ -1,0 +1,123 @@
+{
+  "claims": {
+    "1082": {
+      "claimed_at": "2026-12-25T00:03:41Z",
+      "history": [
+        {
+          "status": "active",
+          "ts": "2026-12-25T00:03:41Z",
+          "worker": "solver-11"
+        },
+        {
+          "status": "parked",
+          "ts": "2026-12-25T00:07:05Z",
+          "worker": "solver-11"
+        }
+      ],
+      "owner": "solver-11",
+      "problem": 1082,
+      "status": "parked",
+      "updated_at": "2026-12-25T00:07:05Z"
+    },
+    "307": {
+      "claimed_at": "2026-12-25T00:14:12Z",
+      "history": [
+        {
+          "status": "active",
+          "ts": "2026-12-25T00:14:12Z",
+          "worker": "solver-8"
+        },
+        {
+          "reason": "clean shutdown on quota reset",
+          "status": "released",
+          "ts": "2026-12-25T00:18:00Z",
+          "worker": "coordinator"
+        }
+      ],
+      "owner": "solver-8",
+      "problem": 307,
+      "status": "released",
+      "updated_at": "2026-12-25T00:18:00Z"
+    },
+    "50": {
+      "claimed_at": "2026-12-25T00:06:09Z",
+      "history": [
+        {
+          "status": "active",
+          "ts": "2026-12-25T00:06:09Z",
+          "worker": "solver-b-11"
+        },
+        {
+          "reason": "clean shutdown on quota reset",
+          "status": "released",
+          "ts": "2026-12-25T00:18:00Z",
+          "worker": "coordinator"
+        }
+      ],
+      "owner": "solver-b-11",
+      "problem": 50,
+      "status": "released",
+      "updated_at": "2026-12-25T00:18:00Z"
+    },
+    "667": {
+      "claimed_at": "2026-12-25T00:15:10Z",
+      "history": [
+        {
+          "status": "active",
+          "ts": "2026-12-25T00:15:10Z",
+          "worker": "solver-b-3"
+        },
+        {
+          "reason": "clean shutdown on quota reset",
+          "status": "released",
+          "ts": "2026-12-25T00:18:00Z",
+          "worker": "coordinator"
+        }
+      ],
+      "owner": "solver-b-3",
+      "problem": 667,
+      "status": "released",
+      "updated_at": "2026-12-25T00:18:00Z"
+    },
+    "677": {
+      "claimed_at": "2026-12-25T00:14:13Z",
+      "history": [
+        {
+          "status": "active",
+          "ts": "2026-12-25T00:14:13Z",
+          "worker": "solver-7"
+        },
+        {
+          "status": "parked",
+          "ts": "2026-12-25T00:15:20Z",
+          "worker": "solver-7"
+        }
+      ],
+      "owner": "solver-7",
+      "problem": 677,
+      "status": "parked",
+      "updated_at": "2026-12-25T00:15:20Z"
+    },
+    "704": {
+      "claimed_at": "2026-12-25T00:15:11Z",
+      "history": [
+        {
+          "status": "active",
+          "ts": "2026-12-25T00:15:11Z",
+          "worker": "solver-b-10"
+        },
+        {
+          "reason": "clean shutdown on quota reset",
+          "status": "released",
+          "ts": "2026-12-25T00:18:00Z",
+          "worker": "coordinator"
+        }
+      ],
+      "owner": "solver-b-10",
+      "problem": 704,
+      "status": "released",
+      "updated_at": "2026-12-25T00:18:00Z"
+    }
+  },
+  "schema_version": 1
+}

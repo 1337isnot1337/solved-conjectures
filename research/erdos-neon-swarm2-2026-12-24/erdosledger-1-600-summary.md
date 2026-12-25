@@ -1,0 +1,138 @@
+# Erdős Ledger Live Screen (1–600 Unexcluded Candidates, as of 2026-12-24)
+
+- **Total screened from `open_candidates.json` (1–600):** 117
+- **SETTLED (DO NOT CLAIM):** 20 — [12, 148, 174, 213, 323, 367, 374, 393, 415, 416, 488, 514, 530, 535, 551, 556, 561, 579, 592, 597]
+- **FULL CLAIM PENDING (AVOID):** 15 — [89, 114, 117, 129, 279, 326, 327, 345, 348, 456, 462, 506, 513, 562, 598]
+- **MULTI-PART PARTIALLY SETTLED (some parts still open):** 6 — [10, 65, 80, 256, 322, 536]
+- **OPEN (clean / bounds-only / conditional-only):** 76 — [5, 9, 11, 15, 30, 33, 40, 50, 51, 68, 78, 87, 91, 112, 122, 141, 142, 159, 161, 162, 201, 218, 222, 233, 234, 238, 241, 242, 264, 276, 282, 307, 317, 319, 325, 332, 334, 365, 366, 368, 375, 377, 382, 383, 385, 386, 388, 409, 410, 411, 417, 420, 422, 428, 430, 445, 451, 452, 458, 463, 470, 472, 475, 495, 500, 503, 507, 531, 539, 545, 555, 558, 560, 563, 572, 589]
+
+## Settled (DO NOT CLAIM)
+- **#12** (`solved`): Positive lower limit:Proved, Power-saving subsequence:Disproved, Reciprocal sum:Proved
+- **#148** (`solved`): Overall:Solved
+- **#174** (`solved`): Overall:Solved
+- **#213** (`disproved`): Overall:Disproved
+- **#323** (`proved`): As many summands as the degree:Proved, Fewer summands:Proved
+- **#367** (`solved`): Exponent 2 + o(1):Proved, Uniform quadratic estimate:Disproved
+- **#374** (`solved`): Orders for three to six factors:Solved, Positive lower density at six:Proved
+- **#393** (`solved`): Overall:Solved, Divergence:Proved, Growth rate:Proved
+- **#415** (`disproved`): Positive triple-log constant:Disproved, First missing pattern:Disproved, Most frequent weak ordering:Disproved
+- **#416** (`proved`): Doubling ratio:Proved, Asymptotic formula:Proved
+- **#488** (`disproved`): Overall:Disproved
+- **#514** (`solved`): Path:Proved, Length:Proved, Growth:Disproved
+- **#530** (`solved`): Order of growth:Solved, Leading coefficient one:Disproved
+- **#535** (`proved`): Overall:Proved
+- **#551** (`proved`): Overall:Proved
+- **#556** (`proved`): Overall:Proved, Literal n=3 endpoint:Disproved
+- **#561** (`proved`): Overall:Proved
+- **#579** (`disproved`): Overall:Disproved
+- **#592** (`solved`): Overall:Solved
+- **#597** (`solved`): General graph:Disproved, Finite graphs:Independent
+
+## Full Claim Pending (AVOID)
+- **#89** (`claimed`): Overall:Claimed
+- **#114** (`claimed`): Overall:Claimed
+- **#117** (`claimed`): Overall:Claimed
+- **#129** (`claimed`): Overall:Claimed
+- **#279** (`claimed`): Overall:Claimed
+- **#326** (`claimed`): Overall:Claimed
+- **#327** (`claimed`): Exceeding the odd numbers:Claimed, Zero density under the stronger rule:Claimed
+- **#345** (`claimed`): Overall:Claimed
+- **#348** (`claimed`): Overall:Claimed
+- **#456** (`claimed`): Strict inequality almost always:Claimed, Divergence of the ratio:Claimed, Unique index for infinitely many primes:Proved
+- **#462** (`claimed`): Overall:Claimed
+- **#506** (`claimed`): Overall:Claimed, Literal wording: zero if all-collinear sets are allowed:Solved
+- **#513** (`claimed`): Overall:Claimed
+- **#562** (`claimed`): Overall:Claimed
+- **#598** (`claimed`): Overall:Claimed
+
+## Multi-Part Partially Settled (Check Open Sub-Parts)
+- **#10** (`partial`): Overall:Open, Arbitrary fixed k:Open, Three powers of two:Disproved
+- **#65** (`partial`): Logarithmic bound:Proved, Minimizer:Partial
+- **#80** (`partial`): Growth:Partial, Power lower bound:Disproved, Logarithmic lower bound:Open
+- **#256** (`partial`): General estimate:Bounds, Power growth:Disproved
+- **#322** (`partial`): Order of the representation count:Open, Power gain for every k:Disproved
+- **#536** (`partial`): General estimate:Bounds, Density:Proved
+
+## Open Candidates by 100-ID Band
+- **1–100 (13):** [5, 9, 11, 15, 30, 33, 40, 50, 51, 68, 78, 87, 91]
+  - `#5` (claims=2, topics=['Number theory', 'Primes'])
+  - `#9` (claims=0, topics=['Number theory', 'Additive bases', 'Primes'])
+  - `#11` (claims=0, topics=['Number theory', 'Additive bases'])
+  - `#15` (claims=1, topics=['Number theory', 'Primes'])
+  - `#30` (claims=0, topics=['Number theory', 'Sidon sets', 'Additive combinatorics'])
+  - `#33` (claims=6, topics=['Number theory', 'Additive bases'])
+  - `#40` (claims=0, topics=['Number theory', 'Additive bases'])
+  - `#50` (claims=0, topics=['Number theory'])
+  - `#51` (claims=1, topics=['Number theory'])
+  - `#68` (claims=0, topics=['Number theory', 'Irrationality'])
+  - `#78` (claims=0, topics=['Graph theory', 'Ramsey theory'])
+  - `#87` (claims=0, topics=['Graph theory', 'Ramsey theory'])
+  - `#91` (claims=0, topics=['Geometry', 'Distances'])
+- **101–200 (7):** [112, 122, 141, 142, 159, 161, 162]
+  - `#112` (claims=1, topics=['Graph theory', 'Ramsey theory'])
+  - `#122` (claims=3, topics=['Number theory'])
+  - `#141` (claims=2, topics=['Additive combinatorics', 'Primes', 'Arithmetic progressions'])
+  - `#142` (claims=0, topics=['Additive combinatorics', 'Arithmetic progressions'])
+  - `#159` (claims=0, topics=['Graph theory', 'Ramsey theory'])
+  - `#161` (claims=1, topics=['Combinatorics', 'Hypergraphs', 'Ramsey theory', 'Discrepancy'])
+  - `#162` (claims=0, topics=['Combinatorics', 'Ramsey theory', 'Discrepancy'])
+- **201–300 (11):** [201, 218, 222, 233, 234, 238, 241, 242, 264, 276, 282]
+  - `#201` (claims=0, topics=['Additive combinatorics', 'Arithmetic progressions'])
+  - `#218` (claims=0, topics=['Number theory', 'Primes'])
+  - `#222` (claims=0, topics=['Number theory', 'Squares'])
+  - `#233` (claims=0, topics=['Number theory', 'Primes'])
+  - `#234` (claims=1, topics=['Number theory', 'Primes'])
+  - `#238` (claims=1, topics=['Number theory', 'Primes'])
+  - `#241` (claims=1, topics=['Additive combinatorics', 'Sidon sets'])
+  - `#242` (claims=6, topics=['Number theory', 'Unit fractions'])
+  - `#264` (claims=2, topics=['Irrationality'])
+  - `#276` (claims=0, topics=['Number theory', 'Covering systems'])
+  - `#282` (claims=0, topics=['Number theory', 'Unit fractions'])
+- **301–400 (16):** [307, 317, 319, 325, 332, 334, 365, 366, 368, 375, 377, 382, 383, 385, 386, 388]
+  - `#307` (claims=2, topics=['Number theory', 'Unit fractions'])
+  - `#317` (claims=0, topics=['Number theory', 'Unit fractions'])
+  - `#319` (claims=2, topics=['Number theory', 'Unit fractions'])
+  - `#325` (claims=1, topics=['Number theory', 'Powers'])
+  - `#332` (claims=2, topics=['Number theory'])
+  - `#334` (claims=1, topics=['Number theory'])
+  - `#365` (claims=2, topics=['Number theory', 'Powerful numbers'])
+  - `#366` (claims=0, topics=['Number theory', 'Powerful numbers'])
+  - `#368` (claims=4, topics=['Number theory'])
+  - `#375` (claims=3, topics=['Number theory', 'Primes'])
+  - `#377` (claims=0, topics=['Number theory', 'Binomial coefficients'])
+  - `#382` (claims=0, topics=['Number theory'])
+  - `#383` (claims=0, topics=['Number theory'])
+  - `#385` (claims=1, topics=['Number theory'])
+  - `#386` (claims=2, topics=['Number theory', 'Binomial coefficients'])
+  - `#388` (claims=0, topics=['Number theory'])
+- **401–500 (18):** [409, 410, 411, 417, 420, 422, 428, 430, 445, 451, 452, 458, 463, 470, 472, 475, 495, 500]
+  - `#409` (claims=4, topics=['Number theory', 'Iterated functions'])
+  - `#410` (claims=0, topics=['Number theory', 'Iterated functions'])
+  - `#411` (claims=1, topics=['Number theory', 'Iterated functions'])
+  - `#417` (claims=0, topics=['Number theory'])
+  - `#420` (claims=1, topics=['Number theory'])
+  - `#422` (claims=0, topics=['Number theory'])
+  - `#428` (claims=0, topics=['Number theory', 'Primes'])
+  - `#430` (claims=0, topics=['Number theory'])
+  - `#445` (claims=1, topics=['Number theory'])
+  - `#451` (claims=1, topics=['Number theory'])
+  - `#452` (claims=1, topics=['Number theory'])
+  - `#458` (claims=0, topics=['Number theory', 'Primes'])
+  - `#463` (claims=0, topics=['Number theory', 'Primes'])
+  - `#470` (claims=1, topics=['Number theory', 'Divisors'])
+  - `#472` (claims=0, topics=['Number theory'])
+  - `#475` (claims=7, topics=['Number theory', 'Additive combinatorics'])
+  - `#495` (claims=0, topics=['Diophantine approximation', 'Number theory'])
+  - `#500` (claims=0, topics=['Graph theory', 'Hypergraphs', 'Turán numbers'])
+- **501–600 (11):** [503, 507, 531, 539, 545, 555, 558, 560, 563, 572, 589]
+  - `#503` (claims=6, topics=['Geometry', 'Distances'])
+  - `#507` (claims=6, topics=['Geometry'])
+  - `#531` (claims=0, topics=['Number theory', 'Ramsey theory'])
+  - `#539` (claims=3, topics=['Additive combinatorics', 'Number theory'])
+  - `#545` (claims=1, topics=['Graph theory', 'Ramsey theory'])
+  - `#555` (claims=0, topics=['Graph theory', 'Ramsey theory'])
+  - `#558` (claims=1, topics=['Graph theory', 'Ramsey theory'])
+  - `#560` (claims=0, topics=['Graph theory', 'Ramsey theory'])
+  - `#563` (claims=0, topics=['Graph theory', 'Ramsey theory', 'Hypergraphs'])
+  - `#572` (claims=2, topics=['Graph theory', 'Turán numbers', 'Cycles'])
+  - `#589` (claims=2, topics=['Geometry'])
