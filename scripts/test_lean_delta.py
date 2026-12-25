@@ -77,9 +77,15 @@ class DeltaTests(unittest.TestCase):
             self.assertEqual(self.select()[0], "full")
             self.files.pop()
 
-    def test_push_manual_and_schedule_keep_full_gate(self):
-        for event in ("push", "schedule", "workflow_dispatch"):
+    def test_manual_and_schedule_keep_full_gate(self):
+        for event in ("schedule", "workflow_dispatch"):
             self.assertEqual(self.select(event)[0], "full")
+
+    def test_push_is_scoped_only_when_additive(self):
+        self.assertEqual(self.select("push"), self.select())
+        self.assertEqual(self.select("push")[0], "delta")
+        self.files.append("lean/Conjectures/Base.lean")
+        self.assertEqual(self.select("push")[0], "full")
 
     def test_existing_edit_or_config_forces_full(self):
         for path in ("lean/Conjectures/Base.lean", "lean/lakefile.toml", "scripts/replay_lean.py"):

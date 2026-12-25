@@ -1,4 +1,7 @@
-"""Check additive pull requests against the base. Never reuse PR build objects."""
+"""Check additive pull requests and pushes against the base. Never reuse PR build objects.
+
+The nightly run checks the combined package.
+"""
 from pathlib import Path
 import json
 import os
@@ -45,7 +48,7 @@ def select(repo, base, files, event):
     if inputs and inputs <= CONTROLS:
         return "smoke", SMOKE
     shared = {IMPORTS, AUDIT, VERIFY}
-    if event != "pull_request" or not shared <= inputs:
+    if not shared <= inputs:
         return "full", None
     added = inputs - shared
     notices = {p for p in added if re.fullmatch(r"lean/(LICENSE|NOTICE)-[A-Za-z0-9-]+", p)}
