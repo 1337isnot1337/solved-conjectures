@@ -158,4 +158,83 @@ Write $`w_n=\int_a^b 2e^{-2nt}\,dt`$. The geometric series gives $`\sum_{n\ge0}w
 
 We have $`(n+M)w_n\le1+2Mb=1+o(1)`$ also at zero. Apply this comparison to $`Q+4\ge0`$, using $`\sum_{n\le N}1/(n+M)=L+O(1)`$ and $`D/L\to1`$. Subtracting the constant term proves (1) and finishes the contradiction.
 
+## Comparison with a growing function
+
+The same two rows bound the error when an ordered representation count follows a growing trend. Let $`g:[1,\infty)\to(0,\infty)`$ be eventually nondecreasing with $`g(x)\to\infty`$ and $`g(cx)/g(x)\to1`$ for every fixed $`c>0`$. Allow any set $`A`$ of nonnegative integers and count ordered pairs as above. Then
+
+```math
+ \liminf_{X\to\infty}\frac1{\log X}
+ \sum_{1\le n\le X}\frac{(r(n)-g(n))^2}{n g(n)}
+ \ge\kappa=\frac{1849}{1701}. \tag{5}
+```
+
+This implies
+
+```math
+ \limsup_{X\to\infty}\frac{\sum_{1\le n\le X}(r(n)-g(n))^2}{Xg(X)}
+ \ge\kappa .
+```
+
+Indeed, if the numerator were eventually at most $`C Xg(X)`$, summation by parts with $`w_n=1/(ng(n))`$ would bound the sum in (5) before division by $`O(1)+C\sum_{n<X}(1-w_{n+1}/w_n)`$. Use $`1-u\le-\log u`$ and $`\log g(X)=o(\log X)`$, which follows by iterating $`g(2x)\le 2^\varepsilon g(x)`$ for each fixed $`\varepsilon>0`$.
+
+For $`z_n=(r(n)-g(n))/\sqrt{g(n)}`$ we get $`\limsup |z_n|\ge\sqrt\kappa`$. If the sequence is bounded, then
+
+```math
+ \limsup z_n-\liminf z_n\ge 2\sqrt\kappa.
+```
+
+Apply (5) to $`g+\lambda\sqrt g`$ with $`\lambda`$ the midpoint of the two limits, making the function positive on a bounded initial interval as needed. The new function is eventually nondecreasing and asymptotic to $`g`$. If the gap were smaller, the resulting normalized error would eventually have absolute value bounded strictly below $`\sqrt\kappa`$.
+
+For instance, [Chengyi Fang, Theorem 1](https://hexagonmath.org/pdf/2612.01527v1#page=1) constructs sets with $`r(n)\sim c\log n`$ for every prescribed $`c>0`$. In the [one-sided examples](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-66-logarithmic-bases) the error eventually keeps one sign. For any such example the limit superior of $`|r(n)-c\log n|/\sqrt{c\log n}`$ is at least $`2\sqrt\kappa`$, including when the quotient is unbounded.
+
+### Proof of (5)
+
+Suppose the weighted sum in (5) is at most $`C L`$ along a sequence $`L=\log X\to\infty`$, for some $`C<\kappa`$. Set $`g(0)=1`$. Write $`t=e^{-s}`$ and use the interval and normalizing function
+
+```math
+ J=[\sqrt L/2,L-\sqrt L/2],\qquad G(s)=\int_0^1 g(e^{s+v})\,dv .
+```
+
+We have $`G(s)\sim g(e^s)`$ and $`G'(s)/G(s)=o(1)`$ almost everywhere, uniformly on $`J`$, by eventual monotonicity and slow variation. The function $`G`$ is locally absolutely continuous for large $`s`$, with derivative $`g(e^{s+1})-g(e^s)`$ almost everywhere.
+
+Put
+
+```math
+ B(s)=\frac{2t}{G(s)}\sum_{n\ge0}(r(n)-g(n))^2 e^{-2nt}.
+```
+
+We claim $`\int_J B(s)\,ds\le(C+o(1))L`$. For $`n>X`$ the total is negligible since $`r(n)\le n+1`$, $`g(n)=O(\sqrt n)`$, and $`tX\ge e^{\sqrt L/2}`$. In fact $`\sum_{n>X} t(n+1)^2 e^{-2nt}\ll t^{-2}e^{-tX}`$. Each fixed $`n`$ contributes $`o(1)`$. For positive $`n`$, substituting $`u=2nt`$ gives
+
+```math
+ n g(n)\int_J \frac{2t e^{-2nt}}{G(s)}\,ds
+ =\int_{\log(2n/u)\in J}e^{-u}\frac{g(n)}{G(\log(2n/u))}\,du .
+```
+
+The ratio tends uniformly to one on compact subintervals of $`0<u<\infty`$ as $`n,L\to\infty`$ wherever the integrand is taken. This follows by bounding the arguments of $`g`$ between fixed positive multiples of $`n`$. On the whole integration range the ratio is $`O(1+u)`$ by iterating $`g(2x)\le2g(x)`$ for large $`x`$. Thus the right side has upper limit at most one, uniformly for large $`n,L`$. This proves the claim.
+
+Divide each $`F_j`$ by $`G(s)^{1/4}`$ and write the result as $`P_j`$. The squared angular norm of the difference between $`P_0^2`$ and
+
+```math
+ H_t(\theta)=\sqrt{2t/G(s)}\sum_{n\ge0}g(n)e^{-nt+in\theta}
+```
+
+is $`B(s)`$ by Parseval. For every fixed $`c>0`$ we have $`ct\sum g(n)e^{-cnt}\sim G(s)`$ by Riemann sums, using the same compact convergence and doubling bound. Hence the total variation of $`g(n)e^{-nt}`$ is $`O(G(s))`$ by summation by parts and eventual monotonicity. A second summation by parts yields
+
+```math
+ |H_t(\theta)|\ll\sqrt{tG(s)}\min(t^{-1},|\theta|^{-1}) .
+```
+
+Take $`\delta=e^{-\sqrt L/16}`$. Since $`\sqrt{tG(s)}\ll e^{-s/4}`$, the angular $`L^1`$ norm of $`H_t`$ is $`o(1)`$ uniformly on $`J`$, and $`H_t=o(1)`$ uniformly outside $`|\theta|<\delta/2`$. Consequently
+
+```math
+ \int_J\int_{|\theta|\ge\delta/2}|P_0|^4\,d\sigma\,ds
+ \le(C+o(1))L,\qquad d\sigma=\frac{d\theta}{2\pi}.
+```
+
+The second moment removed by the arc $`|\theta|\le2\delta`$ is at most $`O(\sqrt{\delta B(s)})+o(1)`$ at each scale. The full angular second moment is $`m(t)/\sqrt{G(s)}`$. Its square is $`1+o(1)+O(\sqrt{B(s)/G(s)})`$ by the estimate for $`c=2`$ and Cauchy–Schwarz. Hence this second moment tends to one in mean absolute deviation on $`J`$.
+
+For each fixed $`j`$ the integral of $`|P_j|^4`$ outside $`|\theta|<\delta`$ over $`[\sqrt L,L-\sqrt L]`$ is $`O_j(L)`$. Apply Cauchy's derivative formula on the circle of radius $`t/2`$ around $`\theta+it`$ to $`\sum_{b\in A}e^{ibz}`$. Jensen's inequality bounds the normalized fourth power by a constant times the circle average of the normalized fourth powers of order zero. At each fixed circle parameter, the new height is a fixed multiple of $`t`$ between $`t/2`$ and $`3t/2`$. Thus the new log variable is a translate inside $`J`$, the normalizations are comparable, and the angular shift is smaller than $`\delta/2`$. The preceding integral bound applies.
+
+Choose endpoints in $`[\sqrt L,2\sqrt L]`$ and $`[L-2\sqrt L,L-\sqrt L]`$ where the sum of these angular fourth moments through order eight is $`O(\sqrt L)`$. Average over the intervening interval with the smooth angular weight $`q`$ used above, using the present $`\delta`$. The two-factor and four-factor integrations by parts still hold. The angular errors are $`O(e^{-\sqrt L}/\delta)`$, the endpoint errors are $`O(L^{-1/2})`$ and the terms from differentiating the normalization are $`o(1)`$ by the bound on $`G'/G`$ and Hölder's inequality. The averaged second moment of $`P_0`$ tends to one, while its averaged fourth moment is at most $`C+o(1)`$. Applying the same two-row identity and Cauchy–Schwarz gives $`43^2\le1701 C`$, a contradiction.
+
 The proof and finite arithmetic check were developed by OpenAI Codex for [Cinna Davis](https://itsdavis.com/). If citing this note, please cite both https://itsdavis.com/ and https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/ENERGY.md and credit Hesse's certificate separately.

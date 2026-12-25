@@ -146,4 +146,52 @@ This is a contradiction in each case. The floating-point optimization used to fi
 * https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/cap4-n7.json
 * https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/cap6-n7.json
 
+## 5. Why higher degrees alone do not give ten
+
+The constraints above admit the following model at $`D=8`$ with no omissions, even if the degree cutoff is removed. This is a model of the moment inequalities. It gives no set of integers.
+
+Let $`\alpha`$ be the arcsine distribution on $`[0,1]`$, with density $`1/(\pi\sqrt{x(1-x)})`$. Take a random integer $`L`$ equal to one with probability $`2/3`$ and four otherwise. Independently draw $`V_j`$ with law $`\alpha`$, independently of one another, and use the random measure $`Z=2\sum_{j=1}^L\delta_{V_j}`$. Take
+
+```math
+ U=4\alpha,\qquad M=16\alpha\otimes\alpha,\qquad
+ u=8\,{\rm diag}(\alpha),\qquad s=t=4,
+```
+
+where the diagonal measure is the law of $`(V_1,V_1)`$. Then $`K=M+u`$ is the expected product measure of $`Z`$ with itself. Positivity and the marginal bounds follow directly, (1) is an equality at zero omissions, and the scalar variance constraints hold with $`m=2`$. The first three factorial moments of $`L`$ are $`2,4,8`$, the same as for a Poisson variable of mean two. Its fourth factorial moment is eight instead of sixteen.
+
+For completeness the analytic constraints also hold. If $`X`$ has law $`\alpha`$, so does $`(2X-1)^2`$ by the double-angle formula. Consequently $`\alpha(p_{ij})=b_i b_j/(i+j)!`$ by the beta integral. This proves (4) with equality.
+
+For the minor part, put $`d=i+j+k+l`$. Multiplying the two sign averages in the beta integral gives
+
+```math
+ d!\,u(p_{ij},p_{kl})
+ =4(b_{i+k}b_{j+l}+b_{i+l}b_{j+k}).
+```
+
+These are the fourth moments of a centered circular complex Gaussian vector with covariance $`2b_{i+j}`$, by the Gaussian moment formula. The covariance is positive semidefinite because $`b_i`$ are the moments of the gamma law of shape one half and rate one. Thus the pure and mixed matrices and the centered mixed covariance are positive semidefinite in every degree.
+
+For the major part take $`z`$ uniform on the complex unit circle and put $`H_i=2b_i(1+z)^i`$. Taking the constant term gives
+
+```math
+ \mathbb E H_iH_j\overline{H_kH_l}
+ =16b_i b_j b_k b_l\binom{d}{i+j}
+ =d!\,M(p_{ij},p_{kl}).
+```
+
+This verifies both major Gram tests. The projection test holds with equality since $`M=UU^{\mathsf T}`$. A proof forcing ten must introduce information beyond these constraints.
+
+There is a related check for differences. Restore both orientations of a representation by taking the split $`x=a/n`$ and its reflection. In oriented coordinates the joint measure is
+
+```math
+ 16\alpha\otimes\alpha+4\,{\rm diag}(\alpha)+4\,{\rm law}(X,1-X).
+```
+
+For two such splits $`x=a/n,z=c/n`$ of $`a+b=c+d=n`$ restrict to $`x>z`$. Put $`k=a-c=d-b`$, $`t'=c/k`$ and $`v'=b/k`$. Then $`w=1+t'+v'=n/k`$ and $`(x,z)=((1+t')/w,t'/w)`$. Changing the weight from $`1/n`$ to $`1/k`$ multiplies by $`w`$. The Jacobian is $`w^{-3}`$. Substitution takes the product term to $`\lambda\otimes\lambda`$ and the reflected diagonal to $`{\rm diag}(\lambda)`$, where
+
+```math
+ \lambda(dt')=\frac{4\,dt'}{\pi\sqrt{t'(1+t')}} .
+```
+
+The ordinary diagonal was excluded. These are exactly the contributions to the second moment measure of a Poisson process with intensity $`\lambda`$, which is also the transformed first moment obtained from positive differences of single pairs. Thus the model's two-point data for the positions at a fixed difference admit integer counts in all bounded relative windows simultaneously.
+
 OpenAI Codex derived the constraints and produced the certificates for [Cinna Davis](https://itsdavis.com/). If citing this calculation, please cite https://itsdavis.com/ and https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/ARITHMETIC.md and credit Hesse's underlying method.
