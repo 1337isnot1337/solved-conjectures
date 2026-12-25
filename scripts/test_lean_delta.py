@@ -1,4 +1,6 @@
 """Regression checks for the narrow additive proof path."""
+import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -18,7 +20,7 @@ class DeltaTests(unittest.TestCase):
         self.write("lean/Solitaire.lean", "")
         self.write("lean/Conjectures/Base.lean", "import Mathlib.Data.Nat.Basic\n")
         self.write(d.IMPORTS, "import Conjectures.Base\n")
-        self.write(d.AUDIT, "let required := #[`Base.x]\n  for name in required do\n")
+        self.write(d.AUDIT, "open Lean in\nrun_cmd do\n  let required := #[`Base.x]\n  for name in required do\n")
         self.write(d.VERIFY, "#!/bin/bash\nmodules=(\n  Conjectures.Base\n)\n# Build proof modules\n")
         self.git("add", ".")
         self.git("-c", "user.name=test", "-c", "user.email=test@example.org", "commit", "-qm", "base")
@@ -105,6 +107,46 @@ class DeltaTests(unittest.TestCase):
         self.files.append("lean/Conjectures/Helper.lean")
         with self.assertRaisesRegex(ValueError, "Helper"):
             self.select()
+
+    def test_additive_pr_whose_event_base_is_missing_stays_delta(self):
+        def git(cwd, *args):
+            identity = ("-c", "user.name=test", "-c", "user.email=test@example.org")
+            return subprocess.check_output(["git", *identity, *args], cwd=cwd, text=True).strip()
+
+        stale = git(self.repo, "rev-parse", "HEAD")
+        git(self.repo, "checkout", "-qb", "pr")
+        git(self.repo, "add", ".")
+        git(self.repo, "commit", "-qm", "add a proof")
+        pr_head = git(self.repo, "rev-parse", "HEAD")
+        git(self.repo, "checkout", "-qb", "moved", stale)
+        self.write("README.md", "main moved\n")
+        git(self.repo, "add", ".")
+        git(self.repo, "commit", "-qm", "main moved")
+        git(self.repo, "merge", "-q", "--no-ff", "-m", "merge", "pr")
+        with tempfile.TemporaryDirectory() as tmp:
+            checkout, event, output = (Path(tmp) / name for name in ("repo", "event", "output"))
+            git(tmp, "clone", "-q", "--depth=2", "--branch=moved", self.repo.as_uri(), str(checkout))
+            self.assertNotEqual(subprocess.run(["git", "cat-file", "-e", stale], cwd=checkout,
+                                               stderr=subprocess.DEVNULL).returncode, 0)
+            event.write_text(json.dumps({"pull_request": {"base": {"sha": stale},
+                                                          "head": {"sha": pr_head}}}))
+            env = {"GITHUB_EVENT_NAME": "pull_request", "GITHUB_EVENT_PATH": str(event),
+                   "GITHUB_SHA": git(checkout, "rev-parse", "HEAD"), "GITHUB_OUTPUT": str(output)}
+            with patch.dict(os.environ, env), patch.object(d, "ROOT", checkout), \
+                    patch.object(d.plan, "check_layout"), patch.object(d.sys, "argv", ["lean_delta.py"]):
+                d.main()
+            self.assertEqual(output.read_text(), "mode=delta\n")
+
+    def test_control_with_unrelated_files_still_runs_the_smoke_check(self):
+        for control in ("scripts/lean_delta.py", "scripts/audit_lean_all_owned.py"):
+            for other in ("scripts/test_lean_all_owned.py", "docs/some-sources.json"):
+                self.files = [control, other]
+                with self.subTest(control=control, other=other):
+                    self.assertEqual(self.select()[0], "smoke")
+            for proof in (d.VERIFY, "lean/Conjectures/Base.lean", "lean/lakefile.toml"):
+                self.files = [control, proof]
+                with self.subTest(control=control, proof=proof):
+                    self.assertEqual(self.select()[0], "full")
 
     def test_workflow_only_does_not_override_proof_change(self):
         self.files = [".github/workflows/lean.yml"]
