@@ -341,7 +341,7 @@ class BatchConversion(unittest.TestCase):
             expected = run()
             entry, = Path(folder).glob("??/*")
             whole = entry.read_bytes()
-            for damaged in (whole[:-5], b""):
+            for damaged in (whole[:-5], b"", zlib.compress(b"\xff")):
                 entry.write_bytes(damaged)
                 self.assertEqual(run(), expected)
                 self.assertEqual(entry.read_bytes(), whole)
@@ -353,6 +353,17 @@ class BatchConversion(unittest.TestCase):
             with patch("build_site.READER", "markdown"):
                 run()
             self.assertFalse(entry.exists())
+
+    def test_build_accepts_the_publishing_repository_pool(self):
+        class Started(Exception):
+            pass
+
+        def pool(count):
+            raise Started
+
+        with TemporaryDirectory() as folder, patch("build_site.pandoc_pool", pool):
+            with self.assertRaises(Started):
+                Builder(Path(folder) / "site", "https://example.test/", 1).build()
 
 
 class NodeOrder(unittest.TestCase):

@@ -1046,10 +1046,10 @@ class ConversionCache:
         name = hashlib.sha256(self.identity + mode.encode() + b"\0" + data).hexdigest()
         return self.directory / name[:2] / name[2:]
 
-    def get(self, path: Path) -> bytes | None:
+    def get(self, path: Path) -> str | None:
         try:
-            output = zlib.decompress(path.read_bytes())
-        except (OSError, zlib.error):
+            output = zlib.decompress(path.read_bytes()).decode()
+        except (OSError, zlib.error, UnicodeDecodeError):
             return None
         with suppress(OSError):
             os.utime(path)
@@ -1099,7 +1099,7 @@ def pandoc_pool(count, cache_directory=None):
         def convert(mode, data):
             path = cache and cache.path(mode, data)
             if path and (output := cache.get(path)) is not None:
-                return output.decode() + "\n"
+                return output + "\n"
             proc, errors = available.get()
             try:
                 proc.stdin.write(f"{mode} {len(data)}\n".encode() + data)
@@ -1789,7 +1789,8 @@ class Builder:
         elif any(self.output.iterdir()):
             raise ValueError(f"Output must be empty or contain a prior build-manifest.json: {self.output}")
         (self.output / ".site-build-in-progress").write_text("solved-conjectures static site build\n")
-        with pandoc_pool(self.workers, self.cache) as self.convert:
+        # The publishing repository replaces pandoc_pool with a one-argument version that has its own cache.
+        with pandoc_pool(self.workers, *([self.cache] if self.cache else [])) as self.convert:
             self.read_sources()
             self.read_results()
             with ThreadPoolExecutor(max_workers=self.workers) as pool:
