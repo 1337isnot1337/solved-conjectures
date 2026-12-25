@@ -25,7 +25,7 @@ class StatusChecks(unittest.TestCase):
     def builder(self, partial_status='partial', rows=None, written_rows=''):
         b = Builder(Path('/tmp/site-status-test'), 'https://example.test/', 1)
         if rows is None:
-            rows = '| Frankl generating families | Partial | Checked components; remaining bridges open. |'
+            rows = '| Frankl generating families | Partial: components checked | Checked components; remaining bridges open. |'
         b.documents = {
             'docs/lean-status.md': doc('docs/lean-status.md', '''| Note | Status | Scope |
 | --- | --- | --- |
@@ -51,19 +51,6 @@ class StatusChecks(unittest.TestCase):
         self.assertEqual(results['frankl-generator-families'].status, 'partial')
         self.assertEqual(results['frankl-generator-families'].scope, 'partial')
         self.assertIn('remaining bridges', results['frankl-generator-families'].checked_scope)
-
-    def test_hadamard_components_keep_open_problem_scope(self):
-        b, results = self.builder(rows='| Hadamard order-2396 automorphism obstruction | Partial: arithmetic, coefficient, and Fourier components checked | Assembly and sequence/border obligations remain. |')
-        del results['frankl-generator-families']
-        source = (Path(__file__).resolve().parents[1] / 'results/hadamard-2396/README.md').read_text()
-        results['hadamard-2396'] = Result('hadamard-2396', 'Hadamard', 'Combinatorics', landing_lean_status(source), 'Restricted results', scope='partial')
-        b.check_authoritative_statuses(results)
-        self.assertEqual(results['hadamard-2396'].status, 'partial')
-        self.assertEqual(results['hadamard-2396'].scope, 'partial')
-        self.assertIn('obligations remain', results['hadamard-2396'].checked_scope)
-        results['hadamard-2396'].status = 'full'
-        with self.assertRaisesRegex(ValueError, 'Stale catalogue status'):
-            b.check_authoritative_statuses(results)
 
     def test_partial_math_with_full_formalization_does_not_promote_scope(self):
         b, results = self.builder('full', '| Frankl generating families | Complete | Restricted statement only. |')
@@ -94,9 +81,11 @@ class StatusChecks(unittest.TestCase):
         b.check_authoritative_statuses(results)
 
     def test_independent_status_disagreement_still_fails(self):
-        b, results = self.builder('none')
-        with self.assertRaisesRegex(ValueError, 'Stale catalogue status'):
-            b.check_authoritative_statuses(results)
+        for status in ('none', 'full'):
+            with self.subTest(status=status):
+                b, results = self.builder(status)
+                with self.assertRaisesRegex(ValueError, 'Stale catalogue status'):
+                    b.check_authoritative_statuses(results)
 
     def test_unknown_or_duplicate_summary_labels_fail(self):
         for rows, error in [
