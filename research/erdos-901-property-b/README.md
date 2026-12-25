@@ -46,6 +46,16 @@ The [random-order argument with partial exposure](https://github.com/1337isnot13
 
 The change is in the constant. The proof compares stopped second moments with the correlation polynomial of the exposed edges. [Exact finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_strict.py) cover the update identities, the polynomial and the numerical margins.
 
+## Covering the remaining colorings
+
+The [alteration bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/ALTERATION.md) groups colorings left by an initial random sample and covers each group by one edge. It improves lower-order terms in the upper bound while leaving the leading coefficient unchanged.
+
+```math
+ \frac{m(n)}{2^n}\le\frac{e\log 2}{4}(n^2-n)-e\log n-\frac e2\log\log n+O(1).
+```
+
+[Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_alteration.py) cover layer counts, matching coefficients and group weights.
+
 ## Near-minimum obstructions on quadratically many vertices
 
 For each fixed $`0\lt\epsilon\le1`$, the [quadratic compression theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/QUADRATIC.md) gives a non-two-colorable family with at most $`(1+\epsilon)m(n)`$ edges on $`O(n^2\epsilon^{-1}\log(e/\epsilon))`$ vertices. In particular, the minimum on $`n^2`$ vertices has the same order as the unrestricted minimum. The order itself remains open. The proof uses a sequence of sets with increasing requirements on the density of both colors. The [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_quadratic.py) cover the projection, extensions and balanced coloring probabilities.
