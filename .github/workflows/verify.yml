@@ -609,6 +609,9 @@ jobs:
         run: |
           python3 results/soukup-complementary-graph-product/verify_grid_patterns.py
           python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py
+      - name: Check Property B capped second moment and exposure
+        if: ${{ !contains(steps.scope.outputs.skip, ',v566,') }}
+        run: python3 -I -B -O results/erdos-901-property-b/check_capped.py
       - name: Check Property B codegrees and rank integrals
         if: ${{ !contains(steps.scope.outputs.skip, ',v114,') }}
         run: python3 results/erdos-901-property-b/check_codegrees.py
