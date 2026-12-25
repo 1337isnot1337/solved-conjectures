@@ -13,7 +13,7 @@ the site CI runner. In a terminal:
 ```sh
 sudo apt-get update
 sudo apt-get install --no-install-recommends -y git python3 python3-venv pandoc
-git clone https://github.com/1337isnot1337/solved-conjectures.git
+git clone --filter=blob:none https://github.com/1337isnot1337/solved-conjectures.git
 cd solved-conjectures
 python3 --version
 pandoc --version
@@ -21,6 +21,11 @@ python3 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install markdown-it-py==4.2.0
 ```
+
+`--filter=blob:none` keeps the full commit history and downloads old versions of
+files only when a command needs them. The clone is about 70 MB instead of 350 MB.
+Leave the option out if you plan to search old file contents, for example with
+`git log -p`, because each old version is then downloaded separately.
 
 Run subsequent commands from this repository root, with the virtual environment
 active. In a new terminal, return to the clone and run `. .venv/bin/activate`.
