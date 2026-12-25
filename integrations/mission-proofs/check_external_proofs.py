@@ -89,6 +89,7 @@ MISSIONS = [
     "meylender-thalmaier-truncated-square/strict-universal-bound",
     "soukup-induced-matching-short-orders/no-short-open-decoder",
     "steinerberger-greedy-fourier/exact-frequency",
+    "separable-derangement-limit/slower-than-every-power",
 ]
 
 
