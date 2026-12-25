@@ -8,6 +8,8 @@ The strongest result here is an upper bound for the unrestricted problem. For so
 
 The proof at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/MOMENTS.md uses interpolation and high moments to control overlaps between samples of rows. An independent, shorter argument at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/UPPER.md gives a relative saving of $`a/\sqrt n`$ for any fixed $`a<3+2\sqrt2`$. The result improves the second term of the classical construction. It does not determine the order of growth.
 
+In the other direction, https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/LOWER.md gives the lower bound $`(e^{-2}-o(1))n^2 2^n`$ and proves a stability result. A Ramsey host approaching this bound would need almost all its edges in a subgraph with only an $`o(1/n)`$ fraction of its pairs missing. If the host has clique number $`o(n)`$, the lower bound doubles.
+
 The weighted counting argument at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-560-size-ramsey/STARS.md locates the limit of a single fixed average of star counts. The argument below concerns a separate obstacle for constructions in the other direction.
 
 ## Binary rank of avoiding colorings
