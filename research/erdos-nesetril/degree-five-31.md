@@ -130,7 +130,10 @@ one vertex with the omission.
 
 For a visited path label write its first cycle as $t_0,\ldots,t_k$
 in cyclic order with first visitor $t_0$. Every retained path with
-this label is the cycle minus one vertex. Group its visitors in $D_i$
+this label is the cycle minus one vertex. Indeed a branch changes
+a particular label only at its first visit. Thus any two retained
+paths for this label differ by at most one vertex on either side.
+Group its visitors in $D_i$
 when their retained path omits $t_i$. For $i>0$ all of $D_i$ lies
 in the subtree of child $t_i$, since only that child's switch produced
 this path. Each visitor in $D_i$ sees just the two ends of that path
@@ -208,7 +211,9 @@ A model is a graph of maximum degree five with a designated red edge
 set. It represents $Q$ when it embeds as a subgraph of $G$ taking its
 red set exactly to $Q$. Additional edges of $G$ are allowed. The
 enumeration below gives a finite family covering every heavy clique.
-From now on we consider only embeddings representing heavy cliques.
+Throughout the rest of the proof, “model” means a member of this
+enumerated family up to isomorphism. We use only embeddings that
+represent heavy cliques.
 
 A model is **exceptional** in the following three cases, using losses
 in the model itself.
@@ -455,8 +460,20 @@ Exceptional 5, overlap nodes 121824915, loss vectors 46, profiles 17, maximum 11
 All checks passed.
 ```
 
+A second run used Clang 17.0.6 with the same flags and
+`-fsanitize=undefined -fsanitize-trap=undefined`. Both programs
+exited successfully. The record stream and final output agreed byte
+for byte with GCC. The SHA-256 of that stream was
+`7b08cccf2db68fb14bbc5dd5da9fa9a162a1d30c2025d06193a67977df7c8f5d`.
+As a separate negative control on the profile computation, running
+just the allowance recursion for the exceptional representatives
+with a cap of $1/10$ in place of $1/8$ produced a failed check.
+
 The proof depends on these computations. OpenAI Codex developed and
-ran the programs. Other Codex agents checked the first program's
-enumeration logic, the list criterion and the deduction from the
-overlap and profile conditions. This is a research result without
-a Lean verification or a claim of priority.
+ran the programs. Other Codex agents checked the enumeration, the list
+criterion, the overlap and profile checker and the deduction from the
+finite conditions. A fresh Codex reviewer read the proof and both
+programs together. The reviewers flagged two clarifications, now made
+above, about the scope of the model family and changes to a path label.
+The reviews were static. This is a research result without a Lean
+verification or a claim of priority.
