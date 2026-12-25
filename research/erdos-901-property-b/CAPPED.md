@@ -209,11 +209,11 @@ For each $F$ satisfying (4),
 Here $`U\ge k/8`$ and $`k\le n`$. Since $`(k/n)^4\le a^2(k/n)^2`$, the terminal degree cap therefore gives, pointwise in the ordinary sample,
 
 ```math
- \sum_{F\text{ satisfying (4)}}(k(F)/n)^4\mu(F)
+ \sum_{\substack{F\text{ satisfying (4)}\\an/2\lt k(F)\le an}}(k(F)/n)^4\mu(F)
  \le\frac{306 a^2 d}{n}\Gamma(A).
 ```
 
-The sum is over edges for which $k(F)$ was defined. We may keep all restrictions depending only on the history and outside ranks in the redraw argument, since the unused ranks have their ordinary laws. Summing (3) over $F$, paying the factor two and averaging over histories bounds the remaining contribution at this cut and scale by
+The sum is restricted to the current scale. Membership in this scale is determined by the outside ranks for each $F$. We may keep all restrictions depending only on the history and outside ranks in the redraw argument, since the unused ranks have their ordinary laws. Summing (3) over $F$, paying the factor two and averaging over histories bounds the remaining contribution at this cut and scale by
 
 ```math
  612 e^9 m p^n\,\frac{a^2 d}{n}\,\mathbb E[S\Gamma(A)] .           \tag{5}
