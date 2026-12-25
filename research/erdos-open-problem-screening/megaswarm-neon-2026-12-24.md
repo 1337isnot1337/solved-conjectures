@@ -20,7 +20,7 @@ This note preserves every verified prior-art discovery, structural barrier analy
 
 | Problem | Open Status | Exact Barrier Encountered | Detailed Record |
 | --- | --- | --- | --- |
-| [811](https://www.erdosproblems.com/811) | Specific historical targets settled externally; full classification of $\mathcal{P}$ remains open | Non-monotonicity under leaf/edge edits, $\mathbb{F}_2^d$ and $\mathbb{F}_3^k$ finite-geometry holes, breakdown at degeneracy 2, graphon/flag-algebra integrality sensitivity ($C_6$ vs $W_{\mathrm{cut}}$, $2K_3$), failure of lexicographic-power characterization, and unsolved boundary frontier at $`e \in \{6,7,8\}`$ | [erdos-811-barriers-2026-12-24.md](erdos-811-barriers-2026-12-24.md) |
+| [811](https://www.erdosproblems.com/811) | Specific historical targets settled externally; full classification of $\mathcal{P}$ remains open | Non-monotonicity under leaf/edge edits, $`\mathbb{F}_2^d`$ and $`\mathbb{F}_3^k`$ finite-geometry holes, breakdown at degeneracy 2, graphon/flag-algebra integrality sensitivity ($`C_6`$ vs $`W_{\mathrm{cut}}`$, $`2K_3`$), failure of lexicographic-power characterization, and unsolved boundary frontier at $`e \in \{6,7,8\}`$ | [erdos-811-barriers-2026-12-24.md](erdos-811-barriers-2026-12-24.md) |
 | [430](https://www.erdosproblems.com/430) | Verified open (= Erdős #385 part 1) | Checked all 100 bad $n \le 300{,}000$; five independent dead ends reduce any unconditional proof to overcoming the Selberg parity barrier ($s \le 2$), Siegel zero obstruction, Type II collapse below $H = n^{1/2}$, and the RH $H = n^{1/2}$ contour wall | [erdos-430-barriers-2026-12-24.md](erdos-430-barriers-2026-12-24.md) |
 
 ## 3. Interrupted Active Lanes (Stopped Mid-Flight on Quota Reset)
