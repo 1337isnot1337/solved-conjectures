@@ -1170,7 +1170,8 @@ its ten-module, 154-theorem gate at `2006a76a`.
 [Product-domain receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-border-main-2006a76a.json) ·
 [Statement and proof](../results/hadamard-2396/BORDER.md#lean-verification).
 
-The complete closure can be reproduced from the repository root with:
+The complete closure can be reproduced from the repository root.
+[`verify_hadamard_border_symmetry_candidate.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/scripts/verify_hadamard_border_symmetry_candidate.py) was removed on 15 December 2026. Run this command in a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840):
 
 ```bash
 python3 scripts/verify_hadamard_border_symmetry_candidate.py transfer
@@ -1244,7 +1245,8 @@ theorems at `14ab84e7`. Deriving the compression shapes, checking the literal
 finite certificate, and final Hadamard assembly remain under issue 17.
 
 Reproduce the four exact closures from the repository root after installing
-the pinned Lean environment:
+the pinned Lean environment. These four scripts were removed on 15 December 2026.
+Use a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840) to run them:
 
 ```sh
 python3 scripts/verify_erdos_gyarfas_sharp_candidate.py main

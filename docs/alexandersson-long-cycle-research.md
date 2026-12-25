@@ -68,7 +68,7 @@ Thus one must quantitatively bound the lag term against the derivative term wher
 
 ## Diagnostics and remaining gap
 
-long_cycle_probe.py builds exact integer rows from the recurrence and gamma coefficients. Selected first multi-cycle rows were tested with exact Sturm root counts; no failure appeared in the completed sampled checks. long_cycle_interlace.py uses floating-point roots only to screen for candidate failures and invokes exact root counts on proposed linear combinations before treating one as an obstruction. No counterexample has been certified.
+[`long_cycle_probe.py`](long_cycle_probe.py) builds exact integer rows from the recurrence and gamma coefficients. Selected first multi-cycle rows were tested with exact Sturm root counts; no failure appeared in the completed sampled checks. The original of that script was never committed. The present one was rewritten from the recurrence above on 24 December 2026 and checks its rows against direct enumeration for k=3,4,5 up to n=7. [`long_cycle_interlace.py`](long_cycle_interlace.py) imports it, uses floating-point roots only to screen for candidate failures, and invokes exact root counts on proposed linear combinations before treating one as an obstruction. A run on 24 December 2026 covered k from 3 to 35 and k<=n<3k+5 with no failure. No counterexample has been certified.
 
 These computations are reconnaissance, not a claimed result and not a proof for all n or k. The original conjecture remains unresolved in this work. Promising next steps require a full quantitative lag inequality, a genuinely compatible refinement, or a structural real-rootedness representation. An ordinary product-interlacing assertion is insufficient for the reason above.
 
