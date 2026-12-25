@@ -3819,8 +3819,10 @@ appends their imports, required declarations and replay entries, CI checks
 the complete registration graph first. It builds the new modules and their
 local dependencies from source, audits every declaration in that closure,
 checks the new required names and runs the stock kernel checker. This
-does not certify the combined package. After merge the push runs the full
-build, axiom audit and kernel replay on the combined roots.
+does not certify the combined package. After merge the push repeats the same
+scoped check. The nightly run does the full build, axiom audit and kernel
+replay on the combined roots, so a conflict between two additions that each
+passed alone can stay on `main` until that run.
 
 Edits to existing accepted proofs, pinned configuration changes, unrecognized
 proof edits, missing diffs, manual runs and nightly runs use the full gate.
