@@ -31,7 +31,7 @@ Indeed we will only test the obstruction on these columns. Finite minimax then g
 ```math
 C(k)+\epsilon B_W(k)-\epsilon^2\sum_i W(i)W(i+k).
 ```
-The inactive integer knots have strict slack. For unit step profiles the overlap interpolates the integer knots affinely, so the full real peak decreases. By the continuous characterization, this excludes finite attainment at the word. [Erdős, `18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [Haugland](https://doi.org/10.1006/jnth.1996.0064) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704)
+The inactive integer knots have strict slack. For unit step profiles the overlap interpolates the integer knots affinely, so the full real peak decreases. By the continuous characterization, this excludes finite attainment at the word. [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [Haugland](https://doi.org/10.1006/jnth.1996.0064) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704)
 
 ## Orienting the contacts
 
