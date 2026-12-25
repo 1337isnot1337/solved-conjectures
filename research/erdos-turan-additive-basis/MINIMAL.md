@@ -67,7 +67,7 @@ Indeed in $`[Y,2Y]`$ these exclusions cost $`O_T(Y^{5/6}\sqrt{\log Y})`$ candida
 
 ```math
  \sum_{j\le i}(l_j+e_j)\le(\log m_i)^{1/3},\qquad
- \sum_{j<i} r_S(m_j)\le(\log m_i)^{1/3}.
+ \sum_{j\lt i} r_S(m_j)\le(\log m_i)^{1/3}.
 ```
 
 The unordered pairs from $`S`$ of sum $`m`$ have distinct endpoints, all above $`T`$. Give the two endpoints of each pair forbidden partner types as described in Section 3. Freeze every remaining unassigned $`S`$-element through $`m`$ with ordinary type. Include the extras
