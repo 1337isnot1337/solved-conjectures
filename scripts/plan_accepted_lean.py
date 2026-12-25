@@ -26,7 +26,7 @@ ROOT_PATHS = {f"lean/{name}.lean" for name in ROOTS}
 GATE_INPUTS = {
     ".github/workflows/lean.yml", "scripts/verify_lean.sh",
     "scripts/replay_lean.py", "scripts/plan_accepted_lean.py",
-    "scripts/plan_lean_candidates.py", "scripts/verify_lean_candidate.py",
+    "scripts/verify_lean_candidate.py",
     "scripts/test_plan_accepted_lean.py", "scripts/test_replay_lean.py",
     "lean/lean-toolchain", "lean/lakefile.toml", "lean/lake-manifest.json",
 }
@@ -443,13 +443,12 @@ def main(argv=None):
         files, reason = changed_files(args.repo.resolve(), args.event_name, args.event_path,
                                      os.environ.get("GITHUB_SHA"))
     decision = select(args.repo, files, args.event_name, reason)
-    # Keep the existing workflow/output API while retaining the explicit name.
     decision["run"] = decision["run_full"]
     print(json.dumps(decision, indent=2, sort_keys=True))
     if output := os.environ.get("GITHUB_OUTPUT"):
         with open(output, "a", encoding="utf-8") as stream:
             value = str(decision["run"]).lower()
-            stream.write("run=" + value + "\nrun_full=" + value + "\n")
+            stream.write("run=" + value + "\n")
     return 0
 
 

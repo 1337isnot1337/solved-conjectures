@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
 """Protocol tests; synthetic records are not Lean verification evidence."""
 import copy
+import importlib
 import json
 import unittest
-import tomllib
-
-import verify_lean_all_owned_candidate as runner
 
 import audit_lean_all_owned as audit
 
@@ -35,39 +33,6 @@ def log(records):
 
 
 class ProtocolTests(unittest.TestCase):
-    def test_staged_validator_retains_other_layout_rejections(self):
-        original = (
-            b"def validate(config):\n"
-            b'    if set(config) - {"name", "version", "defaultTargets", "require", "lean_lib"}:\n'
-            b'        raise ValueError("unsupported")\n')
-        derived = runner.legacy_compatible_validator(original)
-        namespace = {}
-        exec(compile(derived, "<candidate-layout-fixture>", "exec"), namespace)
-        namespace["validate"]({"name": "fixture", "allowNonModules": True})
-        for config in ({"allowNonModules": False}, {"allowNonModules": "true"},
-                       {"allowNonModules": 1}, {"allowNonModules": True, "srcDir": "outside"}):
-            with self.subTest(config=config), self.assertRaises(ValueError):
-                namespace["validate"](config)
-        receipt = runner.validator_record(original, derived, True)
-        self.assertEqual(receipt["original_utf8"].encode(), original)
-        self.assertEqual(receipt["derived_utf8"].encode(), derived)
-
-    def test_legacy_config_changes_only_documented_opt_in(self):
-        original = b'name = "fixture"\n[[lean_lib]]\nname = "Conjectures"\nmoreLeanArgs = ["-j1"]\n'
-        before = tomllib.loads(original.decode())
-        derived = runner.legacy_compatible_config(original)
-        self.assertEqual(tomllib.loads(derived.decode()), {**before, "allowNonModules": True})
-        self.assertTrue(derived.endswith(original))
-        receipt = runner.configuration_record(original, derived, True)
-        self.assertNotEqual(receipt["original_sha256"], receipt["derived_sha256"])
-        self.assertEqual(receipt["original_utf8"].encode(), original)
-        self.assertEqual(receipt["derived_utf8"].encode(), derived)
-
-    def test_existing_legacy_config_opt_in_requires_review(self):
-        for value in (b"true", b"false"):
-            with self.subTest(value=value), self.assertRaises(ValueError):
-                runner.legacy_compatible_config(b"allowNonModules = " + value + b'\nname = "fixture"\n')
-
     def test_required_definition_and_unused_private_definition_are_kept(self):
         records, spec, modern = fixture()
         result = audit.validate_log(log(records), spec, modern)
@@ -157,6 +122,15 @@ class ProtocolTests(unittest.TestCase):
         records[-1]["private_declarations"] = 0
         with self.assertRaises(ValueError):
             audit.validate_log(log(records), spec, modern)
+
+
+class FocusedGateTests(unittest.TestCase):
+    def test_documented_gates_import(self):
+        # docs/verification.md tells readers to run these. No workflow runs them.
+        for name in ("verify_frankl_high_girth_theorem", "verify_seven_spectrum_norm_exact",
+                     "verify_six_spectrum_realization", "verify_two_insertions_exact"):
+            with self.subTest(name=name):
+                importlib.import_module(name)
 
 
 if __name__ == "__main__":

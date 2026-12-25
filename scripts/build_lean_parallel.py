@@ -33,8 +33,7 @@ CONFIG = ("lean/lean-toolchain", "lean/lakefile.toml", "lean/lake-manifest.json"
 SCRIPT_INPUTS = (
     "scripts/replay_lean.py", "scripts/plan_accepted_lean.py",
     "scripts/build_lean_parallel.py", "scripts/replay_lean_parallel.py",
-    "scripts/test_lean_parallel.py", "scripts/verify_lean_parallel_candidate.py",
-    "scripts/verify_lean.sh",
+    "scripts/test_lean_parallel.py", "scripts/verify_lean.sh",
 )
 MAX_WORKERS = 4
 LEAN_COMMIT = "eb6cafb7290e8bd5f2937522d8d804f58f02bafc"
