@@ -128,7 +128,7 @@ class ProtocolTests(unittest.TestCase):
 
 class FocusedGateTests(unittest.TestCase):
     def test_documented_gates_import(self):
-        # docs/verification.md tells readers to run these. No workflow runs them.
+        # Focused gates that a reader runs by hand. No workflow runs them.
         for name in ("verify_frankl_high_girth_theorem", "verify_seven_spectrum_norm_exact",
                      "verify_six_spectrum_realization", "verify_two_insertions_exact"):
             with self.subTest(name=name):

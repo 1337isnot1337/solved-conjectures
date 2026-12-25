@@ -20,7 +20,7 @@ class DeltaTests(unittest.TestCase):
         self.write("lean/Solitaire.lean", "")
         self.write("lean/Conjectures/Base.lean", "import Mathlib.Data.Nat.Basic\n")
         self.write(d.IMPORTS, "import Conjectures.Base\n")
-        self.write(d.AUDIT, "let required := #[`Base.x]\n  for name in required do\n")
+        self.write(d.AUDIT, "open Lean in\nrun_cmd do\n  let required := #[`Base.x]\n  for name in required do\n")
         self.write(d.VERIFY, "#!/bin/bash\nmodules=(\n  Conjectures.Base\n)\n# Build proof modules\n")
         self.git("add", ".")
         self.git("-c", "user.name=test", "-c", "user.email=test@example.org", "commit", "-qm", "base")
@@ -136,6 +136,17 @@ class DeltaTests(unittest.TestCase):
                     patch.object(d.plan, "check_layout"), patch.object(d.sys, "argv", ["lean_delta.py"]):
                 d.main()
             self.assertEqual(output.read_text(), "mode=delta\n")
+
+    def test_control_with_unrelated_files_still_runs_the_smoke_check(self):
+        for control in ("scripts/lean_delta.py", "scripts/audit_lean_all_owned.py"):
+            for other in ("scripts/test_lean_all_owned.py", "docs/some-sources.json"):
+                self.files = [control, other]
+                with self.subTest(control=control, other=other):
+                    self.assertEqual(self.select()[0], "smoke")
+            for proof in (d.VERIFY, "lean/Conjectures/Base.lean", "lean/lakefile.toml"):
+                self.files = [control, proof]
+                with self.subTest(control=control, proof=proof):
+                    self.assertEqual(self.select()[0], "full")
 
     def test_workflow_only_does_not_override_proof_change(self):
         self.files = [".github/workflows/lean.yml"]

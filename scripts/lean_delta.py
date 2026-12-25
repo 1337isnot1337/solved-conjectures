@@ -45,7 +45,9 @@ def select(repo, base, files, event):
         return "full", None
     inputs = {f for f in files if not f.endswith(".md") or
               f.startswith(("lean/", "scripts/", ".github/"))}
-    if inputs and inputs <= CONTROLS:
+    # The planner skips Lean for files it doesn't know, so a changed control needs its own check.
+    others = sorted(inputs - CONTROLS)
+    if inputs & CONTROLS and not (others and plan.select(repo, others, event)["run_full"]):
         return "smoke", SMOKE
     shared = {IMPORTS, AUDIT, VERIFY}
     if not shared <= inputs:
