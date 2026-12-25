@@ -3,14 +3,16 @@
 **Erdős #217, issue #1188. Partial obstruction.** Two isolated distance bands are not contradictory by the earlier histogram and per-block isosceles budgets alone. In actual planar geometry they force a thin strip of many points inside the larger block.
 
 Let $A$ and $B$ have sizes $a\le b$ and partition a crescent. Suppose no cross distance occurs within either block. Write $q$ for the largest integer with $q(q+1)/2\le ab$. Let the two blocks lie in disks of radii $r_A,r_B$ about centers a distance $D>0$ apart, put $R=r_A+r_B$, and let $u$ be the direction from the first center to the second. Then $B$ has a strip perpendicular to $u$ of width $4r_B R/D$ containing at least
+
 ~~~math
 1+\frac{(q-a)_+((q-a)_++1)}{2b}
 ~~~
-of its points. Likewise $A$ has a strip of width $4r_A R/D$ containing at least $1+(q-b)_+((q-b)_++1)/(2a)$ of its points. Width here is the span in the $u$ direction; each strip's long direction is perpendicular to the line of centers. The no-overlap hypothesis follows, for example, if $D>R+2\max(r_A,r_B)$.
+of its points. Likewise $A$ has a strip of width $4r_A R/D$ containing at least $`1+(q-b)_+((q-b)_++1)/(2a)`$ of its points. Width here is the span in the $u$ direction; each strip's long direction is perpendicular to the line of centers. The no-overlap hypothesis follows, for example, if $D>R+2\max(r_A,r_B)$.
 
 ## Rank budget with a geometric localization
 
 Let $S$ be the set of multiplicities of cross distances. It consists of distinct positive integers with sum $ab$. For a rank $j\in S$ the degree sum on the $A$ side is $j$. The number of isosceles apex triples there is at least $(j-a)_+$, since every positive degree $d$ contributes $\binom{d}{2}\ge d-1$. Summing across $S$ gives at least
+
 ~~~math
 \sum_{j\in S}(j-a)_+\ge \sum_{j=1}^q(j-a)_+
 =\frac{(q-a)_+((q-a)_++1)}2.
@@ -18,12 +20,14 @@ Let $S$ be the set of multiplicities of cross distances. It consists of distinct
 To see the inequality, write each cost as $j$ times $(j-a)_+/j$, a nondecreasing function of rank. The total rank mass selected above $q$ is at least the mass missing below or at $q$, because the total selected mass is $ab\ge q(q+1)/2$. The cost of that mass above $q$ therefore covers the missing cost. The same argument applies with $a$ replaced by $b$ when the apex is in $B$.
 
 For a base $y,z\in B$ with an apex $x\in A$, the chord $y-z$ is perpendicular to $x-(y+z)/2$. But $x-(y+z)/2=-Du+v$ with $|v|\le R$. It follows that
+
 ~~~math
 |(y-z)\cdot u|\le (R/D)|y-z|\le 2r_B R/D.
 ~~~
 The base has at most two apices since its perpendicular bisector is a line. Thus the number of unordered close-projection pairs in $B$ is at least half the apex count derived above. Average the number of close-projection neighbors over points of $B$; some point has degree at least twice the pair count divided by $b$. The strip centered at that point's projection, with half-width $2r_B R/D$, proves the claim.
 
 As a consequence, suppose sizes tend to infinity with $a/n\to\alpha>0$, $b/n\to\beta=1-\alpha$, and $R/D\to0$. Normalize the longitudinal coordinates in $B$ by subtracting its center's projection and dividing by $r_B$ (which is positive once $b>1$). Some strip of normalized width tending to zero contains a fraction of $B$ with lower limit at least
+
 ~~~math
 \frac{(\sqrt{2\alpha\beta}-\alpha)^2}{2\beta^2}.
 ~~~
