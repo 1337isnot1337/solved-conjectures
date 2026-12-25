@@ -1,7 +1,5 @@
 """Anneal over 'rules': base B (fixed runners, shift 0) + free candidate runners (present/absent + shift)."""
-import numpy as np, math, random, sys, json, time
-from fractions import Fraction as F
-from core import covers_exact, uncovered_float
+import numpy as np, math, random
 
 def arcs_union(v, s, delta):
     """merged disjoint union of arcs within [0,1] as arrays (L,R)."""

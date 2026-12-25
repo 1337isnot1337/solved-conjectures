@@ -2,7 +2,7 @@
 R = canonical events (1 or 2 triples) with support disjoint from V(M).  (ii) Lemma C conclusion on random families:
 choose constant a with (W); check Z_{S \\ S_U} <= a^{|U|} Z_S for random S, U.  Exact integer counting over all
 15400 perfect matchings."""
-import random, itertools
+import random
 from fractions import Fraction as Fr
 V=list(range(12))
 def pms(vs):

@@ -9,6 +9,8 @@ the accepted roots or mark the full span-four theorem complete.
 
 ## Candidate commands
 
+[`verify_frankl_span_four_candidate.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/scripts/verify_frankl_span_four_candidate.py) was removed on 15 December 2026. Run these commands in a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840):
+
 ```sh
 python3 scripts/verify_frankl_span_four_candidate.py assembly --plan
 python3 scripts/verify_frankl_span_four_candidate.py assembly --preflight

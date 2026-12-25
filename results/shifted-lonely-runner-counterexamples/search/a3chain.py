@@ -1,7 +1,7 @@
 """Pad-first chain with speed-change heat-bath. usage: a3chain.py n0 nmax tries_per_n
 start for n: best certificate of n-1 (own scert/achain files or certificates.json) + new runner (smallest unused speed) at shift 0.
 each try: a3s warm from current best state (4x grid, margin/T0 cycling, ps, Vmax=VM*n), SLP, keep best; E>0 -> certify, save, next n."""
-import sys, os, subprocess, time, json, glob, random
+import sys, os, subprocess, time, json, glob
 from hyb import slp, certify, log
 from fractions import Fraction as F
 HERE = '/home/claude/slr_ideas'

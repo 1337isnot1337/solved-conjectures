@@ -9,7 +9,7 @@ in which every m cyclically consecutive edges are pairwise disjoint.
    (consecutive slots, bijection, edges z_{k-1}z_k) and A6 are checked by review/lemma_check.py.
 3. Exhaustive search for perfect sequencings of K_7 - P_3 and K_7 - 2K_2 (data for Part B).
 """
-import sys, time, itertools
+import sys, time
 sys.setrecursionlimit(10000)
 
 def Kminus(n, F):

@@ -1,6 +1,4 @@
 from collections import deque
-import itertools
-import math
 
 P = [(0,1),(0,2,3),tuple([0]+list(range(4,15))),(8,15),tuple([0]+list(range(16,31)))]
 E = [(a,b) for p in P for a,b in zip(p,p[1:])]

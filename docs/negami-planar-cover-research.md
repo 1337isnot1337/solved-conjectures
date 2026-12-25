@@ -67,7 +67,7 @@ The four octahedral neighbors of a1 are exactly a0,a2,b1,b2, all distinct. Set x
 
 At b1, its known neighbors are a0,x,b2. Its opposite label cannot be any of those three, cannot be itself, and cannot be -x (whose opposite is x). It must therefore be a2. Its fourth neighbor b0 is then -x. By the same argument at b2, its opposite is a0 and its fourth neighbor b3 is -x. Hence b0=b3, contradicting distinct labels within one cell.
 
-The label contradiction itself is exact and independent of fold number. Exhaustive enumeration of the six labels confirms that the interior-neighbor constraints admit patterns of lengths3,4,5, but no pattern of length6 or more (through the maximum eleven distinct-port alternating edges). This finite check is a sanity test of a general structural lemma, not a search for a finite-fold counterexample.
+The label contradiction itself is exact and independent of fold number. [Exhaustive enumeration](negami_bundle_probe.py) of the six labels confirms that the interior-neighbor constraints admit patterns of lengths3,4,5, but no pattern of length6 or more (through the maximum eleven distinct-port alternating edges). This finite check is a sanity test of a general structural lemma, not a search for a finite-fold counterexample.
 
 Collapsing maximal bundles therefore gives a no-digon planar multigraph whose edge weights are at most five and whose vertex weighted degrees are 24-2t_v. The all-wheel source improves the bound to three on wheel-wheel bundles; a global proof would still need degree/face restrictions for cells with rim defects.
 

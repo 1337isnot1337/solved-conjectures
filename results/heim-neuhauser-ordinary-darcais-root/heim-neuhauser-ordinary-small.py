@@ -52,10 +52,6 @@ def root_poly(B,n):
     return diff(ppow(B[n],n+1),ppow(B[n+1],n),(n+1)**n,factorial(n))
 
 
-def turan_poly(B,n):
-    return diff(mul(B[n],B[n]),mul(B[n-1],B[n+1]),n+1,n)
-
-
 def certify(c, endpoint_included):
     assert c[-1] > 0
     assert c[0] > 0 or (not endpoint_included and c[0] == 0)

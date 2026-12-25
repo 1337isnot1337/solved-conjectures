@@ -1,7 +1,7 @@
 """Certificate builder for a one-parameter family W u {x}, x = 0 mod k, with k = |W|+1 colours."""
-import sys, json, math, time
+import sys, time
 import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from loops import proper_word, periodic_proper, find_two_loops
+from loops import proper_word, periodic_proper
 from pysat.solvers import Cadical153
 
 def find_loop(W, k, r, u, l, budget=200000):

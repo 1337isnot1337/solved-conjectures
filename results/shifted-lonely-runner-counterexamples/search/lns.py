@@ -1,8 +1,7 @@
 """Exact large-neighbourhood finisher on the lattice (speeds 1..n, threshold P/Q, shifts m_q/Q).
 Free a few runners, keep the rest, and ask SAT for shifts of the free runners that cover everything the others leave open."""
-import sys, time, random, json, os, subprocess
+import sys, time, random, json, os
 import numpy as np
-from math import gcd
 from fractions import Fraction as F
 from pysat.solvers import Solver
 from pysat.card import CardEnc, EncType

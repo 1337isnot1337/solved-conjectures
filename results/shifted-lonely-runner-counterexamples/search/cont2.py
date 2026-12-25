@@ -1,5 +1,5 @@
 """Continuation from a certified state: re-anneal (anneal3f, fine grid) at a larger margin from the state, SLP, report E; certify if E > Emin."""
-import sys, subprocess, json, os
+import sys, subprocess, json
 sys.path.insert(0, '/home/claude/probes'); sys.path.insert(0, '/home/claude/slr4')
 from slr3 import slp
 from focus import certify

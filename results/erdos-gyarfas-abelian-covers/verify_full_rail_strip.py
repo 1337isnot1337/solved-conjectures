@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Replay exact counted two-track witnesses in arbitrary full rail strips."""
-from itertools import combinations, permutations
 from math import comb, gcd
 from random import Random
 

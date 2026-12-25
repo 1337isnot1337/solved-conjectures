@@ -87,6 +87,8 @@ The separate `Lean six-support reduction diagnostic` workflow exposes the
 original kernel exception for the unchanged p257 literal tape goal. Its
 outputs are diagnostic only. It does not supply an acceptance receipt.
 
+[`verify_loneliness_interval_counting.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/scripts/verify_loneliness_interval_counting.py) was removed on 15 December 2026. Run these commands in a checkout of commit [`7ab4f7d87840`](https://github.com/1337isnot1337/solved-conjectures/tree/7ab4f7d87840).
+
 Inspect or execute an exact closure:
 
 ```sh

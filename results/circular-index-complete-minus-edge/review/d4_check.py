@@ -1,5 +1,5 @@
 # Independent check of the statements of PROOF.md on all acyclic proper 5-edge-colourings of K_5 - uv (h = 3).
-import itertools, sys
+import itertools
 from collections import Counter
 
 def graph(n):

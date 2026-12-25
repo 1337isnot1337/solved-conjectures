@@ -136,13 +136,6 @@ def mul(x, y):
     return tuple(x[j] for j in y)
 
 
-def inv(x):
-    y = [0] * len(x)
-    for a, b in enumerate(x):
-        y[b] = a
-    return tuple(y)
-
-
 def even(x):
     return sum(a > b for i, a in enumerate(x) for b in x[i+1:]) % 2 == 0
 

@@ -5,7 +5,7 @@ Delta = 2rg, chi'_c = p/q = Delta + r/q (lower bound |E|/alpha' with alpha' = qg
 Requires gcd(q, r) = 1 (then gcd(q, p) = 1).
 Usage: python3 cycsat.py q r g [timeout_s] [S=comma-list to force lengths] [nosym]
 """
-import sys, time, itertools
+import sys, time
 from math import gcd
 from pysat.formula import CNF, IDPool
 from pysat.card import CardEnc, EncType
