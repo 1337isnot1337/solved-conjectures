@@ -19,7 +19,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MODEL = "docs/seven-spectrum-norm-exact-sources.json"
 OWN_INPUTS = (
     "scripts/verify_seven_spectrum_norm_exact.py",
-    ".github/workflows/lean-seven-spectrum-norm-exact.yml",
     MODEL,
 )
 FACETS = (".olean", ".olean.private", ".olean.server", ".ir", ".ir.sig")
