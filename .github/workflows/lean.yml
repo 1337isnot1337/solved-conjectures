@@ -134,3 +134,31 @@ jobs:
       - name: Audit all project axioms and require every group replay
         if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         run: scripts/verify_lean.sh --finalize 8
+  report:
+    # Only the nightly run checks the combined package, and nobody waits for it.
+    name: Open an issue when the nightly run fails
+    needs: [plan, prebuild, lean]
+    if: ${{ !cancelled() && github.event_name == 'schedule' && needs.lean.result != 'success' && github.repository == '1337isnot1337/solved-conjectures' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open the issue, or comment if it is already open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TITLE: Nightly Lean verification of main is failing
+        run: |
+          set -euo pipefail
+          body="The nightly run at $GITHUB_SHA did not pass: $RUN_URL
+
+          It is the only run that builds, audits and replays all accepted proofs together. Proofs added since the last nightly run that passed have only been checked on their own. Close this issue after a nightly run passes."
+          number=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title \
+            --jq '[.[] | select(.title == env.TITLE)][0].number // empty')
+          if [[ -n "$number" ]]; then
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$TITLE" --body "$body"
+          fi
