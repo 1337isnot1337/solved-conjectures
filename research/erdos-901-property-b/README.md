@@ -17,13 +17,15 @@ suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
 
 ## A logarithmic gain in the lower bound
 
-The [random-order argument with pivotal vertices](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/LOG-GAIN.md) gives the following candidate bound for all sufficiently large $n$.
+The [argument with two rank thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/STRONGER.md) gives the following **research candidate** for each fixed $`0\lt\delta\lt1/4`$ and all sufficiently large $n$.
 
 ```math
- m(n)>2^n\frac{\sqrt n}{(\log n)^{19/40}}.
+ m(n)>2^n\frac{\sqrt n}{(\log n)^{1/4+\delta}} .
 ```
 
-The proof compares two ways of exposing an edge and its neighbors after an initial round of adaptive queries. This would improve the power of the logarithm in the general lower bound. It leaves the order asked for in Erdős 901 open.
+The [first version](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/LOG-GAIN.md) proves the exponent $`19/40`$. Both arguments use a random ordering and count pivotal vertices in links. The stronger estimate stops the exposure separately for each possible failing edge and charges a long exposure to a pair of intersecting edges. The asymptotic order in Erdős 901 remains open.
+
+[Exact finite checks on the Fano plane](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_log_gain.py) test the differentiation identities and the first version's conditioning calculation. They do not verify the asymptotic estimates.
 
 ## A necessary intersection condition
 
