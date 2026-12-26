@@ -15,7 +15,7 @@ Caleshu's [angular singleton argument](https://github.com/Caleshu/math-conjectur
 
 See also Caleshu's [singleton local limit](https://github.com/Caleshu/math-conjectures/blob/72d7d59d546bd1a7238e563f8fdd4f74b6ffd17c/ResearchNotes/BressoudGoulden/SingletonLocalLimit.md) and Cinna Davis's [eventual theorem](eventual.md) for unrestricted multiplicities. Caleshu's [shorter unrestricted reduction](https://github.com/Caleshu/math-conjectures/blob/72d7d59d546bd1a7238e563f8fdd4f74b6ffd17c/ResearchNotes/SwarmCheckpoints/2026-12-13/BressoudGoulden/ShortReduction.md) gives a larger explicit cutoff for all profiles. The present estimate is specific to singletons. These comparisons build on the [bounded source search](two-exceptions.md#scope-and-prior-work) for the same issue.
 
-This is a written proof without Lean verification. The [optional arithmetic audit](check_all_singletons.py) checks the numerical inequalities with rational bounds. It also compares the conditional-sign representation and the variance with direct enumeration for all 1098 labelled tournaments of orders two through five. Run it with Python 3.10 or later.
+This is a written proof without Lean verification. The [optional arithmetic audit](check_all_singletons.py) checks the numerical inequalities with rational bounds. It also compares the conditional-sign representation and the variance with direct enumeration for all 1098 labelled tournaments of orders two through five. Run `python3 -I -B check_all_singletons.py` with Python 3.10 or later. Clear1nsight developed the proof and checker with OpenAI Codex. A separate Codex review checked the bounds and constants. Human review is pending.
 
 ## Target integral
 

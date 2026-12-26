@@ -1,8 +1,10 @@
 # Bressoud–Goulden’s conjecture
 
-## Two exceptional vertices, 26 December 2026
+## Singleton letters, 26 December 2026
 
-The [two-vertex theorem](two-exceptions.md) proves symmetric unimodality for [issue 1263](https://github.com/1337isnot1337/solved-conjectures/issues/1263) when each letter occurs once and each strongly connected component becomes transitive on deleting at most two vertices. The exceptional vertices can have arbitrary wins and losses. The written proof uses an [integer certificate](check_two_exceptions.cpp) through order 199 and analytic estimates from order 200. Arbitrary singleton tournaments remain open here.
+The [all-orientation bound](all-singletons.md) proves symmetric unimodality for every tournament on $`n\ge10^{100}`$ singleton letters. With an additional factor $`(1+q)^h`$, it suffices that $`n+2h\ge10^{100}`$. This lowers [Caleshu's explicit threshold](all-singletons.md#prior-bounds-and-contribution) from $`10^{900}`$. The proof uses independent random signs and a variance estimate. Its [arithmetic checks](check_all_singletons.py) also compare the signed representation with direct enumeration through order five.
+
+The [two-vertex theorem](two-exceptions.md) proves symmetric unimodality for [issue 1263](https://github.com/1337isnot1337/solved-conjectures/issues/1263) when each letter occurs once and each strongly connected component becomes transitive on deleting at most two vertices. The exceptional vertices can have arbitrary wins and losses. The written proof uses an [integer certificate](check_two_exceptions.cpp) through order 199 and analytic estimates from order 200. The unrestricted singleton case below the explicit threshold remains open.
 
 ## Major-index progress, 12 December 2026
 
