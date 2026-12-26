@@ -4,6 +4,106 @@
 
 A new Lean module proves the [subcompleteness threshold and the slower-growth example](results/burr-erdos-perturbed-sequences/FORMALIZATION.md).
 
+## 27 December 2026 — Lean proof of the line bound for finite linear spaces
+
+A new Lean module proves the [line bound and equality classification](results/erdos-fowler-sos-wilson-lines/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the connected residual graph theorem
+
+A new Lean module proves the [minimum order, uniqueness and cutoff bounds for connected residual graphs](results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md).
+
+## 26 December 2026 — Weighted bipartization for ordered crowns
+
+Prove2Me verified [@Nickrobbins95’s proof](https://prove2.me/submissions/d715108a-1ed7-4287-a3c8-4cfa0c0a5f7c) for every ordered crown with nonnegative vertex weights. The [archive](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns) includes both supporting proofs. The full triangle-free conjecture remains open.
+
+## 27 December 2026 — Lean proof of the symmetric root count results
+
+A new Lean module proves the [results on Erdős’s symmetric root count question](results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the angle distribution results
+
+A new Lean module proves the [limiting orders for small and nearly straight angles](results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the singular radii results
+
+A new Lean module proves the [results on the Erdős–Rényi singular radii question](results/erdos-renyi-singular-radii/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the induced tree result
+
+A new Lean module proves the [induced tree estimates at fixed excess](results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the rearranged dot product results
+
+A new Lean module proves the [full-ray constructions for rearranged dot products](results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
+
+## 26 December 2026 — Repository layout
+
+The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.
+
+## 26 December 2026 — Full independent sets from finite colorings of radius-three balls
+
+The pentagon relation fails after adding uncountably many Cohen reals. A radius-three coloring argument gives the positive relation for every longer odd cycle in ZFC. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md).
+
+## 26 December 2026 — Prescribed Tihany splits in claw-free graphs
+
+The claw-free case of Erdős 628 admits every prescribed split. The proof includes the companion result for cliques of each size and uses the earlier Schläfli rounding theorem. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/CLAW-REVIEW.md).
+
+## 26 December 2026 — How many edges can one line cross?
+
+Three cuts give two crossing inequalities at every edge count. Companion estimates cover the conjecture through $`k=404`$ and the sharp sparse range $`n\ge23k`$. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md).
+
+## 26 December 2026 — How many translates touch each tile?
+
+[OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/TRANSLATES.md) prove the Erdős–Rogers lower bound at every tile of a translative tiling through dimension five and for zonotopes in all dimensions. The same argument gives Dolbilin’s upper bound on facet-dimensional neighbors in this range. The new Lean goal covers the first assertion through dimension five. [Scope and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/REVIEW.md)
+
+## 26 December 2026 — The sharp finite coloring number at the successor of aleph omega
+
+Erdős and Hajnal’s upper bound is attained at the successor of aleph omega. The construction uses the stationary families of Magidor and Shelah, with earlier transversal work of Shelah and finite graph constructions of Erdős and Hajnal. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md).
+
+## 26 December 2026 — How often do the longest head runs tie?
+
+The longest-run multiplicity test covers arbitrary deterministic observation thresholds. It extends the monotone case in Kiwi S0804. The proof keeps ties at the current endpoint and gives examples where changing the observation dates changes the leading constant. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/REVIEW.md).
+
+## 26 December 2026 — Rational approximation of reciprocals of monotone entire functions
+
+The reciprocal counterexample combines prescribed type, minimal order, positive derivative and arbitrarily slow convergence at every large degree. The paper credits earlier slowness examples and Popov’s estimate. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/REVIEW.md).
+
+## 26 December 2026 — Missing bipartite splits in complements of trees
+
+The inverse threshold for missing splits in tree complements has an exact additive constant for large parameters. The companion papers give the equality trees and count missing sizes in fixed parameter ranges. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-rousseau-schelp-tree-splits/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-rousseau-schelp-tree-splits/REVIEW.md).
+
+## 26 December 2026 — Counting maximal unions of intersecting families
+
+The maximal-union count has a sharp logarithmic asymptotic for two colours. A three-choice construction raises the lower bound for every fixed larger number of colours. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/REVIEW.md).
+
+## 26 December 2026 — A minimal Sidon basis of order four with few missing triple sums
+
+The Sidon construction combines minimality at order four, small counting exponent and a bound on triple-sum omissions in short intervals. The matching lower bound for this example leaves the cofinite problem open. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sidon-four-basis/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sidon-four-basis/SOURCES.md).
+
+## 26 December 2026 — The loss of lemniscate components in each degree
+
+The component loss for a finite system of analytic ovals is determined up to constants by the distances of the prescribed equilibrium allocations to integers. An earlier two-circle method already gives an odd-degree obstruction by a short extension. The new estimate also covers degrees with very small discrepancies. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/REVIEW.md).
+
+## 26 December 2026 — Eventual coverage by the longest excursions of a simple random walk
+
+The series test determines eventual coverage by the longest random walk excursions, even at the critical threshold. It refines the earlier limsup and one-time rates of Hu and Shi. The second coverage question follows from earlier work as well. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/REVIEW.md).
+
+## 26 December 2026 — Common neighbors in the fixed irrational construction
+
+Both positive and negative linear deviations occur for every irrational parameter. The proof distinguishes the uniform estimates in later printed accounts from Pinch’s original article, whose full text was unavailable. Earlier metric approximation results give the almost-everywhere case. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/REVIEW.md).
+
+## 26 December 2026 — The sharp singular ordinal threshold for almost disjoint families
+
+The ordinal threshold comes with a lower bound in ZFC. The paper explains how Komjáth’s earlier construction gives the cardinal answer and credits the prior consistency bounds. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/REVIEW.md).
+
+## 26 December 2026 — The largest equal matchings in a star edge coloring
+
+The finite maximum and limiting threshold resolve the extremal A reading of the equal-matching question. The paper records both ambiguities in the printed question and separates them from the underlying density problem. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md).
+
+## 26 December 2026 — Similar triangles of one shape on a sphere
+
+The upper bound for a prescribed shape is uniform even as the triangle approaches degeneracy. The paper credits Elekes for the grid and Erdős, Hickerson and Pach for the spherical construction. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/REVIEW.md).
+
 ## 26 December 2026 — Dense planar frameworks without rigid parts
 
 Two translated copies of a Dixon mechanism joined by a matching disprove Conjecture 7 and Theorem 5 in the stated generality. The counterexamples have quadratic edge count. The question for unit bars remains open. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md).
@@ -254,7 +354,7 @@ Among the 344 ranked results, 247 have complete Lean proofs, 65 have partial pro
 
 ## 26 December 2026 — Contributors
 
-The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.
+The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.
 
 ## 26 December 2026 — Nineteen external Lean proofs
 
@@ -264,9 +364,9 @@ The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/
 
 Of the 344 ranked results, 235 have complete Lean proofs, 63 have partial proofs and 46 have none. The review moved 11 results from unverified to complete, 8 from partial to complete and 7 from unverified to partial. The [statement comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) link to the relevant submissions and proofs.
 
-## 26 December 2026 — 66 more Prove2Me missions
+## 26 December 2026 — 69 more Prove2Me missions
 
-The [Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) now covers 196 completed missions. The update adds 68 accepted solutions and 55 supporting proofs. Each entry links to the statement and names the contributor. The ranked totals above the catalogue count proofs of the published results separately.
+The [Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) now covers 199 completed missions. The update adds 71 accepted solutions and 55 supporting proofs. Each entry links to the statement and names the contributor. The ranked totals count each result once. [queelius’s proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/babson-steingrimsson-integrality/FORMALIZATION.md) completes the verification of the higher-degree pattern counterexamples. Klebiano’s proofs add the [one-shift estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ge-le-essential-components/FORMALIZATION.md#one-shift-density-gain) and [affine orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-apn-switching/FORMALIZATION.md#affine-orbit-recognition). Both entries retain partial status.
 
 ## 26 December 2026 — A square-root lower bound for Property B
 
@@ -525,7 +625,7 @@ A [polynomial moment formula](results/erdos-unit-distance-moments/) recovers the
 
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
-The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
+The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/docs/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
 
 ## 22 December 2026 — Lean proof of the exact rate for forbidden distances
 

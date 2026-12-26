@@ -2848,4 +2848,3 @@ theorem bigB_asymptotic :
   exact e _ _ _ _
 
 end BurrErdosPerturbedSequences
-
