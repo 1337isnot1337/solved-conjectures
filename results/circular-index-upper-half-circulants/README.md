@@ -1,10 +1,12 @@
 # Circulants with circular chromatic index in the upper half
 
+**Lean status:** complete. The two proofs give the regularity, vertex connectivity and exact circular chromatic indices for every member of the 4g-regular family and for the degree-18 graph on 25 vertices. Further search exclusions are separate. [Prove2Me](https://prove2.me/submissions/f51dc838-8043-4a83-99ed-db130e22f37f) · [Second proof](https://prove2.me/submissions/909252e4-5638-4384-b3f3-4cb15c5d6687).
+
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Certificate checks](verify_part2.py) · [Issue #152](https://github.com/1337isnot1337/solved-conjectures/issues/152)
 
 **Status:** Written proof of Theorems 1 and 2. It has been through one independent referee pass by a second model instance, which found no mathematical error; the gaps it listed are fixed in the note. The further examples of Section 7 are computer-certified instances, not a general theorem.
 
-**Lean status:** Theorems 1 and 2 are fully formalized, as are the regular C31 and C33 examples of Section 7.2. The statements use the literal finite graphs, regular degree, connectedness after every deletion of fewer than the stated number of vertices, and the infimum over actual real circular edge-colourings. The 19-module closure passed strict source compilation, an all-owned audit of 601 declarations (500 theorem declarations and 171 required endpoints), and the unchanged pinned stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` occur. [Local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json).
+**Shared Lean package.** Theorems 1 and 2 are fully formalized, as are the regular C31 and C33 examples of Section 7.2. The statements use the literal finite graphs, regular degree, connectedness after every deletion of fewer than the stated number of vertices, and the infimum over actual real circular edge-colourings. The 19-module closure passed strict source compilation, an all-owned audit of 601 declarations (500 theorem declarations and 171 required endpoints), and the unchanged pinned stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` occur. [Local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json).
 
 Lean also verifies all 17 nonregular positive examples in Section 7.3. The additional general structural and insertion lemmas and the complete set of Section 7.4 search exclusions remain outside these receipts. [Proof and receipt](FORMALIZATION.md).
 

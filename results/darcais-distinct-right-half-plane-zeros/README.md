@@ -1,5 +1,7 @@
 # Charlton et al.’s distinct D’Arcais zeros question
 
+**Lean status:** complete. The submission proves that infinitely many distinct zeros lie in the open right half-plane. A separate Lean proof gives the inverse-index scale on a set of indices of positive lower density. [Prove2Me](https://prove2.me/submissions/ddbfa431-888e-4aad-944f-2432ca392b68) · [Density estimate](https://github.com/1337isnot1337/solved-conjectures/blob/f1476112266b8190a7f01a596ff6c089d9256ab2/integrations/mission-proofs/positive_density_scale.lean).
+
 **Answered yes.** The D’Arcais polynomials have infinitely many distinct zeros in the open right half-plane. More strongly, a positive proportion of indices has such a zero at a distance of order the reciprocal of the index.
 
 The proof passes to a scaled entire limit. A strict Hurwitz minor forces a zero in the open right half-plane, and local uniform convergence transfers it back to the polynomials.

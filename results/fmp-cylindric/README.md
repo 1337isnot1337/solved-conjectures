@@ -10,6 +10,8 @@
 
 ## Prove2Me submissions
 
+The acyclic 13-cell counterexample has linear coefficient −1/17160 under the relaxed seam convention. The standard periodic-boundary theorem is separate.
+
 **Supporting statements**
 
 - [The acyclic 13-cell example has linear coefficient −1/17160](../../integrations/prove2me/missions/fmp-cylindric/relaxed-seam-counterexample.lean) · [@vincentmele](https://prove2.me/submissions/b7f784bc-f13c-4f84-b5a9-9b835f63b86e) · 2026-12-21 · [Lean proof](../../integrations/mission-proofs/live/side/fmp-cylindric/relaxed-seam-counterexample.lean)

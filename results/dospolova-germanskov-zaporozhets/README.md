@@ -31,6 +31,8 @@ A [partial Lean formalization](../../lean/Conjectures/DospolovaGermanskovZaporoz
 
 ## Prove2Me submissions
 
+The factorial sequence satisfies all the ultra-log-concavity inequalities with equality. Geometric nonrealizability requires more.
+
 **Supporting statements**
 
 - [Strict positivity and equality in every proposed test](../../integrations/prove2me/missions/dospolova-germanskov-zaporozhets/all-necessary-inequalities.lean) · [@jianyq](https://prove2.me/submissions/9928f669-0161-4d7d-b89c-ba220ee1e910) · 2026-12-14 · [Lean proof](../../integrations/mission-proofs/live/side/dospolova-germanskov-zaporozhets/all-necessary-inequalities.lean)

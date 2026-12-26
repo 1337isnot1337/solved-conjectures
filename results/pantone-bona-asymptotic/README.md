@@ -1,5 +1,7 @@
 # Pantone–Bóna’s asymptotic conjecture
 
+**Lean status:** complete. Lean proves the exact leading term for the length-five avoidance class, including the leading constant in Conjecture 6.4. The differential equation and general-length estimates are separate. [Prove2Me](https://prove2.me/submissions/7e3c23fc-588d-4539-92c6-60a9e03d03ae).
+
 **Proved.** The number of permutations that avoid all four patterns `12354`, `12453`, `13452`, and `23451` is asymptotic to $10^n/n^4$ times exactly $625\sqrt3/(192\pi)$.
 
 The argument refines the authors’ front–tail decomposition to count each permutation once. In the limit, the split is canonical with the probability that a random geometrically stopped word contains a specified descending subsequence. The same method gives the leading constant for every $A_{k,k}$.
@@ -9,7 +11,7 @@ The argument refines the authors’ front–tail decomposition to count each per
 - [Exact supplementary checks](verify.py)
 - [Discovery and review, issue #377](https://github.com/1337isnot1337/solved-conjectures/issues/377)
 
-The asymptotic proof does not rely on finite checks. A [shorter tableau proof](tableau-proof.md) also gives an exact hook sum. That sum leads to a separate [proof of the authors’ guessed differential equation](ode-proof.md) by rational-function certificates. The shared Lean package does not cover this result. There is no external referee report.
+The asymptotic proof does not rely on finite checks. A [shorter tableau proof](tableau-proof.md) also gives an exact hook sum. That sum leads to a separate [proof of the authors’ guessed differential equation](ode-proof.md) by rational-function certificates. There is no external referee report.
 
 ## External Lean proof of a mission statement
 
