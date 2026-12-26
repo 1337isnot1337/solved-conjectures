@@ -46,3 +46,16 @@ The numbers of recursive calls after selecting one through nine stars are
 ```
 
 The program checks these counts and the nonexistence of a cover. A local replay took about 16 seconds and 100 MiB. This is a written reduction with a finite C++ search. The comparison with the linked searches and the [earlier exchange argument](exchanges43.md) concerns the score and retention guarantee at a prescribed root. No independent review is claimed.
+
+[WildPivot42.lean](WildPivot42.lean) checks the example by kernel reduction. It uses [WildTraps](WildTraps.lean) for the matching and closed-set checks. Each colour lists its eight edges as sums of endpoint bits. The four theorems check the factorization, the rainbow six-set, the minimum 45 on all ten extensions and the displayed score-42 split. On each extension, choosing the two partners of the new vertex enumerates all ten splits. Illegal splits and sets with triples receive the sentinel 100. This Lean check covers the example only. For a separate replay, continue with the same shell variables and the pinned toolchain.
+
+```sh
+cp "$dir/WildTraps.lean" "$dir/WildPivot42.lean" "$work/"
+toolchain=$(cat lean/lean-toolchain)
+cd "$work"
+export LEAN_NUM_THREADS=1 LEAN_PATH="$PWD"
+for m in WildTraps WildPivot42; do
+    elan run "$toolchain" lean -j1 -s64000 -M1650 -DwarningAsError=true -o "$m.olean" "$m.lean"
+done
+elan run "$toolchain" leanchecker -v WildPivot42
+```
