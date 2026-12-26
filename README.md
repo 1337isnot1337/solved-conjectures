@@ -2,9 +2,9 @@
 
 [**Search the collection**](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Partial results](docs/partial-results.md#partial-results-on-open-problems) · [History](HISTORY.md)
 
-Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
+Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 250 verified · 🟡🟢 63 partial · ⬜ 93 none
+**Lean proofs of the 406 ranked results:** ✅ 253 verified · 🟡🟢 63 partial · ⬜ 90 none
 
 ## Results
 
@@ -57,7 +57,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **62.** [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | ⬜ | **240.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ✅ |
 | **63.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ | **241.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ |
 | **64.** [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | ⬜ | **242.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ✅ |
-| **65.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ | **243.** [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | ⬜ |
+| **65.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ | **243.** [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | ✅ |
 | **66.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ | **244.** [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | ✅ |
 | **67.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **245.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ✅ |
 | **68.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ | **246.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 |
@@ -90,7 +90,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **95.** [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | ⬜ | **273.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ⬜ |
 | **96.** [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | ⬜ | **274.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |
 | **97.** [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | ⬜ | **275.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
-| **98.** [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | ⬜ | **276.** [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | ⬜ |
+| **98.** [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | ✅ | **276.** [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | ⬜ |
 | **99.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **277.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ✅ |
 | **100.** [Erdős–Révész on ties among the longest head runs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) | ⬜ | **278.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | 🟡 |
 | **101.** [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | ⬜ | **279.** [Malek's conjecture](results/malek-subpermanent/) | 🟡 |
@@ -182,7 +182,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **187.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ | **365.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | 🟡 |
 | **188.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 | **366.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ⬜ |
 | **189.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | 🟡 | **367.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ⬜ |
-| **190.** [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | ⬜ | **368.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
+| **190.** [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | ✅ | **368.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
 | **191.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ✅ | **369.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | ✅ |
 | **192.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ✅ | **370.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ✅ |
 | **193.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ | **371.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |

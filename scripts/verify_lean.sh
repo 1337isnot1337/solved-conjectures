@@ -10218,6 +10218,13 @@ modules=(
   Conjectures.GaussLegendre.Main
   Conjectures.GaussLegendre.Minkowski
   Conjectures.GaussLegendre.Unimodular
+  Conjectures.ErdosWeissDotProducts
+  Conjectures.ErdosRenyiSingularRadii
+  Conjectures.ConwayCroftAngles.Basic
+  Conjectures.ConwayCroftAngles.Covering
+  Conjectures.ConwayCroftAngles.LargeAngles
+  Conjectures.ConwayCroftAngles.SmallAngles
+  Conjectures.ConwayCroftAngles
   Conjectures.ErdosSymmetricRootCounts.Basic
   Conjectures.ErdosSymmetricRootCounts.Upper
   Conjectures.ErdosSymmetricRootCounts.Construct
