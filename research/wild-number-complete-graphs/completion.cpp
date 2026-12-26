@@ -102,6 +102,9 @@ void check(Mask chosen) {
     }
     require(size <= limit && d == pivot);
     ++histogram[size];
+#ifdef WILD_PROFILE
+    std::cout << "leaf " << marks << '\n';
+#endif
     for (const auto &f : fours) {
         int sum = (marks & f.pairs).count() + 2*(marks & f.inside).count();
         q = std::max(q, sum);
