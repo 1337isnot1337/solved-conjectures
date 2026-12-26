@@ -4,6 +4,10 @@
 
 The [unicyclic case](UNICYCLIC.md) extends the unrestricted interval result to every pseudoforest by taking sums over components.
 
+The [interval theorem](INTERVAL.md) covers all complete multipartite graphs and joins of an independent set of size $`r\ge2`$ with any graph of order $`s\ge1`$ if the join is traceable or $`r>s+1`$. The [full-spectrum classification](MULTIPARTITE.md) decides exactly which complete multipartite graphs attain every value from two through their order. Both results have [Lean proofs](INTERVAL.md#lean-verification).
+
+Three further written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md), [exact spectra for a universal vertex over traceable components](UNIVERSAL.md) and a [bound on gaps along any path](TRACEABLE.md). In particular, no two consecutive scores inside the range can both be missing in a traceable graph.
+
 ## Source forcing
 
 For an acyclic orientation, every directed shortest path is an induced path of the underlying graph: any chord would be oriented forward along the path (a backward chord forms a directed cycle) and would shorten it. In a distance-hereditary graph every induced path is an undirected geodesic, so every directed shortest path in every acyclic orientation is also an undirected geodesic.
