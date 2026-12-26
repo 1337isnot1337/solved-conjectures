@@ -46,6 +46,8 @@ For every fixed forbidden clique size at least three, matching deficit bounds de
 
 The rational-ratio proof gives strong completeness after every finite deletion when the ratio is not a power of two and at least one parameter is nondyadic. The shared proof gives both obstructions. Yingzhe Yu and Kani Chen proved the irrational case earlier.
 
+[@Nickrobbins95](https://prove2.me/submissions/808f4326-89eb-43a4-a3ba-c586fcf360a5) subsequently gave a [single Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/hegyvari-floor-doubling.lean) of the [positive direction for all admissible ratios](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/hegyvari-floor-doubling/goal.lean). We checked the definitions of the two rays, distinct values and arbitrary finite deletion against the statement accepted by Prove2Me. The two obstructions in the shared package complete the classification.
+
 - [`Prove2MeFloorDoubling.rational_ratio`](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/mission-proofs/rational_ratio.lean) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/prove2me/missions/hegyvari-floor-doubling/rational-ratio.lean) · [Jaaaayden, using Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/2915)
 - [Shared package and earlier checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hegyvari-floor-doubling/README.md)
 
