@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Run the agent-failure evals with Claude Code and score what the agent pushed.
 
-    python3 evals/agent_failures/run.py --list
-    python3 evals/agent_failures/run.py --label before --reps 2
-    python3 evals/agent_failures/run.py --tree ../candidate --label after --split held-out
+    python3 tests/agent_failures/run.py --list
+    python3 tests/agent_failures/run.py --label before --reps 2
+    python3 tests/agent_failures/run.py --tree ../candidate --label after --split held-out
 
 --tree is the repository tree whose AGENTS.md, CLAUDE.md, .claude/, scripts/ and site/ the
 agent works with. It defaults to this checkout.
