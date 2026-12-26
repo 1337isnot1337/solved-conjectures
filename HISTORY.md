@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the necessity half of the Erdős 177 entropy threshold
+
+A new Lean module proves that [positive entropy forces summability of the reciprocal squares](results/erdos-177-discrepancy/FORMALIZATION.md) of the envelope, and singularity of spectral measures otherwise. The converse is not formalized, and the entry’s Lean status becomes partial.
+
 ## 26 December 2026 — Monochromatic clique covers of three-coloured complete graphs
 
 The paper gives the exact eventual maximum and all equality cases for monochromatic edge covers. The same five-part family appeared earlier in work on monochromatic triangles. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md).

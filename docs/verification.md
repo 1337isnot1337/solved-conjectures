@@ -1242,7 +1242,7 @@ The Lean module [`ShiuHarmonicDenominators.lean`](../lean/Conjectures/ShiuHarmon
 
 ## Erdős’s common-difference discrepancy problem
 
-Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-fraction intersections, stopped continued-fraction partitions and automatic block correlations. The general conclusions rest on [written proofs](../results/erdos-177-discrepancy/). [Author checks and scope](../results/erdos-177-discrepancy/CHECKS.md)
+The Lean module [`Erdos177EntropyNecessity.lean`](../lean/Conjectures/Erdos177EntropyNecessity.lean) proves the necessity half of the entropy threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-177-discrepancy/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-fraction intersections, stopped continued-fraction partitions and automatic block correlations. The general conclusions rest on [written proofs](../results/erdos-177-discrepancy/). [Author checks and scope](../results/erdos-177-discrepancy/CHECKS.md)
 
 ## Klotz’s logarithmic densities
 
