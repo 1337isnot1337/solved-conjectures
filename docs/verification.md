@@ -1826,6 +1826,8 @@ The Lean module [`Erdos711DistinctMultiples.lean`](../lean/Conjectures/Erdos711D
 
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
+The [ordered-crown proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#triangle-free-bipartization) cover the general weighted estimate and its sparse improvement. The [Prove2Me record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns) gives the two accepted lemmas used to prove the general estimate.
+
 For the [three-colour proof](../results/erdos-23-vega/THREE-COLOURS.md), read the [switching estimates](../results/erdos-23-vega/THREE-COLOUR-IMBALANCE-MOMENTS.md) and run `python3 results/erdos-23-vega/check_three_colours.py` without optimization. The exact checker verifies strict negativity on 307 orbits of 622,995 coloured samples. The [audit](../results/erdos-23-vega/THREE-COLOUR-AUDIT.md) records the author checks and absence of independent review.
 
 The [domination theorem](../results/erdos-23-vega/DOMINATION-THREE.md) uses the three-colour theorem. Check the five cuts and the weighted sum of the link inequalities in (3). No further computation is required.
