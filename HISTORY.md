@@ -1,8 +1,20 @@
 # History
 
+## 26 December 2026 — Lean proof of Cilleruelo’s infinite quasi-sum-Sidon question
+
+[@FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2924) contributed the [Lean proof](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md) with Claude Code. One strictly increasing sequence of positive integers has quadratic growth and prefix sumsets of size $`(1/2+o(1))N^2`$. The proof formalizes the construction by OpenAI Codex and Cinna Davis.
+
+## 26 December 2026 — Contributors
+
+The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.
+
 ## 26 December 2026 — Nineteen external Lean proofs
 
 [Jaaaayden](https://github.com/Jaaaayden) contributed [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2915) and [one further proof](https://github.com/1337isnot1337/solved-conjectures/pull/2916) with Claude Opus 5.6. Each proves a supporting statement in the mission definitions. The [Open Math Agents guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/OTHER-SOURCES.md#open-math-agents) credits seven further proofs and explains what each covers. All nineteen passed kernel replay with Lean 4.33.1.
+
+## 26 December 2026 — Lean verification of ranked results
+
+Of the 344 ranked results, 235 have complete Lean proofs, 63 have partial proofs and 46 have none. The review moved 11 results from unverified to complete, 8 from partial to complete and 7 from unverified to partial. The [statement comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) link to the relevant submissions and proofs.
 
 ## 26 December 2026 — 64 more Prove2Me missions
 
@@ -11,10 +23,6 @@ The [Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/
 ## 26 December 2026 — A square-root lower bound for Property B
 
 OpenAI Codex and Cinna Davis prove that every sufficiently large uniformity $n$ requires more than $`10^{-18}\,2^n\sqrt n`$ edges for a hypergraph without a proper two-coloring. The [proof](results/erdos-901-property-b/ROUNDS.md) restarts the exposure of vertices at selected block boundaries, removing the iterated logarithm from the previous estimate. The [independent internal review and checks](results/erdos-901-property-b/ROUNDS-AUDIT.md) cover a written partial theorem. The exact order in [Erdős 901](https://www.erdosproblems.com/901) remains open. The existing Lean verification concerns codegrees.
-
-## 26 December 2026 — Lean proof of Cilleruelo’s infinite quasi-sum-Sidon question
-
-[@FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2924) contributed the [Lean proof](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md) with Claude Code. One strictly increasing sequence of positive integers has quadratic growth and prefix sumsets of size $`(1/2+o(1))N^2`$. The proof formalizes the construction by OpenAI Codex and Cinna Davis.
 
 ## 25 December 2026 — Strong edge coloring in degree five
 

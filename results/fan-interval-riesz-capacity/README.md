@@ -1,5 +1,7 @@
 # Fan’s interval Riesz capacity-ratio conjecture
 
+**Lean status:** complete. Lean proves the sharp interval capacity ratio throughout the one-dimensional range −1 < r < s < 1, with the equality conditions and the logarithmic case. [Prove2Me](https://prove2.me/submissions/c103f082-104b-45f2-97c9-82a13bf17d8d).
+
 **Proved.** Proves the full negative-exponent conjecture and the nontrivial one-dimensional Clark–Laugesen range, with equality conditions.
 
 - [Complete proof](PROOF.md)

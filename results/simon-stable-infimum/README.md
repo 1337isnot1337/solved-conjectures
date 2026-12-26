@@ -1,5 +1,7 @@
 # Simon's stable-infimum conjecture
 
+**Lean status:** complete. Lean proves the full convex-order comparison for 1/2 ≤ β < α < 1, including the Brownian endpoint. The definitions use Simon’s established product-law representation of the normalized infima. [Prove2Me](https://prove2.me/submissions/b1834127-f32b-445f-a9e6-a8c300a23868). [Factorization](https://github.com/1337isnot1337/solved-conjectures/blob/f1476112266b8190a7f01a596ff6c089d9256ab2/results/simon-stable-infimum/PROOF.md#L40-L62).
+
 For the spectrally negative strictly $`1/\alpha`$-stable Lévy process $`X^{(\alpha)}`$ normalized by $`\mathbb E e^{\lambda X_t^{(\alpha)}}=e^{t\lambda^{1/\alpha}}`$, define $`I_\alpha=-\inf_{0\le t\le1}X_t^{(\alpha)}`$. The mean-normalized infima increase in convex order throughout the full source interval:
 
 ```math
@@ -20,8 +22,6 @@ The proof starts from the established Mellin transform of the stable infimum, cr
 The proof is analytic and probabilistic. It uses no numerical evidence, finite-case inference or computer algebra. The independent audit checks the exact original statement, the Mellin strip, the endpoint, both Lévy kernels, all required integrability conditions and the martingale coupling. There is no numerical verifier to substitute for those arguments.
 
 The complete proof passed independent internal review. No earlier full resolution was found in the documented search. The classical stable factorization, Mellin transform and implication from an independent mean-one multiplier to convex order are credited as prior mathematics. The source audit records the search's limits.
-
-**Lean status:** none.
 
 ## Prove2Me submissions
 

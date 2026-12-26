@@ -1,6 +1,6 @@
 # Other Lean sources
 
-The [mission archive](README.md) records the Prove2Me submissions and proofs written directly against the mission definitions. This page describes separate Lean developments. Each comparison concerns the named statement. The catalogue badges track the [shared Lean package](../../lean/).
+The [mission archive](README.md) records the Prove2Me submissions and proofs written directly against the mission definitions. This page describes separate Lean developments. Each comparison concerns the named statement. The catalogue counts a proof only for the claim it establishes. The [shared Lean package](https://github.com/1337isnot1337/solved-conjectures/tree/main/lean) has its own build.
 
 ## Open Math Agents
 

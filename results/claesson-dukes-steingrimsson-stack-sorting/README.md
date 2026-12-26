@@ -1,5 +1,7 @@
 # Claesson–Dukes–Steingrímsson’s stack-sorting conjecture
 
+**Lean status:** complete. For every n at least eight, Lean gives the exact count of permutations sorted by at most n − 5 passes of West’s stack. This proves Conjecture 2.4. [Prove2Me](https://prove2.me/submissions/f75a03d7-cc62-47cd-9d2f-2747ebf2c2a2).
+
 **Proved by exact computation.** For every $n\ge8$, the number of permutations of length $n$ sorted by at most $n-5$ passes through West’s stack is
 
 ```math
@@ -11,8 +13,6 @@ This proves [Conjecture 2.4](https://arxiv.org/abs/0812.0143v2) in *Permutations
 - [Complete proof and coefficient table](PROOF.md)
 - [Review, prior work and attribution](AUDIT.md)
 - [Reproduce the enumeration, arithmetic and base cases](verify.ps1)
-
-**Lean status:** not formalized in the shared package.
 
 ## External Lean proof of the mission goal
 

@@ -1,10 +1,12 @@
 # Pula–Song–Wanless conjecture
 
+**Lean status:** partial. The submission proves uniqueness and the minimum permanent at and above the threshold, including equality. A separate Lean proof treats cohesion below it. Non-barycentricity below the threshold remains outside these proofs. [Prove2Me](https://prove2.me/submissions/5a69dc54-3ed2-4b0b-a9c9-19aa7620789d) · [Below the threshold](https://github.com/1337isnot1337/solved-conjectures/blob/f1476112266b8190a7f01a596ff6c089d9256ab2/integrations/mission-proofs/cohesive_below_threshold.lean).
+
 [Catalogue](../../CONTENTS.md) · [Proof](proof.md) · [Source audit](source-audit.md) · [Issue #142](https://github.com/1337isnot1337/solved-conjectures/issues/142)
 
 Proof of the named conjecture for every positive integer `m` and every integer `n>1`. Three internal reviews found no remaining mathematical gap. No earlier complete threshold proof was found in the public sources inspected; the source audit states the access and priority limits.
 
-**Lean status:** none in the shared package. The scripts check formulas. The proof works for all parameters without relying on those checks.
+The scripts check formulas. The proof works for all parameters without relying on those checks.
 
 ## Result
 

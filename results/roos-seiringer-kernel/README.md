@@ -1,5 +1,7 @@
 # Roos–Seiringer’s conjecture
 
+**Lean status:** partial. The normalized radial kernel is positive at every positive argument and has right limit zero. The identification with the original radial average and scaling to every positive chemical potential remain written steps. [Prove2Me](https://prove2.me/submissions/f56b7847-196d-4990-81eb-7072eb231607). [Scaling](https://github.com/1337isnot1337/solved-conjectures/blob/f1476112266b8190a7f01a596ff6c089d9256ab2/results/roos-seiringer-kernel/PROOF.md#L36-L44).
+
 Proof of the radial Dirichlet kernel nonnegativity asserted in §5, immediately after Lemma 5.1, of Roos and Seiringer, *BCS Critical Temperature on Half-Spaces*, Archive for Rational Mechanics and Analysis **249** (2025), article 20, [DOI 10.1007/s00205-025-02088-x](https://link.springer.com/article/10.1007/s00205-025-02088-x).
 
 The proved assertion is stronger: the kernel is strictly positive at every positive real argument, and vanishes at zero. This is the entire scalar assertion from the source, not a finite-dimensional subcase of a conjecture over arbitrary dimensions.
@@ -23,7 +25,7 @@ python3 verify.py
 
 Expected final status: `ALL_CONTINUOUS_INTERVAL_CHECKS_PASSED`.
 
-The complete proof, independent mathematical review, independent root replay, and independent current prior-resolution audit have passed. The priority audit found no prior resolution within its documented coverage. The proof uses computer assistance and awaits external peer review. The shared Lean package does not cover the general theorem. The external proof below treats the normalized kernel.
+The complete proof, independent mathematical review, independent root replay, and independent current prior-resolution audit have passed. The priority audit found no prior resolution within its documented coverage. The proof uses computer assistance and awaits external peer review.
 
 ## External Lean proof of the mission goal
 

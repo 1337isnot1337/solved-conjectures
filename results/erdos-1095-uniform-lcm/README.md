@@ -1,8 +1,10 @@
 # The exact exceptions to the Erdős–Selfridge least-common-multiple bound
 
+**Lean status:** complete. For every index at least two, Lean proves the required integer exists exactly outside 2, 3 and 6. The accepted proof uses the upstream estimates listed in the dependency guide. [Prove2Me](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f). [Dependency guide](https://github.com/1337isnot1337/solved-conjectures/blob/f1476112266b8190a7f01a596ff6c089d9256ab2/integrations/mission-proofs/SUPPORT.md#schoenfeld-bound).
+
 The only exceptions are **2, 3 and 6**. For every integer $`k\ge7`$, there is an integer $`n`$ strictly between $`k+1`$ and the least common multiple of $`1,\ldots,k`$ such that every prime divisor of $`\binom nk`$ exceeds $`k`$. The inequality also holds at 4 and 5. [Complete proof](PROOF.md)
 
-**Lean status:** partial. For 2 ≤ k ≤ 5566 the only exceptions are 2, 3 and 6. For k ≥ 104000000 the sieve proves existence assuming an explicit Chebyshev estimate. The intervening range and the estimate remain outside this shared Lean check. [Lean source](../../lean/Conjectures/Erdos1095Ranges.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos1095ranges)
+**Shared Lean package.** For 2 ≤ k ≤ 5566 the only exceptions are 2, 3 and 6. For k ≥ 104000000 the sieve proves existence assuming an explicit Chebyshev estimate. The intervening range and the estimate remain outside this shared Lean check. [Lean source](../../lean/Conjectures/Erdos1095Ranges.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos1095ranges)
 
 Ecklund, Erdős and Selfridge introduced the least such integer $`g(k)`$ in 1974. On page 649 they suggested that $`g(k)<\mathrm{lcm}(1,\ldots,k)`$ throughout the range. Their table on page 647 already shows the small exceptions. In September 2026, Ethan Yang proved the inequality for every sufficiently large index and formalized that theorem in Lean. The result here makes the cutoff explicit and determines the entire exceptional set. The growth rate of $`g(k)`$ and the successive-ratio conjectures in Erdős problem 1095 remain open. [1974 paper](https://users.renyi.hu/~p_erdos/1974-01.pdf) · [Yang’s proof](https://github.com/ethn-y/erdos-1095-lean) · [Problem 1095](https://www.erdosproblems.com/1095)
 

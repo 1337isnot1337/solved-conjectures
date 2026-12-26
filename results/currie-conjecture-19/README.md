@@ -1,12 +1,12 @@
 # Currie's conjecture on complexity 2n+1 and critical exponent
 
+**Lean status:** complete. All twenty morphic images across the two source lists have complexity 2n + 1 and the stated unattained critical exponent. [Prove2Me](https://prove2.me/submissions/506e7034-6385-41f1-ba47-28c66bd61bb6).
+
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Issue #148](https://github.com/1337isnot1337/solved-conjectures/issues/148)
 
 [@aadrianvv](https://github.com/aadrianvv) contributed the proof and reproducible checks in [PR #154](https://github.com/1337isnot1337/solved-conjectures/pull/154). The contributor prepared the package with Claude Opus 5.5, credited as co-author of [the original commit](https://github.com/1337isnot1337/solved-conjectures/commit/32efcb11ade9c76c325ee5fb7089c6c97dc3992c).
 
 **Status:** Written proof, computer-assisted in finitely many described places, all of which `verify.py` reproduces. It has been through one independent referee pass by a second model instance, which found no error; the minor gaps and notation remarks it raised are addressed in the note. [Referee report](https://github.com/1337isnot1337/solved-conjectures/issues/148#issuecomment-7057873740)
-
-**Lean status:** none in the shared package.
 
 Primary source: J. D. Currie, *Words with factor complexity $`2n+1`$ and minimal critical exponent*, Electron. J. Combin. 33(3) (2026), #P3.31, [DOI 10.37236/14527](https://doi.org/10.37236/14527), Conjecture 19 (Figures 3 and 4); the same conjecture is Conjecture 1 (Figures 1 and 2) of [arXiv:2507.09387v3](https://arxiv.org/abs/2507.09387v3).
 
