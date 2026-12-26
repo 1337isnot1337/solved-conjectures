@@ -18085,7 +18085,9 @@ run_cmd do
     `SobolewskiUlasException.sourceLayerEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_nonregular,
-    `SobolewskiUlasException.sobolewski_ulas]
+    `SobolewskiUlasException.sobolewski_ulas,
+    `ErdosHajnalSzemerediContinuumTree.exists_continuum_graph,
+    `ErdosHajnalSzemerediContinuumTree.problem2_of_continuum_hypothesis]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

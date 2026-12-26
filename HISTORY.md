@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
+
+A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md): order continuum, chromatic number $`\aleph_1`$, and an independent set of size at least $`(n+1)/3`$ in every nonempty set of $`n`$ vertices. Under the continuum hypothesis, taken as a hypothesis, this gives a positive instance of the 1982 question. The forcing direction is not formalized, and the entry's Lean status becomes partial.
+
 ## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
 
 The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).
