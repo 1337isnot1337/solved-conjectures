@@ -23,12 +23,13 @@ Suppose **no five consecutive signed shifts are contacts**, and no ordinary comb
 ```
 Define $`G_j=m-C(-\epsilon(r+j))`$ for $`j=0,1,2,3`$. The following additional conditions hold at those very runs. Vector inequalities are coordinatewise.
 
-* On the **positive** sign, one of the pairs
-  ```math
-  \{r-3,r-2\},\qquad \{r-2,r+5\},\qquad \{r+5,r+6\}
-  ```
-  consists of positive contacts. Also $`G\ge(0,1,2,2)`$ or $`G\ge(3,3,2,1)`$.
-* On the **negative** sign, at least one of $`r-2,r+5`$ is the magnitude of an additional negative contact. Also $`G\ge(1,1,1,0)`$.
+On the **positive** sign, one of the pairs
+```math
+\{r-3,r-2\},\qquad \{r-2,r+5\},\qquad \{r+5,r+6\}
+```
+consists of positive contacts. Also $`G\ge(0,1,2,2)`$ or $`G\ge(3,3,2,1)`$.
+
+On the **negative** sign, at least one of $`r-2,r+5`$ is the magnitude of an additional negative contact. Also $`G\ge(1,1,1,0)`$.
 
 In particular the positive sign must contain six contacts in eight consecutive places, with a run of four inside them. The [earlier density argument](clustered-shifts.md) required six in eight on some sign and five in six on each. The [earlier reflected gap tests](five-consecutive-shifts.md#two-ordinary-exchanges-force-gaps-at-the-reflected-shifts) give other bounds that can apply at different runs. The [second-cell transfer](five-consecutive-shifts.md#the-move) already excludes finite attainment throughout the no-five case. Its formula uses a negative distance coefficient in general. Here the issue is realizing strict improvement by ordinary exchanges alone. These necessary conditions do not decide that question for words satisfying both windows, or for longer runs.
 
@@ -112,17 +113,19 @@ by cancellation of red autocorrelations. Minimize the weighted sum over the same
 
 The following finite comparisons complete the argument. They use [the exact checker](check_four_run_windows.py) and the existing convolution and correlation routines.
 
-1. Enumerate the ten-bit masks with no five consecutive ones. Retain those with slack $`R=E-\sum_i w_i(1-z_i)\ge0`$. For each mask keep starts $`h=1,\ldots,5`$ of four ones with the required additional contacts in the mask and $`\min(w_{h-1},w_{h+4})>R`$. Every retained mask has at least one such start. Both flanks are noncontacts. An additional unit of deficit at either would cost more than the entire slack, so both deficits equal one at a failing lag.
-2. Put $`\delta_i=a'_{\ell_i}-a'_{L-1-\ell_i}`$. At fixed $`\delta_i=-1,0,1`$ the largest possible correction in slot $`i`$ is respectively
-   ```math
-    U_i+V_i',\qquad \max(U_i,V_i'),\qquad 0.
-   ```
-   Its cost is the slot's contribution to $`E`$ minus this maximum. Enumerate all nine increments $`\delta_0,\ldots,\delta_8`$ of total cost at most $`R`$, ignoring any cost in slot 9. Costs are nonnegative, so a prefix over budget can be discarded. Allowing inconsistent repeated bits only enlarges this list.
-3. Set $`S_0=0`$ and $`S_{i+1}=S_i+\delta_i`$. By the difference identity, $`C(\epsilon\ell_i)-C(-\epsilon\ell_i)`$ equals $`S_i`$ plus a constant independent of $`i`$. At contacts this difference is the nonnegative reflected gap. Thus at each contact a lower bound on the gap is
-   ```math
-    S_i-\min_{j:z_j=1}S_j .
-   ```
-   For every retained assignment the four bounds at some kept start dominate one of the specified vectors on that sign. Take $`r=\ell_h`$ there. The positive or negative contacts in the statement have strictly positive magnitudes since zero is never a contact.
+**Masks.** Enumerate the ten-bit masks with no five consecutive ones. Retain those with slack $`R=E-\sum_i w_i(1-z_i)\ge0`$. For each mask keep starts $`h=1,\ldots,5`$ of four ones with the required additional contacts in the mask and $`\min(w_{h-1},w_{h+4})>R`$. Every retained mask has at least one such start. Both flanks are noncontacts. An additional unit of deficit at either would cost more than the entire slack, so both deficits equal one at a failing lag.
+
+**Costs.** Put $`\delta_i=a'_{\ell_i}-a'_{L-1-\ell_i}`$. At fixed $`\delta_i=-1,0,1`$ the largest possible correction in slot $`i`$ is respectively
+```math
+ U_i+V_i',\qquad \max(U_i,V_i'),\qquad 0.
+```
+Its cost is the slot's contribution to $`E`$ minus this maximum. Enumerate all nine increments $`\delta_0,\ldots,\delta_8`$ of total cost at most $`R`$, ignoring any cost in slot 9. Costs are nonnegative, so a prefix over budget can be discarded. Allowing inconsistent repeated bits only enlarges this list.
+
+**Gaps.** Set $`S_0=0`$ and $`S_{i+1}=S_i+\delta_i`$. By the difference identity, $`C(\epsilon\ell_i)-C(-\epsilon\ell_i)`$ equals $`S_i`$ plus a constant independent of $`i`$. At contacts this difference is the nonnegative reflected gap. Thus at each contact a lower bound on the gap is
+```math
+ S_i-\min_{j:z_j=1}S_j .
+```
+For every retained assignment the four bounds at some kept start dominate one of the specified vectors on that sign. Take $`r=\ell_h`$ there. The positive or negative contacts in the statement have strictly positive magnitudes since zero is never a contact.
 
 For reproducibility each table entry gives the number of masks and the number of retained increment assignments summed over these masks.
 
