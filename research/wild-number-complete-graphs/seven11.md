@@ -44,8 +44,8 @@ For $`x\in F`$ the ten-set $`O\setminus\{x\}`$ has weight fifty, so each of its 
 ```math
 |S_x\cap S_y|=
 \begin{cases}
-4-p_y & \text{if }xy\text{ has an infrequent colour},\\
-2-p_y & \text{if }xy\text{ has a frequent colour}.
+4-p_y & \text{if }xy\text{ has an infrequent colour},
+\\ 2-p_y & \text{if }xy\text{ has a frequent colour}.
 \end{cases}
 ```
 
