@@ -119,7 +119,7 @@ We need an extra estimate to distinguish a strict power bound from a bound with 
 
 for an absolute constant $`c\gt0`$. Consequently the same lower bound applies to the number of retained edges with $`N`$ the order of the host.
 
-Put $`\delta=e^{-13}/2`$, where $`e`$ here denotes Euler’s number. Let $`H`$ consist of the vertices of total degree greater than $`2(1+\delta)k`$ and let $`U`$ contain the others. On $`D[U]`$ the geometric mean of the two semidegrees at each vertex is at most $`(1+\delta)k`$. By [Harutyunyan and Mohar, Theorem 2.1](https://arxiv.org/pdf/1110.4896#page=4), when the maximum of these geometric means is above their absolute threshold, the number of acyclic colors needed on $`U`$ is at most
+Put $`\delta=e^{-13}/2`$, where $`e`$ here denotes Euler’s number. Let $`H`$ consist of the vertices of total degree greater than $`2(1+\delta)k`$ and let $`U`$ contain the others. On $`D[U]`$ the geometric mean of the two semidegrees at each vertex is at most $`(1+\delta)k`$. By [Harutyunyan and Mohar, Theorem 2.1](https://arxiv.org/pdf/1110.4896#page=4), when the maximum of these geometric means is at or above their absolute threshold, the number of acyclic colors needed on $`U`$ is at most
 
 ```math
  (1-2\delta)(1+\delta)k\le(1-\delta)k.

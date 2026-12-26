@@ -84,6 +84,6 @@ Indeed $`e_k`$ eventually exceeds the construction threshold, $`\sqrt{2(k-1)e_k/
  r(e_k,k)\ge (k-1)(k^2-k)+ck^2\log_2 k\ge k^3+(c/2)k^2\log_2 k
 ```
 
-for sufficiently large $`k`$. Thus even in the unrestricted version the *strict* inequality with $`k^{4-\eta}`$ fails at $`\eta=1`$. The unrestricted version does admit $`O(k^3)`$, saving at least a logarithmic factor over the balanced example.
+for sufficiently large $`k`$. Thus even for unrestricted hosts at the edge counts $`e=e_k`$ the *strict* inequality with $`k^{4-\eta}`$ fails at $`\eta=1`$. The unrestricted version does admit $`O(k^3)`$, saving at least a logarithmic factor over the balanced example.
 
 See [sources and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md).
