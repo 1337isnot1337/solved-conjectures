@@ -264,6 +264,20 @@
       ]
     },
     {
+      "id": "baek-laced-cups",
+      "title": "Interweaving laced cups",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2206.04260v2#page=15",
+      "scope": "Let n ≥ 3 and k ≥ 1 be integers. If N ≥ (n−1)(n−2)/2 + k and there is neither a cap on four vertices nor a cup on n vertices, then there are k laced cups on n−1 vertices with starts p₁ < ⋯ < pₖ and ends q₁ < ⋯ < qₖ such that pₖ ≤ q₁. Each pᵢ and qᵢ are the endpoints of the same laced cup.",
+      "difficulty": "advanced",
+      "mission": "baek-laced-cups",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/REVIEW.md",
+      "catalogue": [
+        "baek-laced-cups"
+      ]
+    },
+    {
       "id": "bapat-gurvits-stability",
       "title": "Bapat–Gurvits stability with a dimension-free constant",
       "status": "written_unformalized",
@@ -1668,6 +1682,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-361-critical/REVIEW.md",
       "catalogue": [
         "erdos-361-critical"
+      ]
+    },
+    {
+      "id": "erdos-450-divisor-windows",
+      "title": "Uniform density in translated divisor windows",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/450",
+      "scope": "For positive integers n,y and all sufficiently large H, the open density at zero is at least cF(H) and Dₙ(y) is at most CF(H). The same upper bound holds in (x,x+y] for every nonnegative real x. There are absolute positive a,b such that for every sufficiently small ε>0 and all sufficiently large n depending on ε, the threshold Y(n,ε) exists and aU(ε) ≤ log(Y(n,ε)/n) ≤ bU(ε).",
+      "difficulty": "advanced",
+      "mission": "erdos-450-divisor-windows",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/UNIFORM-WINDOW-ORDER.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/REVIEW.md",
+      "catalogue": [
+        "erdos-450-divisor-windows"
       ]
     },
     {
@@ -3874,6 +3902,34 @@
       ]
     },
     {
+      "id": "jandhyala-bounded",
+      "title": "A bounded-list obstruction to Jandhyala’s fan-gain criterion",
+      "status": "written_unformalized",
+      "source": "https://hexagonmath.org/pdf/2612.03499v1#page=16",
+      "scope": "Some finite triangle-free graph has lists of size at most 46 and admits a maximum packing such that for every maximum packing and every subset T of the positive-degree vertices of S, the sum of d(x) over T is strictly less than the number of edges of S plus the number of edges induced by T in C.",
+      "difficulty": "advanced",
+      "mission": "jandhyala-bounded",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-six.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/EXTENSION-REVIEW.md",
+      "catalogue": [
+        "erdos-167-fan-gain"
+      ]
+    },
+    {
+      "id": "jandhyala-six-lists",
+      "title": "A fan-gain certificate with six list colors or five shared edges",
+      "status": "written_unformalized",
+      "source": "https://hexagonmath.org/pdf/2612.03499v1#page=16",
+      "scope": "In any finite triangle-free graph with a maximum packing, suppose that at each vertex x either the list has size at most six or at most five colored edges incident to x have endpoint lists sharing at least two colors. There exists a maximum packing with exactly the same colored support and a subset T of its positive-degree vertices of S where the sum of d(x) over T is at least the number of edges of S plus the number of edges induced by T in C.",
+      "difficulty": "advanced",
+      "mission": "jandhyala-six-lists",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/degree-five.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/EXTENSION-REVIEW.md",
+      "catalogue": [
+        "erdos-167-fan-gain"
+      ]
+    },
+    {
       "id": "jeffries-dice-tournaments",
       "title": "Infinitely many tied comparisons force a symmetric law",
       "status": "written_lean_incomplete",
@@ -4507,6 +4563,20 @@
       ]
     },
     {
+      "id": "nguyen-splitting",
+      "title": "Counterexamples to the four-vertex splitting alternative",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2610.24887v2#page=16",
+      "scope": "For all real numbers 0 < x ≤ y ≤ 1/256 and every natural N there is a graph on n ≥ N vertices, n > 1/x⁴, with both properties below. No integer ℓ in [1/√y, 1/x] admits a pure blockade with at least ℓ blocks each of size at least n/ℓ⁸. No set of size at least y²n is four-splittable at x.",
+      "difficulty": "advanced",
+      "mission": "nguyen-splitting",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/REVIEW.md",
+      "catalogue": [
+        "nguyen-splitting"
+      ]
+    },
+    {
       "id": "nonmixed-gap-packing",
       "title": "Natalchenko–Sagdeev’s exact packing density for two nonmixed gap lengths",
       "status": "lean_complete",
@@ -4591,6 +4661,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oriented-general-position-spectrum-nonconstancy/AUDIT.md",
       "catalogue": [
         "oriented-general-position-spectrum-nonconstancy"
+      ]
+    },
+    {
+      "id": "pach-raz-solymosi-rigidity",
+      "title": "Dense planar frameworks without rigid parts",
+      "status": "written_unformalized",
+      "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/LIPIcs.SoCG.2026.83/LIPIcs.SoCG.2026.83.pdf#page=5",
+      "scope": "For every integer m ≥ 2 there is a bipartite graph on 4m vertices with 2m² + 2m edges and an injective planar placement in which no vertex has all its neighbors on one line. No two incident bars are parallel, and every subgraph on at least three vertices is flexible.",
+      "difficulty": "advanced",
+      "mission": "pach-raz-solymosi-rigidity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/SOURCES.md",
+      "catalogue": [
+        "pach-raz-solymosi-rigidity"
       ]
     },
     {

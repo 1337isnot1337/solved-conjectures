@@ -1,5 +1,25 @@
 # History
 
+## 26 December 2026 — Dense planar frameworks without rigid parts
+
+Two translated copies of a Dixon mechanism joined by a matching disprove Conjecture 7 and Theorem 5 in the stated generality. The counterexamples have quadratic edge count. The question for unit bars remains open. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md).
+
+## 26 December 2026 — Interweaving laced cups
+
+Baek’s Conjecture 5 asks for several laced cups whose left endpoints and right endpoints occur in the same order. A matching gives distinct endpoints, and exchanging segments puts the endpoints in order. The coloring need not come from points in the plane. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/REVIEW.md).
+
+## 26 December 2026 — Counterexamples to the four-vertex splitting alternative
+
+Nguyen’s splitting lemma for induced paths on three vertices fails for four. The examples also exclude pure pairs of any prescribed positive linear width. The proof classifies the rooted graphs for which the original bounds work. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/REVIEW.md).
+
+## 26 December 2026 — A bounded-list obstruction to Jandhyala’s fan-gain criterion
+
+The fan-gain criterion fails on lists of size at most 46 even if the packing can be chosen to favor the criterion. Lists of size at most six suffice. This resolves the question about the gain test and leaves Tuza’s general conjecture open. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/EXTENSION-REVIEW.md).
+
+## 26 December 2026 — Uniform density in translated divisor windows
+
+The 24 November paper bounds the worst translated density uniformly in the window length and determines the order of the logarithm of the threshold relative to n. Ford supplies the lower bound. Snyder obtained linear order in n for fixed tolerance. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/REVIEW.md).
+
 ## 26 December 2026 — Periodic tilings below the conjectured Erdős–Rogers star number
 
 Two three-dimensional point configurations with different weights give a six-dimensional counterexample. A separate lattice construction uses centrally symmetric tiles and improves the exponential rate in high dimensions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/REVIEW.md).

@@ -1,4 +1,9 @@
 {
+  "pach-raz-solymosi-rigidity": ["János Pach", "Orit Raz", "József Solymosi", "Conjecture 7", "Dixon mechanism", "2507.15679", "SoCG 2026", "unit distances"],
+  "baek-laced-cups": ["Jineon Baek", "Erdős–Tuza–Valtr", "Conjecture 5", "cups and caps", "2206.04260", "Erdős 107", "Erdős–Szekeres"],
+  "nguyen-splitting": ["Tung H. Nguyen", "Erdős–Hajnal", "2610.24887", "pure blockade", "splittable", "induced paths", "Erdős 61"],
+  "erdos-167-fan-gain": ["Erdős 167", "Erdős #167", "Erdos 167", "Tuza’s triangle packing conjecture", "Jandhyala", "fan-gain criterion", "list edge coloring"],
+  "erdos-450-divisor-windows": ["Erdős", "Erdos", "Erdős 450", "Erdos 450", "Erdős #450", "Erdos #450", "divisor window", "multiplication table", "Erdős and Graham"],
   "erdos-rogers-star-number": ["Erdős", "Erdos", "Rogers", "1964", "coverings", "tilings", "star number", "A15", "neighbor number", "neighbour number", "Lichtenbaum"],
   "erdos-continuum-lemniscate-area": ["Erdős", "Erdos", "lemniscates", "1976", "transfinite diameter", "capacity", "Brennan", "Bishop", "conformal maps"],
   "chung-erdos-graham-ulam-decompositions": ["Erdős", "Erdos", "Ulam", "Chung", "Graham", "1984", "common decomposition", "equidecomposable graphs", "isomorphic subgraphs"],

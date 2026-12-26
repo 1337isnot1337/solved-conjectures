@@ -34,6 +34,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **[Fan gains in triangle packings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/README.md).** A triangle-free list instance with at most 46 colors per list defeats Jandhyala’s gain test for every maximum packing. Six colors per list suffice for the test after recoloring. The general triangle cover conjecture remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/forty-six.md)
+- **[Quantitative bounds for Erdős 450](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/README.md).** For large $`H=\min(n,y/n)`$, the greatest density of integers with a divisor strictly between $`n`$ and $`2n`$ in a translated window of length $`y`$ is within an absolute factor of the density at the origin. The proof also determines the order of $`\log(Y_\epsilon(n)/n)`$ for the eventual length threshold $`Y_\epsilon(n)`$. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/UNIFORM-WINDOW-ORDER.md)
 - **[Erdős–Purdy triangle maxima in even dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/README.md).** For fixed even $`d\ge6`$ and large $`n`$, only equilateral triangles maximize the congruent count. For similarity the winner changes in dimension six precisely at $`n=12k\pm j`$ with composite $`k`$ and $`1\le j\le3`$. The general problem in odd dimensions remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/PROOF.md)
 - **[Matching size Ramsey numbers for stars with a subdivided edge](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/README.md).** For every $`d\ge3`$ and $`t\ge1`$ the exact size Ramsey number of $`tK_2`$ versus a star with one of its $`d`$ edges subdivided is $`(d+1)t`$. This gives connected examples without a universal vertex. Mao settled the question allowing isolates. The scope of Si’s later paper remains uncertain. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/PROOF.md)
 - **Binary symmetric channel reliability.** [Decoding and pure error detection](results/bsc-reliability/) have equivalent optimal exponents after a change of crossover and an additive correction at every positive rate up to critical. A walk on the cube gives matching bounds including the polynomial factor on a subcritical interval. The low-rate energy minimum remains open.
@@ -649,6 +651,24 @@ These entries have later solutions, pending claims or earlier work that affects 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Erdős on cap discrepancy under a distance product bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) | If the maximum product of distances to $`n`$ points on the unit sphere is at most $`e^b`$ times the minimum, the largest absolute cap count discrepancy is $`(3b/2)^{1/3}n^{2/3}+O_B(\sqrt n)`$, uniformly for $`0\le b\le B`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/REVIEW.md) |
+
+## Planar rigidity at a specified placement
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | Two copies of a flexible bipartite framework joined by a matching have $`n^2/8+n/2`$ bars on $`n=4m`$ vertices for every $`m\ge2`$. Each neighborhood spans the plane, yet every part on at least three vertices is flexible. The bars may have different lengths. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md) |
+
+## Laced cups in ordered triple colorings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Baek’s interweaving conjecture for laced cups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) | In any ordered triple coloring on at least $`\binom{n-1}{2}+k`$ vertices with no four-vertex cap and no $`n`$-vertex cup, there are $`k`$ laced cups on $`n-1`$ vertices. Both endpoint sequences increase and every start is at most every end. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/REVIEW.md) |
+
+## Splitting and pure pairs of vertex sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | Arbitrarily large graphs rule out the four-vertex path alternative with the original pure blockade bounds. Stronger examples exclude every pure pair of fixed positive linear width while every induced subgraph on at least two vertices fails to split at any $`0<x\le1/2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/REVIEW.md) |
 
 ## Hard-core occupancy and the degree sequence
 
