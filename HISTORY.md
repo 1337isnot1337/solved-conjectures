@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — How many integers are sums of a chain of divisors of a primorial?
+
+Erdős and Loxton asked whether a fixed positive power of a primorial could be reached by counting distinct integers representable as sums of divisibility chains. Every exponent below one works eventually, even for chains of maximum length. The proof also determines the asymptotics of the hth roots of both counts. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md).
+
 ## 26 December 2026 — Which three degree demands can one triangle meet?
 
 Caccetta, Erdős and Vijayan asked which degree requirements a single triangle must meet just above the Mantel threshold. The sharp individual bounds hold together. At every higher edge count the proof gives exact integer bounds and extremal examples for the separate coordinates. The higher-density guarantee also follows from Faudree’s greedy argument as developed by Bollobás and Nikiforov. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md).

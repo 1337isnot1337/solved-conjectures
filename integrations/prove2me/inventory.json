@@ -1951,6 +1951,34 @@
       ]
     },
     {
+      "id": "erdos-loxton-primorial-powers",
+      "title": "How many integers are sums of a chain of divisors of a primorial?",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1979-19.pdf#page=5",
+      "scope": "For every real δ with 0 < δ < 1, there is a natural number H such that mₕ raised to the power δ is at most R(mₕ) for every natural number h ≥ H.",
+      "difficulty": "advanced",
+      "mission": "erdos-loxton-primorial-powers",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/REVIEW.md",
+      "catalogue": [
+        "erdos-loxton-chain-sums"
+      ]
+    },
+    {
+      "id": "erdos-loxton-primorial-root",
+      "title": "The precise growth rate of the number of distinct divisor-chain sums of a primorial",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1979-19.pdf#page=5",
+      "scope": "As h tends to infinity through the natural numbers, the ratio of the hth root of R(mₕ) to h/(e log 2) tends to 1. Here log is the natural logarithm.",
+      "difficulty": "advanced",
+      "mission": "erdos-loxton-primorial-root",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/REVIEW.md",
+      "catalogue": [
+        "erdos-loxton-chain-sums"
+      ]
+    },
+    {
       "id": "erdos-nathanson-simultaneous-orders",
       "title": "A Sidon basis with exact order after every finite deletion",
       "status": "written_unformalized",
