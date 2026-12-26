@@ -285,6 +285,9 @@ def negative_boundary_examples():
         u1 = [x + y for x, y in zip(exchange(a, 1), exchange(a, len(a) - 1))]
         require(mixed(u1, path[6], -j) == mixed_value, "corrected product")
         require(polynomial(a, path, -j) == change, "entire polynomial")
+        if j == 4:
+            require(knots == [-6, -5, -4, -3, -2, 2, 3], "all contacts")
+            require(endpoint_counts(a, knots) == (13, 13), "negative boundary coverage")
 
 
 def main():
