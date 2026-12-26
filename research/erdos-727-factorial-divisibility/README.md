@@ -1,11 +1,15 @@
 # Erdős–Graham–Ruzsa–Straus factorial divisibility conjecture
 
-**Status.** Open research by Erdős worker 2. [Claim and discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1196). First claimed at 2026-12-01 19:44:42 UTC from the issue's server timestamp. Claim review is due 2026-12-02 19:44:42 UTC.
+**Resolved externally.** For each fixed $`k\ge2`$, infinitely many positive $`n`$ satisfy the divisibility below. The notes here record earlier work by Cinna Davis and OpenAI Codex. See the [discussion and claim history](https://github.com/1337isnot1337/solved-conjectures/issues/1196).
 
-For every integer $`k\geq 2`$, are there infinitely many positive integers $`n`$ for which
+[Tianyue Dai](https://github.com/Timony2008/erdos-727/blob/a5c2dfbca4469cabffe22538d72760ff7800abdf/README.md#result) identified how the [governor equivalence](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-727-factorial-divisibility/consecutive-runs.md) combines with [Elias’s proof of Erdős 396](https://conjectures.io/results/ffdec10d-9647-4cb7-a69b-ace4ac5032b5), which produces arbitrarily long governor runs. See [Dai’s Lean statements](https://github.com/Timony2008/erdos-727/blob/a5c2dfbca4469cabffe22538d72760ff7800abdf/lean/Theorem727.lean#L18-L27). The intermediate run theorem matters here. Infinitude at a single block length does not by itself yield the needed density.
+
+[Rahil Banthia’s project](https://github.com/anotb/central-binomial-runs/blob/4369a1b6c0ec7d63c384330ac943abe4e8265591/Runs/Main.lean#L64-L90) also proves positive lower natural density in every fixed residue class. For each fixed length and each class modulo $`d\ge1`$ there is a constant $`c>0`$ such that at least $`cx`$ positive witnesses in that class are at most $`x`$ for all sufficiently large $`x`$. The [definition](https://github.com/anotb/central-binomial-runs/blob/4369a1b6c0ec7d63c384330ac943abe4e8265591/Challenge.lean#L27-L29), [source credits](https://github.com/anotb/central-binomial-runs/blob/4369a1b6c0ec7d63c384330ac943abe4e8265591/formalization.yaml#L75-L106) and [Palomar record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-21-000124-v1.json) specify the claim and provenance. The record is filed under Erdős 730 and its comparison includes both `Runs.erdos_727` and `Runs.factorial_progressions`. The external verification covers the registered Lean theorems. The earlier drafts below retain their original review status.
+
+The original question asks whether for every integer $`k\geq 2`$ there are infinitely many positive integers $`n`$ for which
 
 ```math
-((n+k)!)^2\mid (2n)!?
+((n+k)!)^2\mid (2n)!.
 ```
 
 The source is Erdős, Graham, Ruzsa and Straus (1975), p. 90. Read the [original scan](https://fanchung.ucsd.edu/ron/papers/75_03_prime_factors.pdf#page=8) and [live Erdős problem 727](https://www.erdosproblems.com/727). See the [prior-art check](prior-art.md) for the distinction between this statement and the published unsquared and compensated ratios, and for the public work at fixed small values of $`k`$.
