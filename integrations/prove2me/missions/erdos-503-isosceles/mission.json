@@ -1,0 +1,43 @@
+{
+  "name": "Isosceles sets in dimensions 26, 34 and 42",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdos503.isosceles_maximum",
+  "items": [
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdos503.two_distance_bound",
+      "title": "A bound for two distances in dimensions congruent to two modulo eight",
+      "file": "missions/erdos-503-isosceles/parity.lean",
+      "natural_language_statement": "Let s be a positive integer, d = 8s + 2 and 0 < a < b integers with ab congruent to 2 modulo 4. Every finite subset of Euclidean d-space whose squared distances between distinct points lie in {2a, 2b} has at most d(d + 1)/2 + 1 points.\n\nPaul Erdős, Some unsolved problems, III.1, p. 244, <https://combinatorica.hu/~p_erdos/1961-22.pdf#page=24>\n\nScope and references, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-503-isosceles/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/EVEN.md>\n\nProof review, <https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Two distances in dimensions congruent to two modulo eight, https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/EVEN.md (problem source, Paul Erdős, Some unsolved problems, III.1, p. 244, https://combinatorica.hu/~p_erdos/1961-22.pdf#page=24)",
+      "tags": [
+        "discrete-geometry",
+        "two-distance-sets",
+        "erdos-problems"
+      ],
+      "readback": "parity-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "cec1a467bfee1a9992e43b2b824f3f27876e672abfe9e438101670aeebaa159d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdos503.isosceles_maximum",
+      "title": "Isosceles sets in dimensions 26, 34 and 42",
+      "file": "missions/erdos-503-isosceles/goal.lean",
+      "natural_language_statement": "For d equal to 26, 34 or 42, the largest size of a finite subset of Euclidean d-space in which each triple of distinct points has at least two equal distances is d(d + 1)/2 + 1. The three maxima are 352, 596 and 904.\n\nPaul Erdős, Some unsolved problems, III.1, p. 244, <https://combinatorica.hu/~p_erdos/1961-22.pdf#page=24>\n\nScope and references, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-503-isosceles/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/EVEN.md>\n\nProof review, <https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Two distances in dimensions congruent to two modulo eight, https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/EVEN.md (problem source, Paul Erdős, Some unsolved problems, III.1, p. 244, https://combinatorica.hu/~p_erdos/1961-22.pdf#page=24)",
+      "tags": [
+        "discrete-geometry",
+        "two-distance-sets",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f3afb09b073336d69758955291f9fa753ce441d2e3b0572e3e872db5c5422385"
+    }
+  ]
+}

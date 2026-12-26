@@ -1587,6 +1587,20 @@
       ]
     },
     {
+      "id": "erdos-503-isosceles",
+      "title": "Isosceles sets in dimensions 26, 34 and 42",
+      "status": "written_unformalized",
+      "source": "https://combinatorica.hu/~p_erdos/1961-22.pdf#page=24",
+      "scope": "For d equal to 26, 34 or 42, the largest size of a finite subset of Euclidean d-space in which each triple of distinct points has at least two equal distances is d(d + 1)/2 + 1. The three maxima are 352, 596 and 904. Let s be a positive integer, d = 8s + 2 and 0 < a < b integers with ab congruent to 2 modulo 4. Every finite subset of Euclidean d-space whose squared distances between distinct points lie in {2a, 2b} has at most d(d + 1)/2 + 1 points.",
+      "difficulty": "advanced",
+      "mission": "erdos-503-isosceles",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/EVEN.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e015c1fcf5511ec52132272f4d57679654e407e4/research/erdos-503-odd/REVIEW.md",
+      "catalogue": [
+        "erdos-503-isosceles"
+      ]
+    },
+    {
       "id": "erdos-607-line-sizes",
       "title": "Kotesovec’s sharp asymptotic for the number of planar line-size records",
       "status": "lean_complete",

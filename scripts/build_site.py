@@ -191,6 +191,7 @@ PARTIAL_CATEGORIES = {
     "gnrs-edge-sums": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
     "erdos-177-discrepancy": "Combinatorics",
+    "erdos-503-isosceles": "Graph theory and discrete geometry",
     "erdos-unit-distance-moments": "Graph theory and discrete geometry",
     "erdos-turan-additive-basis": "Number theory, packing and partitions",
     "arithmetic-kakeya": "Number theory, packing and partitions",
@@ -422,6 +423,7 @@ STATUS_LABEL_SLUGS = {
     "Order-three symmetry in quadratic 3-to-1 functions": "quadratic-triplicate-functions",
     "Guy’s Sylver Coinage Question 11": "sylver-coinage-grundy-four",
     "Erdős–Herzog–Piranian disk-covering conjecture": "erdos-509-disk-covering",
+    "Isosceles sets in three even dimensions": "erdos-503-isosceles",
     "Erdős’s planar unit-distance problem (partial)": "erdos-unit-distance-moments",
     "Erdős–Turán additive basis conjecture (partial)": "erdos-turan-additive-basis",
     "Erdős’s primorial gap problem": "erdos-854-primorial-gaps",
@@ -1254,7 +1256,9 @@ class Builder:
         for node in nodes(value):
             if node.get("t") == "Link":
                 href = node["c"][2][0]
-                if source:
+                if href.startswith(f"{REPOSITORY}/blob/main/results/"):
+                    href = href.removeprefix(f"{REPOSITORY}/blob/main/")
+                elif source:
                     href = posixpath.normpath(posixpath.join(posixpath.dirname(source), href))
                 match = re.match(r"results/([^/]+)(?:/|$)", href)
                 if match:
