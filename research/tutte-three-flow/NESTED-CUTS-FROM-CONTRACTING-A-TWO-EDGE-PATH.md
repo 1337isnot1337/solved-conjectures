@@ -1,0 +1,37 @@
+# Nested cuts from contracting a two-edge path
+
+Let $`G`$ be a simple four-edge-connected graph, and let $`u,v,w`$ be distinct quintic vertices with edges $`uv,vw`$. Let $`Q`$ contract these two edges, retaining any loop formed by $`uw`$. Suppose $`G`$ has no nowhere-zero three-flow. If $`Q`$ has a circular $`r`$-flow with $`2\le r<3`$, there is a vertex set $`S`$ disjoint from $`\{u,v,w\}`$ with the following properties.
+
+* All three neighbors of $`v`$ other than $`u,w`$ belong to $`S`$.
+* The two nontrivial cuts at $`S`$ and $`S\cup\{v\}`$ have respective sizes $`m`$ and $`m-1`$, where $`m\equiv2\pmod3`$ and $`5\le m\le r/(3-r)`$.
+* The only edges at $`v`$ crossing the second cut are the contracted edges $`uv,vw`$.
+
+Consequently a contraction with circular flow index strictly below $`8/3`$ identifies two edges of a nontrivial four-cut with a common end. If $`G`$ is globally vertex-minimum among loopless four-edge-connected multigraphs without a three-flow, allowing parallel edges, this happens for at most **eight unordered paths in the entire graph**. Indeed such a minimum has at most two nontrivial unoriented four-cuts. On each shore of a four-cut at most two vertices own exactly two crossing edges, and those two edges determine the path. Thus in a quintic minimum on $`n`$ vertices at least $`10n-8`$ two-edge path contractions have circular flow index in $`[8/3,3]`$. Contracting these edges preserves four-edge connectivity and decreases the number of vertices. Discarding any resulting loop for comparison with the minimum and then restoring its arbitrary nonzero current gives the upper bound. With no nontrivial four-cut the interval applies to every such contraction. [The global four-cut bound](TWO-COPIES-OF-A-MISSING-FOUR-PORT-TYPE.md).
+
+## Rounding the circular flow
+
+Orient $`Q`$ along the given circular flow and scale the positive currents to the interval $`[3/r,3-3/r]`$. Write them as $`1+y`$, where $`\delta=3/r-1\le y\le1-\delta`$. With $`\partial`$ the ordinary signed incidence matrix, $`\partial y=-\partial\mathbf1`$. The integral circulation theorem with integral demands and box $`[0,1]`$ supplies $`x\in\{0,1\}^{E(Q)}`$ with this same divergence. Reversing the arcs with $`x=1`$ produces a modulo-three orientation $`D`$, because its signed current in the former reference direction is $`1-2x\equiv1+x\pmod3`$.
+
+If a cut originally has $`a`$ outward and $`b`$ inward arcs, it now has $`2a-b`$ outward arcs. This is also the sum of $`1-y`$ on originally outward arcs and $`y`$ on originally inward arcs, so it is at least $`\delta(a+b)`$. Reversing the shore gives the same bound for the inward arcs. In particular $`D`$ is strongly connected. The counts across each cut are unchanged under any reorientation preserving all integer outdegrees of $`Q`$.
+
+## The orientations with the same outdegrees
+
+Unfold $`Q`$ to $`H=G-\{uv,vw\}`$, where only the two edges are removed. Record the outdegrees $`(x_u,x_v,x_w)`$ before restoring those edges. The three residual degrees are $`(4,3,4)`$. Hold the outside outdegrees fixed and the sum $`q=x_u+x_v+x_w`$ equal to the outdegree of the merged vertex in $`D`$. If $`uw`$ is present, it contributes one to that sum in either direction. Since the merged degree is eleven, $`q\equiv1\pmod3`$.
+
+The attainable triples are exactly the integer points satisfying their fixed sum and one closed integer interval per coordinate. Indeed an integral outdegree list $`b`$ is orientable precisely when its sum is the edge count and $`\sum_{i\in X} b_i\ge |E(H[X])|`$ for every vertex set $`X`$. This follows by matching each edge to one slot at the endpoint that will be its tail. Here each inequality yields a bound on one coordinate, a bound on the sum of two, or a constant test that the initial orientation passes. At fixed total a bound on two is a bound on the third.
+
+The attained triples span a two-dimensional affine plane. To see this, reverse directed cycles of $`D`$, including loops with their two incidences distinguished. Directed cycle vectors of a strongly connected orientation span its ordinary real cycle space. This follows by integrating any weight that vanishes on directed cycles to obtain a vertex potential. The change in a split vertex's outdegree on a cycle reversal is minus the signed divergence of that cycle at the vertex before identification. The graph $`H`$ is connected by four-edge connectivity. Paths in $`H`$ from $`u`$ and $`w`$ to $`v`$ therefore become cycle-space vectors of $`Q`$ whose unfolded divergences are independent. [Affine spans under cycle reversals](CYCLE-REVERSALS-AND-FOUR-EDGE-CONNECTED-REWIRINGS.md#the-affine-span-at-prescribed-outdegrees).
+
+A triple lifts through both deleted edges if and only if $`x_u\ne2`$ and $`x_w\ne2`$. Indeed the four ordinary edges at each end have zero net ternary current precisely at outdegree two. Otherwise the two endpoint equations determine nonzero currents on both path edges. The middle equation follows because the sum of the three equations holds in $`Q`$.
+
+Under failure the integer points thus lie on the two lines $`x_u=2`$ and $`x_w=2`$. There is a point off the intersection on each line by the dimension assertion. Consider the nonzero deviations $`x_u-2`$ and $`x_w-2`$ there. Opposite signs on the two lines are impossible, since combining the two deviations keeps each coordinate in its interval and puts their sum between the two attained sums. Hence all deviations have the same sign $`s\in\{-1,1\}`$. A deviation of size two would allow $`(x_u,x_w)=(2+s,2+s)`$, which belongs to both coordinate intervals and has the already attained sum $`4+2s`$. Thus the deviations all have size one. Dimension two forces the center $`(2,2)`$ to be present. Its middle outdegree is either zero or three because $`q\equiv1\pmod3`$. After reversing every orientation if necessary, the three attainable triples are precisely
+```math
+ (2,0,2),\qquad (1,1,2),\qquad (2,1,1).
+```
+The reversal preserves the lower bounds in both directions across each quotient cut.
+
+## Extracting the two physical cuts
+
+Choose an orientation attaining $`(2,0,2)`$. In $`H`$ the vertex $`v`$ is a sink. If two arc-disjoint paths could start at $`\{u,w\}`$ and end at $`v`$, reversing both would give middle outdegree two while preserving the fixed outdegrees in $`Q`$. Hence the directed unit-capacity cut theorem supplies a set $`Y`$ containing $`v`$, missing $`u,w`$, with at most one entering arc. At least two of the three distinct neighbors of $`v`$ in $`H`$ must already lie in $`Y`$. Thus $`S=Y-\{v\}`$ is a nonempty proper shore of $`Q`$. Strong connectivity requires an arc entering $`S`$. Because $`v`$ is a sink, that arc also enters $`Y`$. It uses up the entire entering capacity, so no neighbor outside $`Y`$ can send an arc to $`v`$. All three ordinary neighbors lie in $`S`$.
+
+The quotient cut at $`S`$ agrees with its original physical cut. It has exactly one entering arc, so the rounding bound gives $`\delta m\le1`$. Its signed divergence is $`m-2\equiv0\pmod3`$. Adjoining $`v`$ removes three crossing edges and adds precisely $`uv,vw`$. Both cuts have at least two vertices on either side, and four-edge connectivity gives $`m-1\ge4`$. For $`r<8/3`$ the only allowed width is $`m=5`$, as asserted. Existence of the nested cuts is necessary for failure of this lifting argument; proving a simultaneous lift at index three remains open.
