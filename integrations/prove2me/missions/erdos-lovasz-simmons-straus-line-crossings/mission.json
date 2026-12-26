@@ -1,0 +1,44 @@
+{
+  "name": "How many edges can one line cross?",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosLovaszSimmonsStrausLineCrossings.line_crossings_thirds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosLovaszSimmonsStrausLineCrossings",
+      "title": "Line crossings and pairs inside an equitable partition",
+      "file": "Definitions/Def_Prove2MeErdosLovaszSimmonsStrausLineCrossings.lean",
+      "natural_language_statement": "Draw a simple graph on n distinct points of the real plane with no three collinear. Its e edges are straight segments. A line avoiding the vertices crosses an edge when its endpoints lie in opposite open half-planes. Let S(N,m) count pairs within the same class of an equitable partition of N objects into m classes, allowing empty classes.\n\nP. Erdős, L. Lovász, A. Simmons and E. G. Straus, Dissection graphs of planar point sets, Problem 5.3 and Conjecture 5.4, p. 149, <https://users.renyi.hu/~p_erdos/1973-07.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, How many edges can one line cross?, https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/PROOF.md (problem source, P. Erdős, L. Lovász, A. Simmons and E. G. Straus, Dissection graphs of planar point sets, Problem 5.3 and Conjecture 5.4, p. 149, https://users.renyi.hu/~p_erdos/1973-07.pdf#page=11)",
+      "tags": [
+        "geometric-graphs",
+        "discrete-geometry",
+        "line-crossings"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "629eebcb83aff503c2e5f76d13c662e4f368607f6a8a89fb37fcdce840c98ec9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosLovaszSimmonsStrausLineCrossings.line_crossings_thirds",
+      "title": "How many edges can one line cross?",
+      "file": "missions/erdos-lovasz-simmons-straus-line-crossings/goal.lean",
+      "natural_language_statement": "For all positive integers n and p, for either d = 1 or d = 2, and for every such drawing, some line avoiding the vertices crosses C edges with (3p+d)C + S(3n,6p+2d) ≥ 3e.\n\nP. Erdős, L. Lovász, A. Simmons and E. G. Straus, Dissection graphs of planar point sets, Problem 5.3 and Conjecture 5.4, p. 149, <https://users.renyi.hu/~p_erdos/1973-07.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, How many edges can one line cross?, https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/PROOF.md (problem source, P. Erdős, L. Lovász, A. Simmons and E. G. Straus, Dissection graphs of planar point sets, Problem 5.3 and Conjecture 5.4, p. 149, https://users.renyi.hu/~p_erdos/1973-07.pdf#page=11)",
+      "tags": [
+        "geometric-graphs",
+        "discrete-geometry",
+        "line-crossings"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "811aead74ebbd003c4903b59ec343634e53f078038ecdaa82ee7e9c80088871e"
+    }
+  ]
+}

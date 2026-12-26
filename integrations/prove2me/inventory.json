@@ -1211,6 +1211,34 @@
       ]
     },
     {
+      "id": "claw-free-tihany",
+      "title": "Prescribed Tihany splits in claw-free graphs",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1",
+      "scope": "For every finite simple claw-free graph G and every pair of integers 2≤s≤t with χ(G)=s+t−1>ω(G), there is a set of vertices whose induced subgraph needs at least s colors and whose complement in the vertex set induces a subgraph needing at least t colors.",
+      "difficulty": "advanced",
+      "mission": "claw-free-tihany",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-REVIEW.md",
+      "catalogue": [
+        "erdos-628-antiprismatic"
+      ]
+    },
+    {
+      "id": "claw-free-tihany-cliques",
+      "title": "Tihany cliques of every available order in claw-free graphs",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1",
+      "scope": "In every finite simple claw-free graph G with χ(G)>ω(G), for each integer r with 2≤r≤ω(G) there is a clique of exactly r vertices whose deletion leaves chromatic number at least χ(G)−r+1.",
+      "difficulty": "advanced",
+      "mission": "claw-free-tihany-cliques",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-REVIEW.md",
+      "catalogue": [
+        "erdos-628-antiprismatic"
+      ]
+    },
+    {
       "id": "coffey-smith",
       "title": "The Coffey–Smith positive-density coefficient conjecture fails",
       "status": "written_unformalized",
@@ -2176,6 +2204,20 @@
       ]
     },
     {
+      "id": "erdos-hajnal-ordinal-pentagon",
+      "title": "Full independent sets from finite colorings of radius-three balls",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-33.pdf#page=1",
+      "scope": "Every such graph with a finite coloring of each induced radius-three ball has a full independent set. The number of colors can depend on the center. Also, for every such graph and every odd m≥7, either it has a full independent set or it contains an ordinary cycle of length m.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-ordinal-pentagon",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/PENTAGON.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/REVIEW.md",
+      "catalogue": [
+        "erdos-hajnal-ordinal-pentagon"
+      ]
+    },
+    {
       "id": "erdos-hajnal-ordinal-square-chromatic",
       "title": "The mixed ordinal order spectrum for chromatic incompactness",
       "status": "written_unformalized",
@@ -2340,6 +2382,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/REVIEW.md",
       "catalogue": [
         "erdos-linial-moran-dihedral-displacement"
+      ]
+    },
+    {
+      "id": "erdos-lovasz-simmons-straus-line-crossings",
+      "title": "How many edges can one line cross?",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1973-07.pdf#page=11",
+      "scope": "For all positive integers n and p, for either d = 1 or d = 2, and for every such drawing, some line avoiding the vertices crosses C edges with (3p+d)C + S(3n,6p+2d) ≥ 3e.",
+      "difficulty": "advanced",
+      "mission": "erdos-lovasz-simmons-straus-line-crossings",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md",
+      "catalogue": [
+        "erdos-lovasz-simmons-straus-line-crossings"
       ]
     },
     {
@@ -2829,6 +2885,20 @@
       "mission": "erdos-rogers-star-number",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/REVIEW.md",
+      "catalogue": [
+        "erdos-rogers-star-number"
+      ]
+    },
+    {
+      "id": "erdos-rogers-translative-star",
+      "title": "A lower bound at every tile of a translative tiling through dimension five",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1",
+      "scope": "For every integer d from 1 through 5, every such K and X, and every x in X, at least 2^(d+1) − 1 distinct translates in the tiling meet K + x, counting that tile itself.",
+      "difficulty": "advanced",
+      "mission": "erdos-rogers-translative-star",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/TRANSLATES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/REVIEW.md",
       "catalogue": [
         "erdos-rogers-star-number"
       ]

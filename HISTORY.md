@@ -1,5 +1,21 @@
 # History
 
+## 26 December 2026 — Full independent sets from finite colorings of radius-three balls
+
+The pentagon relation fails after adding uncountably many Cohen reals. A radius-three coloring argument gives the positive relation for every longer odd cycle in ZFC. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md).
+
+## 26 December 2026 — Prescribed Tihany splits in claw-free graphs
+
+The claw-free case of Erdős 628 admits every prescribed split. The proof includes the companion result for cliques of each size and uses the earlier Schläfli rounding theorem. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/CLAW-REVIEW.md).
+
+## 26 December 2026 — How many edges can one line cross?
+
+Three cuts give two crossing inequalities at every edge count. Companion estimates cover the conjecture through $`k=404`$ and the sharp sparse range $`n\ge23k`$. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md).
+
+## 26 December 2026 — How many translates touch each tile?
+
+[OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/TRANSLATES.md) prove the Erdős–Rogers lower bound at every tile of a translative tiling through dimension five and for zonotopes in all dimensions. The same argument gives Dolbilin’s upper bound on facet-dimensional neighbors in this range. The new Lean goal covers the first assertion through dimension five. [Scope and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/REVIEW.md)
+
 ## 26 December 2026 — The sharp finite coloring number at the successor of aleph omega
 
 Erdős and Hajnal’s upper bound is attained at the successor of aleph omega. The construction uses the stationary families of Magidor and Shelah, with earlier transversal work of Shelah and finite graph constructions of Erdős and Hajnal. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md).
