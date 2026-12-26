@@ -29,7 +29,7 @@ For $`Y=|y|\ge12`$ we use
 ```math
 |1/\mathop{\mathrm{Ai}}(w)|\le 8 Y^{1/4}e^{-0.37Y^{3/2}}.
 ```
-To verify this, put $`\zeta=2w^{3/2}/3`$ with principal powers. The [Airy–Bessel formula](https://dlmf.nist.gov/9.6.E2) and [integral for $`K_{1/3}`$](https://dlmf.nist.gov/10.32.E8) give
+To verify this, put $`\zeta=2w^{3/2}/3`$ with principal powers. The [Airy–Bessel formula](https://dlmf.nist.gov/9.6.E2) and [Bessel integral](https://dlmf.nist.gov/10.32.E8) give
 ```math
 \mathop{\mathrm{Ai}}(w)=\frac{e^{-\zeta}}{2\sqrt\pi\, w^{1/4}}
 \frac1{\Gamma(5/6)}\int_0^\infty e^{-s}s^{-1/6}
