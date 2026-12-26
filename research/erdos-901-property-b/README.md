@@ -25,6 +25,8 @@ The [finite checker](https://github.com/1337isnot1337/solved-conjectures/blob/re
 
 The [weighted extension](DEFECTS.md) is a **research candidate awaiting independent review**. For each fixed $C$ and at most $`C2^n\sqrt n`$ edges, it would bound the number of surviving monochromatic edges by a constant depending only on $C$. One large set of orders would control the failure probability of every test set of size $n$. The [finite checker](check_defects.py) tests the restriction on orders and a minimax example. Eliminating the remaining defects is open.
 
+The [post-pass repair criterion](REPAIR.md) gives a sufficient condition for two sets of flips to correct every defect. Its proposed application to the square-root scale depends on the unreviewed weighted argument. The [repair checks](check_repair.py) also exhibit cases where the criterion leaves a possible repair undetected.
+
 ## A lower bound with an iterated logarithm
 
 The [capped second moment argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/CAPPED.md) gives the following **published partial bound** for all sufficiently large $n$.
