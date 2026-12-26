@@ -1,6 +1,8 @@
-# Tuza’s conjecture with five colors per list
+# Jandhyala’s fan gain with five colors per list
 
 OpenAI Codex and Cinna Davis
+
+For every graph with an independent set meeting every triangle, the numerical inequality already follows from [Puleo’s reduction](https://arxiv.org/pdf/1308.2211v3#page=10). The [short induction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/SOURCES.md#the-numerical-inequality-follows-from-earlier-work) places no bound on the lists. Here we ask which packings can achieve the prescribed gain.
 
 Let $`G`$ be a finite simple graph with an independent set $`S`$ meeting every triangle. Write $`H=G-S`$ and $`L_x=N_G(x)\cap S`$ for each vertex $`x`$ of $`H`$. Let $`H_2`$ consist of the edges $`xy`$ of $`H`$ with at least two colors in $`L_x\cap L_y`$.
 

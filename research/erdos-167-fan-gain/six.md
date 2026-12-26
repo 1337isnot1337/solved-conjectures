@@ -1,14 +1,16 @@
-# Tuza’s conjecture with six colors per list
+# Jandhyala’s fan gain with six colors per list
 
 OpenAI Codex and Cinna Davis, 26 December 2026
 
 This proof uses the [five-list argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/five.md) for the definitions, the reduction to a cover and the analysis of assignments at one vertex. See Vamshi Jandhyala’s [gain bound](https://hexagonmath.org/pdf/2612.03499v1#page=6) and [question about choosing a packing](https://hexagonmath.org/pdf/2612.03499v1#page=16).
 
+For every graph with an independent set meeting every triangle, the numerical inequality already follows from [Puleo’s reduction](https://arxiv.org/pdf/1308.2211v3#page=10). The [short induction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/SOURCES.md#the-numerical-inequality-follows-from-earlier-work) places no bound on the lists. Here we ask which packings can achieve the prescribed gain.
+
 ## Statement
 
-Let $`S`$` be an independent set meeting every triangle of a finite simple graph `$`G`$`, and put `$`H=G-S`$`. At each vertex `$`x`$` of `$`H`$` let `$`L_x=N_G(x)\cap S`$`. Let `$`H_2`$` consist of the edges of `$`H`$ whose endpoint lists share at least two colors.
+Let $`S`$ be an independent set meeting every triangle of a finite simple graph $G$, and put $H=G-S$. At each vertex $x$ of $H$ let $L_x=N_G(x)\cap S$. Let $H_2$ consist of the edges of $`H`$ whose endpoint lists share at least two colors.
 
-**Theorem.** Suppose that at every vertex $`x`$` of `$`H`$` either `$`|L_x|\le6`$` or `$`d_{H_2}(x)\le4`$`. Fix the set `$`P`$` of base edges of any maximum triangle packing. There is a proper list coloring of `$`P`$` and an allowed set `$`T`$` with gain at least `$`|D|`$`. In particular `$`\tau(G)\le2\nu(G)`$.
+**Theorem.** Suppose that at every vertex $`x`$ of $H$ either $|L_x|\le6$ or $d_{H_2}(x)\le4$. Fix the set $P$ of base edges of any maximum triangle packing. There is a proper list coloring of $P$ and an allowed set $T$ with gain at least $|D|$. In particular $`\tau(G)\le2\nu(G)`$.
 
 The proof has three steps. A weighted independent-set estimate bounds the best gain for one coloring. We then average over colorings of the same edge set. To compare the gains and losses at the two ends of an edge we exchange an alternating path between two colorings. The local estimates at one vertex reduce to assigning distinct colors to at most five edges. The cases with exactly one missing color take most of the argument.
 
@@ -92,7 +94,7 @@ At a center receiving a credit for each of its c marks hit, give the following c
 
 Here infrequent means not frequent. For zero or five active edges set both entries to zero. There can be no hit in those cases.
 
-We charge two costs. We will prove that their total expectation over the whole graph is at least the expected total credit. For the first cost fix an edge $`xy`$` of `$`D`$`. At x omit the insertion along xy from the closure defining R_x and call the resulting set J. If `$`t_x=1`$` and `$`U_y\cap J\subseteq U_x`$`, charge p to x using the table for the star **with xy held fixed**. In this smaller star use the number h of assigned colors in J, degree `$`d_x-1`$, and the frequency among assignments with the color of xy fixed. The same rule applies separately at y. For h = 0 the price is zero. The smaller star uses the original missing sets, keeping the color of xy occupied. It has the same conditioning and factorization properties as the original one by applying the star argument with that color removed from the center’s available list.
+We charge two costs. We will prove that their total expectation over the whole graph is at least the expected total credit. For the first cost fix an edge $`xy`$ of $D$. At x omit the insertion along xy from the closure defining R_x and call the resulting set J. If $t_x=1$ and $U_y\cap J\subseteq U_x$, charge p to x using the table for the star **with xy held fixed**. In this smaller star use the number h of assigned colors in J, degree $`d_x-1`$, and the frequency among assignments with the color of xy fixed. The same rule applies separately at y. For h = 0 the price is zero. The smaller star uses the original missing sets, keeping the color of xy occupied. It has the same conditioning and factorization properties as the original one by applying the star argument with that color removed from the center’s available list.
 
 For the second cost, fix y, condition on the colors off its star and also fix the inactive assignments at y, exactly as in the five-list proof. Each active edge e incident with y has a fixed set A_e of possible choices in R_y, namely the colors in R_y and the opposite list unused at the opposite end off e. They admit all assignments of distinct representatives. For each representative i of e occurring in at least one assignment let N count these assignments with e = i and K those among them with e in D. We have K > 0. Indeed the fan reaches i by an insertion, and we can free the preceding color at y while keeping i assigned to e. The cost summed over these N assignments at y is
 
