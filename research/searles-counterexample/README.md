@@ -58,3 +58,7 @@ The [unrestricted seven-atom census](https://github.com/farilyaz/MathProofs/blob
 ## Discovery and review status
 
 The example arose from a search over six-weight circular residue orders, followed by lifting a residue pattern to an ordinary subset-sum order with two binary weights. The exact certificate is independent of the search. This is a research submission pending independent review. Searches of the upstream catalogue, the primary-source identifier, and the conjecture name did not identify an earlier match for this counterexample.
+
+## Even dimensions
+
+The [uniform construction](EVEN.md) gives both strict inequalities in every even dimension from eight onward. [Replay the finite examples](verify_even.py).
