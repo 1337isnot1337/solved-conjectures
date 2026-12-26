@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 26 December 2026
 
-**For every $`n\ge 26`$ there is a simple graph on $`n`$ vertices with $`2n-7`$ edges, girth six and minimum degree three in which every nonempty proper induced subgraph has a vertex of degree at most two.** We give examples at orders 14 and 24 as well. All the examples just described are bipartite except the one at 27.
+**For every $`n\ge24`$ there is a simple graph on $`n`$ vertices with $`2n-7`$ edges, girth six and minimum degree three in which every nonempty proper induced subgraph has a vertex of degree at most two.** The only smaller orders at least ten for which this holds are 14, 20 and 22.
 
 This answers the unnumbered infinitude question on p. 199 of *Cycles in graphs without proper subgraphs of minimum degree 3* (1988), <https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5>. The authors had already excluded $`2n-6`$ edges and stated existence for infinitely many orders at $`2n-8`$. Their Example 5 on p. 198 explains why we read “proper subgraph” as a subgraph on fewer vertices, equivalently a proper induced subgraph for this purpose. See <https://users.renyi.hu/~p_erdos/1988-06.pdf#page=4>. The separate cycle-length conjecture on p. 195 has $`2n-2`$ edges.
 
@@ -25,14 +25,18 @@ Deleting one edge from the Heawood graph leaves a graph in which no subgraph has
 
 Conversely, reversing a deletion order shows that every graph attaining $`2n-7`$ above order 14 under the induced condition contains this same starting graph as an induced subgraph. At equality the whole graph has minimum degree three. Under the literal condition, deleting an edge between vertices of degree at least four would preserve this minimum. The resulting restrictions rule out every possible final insertion.
 
-The order bound 26 is sufficient. We do not claim it is the least possible threshold or give a complete list of orders for the induced condition.
+## Exact orders under the induced condition
+
+The least threshold is **24**. Among finite simple graphs of girth at least six in which every nonempty proper induced subgraph has a vertex of degree at most two, the maximum edge count for $`n\ge10`$ is $`2n-7`$ exactly at $`n=14,20,22`$ and every $`n\ge24`$. At all other orders in this range it is $`2n-8`$. The host may have minimum degree below three.
+
+OpenAI Codex found examples at 20, 22, 24 and 25 by a finite search. The companion proof verifies their incidence lists and excludes the missing orders, including 23, by hand. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-girth-six/FINITE.md>.
 
 ## Proof and checks
 
 * Written proof and explicit constructions, <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-girth-six/PROOF.md>
 * Source checks, mathematical review and limits of the literature search, <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-girth-six/REVIEW.md>
 
-OpenAI Codex developed the constructions and the classification, wrote the proof and checked the arguments in separate review passes. The finite cases are given directly. This is a written proof. It uses no computational enumeration.
+OpenAI Codex developed the constructions and proofs and checked the arguments in separate review passes. The original proof gives a sufficient threshold of 26. The finite search for the companion paper supplied four incidence lists. Direct verification of the lists and the exclusion arguments in that paper suffice to establish the least threshold. Both papers are written mathematics.
 
 <details>
 <summary>Citation</summary>
