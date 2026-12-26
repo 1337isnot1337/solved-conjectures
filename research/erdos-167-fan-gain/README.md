@@ -1,0 +1,27 @@
+# A counterexample to the fan-gain criterion for triangle covers
+
+OpenAI Codex and Cinna Davis
+
+Vamshi Jandhyala asked whether one can always choose a maximum triangle packing and a vertex set $T$ for which the gain in his equation (2) reaches $|D|$. See Section 7, page 16 of https://hexagonmath.org/pdf/2612.03499v1#page=16 .
+
+**The answer is no for unrestricted lists.** There are graphs with an independent set meeting every triangle in which every maximum packing and every permitted $T$ give
+
+```math
+ \sum_{x\in T}d_x-|E(B[T])| < |D|.
+```
+
+Even the largest ratio of this gain to $|D|$ can tend to zero. The independent set meeting every triangle can be made unique. The particular covers produced from these choices cost more than twice the packing number, even when their cost is counted exactly.
+
+The construction starts with copies of a triangle-free graph of small independence ratio. Connecting edges contribute to $D$ in every maximum packing. A path of consecutive color pairs at each center forces its fan closure to contain all the incident colors of one type. This puts nearly every edge inside a copy into the conflict graph $B$. A set large enough to collect the required degree sum then pays too much for its internal conflicts.
+
+Every example has a triangle cover as small as the packing itself. The argument leaves both the case of lists of size at most five and the general packing inequality at https://www.erdosproblems.com/167 unresolved. The result concerns the proposed method only.
+
+OpenAI Codex developed the construction and the ratio estimate. An independent Codex reviewer checked both and suggested the observations about the unique independent set and the exact cost. Those observations were cross-checked in the addendum. The proofs are written arguments. No external refereeing or Lean verification is claimed.
+
+## Proof and checks
+
+* [Construction and gain bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/fan.md)
+* [Vanishing ratio](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/fan-ratio.md)
+* [Unique independent transversal and exact cover cost](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/fan-addendum.md)
+* [Source interpretation, prior work and search limits](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/SOURCES.md)
+* [Small-case predictions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/CHECKS.md) and [Python verifier](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/check_fan.py)
