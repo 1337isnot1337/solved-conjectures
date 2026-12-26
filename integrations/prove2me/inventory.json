@@ -2120,6 +2120,34 @@
       ]
     },
     {
+      "id": "erdos-revesz-favourite-sites-cubic-order",
+      "title": "Cubic logarithmic growth of the number of distinct favourite sites",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2",
+      "scope": "For the same simple symmetric walk, Dₙ is integrable for each n. Its expectation lies between positive constant multiples of (log n)³ for all sufficiently large n. There are deterministic real numbers 0 < c < C such that almost surely c(log n)³ ≤ Dₙ ≤ C(log n)³ for all sufficiently large n. Almost surely log Dₙ divided by log log n tends to 3.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-favourite-sites-cubic-order",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/GROWTH.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-favourite-sites"
+      ]
+    },
+    {
+      "id": "erdos-revesz-favourite-sites-polylog",
+      "title": "The Erdős–Révész bound for distinct favourite sites",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2",
+      "scope": "There exists a real exponent p > 0 such that, with probability one, there is an integer N ≥ 3 for which every integer n ≥ N satisfies Dₙ < (log n)ᵖ.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-favourite-sites-polylog",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-favourite-sites"
+      ]
+    },
+    {
       "id": "erdos-triangle-free-bipartization-open",
       "title": "Erdős Problem 23 on bipartization of triangle-free graphs",
       "status": "open",
