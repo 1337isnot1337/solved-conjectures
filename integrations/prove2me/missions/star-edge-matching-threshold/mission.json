@@ -1,0 +1,44 @@
+{
+  "name": "The largest equal matchings in a star edge coloring",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeStarEdgeMatchingThreshold.exact_threshold",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeStarEdgeMatchingThreshold",
+      "title": "Equal matching fractions in a balanced bipartite graph",
+      "file": "Definitions/Def_Prove2MeStarEdgeMatchingThreshold.lean",
+      "natural_language_statement": "Take a simple bipartite graph on n vertices per part and a proper edge coloring with t positive color classes, each of size r. Condition A forbids a path or cycle of four edges with just two colors. Condition C adds that every four-cycle is rainbow. The fraction r/n is attainable for a given t if some such graph and coloring realize it. A fraction is unboundedly attainable if it works for arbitrarily large t.\n\nA. Gyárfás and G. N. Sárközy, first question after Theorem 2.2, extremal A interpretation, <https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md>",
+      "source": "OpenAI Codex and Cinna Davis, The largest equal matchings in a star edge coloring, https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md (problem source, A. Gyárfás and G. N. Sárközy, first question after Theorem 2.2, extremal A interpretation, https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6)",
+      "tags": [
+        "graph-theory",
+        "edge-coloring",
+        "matchings"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "3a65f24807dc88d7e17949bfcc6dc7705cc5a8dd9fd8da6f4af32f45653e1215"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeStarEdgeMatchingThreshold.exact_threshold",
+      "title": "The largest equal matchings in a star edge coloring",
+      "file": "missions/star-edge-matching-threshold/goal.lean",
+      "natural_language_statement": "For every t≥1 write s=⌊t/3⌋. Under either A or C, the largest attainable fraction is 3(s+1)(2s+1)/(3s+2)² for t≡2 modulo 3 and (2s+1)/(3s+1) otherwise. This value is attainable with no four-cycles. Under either condition the greatest unboundedly attainable fraction is 2/3.\n\nA. Gyárfás and G. N. Sárközy, first question after Theorem 2.2, extremal A interpretation, <https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md>",
+      "source": "OpenAI Codex and Cinna Davis, The largest equal matchings in a star edge coloring, https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md (problem source, A. Gyárfás and G. N. Sárközy, first question after Theorem 2.2, extremal A interpretation, https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6)",
+      "tags": [
+        "graph-theory",
+        "edge-coloring",
+        "matchings"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5f60eba35511538be7314d15c8a00a134a53a9e87b237c6a9b557ecbb9ed8b1c"
+    }
+  ]
+}

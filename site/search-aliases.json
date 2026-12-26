@@ -1,4 +1,10 @@
 {
+  "erdos-lemniscate-component-deficit": ["Erdős", "Erdos", "lemniscate components", "harmonic measure", "component deficit", "transfinite diameter", "two ovals", "Totik"],
+  "csaki-erdos-revesz-excursion-coverage": ["Erdős", "Erdos", "Csáki", "Csaki", "Révész", "Revesz", "ranked excursions", "excursion lengths", "Hu and Shi", "integral test"],
+  "bollobas-erdos-fixed-irrational": ["Erdős", "Erdos", "Bollobás", "Bollobas", "Thomason", "Pinch", "diameter two", "common neighbors", "common neighbours", "short paths"],
+  "hajnal-singular-cardinal-threshold": ["Erdős", "Erdos", "Hajnal", "Problem 37(A)", "singular cardinal", "almost disjoint family", "ordinal threshold", "Komjáth", "Komjath"],
+  "gyarfas-sarkozy-equal-matchings": ["Erdős", "Erdos", "Gyárfás", "Gyarfas", "Sárközy", "Sarkozy", "star edge coloring", "balanced bipartite graph", "equal matchings", "rainbow cycles"],
+  "erdos-purdy-spherical-triangles": ["Erdős", "Erdos", "Erdős–Purdy", "Erdos Purdy", "spherical points", "Euclidean similarity", "similar triangles", "chord lengths"],
   "pach-raz-solymosi-rigidity": ["János Pach", "Orit Raz", "József Solymosi", "Conjecture 7", "Dixon mechanism", "2507.15679", "SoCG 2026", "unit distances"],
   "baek-laced-cups": ["Jineon Baek", "Erdős–Tuza–Valtr", "Conjecture 5", "cups and caps", "2206.04260", "Erdős 107", "Erdős–Szekeres"],
   "nguyen-splitting": ["Tung H. Nguyen", "Erdős–Hajnal", "2610.24887", "pure blockade", "splittable", "induced paths", "Erdős 61"],

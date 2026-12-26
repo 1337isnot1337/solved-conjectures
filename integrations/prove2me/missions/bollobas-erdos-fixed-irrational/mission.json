@@ -1,0 +1,44 @@
+{
+  "name": "Common neighbors in the fixed irrational construction",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory",
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBollobasErdosFixedIrrational.codegree_deviations_and_short_paths",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBollobasErdosFixedIrrational",
+      "title": "Quadratic phases, three pair counts and half-period bias",
+      "file": "Definitions/Def_Prove2MeBollobasErdosFixedIrrational.lean",
+      "natural_language_statement": "On vertices 1 through p join distinct i,j if the fractional part of α(i−j)² is below d. The simultaneous count includes all t passing both tests with i and j. The common-neighbor count drops i and j. The count of paths of length one or two adds the edge indicator to the common-neighbor count. Divide each count by p. Set r=min(d,1−d) and B=r²/2 for r≤1/4, otherwise B=r/2−1/16−r²/2.\n\nB. Bollobás and P. Erdős, Remark 2, p. 283, <https://users.renyi.hu/~p_erdos/1975-04.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Common neighbors in the fixed irrational construction, https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/PROOF.md (problem source, B. Bollobás and P. Erdős, Remark 2, p. 283, https://users.renyi.hu/~p_erdos/1975-04.pdf#page=3)",
+      "tags": [
+        "graph-theory",
+        "uniform-distribution",
+        "common-neighbors"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8ff2688c861cd71b5be295ed8eb7a73f3220d370cbc57c0f1526e77c4c550d58"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBollobasErdosFixedIrrational.codegree_deviations_and_short_paths",
+      "title": "Common neighbors in the fixed irrational construction",
+      "file": "missions/bollobas-erdos-fixed-irrational/goal.lean",
+      "natural_language_statement": "For every irrational α, 0<d<1, c>1 and η>0, B is positive and there are arbitrarily large k with p=⌊ck⌋>k and a pair for which all three rates are less than d²−2B/5+η. There are also arbitrarily large k and a pair for which all exceed d²+2B/5−η. For 1<c<(3+√5)/2 there is ε₀>0 with 1/√c+ε₀<1 such that for every irrational α there are arbitrarily large k and a pair at p=⌊ck⌋>k with fewer than k short paths simultaneously for every d≤1/√c+ε₀.\n\nB. Bollobás and P. Erdős, Remark 2, p. 283, <https://users.renyi.hu/~p_erdos/1975-04.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Common neighbors in the fixed irrational construction, https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/PROOF.md (problem source, B. Bollobás and P. Erdős, Remark 2, p. 283, https://users.renyi.hu/~p_erdos/1975-04.pdf#page=3)",
+      "tags": [
+        "graph-theory",
+        "uniform-distribution",
+        "common-neighbors"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "afa1f5a07733a001d9bcc8dc6b38e7916f3438ea74c68311d5169908aad27ab6"
+    }
+  ]
+}

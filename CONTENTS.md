@@ -34,6 +34,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **[Erdős–Purdy on similar triangles on a sphere](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/README.md).** Among $`n`$ points on any round two-sphere, at most $`O_\epsilon(n^{12/7+\epsilon})`$ triples have a single prescribed nondegenerate shape. The bound is uniform in the shape and permits all scales. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/PROOF.md)
 - **[Fan gains in triangle packings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/README.md).** A triangle-free list instance with at most 46 colors per list defeats Jandhyala’s gain test for every maximum packing. Six colors per list suffice for the test after recoloring. The general triangle cover conjecture remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/forty-six.md)
 - **[Quantitative bounds for Erdős 450](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/README.md).** For large $`H=\min(n,y/n)`$, the greatest density of integers with a divisor strictly between $`n`$ and $`2n`$ in a translated window of length $`y`$ is within an absolute factor of the density at the origin. The proof also determines the order of $`\log(Y_\epsilon(n)/n)`$ for the eventual length threshold $`Y_\epsilon(n)`$. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/UNIFORM-WINDOW-ORDER.md)
 - **[Erdős–Purdy triangle maxima in even dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/README.md).** For fixed even $`d\ge6`$ and large $`n`$, only equilateral triangles maximize the congruent count. For similarity the winner changes in dimension six precisely at $`n=12k\pm j`$ with composite $`k`$ and $`1\le j\le3`$. The general problem in odd dimensions remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/PROOF.md)
@@ -669,6 +670,36 @@ These entries have later solutions, pending claims or earlier work that affects 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | Arbitrarily large graphs rule out the four-vertex path alternative with the original pure blockade bounds. Stronger examples exclude every pure pair of fixed positive linear width while every induced subgraph on at least two vertices fails to split at any $`0<x\le1/2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/REVIEW.md) |
+
+## How many components can be separated in each degree?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős on bounded loss of lemniscate components](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) | For a finite union of analytic Jordan curves of total capacity one enclosing disjoint closed domains, the optimal component deficit satisfies $`1+\Delta_n\asymp_T1+\sqrt{n\kappa_n}`$. Here $`\kappa_n`$ is the greatest distance of a scaled equilibrium mass $`np_j`$ to an integer. On two explicit ovals the deficit has order $`\sqrt n`$ through odd degrees. | Not formalized | [Two ovals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/PROOF.md) · [All degrees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/ARITHMETIC.md) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/REVIEW.md) |
+
+## When do the longest excursions cover a given fraction?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Csáki–Erdős–Révész on ranked excursions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md) | A series over the occupied positive-rank cells $`(f(n),\lfloor f(n)\log n\rfloor)`$ together with eventual positivity of the ranks decides eventual coverage at each fixed tolerance $`0<x<1`$ for arbitrary deterministic counts. The critical third-logarithm correction is $`3/2`$, with failure at equality. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/REVIEW.md) |
+
+## Can one irrational parameter work at every order?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | For every fixed irrational parameter and interior density there are linear deviations in both directions from the predicted common-neighbor count infinitely often. The proposed short-path guarantee fails at every sufficiently small positive slack. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/REVIEW.md) |
+
+## How long must a test set be to contain a whole member?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | At a singular cardinal $`\mu`$ satisfying $`2^\mu=\mu^+`$, the sharp test order type is $`\mu\cdot\mathrm{cf}(\mu)`$. Below it, ZFC gives test sets missing $`\mu`$ points of every member. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/REVIEW.md) |
+
+## Equal color classes in star edge colorings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Gyárfás–Sárközy on equal matchings under condition A](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) | The largest equal matching fraction allowing arbitrarily many colors is $`2/3`$ under A and under C. The paper determines the maximum for every number of colors and attains it without four-cycles. | Not formalized | [Proof and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) |
 
 ## Hard-core occupancy and the degree sequence
 
