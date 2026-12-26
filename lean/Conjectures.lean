@@ -2685,4 +2685,5 @@ import Conjectures.ErdosRenyiSingularRadii
 import Conjectures.ConwayCroftAngles
 import Conjectures.ErdosSymmetricRootCounts
 import Conjectures.ErdosSaksSosInducedTrees
+import Conjectures.HararyKlaweResidualGraphs
 import Conjectures.ErdosFowlerSosWilsonLines

@@ -4152,6 +4152,10 @@ The Lean module [`ErdosSymmetricRootCounts.lean`](../lean/Conjectures/ErdosSymme
 
 The Lean module [`ErdosSaksSosInducedTrees.lean`](../lean/Conjectures/ErdosSaksSosInducedTrees.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
 
+## Erdős–Harary–Klawe on connected residual graphs
+
+The Lean module [`HararyKlaweResidualGraphs.lean`](../lean/Conjectures/HararyKlaweResidualGraphs.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md).
+
 ## Erdős–Fowler–Sós–Wilson on finite linear spaces
 
 The Lean module [`ErdosFowlerSosWilsonLines.lean`](../lean/Conjectures/ErdosFowlerSosWilsonLines.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-fowler-sos-wilson-lines/FORMALIZATION.md).
