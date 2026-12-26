@@ -1,0 +1,74 @@
+#!/usr/bin/env bash
+# From the repository's lean directory, run
+# lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+work=$(mktemp -d)
+trap 'rm -rf -- "$work"' EXIT
+cd "$work"
+export LEAN_PATH="$work:${LEAN_PATH:-}"
+export LEAN_NUM_THREADS=1
+
+modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo)
+cat > Audit.lean <<'LEAN'
+import GPGeodesics
+import GPValueTwo
+
+open GPInterval Finset
+variable {V : Type*} [Fintype V]
+
+example {ι : Type*} (p : V → ι) :
+    ∃ a b : ℕ, a ≤ b ∧ ∀ k,
+      (∃ D, Orients (fun u v => p u ≠ p v) D ∧ score D = k) ↔ a ≤ k ∧ k ≤ b :=
+  multipartite_spectrum p
+
+variable [DecidableEq V] (U : Arcs V) (X : Finset V)
+  (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+  (adj : ∀ u ∈ X, ∀ v, U u v ↔ v ∉ X)
+include sym loopless adj
+
+example (size : 2 ≤ X.card)
+    (cases : HasPath U univ ∨ (univ \ X).card + 1 < X.card) :
+    ∃ a b : ℕ, a ≤ b ∧ ∀ k, (∃ D, Orients U D ∧ score D = k) ↔ a ≤ k ∧ k ≤ b :=
+  join_spectrum U X sym loopless adj size cases
+
+example (size : (univ \ X).card ≤ X.card + 1) :
+    ∃ a b : ℕ, a ≤ b ∧ ∀ k, (∃ D, Orients U D ∧ score D = k) ↔ a ≤ k ∧ k ≤ b :=
+  large_join_spectrum U X sym loopless adj size
+
+example (size : 2 ≤ X.card) (path : HasPath U univ) (k : ℕ) :
+    (∃ D, Orients U D ∧ score D = k) ↔ 2 ≤ k ∧ k ≤ X.card + cap U (univ \ X) :=
+  traceable_spectrum U X ⟨sym,adj⟩ loopless size path k
+
+omit loopless in
+example (pos : 1 ≤ (univ \ X).card) (big : (univ \ X).card + 1 < X.card) :
+    (∃ D, Orients U D ∧ score D = 2) ↔
+      X.card = 4 ∧ (univ \ X).card = 2 ∧ ∀ a ∉ X, ∀ b ∉ X, ¬ U a b :=
+  Two.large_join_two U X ⟨sym,adj⟩ pos big
+
+omit sym loopless adj in
+example {ι : Type*} [DecidableEq ι] (p : V → ι) (i : ι)
+    (part : ∀ v, v ∈ X ↔ p v = i)
+    (largest : ∀ j, (univ.filter (fun v => p v = j)).card ≤ X.card)
+    (pos : 1 ≤ (univ \ X).card) :
+    (∀ k, 2 ≤ k → k ≤ Fintype.card V → ∃ D, Orients (fun a b => p a ≠ p b) D ∧ score D = k) ↔
+      X.card ≤ (univ \ X).card + 1 ∨
+        (X.card = 4 ∧ (univ \ X).card = 2 ∧ ∀ a ∉ X, ∀ b ∉ X, p a = p b) :=
+  Two.multipartite_full p i X part largest pos
+LEAN
+lean --version | grep -F 'version 4.35.0,'
+for module in "${modules[@]}"; do
+    cp "$here/$module.lean" .
+    lean -j1 -M2200 -DwarningAsError=true -o "$module.olean" "$module.lean"
+    case "$module" in
+        GPShortJoins|GPLongJoins|GPValueTwo) prefix=GPInterval.Two ;;
+        *) prefix=GPInterval ;;
+    esac
+    awk -v ns="$prefix" '/^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
+done
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 80
+lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
+allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 80
+echo 'Checked six conclusions and 80 axiom reports.'
+leanchecker -v "${modules[@]}"
