@@ -1,5 +1,25 @@
 # History
 
+## 26 December 2026 — Uniform families without weak Δ-systems of three sets
+
+The construction gives a superpolynomial family at the squared logarithm and a uniform bound in the sparse range. A converse determines the leading constant for the binary construction. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/REVIEW.md).
+
+## 26 December 2026 — Countable coloring under the transversal hypothesis
+
+The paper proves the positive implication for countable strong valency, explains both relative consistency bounds and preserves the earlier local coloring argument. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/SOURCES.md).
+
+## 26 December 2026 — An adjacent gcd liminf above one half
+
+The paper disproves the proposed sharp constant, gives a universal upper bound and proves attainment. It credits the finite pattern of Erdős, Freud and Hegyvári and the upper bound reported by Ji. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/REVIEW.md).
+
+## 26 December 2026 — Signed Cesàro sums under the gap and size bounds of Erdős and Hanani
+
+The paper resolves both alternatives in Problem 4 and gives a counterexample with no zero terms to the general signing conjecture. It separates the earlier examples without growth restrictions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/REVIEW.md).
+
+## 26 December 2026 — Full rays of rearranged dot products with forced cycle lengths
+
+One pair answers both questions. The paper separates the full ray from the short consequence of Young’s earlier example about involutions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/REVIEW.md).
+
 ## 26 December 2026 — Monochromatic clique covers of three-coloured complete graphs
 
 The paper gives the exact eventual maximum and all equality cases for monochromatic edge covers. The same five-part family appeared earlier in work on monochromatic triangles. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md).

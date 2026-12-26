@@ -1715,6 +1715,20 @@
       ]
     },
     {
+      "id": "erdos-adjacent-gcd-liminf",
+      "title": "An adjacent gcd liminf above one half",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1983-02.pdf#page=2",
+      "scope": "There is a permutation a of all positive integers such that the limit inferior, as i tends to infinity through positive integers, of gcd(a(i),a(i+1))/i equals 125/248.",
+      "difficulty": "advanced",
+      "mission": "erdos-adjacent-gcd-liminf",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8f1184a374e681823547cb01e4aeb3cf825340f2/research/erdos-adjacent-gcd-permutations/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8f1184a374e681823547cb01e4aeb3cf825340f2/research/erdos-adjacent-gcd-permutations/REVIEW.md",
+      "catalogue": [
+        "erdos-adjacent-gcd-permutations"
+      ]
+    },
+    {
       "id": "erdos-arbitrary-cardinal-bipartization",
       "title": "Erdős’s arbitrary-cardinal bipartization conjecture",
       "status": "written_unformalized",
@@ -1854,6 +1868,20 @@
       "mission": "erdos-galvin-hajnal-shelah-graph-avoidance"
     },
     {
+      "id": "erdos-galvin-hajnal-strong-valency",
+      "title": "Countable coloring under the transversal hypothesis",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf#page=17",
+      "scope": "Under the transversal hypothesis, every family of ℵ₁-element subsets of V with countable strong valency admits one coloring of V by natural numbers such that every edge contains two vertices of different colors.",
+      "difficulty": "advanced",
+      "mission": "erdos-galvin-hajnal-strong-valency",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b2657683d796491395c2661fc4c5d1e44eba4840/research/erdos-galvin-hajnal-strong-valency/TRANSVERSALS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b2657683d796491395c2661fc4c5d1e44eba4840/research/erdos-galvin-hajnal-strong-valency/SOURCES.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-strong-valency"
+      ]
+    },
+    {
       "id": "erdos-girth-six-induced",
       "title": "The girth-six question of Erdős, Faudree, Gyárfás and Schelp",
       "status": "written_unformalized",
@@ -1962,6 +1990,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hammer-838/DENSITY.md",
       "catalogue": [
         "erdos-hammer-838"
+      ]
+    },
+    {
+      "id": "erdos-hanani-problem-four",
+      "title": "Signed Cesàro sums under the gap and size bounds of Erdős and Hanani",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1962-11.pdf#page=11",
+      "scope": "There is an L-series with δ = 1 such that nᵢ₊₁ − nᵢ = o(nᵢ^(9/16)), a(nᵢ) = o(nᵢ^(7/16)) and SC(a) is exactly the set of even integers.\n\nThere is a sequence of natural numbers a with a₀ = 0, aⱼ ≥ 1 at every positive index j and aⱼ = o(j) such that SC(a) consists of all and only the even integers.",
+      "difficulty": "advanced",
+      "mission": "erdos-hanani-problem-four",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d329e9680903f8b507fd59a67d0b14b86ccc8006/research/erdos-hanani-signed-cesaro/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d329e9680903f8b507fd59a67d0b14b86ccc8006/research/erdos-hanani-signed-cesaro/REVIEW.md",
+      "catalogue": [
+        "erdos-hanani-signed-cesaro"
       ]
     },
     {
@@ -2351,6 +2393,34 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/SOURCES.md",
       "catalogue": [
         "erdos-vertex-critical-orientations"
+      ]
+    },
+    {
+      "id": "erdos-weak-delta-sparse-uniform",
+      "title": "Uniform families without weak Δ-systems of three sets",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1978-08.pdf#page=5",
+      "scope": "For any sequence of natural numbers k(n) with k(n)/log₂ n tending to infinity and log₂ k(n)/log₂ n tending to zero, and each ε > 0, every sufficiently large n admits a nonempty k(n)-uniform family F on n points without a weak Δ-system of three sets such that log₂ |F| ≥ (√2 − ε)√(k(n) log₂ n).\n\nFor every real b > 1 there is a constant c > 0 such that for every sufficiently large integer n there exists a family of more than n^(2+c) distinct sets of size ⌊(log_b n)²⌋ on n points containing no weak Δ-system of three sets.",
+      "difficulty": "advanced",
+      "mission": "erdos-weak-delta-sparse-uniform",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/REVIEW.md",
+      "catalogue": [
+        "erdos-szemeredi-weak-delta-systems"
+      ]
+    },
+    {
+      "id": "erdos-weiss-unbounded-cycle-lengths",
+      "title": "Full rays of rearranged dot products with forced cycle lengths",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1983-04.pdf#page=9",
+      "scope": "There are positive sequences a strictly increasing to infinity and x strictly decreasing to zero with finite D and no two increasing index subsequences whose paired products tend to zero and have infinite sum. Every cost is at least D, and every value from D through infinity is realized using only finite cycles. A unique permutation has cost D + 1. It has infinitely many fixed points and exactly one cycle of each length ≥ 2. For any integer r ≥ 1, permutations all of whose cycles have length at most r and whose cost is at most D + 1 have cost at most D + 1 − 1/(r+1)!.",
+      "difficulty": "advanced",
+      "mission": "erdos-weiss-unbounded-cycle-lengths",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/REVIEW.md",
+      "catalogue": [
+        "erdos-weiss-dot-product-rearrangements"
       ]
     },
     {

@@ -1,0 +1,43 @@
+{
+  "name": "Full rays of rearranged dot products with forced cycle lengths",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosWeiss.full_ray_with_unique_all_lengths_realization",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosWeiss",
+      "title": "Extended costs and finite cycles",
+      "file": "Definitions/Def_Prove2MeErdosWeiss.lean",
+      "natural_language_statement": "For a permutation σ of the natural numbers, let C(σ) be the extended nonnegative sum of aᵢ x_{σ(i)} and let D be the identity cost. Period zero means a point belongs to an infinite cycle. Otherwise the period is its cycle length.\n\nP. Erdős and G. Weiss, Dot product rearrangements (1983), p. 417, Question 1 and the preceding Note, <https://users.renyi.hu/~p_erdos/1983-04.pdf#page=9>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Full rays of rearranged dot products with forced cycle lengths, https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/PROOF.md (problem source, P. Erdős and G. Weiss, Dot product rearrangements (1983), p. 417, Question 1 and the preceding Note, https://users.renyi.hu/~p_erdos/1983-04.pdf#page=9)",
+      "tags": [
+        "analysis",
+        "permutations",
+        "infinite-series"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "382f28ff7ab704874338ddc223f0b091139ec8b2549e4ea549c55f9cac51a80b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosWeiss.full_ray_with_unique_all_lengths_realization",
+      "title": "Full rays of rearranged dot products with forced cycle lengths",
+      "file": "missions/erdos-weiss-unbounded-cycle-lengths/goal.lean",
+      "natural_language_statement": "There are positive sequences a strictly increasing to infinity and x strictly decreasing to zero with finite D and no two increasing index subsequences whose paired products tend to zero and have infinite sum. Every cost is at least D, and every value from D through infinity is realized using only finite cycles. A unique permutation has cost D + 1. It has infinitely many fixed points and exactly one cycle of each length ≥ 2. For any integer r ≥ 1, permutations all of whose cycles have length at most r and whose cost is at most D + 1 have cost at most D + 1 − 1/(r+1)!.\n\nP. Erdős and G. Weiss, Dot product rearrangements (1983), p. 417, Question 1 and the preceding Note, <https://users.renyi.hu/~p_erdos/1983-04.pdf#page=9>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Full rays of rearranged dot products with forced cycle lengths, https://github.com/1337isnot1337/solved-conjectures/blob/4dd7b0fa002ebaadadd51a2ee2ca3b853430e733/research/erdos-weiss-dot-product-rearrangements/PROOF.md (problem source, P. Erdős and G. Weiss, Dot product rearrangements (1983), p. 417, Question 1 and the preceding Note, https://users.renyi.hu/~p_erdos/1983-04.pdf#page=9)",
+      "tags": [
+        "analysis",
+        "permutations",
+        "infinite-series"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "52c648f596583b0864db4cdfdee583177598cf29d97e99f7db1c23f9e73a378b"
+    }
+  ]
+}
