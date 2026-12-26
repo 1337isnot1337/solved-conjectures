@@ -1,0 +1,43 @@
+{
+  "name": "The sharp root radius for polynomials with prescribed critical points",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosCriticalPoints.sharp_uniform_radius",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosCriticalPoints",
+      "title": "Uniform radius for prescribed critical points",
+      "file": "Definitions/Def_Prove2MeErdosCriticalPoints.lean",
+      "natural_language_statement": "A real number R is a uniform radius if for every integer n ≥ 1 and every list of n complex numbers in the closed unit disk there is a complex polynomial of degree exactly n+1 with every root of modulus at most R and with derivative zero at each listed point. Repetitions are allowed. A repeated point imposes the same vanishing condition each time.\n\nP. Erdős, Problems and results on polynomials and interpolation (1983), Question I.5(a) on p. 491, <https://users.renyi.hu/~p_erdos/1983-24.pdf#page=7>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp root radius for polynomials with prescribed critical points, https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/PROOF.md (problem source, P. Erdős, Problems and results on polynomials and interpolation (1983), Question I.5(a) on p. 491, https://users.renyi.hu/~p_erdos/1983-24.pdf#page=7)",
+      "tags": [
+        "complex-analysis",
+        "polynomials",
+        "critical-points"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5ab370d4eaede2879c33de2ed32d04ead94be557f714b7fb9f9304ace0ee1ebd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosCriticalPoints.sharp_uniform_radius",
+      "title": "The sharp root radius for polynomials with prescribed critical points",
+      "file": "missions/erdos-critical-points-sharp-radius/goal.lean",
+      "natural_language_statement": "The set of uniform radii has least element √3.\n\nP. Erdős, Problems and results on polynomials and interpolation (1983), Question I.5(a) on p. 491, <https://users.renyi.hu/~p_erdos/1983-24.pdf#page=7>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp root radius for polynomials with prescribed critical points, https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/PROOF.md (problem source, P. Erdős, Problems and results on polynomials and interpolation (1983), Question I.5(a) on p. 491, https://users.renyi.hu/~p_erdos/1983-24.pdf#page=7)",
+      "tags": [
+        "complex-analysis",
+        "polynomials",
+        "critical-points"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "acfa873be1733caa0820aa976f032af7dd7cd17753af0c63f28ade554b8d5b69"
+    }
+  ]
+}
