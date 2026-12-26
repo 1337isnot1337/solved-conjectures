@@ -1,0 +1,43 @@
+{
+  "name": "Retaining the dichromatic number in a balanced complete multipartite graph",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosVertexCriticalOrientations.balanced",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosVertexCriticalOrientations",
+      "title": "Dichromatic number and simultaneous edge deletions",
+      "file": "Definitions/Def_Prove2MeErdosVertexCriticalOrientations.lean",
+      "natural_language_statement": "An orientation chooses one direction per undirected edge. A dicoloring has no monochromatic directed cycle. The graph parameter is the least number of colors sufficient for every orientation. A graph is vertex-critical at k when its value is k and deleting any one vertex lowers it. The deletion set D(e,k) records the possible numbers of edges removed at once from any such e-edge simple graph while keeping value k in a spanning subgraph.\n\nPaul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, <https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/BALANCED.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Retaining the dichromatic number in a balanced complete multipartite graph, https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/BALANCED.md (problem source, Paul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17)",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "graph-coloring"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c1e808cf1adb9be0858fd5c47e66d7203b321db81474a6512a141f48b481e088"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosVertexCriticalOrientations.balanced",
+      "title": "Retaining the dichromatic number in a balanced complete multipartite graph",
+      "file": "missions/erdos-balanced-dichromatic/goal.lean",
+      "natural_language_statement": "For an absolute C > 0 and every sufficiently large integer k, the complete k-partite graph with k vertices per part is vertex-critical at k. Every spanning subgraph retaining value k has at least binom(k,2) k log₂ k edges. Some such subgraph has at most C k³ (ln k)² / ln ln k edges.\n\nPaul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, <https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/BALANCED.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Retaining the dichromatic number in a balanced complete multipartite graph, https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/BALANCED.md (problem source, Paul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17)",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "graph-coloring"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "364657e5574af585dec954a8001a49b46ba6c42eb08a7bb505989e20ed3a9466"
+    }
+  ]
+}

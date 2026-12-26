@@ -173,6 +173,22 @@ class RankedReadme(unittest.TestCase):
         self.assertEqual(b.readme_result_entries(), expected)
         self.assertEqual(parse_results("\n" + self.markdown), expected)
 
+    def test_canonical_ranked_result_link(self):
+        url = "https://github.com/1337isnot1337/solved-conjectures/blob/main/results/a/README.md"
+        markdown = self.markdown.replace("(results/a/)", f"({url})")
+        expected = parse_results("\n" + self.markdown)
+        self.assertEqual(parse_results("\n" + markdown), expected)
+        b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
+        b.documents = {"README.md": doc("README.md", markdown)}
+        self.assertEqual(b.readme_result_entries(), expected)
+        invalid = (url.replace("/main/", "/research/"), url.replace("github.com", "example.com"),
+                   url.replace("README.md", "PROOF.md"))
+        for href in invalid:
+            with self.subTest(href=href), self.assertRaises(ValueError):
+                parse_results("\n" + markdown.replace(url, href))
+        with self.assertRaisesRegex(ValueError, "Duplicate README result"):
+            parse_results("\n" + markdown.replace("results/b/", "results/a/"))
+
     def test_reject_selected_results_section(self):
         for heading in ("## Selected results", "### Selected Results"):
             with self.subTest(heading=heading), self.assertRaisesRegex(ValueError, "Selected results"):
