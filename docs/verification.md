@@ -4134,6 +4134,10 @@ The seven-module source closure of `Conjectures.WaringGapSymmetry` passed strict
 
 The Lean module [`ErdosWeissDotProducts.lean`](../lean/Conjectures/ErdosWeissDotProducts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
 
+## Erdős–Rényi’s singular radii question
+
+The Lean module [`ErdosRenyiSingularRadii.lean`](../lean/Conjectures/ErdosRenyiSingularRadii.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-renyi-singular-radii/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

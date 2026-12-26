@@ -18091,7 +18091,14 @@ run_cmd do
     `ErdosWeissDotProducts.full_ray_with_unique_all_lengths_realization,
     `ErdosWeissDotProducts.bounded_cycles_gap,
     `ErdosWeissDotProducts.young_example,
-    `ErdosWeissDotProducts.three_cycle_construction]
+    `ErdosWeissDotProducts.three_cycle_construction,
+    `ErdosRenyiSingularRadii.theorem_one,
+    `ErdosRenyiSingularRadii.theorem_two_envelope,
+    `ErdosRenyiSingularRadii.bounded_factor_all_singular,
+    `ErdosRenyiSingularRadii.hadamard_gap_all_singular,
+    `ErdosRenyiSingularRadii.singularSet_of_nonneg,
+    `ErdosRenyiSingularRadii.isClosed_singular,
+    `ErdosRenyiSingularRadii.exists_singular]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
