@@ -1,6 +1,6 @@
 # Erdős–Lovász Property B problem
 
-**Partial result.** For sufficiently large $n$, every $n$-uniform hypergraph without a proper two-coloring has more than $`10^{-12}\,2^n\sqrt{n/\log\log n}`$ edges. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED.md) uses a capped second moment in a random ordering. [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED-AUDIT.md)
+**Partial result.** For sufficiently large $n$, every $n$-uniform hypergraph without a proper two-coloring has more than $`10^{-18}\,2^n\sqrt n`$ edges. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/ROUNDS.md) uses an adaptive query procedure and a capped second moment. [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/ROUNDS-AUDIT.md)
 
 A small obstruction to two-coloring must contain a large family in which we can mark a fixed fraction of each edge. Within one edge, **every** subset of the marked vertices of a specified size must occur together in exponentially many edges of this family.
 
@@ -16,15 +16,17 @@ A small obstruction to two-coloring must contain a large family in which we can 
 
 ## Lower bound on the number of edges
 
-The [capped second moment proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CAPPED.md) gives
+The [square-root bound](ROUNDS.md) removes the iterated logarithm from the [previous estimate](CAPPED.md). For all sufficiently large uniformities it gives
 
 ```math
- m(n)>10^{-12}\,2^n\sqrt{\frac{n}{\log\log n}}
+ m(n)>10^{-18}\,2^n\sqrt n .
 ```
 
-for all sufficiently large $n$. Relative to the [Radhakrishnan–Srinivasan bound](https://doi.org/10.1002/%28SICI%291098-2418%28200001%2916%3A1%3C4%3A%3AAID-RSA2%3E3.0.CO%3B2-2), this improves the order of the lower estimate by a factor $`\sqrt{\log n/\log\log n}`$. The small constant is chosen for the proof.
+This gains a factor of order $`\sqrt{\log n}`$ over the [Radhakrishnan–Srinivasan bound](https://doi.org/10.1002/%28SICI%291098-2418%28200001%2916%3A1%3C4%3A%3AAID-RSA2%3E3.0.CO%3B2-2). The small constant makes the estimate asymptotic.
 
-Expose vertices of high conditional degree during a random greedy coloring. For a possible failing edge, integrate over the unexamined ranks on that edge and then draw them again independently. These fresh ranks complete many early edges meeting the failing edge in just one vertex. Counting how many early edges disappear when one vertex is removed bounds the probability of this event across all rank thresholds.
+A failed greedy coloring forces many witnesses on one edge. If a round examines too many of that edge’s vertices, a shorter prefix determines a smaller family on which to restart. Choosing that family before seeing any later answers leaves the unqueried ranks independent. The proof bounds the weights of these families across all rounds and integrates the resulting estimate over the rank thresholds.
+
+[Review and scope](ROUNDS-AUDIT.md) · [Block covering and stopped laws](check_rounds.py) · [Restart check](check_restarts.py) · [Earlier review](CAPPED-AUDIT.md)
 
 ## What the codegree theorem forces
 
