@@ -14,7 +14,7 @@ Switching changes one Boolean component of an almost perfect nonlinear (APN) map
 
 The switch space has dimension $`2n`$. The proof groups quadruples into pairs and extracts a sequence of power sums by isolating one coefficient at a time.
 
-**Lean status:** partial. [`InverseAPNSwitching.lean`](../../lean/Conjectures/InverseAPNSwitching.lean) proves the classification of narrow switches of inversion (Theorem 1), the dimension $`2n`$ and EA equivalence, for every odd $`n\ge3`$. The graph-symmetry invariant is not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`InverseAPNSwitching.lean`](../../lean/Conjectures/InverseAPNSwitching.lean) proves the classification of narrow switches of inversion (Theorem 1), the dimension $`2n`$ and EA equivalence, for every odd $`n\ge3`$. Prove2Me verified the [affine orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/inverse-apn-switching.lean) by [@Klebiano](https://prove2.me/submissions/6c4685a9-358c-448f-a0b3-7000279a84cc). The full graph-symmetry invariant still needs a Lean proof. See the [formalization scope](FORMALIZATION.md).
 
 **Verification.** Written proof with an author audit. There is no independent review. The finite check computes the actual switching spaces in small fields. The [general degree and one-point questions](https://github.com/1337isnot1337/solved-conjectures/issues/1613) remain open.
 

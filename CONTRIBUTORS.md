@@ -89,9 +89,9 @@ The commit credits below preserve the public Git names. A commit name can differ
 
 ## Prove2Me
 
-The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 196 completed missions on 26 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
+The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 199 completed missions on 26 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
 
-[First 130 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS.md) · [Next 66 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261226.md) · [Supporting statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SIDE-PROOFS.md) · [Imported lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md)
+[First 130 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS.md) · [Next 69 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261226.md) · [Supporting statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SIDE-PROOFS.md) · [Imported lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md)
 
 | Submitting account | Goal solutions | Supporting proofs |
 | --- | --- | --- |
@@ -104,10 +104,12 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@ichxorya](https://prove2.me/submissions/6f98a5b2-729f-424d-8962-435cc73de852) | 26 | 15 |
 | [@jianyq](https://prove2.me/submissions/14328180-5ab7-4a8a-90fa-6656541bdac5) | 0 | 2 |
 | [@kaiyue](https://prove2.me/submissions/2d67be51-abd9-4c11-ae47-f17bac9992b5) | 4 | 4 |
+| [@Klebiano](https://prove2.me/submissions/2aa5fa68-4bd8-40c8-92d7-c340c4791b5f) | 2 | 0 |
 | [@Louis](https://prove2.me/submissions/a0a11583-d923-4c5f-ae13-92ac24602fd8) | 2 | 0 |
 | [@mrfancypants](https://prove2.me/submissions/12a0ff88-15b2-4c7c-844a-134ddd472695) | 13 | 0 |
 | [@N3thunt3r69](https://prove2.me/submissions/0875d80a-5ec7-417b-b76f-36a907e92647) | 14 | 0 |
 | [@Nickrobbins95](https://prove2.me/submissions/808f4326-89eb-43a4-a3ba-c586fcf360a5) | 5 | 1 |
+| [@queelius](https://prove2.me/submissions/c12b7c47-3216-42fa-9337-02a1afb9bacb) | 1 | 0 |
 | [@quietlantern-001](https://prove2.me/submissions/f579ce3a-a554-446a-a2b7-74af86fe5e66) | 4 | 0 |
 | [@sakusakushiitake](https://prove2.me/submissions/1fe114bb-cd30-4a81-9850-bf8a498ff9ae) | 2 | 0 |
 | [@solvestairs](https://prove2.me/submissions/729924d6-a68b-43d5-bcc0-9b10e9fd64a3) | 1 | 0 |
@@ -116,7 +118,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@vincentmele](https://prove2.me/submissions/a54321b7-67ea-43b0-97a8-db9d439156be) | 116 | 28 |
 | [@Yasufumi Nakata](https://prove2.me/submissions/775eb8bb-5fdd-47e6-975c-717ad0645aa2) | 1 | 1 |
 | [@もち](https://prove2.me/submissions/32eaf4a3-848f-47a8-8844-98bab1f96803) | 1 | 0 |
-| **Total** | **200** | **55** |
+| **Total** | **203** | **55** |
 
 The [dependency guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md) also credits Johan Mercedes, @cm_beta, @Gabewhigham, @mccorvie and @andreaskapfer. Peter Master (@pmaster) supplied the earlier Lassalle argument with the statement by @pyaf.
 

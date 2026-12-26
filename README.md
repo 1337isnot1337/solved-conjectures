@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 94 none
+**Lean proofs of the 406 ranked results:** ✅ 249 verified · 🟡🟢 63 partial · ⬜ 94 none
 
 ## Results
 
@@ -71,7 +71,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **76.** [Erdős on cap discrepancy under a distance product bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) | ⬜ | **254.** [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | 🟡 |
 | **77.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ | **255.** [Claesson–Dukes–Steingrímsson’s stack-sorting conjecture](results/claesson-dukes-steingrimsson-stack-sorting/) | ✅ |
 | **78.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ✅ | **256.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ |
-| **79.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **257.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | 🟢 |
+| **79.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **257.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | ✅ |
 | **80.** [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | ⬜ | **258.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
 | **81.** [The three-colour clique cover problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) | ⬜ | **259.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
 | **82.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **260.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |

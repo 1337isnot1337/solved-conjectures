@@ -33,11 +33,24 @@ The proof follows the written argument: base-$`q`$ digit blocks, Frobenius expan
 * The concentration step is a Hoeffding bound proved through $\cosh x\le e^{x^2/2}$ (`hoeffding` in `Counting.lean`). The atom bound $\binom nw(q-1)^w\le q^n\sqrt{q/(2(n+1))}$ (`atomC_le`) comes from the central binomial estimate and Cauchy–Schwarz.
 * The limits use the gap $g=\lfloor n^{1/4}\rfloor$, a window $D=\lceil n^{1/2-\eta/4}\rceil$ and a variance proxy $s\approx kKn^{1-\eta}$, where `sparse` gives the shift weight bound $Kn^{1-\eta}$ (`Limits.lean`).
 
+## One-shift density gain
+
+Prove2Me accepted the [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/ge-le-essential-components.lean) by [@Klebiano](https://prove2.me/submissions/2aa5fa68-4bd8-40c8-92d7-c340c4791b5f) on 26 December 2026. We matched the [statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/ge-le-essential-components/goal.lean) and its [definitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/Definitions/Def_Prove2MeIntegerComponents.lean) to the [theorem](https://prove2.me/theorems/8d09226c-ee63-54dc-9265-6d13ec78550c?view=graph) and checked the archived bytes against the submission. Verification uses Prove2Me’s Lean 4.33.1 check with [Mathlib 0df444a](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). The unchanged file has SHA-256 `e1ce25cf8d67eb24ca212f4e8c8a87378552b5fc1d2e864781e9c22a548b7f6b`.
+
+For each integer $`r\ge1`$, a single set $`H`$ contains zero and all powers of two. Its counting function up to $`x\ge2`$ is at most $`C(\log x)^{1+1/r}`$. For any set $`A`$ of natural numbers and $`N\ge1`$, let $`\alpha`$ be the least proportion of $`A`$ in any of the prefixes $`[1,m]`$ with $`1\le m\le N`$. Some positive $`b\in H`$, which can depend on $`A,N`$, gives
+
+```math
+\frac{|(A\cup(A+b))\cap[1,N]|}{N}
+\ge \alpha+\frac{\alpha(1-\alpha)}{3072(r+2)}.
+```
+
+Klebiano’s formalization concerns the existence estimate in the [integer argument by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ge-le-essential-components/deterministic.md). The prefix minimum can be zero even for a set of positive lower density. Neither an efficient listing algorithm nor the stronger constant for the full sumset is in this declaration.
+
 ## Not covered
 
 * The untruncated sumset $\lvert (A+H)_n\rvert/q^n$, where summands may have arbitrarily large degree, is not formalized.
 * The remark that the errors decay as a power of $n$ is not formalized; only the limits are.
-* The integer construction ([deterministic.md](deterministic.md)) and the finite-field construction ([vector.md](vector.md)) are not formalized.
+* The [deterministic listing algorithm](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ge-le-essential-components/deterministic.md) and the [vector-space construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ge-le-essential-components/vector.md) remain outside these proofs.
 
 ## Source
 

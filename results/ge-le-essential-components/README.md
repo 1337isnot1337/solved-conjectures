@@ -4,7 +4,7 @@
 
 **Verification.** Written proofs with [author checks](REVIEW.md) and [sources](sources.md). No independent review.
 
-**Lean status:** partial. [`GeLeEssentialComponents.lean`](../../lean/Conjectures/GeLeEssentialComponents.lean) proves the negative answer over every finite field, in Ge and Lê’s truncated form, for every finite list of generators. The integer and vector-space constructions are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`GeLeEssentialComponents.lean`](../../lean/Conjectures/GeLeEssentialComponents.lean) proves the negative answer over every finite field, in Ge and Lê’s truncated form, for every finite list of generators. Prove2Me verified the [integer one-shift estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/ge-le-essential-components.lean) by [@Klebiano](https://prove2.me/submissions/2aa5fa68-4bd8-40c8-92d7-c340c4791b5f). The deterministic listing algorithm and the vector-space construction remain open in Lean. See the [formalization scope](FORMALIZATION.md).
 
 ## A negative answer to Ge and Lê
 
