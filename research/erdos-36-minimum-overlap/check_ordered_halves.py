@@ -4,6 +4,7 @@ import json
 import sys
 from fractions import Fraction as Q
 from itertools import pairwise
+from math import comb
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -31,6 +32,41 @@ ALL_BANDS = BANDS + (
 W = 50
 T = 2 * X
 CASES = ((0, 36, 40), (36, 39, 50), (39, 50, 50))
+
+
+# Each pair gives upper bounds on the disagreement mass and 2-4M,
+# in units of 10^-5. Keep the original check as well as the moment test.
+ORIGINAL = (6960, 47710)
+MOMENTS = (7510, 47760)
+MOMENT_TARGET = Q(2382, 10000)
+# Published upward roundings in units of 10^-9, keyed by the left endpoint.
+TABLES = {
+    ORIGINAL: {0: 205725590, 36: 230466650, 39: 237593278},
+    MOMENTS: {0: 205725590, 36: 230549976, 39: 238180437},
+}
+
+
+def check_moment_inputs():
+    """Derive the mass budget and the shift cutoff from the moment tests."""
+    first = Q(282, 100000)
+    low, high = Q(3806, 10000), Q(380857, 10**6)
+    mass, uniform = (Q(t, 100000) for t in MOMENTS)
+    require(mass > 0 and mass**2 >= 2 * first, "disagreement mass")
+    require(2 - 4 * low <= uniform, "uniform term")
+    require(1 - 2 * high - MOMENT_TARGET > Q(4, 100000), "moment margin")
+
+    # Average and nonconstant coefficients of cos(pi*t/2)^10.
+    a = Q(11, 50)
+    require(1 + a == Q(LAST, X), "end of shift grid")
+    mean = Q(comb(10, 5), 1024)
+    moment = sum(
+        Q(2 * comb(10, 5 - k) * ALL_BANDS[2 * k - 1][0], 1024 * 10000)
+        for k in range(1, 6)
+    )
+    center = moment + (a - mean) / 2 - 5 * Q(11, 7) ** 2 * a**3 / 3
+    tail = (1 - a) / 2 + first / (2 * a) - center
+    require(center > Q(1591, 100000) and tail < Q(3805, 10000) < low, "shift cutoff")
+    print("Central integral at least", center, "and tail overlap at most", tail)
 
 
 def kernel(mesh, beta, x, y, unit):
@@ -101,18 +137,19 @@ def verify(data, basis, lo, hi, segments):
     area = [0]
     for i in range(X):
         area.append(area[-1] + mesh[2 * i] + mesh[2 * i + 2])
-    cost = [Q(0)] * (LAST + 1)
+    costs = {case: [Q(0)] * (LAST + 1) for case in (ORIGINAL, MOMENTS)}
     for j, price in enumerate(data["y"]):
         # On each shift strip, it suffices to test corners and centers.
         z = max(
             kernel_max(mesh, beta * T, x, (W - lo) * step, price)
             for x in (2 * j, 2 * j + 1, 2 * j + 2)
         )
-        extra = Q(282 * price * T + 6960 * z, 100000 * SCALE * T)
-        for i in (j, j + 1):
-            cost[i] = max(cost[i], extra)
+        for (mass, _), cost in costs.items():
+            extra = Q(282 * price * T + mass * z, 100000 * SCALE * T)
+            for i in (j, j + 1):
+                cost[i] = max(cost[i], extra)
 
-    results = []
+    results = {case: [] for case in costs}
     for i, row in enumerate(data["q"]):
         r = min(i, 2 * X - i)
         tail = Q(theta, SCALE) - Q(area[r], T * T * SCALE)
@@ -122,18 +159,25 @@ def verify(data, basis, lo, hi, segments):
         # For alpha <= .78, a negative shift with x>1 needs x>=1.22.
         if r * W <= hi * X and (i <= X or hi * X > W * (2 * X - LAST)):
             signed = max(signed, -tail)
-        uniform = Q(beta, SCALE) * (Q(4771, 10000) - Q(i, X))
-        value = signed + uniform + cost[i] - lower_bound(g, basis, i, row, ALL_BANDS)
-        results.append(value + err_w + err_g)
-    worst = max(results)
-    print(
-        f"[{lo}/{W}, {hi}/{W}]: node {results.index(worst)}/{X}, "
-        f"upper bound {-((-worst * 10**9) // 1)}/10^9"
-    )
-    require(worst < TARGET, "insufficient margin")
+        even = lower_bound(g, basis, i, row, ALL_BANDS)
+        for case, cost in costs.items():
+            uniform = Q(beta, SCALE) * (Q(case[1], 100000) - Q(i, X))
+            results[case].append(signed + uniform + cost[i] - even + err_w + err_g)
+    for case, values in results.items():
+        original = case == ORIGINAL
+        label = "original" if original else "moments"
+        worst = max(values)
+        ceiling = -((-worst * 10**9) // 1)
+        require(ceiling == TABLES[case][lo], "table mismatch")
+        print(
+            f"{label} [{lo}/{W}, {hi}/{W}]: node {values.index(worst)}/{X}, "
+            f"upper bound {ceiling}/10^9"
+        )
+        require(worst < (TARGET if original else MOMENT_TARGET), "insufficient margin")
 
 
 def main():
+    check_moment_inputs()
     check_formula()
     tests = json.loads(Path(__file__).with_name("ordered-halves.json").read_text())
     basis = cosine_basis(len(ALL_BANDS))
