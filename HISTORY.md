@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the primorial chain-sum power bound
+
+A new Lean module proves the [power lower bound](results/erdos-loxton-chain-sums/FORMALIZATION.md) for the primorial chain-sum count. The growth asymptotics are not formalized, so the entry’s Lean status is partial.
+
 ## 26 December 2026 — The maximum weighted area of a polynomial lemniscate
 
 An integral representation by a probability measure reduces the maximum to one real parameter and gives all equality cases. The paper credits the earlier quadratic calculations of Huré and Hersant. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/REVIEW.md).
