@@ -148,17 +148,8 @@ def ordinary(word, u, z, expected, dimensions):
             ]
         )
     _, odd_rank = solve(odd, u)
-    require(
-        (odd_rank, rank([[rows(a, 1, j)[0][i] for i in free] for j in labels]), rank(r))
-        == dimensions,
-        (
-            "ranks",
-            word,
-            odd_rank,
-            rank([[rows(a, 1, j)[0][i] for i in free] for j in labels]),
-            rank(r),
-        ),
-    )
+    initial = rank([[rows(a, 1, j)[0][i] for i in free] for j in labels])
+    require((odd_rank, initial, rank(r)) == dimensions, ("ranks", word))
     # Restrict the odd span by setting all inactive coordinates to zero.
     off = [[column[i] for column in odd] for i in range(size) if i not in free]
     restricted = [[dot(row, [column[i] for i in free]) for column in odd] for row in r]
@@ -242,30 +233,65 @@ def thirds(r, s):
     ]
 
 
+def family(j):
+    c = j + 3
+    v = c + j
+    end = c + 2 * j + 2
+    a = [int(i < c or i in (v - 1, v + 1, v + 3) or i >= end) for i in range(4 * j - 2)]
+    require(sum(a) * 2 == len(a), ("balance", j))
+    counts_a = counts(a)
+    require(
+        max(counts_a.values()) == j + 1
+        and [k for k in counts_a if counts_a[k] == j + 1] == list(range(j - 2, j + 4)),
+        ("family peak", j),
+    )
+    v1, f, free = parent(a)
+    require(
+        [slopes(a, v1, k) for k in range(j - 2, j + 4)] == [-2, 0, 0, 0, 0, -1],
+        ("family slopes", j),
+    )
+    require(
+        [bracket(v1, v1, k) for k in range(j - 1, j + 3)] == [1, 0, 0, 0],
+        ("family aligned", j),
+    )
+    r = check_rows(a, [j, j + 1], 32)
+    require(rank(r) == 1 and r[0] == [-t for t in r[1]], ("opposite rows", j))
+    require(all(any(i + k in free for i in free) for k in range(j, j + 3)), ("pair", j))
+    return a, f, free
+
+
 def dependent():
-    # Stress the local identities only. No claim that these lags are maxima.
-    a = list(map(int, "111110000000000010101000000000011111111111"))
-    j = 12
+    for j in range(8, 33):
+        family(j)
+    j = 9
+    a, f, free = family(j)
     labels = (j, j + 1)
-    v, f, free = parent(a)
-    r = check_rows(a, labels, 32)
-    require(rank(r) == 1 and r[0] == [-t for t in r[1]], "opposite rows")
-    x = [int(i in (4, 5)) for i in range(len(a))]
-    y = [int(i in free) + int(i == 16) for i in range(len(a))]
-    h0 = rows(f, 32, j)[0]
-    for i in (4, 5):
-        delta = Fraction(-dot(h0, y), h0[i])
-        if delta >= 0:
-            y[i] += delta
-            break
-    require(dot(h0, y) == 0 and min(y[i] for i in free) > 0, "odd cancellation")
+    size = len(a)
+
+    def expand(z):
+        full = [0] * size
+        for i, t in zip(free, z, strict=True):
+            full[i] = t
+        return full
+
+    x = expand([0, 0, 3870, -146, -3891, 4020, -3853, 0, 0, 0, 0])
+    y = expand([1, 2, 1, 9, 47, 47, 9, 2, 1, 2, 3])
+    blue = [32 - t for t in f]
+    require(
+        max(bracket(f, blue, k) for k in counts(a)) == 10 * 32**2
+        and [k for k in counts(a) if bracket(f, blue, k) == 10 * 32**2] == [9, 10, 11],
+        "fractional maxima",
+    )
+    require(
+        all(bracket(x, x, k) == 0 and bracket(y, y, k) > 0 for k in range(9, 12)),
+        "aligned inputs",
+    )
 
     def n(k):
         return bracket(x, y, k) - bracket(y, x, k)
 
-    require(n(j) > n(j + 2), "mixed term")
-    d = Fraction(1, 128)
-    h = thirds(x, [d * t for t in y])
+    require(n(j) - n(j + 2) == 12688, "mixed term")
+    h = thirds(x, y)
     base = [t for t in f for _ in range(3)]
     b = [32 - t for t in base]
 
@@ -281,24 +307,92 @@ def dependent():
         if k % 3 == 0:
             require(ac(k) > 0, ("aligned", k))
     for l in labels:
-        cross = d * (n(l) - n(l + 1))
-        loss = d * d * (bracket(y, y, l) + bracket(y, y, l + 1))
+        cross = n(l) - n(l + 1)
+        loss = bracket(y, y, l) + bracket(y, y, l + 1)
         require(ac(3 * l + 1) + ac(3 * l + 2) == cross - loss, ("interior", l))
-    avg = sum(map(ac, interiors)) / 4
+    avg = Fraction(sum(map(ac, interiors)), 4)
     require(avg > 0, ("average", avg))
-    basis = []
-    for i in free:
-        unit = [int(i == p) for p in range(len(v))]
-        zero = [0] * len(v)
-        basis.extend([thirds(unit, zero), thirds(zero, unit)])
-    columns = [[linear(g, k) for k in interiors] for g in basis]
-    coeff, dim = solve(columns, [32 * (ac(k) - avg) for k in interiors])
+    even = [exchange(a, s) for s in range(1, size)]
+    odd = [
+        [
+            (a[i + s] - t if i + s < size else 0) - (a[i - s] - t if i >= s else 0)
+            for i, t in enumerate(a)
+        ]
+        for s in range(1, size)
+    ]
+    solve(even, x)
+    solve(odd, y)
+    zero = [0] * size
+    basis = [thirds(u, zero) for u in even] + [thirds(zero, u) for u in odd]
+    off = [3 * i + t for i in range(size) if i not in free for t in (0, 2)]
+    zeros = [[g[i] for i in off] for g in basis]
+    columns = [
+        row + [linear(g, k) for k in interiors]
+        for row, g in zip(zeros, basis, strict=True)
+    ]
+    coeff, dim = solve(
+        columns, [0] * len(off) + [32 * (ac(k) - avg) for k in interiors]
+    )
     g = [dot(coeff, z) for z in zip(*basis, strict=True)]
     require(
-        dim == 3 and all(linear(g, k) == 32 * (ac(k) - avg) for k in interiors),
+        dim - rank(zeros) == 3
+        and all(linear(g, k) == 32 * (ac(k) - avg) for k in interiors),
         "steering",
     )
-    print("dependent case, second-order decrease at each interior knot", avg)
+    require(all(g[p] == 0 for p in range(len(g)) if p // 3 not in free), "support")
+    triple = [t for t in a for _ in range(3)]
+    columns = [exchange(triple, s) for s in range(1, 3 * size)]
+    hcoef, _ = solve(columns, h)
+    gcoef, _ = solve(columns, g)
+    power = 22
+    eta = Fraction(1, 1 << power)
+    w = [
+        Fraction(1, 3 * size)
+        + Fraction(s % 3 == 0, size)
+        - Fraction(s == 3, 32)
+        - eta * u
+        - eta**2 * v
+        for s, (u, v) in enumerate(zip(hcoef, gcoef, strict=True), 1)
+    ]
+    require(min(w) >= 0, "positive coefficients")
+    red = [
+        Fraction(t, 32) + eta * u + eta**2 * v
+        for t, u, v in zip(base, h, g, strict=True)
+    ]
+    require(min(red) >= 0 and max(red) <= 1, "thirds box")
+    blue = [1 - t for t in red]
+    peak = max(bracket(red, blue, k) for k in range(1 - len(red), len(red))) / 3
+    require(
+        sum(red) == 3 * size // 2
+        and all(
+            t + dot(w, row) == z
+            for t, row, z in zip(triple, zip(*columns, strict=True), blue, strict=True)
+        ),
+        "thirds exchange",
+    )
+    require(
+        10 - peak > Fraction(8, 10**12) and min(w) == Fraction(204095, 213909504),
+        "reported margin",
+    )
+    require(
+        [ac(k) for k in interiors] == [8571, -4891, -8245, 16053]
+        and [ac(k) for k in (27, 30, 33)] == [448, 752, 448],
+        "thirds values",
+    )
+    print(
+        "dependent, average",
+        avg,
+        "power",
+        power,
+        "gap",
+        10 - peak,
+        "min weight",
+        min(w),
+        "aligned",
+        [ac(k) for k in (27, 30, 33)],
+        "inner",
+        [ac(k) for k in interiors],
+    )
 
 
 if __name__ == "__main__":

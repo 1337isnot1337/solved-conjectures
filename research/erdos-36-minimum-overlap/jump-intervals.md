@@ -129,7 +129,37 @@ The overlap gives $`d_{u+p+1}=d_{u+p-1}`$ for $`0\le p\lt P`$. The cells $`u-1,u
 
 The cell $`w=u+P-1`$ is integral. Otherwise $`H_{k+1}(w)=0`$ equates the nonintegral jump at $`u+k+P+1`$ to the negative of the jump at $`w-k-1\le u-1`$. That jump is integral by minimality, pairing its two cells with $`w`$. The monotone walk from $`u-1`$ to $`w`$ therefore travels exactly one unit. If $`P`$ is even, the next jump is $`\alpha`$, impossible. If $`P`$ is odd, the upper jumps from $`u+2k+1`$ to $`u+2k+P+2`$ are the negatives of those from $`u`$ through $`u+P`$ followed by $`-\alpha`$. Their sum has magnitude greater than one, also impossible.
 
-## Two ordinary implementations
+## A family requiring more than the odd correction at these means
+
+The dependence occurs at genuine maxima. For any $`j\ge8`$ put
+```math
+ L=4j-2,\qquad c=j+3,\qquad v=c+j,\qquad d=c+2j+2.
+```
+Take red cells $`0,\ldots,c-1`$, the three singletons $`v-1,v+1,v+3`$ and the suffix from $`d`$ to the end. The suffix has length $`j-7`$, giving balance.
+
+Negative lags have count at most $`j-4`$ since the prefix contributes nothing. For $`0\le k\le j-3`$ the count is at most $`k+3`$. At $`j-2,\ldots,j+3`$ it is exactly $`j+1`$. Indeed the prefix contributes $`k`$ less the respective losses $`0,0,1,1,2,2`$, and the singleton contributions are $`3,2,2,1,1,0`$. For $`j+4\le k\le 2j+2`$ the prefix image contains the three singletons, leaving at most $`c-3=j`$ blue partners. Beyond this range the part of its image before $`d`$ only shrinks. The singletons have stopped contributing.
+
+At the six contacts the one-cell slopes are $`(-2,0,0,0,0,-1)`$. Indeed the cuts are $`c,v-1,\ldots,v+4,d`$ with alternating signs starting negative. At distances $`j-2,\ldots,j+3`$ their correlations are $`(-1,0,0,0,0,0)`$, by pairing contributions from the two ends. The autocorrelations of $`V`$ on the four zero slopes are therefore $`(1,0,0,0)`$. Exactly $`j,j+1,j+2`$ survive and each has a pair in $`M`$.
+
+On the two cells beside each extreme cut, the two rows $`R_j,R_{j+1}`$ cancel by alternation in the middle. At a middle cell $`i=v+h`$, $`-2\le h\le4`$, their sum is
+```math
+ P_{d+h-1}+P_{d+h}+P_{c+h}+P_{c+h-1}=0
+```
+because the extreme jumps are isolated and opposite. The rows are nonzero. Thus the [necessary midpoint inequalities](moving-cell-means.md#an-exact-test-after-the-cell-means-move) are incompatible even allowing all odd vectors. The thirds construction strictly improves these same means. This separates the refinements at a prescribed parent. Other changes of means are allowed in the original problem.
+
+### Nonnegative distance exchanges in the dependent case
+
+Take $`j=9`$, so $`L=34`$. The binary word has peak ten at 7 through 12. After $`t=1/32`$ the only maximizing knots are 9, 10, 11. Use the following entries in order on $`M`$, zero elsewhere.
+```math
+\begin{aligned}
+ M&=\{11,12,19,20,21,22,23,24,25,31,32\},
+\\ x&=(0,0,3870,-146,-3891,4020,-3853,0,0,0,0),
+\\ y&=(1,2,1,9,47,47,9,2,1,2,3).
+\end{aligned}
+```
+Here $`x\in S_M`$, $`y\in O_M`$. Use $`\delta=1`$. The aligned autocorrelations on thirds are $`448,752,448`$. The four interior values are $`8571,-4891,-8245,16053`$, with average 2872. Thus two interior knots would rise without the second-order correction. Solve for $`g`$ in the stated spaces by rational elimination, with the off-support entries constrained to vanish. At $`\eta=2^{-22}`$ the final peak is below ten by more than $`8\cdot10^{-12}`$. The smallest ordinary weight in the checker's expansion is $`204095/213909504`$. The example concerns these fixed means. Some cells of this word are outside every original maximizing pair.
+
+## Two ordinary implementations on halves
 
 Both words below have every cell in a maximizing pair. Here $`t=1/32`$. For each, the checker gives an integer vector $`u\in O_M`$ strictly positive on $`M`$. Add $`(-u_i,u_i)/D`$ on the halves of cell $`i`$ of the parent. The checker expresses the complement of this profile using nonnegative coefficients on half-grid distances from the original binary word and checks every signed fine knot.
 
@@ -147,4 +177,4 @@ Both odd spaces have rank $`L-2`$ and restricting the final rows to $`O_M`$ pres
 python3 -I -O -B check_jump_intervals.py
 ```
 
-The [checker](check_jump_intervals.py) also checks the local determinant on 58 incident patterns and the double-vanishing implication on all parents with values in $`\{0,1/2,1\}`$ of lengths three through nine. A separate synthetic example with cuts at 5, 16 through 21 and 31 on 42 cells tests the dependent rows at labels 12 and 13, the mixed terms and the rank-three correction. These labels are used only for the local identities. We make no claim that these intervals maximize the overlap.
+The [checker](check_jump_intervals.py) also checks the local determinant on 58 incident patterns and the double-vanishing implication on all parents with values in $`\{0,1/2,1\}`$ of lengths three through nine. It verifies the family identities for labels 8 through 32 and constructs the full ordinary exchange on thirds at label 9, including every signed fine knot.
