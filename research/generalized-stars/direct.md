@@ -17,6 +17,8 @@ Then [`Stars.finite_reduction`](StarTransfer.lean) gives
 ```math
  M/V\ \le\ E_r(n,d)\ \le\ U M .
 ```
+[`Stars.maxima_reduction`](StarMaxima.lean) states the two inequalities for the attained maxima. Its definition of conditional support ranges over every assignment to the prefix. Unrealized assignments contribute zero. Taking the $`n`$ constant rows gives $`M\ge n`$, so $`E_r(n,d)>0`$ under the stated assumptions.
+
 Both inequalities are proved for individual inputs by producing witnesses in the opposite class. In [`Branch`](StarDefs.lean) a dummy parent has one child, the root. The prefix is the set of labels on the path so far. Each new child avoids that set, and the sets of vertices in the child subtrees, including their roots, are pairwise disjoint. A completed path must be an edge. Any additional edges are allowed.
 
 ### From hypergraphs to relations
@@ -72,6 +74,8 @@ These are positive. Since $`n\le2rpT`$ and $`\min(n,L_i)\le 2rT`$, this yields
  n^i\min(n,L_i)^{r-i}\ \le\ (2r)^r\binom{r}{i} E_r(n,d).
 ```
 The construction permits $`i`$ before the first split. It also applies when $`Q_i\ge n`$.
+
+The [polynomial block construction](blocks.md) gives another lower bound using the same restriction on the union of a link. For $`r=4`$, $`n=49`$ and $`d=(2,2,2)`$ the script verifies a family with 1,960 edges, the largest possible size under the additional requirement that each pair has at most five vertices in its link support. Without that requirement a union of four complete hypergraphs gives 3,038 edges.
 
 ## A checked range of matching order
 

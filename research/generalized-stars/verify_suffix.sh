@@ -9,7 +9,8 @@ trap 'rm -rf -- "$work"' EXIT
 modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular SuffixSupport SuffixBridge
          SuffixPowers SuffixObstruction SuffixGrowth SuffixLower SuffixCode SuffixScale SuffixBounds
          StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
-         StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper)
+         StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
+         StarBlocks StarMaxima)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -21,6 +22,7 @@ done
 lean -j1 -M2200 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
+import StarMaxima
 open Finset
 
 -- This check spells out both numerical bounds and every support witness.
@@ -187,6 +189,32 @@ example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
         R.card ≤ v * E.card) :=
   finite_reduction r n d room pos split
 
+-- Equation (2) on the finite maxima, with the factors expanded.
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    (starMaximum r n d ≤ u * relationMaximum r n d ∧
+      relationMaximum r n d ≤ v * starMaximum r n d) ∧
+    (n ≤ relationMaximum r n d ∧ 0 < starMaximum r n d) :=
+  ⟨maxima_reduction r n d room pos split, maxima_nonempty r n d room pos split⟩
+
+example {i k r n : ℕ} (K : Type*) [Field K] [Fintype K] (d : ℕ → ℕ)
+    (pos : ∀ j ∈ Ico 1 r, 0 < d j) (lo : 1 ≤ i) (hi : i < r) (rk : r ≤ k)
+    (enough : k ≤ Fintype.card K) (fit : k * Fintype.card K ≤ n)
+    (small : k-i < ∑ j ∈ Ico i r, blockProduct d i (j+1)) :
+    ((Fintype.card K)^i + (if i = 1 then 0 else k)) * k.choose r ≤ starMaximum r n d :=
+  polynomial_maximum_lower K d pos lo hi rk enough fit small
+
+-- Exact under the pair link condition, a lower bound for the star alone.
+example : linkMaximum 4 49 2 5 = 1960 ∧ 1960 ≤ starMaximum 4 49 (fun _ => 2) := by
+  let _ : Fact (Nat.Prime 7) := ⟨by decide⟩
+  have eq : linkMaximum 4 49 2 5 = 1960 :=
+    plane_maximum (q := 7) (r := 4) (ZMod 7) (ZMod.card 7) (by decide) (by decide)
+  exact ⟨eq, eq.ge.trans (linkMaximum_le (i := 2) (r := 4) (n := 49) (t := 5)
+    (fun _ => 2) (fun _ _ => by decide)
+    (by decide) (by decide) (by decide))⟩
+
 open Lean
 run_cmd do
   for name in [
@@ -219,6 +247,13 @@ run_cmd do
       ``Stars.extend_prefix, ``Stars.partite_rows, ``Stars.level_thin_order,
       ``Stars.level_pigeon, ``Stars.realize, ``Stars.extract_relation,
       ``Stars.finite_reduction, ``Stars.shrink_alphabet, ``Stars.trim_tests,
+      ``Stars.ShortLinks.avoids, ``Stars.ShortLinks.edge_bound, ``Stars.block_lower,
+      ``Stars.polynomial_block_lower, ``Stars.plane_link_optimal,
+      ``Stars.conditionalSupport_le, ``Stars.obstructing_iff,
+      ``Stars.starMaximum_isGreatest, ``Stars.relationMaximum_isGreatest,
+      ``Stars.maxima_reduction, ``Stars.maxima_nonempty,
+      ``Stars.linkMaximum_isGreatest, ``Stars.linkMaximum_bound, ``Stars.linkMaximum_le,
+      ``Stars.polynomial_maximum_lower, ``Stars.plane_maximum,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do
