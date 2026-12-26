@@ -77,7 +77,7 @@ DB = [
 
 def auto(x, k):
     r = abs(k)
-    return dot(x[:-r], x[r:])
+    return dot(x[:len(x) - r], x[r:]) if r < len(x) else 0
 
 
 def l1(x):
