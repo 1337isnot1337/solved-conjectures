@@ -4160,6 +4160,10 @@ The Lean module [`HararyKlaweResidualGraphs.lean`](../lean/Conjectures/HararyKla
 
 The Lean module [`ErdosFowlerSosWilsonLines.lean`](../lean/Conjectures/ErdosFowlerSosWilsonLines.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-fowler-sos-wilson-lines/FORMALIZATION.md).
 
+## Pach–Raz–Solymosi’s rigidity conjecture
+
+The Lean module [`PachRazSolymosiRigidity.lean`](../lean/Conjectures/PachRazSolymosiRigidity.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pach-raz-solymosi-rigidity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

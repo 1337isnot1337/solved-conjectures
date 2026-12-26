@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 256 verified · 🟡🟢 63 partial · ⬜ 87 none
+**Lean proofs of the 406 ranked results:** ✅ 257 verified · 🟡🟢 63 partial · ⬜ 86 none
 
 ## Results
 
@@ -56,7 +56,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **61.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **239.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ |
 | **62.** [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | ⬜ | **240.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ✅ |
 | **63.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ | **241.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ |
-| **64.** [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | ⬜ | **242.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ✅ |
+| **64.** [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | ✅ | **242.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ✅ |
 | **65.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ | **243.** [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | ✅ |
 | **66.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ | **244.** [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | ✅ |
 | **67.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **245.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ✅ |

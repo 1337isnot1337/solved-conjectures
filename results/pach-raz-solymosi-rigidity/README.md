@@ -11,8 +11,8 @@ The first construction also contradicts Theorem 5 in the same paper. The earlier
 * Written proof at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/PROOF.md>.
 * Source comparison and review at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md>.
 
-OpenAI Codex developed the constructions and wrote the proof. A separate OpenAI Codex review checked both arguments. The proof has no Lean formalization.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/pach-raz-solymosi-rigidity) is a statement with a proof placeholder. The result has a written proof only.
+OpenAI Codex developed the constructions and wrote the proof. A separate OpenAI Codex review checked both arguments. Both constructions are [proved in Lean](FORMALIZATION.md).
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/pach-raz-solymosi-rigidity) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

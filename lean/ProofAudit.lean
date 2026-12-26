@@ -18141,7 +18141,12 @@ run_cmd do
     `ErdosFowlerSosWilsonLines.disjoint_line_bound_of_no_plane,
     `ErdosFowlerSosWilsonLines.equality_iff_written,
     `ErdosFowlerSosWilsonLines.disjoint_classification,
-    `ErdosFowlerSosWilsonLines.planeDeletion_iff]
+    `ErdosFowlerSosWilsonLines.planeDeletion_iff,
+    `PachRazSolymosiRigidity.dense_flexible_frameworks,
+    `PachRazSolymosiRigidity.not_conjecture7,
+    `PachRazSolymosiRigidity.not_theorem5,
+    `PachRazSolymosiRigidity.product_frameworks,
+    `PachRazSolymosiRigidity.product_six]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
