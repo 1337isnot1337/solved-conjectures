@@ -10,7 +10,18 @@ The full conjecture has reported counterexamples.
 gives an interlacing failure at (165,165).
 [Per Alexandersson](https://github.com/PerAlexandersson/RealRooted/issues/2970#issuecomment-8013047944)
 gives a real-rootedness failure for the difference at (1103,1103).
-These are separate external results. The finite checks below predate this update.
+Those certificates establish individual failures. Our
+[diagonal counting theorem](DIAGONAL.md) shows how the failures grow.
+Both $\Gamma_{n,n}$ and $\delta_{n,n}$ have a number of nonreal zeros,
+counted with multiplicity, asymptotic to
+
+```math
+\frac{2^{1/4}}{\pi} n^{3/4}(\log n)^{1/4}.
+```
+
+The diagonal asymptotic is a written proof. Its exact finite check includes
+the conversion from the poset definition to the integral formula for
+$n=1,\ldots,12$. The earlier investigation below predates both theorems.
 
 ## Full target and source
 
