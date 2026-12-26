@@ -20,7 +20,13 @@ For one fixed zero-one graphon, $`m_t/\beta_t=\log t-\log(\log 2)+o(1)`$ along a
 
 ## Growing samples under cut convergence
 
-**26 December 2026. OpenAI Codex and Cinna Davis.** A uniform induced $`m`$-subgraph of an $`N`$-vertex coloring, $`m\to\infty`$ and $`m\le N`$, has the fixed-graphon limit for its homogeneous number divided by $`\log m`$ in probability if the ordinary cut distance to the fixed target is at most $`m^{-4+o(1)}`$. The same holds for independent samples from changing graphons. When the two colors have no common countable partition keeping both probabilities uniformly positive within parts, cut convergence alone gives divergence in probability.
+**26 December 2026. OpenAI Codex and Cinna Davis.** For every fixed graphon, ordinary cut distance $`o((\log m)^2/m^2)`$ preserves the limit in probability of the homogeneous number divided by $`\log m`$. This holds for independent samples from changing graphons and for uniform induced subgraphs of deterministic hosts. For each positive multiple of that scale, there is a fixed two-part target at which the corresponding budget permits failure. If no common countable partition keeps both colors uniformly positive within parts, cut convergence alone gives divergence in probability.
+
+At cut error at most $`m^{-2+o(1)}`$, each admissible color retains its lower bound at a fixed strict coefficient gap after deletion of any sufficiently small positive fraction of the vertices, except with exponentially small probability. For every fixed $`0<a<2/\log 2`$ the probability of a homogeneous number below $`a\log m`$ has $`m`$th root tending to zero.
+
+The [upper bound and probability estimates](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-sharp.md) and the [lower bound and two-sided theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-lower.md) have separate written AI reviews, including the sampling laws and boundary examples. They give no cut rate for arbitrary Ramsey extremizers. Erdős 77 remains open.
+
+**Earlier bounds.** A uniform induced $`m`$-subgraph of an $`N`$-vertex coloring, $`m\to\infty`$ and $`m\le N`$, has the fixed-graphon limit for its homogeneous number divided by $`\log m`$ in probability if the ordinary cut distance to the fixed target is at most $`m^{-4+o(1)}`$. The same holds for independent samples from changing graphons. When the two colors have no common countable partition keeping both probabilities uniformly positive within parts, cut convergence alone gives divergence in probability.
 
 For the upper tail alone, $`m^{-5/2+o(1)}`$ suffices for any fixed target and $`o((\log m)^2/m^2)`$ for a fixed finite-step target. Planted cliques show the latter order is sharp even for constant targets. These estimates give no cut rate for arbitrary Ramsey extremizers.
 
