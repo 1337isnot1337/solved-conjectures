@@ -12,9 +12,23 @@ The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of
 
 [Best split scores](start-cuts.md) use the pairs missed by doubles to score all ten cuts. At any fixed root at least 108 six-sets admit a score at most 48, and at least 904 admit a score at most 49.
 
-At each prescribed root at least [one six-set reaches score 44](exchanges44.md), [two reach 45](exchanges.md) and [six reach 46](extensions.md), counting all lower scores in each bound. A score of at most 39 always suffices for completion.
+### Order 15 at a prescribed root
+
+A start is a six-set which, together with the root, has no tripled colour and admits a legal split into two triples. The score in each row is an upper bound. The counts include all starts at lower scores.
+
+| Score at most | Distinct six-sets guaranteed at every prescribed root | Additional information |
+| ---: | ---: | --- |
+| 43 | [1](exchanges43.md) | The replacement proof keeps the root. |
+| 44 | [4](structure.md) | Given any one ordinary vertex, some qualifying set avoids it. |
+| 46 | [9](structure-count.md) | The counting argument also gives at least 38 rainbow five-sets through the root. |
+
+These improve on [one at 44](exchanges44.md), [two at 45](exchanges.md) and [six at 46](extensions.md). Each pair of vertices belongs to at least [eight rainbow five-sets](structure.md#eight-rainbow-five-sets-through-a-prescribed-pair). A score of at most 39 always suffices for completion.
+
+[Five profiles at score 43](profile.md) guarantee a completion with the split fixed, using only the colours of the 21 edges on the seven points. [Regrouping](regroup.md) keeps these points and changes the split. It gives a split of score at most 48 with at least one unmarked triple through every exterior point, or a split of score at most 52 with at least two through each point. Neither property alone gives a partition into three unmarked triples. The two additional [completion criteria](regroup.md#statement-and-application) require bounds on the distribution of the marks.
 
 The [original four completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) can all fail at every root. [Additional tests](avoid.md) cover the binary and cyclic examples. On the remaining nine points, [two tests on distinct blocked triples](completion.md) guarantee completion of the chosen split. There are also [legal splits at 43, 44 and 45](completion.md#trapped-splits-at-all-three-scores) that fail until the six points are regrouped. The general order-15 case remains open.
+
+The [Lean replay](verify_extensions.sh) checks 130 supporting declarations across 13 modules. From `lean/` run `lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh`. Each linked proof distinguishes the Lean lemmas from the written reductions and the C++ or Python searches. In particular, the score-43 search uses C++ for the pair and triangle tests. Lean checks the initial counts of individual stars.
 
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.
 

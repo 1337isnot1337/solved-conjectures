@@ -15,7 +15,7 @@ A colour with two edges in $`U`$ is a double. There are $`h`$ root doubles meeti
 | 27 | $`s+6`$ |
 | 26 | $`s+9`$ |
 
-At [exactly 43](#starting-at-exactly-43), the first row improves to 46. Thus any start at 43 or below gives $`D\le27`$ by 48. The [prescribed-root bound](exchanges44.md) gives a split with $`D\le27`$ at score at most 50, and one with $`D\le26`$ at score at most 53.
+At [exactly 43](#starting-at-exactly-43), the first row improves to 46. Thus any start at 43 or below gives $`D\le27`$ by 48. The [prescribed-root bound](exchanges43.md) therefore gives a split with $`D\le27`$ at score at most 48, and one with $`D\le26`$ at score at most 52.
 
 **Completion criterion.** Use the [distinct-mark statistics](completion.md). Let $`b`$ be the total number of distinct marks, $`P`$ the maximum number meeting a five-set oddly, and $`Y`$ the maximum contained in a seven-set of $`W`$. For either row below, check the three caps on **every legal split of this seven-set up to the indicated score**. Then at least one of those splits has the stated number of completions, each a partition of $`W`$ into three unmarked triples. This supplies ten wild edges.
 
