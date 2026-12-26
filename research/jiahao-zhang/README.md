@@ -1,6 +1,16 @@
-# Jiahao Zhang's conjecture
+# Two-layer gamma differences in Jiahao Zhang's Conjecture 2.14
 
-Status: unresolved. Exact finite screens and failed proof routes only. Tracking: [issue 190](https://github.com/1337isnot1337/solved-conjectures/issues/190).
+**26 December 2026.** The [mixed-difference theorem](MIXED.md) gives the
+exact positive support of every gamma increment. The [Lean proof](MixedDifferences.lean)
+starts from Zhang's recurrence. This establishes the coefficient assertion
+in [issue 190](https://github.com/1337isnot1337/solved-conjectures/issues/190).
+
+The full conjecture has reported counterexamples.
+[Conjecture Desk](https://github.com/jmadeiros/conjecture-desk/blob/c17da0f3eed4cd8f15eeb0c96c295840925b6f50/zhang-2.14-counterexample/finder/COUNTEREXAMPLE.md)
+gives an interlacing failure at (165,165).
+[Per Alexandersson](https://github.com/PerAlexandersson/RealRooted/issues/2970#issuecomment-8013047944)
+gives a real-rootedness failure for the difference at (1103,1103).
+These are separate external results. The finite checks below predate this update.
 
 ## Full target and source
 
@@ -14,7 +24,7 @@ For all integers `a,b>=1`, except `(1,1)`, the conjecture concerns
 
 It asserts nonnegative coefficients, nonpositive real zeros, and interlacing `Gamma_(a,b-1) preceq delta_(a,b)`. The source uses unoriented alternation when the two degrees are equal. Since the difference has a zero at zero and the preceding polynomial has positive coefficients, the orientation of a strict interlacing certificate is forced in the cases tested below.
 
-The source already proves the cases `min(a,b)<=4`, proves an eventual result for each fixed width, and reports exact checks through `a,b<=16` and along the diagonal through 24. Extending these finite ranges is not a resolution and is not counted as one.
+The source proves canonical Chow interlacing for `min(a,b)<=4`, proves an eventual result for each fixed width, and reports exact checks through `a,b<=16` and along the diagonal through 24. Extending these finite ranges is not a resolution and is not counted as one.
 
 ## Source recurrence and independent diagonal identity
 
@@ -87,7 +97,7 @@ Their monic normalizations do not obey an ordinary scalar three-term orthogonal-
 
 At a zero of `Gamma_(a-1,a)`, the diagonal recurrence reduces to `(s-1)Gamma_(a-1,a-1)-s f_(a-1)`. A proof by alternating signs would require a bound on the correction term at these zeros. No such bound has been established here. The rational factor in the diagonal generating function suggests an asymptotic approach but does not give an all-degree proof.
 
-## Priority audit
+## Original priority audit, 21 November 2026
 
 The current arXiv abstract page showed only version 1. Both search engines were queried by exact title, arXiv identifier, author, “gamma-difference,” and Conjecture 2.14. Retrieved results were the original and bibliographic mirrors. Global GitHub issue searches for `2610.33037` and the combination “layered-permutation” and “Chow” returned no preexisting target before issue 190 was created. Searches of the local repository's existing Markdown found no match. GitHub code search returned a rate-limit error and supplies no negative evidence.
 
