@@ -59,6 +59,25 @@ Put $`b_a=|f^{-1}(a)|`$. Combining these estimates with (5) and (6) of [MULTI.md
 
 The $`b_a`$ sum to $`k`$ with each at most $`k-1`$. Moving a unit from a positive entry to another entry at least as large and below the cap strictly increases the sum of binomial coefficients. Its maximum is thus $`\binom{k-1}{2}`$, attained only by $`k-1,1,0,\ldots,0`$ up to permutation. Substituting the resulting bound on $`\Pi`$ into (4) of [MULTI.md](MULTI.md) proves (1). For $`p\ge2`$, losing even one unit in the coefficient costs $`mp^{m-1}`$ edges, more than the $`O_r(p^m+m^2)`$ error in the comparison with the construction. This proves the asserted necessity of a common first recipient for $`k-1`$ pivots.
 
+## Lean verification of the finite inequalities
+
+[`TwinRecipients.lean`](TwinRecipients.lean) checks four statements. Fix a pivot in [Section 4 of MULTI.md](MULTI.md#4-acyclic-orders-for-each-pivot). Use the $`q+1`$ other labels and $`m>0`$ coordinate orders. Give label $`a`$ rank $`u_{sa}`$ equal to the number of labels after it at coordinate $`s`$. Thus the first label has rank $`q`$. For each $`a`$ take a set of distinct words in which the letter at each coordinate has lower rank than $`a`$. Let $`N`$ be the sum of the set sizes and put $`P=\sum_{j=1}^q j^m`$.
+
+* `word_bound` proves $`N\le P`$. For any label $`a`$ and positions $`s,t`$, `word_gap` proves $`m(P-N)\ge (\sqrt{u_{sa}^m}-\sqrt{u_{ta}^m})^2`$.
+* `first_recipient` proves that all orders have the same first label if $`m(P-N)\lt(\sqrt{q^m}-\sqrt{(q-1)^m})^2`$. The strict inequality follows here for large $`m`$ from (2) and $`p=q-1`$.
+* For a fixed-point-free map on $`k\ge3`$ labels, `shared_pairs` proves $`\sum_a\binom{b_a}{2}\le\binom{k-1}{2}`$ and the equality condition of Section 3. Without a common recipient of $`k-1`$ labels, every fiber has at most $`k-2`$ members. Twice the sum is then at most $`k(k-3)\lt(k-1)(k-2)`$.
+
+The proof uses Mathlib's `Fintype.card_piFinset`, `Real.geom_mean_le_arith_mean`, `Finset.card_eq_sum_card_fiberwise` and `Nat.choose_succ_right_eq`. The graph arguments giving the orders, the assignment of words to representatives, the asymptotics and the twin counts remain written proofs.
+
+From the repository root with the pinned Lean dependencies built, run
+
+```sh
+cd lean
+lake env python3 -I -B ../research/tyomkyn-uzzell-tradeoff/verify_representatives.py
+```
+
+The [verifier](verify_representatives.py) compiled both this module and the [representative lemma](TwinRepresentatives.lean) with warnings as errors. It checked all five signatures and replayed both modules with `leanchecker`. Lean 4.35.0 with [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679) reported only `propext`, `Classical.choice` and `Quot.sound`.
+
 ## Checks and limits
 
 Run `python3 -I -B check_star.py`. The [checker](check_star.py) uses [the first construction tests](check_multi.py) for the modified word families. It checked 11 graphs in ranks four through six up to order 540, including 2,898 prescribed omissions. It also enumerated all 296,674 functions without fixed points for $`3\le k\le7`$, testing the maximum coefficient and equality condition.
