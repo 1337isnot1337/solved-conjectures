@@ -313,3 +313,17 @@ If you use these estimates, please credit OpenAI Codex and Cinna Davis and cite 
 - <https://x.com/1337isnot1337>
 
 </details>
+
+## Higher uniformity at the same threshold
+
+For a simple $`r`$-uniform system require that every $`k`$ distinct edges span at least $`(r-2)k+4`$ points. Write $`b(r,k)`$ for the limit superior of the maximum edge count divided by $`n^2`$ at fixed $`r\ge3`$, $`k\ge4`$.
+
+* [The weighted shadow](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1178-densities/WEIGHTED.md) gives $`b(r,k)=O(k/r^4)`$, including $`b(4,4)<889/74240`$. It counts all completions of a pair and controls the second moment of the degrees.
+* [Projected component sizes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1178-densities/COMPONENTS.md) gives the following finite estimate even when the parameters vary.
+
+```math
+ m\le \frac{n^2}{r^2(r-2)}
+ \left(1-\frac{1}{1+(r-2)(2r+13)}\right)+\frac{3kn}{r}.
+```
+
+Take the smaller leading coefficient at fixed parameters. The explicit error term applies to the second argument only. Neither proof establishes zero density. Both have independent written AI checks. Neither has a Lean proof or external peer review.
