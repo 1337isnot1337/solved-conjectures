@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
+
+A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
+
 ## 26 December 2026 — Sharp superlevel lengths for Lagrange interpolation
 
 The sharp coefficient for interpolation length holds for all positive row sizes. Matching rows give the sharp limiting fraction on each fixed measurable set of positive length. The Chebyshev comparison disproves Erdős’s proposed extremality. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/REVIEW.md).
