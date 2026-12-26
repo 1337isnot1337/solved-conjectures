@@ -1,6 +1,6 @@
 # One block of mirror disagreements in Erdős #36
 
-**Conditional partial result, awaiting independent review.** Suppose a finite binary partition attains the limiting ratio and all the pairs that disagree under reflection form a single block in the left half, with the same color on the left in every such pair. Then a probability on the maximizing shifts must order every blue site above every red site in the weak sense of (2) below, with at least one strict comparison. This uses quantitative estimates from Ercan's preprint. The same conclusion holds with some gaps in the block.
+**Conditional partial result. [Internally reviewed](https://github.com/1337isnot1337/solved-conjectures/pull/2936#issuecomment-8081953347).** Suppose a finite binary partition attains the limiting ratio and all the pairs that disagree under reflection form a single block in the left half, with the same color on the left in every such pair. Then a probability on the maximizing shifts must order every blue site above every red site in the weak sense of (2) below, with at least one strict comparison. This uses quantitative estimates from Ercan's preprint. The same conclusion holds with some gaps in the block.
 
 The proof gives a single explicit correction for all tied intervals, including arbitrarily long runs of consecutive maximizing shifts. It needs no path or endpoint test. With the additional linear conditions below, ordinary distance exchanges lower the peak. Neither the existence of the inward move nor these linear conditions have been proved in general.
 
