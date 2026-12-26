@@ -1,6 +1,8 @@
 # Finite attainment in Erdős #36 requires tied neighbors on both signs
 
-**Partial theorem, independent review pending.** If a finite balanced binary partition realizes the limiting minimum overlap, there are two consecutive positive maximizing shifts and two consecutive negative maximizing shifts. The conclusion is independent of the end colors. Isolated maxima on one side cannot suffice for attainment, however long the maximizing runs on the other side.
+**Partial theorem.** A [separate Codex audit](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8085396928) checked the proof and examples. External review remains open.
+
+If a finite balanced binary partition realizes the limiting minimum overlap, there are two consecutive positive maximizing shifts and two consecutive negative maximizing shifts. The conclusion is independent of the end colors. Isolated maxima on one side cannot suffice for attainment, however long the maximizing runs on the other side.
 
 We prove this by constructing a balanced change of cell means. It makes every positive maximizing shift fall at a uniform first-order rate. It also makes every isolated negative maximum fall at that rate. Reflection gives the second choice. A scalar test handles some cases with ties on both signs.
 

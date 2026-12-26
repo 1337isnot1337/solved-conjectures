@@ -1,6 +1,8 @@
 # Forward differences remove the spectral exception in Erdős #36
 
-**Partial theorem, independent review pending.** A single identity for forward exchanges supplies a strict inequality for quadratic corrections at every maximizing shift of every finite partition. The semidefinite obstruction in [the harmonic argument, (8)](harmonic-correction.md#an-exact-alternative-even-with-a-missing-harmonic) is impossible, even when the first Fourier coefficient vanishes. This removes the spectral and peak-ratio hypotheses from that argument.
+**Partial theorem.** A [separate Codex audit](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8085396928) checked the proof and examples. External review remains open.
+
+A single identity for forward exchanges supplies a strict inequality for quadratic corrections at every maximizing shift of every finite partition. The semidefinite obstruction in [the harmonic argument, (8)](harmonic-correction.md#an-exact-alternative-even-with-a-missing-harmonic) is impossible, even when the first Fourier coefficient vanishes. This removes the spectral and peak-ratio hypotheses from that argument.
 
 For an actual improvement we still need a first move. We give linear tests that allow that move to leave cells fixed. One version only asks it to move cells within a specified distance of the other color. The resulting ordinary exchanges use fixed nonnegative weights and distances that vary affinely. The drop is proportional to the change from the complementary word. We do not know whether every partition admits an improving exchange.
 
