@@ -11,7 +11,7 @@ export LEAN_NUM_THREADS=1
 
 modules=(WildFourDefs WildFourMass WildFourBase WildFourStars WildFourIncidence
          WildFourAnchor WildFourSaturation WildFourLink WildFourBlocks WildFourDeficit
-         WildFourRainbow WildFourFamily WildFourFrames WildFourStages WildFourCapacity
+         WildFourRainbow WildFourTen WildFourFamily WildFourFrames WildFourStages WildFourCapacity
          WildFourQuotas WildFourReduction WildFourWitness)
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
@@ -21,6 +21,7 @@ done
 # Check the principal statements independently of the proofs.
 cat > Audit.lean <<'LEAN'
 import WildFourWitness
+import WildFourTen
 open Finset WildFour WildFour.Factorization
 open scoped Classical
 
@@ -80,6 +81,10 @@ example (excluded : F.Excluded E J) :
     (∃ T : Finset V, T.card = 6 ∧ ¬ E ⊆ T ∧ (F.missing T).card < 2) ∨
     (∃ g : Fin 7 ↪ V, ¬ J (fun i j => F.paint (g i) (g j)) (fun i => decide (g i ∈ E))) :=
   F.local_obstruction hv hc he J excluded
+
+example : ∃ (F : Factorization (Fin 16) (Fin 15)) (U : Finset (Fin 16)),
+    U.card = 10 ∧ (∀ W ⊆ U, W.card = 5 → ∃ c, (W.filter (fun x => F.mate c x ∈ W)).card = 4) ∧
+    F.rainbowFives U = ∅ := ten_witness
 LEAN
 
 # Each module places all its public theorems in a single namespace.
@@ -93,6 +98,6 @@ for module in "${modules[@]}"; do
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$module.lean" >> Audit.lean
 done
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 72
-test "$(grep -Ec "does not depend on any axioms$|depends on axioms: \\[propext(, Classical.choice, Quot.sound|, Quot.sound)?\\]$" audit.txt)" -eq 72
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 76
+test "$(grep -Ec "does not depend on any axioms$|depends on axioms: \\[propext(, Classical.choice, Quot.sound|, Quot.sound)?\\]$" audit.txt)" -eq 76
 leanchecker -v "${modules[@]}"

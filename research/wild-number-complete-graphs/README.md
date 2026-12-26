@@ -38,6 +38,8 @@ In a [six-set using exactly fourteen colours](rootcount.md), **at least three of
 
 The [four-deletion verification](four.md#lean-scope) proves that at least 28 rainbow five-sets avoid any prescribed pair and at least 11 avoid any prescribed triple. It also verifies the reduction to an abstract search in Lean. The concrete C++ exclusions are separate.
 
+[Every eleven vertices contain a rainbow five-set](rainbow11.md). This cannot be reduced to ten. The upper bound uses a seven-vertex covering argument and a finite search. [Lean](WildFourTen.lean) verifies an explicit one-factorization with a ten-vertex set containing no rainbow five-set.
+
 The [earlier Lean replay](verify_extensions.sh) checks 143 supporting declarations across 16 modules. From `lean/` run `lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh`. Each linked proof distinguishes the Lean lemmas from the written reductions and the C++ or Python searches. In particular, the score-43 search uses C++ for the pair and triangle tests. Lean checks the initial counts of individual stars.
 
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.

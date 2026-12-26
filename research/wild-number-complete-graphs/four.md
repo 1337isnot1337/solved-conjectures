@@ -148,7 +148,7 @@ cd lean
 lake env bash ../research/wild-number-complete-graphs/verify_four.sh
 ```
 
-Lean 4.35.0 compiled the eighteen modules with warnings treated as errors. Eleven statement checks, 72 public theorem axiom checks and kernel replay of all eighteen modules passed. The axiom lists contain only subsets of `propext`, `Classical.choice` and `Quot.sound`.
+Lean 4.35.0 compiled nineteen modules, including the [ten-vertex example](rainbow11.md#why-ten-vertices-do-not-suffice), with warnings treated as errors. Twelve statement checks, 76 public theorem axiom checks and kernel replay of all nineteen modules passed. The axiom lists contain only subsets of `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Reproduction and scope
 
