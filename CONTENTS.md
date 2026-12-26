@@ -342,6 +342,18 @@ These entries have later solutions, pending claims or earlier work that affects 
 - **Erdős’s subset-sum cardinality problem.** The worst-case threshold for simultaneous modular certificates on fixed small integer images still contains the full logarithmic loss. [Proof and scope](results/erdos-789-simultaneous-congruences/). Elias disproved the general square-root lower bound. Lean status: full ([formalization scope](results/erdos-789-simultaneous-congruences/FORMALIZATION.md)).
 - **Erdős–Hammer convex-subset problem.** The binary Erdős–Szekeres order-type limit has convex-subset probability $`2^{-k^2/4+O(k\log k)}`$. Balanced substitutions give a quadratic exponent of at least one half for the minimum limiting density. For $`L=\log_2 N`$, the logarithms of the minimum convex-subset count and minimum cup–cap product differ by $`O(L^{3/2}\sqrt{\log L})`$. [Density work](results/erdos-hammer-838/BINARY-LIMIT.md) · [Lower coefficient above one quarter and reduction of the limit problem](results/erdos-hammer-838/LOWER.md) · [Scope and sources](results/erdos-hammer-838/) · [Issue #832](https://github.com/1337isnot1337/solved-conjectures/issues/832) · [Sharp bound for interleaved cluster trees](results/erdos-hammer-838/CLUSTERS.md). Howe, Huffman, Kohlmeyer and Kruer proved convergence.
 
+## Edge independence in colorable graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Kothari–Vempala–Wein–Xu’s coloring conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) | For every fixed $`\varepsilon>0`$ and all large $`n`$, there is a law on $`q`$-colorable graphs for each $`q\ge n^{1/2+\varepsilon}`$ whose indicators on any $`\lfloor\kappa_\varepsilon\log^2 n\rfloor`$ edges are independent and fair. This rules out weak separation at that degree. | Not formalized | [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/ROOTED.md) · [Exact correction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/EXACT.md) · [Construction review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/ROOTED-REVIEW.md) · [Exactness review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/EXACT-REVIEW.md) |
+
+## Retaining the dichromatic number after deleting edges
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s edge-deletion question at fixed dichromatic number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) | For every fixed $`k\ge3`$ and every sufficiently large $`e`$, the fewest edges one can retain at value $`k`$ in an $`e`$-edge vertex-critical host is $`\Theta_k(\sqrt e)`$. The parameter is the maximum dichromatic number over orientations. For $`k=2`$ no edge can be deleted. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/SOURCES.md) · [Uniform estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/PATHS.md) · [Balanced hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/BALANCED.md) · [Growing-parameter review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |

@@ -1,0 +1,28 @@
+{
+  "name": "Exact edge independence in colorable graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory",
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeKVWX.exact_moments",
+  "items": [
+    {
+      "kind": "theorem",
+      "name": "Prove2MeKVWX.exact_moments",
+      "title": "Exact edge independence in colorable graphs",
+      "file": "missions/kvwx-colorability/goal.lean",
+      "natural_language_statement": "For each ε > 0 there are κ > 0 and N such that for every n ≥ N and integer q ≥ n^(1/2+ε), some probability law on simple q-colorable graphs on n labeled vertices makes every set of at most κ(log n)² distinct edge indicators jointly uniform and independent. Each graph may have its own proper coloring. The constants are uniform in q.\n\nKothari, Vempala, Wein and Xu, Is Planted Coloring Easier than Planted Clique?, COLT 2023, Conjecture 19, <https://proceedings.mlr.press/v195/kothari23a/kothari23a.pdf#page=13>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2be7fed30718de19433a91958bbcf9dd4ce6e610/research/kvwx-colorability/EXACT.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2be7fed30718de19433a91958bbcf9dd4ce6e610/research/kvwx-colorability/EXACT-REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Exact edge independence in colorable graphs, https://github.com/1337isnot1337/solved-conjectures/blob/2be7fed30718de19433a91958bbcf9dd4ce6e610/research/kvwx-colorability/EXACT.md (problem source, Kothari, Vempala, Wein and Xu, Is Planted Coloring Easier than Planted Clique?, COLT 2023, Conjecture 19, https://proceedings.mlr.press/v195/kothari23a/kothari23a.pdf#page=13)",
+      "tags": [
+        "graph-theory",
+        "probability",
+        "graph-coloring"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "525e52316ec44941b106772c49b4f21d8830c7389892c1ad5c8c88a343c68886"
+    }
+  ]
+}

@@ -338,6 +338,8 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Kothari–Vempala–Wein–Xu’s coloring conjecture": "kvwx-colorability",
+    "Erdős’s edge-deletion question at fixed dichromatic number": "erdos-vertex-critical-orientations",
     "Blitvić–Kammoun–Steingrímsson packing cutoff question": "blitvic-kammoun-steingrimsson-packing-cutoff",
     "Erdős–Granville–Pomerance–Spiro conjecture": "erdos-granville-pomerance-spiro",
     "Erdős’s four-cycle threshold conjecture": "erdos-85-four-cycle-threshold",

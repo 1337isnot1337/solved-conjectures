@@ -1,4 +1,6 @@
 {
+  "kvwx-colorability": ["Kothari", "Vempala", "Wein", "Xu", "quiet planting", "weak separation", "Conjecture 19", "Conjecture 2.19", "2303.00252", "k-wise independence"],
+  "erdos-vertex-critical-orientations": ["Erdos", "Neumann-Lara", "dichromatic number", "vertex critical", "removable edges", "maximum over orientations", "1980-30", "dichromatic savings", "balanced multipartite", "deletion counts", "vertex-critical orientations"],
   "erdos-503-isosceles": ["Erdős #503", "Erdos 503", "scalene triples", "two-distance sets", "isosceles sets", "26, 34, 42"],
   "bardakov-kozlovskaya-even-coefficients": ["Bardakov", "Kozlovskaya", "Atharvsinh Jadav", "Conjecture 3.3(2)", "multivalued groups", "elementary symmetric functions", "slice real-rootedness", "2305.07261"],
   "searles-counterexample": ["Dominic Searles", "Ilya Chevyrev", "Arkadii Slinko", "Maclagan numbers", "flippable pairs", "comparative probability orders", "Fibonacci facets", "farilyaz", "1103.3938"],
