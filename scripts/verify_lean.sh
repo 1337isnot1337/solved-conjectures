@@ -10237,6 +10237,7 @@ modules=(
   Conjectures.ErdosSymmetricRootCounts.Measure
   Conjectures.ErdosSymmetricRootCounts.Super
   Conjectures.ErdosSymmetricRootCounts
+  Conjectures.ErdosSaksSosInducedTrees
   Conjectures.ErdosFowlerSosWilsonLines.Core
   Conjectures.ErdosFowlerSosWilsonLines
 )

@@ -429,7 +429,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | For $`L=\log_2\log_2 n`$ and $`\rho\sim cn/L`$ with fixed $`c>0`$, the minimum possible largest induced tree in a connected $`n`$-vertex graph with $`n-1+\rho`$ edges has order $`(2+2/c+o(1))L`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/REVIEW.md) |
+| [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | For $`L=\log_2\log_2 n`$ and $`\rho\sim cn/L`$ with fixed $`c>0`$, the minimum possible largest induced tree in a connected $`n`$-vertex graph with $`n-1+\rho`$ edges has order $`(2+2/c+o(1))L`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/REVIEW.md) · [Lean scope](results/erdos-saks-sos-induced-trees/FORMALIZATION.md) |
 
 ## Threshold subgraphs just above Mantel’s bound
 
