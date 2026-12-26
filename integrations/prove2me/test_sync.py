@@ -174,6 +174,83 @@ class SyncTests(unittest.TestCase):
                 self.assertIn("changed theorem", report.getvalue())
                 self.assertEqual(report.getvalue().count("Reused caiolo-ferroni-hoster"), 2)
 
+    def test_goal_list_rejects_invalid_entries(self):
+        mission = pilot()
+        definition = next(k for k, item in mission["items"].items() if item["kind"] == "definition")
+        for extra in ("Other.goal", [definition], ["Missing.goal"], [mission["goal"]], [None], [[]]):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                sync.goal_names(mission | {"additional_goals": extra})
+
+    def test_goal_count_and_campaign_limit(self):
+        mission = pilot()
+        names = [f"Paper.result{i}" for i in range(5)]
+        for key in names:
+            mission["items"][key] = {"kind": "theorem"}
+        mission["additional_goals"] = names[:4]
+        self.assertEqual(sync.goal_names(mission), [mission["goal"], *names[:4]])
+        with self.assertRaisesRegex(ValueError, "at most five goals"):
+            sync.goal_names(mission | {"additional_goals": names})
+
+        platform = FakePlatform()
+        self.run_queue(platform, pilot())
+        platform.writes.clear()
+        platform.proposal["campaign_id"] = "campaign"
+        with self.assertRaisesRegex(ValueError, "exactly one goal"):
+            self.run_queue(platform, mission)
+        self.assertEqual(platform.writes, [])
+
+    def test_duplicate_goals_in_one_mission(self):
+        mission = pilot()
+        primary = mission["items"][mission["goal"]]
+        mission["items"]["Alias.goal"] = primary | {
+            "theorem_name": "Alias.goal",
+            "formal_statement": primary["formal_statement"].replace(mission["goal"], "Alias.goal", 1)}
+        mission["additional_goals"] = ["Alias.goal"]
+        with self.assertRaisesRegex(ValueError, "Identical goal payloads"):
+            sync.check_queue([mission], {})
+
+    def test_multiple_goals_and_milestone(self):
+        platform = FakePlatform()
+        mission = pilot()
+        template = mission["items"][mission["goal"]]
+        for name in ("Second.goal", "Supporting.result"):
+            mission["items"][name] = template | {
+                "theorem_name": name, "formal_statement": f"theorem {name} : True := by sorry"}
+        mission["additional_goals"] = ["Second.goal"]
+        self.run_queue(platform, mission)
+        ids = {row["theorem_name"]: row["id"] for row in platform.proposal["items"]}
+        self.assertEqual(platform.proposal["goal_item_ids"], [ids[mission["goal"]], ids["Second.goal"]])
+        platform.writes.clear()
+        self.run_queue(platform, mission)
+        self.assertEqual(platform.writes, [])
+
+        platform.proposal.update(status="Reviewed", mission_id="live", visibility="public")
+        goals = [mission["items"][key] | {"deprecated_at": None}
+                 for key in ("Second.goal", mission["goal"])]
+        platform.public = [{"id": "live", "name": mission["name"], "mission_type": "ResearchPaper"}]
+        for changed in (goals[1:], goals + goals[:1], [goals[0], goals[0]],
+                        [goals[0] | {"formal_statement": "changed"}, goals[1]],
+                        [goals[0] | {"deprecated_at": "2026-12-01"}, goals[1]]):
+            platform.public[0]["goals"] = changed
+            with self.subTest(changed=changed), self.assertRaisesRegex(ValueError, "public mission goal"):
+                self.run_queue(platform, mission, "/collections/example/missions")
+            self.assertEqual(platform.writes, [])
+        platform.public[0]["goals"] = goals
+        self.run_queue(platform, mission, "/collections/example/missions")
+        self.assertEqual(platform.writes, [("POST", "/collections/example/missions")])
+
+    def test_additional_goal_checked_for_duplicates(self):
+        first = pilot()
+        first["additional_goals"] = ["Extra.goal"]
+        first["items"]["Extra.goal"] = first["items"][first["goal"]] | {
+            "theorem_name": "Extra.goal", "formal_statement": "theorem Extra.goal : True := by sorry"}
+        second = pilot()
+        second.update(name="Another paper", slug="second", goal="Other.goal")
+        second["items"] = {"Other.goal": first["items"]["Extra.goal"] | {
+            "theorem_name": "Other.goal", "formal_statement": "theorem Other.goal : True := by sorry"}}
+        with self.assertRaisesRegex(ValueError, "Identical goal payloads"):
+            sync.check_queue([first, second], {})
+
     def test_duplicate_qualified_theorem_detected_before_elaboration(self):
         first = pilot()
         second = copy.deepcopy(first)
