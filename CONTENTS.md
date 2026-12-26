@@ -372,6 +372,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | For the product $`m`$ of the first $`h`$ primes, the number of distinct integers at most $`m`$ that are sums of divisor chains exceeds $`m^\delta`$ eventually for every fixed $`0<\delta<1`$. Its $`h`$th root is asymptotic to $`h/(e\log 2)`$. | Not formalized | [Proof and asymptotic estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md) |
 
+## Triangle areas in a planar point set
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | For $`n\ge6`$ planar points with a noncollinear triple, the least ratio of largest to smallest positive triangle area is $`\lfloor(n-1)/2\rfloor`$. Up to affine maps, all extremizers lie in two parallel rows except a centered regular hexagon at seven points and a square grid at nine. | Not formalized | [Sharp value and attainment](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/PROOF.md) · [Equality classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/EQUALITY.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |

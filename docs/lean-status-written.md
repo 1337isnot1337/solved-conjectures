@@ -4,6 +4,7 @@ These results have no checked Lean proof of the stated claim or of a step in its
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Erdős–Purdy–Straus triangle area ratio | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/PROOF.md). The written proofs give the minimum at every order from six on and classify all sets attaining it. Both Lean statements await proofs. |
 | Erdős–Loxton’s primorial chain sums | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/PROOF.md). The proof answers the power question and gives separate growth estimates for all chains and chains of maximum length. Both Lean statements await proofs. |
 | Caccetta–Erdős–Vijayan’s triangle degree triples | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/PROOF.md). The proof covers the strict uniform thresholds and also exact finite bounds with separate extremizers. Both statements await Lean proofs. |
 | Erdős–Faudree–Gyárfás–Schelp girth-six question | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/PROOF.md). The constructions and the classification under the two subgraph conventions are written proofs. Both Lean statements await proofs. |

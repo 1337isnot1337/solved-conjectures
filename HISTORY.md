@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — The sharp ratio of largest to smallest positive triangle area
+
+Erdős, Purdy and Straus gave the two-row construction, the large-order theorem and the two exceptional examples. The proof covers the remaining orders 11 through 37 and the companion classifies equality at all orders from six on, including sets with collinear triples. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md).
+
 ## 26 December 2026 — How many integers are sums of a chain of divisors of a primorial?
 
 Erdős and Loxton asked whether a fixed positive power of a primorial could be reached by counting distinct integers representable as sums of divisibility chains. Every exponent below one works eventually, even for chains of maximum length. The proof also determines the asymptotics of the hth roots of both counts. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md).

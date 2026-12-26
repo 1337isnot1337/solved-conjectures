@@ -2036,6 +2036,34 @@
       ]
     },
     {
+      "id": "erdos-purdy-straus-equality",
+      "title": "All extremal sets for the triangle area ratio of Erdős, Purdy and Straus",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1982-09.pdf#page=1",
+      "scope": "For n ≥ 6 let k = ⌊(n−1)/2⌋. For every set S of n distinct points in the real plane and every real r, S has area ratio r with r ≤ k if and only if r = k and some invertible affine map sends S onto one of three types. The first has points (i,0) for integer i from 0 through k and n−k−1 points on y = 1 whose distinct first coordinates are pairwise separated by at least 1 and at most k. The second, at n = 7, consists of the origin and the three opposite pairs ±(1,0), ±(0,1), ±(1,1). The third, at n = 9, is the square grid {0,1,2}².",
+      "difficulty": "advanced",
+      "mission": "erdos-purdy-straus-equality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/EQUALITY.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/REVIEW.md",
+      "catalogue": [
+        "erdos-purdy-straus-areas"
+      ]
+    },
+    {
+      "id": "erdos-purdy-straus-triangle-area-ratio",
+      "title": "The sharp ratio of largest to smallest positive triangle area",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1982-09.pdf#page=1",
+      "scope": "For every integer n ≥ 6, the least possible area ratio of a set of n distinct points in the real plane with at least one noncollinear triple is ⌊(n−1)/2⌋. This includes attainment for every such n.",
+      "difficulty": "advanced",
+      "mission": "erdos-purdy-straus-triangle-area-ratio",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/REVIEW.md",
+      "catalogue": [
+        "erdos-purdy-straus-areas"
+      ]
+    },
+    {
       "id": "erdos-triangle-free-bipartization-open",
       "title": "Erdős Problem 23 on bipartization of triangle-free graphs",
       "status": "open",

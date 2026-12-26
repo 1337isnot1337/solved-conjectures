@@ -338,6 +338,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős–Purdy–Straus triangle area ratio": "erdos-purdy-straus-areas",
     "Erdős–Loxton’s primorial chain sums": "erdos-loxton-chain-sums",
     "Caccetta–Erdős–Vijayan’s triangle degree triples": "erdos-triangle-degree-triples",
     "Erdős–Faudree–Gyárfás–Schelp girth-six question": "erdos-girth-six",
