@@ -18085,7 +18085,19 @@ run_cmd do
     `SobolewskiUlasException.sourceLayerEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_nonregular,
-    `SobolewskiUlasException.sobolewski_ulas]
+    `SobolewskiUlasException.sobolewski_ulas,
+    `ErdosWeakDeltaSystems.treeMax_le_weakMax,
+    `ErdosWeakDeltaSystems.logb_treeMax_le,
+    `ErdosWeakDeltaSystems.two_pow_le_treeMax,
+    `ErdosWeakDeltaSystems.tendsto_logb_treeMax,
+    `ErdosWeakDeltaSystems.eventually_lower_weakMax,
+    `ErdosWeakDeltaSystems.pow_lt_weakMax_floor,
+    `ErdosWeakDeltaSystems.pow_lt_weakMax_ceil,
+    `ErdosWeakDeltaSystems.eventually_lower_treeMax_sq,
+    `ErdosWeakDeltaSystems.fourCycle_no_tree,
+    `ErdosWeakDeltaSystems.triangle_weak_not_sunflower,
+    `ErdosWeakDeltaSystems.IsAdmissible.no_sunflower,
+    `ErdosWeakDeltaSystems.eventually_lower_weakMax_sq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

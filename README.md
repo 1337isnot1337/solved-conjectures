@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 391 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 79 none
+**Lean proofs of the 391 ranked results:** ✅ 249 verified · 🟡🟢 64 partial · ⬜ 78 none
 
 ## Results
 
@@ -74,7 +74,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **79.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **250.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
 | **80.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **251.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
 | **81.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ✅ | **252.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
-| **82.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ⬜ | **253.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
+| **82.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ✅ | **253.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
 | **83.** [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | ⬜ | **254.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **84.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **255.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
 | **85.** [Erdős on contracted orthogonal zeros](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md) | ⬜ | **256.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
