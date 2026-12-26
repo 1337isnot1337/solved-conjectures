@@ -8,8 +8,8 @@ import Mathlib.Tactic.Ring
 
 We check the integer obstruction after subtracting two totals, the triangular
 matrix argument after deleting its first row and last column, and the induction
-on sums of gap excesses. The passage from normalized dice to those hypotheses
-is part of the written proof.
+on sums of gap excesses. GapSetup, GapMatrix and GapAdvance derive these
+hypotheses from normalized convolution. GapConclusion combines them.
 -/
 
 namespace LetacGapExcess

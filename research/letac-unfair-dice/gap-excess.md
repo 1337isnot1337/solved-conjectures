@@ -94,12 +94,21 @@ This builds on the symmetry and matrix argument in [OL](https://hexagonmath.org/
 
 A bounded search through the [earlier references](audit.md), recent Hexagon papers and [Is it solved? notes](https://isitsolved.com/journal/afa9dd977f11), repository branches and pull requests, and the public work of twinheterodox, DevSingh05, mh436 and octonion found no earlier proof of this gap restriction. This is a partial result. Arbitrary irregular unit patterns with a single lighter label remain open here, as does the full conjecture. Clear1nsight used OpenAI Codex for the argument, examples, code and review. No external human review is claimed.
 
-From this directory, the [integer checker](check_gap_excess.py) and the [Lean module](GapExcess.lean) can be checked as follows with Python 3 and the repository’s installed Lean dependencies.
+The [integer checker](check_gap_excess.py) tests 136 examples including finite portions of the two families. It also compares successive additions with direct enumeration on 2,280 bounded sums. These examples illustrate the restrictions. The proof does not use enumeration.
+
+The [Lean development](verify_gap.sh) gives two ways to use the result.
+
+- [GapDice.lean](GapDice.lean) starts with positive weights at natural-number labels, arbitrary origins and equal sums of products on all attainable totals. The four fields of `Dice.Shape` assume the minimal first gap, symmetry of the unit positions, a departure from the initial arithmetic progression, and the orientation $`2t\ge u_m`$. It constructs the run, translates and normalizes the partner, proves the forced maximum weights at the original labels (`Dice.forced_partner`), and excludes the gap $`r+1`$ (`Dice.no_successor`).
+- [GapSetup.lean](GapSetup.lean) records the normalized hypotheses. [GapAdvance.lean](GapAdvance.lean) and [GapMatrix.lean](GapMatrix.lean) derive the induction step and translated matrix from convolution using [the supporting lemmas](GapExcess.lean). [GapConclusion.lean](GapConclusion.lean) gives the two disjointness assertions, the residue, interval and gcd bounds, and the $`r+1`$ and $`r+2`$ consequences.
+
+The normalization is related to the proof in [#2586](https://github.com/1337isnot1337/solved-conjectures/pull/2586). Here the number of representations is unrestricted. The Lean argument excludes rational $`a`$ by clearing denominators and using finite support to descend to a smaller common denominator. Irrationality already follows from the stronger algebraic restrictions of OL, Theorem 2. The reduction to the stated position hypotheses, including the reflection of both dice, uses OL in the written proof. These structural results are inputs to the formalization.
+
+From this directory with Python 3 and the repository’s Lean dependencies built, run
 
 ```sh
-python3 check_gap_excess.py
+python3 -I -B check_gap_excess.py
 cd ../../lean
-lake env lean -DwarningAsError=true ../research/letac-unfair-dice/GapExcess.lean
+lake env bash ../research/letac-unfair-dice/verify_gap.sh
 ```
 
-The checker tests 136 examples including finite portions of the two families, then compares generation by successive additions with direct enumeration on 2,280 bounded sums. The theorem uses no computation. Lean checks the telescope, the integer obstruction, the triangular matrix implication after reindexing, the induction on sums of excesses, the short-interval congruence test and the gcd bound. The passage from the dice equations to these lemmas’ hypotheses and the appeal to OL remain written arguments.
+All six modules compiled on Lean 4.35.0 with warnings treated as errors. The script checked eight conclusions against their hypotheses, audited 46 public theorems and the normalization construction for axioms, and replayed all six modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were reported.

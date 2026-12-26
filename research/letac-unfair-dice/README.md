@@ -6,6 +6,8 @@
 
 **Scope.** This is a partial result on Letac’s conjecture. The supports may have arbitrary gaps, and the probabilities have no degree or cardinality restrictions. In the unrestricted problem, a counterexample would have to make some sum in at least three ways. The proof uses the exact partner of a single term at a two-term sum.
 
+A [separate gap restriction](gap-excess.md) applies with arbitrarily many representations when one die has exactly one lighter label. For example, if the shortest gap between successive most likely labels is $`r`$, a gap of $`r+1`$ prevents uniformity of the sum. The [Lean proof and scope](gap-excess.md#sources-scope-and-checks) specify the positional inputs from twinheterodox.
+
 ## Proof at a glance
 
 Normalize each die so that its largest weight is one. The first two fractional weights sum to one. Write a and b for the minimum weights. We assume at least one die is unfair and derive contradictions in two cases.
