@@ -8,7 +8,7 @@ This is a written refinement of the [many-part estimate](MULTI.md) for [issue 16
                  S=\frac{B+k\,2^m}{m-1}+\beta m+O_\alpha(1).
 ```
 
-Thus the additional term is $`m`$ for three active parts and $`2m`$ for four. With four active parts the first-recipient map in every extremal graph consists of two mutual pairs, for every choice of representatives in [Section 2 of MULTI.md](MULTI.md#2-accounting-in-an-extremal-graph). Their two arrays of marks have only $`O(1)`$ vertices in common. The bounded remainder does not determine the integer minimum in [Tyomkyn and Uzzell's Question 5.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22).
+Thus the additional term is $`m`$ for three active parts and $`2m`$ for four. With four active parts the first-recipient map in every extremal graph consists of two mutual pairs, for every choice of representatives in [Section 2 of MULTI.md](MULTI.md#2-accounting-in-an-extremal-graph). Their two arrays of marks have only $`O(1)`$ vertices in common. For four active parts the [two-pair argument](PAIRS.md) goes on to determine the exact count. The bounded remainder here leaves the integer minimum open for three active parts in [Tyomkyn and Uzzell's Question 5.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22).
 
 ## Upper bound
 
