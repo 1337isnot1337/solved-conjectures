@@ -2,7 +2,7 @@
 
 **Partial result.** We determine the integer minimum for triangle-free graphs and the asymptotic proportion for every fixed forbidden clique size. The general integer minimum is open.
 
-**Verification.** The integer formulas are written proofs with finite checks. Lean verifies the [representative lemma](TwinRepresentatives.lean) used in the [two-active-part argument](DOUBLE.md) and [many-part estimates](MULTI.md). See [sources, scope and review](REVIEW.md).
+**Verification.** The integer formulas are written proofs with finite checks. Lean verifies the [representative lemma](TwinRepresentatives.lean) used in the [two-active-part argument](DOUBLE.md) and [many-part estimates](MULTI.md), as well as [four finite inequalities and equality conditions](STAR.md#lean-verification-of-the-finite-inequalities) for words and recipient maps. See [sources, scope and review](REVIEW.md).
 
 [Tyomkyn and Uzzell, Question 5.3, p. 22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22) asks about equal open neighborhoods in maximal $`K_{r+1}`$-free graphs on $`n`$ vertices with at least $`t_r(n)-cn\log_2 n`$ edges. Here $`t_r(n)`$ is the balanced Turán edge count. We write $`T_r(n,c)`$ for the minimum number of vertices with a twin and $`S=n-T_r(n,c)`$ for the largest number without a twin. The preprint calls this [Question 3.14](https://arxiv.org/pdf/1409.8665v1#page=11).
 
@@ -32,7 +32,7 @@ For $`0\lt\alpha=c\log_2 3\le1`$ set $`k=\lceil4\alpha\rceil`$. There is a const
 | [3](TRIPLE.md) | $`m(m-1)+14m+3\cdot 2^m+3`$ | One part receives users from two pivots |
 | [4](PAIRS.md) | $`2m(m-1)+14m+4\cdot 2^m+6`$ | Two mutual pairs |
 
-This table combines the four linked formulas by moving the counts of marked vertices inside the floor. The [count of marks](RANKFOUR.md) explains why the last two rows require different configurations. Each interval has positive relative width. The [capacity tests](RANKFOUR.md#interior-coefficients-above-powers) also cover some orders above powers for interior coefficients with three or four active parts. This leaves the general integer minimum between intervals open.
+This table combines the four linked formulas by moving the counts of marked vertices inside the floor. The [count of marks](RANKFOUR.md) explains why the last two rows require different configurations. Each interval has positive relative width. The [capacity tests](RANKFOUR.md#interior-coefficients-above-powers) also cover some orders above powers for interior coefficients with three or four active parts. For four active parts a [finite test](FOURCAP.md) reaches $`H\le4\cdot3^m+12`$ under its stated size hypothesis, including $`\alpha=1`$. The test compares the cost of changing part sizes with the cost of giving up some users to leave additional single nonusers. The general integer minimum between intervals remains open.
 
 For fixed $`r\ge5`$ and $`2/r\lt\alpha=c\log_2(r-1)\le1`$ with $`k=\lceil r\alpha\rceil`$, the [first saving](MULTI.md) and [second saving](STAR.md) give two terms beyond the basic budget calculation near powers of $`r-1`$. Here the maximum saving requires all but one pivot to send their principal additional users to the same part.
 
@@ -66,6 +66,7 @@ python3 -I -B check_star.py
 python3 -I -B check_rank4.py
 python3 -I -B check_triple.py
 python3 -I -B check_pairs.py
+python3 -I -B check_fourcap.py
 ```
 
 The integer minima for general coefficients in ranks three and higher remain open here. At ranks four and higher even identifying the upper limit of the normalized second term remains a separate task.
