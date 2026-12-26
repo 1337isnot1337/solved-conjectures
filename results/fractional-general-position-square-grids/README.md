@@ -1,12 +1,14 @@
 # Fractional general position conjecture for square grids
 
+**Lean status:** complete. Lean proves the corner-truncation formula for every even side length at least four and the two-candidate checkerboard formula for every odd side length at least three, covering Conjecture 5.38. [Prove2Me](https://prove2.me/submissions/a3dc1e1e-7d2d-4335-ac89-96e8619fbcb2).
+
 **Proved.** The exact fractional general position number of every square grid is given by the conjectured lower bound: corner truncation for even side length and checkerboard truncation for odd side length. The proof gives a minimum-weight fractional geodesic cover. The two orientations are coupled through the rank graph of the grid, using a linear potential whose boundary values satisfy a closed recurrence.
 
 This resolves both assertions of [Conjecture 5.38 of Ullas Chandran, Klavžar and Tuite](https://arxiv.org/html/2501.19385v5#S5.SS4). The lower constructions and the two-flow formulation are from [Fitzpatrick, Janssen and Nowakowski (2006)](https://ajc.maths.uq.edu.au/?page=get_volumes&volume=34).
 
 [Statement and proof](PROOF.md) · [Even orders](EVEN-EXACT.md) · [Odd orders](ODD-EXACT.md) · [Audit and literature search](AUDIT.md) · [Exact checker](verify.py) · [Tracking issue #909](https://github.com/1337isnot1337/solved-conjectures/issues/909)
 
-**Verification:** Complete written proof and an exact rational regression independent of any optimizer. The shared Lean package does not cover this result. There is no external referee report.
+**Verification:** Complete written proof and an exact rational regression independent of any optimizer. There is no external referee report.
 
 ## External Lean proof of the mission goal
 

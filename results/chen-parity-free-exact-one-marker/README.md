@@ -1,5 +1,7 @@
 # Chen’s parity-free exact-one-marker conjecture
 
+**Lean status:** complete. For each positive target size there is a uniform hitting-set bound for a matching of prescribed pairs, unless paths for that many pairs use each vertex at most twice. This answers the parity-free question. [Prove2Me](https://prove2.me/submissions/0c74cbd1-9dc8-4280-8341-4ab0fae1f9b1).
+
 **Status:** Proved.
 
 For any undirected supply graph with arbitrarily many paired
@@ -9,7 +11,7 @@ of bounded size hits all such paths. The bound is independent
 of the size of the host graph and the number of demands.
 
 This resolves the first question in Chen’s Problem 6.5. The
-[prescribed-parity theorem](../chen-prescribed-parity-exact-one-marker/) answers the second question. The shared Lean package does not cover the parity-free theorem.
+[prescribed-parity theorem](../chen-prescribed-parity-exact-one-marker/) answers the second question.
 
 - [Proof](PROOF.md)
 - [Fractional multicut lemma](FRACTIONAL-MULTICUT.md)

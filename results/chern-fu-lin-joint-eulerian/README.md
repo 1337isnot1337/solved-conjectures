@@ -1,5 +1,7 @@
 # Chern–Fu–Lin’s joint Eulerian equidistribution conjecture
 
+**Lean status:** complete. Lean proves the joint descent and inverse-descent equidistribution of Conjecture 6.2 at every length, for the two specified avoidance classes. [Prove2Me](https://prove2.me/submissions/e50e9cff-e2ee-49ef-ae79-e3203290d9d4).
+
 **Proved.** Proves the joint descent and inverse-descent equidistribution of Conjecture 6.2 at every length by exact formal generating functions.
 
 - [Complete proof](PROOF.md)

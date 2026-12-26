@@ -1,5 +1,7 @@
 # López Pouso–Segura's node conjecture
 
+**Lean status:** complete. One exact two-node Gauss–Legendre example refutes the upper bounds in Conjectures 3 and 7. The stronger eventual violation in even degrees remains a separate claim. [Prove2Me](https://prove2.me/submissions/4cf72ba7-1a98-45bf-81d9-fed281d216b7).
+
 The strict upper inequalities in published Conjectures 3 and 7 are false. One exact two-point Gauss–Legendre rule disproves both. For Conjecture 3, a controlled asymptotic expansion also proves failure at the smallest positive node for every sufficiently large even degree.
 
 With $`\kappa=n+1/2`$, primary node $`x_i`$ and the source's secondary node $`z_i`$, the conjectured bound is
@@ -25,7 +27,7 @@ The Legendre equation, weight formula, gamma-ratio asymptotics and prior general
 
 The complete disproof passed independent internal review. No earlier explicit refutation was found in the documented search. A related inaccessible full text remains an explicit priority-audit limit.
 
-**Lean status:** partial.
+**Shared Lean package.**
 
 The exact two-node disproof is checked in [`Conjectures.LopezPousoSegura`](../../lean/Conjectures/LopezPousoSegura.lean), including the roots, weights, cubic quadrature and both inequalities. Strict compilation and isolated kernel replay passed; the eventual-even-degree strengthening and combined repository gate remain pending.
 

@@ -1,5 +1,7 @@
 # de Berg–Sadhukhan–Spieksma’s stable domination threshold
 
+**Lean status:** complete. The degree-two approximation scheme and the linear recourse obstruction on bipartite subcubic graphs give the exact threshold in the vertex-arrival model. The extension to deletions is separate. [Prove2Me](https://prove2.me/submissions/3ac2b258-e11d-4f07-8f07-e26e2f90bb51) · [Subcubic obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/f1476112266b8190a7f01a596ff6c089d9256ab2/integrations/mission-proofs/subcubic_barrier.lean).
+
 **Resolved.** In the vertex-arrival model, minimum dominating
 set admits a stable approximation scheme precisely for
 maximum-degree bounds at most two. At maximum degree three,
@@ -8,7 +10,7 @@ strictly greater than one requires linear worst-case
 recourse. The proof uses an online degree reduction and a
 bounded-size block algorithm for the positive direction.
 
-**Lean status:** partial. Every positive tolerance admits a bounded-recourse approximation scheme at maximum degree two. The shared package does not cover the degree-three obstruction. [Lean source](../../lean/Conjectures/StableDominationThreshold.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#stabledominationthreshold)
+**Shared Lean package.** Every positive tolerance admits a bounded-recourse approximation scheme at maximum degree two. The shared package does not cover the degree-three obstruction. [Lean source](../../lean/Conjectures/StableDominationThreshold.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#stabledominationthreshold)
 
 - [Proof](PROOF.md)
 - [Extension to vertex deletions](FULLY-DYNAMIC.md)
