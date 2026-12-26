@@ -18114,7 +18114,10 @@ run_cmd do
     `ErdosSymmetricRootCounts.sharp_peakSup,
     `ErdosSymmetricRootCounts.sharp_examples,
     `ErdosSymmetricRootCounts.chebyshev_qualifies,
-    `ErdosSymmetricRootCounts.integral_profile]
+    `ErdosSymmetricRootCounts.integral_profile,
+    `ErdosSaksSosInducedTrees.sharp_induced_tree_limit,
+    `ErdosSaksSosInducedTrees.sharp_induced_tree_bounds,
+    `ErdosSaksSosInducedTrees.exists_induced_path_of_radius]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

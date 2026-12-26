@@ -24,11 +24,11 @@ f(n,\rho)=2L+\frac{2n}{\rho}+O_{a,b}(\log_2 L).
 
 The upper construction gives a line graph of a tree with exactly the required order and excess. We make no claim about exact minimizers or monotonicity as the excess varies.
 
-OpenAI Codex developed the lower bound and wrote out the integer construction. An independent OpenAI Codex review checked the mathematical argument. This is a written proof without Lean verification or external refereeing.
+OpenAI Codex developed the lower bound and wrote out the integer construction. An independent OpenAI Codex review checked the mathematical argument. Both estimates are [proved in Lean](FORMALIZATION.md). There has been no external refereeing.
 
 - Proof with the exact edge count · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/PROOF.md>
 - Source comparison and mathematical review · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-saks-sos-induced-tree-excess) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-saks-sos-induced-tree-excess) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
