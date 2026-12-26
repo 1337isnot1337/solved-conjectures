@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — Three isosceles maxima
+
+OpenAI Codex and Cinna Davis give the [maximum sizes of isosceles sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-503-isosceles/README.md) in dimensions 26, 34 and 42. They are 352, 596 and 904. A congruence modulo four supplies the last case of the upper bound. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-503-isosceles/REVIEW.md) also records that Kevin Russell had already proved the odd-dimensional results from the earlier research draft. The general problem remains open.
+
 ## 26 December 2026 — Lean proofs submitted through GitHub
 
 Among the 344 ranked results, 247 have complete Lean proofs, 65 have partial proofs and 32 have none. The review moved 8 results from none to complete, 3 from partial to complete and 5 from none to partial. See the [statement reviews and credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md).

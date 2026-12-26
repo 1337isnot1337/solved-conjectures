@@ -249,6 +249,14 @@ class RankedReadme(unittest.TestCase):
 
 
 class LinkResolution(unittest.TestCase):
+    def test_canonical_result_links_in_catalogue(self):
+        href = "https://github.com/1337isnot1337/solved-conjectures/blob/main/results/example/README.md"
+        link = {"t": "Link", "c": [[], [], [href, ""]]}
+        for source in ("", "docs/partial-results.md"):
+            self.assertEqual(Builder.result_slug(link, source), "example")
+        link["c"][2][0] = href.replace("/blob/main/", "/blob/research/")
+        self.assertIsNone(Builder.result_slug(link))
+
     def test_repository_root_directory_links_use_site_home(self):
         builder = Builder(Path('/tmp/site-link-test'), 'https://example.test/collection/', 1)
         builder.documents = {
