@@ -31,6 +31,7 @@ so counting incidences gives
  |E|\binom ri\le\binom ni\binom t{r-i}.
 ```
 This upper bound assumes the link restriction. Star avoidance alone need not imply it.
+For $`r\ge i+2`$, [equality forces a Steiner system](link-equality.md), and the incidence deficit bounds the number of edges outside a block packing.
 
 Take $`1\le i\lt r\le k\le q`$ with $`q`$ a prime power, $`kq\le n`$ and $`k-i\lt L_i`$. Then
 ```math

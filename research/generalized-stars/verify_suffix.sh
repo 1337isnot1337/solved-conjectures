@@ -10,7 +10,8 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          SuffixPowers SuffixObstruction SuffixGrowth SuffixLower SuffixCode SuffixScale SuffixBounds
          StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
          StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
-         StarBlocks StarMaxima)
+         StarBlocks StarMaxima StarLocal StarWalk StarSteiner StarStability
+         StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -23,6 +24,10 @@ lean -j1 -M2200 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
 import StarMaxima
+import StarCliqueDefect
+import StarTriple
+import StarCliquePacking
+import StarCycle
 open Finset
 
 -- This check spells out both numerical bounds and every support witness.
@@ -215,6 +220,99 @@ example : linkMaximum 4 49 2 5 = 1960 ∧ 1960 ≤ starMaximum 4 49 (fun _ => 2)
     (fun _ => 2) (fun _ _ => by decide)
     (by decide) (by decide) (by decide))⟩
 
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {r i t : ℕ} {E H : Finset (Finset A)}
+
+example (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    (Uniform E r ∧ ShortLinks E i t ∧
+      E.card * r.choose i = (Fintype.card A).choose i * t.choose (r-i)) ↔
+    ∃ B, IsSteiner B i (i+t) ∧ E = B.biUnion (powersetCard r) :=
+  steiner_iff gap fit
+
+example {n : ℕ} (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    linkMaximum r n i t * r.choose i = n.choose i * t.choose (r-i) ↔
+    ∃ B : Finset (Finset (Fin n)), IsSteiner B i (i+t) :=
+  linkMaximum_eq_iff_steiner gap fit
+
+example (cap : ShortLinks E i t) (u : Uniform E r)
+    (gap : i+2 ≤ r) (fit : r-i ≤ t) :
+    ∃ B : Finset (Finset A), Uniform B (i+t) ∧
+      (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      B.biUnion (powersetCard r) ⊆ E ∧
+      (powersetCard i univ \ B.biUnion (powersetCard i)).card ≤
+        (i+t).choose i * linkDeficit E r i t ∧
+      (E \ B.biUnion (powersetCard r)).card ≤
+        ((i+t).choose r - 1) * linkDeficit E r i t :=
+  ShortLinks.stability cap u gap fit
+
+example (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    (Uniform H (i+1) ∧ (∀ P : Finset A, P.card = i → linkDegree H P ≤ t) ∧
+      (cliques H i r).card * r.choose i = (Fintype.card A).choose i * t.choose (r-i)) ↔
+    ∃ B, IsSteiner B i (i+t) ∧ H = B.biUnion (powersetCard (i+1)) :=
+  clique_steiner_iff gap fit
+
+example (u : Uniform H (i+1))
+    (degree : ∀ P : Finset A, P.card = i → linkDegree H P ≤ t)
+    (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    let E := cliques H i r
+    let D := linkDeficit E r i t
+    ∃ B : Finset (Finset A), Uniform B (i+t) ∧
+      (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      B.biUnion (powersetCard r) ⊆ E ∧ B.biUnion (powersetCard (i+1)) ⊆ H ∧
+      (powersetCard i univ \ B.biUnion (powersetCard i)).card ≤ (i+t).choose i * D ∧
+      (E \ B.biUnion (powersetCard r)).card ≤ ((i+t).choose r - 1) * D ∧
+      (H \ B.biUnion (powersetCard (i+1))).card ≤ (i+t).choose (i+1) * D :=
+  clique_stability u degree gap fit
+
+example (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    (Uniform H (i+1) ∧ (∀ P : Finset A, P.card = i → linkDegree H P ≤ t) ∧
+      (cliques H i r).card * (i+t).choose (i+1) = H.card * (i+t).choose r) ↔
+    ∃ B : Finset (Finset A), Uniform B (i+t) ∧
+      (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      H = B.biUnion (powersetCard (i+1)) :=
+  clique_packing_iff gap fit
+
+example :
+    Uniform cycle4 2 ∧
+    (∀ P : Finset (Fin 4), P.card = 1 → linkDegree cycle4 P ≤ 2) ∧
+    (cliques cycle4 1 2).card * Nat.choose 2 1 =
+      (Fintype.card (Fin 4)).choose 1 * Nat.choose 2 (2-1) ∧
+    (cliques cycle4 1 2).card * Nat.choose 3 2 = cycle4.card * Nat.choose 3 2 ∧
+    (¬ ∃ B : Finset (Finset (Fin 4)), Uniform B 3 ∧
+      (↑B : Set (Finset (Fin 4))).PairwiseDisjoint (powersetCard 1) ∧
+      cycle4 = B.biUnion (powersetCard 2)) ∧
+    (¬ ∃ B, IsSteiner B 1 3 ∧ cycle4 = B.biUnion (powersetCard 2)) :=
+  cycle4_endpoint
+end
+
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {r i t : ℕ} {E H : Finset (Finset A)}
+
+example (u : Uniform H (i+1))
+    (degree : ∀ P : Finset A, P.card = i → linkDegree H P ≤ t)
+    (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    let E := cliques H i r
+    let B := cliques H i (i+t)
+    let D := H.card * (i+t).choose r - E.card * (i+t).choose (i+1)
+    let m := (H \ B.biUnion (powersetCard (i+1))).card
+    let e := (E \ B.biUnion (powersetCard r)).card
+    Uniform B (i+t) ∧ (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      B.biUnion (powersetCard r) ⊆ E ∧ B.biUnion (powersetCard (i+1)) ⊆ H ∧
+      m * (i+t).choose r = D + e * (i+t).choose (i+1) ∧
+      m * (i+t).choose r ≤ D + ((i+t).choose r - 1) * (r.choose i * D) ∧
+      m ≤ r.choose i * D :=
+  clique_edge_stability u degree gap fit
+
+example :
+    (∃ B : Finset (Finset (Fin 13)), IsSteiner B 2 4 ∧
+      (B.biUnion (powersetCard 3)).card = 52) ∧
+    ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+      (∀ P : Finset (Fin 13), P.card = 2 → linkDegree H P = 2) ∧
+      H.card = 52 ∧ (cliques H 2 3).card = 52 ∧
+      ¬ ∃ B : Finset (Finset (Fin 13)), Uniform B 4 ∧ H = B.biUnion (powersetCard 3) :=
+  triple_endpoint
+end
+
 open Lean
 run_cmd do
   for name in [
@@ -254,6 +352,18 @@ run_cmd do
       ``Stars.maxima_reduction, ``Stars.maxima_nonempty,
       ``Stars.linkMaximum_isGreatest, ``Stars.linkMaximum_bound, ``Stars.linkMaximum_le,
       ``Stars.polynomial_maximum_lower, ``Stars.plane_maximum,
+      ``Stars.subset_linkBlock, ``Stars.subset_linkBlock_of_edge, ``Stars.ShortLinks.block_card_le,
+      ``Stars.ShortLinks.degree_le, ``Stars.goodLink_iff, ``Stars.ShortLinks.block_eq,
+      ``Stars.sum_linkDegree, ``Stars.exchange_walk, ``Stars.IsSteiner.linkBlock_eq,
+      ``Stars.ShortLinks.walk, ``Stars.IsSteiner.recover, ``Stars.ShortLinks.equality_iff,
+      ``Stars.IsSteiner.attains, ``Stars.steiner_iff, ``Stars.linkMaximum_eq_iff_steiner,
+      ``Stars.ShortLinks.bad_count, ``Stars.ShortLinks.stability, ``Stars.cliques_uniform,
+      ``Stars.clique_support, ``Stars.cliques_short, ``Stars.clique_bound,
+      ``Stars.clique_shadow_iff, ``Stars.clique_steiner_iff, ``Stars.packing_shadow_size,
+      ``Stars.uncovered_edges, ``Stars.clique_stability, ``Stars.clique_edge_bound,
+      ``Stars.ShortLinks.packing, ``Stars.clique_packing_iff, ``Stars.cycle4_no_shadow,
+      ``Stars.cycle4_endpoint,
+      ``Stars.clique_blocks_disjoint, ``Stars.clique_edge_stability, ``Stars.triple_endpoint,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do
