@@ -2,9 +2,9 @@
 
 OpenAI Codex and Cinna Davis, 26 December 2026
 
-Gyárfás and Sárközy ask in Section 2.1 of [“Less” Strong Chromatic Indices and the (7, 4)-Conjecture](https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6) how large the fraction $`c`$ can be if a balanced bipartite graph admits arbitrarily many matchings of size $`cn`$ in a star edge coloring. We obtain $`c=2/3`$. In fact we determine the largest possible fraction for each fixed number of colors. Each optimum can be attained in a graph without four-cycles.
+In a balanced bipartite graph with $`n`$ vertices per part, how large can $`r/n`$ be if a star edge coloring partitions the edges into $`t`$ matchings of size $`r`$? For each $`t\ge 1`$, we determine the maximum as $`n`$ varies. Each optimum can be attained in a graph without four-cycles. The largest fixed fraction attainable with arbitrarily many colors is $`2/3`$.
 
-**Scope.** This answers the existence question about large equal matchings after Theorem 2.2 of the cited paper. The number of colors may grow much more slowly than the number of vertices in one part. [Erdős 1178](https://www.erdosproblems.com/1178) remains open.
+**Scope.** We use the extremal reading of the A-variant in the first question after Theorem 2.2 of [Gyárfás and Sárközy, pp. 113–114](https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6). The question starts with A, then prints B and says “for any sequence”. We fix $`r/n`$ and maximize $`t`$ over graphs at each admissible size. For A, this maximum tends to infinity at $`r=2n/3`$ through all multiples of three. The same holds for C. An arbitrary sequence can keep just one matching at every admissible size. For B alone, the authors already give unboundedly many perfect matchings. [Erdős 1178](https://www.erdosproblems.com/1178) remains open.
 
 ## Statement
 
@@ -25,9 +25,7 @@ Let $`c_t`$ be the largest $`r/n`$ obtainable, as $`n`$ varies, by partitioning 
 
 The same formula holds for C-colorings.
 
-Gyárfás and Sárközy proved $`c_t\le (2t+1)/(3t)`$ for $`c_t>2/3`$ in [Theorem 2.1(iii)](https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=5). Their cube attains the bound at $`t=4`$. The theorem above attains their bound for every $`t\equiv 1\pmod 3`$. For the other two residues, keeping the integrality of the degrees gives the sharp upper bound.
-
-The first question after Theorem 2.2 on page 114 starts with the A-variant and then prints B in the displayed graph type. We answer the existence question for A, also for C. The B condition by itself admits even perfect matchings with unbounded $`t`$, as those authors note immediately before Theorem 2.2. Taken literally, a requirement that $`t`$ grow in every sequence fails even for A. At all admissible sizes, one can take a single matching.
+Gyárfás and Sárközy proved $`c_t\le (2t+1)/(3t)`$ for $`c_t>2/3`$ in [Theorem 2.1(iii)](https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=5). Their cube, with colors removed as needed, attains $`c_t=3/4`$ for $`t=2,3,4`$. The theorem above attains their bound for every $`t\equiv 1\pmod 3`$. For the other two residues, keeping the integrality of the degrees gives the sharp upper bound.
 
 ## Upper bound
 
