@@ -338,6 +338,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Caccetta–Erdős–Vijayan’s triangle degree triples": "erdos-triangle-degree-triples",
     "Erdős–Faudree–Gyárfás–Schelp girth-six question": "erdos-girth-six",
     "Kothari–Vempala–Wein–Xu’s coloring conjecture": "kvwx-colorability",
     "Erdős’s edge-deletion question at fixed dichromatic number": "erdos-vertex-critical-orientations",
