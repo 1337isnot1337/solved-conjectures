@@ -77,14 +77,21 @@ For a negative contact use the radius in (1). In either case $`1\le j-r\le j+r\l
 
 Fix a contact $`k=\pm j`$ of radius $`r\ge1`$. For $`1\le s\le r`$, abbreviate
 ```math
-d=D_{s+1}(k),\qquad G=g_{j-s}+g_{j+s}.
+d=D_{s+1}(k),\qquad \ell=j-s,\qquad G=g_\ell+g_{j+s}.
+```
+For the negative sign we also need the left boundary term
+```math
+H=\begin{cases}
+g_\ell & s=1,
+\\ -b_1 a_\ell-a_{e-1}b_{e-\ell} & s\ge2.
+\end{cases}
 ```
 Then $`B_{U_s}(k)=0`$ and
 ```math
 \begin{array}{c|cc}
  & Q(U_1,U_s)(k) & Q(T,U_s)(k)
 \\ k=j & 2(d+h_{j-s-1}) & h_{j+s}
-\\ k=-j & 2(d-G) & -G .
+\\ k=-j & 2(d-G)+g_\ell-H & -G .
 \end{array}
 \tag{4}
 ```
@@ -95,9 +102,11 @@ To see this, apply (2) at magnitudes $`j-1,j,j+1`$. For the positive sign the th
 ```
 In the two additions the only possible index above the solid block is $`j+s`$, with multipliers $`a_e=b_0=0`$. In the subtractions only $`j-s-1`$ can fall below the block, with multipliers $`a_0=b_e=1`$. For the negative sign the corresponding three sums after interchanging colors are
 ```math
-g_{j-s},\quad 0,\quad g_{j+s}.
+H,\quad 0,\quad g_{j+s}.
 ```
-Indeed $`g_\ell=0`$ throughout $`j-r+1\le\ell\le j+r-1`$ by (1) at the interior contacts. The subtractions outside this block have multipliers $`b_0=a_e=0`$. The outermost additions have multipliers $`b_e=a_0=1`$. The central slope now vanishes for either sign. In $`-\Delta_1 B_{U_s}(k)`$ the contribution from the overlap counts is $`2d`$ since every count at distance at most $`s`$ is maximal.
+Indeed $`g_u=0`$ throughout $`j-r+1\le u\le j+r-1`$ by (1) at the interior contacts. At $`q=j-1`$ and $`s=1`$ the two additions give $`g_\ell`$. For $`s\ge2`$ their indices $`q+i`$ are all in the zero block. The subtractions with $`i=0`$ vanish because $`b_0=a_e=0`$. Those with $`i=1`$ sample $`q-s+1=\ell`$ and give $`-b_1 a_\ell-a_{e-1}b_{e-\ell}`$. Every later subtraction samples the zero block. At $`q=j`$ only the subtractions with $`i=0`$ can reach outside the block, again with zero multipliers. At $`q=j+1`$ only the last additions can do so, with multipliers $`b_e=a_0=1`$.
+
+The central slope now vanishes for either sign. In $`-\Delta_1 B_{U_s}(k)`$ the contribution from the overlap counts is $`2d`$ since every count at distance at most $`s`$ is maximal.
 
 On the full line,
 ```math
@@ -110,12 +119,12 @@ Q(U_1,v)(k)=-\Delta_1 B_v(k)+v_{L-k}-v_{-k}-v_{k-1}+v_{e+k}.
 ```
 The four corrections sum to $`v_{L-j}-v_{j-1}=h_{j-s-1}`$ on the positive side and $`v_{e-j}-v_j=-G`$ on the negative side. Also $`Q(T,v)(k)=v_{e-j}-v_j`$ for either sign. Substituting the cyclic differences gives (4).
 
-Both columns vanish for $`s\lt r`$. For $`s=r`$ we have
+The correction $`g_\ell-H`$ in (4) is nonnegative. It vanishes if $`s=1`$ or $`g_\ell=0`$, in particular whenever $`s\lt r`$. Both columns vanish for $`s\lt r`$. For $`s=r`$ we have
 ```math
 Q(W,U_r)(k)>0 .
 \tag{5}
 ```
-On the positive side at least one of $`d,h_{j-r-1},h_{j+r}`$ is positive by maximality. On the negative side $`d-G\ge1`$ and $`G\le4`$, so $`2p(d-G)-G>0`$. Also $`A_T(k)=0`$ since $`j\lt e`$. Thus at $`s=1`$,
+On the positive side at least one of $`d,h_{j-r-1},h_{j+r}`$ is positive by maximality. On the negative side $`d-G\ge1`$ and $`G\le4`$, so $`Q(W,U_r)(k)\ge2p(d-G)-G>0`$. Also $`A_T(k)=0`$ since $`j\lt e`$. Thus at $`s=1`$,
 ```math
 A_W(k)=\tfrac12 p^2 Q(U_1,U_1)(k)+p Q(T,U_1)(k).
 ```
@@ -161,5 +170,7 @@ For both words the distance columns have rank 28. An integer normal to them take
 
 * `100011000111111101100000011010` has negative contacts at magnitudes $`2,3,4,6,7,9`$. At $`-3`$ the neighboring penalties are both one and $`D_2=3`$. The general choice $`p=5`$ gives leading change $`-15t^2`$ there. A positive contact at 10 also has radius one.
 * `100001101000110011111111010000` has negative contacts at magnitudes 9 through 11 and positive contacts at 2 through 4, 6, 7 and 9. No single distance has strictly negative slopes at all these contacts. Replace each cell by $`q`$ copies. Affine interpolation of the original overlap, rescaled by $`q`$ in both coordinates, gives negative magnitudes $`[9q,11q]`$ and positive contacts $`[2q,4q]\cup[6q,7q]\cup\{9q\}`$ at integer lags. Every original maximizing pair supplies one for each copy at the scaled lag, so endpoint coverage persists. The new $`g_j`$ is the old one at $`\lfloor j/q\rfloor`$, hence vanishes throughout the negative interval. At $`-10q`$ the shorter construction has radius $`q`$ and leading degree $`2q+1`$ for $`q\ge2`$. This unbounded order concerns the displayed path only.
+
+The [review of (4)](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8085637677) identified the missing left boundary contribution in an earlier version. Two 26-cell regression cases test the exact coefficient at radius two. On `10000000111101001111101100` at $`-6`$ the swapped boundary sums are $`0,0,1`$ and the change in (7) is $`-23t^7-2t^{12}`$. On `10000011100110110001111010` at $`-4`$ the sums are $`-1,0,1`$ and the change is $`-28t^7-8t^{12}`$. In both cases $`g_\ell=1`$.
 
 Run `python3 -I -O -B check_cyclic_propagation.py` from this directory. The [verifier](check_cyclic_propagation.py) checks 34,656 contacts of all 17,577 balanced words with the stated end colors through 18 cells. It replays the full signed peak for all 17,305 passing words, including 52 with a negative run of at least three contacts. It also checks the examples, the span obstructions and sample dilations on both signs. These exact author checks are separate from mathematical review.

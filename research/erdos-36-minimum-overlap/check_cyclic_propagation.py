@@ -45,13 +45,17 @@ def replay(a, path, t_inv):
     return moved_peak(heights, den)
 
 
-def leading(a, path, k):
+def polynomial(a, path, k):
     poly = Counter()
     for i, x in path.items():
         poly[i] += slope(a, k, x)
         for j, y in path.items():
             poly[i + j] -= corr(x, y, k)
-    return min((i, y) for i, y in poly.items() if y)
+    return {i: y for i, y in poly.items() if y}
+
+
+def leading(a, path, k):
+    return min(polynomial(a, path, k).items())
 
 
 def inspect(a, stats, short=False):
@@ -115,6 +119,10 @@ def inspect(a, stats, short=False):
         j = abs(k)
         for s in range(1, r + 1):
             v = u[s]
+            left = j - s
+            boundary_left = (
+                g[left] if s == 1 else -b[1] * a[left] - a[end - 1] * b[end - left]
+            )
             for q in (j - 1, j, j + 1):
                 edge = boundary(a, b, q, s) if k > 0 else boundary(b, a, q, s)
                 lag = q if k > 0 else -q
@@ -122,7 +130,7 @@ def inspect(a, stats, short=False):
                 if k > 0:
                     want = -h[j - s - 1] if q == j - 1 else 0
                 else:
-                    want = {j - 1: g[j - s], j: 0, j + 1: g[j + s]}[q]
+                    want = {j - 1: boundary_left, j: 0, j + 1: g[j + s]}[q]
                 require(edge == want, "edge simplification")
             require(slope(a, k, v) == 0, "zero slope")
             d = deficit(k, s + 1)
@@ -131,7 +139,13 @@ def inspect(a, stats, short=False):
                 extra = h[j + s]
             else:
                 loss = g[j - s] + g[j + s]
-                base = 2 * (d - loss)
+                correction = g[left] - boundary_left
+                require(
+                    correction >= 0
+                    and (correction == 0 or (s == r and s > 1 and not short)),
+                    "boundary correction",
+                )
+                base = 2 * (d - loss) + correction
                 extra = -loss
             require(mixed(u[1], v, k) == base and mixed(tail, v, k) == extra, "factors")
             cross = p * base + extra
@@ -249,6 +263,30 @@ def examples():
     require(endpoint_counts(a, knots) == (15, 15), "endpoint test")
 
 
+def negative_boundary_examples():
+    for word, j, edges, mixed_value, change in (
+        ("10000000111101001111101100", 6, [0, 0, 1], 5, {7: -23, 12: -2}),
+        ("10000011100110110001111010", 4, [-1, 0, 1], 6, {7: -28, 12: -8}),
+    ):
+        a = list(map(int, word))
+        b = [1 - x for x in a]
+        m, knots, eligible, radii, path = inspect(a, Counter())
+        require(
+            eligible and m == 7 and radii[-j] == 2 and set(path) == {1, 6},
+            "deep negative contact",
+        )
+        require(
+            [k for k in knots if k < 0] == list(range(-j - 2, -j + 3)), "negative run"
+        )
+        require(a[j - 2] + b[-1 - (j - 2)] == 1, "nonzero left penalty")
+        require(
+            [boundary(b, a, q, 2) for q in (j - 1, j, j + 1)] == edges, "swapped edges"
+        )
+        u1 = [x + y for x, y in zip(exchange(a, 1), exchange(a, len(a) - 1))]
+        require(mixed(u1, path[6], -j) == mixed_value, "corrected product")
+        require(polynomial(a, path, -j) == change, "entire polynomial")
+
+
 def main():
     stats = Counter()
     for n in range(1, 10):
@@ -263,6 +301,7 @@ def main():
         "census",
     )
     examples()
+    negative_boundary_examples()
 
 
 if __name__ == "__main__":
