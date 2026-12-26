@@ -109,8 +109,8 @@ Chebyshev's sum inequality for two increasing functions of $`X`$ gives
 \begin{aligned}
 (j+1)A_{j+1}
 &=\mathbb E\left[\binom Xj(X-j)_+\right]
-\ge A_j\,\mathbb E(X-j)_+ \\
-&\ge A_j\big((1-r)(l-j)+r(k-j)\big).
+\ge A_j\,\mathbb E(X-j)_+
+\\ &\ge A_j\big((1-r)(l-j)+r(k-j)\big).
 \end{aligned}
 ```
 
