@@ -1980,6 +1980,20 @@
       ]
     },
     {
+      "id": "erdos-faudree-rousseau-schelp-tree-splits",
+      "title": "Missing bipartite splits in complements of trees",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1988-03.pdf#page=7",
+      "scope": "There is an absolute C≥0 such that for h,w≥1 and B=2h+w, N(h,w) exists and (B−C)3^h≤N(h,w)≤(B−1/2)3^h−1/2. Also N(0,w)=w+1 for w≥1. In any tree with gaps of width w at a and b, n/3^h≥B+min(|a−b|,B/3)−C. For each integer r≥0 and 0<ε<4·3^r, for all sufficiently large h and 0≤u≤(4·3^r−ε)h, take the cap ⌊(2·3^r h+u)3^h⌋. Every forest of order from h to the cap has at most C′ h^r(1+u) missing sizes. If r≥1 or u≥4 some tree in that range has at least c h^r(1+u) missing sizes. Both positive constants and the threshold may depend on r and ε.",
+      "difficulty": "advanced",
+      "mission": "erdos-faudree-rousseau-schelp-tree-splits",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b14a164b5284f7e2293e9921b16238e7f95f4e57/research/erdos-faudree-rousseau-schelp-tree-splits/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b14a164b5284f7e2293e9921b16238e7f95f4e57/research/erdos-faudree-rousseau-schelp-tree-splits/REVIEW.md",
+      "catalogue": [
+        "erdos-faudree-rousseau-schelp-tree-splits"
+      ]
+    },
+    {
       "id": "erdos-faudree-subdivided-stars",
       "title": "Size Ramsey numbers of matchings versus stars with one subdivided edge",
       "status": "written_unformalized",
@@ -2148,6 +2162,20 @@
       ]
     },
     {
+      "id": "erdos-hajnal-finite-coloring-number",
+      "title": "The sharp finite coloring number at the successor of aleph omega",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-28.pdf#page=22",
+      "scope": "For every finite k≥2 there is a simple graph on κ vertices with coloring number exactly 2k−2. Every induced subgraph on fewer than κ vertices admits an order witnessing k. Some finite induced subgraph has coloring number exactly k.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-finite-coloring-number",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/REVIEW.md",
+      "catalogue": [
+        "erdos-hajnal-finite-coloring-number"
+      ]
+    },
+    {
       "id": "erdos-hajnal-ordinal-square-chromatic",
       "title": "The mixed ordinal order spectrum for chromatic incompactness",
       "status": "written_unformalized",
@@ -2228,6 +2256,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/4b629b881c4c9e2c666c0bb949c42fa4e7150365/research/erdos-herzog-piranian-univalent-series/REVIEW.md",
       "catalogue": [
         "erdos-herzog-piranian-univalent-series"
+      ]
+    },
+    {
+      "id": "erdos-kleitman-maximal-unions",
+      "title": "Counting maximal unions of intersecting families",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1974-09.pdf#page=5",
+      "scope": "As n tends to infinity, log₂ M(n) divided by the central binomial coefficient binom(n,⌊n/2⌋) tends to 1/2.",
+      "difficulty": "advanced",
+      "mission": "erdos-kleitman-maximal-unions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/REVIEW.md",
+      "catalogue": [
+        "erdos-kleitman-maximal-unions"
       ]
     },
     {
@@ -2582,6 +2624,20 @@
       ]
     },
     {
+      "id": "erdos-reddy-monotone-rational-approximation",
+      "title": "Rational approximation of reciprocals of monotone entire functions",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1976-37.pdf#page=8",
+      "scope": "Given τ>0 and a positive sequence η tending to zero, there is an entire f of order 1/2 and type τ increasing from 1 to limit 2 with f′>0 on the ray. The errors for f, 3−f and both reciprocals tend to zero and are all at least ηₙ eventually. An entire function bounded on this ray with log⁺ M(R)=o(√R) is constant. For ρ≥1/2, α>0 and integer k≥0 put p=k+α/ρ. Growth log⁺ M(R)=O(1+R^ρ), decay f−L=O(x^(−α)) and one eventual weak sign of the kth derivative when k>0 imply Rₙ(f)=O(n^(−p)), also for 1/f when f is bounded away from zero. At each prescribed positive type there are matching examples in [1,2] for both errors. For k=0 the distance above 1 is comparable to x^(−α). For k>0 the example starts at 1, has 2−f asymptotic to a positive multiple of x^(−α), strictly alternating derivative signs through k starting with f′ positive, and matching rates also for 3−f and its reciprocal.",
+      "difficulty": "advanced",
+      "mission": "erdos-reddy-monotone-rational-approximation",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/REVIEW.md",
+      "catalogue": [
+        "erdos-reddy-monotone-rational-approximation"
+      ]
+    },
+    {
       "id": "erdos-renyi-singular-radii",
       "title": "Singular radii of power series with exponential gaps",
       "status": "written_unformalized",
@@ -2663,6 +2719,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/REVIEW.md",
       "catalogue": [
         "erdos-revesz-local-time-histogram"
+      ]
+    },
+    {
+      "id": "erdos-revesz-longest-head-runs",
+      "title": "How often do the longest head runs tie?",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=3",
+      "scope": "For every deterministic integer sequence k positive from date 1, the probability that M(n)≥k(n) infinitely often equals zero if ∑ w(n) 2^(−k(n)) exp(−k(n) D(n))/√k(n) converges and one if it diverges. The sum runs over n≥1.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-longest-head-runs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8f4ec10670406e8cc7cee87a9533bb926c55f238/research/erdos-revesz-longest-head-runs/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8f4ec10670406e8cc7cee87a9533bb926c55f238/research/erdos-revesz-longest-head-runs/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-longest-head-runs"
       ]
     },
     {
@@ -5337,6 +5407,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md",
       "catalogue": [
         "shumyatsky-conjugate-prime-spectrum"
+      ]
+    },
+    {
+      "id": "sidon-four-basis",
+      "title": "A minimal Sidon basis of order four with few missing triple sums",
+      "status": "written_unformalized",
+      "source": "https://github.com/1337isnot1337/solved-conjectures/issues/1713",
+      "scope": "There is an infinite Sidon set A of nonnegative integers containing zero with counting exponent 1/3 and least order four. For every finite F⊆A, the positive integers missing from the triple sums of A∖F have counting exponent 1/2. If F is nonempty, A∖F has least order five. For every 0<γ<1 there is δ>0 such that for each finite F⊆A there are C>0 and Y₀≥1 for which every closed interval [a,b] in [Y,2Y] of length at least Y^γ with Y≥Y₀ contains at most C(b−a)Y^(−δ) missing triple sums of A∖F.",
+      "difficulty": "advanced",
+      "mission": "sidon-four-basis",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/6aad62b6c2f85658aa5a250e619026eaa2148067/research/sidon-four-basis/SIDON.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/6aad62b6c2f85658aa5a250e619026eaa2148067/research/sidon-four-basis/SOURCES.md",
+      "catalogue": [
+        "sidon-four-basis"
       ]
     },
     {

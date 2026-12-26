@@ -184,6 +184,9 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "erdos-faudree-rousseau-schelp-tree-splits": "Graph theory and discrete geometry",
+    "erdos-kleitman-maximal-unions": "Combinatorics",
+    "sidon-four-basis": "Number theory, packing and partitions",
     "erdos-purdy-spherical-triangles": "Graph theory and discrete geometry",
     "erdos-167-fan-gain": "Graph theory and discrete geometry",
     "erdos-450-divisor-windows": "Number theory, packing and partitions",
@@ -343,6 +346,12 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős–Hajnal on finite coloring numbers": "erdos-hajnal-finite-coloring-number",
+    "Erdős–Révész on ties among the longest head runs": "erdos-revesz-longest-head-runs",
+    "Erdős–Reddy on rational approximation at a finite limit": "erdos-reddy-monotone-rational-approximation",
+    "Erdős–Faudree–Rousseau–Schelp on tree complements": "erdos-faudree-rousseau-schelp-tree-splits",
+    "Erdős–Kleitman on maximal unions of intersecting families": "erdos-kleitman-maximal-unions",
+    "Simultaneous minimality at orders three and four": "sidon-four-basis",
     "Erdős on bounded loss of lemniscate components": "erdos-lemniscate-component-deficit",
     "Csáki–Erdős–Révész on ranked excursions": "csaki-erdos-revesz-excursion-coverage",
     "Bollobás–Erdős on a fixed irrational parameter": "bollobas-erdos-fixed-irrational",

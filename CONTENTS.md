@@ -34,6 +34,9 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **[Erdős–Faudree–Rousseau–Schelp on tree complements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-rousseau-schelp-tree-splits/README.md).** For $`h\ge3`$, $`w\ge1`$ and $`2h+w`$ sufficiently large, the least tree order with $`w`$ consecutive missing split sizes after $`h`$ deletions is $`(2h+w-7/6)3^h-1/2`$. The maximum guaranteed total at order $`n`$ is $`n-\log_3 n+\log_3\log_3 n+O(1)`$. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-rousseau-schelp-tree-splits/PROOF.md)
+- **[Erdős–Kleitman on maximal unions of intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/README.md).** For two colours the base-two logarithm of the number of labelled inclusion-maximal unions is asymptotic to half the central binomial coefficient. For each fixed $`k\ge3`$ the lower coefficient is at least $`(\log_2 3)/3`$. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/PROOF.md)
+- **[Simultaneous minimality at orders three and four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sidon-four-basis/README.md).** A Sidon basis of least order four has least order five after every nonempty finite deletion. Its triple sums miss $`X^{1/2+o(1)}`$ integers through $`X`$, with a power saving in the missing proportion on every interval of fixed positive power length, even after finite deletions. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sidon-four-basis/SIDON.md)
 - **[Erdős–Purdy on similar triangles on a sphere](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/README.md).** Among $`n`$ points on any round two-sphere, at most $`O_\epsilon(n^{12/7+\epsilon})`$ triples have a single prescribed nondegenerate shape. The bound is uniform in the shape and permits all scales. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/PROOF.md)
 - **[Fan gains in triangle packings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/README.md).** A triangle-free list instance with at most 46 colors per list defeats Jandhyala’s gain test for every maximum packing. Six colors per list suffice for the test after recoloring. The general triangle cover conjecture remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/forty-six.md)
 - **[Quantitative bounds for Erdős 450](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/README.md).** For large $`H=\min(n,y/n)`$, the greatest density of integers with a divisor strictly between $`n`$ and $`2n`$ in a translated window of length $`y`$ is within an absolute factor of the density at the origin. The proof also determines the order of $`\log(Y_\epsilon(n)/n)`$ for the eventual length threshold $`Y_\epsilon(n)`$. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/UNIFORM-WINDOW-ORDER.md)
@@ -700,6 +703,24 @@ These entries have later solutions, pending claims or earlier work that affects 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Gyárfás–Sárközy on equal matchings under condition A](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) | The largest equal matching fraction allowing arbitrarily many colors is $`2/3`$ under A and under C. The paper determines the maximum for every number of colors and attains it without four-cycles. | Not formalized | [Proof and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) |
+
+## How much can a graph’s coloring number exceed the bound on its smaller subgraphs?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Hajnal on finite coloring numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) | For every finite $`k\ge2`$ there is a graph on $`\aleph_{\omega+1}`$ vertices of coloring number $`2k-2`$ while every smaller subgraph has coloring number at most $`k`$. Some finite induced subgraph has coloring number exactly For every finite $`k\ge2`$ there is a graph on $`\aleph_{\omega+1}`$ vertices of coloring number $`2k-2`$ while every smaller subgraph has coloring number at most $`k`$. k`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md) |
+
+## Which thresholds for the number of longest runs are reached infinitely often?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on ties among the longest head runs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) | An explicit series determines whether the longest head run ties at least $`k_n`$ ways infinitely often, for every deterministic sequence of positive integer thresholds, even when it decreases. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/REVIEW.md) |
+
+## How slowly can a reciprocal be approximated on the positive ray?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | For every positive type at order $`1/2`$, an entire function can increase strictly from 1 to 2 while the best rational approximation of its reciprocal converges arbitrarily slowly. Power decay and derivative signs give matching rates. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/REVIEW.md) |
 
 ## Hard-core occupancy and the degree sequence
 

@@ -1,4 +1,10 @@
 {
+  "erdos-hajnal-finite-coloring-number": ["Erdős", "Erdos", "Hajnal", "Rado", "coloring number", "colouring number", "Problem 49", "incompactness", "aleph omega"],
+  "erdos-revesz-longest-head-runs": ["Erdős", "Erdos", "Révész", "Revesz", "Question 9", "coin tosses", "head run multiplicity", "Kiwi", "Móri"],
+  "erdos-reddy-monotone-rational-approximation": ["Erdős", "Erdos", "Reddy", "rational approximation", "Problem 9", "entire functions", "finite limit", "Popov", "Dolženko"],
+  "erdos-faudree-rousseau-schelp-tree-splits": ["Erdős", "Erdos", "Faudree", "Rousseau", "Schelp", "tree complements", "complete bipartite subgraphs", "ternary trees", "missing splits"],
+  "erdos-kleitman-maximal-unions": ["Erdős", "Erdos", "Kleitman", "intersecting families", "maximal union", "disjointness graph", "two-colour unions"],
+  "sidon-four-basis": ["Erdős", "Erdos", "Grekos", "Nathanson", "additive bases", "Sidon sets", "minimal bases", "three-sum exceptions"],
   "erdos-lemniscate-component-deficit": ["Erdős", "Erdos", "lemniscate components", "harmonic measure", "component deficit", "transfinite diameter", "two ovals", "Totik"],
   "csaki-erdos-revesz-excursion-coverage": ["Erdős", "Erdos", "Csáki", "Csaki", "Révész", "Revesz", "ranked excursions", "excursion lengths", "Hu and Shi", "integral test"],
   "bollobas-erdos-fixed-irrational": ["Erdős", "Erdos", "Bollobás", "Bollobas", "Thomason", "Pinch", "diameter two", "common neighbors", "common neighbours", "short paths"],
