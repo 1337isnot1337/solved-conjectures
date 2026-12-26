@@ -6,13 +6,14 @@ For [issue 1919](https://github.com/1337isnot1337/solved-conjectures/issues/1919
 
 * The maximum degree is at most 28.
 * The average degree is at most $271/10$, with no restriction on the maximum degree.
-* The order is at most 299.
+* The order is at most 309.
 
-More generally, write $D_v$ for the degree of $v$ in $G$, put $t_+=\max(t,0)$ and let $E_D=\sum_v(D_v-D)_+$. We prove the two inequalities
+More generally, write $D_v$ for the degree of $v$ in $G$, put $t_+=\max(t,0)$ and let $E_D=\sum_v(D_v-D)_+$. We prove the three inequalities
 
 ```math
 \begin{aligned}
 916896m &\lt 650000a+3648n+123E_{29},
+\\ 916744m &\lt 650000a+3644n+121E_{30},
 \\ 916460m &\lt 650000a+3635n+118E_{32}.
 \end{aligned}
 ```
@@ -69,6 +70,7 @@ Use the following rows, taking $w(d)=0$ at all $d\ge4$.
 | $D$ | $w(0)=w(1)=w(2)$ | $w(3)$ | $A$ | $B$ |
 |---:|---:|---:|---:|---:|
 | 29 | 492 | 297 | 526496 | 7296 |
+| 30 | 484 | 292 | 526200 | 7288 |
 | 32 | 472 | 282 | 525650 | 7270 |
 
 For every $d\ge0$ each row satisfies
@@ -78,7 +80,7 @@ For every $d\ge0$ each row satisfies
 \tag{2}
 ```
 
-For degrees zero through eight, direct substitution gives minimum slack at four, respectively $913875319/320000000$ and $4113875319/320000000$. For $d\ge9$ we can drop $6z^d$ from $F$, use the larger $A$ and the smaller $B$, and discard the nonnegative insertion term. The penalty involving $w(d)$ vanishes. At nine the inequality still holds. Each increment of $d$ multiplies the cost $d(z^{2(d-1)}+2xz^{d-1})$ by at most $(10/9)z^2\lt2$, so induction suffices. The [Lean tests](TriangleResidualTests.lean) use the slightly larger upper factor $(10/9)(6/5)$.
+For degrees zero through eight, direct substitution gives minimum slack $913875319/320000000$ and $4113875319/320000000$ at degree four for $D=29$ and $D=32$, respectively. For $D=30$ the minimum slack is $450237/32000$ at degree three. For $d\ge9$ we can drop $6z^d$ from $F$, use the largest $A$ and the smallest $B$, and discard the nonnegative insertion term. The penalty involving $w(d)$ vanishes. At nine the inequality still holds. Each increment of $d$ multiplies the cost $d(z^{2(d-1)}+2xz^{d-1})$ by at most $(10/9)z^2\lt2$, so induction suffices. The [Lean tests](TriangleResidualTests.lean) use the slightly larger upper factor $(10/9)(6/5)$.
 
 Summing (2), applying (1) and using $m>0$ gives
 
@@ -101,8 +103,6 @@ Continue with $f(d)=73277-1240(d-42)$ for $d>42$. The differences $g(d)=f(d-1)-f
 
 **Maximum degree.** Through degree 28 every weight is at least 96850. Thus $14592n\le150688a$, and $E_{29}=0$.
 
-**Order.** Every neighbourhood is independent, so the maximum degree is at most $a$. If $a\le28$, apply the previous case. At $a=29$ we have $E_{29}=0$ and $14592\cdot299\le150688\cdot29$. For $a\ge30$ the previous result for $n\le10a$ suffices.
-
 **Average degree.** The table and its linear continuation satisfy
 
 ```math
@@ -117,20 +117,66 @@ This holds by direct substitution through 42, with equal slopes thereafter. If t
 -\left(472-\frac{149380\cdot1450}{10^6}\right)E_{32}>0.
 ```
 
-The second linear inequality now gives the claim.
+The inequality for $D=32$ now gives the claim.
+
+## Orders through 309
+
+Each neighbourhood is independent, so every degree is at most $a$. The maximum-degree result covers $a\le28$, and the [earlier density bound](THINNING.md) covers $a\ge31$ since $309\le10\cdot31$. At $a=30$ we have $E_{30}=0$ and
+
+```math
+4\cdot3644\cdot309\le (3\cdot916744-4\cdot650000)\cdot30.
+```
+
+The row for $D=30$ therefore suffices. At $a=29$ the row for $D=29$ covers orders through 299. To finish, we give a short certificate that $a\le29$ forces $n\le298$.
+
+### The edge certificate
+
+We use the classical deficiency method of summing over closed-neighbourhood deletions, starting from [Radziszowski and Kreher's minimum-edge bound](https://cs.rit.edu/~spr/PUBL/paper18.pdf#page=1). See also [Bucić and Sudakov, Appendix A](https://arxiv.org/pdf/2007.03667#page=28) and the [formal deletion identities](TriangleEdgeStep.lean). The certificate provides the order estimate needed here. No claim of an improved Ramsey bound is intended.
+
+For each $k$ from 11 through 29, a pair $(L,M)$ certifies $Ln\le5e+M$ whenever $a\le k$, where $e$ is the number of edges. For $k=11$ take $(30,715)$ by the minimum-edge bound. The following 18 pairs, in increasing order of $k$, complete the certificate.
+
+```text
+(33, 902)    (37, 1164)   (40, 1410)   (44, 1750)   (49, 2208)   (54, 2730)
+(59, 3320)   (65, 4080)   (72, 5048)   (80, 6265)   (89, 7781)   (99, 9648)
+(110, 11925) (122, 14684) (135, 17995) (150, 22185) (167, 27425) (208, 40459)
+```
+
+For the step to $k$, assume $a\le k$ and let $(L,M)$ be the preceding pair. Deleting $v$ and its neighbours leaves independence number at most $k-1$, since $v$ can be added to any independent set in the remainder. Exactly $1+D_v$ vertices and $\sum_{u\sim v} D_u$ edges disappear, as the neighbours form an independent set. Summing the preceding bound over all $v$ gives
+
+```math
+L(n(n-1)-2e)\le 5\left(ne-\sum_v D_v^2\right)+Mn.
+```
+
+For every nonnegative integer $t$, integrality gives $D_v^2\ge(2t+1)D_v-t(t+1)$. Consequently
+
+```math
+Ln^2+10(2t+1)e\le n(M+L+5t(t+1))+(5n+2L)e.
+\tag{3}
+```
+
+Here are the finite checks for the next pair $(L',M')$. We have $2e\le nk$ and $2n\le k(k+3)$. The second follows by induction from the empty graph at $k=0$, as deleting a closed neighbourhood costs at most $k+1$ vertices. For each order in this range with $L'n>M'$, a violation would require
+
+```math
+e\le u=\min\left(\left\lfloor\frac{L'n-M'-1}{5}\right\rfloor,
+                  \left\lfloor\frac{nk}{2}\right\rfloor\right).
+```
+
+Take $t=\lfloor2u/n\rfloor$. The [Lean proof](TriangleOrder.lean) checks both $10(2t+1)\le5n+2L$ and strict failure of (3) at $e=u$. The coefficient comparison forces the same failure for every smaller $e$. Thus each pair implies the next. At $k=29$ we obtain $208n\le5e+40459$ and $2e\le29n$, so $271n\le80918$ and $n\le298$.
 
 ## Sources and scope
 
 The [original conjecture](https://doi.org/10.1090/proc/13728) concerns all triangle-free graphs. A uniform bound of this strength would improve the Ramsey upper coefficient in the authors' Lemma 1. Our estimates still lose control when the independence density is low and many degrees are large. The reusable step is (1), which applies without either degree restriction and can be tested against other estimates for the same residual graph.
 
-Cinna Davis and OpenAI Codex developed the [residual graph argument in #1934](https://github.com/1337isnot1337/solved-conjectures/pull/1934). [FarzanAhmedHossain's #2591](https://github.com/1337isnot1337/solved-conjectures/pull/2591) supplied the original Lean definitions and counting identities. [Clear1nsight's #2823](https://github.com/1337isnot1337/solved-conjectures/pull/2823) supplied thinning, the Lean edge proof and the finite degree argument through 26. Clear1nsight with OpenAI Codex developed the marked insertion inequality, the two scalar tests and the extensions here.
+Cinna Davis and OpenAI Codex developed the [residual graph argument in #1934](https://github.com/1337isnot1337/solved-conjectures/pull/1934). [FarzanAhmedHossain's #2591](https://github.com/1337isnot1337/solved-conjectures/pull/2591) supplied the original Lean definitions and counting identities. [Clear1nsight's #2823](https://github.com/1337isnot1337/solved-conjectures/pull/2823) supplied thinning, the Lean edge proof and the finite degree argument through 26. Clear1nsight with OpenAI Codex developed the marked insertion inequality, the three scalar tests and the extensions here.
 
 On 26 December 2026 the [earlier source screen](RATIO-AUDIT.md) was supplemented by a comparison with the published module on main at `addcbdd40`, the research package at `f6d18a80a`, the #1919 discussion and open and closed PRs. Searches used the authors, arXiv identifier, triangle-free maximum-to-mean ratio, independent sets, four-thirds and `meanIndepSize`. These included indexed papers and author pages and GitHub searches across Mathlib, Formal Conjectures, OpenAI Math, Open Math Agents, Formalpedia, Principia Math, the Omega tracker, TauCeti, formal-papers and CSLib Frontier. The [minimum-degree counterexample](https://arxiv.org/pdf/2608.16977#page=37) concerns Conjecture 2. This bounded search found no prior resolution of Conjecture 1 or the same degree-change estimate. It does not establish priority.
 
 ## Verification
 
-Run `python3 -I -B check_thinning.py` here and follow the [Lean reproduction instructions](THINNING.md#reproduction). In the `TriangleFreeIndependenceRatio.Moves` namespace, [transport](TriangleResidualMoves.lean) proves (1), [criterion](TriangleResidualBounds.lean) performs the summation, [linear_29 and linear_32](TriangleResidualTests.lean) prove the two inequalities, and [the corollaries](TriangleResidualDegrees.lean) cover the excess, degree, order and average-degree conditions.
+Run `python3 -I -B check_thinning.py` here and follow the [Lean reproduction instructions](THINNING.md#reproduction). In the `TriangleFreeIndependenceRatio.Moves` namespace, [transport](TriangleResidualMoves.lean) proves (1), [criterion](TriangleResidualBounds.lean) performs the summation, [the three linear bounds](TriangleResidualTests.lean) give the displayed estimates, and [the corollaries](TriangleResidualDegrees.lean) cover the excess, degree, order through 299 and average-degree conditions. [TriangleOrder](TriangleOrder.lean) proves `order_at_29` and `four_thirds_of_order_309`.
 
 The independent finite check counted 165,692 marked insertions across all 6,228 labelled triangle-free graphs of orders one through six and 1,196 more on the 13-vertex edge-bound equality example. It checked recovery, the strict degree drop and every initial-segment weight. It also tested the nonzero excess terms on six disjoint copies of the complete bipartite graph with parts 22 and 34. That graph has order 336, maximum degree 34 and average degree $187/7$. It also meets the earlier density condition.
 
-The local Lean run passed all 13 signature and axiom checks and kernel replay of all 20 modules, including the six earlier statements. Independent mathematical review is pending.
+The Python check of the edge certificate tests every integer edge count violating the proposed line under the order and degree caps. It checks 6,344,576 cases over the 18 steps. For each case it balances the degrees at the floor and ceiling of $2e/n$, minimizing the sum of squares with total $2e$.
+
+The local Lean run passed all 16 signature and axiom checks and kernel replay of all 21 modules, including the six earlier statements. Independent mathematical review is pending.

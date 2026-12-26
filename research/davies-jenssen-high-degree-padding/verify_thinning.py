@@ -32,6 +32,7 @@ MODULES = (
     "TriangleResidualBounds",
     "TriangleResidualTests",
     "TriangleResidualDegrees",
+    "TriangleOrder",
 )
 QUALIFIER = "TriangleFreeIndependenceRatio."
 TARGETS = {
@@ -56,17 +57,20 @@ AUDIT = (
     "Thinning.four_thirds_of_order",
     "Moves.transport",
     "Moves.linear_29",
+    "Moves.linear_30",
     "Moves.linear_32",
     "Moves.four_thirds_of_excess",
     "Moves.four_thirds_of_degree",
     "Moves.four_thirds_of_order",
     "Moves.four_thirds_of_average",
+    "Moves.order_at_29",
+    "Moves.four_thirds_of_order_309",
 )
 
 
 def check_source(original):
     """Check the original edge statement, the new constants and the removal of the premise."""
-    code = """import TriangleResidualDegrees
+    code = """import TriangleOrder
 open Finset SimpleGraph TriangleFreeIndependenceRatio
 universe u
 example : ∀ (W : Type u) [Finite W] (H : SimpleGraph W) (k : ℕ),
@@ -111,6 +115,11 @@ example [Nonempty V] (ht : G.CliqueFree 3) :
   Moves.linear_29 ht
 
 example [Nonempty V] (ht : G.CliqueFree 3) :
+    916744 * meanIndepSize G < 650000 * (G.indepNum : ℚ) +
+      3644 * (Fintype.card V : ℚ) + 121 * ((∑ v, ((univ.filter (G.Adj v)).card - 30)) : ℕ) :=
+  Moves.linear_30 ht
+
+example [Nonempty V] (ht : G.CliqueFree 3) :
     916460 * meanIndepSize G < 650000 * (G.indepNum : ℚ) +
       3635 * (Fintype.card V : ℚ) + 118 * ((∑ v, ((univ.filter (G.Adj v)).card - 32)) : ℕ) :=
   Moves.linear_32 ht
@@ -133,6 +142,13 @@ example [Nonempty V] [DecidableRel G.Adj] (ht : G.CliqueFree 3)
     (hd : 10 * (∑ v, G.degree v) ≤ 271 * Fintype.card V) :
     4 * meanIndepSize G / 3 < (G.indepNum : ℚ) :=
   Moves.four_thirds_of_average ht hd
+
+example (ht : G.CliqueFree 3) (ha : G.indepNum ≤ 29) : Fintype.card V ≤ 298 :=
+  Moves.order_at_29 ht ha
+
+example [Nonempty V] (ht : G.CliqueFree 3) (hn : Fintype.card V ≤ 309) :
+    4 * meanIndepSize G / 3 < (G.indepNum : ℚ) :=
+  Moves.four_thirds_of_order_309 ht hn
 """
     for name in AUDIT:
         code += f"#check {QUALIFIER}{name}\n#print axioms {QUALIFIER}{name}\n"

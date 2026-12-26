@@ -1,6 +1,6 @@
 import TriangleResidualBounds
 
-/-! Two exact choices of the nonincreasing weight in the residual test. -/
+/-! Three exact choices of the nonincreasing weight in the residual test. -/
 
 open Finset SimpleGraph
 namespace TriangleFreeIndependenceRatio.Moves
@@ -44,6 +44,11 @@ private lemma at_29 (d : ℕ) : test 29 (weights 492 297) 526496 7296 d := by
   · exact large _ _ _ _ hd le_rfl (by norm_num)
   interval_cases d <;> norm_num [test, weights, room, sendCost, branches, price, z, x]
 
+private lemma at_30 (d : ℕ) : test 30 (weights 484 292) 526200 7288 d := by
+  by_cases hd : 9 ≤ d
+  · exact large _ _ _ _ hd (by norm_num) (by norm_num)
+  interval_cases d <;> norm_num [test, weights, room, sendCost, branches, price, z, x]
+
 private lemma at_32 (d : ℕ) : test 32 (weights 472 282) 525650 7270 d := by
   by_cases hd : 9 ≤ d
   · exact large _ _ _ _ hd (by norm_num) le_rfl
@@ -57,6 +62,13 @@ theorem linear_29 (ht : G.CliqueFree 3) :
       3648 * (Fintype.card V : ℚ) + 123 * (excess G 29 : ℚ) := by
   have h := criterion ht (falling (by decide)) at_29
   rw [show weights 492 297 0 = 492 by decide, Nat.cast_ofNat] at h
+  linarith only [h]
+
+theorem linear_30 (ht : G.CliqueFree 3) :
+    916744 * meanIndepSize G < 650000 * (G.indepNum : ℚ) +
+      3644 * (Fintype.card V : ℚ) + 121 * (excess G 30 : ℚ) := by
+  have h := criterion ht (falling (by decide)) at_30
+  rw [show weights 484 292 0 = 484 by decide, Nat.cast_ofNat] at h
   linarith only [h]
 
 theorem linear_32 (ht : G.CliqueFree 3) :

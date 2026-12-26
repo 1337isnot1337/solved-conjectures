@@ -38,7 +38,11 @@ def verify_constants():
         return 10**6 + d * (d - 1) * 1240 - (d + 1) * (73277 - 1240 * (d - 42))
 
     assert tail(43) > 0 and tail(45) - tail(44) > tail(44) - tail(43) > 0
+    assert [D for D, *_ in tests] == [29, 30, 32]
     for D, w, A, B in tests:
+        # These guards justify the monotone weight and the common tail test.
+        assert w == sorted(w, reverse=True) and w[4:] == [0]*6
+        assert A <= 526496 and B >= 7270
         slack = []
         for d in range(10):
             F = 6 * z**d - 7 * x - Q(d, 2) * (z**(2*d-2) + 2*x*z**(d-1))
@@ -46,10 +50,18 @@ def verify_constants():
             credit = max(D - d, 0) * w[d]
             slack.append(10**5 * F + B * 2**d + debit - credit - A)
         assert min(slack) > 0
+        if D == 30:
+            assert min(slack) == Q(450237, 32000) and slack.index(min(slack)) == 3
+            assert (1300000 + A + B, B, w[0]) == (2*916744, 2*3644, 4*121)
         print("D", D, "minimum scaled slack", min(slack), "at degree", slack.index(min(slack)))
     assert 526496 + 700000 * x + 450000 * (z**16 + 2*x*z**8) < 7270 * 2**9
+    assert Q(10, 9) * Q(6, 5) < 2 and z*z <= Q(6, 5)
     assert 14592 * 10**6 <= 150688 * 96850
     assert 14592 * 299 <= 150688 * 29 < 14592 * 300
+    # Independence 30 forces zero excess at D = 30. The next order
+    # fails this scalar test. Independence at least 31 uses the density test.
+    assert 4 * 3644 * 309 <= (3 * 916744 - 4 * 650000) * 30 < 4 * 3644 * 310
+    assert 309 <= 10 * 31
     # At density 1/10 the two average-degree tests overlap.
     assert Q(100000 - 98818, 1450) < (Q(149380, 10) - 14540) / 472
     return weights
@@ -57,8 +69,41 @@ def verify_constants():
 
 tests = [
     (29, [492, 492, 492, 297] + [0]*6, 526496, 7296),
+    (30, [484, 484, 484, 292] + [0]*6, 526200, 7288),
     (32, [472, 472, 472, 282] + [0]*6, 525650, 7270),
 ]
+
+
+def check_order():
+    """Recheck each edge count directly, independently of the Lean endpoint test."""
+    # Stage a gives L*n <= 5*e + M for every graph with independence at most a.
+    # The first row is five times the edge bound with a = 11.
+    rows = [
+        (30, 715), (33, 902), (37, 1164), (40, 1410), (44, 1750),
+        (49, 2208), (54, 2730), (59, 3320), (65, 4080), (72, 5048),
+        (80, 6265), (89, 7781), (99, 9648), (110, 11925), (122, 14684),
+        (135, 17995), (150, 22185), (167, 27425), (208, 40459),
+    ]
+    assert len(rows) == 29 - 11 + 1 and rows[0] == (5*6, 5*13*11)
+    tested = 0
+    for a, ((L, M), (l, m)) in enumerate(zip(rows, rows[1:]), 12):
+        # The elementary order cap is a*(a+3)//2 and each degree is at most a.
+        # Order zero satisfies the line automatically. Check all feasible
+        # integer edge counts below the new line by balancing the degrees.
+        for n in range(1, a*(a+3)//2 + 1):
+            for e in range(n*a//2 + 1):
+                if l*n <= 5*e + m:
+                    break
+                t, high = divmod(2*e, n)
+                squares = (n-high)*t*t + high*(t+1)**2
+                # Summing the old line over all closed-neighbourhood deletions
+                # would require the reverse weak inequality.
+                assert L*(n*(n-1)-2*e) > 5*(n*e-squares) + M*n, (a, n, e)
+                tested += 1
+    assert tested == 6_344_576
+    L, M = rows[-1]
+    assert (2*L - 5*29)*298 <= 2*M < (2*L - 5*29)*299
+    print("Edge certificate checked", tested, "violating edge counts over", len(rows)-1, "steps.")
 
 
 def branches(d):
@@ -167,6 +212,7 @@ def check(g, weights, *, tight=False):
         >= 13 * mass * 181 * (scale // 200) + 6 * direct_v - direct_e // 2
     )
     assert 916896 * mass < (650000 * a + 3648 * n) * count
+    assert 916744 * mass < (650000 * a + 3644 * n) * count
     assert 916460 * mass < (650000 * a + 3635 * n) * count
     return count, check_moves(g, residual)
 
@@ -176,8 +222,9 @@ def irregular():
     l, r, copies = 22, 34, 6
     n, a = copies * (l + r), copies * r
     m = copies * Q(l*2**(l-1) + r*2**(r-1), 2**l + 2**r - 1)
-    assert n > 299 and r > 32 and 20 * copies * l * r <= 271 * n
+    assert n > 309 and r > 32 and 20 * copies * l * r <= 271 * n
     assert 916896 * m < 650000 * a + 3648 * n + 123 * copies * l * (r - 29)
+    assert 916744 * m < 650000 * a + 3644 * n + 121 * copies * l * (r - 30)
     assert 916460 * m < 650000 * a + 3635 * n + 118 * copies * l * (r - 32)
     assert 4 * m < 3 * a
     print("Irregular example, order", n, "average degree", Q(2*copies*l*r, n))
@@ -187,6 +234,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions.")
     weights = verify_constants()
+    check_order()
     sets = total = moves = 0
     for n, expected in enumerate([1, 2, 7, 41, 388, 5789], 1):
         cnt = 0

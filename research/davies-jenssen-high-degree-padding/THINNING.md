@@ -10,7 +10,7 @@ This is a partial result for [issue 1919](https://github.com/1337isnot1337/solve
 
 Thus $m<3\alpha/4$ if $n\le10\alpha$. This includes every graph in the class with maximum degree at most 26 or order at most 270. The new linear bound improves the earlier one for $543n<7280\alpha$. Keep the earlier bound at lower independence densities.
 
-The [residual degree argument](RESIDUAL-DEGREES.md) uses the same thinning estimate to extend the maximum degree range to 28 and the order range to 299. It also treats all average degrees through 27.1.
+The [residual degree argument](RESIDUAL-DEGREES.md) uses the same thinning estimate to extend the maximum degree range to 28 and the order range to 309. It also treats all average degrees through 27.1.
 
 ## Removing a random part of the sample
 
@@ -113,4 +113,4 @@ lake exe cache get Mathlib.Combinatorics.SimpleGraph.Clique Mathlib.Combinatoric
 lake env python3 -I -B ../research/davies-jenssen-high-degree-padding/verify_thinning.py
 ```
 
-The updated local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). The verifier checks the toolchain and Mathlib revision and compiles the published module and 19 extension modules in a fresh directory with warnings as errors. It checks the full edge statement, compares three signatures with their published versions after changing the constants and removing the edge premise, checks the two corollaries separately and checks the seven additional [residual degree statements](RESIDUAL-DEGREES.md). All 13 axiom reports listed only `propext`, `Classical.choice` and `Quot.sound`. Kernel replay with `leanchecker` passed for all 20 modules.
+The updated local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). The verifier checks the toolchain and Mathlib revision and compiles the published module and 20 extension modules in a fresh directory with warnings as errors. It checks the full edge statement, compares three signatures with their published versions after changing the constants and removing the edge premise, checks the two corollaries separately and checks the ten additional [residual degree and order statements](RESIDUAL-DEGREES.md). All 16 axiom reports listed only `propext`, `Classical.choice` and `Quot.sound`. Kernel replay with `leanchecker` passed for all 21 modules.
