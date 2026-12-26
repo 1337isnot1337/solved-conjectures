@@ -2,7 +2,7 @@
 
 **Partial results for Erdős #36. Independent review pending.** We study where the resulting profile differs from the partition, up to complementation. The exchange distances can be long. This differs from a [cap on distances](half-cell-range.md).
 
-* Any improvement confined within a quarter cell of the color changes can be compressed into arbitrarily narrow strips, even for arbitrary heights and a measure of exchanges.
+* The [earlier compression identity](affine-exchanges.md#shrinking-toward-the-refined-cell-edges) shows that any improvement confined within a quarter cell of the color changes can be compressed into arbitrarily narrow strips, even for arbitrary heights and a measure of exchanges.
 * For heights constant on each side of each cut and varying as odd polynomials in a small parameter, success at any width implies success at half a cell with the **same height polynomials**. We give a linear test for a cubic correction.
 * On 26 cells with seven consecutive maximizing shifts, a strip width **strictly greater than one quarter** is necessary and sufficient. On 22 cells the threshold for arbitrarily small changes constant on each strip is **strictly greater than one third**. Both words pass the endpoint test. In both, the even and odd distance ranks are deficient. The improvements use ordinary nonnegative exchanges.
 
@@ -29,13 +29,9 @@ Put $`J_i=a_i-a_{i-1}`$ for $`1\le i\lt L`$ and zero elsewhere. A width budget $
 
 Suppose $`0\lt h\le1/4`$ and a change meeting this budget lowers the peak to $`m-\eta`$, with $`\eta>0`$. For every $`0\lt c\lt1`$ we can meet budget $`ch`$ and lower the peak by at least $`c\eta`$.
 
-Compress the change horizontally about each cut by factor $`c`$, filling the rest with zero. This preserves the box and balance. To do it with ordinary exchanges, move each distance toward the nearest integer by multiplying its offset from that integer by $`c`$. Split half-integer weights equally between the two choices. For $`j+s`$ with integer $`j`$ and $`0\le s\lt1`$, the forward neighbor index changes from offset $`j`$ to $`j+1`$ on the last $`s`$ of a cell. The backward neighbor changes from offset $`-j`$ to $`-j-1`$ on the first $`s`$. Missing neighbors give zero contributions. Thus on the outer $`c/2`$ at each end we replay the original half at scale $`c`$. In the middle the column gives the average of its two traces at the original midpoint, with the stated split at a tie. Integrating gives the same rule for the change, by bounded convergence. This also holds if we implement the complement, since the conversion adds only a cellwise constant and changes a sign. The original change vanishes near the midpoint.
+Apply the [earlier compression identity (3)](affine-exchanges.md#shrinking-toward-the-refined-cell-edges) with one subdivision and $`t=c`$. Its phase map is linear between $`(0,0),(1/4,c/4),(3/4,1-c/4),(1,1)`$. Push the measure of distances forward by this map on each unit interval. For a distance $`j+r`$ with $`j`$ integral and $`0\le r\lt1`$, the forward and backward neighbors change cells at phases $`1-r`$ and $`r`$ respectively. The map commutes with reflection, so the change is replayed at the new phases. This works for finite measures by Fubini since the columns are bounded and the exceptional phases for each distance form a null set.
 
-Write $`F=B_x-A_x`$ and use $`F_c`$ for its compressed version. For $`|s|\le2h`$,
-```math
- F_c(k+cs)=c F(k+s).
-```
-In the quadratic term, strips can meet only at cut separations $`k`$, since the next separation is at least $`1-2h\ge2h`$ away. Touching endpoints have zero measure. In each linear term the translated original color at a strip sees only the cut at the matching integer, since $`h+2h\lt1`$. Changing variables proves the identity. By linear interpolation of $`C`$, the new deficit there is the convex combination with weights $`c,1-c`$ of the old moved deficit at $`k+s`$ and the original deficit at $`k`$. Between these neighborhoods the quadratic term vanishes and the linear one is constant. The deficit is affine there. This proves the bound.
+The proof of (3) works with either reference color, including when implementing the complement. The map multiplies all distances from the cuts in the support by $`c`$. The middle half carries no change. The identity gives a deficit at least $`c\eta`$ on each interval $`[k-c/2,k+c/2]`$, and affine interpolation between them gives the same bound everywhere. Without an exchange constraint, just apply the same phase map to the profile.
 
 ## The strip coordinates
 

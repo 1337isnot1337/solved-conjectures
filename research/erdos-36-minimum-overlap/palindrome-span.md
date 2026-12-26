@@ -1,0 +1,159 @@
+# Ordinary exchanges on palindromes in Erdős #36
+
+**Partial theorem. Independent mathematical review pending.** Let $`L=4p`$ with $`p`$ an odd prime. On a balanced palindrome whose two halves are not complementary, the ordinary integer distance columns span **every balanced palindromic change of cell heights**. This can hold even when pairing each distance with its reflection loses many directions.
+
+Consequently, for these lengths **any strict first-order improvement of the cell heights** gives ordinary nonnegative exchanges lowering the full real peak. A weak improvement suffices if it is strictly inward everywhere or has strict slopes at the contacts hurt by the unit exchange. Complementary halves give an easy improvement directly. The remaining question is whether a suitable move always exists. Neither general exchange descent nor nonattainment is proved here.
+
+[Problem and normalization](README.md) · [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Exact checker](check_palindrome_span.py)
+
+## The two spans
+
+Let $`L=2n`$, $`e=L-1`$ and let $`a`$ be a binary palindrome on cells $`0,\ldots,e`$ with $`n`$ red ones. Let $`b=1-a`$ on the board. Both are zero elsewhere. Set $`F_s(i)=a_{i+s}-a_i`$ when both cells are on the board, zero otherwise. Use the real spans
+```math
+ S=\mathop{\mathrm{span}}\{V_s=F_s+F_{-s}\},\qquad
+ O=\mathop{\mathrm{span}}\{D_s=F_s-F_{-s}\},\qquad 1\le s\lt L .
+```
+By reflection, $`S`$ lies in the balanced symmetric space of dimension $`n-1`$ and $`O`$ in the antisymmetric space of dimension $`n`$. Balanced means sum zero. Write
+```math
+ W_d=1+z+\cdots+z^{d-1},\quad W=W_L,\quad
+ A=\sum_i a_i z^i,\quad X=\sum_i x_i z^i,\quad Y=\sum_i a_i x_i z^i .
+```
+
+**Kernel identity, any length.** For symmetric $`x`$, orthogonality to $`S`$ is equivalent to
+```math
+ AX=WY. \tag{1}
+```
+For antisymmetric $`x`$ the same identity is equivalent to orthogonality to $`O`$.
+
+Indeed, put $`s=e-t>0`$. The dot product with the corresponding column is the sum over $`0\le i\le t`$ of $`(x_i-x_{i+s})(a_{i+s}-a_i)`$ for $`V_s`$, or $`(x_i+x_{i+s})(a_{i+s}-a_i)`$ for $`D_s`$. Either becomes
+```math
+ \sum_{i=0}^t (x_i-x_{t-i})(a_{t-i}-a_i)=2[z^t](AX-WY).
+```
+At $`t=e`$ the right side is zero by symmetry of $`a`$. The higher coefficients follow by reversal with the sign of $`x`$.
+
+Constants satisfy (1). After removing the mean, Fourier inversion on the $`L`$ cells shows that $`x`$ is a combination of $`\zeta^{-i}`$ for the nontrivial $`L`$th roots $`\zeta`$ with $`A(\zeta)=0`$. Indeed $`W`$ vanishes there and at every other nontrivial frequency. A symmetric $`x`$ has no alternating component since $`e`$ is odd. These are the frequency restrictions from the [cyclic columns](run-propagation.md#when-the-odd-cuts-are-available). Identity (1) also uses the ends of the board.
+
+### A test at other lengths
+
+A simple elimination is available before computing any ranks. Put $`J_c=a_c-a_{c-1}`$ for $`1\le c\lt L`$. Multiplying (1) by $`1-z`$ gives
+```math
+ \sum_{1\le c\le i}J_c(x_{i-c}-x_i)=0\qquad(0\le i\lt L).
+```
+Suppose $`d>0`$ frequencies remain possible after removing the mean. On a run of constant color starting at $`\ell`$, each mode $`\zeta^{-i}`$ is multiplied by the same factor throughout the run,
+```math
+ \sum_{1\le c\le\ell}J_c(\zeta^c-1)
+ =(1-\zeta)\sum_{i\lt\ell}(a_i-a_\ell)\zeta^i .
+```
+If the run has length at least $`d`$, independence on $`d`$ consecutive indices by the Vandermonde determinant removes every frequency with a nonzero factor. Repeat with the smaller list. An empty list proves full rank in the relevant space.
+
+## Four times an odd prime
+
+**Theorem.** Suppose $`L=4p`$ for an odd prime $`p`$, and $`a_{i+2p}=1-a_i`$ fails for at least one $`0\le i\lt2p`$. Then
+```math
+ \dim S=2p-1,\qquad \dim O\ge 2p-1 .
+```
+If $`\Phi_p`$ does not divide $`A`$, then $`\dim O=2p`$. Here $`\Phi_r`$ is the cyclotomic polynomial of order $`r`$.
+
+### Possible frequencies
+
+We use irreducibility of the cyclotomic polynomials over the rationals. Reflection gives $`\Phi_2\mid A`$. Order four is impossible since $`\Phi_2(1)\Phi_4(1)=4`$ does not divide $`A(1)=2p`$.
+
+Order $`4p`$ is also impossible. Otherwise
+```math
+ \Phi_{4p}=\frac{1+z^{2p}}{1+z^2}=\sum_{j=0}^{p-1}(-z^2)^j
+ \quad\text{divides}\quad
+ \sum_{i=0}^{2p-1}(a_i-a_{i+2p})z^i .
+```
+The quotient has degree at most one unless the difference is zero. Thus the differences alternate within each parity. Reversal of the first half negates them and interchanges the parities. If they all vanish, the first half is an even-length palindrome of odd mass $`p`$, impossible. Otherwise all differences have absolute value one, giving complementary halves.
+
+Orders $`p`$ and $`2p`$ cannot both occur. Order $`p`$ requires
+```math
+ \sum_{j=0}^3 a_{i+jp}=2\qquad(0\le i\lt p)
+ \tag{2}
+```
+by reducing $`A`$ modulo $`z^p-1`$ and using $`\Phi_p=W_p`$ and the total mass. Order $`2p`$ together with order two gives $`1+z^p\mid A`$, so the alternating sum in (2) is zero. Together these force exactly one red cell in each pair of cells $`2p`$ apart.
+
+### Order twice the prime present
+
+Consider any mean-zero solution of (1) of either symmetry. The only possible orders are $`2p`$ and two. Thus $`x_{i+p}=-x_i`$ on the cyclic board. Put $`A=(1+z^p)A_0`$ and $`X=(1-z^p)(1+z^{2p})X_0`$ where $`X_0`$ is the polynomial of the first block of length $`p`$. By (1),
+```math
+ W_pY=(1-z^p)A_0 X_0,\qquad Y=(1-z)A_0 X_0 .
+```
+The alternating sums for $`a`$ vanish, so $`Y`$ is zero modulo $`z^p-1`$. As $`W_p`$ divides neither $`1-z`$ nor $`A_0`$, the second identity implies $`W_p\mid X_0`$. Hence $`x`$ is constant on blocks, alternating in sign. If nonzero, rescale the first block to one. Then $`Y=(1-z^p)A_0`$. Comparing $`A+Y=2A_0`$ and $`A-Y=2z^p A_0`$ shows that the first two blocks are identical. This contradicts the odd mass of the first half. Both spans therefore have full rank in this case.
+
+### Prime order present
+
+First exclude the alternating component from consideration, so $`x`$ has period $`p`$. Write $`X=(1+z^p+z^{2p}+z^{3p})X_0`$ as before. Now
+```math
+ Y=(A/W_p)X_0,\qquad Y\equiv 2X_0\pmod{z^p-1}
+```
+by (1) and (2). If $`x\ne0`$ has mean zero, $`X_0`$ is nonzero at some primitive $`p`$th root by Fourier inversion. At that root $`A/W_p=2`$. This last polynomial has rational coefficients even if $`x`$ is real. Irreducibility gives
+```math
+ W_p^2\mid A-2W_p.
+```
+Write $`A-2W_p=(z^p-1)H`$ using (2). Then $`W_p\mid H`$. Modulo $`z^p-1`$ the coefficients of $`H`$ are
+```math
+ h_i=a_{i+p}+2a_{i+2p}+3a_{i+3p}\qquad(0\le i\lt p),
+```
+by expanding $`(z^{jp}-1)/(z^p-1)`$. They must all be equal. Reflection gives $`h_{p-1-i}=6-h_i`$, so all are three. The two occupied positions in each column of (2) must be $`\{0,3\}`$ or $`\{1,2\}`$ in block indices. Again the halves are complementary.
+
+This proves that projection onto the alternating component is injective on mean-zero solutions in this case. It vanishes on the symmetric space, proving both dimension bounds.
+
+### Only order two present
+
+The alternating vector is the only possible mode. For $`x_i=(-1)^i`$, (1) reads $`(1-z)A(z)=(1+z)A(-z)`$. Comparing odd coefficients gives $`a_{2i+1}=a_{2i}`$ for every pair, impossible since the first half has odd mass. This finishes the proof.
+
+## Consequences for actual descent
+
+Put $`[v,w]_k=\sum_i v_i w_{i+k}`$ using zero extensions, $`C(k)=[a,b]_k`$, $`m=\max C`$ and $`K=\{k:C(k)=m\}`$. With $`\sigma=b-a`$, a balanced inward move $`d`$ has $`\sigma_i d_i\ge0`$. Its slopes are
+```math
+ B_d(k)=[d,b]_k-[a,d]_k .
+```
+At amplitude $`t`$ the exact overlap change is $`tB_d(k)-t^2[d,d]_k`$. Strictly negative slopes on $`K`$ suffice by finiteness and linear interpolation between integer knots. A balanced box profile with smaller peak excludes attainment by this partition in the [continuous problem](https://arxiv.org/abs/1609.08000).
+
+For every palindrome, $`B_\sigma(k)=L-|k|-4m`$ on $`K`$. If $`m\ge n/2`$ this is strictly negative since zero never maximizes. The identity $`\sum_{s=1}^e V_s=n\sigma`$ realizes the move directly. In particular complementary halves give $`C(n)=n/2`$ and are covered.
+
+For any palindrome with $`\dim S=n-1`$, averaging an inward move with its reflection preserves balance and inward signs, and averages the slopes at opposite contacts. Thus any strict first-order improvement can be taken symmetric and written $`x=\sum_s c_s V_s`$. Use weights
+```math
+ \frac1n-t c_s\ge0
+```
+for sufficiently small positive $`t`$. Applied to $`a`$ they give $`b-tx`$, the on-board complement of $`a+tx`$. Complementation reflects lags and preserves the real peak.
+
+The following two weaker tests use earlier results in this campaign. Suppose $`m\lt n/2`$ and a balanced inward $`d`$ satisfies $`B_d\le0`$ on $`K`$. The same symmetrization applies in each test.
+
+* If $`B_d`$ is strictly negative wherever $`B_{V_1}>0`$ on $`K`$, use [propagation from the two ends](run-propagation.md#the-propagation-step). Name the end color red, interchanging colors and negating the move if necessary. Add a small positive multiple of $`V_1`$. The direction now moves both sides of every color change and has strict slopes at all noninterior contacts. The opposite curvature condition is automatic by symmetry. The propagation operator preserves symmetry and balance. Every iterate is therefore in $`S`$, so the resulting strict improvement is ordinary. One can also start from the [odd-cut scalar test](run-propagation.md#a-scalar-test-on-even-shifts) when it passes, without requiring the odd cuts to belong to the cyclic span.
+* If $`d`$ is strictly inward everywhere, apply the [forward difference criterion (5)](forward-exchanges.md#linear-tests-giving-ordinary-exchanges). Its support requirement is automatic. On each interval between consecutive contacts the opposite counts agree, so $`u=\sum_s D_s`$ satisfies $`H_k\cdot u=2m-n\lt0`$ by the [half-cell identity](adjacent-contacts.md). This gives ordinary exchanges, allowing fractional distances.
+
+### A necessary condition for failure
+
+For these full symmetric spans a failure of ordinary descent requires **one probability** $`\lambda`$ on the positive contacts with all the following properties. Write $`\sigma_i=0`$ off board.
+```math
+ \begin{aligned}
+ g_i&=\tfrac12\sum_j\lambda_j(\sigma_{i-j}+\sigma_{i+j}),
+ &\max_{a_i=1}g_i&\le\min_{a_i=0}g_i,
+ \\
+ \sum_j j\lambda_j&\lt L-4m,
+ &\sum_{j:B_{V_1}(j)>0}\lambda_j&>0 .
+ \end{aligned}
+```
+Indeed, every balanced inward direction is a nonnegative sum of transfers from one red cell to one blue cell. Use as the rows of a matrix the contact slopes of each transfer averaged over signs, one row per positive contact. A probability with nonnegative weighted slopes on every transfer gives precisely the separation of $`g_i`$ displayed above.
+
+For any prescribed list of rows, a nonnegative combination of columns weakly decreasing every row and strictly decreasing the listed ones can be rescaled to decrease those by at least one. By Farkas' lemma, failure gives a separating probability charging the list. Averaged slopes are enough since one can reflect and average the direction. Apply this with the list of contacts hurt by $`V_1`$. The first weak test gives the positive-mass conclusion. For the second test, a strictly inward weak move can be rescaled to be $`\sigma`$ plus an inward balanced move and conversely. Failure now gives a separating probability with strictly positive weighted slope on $`\sigma`$, which gives the mean bound. Average these two probabilities. Both have nonnegative weighted slope on $`\sigma`$, so both strict conclusions persist. This condition only screens first moves. Such a probability need not obstruct nonlinear descent.
+
+## Two examples with missing cyclic directions
+
+Here $`p=17`$, $`L=68`$. Display the first half of each word, followed implicitly by its reversal. Both have peak 16. Every cell is in a maximizing red-blue pair. The uniform direction has positive slope at the shortest contact in each word.
+
+```text
+1101100011110011010111110010000000
+1100110111101011110000100001000101
+```
+
+Write $`Q`$ for the change from swapping neighbors in the disjoint pairs starting at even indices. Write $`T`$ for the propagation operator in the first weak test. The following data are in increasing order of positive contacts.
+
+* The first word has contacts $`2,8,10,13,14,15,16,17`$. At 16 the unit slope is $`+1`$. Start with $`d=3V_1-Q`$. Its slopes are $`(-27,-17,-32,-10,-1,0,-1,-18)`$. Put $`x=3d+Td`$. The resulting slopes are $`(-119,-41,-46,-30,-13,-2,-21,-34)`$.
+* The second has contacts $`1,2,3,4,6,11,13`$. At 2 the unit slope is $`+1`$. Start with $`d=2V_1-Q`$. Its slopes are $`(-48,-4,0,-10,-28,-7,-7)`$. Put $`x=4d+Td`$. The resulting slopes are $`(-96,-64,-14,-16,-69,-18,-22)`$.
+
+For the first word $`\Phi_{17}`$ divides $`A`$, and for the second $`\Phi_{34}`$ divides $`A`$. In each example the corresponding polynomial divides neither $`d`$ nor $`x`$. Every cyclic column $`V_s+V_{L-s}`$ vanishes at those roots. This proves that the displayed directions are unavailable in the cyclic span. We do not rule out other cyclic moves for these words.
+
+Run `python3 -I -O -B check_palindrome_span.py` in this directory. The checker uses rational elimination on the ordinary columns to implement $`b-x/256`$ with nonnegative weights. It recomputes the exact peaks at every signed knot. They are $`1047966/65536`$ at $`\pm15`$ and $`1044918/65536`$ at $`\pm3`$ respectively. The cyclic, ordinary and forward-minus-backward ranks in both examples are 25, 33 and 34 respectively. The checker also tests (1) on symmetry bases for all 350 balanced palindromes of length at most 20. It checks the rank bounds on the 232 of these covered by the theorem. These finite checks illustrate the argument. They are independent of the proof for general $`p`$.
