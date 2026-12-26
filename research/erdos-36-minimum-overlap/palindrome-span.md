@@ -1,6 +1,6 @@
 # Three consecutive maxima and the exchange span on palindromes in Erdős #36
 
-**Partial theorems. Independent mathematical review pending.** On any balanced word, at most three integer distance exchanges suffice when the maximizing shifts form one triple or a reflected pair of triples, together with arbitrarily many isolated maxima. We give explicit weights. Matching end colors require at most two distances.
+**Partial theorems. Independent mathematical review pending.** The [earlier four-shift theorem](four-consecutive-shifts.md#proof-of-the-three-shift-exclusion) already gives a finite improving exchange whenever no four consecutive shifts maximize. Here we give explicit weights with **strictly negative first variation at every maximizing shift** when there is one triple or a reflected pair of triples and all other maxima are isolated. This works at arbitrarily small positive amplitudes with at most three distances, or two when the end colors match.
 
 For palindromes we also study general runs. Let $`L=4p`$ with $`p`$ an odd prime. On a balanced palindrome whose two halves are not complementary, the ordinary integer distance columns span **every balanced palindromic change of cell heights**. This can hold even when pairing each distance with its reflection loses many directions.
 
@@ -10,7 +10,7 @@ Consequently, for these lengths **any strict first-order improvement of the cell
 
 ## A triple on either or both signs
 
-**Theorem.** Take any balanced binary word. Write $`C(k)=\sum_i a_i b_{i+k}`$ for its overlap at integer shift $`k`$, using zero extensions of the two colors on $`L=2n`$ cells indexed from zero. Call the integer shifts where $`C(k)=m=\max C`$ contacts. Assume all non-singleton runs of contacts are triples with the **same absolute center** $`j`$. Thus there is one triple or a reflected pair, and there can be arbitrarily many isolated contacts on either sign. Then a positive combination of at most three integer distances strictly lowers the full peak. Two suffice for matching ends.
+**Theorem.** Take any balanced binary word. Write $`C(k)=\sum_i a_i b_{i+k}`$ for its overlap at integer shift $`k`$, using zero extensions of the two colors on $`L=2n`$ cells indexed from zero. Call the integer shifts where $`C(k)=m=\max C`$ contacts. Assume all non-singleton runs of contacts are triples with the **same absolute center** $`j`$. Thus there is one triple or a reflected pair, and there can be arbitrarily many isolated contacts on either sign. Then a positive combination of at most three integer distances has strictly negative first variation at every contact and lowers the full peak at every sufficiently small positive amplitude. Two suffice for matching ends.
 
 In fact, one may take the distances $`1,j`$ and possibly $`e=L-1`$. The proof is direct and does not use the rank theorem or a numerical bound on the minimum-overlap constant. It uses the [unit boundary formulas](cyclic-timing.md#checking-just-the-two-distances) and a bound on the slope of the center exchange at neighboring contacts.
 
@@ -22,6 +22,8 @@ Name the first cell red. Complementing a word interchanges the signs of the cont
 All changes are zero off board. Use $`D`$ here only at contacts. It vanishes in the interior of a run, is at least one at a run end and at least two at a singleton.
 
 ### A bound for a different distance
+
+We reuse the [neighbor inequality](plateau-exchanges.md#an-integer-bound-from-all-maximizing-magnitudes), keeping the actual degrees of the endpoints.
 
 For $`s>0`$ write $`h_s(i)`$ for half the number of on-board neighbors at distance $`s`$, and $`P_s f(i)=(f_{i-s}+f_{i+s})/2`$. For any signed contact $`k`$,
 ```math
