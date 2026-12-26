@@ -47,7 +47,7 @@ def arctan_bounds(d):
     return partial, partial + Q(1, 29 * d**29)
 
 
-def cosine_basis():
+def cosine_basis(terms):
     lo, hi = arctan_bounds(5)
     ll, hh = arctan_bounds(239)
     pi = Q(3141592653589793, 10**15)
@@ -75,7 +75,7 @@ def cosine_basis():
         k = min(k, 4 * N - k)
         return quarter[k] if k <= N else -quarter[2 * N - k]
 
-    return [tuple(cosine(i * l) for l in range(1, 20)) for i in range(N + 1)]
+    return [tuple(cosine(i * l) for l in range(1, terms + 1)) for i in range(N + 1)]
 
 
 def check_vector(row, size):
@@ -85,10 +85,10 @@ def check_vector(row, size):
     )
 
 
-def lower_bound(g, basis, j, row):
-    check_vector(row, 20)
+def lower_bound(g, basis, j, row, bands=BANDS):
+    check_vector(row, len(bands) + 1)
     q = row[1:]
-    moment = sum(min(c * a, c * b) for c, (a, b) in zip(q, BANDS, strict=True))
+    moment = sum(min(c * a, c * b) for c, (a, b) in zip(q, bands, strict=True))
     offset = j * (N // X)
     trapezoid = 0
     for i, values in enumerate(basis):
@@ -104,13 +104,10 @@ def lower_bound(g, basis, j, row):
     )
 
 
-def verify(data, basis, n, short, radius):
+def interpolate(data, n):
     nodes = data["g"]
     check_vector(nodes, n)
     require(nodes[0] + 2 * sum(nodes[1:]) == 0, "balance")
-    check_vector([data["m"], data["p"]], 2)
-    beta, lam = Q(data["m"], SCALE), Q(data["p"], SCALE)
-    require(beta >= 0 and 0 <= lam <= 1 and (n != 60 or lam == 0), "multipliers")
     require(N % n == N % X == C % N == 0, "meshes")
     segments = list(pairwise(nodes + [0]))
     slopes = [0] + [n * (b - a) for a, b in segments] + [0]
@@ -122,6 +119,14 @@ def verify(data, basis, n, short, radius):
     ]
     g.extend([0] * (LAST * (N // X) + 1))
     require(type(data["q"]) is list and len(data["q"]) == LAST + 1, "shift grid")
+    return g, shift_error
+
+
+def verify(data, basis, n, short, radius):
+    g, shift_error = interpolate(data, n)
+    check_vector([data["m"], data["p"]], 2)
+    beta, lam = Q(data["m"], SCALE), Q(data["p"], SCALE)
+    require(beta >= 0 and 0 <= lam <= 1 and (n != 60 or lam == 0), "multipliers")
     bounds = []
     for j, row in enumerate(data["q"]):
         h = int(j <= short)
@@ -195,7 +200,7 @@ def main():
     first, second = json.loads(
         Path(__file__).with_name("central-intervals.json").read_text()
     )
-    basis = cosine_basis()
+    basis = cosine_basis(len(BANDS))
     verify(first, basis, 60, 17, Q(34, 1000))
     verify(second, basis, 40, 35, Q(696, 10000))
 
