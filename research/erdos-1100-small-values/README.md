@@ -101,3 +101,13 @@ done
 This is an exact finite result for the squarefree extremal function in the third question of Erdős #1100. The asymptotic growth problem remains open. The chamber counts were already known for these dimensions, and previous searches supplied the lower-bound witnesses. The computation here supplies matching upper bounds. The source statement, the problem's claim index, the exact-value searches, and the upstream catalogue were screened for overlapping results. The replay is exact C++ and Python. Independent mathematical review of these finite computations is pending. The two growth estimates above have separate written reviews.
 
 To replay the seven-weight upper bound separately, use the same compile command with `-DWEIGHT_COUNT=7`. This exhaustive run can take about half an hour.
+
+## Fibonacci-style block repetition
+
+The [endpoint recurrence](REPETITION.md) bounds this family uniformly in the recurrence order. See the [finite cross-check](verify_repetition.py).
+
+## Limits of primary-fiber constructions
+
+The [endpoint incompatibility argument](endpoint-obstruction/ENDPOINT-INCOMPATIBILITY.md) gives blocks with $`10^r`$ eligible groups but at most $`9^r`$ simultaneously realizable endpoints. The [block score](endpoint-obstruction/BLOCK-REPETITION.md), [modular candidate construction](endpoint-obstruction/DISJOINT-TARGETS.md), [binary-block estimates](endpoint-obstruction/BINARY-BLOCKS.md), and [coordinate maximization](endpoint-obstruction/COORDINATE-OPTIMIZATION.md) give the construction and its scope. The [finite replay](endpoint-obstruction/check_incompatibility.py) uses only the Python standard library.
+
+The [exponential-rate theorem](LIMIT.md) uses endpoint groups that arise under one additive order. The gap above concerns all primary groups that merely admit disjoint representations. It quantifies the loss from replacing the first count by the second in a prescribed block.

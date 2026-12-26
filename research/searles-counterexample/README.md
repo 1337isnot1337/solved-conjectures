@@ -58,3 +58,11 @@ The [unrestricted seven-atom census](https://github.com/farilyaz/MathProofs/blob
 ## Discovery and review status
 
 The example arose from a search over six-weight circular residue orders, followed by lifting a residue pattern to an ordinary subset-sum order with two binary weights. The exact certificate is independent of the search. This is a research submission pending independent review. Searches of the upstream catalogue, the primary-source identifier, and the conjecture name did not identify an earlier match for this counterexample.
+
+## Even dimensions
+
+The [uniform construction](EVEN.md) gives both strict inequalities in every even dimension from eight onward. [Replay the finite examples](verify_even.py).
+
+## Restricted binary-block bounds
+
+The [three-extra theorem](residue-blocks/SEARLES-THREE-EXTRA.md) determines the maximum in a restricted offset range. The [four-, five-, and six-extra analysis](residue-blocks/SEARLES-MORE-EXTRAS.md) uses exact fractional chamber checks in the stated half-span range. The [circular residue argument](residue-blocks/SEARLES-CIRCLE.md) gives related lower bounds and a six-weight witness. The previously merged [two-extra proof](../searles-two-extra/PROOF.md) supplies the adjacent case.

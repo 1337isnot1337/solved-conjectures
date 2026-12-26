@@ -12,7 +12,41 @@ The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of
 
 [Best split scores](start-cuts.md) use the pairs missed by doubles to score all ten cuts. At any fixed root at least 108 six-sets admit a score at most 48, and at least 904 admit a score at most 49.
 
-[Exchanging a core vertex](exchanges.md) guarantees a legal split of score at most 45 at every prescribed root. At least [six distinct six-sets reach 46 or better](extensions.md). The [completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) give ten wild edges for several edge patterns at scores 40, 41 and 42. A score of at most 39 always suffices for completion, so the general order-15 case remains open.
+### Order 15 at a prescribed root
+
+A start is a six-set which, together with the root, has no tripled colour and admits a legal split into two triples. The score in each row is an upper bound. The counts include all starts at lower scores.
+
+| Score at most | Distinct six-sets guaranteed at every prescribed root | Additional information |
+| ---: | ---: | --- |
+| 43 | [1](exchanges43.md) | The replacement proof keeps the root. |
+| 44 | [4](structure.md) | Given any one ordinary vertex, some qualifying set avoids it. |
+| 46 | [9](structure-count.md) | The counting argument also gives at least 38 rainbow five-sets through the root. |
+
+These improve on [one at 44](exchanges44.md), [two at 45](exchanges.md) and [six at 46](extensions.md). Each pair of vertices belongs to at least [eight rainbow five-sets](structure.md#eight-rainbow-five-sets-through-a-prescribed-pair). A score of at most 39 always suffices for completion.
+
+If the prescribed root lies in a [rainbow six-set](pivot42.md), a start of score at most 42 keeps the root and at least four of the other five vertices. One example has minimum 45 on every direct extension of the whole six-set. A rainbow six-set need not exist through the root.
+
+[Four unbalanced ordinary doubles](regroup46.md) guarantee completion after possibly splitting the same six vertices differently. This holds at **any score** if no colour occurs three times on the seven points and some legal split has four or more such doubles. Each counted colour occurs twice away from the root and its four endpoints meet the triples three to one. Under the same no-triple hypothesis, eight colours on the fifteen ordinary edges suffice. A [minimum-score split at 46](regroup46.md#a-failed-minimum-at-46) can fail. In the [score-44 example](regroup44.md#a-failed-split-at-44) the unique lowest-scoring legal split fails and the smallest successful score on these six points is 50. See also the [score-43 proof](regroup43.md) and [quantitative bounds at score 42](regroup42.md).
+
+[Five profiles at score 43](profile.md) guarantee a completion with the split fixed, using only the colours of the 21 edges on the seven points. [Regrouping](regroup.md) keeps these points and changes the split. It gives a split of score at most 48 with at least one unmarked triple through every exterior point, or a split of score at most 52 with at least two through each point. Neither property alone gives a partition into three unmarked triples. The two additional [completion criteria](regroup.md#statement-and-application) require bounds on the distribution of the marks.
+
+The [original four completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) can all fail at every root. [Additional tests](avoid.md) cover the binary and cyclic examples. On the remaining nine points, [two tests on distinct blocked triples](completion.md) guarantee completion of the chosen split. There are also [legal splits at 43, 44 and 45](completion.md#trapped-splits-at-all-three-scores) that fail until the six points are regrouped. The general order-15 case remains open.
+
+A split of the completed $`K_{16}`$ into two teams of eight guarantees ten wild edges after **any prescribed deletion** whenever [at most four colours mix internal and crossing edges](four-mixed.md). This extends Krystian Boruszewski’s [three-exception theorem](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k16/three-exceptions/README.md#what-if-the-deleted-point-is-chosen-in-advance). With four mixed colours, [seven entirely crossing colours](seven-across.md) give at least **44** distinct winning partitions at every root and [six entirely internal colours](six-inside.md) give at least **26**. For five internal and six crossing colours a [weighted count](four-mixed.md#price-test) guarantees a survivor. The [Lean reductions](four-mixed.md#what-lean-checks) use the prior theorem and external finite checks. The unrestricted order-15 problem remains open.
+
+In [every one-factorization of order sixteen](eight.md), **at least eight vertices** can each be deleted so that ten wild edges suffice on the remaining fifteen vertices. Equivalently, a winning deletion lies outside any prescribed seven vertices. The choices of wild edges may differ. This strengthens the [seven-deletion theorem](nine.md), [six-deletion theorem](six.md) and [four-deletion theorem](four.md). The [Lean reduction on nine vertices](eight.md#conditional-lean-reduction) uses two prior inputs and three new exclusions established by finite C++ searches. The prescribed-deletion question remains open.
+
+The [ten-vertex reduction](seven.md) uses seven-sets that may include a point outside the ten. [Lean](nine.md#what-is-proved-in-lean) proves the counting alternative for every ten-set and the reduction to the stated prior results and three further finite exclusions. The exclusions use exhaustive C++ searches.
+
+[Every eleven vertices contain seven with at most seven pairs of same-coloured edges](seven11.md). The threshold of eleven is sharp. [Lean](six.md#verification-and-scope) verifies this lemma, the ten-vertex example and the reduction to the earlier six-set result and three seven-set tests. The tests use exhaustive C++ searches.
+
+In a [six-set using exactly fourteen colours](rootcount.md), **at least three of its vertices** can be deleted with ten wild edges sufficient on the remaining fifteen vertices. This uses the regrouping results above and Krystian Boruszewski’s criteria. One example without a rainbow six-set has at least ten such deletions across the whole graph. The proof combines a written reduction and four finite C++ searches.
+
+The [four-deletion verification](four.md#lean-scope) proves that at least 28 rainbow five-sets avoid any prescribed pair and at least 11 avoid any prescribed triple. It also verifies the reduction to an abstract search in Lean. The concrete C++ exclusions are separate.
+
+[Every eleven vertices contain a rainbow five-set](rainbow11.md). This cannot be reduced to ten. The upper bound uses a seven-vertex covering argument and a finite search. [Lean](WildFourTen.lean) verifies an explicit one-factorization with a ten-vertex set containing no rainbow five-set.
+
+The [Lean replay for starts and regrouping](verify_extensions.sh) checks 150 supporting declarations across 18 modules. From `lean/` run `lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh`. Each linked proof distinguishes the Lean lemmas from the written reductions and the C++ or Python searches. In particular, the score-43 search uses C++ for the pair and triangle tests. Lean checks the initial counts of individual stars. At score 44 it checks the parity budget, the charge on the five matching types and the explicit example. At scores 45 and 46 it checks the arithmetic restriction on possible rows, a price identity, local losses and a second example. The assignment and cover searches use C++.
 
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.
 
