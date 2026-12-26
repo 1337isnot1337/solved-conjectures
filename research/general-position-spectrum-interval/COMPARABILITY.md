@@ -30,12 +30,11 @@ In particular this applies when $`B`$ has a universal vertex $`v`$ whose deletio
 
 Here is a useful observation about a connected graph $`H`$ of order at least five. Suppose its induced three-vertex paths have no common vertex. Then there is a linear order of the vertices such that, with edges directed forward, the **directed** induced three-vertex paths still have no common vertex.
 
-It suffices to put the middle vertex of each of a few paths between its endpoints. This is immediate for two disjoint paths. Otherwise their vertex triples intersect pairwise.
+Write a triple for the vertex set of an induced three-vertex path. First there are two triples $`E,F`$ sharing at most one vertex. Otherwise choose distinct triples, necessarily of union size four. Take a vertex outside their union. It lies in a triple $`R`$, since a nonuniversal vertex starts a shortest path to a non-neighbour, and a universal vertex joins any two nonadjacent vertices. As $`R`$ must share two vertices with each of $`E,F`$, its two remaining vertices belong to both. Take one of them, $`w`$, and a triple $`D`$ omitting it. Each of $`E,F,R`$ must be contained in $`D\cup\{w\}`$, contradicting that their union has at least five vertices.
 
-- Suppose two triples $`E,F`$ meet in just one vertex $`v`$. Choose a third triple $`R`$ omitting $`v`$. If $`R`$ contains a vertex outside $`E\cup F`$, then each triple has a private vertex. Order the shared vertices arbitrarily, then insert each private vertex to satisfy its own path. If $`R\subseteq E\cup F`$, it shares two vertices with, say, $`E`$. Order these two vertices, insert the respective third vertices of $`E,R`$ to satisfy their paths, then insert the private vertex of $`F`$.
-- Otherwise any two distinct triples intersect in two vertices. Take $`\{u,v,a\}`$ and $`\{u,v,b\}`$. To omit $`u`$ and $`v`$ respectively requires $`\{v,a,b\}`$ and $`\{u,a,b\}`$. Thus every triple on these four vertices induces a three-vertex path, so they form a four-cycle. Take an outside vertex $`y`$ adjacent to the cycle. Order the cycle vertices $`0,1,2,3`$ in cyclic order. The first two directed path triples share only $`1,2`$. If $`y`$ sees just part of the cycle, choose the end edge $`03`$ with exactly one end adjacent to $`y`$, and extend this edge to a directed induced path using $`y`$ before $`0`$ or after $`3`$. If $`y`$ sees the entire cycle, insert it between $`1,2`$, giving additional paths $`0\to y\to2`$ and $`1\to y\to3`$. In either case the common intersection is empty.
+Two paths can be ordered so the middle vertex of each lies between its endpoints. For disjoint paths use their path orders. For intersecting paths first order their shared vertices and insert the private vertices, reversing a path as necessary to respect the shared order.
 
-All unused vertices may be inserted anywhere.
+If $`E,F`$ are disjoint this suffices. If they meet at $`v`$, take a third triple $`R`$ omitting $`v`$. One of $`E,F`$ has a vertex belonging to neither of the other two triples, since otherwise $`E\cup F\subseteq R\cup\{v\}`$. Order the other two paths first, then insert this private vertex to direct its path too. The three directed paths have empty common intersection. All unused vertices may be inserted anywhere.
 
 ## Using the final $`t`$ vertices
 
@@ -55,9 +54,13 @@ Otherwise $`v`$ has a unique neighbour $`u`$ in $`C`$, and a maximum set $`S`$ c
 
 For equality, $`S\setminus\{v\}`$ stays in general position. Suppose a shortest path between two of its vertices contains a third one. It must use $`v\to u`$, since $`v`$ was a sink and a shorter old path to an endpoint other than $`v`$ could not have used $`u\to v`$. After $`u`$ it goes directly to its destination in $`C`$. As neither $`u`$ nor $`v`$ is selected, the internal selected vertex lies before $`v`$. The prefix ending at $`v`$ was also shortest in the old orientation. A shorter old route avoiding $`u\to v`$ would still be present. One using that arc would reach $`u`$ earlier and shorten the new path. Thus an old geodesic ending at the selected vertex $`v`$ contained three members of $`S`$, a contradiction. This proves the theorem.
 
-Together with the [five-cycle argument](FIVE-CYCLE.md) this gives all scores through the smaller of five and the maximum in every traceable graph of order at least two. These are written proofs. The [traceable bipartite case](BIPARTITE-TRACEABLE.md) also has a separate Lean proof. The unrestricted interval conjecture remains open.
+Together with the [five-cycle argument](FIVE-CYCLE.md) this gives all scores through the smaller of five and the maximum in every traceable graph of order at least two. The five-cycle extension is a written proof. The [traceable bipartite case](BIPARTITE-TRACEABLE.md) has a separate Lean proof. The unrestricted interval conjecture remains open.
 
 A bounded search of the original paper, [the survey](https://users.fmf.uni-lj.si/klavzar/preprints/amc_3625.pdf#page=56), the repository and recent papers on orientation spectra did not locate the general traceable comparability result. Clear1nsight used OpenAI Codex for the proofs and checkers, with separate Codex review.
+
+## Lean verification
+
+[GPComparability.lean](GPComparability.lean) proves the entire suffix theorem and the interval for traceable comparability graphs. It uses [first-entry distances and clique suffixes](GPSuffixScores.lean), the [ordering of induced paths](GPPathOrder.lean) and the [two-clique reversal](GPTwoCliques.lean). The theorem `Rank.traceable_through_four` applies to every graph with a Hamilton path. Run the [combined verification](INTERVAL.md#lean-verification).
 
 ## Finite checks
 

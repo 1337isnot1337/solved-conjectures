@@ -8,9 +8,9 @@ The [interval theorem](INTERVAL.md) covers all complete multipartite graphs and 
 
 Every [traceable bipartite graph](BIPARTITE-TRACEABLE.md) of order $`n\ge2`$ has spectrum $`[2,n]`$. Its [Lean proof](GPBipartite.lean) uses moves at selected vertices, keeping an initial part of the Hamilton path geodesic.
 
-More generally the [comparability argument](COMPARABILITY.md) gives the full spectrum for every traceable comparability graph. A [terminal five-cycle argument](FIVE-CYCLE.md) shows that every traceable graph attains each score from two through the smaller of five and its maximum. These extensions are written proofs with finite checks.
+The [comparability theorem](COMPARABILITY.md) gives every score from two through the size of any transitively orientable suffix of a Hamilton path. It gives the full spectrum for traceable comparability graphs. [Traceable graphs with no triangles or five-cycles](ODD-GIRTH.md) also have the full interval. Both cases have Lean proofs. A [terminal five-cycle argument](FIVE-CYCLE.md) gives every score from two through the smaller of five and the maximum in any traceable graph. This last extension has a written proof with finite checks.
 
-Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) bounds the number of missing scores in a traceable graph in terms of its maximum degree alone.
+Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) gives every score from $`3\Delta^3-4\Delta^2+4`$ through the maximum in a traceable graph of maximum degree $`\Delta\ge2`$. It also has a Lean proof.
 
 The [bound on gaps along any path](TRACEABLE.md) also has a Lean proof. In particular, no two consecutive scores inside the range can both be missing in a traceable graph. Two written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md) and [exact spectra for a universal vertex over traceable components](UNIVERSAL.md).
 

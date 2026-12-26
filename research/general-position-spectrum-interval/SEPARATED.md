@@ -7,7 +7,7 @@ This partial result for [#878](https://github.com/1337isnot1337/solved-conjectur
 **Corollary.** For every traceable graph $`G`$ of maximum degree $`\Delta\ge 2`$, the spectrum contains every integer in
 
 ```math
-[3\Delta^3-\Delta^2+4,\ c(G)].
+[3\Delta^3-4\Delta^2+4,\ c(G)].
 ```
 
 Thus for each fixed degree bound, the number of missing scores is bounded independently of the order of the graph. The lower endpoint is a sufficient bound and is not claimed to be sharp.
@@ -34,21 +34,28 @@ If $`t`$ were absent, some orientation of this cut would have score at least $`t
 
 For a target $`t\le c(G)`$ choose a suffix of a Hamilton path inducing $`H`$ with $`c(H)=t`$. This is possible since adding a vertex changes the maximum order of an induced comparability subgraph by zero or one.
 
-If $`H`$ is complete it has order at most $`\Delta+1`$. Otherwise, since it is connected, take an induced three-vertex path $`P`$ in $`H`$. Let $`S`$ consist of vertices at distance at most two from $`P`$. The vertices of $`P`$ have at most $`3\Delta-4`$ edges leaving their triple. Each neighbour outside it can supply at most $`\Delta-1`$ further vertices. Consequently
+If $`H`$ is complete it has order at most $`\Delta+1`$. Otherwise, since it is connected, take an induced three-vertex path $`P`$ in $`H`$. Let $`B`$ consist of vertices at distance at most one from $`P`$ in $`H`$ and let $`X`$ be the vertices at distance exactly two. There are at most $`3\Delta-4`$ edges leaving the triple. Each neighbour outside it can supply at most $`\Delta-1`$ further vertices. Therefore
 
 ```math
-|S|\le 3+(3\Delta-4)\Delta.
+|B|\le 3\Delta-1,\qquad |X|\le(3\Delta-4)(\Delta-1).
 ```
 
-If no second induced three-vertex path is at distance at least three from $`P`$, every component of $`H-S`$ is a clique. Otherwise a shortest path between two nonadjacent vertices in such a component would supply the second triple. Each clique has order at most $`\Delta`$, since some vertex of it has a neighbour in $`S`$. There are at most $`|S|+1`$ components, since deleting $`S`$ from the spanning path of $`H`$ leaves at most that many pieces. Hence
+Suppose no second induced path of three vertices lies at distance at least three from $`P`$. Then every component of $`H-(B\cup X)`$ is a clique. Otherwise the start of a shortest path between nonadjacent vertices in that component supplies a second triple. Each of these cliques has at most $`\Delta`$ vertices since it has a neighbour in $`X`$.
+
+Delete only $`X`$ from the Hamilton path of $`H`$. At most $`|X|+1`$ intervals remain. No interval can meet both $`B`$ and the distant cliques, and at least one meets $`B`$. Thus at most $`|X|`$ intervals cover the distant cliques. It follows that
 
 ```math
-t\le |V(H)|\le (\Delta+1)|S|+\Delta\le 3\Delta^3-\Delta^2+3.
+t\le |V(H)|\le |B|+(\Delta+1)|X|
+\le 3\Delta-1+(\Delta+1)(3\Delta-4)(\Delta-1)
+=3\Delta^3-4\Delta^2+3.
 ```
 
-For every larger target the theorem applies. This leaves open the possibility of an isolated missing score outside the indicated range.
+For every larger target the theorem applies. This leaves open the possibility of isolated missing scores outside the indicated range.
 
-## Finite check
+## Lean and finite checks
+
+[GPWeightedOrder.lean](GPWeightedOrder.lean) proves `Rank.separated_order` and `Rank.separated_score`. [GPBounded.lean](GPBounded.lean) proves `Rank.bounded_degree`. It uses distances in the ambient graph for the neighbourhood bounds, which suffice for separation inside the induced subgraph. Run the [combined verification](INTERVAL.md#lean-verification).
+
 
 Run [the simultaneous-extension checker](check_separated.py) with Python 3.10 or later.
 

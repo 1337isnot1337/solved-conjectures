@@ -12,12 +12,17 @@ gives an orientation of score c(G) − 1. The proof applies to disconnected
 graphs. On a prescribed terminal vertex set H with such a path,
 `GPInterval.Rank.cut_score` gives a criterion for attaining c(G[H]) + 1.
 
-The common tool is `GPInterval.Rank.excluding_order`. We compare forward
-arc counts in increasing order of the tail rank. Lexicographic maximization
-gives the same priority to earlier ranks as exponentially decreasing weights.
+Two induced three-vertex paths with disjoint closed neighbourhoods in H
+give a stronger exclusion order and the exact score c(G[H]) whenever
+the complement admits a spanning path. See `GPInterval.Rank.separated_order`
+and `GPInterval.Rank.separated_score`.
+
+We compare forward arc counts in increasing order of the tail rank.
+Lexicographic maximization gives the same priority to earlier ranks as
+exponentially decreasing weights.
 -/
 
-/-! # An order excluding maximum transitive sets -/
+/-! # Orders excluding large transitive sets via one or two induced paths -/
 
 namespace GPInterval.Rank
 open Finset
@@ -82,21 +87,6 @@ private theorem insert_sink (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, 
   exact (same u w uv.1 e).mp (tr u us v vs w ((mem_insert.mp hw).resolve_left e)
     d ((same v w vw.1 e).mpr vw))
 
-/-- A vertex that can be included as a sink must already belong to every
-set of capacity size to which the rule applies. -/
-private theorem forced_mem (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
-    (sub : S ⊆ H) (large : ¬ S.card < cap U H) (o : Orients U D) (tr : TransitiveOn D S)
-    {x : V} (hx : x ∈ H) (pred : ∀ u ∈ S, u ≠ x → ∀ v ∈ S, D u v → U v x → U u x) :
-    x ∈ S := by
-  classical
-  by_contra miss
-  obtain ⟨E, oe, trans, _⟩ := insert_sink sym loopless o tr x pred
-  have bound : (insert x S).card ≤ cap U H := by
-    unfold cap
-    exact Finset.le_sup (mem_filter.mpr ⟨mem_powerset.mpr (insert_subset hx sub), E, oe, trans⟩)
-  rw [card_insert_of_notMem miss] at bound
-  exact large bound
-
 /-- The two endpoints a, c occupy singleton blocks. The other four
 blocks separate the possible adjacencies to them. -/
 private structure Position (U : Arcs V) (a c u : V) (i : ℕ) : Prop where
@@ -124,43 +114,80 @@ private theorem blocks (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U 
   by_cases ua : U u a <;> by_cases uc : U u c <;>
     constructor <;> simp [k, ha, hc, ua, uc]
 
+/-- Membership in the union of the three closed neighbourhoods. -/
+private def Near (U : Arcs V) (a b c u : V) : Prop :=
+  u = a ∨ u = b ∨ u = c ∨ U u a ∨ U u b ∨ U u c
+
+/-- Each arc on T was already present on S or has both ends in N. -/
+private def LocalChange (N : V → Prop) (D E : Arcs V) (S T : Finset V) : Prop :=
+  ∀ u ∈ T, ∀ v ∈ T, E u v → (u ∈ S ∧ v ∈ S ∧ D u v) ∨ (N u ∧ N v)
+
 omit [DecidableEq V] in
-/-- Within each block give priority to the neighbours of b. -/
-private theorem neighbours_first [Fintype V] (U : Arcs V) (k : V → ℕ) (b : V) :
-    ∃ r : V → ℕ, Function.Injective r ∧ (∀ u v, k u < k v → r u < r v) ∧
-      ∀ u v, r u < r v → k u = k v → U v b → U u b := by
+private theorem LocalChange.trans {N : V → Prop} {E F : Arcs V} {T R : Finset V}
+    (p : LocalChange N D E S T) (q : LocalChange N E F T R) : LocalChange N D F S R := by
+  intro u hu v hv e
+  rcases q u hu v hv e with ⟨ut, vt, uv⟩ | h
+  · exact p u ut v vt uv
+  exact .inr h
+
+private theorem local_sink {E : Arcs V} {a b c x : V}
+    (point : x = a ∨ x = b ∨ x = c) (o : Orients U E) (same : Outside D E x)
+    (sink : ∀ u, ¬ E x u) : LocalChange (Near U a b c) D E S (insert x S) := by
+  intro u hu v hv e
+  have ux : u ≠ x := fun h => sink v (h ▸ e)
+  by_cases vx : v = x
+  · subst v
+    have adj := (o u x).1 e
+    right
+    rcases point with rfl | rfl | rfl <;> simp [Near, adj]
+  exact .inl ⟨(mem_insert.mp hu).resolve_left ux, (mem_insert.mp hv).resolve_left vx,
+    (same u v ux vx).mpr e⟩
+
+/-- Split the six blocks according to adjacency to b. The resulting keys
+lie in [0,11], with the last key reserved for vertices outside the closed
+neighbourhood of the path. Every transitive set respecting these keys
+can gain one vertex, changing arcs only within that neighbourhood. -/
+private theorem one_extension (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    {a b c : V} (ha : a ∈ H) (hb : b ∈ H) (hc : c ∈ H)
+    (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c) :
+    ∃ j : V → ℕ, (∀ u, j u ≤ 11) ∧ (∀ u, ¬ Near U a b c u → j u = 11) ∧
+      ∀ S ⊆ H, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → j u ≤ j v) →
+        ∃ T ⊆ H, S ⊆ T ∧ T.card = S.card + 1 ∧ ∃ E, Orients U E ∧ TransitiveOn E T ∧
+          LocalChange (Near U a b c) D E S T := by
   classical
+  obtain ⟨k, pos⟩ := blocks sym loopless ac no
   let j (u : V) := 2 * k u + if U u b then 0 else 1
   have window (u : V) : 2 * k u ≤ j u ∧ j u ≤ 2 * k u + 1 := by
     unfold j
     split <;> omega
-  obtain ⟨r, inj, mono⟩ := refine_blocks j
-  refine ⟨r, inj, ?_, ?_⟩
-  · intro u v h
+  refine ⟨j, ?_, ?_, ?_⟩
+  · intro u
+    have := (pos u).bound
     have := window u
-    have := window v
-    exact mono u v (by omega)
-  intro u v lt eq vb
-  by_contra ub
-  exact lt.not_ge (mono v u (by simp [j, ub, vb, eq])).le
-
-/-- If H contains an induced path a, b, c, there is a linear order for
-which every forward transitive subset of H is smaller than the capacity. -/
-theorem excluding_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
-    (loopless : ∀ u, ¬ U u u) (H : Finset V) {a b c : V} (ha : a ∈ H) (hb : b ∈ H)
-    (hc : c ∈ H) (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c) :
-    ∃ r : V → ℕ, (∀ u ∈ H, ∀ v ∈ H, r u = r v → u = v) ∧
-      ∀ S ⊆ H, ∀ D, Orients U D → TransitiveOn D S →
-        (∀ u ∈ S, ∀ v ∈ S, D u v → r u < r v) → S.card < cap U H := by
-  obtain ⟨k, pos⟩ := blocks sym loopless ac no
-  obtain ⟨r, inj, mono, tie⟩ := neighbours_first U k b
-  refine ⟨r, fun _ _ _ _ h => inj h, ?_⟩
+    omega
+  · intro u far
+    simp only [Near, not_or] at far
+    obtain ⟨ua, _, uc, xa, xb, xc⟩ := far
+    have last : k u = 5 := by
+      have := mt (pos u).first.mp ua
+      have := mt (pos u).middle.mp uc
+      have := mt (pos u).left.mpr xa
+      have := mt (pos u).right.mpr xc
+      have := (pos u).bound
+      omega
+    simp [j, xb, last]
   intro S sub D o tr forward
-  by_contra large
+  have tie (u v : V) (lt : j u ≤ j v) (eq : k u = k v) (vb : U v b) : U u b := by
+    by_contra ub
+    simp [j, ub, vb, eq] at lt
   have ka := (pos a).first.mpr rfl
   have kc := (pos c).middle.mpr rfl
-  have step {u v : V} (hu : u ∈ S) (hv : v ∈ S) (e : D u v) : k u ≤ k v :=
-    Nat.le_of_not_lt (fun h => (forward u hu v hv e).not_ge (mono v u h).le)
+  have step {u v : V} (hu : u ∈ S) (hv : v ∈ S) (e : D u v) : k u ≤ k v := by
+    have := window u
+    have := window v
+    have := forward u hu v hv e
+    omega
   have arc {u v : V} (hu : u ∈ S) (hv : v ∈ S) (adj : U u v) (lt : k u < k v) :
       D u v := ((o u v).2.2 adj).resolve_right (fun e => lt.not_ge (step hv hu e))
   -- An earlier selected vertex adjacent to u is also adjacent to every successor of u.
@@ -174,13 +201,16 @@ theorem excluding_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V) (sy
     have := (pos v).left.mp va
     have := mt (pos u).first.mp ua
     exact (pos u).left.mpr (by omega)
-  have sa := forced_mem sym loopless sub large o tr ha predA
+  obtain ⟨E, oe, te, same, sink⟩ := insert_sink sym loopless o tr a predA
+  have change : LocalChange (Near U a b c) D E S (insert a S) :=
+    local_sink (.inl rfl) oe same sink
+  by_cases sa : a ∈ S
+  case neg =>
+    exact ⟨insert a S, insert_subset ha sub, subset_insert _ _, card_insert_of_notMem sa, E, oe, te, change⟩
+  rw [insert_eq_of_mem sa] at te change
   -- Move a to the end. An arc into a neighbour of c cannot start in
   -- block 2, since propagation from a would put its head in block 1.
-  obtain ⟨E, oe, te, same, sink⟩ := insert_sink sym loopless o tr a predA
-  rw [insert_eq_of_mem sa] at te
-  have sc : c ∈ S := by
-    apply forced_mem sym loopless sub large oe te hc
+  have predC : ∀ u ∈ S, u ≠ c → ∀ v ∈ S, E u v → U v c → U u c := by
     intro u hu uc v hv uv vc
     have ua : u ≠ a := fun h => sink v (h ▸ uv)
     have va : v ≠ a := fun h => no (h ▸ vc)
@@ -195,6 +225,11 @@ theorem excluding_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V) (sy
       have := (pos v).left.mp (propagate sa hu hv adj (by omega) d)
       omega
     exact (pos u).right.mpr (by omega)
+  by_cases sc : c ∈ S
+  case neg =>
+    obtain ⟨F, ofF, tf, same', sink'⟩ := insert_sink sym loopless oe te c predC
+    exact ⟨insert c S, insert_subset hc sub, subset_insert _ _, card_insert_of_notMem sc, F, ofF, tf,
+      change.trans (local_sink (.inr (.inr rfl)) ofF same' sink')⟩
   -- Back in the original order, every common neighbour would force the
   -- missing shortcut a → c. In particular b cannot be selected.
   have excluded (u : V) (hu : u ∈ S) : k u ≠ 1 := by
@@ -204,8 +239,7 @@ theorem excluding_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V) (sy
     exact no ((o a c).1 (tr a sa u hu c sc (arc sa hu au (by omega)) (arc hu sc uc (by omega))))
   -- Arcs starting away from a and c stay inside one block, so their
   -- tails inherit adjacency to b by the within-block order.
-  have sb : b ∈ S := by
-    apply forced_mem sym loopless sub large o tr hb
+  have predB : ∀ u ∈ S, u ≠ b → ∀ v ∈ S, D u v → U v b → U u b := by
     intro u hu _ v hv uv vb
     by_cases ua : u = a
     · exact ua.symm ▸ ab
@@ -226,9 +260,93 @@ theorem excluding_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V) (sy
       have := (pos v).right.mp (propagate sc hu hv adj (by omega) uv)
       omega
     omega
-  have := (pos b).left.mp ((sym a b).mp ab)
-  have := (pos b).right.mp bc
-  exact excluded b sb (by omega)
+  have sb : b ∉ S := by
+    intro h
+    have := (pos b).left.mp ((sym a b).mp ab)
+    have := (pos b).right.mp bc
+    exact excluded b h (by omega)
+  obtain ⟨F, ofF, tf, same', sink'⟩ := insert_sink sym loopless o tr b predB
+  exact ⟨insert b S, insert_subset hb sub, subset_insert _ _, card_insert_of_notMem sb, F, ofF, tf,
+    local_sink (.inr (.inl rfl)) ofF same' sink'⟩
+
+omit [DecidableEq V] in
+private theorem extension_bound (sub : S ⊆ H) (o : Orients U D) (tr : TransitiveOn D S) :
+    S.card ≤ cap U H := by
+  classical
+  unfold cap
+  exact Finset.le_sup (mem_filter.mpr ⟨mem_powerset.mpr sub, D, o, tr⟩)
+
+/-- If H contains an induced path a, b, c, there is a linear order for
+which every forward transitive subset of H is smaller than the capacity. -/
+theorem excluding_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
+    (loopless : ∀ u, ¬ U u u) (H : Finset V) {a b c : V} (ha : a ∈ H) (hb : b ∈ H)
+    (hc : c ∈ H) (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c) :
+    ∃ r : V → ℕ, (∀ u ∈ H, ∀ v ∈ H, r u = r v → u = v) ∧
+      ∀ S ⊆ H, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → r u < r v) → S.card < cap U H := by
+  obtain ⟨j, _, _, extend⟩ := one_extension sym loopless ha hb hc ab bc ac no
+  obtain ⟨r, inj, mono⟩ := refine_blocks j
+  refine ⟨r, fun _ _ _ _ h => inj h, ?_⟩
+  intro S sub D o tr forward
+  obtain ⟨T, subT, _, size, E, oe, te, _⟩ := extend S sub D o tr
+    (fun u hu v hv e => Nat.le_of_not_lt (fun h => (forward u hu v hv e).not_ge (mono v u h).le))
+  have := extension_bound subT oe te
+  omega
+
+/-- For two induced three-vertex paths whose closed neighbourhoods in H
+are disjoint, one order excludes the two largest possible subset sizes. -/
+theorem separated_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V)
+    (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u) (H : Finset V)
+    {a b c d e f : V} (ha : a ∈ H) (hb : b ∈ H) (hc : c ∈ H)
+    (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c)
+    (hd : d ∈ H) (he : e ∈ H) (hf : f ∈ H)
+    (de : U d e) (ef : U e f) (df : d ≠ f) (gap : ¬ U d f)
+    (sep : ∀ u ∈ H, (u = a ∨ u = b ∨ u = c ∨ U u a ∨ U u b ∨ U u c) →
+      ¬ (u = d ∨ u = e ∨ u = f ∨ U u d ∨ U u e ∨ U u f)) :
+    ∃ r : V → ℕ, (∀ u ∈ H, ∀ v ∈ H, r u = r v → u = v) ∧
+      ∀ S ⊆ H, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → r u < r v) → S.card + 2 ≤ cap U H := by
+  obtain ⟨k, bk, fk, left⟩ := one_extension sym loopless ha hb hc ab bc ac no
+  obtain ⟨l, bl, fl, right⟩ := one_extension sym loopless hd he hf de ef df gap
+  -- The first neighbourhood comes first. The second comes last in reverse order.
+  let joint (u : V) := k u + (11 - l u)
+  have apart (u : V) (hu : u ∈ H) : k u = 11 ∨ l u = 11 := by
+    by_cases h : Near U a b c u
+    · exact .inr (fl u (sep u hu h))
+    exact .inl (fk u h)
+  obtain ⟨r, inj, mono⟩ := refine_blocks joint
+  refine ⟨r, fun _ _ _ _ h => inj h, ?_⟩
+  intro S sub D o tr forward
+  have both (u : V) (hu : u ∈ S) (v : V) (hv : v ∈ S) (edge : D u v) :
+      k u ≤ k v ∧ l v ≤ l u := by
+    have le : joint u ≤ joint v :=
+      Nat.le_of_not_lt (fun h => (forward u hu v hv edge).not_ge (mono v u h).le)
+    unfold joint at le
+    have := apart u (sub hu)
+    have := apart v (sub hv)
+    have := bk u
+    have := bk v
+    have := bl u
+    have := bl v
+    omega
+  obtain ⟨T, subT, _, sizeT, E, oe, te, changed⟩ :=
+    left S sub D o tr (fun u hu v hv edge => (both u hu v hv edge).1)
+  -- Every changed arc has both ends in the first neighbourhood, so
+  -- both have the same second key. Reverse and apply the extension again.
+  let rev : Arcs V := fun u v => E v u
+  have orev : Orients U rev := by
+    intro u v
+    exact ⟨fun edge => (sym v u).mp ((oe v u).1 edge), (oe v u).2.1,
+      fun edge => ((oe u v).2.2 edge).symm⟩
+  have trev : TransitiveOn rev T :=
+    fun u hu v hv w hw uv vw => te w hw v hv u hu vw uv
+  have back (u : V) (hu : u ∈ T) (v : V) (hv : v ∈ T) (edge : rev u v) : l u ≤ l v := by
+    rcases changed v hv u hu edge with ⟨vs, us, old⟩ | ⟨nv, nu⟩
+    · exact (both v vs u us old).2
+    exact ((fl u (sep u (subT hu) nu)).trans (fl v (sep v (subT hv) nv)).symm).le
+  obtain ⟨R, subR, _, sizeR, F, ofF, tf, _⟩ := right T subT rev orev trev back
+  have := extension_bound subR ofF tf
+  omega
 
 end GPInterval.Rank
 
@@ -445,6 +563,29 @@ theorem penultimate (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
   obtain ⟨S, E, o, tr, fwd, size⟩ :=
     global_order U sym r inj od hi (fun F ofF eq => miss ⟨F, ofF, eq⟩)
   have := exclude S (subset_univ _) E o tr fwd
+  omega
+
+/-- If the complement of H admits a spanning path (possibly empty)
+and H contains two induced three-vertex paths with disjoint closed
+neighbourhoods in H, its transitive capacity is a score of the full graph. -/
+theorem separated_score [DecidableEq V] (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
+    (loopless : ∀ u, ¬ U u u) (H : Finset V) (path : HasPath U (univ \ H))
+    {a b c d e f : V} (ha : a ∈ H) (hb : b ∈ H) (hc : c ∈ H)
+    (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c)
+    (hd : d ∈ H) (he : e ∈ H) (hf : f ∈ H)
+    (de : U d e) (ef : U e f) (df : d ≠ f) (gap : ¬ U d f)
+    (sep : ∀ u ∈ H, (u = a ∨ u = b ∨ u = c ∨ U u a ∨ U u b ∨ U u c) →
+      ¬ (u = d ∨ u = e ∨ u = f ∨ U u d ∨ U u e ∨ U u f))
+    {t : ℕ} (target : cap U H = t) : ∃ E, Orients U E ∧ score E = t := by
+  by_contra miss
+  obtain ⟨r, inj, exclude⟩ :=
+    separated_order U sym loopless H ha hb hc ab bc ac no hd he hf de ef df gap sep
+  obtain ⟨_, order⟩ := path
+  obtain ⟨D, R, state, _, _, card, gen⟩ := initial U sym loopless H order
+  have hi : t ≤ score D := by rw [← target, ← card]; exact score_bound D R gen
+  obtain ⟨S, sub, E, o, tr, fwd, size⟩ :=
+    selected_order U sym H r inj state hi (fun F ofF eq => miss ⟨F, ofF, eq⟩)
+  have := exclude S sub E o tr fwd
   omega
 
 end GPInterval.Rank

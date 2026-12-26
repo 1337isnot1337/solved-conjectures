@@ -9,7 +9,8 @@ cd "$work"
 export LEAN_PATH="$work:${LEAN_PATH:-}"
 export LEAN_NUM_THREADS=1
 
-modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite GPWeightedOrder GPTop GPBridges)
+modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite GPWeightedOrder GPTop GPBridges GPSuffixScores GPPathOrder GPTwoCliques GPComparability
+         GPBounded GPShortChords GPDoubleStar GPNoOdd)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -17,6 +18,9 @@ import GPTraceable
 import GPBipartite
 import GPTop
 import GPBridges
+import GPComparability
+import GPBounded
+import GPNoOdd
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -107,6 +111,56 @@ omit adj in
 example (path : HasPath U univ) (leaf : ∃ q p, ∀ v, U q v ↔ v = p) (t : ℕ) :
     (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
   Rank.traceable_leaf_spectrum U sym loopless path leaf t
+omit adj in
+example (H : Finset V) (path : HasPath U (univ \ H))
+    {a b c d e f : V} (ha : a ∈ H) (hb : b ∈ H) (hc : c ∈ H)
+    (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c)
+    (hd : d ∈ H) (he : e ∈ H) (hf : f ∈ H)
+    (de : U d e) (ef : U e f) (df : d ≠ f) (gap : ¬ U d f)
+    (sep : ∀ u ∈ H, (u = a ∨ u = b ∨ u = c ∨ U u a ∨ U u b ∨ U u c) →
+      ¬ (u = d ∨ u = e ∨ u = f ∨ U u d ∨ U u e ∨ U u f)) :
+    ∃ D, Orients U D ∧ score D = cap U H :=
+  Rank.separated_score U sym loopless H path ha hb hc ab bc ac no hd he hf de ef df gap sep rfl
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (H : Finset V)
+    (suffix : ∀ x, x ∈ H ↔ Fintype.card V - H.card ≤ r x)
+    (comparable : ∃ D, Orients U D ∧ TransitiveOn D H)
+    (t : ℕ) (lo : 2 ≤ t) (hi : t ≤ H.card) :
+    ∃ E, Orients U E ∧ score E = t :=
+  Rank.suffix_comparability_band U sym loopless ord H suffix comparable t lo hi
+
+omit adj in
+example (path : HasPath U univ)
+    (t : ℕ) (lo : 2 ≤ t) (hi : t ≤ min 4 (Fintype.card V)) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Rank.traceable_through_four U sym loopless path t lo hi
+
+omit adj in
+example (path : HasPath U univ) (comparable : ∃ D, Orients U D ∧ TransitiveOn D univ)
+    (size : 2 ≤ Fintype.card V) (t : ℕ) :
+    (∃ E, Orients U E ∧ score E = t) ↔ 2 ≤ t ∧ t ≤ Fintype.card V :=
+  Rank.traceable_comparability_spectrum U sym loopless path comparable size t
+open scoped Classical in
+omit adj in
+example (path : HasPath U univ) (Δ : ℕ)
+    (low : 2 ≤ Δ) (deg : ∀ x, (univ.filter (U x)).card ≤ Δ)
+    (t : ℕ) (large : 3 * Δ^3 - 4 * Δ^2 + 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ E, Orients U E ∧ score E = t :=
+  Rank.bounded_degree U sym loopless path Δ low deg t large hi
+
+omit adj in
+example (tri : ∀ x y z, U x y → U y z → ¬ U z x)
+    (five : ∀ a b c d e, U a b → U b c → U c d → U d e → ¬ U e a)
+    (path : HasPath U univ) (size : 2 ≤ Fintype.card V) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  Rank.traceable_odd_girth_spectrum U sym loopless tri five path size t
+
+omit adj in
+example (tri : ∀ x y z, U x y → U y z → ¬ U z x)
+    (five : ∀ a b c d e, U a b → U b c → U c d → U d e → ¬ U e a)
+    (path : HasPath U univ) : Interval U :=
+  Rank.traceable_odd_girth_interval U sym loopless tri five path
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -118,9 +172,9 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 127
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 154
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 127
-echo 'Checked fourteen conclusions and 127 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 154
+echo 'Checked twenty-one conclusions and 154 axiom reports.'
 leanchecker -v "${modules[@]}"
