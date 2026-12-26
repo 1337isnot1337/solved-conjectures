@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the line bound for finite linear spaces
+
+A new Lean module proves the [line bound and equality classification](results/erdos-fowler-sos-wilson-lines/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the connected residual graph theorem
 
 A new Lean module proves the [minimum order, uniqueness and cutoff bounds for connected residual graphs](results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md).

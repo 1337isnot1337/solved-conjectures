@@ -423,7 +423,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | Outside the three exceptional families, every nontrivial linear space on $`n^2+n+1`$ points has at least $`n^2+3n+1`$ lines for $`n\ge3`$. The paper classifies equality for $`n\ge5`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/REVIEW.md) |
+| [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | Outside the three exceptional families, every nontrivial linear space on $`n^2+n+1`$ points has at least $`n^2+3n+1`$ lines for $`n\ge3`$. The paper classifies equality for $`n\ge5`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/REVIEW.md) · [Lean scope](results/erdos-fowler-sos-wilson-lines/FORMALIZATION.md) |
 
 ## Induced trees at the edge-count transition
 

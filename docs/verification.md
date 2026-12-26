@@ -4156,6 +4156,10 @@ The Lean module [`ErdosSaksSosInducedTrees.lean`](../lean/Conjectures/ErdosSaksS
 
 The Lean module [`HararyKlaweResidualGraphs.lean`](../lean/Conjectures/HararyKlaweResidualGraphs.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md).
 
+## Erdős–Fowler–Sós–Wilson on finite linear spaces
+
+The Lean module [`ErdosFowlerSosWilsonLines.lean`](../lean/Conjectures/ErdosFowlerSosWilsonLines.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-fowler-sos-wilson-lines/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
