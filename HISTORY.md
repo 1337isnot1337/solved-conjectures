@@ -1,5 +1,25 @@
 # History
 
+## 26 December 2026 — Monochromatic clique covers of three-coloured complete graphs
+
+The paper gives the exact eventual maximum and all equality cases for monochromatic edge covers. The same five-part family appeared earlier in work on monochromatic triangles. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md).
+
+## 26 December 2026 — A sharp line bound for finite linear spaces
+
+The line bound answers the 1985 Problem 1. With two disjoint lines of size n+1, equality for n ≥ 5 is equivalent to the existence of a projective plane of order n+1. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/REVIEW.md).
+
+## 26 December 2026 — Maximum induced trees at the Erdős–Saks–Sós transition
+
+Repeatedly deleting a tree attached at one end of an induced path yields the matching lower bound throughout the transition range of Erdős, Saks and Sós. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/REVIEW.md).
+
+## 26 December 2026 — The sharp threshold subgraph bound above Mantel’s theorem
+
+A weighted triangle count identifies one edge whose endpoint degree and common neighbours force the sharp threshold subgraph bound. The paper also resolves the equality-inclusive reading of Theorem 4.3. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/REVIEW.md).
+
+## 26 December 2026 — Induced embeddings in path irregular graphs for each even length
+
+The construction answers the even-length question from 1988 and gives one host for the specified even length and an interval of odd lengths. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/REVIEW.md).
+
 ## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
 
 The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).

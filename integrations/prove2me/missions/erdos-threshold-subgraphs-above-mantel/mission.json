@@ -1,0 +1,62 @@
+{
+  "name": "The sharp threshold subgraph bound above Mantel’s theorem",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosThresholdMantel.sharp_threshold_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosThresholdMantel",
+      "title": "Weighted threshold subgraphs and the degree square sum",
+      "file": "Definitions/Def_Prove2MeErdosThresholdMantel.lean",
+      "natural_language_statement": "Let G be a finite simple graph on n vertices with m edges. A threshold subgraph H uses a subset of its edges, with omitted vertices kept as isolates. There are nonnegative integer vertex weights and a nonnegative integer threshold such that a set contains an edge of H exactly when its total weight exceeds the threshold. Put D = ∑ᵥ d(v)² and let b(u,v) count common neighbours of u and v in G.\n\nP. Erdős, A. Gyárfás, E. T. Ordman and Y. Zalcstein (1989), dense threshold subgraph question, pp. 245–246 and Theorem 4.3 on p. 249, <https://users.renyi.hu/~p_erdos/1989-38.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp threshold subgraph bound above Mantel’s theorem, https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/PROOF.md (problem source, P. Erdős, A. Gyárfás, E. T. Ordman and Y. Zalcstein (1989), dense threshold subgraph question, pp. 245–246 and Theorem 4.3 on p. 249, https://users.renyi.hu/~p_erdos/1989-38.pdf#page=2)",
+      "tags": [
+        "graph-theory",
+        "threshold-graphs",
+        "extremal-graph-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b4f349aef9114b90c9a039ea8c780003a86de83e61a4ad7725292da2cd80f240"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosThresholdMantel.sharp_threshold_bound",
+      "title": "The sharp threshold subgraph bound above Mantel’s theorem",
+      "file": "missions/erdos-threshold-subgraphs-above-mantel/goal.lean",
+      "natural_language_statement": "Every G with 4m > n² has a threshold subgraph with more than 2n/3 edges. For each n ≥ 6 some graph with 4m ≥ n²+4 has at most (2n+26)/3 edges in every threshold subgraph.\n\nP. Erdős, A. Gyárfás, E. T. Ordman and Y. Zalcstein (1989), dense threshold subgraph question, pp. 245–246 and Theorem 4.3 on p. 249, <https://users.renyi.hu/~p_erdos/1989-38.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp threshold subgraph bound above Mantel’s theorem, https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/PROOF.md (problem source, P. Erdős, A. Gyárfás, E. T. Ordman and Y. Zalcstein (1989), dense threshold subgraph question, pp. 245–246 and Theorem 4.3 on p. 249, https://users.renyi.hu/~p_erdos/1989-38.pdf#page=2)",
+      "tags": [
+        "graph-theory",
+        "threshold-graphs",
+        "extremal-graph-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8e51c202f6bb96e383e07f819ac327143d3837d924ead290b6ddb4be103ae956"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosThresholdMantel.degree_book_bound",
+      "title": "A degree and common-neighbour inequality above the Mantel bound",
+      "file": "missions/erdos-threshold-subgraphs-above-mantel/erdos-degree-book-above-mantel.lean",
+      "natural_language_statement": "Whenever 4m > n², one has 4m² ≤ nD and there is an ordered adjacent pair (u,v) in G such that 3D ≤ m(3(d(u)+b(u,v))+n).\n\nP. Erdős, A. Gyárfás, E. T. Ordman and Y. Zalcstein (1989), dense threshold subgraph question, pp. 245–246 and Theorem 4.3 on p. 249, <https://users.renyi.hu/~p_erdos/1989-38.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp threshold subgraph bound above Mantel’s theorem, https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/PROOF.md (problem source, P. Erdős, A. Gyárfás, E. T. Ordman and Y. Zalcstein (1989), dense threshold subgraph question, pp. 245–246 and Theorem 4.3 on p. 249, https://users.renyi.hu/~p_erdos/1989-38.pdf#page=2)",
+      "tags": [
+        "graph-theory",
+        "threshold-graphs",
+        "extremal-graph-theory"
+      ],
+      "readback": "erdos-degree-book-above-mantel-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8905fac2ec6150b502098065bc0ac0fba22f2b8bf8cc99cfff503cac135c013a"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeErdosThresholdMantel.degree_book_bound"
+  ]
+}

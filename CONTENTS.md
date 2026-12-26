@@ -402,6 +402,36 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Révész on distinct favourite sites](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) | For simple symmetric random walk on the line, the number of distinct sites that have ever led or tied for the most visits through time $`n`$ has order $`(\log n)^3`$ almost surely and in expectation. | Not formalized | [Upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/PROOF.md) · [Sharp order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/GROWTH.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md) |
 
+## Covering edges by monochromatic cliques
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [The three-colour clique cover problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) | For all sufficiently large $`n`$, the largest possible minimum number of monochromatic cliques covering the edges of a three-coloured $`K_n`$ is $`\lfloor 2n^2/5\rfloor+5`$. The proof classifies every extremiser. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md) |
+
+## Line counts at projective plane orders
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | Outside the three exceptional families, every nontrivial linear space on $`n^2+n+1`$ points has at least $`n^2+3n+1`$ lines for $`n\ge3`$. The paper classifies equality for $`n\ge5`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/REVIEW.md) |
+
+## Induced trees at the edge-count transition
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | For $`L=\log_2\log_2 n`$ and $`\rho\sim cn/L`$ with fixed $`c>0`$, the minimum possible largest induced tree in a connected $`n`$-vertex graph with $`n-1+\rho`$ edges has order $`(2+2/c+o(1))L`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/REVIEW.md) |
+
+## Threshold subgraphs just above Mantel’s bound
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | Above $`n^2/4`$ edges, a graph of order $`n`$ has a threshold subgraph with more than $`2n/3`$ edges. The leading coefficient is sharp. At the Mantel endpoint the guarantee drops to $`n/2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/REVIEW.md) |
+
+## Prescribed path lengths in induced embeddings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | Every finite simple graph embeds as an induced subgraph of a connected $`k`$-path irregular graph for every even $`k\ge2`$. For $`k=2t\ge4`$ one host also works for every odd length up to $`3t-2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |

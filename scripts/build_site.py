@@ -338,6 +338,11 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "The three-colour clique cover problem": "erdos-three-colour-clique-covers",
+    "Erdős–Fowler–Sós–Wilson on finite linear spaces": "erdos-fowler-sos-wilson-lines",
+    "Erdős–Saks–Sós on induced trees at fixed excess": "erdos-saks-sos-induced-trees",
+    "Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs": "erdos-threshold-subgraphs",
+    "Alavi and coauthors on path irregular hosts": "erdos-irregular-path-hosts",
     "Erdős–Révész on distinct favourite sites": "erdos-revesz-favourite-sites",
     "Erdős’s interpolation length problem": "erdos-interpolation-length",
     "Erdős’s prescribed critical point problem": "erdos-prescribed-critical-points",

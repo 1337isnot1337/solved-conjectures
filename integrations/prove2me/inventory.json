@@ -2049,6 +2049,20 @@
       ]
     },
     {
+      "id": "erdos-path-irregular-even-host",
+      "title": "Induced embeddings in path irregular graphs for each even length",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1988-15.pdf#page=9",
+      "scope": "For each even integer k ≥ 2 and each finite simple graph G, there exists a finite connected simple graph H containing an induced copy of G such that H is k-path irregular.\n\nFor each integer t ≥ 2 and each finite simple graph G, one finite connected simple graph H containing an induced copy of G is 2t-path irregular and is k-path irregular for every positive odd k ≤ 3t−2.",
+      "difficulty": "advanced",
+      "mission": "erdos-path-irregular-even-host",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/REVIEW.md",
+      "catalogue": [
+        "erdos-irregular-path-hosts"
+      ]
+    },
+    {
       "id": "erdos-pinned-distance-average",
       "title": "A positive gap above one third for mean pinned distances",
       "status": "lean_complete",
@@ -2148,6 +2162,48 @@
       ]
     },
     {
+      "id": "erdos-saks-sos-induced-tree-excess",
+      "title": "Maximum induced trees at the Erdős–Saks–Sós transition",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1986-08.pdf#page=19",
+      "scope": "For each real c > 0 and every integer sequence ρ(n) with ρ(n)L(n)/n tending to c, there is a natural number sequence f(n) giving the minimax value at excess ρ(n) for all sufficiently large n, and f(n)/L(n) tends to 2 + 2/c.",
+      "difficulty": "advanced",
+      "mission": "erdos-saks-sos-induced-tree-excess",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/122904aee320b443177bf2413f0c91b1a9ad70b4/research/erdos-saks-sos-induced-trees/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/122904aee320b443177bf2413f0c91b1a9ad70b4/research/erdos-saks-sos-induced-trees/REVIEW.md",
+      "catalogue": [
+        "erdos-saks-sos-induced-trees"
+      ]
+    },
+    {
+      "id": "erdos-three-color-clique-cover-maximum",
+      "title": "Monochromatic clique covers of three-coloured complete graphs",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1986-06.pdf#page=5",
+      "scope": "For every sufficiently large integer n, every three-colouring of the edges of the complete graph on n vertices has cover number at most ⌊2n²/5⌋ + 5, and at least one colouring attains that value.\n\nFor every sufficiently large integer n, a three-colouring of the edges of the complete graph has cover number ⌊2n²/5⌋ + 5 if and only if it has the five-part form.",
+      "difficulty": "advanced",
+      "mission": "erdos-three-color-clique-cover-maximum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/REVIEW.md",
+      "catalogue": [
+        "erdos-three-colour-clique-covers"
+      ]
+    },
+    {
+      "id": "erdos-threshold-subgraphs-above-mantel",
+      "title": "The sharp threshold subgraph bound above Mantel’s theorem",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1989-38.pdf#page=2",
+      "scope": "Every G with 4m > n² has a threshold subgraph with more than 2n/3 edges. For each n ≥ 6 some graph with 4m ≥ n²+4 has at most (2n+26)/3 edges in every threshold subgraph.\n\nWhenever 4m > n², one has 4m² ≤ nD and there is an ordered adjacent pair (u,v) in G such that 3D ≤ m(3(d(u)+b(u,v))+n).",
+      "difficulty": "advanced",
+      "mission": "erdos-threshold-subgraphs-above-mantel",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/6cdc25709b141b6d6a22098ce38f4162a66019be/research/erdos-threshold-subgraphs/REVIEW.md",
+      "catalogue": [
+        "erdos-threshold-subgraphs"
+      ]
+    },
+    {
       "id": "erdos-triangle-free-bipartization-open",
       "title": "Erdős Problem 23 on bipartization of triangle-free graphs",
       "status": "open",
@@ -2169,6 +2225,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-tuza-rainbow-triangles/audit.md",
       "catalogue": [
         "erdos-tuza-rainbow-triangles"
+      ]
+    },
+    {
+      "id": "erdos-two-designs-line-bound",
+      "title": "A sharp line bound for finite linear spaces",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1985-22.pdf#page=11",
+      "scope": "For every integer n ≥ 3, a linear space on n² + n + 1 points with at least two lines which is neither a near-pencil, an order-n projective plane nor a one-line break of such a plane has at least n² + 3n + 1 lines.\n\nFor every n ≥ 5, there exists a linear space on n² + n + 1 points with exactly n² + 3n + 1 lines, two of them disjoint and of size n+1, if and only if a projective plane of order n+1 exists.",
+      "difficulty": "advanced",
+      "mission": "erdos-two-designs-line-bound",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/a9a2a2b967ad4c4ec8be754de42952b85e2a3def/research/erdos-fowler-sos-wilson-lines/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/a9a2a2b967ad4c4ec8be754de42952b85e2a3def/research/erdos-fowler-sos-wilson-lines/REVIEW.md",
+      "catalogue": [
+        "erdos-fowler-sos-wilson-lines"
       ]
     },
     {
