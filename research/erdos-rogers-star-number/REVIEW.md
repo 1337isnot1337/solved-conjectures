@@ -78,6 +78,16 @@ The first clause uses the bound $`124\cdot2^{n-6}-1`$ for every $`n\ge6`$, as pr
 
 Periodicity, polyhedrality, central symmetry, uniform positive inradius, different shapes, the elementary estimate (5) and the finite cube corollary are additional conclusions in the paper. The proposed Lean statement leaves the proof open.
 
+## Translates of one body
+
+The [integer dilation proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-rogers-star-number/TRANSLATES.md) treats every tile of a tiling. The covering body stays fixed and the centers need not form a lattice. Theorem 1 of [Erdős and Rogers](https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1) already gives the lower bound when the centers form a lattice, even with overlap. The lattice used in Section 5 describes the shape of the tile. Replacing the given centers by that lattice would lose the pointwise conclusion.
+
+In a face-to-face tiling the count and equality criterion follow from [Dolbilin's index identity](https://doi.org/10.1070/RM2007v062n04ABEH004439), Propositions 1–3 and equation (1), also [Theorem 4.1 of his later paper](https://www.mathnet.ru/eng/tm1869). Each other touching tile gives one maximal common face. The sum of the reciprocals of their valences is $`2^d-1`$. Each summand is at most $`1/2`$, with equality precisely for a facet. A single partial facet need not be a face of the fixed tile. Section 2 instead averages a translated window and gives both the contact lower bound and the hyperneighbor upper bound for the same center. The latter concerns [Dolbilin's Problem 2](https://doi.org/10.1090/S0077-1554-2013-00208-3). A bound on the number of tiles through one prescribed face counts a different set of contacts.
+
+The facet calculation in Section 3 uses [Gravin, Robins and Shiryaev, Lemma 5.2](https://arxiv.org/pdf/1103.3163#page=15). Their [iteration and solid-angle identity](https://arxiv.org/pdf/1103.3163#page=16) explain the earlier multiple-tiling arguments behind the averaging step. Separate OpenAI Codex reviews checked the signed face equations, packing, sharp brick example, the application of [Garber's Theorem 4.1](https://arxiv.org/pdf/1906.05193v6#page=12), and the dimension-five analysis including ties.
+
+The separate Lean goal concerns every translate in dimensions one through five. The independent reading recovered the compact convex body with nonempty interior, exact coverage with disjoint interiors, contact by even a single point and the inclusive count. The integer dilation identity, sharpness, equality classification and all-dimensional zonotope statement go beyond this goal. The proof remains open in Lean.
+
 ## Review status
 
 OpenAI Codex developed and wrote the proofs. Separate OpenAI Codex readings checked the underlying arguments, the dimension-64 estimate, the six-dimensional proof and the historical scope. These checks provide neither external refereeing nor formal verification. The literature checks included the original articles, later work on neighbor counts of fine covers, lattice coverings and the geometry of $`E_8`$. The searches were incomplete. We make no claim of priority or of a least dimension of failure.

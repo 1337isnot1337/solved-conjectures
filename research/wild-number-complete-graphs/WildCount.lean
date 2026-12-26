@@ -133,4 +133,57 @@ theorem noRepeatedForced {V C : Type} (domain : V → Finset C)
   rw [hy, mem_singleton] at right
   exact ne (inj (left.trans right.symm))
 
+/-- The core and k star centres have 6+k points. In a fixed colour,
+list each possible internal edge in at least one orientation. An
+injective mate map can send at most 10-k points outside. -/
+theorem colourCapacity {V : Type} [DecidableEq V] (inside outside : Finset V)
+    (k : ℕ) (size : inside.card = 6 + k) (total : inside.card + outside.card = 16)
+    (mate : V → V) (inj : Function.Injective mate) (options : Finset (V × V))
+    (covers : ∀ x ∈ inside, mate x ∈ outside ∨
+      (x, mate x) ∈ options ∨ (mate x, x) ∈ options) :
+    k ≤ options.card + 2 := by
+  let ends := options.image Prod.fst ∪ options.image Prod.snd
+  have bound : ends.card ≤ options.card + options.card :=
+    (card_union_le _ _).trans (Nat.add_le_add card_image_le card_image_le)
+  have sub : inside.image mate ⊆ outside ∪ ends := by
+    intro y hy
+    obtain ⟨x, hx, rfl⟩ := mem_image.mp hy
+    rcases covers x hx with h | h | h
+    · exact mem_union_left _ h
+    · exact mem_union_right _ (mem_union_right _ (mem_image_of_mem Prod.snd h))
+    · exact mem_union_right _ (mem_union_left _ (mem_image_of_mem Prod.fst h))
+  have h := (card_le_card sub).trans (card_union_le _ _)
+  rw [card_image_of_injective _ inj] at h
+  omega
+
+/-- Incident joins whose allowed colours all lie in a palette cannot
+outnumber that palette. This includes the two-colour test. -/
+theorem paletteBound {V C : Type} [DecidableEq C] (neighbours : Finset V)
+    (palette : Finset C) (colour : V → C) (inj : Set.InjOn colour neighbours)
+    (allowed : ∀ x ∈ neighbours, colour x ∈ palette) :
+    neighbours.card ≤ palette.card := by
+  rw [← card_image_of_injOn inj]
+  exact card_le_card (image_subset_iff.mpr allowed)
+
+/-- Select one exterior vertex from every successful six-set. If every
+pool of r valid vertices gives a success using only exterior vertices
+from that pool, at most r-1 vertices are outside the selected image. -/
+theorem manyStarts {X Y : Type} [DecidableEq X] (valid : Finset X)
+    (starts : Finset Y) (select : Y → X) (r : ℕ)
+    (covers : ∀ pool ⊆ valid, pool.card = r → ∃ y ∈ starts, select y ∈ pool) :
+    valid.card < starts.card + r := by
+  let used := starts.image select
+  have h : (valid \ used).card < r := by
+    by_contra! le
+    obtain ⟨pool, sub, size⟩ := exists_subset_card_eq le
+    obtain ⟨y, hy, sy⟩ := covers pool (sub.trans sdiff_subset) size
+    exact (mem_sdiff.mp (sub sy)).2 (mem_image_of_mem select hy)
+  have sub : valid ⊆ used ∪ (valid \ used) := by
+    intro x hx
+    by_cases hu : x ∈ used
+    · exact mem_union_left _ hu
+    · exact mem_union_right _ (mem_sdiff.mpr ⟨hx, hu⟩)
+  exact lt_of_le_of_lt ((card_le_card sub).trans (card_union_le _ _))
+    (Nat.add_lt_add_of_le_of_lt card_image_le h)
+
 end WildCount
