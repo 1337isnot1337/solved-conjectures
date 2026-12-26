@@ -338,6 +338,12 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős’s weighted lemniscate maximum": "erdos-lemniscate-integral-maximum",
+    "Erdős–Reddy’s reciprocal approximation problem": "erdos-reddy-reciprocal-approximation",
+    "Erdős–Rényi’s singular radii question": "erdos-renyi-singular-radii",
+    "Burr–Erdős’s perturbation questions": "burr-erdos-perturbed-sequences",
+    "Conway–Croft–Erdős–Guy’s angle distribution problem": "conway-croft-erdos-guy-angle-distribution",
+    "Erdős’s symmetric root count question": "erdos-symmetric-root-counts",
     "Erdős–Szemerédi’s weak Δ-system question": "erdos-szemeredi-weak-delta-systems",
     "Erdős–Galvin–Hajnal’s strong-valency problem": "erdos-galvin-hajnal-strong-valency",
     "Erdős–Freud–Hegyvári’s adjacent gcd prediction": "erdos-adjacent-gcd-permutations",

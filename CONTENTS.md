@@ -462,6 +462,42 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | One pair realizes every rearranged dot product from its minimum $`D`$ through infinity without the proposed subsequences. Only one permutation realizes $`D+1`$, and it has cycles of every finite length. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/REVIEW.md) |
 
+## An extremal integral on a polynomial lemniscate
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s weighted lemniscate maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) | In each degree $`n\ge2`$, the maximum of the integral of $`\lvert P\rvert`$ over $`\lvert P\rvert\le1`$ occurs precisely for $`P(z)=(z-c)^n+b`$ with a unique optimal modulus $`0\lt\lvert b\rvert\lt1`$. The monomial gives a strictly smaller integral. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/REVIEW.md) |
+
+## An exact approximation rate for entire functions
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Reddy’s reciprocal approximation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/README.md) | The $`n`$th root of the least uniform error in approximating $`1/f`$ by $`1/P`$ tends to $`(1-\sqrt{1-u})/(1+\sqrt{1-u})`$, where $`u`$ is the median of the beta distribution with parameters $`\rho,1/2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/REVIEW.md) |
+
+## Exceptional directions of gap series
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | For every $`\eta>1`$, a power series with coefficients $`1/k`$ on its support has gaps exceeding $`\eta^k`$, exponent growth $`n_k^{1/k}\to\eta`$ and just one singular radius. The paper also realizes prescribed nonempty closed singular sets. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/REVIEW.md) |
+
+## Subcompleteness and bounded perturbations
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Burr–Erdős’s perturbation questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) | For sequences with successive ratios tending to the golden ratio $`\varphi`$, the proposed obstruction to subcompleteness exists exactly for $`0\lt\beta\le1`$ in the range $`0\lt\beta\lt\varphi`$. A separate subcomplete sequence of growth $`o(2^n)`$ resists every upward unit change to completeness. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/REVIEW.md) |
+
+## Small angles and nearly straight angles
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | For planar sets with no three collinear, the least limiting fractions of angles greater than $`\pi-\varepsilon`$ and less than $`\varepsilon`$ have orders $`4^{-\pi/\varepsilon}`$ and $`\varepsilon`$, respectively. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/REVIEW.md) |
+
+## Suppression of polynomial peaks by nearby roots
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | A combined count of nearby roots at every scale forces the value at the centre below half the norm. The companion paper gives matching bounds below, at and above the critical density. | Not formalized | [Question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/PROOF.md) · [Sharp order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/SHARP.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |
