@@ -87,7 +87,10 @@ def check_path():
         "original orientation",
     )
     require(-10 in K, "contact")
-    return sum(w > 0 for w in weights.values())
+    positive = [i for i, weight in weights.items() if weight > 0]
+    require(len(positive) == 166, "positive weight count")
+    require([i for i in positive if not any(exchange(base, i))] == [0], "null columns")
+    return len(positive)
 
 
 def small_words():
@@ -148,11 +151,24 @@ def check_projection():
     return checked
 
 
+def phase_cut(r):
+    # 32 psi(r/32) from the breakpoints of the prescribed cut map.
+    if r <= 4 or r >= 28:
+        return r
+    if r <= 8:
+        return 3 * r - 8
+    if r <= 24:
+        return 16
+    return 3 * r - 56
+
+
 def check_middle():
     # Strips of width one in 32 subcells, with independent central and
     # edge heights. Compare every perturbed prefix and kernel phase.
     checked = 0
     rate = [1] * 4 + [3] * 4 + [0] * 16 + [3] * 4 + [1] * 4
+    for r in range(33):
+        require(sum(rate[:r]) == phase_cut(r), "phase cut")
     for a in small_words():
         f = repeat(a, 32)
         x = [
@@ -162,10 +178,17 @@ def check_middle():
         ]
         y = [u * rate[i % 32] for i, u in enumerate(x)]
         require(norm(x) == norm(y), "mass")
-        for k in (-2, -1, 1, 2):
+        for i in range(0, len(x), 32):
+            require(not any(y[i + 8 : i + 24]), "middle half")
             for r in range(33):
                 require(
-                    slope(f, 32 * k + r, y) == slope(f, 32 * k + sum(rate[:r]), x),
+                    sum(y[i : i + r]) == sum(x[i : i + phase_cut(r)]),
+                    "cell prefix",
+                )
+        for k in range(-2, 3):
+            for r in range(33):
+                require(
+                    slope(f, 32 * k + r, y) == slope(f, 32 * k + phase_cut(r), x),
                     "kernel",
                 )
                 checked += 1
@@ -173,7 +196,7 @@ def check_middle():
 
 
 if __name__ == "__main__":
-    print("Positive weights in the 34-cell construction:", check_path())
+    print("Positive weights including the null distance zero:", check_path())
     print("Shrink identities:", check_scaling())
     print("Distance projections:", check_projection())
     print("Redistributed kernel values:", check_middle())

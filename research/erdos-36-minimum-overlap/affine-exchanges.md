@@ -202,7 +202,7 @@ The [exact checker](check_affine_exchanges.py) gives $`f=b-v\in\mathcal E_1`$ an
 X=\frac{4H^2+36}{2H^3},\qquad
 8-P(f)=\frac{H^2+3}{2H^6}.
 ```
-It expands $`y`$ and $`(x+z)/2-y`$ in integer distance columns. The two even masks have widths $`1/4,1/6`$. The odd mask of width $`1/6`$ uses $`(z-x)/2`$ in the forward-minus-backward columns. For each phase the largest positive signed coefficient of $`v`$, or zero if larger, is allocated uniformly on that phase. These allocations use less than two fifths of the uniform exchange. Fill the remainder at phase zero and subtract the signed expansion. The verifier checks all 166 positive ordinary weights by reconstructing the profile and evaluates the peak at every fine-grid lag.
+It expands $`y`$ and $`(x+z)/2-y`$ in integer distance columns. The two even masks have widths $`1/4,1/6`$. The odd mask of width $`1/6`$ uses $`(z-x)/2`$ in the forward-minus-backward columns. For each phase the largest positive signed coefficient of $`v`$, or zero if larger, is allocated uniformly on that phase. These allocations use less than two fifths of the uniform exchange. Fill the remainder at phase zero and subtract the signed expansion. The verifier counts 166 positive weights, including one at distance zero. That column is null. The other 165 columns all act on the word. The verifier reconstructs the profile and evaluates the peak at every fine-grid lag.
 
 Apply (3) with these fixed weights. The complementary peak at 10 realizes equality at every scale, since the peak of $`a+v`$ is at $`-10`$ and the original word also maximizes there. Thus
 ```math
