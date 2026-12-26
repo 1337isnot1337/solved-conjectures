@@ -129,7 +129,7 @@ of $w^n$ in the first integral simplifies to
 ```
 
 The second formula then gives $F_E(w)$. Terms with $v^n$ are negligible
-here because $\lvert v\rvert/R\le1/3$ (write $t=\lvert v\rvert(1+\lvert v\rvert)$).
+here because $`\lvert v\rvert/R\le1/3`$. This follows from $`t=\lvert v\rvert(1+\lvert v\rvert)`$.
 All prefactors are bounded by a fixed power of $n$ on the stated range,
 since $\lvert w-u\rvert,\lvert w-v\rvert\ge r$ and $\lvert w\rvert\ge R/2$
 on the end intervals.
