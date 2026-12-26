@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
+
+A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/FORMALIZATION.md): the gap dichotomy for a Pisot spectrum plus a scaled copy. The corollary for square roots uses Feng’s theorem as an explicit hypothesis in one direction. The entry’s Lean status becomes partial, and the conjecture remains open.
+
 ## 26 December 2026 — Monochromatic clique covers of three-coloured complete graphs
 
 The paper gives the exact eventual maximum and all equality cases for monochromatic edge covers. The same five-part family appeared earlier in work on monochromatic triangles. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md).
