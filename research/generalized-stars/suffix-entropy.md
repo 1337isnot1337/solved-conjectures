@@ -127,7 +127,7 @@ cd lean
 lake env bash ../research/generalized-stars/verify_suffix.sh
 ```
 
-The script compiles fourteen modules, checks six explicit statements including the numerical example, audits all 46 public theorems and replays all fourteen modules with `leanchecker`. It covers the relation results here. The reduction to hypergraphs, the comparison with other estimates and the strict improvement family are written arguments.
+The script compiles 29 modules, checks eleven explicit statements including the numerical example, audits all 88 public theorems and replays the modules with `leanchecker`. These include the [finite hypergraph reduction and the direct bounds](direct.md). The comparison with other estimates and the strict improvement family are written arguments.
 
 ## Checks and scope
 

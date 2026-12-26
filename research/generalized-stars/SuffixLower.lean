@@ -73,4 +73,15 @@ theorem lower_from_code (d : ℕ → ℕ) (i : ℕ) (lo : 1 ≤ i) (hi : i < r) 
   · rw [tagged, card_map, card_product, card_univ, Fintype.card_fun,
       Fintype.card_fin, Fintype.card_fin]
 
+/-- Keep the bound on each coordinate of every realized i-fiber,
+without fixing the number Q of labels to a branching product. -/
+theorem tagged_relation (C : Finset (Fin r → B)) (code : Determines C i)
+    (e : B × Fin Q ↪ A) :
+    ∃ R : Finset (Fin r → A), R.card = C.card * Q ^ r ∧
+      ∀ S : Finset (Fin r), S.card = i → ∀ y : Fin r, ∀ x ∈ R,
+        ((fiber R S x).image (fun z => z y)).card ≤ Q := by
+  refine ⟨tagged C e, ?_, tagged_support C code e⟩
+  rw [tagged, card_map, card_product, card_univ, Fintype.card_fun,
+    Fintype.card_fin, Fintype.card_fin]
+
 end Stars

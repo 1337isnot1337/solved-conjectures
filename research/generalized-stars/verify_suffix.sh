@@ -7,7 +7,9 @@ here=$(cd "$(dirname "$0")" && pwd)
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular SuffixSupport SuffixBridge
-         SuffixPowers SuffixObstruction SuffixGrowth SuffixLower SuffixCode SuffixScale SuffixBounds)
+         SuffixPowers SuffixObstruction SuffixGrowth SuffixLower SuffixCode SuffixScale SuffixBounds
+         StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
+         StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -18,6 +20,7 @@ for module in "${modules[@]}"; do
 done
 lean -j1 -M2200 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
+import StarUpper
 open Finset
 
 -- This check spells out both numerical bounds and every support witness.
@@ -125,6 +128,65 @@ example : IsGreatest {m : ℕ | ∃ R : Finset (Fin 7 → Fin 98),
   rw [q] at th
   exact th
 
+-- Direct hypergraph statements, with uniformity and constants expanded.
+open Stars Finset
+
+example {A : Type*} [DecidableEq A] [Fintype A] (E : Finset (Finset A))
+    (r n : ℕ) (d : ℕ → ℕ) (a : ℕ) (tail : List ℕ)
+    (size : Fintype.card A ≤ n) (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (sorted : (a :: tail).Pairwise (· < ·))
+    (active : ∀ k, k ∈ a :: tail ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+    (small : (∏ k ∈ Ico a r, d k) ≤ n)
+    (uniform : ∀ e ∈ E, e.card = r) (free : ¬ ∃ U, Branch E d r ∅ U) :
+    let c := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let p := min (a + 1) (r - a)
+    E.card ≤ c * (n ^ (r - p) * (∏ k ∈ Ico a r, d k) ^ p) ∨
+    (∃ i ∈ a :: tail, E.card ≤ c * (n ^ i * (∏ k ∈ Ico i r, d k) ^ (r - i))) ∨
+    ∃ i j, List.IsInfix [i,j] (a :: tail) ∧
+      E.card ^ (j - i) * d i ^ (r - i - 1) ≤
+        (c * n ^ (r - 1) * (∏ k ∈ Ico i r, d k)) ^ (j - i) :=
+  direct_any E r n d a tail size pos sorted active small uniform free
+
+example (r n : ℕ) (d : ℕ → ℕ) (a : ℕ) (tail : List ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (sorted : (a :: tail).Pairwise (· < ·))
+    (active : ∀ k, k ∈ a :: tail ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+    (small : (∏ k ∈ Ico a r, d k) ≤ n) (late : r - a ≤ a + 1)
+    (growth : ∀ i j, List.IsInfix [i,j] (a :: tail) →
+      n ^ (j - i) ≤ d i * (∏ k ∈ Ico i r, d k) ^ (j - i)) :
+    let c := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let m := n^a * (∏ k ∈ Ico a r, d k)^(r-a)
+    (∀ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) → (¬ ∃ U, Branch E d r ∅ U) →
+      E.card ≤ c*m) ∧
+    (∃ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) ∧ (¬ ∃ U, Branch E d r ∅ U) ∧
+      m ≤ (2*r)^r * r.choose a * E.card) :=
+  direct_bounds r n d a tail room pos sorted active small late growth
+
+example {r i n : ℕ} (d : ℕ → ℕ) (lo : 1 ≤ i) (hi : i < r)
+    (split : 1 < blockProduct d i r) (pos : ∀ k ∈ Ico 1 r, 0 < d k) (room : r ≤ n) :
+    ∃ E : Finset (Finset (Fin n)), Uniform E r ∧ ¬ HasStar E r d ∧
+      n^i * (min n (∑ j ∈ Ico i r, blockProduct d i (j+1)))^(r-i) ≤
+        (2*r)^r * r.choose i * E.card :=
+  direct_lower d lo hi split pos room
+
+example {r i n p T : ℕ} (d : ℕ → ℕ) (lo : 1 ≤ i) (hi : i < r)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (hp : 0 < p) (fit : r * (p*T) ≤ n)
+    (small : (r-i)*T < ∑ j ∈ Ico i r, blockProduct d i (j+1)) :
+    ∃ E : Finset (Finset (Fin n)), Uniform E r ∧ ¬ HasStar E r d ∧
+      p ^ i * T ^ r ≤ r.choose i * E.card :=
+  packing_lower d lo hi pos hp fit small
+
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    (∀ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) → (¬ ∃ U, Branch E d r ∅ U) →
+      ∃ R : Finset (Fin r → Fin n), Obstructing R d ∧ E.card ≤ u * R.card) ∧
+    (∀ R : Finset (Fin r → Fin n), Obstructing R d →
+      ∃ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) ∧ (¬ ∃ U, Branch E d r ∅ U) ∧
+        R.card ≤ v * E.card) :=
+  finite_reduction r n d room pos split
+
 open Lean
 run_cmd do
   for name in [
@@ -143,7 +205,21 @@ run_cmd do
       ``Stars.lower_from_code, ``Stars.polynomial_code, ``Stars.suffix_scale,
       ``Stars.suffix_scale_small, ``Stars.suffix_scale_field, ``Stars.suffix_scale_prime,
       ``Stars.field_relation, ``Stars.suffix_lower_bound, ``Stars.relation_bounds,
-      ``Stars.relation_exact] do
+      ``Stars.relation_exact,
+      ``Stars.tagged_relation, ``Stars.Branch.card_levels, ``Stars.Branch.at_level,
+      ``Stars.Branch.support, ``Stars.greedy_code, ``Stars.continuation_lower,
+      ``Stars.packing_lower, ``Stars.direct_lower, ``Stars.fiber_subset_of_prefix,
+      ``Stars.prefix_density, ``Stars.embedding, ``Stars.host_from_embedding,
+      ``Stars.host_from_relation, ``Stars.class_host, ``Stars.Branch.no_single,
+      ``Stars.Routes.order_bound, ``Stars.layer_pack, ``Stars.level_remove_used,
+      ``Stars.Routes.at_pos, ``Stars.Routes.in_set, ``Stars.Routes.lift_bound,
+      ``Stars.Routes.order_large, ``Stars.nodeProduct_head, ``Stars.nodeProduct_eq,
+      ``Stars.Branch.routes, ``Stars.Routes.branch, ``Stars.Routes.path,
+      ``Stars.card_routeUnion, ``Stars.Routes.card, ``Stars.row_relation,
+      ``Stars.extend_prefix, ``Stars.partite_rows, ``Stars.level_thin_order,
+      ``Stars.level_pigeon, ``Stars.realize, ``Stars.extract_relation,
+      ``Stars.finite_reduction, ``Stars.shrink_alphabet, ``Stars.trim_tests,
+      ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do
       unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
