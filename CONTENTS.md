@@ -396,6 +396,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős’s aggregate power-sum question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) | For every sequence on the unit circle, the sum over $`1\le k\le n`$ of the maximum modulus of the $`k`$th power sum over the first $`n`$ prefixes exceeds $`n\log n/(2\pi)`$. A companion proof gives the exact weighted minimum for limit superiors. | Not formalized | [Prefix bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/PROOF.md) · [Sharp limsup theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/SHARP.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/REVIEW.md) |
 
+## Favourite sites of random walk on the line
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on distinct favourite sites](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) | For simple symmetric random walk on the line, the number of distinct sites that have ever led or tied for the most visits through time $`n`$ has order $`(\log n)^3`$ almost surely and in expectation. | Not formalized | [Upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/PROOF.md) · [Sharp order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/GROWTH.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |
