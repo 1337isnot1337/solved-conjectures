@@ -1,5 +1,7 @@
 # Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture
 
+**Lean status:** partial. Multiplying the derangement proportion by any positive power of the length gives a sequence tending to infinity. Converting this to a statement about the counts also uses the growth of the total number of separable permutations. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-285).
+
 **Disproved.** Refutes every proposed fixed power exponent by exact finite two-branch counting and saturation of the occupation loss.
 
 - [Complete proof](PROOF.md)

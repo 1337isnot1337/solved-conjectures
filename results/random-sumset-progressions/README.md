@@ -1,6 +1,8 @@
 # The longest arithmetic progression in a random sumset
 
-**Proposed solution to the all-density question of Alon and Pham.** No independent review or external refereeing. The shared Lean package does not cover this result. [Issue 1416](https://github.com/1337isnot1337/solved-conjectures/issues/1416) · [Sources and related work](SOURCES.md) · [Checks](AUDIT.md)
+**Lean status:** partial. For each fixed progression length at least four in a prime cyclic group, the threshold law holds uniformly in the inclusion probability. The typical longest length in the growing regime remains outside this proof. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-133).
+
+**Proposed solution to the all-density question of Alon and Pham.** No independent review or external refereeing. [Issue 1416](https://github.com/1337isnot1337/solved-conjectures/issues/1416) · [Sources and related work](SOURCES.md) · [Checks](AUDIT.md)
 
 At the end of [*Random Cayley graphs and random sumsets*, §5, p. 17](https://arxiv.org/pdf/2509.02561v1#page=17), Alon and Pham ask for the typical length of the longest progression in $A+A$ at **every** inclusion probability, preferably to relative error tending to zero. They use the group of prime order. A deterministic relative estimate cannot hold for all probabilities, since at some thresholds even two different **positive** lengths have nonvanishing probability. We give the threshold laws there and the relative asymptotic throughout the range of growing lengths.
 

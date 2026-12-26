@@ -337,6 +337,10 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Blitvić–Kammoun–Steingrímsson packing cutoff question": "blitvic-kammoun-steingrimsson-packing-cutoff",
+    "Erdős–Granville–Pomerance–Spiro conjecture": "erdos-granville-pomerance-spiro",
+    "Erdős’s four-cycle threshold conjecture": "erdos-85-four-cycle-threshold",
+    "Erdős’s triangle-free bipartization problem for ordered crowns": "erdos-23-vega",
     "Blázsik–Lemons one-intersection conjecture": "blazsik-lemons-one-intersection",
     "Erdős’s bounded blocking-set problem": "erdos-bounded-blocking-set",
     "Komjáth’s property B problem": "komjath-property-b",

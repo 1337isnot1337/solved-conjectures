@@ -1,6 +1,8 @@
 # Malek's conjecture
 
-**Lean status:** partial. The scalar bounds in the slice argument and the strict comparison from the two estimates are checked. Their matrix hypotheses and the full equality classification are not in the shared package. [Lean source](../../lean/Conjectures/MalekSlice.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#malekslice)
+**Lean status:** partial. The negative-transform inequality holds in every degree. For degrees from two up to but excluding the order, equality characterizes the uniform matrix. The remaining equality cases, including the permanent endpoint, are outside these declarations. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-217).
+
+**Shared Lean package.** The scalar bounds in the slice argument and the strict comparison from the two estimates are checked. Their matrix hypotheses and the full equality classification are not in the shared package. [Lean source](../../lean/Conjectures/MalekSlice.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#malekslice)
 
 For every nonnegative doubly stochastic matrix $`A`$ of order $`n\ge2`$ and every subpermanent degree $`0\le k\le n`$,
 

@@ -1,12 +1,14 @@
 # Mobile general position complexity
 
+**Lean status:** partial. The threshold, prescribed-start and labelled coverage problems are PSPACE-complete on diameter-two graphs with a strict majority of universal vertices. Membership for unrestricted graphs and the combined labelled prescribed-start theorem remain outside those statements. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-230). [Earlier scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mobile-general-position-complexity/FORMALIZATION.md).
+
 **Solved.** The mobile general position threshold problem is PSPACE-complete even on diameter-two graphs with a majority of universal vertices. Checking a supplied initial configuration, and the variant where every robot must visit every vertex, are PSPACE-complete on the same family.
 
 The reduction converts proper four-colouring reachability to covering a clique-reconfiguration component. A bank of universal vertices forces the mobile configurations to be cliques and implements the necessary addition/removal moves.
 
 [Proof](PROOF.md) · [Literature and verification audit](AUDIT.md) · [Exact move checker](verify.py) · [Exact formula on three-layer cones](CONE.md)
 
-**Lean status:** partial. [`MobileGPComplexity.lean`](../../lean/Conjectures/MobileGPComplexity.lean) proves that the reduction is correct in both directions for all four variants, and the structure of the host graph, using only the standard axioms. The complexity-class statements are not in the shared package. See the [formalization scope](FORMALIZATION.md).
+**Shared Lean package.** [`MobileGPComplexity.lean`](../../lean/Conjectures/MobileGPComplexity.lean) proves that the reduction is correct in both directions for all four variants, and the structure of the host graph, using only the standard axioms. The complexity-class statements are not in the shared package. See the [formalization scope](FORMALIZATION.md).
 
 ## External Lean proof of the mission goal
 

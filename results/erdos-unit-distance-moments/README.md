@@ -1,5 +1,7 @@
 # Counting planar unit distances by polynomial moments
 
+**Lean status:** partial. The dyadic upper limit gives the two-sided bound for each size at least two and the asymptotic ratio one. The exact finite formula and the continuous exponent require additional arguments. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#unit-distance-moments).
+
 **Partial result on [Erdős problem 1085](https://www.erdosproblems.com/1085).** Given $n$ distinct points in the plane, how many unordered pairs can be exactly one unit apart? Write $F(n)$ for the largest possible count. Rescaling the picture gives the same question for any prescribed positive distance.
 
 A narrow tolerance around distance one can be misleading. Put half the points in each of two tiny clusters one unit apart. Almost all the cross pairs pass the test, even though very few need be at exactly the right distance. The proofs below use a weight that vanishes as points collide.
@@ -39,8 +41,6 @@ For the integral, [two earlier neighbours suffice](BINARY.md) when their directi
 The growth of the integral exponent as a function of $n$ is still unknown. These results leave the classical gap between upper and lower growth bounds open. We make no claim that the formulas settle the intended estimation problem.
 
 OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py), [anchor checks](verify_anchors.py), [ternary overlap checks](verify_trees.py) and [binary overlap checks](verify_binary.py) on small examples.
-
-**Lean status:** none in the shared package.
 
 If you use these formulas, please cite OpenAI Codex and Cinna Davis, [the result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-unit-distance-moments) and [the project](https://itsdavis.com/).
 
