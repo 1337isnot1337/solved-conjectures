@@ -17,8 +17,8 @@ to the red density on the board. Sum these changes using the original colors. Re
 Suppose **no five consecutive signed shifts are contacts**, and no ordinary combination strictly lowers the real peak. By [the four-shift theorem, part 2](four-consecutive-shifts.md) we can orient the word to start with two reds and end with two blues. On **each** sign $`\epsilon`$ there exists a positive integer $`r`$, possibly different for the two signs, with
 ```math
 \begin{aligned}
- C(\epsilon(r+j))&=m &&(j=0,1,2,3),\\
- C(\epsilon(r-1))&=C(\epsilon(r+4))=m-1.
+ C(\epsilon(r+j))&=m &&(j=0,1,2,3),
+ \\ C(\epsilon(r-1))&=C(\epsilon(r+4))=m-1.
 \end{aligned}
 ```
 Define $`G_j=m-C(-\epsilon(r+j))`$ for $`j=0,1,2,3`$. The following additional conditions hold at those very runs. Vector inequalities are coordinatewise.
@@ -73,9 +73,9 @@ The correction to the first convolved color at the left end, numbered from zero 
 ```math
  P_i(x,y)=
  \begin{cases}
- -\sum_{j=-i}^4 s_j x_{i+j}, & -4\le i\lt0,\\
- \sum_{j=i+1}^6 (s_j x_i+u_j(y_{j-1-i}-x_i)), & 0\le i\le5,\\
- 0,&\text{otherwise}.
+ -\sum_{j=-i}^4 s_j x_{i+j}, & -4\le i\lt0,
+ \\ \sum_{j=i+1}^6 (s_j x_i+u_j(y_{j-1-i}-x_i)), & 0\le i\le5,
+ \\ 0,&\text{otherwise}.
  \end{cases}
 ```
 This removes the exterior values, restores missing neighbors and adds the long exchange. The correction to the second color at the right end, read inwards, is $`P(1-y,1-x)`$. See the [end formula](four-consecutive-shifts.md#the-contribution-from-the-board-ends).
