@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the angle distribution results
+
+A new Lean module proves the [limiting orders for small and nearly straight angles](results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the singular radii results
 
 A new Lean module proves the [results on the Erdős–Rényi singular radii question](results/erdos-renyi-singular-radii/FORMALIZATION.md).

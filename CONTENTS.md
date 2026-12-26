@@ -501,7 +501,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | For planar sets with no three collinear, the least limiting fractions of angles greater than $`\pi-\varepsilon`$ and less than $`\varepsilon`$ have orders $`4^{-\pi/\varepsilon}`$ and $`\varepsilon`$, respectively. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/REVIEW.md) |
+| [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | For planar sets with no three collinear, the least limiting fractions of angles greater than $`\pi-\varepsilon`$ and less than $`\varepsilon`$ have orders $`4^{-\pi/\varepsilon}`$ and $`\varepsilon`$, respectively. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/REVIEW.md) · [Lean scope](results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md) |
 
 ## Suppression of polynomial peaks by nearby roots
 

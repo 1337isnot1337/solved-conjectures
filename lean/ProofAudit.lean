@@ -18098,7 +18098,14 @@ run_cmd do
     `ErdosRenyiSingularRadii.hadamard_gap_all_singular,
     `ErdosRenyiSingularRadii.singularSet_of_nonneg,
     `ErdosRenyiSingularRadii.isClosed_singular,
-    `ErdosRenyiSingularRadii.exists_singular]
+    `ErdosRenyiSingularRadii.exists_singular,
+    `ConwayCroftAngles.two_orders,
+    `ConwayCroftAngles.explicit_bounds,
+    `ConwayCroftAngles.two_sided,
+    `ConwayCroftAngles.log_F_limit,
+    `ConwayCroftAngles.G_constants,
+    `ConwayCroftAngles.theorem6_points,
+    `ConwayCroftAngles.theorem6_limit]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
