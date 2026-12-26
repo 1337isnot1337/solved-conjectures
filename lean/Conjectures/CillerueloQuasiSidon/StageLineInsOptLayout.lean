@@ -244,4 +244,3 @@ lemma TwoLineOptLayout.hdec_ins {p P M Q L c c' q Rd k R : ℕ} {d : ℕ → ℤ
     exact ⟨rfl, rfl⟩
 
 end CillerueloQuasiSidon
-

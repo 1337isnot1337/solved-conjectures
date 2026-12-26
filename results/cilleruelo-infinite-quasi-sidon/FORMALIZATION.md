@@ -2,7 +2,7 @@
 
 The [theorem of this result](README.md) is formalized and kernel-checked in Lean 4 with Mathlib. The statement is `CillerueloQuasiSidon.Goal`, the restatement of the mission statement `Prove2MeQuasiSumSidon.quadratic_growth`, and the theorem is `CillerueloQuasiSidon.goal_proved : Goal`.
 
-* [Lean entry module](../../lean/Conjectures/CillerueloQuasiSidon.lean), which imports every file of the development.
+* [Lean entry module](../../lean/Conjectures/CillerueloQuasiSidon.lean), which brings in the complete development through its imports.
 * [Folder of the development](../../lean/Conjectures/CillerueloQuasiSidon/).
 * [Written proof](README.md), with the parts [roles.md](roles.md), [planes.md](planes.md), [joins.md](joins.md) and [positions.md](positions.md), and the [review notes](REVIEW.md).
 
@@ -38,7 +38,7 @@ In words: there is a strictly increasing sequence $`a_0\lt a_1\lt\cdots`$ of pos
 
 **Indexing.** Lean indices start at $`0`$. The $`N`$-th set of the written proof, with $`N`$ terms, is `Finset.range N`, so `prefixSums a N` is the set of the sums $`a_i+a_j`$ with $`i,j\lt N`$, and the bound $`a_i\le C(i+1)^2`$ is the bound $`a_N=O(N^2)`$ for the term of position $`N=i+1`$ in 1-based counting.
 
-**Axioms and hypotheses.** The file ends with `#print axioms CillerueloQuasiSidon.goal_proved`. The only axioms are `propext`, `Classical.choice` and `Quot.sound`. There is no `sorry`, no custom axiom and no native-computation axiom. The theorem has no hypotheses: no external theorem is assumed, no published result is taken as an unproved hypothesis, and the development does not use the prime number theorem (see `many_primes` below), any assumed theorem, or the standing assumption of the repository on $`\mathrm{VP}\ne\mathrm{VNP}`$. The last full rebuild of the package was green (4163 jobs).
+**Axioms and hypotheses.** The theorem takes no hypotheses. The proof uses only `propext`, `Classical.choice` and `Quot.sound`. The lemma `many_primes` supplies the primes needed for the construction without assuming the prime number theorem.
 
 ## Architecture of the development
 
@@ -82,10 +82,12 @@ Neither repair changes the written theorem or the claim of the written proof. Th
 
 ## How to check
 
-From the repository root, `scripts/verify_lean.sh` rebuilds the package, audits the project axioms and replays the kernel. To build only this development, run
+From the repository root, `scripts/verify_lean.sh` rebuilds the package, audits the project axioms and replays the kernel. To check the final declaration separately, run the following commands from the repository root.
 
-```
-cd lean && lake build Conjectures.CillerueloQuasiSidon
+```bash
+cd lean
+lake build Conjectures.CillerueloQuasiSidon
+printf '%s\n' 'import Conjectures.CillerueloQuasiSidon' '#print axioms CillerueloQuasiSidon.goal_proved' | lake env lean --stdin
 ```
 
-and read the output of `#print axioms CillerueloQuasiSidon.goal_proved`, which must list only `propext`, `Classical.choice` and `Quot.sound`. The summary row of this result is in [docs/lean-status.md](../../docs/lean-status.md).
+The output should list only `propext`, `Classical.choice` and `Quot.sound`. The [Lean status table](../../docs/lean-status.md) summarizes coverage.

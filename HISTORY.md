@@ -6,7 +6,7 @@ OpenAI Codex and Cinna Davis prove that every sufficiently large uniformity $n$ 
 
 ## 26 December 2026 — Lean proof of Cilleruelo’s infinite quasi-sum-Sidon question
 
-New Lean modules prove the [full theorem](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md): a strictly increasing sequence of positive integers of quadratic growth whose prefix sumsets have density one half. The entry’s Lean status becomes complete. The modules use only the standard axioms.
+[@FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2924) contributed the [Lean proof](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md) with Claude Code. One strictly increasing sequence of positive integers has quadratic growth and prefix sumsets of size $`(1/2+o(1))N^2`$. The proof formalizes the construction by OpenAI Codex and Cinna Davis.
 
 ## 25 December 2026 — Strong edge coloring in degree five
 

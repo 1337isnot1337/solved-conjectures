@@ -4,6 +4,8 @@
 
 **Lean status:** complete. [`CillerueloQuasiSidon.lean`](../../lean/Conjectures/CillerueloQuasiSidon.lean) and the modules in its folder prove `goal_proved`, using only the standard axioms.
 
+OpenAI Codex and Cinna Davis gave the construction. [@FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2924) contributed the Lean formalization with Claude Code. The commit credits Claude Sonnet 5.5.
+
 **Theorem.** There is a strictly increasing sequence of positive integers $`a_1,a_2,\ldots`$ such that, writing $`A_N=\{a_1,\ldots,a_N\}`$,
 ```math
  a_N=O(N^2),\qquad |A_N+A_N|=(1/2+o(1))N^2 .

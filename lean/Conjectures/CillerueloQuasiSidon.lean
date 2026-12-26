@@ -173,7 +173,7 @@ import Conjectures.CillerueloQuasiSidon.StageCycleFam
 import Conjectures.CillerueloQuasiSidon.StageCycleData
 
 /-!
-# Cilleruelo's infinite quasi-sum-Sidon question: partial formalization
+# Cilleruelo's infinite quasi-sum-Sidon question
 
 The goal (`CillerueloQuasiSidon.Goal`, the restated mission
 `Prove2MeQuasiSumSidon.quadratic_growth`) asks for a strictly increasing sequence of positive
@@ -188,8 +188,7 @@ This module proves the goal: `goal_proved` (in `StageCycleData`) is `CycleData.g
 * the two top layers of the assembly: the goal for the increasing enumeration of any
   `LevelFamily` (`goal_of_levels`, in `Levels`), and a `LevelFamily` from any `StageFamily`, the
   stage structure of the README with marks `4 y + (s mod 2)` and retained pairs from one stage
-  or two consecutive stages (`goal_of_stages`, in `Stages`). What remains is to construct a
-  `StageFamily`;
+  or two consecutive stages (`goal_of_stages`, in `Stages`).
 * the finite coding lemma of roles.md (`roles_coding_lemma`, in `RolesFinal`), assembled from
   the field identities, orbit counts and rank step (`RolesAlgebra`, `RolesOrbits`, `RolesRank`),
   the binary codes (`RolesBinary`), the plane components (`RolesPlane`), the tags
@@ -331,19 +330,16 @@ This module proves the goal: `goal_proved` (in `StageCycleData`) is `CycleData.g
   with a further line of the old plane below the secondary position (`crs_inj_two_label`, in
   `StageTwoLines`, for given stages of the layouts `TwoLineLayout` and `TwoLabelLayout`).
 
-**Proved partial result** (`approx_goal`, in `Approx`): for every `δ > 0` there is a strictly
+**Fixed-error estimate** (`approx_goal`, in `Approx`): for every `δ > 0` there is a strictly
 increasing sequence of positive integers with `a_i ≤ C (i+1)²` and `|A_N+A_N| ≥ (1/2 - δ) N²` for
 all large `N`; the sequence and `C` depend on `δ`. It comes from the chain of `exists_generation`
 with fixed large parameters. It is not the goal, where one sequence has density tending to `1/2`.
 
-What remains is to construct a `StageSeq`. The chain of `exists_generation` is not one: `wide` needs
-widths tending to infinity and `small` needs `frac = 1 / n + 2 ε` tending to zero. Missing are the
-consolidation as concrete stages, stages with options, the joining of the line, change of
-plane, two-label and consolidation steps into one generation, and the schedule. The four stages of
-`exists_plane_generation` and the three stages of `exists_two_label_boundaries` are not connected to each other
-or to the chains above. The boundary from an ordinary
-stage into the older stage of the insertion of a line of labels is proved in
-`exists_insertion_line_chain`.
+For one sequence with the limiting density, the widths must tend to infinity and
+`frac = 1 / n + 2 ε` must tend to zero. The fixed parameters of `approx_goal` do not
+give these limits. The construction in `StageCycleData` supplies `cycleData`,
+starting from `exists_start` and using `GenCur.exists_free` and `GenCur.valid_next`.
+The resulting theorem `goal_proved` applies `CycleData.goal` to these data.
 -/
 
 open Filter Topology Finset

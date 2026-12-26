@@ -595,4 +595,3 @@ theorem exists_plane_generation_opt (W W' : ℕ) (hW3 : 3 ≤ W) (hW3' : 3 ≤ W
       μ μ' ν ν' hc hc' hsum
 
 end CillerueloQuasiSidon
-
