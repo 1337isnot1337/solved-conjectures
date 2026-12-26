@@ -116,8 +116,7 @@ For an offset of magnitude $`r`$ put $`s=1+\lfloor r/2\rfloor`$. The coefficient
 ```math
  \begin{cases}
  H_s,&r=2s-1,
- \\
- \alpha N_s-(2s-2)H_s,&r=2s-2 .
+ \\ \alpha N_s-(2s-2)H_s,&r=2s-2 .
  \end{cases}
  \tag{10}
 ```
