@@ -15,8 +15,8 @@ Measure depth from either end starting at zero. Use integers
 On a balanced word of length at least $`2p`$ specify the following first $`p`$ entries in each row, read inwards.
 ```math
  \begin{array}{c|c}
- A\text{ (red from the left)} & 1^q0^H\\
- B\text{ (blue from the right)} & 1^h0^r1^b0^{q-r}
+ A\text{ (red from the left)} & 1^q0^H
+ \\ B\text{ (blue from the right)} & 1^h0^r1^b0^{q-r}
  \end{array}
  \tag{2}
 ```
@@ -75,9 +75,9 @@ In particular $`j-s,L-j-s\ge P+R-1`$. With $`\Delta_s`$ the centered second diff
 ```math
  U_s(i)=
  \begin{cases}
- -c(i+s)&-s\le i\lt0,\\
- c(i)&0\le i\lt s,\\
- 0&\text{otherwise}.
+ -c(i+s)&-s\le i\lt0,
+ \\ c(i)&0\le i\lt s,
+ \\ 0&\text{otherwise}.
  \end{cases}
 ```
 The slope is
@@ -125,8 +125,7 @@ Use the simultaneous long change
 ```math
  \begin{aligned}
  T&=-\sum_{v=0}^{p-1}\lambda_v V_{L-(v+1)Q},
- \\
- \lambda&=\epsilon(\delta_{k-1}-\delta_{k+h+r-1}+\delta_{q-1}-\delta_{p-1})+y z .
+ \\ \lambda&=\epsilon(\delta_{k-1}-\delta_{k+h+r-1}+\delta_{q-1}-\delta_{p-1})+y z .
  \end{aligned}
  \tag{11}
 ```
