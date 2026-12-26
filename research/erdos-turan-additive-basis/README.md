@@ -1,5 +1,7 @@
 # Erdős–Turán additive basis conjecture
 
+The [sumset results](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/SUMSETS.md) rule out an eventual cap of nine ordered representations for bases close to certain fixed unions of sumsets. They also give first-moment bounds at twelve and sixteen for other sumset classes. The unrestricted question remains open. See the [source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/SUMSETS-REVIEW.md).
+
 The [quantitative mixed representation theorem](SINGLE-SET.md) gives a fixed set with ordered self cap four and a lower bound for mixed counts against every order-two basis. Its Lean proof also covers a growing range of affine copies.
 
 The [finite matching theorem](TARGET-MATCHING.md) permits a full-target decoder after enlarging each of two finite bases within boundedly many translates. It gives bijections of operands and of targets, with a compatible representation for every target. The construction does not bound sums between stages.

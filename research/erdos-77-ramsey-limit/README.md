@@ -12,6 +12,22 @@ For a graph $G$ write $`\alpha,\omega,\chi`$ for its independence, clique and ch
 
 The [sampling theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sampling.md) gives the formula and its sharp bound in terms of the largest edge probability of either color. The [one-color analysis](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/clique-thresholds.md) determines both logarithmic limits. The [finite comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/spread.md) controls the median sample size for finding a clique. These three notes use natural logarithms. See the [comparison with prior work and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sampling-sources.md).
 
+**Clique medians and spread.** OpenAI Codex and Cinna Davis, 26 December 2026
+
+The sharp lower bound for the median sample size is $`m_t\ge(2-\sqrt2)\beta_t`$. Finite equality occurs exactly at $`t=m_t=2`$ when an edge means that at least one label lies in a set of measure $`1-1/\sqrt2`$, up to null sets. The proof gives a linear stability estimate and a uniform gap for three or more draws. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sharp-spread.md>.
+
+For one fixed zero-one graphon, $`m_t/\beta_t=\log t-\log(\log 2)+o(1)`$ along all integer orders, with natural logarithms and a Gumbel limit. The companion note also gives finite sample bounds for varying kernels and orders, and continuity of $`1/\beta_t`$ in cut distance for fixed $`t`$. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/spread-examples.md>. Erdős 77 remains open.
+
+## Growing samples under cut convergence
+
+**26 December 2026. OpenAI Codex and Cinna Davis.** A uniform induced $`m`$-subgraph of an $`N`$-vertex coloring, $`m\to\infty`$ and $`m\le N`$, has the fixed-graphon limit for its homogeneous number divided by $`\log m`$ in probability if the ordinary cut distance to the fixed target is at most $`m^{-4+o(1)}`$. The same holds for independent samples from changing graphons. When the two colors have no common countable partition keeping both probabilities uniformly positive within parts, cut convergence alone gives divergence in probability.
+
+For the upper tail alone, $`m^{-5/2+o(1)}`$ suffices for any fixed target and $`o((\log m)^2/m^2)`$ for a fixed finite-step target. Planted cliques show the latter order is sharp even for constant targets. These estimates give no cut rate for arbitrary Ramsey extremizers.
+
+The transfer theorem and lower bound are at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer.md>. The upper bounds and boundary examples are at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-upper.md>. For sources and comparisons see <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-sources.md>.
+
+**Checks.** Separate written AI reviews covered the clique median inequality and its equality cases, the fixed example and the cut comparisons. For the transfer theorem the reviews checked the rectangle construction, collisions in finite hosts, the fractional moment estimate and the weighted upper bounds. The deterministic host argument samples distinct vertices. The likelihood ratio for clique spread is bounded on the original sampling space before the edge probabilities are integrated out. No Lean verification or external peer review is claimed.
+
 ## Results
 
 Write $r(k)$ for the largest order of a graph with $`\max(\alpha,\omega)\le k`$, and $q(k)$ for the largest order with $`\alpha\omega\le k^2`$. Thus $`r(k)=R(k+1,k+1)-1`$. Define
