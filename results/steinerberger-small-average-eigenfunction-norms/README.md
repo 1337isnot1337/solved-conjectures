@@ -1,5 +1,7 @@
 # Steinerberger’s small-average eigenfunction norm question
 
+**Lean status:** partial. On the two- and three-spheres Lean proves the sharp cumulative bounds for real spherical harmonic bases. These refute the proposed near-linear lower bound. The optimal bounds for individual modes remain outside these proofs. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-179).
+
 **Answered.** Refutes the proposed near-linear lower bound and constructs real spherical bases with optimal aggregate and per-mode L¹ sizes.
 
 - [Complete proof](PROOF.md)

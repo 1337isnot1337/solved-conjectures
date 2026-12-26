@@ -1,6 +1,6 @@
 # López Pouso–Segura's conjectures
 
-**Lean status:** partial
+**Lean status:** partial. The direct proofs establish the sign, strict monotonicity and limits for E and K. The proof of K derives the estimates for C internally. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-254).
 
 Proofs of Conjectures 2, 5, and 8 in Óscar López Pouso and Javier Segura, *Uniform relations between the Gauss–Legendre nodes and weights*, Journal of Inequalities and Applications (2025), article 40. [Published source](https://doi.org/10.1186/s13660-025-03283-w) · [Issue 177](https://github.com/1337isnot1337/solved-conjectures/issues/177).
 

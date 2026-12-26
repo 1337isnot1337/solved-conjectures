@@ -1,12 +1,14 @@
 # Builder–Blocker general position complexity conjecture
 
+**Lean status:** partial. Both starting orders are PSPACE-complete on graphs of diameter two. The Lean languages impose the diameter condition, so membership for arbitrary graphs is still a written argument. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-231).
+
 **Proved.** The decision problems for both starting orders in the Builder–Blocker general position game are PSPACE-complete, even on graphs of diameter two.
 
 This resolves both parts of [Klavžar, Tian and Tuite, Conjecture 11](https://doi.org/10.22049/cco.2024.29122.1854). In the Builder-start game, a large universal clique forces the maximizing player's opening; in the Blocker-start game, a large set of leaves forces the minimizing player's opening. Once the universal vertex is played, the remaining choices simulate the optimization version of Node Kayles.
 
 [Proof](PROOF.md) · [Audit and priority search](AUDIT.md) · [Exact minimax checker](verify.py) · [Tracking issue #916](https://github.com/1337isnot1337/solved-conjectures/issues/916)
 
-**Verification:** Complete written proof and an exact minimax regression. The shared Lean package does not cover this result. There is no external referee report.
+**Verification:** Complete written proof and an exact minimax regression. There is no external referee report.
 
 ## External Lean proof of the mission goal
 

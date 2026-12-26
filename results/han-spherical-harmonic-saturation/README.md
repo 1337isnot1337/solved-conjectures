@@ -1,5 +1,7 @@
 # Han’s simultaneous spherical-harmonic saturation question
 
+**Lean status:** complete. One real orthonormal basis per degree realizes both sharp growth regimes simultaneously for every basis member and every exponent above two, including infinity, in each sphere dimension at least two. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-180).
+
 **Answered.** Constructs one real orthonormal basis per degree attaining both sharp Lᵖ growth regimes for every basis vector simultaneously.
 
 - [Complete proof](PROOF.md)

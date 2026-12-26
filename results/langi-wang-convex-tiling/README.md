@@ -1,6 +1,6 @@
 # Lángi–Wang’s disk-average question for convex tilings
 
-**Lean status:** partial. The lower mean number of geometric sides is at most six. The upper-limit example, the distinction at junctions and the isoperimetric consequence remain outside the submission. [Prove2Me](https://prove2.me/submissions/91e3ff0a-c00d-40aa-a783-1a3234042ec0).
+**Lean status:** partial. The lower mean number of geometric sides is at most six and the upper mean can be infinite. The additional junction-counting and isoperimetric assertions remain outside these proofs. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-141).
 
 Count the sides of every tile lying wholly inside a disk, and take their mean. Suppose that every tile contains a disk of some fixed positive radius and that the ratio of circumradius to inradius has a common upper bound. As the observation disk grows, **the lower limit of the mean is at most six, while the upper limit can be infinite**. Both conclusions hold for geometric sides and for edges split at genuine junctions. This answers all parts of Lángi and Wang’s published Question 5.1. [Original question](https://doi.org/10.1093/imrn/rnaf372) · [Proof](PROOF.md)
 

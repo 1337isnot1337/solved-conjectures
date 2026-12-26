@@ -1,8 +1,10 @@
 # Merlini–Sala–Sala conjecture
 
+**Lean status:** complete. The absolute tiny Li term divided by the fourth root of the index is unbounded arbitrarily far along the sequence. This refutes the logarithmic and all-epsilon bounds. The separate linear stability question remains open. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-226).
+
 Unconditional refutation of the logarithmic and all-ε subpower growth conjecture for the tiny Li term: limsup |λtiny(n)|/n^(1/4)=∞. The authors’ weaker linear stability conjecture is not resolved.
 
-**Review.** The proof passed internal review. The shared Lean package does not cover this result, and there is no claim of exclusive priority.
+**Review.** The proof passed internal review. There is no claim of exclusive priority.
 
 - [Full proof and original independent reviews](PROOF.md)
 - [Publication audit and provenance](AUDIT.md)
