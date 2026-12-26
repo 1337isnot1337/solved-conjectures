@@ -102,6 +102,7 @@ The formal statement in [GPJoins.lean](GPJoins.lean) uses a finite vertex type a
 - [GPJoins.lean](GPJoins.lean) constructs a Hamilton path by induction, choosing a largest available part different from the preceding one. This replaces the odd-even ordering above.
 - [GPGeodesics.lean](GPGeodesics.lean) checks the equivalence with shortest paths without repeated vertices, the orientation convention and the use of induced transitive subgraphs.
 - [GPShortJoins.lean](GPShortJoins.lean) and [GPLongJoins.lean](GPLongJoins.lean) bound the size of an independent part when two is attained. [GPValueTwo.lean](GPValueTwo.lean) proves the exceptional case and its converse (`Two.large_join_two`), then the full-spectrum classification (`Two.multipartite_full`).
+- [GPTraceable.lean](GPTraceable.lean) proves the [gap bound for an arbitrary path](TRACEABLE.md) and both endpoints for a spanning path. It combines a change at a selected vertex with reversal of one arc.
 
 Run the [verification script](verify_interval.sh) from the repository root with the pinned Lean dependencies built.
 
@@ -110,7 +111,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-The eight modules compiled with warnings treated as errors on Lean 4.35.0. The script checked six conclusions, audited 80 declarations for axioms and replayed all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+The nine modules compiled with warnings treated as errors on Lean 4.35.0. The script checked eight conclusions, audited 87 declarations for axioms and replayed all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 

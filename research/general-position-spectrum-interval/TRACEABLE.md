@@ -42,6 +42,10 @@ For a spanning path on at least two vertices, orienting that path forward and ev
 
 On the path $`0,1,2,3,4`$ add the edge $`1,3`$. The two leaves force the Hamilton order up to reversal, and reversal is an automorphism. Orient the prefix on $`k`$ vertices as a geodesic with every boundary edge outward and take the maximum score over orientations of the remaining vertices. For $`k=5,4,3,2,1`$ these maxima are $`2,2,4,4,5`$. At $`k=3`$, reversing the single remaining edge changes the score between three and four.
 
+## Lean proof
+
+[GPTraceable.lean](GPTraceable.lean) proves the path statement (`Track.path_no_consecutive`) and the spanning case with both endpoints (`Track.traceable_no_consecutive`). The [combined verification script](INTERVAL.md#lean-verification) checks both signatures, audits the axioms and replays the proofs. The example above is checked separately.
+
 ## Finite checks
 
 Run `python3 -I -B check_path_moves.py` from this directory. The [checker](check_path_moves.py) reproduces the example and tests the moves on 42,754 initial orientations through order six and 248 further cases with a five-cycle. Of these, 7,843 reach the source change and 4,621 reach the reversal. All 29,548 tested choices of retained vertices stayed in general position. This is a finite check of the written proof.

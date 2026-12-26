@@ -9,10 +9,11 @@ cd "$work"
 export LEAN_PATH="$work:${LEAN_PATH:-}"
 export LEAN_NUM_THREADS=1
 
-modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo)
+modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
+import GPTraceable
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -40,6 +41,21 @@ example (size : 2 ≤ X.card) (path : HasPath U univ) (k : ℕ) :
     (∃ D, Orients U D ∧ score D = k) ↔ 2 ≤ k ∧ k ≤ X.card + cap U (univ \ X) :=
   traceable_spectrum U X ⟨sym,adj⟩ loopless size path k
 
+omit adj in
+example (P : Finset V) (path : HasPath U P) (t : ℕ)
+    (lo : cap U (univ \ P) < t) (hi : t + 1 ≤ cap U univ) :
+    ∃ H, Orients U H ∧ (score H = t ∨ score H = t + 1) :=
+  Track.path_no_consecutive U sym loopless P path t lo hi
+
+omit adj in
+example (path : HasPath U univ) (size : 2 ≤ Fintype.card V) :
+    (∀ D, Orients U D → 2 ≤ score D ∧ score D ≤ cap U univ) ∧
+    (∃ D, Orients U D ∧ score D = 2) ∧
+    (∃ D, Orients U D ∧ score D = cap U univ) ∧
+    ∀ t : ℕ, 2 ≤ t → t + 1 ≤ cap U univ →
+      ∃ D, Orients U D ∧ (score D = t ∨ score D = t + 1) :=
+  Track.traceable_no_consecutive U sym loopless path size
+
 omit loopless in
 example (pos : 1 ≤ (univ \ X).card) (big : (univ \ X).card + 1 < X.card) :
     (∃ D, Orients U D ∧ score D = 2) ↔
@@ -64,11 +80,11 @@ for module in "${modules[@]}"; do
         GPShortJoins|GPLongJoins|GPValueTwo) prefix=GPInterval.Two ;;
         *) prefix=GPInterval ;;
     esac
-    awk -v ns="$prefix" '/^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
+    awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 80
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 87
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 80
-echo 'Checked six conclusions and 80 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 87
+echo 'Checked eight conclusions and 87 axiom reports.'
 leanchecker -v "${modules[@]}"
