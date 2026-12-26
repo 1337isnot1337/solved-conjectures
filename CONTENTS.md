@@ -570,7 +570,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | For $`n>2m(m+1)`$ the smallest connected graphs that always leave $`K_n`$ after $`m`$ closed-neighbourhood deletions have $`(m+1)(n+m)`$ vertices. Only $`K_{m+1}\square K_{n+m}`$ attains the minimum up to isomorphism. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/REVIEW.md) |
+| [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | For $`n>2m(m+1)`$ the smallest connected graphs that always leave $`K_n`$ after $`m`$ closed-neighbourhood deletions have $`(m+1)(n+m)`$ vertices. Only $`K_{m+1}\square K_{n+m}`$ attains the minimum up to isomorphism. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/REVIEW.md) · [Lean scope](results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md) |
 
 ## Uniqueness for saturated sets of sums
 

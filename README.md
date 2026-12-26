@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 249 verified · 🟡🟢 63 partial · ⬜ 94 none
+**Lean proofs of the 406 ranked results:** ✅ 250 verified · 🟡🟢 63 partial · ⬜ 93 none
 
 ## Results
 
@@ -138,7 +138,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **143.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **321.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
 | **144.** [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | ⬜ | **322.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
 | **145.** [Erdős–Tuza’s rainbow disjoint-triangles problem](results/erdos-tuza-rainbow-triangles/) | ⬜ | **323.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
-| **146.** [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | ⬜ | **324.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ✅ |
+| **146.** [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | ✅ | **324.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ✅ |
 | **147.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ✅ | **325.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
 | **148.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **326.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
 | **149.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 | **327.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ✅ |

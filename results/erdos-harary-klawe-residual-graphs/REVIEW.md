@@ -83,4 +83,4 @@ Equation (3) gives constant degrees into a small row. For (4) the third row need
 
 The source review covered the original paper, its citation records, related residual graph papers in English and Chinese, and work on independent-set extensions and hypergraph codegrees. The full texts of the two Mediterranean Journal of Mathematics papers were unavailable to us. The descriptions above use their bibliographic records, available abstracts and the indicated later theorem statements. The citation indexes were incomplete. We found no general proof in the material checked and cannot rule out an unpublished or unindexed proof of the 2012 announcement.
 
-OpenAI Codex checked the mathematical arguments and the earlier literature internally. There has been no external refereeing or formal proof verification.
+OpenAI Codex checked the mathematical arguments and the earlier literature internally. A later [Lean formalization](FORMALIZATION.md) checks the theorem and the cutoff bounds. There has been no external refereeing.

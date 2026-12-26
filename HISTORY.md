@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the connected residual graph theorem
+
+A new Lean module proves the [minimum order, uniqueness and cutoff bounds for connected residual graphs](results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md).
+
 ## 26 December 2026 — The sharp finite coloring number at the successor of aleph omega
 
 Erdős and Hajnal’s upper bound is attained at the successor of aleph omega. The construction uses the stationary families of Magidor and Shelah, with earlier transversal work of Shelah and finite graph constructions of Erdős and Hajnal. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md).
