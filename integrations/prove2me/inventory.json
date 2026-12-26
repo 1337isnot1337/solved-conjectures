@@ -1040,6 +1040,20 @@
       ]
     },
     {
+      "id": "chung-erdos-graham-ulam-decompositions",
+      "title": "Exact maxima for common edge decompositions of graphs",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1984-08.pdf#page=8",
+      "scope": "For every sufficiently large n the pair maximum U₂(n) is ⌊(2n−1)/3⌋ and U(n) is ⌊(3n−1−√(n−1))/4⌋. For every fixed k ≥ 3 and all sufficiently large n depending on k the maximum Uₖ(n) is also ⌊(3n−1−√(n−1))/4⌋.",
+      "difficulty": "advanced",
+      "mission": "chung-erdos-graham-ulam-decompositions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/REVIEW.md",
+      "catalogue": [
+        "chung-erdos-graham-ulam-decompositions"
+      ]
+    },
+    {
       "id": "cilleruelo-infinite-quasi-sidon",
       "title": "A quadratic-growth quasi-sum-Sidon sequence",
       "status": "written_unformalized",
@@ -1868,6 +1882,20 @@
       ]
     },
     {
+      "id": "erdos-continuum-lemniscate-area",
+      "title": "Area of polynomial lemniscates with zeros in a continuum",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2",
+      "scope": "There are positive absolute constants a and b such that for every 0 < c < 1 and every positive degree, every tuple of roots in any continuum of transfinite diameter 1−c gives area at least a c². The real segment [−2(1−c),2(1−c)] has that transfinite diameter and admits some positive degree and tuple of roots with area at most b c².",
+      "difficulty": "advanced",
+      "mission": "erdos-continuum-lemniscate-area",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/REVIEW.md",
+      "catalogue": [
+        "erdos-continuum-lemniscate-area"
+      ]
+    },
+    {
       "id": "erdos-contracted-zeros",
       "title": "A rapidly decaying weight whose contracted zeros violate the arcsine law",
       "status": "written_unformalized",
@@ -2638,6 +2666,20 @@
       ]
     },
     {
+      "id": "erdos-rogers-star-number",
+      "title": "Periodic tilings below the conjectured Erdős–Rogers star number",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1",
+      "scope": "For every n ≥ 6 there is such a tiling with star number at most 124 · 2^(n−6) − 1. Also, if r ≥ 1 and 0 ≤ t < 8 are integers, there is such a tiling in dimension 8r+t with star number at most an integer k satisfying 12(k+1) ≤ 169 · 2^t · 204^r.",
+      "difficulty": "advanced",
+      "mission": "erdos-rogers-star-number",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/REVIEW.md",
+      "catalogue": [
+        "erdos-rogers-star-number"
+      ]
+    },
+    {
       "id": "erdos-saks-sos-induced-tree-excess",
       "title": "Maximum induced trees at the Erdős–Saks–Sós transition",
       "status": "written_unformalized",
@@ -2649,6 +2691,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/122904aee320b443177bf2413f0c91b1a9ad70b4/research/erdos-saks-sos-induced-trees/REVIEW.md",
       "catalogue": [
         "erdos-saks-sos-induced-trees"
+      ]
+    },
+    {
+      "id": "erdos-spherical-cap-discrepancy",
+      "title": "Sharp cap discrepancy for near-minimizers of the spherical distance product",
+      "status": "written_unformalized",
+      "source": "https://www.numdam.org/item/CM_1964__16__52_0.pdf#page=6",
+      "scope": "For every B > 0 some C > 0 works for every n ≥ 1 and every b in [0,B]. Aₙ exists and is positive. Put L = (3bn²/2)^(1/3). Every admissible tuple and every cap have absolute excess at most L + C√n. Some admissible tuple and cap have signed excess at least L − C√n, with distinct entries required whenever b > 0.",
+      "difficulty": "advanced",
+      "mission": "erdos-spherical-cap-discrepancy",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/606c3ff8be7e28685f47232c821fdea23c879220/research/erdos-spherical-cap-discrepancy/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/606c3ff8be7e28685f47232c821fdea23c879220/research/erdos-spherical-cap-discrepancy/REVIEW.md",
+      "catalogue": [
+        "erdos-spherical-cap-discrepancy"
       ]
     },
     {

@@ -340,6 +340,10 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős–Rogers on the star number of coverings": "erdos-rogers-star-number",
+    "Erdős on lemniscate area and transfinite diameter": "erdos-continuum-lemniscate-area",
+    "Chung–Erdős–Graham on common graph decompositions": "chung-erdos-graham-ulam-decompositions",
+    "Erdős on cap discrepancy under a distance product bound": "erdos-spherical-cap-discrepancy",
     "Erdős–Nathanson on squarefree partitions": "erdos-nathanson-squarefree-partitions",
     "Erdős on sampling at the vertices of a regular polygon": "erdos-polynomial-sampling",
     "Erdős–Ney on one-sided random intervals": "erdos-ney-random-intervals",
