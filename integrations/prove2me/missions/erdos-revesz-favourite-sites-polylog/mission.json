@@ -1,0 +1,43 @@
+{
+  "name": "The Erdős–Révész bound for distinct favourite sites",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosReveszFavourites.eventual_polylog_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosReveszFavourites",
+      "title": "The historical count of distinct favourite sites of a simple symmetric walk",
+      "file": "Definitions/Def_Prove2MeErdosReveszFavourites.lean",
+      "natural_language_statement": "Start a walk at 0 on the integers, taking independent steps of +1 or −1 with equal probability. For each time k count visits at times 0 through k, including both endpoints. The favourite sites at k are all sites tied for the largest visit count. Let Dₙ count the distinct sites that have been favourites at some time from 0 through n. Count each such site only once.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks (1987), p. 60, conjecture immediately before Question 3, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The Erdős–Révész bound for distinct favourite sites, https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/PROOF.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks (1987), p. 60, conjecture immediately before Question 3, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2)",
+      "tags": [
+        "random-walk",
+        "favourite-sites",
+        "local-time"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "46fef63e1ebb2ae6f10193f032b2b29cf65e3464dd503f388ba2958e02fcbc6d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosReveszFavourites.eventual_polylog_bound",
+      "title": "The Erdős–Révész bound for distinct favourite sites",
+      "file": "missions/erdos-revesz-favourite-sites-polylog/goal.lean",
+      "natural_language_statement": "There exists a real exponent p > 0 such that, with probability one, there is an integer N ≥ 3 for which every integer n ≥ N satisfies Dₙ < (log n)ᵖ.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks (1987), p. 60, conjecture immediately before Question 3, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The Erdős–Révész bound for distinct favourite sites, https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/PROOF.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks (1987), p. 60, conjecture immediately before Question 3, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2)",
+      "tags": [
+        "random-walk",
+        "favourite-sites",
+        "local-time"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b67ef8d84acb7df089d98773d4dcb4e9550fc37826e3fd0bfe25ff528db01b32"
+    }
+  ]
+}

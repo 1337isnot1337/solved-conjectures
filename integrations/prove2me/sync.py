@@ -56,6 +56,20 @@ def platform_markdown(content):
     return re.sub(r"\$`([^`\n]+)`\$", r"$\1$", content)
 
 
+def goal_names(mission):
+    """Return the reviewed goals in proposal order, excluding supporting theorems."""
+    additional = mission.get("additional_goals", [])
+    if not isinstance(additional, list) or (additional and mission["mission_type"] != "ResearchPaper"):
+        raise ValueError("Only research papers can list additional goals")
+    names = [mission["goal"], *additional]
+    if len(names) > 5:
+        raise ValueError("A mission can have at most five goals")
+    if any(not isinstance(name, str) or mission["items"].get(name, {}).get("kind") != "theorem"
+           for name in names) or len(set(names)) != len(names):
+        raise ValueError("Mission goals must name distinct theorem items")
+    return names
+
+
 def load_mission(manifest):
     spec = json.loads(read(manifest))
     spec["slug"] = manifest.parent.name
@@ -90,9 +104,8 @@ def load_mission(manifest):
         else:
             raise ValueError(f"{name}: unknown item kind {kind}")
         items[name] = item
-    if items[spec["goal"]]["kind"] != "theorem":
-        raise ValueError(f"{spec['name']}: the goal must be a theorem")
     spec["items"] = items
+    goal_names(spec)
     return spec
 
 
@@ -117,12 +130,13 @@ def check_queue(missions, inventory):
                 previous = definitions.setdefault(item_name, item["definition"])
                 if previous != item["definition"]:
                     raise ValueError(f"Conflicting definition bundle {item_name}")
-        goal = mission["items"][mission["goal"]]
-        statement = goal["formal_statement"].removeprefix("theorem " + goal["theorem_name"])
-        signature = digest([goal["preamble"], statement])
-        previous_goal = goals.setdefault(signature, mission["slug"])
-        if previous_goal != mission["slug"]:
-            raise ValueError(f"Identical goal payloads in {previous_goal} and {mission['slug']}")
+        for goal_name in goal_names(mission):
+            goal = mission["items"][goal_name]
+            statement = goal["formal_statement"].removeprefix("theorem " + goal["theorem_name"])
+            signature = digest([goal["preamble"], statement])
+            if signature in goals:
+                raise ValueError(f"Identical goal payloads in {goals[signature]} and {mission['slug']}")
+            goals[signature] = mission["slug"]
     if inventory["schema_version"] != 1:
         raise ValueError("Unsupported inventory schema")
     ids = set()
@@ -364,9 +378,10 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
                     or live[0]["mission_type"] != mission["mission_type"]):
                 raise ValueError(f"Could not identify the approved public mission for {name}")
             goals = live[0]["goals"]
-            expected = mission["items"][mission["goal"]]
-            if (len(goals) != 1 or goals[0]["theorem_name"] != mission["goal"] or goals[0]["deprecated_at"]
-                    or goals[0]["formal_statement"].strip() != expected["formal_statement"].strip()):
+            expected = goal_names(mission)
+            if (len(goals) != len(expected) or {g["theorem_name"] for g in goals} != set(expected)
+                    or any(g["deprecated_at"] or g["formal_statement"].strip()
+                           != mission["items"][g["theorem_name"]]["formal_statement"].strip() for g in goals)):
                 raise ValueError(f"The public mission goal differs from the reviewed statement for {name}")
             client.request(collection_path, "POST", {"mission_id": mission_id})
             members.add(mission_id)
@@ -375,6 +390,9 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
         print(f"{proposal['status']}: {name}", flush=True)
         return
 
+    names = goal_names(mission)
+    if proposal.get("campaign_id") and len(names) != 1:
+        raise ValueError(f"{name}: a campaign proposal must have exactly one goal")
     existing_items = draft_items(proposal)
     if existing_items.keys() - mission["items"].keys():
         raise ValueError(f"{name} has draft items outside the repository manifest. Reconcile them before syncing.")
@@ -389,7 +407,7 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
         if any(stored.get(key) != value for key, value in payload.items()):
             row = client.request(f"{path}/items", "POST", payload)
         ids[item_name] = row["id"]
-    updates = {"goal_item_ids": [ids[mission["goal"]]], "item_order": list(ids.values())}
+    updates = {"goal_item_ids": [ids[key] for key in names], "item_order": list(ids.values())}
     for key in ("description", "mission_type"):
         if proposal.get(key) != meta[key]:
             updates[key] = meta[key]
