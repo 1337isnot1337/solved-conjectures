@@ -1,0 +1,701 @@
+#!/usr/bin/env bash
+# From lean/ with the repository's pinned dependencies available, run
+# lake env bash ../research/generalized-stars/verify_suffix.sh
+set -euo pipefail
+
+here=$(cd "$(dirname "$0")" && pwd)
+work=$(mktemp -d)
+trap 'rm -rf -- "$work"' EXIT
+modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular SuffixSupport SuffixBridge
+         SuffixPowers SuffixObstruction SuffixGrowth SuffixLower SuffixCode SuffixScale SuffixBounds
+         StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
+         StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
+         StarBlocks StarMaxima StarLocal StarWalk StarSteiner StarStability
+         StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple
+         StarConvex StarPointwise StarNeighborhood StarRounding StarResidual StarResidue
+         StarPuncture StarDeletion StarStrict StarRigid StarRigidLink StarVariable
+         StarOneSmall StarSingle StarComplete StarLeftover StarRoundedEquality StarRoundedHost
+         StarRigidity StarFortyEight StarHostRank StarHostRankSharp StarHostRankWidth
+         StarRoundedCliques StarRankPuncture StarFortyEightRank
+         StarTwentyThree StarSixtyFour StarRoundedExamples StarVertexBlocks StarVertexCliques
+         StarExceptionalPairs StarGoodBlocks StarShadowTransfer)
+cd "$work"
+export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
+export LEAN_NUM_THREADS=1
+lean --version | grep -F 'version 4.35.0,'
+for module in "${modules[@]}"; do
+    cp "$here/$module.lean" .
+    lean -j1 -M2200 -DwarningAsError=true -o "$module.olean" "$module.lean"
+done
+lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+import SuffixBounds
+import StarUpper
+import StarMaxima
+import StarRigidity
+import StarFortyEight
+import StarRoundedExamples
+import StarVertexCliques
+import StarFortyEightRank
+import StarHostRankSharp
+import StarHostRankWidth
+import StarGoodBlocks
+import StarShadowTransfer
+import StarCliqueDefect
+import StarTriple
+import StarCliquePacking
+import StarCycle
+open Finset
+
+-- This check spells out both numerical bounds and every support witness.
+-- No separate assumptions on entropy or on a set selection lemma are used.
+example {V A : Type*} [DecidableEq V] [DecidableEq A] [Fintype V] [Fintype A]
+    (R : Finset (V → A)) (ne : R.Nonempty) (n : ℕ) (size : Fintype.card A ≤ n)
+    (q : ℕ × ℕ) (tail : List (ℕ × ℕ)) (hm : q.1 ≤ Fintype.card V)
+    (large : let p := min (Fintype.card V - q.1 + 1) q.1
+             ((Fintype.card V : ℝ) - p) * Real.log n + p * Real.log q.2 < Real.log R.card)
+    (steps : (q :: tail).IsChain fun (a b : ℕ × ℕ) =>
+      0 < b.1 ∧ b.1 < a.1 ∧ 0 < b.2 ∧ b.2 ≤ a.2 ∧ a.2 ≤ n ∧
+        max (((Fintype.card V : ℝ) - a.1) * Real.log n + a.1 * Real.log a.2)
+          (((Fintype.card V : ℝ) - 1) * Real.log n + Real.log a.2 -
+            ((a.1 : ℝ) - 1) * (Real.log a.2 - Real.log b.2) / ((a.1 - b.1 : ℕ) : ℝ)) < Real.log R.card) :
+    ∃ l : List V, l.Nodup ∧ l.toFinset = univ ∧ ∀ v ∈ q :: tail,
+      (l.drop (Fintype.card V - v.1)).length = v.1 ∧
+      ∀ i ∈ l.drop (Fintype.card V - v.1), ∃ x ∈ R,
+        v.2 < ((R.filter (fun y =>
+          ∀ j ∈ (l.take (Fintype.card V - v.1)).toFinset, x j = y j)).image (fun y => y i)).card := by
+  have expand (P : Finset V) (x : V → A) :
+      Stars.fiber R P x = R.filter (fun y => ∀ j ∈ P, x j = y j) := by
+    ext y
+    rw [Stars.mem_fiber, mem_filter]
+    rfl
+  simpa only [expand] using Stars.relation_order R ne n size q tail hm large steps
+
+-- Restate the obstruction in reduction.md using one-based positions.
+section
+variable (r n : ℕ) (d : ℕ → ℕ)
+
+def obstructs (R : Finset (Fin r → Fin n)) : Prop :=
+  ∀ l : List (Fin r), l.Nodup → l.toFinset = univ →
+    ∃ i j : ℕ, 1 ≤ i ∧ i < j ∧ j ≤ r ∧ 1 < d i ∧
+    ∃ y, l[j-1]? = some y ∧ ∀ x ∈ R,
+      ((R.filter fun z => ∀ w ∈ (l.take i).toFinset, x w = z w).image
+        fun z => z y).card ≤ ∏ k ∈ Ico i j, d k
+
+example (R : Finset (Fin r → Fin n)) :
+    Stars.Obstructing R d ↔ obstructs r n d R := by
+  have expand (P : Finset (Fin r)) (x : Fin r → Fin n) :
+      Stars.fiber R P x = R.filter (fun y => ∀ j ∈ P, x j = y j) := by
+    ext y
+    rw [Stars.mem_fiber, mem_filter]
+    rfl
+  simp only [Stars.Obstructing, obstructs, Fintype.card_fin, expand, Stars.blockProduct]
+
+variable (a : ℕ) (tail : List ℕ)
+  (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+  (sorted : (a :: tail).Pairwise (· < ·))
+  (active : ∀ k, k ∈ a :: tail ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+include pos sorted active
+
+example (R : Finset (Fin r → Fin n)) (small : (∏ k ∈ Ico a r, d k) ≤ n)
+    (obs : Stars.Obstructing R d) :
+    let p := min (a + 1) (r - a)
+    R.card ≤ n ^ (r - p) * (∏ k ∈ Ico a r, d k) ^ p ∨
+    (∃ i ∈ a :: tail, R.card ≤ n ^ i * (∏ k ∈ Ico i r, d k) ^ (r - i)) ∨
+    ∃ i j, List.IsInfix [i,j] (a :: tail) ∧
+      R.card ^ (j - i) * d i ^ (r - i - 1) ≤ (n ^ (r - 1) * ∏ k ∈ Ico i r, d k) ^ (j - i) :=
+  Stars.obstruction_bound R r n d a tail (Fintype.card_fin r) (Fintype.card_fin n).le
+    pos sorted active small obs
+
+variable (late : r - a ≤ a + 1)
+  (growth : ∀ i j, List.IsInfix [i,j] (a :: tail) →
+    n ^ (j - i) ≤ d i * (∏ k ∈ Ico i r, d k) ^ (j - i))
+include late growth
+
+example (small : (∏ k ∈ Ico a r, d k) ≤ n) :
+    (∃ R : Finset (Fin r → Fin n), Stars.Obstructing R d ∧
+      n ^ a * (∏ k ∈ Ico a r, d k) ^ (r - a) ≤ (2 * r) ^ a * R.card) ∧
+    (∀ S : Finset (Fin r → Fin n), Stars.Obstructing S d →
+      S.card ≤ n ^ a * (∏ k ∈ Ico a r, d k) ^ (r - a)) :=
+  Stars.relation_bounds r n d a tail pos sorted active late growth small
+
+example (B : Type*) [Field B] [Fintype B] (enough : r ≤ Fintype.card B)
+    (eq : n = Fintype.card B * ∏ k ∈ Ico a r, d k) :
+    IsGreatest {m : ℕ | ∃ R : Finset (Fin r → Fin n), Stars.Obstructing R d ∧ R.card = m}
+      (n ^ a * (∏ k ∈ Ico a r, d k) ^ (r - a)) :=
+  Stars.relation_exact r n d a tail pos sorted active late growth B enough eq
+end
+
+
+-- A nontrivial exact example with two consecutive splits.
+def degrees (i : ℕ) : ℕ := if i = 3 then 7 else if i = 4 then 2 else 1
+
+example : IsGreatest {m : ℕ | ∃ R : Finset (Fin 7 → Fin 98),
+    Stars.Obstructing R degrees ∧ R.card = m} 36156831872 := by
+  have q : Stars.blockProduct degrees 3 7 = 14 := by decide +kernel
+  have pos (k : ℕ) (_ : k ∈ Ico 1 7) : 0 < degrees k := by
+    unfold degrees
+    split_ifs <;> decide
+  have active (k : ℕ) : k ∈ [3,4] ↔ 1 ≤ k ∧ k < 7 ∧ 1 < degrees k := by
+    simp only [List.mem_cons, List.not_mem_nil, or_false, degrees]
+    split_ifs <;> omega
+  have gap (i j : ℕ) (adj : List.IsInfix [i,j] [3,4]) :
+      98 ^ (j - i) ≤ degrees i * Stars.blockProduct degrees i 7 ^ (j - i) := by
+    have eq := adj.sublist.eq_of_length rfl
+    simp only [List.cons.injEq, and_true] at eq
+    obtain ⟨rfl, rfl⟩ := eq
+    rw [q]
+    decide
+  let _ : Fact (Nat.Prime 7) := ⟨by decide⟩
+  have th := Stars.relation_exact 7 98 degrees 3 [4] pos (by decide) active (by decide)
+    gap (ZMod 7) (by rw [ZMod.card]) (by rw [ZMod.card, q])
+  rw [q] at th
+  exact th
+
+-- Direct hypergraph statements, with uniformity and constants expanded.
+open Stars Finset
+
+example {A : Type*} [DecidableEq A] [Fintype A] (E : Finset (Finset A))
+    (r n : ℕ) (d : ℕ → ℕ) (a : ℕ) (tail : List ℕ)
+    (size : Fintype.card A ≤ n) (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (sorted : (a :: tail).Pairwise (· < ·))
+    (active : ∀ k, k ∈ a :: tail ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+    (small : (∏ k ∈ Ico a r, d k) ≤ n)
+    (uniform : ∀ e ∈ E, e.card = r) (free : ¬ ∃ U, Branch E d r ∅ U) :
+    let c := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let p := min (a + 1) (r - a)
+    E.card ≤ c * (n ^ (r - p) * (∏ k ∈ Ico a r, d k) ^ p) ∨
+    (∃ i ∈ a :: tail, E.card ≤ c * (n ^ i * (∏ k ∈ Ico i r, d k) ^ (r - i))) ∨
+    ∃ i j, List.IsInfix [i,j] (a :: tail) ∧
+      E.card ^ (j - i) * d i ^ (r - i - 1) ≤
+        (c * n ^ (r - 1) * (∏ k ∈ Ico i r, d k)) ^ (j - i) :=
+  direct_any E r n d a tail size pos sorted active small uniform free
+
+example (r n : ℕ) (d : ℕ → ℕ) (a : ℕ) (tail : List ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (sorted : (a :: tail).Pairwise (· < ·))
+    (active : ∀ k, k ∈ a :: tail ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+    (small : (∏ k ∈ Ico a r, d k) ≤ n) (late : r - a ≤ a + 1)
+    (growth : ∀ i j, List.IsInfix [i,j] (a :: tail) →
+      n ^ (j - i) ≤ d i * (∏ k ∈ Ico i r, d k) ^ (j - i)) :
+    let c := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let m := n^a * (∏ k ∈ Ico a r, d k)^(r-a)
+    (∀ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) → (¬ ∃ U, Branch E d r ∅ U) →
+      E.card ≤ c*m) ∧
+    (∃ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) ∧ (¬ ∃ U, Branch E d r ∅ U) ∧
+      m ≤ (2*r)^r * r.choose a * E.card) :=
+  direct_bounds r n d a tail room pos sorted active small late growth
+
+example {r i n : ℕ} (d : ℕ → ℕ) (lo : 1 ≤ i) (hi : i < r)
+    (split : 1 < blockProduct d i r) (pos : ∀ k ∈ Ico 1 r, 0 < d k) (room : r ≤ n) :
+    ∃ E : Finset (Finset (Fin n)), Uniform E r ∧ ¬ HasStar E r d ∧
+      n^i * (min n (∑ j ∈ Ico i r, blockProduct d i (j+1)))^(r-i) ≤
+        (2*r)^r * r.choose i * E.card :=
+  direct_lower d lo hi split pos room
+
+example {r i n p T : ℕ} (d : ℕ → ℕ) (lo : 1 ≤ i) (hi : i < r)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (hp : 0 < p) (fit : r * (p*T) ≤ n)
+    (small : (r-i)*T < ∑ j ∈ Ico i r, blockProduct d i (j+1)) :
+    ∃ E : Finset (Finset (Fin n)), Uniform E r ∧ ¬ HasStar E r d ∧
+      p ^ i * T ^ r ≤ r.choose i * E.card :=
+  packing_lower d lo hi pos hp fit small
+
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    (∀ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) → (¬ ∃ U, Branch E d r ∅ U) →
+      ∃ R : Finset (Fin r → Fin n), Obstructing R d ∧ E.card ≤ u * R.card) ∧
+    (∀ R : Finset (Fin r → Fin n), Obstructing R d →
+      ∃ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) ∧ (¬ ∃ U, Branch E d r ∅ U) ∧
+        R.card ≤ v * E.card) :=
+  finite_reduction r n d room pos split
+
+-- Equation (2) on the finite maxima, with the factors expanded.
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    (starMaximum r n d ≤ u * relationMaximum r n d ∧
+      relationMaximum r n d ≤ v * starMaximum r n d) ∧
+    (n ≤ relationMaximum r n d ∧ 0 < starMaximum r n d) :=
+  ⟨maxima_reduction r n d room pos split, maxima_nonempty r n d room pos split⟩
+
+example {i k r n : ℕ} (K : Type*) [Field K] [Fintype K] (d : ℕ → ℕ)
+    (pos : ∀ j ∈ Ico 1 r, 0 < d j) (lo : 1 ≤ i) (hi : i < r) (rk : r ≤ k)
+    (enough : k ≤ Fintype.card K) (fit : k * Fintype.card K ≤ n)
+    (small : k-i < ∑ j ∈ Ico i r, blockProduct d i (j+1)) :
+    ((Fintype.card K)^i + (if i = 1 then 0 else k)) * k.choose r ≤ starMaximum r n d :=
+  polynomial_maximum_lower K d pos lo hi rk enough fit small
+
+-- Exact under the pair link condition, a lower bound for the star alone.
+example : linkMaximum 4 49 2 5 = 1960 ∧ 1960 ≤ starMaximum 4 49 (fun _ => 2) := by
+  let _ : Fact (Nat.Prime 7) := ⟨by decide⟩
+  have eq : linkMaximum 4 49 2 5 = 1960 :=
+    plane_maximum (q := 7) (r := 4) (ZMod 7) (ZMod.card 7) (by decide) (by decide)
+  exact ⟨eq, eq.ge.trans (linkMaximum_le (i := 2) (r := 4) (n := 49) (t := 5)
+    (fun _ => 2) (fun _ _ => by decide)
+    (by decide) (by decide) (by decide))⟩
+
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {r i t : ℕ} {E H : Finset (Finset A)}
+
+example (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    (Uniform E r ∧ ShortLinks E i t ∧
+      E.card * r.choose i = (Fintype.card A).choose i * t.choose (r-i)) ↔
+    ∃ B, IsSteiner B i (i+t) ∧ E = B.biUnion (powersetCard r) :=
+  steiner_iff gap fit
+
+example {n : ℕ} (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    linkMaximum r n i t * r.choose i = n.choose i * t.choose (r-i) ↔
+    ∃ B : Finset (Finset (Fin n)), IsSteiner B i (i+t) :=
+  linkMaximum_eq_iff_steiner gap fit
+
+example (cap : ShortLinks E i t) (u : Uniform E r)
+    (gap : i+2 ≤ r) (fit : r-i ≤ t) :
+    ∃ B : Finset (Finset A), Uniform B (i+t) ∧
+      (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      B.biUnion (powersetCard r) ⊆ E ∧
+      (powersetCard i univ \ B.biUnion (powersetCard i)).card ≤
+        (i+t).choose i * linkDeficit E r i t ∧
+      (E \ B.biUnion (powersetCard r)).card ≤
+        ((i+t).choose r - 1) * linkDeficit E r i t :=
+  ShortLinks.stability cap u gap fit
+
+example (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    (Uniform H (i+1) ∧ (∀ P : Finset A, P.card = i → linkDegree H P ≤ t) ∧
+      (cliques H i r).card * r.choose i = (Fintype.card A).choose i * t.choose (r-i)) ↔
+    ∃ B, IsSteiner B i (i+t) ∧ H = B.biUnion (powersetCard (i+1)) :=
+  clique_steiner_iff gap fit
+
+example (u : Uniform H (i+1))
+    (degree : ∀ P : Finset A, P.card = i → linkDegree H P ≤ t)
+    (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    let E := cliques H i r
+    let D := linkDeficit E r i t
+    ∃ B : Finset (Finset A), Uniform B (i+t) ∧
+      (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      B.biUnion (powersetCard r) ⊆ E ∧ B.biUnion (powersetCard (i+1)) ⊆ H ∧
+      (powersetCard i univ \ B.biUnion (powersetCard i)).card ≤ (i+t).choose i * D ∧
+      (E \ B.biUnion (powersetCard r)).card ≤ ((i+t).choose r - 1) * D ∧
+      (H \ B.biUnion (powersetCard (i+1))).card ≤ (i+t).choose (i+1) * D :=
+  clique_stability u degree gap fit
+
+example (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    (Uniform H (i+1) ∧ (∀ P : Finset A, P.card = i → linkDegree H P ≤ t) ∧
+      (cliques H i r).card * (i+t).choose (i+1) = H.card * (i+t).choose r) ↔
+    ∃ B : Finset (Finset A), Uniform B (i+t) ∧
+      (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      H = B.biUnion (powersetCard (i+1)) :=
+  clique_packing_iff gap fit
+
+example :
+    Uniform cycle4 2 ∧
+    (∀ P : Finset (Fin 4), P.card = 1 → linkDegree cycle4 P ≤ 2) ∧
+    (cliques cycle4 1 2).card * Nat.choose 2 1 =
+      (Fintype.card (Fin 4)).choose 1 * Nat.choose 2 (2-1) ∧
+    (cliques cycle4 1 2).card * Nat.choose 3 2 = cycle4.card * Nat.choose 3 2 ∧
+    (¬ ∃ B : Finset (Finset (Fin 4)), Uniform B 3 ∧
+      (↑B : Set (Finset (Fin 4))).PairwiseDisjoint (powersetCard 1) ∧
+      cycle4 = B.biUnion (powersetCard 2)) ∧
+    (¬ ∃ B, IsSteiner B 1 3 ∧ cycle4 = B.biUnion (powersetCard 2)) :=
+  cycle4_endpoint
+end
+
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {r i t : ℕ} {E H : Finset (Finset A)}
+
+example (u : Uniform H (i+1))
+    (degree : ∀ P : Finset A, P.card = i → linkDegree H P ≤ t)
+    (gap : i+2 ≤ r) (fit : r ≤ i+t) :
+    let E := cliques H i r
+    let B := cliques H i (i+t)
+    let D := H.card * (i+t).choose r - E.card * (i+t).choose (i+1)
+    let m := (H \ B.biUnion (powersetCard (i+1))).card
+    let e := (E \ B.biUnion (powersetCard r)).card
+    Uniform B (i+t) ∧ (↑B : Set (Finset A)).PairwiseDisjoint (powersetCard i) ∧
+      B.biUnion (powersetCard r) ⊆ E ∧ B.biUnion (powersetCard (i+1)) ⊆ H ∧
+      m * (i+t).choose r = D + e * (i+t).choose (i+1) ∧
+      m * (i+t).choose r ≤ D + ((i+t).choose r - 1) * (r.choose i * D) ∧
+      m ≤ r.choose i * D :=
+  clique_edge_stability u degree gap fit
+
+example :
+    (∃ B : Finset (Finset (Fin 13)), IsSteiner B 2 4 ∧
+      (B.biUnion (powersetCard 3)).card = 52) ∧
+    ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+      (∀ P : Finset (Fin 13), P.card = 2 → linkDegree H P = 2) ∧
+      H.card = 52 ∧ (cliques H 2 3).card = 52 ∧
+      ¬ ∃ B : Finset (Finset (Fin 13)), Uniform B 4 ∧ H = B.biUnion (powersetCard 3) :=
+  triple_endpoint
+end
+
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {r i t : ℕ} {E H : Finset (Finset A)}
+
+example (cap : ShortLinks E (i+1) t)
+    (u : Uniform E r) (gap : i+3 ≤ r) :
+    E.card * r.choose i ≤ (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i) :=
+  ShortLinks.rounded_bound cap u gap
+
+example {B : Finset (Finset A)} (design : IsSteiner B (i+1) (i+1+t)) (z : A)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) :
+    let E := puncture B z r
+    Uniform E r ∧ ShortLinks E (i+1) t ∧ (∀ e ∈ E, z ∉ e) ∧
+    E.card * r.choose i = (Fintype.card A - 1).choose i *
+      rounded (Fintype.card A - 1 - i) (t+1) (r-i) :=
+  IsSteiner.deleted design z gap fit
+
+example {B : Finset (Finset A)} (design : IsSteiner B (i+1) (i+1+t)) (z : A)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) :
+    let H := puncture B z (i+2)
+    Uniform H (i+2) ∧ (∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t) ∧
+    (∀ e ∈ H, z ∉ e) ∧ cliques H (i+1) r = puncture B z r :=
+  IsSteiner.deleted_cliques design z gap fit
+
+example (z : A) (gap : i+3 ≤ r) (fit : r ≤ i+t)
+    (rem : (Fintype.card A - 1 - i) % (t+1) = t) :
+    (Uniform E r ∧ ShortLinks E (i+1) t ∧ (∀ e ∈ E, z ∉ e) ∧
+      E.card * r.choose i = (Fintype.card A - 1).choose i *
+        rounded (Fintype.card A - 1 - i) (t+1) (r-i)) ↔
+    ∃ D, IsSteiner D (i+1) (i+1+t) ∧ E = puncture D z r :=
+  punctured_iff z gap fit rem
+
+example (z : A) (gap : i+3 ≤ r) (fit : r ≤ i+t)
+    (rem : (Fintype.card A - 1 - i) % (t+1) = t) :
+    (Uniform H (i+2) ∧ (∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t) ∧
+      (∀ e ∈ H, z ∉ e) ∧ (cliques H (i+1) r).card * r.choose i =
+        (Fintype.card A - 1).choose i * rounded (Fintype.card A - 1 - i) (t+1) (r-i)) ↔
+    ∃ D, IsSteiner D (i+1) (i+1+t) ∧ H = puncture D z (i+2) :=
+  punctured_cliques_iff z gap fit rem
+
+example :
+    IsGreatest {m : ℕ | ∃ E : Finset (Finset (Fin 49)), Uniform E 4 ∧ ShortLinks E 2 5 ∧
+      (∀ e ∈ E, 0 ∉ e) ∧ E.card = m} 1800 :=
+  forty_eight_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin 49)), Uniform H 3 ∧
+      (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 5) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 2 4).card = m} 1800 :=
+  forty_eight_cliques
+end
+
+-- Expand the two possible block sizes, the cover and the full-block count.
+section
+variable {A : Type*} [DecidableEq A] {V : Finset A}
+    {B E : Finset (Finset A)} {i t r : ℕ}
+
+example :
+    RoundedBlocks V B i t r ↔
+      (∀ X ∈ B, X ⊆ V) ∧
+      (∀ X ∈ B, X.card = i+1+t ∨ X.card = i +
+        (if (V.card-i)%(t+1) < r-i then 1 else (V.card-i)%(t+1))) ∧
+      (∀ P : Finset A, P ⊆ V → P.card = i+1 → ∃! X, X ∈ B ∧ P ⊆ X) ∧
+      (∀ P : Finset A, P ⊆ V → P.card = i →
+        (B.filter fun X => P ⊆ X ∧ X.card = i+1+t).card = (V.card-i)/(t+1)) :=
+  ⟨fun d => ⟨d.inside, d.shapes, d.cover, d.count⟩,
+    fun ⟨sub, shapes, cover, count⟩ => ⟨sub, shapes, cover, count⟩⟩
+
+example (gap : i+3 ≤ r) (fit : r ≤ i+1+t) :
+    (Uniform E r ∧ ShortLinks E (i+1) t ∧ (∀ e ∈ E, e ⊆ V) ∧
+      E.card * r.choose i = V.card.choose i *
+        (((V.card-i)/(t+1)) * (t+1).choose (r-i) + ((V.card-i)%(t+1)).choose (r-i))) ↔
+    ∃ B, RoundedBlocks V B i t r ∧ E = B.biUnion (powersetCard r) :=
+  rounded_iff gap fit
+
+example (d : RoundedBlocks V B i t r) (gap : i+3 ≤ r)
+    (large : r-i ≤ (V.card-i)%(t+1)) (P : Finset A) (pv : P ⊆ V) (hp : P.card = i) :
+    ∃! X, X ∈ B ∧ P ⊆ X ∧ X.card = i + ((V.card-i)%(t+1)) :=
+  d.unique_short gap large P pv hp
+end
+
+-- Check the support criterion with the numerical threshold expanded.
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {i j r s t D : ℕ}
+    {B H : Finset (Finset A)}
+
+example (space : i+t+1 ≤ Fintype.card A) (low : i+2 ≤ j+1) (high : j+1 ≤ r)
+    (fit : r ≤ i+t) (base : t.choose (j+1-i) ≤ D) :
+    D + (2*(r-i) - (t+1)).choose (j+1-i) < 2*(r-i).choose (j+1-i) ↔
+      ∀ H : Finset (Finset A), Uniform H (j+1) →
+        (∀ P : Finset A, P.card = i → linkDegree H P ≤ D) →
+        ShortLinks (cliques H j r) i t :=
+  hostRankRoom_iff space low high fit base
+
+example {m u c e : ℕ} (width : m+c = t) (lo : 2 ≤ u) (fit : u ≤ m)
+    (room : 1 + (c*c+2*c+e)*(u-1) < t) :
+    t.choose u + e + (2*m - (t+1)).choose u < 2*m.choose u :=
+  hostRankRoom_of_width width lo fit room
+
+example {m c e : ℕ} (width : m+c = t) (fit : 2 ≤ m) :
+    t.choose 2 + e + (2*m - (t+1)).choose 2 < 2*m.choose 2 ↔ (c+1)^2 + e < t :=
+  hostRankRoom_two_iff (e := e) width fit
+
+example (degree : ∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ D)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) (lo : i+2 ≤ j+1) (hi : j+1 ≤ r)
+    (room : HostRankRoom (r-(i+1)) (j+1-(i+1)) t D) :
+    (cliques H j r).card * r.choose i ≤
+      (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i) ∧
+    ((cliques H j r).card * r.choose i =
+        (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i) ↔
+      ∃ B, RoundedBlocks univ B i t r ∧ B.biUnion (powersetCard (j+1)) ⊆ H) :=
+  ⟨cliques_rounded_of_room degree lo hi gap fit room,
+    rounded_cliques_of_room_iff degree gap fit lo hi room⟩
+
+-- At the binomial cap every extra host edge is confined to the leave.
+example (gap : i+3 ≤ r) (fit : r ≤ i+1+t)
+    (lo : i+2 ≤ j+1) (hi : j+1 ≤ r)
+    (range : j = i+1 ∨ HostRankGap (r-(i+1)) (j+1-(i+1)) t)
+    (u : Uniform H (j+1)) :
+    ((∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t.choose (j+1-(i+1))) ∧
+      (cliques H j r).card * r.choose i =
+        (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i)) ↔
+      ∃ B, RoundedBlocks univ B i t r ∧ B.biUnion (powersetCard (j+1)) ⊆ H ∧
+        ∀ X ∈ H, X ∉ B.biUnion (powersetCard (j+1)) → powersetCard (i+1) X ⊆ B :=
+  rounded_cliques_iff gap fit lo hi range u
+
+example (d : RoundedBlocks univ B i t r)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) (lo : i+2 ≤ s) (hi : s ≤ r)
+    (u : Uniform H s) (inside : B.biUnion (powersetCard s) ⊆ H)
+    (degree : ∀ Q : Finset A, Q.card = i+1 → linkDegree H Q ≤ t.choose (s-(i+1)))
+    {F : Finset A} (hf : F ∈ H) (out : F ∉ B.biUnion (powersetCard s)) :
+    s-i ≤ (Fintype.card A-i)%(t+1) ∧ (Fintype.card A-i)%(t+1) < r-i :=
+  RoundedBlocks.extra_range d gap fit lo hi u inside degree hf out
+
+example (z : A) (low : i+1 < j+1) (high : j+1 ≤ r)
+    (gap : i+3 ≤ r) (fit : r ≤ i+t)
+    (rank : HostRankGap (r-(i+1)) (j+1-(i+1)) t)
+    (rem : (Fintype.card A - 1 - i) % (t+1) = t) :
+    (Uniform H (j+1) ∧
+      (∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t.choose (j+1-(i+1))) ∧
+      (∀ e ∈ H, z ∉ e) ∧ (cliques H j r).card * r.choose i =
+        (Fintype.card A - 1).choose i * rounded (Fintype.card A - 1 - i) (t+1) (r-i)) ↔
+    ∃ D, IsSteiner D (i+1) (i+1+t) ∧ H = puncture D z (j+1) :=
+  punctured_rank_cliques_iff z low high gap fit rank rem
+
+end
+
+-- Control the exceptional set and recover the blocks through a good point.
+section
+variable {A : Type*} [DecidableEq A] {V : Finset A} {E : Finset (Finset A)} {r t B : ℕ}
+    (cap : ShortLinks E 2 t) (u : Uniform E r) (sub : ∀ F ∈ E, F ⊆ V)
+include cap u sub
+
+example (gap : 4 ≤ r) (fit : r ≤ 2+t)
+    (loss : V.card * rounded (V.card-1) (t+1) (r-1) - E.card * r ≤ B) :
+    let L := ((V.card-1) % (t+1)) * t.choose (r-2) + (r-1) * B
+    let X := badPoints V E r t
+    X.card ≤ B ∧ (∀ x ∈ V, (deficientNeighbors V E t x).card ≤ L) ∧
+      (X ∪ X.biUnion (deficientNeighbors V E t)).card ≤ B * (1+L) :=
+  ⟨cap.bad_points_le u gap V sub loss,
+    fun _ hx => cap.deficient_neighbors_le u gap fit V sub loss hx,
+    cap.exceptional_points_le u gap fit V sub loss⟩
+
+example (gap : 4 ≤ r) (fit : r ≤ t+2) {v : A} (hv : v ∈ V) (good : v ∉ badPoints V E r t) :
+    ∃ C, RoundedBlocks (V \ {v}) C 0 t (r-1) ∧
+      linkFamily E {v} = C.biUnion (powersetCard (r-1)) ∧
+      ∀ X ∈ C, (∀ y ∈ X, linkBlock E {v,y} = insert v X) ∧
+        (X.card = t+1 → FullPairBlock E t (insert v X)) :=
+  cap.good_partition u gap fit V sub hv good
+
+example (gap : 4 ≤ r) (fit : r ≤ t+2) {v : A} (hv : v ∈ V) (good : v ∉ badPoints V E r t) :
+    let b := (V.card-1) % (t+1)
+    let W := deficientNeighbors V E t v
+    (∃ C : Finset (Finset A), C.card = (V.card-1)/(t+1) ∧
+      ∀ Y, Y ∈ C ↔ Y ⊆ V ∧ v ∈ Y ∧ FullPairBlock E t Y) ∧
+    W.card = b ∧ ∀ y ∈ W, linkBlock E {v,y} = if b < r-1 then {v,y} else insert v W :=
+  ⟨cap.good_full_blocks u gap fit V sub hv good, cap.good_deficient u gap fit V sub hv good⟩
+
+example {X : Finset A} (inside : X ⊆ V) (size : X.card = t+2)
+    (recover : ∀ P ⊆ X, P.card = 2 → linkBlock E P = X)
+    (maximal : ∀ G, E ⊆ G → Uniform G r → (∀ F ∈ G, F ⊆ V) → ShortLinks G 2 t → G ⊆ E) :
+    powersetCard r X ⊆ E :=
+  FullPairBlock.fill ⟨size, recover⟩ cap u sub inside maximal
+end
+
+-- The transfer to clique counts holds at every threshold on finite sets.
+section
+variable {i j t D r n : ℕ} (low : i < j+1) (high : j+1 ≤ r) (fit : r ≤ i+t)
+    (range : (j = i ∧ D = t) ∨ HostRankRoom (r-i) (j+1-i) t D)
+include low high fit range
+
+example (A : Type*) [DecidableEq A] [Fintype A] (budget : t.choose (j+1-i) ≤ D) (m : ℕ) :
+    (∃ H : Finset (Finset A), Uniform H (j+1) ∧
+      (∀ P : Finset A, P.card = i → linkDegree H P ≤ D) ∧ m ≤ (cliques H j r).card) ↔
+      ∃ E : Finset (Finset A), Uniform E r ∧ ShortLinks E i t ∧ m ≤ E.card :=
+  clique_threshold_iff low high fit budget range m
+
+example (budget : t.choose (j+1-i) ≤ D) :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H (j+1) ∧
+      (∀ P : Finset (Fin n), P.card = i → linkDegree H P ≤ D) ∧
+      (cliques H j r).card = m} (linkMaximum r n i t) :=
+  clique_linkMaximum_isGreatest low high fit budget range n
+
+example {H : Finset (Finset (Fin n))}
+    (degree : ∀ P : Finset (Fin n), P.card = i → linkDegree H P ≤ D) :
+    (cliques H j r).card = linkMaximum r n i t ↔
+      ∃ E : Finset (Finset (Fin n)), Uniform E r ∧ ShortLinks E i t ∧
+        E.card = linkMaximum r n i t ∧ E.biUnion (powersetCard (j+1)) ⊆ H :=
+  clique_linkMaximum_iff degree low high fit range
+end
+
+-- Concrete optima for small and large remainders.
+example :
+    IsGreatest {m : ℕ | ∃ E : Finset (Finset (ZMod 23)), Uniform E 4 ∧ ShortLinks E 2 3 ∧
+      E.card = m} 115 :=
+  twenty_three_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (ZMod 23)), Uniform H 3 ∧
+      (∀ P : Finset (ZMod 23), P.card = 2 → linkDegree H P ≤ 3) ∧ (cliques H 2 4).card = m} 115 :=
+  twenty_three_cliques
+
+example :
+    IsGreatest {m : ℕ | ∃ E : Finset (Finset (ZMod 8 × ZMod 8)), Uniform E 4 ∧ ShortLinks E 2 4 ∧
+      E.card = m} 1936 :=
+  sixty_four_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (ZMod 8 × ZMod 8)), Uniform H 3 ∧
+      (∀ P : Finset (ZMod 8 × ZMod 8), P.card = 2 → linkDegree H P ≤ 4) ∧
+      (cliques H 2 4).card = m} 1936 :=
+  sixty_four_cliques
+
+-- Six-cliques in 4-uniform hosts on the 48 nonzero points.
+example {H : Finset (Finset (Fin 49))} :
+    (Uniform H 4 ∧ (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 10) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 3 6).card = 344) ↔
+    ∃ D, IsSteiner D 2 7 ∧ H = puncture D 0 4 :=
+  forty_eight_rank_cliques_iff
+
+example {H : Finset (Finset (Fin 49))} :
+    (Uniform H 4 ∧ (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 10) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 3 6).card = 344) ↔
+    (Uniform H 4 ∧ ShortLinks H 2 5 ∧ (∀ e ∈ H, 0 ∉ e) ∧ H.card = 1800) :=
+  forty_eight_rank_cliques_iff_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin 49)), Uniform H 4 ∧
+      (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 10) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 3 6).card = m} 344 :=
+  forty_eight_rank_cliques
+
+-- Vertex degree bounds, with the extremal number expanded.
+example (A : Type*) [DecidableEq A] [Fintype A] {j r t D : ℕ}
+    (low : 1 ≤ j) (high : j+1 ≤ r)
+    (gap : 3 ≤ r) (fit : r ≤ t+1) (base : t.choose j ≤ D)
+    (range : (j = 1 ∧ D = t) ∨ HostRankRoom (r-1) j t D) :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset A), Uniform H (j+1) ∧
+      (∀ P : Finset A, P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H j r).card = m}
+      ((Fintype.card A / (t+1)) * (t+1).choose r + (Fintype.card A % (t+1)).choose r) :=
+  vertex_cliques_isGreatest A low high gap fit base range
+
+example (A : Type*) [DecidableEq A] [Fintype A] {D : ℕ} (lo : 28 ≤ D) (hi : D ≤ 31) :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset A), Uniform H 3 ∧
+      (∀ P : Finset A, P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H 2 8).card = m}
+      ((Fintype.card A / 9) * (9 : ℕ).choose 8 + (Fintype.card A % 9).choose 8) :=
+  triple_eight_isGreatest A lo hi
+
+open Lean
+run_cmd do
+  for name in [
+      ``Stars.suffix_loss, ``Stars.Polymatroid.bound, ``Stars.suffix_bound,
+      ``Stars.suffix_step, ``Stars.safe_union, ``Stars.peel,
+      ``Stars.safe_piece, ``Stars.frankl_katona, ``Stars.select_exact,
+      ``Stars.initial_suffix, ``Stars.suffix_chain, ``Stars.Agree.refl,
+      ``Stars.Agree.symm, ``Stars.Agree.trans, ``Stars.Agree.mono,
+      ``Stars.mem_fiber, ``Stars.fiber_eq, ``Stars.mass_eq,
+      ``Stars.mass_pos, ``Stars.entropy_empty, ``Stars.entropy_submod,
+      ``Stars.entropy_support, ``Stars.entropy_single_le, ``Stars.entropy_single,
+      ``Stars.entropy_mono, ``Stars.entropy_full, ``Stars.support_of_entropy,
+      ``Stars.entropy_polymatroid_le, ``Stars.entropy_polymatroid, ``Stars.relation_order,
+      ``Stars.blockProduct_pos, ``Stars.adjacent_product, ``Stars.volume_log_lt,
+      ``Stars.power_step, ``Stars.obstruction_bound, ``Stars.first_suffix_bound,
+      ``Stars.lower_from_code, ``Stars.polynomial_code, ``Stars.suffix_scale,
+      ``Stars.suffix_scale_small, ``Stars.suffix_scale_field, ``Stars.suffix_scale_prime,
+      ``Stars.field_relation, ``Stars.suffix_lower_bound, ``Stars.relation_bounds,
+      ``Stars.relation_exact,
+      ``Stars.tagged_relation, ``Stars.Branch.card_levels, ``Stars.Branch.at_level,
+      ``Stars.Branch.support, ``Stars.greedy_code, ``Stars.continuation_lower,
+      ``Stars.packing_lower, ``Stars.direct_lower, ``Stars.fiber_subset_of_prefix,
+      ``Stars.prefix_density, ``Stars.embedding, ``Stars.host_from_embedding,
+      ``Stars.host_from_relation, ``Stars.class_host, ``Stars.Branch.no_single,
+      ``Stars.Routes.order_bound, ``Stars.layer_pack, ``Stars.level_remove_used,
+      ``Stars.Routes.at_pos, ``Stars.Routes.in_set, ``Stars.Routes.lift_bound,
+      ``Stars.Routes.order_large, ``Stars.nodeProduct_head, ``Stars.nodeProduct_eq,
+      ``Stars.Branch.routes, ``Stars.Routes.branch, ``Stars.Routes.path,
+      ``Stars.card_routeUnion, ``Stars.Routes.card, ``Stars.row_relation,
+      ``Stars.extend_prefix, ``Stars.partite_rows, ``Stars.level_thin_order,
+      ``Stars.level_pigeon, ``Stars.realize, ``Stars.extract_relation,
+      ``Stars.finite_reduction, ``Stars.shrink_alphabet, ``Stars.trim_tests,
+      ``Stars.ShortLinks.avoids, ``Stars.ShortLinks.edge_bound, ``Stars.block_lower,
+      ``Stars.polynomial_block_lower, ``Stars.plane_link_optimal,
+      ``Stars.conditionalSupport_le, ``Stars.obstructing_iff,
+      ``Stars.starMaximum_isGreatest, ``Stars.relationMaximum_isGreatest,
+      ``Stars.maxima_reduction, ``Stars.maxima_nonempty,
+      ``Stars.linkMaximum_isGreatest, ``Stars.linkMaximum_bound, ``Stars.linkMaximum_le,
+      ``Stars.polynomial_maximum_lower, ``Stars.plane_maximum,
+      ``Stars.subset_linkBlock, ``Stars.subset_linkBlock_of_edge, ``Stars.ShortLinks.block_card_le,
+      ``Stars.ShortLinks.degree_le, ``Stars.goodLink_iff, ``Stars.ShortLinks.block_eq,
+      ``Stars.sum_linkDegree, ``Stars.exchange_walk, ``Stars.IsSteiner.linkBlock_eq,
+      ``Stars.ShortLinks.walk, ``Stars.IsSteiner.recover, ``Stars.ShortLinks.equality_iff,
+      ``Stars.IsSteiner.attains, ``Stars.steiner_iff, ``Stars.linkMaximum_eq_iff_steiner,
+      ``Stars.ShortLinks.bad_count, ``Stars.ShortLinks.stability, ``Stars.cliques_uniform,
+      ``Stars.clique_support, ``Stars.cliques_short, ``Stars.clique_bound,
+      ``Stars.clique_shadow_iff, ``Stars.clique_steiner_iff, ``Stars.packing_shadow_size,
+      ``Stars.uncovered_edges, ``Stars.clique_stability, ``Stars.clique_edge_bound,
+      ``Stars.ShortLinks.packing, ``Stars.clique_packing_iff, ``Stars.cycle4_no_shadow,
+      ``Stars.cycle4_endpoint,
+      ``Stars.clique_blocks_disjoint, ``Stars.clique_edge_stability, ``Stars.triple_endpoint,
+      ``Stars.rounded_eval, ``Stars.choose_increment, ``Stars.rounded_step, ``Stars.pointwise,
+      ``Stars.neighbourhood_sum, ``Stars.neighbourhood_full, ``Stars.small_neighbourhood,
+      ``Stars.ShortLinks.mono, ``Stars.ShortLinks.rank_one, ``Stars.linkFamily_card,
+      ``Stars.ShortLinks.in_link, ``Stars.sum_linkDegree_on, ``Stars.ShortLinks.rounded_degree,
+      ``Stars.ShortLinks.rounded_on, ``Stars.ShortLinks.rounded_bound,
+      ``Stars.IsSteiner.puncture_degree, ``Stars.ShortLinks.rounded_avoid, ``Stars.cliques_avoid,
+      ``Stars.IsSteiner.deleted, ``Stars.IsSteiner.deleted_cliques, ``Stars.rounded_shape,
+      ``Stars.ShortLinks.rigid, ``Stars.linkFamily_block, ``Stars.ShortLinks.rounded_local_eq,
+      ``Stars.ShortLinks.rigid_link_all, ``Stars.variable_blocks_all, ``Stars.full_parts_iff,
+      ``Stars.residue_count_iff, ``Stars.RoundedBlocks.unique_short,
+      ``Stars.RoundedBlocks.leave_size, ``Stars.complete_design, ``Stars.extra_avoids_full,
+      ``Stars.leftover_edges, ``Stars.ShortLinks.blocks_of_rounded, ``Stars.RoundedBlocks.short,
+      ``Stars.RoundedBlocks.attain, ``Stars.rounded_iff, ``Stars.RoundedBlocks.exact_shadow,
+      ``Stars.RoundedBlocks.leave_degree, ``Stars.RoundedBlocks.host_iff,
+      ``Stars.RoundedBlocks.extra_range, ``Stars.punctured_blocks, ``Stars.restore,
+      ``Stars.punctured_iff, ``Stars.punctured_cliques_iff, ``Stars.forty_eight_links,
+      ``Stars.forty_eight_cliques, ``Stars.shadow_rounding, ``Stars.shadow_support_bound,
+      ``Stars.support_of_shadow_cap, ``Stars.ShortLinks.of_shadow_room,
+      ``Stars.ShortLinks.of_shadow_gap, ``Stars.cliques_short_of_room, ``Stars.cliques_short_of_gap,
+      ``Stars.cliques_rounded_of_room, ``Stars.cliques_rounded_of_gap,
+      ``Stars.cliques_vertex_rounded_of_room, ``Stars.cliques_vertex_rounded_of_gap,
+      ``Stars.exists_large_clique_support, ``Stars.hostRankRoom_iff, ``Stars.hostRankGap_iff,
+      ``Stars.hostRankRoom_of_width, ``Stars.hostRankGap_of_width, ``Stars.hostRankRoom_two_iff,
+      ``Stars.hostRankGap_two_iff, ``Stars.RoundedBlocks.shadow_iff,
+      ``Stars.rounded_cliques_of_short_iff, ``Stars.rounded_cliques_of_room_iff,
+      ``Stars.rounded_cliques_iff, ``Stars.RoundedBlocks.attain_cliques, ``Stars.rank_cliques_avoid,
+      ``Stars.IsSteiner.deleted_rank_cliques, ``Stars.cliques_rounded_avoid_of_room,
+      ``Stars.punctured_rank_cliques_iff, ``Stars.forty_eight_rank_cliques_iff,
+      ``Stars.forty_eight_rank_cliques_iff_links, ``Stars.forty_eight_rank_cliques,
+      ``Stars.twenty_three_blocks, ``Stars.sixty_four_blocks, ``Stars.twenty_three_links,
+      ``Stars.twenty_three_cliques, ``Stars.sixty_four_links, ``Stars.sixty_four_cliques,
+      ``Stars.exists_vertex_blocks, ``Stars.vertex_cliques_isGreatest,
+      ``Stars.triple_eight_isGreatest,
+      ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
+      ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
+      ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,
+      ``Stars.RoundedBlocks.singleton_block, ``Stars.ShortLinks.good_partition,
+      ``Stars.ShortLinks.full_pair_of_good, ``Stars.FullPairBlock.inter_le_one,
+      ``Stars.FullPairBlock.edge_subset, ``Stars.FullPairBlock.complete, ``Stars.FullPairBlock.fill,
+      ``Stars.ShortLinks.good_full_blocks, ``Stars.ShortLinks.good_deficient,
+      ``Stars.ShortLinks.shadow, ``Stars.ShortLinks.shadow_degree, ``Stars.subset_cliques_iff_shadow,
+      ``Stars.cliques_short_of_range, ``Stars.shortLinks_iff_clique_subfamily,
+      ``Stars.clique_threshold_iff, ``Stars.clique_linkMaximum_isGreatest,
+      ``Stars.cliques_eq_of_optimal_shadow, ``Stars.clique_linkMaximum_iff,
+      ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
+    let axs ← collectAxioms name
+    for ax in axs do
+      unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
+        throwError m!"Unexpected axiom {ax} in {name}"
+    logInfo m!"{name} uses {axs}"
+LEAN
+leanchecker -v "${modules[@]}"
