@@ -1,5 +1,21 @@
 # History
 
+## 26 December 2026 — Periodic tilings below the conjectured Erdős–Rogers star number
+
+Two three-dimensional point configurations with different weights give a six-dimensional counterexample. A separate lattice construction uses centrally symmetric tiles and improves the exponential rate in high dimensions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/REVIEW.md).
+
+## 26 December 2026 — Area of polynomial lemniscates with zeros in a continuum
+
+The lower bound uses a weak fourth-power estimate extending the height argument of Binder, Ivrii, Prause and Smirnov. The matching upper bound uses roots on a segment. The review credits Geng and Qiu for the variance estimate that settles the separate disk comparison. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md).
+
+## 26 December 2026 — Exact maxima for common edge decompositions of graphs
+
+The common edge count $`n-1`$ attains the pair and family maxima. The two formulas correct estimates in the 1984 paper. The proof treats each fixed family size at least three with its own cutoff. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/REVIEW.md).
+
+## 26 December 2026 — Sharp cap discrepancy for near-minimizers of the spherical distance product
+
+Wagner’s earlier discrepancy estimate gives the qualitative conclusion at equality. The proof identifies the leading coefficient at each fixed positive budget and constructs matching configurations. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/REVIEW.md).
+
 ## 26 December 2026 — Oscillating bases and nonbases in a partition of the squarefree integers
 
 Erdős and Nathanson gave separate reflection constructions and proved the obstruction to unrestricted additions. The simultaneous construction must preserve both exchange thresholds. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/REVIEW.md).

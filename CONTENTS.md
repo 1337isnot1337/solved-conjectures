@@ -626,6 +626,30 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | For a bounded univalent Taylor series with divergent absolute coefficient sum, the occupied dyadic intervals have upper density strictly greater than $`1/16`$. A weighted reciprocal sum gives a local restriction even at upper density one. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/REVIEW.md) |
 
+## How many tiles must meet a single tile?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Rogers on the star number of coverings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) | The conjectured lower bound is $`2^{n+1}-1`$. A periodic tiling by closed convex polytopes has at most $`124\cdot2^{n-6}-1`$ contacts per tile for every $`n\ge6`$, counting the tile itself. A separate construction with centrally symmetric tiles saves an exponential factor in high dimensions. | Not formalized | [Six-dimensional proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/SIX.md) · [High-dimensional proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/REVIEW.md) |
+
+## How small can the area become as capacity approaches one?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős on lemniscate area and transfinite diameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) | If all roots of a monic polynomial lie in a continuum of transfinite diameter $`1-c`$, the area of its closed unit lemniscate is at least a constant times $`c^2`$. Roots on a segment give area at most $`16\pi c^2`$ for a suitable degree, for each $`0\lt c\lt1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md) |
+
+## Common isomorphic pieces for two graphs and for whole families
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | For large $`n`$, two graphs require at most $`\lfloor(2n-1)/3\rfloor`$ common pieces. The maximum for the entire family with a common edge count, or for any fixed number of graphs at least three, is $`\lfloor(3n-1-\sqrt{n-1})/4\rfloor`$. Both bounds are attained. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/REVIEW.md) |
+
+## Spherical caps for nearly minimal distance products
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős on cap discrepancy under a distance product bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) | If the maximum product of distances to $`n`$ points on the unit sphere is at most $`e^b`$ times the minimum, the largest absolute cap count discrepancy is $`(3b/2)^{1/3}n^{2/3}+O_B(\sqrt n)`$, uniformly for $`0\le b\le B`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |
