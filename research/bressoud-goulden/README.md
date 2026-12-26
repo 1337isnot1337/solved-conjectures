@@ -6,6 +6,8 @@ The [all-orientation bound](all-singletons.md) proves symmetric unimodality for 
 
 The [two-vertex theorem](two-exceptions.md) proves symmetric unimodality for [issue 1263](https://github.com/1337isnot1337/solved-conjectures/issues/1263) when each letter occurs once and each strongly connected component becomes transitive on deleting at most two vertices. The exceptional vertices can have arbitrary wins and losses. The written proof uses an [integer certificate](check_two_exceptions.cpp) through order 199 and analytic estimates from order 200. The unrestricted singleton case below the explicit threshold remains open.
 
+The [substitution theorem](blowups.md) proves the singleton assertion at every order when each strongly connected component is obtained by replacing the vertices of a tournament on at most four vertices with transitive tournaments. These examples can require arbitrarily many deletions to become transitive. A [five-vertex test](blowups.md#a-test-on-five-vertices) recognizes the class. The [finite check](check_blowups.py) uses exact coefficients through order 99.
+
 ## Major-index progress, 12 December 2026
 
 The [effective criterion](effective.md) gives two rational inequalities on the counts that suffice for every orientation. They include arbitrary multiplicities at least 120 on at least four letters, and some profiles with a high proportion of singletons. See the [Fourier estimates](effective-fourier.md), [supporting check](check_effective.py) and [scope](effective-sources.md).
