@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 354 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 42 none
+**Lean proofs of the 354 ranked results:** ✅ 248 verified · 🟡🟢 65 partial · ⬜ 41 none
 
 ## Results
 
@@ -120,7 +120,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **125.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **277.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ✅ |
 | **126.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | 🟢 | **278.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
 | **127.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ | **279.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
-| **128.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **280.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
+| **128.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | 🟡 | **280.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
 | **129.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 | **281.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |
 | **130.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | ✅ | **282.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ✅ |
 | **131.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ✅ | **283.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |

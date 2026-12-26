@@ -1160,7 +1160,7 @@ The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget
 
 ## Ackelsberg–Richter’s Freiman theorem for density
 
-Run `python3 results/ackelsberg-richter-density-freiman/check.py` from the repository root. It tests dyadic widths with both endpoint conventions and the residue obstructions for a common radius. These finite checks are supplementary. The [proof](../results/ackelsberg-richter-density-freiman/PROOF.md) uses a lattice of characters and a limiting argument. See the [source and scope audit](../results/ackelsberg-richter-density-freiman/REVIEW.md).
+The Lean module [`AckelsbergRichterBohr.lean`](../lean/Conjectures/AckelsbergRichterBohr.lean) proves the common-radius dimension bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ackelsberg-richter-density-freiman/FORMALIZATION.md). Run `python3 results/ackelsberg-richter-density-freiman/check.py` from the repository root. It tests dyadic widths with both endpoint conventions and the residue obstructions for a common radius. These finite checks are supplementary. The [proof](../results/ackelsberg-richter-density-freiman/PROOF.md) uses a lattice of characters and a limiting argument. See the [source and scope audit](../results/ackelsberg-richter-density-freiman/REVIEW.md).
 
 ## Erdős–Pomerance’s mean matching conjecture
 

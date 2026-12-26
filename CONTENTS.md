@@ -751,7 +751,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | Positive-density sets with bounded doubling lie in Bohr sets of comparable density with boundedly many separate widths. One common radius requires logarithmic dimension in the worst case. For integer translates the threshold is doubling 3/2. | ⬜ Not formalized | [Proof](results/ackelsberg-richter-density-freiman/PROOF.md) · [Sources and self-audit](results/ackelsberg-richter-density-freiman/REVIEW.md) · [Checks](results/ackelsberg-richter-density-freiman/check.py) |
+| [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | Positive-density sets with bounded doubling lie in Bohr sets of comparable density with boundedly many separate widths. One common radius requires logarithmic dimension in the worst case. For integer translates the threshold is doubling 3/2. | Partial | [Proof](results/ackelsberg-richter-density-freiman/PROOF.md) · [Sources and self-audit](results/ackelsberg-richter-density-freiman/REVIEW.md) · [Checks](results/ackelsberg-richter-density-freiman/check.py) · [Lean scope](results/ackelsberg-richter-density-freiman/FORMALIZATION.md) |
 
 ## Additive decompositions of the squares
 
