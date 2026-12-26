@@ -1,0 +1,43 @@
+{
+  "name": "Edge deletion at fixed dichromatic number",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosVertexCriticalOrientations.extremal_deletion",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosVertexCriticalOrientations",
+      "title": "Dichromatic number and simultaneous edge deletions",
+      "file": "Definitions/Def_Prove2MeErdosVertexCriticalOrientations.lean",
+      "natural_language_statement": "An orientation chooses one direction per undirected edge. A dicoloring has no monochromatic directed cycle. The graph parameter is the least number of colors sufficient for every orientation. A graph is vertex-critical at k when its value is k and deleting any one vertex lowers it. The deletion set D(e,k) records the possible numbers of edges removed at once from any such e-edge simple graph while keeping value k in a spanning subgraph.\n\nPaul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, <https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/README.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/SOURCES.md>",
+      "source": "OpenAI Codex and Cinna Davis, Edge deletion at fixed dichromatic number, https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/README.md (problem source, Paul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17)",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "graph-coloring"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c1e808cf1adb9be0858fd5c47e66d7203b321db81474a6512a141f48b481e088"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosVertexCriticalOrientations.extremal_deletion",
+      "title": "Edge deletion at fixed dichromatic number",
+      "file": "missions/erdos-vertex-critical-orientations/goal.lean",
+      "natural_language_statement": "If k ≥ 2 and r belongs to D(e,k), then at least (k−1)√(2e) edges remain. For every fixed integer k ≥ 3 there is C > 0 such that for every sufficiently large integer e, D(e,k) has a greatest element f and e−f ≤ C√e. For k = 2 and e ≥ 3 its greatest element is zero. The graphs vertex-critical at one are precisely the one-vertex graphs.\n\nPaul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, <https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/README.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/SOURCES.md>",
+      "source": "OpenAI Codex and Cinna Davis, Edge deletion at fixed dichromatic number, https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/README.md (problem source, Paul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17)",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "graph-coloring"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "04611a822f652a0c3e7d52de6ee0f1f71a17c3c026bd54fe7b3d52bc060644c4"
+    }
+  ]
+}

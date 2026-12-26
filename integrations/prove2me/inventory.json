@@ -1701,6 +1701,20 @@
       ]
     },
     {
+      "id": "erdos-balanced-dichromatic",
+      "title": "Retaining the dichromatic number in a balanced complete multipartite graph",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17",
+      "scope": "For an absolute C > 0 and every sufficiently large integer k, the complete k-partite graph with k vertices per part is vertex-critical at k. Every spanning subgraph retaining value k has at least binom(k,2) k log₂ k edges. Some such subgraph has at most C k³ (ln k)² / ln ln k edges.",
+      "difficulty": "advanced",
+      "mission": "erdos-balanced-dichromatic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/BALANCED.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md",
+      "catalogue": [
+        "erdos-vertex-critical-orientations"
+      ]
+    },
+    {
       "id": "erdos-block-size-multiplicity",
       "title": "Linear block-size multiplicity in point-transitive abelian designs",
       "status": "written_unformalized",
@@ -1962,6 +1976,20 @@
       ]
     },
     {
+      "id": "erdos-uniform-dichromatic",
+      "title": "Uniform edge bounds for critical graphs with growing dichromatic number",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17",
+      "scope": "Let L be log base two of k. For some absolute c > 0 and all sufficiently large k, every r in D(e,k) satisfies e−r ≥ (k−1)√(2e) + c k²L for every e. For every ε > 0, all sufficiently large k and every e ≥ (2+ε) k²L², D(e,k) has a greatest r with e−r ≤ (2k−3)√(2(k−1)e/(k−2)) + (2+ε) k²L².",
+      "difficulty": "advanced",
+      "mission": "erdos-uniform-dichromatic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/PATHS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md",
+      "catalogue": [
+        "erdos-vertex-critical-orientations"
+      ]
+    },
+    {
       "id": "erdos-unit-anchors",
       "title": "Anchors and a common number field for planar unit graphs",
       "status": "written_unformalized",
@@ -2043,6 +2071,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d0ff9207008042316f5e0f12d03c17ffb5fec091/results/erdos-unit-distance-moments/SOURCES.md",
       "catalogue": [
         "erdos-unit-distance-moments"
+      ]
+    },
+    {
+      "id": "erdos-vertex-critical-orientations",
+      "title": "Edge deletion at fixed dichromatic number",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17",
+      "scope": "If k ≥ 2 and r belongs to D(e,k), then at least (k−1)√(2e) edges remain. For every fixed integer k ≥ 3 there is C > 0 such that for every sufficiently large integer e, D(e,k) has a greatest element f and e−f ≤ C√e. For k = 2 and e ≥ 3 its greatest element is zero. The graphs vertex-critical at one are precisely the one-vertex graphs.",
+      "difficulty": "advanced",
+      "mission": "erdos-vertex-critical-orientations",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/README.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/SOURCES.md",
+      "catalogue": [
+        "erdos-vertex-critical-orientations"
       ]
     },
     {
@@ -3164,6 +3206,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kursungoz-generalized-q-bessel/VERIFICATION.md",
       "catalogue": [
         "kursungoz-generalized-q-bessel"
+      ]
+    },
+    {
+      "id": "kvwx-colorability",
+      "title": "Exact edge independence in colorable graphs",
+      "status": "written_unformalized",
+      "source": "https://proceedings.mlr.press/v195/kothari23a/kothari23a.pdf#page=13",
+      "scope": "For each ε > 0 there are κ > 0 and N such that for every n ≥ N and integer q ≥ n^(1/2+ε), some probability law on simple q-colorable graphs on n labeled vertices makes every set of at most κ(log n)² distinct edge indicators jointly uniform and independent. Each graph may have its own proper coloring. The constants are uniform in q.",
+      "difficulty": "advanced",
+      "mission": "kvwx-colorability",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/2be7fed30718de19433a91958bbcf9dd4ce6e610/research/kvwx-colorability/EXACT.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/2be7fed30718de19433a91958bbcf9dd4ce6e610/research/kvwx-colorability/EXACT-REVIEW.md",
+      "catalogue": [
+        "kvwx-colorability"
       ]
     },
     {
