@@ -32,7 +32,7 @@ A [score of at most 43 with four or more unbalanced ordinary doubles](regroup43.
 
 The [original four completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) can all fail at every root. [Additional tests](avoid.md) cover the binary and cyclic examples. On the remaining nine points, [two tests on distinct blocked triples](completion.md) guarantee completion of the chosen split. There are also [legal splits at 43, 44 and 45](completion.md#trapped-splits-at-all-three-scores) that fail until the six points are regrouped. The general order-15 case remains open.
 
-In [every one-factorization of $`K_{16}`$](three.md), **at least three vertices** can each be deleted so that ten wild edges suffice on the remaining fifteen vertices. The choices of wild edges may differ. The proof uses a counting argument and an exhaustive check of seven-vertex configurations. It leaves open whether a prescribed vertex always works.
+In [every one-factorization of order sixteen](three.md), **at least three vertices** can each be deleted so that ten wild edges suffice on the remaining fifteen vertices. The choices of wild edges may differ. The proof uses a counting argument and an exhaustive check of seven-vertex configurations. It leaves open whether a prescribed vertex always works.
 
 In a [six-set using exactly fourteen colours](rootcount.md), **at least three of its vertices** can be deleted with ten wild edges sufficient on the remaining fifteen vertices. This uses the regrouping results above and Krystian Boruszewski’s criteria. One example without a rainbow six-set has at least ten such deletions across the whole graph. The proof combines a written reduction and four finite C++ searches.
 
