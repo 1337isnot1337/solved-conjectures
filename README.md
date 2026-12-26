@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 256 verified · 🟡🟢 63 partial · ⬜ 87 none
+**Lean proofs of the 406 ranked results:** ✅ 257 verified · 🟡🟢 63 partial · ⬜ 86 none
 
 ## Results
 
@@ -130,7 +130,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **135.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **313.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
 | **136.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | 🟡 | **314.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
 | **137.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ✅ | **315.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
-| **138.** [Burr–Erdős’s perturbation questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) | ⬜ | **316.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
+| **138.** [Burr–Erdős’s perturbation questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) | ✅ | **316.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
 | **139.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | ✅ | **317.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
 | **140.** [Grekos’s typical order problem](results/grekos-typical-order/) | ✅ | **318.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ✅ |
 | **141.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | 🟢 | **319.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ✅ |
