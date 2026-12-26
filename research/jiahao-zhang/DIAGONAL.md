@@ -1,7 +1,10 @@
 # The number of nonreal zeros on the diagonal
 
-For $n\ge2$, let $C_n=\Gamma_{n,n}$ and $E_n=\Delta_{n,n}$ in
-[Jiahao Zhang's notation](https://arxiv.org/html/2610.33037v1#S2.SS6).
+For $n\ge2$ write $C_n=\Gamma_{n,n}$ for the diagonal gamma polynomial
+and $E_n=\Delta_{n,n}=\Gamma_{n,n}-\Gamma_{n,n-1}$ for its gamma
+increment. We use [Jiahao Zhang's definitions](https://arxiv.org/html/2610.33037v1#S2.SS6).
+Here the single index on $C_n$ distinguishes it from Zhang's two-index
+Chow increment $C_{a,b}$.
 Count zeros with multiplicity and write $\nu(P)$ for the number of nonreal
 zeros of $P$. With the natural logarithm, put
 
@@ -94,7 +97,9 @@ F_C(w)=\frac{(w-1)(w+t)}{(w-u)(w-v)},\qquad
 F_E(w)=\frac{w-R}{2w}F_C(w).
 ```
 
-For $J=C,E$, define the positive amplitude and phase
+For $J=C,E$, choose a continuous argument of $F_J(W)$ along
+$0\lt \theta\lt \pi$. We show below that $F_J(W)$ never vanishes on
+this interval and compute its normalized limits. Define the amplitude and phase
 
 ```math
 B_J=\sqrt{\frac{2}{\pi n y}} \lvert F_J(W)\rvert,\qquad
@@ -132,6 +137,9 @@ on the end intervals.
 On the middle interval, after extracting the $u^n$ term, keep the
 $v$ quotient as a finite sum bounded by $n\max(\lvert w\rvert,\lvert v\rvert)^{n-1}$.
 This avoids a spurious singularity at $t=2$, $\phi=\pi/2$.
+We likewise retain the two separate indices $n$ and $n-1$ in the
+formula for $E_n$ here. The expression $F_E(w)$ is used only on the
+end intervals, so no division by $w$ occurs at $t=1$, $\phi=\pi/2$.
 Since $\lvert u-w\rvert\ge t$ and
 
 ```math
@@ -291,7 +299,11 @@ Finally, $C_n$ has positive coefficients throughout its support, so all
 its real roots are strictly negative. In
 $H_{(n,n)}(z)=(1+z)^{2n-1}C_n(z/(1+z)^2)$ each negative root lifts
 to two real roots and each nonreal root to two nonreal roots, preserving
-multiplicities. The remaining root is $-1$. This proves the Chow count.
+multiplicities. Indeed, the quadratic $z-\alpha(1+z)^2$ for a root
+$\alpha$ of $C_n$ has discriminant $1-4\alpha\ne0$ and takes the value
+$-1$ at $z=-1$. For nonreal $\alpha$, a real solution would give
+$\alpha=z/(1+z)^2$ real. Since $\deg C_n=n-1$, the remaining factor
+is $1+z$. This proves the Chow count.
 
 ## Scope, checks and credit
 
@@ -330,4 +342,5 @@ for the paper identifier and title with diagonal, nonreal zeros,
 asymptotics and gamma differences on arXiv, the web and GitHub found
 no asymptotic count for these two sequences. See also the
 [coefficient investigation](MIXED.md#sources-and-credit).
-Independent review of the asymptotic argument is pending.
+A separate Codex agent reviewed a preliminary version of this argument.
+Independent human review remains pending.
