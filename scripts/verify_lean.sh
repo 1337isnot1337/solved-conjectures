@@ -10241,6 +10241,8 @@ modules=(
   Conjectures.HararyKlaweResidualGraphs
   Conjectures.ErdosFowlerSosWilsonLines.Core
   Conjectures.ErdosFowlerSosWilsonLines
+  Conjectures.BurrErdosPerturbedSequences
+  Conjectures.AlladiErdosHoggattPartitions
   Conjectures.PachRazSolymosiRigidity
 )
 # Build proof modules one at a time so independent certificate reductions do
