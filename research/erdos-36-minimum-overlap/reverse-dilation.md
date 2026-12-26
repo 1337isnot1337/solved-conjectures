@@ -102,7 +102,13 @@ Otherwise some convex combination has its average of $`v_{j+d}`$ strictly above 
 ```math
  \sum_{j\in J}\pi_j\big(D(j+b')-D(j+a')\big)\le-\delta(b'-a').
 ```
-This is a joint restriction on the imbalance beyond the ties. It does not exclude all such configurations.
+One can require more from the same probability. Write $`I^-`$ for the depths in the same range where $`-A_f`$ points inward or vanishes off $`M`$. Include in the finite game the uniform direction $`b-a`$ and each difference $`A_d-A_f`$ with $`d\in I`$ and $`f\in I^-`$. All are feasible as late corrections. Their respective slopes on the two signs at $`j`$ are $`L-j-4m`$ and $`v_{j+f}-v_{j+d}`$. Applying minimax to this enlarged list gives (6) simultaneously with
+```math
+ \sum_{j\in J}\pi_j j\le L-4m,\qquad
+ \sum_{j\in J}\pi_j(v_{j+d}-v_{j+f})\le0
+ \quad (d\in I,\ f\in I^-).
+```
+These differences also allow signed coefficients on the transfers. For example, in a sum $`\sum c_d A_d`$ of total coefficient one with inward or zero movements off $`M`$, pair every negative coefficient with the same amount of positive coefficients. What remains is a convex combination of the feasible positive transfers. This works because the depth pairs in the range are disjoint.
 
 ## Realizing the last change by ordinary exchanges
 
@@ -111,7 +117,7 @@ Let $`S`$ be the real span of the $`V_s`$ on the original word, for $`1\le s\le 
  z_i=R_i\quad(i\notin M),\qquad B_z(k)=B_R(k)\quad(k\in Z).
  \tag{7}
 ```
-Indeed all cells of $`M`$ already moved inward under (1). At every contact outside $`Z`$ the sign is also settled before the last correction, so substituting $`z`$ for $`R`$ in (5) preserves all required signs. This only needs the indicated **values and slopes** of $`R`$ to be reproducible. If the system is solvable for every feasible depth, the same applies by linearity to any mixture, so (6) is necessary even for failure of ordinary descent in this case.
+Indeed all cells of $`M`$ already moved inward under (1). At every contact outside $`Z`$ the sign is also settled before the last correction, so substituting $`z`$ for $`R`$ in (5) preserves all required signs. This only needs the indicated **values and slopes** of $`R`$ to be reproducible. If the system is solvable for every feasible depth, the same applies by linearity to any mixture of (3), so (6) is necessary even for failure of ordinary descent in this case. To deduce the additional inequalities by the same argument, include the difference directions in the linear test.
 
 Write the resulting change as $`\sum_s w_s(t)V_s`$, with polynomial coefficients vanishing at zero. The ordinary weights $`1/n-w_s(t)`$ are nonnegative for small positive $`t`$ and give the complement of the improved profile by the identity after (1). Complementation preserves the peak by reversing the lag. [Earlier complement construction](exchange-distances.md#all-real-distances-in-the-first-order-test)
 
@@ -138,5 +144,13 @@ The following words all have $`p=2`$. Every cell is an endpoint of a maximizing 
 At all survivors $`v_{j+d}=0`$. The slopes in (4) are respectively $`-1,-1,-7,-7`$. In the last three rows adjoining $`R_d`$ increases the rank by one, but (7) is solvable. The fourth word illustrates the additional depth test beyond $`q\lt3p`$. On the last two words the uniform direction has positive slope at an isolated positive maximum (six and seven, respectively).
 
 Run `python3 -I -O -B check_reverse_dilation.py` in this directory. The [checker](check_reverse_dilation.py) expands the short polynomial, solves (7) exactly, reconstructs the nonnegative weights and tests the box, mass and every signed knot by integer arithmetic at the displayed parameters. The checker also enumerates a family with $`12\le n\le17`$, prefix `110`, suffix `10`, equal red counts on the first and last four cells, and cells four through seven agreeing with their reflections. It keeps words for which magnitudes four through eight are contacts on both signs and every maximizing interval is paired. All 205 such words need a step after (1), with 562 surviving signed contacts in total. Equation (7) works on all 85 with $`2m\lt n`$. The rest admit the uniform correction.
+
+### A limitation of the depth test
+
+The following 82-cell word has peak 18 at the magnitudes seven through fourteen on both signs and at $`-16,1`$. Every cell is an endpoint of a maximizing pair.
+```text
+1111101110001100101111101011010000001000000000000101011101100100101011000111111110
+```
+Here $`p=1`$, $`q=5`$, $`J=\{9,10,11,12\}`$, $`I=\{4,5,6,8\}`$ and $`I^-=\{0,1,8\}`$. Use weights $`(4,2,1,0)/7`$ on the four magnitudes in increasing order. The averages of $`v_{j+d}`$ on the listed positive depths are $`(-1,-1,-3,-1)/7`$, all strictly below $`-5/41`$. On the reverse depths the averages are $`(0,0,-1)/7`$. The uniform slope averages to $`3/7`$. Thus every mixture of (3), uniform mixing and the difference directions **using any positive amount of (3) or uniform mixing** has positive slope somewhere on the survivors. This is a restriction on the last step in (5). Ordinary exchanges can still lower this peak. The checker verifies that adding $`(17V_1+V_4)/128`$ gives peak $`294803/16384\lt18`$.
 
 **Comparison and limits.** The [previous propagation argument](propagating-changes.md) tests the direction of color changes. Here (2) is used with the opposite sign after the short quadratic moves, and (3) equalizes the two slopes. The earlier [two-sign argument](both-signs.md) used an inward mixture without that reversal. The bounded comparison for [the campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1278) included both branches, open reviews, the original and continuous formulations above, [Ercan's dilation and jump repair in section 6](https://hexagonmath.org/pdf/2612.07534v1#page=11), [Fang's fixed-mean subdivisions](https://hexagonmath.org/pdf/2612.00872v1) and the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/). We found no matching theorem there. The proof leaves (6) possible, does not ensure (7) in general, and does not resolve general unpaired intervals, arbitrary finite attainment or the exact constant.

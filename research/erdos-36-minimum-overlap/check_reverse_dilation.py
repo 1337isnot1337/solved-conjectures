@@ -232,7 +232,62 @@ def exact(word, p, q, d, expected_rank, expected_m):
     raise ValueError("no amplitude")
 
 
+def obstruction():
+    a = list(
+        map(
+            int,
+            "1111101110001100101111101011010000001000000000000101011101100100101011000111111110",
+        )
+    )
+    counts, m, peaks = data(a)
+    require(
+        len(a) == 82 and sum(a) == 41 and m == 18 and endpoints(a, peaks), "obstruction"
+    )
+    require(
+        peaks == [-16] + list(range(-14, -6)) + [1] + list(range(7, 15))
+        and a[:6] == [1] * 5 + [0]
+        and a[-2:] == [1, 0],
+        "paired",
+    )
+    _, free, survivors = polynomial(a, 1, set(peaks))
+    js = sorted(k for k in survivors if k > 0)
+    plus = [
+        d
+        for d in range(min(js))
+        if (d in free or not a[d]) and (81 - d in free or a[81 - d])
+    ]
+    minus = [
+        d
+        for d in range(min(js))
+        if (d in free or a[d]) and (81 - d in free or not a[81 - d])
+    ]
+    require(
+        js == [9, 10, 11, 12] and plus == [4, 5, 6, 8] and minus == [0, 1, 8], "depths"
+    )
+
+    def score(d):
+        return sum(t * (a[j + d] - a[81 - j - d]) for j, t in zip(js, [4, 2, 1, 0]))
+
+    require(
+        [score(d) for d in plus] == [-1, -1, -3, -1]
+        and [score(d) for d in minus] == [0, 0, -1],
+        "obstruction scores",
+    )
+    require(
+        sum(t * slope(a, j, [1 - 2 * x for x in a]) for j, t in zip(js, [4, 2, 1, 0]))
+        == 3,
+        "uniform cost",
+    )
+    z = [128 * x + 17 * y + w for x, y, w in zip(a, exchange(a, 1), exchange(a, 4))]
+    require(min(z) >= 0 and max(z) <= 128 and sum(z) == 41 * 128, "box")
+    require(
+        max(corr(z, [128 - t for t in z], k) for k in counts) == 294803 < 18 * 128**2,
+        "two distances",
+    )
+
+
 def main():
+    obstruction()
     family()
     exact(
         "111110101111011111100000000000010111011100000000000000000001111110111111111100",
