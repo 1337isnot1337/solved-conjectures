@@ -110,7 +110,7 @@ Indeed (5) gives (6) with $`y=\sigma x`$, since unlike colors cancel and like co
 **Proof.** Use the [integer alternative (7)](successive-moves.md#an-exact-alternative-at-arbitrary-distance-ranks). If arbitrarily small changes are impossible there is a probability $`\lambda`$ on $`K`$ with
 ```math
  \sum_k \lambda_k B_x(k)\ge0,\qquad
- \sum_k \lambda_k B_x(k)=0\ \Longrightarrow\
+ \sum_k \lambda_k B_x(k)=0\quad\Longrightarrow\quad
  \sum_k \lambda_k\big(A_x(k)+A_y(k)\big)\le0
 ```
 for every pair in the two spans with $`x\pm y`$ inward. The unit cap is harmless by rescaling.
@@ -150,8 +150,8 @@ For `111111110101100100000000` both ranks are 22. The maximum eight occurs at sh
 Round one removes $`7,10,14,16`$ by slope and $`8`$ by a same-color pair. Round two removes $`11,13`$ by slope. Round three removes $`12`$ by slope. Thus (5) is needed just at round one. The following vectors are supported on $`M_1`$, cells 7 through 16, with displayed values in that order.
 ```math
 \begin{aligned}
- d&=(-1,3,-6,5,-1,-1,1,2,-5,3),\\
- u&=(1,1,-1,0,0,1,1,0,1,0).
+ d&=(-1,3,-6,5,-1,-1,1,2,-5,3),
+ \\ u&=(1,1,-1,0,0,1,1,0,1,0).
 \end{aligned}
 ```
 Take $`x=d`$ in (5). The slopes of $`d`$ in order are $`(-8,0,-4,0,0,0,-4,-4)`$. On the two remaining edges $`H_{11}\cdot u=H_{12}\cdot u=-1`$. The [checker](check_jump_distances.py) verifies all four span memberships by rational elimination. It also verifies a direct ordinary combination, by taking the complement after using $`t(d-u),t(d+u)`$ on the two halves and adding $`t^2(4V_2+V_3)`$ on both, with $`t=1/1024`$.
@@ -163,8 +163,8 @@ For `10000001111101111000` the ranks of $`S,O`$ are 17 and 18. The maximum five 
 Here $`H_{-9},H_{-8}`$ vanish on all of $`M_1`$. Thus no odd correction supported there satisfies (7) with $`d=V_1`$. We give a direct path. Take $`u`$ zero off $`M_1`$, with values
 ```math
 \begin{array}{c|rrrrrrrrr}
- i&0&1&6&7&11&12&13&16&17\\
- u_i&0&1&1&0&0&1&1&1&-1
+ i&0&1&6&7&11&12&13&16&17
+ \\ u_i&0&1&1&0&0&1&1&1&-1
 \end{array}
 ```
 and use the following two halves of the change in each cell, in order.
