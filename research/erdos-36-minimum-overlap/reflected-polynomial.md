@@ -9,9 +9,9 @@ On a [26-cell example](#a-partition-with-a-directed-path), every cell is a maxim
 Let $`a_i`$ be the red indicators of a word on $`L=2n`$ cells numbered from zero with $`n`$ red cells. Put $`b_i=1-a_i`$ and $`\sigma_i=b_i-a_i`$ on the board and extend all vectors by zero. Use
 ```math
 \begin{aligned}
-[x,y]_k&=\sum_i x_i y_{i+k},\quad C(k)=[a,b]_k,\quad m=\max C,\quad K=\{k:C(k)=m\},\\
-B_x(k)&=[x,b]_k-[a,x]_k,\quad A_x(k)=[x,x]_k,\\
-H_k(i)&=b_{i+k+1}-b_{i+k}+a_{i-k-1}-a_{i-k}.
+[x,y]_k&=\sum_i x_i y_{i+k},\quad C(k)=[a,b]_k,\quad m=\max C,\quad K=\{k:C(k)=m\},
+\\ B_x(k)&=[x,b]_k-[a,x]_k,\quad A_x(k)=[x,x]_k,
+\\ H_k(i)&=b_{i+k+1}-b_{i+k}+a_{i-k-1}-a_{i-k}.
 \end{aligned}
 ```
 The change in the overlap on adding $`x`$ is $`B_x-A_x`$. For profiles use integrals. The overlap of step profiles is affine between successive grid shifts. A balanced profile in the unit box with peak strictly below $`m`$ excludes attainment of the limiting ratio by this word. [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [Haugland](https://arxiv.org/abs/1609.08000) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704)
@@ -71,8 +71,8 @@ The two signs give exactly the same responses on these spaces.
 ```math
 \begin{aligned}
 H_j\cdot z=H_{-1-j}\cdot z
-&=[e,z]_{j+1}-[e,z]_j=\langle G P_z,C_j\rangle,\\
-B_y(j)=B_y(-j)&=-[e,y]_j=\langle G Q_y,T_j\rangle.
+&=[e,z]_{j+1}-[e,z]_j=\langle G P_z,C_j\rangle,
+\\ B_y(j)=B_y(-j)&=-[e,y]_j=\langle G Q_y,T_j\rangle.
 \end{aligned}
 \tag{5}
 ```
@@ -150,8 +150,8 @@ K=(-10,-8,-7,-6,1,2,3,4,5,6,7,10).
 In the same order the slopes of the following strictly inward move are $`(-41,0,0,0,0,0,0,0,0,0,0,-51)`$.
 ```math
 \begin{aligned}
-d={}&(-1,-1,10,2,1,1,1,1,-10,-2,8,-1,-1,\\
-&-1,-12,-7,1,-1,-1,1,-9,1,-11,12,12,7).
+d={}&(-1,-1,10,2,1,1,1,1,-10,-2,8,-1,-1,
+\\ &-1,-12,-7,1,-1,-1,1,-9,1,-11,12,12,7).
 \end{aligned}
 ```
 Since $`A_d(4)=-155`$, the native move raises the peak at every positive amplitude. Both distance ranks are 25. The [graph](mirror-paths.md#the-graph) has marks 1 and 7 on opposite signs and the path $`7\to10\to18=7^*`$ using inner magnitudes 3 and 7. This prevents the earlier path criterion from giving the correction at these means. The sum of the odd columns has response 12 at each mark.
@@ -159,8 +159,8 @@ Since $`A_d(4)=-155`$, the native move raises the peak at every positive amplitu
 The polynomial is
 ```math
 \begin{aligned}
-G(X)=2(1-X)\big(&512X^9+256X^8-768X^7-320X^6+384X^5\\
-&+128X^4-80X^3-20X^2+8X+1\big).
+G(X)=2(1-X)\big(&512X^9+256X^8-768X^7-320X^6+384X^5
+\\ &+128X^4-80X^3-20X^2+8X+1\big).
 \end{aligned}
 ```
 A rational Sturm count gives $`r=5`$, and the largest inner magnitude is 7. Thus (4) holds with equality there. Choose the antisymmetric vector whose right half in increasing index order is
