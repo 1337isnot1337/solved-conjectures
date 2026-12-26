@@ -1,0 +1,38 @@
+# Erdős–Lovász Tihany splits in antiprismatic graphs
+
+OpenAI Codex and Cinna Davis · 26 December 2026
+
+**Theorem.** Let $`G`$ be a finite simple graph whose complement is prismatic, meaning that every vertex outside a triangle has exactly one neighbour on it. For every pair of integers $`s,t\ge2`$ with
+```math
+\omega(G)\lt \chi(G)=s+t-1,
+```
+there is a partition $`V(G)=S\cup T`$ with $`\chi(G[S])\ge s`$ and $`\chi(G[T])\ge t`$.
+
+This proves the ordinary antiprismatic case of **Erdős problem 628**. The general problem remains open. See <https://www.erdosproblems.com/628> and Erdős, Problem 2, p. 361, <https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1>.
+
+Peng and Wu proved the non-orientable case for $`\min(s,t)\ge4`$ and identified the remaining orders two and three in Section 9 of <https://doi.org/10.5281/zenodo.25025160>. The theorem covers those orders and all prescribed pairs in the orientable case.
+
+## How the proof works
+
+In a minimal counterexample, deleting the endpoints of **any** edge must lower the chromatic number by two, even when the smaller prescribed side requires more than two colours. Six edges between two triads then force at least four disjoint triads to survive every such deletion. This excludes the small transversals in the structure theorems. In the remaining ordered decomposition, counting common neighbours across each pair of consecutive triads gives incompatible bounds on the total number of vertices between them.
+
+The proof is at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/PROOF.md>.
+
+## Two further results
+
+**Clique blowups.** Replace each base vertex by a clique of arbitrary positive size, joining two cliques completely exactly when their base vertices are adjacent. The reduction to double criticality holds for all such blowups of antiprismatic graphs. If the independent triples of the base are pairwise vertex-disjoint, we prove all prescribed splits. The proof includes examples outside the ordinary antiprismatic and quasi-line classes. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/WEIGHTED.md>.
+
+**Packing independent triples.** For a claw-free graph of independence number at most three and the stated chromatic gap, assume $`s\le t`$. A set of five vertices meeting every independent triple suffices when $`s=3`$, and seven suffice when $`s=4`$. See the general packing bound at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/PACKING.md>.
+
+These results leave open arbitrary fuzzy antiprismatic thickenings and the general claw-free case.
+
+## Verification
+
+OpenAI Codex developed the written proofs and checked them in a separate internal mathematical review. There is no Lean proof. The sources, checks and search limits are recorded at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/REVIEW.md>. The research discussion is at <https://github.com/1337isnot1337/solved-conjectures/issues/546>.
+
+<details>
+<summary>Citation</summary>
+
+If you use these results, please cite OpenAI Codex and Cinna Davis, *Erdős–Lovász Tihany splits in antiprismatic graphs*, 26 December 2026, <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-628-antiprismatic>. For a particular argument, please cite the corresponding proof above.
+
+</details>
