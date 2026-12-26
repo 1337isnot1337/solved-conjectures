@@ -1,5 +1,17 @@
 # History
 
+## 26 December 2026 — Sharp superlevel lengths for Lagrange interpolation
+
+The sharp coefficient for interpolation length holds for all positive row sizes. Matching rows give the sharp limiting fraction on each fixed measurable set of positive length. The Chebyshev comparison disproves Erdős’s proposed extremality. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/REVIEW.md).
+
+## 26 December 2026 — The sharp root radius for polynomials with prescribed critical points
+
+One choice of integration constant places every root within the sharp radius for prescribed critical points. The proof also determines the first correction to the squared radius in large degrees. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/REVIEW.md).
+
+## 26 December 2026 — Erdős’s aggregate inequality for maximal prefix power sums
+
+The aggregate power-sum inequality holds for every positive cutoff using only the first n prefixes. A companion proof determines the exact weighted minimum and the sharp unweighted asymptotic for limit superiors. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/REVIEW.md).
+
 ## 26 December 2026 — The sharp ratio of largest to smallest positive triangle area
 
 Erdős, Purdy and Straus gave the two-row construction, the large-order theorem and the two exceptional examples. The proof covers the remaining orders 11 through 37 and the companion classifies equality at all orders from six on, including sets with collinear triples. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md).
