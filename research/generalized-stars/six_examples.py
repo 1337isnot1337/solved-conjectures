@@ -32,7 +32,8 @@ def six_bound(n, degrees):
 
 def controls():
     """Check the encoding on small lists and after deleting each winning term."""
-    from six_order import Solver, clauses, constructions
+    from pysat.solvers import Solver
+    from six_order import clauses, constructions
 
     def value(n, d, word):
         def factor(t):

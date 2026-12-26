@@ -58,7 +58,18 @@ On the full set of coordinates, a true state for an entire word bounds $`|R|`$. 
 
 Some products from the counting rules are dominated by the maximum of several constructions together. For example, in the active set $`\{2,3,4\}`$, write $`A=d_2,B=d_3,C=d_4`$. The word `234-3-4` denotes the upper bound $`n^3AB^2C^2`$. The [checker](six_order.py) verifies all such comparisons in `EXTRA` before using them. Its strings enumerate the factors of a product, with each digit giving a level in the factor.
 
-Here is the exact arithmetic test. Put $`H=\log n`$ and $`b_i=\log d_i`$. The loss of a word is the logarithm of the ratio of $`n^6`$ to its term, that is,
+For this example $`F`$ includes $`n^2(ABC)^4`$ and $`n^4C^2`$ by taking $`p=6`$ with $`k_6=2`$ and $`4`$, respectively. Their geometric mean $`n^3A^2B^2C^3`$ dominates the proposed bound.
+
+**Integer check.** Put $`z=n/\prod_{i\in I}d_i`$ and write $`T(W)`$ for the term of a word. We have
+```math
+ \frac{n^6}{T(W)}
+ =\prod_{q\in W}\max_{J\in q}\left(z\prod_{i\in I\setminus J}d_i\right).
+```
+Thus the ratio is the maximum of monomials obtained by choosing one $`J`$ per factor. Their exponent vectors list the number of factors followed by the numbers omitting each active level. Each extra term has just one such vector $`v`$.
+
+The checker finds $`k\le3`$ construction vectors with sum at most $`kv`$ coordinatewise, using only vectors that attain their construction's maximum. Since $`z`$ and all degrees are at least one, the product of those $`k`$ ratios is at most the extra ratio to power $`k`$. At least one construction ratio is therefore at most the extra ratio, as required. With single-vector constructions alone, 42 comparisons use one vector, 25 use two and one uses three. For each remaining comparison the checker adds a single construction with several vectors and verifies the same criterion for every possible maximizing vector. This covers all four remaining cases by integer addition and comparison.
+
+**Optional cross-check.** Put $`H=\log n`$ and $`b_i=\log d_i`$. The loss of a word is the logarithm of the ratio of $`n^6`$ to its term, that is,
 ```math
  \lambda(W)=\sum_{q\in W}\max_{J\in q}
  \left(H-\sum_{i\in J}b_i\right).
@@ -84,7 +95,6 @@ All 31 resulting clause systems are unsatisfiable. This contradicts the supposed
 
 ## Checks and scope
 
-
 All three extra terms can improve the order of $`F`$. For an integer $`x\ge2`$, take $`n=x^h`$ and $`d_i=x^{e_i}`$. The last four columns record exponents of $`x`$. A dash means the row does not apply.
 
 | $`h`$ | $`(e_1,e_2,e_3,e_4,e_5)`$ | $`F`$ | Two triples | Three pairs | Four coordinates |
@@ -95,17 +105,21 @@ All three extra terms can improve the order of $`F`$. For an integer $`x\ge2`$, 
 
 [The examples](six_examples.py) evaluate these powers at base two using integer arithmetic. All minima and maxima compare powers of the same base, so the same exponents work for every $`x`$.
 
-From this directory, run the following in a fresh Python environment. The first command works with the standard library alone. The full checks used Python 3.12.
+From this directory, run the following in a fresh Python environment. The first two commands use only the standard library. The full checks used Python 3.12.
 
 ```sh
 python3 six_examples.py
-python3 -m pip install python-sat==1.8.dev24 z3-solver==4.15.3.0 cvc5==1.3.1
+python3 six_order.py --products-only
+python3 -m pip install python-sat==1.8.dev24
 python3 six_examples.py --controls
 python3 six_order.py
+# Optional alternate solver checks
+python3 -m pip install z3-solver==4.15.3.0 cvc5==1.3.1
+python3 six_order.py --arithmetic z3
 python3 six_order.py --sat glucose42 --arithmetic cvc5
 ```
 
-Each solver pair reported 31 unsatisfiable systems, with totals of 194 retained construction words, 72 auxiliary product comparisons, 4,682 tested coordinate orders and 522,651 clauses. The default pair is CaDiCaL 1.9.5 and Z3. The second uses Glucose 4.2 and cvc5 with internal proof checking enabled. They share the Python encoding. The controls also compared the retained formula with the direct evaluator on 242 nontrivial degree lists from $`\{1,2,3\}^5`$ at $`n=251`$. Removing the winning word and all auxiliary products in each example made its Boolean system satisfiable with both SAT solvers.
+Each full run reported 31 unsatisfiable systems, with totals of 194 retained construction words, 72 auxiliary product comparisons, 4,682 tested coordinate orders and 522,651 clauses. CaDiCaL 1.9.5 and Glucose 4.2 checked the Boolean clauses through PySAT. Z3 and cvc5 checked the arithmetic independently of the integer method, with internal proof checking enabled in cvc5. The solvers share the Python enumeration. The controls also compared the retained formula with the direct evaluator on 242 nontrivial degree lists from $`\{1,2,3\}^5`$ at $`n=251`$. Removing the winning word and all auxiliary products in each example made its Boolean system satisfiable with both SAT solvers.
 
 To check the [projection-counting module](SupportCount.lean) with the repository's Lean dependencies installed, run
 
@@ -115,5 +129,7 @@ lake env lean -DwarningAsError=true ../research/generalized-stars/SupportCount.l
 ```
 
 Lean covers support monotonicity, one-coordinate extension, and the initial, transition and final projection bounds. The constructions, solver encoding, unsatisfiability results and transfer to hypergraphs remain parts of the computer-assisted written proof.
+
+**Credits.** Clear1nsight used OpenAI Codex for the six-uniform extension, including the projection argument, code and Lean proofs. A separate Codex review supplied the integer averaging argument. The archived constructions and earlier reduction are credited above.
 
 For the background search see the [earlier source record](sources.md) and the [earlier contributor’s handoff](https://github.com/1337isnot1337/solved-conjectures/issues/1893#issuecomment-7657747254). A search of the repository, its issues and pull requests, and indexed work on six-uniform generalized and generalised stars found the archived leads above but no earlier matching bound for every prescribed list in six. The [six-uniform unavoidable hypergraph result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-hypergraphs/six.md) optimizes over patterns for Question 6.1. This search is bounded. The constant-factor problem in arbitrary uniformity remains open here.

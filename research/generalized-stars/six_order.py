@@ -1,14 +1,14 @@
 """Exact product and coordinate-order checks for six.md.
 
-Run with python-sat and z3-solver, or select the second solver pair in six.md.
+Use --products-only for a standard-library check of the arithmetic.
+The ordering check uses python-sat. Z3 and cvc5 are optional alternatives
+to the integer comparisons.
 For example, in a word 12-234-3 the first factor is d_1 d_2 and the
 coefficient of the product of the three factors is n^3.
 """
 
 import argparse
-from itertools import combinations, permutations
-
-from pysat.solvers import Solver
+from itertools import combinations, combinations_with_replacement, permutations, product
 
 from order import intervals
 
@@ -98,6 +98,34 @@ def constructions(active):
     return [t for t in sorted(words) if not any(s != t and dominates(s, t) for s in words)]
 
 
+def check_averages(active, words, extra):
+    """Check domination using exponents in n / prod(d_i) and the d_i."""
+    def powers(row):
+        return (len(row), *(sum(not t & (1 << i) for t in row) for i in active))
+
+    # For each construction, n^6 divided by its size term is the maximum
+    # of the monomials with the following exponent vectors.
+    terms = [{powers(row) for row in product(*word)} for word in words]
+    fixed = [v for term in terms if len(term) == 1 for v in term]
+
+    def covers(target, points):
+        # Compare with an average of up to three vectors, clearing denominators.
+        for k in (1, 2, 3):
+            for rows in combinations_with_replacement(points, k):
+                if all(sum(col) <= k * b for col, b in zip(zip(*rows), target)):
+                    return True
+        return False
+
+    for w in extra:
+        target = powers(w)
+        if covers(target, fixed):
+            continue
+        # For one more construction, try every possible maximizing monomial.
+        if not any(all(covers(target, fixed + [v]) for v in term)
+                   for term in terms if len(term) > 1):
+            raise RuntimeError(f"unproved integer comparison {active} {w}")
+
+
 def check_products(active, words, engine):
     """Prove each proposed monomial at most the maximum construction size."""
     key = "".join(map(str, active))
@@ -105,6 +133,15 @@ def check_products(active, words, engine):
              for w in EXTRA.get(key, "").split()]
     if not extra:
         return []
+    if engine == "integer":
+        check_averages(active, words, extra)
+    else:
+        check_losses(active, words, extra, engine)
+    return [tuple((t,) for t in w) for w in extra]
+
+
+def check_losses(active, words, extra, engine):
+    """Alternative exact linear arithmetic verification."""
     if engine == "z3":
         import z3 as smt
     else:
@@ -132,9 +169,8 @@ def check_products(active, words, engine):
         solver.push()
         solver.add(sum(loss(t) for t in w) < 1)
         if solver.check() != smt.unsat:
-            raise RuntimeError(f"unproved arithmetic comparison {key} {w}")
+            raise RuntimeError(f"unproved arithmetic comparison {active} {w}")
         solver.pop()
-    return [tuple((t,) for t in w) for w in extra]
 
 
 def clauses(active, words):
@@ -245,13 +281,20 @@ def clauses(active, words):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sat", default="cadical195", choices=("cadical195", "glucose42"))
-    parser.add_argument("--arithmetic", default="z3", choices=("z3", "cvc5"))
+    parser.add_argument("--arithmetic", default="integer", choices=("integer", "z3", "cvc5"))
+    parser.add_argument("--products-only", action="store_true",
+                        help="check only the auxiliary product comparisons")
     args = parser.parse_args()
+    if not args.products_only:
+        from pysat.solvers import Solver
     totals = [0] * 4
     for bits in range(1, 32):
         active = tuple(i for i in range(1, 6) if bits & (1 << (i-1)))
         base = constructions(active)
         extra = check_products(active, base, args.arithmetic)
+        if args.products_only:
+            totals[1] += len(extra)
+            continue
         cnf, orders = clauses(active, base + extra)
         with Solver(name=args.sat, bootstrap_with=cnf) as solver:
             if solver.solve() is not False:
@@ -259,7 +302,10 @@ def main():
         row = [len(base), len(extra), orders, len(cnf)]
         totals = [x + y for x, y in zip(totals, row)]
         print("".join(map(str, active)), *row, "UNSAT", flush=True)
-    print("All 31 active sets:", *totals)
+    if args.products_only:
+        print(f"Verified {totals[1]} auxiliary products with {args.arithmetic}")
+    else:
+        print("All 31 active sets:", *totals)
 
 
 if __name__ == "__main__":
