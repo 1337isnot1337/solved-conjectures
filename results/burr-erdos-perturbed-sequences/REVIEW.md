@@ -40,7 +40,7 @@ Steve Fan, *Strongly complete sets and a conjecture of Erdős*, Theorem 1.5, con
 
 ## Mathematical checks
 
-Two independent OpenAI Codex reviews checked complementary parts of the underlying argument. One covered the construction for growing bounds, including the refinement to every fixed power above one. The other covered the bounded construction, the two examples and the endpoint conventions. These were internal written reviews before the present exposition. There is no claim of external refereeing or Lean verification.
+Two independent OpenAI Codex reviews checked complementary parts of the underlying argument. One covered the construction for growing bounds, including the refinement to every fixed power above one. The other covered the bounded construction, the two examples and the endpoint conventions. These were internal written reviews before the present exposition. A later [Lean formalization](FORMALIZATION.md) checks the theorems. There is no claim of external refereeing.
 
 **The width of the gaps.** In Section 2 the weak initial inequalities suffice. Even-indexed differences $`t_{n+1}-U_n`$ are at least $`J+1`$, while odd-indexed differences need only be nonnegative. This forces index $`n`$ in any putative representation of $`U_n-j`$ for odd $`n`$ and $`1\le j\le J`$. With $`J=B+1`$, every possible step of the walk in Section 4 is covered. A single missing point per step could skip a residue, for instance with steps of size 2 modulo an even integer. The congruences are chosen before any errors are known.
 

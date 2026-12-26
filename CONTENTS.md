@@ -488,7 +488,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Burr–Erdős’s perturbation questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) | For sequences with successive ratios tending to the golden ratio $`\varphi`$, the proposed obstruction to subcompleteness exists exactly for $`0\lt\beta\le1`$ in the range $`0\lt\beta\lt\varphi`$. A separate subcomplete sequence of growth $`o(2^n)`$ resists every upward unit change to completeness. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/REVIEW.md) |
+| [Burr–Erdős’s perturbation questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) | For sequences with successive ratios tending to the golden ratio $`\varphi`$, the proposed obstruction to subcompleteness exists exactly for $`0\lt\beta\le1`$ in the range $`0\lt\beta\lt\varphi`$. A separate subcomplete sequence of growth $`o(2^n)`$ resists every upward unit change to completeness. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/REVIEW.md) · [Lean scope](results/burr-erdos-perturbed-sequences/FORMALIZATION.md) |
 
 ## Small angles and nearly straight angles
 

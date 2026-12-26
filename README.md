@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 398 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 86 none
+**Lean proofs of the 398 ranked results:** ✅ 249 verified · 🟡🟢 64 partial · ⬜ 85 none
 
 ## Results
 
@@ -125,7 +125,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **130.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **304.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ✅ |
 | **131.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | 🟡 | **305.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
 | **132.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ✅ | **306.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
-| **133.** [Burr–Erdős’s perturbation questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) | ⬜ | **307.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
+| **133.** [Burr–Erdős’s perturbation questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) | ✅ | **307.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
 | **134.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | ✅ | **308.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
 | **135.** [Grekos’s typical order problem](results/grekos-typical-order/) | ✅ | **309.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
 | **136.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | 🟢 | **310.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ✅ |
