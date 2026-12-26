@@ -168,6 +168,43 @@ def four_distances():
     return result
 
 
+def check_terminal():
+    # At every maximizing knot compare the replacement slope against
+    # the joint estimate or the larger of the two available tails.
+    counts = [0, 0, 0, 0]
+    for n in range(1, 8):
+        size = 2 * n
+        for red in combinations(range(1, size - 1), n - 1):
+            a = [1] + [int(i in red) for i in range(1, size - 1)] + [0]
+            if any(a[:i] == a[-i:] for i in range(1, size)):
+                continue
+            blue = [1 - x for x in a]
+            row = [corr(a, blue, k) for k in range(-size, size + 1)]
+            peak = max(row)
+            unit, last = exchange(a, 1), exchange(a, size - 1)
+            for i, value in enumerate(row):
+                if value != peak:
+                    continue
+                k = i - size
+                eps = 1 if k > 0 else -1
+                j = abs(k)
+                inward = a[j - 1] - a[size - j] - eps
+                outward = a[j] - a[size - 1 - j] - eps
+                delta = inward - outward
+                deficit = 2 * peak - row[i - 1] - row[i + 1]
+                g = slope(a, k, unit)
+                require(outward == slope(a, k, last), "native terminal")
+                require(g == (delta if k > 0 else 0) - 2 * deficit, "unit")
+                bound = min if deficit else max
+                require(outward + g <= bound(outward, inward), "replacement")
+                counts[0] += 1
+                counts[1] += int(deficit == 0)
+                counts[2] += int(g > 0)
+                counts[3] += int(delta < 0 and row[i + eps] < peak)
+    require(all(counts), "nonvacuous terminal cases")
+    return counts
+
+
 def check_all_ranges():
     # Combine both widths on every available null side, in sixteenths.
     # The signs are deliberately asymmetric between the two directions.
@@ -275,6 +312,10 @@ def check_all_ranges():
 
 
 if __name__ == "__main__":
+    print(
+        "Terminal knots, interiors, positive unit slopes, violations of (12):",
+        *check_terminal(),
+    )
     print("Full range, joint, nonzero:", *check_all_ranges())
     print("Fixed-distance slopes:", check_word())
     print("Height-cut comparisons:", check_profiles())
