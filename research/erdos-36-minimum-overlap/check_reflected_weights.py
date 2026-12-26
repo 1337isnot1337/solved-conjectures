@@ -208,7 +208,28 @@ def check_rates(z, x, p):
         q2.lo > q.hi and F(23229, 1000) < r2.lo <= r2.hi < F(23230, 1000),
         "half-cell comparison",
     )
-    print("integer rate in (23.813, 23.814), real upper bound below 23.230")
+    # Sixth-cell witness supplied in issue #1278, comment 8094751251.
+    coeff = dict(zip([6 * s for s in J], x, strict=True))
+    for i, count in zip(
+        [2, 8, 9, 15, 21, 22, 27, 28, 32, 33, 182, 188, 195],
+        [9974, 4123, 6249, 12031, 8146, 2480, 7139, 78, 921, 1816, 7520, 8103, 4620],
+        strict=True,
+    ):
+        j, rem = divmod(i, 6)
+        coeff[i] = F(count, 100000)
+        if j:
+            coeff[6 * j] -= coeff[i] * (6 - rem) / 6
+        coeff[6 * (j + 1)] -= coeff[i] * rem / 6
+    require(min(box(v).lo for v in coeff.values()) > 0, "sixth-cell weights")
+    refined = [v for v in A for _ in range(6)]
+    sixth = combine(list(coeff.values()), [column(refined, s, z) for s in coeff])
+    q6 = check_profile(refined, sixth, p, 6)
+    r6 = mass * beta / q6
+    require(
+        q6.lo > q2.hi and F(23127733, 10**6) < r6.lo <= r6.hi < F(23127734, 10**6),
+        "sixth-cell comparison",
+    )
+    print("integer rate in (23.813, 23.814), real upper bound below 23.128")
 
 
 def finite_move():

@@ -1,6 +1,6 @@
 # How much must paired distances differ in Erdős #36?
 
-**Partial result. Independent mathematical review pending.** A cyclic exchange at distance $`s`$ pairs the ordinary exchanges at $`s`$ and $`L-s`$ with equal weights on a board of length $`L`$. On the following word every nonzero positive mixture of cyclic exchanges raises at least one maximum at first order. This remains true with arbitrary real distances. Even allowing both weights to differ by a small amount, there is a positive lower bound on the total change required to improve the peak.
+**Partial result. [Internally checked](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8094751251) at e8cdc6a01. The new sixth-cell witness comes from that check.** A cyclic exchange at distance $`s`$ pairs the ordinary exchanges at $`s`$ and $`L-s`$ with equal weights on a board of length $`L`$. On the following word every positive mixture of cyclic exchanges changing the profile raises at least one maximum at first order. This remains true with arbitrary real distances. Even allowing both weights to differ by a small amount, there is a positive lower bound on the total change required to improve the peak.
 
 ```text
 0000011010010111111011101110111000010000
@@ -33,11 +33,11 @@ Let $`M(q)`$ be the infimum of the integral of the **absolute** change in red he
  23.813&\lt\lim_{q\downarrow\alpha}
         \frac{M_{\mathrm{integer}}(q)}{q-\alpha}\lt23.814,
  \\ 0&\lt\lim_{q\downarrow\alpha}
-        \frac{M_{\mathrm{real}}(q)}{q-\alpha}\lt23.230 .
+        \frac{M_{\mathrm{real}}(q)}{q-\alpha}\lt23.128 .
  \end{aligned}
  \tag{2}
 ```
-The proof gives a variational formula for the real limit. The upper bound uses just half-cell distances. It does not assert their optimality.
+The proof gives a variational formula for the real limit. The improved upper bound uses sixth-cell distances. Their optimality is open.
 
 The [earlier range example](real-exchange-cutoff.md) is this very word. The range question restricts which distances can be used. Here all distances are available. The [earlier small-mass obstruction](local-exchange-mass.md) gave a necessary quadratic inequality at a range cutoff. We give a converse under a rank and strictness condition and track the cost when the columns vary. The starting ratio $`8/20`$ already exceeds published upper bounds. This is an obstruction to a proposed route to general exchange descent. Finite attainment and the exact minimum overlap remain open.
 
@@ -203,7 +203,17 @@ All original coefficients remain positive and all cell means are preserved. Call
  \tag{12}
 ```
 
-For either distance class let $`\Gamma`$ be the maximum of $`Q(u)`$ on its admissible measures. We have proved $`0\lt\Gamma\lt\infty`$. For integers it is $`Q(u_0)/H^2`$, and for reals it is at least $`Q(u_1)/H^2`$. We claim
+The [separate internal check](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8094751251) supplied a stronger witness $`u_6`$. Start again from $`x`$ and, for the following columns, add $`c/10^5`$ at $`s=i/6`$.
+```text
+i       2    8    9    15   21   22   27   28  32  33   182  188  195
+c    9974 4123 6249 12031 8146 2480 7139   78 921 1816 7520 8103 4620
+```
+For each $`s=j+h`$ with $`j`$ integral and $`0\lt h\lt1`$, subtract fractions $`1-h,h`$ of that amount at $`j,j+1`$ respectively, again ignoring distance zero. This preserves the cell means by interpolation. The checker verifies positivity of all retained coefficients, strict negativity at every maximizing sixth-grid knot outside $`I`$ and
+```math
+ Q(u_6)>Q(u_1),\qquad 23.127733\lt H\beta/Q(u_6)\lt23.127734 .
+```
+
+For either distance class let $`\Gamma`$ be the maximum of $`Q(u)`$ on its admissible measures. We have proved $`0\lt\Gamma\lt\infty`$. For integers it is $`Q(u_0)/H^2`$, and for reals it is at least $`Q(u_6)/H^2`$. We claim
 ```math
  \lim_{\delta\downarrow0}\frac{M(\alpha+\delta)}{\delta}
  =\frac{\beta}{H\Gamma}.
@@ -223,6 +233,6 @@ Both coefficients are positive. Projecting to integer distances commutes with re
 
 ## Verification and scope
 
-Run `python3 -I -O -B check_reflected_weights.py` here. The [standard-library checker](check_reflected_weights.py) reuses [the word and lag checks](check_real_exchange_cutoff.py). It verifies the determinant polynomial at eleven integers, sufficient by the degree bound ten, and checks the derivative sign and root bracket by rational intervals. It bisects the bracket sixty times. Cofactors from the last row and column are evaluated by interpolation at ten integers since their degrees are at most nine. Normalizing gives the two positive vectors in (4), and the nonzero cofactors certify rank nine. All strict inequalities, including (5), (12), and the signs at the half-grid knots, are checked with rational bounds. Exact zeros use the null equations and the projection identity. The finite move is checked with integer heights at denominator eleven, including mass, box and all signed knots.
+Run `python3 -I -O -B check_reflected_weights.py` here. The [standard-library checker](check_reflected_weights.py) reuses [the word and lag checks](check_real_exchange_cutoff.py). It verifies the determinant polynomial at eleven integers, sufficient by the degree bound ten, and checks the derivative sign and root bracket by rational intervals. It bisects the bracket sixty times. Cofactors from the last row and column are evaluated by interpolation at ten integers since their degrees are at most nine. Normalizing gives the two positive vectors in (4), and the nonzero cofactors certify rank nine. All strict inequalities, including (5), (12), and the signs at the half-grid and sixth-grid knots, are checked with rational bounds. Exact zeros use the null equations and the projection identity. The finite move is checked with integer heights at denominator eleven, including mass, box and all signed knots.
 
-The [geometric cyclic test](cyclic-slopes.md) and its short-sum checks through twenty cells motivated the question whether cyclic columns alone always permit a small decrease. The unrestricted [range cutoff](real-exchange-cutoff.md) and [integral estimate](local-exchange-mass.md) for this word did not impose reflection ratios. We reuse their input and the short-strip argument. The new conclusions are the local obstruction for the entire cyclic family, the distinction at the critical weight, and the different rates for integer and real distances. The result does not require breaking the pairing for a finite move on this example. It gives no universal finite construction. See the [source comparison](review.md) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278). Independent mathematical review is pending.
+The [geometric cyclic test](cyclic-slopes.md) and its short-sum checks through twenty cells motivated the question whether cyclic columns alone always permit a small decrease. The unrestricted [range cutoff](real-exchange-cutoff.md) and [integral estimate](local-exchange-mass.md) for this word did not impose reflection ratios. We reuse their input and the short-strip argument. The new conclusions are the local obstruction for the entire cyclic family, the distinction at the critical weight, and the different rates for integer and real distances. The result does not require breaking the pairing for a finite move on this example. It gives no universal finite construction. See the [source comparison](review.md) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278). The internal check was under the same GitHub login. External review remains open.
