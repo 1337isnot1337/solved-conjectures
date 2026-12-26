@@ -17,6 +17,12 @@ The constant $`c>0`$ depends only on the fixed data. The indices can change with
 
 We also count exact integer gap sizes. For each fixed $`T>0`$ and $`0\lt\eta\lt1`$, at least $`(1-\eta)T\log X/6`$ distinct integers up to $`T\log X`$ each occur as a gap at least $`c(T,\eta)X/(\log X)^2`$ times within $`(X,2X]`$ for every sufficiently large $`X`$. The qualifying integers can vary with $`X`$.
 
+## Frequent gaps near prescribed multiples
+
+Fix $`T>0`$. For every sufficiently large $`X`$ and every real $`2W_0\le d\le T\log X/3`$, a consecutive prime gap in $`(X,2X]`$ lies within an absolute constant $`W_0`$ of one of $`d,2d,3d`$. More generally, fix $`0\lt\eta\lt1`$ and take $`W_0(\eta)\le W\le\log X`$ and $`2W\le d\le T\log X/3`$. At least $`(1-\eta)W/2`$ distinct even sizes across those three radius-$`W`$ intervals each occur $`\gg_{T,\eta} XW^{k-2}/(\log X)^k`$ times, with $`k`$ absolute. The multiplier can vary. Erdős 5 remains open.
+
+The proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/MULTIPLES.md> also gives common base sizes for integer dilations in separately prescribed dyadic intervals. The review at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/MULTIPLES-REVIEW.md> compares Hugejile Liang's earlier frequency estimates and the four-location results.
+
 ## How the proofs fit together
 
 1. [Weighted chains](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/CHAINS.md) gives the first argument with five locations for one gap and $`8m^2+1`$ for longer chains. [Four locations](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/FOUR.md) sharpens the second factorial moment and gives the stated values of $`N`$.
