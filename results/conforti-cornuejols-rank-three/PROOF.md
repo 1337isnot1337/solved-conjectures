@@ -288,7 +288,7 @@ there is no counterexample in rank at most three.
 ## Scope and checks
 
 The [audit](AUDIT.md) records the author check and a second Codex review.
-There was no external refereeing or Lean verification. The proof permits shorter edges. It uses rank three
+There was no external refereeing; a [Lean formalization](FORMALIZATION.md), conditional on the idealness theorem, was added later. The proof permits shorter edges. It uses rank three
 to force a mate to contain the whole tight edge, and tracks the adjacent
 interior weights separately at the two endpoints. In the triangle argument the
 packing property is applied to a vertex deletion restriction, without assuming it for

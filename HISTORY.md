@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the rank-three Conforti–Cornuéjols reduction
+
+A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
+
 ## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
 
 The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).

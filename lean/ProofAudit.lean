@@ -18085,7 +18085,12 @@ run_cmd do
     `SobolewskiUlasException.sourceLayerEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_nonregular,
-    `SobolewskiUlasException.sobolewski_ulas]
+    `SobolewskiUlasException.sobolewski_ulas,
+    `ConfortiCornuejolsRankThree.exists_witness_of_not_mfmc,
+    `ConfortiCornuejolsRankThree.IsWitness.bounds,
+    `ConfortiCornuejolsRankThree.mfmc_of_triple_cover,
+    `ConfortiCornuejolsRankThree.mfmc_of_link_matching_le_three,
+    `ConfortiCornuejolsRankThree.mfmc_of_card_le_fifteen]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
