@@ -1,0 +1,43 @@
+{
+  "name": "All extremal sets for the triangle area ratio of Erdős, Purdy and Straus",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTriangleAreaRatio.equality_cases",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTriangleAreaRatio",
+      "title": "Positive triangle areas and their ratio",
+      "file": "Definitions/Def_Prove2MeTriangleAreaRatio.lean",
+      "natural_language_statement": "For a finite set S of points in the real plane, take the positive values of half the absolute determinant of q−p and r−p over all p, q and r in S. Repeated points and collinear triples contribute zero and are excluded from the set of areas. Say that S has area ratio x if its set of positive areas has least element t and greatest element T with x = T/t. A collinear set has no ratio.\n\nP. Erdős, G. Purdy and E. G. Straus, On a problem in combinatorial geometry, Discrete Mathematics 40 (1982), p. 45 after (1.1), <https://users.renyi.hu/~p_erdos/1982-09.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/EQUALITY.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/REVIEW.md>\n\nThe original examples and spacing conditions appear on page 51, <https://users.renyi.hu/~p_erdos/1982-09.pdf#page=7>.",
+      "source": "OpenAI Codex and Cinna Davis, All extremal sets for the triangle area ratio of Erdős, Purdy and Straus, https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/EQUALITY.md (problem source, P. Erdős, G. Purdy and E. G. Straus, On a problem in combinatorial geometry, Discrete Mathematics 40 (1982), p. 45 after (1.1), https://users.renyi.hu/~p_erdos/1982-09.pdf#page=1)",
+      "tags": [
+        "discrete-geometry",
+        "convex-geometry",
+        "triangles"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "61c42d4c0b19311aed91646ef53de402eae7c8b7b9720ddf99e74662addbb3b6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTriangleAreaRatio.equality_cases",
+      "title": "All extremal sets for the triangle area ratio of Erdős, Purdy and Straus",
+      "file": "missions/erdos-purdy-straus-equality/goal.lean",
+      "natural_language_statement": "For n ≥ 6 let k = ⌊(n−1)/2⌋. For every set S of n distinct points in the real plane and every real r, S has area ratio r with r ≤ k if and only if r = k and some invertible affine map sends S onto one of three types. The first has points (i,0) for integer i from 0 through k and n−k−1 points on y = 1 whose distinct first coordinates are pairwise separated by at least 1 and at most k. The second, at n = 7, consists of the origin and the three opposite pairs ±(1,0), ±(0,1), ±(1,1). The third, at n = 9, is the square grid {0,1,2}².\n\nP. Erdős, G. Purdy and E. G. Straus, On a problem in combinatorial geometry, Discrete Mathematics 40 (1982), p. 45 after (1.1), <https://users.renyi.hu/~p_erdos/1982-09.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/EQUALITY.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/REVIEW.md>\n\nThe original examples and spacing conditions appear on page 51, <https://users.renyi.hu/~p_erdos/1982-09.pdf#page=7>.",
+      "source": "OpenAI Codex and Cinna Davis, All extremal sets for the triangle area ratio of Erdős, Purdy and Straus, https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/EQUALITY.md (problem source, P. Erdős, G. Purdy and E. G. Straus, On a problem in combinatorial geometry, Discrete Mathematics 40 (1982), p. 45 after (1.1), https://users.renyi.hu/~p_erdos/1982-09.pdf#page=1)",
+      "tags": [
+        "discrete-geometry",
+        "convex-geometry",
+        "triangles"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c81faae97461ecc0e2e64a9c32fc915c16283d1817f98e9e8401c8e667a6c250"
+    }
+  ]
+}
