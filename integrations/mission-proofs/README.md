@@ -4,6 +4,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 
 - [First 130 goals](GOALS.md) and [64 more goals](GOALS-20261226.md)
 - [Supporting statements](SIDE-PROOFS.md) and [imported lemmas](SUPPORT.md)
+- [Other Lean sources and independent checks](OTHER-SOURCES.md)
 - [Proofs checked directly against the mission definitions](#proofs-checked-against-the-mission-definitions)
 
 Follow the statement link to see exactly what a proof covers. A mission can ask for a lemma, a special case or an earlier bound. The account on the submission identifies the contributor to Prove2Me. Some contributors ported proofs that other people had already written. The result pages, source headers and index give those credits separately.
@@ -127,6 +128,10 @@ The last of the 44 entries was added on 24 December. We ran the checker on it wi
 The last 13 of the 57 entries were also added on 24 December. We ran the checker on those 13 with the same Lean and Mathlib versions: all 13 declarations matched the original goal types and used only the three standard axioms, and their 26 definition and proof modules imported together and each passed a separate kernel replay. The contributor reports that all 57 entries and 104 modules passed in one run ([PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880)); we did not repeat that combined run.
 
 The last seven of the 64 entries were also added on 24 December. We ran the checker on those seven with the same Lean and Mathlib versions: all seven declarations matched the original goal types and used only the three standard axioms, and their 14 definition and proof modules imported together and each passed a separate kernel replay. The contributor reports that all 64 entries and 117 modules passed in one run ([PR #2884](https://github.com/1337isnot1337/solved-conjectures/pull/2884)); we did not repeat that combined run.
+
+On 26 December 2026 we checked the twelve supporting statements added in [#2915](https://github.com/1337isnot1337/solved-conjectures/pull/2915) and [#2916](https://github.com/1337isnot1337/solved-conjectures/pull/2916). We used the [combined source](https://github.com/1337isnot1337/solved-conjectures/tree/c40822b1134be8e313ade56706dcd0f8a0a379cd/integrations/mission-proofs) and the same Lean and Mathlib versions. All twelve declarations applied to the original mission types and used only the three standard axioms. All 23 modules imported together and passed separate kernel replays. The two Bessel statements share definitions. The upstream files produce linter warnings.
+
+When two theorem names end in the same word, use the full name with dots replaced by underscores for the second proof file. The checker prefers that name when present and rejects reusing a module. The [regression test](test_check_external_proofs.py) exercises both cases.
 
 Jaaaayden [reported](https://github.com/1337isnot1337/solved-conjectures/pull/2799) that a single replay of all modules ran out of memory at about 94 GB. The separate processes keep the joint import check and limit how many modules the checker replays at once.
 
