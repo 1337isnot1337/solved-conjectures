@@ -17,3 +17,11 @@ This answers the **almost-all** question in [problem 3 on page 68](https://users
 **Verification.** Written proof with finite cross-checks. No independent mathematical review.
 
 If you use this result, please credit the authors and cite [Cinna Davis’s project](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-676-square-density/proof.md). Please credit Paul Erdős for the questions.
+
+## Prove2Me submissions
+
+- [Uniform concentration of square-modulus hit counts](../../integrations/prove2me/missions/erdos-676-square-density/goal.lean) · [@vincentmele](https://prove2.me/submissions/4bd216fe-4e12-407f-8527-cec8d156c0ab) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/erdos-676-square-density.lean)
+
+  For each minimum multiplier a₀ ≥ 1 the finite concentration bound controls the fraction of integers from 1 to X whose square-modulus hit count differs from mass M ≥ 1 by at least ηM, uniformly over finite sets of bases m ≥ 2, widths 0 ≤ wₘ ≤ m² and 0 < η ≤ 1. @vincentmele ported @FarzanAhmedHossain’s Lean work on the square-modulus density criterion with Claude Opus 5.5 and the concentration estimate with Claude Opus 5.6. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/1c89e082fa817b82afa03e3e64b2510eb4d776d7/lean/Conjectures/Erdos676Concentration.lean) · [Initial bound](https://github.com/1337isnot1337/solved-conjectures/blob/b521d75d76acaef40f52282f3d6c088567981b7e/lean/Conjectures/Erdos676SquareDensity.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

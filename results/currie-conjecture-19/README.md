@@ -49,3 +49,11 @@ Optional checks, not run by CI: [`review/`](review) contains the standard-librar
 ## External Lean proof of the mission goal
 
 [Exact complexity and unattained exponent for every listed morphism](../../integrations/prove2me/missions/currie-conjecture-19/goal.lean) · [Lean proof](../../integrations/mission-proofs/all_source_images.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers all twenty words of the journal and arXiv versions, including the exact value of the critical exponent. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Exact complexity and unattained exponent for every listed morphism](../../integrations/prove2me/missions/currie-conjecture-19/goal.lean) · [@vincentmele](https://prove2.me/submissions/506e7034-6385-41f1-ba47-28c66bd61bb6) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/currie-conjecture-19.lean)
+
+  All twenty morphic words listed across the two versions of Currie’s conjecture have factor complexity 2n + 1 and unattained critical exponent 2 + 1/(λ² − 1), where 1 < λ < 2 and λ³ − 2λ² + λ − 1 = 0. @aadrianvv contributed the written proof and checks with Claude Opus 5.5. @Jaaaayden formalized the result with Claude Opus 5.6, and @vincentmele ported that proof to Prove2Me. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/f32cf5c053d911ff4a424daa104203f857d7f378/integrations/mission-proofs/all_source_images.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

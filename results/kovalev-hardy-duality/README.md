@@ -32,3 +32,11 @@ Both checkers use only Python's standard library and exact rational arithmetic. 
 ```
 
 The first independent mathematical review and the separate source/priority audit passed. **Lean status:** full. Lean proves the violation in every matrix order at least 500001, for the norms of the source and with no assumed theorem. [Formalization scope](FORMALIZATION.md). The current audit found no earlier resolution within its documented coverage.
+
+## Prove2Me submissions
+
+- [A strict lower-bound violation at every sufficiently large order](../../integrations/prove2me/missions/kovalev-hardy-duality/goal.lean) · [@vincentmele](https://prove2.me/submissions/e5ddb41f-26eb-4ef9-97c6-9a43fc3dd1bf) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/kovalev-hardy-duality.lean)
+
+  For every matrix order at least 500,001, a real diagonal matrix with positive entries violates the lower Hardy norm inequality in Kovalev’s Conjecture 6.1, refuting the conjunction and leaving the upper inequality open. @vincentmele ported @FarzanAhmedHossain’s Lean disproof with Claude Opus 5.6, which builds on the counterexample and earlier rational and fourth-moment certificates of OpenAI Codex and Cinna Davis. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/a09c59d2c725b7cc73ae64009b4318fb0e6e024e/lean/Conjectures/KovalevHardyDuality.lean) · [Rational certificate](https://github.com/1337isnot1337/solved-conjectures/blob/72c5ba2a0199b7e49432f7a038db831d24a78a6a/lean/Conjectures/KovalevRationalCertificate.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

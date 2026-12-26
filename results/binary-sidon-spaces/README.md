@@ -18,3 +18,11 @@ This also rules out an unbounded family of binary spaces at the critical dimensi
 **Verification.** Written proof with exact algebraic and small-field cross-checks. No independent referee. The proof of nonexistence does not depend on the script.
 
 **Lean status:** full. [`BinarySidonSpaces.lean`](../../lean/Conjectures/BinarySidonSpaces.lean) proves the nonexistence of binary Sidon spaces of dimension $`k`$ in dimension $`2k`$ for every $`k\ge4`$. [`BinarySidonCyclicCodes.lean`](../../lean/Conjectures/BinarySidonCyclicCodes.lean) proves the cyclic orbit code consequences and the examples in dimensions two and three. Only the standard axioms are used. See the [formalization scope](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [The unique binary cyclic code at distance 2k−2](../../integrations/prove2me/missions/binary-sidon-spaces/goal.lean) · [@vincentmele](https://prove2.me/submissions/0a2e6d77-1ec7-4b0b-a5fb-5445de431eca) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/binary-sidon-spaces.lean)
+
+  For every k ≥ 4, the only nonempty cyclic code of binary k-spaces in dimension 2k with subspace distance at least 2k − 2 is the subfield spread of size 2ᵏ + 1. @FarzanAhmedHossain formalized the binary Sidon and cyclic code results of OpenAI Codex and Cinna Davis with Claude Opus 5.5 and 5.6. @vincentmele added matrix entry lemmas and translated subspaces and scalar orbits to finite sets. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/925c4a7afb4fe8a18d7a894eddd86b14fc018547/lean/Conjectures/BinarySidonCyclicCodes.lean) · [Sidon spaces](https://github.com/1337isnot1337/solved-conjectures/blob/ea39c22348bf29a4c27251b80673565f82f67d09/lean/Conjectures/BinarySidonSpaces.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

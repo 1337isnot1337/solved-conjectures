@@ -108,6 +108,6 @@ If you use these results, please cite [Cinna Davis](https://itsdavis.com/) and t
 
 ## Prove2Me submissions
 
-- [Exact quantified certificate scope for forty sizes](../../integrations/prove2me/missions/shifted-lonely-runner-counterexamples/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_c5/hex_60/Sol_Prove2MeShiftedRunnerCertificates_uniform_margin_each_size.lean) · [@ichxorya](https://prove2.me/submissions/7c7d7a46-2283-4931-a01b-bb93e34f10a6) · 2026-12-16
+- [Exact quantified certificate scope for forty sizes](../../integrations/prove2me/missions/shifted-lonely-runner-counterexamples/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_c5/hex_60/Sol_Prove2MeShiftedRunnerCertificates_uniform_margin_each_size.lean) · [@ichxorya](https://prove2.me/submissions/7c7d7a46-2283-4931-a01b-bb93e34f10a6) · 2026-12-16. @aadrianvv supplied certificates for 18–54 and the search tools, and @tomdif supplied certificates for 55–57. Xavier Callens had priority for 18–38. @ichxorya formalized the arc-cover certificates in Lean. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

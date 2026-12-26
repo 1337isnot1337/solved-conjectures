@@ -16,3 +16,11 @@ Minimality here concerns deleting the given classes. A smaller set of moduli may
 **Verification.** Written proof, self-audit and exact finite example. No independent mathematical review has occurred.
 
 **Lean status:** full. [`Erdos1188CoveringSystems.lean`](../../lean/Conjectures/Erdos1188CoveringSystems.lean) proves the new lower bounds for $`F(x)`$ and $`k(x)`$, and [`Erdos1188MartinsUpperBound.lean`](../../lean/Conjectures/Erdos1188MartinsUpperBound.lean) proves Martins’s upper bounds and both limits. Only the standard axioms are used. The statement on prescribing large moduli in the proof’s last section is not formalized. See the [formalization scope](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [Sharp counting and size limits for minimal distinct covers](../../integrations/prove2me/missions/erdos-1188-covering-systems/goal.lean) · [@vincentmele](https://prove2.me/submissions/2ffdce40-4308-49df-876b-b06fc04cdbf7) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/erdos-1188-covering-systems.lean)
+
+  For minimal covering systems with distinct moduli from 2 to x, the logarithm of their count divided by x log x and their maximum number of classes divided by x both tend to 1 − log 2, answering Pedro Martins’s Question 6.7. Pedro Martins proved both upper bounds. @FarzanAhmedHossain formalized the lower bounds using Claude Opus 5.5 and the upper bounds and limits using Claude Opus 5.6. @vincentmele ported the proofs to the mission definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/008a1e48606a89fd39baa4c22cd14b9901707423/lean/Conjectures/Erdos1188MartinsUpperBound.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

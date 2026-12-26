@@ -38,6 +38,6 @@ The [maintainer’s mathematical review and exact replay](https://github.com/133
 
 ## Prove2Me submissions
 
-- [Quantitative limsup bounds at every fixed edge density](../../integrations/prove2me/missions/brown-cameron-random-independence/goal.lean) · [Lean port](../../integrations/mission-proofs/live/brown-cameron-random-independence.lean) · [@vincentmele](https://prove2.me/theorems/ed2c97e7-2402-5db2-acf0-a86f962d0159?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Quantitative limsup bounds at every fixed edge density](../../integrations/prove2me/missions/brown-cameron-random-independence/goal.lean) · [Lean port](../../integrations/mission-proofs/live/brown-cameron-random-independence.lean) · [@vincentmele](https://prove2.me/submissions/b52aaf24-f6b6-4a16-877e-19995529a341) · 2026-12-21. Adam Benazouz (@adamben04) contributed the mathematical disproof. Claude Opus 5.5 is credited on the original Lean formalization, integrated by Cinna Davis. @vincentmele ported it and added W3Bridge for the edge-set probability model. [Source](https://github.com/1337isnot1337/solved-conjectures/commit/f448c34ace61037ce6058dbc516a2b83088a2f15)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

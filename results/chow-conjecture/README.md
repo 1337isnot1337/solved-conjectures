@@ -60,6 +60,12 @@ For the Yang–Zhang weight counting negative entries in positions two through t
 
 ## Prove2Me submissions
 
-- [Strict consecutive interlacing from rank three](../../integrations/prove2me/missions/chow-strict-type-d-interlacing/goal.lean) · [Lean port](../../integrations/mission-proofs/live/chow-strict-type-d-interlacing.lean) · [@vincentmele](https://prove2.me/theorems/bf16bdeb-d472-5f10-ae92-7132fef1f891?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Strict consecutive interlacing from rank three](../../integrations/prove2me/missions/chow-strict-type-d-interlacing/goal.lean) · [Lean port](../../integrations/mission-proofs/live/chow-strict-type-d-interlacing.lean) · [@vincentmele](https://prove2.me/submissions/6e610398-6bde-4a2d-81dc-50572004791a) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/Chow.lean).
+
+**Supporting statements**
+
+- [The rank-two boundary has a common root](../../integrations/prove2me/missions/chow-strict-type-d-interlacing/common-root-rank-two.lean) · [@ichxorya](https://prove2.me/submissions/1273cc6b-5bcb-433b-a6db-90d9201f5556) · 2026-12-11 · [Lean proof](../../integrations/mission-proofs/live/side/chow-strict-type-d-interlacing/common-root-rank-two.lean)
+
+  The ordinary type-D Eulerian polynomial at rank two is (X + 1)², and the rank-three polynomial also vanishes at −1. @ichxorya counted even-signed permutations by descents in Lean. This is the boundary case in OpenAI Codex and Cinna Davis’s account of Chow’s question. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

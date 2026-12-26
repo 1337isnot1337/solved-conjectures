@@ -13,4 +13,10 @@
 
 - [Equinumerosity of lattice points in all integral dilations](../../integrations/prove2me/missions/athanasiadis-chapoton-polar-duality/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_cf/hex_2c/Sol_Prove2MeAthanasiadisChapotonPolar_all_dilations.lean) · [@N3thunt3r69](https://prove2.me/submissions/0875d80a-5ec7-417b-b76f-36a907e92647) · 2026-12-18. Credits the written proof for the gauge and transfer coordinates.
 
+**Supporting statements**
+
+- [A lattice-preserving homogeneous homeomorphism](../../integrations/prove2me/missions/athanasiadis-chapoton-polar-duality/geometric-transfer.lean) · [@vincentmele](https://prove2.me/submissions/e5561ff8-c30c-47c2-b44d-91f6b3369eaf) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/athanasiadis-chapoton-polar-duality/geometric-transfer.lean)
+
+  For every finite preorder, a positively homogeneous homeomorphism of the ambient real coordinate space carries its polar polytope onto the polar of the reverse preorder and maps the integer lattice onto itself. OpenAI Codex and Cinna Davis used Luo’s gauge and Stanley’s transfer. @AlexisFimeyer formalized the argument in Lean. @vincentmele ported the four modules and proved the two definitions of the polar agree. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/AthanasiadisChapotonPolar.lean)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -29,3 +29,11 @@ Computer-assisted proof by OpenAI Codex in Cinna Davis’s research project. The
 ## External Lean proof of the mission goal
 
 [The independent-set cut inequality for Erdős 1033](../../integrations/prove2me/missions/erdos-1033-triangle-degree-sums/goal.lean) · [Lean proof](../../integrations/mission-proofs/sharp_cut_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the earlier [cut inequality](cut.md): if a nonempty independent set has mean degree at least $`n/2`$ and every edge outside it has degree sum at most $`yn`$ minus that mean, the graph has at most $`n^2/4`$ edges. It is a complementary result, not a step of the [written proof](PROOF.md). Erdős Problem 1033 itself is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [The independent-set cut inequality for Erdős 1033](../../integrations/prove2me/missions/erdos-1033-triangle-degree-sums/goal.lean) · [@1-13rm0d](https://prove2.me/submissions/9c721c24-f344-4bea-ba50-d0da40179e09) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/erdos-1033-triangle-degree-sums.lean)
+
+  An n-vertex graph has at most n²/4 edges if some nonempty independent set has mean degree D ≥ n/2 and every edge outside it has endpoint degree sum at most yn − D for Wouter CvB’s optimized constant y. @1-13rm0d proved the cut inequality in Lean. The written argument is from OpenAI Codex in Cinna Davis’s project and uses Wouter CvB’s optimization of the butterfly construction by rickyc and ChatGPT. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/erdos-1033-triangle-degree-sums/cut.md) · [Separate mission proof](https://github.com/1337isnot1337/solved-conjectures/blob/9fb95d5cd3bea7088f1a15a579139a05ac2a9b7f/integrations/mission-proofs/sharp_cut_bound.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

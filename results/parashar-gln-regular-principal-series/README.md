@@ -11,3 +11,11 @@ If you use this proof, please cite Cinna Davis’s project and this result recor
 ## External Lean proof of the mission goal
 
 [Two triangular rigidity statements for regular principal series](../../integrations/prove2me/missions/parashar-gln-regular-principal-series/goal.lean) · [Lean proof](../../integrations/mission-proofs/triangular.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. These are the two parts of Lemma 3 of the written proof, an elementary step, over any commutative ring. They concern the matrix with a given diagonal, ones just above it and zeros elsewhere. A matrix that intertwines it with an upper-triangular matrix of the same diagonal, or whose commutator with it is strictly upper triangular, is itself upper triangular. The representation theory of the conjecture is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Two triangular rigidity statements for regular principal series](../../integrations/prove2me/missions/parashar-gln-regular-principal-series/goal.lean) · [@vincentmele](https://prove2.me/submissions/cf931fb6-b48d-4cd8-827b-93c8109738f5) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/parashar-gln-regular-principal-series.lean)
+
+  Over any commutative ring, a matrix is upper triangular if it intertwines the unit-superdiagonal bidiagonal matrix with an upper triangular matrix of the same diagonal, or if its commutator with the bidiagonal matrix is strictly upper triangular. @vincentmele formalized both parts of Lemma 3 in the proof of Parashar’s conjecture by OpenAI Codex and Cinna Davis. Jaaaayden contributed a separate Lean proof with Claude Opus 5.6. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/2d78bafe10f8ea191572412151d171c99f658f22/results/parashar-gln-regular-principal-series/PROOF.md) · [Separate mission proof](https://github.com/1337isnot1337/solved-conjectures/blob/9fb95d5cd3bea7088f1a15a579139a05ac2a9b7f/integrations/mission-proofs/triangular.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -14,7 +14,7 @@ If you use this classification, please cite Cinna Davis’s project and the resu
 
 ## Prove2Me submissions
 
-- [The binomial bound holds exactly outside three indices](../../integrations/prove2me/missions/erdos-1095-uniform-lcm/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_55/hex_95/Sol_Prove2MeErdos1095_exact_exceptions.lean) · [@bhiaibogf](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) · 2026-12-11. Includes Ethan Yang’s sieve. See the [analytic dependency](../../integrations/mission-proofs/SUPPORT.md#schoenfeld-bound).
+- [The binomial bound holds exactly outside three indices](../../integrations/prove2me/missions/erdos-1095-uniform-lcm/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_55/hex_95/Sol_Prove2MeErdos1095_exact_exceptions.lean) · [@bhiaibogf](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) · 2026-12-11. Includes Ethan Yang’s sieve. See the [analytic dependency](../../integrations/mission-proofs/SUPPORT.md#schoenfeld-bound). @bhiaibogf adapted Ethan Yang’s Lean arithmetic and sieve and used Cinna Davis’s exact-exceptions result for the finite certificates, with the Schoenfeld bound supplied through @Johan Mercedes’s analytic development. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/erdos-1095-uniform-lcm/README.md)
 
 The mission classifies the three exceptions 2, 3 and 6.
 

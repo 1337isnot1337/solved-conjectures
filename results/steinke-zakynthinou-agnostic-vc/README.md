@@ -70,6 +70,6 @@ The authors advertised **US$500** for a proof and **US$300** for a disproof of C
 
 ## Prove2Me submissions
 
-- [The same proper learner meets both exact fixed-pool bounds](../../integrations/prove2me/missions/steinke-zakynthinou-agnostic-vc/goal.lean) · [Lean port](../../integrations/mission-proofs/live/steinke-zakynthinou-agnostic-vc.lean) · [@vincentmele](https://prove2.me/theorems/e204f600-9eec-5188-8ece-09aa3ee3de9b?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [The same proper learner meets both exact fixed-pool bounds](../../integrations/prove2me/missions/steinke-zakynthinou-agnostic-vc/goal.lean) · [Lean port](../../integrations/mission-proofs/live/steinke-zakynthinou-agnostic-vc.lean) · [@vincentmele](https://prove2.me/submissions/dcfc72f9-3b30-4533-977e-9bf2f3c69747) · 2026-12-21. OpenAI Codex supplied the proof and Cinna Davis curated and committed it with its Lean formalization. @vincentmele ported the proof and supplied the VC, empirical-error and information equivalences. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/AgnosticVC/FixedPairing.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

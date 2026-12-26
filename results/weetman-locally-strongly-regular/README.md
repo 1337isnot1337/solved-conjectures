@@ -13,3 +13,11 @@ Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Writt
 **Lean status:** partial. [`WeetmanLocalFinite.lean`](../../lean/Conjectures/WeetmanLocalFinite.lean) and its submodules prove the case $`\mu=1`$ for every $`\lambda`$, which includes the case proved here, and two ranges with $`\mu\ge2`$. No theorem is assumed. The remaining parameters with $`\mu\ge2`$, covered by Chen’s published theorem, are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 If you use this result, please credit G. M. Weetman for the question and Kaizhe Chen for the $`\mu>1`$ case. Cite [Cinna Davis](https://itsdavis.com/) and [the argument in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weetman-locally-strongly-regular/PROOF.md). For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+
+## Prove2Me submissions
+
+- [Weetman finiteness for local μ = 1 and positive λ](../../integrations/prove2me/missions/weetman-locally-strongly-regular/goal.lean) · [@vincentmele](https://prove2.me/submissions/dc653703-9e7a-4dad-b194-d9bc69c47457) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/weetman-locally-strongly-regular.lean)
+
+  A connected simple graph is finite if all its vertex links are finite, connected, noncomplete strongly regular graphs with the same parameters (v, k, λ, 1) and λ > 0. OpenAI Codex and Cinna Davis settled this case of G. M. Weetman’s question. Kaizhe Chen treated μ > 1. @vincentmele ported @FarzanAhmedHossain’s Lean proof with Claude Opus 5.6 and translated the local parameters to Mathlib’s strongly regular graph predicate. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/29185963dbcbe766081bbe0b26a83981e1023ad3/lean/Conjectures/WeetmanLocalFinite.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

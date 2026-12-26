@@ -23,3 +23,11 @@ The analytic proof uses no numerical tests or computer algebra. The independent 
 The complete proof passed independent internal review. No earlier resolution was found in the sources checked. Search limits and a later paper available only through an extracted version are recorded explicitly. The endpoint limits and crossing consequence are not separate resolution claims.
 
 **Lean status:** full. Lean proves the diagonal inequality on the open interval $(0,1)$ with no assumed theorem. It also proves Pollard’s integral formula and both endpoint limits. The bound on the crossing point is not formalized. [Lean scope](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [Comparison at every pair of parameters in the unit interval](../../integrations/prove2me/missions/ferreira-simon-diagonal/goal.lean) · [@vincentmele](https://prove2.me/submissions/0ae8d7bd-3aa4-4a88-932d-53f7992080eb) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/ferreira-simon-diagonal.lean)
+
+  For all 0 < a < b < 1, the diagonal Mittag–Leffler values satisfy E_{a,a}(−1) < E_{b,b}(−1), proving Ferreira–Simon Remark 5(b). @AlexisFimeyer formalized the integral comparison. @FarzanAhmedHossain proved Pollard’s representation with Claude Opus 5.6 using Laplace uniqueness lemmas adapted from @soup. @vincentmele combined and ported the proofs. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/5ccd1c9ba25c19d010373436f2258577fdd1487b/lean/Conjectures/FerreiraSimonPollard.lean) · [Conditional reduction](https://github.com/1337isnot1337/solved-conjectures/blob/8a5932101500ef24c04dd2dca8a873c34ccc9022/lean/Conjectures/FerreiraSimonDiagonal.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

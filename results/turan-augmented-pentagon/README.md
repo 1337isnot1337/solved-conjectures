@@ -49,3 +49,11 @@ python3 -I -B results/turan-augmented-pentagon/verify_checksum.py
 
 The [audit](REVIEW.md) records the calculations, earlier ingredients,
 source comparison and scope of the search.
+
+## Prove2Me submissions
+
+- [An upper bound for augmented three-chromatic graphs](../../integrations/prove2me/missions/turan-augmented-pentagon/goal.lean) · [@vincentmele](https://prove2.me/submissions/d0dbae7e-fb26-441b-826c-075440ba3636) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/turan-augmented-pentagon.lean)
+
+  For each fixed r ≥ 2, finite graph of chromatic number three and ε > 0, every sufficiently large r-uniform hypergraph avoiding its common-stem augmentation has edge density at most 1/r + ε. OpenAI Codex and Cinna Davis proved the general bounds. @vincentmele ported @FarzanAhmedHossain’s Lean work with Claude Opus 5.5 and 5.6, identified the two definitions of a copy and derived the finite upper bound. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/d2f3068195c6c5f58b4197a619e16fd4af1434f0/lean/Conjectures/TuranAugmentedPentagonDensity.lean) · [Initial bound](https://github.com/1337isnot1337/solved-conjectures/blob/e99d0c81752a7afc6b597f631c8f26219d8020a8/lean/Conjectures/TuranAugmentedPentagon.lean) · [Growing facets](https://github.com/1337isnot1337/solved-conjectures/blob/8a0422aca54c812796c40650724a3916e17ffd54/lean/Conjectures/TuranGrowingFacets.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

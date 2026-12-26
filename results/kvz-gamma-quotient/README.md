@@ -88,6 +88,6 @@ Coordination: [issue 97](https://github.com/1337isnot1337/solved-conjectures/iss
 
 ## Prove2Me submissions
 
-- [Exact positive, zero and negative cases for each minor](../../integrations/prove2me/missions/kvz-gamma-quotient/goal.lean) · [Lean port](../../integrations/mission-proofs/live/kvz-gamma-quotient.lean) · [@vincentmele](https://prove2.me/theorems/09092e83-9f84-5cb9-b113-8d1525d1ccc8?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Exact positive, zero and negative cases for each minor](../../integrations/prove2me/missions/kvz-gamma-quotient/goal.lean) · [Lean port](../../integrations/mission-proofs/live/kvz-gamma-quotient.lean) · [@vincentmele](https://prove2.me/submissions/36d98a26-9941-47e5-9e5a-f0c395d3cb5d) · 2026-12-20. @vincentmele ported the repository’s Lean proof and translated the signature product and three-way sign comparison. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/KVZGamma.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

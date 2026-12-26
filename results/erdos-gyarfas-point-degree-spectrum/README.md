@@ -10,6 +10,12 @@ If you use this bound, please credit the authors of the work you use and cite bo
 
 ## Prove2Me submissions
 
-- [Explicit point-degree bound in every finite linear space](../../integrations/prove2me/missions/erdos-gyarfas-point-degree-spectrum/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_35/hex_14/Sol_Prove2MePointDegreeSpectrum_uniform_linear_deficit.lean) · [@ichxorya](https://prove2.me/submissions/43141d28-55e4-4b38-a337-a6e1e7ff48bb) · 2026-12-16
+- [Explicit point-degree bound in every finite linear space](../../integrations/prove2me/missions/erdos-gyarfas-point-degree-spectrum/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_35/hex_14/Sol_Prove2MePointDegreeSpectrum_uniform_linear_deficit.lean) · [@ichxorya](https://prove2.me/submissions/43141d28-55e4-4b38-a337-a6e1e7ff48bb) · 2026-12-16. @ichxorya formalized the repository’s written degree-comparison argument. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/PROOF.md)
+
+**Supporting statements**
+
+- [Degree deficit for actual planar configurations](../../integrations/prove2me/missions/erdos-gyarfas-point-degree-spectrum/planar-linear-deficit.lean) · [@ichxorya](https://prove2.me/submissions/e8e8ca8c-2b76-4fb7-8d96-4ad0f7cc58f3) · 2026-12-16 · [Lean proof](../../integrations/mission-proofs/live/side/erdos-gyarfas-point-degree-spectrum/planar-linear-deficit.lean)
+
+  For any n ≥ 3 distinct points in the real plane, the number of distinct point degrees, counting the spanned lines through each point, is at most (16n − 13)/17. @ichxorya extended their Lean proof of Cinna Davis’s finite linear-space bound to real planar sets, handling collinear sets separately. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

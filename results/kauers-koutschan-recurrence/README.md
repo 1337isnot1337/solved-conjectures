@@ -27,6 +27,12 @@ Kauers and Koutschan guessed the recurrence from enumeration data. Matsuo comput
 
 ## Prove2Me submissions
 
-- [The original conjectured operator annihilates the exact count](../../integrations/prove2me/missions/kauers-koutschan-recurrence/goal.lean) · [Lean port](../../integrations/mission-proofs/live/kauers-koutschan-recurrence.lean) · [@vincentmele](https://prove2.me/theorems/635e8631-acae-5800-96c7-b4238860f63c?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [The original conjectured operator annihilates the exact count](../../integrations/prove2me/missions/kauers-koutschan-recurrence/goal.lean) · [Lean port](../../integrations/mission-proofs/live/kauers-koutschan-recurrence.lean) · [@vincentmele](https://prove2.me/submissions/6b66ffaf-e268-4c6a-8c6d-a9f8fffae1f4) · 2026-12-20. @vincentmele ported the repository’s Lean proof and polynomial certificate, matched the counting and coefficient definitions and transferred the rational identity to the integers. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/KauersKoutschanConjecture.lean)
+
+**Supporting statements**
+
+- [The certified alternate recurrence](../../integrations/prove2me/missions/kauers-koutschan-recurrence/alternate-order-thirteen.lean) · [@vincentmele](https://prove2.me/submissions/0b9f3524-90c0-4c36-b190-75a28fb106ba) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/kauers-koutschan-recurrence/alternate-order-thirteen.lean)
+
+  For every n ≥ 0, the number of permutations of n elements with no rise of exactly two across positions two apart satisfies the factorized Spahn–Zeilberger order-thirteen recurrence for A189281, the alternate operator in Challenge 1. Spahn and Zeilberger published the operator, factorized by Mark van Hoeij. Cinna Davis committed the proof and Lean formalization in the collection curated with OpenAI Codex. @vincentmele ported 38 modules and added the permutation-count and recurrence bridges. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/KauersKoutschanSupplement.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

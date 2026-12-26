@@ -68,6 +68,6 @@ Optional checks, not run by CI, all standard library and locating their files re
 
 ## Prove2Me submissions
 
-- [All parameters g≥6 give Δ+2/3 at degree Δ=4g+3](../../integrations/prove2me/missions/circular-index-upper-half-delta-3-mod-4/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-delta-3-mod-4.lean) · [@vincentmele](https://prove2.me/theorems/e3598f97-e33e-555e-b55b-a5adc78bc395?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). @aadrianvv contributed the construction and certificates.
+- [All parameters g≥6 give Δ+2/3 at degree Δ=4g+3](../../integrations/prove2me/missions/circular-index-upper-half-delta-3-mod-4/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-delta-3-mod-4.lean) · [@vincentmele](https://prove2.me/submissions/5aad920e-9869-46b2-8dfc-b8b97c19c4bf) · 2026-12-21. @aadrianvv contributed the construction and certificates. @aadrianvv supplied the three-block construction and SAT certificates. @vincentmele ported the repository’s Lean proof and added a certified table checker for nine graphs and faster proofs of the base-pair and separation lemmas. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/CircularThreeBlockTheorems.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

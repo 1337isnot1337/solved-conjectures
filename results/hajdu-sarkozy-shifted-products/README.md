@@ -18,6 +18,6 @@ The proof works more generally for a summable union of scaled shifted-power sets
 
 ## Prove2Me submissions
 
-- [Every exponent pair in the conjecture](../../integrations/prove2me/missions/hajdu-sarkozy-shifted-products/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hajdu-sarkozy-shifted-products.lean) · [@vincentmele](https://prove2.me/theorems/ffa5a78d-f2d0-59b4-b186-b9478803bedc?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Every exponent pair in the conjecture](../../integrations/prove2me/missions/hajdu-sarkozy-shifted-products/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hajdu-sarkozy-shifted-products.lean) · [@vincentmele](https://prove2.me/submissions/735ec670-66e5-45a6-9e22-93fb1cf263cd) · 2026-12-20. Cinna Davis recorded the proof, using Gyarmati’s crossed-products method, earlier Hajdu–Sárközy cases and C. H. Yip’s graph and geometric-bin methods. @vincentmele ported the repository’s Lean proof. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HajduSarkozyProducts.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -28,6 +28,6 @@ Complete formalization of the threshold theorem for the recursively defined game
 
 ## Prove2Me submissions
 
-- [Exact threshold and bounded counterexample below it](../../integrations/prove2me/missions/cut-family-b/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_6d/hex_fc/Sol_Prove2MeCutFamilyBSharpThreshold_sharp_threshold.lean) · [@ichxorya](https://prove2.me/submissions/38c8bca2-ef01-4961-b207-3e952788cf1f) · 2026-12-17. Reuses Lean code from this repository.
+- [Exact threshold and bounded counterexample below it](../../integrations/prove2me/missions/cut-family-b/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_6d/hex_fc/Sol_Prove2MeCutFamilyBSharpThreshold_sharp_threshold.lean) · [@ichxorya](https://prove2.me/submissions/38c8bca2-ef01-4961-b207-3e952788cf1f) · 2026-12-17. Reuses Lean code from this repository. @ichxorya ported Cinna Davis’s six-module Lean development and added CutBridge to translate the option and Sprague–Grundy definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CutFamilyTheorem.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

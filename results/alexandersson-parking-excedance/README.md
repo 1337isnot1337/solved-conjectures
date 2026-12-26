@@ -16,6 +16,6 @@ Run `python3 results/alexandersson-parking-excedance/verify.py` from the reposit
 
 ## Prove2Me submissions
 
-- [The actual parking-word enumerator has a nonreal root](../../integrations/prove2me/missions/alexandersson-parking-excedance/goal.lean) · [Lean port](../../integrations/mission-proofs/live/alexandersson-parking-excedance.lean) · [@vincentmele](https://prove2.me/theorems/5b87cb1a-ef3a-511c-bf92-e14287310872?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [The actual parking-word enumerator has a nonreal root](../../integrations/prove2me/missions/alexandersson-parking-excedance/goal.lean) · [Lean port](../../integrations/mission-proofs/live/alexandersson-parking-excedance.lean) · [@vincentmele](https://prove2.me/submissions/3078d0eb-9167-407f-994d-f722e9efa7be) · 2026-12-20. OpenAI Codex and Cinna Davis supplied the mathematical argument. AlexisFimeyer formalized it in Lean, using Cinna Davis’s word model and Laguerre certificate. Lyra reduced the certificate’s memory requirements. @vincentmele ported the five modules and proved the polynomial identification. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/AlexanderssonParkingExcedance.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

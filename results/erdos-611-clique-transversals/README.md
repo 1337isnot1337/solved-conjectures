@@ -45,4 +45,10 @@ If you use these results, please credit the problem authors and Cinna Davis’s 
 
 This goal gives a near-linear lower bound. The current result proves a stronger linear lower bound.
 
+**Supporting statements**
+
+- [A sublinear transversal bound for induced-biclique-free graphs](../../integrations/prove2me/missions/erdos-611-clique-transversals/induced-biclique-upper-bound.lean) · [@soup](https://prove2.me/submissions/5bd7037c-1c63-41de-a318-9946c3b98810) · 2026-12-18 · [Lean proof](../../integrations/mission-proofs/live/side/erdos-611-clique-transversals/induced-biclique-upper-bound.lean)
+
+  For fixed integers s,t ≥ 2 and 0 < c < 1, every sufficiently large n-vertex graph with no induced complete bipartite graph K(s,t) has a set of O(n / log log n) vertices meeting every maximal independent set of size at least cn. @soup formalized Cinna Davis’s induced-biclique bound for the Bollobás–Erdős–Tuza problem. Jaaaayden contributed a separate Lean proof with Claude Opus 5.6. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/09e0daa78c5e9162ace331c85de4bb282c954b39/results/erdos-611-clique-transversals/INDUCED-BICLIQUES.md) · [Separate proof](https://github.com/1337isnot1337/solved-conjectures/blob/096db225844bf2959c018cc36616ed6cec8fed30/integrations/mission-proofs/induced_biclique_upper_bound.lean)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

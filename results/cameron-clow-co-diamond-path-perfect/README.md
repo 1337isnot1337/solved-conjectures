@@ -24,6 +24,6 @@ Erdős–Hajnal odd-cycle problem.
 
 ## Prove2Me submissions
 
-- [Exact co-diamond-free path-perfect assertion](../../integrations/prove2me/missions/cameron-clow-co-diamond-path-perfect/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f8/hex_67/Sol_Prove2MeCoDiamondPathPerfect_co_diamond_path_perfect.lean) · [@N3thunt3r69](https://prove2.me/submissions/f3526cf6-e6bc-45a4-b8b1-6b39abfd45ee) · 2026-12-18
+- [Exact co-diamond-free path-perfect assertion](../../integrations/prove2me/missions/cameron-clow-co-diamond-path-perfect/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f8/hex_67/Sol_Prove2MeCoDiamondPathPerfect_co_diamond_path_perfect.lean) · [@N3thunt3r69](https://prove2.me/submissions/f3526cf6-e6bc-45a4-b8b1-6b39abfd45ee) · 2026-12-18. @N3thunt3r69 adapted the repository’s critical-subgraph reduction and coloring witness, replacing the connectivity and Hall arguments with a longest-path successor injection. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-co-diamond-path-perfect/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

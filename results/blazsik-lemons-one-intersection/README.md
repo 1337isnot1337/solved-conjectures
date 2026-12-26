@@ -31,6 +31,6 @@ If you use these results, please credit the authors of the original problem and 
 
 ## Prove2Me submissions
 
-- [A proper weak coloring rainbow in every prescribed block](../../integrations/prove2me/missions/blazsik-lemons-one-intersection/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_c7/Sol_Prove2MeBlazsikLemonsRainbowBlocks_rainbow_blocks.lean) · [@ichxorya](https://prove2.me/submissions/e59e273b-7429-4929-ae9c-756a37f61699) · 2026-12-16
+- [A proper weak coloring rainbow in every prescribed block](../../integrations/prove2me/missions/blazsik-lemons-one-intersection/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_c7/Sol_Prove2MeBlazsikLemonsRainbowBlocks_rainbow_blocks.lean) · [@ichxorya](https://prove2.me/submissions/e59e273b-7429-4929-ae9c-756a37f61699) · 2026-12-16. @ichxorya followed the repository’s written proof and formalized the required case of Blázsik and Lemons’ Theorem 1.4 using a queue-free invariant. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blazsik-lemons-one-intersection/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

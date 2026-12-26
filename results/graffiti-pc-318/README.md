@@ -46,6 +46,6 @@ See the [exact statements and local receipts](LEAN.md), the
 
 ## Prove2Me submissions
 
-- [Total dominating pairs and the common minimum size](../../integrations/prove2me/missions/graffiti-pc-318/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_d9/Sol_Prove2MeGraffiti318_conjecture_318.lean) · [@ichxorya](https://prove2.me/submissions/ec0787a5-a14d-42df-b622-3c9519cca92d) · 2026-12-16
+- [Total dominating pairs and the common minimum size](../../integrations/prove2me/missions/graffiti-pc-318/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_d9/Sol_Prove2MeGraffiti318_conjecture_318.lean) · [@ichxorya](https://prove2.me/submissions/ec0787a5-a14d-42df-b622-3c9519cca92d) · 2026-12-16. @JesterInABarrel shared the original argument through ChatGPT. @ichxorya independently formalized it in Lean. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/graffiti-pc-318/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

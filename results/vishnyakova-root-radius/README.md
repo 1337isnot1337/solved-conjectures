@@ -48,6 +48,12 @@ The combined repository gate remains a separate pending check.
 
 ## Prove2Me submissions
 
-- [Uniform sharpened disk for every weight and degree](../../integrations/prove2me/missions/vishnyakova-root-radius/goal.lean) · [Lean port](../../integrations/mission-proofs/live/vishnyakova-root-radius.lean) · [@vincentmele](https://prove2.me/theorems/664f9d2e-4c96-50ae-a3c9-49c1cc390a42?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Uniform sharpened disk for every weight and degree](../../integrations/prove2me/missions/vishnyakova-root-radius/goal.lean) · [Lean port](../../integrations/mission-proofs/live/vishnyakova-root-radius.lean) · [@vincentmele](https://prove2.me/submissions/35b4ae38-be38-4593-84e5-24f5ff12d0b7) · 2026-12-20. The repository’s argument extends the equal-parameter tridiagonal argument in the 10m-u interpolation report. @vincentmele ported the Lean proof and identified the interpolation and coefficient-pairing definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/VishnyakovaDisk.lean)
+
+**Supporting statements**
+
+- [Attainment of the maximum unshifted root modulus](../../integrations/prove2me/missions/vishnyakova-root-radius/sharp-radius.lean) · [@kaiyue](https://prove2.me/submissions/e77fcdf5-804a-4aa9-828c-841536609180) · 2026-12-14 · [Lean proof](../../integrations/mission-proofs/live/side/vishnyakova-root-radius/sharp-radius.lean)
+
+  For every degree n ≥ 1 and real weight b > 0, taking all n interpolation parameters equal to 1 yields the root −(n−1+b), establishing attainment of the claimed radius without proving the universal disk bound. @kaiyue formalized the sharpness witness in Cinna Davis’s weighted radius proof using the finite Chu–Vandermonde identity. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/21ea77089d0b0d0001acf03c890e641965f56289/results/vishnyakova-root-radius/PROOF.md) · [Full radius theorem](https://github.com/1337isnot1337/solved-conjectures/blob/7aaa11001ae4d0bfcfb64f63794f5a116914d011/lean/Conjectures/VishnyakovaExtremal.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

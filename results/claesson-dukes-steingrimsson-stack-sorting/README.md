@@ -17,3 +17,11 @@ This proves [Conjecture 2.4](https://arxiv.org/abs/0812.0143v2) in *Permutations
 ## External Lean proof of the mission goal
 
 [Exact formula at every order n≥8](../../integrations/prove2me/missions/claesson-dukes-steingrimsson-stack-sorting/goal.lean) · [Lean proof](../../integrations/mission-proofs/count_at_most_n_minus_five.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the form with at most n − 5 passes. The exact-depth form is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Exact formula at every order n≥8](../../integrations/prove2me/missions/claesson-dukes-steingrimsson-stack-sorting/goal.lean) · [@vincentmele](https://prove2.me/submissions/f75a03d7-cc62-47cd-9d2f-2747ebf2c2a2) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/claesson-dukes-steingrimsson-stack-sorting.lean)
+
+  For every n ≥ 8, the number of permutations sorted in at most n−5 passes through West’s stack equals (n−5)! times the conjectured quintic divided by 60. @aadrianvv prepared the written proof with GPT-6.2 Sol using Jerry Zhang’s filtered-prefix reduction. Jaaaayden formalized the count with Claude Opus 5.6. @vincentmele renamed the final theorem for Prove2Me. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/f32cf5c053d911ff4a424daa104203f857d7f378/integrations/mission-proofs/count_at_most_n_minus_five.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

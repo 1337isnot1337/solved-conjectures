@@ -23,3 +23,11 @@ The [recurrence obstruction](ties.md) applies to every bounded integer-valued ra
 Both proofs are mathematical arguments. The exact examples illustrate the construction. The results are self-reviewed, with no independent review. They do not determine the minimum number of faces or the minimum order of a tournament with Schütte's property.
 
 If you use these proofs, please credit the authors, cite [Cinna Davis](https://itsdavis.com/) and the [particular argument or check](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/jeffries-dice-tournaments) you use, and cite the original questions. For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+
+## Prove2Me submissions
+
+- [Infinitely many tied comparisons force a symmetric law](../../integrations/prove2me/missions/jeffries-dice-tournaments/goal.lean) · [@vincentmele](https://prove2.me/submissions/6c6ec012-d246-4e26-880a-987587fd8814) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/jeffries-dice-tournaments.lean)
+
+  For a finitely supported integer law, equal chances of positive and negative sums of independent copies at infinitely many positive roll counts force symmetry about zero and equal chances at every positive roll count. OpenAI Codex and Cinna Davis proved the recurrence obstruction. @vincentmele adapted @FarzanAhmedHossain’s Lean proof with Claude Sonnet 5.5 to the mission’s imbalance definition. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/6a56648169d6b013f2035dd715849a17ebb5ea13/lean/Conjectures/JeffriesDiceTournaments/TiesHardStep.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

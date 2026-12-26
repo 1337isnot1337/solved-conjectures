@@ -36,3 +36,11 @@ Written proofs, without independent review of this work or external
 refereeing. The failure of convergence, with the constants 13 and 131, is
 [proved in Lean](FORMALIZATION.md) for a simpler compound Poisson process.
 The process with Brownian noise and the general comparison are not formalized.
+
+## Prove2Me submissions
+
+- [Oscillation of Rivero’s exponential-functional tail ratio](../../integrations/prove2me/missions/rivero-tail-equivalence/goal.lean) · [@vincentmele](https://prove2.me/submissions/eeb542b0-e8b0-41a9-a565-03a48444e607) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/rivero-tail-equivalence.lean)
+
+  For a compound Poisson process drifting almost surely to minus infinity, the exponential-functional to maximum tail ratio has limits below 13 along 2^(n²) − 1 and above 131 along 2^(n²) + 1, disproving Rivero’s conjecture. OpenAI Codex and Cinna Davis gave a counterexample with Brownian noise. @FarzanAhmedHossain used Claude Sonnet 5.6 to formalize a counterexample for a simpler process with discrete jumps. @vincentmele ported that proof. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/6520012dac663686f43f0b95268d6f29c12eaef4/lean/Conjectures/RiveroTailOscillation.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

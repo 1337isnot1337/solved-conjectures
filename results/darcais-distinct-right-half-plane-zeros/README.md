@@ -15,3 +15,11 @@ The proof passes to a scaled entire limit. A strict Hurwitz minor forces a zero 
 ## External Lean proof of a mission statement
 
 [Quantitative location on a set of indices of positive lower density](../../integrations/prove2me/missions/darcais-distinct-right-half-plane-zeros/positive-density-scale.lean) · [Lean proof](../../integrations/mission-proofs/positive_density_scale.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the positive-proportion conclusion. The scaled limit along multiples of primes is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Infinitely many distinct values in the right half-plane](../../integrations/prove2me/missions/darcais-distinct-right-half-plane-zeros/goal.lean) · [@vincentmele](https://prove2.me/submissions/ddbfa431-888e-4aad-944f-2432ca392b68) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/darcais-distinct-right-half-plane-zeros.lean)
+
+  The D’Arcais polynomials of positive index have infinitely many distinct zeros in the open right half-plane, answering Charlton and coauthors’ question while leaving the quantitative positive-density result separate. @vincentmele ported @Jaaaayden’s Lean proof prepared with Claude Opus 5.6. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs/infinitely_many_distinct_zeros.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

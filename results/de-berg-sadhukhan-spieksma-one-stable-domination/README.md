@@ -22,6 +22,6 @@ regression test for the algorithm and its accounting.
 
 ## Prove2Me submissions
 
-- [One universal strategy with the exact approximation ratio](../../integrations/prove2me/missions/de-berg-sadhukhan-spieksma-one-stable-domination/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_2d/hex_54/Sol_Prove2MeOneStableDomination_one_stable_approximation.lean) · [@N3thunt3r69](https://prove2.me/submissions/225bab7d-39a6-4e4a-bea0-60ac84c4fb0a) · 2026-12-18
+- [One universal strategy with the exact approximation ratio](../../integrations/prove2me/missions/de-berg-sadhukhan-spieksma-one-stable-domination/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_2d/hex_54/Sol_Prove2MeOneStableDomination_one_stable_approximation.lean) · [@N3thunt3r69](https://prove2.me/submissions/225bab7d-39a6-4e4a-bea0-60ac84c4fb0a) · 2026-12-18. @N3thunt3r69 formalized the repository’s strategy with a truncated-square potential replacing the written assignment and Cauchy–Schwarz argument. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-one-stable-domination/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

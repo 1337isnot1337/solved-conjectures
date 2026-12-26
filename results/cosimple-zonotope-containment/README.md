@@ -23,3 +23,11 @@ This checks the explicit grid, including all 530 triples with repetitions, using
 ## Citation
 
 If you use this result, please cite [Cinna Davis](https://itsdavis.com/), the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cosimple-zonotope-containment/PROOF.md) and [Blanco, Criado and Santos](https://doi.org/10.1007/s13163-026-00609-0) for the question and original grid. If author context helps, you can link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337) profiles.
+
+## Prove2Me submissions
+
+- [Rigid cosimple lattice zonotopes with arbitrary generator excess](../../integrations/prove2me/missions/cosimple-zonotope-containment/goal.lean) · [@vincentmele](https://prove2.me/submissions/28429f89-3efa-4c0a-95b8-6e25e8ec24a0) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/cosimple-zonotope-containment.lean)
+
+  For each k ≥ 2 and arbitrarily large d, a cosimple lattice zonotope with d + k generators contains a translate of another cosimple zonotope only if their generator lists agree up to signs and permutation. OpenAI Codex and Cinna Davis gave the written construction. @FarzanAhmedHossain formalized the example with Claude Opus 5.5 and the family with Claude Opus 5.6. @vincentmele ported both modules and related the real and integer lists. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/1b2ac3b81220af17a3e370984c2dbaa9916f8a0f/lean/Conjectures/CosimpleZonotopeFamily.lean) · [Containment](https://github.com/1337isnot1337/solved-conjectures/blob/e28f12739095083560ac2e0fffefeedcc548e322/lean/Conjectures/CosimpleZonotopeContainment.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
