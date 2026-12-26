@@ -1,0 +1,44 @@
+{
+  "name": "Dense planar frameworks without rigid parts",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePachRazSolymosi.dense_flexible_frameworks",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePachRazSolymosi",
+      "title": "Flexibility at a given planar placement",
+      "file": "Definitions/Def_Prove2MePachRazSolymosi.lean",
+      "natural_language_statement": "A placement in the Euclidean plane is flexible if every neighborhood of it contains a placement preserving each edge length but changing at least one labeled pair distance. Each subgraph inherits its placement.\n\nPach, Raz and Solymosi, Erdős’s Unit Distance Problem and Rigidity, SoCG 2026, Conjecture 7, <https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/LIPIcs.SoCG.2026.83/LIPIcs.SoCG.2026.83.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/SOURCES.md>",
+      "source": "OpenAI Codex and Cinna Davis, Dense planar frameworks without rigid parts, https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/PROOF.md (problem source, Pach, Raz and Solymosi, Erdős’s Unit Distance Problem and Rigidity, SoCG 2026, Conjecture 7, https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/LIPIcs.SoCG.2026.83/LIPIcs.SoCG.2026.83.pdf#page=5)",
+      "tags": [
+        "rigidity",
+        "discrete-geometry",
+        "graph-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "0f863768f58c660a5c90310454dacb96de2e066b98c7124dfd653faba489a9ea"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePachRazSolymosi.dense_flexible_frameworks",
+      "title": "Dense planar frameworks without rigid parts",
+      "file": "missions/pach-raz-solymosi-rigidity/goal.lean",
+      "natural_language_statement": "For every integer m ≥ 2 there is a bipartite graph on 4m vertices with 2m² + 2m edges and an injective planar placement in which no vertex has all its neighbors on one line. No two incident bars are parallel, and every subgraph on at least three vertices is flexible.\n\nPach, Raz and Solymosi, Erdős’s Unit Distance Problem and Rigidity, SoCG 2026, Conjecture 7, <https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/LIPIcs.SoCG.2026.83/LIPIcs.SoCG.2026.83.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/SOURCES.md>",
+      "source": "OpenAI Codex and Cinna Davis, Dense planar frameworks without rigid parts, https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/PROOF.md (problem source, Pach, Raz and Solymosi, Erdős’s Unit Distance Problem and Rigidity, SoCG 2026, Conjecture 7, https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/LIPIcs.SoCG.2026.83/LIPIcs.SoCG.2026.83.pdf#page=5)",
+      "tags": [
+        "rigidity",
+        "discrete-geometry",
+        "graph-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e04ca3c8efffddf4ffc626c3b07a8394196d7c1bad20bfd0c610afd09692f9e6"
+    }
+  ]
+}

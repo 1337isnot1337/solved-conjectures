@@ -1,0 +1,43 @@
+{
+  "name": "A bounded-list obstruction to Jandhyala’s fan-gain criterion",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeJandhyalaFanGain.bounded_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeJandhyalaFanGain",
+      "title": "Partial list edge colorings, missing colors and fans",
+      "file": "Definitions/Def_Prove2MeJandhyalaFanGain.lean",
+      "natural_language_statement": "A packing is a partial proper edge coloring of a simple graph using each color from both endpoint lists. At x start the fan with the missing colors. Whenever a current color is missing at a neighbor y, add the color on xy if present. In S join adjacent vertices with a common missing color and write d(x) for their degree in S. In C join two vertices of positive d whose fans intersect if their edge has a color outside both fans. Every edge is counted once.\n\nVamshi Jandhyala, Tuza's conjecture for graphs with an independent set meeting every triangle, Section 7, <https://hexagonmath.org/pdf/2612.03499v1#page=16>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-six.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/EXTENSION-REVIEW.md>\n\nThe gadget and its packing analysis are supplied in <https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-eight.md>. See the [original question and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/SOURCES.md).",
+      "source": "OpenAI Codex and Cinna Davis, A bounded-list obstruction to Jandhyala’s fan-gain criterion, https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-six.md (problem source, Vamshi Jandhyala, Tuza's conjecture for graphs with an independent set meeting every triangle, Section 7, https://hexagonmath.org/pdf/2612.03499v1#page=16)",
+      "tags": [
+        "graph-theory",
+        "triangle-packing",
+        "edge-coloring"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "63667445177c0a2f451b05c98b9e4f28dfbe9bfa70f1a52c8079287c19fa9cfc"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeJandhyalaFanGain.bounded_counterexample",
+      "title": "A bounded-list obstruction to Jandhyala’s fan-gain criterion",
+      "file": "missions/jandhyala-bounded/goal.lean",
+      "natural_language_statement": "Some finite triangle-free graph has lists of size at most 46 and admits a maximum packing such that for every maximum packing and every subset T of the positive-degree vertices of S, the sum of d(x) over T is strictly less than the number of edges of S plus the number of edges induced by T in C.\n\nVamshi Jandhyala, Tuza's conjecture for graphs with an independent set meeting every triangle, Section 7, <https://hexagonmath.org/pdf/2612.03499v1#page=16>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-six.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/EXTENSION-REVIEW.md>\n\nThe gadget and its packing analysis are supplied in <https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-eight.md>. See the [original question and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/SOURCES.md).",
+      "source": "OpenAI Codex and Cinna Davis, A bounded-list obstruction to Jandhyala’s fan-gain criterion, https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-six.md (problem source, Vamshi Jandhyala, Tuza's conjecture for graphs with an independent set meeting every triangle, Section 7, https://hexagonmath.org/pdf/2612.03499v1#page=16)",
+      "tags": [
+        "graph-theory",
+        "triangle-packing",
+        "edge-coloring"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "730dd05ed33d24a9a00950103d01ad12c79d66577c62e68380cdda8ede856ec0"
+    }
+  ]
+}

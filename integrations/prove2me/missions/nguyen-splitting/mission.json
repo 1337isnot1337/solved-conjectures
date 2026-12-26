@@ -1,0 +1,43 @@
+{
+  "name": "Counterexamples to the four-vertex splitting alternative",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeNguyenSplitting.four_vertex_counterexamples",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNguyenSplitting",
+      "title": "Pure blockades and splitting by an induced four-vertex path",
+      "file": "Definitions/Def_Prove2MeNguyenSplitting.lean",
+      "natural_language_statement": "A pure blockade consists of disjoint nonempty vertex sets, with all edges or no edges between each pair. A set S is four-splittable at x if for every partition into X and nonempty Y with |X| ≥ x|S| there is an induced four-vertex path starting in Y whose remaining vertices lie in X.\n\nTung H. Nguyen, Erdős–Hajnal for excluding paths, version 2, question before Lemma 3.6, <https://arxiv.org/pdf/2610.24887v2#page=16>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Counterexamples to the four-vertex splitting alternative, https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/PROOF.md (problem source, Tung H. Nguyen, Erdős–Hajnal for excluding paths, version 2, question before Lemma 3.6, https://arxiv.org/pdf/2610.24887v2#page=16)",
+      "tags": [
+        "graph-theory",
+        "induced-subgraphs",
+        "combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a36aa18a1e13710f65dfed7175c988a7b59dbe1f63befce58c76fe2cdedf02af"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNguyenSplitting.four_vertex_counterexamples",
+      "title": "Counterexamples to the four-vertex splitting alternative",
+      "file": "missions/nguyen-splitting/goal.lean",
+      "natural_language_statement": "For all real numbers 0 < x ≤ y ≤ 1/256 and every natural N there is a graph on n ≥ N vertices, n > 1/x⁴, with both properties below. No integer ℓ in [1/√y, 1/x] admits a pure blockade with at least ℓ blocks each of size at least n/ℓ⁸. No set of size at least y²n is four-splittable at x.\n\nTung H. Nguyen, Erdős–Hajnal for excluding paths, version 2, question before Lemma 3.6, <https://arxiv.org/pdf/2610.24887v2#page=16>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Counterexamples to the four-vertex splitting alternative, https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/PROOF.md (problem source, Tung H. Nguyen, Erdős–Hajnal for excluding paths, version 2, question before Lemma 3.6, https://arxiv.org/pdf/2610.24887v2#page=16)",
+      "tags": [
+        "graph-theory",
+        "induced-subgraphs",
+        "combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6651b0e90a6cb9eb4a5670155928f686dd01f054bb85864409e7553337d2ae78"
+    }
+  ]
+}
