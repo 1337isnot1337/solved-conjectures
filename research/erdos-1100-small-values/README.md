@@ -53,6 +53,18 @@ A [paired ternary construction analysis](TERNARY.md) bounds every additive refin
 
 The seven-factor census finished with `Completed 214580603 chambers, maximum 21, maximum disjoint 38`. The finite results through seven primes are complete. The larger examples give lower bounds, and the asymptotic growth question remains open.
 
+## Exponential growth with prescribed divisor sizes
+
+OpenAI Codex and Cinna Davis prove that $`L=\lim_{k\to\infty}g(k)^{1/k}`$ exists. The proof turns a polynomial fraction of the disjoint adjacencies in any strict order into disjoint endpoints of equal-sum groups. The counts of these groups multiply when the weights are put in separate blocks.
+
+The proof also gives a uniform exponential rate for prescribed positive counts $`a,b`$ of prime factors of the two divisors, with $`a+b\le k`$. For some $`0\lt s\lt1/2`$, restricting both divisors to exactly $`j`$ prime factors retains the full rate whenever $`j/k\to s`$. The primes can all be chosen in a fixed relative interval at a scale exponential in $`k`$.
+
+The known bounds $`(1+\sqrt5)/2\le L\le 3/2^{2/3}`$ remain unchanged. The value of $`L`$ and the sharp order of $`g(k)`$ are open. By formula (5), if the base exceeds the golden ratio, a single finite list of integer weights and a shift certify that strict inequality.
+
+Full proof and references in *The exponential rate for coprime consecutive divisors*, <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1100-small-values/LIMIT.md>.
+
+An [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1100-small-values/LIMIT-REVIEW.md) covers this paper. Its conclusions concern the growth theorem only.
+
 ## Replay
 
 Run from the repository root with Python 3.10 or later and a C++17 compiler.
