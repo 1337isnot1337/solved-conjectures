@@ -1,5 +1,7 @@
 # Erdős’s good coprime sieve sequence problem
 
+> **Unused draft, archived 26 December 2026.** The independent review was unfinished. The statements about publication and verification in this draft were prospective. See the [external resolutions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md).
+
 **Lean status:** none.
 
 **Partial theorem.** For every function $`\psi(n)\to\infty`$ there is a good sequence of primes with $`u_n\le n^{\psi(n)}`$ for all large $`n`$. So any growth faster than polynomial admits a good sequence. Quasi-polynomial growth such as $`u_n\le n^{\log\log n}`$ is enough. For every $`C>90`$ there is also a sequence of primes with $`n^C\le u_n<4(n+1)^C`$ and

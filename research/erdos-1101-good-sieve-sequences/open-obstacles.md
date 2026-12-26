@@ -1,5 +1,7 @@
 # Scope and remaining obstacles for the sieve construction
 
+> **Archive update, 26 December 2026.** [Both questions are resolved externally](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md). Statements about open problems and proof status below describe this earlier investigation. The comments on squarefree gaps describe the limits of the permutation method.
+
 **Research draft, 12 December 2026.** [Problem 1101](https://www.erdosproblems.com/1101), [issue 1149](https://github.com/1337isnot1337/solved-conjectures/issues/1149). The general question about polynomially bounded good sequences remains open. These are notes on unsuccessful extensions of the [permutation argument](PERMUTATIONS.md) and the [block criterion](BLOCKS.md).
 
 * **Arbitrary deterministic lists.** The finite proof samples a list of length $m$ from a pool of size $`m^{C-\beta+o(1)}`$. Its character moment at one fixed modulus pays a factor $m^{(1+\beta+o(1))f}$ from the maximum number of ordered factorizations. If the pool consists of only the given $m$ terms at scale $m^C$, substitution of $\beta=C-1$ gives no positive saving in (8). Sampling sublists alone does not put this case inside the theorem.
