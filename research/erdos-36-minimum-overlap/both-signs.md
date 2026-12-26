@@ -41,9 +41,9 @@ D_k&=2m+(L-j)(m-C(k-\delta))+(L+j)(m-C(k+\delta)),
 The two terms beyond $`2m`$ account for the inner and outer neighbor deficits. Since $`Y-X`$ adds $`L`$ at zero and subtracts $`L`$ at $`e`$, its slope is $`L h_k`$ at a positive contact and $`-L h_k`$ at a negative contact. Thus
 ```math
 \begin{array}{c|cc}
- & B_X(k) & B_Y(k)\\
-k>0 & -D_k & L h_k-D_k\\
-k\lt0 & L h_k-D_k & -D_k .
+ & B_X(k) & B_Y(k)
+\\ k>0 & -D_k & L h_k-D_k
+\\ k\lt0 & L h_k-D_k & -D_k .
 \end{array}
 \tag{2}
 ```
