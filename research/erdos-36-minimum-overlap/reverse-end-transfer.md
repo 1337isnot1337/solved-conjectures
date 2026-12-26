@@ -101,8 +101,7 @@ For each row choose a center offset $`\beta`$ with the following property for ev
 ```math
  \begin{gathered}
  h-1\le\beta\le\ell,\qquad \tau_\beta=2\text{ if }\beta=h-1,
- \\ M=0\text{ on }[j-t,j+t]\ \Longrightarrow\
- f=0\text{ on }[j+\beta-t,j+\beta+t].
+ \\ M=0\text{ on }[j-t,j+t]\quad\Longrightarrow\quad f=0\text{ on }[j+\beta-t,j+\beta+t].
  \end{gathered}
  \tag{7}
 ```
