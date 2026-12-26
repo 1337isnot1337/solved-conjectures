@@ -114,8 +114,8 @@ Write $`s`$ for the support size and restrict the coordinates to this support. L
 ```math
  (p_k,q_k)=
  \begin{cases}
- (b_j+a_{e-j},0)&k>0,\\
- (0,a_j+b_{e-j})&k\lt0 .
+ (b_j+a_{e-j},0)&k>0,
+ \\ (0,a_j+b_{e-j})&k\lt0 .
  \end{cases}
 ```
 Then
