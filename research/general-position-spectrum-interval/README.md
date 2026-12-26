@@ -8,6 +8,8 @@ The [interval theorem](INTERVAL.md) covers all complete multipartite graphs and 
 
 Every [traceable bipartite graph](BIPARTITE-TRACEABLE.md) of order $`n\ge2`$ has spectrum $`[2,n]`$. Its [Lean proof](GPBipartite.lean) uses moves at selected vertices, keeping an initial part of the Hamilton path geodesic.
 
+More generally the [comparability argument](COMPARABILITY.md) gives the full spectrum for every traceable comparability graph. A [terminal five-cycle argument](FIVE-CYCLE.md) shows that every traceable graph attains each score from two through the smaller of five and its maximum. These extensions are written proofs with finite checks.
+
 The [bound on gaps along any path](TRACEABLE.md) also has a Lean proof. In particular, no two consecutive scores inside the range can both be missing in a traceable graph. Two written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md) and [exact spectra for a universal vertex over traceable components](UNIVERSAL.md).
 
 ## Source forcing
