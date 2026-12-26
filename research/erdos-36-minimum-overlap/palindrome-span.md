@@ -1,10 +1,91 @@
-# Ordinary exchanges on palindromes in Erdős #36
+# Three consecutive maxima and the exchange span on palindromes in Erdős #36
 
-**Partial theorem. Independent mathematical review pending.** Let $`L=4p`$ with $`p`$ an odd prime. On a balanced palindrome whose two halves are not complementary, the ordinary integer distance columns span **every balanced palindromic change of cell heights**. This can hold even when pairing each distance with its reflection loses many directions.
+**Partial theorems. Independent mathematical review pending.** On any balanced word, at most three integer distance exchanges suffice when the maximizing shifts form one triple or a reflected pair of triples, together with arbitrarily many isolated maxima. We give explicit weights. Matching end colors require at most two distances.
 
-Consequently, for these lengths **any strict first-order improvement of the cell heights** gives ordinary nonnegative exchanges lowering the full real peak. A weak improvement suffices if it is strictly inward everywhere or has strict slopes at the contacts hurt by the unit exchange. Complementary halves give an easy improvement directly. At any length, one run of three positive maximizing shifts with all other positive maxima isolated admits ordinary descent on a palindrome, without a rank test. The remaining question is whether a suitable move always exists. Neither general exchange descent nor nonattainment is proved here.
+For palindromes we also study general runs. Let $`L=4p`$ with $`p`$ an odd prime. On a balanced palindrome whose two halves are not complementary, the ordinary integer distance columns span **every balanced palindromic change of cell heights**. This can hold even when pairing each distance with its reflection loses many directions.
+
+Consequently, for these lengths **any strict first-order improvement of the cell heights** gives ordinary nonnegative exchanges lowering the full real peak. A weak improvement suffices if it is strictly inward everywhere or has strict slopes at the contacts hurt by the unit exchange. Complementary halves give an easy improvement directly. The remaining question is whether a suitable move always exists. Neither general exchange descent nor nonattainment is proved here.
 
 [Problem and normalization](README.md) · [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Exact checker](check_palindrome_span.py)
+
+## A triple on either or both signs
+
+**Theorem.** Take any balanced binary word. Write $`C(k)=\sum_i a_i b_{i+k}`$ for its overlap at integer shift $`k`$, using zero extensions of the two colors on $`L=2n`$ cells indexed from zero. Call the integer shifts where $`C(k)=m=\max C`$ contacts. Assume all non-singleton runs of contacts are triples with the **same absolute center** $`j`$. Thus there is one triple or a reflected pair, and there can be arbitrarily many isolated contacts on either sign. Then a positive combination of at most three integer distances strictly lowers the full peak. Two suffice for matching ends.
+
+In fact, one may take the distances $`1,j`$ and possibly $`e=L-1`$. The proof is direct and does not use the rank theorem or a numerical bound on the minimum-overlap constant. It uses the [unit boundary formulas](cyclic-timing.md#checking-just-the-two-distances) and a bound on the slope of the center exchange at neighboring contacts.
+
+Name the first cell red. Complementing a word interchanges the signs of the contacts and carries each exchange to the same exchange on the complement with the direction negated. Let $`V_s(i)`$ be the sum of $`a_u-a_i`$ over on-board neighbors $`u=i\pm s`$. Define
+```math
+ B_v(k)=\sum_i v_i(b_{i+k}-a_{i-k}),\qquad
+ D(k)=2m-C(k-1)-C(k+1).
+```
+All changes are zero off board. Use $`D`$ here only at contacts. It vanishes in the interior of a run, is at least one at a run end and at least two at a singleton.
+
+### A bound for a different distance
+
+For $`s>0`$ write $`h_s(i)`$ for half the number of on-board neighbors at distance $`s`$, and $`P_s f(i)=(f_{i-s}+f_{i+s})/2`$. For any signed contact $`k`$,
+```math
+ \begin{aligned}
+ B_{V_s}(k)
+ &\le 2(C(k-s)+C(k+s))
+ \\ &\quad -2\sum_i h_s(i)(a_i b_{i+k}+b_i a_{i-k}).
+ \end{aligned}
+```
+Indeed, use $`V_s=2(P_s a-h_s a)`$ in the first term and $`V_s=2(h_s b-P_s b)`$ in the second, both on board. Extend the two nonnegative product sums involving $`P_s`$ to all cells. Reindexing gives the claim. The subtracted term is at least $`2m`$ if $`s\le n`$, since each endpoint has an on-board neighbor. Thus the upper bound is at most $`2m`$ in this case, and at most $`4m`$ always. To attain either respective bound **both** $`k-s,k+s`$ must be contacts. At its own magnitude we have the stronger [diagonal bound](plateau-exchanges.md#exchanging-the-colors-of-pairs-at-distance-s)
+```math
+ B_{V_{|k|}}(k)\le C(2k)-2m\le-m .
+```
+
+We will also use
+```math
+ C(t)-C(-t)=\sum_{i=0}^{t-1}(a_i-a_{e-i})\qquad(0\le t\le L).
+```
+The red autocorrelations cancel. In particular the difference is 1-Lipschitz. If consecutive positive magnitudes are both represented by contacts, they occur on a common sign. Otherwise this difference goes from at least one to at most minus one or conversely in one step.
+
+### Directions and weights
+
+Begin with $`v=V_1`$, except that for opposite ends and a single triple on the positive side take $`v=V_1+V_e`$. Write $`w=V_j`$. If $`B_v`$ is nonpositive at the centers and strictly negative elsewhere on the contacts, take
+```math
+ x=(4m+1)v+w .
+```
+All slopes are integers, so the preceding bounds make $`B_x`$ strictly negative at every contact.
+
+**Opposite ends.** Put $`q_t=b_t+a_{e-t}`$. The [unit formulas](cyclic-timing.md#checking-just-the-two-distances) give, at contacts of the indicated signs,
+```math
+ \begin{aligned}
+ B_{V_1+cV_e}(t)&=-2D(t)-q_{t-1}+(1-c)q_t,
+ \\ B_{V_1+cV_e}(-t)&=-2D(-t)+c(2-q_t)\qquad(t>0).
+ \end{aligned}
+```
+For a lone positive triple take $`c=1`$. All negative contacts are isolated, so their slopes are at most $`-2`$. For a lone negative triple take $`c=0`$ and the positive contacts are isolated. In either case the center slope is nonpositive and both ends of the triple are strict. For two triples, the difference formula at $`j-1,j,j+1`$ gives $`q_{j-1}=q_j=1`$. Taking $`c=0`$ makes both center slopes zero. At each positive end one of the two $`q`$ values is one, so their difference is at most one. All noncenters are strict. This proves the first prescription works in all three cases.
+
+**Matching ends.** Use the [unit slope formula](run-propagation.md#the-propagation-step) at positive contacts,
+```math
+ B_v(t)=-2D(t)-(a_t-a_{t-1}),
+```
+and read the word backwards for negative contacts. Singletons have slope at most $`-3`$ and run ends at most $`-1`$. If there are two triples, their center slopes agree by the difference formula at $`j-1,j,j+1`$. It remains to handle center slope $`+1`$. At each center the cut drops from red to blue, so neither adjacent cut can drop. Thus the slopes at all run ends are at most $`-2`$.
+
+Let $`\alpha`$ be the minimum of $`-B_w(k)`$ over the centers. We claim
+```math
+ B_w(k)\le 2\alpha-1\qquad\text{at every run end}.
+```
+If $`j\le n`$ then $`\alpha\ge m`$ and $`B_w(k)\le2m`$. Equality at $`2\alpha`$ requires $`\alpha=m`$, hence a contact of magnitude $`2j`$ by the diagonal bound. It also requires contacts at $`k\pm j`$, one of magnitude $`2j-1`$ or $`2j+1`$. By the common-sign observation a run would then contain magnitude $`2j`$. This is impossible since $`j\ge2`$ and the prescribed runs end at magnitude $`j+1\lt2j`$. If $`j>n`$ then $`\alpha\ge2m`$ since $`2j>L`$. Attaining $`4m`$ would again require a contact of magnitude at least $`2j-1>L`$. This proves the claim by integrality.
+
+Use the explicit direction
+```math
+ x=(4\alpha-1)V_1+4V_j .
+```
+The slopes are at most $`-1`$ at the centers and $`-2`$ at run ends. At isolated contacts $`B_w\le2\alpha`$, so the slopes are at most $`-4\alpha+3\lt0`$.
+
+### Passing to all real shifts
+
+Each direction is balanced and inward since it is a nonnegative combination of exchanges. Put $`M=\max_i |x_i|`$. For instance take $`\epsilon=1/(4L(1+M)^2)`$. The new red heights $`a+\epsilon x`$ stay in the box. At integer lags the exact change is
+```math
+ \epsilon B_x(k)-\epsilon^2\sum_i x_i x_{i+k}.
+```
+At contacts the linear drop is at least $`\epsilon`$ and the quadratic error is at most $`\epsilon^2 L M^2\lt\epsilon`$. At inactive knots the initial slack is at least one and the total error is at most $`2\epsilon L M+\epsilon^2 L M^2\lt1`$. Interpolation handles every real lag. This excludes finite attainment in the [continuous formulation](https://arxiv.org/abs/1609.08000).
+
+The [checker](check_palindrome_span.py) replays the directions, the box, and all signed lags for qualifying balanced words through 20 cells, up to complementation. This tests the explicit weights. The [earlier scan through 26 cells](plateau-exchanges.md#exact-replay-and-the-remaining-case) already found improvements by search for the part of this sample with both signs represented.
 
 ## The two spans
 
@@ -139,11 +220,9 @@ Indeed, every balanced inward direction is a nonnegative sum of transfers from o
 
 For any prescribed list of rows, a nonnegative combination of columns weakly decreasing every row and strictly decreasing the listed ones can be rescaled to decrease those by at least one. By Farkas' lemma, failure gives a separating probability charging the list. Averaged slopes are enough since one can reflect and average the direction. Apply this with the list of contacts hurt by $`V_1`$. The first weak test gives the positive-mass conclusion. For the second test, a strictly inward weak move can be rescaled to be $`\sigma`$ plus an inward balanced move and conversely. Failure now gives a separating probability with strictly positive weighted slope on $`\sigma`$, which gives the mean bound. Average these two probabilities. Both have nonnegative weighted slope on $`\sigma`$, so both strict conclusions persist. This condition only screens first moves. Such a probability need not obstruct nonlinear descent.
 
-## A run of three and arbitrarily many isolated maxima
+## A concentration bound on palindromes
 
-**Theorem, no rank or prime hypothesis.** For every balanced palindrome with one run of three consecutive positive maximizing shifts and all its other positive maxima isolated, ordinary integer distance exchanges strictly lower the full peak.
-
-More generally suppose a nonnegative combination of integer columns has slope at most $`b_0>0`$ at one positive contact $`j`$ and at most $`-2b_0`$ at all the other positive contacts. Then some nonnegative combination has strictly negative slopes at every contact. Apart from the starting combination we need only the uniform direction and the columns at the positive contacts.
+**Theorem.** On a balanced palindrome of any length, suppose a nonnegative combination of integer columns has slope at most $`b_0>0`$ at one positive contact $`j`$ and at most $`-2b_0`$ at all the other positive contacts. Then some nonnegative combination has strictly negative slopes at every contact. Apart from the starting combination we need only the uniform direction and the columns at the positive contacts.
 
 We prove a restriction on the concentration of any obstruction. Test just the uniform direction $`\sigma`$ and the columns at the positive contacts. If a probability $`\lambda`$ on the positive contacts makes every one of these weighted slopes nonnegative, then
 ```math
@@ -151,12 +230,6 @@ We prove a restriction on the concentration of any obstruction. Test just the un
  \tag{3}
 ```
 The general claim follows by finite minimax after adding the starting combination. Its average slope would be at most $`(3\lambda_j-2)b_0\lt0`$. All columns are symmetric, so the negative contacts are included. A small positive step preserves the box, and the real peak falls by interpolation.
-
-For the triple, name the end color red. Use the [unit slope identity](run-propagation.md#the-propagation-step)
-```math
- B_{V_1}(k)=-2(2m-C(k-1)-C(k+1))-(a_k-a_{k-1})
-```
-at positive contacts. Every isolated contact costs at least three units of decrease. Each end of the triple decreases by at least one. If the center slope is nonpositive, add a sufficiently small positive multiple of its own distance column, which has strictly negative slope there. Otherwise the center slope is one, so the cut at the center drops from red to blue. Neither adjacent cut can also drop. Thus each end decreases by at least two, giving the claim with $`b_0=1`$.
 
 ### Why an atom of two thirds is impossible
 

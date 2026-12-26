@@ -48,6 +48,54 @@ def root(a, sign):
     )
 
 
+def all_triples():
+    # Complementation lets us take the first cell red.
+    total = adverse = paired = 0
+    for n in range(2, 11):
+        size = 2 * n
+        for tail in words(size - 1, n - 1):
+            a = [1] + tail
+            c = counts(a)
+            m = max(c.values())
+            contacts = [k for k in c if c[k] == m]
+            linked = [k for k in contacts if m in (c[k - 1], c[k + 1])]
+            centers = [k for k in linked if c[k - 1] == c[k + 1] == m]
+            if len({abs(k) for k in centers}) != 1 or len(linked) != 3 * len(centers):
+                continue
+            j = abs(centers[0])
+            require(
+                set(linked) == {k + h for k in centers for h in (-1, 0, 1)},
+                "triple selection",
+            )
+            total += 1
+            paired += len(centers) == 2
+            v = exchange(a, 1)
+            if a[-1] == 0 and centers == [j]:
+                v = add(v, exchange(a, size - 1))
+            w = exchange(a, j)
+            alpha = min(-slopes(a, w, k) for k in centers)
+            require(alpha > 0, "diagonal")
+            if max(slopes(a, v, k) for k in centers) > 0:
+                adverse += 1
+                require(
+                    a[-1] == 1
+                    and all(
+                        slopes(a, w, k) < 2 * alpha for k in linked if k not in centers
+                    ),
+                    "run ends",
+                )
+                x = add(v, [4 * t for t in w], 4 * alpha - 1)
+            else:
+                x = add(v, w, 4 * m + 1)
+            require(max(slopes(a, x, k) for k in contacts) < 0, "strict slopes")
+            q = 4 * size * (1 + max(map(abs, x))) ** 2
+            y = add(a, x, q)
+            require(min(y) >= 0 and max(y) <= q and sum(y) == n * q, "box and mass")
+            peak = max(sum(y[i] * (q - y[i + k]) for i in pairs(size, k)) for k in c)
+            require(peak < m * q * q, ("peak", a))
+    print("all triples, paired, adverse", total, paired, adverse)
+
+
 def contact_bounds(a):
     n = len(a) // 2
     c = counts(a)
@@ -216,6 +264,7 @@ def example(half, sign, h, scale, K, adverse, initial, final, numerator, lag):
 
 
 if __name__ == "__main__":
+    all_triples()
     check_small()
     triple()
     example(
