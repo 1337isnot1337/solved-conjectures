@@ -86,6 +86,12 @@ Choosing exactly $`e-h(t)`$ added edges proves $`e-f_d(e,k)\le 2h(1)\sqrt e`$. T
 
 Finally, $`d(G)\le 1`$ holds exactly for forests, since a cycle can be oriented cyclically. In a vertex-critical graph of value 2 every cycle must be spanning. A chord would give a shorter cycle, so the graph is itself a cycle. Every cycle has value 2 and loses it on deleting any edge. At value 1 the single vertex is the only vertex-critical graph, with the empty graph assigned value 0.
 
+## When the number of colours also grows
+
+For the complete $`k`$-partite graph with $`k`$ vertices per part, the [balanced estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-vertex-critical-orientations/BALANCED.md) gives a minimum retained size between $`\binom k2 k\log_2 k`$ and $`O(k^3\log^2 k/\log\log k)`$. The supremum of the exponents $`\eta`$ for which fewer than $`k^{4-\eta}`$ edges suffice is one. The endpoint fails.
+
+At exactly the same edge count $`\binom k2 k^2`$, the [path construction and lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-vertex-critical-orientations/PATHS.md) give order $`k^3`$ when we can choose the vertex-critical host. They also give bounds uniform in the edge count and a sharp leading constant in the path class. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md) distinguishes the two independently checked arguments from a subsequent addition about the strict endpoint.
+
 ## Sources and checks
 
 The [source comparison and proof review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-vertex-critical-orientations/SOURCES.md) discuss the implicit condition on the retained graph, the earlier blow-up and directed-triangle arguments, and the limits of the priority search.

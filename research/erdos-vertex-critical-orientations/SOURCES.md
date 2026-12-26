@@ -34,6 +34,8 @@ The search on 26 December 2026 covered the paper and manuscript titles, the auth
 
 The search has limits. Reference [7] at <https://fpsac-archive.github.io/FPSAC99/ARTICLES/41Lara.pdf#page=8> lists the joint manuscript *On the dichromatic number of a graph* as in preparation. No copy was located. OpenAlex and Semantic Scholar rate limits prevented a full forward citation search. The Conjectures.io results page timed out. These gaps leave priority uncertain.
 
+For the separate growing-parameter question about the saving exponent, see [the later estimates and their review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md).
+
 ## Verification
 
 Two independent OpenAI Codex reviewers checked the written proof on 26 December 2026, SHA-256 `5f3edb8d0332314525199c6d352a535e1824f1e304cfa2a10eceb9ae29f32d6a`, and found no gap. Their checks covered the blow-up estimate, the forced directed triangle, all types of vertex deletion, the degree bound and the full interval of edge counts. In particular, the two sets of selected edges can share endpoints. When a vertex inside a copy is deleted, a permutation of the original colours keeps the common endpoint colour different from the prescribed colour of the surviving mark. This still works with just two colours. They also checked the smallest cycle in the construction and the separate cases of values 1 and 2.
