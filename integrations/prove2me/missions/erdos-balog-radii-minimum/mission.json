@@ -1,0 +1,63 @@
+{
+  "name": "The minimum number of distinct circumradii",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosBalog.eventual_radii_minimum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosBalog",
+      "title": "Distinct radii of planar triples",
+      "file": "Definitions/Def_Prove2MeErdosBalog.lean",
+      "natural_language_statement": "An admissible n-point set in the plane lies on no single line or circle. Count each positive radius of a circumcircle of a noncollinear triple once. For m = n − 1 write M(m) = ⌈m/2⌉ − δ(m), where δ(m) is one if 3 divides m or m is 5 modulo 6, and zero otherwise.\n\nP. Erdős, Some problems on elementary geometry (1975), p. 3, following the construction of Balog, <https://users.renyi.hu/~p_erdos/1975-41.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/REVIEW.md>\n\nThe two exclusions appear together in Brass, Moser and Pach, Section 6.2, Problem 5, p. 273, <https://doi.org/10.1007/0-387-29929-7_7>. For the earlier linear bound see <https://doi.org/10.1556/sscmath.40.2003.1-2.17>.",
+      "source": "OpenAI Codex and Cinna Davis, The minimum number of distinct circumradii, https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/PROOF.md (problem source, P. Erdős, Some problems on elementary geometry (1975), p. 3, following the construction of Balog, https://users.renyi.hu/~p_erdos/1975-41.pdf#page=2)",
+      "tags": [
+        "discrete-geometry",
+        "extremal-geometry",
+        "distinct-circumradii"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "0e147a23acf4427fad1339ab12f4e50a49fc17e1c89bf1e94863f399215ad8cd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosBalog.eventual_radii_minimum",
+      "title": "The minimum number of distinct circumradii",
+      "file": "missions/erdos-balog-radii-minimum/goal.lean",
+      "natural_language_statement": "For all sufficiently large n every admissible n-point set has finitely many such radii and at least M(n − 1) distinct values. Some admissible set attains this count.\n\nP. Erdős, Some problems on elementary geometry (1975), p. 3, following the construction of Balog, <https://users.renyi.hu/~p_erdos/1975-41.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/REVIEW.md>\n\nThe two exclusions appear together in Brass, Moser and Pach, Section 6.2, Problem 5, p. 273, <https://doi.org/10.1007/0-387-29929-7_7>. For the earlier linear bound see <https://doi.org/10.1556/sscmath.40.2003.1-2.17>.",
+      "source": "OpenAI Codex and Cinna Davis, The minimum number of distinct circumradii, https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/PROOF.md (problem source, P. Erdős, Some problems on elementary geometry (1975), p. 3, following the construction of Balog, https://users.renyi.hu/~p_erdos/1975-41.pdf#page=2)",
+      "tags": [
+        "discrete-geometry",
+        "extremal-geometry",
+        "distinct-circumradii"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b0f1a0c405289d753fe82bf33c60736122d6cebfdc8e9687b6d5bbc9747aaf1c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosBalog.eventual_radii_equality",
+      "title": "Equality in the circumradius minimum",
+      "file": "missions/erdos-balog-radii-minimum/erdos-balog-radii-equality.lean",
+      "natural_language_statement": "For all sufficiently large n, admissibility and equality hold exactly for a regular N-gon’s centre together with any m = n − 1 of its vertices. In residues m = 0,1,2,3,4,5 modulo 6, the allowed values of N − m are respectively {0}, {0,1,2}, {0,1}, {0}, {0,2}, {1}.\n\nP. Erdős, Some problems on elementary geometry (1975), p. 3, following the construction of Balog, <https://users.renyi.hu/~p_erdos/1975-41.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/REVIEW.md>\n\nThe two exclusions appear together in Brass, Moser and Pach, Section 6.2, Problem 5, p. 273, <https://doi.org/10.1007/0-387-29929-7_7>. For the earlier linear bound see <https://doi.org/10.1556/sscmath.40.2003.1-2.17>.",
+      "source": "OpenAI Codex and Cinna Davis, The minimum number of distinct circumradii, https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/PROOF.md (problem source, P. Erdős, Some problems on elementary geometry (1975), p. 3, following the construction of Balog, https://users.renyi.hu/~p_erdos/1975-41.pdf#page=2)",
+      "tags": [
+        "discrete-geometry",
+        "extremal-geometry",
+        "distinct-circumradii"
+      ],
+      "readback": "erdos-balog-radii-equality-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5200746103be4374a5f53121648347059b4f9d65afcf9540af8d880d49f8a8bf"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeErdosBalog.eventual_radii_equality"
+  ]
+}

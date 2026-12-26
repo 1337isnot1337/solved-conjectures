@@ -1,5 +1,29 @@
 # History
 
+## 26 December 2026 — The maximum number of isosceles triangles in space
+
+Erdős and Purdy used a circle and its perpendicular axis for the spatial lower bound. Concentration and an exact circle count now give the maximum. The second paper treats orthogonal configurations in higher dimensions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/REVIEW.md).
+
+## 26 December 2026 — The minimum number of distinct circumradii
+
+Elekes proved linear growth. A structural argument at linear scale and an inverse result for angular differences give the exact count and equality cases. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/REVIEW.md).
+
+## 26 December 2026 — The first missing prime power in a random conjugacy class
+
+The proof conditions independent multiplicities on total size and controls the joint error in the element order. The review credits Fristedt’s conditioning method and Pittel’s estimates on the largest parts. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/REVIEW.md).
+
+## 26 December 2026 — When reversal changes the worst displacement
+
+Karni and Schwartz’s bounds already contradict the original predictions. Wei and Zhang give the two possible answers and an infinite family of equalities. Here the transition comes from the geometry of the extreme entries. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/REVIEW.md).
+
+## 26 December 2026 — The smallest connected residually complete graphs
+
+Liao, Long and Li in 2012 and Liao in 2018 stated eventual uniqueness. The proof here gives a quantitative range and forces agreement of the matchings between the cliques. Priority remains uncertain. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/REVIEW.md).
+
+## 26 December 2026 — When a saturated set determines its additive partition
+
+The proof uses the graph criterion of Chow and Long and the earlier overlap lemma of Fischler. It counts the connected components and gives an arithmetic consistency test for existence. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/REVIEW.md).
+
 ## 26 December 2026 — The longest wait for a new site in a transient random walk
 
 The proof balances the cost of covering a region against that of keeping the future walk inside it. It credits earlier routes to the logarithmic exponent and to the sharp lower bound. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/REVIEW.md).

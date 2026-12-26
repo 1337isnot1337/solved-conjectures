@@ -147,6 +147,20 @@
       ]
     },
     {
+      "id": "alladi-erdos-hoggatt-additive-partitions",
+      "title": "When a saturated set determines its additive partition",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1978-16.pdf#page=11",
+      "scope": "For every saturated S the avoiding colouring is unique up to a global exchange of colours if and only if for every positive a in L there is b in L with a < b ≤ 2a.",
+      "difficulty": "advanced",
+      "mission": "alladi-erdos-hoggatt-additive-partitions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/REVIEW.md",
+      "catalogue": [
+        "alladi-erdos-hoggatt-additive-partitions"
+      ]
+    },
+    {
       "id": "almiron-moyano-wilf-gap",
       "title": "Gap-module Wilf values can all be negative at semigroup threshold two",
       "status": "lean_complete",
@@ -1785,6 +1799,20 @@
       ]
     },
     {
+      "id": "erdos-balog-radii-minimum",
+      "title": "The minimum number of distinct circumradii",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-41.pdf#page=2",
+      "scope": "For all sufficiently large n every admissible n-point set has finitely many such radii and at least M(n − 1) distinct values. Some admissible set attains this count.\n\nFor all sufficiently large n, admissibility and equality hold exactly for a regular N-gon’s centre together with any m = n − 1 of its vertices. In residues m = 0,1,2,3,4,5 modulo 6, the allowed values of N − m are respectively {0}, {0,1,2}, {0,1}, {0}, {0,2}, {1}.",
+      "difficulty": "advanced",
+      "mission": "erdos-balog-radii-minimum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3391f8a89e25193269bdc971196d8d6a2101713b/research/erdos-balog-distinct-circumradii/REVIEW.md",
+      "catalogue": [
+        "erdos-balog-distinct-circumradii"
+      ]
+    },
+    {
       "id": "erdos-block-size-multiplicity",
       "title": "Linear block-size multiplicity in point-transitive abelian designs",
       "status": "written_unformalized",
@@ -2049,6 +2077,20 @@
       ]
     },
     {
+      "id": "erdos-harary-klawe-connected-residual-graphs",
+      "title": "The smallest connected residually complete graphs",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1980-37.pdf#page=7",
+      "scope": "For positive integers m,n with n > 2m(m+1), the Cartesian product of complete graphs of orders m+1 and n+m is connected and meets the deletion requirement. Every such connected graph has at least (m+1)(n+m) vertices. Every graph attaining that minimum is isomorphic to the product.",
+      "difficulty": "advanced",
+      "mission": "erdos-harary-klawe-connected-residual-graphs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/REVIEW.md",
+      "catalogue": [
+        "erdos-harary-klawe-residual-graphs"
+      ]
+    },
+    {
       "id": "erdos-lebesgue-all-orders",
       "title": "Sharp superlevel lengths for Lagrange interpolation",
       "status": "written_unformalized",
@@ -2088,6 +2130,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8b79cc73cc9b005891ffa1f10e20cf31c366657e/research/erdos-aggregate-power-sums/REVIEW.md",
       "catalogue": [
         "erdos-aggregate-power-sums"
+      ]
+    },
+    {
+      "id": "erdos-linial-moran-displacement-threshold",
+      "title": "When reversal changes the worst displacement",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-04.pdf#page=11",
+      "scope": "For all sufficiently large positive integers k, the positive n satisfying n ≤ H(n) + k have a greatest element. It equals k(k − 1) + 2√2 k^(1/4) + O(1), with a uniform additive error.\n\nFor integer X tending to infinity, the number of positive n ≤ X with G(n) = H(n) is (8√2/5) X^(5/8) + O(√X).",
+      "difficulty": "advanced",
+      "mission": "erdos-linial-moran-displacement-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/REVIEW.md",
+      "catalogue": [
+        "erdos-linial-moran-dihedral-displacement"
       ]
     },
     {
@@ -2215,6 +2271,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/erdos-pomerance-mean-matching/FORMALIZATION.md",
       "catalogue": [
         "erdos-pomerance-mean-matching"
+      ]
+    },
+    {
+      "id": "erdos-purdy-isosceles-higher-dimensions",
+      "title": "The maximum number of isosceles triangles in fixed dimensions at least four",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1957-03.pdf#page=5",
+      "scope": "Fix an integer p ≥ 2. For all sufficiently large n the exact maximum in each of dimensions 2p and 2p+1 equals binom(n,3) minus a minimum loss. Minimize over nonnegative integers c₁,…,cₚ and, in odd dimension, m. In dimension 2p require 1 + ∑ cᵢ = n and minimize ∑ (L(cᵢ) + δ(cᵢ)). In dimension 2p+1 require m + ∑ cᵢ = n and minimize ∑ L(cᵢ) + binom(m,3) + (∑ cᵢ)(binom(m,2) − m − ⌊m/2⌋).",
+      "difficulty": "advanced",
+      "mission": "erdos-purdy-isosceles-higher-dimensions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/DIMENSIONS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/REVIEW.md",
+      "catalogue": [
+        "erdos-purdy-isosceles-triangles"
+      ]
+    },
+    {
+      "id": "erdos-purdy-isosceles-space",
+      "title": "The maximum number of isosceles triangles in space",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1957-03.pdf#page=5",
+      "scope": "For all sufficiently large n the maximum in three dimensions is the maximum over nonnegative integers c + m = n of m binom(c,2) + c(m + ⌊m/2⌋) + C(c).",
+      "difficulty": "advanced",
+      "mission": "erdos-purdy-isosceles-space",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/REVIEW.md",
+      "catalogue": [
+        "erdos-purdy-isosceles-triangles"
       ]
     },
     {
@@ -2450,6 +2534,20 @@
       "difficulty": "research",
       "mission": "erdos-triangle-free-bipartization-open",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-23-vega/README.md"
+    },
+    {
+      "id": "erdos-turan-conjugacy-class-orders",
+      "title": "The first missing prime power in a random conjugacy class",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-12.pdf#page=2",
+      "scope": "For each fixed real x the proportion of partitions for which every prime power p^r ≤ B with integer r ≥ 1 divides M tends to exp(−8√π exp(−x/2)) as n tends to infinity.",
+      "difficulty": "advanced",
+      "mission": "erdos-turan-conjugacy-class-orders",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/REVIEW.md",
+      "catalogue": [
+        "erdos-turan-conjugacy-class-orders"
+      ]
     },
     {
       "id": "erdos-tuza-rainbow-triangles",

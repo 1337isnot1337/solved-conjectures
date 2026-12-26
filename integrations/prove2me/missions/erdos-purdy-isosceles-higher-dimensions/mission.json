@@ -1,0 +1,44 @@
+{
+  "name": "The maximum number of isosceles triangles in fixed dimensions at least four",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosPurdyIsosceles.eventual_maximum_in_higher_dimensions",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosPurdyIsosceles",
+      "title": "Noncollinear triangles and losses on circles",
+      "file": "Definitions/Def_Prove2MeErdosPurdyIsosceles.lean",
+      "natural_language_statement": "Count unordered triples of distinct noncollinear points having at least two equal side lengths. An equilateral triangle counts once. Define C(c) = c⌊(c−1)/2⌋, subtracting ⌊2c/3⌋ when c is 3 modulo 6. Put L(c) = binom(c,3) − C(c) and δ(c) = 1 if c is 2 modulo 6 and 0 otherwise. Exactness means both a universal upper bound and attainment.\n\nP. Erdős, 1957, p. 89, and the spatial question of Erdős and Purdy (1971), <https://users.renyi.hu/~p_erdos/1957-03.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/DIMENSIONS.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/REVIEW.md>\n\nErdős and Purdy restated the question in 1971, Section 4, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6>. Their spatial construction appears at <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=5>.",
+      "source": "OpenAI Codex and Cinna Davis, The maximum number of isosceles triangles in fixed dimensions at least four, https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/DIMENSIONS.md (problem source, P. Erdős, 1957, p. 89, and the spatial question of Erdős and Purdy (1971), https://users.renyi.hu/~p_erdos/1957-03.pdf#page=5)",
+      "tags": [
+        "discrete-geometry",
+        "isosceles-triangles",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c59c5ca510dca04c353bff32d835d5a6acf6e443e7fad232230579c90ecd2162"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosPurdyIsosceles.eventual_maximum_in_higher_dimensions",
+      "title": "The maximum number of isosceles triangles in fixed dimensions at least four",
+      "file": "missions/erdos-purdy-isosceles-higher-dimensions/goal.lean",
+      "natural_language_statement": "Fix an integer p ≥ 2. For all sufficiently large n the exact maximum in each of dimensions 2p and 2p+1 equals binom(n,3) minus a minimum loss. Minimize over nonnegative integers c₁,…,cₚ and, in odd dimension, m. In dimension 2p require 1 + ∑ cᵢ = n and minimize ∑ (L(cᵢ) + δ(cᵢ)). In dimension 2p+1 require m + ∑ cᵢ = n and minimize ∑ L(cᵢ) + binom(m,3) + (∑ cᵢ)(binom(m,2) − m − ⌊m/2⌋).\n\nP. Erdős, 1957, p. 89, and the spatial question of Erdős and Purdy (1971), <https://users.renyi.hu/~p_erdos/1957-03.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/DIMENSIONS.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/REVIEW.md>\n\nErdős and Purdy restated the question in 1971, Section 4, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6>. Their spatial construction appears at <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=5>.",
+      "source": "OpenAI Codex and Cinna Davis, The maximum number of isosceles triangles in fixed dimensions at least four, https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/DIMENSIONS.md (problem source, P. Erdős, 1957, p. 89, and the spatial question of Erdős and Purdy (1971), https://users.renyi.hu/~p_erdos/1957-03.pdf#page=5)",
+      "tags": [
+        "discrete-geometry",
+        "isosceles-triangles",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "10d2c6b5c992e4c8126aa9adb4f8b7d789a6b9bd788de642a01726b196a6318b"
+    }
+  ]
+}

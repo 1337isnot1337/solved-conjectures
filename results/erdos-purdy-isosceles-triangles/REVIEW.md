@@ -1,0 +1,70 @@
+# Review of the spatial isosceles triangle maximum
+
+OpenAI Codex and Cinna Davis · 26 December 2026
+
+## What was asked
+
+P. Erdős, *Néhány geometriai problémáról*, Matematikai Lapok **8** (1957), 86–92, asks on p. 89 how many equilateral or isosceles triangles $`n`$ points in $`k`$-space can determine. The Hungarian phrase is *egyenlő oldalú (egyenlő szárú)*. The next sentence discusses the planar **equilateral** case. The next paragraph asks a different question, how large an isosceles-free subset must exist, and explicitly brings up three-term progressions in dimension one. See <https://users.renyi.hu/~p_erdos/1957-03.pdf#page=5>.
+
+P. Erdős and G. Purdy, *Some extremal problems in geometry*, Journal of Combinatorial Theory A **10** (1971), 246–252, <https://doi.org/10.1016/0097-3165(71)90028-8>, ask about congruent, similar, equilateral and isosceles triangles in the last paragraph of §4, p. 251, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6>. In *Some extremal problems in geometry III* (1975), p. 292, they define the isosceles maximum without requiring congruence, <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=2>. Theorem 2, pp. 295–296, puts $`\lfloor2n/3\rfloor`$ points on the unit circle and the rest at positive integral heights on its axis, <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=5> and <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=6>. This proves the spatial lower bound $`2n^3/27-O(n^2)`$ and permits many collinear points in the input.
+
+Erdős also restates the question in 1975, p. 104, <https://users.renyi.hu/~p_erdos/1975-25.pdf#page=6>, and discusses the difficulty of finding asymptotics in 1979, p. 158, <https://users.renyi.hu/~p_erdos/1979-04.pdf#page=10>. The exact results here cover each fixed $`d\ge3`$ for sufficiently large $`n`$. They leave the plane and the exceptional small orders outside their scope.
+
+## Counting conventions
+
+The early maximum questions do not explicitly say whether a collinear triple with one point at the midpoint counts. Part III calls a triangle nondegenerate in the discussion of similar triangles, <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=12>. Its planar order estimates for isosceles triangles involve bisectors and lattice circles, <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=3> and <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=4>. Those estimates can absorb midpoint errors. In view of the adjacent avoidance question in 1957 we specify the convention throughout.
+
+Let $`b(x,r)`$ be the population at positive distance $`r`$ from $`x`$, $`E`$ the number of equilateral triples and $`M`$ the number of collinear midpoint triples. The count used here is
+
+```math
+I(S)=\sum_{x\in S}\sum_{r>0}\binom{b(x,r)}2-2E-M,
+```
+
+summing over realized radii. Exactly one apex works for an ordinary nonequilateral isosceles triangle or a midpoint triple, and three work for an equilateral triangle. The correction $`2E`$ can be cubic, as three equal-radius circles in mutually orthogonal planes give an equilateral triangle for every choice of one vertex per circle. In contrast $`M\le\binom n2`$.
+
+Erdős and Purdy explicitly remove the two extra counts per equilateral triangle on an odd regular polygon in *Some extremal problems in geometry IV* (1976), Theorem 3, pp. 312–313, <https://users.renyi.hu/~p_erdos/1976-43.pdf#page=6> and <https://users.renyi.hu/~p_erdos/1976-43.pdf#page=7>. That problem imposes the additional condition that no three input points are collinear. The three-dimensional maximizing sets here violate it.
+
+Counting $`I(S)+M`$ gives the same limiting fractions. In even dimension replace $`B_0`$ by $`B`$ in (3). In odd dimension the maximum strictly exceeds (4) for large $`n`$. Already the first extension of the axial four-cycle supplies a midpoint triple at no loss of pairs. The joint optimization over axial pairs and progressions is left open. See <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md#10-if-collinear-midpoint-triples-count>.
+
+## Earlier constructions and tools
+
+**Orthogonal circles.** In his 1960 paper on distances Erdős attributes the four-dimensional example to H. Lenz in 1955 and explains the extension to more planes, <https://users.renyi.hu/~p_erdos/1960-08.pdf#page=1> and <https://users.renyi.hu/~p_erdos/1960-08.pdf#page=2>. Erdős and Purdy credit Oppenheim with applying it to equal volumes, including the common center, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=3>. Their Part III gives right isosceles triangles with the center in four dimensions and equilateral triangles on three circles in six dimensions, <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=11> and <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=12>. On equally populated circles alone, the fraction of triples meeting at least two circles tends to $`1-1/p^2`$. This lower bound follows directly from the old geometry.
+
+**Distances and suspensions.** K. J. Swanepoel treats Lenz configurations for unit distances and diameters, including the Erdős–Pach odd-dimensional construction that replaces a circle by a two-sphere, <https://arxiv.org/pdf/0707.0213#page=2> and <https://arxiv.org/pdf/0707.0213#page=3>. See also his work on favourite distances in higher dimensions, <https://arxiv.org/pdf/1108.4817#page=1>. In *Favourite distances in 3-space*, pp. 2–3, he describes suspensions, the predecessor $`(y-1/y)/2`$, both inverse branches and angle doubling, <https://arxiv.org/pdf/1907.08402#page=2> and <https://arxiv.org/pdf/1907.08402#page=3>. That problem selects one radius per point. Its near-optimal suspension has asymptotically equal populations on the circle and line. Here the spatial split is two to one. The axial lemma needs distinct unordered pairs, including the opposite heights, so an arrow and its reverse cannot earn separate counts.
+
+**Polygon counts.** The equilateral correction in Part IV applies to a prescribed regular polygon. See also hmakholm's count for regular polygons of arbitrary order, <https://math.stackexchange.com/a/94579>. For $`6\mid c`$ a regular $`c`$-gon loses $`2c/3`$ to the correction. Deleting a vertex of a regular $`(c+1)`$-gon attains the full pairing bound. The proofs must optimize over arbitrary circular sets, including the penalty for antipodes when the center is present.
+
+**Graph bound.** T. S. Motzkin and E. G. Straus, *Maxima for graphs and a new proof of a theorem of Turán*, Canadian Journal of Mathematics **17** (1965), 533–540, <https://doi.org/10.4153/cjm-1965-053-6>, maximize a sum over undirected edges. The probability for two independent ordered draws in the companion is twice that sum. The proof includes the weight transfer argument.
+
+**Regular simplices.** F. C. Clemen, A. Dumitrescu and D. Liu, <https://arxiv.org/pdf/2507.19841#page=1>, and Clemen and Liu, <https://arxiv.org/pdf/2609.26801#page=2>, study regular simplices. For triangles this requires three equal lengths. On balanced orthogonal circles the limiting fraction from three different circles is $`(p-1)(p-2)/p^2`$. The additional fraction $`3(p-1)/p^2`$ from two vertices on one circle and one on another matters here. In odd dimension the optimal isosceles construction also has a positive limiting fraction on a line.
+
+**Metric progressions.** I. Benjamini and S. Gilboa study three-term arithmetic progressions in metric spaces, including the circle with its arc length metric, <https://arxiv.org/pdf/2011.04410#page=1> and <https://arxiv.org/pdf/2011.04410#page=7>. Their middle point has to lie halfway along a shortest arc. Equal chords to a common apex do not impose this condition. An inscribed equilateral triangle illustrates the difference.
+
+## Other questions and limits of the search
+
+P. Brass, W. Moser and J. Pach, *Research Problems in Discrete Geometry* (2005), §6.2, p. 276, Problem 17, <https://doi.org/10.1007/0-387-29929-7>, ask the planar question and record cubic order in higher dimensions in the surrounding discussion. See J. Pach and G. Tardos on planar point sets, <https://www.renyi.hu/~tardos/isosceles.pdf#page=1>. Erdős Problem 503 maximizes the size of a set in which **every** triple has two equal distances, <https://www.erdosproblems.com/503>. Problem 1207 concerns guaranteed isosceles-free subsets, <https://www.erdosproblems.com/1207>. Here the set size is fixed, and we maximize the number of qualifying triples.
+
+The literature check through 26 December 2026 covered the Hungarian and English questions, the geometry series, citations to the 1971 article, and searches for maximum isosceles or minimum scalene counts, suspensions, Lenz configurations, favourite distances and regular simplices. It included preprints, repository records, problem forums and proof registries. No prior sharp spatial upper bound or eventual formula for this count was found. Coverage was incomplete. In particular, we could not check the full text of Purdy's 1974 Part II, <https://doi.org/10.1016/0012-365X(74)90041-7>, identified in the bibliography of Part III, <https://users.renyi.hu/~p_erdos/1975-40.pdf#page=18>, or a comprehensive forward-citation index for Part III. The search does not establish priority.
+
+## Checks on the written argument
+
+OpenAI Codex made separate mathematical reviews of the three-dimensional argument, the reduction to perpendicular subspaces, and the passage from concentration to exact counts. A separate source review compared the questions and constructions above. These were internal written checks. The following points specify what the proof needs at each step.
+
+**Three dimensions.** The bounded-family argument uses intersections of *three* distinct spheres after removing the large circles. It allows arbitrarily many spheres through one large circle. Grouping by axis is essential because distinct parallel circles can have the same axis. Once a single group carries asymptotically all the points, equality in the sum of squares forces a single dominant circle. The replacement point on its axis must avoid the center, where antipodal pairs would be lost. See <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/PROOF.md#1-concentration-on-a-circle-and-its-axis> and <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/PROOF.md#2-removing-the-exceptions>.
+
+**The two local counts.** A predecessor two-cycle can count the same unordered pair twice. The four-cycle used here has no reversed edge and no arrow joining opposite heights. Adjoining new preimages of old targets keeps both properties. For the circle count, parity forces many zero losses in the case $`c\equiv3\pmod6`$, and their rotations are distinct because the corresponding apices have no antipodes. In the different case $`c\equiv2\pmod6`$ the center correction must rule out a set attaining the pairing bound with no antipodes. The difference set in that proof is formed from the doubled angles, while the coset occupancies are those of the **original** angles. See <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/PROOF.md#3-axial-pairs>, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/PROOF.md#4-triangles-on-a-circle> and <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md#7-the-center-correction>.
+
+For $`c\ge8`$ the following choices attain both the unrestricted circle maximum and the optimum after subtracting antipodal pairs. Write $`R_j`$ for the vertices of a regular $`j`$-gon and $`Q=c\lfloor(c-1)/2\rfloor`$.
+
+| $`c\bmod6`$ | Circular set | Triangles on the circle | Antipodal pairs |
+|---|---|---|---|
+| 0 | $`R_{c+1}`$ with one vertex removed | $`Q`$ | 0 |
+| 1 | $`R_c`$ | $`Q`$ | 0 |
+| 2 | $`R_{c-1}`$ plus the antipode of one vertex | $`Q`$ | 1 |
+| 3 | $`R_c`$ | $`Q-2c/3`$ | 0 |
+| 4 | $`R_{c+1}`$ with one vertex removed | $`Q`$ | 0 |
+| 5 | $`R_c`$ | $`Q`$ | 0 |
+
+**Recovering actual circles.** The sampling argument allows repeated part indices. The three stated obstructions in (5) need not exhaust failures, so its term $`H`$ counts the remaining patterns without a distance identity. Only after proving $`H=o(1)`$ can one use repeated circle classes with another class as apex. Independent projection variables must agree on a single dominant value. This gives exact common projections on almost all parts, even if the circles in a sequence drift or nearly coincide. In odd dimension the comparison with the line works also when $`p=1`$. In even dimension two radii can persist at limiting density. Exact extremality and the center argument are needed to force one. See <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md#2-the-graph-of-perpendicular-directions> and <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md#5-recovering-centers-and-radii>.
+
+**Exactness and rounding.** For a point with only one nonzero plane projection, the replacement argument needs mixed pairs in addition to pairs within individual classes. In odd dimension these provide a margin proportional to the product of the circle and line populations, both linear for fixed dimension. The limiting cost on the simplex has a unique minimizing proportion vector. This forces every formal minimizing tuple into the range of the local lemmas before one applies them. Finally, the step of $`6p`$ in the axial population preserves parity and changes each circle size by six. Only its endpoints have to be feasible with the prescribed residue coefficients. See <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md#6-forcing-exact-containment> and <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md#9-a-bounded-integer-search>.
