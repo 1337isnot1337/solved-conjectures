@@ -4,6 +4,30 @@
 
 The [unicyclic case](UNICYCLIC.md) extends the unrestricted interval result to every pseudoforest by taking sums over components.
 
+The [interval theorem](INTERVAL.md) covers all complete multipartite graphs and joins of an independent set of size $`r\ge2`$ with any graph of order $`s\ge1`$ if the join is traceable or $`r>s+1`$. The [full-spectrum classification](MULTIPARTITE.md) decides exactly which complete multipartite graphs attain every value from two through their order. Both results have [Lean proofs](INTERVAL.md#lean-verification).
+
+Every [traceable bipartite graph](BIPARTITE-TRACEABLE.md) of order $`n\ge2`$ has spectrum $`[2,n]`$. Its [Lean proof](GPBipartite.lean) uses moves at selected vertices, keeping an initial part of the Hamilton path geodesic.
+
+The [comparability theorem](COMPARABILITY.md) gives every score from two through the size of any transitively orientable suffix of a Hamilton path. It gives the full spectrum for traceable comparability graphs. [Traceable graphs with no triangles or five-cycles](ODD-GIRTH.md) also have the full interval. Both cases have Lean proofs. A [terminal five-cycle argument](FIVE-CYCLE.md) gives every score from two through the smaller of five and the maximum in any traceable graph. This last extension has a written proof with finite checks.
+
+For [triangle-free graphs with a Hamilton path](TRIANGLE-FREE.md), let $`k`$ be the minimum number of deletions to make the graph bipartite. [Lean](GPTriangleBand.lean) gives every score from $`2k+6`$ to the maximum $`c(G)`$. A computer-assisted proof gives the scores through $`\min(8,c(G))`$ and the entire interval if $`k\le 2`$, the order is at most fourteen, or $`c(G)\le10`$.
+
+The [full interval for maximum degree at most three](SUBCUBIC.md) holds for every triangle-free graph with a Hamilton path. More generally, a triangle-free terminal segment of maximum degree at most three gives all scores through its own maximum in any graph with a Hamilton path. The finite proof examines suffixes through order twenty.
+
+The spectrum over all orientations is $`[2,c(G)]`$ in each of the following cases, where $`c(G)`$ is the largest order of an induced comparability subgraph.
+
+- The graph has a Hamilton path and a [cut vertex](CUT-VERTEX.md).
+- Deleting [two consecutive vertices of a Hamilton path](CONSECUTIVE-PAIR.md) disconnects the graph. This extends the [triangle-free case](ANTICOMPLETE.md).
+- Deleting [an endpoint of a Hamilton path](ENDPOINT-CUT.md) leaves a graph with a cut vertex. The two deleted vertices need not be adjacent.
+- The graph has a Hamilton cycle and a separating pair. Start a Hamilton path at one of the two vertices to apply the preceding case.
+- The graph has a Hamilton cycle and a vertex of degree two. In graphs of order at least four, the two neighbours form a separating pair. The triangle follows from the comparability theorem.
+
+The [Lean verification](INTERVAL.md#lean-verification) checks the exact spectra, including both endpoints. In a graph with a Hamilton path, the two separating vertices in these arguments must be consecutive on some Hamilton path or include an endpoint of one. Whether an arbitrary separating pair suffices in every traceable graph remains outside this proof.
+
+Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) gives every score from $`3\Delta^3-4\Delta^2+4`$ through the maximum in a traceable graph of maximum degree $`\Delta\ge2`$. It also has a Lean proof.
+
+The [bound on gaps along any path](TRACEABLE.md) also has a Lean proof. In particular, no two consecutive scores inside the range can both be missing in a traceable graph. Two written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md) and [exact spectra for a universal vertex over traceable components](UNIVERSAL.md).
+
 ## Source forcing
 
 For an acyclic orientation, every directed shortest path is an induced path of the underlying graph: any chord would be oriented forward along the path (a backward chord forms a directed cycle) and would shorten it. In a distance-hereditary graph every induced path is an undirected geodesic, so every directed shortest path in every acyclic orientation is also an undirected geodesic.
@@ -48,4 +72,4 @@ The $4m$ vertices on the arms away from the center form a general-position set i
 
 Now force $v$ to be a source, leaving the tree orientation intact. Directed distances among tree vertices become exactly their tree distances whenever reachable. A general-position set in the tree has at most $2m$ vertices: if both sides are represented, it uses at most one vertex per arm and omits the center; if only one side is represented it uses at most two per arm, but if the center is present it uses at most one per arm. The bound is attained by taking both vertices on every arm of one side. Thus after the source move the number is at most $2m+1$, a drop of at least $2m-1$. This does not refute the interval conjecture, which allows other orientations to fill gaps.
 
-[Independent regression](check_trees.py) matched the linear-time recurrence and complete attained spectra against exhaustive directed-distance subset enumeration for 245 trees and 14,142 orientations. No Lean or external refereeing is claimed.
+[Independent regression](check_trees.py) matched the linear-time recurrence and complete attained spectra against exhaustive directed-distance subset enumeration for 245 trees and 14,142 orientations. No Lean proof or external refereeing is claimed for this tree calculation.
