@@ -72,3 +72,7 @@ done
 This is an exact finite result for the squarefree extremal function in the third question of Erdős #1100. The asymptotic growth problem remains open. The chamber counts were already known for these dimensions, and previous searches supplied the lower-bound witnesses. The computation here supplies matching upper bounds. The source statement, the problem's claim index, the exact-value searches, and the upstream catalogue were screened for overlapping results. The replay is exact C++ and Python. Independent mathematical review is pending.
 
 To replay the seven-weight upper bound separately, use the same compile command with `-DWEIGHT_COUNT=7`. This exhaustive run can take about half an hour.
+
+## Fibonacci-style block repetition
+
+The [endpoint recurrence](REPETITION.md) bounds this family uniformly in the recurrence order. See the [finite cross-check](verify_repetition.py).
