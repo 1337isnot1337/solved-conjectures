@@ -3,7 +3,7 @@
 import argparse
 from fractions import Fraction
 import json
-from math import gcd
+from math import gcd, lcm
 from pathlib import Path
 import runpy
 
@@ -11,15 +11,27 @@ HERE = Path(__file__).resolve().parent
 checks = runpy.run_path(str(HERE / "check_new_covers.py"))
 generate = runpy.run_path(str(checks["ORIGINAL"] / "generate_lean.py"))
 require = checks["require"]
-EPS = Fraction(1, 10**6)
-# Claimed radius, number of contact times, reciprocal box size and directed cycles.
+# Radius, number of contact times, small and large phase bounds, directed cycles.
 CLAIMS = {
-    79: ("3/242", 4, 10000, [(82, 160)]),
-    80: ("201/16474", 5, 5000, [(78, 86, 160)]),
-    81: ("3/247", 4, 5000, [(2, 492)]),
-    82: ("1/84", 46, 2000, [(2*a, 168 - 2*a) for a in range(1, 42) if gcd(a, 84) == 1]),
-    83: ("3/254", 4, 2000, [(94, 160)]),
-    84: ("70/5959", 8, 20000, [(10, 158, 700)]),
+    79: ("3/242", 4, "7/816750", "51/320000", [(82, 160)]),
+    80: ("201/16474", 5, "1/205925", "169813/527168000", [(78, 86, 160)]),
+    81: ("3/247", 4, "1/92625", "9/32800", [(2, 492)]),
+    82: ("1/84", 46, "7/570000", "17/13280",
+         [(2*a, 168 - 2*a) for a in range(1, 42) if gcd(a, 84) == 1]),
+    83: ("3/254", 4, "1/127000", "177/320000", [(94, 160)]),
+    84: ("70/5959", 8, "3/297950", "429/2586206", [(10, 158, 700)]),
+}
+
+
+# Positive, negative and coupled speeds, then a time witnessing sharpness.
+# Zero marks absence of a coupled runner.
+BREAKS = {
+    79: (70, 92, 0, "1774747/6534000"),
+    80: (154, 10, 0, "492211/1647400"),
+    81: (98, 160, 0, "10408/92625"),
+    82: (142, 48, 26, "3485467/15960000"),
+    83: (2, 196, 0, "371/63500"),
+    84: (42, 130, 0, "284111/1191800"),
 }
 
 
@@ -83,46 +95,141 @@ def check_local(row):
     tracks, den, radius, chain, time = generate["witnesses"](row)
     require(time == Fraction(row["time"]), "different attaining time")
     g = Fraction(radius, den)
-    claimed, count, reciprocal, cycles = CLAIMS[n]
+    claimed, count, small, large, cycles = CLAIMS[n]
+    eps, box = Fraction(small), Fraction(large)
+    require(0 < eps <= box and g + box < Fraction(1, 2), "phase bounds")
     require(g == Fraction(claimed), "unexpected radius")
-    require(g + EPS < Fraction(1, n + 1), "strict margin")
+    require(g + eps < Fraction(1, n + 1), "strict margin")
 
     # Each selected arc (v, c) is [(c-g)/v, (c+g)/v].
     arcs = [(tracks[i][0], k - Fraction(tracks[i][1], den)) for i, k in chain]
-    require(arcs[0][1] <= g - EPS and arcs[-1][1] >= arcs[-1][0] - g + EPS,
+    require(arcs[0][1] <= g - eps and arcs[-1][1] >= arcs[-1][0] - g + eps,
             "insufficient endpoint margin")
-    box = Fraction(1, reciprocal)
+    witnesses = {}
     contacts = {}
     for (u, c), (v, d) in zip(arcs, arcs[1:]):
         h = (u*d - v*c) / (u + v)
         if h < g:
-            require(h <= g - EPS, "insufficient overlap margin")
             continue
         require(h == g and u != v, "invalid contact")
         t = (c + g) / u
         require(0 <= t < 1 and t not in contacts, "contact time")
         contacts[t] = (u, v)
-        for w, b in tracks:
-            if w in (u, v):
-                continue
-            margin = box * (2 + Fraction(2*w, u + v))
-            require(distance(w*t + Fraction(b, den)) >= g + margin,
-                    f"insufficient clearance at {t}, speed {w}")
+        # All contacts are strict for the remaining runners. For the
+        # large box use one sufficiently clear contact per directed edge.
+        room = min((distance(w*t + Fraction(b, den)) - g) / (2 + Fraction(2*w, u + v))
+                   for w, b in tracks if w not in (u, v))
+        require(room > 0, f"third runner at {t}")
+        if room >= box:
+            witnesses.setdefault((u, v), t)
     expected = {(u, v) for cycle in cycles for u, v in zip(cycle, cycle[1:] + cycle[:1])}
     require(len(contacts) == count, "unexpected contact count")
     require(set(contacts.values()) == expected, "unexpected contact graph")
-    print(f"  {len(chain)} arcs, {len(contacts)} contact times, {len(expected)} edges, box {box}")
+    require(set(witnesses) == expected, "missing edge witness")
+    print(f"  {len(chain)} arcs, {len(contacts)} contacts, {len(expected)} directed edges, "
+          f"phase bounds {eps}, {box}")
     if n == 82:
         check_extension(tracks, den, g, contacts)
+    chain = robust_chain(tracks, den, g, eps, expected)
+    check_escape(n, tracks, den, g, eps, expected)
+    return witnesses, chain
 
 
-def write_lean(row, directory):
+def robust_chain(tracks, den, g, eps, edges):
+    """Sweep at g-eps. Bridge remaining gaps by certified directed changes."""
+    h = g - eps
+    arcs = []
+    for i, (v, a) in enumerate(tracks):
+        for k in range(v + 2):
+            c = k - Fraction(a, den)
+            if -h <= c <= v + h:
+                arcs.append(((c-h)/v, (c+h)/v, i, k))
+    arcs.sort()
+    chain = []
+    end, cursor, extra = Fraction(0), 0, 0
+    while end < 1:
+        best, pick = end, None
+        while cursor < len(arcs) and arcs[cursor][0] <= end:
+            _, right, i, k = arcs[cursor]
+            if right > best:
+                best, pick = right, (i, k)
+            cursor += 1
+        if pick is None:
+            require(chain and cursor < len(arcs), "endpoint not covered")
+            left, best, i, k = arcs[cursor]
+            cursor += 1
+            pick = i, k
+            u, v = tracks[chain[-1][0]][0], tracks[i][0]
+            # The two arcs first meet at radius H.
+            H = h + (left - end) * u * v / (u + v)
+            if (u, v) not in edges or H > g:
+                require(any(a == u and z <= v and
+                            H + eps * (v + 2*u - z) / (u + v) <= g
+                            for a, z in edges), "no compensating edge")
+                extra += 1
+        chain.append(pick)
+        end = best
+    print(f"  robust chain of {len(chain)} arcs, {extra} compensated links")
+    return chain
+
+
+def check_escape(n, tracks, den, g, eps, edges):
+    """At a given time, move twice the proposed distance without changing any cycle."""
+    u, v, z, stamp = BREAKS[n]
+    t = Fraction(stamp)
+    direction = {u: 1, v: -1, z: Fraction(z, u)}
+    require(all(abs(x) <= 1 for x in direction.values()), "oversized direction")
+    require(all(b*direction.get(a, 0) == a*direction.get(b, 0) for a, b in edges),
+            "direction changes a cycle")
+    require(all(distance(Fraction(a, den) + w*t + 2*eps*direction.get(w, 0)) >= g + eps
+                for w, a in tracks), "missing sharpness witness")
+
+
+def write_lean(row, directory, witnesses, chain):
     n = row["n"]
-    source = ("import Conjectures.ShiftedLonelyRunnerCertificate\n\n"
-              "namespace ShiftedLonelyRunner.LocalCovers\n\n"
-              "set_option maxRecDepth 24000\nset_option maxHeartbeats 0\n\n"
-              + generate["row_declarations"](row)
-              + f"\n#print axioms verified{n}\nend ShiftedLonelyRunner.LocalCovers\n")
+    eps, box = map(Fraction, CLAIMS[n][2:4])
+    g, t = Fraction(row["gamma"]), Fraction(row["time"])
+    u, v, z, stamp = BREAKS[n]
+    escape = Fraction(stamp)
+    q = lcm(row["shift_den"], g.denominator, eps.denominator, box.denominator,
+            escape.denominator, *(s.denominator for s in witnesses.values()))
+    factor = q // row["shift_den"]
+    tracks = generate["lean_list"](
+        [f"({w}, {a * factor})" for w, a in zip(row["speeds"], row["shift_num"], strict=True)], 5)
+    arcs = generate["lean_list"]([f"({i}, {k})" for i, k in chain], 10)
+    edges = generate["lean_list"](
+        [f"⟨{a}, {b}, {int(q*s)}⟩" for (a, b), s in sorted(witnesses.items())], 3)
+    source = f"""import ShiftedLonelyRunnerLocal
+
+namespace ShiftedLonelyRunner.LocalCovers
+open LocalProfile
+
+set_option maxRecDepth 24000
+set_option maxHeartbeats 0
+
+def row{n} : Row where
+  tracks := {tracks}
+  scale := {q}
+  radius := {int(g*q)}
+  time := {t.numerator} / {t.denominator}
+
+private def chain{n} : List (ℕ × ℕ) := {arcs}
+
+def edges{n} : List Contact := {edges}
+
+theorem verified{n} : row{n}.Verified {n} :=
+  verified_of_checks (chain := chain{n}) (by decide +kernel) (by decide)
+
+theorem formula{n} : Formula row{n} edges{n} {int(q*eps)} {int(q*box)} :=
+  formula_of_checks (chain := chain{n}) (by decide +kernel) (by decide)
+
+theorem sharp{n} : Sharp row{n} edges{n} {int(q*eps)} :=
+  sharp_of_escape (d := {u}) (t := {int(q*escape)})
+    (D := fun i => if i = {u} then {u} else if i = {v} then -{u} else if i = {z} then {z} else 0)
+    (by decide +kernel)
+
+end ShiftedLonelyRunner.LocalCovers
+"""
     (directory / f"Cover{n}.lean").write_text(source)
 
 
@@ -132,13 +239,13 @@ def main():
     args = parser.parse_args()
     records = json.loads((HERE / "local-covers.json").read_text())
     require([row["n"] for row in records] == list(CLAIMS), "unexpected runner counts")
-    for row in records:
-        checks["check"](row)
-        check_local(row)
     if args.lean_dir:
         args.lean_dir.mkdir(parents=True, exist_ok=True)
-        for row in records:
-            write_lean(row, args.lean_dir)
+    for row in records:
+        checks["check"](row)
+        witnesses, chain = check_local(row)
+        if args.lean_dir:
+            write_lean(row, args.lean_dir, witnesses, chain)
 
 
 if __name__ == "__main__":

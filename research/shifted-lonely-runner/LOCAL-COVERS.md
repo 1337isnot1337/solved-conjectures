@@ -11,7 +11,7 @@ For a set $V$ of distinct positive integer speeds and real phases $s_v$, put
 
 The norm is distance to the nearest integer. Phases are in turns, taken modulo one.
 
-**Result.** Each new configuration has exact maximum $g$ as shown. Thus $`\Gamma(n)\le g\lt1/(n+1)`$. All six sizes already had strict covers. The improvement is quantitative, and each new phase vector is a **local minimum** for its speeds. We give the full local formula below. At 82 the value is exactly the threshold for 83, which allows a [classification of every successful extra speed and phase](FROZEN-82.md).
+**Result.** Each new configuration has exact maximum $g$ as shown. Thus $`\Gamma(n)\le g\lt1/(n+1)`$. All six sizes already had strict covers. The improvement is quantitative, and each new phase vector is a **local minimum** for its speeds. We give the full local formula below and determine the **largest sup-norm box** on which it holds for each row. At 82 the value is exactly the threshold for 83, which allows a [classification of every successful extra speed and phase](FROZEN-82.md).
 
 | $n$ | Earlier example | New $g$ | Time attaining $g$ | Times attaining $g$ in one period |
 | ---: | ---: | ---: | ---: | ---: |
@@ -38,20 +38,20 @@ The [data](local-covers.json) give the phases in increasing speed order as `shif
 
 Use the following directed cycles, including the edge back to the first speed. At 82 take all twelve pairs $`(2a,168-2a)`$ with $`1\le a\lt42`$ and $`\gcd(a,84)=1`$. Write $E$ for the resulting set of directed edges in each row.
 
-| $n$ | Cycles | Phase bound $B$ |
-| ---: | :--- | ---: |
-| 79 | $(82,160)$ | $1/10000$ |
-| 80 | $(78,86,160)$ | $1/5000$ |
-| 81 | $(2,492)$ | $1/5000$ |
-| 82 | The twelve pairs above | $1/2000$ |
-| 83 | $(94,160)$ | $1/2000$ |
-| 84 | $(10,158,700)$ | $1/20000$ |
+| $n$ | Cycles | Exact formula $`\varepsilon`$ | Lower bound $B$ |
+| ---: | :--- | ---: | ---: |
+| 79 | $(82,160)$ | $7/816750$ | $51/320000$ |
+| 80 | $(78,86,160)$ | $1/205925$ | $169813/527168000$ |
+| 81 | $(2,492)$ | $1/92625$ | $9/32800$ |
+| 82 | The twelve pairs above | $7/570000$ | $17/13280$ |
+| 83 | $(94,160)$ | $1/127000$ | $177/320000$ |
+| 84 | $(10,158,700)$ | $3/297950$ | $429/2586206$ |
 
 For arbitrary real changes $e_v$ put
 
 ```math
  L_{uv}(e)=\frac{ve_u-ue_v}{u+v},\qquad
- M(e)=\max_{(u,v)\in E} L_{uv}(e),\qquad \varepsilon=10^{-6}.
+ M(e)=\max_{(u,v)\in E} L_{uv}(e).
 ```
 
 **Theorem.** If $`\max_v\lvert e_v\rvert\le B`$ then $`\gamma(V;s+e)\ge g+M(e)\ge g`$. Throughout the smaller box $`\max_v\lvert e_v\rvert\le\varepsilon`$ we have
@@ -60,52 +60,87 @@ For arbitrary real changes $e_v$ put
  \gamma(V;s+e)=g+M(e).
 ```
 
-Indeed, $`(1/u+1/v)L_{uv}=e_u/u-e_v/v`$ sums to zero around each cycle. Hence $M(e)\ge0$, with equality exactly when $e_v/v$ is constant on each cycle. The constants may differ between cycles. This describes every minimizer in the smaller box, with all phases outside the cycles free in that box.
+**Each listed $`\varepsilon`$ is sharp.** We make no sharpness claim for the lower-bound radii $B$.
+
+The identity $`(1/u+1/v)L_{uv}=e_u/u-e_v/v`$ sums to zero around each cycle. Hence $M(e)\ge0$, with equality exactly when $e_v/v$ is constant on each cycle. The constants may differ between cycles. This describes every minimizer in the smaller box, with all phases outside the cycles free in that box.
 
 ### Finite checks
 
-An arc $(v,c)$ at radius $y$ is the interval $`[(c-y)/v,(c+y)/v]`$ with $c=k-s_v$ for some integer $k$. At radius $g$ use the [existing greedy sweep](../../results/shifted-lonely-runner-counterexamples/generate_lean.py) to cover $[0,1]$. At each step choose the arc extending farthest to the right among those starting no later than the end already reached. The [checker](check_local_covers.py) verifies the following rational facts.
+An arc $(v,c)$ at radius $y$ is the interval $`[(c-y)/v,(c+y)/v]`$ with $c=k-s_v$ for some integer $k$. For consecutive arcs $(u,c),(v,d)$ the threshold at which the first right endpoint reaches the second left endpoint is
 
-1. The first arc has $c\le g-\varepsilon$ and the last has $c\ge v-g+\varepsilon$.
-2. For every successive pair $(u,c),(v,d)$, the radius needed for the first right endpoint to reach the next left endpoint is $`H=(ud-vc)/(u+v)`$. Either $`H\le g-\varepsilon`$ or $H=g$. In the latter case call the meeting point $`t=(c+g)/u=(d-g)/v`$ a contact. These times are distinct and lie in $[0,1)$. Their directed speed pairs give exactly $E$.
-3. At every contact, for each other speed $w$,
+```math
+ H=\frac{ud-vc}{u+v}.
+```
+
+Use two chains of arcs. The first identifies the maxima of the original configuration. The second controls every phase change in the smaller box. The [checker](check_local_covers.py) verifies the following rational facts.
+
+1. At radius $g$, the [existing greedy sweep](../../results/shifted-lonely-runner-counterexamples/generate_lean.py) covers $[0,1]$. At each step choose the arc extending farthest to the right among those starting no later than the end already reached. Both outer endpoints extend strictly beyond the unit interval. A link with $H=g$ gives a contact $`t=(c+g)/u=(d-g)/v`$. These times are distinct in $[0,1)$ and their directed speed pairs give exactly $E$.
+2. Every other speed has distance strictly greater than $g$ at a contact. For each directed edge $(u,v)$ choose **one** of its contacts at which, for every other speed $w$,
 
 ```math
  \lVert wt+s_w\rVert\ge g+B\left(2+\frac{2w}{u+v}\right).
 ```
 
+3. Construct the second chain at radius $`g-\varepsilon`$ with the same greedy rule. When no eligible arc extends the current interval, take the next arc in order of left endpoint. The first arc starts at or before zero and the last ends at or after one. Each link satisfies one of the following conditions.
+   * $`H\le g-\varepsilon`$.
+   * $`H\le g`$ and $`(u,v)\in E`$.
+   * There is an edge $`(u,z)\in E`$ with $`z\le v`$ and $`H+\varepsilon(v+2u-z)/(u+v)\le g`$.
+
+The third condition is needed only twice, both times at 82 runners. The link $(22,148)$ has $`g-H=29/2380000`$. Using the edge $(22,146)$ makes the required margin just $`46\varepsilon/170`$.
+
 ### Lower bound
 
-Take a contact attaining $M(e)$ and move its time to $`t'=t-(e_u+e_v)/(u+v)`$. The two signed displacements from the corresponding integers become $g+M(e)$ and $-g-M(e)$. Their absolute values are below $1/2$ since $M(e)\le B$. Each other distance can decrease by at most $`B(1+2w/(u+v))`$, so remains at least $g+B$. This proves the lower bound. The contact argument adapts [orda-aska's phase profile for Ma's covers](https://github.com/1337isnot1337/solved-conjectures/blob/434a371c2a31a2a928b2773c3b594aa39c1bd8c4/results/shifted-lonely-runner-counterexamples/MA_PROFILE.md).
+Choose an edge attaining $M(e)$, take its selected contact and move its time to $`t'=t-(e_u+e_v)/(u+v)`$. The two signed displacements from the corresponding integers become $g+M(e)$ and $-g-M(e)$. Their absolute values are below $1/2$ since $M(e)\le B$. Each other distance can decrease by at most $`B(1+2w/(u+v))`$, so remains at least $g+B$. This proves the lower bound. The contact argument adapts [orda-aska's phase profile for Ma's covers](https://github.com/1337isnot1337/solved-conjectures/blob/434a371c2a31a2a928b2773c3b594aa39c1bd8c4/results/shifted-lonely-runner-counterexamples/MA_PROFILE.md).
 
 ### Upper bound
 
-Inside the smaller box each threshold $H$ changes by $L_{uv}(e)$, of absolute value at most $\varepsilon$. At radius $g+M(e)$ every arc still reaches the next left endpoint, the first starts at or before zero and the last ends at or after one. For any time in $[0,1]$, take the first arc whose right endpoint reaches it. Its left endpoint is at most that time, by the preceding overlap or the first-arc bound. This works even if the order of endpoints changes. Periodicity proves the claimed upper bound.
+Inside the smaller box each threshold $H$ changes by $L_{uv}(e)$, of absolute value at most $`\varepsilon`$. Thus either of the first two conditions on the second chain gives $`H+L_{uv}(e)\le g+M(e)`$. For the third, subtract the contact inequality and use $`M(e)\ge0`$ to obtain
 
-At $e=0$ the chosen arc starts strictly before the time. If it ends exactly at that time, the next arc contains the time in its interior unless this is a contact, since the greedy right endpoints strictly increase and the last exceeds one. At a contact the two incident distances are $g$ and all others are larger by check 3. This proves the counts in the table.
+```math
+\begin{aligned}
+(u+v)(L_{uv}-M)
+ &= (u+z)(L_{uz}-M)+(v-z)(e_u-M)+u(e_z-e_v)
+ \\ &\le (v+2u-z)\varepsilon .
+\end{aligned}
+```
+
+This again gives the required overlap. At radius $g+M(e)$ the first arc still starts at or before zero and the last ends at or after one. For any time in $[0,1]$, take the first arc whose right endpoint reaches it. Its left endpoint is at most that time by the preceding overlap or the first-arc bound. This argument allows endpoints to change order. Periodicity proves the upper bound.
+
+For the count at $e=0$ use the **first** chain. The chosen arc starts strictly before the time. If it ends exactly at that time, the next arc contains the time in its interior unless this is a contact, since the greedy right endpoints strictly increase and the last exceeds one. At a contact the two incident distances are $g$ and all others are larger by check 2. This proves the counts in the table.
+
+### Sharpness of the smaller box
+
+For each row choose a direction $D$ supported on the listed speeds, with $D_u=1$ and $D_v=-1$. At 82 runners set $`D_{26}=26/142`$ as well. All other components are zero. Thus every directed change vanishes, including those of the cycle $(26,142)$, and $M(aD)=0$ for all real $a$.
+
+| $n$ | $u$ | $v$ | Time $t$ |
+| ---: | ---: | ---: | ---: |
+| 79 | 70 | 92 | $1774747/6534000$ |
+| 80 | 154 | 10 | $492211/1647400$ |
+| 81 | 98 | 160 | $10408/92625$ |
+| 82 | 142 | 48 | $3485467/15960000$ |
+| 83 | 2 | 196 | $371/63500$ |
+| 84 | 42 | 130 | $284111/1191800$ |
+
+At the indicated time the checker verifies $`\lVert wt+s_w+2\varepsilon D_w\rVert\ge g+\varepsilon`$ for every speed $w$. Reducing the amplitude from $`2\varepsilon`$ to any $`\varepsilon\lt a\le2\varepsilon`$ decreases each distance by at most $`2\varepsilon-a`$. Hence the score at this same time is at least $`g+a-\varepsilon\gt g+M(aD)`$. Every larger box contains such a change. This proves sharpness for the stated formula and the sup norm.
 
 ## Checks and scope
 
 From the repository root, `python3 research/shifted-lonely-runner/check_local_covers.py` checks both notes using only the Python standard library. It also reuses [the earlier endpoint and attainment tests](check_new_covers.py) for each row, including [aadrianvv's independent interval sweep](../../results/shifted-lonely-runner-counterexamples/verify.py).
 
-For the **six fixed configurations** the script can also generate proofs using the [existing Lean certificate checker](../../lean/Conjectures/ShiftedLonelyRunnerCertificate.lean). With the project's Lean dependencies available, the following commands reproduce the checks from the repository root.
+For the **six fixed configurations**, the [existing Lean certificate](../../lean/Conjectures/ShiftedLonelyRunnerCertificate.lean) verifies admissibility, exact maxima over all real times, attainment and strict inequalities. The [local phase certificate](ShiftedLonelyRunnerLocal.lean) extends this to arbitrary real changes of the phases. Its theorem `formula_of_checks` proves the lower bound on the larger box and equality on the smaller one. The corollaries `Formula.local_min` and `Formula.unchanged_iff` give local minimality and the criterion that no directed change be positive. The theorem `sharp_of_escape` proves failure of the formula on every larger box.
+
+The generator puts the shifts, radius, box sizes, one contact time for each directed edge and the sharpness time over a common denominator. Lean checks that the selected contacts give the prescribed signed residues, the other runners have the required clearance, and every edge has a successor. In particular, an edge starting at a vertex maximizing $`e_u/u`$ has nonnegative change. In the second chain, Lean checks each consecutive pair by one of the three conditions above. Thus the upper bound uses all the links while the lower bound needs only one contact per directed edge.
+
+With the pinned Lean dependencies installed, run the [replay script](replay_local.sh) from the repository root.
 
 ```sh
-set -e
-out=$(mktemp -d)
-python3 research/shifted-lonely-runner/check_local_covers.py --lean-dir "$out"
 cd lean
-lake build Conjectures.ShiftedLonelyRunnerCertificate
-export LEAN_PATH="$out:$(lake env printenv LEAN_PATH)"
-for n in 79 80 81 82 83 84
-do
-  lean -j1 -s48000 -DwarningAsError=true --root="$out" \
-    -o "$out/Cover$n.olean" "$out/Cover$n.lean"
-  leanchecker --verbose "Cover$n"
-done
+lake env bash ../research/shifted-lonely-runner/replay_local.sh
 ```
 
-The six generated `Row.Verified` proofs passed Lean 4.35.0 and `leanchecker` replay. They certify admissibility, exact real-time maxima, attainment and strict inequalities. Their reported axioms are `propext`, `Classical.choice` and `Quot.sound`. The counts, local formulas and [extension theorem](FROZEN-82.md) have computer-assisted written proofs. Clear1nsight developed the examples and proofs with OpenAI Codex. A separate Codex review reproduced the six maxima and checked all 168,000 speed residues for the extension. Human review is pending. This gives upper bounds only on the unrestricted $\Gamma(n)$ and settles no additional runner count.
+The script builds the shared certificate and the local proof in a temporary directory, generates three theorems per size (for example `verified79`, `formula79` and `sharp79`), checks axioms and runs `leanchecker`. The replay passed Lean 4.35.0 with only `propext`, `Classical.choice` and `Quot.sound` reported. The counts of attaining times and the [extension theorem](FROZEN-82.md) retain computer-assisted written proofs.
+
+Clear1nsight developed the examples and proofs with OpenAI Codex. A separate Codex review reproduced the six maxima and checked all 168,000 speed residues for the extension. Human review is pending. This gives upper bounds only on the unrestricted $`\Gamma(n)`$ and settles no additional runner count.
 
 ## Prior examples and bounded comparison
 
