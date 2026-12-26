@@ -136,27 +136,13 @@ UNEQUAL = "111010000000011001101010111110"
 MULTIPLE = "111100100000000101001111011111100100"
 
 
-def check_example(word):
-    original = list(map(int, word))
-    a, K, lead, w, steps, path, kind = inspect(original, Counter(), True)
+def realize(a, lead, w, steps, path, start):
     L = len(a)
-    e = L - 1
     n = L // 2
-    require(endpoints(a, K) and endpoints(original, data(original)[2]), "endpoint test")
-    cols = [exchange(a, i) for i in range(1, L)]
-    single = [i for i, v in enumerate(cols, 1) if all(slope(a, k, v) < 0 for k in K)]
-    require(bool(single) == (word == MULTIPLE), "single")
-    T = [0] * L
-    T[a.index(0)] = 1
-    T[e - a[::-1].index(1)] = -1
-    _, p = solve(cols, [0] * L)
-    _, r = solve(cols + [T], [0] * L)
-    _, s = solve(cols + [directions(a)[0]], [0] * L)
-    require(len(r) == len(s) == len(p) + 1, "rank")
     top = max(x for x, y in lead.values())
     scale = 2**20
     den = scale**top
-    signed = Counter({i: x * (den // scale) for i, x in w.items()})
+    signed = Counter({i: x * (den // scale**start) for i, x in w.items()})
     for degree, i in steps.items():
         if degree <= top:
             signed[i] += den // scale**degree
@@ -169,6 +155,101 @@ def check_example(word):
         require(value == n * ((1 - a[i]) * den - change), "complement")
     peak, at = moved_peak(heights, n * den)
     require(peak < Fraction(data(a)[1], n), "full peak")
+
+    return at
+
+
+def pair_check(word, stats, example=False):
+    a = orient(word)
+    h = a[::-1].index(1)
+    q = a.index(0)
+    _, m, K = data(a)
+    P = [1 - x + y for x, y in zip(a, a[::-1], strict=True)]
+    interior = [k for k in K if k > 0 and k - 1 in K and k + 1 in K]
+    if any(P[k] >= P[k - 1] for k in interior) or not any(
+        k < 0 and radius(k, K) >= 2 * h for k in K
+    ):
+        require(not example, "pair hypothesis")
+        return
+    stats["pair test"] += 1
+    stats["pair only"] += int(not interior and any(k > 0 and k + 1 in K for k in K))
+    stats["interior"] += int(bool(interior))
+    a = [x for y in a for x in (y,) * 4]
+    L = len(a)
+    h, q = 4 * h, 4 * q
+    e = L - 1
+    _, m4, K4 = data(a)
+    require(m4 == 4 * m, "quarter")
+    result = reverse(a, q, h)
+    if result:
+        kind, w, T = result
+        stats["ordinary"] += 1
+    else:
+        T = [0] * L
+        T[q - 1] = 2
+        T[e - h + 1] = -2
+        kind = "profile"
+        w = {}
+        require(not example, "need ordinary")
+    U = Counter({s: 4 for s in range(1, h)})
+    U[1] = 8 * L * h
+    U[h] = 1
+    Z = [x + y for x, y in zip(T, combine(a, U), strict=True)]
+    require(
+        sum(Z) == 0 and all(z * (1 - 2 * u) >= 0 for z, u in zip(Z, a, strict=True)),
+        "box",
+    )
+    N = 1 + max(radius(k, K4) for k in K4 if k < 0)
+    steps = {1: 2, 3: 3, **{15 * (s - h) + 8: s for s in range(h + 1, N + 1)}}
+    path = {7: Z, **{i: exchange(a, s) for i, s in steps.items()}}
+    lead = {}
+    for k in K4:
+        poly = polynomial(a, path, k)
+        require(poly and poly[min(poly)] < 0, ("pair leading", word, k, poly))
+        d = min(poly)
+        require(k < 0 or d <= 3, "positive degrees")
+        stats["pair contacts"] += 1
+        stats["midpoint"] += int(k > 0 and d == 3)
+        stats["late"] += int(d > 14)
+        lead[k] = d, poly[d]
+    if not example:
+        return
+
+    U.update(w)
+    require(endpoints(a, K4), "quarter coverage")
+    at = realize(a, lead, U, steps, path, 7)
+    require(lead[22] == (3, -2) and not polynomial(a, {1: path[1]}, 22), "midpoint")
+    if L == 128:
+        require(lead[-24] == (30, -3) and at == [24], "late product")
+    print(
+        "quarter",
+        kind,
+        "".join(map(str, word)),
+        L,
+        K,
+        at,
+        max(x for x, y in lead.values()),
+        {k: v for k, v in lead.items() if (k > 0 and v[0] == 3) or v[0] > 14},
+    )
+
+
+def check_example(word):
+    original = list(map(int, word))
+    a, K, lead, w, steps, path, kind = inspect(original, Counter(), True)
+    L = len(a)
+    e = L - 1
+    require(endpoints(a, K) and endpoints(original, data(original)[2]), "endpoint test")
+    cols = [exchange(a, i) for i in range(1, L)]
+    single = [i for i, v in enumerate(cols, 1) if all(slope(a, k, v) < 0 for k in K)]
+    require(bool(single) == (word == MULTIPLE), "single")
+    T = [0] * L
+    T[a.index(0)] = 1
+    T[e - a[::-1].index(1)] = -1
+    _, p = solve(cols, [0] * L)
+    _, r = solve(cols + [T], [0] * L)
+    _, s = solve(cols + [directions(a)[0]], [0] * L)
+    require(len(r) == len(s) == len(p) + 1, "rank")
+    at = realize(a, lead, w, steps, path, 1)
     if word == DEEP:
         require(len(p) == 54 and lead[-21] == (9, -2) and at == [21], "deep example")
     if word == TIES:
@@ -193,14 +274,24 @@ def check_example(word):
 def main():
     for w in (DEEP, TIES, UNEQUAL, MULTIPLE):
         check_example(w)
+    for word in (
+        "11001000000101111101001110",
+        "1000100111110001001111001010",
+        "11001100000000111110000111101110",
+    ):
+        pair_check(list(map(int, word)), Counter(), True)
     stats = Counter()
+    pairs = Counter()
     for n in range(2, 11):
         for xs in combinations(range(1, 2 * n - 1), n - 1):
             a = [0] * (2 * n)
             for i in (0, *xs):
                 a[i] = 1
             stats["words"] += 1
+            before = stats["long"]
             inspect(a, stats)
+            if stats["long"] > before:
+                pair_check(a, pairs)
     for key, expected in {
         "words": 66196,
         "long": 150,
@@ -215,6 +306,16 @@ def main():
     }.items():
         require(stats[key] == expected, (key, stats))
     print(dict(stats))
+    for key, expected in {
+        "pair test": 130,
+        "ordinary": 130,
+        "pair only": 48,
+        "interior": 6,
+        "pair contacts": 3130,
+        "late": 14,
+    }.items():
+        require(pairs[key] == expected, (key, pairs))
+    print(dict(pairs))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Reversing a transfer inside the solid ends of Erdős #36
 
-**Partial theorem. Independent mathematical review pending.** Orient a balanced word with red on the left and blue on the right. Positive shifts count red followed by blue. Suppose every positive maximizing shift is isolated. **If the longer solid end run is at most twice the shorter, nonnegative ordinary distance exchanges lower the entire real peak.** The distances are multiples of half a cell. There is no condition on negative maximizing runs or the rank of the distance columns.
+**Partial theorem. Independent mathematical review pending.** Orient a balanced word with red on the left and blue on the right. Positive shifts count red followed by blue. Suppose no three consecutive positive shifts maximize. **If the longer solid end run is at most twice the shorter, nonnegative ordinary distance exchanges lower the entire real peak.** The distances are multiples of a quarter cell. Half-cell distances suffice when the positive maxima are isolated. There is no condition on negative maximizing runs or the rank of the distance columns.
 
 This holds at **any** ratio if the run immediately following the shorter end run, reading inwards, has length at least
 ```math
@@ -9,6 +9,8 @@ This holds at **any** ratio if the run immediately following the shorter end run
 where $`q`$ and $`h`$ are the longer and shorter lengths. The proof gives a further sufficient test for words with adjacent maxima on both sides.
 
 The [two-sign argument](both-signs.md) already rules out finite attainment when one sign has only isolated maxima. Its position-dependent moves can lie outside the ordinary exchange space. The [cyclic construction](cyclic-propagation.md) handles isolated **negative** maxima in this orientation. The [first-blue and last-red construction](outer-blue-red.md) handles isolated **positive** maxima subject to a condition on a transfer. Here the short exchanges first free some room inside the solid ends. We use part of that room to reverse a transfer at the **same order** as the short exchanges. This supplies a correction for products of two distances at later orders.
+
+We first prove the half-cell result and a test on positive contacts. The [quarter-cell argument](#allowing-pairs-of-adjacent-positive-maxima) below removes the isolation hypothesis.
 
 ## Coordinates and a test on positive maxima
 
@@ -172,6 +174,57 @@ No negative contact survives the whole polynomial since its radius would exceed 
 
 Finally the entire change is balanced and inward. Write $`X(u)=\sum_s x_s(u)V_s`$ using (4). The weights $`1/n-x_s(u)`$ are nonnegative for sufficiently small $`u`$ because every coefficient tends to zero. Since $`\sum_s V_s=n(b-a)`$, applying these weights to the original word gives the complement of the new profile, reflecting the overlaps and preserving the smaller peak. This proves ordinary exchange descent and excludes attainment at this partition by the continuous formulation. [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [Haugland](https://arxiv.org/abs/1609.08000) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704)
 
+## Allowing pairs of adjacent positive maxima
+
+**Stronger theorem on the quarter-cell grid.** Keep the end-length assumptions in the opening theorem. Allow arbitrary negative contacts. On the original grid suppose there are no three consecutive positive contacts. Then nonnegative ordinary exchanges at multiples of a quarter cell lower the full real peak.
+
+More generally, put $`P_i=b_i+a_{e-i}`$ on the original grid. It is enough that
+```math
+ P_i\lt P_{i-1}\quad\text{whenever }i-1,i,i+1\text{ are positive contacts}.
+ \tag{15}
+```
+For a balanced **profile** improvement, (15) suffices at every end-length ratio with no further run hypothesis. In fact at arbitrary lengths we can use $`T=2(\mathbf e_{q-1}-\mathbf e_{e-h+1})`$ on the refined grid when there are negative contacts. The two affected cells have distance-one neighbors of the opposite color. Both depths satisfy (7) with weight two, and the support and separation estimates for (8) hold unchanged. This version needs no representation (4), so does not by itself give ordinary exchanges.
+
+The [one-sided bound](four-consecutive-shifts.md#one-sided-bound-with-an-unrestricted-opposite-side) already excluded attainment in the no-triple case by a change of profile and padding. Here we implement a strict full-peak decrease by ordinary exchanges under the specified end hypotheses. The [half-cell test](half-cell-range.md) can fail at the midpoint of a positive pair. This is why the quarter-cell grid is useful.
+
+### The two early exchanges
+
+First measure distances in original units. Use $`uV_{1/2}+u^3V_{3/4}`$. We show strict decrease by degree three at each positive maximizing knot of the quarter-cell grid.
+
+At positive integer contacts put
+```math
+ D_i=2m-C(i-1)-C(i+1),\qquad H_i=P_i-P_{i-1}-D_i .
+```
+Here $`D_i`$ denotes a deficit. In [the half-cell identities (1) and (2)](half-cell-range.md#two-neighboring-jumps-at-a-real-lag), $`H_i`$ is the correlation of the internal jumps. The exact changes for $`uV_{1/2}`$ at a contact $`i`$ and at the midpoint of a pair of consecutive contacts $`i,i+1`$ are respectively
+```math
+ \tfrac12 u(H_i-D_i)-u^2 H_i,\qquad
+ \tfrac12 u^2(H_i+H_{i+1}).
+ \tag{16}
+```
+At an interior contact $`D_i=0`$ and $`H_i\lt0`$ by (15). At any other contact $`D_i\ge1`$ and $`H_i\le 2-D_i`$. Thus the first expression leads strictly downwards, including the equality case $`H_i=D_i=1`$.
+
+In a pair, an interior member has $`H_i\le-1`$ and the other member has jump correlation at most one. If neither is interior, the two deficits sum to at least two and $`P_{i+1}-P_{i-1}\le2`$. Either way the midpoint term is nonpositive. Each intervening quarter point already falls by linear interpolation between an integer and the midpoint for this first exchange.
+
+When the midpoint term vanishes, at least one of the two deficits is positive. At that midpoint the slope of $`V_{3/4}`$ is
+```math
+ \tfrac14(H_i-D_i+H_{i+1}-D_{i+1})\lt0 .
+```
+Indeed the slope there is affine in distance between one half and one. In the defining integral the shifted cell boundaries can cross each other or the fixed boundaries only at integer or half-integer distances for this lag, considering each translated term separately. Equivalently use [distance interpolation](exchange-distances.md#all-real-distances-in-the-first-order-test) on the half-cell grid. The slope at distance one half vanishes. At distance one it averages the two integer slopes $`H_i-D_i,H_{i+1}-D_{i+1}`$. This proves the claim.
+
+### Inserting the later distances
+
+Now measure in quarter cells, so $`h\ge4`$. Recompute (2), the transfer and $`N`$ on that grid. Use
+```math
+ uV_2+u^3 V_3+u^7 Z+\sum_{s=h+1}^N u^{E_s}V_s,\qquad
+ E_s=15(s-h)+8 .
+ \tag{17}
+```
+All new terms start after the positive contacts have strictly decreased. For negative contacts, the slopes at distances two and three and their products have zero boundary sums. Here are the board details. At a surviving slope at distance two, $`j-2>q`$ and $`j+2\le D`$. This allows its square as well as the slope at three. Survival at three gives $`j-3>q`$ and $`j+3\le D`$, enough for all remaining products of these two columns. Each product is nonpositive in the change since both single distances have maximal counts. This uses (9) and (10) as before.
+
+At degree seven survival forces radius at least $`h`$ and $`M(j)=0`$. At degrees eight and ten the products of $`Z`$ with the two early distances have nonpositive contributions by (8) and (10), since all distances are at most $`h`$. The square at degree fourteen now gives (11).
+
+For each $`s>h`$ take the same induction (12). The slope is at $`E_s`$. The two extra mixed products at $`E_s+1,E_s+3`$ use $`p=2,3\lt h`$, so the exceptional last offset in the proof of (14) cannot occur. Their contributions are nonpositive. At $`E_s+7`$ apply (14) without change. The products with both distances greater than $`h`$ and sum $`s+h`$ occur at $`E_s+8`$. This follows by adding their exponents. The preceding proof of their signs applies, completing the induction. Feasibility and the ordinary implementation when (4) is available follow as before.
+
 ## Exact checks and scope
 
 Run `python3 -I -O -B check_reverse_end_transfer.py` in this directory. The [checker](check_reverse_end_transfer.py) constructs the signed columns, checks the box directions and expands the overlap changes by direct correlation.
@@ -184,5 +237,13 @@ Here are four examples with every cell in a maximizing pair on both grids. On th
 * `11010100000011000011111110` has consecutive maxima at three and four, and throughout $`-14`$ through $`-3`$. On 52 half-cells the rank is 48. At refined shifts $`-12,-11`$ the leading changes are $`-u^6,-2u^6`$.
 * `111010000000011001101010111110` has end lengths three and one. On 60 half-cells the rank is 56.
 * `111100100000000101001111011111100100` has end lengths four and two. It uses the several-pair construction. On 72 half-cells the rank is 68. Here a single distance can also give strict first-order descent.
+
+For (17) the checker starts with the same 150 words. The 130 satisfying (15) include 76 with isolated positive maxima, 48 with a positive pair and no positive triple, and six with a positive triple. All 130 have ordinary implementations. All 3,130 leading coefficients at refined contacts were negative, with fourteen leading degrees above fourteen.
+
+Three further examples have complete endpoint coverage. The checker verifies the actual nonnegative ordinary weights from (17) at $`u=2^{-20}`$ through the last leading degree. In all three cases the midpoint between shifts five and six stays fixed for the half-cell column alone. At the corresponding quarter-grid shift 22 the leading term of (17) before complementation is $`-2u^3`$.
+
+* `11001000000101111101001110` has two positive pairs and a negative run from $`-12`$ through $`-4`$.
+* `1000100111110001001111001010` also has three consecutive positive maxima from one through three.
+* `11001100000000111110000111101110` has positive contacts at two, three, five and six. At the refined negative shift $`-24`$ the first change is $`-3u^{30}`$. After complementation the unique maximum is at 24.
 
 The [campaign comparison](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8090954487) with both branches, the primary formulations above, [Ercan's variations](https://hexagonmath.org/pdf/2612.07534v1#page=11), [Fang's subdivisions](https://hexagonmath.org/pdf/2612.00872v1) and the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/) yielded no matching general ordinary exchange construction. The new argument uses (5) for implementation and (14) for the last boundary sample, which can be nonzero. These are author checks. The hypotheses on the end runs and initial positive contacts are sufficient only. The unrestricted exchange question, finite attainment and the exact constant remain open.
