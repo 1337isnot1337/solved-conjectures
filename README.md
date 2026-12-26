@@ -6,6 +6,8 @@ Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cin
 
 **Lean proofs of the 344 ranked results:** ✅ 217 verified · 🟡🟢 64 partial · ⬜ 63 none
 
+[Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) · 194 completed missions with links to the statements, proofs and contributors. Some missions cover only part of a result.
+
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.

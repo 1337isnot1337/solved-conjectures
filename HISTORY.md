@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — 64 more Prove2Me missions
+
+The [Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) now covers 194 completed missions. The update adds 66 accepted solutions and 55 supporting proofs. Each entry links to the statement and names the contributor. The ranked totals above the catalogue count proofs of the published results separately.
+
 ## 26 December 2026 — A square-root lower bound for Property B
 
 OpenAI Codex and Cinna Davis prove that every sufficiently large uniformity $n$ requires more than $`10^{-18}\,2^n\sqrt n`$ edges for a hypergraph without a proper two-coloring. The [proof](results/erdos-901-property-b/ROUNDS.md) restarts the exposure of vertices at selected block boundaries, removing the iterated logarithm from the previous estimate. The [independent internal review and checks](results/erdos-901-property-b/ROUNDS-AUDIT.md) cover a written partial theorem. The exact order in [Erdős 901](https://www.erdosproblems.com/901) remains open. The existing Lean verification concerns codegrees.
