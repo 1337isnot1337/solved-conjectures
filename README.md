@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 350 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 38 none
+**Lean proofs of the 350 ranked results:** ✅ 248 verified · 🟡🟢 65 partial · ⬜ 37 none
 
 ## Results
 
@@ -59,7 +59,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **64.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **214.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **65.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **215.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
 | **66.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **216.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
-| **67.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **217.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
+| **67.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **217.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **68.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ✅ | **218.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |
 | **69.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **219.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
 | **70.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **220.** [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | ⬜ |

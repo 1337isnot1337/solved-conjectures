@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
+
+A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md): order continuum, chromatic number $`\aleph_1`$, and an independent set of size at least $`(n+1)/3`$ in every nonempty set of $`n`$ vertices. Under the continuum hypothesis, taken as a hypothesis, this gives a positive instance of the 1982 question. The forcing direction is not formalized, and the entry's Lean status becomes partial.
+
 ## 26 December 2026 — The sharp ratio of largest to smallest positive triangle area
 
 Erdős, Purdy and Straus gave the two-row construction, the large-order theorem and the two exceptional examples. The proof covers the remaining orders 11 through 37 and the companion classifies equality at all orders from six on, including sets with collinear triples. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md).

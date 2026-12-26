@@ -1,6 +1,6 @@
 # Erdős–Hajnal–Szemerédi independence-ratio problem
 
-**Lean status:** none in the shared package.
+**Lean status:** partial. The [continuum tree graph and its consequence under CH](FORMALIZATION.md) are proved in Lean with the standard axioms, with CH as an explicit hypothesis; the forcing direction is not formalized.
 
 The [1982 question, Problem 2 on page 120](https://users.renyi.hu/~p_erdos/1982-11.pdf#page=4) asks for a graph of order and chromatic number $\aleph_1$ with a uniform positive independence fraction on all finite vertex sets.
 
