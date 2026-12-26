@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 370 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 58 none
+**Lean proofs of the 370 ranked results:** ✅ 248 verified · 🟡🟢 65 partial · ⬜ 57 none
 
 ## Results
 
@@ -184,7 +184,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **189.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **349.** [Larsson–Saha–Yokoo’s Figure 17 question](results/lsy-figure-17-arithmetic-additive/) | ✅ |
 | **190.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ | **350.** [Spivey's three-player War](results/spivey-multiplayer-war/) | ✅ |
 | **191.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ | **351.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
-| **192.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | ⬜ | **352.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
+| **192.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | 🟡 | **352.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
 | **193.** [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | ⬜ | **353.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | ✅ |
 | **194.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | 🟡 | **354.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | ✅ |
 | **195.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ | **355.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |

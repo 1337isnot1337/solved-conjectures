@@ -370,7 +370,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | For the product $`m`$ of the first $`h`$ primes, the number of distinct integers at most $`m`$ that are sums of divisor chains exceeds $`m^\delta`$ eventually for every fixed $`0<\delta<1`$. Its $`h`$th root is asymptotic to $`h/(e\log 2)`$. | Not formalized | [Proof and asymptotic estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md) |
+| [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | For the product $`m`$ of the first $`h`$ primes, the number of distinct integers at most $`m`$ that are sums of divisor chains exceeds $`m^\delta`$ eventually for every fixed $`0<\delta<1`$. Its $`h`$th root is asymptotic to $`h/(e\log 2)`$. | 🟡 Partial | [Proof and asymptotic estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md) · [Lean scope](results/erdos-loxton-chain-sums/FORMALIZATION.md) |
 
 ## Triangle areas in a planar point set
 
