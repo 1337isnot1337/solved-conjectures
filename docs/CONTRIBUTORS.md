@@ -89,9 +89,9 @@ The commit credits below preserve the public Git names. A commit name can differ
 
 ## Prove2Me
 
-The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 199 completed missions on 26 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
+The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 200 completed missions on 26 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
 
-[First 130 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS.md) · [Next 69 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261226.md) · [Supporting statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SIDE-PROOFS.md) · [Imported lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md)
+[First 130 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS.md) · [Next 70 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261226.md) · [Supporting statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SIDE-PROOFS.md) · [Imported lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md)
 
 | Submitting account | Goal solutions | Supporting proofs |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@Louis](https://prove2.me/submissions/a0a11583-d923-4c5f-ae13-92ac24602fd8) | 2 | 0 |
 | [@mrfancypants](https://prove2.me/submissions/12a0ff88-15b2-4c7c-844a-134ddd472695) | 13 | 0 |
 | [@N3thunt3r69](https://prove2.me/submissions/0875d80a-5ec7-417b-b76f-36a907e92647) | 14 | 0 |
-| [@Nickrobbins95](https://prove2.me/submissions/808f4326-89eb-43a4-a3ba-c586fcf360a5) | 5 | 1 |
+| [@Nickrobbins95](https://prove2.me/submissions/808f4326-89eb-43a4-a3ba-c586fcf360a5) | 6 | 1 |
 | [@queelius](https://prove2.me/submissions/c12b7c47-3216-42fa-9337-02a1afb9bacb) | 1 | 0 |
 | [@quietlantern-001](https://prove2.me/submissions/f579ce3a-a554-446a-a2b7-74af86fe5e66) | 4 | 0 |
 | [@sakusakushiitake](https://prove2.me/submissions/1fe114bb-cd30-4a81-9850-bf8a498ff9ae) | 2 | 0 |
@@ -118,9 +118,9 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@vincentmele](https://prove2.me/submissions/a54321b7-67ea-43b0-97a8-db9d439156be) | 116 | 28 |
 | [@Yasufumi Nakata](https://prove2.me/submissions/775eb8bb-5fdd-47e6-975c-717ad0645aa2) | 1 | 1 |
 | [@もち](https://prove2.me/submissions/32eaf4a3-848f-47a8-8844-98bab1f96803) | 1 | 0 |
-| **Total** | **203** | **55** |
+| **Total** | **204** | **55** |
 
-The [dependency guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md) also credits Johan Mercedes, @cm_beta, @Gabewhigham, @mccorvie and @andreaskapfer. Peter Master (@pmaster) supplied the earlier Lassalle argument with the statement by @pyaf.
+The [dependency guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md) also credits Johan Mercedes, @cm_beta, @Gabewhigham, @mccorvie and @andreaskapfer. @Nickrobbins95 also proved the [two lemmas used in the ordered-crown proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns). Peter Master (@pmaster) supplied the earlier Lassalle argument with the statement by @pyaf.
 
 [Jaaaayden](https://github.com/Jaaaayden) and the contributors listed in the [mission proof table](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#proofs-checked-against-the-mission-definitions) also provided proofs checked directly against the definitions. The table records the provenance and tool credits of each proof.
 
