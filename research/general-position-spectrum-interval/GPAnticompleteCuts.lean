@@ -33,7 +33,7 @@ private theorem path_side (C : Set V) (path : HasPath U A) (sub : A ⊆ H)
       exact (side u (sub hu) v (sub hv) uv).symm.trans (ih u hu rank)
   exact (same x hx).trans (same y hy).symm
 
-private theorem split_paths [DecidableEq V] (left : HasPath U A) (right : HasPath U B)
+theorem split_paths [DecidableEq V] (left : HasPath U A) (right : HasPath U B)
     (cut : DisconnectedOn U (A ∪ B)) :
     A.Nonempty ∧ B.Nonempty ∧ ∀ a ∈ A, ∀ b ∈ B, ¬ U a b := by
   obtain ⟨C, a, ha, b, hb, ac, bc, side⟩ := cut

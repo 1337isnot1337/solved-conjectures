@@ -10,7 +10,8 @@ export LEAN_PATH="$work:${LEAN_PATH:-}"
 export LEAN_NUM_THREADS=1
 
 modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite GPWeightedOrder GPTop GPBridges GPSuffixScores GPPathOrder GPTwoCliques GPComparability
-         GPBounded GPShortChords GPDoubleStar GPNoOdd GPTriangleBand)
+         GPBounded GPShortChords GPDoubleStar GPNoOdd GPTriangleBand GPAnticomplete GPAnticompleteSmall GPAnticompleteCuts
+         GPExtraClique GPSinkGlueDefs GPInducedSide GPSinkGlue GPExtraCliqueCut GPCliqueCut GPCutVertex)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -22,6 +23,8 @@ import GPComparability
 import GPBounded
 import GPNoOdd
 import GPTriangleBand
+import GPAnticompleteCuts
+import GPCutVertex
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -168,6 +171,51 @@ example (tri : ∀ x y z, U x y → U y z → ¬ U z x)
     (path : HasPath U univ) (t : ℕ) (lo : 2 * (Fintype.card V - cap U univ) + 6 ≤ t)
     (hi : t ≤ cap U univ) : ∃ D, Orients U D ∧ score D = t :=
   Rank.triangle_high_band U sym loopless tri path t lo hi
+
+open GPInterval.Rank
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (i j : ℕ)
+    (li : 3 ≤ i) (lj : 3 ≤ j) (span : i + j ≤ Fintype.card V)
+    (sep : ∀ x ∈ front r i, ∀ y ∈ front (reverseRank r) j, ¬ U x y)
+    (left : ContainsP3 U (front r 3)) (right : ContainsP3 U (front (reverseRank r) 3))
+    (t : ℕ) (lo : 2 ≤ t)
+    (hi : t ≤ cap U (front r i) + cap U (front (reverseRank r) j)) :
+    ∃ D, Orients U D ∧ score D = t :=
+  anticomplete_scores U sym loopless ord i j li lj span sep left right t lo hi
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (i j : ℕ)
+    (li : 3 ≤ i) (lj : 3 ≤ j) (span : i + j ≤ Fintype.card V)
+    (short : Fintype.card V ≤ i + j + 2)
+    (sep : ∀ x ∈ front r i, ∀ y ∈ front (reverseRank r) j, ¬ U x y)
+    (left : ContainsP3 U (front r 3)) (right : ContainsP3 U (front (reverseRank r) 3))
+    (t : ℕ) : (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  anticomplete_spectrum U sym loopless ord i j li lj span short sep left right t
+
+omit adj in
+example (tri : ∀ x y z, U x y → U y z → ¬ U z x)
+    (path : HasPath U univ) (cut : ∃ z, DisconnectedOn U (univ.erase z)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  triangle_cut_vertex_spectrum U sym loopless tri path cut t
+
+omit adj in
+example {r : V → ℕ} (tri : ∀ x y z, U x y → U y z → ¬ U z x)
+    (ord : PathOrder U univ r) (z w : V) (next : r z + 1 = r w)
+    (cut : DisconnectedOn U ((univ.erase z).erase w)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  triangle_cut_pair_spectrum U sym loopless tri ord z w next cut t
+
+omit adj in
+example (path : HasPath U univ)
+    (cut : ∃ z, DisconnectedOn U (univ.erase z)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  cut_vertex_spectrum U sym loopless path cut t
+
+omit adj in
+example (path : HasPath U univ)
+    (cut : ∃ z, DisconnectedOn U (univ.erase z)) : Interval U :=
+  cut_vertex_interval U sym loopless path cut
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -179,9 +227,9 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 159
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 178
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 159
-echo 'Checked twenty-two conclusions and 159 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 178
+echo 'Checked twenty-eight conclusions and 178 axiom reports.'
 leanchecker -v "${modules[@]}"

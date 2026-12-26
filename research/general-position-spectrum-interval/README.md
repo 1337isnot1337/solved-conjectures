@@ -14,6 +14,8 @@ For [triangle-free graphs with a Hamilton path](TRIANGLE-FREE.md), let $`k`$ be 
 
 The [full interval for maximum degree at most three](SUBCUBIC.md) holds for every triangle-free graph with a Hamilton path. More generally, a triangle-free terminal segment of maximum degree at most three gives all scores through its own maximum in any graph with a Hamilton path. The finite proof examines suffixes through order twenty.
 
+Every graph with a Hamilton path and a [cut vertex](CUT-VERTEX.md) attains every score from two through its maximum. In triangle-free graphs it also suffices for [two consecutive vertices](ANTICOMPLETE.md) on a Hamilton path to disconnect the graph on deletion. Both results have Lean proofs.
+
 Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) gives every score from $`3\Delta^3-4\Delta^2+4`$ through the maximum in a traceable graph of maximum degree $`\Delta\ge2`$. It also has a Lean proof.
 
 The [bound on gaps along any path](TRACEABLE.md) also has a Lean proof. In particular, no two consecutive scores inside the range can both be missing in a traceable graph. Two written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md) and [exact spectra for a universal vertex over traceable components](UNIVERSAL.md).
