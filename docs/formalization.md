@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) compares the checked mission declarations with the claims in this catalogue.
+
 The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) records which claims have Lean proofs on Prove2Me and which still need a proof or a missing step.
 
 [Recent Lean proofs and their scope](../HISTORY.md).

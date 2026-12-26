@@ -1,8 +1,10 @@
 # Hegyvári’s conjecture
 
+**Lean status:** complete. The rational-ratio proof gives strong completeness after every finite deletion when the ratio is not a power of two and at least one parameter is nondyadic. The shared proof gives both obstructions. Yingzhe Yu and Kani Chen proved the irrational case earlier. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-95).
+
 **Related earlier work.** The irrational-ratio case taken as input below was proved earlier, with a Lean formalization, by Yingzhe Yu and Kani Chen in [Andrewyzzz/erdos354](https://github.com/Andrewyzzz/erdos354), a repository created on 12 September 2026, before Kohlmeyer and Kruer's paper. Wouter van Doorn's comments on the [erdosproblems.com forum](https://www.erdosproblems.com/forum/thread/354) prove plain completeness, not strong completeness, when $`\min(\alpha,\beta)<2`$ and $`\max(\alpha,\beta)<3`$, which includes some rational ratios. Strong completeness for the rational ratios treated here is in neither source.
 
-**Lean status:** partial. Both obstructions to strong completeness are proved for the actual values. For an admissible pair of positive parameters the distinct-value assertion after finite deletions is equivalent to indexed completeness on every common tail. The positive indexed theorem remains a hypothesis. [Lean source](../../lean/Conjectures/HegyvariFloorDoublingEquivalence.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#hegyvarifloordoublingequivalence)
+**Shared Lean package.** Both obstructions to strong completeness are proved for the actual values. For an admissible pair of positive parameters the distinct-value assertion after finite deletions is equivalent to indexed completeness on every common tail. The positive indexed theorem remains a hypothesis. [Lean source](../../lean/Conjectures/HegyvariFloorDoublingEquivalence.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#hegyvarifloordoublingequivalence)
 
 **Proved.** Proves strong completeness of the two-ray set across the remaining rational ratios that are not powers of two, with exact strong-completeness obstructions.
 

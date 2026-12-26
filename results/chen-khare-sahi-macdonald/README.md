@@ -1,5 +1,7 @@
 # Chen–Khare–Sahi's conjecture
 
+**Lean status:** complete. At q = 1/10 and t = 9/10, the standard monic Macdonald difference for (4,2,0) and (4,1,1) lies outside the Muirhead semiring. The Hall proof includes all rectangular translates. This refutes Conjecture 5 under the stated convention. Evaluation positivity is separate. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-108).
+
 The counterexample to Conjecture 5 of Chen, Khare and Sahi's
 *Majorization via positivity of Jack and Macdonald polynomial differences*
 uses the standard monic Macdonald family. The normalized difference for
@@ -43,8 +45,7 @@ the literal two-variable source formulas have truncated finite Hall pairing
 Hall theorem does not reconcile the manuscript's truncated finite-variable
 Hall definition. The broader rectangular-translate and parameter families
 retain their monic triangular eigenfunction characterizations; their stable
-Hall identification is not established by this checkpoint. The result's
-README badge remains partial.
+Hall identification is not established by this checkpoint. Jaaaayden’s separate Lean proof covers the stable Hall family for every rectangular translate at the displayed parameters.
 
 The twelve new modules and seven reused semiring modules form an exact
 nineteen-module closure. All nineteen sources passed strict compilation.

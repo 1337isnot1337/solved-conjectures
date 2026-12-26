@@ -1,10 +1,10 @@
 # Barrett–Evans–Hall–Kempton’s dandelion conjecture
 
+**Lean status:** complete. For every order at least four, Lean proves the minimum sum of algebraic connectivities for connected complementary pairs and all equality cases. This includes diameter three. The additional bound on the larger connectivity is separate. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-165).
+
 The dandelion minimizes the sum of the algebraic connectivities of a graph and its complement when both diameters are three. The proof covers every order and characterizes equality. Arbitrary edges may be added among the ordinary leaves of the dandelion, and either graph may be replaced by its complement. This is Conjecture 2 of the source paper. The authors’ weighted inequality in Conjecture 6 appears in its [own catalogue entry](../barrett-evans-hall-kempton-se/README.md). [Full proof](PROOF.md) · [Primary source](https://arxiv.org/pdf/2201.04225#page=15) · [Discovery record](https://github.com/1337isnot1337/solved-conjectures/issues/962)
 
 **Verification.** Computer-assisted proof with independent internal mathematical review and exact finite certificates. No external referee report is claimed. [Mathematical review and prior results](REVIEW.md) · [Independent arithmetic review](ARITHMETIC-REVIEW.md)
-
-**Lean status:** none in the shared package.
 
 OpenAI Codex and Cinna Davis developed the structural reduction, all-orders double-leaf comparison, large-order argument and original finite checks. The WadeDavis research session with Codex supplied the exact 21–64 interval certificate and the exhaustive anchored argument completing the source conjecture. The dandelion spectrum is due to Barrett, Evans, Hall and Kempton. [Structural reduction](https://github.com/1337isnot1337/solved-conjectures/commit/e41d1279f655efd121e144777bd51b7047f03c4d) · [Finite interval certificate](https://github.com/1337isnot1337/solved-conjectures/commit/1ee0932d56279d63c70c3ed70fbffbea52067694)
 

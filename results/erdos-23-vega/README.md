@@ -1,8 +1,8 @@
 # Erdős's triangle-free bipartization conjecture
 
-**Partial results.** The weighted $`N^2/25`$ deletion bound holds on each of the following classes. Here $N$ denotes total vertex mass and edges have product weights. The unrestricted [Erdős Problem 23](https://www.erdosproblems.com/23) remains open. None of these results is counted as a solution of that conjecture. There is no external referee report.
+**Lean status:** partial. An ordered crown with normalized nonnegative weights and edge mass at most 4/25 admits a bipartition leaving mass at most 399/10000 within the parts. This is the sparse case. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#triangle-free-bipartization).
 
-**Lean status:** none in the shared package.
+**Partial results.** The weighted $`N^2/25`$ deletion bound holds on each of the following classes. Here $N$ denotes total vertex mass and edges have product weights. The unrestricted [Erdős Problem 23](https://www.erdosproblems.com/23) remains open. None of these results is counted as a solution of that conjecture. There is no external referee report.
 
 ## Three-colourable graphs
 

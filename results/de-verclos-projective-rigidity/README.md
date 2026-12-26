@@ -1,6 +1,6 @@
 # de Joannis de Verclos’s projective rigidity conjecture
 
-**Lean status:** none in the shared package.
+**Lean status:** complete. Equal finite orientation laws determine a line-null planar probability measure up to projectivity when the first support has Hausdorff dimension greater than one. The proof includes the null exceptional line. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-166).
 
 A line-null planar probability measure whose support has Hausdorff dimension greater than one is determined up to projectivity by its finite order-type laws. The sampling measure itself need not have Hausdorff dimension greater than one.
 

@@ -1,5 +1,7 @@
 # When do dense saturated graphs force twins?
 
+**Lean status:** complete. For every fixed forbidden clique size at least three, matching deficit bounds determine the sharp coefficient of n log₂ n up to a linear error. The separate endpoint question is outside this claim. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-89).
+
 A maximal $`K_{r+1}`$-free graph has no clique of order $`r+1`$, but adding any missing edge creates one. Two vertices are twins if they have the same neighbors. How many edges must one give up from the Turán bound $`t_r(n)`$ to avoid **every** pair of twins?
 
 **Answer to Tyomkyn and Uzzell's [Problem 5.1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22).** For every fixed $`r\ge2`$ the smallest possible deficit at order $`n`$ is
@@ -22,7 +24,7 @@ The proof starts with a large complete multipartite subgraph. To distinguish ver
 3. [Matching examples](CONSTRUCTIONS.md) use an outside vertex shared by many cliques from four parts onward.
 4. [Sources and checks](REVIEW.md) gives credit for the [two- and three-part arguments](https://github.com/1337isnot1337/solved-conjectures/issues/1514#issuecomment-7635825934) and explains the [finite checks](check_twins.py).
 
-**Scope and verification.** Written proof with finite checks. No independent review. The shared Lean package does not cover this result. The exact minimum number of vertices with twins in Question 5.3 is a separate problem.
+**Scope and verification.** Written proof with finite checks. No independent review. The exact minimum number of vertices with twins in Question 5.3 is a separate problem.
 
 Please credit Mykhaylo Tyomkyn and Andrew J. Uzzell for the problem and Popielarz, Sahasrabudhe and Snyder for the structural input. For this proof, cite [Cinna Davis's project](https://itsdavis.com/) and [the research record](https://github.com/1337isnot1337/solved-conjectures/issues/1514).
 

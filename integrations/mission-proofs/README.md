@@ -1,5 +1,7 @@
 # External Lean proofs
 
+The [scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) records the catalogue results verified by the submissions below.
+
 The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 194 completed missions on 26 December 2026. Prove2Me verified 198 solutions for those goals, covering 189 catalogue entries. Four goals have two solutions each. The archive also includes 55 proofs of other mission statements and 36 earlier proofs of dependencies.
 
 - [First 130 goals](GOALS.md) and [64 more goals](GOALS-20261226.md)

@@ -1,5 +1,7 @@
 # When is the regular simplex optimal for covering the sphere?
 
+**Lean status:** partial. For every dimension at least five, a cover of the unit ball by one more set than the dimension improves strictly on the regular simplex. Restriction gives a sphere cover. Optimality in dimension four and the stability and asymptotic estimates remain open in Lean. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-21).
+
 [Dimension four](global.md) · [Higher dimensions](proof.md) · [Order of the deficit](deficit.md) · [Leading constant](limit.md) · [Sources and audit](sources.md) · [Exact checks](verify.py) · [Issue 1590](https://github.com/1337isnot1337/solved-conjectures/issues/1590)
 
 **The regular simplex is optimal exactly in ambient dimensions two, three and four** among dimensions $`n\ge2`$. In dimension four every cover of the unit three-sphere by five arbitrary sets has a part of diameter at least $`\sqrt{10/3}`$, attained by the simplex. The same holds for the unit ball. [Hadwiger](https://gazeta.spm.pt/getArtigo?gid=904) proved the cases of dimensions two and three.
@@ -31,7 +33,7 @@ Thus the regular-simplex constant $`1/2`$ is strictly suboptimal even to leading
 
 **Scope.** This refutes universal optimality. The exact optimum for $`n\ge5`$ and the sharp asymptotic constant remain open. The result concerns covers of the sphere and ball. It makes no claim about the Borsuk number of arbitrary bounded sets.
 
-**Verification.** The proofs are analytic. The author checked the argument and tested the local calculations in dimensions four through nine, all generator pairs in the cube construction and the constants and subgraph cases in the four-dimensional proof. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review. The shared Lean package does not cover this result.
+**Verification.** The proofs are analytic. The author checked the argument and tested the local calculations in dimensions four through nine, all generator pairs in the cube construction and the constants and subgraph cases in the four-dimensional proof. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review.
 
 ## External Lean proof of the mission goal
 

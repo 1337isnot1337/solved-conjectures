@@ -1,6 +1,6 @@
 # Steinerberger’s closed-geodesic compactness problem
 
-**Lean status:** partial. On flat tori every continuous function attains the maximal absolute average. The explicit cosine family gives the stated shortest maximizing length. The hyperbolic counterexample and the other manifold results remain outside these proofs. [Prove2Me](https://prove2.me/submissions/a1e460b3-74aa-4d71-8a80-90f2c04be1fe) · [Second proof](https://prove2.me/submissions/97d76092-245b-4b6b-b44b-0b53e1347fbc).
+**Lean status:** complete. A smooth mean-zero function on each closed orientable hyperbolic surface has an unattained supremum, even for simple closed geodesics. This answers Question 1.3 negatively. Lean also proves attainment on standard flat tori. The separate positive theorems for other manifolds remain outside these proofs. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-169).
 
 [Steinerberger (2019), Question 1.3](https://doi.org/10.1017/S0004972718001636) asks whether maximal absolute closed-geodesic averages are attained, with a length principle like that on the flat two-torus, in more general settings.
 

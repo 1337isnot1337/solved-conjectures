@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — Lean proofs submitted through GitHub
+
+Among the 344 ranked results, 247 have complete Lean proofs, 65 have partial proofs and 32 have none. The review moved 8 results from none to complete, 3 from partial to complete and 5 from none to partial. See the [statement reviews and credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md).
+
 ## 26 December 2026 — Lean proof of Cilleruelo’s infinite quasi-sum-Sidon question
 
 [@FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2924) contributed the [Lean proof](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md) with Claude Code. One strictly increasing sequence of positive integers has quadratic growth and prefix sumsets of size $`(1/2+o(1))N^2`$. The proof formalizes the construction by OpenAI Codex and Cinna Davis.

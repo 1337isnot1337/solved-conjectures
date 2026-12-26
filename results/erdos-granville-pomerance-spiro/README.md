@@ -1,5 +1,7 @@
 # Erdős–Granville–Pomerance–Spiro conjecture
 
+**Lean status:** partial. The specified family with two dominant prime factors has natural density (log 2)². The density-zero preimage question remains open. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#density-of-the-dominant-family).
+
 If $\mathcal A$ is a set of positive integers of natural density zero,
 the conjecture asserts that the inputs $n\ge2$ whose proper-divisor
 sum $s(n)=\sigma(n)-n$ belongs to $\mathcal A$ also have natural density
@@ -23,8 +25,6 @@ and congruence steps on finite ranges.
 ```bash
 python3 results/erdos-granville-pomerance-spiro/verify.py
 ```
-
-**Lean status:** none in the shared package.
 
 [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/47)
 
