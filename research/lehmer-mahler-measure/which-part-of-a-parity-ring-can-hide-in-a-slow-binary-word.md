@@ -1,0 +1,62 @@
+# Which part of a parity ring can hide in a slow binary word?
+
+Let $`P`$ be the minimal polynomial of an algebraic unit $`\beta`$ of degree $`\delta`$, and assume $`y=\beta^2`$ still has degree $`\delta`$. Put $`L=\mathbb Z[y]`$, $`S=L\cap\beta L`$ and $`Q=L/S`$. The ring $`\mathbb Z[\beta]/S`$ identifies with $`Q[T]/(T^2-\bar y)`$. Equivalently $`Q=\mathbb Z[Y]/(P_0,P_1)`$ with $`P(T)=P_0(T^2)+TP_1(T^2)`$. For a monic integral unit polynomial $`B`$ write $`E_n(B)`$ for minus the logarithm of the collision probability of a fair binary word on the first $`n`$ powers in $`\mathbb Z[T]/B`$. Use the same notation for a finite ring with its indicated generator. Write $`H(B)=\ln M(B)`$ and $`\chi(u)=1+\ln(2+u)`$. [The parity ring and its entropy cost](how-much-entropy-the-complete-parity-rings-can-supply.md)
+
+Suppose $`P\mid B`$, $`n=2m`$ and $`E=E_n(B)`$ with $`E/n`$ below a sufficiently small absolute constant. There is a monic integral unit polynomial $`C`$ divisible by $`B`$ such that, writing $`C(T)=C_0(T^2)+TC_1(T^2)`$ and taking the monic $`U=\gcd(C_0,C_1)`$, one has
+
+```math
+\begin{gathered}
+ \deg C\ll \frac{E}{\ln(2+n/E)},\qquad H(C)\ll \frac En,
+\\ \ln|U(\bar y)Q|\ll E_m(Q)\,\chi\bigl(m/E_m(Q)\bigr).
+\end{gathered}                                                       \tag{1}
+```
+
+The constants are absolute. The last estimate concerns the additive size of the ideal $`U(\bar y)Q`$ and includes the full ring when $`U=1`$. For the zero ring both sides of that estimate are zero. The unchanged degree at the square means that the monic polynomial $`P^-(T)=(-1)^\delta P(-T)`$ differs from $`P`$. If $`P^-\nmid C`$, then
+
+```math
+ |Q/U(\bar y)Q|^2\ \mid\ |\mathrm{Res}(P,U(T^2))|,\qquad
+ \mathrm{Res}(P,U(T^2))\ne 0.                                      \tag{2}
+```
+
+Thus a large parity index with small entropy has a specific arithmetic alternative. Either the same short native multiple contains the opposite conjugate polynomial, or its remaining quotient occurs in an intersection with a characteristic-zero factor coprime to $`P`$. A large resultant can accommodate this quotient. The argument permits repeated factors, every residue characteristic and nonreduced rings.
+
+## Moving the relation space to a physical half-window
+
+At width $`t`$ let $`K`$ be an integral relation lattice, possibly of less than full rank. Among its primitive sublattices take $`M`$ to minimize $`\ln\det M-v\,\mathrm{rank}(M)`$, choosing the largest rank in a tie. Write $`V`$ for its span. Comparison with primitive kernels shows that every orthogonal quotient of $`M`$ of rank $`i`$ has determinant at most $`e^{vi}`$. Comparison with saturated inverse images gives a strict lower bound $`e^{vi}`$ on every nonzero rank-$`i`$ sublattice of the orthogonal projection of $`K`$ off $`V`$. Hence a linear contraction mapping a minimizing lattice into another relation lattice at the same or larger cutoff carries its span into the target minimizing span. Otherwise the nonzero projection has larger determinant than its orthogonal quotient by the kernel can supply. [Determinant comparison and padding](how-many-multipliers-share-a-larger-digit-partition-at-one-prime.md#short-generators-in-the-scalar-evaluation-kernel)
+
+Suppose the original minimizer at cutoff $`v\ge1`$ and width $`t`$ has span $`T^a C(T)\mathbb Q[T]_{\lt t-c}`$, with $`a+\deg C\le c`$ and $`t-c\ge2(\deg C+\delta+2)+1`$. Here it suffices that $`P\mid C`$. Taking the even or the odd coefficient list and padding at the upper end to $`z=\lceil t/2\rceil`$ sites gives a contraction. Both images of every vector of $`M`$ vanish in $`Q`$. Indeed the integral polynomial is divisible by the monic $`P`$, and both components are integral polynomial combinations of $`P_0,P_1`$. Use cutoff $`v`$ in the width-$`z`$ relation lattice at $`\bar y`$, with minimizer $`M'`$ and span $`V'`$. The comparison puts both images of the entire source span in $`V'`$. In particular, if $`V'\subseteq F(Y)\mathbb Q[Y]`$ and $`F(0)\ne0`$, then $`F(T^2)\mid C(T)`$.
+
+More precisely, for $`b=\lceil a/2\rceil`$ the integer vectors $`Y^{b+j}U(Y)`$ with $`0\le j\lt\delta`$ belong to $`V'`$. When $`a`$ is even, the halves of $`T^{a+2i}C`$ supply both $`Y^{b+i}C_0`$ and $`Y^{b+i}C_1`$. When $`a`$ is odd, use the odd projection at shift $`2(i+1)`$ for $`C_0`$ and the even projection at shift $`2i`$ for $`C_1`$. The rational Bézout multipliers expressing $`U`$ through $`C_0,C_1`$ have degree at most $`\deg C`$, including when one component is zero. The stated number of consecutive shifts accommodates the last $`j`$ and the extra shift for odd $`a`$. Since $`y`$ is a unit and its first $`\delta`$ powers span $`L`$ additively, the image of $`V'\cap\mathbb Z^z`$ contains $`G=U(\bar y)Q`$.
+
+Representatives modulo $`M'`$ of the integer points in $`V'`$ have one-norm at most $`Ae^v z`$ for an absolute $`A`$. Indeed the dual of $`e^{-v}M'`$ has every sublattice determinant at least one, so its primal has Euclidean covering radius at most $`A\sqrt{\mathrm{rank}(M')}`$. Cauchy–Schwarz gives the one-norm bound. Since every element of $`M'`$ has zero output, there are $`|G|`$ output-distinct representatives with this bound. Translating a most likely output fiber of the uniform integer digit cube of side $`2^j`$ by them gives disjoint sets. Adjoining unit cells and expanding the enclosing cube by the one-norm ball bounds the enlarged volume divided by $`2^{jz}`$ by $`\exp(2z\sqrt{2Ae^v/2^j})`$, by summing $`\binom zi(2Ae^v z/2^j)^i/i!`$ over $`i`$. Conversely a most likely binary atom has mass at least $`\exp(-E_z(Q))`$. Aligning one such atom on each of $`j`$ independent binary digit planes gives a cube atom of mass at least $`\exp(-jE_z(Q))`$. These bounds give (3) for every positive integer $`j`$. [Stable-lattice covering theorem, Theorem 1.2](https://arxiv.org/pdf/2610.29238#page=4) · [Digit cube enlargement](binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom)
+
+```math
+ \ln|G|\le j E_z(Q)+2z\sqrt{2Ae^v/2^j}.                              \tag{3}
+```
+
+If $`z\le2m`$, then $`E_z(Q)\le2E_m(Q)`$ by requiring two independent blocks to return separately. Appending independent sites cannot decrease collision entropy. Taking the least $`j\ge1`$ with $`2^j\ge8Ae^v(1+z/E_m(Q))^2`$ gives $`\ln|G|\ll E_m(Q)[1+v+\ln(2+m/E_m(Q))]`$. For nonzero $`Q`$ and $`m\ge1`$ one has $`E_m(Q)\ge\ln2`$. At a different physical half-width use $`E_z(Q)\le\lceil z/m\rceil E_m(Q)`$ in (3).
+
+## Choosing the source at a constant cutoff
+
+Use the native kernel $`K_t`$ of divisibility by the entire prescribed $`B`$. Fix an absolute $`v`$ large enough that $`a_v=-\ln(1-\exp[-e^{2v}/(4\pi\mathrm e)])\lt(\ln2)/2`$. The minimizer is saturated in the integer points of its span since the native quotient is torsion-free. Write $`c_t=\mathrm{codim}\,V_t`$. For $`n\le t\le2n`$ the collision entropy is at most $`2E`$ by splitting into blocks. Projection $`\Pi`$ off $`V_t`$ satisfies $`\Pr(\Pi W=z)\le\Pr(\Pi W=0)e^{-\|z\|^2/2}`$ for a fair signed difference $`W`$. The projected lattice has rank at most $`c_t`$ and its Gaussian mass is at most $`\exp(a_v c_t)`$ by its subdeterminant bounds. The projected zero atom is at most $`2^{-c_t}`$ by conditioning on all but $`c_t`$ independent columns. Hence $`c_t(\ln2-a_v)\le2E`$. [Projected atoms and Gaussian mass](when-a-modular-binary-collision-is-already-an-algebraic-collision.md#bounding-each-projected-atom-relative-to-the-zero-atom)
+
+Zero padding and multiplication by $`T`$ send each minimizing span into the next by contraction. Since the span is nonzero, shifting a highest-degree polynomial gives a dimension increase of at least one. The positive codimensions are nonincreasing and coincide at two consecutive widths starting at some $`t=n+O(E)`$. They stay positive because the span lies in the native kernel. At this width $`\dim(V_t+TV_t)=1+\dim V_t`$, giving $`V_t=T^a C\mathbb Q[T]_{\lt t-c_t}`$ with $`a+\deg C\le c_t`$. Indeed if $`\dim V_t\gt1`$, the elements $`f\in V_t`$ with $`Tf\in V_t`$ form a codimension-one subspace $`V_-`$. Then $`V_-+TV_-`$ has dimension at least $`\dim V_t`$ and equals $`V_t`$. Induct on dimension to obtain the consecutive shifts of a primitive generator. Saturation and $`B(0)\ne0`$ give $`B\mid C`$ after trimming the generator. The projected zero atom is at least $`\exp(-2E-a_v c_t)\gt2^{-t}`$, so some nonzero signed difference belongs to the span. Its trimmed endpoint coefficients have absolute value one, hence $`C`$ can be chosen monic with unit constant term. Decreasing the absolute upper bound on $`E/n`$ gives $`t-c_t\ge2(\deg C+\delta+2)+1`$ and $`z\le2m`$, since $`\delta\le\deg C\le c_t`$ and $`E\ge\ln2`$.
+
+The projected zero atom consists of $`C`$-returns, giving $`E_t(C)\le2E+a_v c_t`$. Each consecutive block of $`\deg C`$ powers forms an integral basis in $`\mathbb Z[T]/C`$. Haar inversion and Hölder on the complete blocks bound the collision probability by $`(K/\sqrt{\lfloor t/\deg C\rfloor})^{\deg C}`$ for an absolute $`K`$. Combining with $`\deg C\le c_t\ll E`$ and $`t\ge n`$ proves the degree estimate in (1). The native peak exponent is at least $`t I(H(C))`$ where $`I(H)\gg\min(H,1)`$, giving $`H(C)\ll E/n`$. Both bounds allow multiplicities. Now (3) at the fixed cutoff gives the last estimate in (1). [Power-basis estimate](what-many-simultaneous-power-relations-cost-in-one-binary-word.md#bounding-codimension-from-the-word-itself) · [Native peak exponent](the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+
+If $`P\mid U(T^2)`$, substitution $`T\mapsto -T`$ gives $`P^-\mid U(T^2)\mid C`$, contrary to the hypothesis of (2). Killing $`U(\bar y)`$ in the quotient $`Q[T]/(T^2-\bar y)`$ of $`\mathbb Z[\beta]`$ gives a surjection from $`\mathbb Z[\beta]/U(\beta^2)\mathbb Z[\beta]`$ onto $`(Q/G)[T]/(T^2-\bar y)`$. The target is free of rank two over $`Q/G`$, and the source has cardinality $`|N U(\beta^2)|=|\mathrm{Res}(P,U(T^2))|`$. This proves the divisibility.
+
+## The modulus seen by an original word
+
+At an original slow prime mark take its full native plateau polynomial $`D`$ and a marked $`P\mid D`$ of unchanged degree at the first square. For physical width $`2m`$ within the original $`N`$ sites one may use $`B=D`$ in (1), so $`C`$ contains every original factor. The all-mask comparison gives $`E_{2m}(D)\le E_{2m}(x)+C_0\deg(D)\epsilon(h)`$ with its double-exponential error. Alternatively keep exactly $`C=D`$ and use the original plateau at $`t=N+O(E_N(x))`$ and cutoff $`v=(\ln2)\ln p/(8E_N(x))`$ in (3), retaining the block cost at the physical half-width. This choice avoids a new cofactor and pays the larger digit-plane cost $`v`$. Neither estimate requires small coefficients of $`P`$. [Full native comparison on physical masks](how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial)
+
+In the exact dyadic telescope for one native $`M`$-site word of collision entropy $`hM`$, put $`e_j=[\mathbb Q(\alpha):\mathbb Q(\beta_j)]`$, $`r_j=2^j/e_j`$, $`\beta_j=\alpha^{2^j}`$ and $`w_j=M/2^{j+1}`$. Let $`P_j`$ be the minimal polynomial of $`\beta_j`$. At a same-degree split the prior exact steps give $`e_j E_{2w_j}(P_j)\le hM`$ because removing replicas can only decrease collision entropy. The complete parity-ring bound likewise gives $`e_j E_{w_j}(Q_j)\le3hM`$. Since $`2w_j=M/(e_j r_j)`$, whenever $`r_jh`$ is sufficiently small, (1) with $`B=P_j`$ produces $`C_j`$ divisible by $`P_j`$. Its parity gcd $`U_j`$ satisfies (4). [Dyadic telescope](dyadic-collision-losses-add-above-the-terminal-prediction-bound.md#the-exact-split-and-an-estimate-for-the-common-endpoint) · [Complete parity-ring estimate](how-much-entropy-the-complete-parity-rings-can-supply.md)
+
+```math
+\begin{gathered}
+ \deg C_j\ll\frac{hM}{e_j\ln(2+1/(r_jh))},\qquad H(C_j)\ll r_jh,
+\\ e_j\ln|U_j(\bar y_j)Q_j|\ll hM\,\chi\bigl(1/(r_jh)\bigr).
+\end{gathered}                                                        \tag{4}
+```
+
+Here $`z\mapsto z\chi(a/z)`$ is increasing. At bounded effective stride on a slow sequence, $`e_j\ln|U_jQ_j|/M`$ tends to zero. If $`e_j\ln|Q_j|/M`$ stays bounded below, $`C_j`$ contains the opposite polynomial or the coprime resultant in (2) bounds twice the logarithm of a quotient carrying all but $`o(M/e_j)`$ of the index. When the index is itself subexponential in $`M/e_j`$, (4) gives no extensive entropy bound. A positive uniform growth rate remains open.

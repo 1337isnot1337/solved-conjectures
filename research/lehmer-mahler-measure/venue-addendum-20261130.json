@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-11-30",
+  "scope": "Bounded addendum only for newly listed venues in main f4dc8bea / PR1185; full Lehmer-Mahler measure target only.",
+  "policy_commit": "f4dc8bea4f4825e446450029d9e74c75c0ca1742",
+  "prior_receipt": "research/lehmer-mahler-measure/venue-refresh-20261130.json",
+  "target": "There is an absolute constant mu>1 such that every integer polynomial P with M(P)>1 has M(P)>=mu. Includes reciprocal inputs with general complex conjugates. A lower Salem record, a Salem-only statement, normalized/areal Mahler measure, convex-body volume product, totient problems, and Mahler Z-numbers do not alone resolve this target.",
+  "not_repeated": [
+    "LTS2/recentarxiv",
+    "Previously recorded venues/record-claim audits"
+  ],
+  "venues": [
+    {
+      "venue": "aixiv.online",
+      "url": "https://aixiv.online/",
+      "coverage": "Targeted public searches for Lehmer, Mahler measure and Salem; actual catalogue trace and relevant abstracts read. Not the full paper/trace archive.",
+      "findings": [
+        {
+          "url": "https://aixiv.online/trace/66/view?page=1",
+          "classification": "Catalogue/agent trace mentions the classical nonreciprocal Smyth bound; not a proof of the full reciprocal gap."
+        },
+        {
+          "url": "https://aixiv.online/abs/2610.02185",
+          "classification": "Upper bound for a smallest limit point of normalized Mahler measure on totally positive algebraic integers; different scope."
+        },
+        {
+          "url": "https://aixiv.online/abs/2610.02336",
+          "classification": "Areal Mahler measure of totally positive integers; different invariant and scope. Requested old /abs/2611.01603 redirects here."
+        },
+        {
+          "url": "https://aixiv.online/abs/2609.00770",
+          "classification": "Specific Mahler-measure CM/L-value evaluations; not a uniform gap theorem."
+        },
+        {
+          "url": "https://aixiv.online/abs/2611.02113",
+          "classification": "A height criterion for Lambert-sum irrationality, not the full gap."
+        }
+      ],
+      "access_limits": [
+        "Direct /search?q=Lehmer was unavailable through the web reader. Search-engine discovery and accessible individual pages were used instead.",
+        "No proof was kernel-replayed and no full catalogue absence claim is made."
+      ],
+      "result": "No verified full-target resolution located."
+    },
+    {
+      "venue": "erdosproblemaday.com",
+      "url": "https://erdosproblemaday.com/",
+      "coverage": "Homepage/status conventions and targeted public searches; relevant name collisions classified.",
+      "findings": [
+        {
+          "url": "https://www.erdosproblemaday.com/report/368",
+          "classification": "Largest prime factors of consecutive integers; Mahler/Lehmer historical references, not Mahler measure."
+        },
+        {
+          "url": "https://erdosproblemaday.com/day/684-bae-unbounded-log-limsup-refereed",
+          "classification": "Binomial-coefficient growth, not the target."
+        },
+        {
+          "url": "https://www.erdosproblemaday.com/report/479",
+          "classification": "Modular/pseudoprime problem, not the target."
+        }
+      ],
+      "result": "No full-target resolution located in bounded search.",
+      "access_limits": [
+        "Not all 1221 problem pages or 625 attempt records were opened. Site status labels were not treated as independent verification."
+      ]
+    },
+    {
+      "venue": "rjwalters/lean-genius",
+      "url": "https://github.com/rjwalters/lean-genius",
+      "readme_url": "https://github.com/rjwalters/lean-genius/blob/main/README.md",
+      "readme_blob_sha": "452584671b9181629a65bfc501bb5fbc9b883493",
+      "tree_object_sha": "d8540c5a48f69a9f57b87c549c6e09dad63a0670",
+      "tree_api_url": "https://api.github.com/repos/rjwalters/lean-genius/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 39647,
+      "target_substring_path_hits": [
+        "proofs/Proofs/LucasLehmerTestOQ01.lean",
+        "proofs/Proofs/LucasLehmerTestOQ01OQ01.lean",
+        "research/problems/binary-gcd-oq-03-oq-02/sessions/2026-05-13-s43d-column-form-lehmer-non-expansion-refuted.md",
+        "research/problems/lucas-lehmer-test-oq-01",
+        "research/problems/lucas-lehmer-test-oq-01/knowledge.md",
+        "src/data/proofs/lucas-lehmer-test-oq-01-oq-01",
+        "src/data/proofs/lucas-lehmer-test-oq-01-oq-01/annotations.json",
+        "src/data/proofs/lucas-lehmer-test-oq-01-oq-01/meta.json",
+        "src/data/proofs/lucas-lehmer-test-oq-01",
+        "src/data/proofs/lucas-lehmer-test-oq-01/annotations.json",
+        "src/data/proofs/lucas-lehmer-test-oq-01/meta.json"
+      ],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage.",
+      "additional_coverage": {
+        "url": "https://raw.githubusercontent.com/rjwalters/lean-genius/d8540c5a48f69a9f57b87c549c6e09dad63a0670/research/problems.json",
+        "records": 427,
+        "all_string_value_word_hits": 0,
+        "sha256": "77d443db2a778555863165659c8e5cf462a51d0672a314e8d668c44ab8b8ce7f",
+        "path_hit_classification": "Lucas-Lehmer primality tests and a Lehmer-algorithm note, not the Mahler-measure gap. The formal-conjectures submodule and all historical/source bodies were not recursively audited."
+      }
+    },
+    {
+      "venue": "rainwangphy/aftd-platform",
+      "url": "https://github.com/rainwangphy/aftd-platform",
+      "readme_url": "https://github.com/rainwangphy/aftd-platform/blob/main/README.md",
+      "readme_blob_sha": "0afa209c8ab4f5ffc9a94150f3a35deaf933c7a4",
+      "tree_object_sha": "2247c32ec0976f03787412479da2fcd4aea76a4f",
+      "tree_api_url": "https://api.github.com/repos/rainwangphy/aftd-platform/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 29198,
+      "target_substring_path_hits": [
+        "lean/AFTD/Kb/Tcs/IsPartialTransversalEmpty.lean"
+      ],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage.",
+      "additional_coverage": {
+        "url": "https://raw.githubusercontent.com/rainwangphy/aftd-platform/2247c32ec0976f03787412479da2fcd4aea76a4f/web/data/kb.json.gz",
+        "all_string_values_scanned_for": [
+          "Lehmer",
+          "Mahler",
+          "Salem"
+        ],
+        "counts": {
+          "trusted_axioms": 3,
+          "totals": 14,
+          "domains": 7,
+          "declarations": 19513,
+          "open": 7539,
+          "literature": 1930,
+          "grants": 0
+        },
+        "word_hit_count": 0,
+        "sha256_gzip": "3e87c66717c4ebd50c84f42740166faee70b8a5f8d514fa19de7661619b2a3aa",
+        "path_hit_classification": "IsPartialTransversalEmpty is a substring coincidence. Database scan covers the downloaded snapshot, not every Lean source/history object or an equivalent theorem with unrelated terminology."
+      }
+    },
+    {
+      "venue": "Kyf-eng/diameter-six-chromatic-trees",
+      "url": "https://github.com/Kyf-eng/diameter-six-chromatic-trees",
+      "readme_url": "https://github.com/Kyf-eng/diameter-six-chromatic-trees/blob/main/README.md",
+      "readme_blob_sha": "5d5fcd4499fe70cc56f06448e6d5b7bc7aefe6e6",
+      "tree_object_sha": "2f6dc0b04f3ce33c1e4c7e4ee3843f832499426a",
+      "tree_api_url": "https://api.github.com/repos/Kyf-eng/diameter-six-chromatic-trees/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 134,
+      "target_substring_path_hits": [],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage."
+    },
+    {
+      "venue": "AnctyEnly453/tree-csf-research",
+      "url": "https://github.com/AnctyEnly453/tree-csf-research",
+      "readme_url": "https://github.com/AnctyEnly453/tree-csf-research/blob/main/README.md",
+      "readme_blob_sha": "30661746deb49a9ceb7550ace5f86b75ff89708c",
+      "tree_object_sha": "10594c6942ceac9dd95c1ae29ecf67719c67505f",
+      "tree_api_url": "https://api.github.com/repos/AnctyEnly453/tree-csf-research/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 723,
+      "target_substring_path_hits": [],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage."
+    },
+    {
+      "venue": "vatskishan03/Hadamard",
+      "url": "https://github.com/vatskishan03/Hadamard",
+      "readme_url": "https://github.com/vatskishan03/Hadamard/blob/main/README.md",
+      "readme_blob_sha": "364d367ad0a103449949bf088a796f8cec98743a",
+      "tree_object_sha": "d885022144ba6bf4efa8315e14871a3736947527",
+      "tree_api_url": "https://api.github.com/repos/vatskishan03/Hadamard/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 3329,
+      "target_substring_path_hits": [],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage."
+    },
+    {
+      "venue": "NikolSavova/erdos-838-convex-subsets",
+      "url": "https://github.com/NikolSavova/erdos-838-convex-subsets",
+      "readme_url": "https://github.com/NikolSavova/erdos-838-convex-subsets/blob/main/README.md",
+      "readme_blob_sha": "b850adb5ad445c47ab5e0190535441fe1ed4caf4",
+      "tree_object_sha": "52159227983814f01cddb6478234eba2b8d3af15",
+      "tree_api_url": "https://api.github.com/repos/NikolSavova/erdos-838-convex-subsets/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 37,
+      "target_substring_path_hits": [],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage."
+    },
+    {
+      "venue": "munimtechnologies/shifted-lonely-runner",
+      "url": "https://github.com/munimtechnologies/shifted-lonely-runner",
+      "readme_url": "https://github.com/munimtechnologies/shifted-lonely-runner/blob/main/README.md",
+      "readme_blob_sha": "cefbf4e94818ab2d99d7a1c099317cae4fe3d0bf",
+      "tree_object_sha": "b3fea731e072011db89f9860d3ca3fb9a6855659",
+      "tree_api_url": "https://api.github.com/repos/munimtechnologies/shifted-lonely-runner/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 205,
+      "target_substring_path_hits": [],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage."
+    },
+    {
+      "venue": "NOELOO6/wild-number",
+      "url": "https://github.com/NOELOO6/wild-number",
+      "readme_url": "https://github.com/NOELOO6/wild-number/blob/main/README.md",
+      "readme_blob_sha": "efaa0b429661b0d6796ebf905e68c6648ad5b297",
+      "tree_object_sha": "fa2ec9b3bf7a3ed44a3b7354635ec0641883b89d",
+      "tree_api_url": "https://api.github.com/repos/NOELOO6/wild-number/git/trees/HEAD?recursive=1",
+      "tree_truncated": false,
+      "tree_entries": 1039,
+      "target_substring_path_hits": [],
+      "readme_target_word_hits": 0,
+      "coverage": "README content, complete current recursive path inventory, and narrow target-specific public web queries; not a full source-content or history audit.",
+      "finding": "No full Lehmer/Mahler-measure resolution located in this bounded coverage."
+    }
+  ],
+  "search_queries": [
+    "site:aixiv.online \"Lehmer\" \"measure\"",
+    "site:erdosproblemaday.com \"Lehmer\" \"Mahler\"",
+    "\"rainwangphy/aftd-platform\" \"Lehmer\"",
+    "\"rjwalters/lean-genius\" \"Mahler measure\"",
+    "site:github.com/Kyf-eng/diameter-six-chromatic-trees (Lehmer OR Mahler OR Salem)",
+    "site:github.com/AnctyEnly453/tree-csf-research (Lehmer OR Mahler OR Salem)",
+    "site:github.com/vatskishan03/Hadamard (Lehmer OR Mahler OR Salem)",
+    "site:github.com/NikolSavova/erdos-838-convex-subsets \"Mahler\"",
+    "site:github.com/munimtechnologies/shifted-lonely-runner \"Lehmer\"",
+    "site:github.com/NOELOO6/wild-number \"Mahler\""
+  ],
+  "query_limits": "Some path-restricted public search queries returned out-of-repository fallback results. Those are not counted as repository content coverage or as exhaustive zero results. Direct README, tree and the two downloaded catalogue scans provide the stated independent coverage.",
+  "verification_scope": "Discovery and statement-level triage only. No Lean builds, mathematical proof verification, broad archive census, or other-conjecture review.",
+  "conclusion": "This addendum located no verified resolution of the full target and does not prove no such resolution exists. Existing research remains open under its stated mathematical limitations."
+}

@@ -1,0 +1,53 @@
+\\ Exact checks for a Frobenius determinant with signed cyclotomic weights.
+check(ok,msg)=if(!ok,error(msg));
+absdisc(f)=if(poldegree(f)<=0,1,abs(poldisc(f)));
+absres(f,g)=abs(polresultant(f,g));
+P=x^4-x^3-x^2-x+1;
+orders=[1,2,3,4,6,9,15];
+weights=[1,-1,1,2,-1,1,1];
+U=prod(i=1,#orders,polcyclo(orders[i]));
+n=poldegree(P);
+k=poldegree(U);
+b=n+k;
+L=2;
+test_primes=[2,3,5];
+powchar(f,p)=subst(polresultant(f,y-x^p,x),y,x);
+push_weight(m,p)=sum(i=1,#orders,if(orders[i]/gcd(orders[i],p)==m,weights[i]*eulerphi(orders[i])/eulerphi(m),0));
+initial=P*U;
+seen=initial;
+det_square=absdisc(initial)^(L^2);
+lower_square=det_square;
+extra=1;
+N=b*L;
+J=b*L^2;
+{
+for(j=1,#test_primes,
+  my(q=test_primes[j],powered=powchar(P,q),raw_orders=Set(vector(#orders,i,orders[i]/gcd(q,orders[i]))));
+  my(active_orders=select(m->push_weight(m,q)!=0,raw_orders));
+  my(active=powered*prod(i=1,#active_orders,polcyclo(active_orders[i])));
+  my(common=gcd(seen,active),new_nodes=active/common);
+  my(good=prod(i=1,#orders,if(orders[i]%q==0,1,absres(P,polcyclo(orders[i])))));
+  check(absres(powered,U)%good==0,"prime-to-q resultant divisibility");
+  check(absres(P,powered)%q^n==0,"Frobenius resultant");
+  check(absdisc(powered)%absdisc(P)==0,"power discriminant");
+  check(absdisc(common)<=max(1,poldegree(common))^poldegree(common),"unit-circle discriminant bound");
+  if(q==2,check(push_weight(1,2)==0 && push_weight(3,2)==0,"signed torsion cancellation"));
+  check(poldegree(new_nodes)>=n,"all powered irreducible nodes survive");
+  det_square*=absdisc(new_nodes)*absres(initial,new_nodes)^(2*L)*absres(extra,new_nodes)^2;
+  lower_square*=absdisc(active)/absdisc(common)*q^(2*n*L);
+  extra*=new_nodes;
+  seen*=new_nodes;
+  N+=poldegree(new_nodes);
+  J+=poldegree(new_nodes);
+);
+}
+check(det_square/lower_square==floor(det_square/lower_square),"confluent product divisibility");
+check(N<=b*L+n*#test_primes+k*sum(i=1,#test_primes,1/(test_primes[i]-1)),"torsion union count");
+check(N==68 && J==120 && J==N+b*L*(L-1),"column and derivative count");
+print("Signed torsion collisions and the confluent determinant passed (N=",N,", J=",J,").");
+lifted=subst(P,x,x^2);
+up=Mod(x,lifted);
+down=Mod(x,P);
+check(vector(12,j,trace(up^(2*(j-1)+1)))==vector(12),"even section cancels");
+check(vector(12,j,trace(up^(2*(j-1)+2)))==vector(12,j,2*trace(down^j)),"odd section recovers all base weights");
+print("The odd section recovers a signed even-power certificate after the even section cancels.");
