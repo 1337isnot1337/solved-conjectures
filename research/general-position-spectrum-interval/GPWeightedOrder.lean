@@ -30,7 +30,7 @@ open Finset
 variable {V : Type*}
 
 /-- Refine an arbitrary block order to distinct natural-number ranks. -/
-private theorem refine_blocks [Fintype V] (k : V → ℕ) :
+theorem refine_blocks [Fintype V] (k : V → ℕ) :
     ∃ r : V → ℕ, Function.Injective r ∧ ∀ u v, k u < k v → r u < r v := by
   let e := Fintype.equivFin V
   let r := fun u => k u * Fintype.card V + (e u).val
@@ -56,7 +56,7 @@ variable [DecidableEq V] {U D : Arcs V} {S H : Finset V}
 /-- To include x as a sink, it suffices that every arc of the remaining
 set ending at a neighbour of x starts at another neighbour of x.
 The same rule permits moving a vertex already in S to the end. -/
-private theorem insert_sink (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+theorem insert_sink (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (o : Orients U D) (tr : TransitiveOn D S) (x : V)
     (pred : ∀ u ∈ S, u ≠ x → ∀ v ∈ S, D u v → U v x → U u x) :
     ∃ E, Orients U E ∧ TransitiveOn E (insert x S) ∧ Outside D E x ∧ ∀ v, ¬ E x v := by
@@ -115,12 +115,12 @@ private theorem blocks (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U 
     constructor <;> simp [k, ha, hc, ua, uc]
 
 /-- Membership in the union of the three closed neighbourhoods. -/
-private def Near (U : Arcs V) (a b c u : V) : Prop :=
+def Near (U : Arcs V) (a b c u : V) : Prop :=
   u = a ∨ u = b ∨ u = c ∨ U u a ∨ U u b ∨ U u c
 
-/-- Each arc on T was already present on S or has both ends in N. -/
-private def LocalChange (N : V → Prop) (D E : Arcs V) (S T : Finset V) : Prop :=
-  ∀ u ∈ T, ∀ v ∈ T, E u v → (u ∈ S ∧ v ∈ S ∧ D u v) ∨ (N u ∧ N v)
+/-- Each arc on T was already present on S or points into N. -/
+def LocalChange (N : V → Prop) (D E : Arcs V) (S T : Finset V) : Prop :=
+  ∀ u ∈ T, ∀ v ∈ T, E u v → (u ∈ S ∧ v ∈ S ∧ D u v) ∨ N v
 
 omit [DecidableEq V] in
 private theorem LocalChange.trans {N : V → Prop} {E F : Arcs V} {T R : Finset V}
@@ -131,30 +131,27 @@ private theorem LocalChange.trans {N : V → Prop} {E F : Arcs V} {T R : Finset 
   exact .inr h
 
 private theorem local_sink {E : Arcs V} {a b c x : V}
-    (point : x = a ∨ x = b ∨ x = c) (o : Orients U E) (same : Outside D E x)
-    (sink : ∀ u, ¬ E x u) : LocalChange (Near U a b c) D E S (insert x S) := by
+    (point : x = a ∨ x = b ∨ x = c) (same : Outside D E x)
+    (sink : ∀ u, ¬ E x u) : LocalChange (fun v => v = a ∨ v = b ∨ v = c) D E S (insert x S) := by
   intro u hu v hv e
   have ux : u ≠ x := fun h => sink v (h ▸ e)
   by_cases vx : v = x
-  · subst v
-    have adj := (o u x).1 e
-    right
-    rcases point with rfl | rfl | rfl <;> simp [Near, adj]
+  · exact .inr (vx.symm ▸ point)
   exact .inl ⟨(mem_insert.mp hu).resolve_left ux, (mem_insert.mp hv).resolve_left vx,
     (same u v ux vx).mpr e⟩
 
 /-- Split the six blocks according to adjacency to b. The resulting keys
 lie in [0,11], with the last key reserved for vertices outside the closed
 neighbourhood of the path. Every transitive set respecting these keys
-can gain one vertex, changing arcs only within that neighbourhood. -/
-private theorem one_extension (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+can gain one vertex, with all new arcs directed into the path. -/
+theorem one_extension (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     {a b c : V} (ha : a ∈ H) (hb : b ∈ H) (hc : c ∈ H)
     (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c) :
     ∃ j : V → ℕ, (∀ u, j u ≤ 11) ∧ (∀ u, ¬ Near U a b c u → j u = 11) ∧
       ∀ S ⊆ H, ∀ D, Orients U D → TransitiveOn D S →
         (∀ u ∈ S, ∀ v ∈ S, D u v → j u ≤ j v) →
         ∃ T ⊆ H, S ⊆ T ∧ T.card = S.card + 1 ∧ ∃ E, Orients U E ∧ TransitiveOn E T ∧
-          LocalChange (Near U a b c) D E S T := by
+          LocalChange (fun v => v = a ∨ v = b ∨ v = c) D E S T := by
   classical
   obtain ⟨k, pos⟩ := blocks sym loopless ac no
   let j (u : V) := 2 * k u + if U u b then 0 else 1
@@ -202,8 +199,8 @@ private theorem one_extension (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u
     have := mt (pos u).first.mp ua
     exact (pos u).left.mpr (by omega)
   obtain ⟨E, oe, te, same, sink⟩ := insert_sink sym loopless o tr a predA
-  have change : LocalChange (Near U a b c) D E S (insert a S) :=
-    local_sink (.inl rfl) oe same sink
+  have change : LocalChange (fun v => v = a ∨ v = b ∨ v = c) D E S (insert a S) :=
+    local_sink (.inl rfl) same sink
   by_cases sa : a ∈ S
   case neg =>
     exact ⟨insert a S, insert_subset ha sub, subset_insert _ _, card_insert_of_notMem sa, E, oe, te, change⟩
@@ -229,7 +226,7 @@ private theorem one_extension (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u
   case neg =>
     obtain ⟨F, ofF, tf, same', sink'⟩ := insert_sink sym loopless oe te c predC
     exact ⟨insert c S, insert_subset hc sub, subset_insert _ _, card_insert_of_notMem sc, F, ofF, tf,
-      change.trans (local_sink (.inr (.inr rfl)) ofF same' sink')⟩
+      change.trans (local_sink (.inr (.inr rfl)) same' sink')⟩
   -- Back in the original order, every common neighbour would force the
   -- missing shortcut a → c. In particular b cannot be selected.
   have excluded (u : V) (hu : u ∈ S) : k u ≠ 1 := by
@@ -267,7 +264,7 @@ private theorem one_extension (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u
     exact excluded b h (by omega)
   obtain ⟨F, ofF, tf, same', sink'⟩ := insert_sink sym loopless o tr b predB
   exact ⟨insert b S, insert_subset hb sub, subset_insert _ _, card_insert_of_notMem sb, F, ofF, tf,
-    local_sink (.inr (.inl rfl)) ofF same' sink'⟩
+    local_sink (.inr (.inl rfl)) same' sink'⟩
 
 omit [DecidableEq V] in
 private theorem extension_bound (sub : S ⊆ H) (o : Orients U D) (tr : TransitiveOn D S) :
@@ -341,8 +338,11 @@ theorem separated_order {V : Type*} [Fintype V] [DecidableEq V] (U : Arcs V)
   have trev : TransitiveOn rev T :=
     fun u hu v hv w hw uv vw => te w hw v hv u hu vw uv
   have back (u : V) (hu : u ∈ T) (v : V) (hv : v ∈ T) (edge : rev u v) : l u ≤ l v := by
-    rcases changed v hv u hu edge with ⟨vs, us, old⟩ | ⟨nv, nu⟩
+    rcases changed v hv u hu edge with ⟨vs, us, old⟩ | point
     · exact (both v vs u us old).2
+    have adj := (oe v u).1 edge
+    have ⟨nv, nu⟩ : Near U a b c v ∧ Near U a b c u := by
+      rcases point with rfl | rfl | rfl <;> simp [Near, adj]
     exact ((fl u (sep u (subT hu) nu)).trans (fl v (sep v (subT hv) nv)).symm).le
   obtain ⟨R, subR, _, sizeR, F, ofF, tf, _⟩ := right T subT rev orev trev back
   have := extension_bound subR ofF tf
@@ -398,7 +398,7 @@ private theorem mem_forward {H : Finset V} {r : V → ℕ} {D : Arcs V} {i : ℕ
 while preserving P has all its outgoing edges inside H pointing forward.
 Otherwise a move at x adds a forward arc at an earlier rank r y, and no
 forward arc is lost at any rank up to and including r y. -/
-private theorem extremal (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
+theorem extremal (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
     (H : Finset V) (r : V → ℕ) (inj : ∀ u ∈ H, ∀ v ∈ H, r u = r v → u = v)
     (P : Arcs V → Prop) (ex : ∃ D, P D) (orient : ∀ D, P D → Orients U D) :
     ∃ D, P D ∧ ∀ x ∈ H, ∀ E, P E → Outside D E x → (∀ u, U u x → E u x) →
@@ -434,7 +434,7 @@ private theorem extremal (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
 
 omit [Fintype V] in
 /-- The two-step argument underlying cap_upper, retaining transitivity. -/
-private theorem general_transitive {U D : Arcs V} (o : Orients U D) {S : Finset V}
+theorem general_transitive {U D : Arcs V} (o : Orients U D) {S : Finset V}
     (g : General D S) : TransitiveOn D S := by
   intro a ha b hb c hc ab bc
   have ne {u v : V} (uv : D u v) : u ≠ v := by

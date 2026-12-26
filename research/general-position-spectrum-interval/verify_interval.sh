@@ -11,7 +11,10 @@ export LEAN_NUM_THREADS=1
 
 modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite GPWeightedOrder GPTop GPBridges GPSuffixScores GPPathOrder GPTwoCliques GPComparability
          GPBounded GPShortChords GPDoubleStar GPNoOdd GPTriangleBand GPAnticomplete GPAnticompleteSmall GPAnticompleteCuts
-         GPExtraClique GPSinkGlueDefs GPInducedSide GPSinkGlue GPExtraCliqueCut GPCliqueCut GPCutVertex)
+         GPExtraClique GPSinkGlueDefs GPInducedSide GPSinkGlue GPExtraCliqueCut GPCliqueCut GPCutVertex
+         GPPairDefs GPPairChoice GPPairClique GPPairEnds GPPairForce GPPairOrder GPPairUpper GPPairLower GPPairCount GPPairTransfer
+         GPPairSideBridge GPPairSide GPConsecutivePair
+         GPEndpointDefs GPEndpointBase GPEndpointClique GPEndpointLower GPEndpointSingle GPEndpointUpper GPEndpointCut GPHamiltonianCut)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -25,6 +28,9 @@ import GPNoOdd
 import GPTriangleBand
 import GPAnticompleteCuts
 import GPCutVertex
+import GPConsecutivePair
+import GPEndpointCut
+import GPHamiltonianCut
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -216,6 +222,74 @@ omit adj in
 example (path : HasPath U univ)
     (cut : ∃ z, DisconnectedOn U (univ.erase z)) : Interval U :=
   cut_vertex_interval U sym loopless path cut
+omit adj in
+example (B : Finset V) (q : V)
+    (connected : ∀ A ⊆ B, A.Nonempty → A ≠ B → ∃ x ∈ A, ∃ y ∈ B, y ∉ A ∧ U x y)
+    (out : q ∉ B) (p3 : ContainsP3 U (insert q B)) :
+    ∃ k : V → ℕ, (∀ u ∈ insert q B, ∀ v ∈ insert q B, k u = k v → u = v) ∧
+      (∀ x ∈ B, k q < k x) ∧
+      ∀ S ⊆ insert q B, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → k u < k v) →
+        S.card < Pair.anchoredCap U q (insert q B) :=
+  Pair.prescribed_order_connected sym loopless connected out p3
+
+omit sym loopless adj in
+example (A W : Finset V) (p q : V) (r : V → ℕ) (F : Arcs V)
+    (base : Pair.Cut U A ∅ W p q r) (touch : ∃ x ∈ A, U x q)
+    (o : Orients U F) (avoid : Pair.AvoidBound U F W p) (t : ℕ)
+    (lo : scoreOn F W + 2 ≤ t) (hi : t ≤ scoreOn F W + cap U (A.erase p)) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.transfer_avoid base touch o avoid t lo hi
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V) (next : r p + 1 = r q)
+    (cut : DisconnectedOn U ((univ.erase p).erase q)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  consecutive_pair_spectrum U sym loopless ord p q next cut t
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V) (next : r p + 1 = r q)
+    (cut : DisconnectedOn U ((univ.erase p).erase q)) : Interval U :=
+  consecutive_pair_interval U sym loopless ord p q next cut
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V) (first : r q = 0)
+    (cut : DisconnectedOn U ((univ.erase q).erase p)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  endpoint_cut_spectrum U sym loopless ord p q first cut t
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V) (first : r q = 0)
+    (cut : DisconnectedOn U ((univ.erase q).erase p)) : Interval U :=
+  endpoint_cut_interval U sym loopless ord p q first cut
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r)
+    (close : ∀ x y, r x + 1 = Fintype.card V → r y = 0 → U x y)
+    (p q : V) (cut : DisconnectedOn U ((univ.erase q).erase p)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  hamiltonian_cut_spectrum U sym loopless ord close p q cut t
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r)
+    (close : ∀ x y, r x + 1 = Fintype.card V → r y = 0 → U x y)
+    (p q : V) (cut : DisconnectedOn U ((univ.erase q).erase p)) : Interval U :=
+  hamiltonian_cut_interval U sym loopless ord close p q cut
+
+open scoped Classical
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r)
+    (close : ∀ x y, r x + 1 = Fintype.card V → r y = 0 → U x y)
+    (degree : ∃ v, (univ.filter (U v)).card = 2) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  hamiltonian_degree_two_spectrum U sym loopless ord close degree t
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r)
+    (close : ∀ x y, r x + 1 = Fintype.card V → r y = 0 → U x y)
+    (degree : ∃ v, (univ.filter (U v)).card = 2) : Interval U :=
+  hamiltonian_degree_two_interval U sym loopless ord close degree
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -227,9 +301,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 178
+test "${#modules[@]}" -eq 53
+test "$(grep -c '^example ' Audit.lean)" -eq 38
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 241
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 178
-echo 'Checked twenty-eight conclusions and 178 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 241
+echo 'Checked 38 conclusions and 241 axiom reports.'
 leanchecker -v "${modules[@]}"

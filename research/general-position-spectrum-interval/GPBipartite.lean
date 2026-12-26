@@ -134,7 +134,7 @@ theorem start (sym : ∀ u v, U u v ↔ U v u) (path : HasPath U (univ \ H))
   obtain ⟨E, s, _, inner, hi⟩ := start_order sym order o trans
   exact ⟨E, s, inner, hi⟩
 
-private def rev (D : Arcs V) : Arcs V := fun u v => D v u
+def rev (D : Arcs V) : Arcs V := fun u v => D v u
 
 omit [Fintype V] [DecidableEq V] in
 private theorem walk_rev {u v : V} {n : ℕ} :
@@ -150,14 +150,14 @@ private theorem walk_rev {u v : V} {n : ℕ} :
       exact ⟨z, zu, ih.mpr vz⟩
 
 omit [Fintype V] [DecidableEq V] in
-private theorem general_rev {S : Finset V} (g : General D S) : General (rev D) S := by
+theorem general_rev {S : Finset V} (g : General D S) : General (rev D) S := by
   rintro a ha b hb c hc ab bc ac ⟨m, n, p, q, short⟩
   exact g c hc b hb a ha bc.symm ab.symm ac.symm
     ⟨n, m, walk_rev.mp q, walk_rev.mp p,
       fun k hk w => short k (by omega) (walk_rev.mpr w)⟩
 
 omit [Fintype V] [DecidableEq V] in
-private theorem orients_rev (sym : ∀ u v, U u v ↔ U v u) (o : Orients U D) :
+theorem orients_rev (sym : ∀ u v, U u v ↔ U v u) (o : Orients U D) :
     Orients U (rev D) := by
   intro u v
   exact ⟨fun e => (sym v u).mp ((o v u).1 e), (o v u).2.1, fun e => ((o u v).2.2 e).symm⟩

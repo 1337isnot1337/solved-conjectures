@@ -23,7 +23,7 @@ open Finset
 
 variable {V : Type*} {U D : Arcs V} {H A B : Finset V} {v : V}
 
-private theorem path_connected (sym : ∀ u v, U u v ↔ U v u) (path : HasPath U H) :
+theorem path_connected (sym : ∀ u v, U u v ↔ U v u) (path : HasPath U H) :
     ∀ A ⊆ H, A.Nonempty → A ≠ H → ∃ x ∈ A, ∃ y ∈ H, y ∉ A ∧ U x y := by
   obtain ⟨r, ord⟩ := path
   rintro A sub ⟨a, ha⟩ ne

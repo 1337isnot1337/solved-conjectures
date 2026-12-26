@@ -4,7 +4,7 @@ Write $`c(W)`$ for the largest size of a subset of $`W`$ inducing a transitively
 
 **Theorem.** Let $`G`$ be a finite simple graph with a Hamilton path. Let $`U,V`$ be disjoint initial and terminal segments, with no edge between them. Suppose the first three vertices lie in $`U`$ and induce a three-vertex path, and likewise for the last three vertices in $`V`$. Then every score from two through $`c(U)+c(V)`$ occurs. If at most two vertices lie between the segments, the spectrum is exactly $`[2,c(G)]`$.
 
-**Corollary.** A traceable triangle-free graph has spectrum $`[2,c(G)]`$ if deleting two consecutive vertices of a Hamilton path disconnects the graph. With [one cut vertex](CUT-VERTEX.md) the full spectrum holds even when there are triangles.
+**Corollary.** A traceable triangle-free graph has spectrum $`[2,c(G)]`$ if deleting two consecutive vertices of a Hamilton path disconnects the graph. The [cut-vertex theorem](CUT-VERTEX.md) and the [more general consecutive-pair theorem](CONSECUTIVE-PAIR.md) allow triangles.
 
 This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878). There is no degree bound. We use the [result through five](FIVE-CYCLE.md), which gives scores two through $`\min(5,c(G))`$ for every traceable graph of order at least two.
 

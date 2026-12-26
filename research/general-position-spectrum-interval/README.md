@@ -14,7 +14,15 @@ For [triangle-free graphs with a Hamilton path](TRIANGLE-FREE.md), let $`k`$ be 
 
 The [full interval for maximum degree at most three](SUBCUBIC.md) holds for every triangle-free graph with a Hamilton path. More generally, a triangle-free terminal segment of maximum degree at most three gives all scores through its own maximum in any graph with a Hamilton path. The finite proof examines suffixes through order twenty.
 
-Every graph with a Hamilton path and a [cut vertex](CUT-VERTEX.md) attains every score from two through its maximum. In triangle-free graphs it also suffices for [two consecutive vertices](ANTICOMPLETE.md) on a Hamilton path to disconnect the graph on deletion. Both results have Lean proofs.
+The spectrum over all orientations is $`[2,c(G)]`$ in each of the following cases, where $`c(G)`$ is the largest order of an induced comparability subgraph.
+
+- The graph has a Hamilton path and a [cut vertex](CUT-VERTEX.md).
+- Deleting [two consecutive vertices of a Hamilton path](CONSECUTIVE-PAIR.md) disconnects the graph. This extends the [triangle-free case](ANTICOMPLETE.md).
+- Deleting [an endpoint of a Hamilton path](ENDPOINT-CUT.md) leaves a graph with a cut vertex. The two deleted vertices need not be adjacent.
+- The graph has a Hamilton cycle and a separating pair. Start a Hamilton path at one of the two vertices to apply the preceding case.
+- The graph has a Hamilton cycle and a vertex of degree two. In graphs of order at least four, the two neighbours form a separating pair. The triangle follows from the comparability theorem.
+
+The [Lean verification](INTERVAL.md#lean-verification) checks the exact spectra, including both endpoints. In a graph with a Hamilton path, the two separating vertices in these arguments must be consecutive on some Hamilton path or include an endpoint of one. Whether an arbitrary separating pair suffices in every traceable graph remains outside this proof.
 
 Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) gives every score from $`3\Delta^3-4\Delta^2+4`$ through the maximum in a traceable graph of maximum degree $`\Delta\ge2`$. It also has a Lean proof.
 
@@ -64,4 +72,4 @@ The $4m$ vertices on the arms away from the center form a general-position set i
 
 Now force $v$ to be a source, leaving the tree orientation intact. Directed distances among tree vertices become exactly their tree distances whenever reachable. A general-position set in the tree has at most $2m$ vertices: if both sides are represented, it uses at most one vertex per arm and omits the center; if only one side is represented it uses at most two per arm, but if the center is present it uses at most one per arm. The bound is attained by taking both vertices on every arm of one side. Thus after the source move the number is at most $2m+1$, a drop of at least $2m-1$. This does not refute the interval conjecture, which allows other orientations to fill gaps.
 
-[Independent regression](check_trees.py) matched the linear-time recurrence and complete attained spectra against exhaustive directed-distance subset enumeration for 245 trees and 14,142 orientations. No Lean or external refereeing is claimed.
+[Independent regression](check_trees.py) matched the linear-time recurrence and complete attained spectra against exhaustive directed-distance subset enumeration for 245 trees and 14,142 orientations. No Lean proof or external refereeing is claimed for this tree calculation.
