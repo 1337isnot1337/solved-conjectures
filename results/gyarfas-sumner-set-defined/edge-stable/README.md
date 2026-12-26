@@ -33,5 +33,5 @@ intersection graphs of affine lines and orthogonality graphs of spheres
 in fixed dimension.
 
 The unrestricted [discovery problem](https://github.com/1337isnot1337/solved-conjectures/issues/320)
-remains open. This is a written proof without independent mathematical
+has an [external qualitative solution](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14). The polynomial bound here has a written proof without independent mathematical
 review or Lean verification.

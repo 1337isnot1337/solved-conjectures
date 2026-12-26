@@ -4,6 +4,8 @@ These results have no checked Lean proof of the stated claim or of a step in its
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Kothari–Vempala–Wein–Xu’s coloring conjecture | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/EXACT.md). The rooted construction and its exact correction are written proofs. The existence of the distribution and the deduction about polynomials await formalization. |
+| Erdős’s edge-deletion question at fixed dichromatic number | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md). The lower bound, the construction for every large edge count and the cases of one and two colors have written proofs only. The exact maximum for three or more colors remains open. The estimates for growing parameters are also written results. |
 | Bardakov–Kozlovskaya’s even-order multivalued-group conjecture | Not formalized | [Computer-assisted written proof](../results/bardakov-kozlovskaya-even-coefficients/PROOF.md) by Atharvsinh Jadav with [corrections by OpenAI Codex](../results/bardakov-kozlovskaya-even-coefficients/REVIEW.md). It relies on 50-digit interval arithmetic and has been reviewed only by AI systems. [Kornev’s Theorem 6.3.1](https://arxiv.org/html/2612.02364v1#S6.SS3.Thmtheorem1) proves the sign law separately. The external Lean files cover some identities and finite cases. The sign law and separation theorem remain outside the shared Lean package. |
 | Isosceles sets in three even dimensions (Erdős 503) | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-503-isosceles/PROOF.md) of three exact maxima and a two-distance bound with a congruence condition. The general problem remains open. |
 | Signed sets with heterogeneous and biased labels | Not formalized | [Written supplements](../results/borg-signed-set-strictness/) on heterogeneous alphabets and biased labels. [Prior work and scope](../results/borg-signed-set-strictness/AUDIT.md). No independent review. |
@@ -214,7 +216,7 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 ### Erdős Matching Conjecture: matroid basis families
 
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range.
 
 ### Alon–Tarsi conjecture: fixed autotopism strata
 

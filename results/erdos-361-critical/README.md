@@ -39,7 +39,9 @@ For instance, this gives $25/4$ for $q=8$ and $70/9$ for $q=9$. [The gap argumen
 
 [The next two crossings](TRANSITIONS.md) complete the lists for $`0<c\le1/3`$ and $`2/3\le c<1`$. At $c=67/220$ even targets with least nondivisor eight can give three different limits, namely $34/605$, $79/1430$ and $3/55$, depending on divisibility by eleven and thirteen. See the [exact arithmetic checks](transitions.py) and [interval checks](transitions.cpp).
 
-The results supply no effective starting threshold. The [general real-cutoff problem](https://www.erdosproblems.com/361) and a classification of all limit sets are outside this result.
+Our results supply no effective starting threshold.
+
+**External result.** [Zhuang, Li, Cai and Yang](https://arxiv.org/html/2612.28414v1#S1.SS2.p5.1) give all the limit points, including the middle third. Their [Theorem 1.1](https://arxiv.org/html/2612.28414v1#S1.Thmtheorem1) gives $`F_c(n)/n=\Gamma_n(c)+o(1)`$ as $`n\to\infty`$ for the inclusive floor cutoff. By [Corollary 1.3](https://arxiv.org/html/2612.28414v1#S1.Thmtheorem3) its leading coefficient is periodic in the positive integer $n$ for each fixed cutoff strictly between zero and one. Each residue class recurs infinitely often, so its value is a limit point. Every convergent sequence has a subsequence in one class, which gives the converse. This answers [Matijasevick’s Problem 9.3](https://arxiv.org/pdf/2611.17205v1#page=15), tracked in [issue 1512](https://github.com/1337isnot1337/solved-conjectures/issues/1512). Our exact integer-cutoff results and the two endpoint conventions are separate from that asymptotic formula.
 
 ## Credit
 

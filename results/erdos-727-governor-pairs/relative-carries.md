@@ -30,7 +30,7 @@ Write $`\mathbb E_{Y,X}`$ for averaging on $`Y\lt n\le X`$ with weights $`1/n`$ 
 
 In particular, for each $`k`$ choose just one $`L`$ with $`k(L+1)2^{1-L}<1`$. Positive **upper logarithmic density** of these smooth blocks suffices for infinitely many solutions to the corresponding divisibilities. Even positivity along some windows with ratio tending to infinity suffices. No independence of smoothness events, prescribed value of the density or smoothness hypothesis for additional shifts is required. Positive lower natural density of the smooth blocks also implies positive lower natural density of the simultaneous successes. Indeed the former gives a uniform positive lower bound on all such logarithmic windows by partial summation, and the converse implication for the successes follows by the window argument at the end of the [pair theorem](pair-density.md).
 
-This leaves a substantial open problem. The existence of arbitrarily long smooth blocks alone gives no positive lower bound for the right side in (1). In particular [Balog and Wooley's construction](https://www.math.purdue.edu/~twooley/publ/1998%20consec.pdf) does not supply the density input.
+Subsequent work supplies this smooth-block input even in ordinary density. See the [source comparison for longer runs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-727-governor-pairs/README.md#longer-runs). The existence of arbitrarily long smooth blocks alone gives no positive lower bound for the right side in (1). In particular [Balog and Wooley's construction](https://www.math.purdue.edu/~twooley/publ/1998%20consec.pdf) does not supply the density input.
 
 ## One-site digit uniformity under stable constraints
 
