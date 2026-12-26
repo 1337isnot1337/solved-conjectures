@@ -1,5 +1,29 @@
 # History
 
+## 26 December 2026 — The loss of lemniscate components in each degree
+
+The component loss for a finite system of analytic ovals is determined up to constants by the distances of the prescribed equilibrium allocations to integers. An earlier two-circle method already gives an odd-degree obstruction by a short extension. The new estimate also covers degrees with very small discrepancies. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/REVIEW.md).
+
+## 26 December 2026 — Eventual coverage by the longest excursions of a simple random walk
+
+The series test determines eventual coverage by the longest random walk excursions, even at the critical threshold. It refines the earlier limsup and one-time rates of Hu and Shi. The second coverage question follows from earlier work as well. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/REVIEW.md).
+
+## 26 December 2026 — Common neighbors in the fixed irrational construction
+
+Both positive and negative linear deviations occur for every irrational parameter. The proof distinguishes the uniform estimates in later printed accounts from Pinch’s original article, whose full text was unavailable. Earlier metric approximation results give the almost-everywhere case. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/REVIEW.md).
+
+## 26 December 2026 — The sharp singular ordinal threshold for almost disjoint families
+
+The ordinal threshold comes with a lower bound in ZFC. The paper explains how Komjáth’s earlier construction gives the cardinal answer and credits the prior consistency bounds. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/REVIEW.md).
+
+## 26 December 2026 — The largest equal matchings in a star edge coloring
+
+The finite maximum and limiting threshold resolve the extremal A reading of the equal-matching question. The paper records both ambiguities in the printed question and separates them from the underlying density problem. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md).
+
+## 26 December 2026 — Similar triangles of one shape on a sphere
+
+The upper bound for a prescribed shape is uniform even as the triangle approaches degeneracy. The paper credits Elekes for the grid and Erdős, Hickerson and Pach for the spherical construction. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/REVIEW.md).
+
 ## 26 December 2026 — Dense planar frameworks without rigid parts
 
 Two translated copies of a Dixon mechanism joined by a matching disprove Conjecture 7 and Theorem 5 in the stated generality. The counterexamples have quadratic edge count. The question for unit bars remains open. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md).

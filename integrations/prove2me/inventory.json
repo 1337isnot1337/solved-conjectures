@@ -562,6 +562,20 @@
       ]
     },
     {
+      "id": "bollobas-erdos-fixed-irrational",
+      "title": "Common neighbors in the fixed irrational construction",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-04.pdf#page=3",
+      "scope": "For every irrational α, 0<d<1, c>1 and η>0, B is positive and there are arbitrarily large k with p=⌊ck⌋>k and a pair for which all three rates are less than d²−2B/5+η. There are also arbitrarily large k and a pair for which all exceed d²+2B/5−η. For 1<c<(3+√5)/2 there is ε₀>0 with 1/√c+ε₀<1 such that for every irrational α there are arbitrarily large k and a pair at p=⌊ck⌋>k with fewer than k short paths simultaneously for every d≤1/√c+ε₀.",
+      "difficulty": "advanced",
+      "mission": "bollobas-erdos-fixed-irrational",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/REVIEW.md",
+      "catalogue": [
+        "bollobas-erdos-fixed-irrational"
+      ]
+    },
+    {
       "id": "bollobas-erdos-tuza-maximum-sets",
       "title": "Small witnesses against the density Folkman conjecture",
       "status": "written_unformalized",
@@ -1266,6 +1280,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CoulangeonLazzariniRealLattice.lean",
       "catalogue": [
         "coulangeon-lazzarini-two-shells"
+      ]
+    },
+    {
+      "id": "csaki-erdos-revesz-excursion-coverage",
+      "title": "Eventual coverage by the longest excursions of a simple random walk",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1985-19.pdf#page=3",
+      "scope": "For each deterministic f from natural numbers to natural numbers and each x>0, almost surely C(n)≥(1−x)n eventually if and only if either x≥1 or both f is eventually positive and the sum of ρ(x)^k/√k over occupied cells converges. On the same probability-one event, C(n)/n tends to one exactly when ∑ⱼ exp(−c mⱼ) converges for every c>0.",
+      "difficulty": "advanced",
+      "mission": "csaki-erdos-revesz-excursion-coverage",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/REVIEW.md",
+      "catalogue": [
+        "csaki-erdos-revesz-excursion-coverage"
       ]
     },
     {
@@ -2217,6 +2245,20 @@
       ]
     },
     {
+      "id": "erdos-lemniscate-component-deficit",
+      "title": "The loss of lemniscate components in each degree",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2",
+      "scope": "T is compact of transfinite diameter one. There exists a real C>0 such that for every positive odd n, any n roots on T give finitely many components with N≤n+1−√n/100, and some n distinct roots on T give finitely many components with N≥n−C√n.",
+      "difficulty": "advanced",
+      "mission": "erdos-lemniscate-component-deficit",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/REVIEW.md",
+      "catalogue": [
+        "erdos-lemniscate-component-deficit"
+      ]
+    },
+    {
       "id": "erdos-lemniscate-weighted-area-maximum",
       "title": "The maximum weighted area of a polynomial lemniscate",
       "status": "written_unformalized",
@@ -2467,6 +2509,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/7f874aafcb29fbf3b654d1ceb7bc05c207cf4768/research/erdos-purdy-isosceles-triangles/REVIEW.md",
       "catalogue": [
         "erdos-purdy-isosceles-triangles"
+      ]
+    },
+    {
+      "id": "erdos-purdy-spherical-triangles",
+      "title": "Similar triangles of one shape on a sphere",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6",
+      "scope": "For every ε>0 there is C>0 such that for every center and every positive radius, every finite point set P on that two-sphere and every admissible shape, the count is at most C times the cardinality of P raised to 12/7+ε.",
+      "difficulty": "advanced",
+      "mission": "erdos-purdy-spherical-triangles",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/REVIEW.md",
+      "catalogue": [
+        "erdos-purdy-spherical-triangles"
       ]
     },
     {
@@ -3635,6 +3691,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HajduSarkozyProducts.lean",
       "catalogue": [
         "hajdu-sarkozy-shifted-products"
+      ]
+    },
+    {
+      "id": "hajnal-singular-cardinal-threshold",
+      "title": "The sharp singular ordinal threshold for almost disjoint families",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-28.pdf#page=19",
+      "scope": "For every singular μ with 2^μ=μ⁺ there is such a family whose members all have order type μ and such that every subset of order type at least θ contains exactly μ⁺ members. For every singular μ without an extra arithmetic assumption, every such almost disjoint family and every ordinal γ<θ admit a subset Y of order type γ for which each family member has μ points outside Y.",
+      "difficulty": "advanced",
+      "mission": "hajnal-singular-cardinal-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/REVIEW.md",
+      "catalogue": [
+        "hajnal-singular-cardinal-threshold"
       ]
     },
     {
@@ -5410,6 +5480,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/War.lean",
       "catalogue": [
         "spivey-multiplayer-war"
+      ]
+    },
+    {
+      "id": "star-edge-matching-threshold",
+      "title": "The largest equal matchings in a star edge coloring",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6",
+      "scope": "For every t≥1 write s=⌊t/3⌋. Under either A or C, the largest attainable fraction is 3(s+1)(2s+1)/(3s+2)² for t≡2 modulo 3 and (2s+1)/(3s+1) otherwise. This value is attainable with no four-cycles. Under either condition the greatest unboundedly attainable fraction is 2/3.",
+      "difficulty": "advanced",
+      "mission": "star-edge-matching-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md",
+      "catalogue": [
+        "gyarfas-sarkozy-equal-matchings"
       ]
     },
     {

@@ -1,0 +1,44 @@
+{
+  "name": "The sharp singular ordinal threshold for almost disjoint families",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "logic",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHajnalSingularCardinalThreshold.sharp_ordinal_threshold",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHajnalSingularCardinalThreshold",
+      "title": "The successor ordinal, intersection condition and test order",
+      "file": "Definitions/Def_Prove2MeHajnalSingularCardinalThreshold.lean",
+      "natural_language_statement": "For a singular cardinal μ take as ground set the initial ordinal of μ⁺. Call a family almost disjoint when each member has size μ and distinct members intersect in size less than μ. Order subsets by the inherited ordinal order. The threshold θ is the ordinal product μ·cf(μ).\n\nA. Hajnal, Problem 37(A) in Erdős and Hajnal, 1971, p. 35, <https://users.renyi.hu/~p_erdos/1971-28.pdf#page=19>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp singular ordinal threshold for almost disjoint families, https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/PROOF.md (problem source, A. Hajnal, Problem 37(A) in Erdős and Hajnal, 1971, p. 35, https://users.renyi.hu/~p_erdos/1971-28.pdf#page=19)",
+      "tags": [
+        "set-theory",
+        "singular-cardinals",
+        "almost-disjoint"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "99e43d21da390ccb3eef62729688848f4f78896c6be053ea842a11d03919785e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHajnalSingularCardinalThreshold.sharp_ordinal_threshold",
+      "title": "The sharp singular ordinal threshold for almost disjoint families",
+      "file": "missions/hajnal-singular-cardinal-threshold/goal.lean",
+      "natural_language_statement": "For every singular μ with 2^μ=μ⁺ there is such a family whose members all have order type μ and such that every subset of order type at least θ contains exactly μ⁺ members. For every singular μ without an extra arithmetic assumption, every such almost disjoint family and every ordinal γ<θ admit a subset Y of order type γ for which each family member has μ points outside Y.\n\nA. Hajnal, Problem 37(A) in Erdős and Hajnal, 1971, p. 35, <https://users.renyi.hu/~p_erdos/1971-28.pdf#page=19>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp singular ordinal threshold for almost disjoint families, https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/PROOF.md (problem source, A. Hajnal, Problem 37(A) in Erdős and Hajnal, 1971, p. 35, https://users.renyi.hu/~p_erdos/1971-28.pdf#page=19)",
+      "tags": [
+        "set-theory",
+        "singular-cardinals",
+        "almost-disjoint"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "0de71e43d1db065d9d03f572401753eb04014d86c7586d06a73f4fa79f51fc00"
+    }
+  ]
+}

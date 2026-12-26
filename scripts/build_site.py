@@ -184,6 +184,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "erdos-purdy-spherical-triangles": "Graph theory and discrete geometry",
     "erdos-167-fan-gain": "Graph theory and discrete geometry",
     "erdos-450-divisor-windows": "Number theory, packing and partitions",
     "erdos-purdy-triangle-shapes": "Graph theory and discrete geometry",
@@ -342,6 +343,12 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős on bounded loss of lemniscate components": "erdos-lemniscate-component-deficit",
+    "Csáki–Erdős–Révész on ranked excursions": "csaki-erdos-revesz-excursion-coverage",
+    "Bollobás–Erdős on a fixed irrational parameter": "bollobas-erdos-fixed-irrational",
+    "Hajnal’s singular ordinal threshold": "hajnal-singular-cardinal-threshold",
+    "Gyárfás–Sárközy on equal matchings under condition A": "gyarfas-sarkozy-equal-matchings",
+    "Erdős–Purdy on similar triangles on a sphere": "erdos-purdy-spherical-triangles",
     "Pach–Raz–Solymosi’s rigidity conjecture": "pach-raz-solymosi-rigidity",
     "Baek’s interweaving conjecture for laced cups": "baek-laced-cups",
     "Nguyen’s splitting question for induced paths": "nguyen-splitting",
