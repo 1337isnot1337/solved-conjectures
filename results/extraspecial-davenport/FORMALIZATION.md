@@ -49,8 +49,22 @@ The solution enumeration is replaced by one calculation on all solutions at once
 
 Compared with [equations.txt](equations.txt), the equations are rewritten in terms of the three free variables and the differences $`y-z`$. In 116 equations an earlier variable occurs without its partner. There $`y`$ or $`z`$ was replaced using the earlier equation $`y+z=f`$. This changes the coefficient columns by an invertible linear map of the quotient space and keeps the same Boolean solutions, types and labels. The Lean list can therefore differ in its radical coordinates from the output of `check.py --emit`. The Lean proof starts from its own rewritten equations and does not depend on this comparison.
 
+## Ternary realization
+
+Prove2Me accepted the [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/extraspecial-davenport.lean) by [@N3thunt3r69](https://prove2.me/submissions/0dd45a79-ddda-4225-87c0-fdce0f26850d) on 26 December 2026. The [statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/extraspecial-davenport/goal.lean) and its [definitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/Definitions/Def_Prove2MeTernaryRealization.lean) agree with the [accepted theorem](https://prove2.me/theorems/544b4e08-3012-5694-aeef-482c796a11b5?view=graph). We checked the archived bytes against the accepted submission and rely on Prove2Me’s Lean 4.33.1 verification. The SHA-256 digest is `b6825d98d8979fe29020057386e8fe33842a88aad805ad698db9e3b9c763106b`.
+
+The archived declaration `solution` has the type of `Prove2MeTernaryRealization.realization_iff`. It applies to any set $`A\subseteq\mathbb F_3^n`$ that omits zero. It equates the following two conditions.
+
+1. For some $`k\ge 0`$ there are $`2k+3`$ columns in $`\mathbb F_3^n\oplus\mathbb F_3^k`$. Every nonempty selection of indices whose second coordinates sum to zero has first-coordinate sum in $`A`$. Repeated columns are allowed.
+2. No polynomial of total degree at most two takes the value one at zero and vanishes on $`A`$.
+
+[Volkmann](https://doi.org/10.5281/zenodo.25151812) independently proved this equivalence in Section 5 of his rank-166 manuscript. The Lean proof credits his split construction and the [written realization argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/extraspecial-davenport/REALIZATION.md) by OpenAI Codex and Cinna Davis. It uses duality and polarization for the signed moves. [Farzan Ahmed Hossain’s earlier formalization with Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/2728) proves the disproof at rank 1,673 by checking a specific certificate.
+
+Realization here asserts existence for some rank. The [padding and application to the group](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/extraspecial-davenport/REALIZATION.md) require further arguments. This proof does not supply the obstruction for the group, the upper bound or a certificate at rank 31.
+
 ## Scope
 
 * Complete: the disproof of the all-rank formula, the lower bound at rank 1,673, both propagation steps and the lower bound for all $`s\ge2`$ with $`s+r\ge1675`$.
 * Conditional: the exact value, which needs Volkmann’s upper bound.
-* Not covered: the [realization theorem](REALIZATION.md), Volkmann’s rank-31 certificates and the resulting range $`s+r\ge33`$, and the least rank at which the formula fails.
+* Prove2Me verified the [abstract ternary equivalence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/extraspecial-davenport/FORMALIZATION.md#ternary-realization).
+* Not covered: Volkmann’s rank-31 certificates and the resulting range $`s+r\ge33`$, and the least rank at which the formula fails.
