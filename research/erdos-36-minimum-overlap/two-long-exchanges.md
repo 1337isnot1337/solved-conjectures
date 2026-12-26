@@ -18,8 +18,7 @@ Elements of $`K`$ are contacts. Put $`h=\min\{i:b_{e-i}=1\}`$ and $`w=\min\{i:b_
 ```math
  \begin{gathered}
  a_i=0,\qquad b_{e-h-i}=0 \qquad(l\le i\le u),
- \\
- b_{e-l},b_{e-l-1},\ldots,b_{e-u}\quad\text{are nonincreasing}.
+ \\ b_{e-l},b_{e-l-1},\ldots,b_{e-u}\quad\text{are nonincreasing}.
  \end{gathered}
  \tag{1}
 ```
@@ -107,10 +106,8 @@ We prove that after stage $`v\ge1`$ every survivor has radius at least $`v`$ and
 ```math
  \begin{gathered}
  P_i=0\quad(j-v\le i\le j+v),
- \\
- R_i=0\quad(j+h-v+1\le i\le j+h+v),
- \\
- R_{j+h-v}=0\quad\text{also if }v>h.
+ \\ R_i=0\quad(j+h-v+1\le i\le j+h+v),
+ \\ R_{j+h-v}=0\quad\text{also if }v>h.
  \end{gathered}
  \tag{6}
 ```
