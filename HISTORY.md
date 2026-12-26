@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — Lean proof of Cilleruelo’s infinite quasi-sum-Sidon question
+
+[@FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2924) contributed the [Lean proof](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md) with Claude Code. One strictly increasing sequence of positive integers has quadratic growth and prefix sumsets of size $`(1/2+o(1))N^2`$. The proof formalizes the construction by OpenAI Codex and Cinna Davis.
+
 ## 26 December 2026 — Contributors
 
 The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.

@@ -688,7 +688,7 @@ Run `python3 results/mauldin-matrix-subrings/check.py` from the repository root.
 
 ## Cilleruelo’s infinite quasi-sum-Sidon question
 
-Run `python3 results/cilleruelo-infinite-quasi-sidon/verify.py` with assertions enabled. It uses the standard library to check finite-field fibers, the binary rank construction, tag recovery, word separation and a change of modulus. The [written argument](../results/cilleruelo-infinite-quasi-sidon/) proves the limiting assertions. See the [audit](../results/cilleruelo-infinite-quasi-sidon/REVIEW.md) for the scope of the tests.
+The Lean modules in [`CillerueloQuasiSidon`](../lean/Conjectures/CillerueloQuasiSidon/) prove the full theorem and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md). Run `python3 results/cilleruelo-infinite-quasi-sidon/verify.py` with assertions enabled. It uses the standard library to check finite-field fibers, the binary rank construction, tag recovery, word separation and a change of modulus. The [written argument](../results/cilleruelo-infinite-quasi-sidon/) proves the limiting assertions. See the [audit](../results/cilleruelo-infinite-quasi-sidon/REVIEW.md) for the scope of the tests.
 
 ## Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture
 
