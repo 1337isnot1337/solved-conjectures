@@ -40,12 +40,12 @@ theorem attach_grid {H : Type*} [AddCommGroup H] [DecidableEq H] {m n : ℕ}
       have hpos : Positive I (fun t w => f t + x w) := by
         intro t w i h c
         rw [add_right_comm, hp t w i h c, add_right_comm]
-      have hj' : warm m + j < J m := by unfold warm J; omega
+      have hj' : warm m + j < J m := by unfold J; omega
       have hcost : LossStep m I.card (seed m j) (seed m j.succ) := by
         refine Or.inr ⟨hi, ?_⟩
         simp only [seed, decay, pow_succ', mul_assoc]
-      have h := moves.step I (fun _ w => y w) hj' (hi ▸ (sizes hm).1) hi.le hpos
-        (fun _ _ w => hF _ (hy w)) hcost (ih (by omega) x hx)
+      have h := (moves.step I (fun _ w => y w) hj' (hi ▸ (sizes hm).1) hi.le hpos
+        (fun _ _ w => hF _ (hy w)) hcost (relax (ih (by omega) x hx))).1
       simpa only [add_sub_assoc, hxy, Nat.succ_eq_add_one, Nat.add_assoc] using h
   exact shifts (L m) le_rfl _ (gval_mem m a e F
     (fun i => Finset.mem_insert_of_mem (Finset.mem_image_of_mem a (Finset.mem_univ i)))

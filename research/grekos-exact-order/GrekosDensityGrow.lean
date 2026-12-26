@@ -36,12 +36,14 @@ private theorem reset_labels {j : ℕ} {f : Row H n → H}
     exact hv t ht w hw
 
 /-- Subtract the coordinates indexed by R. Throughout this stage only
-nonemptiness of the retained label sets matters. -/
+nonemptiness of the retained label sets matters. The last insertion
+can also reverse signs without a separate density step. -/
 private theorem subtract_positions (hS : GoodSides T A m n (N m) S)
     (moves : Moves pool A m S) {I R : Finset (Fin n)} {j : ℕ} {f : Entry H n m}
     (lo : m ≤ I.card) (hi : I.card ≤ P m) (dis : Disjoint I R)
     (budget : j + R.card ≤ J m) (pos : Positive I f) (init : Active pool A m S j (0, 1) f) :
-    Active pool A m S (j + R.card) (0, 1) (fun t w => f t w - ∑ i ∈ R, t i) := by
+    Active pool A m S (j + R.card) (0, 1) (fun t w => f t w - ∑ i ∈ R, t i) ∧
+    (R.Nonempty → Active pool A m S (j + R.card) (0, 1) (fun t w => -(f t w - ∑ i ∈ R, t i))) := by
   induction R using Finset.induction_on with
   | empty => simpa using init
   | @insert a R ha ih =>
@@ -55,12 +57,12 @@ private theorem subtract_positions (hS : GoodSides T A m n (N m) S)
         sub_add_eq_add_sub, pos t w i hi', sub_add_eq_add_sub]
     have step := moves.step I (fun t _ => t a) hj lo hi hp
       (fun t ht _ => (hS.2.1 a _ (Fintype.mem_piFinset.mp ht a)).1)
-      (loss' := (0, 1)) (Or.inl rfl) (ih hd hj.le)
+      (loss' := (0, 1)) (Or.inl rfl) (relax (ih hd hj.le).1)
     rw [← Nat.add_assoc]
-    convert step using 1
-    funext t _
-    rw [Finset.sum_insert ha]
-    abel
+    have sum_eq (t : Row H n) : (∑ i ∈ insert a R, t i) = (∑ i ∈ R, t i) + t a := by
+      rw [Finset.sum_insert ha, add_comm]
+    simp only [sum_eq, ← sub_sub]
+    exact ⟨step.1, fun _ => step.2⟩
 
 /-- Choose I and K of size P. Start with m positive positions in K,
 subtract I, reflect, and subtract the rest of K. Both orientations now
@@ -92,17 +94,17 @@ theorem grow (hm : 2 ≤ m) (hn : n = 2 * P m)
   have pos : Positive M (fun (t : Row H n) (_ : Grid m) => ∑ i ∈ M, t i) := by
     simpa only [Finset.sum_empty, sub_zero] using
       (positive_sub (H := H) (m := m) (I := M) (K := ∅) (by simp))
-  have hj : P m < J m := by unfold J; omega
+  have hj : P m ≤ J m := by unfold J warm; omega
   have first := subtract_positions hS moves hMc.ge (hMc.le.trans hmP)
     (dis.mono_right hM).symm (by omega) pos start
   rw [Nat.zero_add, hc] at first
-  have flipped := moves.flip hj first
+  have flipped := first.2 (Finset.card_pos.mp (by omega))
   simp only [neg_sub] at flipped
   have rest : (K \ M).card = P m - m := by
     rw [Finset.card_sdiff_of_subset hM, hK, hMc]
-  have last := subtract_positions (j := P m + 1) hS moves (hmP.trans hc.ge) hc.le
-    (dis.mono_right (Finset.sdiff_subset (t := M))) (by unfold J; omega)
-    (positive_sub (dis.mono_right hM)) flipped
+  have last := (subtract_positions (j := P m) hS moves (hmP.trans hc.ge) hc.le
+    (dis.mono_right (Finset.sdiff_subset (t := M))) (by unfold J warm; omega)
+    (positive_sub (dis.mono_right hM)) flipped).1
   refine ⟨I, K, fun t => (∑ i ∈ I, t i) - ∑ i ∈ K, t i, hc, hK, positive_sub dis, ?_, ?_⟩
   · simpa only [neg_sub] using (positive_sub (H := H) (m := m) dis.symm)
   · apply reset_labels

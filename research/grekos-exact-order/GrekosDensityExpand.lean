@@ -18,21 +18,20 @@ theorem expand {H : Type*} [AddCommGroup H] [DecidableEq H] {m n j : ℕ}
     (hp : Positive I (fun t (_ : Grid m) => f t))
     (hn : Positive K (fun t (_ : Grid m) => -f t))
     (u v v' : Grid m → H) (hv : ∀ w, v w ∈ A) (hv' : ∀ w, v' w ∈ A)
-    (hj : j + 4 ≤ J m)
-    (act : Active pool A m S j (enlarge m q) (fun t w => f t + u w)) :
-    Active pool A m S (j + 4) (cycleQ m q) (fun t w => f t + (u w - v w + v' w)) := by
-  have h₁ := moves.step (j := j) (loss' := decay m (enlarge m q)) I (fun _ w => v w)
+    (hj : j + 2 ≤ J m)
+    (act : Relaxed pool A m S j (enlarge m q) (fun t w => f t + u w)) :
+    Active pool A m S (j + 2) (cycleQ m q) (fun t w => f t + (u w - v w + v' w)) := by
+  have first := (moves.step (j := j) (loss' := decay m (enlarge m q)) I (fun _ w => v w)
     (by omega) ((sizes hm).1.trans hi.ge) hi.le (positive_offset hp u)
-    (fun _ _ w => hv w) (Or.inr ⟨hi, rfl⟩) act
-  have h₂ := moves.flip (j := j + 1) (by omega) h₁
+    (fun _ _ w => hv w) (Or.inr ⟨hi, rfl⟩) act).2
   have hn' : Positive K (fun t w => -(f t + u w - v w)) := by
     convert positive_offset hn (fun w => v w - u w) using 1
     funext t w
     abel
-  have h₃ := moves.step (j := j + 2) (loss' := cycleQ m q) K (fun _ w => v' w)
+  have second := (moves.step (j := j + 1) (loss' := cycleQ m q) K (fun _ w => v' w)
     (by omega) ((sizes hm).1.trans hk.ge) hk.le hn'
-    (fun _ _ w => hv' w) (Or.inr ⟨hk, rfl⟩) h₂
-  convert moves.flip (j := j + 3) (by omega) h₃ using 1
+    (fun _ _ w => hv' w) (Or.inr ⟨hk, rfl⟩) (relax first)).2
+  convert second using 1
   funext t w
   abel
 

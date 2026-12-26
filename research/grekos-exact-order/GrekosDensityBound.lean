@@ -27,7 +27,7 @@ theorem pool_lt [DecidableEq H] {T A : Set H} {m : ℕ} {pool : Finset H}
     (reflection_capacity hm).2.trans ((Nat.le_mul_of_pos_left _ hn).trans many)
   have hd : d m + 1 ≤ pool.card := by
     have hp : d m ≤ P m := by
-      unfold d P
+      unfold P
       omega
     exact (show d m + 1 ≤ 2 * P m by omega).trans
       ((Nat.le_mul_of_pos_right _ hN).trans many)
@@ -79,7 +79,7 @@ theorem relative_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
 theorem uniform_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
     (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^2^(23*(h-1)^3) := by
+    E.Finite ∧ E.ncard < 2^2^(10*(h-1)^3) := by
   have shift : ∀ g, {n | n ∈ T ∧ n - g ∉ T}.Finite := by
     intro g
     apply (diff g).subset
@@ -96,7 +96,7 @@ theorem semigroup_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
     (closed : ∀ a ∈ T, ∀ b ∈ T, a+b ∈ T) (diff : T - T = Set.univ)
     (shift : ∀ a ∈ T, (T \ (T + {a})).Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^2^(23*(h-1)^3) := by
+    E.Finite ∧ E.ncard < 2^2^(10*(h-1)^3) := by
   obtain ⟨fin,sz⟩ := relative_bound hh T A (translatable closed diff shift) base
   exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
 

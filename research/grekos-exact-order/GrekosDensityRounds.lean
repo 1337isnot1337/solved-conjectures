@@ -6,7 +6,7 @@ import GrekosDensityGain
 
 /-! Each round expands the common set of labels, then pays for two
 insertions and two reflections. The absence of a free line forces the
-growth to exceed the number of labels after L rounds. -/
+growth to exceed the number of labels after L/2 rounds. -/
 
 namespace GrekosDensity
 open GrekosOrderGrowth.Uniform GrekosGroupOrders
@@ -24,9 +24,9 @@ private theorem one_round {j : ℕ} {q : Quota}
     (a : Fin (d m) → H) (ha : Function.Injective a) (haC : ∀ i, Bad T A m (a i))
     (hag : ∀ i, a i ∈ guardSet pool S)
     (e : H) (he : e ∈ A) (hne : ∀ i, e ≠ a i)
-    (hj : j+5 ≤ J m)
+    (hj : j+2 ≤ J m)
     (act : Active pool A m S j q (fun t w => f t + gval m a e w)) :
-    Active pool A m S (j+5) (cycleQ m q) (fun t w => f t + gval m a e w) := by
+    Active pool A m S (j+2) (cycleQ m q) (fun t w => f t + gval m a e w) := by
   obtain ⟨W, _, ⟨y, hy⟩, relabel⟩ := thin hm f (gval m a e) act
   have large := grid_expansion hm hyp a ha haC hag e he hne y W hy
   -- Identity choices on unused labels keep the offset formula global.
@@ -53,8 +53,8 @@ theorem rounds_contradiction (hm : 2 ≤ m) (hyp : Hyp T A m pool)
     (hag : ∀ i, a i ∈ guardSet pool S)
     (e : H) (he : e ∈ A) (hne : ∀ i, e ≠ a i)
     (act : Active pool A m S (warm m) (seed m 0) (fun t _ => f t)) : False := by
-  have reached (j : ℕ) (hj : j ≤ L m) :
-      Active pool A m S (warm m + L m + j*5) (after m j)
+  have reached (j : ℕ) (hj : j ≤ cycles m) :
+      Active pool A m S (warm m + L m + j*2) (after m j)
         (fun t w => f t + gval m a e w) := by
     induction j with
     | zero =>
@@ -64,9 +64,10 @@ theorem rounds_contradiction (hm : 2 ≤ m) (hyp : Hyp T A m pool)
       rw [Nat.succ_mul, ← Nat.add_assoc, after_succ]
       apply one_round hm hyp moves I K f hi hk hp hn a ha haC hag e he hne _
         (ih (by omega))
-      unfold J warm
+      unfold cycles at hj
+      unfold J
       omega
-  obtain ⟨_, U, M, _, hU, hM, _⟩ := reached (L m) le_rfl
+  obtain ⟨_, U, M, _, hU, hM, _⟩ := reached (cycles m) le_rfl
   have hN : 0 < N m := Nat.pow_pos (Nat.pow_pos (by decide : 0 < (2 : ℕ)))
   obtain ⟨t,ht⟩ : U.Nonempty := Finset.card_pos.mp
     (Nat.pos_of_mul_pos_left (lt_of_lt_of_le (Nat.pow_pos hN) hU))

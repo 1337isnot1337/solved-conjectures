@@ -59,19 +59,29 @@ theorem clear_line {m : ℕ} (hm : 2 ≤ m) (M : Finset (Grid m))
       Function.update w i r ∈ M ∧ i ∉ used (Function.update w i r) := by
   by_contra! hno
   let boundary := neighbors M \ M
-  have hcount : ∀ i, M.card ≤ (m+1) * (boundary.card +
+  have hsub : M ⊆ neighbors M := fun w hw =>
+    Finset.mem_filter.mpr ⟨Finset.mem_univ _, w, hw, Or.inl rfl⟩
+  have hsum : boundary.card + M.card = (neighbors M).card :=
+    Finset.card_sdiff_add_card_eq_card hsub
+  -- Count the boundary itself on the left. A mixed line meets M in at most m points.
+  have hcount : ∀ i, (neighbors M).card ≤ (m+1) * (boundary.card +
       (M.filter (fun w => i ∈ used w)).card) := by
     intro i
     let bad := boundary ∪ M.filter (fun w => i ∈ used w)
-    have h : ∀ w ∈ M, ∃ r, Function.update w i r ∈ bad := by
-      intro w hw
+    have h : ∀ w ∈ neighbors M, ∃ r, Function.update w i r ∈ bad := by
+      intro w hw'
+      by_cases hw : w ∈ M
+      case neg =>
+        refine ⟨w i, ?_⟩
+        rw [Function.update_eq_self]
+        exact Finset.mem_union_left _ (Finset.mem_sdiff.mpr ⟨hw', hw⟩)
       by_cases hhit : ∃ r, Function.update w i r ∈ boundary
       · obtain ⟨r, hr⟩ := hhit
         exact ⟨r, Finset.mem_union_left _ hr⟩
       obtain ⟨r, hr⟩ := hno i w
       have hmem := whole_line hw i (not_exists.mp hhit) r
       exact ⟨r, Finset.mem_union_right _ (Finset.mem_filter.mpr ⟨hmem, hr hmem⟩)⟩
-    exact (direction_count i M bad h).trans (Nat.mul_le_mul_left _ (Finset.card_union_le _ _))
+    exact (direction_count i (neighbors M) bad h).trans (Nat.mul_le_mul_left _ (Finset.card_union_le _ _))
   have hs : ∑ i, (M.filter (fun w => i ∈ used w)).card = ∑ w ∈ M, (used w).card := by
     simp only [Finset.card_filter]
     rw [Finset.sum_comm]
@@ -81,20 +91,15 @@ theorem clear_line {m : ℕ} (hm : 2 ≤ m) (M : Finset (Grid m))
   have ht := Finset.sum_le_sum (s := Finset.univ) fun i _ => hcount i
   rw [← Finset.mul_sum, Finset.sum_add_distrib, hs] at ht
   simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul] at ht
-  have hlines : d m * M.card ≤ (m+1) * (d m * boundary.card + (m-1) * M.card) :=
+  have hlines : d m * (neighbors M).card ≤ (m+1) * (d m * boundary.card + (m-1) * M.card) :=
     ht.trans (Nat.mul_le_mul_left _ (Nat.add_le_add_left hu _))
-  have hd : 2 * (m+1) * (m-1) ≤ d m := by
-    unfold d
-    nlinarith only [congrArg (fun x => 2*(m+1)*x) (show m-1+1 = m by omega)]
   have houter : (m-1) * M.card ≤ d m * boundary.card := by
-    apply (Nat.mul_le_mul_left_iff (Nat.succ_pos m)).mp
-    nlinarith only [hlines, Nat.mul_le_mul_right M.card hd]
-  have hsub : M ⊆ neighbors M := fun w hw =>
-    Finset.mem_filter.mpr ⟨Finset.mem_univ _, w, hw, Or.inl rfl⟩
-  have hsum : boundary.card + M.card = (neighbors M).card :=
-    Finset.card_sdiff_add_card_eq_card hsub
+    apply (Nat.mul_le_mul_left_iff (show 0 < m by omega)).mp
+    rw [← hsum] at hlines
+    unfold d at hlines ⊢
+    nlinarith only [hlines]
   apply hsmall
-  rw [← hsum, gain, show P m = 4*d m by unfold P d; ring]
+  rw [← hsum, gain, show P m = 5*d m by rfl]
   nlinarith only [houter]
 
 variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m : ℕ}

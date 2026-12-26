@@ -26,13 +26,14 @@ theorem pair_selection {α β : Type*} (s : Finset α) (t : Finset β)
   simp only [sum_const, ← mul_sum, nsmul_eq_mul, Nat.cast_id]
   exact (Nat.mul_le_mul ht hk).trans_eq (by ring)
 
-def d (m : ℕ) := 2*m^2
-def P (m : ℕ) := 8*m^2
+def d (m : ℕ) := (2*m+1)*(m-1)
+def P (m : ℕ) := 5*d m
 def G (m : ℕ) := (m+1) ^ d m
 def L (m : ℕ) := m * d m
-def warm (m : ℕ) := P m + 1 + (P m - m)
-def J (m : ℕ) := 2 * P m + 1 + 6 * L m
-def B (m : ℕ) := 2^(4 * G m)
+def cycles (m : ℕ) := L m / 2
+def warm (m : ℕ) := P m + (P m - m)
+def J (m : ℕ) := warm m + 2 * L m
+def B (m : ℕ) := 2^(7 * G m)
 def N (m : ℕ) := B m ^ 2^(J m+1)
 def D (m j : ℕ) := B m ^ (2^(j+1)-1)
 
@@ -64,32 +65,31 @@ private theorem twice (n : ℕ) : 2*n ≤ 2^n := by
     omega
 
 theorem sizes {m : ℕ} (hm : 2 ≤ m) : m ≤ P m ∧ P m ≤ G m := by
-  have lo := Nat.pow_le_pow_right (by omega : 0 < m) (by decide : 1 ≤ 2)
-  have hi : (8:ℕ) ≤ 2*m^2 := by nlinarith
+  have hd : 5*(m-1) ≤ d m := Nat.mul_le_mul_right _ (by omega : 5 ≤ 2*m+1)
+  have h₁ : 5 ≤ d m := by omega
+  have h₂ : d m ≤ 2 * (m+1)^2 := by
+    unfold d
+    nlinarith only [Nat.mul_le_mul_left (2*m+1) (Nat.sub_le m 1)]
   constructor
   · unfold P
-    rw [pow_one] at lo
     omega
-  · calc
-      P m ≤ m^2 * m^3 := by
-        have : 8 ≤ m^3 := le_trans (by decide : 8 ≤ 2^3) (Nat.pow_le_pow_left hm _)
-        unfold P
-        rw [mul_comm]
-        exact Nat.mul_le_mul_left _ this
-      _ = m^5 := (Nat.pow_add m 2 3).symm
-      _ ≤ G m := (Nat.pow_le_pow_left (Nat.le_succ m) 5).trans
-        (Nat.pow_le_pow_right (by omega) ((by decide : 5 ≤ 8).trans hi))
+  calc
+    P m ≤ 5 * (2 * (m+1)^2) := Nat.mul_le_mul_left 5 h₂
+    _ = 10 * (m+1)^2 := by ring
+    _ ≤ (m+1)^3 * (m+1)^2 := Nat.mul_le_mul_right _
+      ((by decide : 10 ≤ 3^3).trans (Nat.pow_le_pow_left (by omega) _))
+    _ = (m+1)^5 := (Nat.pow_add _ 3 2).symm
+    _ ≤ G m := Nat.pow_le_pow_right (by omega) h₁
 
-/-- B covers both the loss in the pair count and the density denominator. -/
+/-- The basic costs cover both the loss in the pair count and the density denominator. -/
 theorem costs {m : ℕ} (hm : 2 ≤ m) :
-    2*P m*2^(G m)*(1+m*G m) ≤ B m ∧ 4*(P m)^2*2^(G m) ≤ B m := by
+    2*P m*2^(G m)*(1+m*G m) ≤ 2^(4 * G m) ∧ 4*(P m)^2*2^(G m) ≤ 2^(4 * G m) := by
   obtain ⟨h₁,h₂⟩ := sizes hm
   have h₃ := h₁.trans h₂
   have h₄ : 1 ≤ G m := by omega
   have h₅ : 1 + m*G m ≤ 2*(G m)^2 := by
     nlinarith only [Nat.mul_le_mul_right (G m) h₃, Nat.pow_le_pow_left h₄ 2]
-  have h₆ : 4*(G m)^3 * 2^(G m) ≤ B m := by
-    unfold B
+  have h₆ : 4*(G m)^3 * 2^(G m) ≤ 2^(4 * G m) := by
     calc
       _ ≤ (2*G m)^3 * 2^(G m) := by gcongr; nlinarith
       _ ≤ (2^(G m))^3 * 2^(G m) :=
@@ -99,17 +99,29 @@ theorem costs {m : ℕ} (hm : 2 ≤ m) :
   · calc
       _ ≤ 2*G m*2^(G m)*(2*(G m)^2) := by gcongr
       _ = 4*(G m)^3*2^(G m) := by ring
-      _ ≤ B m := h₆
+      _ ≤ 2^(4 * G m) := h₆
   · exact le_trans (Nat.mul_le_mul_right _ (Nat.mul_le_mul_left 4
       ((Nat.pow_le_pow_left h₂ 2).trans
        (Nat.pow_le_pow_right h₄ (by decide : 2 ≤ 3))))) h₆
+
+/-- The common label set before pairing and the optional reflection after
+pairing cost at most two factors of 2^G and a factor of two, respectively. -/
+theorem cost_bump {m c : ℕ} (hm : 2 ≤ m) (h : c ≤ 2^(4 * G m)) :
+    2 * c * (2^G m)^2 ≤ B m := by
+  have hG := hm.trans ((sizes hm).1.trans (sizes hm).2)
+  calc
+    _ ≤ 2^1 * 2^(4 * G m) * (2^G m)^2 := by rw [pow_one]; gcongr
+    _ ≤ B m := by
+      rw [← Nat.pow_mul, ← Nat.pow_add, ← Nat.pow_add]
+      exact Nat.pow_le_pow_right (by decide) (show 1+4*G m+G m*2 ≤ 7*G m by omega)
 
 /-- Initial two reflections and the size of the pool used in each reflection. -/
 theorem reflection_capacity {m : ℕ} (hm : 2 ≤ m) :
     4 ≤ D m 0 ∧ 2*m*G m ≤ N m := by
   obtain ⟨h₁,h₂⟩ := sizes hm
   have h₃ := h₁.trans h₂
-  have hb : 2*P m*2^(G m)*(1+m*G m) ≤ B m := (costs hm).1
+  have hb : 2*P m*2^(G m)*(1+m*G m) ≤ B m :=
+    (costs hm).1.trans (Nat.pow_le_pow_right (by decide) (show 4*G m ≤ 7*G m by omega))
   have hp : 2 ≤ P m := hm.trans h₁
   have hh : 1 ≤ 2^(G m) := Nat.pow_pos (by decide)
   constructor
@@ -127,32 +139,38 @@ theorem reflection_capacity {m : ℕ} (hm : 2 ≤ m) :
 
 /-- The number of deletions required in the finite pool fits the advertised bound. -/
 theorem pool_size {m : ℕ} (hm : 2 ≤ m) :
-    (2 * P m) * N m ≤ 2^2^(23*m^3) := by
+    (2 * P m) * N m ≤ 2^2^(10*m^3) := by
   obtain ⟨h₁,h₂⟩ := sizes hm
   have h₃ : 2 * P m ≤ 2^G m := by
     apply le_trans _ (twice (G m))
     omega
-  have h₄ : G m ≤ 2^(2*m^3) := by
-    unfold G d
-    calc
-      _ ≤ (2^m)^(2*m^2) := Nat.pow_le_pow_left Nat.lt_two_pow_self _
-      _ = 2^(2*m^3) := by rw [← Nat.pow_mul]; congr 1; ring
-  have h₅ : J m + 4 + 2*m^3 ≤ 23*m^3 := by
-    unfold J L d P
-    have hc : 2^3 ≤ m^3 := Nat.pow_le_pow_left hm 3
-    nlinarith only [hc, Nat.mul_le_mul_right (m^2) hm]
+  have h₄ : G m ≤ 2^(L m) := by
+    rw [L, Nat.pow_mul]
+    exact Nat.pow_le_pow_left Nat.lt_two_pow_self _
+  have h₅ : 2^(J m+4) * G m ≤ 2^(10*m^3) := by
+    by_cases h : m = 2
+    · subst m
+      change 2^72 * 3^5 ≤ (2:ℕ)^80
+      decide
+    have hs : 2 * P m + 2 * L m + 4 + L m ≤ 10*m^3 + m := by
+      obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_le (show 3 ≤ m by omega)
+      unfold L P d
+      rw [show 3+k-1 = k+2 by omega]
+      calc
+        _ ≤ _ + (4*k^3 + 19*k^2 + 20*k + 3) := Nat.le_add_right _ _
+        _ = _ := by ring
+    apply (Nat.mul_le_mul_left _ h₄).trans
+    rw [← Nat.pow_add]
+    exact Nat.pow_le_pow_right (by decide) (by unfold J warm; omega)
   calc
     _ ≤ 2^G m * N m := Nat.mul_le_mul_right _ h₃
-    _ = 2^(G m + 4*G m*2^(J m+1)) := by unfold N B; rw [← Nat.pow_mul, ← Nat.pow_add]
+    _ = 2^(G m + 7*G m*2^(J m+1)) := by unfold N B; rw [← Nat.pow_mul, ← Nat.pow_add]
     _ ≤ 2^(2^(J m+4)*G m) := by
       apply Nat.pow_le_pow_right (by decide)
       have hu := Nat.mul_le_mul_right (G m)
         (show 1 ≤ 2^(J m) from Nat.pow_pos (by decide))
       rw [Nat.pow_add 2 (J m) 4, Nat.pow_add 2 (J m) 1]
       nlinarith only [hu]
-    _ ≤ 2^(2^(J m+4)*2^(2*m^3)) := by gcongr
-    _ ≤ 2^2^(23*m^3) := by
-      rw [← Nat.pow_add]
-      exact Nat.pow_le_pow_right (by decide) (Nat.pow_le_pow_right (by decide) h₅)
+    _ ≤ 2^2^(10*m^3) := Nat.pow_le_pow_right (by decide) h₅
 
 end GrekosDensity

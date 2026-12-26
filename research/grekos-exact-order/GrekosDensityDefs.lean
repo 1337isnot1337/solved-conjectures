@@ -30,7 +30,7 @@ def Positive (I : Finset (Fin n)) (f : Entry H n m) : Prop :=
 abbrev Quota := ℕ × ℕ
 
 def keep (m : ℕ) := P m - (m-1)
-def gain (m : ℕ) := P m + 4*(m-1)
+def gain (m : ℕ) := P m + 5*(m-1)
 def decay (m : ℕ) (q : Quota) : Quota := (keep m*q.1,P m*q.2)
 def enlarge (m : ℕ) (q : Quota) : Quota := (gain m*q.1,P m*q.2)
 def cycleQ (m : ℕ) (q : Quota) := decay m (decay m (enlarge m q))
@@ -45,12 +45,26 @@ def neighbors (S : Finset (Grid m)) : Finset (Grid m) :=
     ∃ (i : Fin (d m)) (r : Fin (m+1)), Function.update v i r = w ∧
       (v i).val ≤ r.val + 1 ∧ r.val ≤ (v i).val + 1
 
-def Active (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H)
-    (j : ℕ) (q : Quota) (f : Entry H n m) : Prop :=
+def AtDensity (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H)
+    (den : ℕ) (q : Quota) (f : Entry H n m) : Prop :=
   ∃ (z : H) (U : Finset (Row H n)) (M : Row H n → Finset (Grid m)),
-    U ⊆ Fintype.piFinset S ∧ N m ^ n ≤ D m j * U.card ∧
+    U ⊆ Fintype.piFinset S ∧ N m ^ n ≤ den * U.card ∧
     (∀ t ∈ U, (M t).Nonempty ∧ q.1 ≤ q.2 * (M t).card) ∧
     Valid (guardSet pool S) A m U M (fun t w => z + f t w)
+
+abbrev Active (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H) (j : ℕ) :=
+  AtDensity pool A m S (D m j)
+
+/-- A single choice of a common label set may precede the next insertion. -/
+abbrev Relaxed (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H) (j : ℕ) :=
+  AtDensity pool A m S (2^(G m) * D m j)
+
+theorem relax {pool : Finset H} {A : Set H} {S : Fin n → Finset H}
+    {j : ℕ} {q : Quota} {f : Entry H n m} (act : Active pool A m S j q f) :
+    Relaxed pool A m S j q f := by
+  obtain ⟨z,U,M,hU,hu,hM,hf⟩ := act
+  exact ⟨z,U,M,hU,hu.trans (Nat.mul_le_mul_right _
+    (Nat.le_mul_of_pos_left _ (by positivity))),hM,hf⟩
 
 def Q (m n p : ℕ) := p * 2^(G m) * N m ^ (n-1)
 def R (m p : ℕ) := p * N m
@@ -74,13 +88,12 @@ def LossStep (m p : ℕ) (q q' : Quota) : Prop :=
 structure Moves (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H) : Prop where
   start : ∀ f : Entry H n m, (∀ t ∈ Fintype.piFinset S, ∀ w, f t w ∈ Sums A m) →
     Active pool A m S 0 (0,1) f
-  flip : ∀ {j : ℕ} {loss : Quota} {f : Entry H n m}, j < J m → Active pool A m S j loss f →
-    Active pool A m S (j+1) loss (fun t w => -(f t w))
   step : ∀ {j : ℕ} {loss loss' : Quota} {f : Entry H n m} (I : Finset (Fin n)) (v : Entry H n m),
     j < J m → m ≤ I.card → I.card ≤ P m → Positive I f →
     (∀ t ∈ Fintype.piFinset S, ∀ w, v t w ∈ A) →
-    LossStep m I.card loss loss' → Active pool A m S j loss f →
-    Active pool A m S (j+1) loss' (fun t w => f t w - v t w)
+    LossStep m I.card loss loss' → Relaxed pool A m S j loss f →
+    Active pool A m S (j+1) loss' (fun t w => f t w - v t w) ∧
+    Active pool A m S (j+1) loss' (fun t w => -(f t w - v t w))
 
 end
 end GrekosDensity
