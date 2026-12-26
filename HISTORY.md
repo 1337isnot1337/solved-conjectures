@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the rank-three Conforti–Cornuéjols reduction
+
+A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
+
 ## 26 December 2026 — The sharp ratio of largest to smallest positive triangle area
 
 Erdős, Purdy and Straus gave the two-row construction, the large-order theorem and the two exceptional examples. The proof covers the remaining orders 11 through 37 and the companion classifies equality at all orders from six on, including sets with collinear triples. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md).

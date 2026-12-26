@@ -65,7 +65,7 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 ## Conforti–Cornuéjols replication in rank three
 
-The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
+The Lean module [`ConfortiCornuejolsRankThree.lean`](../lean/Conjectures/ConfortiCornuejolsRankThree.lean) proves the reduction and sufficient conditions, conditional on the cited idealness theorem, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/conforti-cornuejols-rank-three/FORMALIZATION.md). The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
 
 ## Tuza’s conjecture: single-spine triangles
 
