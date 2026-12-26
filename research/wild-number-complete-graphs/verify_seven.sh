@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # From lean/ run lake env bash ../research/wild-number-complete-graphs/verify_seven.sh
-# Pass --eight to include the reduction on nine candidate vertices.
+# The default checks seven deletions. --eight and --nine include all preceding reductions.
 # The finite exclusions and the earlier six-set results are explicit inputs.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
@@ -15,22 +15,31 @@ base=(WildFourDefs WildFourMass WildFourBase WildFiveCollision WildFiveAverage
       WildElevenBound WildSix WildFourStars WildFourIncidence)
 modules=(WildSevenCoreRows WildSevenCoreSplit WildSevenCore WildSevenAverage WildSevenRows
          WildSevenOne WildSevenPivots WildSevenTests WildSeven)
+nine=()
 expected=40
-if [[ $# == 1 && $1 == --eight ]]; then
+if [[ $# == 1 && ($1 == --eight || $1 == --nine) ]]; then
     modules+=(WildEightOne WildEightHeavy WildEightLight WildEightPivots WildEightCapacity WildEight)
     expected=62
+    if [[ $1 == --nine ]]; then
+        base+=(WildTeamsCounts WildTeamsAnchor)
+        nine=(WildNineAverage WildNineCover WildNineSpokes WildNineParity WildNineSix
+              WildNineBounds WildNineOneSeven WildRegularDefs WildRegularRows WildRegularGraph
+              WildRegularWeight WildRegularZero WildRegularOne WildRegular WildNine)
+        expected=82
+    fi
 elif [[ $# != 0 ]]; then
-    echo "Usage: $0 [--eight]" >&2
+    echo "Usage: $0 [--eight|--nine]" >&2
     exit 2
 fi
 lean --version | grep -F 'version 4.35.0,'
-for module in "${base[@]}" "${modules[@]}"; do
+for module in "${base[@]}" "${modules[@]}" "${nine[@]}"; do
     cp "$here/$module.lean" .
     lean -j1 -M2200 -DwarningAsError=true -o "$module.olean" "$module.lean"
 done
 
 echo "import WildSeven" > Audit.lean
 if [[ $# == 1 ]]; then echo "import WildEight" >> Audit.lean; fi
+if (( ${#nine[@]} )); then echo "import WildNine" >> Audit.lean; fi
 cat >> Audit.lean <<'LEAN'
 open WildFour.Factorization
 open Finset
@@ -93,6 +102,96 @@ example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
 LEAN
 fi
 
+if (( ${#nine[@]} )); then
+    cat >> Audit.lean <<'LEAN'
+-- Keep the two six-set inputs and each finite exclusion visible.
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    (rich : ∀ S : Finset V, S.card = 6 → (F.missing S).card ≤ 1 →
+      ∃ D ⊆ S, D.card = 3 ∧ ∀ x ∈ D, F.Winning x)
+    (rainbow : ∀ S : Finset V, S.card = 6 → (F.missing S).card = 0 →
+      ∃ D ⊆ S, D.card = 4 ∧ ∀ x ∈ D, F.Winning x)
+    (tests : F.SevenTests F.Winning) (six : F.SixCandidateTest 5) (one : F.OneSevenTest) :
+    ∃ D : Finset V, D.card = 9 ∧ ∀ x ∈ D, F.Winning x :=
+  F.nine_winning_deletions nv nc rich rainbow tests six one
+
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    (rich : F.RichThree F.Winning) (rainbow : F.RainbowFour F.Winning)
+    (tests : F.SevenTests F.Winning) (six : F.SixCandidateTest 5) (one : F.OneSevenTest)
+    {O : Finset V} (size : O.card = 8) : ∃ x ∈ O, F.Winning x :=
+  F.winner_of_eight nv nc rich rainbow tests six one size
+
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    (rich : F.RichThree F.Winning) (test : F.SixCandidateTest 6)
+    {B G : Finset V} (sz : B.card = 7) (wt : (F.collisions B).card = 6)
+    (sub : G ⊆ B) (size : G.card = 6) : ∃ x ∈ G, F.Winning x :=
+  F.winner_of_six_candidates nv nc rich test sz wt sub size
+
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    (rich : F.RichThree F.Winning) (rainbow : F.RainbowFour F.Winning)
+    (test : F.SixCandidateTest 5) {B : Finset V} (sz : B.card = 7)
+    (wt : (F.collisions B).card = 6) :
+    ∃ D ⊆ B, D.card = 3 ∧ ∀ x ∈ D, F.Winning x :=
+  F.many_at_weight_six nv nc rich rainbow test sz wt
+
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    (test : F.OneSevenTest) {O : Finset V} (size : O.card = 8)
+    (losing : ∀ x ∈ O, ¬ F.Winning x)
+    (six : ∀ S : Finset V, S.card = 6 → (S \ O).card ≤ 2 →
+      2 ≤ (F.missing S).card ∧ 2 ≤ (F.collisions S).card)
+    (ordinary : ∀ S ⊆ O, S.card = 7 → 8 ≤ (F.collisions S).card)
+    (low : ∀ S : Finset V, S.card = 7 → (S \ O).card ≤ 2 → 7 ≤ (F.collisions S).card) :
+    ∀ S : Finset V, S.card = 7 → (S \ O).card = 1 → 8 ≤ (F.collisions S).card :=
+  F.one_seven nv nc test size losing six ordinary low
+
+-- The remaining reductions need no external exclusions.
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    {O : Finset V} (size : O.card = 8)
+    (one : ∀ S : Finset V, S.card = 7 → (S \ O).card ≤ 1 → 8 ≤ (F.collisions S).card)
+    (two : ∀ S : Finset V, S.card = 7 → (S \ O).card = 2 → 7 ≤ (F.collisions S).card) :
+    (F.mixedTeam O).card = 0 :=
+  F.nine_regular nv nc size one two
+
+example {X Y : Type*} [DecidableEq X] [Fintype X] [Fintype Y] (L : LatinPairs X Y)
+    (cols : Fintype.card X = 8) (rows : Fintype.card Y = 8) (a : X) :
+    ∃ e f, e ≠ f ∧ ∃ I : Finset X, I.card = 3 ∧ a ∈ I ∧
+      ∀ x ∈ I, L.P e f x ∉ I ∧ L.M e f x ∉ I :=
+  L.independent_three cols rows a
+
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    {O : Finset V} (size : O.card = 8) (reg : (F.mixedTeam O).card = 0)
+    {a : V} (ha : a ∈ O) :
+    ∃ B : Finset V, B.card = 7 ∧ (F.collisions B).card = 6 ∧ (B \ O).card = 2 ∧ a ∉ B :=
+  F.regular_six nv nc size reg ha
+
+#print SixCandidateBase
+#print SixCandidateTest
+#print OneSevenStage
+#print OneSevenBounds
+#print OneSevenTest
+
+#print axioms WildFour.Factorization.nine_average
+#print axioms WildFour.Factorization.nine_cover
+#print axioms WildFour.Factorization.nine_spoke_family
+#print axioms WildFour.Factorization.nine_regular
+#print axioms WildFour.Factorization.six_spoke_rule
+#print axioms WildFour.Factorization.winner_of_six_candidates
+#print axioms WildFour.Factorization.winner_of_weight_six
+#print axioms WildFour.Factorization.many_at_weight_six
+#print axioms WildFour.Factorization.one_seven_rows
+#print axioms WildFour.Factorization.one_seven
+#print axioms WildFour.Factorization.regular_rows
+#print axioms WildFour.Factorization.regular_graph
+#print axioms WildFour.Factorization.regular_weight
+#print axioms WildFour.Factorization.regular_zero
+#print axioms WildFour.Factorization.regular_block
+#print axioms WildFour.Factorization.regular_two
+#print axioms WildFour.Factorization.LatinPairs.independent_three
+#print axioms WildFour.Factorization.regular_six
+#print axioms WildFour.Factorization.winner_of_eight
+#print axioms WildFour.Factorization.nine_winning_deletions
+LEAN
+fi
+
 for module in "${modules[@]}"; do
     awk '
         /^namespace WildFour\./ { ns=$2; parent=$2 }
@@ -106,4 +205,4 @@ test "$(grep -c '^#print axioms ' Audit.lean)" -eq "$expected"
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
 test "$(grep -Ec "$allowed" audit.txt)" -eq "$expected"
-leanchecker -v "${base[@]}" "${modules[@]}"
+leanchecker -v "${base[@]}" "${modules[@]}" "${nine[@]}"
