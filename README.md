@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 253 verified · 🟡🟢 63 partial · ⬜ 90 none
+**Lean proofs of the 406 ranked results:** ✅ 254 verified · 🟡🟢 63 partial · ⬜ 89 none
 
 ## Results
 
@@ -75,7 +75,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **80.** [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | ⬜ | **258.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
 | **81.** [The three-colour clique cover problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) | ⬜ | **259.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
 | **82.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **260.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
-| **83.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ⬜ | **261.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
+| **83.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ✅ | **261.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
 | **84.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **262.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |
 | **85.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **263.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ✅ |
 | **86.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **264.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |

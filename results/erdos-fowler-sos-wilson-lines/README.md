@@ -26,11 +26,11 @@ For $`n\ge 5`$ the disjoint-line minimum equals $`n^2+3n+1`$ if and only if a pr
 
 OpenAI Codex developed the argument and wrote the proof. The key rank estimate uses only the lines through points of minimum possible degree in the case of maximum line size $`n+1`$. Selecting every line of that size can fail because two of them may be disjoint.
 
-Separate written reviews covered the lower bound and the equality argument. The proof includes the incidence and completion lemmas it uses.
+Separate written reviews covered the lower bound and the equality argument. The proof includes the incidence and completion lemmas it uses. The results are also [proved in Lean](FORMALIZATION.md).
 
 * Proof and constructions A–C · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/PROOF.md>
 * Source comparisons and review · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/REVIEW.md>
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-two-designs-line-bound) groups the statements from this paper. Each theorem awaits a proof.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-two-designs-line-bound) holds statements with proof placeholders.
 
 <details>
 <summary>How to cite this result</summary>

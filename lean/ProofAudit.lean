@@ -18114,7 +18114,16 @@ run_cmd do
     `ErdosSymmetricRootCounts.sharp_peakSup,
     `ErdosSymmetricRootCounts.sharp_examples,
     `ErdosSymmetricRootCounts.chebyshev_qualifies,
-    `ErdosSymmetricRootCounts.integral_profile]
+    `ErdosSymmetricRootCounts.integral_profile,
+    `ErdosFowlerSosWilsonLines.line_bound,
+    `ErdosFowlerSosWilsonLines.equality_iff,
+    `ErdosFowlerSosWilsonLines.equality_possible_iff,
+    `ErdosFowlerSosWilsonLines.disjoint_line_bound,
+    `ErdosFowlerSosWilsonLines.disjoint_equality_iff,
+    `ErdosFowlerSosWilsonLines.disjoint_line_bound_of_no_plane,
+    `ErdosFowlerSosWilsonLines.equality_iff_written,
+    `ErdosFowlerSosWilsonLines.disjoint_classification,
+    `ErdosFowlerSosWilsonLines.planeDeletion_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
