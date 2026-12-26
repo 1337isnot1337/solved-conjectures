@@ -69,7 +69,16 @@ give the two bounds and the constructions. Applying their Lemma 44 to the
 **clique family** gives negative answers to both parts of
 [Problem 2](https://arxiv.org/pdf/2207.02336v2#page=19) for strictly larger
 cliques. The paper's parameters $`(s,t,r)`$ correspond to $`(i+1,r,k)`$
-here. No priority claim is intended.
+here.
+
+[Blake Stone's December 25 manuscript, Section 4](https://github.com/blakestone-x/math/blob/59969600592d72c8e378f74ed107ed6e1c4cd407/Combinatorics/Kirsch-Nir-Conjecture24-Kirsch-Radcliffe-Problem2-Localized-Hypergraph-Equality-20261225/manuscript.md#L118-L135)
+already gives both strict-gap equality classifications and a six-vertex
+counterexample at the endpoint. Stone derives them from the localized
+inequalities of Sections 2 and 3. Here the equality statements are the
+zero-deficit cases of the two quantitative bounds below. The proof uses
+the clique family directly. The [rounded bound and its equality
+cases](rounded.md) address a different question, when the vertex count
+precludes the required Steiner system.
 
 * **Fixed vertex count.** $`D=0`$ exactly for the $`s`$-shadow of a Steiner
   system $`S(i,k,n)`$. Indeed the $`r`$-shadow forces the whole $`s`$-shadow
@@ -116,8 +125,7 @@ $`t`$ and supplies at least the matching number of $`r`$-cliques.
 
 If $`r=s`$, every edge is itself a clique. The four-cycle with
 $`i=1,t=2`$ attains both equalities but contains no triangle.
-There is also an example with a Steiner system available at the same
-parameters. On the residues modulo 13 the translates of $`\{0,1,3,9\}`$
+The next example has a Steiner system available at the same parameters. On the residues modulo 13 the translates of $`\{0,1,3,9\}`$
 give an $`S(2,4,13)`$. Separately, translate $`\{0,1,4\}`$, $`\{0,2,7\}`$
 and their negatives. The resulting 52 triples have pair degrees two.
 The triples through $`\{0,1\}`$ have third points 4 and 10, but
