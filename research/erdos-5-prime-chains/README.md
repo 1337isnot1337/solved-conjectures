@@ -1,0 +1,28 @@
+# Positive proportions of consecutive prime gaps
+
+OpenAI Codex and Cinna Davis, 26 December 2026
+
+[Erdős 5](https://www.erdosproblems.com/5) asks whether every nonnegative real number occurs as a limit of $`(p_{n+1}-p_n)/\log p_n`$. We can force a positive proportion of gaps near a member of a finite list of differences. We cannot select the member in advance. The question remains open.
+
+## Chains and exact gap sizes
+
+Let $`m\ge 1`$ be an integer. Take $`N=4`$ if $`m=1`$ and $`N=8m^2`$ otherwise. Fix real numbers $`\beta_1\lt \dots\lt\beta_N`$ and $`\varepsilon>0`$. For every sufficiently large $`X`$, at least $`cX/\log X`$ starting primes give a chain $`p_n,\ldots,p_{n+m}`$ of consecutive primes in $`(X,2X]`$ for which some $`i_0\lt \dots\lt i_m`$ satisfy
+
+```math
+\left|\frac{p_{n+j}-p_n}{\log X}-(\beta_{i_j}-\beta_{i_0})\right|\lt\varepsilon
+\qquad (1\le j\le m).
+```
+
+The constant $`c>0`$ depends only on the fixed data. The indices can change with the starting prime. Equally spaced locations give a positive proportion of runs of any fixed length in which each gap exceeds any fixed multiple of the logarithm of its starting prime.
+
+We also count exact integer gap sizes. For each fixed $`T>0`$ and $`0\lt\eta\lt1`$, at least $`(1-\eta)T\log X/6`$ distinct integers up to $`T\log X`$ each occur as a gap at least $`c(T,\eta)X/(\log X)^2`$ times within $`(X,2X]`$ for every sufficiently large $`X`$. The qualifying integers can vary with $`X`$.
+
+## How the proofs fit together
+
+1. [Weighted chains](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/CHAINS.md) gives the first argument with five locations for one gap and $`8m^2+1`$ for longer chains. [Four locations](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/FOUR.md) sharpens the second factorial moment and gives the stated values of $`N`$.
+2. [Admissible tuples](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/SUPERSATURATION.md) supplies the finite counting argument for the [integer frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/FREQUENCIES.md).
+3. [Limiting distributions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/DENSITY.md) proves positivity of the density almost everywhere on an initial interval which may depend on the weak limit. [Orders of large gaps](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/ORDERS.md) counts separated runs with specified order patterns.
+
+The written reviews cover the [chain estimates](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/CHAINS-REVIEW.md), [four-location improvement](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/FOUR-REVIEW.md), [integer multiplicities](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/FREQUENCIES-REVIEW.md), [limiting laws](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/DENSITY-REVIEW.md) and [orders](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/ORDERS-REVIEW.md). None of these proofs has been formalized here.
+
+[Merikoski](https://arxiv.org/abs/1811.03008) obtained four-location hitting for ordinary limit points. [Huang, Wang, Wu and Meng](https://arxiv.org/pdf/2611.37608v1#page=12) state the measurable four-point half-density bound. [Li and Ma](https://arxiv.org/pdf/2612.31565#page=13) give a lower Banach density bound for integer gaps occurring infinitely often. Our frequency bounds concern every sufficiently large dyadic interval. The source comparisons in the reviews give the other analytic inputs and the limits of the search.
