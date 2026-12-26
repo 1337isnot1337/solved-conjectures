@@ -8,6 +8,8 @@ For a finite simple graph $`G`$, let $`c(G)`$ be the largest order of a transiti
 * $`G`$ has at most fourteen vertices.
 * $`c(G)\le 10`$.
 
+A [separate argument](DEGREE-TWO.md) gives every score from eight through the maximum if the graph has a vertex of degree two. Combining it with the small-score result gives the full spectrum for that class as well.
+
 The proof uses the finite computation in [check_triangle_free.cpp](check_triangle_free.cpp). It allows five-cycles. This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878).
 
 ## Reduction to the terminal vertices
