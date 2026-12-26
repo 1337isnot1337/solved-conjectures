@@ -4,7 +4,13 @@
 
 **Partial result, 14 December 2026.** Erdős asks in [equation (4), printed p. 10](https://users.renyi.hu/~p_erdos/1981-32.pdf#page=2) whether $`R(k,k)^{1/k}`$ converges. This is the existence part of [Erdős 77](https://www.erdosproblems.com/77). The value is a separate question. Convergence remains open in this work.
 
-For a graph $G$ write $`\alpha,\omega,\chi`$ for its independence, clique and chromatic numbers. Let $Z(n)$ be the largest cochromatic number of an $n$-vertex graph, where each part of a cochromatic partition may be a clique or an independent set. Let $f(n)$ be the largest $`\chi/\omega`$ on the same graphs, as in [Erdős 627](https://www.erdosproblems.com/627). Use base-two logarithms throughout.
+For a graph $G$ write $`\alpha,\omega,\chi`$ for its independence, clique and chromatic numbers. Let $Z(n)$ be the largest cochromatic number of an $n$-vertex graph, where each part of a cochromatic partition may be a clique or an independent set. Let $f(n)$ be the largest $`\chi/\omega`$ on the same graphs, as in [Erdős 627](https://www.erdosproblems.com/627). Use base-two logarithms for the covering results below.
+
+## Samples from a fixed graphon
+
+**26 December 2026.** For every fixed graphon, the larger of the clique and independence numbers divided by the natural logarithm of the sample size converges almost surely. The limit can be infinite. The constant half graphon uniquely minimizes it up to null sets. This holds even though the clique number alone can oscillate on the same scale. The unrestricted Ramsey question remains open.
+
+The [sampling theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sampling.md) gives the formula and its sharp bound in terms of the largest edge probability of either color. The [one-color analysis](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/clique-thresholds.md) determines both logarithmic limits. The [finite comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/spread.md) controls the median sample size for finding a clique. These three notes use natural logarithms. See the [comparison with prior work and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sampling-sources.md).
 
 ## Results
 
