@@ -25,6 +25,10 @@ For finite simple graphs of maximum degree at most five, 29 colors suffice if at
 - Proof and hypotheses at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CRITICAL.md>
 - Internal review and computational dependencies at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CRITICAL-REVIEW.md>
 
+### Follow-up on small restrictions
+
+[Mikita Aharodni with OpenAI Codex](RESTRICTIONS.md) gives a candidate proof that any 58 selected edges admit a strong 29-coloring, retaining all original conflicts. Combined with Theorem 3 above, this raises the high-edge threshold and the tree node threshold to **39**. The [C++20 check](check_58.cpp) includes the clique case. Independent review is pending.
+
 ## Earlier fractional bound and its original context
 
 The earlier argument below gives a local fractional bound at every degree. It combines two published ingredients with a neighborhood-cut decomposition.
