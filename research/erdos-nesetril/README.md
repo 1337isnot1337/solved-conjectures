@@ -27,7 +27,9 @@ For finite simple graphs of maximum degree at most five, 29 colors suffice if at
 
 ### Follow-up on small restrictions
 
-[Mikita Aharodni with OpenAI Codex](RESTRICTIONS.md) gives a candidate proof that any 58 selected edges admit a strong 29-coloring, retaining all original conflicts. Combined with Theorem 3 above, this raises the high-edge threshold and the tree node threshold to **39**. The [C++20 check](check_58.cpp) includes the clique case. Independent review is pending.
+[Mikita Aharodni with OpenAI Codex](LAYERS.md) gives a candidate proof for any **61 selected edges**, keeping all host conflicts. An obstruction must still contain a 27-critical graph on at least 53 vertices after any three induced matchings are removed. Combined with the low-edge and cut arguments above, the new bounds raise the high-edge and tree node thresholds to **42**. The unrestricted 29-color question remains open. Independent review is pending.
+
+The [58-edge lemma](RESTRICTIONS.md) and its [check](check_58.cpp) supply the small-order input. The [new enumeration](enumerate_layers.cpp) and [local checks](check_layers.py) are described in the [replay instructions](LAYERS.md#replay).
 
 ## Earlier fractional bound and its original context
 
