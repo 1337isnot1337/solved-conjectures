@@ -1,5 +1,9 @@
 # Bressoud–Goulden’s conjecture
 
+## Two exceptional vertices, 26 December 2026
+
+The [two-vertex theorem](two-exceptions.md) proves symmetric unimodality for [issue 1263](https://github.com/1337isnot1337/solved-conjectures/issues/1263) when each letter occurs once and each strongly connected component becomes transitive on deleting at most two vertices. The exceptional vertices can have arbitrary wins and losses. The written proof uses an [integer certificate](check_two_exceptions.cpp) through order 199 and analytic estimates from order 200. Arbitrary singleton tournaments remain open here.
+
 ## Major-index progress, 12 December 2026
 
 The [effective criterion](effective.md) gives two rational inequalities on the counts that suffice for every orientation. They include arbitrary multiplicities at least 120 on at least four letters, and some profiles with a high proportion of singletons. See the [Fourier estimates](effective-fourier.md), [supporting check](check_effective.py) and [scope](effective-sources.md).
