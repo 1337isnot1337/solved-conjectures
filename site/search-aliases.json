@@ -1,4 +1,9 @@
 {
+  "erdos-szemeredi-weak-delta-systems": ["Erdős", "Erdos", "Szemerédi", "Szemeredi", "weak delta system", "uniform families", "three equal intersections", "1978", "1981"],
+  "erdos-galvin-hajnal-strong-valency": ["Erdős", "Erdos", "Galvin", "Hajnal", "Máté", "Mate", "strong valency", "transversal hypothesis", "countable coloring", "Woodin", "1975"],
+  "erdos-adjacent-gcd-permutations": ["Erdős", "Erdos", "Freud", "Hegyvári", "Hegyvari", "adjacent gcd", "integer permutations", "1983"],
+  "erdos-hanani-signed-cesaro": ["Erdős", "Erdos", "Hanani", "signed sums", "Cesàro", "Cesaro summability", "1961", "1962", "L-series"],
+  "erdos-weiss-dot-product-rearrangements": ["Erdős", "Erdos", "Gary Weiss", "Robert Young", "dot products", "rearrangements", "involutions", "1983"],
   "erdos-three-colour-clique-covers": ["Erdős", "Erdos", "de Caen", "Pullman", "Pullmann", "Wormald", "Pyber", "three-color clique covers", "pentagon", "1986"],
   "erdos-fowler-sos-wilson-lines": ["Erdős", "Erdos", "Fowler", "Sós", "Wilson", "projective plane", "2-designs", "1985"],
   "erdos-saks-sos-induced-trees": ["Erdős", "Erdos", "Saks", "Sós", "cyclomatic number", "acyclotomic number", "Fan Chung", "1986"],

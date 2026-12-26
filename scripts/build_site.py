@@ -338,6 +338,11 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős–Szemerédi’s weak Δ-system question": "erdos-szemeredi-weak-delta-systems",
+    "Erdős–Galvin–Hajnal’s strong-valency problem": "erdos-galvin-hajnal-strong-valency",
+    "Erdős–Freud–Hegyvári’s adjacent gcd prediction": "erdos-adjacent-gcd-permutations",
+    "Erdős–Hanani’s signed Cesàro sum problem": "erdos-hanani-signed-cesaro",
+    "Erdős–Weiss’s rearranged dot products": "erdos-weiss-dot-product-rearrangements",
     "The three-colour clique cover problem": "erdos-three-colour-clique-covers",
     "Erdős–Fowler–Sós–Wilson on finite linear spaces": "erdos-fowler-sos-wilson-lines",
     "Erdős–Saks–Sós on induced trees at fixed excess": "erdos-saks-sos-induced-trees",
