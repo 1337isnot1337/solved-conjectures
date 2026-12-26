@@ -1,4 +1,7 @@
 {
+  "erdos-hajnal-ordinal-pentagon": ["Erdős", "Erdos", "Hajnal", "ordinal partition relations", "Cohen forcing", "pentagon", "odd cycles", "independent sets"],
+  "erdos-628-antiprismatic": ["Erdős", "Erdos", "628", "Lovász", "Lovasz", "Tihany", "claw-free graphs", "antiprismatic graphs", "chromatic number", "Schläfli"],
+  "erdos-lovasz-simmons-straus-line-crossings": ["Erdős", "Erdos", "Lovász", "Lovasz", "Simmons", "Straus", "Alon", "Perles", "ELSS", "geometric graphs", "line crossings", "Conjecture 5.4"],
   "erdos-hajnal-finite-coloring-number": ["Erdős", "Erdos", "Hajnal", "Rado", "coloring number", "colouring number", "Problem 49", "incompactness", "aleph omega"],
   "erdos-revesz-longest-head-runs": ["Erdős", "Erdos", "Révész", "Revesz", "Question 9", "coin tosses", "head run multiplicity", "Kiwi", "Móri"],
   "erdos-reddy-monotone-rational-approximation": ["Erdős", "Erdos", "Reddy", "rational approximation", "Problem 9", "entire functions", "finite limit", "Popov", "Dolženko"],

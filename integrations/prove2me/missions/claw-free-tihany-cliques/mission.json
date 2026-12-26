@@ -1,0 +1,44 @@
+{
+  "name": "Tihany cliques of every available order in claw-free graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeClawFree.tihany_cliques",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeClawFree",
+      "title": "Claw-free simple graphs",
+      "file": "Definitions/Def_Prove2MeClawFree.lean",
+      "natural_language_statement": "A simple graph is claw-free if among any three distinct neighbors of one vertex some two are adjacent. Write χ for the chromatic number and ω for the largest size of a clique in a finite graph.\n\nP. Erdős, Problem 2, p. 361, <https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-REVIEW.md>\n\nEdge theorem, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-FREE.md>\n\nThickenings, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/THICKENINGS.md>\n\nInteger rounding, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/ROUNDING.md>.",
+      "source": "OpenAI Codex and Cinna Davis, Tihany cliques of every available order in claw-free graphs, https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md (problem source, P. Erdős, Problem 2, p. 361, https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1)",
+      "tags": [
+        "graph-coloring",
+        "claw-free-graphs",
+        "cliques"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "cbeadba570f6c1984576e2f323dcbd8c030937edf41671cca5fd2101352c6459"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeClawFree.tihany_cliques",
+      "title": "Tihany cliques of every available order in claw-free graphs",
+      "file": "missions/claw-free-tihany-cliques/goal.lean",
+      "natural_language_statement": "In every finite simple claw-free graph G with χ(G)>ω(G), for each integer r with 2≤r≤ω(G) there is a clique of exactly r vertices whose deletion leaves chromatic number at least χ(G)−r+1.\n\nP. Erdős, Problem 2, p. 361, <https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-REVIEW.md>\n\nEdge theorem, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-FREE.md>\n\nThickenings, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/THICKENINGS.md>\n\nInteger rounding, <https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/ROUNDING.md>.",
+      "source": "OpenAI Codex and Cinna Davis, Tihany cliques of every available order in claw-free graphs, https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md (problem source, P. Erdős, Problem 2, p. 361, https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1)",
+      "tags": [
+        "graph-coloring",
+        "claw-free-graphs",
+        "cliques"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b9cc6980d3fed808fa8dd8832433cb4d4982b7f34bfb11d1b9d5b2cc6971ebd7"
+    }
+  ]
+}
