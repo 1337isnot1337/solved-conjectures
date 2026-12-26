@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Burr–Erdős perturbation theorems
+
+A new Lean module proves the [subcompleteness threshold and the slower-growth example](results/burr-erdos-perturbed-sequences/FORMALIZATION.md).
+
 ## 26 December 2026 — Dense planar frameworks without rigid parts
 
 Two translated copies of a Dixon mechanism joined by a matching disprove Conjecture 7 and Theorem 5 in the stated generality. The counterexamples have quadratic edge count. The question for unit bars remains open. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md).
