@@ -1812,6 +1812,34 @@
       "mission": "erdos-galvin-hajnal-shelah-graph-avoidance"
     },
     {
+      "id": "erdos-girth-six-induced",
+      "title": "The girth-six question of Erdős, Faudree, Gyárfás and Schelp",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5",
+      "scope": "For every integer n ≥ 10, a graph of girth at least six satisfying the induced condition has at most 2n − 7 edges. For every n ≥ 26 such a graph with exactly 2n − 7 edges exists.",
+      "difficulty": "advanced",
+      "mission": "erdos-girth-six-induced",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/REVIEW.md",
+      "catalogue": [
+        "erdos-girth-six"
+      ]
+    },
+    {
+      "id": "erdos-girth-six-literal",
+      "title": "The Heawood exception when proper spanning subgraphs count",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5",
+      "scope": "For every integer n ≥ 10, graphs of girth at least six satisfying the literal condition have at most 2n − 7 edges. A graph has girth at least six, satisfies the literal condition and has 2n − 7 edges if and only if it is isomorphic to the Heawood graph. For every n ≥ 15 there is an admissible graph with 2n − 8 edges.",
+      "difficulty": "advanced",
+      "mission": "erdos-girth-six-literal",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/REVIEW.md",
+      "catalogue": [
+        "erdos-girth-six"
+      ]
+    },
+    {
       "id": "erdos-granville-pomerance-spiro",
       "title": "Density-zero divisor-sum preimages on three substantial input families",
       "status": "written_unformalized",

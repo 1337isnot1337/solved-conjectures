@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — The girth-six question of Erdős, Faudree, Gyárfás and Schelp
+
+The 1988 question asks whether girth six and an edge count of 2n − 7 can occur at infinitely many orders. With the induced-subgraph convention used in the original examples, the answer is yes for every order from 26 onward. Allowing proper spanning subgraphs changes the answer. At orders from 10 onward only the Heawood graph attains that edge count, and the sharp maximum at every other order is 2n − 8. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/REVIEW.md).
+
 ## 26 December 2026 — Exact edge independence in colorable graphs
 
 A change in the probabilities of colorable graphs makes all small edge patterns exactly uniform. This answers Conjecture 19 of Kothari, Vempala, Wein and Xu. The order of the degree is sharp when the number of colors is bounded above by a fixed power of the number of vertices with exponent less than one. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/EXACT-REVIEW.md).

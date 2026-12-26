@@ -354,6 +354,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős’s edge-deletion question at fixed dichromatic number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) | For every fixed $`k\ge3`$ and every sufficiently large $`e`$, the fewest edges one can retain at value $`k`$ in an $`e`$-edge vertex-critical host is $`\Theta_k(\sqrt e)`$. The parameter is the maximum dichromatic number over orientations. For $`k=2`$ no edge can be deleted. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/SOURCES.md) · [Uniform estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/PATHS.md) · [Balanced hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/BALANCED.md) · [Growing-parameter review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md) |
 
+## Girth six with no smaller subgraph of minimum degree three
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | For every $`n\ge26`$ there is a graph of girth six with $`2n-7`$ edges whose every proper nonempty induced subgraph has a vertex of degree at most two. If edge deletion alone also counts, only the Heawood graph attains this bound among orders at least 10. | Not formalized | [Proof and constructions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |
