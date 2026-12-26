@@ -21,8 +21,8 @@ For a connected input we can grow the trees directly from its vertices. Every ad
 
 A separate construction in §6 bounds the maximum degree by a quadratic in $`|V(G)|+1`$ for fixed $`t`$. It guarantees length $`2t`$ and every shorter positive odd length.
 
-OpenAI Codex developed the tree construction, wrote the proof and checked the arguments in separate review passes. This is a written proof without formal verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-path-irregular-even-host) groups the statements from this paper. Each theorem awaits a proof.
+OpenAI Codex developed the tree construction, wrote the proof and checked the arguments in separate review passes. The theorems were later [verified in Lean](FORMALIZATION.md). There is no external refereeing.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-path-irregular-even-host) states them with proof placeholders.
 
 <details>
 <summary>Citation</summary>

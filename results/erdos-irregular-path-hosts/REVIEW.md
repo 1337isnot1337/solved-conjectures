@@ -61,7 +61,7 @@ The search on 26 December 2026 covered the 1988 title, authors, paper identifier
 
 Searches also covered arXiv, DataCite, the repository's two branches and issue history, indexed GitHub results, selected formal libraries and public problem registries. They located no earlier solution for all even $`k\ge4`$. OpenAlex rate limits, incomplete citation lists, search timeouts and gaps in indexing limit that finding. It does not establish priority.
 
-OpenAI Codex carried out separate mathematical and source reviews of the proposed construction. The mathematical review derived the rank argument and checked the bounds on path lengths. A further independent OpenAI Codex review checked the assembled proof at SHA-256 `601f9b8823ace05c6d9b70e4208cd1c72f8190b7e8789f0beb35c434840ce437`. It covered the simultaneous path lengths, the length-two construction and the optional order bound. These are internal checks of a written proof. No formal verification or external refereeing is claimed.
+OpenAI Codex carried out separate mathematical and source reviews of the proposed construction. The mathematical review derived the rank argument and checked the bounds on path lengths. A further independent OpenAI Codex review checked the assembled proof at SHA-256 `601f9b8823ace05c6d9b70e4208cd1c72f8190b7e8789f0beb35c434840ce437`. It covered the simultaneous path lengths, the length-two construction and the optional order bound. These are internal checks of a written proof. These reviews involved no formal verification. A later [Lean formalization](FORMALIZATION.md) checks the theorems. No external refereeing is claimed.
 
 ## Check on the separate order bound
 
