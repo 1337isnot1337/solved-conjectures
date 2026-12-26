@@ -171,7 +171,8 @@ Indeed the total number of missing cross pairs off the pivots is at most $`D_*+2
 
 A class of positive limiting proportion would therefore give $`\Omega(nL)`$ excess along a subsequence. There are only boundedly many classes. This proves the claim and leaves a positive fraction of nonusers in every part.
 
-There are at most $`2+rm`$ singles among pivots and marks. Adding the bounds on single users and nonusers proves (1).\n
+There are at most $`2+rm`$ singles among pivots and marks. Adding the bounds on single users and nonusers proves (1).
+
 ## 6. A capacity extension for interior coefficients
 
 For $`1/r\lt\alpha\lt2/r`$, the conclusion of (1) still holds under the weaker size tests
@@ -181,6 +182,8 @@ For $`1/r\lt\alpha\lt2/r`$, the conclusion of (1) still holds under the weaker s
 ```
 
 Indeed (2) remains valid and $`\alpha\xi\lt C/2`$ keeps $`H=\alpha n-\Theta(n/L)`$. After assigning the users in numerical parts there are at most $`2d^m`$ users left to split evenly in the two active parts, so neither exceeds $`d^m`$, even with an odd total. The proof of the upper bound used only the absolute logarithmic distance and the construction. These tests include orders just above a power. For instance take $`n=\lfloor 2d^m/\alpha\rfloor+1`$.
+
+The [endpoint argument](ENDPOINT.md) gives an exact budget test for the extra single vertex under these same size tests at $`\alpha=2/r`$.
 
 ## Verification and scope
 
@@ -194,6 +197,6 @@ cd lean
 lake env python3 -I -B ../research/tyomkyn-uzzell-tradeoff/verify_representatives.py
 ```
 
-The [finite checker](check_double.py) reuses the [earlier graph checker](check_examples.py). It checked 27 graphs in ranks four through seven up to order 354 for deficit, exact single set, clique avoidance and every missing edge, with no saturation additions. It also tested the arithmetic bound over 36,784 choices of coordinate orders after fixing the first. These tests concern the proof components and do not establish optimality at small orders.
+The [finite checker](check_double.py) reuses the [earlier graph checker](check_examples.py). For the principal theorem it checked 27 graphs in ranks four through seven up to order 354 for deficit, exact single set, clique avoidance and every missing edge, with no saturation additions. It also tested the arithmetic bound over 36,784 choices of coordinate orders after fixing the first. These tests concern the proof components and do not establish optimality at small orders.
 
 The [Lean verifier](verify_representatives.py) compiled the module with warnings as errors, checked the signature of `TwinRepresentatives.exists_distinct_types` and replayed it with `leanchecker`. Lean 4.35.0 with [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679) reported only `propext`, `Classical.choice` and `Quot.sound`. The proof uses Mathlib's [finite Hall theorem](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Combinatorics/Hall/Finite.lean).
