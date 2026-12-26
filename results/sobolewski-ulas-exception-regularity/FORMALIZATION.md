@@ -1,6 +1,12 @@
 # Lean scope for Sobolewski–Ulas’s binary-partition exception regularity conjecture
 
-**Partial.** Lean checks exact structural claims for the normalized
+**Complete.** The [direct proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sobolewski-ulas-exception-regularity/DIRECT.md) establishes Conjecture 7.1 for the increasing enumeration of the actual binary-partition exceptions and for its positive-index tail. The Gauss–Legendre theorem completes the classification. A gap argument forces any possible base to be a power of two, which the earlier argument rules out.
+
+The clean Lean 4.35.0 check rebuilt all 50 modules with warnings treated as errors and replayed them with the stock kernel. The axiom audit covered 959 declarations, including 391 private declarations. The only permitted axioms were `propext`, `Classical.choice` and `Quot.sound`.
+
+## Earlier reductions
+
+The following checkpoints record how the proof developed. The first checks concern the normalized
 exception set used in the repository’s [written proof](PROOF.md).
 The proposal is [Sobolewski and Ulas, Conjecture 7.1](https://link.springer.com/article/10.1007/s00025-023-01966-8#Sec7).
 
@@ -58,7 +64,7 @@ multiplicative independence from base two. At this point the
 (Theorem 16), together with the finite-kernel characterization of
 automatic sequences and the uniform substitution representation,
 gives ultimate periodicity, contradicting the verified nonperiodicity.
-Lean takes this last implication as an explicit hypothesis.
+This earlier reduction takes the implication as an explicit hypothesis.
 
 The [original-reduction receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sobolewski-ulas-exception-regularity/verification/original-reduction/receipt.json)
 records this decomposition of the proof. The next checkpoint discharges
@@ -80,12 +86,11 @@ indices it also proves the valuation is one or two.
 The elementary obstruction to representing `4^a(8b+7)` as three integer
 squares is unconditional: every explicit source-layer member is an actual
 exception. For the reverse inclusion, the sufficiency direction of
-Legendre’s three-square theorem is still an explicit assumption. Lean
+Legendre’s three-square theorem was still an explicit assumption at this checkpoint. Lean
 checks the literal positive-index tail in Conjecture 7.1, conditionally on
 Legendre for powers of two and on Legendre plus Durand for all bases.
 The [pinned replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sobolewski-ulas-exception-regularity/verification/actual-congruences/receipt.json) checks
-this closure. The conjecture remains marked partial; neither missing
-theorem is a project axiom.
+this earlier closure. The direct proof above discharges the three-square assumption and avoids the substitution theorem.
 
 The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sobolewski-ulas-exception-regularity/verification/normalized-counting/receipt.json) records
 strict compilation, the audit of all owned declarations, and stock

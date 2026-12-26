@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 344 ranked results:** ✅ 247 verified · 🟡🟢 65 partial · ⬜ 32 none
+**Lean proofs of the 344 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 32 none
 
 ## Results
 
@@ -126,7 +126,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **131.** [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | 🟡 | **278.** [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | ✅ |
 | **132.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ | **279.** [Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture](results/tengely-ulas-zygadlo/) | ✅ |
 | **133.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 | **280.** [Gawron–Ulas’s partition-sign nonperiodicity conjecture](results/gawron-ulas-partition-signs/) | ✅ |
-| **134.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **281.** [Sobolewski–Ulas’s binary-partition exception regularity conjecture](results/sobolewski-ulas-exception-regularity/) | 🟡 |
+| **134.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **281.** [Sobolewski–Ulas’s binary-partition exception regularity conjecture](results/sobolewski-ulas-exception-regularity/) | ✅ |
 | **135.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **282.** [Gawron–Miska–Ulas’s Thue–Morse valuation conjecture](results/gawron-miska-ulas-thue-morse-valuation/) | ✅ |
 | **136.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 | **283.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
 | **137.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | 🟡 | **284.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |

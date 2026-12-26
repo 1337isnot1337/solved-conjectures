@@ -204,7 +204,7 @@ and classical Bessel product data.
 
 ## Sobolewski–Ulas’s binary-partition exception regularity conjecture
 
-Partial. Lean proves exact binary-partition congruences for all inputs, inclusion of the explicit layers in the original exception set, and the layer nonregularity in power-of-two bases. For actual nonregularity, Legendre’s sufficiency direction remains external, together with the Cobham–Durand implication for other bases. [Lean scope and receipt](../results/sobolewski-ulas-exception-regularity/FORMALIZATION.md).
+Complete. Lean classifies the exceptions using the Gauss–Legendre theorem and proves nonregularity in every integer base at least two. A divisibility argument on consecutive gaps covers the remaining bases without an assumption about substitutions. [Direct proof and verification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sobolewski-ulas-exception-regularity/DIRECT.md).
 
 ## McNamara–Steingrímsson’s interval rank-unimodality conjecture
 
