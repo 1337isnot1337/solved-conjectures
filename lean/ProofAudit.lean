@@ -18092,6 +18092,13 @@ run_cmd do
     `ErdosWeissDotProducts.bounded_cycles_gap,
     `ErdosWeissDotProducts.young_example,
     `ErdosWeissDotProducts.three_cycle_construction,
+    `ErdosRenyiSingularRadii.theorem_one,
+    `ErdosRenyiSingularRadii.theorem_two_envelope,
+    `ErdosRenyiSingularRadii.bounded_factor_all_singular,
+    `ErdosRenyiSingularRadii.hadamard_gap_all_singular,
+    `ErdosRenyiSingularRadii.singularSet_of_nonneg,
+    `ErdosRenyiSingularRadii.isClosed_singular,
+    `ErdosRenyiSingularRadii.exists_singular,
     `ErdosSaksSosInducedTrees.sharp_induced_tree_limit,
     `ErdosSaksSosInducedTrees.sharp_induced_tree_bounds,
     `ErdosSaksSosInducedTrees.exists_induced_path_of_radius]

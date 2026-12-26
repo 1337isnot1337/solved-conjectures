@@ -489,7 +489,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | For every $`\eta>1`$, a power series with coefficients $`1/k`$ on its support has gaps exceeding $`\eta^k`$, exponent growth $`n_k^{1/k}\to\eta`$ and just one singular radius. The paper also realizes prescribed nonempty closed singular sets. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/REVIEW.md) |
+| [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | For every $`\eta>1`$, a power series with coefficients $`1/k`$ on its support has gaps exceeding $`\eta^k`$, exponent growth $`n_k^{1/k}\to\eta`$ and just one singular radius. The paper also realizes prescribed nonempty closed singular sets. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/REVIEW.md) · [Lean scope](results/erdos-renyi-singular-radii/FORMALIZATION.md) |
 
 ## Subcompleteness and bounded perturbations
 

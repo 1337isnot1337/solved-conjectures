@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the singular radii results
+
+A new Lean module proves the [results on the Erdős–Rényi singular radii question](results/erdos-renyi-singular-radii/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the induced tree result
 
 A new Lean module proves the [induced tree estimates at fixed excess](results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
