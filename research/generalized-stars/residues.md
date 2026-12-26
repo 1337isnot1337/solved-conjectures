@@ -36,7 +36,7 @@ For the exact cap $`D=\binom t{s-i}`$ we can specify all admissible additions.
 * If $`b\ge p`$, no further edges are possible. Every $`i`$-subset of an extra edge would be in the leave since full blocks saturate the cap. Fix $`i-1`$ points of the edge. Every remaining point would then lie in the unique short block through these points, a contradiction.
 * If $`b\lt p`$, one may add any collection of $`s`$-sets whose $`i`$-subsets all lie in the leave. Necessity follows by saturation. For sufficiency, fix a leave member $`I`$ and one of its $`(i-1)`$-subsets. Only $`b-1`$ further points are available to extend $`I`$ within such an edge. Its degree is at most $`\binom{b-1}{s-i}`$, within the cap. Extra edges therefore require $`s-i+1\le b\lt p`$.
 
-See [`RoundedBlocks.host_iff` and `extra_range`](StarRoundedHost.lean) and [`rounded_cliques_iff`](StarRoundedCliques.lean). For a larger allowed cap, containment of the shadow and the degree constraint suffice. The restriction on the location of extra edges uses the exact cap.
+See [`RoundedBlocks.host_iff` and `extra_range`](StarRoundedHost.lean) and [`rounded_cliques_iff`](StarRoundedCliques.lean). For a larger allowed cap, containment of the shadow and the degree constraint suffice. The restriction on the location of extra edges uses the exact cap. At vertex degree the same containment criterion characterizes equality throughout the [larger interval of caps near the block size](sharp.md), since an optimal host there still has the smaller support bound.
 
 ## Examples with pair supports
 

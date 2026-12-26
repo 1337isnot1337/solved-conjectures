@@ -18,6 +18,8 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarRigidity StarFortyEight StarHostRank StarHostRankSharp StarHostRankWidth
          StarRoundedCliques StarRankPuncture StarFortyEightRank
          StarTwentyThree StarSixtyFour StarRoundedExamples StarVertexBlocks StarVertexCliques
+         StarBeyondDefs StarBeyondOverlap StarBeyondPrivate StarBeyondSize StarBeyondMissing
+         StarBeyondHit StarBeyondUpper StarBeyondWidth StarBeyond StarBeyondVertex
          StarExceptionalPairs StarGoodBlocks StarShadowTransfer)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
@@ -35,6 +37,7 @@ import StarRigidity
 import StarFortyEight
 import StarRoundedExamples
 import StarVertexCliques
+import StarBeyondVertex
 import StarFortyEightRank
 import StarHostRankSharp
 import StarHostRankWidth
@@ -596,6 +599,52 @@ example (A : Type*) [DecidableEq A] [Fintype A] {D : ℕ} (lo : 28 ≤ D) (hi : 
       ((Fintype.card A / 9) * (9 : ℕ).choose 8 + (Fintype.card A % 9).choose 8) :=
   triple_eight_isGreatest A lo hi
 
+-- The degree interval describes an optimum valid simultaneously for every n.
+example {k r j c D : ℕ} (width : r+c = k) (fit : r < k) (lo : 2 ≤ j) (hi : j+1 ≤ r)
+    (large : (c*c+3*c+1)*(j-1) ≤ k-2) (hit : (j+1)^2*c < k) :
+    (∀ n : ℕ, IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H (j+1) ∧
+      (∀ P : Finset (Fin n), P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H j r).card = m}
+      ((n / k) * k.choose r + (n % k).choose r)) ↔
+    (k-1).choose j ≤ D ∧ D < (k-1).choose j + (r-2).choose (j-1) :=
+  beyond_vertex_range_of_width width fit lo hi large hit
+
+-- Equality recovers the smaller support bound and the partition.
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
+    {k r j c D : ℕ} (width : r+c = k) (fit : r < k) (lo : 2 ≤ j) (hi : j+1 ≤ r)
+    (large : (c*c+3*c+1)*(j-1) ≤ k-2) (hit : (j+1)^2*c < k)
+    (cost : D < (k-1).choose j + (r-2).choose (j-1))
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ D) :
+    ((cliques H j r).card = rounded (Fintype.card A) k r →
+      ShortLinks (cliques H j r) 1 (k-1)) ∧
+    ((cliques H j r).card = rounded (Fintype.card A) k r ↔
+      ∃ B, RoundedBlocks univ B 0 (k-1) r ∧ B.biUnion (powersetCard (j+1)) ⊆ H) := by
+  obtain ⟨wide, room⟩ := extra_clique_geometry width fit lo hi large
+  have rank := extra_clique_room width fit lo hi large (D := D) cost
+  rw [show c = k+1-r-1 by omega] at hit
+  exact ⟨(beyond_bound lo hi fit wide room hit rank cost degree).2,
+    beyond_vertex_iff lo hi fit wide room hit rank cost degree⟩
+
+-- In triples the support cap can fail at 62. The count persists through 63.
+example : ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 13), P.card = 1 → linkDegree H P ≤ 62) ∧ ¬ ShortLinks (cliques H 2 11) 1 11 :=
+  exists_large_clique_support (A := Fin 13) (i := 1) (t := 11) (r := 11) (j := 2) (D := 62)
+    (by simp) (by decide) (by decide) (by decide) (by decide) (by unfold HostRankRoom; decide)
+
+example {D : ℕ} :
+    (∀ n : ℕ, IsGreatest (vertexCliqueCounts (Fin n) 2 11 D) (rounded n 12 11)) ↔
+      55 ≤ D ∧ D < 64 :=
+  beyond_vertex_range_of_width (c := 1) (k := 12) (r := 11) (j := 2)
+    rfl (by decide) (by decide) (by decide) (by decide) (by decide)
+
+example : IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 13), P.card = 1 → linkDegree H P ≤ 63) ∧ (cliques H 2 11).card = m} 12 :=
+  triple_eleven_isGreatest (Fin 13) (D := 63) (by decide) le_rfl
+
+example : ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 13), P.card = 1 → linkDegree H P ≤ 64) ∧ 12 < (cliques H 2 11).card :=
+  extra_clique_witness (j := 2) (r := 11) (k := 12)
+    (Fintype.card_fin 13) (by decide) (by decide) (by decide)
+
 open Lean
 run_cmd do
   for name in [
@@ -680,6 +729,12 @@ run_cmd do
       ``Stars.twenty_three_cliques, ``Stars.sixty_four_links, ``Stars.sixty_four_cliques,
       ``Stars.exists_vertex_blocks, ``Stars.vertex_cliques_isGreatest,
       ``Stars.triple_eight_isGreatest,
+      ``Stars.choose_growth, ``Stars.choose_shift,
+      ``Stars.touching_diff, ``Stars.zone_disjoint, ``Stars.private_cover, ``Stars.zone_card,
+      ``Stars.missing_point, ``Stars.double_hit_bound, ``Stars.extra_clique_witness,
+      ``Stars.extra_clique_geometry, ``Stars.extra_clique_room, ``Stars.beyond_bound,
+      ``Stars.beyond_vertex_iff, ``Stars.beyond_vertex_isGreatest, ``Stars.beyond_vertex_range,
+      ``Stars.beyond_vertex_range_of_width, ``Stars.triple_eleven_isGreatest,
       ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
       ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
       ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,
