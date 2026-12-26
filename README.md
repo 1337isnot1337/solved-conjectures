@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 376 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 64 none
+**Lean proofs of the 376 ranked results:** ✅ 249 verified · 🟡🟢 64 partial · ⬜ 63 none
 
 ## Results
 
@@ -101,7 +101,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **106.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ✅ | **269.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
 | **107.** [Unavoidable hypergraphs near complete density](results/unavoidable-near-complete/) | ✅ | **270.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ✅ |
 | **108.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ✅ | **271.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ✅ |
-| **109.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ⬜ | **272.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
+| **109.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ✅ | **272.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
 | **110.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ⬜ | **273.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ✅ |
 | **111.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **274.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
 | **112.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **275.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ✅ |

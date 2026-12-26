@@ -51,7 +51,7 @@ Caccetta, Erdős and Vijayan proved the two-vertex and common minimum bounds sep
 * The review gives sources, an obstruction to a greedy choice and checks of sharpness, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md>.
 
 OpenAI Codex developed the weighted argument, checked the bounds in separate mathematical reviews and wrote the proof. The result concerns triangle degree triples. The degree sum in Problem 1 and the suggested extension to longer cycles are separate questions.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The mission files below state two of them with proof placeholders.
 
 [cev-feasible-triples](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/cev-feasible-triples) · [cev-triangle-degrees](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/cev-triangle-degrees)
 

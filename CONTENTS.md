@@ -364,7 +364,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | Every graph with more than $`n^2/4`$ edges has a triangle whose sorted degrees strictly exceed $`n/2`$, $`(\sqrt2-1)n`$ and $`n/3`$ together. Each coordinate has a sharp integer bound at every admissible edge count. | Not formalized | [Proof and extremal examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/PROOF.md) · [Earlier bounds and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md) |
+| [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | Every graph with more than $`n^2/4`$ edges has a triangle whose sorted degrees strictly exceed $`n/2`$, $`(\sqrt2-1)n`$ and $`n/3`$ together. Each coordinate has a sharp integer bound at every admissible edge count. | ✅ Complete | [Proof and extremal examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/PROOF.md) · [Earlier bounds and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md) · [Lean scope](results/erdos-triangle-degree-triples/FORMALIZATION.md) |
 
 ## Distinct sums of divisor chains of a primorial
 
