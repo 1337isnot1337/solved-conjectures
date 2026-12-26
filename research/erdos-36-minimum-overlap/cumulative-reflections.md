@@ -9,9 +9,9 @@ A strictly inward weak first move still has to be found. Ordinary distance excha
 Take a balanced red indicator $`a`$ on $`L=2n`$ unit cells numbered from zero. Write $`b`$ for its blue complement, both extended by zero. Put
 ```math
 \begin{aligned}
- C(k)&=\sum_i a_i b_{i+k},\quad m=\max_k C(k),\quad M=m/n,\quad K=\{k:C(k)=m\},\\
- B_d(k)&=\sum_i d_i(b_{i+k}-a_{i-k}),\quad \sigma=b-a,\quad v_i=a_i-a_{L-1-i},\\
- H_k(i)&=b_{i+k+1}-b_{i+k}+a_{i-k-1}-a_{i-k}.
+ C(k)&=\sum_i a_i b_{i+k},\quad m=\max_k C(k),\quad M=m/n,\quad K=\{k:C(k)=m\},
+ \\ B_d(k)&=\sum_i d_i(b_{i+k}-a_{i-k}),\quad \sigma=b-a,\quad v_i=a_i-a_{L-1-i},
+ \\ H_k(i)&=b_{i+k+1}-b_{i+k}+a_{i-k-1}-a_{i-k}.
 \end{aligned}
 ```
 Between integers use linear interpolation for $`C`$. On the rescaled board $`[-1,1]`$, write $`a(t)`$ for the same word with cells of width $`1/n`$. Use
@@ -139,8 +139,8 @@ Let $`s_w=-w'`$ on the open pieces of the weight mesh, zero outside. For almost 
 ```math
  T(x,y)=
  \begin{cases}
- s_w(1+x-y)+s_w(q+y)+s_w(q-y),&0\lt x\lt1,\\
- s_w(y-q),&1\lt x\lt1.175 .
+ s_w(1+x-y)+s_w(q+y)+s_w(q-y),&0\lt x\lt1,
+ \\ s_w(y-q),&1\lt x\lt1.175 .
  \end{cases}
 \tag{9}
 ```
@@ -157,9 +157,9 @@ The Lipschitz constant of $`Q`$ is at most one. Integrating the triangle to the 
 For each bin choose a piecewise constant upper bound $`T_I(x)`$ for $`T(x,y)`$ over that bin. For unused area set $`T_I=0`$. For parameters from the corresponding **individual** vector $`\xi_I`$, define
 ```math
 \begin{aligned}
- U_+(x)&=\begin{cases}\theta-W(r),&r\lt a_0',\\1-W(r),&r\ge a_0',\end{cases}\\
- U_-(x)&=W(r)-\theta\qquad(r\le b_0'),\\
- B_I(x)&=-\delta+U_\epsilon(x)+\beta(2\delta-x)-F_g(x)
+ U_+(x)&=\begin{cases}\theta-W(r),&r\lt a_0',\\1-W(r),&r\ge a_0',\end{cases}
+ \\ U_-(x)&=W(r)-\theta\qquad(r\le b_0'),
+ \\ B_I(x)&=-\delta+U_\epsilon(x)+\beta(2\delta-x)-F_g(x)
  +0.0751\max(0,\beta-w(0))+A T_I(x).
 \end{aligned}
 \tag{11}
