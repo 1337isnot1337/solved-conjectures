@@ -1,4 +1,8 @@
 {
+  "erdos-revesz-favourite-sites": ["Erdős", "Erdos", "Révész", "Revesz", "favorite sites", "favourite points", "local time", "random walk", "1987", "polylogarithmic growth"],
+  "erdos-interpolation-length": ["Erdős", "Erdos", "Lebesgue function", "Lagrange interpolation", "Chebyshev roots", "superlevel set", "exceptional set", "Vértesi", "1983"],
+  "erdos-prescribed-critical-points": ["Erdős", "Erdos", "prescribed critical points", "inverse Gauss–Lucas", "sharp radius", "unit disk", "polynomial primitive", "1983"],
+  "erdos-aggregate-power-sums": ["Erdős", "Erdos", "maximal power sums", "unit circle", "prefix sums", "limsup", "Fejér kernel", "weighted minimum", "1983"],
   "erdos-purdy-straus-areas": ["Erdős", "Erdos", "Purdy", "Straus", "triangle area ratio", "largest triangle", "smallest positive area", "collinear triples", "extremal point sets", "parallel rows", "1982"],
   "erdos-loxton-chain-sums": ["Erdős", "Erdos", "Loxton", "primorial", "divisor chain sums", "partitio numerorum", "representable numbers", "ordered set partitions", "1979"],
   "erdos-triangle-degree-triples": ["Caccetta", "Erdős", "Erdos", "Vijayan", "triangle degrees", "feasible triples", "degree sequence", "Mantel threshold", "JCMCC", "1989 Problem 2", "adjacent vertices of large degree", "sorted degrees"],
