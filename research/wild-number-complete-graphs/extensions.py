@@ -122,9 +122,12 @@ def extensions(pattern, singles):
 
 
 def check_extensions():
-    for pattern in ((), ((3, 12),), ((6, 24),)):
+    last_rows = []
+    for pattern in (((3, 12),), ((6, 24),), ()):
         singles = set(EDGES) - set(sum(pattern, ()))
+        last_rows.append(0)
         for score, unused, slots in extensions(pattern, singles):
+            last_rows[-1] += score > 44
             if not pattern:
                 assert score <= 45
             elif not unused:
@@ -140,7 +143,7 @@ def check_extensions():
     prices = local_table()
     representatives(prices)
     total = expensive = 0
-    counts = []
+    counts, at44 = [], []
     for pattern, (threshold, missing, charges) in prices.items():
         singles = set(EDGES) - set(sum(pattern, ()))
         charge = {(i, e): w for i, e, w in charges}
@@ -151,15 +154,22 @@ def check_extensions():
         assert budget < 6 * threshold
         if all(not (a | b) & 1 for a, b in pattern):
             assert budget < 5 * threshold
-        stars = 0
+        stars = above44 = 0
         for score, unused, slots in extensions(pattern, singles):
             total += 1
+            if score > 44:
+                above44 += 1 if unused == 2 else 2
             if score >= 46:
                 stars += 1 if unused == 2 else 2
             if score >= 47:
                 expensive += 1
                 assert unused * missing + sum(charge.get(p, 0) for p in slots) >= threshold
         counts.append(stars)
+        at44.append(above44)
+    at44.extend(last_rows)
+    assert at44 == [5544, 7438, 8184, 6944, 12182, 7340, 8870, 8165, 6006, 3412, 15801,
+                    5480, 6104, 360]
+    print(sum(at44), "labelled stars avoiding 44")
     assert counts == [2098, 3113, 3429, 2826, 4460, 2462, 3854, 2751, 1850, 820, 4452]
     print(sum(counts), "labelled stars avoiding 45")
     assert total == 1_147_458 and expensive == 4364
