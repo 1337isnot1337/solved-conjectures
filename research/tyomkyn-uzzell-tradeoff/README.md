@@ -34,7 +34,7 @@ For $`0\lt\alpha=c\log_2 3\le1`$ set $`k=\lceil4\alpha\rceil`$. There is a const
 
 This table combines the four linked formulas by moving the counts of marked vertices inside the floor. The [count of marks](RANKFOUR.md) explains why the last two rows require different configurations. Each interval has positive relative width. The [capacity tests](RANKFOUR.md#interior-coefficients-above-powers) also cover some orders above powers for interior coefficients with three or four active parts. For four active parts a [finite test](FOURCAP.md) reaches $`H\le4\cdot3^m+12`$ under its stated size hypothesis, including $`\alpha=1`$. The test compares the cost of changing part sizes with the cost of giving up some users to leave additional single nonusers. For three active parts a [separate test](THREECAP.md) reaches $`Q=3\cdot3^m+m+\binom m2`$ and locates the [first loss above that capacity](THREECAP.md#5-the-first-loss-beyond-capacity). The general integer minimum between intervals remains open.
 
-For fixed $`r\ge5`$ and $`2/r\lt\alpha=c\log_2(r-1)\le1`$ with $`k=\lceil r\alpha\rceil`$, the [first saving](MULTI.md) and [second saving](STAR.md) give two terms beyond the basic budget calculation near powers of $`r-1`$. Here the maximum saving requires all but one pivot to send their principal additional users to the same part.
+For fixed $`r\ge5`$ and $`2/r\lt\alpha=c\log_2(r-1)\le1`$ with $`k=\lceil r\alpha\rceil`$, the [first](MULTI.md), [second](STAR.md) and [third](NEXT.md) savings give three terms beyond the basic budget calculation near powers of $`r-1`$. Here the maximum saving requires all but one pivot to send their principal additional users to the same part. The third term accounts for additional vertices that share a word but omit different edges. At rank five this leaves an error of order $`O(m)`$ in the count near powers of four.
 
 ## Proofs, scope and checks
 
@@ -68,6 +68,7 @@ python3 -I -B check_triple.py
 python3 -I -B check_pairs.py
 python3 -I -B check_fourcap.py
 python3 -I -B check_threecap.py
+python3 -I -B check_next.py
 ```
 
 The integer minima for general coefficients in ranks three and higher remain open here. At ranks four and higher even identifying the upper limit of the normalized second term remains a separate task.
