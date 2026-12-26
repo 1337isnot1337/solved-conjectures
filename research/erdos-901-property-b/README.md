@@ -15,6 +15,12 @@ suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
 2^n\sqrt{n/\log n}\ \ll\ m(n)\ \ll\ n^2 2^n.
 ```
 
+## Recoloring under a condition on the initial cut
+
+[Conditional recoloring and simultaneous singleton contacts](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/BIASED-CUTS.md) studies up to $`2^n\sqrt n(\log n)^\delta`$ edges for any fixed $`0<\delta<1/6`$. In one sufficient condition, put $`B=(\log n)^{2/3}`$. Draw the bias uniformly from the interval in the paper, then color independently at that bias. If with probability bounded away from zero both monochromatic families have maximum degree at most $`e^B/(\log n)^3`$, then a proper two-coloring exists for all sufficiently large $`n`$.
+
+In a noncolorable family, one earlier random draw must simultaneously produce singleton intersections at almost all points of many distinct edges. The draw may have small probability. The proof gives necessary structure and a conditional coloring result. The unconditional lower bound below is unchanged.
+
 ## A square-root lower bound
 
 The [reviewed proof](https://github.com/1337isnot1337/solved-conjectures/blob/e27443ab956ecdcfd5eef8e22b917834d36c2bf2/results/erdos-901-property-b/ROUNDS.md) gives $`m(n)>10^{-18}2^n\sqrt n`$ for all sufficiently large $n$. It restarts the query procedure on smaller families of edges. The [independent internal review](ROUNDS-AUDIT.md) checks the stopping times, the probability estimate across branches and the conditional law of the ranks at each restart. The [restart checker](check_restarts.py) tests that conditional law on the Fano plane.

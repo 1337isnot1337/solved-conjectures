@@ -1,1 +1,3 @@
+> **Unused draft, archived 26 December 2026.** The independent review was unfinished. The statements about publication and verification in this draft were prospective. See the [external resolutions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md).
+
 - [Erdős’s good coprime sieve sequence problem](results/erdos-1101-good-sequences/). Every growth rate faster than polynomial admits a good sequence of primes, for example $`u_n\le n^{\log\log n}`$. Growth $`n^C`$ with $`C>90`$ comes within the factor $`1+90/C`$ of good. The polynomial-growth question remains open.
