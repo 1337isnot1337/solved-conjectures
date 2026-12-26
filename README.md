@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 395 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 83 none
+**Lean proofs of the 395 ranked results:** ✅ 249 verified · 🟡🟢 64 partial · ⬜ 82 none
 
 ## Results
 
@@ -180,7 +180,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **185.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ | **358.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | ✅ |
 | **186.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ | **359.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ✅ |
 | **187.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 | **360.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
-| **188.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ⬜ | **361.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | ✅ |
+| **188.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ✅ | **361.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | ✅ |
 | **189.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **362.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
 | **190.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 | **363.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | ✅ |
 | **191.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | ⬜ | **364.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
