@@ -57,15 +57,23 @@ These losses total at least $`2+6+3=11`$. Consequently there are no repeated mar
 
 Apply [the grouped assignment search](regroup44.md#assigning-the-exterior-matchings) to each target and partner row of the corresponding score. There are three adjustments.
 
-1. **Price budget.** With multiplicity let $`u,v,e`$ count marks inside $`S`$, meeting $`S`$ once, and meeting it evenly. The [per-colour minima](regroup42.md#the-tight-parity-count) for $`u+2e`$ sum to $`s-28+y`$ in each row. Let $`a,b`$ count the target triples inside $`S`$ and meeting $`S`$ once. Since $`u+v+e=s`$,
+### Price budget
 
-   ```math
-   \big(u+2e-(s-28+y)\big)+(u-a)+2(v-b)=s+28-y-a-2b.
-   ```
+With multiplicity let $`u,v,e`$ count marks inside $`S`$, meeting $`S`$ once, and meeting it evenly. The [per-colour minima](regroup42.md#the-tight-parity-count) for $`u+2e`$ sum to $`s-28+y`$ in each row. Let $`a,b`$ count the target triples inside $`S`$ and meeting $`S`$ once. Since $`u+v+e=s`$,
 
-   All three terms are nonnegative. Track the first by summing colour excesses. Charge repetitions of required odd triples one or two as appropriate. These charges bound the last two terms from below, so no prefix can exceed the right side. Independently, misses and repetitions of target triples together cannot exceed $`s`$ minus the target size. Even before checking repetitions one can reserve the minimum number of misses for each remaining colour.
-2. **Symmetry.** Use permutations inside consecutive cells preserving $`S`$ and the target. Each adjacent swap used is checked against the target. Sort the partner types in each cell and use the [lexicographic test](regroup44.md#assigning-the-exterior-matchings) with permutations preserving those types and cells. For two H colours the lower-indexed one is placed first and their target masks are sorted. Sorting them again after a relabelling can only decrease the resulting sequence.
-3. **Spare colours.** Once each missing target triple has been supplied by a different F or G, several colours may remain. Enumerate their matchings of unused exterior edges, taking all F first with three edges each, then G with two each. Ignore their marks. The final matching is forced. As before, an actual assignment supplies a branch by designating one of its suppliers for each missing target triple.
+```math
+\big(u+2e-(s-28+y)\big)+(u-a)+2(v-b)=s+28-y-a-2b.
+```
+
+All three terms are nonnegative. Track the first by summing colour excesses. Charge repetitions of required odd triples one or two as appropriate. These charges bound the last two terms from below, so no prefix can exceed the right side. Independently, misses and repetitions of target triples together cannot exceed $`s`$ minus the target size. Even before checking repetitions one can reserve the minimum number of misses for each remaining colour.
+
+### Symmetry
+
+Use permutations inside consecutive cells preserving $`S`$ and the target. Each adjacent swap used is checked against the target. Sort the partner types in each cell and use the [lexicographic test](regroup44.md#assigning-the-exterior-matchings) with permutations preserving those types and cells. For two H colours the lower-indexed one is placed first and their target masks are sorted. Sorting them again after a relabelling can only decrease the resulting sequence.
+
+### Spare colours
+
+Once each missing target triple has been supplied by a different F or G, several colours may remain. Enumerate their matchings of unused exterior edges, taking all F first with three edges each, then G with two each. Ignore their marks. The final matching is forced. As before, an actual assignment supplies a branch by designating one of its suppliers for each missing target triple.
 
 Use the [cut price](regroup42.md#counting-across-all-ten-splits) of every complete assignment. A partition of $`W`$ costs ten per closure of $`zT`$ or $`W\setminus T`$ and one per closure of $`XT`$ for an ordinary triple $`X`$, summed over its three triples $`T`$ and all colours. A price below $`10-h`$ guarantees a legal successful split, since at most $`h`$ splits are illegal and each $`X`$ belongs to one split.
 
