@@ -4,6 +4,7 @@ These results have no checked Lean proof of the stated claim or of a step in its
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Erdős–Révész on distinct favourite sites | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/PROOF.md). The proof settles the conjectured upper bound and determines the growth order. Convergence after division by the cube of the logarithm remains open here. Both statements await Lean proofs. |
 | Erdős’s interpolation length problem | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/PROOF.md). The paper treats both the all-size and eventual guarantees. Four statements for the full interval await Lean proofs. |
 | Erdős’s prescribed critical point problem | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/PROOF.md). The written proof gives prescribed multiplicities and a degree asymptotic. The Lean statement of the sharp pointwise result awaits proof. |
 | Erdős’s aggregate power-sum question | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/PROOF.md). The unweighted asymptotic constant is sharp for limit superiors. Optimality for the original suprema remains open. Both statements await Lean proofs. |
