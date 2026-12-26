@@ -438,7 +438,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | For sets of size $`\lfloor(\log n)^2\rfloor`$, a family on $`n`$ points can exceed every fixed power of $`n`$ without three distinct members having equal pairwise intersection sizes. The paper gives a quantitative bound for other set sizes as well. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/REVIEW.md) |
+| [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | For sets of size $`\lfloor(\log n)^2\rfloor`$, a family on $`n`$ points can exceed every fixed power of $`n`$ without three distinct members having equal pairwise intersection sizes. The paper gives a quantitative bound for other set sizes as well. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/REVIEW.md) · [Lean scope](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md) |
 
 ## Countable colorings and strong valency
 

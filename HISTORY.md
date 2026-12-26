@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the weak Δ-system bounds
+
+A new Lean module proves the [lower bound for weak Δ-free families and the matching tree upper bound](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md).
+
 ## 26 December 2026 — Oscillating bases and nonbases in a partition of the squarefree integers
 
 Erdős and Nathanson gave separate reflection constructions and proved the obstruction to unrestricted additions. The simultaneous construction must preserve both exchange thresholds. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/REVIEW.md).
