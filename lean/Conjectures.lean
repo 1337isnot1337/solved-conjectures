@@ -2679,3 +2679,4 @@ import Conjectures.Green12Spectral
 import Conjectures.PlanarPathPairableRoutingMain
 import Conjectures.QuadraticTriplicate
 import Conjectures.CillerueloQuasiSidon
+import Conjectures.SobolewskiUlasExceptionDirect

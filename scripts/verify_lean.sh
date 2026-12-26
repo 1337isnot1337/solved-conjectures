@@ -10204,6 +10204,20 @@ modules=(
   Conjectures.CillerueloQuasiSidon.TransitionTau
   Conjectures.CillerueloQuasiSidon.WordDecoding
   Conjectures.CillerueloQuasiSidon
+  Conjectures.SobolewskiUlasExceptionBlockAlign
+  Conjectures.SobolewskiUlasExceptionBlockDefs
+  Conjectures.SobolewskiUlasExceptionBlockError
+  Conjectures.SobolewskiUlasExceptionBlockOdd
+  Conjectures.SobolewskiUlasExceptionBlockRepeat
+  Conjectures.SobolewskiUlasExceptionBlockScale
+  Conjectures.SobolewskiUlasExceptionBlockStep
+  Conjectures.SobolewskiUlasExceptionBlockWindow
+  Conjectures.SobolewskiUlasExceptionDirect
+  Conjectures.GaussLegendre.Arith
+  Conjectures.GaussLegendre.Construct
+  Conjectures.GaussLegendre.Main
+  Conjectures.GaussLegendre.Minkowski
+  Conjectures.GaussLegendre.Unimodular
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
