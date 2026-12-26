@@ -1,4 +1,4 @@
-// Two sufficient tests on the distinct marked triples of nine points.
+// Sufficient tests on the distinct marked triples of nine points.
 // Only the search for minimal blockers uses the maximum-degree pivot.
 #include <algorithm>
 #include <array>
@@ -65,7 +65,7 @@ std::array<unsigned, 8> rows{};
 int degree[8], pivot;
 long long ordered, graphs, nodes, leaves;
 std::array<int, 46> histogram{};
-bool sharp[5];
+bool sharp[8];
 bool edge(int i, int j) { return rows.at(i) >> j & 1; }
 
 // Keep the lexicographically largest lower triangle among all relabellings
@@ -113,11 +113,16 @@ void check(Mask chosen) {
     for (const auto &s : sevens) seven = std::max<int>(seven, (marks & s).count());
     require(d == 28 || q >= (size == 45 ? 29 : 30));
     require(d >= 22 || q >= 35 || parity >= 31 || seven == 35);
+    // See regroup.md. The only other possibility is the full 28-star.
+    require(d == 28 || parity >= 30 || seven >= 24);
     sharp[0] |= (size == 45 && d < 28 && q == 29);
     sharp[1] |= (d == 22 && q < 35 && parity < 31 && seven < 35);
     sharp[2] |= (d < 22 && q == 35 && parity < 31 && seven < 35);
     sharp[3] |= (d < 22 && q < 35 && parity == 31 && seven < 35);
     sharp[4] |= (d < 22 && q < 35 && parity < 31 && seven == 35);
+    sharp[5] |= (d == 28 && parity < 30 && seven < 24);
+    sharp[6] |= (d < 28 && parity == 30 && seven < 24);
+    sharp[7] |= (d < 28 && parity < 30 && seven == 24);
 }
 
 // Remaining requirements are edges of the induced graph on available nodes.
