@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 364 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 52 none
+**Lean proofs of the 364 ranked results:** ✅ 248 verified · 🟡🟢 65 partial · ⬜ 51 none
 
 ## Results
 
@@ -17,7 +17,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **3.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **28.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ✅ |
 | **4.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **29.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ✅ |
 | **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **30.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ |
-| **6.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **31.** [Erdős’s edge-deletion question at fixed dichromatic number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) | ⬜ |
+| **6.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **31.** [Erdős’s edge-deletion question at fixed dichromatic number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) | 🟡 |
 | **7.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **32.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ✅ |
 | **8.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **33.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ |
 | **9.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **34.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |

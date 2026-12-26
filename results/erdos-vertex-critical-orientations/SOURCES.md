@@ -40,4 +40,4 @@ For the separate growing-parameter question about the saving exponent, see [the 
 
 Two independent OpenAI Codex reviewers checked the written proof on 26 December 2026, SHA-256 `5f3edb8d0332314525199c6d352a535e1824f1e304cfa2a10eceb9ae29f32d6a`, and found no gap. Their checks covered the blow-up estimate, the forced directed triangle, all types of vertex deletion, the degree bound and the full interval of edge counts. In particular, the two sets of selected edges can share endpoints. When a vertex inside a copy is deleted, a permutation of the original colours keeps the common endpoint colour different from the prescribed colour of the surviving mark. This still works with just two colours. They also checked the smallest cycle in the construction and the separate cases of values 1 and 2.
 
-The proof uses no computational search or numerical hypothesis. No Lean verification or external peer review is claimed.
+The proof uses no computational search or numerical hypothesis. Lean later verified the fixed-parameter theorem ([scope](FORMALIZATION.md)); the estimates for growing parameters are not formalized. No external peer review is claimed.

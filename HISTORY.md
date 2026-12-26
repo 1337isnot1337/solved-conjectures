@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the edge-deletion theorem at fixed dichromatic number
+
+A new Lean module proves the [fixed-parameter theorem](results/erdos-vertex-critical-orientations/FORMALIZATION.md). The uniform and balanced estimates are not formalized, so the entry’s Lean status is partial.
+
 ## 26 December 2026 — Uniform families without weak Δ-systems of three sets
 
 The construction gives a superpolynomial family at the squared logarithm and a uniform bound in the sparse range. A converse determines the leading constant for the binary construction. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/REVIEW.md).
