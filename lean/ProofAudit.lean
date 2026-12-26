@@ -18070,7 +18070,22 @@ run_cmd do
     `Conjectures.QuadraticTriplicate.Triplicate.cond2_imp_cond3,
     `Conjectures.QuadraticTriplicate.Triplicate.cond3_imp_cond4,
     `Conjectures.QuadraticTriplicate.Triplicate.exists_u,
-    `CillerueloQuasiSidon.goal_proved]
+    `CillerueloQuasiSidon.goal_proved,
+    `ThreeSquares.sum_three_sq_of_not,
+    `SobolewskiUlasException.kernel_repeats,
+    `SobolewskiUlasException.equal_gap_windows,
+    `SobolewskiUlasException.equal_windows_pow_dvd,
+    `SobolewskiUlasException.block_length_estimate,
+    `SobolewskiUlasException.eventual_block_recursion,
+    `SobolewskiUlasException.recursion_forces_power_two,
+    `SobolewskiUlasException.gap_kernel_forces_power_two,
+    `SobolewskiUlasException.threeSquares_of_not_forbidden,
+    `SobolewskiUlasException.binary_exception_classification,
+    `SobolewskiUlasException.range_sourceLayerEnumeration,
+    `SobolewskiUlasException.sourceLayerEnumeration_not_regular,
+    `SobolewskiUlasException.binaryPartitionEnumeration_not_regular,
+    `SobolewskiUlasException.binaryPartitionEnumeration_nonregular,
+    `SobolewskiUlasException.sobolewski_ulas]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
