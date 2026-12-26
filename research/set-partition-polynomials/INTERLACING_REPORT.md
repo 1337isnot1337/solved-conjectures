@@ -28,9 +28,9 @@ Every term already present increases weakly from $`m`$ to $`m+1`$, by $`q_{m-r+1
 
 ## A root interval lemma
 
-Let $`f(x)=\sum_{k=0}^d a_k x^k`$ have positive coefficients. Set $`r_k=a_{k-1}/a_k`$. Suppose $`r_{k+1}/r_k\ge Q`$ for all relevant $`k`$, and choose $`0<\delta<1/2`$ with $`Q>32/\delta`$. Then the magnitude of the $`k`$-th negative root, in increasing order of magnitude, lies strictly between $`(1-\delta)r_k`$ and $`(1+\delta)r_k`$.
+Let $`f(x)=\sum_{k=0}^d a_k x^k`$ have positive coefficients. Set $`r_k=a_{k-1}/a_k`$. Suppose $`r_{k+1}/r_k\ge Q`$ for all relevant $`k`$, and choose $`0<\delta<1/2`$ with $`Q\ge32/\delta`$. Then the magnitude of the $`k`$-th negative root, in increasing order of magnitude, lies strictly between $`(1-\delta)r_k`$ and $`(1+\delta)r_k`$.
 
-At $`x=-u`$ with $`u=(1\pm\delta)r_k`$, measure all term magnitudes relative to term $`k-1`$. The two terms indexed $`k-1,k`$ have opposite signs with combined magnitude $`\delta`$. The left tail has consecutive outward ratios at most $`2/Q`$, including its first ratio from term $`k-1`$. The right tail has the same bound starting from term $`k`$, whose relative magnitude is less than 2. The combined tails have magnitude at most $`12/Q<\delta`$, by summing geometric series. So the two endpoint signs are opposite. The $`d`$ intervals are disjoint since $`Q>(1+\delta)/(1-\delta)`$, and the degree is $`d`$. The proof includes degree one with empty tails.
+At $`x=-u`$ with $`u=(1\pm\delta)r_k`$, measure all term magnitudes relative to term $`k-1`$. The two terms indexed $`k-1,k`$ have opposite signs with combined magnitude $`\delta`$. The left tail has consecutive outward ratios at most $`2/Q`$, including its first ratio from term $`k-1`$. The right tail has the same bound starting from term $`k`$, whose relative magnitude is less than 2. The combined tails have magnitude at most $`6/(Q-2)\le12/Q\le3\delta/8<\delta`$, by summing geometric series. So the two endpoint signs are opposite. The $`d`$ intervals are disjoint since $`Q>(1+\delta)/(1-\delta)`$, and the degree is $`d`$. The proof includes degree one with empty tails.
 
 ## Bounds for consecutive rows
 
