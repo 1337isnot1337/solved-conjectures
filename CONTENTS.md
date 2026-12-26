@@ -498,6 +498,42 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | A combined count of nearby roots at every scale forces the value at the centre below half the norm. The companion paper gives matching bounds below, at and above the critical density. | Not formalized | [Question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/PROOF.md) · [Sharp order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/SHARP.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/REVIEW.md) |
 
+## Waiting times for discoveries in transient dimensions
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on the longest wait for a new site](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) | In every dimension $`d\ge3`$, the longest wait for a new site has an almost-sure equivalent of order $`(\log n)^{d/(d-2)}/(\log\log n)^{2/(d-2)}`$. The same constant gives the limsup of individual waits. | Not formalized | [Sharp equivalent](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/PROOF.md) · [Fluctuations and starvation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/FLUCTUATIONS.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/REVIEW.md) |
+
+## Convergence sets of random power series
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | A logarithmic energy condition admits an explicit larger coefficient sequence for which the randomly signed series almost surely takes every prescribed value on a set of Hausdorff dimension one in every arc. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md) |
+
+## Central limit theorem for stretched exponential frequencies
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | The normalized cosine sums with frequencies $`\lfloor c^{k^\alpha}\rfloor`$ have a standard normal limit for every $`c>1`$ and $`\alpha>0`$. The conclusion allows polynomial frequency errors and arbitrary fixed phases. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/REVIEW.md) |
+
+## Maximum multiplicity of a visit count
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on the largest visit class](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md) | The largest number $`M_n`$ of sites sharing a positive visit count satisfies $`\liminf M_n\log\log n/\log n=1/2`$ almost surely. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/REVIEW.md) |
+
+## Locations and deadlines for completely visited cubes
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on centres of covered cubes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/README.md) | Every centre of a largest covered cube escapes at rate $`n^{1/2+o(1)}`$ almost surely. At suitable records, all centres divided by $`\sqrt n`$ approach any prescribed vector. A second paper gives the cost of covering a cube by a deadline. | Not formalized | [Locations of the centres](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/PROOF.md) · [Covering by a deadline](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/DEADLINE.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/REVIEW.md) |
+
+## Counts of new sites in short windows
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | For $`m\to\infty`$ with $`\log m=o(\log n)`$, the chance of a new site in the next $`m`$ steps is asymptotic to $`1-\exp(-(\log m)^2/\log n)`$. The count has sharp relative tails, moment estimates and a mixed normal limit in the longer windows. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |

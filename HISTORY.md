@@ -1,5 +1,29 @@
 # History
 
+## 26 December 2026 — The longest wait for a new site in a transient random walk
+
+The proof balances the cost of covering a region against that of keeping the future walk inside it. It credits earlier routes to the logarithmic exponent and to the sharp lower bound. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/REVIEW.md).
+
+## 26 December 2026 — Sharpness of the logarithmic divergence condition for random power series
+
+The construction builds on Michelen and Sawhney’s solution of the separate 1961 question. The source notes also discuss the earlier geometric-frequency theorem of Kakaroumpas and Soler i Gibert. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md).
+
+## 26 December 2026 — A Gaussian limit for stretched exponential frequencies
+
+A determinant estimate for representations as signed pairs supplies the input for Murai’s central limit theorem. The paper explains the normalizations in both Erdős sources. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/REVIEW.md).
+
+## 26 December 2026 — The largest class of equally visited sites on the line
+
+Path switching supplies the all-times bound. A branching description at returns gives the reverse bound along a subsequence. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/REVIEW.md).
+
+## 26 December 2026 — Locations of the largest covered cubes of a transient random walk
+
+Earlier work implies the unrestricted volume asymptotic. The new conclusions concern locations, ties and the effect of a finite time budget. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/REVIEW.md).
+
+## 26 December 2026 — New sites in a short window of a planar random walk
+
+The proof credits Kiwi S0194 and S0455 for earlier coverage and iterated-limit results. Here the window and the starting time tend to infinity together, including the regime of a rare discovery. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/REVIEW.md).
+
 ## 26 December 2026 — The maximum weighted area of a polynomial lemniscate
 
 An integral representation by a probability measure reduces the maximum to one real parameter and gives all equality cases. The paper credits the earlier quadratic calculations of Huré and Hersant. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/REVIEW.md).
