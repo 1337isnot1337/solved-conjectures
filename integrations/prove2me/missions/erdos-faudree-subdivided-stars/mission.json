@@ -1,0 +1,44 @@
+{
+  "name": "Size Ramsey numbers of matchings versus stars with one subdivided edge",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosFaudreeSubdividedStars.size_ramsey_minimum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosFaudreeSubdividedStars",
+      "title": "Finite hosts, red matchings and blue stars with a subdivided edge",
+      "file": "Definitions/Def_Prove2MeErdosFaudreeSubdividedStars.lean",
+      "natural_language_statement": "Given positive integers t and d, color the edges of a finite simple undirected graph red or blue. A red matching of size t consists of t pairwise vertex-disjoint red edges. The blue target T_d comes from the d-edge star by subdividing one edge once. Its copy is a subgraph and extra edges are allowed.\n\nP. Erdős and R. J. Faudree, Size Ramsey numbers involving matchings, p. 260, <https://users.renyi.hu/~p_erdos/1984-20.pdf#page=14>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Size Ramsey numbers of matchings versus stars with one subdivided edge, https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/PROOF.md (problem source, P. Erdős and R. J. Faudree, Size Ramsey numbers involving matchings, p. 260, https://users.renyi.hu/~p_erdos/1984-20.pdf#page=14)",
+      "tags": [
+        "ramsey-theory",
+        "matchings",
+        "trees"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "411dea451bf1a59bd6463044ad63d0728e9f444f4e9c9207ef1fd28498539f55"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosFaudreeSubdividedStars.size_ramsey_minimum",
+      "title": "Size Ramsey numbers of matchings versus stars with one subdivided edge",
+      "file": "missions/erdos-faudree-subdivided-stars/goal.lean",
+      "natural_language_statement": "For all d ≥ 3 and t ≥ 1 the least number of edges of any finite simple host forcing a red matching of size t or a blue T_d in every coloring exists and equals (d+1)t.\n\nP. Erdős and R. J. Faudree, Size Ramsey numbers involving matchings, p. 260, <https://users.renyi.hu/~p_erdos/1984-20.pdf#page=14>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Size Ramsey numbers of matchings versus stars with one subdivided edge, https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/PROOF.md (problem source, P. Erdős and R. J. Faudree, Size Ramsey numbers involving matchings, p. 260, https://users.renyi.hu/~p_erdos/1984-20.pdf#page=14)",
+      "tags": [
+        "ramsey-theory",
+        "matchings",
+        "trees"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e8138222f2467aff74457e053fa83a344d466160002742c79ae71f4a2172bc7c"
+    }
+  ]
+}

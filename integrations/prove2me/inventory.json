@@ -1868,6 +1868,20 @@
       ]
     },
     {
+      "id": "erdos-contracted-zeros",
+      "title": "A rapidly decaying weight whose contracted zeros violate the arcsine law",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1972-15.pdf#page=2",
+      "scope": "There are such w and P and an even real function Q extending to an entire function, with Q″ ≥ 2, Q′(x)/x nondecreasing for x > 0 and w = exp(−Q). For every k > 0, w(x) = o(exp(−|x|ᵏ)) at infinity. Every Pₙ has n simple real zeros, yet the frequency on (π/3,2π/3) fails to tend to 1/3.\n\nFor any bounded positive weight with finite absolute moments of every order and any X > 0 with w(x) and w(−x) nonincreasing for x ≥ X, the angular law is equivalent to slow variation of the span between the extreme zeros of Pₙ. Slow variation of these spans is equivalent to slow variation in s of the sum of the two suprema of x ≥ X satisfying w(x) ≥ exp(−s) and w(−x) ≥ exp(−s), respectively.",
+      "difficulty": "advanced",
+      "mission": "erdos-contracted-zeros",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/REVIEW.md",
+      "catalogue": [
+        "erdos-contracted-zeros"
+      ]
+    },
+    {
       "id": "erdos-critical-points-sharp-radius",
       "title": "The sharp root radius for polynomials with prescribed critical points",
       "status": "written_unformalized",
@@ -1879,6 +1893,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/REVIEW.md",
       "catalogue": [
         "erdos-prescribed-critical-points"
+      ]
+    },
+    {
+      "id": "erdos-faudree-subdivided-stars",
+      "title": "Size Ramsey numbers of matchings versus stars with one subdivided edge",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1984-20.pdf#page=14",
+      "scope": "For all d ≥ 3 and t ≥ 1 the least number of edges of any finite simple host forcing a red matching of size t or a blue T_d in every coloring exists and equals (d+1)t.",
+      "difficulty": "advanced",
+      "mission": "erdos-faudree-subdivided-stars",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8af2ca61db3bf5e69cd87dbec0976439c079849d/research/erdos-faudree-subdivided-stars/REVIEW.md",
+      "catalogue": [
+        "erdos-faudree-subdivided-stars"
       ]
     },
     {
@@ -2189,6 +2217,20 @@
       ]
     },
     {
+      "id": "erdos-moser-bilevel-subgraphs",
+      "title": "The sharp guaranteed size of an undirected bilevel subgraph",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1964-22.pdf#page=8",
+      "scope": "There are absolute constants 0 < c ≤ C such that for every sufficiently large integer m there is an integer t ≥ L(m) − C B(m) for which every m-edge host admits all integer sizes 0 ≤ k ≤ t. For each such m some finite m-edge host has no admissible size above L(m) − c B(m).",
+      "difficulty": "advanced",
+      "mission": "erdos-moser-bilevel-subgraphs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/REVIEW.md",
+      "catalogue": [
+        "erdos-moser-bilevel-subgraphs"
+      ]
+    },
+    {
       "id": "erdos-nathanson-simultaneous-orders",
       "title": "A Sidon basis with exact order after every finite deletion",
       "status": "written_unformalized",
@@ -2330,6 +2372,20 @@
       ]
     },
     {
+      "id": "erdos-purdy-triangle-shapes",
+      "title": "The largest family of congruent or similar triangles in even dimensions",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6",
+      "scope": "For each r ≥ 3 and all sufficiently large n, the congruence maximum over sets and triangle types equals max R and requires equilateral triangles. Let A = max A₀, the attained equilateral similarity maximum. The unrestricted similarity maximum S is attained. All maximizing triangles are equilateral if S = A and none are equilateral otherwise. If r ≥ 4 then S = A. For r = 3 and n = 12k + σj with 0 ≤ j ≤ 6, one has S > A exactly when k is composite and 1 ≤ j ≤ 3. In that case S = E. Otherwise S = A.",
+      "difficulty": "advanced",
+      "mission": "erdos-purdy-triangle-shapes",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/REVIEW.md",
+      "catalogue": [
+        "erdos-purdy-triangle-shapes"
+      ]
+    },
+    {
       "id": "erdos-reddy-1976-problem-2",
       "title": "The exact rate of reciprocal polynomial approximation on the half-line",
       "status": "written_unformalized",
@@ -2439,6 +2495,48 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/REVIEW.md",
       "catalogue": [
         "erdos-revesz-waiting-times"
+      ]
+    },
+    {
+      "id": "erdos-revesz-occupation-boundary",
+      "title": "An integral test for exact visit counts at the local time boundary",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4",
+      "scope": "Fix a boundary profile g, a real C ≥ 0 and a prescribed positive integer sequence r. Put h = √(n g(n)) and u = C√(n/g(n)). If J(g) diverges and eventually r(n) ≤ h + u, the counts f_{r(n)}(n) are almost surely unbounded on every tail. If J(g) converges and eventually r(n) ≥ h − u, the counts are almost surely eventually zero. If both inequalities hold eventually, almost surely the count vanishes infinitely often.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-occupation-boundary",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/BOUNDARY.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-occupation-counts"
+      ]
+    },
+    {
+      "id": "erdos-revesz-occupation-counts",
+      "title": "Simultaneous estimates for sites visited exactly k times",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4",
+      "scope": "There is an absolute C > 0 such that almost surely, eventually for every 1 ≤ k ≤ n+1, |fₖ(n) − b/2| ≤ C(√(bw) + w), where w = (1 + log k) log(n+2). On the same event, for every positive integer sequence R with log R(n) = o(log n), the maximum of |fₖ(n) − f₁(n)|/(log n)² over 1 ≤ k ≤ R(n) tends to zero. For every sequence of integers 2 ≤ r(n) ≤ R(n), the limsup of f_{r(n)}(n)/(log n)² is 1/16.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-occupation-counts",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-occupation-counts"
+      ]
+    },
+    {
+      "id": "erdos-revesz-partial-cube-profiles",
+      "title": "Visit profiles at the largest partially covered cubes of a transient walk",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=5",
+      "scope": "For every d ≥ 3, 0 < p < 1 and 0 < b ≤ ∞ the greatest feasible radius ρ exists with a unique nonnegative profile H up to null sets. A finite b attains the value for b = ∞ exactly in dimensions d ≥ 5. Almost surely, simultaneously for all p and b, D/R → ρ and (2D+1)ᵈ/Rᵈ → (2ρ)ᵈ. Uniformly for qualifying intervals and centers z whose scaled radii approach ρ, log(1+‖z‖)/log n → 1/2. Translating by −z, dividing distances by R and masses by Rᵈ, the interval occupation and distinct-site measures converge against each compactly supported continuous test function to densities H² and T(H), respectively.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-partial-cube-profiles",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/6a7fe83ed7f3158c668c70be33e082725c5c4769/research/erdos-revesz-partial-cube-profiles/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/6a7fe83ed7f3158c668c70be33e082725c5c4769/research/erdos-revesz-partial-cube-profiles/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-partial-cube-profiles"
       ]
     },
     {

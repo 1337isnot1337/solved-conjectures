@@ -1,0 +1,43 @@
+{
+  "name": "Simultaneous estimates for sites visited exactly k times",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosReveszOccupation.simultaneous_comparison_and_site_limsup",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosReveszOccupation",
+      "title": "Site multiplicities, singly crossed edges and upper boundary profiles",
+      "file": "Definitions/Def_Prove2MeErdosReveszOccupation.lean",
+      "natural_language_statement": "Start a simple symmetric walk at zero on the integers. Count visits at times 0 through n. Write fₖ(n) for the number of sites with exactly k visits and b for the number of undirected edges crossed exactly once by time n. Use natural logarithms. A boundary profile g is eventually nondecreasing and bounded above and below by positive multiples of log log t for large t. Write J(g) for the tail integral of g(t)^(3/2) exp(−g(t)/2) dt/t.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Simultaneous estimates for sites visited exactly k times, https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/PROOF.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4)",
+      "tags": [
+        "random-walk",
+        "local-time",
+        "integral-test"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "adb235bfb9feb19444e90baa2382c654e3f0ad731b6eed341dad09b0f7acc13b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosReveszOccupation.simultaneous_comparison_and_site_limsup",
+      "title": "Simultaneous estimates for sites visited exactly k times",
+      "file": "missions/erdos-revesz-occupation-counts/goal.lean",
+      "natural_language_statement": "There is an absolute C > 0 such that almost surely, eventually for every 1 ≤ k ≤ n+1, |fₖ(n) − b/2| ≤ C(√(bw) + w), where w = (1 + log k) log(n+2). On the same event, for every positive integer sequence R with log R(n) = o(log n), the maximum of |fₖ(n) − f₁(n)|/(log n)² over 1 ≤ k ≤ R(n) tends to zero. For every sequence of integers 2 ≤ r(n) ≤ R(n), the limsup of f_{r(n)}(n)/(log n)² is 1/16.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Simultaneous estimates for sites visited exactly k times, https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/PROOF.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4)",
+      "tags": [
+        "random-walk",
+        "local-time",
+        "integral-test"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "40304884b748937750b691327dce9e993f2f370abf0ea096e5acd4add12095fd"
+    }
+  ]
+}

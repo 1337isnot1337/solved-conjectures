@@ -1,5 +1,29 @@
 # History
 
+## 26 December 2026 — Simultaneous estimates for sites visited exactly k times
+
+Major studied growing visit counts. Feng and Hao proved the singleton constant, and Kiwi S1264 gave the corresponding edge constant. The comparison controls all levels together, while the block argument couples the occupation fields of walks with different prefixes. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/REVIEW.md).
+
+## 26 December 2026 — A rapidly decaying weight whose contracted zeros violate the arcsine law
+
+Totik records Lubinsky’s doubts about the conjecture. The paper constructs a single weight for all degrees and relates its level widths to the actual extreme zeros. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/REVIEW.md).
+
+## 26 December 2026 — The largest family of congruent or similar triangles in even dimensions
+
+Clemen, Dumitrescu and Liu determined the equilateral benchmarks. Comparing all shapes leads to a distinct isosceles construction whose gain depends on the least prime factor of an integer near one twelfth of the sample size. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/REVIEW.md).
+
+## 26 December 2026 — Size Ramsey numbers of matchings versus stars with one subdivided edge
+
+Lortz and Mengersen and Si cover all cases with two matching edges. Si also established equality for sufficiently large stars relative to the matching. The uniform proof uses the domination bound of Shan, Sohn, Yuan and Henning. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/REVIEW.md).
+
+## 26 December 2026 — Visit profiles at the largest partially covered cubes of a transient walk
+
+The scalar estimates of Sznitman and of Chiarini–Nitzschner concern a fixed center. The proof treats the search over centers and intervals and obtains joint profiles at near-maximizers. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/REVIEW.md).
+
+## 26 December 2026 — The sharp guaranteed size of an undirected bilevel subgraph
+
+Erdős and Moser announced the lower order. The random graphs of Chung, Erdős and Spencer give the upper order and their counting argument adapts to the sharp upper constant. The lower bound here also guarantees every intermediate size. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/REVIEW.md).
+
 ## 26 December 2026 — The maximum number of isosceles triangles in space
 
 Erdős and Purdy used a circle and its perpendicular axis for the spatial lower bound. Concentration and an exact circle count now give the maximum. The second paper treats orthogonal configurations in higher dimensions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/REVIEW.md).

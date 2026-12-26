@@ -184,6 +184,8 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "erdos-purdy-triangle-shapes": "Graph theory and discrete geometry",
+    "erdos-faudree-subdivided-stars": "Graph theory and discrete geometry",
     "conforti-cornuejols-rank-three": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
     "erdos-nesetril": "Graph theory and discrete geometry",
@@ -338,6 +340,12 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős–Révész on exact visit counts": "erdos-revesz-occupation-counts",
+    "Erdős on contracted orthogonal zeros": "erdos-contracted-zeros",
+    "Erdős–Purdy triangle maxima in even dimensions": "erdos-purdy-triangle-shapes",
+    "Matching size Ramsey numbers for stars with a subdivided edge": "erdos-faudree-subdivided-stars",
+    "Erdős–Révész on partial coverage and escape in transient dimensions": "erdos-revesz-partial-cube-profiles",
+    "Erdős–Moser on bilevel subgraphs": "erdos-moser-bilevel-subgraphs",
     "Erdős–Purdy on isosceles triangles in space": "erdos-purdy-isosceles-triangles",
     "Erdős and Balog on distinct circumradii": "erdos-balog-distinct-circumradii",
     "Erdős–Turán on orders of conjugacy classes": "erdos-turan-conjugacy-class-orders",
