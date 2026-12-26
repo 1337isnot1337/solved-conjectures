@@ -96,12 +96,12 @@ A bounded search through the [earlier references](audit.md), recent Hexagon pape
 
 The [integer checker](check_gap_excess.py) tests 136 examples including finite portions of the two families. It also compares successive additions with direct enumeration on 2,280 bounded sums. These examples illustrate the restrictions. The proof does not use enumeration.
 
-The [Lean development](verify_gap.sh) gives two ways to use the result.
+The six [standalone Lean modules](verify_gap.sh) give two ways to use the result. An optional proof below derives the gap bound directly from the probability dice in OL.
 
 - [GapDice.lean](GapDice.lean) starts with positive weights at natural-number labels, arbitrary origins and equal sums of products on all attainable totals. The four fields of `Dice.Shape` assume the minimal first gap, symmetry of the unit positions, a departure from the initial arithmetic progression, and the orientation $`2t\ge u_m`$. It constructs the run, translates and normalizes the partner, proves the forced maximum weights at the original labels (`Dice.forced_partner`), and excludes the gap $`r+1`$ (`Dice.no_successor`).
 - [GapSetup.lean](GapSetup.lean) records the normalized hypotheses. [GapAdvance.lean](GapAdvance.lean) and [GapMatrix.lean](GapMatrix.lean) derive the induction step and translated matrix from convolution using [the supporting lemmas](GapExcess.lean). [GapConclusion.lean](GapConclusion.lean) gives the two disjointness assertions, the residue, interval and gcd bounds, and the $`r+1`$ and $`r+2`$ consequences.
 
-The normalization is related to the proof in [#2586](https://github.com/1337isnot1337/solved-conjectures/pull/2586). Here the number of representations is unrestricted. The Lean argument excludes rational $`a`$ by clearing denominators and using finite support to descend to a smaller common denominator. Irrationality already follows from the stronger algebraic restrictions of OL, Theorem 2. The reduction to the stated position hypotheses, including the reflection of both dice, uses OL in the written proof. See also [twinheterodox’s Lean project](https://github.com/twinheterodox/combinatorics-and-probability/blob/7520f4de1644b031ab164fe6f3b81a6daf8699f5/letac-one-lighter-label/lean/README.md) for the earlier formal results. Our six modules take the structural hypotheses explicitly and build without importing that separate project.
+The normalization is related to the proof in [#2586](https://github.com/1337isnot1337/solved-conjectures/pull/2586). Here the number of representations is unrestricted. The Lean argument excludes rational $`a`$ by clearing denominators and using finite support to descend to a smaller common denominator. Irrationality already follows from the stronger algebraic restrictions of OL, Theorem 2. The reduction to the stated position hypotheses, including the reflection of both dice, uses OL in the written proof. See also [twinheterodox’s Lean project](https://github.com/twinheterodox/combinatorics-and-probability/blob/7520f4de1644b031ab164fe6f3b81a6daf8699f5/letac-one-lighter-label/lean/README.md) for the earlier formal results. The six standalone modules take the structural hypotheses explicitly and build without importing that separate project.
 
 From this directory with Python 3 and the repository’s Lean dependencies built, run
 
@@ -112,3 +112,44 @@ lake env bash ../research/letac-unfair-dice/verify_gap.sh
 ```
 
 All six modules compiled on Lean 4.35.0 with warnings treated as errors. The script checked eight conclusions against their hypotheses, audited 46 public theorems and the normalization construction for axioms, and replayed all six modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were reported.
+
+### Optional proof from finite probability dice
+
+[GapOL.lean](GapOL.lean) uses the integer-labelled probability dice in
+[twinheterodox’s pinned formalization](https://github.com/twinheterodox/combinatorics-and-probability/tree/7520f4de1644b031ab164fe6f3b81a6daf8699f5/letac-one-lighter-label/lean).
+The argument imports only the dependency chain through `LightLabel.Symmetric`.
+It uses twinheterodox’s normalization, symmetry, first-gap bound, and
+integrality of the lighter ratio. A gap longer than the first witnesses
+irregularity, so this interface does not need the progression exclusion.
+
+Fix a uniform sum with exactly one lighter label on the first die.
+Suppose the first gap between most likely labels is $`r`$ and all offsets
+$`0,r,\ldots,qr`$ from the minimum are most likely. For each longer gap
+$`g`$, `LetacGapExcess.OL.gap_excess` proves
+$`q < (g-r)/\gcd(g-r,r)`$. The direct corollary `OL.no_successor`
+rules out $`g=r+1`$. The theorem `OL.exists_setup` also supplies normalized
+data for the other restrictions, recording the original labels,
+the gap and run parameters, the lighter weight ratio, and which orientation
+of the lighter position and partner series was used.
+
+With an offline copy of the linked repository at the pinned commit,
+run from this repository’s `lean/` directory with Lean 4.35.0 and the
+corresponding Mathlib build available.
+
+```sh
+lake env python3 ../research/letac-unfair-dice/verify_ol.py /path/to/combinatorics-and-probability
+```
+
+[verify_ol.py](verify_ol.py) checks SHA-256 over the required 52 external
+source paths and contents, both before and after adapting three proofs from
+Lean and Mathlib 4.36 to 4.35. It adjusts an induction case name in
+`Letac/Rigid`, adapts simplification of monomial coefficients in
+`LetacValues/Integral`, and proves evaluation at one by Laurent polynomial
+induction in `Binary`. All three changes preserve the external statements.
+It builds in temporary storage, checks the three axiom lists and replays
+all 58 modules with `leanchecker`. On Lean 4.35.0 the replay passed.
+Each of the three theorems used only `propext`, `Classical.choice` and
+`Quot.sound`. The external
+[Apache 2.0 licence](https://github.com/twinheterodox/combinatorics-and-probability/blob/7520f4de1644b031ab164fe6f3b81a6daf8699f5/letac-one-lighter-label/lean/LICENSE)
+is available with the source. No external checkout is required for
+`verify_gap.sh`.
