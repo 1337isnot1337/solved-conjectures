@@ -6,7 +6,7 @@ The proof moves each color change on the half grid, keeping its mean position fi
 
 The more general test below covers either choice of end colors. For **ordinary nonnegative distance exchanges** we prove the conclusion at full even and odd rank with a boundary condition, and at the indicated ranks for palindromes. The rank-free conclusion concerns finite attainment. Universal exchange descent, general finite attainment and the exact constant are open.
 
-[Erdős, `18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Exact checker](check_displaced_jumps.py)
+[Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Exact checker](check_displaced_jumps.py)
 
 ## Statement and comparison
 
@@ -30,7 +30,7 @@ Write $`D_q=2m-C(q-1)-C(q+1)`$ on $`K`$. By the [unit slope identity](jump-layer
 
 With opposite ends one-cell weakness alone allows an extra case. At a positive contact with $`D_q=1`$, both $`J_q,J_{L-q}`$ can equal $`-1`$, giving $`T_q=1`$. At negative contacts $`T_q=-D_q`$. Hence under weak slopes the indicated extra case is the only possible failure of (1).
 
-The earlier [jump weights](jump-layers.md), [delayed correction](delayed-correction.md) and [two-interval refinement](jump-intervals.md) give ways past particular ties, including implementation tests. The new finite-attainment argument uses none of their extra conditions on surviving shifts. The [paired monotone-run proof](monotone-runs.md) already gives ordinary exchanges for palindromes satisfying (1). Our construction also applies to asymmetric words. The argument changes cell means, so it leaves the general fixed-mean question in [Fang, `4](https://hexagonmath.org/pdf/2612.00872v1#page=4) separate.
+The earlier [jump weights](jump-layers.md), [delayed correction](delayed-correction.md) and [two-interval refinement](jump-intervals.md) give ways past particular ties, including implementation tests. The new finite-attainment argument uses none of their extra conditions on surviving shifts. The [paired monotone-run proof](monotone-runs.md) already gives ordinary exchanges for palindromes satisfying (1). Our construction also applies to asymmetric words. The argument changes cell means, so it leaves the general fixed-mean question in [Fang, section 4](https://hexagonmath.org/pdf/2612.00872v1#page=4) separate.
 
 ## The cut distributions
 
