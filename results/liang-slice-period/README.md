@@ -16,4 +16,10 @@ This does not refute the weaker possibility of algebraic periodicity with other 
 
 The fixed slice is the scope of this goal.
 
+**Supporting statements**
+
+- [Least bulk diagonal and eventual edge periods](../../integrations/prove2me/missions/liang-slice-period/exact-periods.lean) · [@ichxorya](https://prove2.me/submissions/e1a5a161-d5fc-4553-8eaf-0211f43972bc) · 2026-12-17 · [Lean proof](../../integrations/mission-proofs/live/side/liang-slice-period/exact-periods.lean)
+
+  In misère 0.3102, the slice (2,m,m+g) has least positive eventual diagonal period four uniformly over all gaps g ≥ 0, and the edge (2,2,2+g) has least positive eventual gap period five. @ichxorya formalized the least-period assertions of Cinna Davis’s counterexample to Liang’s Conjecture 4.3. The separate shared Lean proof was contributed by @Jaaaayden and found by Claude Opus 5.5. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/liang-slice-period/PROOF.md) · [Period proof](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/lean/Conjectures/LiangSlicePeriod.lean)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

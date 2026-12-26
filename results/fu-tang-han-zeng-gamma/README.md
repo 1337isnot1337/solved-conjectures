@@ -68,6 +68,6 @@ The paper's declaration of generative AI use states that the proof was found by 
 
 ## Prove2Me submissions
 
-- [Nonnegative gamma coefficients and the even central coefficient](../../integrations/prove2me/missions/fu-tang-han-zeng-gamma/goal.lean) · [Lean port](../../integrations/mission-proofs/live/fu-tang-han-zeng-gamma.lean) · [@vincentmele](https://prove2.me/theorems/feab09db-2401-5f09-bcc9-aef9d86a3130?view=graph) · 2026-12-20. Port of [Yassine Smara’s proof and formalization](https://github.com/Krabs-dev/ftz123-gamma-lean/tree/33b1d65cf5176c705d2e3869170bbc657131e54a) (@Krabs-dev).
+- [Nonnegative gamma coefficients and the even central coefficient](../../integrations/prove2me/missions/fu-tang-han-zeng-gamma/goal.lean) · [Lean port](../../integrations/mission-proofs/live/fu-tang-han-zeng-gamma.lean) · [@vincentmele](https://prove2.me/submissions/ef72d95b-5a4c-44da-9935-a2642bd51b18) · 2026-12-20. Port of [Yassine Smara’s proof and formalization](https://github.com/Krabs-dev/ftz123-gamma-lean/tree/33b1d65cf5176c705d2e3869170bbc657131e54a) (@Krabs-dev).
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

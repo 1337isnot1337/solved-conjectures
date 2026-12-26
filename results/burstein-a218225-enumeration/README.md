@@ -14,6 +14,6 @@ This is distinct from both Burstein’s separate Ferrers-board conjecture and th
 
 ## Prove2Me submissions
 
-- [Exact two-class enumeration by the unique cubic series](../../integrations/prove2me/missions/burstein-a218225-enumeration/goal.lean) · [Lean port](../../integrations/mission-proofs/live/burstein-a218225-enumeration.lean) · [@vincentmele](https://prove2.me/theorems/92df40b3-eff5-5d31-94aa-71d748ff26f1?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Carlos Roberto Martim Junior contributed the Lean proof in [PR #749](https://github.com/1337isnot1337/solved-conjectures/pull/749).
+- [Exact two-class enumeration by the unique cubic series](../../integrations/prove2me/missions/burstein-a218225-enumeration/goal.lean) · [Lean port](../../integrations/mission-proofs/live/burstein-a218225-enumeration.lean) · [@vincentmele](https://prove2.me/submissions/58159b42-5d8d-4349-a355-31bd70c6eadf) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/BursteinA218225.lean). Carlos Roberto Martim Junior contributed the Lean proof in [PR #749](https://github.com/1337isnot1337/solved-conjectures/pull/749).
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

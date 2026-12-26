@@ -43,6 +43,12 @@ If you use these results, please credit the authors of the original problem and 
 
 - [The actual binary order-type limit has the exact recurrence and exponent](../../integrations/prove2me/missions/erdos-hammer-838/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_3c/Sol_Prove2MeErdosHammerConvexDensities_binary_probability.lean) · [@soup](https://prove2.me/submissions/1d3489be-8acd-4628-9ddc-61757c98f6eb) · 2026-12-18
 
+**Supporting statements**
+
+- [Minimum limiting density has decay exponent at least one half](../../integrations/prove2me/missions/erdos-hammer-838/extremal-density.lean) · [@soup](https://prove2.me/submissions/97d3651a-140e-4caa-82d2-e6e4f1233b5e) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/erdos-hammer-838/extremal-density.lean)
+
+  For each k ≥ 3 the minimum fraction of convex k-subsets among n planar points in general position has a limit as n grows, and for every ε > 0 that limit is at most 2^(−(1/2 − ε)k²) for all sufficiently large k. @soup formalized the balanced Erdős–Szekeres substitution argument of OpenAI Codex and Cinna Davis. Nikol Savova supplied earlier substitution counts for the finite problem. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/44df818f6acde0c803cbca15127bdb5a27190054/results/erdos-hammer-838/DENSITY.md) · [Separate proof](https://github.com/1337isnot1337/solved-conjectures/blob/f45f1798363a3cce6d38e6bf541cadf6a6bc16fb/integrations/mission-proofs/extremal_density.lean)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
 
 ## External Lean proof of a mission statement

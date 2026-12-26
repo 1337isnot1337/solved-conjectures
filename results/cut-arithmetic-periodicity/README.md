@@ -52,4 +52,10 @@ and [the status report](../../docs/lean-status.md).
 
 - [One exact Grundy function for both cut sets](../../integrations/prove2me/missions/cut-arithmetic-periodicity/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_23/hex_0d/Sol_Prove2MeCutArithmeticPeriodicity_both_games_exact.lean) · [@mrfancypants](https://prove2.me/submissions/87827f6a-fdaa-46f5-9ab8-6ca60511e4df) · 2026-12-15
 
+**Supporting statements**
+
+- [Least eventual period and earliest start](../../integrations/prove2me/missions/cut-arithmetic-periodicity/optimal-period.lean) · [@ichxorya](https://prove2.me/submissions/6670983d-5876-4e79-baf6-bcb8c037de3f) · 2026-12-16 · [Lean proof](../../integrations/mission-proofs/live/side/cut-arithmetic-periodicity/optimal-period.lean)
+
+  The explicit CUT sequence has least positive additive period 12, increment 8 and earliest starting pile 7 for that period, leaving the game recurrence to a separate proof. OpenAI Codex and Cinna Davis gave the written calculation for the two games of Dailly, Duchêne, Larsson and Paris. @ichxorya proved optimality in Lean by checking the twelve residue classes. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/c92bea2652da44079f45dbf1cf29878f7a269daa/results/cut-arithmetic-periodicity/PROOF.md)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

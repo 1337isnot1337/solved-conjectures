@@ -15,3 +15,11 @@ If you use this result, please credit the conjecture authors and Cinna Davis’s
 ## External Lean proof of the mission goal
 
 [Schur positivity for every length and every positive avoidance parameter](../../integrations/prove2me/missions/erz-big-descent-schur/goal.lean) · [Lean proof](../../integrations/mission-proofs/all_avoidance_lengths.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Nonnegative Schur expansion stable in the number of variables](../../integrations/prove2me/missions/erz-big-descent-schur/goal.lean) · [@vincentmele](https://prove2.me/submissions/f2f55fc5-b20f-4393-957d-3c2ef0169aee) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/erz-big-descent-schur.lean)
+
+  For every n ≥ 0 and m ≥ 1, the big-descent fundamental enumerator of permutations of n avoiding the increasing pattern of length m has nonnegative integer Schur coefficients independent of the alphabet size. Ryutaro Yonezu proved the length-three case earlier. Jaaaayden used Claude Opus 5.6 in an automated harness to formalize the all-length result from Cinna Davis’s project. @vincentmele ported the proof to Prove2Me. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs/all_avoidance_lengths.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

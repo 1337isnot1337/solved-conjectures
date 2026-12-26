@@ -37,3 +37,11 @@ and its submodules prove both parity statements for every $`n\ge4`$, with only
 the standard axioms and no assumed theorem. The type B statements are not
 formalized. See the [formalization scope](FORMALIZATION.md).
 [Research commit](https://github.com/1337isnot1337/solved-conjectures/tree/51d26992644bd8358863842c552fab873db53d90/research/dukes-signed-involutions).
+
+## Prove2Me submissions
+
+- [Parity unimodality for signed involutions](../../integrations/prove2me/missions/dukes-signed-involutions/goal.lean) · [@vincentmele](https://prove2.me/submissions/8a4ac2dc-941f-4631-8e71-eccb93aeaf94) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/dukes-signed-involutions.lean)
+
+  For every rank n ≥ 4 the counts of signed involutions by type D length are weakly unimodal separately for each parity of the length and of the number of negative entries, proving Dukes’s Conjecture 4.1(iv) and (v). @FarzanAhmedHossain proved the type D statements in Lean with Claude Sonnet 5.6. @vincentmele adapted the proof to the mission definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/9a7884d2ff19e2b5803349d50bb32837fedf793b/lean/Conjectures/DukesSignedInvolutions.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

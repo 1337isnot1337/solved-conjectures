@@ -15,3 +15,11 @@ Cinna Davis wrote the proof. The project independently reviewed the mathematics 
 ## External Lean proof of the mission goal
 
 [Lower average at most six and infinitely many low-sided polygons](../../integrations/prove2me/missions/langi-wang-convex-tiling/goal.lean) · [Lean proof](../../integrations/mission-proofs/lower_mean.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the lower limit for geometric sides. Lángi and Wang count edges split at junctions, which can be more, so the statement is weaker than their question. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Lower average at most six and infinitely many low-sided polygons](../../integrations/prove2me/missions/langi-wang-convex-tiling/goal.lean) · [@vincentmele](https://prove2.me/submissions/91e3ff0a-c00d-40aa-a783-1a3234042ec0) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/langi-wang-convex-tiling.lean)
+
+  For compact convex plane tilings with inradii bounded below by a positive constant and bounded circumradius-to-inradius ratio, every tile has finitely many extreme points, infinitely many have at most six, and the mean geometric side count over tiles wholly inside centered disks has lower limit at most six. Jaaaayden used Claude Opus 5.6 in an automated harness to formalize the geometric-side bound from Cinna Davis’s proof. @vincentmele ported it by renaming the final theorem. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/444220c5cb046163abfc14c0af471a73c600c1fa/integrations/mission-proofs/lower_mean.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -132,6 +132,6 @@ The quotient transport is also checked. From the actual centered rows and an ord
 
 ## Prove2Me submissions
 
-- [No factor 479 in the signed row-and-column automorphism group](../../integrations/prove2me/missions/hadamard-2396/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hadamard-2396.lean) · [@vincentmele](https://prove2.me/theorems/489902bf-4a63-5eb7-b8de-f3db1c8b815c?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [No factor 479 in the signed row-and-column automorphism group](../../integrations/prove2me/missions/hadamard-2396/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hadamard-2396.lean) · [@vincentmele](https://prove2.me/submissions/550f8d28-8e1e-4fe4-98e8-614b17ebd8f8) · 2026-12-20. @vincentmele ported the repository’s Lean proof, whose sign-removal step follows Kantor. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HadamardAutomorphismGroup.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

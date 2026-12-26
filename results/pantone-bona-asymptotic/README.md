@@ -18,3 +18,11 @@ The asymptotic proof does not rely on finite checks. A [shorter tableau proof](t
 ## External Lean proof of the mission goal
 
 [Exact leading term for the original length-five conjecture](../../integrations/prove2me/missions/pantone-bona-asymptotic/goal.lean) · [Lean proof](../../integrations/mission-proofs/explicit_leading_term.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The original conjecture asks only that some constant exists. This proof gives the explicit constant $625\sqrt3/(192\pi)$ for length five. The explicit constants for other pattern lengths are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Exact leading term for the original length-five conjecture](../../integrations/prove2me/missions/pantone-bona-asymptotic/goal.lean) · [@vincentmele](https://prove2.me/submissions/7e3c23fc-588d-4539-92c6-60a9e03d03ae) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/pantone-bona-asymptotic.lean)
+
+  The number of permutations of length n avoiding 12354, 12453, 13452 and 23451 is asymptotic to (625√3/(192π)) times 10^n/n⁴, giving the explicit constant for the length-five conjecture. Jaaaayden used Claude Opus 5.6 in an automated harness to formalize the exact leading term for Jay Pantone and Miklós Bóna’s conjecture in Cinna Davis’s project. @vincentmele ported it by renaming the theorem and raising the heartbeat limit. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/444220c5cb046163abfc14c0af471a73c600c1fa/integrations/mission-proofs/explicit_leading_term.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

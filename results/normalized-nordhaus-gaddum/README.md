@@ -15,6 +15,6 @@ python3 verify.py
 
 ## Prove2Me submissions
 
-- [Uniform inverse-square-root gap](../../integrations/prove2me/missions/normalized-nordhaus-gaddum/goal.lean) · [Lean port](../../integrations/mission-proofs/live/normalized-nordhaus-gaddum.lean) · [@vincentmele](https://prove2.me/theorems/75f655a4-052b-5eda-8b6c-34a4d814516d?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Uniform inverse-square-root gap](../../integrations/prove2me/missions/normalized-nordhaus-gaddum/goal.lean) · [Lean port](../../integrations/mission-proofs/live/normalized-nordhaus-gaddum.lean) · [@vincentmele](https://prove2.me/submissions/35f0915b-8368-433b-bb48-22491db90cc5) · 2026-12-20. OpenAI Codex and Cinna Davis are credited with the written result. The Lean commit credits Claude and Claude Opus 5.5. @vincentmele ported the formalization and identified both normalized Laplacian and connectivity definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/55d1b1c33c040639d7ed2857b954612c475a5700/lean/Conjectures/NormalizedNordhausGaddum.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

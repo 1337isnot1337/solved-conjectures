@@ -24,3 +24,11 @@ finite uniformities and overlap bounds at host size $`\aleph_2`$.
 - [Primary sources and prior results](PRIOR-ART.md)
 - [Independent review](REVIEW.md)
 - [Exact finite checks](verify_rectangles.py)
+
+## Prove2Me submissions
+
+- [Uniform hypergraph with bounded edge overlap and exact chromatic number](../../integrations/prove2me/missions/half-overlap-hypergraphs/goal.lean) · [@vincentmele](https://prove2.me/submissions/b4149ef3-2629-40f8-a06e-a514e3cd71c5) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/half-overlap-hypergraphs.lean)
+
+  For every n ≥ 2, Erdős–Galvin–Hajnal Problem 11 has a 2n-uniform example with ℵ₂ vertices, ℵ₂ edges, pairwise intersections of size at most n and chromatic number ℵ₁. @vincentmele ported the Lean formalization by OpenAI Codex and Cinna Davis of Davis’s rectangle construction, using Shelah’s strong coloring via Rinot and Todorčević. Erdős, Galvin and Hajnal had already proved the case n = 2. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/d4d2f269779610cfb43d7b2c25455af6687fc8cc/lean/Conjectures/EGHHalfOverlap.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

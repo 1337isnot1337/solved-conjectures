@@ -28,3 +28,11 @@ The complete proof, independent mathematical review, independent root replay, an
 ## External Lean proof of the mission goal
 
 [Positivity and the right-hand limit at zero for the normalized kernel](../../integrations/prove2me/missions/roos-seiringer-kernel/goal.lean) · [Lean proof](../../integrations/mission-proofs/positive_kernel.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The mission fixes $`\mu=1`$. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Strict positivity for all positive radii and the continuous value at zero](../../integrations/prove2me/missions/roos-seiringer-kernel/goal.lean) · [@vincentmele](https://prove2.me/submissions/f56b7847-196d-4990-81eb-7072eb231607) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/roos-seiringer-kernel.lean)
+
+  The Roos–Seiringer radial Dirichlet kernel at μ = 1 is strictly positive for every positive argument and tends to zero from the right at zero. OpenAI Codex and Cinna Davis proved the radial kernel estimate. @vincentmele added a submission wrapper to Jaaaayden’s Lean proof with Claude Opus 5.6. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs/positive_kernel.lean) · [Scaling argument](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/roos-seiringer-kernel/PROOF.md#L38-L44)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

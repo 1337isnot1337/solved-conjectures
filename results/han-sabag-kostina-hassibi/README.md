@@ -24,6 +24,12 @@ Research coordination: [issue 197](https://github.com/1337isnot1337/solved-conje
 
 ## Prove2Me submissions
 
-- [The actual rational encoder beats the exact infimum of all sparse encoders](../../integrations/prove2me/missions/han-sabag-kostina-hassibi/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_6f/hex_83/Sol_Prove2MeHanSabagRationalTwoModeGap_exact_rational_gap.lean) · [@sakusakushiitake](https://prove2.me/submissions/1fe114bb-cd30-4a81-9850-bf8a498ff9ae) · 2026-12-10. Reuses Lean code from this repository.
+- [The actual rational encoder beats the exact infimum of all sparse encoders](../../integrations/prove2me/missions/han-sabag-kostina-hassibi/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_6f/hex_83/Sol_Prove2MeHanSabagRationalTwoModeGap_exact_rational_gap.lean) · [@sakusakushiitake](https://prove2.me/submissions/1fe114bb-cd30-4a81-9850-bf8a498ff9ae) · 2026-12-10. Reuses Lean code from this repository. @sakusakushiitake ported selected repository Lean matrix lemmas and supplied the quadratic-form and entrywise Lyapunov arguments for the mission. Jin, Li, Hara and Chen’s earlier construction already implies the general disproof. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HanSabagCounterexample.lean)
+
+**Supporting statements**
+
+- [The strict gap persists across the explicit interval](../../integrations/prove2me/missions/han-sabag-kostina-hassibi/open-gain-family.lean) · [@ichxorya](https://prove2.me/submissions/4ac155a4-7452-4446-9017-cd8a61eb94d3) · 2026-12-11 · [Lean proof](../../integrations/mission-proofs/live/side/han-sabag-kostina-hassibi/open-gain-family.lean)
+
+  For every positive h with 1360/567 < h² < 4675/1296, stable parameters (4/5,3/5) and gains (h,1), the specified dense encoder with powers (73/(27h²),3/17) is feasible and beats the infimum over feasible encoders with exactly one nonzero entry per column. @ichxorya formalized the open-gain family of Cinna Davis’s two-mode counterexample. Jin, Li, Hara and Chen’s earlier construction already implies the general disproof. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/han-sabag-kostina-hassibi/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

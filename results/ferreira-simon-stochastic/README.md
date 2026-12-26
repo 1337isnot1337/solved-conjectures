@@ -22,3 +22,11 @@ The proof is analytic and probabilistic. No numerical or finite-case inference i
 The complete proof passed independent internal review. No earlier full resolution was found in the documented search. The classical Poisson series and sequence-norm inequality are credited as prior mathematics. Inaccessible older papers and search limitations are recorded in the source audit.
 
 **Lean status:** full. For arbitrary positive stable laws given by their Laplace transforms, all real tail probabilities of the normalized inverse variables are nonincreasing on the open unit interval. The stronger simultaneous coupling and endpoint limits remain written. [Lean source](../../lean/Conjectures/FerreiraSimonOrder.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#ferreirasimonorder)
+
+## Prove2Me submissions
+
+- [Stochastic order at every pair of interior parameters](../../integrations/prove2me/missions/ferreira-simon-stochastic/goal.lean) · [@vincentmele](https://prove2.me/submissions/d04c4952-9207-478d-9076-57a83be00294) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/ferreira-simon-stochastic.lean)
+
+  For all 0 < a ≤ b < 1 and positive stable laws with Laplace transforms exp(−t^a) and exp(−t^b), the tail of Z_b^(−b)/Γ(1−b) is bounded above by that of Z_a^(−a)/Γ(1−a) at every real threshold. @vincentmele ported the Lean proof by OpenAI Codex and Cinna Davis, translating the support and Laplace conditions to the mission’s definition of a positive stable law. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/d4d2f269779610cfb43d7b2c25455af6687fc8cc/lean/Conjectures/FerreiraSimonOrder.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

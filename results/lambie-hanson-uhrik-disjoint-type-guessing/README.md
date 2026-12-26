@@ -17,3 +17,11 @@ The sharp condition for a cofinal tail also depends on which ladder plays which 
 ## External Lean proof of the mission goal
 
 [A single ladder system works for every bounded-parameter sequence and coloring](../../integrations/prove2me/missions/lambie-hanson-uhrik-disjoint-type-guessing/goal.lean) · [Lean proof](../../integrations/mission-proofs/stationary_fibers.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The original question bounds only the depth. The mission also bounds the lower reach, and it does not cover the independence result. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [A single ladder system works for every bounded-parameter sequence and coloring](../../integrations/prove2me/missions/lambie-hanson-uhrik-disjoint-type-guessing/goal.lean) · [@vincentmele](https://prove2.me/submissions/1f7b9cf5-deb1-4be5-8d32-cd7f8f10bbf9) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/lambie-hanson-uhrik-disjoint-type-guessing.lean)
+
+  One ladder system on ω₁ works for every sequence of disjoint types of bounded depth and lower reach and every countable coloring, giving two disjoint stationary sets of one color whose fixed ladder prefixes realize that color’s type up to exchanging roles. Jaaaayden formalized Cinna Davis’s strong-guessing refinement with Claude Opus 5.6 in an automated harness. @vincentmele ported it by renaming the final theorem. Haoxuan Ye gave the earlier independence result for Lambie-Hanson and Uhrik’s Question 6.1. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/f45f1798363a3cce6d38e6bf541cadf6a6bc16fb/integrations/mission-proofs/stationary_fibers.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

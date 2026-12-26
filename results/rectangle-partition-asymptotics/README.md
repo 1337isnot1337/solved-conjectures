@@ -26,6 +26,6 @@ Complete Lean verification of the uniform logarithmic asymptotic for every `w 鈮
 
 ## Prove2Me submissions
 
-- [The count has the sharp leading constant uniformly in width](../../integrations/prove2me/missions/rectangle-partition-asymptotics/goal.lean) 路 [Lean port](../../integrations/mission-proofs/live/rectangle-partition-asymptotics.lean) 路 [@vincentmele](https://prove2.me/theorems/8356517e-c884-51d7-993b-6034f06c805f?view=graph) 路 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [The count has the sharp leading constant uniformly in width](../../integrations/prove2me/missions/rectangle-partition-asymptotics/goal.lean) 路 [Lean port](../../integrations/mission-proofs/live/rectangle-partition-asymptotics.lean) 路 [@vincentmele](https://prove2.me/submissions/e3027466-a80b-4296-89de-10f1647d263f) 路 2026-12-20. @vincentmele ported the repository鈥檚 Lean proof and reconciled the rectangle-count and asymptotic-scale definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/RectangleAsymptotic.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -59,6 +59,12 @@ Optional checks, not run by CI. [`review/`](review) contains the referee report 
 
 ## Prove2Me submissions
 
-- [Exact indices in the one- and two-block families](../../integrations/prove2me/missions/circular-index-upper-half-delta-2-mod-4/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-delta-2-mod-4.lean) · [@vincentmele](https://prove2.me/theorems/743c1eff-f548-5605-b048-8c4de13b901b?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). The construction is due to @aadrianvv.
+- [Exact indices in the one- and two-block families](../../integrations/prove2me/missions/circular-index-upper-half-delta-2-mod-4/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-delta-2-mod-4.lean) · [@vincentmele](https://prove2.me/submissions/5122f798-1f00-435a-b7b2-4481217b20df) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/CircularInsertionFamilies.lean). The construction is due to @aadrianvv.
+
+**Supporting statements**
+
+- [All even degrees from eight and degrees congruent to one from 21](../../integrations/prove2me/missions/circular-index-upper-half-delta-2-mod-4/covered-degrees.lean) · [@vincentmele](https://prove2.me/submissions/4b0c70ee-ee33-4d4f-abf9-b333831a1157) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/circular-index-upper-half-delta-2-mod-4/covered-degrees.lean)
+
+  For every even d ≥ 8 and every d ≥ 21 congruent to 1 modulo 4, some finite simple graph of maximum degree d has circular chromatic index strictly between d + 1/2 and d + 1. @aadrianvv contributed the constructions and certificates with Claude Opus 5.5. @vincentmele ported the Lean proofs by OpenAI Codex and Cinna Davis and matched both the degree and circular index definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/516fc1f9917db994c95417a3631392ac39cb13d2/lean/Conjectures/CircularInsertionFamilies.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

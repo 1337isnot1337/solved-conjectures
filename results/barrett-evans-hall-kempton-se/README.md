@@ -9,3 +9,11 @@ The proof reduces arbitrary real weights to endpoints of a one-edge interpolatio
 ## External Lean proof of the mission goal
 
 [Weighted connectivity bound for at least five vertices and equality when both connectivities are below one](../../integrations/prove2me/missions/weighted-complement-connectivity/goal.lean) · [Lean proof](../../integrations/mission-proofs/weighted_sharp_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Sharp weighted inequality and classification below one](../../integrations/prove2me/missions/weighted-complement-connectivity/goal.lean) · [@vincentmele](https://prove2.me/submissions/600cf85c-e9b7-4088-a21c-baa440d8f758) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/weighted-complement-connectivity.lean)
+
+  For symmetric edge weights in [0,1] on n ≥ 5 vertices, the complementary algebraic connectivities satisfy x + y − 2xy/n ≥ 1, with equality for x,y < 1 exactly for the spectrally extreme graphs. OpenAI Codex and Cinna Davis proved the conjecture of Barrett, Evans, Hall and Kempton. @vincentmele added a submission wrapper to Jaaaayden’s Lean proof written with Claude Opus 5.6. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs/weighted_sharp_bound.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

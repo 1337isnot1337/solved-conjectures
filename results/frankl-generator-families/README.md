@@ -21,3 +21,13 @@ The complete finite tables remain pending. The
 generic theorems from candidate data; the
 [formalization status](../../docs/lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026)
 records all five hosted receipts.
+
+## Prove2Me submissions
+
+**Supporting statements**
+
+- [All points have frequency at least 657/1000](../../integrations/prove2me/missions/frankl-generator-high-girth/linearity.lean) · [@vincentmele](https://prove2.me/submissions/ef498e14-1077-46b4-801f-b25cd610ba0e) · 2026-12-21 · [Lean proof](../../integrations/mission-proofs/live/side/frankl-generator-high-girth/linearity.lean)
+
+  For a finite family of k-element sets with k ≥ 15, each point in exactly three sets and any two distinct sets sharing at most one point, every point belongs to at least 657/1000 of the distinct unions, including the empty union in the count. @vincentmele ported Cinna Davis’s 16 Lean modules for large generators and indexed the generators by the members of the family. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/FranklLargeTheorem.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

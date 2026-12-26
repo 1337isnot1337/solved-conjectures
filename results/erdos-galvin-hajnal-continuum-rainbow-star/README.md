@@ -7,3 +7,11 @@ This proves Problem 6 of Erdős, Galvin and Hajnal in ZFC. Their original paper 
 OpenAI Codex and Cinna Davis developed the proof. The written argument received independent mathematical review in the repository. The finite checks replay colour profiles, list-colouring decisions and template invariants. [Independent review](REVIEW.md) · [Prior-resolution audit](AUDIT.md) · [Shared finite checker](../../scripts/check_rainbow_star.py) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1021)
 
 **Lean status:** partial. Lean proves Problem 6, including continuum many same-color neighbors for each label and exclusion of all short odd closed walks. The construction works for every infinite color type with palette and vertex count two raised to its cardinal. The exact chromatic number, biclique and connected Cayley refinements remain written. [Lean source](../../lean/Conjectures/ContinuumStarProblemSix.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#continuumstarproblemsix)
+
+## Prove2Me submissions
+
+- [Countable-color rainbow stars with no short odd cycles](../../integrations/prove2me/missions/continuum-rainbow-stars/goal.lean) · [@vincentmele](https://prove2.me/submissions/42e04af3-77d7-4662-9135-c7ad87b8f976) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/continuum-rainbow-stars.lean)
+
+  For every positive n there is a graph on the reals avoiding odd cycles of lengths 3 through 2n + 1 with a fixed real edge labeling such that every countable vertex coloring gives a vertex with a same-color neighbor for each label. OpenAI Codex and Cinna Davis developed the construction. @vincentmele ported the repository’s ContinuumStar proof and transported the vertices and labels to the reals. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/d4d2f269779610cfb43d7b2c25455af6687fc8cc/lean/Conjectures/ContinuumStarProblemSix.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

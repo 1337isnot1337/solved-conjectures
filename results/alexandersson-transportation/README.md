@@ -18,4 +18,10 @@ If you use this disproof, please cite OpenAI Codex and Cinna Davis for the proof
 
 - [The size-twelve margin instance has exactly two nonreal roots](../../integrations/prove2me/missions/alexandersson-transportation/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_4d/hex_ad/Sol_Prove2MeAlexanderssonTransportation_exact_counterexample.lean) · [@quietlantern-001](https://prove2.me/submissions/f579ce3a-a554-446a-a2b7-74af86fe5e66) · 2026-12-18
 
+**Supporting statements**
+
+- [A square-root-logarithmic lower bound on nonreal roots](../../integrations/prove2me/missions/alexandersson-transportation/growth.lean) · [@vincentmele](https://prove2.me/submissions/d158f2df-a46a-4e17-b99a-98959cc1e6ec) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/alexandersson-transportation/growth.lean)
+
+  For some c > 0 and all sufficiently large m, the transportation polytope with row margins (1, 1, m) and column margins (2, 1, …, 1) has at least c√(m log m) nonreal zeros in its Ehrhart numerator, counted with multiplicity. Xiaxia Guan and Xian’an Jin obtained the numerator formula. @vincentmele ported OpenAI Codex and Cinna Davis’s Lean proof and identified the mission’s table counts and complex polynomial with the original ones. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/TransportationNonrealGrowth.lean) · [Series identity](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/TransportationSeries.lean)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

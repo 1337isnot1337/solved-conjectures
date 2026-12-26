@@ -38,3 +38,11 @@ The proof was developed by OpenAI Codex in Cinna Davis’s [solved-conjectures p
 **Verification.** Written proof with author checks. There has been no independent review of the written proof. Run `python3 check_stability.py` in this directory for exact checks of the identities and examples. These checks play no role in the proof.
 
 **Lean status:** full. [`BapatGurvitsStability.lean`](../../lean/Conjectures/BapatGurvitsStability.lean) and its submodules prove the mixed-discriminant bound and the permanent bound with no assumed theorem, by a route that avoids ternary determinantal representations. The more general bound for balanced real stable polynomials is not formalized. [FarzanAhmedHossain](https://github.com/1337isnot1337/solved-conjectures/pull/2800) formalized this result with Claude Opus 5.6. See the [formalization scope](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [Bapat–Gurvits stability with a dimension-free constant](../../integrations/prove2me/missions/bapat-gurvits-stability/goal.lean) · [@vincentmele](https://prove2.me/submissions/8d184324-a3e4-496a-bdc7-b0a51ab182c8) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/bapat-gurvits-stability.lean)
+
+  For n ≥ 2 positive semidefinite complex matrices of order n, each of trace one and summing to the identity, the mixed discriminant is real and at least n!/nⁿ times the exponential of one fiftieth of the total squared Frobenius deviation from I/n. OpenAI Codex and Cinna Davis studied Lluis Eriksson’s stability question. @vincentmele ported the Lean proof by @FarzanAhmedHossain with Claude Opus 5.6, including a local proof that the partial derivatives commute. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/85b98405b45e888d0eadd2a4665f6b8da6c26c52/lean/Conjectures/BapatGurvitsStability.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

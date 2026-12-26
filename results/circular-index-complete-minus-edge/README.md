@@ -43,3 +43,11 @@ Optional checks, not run by CI:
 - [`verify.py`](verify.py): standard-library check of the lemmas for $`d=4`$ and of the ordering obstruction for $`d=6`$.
 - [`verify_sat.py`](verify_sat.py): SAT check from the definition.
 - [`review/`](review): the referee pass's independent scripts.
+
+## Prove2Me submissions
+
+- [Circular index equals the order after any one edge deletion](../../integrations/prove2me/missions/circular-index-complete-minus-edge/goal.lean) · [@vincentmele](https://prove2.me/submissions/11120d06-10e6-4e70-b987-af80315b3532) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/circular-index-complete-minus-edge.lean)
+
+  For every even d ≥ 6, deleting any one edge from the complete graph on d + 1 vertices leaves circular chromatic index d + 1. @aadrianvv wrote the proof with Claude Opus 5.5. Building on 41 modules from Cinna Davis, @FarzanAhmedHossain completed the Lean proof with Claude Opus 5.6. @vincentmele ported the proof to Prove2Me and also supplied the earlier circulant coloring equivalence. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/4d70295ea0ca99a1b31014893bef76dfd6a2111f/lean/Conjectures/CircularCompleteMinusEdgeIndex.lean) · [First modules](https://github.com/1337isnot1337/solved-conjectures/commit/08acaebf819f6aa4920927034b8beaa19fb1a8ea) · [Proof PR](https://github.com/1337isnot1337/solved-conjectures/pull/2783)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

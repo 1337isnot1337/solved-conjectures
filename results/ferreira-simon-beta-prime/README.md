@@ -33,3 +33,11 @@ It checks substitutions, convergence excesses, rising-factorial duplication, and
 The complete written proof passed two independent mathematical reviews. A later [Lean proof](FORMALIZATION.md) covers the whole theorem. The exact symbolic checker passed. The source audit found no earlier resolution of this identity in the examined material; its limits are stated in `SOURCES.md`. The research reservation and checkpoints are in [issue #200](https://github.com/1337isnot1337/solved-conjectures/issues/200).
 
 The paper's complete-monotonicity equivalence and its Mills-ratio conjecture are separate previously refuted assertions. Neither is counted here, and consequences of this distribution identity are not counted separately.
+
+## Prove2Me submissions
+
+- [The full distributional identity](../../integrations/prove2me/missions/ferreira-simon-beta-prime-convolution/goal.lean) · [@vincentmele](https://prove2.me/submissions/11dfb78f-3f33-4258-a1db-866319a0c1f1) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/ferreira-simon-beta-prime-convolution.lean)
+
+  For a > 0 and 0 < b < 1/2, the sum of two independent beta-prime(a,b) variables has the law of X(1 + √(U/V)) for independent X, U, V with respective laws beta-prime(2a,b), beta(a,1/2) and beta(b,1/2 − b). @FarzanAhmedHossain formalized Ferreira–Simon Conjecture 1 with Claude Opus 5.6, reusing @soup’s transform lemmas. @vincentmele ported the Lean proof to the mission’s probability measures. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/122b9bc490bd6cdb65f03073c105eb0ed78100df/lean/Conjectures/FerreiraSimonBetaPrime.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

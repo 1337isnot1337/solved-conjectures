@@ -24,3 +24,11 @@ The optimal order remains unknown. The example has logarithmic density zero. Bot
 This is a written disproof with no independent mathematical review. Run `python3 check_reciprocal_growth.py` in this directory to check symmetric replacements, their effect on consecutive windows and small examples of extending an admissible list. The proof is independent of these computations.
 
 If you use this construction, please credit Cinna Davis's project and OpenAI Codex, cite [itsdavis.com](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md), and credit Erdős for the question. For author context, see Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+
+## Prove2Me submissions
+
+- [Avoiding consecutive sums with large reciprocal mass](../../integrations/prove2me/missions/erdos-consecutive-reciprocal-growth/goal.lean) · [@vincentmele](https://prove2.me/submissions/2ffc39ab-1fb5-42fa-9e84-4769e3b6a7e0) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/erdos-consecutive-reciprocal-growth.lean)
+
+  There exists a strictly increasing sequence of positive integers in which no term equals a sum of two or more consecutive terms and the reciprocal sum below x is bounded above and below by positive multiples of (log log x)² for all sufficiently large real x. @FarzanAhmedHossain formalized the construction by OpenAI Codex and Cinna Davis with Claude Opus 5.5 and completed the divisor bound with Claude Opus 5.6. @vincentmele combined the proofs and translated the reciprocal sum into the mission’s definition. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/e49854890c7066a8b40b25ca0cf245666868e666/lean/Conjectures/ErdosReciprocalGrowthDivisorBound.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

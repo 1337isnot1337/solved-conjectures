@@ -12,6 +12,12 @@ The proof uses the separate plane-partition Turán theorem for propagation. The 
 
 ## Prove2Me submissions
 
-- [Both real-parameter clauses](../../integrations/prove2me/missions/heim-neuhauser-plane-partition-polynomization/goal.lean) · [Lean port](../../integrations/mission-proofs/live/heim-neuhauser-plane-partition-polynomization.lean) · [@vincentmele](https://prove2.me/theorems/7bdf50e3-74b0-5f09-b363-b09ed9c24a78?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Both real-parameter clauses](../../integrations/prove2me/missions/heim-neuhauser-plane-partition-polynomization/goal.lean) · [Lean port](../../integrations/mission-proofs/live/heim-neuhauser-plane-partition-polynomization.lean) · [@vincentmele](https://prove2.me/submissions/53a83da7-5e54-4478-8fbb-a8e3bafbef7a) · 2026-12-20. @vincentmele ported the repository’s Lean proof, including the Heim–Neuhauser–Tröger Turán argument, and added digit-comparison certificate lemmas and the PlaneBridge translation. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HeimNeuhauserPlanePartitionTheorems.lean)
+
+**Supporting statements**
+
+- [The exact threshold at the first index](../../integrations/prove2me/missions/heim-neuhauser-plane-partition-polynomization/sharp-first-comparison.lean) · [@garyholm](https://prove2.me/submissions/2ef7e924-043d-45e2-9d51-1f388b10524a) · 2026-12-08 · [Lean proof](../../integrations/mission-proofs/live/side/heim-neuhauser-plane-partition-polynomization/sharp-first-comparison.lean)
+
+  For every real x > 0, the square root of the second plane-partition polynomial x(x+5)/2 is strictly less than the first polynomial x exactly when x > 5, establishing the sharp first comparison in Heim–Neuhauser Conjecture 1. @garyholm formalized the first comparison directly from the divisor-square coefficient recursion. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/heim-neuhauser-plane-partition-polynomization/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

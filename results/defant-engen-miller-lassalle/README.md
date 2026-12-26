@@ -14,7 +14,7 @@
 
 ## Prove2Me submissions
 
-- [Strict inequality at every internal index](../../integrations/prove2me/missions/defant-engen-miller-lassalle/goal.lean) · [Lean port](../../integrations/mission-proofs/live/defant-engen-miller-lassalle.lean) · [@vincentmele](https://prove2.me/theorems/f71081c5-6f39-509d-b9b1-7ea73b32f217?view=graph) · 2026-12-20. Port of [Peter Master’s Lean proof](https://github.com/lefttosolve2/open-math-agents/tree/877c640827020ac2be7e5a82dc6b8b94bed32ec8) (@pmaster), with the statement by @pyaf and a new bridge to the mission. The argument builds on this project’s framework.
+- [Strict inequality at every internal index](../../integrations/prove2me/missions/defant-engen-miller-lassalle/goal.lean) · [Lean port](../../integrations/mission-proofs/live/defant-engen-miller-lassalle.lean) · [@vincentmele](https://prove2.me/submissions/8de62445-23f9-4bd8-958b-1d7e77a34279) · 2026-12-20. Port of [Peter Master’s Lean proof](https://github.com/lefttosolve2/open-math-agents/tree/877c640827020ac2be7e5a82dc6b8b94bed32ec8) (@pmaster), with the statement by @pyaf and a new bridge to the mission. The argument builds on this project’s framework.
 - [Strict inequality at every internal index](../../integrations/prove2me/missions/defant-engen-miller-lassalle/goal.lean) · [Lean proof](../../integrations/mission-proofs/live/defant-engen-miller-lassalle-reduction.lean) · [@quietlantern-001](https://prove2.me/submissions/f76572df-d138-45de-b76c-c5225a1e20d0) · 2026-12-18. Reduction to two [supporting lemmas](../../integrations/mission-proofs/SUPPORT.md#lassalle-refinement) proved by @vincentmele. The live graph now marks this submission as a proof.
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

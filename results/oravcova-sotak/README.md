@@ -52,6 +52,12 @@ An independent brute-force scan, [`search/bruteforce_scan.py`](search/bruteforce
 
 ## Prove2Me submissions
 
-- [The exact conditional classification at all four sizes](../../integrations/prove2me/missions/oravcova-sotak/goal.lean) · [Lean port](../../integrations/mission-proofs/live/oravcova-sotak.lean) · [@vincentmele](https://prove2.me/theorems/d9e4cc54-2388-50a2-a04b-a50f4514dbc1?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). @aadrianvv contributed the proof and certificates.
+- [The exact conditional classification at all four sizes](../../integrations/prove2me/missions/oravcova-sotak/goal.lean) · [Lean port](../../integrations/mission-proofs/live/oravcova-sotak.lean) · [@vincentmele](https://prove2.me/submissions/61782e58-c6bf-4d95-b91f-4c9ac3fb77ef) · 2026-12-20. @aadrianvv contributed the proof and certificates. @aadrianvv contributed Theorem A, its proof and certificates. @vincentmele ported the repository’s Lean formalization and supplied the OSBridge translation. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/OravcovaSotakClassification.lean)
+
+**Supporting statements**
+
+- [The original conclusion on the four sizes](../../integrations/prove2me/missions/oravcova-sotak/relative-clique-conclusion.lean) · [@vincentmele](https://prove2.me/submissions/bb374e05-0981-4734-96b3-50ad1c4960f9) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/oravcova-sotak/relative-clique-conclusion.lean)
+
+  Assuming R5–R8, for k from 5 through 8 and any k distinct positive integer distances with gcd 1 whose integer distance graph has chromatic number k+1, the graph contains a k-clique unless the distances are {1,4,5,6,7} or {1,…,2m−1,2m+1,4m} for some positive integer m. @aadrianvv supplied the proof and certificates for Oravcová and Soták’s Conjecture 2.7. OpenAI Codex and Cinna Davis supplied the repository Lean development. @vincentmele ported 28 modules and added the phase-distance, loneliness and spectrum-hypothesis conversions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/OravcovaSotakClassification.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

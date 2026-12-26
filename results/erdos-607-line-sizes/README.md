@@ -70,6 +70,6 @@ This completes the stated note. [Checked components](LEAN_PLAN.md) ·
 
 ## Prove2Me submissions
 
-- [Exact growth base and prefactor](../../integrations/prove2me/missions/erdos-607-line-sizes/goal.lean) · [Lean port](../../integrations/mission-proofs/live/erdos-607-line-sizes.lean) · [@vincentmele](https://prove2.me/theorems/838c8267-33ed-5aea-a5cf-8d307000022e?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Exact growth base and prefactor](../../integrations/prove2me/missions/erdos-607-line-sizes/goal.lean) · [Lean port](../../integrations/mission-proofs/live/erdos-607-line-sizes.lean) · [@vincentmele](https://prove2.me/submissions/3512d7f6-0974-433e-8f34-50ac2002ee22) · 2026-12-20. Seiichi Manyama introduced the sequence and Václav Kotesovec proposed the asymptotic. manman4 previously formalized the realizability criterion and count. @vincentmele ported the repository’s Lean asymptotic proof, including its adaptation of sneed-and-feed’s Sylvester–Gallai code, and added LineSizeBridge. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/LineSizeCoefficientAsymptotic.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

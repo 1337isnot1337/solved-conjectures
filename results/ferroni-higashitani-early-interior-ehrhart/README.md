@@ -12,7 +12,13 @@ The construction refines a lattice in six cosets, preserving integer decompositi
 
 ## Prove2Me submissions
 
-- [A literal 170-dimensional IDP lattice polytope counterexample](../../integrations/prove2me/missions/ferroni-higashitani-early-interior-ehrhart/goal.lean) · [Lean port](../../integrations/mission-proofs/live/ferroni-higashitani-early-interior-ehrhart.lean) · [@vincentmele](https://prove2.me/theorems/b1132664-cce2-518a-8edc-e70cd97047ea?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Ferroni supplied the Cayley-box construction.
+- [A literal 170-dimensional IDP lattice polytope counterexample](../../integrations/prove2me/missions/ferroni-higashitani-early-interior-ehrhart/goal.lean) · [Lean port](../../integrations/mission-proofs/live/ferroni-higashitani-early-interior-ehrhart.lean) · [@vincentmele](https://prove2.me/submissions/6cc1774e-3152-492f-be3e-0e051bb69a57) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/FerroniHigashitani.lean). Ferroni supplied the Cayley-box construction.
+
+**Supporting statements**
+
+- [The failure ratio is arbitrarily large](../../integrations/prove2me/missions/ferroni-higashitani-early-interior-ehrhart/unbounded-ratio.lean) · [@vincentmele](https://prove2.me/submissions/833c9b69-32e7-4e0c-8ccf-b365b82cff4d) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/ferroni-higashitani-early-interior-ehrhart/unbounded-ratio.lean)
+
+  Across full-dimensional lattice polytopes with the integer decomposition property and positive second interior count, the product of the first and third interior counts divided by the square of the second is unbounded as the dimension varies. @vincentmele ported the Lean construction of OpenAI Codex and Cinna Davis based on Ferroni’s Cayley boxes, extended the coordinate change to every parameter and proved the growth estimate in Lean. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/FerroniHigashitani.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
 

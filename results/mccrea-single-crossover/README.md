@@ -23,3 +23,15 @@ The standard-library verifier enumerates profile words directly, compares the tw
 The complete proof passed independent internal review. No prior crossover resolution was found in the documented search. No statement at the transition, outside the specified density interval, or about a uniform finite-perimeter threshold is claimed.
 
 **Lean status:** full. [`McCreaSingleCrossover.lean`](../../lean/Conjectures/McCreaSingleCrossover.lean) proves the conjecture for every $`k\ge3`$ and every permitted density, with only the standard axioms and no assumed theorem. It compares exponential growth rates and does not prove the sharper coefficient asymptotics of the written proof. See the [formalization scope](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [Unique linear-density threshold at every modulus at least three](../../integrations/prove2me/missions/mccrea-single-crossover/goal.lean) · [@vincentmele](https://prove2.me/submissions/07ab0cae-acf6-4e10-8fca-82a910359272) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/mccrea-single-crossover-07ab0cae.lean)
+
+  For each k ≥ 3 there is a unique crossover c between 2^(−k−1) and 1/(4k). At any fixed density x in that interval, the perimeter-n multiplicity count at floor(xn) is eventually larger than the divisibility count for x < c and smaller for x > c. @FarzanAhmedHossain formalized the proof of Marcus McCrea’s Conjecture 9.2 in Cinna Davis’s project with Claude Opus 5.6. @vincentmele ported it to Prove2Me and explicitly rewrote both counts to the repository definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7a5255d7513b35794af0a53f3f0dc3c745f79a13/lean/Conjectures/McCreaSingleCrossover.lean)
+
+- [Unique linear-density threshold at every modulus at least three](../../integrations/prove2me/missions/mccrea-single-crossover/goal.lean) · [@vincentmele](https://prove2.me/submissions/b38e7c2a-a7f7-4528-afc4-2490a42b67d2) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/mccrea-single-crossover-b38e7c2a.lean)
+
+  For each k ≥ 3 there is a unique crossover c between 2^(−k−1) and 1/(4k). At any fixed density x in that interval, the perimeter-n multiplicity count at floor(xn) is eventually larger than the divisibility count for x < c and smaller for x > c. @FarzanAhmedHossain formalized the proof of Marcus McCrea’s Conjecture 9.2 in Cinna Davis’s project with Claude Opus 5.6. @vincentmele ported it to Prove2Me using the definitional equality of the two sets of counts. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7a5255d7513b35794af0a53f3f0dc3c745f79a13/lean/Conjectures/McCreaSingleCrossover.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

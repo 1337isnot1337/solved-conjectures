@@ -47,6 +47,12 @@ Coordination and review: [issue #95](https://github.com/1337isnot1337/solved-con
 
 ## Prove2Me submissions
 
-- [The nonconstant enumerator has one simple zero and a prescribed number of simple negative zeros](../../integrations/prove2me/missions/alexandersson-fuss-catalan/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_50/hex_6e/Sol_Prove2MeAlexanderssonFussCatalanSimpleRoots_simple_negative_roots.lean) · [@ichxorya](https://prove2.me/submissions/6f98a5b2-729f-424d-8962-435cc73de852) · 2026-12-17. Reuses Lean code from this repository.
+- [The nonconstant enumerator has one simple zero and a prescribed number of simple negative zeros](../../integrations/prove2me/missions/alexandersson-fuss-catalan/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_50/hex_6e/Sol_Prove2MeAlexanderssonFussCatalanSimpleRoots_simple_negative_roots.lean) · [@ichxorya](https://prove2.me/submissions/6f98a5b2-729f-424d-8962-435cc73de852) · 2026-12-17. Reuses Lean code from this repository. Ryan Halper previously proved real-rootedness. @ichxorya ported Cinna Davis’s eight-module Lean development and added FussBridge and the final theorem. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FussRoots.lean)
+
+**Supporting statements**
+
+- [The peak count equal to n gives the positive constant](../../integrations/prove2me/missions/alexandersson-fuss-catalan/constant-boundary.lean) · [@jianyq](https://prove2.me/submissions/14328180-5ab7-4a8a-90fa-6656541bdac5) · 2026-12-14 · [Lean proof](../../integrations/mission-proofs/live/side/alexandersson-fuss-catalan/constant-boundary.lean)
+
+  For positive m and n, the NNE enumerator of m-Dyck words with exactly n NE peaks is the constant binomial(mn + 1, n) divided by mn + 1. Ryan Halper gave the earlier general formula for Per Alexandersson’s question. @jianyq proved this boundary case in Lean by compressing NE pairs and counting cyclic cuts. [Source revision](https://github.com/PerAlexandersson/symmetricfunctions.com/commit/3d056f2a6f5e68d69ca614a7a310e4dbc1d6d96f)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

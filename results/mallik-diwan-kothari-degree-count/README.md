@@ -15,6 +15,6 @@ A direct matching proof is self-contained and does not depend on enumeration. Th
 
 ## Prove2Me submissions
 
-- [Counterexamples for every k and every order in the explicit range](../../integrations/prove2me/missions/mallik-diwan-kothari-degree-count/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_75/hex_0d/Sol_Prove2MeMinimalExtendableDegreeCount_all_orders_counterexamples.lean) · [@ichxorya](https://prove2.me/submissions/40e396a8-0c7e-4030-911e-85c6a36bf2eb) · 2026-12-17. Reuses Lean code from this repository.
+- [Counterexamples for every k and every order in the explicit range](../../integrations/prove2me/missions/mallik-diwan-kothari-degree-count/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_75/hex_0d/Sol_Prove2MeMinimalExtendableDegreeCount_all_orders_counterexamples.lean) · [@ichxorya](https://prove2.me/submissions/40e396a8-0c7e-4030-911e-85c6a36bf2eb) · 2026-12-17. Reuses Lean code from this repository. @ichxorya ported the repository’s Lean counterexample family and added compatibility lemmas and the MallikBridge translation. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/MallikDegreeTheorems.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

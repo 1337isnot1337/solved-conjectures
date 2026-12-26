@@ -43,6 +43,12 @@ python3 results/byrne-tait-odd-sidon/verify.py
 
 ## Prove2Me submissions
 
-- [Explicit density bound in any finite group with an abelian subgroup](../../integrations/prove2me/missions/byrne-tait-odd-sidon/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f6/hex_9b/Sol_Prove2MeByrneTaitNonnormalSidon_explicit_density.lean) · [@kaiyue](https://prove2.me/submissions/2d67be51-abd9-4c11-ae47-f17bac9992b5) · 2026-12-14
+- [Explicit density bound in any finite group with an abelian subgroup](../../integrations/prove2me/missions/byrne-tait-odd-sidon/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f6/hex_9b/Sol_Prove2MeByrneTaitNonnormalSidon_explicit_density.lean) · [@kaiyue](https://prove2.me/submissions/2d67be51-abd9-4c11-ae47-f17bac9992b5) · 2026-12-14. Mengdi Yao previously answered the odd-length question. @kaiyue submitted the explicit density inequality in Lean. The separate repository formalization of Cinna Davis’s argument was contributed by @aflah02 using GPT-6.2 Astra. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/byrne-tait-odd-sidon/README.md)
+
+**Supporting statements**
+
+- [The explicit large-group threshold and density gap](../../integrations/prove2me/missions/byrne-tait-odd-sidon/uniform-gap.lean) · [@kaiyue](https://prove2.me/submissions/42fb359c-404d-42a0-84a5-cc0730e88ffd) · 2026-12-14 · [Lean proof](../../integrations/mission-proofs/live/side/byrne-tait-odd-sidon/uniform-gap.lean)
+
+  For k ≥ 2 and a finite group of order N ≥ 2(2h)ᵏ with an abelian subgroup of index h ≥ 2, every set of size m with injective ordered k-fold multiplication satisfies the bound mᵏ(1 + 1/(2(h − 1))ᵏ) ≤ N. Mengdi Yao settled the odd case for normal abelian subgroups. Cinna Davis’s argument allows nonnormal subgroups. @kaiyue proved the uniform bound in Lean. @aflah02 contributed the separate repository formalization with GPT-6.2 Astra. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/byrne-tait-odd-sidon/PROOF.md) · [Earlier result](https://doi.org/10.5281/zenodo.22918720) · [Formalization](https://github.com/1337isnot1337/solved-conjectures/pull/1001)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

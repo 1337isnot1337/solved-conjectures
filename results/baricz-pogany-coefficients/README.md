@@ -94,6 +94,6 @@ The formal proof starts from the source factorial products and formal quotient. 
 
 ## Prove2Me submissions
 
-- [The strict inequality and a positive explicit lower bound](../../integrations/prove2me/missions/baricz-pogany-coefficients/goal.lean) · [Lean port](../../integrations/mission-proofs/live/baricz-pogany-coefficients.lean) · [@vincentmele](https://prove2.me/theorems/837cad02-59ee-57ac-b607-ec80aef64c0c?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [The strict inequality and a positive explicit lower bound](../../integrations/prove2me/missions/baricz-pogany-coefficients/goal.lean) · [Lean port](../../integrations/mission-proofs/live/baricz-pogany-coefficients.lean) · [@vincentmele](https://prove2.me/submissions/e2bcafce-fc79-432d-9001-06eeb4baabf4) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/BariczPogany.lean).
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

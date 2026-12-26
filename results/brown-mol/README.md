@@ -32,6 +32,6 @@ Repository coordination: [issue #210](https://github.com/1337isnot1337/solved-co
 
 ## Prove2Me submissions
 
-- [Nonzero inner-disk roots at every sufficiently large order 5r+1](../../integrations/prove2me/missions/brown-mol/goal.lean) · [Lean port](../../integrations/mission-proofs/live/brown-mol.lean) · [@vincentmele](https://prove2.me/theorems/a697c837-1b10-5375-b3ba-eeafe3125df6?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Nonzero inner-disk roots at every sufficiently large order 5r+1](../../integrations/prove2me/missions/brown-mol/goal.lean) · [Lean port](../../integrations/mission-proofs/live/brown-mol.lean) · [@vincentmele](https://prove2.me/submissions/84d8557f-bb08-48d0-aab5-06848e1661a5) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/BrownMolInfiniteFamily.lean).
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
