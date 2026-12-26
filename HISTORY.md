@@ -1,5 +1,29 @@
 # History
 
+## 26 December 2026 — The maximum weighted area of a polynomial lemniscate
+
+An integral representation by a probability measure reduces the maximum to one real parameter and gives all equality cases. The paper credits the earlier quadratic calculations of Huré and Hersant. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/REVIEW.md).
+
+## 26 December 2026 — The exact rate of reciprocal polynomial approximation on the half-line
+
+The paper gives matching exponential bounds and an explicit rate depending only on the order. The literature comparison records that Shah’s 1979 full text could not be checked. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/REVIEW.md).
+
+## 26 December 2026 — Singular radii of power series with exponential gaps
+
+The construction answers the 1958 question negatively and realizes arbitrary nonempty closed singular sets. The paper credits earlier finite cancellation methods. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/REVIEW.md).
+
+## 26 December 2026 — Two questions of Burr and Erdős on perturbed sequences
+
+The paper answers both questions on the last page of the 1981 paper. It separates finite sums containing an infinite progression from sums containing every sufficiently large integer. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/REVIEW.md).
+
+## 26 December 2026 — The two tails of the minimum planar angle distribution
+
+The proof answers both parts of §9(iii) and gives counterexamples to the printed radian bounds. It credits the Erdős–Füredi construction. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/REVIEW.md).
+
+## 26 December 2026 — A symmetric root count that forces a polynomial below half its norm
+
+The count must hold at every scale. The proof explains why omitting scales near the endpoints changes the answer. The sharp estimates build on ideas from Jensen’s formula and Slepian’s concentration problem. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/REVIEW.md).
+
 ## 26 December 2026 — Uniform families without weak Δ-systems of three sets
 
 The construction gives a superpolynomial family at the squared logarithm and a uniform bound in the sparse range. A converse determines the leading constant for the binary construction. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/REVIEW.md).

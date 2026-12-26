@@ -1,4 +1,10 @@
 {
+  "erdos-lemniscate-integral-maximum": ["Erdős", "Erdos", "polynomial lemniscate", "weighted area", "complex polynomials", "mixture formula", "1976"],
+  "erdos-reddy-reciprocal-approximation": ["Erdős", "Erdos", "Reddy", "rational approximation", "geometric convergence", "beta median", "entire functions", "1976 Problem 2"],
+  "erdos-renyi-singular-radii": ["Erdős", "Erdos", "Rényi", "Renyi", "power series", "singular direction", "exponential gaps", "gap series", "1958", "1959"],
+  "burr-erdos-perturbed-sequences": ["Erdős", "Erdos", "Burr", "perturbations", "subcomplete sequences", "golden ratio", "subset sums", "1981"],
+  "conway-croft-erdos-guy-angle-distribution": ["Erdős", "Erdos", "Conway", "Croft", "Guy", "Füredi", "Furedi", "small angles", "coplanar points", "1979"],
+  "erdos-symmetric-root-counts": ["Erdős", "Erdos", "symmetric zero counts", "polynomial peaks", "Jensen", "Slepian", "1967"],
   "erdos-szemeredi-weak-delta-systems": ["Erdős", "Erdos", "Szemerédi", "Szemeredi", "weak delta system", "uniform families", "three equal intersections", "1978", "1981"],
   "erdos-galvin-hajnal-strong-valency": ["Erdős", "Erdos", "Galvin", "Hajnal", "Máté", "Mate", "strong valency", "transversal hypothesis", "countable coloring", "Woodin", "1975"],
   "erdos-adjacent-gcd-permutations": ["Erdős", "Erdos", "Freud", "Hegyvári", "Hegyvari", "adjacent gcd", "integer permutations", "1983"],
