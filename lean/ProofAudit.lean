@@ -18105,7 +18105,16 @@ run_cmd do
     `ConwayCroftAngles.log_F_limit,
     `ConwayCroftAngles.G_constants,
     `ConwayCroftAngles.theorem6_points,
-    `ConwayCroftAngles.theorem6_limit]
+    `ConwayCroftAngles.theorem6_limit,
+    `ErdosSymmetricRootCounts.combined_root_count,
+    `ErdosSymmetricRootCounts.norm_eval_le_of_liftCount,
+    `ErdosSymmetricRootCounts.norm_eval_lt_of_combinedCount,
+    `ErdosSymmetricRootCounts.omission_counterexample,
+    `ErdosSymmetricRootCounts.peakSup_le,
+    `ErdosSymmetricRootCounts.sharp_peakSup,
+    `ErdosSymmetricRootCounts.sharp_examples,
+    `ErdosSymmetricRootCounts.chebyshev_qualifies,
+    `ErdosSymmetricRootCounts.integral_profile]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

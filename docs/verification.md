@@ -4142,6 +4142,10 @@ The Lean module [`ErdosRenyiSingularRadii.lean`](../lean/Conjectures/ErdosRenyiS
 
 The Lean module [`ConwayCroftAngles.lean`](../lean/Conjectures/ConwayCroftAngles.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).
 
+## Erdős’s symmetric root count question
+
+The Lean module [`ErdosSymmetricRootCounts.lean`](../lean/Conjectures/ErdosSymmetricRootCounts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

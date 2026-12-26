@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the symmetric root count results
+
+A new Lean module proves the [results on Erdős’s symmetric root count question](results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the angle distribution results
 
 A new Lean module proves the [limiting orders for small and nearly straight angles](results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).

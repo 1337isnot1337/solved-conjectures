@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis
 
-**Scope.** The unnumbered question after (24) has an affirmative answer when the lower bound is imposed at every real scale in the stated range. If out-of-range tests are skipped, no uniform half bound holds for moving centers, even with a nonempty test interval. The two-sided estimates are a separate result. This is a written proof with mathematical checks by OpenAI Codex. No external referee report or formal verification is claimed.
+**Scope.** The unnumbered question after (24) has an affirmative answer when the lower bound is imposed at every real scale in the stated range. If out-of-range tests are skipped, no uniform half bound holds for moving centers, even with a nonempty test interval. The two-sided estimates are a separate result. This is a written proof with mathematical checks by OpenAI Codex. No external referee report is claimed. The theorems are also [proved in Lean](FORMALIZATION.md).
 
 ## What Erdős asked
 
