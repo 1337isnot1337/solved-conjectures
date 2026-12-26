@@ -8,7 +8,7 @@
 
 The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7) by one. The lower bound is the [prescribed-orders construction](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At $`h=3`$ the [separate order-three construction](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order) gives the upper endpoint. The choice of endpoint for general $`h\ge4`$ remains open here.
 
-The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It applies also to translatable semigroups, including all infinite abelian groups.
+The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It applies also to translatable semigroups, including all infinite abelian groups. A [counting argument](density.md) bounds the number of deletions failing at order $`2h-1`$ by less than $`2^{2^{6(h-1)^5}}`$ for $`h\ge3`$. At three the earlier order-three result already gives the stronger bound of two.
 
 ## Work on the remaining case
 
@@ -22,4 +22,4 @@ At order four the [finite extension with one protected element](finite-extension
 
 The proof uses only finite products and the condition that the set of putative bad elements is infinite. For every step first choose the number of variables and sizes needed at the output. The product argument gives a finite input size, and each induction on the number of variables requests arrays of all finite sizes. The set of shifts can be huge but is fixed before choosing the number of positive variables in the final induction. The unused position is selected uniformly over the shifts. Its reserve is larger than the total number of terms in all retained representations. The second reflection can always make the next translate as large as required. In the grid argument, two equal values at different points can use different representations, and the count of incidences remains valid.
 
-This is a written argument with self-review only. There is no independent review, refereeing or formal verification.
+This self-check concerns the original written array proof. The [quantitative refinement](density.md#verification-and-scope) records its separate review and partial Lean checks.
