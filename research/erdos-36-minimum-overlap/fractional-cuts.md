@@ -171,3 +171,111 @@ The words come from earlier campaign tests linked below. Here they test the new 
 On the 24-cell word $`T^a_8=1`$, so the original [binary hypothesis](displaced-jumps.md#statement-and-comparison) fails. The one-cell slope there is zero and the decrease is $`4\epsilon^2`$. The parent leaves exactly $`11,12,13`$ tied. All five fine knots on that interval are protected. On the 30-cell word the nine protected knots run from $`-26`$ to $`-18`$. The six retained sites are $`4,5,6,7,48,49`$. They correct the rank defect without affecting the fourth-order term at $`-22`$.
 
 The correction can fail if too few sites survive. For instance, if none survive then (7) fails because the odd functional always annihilates $`E`$. Failure for one preliminary direction says nothing about other directions. We have no proof that a qualifying preliminary move and a usable correction always exist.
+
+## Allowing the correction to interact with moving cells
+
+**Additional partial theorem. Independent review pending.** We now allow the partners of a correcting site to move. The correction only has to preserve the leading term at each contact. A new choice of time scales makes the loss from a pair of correcting sites arrive **after** the first decrease at the ends of each surviving run. This gives ordinary exchanges even on examples where the previous test retained no sites.
+
+Use the same parent $`f=a+\epsilon v`$ satisfying (1)–(2), with $`v^{(2)}\in E`$ and $`Z\ne\varnothing`$. One can take $`f=a`$ whenever $`T^a\le0`$ on $`K`$. For a fractional parent require the tests below for arbitrarily small positive $`\epsilon`$. Throughout, $`E`$ is the space for the **original doubled binary word**.
+
+### Depth from one ordinary move
+
+Let $`V(i)=J^f_{i+1}-J^f_i`$ be the one-cell direction calculated on the parent. Let $`S`$ contain precisely the contacts in $`Z`$ left tied after a sufficiently small positive move in direction $`V`$. Equivalently,
+```math
+ S=\{q\in Z:D_q=T^f_{q-1}=T^f_q=T^f_{q+1}=0\}.
+ \tag{9}
+```
+Indeed summing the two neighboring differences in the slope gives $`B^f_V=T^f-D`$ on $`Z`$. This also follows from (4) by using only the centered displacement $`1+t(z+z^{-1}-2)`$ on the native grid, where the profile change is exactly $`t V`$. At a zero slope we have two neighboring contacts and $`A_V(q)=2T^f_q-T^f_{q-1}-T^f_{q+1}\ge0`$.
+
+For $`q\in Z`$ let $`p_q`$ be its distance to $`Z\setminus S`$. Thus $`p_q=0`$ off $`S`$, and the first and last members of each run in $`S`$ have depth one. A fine knot $`k\in\mathcal K`$ has depth
+```math
+ p(k)=\min\{p_{\lfloor k/2\rfloor},p_{\lceil k/2\rceil}\}.
+```
+In particular, the positive depths are exactly the fine knots in the surviving intervals, including isolated survivors.
+
+### The new test
+
+Write $`\Delta=z+z^{-1}-2`$. For a small positive parameter $`s`$, use the same cut rule with
+```math
+ P=1+s^3 z\Delta,\quad
+ A=1+s\Delta(R+z+z^{-1}),\quad R=4L,\quad
+ F_c=A P^{L-1-c}(P^*)^{c-1}.
+ \tag{10}
+```
+The resulting change on the halves is a polynomial
+```math
+ x(s)=\sum_{j\ge1}(s^{3j-2} z_j+s^{3j}u_j).
+ \tag{11}
+```
+Here $`z_j,u_j`$ are vectors. To calculate them, sum $`J^f_c z^{2c}(F_c-1)/(1-z)`$ over the cuts, taking coefficients in $`z`$ starting at zero. The division accumulates the jump changes. All terms are balanced by centering.
+
+Require $`z_1\in E`$. For $`f=a`$ this is automatic since $`z_1=(R-2)V_1+V_2`$ using the original **fine distance columns**. In this formula the subscripts on the columns denote distances in half units.
+
+Choose a subset $`I`$ of the halves of native cells that are fractional in $`f`$ or beside a nonzero jump of $`f`$. Only forbid differences $`k`$ with $`p(k)\ge2`$ between members of $`I`$. Thus if there are no three consecutive survivors in $`S`$, use the whole set. Put $`Q_k(w,y)=[w,y]_k+[y,w]_k`$.
+
+Let $`Y`$ consist of balanced vectors supported on $`I`$ satisfying the following linear equations at each fine contact of positive depth $`p=p(k)`$.
+```math
+ B^{f^{(2)}}_y(k)=0,\quad
+ Q_k(z_j,y)=0\quad(1\le j\le p),\quad
+ Q_k(u_j,y)=0\quad(1\le j\lt p).
+ \tag{12}
+```
+**If $`E+Y=\mathbf1^\perp`$, ordinary exchanges strictly lower the full peak.** A weaker test suffices. It is enough that every coefficient of (11) through degree $`3\max p(k)+2`$ belongs to $`E+Y`$, with the same requirement $`z_1\in E`$. All tests for a given choice of sites and fixed parent use linear algebra. The argument allows cancellations between different sites in (12).
+
+For $`f=a`$ this includes every success of (7) with the earlier site rule. Indeed $`p(k)\le d(k)`$ by (13) below. Keep the same sites. The earlier rule already forbids pairs at positive depth. The coefficients $`z_j,u_j`$ vanish wherever $`\rho>j`$, since a term involving $`j`$ nonconstant factors moves a cut at most $`2j`$ fine units. Thus both mixed equations in (12) hold term by term on those sites, and the first equation follows from (6).
+
+### The order of the decrease
+
+For a fine contact $`k`$ let $`r=r(k)`$ be the distance to the nearest mark as in (4)–(5), and $`d=\lfloor r/2\rfloor`$. Define
+```math
+ h(k)=\begin{cases}
+ 1 & d=0,\\
+ 3d-1 & d\ge1\text{ and some nearest mark has }T^f_q\lt0,\\
+ 3d+1 & \text{otherwise}.
+ \end{cases}
+ \tag{13}
+```
+Then $`\lfloor h(k)/3\rfloor=p(k)`$. At an aligned contact the distance to $`Z\setminus S`$ is the smaller of the distance to a run end and the distance to a negative correlation **minus one**, floored at zero. This follows from (9) since a negative correlation removes its neighbors too. Use the nearest marks within the run, ignoring an absent kind. At an odd knot take the smaller distance at its two endpoints. A mark one native step farther away can tie this minimum if it has negative correlation, but cannot reduce it further.
+
+We check that the uncorrected displacement first decreases the overlap at precisely degree $`h(k)`$ in $`s`$. The coefficient calculations [for displaced jumps](displaced-jumps.md#the-cut-distributions) apply algebraically with $`t=s^3`$, $`B=s^{-2}`$, $`\alpha=R B`$ and zero skew. The old proof took $`B`$ fixed, so we must also check the higher orders.
+
+* In a single cut, for displacements $`2l,2l-1`$ on either side, the first possible degree is $`3l-2`$. The two coefficients at that degree are $`\binom{u}{l-1}`$ and $`(R-2l)\binom{u}{l-1}`$, where $`u`$ is the available exponent of the outward factor. They are positive throughout the support. Terms of higher $`t`$ degree have at most one factor $`B`$. The central coefficient tends to one. Thus the cuts have positive probabilities on their supports and are ordered by the previous tail comparison, since the nearer tail starts three degrees earlier. Balance and the box follow as before.
+* At $`r=0,1`$ the single-factor and pair coefficients of the overlap kernels in (5) at degree one are respectively $`R,2R`$ for zero and $`1,2`$ for one. At a marked position the combination is strictly negative.
+* For $`d\ge1`$ put $`l=d+1`$. Use [the coefficient formula (10) for the overlap kernels](displaced-jumps.md#how-each-separation-contributes). At the first possible $`t`$ degree $`l`$, the pair term has top power $`B^2`$, with coefficient $`\binom{u}{l-2}`$ at odd $`r`$ and $`(2R-2l+2)\binom{u}{l-2}`$ at even $`r`$. The boundary term has top power $`B`$, with coefficient $`\binom{u}{l-1}`$ at odd $`r`$ and $`(R-2l+2)\binom{u}{l-1}`$ at even $`r`$. Use the exponent of the respective term. The same support bounds give positive binomials when needed. Hence a negative pair multiplier $`T^f_q`$ gives strict decrease at degree $`3l-4`$ in $`s`$. If all nearest pair multipliers vanish, the boundary sums are negative and give decrease at degree $`3l-2`$.
+
+Terms at the next or higher $`t`$ degree, including all contributions from more distant marks, enter no earlier than $`3(l+1)-4=3l-1`$ since there are at most two factors $`B`$. This proves (13) without an interchange of limits.
+
+### Why the correction preserves that order
+
+Truncate (11) after degree $`\max h(k)`$. For every retained coefficient choose a decomposition into an element of $`E`$ and an element of $`Y`$. At degree one use the coefficient itself in $`E`$. Denote the negative of the sum of the $`Y`$ parts with their powers of $`s`$ by $`y(s)`$. Then $`y(s)=O(s^3)`$. At sites where the correction acts, either the parent is fractional or the leading move from an integral height beside a jump is strictly inward. For the latter observe that on any doubled parent $`z_1`$ is the same positive combination of the distance-one and distance-two fine columns evaluated at the parent. Elsewhere truncation keeps the first inward term or changes nothing. Thus the corrected profile is in the box for small $`s`$.
+
+At depth zero the correction is later than the decrease. At positive depth $`p`$ its linear variation on the parent vanishes by (12). The first possible mixed term with the uncorrected displacement is of order at least $`s^{3p+3}`$. Indeed the earliest untested $`u_j`$ has degree $`3p`$, and the earliest untested $`z_j`$ has degree $`3p+1`$. The self-product of the correction is of order at least six, later than either possible order four or five at depth one. At greater depths it vanishes by the forbidden differences. Thus the first decrease at each fine maximum survives. Interpolation and the complement argument after (8) now give ordinary exchanges on the original word.
+
+### Exact comparisons
+
+Run `python3 -I -O -B check_timed_cuts.py`. The [checker](check_timed_cuts.py) directly expands the overlap through (13) at 1,470 active fine knots on all 571 balanced words starting red through twelve cells with $`T^a\le0`$ at contacts. This checks the order calculation before projection. The following separate examples use $`f=a`$ and $`s=2^{-24}`$. Every cell occurs in a maximizing pair. The checker processes eligible sites in increasing order, retaining each unless it makes a forbidden difference with an earlier retained site.
+
+Deficiency means the codimension in the balanced space. The first two columns after the word give the deficiency of $`E`$ alone and of $`E+Y`$ using the **earlier** site test (6). With (12) the deficiency is zero in every row. The checker reconstructs nonnegative ordinary weights, verifies box and balance, and checks the peak at every fine knot. The lag is before complementation in half units. Links give earlier uses of these examples. The 48-cell word interchanges colors.
+
+| Word | Initial deficiency | Earlier test | Retained sites | Worst lag | Order |
+|---|---:|---:|---:|---:|---:|
+| [`1100001000111110`](cyclic-slopes.md) | 3 | 3 | 14 | −12 | 8 |
+| [`100011111010010001`](jump-layers.md) | 5 | 5 | 18 | 14 | 7 |
+| [`110011111100000000111001`](two-long-exchanges.md) | 8 | 3 | 24 | 16 | 5 |
+| [`1010010111111110000000101001`](paired-transfers.md) | 7 | 3 | 30 | 20 | 8 |
+| [`100001001111101111110000000101`](jump-intervals.md) | 3 | 3 | 28 | 22 | 7 |
+| [`111100100000000101001111011111100100`](reverse-end-transfer.md) | 3 | 3 | 28 | −26 | 11 |
+| [`101000111111101101010100000000000101111110011010`](monotone-runs.md) | 6 | 5 | 40 | 22 | 8 |
+| [`11111000110000010000100010000111111101111111000010`](intermediate-distances.md) | 1 | 1 | 34 | −33 | 11 |
+
+The earlier rule leaves no sites at all in the rows of sizes 16, 18, 30, 36 and 50. Small numerical decreases here certify strict inequality only. These examples neither improve a record upper bound nor establish that the linear tests succeed for every partition.
+
+### A limitation of the coefficient test
+
+The test can also fail. On `111110010000` take $`f=a`$. The contacts are 4 through 8 and $`S=\{5,6,7\}`$. Even allowing the whole set of sites 8 through 17 and ignoring the mixed equations, the coefficient $`z_2`$ of degree four cannot belong to $`E+Y`$.
+
+Indeed let $`w`$ repeat each entry of $`(0,1,0,1,0,2,-1,1,1,0,1,0)`$ twice. Direct substitution gives zero against all 23 fine columns. On the allowed sites alone the two slope rows give
+```math
+ 2 w\cdot y=\sum_i y_i-4B^{a^{(2)}}_y(10)+3B^{a^{(2)}}_y(12).
+```
+Thus $`w`$ kills all permitted corrections. But expanding (10)–(11) gives $`w\cdot z_2=7(R-2)=322`$. This obstruction concerns preserving these coefficients. The ordinary exchange of distance four in native units with weight one half already lowers the peak from four to three on this word.
