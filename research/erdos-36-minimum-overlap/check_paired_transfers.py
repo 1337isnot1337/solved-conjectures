@@ -18,11 +18,12 @@ from check_two_long_exchanges import fine_peaks, quad
 
 EXIT = "10101111100010111101001000001001"
 RISE = "11000110000011111011111000000011"
+REVERSED = "10110000111001"
 UP = "10101101100000111001"
 LATE = "1010010111111110000000101001"
 
 
-def test(a, K, early=False):
+def test(a, K, early=False, late=0):
     h = a.index(0)
     if not h or h != a[::-1].index(0):
         return False
@@ -37,6 +38,12 @@ def test(a, K, early=False):
         elif rise:
             return False
         if locally_flat(a, k, h, K):
+            if late:
+                if late * (z[j] - z[j + h]) > 0 or (
+                    x[-j] < x[-1 - j] and z[j] == z[j + h]
+                ):
+                    return False
+                continue
             if z[j] > z[j + h] or z[j - 1] > z[j - 1 + h]:
                 return False
             if x[-j] < x[-1 - j] and z[j - 1] == z[j - 1 + h]:
@@ -44,12 +51,14 @@ def test(a, K, early=False):
     return True
 
 
-def path(a, limit, early=False):
+def path(a, limit, early=False, late=0):
     N = len(a)
     h = a.index(0)
     diff = [x - y for x, y in zip(a, a[::-1], strict=True)]
     d = next((i for i, x in enumerate(diff) if x), N // 2)
     coeffs = {4 if early else 6 * h - 2: Counter([N - h - 1])}
+    if late:
+        coeffs = {6 * h + 2: Counter({N - h - 1: late})} if h <= limit else {}
     for s in range(1, limit + 1):
         row = Counter([s, N - s])
         if s > d:
@@ -71,11 +80,11 @@ def path(a, limit, early=False):
     return moves, coeffs, d
 
 
-def check(a, K, stats, example=False, early=False):
+def check(a, K, stats, example=False, early=False, late=0):
     b = quad(a)
     F = fine_peaks(K)
     limit = min(len(b) // 2, 2 + max(radius(k, F) for k in F))
-    moves, coeffs, d = path(b, limit, early)
+    moves, coeffs, d = path(b, limit, early, late)
     changes = {}
     for k in F:
         u = slope(b, k, moves[4 if early else 7])
@@ -83,7 +92,17 @@ def check(a, K, stats, example=False, early=False):
         require(row[1] < 0, ("leading", a, k, row))
         changes[k] = row
     stats["fine contacts"] += len(F)
-    stats["transfer products"] += sum(i % 6 == 5 for i, v in changes.values())
+    stats["transfer products"] += sum(
+        i % 6 == (3 if late else 5) for i, v in changes.values()
+    )
+    if a == list(map(int, REVERSED)) and example:
+        require(
+            late == -1
+            and changes[12] == (26, -1)
+            and not test(a, K)
+            and not test(a, K, True),
+            "reverse transfer",
+        )
     if not example:
         return
     _, m, J = data(b)
@@ -125,7 +144,12 @@ def check(a, K, stats, example=False, early=False):
     if a == list(map(int, RISE)):
         require(marked(a, K, 1) == {1} and changes[36] == (53, -1), "rise")
     if a == list(map(int, LATE)):
-        require(d == 8 and changes[40] == (71, -1), "corrected product")
+        require(
+            d == 8
+            and changes[40] == (75 if late else 71, -1)
+            and changes[39] == (73, -1),
+            "transfer product and corrected slope",
+        )
     if early:
         require(
             slope(a, 3, exchange(a, 1)) == 1
@@ -139,11 +163,17 @@ def check(a, K, stats, example=False, early=False):
 def main():
     stats = Counter()
     early_stats = Counter()
-    for word in (EXIT, RISE, LATE, UP):
+    late_stats = Counter()
+    for word in (EXIT, RISE, LATE, UP, REVERSED):
         a = list(map(int, word))
         _, _, K = data(a)
-        require(test(a, K, word == UP), "example")
-        check(a, K, Counter(), True, word == UP)
+        sign = -1 if word == REVERSED else 0
+        require(test(a, K, word == UP, sign), "example")
+        check(a, K, Counter(), True, word == UP, sign)
+        if word in (EXIT, LATE):
+            other = -1 if word == EXIT else 1
+            require(test(a, K, late=other), "third test")
+            check(a, K, Counter(), True, late=other)
     for n in range(2, 10):
         for xs in combinations(range(1, 2 * n - 1), n - 2):
             a = [0] * (2 * n)
@@ -153,6 +183,16 @@ def main():
                 continue
             stats["equal"] += 1
             c, m, K = data(a)
+            passed = test(a, K) or test(a, K, True)
+            viable = [s for s in (1, -1) if test(a, K, late=s)]
+            if viable:
+                late_stats["words"] += 1
+                if not passed:
+                    late_stats["extra"] += 1
+                    late_stats["covered extra"] += int(endpoints(a, K))
+                for sign in viable:
+                    late_stats["paths"] += 1
+                    check(a, K, late_stats, late=sign)
             if test(a, K, True):
                 stats["early"] += 1
                 if not test(a, K):
@@ -169,7 +209,7 @@ def main():
             stats["outside monotone runs"] += int(not qualifies(a, c, m))
             stats["marked"] += int(any(locally_flat(a, k, a.index(0), K) for k in K))
             check(a, K, stats)
-    print(dict(stats), dict(early_stats))
+    print(dict(stats), dict(early_stats), dict(late_stats))
 
 
 if __name__ == "__main__":

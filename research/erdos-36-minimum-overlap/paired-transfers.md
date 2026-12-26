@@ -1,10 +1,10 @@
 # Paired transfers at equal red ends in Erdős #36
 
-**Partial theorem. Independent mathematical review pending.** Consider a balanced binary word with the same color at the two ends and equal lengths of the two solid end runs. We give two color tests under which ordinary distance exchanges strictly lower the full real peak. The tests use no rank condition, no affine assumption on the opposite counts and no restriction on the coverage of cells by maximizing pairs.
+**Partial theorem. Independent mathematical review pending.** Consider a balanced binary word with the same color at the two ends and equal lengths of the two solid end runs. We give three color tests under which ordinary distance exchanges strictly lower the full real peak. The tests use no rank condition, no affine assumption on the opposite counts and no restriction on the coverage of cells by maximizing pairs.
 
 The difficulty is that a correction at the first unequal reflected pair can leave a tie even when one of the neighboring counts has dropped. We show that a product one step later removes that tie. We also give a version which allows positive first variation at distance one. The tests do not settle unrestricted exchange descent, finite attainment or the exact constant.
 
-## The tests on the original cells
+## The first two tests on the original cells
 
 Call the end color red. Number the $`L=2n`$ cells from zero through $`e=L-1`$. Write $`a,b`$ for the indicators of red and blue, each of mass $`n`$. Extend both by zero. Set
 ```math
@@ -192,17 +192,36 @@ At depth $`d`$ only the right entry of $`J`$ contributes, with $`\Delta_1 R(j+d)
 
 Consequently (9) never survives the extra stage. No contact is in $`Z_n`$ since zero and $`L`$ are inactive, so the induction proves strict descent at every contact.
 
+## A third test allowing the reverse transfer
+
+Suppose the unit slope is nonpositive at every contact. In place of (1) and the two choices above, suppose there is a **single sign** $`\eta\in\{1,-1\}`$ such that at every original mark on either side
+```math
+ \eta F(i)\le0,\qquad
+ R_{i-1}\lt R_i\quad\Longrightarrow\quad \eta F(i)\lt0 .
+ \tag{11}
+```
+The same conclusion holds. Here only the signal at the mark itself is tested. In particular when all the marked signals have one strict sign the directions of the reflected changes are unrestricted.
+
+Keep the same quarter cells and $`Y_s`$ in (2), but use $`\eta t^{6h+2}T`$ in place of $`t^{6c-2}T`$. The four cells of $`T`$ all move inward under $`U_h`$ at degree $`6h+1`$ or earlier, so either sign is feasible. Condition (11) persists at fine marks. A fine mark at $`4u+r`$ implies an original mark at $`u`$, and a rise ending there requires $`r=0`$.
+
+The proof of (3) now uses $`c=h`$ and checks the transfer **after** the slope and ordinary products. Through stage $`h`$ the sums involving $`R`$ in (5) and (7) are empty. At stage $`h`$ the transfer slope joins the ordinary products at degree $`6h+2`$. Those products vanish after slope survival and $`j\in Z_h`$ gives $`j>h`$, so the new coefficient is $`\eta F(j)`$. The square at $`12h+4`$ cannot hurt for the same reason as before.
+
+For $`s>h`$ set $`p=s-h`$. Before the stage, $`F`$ already vanishes at $`|i-j|\le p-1`$. Every adjacent pair of $`I_s`$ has its **second** index in this smaller interval and in $`Z_h`$ by $`j\in Z_{s-1}`$. Thus (11) makes $`R`$ nonincreasing on $`I_s`$ before the slope. This is enough for (5) through (8). In (6) and (8) the shifts by $`h`$ need $`F`$ only through offset $`d-h\le p-1`$ when used. In the correction terms of the products the largest required absolute offset is $`s-1-h=p-1`$. In (8) the unit hypothesis directly forbids an interior rise of $`P`$.
+
+After ordinary survival with $`j\in Z_s`$ both $`j\pm p`$ are fine marks. At degree $`6s+3`$ use (4) multiplied by $`\eta`$, which extends the zero interval as required. In case (9) the left probe is still a mark, and the right probe has $`F(j+d+1-h)=F(j+d-h)=0`$ by repetition. Both probes satisfy the board bounds for (4). At stage $`S`$ the previous zero interval suffices for the slope and (10) without another probe, since the largest offset needed to shift by $`h`$ is $`d+1-h`$. This proves (11).
+
 ## Exact checks and scope
 
 Run `python3 -I -O -B check_paired_transfers.py` here. The [checker](check_paired_transfers.py) expands the changes by direct integer correlation and checks the first movement at every changed cell. For leading coefficients it suffices to keep stages through two beyond the largest contact radius, capped at $`n`$, since (9) lasts at most one extra stage.
 
-Among 5,949 balanced words through 18 cells with equal red end lengths, the delayed test covers 5,717 words and 26,052 fine contacts. Of these words 1,166 have adjacent maxima and every cell covered, and 282 fail the [older monotone run hypotheses](monotone-runs.md). The early test covers 4,952 words and 20,018 fine contacts. Six words pass only the early test, four with every cell covered.
+Among 5,949 balanced words through 18 cells with equal red end lengths, the delayed test covers 5,717 words and 26,052 fine contacts. Of these words 1,166 have adjacent maxima and every cell covered, and 282 fail the [older monotone run hypotheses](monotone-runs.md). The early test covers 4,952 words and 20,018 fine contacts. Six additional words pass the early test, four with every cell covered. Test (11) covers 5,753 words and adds a further 44 words, including 32 with complete coverage. We check both signs whenever available, giving 11,402 paths and 51,450 fine contacts for (11). Together the three tests cover 5,767 of the 5,949 words. Failure of these tests makes no assertion about other moves.
 
 For each example below all cells are endpoints of maximizing pairs. The checker takes $`t=1/16`$, omits directions above the largest leading degree and verifies the actual nonnegative weights, mass, box and full peak using integer arithmetic.
 
 * `10101111100010111101001000001001` has peak eight and a positive run from four to nine. With $`d=8`$ in fine units, at fine knot 28 both slopes at stages nine and ten vanish. The first decrease is $`-t^{62}`$ from (10).
 * `11000110000011111011111000000011` has a rise of $`R`$ at a positive mark. At fine knot 36 a transfer product gives $`-t^{53}`$.
-* `1010010111111110000000101001` has ties on both signs. At fine knot 40 the first decrease is $`-t^{71}`$ from the transfer paired with the cyclic column at distance eight. At another contact the slope at distance twelve uses the prefix correction.
+* `1010010111111110000000101001` has ties on both signs. At fine knot 40 the first decrease is $`-t^{71}`$ from the transfer paired with the cyclic column at distance eight. At knot 39 the slope at distance twelve uses the prefix correction. With (11) and positive sign the first decrease at 40 is instead $`-t^{75}`$.
 * On `10101101100000111001` the original unit slope is one at three. The early transfer gives $`-t^4`$ at fine knot twelve and a product gives $`-t^{17}`$ at ten. The [reflected construction](reflected-turns.md) already covers this example with a span check.
+* On `10110000111001` the first two tests fail. With $`\eta=-1`$ in (11) the reverse transfer gives $`-t^{26}`$ at fine knot twelve. The checker also verifies (10) on the first example with the reverse transfer.
 
 **Comparison.** The [campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1278) check covered both permanent branches, open reviews, the primary formulations above, [Ercan's variations](https://hexagonmath.org/pdf/2612.07534v1#page=11), [Fang's subdivisions](https://hexagonmath.org/pdf/2612.00872v1) and the [formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/). The cyclic columns and prefix correction come from [monotone runs](monotone-runs.md), the marks from [reflected turns](reflected-turns.md) and the cyclic product calculation from [unequal ends](two-long-exchanges.md). The paired transfer, the resulting propagation of $`F=0`$ and the extra step (10) give an ordinary exchange construction without a span test. We found no matching theorem in that bounded comparison. These are author checks. Arbitrary changes of the paired colors on contact runs remain outside the argument.
