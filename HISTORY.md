@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the triangle degree triples theorem
+
+A new Lean module proves the [strict thresholds, sharp integer bounds and feasibility classification](results/erdos-triangle-degree-triples/FORMALIZATION.md).
+
 ## 26 December 2026 — The longest wait for a new site in a transient random walk
 
 The proof balances the cost of covering a region against that of keeping the future walk inside it. It credits earlier routes to the logarithmic exponent and to the sharp lower bound. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/REVIEW.md).
