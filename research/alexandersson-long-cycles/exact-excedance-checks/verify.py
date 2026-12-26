@@ -11,7 +11,6 @@ import sys
 from time import monotonic, process_time
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent / 'set-partition-polynomials'))
 from research import bezout, exact_fallback, positive_definite
 
 
