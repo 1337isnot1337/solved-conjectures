@@ -38,7 +38,8 @@ def check(n, m, a, b):
         counts = [len(p) - 2 * m - 1 for p in parts[:3]]
         counts.append(users - sum(counts))
     else:
-        counts = [(users + 3 - i) // 4 for i in range(4)]
+        # Divide the active words evenly, then place the two numerical users.
+        counts = [(users - 2 + 3 - i) // 4 + int(i in (0, 2)) for i in range(4)]
     g = Graph(n, 4)
     expected = set(range(4))
     deleted = set()
@@ -105,3 +106,10 @@ if __name__ == "__main__":
     ]
     print("Two-pair graphs", len(examples), "maximum order", max(row[0] for row in examples),
           "nonedges", sum(check(*row) for row in examples))
+    cap = 4 * 3**3 + 2
+    for n in [161, 162, 163]:
+        h, _ = budget_split(n, 3, exact_budget(n, 7, 8))
+        assert h == cap + n - 162
+        if h <= cap:
+            check(n, 3, 7, 8)
+    print("Two-pair capacity", cap, "orders 161-163, graphs at 161 and 162")

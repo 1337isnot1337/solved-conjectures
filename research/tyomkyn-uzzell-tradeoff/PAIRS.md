@@ -17,7 +17,7 @@ Write $`S=n-T_4(n,c)`$ as in [MULTI.md](MULTI.md). Thus $`S`$ is the maximum num
                        S=4+8m+H+3\mathbf 1_{\{\alpha=1\}} .
 ```
 
-This is a written partial result on [Tyomkyn and Uzzell's Question 5.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22). The main structural inputs are Cinna Davis's [rigidity lemma](WINDOW.md#1-rigidity-of-the-main-choices) and [core estimates](CORE.md), followed by the [representative argument](DOUBLE.md#2-net-savings-and-distinct-representatives), [first recipients](STAR.md#2-a-first-recipient-for-every-pivot) and [rank-four count](RANKFOUR.md).
+The [capacity extension](RANKFOUR.md#interior-coefficients-above-powers) also covers some orders just above a power when $`\alpha\lt1`$. This is a written partial result on [Tyomkyn and Uzzell's Question 5.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22). The main structural inputs are Cinna Davis's [rigidity lemma](WINDOW.md#1-rigidity-of-the-main-choices) and [core estimates](CORE.md), followed by the [representative argument](DOUBLE.md#2-net-savings-and-distinct-representatives), [first recipients](STAR.md#2-a-first-recipient-for-every-pivot) and [rank-four count](RANKFOUR.md).
 
 ## 1. Construction
 
@@ -27,7 +27,7 @@ Reserve four pivots, one for each of four balanced parts on the other $`n-4`$ ve
 * Assign each user to just one pair. For each pair, in each of its active parts take distinct words on the other three labels. Include all $`2^m`$ words on the two numerical labels and the constant word on the other active label with all its one-position changes. Add one user in the first numerical part with constant word on the last numerical label. A letter deletes the cross edge to the indicated mark of that row in the assigned array. All other cross edges are present.
 * Both pivots of the pair see every mark of that array and all users of the pair with wholly numerical words. The other users of this pair see just their own pivot. There are no other edges.
 
-Use exactly $`H`$ users. As in (3) of [MULTI.md](MULTI.md), $`H=\alpha n-\Theta(n/L)`$. If $`\alpha\lt1`$, divide the total as evenly as possible across the four parts. If $`\alpha=1`$, fill three parts except for marks and **one** unmarked nonuser per part, and use the remaining users in the fourth. Each filled part takes at most $`n/4\le3^m`$ users. The fourth takes $`n/4-\Theta(n/L)`$. For either allocation, subtract any numerical user of the other pair in a part before assigning the active words there. The active counts fit the $`3^m`$ words and contain all the required words since $`2^m=o(n/L)`$. Outside the three indicated singleton cases, each part has many unmarked nonusers.
+Use exactly $`H`$ users. As in (3) of [MULTI.md](MULTI.md), $`H=\alpha n-\Theta(n/L)`$. If $`\alpha\lt1`$, divide the $`H-2`$ active words as evenly as possible across the four parts, then place the two numerical users of the opposite pairs. If $`\alpha=1`$, fill three parts except for marks and **one** unmarked nonuser per part, and use the remaining users in the fourth. Each filled part takes at most $`n/4\le3^m`$ users. The fourth takes $`n/4-\Theta(n/L)`$. In this endpoint allocation, subtract any numerical user of the other pair in a part before assigning the active words there. The active counts fit the $`3^m`$ words and contain all the required words since $`2^m=o(n/L)`$. Outside the three indicated singleton cases, each part has many unmarked nonusers.
 
 The edge count is
 

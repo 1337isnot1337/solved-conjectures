@@ -17,7 +17,7 @@ Let $`S=n-T_4(n,c)`$ be the maximum number of vertices with no twin in a maximal
                        S=3+5m+H+2\mathbf 1_{\{\alpha=3/4\}} .
 ```
 
-We use [the many-part estimates](MULTI.md), [the first recipients](STAR.md) and [the rank-four argument](RANKFOUR.md), in particular Cinna Davis's [rigidity lemma](WINDOW.md#1-rigidity-of-the-main-choices) and [core estimates](CORE.md). This is a written result on intervals of orders in [Tyomkyn and Uzzell's Question 5.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22).
+The [capacity extension](RANKFOUR.md#interior-coefficients-above-powers) also covers some orders just above a power when $`\alpha\lt3/4`$. We use [the many-part estimates](MULTI.md), [the first recipients](STAR.md) and [the rank-four argument](RANKFOUR.md), in particular Cinna Davis's [rigidity lemma](WINDOW.md#1-rigidity-of-the-main-choices) and [core estimates](CORE.md). This is a written result on intervals of orders in [Tyomkyn and Uzzell's Question 5.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22).
 
 ## 1. Construction
 
@@ -37,7 +37,7 @@ In each active part $`i`$ choose unmarked users and assign distinct words of len
 * In part 1 also take $`m`$ special users with all three pivots. The user indexed by $`s`$ omits both $`b_s,c_s`$ and omits $`d_t`$ at all other positions.
 * Include all constant words and their one-position changes in each active part. There are no further pivot edges.
 
-Take $`H`$ users in total. By (3) of [MULTI.md](MULTI.md), $`H=\alpha n-\Theta(n/L)`$. If $`\alpha\lt3/4`$ split these users as evenly as possible. At equality fill two active parts except for the marks and one unmarked nonuser each, and assign the remaining users to the third active part. Each filled part needs at most $`n/4\le3^m`$ users and the third takes $`n/4-\Theta(n/L)`$. Thus in either case all words fit and the $`O(2^m+m)`$ prescriptions occupy a vanishing fraction. Outside the indicated singletons each part has many unmarked nonusers.
+Take $`H`$ users in total. By (3) of [MULTI.md](MULTI.md), $`H=\alpha n-\Theta(n/L)`$. If $`\alpha\lt3/4`$ split the $`H-m`$ users with single omissions as evenly as possible, then place the special users in part 1. At equality fill two active parts except for the marks and one unmarked nonuser each, and assign the remaining users to the third active part. Each filled part needs at most $`n/4\le3^m`$ users and the third takes $`n/4-\Theta(n/L)`$. Thus in either case all words fit and the $`O(2^m+m)`$ prescriptions occupy a vanishing fraction. Outside the indicated singletons each part has many unmarked nonusers.
 
 The marks contribute $`15m-2m-4m(m-1)`$ in pivot edges less cross deletions. Relative to cost $`m-1`$ per user the binary words save $`3\cdot2^m`$ counted with their assigned contacts, and completing all three constant-$`d`$ users adds one contact in part 2 and two in part 3. Each special user saves one edge. Thus the edge count is
 

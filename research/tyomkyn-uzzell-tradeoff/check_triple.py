@@ -26,7 +26,8 @@ def check(n, m, a, b):
         counts = [len(parts[0]) - 2 * m - 1, len(parts[1]) - m - 1]
         counts.append(h - sum(counts))
     else:
-        counts = [(h + 2 - i) // 3 for i in range(3)]
+        # Divide the single-letter words evenly, then place the m special users.
+        counts = [(h - m + 2 - i) // 3 + (m if i == 0 else 0) for i in range(3)]
     g = Graph(n, 4)
     expected = set(range(3))
     deleted = set()
@@ -137,3 +138,10 @@ if __name__ == "__main__":
     print("Three-part graphs", len(examples), "maximum order", max(row[0] for row in examples),
           "nonedges", sum(check(*row) for row in examples))
     print("Contact profiles", profiles())
+    cap = 3 * 3**3 + 3
+    for n in [192, 193, 194]:
+        h, _ = split(n, 3, exact_budget(n, 3, 5))
+        assert h == cap + n - 193
+        if h <= cap:
+            check(n, 3, 3, 5)
+    print("Three-part capacity", cap, "orders 192-194, graphs at 192 and 193")

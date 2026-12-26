@@ -72,3 +72,30 @@ Thus all $`h+4\beta m+k`$ users, marks and pivots are single in a maximal graph 
 ## Checks
 
 Run `python3 -I -B check_rank4.py` from this directory. The [checker](check_rank4.py) reuses [the profile generator](check_multi.py) and [the graph checker](check_examples.py). It tested ten graphs with three or four active parts through order 368, including full and restricted word sets. It checked the edge counts, clique avoidance, the exact single sets before and after greedy saturation, all 4,326 prescribed omissions and maximality. For two components with $`m=2`$ it also tested the disjoint counting in (1) over all 2,401 partial identifications of like labels in the two arrays. These are finite checks of ingredients of the written proof.
+
+## Interior coefficients above powers
+
+The [three-part](TRIPLE.md) and [four-part](PAIRS.md) integer counts both extend slightly above a power. Use the corresponding $`H`$ for $`k=3,4`$. For $`(k-1)/4\lt\alpha\lt k/4`$, each formula holds for sufficiently large $`n`$ under the weaker tests
+
+```math
+ \left|\log_3(\alpha n/k)-m\right|\le\xi,\qquad
+ H\le k\,3^m+\begin{cases}m&k=3,\\2&k=4.\end{cases}
+```
+
+Choose $`\xi`$ as before with $`\alpha\xi\lt C/2`$ and $`3^\xi\alpha\lt k/4`$, for $`C=3k/4-\alpha+\alpha\log_3(\alpha/k)>0`$. As in (3) of [MULTI.md](MULTI.md),
+
+```math
+        L(\alpha-H/n)=C+\alpha(m-\log_3(\alpha n/k))+O_\alpha(1/L).
+```
+
+Thus $`H=\alpha n-\Theta(n/L)`$ and the tests include, for example, $`n=\lfloor k\,3^m/\alpha\rfloor+1`$ for large $`m`$.
+
+For three parts reserve the $`m`$ users with a double omission. For four reserve the two users from the numerical parts of the opposite pairs. Distribute the remaining users as evenly as possible over active parts. Each part then needs at most $`3^m`$ words with one omission per row, including those with extra contacts. Even after adding the reserved users, the strict bound $`\alpha\lt k/4`$ leaves a positive proportion of unused space. The respective constructions therefore give
+
+```math
+                   S\ge\frac{B+k\,2^m}{m-1}+\lfloor k/2\rfloor m-O_\alpha(1).
+```
+
+This suffices for all the earlier upper bounds. Indeed it gives $`L(\alpha-S/n)\le C+\alpha\xi+O_\alpha(1/L)`$ for rigidity, then $`\Pi\ge k\,2^m-O(m^2)`$ by (4) of [MULTI.md](MULTI.md). Thus [the first-recipient argument](STAR.md#2-a-first-recipient-for-every-pivot) applies. The displayed lower bound also gives the full comparison needed to force two reciprocal pairs with bounded overlap when $`k=4`$. The remaining integer upper bounds use only these structural facts, the lower count and the size estimates above.
+
+For $`m=3`$ the [three-part checker](check_triple.py) at $`\alpha=3/5`$ gives $`H=83,84,85`$ for $`n=192,193,194`$. The [four-part checker](check_pairs.py) at $`\alpha=7/8`$ gives $`H=109,110,111`$ for $`n=161,162,163`$. The middle order meets the capacity with equality in each case. Both scripts test the graphs at the first two orders, and just the arithmetic at the third. These examples do not assume a numerical value of $`\xi`$.
