@@ -75,6 +75,28 @@ Suppose an obstructing relation exceeds the upper bound. At threshold $`Q_1`$ th
 
 Starting with this set, apply (1) successively with $`m=m_j`$, $`g=g_j`$, $`A=d_{i_j}`$ and $`B=Q_{j+1}`$. The tuple remains uniform on the original relation. At each step recompute $`O`$ and $`w`$ for the current $`U`$. This gives nested sets of sizes $`m_j`$ safe at $`Q_j`$. Use them as the suffixes after the first $`i_j`$ positions in a single order. Every later coordinate has conditional entropy given that prefix greater than $`\log Q_j`$, so every test from $`i_j`$ fails. This contradicts obstruction.
 
+## Explicit factor and exact relation maximum
+
+The [polynomial construction](small.md#proof-of-every-lower-bound) gives a simple finite bound here. At any splitting level $`i`$ let $`Q=\prod_{\ell=i}^{r-1}d_\ell\le n`$. Then
+```math
+n^i Q^{r-i}\le (2r)^i M.
+```
+In fact if $`n=qQ`$ for a prime power $`q\ge r`$, we have $`n^i Q^{r-i}\le M`$.
+
+To see this, use an alphabet of pairs with first entry in a field of order $`q\ge r`$ and second entry in $`[Q]`$, provided $`qQ\le n`$. Fix $`r`$ different field elements, one per coordinate. Take the first entries to be evaluations of a single polynomial of degree below $`i`$, and choose the second entries independently. In any ordering, the first $`i`$ coordinates determine the polynomial by interpolation. At most $`Q`$ values remain in the last coordinate, so the test from $`i`$ to $`r`$ succeeds. The relation has exactly $`q^i Q^r`$ tuples.
+
+If $`n>2rQ`$, Bertrand's postulate gives a prime $`q`$ strictly above $`\lfloor n/(2Q)\rfloor`$ and at most twice that integer. Thus $`r\le q`$ and $`qQ\le n\le 2qQ`$, so the factor $`2^i`$ suffices in this case. For $`n\le 2rQ`$ just use all $`Q^r`$ tuples on $`Q`$ symbols. The same last-coordinate test applies.
+
+Under the two conditions of the theorem on $`m_1`$ and the degrees, this yields
+```math
+\frac{n^{i_1}Q_1^{m_1}}{(2r)^{i_1}}\le M\le n^{i_1}Q_1^{m_1}.
+```
+When $`n=qQ_1`$ with $`q\ge r`$ a prime power, the upper endpoint is **the exact maximum**. For example take $`r=7`$, $`d_3=7`$, $`d_4=2`$, all other degrees one, and $`n=98`$. Then $`m_1=i_1+1=4`$ and $`d_3=n/Q_1=7`$. The maximum is
+```math
+M=98^3\cdot14^4=36\,156\,831\,872.
+```
+The equality is for the finite relation problem. The [hypergraph reduction](reduction.md) transfers the order up to constants depending on the uniformity.
+
 ## Strict improvement for every number of splits and every common gap
 
 Fix $`k\ge2`$ and $`g\ge1`$. Choose $`m>((k-1)g+1)(g+1)`$, $`r=2m-1`$ and $`i_j=m-1+(j-1)g`$. For large integers $`x`$ set
@@ -85,6 +107,27 @@ Fix $`k\ge2`$ and $`g\ge1`$. Choose $`m>((k-1)g+1)(g+1)`$, $`r=2m-1`$ and $`i_j=
 Then $`n/Q_j=x^{(g+1)^{j-1}}`$. The theorem applies with equality in each degree condition. After division by $`n^r`$ the answer has order $`x^{-m}`$.
 
 The [large-product bound](large.md) includes $`x^{-4}`$ after normalization since the largest proper product is $`Q_1/x`$. The [recursive upper bound](chains.md) is also strictly larger here. Any first pivot after $`i_1`$ incurs at least $`x^{-m_j}`$ for some $`m_j\lt m`$. If the first pivot is $`i_1`$, the right child has product $`Q_2`$, and any pivot there uses at most $`(k-1)g+1`$ factors. Its normalized term is at least $`x^{-((k-1)g+1)(g+1)}`$.
+
+## Lean verification
+
+The formal statements use a strictly increasing list of all active indices. For a level $`i`$ let $`Q_i^*=\prod_{\ell=i}^{r-1}d_\ell`$. For consecutive active indices $`i,j`$ let $`g=j-i`$. In the last alternative for the upper bound [`Stars.obstruction_bound`](SuffixObstruction.lean) clears the fractional exponent and proves the integer comparison
+```math
+|R|^g d_i^{r-i-1}\le (n^{r-1} Q_i^*)^g.
+```
+The hypotheses of [`Stars.relation_bounds` and `Stars.relation_exact`](SuffixBounds.lean) likewise use $`n^g\le d_i(Q_i^*)^g`$. The exact statement takes a finite field of the required size as input. The formal results allow one split as well.
+
+* [Finite entropy](SuffixFibers.lean), [submodularity](SuffixSubmodular.lean) and [conditional support](SuffixSupport.lean) establish the needed facts about a uniform relation. The proof uses log cardinality minus the average log size of an agreement class.
+* [The loss estimate](SuffixLoss.lean), [selection and one step](SuffixEntropy.lean), [nested sets](SuffixChain.lean) and [conversion to support](SuffixBridge.lean) give one coordinate order meeting all the suffix tests. The proof of Frankl–Katona follows the degree induction of Bradač, Bucić and Sudakov cited above, finishing by counting incidences weighted by reciprocal degrees.
+* [Power comparisons](SuffixPowers.lean) and [the degree criterion](SuffixGrowth.lean) give the upper bound in natural numbers. The [lower construction](SuffixLower.lean) uses [polynomial evaluations](SuffixCode.lean) and [prime selection](SuffixScale.lean).
+
+Run the [verification script](verify_suffix.sh) from the repository root after building the pinned Lean dependencies.
+
+```sh
+cd lean
+lake env bash ../research/generalized-stars/verify_suffix.sh
+```
+
+The script compiles fourteen modules, checks six explicit statements including the numerical example, audits all 46 public theorems and replays all fourteen modules with `leanchecker`. It covers the relation results here. The reduction to hypergraphs, the comparison with other estimates and the strict improvement family are written arguments.
 
 ## Checks and scope
 
