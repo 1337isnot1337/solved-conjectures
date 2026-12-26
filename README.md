@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 359 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 47 none
+**Lean proofs of the 359 ranked results:** ✅ 248 verified · 🟡🟢 65 partial · ⬜ 46 none
 
 ## Results
 
@@ -61,7 +61,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **66.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **221.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
 | **67.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ✅ | **222.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **68.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **223.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
-| **69.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | ⬜ | **224.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
+| **69.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | 🟡 | **224.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
 | **70.** [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | ⬜ | **225.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **71.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **226.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ⬜ |
 | **72.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **227.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |

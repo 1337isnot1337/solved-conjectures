@@ -388,7 +388,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | Every list of $`n\ge1`$ points in the closed unit disk occurs as the critical points of a polynomial of degree $`n+1`$ with all roots of modulus at most $`\sqrt3`$. The antipodal pair forces this sharp uniform radius. | Not formalized | [Root radius and degree estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/REVIEW.md) |
+| [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | Every list of $`n\ge1`$ points in the closed unit disk occurs as the critical points of a polynomial of degree $`n+1`$ with all roots of modulus at most $`\sqrt3`$. The antipodal pair forces this sharp uniform radius. | 🟡 Partial | [Root radius and degree estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/REVIEW.md) · [Lean scope](results/erdos-prescribed-critical-points/FORMALIZATION.md) |
 
 ## Maximal power sums on the unit circle
 
