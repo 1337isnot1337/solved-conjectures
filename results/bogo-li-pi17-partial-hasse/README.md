@@ -16,6 +16,12 @@ If you use this proof, please cite Cinna Davis’s project and this result recor
 
 [Coefficient reciprocity in the genus-two family of Bogo and Li](../../integrations/prove2me/missions/bogo-li-pi17-partial-hasse/goal.lean) · [Lean proof](../../integrations/mission-proofs/cartier_reciprocity.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6 and Claude Opus 5.5. This is the scaling symmetry of the coefficients of $`f^{(p-1)/2}`$. It is elementary, and the hypotheses on $`p`$ and $`u`$ are not used. Marcus Buffett’s [earlier Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/96322) of 30 November 2026 gives the same symmetry for the normalized Cartier–Manin entries. Hasse invariants and the conjecture itself are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
 
+## Open Math Agents proof
+
+For primes other than 2 and 17, Marcus Buffett proved reflection symmetry at the specified degree of the two normalized coefficient polynomials. The interpretation as reduced partial Hasse polynomials needs a separate argument.
+
+[Submission](https://github.com/lefttosolve2/open-math-agents/pull/96322) · [Statement](../../integrations/mission-proofs/open-math-agents/OMAStatements/S_arxiv_2601_16944.lean) · [Lean proof](../../integrations/mission-proofs/open-math-agents/OMAProofs/P_arxiv_2601_16944.lean) · [Sources and checks](../../integrations/mission-proofs/OTHER-SOURCES.md#open-math-agents)
+
 ## Prove2Me submissions
 
 - [Coefficient reciprocity in the genus-two family of Bogo and Li](../../integrations/prove2me/missions/bogo-li-pi17-partial-hasse/goal.lean) · [@vincentmele](https://prove2.me/submissions/ef577b8f-620d-4504-b5ed-cc2b1554b349) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/bogo-li-pi17-partial-hasse.lean)

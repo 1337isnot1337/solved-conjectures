@@ -21,3 +21,7 @@ The construction refines a lattice in six cosets, preserving integer decompositi
   Across full-dimensional lattice polytopes with the integer decomposition property and positive second interior count, the product of the first and third interior counts divided by the square of the second is unbounded as the dimension varies. @vincentmele ported the Lean construction of OpenAI Codex and Cinna Davis based on Ferroni’s Cayley boxes, extended the coordinate change to every parameter and proved the growth estimate in Lean. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/FerroniHigashitani.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of a mission statement
+
+[The failure ratio is arbitrarily large](../../integrations/prove2me/missions/ferroni-higashitani-early-interior-ehrhart/unbounded-ratio.lean) · [Lean proof](../../integrations/mission-proofs/unbounded_ratio.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. For every $`R>0`$ there is a full-dimensional lattice polytope with the integer decomposition property whose interior counts $`I_k`$ at dilations one, two and three satisfy $`I_2>0`$ and $`I_1I_3/I_2^2>R`$. The dimension is not fixed, so the 170-dimensional mission goal is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

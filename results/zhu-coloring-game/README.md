@@ -19,3 +19,9 @@ This gives negative answers to [Xuding Zhu's two questions on pp. 255–256](htt
 **Lean status:** full. [`ZhuColoringGame.lean`](../../lean/Conjectures/ZhuColoringGame.lean) proves the theorem for every $`6\le k\lt L`$, including both players’ strategies, using only the standard axioms. See the [formalization scope](FORMALIZATION.md). The written argument has optional finite cross-checks and has received no independent mathematical review. See [the source record](audit.md) for the earlier contributors and list constructions.
 
 If you use this result, please credit its authors and cite [Cinna Davis's project](https://itsdavis.com/) and [the proof record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zhu-coloring-game/reversal.md). When author context helps, see Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+
+## Open Math Agents proof
+
+Alex Sieke adapted the [original construction and strategies](https://github.com/1337isnot1337/solved-conjectures/tree/d1f6b6026bf600cc730547dfcf244f7b195c28ce/lean/Conjectures/ZhuColoringGame) and matched them to the statement’s game predicate. The reversal from six to seven colors refutes one-step monotonicity. The shared theorem treats every larger pair starting at six or above.
+
+[Submission](https://github.com/lefttosolve2/open-math-agents/pull/324744) · [Statement](../../integrations/mission-proofs/open-math-agents/OMAStatements/S_wp_vertex_coloring_game.lean) · [Lean proof](../../integrations/mission-proofs/open-math-agents/OMAProofs/P_wp_vertex_coloring_game.lean) · [Sources and checks](../../integrations/mission-proofs/OTHER-SOURCES.md#open-math-agents)

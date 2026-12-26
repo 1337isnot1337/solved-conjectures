@@ -4,6 +4,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 
 - [First 130 goals](GOALS.md) and [64 more goals](GOALS-20261226.md)
 - [Supporting statements](SIDE-PROOFS.md) and [imported lemmas](SUPPORT.md)
+- [Other Lean sources and independent checks](OTHER-SOURCES.md)
 - [Proofs checked directly against the mission definitions](#proofs-checked-against-the-mission-definitions)
 
 Follow the statement link to see exactly what a proof covers. A mission can ask for a lemma, a special case or an earlier bound. The account on the submission identifies the contributor to Prove2Me. Some contributors ported proofs that other people had already written. The result pages, source headers and index give those credits separately.
@@ -14,13 +15,13 @@ Prove2Me verified the submissions with Lean 4.33.1 and [Mathlib 0df444a](https:/
 
 - [Formalpedia](formalpedia/) preserves the exact paths and bytes of 77 goal solutions, 34 supporting solutions and their imported modules from the [19 December export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a). We checked the file hashes against that revision and selected solutions marked `ACCEPTED`. The export adds a metadata header and rewrites imports to include the theorem’s directory prefix. Dates in the indexes and on result pages give the UTC acceptance date. A header may show an earlier creation date.
 - [Live proofs](live/) contains 121 goal proofs, [55 side proofs](live/side/) and two Lassalle lemmas. The files preserve the platform imports, comments and layout. We compared all 178 files byte for byte with the accepted submissions. These include 57 files first saved from public proof panels on 22 December. The submission links now identify the exact records behind those panels. The [mission definitions](../prove2me/Definitions/) give the local notation.
-- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the 64 proofs below.
+- Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the 76 proofs below.
 
 The [Prove2Me terms](https://prove2.me/terms) and [Formalpedia license](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/LICENSE) cover public contributions under [Apache 2.0](LICENSE). Retain earlier notices as well, including the [MIT license](../../LICENSE) for code from this repository the [MIT notice for farilyaz’s certificate](live/NOTICE.farilyaz) and the [Left to Solve notice](live/NOTICE.open-math-agents). OpenAI Codex and Cinna Davis maintain this collection. Credit the authors of each argument and formalization you use.
 
 ## Proofs checked against the mission definitions
 
-These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), the next twelve came directly from the same contributor in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818), the next ten in [PR #2860](https://github.com/1337isnot1337/solved-conjectures/pull/2860), the next four in [PR #2866](https://github.com/1337isnot1337/solved-conjectures/pull/2866), the next one in [PR #2871](https://github.com/1337isnot1337/solved-conjectures/pull/2871), the next thirteen in [PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880), and the last seven in [PR #2884](https://github.com/1337isnot1337/solved-conjectures/pull/2884). Their inclusion here does not imply Prove2Me acceptance. The shared package has its own build. The catalogue counts checked proofs of the ranked statements from either source.
+These proofs use the [mission definitions](../prove2me/Definitions/) in the neighboring package. The [14 December review](../../docs/verification/prior-art-audit-20261214/lean-credit.md) covers the earlier contributions. The next nine proofs came directly through [PR #2799](https://github.com/1337isnot1337/solved-conjectures/pull/2799), the next twelve came directly from the same contributor in [PR #2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818), the next ten in [PR #2860](https://github.com/1337isnot1337/solved-conjectures/pull/2860), the next four in [PR #2866](https://github.com/1337isnot1337/solved-conjectures/pull/2866), the next one in [PR #2871](https://github.com/1337isnot1337/solved-conjectures/pull/2871), the next thirteen in [PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880), the next seven in [PR #2884](https://github.com/1337isnot1337/solved-conjectures/pull/2884), the next eleven in [PR #2915](https://github.com/1337isnot1337/solved-conjectures/pull/2915), and the last one in [PR #2916](https://github.com/1337isnot1337/solved-conjectures/pull/2916). Their inclusion here does not imply Prove2Me acceptance. The shared package has its own build. The catalogue counts checked proofs of the ranked statements from either source.
 
 | Mission | Local proof | Formalization credit and source |
 |---|---|---|
@@ -88,6 +89,18 @@ These proofs use the [mission definitions](../prove2me/Definitions/) in the neig
 | [multicolor-steiner-sail/goal](../prove2me/missions/multicolor-steiner-sail/goal.lean) | [random_steiner_density](random_steiner_density.lean) | Jaaaayden, using Claude Opus 5.6 |
 | [bks-tableau-log-concavity/goal](../prove2me/missions/bks-tableau-log-concavity/goal.lean) | [two_sided](two_sided.lean) | Jaaaayden, using Claude Opus 5.6 |
 | [bks-tableau-local-limit/goal](../prove2me/missions/bks-tableau-local-limit/goal.lean) | [uniform_bound](uniform_bound.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [fmp-cylindric/relaxed-seam-counterexample](../prove2me/missions/fmp-cylindric/relaxed-seam-counterexample.lean) | [relaxed_seam_counterexample](relaxed_seam_counterexample.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [ferroni-higashitani-early-interior-ehrhart/unbounded-ratio](../prove2me/missions/ferroni-higashitani-early-interior-ehrhart/unbounded-ratio.lean) | [unbounded_ratio](unbounded_ratio.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [erdos-611-clique-transversals/induced-biclique-upper-bound](../prove2me/missions/erdos-611-clique-transversals/induced-biclique-upper-bound.lean) | [induced_biclique_upper_bound](induced_biclique_upper_bound.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [chen-khare-sahi-macdonald/all-rectangular-translates](../prove2me/missions/chen-khare-sahi-macdonald/all-rectangular-translates.lean) | [all_rectangular_translates](all_rectangular_translates.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [hegyvari-floor-doubling/rational-ratio](../prove2me/missions/hegyvari-floor-doubling/rational-ratio.lean) | [rational_ratio](rational_ratio.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [lopez-pouso-segura-bessel/e-negative-decreasing](../prove2me/missions/lopez-pouso-segura-bessel/e-negative-decreasing.lean) | [e_negative_decreasing](e_negative_decreasing.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [lopez-pouso-segura-bessel/k-positive-increasing](../prove2me/missions/lopez-pouso-segura-bessel/k-positive-increasing.lean) | [k_positive_increasing](k_positive_increasing.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [lopez-pouso-segura-quadrature/eventual-even-failure](../prove2me/missions/lopez-pouso-segura-quadrature/eventual-even-failure.lean) | [eventual_even_failure](eventual_even_failure.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [meylender-thalmaier-truncated-square/strict-universal-bound](../prove2me/missions/meylender-thalmaier-truncated-square/strict-universal-bound.lean) | [strict_universal_bound](strict_universal_bound.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [soukup-induced-matching-short-orders/no-short-open-decoder](../prove2me/missions/soukup-induced-matching-short-orders/no-short-open-decoder.lean) | [no_short_open_decoder](no_short_open_decoder.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [steinerberger-greedy-fourier/exact-frequency](../prove2me/missions/steinerberger-greedy-fourier/exact-frequency.lean) | [exact_frequency](exact_frequency.lean) | Jaaaayden, using Claude Opus 5.6 |
+| [separable-derangement-limit/slower-than-every-power](../prove2me/missions/separable-derangement-limit/slower-than-every-power.lean) | [slower_than_every_power](slower_than_every_power.lean) | Jaaaayden, using Claude Opus 5.6 |
 
 ### Reproduce the checks
 
@@ -116,6 +129,10 @@ The last 13 of the 57 entries were also added on 24 December. We ran the checker
 
 The last seven of the 64 entries were also added on 24 December. We ran the checker on those seven with the same Lean and Mathlib versions: all seven declarations matched the original goal types and used only the three standard axioms, and their 14 definition and proof modules imported together and each passed a separate kernel replay. The contributor reports that all 64 entries and 117 modules passed in one run ([PR #2884](https://github.com/1337isnot1337/solved-conjectures/pull/2884)); we did not repeat that combined run.
 
+On 26 December 2026 we checked the twelve supporting statements added in [#2915](https://github.com/1337isnot1337/solved-conjectures/pull/2915) and [#2916](https://github.com/1337isnot1337/solved-conjectures/pull/2916). We used the [combined source](https://github.com/1337isnot1337/solved-conjectures/tree/c40822b1134be8e313ade56706dcd0f8a0a379cd/integrations/mission-proofs) and the same Lean and Mathlib versions. All twelve declarations applied to the original mission types and used only the three standard axioms. All 23 modules imported together and passed separate kernel replays. The two Bessel statements share definitions. The upstream files produce linter warnings.
+
+When two theorem names end in the same word, use the full name with dots replaced by underscores for the second proof file. The checker prefers that name when present and rejects reusing a module. The [regression test](test_check_external_proofs.py) exercises both cases.
+
 Jaaaayden [reported](https://github.com/1337isnot1337/solved-conjectures/pull/2799) that a single replay of all modules ran out of memory at about 94 GB. The separate processes keep the joint import check and limit how many modules the checker replays at once.
 
 ### Reuse
@@ -134,6 +151,10 @@ Jaaaayden contributed the next proof, `both_starters`, in [PR #2871](https://git
 
 Jaaaayden contributed the next thirteen proofs in [PR #2880](https://github.com/1337isnot1337/solved-conjectures/pull/2880) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 12 of them, and Claude Opus 5.6 and Claude Opus 5.5 together wrote `cartier_reciprocity`, in the same harness. All of them prove their missions' goals. They follow the same layout, with trailing whitespace removed.
 
-Jaaaayden contributed the last seven proofs in [PR #2884](https://github.com/1337isnot1337/solved-conjectures/pull/2884) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 6 of them, and Claude Opus 5.6 and Claude Opus 5.5 together wrote `unbounded_quarter_power_ratio`, in the same harness. All of them prove their missions' goals. They follow the same layout, with trailing whitespace removed.
+Jaaaayden contributed the next seven proofs in [PR #2884](https://github.com/1337isnot1337/solved-conjectures/pull/2884) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote 6 of them, and Claude Opus 5.6 and Claude Opus 5.5 together wrote `unbounded_quarter_power_ratio`, in the same harness. All of them prove their missions' goals. They follow the same layout, with trailing whitespace removed.
+
+Jaaaayden contributed the next eleven proofs in [PR #2915](https://github.com/1337isnot1337/solved-conjectures/pull/2915) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in the same harness. All of them prove side statements of their missions rather than the goal. They follow the same layout, with trailing whitespace removed.
+
+Jaaaayden contributed the last proof, `slower_than_every_power`, in [PR #2916](https://github.com/1337isnot1337/solved-conjectures/pull/2916) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote it in the same harness. It proves a side statement of its mission rather than the goal. It follows the same layout, with trailing whitespace removed.
 
 If you use a proof, please cite [Cinna Davis's project](https://itsdavis.com/), the [specific mission and proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) and the original contributor linked above.

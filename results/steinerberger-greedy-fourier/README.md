@@ -2,7 +2,7 @@
 
 **Disproved.** The original logarithmic Fourier bound fails for an actual infinite sequence satisfying the greedy rule. The existing written proof also gives exact dyadic Fourier magnitudes for every singleton initialization and tie-breaking rule, with a sharp logarithm-squared limsup constant.
 
-**Lean verification: complete for the original conjecture.** The four Lean modules construct the classical base-two van der Corput sequence, prove its greedy admissibility at every index, and show that its actual truncated weighted absolute Fourier sum exceeds every constant multiple of the logarithm arbitrarily far out. The sharp constant and the all-initialization and all-tie-breaking supplements remain unformalized.
+**Lean verification: complete for the original conjecture.** The four Lean modules construct the classical base-two van der Corput sequence, prove its greedy admissibility at every index, and show that its actual truncated weighted absolute Fourier sum exceeds every constant multiple of the logarithm arbitrarily far out. The sharp constant and the all-initialization and all-tie-breaking supplements are not in these modules. An [external Lean proof](#external-lean-proof-of-a-mission-statement) of the exact Fourier magnitude at every positive frequency, for every first point and tie-breaking rule, is recorded separately; it does not give the sharp constant.
 
 - [Complete written proof](PROOF.md)
 - [Source and original independent audit](AUDIT.md)
@@ -15,3 +15,7 @@
 - [Repository-wide verification and deployment follow-up #563](https://github.com/1337isnot1337/solved-conjectures/issues/563)
 
 The formalization follows the recorded repository argument, credits Steinerberger as proposer and Pausinger and Kritzinger for the prior dyadic sequence results, and makes no new priority claim. Scoped proof checks, aggregate repository checks, hosted workflows, and public-site deployment are recorded separately.
+
+## External Lean proof of a mission statement
+
+[Exact Fourier magnitude for every positive frequency](../../integrations/prove2me/missions/steinerberger-greedy-fourier/exact-frequency.lean) · [Lean proof](../../integrations/mission-proofs/exact_frequency.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. For every greedy sequence, whatever its first point and tie-breaking, and every positive frequency $`\ell`$ with dyadic valuation $`k`$, the modulus of the Fourier sum over the first $`n`$ points equals $`2^{k+1}`$ times the distance from $`n/2^{k+1}`$ to the nearest integer. The sharp limsup constant $`1/(6\log 2)`$, the mission goal, is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
