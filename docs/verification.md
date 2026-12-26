@@ -4134,6 +4134,10 @@ The seven-module source closure of `Conjectures.WaringGapSymmetry` passed strict
 
 The Lean module [`ErdosWeissDotProducts.lean`](../lean/Conjectures/ErdosWeissDotProducts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
 
+## Erdős–Saks–Sós on induced trees at fixed excess
+
+The Lean module [`ErdosSaksSosInducedTrees.lean`](../lean/Conjectures/ErdosSaksSosInducedTrees.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

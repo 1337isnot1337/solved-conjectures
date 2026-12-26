@@ -18091,7 +18091,10 @@ run_cmd do
     `ErdosWeissDotProducts.full_ray_with_unique_all_lengths_realization,
     `ErdosWeissDotProducts.bounded_cycles_gap,
     `ErdosWeissDotProducts.young_example,
-    `ErdosWeissDotProducts.three_cycle_construction]
+    `ErdosWeissDotProducts.three_cycle_construction,
+    `ErdosSaksSosInducedTrees.sharp_induced_tree_limit,
+    `ErdosSaksSosInducedTrees.sharp_induced_tree_bounds,
+    `ErdosSaksSosInducedTrees.exists_induced_path_of_radius]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

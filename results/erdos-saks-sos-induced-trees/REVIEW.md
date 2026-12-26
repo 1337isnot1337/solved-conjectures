@@ -48,7 +48,7 @@ An independent OpenAI Codex review checked the underlying written argument again
 - The layer estimate uses the original edge bound $`2n`$ for every new core. The discarded remainder has order at most $`tn/L^3`$ for $`t=t(G)=O_{a,b}(L)`$. Its contribution after division by $`\rho`$ is $`O_{a,b}(1/L)`$.
 - The underlying tree must have $`n`$ edges. Splitting a leaf changes its degree from one to three, adding one to the excess of the line graph. Adding paths changes only degrees one and two, hence adds zero excess. The shallowest-leaf rule keeps the extra binary height at most $`\log L+O(1)`$.
 
-These are mathematical checks of a written proof. There is no Lean formalization, computer-assisted proof or external referee report here.
+These are mathematical checks of a written proof. The theorems are also [proved in Lean](FORMALIZATION.md). There is no external referee report.
 
 ## Related results and search scope
 
