@@ -81,6 +81,6 @@ For all gaps with offset $d$ together this says $`\lvert r_d\rvert+w(g-y)/p_d\le
 
 Use the same weights $(2-d)/9,(7+d)/9$ to interpolate $r_d$ between $r_{-7}$ and $r_2$, then apply the triangle inequality. The two remaining conditions are precisely $`y\ge(wg+2A)/(w+2)`$ and $`y\ge(wg+74C)/(w+74)`$.
 
-Finally $G(w,s)\ge Y$. For $w\ge167580$ the first term involving $A$ is strictly larger than $Y$ because $wh\gt2Y$. In the remaining classes the only possible speeds are $84m$ with $m=2,3,4,5$ since 84 is taken. At $`t_0=867971/4760000`$ the old minimum is $Y$ and $`\lVert84mt_0-m/2\rVert\gt Y+g`$ for all four choices, by direct checks. As $`\lvert z\rvert\lt g`$, the added runner leaves this minimum unchanged. This proves the formula.
+Finally $G(w,s)\ge Y$. For $w\ge167580$ take $y=Y$ in the necessary gap inequalities. Since $wh\gt2Y$, even the offset with $p_d=2$ rules out $G(w,s)\le Y$. In the remaining classes the only possible speeds are $84m$ with $m=2,3,4,5$ since 84 is taken. At $`t_0=867971/4760000`$ the old minimum is $Y$ and $`\lVert84mt_0-m/2\rVert\gt Y+g`$ for all four choices, by direct checks. As $`\lvert z\rvert\lt g`$, the added runner leaves this minimum unchanged. This proves the formula.
 
 For these four speeds attaining $Y$ is equivalent to $`A\le Y-wh/2`$ and $`C\le Y-wh/74`$. Their intervals intersect in the stated range for $m=2,3,4$ and are disjoint for $m=5$. This proves the optimum and completes the classification.

@@ -105,7 +105,7 @@ do
 done
 ```
 
-The six generated `Row.Verified` proofs passed Lean 4.35.0 and `leanchecker` replay. They certify admissibility, exact real-time maxima, attainment and strict inequalities. Their reported axioms are `propext`, `Classical.choice` and `Quot.sound`. The counts, local formulas and [extension theorem](FROZEN-82.md) have computer-assisted written proofs. No independent mathematical review is claimed. This gives upper bounds only on the unrestricted $\Gamma(n)$ and settles no additional runner count.
+The six generated `Row.Verified` proofs passed Lean 4.35.0 and `leanchecker` replay. They certify admissibility, exact real-time maxima, attainment and strict inequalities. Their reported axioms are `propext`, `Classical.choice` and `Quot.sound`. The counts, local formulas and [extension theorem](FROZEN-82.md) have computer-assisted written proofs. Clear1nsight developed the examples and proofs with OpenAI Codex. A separate Codex review reproduced the six maxima and checked all 168,000 speed residues for the extension. Human review is pending. This gives upper bounds only on the unrestricted $\Gamma(n)$ and settles no additional runner count.
 
 ## Prior examples and bounded comparison
 
