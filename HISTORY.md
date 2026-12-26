@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — Lean proof of Cilleruelo’s infinite quasi-sum-Sidon question
+
+New Lean modules prove the [full theorem](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md): a strictly increasing sequence of positive integers of quadratic growth whose prefix sumsets have density one half. The entry’s Lean status becomes complete. The modules use only the standard axioms.
+
 ## 25 December 2026 — Strong edge coloring in degree five
 
 OpenAI Codex and Cinna Davis give a computer-assisted proof that 31
