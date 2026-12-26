@@ -1514,6 +1514,20 @@
       ]
     },
     {
+      "id": "dvoretzky-erdos-random-power-series",
+      "title": "Sharpness of the logarithmic divergence condition for random power series",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3",
+      "scope": "Suppose c(k) is positive, nonincreasing and tends to zero, and satisfies the logarithmic condition. The sequence m(k) = √(c(k)² + 1/((k+1) log(k+2))) strictly dominates c, strictly decreases to zero and has divergent square sum. Almost surely for every complex target, in every open ball centred on the circle the level set for the signed power series with coefficients m(k) and exponents k+1 has Hausdorff dimension one. When c has divergent square sum this also holds for c with the very same signs.\n\nFor every injective integer frequency sequence and every complex coefficient sequence tending to zero with divergent square sum and the logarithmic condition along nonzero terms, almost surely all complex targets have level sets of Hausdorff dimension one in every open ball centred on the unit circle. Both positive and negative frequencies are allowed, in the order given.",
+      "difficulty": "advanced",
+      "mission": "dvoretzky-erdos-random-power-series",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/REVIEW.md",
+      "catalogue": [
+        "erdos-random-series-convergence"
+      ]
+    },
+    {
       "id": "eight-speed-spectrum",
       "title": "Exact eight-speed loneliness spectrum below one eighth",
       "status": "written_lean_incomplete",
@@ -2260,6 +2274,34 @@
       ]
     },
     {
+      "id": "erdos-revesz-cube-centres-records",
+      "title": "Locations of the largest covered cubes of a transient random walk",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=5",
+      "scope": "For every d ≥ 3 the set of maximizing centres is nonempty for every path and n ≥ 1. Almost surely every radius has a record, log(1+‖z‖)/log n tends to 1/2 uniformly over the maximizing centres, and for every vector v there are strictly increasing positive radii with strictly increasing record times n along which z/√n tends to v simultaneously for all maximizing centres.\n\nFor each d ≥ 3, choose a centre z uniformly among distinct maximizers at deterministic time n. If T is the first visit during times 1 through n to any point of its cube, then (T/n,z/√n) converges in law to (U,√(U/d) Z), where U is uniform on [0,1] and Z is an independent standard Gaussian vector. Both averages exist for every bounded continuous test function.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-cube-centres-records",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b2825c1d7363270a2db38f96f2d39856debea0dd/research/erdos-revesz-covered-cube-centres/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b2825c1d7363270a2db38f96f2d39856debea0dd/research/erdos-revesz-covered-cube-centres/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-covered-cube-centres"
+      ]
+    },
+    {
+      "id": "erdos-revesz-cube-deadlines",
+      "title": "The cost of covering a cube by a deadline and the largest cube in a moving window",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=5",
+      "scope": "For every integer d ≥ 3 the logarithmic cost at speed r^(d−2) log r of covering the radius r cube within time asymptotic to α r^d log r is sup over s ≥ 0 of A(s)−sα. It is infinite for 0 < α ≤ a₀. Above a₀ the continuous rate decreases strictly to A(0), attaining that value at finite α exactly in d ≥ 5 at and beyond the supremum of (A(s)−A(0))/s over s > 0. The upper probability estimate is uniform in the start and the lower estimate holds at the origin. An unrestricted or asymptotically longer deadline has rate A(0). Almost surely for all windows of duration asymptotic to β b(n)^d log b(n), β > 0, the largest covered radius divided by b(n) tends to the unique u > 0 with a₀u^d < β and u^(d−2) I(β/u^d) = A(0), where I is the finite rate. The ratio tends to one for asymptotically longer windows. Every tied centre has escape exponent 1/2 in both regimes.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-cube-deadlines",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b2825c1d7363270a2db38f96f2d39856debea0dd/research/erdos-revesz-covered-cube-centres/DEADLINE.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b2825c1d7363270a2db38f96f2d39856debea0dd/research/erdos-revesz-covered-cube-centres/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-covered-cube-centres"
+      ]
+    },
+    {
       "id": "erdos-revesz-favourite-sites-cubic-order",
       "title": "Cubic logarithmic growth of the number of distinct favourite sites",
       "status": "written_unformalized",
@@ -2288,6 +2330,62 @@
       ]
     },
     {
+      "id": "erdos-revesz-local-time-histogram",
+      "title": "The largest class of equally visited sites on the line",
+      "status": "written_unformalized",
+      "source": "https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=327",
+      "scope": "Almost surely the lower limit as n tends to infinity of M_n log log n / log n is 1/2.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-local-time-histogram",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-local-time-histogram"
+      ]
+    },
+    {
+      "id": "erdos-revesz-new-site-waits",
+      "title": "The longest wait for a new site in a transient random walk",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=6",
+      "scope": "For each integer d ≥ 3 there is a finite constant C_d > 0 such that almost surely, for both starting conventions, all waits exist and the maximum through n divided by (log n)^(d/(d−2))/(log log n)^(2/(d−2)) tends to C_d. The limsup of the single wait W(n) divided by the same scale equals C_d as well.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-new-site-waits",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-waiting-times"
+      ]
+    },
+    {
+      "id": "erdos-revesz-planar-short-window-counts",
+      "title": "New sites in a short window of a planar random walk",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=6",
+      "scope": "For every pair of deterministic integer sequences n,m tending to infinity with L/H tending to zero, E tends in law to an exponential X of mean one, and log(1+F)/L differs from the positive part of 1−E/A by a quantity tending to zero in probability. For m = floor(exp(u√H)), the difference between log(1+F)/√H and the positive part of u−E/u tends to zero in probability uniformly on compact subintervals of u > 0. The limiting distribution function of log(1+F)/L at x > 0 is exp(−u² max(1−x,0)). Uniformly for t bounded away from zero, P(U ≥ exp(−t)) is asymptotic to 1−exp(−min(t,L)L/H). The probability F > 0 is asymptotic to 1−exp(−A). For p > 0, the moments of U and F are asymptotic to L/(pH) and (πm/L)^p L/(pH), respectively. As A tends to zero, log F/L given F > 0 tends to the uniform law on [0,1]. If A tends to a positive finite a, the events F = 0 and E > a agree with probability tending to one. As A tends to infinity, LD/H−E tends to zero in probability and (E,√(L/H)(D−V/L)) tends in law to (X,√(2X) Z) with Z an independent standard normal.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-planar-short-window-counts",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/9b43102248c15110742b9040e33439765bf3d091/research/erdos-revesz-planar-short-windows/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/9b43102248c15110742b9040e33439765bf3d091/research/erdos-revesz-planar-short-windows/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-planar-short-windows"
+      ]
+    },
+    {
+      "id": "erdos-revesz-wait-fluctuations",
+      "title": "Fluctuations of discovery gaps and the time and place of starvation",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=6",
+      "scope": "In every dimension d ≥ 3 set α=(d−2)/d and let I be the minimum over r > 0 of 2gc r^(d−2)+λ/r², where c is (d−2)/2 times the Euclidean unit ball volume and λ is the unit ball Dirichlet energy infimum in the walk normalization. Define u(s) = R(s)²/(α I) by R(s)^d log R(s)=s with R(s)>1. Then ρ(s)u(s) ∼ q(s), and shifting s by xu(s)+o(u(s)) multiplies q and ρ asymptotically by exp(−x). The running maximum and the maximum of the first n discovery gaps have standard Gumbel limits centred at k(n) and k(gn), respectively, and scaled by u at the centre, for either visit convention. The goal includes the leading scales, moments, means and standard deviations. The scaled lifetime ρ(s)L_s and the number of distinct sites through L_s multiplied by gρ(s) each tend to a mean-one exponential in law and in positive moments. The scaled lifetime and the position at death times √ρ(s) converge jointly to (T,√(T/d) Z), with T mean-one exponential and Z an independent standard Gaussian vector, including positive moments of the distance.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-wait-fluctuations",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/FLUCTUATIONS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-waiting-times"
+      ]
+    },
+    {
       "id": "erdos-saks-sos-induced-tree-excess",
       "title": "Maximum induced trees at the Erdős–Saks–Sós transition",
       "status": "written_unformalized",
@@ -2299,6 +2397,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/122904aee320b443177bf2413f0c91b1a9ad70b4/research/erdos-saks-sos-induced-trees/REVIEW.md",
       "catalogue": [
         "erdos-saks-sos-induced-trees"
+      ]
+    },
+    {
+      "id": "erdos-stretched-exponential-frequencies",
+      "title": "A Gaussian limit for stretched exponential frequencies",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3",
+      "scope": "For every c > 1, α > 0 and A,C ≥ 0, if |m(k) − c^(k^α)| ≤ C k^A for every k ≥ 1, the normalized sums converge in distribution to a standard real Gaussian for every phase sequence and each such Borel set. The distribution functions converge at every real threshold.",
+      "difficulty": "advanced",
+      "mission": "erdos-stretched-exponential-frequencies",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/REVIEW.md",
+      "catalogue": [
+        "erdos-stretched-exponential-frequencies"
       ]
     },
     {
