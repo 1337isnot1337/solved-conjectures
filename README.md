@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 257 verified · 🟡🟢 63 partial · ⬜ 86 none
+**Lean proofs of the 406 ranked results:** ✅ 258 verified · 🟡🟢 63 partial · ⬜ 85 none
 
 ## Results
 
@@ -188,7 +188,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **193.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ | **371.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
 | **194.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ | **372.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | ✅ |
 | **195.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 | **373.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
-| **196.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ⬜ | **374.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | ✅ |
+| **196.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ✅ | **374.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | ✅ |
 | **197.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **375.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
 | **198.** [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | ⬜ | **376.** [McCrea's conjecture](results/mccrea-single-crossover/) | ✅ |
 | **199.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 | **377.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |

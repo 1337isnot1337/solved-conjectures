@@ -4164,6 +4164,10 @@ The Lean module [`ErdosFowlerSosWilsonLines.lean`](../lean/Conjectures/ErdosFowl
 
 The Lean module [`BurrErdosPerturbedSequences.lean`](../lean/Conjectures/BurrErdosPerturbedSequences.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/burr-erdos-perturbed-sequences/FORMALIZATION.md).
 
+## Alladi–Erdős–Hoggatt on unique partitions
+
+The Lean module [`AlladiErdosHoggattPartitions.lean`](../lean/Conjectures/AlladiErdosHoggattPartitions.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alladi-erdos-hoggatt-additive-partitions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

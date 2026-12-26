@@ -2688,3 +2688,4 @@ import Conjectures.ErdosSaksSosInducedTrees
 import Conjectures.HararyKlaweResidualGraphs
 import Conjectures.ErdosFowlerSosWilsonLines
 import Conjectures.BurrErdosPerturbedSequences
+import Conjectures.AlladiErdosHoggattPartitions

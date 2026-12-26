@@ -18149,7 +18149,17 @@ run_cmd do
     `BurrErdosPerturbedSequences.no_subcomplete_bounded,
     `BurrErdosPerturbedSequences.example_three,
     `BurrErdosPerturbedSequences.example_eight,
-    `BurrErdosPerturbedSequences.bigB_asymptotic]
+    `BurrErdosPerturbedSequences.bigB_asymptotic,
+    `AlladiErdosHoggattPartitions.unique_iff_length_gaps,
+    `AlladiErdosHoggattPartitions.unique_iff_length_gaps_of_avoidable,
+    `AlladiErdosHoggattPartitions.isComponentMin_iff_intervals,
+    `AlladiErdosHoggattPartitions.card_components,
+    `AlladiErdosHoggattPartitions.saturated_iff_conflicts,
+    `AlladiErdosHoggattPartitions.mk_partitions_of_infinite,
+    `AlladiErdosHoggattPartitions.saturated_iff_maximal,
+    `AlladiErdosHoggattPartitions.Conflict.finite_support,
+    `AlladiErdosHoggattPartitions.len_le_of_bound,
+    `AlladiErdosHoggattPartitions.unique_iff_enumeration_gaps_of_infinite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
