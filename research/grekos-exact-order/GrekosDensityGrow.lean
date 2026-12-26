@@ -23,14 +23,14 @@ variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m n : ℕ}
 at a tuple suffices to restore the whole grid there. -/
 private theorem reset_labels {j : ℕ} {f : Row H n → H}
     (h : Active pool A m S j (0, 1) (fun t _ => f t)) :
-    Active pool A m S j (seed m 0) (fun t _ => f t) := by
+    Active pool A m S j (G m, 1) (fun t _ => f t) := by
   obtain ⟨z, U, M, hU, hsize, hM, hv⟩ := h
   refine ⟨z, U, fun _ => Finset.univ, hU, hsize, ?_, ?_⟩
   · intro t ht
     obtain ⟨w, _⟩ := (hM t ht).1
     refine ⟨⟨w, Finset.mem_univ _⟩, ?_⟩
     rw [Finset.card_univ, card_grid]
-    simp [seed]
+    simp
   · intro t ht _ _
     obtain ⟨w, hw⟩ := (hM t ht).1
     exact hv t ht w hw
@@ -71,7 +71,7 @@ theorem grow (hm : 2 ≤ m) (hn : n = 2 * P m)
     (hS : GoodSides T A m n (N m) S) (moves : Moves pool A m S) :
     ∃ (I K : Finset (Fin n)) (f : Row H n → H), I.card = P m ∧ K.card = P m ∧
       Positive I (fun t (_ : Grid m) => f t) ∧ Positive K (fun t (_ : Grid m) => -f t) ∧
-      Active pool A m S (warm m) (seed m 0) (fun t _ => f t) := by
+      Active pool A m S (warm m) (G m, 1) (fun t _ => f t) := by
   obtain ⟨I, hI, hc⟩ := Finset.exists_subset_card_eq
     (show P m ≤ (Finset.univ : Finset (Fin n)).card by
       rw [Finset.card_univ, Fintype.card_fin]

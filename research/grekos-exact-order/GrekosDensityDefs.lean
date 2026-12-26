@@ -30,14 +30,36 @@ def Positive (I : Finset (Fin n)) (f : Entry H n m) : Prop :=
 abbrev Quota := ℕ × ℕ
 
 def keep (m : ℕ) := P m - (m-1)
-def gain (m : ℕ) := P m + 5*(m-1)
+def gain (m : ℕ) := P m + (2*b m+3)*(m-1)
 def decay (m : ℕ) (q : Quota) : Quota := (keep m*q.1,P m*q.2)
 def enlarge (m : ℕ) (q : Quota) : Quota := (gain m*q.1,P m*q.2)
 def cycleQ (m : ℕ) (q : Quota) := decay m (decay m (enlarge m q))
-def seed (m j : ℕ) : Quota := (keep m ^ j * G m,P m ^ j)
+def seed (m j : ℕ) : Quota := (keep m ^ (Z m+j) * G m,P m ^ (Z m+j))
 def after (m j : ℕ) : Quota :=
   ((keep m ^ 2 * gain m)^j * (seed m (L m)).1,
     (P m ^ 3)^j * (seed m (L m)).2)
+
+/-- Absorb a factor of two in the initial quota by charging P virtual losses. -/
+theorem seed_half (hm : 2 ≤ m) (hb : 2 ≤ b m) :
+    2*keep m ^ Z m ≤ P m ^ Z m := by
+  let k := keep m
+  have hp := (sizes hm).1
+  have h₁ : 0 < k := by unfold k keep; omega
+  have h₂ : k+1 ≤ P m := by unfold k keep; omega
+  have bern (j : ℕ) : (k+j)*k^j ≤ k*(k+1)^j := by
+    induction j with
+    | zero => simp
+    | succ j ih =>
+      rw [pow_succ, pow_succ]
+      nlinarith only [Nat.mul_le_mul_right (k+1) ih, Nat.zero_le (j*k^j)]
+  have cost : 2*k^(P m) ≤ P m^(P m) := by
+    apply Nat.le_of_mul_le_mul_left _ h₁
+    calc
+      _ = (k+k)*k^(P m) := by ring
+      _ ≤ (k+P m)*k^(P m) := Nat.mul_le_mul_right _ (by omega)
+      _ ≤ k*(k+1)^(P m) := bern _
+      _ ≤ k*P m^(P m) := Nat.mul_le_mul_left _ (Nat.pow_le_pow_left h₂ _)
+  simpa only [Z, hb, ↓reduceIte] using cost
 
 open scoped Classical in
 def neighbors (S : Finset (Grid m)) : Finset (Grid m) :=

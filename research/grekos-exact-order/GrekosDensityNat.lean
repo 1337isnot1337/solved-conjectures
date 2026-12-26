@@ -56,15 +56,29 @@ theorem nat_exceptions (A : Set ℕ) (k : ℕ) :
     exact ⟨a, ⟨ha, (transfer a).mp hbad⟩, rfl⟩
 
 /-- Quantitative exceptional-deletion bound for asymptotic bases of ℕ. -/
-theorem nat_bound {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
+theorem nat_pool {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^(2^(10*(h-1)^3)) := by
+    E.Finite ∧ E.ncard < (2 * P (h-1)) * N (h-1) := by
   have hi : Function.Injective Int.ofNatHom := Int.ofNat_injective
   have hb := base.image Int.ofNatHom
   rw [Set.image_sdiff hi, Set.image_nsmul] at hb
-  obtain ⟨fin, sz⟩ := uniform_bound hh _ _ nat_translate hb
+  obtain ⟨fin, sz⟩ := uniform_pool hh _ _ nat_translate hb
   rw [← nat_exceptions] at fin sz
   rw [Set.ncard_image_of_injective _ hi] at sz
   exact ⟨fin.of_finite_image hi.injOn, sz⟩
+
+/-- The uniform estimate for all orders. -/
+theorem nat_bound {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2^(2^(10*(h-1)^3)) := by
+  obtain ⟨fin,sz⟩ := nat_pool hh A base
+  exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
+
+/-- The smaller rate for orders h ≥ 33. -/
+theorem nat_rate {h : ℕ} (hh : 33 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2^2^(((b (h-1)+32)*(h-1)^3)/(4*b (h-1))) := by
+  obtain ⟨fin,sz⟩ := nat_pool (show 3 ≤ h by omega) A base
+  exact ⟨fin,sz.trans_le (pool_rate (by omega))⟩
 
 end GrekosDensity

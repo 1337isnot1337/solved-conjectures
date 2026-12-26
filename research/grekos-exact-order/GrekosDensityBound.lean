@@ -26,9 +26,7 @@ theorem pool_lt [DecidableEq H] {T A : Set H} {m : ℕ} {pool : Finset H}
   have sz : 2*m*G m ≤ pool.card :=
     (reflection_capacity hm).2.trans ((Nat.le_mul_of_pos_left _ hn).trans many)
   have hd : d m + 1 ≤ pool.card := by
-    have hp : d m ≤ P m := by
-      unfold P
-      omega
+    have hp := d_le_P m
     exact (show d m + 1 ≤ 2 * P m by omega).trans
       ((Nat.le_mul_of_pos_right _ hN).trans many)
   obtain ⟨b⟩ := Function.Embedding.nonempty_of_card_le
@@ -76,10 +74,10 @@ theorem relative_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
   exact small _ (by simp)
 
 /-- Explicit count for a translation-invariant set up to finite symmetric differences. -/
-theorem uniform_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
+theorem uniform_pool {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
     (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^2^(10*(h-1)^3) := by
+    E.Finite ∧ E.ncard < (2 * P (h-1)) * N (h-1) := by
   have shift : ∀ g, {n | n ∈ T ∧ n - g ∉ T}.Finite := by
     intro g
     apply (diff g).subset
@@ -88,8 +86,23 @@ theorem uniform_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
     obtain ⟨x,hx,y,hy,rfl⟩ := Set.mem_add.mp h
     rw [Set.mem_singleton_iff] at hy
     rwa [hy,add_sub_cancel_right]
-  obtain ⟨fin,sz⟩ := relative_bound hh T A shift base
+  exact relative_bound hh T A shift base
+
+/-- The uniform estimate for all orders. -/
+theorem uniform_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
+    (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2^2^(10*(h-1)^3) := by
+  obtain ⟨fin,sz⟩ := uniform_pool hh T A diff base
   exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
+
+/-- The smaller rate for orders h ≥ 33. -/
+theorem uniform_rate {h : ℕ} (hh : 33 ≤ h) (T A : Set H)
+    (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2^2^(((b (h-1)+32)*(h-1)^3)/(4*b (h-1))) := by
+  obtain ⟨fin,sz⟩ := uniform_pool (show 3 ≤ h by omega) T A diff base
+  exact ⟨fin,sz.trans_le (pool_rate (by omega))⟩
 
 /-- The same count in a translatable semigroup in its group of differences. -/
 theorem semigroup_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
@@ -99,5 +112,14 @@ theorem semigroup_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
     E.Finite ∧ E.ncard < 2^2^(10*(h-1)^3) := by
   obtain ⟨fin,sz⟩ := relative_bound hh T A (translatable closed diff shift) base
   exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
+
+/-- The smaller rate also holds for translatable semigroups. -/
+theorem semigroup_rate {h : ℕ} (hh : 33 ≤ h) (T A : Set H)
+    (closed : ∀ a ∈ T, ∀ b ∈ T, a+b ∈ T) (diff : T - T = Set.univ)
+    (shift : ∀ a ∈ T, (T \ (T + {a})).Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2^2^(((b (h-1)+32)*(h-1)^3)/(4*b (h-1))) := by
+  obtain ⟨fin,sz⟩ := relative_bound (show 3 ≤ h by omega) T A (translatable closed diff shift) base
+  exact ⟨fin,sz.trans_le (pool_rate (by omega))⟩
 
 end GrekosDensity

@@ -93,14 +93,21 @@ theorem clear_line {m : ℕ} (hm : 2 ≤ m) (M : Finset (Grid m))
   simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul] at ht
   have hlines : d m * (neighbors M).card ≤ (m+1) * (d m * boundary.card + (m-1) * M.card) :=
     ht.trans (Nat.mul_le_mul_left _ (Nat.add_le_add_left hu _))
-  have houter : (m-1) * M.card ≤ d m * boundary.card := by
-    apply (Nat.mul_le_mul_left_iff (show 0 < m by omega)).mp
+  have houter : width m * ((m-1)*M.card) ≤ m * (d m*boundary.card) := by
     rw [← hsum] at hlines
     unfold d at hlines ⊢
     nlinarith only [hlines]
+  have lower : (m-1)*M.card ≤ b m*(d m*boundary.card) := by
+    apply Nat.le_of_mul_le_mul_left _ (by omega : 0 < m)
+    calc
+      _ ≤ (b m*width m)*((m-1)*M.card) :=
+        Nat.mul_le_mul_right _ (width_bounds m).1
+      _ ≤ m*(b m*(d m*boundary.card)) := by
+        rw [mul_assoc, mul_left_comm m]
+        exact Nat.mul_le_mul_left _ houter
   apply hsmall
-  rw [← hsum, gain, show P m = 5*d m by rfl]
-  nlinarith only [houter]
+  rw [← hsum, gain, P]
+  nlinarith only [Nat.mul_le_mul_left (2*b m+3) lower]
 
 variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m : ℕ}
   {pool guard : Finset H} {T A : Set H}
