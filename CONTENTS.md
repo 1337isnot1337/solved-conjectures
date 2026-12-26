@@ -424,7 +424,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | Above $`n^2/4`$ edges, a graph of order $`n`$ has a threshold subgraph with more than $`2n/3`$ edges. The leading coefficient is sharp. At the Mantel endpoint the guarantee drops to $`n/2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/REVIEW.md) |
+| [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | Above $`n^2/4`$ edges, a graph of order $`n`$ has a threshold subgraph with more than $`2n/3`$ edges. The leading coefficient is sharp. At the Mantel endpoint the guarantee drops to $`n/2`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/REVIEW.md) · [Lean scope](results/erdos-threshold-subgraphs/FORMALIZATION.md) |
 
 ## Prescribed path lengths in induced embeddings
 

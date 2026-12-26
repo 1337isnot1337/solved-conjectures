@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 382 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 70 none
+**Lean proofs of the 382 ranked results:** ✅ 249 verified · 🟡🟢 64 partial · ⬜ 69 none
 
 ## Results
 
@@ -105,7 +105,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **110.** [Unavoidable hypergraphs near complete density](results/unavoidable-near-complete/) | ✅ | **276.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ✅ |
 | **111.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ✅ | **277.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ✅ |
 | **112.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ⬜ | **278.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
-| **113.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ⬜ | **279.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ✅ |
+| **113.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ✅ | **279.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ✅ |
 | **114.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **280.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
 | **115.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **281.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ✅ |
 | **116.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **282.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
