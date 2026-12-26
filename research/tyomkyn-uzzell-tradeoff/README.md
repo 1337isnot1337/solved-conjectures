@@ -2,7 +2,7 @@
 
 **Partial result.** We determine the integer minimum for triangle-free graphs and the asymptotic proportion for every fixed forbidden clique size. The general integer minimum is open.
 
-**Verification.** The integer formulas are written proofs with finite checks. Lean verifies the [representative lemma](TwinRepresentatives.lean) in the new [two-active-part argument](DOUBLE.md). See [sources, scope and review](REVIEW.md).
+**Verification.** The integer formulas are written proofs with finite checks. Lean verifies the [representative lemma](TwinRepresentatives.lean) used in the [two-active-part argument](DOUBLE.md) and [many-part estimates](MULTI.md). See [sources, scope and review](REVIEW.md).
 
 [Tyomkyn and Uzzell, Question 5.3, p. 22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22) asks about equal open neighborhoods in maximal $`K_{r+1}`$-free graphs on $`n`$ vertices with at least $`t_r(n)-cn\log_2 n`$ edges. Here $`t_r(n)`$ is the balanced Turán edge count. We write $`T_r(n,c)`$ for the minimum number of vertices with a twin and $`S=n-T_r(n,c)`$ for the largest number without a twin. The preprint calls this [Question 3.14](https://arxiv.org/pdf/1409.8665v1#page=11).
 
@@ -15,6 +15,26 @@ Take $`r`$ and $`0\le c\le c_r`$ fixed as $`n`$ tends to infinity, using the [sh
 * **Four or more parts.** For $`\alpha=c/c_r>0`$ one has $`T_r(n,c)=(1-\alpha)n+\Theta_{r,c}(n/\log n)`$. The [second-term theorem](HIGH.md) gives the exact lower limit of the normalized correction and proves that it fluctuates. It uses a structural fact about near equality. A positive fraction of distinct neighborhoods in a part requires a vertex that occurs in profiles of that part and almost never in other parts. Near the orders attaining the lower limit, the [transition theorem](WINDOW.md) determines how the next family of choices begins. When one part is active, the [cycle construction](CYCLE.md) gives the integer minimum on intervals of positive relative width in every such rank. The [two-active-part formula](DOUBLE.md) does the same for $`1/r\lt\alpha\le2/r`$ near powers of $`r-1`$. In this range sharing coordinates between the two parts saves exponentially many edges in the number of coordinates. At the upper endpoint a [test for one more single vertex](ENDPOINT.md) compares the remaining budget with the cost of making a part smaller.
 
 **Endpoint.** At $`c=c_r`$ the minimum is zero at ranks two and three, and of order $`n/\log n`$ at every higher fixed rank. This decides whether the supremum in Problem 5.1 is attained. At $`c=0`$ the Turán equality case gives $`T_r(n,0)=n`$ for large $`n`$.
+
+## Exact intervals for every fixed coefficient in rank four
+
+For $`0\lt\alpha=c\log_2 3\le1`$ set $`k=\lceil4\alpha\rceil`$. There is a constant $`\xi\gt0`$ depending on $`\alpha`$ such that the following formula holds for every sufficiently large order with $`3^{m-\xi}\le\alpha n/k\le 3^m`$ for an integer $`m`$. Set $`B=\lfloor\alpha n\log_3 n\rfloor-t_4(n)+t_4(n-k)`$. Then
+
+```math
+ S=k+\left\lfloor\frac{B+G_k(m)}{m-1}\right\rfloor
+       +(k-1)\mathbf1_{\{\alpha=k/4\}}.
+```
+
+| Active parts | $`G_k(m)`$ | Structure |
+| --- | --- | --- |
+| [1](CYCLE.md) | $`3m+3\binom m2`$ | A directed cycle on the three other labels |
+| [2](DOUBLE.md) | $`m(m-1)+7m+2\cdot 2^m+1`$ | Two parts share marks |
+| [3](TRIPLE.md) | $`m(m-1)+14m+3\cdot 2^m+3`$ | One part receives users from two pivots |
+| [4](PAIRS.md) | $`2m(m-1)+14m+4\cdot 2^m+6`$ | Two mutual pairs |
+
+This table combines the four linked formulas by moving the counts of marked vertices inside the floor. The [count of marks](RANKFOUR.md) explains why the last two rows require different configurations. Each interval has positive relative width. The [capacity tests](RANKFOUR.md#interior-coefficients-above-powers) also cover some orders above powers for interior coefficients with three or four active parts. This leaves the general integer minimum between intervals open.
+
+For fixed $`r\ge5`$ and $`2/r\lt\alpha=c\log_2(r-1)\le1`$ with $`k=\lceil r\alpha\rceil`$, the [first saving](MULTI.md) and [second saving](STAR.md) give two terms beyond the basic budget calculation near powers of $`r-1`$. Here the maximum saving requires all but one pivot to send their principal additional users to the same part.
 
 ## Proofs, scope and checks
 
@@ -37,5 +57,15 @@ The [last interval checker](check_last.py) runs with `python3 check_last.py`. It
 The [transition checker](check_window.py), run as `python3 check_window.py`, tests the extra constructions at ranks four through six. It checked 371,330 ordered word and coordinate comparisons, 24 graphs with the cycle construction and 72 graphs with secondary users, including both additional smaller cliques and shared cliques. As with the other graph tests these are checks of the constructions and arithmetic, without a claim of optimality on small inputs.
 
 For the two-active-part extension, [the checks](DOUBLE.md#verification-and-scope) give the graph and coordinate tests and the Lean replay command. The proof uses the earlier written [rigidity lemma](WINDOW.md#1-rigidity-of-the-main-choices).
+
+For the many-part estimates, run the following additional checks in this directory. They test the constructions, the possible choices of recipients and the accounting of missing edges. The proofs establish the large-order claims.
+
+```sh
+python3 -I -B check_multi.py
+python3 -I -B check_star.py
+python3 -I -B check_rank4.py
+python3 -I -B check_triple.py
+python3 -I -B check_pairs.py
+```
 
 The integer minima for general coefficients in ranks three and higher remain open here. At ranks four and higher even identifying the upper limit of the normalized second term remains a separate task.
