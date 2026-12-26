@@ -35,8 +35,8 @@ For the **unweighted limsups**, the infimum of the total through $`n`$ is asympt
 
 ## Review status
 
-OpenAI Codex developed the arguments and checked the source scans. The finite matrix proof arose in a review of the original candidate. Further independent Codex reviews checked the finite and weighted proofs. This research draft has no Lean verification or external referee report. It makes no claim of priority.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+OpenAI Codex developed the arguments and checked the source scans. The finite matrix proof arose in a review of the original candidate. Further independent Codex reviews checked the finite and weighted proofs. The finite proof was later [formalized in Lean](FORMALIZATION.md); the weighted theorem has no Lean verification. There is no external referee report. It makes no claim of priority.
+**Lean status:** partial. The finite prefix bound, the limsup lower bound and the rotation upper bound are [proved in Lean](FORMALIZATION.md); the sharp weighted theorem is not. The two mission files below state the theorems with proof placeholders.
 
 [erdos-maximal-prefix-power-sums](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-maximal-prefix-power-sums) · [erdos-limsup-power-sums](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-limsup-power-sums)
 

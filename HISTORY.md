@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the aggregate power-sum bound
+
+A new Lean module proves the [finite bound for maximal prefix power sums](results/erdos-aggregate-power-sums/FORMALIZATION.md) and the rotation upper bound. The sharp weighted theorem for limit superiors is not formalized, so the entry’s Lean status is partial.
+
 ## 26 December 2026 — Monochromatic clique covers of three-coloured complete graphs
 
 The paper gives the exact eventual maximum and all equality cases for monochromatic edge covers. The same five-part family appeared earlier in work on monochromatic triangles. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md).
