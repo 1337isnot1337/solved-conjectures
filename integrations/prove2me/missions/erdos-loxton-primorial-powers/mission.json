@@ -1,0 +1,43 @@
+{
+  "name": "How many integers are sums of a chain of divisors of a primorial?",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosLoxton.primorial_power_lower_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosLoxton",
+      "title": "Distinct sums of chains of divisors",
+      "file": "Definitions/Def_Prove2MeErdosLoxton.lean",
+      "natural_language_statement": "For a natural number h, let mₕ be the product of the first h primes, with the empty product equal to 1. Given natural numbers m and n, a representation is a nonempty finite strictly increasing list of positive integers summing to n. Each entry divides every later entry and the last entry divides m. Write R(m) for the number of integers n in [1,m] with at least one such representation. A singleton is allowed. An integer represented by several different chains is counted once.\n\nP. Erdős and J. H. Loxton, Some problems in partitio numerorum, J. Austral. Math. Soc. Ser. A 27 (1979), end of Section 2, p. 323, <https://www.renyi.hu/~p_erdos/1979-19.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, How many integers are sums of a chain of divisors of a primorial?, https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/PROOF.md (problem source, P. Erdős and J. H. Loxton, Some problems in partitio numerorum, J. Austral. Math. Soc. Ser. A 27 (1979), end of Section 2, p. 323, https://www.renyi.hu/~p_erdos/1979-19.pdf#page=5)",
+      "tags": [
+        "number-theory",
+        "divisors",
+        "combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "4eecc3e4431625a74b3119ccf40db93bfd81b6e952832ffe542cf24719c1c103"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosLoxton.primorial_power_lower_bound",
+      "title": "How many integers are sums of a chain of divisors of a primorial?",
+      "file": "missions/erdos-loxton-primorial-powers/goal.lean",
+      "natural_language_statement": "For every real δ with 0 < δ < 1, there is a natural number H such that mₕ raised to the power δ is at most R(mₕ) for every natural number h ≥ H.\n\nP. Erdős and J. H. Loxton, Some problems in partitio numerorum, J. Austral. Math. Soc. Ser. A 27 (1979), end of Section 2, p. 323, <https://www.renyi.hu/~p_erdos/1979-19.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, How many integers are sums of a chain of divisors of a primorial?, https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/PROOF.md (problem source, P. Erdős and J. H. Loxton, Some problems in partitio numerorum, J. Austral. Math. Soc. Ser. A 27 (1979), end of Section 2, p. 323, https://www.renyi.hu/~p_erdos/1979-19.pdf#page=5)",
+      "tags": [
+        "number-theory",
+        "divisors",
+        "combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "779269df53545df3baf75df1cf7b5ffca6cf47af90f97d3d967974444f8d6e84"
+    }
+  ]
+}

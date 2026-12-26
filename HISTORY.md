@@ -4,6 +4,38 @@
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
+
+The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).
+
+## 26 December 2026 — Sharp superlevel lengths for Lagrange interpolation
+
+The sharp coefficient for interpolation length holds for all positive row sizes. Matching rows give the sharp limiting fraction on each fixed measurable set of positive length. The Chebyshev comparison disproves Erdős’s proposed extremality. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/REVIEW.md).
+
+## 26 December 2026 — The sharp root radius for polynomials with prescribed critical points
+
+One choice of integration constant places every root within the sharp radius for prescribed critical points. The proof also determines the first correction to the squared radius in large degrees. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/REVIEW.md).
+
+## 26 December 2026 — Erdős’s aggregate inequality for maximal prefix power sums
+
+The aggregate power-sum inequality holds for every positive cutoff using only the first n prefixes. A companion proof determines the exact weighted minimum and the sharp unweighted asymptotic for limit superiors. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/REVIEW.md).
+
+## 26 December 2026 — The sharp ratio of largest to smallest positive triangle area
+
+Erdős, Purdy and Straus gave the two-row construction, the large-order theorem and the two exceptional examples. The proof covers the remaining orders 11 through 37 and the companion classifies equality at all orders from six on, including sets with collinear triples. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md).
+
+## 26 December 2026 — How many integers are sums of a chain of divisors of a primorial?
+
+Erdős and Loxton asked whether a fixed positive power of a primorial could be reached by counting distinct integers representable as sums of divisibility chains. Every exponent below one works eventually, even for chains of maximum length. The proof also determines the asymptotics of the hth roots of both counts. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md).
+
+## 26 December 2026 — Which three degree demands can one triangle meet?
+
+Caccetta, Erdős and Vijayan asked which degree requirements a single triangle must meet just above the Mantel threshold. The sharp individual bounds hold together. At every higher edge count the proof gives exact integer bounds and extremal examples for the separate coordinates. The higher-density guarantee also follows from Faudree’s greedy argument as developed by Bollobás and Nikiforov. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md).
+
+## 26 December 2026 — The girth-six question of Erdős, Faudree, Gyárfás and Schelp
+
+The 1988 question asks whether girth six and an edge count of 2n − 7 can occur at infinitely many orders. With the induced-subgraph convention used in the original examples, the answer is yes for every order from 26 onward. Allowing proper spanning subgraphs changes the answer. At orders from 10 onward only the Heawood graph attains that edge count, and the sharp maximum at every other order is 2n − 8. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/REVIEW.md).
+
 ## 26 December 2026 — Exact edge independence in colorable graphs
 
 A change in the probabilities of colorable graphs makes all small edge patterns exactly uniform. This answers Conjecture 19 of Kothari, Vempala, Wein and Xu. The order of the degree is sharp when the number of colors is bounded above by a fixed power of the number of vertices with exponent less than one. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/EXACT-REVIEW.md).

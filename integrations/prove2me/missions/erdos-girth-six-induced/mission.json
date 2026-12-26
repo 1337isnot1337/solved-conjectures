@@ -1,0 +1,43 @@
+{
+  "name": "The girth-six question of Erdős, Faudree, Gyárfás and Schelp",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGirthSix.induced_extremum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGirthSix",
+      "title": "Two subgraph conditions at girth six and a model of the Heawood graph",
+      "file": "Definitions/Def_Prove2MeGirthSix.lean",
+      "natural_language_statement": "All graphs are finite, simple and undirected, with all n vertices counted, including isolated ones. Girth at least six allows forests. A forbidden subgraph is nonempty, differs from the whole graph and has at least three neighbors at each vertex within the subgraph. The induced condition forbids these only on a proper vertex subset. The literal condition also forbids spanning ones obtained by deleting edges. Neither condition imposes a minimum degree on the host. The Heawood graph has independent parts of seven points and seven lines. Point i lies on line j when i − j is 0, 1 or 3 modulo seven.\n\nP. Erdős, R. Faudree, A. Gyárfás and R. H. Schelp, Cycles in graphs without proper subgraphs of minimum degree 3, Ars Combinatoria 25B (1988), p. 199, <https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The girth-six question of Erdős, Faudree, Gyárfás and Schelp, https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/PROOF.md (problem source, P. Erdős, R. Faudree, A. Gyárfás and R. H. Schelp, Cycles in graphs without proper subgraphs of minimum degree 3, Ars Combinatoria 25B (1988), p. 199, https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5)",
+      "tags": [
+        "graph-theory",
+        "extremal-graph-theory",
+        "girth"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "eb7ef1c3800f3e3390a3b55f1698e8b046c3f318e98730d889e7c1adc3aa1508"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGirthSix.induced_extremum",
+      "title": "The girth-six question of Erdős, Faudree, Gyárfás and Schelp",
+      "file": "missions/erdos-girth-six-induced/goal.lean",
+      "natural_language_statement": "For every integer n ≥ 10, a graph of girth at least six satisfying the induced condition has at most 2n − 7 edges. For every n ≥ 26 such a graph with exactly 2n − 7 edges exists.\n\nP. Erdős, R. Faudree, A. Gyárfás and R. H. Schelp, Cycles in graphs without proper subgraphs of minimum degree 3, Ars Combinatoria 25B (1988), p. 199, <https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The girth-six question of Erdős, Faudree, Gyárfás and Schelp, https://github.com/1337isnot1337/solved-conjectures/blob/e70420af041dca208b001b0a60f1c6cf6231ee58/research/erdos-girth-six/PROOF.md (problem source, P. Erdős, R. Faudree, A. Gyárfás and R. H. Schelp, Cycles in graphs without proper subgraphs of minimum degree 3, Ars Combinatoria 25B (1988), p. 199, https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5)",
+      "tags": [
+        "graph-theory",
+        "extremal-graph-theory",
+        "girth"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d6eab3cd2f87b039fc127743863c25870741fd65b567913646c189ad5cbcf1b9"
+    }
+  ]
+}
