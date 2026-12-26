@@ -18085,7 +18085,14 @@ run_cmd do
     `SobolewskiUlasException.sourceLayerEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_not_regular,
     `SobolewskiUlasException.binaryPartitionEnumeration_nonregular,
-    `SobolewskiUlasException.sobolewski_ulas]
+    `SobolewskiUlasException.sobolewski_ulas,
+    `ConwayCroftAngles.two_orders,
+    `ConwayCroftAngles.explicit_bounds,
+    `ConwayCroftAngles.two_sided,
+    `ConwayCroftAngles.log_F_limit,
+    `ConwayCroftAngles.G_constants,
+    `ConwayCroftAngles.theorem6_points,
+    `ConwayCroftAngles.theorem6_limit]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
