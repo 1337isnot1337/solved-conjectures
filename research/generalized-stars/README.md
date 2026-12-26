@@ -22,6 +22,9 @@ be the largest number of edges in a simple r-graph on n vertices avoiding this s
  G\ll_r E_r(n,d)\ll_r\max\{G,n^{r-2}B^2\}.
 ```
   This yields the constant-factor order whenever $`G\ge n^{r-2}B^2`$. For $`D\ge n`$ the order is always $`n^r`$. The proof is combinatorial. For [two consecutive splits](adjacent.md) one can replace B in the error term by the degree at the second split even when it is smaller.
+* For **two consecutive splits** with degrees $`A,B>1`$, the [conditional entropy estimate](adjacent-entropy.md) determines the order for all positions when $`AB\lt n\le A^2 B`$. It also improves the upper bound outside that range when at least five positions remain after the first split.
+* For **any number of splits**, the [recursive estimate](chains.md) gives the order for separated levels and for a fixed tail preceded by sufficiently many initial levels of degree one. The [successive suffix estimate](suffix-entropy.md) gives a different sufficient condition on the degrees, allowing arbitrary gaps. Each note gives examples improving the earlier upper bounds.
+* The [common-index construction](common-index.md) gives a lower bound with different private alphabet sizes on different coordinates. For each fixed distance between two splitting levels it can exceed the earlier polynomial construction by a polynomial factor.
 * In **every uniformity** we obtain an [entropy formula](entropy.md) for the growth exponent, uniformly for all degree lists with a genuine split. It is a maximization over a fixed number of coordinates, independent of n, allowing subpolynomial losses.
 * If the last split occurs at level t, padding with levels of degree one [stabilizes](stability.md) from $`s=t(t+2)`$ onward. For every fixed $`r\ge s`$, retaining the same degrees through t gives
 ```math
