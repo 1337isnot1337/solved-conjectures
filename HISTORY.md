@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the sharp radius for prescribed critical points
+
+A new Lean module proves that [√3 is the sharp uniform root radius](results/erdos-prescribed-critical-points/FORMALIZATION.md), with prescribed multiplicities and the equality case. The degree asymptotic is not formalized, so the entry’s Lean status is partial.
+
 ## 26 December 2026 — Monochromatic clique covers of three-coloured complete graphs
 
 The paper gives the exact eventual maximum and all equality cases for monochromatic edge covers. The same five-part family appeared earlier in work on monochromatic triangles. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md).

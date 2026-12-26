@@ -24,8 +24,8 @@ For $`n\ge3`$ we compare $`F(z)-C`$ with $`F(z)-F(z/3)`$. The latter has all its
 * Theorem and proof in §§1–5, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/PROOF.md>
 * Source, mathematical checks and limits of the literature search, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/REVIEW.md>
 
-OpenAI Codex developed the proof, wrote the manuscript and checked the arguments in separate mathematical reviews. No Lean verification was performed.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-critical-points-sharp-radius) is a statement with a proof placeholder. The result has a written proof only.
+OpenAI Codex developed the proof, wrote the manuscript and checked the arguments in separate mathematical reviews. The mathematical checks were made without Lean; Sections 1–5 were formalized later.
+**Lean status:** partial. The sharp radius theorem of Sections 1–5 is [proved in Lean](FORMALIZATION.md); the degree asymptotic in the appendix is not. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-critical-points-sharp-radius) states the radius theorem with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
