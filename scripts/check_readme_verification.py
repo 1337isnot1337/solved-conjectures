@@ -8,7 +8,11 @@ import sys
 
 HEADINGS = ["Problem", "Lean verification status"] * 2
 DIVIDER = re.compile(r":?-+:?")
-PROBLEM = re.compile(r"\*\*([1-9][0-9]*)\.\*\*\s+\[(?:\\\||[^|])+\]\(results/([^/|\s]+)/\)")
+PROBLEM = re.compile(
+    r"\*\*([1-9][0-9]*)\.\*\*\s+\[(?:\\\||[^|])+\]\("
+    r"(?:results/([^/|\s]+)/|"
+    r"https://github\.com/1337isnot1337/solved-conjectures/blob/main/results/([a-z0-9-]+)/README\.md)\)"
+)
 STATUS = {"✅", "🟢", "🟡", "⬜"}
 
 
@@ -67,7 +71,7 @@ def parse_results(readme: str) -> list[tuple[int, str, str]]:
                 match = PROBLEM.fullmatch(problem)
                 if not match or status not in STATUS:
                     raise ValueError(f"Each result needs a bold rank, result link and one verification emoji: {table[row_index + 2]}")
-                rank, slug = int(match[1]), match[2]
+                rank, slug = int(match[1]), match[2] or match[3]
                 if slug in seen:
                     raise ValueError(f"Duplicate README result: {slug}")
                 if rank != len(entries) + 1:

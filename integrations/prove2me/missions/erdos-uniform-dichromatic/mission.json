@@ -1,0 +1,43 @@
+{
+  "name": "Uniform edge bounds for critical graphs with growing dichromatic number",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosVertexCriticalOrientations.uniform_deletion",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosVertexCriticalOrientations",
+      "title": "Dichromatic number and simultaneous edge deletions",
+      "file": "Definitions/Def_Prove2MeErdosVertexCriticalOrientations.lean",
+      "natural_language_statement": "An orientation chooses one direction per undirected edge. A dicoloring has no monochromatic directed cycle. The graph parameter is the least number of colors sufficient for every orientation. A graph is vertex-critical at k when its value is k and deleting any one vertex lowers it. The deletion set D(e,k) records the possible numbers of edges removed at once from any such e-edge simple graph while keeping value k in a spanning subgraph.\n\nPaul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, <https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/PATHS.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Uniform edge bounds for critical graphs with growing dichromatic number, https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/PATHS.md (problem source, Paul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17)",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "graph-coloring"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c1e808cf1adb9be0858fd5c47e66d7203b321db81474a6512a141f48b481e088"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosVertexCriticalOrientations.uniform_deletion",
+      "title": "Uniform edge bounds for critical graphs with growing dichromatic number",
+      "file": "missions/erdos-uniform-dichromatic/goal.lean",
+      "natural_language_statement": "Let L be log base two of k. For some absolute c > 0 and all sufficiently large k, every r in D(e,k) satisfies e−r ≥ (k−1)√(2e) + c k²L for every e. For every ε > 0, all sufficiently large k and every e ≥ (2+ε) k²L², D(e,k) has a greatest r with e−r ≤ (2k−3)√(2(k−1)e/(k−2)) + (2+ε) k²L².\n\nPaul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, <https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/PATHS.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/ESTIMATES-REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Uniform edge bounds for critical graphs with growing dichromatic number, https://github.com/1337isnot1337/solved-conjectures/blob/2d17442e3bd42893fde806fd280092110500e595/research/erdos-vertex-critical-orientations/PATHS.md (problem source, Paul Erdős, Problems and results in number theory and graph theory (1980), printed pp. 17–19, https://users.renyi.hu/~p_erdos/1980-30.pdf#page=17)",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "graph-coloring"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6de7b60f32135cde743ed7e87d48fa97791c8e14c462cc89ef986dc26e3f2952"
+    }
+  ]
+}
