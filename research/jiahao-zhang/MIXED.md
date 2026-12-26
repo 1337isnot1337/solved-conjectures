@@ -146,7 +146,8 @@ lean "$toolchain" -j1 -DwarningAsError=true -o "$out/MixedDifferences.olean" Mix
 leanchecker "$toolchain" -v MixedDifferences
 (
   echo 'import MixedDifferences'
-  for name in gamma_nonneg delta_nonneg mixed_nonneg gamma_pos_iff delta_pos_iff \
+  for name in mixed_succ mixed_off_diag delta_mono gamma_nonneg delta_nonneg \
+      mixed_nonneg gamma_pos_iff delta_pos_iff \
       mixed_off_diag_pos_iff mixed_diag_pos_iff correction_bound supermodular
   do
     echo "#print axioms TwoLayer.$name"
@@ -157,7 +158,7 @@ leanchecker "$toolchain" -v MixedDifferences
 ## Sources and credit
 
 Clear1nsight directed this work using OpenAI Codex. The argument, Lean
-proof and finite check build on Zhang's recurrence and the
+proof and finite check build on Zhang's recurrence and Cinna Davis's
 [original repository investigation](https://github.com/1337isnot1337/solved-conjectures/issues/190#issuecomment-7059154719).
 The contributor ran Lean 4.35.0 with warnings as errors, replayed the module
 with `leanchecker` and checked the theorem dependencies. Only `propext`,
@@ -169,8 +170,8 @@ found the [original paper](https://arxiv.org/abs/2610.33037) and the
 [external counterexamples](README.md). The latter address different
 clauses. The search covered both repository branches, GitHub code, issues
 and pull requests, arXiv, DataCite, Semantic Scholar and OpenAlex.
-Hexagon and Palomar returned HTTP 403. No general proof of these support
-or supermodularity assertions surfaced in this bounded search.
+This bounded search found no earlier proof of these support or
+supermodularity assertions in full generality.
 
 The shared Lean package and pinned Mathlib at `56a00585` had no matching
 two-layer recurrence. GitHub searches for `2610.33037` and
