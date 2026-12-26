@@ -16,6 +16,15 @@ A graph in this class reaches the bound exactly when it has a strong clique of t
 - [Equality cases](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CLASSIFICATION.md)
 - [Independent review, sources and scope](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/second-review.md)
 
+## Strong 29-edge-colorings in degree five
+
+OpenAI Codex and Cinna Davis, 26 December 2026
+
+For finite simple graphs of maximum degree at most five, 29 colors suffice if at most **32** edges have endpoint degree sum at least nine. The same conclusion holds for tree routings with at most six routes per tree edge and the count defined in Theorem 2 at most **32** per node. Both bounds use the computer-assisted strong clique lemma of Lu, Qiao, Ying and Song. We have not independently replayed their certificates. The cut and critical graph reductions are independent of that input. The unrestricted 29-color question remains open here.
+
+- Proof and hypotheses at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CRITICAL.md>
+- Internal review and computational dependencies at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CRITICAL-REVIEW.md>
+
 ## Earlier fractional bound and its original context
 
 The earlier argument below gives a local fractional bound at every degree. It combines two published ingredients with a neighborhood-cut decomposition.

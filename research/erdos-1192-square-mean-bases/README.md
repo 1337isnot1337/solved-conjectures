@@ -12,6 +12,15 @@ The [projection tests](ADAPTIVE.md) give a double logarithmic lower bound for li
 
 For fixed $`r\ge2`$, let $`R_A(n)`$ count ordered $`r`$-tuples (repetition allowed) from $`A`$ with sum $`n`$. The question is whether some asymptotic basis $`A\subset\mathbb N`$ of order $`r`$ has $`\sum_{n\le x}R_A(n)^2=O_r(x)`$, for every $`r\ge2`$. Ordered and unordered conventions differ by at most the fixed factor $`r!`$ in the representation function. For a finite set $`B`$ in the integers or in a finite cyclic group write $`E_r(B)`$ for the number of ordered $`2r`$-tuples with equal left and right sums.
 
+## How short can the intervals be?
+
+OpenAI Codex and Cinna Davis · 26 December 2026
+
+For each integer $`r\ge 3`$ and fixed $`0\lt\varepsilon\lt 1`$, one set $`A`$ of positive integers has $`\sum_{m\le X} f_{r,A}(m)^2\ll_{r,\varepsilon} X`$, counting ordered tuples with repetitions. Put $`L_n=\log\log n`$. For every sufficiently large integer $`n`$, its sumset $`rA`$ misses fewer than $`\varepsilon T`$ integers in $`[n,n+T)`$ for every integer $`T\ge\lfloor L_n(\log L_n)^r\rfloor`$. It also meets $`[n,n+4(r+2)\sqrt{L_n}]`$. Eventual coverage in Erdős problem 1192 remains open here.
+
+* Written proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1192-square-mean-bases/INTERVALS.md>
+* Sources and mathematical checks at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1192-square-mean-bases/INTERVALS-REVIEW.md>
+
 ## 1. A reduction that needs no mixed-energy estimates
 
 **Transfer.** Suppose positive moduli $`M_j\to\infty`$ have bounded consecutive ratios and for each $`j`$ there is an $`r`$-basis $`B_j`$ of $`\mathbb Z/M_j\mathbb Z`$ with $`E_r(B_j)\ll M_j L(M_j)`$. Here $`L\ge1`$ is a nondecreasing function. Then there exists an asymptotic order-$`r`$ integer basis $`A`$ with $`\sum_{n\le x}R_A(n)^2\ll x L(x)`$. Conversely, such an $`A`$ furnishes solutions on **every** sufficiently large integer modulus $`M`$ with $`E_r(B)\ll_r M L(2rM)`$. In particular the desired linear estimate is equivalent to uniform critical energy for cyclic bases at any bounded-ratio sequence of scales.

@@ -1,5 +1,7 @@
 # Erdős–Turán additive basis conjecture
 
+The [sumset results](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/SUMSETS.md) rule out an eventual cap of nine ordered representations for bases close to certain fixed unions of sumsets. They also give first-moment bounds at twelve and sixteen for other sumset classes. The unrestricted question remains open. See the [source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/SUMSETS-REVIEW.md).
+
 The [quantitative mixed representation theorem](SINGLE-SET.md) gives a fixed set with ordered self cap four and a lower bound for mixed counts against every order-two basis. Its Lean proof also covers a growing range of affine copies.
 
 The [finite matching theorem](TARGET-MATCHING.md) permits a full-target decoder after enlarging each of two finite bases within boundedly many translates. It gives bijections of operands and of targets, with a compatible representation for every target. The construction does not bound sums between stages.
@@ -7,6 +9,8 @@ The [finite matching theorem](TARGET-MATCHING.md) permits a full-target decoder 
 The [mixed digit obstruction](MIXED-CARRIES.md) shows that bounded integer representation counts force exponentially many carry choices for a projected sum in a field-based construction. The codes may mix both coordinates. The finite matching theorem uses the entire field sum. [ProofAtlas rank 374](https://www.proofatlas.ai/open-problems/#problem-erdos-turan-conjecture-on-additive-bases)
 
 **Partial research.** In any fixed integer base, a set with a multiple context-free language of canonical numerals is either polylogarithmically sparse or has two-term representation counts with power-law spikes. In particular, the conjecture holds for every asymptotic additive basis of order two in this grammar class. The proof allows arbitrary finite fanout and arbitrary language ambiguity. General asymptotic additive bases remain open. [Issue #379](https://github.com/1337isnot1337/solved-conjectures/issues/379)
+
+**Hesse’s analytic infimum.** A [four-scale construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/PHASE-BANDS.md) gives $`\kappa_{\mathrm{opt}}\lt143/125`$. [A terminating procedure](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/ANALYTIC-EXTREMUM.md) computes the infimum to arbitrary precision using realizable probability laws. The [review and arithmetic checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-turan-additive-basis/ANALYTIC-REVIEW.md) distinguish this result from convergence of Hesse’s semidefinite hierarchy and from the arithmetic lower-bound problem. Both of those questions remain open here.
 
 ## Target and sources
 
