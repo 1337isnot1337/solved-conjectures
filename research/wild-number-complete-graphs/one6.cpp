@@ -1,4 +1,5 @@
 // A seven-set with one exception and weight six.
+// The default is ten ordinary points. Use -DORDINARY=9 for nine.
 // The direct scorer and packed costs are adapted from rootcount.cpp,
 // now with all seven positions available as roots.
 #include <algorithm>
@@ -15,6 +16,11 @@
 #ifdef NDEBUG
 #error "This checker needs assertions."
 #endif
+
+#ifndef ORDINARY
+#define ORDINARY 10
+#endif
+static_assert(ORDINARY == 9 || ORDINARY == 10);
 
 using Mask = unsigned;
 using Word = std::uint64_t;
@@ -274,7 +280,9 @@ struct Stats {
 };
 
 struct Search {
-    static constexpr int n = 6, limit = 5;
+    // One exception lies in the base. The nine exterior centres
+    // account for 18 hits, so their total signed weight is 27-18-limit.
+    static constexpr int n = 6, limit = 15 - ORDINARY, quota = 9 - limit;
     Stats& stats;
     int g[7][7]{};
     Frame core;
@@ -546,7 +554,7 @@ struct Search {
 
     bool possible(int k, int exceptions, int sum, const List& candidates) {
         ++stats.prefixes;
-        if (sum >= 4) return extend(k,3*k-sum-exceptions);
+        if (sum >= quota) return extend(k,3*k-sum-exceptions);
         for (int i = 0; i < int(candidates.size()); ++i) {
             const Star& a = *candidates[i];
             int exc = exceptions + a.exceptional;
@@ -561,7 +569,7 @@ struct Search {
                     bound += b.weight;
                 }
             }
-            if (bound < 4) continue;
+            if (bound < quota) continue;
             chosen[k] = &a;
             if (possible(k+1,exc,sum+a.weight,next)) return true;
         }
