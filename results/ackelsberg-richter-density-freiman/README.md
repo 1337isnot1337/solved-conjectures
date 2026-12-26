@@ -11,6 +11,8 @@ The key step in the positive direction concerns a sequence of finite approximati
 
 [Written proof](PROOF.md) · [Source search and self-audit](REVIEW.md) · [Exact finite checks](check.py) · [Issue 1375](https://github.com/1337isnot1337/solved-conjectures/issues/1375)
 
-Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. The proof has been self-checked. It has no independent review, external refereeing or Lean verification. The finite checks do not enter the proof.
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. The proof has been self-checked. It has no independent review or external refereeing. The common-radius obstruction has a [Lean proof](FORMALIZATION.md); the rest of the result does not.
+
+**Lean status:** partial. [`AckelsbergRichterBohr.lean`](../../lean/Conjectures/AckelsbergRichterBohr.lean) formalizes the lower bound on the dimension of a common-radius Bohr set, using only the standard axioms. The finite checks do not enter the proof.
 
 If you use this result, please credit the authors of the original question and cite [Cinna Davis](https://itsdavis.com/) and the [proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ackelsberg-richter-density-freiman/PROOF.md). For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

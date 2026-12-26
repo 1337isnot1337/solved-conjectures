@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 344 ranked results:** ✅ 248 verified · 🟡🟢 64 partial · ⬜ 32 none
+**Lean proofs of the 344 ranked results:** ✅ 248 verified · 🟡🟢 65 partial · ⬜ 31 none
 
 ## Results
 
@@ -113,7 +113,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **118.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **265.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ✅ |
 | **119.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | 🟢 | **266.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
 | **120.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ | **267.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ✅ |
-| **121.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **268.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
+| **121.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | 🟡 | **268.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
 | **122.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 | **269.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
 | **123.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | ✅ | **270.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
 | **124.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ✅ | **271.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |
