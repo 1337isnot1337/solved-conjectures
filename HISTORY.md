@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the symmetric root count results
+
+A new Lean module proves the [results on Erdős’s symmetric root count question](results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
 ## 26 December 2026 — Full independent sets from finite colorings of radius-three balls
 
 The pentagon relation fails after adding uncountably many Cohen reals. A radius-three coloring argument gives the positive relation for every longer odd cycle in ZFC. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md).

@@ -507,7 +507,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | A combined count of nearby roots at every scale forces the value at the centre below half the norm. The companion paper gives matching bounds below, at and above the critical density. | Not formalized | [Question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/PROOF.md) · [Sharp order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/SHARP.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/REVIEW.md) |
+| [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | A combined count of nearby roots at every scale forces the value at the centre below half the norm. The companion paper gives matching bounds below, at and above the critical density. | ✅ Complete | [Question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/PROOF.md) · [Sharp order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/SHARP.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/REVIEW.md) · [Lean scope](results/erdos-symmetric-root-counts/FORMALIZATION.md) |
 
 ## Waiting times for discoveries in transient dimensions
 

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 249 verified · 🟡🟢 63 partial · ⬜ 94 none
+**Lean proofs of the 406 ranked results:** ✅ 250 verified · 🟡🟢 63 partial · ⬜ 93 none
 
 ## Results
 
@@ -51,7 +51,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **56.** [Erdős–Révész on the largest visit class](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md) | ⬜ | **234.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | 🟡 |
 | **57.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **235.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ✅ |
 | **58.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ | **236.** [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | ⬜ |
-| **59.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **237.** [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | ⬜ |
+| **59.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **237.** [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | ✅ |
 | **60.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ | **238.** [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | ⬜ |
 | **61.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **239.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ |
 | **62.** [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | ⬜ | **240.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ✅ |
