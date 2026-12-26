@@ -1,0 +1,45 @@
+# Uniform currents on three cut labels and exact-five wirings
+
+Among minimum-order cubic five-flow counterexamples choose one of minimum cyclic edge connectivity $`p`$, and keep the shores of a minimum cyclic cut. For a wiring $`\sigma`$ of the $`p`$ labels which admits a five-flow, form a graph $`B_\sigma`$ on the labels. A pair is an edge when transposing those labels gives a wiring with no five-flow. Orient the cut in one direction. Choose a nowhere-zero modular five-flow of the actual graph $`G_\sigma`$ uniformly, writing $`X_i`$ for its current on label $`i`$.
+
+* Every triangle of $`B_\sigma`$ sees **all 24 ordered triples of distinct currents with equal probability**. Every four-clique similarly sees all 24 permutations of the four residues uniformly.
+* Each four-clique forces a linear relation on every five-flow of $`G_\sigma`$ and forces its circular flow number to be **exactly five**. A copy of the complete graph on five vertices with one edge removed forces the currents at its two outer labels to agree in every five-flow.
+* When $`p=11`$, every flowable wiring has at least **fourteen** flowable transposition neighbors, so at least $`55/96`$ of all wirings admit a five-flow. If a flowable wiring has exactly fourteen such neighbors, it has circular flow number five and the two-label current equality above.
+
+## The same flow distribution at all pairs
+
+If $`ij\in B_\sigma`$, apply the [exact four-port exchange count](TWO-LABEL-EXCHANGES-AT-A-MINIMUM-CYCLIC-CUT.md#reconnecting-the-two-labels-forces-the-entire-four-port-response) to the nonflowable neighbor. Transposing back to $`\sigma`$ extends each ordered pair $`(a,b)`$ of distinct nonzero residues the same positive number of times. Equal residues never occur at this pair. Consequently $`X_j/X_i`$ is uniform on $`\{2,4,3\}`$ under the same flow distribution for every edge of $`B_\sigma`$.
+
+On a triangle with ordered labels $`i,j,k`$, divide its currents by $`X_i`$. The remaining entries $`Y=X_j/X_i`$ and $`Z=X_k/X_i`$ are distinct and both have uniform marginals on the three residues just listed. In this cyclic order their joint probability matrix therefore has the form
+```math
+ \begin{pmatrix}0&h&l\\l&0&h\\h&l&0\end{pmatrix},\qquad h+l=1/3 .
+```
+Ratio $`Z/Y=2`$ occurs at $`(2,4)`$ and $`(4,3)`$, so the third bad pair gives $`2h=1/3`$. All six off-diagonal probabilities equal $`1/6`$. Global scalar multiplication is a bijection of the actual full flow set, making each of the four possible values of $`X_i`$ equally likely within each normalized assignment. This proves the triangle statement. On a four-clique the last label must take the unique remaining value. Conversely, merely assigning distinct residues uniformly to four color classes gives these pair and clique laws in a complete four-partite graph; when the four class sizes are congruent modulo five it also gives cut balance. The assertions about actual flows below use the graphic cycle space.
+
+## Relations forced on physical five-flows
+
+Let $`\mathcal Q`$ be the four-cliques in $`B_\sigma`$. Every full five-flow satisfies $`\sum_{i\in Q}X_i=0`$ for each $`Q\in\mathcal Q`$, since $`1+2+3+4=0`$ in the field. The full modular circulation space on $`G_\sigma`$ projects onto the entire balanced cut hyperplane $`\sum_i x_i=0`$. Indeed a simple path in each connected shore joins the owners of any two cut edges. The resulting cycle crosses just these labels with opposite currents. These differences span that hyperplane.
+
+Thus the span of the cut traces of actual nowhere-zero five-flows has codimension in the balanced hyperplane at least
+```math
+ \dim_{\mathbb F_5}\langle\boldsymbol1,\boldsymbol1_Q:Q\in\mathcal Q\rangle-1.
+```
+If a four-clique occurs, its indicator is independent of the full cut indicator, since $`p\ge6`$. Were the circular flow number below five, some orientation would have a real circulation strictly between one and four on every edge. Differences of bounded positive integer five-flows in that orientation would then span the cycle lattice, and their reductions, expressed in the chosen cut orientation, would span all modular circulation traces. This contradicts the four-clique relation. The wiring is flowable, so its circular flow number is exactly five. Two four-cliques sharing a triangle give identical physical currents on their respective fourth edges by subtracting their relations. [Strict circular flows and the integral cycle lattice](PLATEAU-COMPONENTS.md#strict-circular-flows-generate-the-integral-cycle-lattice).
+
+In particular a wiring of circular flow number below five has at most $`\lfloor p^2/3\rfloor`$ nonflowable transposition neighbors, by the four-clique-free Turán bound. One elementary proof of this bound removes a triangle: any outside vertex has at most two neighbors on it, so at most $`2p-3`$ edges are removed, exactly $`\lfloor p^2/3\rfloor-\lfloor(p-3)^2/3\rfloor`$. If no triangle occurs, Mantel's bound $`\lfloor p^2/4\rfloor`$ suffices. Mantel's bound follows by summing $`d(u)+d(v)\le p`$ over all edges and applying Cauchy–Schwarz.
+
+## Fourteen transpositions at eleven labels
+
+Every cut trace partitions the labels by their nonzero residues. All pairs within its classes give flowable transpositions. Let $`U`$ be the union of these pairs over all the flows on $`G_\sigma`$. Suppose there are at most thirteen flowable neighbors. There are then at least forty-two edges in $`B_\sigma`$, so it contains a triangle by Mantel's bound, and $`|U|\le13`$.
+
+The only balanced class sizes whose within-class pair count is at most thirteen are $`(4,3,2,2)`$ and $`(4,3,3,1)`$, with eleven and twelve pairs respectively. To check this, a largest class of size at least six alone contributes fifteen. Up to reordering, the other candidate shapes are $`(3,3,3,2),(5,2,2,2),(4,4,2,1)`$. The first has nonzero sum equal to the negative of the residue occurring twice. For the second the sum is three times the residue occurring five times. In the last, if $`a,b,c,d`$ occur $`4,4,2,1`$ times, balance gives $`2(a+b)-d=0`$, and $`a+b=-c-d`$ gives $`c=d`$, impossible. As in the [thirteen-neighbor bound](TWO-LABEL-EXCHANGES-AT-A-MINIMUM-CYCLIC-CUT.md#flowable-permutations-of-the-cut-labels), either legal fixed partition allows at most two assignments up to a common scalar: normalizing the largest class fixes the residue at the unique class of size three in the first shape or the singleton in the second.
+
+There are at most two legal partitions with all their within-class pairs in $`U`$. If only twelve-pair partitions occur, two different ones would lose at most one old pair. Every nonsingleton old class has size at least three and remains connected after losing one pair, so its labels still have to be equivalent. With four nonempty classes the partition stays fixed.
+
+Otherwise start from an eleven-pair partition. Its four classes each have size at least two. At most two pairs of $`U`$ go between these original classes. In any different four-class partition, call a class mixed if it uses several original classes, and let $`m`$ be their number. At least $`m`$ original classes must be entirely absorbed into mixed classes, because each partly surviving original class still requires a separate nonmixed class.
+
+If a mixed class has at least three vertices, it must consist of one vertex from one original class and two from another. These use both available cross pairs, and those pairs determine this mixed class uniquely. No other mixed class is possible. The absorbed original class must be its two-vertex side, since a singleton cannot exhaust any original class. The three other original remainders then give the other three classes. If instead all mixed classes have size two, their $`2m`$ vertices must exactly exhaust $`m`$ two-vertex original classes. The only possibility is two disjoint added pairs rematching two old two-vertex classes. This alternative is unique, and requires disjoint cross pairs, whereas a three-vertex mixed class requires cross pairs sharing an endpoint. There can therefore be at most one alternative to the original partition.
+
+The at most two partitions give at most four projective assignments on the bad triangle. Its uniform triple law requires six, a contradiction. Every flowable wiring thus has at least fourteen flowable neighbors. Each nonflowable wiring has all fifty-five neighbors flowable, so double counting gives $`55\,\#\mathrm{nonflowable}\le41\,\#\mathrm{flowable}`$ and the stated density.
+
+At exactly fourteen flowable neighbors, $`B_\sigma`$ has forty-one edges, exceeding the four-clique-free bound of forty. Choose a four-clique. If every outside label had at most two neighbors in it, there would be at most six edges inside, fourteen incident from outside, and at most twenty among the seven remaining labels. The last seven cannot induce a complete graph, since every flow properly colors $`B_\sigma`$ with four colors. This would give at most forty edges. Hence some outside vertex meets three vertices of that clique, producing two four-cliques with a common triangle and the forced equality of the two remaining cut currents.

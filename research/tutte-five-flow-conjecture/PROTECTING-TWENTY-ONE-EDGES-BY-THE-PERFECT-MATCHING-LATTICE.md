@@ -1,0 +1,37 @@
+# Protecting twenty-one prescribed edges by the perfect matching lattice
+
+In a smallest cubic counterexample to Tutte's five-flow conjecture, any prescribed twenty-one physical edges can simultaneously have nonzero values in an integer four-flow that allows zeros elsewhere. Its zeros lie in a perfect matching and form a forest after contracting the complementary factor circuits. The proof applies to any non-Petersen cubic brick with only trivial three-edge cuts and protects $`3q`$ edges, where $`q`$ is the minimum odd cut size over its perfect-matching factor quotients. If no such cut exists for a chosen matching, the graph already admits a nowhere-zero four-flow. [The partial integer four-flow construction](DIRECTED-TURN-COVERAGE-AND-ODD-CUTS-OF-THE-FACTOR-CIRCUITS.md).
+
+## Matching differences on an arbitrary collection of marked edges
+
+Let $`G`$ be a cubic brick distinct from the Petersen brick. Fix a nonempty set $`P`$ of physical edges, and let $`H`$ contract every connected component of $`G-P`$ to a vertex, retaining the marked edges including loops. We work over the binary field. Write $`Z(H)`$ for the cycle space of even subgraphs and $`K(H)`$ for its orthogonal cut space. The projection $`\pi`$ restricts an edge vector to $`P`$.
+
+The binary span of all projected differences of perfect matchings is exactly
+
+```math
+  U=\pi\{z\in Z(G):|z|\equiv0\pmod 2\}.
+```
+
+It has codimension at most one in $`Z(H)`$. If any component of $`G-P`$ contains an odd cycle, then $`U=Z(H)`$.
+
+Indeed, physical matching differences have even cardinality and even degrees. Conversely, join the nonempty components of an even-cardinality even subgraph by paths traversed twice each. The resulting connected multigraph has an even-length Euler tour. Give its successive edge occurrences alternating signs and sum on each physical edge. This constructs an integral vector of sum zero at every vertex with exactly the prescribed reduction modulo two. Lovász's matching lattice theorem for non-Petersen bricks expresses every integral vector of constant vertex sum as an integer linear combination of perfect matching vectors. Here the coefficients sum to zero, so the result is an integer combination of differences. The empty subgraph has the zero lift. [Lovász, Matching structure and the matching lattice](https://www.sciencedirect.com/science/article/pii/0095895687900219). [Norine and Thomas, statement (1.4)](https://thomas.math.gatech.edu/PAP/brick.pdf#page=3).
+
+Every cycle vector of $`H`$ lifts to $`Z(G)`$ by pairing its odd incident physical sites inside each component of $`G-P`$ and routing pairs along paths there. Taking symmetric differences gives the required lift, even for marked loops. An internal odd cycle can toggle the lift's cardinality without changing its projection. These observations prove the dimension claims. In particular, if the binary dot product on $`Z(H)`$ has rank $`r`$, projected differences modulo $`K(H)`$ span dimension at least $`r-1`$, and at least $`r`$ when there is an internal odd cycle. Since the radical is contained in $`K(H)`$, this dimension is always at least $`|P|-2|V(H)|+1`$.
+
+## A marked set whose every matching trace is a cut is impossible
+
+Assume $`\pi(M)\in K(H)`$ for every perfect matching of $`G`$. The all-ones vector on $`E(G)`$ has constant vertex sum three. By the same lattice theorem its binary projection is a cut, so all of $`E(H)`$ is a single cut. Thus $`H`$ is loopless and bipartite. Also $`U\subseteq Z(H)\cap K(H)`$, so the dot form on $`Z(H)`$ has rank at most one. In a bipartite graph every even subgraph has even cardinality. The form is therefore alternating and has even rank, forcing rank zero.
+
+A brick is three-vertex-connected, and the cubic graph is three-edge-connected. Every quotient cut lifts without changing size. With loops already excluded and $`P\ne\varnothing`$, choose any marked edge $`e`$. In $`H-e`$ there are two edge-disjoint paths joining its endpoints. Each path with $`e`$ is a cycle. Their dot product is one because their only common edge is $`e`$, a contradiction.
+
+## Application to the missing edge budget
+
+A bridgeless cubic graph with only trivial three-edge cuts has a perfect matching distribution positive on **every** perfect matching with edge probabilities $`1/3`$. The constant point $`1/3`$ satisfies the degree equations, is positive on every edge and is strict on every nontrivial odd-cut inequality. It lies in the relative interior of the perfect matching polytope, which gives the positive distribution. This relative-interior step is where the assumption on physical three-edge cuts enters the protection bound.
+
+For each chosen perfect matching $`M`$, write $`Q_M`$ for the graph obtained by contracting its complementary factor circuits. A partial integer four-flow keeping all of $`P`$ is obtained whenever $`P\cap M`$ contains no entire odd cut of $`Q_M`$. For every matching with $`|P\cap M|<q`$ this holds automatically. Suppose $`|P|=3q`$ and there is a positive distribution on all matchings with uniform edge marginals. If the construction always failed, every matching would meet $`P`$ in at least $`q`$ edges. The mean count is $`q`$, so all counts equal $`q`$. Each $`P\cap M`$ is then an entire odd cut of $`Q_M`$. It is also a physical cut and a cut of $`H`$, since its support avoids every edge of $`G-P`$. This contradicts the matching lattice argument. For smaller marked sets the same conclusion follows directly from the strict mean inequality. [Edmonds' perfect matching polytope](https://doi.org/10.6028/jres.069B.013).
+
+A smallest counterexample is a cyclically six-edge-connected cubic graph, so it has only trivial three-edge cuts. A tight cut has size three by evaluating the uniform point. As the graph is nonbipartite, it is itself a brick. Its girth excludes Petersen. Every nontrivial cut of a factor quotient lifts to a cyclic physical cut, so $`q\ge7`$ and twenty-one arbitrary edges can be protected. Petersen illustrates the lattice exception sharply. Each of its six perfect matchings is the full five-edge cut between its two complementary pentagons, and its entire set of fifteen edges cannot carry a nowhere-zero four-flow. [Kochol's cyclic-connectivity reduction](https://www.sciencedirect.com/science/article/pii/S0095895603000807). [The matching budget and the girth bound](EVERY-MINIMUM-HAS-A-PUNCTURED-SPACE-OF-MATCHING-DIVERGENCES.md).
+
+## Scalar combinations of two physical rows
+
+Two partial four-flows $`A=2F+L`$, $`B=2F+L'`$ from disjoint zero forests can share the same directed factor $`F`$. A single scalar combination over the field of five elements gives a nowhere-zero flow exactly when the projective labels $`[A_e:B_e]`$ omit a point of the projective line. Disjoint zeros exclude the coordinate pair $`(0,0)`$ but place no such restriction on the set of labels. On common matching wires the entries have magnitudes one, so both combinations $`A\pm2B`$ always protect the entire matching. In the factor directions, both input values belong to $`\{1,2,3\}`$. The only factor pairs killed by $`A+2B`$ are $`(1,2),(3,1)`$, and those killed by $`A-2B`$ are $`(2,1),(1,3)`$. Every pair of such input rows in a minimum must exhibit both kinds of obstruction. Direct integer circulations on Petersen exhibit all six projective labels even with disjoint singleton zero forests. [Exact matching and ratio checks](verify_marked_matching_lattice.py).
