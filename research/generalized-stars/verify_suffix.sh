@@ -12,9 +12,12 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
          StarBlocks StarMaxima StarLocal StarWalk StarSteiner StarStability
          StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple
-         StarConvex StarPointwise StarNeighborhood StarRounding StarResidual
+         StarConvex StarPointwise StarNeighborhood StarRounding StarResidual StarResidue
          StarPuncture StarDeletion StarStrict StarRigid StarRigidLink StarVariable
-         StarOneSmall StarSingle StarComplete StarLeftover StarRigidity StarFortyEight)
+         StarOneSmall StarSingle StarComplete StarLeftover StarRoundedEquality StarRoundedHost
+         StarRigidity StarFortyEight StarHostRank StarHostRankSharp StarHostRankWidth
+         StarRoundedCliques StarRankPuncture StarFortyEightRank
+         StarTwentyThree StarSixtyFour StarRoundedExamples StarVertexBlocks StarVertexCliques)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -29,6 +32,11 @@ import StarUpper
 import StarMaxima
 import StarRigidity
 import StarFortyEight
+import StarRoundedExamples
+import StarVertexCliques
+import StarFortyEightRank
+import StarHostRankSharp
+import StarHostRankWidth
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -369,6 +377,158 @@ example :
   forty_eight_cliques
 end
 
+-- Expand the two possible block sizes, the cover and the full-block count.
+section
+variable {A : Type*} [DecidableEq A] {V : Finset A}
+    {B E : Finset (Finset A)} {i t r : ℕ}
+
+example :
+    RoundedBlocks V B i t r ↔
+      (∀ X ∈ B, X ⊆ V) ∧
+      (∀ X ∈ B, X.card = i+1+t ∨ X.card = i +
+        (if (V.card-i)%(t+1) < r-i then 1 else (V.card-i)%(t+1))) ∧
+      (∀ P : Finset A, P ⊆ V → P.card = i+1 → ∃! X, X ∈ B ∧ P ⊆ X) ∧
+      (∀ P : Finset A, P ⊆ V → P.card = i →
+        (B.filter fun X => P ⊆ X ∧ X.card = i+1+t).card = (V.card-i)/(t+1)) :=
+  ⟨fun d => ⟨d.inside, d.shapes, d.cover, d.count⟩,
+    fun ⟨sub, shapes, cover, count⟩ => ⟨sub, shapes, cover, count⟩⟩
+
+example (gap : i+3 ≤ r) (fit : r ≤ i+1+t) :
+    (Uniform E r ∧ ShortLinks E (i+1) t ∧ (∀ e ∈ E, e ⊆ V) ∧
+      E.card * r.choose i = V.card.choose i *
+        (((V.card-i)/(t+1)) * (t+1).choose (r-i) + ((V.card-i)%(t+1)).choose (r-i))) ↔
+    ∃ B, RoundedBlocks V B i t r ∧ E = B.biUnion (powersetCard r) :=
+  rounded_iff gap fit
+
+example (d : RoundedBlocks V B i t r) (gap : i+3 ≤ r)
+    (large : r-i ≤ (V.card-i)%(t+1)) (P : Finset A) (pv : P ⊆ V) (hp : P.card = i) :
+    ∃! X, X ∈ B ∧ P ⊆ X ∧ X.card = i + ((V.card-i)%(t+1)) :=
+  d.unique_short gap large P pv hp
+end
+
+-- Check the support criterion with the numerical threshold expanded.
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {i j r s t D : ℕ}
+    {B H : Finset (Finset A)}
+
+example (space : i+t+1 ≤ Fintype.card A) (low : i+2 ≤ j+1) (high : j+1 ≤ r)
+    (fit : r ≤ i+t) (base : t.choose (j+1-i) ≤ D) :
+    D + (2*(r-i) - (t+1)).choose (j+1-i) < 2*(r-i).choose (j+1-i) ↔
+      ∀ H : Finset (Finset A), Uniform H (j+1) →
+        (∀ P : Finset A, P.card = i → linkDegree H P ≤ D) →
+        ShortLinks (cliques H j r) i t :=
+  hostRankRoom_iff space low high fit base
+
+example {m u c e : ℕ} (width : m+c = t) (lo : 2 ≤ u) (fit : u ≤ m)
+    (room : 1 + (c*c+2*c+e)*(u-1) < t) :
+    t.choose u + e + (2*m - (t+1)).choose u < 2*m.choose u :=
+  hostRankRoom_of_width width lo fit room
+
+example {m c e : ℕ} (width : m+c = t) (fit : 2 ≤ m) :
+    t.choose 2 + e + (2*m - (t+1)).choose 2 < 2*m.choose 2 ↔ (c+1)^2 + e < t :=
+  hostRankRoom_two_iff (e := e) width fit
+
+example (degree : ∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ D)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) (lo : i+2 ≤ j+1) (hi : j+1 ≤ r)
+    (room : HostRankRoom (r-(i+1)) (j+1-(i+1)) t D) :
+    (cliques H j r).card * r.choose i ≤
+      (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i) ∧
+    ((cliques H j r).card * r.choose i =
+        (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i) ↔
+      ∃ B, RoundedBlocks univ B i t r ∧ B.biUnion (powersetCard (j+1)) ⊆ H) :=
+  ⟨cliques_rounded_of_room degree lo hi gap fit room,
+    rounded_cliques_of_room_iff degree gap fit lo hi room⟩
+
+-- At the binomial cap every extra host edge is confined to the leave.
+example (gap : i+3 ≤ r) (fit : r ≤ i+1+t)
+    (lo : i+2 ≤ j+1) (hi : j+1 ≤ r)
+    (range : j = i+1 ∨ HostRankGap (r-(i+1)) (j+1-(i+1)) t)
+    (u : Uniform H (j+1)) :
+    ((∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t.choose (j+1-(i+1))) ∧
+      (cliques H j r).card * r.choose i =
+        (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i)) ↔
+      ∃ B, RoundedBlocks univ B i t r ∧ B.biUnion (powersetCard (j+1)) ⊆ H ∧
+        ∀ X ∈ H, X ∉ B.biUnion (powersetCard (j+1)) → powersetCard (i+1) X ⊆ B :=
+  rounded_cliques_iff gap fit lo hi range u
+
+example (d : RoundedBlocks univ B i t r)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) (lo : i+2 ≤ s) (hi : s ≤ r)
+    (u : Uniform H s) (inside : B.biUnion (powersetCard s) ⊆ H)
+    (degree : ∀ Q : Finset A, Q.card = i+1 → linkDegree H Q ≤ t.choose (s-(i+1)))
+    {F : Finset A} (hf : F ∈ H) (out : F ∉ B.biUnion (powersetCard s)) :
+    s-i ≤ (Fintype.card A-i)%(t+1) ∧ (Fintype.card A-i)%(t+1) < r-i :=
+  RoundedBlocks.extra_range d gap fit lo hi u inside degree hf out
+
+example (z : A) (low : i+1 < j+1) (high : j+1 ≤ r)
+    (gap : i+3 ≤ r) (fit : r ≤ i+t)
+    (rank : HostRankGap (r-(i+1)) (j+1-(i+1)) t)
+    (rem : (Fintype.card A - 1 - i) % (t+1) = t) :
+    (Uniform H (j+1) ∧
+      (∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t.choose (j+1-(i+1))) ∧
+      (∀ e ∈ H, z ∉ e) ∧ (cliques H j r).card * r.choose i =
+        (Fintype.card A - 1).choose i * rounded (Fintype.card A - 1 - i) (t+1) (r-i)) ↔
+    ∃ D, IsSteiner D (i+1) (i+1+t) ∧ H = puncture D z (j+1) :=
+  punctured_rank_cliques_iff z low high gap fit rank rem
+
+end
+
+-- Concrete optima for small and large remainders.
+example :
+    IsGreatest {m : ℕ | ∃ E : Finset (Finset (ZMod 23)), Uniform E 4 ∧ ShortLinks E 2 3 ∧
+      E.card = m} 115 :=
+  twenty_three_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (ZMod 23)), Uniform H 3 ∧
+      (∀ P : Finset (ZMod 23), P.card = 2 → linkDegree H P ≤ 3) ∧ (cliques H 2 4).card = m} 115 :=
+  twenty_three_cliques
+
+example :
+    IsGreatest {m : ℕ | ∃ E : Finset (Finset (ZMod 8 × ZMod 8)), Uniform E 4 ∧ ShortLinks E 2 4 ∧
+      E.card = m} 1936 :=
+  sixty_four_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (ZMod 8 × ZMod 8)), Uniform H 3 ∧
+      (∀ P : Finset (ZMod 8 × ZMod 8), P.card = 2 → linkDegree H P ≤ 4) ∧
+      (cliques H 2 4).card = m} 1936 :=
+  sixty_four_cliques
+
+-- Six-cliques in 4-uniform hosts on the 48 nonzero points.
+example {H : Finset (Finset (Fin 49))} :
+    (Uniform H 4 ∧ (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 10) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 3 6).card = 344) ↔
+    ∃ D, IsSteiner D 2 7 ∧ H = puncture D 0 4 :=
+  forty_eight_rank_cliques_iff
+
+example {H : Finset (Finset (Fin 49))} :
+    (Uniform H 4 ∧ (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 10) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 3 6).card = 344) ↔
+    (Uniform H 4 ∧ ShortLinks H 2 5 ∧ (∀ e ∈ H, 0 ∉ e) ∧ H.card = 1800) :=
+  forty_eight_rank_cliques_iff_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin 49)), Uniform H 4 ∧
+      (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 10) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 3 6).card = m} 344 :=
+  forty_eight_rank_cliques
+
+-- Vertex degree bounds, with the extremal number expanded.
+example (A : Type*) [DecidableEq A] [Fintype A] {j r t D : ℕ}
+    (low : 1 ≤ j) (high : j+1 ≤ r)
+    (gap : 3 ≤ r) (fit : r ≤ t+1) (base : t.choose j ≤ D)
+    (range : (j = 1 ∧ D = t) ∨ HostRankRoom (r-1) j t D) :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset A), Uniform H (j+1) ∧
+      (∀ P : Finset A, P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H j r).card = m}
+      ((Fintype.card A / (t+1)) * (t+1).choose r + (Fintype.card A % (t+1)).choose r) :=
+  vertex_cliques_isGreatest A low high gap fit base range
+
+example (A : Type*) [DecidableEq A] [Fintype A] {D : ℕ} (lo : 28 ≤ D) (hi : D ≤ 31) :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset A), Uniform H 3 ∧
+      (∀ P : Finset A, P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H 2 8).card = m}
+      ((Fintype.card A / 9) * (9 : ℕ).choose 8 + (Fintype.card A % 9).choose 8) :=
+  triple_eight_isGreatest A lo hi
+
 open Lean
 run_cmd do
   for name in [
@@ -420,18 +580,39 @@ run_cmd do
       ``Stars.ShortLinks.packing, ``Stars.clique_packing_iff, ``Stars.cycle4_no_shadow,
       ``Stars.cycle4_endpoint,
       ``Stars.clique_blocks_disjoint, ``Stars.clique_edge_stability, ``Stars.triple_endpoint,
-      ``Stars.rounded_eval, ``Stars.rounded_step, ``Stars.pointwise,
+      ``Stars.rounded_eval, ``Stars.choose_increment, ``Stars.rounded_step, ``Stars.pointwise,
       ``Stars.neighbourhood_sum, ``Stars.neighbourhood_full, ``Stars.small_neighbourhood,
       ``Stars.ShortLinks.mono, ``Stars.ShortLinks.rank_one, ``Stars.linkFamily_card,
       ``Stars.ShortLinks.in_link, ``Stars.sum_linkDegree_on, ``Stars.ShortLinks.rounded_degree,
-      ``Stars.ShortLinks.rounded_on, ``Stars.ShortLinks.rounded_bound, ``Stars.IsSteiner.puncture_degree,
-      ``Stars.ShortLinks.rounded_avoid, ``Stars.cliques_avoid, ``Stars.IsSteiner.deleted,
-      ``Stars.IsSteiner.deleted_cliques, ``Stars.rounded_strict, ``Stars.rounded_strict_dvd,
+      ``Stars.ShortLinks.rounded_on, ``Stars.ShortLinks.rounded_bound,
+      ``Stars.IsSteiner.puncture_degree, ``Stars.ShortLinks.rounded_avoid, ``Stars.cliques_avoid,
+      ``Stars.IsSteiner.deleted, ``Stars.IsSteiner.deleted_cliques, ``Stars.rounded_shape,
       ``Stars.ShortLinks.rigid, ``Stars.linkFamily_block, ``Stars.ShortLinks.rounded_local_eq,
-      ``Stars.ShortLinks.rigid_link_cases, ``Stars.ShortLinks.rigid_link, ``Stars.variable_blocks,
-      ``Stars.one_small_card, ``Stars.one_small, ``Stars.single_short,
-      ``Stars.complete_design, ``Stars.leftover_edges, ``Stars.punctured_iff,
-      ``Stars.punctured_cliques_iff, ``Stars.forty_eight_links, ``Stars.forty_eight_cliques,
+      ``Stars.ShortLinks.rigid_link_all, ``Stars.variable_blocks_all, ``Stars.full_parts_iff,
+      ``Stars.residue_count_iff, ``Stars.RoundedBlocks.unique_short,
+      ``Stars.RoundedBlocks.leave_size, ``Stars.complete_design, ``Stars.extra_avoids_full,
+      ``Stars.leftover_edges, ``Stars.ShortLinks.blocks_of_rounded, ``Stars.RoundedBlocks.short,
+      ``Stars.RoundedBlocks.attain, ``Stars.rounded_iff, ``Stars.RoundedBlocks.exact_shadow,
+      ``Stars.RoundedBlocks.leave_degree, ``Stars.RoundedBlocks.host_iff,
+      ``Stars.RoundedBlocks.extra_range, ``Stars.punctured_blocks, ``Stars.restore,
+      ``Stars.punctured_iff, ``Stars.punctured_cliques_iff, ``Stars.forty_eight_links,
+      ``Stars.forty_eight_cliques, ``Stars.shadow_rounding, ``Stars.shadow_support_bound,
+      ``Stars.support_of_shadow_cap, ``Stars.ShortLinks.of_shadow_room,
+      ``Stars.ShortLinks.of_shadow_gap, ``Stars.cliques_short_of_room, ``Stars.cliques_short_of_gap,
+      ``Stars.cliques_rounded_of_room, ``Stars.cliques_rounded_of_gap,
+      ``Stars.cliques_vertex_rounded_of_room, ``Stars.cliques_vertex_rounded_of_gap,
+      ``Stars.exists_large_clique_support, ``Stars.hostRankRoom_iff, ``Stars.hostRankGap_iff,
+      ``Stars.hostRankRoom_of_width, ``Stars.hostRankGap_of_width, ``Stars.hostRankRoom_two_iff,
+      ``Stars.hostRankGap_two_iff, ``Stars.RoundedBlocks.shadow_iff,
+      ``Stars.rounded_cliques_of_short_iff, ``Stars.rounded_cliques_of_room_iff,
+      ``Stars.rounded_cliques_iff, ``Stars.RoundedBlocks.attain_cliques, ``Stars.rank_cliques_avoid,
+      ``Stars.IsSteiner.deleted_rank_cliques, ``Stars.cliques_rounded_avoid_of_room,
+      ``Stars.punctured_rank_cliques_iff, ``Stars.forty_eight_rank_cliques_iff,
+      ``Stars.forty_eight_rank_cliques_iff_links, ``Stars.forty_eight_rank_cliques,
+      ``Stars.twenty_three_blocks, ``Stars.sixty_four_blocks, ``Stars.twenty_three_links,
+      ``Stars.twenty_three_cliques, ``Stars.sixty_four_links, ``Stars.sixty_four_cliques,
+      ``Stars.exists_vertex_blocks, ``Stars.vertex_cliques_isGreatest,
+      ``Stars.triple_eight_isGreatest,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do

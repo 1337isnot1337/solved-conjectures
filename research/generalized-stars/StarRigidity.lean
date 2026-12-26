@@ -1,8 +1,6 @@
 import StarDeletion
 import StarComplete
-import StarVariable
-import StarSingle
-import StarRigidLink
+import StarRoundedEquality
 import StarLeftover
 
 /-!
@@ -21,7 +19,7 @@ variable {A : Type*} [DecidableEq A]
     {E H : Finset (Finset A)} {i t r : ℕ}
 
 /-- The reconstructed blocks before the deleted point is restored. -/
-private theorem punctured_blocks (cap : ShortLinks E (i+1) t) (u : Uniform E r)
+theorem punctured_blocks (cap : ShortLinks E (i+1) t) (u : Uniform E r)
     (gap : i+3 ≤ r) (fit : r ≤ i+t) (V : Finset A) (sub : ∀ e ∈ E, e ⊆ V)
     (rem : (V.card-i) % (t+1) = t)
     (eq : E.card * r.choose i = V.card.choose i * rounded (V.card-i) (t+1) (r-i)) :
@@ -30,20 +28,17 @@ private theorem punctured_blocks (cap : ShortLinks E (i+1) t) (u : Uniform E r)
       (∀ P : Finset A, P ⊆ V → P.card = i+1 → ∃! X, X ∈ B ∧ P ⊆ X) ∧
       (∀ P : Finset A, P ⊆ V → P.card = i → ∃! X, X ∈ B ∧ P ⊆ X ∧ X.card = i+t) ∧
       E = B.biUnion (powersetCard r) := by
-  have pred : i+1+t-1 = i+t := by omega
-  obtain ⟨B, inside, shapes, cover, shadow⟩ :=
-    variable_blocks u sub (i := i+1) gap (show r < i+1+t by omega)
-      (by rw [pred]; exact cap.rigid_link u gap fit V sub rem eq)
-  rw [pred] at shapes
-  refine ⟨B, inside, shapes, cover, ?_, shadow⟩
+  obtain ⟨B, d, shadow⟩ := cap.blocks_of_rounded u gap (by omega) V sub eq
+  have large : r-i ≤ (V.card-i)%(t+1) := by omega
+  have shapes := d.shapes
+  rw [shortWidth, ite_eq_right (not_lt.mpr large), rem] at shapes
+  refine ⟨B, d.inside, shapes, d.cover, ?_, shadow⟩
   intro P pv hp
-  have count := cap.rounded_local_eq u gap V sub eq P pv hp
-  rw [shadow] at count
-  exact single_short inside shapes cover gap fit rem P pv hp count
+  simpa only [rem] using d.unique_short gap large P pv hp
 
 variable [Fintype A]
 
-private theorem restore {B : Finset (Finset A)} (z : A) (ht : 1 ≤ t)
+theorem restore {B : Finset (Finset A)} (z : A) (ht : 1 ≤ t)
     (inside : ∀ X ∈ B, X ⊆ univ.erase z)
     (shapes : ∀ X ∈ B, X.card = i+1+t ∨ X.card = i+t)
     (cover : ∀ P : Finset A, P ⊆ univ.erase z → P.card = i+1 → ∃! X, X ∈ B ∧ P ⊆ X)
@@ -95,8 +90,9 @@ theorem punctured_cliques_iff (z : A) (gap : i+3 ≤ r) (fit : r ≤ i+t)
       (by rwa [size]) (by rwa [size])
     obtain ⟨D, design, back⟩ := restore z (by omega : 1 ≤ t) inside shapes cover small
     refine ⟨D, design, Eq.trans ?_ (back (i+2)).symm⟩
-    apply leftover_edges inside shapes cover small u
-      (fun e he => subset_erase.mpr ⟨subset_univ _, out e he⟩) degree
+    apply leftover_edges (s := i+2) inside shapes cover small le_rfl u
+      (fun e he => subset_erase.mpr ⟨subset_univ _, out e he⟩)
+      (by simpa [show i+2-(i+1) = 1 by omega] using degree)
     intro X hx
     obtain ⟨Y, hy, xy⟩ := mem_biUnion.mp hx
     obtain ⟨xy, sx⟩ := mem_powersetCard.mp xy

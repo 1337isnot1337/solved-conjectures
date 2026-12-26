@@ -22,7 +22,7 @@ theorem rounded_eval {a b k r : ℕ} (small : b < k) :
 
 /-- Adding t vertices gives at least as many new cliques in the larger block.
 Pascal's identity reduces each increment to monotonicity of choose. -/
-private theorem choose_increment {a b r : ℕ} (h : a ≤ b) (t : ℕ) :
+theorem choose_increment {a b r : ℕ} (h : a ≤ b) (t : ℕ) :
     (a+t).choose r + b.choose r ≤ (b+t).choose r + a.choose r := by
   cases r with
   | zero => simp

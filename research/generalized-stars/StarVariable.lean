@@ -13,17 +13,19 @@ namespace Stars
 open Finset
 
 /-- When each i-link consists of every possible extension in its block of
-size k or k-1, the blocks cover each i-set exactly once and their r-shadow
-is precisely the original family. -/
-theorem variable_blocks {A : Type*} [DecidableEq A] {V : Finset A}
-    {E : Finset (Finset A)} {i k r : ℕ}
-    (u : Uniform E r) (sub : ∀ e ∈ E, e ⊆ V) (gap : i+2 ≤ r) (fit : r < k)
+size k or w, the blocks cover each i-set exactly once and their r-shadow
+is precisely the original family. A block of size i records an isolated
+i-set and contributes no r-sets. -/
+theorem variable_blocks_all {A : Type*} [DecidableEq A] {V : Finset A}
+    {E : Finset (Finset A)} {i k r w : ℕ}
+    (u : Uniform E r) (sub : ∀ e ∈ E, e ⊆ V) (gap : i+2 ≤ r) (fit : r ≤ k)
+    (width : w = i ∨ r ≤ w)
     (localFull : ∀ P : Finset A, P ⊆ V → P.card = i →
       let B := linkBlock E P
-      (B.card = k ∨ B.card = k-1) ∧
+      (B.card = k ∨ B.card = w) ∧
         (∀ F : Finset A, F.card = r → P ⊆ F → F ⊆ B → F ∈ E)) :
     ∃ B : Finset (Finset A), (∀ X ∈ B, X ⊆ V) ∧
-      (∀ X ∈ B, X.card = k ∨ X.card = k-1) ∧
+      (∀ X ∈ B, X.card = k ∨ X.card = w) ∧
       (∀ P : Finset A, P ⊆ V → P.card = i → ∃! X, X ∈ B ∧ P ⊆ X) ∧
       E = B.biUnion (powersetCard r) := by
   have within (P : Finset A) (pv : P ⊆ V) : linkBlock E P ⊆ V := by
@@ -32,10 +34,14 @@ theorem variable_blocks {A : Type*} [DecidableEq A] {V : Finset A}
     · exact pv xp
     obtain ⟨F, hf, xf⟩ := mem_biUnion.mp xe
     exact sub F (mem_filter.mp hf).1 xf
-  have forward (P Q : Finset A) (pv : P ⊆ V) (hp : P.card = i)
+  have forward (P Q : Finset A) (pv : P ⊆ V) (hp : P.card = i) (hq : Q.card = i)
       (inBlock : Q ⊆ linkBlock E P) (near : (P ∪ Q).card ≤ i+1) :
       linkBlock E P ⊆ linkBlock E Q := by
     obtain ⟨size, full⟩ := localFull P pv hp
+    by_cases small : (linkBlock E P).card = i
+    · have eq := eq_of_subset_of_card_le inBlock (small.trans hq.symm).le
+      rw [← eq]
+      exact subset_linkBlock E Q
     intro x hx
     have inside := insert_subset hx (union_subset (subset_linkBlock E P) inBlock)
     have enough : (insert x (P ∪ Q)).card ≤ r := (card_insert_le _ _).trans (by omega)
@@ -54,8 +60,8 @@ theorem variable_blocks {A : Type*} [DecidableEq A] {V : Finset A}
     have step (R S : Finset A) (rx : R ⊆ X) (hr : R.card = i) (sx : S ⊆ X)
         (hs : S.card = i) (_ : True) (eq : linkBlock E R = X) (near : (R ∪ S).card ≤ i+1) :
         linkBlock E S = X := by
-      have rs := forward R S (rx.trans xv) hr (by rwa [eq]) near
-      have sr := forward S R (sx.trans xv) hs ((subset_linkBlock E R).trans rs)
+      have rs := forward R S (rx.trans xv) hr hs (by rwa [eq]) near
+      have sr := forward S R (sx.trans xv) hs hr ((subset_linkBlock E R).trans rs)
         (by rwa [union_comm])
       exact (Subset.antisymm sr rs).trans eq
     rcases exchange_walk (fun _ => True) (linkBlock E) (by rw [← start]; exact subset_linkBlock E Q)

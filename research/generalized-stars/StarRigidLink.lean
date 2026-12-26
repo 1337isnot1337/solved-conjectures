@@ -1,4 +1,4 @@
-import StarResidual
+import StarResidue
 import StarRigid
 
 /-! # Equality in the rounded bound inside each link -/
@@ -54,13 +54,12 @@ theorem ShortLinks.rounded_local_eq (cap : ShortLinks E (i+1) t) (u : Uniform E 
 
 /-- Delete i of the i+1 marked vertices and apply the rank-one equality theorem
 at the remaining vertex. Each edge through that vertex lifts by restoring the i-set. -/
-theorem ShortLinks.rigid_link_cases (cap : ShortLinks E (i+1) t) (u : Uniform E r)
-    (gap : i+3 ≤ r) (fit : r ≤ i+t) (V : Finset A) (sub : ∀ e ∈ E, e ⊆ V)
-    (rem : (V.card-i) % (t+1) = t ∨ (V.card-i) % (t+1) = 0)
+theorem ShortLinks.rigid_link_all (cap : ShortLinks E (i+1) t) (u : Uniform E r)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) (V : Finset A) (sub : ∀ e ∈ E, e ⊆ V)
     (eq : E.card * r.choose i = V.card.choose i * rounded (V.card-i) (t+1) (r-i))
     (P : Finset A) (pv : P ⊆ V) (hp : P.card = i+1) :
     let B := linkBlock E P
-    (B.card = i+1+t ∨ (B.card = i+t ∧ (V.card-i) % (t+1) = t)) ∧
+    (B.card = i+1+t ∨ B.card = i + shortWidth (V.card-i) (t+1) (r-i)) ∧
       ∀ F : Finset A, F.card = r → P ⊆ F → F ⊆ B → F ∈ E := by
   obtain ⟨v, hv⟩ := card_pos.mp (show 0 < P.card by omega)
   let Q := P.erase v
@@ -83,11 +82,12 @@ theorem ShortLinks.rigid_link_cases (cap : ShortLinks E (i+1) t) (u : Uniform E 
     obtain ⟨F, hf, rfl⟩ := mem_image.mp hx
     exact sdiff_subset_sdiff (sub F (mem_filter.mp hf).1) (Subset.refl _)
   have result := (cap.in_link hq).rigid uniform (by omega) (by omega) (V \ Q) inside
-    (by rw [localSize]; exact rem) localEq v (mem_sdiff.mpr ⟨pv hv, out⟩)
+    localEq v (mem_sdiff.mpr ⟨pv hv, out⟩)
   dsimp only at result ⊢
   rw [linkFamily_block out, ins] at result
   obtain ⟨size, full, _⟩ := result
   rw [card_sdiff_of_subset (part.trans (subset_linkBlock E P)), hq, localSize] at size
+  have := card_le_card (subset_linkBlock E P)
   refine ⟨by omega, ?_⟩
   intro F fr pf fb
   have qf := part.trans pf
@@ -99,16 +99,5 @@ theorem ShortLinks.rigid_link_cases (cap : ShortLinks E (i+1) t) (u : Uniform E 
   have geq : G = F := (sdiff_union_of_subset qg).symm.trans
     ((congrArg (fun X => X ∪ Q) same).trans (sdiff_union_of_subset qf))
   exact geq ▸ eg
-
-theorem ShortLinks.rigid_link (cap : ShortLinks E (i+1) t) (u : Uniform E r)
-    (gap : i+3 ≤ r) (fit : r ≤ i+t) (V : Finset A) (sub : ∀ e ∈ E, e ⊆ V)
-    (rem : (V.card-i) % (t+1) = t)
-    (eq : E.card * r.choose i = V.card.choose i * rounded (V.card-i) (t+1) (r-i))
-    (P : Finset A) (pv : P ⊆ V) (hp : P.card = i+1) :
-    let B := linkBlock E P
-    (B.card = i+1+t ∨ B.card = i+t) ∧
-      ∀ F : Finset A, F.card = r → P ⊆ F → F ⊆ B → F ∈ E := by
-  obtain ⟨size, full⟩ := cap.rigid_link_cases u gap fit V sub (.inl rem) eq P pv hp
-  exact ⟨size.imp_right And.left, full⟩
 
 end Stars
