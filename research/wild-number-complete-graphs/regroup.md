@@ -15,7 +15,7 @@ A colour with two edges in $`U`$ is a double. There are $`h`$ root doubles meeti
 | 27 | $`s+6`$ |
 | 26 | $`s+9`$ |
 
-In particular the [prescribed-root bound](exchanges44.md) gives a split with $`D\le27`$ at score at most 50, and one with $`D\le26`$ at score at most 53.
+At [exactly 43](#starting-at-exactly-43), the first row improves to 46. Thus any start at 43 or below gives $`D\le27`$ by 48. The [prescribed-root bound](exchanges44.md) gives a split with $`D\le27`$ at score at most 50, and one with $`D\le26`$ at score at most 53.
 
 **Completion criterion.** Use the [distinct-mark statistics](completion.md). Let $`b`$ be the total number of distinct marks, $`P`$ the maximum number meeting a five-set oddly, and $`Y`$ the maximum contained in a seven-set of $`W`$. For either row below, check the three caps on **every legal split of this seven-set up to the indicated score**. Then at least one of those splits has the stated number of completions, each a partition of $`W`$ into three unmarked triples. This supplies ten wild edges.
 
@@ -55,6 +55,14 @@ m_c+R+u_c\le1+i+V+2E+2a_c,\qquad a_c\le r_c,\qquad r_c+u_c\le i.
 There are ten unordered splits. Each root double forbids the split putting its three ordinary endpoints together, so at least $`10-h`$ splits are legal. Each chord is internal in four splits, including its own forbidden one. Thus $`\sum_{\rm legal} r\le3h`$. For $`h\le3`$ some legal split has $`r\le1`$, giving $`D\le26`$. For $`h\le2`$ one can even take $`r=0`$, giving $`D\le24`$.
 
 For $`h=4`$, suppose all legal splits have $`r\ge2`$. There must be exactly six legal splits with $`r=2`$ and four forbidden ones with $`r=1`$, since $`\sum r=16`$ over all splits. Thus $`\sum\binom r2=6`$. Two incident chords are internal together once, two disjoint chords twice. All six pairs of chords must therefore be incident. Four distinct pairwise incident edges form a star, since a triangle admits no fourth edge meeting all three. This leaves one ordinary point outside the star. For each forbidden split the centre must be grouped with one leaf and this outside point, or more than one chord would be internal. All four root doubles would pair the root with the same outside point, a contradiction.
+
+## Starting at exactly 43
+
+At $`s=43`$ one can attain $`D\le27`$ by score **46**. Thus in the first row of the completion criterion it suffices here to check the caps through 46. Indeed $`h=1`$ or $`h=4`$. The former gives $`D\le26`$ immediately. In the latter case $`j=1`$. We may assume $`D=28`$, so $`u\le2`$. If $`u\le1`$, every split has at most two balanced doubles, so use the preceding result.
+
+Otherwise $`d=3`$. For each of the 6,742 labelled lists of four root chords, take every disjoint pair from the eleven ordinary edges other than those chords. Call the pair exceptional if every legal split making it unbalanced has $`r\ge3`$. The `score43` loop in [regroup.cpp](regroup.cpp) tests all ten splits. It finds respectively 5,944, 534 and 264 lists with zero, one and two exceptional pairs, exhausting the lists. Hence one of the three actual ordinary doubles is unbalanced on a legal split with $`r\le2`$. There $`j\le2`$, giving score at most 46, and $`D\le24+4-1=27`$.
+
+This increase by three is necessary in [the example `low`](WildRegroup.lean), obtained by four alternating-cycle exchanges in [Boruszewski's example](completion.md#trapped-splits-at-all-three-scores). The unique minimum at $`123,456`$ has all 28 marks through 15. The other legal splits have scores 46, 46, 46, 49 and 49. The three at 46 admit 29, 30 and 31 completions in some order.
 
 ## Five or six root doubles
 
@@ -99,10 +107,10 @@ Both admit $`789`$, $`\{10,11,12\}`$, $`\{13,14,15\}`$ at the second split. Thus
 | --- | ---: | ---: | ---: | ---: |
 | Binary | 1,960 | 280 | 1,960 | 1,960 |
 | Cyclic | 2,010 | 0 | 1,470 | 630 |
-| Boruszewski's score-40 trap | 2,118 | 10 | 2,057 | 1,773 |
-| Score-43 switch | 2,109 | 10 | 2,050 | 1,725 |
-| Score-44 switch | 2,148 | 11 | 2,104 | 1,847 |
-| Score-45 switch | 2,161 | 9 | 2,127 | 1,858 |
+| Boruszewski's score-40 trap | 2,118 | 10 | 2,072 | 1,773 |
+| Score-43 switch | 2,109 | 10 | 2,064 | 1,725 |
+| Score-44 switch | 2,148 | 11 | 2,111 | 1,847 |
+| Score-45 switch | 2,161 | 9 | 2,130 | 1,858 |
 
 Run from the repository root with C++20, Python 3.10 or later and the [pinned Lean environment](extensions.md#verification-and-scope).
 
@@ -118,4 +126,4 @@ cd lean
 lake env bash "../$dir/verify_extensions.sh"
 ```
 
-Lean checks the local rule and its sum under the incidence totals, the score implication, pair and quota arithmetic, the repetition bound and the two sharp examples including one successful layout each. The counts of successful partitions are Python checks. The simultaneous exclusion and the blocker enumeration are C++ computations with written coverage arguments. The completion criterion is conditional. Whether every colouring has a suitable seven-set remains open, as does the order-15 case of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6).
+Lean checks the local rule and its sum under the incidence totals, the score implication, pair and quota arithmetic, the repetition bound and the three sharp examples including one successful layout each. The counts of successful partitions are Python checks. The simultaneous exclusion and the blocker enumeration are C++ computations with written coverage arguments. The completion criterion is conditional. Whether every colouring has a suitable seven-set remains open, as does the order-15 case of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6).

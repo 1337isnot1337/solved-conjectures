@@ -221,7 +221,8 @@ def two (s : Nat) : Bool :=
 def degree (ts : List Nat) : Option Nat :=
   ((List.range 9).map fun i => (ts.filter fun t => t &&& bit (7+i) != 0).length).max?
 
-def prices (fs : Factorization) (d higher : Nat) : Bool :=
+def prices (fs : Factorization) (d start : Nat) (others : List Nat)
+    (side : Nat) (exterior : List Nat) : Bool :=
   let core := fs.map (List.filter (inside 127))
   let doubles := (core.filter fun es => es.length == 2).map List.sum
   let h := (doubles.filter fun e => e &&& 1 == 1).length
@@ -232,19 +233,30 @@ def prices (fs : Factorization) (d higher : Nat) : Bool :=
   let triples := tripleMasks 7 9
   let old := triples.filter (marked fs)
   let next := triples.filter fun t =>
-    closed fs (1+t) || closed fs (22+t) || closed fs (104+t) || closed fs (65408-t)
-  let blocks : List Nat := [1, 22, 104, 896, 7168, 57344]
+    closed fs (1+t) || closed fs (side+t) || closed fs (126-side+t) || closed fs (65408-t)
+  let blocks := [1, side, 126-side] ++ exterior
   valid fs && core.all (fun es => es.length ≤ 2) &&
-    legal.length == 5 && legal.contains 14 && legal.contains 22 &&
-    legal.all (fun a => score a == (if a == 14 then 44 else higher)) &&
+    legal.contains 14 && score 14 == start && legal.contains side &&
+    (legal.erase 14).map score == others && others.all (score side ≤ ·) &&
+    exterior.length == 3 && exterior.all triples.contains && exterior.foldl (· ||| ·) 0 == 65408 &&
     triples.length == 84 && degree old == some d && (old.filter (· ≥ 32768)).length == d &&
     (degree next).getD 28 ≤ 26 &&
     blocks.all fun a => blocks.all fun b => a == b || !closed fs (a+b)
 
-theorem fullCost : prices full 28 50 = true := by
+theorem fullCost :
+    prices full 28 44 [50, 50, 50, 50] 22 [896, 7168, 57344] = true := by
   decide +kernel
 
-theorem nearCost : prices near 27 53 = true := by
+theorem nearCost :
+    prices near 27 44 [53, 53, 53, 53] 22 [896, 7168, 57344] = true := by
+  decide +kernel
+
+-- Four alternating cycles of Boruszewski's example, as in WildTraps.
+def low : Factorization :=
+  [(7, 9, 65197), (3, 11, 17056), (12, 11, 19185), (5, 3, 2600)].foldl swapOn original
+
+theorem lowCost :
+    prices low 28 43 [49, 49, 46, 46, 46] 38 [6272, 33536, 25600] = true := by
   decide +kernel
 
 end WildRegroup

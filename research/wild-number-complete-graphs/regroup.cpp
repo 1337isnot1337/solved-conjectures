@@ -316,6 +316,24 @@ bool representative() {
     return true;
 }
 
+// A possible ordinary double is exceptional if every legal split making
+// it unbalanced has at least three internal chords.
+array<int, 3> exceptional{};
+void score43(unsigned unused) {
+    int count = 0;
+    for (int i = 0; i < 15; ++i) if (unused >> i & 1)
+        for (int j = i+1; j < 15; ++j) if ((unused >> j & 1) && !(edges[i] & edges[j])) {
+            unsigned support = edges[i] | edges[j];
+            bool found = false;
+            for (int k = 0; k < 10; ++k)
+                if (bound[k] >= 0 && bound[k] <= 28 && popcount(splits[k] & support) != 2)
+                    found = true;
+            if (!found) ++count;
+        }
+    require(count <= 2);
+    ++exceptional[count];
+}
+
 void roots(int depth, unsigned unused) {
     if (depth < h) {
         for (unsigned r = unused; r; r &= r-1) {
@@ -338,8 +356,9 @@ void roots(int depth, unsigned unused) {
             }
             if (popcount(side & chords[j]) != 1) bound[i] += 2;
         }
-        if (bound[i] >= 0 && bound[i] < 27) return;
     }
+    if (h == 4) score43(unused);
+    for (int b : bound) if (b >= 0 && b < 27) return;
     ++counts.retained;
     if (!representative()) return;
     ++counts.representatives;
@@ -371,6 +390,7 @@ int main() {
             if (keep) permutations.push_back(p);
         } while (std::next_permutation(p.begin()+1, p.end()));
         roots(0, 32767);
+        if (h == 4) require(exceptional == array{5944, 534, 264});
         require(counts == expected[h]);
         auto [labelled, retained, reps, patterns, individual, nodes] = counts;
         std::cout << h << ' ' << labelled << ' ' << retained << ' ' << reps << ' '

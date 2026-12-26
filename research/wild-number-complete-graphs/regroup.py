@@ -9,6 +9,14 @@ from anchor import EDGES, FULL, POINTS, cuts, examples
 from completion import PARTS, TRIPLES, mask, statistics, subsets
 
 
+def switched(steps):
+    colours = dict(examples())["Sharp40"]
+    for a, b, s in steps:
+        colours = [a+b-c if c in (a, b) and mask(e) & s == mask(e) else c
+                   for c, e in zip(colours, EDGES, strict=True)]
+    return colours
+
+
 def variants():
     # The same alternating-cycle masks as in WildTraps.lean.
     moves = {
@@ -18,11 +26,7 @@ def variants():
     }
     yield from examples()
     for score, steps in moves.items():
-        colours = dict(examples())["Sharp40"]
-        for a, b, s in steps:
-            colours = [a+b-c if c in (a, b) and mask(e) & s == mask(e) else c
-                       for c, e in zip(colours, EDGES, strict=True)]
-        yield score, colours
+        yield score, switched(steps)
 
 
 class Split(NamedTuple):
@@ -71,11 +75,14 @@ def groups(colours):
             wins = sum(not marked & p for p in PARTS)
             rows.append(Split(a, bound, score, size, degree, parity, seven, wins))
         assert len(rows) >= 10 - len(chords)
+        if any(x.score == 43 for x in rows):
+            assert any(x.score <= 46 and x.d <= 27 for x in rows)
         yield core, rows
 
 
 def test(rows, k):
-    ceiling = min(x.score for x in rows) + 6 + 3*k
+    start = min(x.score for x in rows)
+    ceiling = 46 if start == 43 and k == 0 else start + 6 + 3*k
     low = [x for x in rows if x.score <= ceiling]
     good = [x for x in low if x.d <= 27-k]
     assert good
@@ -127,13 +134,18 @@ if __name__ == "__main__":
                    (82, 50, 19, 38), (98, 50, 17, 40)])
     sharp("near", [(14, 44, 27, 6), (22, 53, 20, 23), (70, 53, 18, 26),
                    (26, 53, 21, 19), (74, 53, 19, 26)])
+    low = switched([(7, 9, 65197), (3, 11, 17056), (12, 11, 19185), (5, 3, 2600)])
+    core, rows = next(groups(low))
+    assert core == 127 and test(rows, 0)
+    assert sorted((x.score, x.wins) for x in rows) == [
+        (43, 0), (46, 29), (46, 30), (46, 31), (49, 37), (49, 39)]
     expected = {
         "binary": (1960, 280, 1960, 1960),
         "cyclic": (2010, 0, 1470, 630),
-        "Sharp40": (2118, 10, 2057, 1773),
-        43: (2109, 10, 2050, 1725),
-        44: (2148, 11, 2104, 1847),
-        45: (2161, 9, 2127, 1858),
+        "Sharp40": (2118, 10, 2072, 1773),
+        43: (2109, 10, 2064, 1725),
+        44: (2148, 11, 2111, 1847),
+        45: (2161, 9, 2130, 1858),
     }
     for label, colours in variants():
         score = label if isinstance(label, int) else 40 if label == "Sharp40" else None
