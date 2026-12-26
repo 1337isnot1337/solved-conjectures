@@ -33,16 +33,16 @@ An empty list passes. Use $`a+pV_{1/2}`$ with $`p=1/2`$ if there are no interior
 We use the [strip calculation](strip-widths.md#applying-the-bound-to-the-peak) over an entire unit interval. Both neighboring lags can now contribute. For a measure of exchanges through $`r\le1/2`$, let $`F(t)`$ be the weight of distances strictly greater than $`t\ge0`$. At distance $`t`$ to the left and right of an internal jump $`J_i`$ the changes are $`J_iF(t)`$ and $`-J_iF(t)`$ respectively. The strips do not overlap except at endpoints. Thus feasibility is exactly total weight at most one, since at least one jump occurs. Write
 ```math
 \begin{aligned}
- Z(x)&=\int_x^\infty F(t)\,dt,\\
- Q(x)&=2\int_0^\infty F(t)F(t+x)\,dt-\int_0^x F(t)F(x-t)\,dt,\qquad M=Z-Q .
+ Z(x)&=\int_x^\infty F(t)\,dt,
+\\ Q(x)&=2\int_0^\infty F(t)F(t+x)\,dt-\int_0^x F(t)F(x-t)\,dt,\qquad M=Z-Q .
 \end{aligned}
 ```
 For the moved overlap $`C'`$, with $`0\le x\le1`$ and $`-L\le k\lt L`$,
 ```math
 \begin{aligned}
  C'(k+x)-C(k+x)
- &=T_kM(x)-D_kZ(x)\\
- &\quad+T_{k+1}M(1-x)-D_{k+1}Z(1-x).
+ &=T_kM(x)-D_kZ(x)
+\\ &\quad+T_{k+1}M(1-x)-D_{k+1}Z(1-x).
 \end{aligned}
 \tag{1}
 ```
@@ -72,8 +72,8 @@ We check inactive intervals once for all these radii. Put $`d_i=m-C(i)`$. For $`
 ```math
 \begin{aligned}
 4(C'(k+x)-m)
-&\le 2w-(4(1-x)-2U+w')d_k\\
-&\quad -(4x+U-2w')d_{k+1}.
+&\le 2w-(4(1-x)-2U+w')d_k
+\\ &\quad -(4x+U-2w')d_{k+1}.
 \end{aligned}
 \tag{4}
 ```
@@ -85,7 +85,7 @@ At $`r=1/2`$, the midpoint of each edge strictly falls by (1) and condition 1. T
 
 ## Sharp smaller ranges
 
-**Theorem 2.** Suppose the half-cell test passes and every interior $`T_k`$ is negative, allowing no interiors. For $`0\lt r\le1/2`$ the exact condition for strict improvement is $`r>r_*`$. Start $`r_*`$ at zero and take the maximum of all applicable entries below. Inspect both orders $`i,j`$ of every edge.
+**Theorem 2.** Suppose the half-cell test passes and every interior $`T_k`$ is negative. This includes the case of no interior knots. For $`0\lt r\le1/2`$ the exact condition for strict improvement is $`r>r_*`$. Start $`r_*`$ at zero and take the maximum of all applicable entries below. Inspect both orders $`i,j`$ of every edge.
 
 | Condition | Contribution |
 | --- | --- |
@@ -140,7 +140,7 @@ On `110000001001101111110101101000` every cell occurs in a maximizing pair. The 
 ```math
  -14,-13,-12,-11,-10,-9,-8,-6,\quad 1,2,4,5,6 .
 ```
-On the positive contacts the jump correlations in order are $`-7,0,-2,1,-3`$. The only positive interior knot is 5. Here $`h=2`$ and $`W=6`$, so the allowed range must exceed $`3/2`$ and any larger cap works. The four positive weights
+On the positive contacts the jump correlations in order are $`-7,0,-2,1,-3`$. The only positive interior knot is 5. Here $`h=2`$ and $`W=6`$, so the allowed range must exceed $`3/2`$ and any larger cap works. The ordinary exchange
 ```math
  a+\frac{97V_{1/2}+16V_1+16V_{3/2}+16V_2}{288}
 ```
