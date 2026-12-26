@@ -2,7 +2,7 @@
 
 **Partial theorem. Independent mathematical review pending.** Let $`L=4p`$ with $`p`$ an odd prime. On a balanced palindrome whose two halves are not complementary, the ordinary integer distance columns span **every balanced palindromic change of cell heights**. This can hold even when pairing each distance with its reflection loses many directions.
 
-Consequently, for these lengths **any strict first-order improvement of the cell heights** gives ordinary nonnegative exchanges lowering the full real peak. A weak improvement suffices if it is strictly inward everywhere or has strict slopes at the contacts hurt by the unit exchange. Complementary halves give an easy improvement directly. The remaining question is whether a suitable move always exists. Neither general exchange descent nor nonattainment is proved here.
+Consequently, for these lengths **any strict first-order improvement of the cell heights** gives ordinary nonnegative exchanges lowering the full real peak. A weak improvement suffices if it is strictly inward everywhere or has strict slopes at the contacts hurt by the unit exchange. Complementary halves give an easy improvement directly. At any length, one run of three positive maximizing shifts with all other positive maxima isolated admits ordinary descent on a palindrome, without a rank test. The remaining question is whether a suitable move always exists. Neither general exchange descent nor nonattainment is proved here.
 
 [Problem and normalization](README.md) · [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Exact checker](check_palindrome_span.py)
 
@@ -131,14 +131,79 @@ For these full symmetric spans a failure of ordinary descent requires **one prob
  \begin{aligned}
  g_i&=\tfrac12\sum_j\lambda_j(\sigma_{i-j}+\sigma_{i+j}),
  &\max_{a_i=1}g_i&\le\min_{a_i=0}g_i,
- \\
- \sum_j j\lambda_j&\lt L-4m,
+ \\ \sum_j j\lambda_j&\lt L-4m,
  &\sum_{j:B_{V_1}(j)>0}\lambda_j&>0 .
  \end{aligned}
 ```
 Indeed, every balanced inward direction is a nonnegative sum of transfers from one red cell to one blue cell. Use as the rows of a matrix the contact slopes of each transfer averaged over signs, one row per positive contact. A probability with nonnegative weighted slopes on every transfer gives precisely the separation of $`g_i`$ displayed above.
 
 For any prescribed list of rows, a nonnegative combination of columns weakly decreasing every row and strictly decreasing the listed ones can be rescaled to decrease those by at least one. By Farkas' lemma, failure gives a separating probability charging the list. Averaged slopes are enough since one can reflect and average the direction. Apply this with the list of contacts hurt by $`V_1`$. The first weak test gives the positive-mass conclusion. For the second test, a strictly inward weak move can be rescaled to be $`\sigma`$ plus an inward balanced move and conversely. Failure now gives a separating probability with strictly positive weighted slope on $`\sigma`$, which gives the mean bound. Average these two probabilities. Both have nonnegative weighted slope on $`\sigma`$, so both strict conclusions persist. This condition only screens first moves. Such a probability need not obstruct nonlinear descent.
+
+## A run of three and arbitrarily many isolated maxima
+
+**Theorem, no rank or prime hypothesis.** For every balanced palindrome with one run of three consecutive positive maximizing shifts and all its other positive maxima isolated, ordinary integer distance exchanges strictly lower the full peak.
+
+More generally suppose a nonnegative combination of integer columns has slope at most $`b_0>0`$ at one positive contact $`j`$ and at most $`-2b_0`$ at all the other positive contacts. Then some nonnegative combination has strictly negative slopes at every contact. Apart from the starting combination we need only the uniform direction and the columns at the positive contacts.
+
+We prove a restriction on the concentration of any obstruction. Test just the uniform direction $`\sigma`$ and the columns at the positive contacts. If a probability $`\lambda`$ on the positive contacts makes every one of these weighted slopes nonnegative, then
+```math
+ \lambda_j\lt 2/3 \quad\text{at each positive contact }j .
+ \tag{3}
+```
+The general claim follows by finite minimax after adding the starting combination. Its average slope would be at most $`(3\lambda_j-2)b_0\lt0`$. All columns are symmetric, so the negative contacts are included. A small positive step preserves the box, and the real peak falls by interpolation.
+
+For the triple, name the end color red. Use the [unit slope identity](run-propagation.md#the-propagation-step)
+```math
+ B_{V_1}(k)=-2(2m-C(k-1)-C(k+1))-(a_k-a_{k-1})
+```
+at positive contacts. Every isolated contact costs at least three units of decrease. Each end of the triple decreases by at least one. If the center slope is nonpositive, add a sufficiently small positive multiple of its own distance column, which has strictly negative slope there. Otherwise the center slope is one, so the cut at the center drops from red to blue. Neither adjacent cut can also drop. Thus each end decreases by at least two, giving the claim with $`b_0=1`$.
+
+### Why an atom of two thirds is impossible
+
+Use the [unlike-neighbor counts](contact-averaging.md#a-test-on-the-cells) $`d_s(i)`$ at distance $`s`$ and write $`h_s(i)`$ for half the number of on-board neighbors at that distance. For a positive contact $`s`$ we have $`\sum_i d_s(i)=4m`$ since both signs maximize. Also $`V_s=\sigma d_s`$ entrywise. Averaging the two equal signed slopes gives
+```math
+ B_{V_s}(k)=\langle d_s,h_k-d_k\rangle .
+ \tag{4}
+```
+A second useful bound for positive contacts is
+```math
+ B_{V_j}(k)+\langle h_j,d_k\rangle
+ \le 2(C(k+j)+C(k-j))\le 4m .
+ \tag{5}
+```
+Indeed, with $`P_j f(i)=(f_{i-j}+f_{i+j})/2`$, on the board we have $`V_j=2(P_j a-h_j a)=2(h_j b-P_j b)`$. Insert the first expression in $`[V_j,b]_k`$ and the second in $`-[a,V_j]_k`$. Average over signs. The subtracted terms give $`\langle h_j,d_k\rangle`$, and extending the two nonnegative product sums to all cells gives the right side of (5). This uses the same intermediate-cell count as the [earlier endpoint inequality](plateau-exchanges.md#a-necessary-condition-on-sums-of-maximizing-shifts).
+
+Suppose $`\lambda_j\ge2/3`$. The uniform slope gives $`2j/3\le L-4m`$. We use $`n/m\lt8/3`$ from [White, Theorem 1](https://arxiv.org/pdf/2201.05704#page=2). Hence $`j\lt n`$. On the outer $`j`$ cells at each end, together denoted by $`E`$, we have $`h_j=1/2`$. Everywhere else on board $`h_j=1`$. Now (5) gives
+```math
+ B_{V_j}(k)\le 2m,\qquad
+ B_{V_j}(k)=2m\ \Longrightarrow\ d_k=0\ \text{off }E .
+```
+Meanwhile $`B_{V_j}(j)\le-m`$ by the [diagonal bound](plateau-exchanges.md#exchanging-the-colors-of-pairs-at-distance-s). Nonnegativity of the weighted slope forces $`\lambda_j=2/3`$ and equality at the diagonal and at each other contact of positive weight.
+
+Here is what diagonal equality requires. In the middle, exactly $`2C(2j)`$ cells have $`d_j=1`$, since their two neighbors differ. Let $`r`$ count those with $`d_j=2`$. On $`E`$ the entries are zero or one with total $`4m-2C(2j)-2r`$. Thus (4) gives
+```math
+ -m=B_{V_j}(j)=C(2j)-2m-r .
+```
+Consequently $`r=0`$ and $`C(2j)=m`$. In particular $`\sum_E d_j^2=\sum_E d_j=2m`$, and $`L-2j\ge2m`$ because both signs at distance $`2j`$ maximize. Thus $`j\le n-m\lt5m/3`$.
+
+Let $`\rho`$ be the conditional probability on the other contacts. Put $`d=\sum_k\rho_k d_k`$, $`h=\sum_k\rho_k h_k`$ and $`v=\sum_k\rho_k V_k`$. By equality off the diagonal, $`d`$ is supported in $`E`$ with sum $`4m`$. Three times the weighted slope of $`v`$ is therefore
+```math
+ \begin{aligned}
+ 0&\le 2\langle d,h_j-d_j\rangle+\langle d,h-d\rangle
+ \\ &\le 8m-2\langle d,d_j\rangle-\langle d,d\rangle
+ \\ &=10m-\sum_{i\in E}(d(i)+d_j(i))^2
+ \\ &\le 10m-\frac{(6m)^2}{2j}\lt0 .
+ \end{aligned}
+```
+Here we used $`h\le1`$ and then Cauchy–Schwarz. This proves (3), including the strict endpoint.
+
+### An ordinary two-distance example
+
+Take the first half below and append its reversal.
+```text
+1101111110011111010000010010000100
+```
+Every cell belongs to a maximizing pair. The positive contacts are $`4,15,16,17,21,34`$ at peak 15. The slopes of $`V_1`$ are $`(-10,-4,1,-7,-4,-18)`$ and those of $`V_{16}`$ are $`(6,-3,-23,-8,-12,-24)`$. Each raises one peak to first order. The combination $`a+(V_1+V_{16})/8`$ has peak $`956/64`$ at $`\pm4`$.
 
 ## Two examples with missing cyclic directions
 
@@ -156,4 +221,4 @@ Write $`Q`$ for the change from swapping neighbors in the disjoint pairs startin
 
 For the first word $`\Phi_{17}`$ divides $`A`$, and for the second $`\Phi_{34}`$ divides $`A`$. In each example the corresponding polynomial divides neither $`d`$ nor $`x`$. Every cyclic column $`V_s+V_{L-s}`$ vanishes at those roots. This proves that the displayed directions are unavailable in the cyclic span. We do not rule out other cyclic moves for these words.
 
-Run `python3 -I -O -B check_palindrome_span.py` in this directory. The checker uses rational elimination on the ordinary columns to implement $`b-x/256`$ with nonnegative weights. It recomputes the exact peaks at every signed knot. They are $`1047966/65536`$ at $`\pm15`$ and $`1044918/65536`$ at $`\pm3`$ respectively. The cyclic, ordinary and forward-minus-backward ranks in both examples are 25, 33 and 34 respectively. The checker also tests (1) on symmetry bases for all 350 balanced palindromes of length at most 20. It checks the rank bounds on the 232 of these covered by the theorem. These finite checks illustrate the argument. They are independent of the proof for general $`p`$.
+Run `python3 -I -O -B check_palindrome_span.py` in this directory. The checker uses rational elimination on the ordinary columns to implement $`b-x/256`$ with nonnegative weights. It recomputes the exact peaks at every signed knot. They are $`1047966/65536`$ at $`\pm15`$ and $`1044918/65536`$ at $`\pm3`$ respectively. The cyclic, ordinary and forward-minus-backward ranks in both examples are 25, 33 and 34 respectively. The checker also tests (1) on symmetry bases for all 350 balanced palindromes of length at most 20. It checks the neighbor inequalities (4) and (5) on those boards, verifies the two-distance example, and checks the rank bounds on the 232 of these covered by the theorem. These finite checks illustrate the argument. They are independent of the proof for general $`p`$.

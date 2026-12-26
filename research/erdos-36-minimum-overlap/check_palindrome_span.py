@@ -48,6 +48,61 @@ def root(a, sign):
     )
 
 
+def contact_bounds(a):
+    n = len(a) // 2
+    c = counts(a)
+    m = max(c.values())
+    K = [j for j in c if j > 0 and c[j] == m]
+    D = {j: list(map(abs, exchange(a, j))) for j in K}
+    H = {j: [int(i >= j) + int(i + j < 2 * n) for i in range(2 * n)] for j in K}
+    for j in K:
+        v = exchange(a, j)
+        require(sum(D[j]) == 4 * m, "unlike endpoints")
+        if j < n:
+            r = D[j].count(2)
+            require(slopes(a, v, j) == c[2 * j] - 2 * m - r, "diagonal")
+        for k in K:
+            twice = 2 * slopes(a, v, k)
+            require(
+                twice
+                == sum(
+                    d * (h - 2 * f) for d, h, f in zip(D[j], H[k], D[k], strict=True)
+                ),
+                "slope count",
+            )
+            correction = sum(h * f for h, f in zip(H[j], D[k], strict=True))
+            require(
+                twice + correction <= 4 * (c.get(j + k, 0) + c[k - j]), "cross bound"
+            )
+            if j < n and twice == 4 * m:
+                require(not any(D[k][j : 2 * n - j]), "boundary support")
+    return K
+
+
+def triple():
+    half = "1101111110011111010000010010000100"
+    a = list(map(int, half + half[::-1]))
+    size = len(a)
+    K = contact_bounds(a)
+    require(K == [4, 15, 16, 17, 21, 34] and counts(a)[16] == 15, "triple contacts")
+    covered = {
+        j for k in K for i in pairs(size, k) if a[i] != a[i + k] for j in (i, i + k)
+    }
+    require(len(covered) == size, "triple coverage")
+    v, w = exchange(a, 1), exchange(a, 16)
+    require([slopes(a, v, k) for k in K] == [-10, -4, 1, -7, -4, -18], "unit slopes")
+    require([slopes(a, w, k) for k in K] == [6, -3, -23, -8, -12, -24], "center slopes")
+    y = add(a, add(v, w), 8)
+    require(min(y) >= 0 and max(y) <= 8 and sum(y) == 4 * size, "triple box")
+    score = {k: sum(y[i] * (8 - y[i + k]) for i in pairs(size, k)) for k in counts(a)}
+    peak = max(score.values())
+    require(
+        peak == 956 < 15 * 64 and {k for k in score if score[k] == peak} == {-4, 4},
+        "triple peak",
+    )
+    print("triple, peak numerator / denominator", peak, 64)
+
+
 def check_small():
     tested = eligible = 0
     for p in (1, 2, 3, 4, 5):
@@ -55,6 +110,7 @@ def check_small():
         for left in words(n, p):
             a = left + left[::-1]
             tested += 1
+            contact_bounds(a)
             e = len(a) - 1
             theorem = p in (3, 5) and any(a[i] == a[i + n] for i in range(n))
             eligible += theorem
@@ -90,6 +146,7 @@ def example(half, sign, h, scale, K, adverse, initial, final, numerator, lag):
     require(size == 68 and sum(a) == n, half)
     c = counts(a)
     m = max(c.values())
+    require(contact_bounds(a) == K, "positive lags")
     require(
         m == 16 and {k for k in c if c[k] == m} == set(K + [-j for j in K]), "contacts"
     )
@@ -160,6 +217,7 @@ def example(half, sign, h, scale, K, adverse, initial, final, numerator, lag):
 
 if __name__ == "__main__":
     check_small()
+    triple()
     example(
         "1101100011110011010111110010000000",
         1,
