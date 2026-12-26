@@ -4,10 +4,15 @@
 
 ```math
 \#\{c\in A:T\setminus(2h-1)(A\setminus\{c\})\text{ is infinite}\}
-\ \lt\ 2^{(64h)^{2(h-1)^2}}.
+\ \lt\ 2\big(16(h-1)^2\big)^{2^h}.
 ```
 
-The iterated base-two logarithm of this upper bound is $`2(h-1)^2\log_2(64h)`$. We also give a more precise finite bound $`2PN`$ below.
+The iterated base-two logarithm of the bound is
+
+```math
+h+\log_2\!\left(4+2\log_2(h-1)+2^{-h}\right)
+=h+O(\log\log h).
+```
 
 Sums use exactly the stated number of terms with repetitions allowed. This includes translatable semigroups as in the [uniform extension](extension.md). We count both deletions that destroy the basis and those that raise the order past $`2h-1`$.
 
@@ -15,7 +20,7 @@ The [uniform argument](extension.md) gives a finite bound by iterating finite pr
 
 The [first cubic bound](https://github.com/Clear1nsight/solved-conjectures/blob/2fb8f91979d5a53eccdd9d0d9d6b7e255791ae47/research/grekos-exact-order/density.md) used grid expansion to reduce that exponent to $`23m^3`$. A [refinement](https://github.com/Clear1nsight/solved-conjectures/blob/553e4e766aeea73dbb68e6063b0387c8642e1d01/research/grekos-exact-order/density.md) counted present points on mixed lines and gave $`10m^3`$. The [centered construction](https://github.com/Clear1nsight/solved-conjectures/blob/be65193003fbaadcf98b758d9b985b02dd9aba82/research/grekos-exact-order/density.md) reached half the grid from its middle and gave $`m^3/4+O(m^{8/3})`$.
 
-The key change here is that the terms inserted into the array can come from all of $`A`$. For any finite table of offsets $`u_w`$, the basis hypothesis gives a single $`z`$ such that $`z-u_w\in hA`$ for every label $`w`$. We can therefore realize the entire table up to translation in $`h`$ steps, independently of its dimension. The final line argument still uses the prescribed marks from the set of bad deletions.
+The [previous offset-table proof](https://github.com/Clear1nsight/solved-conjectures/blob/2fd7a874244f0ef07b9fc321ea48c6d313bd6aa0/research/grekos-exact-order/density.md) used the basis hypothesis to insert arbitrary offsets in $`h`$ steps up to translation. It still matched whole sets of labels, giving an iterated logarithm of $`2m^2\log_2(64h)`$. Here we count individual pairs of labels and tuples. This gives a density guarantee independent of the number of labels. We apply it to a large finite box and compare it with an upper bound obtained from a single direction in a maximal set of represented labels.
 
 [Bienvenu, Girard and Lê, Theorem 9](https://ems.press/content/serial-article-files/37164?nt=1#page=9) give much smaller bounds for orders **strictly greater than** $`2h`$. Here deletions of order exactly $`2h`$ also count. The paragraph preceding that theorem mentions $`h^2`$ for orders above $`S_G(h)`$ in a group, citing [Lambert, Lê and Plagne, proof of Theorem 7](https://arxiv.org/pdf/1508.02662#page=21). The cited argument obtains $`2h-i`$ with $`i=0`$ allowed, so that step only gives the threshold $`2h`$.
 
@@ -23,207 +28,132 @@ At $`h=3`$ an [earlier argument](https://github.com/1337isnot1337/solved-conject
 
 ## Parameters and omissions
 
-Set
+Put
 
 ```math
-\begin{gathered}
-d=(2m+1)(m-1),\qquad P=3d,\qquad G=(m+1)^d,\qquad L=m+1,
-\\ J=2P-m+5L,\qquad B=2^{7G},\qquad N=B^{2^{J+1}}.
-\end{gathered}
+D_0=4,\qquad D_{j+1}=4m^2 D_j^2,\qquad N=D_h,\qquad d=6m^2 N.
 ```
 
-Suppose there is a set $`C`$ of $`2PN`$ deletions counted on the left. Split $`C`$ into $`2P`$ disjoint sides of size $`N`$. We use these sides for independent variables and may always choose omissions from the whole pool $`C`$.
+We prove the stronger bound of at most $`d`$ exceptions. Since $`4m^2D_j=(16m^2)^{2^j}`$ by induction, this gives the displayed estimate. Suppose for a contradiction that we have a set $`C`$ of $`d+1`$ exceptional elements. For $`c\in C`$ write $`B_c=A\setminus\{c\}`$. There are infinitely many **omissions** $`n\in T\setminus (2m+1)B_c`$.
 
-Write $`B_c=A\setminus\{c\}`$. An omission at $`c\in C`$ is $`n\in T\setminus(h+m)B_c`$. We can require $`n-y\in hA`$ for finitely many prescribed inputs $`y\in H`$, since each excludes only finitely many choices in $`T`$. At the same time any finitely many outputs of the form $`n+g`$ can be put outside $`mC`$. When in $`mA`$, such outputs have at most $`m-1`$ terms from $`C`$ in any representation.
+For any finite list of inputs $`y\in H`$ we can require $`n-y\in hA`$ throughout the list. For each input we may exclude the finitely many $`n\in T`$ with $`n-y\notin T`$ and the translate $`y+(T\setminus hA)`$. We can simultaneously exclude any prescribed finite set of values of $`n`$. This argument uses only the one-sided translation condition that $`\{n\in T:n-g\notin T\}`$ is finite for each $`g\in H`$.
 
-## Reflection and adding one term
+Here are two uses of an omission. Every list is finite and may contain repeated entries.
 
-In our arrays a tuple carries up to $`G`$ entries, indexed by labels. Each retained entry has a chosen representation in $`mA`$.
+* **Reflection.** Given entries $`y\in mA`$, fix one representation of each. Each uses at most $`m`$ elements of $`C`$, so some $`c\in C`$ is absent from at least half the representations since $`|C|\ge 2m`$. Retain those entries. Choose one omission $`n`$ at $`c`$ with $`n-y\in hA`$ and $`n-c-y\notin mC`$ for every retained entry. Each representation of $`n-y`$ in $`hA`$ must use $`c`$, since otherwise it would combine with $`y\in mB_c`$ to represent $`n`$ in $`(2m+1)B_c`$. Thus $`n-c-y\in mA\setminus mC`$.
+* **Inserting a term.** Suppose for a fixed $`c\in C`$ each entry satisfies $`y\in mB_c`$ and $`y+c\in(m+1)B_c`$. Choose one omission $`n`$ at $`c`$ with $`n-y\in hA`$ for all entries. A representation of $`n-y`$ uses $`c`$ at least once by the preceding argument. If it uses $`c`$ just once, the remaining $`m`$ terms combine with $`y+c`$ to represent $`n`$ without $`c`$. Removing two copies shows that, for $`t=n-2c`$, we have
+  $`t-y+v\in mA`$ at every entry and for **every** $`v\in A`$.
 
-* **Ordinary reflection.** Choose $`c\in C`$ so that at least half the retained tuples avoid $`c`$ in all their chosen representations. Indeed each tuple excludes at most $`mG`$ choices and $`|C|\ge 2mG`$. Drop other tuples. Pick one omission $`n`$ at $`c`$ so that $`n-y\in hA`$ and $`n-c-y\notin mC`$ at all remaining entries $`y`$. Every representation of $`n-y`$ in $`hA`$ must use $`c`$, so $`n-c-y\in mA\setminus mC`$. This negates all entries and adds a common constant, losing no labels at tuples kept.
-* **Adding one term.** Suppose a fixed $`c\in C`$ and a finite list satisfy $`y\in mB_c`$ and $`y+c\in(m+1)B_c`$ at each entry. Pick an omission $`n`$ at $`c`$ with $`n-y\in hA`$ throughout the list. Every representation of $`n-y`$ in $`hA`$ uses $`c`$ at least twice. With just one copy, replacing that copy together with $`y`$ by the second representation gives a forbidden sum. Hence $`n-2c-y\in(m-1)A`$. Add any $`v\in A`$ at each entry, allowing different choices at different labels and tuples. Apply ordinary reflection to this new array. Its retained entries have the form $`z'+y-v`$ with a common $`z'`$, and lie in $`mA\setminus mC`$.
+## One translation for a fraction of any finite table
 
-Each omission is chosen after fixing the finite input list for that operation.
-
-## Counting pairs on a side
-
-Consider all $`r=2P`$ sides, of which $`p`$ have positive sign, $`1\le p\le P`$. At least $`\rho N^r`$ tuples are retained. Each retained tuple $`t`$ has a nonempty subset $`M_t`$ of a common label set of size at most $`G`$. For $`w\in M_t`$ the entries are
+We claim that for any finite nonempty set of labels $`\Lambda`$ and any function $`u:\Lambda\to H`$ there is a $`z`$ with
 
 ```math
-y(t,w)=z+\sum_{i=1}^p x_i-\sum_{i=p+1}^{p+p'} x_i+u_w
-\ \in\ mA\setminus mC,\qquad t=(x_1,\ldots,x_r).
+|\{w\in\Lambda:z+u_w\in mA\}|\ \ge\ |\Lambda|/N.
 ```
 
-Here $`p'`$ counts the negative positions. After reordering the coordinates, the last $`r-p-p'`$ are unused. The offset $`u_w`$ depends only on the label. Indices count separately even when values coincide.
+The denominator is independent of the table size. Equal values at different labels count separately.
 
-Choose for each retained $`t`$ a positive position $`i(t)`$ such that at most $`(m-1)|M_t|/p`$ labels use $`x_{i(t)}`$ in the chosen representations. This follows by summing over the $`p`$ distinct inputs. Partition the retained tuples by $`i(t)`$, $`M_t`$ and all coordinates except $`i(t)`$. There are at most $`p\,2^G N^{r-1}`$ classes. Cauchy–Schwarz on their sizes gives at least
+Choose $`m`$ disjoint subsets of $`C`$ of size $`N`$. A row consists of a label $`w`$ and a tuple $`x=(x_1,\dots,x_m)`$ with one entry from each subset in order. Write $`R=|\Lambda|N^m`$ for the number of rows. Fix one $`b\in T`$ and representations
 
 ```math
-\frac{\rho^2 N^{r+1}}{p\,2^G}
+b-u_w=v_{1,w}+\cdots+v_{h,w},\qquad v_{j,w}\in A.
 ```
 
-ordered pairs $`(t,t')`$ in the same class. Delete pairs for which $`c=x'_{i(t)}`$ equals $`x_{i(t)}`$ or occurs in any chosen representation at $`t`$. This removes at most $`(1+mG)N^r`$ pairs, since $`t`$ and $`c`$ determine $`t'`$. Assume for now
+This is possible by the finite-exclusion argument above and the infinitude of $`T`$.
+
+At stage $`j`$ we retain at least $`R/D_j`$ rows with
 
 ```math
-\rho^2 N\ \ge\ 2P\,2^G(1+mG).
+y(w,x)=s+\sum_{i=1}^m x_i-\sum_{\ell=1}^j v_{\ell,w}\ \in\ mA\setminus mC
 ```
 
-At least half the lower bound on ordered pairs remains. There are at most $`pN`$ candidates for $`c`$, so one of them works for at least $`\rho^2 N^r/(2p^2 2^G)`$ distinct first tuples.
+for one common $`s`$. For stage zero, start with the $`m`$-term sums of the tuple coordinates and reflect twice. At least a quarter of all rows remain, with the original sign restored.
 
-At each such $`t`$ keep the labels where the representation at $`t'`$ avoids $`c`$. At most $`(m-1)|M_t|/p`$ labels are lost since $`i(t')=i(t)`$ and $`M_{t'}=M_t`$. For a surviving label $`w`$ we have
+For $`j\lt h`$ put $`k=D_j`$. Choose an $`m`$-term representation of each retained value. It omits at least one of the $`m`$ distinct coordinates of its tuple, since otherwise the value would lie in $`mC`$. Some index $`i`$ therefore gives a set $`S`$ of at least $`R/(mk)`$ rows whose representations omit their own $`x_i`$.
+
+Partition $`S`$ by the label and all coordinates except $`i`$. There are at most $`R/N`$ classes. By Cauchy–Schwarz, they contain at least $`N|S|^2/R`$ ordered pairs within classes, counting the diagonal. For each first row discard the partners whose $`i`$-th coordinate $`c`$ equals $`x_i`$ or occurs in the first row's chosen representation. At most $`m+1`$ partners per first row are discarded. Since
 
 ```math
-y(t,w)\in mB_c,\qquad
-y(t,w)+c=y(t',w)+x_{i(t)}\in(m+1)B_c.
+N\ge D_{j+1}=4m^2 k^2\ge 2(m+1)mk,
 ```
 
-Thus the second operation gives the entries with $`-v`$ added, up to a common translation. We can take $`v`$ to be a previously unused coordinate of the tuple or prescribe one value $`v_w\in A`$ for each label. After this insertion we may reflect once more to negate the resulting entries, again up to a common translation. Either choice of sign now has output density at least
+at least half the pair lower bound remains. One fixed choice of $`c`$ works for at least $`|S|^2/(2R)\ge R/(2m^2k^2)`$ distinct first rows, because $`c`$ and a first row determine its partner.
+
+For such a pair with values $`y,y'`$, we have $`y\in mB_c`$, and the partner avoids its own coordinate $`c`$. Thus $`y+c=y'+x_i\in(m+1)B_c`$. Insert $`v_{j+1,w}`$ by the second operation above and reflect once. The resulting entries have the form $`y-v_{j+1,w}`$ plus a common constant. At least $`R/(4m^2k^2)=R/D_{j+1}`$ rows remain, proving the induction.
+
+At stage $`h`$ some fixed tuple has at least $`|\Lambda|/N`$ retained labels by averaging. The common translation $`s+\sum_i x_i-b`$ proves the claim.
+
+## A maximal set of represented labels
+
+Choose distinct $`a_1,\ldots,a_d,e\in C`$. Take the label set $`\Lambda=\{0,\ldots,d-1\}^d`$ of size $`M=d^d`$. Call a table $`u`$ admissible if for each $`i`$ there is a permutation $`p_i`$ of the labels and an exceptional set $`F_i`$ of size at most $`M/d`$ with
 
 ```math
-\frac{\rho^2}{8p^2 2^G}.
+u_{p_i w}=u_w+a_i-e \qquad(w\notin F_i).
 ```
 
-The optional reflection preserves the labels at retained tuples. We use the insertion only with $`p\ge m`$, so every retained tuple still has a label.
+For example $`u_w=\sum_i w_i(a_i-e)`$ works by cyclically increasing coordinate $`i`$, with the top face as $`F_i`$. Also $`-u`$ is admissible whenever $`u`$ is, using $`p_i^{-1}`$ and $`p_i F_i`$.
 
-## Filling a grid of labels
+Maximize $`|W|`$ over $`W\subseteq\Lambda`$ for which some admissible table $`u`$ and some $`z\in H`$ satisfy $`y_w=z+u_w\in mA`$ throughout $`W`$. There are finitely many possible subsets. The preceding claim and the example give $`|W|\ge M/N`$.
 
-Set
+### Choosing one direction by averaging
+
+For each direction $`i`$, remove from $`W`$ all labels in $`F_i`$ and those failing either condition
 
 ```math
-\epsilon=(m-1)/P,\qquad q=1-\epsilon.
+y_w\in mB_{a_i},\qquad y_w+a_i\in(m+1)B_{a_i}.
 ```
 
-Start with sums from $`m`$ sides and a single label. Reflect twice. A translate of these sums lies in $`mA\setminus mC`$ on at least a quarter of the tuples. Then proceed as follows.
+Over all directions, the face removals total at most $`M`$. For the first condition there are at most $`mM`$ failures, since each $`w\in W`$ has one representation using at most $`m`$ marks. For the second condition outside the face, put $`v=p_iw`$. Then $`y_w+a_i=y_v+e`$ has an $`(m+1)`$-term representation by appending $`a_i`$ to the one for $`y_w`$. For each target $`v`$ where $`y_v+e\in(m+1)A`$, fix one such representation. At most $`m+1`$ marks occur in it, and for each direction there is just one possible preimage of $`v`$. Thus the second condition adds at most $`(m+1)M`$ failures, even though $`v`$ need not belong to $`W`$.
 
-1. Insert $`P`$ negative coordinates, one per step. Throughout, $`p=m`$ and the unique label cannot be lost at any retained tuple. Choose the reversed sign on the last insertion.
-2. There are now $`P`$ positive positions and $`m`$ negative positions. Insert the remaining $`P-m`$ negative coordinates. From here on, even after a reflection interchanges the signs, there are $`P`$ positions of each sign. Each insertion therefore keeps at least a fraction $`q`$ of the labels at a retained tuple.
-3. Copy each surviving entry to all $`G`$ labels in $`\mathcal G=\{0,\ldots,m\}^d`$. Choose distinct $`a_1,\ldots,a_d,e\in C`$. This is possible since $`d+1\le2P\le|C|`$. We want the offsets
+Some direction leaves a set $`V\subseteq W`$ satisfying both conditions and
 
 ```math
-u_w=-\sum_{i=1}^d\big(w_i a_i+(m-w_i)e\big).
+d(|W|-|V|)\le(2m+2)M.
 ```
 
-### Any finite table of offsets in one batch
+Fix it and write $`c=a_i`$, $`p=p_i`$ and $`F=F_i`$. By insertion, one $`t`$ works for all $`w\in V`$ and all $`v\in A`$ in $`t-y_w+v\in mA`$.
 
-For each $`w`$ the set of $`z\in T`$ with $`z-u_w\notin hA`$ is finite. Indeed we may exclude the finitely many $`z`$ with $`z-u_w\notin T`$ and the translate $`\{u_w\}+(T\setminus hA)`$. Exclude these sets simultaneously for all labels. Since $`T`$ is infinite, we can choose a single remaining $`z`$ and fix representations
+### Exits and short runs
+
+Let $`X=\{w\in V:w\notin F,\ pw\notin V\}`$. Using $`v=c`$ at all of $`V`$ and $`v=e`$ at $`X`$ gives
 
 ```math
-z-u_w=v_{1,w}+\cdots+v_{L,w},\qquad v_{j,w}\in A,\qquad L=h.
+(t-z+c)-u_w\in mA\quad(w\in V),\qquad
+(t-z+c)-u_{pw}\in mA\quad(w\in X).
 ```
 
-At step $`j`$ subtract $`v_{j,w}`$ at every surviving label $`w`$ and keep the original signs. These terms are fixed independently of the tuple, so each positive position still satisfies the replacement identity in the pair count. A term may equal the candidate chosen for that step. It enters only after the two copies of the candidate have been removed.
+The sets $`V`$ and $`pX`$ are disjoint and $`|pX|=|X|`$. Since $`-u`$ is admissible, maximality gives $`|V|+|X|\le |W|`$.
 
-After $`L`$ insertions each surviving tuple retains at least $`q^L G`$ labels. At each retained label the total offset is $`u_w-z`$. Absorb $`-z`$ into the common translation. The resulting array has precisely the required offsets on its surviving labels. Different labels may give equal group values.
-
-## Why the surviving sets must expand
-
-Fix any retained tuple with these offsets. Write $`W`$ for its set of surviving labels. For some $`z_0`$ the entries $`s(w)=z_0+u_w`$ lie in $`mA\setminus mC`$ for $`w\in W`$.
-
-Every axis-parallel line entirely in $`W`$ must have a point whose chosen representation uses its own mark. Otherwise, in direction $`i`$, let $`s`$ be the entry at $`w_i=m`$. At $`w_i=m-j`$ the value is $`s+ja_i-je`$. Appending $`j`$ copies of $`e`$ gives
+Every $`w\in V`$ must satisfy $`p^j w\in F\cup X`$ for some $`0\le j\lt m`$. Otherwise the first $`m`$ steps stay in $`V`$ and obey the shift equation. For $`s=y_w`$ we would have
 
 ```math
-s+ja_i\in(m+j)B_{a_i}\qquad(0\le j\le m).
+s+jc=y_{p^j w}+je\in(m+j)B_c\qquad (0\le j\le m),
 ```
 
-Choose an omission $`n`$ at $`a_i`$ with $`n-s\in hA`$ and $`n-s\ne ha_i`$. A representation of $`n-s`$ has some $`j\le m`$ copies of $`a_i`$. Keep its other terms and append the representation of $`s+ja_i`$. This contradicts the omission.
+since $`e\ne c`$. Choose an omission $`n`$ at $`c`$ with $`n-s\in hA`$ and $`n\ne s+hc`$. The number $`j`$ of copies of $`c`$ in an $`h`$-term representation of $`n-s`$ is then at most $`m`$. Combine the remaining $`h-j`$ terms with the representation of $`s+jc`$ to get $`n\in(2m+1)B_c`$, a contradiction.
 
-Write $`W^+`$ for the closed neighborhood of $`W`$, including all grid points one unit away along a single axis. Let $`\partial W=W^+\setminus W`$. Each present point can account for at most $`m-1`$ complete lines, one per distinct mark in its representation. Every mixed line, meaning one that meets both $`W`$ and its complement, contains a point of $`\partial W`$. Each such boundary point lies on at most $`d`$ lines.
-
-Count incidences of present points with lines. A complete line contributes $`m+1`$ incidences. A mixed line contributes at most $`m`$. Hence
+The time $`j`$ and the label $`p^j w`$ recover the start since $`p`$ is a permutation. Hence $`|V|\le m(|F|+|X|)`$. Putting the estimates together,
 
 ```math
-d|W|\ \le\ (m+1)(m-1)|W|+md|\partial W|.
+\begin{aligned}
+d|W|
+&\le (2m+2)M+m\big(M+d(|W|-|V|)\big)
+\\ &\le (2m^2+5m+2)M\le 5m^2 M.
+\end{aligned}
 ```
 
-Since $`d-(m+1)(m-1)=m(m-1)`$, this gives
-
-```math
-|W^+|\ \ge\ \left(1+\frac{m-1}{d}\right)|W|
-=(1+3\epsilon)|W|.
-```
-
-The estimate applies even when very few labels survive.
-
-## A round of expansion
-
-There are at most $`2^G`$ possible label sets. Keep only tuples with the most frequent set $`W`$. This costs a factor of at most $`2^G`$ in density, which we include in the next insertion. For every $`w'\in W^+`$ choose a predecessor $`w\in W`$ and elements $`v_{w'},v'_{w'}\in A`$ with
-
-```math
-u_{w'}=u_w-v_{w'}+v'_{w'}.
-```
-
-For an increase in coordinate $`i`$ take $`a_i,e`$ in that order, and for a decrease reverse them. At an unchanged point take $`e,e`$. Relabel every retained tuple by $`W^+`$, copying the entry of the chosen predecessor to each new label. Several labels may copy the same entry. The choices depend only on the new label, so the replacement identity in the pair count still holds.
-
-Subtract $`v`$ and negate, then subtract $`v'`$ and negate again. The signed coordinate part returns to its original value. Up to a common translation, each remaining entry now has the required offset $`u_{w'}`$. These two insertions leave at least $`q^2|W^+|`$ labels per retained tuple. The minimum guaranteed number of labels has thus increased by a factor of at least $`q^2(1+3\epsilon)`$.
-
-Repeat for $`2L`$ rounds. There are $`P+(P-m)+L+2(2L)=J`$ insertions in all.
-
-## Checking the two counts
-
-For the tuple count we have $`m\le d\le P\le6(m+1)^2\le (m+1)^5\le G`$, since $`m\ge2`$ and $`d\ge5`$. Put
-
-```math
-C_1=2P\,2^G(1+mG),\qquad C_2=4P^2 2^G.
-```
-
-Both are at most $`4G^3 2^G\le 2^{4G}`$ by $`2G\le 2^G`$. Thus $`2\cdot 2^{2G} C_i\le B`$ for both costs. Also $`N\ge B\ge C_1\ge 2mG`$.
-
-After $`j`$ insertions we may use the density
-
-```math
-\rho_j=B^{1-2^{j+1}}.
-```
-
-Indeed $`\rho_0\le 1/4`$. Before the next insertion we may choose a common label set, leaving density $`\rho\ge\rho_j/2^G`$. For $`0\le j\lt J`$ we have $`\rho_j^2N\ge B^2`$, so $`\rho^2N\ge C_1`$ as required for pairing. Even with the extra reflection, the output density is at least
-
-```math
-\frac{\rho^2}{2C_2}\ \ge\ \frac{\rho_j^2}{B}=\rho_{j+1}.
-```
-
-Thus at least one tuple survives. For the label count this tuple has at least
-
-```math
-q^L G\,\big(q^2(1+3\epsilon)\big)^{2L}
-=G\big(q^5(1+3\epsilon)^2\big)^L
-```
-
-labels. Here $`0\lt\epsilon=1/(3(2m+1))\le1/15`$. Consequently
-
-```math
-q^2(1+3\epsilon)=1+\epsilon-5\epsilon^2+3\epsilon^3
-\ge 1+\frac{2\epsilon}{3}
-```
-
-and
-
-```math
-q^5(1+3\epsilon)^2
-\ge q\left(1+\frac{2\epsilon}{3}\right)^2
-=1+\frac{\epsilon}{9}(3-8\epsilon-4\epsilon^2)\gt1.
-```
-
-The tuple would have more than $`G`$ labels. Hence there are fewer than $`2PN`$ bad deletions.
-
-Finally $`2P\le 2^G`$, $`J=12m^2-2m-1`$, and $`d\le2m^2`$, so
-
-```math
-\log_2(2PN)\le G+7G\,2^{J+1}
-\le 2^{J+4}G
-\le 2^{12m^2}(m+1)^{2m^2}
-=(64h)^{2m^2}.
-```
-
-This proves the stated estimate. It implies the earlier uniform bound $`2^{2^{10m^3}}`$ at every order since $`h=m+1\le2^m`$ and $`2m^2(6+m)\le10m^3`$.
+But $`d=6m^2N`$ and $`|W|\ge M/N`$. This contradiction proves the bound.
 
 ## Verification and scope
 
-The [earlier Lean proof](../../lean/Conjectures/GrekosUniformBound.lean) gives an existential constant. Here the bound is explicit. The new proof reuses the earlier definitions, reflection facts, repair argument and translatable-semigroup lemma.
+The [earlier Lean proof](../../lean/Conjectures/GrekosUniformBound.lean) gives an existential bound. The proof here reuses the definitions and finite-exclusion lemmas of [GrekosGrowthUniform](../../lean/Conjectures/GrekosGrowthUniform.lean), together with the [translatable-semigroup lemma](../../lean/Conjectures/GrekosGrowthTranslatable.lean).
 
-- [GrekosDensityBound.lean](GrekosDensityBound.lean) proves the sharper count $`2PN`$ under the condition that for every $`g\in H`$ only finitely many $`n\in T`$ have $`n-g\notin T`$ (`relative_bound`). The theorems `uniform_rate` and `semigroup_rate` give the displayed bound for the group and translatable semigroup settings.
-- [GrekosDensityNat.lean](GrekosDensityNat.lean) transports the statement to $`\mathbb N`$, including finite complements and exact sumsets. The theorem `nat_rate` takes only $`h\ge3`$, $`A\subseteq\mathbb N`$ and cofiniteness of $`hA`$.
-- [GrekosDensity.lean](GrekosDensity.lean) verifies the numerical inequalities `pool_rate` and `pool_size`. All three earlier conclusions with inner exponent $`10m^3`$ remain available.
-
-The [pair count](GrekosDensityPairs.lean) and [choice of an insertion](GrekosDensityCandidate.lean) use [the numerical estimates](GrekosDensity.lean) with $`Q=p\,2^G N^{r-1}`$, $`R=pN`$ and $`b_{\mathrm{drop}}=(1+mG)N^r`$. The function `D` gives $`1/\rho_j`$. In [the construction](GrekosDensityMoves.lean) all $`2P`$ sides are present from the start. An unused coordinate has coefficient zero. Initially the entries repeat the same value across the grid. One surviving label per tuple suffices until the [grid shifts](GrekosDensityShifts.lean) start, at which point we copy that entry to every label. The theorem `attach_offsets` realizes any prescribed offset function on the label set in $`m+1`$ insertions. The [line argument](GrekosDensityGrid.lean) forces expansion. Its count includes the boundary itself on the left, which gives the same mixed-line estimate after subtraction. The [common label set](GrekosDensityThin.lean), [two insertions with sign changes](GrekosDensityExpand.lean) and [strict gain](GrekosDensityGain.lean) combine in the [iteration](GrekosDensityRounds.lean).
+* [GrekosScalarParams](GrekosScalarParams.lean) proves the closed form, the parameter inequalities and `compare_rates`. The last theorem verifies that the new bound implies the earlier offset-table and cubic bounds at every order.
+* [GrekosScalarSeed](GrekosScalarSeed.lean) proves the arbitrary-table statement `seed` via the [pair count](GrekosScalarPairs.lean) and [reflections](GrekosScalarReflect.lean). The pair count computes the first two moments by swapping a coordinate with a proposed replacement.
+* [GrekosScalarBox](GrekosScalarBox.lean) constructs the box and maximizes over admissible tables. It uses the [exclusion count](GrekosScalarRepair.lean) and the [run bound](GrekosScalarRun.lean). The latter works for arbitrary [coordinate permutations](GrekosScalarAxes.lean) satisfying the stated shift and face bounds.
+* [GrekosScalarBound](GrekosScalarBound.lean) proves the bound of at most $`d`$ under one-sided translation (`relative_bound`) and the displayed bound for translation invariance up to finite differences (`uniform_rate`) and translatable semigroups (`semigroup_rate`).
+* [GrekosScalarNat](GrekosScalarNat.lean) transfers the entire exceptional set to the nonnegative integers in $`\mathbb Z`$. The theorem `nat_rate` assumes only $`h\ge3`$, $`A\subseteq\mathbb N`$ and cofiniteness of $`hA`$.
 
 From the repository root with the pinned Lean and Mathlib dependencies built, run
 
@@ -232,6 +162,6 @@ cd lean
 lake env bash ../research/grekos-exact-order/verify_density.sh
 ```
 
-The [script](verify_density.sh) compiles five existing modules and the sixteen density modules from source with warnings treated as errors. It checks seven deletion bounds and one parameter estimate against their stated hypotheses, audits 42 public theorems for axioms and replays the modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`.
+The [script](verify_density.sh) compiles three existing modules and the eleven new modules from source with warnings treated as errors. It checks the signatures of four deletion bounds, two parameter estimates and the arbitrary-table result, audits 21 public theorems for axioms and replays all fourteen modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`. The asymptotic description above is an interpretation of the verified integer formula.
 
 OpenAI Codex developed this refinement for Clear1nsight. Earlier Codex reviews checked the fifth-power estimate, the first cubic argument and the stated thresholds in the primary sources. The general exact-order question remains open.

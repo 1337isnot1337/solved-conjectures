@@ -1,10 +1,10 @@
-import GrekosDensityBound
+import GrekosScalarBound
 
 /-! The one-sided natural number case of the quantitative deletion bound.
 Embedding into the integers preserves the exact lengths of sums and the
 entire set of exceptional deletions, including deletions that destroy the basis. -/
 
-namespace GrekosDensity
+namespace GrekosScalar
 open Pointwise
 open scoped symmDiff
 
@@ -58,7 +58,7 @@ theorem nat_exceptions (A : Set ℕ) (k : ℕ) :
 /-- Quantitative exceptional-deletion bound for asymptotic bases of ℕ. -/
 theorem nat_pool {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < (2 * P (h-1)) * N (h-1) := by
+    E.Finite ∧ E.ncard < dim (h-1) + 1 := by
   have hi : Function.Injective Int.ofNatHom := Int.ofNat_injective
   have hb := base.image Int.ofNatHom
   rw [Set.image_sdiff hi, Set.image_nsmul] at hb
@@ -67,20 +67,13 @@ theorem nat_pool {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h �
   rw [Set.ncard_image_of_injective _ hi] at sz
   exact ⟨fin.of_finite_image hi.injOn, sz⟩
 
-/-- The uniform estimate for all orders. -/
-theorem nat_bound {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
-    let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^(2^(10*(h-1)^3)) := by
-  obtain ⟨fin,sz⟩ := nat_pool hh A base
-  exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
-
 /-- The new estimate for every order h ≥ 3. -/
 theorem nat_rate {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^((64*h)^(2*(h-1)^2)) := by
+    E.Finite ∧ E.ncard < 2*(16*(h-1)^2)^(2^h) := by
   obtain ⟨fin,sz⟩ := nat_pool hh A base
-  have rate := pool_rate (show 2 ≤ h-1 by omega)
+  have rate := pool_size (show 2 ≤ h-1 by omega)
   rw [Nat.sub_add_cancel (by omega : 1 ≤ h)] at rate
   exact ⟨fin,sz.trans_le rate⟩
 
-end GrekosDensity
+end GrekosScalar
