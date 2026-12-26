@@ -18,13 +18,25 @@ In a minimal counterexample, deleting the endpoints of **any** edge must lower t
 
 The proof is at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/PROOF.md>.
 
-## Two further results
+## Two earlier extensions
 
 **Clique blowups.** Replace each base vertex by a clique of arbitrary positive size, joining two cliques completely exactly when their base vertices are adjacent. The reduction to double criticality holds for all such blowups of antiprismatic graphs. If the independent triples of the base are pairwise vertex-disjoint, we prove all prescribed splits. The proof includes examples outside the ordinary antiprismatic and quasi-line classes. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/WEIGHTED.md>.
 
 **Packing independent triples.** For a claw-free graph of independence number at most three and the stated chromatic gap, assume $`s\le t`$. A set of five vertices meeting every independent triple suffices when $`s=3`$, and seven suffice when $`s=4`$. See the general packing bound at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/PACKING.md>.
 
 These results leave open arbitrary fuzzy antiprismatic thickenings and the general claw-free case.
+
+## The Schläfli graph with arbitrary multiplicities
+
+Replace each vertex of the Schläfli graph of degree 16 by a clique of any size, including zero. Join two cliques completely when their labels are adjacent and leave them anticomplete otherwise. For the resulting graph $`G`$ we prove
+
+```math
+                    \chi(G)=\lceil \chi_f(G)\rceil .
+```
+
+The [rounding proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/ROUNDING.md) works for every nonnegative integral demand. It also gives integer decomposition of the stable set polytope. The proof derives eight types of maximal dual vertices by hand and uses the possible sums on individual lines. Earlier computations at ZIB had already enumerated the facets.
+
+If $`2\le s\le t`$ and $`\omega(G)\lt\chi(G)=s+t-1`$, there is a clique of size $`s`$ whose deletion leaves chromatic number at least $`t`$. The [proof of the prescribed splits](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/SPLITS.md) answers the arbitrary-weight case $`s=2`$ in [Peng and Wu’s closing discussion](https://doi.org/10.5281/zenodo.25025160). Their results already give the prescribed partitions for $`s\ge3`$, for unit multiplicities on the support, and for blowups covered by three cliques. See the [independent written checks and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-628-antiprismatic/ROUNDING-REVIEW.md) for the scope of the advance.
 
 ## Verification
 
@@ -33,6 +45,6 @@ OpenAI Codex developed the written proofs and checked them in a separate interna
 <details>
 <summary>Citation</summary>
 
-If you use these results, please cite OpenAI Codex and Cinna Davis, *Erdős–Lovász Tihany splits in antiprismatic graphs*, 26 December 2026, <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-628-antiprismatic>. For a particular argument, please cite the corresponding proof above.
+If you use these results, please cite OpenAI Codex and Cinna Davis, *Erdős–Lovász Tihany splits in antiprismatic graphs*, 26 December 2026, <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/research/research/erdos-628-antiprismatic>. For a particular argument, please cite the corresponding proof above.
 
 </details>
