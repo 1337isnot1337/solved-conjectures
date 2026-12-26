@@ -308,9 +308,9 @@ The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/
 
 Of the 344 ranked results, 235 have complete Lean proofs, 63 have partial proofs and 46 have none. The review moved 11 results from unverified to complete, 8 from partial to complete and 7 from unverified to partial. The [statement comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) link to the relevant submissions and proofs.
 
-## 26 December 2026 — 66 more Prove2Me missions
+## 26 December 2026 — 69 more Prove2Me missions
 
-The [Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) now covers 196 completed missions. The update adds 68 accepted solutions and 55 supporting proofs. Each entry links to the statement and names the contributor. The ranked totals above the catalogue count proofs of the published results separately.
+The [Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) now covers 199 completed missions. The update adds 71 accepted solutions and 55 supporting proofs. Each entry links to the statement and names the contributor. The ranked totals count each result once. [queelius’s proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/babson-steingrimsson-integrality/FORMALIZATION.md) completes the verification of the higher-degree pattern counterexamples. Klebiano’s proofs add the [one-shift estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ge-le-essential-components/FORMALIZATION.md#one-shift-density-gain) and [affine orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-apn-switching/FORMALIZATION.md#affine-orbit-recognition). Both entries retain partial status.
 
 ## 26 December 2026 — A square-root lower bound for Property B
 

@@ -1,6 +1,6 @@
 # Prove2Me goal proofs
 
-The [collection](https://prove2.me/collections/solved-by-cinna?status=completed) has 196 completed goals with 200 accepted solutions. The first 130 goals are below. The [next 66 goals](GOALS-20261226.md) include both solutions to each of the graphical dist and McCrea questions. The [archive guide](README.md) explains verification on Prove2Me, and the [dependency guide](SUPPORT.md) identifies earlier lemmas. The [side proofs](SIDE-PROOFS.md) have separate statements.
+The [collection](https://prove2.me/collections/solved-by-cinna?status=completed) has 199 completed goals with 203 accepted solutions. The first 130 goals are below. The [next 69 goals](GOALS-20261226.md) include both solutions to each of the graphical dist and McCrea questions. The [archive guide](README.md) explains verification on Prove2Me, and the [dependency guide](SUPPORT.md) identifies earlier lemmas. The [side proofs](SIDE-PROOFS.md) have separate statements.
 
 Each contributor link leads to the accepted submission. Dates give the platform’s acceptance date in UTC. Two accepted copies of an argument do not establish independent confirmation.
 

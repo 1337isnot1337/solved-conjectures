@@ -73,7 +73,13 @@ The dimension statement is formalized directly. `inverseSwitchSubspace` has as c
 
 Theorem 1 is covered completely: the iff criterion, the count $`2^{2n}`$, the subspace property with dimension $`2n`$ and the EA assertion, for every odd $`n\ge 3`$ and every nonzero $`u`$.
 
-Theorem 2 is not formalized. It needs [Kölsch's Theorem 7](https://arxiv.org/pdf/2008.08398) on CCZ-equivalence of the inverse, which is an external published result. It also needs the graph-symmetry characterization, the Gold-cube degree comparison and the formal notions of the CCZ and EA switching relations. The scope remarks on the Budaghyan–Carlet–Helleseth–Li–Sun questions are not formalized either.
+Only the [affine orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-apn-switching/FORMALIZATION.md#affine-orbit-recognition) of Theorem 2 has been formalized. The full theorem needs [Kölsch's Theorem 7](https://arxiv.org/pdf/2008.08398) on CCZ-equivalence of the inverse, which is an external published result. It also needs the Gold-cube degree comparison and the formal notions of the CCZ and EA switching relations. The scope remarks on the Budaghyan–Carlet–Helleseth–Li–Sun questions are not formalized either.
+
+## Affine orbit recognition
+
+Prove2Me accepted the [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/inverse-apn-switching.lean) by [@Klebiano](https://prove2.me/submissions/6c4685a9-358c-448f-a0b3-7000279a84cc) on 26 December 2026. We matched the [statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/inverse-apn-switching/goal.lean) and its [definitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/Definitions/Def_Prove2MeAffineOrbitRecognition.lean) to the [theorem](https://prove2.me/theorems/b8a0ee45-20d4-5fd9-9f40-27fb3f2c2b34?view=graph) and checked the archived bytes against the submission. Verification uses Prove2Me’s Lean 4.33.1 check with [Mathlib 0df444a](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). The unchanged file has SHA-256 `890b1aa2b5e19dd85ed4b0965bb4ad2470a2bceaf686aefb048c671dea35ea2a`.
+
+The accepted statement covers the affine orbit criterion in [Theorem 2 by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/inverse-apn-switching/PROOF.md) for odd dimensions at least five. It concerns sets of the specified size with no four distinct points summing to zero. The proof of Theorem 1 in the shared Lean package remains separate. The passage to the two switching relations and the proof of nonconstancy remain outside the archived statement.
 
 ## Checks
 
