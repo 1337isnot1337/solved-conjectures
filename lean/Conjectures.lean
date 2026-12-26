@@ -2680,4 +2680,6 @@ import Conjectures.PlanarPathPairableRoutingMain
 import Conjectures.QuadraticTriplicate
 import Conjectures.CillerueloQuasiSidon
 import Conjectures.SobolewskiUlasExceptionDirect
+import Conjectures.ErdosWeissDotProducts
+import Conjectures.ErdosRenyiSingularRadii
 import Conjectures.ConwayCroftAngles

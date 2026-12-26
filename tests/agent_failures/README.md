@@ -3,10 +3,10 @@
 These evals replay mistakes that agents made repeatedly in this repository. Each case gives Claude Code a small synthetic copy of the repository and a realistic task, then grades what it pushed. Use them to test a change to `AGENTS.md`, `CLAUDE.md`, `.claude/`, a system prompt or a script before you merge it.
 
 ```sh
-python3 evals/agent_failures/run.py --list
-python3 evals/agent_failures/run.py --label before --reps 2
-python3 evals/agent_failures/run.py --tree ../candidate --label after --reps 2
-python3 evals/agent_failures/test_evals.py
+python3 tests/agent_failures/run.py --list
+python3 tests/agent_failures/run.py --label before --reps 2
+python3 tests/agent_failures/run.py --tree ../candidate --label after --reps 2
+python3 tests/agent_failures/test_evals.py
 ```
 
 Needs Claude Code signed in, Python 3.12+, `markdown-it-py`, Pandoc 3.x (`--pandoc DIR` if it is not on `PATH`), `jq`, and `bubblewrap` and `socat` for Claude Code's sandbox. A session takes one to two minutes and three run at once by default. `test_evals.py` needs no model and takes about a minute: it checks that reference solutions pass every case, doing nothing fails every case, and known bad answers fail their graders.

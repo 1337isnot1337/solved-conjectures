@@ -4,6 +4,8 @@ The public reading site is [itsdavis.com/solved-conjectures](https://itsdavis.co
 
 The generator reads the repository's current Markdown. It publishes a complete HTML catalogue, individual result pages, proofs, supporting notes, verification guidance, and history. Search works in the browser. Every result and proof remains readable without JavaScript.
 
+The [product brief](https://github.com/1337isnot1337/solved-conjectures/blob/main/site/PRODUCT.md) and [design system](https://github.com/1337isnot1337/solved-conjectures/blob/main/site/DESIGN.md) describe the reading experience. Run Impeccable from `site/` to work with these files and `.impeccable/design.json`.
+
 ## Build and check
 
 Start with the [new contributor setup](../docs/setup.md) for clone and dependency
