@@ -1,4 +1,5 @@
-// Score 44 with at least four unbalanced doubles. See regroup44.md.
+// Four unbalanced doubles. For score 44 see regroup44.md.
+// The --higher mode reads the targets supplied by regroup46.py.
 // Adapts the matching templates, F/G completion and token lists from
 // regroup43.cpp. Search the required-mark masks before their edge variants.
 #include "projection.hpp"
@@ -30,7 +31,9 @@ const Target patterns[] = {
 bool full;
 std::vector<int> targets;
 int indexOf[512];
-Bits all, inside;
+Bits all, inside, odd;
+int score = 44, cell[9];
+bool priced() { return full || score > 44; }
 int sizes[128], slack;
 
 struct Placement { Bits marks, edges; int excess; };
@@ -40,8 +43,8 @@ Placement chosen[15];
 // Once the root partners and any H colour have been chosen, every
 // remaining mark belongs to a separate F or G colour. For a fixed
 // triple, the fifteen F and forty-five G placements fit in one word.
-Bits fMask[44], gMask[44], remaining[44][60];
-Bits blocked[44][36], compatible[44][3][4096];
+Bits fMask[46], gMask[46], remaining[46][60];
+Bits blocked[46][36], compatible[46][3][4096];
 
 void save(char kind, int p, Bits used, const std::vector<int>& marks) {
     int price = 0;
@@ -53,7 +56,7 @@ void save(char kind, int p, Bits used, const std::vector<int>& marks) {
     }
     int base = kind == 'J' ? 4 : kind == 'D' ? 2 : (kind == 'O' || kind == 'I');
     require(price >= base);
-    if (full && price > base+2) return;
+    if (full && price > base+score-42) return;
     sizes[int(kind)] = int(marks.size());
     if (int(marks.size()) - popcount(hits) > slack) return;
     if (!p && !hits) return;
@@ -74,11 +77,11 @@ void save(char kind, int p, Bits used, const std::vector<int>& marks) {
 void prepare(const Target& pattern) {
     full = pattern.toggle.empty();
     targets.clear();
-    inside = 0;
+    inside = odd = 0;
     for (auto& a : choices) for (auto& v : a) v.clear();
     for (auto& a : blocked) std::fill_n(a, 36, 0);
-    std::fill_n(fMask, 44, 0);
-    std::fill_n(gMask, 44, 0);
+    std::fill_n(fMask, 46, 0);
+    std::fill_n(gMask, 46, 0);
     std::bitset<512> family;
     for (int t : model.triples) if (popcount(unsigned(t & S)) % 2) family.set(t);
     for (auto& word : pattern.toggle) {
@@ -90,22 +93,26 @@ void prepare(const Target& pattern) {
     // Check every transposition used to sort partner types.
     int begin = 0;
     for (int end : pattern.cells) {
+        require(begin < end && end <= 9 && !(begin < 5 && 5 < end));
+        for (int i = begin; i < end; ++i) cell[i] = end;
         for (int i = begin; i+1 < end; ++i)
             for (int t : model.triples)
                 if (popcount(unsigned(t & (3 << i))) == 1)
                     require(family[t] == family[t ^ (3 << i)]);
         begin = end;
     }
+    require(begin == 9 && family.count() <= unsigned(score));
     for (int t : model.triples) {
         indexOf[t] = -1;
         if (family[t]) {
             indexOf[t] = int(targets.size());
             targets.push_back(t);
+            if (popcount(unsigned(t & S)) % 2) odd |= Bits{1} << indexOf[t];
             if ((t & S) == t) inside |= Bits{1} << indexOf[t];
         }
     }
-    slack = 44 - int(targets.size());
-    require(full ? slack == 4 : (slack == 0 || slack == 1));
+    slack = score - int(targets.size());
+    require(slack >= 0 && targets.size() >= 40);
     all = (Bits{1} << targets.size()) - 1;
     model.templates(save);
     // H has the same marks as D but its centre can be anywhere.
@@ -276,7 +283,7 @@ void check() {
     auto cost = model.costs(chosen);
     // Sum the guaranteed completions over exterior partitions. Stop
     // once we have the required number for this row.
-    int needed = h == 5 ? 1 : y == 2 ? 32 : y == 1 ? 31 : 16;
+    int needed = h != 2 ? 1 : y == 2 ? 32 : y == 1 ? 31 : 16;
     for (auto [a,b,c] : model.parts) {
         needed -= std::max(0, 10-h-cost[a]-cost[b]-cost[c]);
         if (needed <= 0) return;
@@ -297,6 +304,21 @@ void check() {
 
 void finish(Bits marks, Bits used, int f, int g) {
     if (!marks) {
+        // Spare colours can supply arbitrary marks. Enumerate matchings
+        // of the required sizes in the remaining graph, fixing F before G.
+        if (f+g > 1) {
+            Bits extra = ((Bits{1} << 36) - 1) ^ used;
+            int n = f ? 3 : 2;
+            for (Bits s = extra; s; s = (s-1) & extra) {
+                if (popcount(s) != n) continue;
+                int ends = 0;
+                for (Bits b = s; b; b &= b-1) ends |= model.edges[std::countr_zero(b)];
+                if (popcount(unsigned(ends)) != 2*n) continue;
+                chosen[15-f-g] = {0, s, 0};
+                finish(0, used | s, f-(n == 3), g-(n == 2));
+            }
+            return;
+        }
         if (f+g) {
             // One F or G may have no required mark left to supply.
             // Its edges are then forced. Forget its original mark.
@@ -363,12 +385,12 @@ struct Batch {
     }
 };
 
-// In Full compare the sequence of required-mark masks to relabelled
+// For priced targets compare the sequence of required masks to relabelled
 // sequences. Partner positions move with their points. H labels stay fixed.
 struct Perm {
     std::array<int,11> inv;
     std::array<int,11> p;
-    std::array<Bits,44> image;
+    std::array<Bits,46> image;
     Bits move(Bits m) const {
         Bits r = 0;
         for (; m; m &= m-1) r |= image[std::countr_zero(m)];
@@ -381,13 +403,13 @@ std::vector<int> stabilizer[12];
 void permutations(const std::string& row) {
     group.clear();
     stabilizer[0].clear();
-    if (!full) return;
+    if (!priced()) return;
     Perm g{};
     std::iota(g.p.begin(), g.p.end(), 0);
     while (std::next_permutation(g.p.begin(), g.p.begin()+9)) {
         bool ok = true;
         for (int i = 0; i < 9; ++i)
-            if (row[i] != row[g.p[i]] || (i < 5) != (g.p[i] < 5)) ok = false;
+            if (row[i] != row[g.p[i]] || cell[i] != cell[g.p[i]]) ok = false;
         if (!ok) continue;
         for (int i = 0; i < int(targets.size()); ++i) {
             int m = 0;
@@ -404,6 +426,7 @@ void permutations(const std::string& row) {
 
 int rankPos[11], startPos[11];
 std::vector<int> order;
+int unavoidable[12];
 
 // At the start of a block take the permutations fixing the entire
 // preceding sequence. Within a block compare up to the first unknown.
@@ -446,7 +469,7 @@ void expand(int n, const Bits marks, Bits used) {
 }
 
 // Track unweighted misses for every target, plus the cost of deviations
-// from parity-price equality for Full.
+// from parity-price equality for Full and every score above 44.
 void first(const std::string& row, int depth, Bits marks, Bits used, int waste, int room) {
     if (depth == int(order.size())) {
         if (popcount(all ^ marks) > 6-y) return;
@@ -455,8 +478,9 @@ void first(const std::string& row, int depth, Bits marks, Bits used, int waste, 
     }
     int i = order[depth];
     Bits forbidden = 0;
-    if (full && room == 1) forbidden = marks & ~inside;
-    if (!waste || (full && !room)) forbidden = marks;
+    if (room == 1) forbidden = marks & odd & ~inside;
+    if (priced() && !room) forbidden = marks & odd;
+    if (!waste) forbidden = marks;
     for (unsigned j = 0; j < batches[i].size(); ++j) {
         Bits options = batches[i][j].available(used, forbidden);
         for (Bits b = options; b; b &= b-1) {
@@ -464,8 +488,9 @@ void first(const std::string& row, int depth, Bits marks, Bits used, int waste, 
             auto r = catalogue[i][k];
             Bits overlap = marks & r.marks;
             int lost = sizes[int(row[i])] - popcount(r.marks ^ overlap);
-            if (lost > waste) continue;
-            int penalty = full ? r.excess + popcount(overlap) + popcount(overlap & ~inside) : 0;
+            if (lost + unavoidable[depth+1] > waste) continue;
+            Bits repeated = overlap & odd;
+            int penalty = priced() ? r.excess + popcount(repeated) + popcount(repeated & ~inside) : 0;
             if (penalty > room) continue;
             if (i == 10 && chosen[9].marks > r.marks) continue;
             chosen[i] = r;
@@ -477,6 +502,7 @@ void first(const std::string& row, int depth, Bits marks, Bits used, int waste, 
 }
 
 void search(std::string row) {
+    int room = priced() ? score + 28 - y - popcount(odd) - popcount(odd & ~inside) : 0;
     row += std::string(y, 'H');
     permutations(row);
 
@@ -488,7 +514,7 @@ void search(std::string row) {
         variants[i].clear();
         std::map<std::pair<Bits,int>,std::vector<Bits>> groups;
         for (auto r : choices[int(row[i])][std::min(i, 9)]) {
-            if (full && r.excess > 2-y) continue;
+            if (priced() && r.excess > room) continue;
             groups[{r.marks, r.excess}].push_back(r.edges);
         }
         for (auto& [key, edges] : groups) {
@@ -510,8 +536,16 @@ void search(std::string row) {
         bool same = i && u < 9 && row[u] == row[v] && (u < 5) == (v < 5);
         startPos[i] = same ? startPos[i-1] : i;
     }
+    // Even ignoring repetitions, each remaining colour loses at least
+    // its minimum number of marks outside the target.
+    unavoidable[order.size()] = 0;
+    for (int j = int(order.size())-1; j >= 0; --j) {
+        int i = order[j], hits = 0;
+        for (auto r : catalogue[i]) hits = std::max(hits, popcount(r.marks));
+        unavoidable[j] = unavoidable[j+1] + sizes[int(row[i])] - hits;
+    }
     if (y == 2) require(rankPos[9] < rankPos[10]);
-    first(row, 0, 0, 0, slack, full ? 2-y : 0);
+    first(row, 0, 0, 0, slack, room);
 }
 
 void run(const Target& pattern, int roots, int internal, std::string row, Stats expected) {
@@ -530,11 +564,36 @@ void run(const Target& pattern, int roots, int internal, std::string row, Stats 
     } while (std::next_permutation(row.begin(), row.end()));
     std::cout << pattern.name << " " << row << " " << stats.partial << " " << stats.complete
               << " " << stats.covers << " " << stats.residual << " " << stats.nodes << std::endl;
-    require(stats == expected);
+    if (score == 44) require(stats == expected);
+    else require(stats.covers == 0);
 }
 } // namespace
 
-int main() {
+int main(int argc, char** argv) {
+    if (argc == 2 && std::string(argv[1]) == "--higher") {
+        // Each record specifies score, name, cell endpoints and toggled triples.
+        while (std::cin >> score) {
+            require(score == 45 || score == 46);
+            Target p;
+            std::string cells;
+            int n;
+            require(bool(std::cin >> p.name >> cells >> n) && 0 <= n && n <= 84);
+            for (char c : cells) p.cells.push_back(c-'0');
+            p.toggle.resize(n);
+            for (auto& t : p.toggle)
+                require(bool(std::cin >> t) && t.size() == 3 &&
+                        t.find_first_not_of("012345678") == std::string::npos);
+            prepare(p);
+            if (score == 45) {
+                run(p, 0, 0, "CDDDDDDJO", {});
+                run(p, 3, 0, "DDDDDJOOO", {});
+                run(p, 3, 2, "DDDDDDOOO", {});
+            } else run(p, 1, 0, "DDDDDDJOO", {});
+        }
+        require(std::cin.eof());
+        return 0;
+    }
+    require(argc == 1);
     const Stats counts[6][5] = {
         {{6129188,589706}, {3447000,760858}, {4882033,6264827},
          {9157114,7296,234,0,2643401}, {14337002,56729,1881,3,13712787}},

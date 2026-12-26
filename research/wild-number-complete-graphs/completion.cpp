@@ -14,7 +14,11 @@ using std::popcount;
 using Family = std::bitset<84>;
 using Mask = std::uint64_t;  // one bit per triple avoiding point 8
 constexpr Mask all = (Mask{1} << 56) - 1;
+#ifdef WILD_PROFILE_46
+constexpr int limit = 46;
+#else
 constexpr int limit = 45;
+#endif
 int triple[84], indexOf[512];
 Mask through[8], neighbors[56];
 std::vector<Family> partitions, sevens;
@@ -64,7 +68,7 @@ void prepare() {
 std::array<unsigned, 8> rows{};
 int degree[8], pivot;
 long long ordered, graphs, nodes, leaves;
-std::array<int, 46> histogram{};
+std::array<int, limit+1> histogram{};
 bool sharp[8];
 bool edge(int i, int j) { return rows.at(i) >> j & 1; }
 
@@ -102,9 +106,10 @@ void check(Mask chosen) {
     }
     require(size <= limit && d == pivot);
     ++histogram[size];
-#ifdef WILD_PROFILE
+#if defined(WILD_PROFILE) || defined(WILD_PROFILE_46)
     std::cout << "leaf " << marks << '\n';
 #endif
+    if (size > 45) return;  // The following tests concern sizes through 45.
     for (const auto &f : fours) {
         int sum = (marks & f.pairs).count() + 2*(marks & f.inside).count();
         q = std::max(q, sum);
@@ -198,9 +203,11 @@ int main() {
     prepare();
     generate(0, 0, 7);
     for (bool hit : sharp) require(hit);
-    require(ordered == 568540 && graphs == 11508 && nodes == 2183715 && leaves == 176849);
+    require(ordered == 568540 && graphs == 11508);
+    if (limit == 45) require(nodes == 2183715 && leaves == 176849);
+    else require(nodes == 3131046 && leaves == 327704 && histogram[46] == 150855);
     require(histogram[43] == 30046 && histogram[44] == 49797 && histogram[45] == 83732);
     std::cout << "degree-ordered graphs " << ordered << ", representatives " << graphs
               << ", search nodes " << nodes << ", leaves " << leaves << '\n';
-    for (int i = 28; i <= 45; ++i) std::cout << i << ' ' << histogram[i] << '\n';
+    for (int i = 28; i <= limit; ++i) std::cout << i << ' ' << histogram[i] << '\n';
 }
