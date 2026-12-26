@@ -26,7 +26,7 @@ theorem pool_lt [DecidableEq H] {T A : Set H} {m : ℕ} {pool : Finset H}
   have sz : 2*m*G m ≤ pool.card :=
     (reflection_capacity hm).2.trans ((Nat.le_mul_of_pos_left _ hn).trans many)
   have hd : d m + 1 ≤ pool.card := by
-    have hp := d_le_P m
+    have hp : d m ≤ P m := by unfold P; omega
     exact (show d m + 1 ≤ 2 * P m by omega).trans
       ((Nat.le_mul_of_pos_right _ hN).trans many)
   obtain ⟨b⟩ := Function.Embedding.nonempty_of_card_le
@@ -96,13 +96,15 @@ theorem uniform_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
   obtain ⟨fin,sz⟩ := uniform_pool hh T A diff base
   exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
 
-/-- The smaller rate for orders h ≥ 33. -/
-theorem uniform_rate {h : ℕ} (hh : 33 ≤ h) (T A : Set H)
+/-- The new estimate for every order h ≥ 3. -/
+theorem uniform_rate {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
     (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^2^(((b (h-1)+32)*(h-1)^3)/(4*b (h-1))) := by
-  obtain ⟨fin,sz⟩ := uniform_pool (show 3 ≤ h by omega) T A diff base
-  exact ⟨fin,sz.trans_le (pool_rate (by omega))⟩
+    E.Finite ∧ E.ncard < 2^((64*h)^(2*(h-1)^2)) := by
+  obtain ⟨fin,sz⟩ := uniform_pool hh T A diff base
+  have rate := pool_rate (show 2 ≤ h-1 by omega)
+  rw [Nat.sub_add_cancel (by omega : 1 ≤ h)] at rate
+  exact ⟨fin,sz.trans_le rate⟩
 
 /-- The same count in a translatable semigroup in its group of differences. -/
 theorem semigroup_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
@@ -113,13 +115,15 @@ theorem semigroup_bound {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
   obtain ⟨fin,sz⟩ := relative_bound hh T A (translatable closed diff shift) base
   exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
 
-/-- The smaller rate also holds for translatable semigroups. -/
-theorem semigroup_rate {h : ℕ} (hh : 33 ≤ h) (T A : Set H)
+/-- The new estimate also holds for translatable semigroups. -/
+theorem semigroup_rate {h : ℕ} (hh : 3 ≤ h) (T A : Set H)
     (closed : ∀ a ∈ T, ∀ b ∈ T, a+b ∈ T) (diff : T - T = Set.univ)
     (shift : ∀ a ∈ T, (T \ (T + {a})).Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^2^(((b (h-1)+32)*(h-1)^3)/(4*b (h-1))) := by
-  obtain ⟨fin,sz⟩ := relative_bound (show 3 ≤ h by omega) T A (translatable closed diff shift) base
-  exact ⟨fin,sz.trans_le (pool_rate (by omega))⟩
+    E.Finite ∧ E.ncard < 2^((64*h)^(2*(h-1)^2)) := by
+  obtain ⟨fin,sz⟩ := relative_bound hh T A (translatable closed diff shift) base
+  have rate := pool_rate (show 2 ≤ h-1 by omega)
+  rw [Nat.sub_add_cancel (by omega : 1 ≤ h)] at rate
+  exact ⟨fin,sz.trans_le rate⟩
 
 end GrekosDensity

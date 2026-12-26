@@ -8,7 +8,7 @@
 
 The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7) by one. The lower bound is the [prescribed-orders construction](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At $`h=3`$ the [separate order-three construction](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order) gives the upper endpoint. The choice of endpoint for general $`h\ge4`$ remains open here.
 
-The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It applies also to translatable semigroups, including all infinite abelian groups. A [counting argument](density.md) bounds the number of deletions failing at order $`2h-1`$ by less than $`2^{2^{10(h-1)^3}}`$ for $`h\ge3`$. For $`h\ge33`$ the same proof gives a smaller inner exponent $`(h-1)^3/4+O((h-1)^{8/3})`$, with an explicit integer formula in the note. At three the earlier order-three result already gives the stronger bound of two.
+The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It applies also to translatable semigroups, including all infinite abelian groups. A [counting argument](density.md) bounds the number of deletions failing at order $`2h-1`$ by less than $`2^{(64h)^{2(h-1)^2}}`$ for $`h\ge3`$. The basis condition realizes an arbitrary table of grid offsets, up to one common translation, in just $`h`$ insertions. At three the earlier order-three result already gives the stronger bound of two.
 
 ## Work on the remaining case
 

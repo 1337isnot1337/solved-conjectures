@@ -6,7 +6,7 @@ import GrekosDensityGain
 
 /-! Each round expands the common set of labels, then pays for two
 insertions and two reflections. The absence of a free line forces the
-growth to exceed the number of labels after the specified number of rounds. -/
+growth to exceed the number of labels after 2L rounds. -/
 
 namespace GrekosDensity
 open GrekosOrderGrowth.Uniform GrekosGroupOrders
@@ -52,18 +52,21 @@ theorem rounds_contradiction (hm : 2 ≤ m) (hyp : Hyp T A m pool)
     (a : Fin (d m) → H) (ha : Function.Injective a) (haC : ∀ i, Bad T A m (a i))
     (hag : ∀ i, a i ∈ guardSet pool S)
     (e : H) (he : e ∈ A) (hne : ∀ i, e ≠ a i)
-    (act : Active pool A m S (warm m) (G m, 1) (fun t _ => f t)) : False := by
+    (act : Active pool A m S (warm m) (seed m 0) (fun t _ => f t)) : False := by
   have reached (j : ℕ) (hj : j ≤ cycles m) :
       Active pool A m S (warm m + L m + j*2) (after m j)
         (fun t w => f t + gval m a e w) := by
     induction j with
     | zero =>
       rw [zero_mul, Nat.add_zero, after_zero]
-      exact attach_grid hm moves I K f hi hk hp hn act a (fun i => (haC i).1) e he
+      have hd : 0 < d m := Nat.mul_pos (by omega) (by omega)
+      have inf : T.Infinite := (haC ⟨0, hd⟩).2.mono Set.sdiff_subset
+      exact attach_offsets hm hyp inf moves I f hi hp act (gval m a e)
     | succ j ih =>
       rw [Nat.succ_mul, ← Nat.add_assoc, after_succ]
       apply one_round hm hyp moves I K f hi hk hp hn a ha haC hag e he hne _
         (ih (by omega))
+      unfold cycles at hj
       unfold J
       omega
   obtain ⟨_, U, M, _, hU, hM, _⟩ := reached (cycles m) le_rfl

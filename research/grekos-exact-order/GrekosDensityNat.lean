@@ -74,11 +74,13 @@ theorem nat_bound {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h �
   obtain ⟨fin,sz⟩ := nat_pool hh A base
   exact ⟨fin,sz.trans_le (pool_size (by omega))⟩
 
-/-- The smaller rate for orders h ≥ 33. -/
-theorem nat_rate {h : ℕ} (hh : 33 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
+/-- The new estimate for every order h ≥ 3. -/
+theorem nat_rate {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^2^(((b (h-1)+32)*(h-1)^3)/(4*b (h-1))) := by
-  obtain ⟨fin,sz⟩ := nat_pool (show 3 ≤ h by omega) A base
-  exact ⟨fin,sz.trans_le (pool_rate (by omega))⟩
+    E.Finite ∧ E.ncard < 2^((64*h)^(2*(h-1)^2)) := by
+  obtain ⟨fin,sz⟩ := nat_pool hh A base
+  have rate := pool_rate (show 2 ≤ h-1 by omega)
+  rw [Nat.sub_add_cancel (by omega : 1 ≤ h)] at rate
+  exact ⟨fin,sz.trans_le rate⟩
 
 end GrekosDensity

@@ -4,25 +4,18 @@
 
 ```math
 \#\{c\in A:T\setminus(2h-1)(A\setminus\{c\})\text{ is infinite}\}
-\ \lt\ 2^{2^{K(m)}}.
+\ \lt\ 2^{(64h)^{2(h-1)^2}}.
 ```
 
-For $`2\le m\lt32`$ take $`b=1`$ and $`K(m)=10m^3`$. For $`m\ge32`$ take
-
-```math
-b=\max\left(2,\left\lfloor (m/16)^{1/3}\right\rfloor\right),\qquad
-K(m)=\left\lfloor\frac{(b+32)m^3}{4b}\right\rfloor.
-```
-
-Thus $`K(m)=m^3/4+O(m^{8/3})`$. We also give the smaller finite bound $`2PN`$ below.
+The iterated base-two logarithm of this upper bound is $`2(h-1)^2\log_2(64h)`$. We also give a more precise finite bound $`2PN`$ below.
 
 Sums use exactly the stated number of terms with repetitions allowed. This includes translatable semigroups as in the [uniform extension](extension.md). We count both deletions that destroy the basis and those that raise the order past $`2h-1`$.
 
 The [uniform argument](extension.md) gives a finite bound by iterating finite product Ramsey bounds. We keep the [original proof's](upper.md) two uses of an omission and the final line argument. We replace complete subproducts by a count of pairs differing in one coordinate. An [earlier quantitative proof](https://github.com/Clear1nsight/solved-conjectures/blob/62833e5ea1b8e7a3e6f14f84bde6ff79b3f719ec/research/grekos-exact-order/density.md) matched the sets of surviving grid points before pairing and bounded the total number of missing points. Its inner exponent was $`6m^5`$.
 
-The [first cubic bound](https://github.com/Clear1nsight/solved-conjectures/blob/2fb8f91979d5a53eccdd9d0d9d6b7e255791ae47/research/grekos-exact-order/density.md) used grid expansion to reduce the exponent to $`23m^3`$. The [preceding refinement](https://github.com/Clear1nsight/solved-conjectures/blob/553e4e766aeea73dbb68e6063b0387c8642e1d01/research/grekos-exact-order/density.md) gave $`10m^3`$, with leading term $`4m^3`$ in the iterated base-two logarithm of its more precise bound. It charged two density squarings per expansion round and counted only present points on each mixed line.
+The [first cubic bound](https://github.com/Clear1nsight/solved-conjectures/blob/2fb8f91979d5a53eccdd9d0d9d6b7e255791ae47/research/grekos-exact-order/density.md) used grid expansion to reduce that exponent to $`23m^3`$. A [refinement](https://github.com/Clear1nsight/solved-conjectures/blob/553e4e766aeea73dbb68e6063b0387c8642e1d01/research/grekos-exact-order/density.md) counted present points on mixed lines and gave $`10m^3`$. The [centered construction](https://github.com/Clear1nsight/solved-conjectures/blob/be65193003fbaadcf98b758d9b985b02dd9aba82/research/grekos-exact-order/density.md) reached half the grid from its middle and gave $`m^3/4+O(m^{8/3})`$.
 
-We now construct offsets relative to the middle of the grid. At least half the labels can be reached in about $`md/4`$ insertions, where $`d`$ is the dimension. Mapping the whole grid to those labels costs at most a factor of two in the label count. Increasing the number of tuple coordinates reduces the fraction of labels lost per insertion. Each expansion can then compensate for more insertions. This allows $`d`$ close to $`m^2`$ and fewer rounds.
+The key change here is that the terms inserted into the array can come from all of $`A`$. For any finite table of offsets $`u_w`$, the basis hypothesis gives a single $`z`$ such that $`z-u_w\in hA`$ for every label $`w`$. We can therefore realize the entire table up to translation in $`h`$ steps, independently of its dimension. The final line argument still uses the prescribed marks from the set of bad deletions.
 
 [Bienvenu, Girard and Lê, Theorem 9](https://ems.press/content/serial-article-files/37164?nt=1#page=9) give much smaller bounds for orders **strictly greater than** $`2h`$. Here deletions of order exactly $`2h`$ also count. The paragraph preceding that theorem mentions $`h^2`$ for orders above $`S_G(h)`$ in a group, citing [Lambert, Lê and Plagne, proof of Theorem 7](https://arxiv.org/pdf/1508.02662#page=21). The cited argument obtains $`2h-i`$ with $`i=0`$ allowed, so that step only gives the threshold $`2h`$.
 
@@ -30,18 +23,13 @@ At $`h=3`$ an [earlier argument](https://github.com/1337isnot1337/solved-conject
 
 ## Parameters and omissions
 
-With $`b`$ as in the theorem, set
+Set
 
 ```math
-\ell=\lceil m/b\rceil,\qquad d=(m+\ell+1)(m-1),\qquad
-P=b(2b+3)d,\qquad G=(m+1)^d.
-```
-
-For $`b=1`$ put $`L=md`$ and $`Z=0`$. For $`b\ge2`$ put $`L=2\lceil(m+19)d/8\rceil`$ and $`Z=P`$. We use $`L`$ insertions to construct grid offsets. The quantity $`Z`$ allows for a loss of labels without increasing the number of insertions. Set
-
-```math
-\nu=\left\lceil\frac{L+Z}{2b}\right\rceil,\qquad
-J=2P-m+L+2\nu,\qquad B=2^{7G},\qquad N=B^{2^{J+1}}.
+\begin{gathered}
+d=(2m+1)(m-1),\qquad P=3d,\qquad G=(m+1)^d,\qquad L=m+1,
+\\ J=2P-m+5L,\qquad B=2^{7G},\qquad N=B^{2^{J+1}}.
+\end{gathered}
 ```
 
 Suppose there is a set $`C`$ of $`2PN`$ deletions counted on the left. Split $`C`$ into $`2P`$ disjoint sides of size $`N`$. We use these sides for independent variables and may always choose omissions from the whole pool $`C`$.
@@ -109,55 +97,23 @@ Start with sums from $`m`$ sides and a single label. Reflect twice. A translate 
 
 1. Insert $`P`$ negative coordinates, one per step. Throughout, $`p=m`$ and the unique label cannot be lost at any retained tuple. Choose the reversed sign on the last insertion.
 2. There are now $`P`$ positive positions and $`m`$ negative positions. Insert the remaining $`P-m`$ negative coordinates. From here on, even after a reflection interchanges the signs, there are $`P`$ positions of each sign. Each insertion therefore keeps at least a fraction $`q`$ of the labels at a retained tuple.
-3. Copy each surviving entry to all $`G`$ labels in $`\mathcal G=\{0,\ldots,m\}^d`$. Choose distinct $`a_1,\ldots,a_d,e\in C`$. We want the offsets
+3. Copy each surviving entry to all $`G`$ labels in $`\mathcal G=\{0,\ldots,m\}^d`$. Choose distinct $`a_1,\ldots,a_d,e\in C`$. This is possible since $`d+1\le2P\le|C|`$. We want the offsets
 
 ```math
 u_w=-\sum_{i=1}^d\big(w_i a_i+(m-w_i)e\big).
 ```
 
-If $`b=1`$, for each $`i`$ subtract $`a_i`$ at the first $`w_i`$ steps of a block of $`m`$ insertions and $`e`$ at the remaining steps. This uses $`L=md`$ insertions and leaves at least $`q^L G`$ labels per retained tuple.
+### Any finite table of offsets in one batch
 
-### Centering the grid
-
-Suppose $`b\ge2`$. Put $`c=\lfloor m/2\rfloor`$ and $`R=\lceil(m+19)d/8\rceil`$. Let $`W\subseteq\mathcal G`$ consist of labels satisfying both
+For each $`w`$ the set of $`z\in T`$ with $`z-u_w\notin hA`$ is finite. Indeed we may exclude the finitely many $`z`$ with $`z-u_w\notin T`$ and the translate $`\{u_w\}+(T\setminus hA)`$. Exclude these sets simultaneously for all labels. Since $`T`$ is infinite, we can choose a single remaining $`z`$ and fix representations
 
 ```math
-\sum_i(w_i-c)_+\le R,\qquad \sum_i(c-w_i)_+\le R,
+z-u_w=v_{1,w}+\cdots+v_{L,w},\qquad v_{j,w}\in A,\qquad L=h.
 ```
 
-where $`s_+=\max(s,0)`$.
+At step $`j`$ subtract $`v_{j,w}`$ at every surviving label $`w`$ and keep the original signs. These terms are fixed independently of the tuple, so each positive position still satisfies the replacement identity in the pair count. A term may equal the candidate chosen for that step. It enters only after the two copies of the candidate have been removed.
 
-We have $`|W|\ge G/2`$. Indeed, for $`v`$ uniform on $`\{0,\ldots,m\}`$, each of $`(v-c)_+`$ and $`(c-v)_+`$ has mean at most
-
-```math
-\frac{(m-c)(m-c+1)}{2(m+1)}\le\frac{m+3}{8}
-```
-
-and variance at most $`m^2`$. Under the uniform distribution on $`\mathcal G`$, the coordinates are independent. Each sum thus has mean at most $`R-2d`$ and variance at most $`dm^2`$. By Chebyshev's inequality the fraction exceeding $`R`$ is at most $`dm^2/(2d)^2\le1/4`$, since $`d\ge m^2`$. Add the two bounds. The [integer calculation](GrekosDensityCenter.lean) cancels each cross term by interchanging one coordinate with an extra independent value.
-
-For $`w\in W`$ use $`(w_i-c)_+`$ copies of $`a_i`$ in a sum $`X_w`$ and $`(c-w_i)_+`$ copies in $`Y_w`$. Pad each sum with $`e`$ to exactly $`R`$ terms. Writing $`\mathbf c=(c,\ldots,c)`$ gives
-
-```math
--X_w+Y_w=-\sum_i(w_i-c)(a_i-e)=u_w-u_{\mathbf c}.
-```
-
-Choose an injection $`\mathcal G\to W\times\{0,1\}`$ and let $`\pi`$ be its first coordinate. At each original label $`v`$, [subtract](GrekosDensityShifts.lean) the terms of $`X_{\pi(v)}`$, reversing sign at the last insertion. Do the same for $`Y_{\pi(v)}`$. For an initial entry $`f`$ the result up to translation is
-
-```math
--\big(-(f-X_{\pi(v)})-Y_{\pi(v)}\big)
-=f+u_{\pi(v)}-u_{\mathbf c}.
-```
-
-This restores the row signs, and the final term is common to all labels. After $`L=2R`$ insertions, each surviving set $`M`$ has at least $`q^L G`$ labels. Relabel by $`\pi(M)`$, merging identical copies. Since $`|\pi(M)|\ge|M|/2`$, this leaves at least $`q^L G/2`$ distinct labels with the required offsets.
-
-In either case we can now use the lower bound $`q^{L+Z}G`$. For $`b=1`$ we have $`Z=0`$. For $`b\ge2`$ we have $`Z=P`$ and $`q^P\le1/2`$ by
-
-```math
-q^{-P}=\left(1+\frac{m-1}{P-(m-1)}\right)^P
-\ge1+\frac{P(m-1)}{P-(m-1)}\ge2.
-```
-
-This charge only affects the lower bound on the number of labels.
+After $`L`$ insertions each surviving tuple retains at least $`q^L G`$ labels. At each retained label the total offset is $`u_w-z`$. Absorb $`-z`$ into the common translation. The resulting array has precisely the required offsets on its surviving labels. Different labels may give equal group values.
 
 ## Why the surviving sets must expand
 
@@ -179,12 +135,11 @@ Count incidences of present points with lines. A complete line contributes $`m+1
 d|W|\ \le\ (m+1)(m-1)|W|+md|\partial W|.
 ```
 
-Since $`d-(m+1)(m-1)=\ell(m-1)`$ and $`b\ell\ge m`$, this gives
+Since $`d-(m+1)(m-1)=m(m-1)`$, this gives
 
 ```math
-|W^+|\ge \left(1+\frac{\ell(m-1)}{md}\right)|W|
-\ge\left(1+\frac{m-1}{bd}\right)|W|
-=\big(1+(2b+3)\epsilon\big)|W|.
+|W^+|\ \ge\ \left(1+\frac{m-1}{d}\right)|W|
+=(1+3\epsilon)|W|.
 ```
 
 The estimate applies even when very few labels survive.
@@ -199,19 +154,13 @@ u_{w'}=u_w-v_{w'}+v'_{w'}.
 
 For an increase in coordinate $`i`$ take $`a_i,e`$ in that order, and for a decrease reverse them. At an unchanged point take $`e,e`$. Relabel every retained tuple by $`W^+`$, copying the entry of the chosen predecessor to each new label. Several labels may copy the same entry. The choices depend only on the new label, so the replacement identity in the pair count still holds.
 
-Subtract $`v`$ and negate, then subtract $`v'`$ and negate again. The signed coordinate part returns to its original value. Up to a common translation, each remaining entry now has the required offset $`u_{w'}`$. These two insertions leave at least $`q^2|W^+|`$ labels per retained tuple. The minimum guaranteed number of labels has thus increased by a factor of at least $`q^2(1+(2b+3)\epsilon)`$.
+Subtract $`v`$ and negate, then subtract $`v'`$ and negate again. The signed coordinate part returns to its original value. Up to a common translation, each remaining entry now has the required offset $`u_{w'}`$. These two insertions leave at least $`q^2|W^+|`$ labels per retained tuple. The minimum guaranteed number of labels has thus increased by a factor of at least $`q^2(1+3\epsilon)`$.
 
-Repeat for $`\nu`$ rounds. The total number of insertions is $`P+(P-m)+L+2\nu=J`$.
+Repeat for $`2L`$ rounds. There are $`P+(P-m)+L+2(2L)=J`$ insertions in all.
 
 ## Checking the two counts
 
-For the tuple count we need $`m\le P\le G`$. First $`m^2\le d\le2m^2`$ since $`1\le\ell\le m`$ and $`m\ge2`$. Also $`d\ge5`$, including $`d=5`$ when $`m=2`$. If $`b\ge2`$, then $`4b^3\le m`$ and $`2b(2b+3)\le4b^3`$. With $`b=1`$ handled directly, this gives $`b(2b+3)\le3(m+1)`$ in both cases. Thus
-
-```math
-m\le d\le P\le6(m+1)^3\le(m+1)^5\le G.
-```
-
-Put
+For the tuple count we have $`m\le d\le P\le6(m+1)^2\le (m+1)^5\le G`$, since $`m\ge2`$ and $`d\ge5`$. Put
 
 ```math
 C_1=2P\,2^G(1+mG),\qquad C_2=4P^2 2^G.
@@ -231,92 +180,50 @@ Indeed $`\rho_0\le 1/4`$. Before the next insertion we may choose a common label
 \frac{\rho^2}{2C_2}\ \ge\ \frac{\rho_j^2}{B}=\rho_{j+1}.
 ```
 
-Thus at least one tuple survives. For the label count, $`2b\nu\ge L+Z`$, so this tuple has at least
+Thus at least one tuple survives. For the label count this tuple has at least
 
 ```math
-q^{L+Z}G\,\big(q^2(1+(2b+3)\epsilon)\big)^\nu
-\ge G\big(q^{2b+2}(1+(2b+3)\epsilon)\big)^\nu
+q^L G\,\big(q^2(1+3\epsilon)\big)^{2L}
+=G\big(q^5(1+3\epsilon)^2\big)^L
 ```
 
-labels. Here $`b(m+\ell+1)\ge bm+m+b\gt2b+2`$, so $`P\gt(2b+2)(2b+3)(m-1)`$. Bernoulli's inequality gives
+labels. Here $`0\lt\epsilon=1/(3(2m+1))\le1/15`$. Consequently
 
 ```math
-q^{2b+2}(1+(2b+3)\epsilon)
-\ge 1+\epsilon\big(1-(2b+2)(2b+3)\epsilon\big)\gt1.
+q^2(1+3\epsilon)=1+\epsilon-5\epsilon^2+3\epsilon^3
+\ge 1+\frac{2\epsilon}{3}
 ```
 
-Since there is at least one round, the tuple would have more than $`G`$ labels. Hence there are fewer than $`2PN`$ bad deletions.
-
-## A finite bound for the exponent
-
-Since $`2P\le 2^G`$,
+and
 
 ```math
-\log_2(2PN)\le G+7G\,2^{J+1}\le 2^{J+4}G.
+q^5(1+3\epsilon)^2
+\ge q\left(1+\frac{2\epsilon}{3}\right)^2
+=1+\frac{\epsilon}{9}(3-8\epsilon-4\epsilon^2)\gt1.
 ```
 
-First suppose $`b=1`$. Then $`d=(2m+1)(m-1)`$, $`P=5d`$, and $`2\nu=L`$ since $`L=md`$ is even. For $`m=2`$ we have $`2^{72}\cdot3^5\le2^{80}`$. For $`m\ge3`$ use $`\log_2 G=d\log_2(m+1)\le L`$ and put $`k=m-3`$. Direct expansion gives
+The tuple would have more than $`G`$ labels. Hence there are fewer than $`2PN`$ bad deletions.
+
+Finally $`2P\le 2^G`$, $`J=12m^2-2m-1`$, and $`d\le2m^2`$, so
 
 ```math
-10m^3-(J+4+L)=4k^3+19k^2+20k+3\ge0.
+\log_2(2PN)\le G+7G\,2^{J+1}
+\le 2^{J+4}G
+\le 2^{12m^2}(m+1)^{2m^2}
+=(64h)^{2m^2}.
 ```
 
-Now suppose $`b\ge2`$. We have $`16b\le4b^3\le m`$ and $`2b\le\ell`$. The sharper estimate $`\log_2 G\le\ell d`$ follows from
-
-```math
-m\le b\ell\le2b(\ell-b)\lt2^b\,2^{\ell-b}=2^\ell.
-```
-
-Put $`F=J+4+\ell d`$. We show $`4bF\le(b+32)m^3`$, which gives $`F\le K(m)`$. First
-
-```math
-bP\le md,\quad 4L\le(m+19)d+7\le2md,\quad
-2b\nu\le L+P+2b,\quad 2b\ell\le3m.
-```
-
-These follow from $`b^2(2b+3)\le4b^3`$, $`m\ge32`$, and the ceiling definitions. In particular $`L+P\le md`$. Expanding $`4bF`$ and using $`19b\le2m`$ gives
-
-```math
-\begin{aligned}
-4bF
-&=8bP-4bm+4bL+8b\nu+16b+4b\ell d
-\\ &\le 8md-4bm+bmd+2md+7b+4md+8b+16b+6md
-\\ &\le(b+20)md.
-\end{aligned}
-```
-
-Finally $`2\ell\le m+1`$ gives $`2d\le3m^2`$, while $`d\le m^2+\ell m`$ gives $`bd\le(b+2)m^2`$. Consequently $`(b+20)md\le(b+32)m^3`$ as required. This also implies the uniform estimate $`K(m)\le10m^3`$.
-
-## Asymptotic interpretation
-
-The integer inequalities above suffice for the theorem. We explain the tuning separately. The bound $`m\lt16(b+1)^3`$ and the definition of $`b`$ give $`b=\Theta(m^{1/3})`$, so the explicit coefficient $`1/4+8/b`$ tends to $`1/4`$. The smaller bound $`2PN`$ explains the choice of the factor $`16`$. Indeed $`d=m^2+m^2/b+O(m)`$, and hence
-
-```math
-\begin{aligned}
-L &= m^3/4 + m^3/(4b)+O(m^2),
-\\ 2P &= 4b^2m^2+O(m^{7/3}),
-\\ 2\nu &= m^3/(4b)+O(m^{7/3}).
-\end{aligned}
-```
-
-Since $`\log_2 G=O(m^2\log m)`$, this gives
-
-```math
-\log_2\log_2(2PN)
-=\frac{m^3}{4}+4b^2m^2+\frac{m^3}{2b}+O(m^{7/3}).
-```
-
-The sum of the two displayed correction terms is minimized over positive real $`b`$ at $`b=(m/16)^{1/3}`$. This does not establish sharpness of the deletion bound.
+This proves the stated estimate. It implies the earlier uniform bound $`2^{2^{10m^3}}`$ at every order since $`h=m+1\le2^m`$ and $`2m^2(6+m)\le10m^3`$.
 
 ## Verification and scope
 
 The [earlier Lean proof](../../lean/Conjectures/GrekosUniformBound.lean) gives an existential constant. Here the bound is explicit. The new proof reuses the earlier definitions, reflection facts, repair argument and translatable-semigroup lemma.
 
-- [GrekosDensityBound.lean](GrekosDensityBound.lean) proves the sharper count `(2 * P m) * N m` under the condition that for every $`g\in H`$ only finitely many $`n\in T`$ have $`n-g\notin T`$ (`relative_bound`). The group and semigroup theorems give both the uniform estimate (`uniform_bound`, `semigroup_bound`) and the improved estimate for $`h\ge33`$ (`uniform_rate`, `semigroup_rate`).
-- [GrekosDensityNat.lean](GrekosDensityNat.lean) transports the statement to $`\mathbb N`$, including finite complements and exact sumsets. The theorem `nat_bound` takes only $`h\ge3`$, $`A\subseteq\mathbb N`$ and cofiniteness of $`hA`$. The theorem `nat_rate` gives the improved estimate for $`h\ge33`$.
-- [GrekosDensity.lean](GrekosDensity.lean) verifies the finite exponent estimates `pool_size`, `pool_rate` and `b_growth`. The asymptotic interpretation above is a written calculation.
+- [GrekosDensityBound.lean](GrekosDensityBound.lean) proves the sharper count $`2PN`$ under the condition that for every $`g\in H`$ only finitely many $`n\in T`$ have $`n-g\notin T`$ (`relative_bound`). The theorems `uniform_rate` and `semigroup_rate` give the displayed bound for the group and translatable semigroup settings.
+- [GrekosDensityNat.lean](GrekosDensityNat.lean) transports the statement to $`\mathbb N`$, including finite complements and exact sumsets. The theorem `nat_rate` takes only $`h\ge3`$, $`A\subseteq\mathbb N`$ and cofiniteness of $`hA`$.
+- [GrekosDensity.lean](GrekosDensity.lean) verifies the numerical inequalities `pool_rate` and `pool_size`. All three earlier conclusions with inner exponent $`10m^3`$ remain available.
 
-The [pair count](GrekosDensityPairs.lean) and [choice of an insertion](GrekosDensityCandidate.lean) use [the numerical estimates](GrekosDensity.lean) with $`Q=p\,2^G N^{r-1}`$, $`R=pN`$ and $`b_{\mathrm{drop}}=(1+mG)N^r`$. The function `D` gives $`1/\rho_j`$. In [the construction](GrekosDensityMoves.lean) all $`2P`$ sides are present from the start. An unused coordinate has coefficient zero. Initially the entries repeat the same value across the grid. One surviving label per tuple suffices until the [grid shifts](GrekosDensityShifts.lean) start, at which point we copy that entry to every label. The [line argument](GrekosDensityGrid.lean) forces expansion. Its count includes the boundary itself on the left, which gives the same mixed-line estimate after subtraction. The [common label set](GrekosDensityThin.lean), [two insertions with sign changes](GrekosDensityExpand.lean) and [strict gain](GrekosDensityGain.lean) combine in the [iteration](GrekosDensityRounds.lean).
+The [pair count](GrekosDensityPairs.lean) and [choice of an insertion](GrekosDensityCandidate.lean) use [the numerical estimates](GrekosDensity.lean) with $`Q=p\,2^G N^{r-1}`$, $`R=pN`$ and $`b_{\mathrm{drop}}=(1+mG)N^r`$. The function `D` gives $`1/\rho_j`$. In [the construction](GrekosDensityMoves.lean) all $`2P`$ sides are present from the start. An unused coordinate has coefficient zero. Initially the entries repeat the same value across the grid. One surviving label per tuple suffices until the [grid shifts](GrekosDensityShifts.lean) start, at which point we copy that entry to every label. The theorem `attach_offsets` realizes any prescribed offset function on the label set in $`m+1`$ insertions. The [line argument](GrekosDensityGrid.lean) forces expansion. Its count includes the boundary itself on the left, which gives the same mixed-line estimate after subtraction. The [common label set](GrekosDensityThin.lean), [two insertions with sign changes](GrekosDensityExpand.lean) and [strict gain](GrekosDensityGain.lean) combine in the [iteration](GrekosDensityRounds.lean).
 
 From the repository root with the pinned Lean and Mathlib dependencies built, run
 
@@ -325,6 +232,6 @@ cd lean
 lake env bash ../research/grekos-exact-order/verify_density.sh
 ```
 
-The [script](verify_density.sh) compiles five existing modules and the seventeen density modules from source with warnings treated as errors. It checks seven deletion bounds and two parameter estimates against their stated hypotheses, audits 55 public theorems for axioms and replays the modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`.
+The [script](verify_density.sh) compiles five existing modules and the sixteen density modules from source with warnings treated as errors. It checks seven deletion bounds and one parameter estimate against their stated hypotheses, audits 42 public theorems for axioms and replays the modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`.
 
 OpenAI Codex developed this refinement for Clear1nsight. Earlier Codex reviews checked the fifth-power estimate, the first cubic argument and the stated thresholds in the primary sources. The general exact-order question remains open.
