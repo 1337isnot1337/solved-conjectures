@@ -25,7 +25,7 @@ theorem moves_of_pool (hm : 2 ≤ m) (hn : 0 < n) (hyp : Hyp T A m pool)
     rw [hS.size] at hu
     refine ⟨z - y,V,M,hV.trans hU,start_density hm hu hv,?_,?_⟩
     · intro t _
-      exact ⟨Finset.univ_nonempty, Nat.mul_le_mul_left _ (Nat.sub_le _ _)⟩
+      exact ⟨Finset.univ_nonempty, Nat.zero_le _⟩
     · intro t ht w hw
       dsimp only
       rw [show z - y + f t w = z - (y - f t w) by abel]

@@ -24,7 +24,8 @@ done
 
 modules=(GrekosDensity GrekosDensityDefs GrekosDensityPairs GrekosDensityScale
          GrekosDensityReflect GrekosDensityCandidate GrekosDensityGrow GrekosDensityGrid
-         GrekosDensityShifts GrekosDensityMoves GrekosDensityBound GrekosDensityNat)
+         GrekosDensityShifts GrekosDensityMoves GrekosDensityThin GrekosDensityExpand
+         GrekosDensityGain GrekosDensityRounds GrekosDensityBound GrekosDensityNat)
 for name in "${modules[@]}"; do
     echo "Checking $name"
     cp "$here/$name.lean" .
@@ -40,34 +41,34 @@ variable {H : Type*} [AddCommGroup H] {h : ℕ}
 example (hh : 3 ≤ h) (T A : Set H)
     (shift : ∀ g, {n | n ∈ T ∧ n - g ∉ T}.Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < (P (h-1) + (h-1)) * N (h-1) :=
+    E.Finite ∧ E.ncard < (2 * P (h-1)) * N (h-1) :=
   relative_bound hh T A shift base
 
 example (hh : 3 ≤ h) (T A : Set H)
     (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2 ^ (2 ^ (6 * (h-1)^5)) :=
+    E.Finite ∧ E.ncard < 2 ^ (2 ^ (23 * (h-1)^3)) :=
   uniform_bound hh T A diff base
 
 example (hh : 3 ≤ h) (T A : Set H)
     (closed : ∀ a ∈ T, ∀ b ∈ T, a+b ∈ T) (diff : T - T = Set.univ)
     (shift : ∀ a ∈ T, (T \ (T + {a})).Finite) (base : (T \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2 ^ (2 ^ (6 * (h-1)^5)) :=
+    E.Finite ∧ E.ncard < 2 ^ (2 ^ (23 * (h-1)^3)) :=
   semigroup_bound hh T A closed diff shift base
 
 example (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2 ^ (2 ^ (6 * (h-1)^5)) :=
+    E.Finite ∧ E.ncard < 2 ^ (2 ^ (23 * (h-1)^3)) :=
   nat_bound hh A base
 LEAN
 
 for name in "${modules[@]}"; do
     awk '/^theorem / { print "#print axioms GrekosDensity." $2 }' "$name.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 30
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 35
 "${check[@]}" Audit.lean | tee audit.txt
-allowed='does not depend on any axioms$|depends on axioms: \[propext, (Classical.choice, )?Quot.sound\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 30
-echo 'Checked four conclusions and 30 axiom reports.'
+allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 35
+echo 'Checked four conclusions and 35 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"

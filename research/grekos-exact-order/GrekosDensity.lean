@@ -26,35 +26,12 @@ theorem pair_selection {α β : Type*} (s : Finset α) (t : Finset β)
   simp only [sum_const, ← mul_sum, nsmul_eq_mul, Nat.cast_id]
   exact (Nat.mul_le_mul ht hk).trans_eq (by ring)
 
-/-- One step need only avoid selected labels in the second tuple.
-Pairing identical label sets makes the losses additive. -/
-theorem cumulative_loss (M : ℕ → ℕ) {P m K L : ℕ} (hzero : M 0 = 0)
-    (hstep : ∀ j < L, P * M (j + 1) ≤ P * M j + (m - 1) * K) :
-    P * M L ≤ L * (m - 1) * K := by
-  induction L with
-  | zero => simp [hzero]
-  | succ j ih =>
-    have hprev := ih (fun i hi => hstep i (by omega))
-    exact (hstep j (by omega)).trans
-      ((Nat.add_le_add_right hprev _).trans_eq (by ring))
-
-/-- More lines than can be spoiled, once missing labels M satisfy the
-accumulated loss bound. K is the number of grid points. -/
-theorem line_count {m K M : ℕ} (hm : 2 ≤ m) (hK : 0 < K)
-    (hloss : (4*m^5)*M ≤ (m*(2*m^2))*(m-1)*K) :
-    (m+1) * ((2*m^2)*M + (m-1)*K) < (2*m^2)*K := by
-  have hp : 0 < m*(2*m^2) := by positivity
-  have hm' : 2*m^2*M ≤ (m-1)*K := by
-    apply (Nat.mul_le_mul_left_iff hp).mp
-    convert hloss using 1 <;> ring
-  have subt : m - 1 + 1 = m := by omega
-  nlinarith only [Nat.mul_le_mul_left (m+1) hm',
-    congrArg (fun x => 2*(m+1)*x*K) subt, hK]
-
 def d (m : ℕ) := 2*m^2
-def P (m : ℕ) := 4*m^5
+def P (m : ℕ) := 8*m^2
 def G (m : ℕ) := (m+1) ^ d m
-def J (m : ℕ) := P m + 1 + m * d m
+def L (m : ℕ) := m * d m
+def warm (m : ℕ) := P m + 1 + (P m - m)
+def J (m : ℕ) := 2 * P m + 1 + 6 * L m
 def B (m : ℕ) := 2^(4 * G m)
 def N (m : ℕ) := B m ^ 2^(J m+1)
 def D (m j : ℕ) := B m ^ (2^(j+1)-1)
@@ -87,21 +64,21 @@ private theorem twice (n : ℕ) : 2*n ≤ 2^n := by
     omega
 
 theorem sizes {m : ℕ} (hm : 2 ≤ m) : m ≤ P m ∧ P m ≤ G m := by
-  have lo := Nat.pow_le_pow_right (by omega : 0 < m) (by decide : 1 ≤ 5)
+  have lo := Nat.pow_le_pow_right (by omega : 0 < m) (by decide : 1 ≤ 2)
   have hi : (8:ℕ) ≤ 2*m^2 := by nlinarith
   constructor
   · unfold P
     rw [pow_one] at lo
     omega
   · calc
-      P m ≤ m^5 * m^3 := by
-        have : 4 ≤ m^3 := le_trans (by decide : 4 ≤ 2^3) (Nat.pow_le_pow_left hm _)
+      P m ≤ m^2 * m^3 := by
+        have : 8 ≤ m^3 := le_trans (by decide : 8 ≤ 2^3) (Nat.pow_le_pow_left hm _)
         unfold P
         rw [mul_comm]
         exact Nat.mul_le_mul_left _ this
-      _ = m^8 := (Nat.pow_add m 5 3).symm
-      _ ≤ G m := (Nat.pow_le_pow_left (Nat.le_succ m) 8).trans
-        (Nat.pow_le_pow_right (by omega) hi)
+      _ = m^5 := (Nat.pow_add m 2 3).symm
+      _ ≤ G m := (Nat.pow_le_pow_left (Nat.le_succ m) 5).trans
+        (Nat.pow_le_pow_right (by omega) ((by decide : 5 ≤ 8).trans hi))
 
 /-- B covers both the loss in the pair count and the density denominator. -/
 theorem costs {m : ℕ} (hm : 2 ≤ m) :
@@ -150,9 +127,9 @@ theorem reflection_capacity {m : ℕ} (hm : 2 ≤ m) :
 
 /-- The number of deletions required in the finite pool fits the advertised bound. -/
 theorem pool_size {m : ℕ} (hm : 2 ≤ m) :
-    (P m + m) * N m ≤ 2^2^(6*m^5) := by
+    (2 * P m) * N m ≤ 2^2^(23*m^3) := by
   obtain ⟨h₁,h₂⟩ := sizes hm
-  have h₃ : P m + m ≤ 2^G m := by
+  have h₃ : 2 * P m ≤ 2^G m := by
     apply le_trans _ (twice (G m))
     omega
   have h₄ : G m ≤ 2^(2*m^3) := by
@@ -160,11 +137,10 @@ theorem pool_size {m : ℕ} (hm : 2 ≤ m) :
     calc
       _ ≤ (2^m)^(2*m^2) := Nat.pow_le_pow_left Nat.lt_two_pow_self _
       _ = 2^(2*m^3) := by rw [← Nat.pow_mul]; congr 1; ring
-  have h₅ : J m + 4 + 2*m^3 ≤ 6*m^5 := by
-    unfold J d P
+  have h₅ : J m + 4 + 2*m^3 ≤ 23*m^3 := by
+    unfold J L d P
     have hc : 2^3 ≤ m^3 := Nat.pow_le_pow_left hm 3
-    have he : 2^2 ≤ m^2 := Nat.pow_le_pow_left hm 2
-    nlinarith only [hc, Nat.mul_le_mul_right (m^3) he]
+    nlinarith only [hc, Nat.mul_le_mul_right (m^2) hm]
   calc
     _ ≤ 2^G m * N m := Nat.mul_le_mul_right _ h₃
     _ = 2^(G m + 4*G m*2^(J m+1)) := by unfold N B; rw [← Nat.pow_mul, ← Nat.pow_add]
@@ -175,7 +151,7 @@ theorem pool_size {m : ℕ} (hm : 2 ≤ m) :
       rw [Nat.pow_add 2 (J m) 4, Nat.pow_add 2 (J m) 1]
       nlinarith only [hu]
     _ ≤ 2^(2^(J m+4)*2^(2*m^3)) := by gcongr
-    _ ≤ 2^2^(6*m^5) := by
+    _ ≤ 2^2^(23*m^3) := by
       rw [← Nat.pow_add]
       exact Nat.pow_le_pow_right (by decide) (Nat.pow_le_pow_right (by decide) h₅)
 

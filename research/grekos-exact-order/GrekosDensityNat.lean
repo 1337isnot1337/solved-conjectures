@@ -58,7 +58,7 @@ theorem nat_exceptions (A : Set ℕ) (k : ℕ) :
 /-- Quantitative exceptional-deletion bound for asymptotic bases of ℕ. -/
 theorem nat_bound {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
-    E.Finite ∧ E.ncard < 2^(2^(6*(h-1)^5)) := by
+    E.Finite ∧ E.ncard < 2^(2^(23*(h-1)^3)) := by
   have hi : Function.Injective Int.ofNatHom := Int.ofNat_injective
   have hb := base.image Int.ofNatHom
   rw [Set.image_sdiff hi, Set.image_nsmul] at hb

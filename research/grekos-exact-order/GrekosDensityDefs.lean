@@ -26,11 +26,30 @@ def Valid {α : Type*} (guard : Finset H) (A : Set H) (m : ℕ)
 def Positive (I : Finset (Fin n)) (f : Entry H n m) : Prop :=
   ∀ t w, ∀ i ∈ I, ∀ c, f (Function.update t i c) w + t i = f t w + c
 
+/-- A label quota (a,b) means a ≤ b times the number of surviving labels. -/
+abbrev Quota := ℕ × ℕ
+
+def keep (m : ℕ) := P m - (m-1)
+def gain (m : ℕ) := P m + 4*(m-1)
+def decay (m : ℕ) (q : Quota) : Quota := (keep m*q.1,P m*q.2)
+def enlarge (m : ℕ) (q : Quota) : Quota := (gain m*q.1,P m*q.2)
+def cycleQ (m : ℕ) (q : Quota) := decay m (decay m (enlarge m q))
+def seed (m j : ℕ) : Quota := (keep m ^ j * G m,P m ^ j)
+def after (m j : ℕ) : Quota :=
+  ((keep m ^ 2 * gain m)^j * (seed m (L m)).1,
+    (P m ^ 3)^j * (seed m (L m)).2)
+
+open scoped Classical in
+def neighbors (S : Finset (Grid m)) : Finset (Grid m) :=
+  Finset.univ.filter fun w => ∃ v ∈ S, v = w ∨
+    ∃ (i : Fin (d m)) (r : Fin (m+1)), Function.update v i r = w ∧
+      (v i).val ≤ r.val + 1 ∧ r.val ≤ (v i).val + 1
+
 def Active (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H)
-    (j loss : ℕ) (f : Entry H n m) : Prop :=
+    (j : ℕ) (q : Quota) (f : Entry H n m) : Prop :=
   ∃ (z : H) (U : Finset (Row H n)) (M : Row H n → Finset (Grid m)),
     U ⊆ Fintype.piFinset S ∧ N m ^ n ≤ D m j * U.card ∧
-    (∀ t ∈ U, (M t).Nonempty ∧ P m * (G m - (M t).card) ≤ loss) ∧
+    (∀ t ∈ U, (M t).Nonempty ∧ q.1 ≤ q.2 * (M t).card) ∧
     Valid (guardSet pool S) A m U M (fun t w => z + f t w)
 
 def Q (m n p : ℕ) := p * 2^(G m) * N m ^ (n-1)
@@ -49,15 +68,15 @@ def PairRule (m : ℕ) (S : Fin n → Finset H) : Prop :=
         let t' := Function.update t (i t) c
         t' ∈ U ∧ M t' = M t ∧ i t' = i t
 
-def LossStep (m p loss loss' : ℕ) : Prop :=
-  loss' = P m * G m ∨ (p = P m ∧ loss' = loss + (m-1)*G m)
+def LossStep (m p : ℕ) (q q' : Quota) : Prop :=
+  q' = (0,1) ∨ (p = P m ∧ q' = decay m q)
 
 structure Moves (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H) : Prop where
   start : ∀ f : Entry H n m, (∀ t ∈ Fintype.piFinset S, ∀ w, f t w ∈ Sums A m) →
-    Active pool A m S 0 (P m * G m) f
-  flip : ∀ {j loss : ℕ} {f : Entry H n m}, j < J m → Active pool A m S j loss f →
+    Active pool A m S 0 (0,1) f
+  flip : ∀ {j : ℕ} {loss : Quota} {f : Entry H n m}, j < J m → Active pool A m S j loss f →
     Active pool A m S (j+1) loss (fun t w => -(f t w))
-  step : ∀ {j loss loss' : ℕ} {f : Entry H n m} (I : Finset (Fin n)) (v : Entry H n m),
+  step : ∀ {j : ℕ} {loss loss' : Quota} {f : Entry H n m} (I : Finset (Fin n)) (v : Entry H n m),
     j < J m → m ≤ I.card → I.card ≤ P m → Positive I f →
     (∀ t ∈ Fintype.piFinset S, ∀ w, v t w ∈ A) →
     LossStep m I.card loss loss' → Active pool A m S j loss f →

@@ -1,70 +1,101 @@
 import GrekosDensityDefs
 
-/-! The terminal partial grid. Missing labels may spoil a line in every direction.
-A present label spoils only directions whose marks occur in its representation.
-The line repair adapts the argument of GrekosGrowthGrid to this one surviving grid. -/
+/-! A complete line with representations avoiding its own mark contradicts the
+corresponding omission. Consequently the surviving labels must expand under
+one-step changes of individual coordinates. The repair adapts GrekosGrowthGrid. -/
 
 namespace GrekosDensity
 open GrekosOrderGrowth.Uniform
 open GrekosGroupOrders (Sums gval gval_update gF card_filter_le_of_not_mem mem_sums_diff)
 open Pointwise
 
-/-- An obstruction in every line of direction `i` covers the entire grid when its
-`i`-th coordinate can be replaced by an arbitrary value. -/
-private theorem direction_count {m : ℕ} (i : Fin (d m)) (B : Finset (Grid m))
-    (h : ∀ w : Grid m, ∃ r, Function.update w i r ∈ B) :
-    G m ≤ (m+1) * B.card := by
+/-- If a line through a present label never meets the outer boundary, then all of
+its points are present. Move to zero first and then along the full coordinate. -/
+private theorem whole_line {m : ℕ} {M : Finset (Grid m)} {w : Grid m} (hw : w ∈ M)
+    (i : Fin (d m)) (h : ∀ r, Function.update w i r ∉ neighbors M \ M) :
+    ∀ r, Function.update w i r ∈ M := by
+  let p (r : Fin (m+1)) := Function.update w i r ∈ M
+  have step (r s : Fin (m+1)) (hr : p r) (hrs : r.val ≤ s.val + 1)
+      (hsr : s.val ≤ r.val + 1) : p s := by
+    by_contra hs
+    apply h s
+    refine Finset.mem_sdiff.mpr ⟨Finset.mem_filter.mpr ⟨Finset.mem_univ _, ?_⟩, hs⟩
+    refine ⟨Function.update w i r, hr, Or.inr ⟨i, s, Function.update_idem _ _ _, ?_, ?_⟩⟩
+    · simpa only [Function.update_self] using hrs
+    · simpa only [Function.update_self] using hsr
+  have down : ∀ r, p r → p 0 := by
+    intro r
+    induction r using Fin.induction with
+    | zero => exact id
+    | succ r ih =>
+      intro hnext
+      exact ih (step r.succ r.castSucc hnext (by simp) (by simp; omega))
+  have start : p (w i) := by simpa only [p, Function.update_eq_self] using hw
+  exact Fin.induction (motive := p) (down _ start) fun r hr =>
+    step r.castSucc r.succ hr (by simp; omega) (by simp)
+
+/-- An obstruction on every line meeting M in direction i covers M when the
+i-th coordinate of the obstruction is allowed to vary. -/
+private theorem direction_count {m : ℕ} (i : Fin (d m)) (M B : Finset (Grid m))
+    (h : ∀ w ∈ M, ∃ r, Function.update w i r ∈ B) :
+    M.card ≤ (m+1) * B.card := by
   have hs : Set.SurjOn (fun p : Grid m × Fin (m+1) => Function.update p.1 i p.2)
-      ↑(B ×ˢ (Finset.univ : Finset (Fin (m+1)))) ↑(Finset.univ : Finset (Grid m)) := by
-    intro w _
-    obtain ⟨r, hr⟩ := h w
+      ↑(B ×ˢ (Finset.univ : Finset (Fin (m+1)))) ↑M := by
+    intro w hw
+    obtain ⟨r, hr⟩ := h w hw
     refine ⟨(Function.update w i r, w i), ?_, ?_⟩
     · simp [hr]
     · simp
   have hb := Finset.card_le_card_of_surjOn _ hs
-  rw [Finset.card_product, Finset.card_univ, card_grid, Finset.card_univ, Fintype.card_fin,
-    Nat.mul_comm] at hb
+  rw [Finset.card_product, Finset.card_univ, Fintype.card_fin, Nat.mul_comm] at hb
   exact hb
 
-/-- Find a complete line free of its own mark. The summation counts labels,
-even when different grid points happen to have the same group value. -/
+/-- If the label set does not expand, it contains a line free of its own mark.
+The counts use labels, even if group values at different labels coincide. -/
 theorem clear_line {m : ℕ} (hm : 2 ≤ m) (M : Finset (Grid m))
-    (hcost : P m * (G m - M.card) ≤ (m*d m)*((m-1)*G m))
+    (hsmall : ¬ gain m * M.card ≤ P m * (neighbors M).card)
     (used : Grid m → Finset (Fin (d m))) (hused : ∀ w ∈ M, (used w).card ≤ m-1) :
     ∃ (i : Fin (d m)) (w : Grid m), ∀ r : Fin (m+1),
       Function.update w i r ∈ M ∧ i ∉ used (Function.update w i r) := by
   by_contra! hno
-  have hcount : ∀ i, G m ≤ (m+1) * ((G m - M.card) +
+  let boundary := neighbors M \ M
+  have hcount : ∀ i, M.card ≤ (m+1) * (boundary.card +
       (M.filter (fun w => i ∈ used w)).card) := by
     intro i
-    let bad := Mᶜ ∪ M.filter (fun w => i ∈ used w)
-    have h : ∀ w : Grid m, ∃ r, Function.update w i r ∈ bad := by
-      intro w
+    let bad := boundary ∪ M.filter (fun w => i ∈ used w)
+    have h : ∀ w ∈ M, ∃ r, Function.update w i r ∈ bad := by
+      intro w hw
+      by_cases hhit : ∃ r, Function.update w i r ∈ boundary
+      · obtain ⟨r, hr⟩ := hhit
+        exact ⟨r, Finset.mem_union_left _ hr⟩
       obtain ⟨r, hr⟩ := hno i w
-      refine ⟨r, Finset.mem_union.mpr ?_⟩
-      by_cases hw : Function.update w i r ∈ M
-      · exact Or.inr (Finset.mem_filter.mpr ⟨hw, hr hw⟩)
-      exact Or.inl (Finset.mem_compl.mpr hw)
-    apply (direction_count i bad h).trans
-    apply Nat.mul_le_mul_left
-    have hu := Finset.card_union_le Mᶜ (M.filter (fun w => i ∈ used w))
-    rwa [Finset.card_compl, card_grid] at hu
+      have hmem := whole_line hw i (not_exists.mp hhit) r
+      exact ⟨r, Finset.mem_union_right _ (Finset.mem_filter.mpr ⟨hmem, hr hmem⟩)⟩
+    exact (direction_count i M bad h).trans (Nat.mul_le_mul_left _ (Finset.card_union_le _ _))
   have hs : ∑ i, (M.filter (fun w => i ∈ used w)).card = ∑ w ∈ M, (used w).card := by
     simp only [Finset.card_filter]
     rw [Finset.sum_comm]
     simp
-  have hmG : M.card ≤ G m := (Finset.card_le_univ M).trans_eq (card_grid m)
-  have hu : ∑ w ∈ M, (used w).card ≤ (m-1) * G m := by
-    have h := Finset.sum_le_card_nsmul M (fun w => (used w).card) (m-1) hused
-    rw [smul_eq_mul, Nat.mul_comm] at h
-    exact h.trans (Nat.mul_le_mul_left _ hmG)
+  have hu := Finset.sum_le_card_nsmul M (fun w => (used w).card) (m-1) hused
+  rw [smul_eq_mul, Nat.mul_comm] at hu
   have ht := Finset.sum_le_sum (s := Finset.univ) fun i _ => hcount i
   rw [← Finset.mul_sum, Finset.sum_add_distrib, hs] at ht
   simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul] at ht
-  have hk : 0 < G m := Nat.pow_pos (Nat.succ_pos _)
-  have hlt := line_count hm hk (M := G m - M.card)
-    (hcost.trans_eq (Nat.mul_assoc _ _ _).symm)
-  exact (Nat.not_le_of_lt hlt) (ht.trans (Nat.mul_le_mul_left _ (Nat.add_le_add_left hu _)))
+  have hlines : d m * M.card ≤ (m+1) * (d m * boundary.card + (m-1) * M.card) :=
+    ht.trans (Nat.mul_le_mul_left _ (Nat.add_le_add_left hu _))
+  have hd : 2 * (m+1) * (m-1) ≤ d m := by
+    unfold d
+    nlinarith only [congrArg (fun x => 2*(m+1)*x) (show m-1+1 = m by omega)]
+  have houter : (m-1) * M.card ≤ d m * boundary.card := by
+    apply (Nat.mul_le_mul_left_iff (Nat.succ_pos m)).mp
+    nlinarith only [hlines, Nat.mul_le_mul_right M.card hd]
+  have hsub : M ⊆ neighbors M := fun w hw =>
+    Finset.mem_filter.mpr ⟨Finset.mem_univ _, w, hw, Or.inl rfl⟩
+  have hsum : boundary.card + M.card = (neighbors M).card :=
+    Finset.card_sdiff_add_card_eq_card hsub
+  apply hsmall
+  rw [← hsum, gain, show P m = 4*d m by unfold P d; ring]
+  nlinarith only [houter]
 
 variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m : ℕ}
   {pool guard : Finset H} {T A : Set H}
@@ -107,15 +138,15 @@ private theorem repair_contradiction (hyp : Hyp T A m pool) {c : H} (hc : Bad T 
     show q.sum + (s + j • c) = n by rw [← sub_add_cancel n s, ← hsq]; abel] at hall
   exact hmiss hall
 
-/-- A translate of the grid with at most the specified loss cannot have all its
-remaining entries represented outside the sums of marks in the guard. -/
-theorem grid_contradiction (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+/-- The closed one-step neighborhood of the surviving labels expands by a factor
+of at least `gain m / P m`. Otherwise a clear line repairs an omitted sum. -/
+theorem grid_expansion (hm : 2 ≤ m) (hyp : Hyp T A m pool)
     (a : Fin (d m) → H) (ha : Function.Injective a) (haC : ∀ i, Bad T A m (a i))
     (hag : ∀ i, a i ∈ guard) (e : H) (he : e ∈ A) (hne : ∀ i, e ≠ a i)
     (z : H) (M : Finset (Grid m))
-    (hcost : P m * (G m - M.card) ≤ (m*d m)*((m-1)*G m))
     (hrep : ∀ w ∈ M, z + gval m a e w ∈ Sums A m ∧
-      z + gval m a e w ∉ Sums (↑guard : Set H) m) : False := by
+      z + gval m a e w ∉ Sums (↑guard : Set H) m) :
+    gain m * M.card ≤ P m * (neighbors M).card := by
   have hgood : ∀ w ∈ M, z + gval m a e w ∈ Sums A m := fun w hw => (hrep w hw).1
   choose! ρ hρ using hgood
   let used (w : Grid m) := Finset.univ.filter (fun i => a i ∈ ρ w)
@@ -130,7 +161,8 @@ theorem grid_contradiction (hm : 2 ≤ m) (hyp : Hyp T A m pool)
     have hcard := Finset.card_le_card hsub
     rw [Finset.card_image_of_injective _ ha] at hcard
     exact hcard.trans ((Multiset.toFinset_card_le _).trans hsmall)
-  obtain ⟨i, w, hline⟩ := clear_line hm M hcost used hused
+  by_contra hsmall
+  obtain ⟨i, w, hline⟩ := clear_line hm M hsmall used hused
   apply repair_contradiction hyp (haC i) (z + gval m a e (Function.update w i (Fin.last m)))
   intro j hj
   let r : Fin (m+1) := ⟨m-j, by omega⟩

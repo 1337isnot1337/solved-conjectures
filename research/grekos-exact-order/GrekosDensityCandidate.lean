@@ -18,7 +18,7 @@ variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m n : ℕ}
   {T A : Set H} {pool : Finset H} {S : Fin n → Finset H}
   {I : Finset (Fin n)} {U : Finset (Row H n)}
   {M : Row H n → Finset (Grid m)} {f : Entry H n m}
-  {loss loss' : ℕ}
+  {loss loss' : Quota}
 
 /-- A valid entry admits a representation using at most m−1 distinct
 members of the finite guard. Every other member can be deleted. -/
@@ -57,34 +57,42 @@ private theorem sparse_position {t : Row H n} (hinj : Function.Injective t)
   rw [← mul_sum, sum_const, nsmul_eq_mul, Nat.cast_id]
   exact Nat.mul_le_mul_left _ total
 
-/-- Passing from a row of length k to r surviving labels cannot lose the
-last label. In the grid phase, the extra loss is additive. -/
+/-- Passing from k labels to r survivors keeps at least one label.
+When all P positions are available, it retains at least the fraction
+(P − (m−1))/P of the previous quota. -/
 private theorem remaining_labels {p k b r : ℕ} (hm : 2 ≤ m) (hp : m ≤ p)
-    (hk : 0 < k) (hsize : k ≤ G m) (hpart : b + r = k)
-    (hcost : p*b ≤ (m-1)*k) (hold : P m * (G m - k) ≤ loss)
-    (step : LossStep m p loss loss') :
-    0 < r ∧ P m * (G m - r) ≤ loss' := by
+    (hk : 0 < k) (hpart : b + r = k) (hcost : p*b ≤ (m-1)*k)
+    (hold : loss.1 ≤ loss.2*k) (step : LossStep m p loss loss') :
+    0 < r ∧ loss'.1 ≤ loss'.2*r := by
   have small : b < k := Nat.lt_of_mul_lt_mul_left
     (hcost.trans_lt (Nat.mul_lt_mul_of_pos_right (by omega : m-1 < p) hk))
   refine ⟨by omega, ?_⟩
-  rcases step with h | ⟨rfl, rfl⟩
-  · rw [h]
-    exact Nat.mul_le_mul_left _ (Nat.sub_le _ _)
-  · rw [show G m - r = G m - k + b by omega, Nat.mul_add]
-    exact Nat.add_le_add hold (hcost.trans (Nat.mul_le_mul_left _ hsize))
+  rcases step with rfl | ⟨rfl, rfl⟩
+  · exact Nat.zero_le _
+  · have retain : keep m * k ≤ P m * r := by
+      have hsplit := congrArg (P m * ·) hpart
+      rw [Nat.mul_add] at hsplit
+      rw [keep, Nat.sub_mul]
+      omega
+    change keep m * loss.1 ≤ P m * loss.2 * r
+    calc
+      _ ≤ keep m * (loss.2 * k) := Nat.mul_le_mul_left _ hold
+      _ = loss.2 * (keep m * k) := mul_left_comm _ _ _
+      _ ≤ loss.2 * (P m * r) := Nat.mul_le_mul_left _ retain
+      _ = _ := by rw [mul_left_comm, mul_assoc]
 
 /-- The same-label pair rule gives one bad deletion c and a large set of
 first tuples. For every surviving label both the original entry and its
 translate by c have representations avoiding c. -/
 theorem candidate (hS : GoodSides T A m n (N m) S) (hm : 2 ≤ m)
     (rule : PairRule m S) (hI : m ≤ I.card) (hU : U ⊆ Fintype.piFinset S)
-    (hM : ∀ t ∈ U, (M t).Nonempty ∧ P m * (G m - (M t).card) ≤ loss)
+    (hM : ∀ t ∈ U, (M t).Nonempty ∧ loss.1 ≤ loss.2 * (M t).card)
     (valid : Valid (guardSet pool S) A m U M f)
     (pos : Positive I f) (step : LossStep m I.card loss loss')
     (small : 2 * Q m n I.card * discarded m n ≤ U.card^2) :
     ∃ (c : H) (V : Finset (Row H n)) (M' : Row H n → Finset (Grid m)),
       Bad T A m c ∧ V ⊆ U ∧ U.card^2 ≤ 2 * Q m n I.card * R m I.card * V.card ∧
-      (∀ t ∈ V, (M' t).Nonempty ∧ P m * (G m - (M' t).card) ≤ loss') ∧
+      (∀ t ∈ V, (M' t).Nonempty ∧ loss'.1 ≤ loss'.2 * (M' t).card) ∧
       ∀ t ∈ V, ∀ w ∈ M' t, f t w ∈ Sums (A \ {c}) m ∧
         f t w + c ∈ Sums (A \ {c}) (m+1) := by
   have nonempty : I.Nonempty := card_pos.mp (by omega)
@@ -122,10 +130,9 @@ theorem candidate (hS : GoodSides T A m n (N m) S) (hm : 2 ≤ m)
     change M (next t) = M t at eqM
     change i (next t) = i t at eqi
     rw [eqi, eqM, he] at rate
-    have size := (card_le_univ (M t)).trans_eq (card_grid m)
     obtain ⟨hne, hloss⟩ := hM t (hVU ht)
     rw [← card_pos]
-    exact remaining_labels hm hI (card_pos.mpr hne) size
+    exact remaining_labels hm hI (card_pos.mpr hne)
       (card_filter_add_card_filter_not (fun w => c ∈ F (next t) w)) rate hloss step
   · intro t ht w hw
     obtain ⟨hne, hfree, hnext, eqM, _⟩ := pairs t ht
