@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the unique partition criterion
+
+A new Lean module proves the [criterion for a unique additive partition and the component description](results/alladi-erdos-hoggatt-additive-partitions/FORMALIZATION.md).
+
 ## 26 December 2026 — Periodic tilings below the conjectured Erdős–Rogers star number
 
 Two three-dimensional point configurations with different weights give a six-dimensional counterexample. A separate lattice construction uses centrally symmetric tiles and improves the exponential rate in high dimensions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/REVIEW.md).
