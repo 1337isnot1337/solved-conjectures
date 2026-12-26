@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 26 December 2026
 
-[Erdős 5](https://www.erdosproblems.com/5) asks whether every nonnegative real number occurs as a limit of $`(p_{n+1}-p_n)/\log p_n`$. We can force a positive proportion of gaps near a member of a finite list of differences. We cannot select the member in advance. The question remains open.
+[Erdős 5](https://www.erdosproblems.com/5) asks whether every nonnegative real number occurs as a limit of $`(p_{n+1}-p_n)/\log p_n`$. Our unconditional results force a positive proportion of gaps near a member of a finite list of differences. The member cannot be prescribed by that argument. Assuming ordinary Elliott–Halberstam, we obtain positive frequency in each prescribed open interval. The unconditional question remains open.
 
 ## Chains and exact gap sizes
 
@@ -22,6 +22,10 @@ We also count exact integer gap sizes. For each fixed $`T>0`$ and $`0\lt\eta\lt1
 Fix $`T>0`$. For every sufficiently large $`X`$ and every real $`2W_0\le d\le T\log X/3`$, a consecutive prime gap in $`(X,2X]`$ lies within an absolute constant $`W_0`$ of one of $`d,2d,3d`$. More generally, fix $`0\lt\eta\lt1`$ and take $`W_0(\eta)\le W\le\log X`$ and $`2W\le d\le T\log X/3`$. At least $`(1-\eta)W/2`$ distinct even sizes across those three radius-$`W`$ intervals each occur $`\gg_{T,\eta} XW^{k-2}/(\log X)^k`$ times, with $`k`$ absolute. The multiplier can vary. Erdős 5 remains open.
 
 The proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/MULTIPLES.md> also gives common base sizes for integer dilations in separately prescribed dyadic intervals. The review at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/MULTIPLES-REVIEW.md> compares Hugejile Liang's earlier frequency estimates and the four-location results.
+
+## Prescribed gaps under ordinary Elliott–Halberstam
+
+Assume the ordinary Elliott–Halberstam conjecture for primes. Fix $`0<d_0<d_1`$ and $`C>0`$. In every sufficiently large block $`(X,2X]`$, at least $`cX/\log X`$ consecutive prime pairs have gap in $`(d_0\log X,d_1\log X)`$ and both flanking gaps greater than $`C\log X`$, for some $`c=c(d_0,d_1,C)>0`$. This gives all the limit points in Erdős 5 under that assumption. The unconditional question remains open. The proof and hypothesis comparison are at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-5-prime-chains/EH.md>.
 
 ## How the proofs fit together
 
