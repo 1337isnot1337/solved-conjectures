@@ -17,22 +17,27 @@ def path(a, info):
     eta = 128 * length
     scale = 4 * eta * eta
     large = 32 * length
-    extra = {}
+    p = next(i for i, z in enumerate(g) if z < 2)
+    extra = {
+        v + 1: length - v - p - 1
+        for v in range(depth + 1)
+        if v + p < length and not any(g[v : v + p + 1])
+    }
+    usable = {v for v in range(depth + 1) if g[v] or v + 1 in extra}
     exceptional = set()
     for k in contacts:
         v = radius[k]
         j = -k
         if k < 0 and v and not g[v] and g[j + v] == 2 and deficit(k, v + 1) == 1:
-            if not any(g[i] * g[v - 1 - i] for i in range(v)):
-                p = next(i for i, z in enumerate(g) if z < 2)
-                if any(g[v : v + p + 1]):
-                    return None
-                extra[v + 1] = length - v - p - 1
-                continue
-            exceptional.add(k)
+            require(
+                any(i in usable and v - 1 - i in usable for i in range(v)),
+                "missing sum",
+            )
+            if v + 1 not in extra:
+                exceptional.add(k)
     raw = {}
     for s in range(1, depth + 2):
-        weight = large if g[s - 1] else 1
+        weight = large if s - 1 in usable else 1
         q = scale // 8
         if s == 1:
             q = scale // 2 + 1
@@ -48,7 +53,7 @@ def path(a, info):
         add(2 * s, scale)
         add(2 * (length - s), q)
         if s in extra:
-            add(2 * extra[s], scale // 8)
+            add(2 * extra[s], 3 * scale // (2 * (2 - g[p])))
         if s == 1 and g[1] == 0:
             for j in range(1, length - 1):
                 add(2 * j, scale // eta)
@@ -59,8 +64,6 @@ def path(a, info):
 
 def replay(a, info, t=0):
     result = path(a, info)
-    if result is None:
-        return None
     scale, raw, exceptional = result
     m, contacts, _, _, radius, _, _, _ = info
     fine = [x for x in a for _ in range(2)]
@@ -146,6 +149,18 @@ def identities():
         def slopes(x, a=a, b=b):
             return [corr(x, b, k) - corr(a, x, k) for k in range(len(x) + 1)]
 
+        if a[0] == 1 and not a[-1]:
+            e = length - 1
+            odd = [-1] + [0] * (e - 1) + [-1]
+            for j in range(1, length):
+                require(
+                    corr(odd, b, j) + corr(list(a), odd, j) == -b[j] - a[e - j],
+                    "positive odd end term",
+                )
+                require(
+                    corr(b, odd, j) + corr(odd, a, j) == -b[e - j] - a[j],
+                    "negative odd end term",
+                )
         p = list(zip(a, b[::-1], strict=True))
         z = list(zip(b, a[::-1], strict=True))
         c = [corr(a, b, k) for k in range(length + 1)]
@@ -193,9 +208,8 @@ def test_all():
             if not info or not info[6]:
                 continue
             out = replay(a, info)
-            if out is not None:
-                total += 1
-                odd += bool(out)
+            total += 1
+            odd += bool(out)
     require((total, odd) == (178, 4), "small checks")
     print("below one through 20, including exceptional", total, odd)
 
@@ -206,6 +220,7 @@ def examples():
         ("11010000001110000010101111111100", 8, [-8], [16]),
         ("1000100000011011110000011110011111111000", 10, [-8], [16]),
         ("1100001110001000000000101111111111111100011000", 12, [-19, -18], [36]),
+        ("10010000101000111110100011110110", 8, [-6], [12]),
     ]
     for w, m, critical, peak in records:
         a = list(map(int, w))
@@ -217,13 +232,30 @@ def examples():
         print(len(a), "exceptional, new peak at half indices", out)
     a = list(map(int, "1000000011101001111000101011110110"))
     info = setup(a)
-    require(info[6] and path(a, info) is None, "remaining case")
     require(
-        max(info[4].values()) == 2
-        and info[4][-6] == 2
-        and slope(a, -6, exchange(a, 6)) < 0,
+        info[6] and replay(a, info, 2**40) == ([-6], [12]), "repaired radius-two sum"
+    )
+    require(
+        max(info[4].values()) == 2 and slope(a, -6, exchange(a, 6)) == -17,
         "last direction",
     )
+    m, _, _, g, radii, *_ = info
+    heights = correlate_heights(a, 1)
+
+    def count(k):
+        return heights[len(a) - 1 + k] if abs(k) < len(a) else 0
+
+    exceptions = {
+        k: r
+        for k, r in radii.items()
+        if k < 0
+        and r >= 1
+        and not g[r]
+        and g[-k + r] == 2
+        and count(k - r - 1) == m - 1
+        and count(k + r + 1) == m
+    }
+    require(exceptions == {-7: 1, -6: 2} and g[:3] == [2, 0, 0], "exceptional radii")
     red = [3 * v for v in a]
     for i in range(len(a) - 7):
         delta = a[i + 7] - a[i]
@@ -237,7 +269,7 @@ def examples():
     info = setup(a)
     require(info[3][:4] == [2, 0, 0, 0] and info[4][-6] == 2, "long variant")
     require(2 * (len(a) - 4) in path(a, info)[1][3], "additional column")
-    print("long variant", replay(a, info, 2**40))
+    require(replay(a, info, 2**40) == ([], [12]), "strict linear variant")
 
 
 if __name__ == "__main__":
