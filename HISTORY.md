@@ -1,5 +1,29 @@
 # History
 
+## 26 December 2026 — The sharp finite coloring number at the successor of aleph omega
+
+Erdős and Hajnal’s upper bound is attained at the successor of aleph omega. The construction uses the stationary families of Magidor and Shelah, with earlier transversal work of Shelah and finite graph constructions of Erdős and Hajnal. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md).
+
+## 26 December 2026 — How often do the longest head runs tie?
+
+The longest-run multiplicity test covers arbitrary deterministic observation thresholds. It extends the monotone case in Kiwi S0804. The proof keeps ties at the current endpoint and gives examples where changing the observation dates changes the leading constant. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/REVIEW.md).
+
+## 26 December 2026 — Rational approximation of reciprocals of monotone entire functions
+
+The reciprocal counterexample combines prescribed type, minimal order, positive derivative and arbitrarily slow convergence at every large degree. The paper credits earlier slowness examples and Popov’s estimate. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/REVIEW.md).
+
+## 26 December 2026 — Missing bipartite splits in complements of trees
+
+The inverse threshold for missing splits in tree complements has an exact additive constant for large parameters. The companion papers give the equality trees and count missing sizes in fixed parameter ranges. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-rousseau-schelp-tree-splits/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-rousseau-schelp-tree-splits/REVIEW.md).
+
+## 26 December 2026 — Counting maximal unions of intersecting families
+
+The maximal-union count has a sharp logarithmic asymptotic for two colours. A three-choice construction raises the lower bound for every fixed larger number of colours. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/REVIEW.md).
+
+## 26 December 2026 — A minimal Sidon basis of order four with few missing triple sums
+
+The Sidon construction combines minimality at order four, small counting exponent and a bound on triple-sum omissions in short intervals. The matching lower bound for this example leaves the cofinite problem open. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sidon-four-basis/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sidon-four-basis/SOURCES.md).
+
 ## 26 December 2026 — The loss of lemniscate components in each degree
 
 The component loss for a finite system of analytic ovals is determined up to constants by the distances of the prescribed equilibrium allocations to integers. An earlier two-circle method already gives an odd-degree obstruction by a short extension. The new estimate also covers degrees with very small discrepancies. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/REVIEW.md).

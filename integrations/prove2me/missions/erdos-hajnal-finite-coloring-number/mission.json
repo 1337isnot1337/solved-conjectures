@@ -1,0 +1,44 @@
+{
+  "name": "The sharp finite coloring number at the successor of aleph omega",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "logic",
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosHajnalFiniteColoringNumber.sharp_finite_coloring_number",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosHajnalFiniteColoringNumber",
+      "title": "Earlier neighbors in well-orders",
+      "file": "Definitions/Def_Prove2MeErdosHajnalFiniteColoringNumber.lean",
+      "natural_language_statement": "Let κ be aleph indexed by ω+1. An order witnessing a cardinal bound q for a simple graph is a well-order of its vertices in which each vertex has strictly fewer than q earlier neighbors. The coloring number is the least cardinal admitting such an order.\n\nP. Erdős and A. Hajnal, Problem 49, pp. 37–38, also Problem 10.3 in their 1966 paper, <https://users.renyi.hu/~p_erdos/1971-28.pdf#page=22>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/REVIEW.md>\n\nOriginal formulation in Problem 10.3, <https://users.renyi.hu/~p_erdos/1966-07.pdf#page=26>.",
+      "source": "OpenAI Codex and Cinna Davis, The sharp finite coloring number at the successor of aleph omega, https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/PROOF.md (problem source, P. Erdős and A. Hajnal, Problem 49, pp. 37–38, also Problem 10.3 in their 1966 paper, https://users.renyi.hu/~p_erdos/1971-28.pdf#page=22)",
+      "tags": [
+        "set-theory",
+        "graph-theory",
+        "coloring-number"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6a498682731fc8422ec1baf45ea7e176048fbf0b5c8e290627bba5dce2c403a2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHajnalFiniteColoringNumber.sharp_finite_coloring_number",
+      "title": "The sharp finite coloring number at the successor of aleph omega",
+      "file": "missions/erdos-hajnal-finite-coloring-number/goal.lean",
+      "natural_language_statement": "For every finite k≥2 there is a simple graph on κ vertices with coloring number exactly 2k−2. Every induced subgraph on fewer than κ vertices admits an order witnessing k. Some finite induced subgraph has coloring number exactly k.\n\nP. Erdős and A. Hajnal, Problem 49, pp. 37–38, also Problem 10.3 in their 1966 paper, <https://users.renyi.hu/~p_erdos/1971-28.pdf#page=22>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/REVIEW.md>\n\nOriginal formulation in Problem 10.3, <https://users.renyi.hu/~p_erdos/1966-07.pdf#page=26>.",
+      "source": "OpenAI Codex and Cinna Davis, The sharp finite coloring number at the successor of aleph omega, https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/PROOF.md (problem source, P. Erdős and A. Hajnal, Problem 49, pp. 37–38, also Problem 10.3 in their 1966 paper, https://users.renyi.hu/~p_erdos/1971-28.pdf#page=22)",
+      "tags": [
+        "set-theory",
+        "graph-theory",
+        "coloring-number"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "434746e529386669d8fd452e3df5b005306a97a3ccaf17076170d8cf0e70c056"
+    }
+  ]
+}
