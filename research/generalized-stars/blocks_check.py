@@ -1,5 +1,6 @@
 """Explicit polynomial blocks, link supports and tagged-code comparisons."""
 
+from collections import Counter
 from itertools import combinations, product
 from math import comb, factorial
 
@@ -49,7 +50,29 @@ def verify(q, k, d, i):
     print((n, d, i), len(edges), len(links), tagged_ceiling(n, d))
 
 
+def check_deleted_plane():
+    """Reconstruct the host, then find its four-cliques independently."""
+    lines = [[(x, (a*x + b) % 7) for x in range(7)]
+             for a, b in product(range(7), repeat=2)]
+    lines += [[(x, y) for y in range(7)] for x in range(7)]
+    lines = [sorted(set(line) - {(0, 0)}) for line in lines]
+    assert Counter(map(len, lines)) == {7: 48, 6: 8}
+    host = {e for line in lines for e in combinations(line, 3)}
+    edges = {e for line in lines for e in combinations(line, 4)}
+    assert (len(host), len(edges)) == (1840, 1800)
+    degrees = Counter(p for e in host for p in combinations(e, 2))
+    assert Counter(degrees.values()) == {4: 120, 5: 1008}
+    vertices = sorted(set().union(*lines))
+    assert len(vertices) == 48
+    cliques = {f for f in combinations(vertices, 4)
+               if all(e in host for e in combinations(f, 3))}
+    assert cliques == edges
+    assert Counter(v for f in edges for v in f) == dict.fromkeys(vertices, 150)
+    print("Deleted plane: 1840 triples, 1800 four-cliques.")
+
+
 if __name__ == "__main__":
+    check_deleted_plane()
     verify(7, 7, (2, 2, 2), 2)
     verify(7, 7, (1, 2, 3, 1), 3)
     verify(7, 5, (2, 2, 1), 2)

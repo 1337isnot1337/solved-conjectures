@@ -11,7 +11,10 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
          StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
          StarBlocks StarMaxima StarLocal StarWalk StarSteiner StarStability
-         StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple)
+         StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple
+         StarConvex StarPointwise StarNeighborhood StarRounding StarResidual
+         StarPuncture StarDeletion StarStrict StarRigid StarRigidLink StarVariable
+         StarOneSmall StarSingle StarComplete StarLeftover StarRigidity StarFortyEight)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -24,6 +27,8 @@ lean -j1 -M2200 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
 import StarMaxima
+import StarRigidity
+import StarFortyEight
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -313,6 +318,57 @@ example :
   triple_endpoint
 end
 
+section
+variable {A : Type*} [DecidableEq A] [Fintype A] {r i t : ℕ} {E H : Finset (Finset A)}
+
+example (cap : ShortLinks E (i+1) t)
+    (u : Uniform E r) (gap : i+3 ≤ r) :
+    E.card * r.choose i ≤ (Fintype.card A).choose i * rounded (Fintype.card A-i) (t+1) (r-i) :=
+  ShortLinks.rounded_bound cap u gap
+
+example {B : Finset (Finset A)} (design : IsSteiner B (i+1) (i+1+t)) (z : A)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) :
+    let E := puncture B z r
+    Uniform E r ∧ ShortLinks E (i+1) t ∧ (∀ e ∈ E, z ∉ e) ∧
+    E.card * r.choose i = (Fintype.card A - 1).choose i *
+      rounded (Fintype.card A - 1 - i) (t+1) (r-i) :=
+  IsSteiner.deleted design z gap fit
+
+example {B : Finset (Finset A)} (design : IsSteiner B (i+1) (i+1+t)) (z : A)
+    (gap : i+3 ≤ r) (fit : r ≤ i+1+t) :
+    let H := puncture B z (i+2)
+    Uniform H (i+2) ∧ (∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t) ∧
+    (∀ e ∈ H, z ∉ e) ∧ cliques H (i+1) r = puncture B z r :=
+  IsSteiner.deleted_cliques design z gap fit
+
+example (z : A) (gap : i+3 ≤ r) (fit : r ≤ i+t)
+    (rem : (Fintype.card A - 1 - i) % (t+1) = t) :
+    (Uniform E r ∧ ShortLinks E (i+1) t ∧ (∀ e ∈ E, z ∉ e) ∧
+      E.card * r.choose i = (Fintype.card A - 1).choose i *
+        rounded (Fintype.card A - 1 - i) (t+1) (r-i)) ↔
+    ∃ D, IsSteiner D (i+1) (i+1+t) ∧ E = puncture D z r :=
+  punctured_iff z gap fit rem
+
+example (z : A) (gap : i+3 ≤ r) (fit : r ≤ i+t)
+    (rem : (Fintype.card A - 1 - i) % (t+1) = t) :
+    (Uniform H (i+2) ∧ (∀ P : Finset A, P.card = i+1 → linkDegree H P ≤ t) ∧
+      (∀ e ∈ H, z ∉ e) ∧ (cliques H (i+1) r).card * r.choose i =
+        (Fintype.card A - 1).choose i * rounded (Fintype.card A - 1 - i) (t+1) (r-i)) ↔
+    ∃ D, IsSteiner D (i+1) (i+1+t) ∧ H = puncture D z (i+2) :=
+  punctured_cliques_iff z gap fit rem
+
+example :
+    IsGreatest {m : ℕ | ∃ E : Finset (Finset (Fin 49)), Uniform E 4 ∧ ShortLinks E 2 5 ∧
+      (∀ e ∈ E, 0 ∉ e) ∧ E.card = m} 1800 :=
+  forty_eight_links
+
+example :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin 49)), Uniform H 3 ∧
+      (∀ P : Finset (Fin 49), P.card = 2 → linkDegree H P ≤ 5) ∧
+      (∀ e ∈ H, 0 ∉ e) ∧ (cliques H 2 4).card = m} 1800 :=
+  forty_eight_cliques
+end
+
 open Lean
 run_cmd do
   for name in [
@@ -364,6 +420,18 @@ run_cmd do
       ``Stars.ShortLinks.packing, ``Stars.clique_packing_iff, ``Stars.cycle4_no_shadow,
       ``Stars.cycle4_endpoint,
       ``Stars.clique_blocks_disjoint, ``Stars.clique_edge_stability, ``Stars.triple_endpoint,
+      ``Stars.rounded_eval, ``Stars.rounded_step, ``Stars.pointwise,
+      ``Stars.neighbourhood_sum, ``Stars.neighbourhood_full, ``Stars.small_neighbourhood,
+      ``Stars.ShortLinks.mono, ``Stars.ShortLinks.rank_one, ``Stars.linkFamily_card,
+      ``Stars.ShortLinks.in_link, ``Stars.sum_linkDegree_on, ``Stars.ShortLinks.rounded_degree,
+      ``Stars.ShortLinks.rounded_on, ``Stars.ShortLinks.rounded_bound, ``Stars.IsSteiner.puncture_degree,
+      ``Stars.ShortLinks.rounded_avoid, ``Stars.cliques_avoid, ``Stars.IsSteiner.deleted,
+      ``Stars.IsSteiner.deleted_cliques, ``Stars.rounded_strict, ``Stars.rounded_strict_dvd,
+      ``Stars.ShortLinks.rigid, ``Stars.linkFamily_block, ``Stars.ShortLinks.rounded_local_eq,
+      ``Stars.ShortLinks.rigid_link_cases, ``Stars.ShortLinks.rigid_link, ``Stars.variable_blocks,
+      ``Stars.one_small_card, ``Stars.one_small, ``Stars.single_short,
+      ``Stars.complete_design, ``Stars.leftover_edges, ``Stars.punctured_iff,
+      ``Stars.punctured_cliques_iff, ``Stars.forty_eight_links, ``Stars.forty_eight_cliques,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do
