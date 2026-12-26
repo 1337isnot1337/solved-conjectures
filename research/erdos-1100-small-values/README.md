@@ -109,3 +109,5 @@ The [endpoint recurrence](REPETITION.md) bounds this family uniformly in the rec
 ## Limits of primary-fiber constructions
 
 The [endpoint incompatibility argument](endpoint-obstruction/ENDPOINT-INCOMPATIBILITY.md) gives blocks with $`10^r`$ eligible groups but at most $`9^r`$ simultaneously realizable endpoints. The [block score](endpoint-obstruction/BLOCK-REPETITION.md), [modular candidate construction](endpoint-obstruction/DISJOINT-TARGETS.md), [binary-block estimates](endpoint-obstruction/BINARY-BLOCKS.md), and [coordinate maximization](endpoint-obstruction/COORDINATE-OPTIMIZATION.md) give the construction and its scope. The [finite replay](endpoint-obstruction/check_incompatibility.py) uses only the Python standard library.
+
+The [exponential-rate theorem](LIMIT.md) uses endpoint groups that arise under one additive order. The gap above concerns all primary groups that merely admit disjoint representations. It quantifies the loss from replacing the first count by the second in a prescribed block.
