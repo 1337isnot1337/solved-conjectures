@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — Which three degree demands can one triangle meet?
+
+Caccetta, Erdős and Vijayan asked which degree requirements a single triangle must meet just above the Mantel threshold. The sharp individual bounds hold together. At every higher edge count the proof gives exact integer bounds and extremal examples for the separate coordinates. The higher-density guarantee also follows from Faudree’s greedy argument as developed by Bollobás and Nikiforov. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md).
+
 ## 26 December 2026 — The girth-six question of Erdős, Faudree, Gyárfás and Schelp
 
 The 1988 question asks whether girth six and an edge count of 2n − 7 can occur at infinitely many orders. With the induced-subgraph convention used in the original examples, the answer is yes for every order from 26 onward. Allowing proper spanning subgraphs changes the answer. At orders from 10 onward only the Heawood graph attains that edge count, and the sharp maximum at every other order is 2n − 8. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/REVIEW.md).

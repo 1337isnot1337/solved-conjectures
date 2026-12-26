@@ -809,6 +809,34 @@
       ]
     },
     {
+      "id": "cev-feasible-triples",
+      "title": "Which three degree demands can one triangle meet?",
+      "status": "written_unformalized",
+      "source": "https://combinatorialpress.com/article/jcmcc/Volume%2005/vol-005-paper%2016.pdf#page=6",
+      "scope": "For fixed real numbers a ≥ b ≥ c ≥ 0, the following two conditions are equivalent. First, for every natural number n and every graph on n vertices with exactly ⌊n²/4⌋ + 1 edges, one triangle has d₁ > an, d₂ > bn and d₃ > cn simultaneously. Second, a ≤ 1/2, b ≤ √2 − 1 and c ≤ 1/3.",
+      "difficulty": "advanced",
+      "mission": "cev-feasible-triples",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/0beadc27fba371322eb8d71efe4ce457e5088d47/research/erdos-triangle-degree-triples/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/0beadc27fba371322eb8d71efe4ce457e5088d47/research/erdos-triangle-degree-triples/REVIEW.md",
+      "catalogue": [
+        "erdos-triangle-degree-triples"
+      ]
+    },
+    {
+      "id": "cev-triangle-degrees",
+      "title": "Exact degree guarantees for a triangle at every edge count above the Mantel threshold",
+      "status": "written_unformalized",
+      "source": "https://combinatorialpress.com/article/jcmcc/Volume%2005/vol-005-paper%2016.pdf#page=6",
+      "scope": "Let n,m be natural numbers with n² < 4m and m ≤ n(n − 1)/2. Write μ = 2m/n² and B = 2√μ − 1. For μ ≤ 5/8 take C = (2 − √(4 − 6μ))/3. For μ > 5/8 take C = √(2μ − 1). Define D₁ = ⌈nμ⌉, D₂ = ⌈nB⌉ and D₃ = ⌈nC⌉. Every graph with n vertices and m edges has a triangle with d₁ ≥ D₁, d₂ ≥ D₂ and d₃ ≥ D₃ simultaneously. For each i in {1,2,3} there exists a graph of that order and size in which every triangle has dᵢ ≤ Dᵢ. The three extremal graphs may be different.",
+      "difficulty": "advanced",
+      "mission": "cev-triangle-degrees",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/0beadc27fba371322eb8d71efe4ce457e5088d47/research/erdos-triangle-degree-triples/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/0beadc27fba371322eb8d71efe4ce457e5088d47/research/erdos-triangle-degree-triples/REVIEW.md",
+      "catalogue": [
+        "erdos-triangle-degree-triples"
+      ]
+    },
+    {
       "id": "chae-lee-threefold-sumsets",
       "title": "Dense iterated sumsets in cyclic groups",
       "status": "written_lean_incomplete",

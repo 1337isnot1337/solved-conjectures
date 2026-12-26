@@ -360,6 +360,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | For every $`n\ge26`$ there is a graph of girth six with $`2n-7`$ edges whose every proper nonempty induced subgraph has a vertex of degree at most two. If edge deletion alone also counts, only the Heawood graph attains this bound among orders at least 10. | Not formalized | [Proof and constructions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/REVIEW.md) |
 
+## Three simultaneous degree bounds on one triangle
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | Every graph with more than $`n^2/4`$ edges has a triangle whose sorted degrees strictly exceed $`n/2`$, $`(\sqrt2-1)n`$ and $`n/3`$ together. Each coordinate has a sharp integer bound at every admissible edge count. | Not formalized | [Proof and extremal examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/PROOF.md) · [Earlier bounds and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |
