@@ -93,6 +93,15 @@ MISSIONS = [
 ]
 
 
+def proof_module(theorem, modules):
+    """Prefer a qualified filename when different missions share a theorem suffix."""
+    qualified = theorem.replace(".", "_")
+    module = qualified if (PROOFS / f"{qualified}.lean").is_file() else theorem.rsplit(".", 1)[-1]
+    if module in modules:
+        raise ValueError(f"Proof module {module} already used. Give {theorem} its own {qualified}.lean")
+    return module
+
+
 def main():
     with tempfile.TemporaryDirectory(prefix="mission-proofs-") as tmp:
         build = Path(tmp)
@@ -102,7 +111,7 @@ def main():
         for mission in MISSIONS:
             goal = (ROOT / "missions" / f"{mission}.lean").read_text(encoding="utf-8")
             theorem = re.search(r"^theorem (\S+) ", goal, re.MULTILINE)[1]
-            module = theorem.split(".")[-1]
+            module = proof_module(theorem, modules)
             source = (PROOFS / f"{module}.lean").read_text(encoding="utf-8")
             print(f"Checking {theorem}", flush=True)
             for name in re.findall(r"^import Definitions\.(\w+)$", goal, re.MULTILINE):
