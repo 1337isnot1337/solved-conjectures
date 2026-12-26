@@ -1,5 +1,7 @@
 # A growth dichotomy for arbitrary sparse dyadic prime blocks
 
+> **Archive update, 26 December 2026.** The [external result](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md) settles the near-linear case. The numerical random estimate below retains its original hypotheses.
+
 [Problem](README.md) · [Permutation theorem](PERMUTATIONS.md) · [Upper bound at fixed growth](CROSSING.md) · [Sources and checks](permutation-review.md)
 
 For each $j\ge1$, choose a prescribed number $`m_j\ge0`$ of distinct primes uniformly in $`[2^j,2^{j+1})`$, independently between blocks. The counts may vanish on arbitrarily long intervals, are feasible, and have infinite sum. Write $`u_1\lt u_2\lt\cdots`$ for the resulting primes. Assume $`\sum_j m_j2^{-j}\lt\infty`$, which is equivalent to convergence of the reciprocal sum in every outcome.
@@ -23,7 +25,7 @@ Thus $`\log u_i/\log i=R_i+O(1/\log i)`$ and $`\liminf R_i\ge1`$. Both sequences
  \ \ge\ \frac{C}{C-\min(1,C-1)/192}.
 ```
 
-Consequently the criterion for goodness in this model is complete under the single additional hypothesis $`\limsup R_i>1`$. **The case $`R_i\to1`$ is left open here**, as is the original deterministic polynomial question. The negative assertion needs only the marginal uniform block laws. No regular variation of the block counts or growth exponent is assumed.
+The random lower bound uses $`\limsup R_i>1`$ and only the marginal uniform block laws. It requires no regular variation of the counts or growth exponent. The [external growth theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md) now supplies the qualitative negative direction in full. If $`\liminf R_i<\infty`$, every realization has a bounded exponent along some infinite subsequence, including the case $`R_i\to1`$, and therefore fails goodness.
 
 ## The positive direction
 
