@@ -32,10 +32,10 @@ private theorem capacity_sum (o : Orients U D) (L W : Finset V) :
       tr u (sdiff_subset hu) v (sdiff_subset hv) w (sdiff_subset hw))
 
 /-- A set covered by three paths with no induced three-vertex path
-has size at most three times the clique bound. -/
+is covered by three cliques. Keep the actual end sizes when smaller. -/
 private theorem three_paths {B : Finset V} (sym : ∀ u v, U u v ↔ U v u)
     (bound : ∀ H, Clique U H → H.card ≤ k) (left : HasPath U L) (right : HasPath U W)
-    (rest : HasPath U P) (eq : B = L ∪ W ∪ P) (big : 3*k < B.card) :
+    (rest : HasPath U P) (eq : B = L ∪ W ∪ P) (big : min k L.card + min k W.card + k < B.card) :
     ContainsP3 U B := by
   subst B
   by_contra bad
@@ -120,7 +120,7 @@ private theorem route (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u
     (last : q ∈ P → r q + 1 = P.card) (adj : ∀ y, U x y ↔ y = p ∨ y = q)
     (left : HasPath U L) (right : HasPath U W)
     (out : x ∉ L ∪ W) (cover : univ \ P = insert x (L ∪ W))
-    (lo : 3*k + 2 ≤ t) (hi : t < cap U univ)
+    (lo : min k L.card + min k W.card + k + 2 ≤ t) (hi : t < cap U univ)
     (target : cap U L + cap U W + 2 ≤ t) : ∃ D, Orients U D ∧ score D = t := by
   obtain ⟨D, o⟩ := simple_orientation U sym loopless
   have hx : x ∉ P := by
@@ -162,7 +162,7 @@ private theorem route (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u
     simp only [B, mem_erase, mem_sdiff, mem_univ, true_and, mem_insert] at part ⊢
     rw [mem_union]
     grind
-  have big : 3*k < B.card := by
+  have big : min k L.card + min k W.card + k < B.card := by
     obtain ⟨S, _, incl, _, _, sz⟩ := cap_attained U D o (univ \ A)
     have := card_le_card incl
     have bs : B.card + 1 = (univ \ A).card :=
@@ -175,12 +175,12 @@ private theorem route (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u
 
 /-- If the second part of the spanning path is a clique, run the
 prefix construction in the other part alone, starting at p. -/
-private theorem one_complete (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+theorem one_complete (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (ord : PathOrder U univ r) (px : r p + 1 = r x) (xq : r x + 1 = r q)
     (adj : ∀ y, U x y ↔ y = p ∨ y = q)
     (bound : ∀ H, Clique U H → H.card ≤ k)
     (cl : Clique U (front (reverseRank r) (reverseRank r q + 1)))
-    (lo : 3*k + 2 ≤ t) (hi : t < cap U univ) : ∃ D, Orients U D ∧ score D = t := by
+    (lo : 2*k + 2 ≤ t) (hi : t < cap U univ) : ∃ D, Orients U D ∧ score D = t := by
   have lt (u : V) : r u < Fintype.card V := by simpa using ord.lt u (mem_univ _)
   obtain ⟨s, path, first⟩ := straight_path sym ord p
   have empty : HasPath U (∅ : Finset V) := by
@@ -188,7 +188,7 @@ private theorem one_complete (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u,
   have right := front_order (reverse_order sym ord) (reverseRank r q + 1)
     (by have := lt q; unfold reverseRank; omega)
   refine route sym loopless bound path (mem_front.mpr (by omega : r p < r p + 1))
-    first (q := q) (fun h => ?_) adj empty ⟨_,right⟩ ?_ ?_ lo hi ?_
+    first (q := q) (fun h => ?_) adj empty ⟨_,right⟩ ?_ ?_ (by rw [card_empty]; omega) hi ?_
   · have := mem_front.mp h
     omega
   · have := lt q
@@ -206,6 +206,63 @@ private theorem one_complete (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u,
     have := bound _ cl
     omega
 
+private theorem via_edge {a b : V} (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (ord : PathOrder U univ r) (px : r p + 1 = r x) (xq : r x + 1 = r q)
+    (adj : ∀ y, U x y ↔ y = p ∨ y = q)
+    (bound : ∀ H, Clique U H → H.card ≤ k)
+    (ap : r a ≤ r p) (qb : r q ≤ r b) (edge : U a b)
+    (lo : min k (front r (r a)).card +
+      min k (front (reverseRank r) (reverseRank r b)).card + k + 2 ≤ t)
+    (target : cap U (front r (r a)) + cap U (front (reverseRank r) (reverseRank r b)) + 2 ≤ t)
+    (hi : t < cap U univ) : ∃ D, Orients U D ∧ score D = t := by
+  have lt (u : V) : r u < Fintype.card V := by simpa using ord.lt u (mem_univ _)
+  have rev := reverse_order sym ord
+  have hq := lt q
+  obtain ⟨s, path, first, last⟩ := degree_detour sym ord px xq ap qb edge
+  have beforeB := lt b
+  have hp : p ∈ univ \ insert x (front r (r a) ∪ front (reverseRank r) (reverseRank r b)) := by
+    have ne : p ≠ x := fun e => (by omega : r p ≠ r x) (congrArg r e)
+    simp only [mem_sdiff, mem_univ, true_and, mem_insert, mem_union, mem_front, reverseRank, ne, false_or]
+    omega
+  refine route sym loopless bound path hp first (fun _ => last) adj
+    ⟨_, front_order ord _ (lt a).le⟩
+    ⟨_, front_order rev _ (by unfold reverseRank; omega)⟩ ?_
+    (Finset.sdiff_sdiff_eq_self (subset_univ _)) lo hi target
+  simp only [mem_union, mem_front, reverseRank]
+  omega
+
+omit [Fintype V] [DecidableEq V] in
+theorem triangle_clique (tri : ∀ x y z, U x y → U y z → ¬ U z x) :
+    ∀ H, Clique U H → H.card ≤ 2 := by
+  intro H cl
+  by_contra! big
+  obtain ⟨a, ha, b, hb, c, hc, ab, ac, bc⟩ := two_lt_card.mp big
+  exact tri a b c (cl a ha b hb ab) (cl b hb c hc bc) (cl c hc a ha ac.symm)
+
+omit [Fintype V] [DecidableEq V] in
+theorem capacity_le_card (U : Arcs V) (H : Finset V) : cap U H ≤ H.card := by
+  classical
+  unfold cap
+  exact Finset.sup_le fun _ h => card_le_card (mem_powerset.mp (mem_filter.mp h).1)
+
+/-- A cross edge leaving at most t−4 vertices in the two outer segments
+allows a detour, since the remaining path can contribute at most two
+more vertices if it is a clique. -/
+theorem short_detour {a b : V} (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (ord : PathOrder U univ r) (tri : ∀ x y z, U x y → U y z → ¬ U z x)
+    (px : r p + 1 = r x) (xq : r x + 1 = r q)
+    (adj : ∀ y, U x y ↔ y = p ∨ y = q)
+    (ap : r a ≤ r p) (qb : r q ≤ r b) (edge : U a b)
+    (close : r a + reverseRank r b + 4 ≤ t) (hi : t < cap U univ) :
+    ∃ D, Orients U D ∧ score D = t := by
+  have left := card_front ord (r a) (by simpa using (ord.lt a (mem_univ _)).le)
+  have right := card_front (reverse_order sym ord) (reverseRank r b)
+    (by unfold reverseRank; omega)
+  have := capacity_le_card U (front r (r a))
+  have := capacity_le_card U (front (reverseRank r) (reverseRank r b))
+  exact via_edge sym loopless ord px xq adj (triangle_clique tri) ap qb edge
+    (by omega) (by omega) hi
+
 /-- If all cross edges are far enough from the two outside ends, split
 the target between those ends. A closer edge provides the detour from p
 to q which lowers the residual capacity sufficiently. -/
@@ -220,7 +277,7 @@ theorem degree_internal (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U
   have rev := reverse_order sym ord
   have hq := lt q
   by_cases cw : Clique U W
-  · exact one_complete sym loopless ord px xq adj bound cw lo hi
+  · exact one_complete sym loopless ord px xq adj bound cw (by omega) hi
   by_cases cl : Clique U L
   · have back : reverseRank (reverseRank r) = r := by
       funext y
@@ -229,7 +286,7 @@ theorem degree_internal (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U
       omega
     exact one_complete sym loopless rev (p := q) (x := x) (q := p)
       (by unfold reverseRank; omega) (by unfold reverseRank; omega)
-      (fun y => (adj y).trans or_comm) bound (by rw [back]; exact cl) lo hi
+      (fun y => (adj y).trans or_comm) bound (by rw [back]; exact cl) (by omega) hi
   have span : (r p + 1) + (reverseRank r q + 1) ≤ Fintype.card V := by
     unfold reverseRank
     omega
@@ -254,18 +311,7 @@ theorem degree_internal (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U
     have h := mem_front.mp hb
     unfold reverseRank at h
     omega
-  obtain ⟨s, path, first, last⟩ := degree_detour sym ord px xq ap qb edge
-  have beforeB := lt b
-  have hp : p ∈ univ \ insert x (front r (r a) ∪ front (reverseRank r) (reverseRank r b)) := by
-    have ne : p ≠ x := fun e => (by omega : r p ≠ r x) (congrArg r e)
-    simp only [mem_sdiff, mem_univ, true_and, mem_insert, mem_union, mem_front, reverseRank, ne, false_or]
-    omega
-  refine route sym loopless bound path hp first (fun _ => last) adj
-    ⟨_, front_order ord _ (lt a).le⟩
-    ⟨_, front_order rev _ (by unfold reverseRank; omega)⟩ ?_
-    (Finset.sdiff_sdiff_eq_self (subset_univ _)) lo hi (by omega)
-  simp only [mem_union, mem_front, reverseRank]
-  omega
+  exact via_edge sym loopless ord px xq adj bound ap qb edge (by omega) (by omega) hi
 
 end GPInterval.Rank.Pair
 
@@ -289,17 +335,12 @@ theorem traceable_degree_two_band (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
   have two := dx.symm.trans_le (card_le_univ _)
   exact (Track.traceable_no_consecutive U sym loopless path two).2.2.1
 
-/-- Triangle-free specialization. The separate finite verification of
-small scores is unnecessary for this upper interval. -/
+/-- Triangle-free specialization of the upper interval. -/
 theorem triangle_degree_two_band (U : Arcs V) (sym : ∀ u v, U u v ↔ U v u)
     (loopless : ∀ u, ¬ U u u) (path : HasPath U univ)
     (tri : ∀ x y z, U x y → U y z → ¬ U z x)
     (degree : ∃ x, (univ.filter (U x)).card = 2) (t : ℕ)
     (lo : 8 ≤ t) (hi : t ≤ cap U univ) : ∃ D, Orients U D ∧ score D = t := by
-  refine traceable_degree_two_band U sym loopless path (k := 2) ?_ degree t lo hi
-  intro H cl
-  by_contra! big
-  obtain ⟨a, ha, b, hb, c, hc, ab, ac, bc⟩ := two_lt_card.mp big
-  exact tri a b c (cl a ha b hb ab) (cl b hb c hc bc) (cl c hc a ha ac.symm)
+  exact traceable_degree_two_band U sym loopless path (Pair.triangle_clique tri) degree t lo hi
 
 end GPInterval.Rank

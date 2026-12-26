@@ -15,7 +15,8 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPPairDefs GPPairChoice GPPairClique GPPairEnds GPPairForce GPPairOrder GPPairUpper GPPairLower GPPairCount GPPairTransfer
          GPPairSideBridge GPPairSide GPConsecutivePair
          GPEndpointDefs GPEndpointBase GPEndpointClique GPEndpointLower GPEndpointSingle GPEndpointUpper GPEndpointCut GPHamiltonianCut
-         GPDegreeRotation GPDegreeDetour GPDegreeGate GPDegreeSplit GPDegreePath)
+         GPDegreeRotation GPDegreeDetour GPDegreeGate GPDegreeSplit GPDegreePath
+         GPEndLoss GPEndParity GPFirstFive GPDegreeFive GPTriangleDegree)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -33,6 +34,7 @@ import GPConsecutivePair
 import GPEndpointCut
 import GPHamiltonianCut
 import GPDegreePath
+import GPTriangleDegree
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -324,6 +326,33 @@ example (path : HasPath U univ) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
     (t : ℕ) (lo : 8 ≤ t) (hi : t ≤ cap U univ) :
     ∃ D, Orients U D ∧ score D = t :=
   triangle_degree_two_band U sym loopless path tri degree t lo hi
+
+omit adj in
+example (s : V → ℕ) (ord : PathOrder U univ s) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (i j : ℕ) (left : 3 ≤ i) (right : 3 ≤ j) (span : i+j ≤ Fintype.card V)
+    (trans : ∃ D, Orients U D ∧ TransitiveOn D (front s i ∪ front (reverseRank s) j)) :
+    ∃ D, Orients U D ∧ score D = i+j :=
+  Pair.end_loss_pair sym loopless ord tri left right span trans
+
+omit adj in
+example (s : V → ℕ) (ord : PathOrder U univ s) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (p x q a b : V) (px : s p + 1 = s x) (xq : s x + 1 = s q)
+    (neighbours : ∀ y, U x y ↔ y = p ∨ y = q)
+    (ap : s a ≤ s p) (qb : s q ≤ s b) (edge : U a b)
+    (t : ℕ) (close : s a + reverseRank s b + 4 ≤ t) (hi : t < cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.short_detour sym loopless ord tri px xq neighbours ap qb edge close hi
+
+omit adj in
+example (path : HasPath U univ) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (degree : ∃ x, (univ.filter (U x)).card = 2) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_triangle_degree_two_spectrum U sym loopless path tri degree t
+
+omit adj in
+example (path : HasPath U univ) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (degree : ∃ x, (univ.filter (U x)).card = 2) : Interval U :=
+  traceable_triangle_degree_two_interval U sym loopless path tri degree
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -335,11 +364,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 58
-test "$(grep -c '^example ' Audit.lean)" -eq 42
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 254
+test "${#modules[@]}" -eq 63
+test "$(grep -c '^example ' Audit.lean)" -eq 46
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 271
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 254
-echo 'Checked 42 conclusions and 254 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 271
+echo 'Checked 46 conclusions and 271 axiom reports.'
 leanchecker -v "${modules[@]}"

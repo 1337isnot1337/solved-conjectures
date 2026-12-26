@@ -12,7 +12,7 @@ The [comparability theorem](COMPARABILITY.md) gives every score from two through
 
 For [triangle-free graphs with a Hamilton path](TRIANGLE-FREE.md), let $`k`$ be the minimum number of deletions to make the graph bipartite. [Lean](GPTriangleBand.lean) gives every score from $`2k+6`$ to the maximum $`c(G)`$. A computer-assisted proof gives the scores through $`\min(8,c(G))`$ and the entire interval if $`k\le 2`$, the order is at most fourteen, or $`c(G)\le10`$.
 
-If a graph has a Hamilton path and [one vertex of degree two](DEGREE-TWO.md), and its clique number is at most $`h`$, Lean gives every score from $`3h+2`$ through the maximum. In particular **every triangle-free graph with a Hamilton path and a degree-two vertex has the full interval**. This corollary uses the small-score calculation above for scores below eight.
+If a graph has a Hamilton path and [one vertex of degree two](DEGREE-TWO.md), and its clique number is at most $`h`$, Lean gives every score from $`3h+2`$ through the maximum. In particular **every triangle-free graph with a Hamilton path and a degree-two vertex has the full interval**. The [Lean proof](GPTriangleDegree.lean) covers every score directly, including five through seven.
 
 The [full interval for maximum degree at most three](SUBCUBIC.md) holds for every triangle-free graph with a Hamilton path. More generally, a triangle-free terminal segment of maximum degree at most three gives all scores through its own maximum in any graph with a Hamilton path. The finite proof examines suffixes through order twenty.
 

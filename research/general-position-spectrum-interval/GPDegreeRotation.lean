@@ -23,7 +23,7 @@ theorem straight_path (sym : ∀ u v, U u v ↔ U v u) (ord : PathOrder U univ r
 
 /-- Reverse the segment strictly before q. The only new step is from the
 original starting vertex x to q, using the supplied edge. -/
-private theorem turn_prefix (sym : ∀ u v, U u v ↔ U v u) (ord : PathOrder U univ r)
+theorem turn_prefix (sym : ∀ u v, U u v ↔ U v u) (ord : PathOrder U univ r)
     {x q : V} (first : r x = 0) (edge : U x q) :
     PathOrder U univ (fun u => if r u < r q then r q - 1 - r u else r u) := by
   have lt (u : V) : r u < Fintype.card V := by simpa using ord.lt u (mem_univ _)
