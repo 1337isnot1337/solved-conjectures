@@ -12,7 +12,7 @@ The proof uses the separate plane-partition Turán theorem for propagation. The 
 
 ## Prove2Me submissions
 
-- [Both real-parameter clauses](../../integrations/prove2me/missions/heim-neuhauser-plane-partition-polynomization/goal.lean) · [Lean port](../../integrations/mission-proofs/live/heim-neuhauser-plane-partition-polynomization.lean) · [@vincentmele](https://prove2.me/submissions/53a83da7-5e54-4478-8fbb-a8e3bafbef7a) · 2026-12-20. @vincentmele ported the repository’s Lean proof, including the Heim–Neuhauser–Tröger Turán argument, and added digit-comparison certificate lemmas and the PlaneBridge translation. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HeimNeuhauserPlanePartitionTheorems.lean)
+- [Both real-parameter clauses](../../integrations/prove2me/missions/heim-neuhauser-plane-partition-polynomization/goal.lean) · [Lean port](../../integrations/mission-proofs/live/heim-neuhauser-plane-partition-polynomization.lean) · [@vincentmele](https://prove2.me/submissions/53a83da7-5e54-4478-8fbb-a8e3bafbef7a) · 2026-12-21. @vincentmele ported the repository’s Lean proof, including the Heim–Neuhauser–Tröger Turán argument, and added digit-comparison certificate lemmas and the PlaneBridge translation. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HeimNeuhauserPlanePartitionTheorems.lean)
 
 **Supporting statements**
 

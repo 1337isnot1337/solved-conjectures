@@ -19,7 +19,7 @@ Cinna Davis contributed the [written proof](https://github.com/1337isnot1337/sol
 
 ## Prove2Me submissions
 
-- [Total variation tends to zero for the specified word](../../integrations/prove2me/missions/feray-conjugate-power-mixing/goal.lean) · [Lean port](../../integrations/mission-proofs/live/feray-conjugate-power-mixing.lean) · [@vincentmele](https://prove2.me/submissions/057121d9-8835-40da-ba75-2e3f62b23180) · 2026-12-20. Port of [the Lean proof at 6b40ecec](https://github.com/1337isnot1337/solved-conjectures/commit/6b40ececdb62f3c5c2d31b5daab39d56165ec535).
+- [Total variation tends to zero for the specified word](../../integrations/prove2me/missions/feray-conjugate-power-mixing/goal.lean) · [Lean port](../../integrations/mission-proofs/live/feray-conjugate-power-mixing.lean) · [@vincentmele](https://prove2.me/submissions/057121d9-8835-40da-ba75-2e3f62b23180) · 2026-12-21. Port of [the Lean proof at 6b40ecec](https://github.com/1337isnot1337/solved-conjectures/commit/6b40ececdb62f3c5c2d31b5daab39d56165ec535).
 
 For the Prove2Me goal, @vincentmele adapted the proof to Lean 4.33.1 and showed that the platform and repository definitions of total variation agree by reflexivity. The submitted theorem `solution` then applies `total_variation_mixing` for the word στσ²τ².
 
