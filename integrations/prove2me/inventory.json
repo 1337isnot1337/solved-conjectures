@@ -264,6 +264,20 @@
       ]
     },
     {
+      "id": "baek-laced-cups",
+      "title": "Interweaving laced cups",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2206.04260v2#page=15",
+      "scope": "Let n ≥ 3 and k ≥ 1 be integers. If N ≥ (n−1)(n−2)/2 + k and there is neither a cap on four vertices nor a cup on n vertices, then there are k laced cups on n−1 vertices with starts p₁ < ⋯ < pₖ and ends q₁ < ⋯ < qₖ such that pₖ ≤ q₁. Each pᵢ and qᵢ are the endpoints of the same laced cup.",
+      "difficulty": "advanced",
+      "mission": "baek-laced-cups",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/REVIEW.md",
+      "catalogue": [
+        "baek-laced-cups"
+      ]
+    },
+    {
       "id": "bapat-gurvits-stability",
       "title": "Bapat–Gurvits stability with a dimension-free constant",
       "status": "written_unformalized",
@@ -545,6 +559,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bogo-li-pi17-partial-hasse/REVIEW.md",
       "catalogue": [
         "bogo-li-pi17-partial-hasse"
+      ]
+    },
+    {
+      "id": "bollobas-erdos-fixed-irrational",
+      "title": "Common neighbors in the fixed irrational construction",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-04.pdf#page=3",
+      "scope": "For every irrational α, 0<d<1, c>1 and η>0, B is positive and there are arbitrarily large k with p=⌊ck⌋>k and a pair for which all three rates are less than d²−2B/5+η. There are also arbitrarily large k and a pair for which all exceed d²+2B/5−η. For 1<c<(3+√5)/2 there is ε₀>0 with 1/√c+ε₀<1 such that for every irrational α there are arbitrarily large k and a pair at p=⌊ck⌋>k with fewer than k short paths simultaneously for every d≤1/√c+ε₀.",
+      "difficulty": "advanced",
+      "mission": "bollobas-erdos-fixed-irrational",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/261ed102a14a9923f6e1e691bb04ddd1ed2f34f4/research/bollobas-erdos-fixed-irrational/REVIEW.md",
+      "catalogue": [
+        "bollobas-erdos-fixed-irrational"
       ]
     },
     {
@@ -1183,6 +1211,34 @@
       ]
     },
     {
+      "id": "claw-free-tihany",
+      "title": "Prescribed Tihany splits in claw-free graphs",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1",
+      "scope": "For every finite simple claw-free graph G and every pair of integers 2≤s≤t with χ(G)=s+t−1>ω(G), there is a set of vertices whose induced subgraph needs at least s colors and whose complement in the vertex set induces a subgraph needing at least t colors.",
+      "difficulty": "advanced",
+      "mission": "claw-free-tihany",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-REVIEW.md",
+      "catalogue": [
+        "erdos-628-antiprismatic"
+      ]
+    },
+    {
+      "id": "claw-free-tihany-cliques",
+      "title": "Tihany cliques of every available order in claw-free graphs",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1",
+      "scope": "In every finite simple claw-free graph G with χ(G)>ω(G), for each integer r with 2≤r≤ω(G) there is a clique of exactly r vertices whose deletion leaves chromatic number at least χ(G)−r+1.",
+      "difficulty": "advanced",
+      "mission": "claw-free-tihany-cliques",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/SIZES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/e3868fb3cf4c7e92eb336c1a78682edb8b1dd778/research/erdos-628-antiprismatic/CLAW-REVIEW.md",
+      "catalogue": [
+        "erdos-628-antiprismatic"
+      ]
+    },
+    {
       "id": "coffey-smith",
       "title": "The Coffey–Smith positive-density coefficient conjecture fails",
       "status": "written_unformalized",
@@ -1252,6 +1308,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CoulangeonLazzariniRealLattice.lean",
       "catalogue": [
         "coulangeon-lazzarini-two-shells"
+      ]
+    },
+    {
+      "id": "csaki-erdos-revesz-excursion-coverage",
+      "title": "Eventual coverage by the longest excursions of a simple random walk",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1985-19.pdf#page=3",
+      "scope": "For each deterministic f from natural numbers to natural numbers and each x>0, almost surely C(n)≥(1−x)n eventually if and only if either x≥1 or both f is eventually positive and the sum of ρ(x)^k/√k over occupied cells converges. On the same probability-one event, C(n)/n tends to one exactly when ∑ⱼ exp(−c mⱼ) converges for every c>0.",
+      "difficulty": "advanced",
+      "mission": "csaki-erdos-revesz-excursion-coverage",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/REVIEW.md",
+      "catalogue": [
+        "csaki-erdos-revesz-excursion-coverage"
       ]
     },
     {
@@ -1671,6 +1741,20 @@
       ]
     },
     {
+      "id": "erdos-450-divisor-windows",
+      "title": "Uniform density in translated divisor windows",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/450",
+      "scope": "For positive integers n,y and all sufficiently large H, the open density at zero is at least cF(H) and Dₙ(y) is at most CF(H). The same upper bound holds in (x,x+y] for every nonnegative real x. There are absolute positive a,b such that for every sufficiently small ε>0 and all sufficiently large n depending on ε, the threshold Y(n,ε) exists and aU(ε) ≤ log(Y(n,ε)/n) ≤ bU(ε).",
+      "difficulty": "advanced",
+      "mission": "erdos-450-divisor-windows",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/UNIFORM-WINDOW-ORDER.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/REVIEW.md",
+      "catalogue": [
+        "erdos-450-divisor-windows"
+      ]
+    },
+    {
       "id": "erdos-503-isosceles",
       "title": "Isosceles sets in dimensions 26, 34 and 42",
       "status": "written_unformalized",
@@ -1924,6 +2008,20 @@
       ]
     },
     {
+      "id": "erdos-faudree-rousseau-schelp-tree-splits",
+      "title": "Missing bipartite splits in complements of trees",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1988-03.pdf#page=7",
+      "scope": "There is an absolute C≥0 such that for h,w≥1 and B=2h+w, N(h,w) exists and (B−C)3^h≤N(h,w)≤(B−1/2)3^h−1/2. Also N(0,w)=w+1 for w≥1. In any tree with gaps of width w at a and b, n/3^h≥B+min(|a−b|,B/3)−C. For each integer r≥0 and 0<ε<4·3^r, for all sufficiently large h and 0≤u≤(4·3^r−ε)h, take the cap ⌊(2·3^r h+u)3^h⌋. Every forest of order from h to the cap has at most C′ h^r(1+u) missing sizes. If r≥1 or u≥4 some tree in that range has at least c h^r(1+u) missing sizes. Both positive constants and the threshold may depend on r and ε.",
+      "difficulty": "advanced",
+      "mission": "erdos-faudree-rousseau-schelp-tree-splits",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b14a164b5284f7e2293e9921b16238e7f95f4e57/research/erdos-faudree-rousseau-schelp-tree-splits/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b14a164b5284f7e2293e9921b16238e7f95f4e57/research/erdos-faudree-rousseau-schelp-tree-splits/REVIEW.md",
+      "catalogue": [
+        "erdos-faudree-rousseau-schelp-tree-splits"
+      ]
+    },
+    {
       "id": "erdos-faudree-subdivided-stars",
       "title": "Size Ramsey numbers of matchings versus stars with one subdivided edge",
       "status": "written_unformalized",
@@ -2092,6 +2190,34 @@
       ]
     },
     {
+      "id": "erdos-hajnal-finite-coloring-number",
+      "title": "The sharp finite coloring number at the successor of aleph omega",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-28.pdf#page=22",
+      "scope": "For every finite k≥2 there is a simple graph on κ vertices with coloring number exactly 2k−2. Every induced subgraph on fewer than κ vertices admits an order witnessing k. Some finite induced subgraph has coloring number exactly k.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-finite-coloring-number",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/2989899bf13ffa19ecbda35dc3c67c9b5a81605a/research/erdos-hajnal-finite-coloring-number/REVIEW.md",
+      "catalogue": [
+        "erdos-hajnal-finite-coloring-number"
+      ]
+    },
+    {
+      "id": "erdos-hajnal-ordinal-pentagon",
+      "title": "Full independent sets from finite colorings of radius-three balls",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-33.pdf#page=1",
+      "scope": "Every such graph with a finite coloring of each induced radius-three ball has a full independent set. The number of colors can depend on the center. Also, for every such graph and every odd m≥7, either it has a full independent set or it contains an ordinary cycle of length m.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-ordinal-pentagon",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/PENTAGON.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/REVIEW.md",
+      "catalogue": [
+        "erdos-hajnal-ordinal-pentagon"
+      ]
+    },
+    {
       "id": "erdos-hajnal-ordinal-square-chromatic",
       "title": "The mixed ordinal order spectrum for chromatic incompactness",
       "status": "written_unformalized",
@@ -2175,6 +2301,20 @@
       ]
     },
     {
+      "id": "erdos-kleitman-maximal-unions",
+      "title": "Counting maximal unions of intersecting families",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1974-09.pdf#page=5",
+      "scope": "As n tends to infinity, log₂ M(n) divided by the central binomial coefficient binom(n,⌊n/2⌋) tends to 1/2.",
+      "difficulty": "advanced",
+      "mission": "erdos-kleitman-maximal-unions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/REVIEW.md",
+      "catalogue": [
+        "erdos-kleitman-maximal-unions"
+      ]
+    },
+    {
       "id": "erdos-lebesgue-all-orders",
       "title": "Sharp superlevel lengths for Lagrange interpolation",
       "status": "written_unformalized",
@@ -2186,6 +2326,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/cbec922bd41274d4d47adab85589f4c37d61bd70/research/erdos-interpolation-length/REVIEW.md",
       "catalogue": [
         "erdos-interpolation-length"
+      ]
+    },
+    {
+      "id": "erdos-lemniscate-component-deficit",
+      "title": "The loss of lemniscate components in each degree",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2",
+      "scope": "T is compact of transfinite diameter one. There exists a real C>0 such that for every positive odd n, any n roots on T give finitely many components with N≤n+1−√n/100, and some n distinct roots on T give finitely many components with N≥n−C√n.",
+      "difficulty": "advanced",
+      "mission": "erdos-lemniscate-component-deficit",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/REVIEW.md",
+      "catalogue": [
+        "erdos-lemniscate-component-deficit"
       ]
     },
     {
@@ -2228,6 +2382,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/REVIEW.md",
       "catalogue": [
         "erdos-linial-moran-dihedral-displacement"
+      ]
+    },
+    {
+      "id": "erdos-lovasz-simmons-straus-line-crossings",
+      "title": "How many edges can one line cross?",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1973-07.pdf#page=11",
+      "scope": "For all positive integers n and p, for either d = 1 or d = 2, and for every such drawing, some line avoiding the vertices crosses C edges with (3p+d)C + S(3n,6p+2d) ≥ 3e.",
+      "difficulty": "advanced",
+      "mission": "erdos-lovasz-simmons-straus-line-crossings",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3c00ac4e6e55e3ed58f1c4f3bf55ef0b2104bb3c/research/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md",
+      "catalogue": [
+        "erdos-lovasz-simmons-straus-line-crossings"
       ]
     },
     {
@@ -2442,6 +2610,20 @@
       ]
     },
     {
+      "id": "erdos-purdy-spherical-triangles",
+      "title": "Similar triangles of one shape on a sphere",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6",
+      "scope": "For every ε>0 there is C>0 such that for every center and every positive radius, every finite point set P on that two-sphere and every admissible shape, the count is at most C times the cardinality of P raised to 12/7+ε.",
+      "difficulty": "advanced",
+      "mission": "erdos-purdy-spherical-triangles",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/REVIEW.md",
+      "catalogue": [
+        "erdos-purdy-spherical-triangles"
+      ]
+    },
+    {
       "id": "erdos-purdy-straus-equality",
       "title": "All extremal sets for the triangle area ratio of Erdős, Purdy and Straus",
       "status": "written_unformalized",
@@ -2495,6 +2677,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/7a7bdab8d171837efe6a0612fbad444f355adcf4/research/erdos-reddy-reciprocal-approximation/REVIEW.md",
       "catalogue": [
         "erdos-reddy-reciprocal-approximation"
+      ]
+    },
+    {
+      "id": "erdos-reddy-monotone-rational-approximation",
+      "title": "Rational approximation of reciprocals of monotone entire functions",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1976-37.pdf#page=8",
+      "scope": "Given τ>0 and a positive sequence η tending to zero, there is an entire f of order 1/2 and type τ increasing from 1 to limit 2 with f′>0 on the ray. The errors for f, 3−f and both reciprocals tend to zero and are all at least ηₙ eventually. An entire function bounded on this ray with log⁺ M(R)=o(√R) is constant. For ρ≥1/2, α>0 and integer k≥0 put p=k+α/ρ. Growth log⁺ M(R)=O(1+R^ρ), decay f−L=O(x^(−α)) and one eventual weak sign of the kth derivative when k>0 imply Rₙ(f)=O(n^(−p)), also for 1/f when f is bounded away from zero. At each prescribed positive type there are matching examples in [1,2] for both errors. For k=0 the distance above 1 is comparable to x^(−α). For k>0 the example starts at 1, has 2−f asymptotic to a positive multiple of x^(−α), strictly alternating derivative signs through k starting with f′ positive, and matching rates also for 3−f and its reciprocal.",
+      "difficulty": "advanced",
+      "mission": "erdos-reddy-monotone-rational-approximation",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/REVIEW.md",
+      "catalogue": [
+        "erdos-reddy-monotone-rational-approximation"
       ]
     },
     {
@@ -2579,6 +2775,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/REVIEW.md",
       "catalogue": [
         "erdos-revesz-local-time-histogram"
+      ]
+    },
+    {
+      "id": "erdos-revesz-longest-head-runs",
+      "title": "How often do the longest head runs tie?",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=3",
+      "scope": "For every deterministic integer sequence k positive from date 1, the probability that M(n)≥k(n) infinitely often equals zero if ∑ w(n) 2^(−k(n)) exp(−k(n) D(n))/√k(n) converges and one if it diverges. The sum runs over n≥1.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-longest-head-runs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8f4ec10670406e8cc7cee87a9533bb926c55f238/research/erdos-revesz-longest-head-runs/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8f4ec10670406e8cc7cee87a9533bb926c55f238/research/erdos-revesz-longest-head-runs/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-longest-head-runs"
       ]
     },
     {
@@ -2675,6 +2885,20 @@
       "mission": "erdos-rogers-star-number",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/REVIEW.md",
+      "catalogue": [
+        "erdos-rogers-star-number"
+      ]
+    },
+    {
+      "id": "erdos-rogers-translative-star",
+      "title": "A lower bound at every tile of a translative tiling through dimension five",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1",
+      "scope": "For every integer d from 1 through 5, every such K and X, and every x in X, at least 2^(d+1) − 1 distinct translates in the tiling meet K + x, counting that tile itself.",
+      "difficulty": "advanced",
+      "mission": "erdos-rogers-translative-star",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/TRANSLATES.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/REVIEW.md",
       "catalogue": [
         "erdos-rogers-star-number"
       ]
@@ -3610,6 +3834,20 @@
       ]
     },
     {
+      "id": "hajnal-singular-cardinal-threshold",
+      "title": "The sharp singular ordinal threshold for almost disjoint families",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1971-28.pdf#page=19",
+      "scope": "For every singular μ with 2^μ=μ⁺ there is such a family whose members all have order type μ and such that every subset of order type at least θ contains exactly μ⁺ members. For every singular μ without an extra arithmetic assumption, every such almost disjoint family and every ordinal γ<θ admit a subset Y of order type γ for which each family member has μ points outside Y.",
+      "difficulty": "advanced",
+      "mission": "hajnal-singular-cardinal-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b4de3fc0039f776997c4188211296c51a4e2f50d/research/hajnal-singular-cardinal-threshold/REVIEW.md",
+      "catalogue": [
+        "hajnal-singular-cardinal-threshold"
+      ]
+    },
+    {
       "id": "half-overlap-hypergraphs",
       "title": "Erdős–Galvin–Hajnal half-overlap hypergraphs on aleph two",
       "status": "written_unformalized",
@@ -3871,6 +4109,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jalan-moshkovitz-abelian-bias/FORMALIZATION.md",
       "catalogue": [
         "jalan-moshkovitz-abelian-bias"
+      ]
+    },
+    {
+      "id": "jandhyala-bounded",
+      "title": "A bounded-list obstruction to Jandhyala’s fan-gain criterion",
+      "status": "written_unformalized",
+      "source": "https://hexagonmath.org/pdf/2612.03499v1#page=16",
+      "scope": "Some finite triangle-free graph has lists of size at most 46 and admits a maximum packing such that for every maximum packing and every subset T of the positive-degree vertices of S, the sum of d(x) over T is strictly less than the number of edges of S plus the number of edges induced by T in C.",
+      "difficulty": "advanced",
+      "mission": "jandhyala-bounded",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/forty-six.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/EXTENSION-REVIEW.md",
+      "catalogue": [
+        "erdos-167-fan-gain"
+      ]
+    },
+    {
+      "id": "jandhyala-six-lists",
+      "title": "A fan-gain certificate with six list colors or five shared edges",
+      "status": "written_unformalized",
+      "source": "https://hexagonmath.org/pdf/2612.03499v1#page=16",
+      "scope": "In any finite triangle-free graph with a maximum packing, suppose that at each vertex x either the list has size at most six or at most five colored edges incident to x have endpoint lists sharing at least two colors. There exists a maximum packing with exactly the same colored support and a subset T of its positive-degree vertices of S where the sum of d(x) over T is at least the number of edges of S plus the number of edges induced by T in C.",
+      "difficulty": "advanced",
+      "mission": "jandhyala-six-lists",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/degree-five.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/873e37c32c351e736178b204ba22e6c0357746ce/research/erdos-167-fan-gain/EXTENSION-REVIEW.md",
+      "catalogue": [
+        "erdos-167-fan-gain"
       ]
     },
     {
@@ -4507,6 +4773,20 @@
       ]
     },
     {
+      "id": "nguyen-splitting",
+      "title": "Counterexamples to the four-vertex splitting alternative",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2610.24887v2#page=16",
+      "scope": "For all real numbers 0 < x ≤ y ≤ 1/256 and every natural N there is a graph on n ≥ N vertices, n > 1/x⁴, with both properties below. No integer ℓ in [1/√y, 1/x] admits a pure blockade with at least ℓ blocks each of size at least n/ℓ⁸. No set of size at least y²n is four-splittable at x.",
+      "difficulty": "advanced",
+      "mission": "nguyen-splitting",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/4e47799f2ab1094010f5ae1989a56e0ac5d11f75/research/nguyen-splitting/REVIEW.md",
+      "catalogue": [
+        "nguyen-splitting"
+      ]
+    },
+    {
       "id": "nonmixed-gap-packing",
       "title": "Natalchenko–Sagdeev’s exact packing density for two nonmixed gap lengths",
       "status": "lean_complete",
@@ -4591,6 +4871,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oriented-general-position-spectrum-nonconstancy/AUDIT.md",
       "catalogue": [
         "oriented-general-position-spectrum-nonconstancy"
+      ]
+    },
+    {
+      "id": "pach-raz-solymosi-rigidity",
+      "title": "Dense planar frameworks without rigid parts",
+      "status": "written_unformalized",
+      "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol367-socg2026/LIPIcs.SoCG.2026.83/LIPIcs.SoCG.2026.83.pdf#page=5",
+      "scope": "For every integer m ≥ 2 there is a bipartite graph on 4m vertices with 2m² + 2m edges and an injective planar placement in which no vertex has all its neighbors on one line. No two incident bars are parallel, and every subgraph on at least three vertices is flexible.",
+      "difficulty": "advanced",
+      "mission": "pach-raz-solymosi-rigidity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/efb473c888bf6671185a02f8f0db229e103062a0/research/pach-raz-solymosi-rigidity/SOURCES.md",
+      "catalogue": [
+        "pach-raz-solymosi-rigidity"
       ]
     },
     {
@@ -5186,6 +5480,20 @@
       ]
     },
     {
+      "id": "sidon-four-basis",
+      "title": "A minimal Sidon basis of order four with few missing triple sums",
+      "status": "written_unformalized",
+      "source": "https://github.com/1337isnot1337/solved-conjectures/issues/1713",
+      "scope": "There is an infinite Sidon set A of nonnegative integers containing zero with counting exponent 1/3 and least order four. For every finite F⊆A, the positive integers missing from the triple sums of A∖F have counting exponent 1/2. If F is nonempty, A∖F has least order five. For every 0<γ<1 there is δ>0 such that for each finite F⊆A there are C>0 and Y₀≥1 for which every closed interval [a,b] in [Y,2Y] of length at least Y^γ with Y≥Y₀ contains at most C(b−a)Y^(−δ) missing triple sums of A∖F.",
+      "difficulty": "advanced",
+      "mission": "sidon-four-basis",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/6aad62b6c2f85658aa5a250e619026eaa2148067/research/sidon-four-basis/SIDON.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/6aad62b6c2f85658aa5a250e619026eaa2148067/research/sidon-four-basis/SOURCES.md",
+      "catalogue": [
+        "sidon-four-basis"
+      ]
+    },
+    {
       "id": "simmons-weiss-hausdorff",
       "title": "Hausdorff-null badly approximable points after irrational continued-fraction translations",
       "status": "written_unformalized",
@@ -5326,6 +5634,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/War.lean",
       "catalogue": [
         "spivey-multiplayer-war"
+      ]
+    },
+    {
+      "id": "star-edge-matching-threshold",
+      "title": "The largest equal matchings in a star edge coloring",
+      "status": "written_unformalized",
+      "source": "https://www.renyi.hu/~gyarfas/Cikkek/204_studia.pdf#page=6",
+      "scope": "For every t≥1 write s=⌊t/3⌋. Under either A or C, the largest attainable fraction is 3(s+1)(2s+1)/(3s+2)² for t≡2 modulo 3 and (2s+1)/(3s+1) otherwise. This value is attainable with no four-cycles. Under either condition the greatest unboundedly attainable fraction is 2/3.",
+      "difficulty": "advanced",
+      "mission": "star-edge-matching-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3158a50c837ef95b5c4483284a3f3882637d8454/research/erdos-1178-star/README.md",
+      "catalogue": [
+        "gyarfas-sarkozy-equal-matchings"
       ]
     },
     {

@@ -184,6 +184,15 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
+    "erdos-628-antiprismatic": "Graph theory and discrete geometry",
+    "erdos-lovasz-simmons-straus-line-crossings": "Graph theory and discrete geometry",
+    "erdos-faudree-rousseau-schelp-tree-splits": "Graph theory and discrete geometry",
+    "erdos-kleitman-maximal-unions": "Combinatorics",
+    "sidon-four-basis": "Number theory, packing and partitions",
+    "erdos-purdy-spherical-triangles": "Graph theory and discrete geometry",
+    "erdos-167-fan-gain": "Graph theory and discrete geometry",
+    "erdos-450-divisor-windows": "Number theory, packing and partitions",
     "erdos-purdy-triangle-shapes": "Graph theory and discrete geometry",
     "erdos-faudree-subdivided-stars": "Graph theory and discrete geometry",
     "conforti-cornuejols-rank-three": "Combinatorics",
@@ -340,6 +349,26 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
+    "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
+    "Erdős–Lovász–Simmons–Straus on line crossings": "erdos-lovasz-simmons-straus-line-crossings",
+    "Erdős–Hajnal on finite coloring numbers": "erdos-hajnal-finite-coloring-number",
+    "Erdős–Révész on ties among the longest head runs": "erdos-revesz-longest-head-runs",
+    "Erdős–Reddy on rational approximation at a finite limit": "erdos-reddy-monotone-rational-approximation",
+    "Erdős–Faudree–Rousseau–Schelp on tree complements": "erdos-faudree-rousseau-schelp-tree-splits",
+    "Erdős–Kleitman on maximal unions of intersecting families": "erdos-kleitman-maximal-unions",
+    "Simultaneous minimality at orders three and four": "sidon-four-basis",
+    "Erdős on bounded loss of lemniscate components": "erdos-lemniscate-component-deficit",
+    "Csáki–Erdős–Révész on ranked excursions": "csaki-erdos-revesz-excursion-coverage",
+    "Bollobás–Erdős on a fixed irrational parameter": "bollobas-erdos-fixed-irrational",
+    "Hajnal’s singular ordinal threshold": "hajnal-singular-cardinal-threshold",
+    "Gyárfás–Sárközy on equal matchings under condition A": "gyarfas-sarkozy-equal-matchings",
+    "Erdős–Purdy on similar triangles on a sphere": "erdos-purdy-spherical-triangles",
+    "Pach–Raz–Solymosi’s rigidity conjecture": "pach-raz-solymosi-rigidity",
+    "Baek’s interweaving conjecture for laced cups": "baek-laced-cups",
+    "Nguyen’s splitting question for induced paths": "nguyen-splitting",
+    "Fan gains in triangle packings": "erdos-167-fan-gain",
+    "Quantitative bounds for Erdős 450": "erdos-450-divisor-windows",
     "Erdős–Rogers on the star number of coverings": "erdos-rogers-star-number",
     "Erdős on lemniscate area and transfinite diameter": "erdos-continuum-lemniscate-area",
     "Chung–Erdős–Graham on common graph decompositions": "chung-erdos-graham-ulam-decompositions",
