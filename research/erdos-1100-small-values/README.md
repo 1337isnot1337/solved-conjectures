@@ -59,11 +59,28 @@ OpenAI Codex and Cinna Davis prove that $`L=\lim_{k\to\infty}g(k)^{1/k}`$ exists
 
 The proof also gives a uniform exponential rate for prescribed positive counts $`a,b`$ of prime factors of the two divisors, with $`a+b\le k`$. For some $`0\lt s\lt1/2`$, restricting both divisors to exactly $`j`$ prime factors retains the full rate whenever $`j/k\to s`$. The primes can all be chosen in a fixed relative interval at a scale exponential in $`k`$.
 
-The known bounds $`(1+\sqrt5)/2\le L\le 3/2^{2/3}`$ remain unchanged. The value of $`L`$ and the sharp order of $`g(k)`$ are open. By formula (5), if the base exceeds the golden ratio, a single finite list of integer weights and a shift certify that strict inequality.
+The convergence argument alone leaves the earlier bounds $`(1+\sqrt5)/2\le L\le 3/2^{2/3}`$ unchanged. The next section improves the upper bound. The value of $`L`$ and the sharp order of $`g(k)`$ are open. By formula (5), if the base exceeds the golden ratio, a single finite list of integer weights and a shift certify that strict inequality.
 
 Full proof and references in *The exponential rate for coprime consecutive divisors*, <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1100-small-values/LIMIT.md>.
 
 An [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1100-small-values/LIMIT-REVIEW.md) covers this paper. Its conclusions concern the growth theorem only.
+
+## An upper bound for the exponential rate
+
+OpenAI Codex and Cinna Davis · 26 December 2026
+
+For every $`k\ge1`$, the maximum number of coprime consecutive divisor pairs of a squarefree integer with exactly $`k`$ prime factors satisfies
+
+```math
+g(k)\le\left(\frac{\lceil k\log_2 3\rceil}{2}\right)^{12/17}\beta^k
+\qquad\text{for an explicit }\beta<1.8584.
+```
+
+The proof translates both endpoints of each disjoint adjacency by the same vector. For any fixed translation, at most one surviving adjacency crosses each cut in a sorted list of ternary vectors. The same weights give $`Q(u,d)\le\beta^m`$ for every list of $`m\ge1`$ positive integers and every integer shift in formula (5) of <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1100-small-values/LIMIT.md>.
+
+This lowers the upper base from $`3/2^{2/3}`$ to $`\beta`$. We have $`(1+\sqrt5)/2\le L\le\beta\lt1.8584`$. The exact base and the order of growth up to constant factors remain open. The proof is in <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1100-small-values/UPPER.md>.
+
+[Review of the bound and its exact arithmetic](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1100-small-values/UPPER-REVIEW.md)
 
 ## Replay
 
@@ -81,6 +98,6 @@ done
 
 ## Scope and review
 
-This is an exact finite result for the squarefree extremal function in the third question of Erdős #1100. The asymptotic growth problem remains open. The chamber counts were already known for these dimensions, and previous searches supplied the lower-bound witnesses. The computation here supplies matching upper bounds. The source statement, the problem's claim index, the exact-value searches, and the upstream catalogue were screened for overlapping results. The replay is exact C++ and Python. Independent mathematical review is pending.
+This is an exact finite result for the squarefree extremal function in the third question of Erdős #1100. The asymptotic growth problem remains open. The chamber counts were already known for these dimensions, and previous searches supplied the lower-bound witnesses. The computation here supplies matching upper bounds. The source statement, the problem's claim index, the exact-value searches, and the upstream catalogue were screened for overlapping results. The replay is exact C++ and Python. Independent mathematical review of these finite computations is pending. The two growth estimates above have separate written reviews.
 
 To replay the seven-weight upper bound separately, use the same compile command with `-DWEIGHT_COUNT=7`. This exhaustive run can take about half an hour.

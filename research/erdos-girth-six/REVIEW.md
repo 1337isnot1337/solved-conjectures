@@ -41,6 +41,12 @@ At order 18, $`a,c`$ are far from $`h`$ but fixed. The deletions at 19 use paths
 
 For the lower count, reverse deletion all the way through the starting graph certifies 2-degeneracy. At 15, at 16 and 17, and from 18 onward, the additional examples in Section 6 have respectively one, three and one vertices of degree two, compared with two in the first family. This proves nonuniqueness without classifying every extremizer. We make no claim about the best order threshold under the induced condition or the sharp lower count if one adds $`\delta(G)\ge 3`$ to the literal condition.
 
+### The exact orders under induced minimality
+
+The [companion proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-girth-six/FINITE.md) determines all orders from ten on. Four incidence lists found by finite search give examples at 20, 22, 24 and 25. The paper verifies each by hand. The proof of impossibility at the other small orders uses the structure of the cubic components, including the separate cases at 21 and 23. It does not rely on a search cutoff.
+
+Separate OpenAI Codex reviews checked the finite argument and the final manuscript. The latter used SHA-256 `be1dbdd97b7d88b37c05d93de009f84baf65d928c4015317a51a2775bd2383c9` before a clarification of what remains when a cubic component is deleted. Even if no cubic vertices survive, every high vertex survives. The statement of the exact maximum passed an independent mathematical reading and Lean elaboration with a proof placeholder. The lower bound at the other orders comes from the construction in the [proof for both conventions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-girth-six/PROOF.md) with $`2n-8`$ edges.
+
 ## Related work and search limits
 
 The search through 26 December 2026 found no earlier answer to the exact infinitude question under either convention in the sources checked. In particular, the following related results have different hypotheses or conclusions.
