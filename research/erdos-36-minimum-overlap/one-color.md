@@ -108,8 +108,7 @@ We now give the implementation conditions. These apply to movement on the whole 
 Indeed, by the [integer alternative (7)](successive-moves.md#an-exact-alternative-at-arbitrary-distance-ranks), failure would give a probability on $`K`$ whose averages, denoted with bars, satisfy
 ```math
  \overline{B_s}\ge0,\qquad
- \overline{B_s}=0\ \Longrightarrow\
- \overline{A_s+A_o}\le0
+ \overline{B_s}=0\ \Longrightarrow\ \overline{A_s+A_o}\le0
 ```
 for $`(s,o)\in S\times O`$ with $`s\pm o`$ inward. A common rescaling handles the unit cap. The pair $`(d,\sigma d)`$ confines this probability to $`T`$. The slope confines it to $`Z`$ first, and the quadratic is twice the sum of the products on moving same-color pairs, all positive. In the strict case of (3), testing $`(x,0)`$ is already a contradiction. In its zero case use $`(x,\sigma x)`$. The support then has $`N_k\lt2m`$ by the all-cells argument, contradicting (1) averaged with $`s=\sigma`$.
 
