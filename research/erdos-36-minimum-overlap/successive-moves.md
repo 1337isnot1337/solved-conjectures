@@ -5,6 +5,7 @@
 * With the span inclusion (1), the tests decide exactly whether arbitrarily small changes by distance exchanges can decrease the overlaps at **all original integer shifts**. When they can, half cells already suffice for this purpose.
 * With the additional interval test (2), the same decision applies to the **full real peak**. The test is vacuous if there are no adjacent contacts. A negative answer from the successive tests obstructs all sufficiently small changes even without (1) or (2).
 * On the whole board a negative answer requires **more than the peak count** of cells to remain fixed in the last linear program. Thus a weak first move that leaves at most that many cells unchanged suffices under (1) and (2). All inequalities on the first move at maximizing shifts may be weak.
+* A [quadratic alternative](#an-exact-alternative-at-arbitrary-distance-ranks) decides the integer-knot question with no span assumption. It also covers the real peak under (8), which is automatic for isolated contacts.
 
 This does not show that the tests always succeed. A local obstruction also leaves open the possibility of a larger improving exchange. The [example](#an-eight-cell-restriction-on-a-34-cell-word) separates cellwise changes, fixed directions on subdivisions and a path with two different powers of its parameter.
 
@@ -135,6 +136,72 @@ The [even masks](cell-transfers.md#applying-exchanges-on-part-of-every-cell) and
 
 For each positive coefficient $`c_s`$ allocate $`c_s`$ to **every** distance in (6) with the same fractional part as $`s`$. The total direction allocated is $`n\sum_s(c_s)_+`$ times $`\sigma`$, a fraction less than one for large $`p`$. Fill the remainder to $`\sigma`$ using (6) with offset zero. Subtract the signed coefficients. This gives nonnegative weights for $`\sigma-w`$ and so produces the complement of $`a+w`$ by a single ordinary combination. The null distance can be discarded. All cuts are rational. This completes the proof.
 
+## An exact alternative at arbitrary distance ranks
+
+There is also a test with quadratic inequalities that does not require (1). It concerns the same notion of small change up to complementation. It decides the question for the original integer knots unconditionally. It decides the real peak as well under the additional interval condition (8) below.
+
+Let $`\mathcal P`$ consist of the pairs $`(s,o)\in S_R\times O`$ with $`o`$ supported on $`R`$ and $`0\le\sigma_i(s_i\pm o_i)\le1`$ for both signs at every cell. This is a compact polytope. Put
+```math
+Q_k(s,o)=A_s(k)+A_o(k),\qquad
+b_\lambda(s)=\sum_{k\in K}\lambda_k B_s(k),\qquad
+q_\lambda(s,o)=\sum_{k\in K}\lambda_k Q_k(s,o).
+```
+There is **no arbitrarily small improvement at all integer knots** if and only if there is a probability $`\lambda`$ on $`K`$ satisfying, for every pair in $`\mathcal P`$,
+```math
+b_\lambda(s)\ge0,\qquad
+b_\lambda(s)=0\ \Longrightarrow\ q_\lambda(s,o)\le0 .
+\tag{7}
+```
+The quadratic test is confined to the zero face of the linear test. All spaces and inequalities are finite dimensional. The condition allows arbitrary nonnegative measures on exchange distances in the impossibility direction.
+
+### Proof at the integer knots
+
+For $`t>0`$ let $`\mathcal C_t`$ be the convex hull of the vectors
+```math
+\big(t B_s(k)-t^2 Q_k(s,o)\big)_{k\in K}
+\qquad ((s,o)\in\mathcal P).
+```
+These vectors are the contact changes averaged over reflected phases with values $`t(s-o),t(s+o)`$. Any exchange change $`v`$ in the box with $`\|v\|_\infty\le t`$ gives a member of this hull. Indeed by the [phase identities](adjacent-contacts.md#what-a-distance-exchange-can-do-on-the-two-halves-of-a-cell) the half sum and half difference of the reflected vectors divided by $`t`$ are in the required spans almost everywhere. This remains true under integration over distances by Fubini, and after complementation since $`\sigma\in S`$. At integer shifts the two factors in the autocorrelation have the same phase, and averaging cancels the mixed terms. The convex hull is compact.
+
+Conversely, a member uses at most $`|K|+1`$ pairs by Carathéodory's theorem. Give the pairs their indicated proportions in the first half and reflect into the second half, with the opposite odd sign. The mask expansion costs $`O(t)`$ in coefficient sum uniformly in the widths. Equation (6) therefore implements the complement by ordinary exchanges for all sufficiently small $`t`$. Inactive knots keep their slack. For strict inequalities the proportions can also be approximated by rational ones.
+
+If some small $`t`$ gives no strictly negative vector, separation yields a probability $`\lambda`$ with $`b_\lambda(s)\ge t q_\lambda(s,o)`$ throughout $`\mathcal P`$. Applying this to arbitrarily small positive multiples of each pair forces $`b_\lambda\ge0`$, and equality gives the sign in (7).
+
+Conversely assume (7). The distance to the zero face is bounded by a constant times $`b_\lambda`$ throughout the polytope. In a vertex decomposition replace every positive-cost vertex by zero. The sum of the weights replaced is bounded by the cost divided by the least positive vertex cost. If all costs vanish the estimate is immediate. The quadratic function $`q_\lambda`$ is Lipschitz on this compact set, so $`q_\lambda\le C b_\lambda`$ for some $`C\ge0`$. Thus for all small $`t`$ the weighted change is nonnegative throughout the hull. This proves the alternative.
+
+### A sufficient interval condition for the same alternative
+
+Suppose there is a finite probability distribution on $`\mathcal P`$ with means $`d=\mathbb E s`$, $`u=\mathbb E o`$ such that
+```math
+\begin{aligned}
+&B_d(k)\le0 &&(k\in K),
+\\ &\mathbb E Q_k(s,o)\ge0 &&(k\in Z_d=\{j\in K:B_d(j)=0\}),
+\\ &H_k\cdot u\lt0 &&(k,k+1\in Z_d).
+\end{aligned}
+\tag{8}
+```
+At most $`2L+|K|+1`$ pairs suffice by preserving the means and the expected quadratics. If there are no contact edges, the zero pair works. Under (1) and (2) one can use the two reflected pairs from the color separation in (5), with $`d_0`$ in place of $`d`$ and $`\tau u`$ in place of $`o`$ in that construction. Each pair uses only one color in each phase, so all its aligned quadratics are nonnegative. Rescale into the polytope.
+
+Under (8), failure of (7) implies arbitrarily small ordinary improvements of the **real peak**. To prove this we need a polynomial lower bound on the available margin at the integer contacts. Write
+```math
+D(t)=\max_{x\in\mathcal C_t}\min_{k\in K}(-x_k).
+```
+This is positive for $`t>0`$ by separation as above. It tends to zero at zero. Its graph is semialgebraic by [Tarski–Seidenberg elimination](https://doi.org/10.2307/1969640), since membership uses the bounded number of pairs above and polynomial inequalities, and optimality adds only quantifiers over real variables. Hence $`D(t)\ge c t^a`$ for some $`c>0`$ and positive integer $`a`$ near zero. Indeed the graph has empty interior and so lies in the zero set of the product of the nonzero polynomials in a quantifier-free description. At a point outside that zero set all signs would persist on a neighborhood. Remove factors of the second variable, using positivity. The resulting polynomial $`P(t,y)`$ has $`P(t,0)`$ nonzero as a polynomial. Its absolute value near zero is bounded below by a constant times a power of $`t`$, and is at most a constant times $`D(t)`$ by subtracting $`P(t,D(t))`$.
+
+Use the distribution from (8) for the background. Make $`u`$ smaller by replacing each odd vector by its negative with a common probability slightly below one half. The means of the even vectors and all expected quadratics are unchanged. In (5) this makes the midpoint term small enough on edges with at least one strictly falling endpoint, while retaining a strict sign on every other contact edge.
+
+Take $`t=2^{-p}`$ as before. Inside a central interval of fixed small width $`\beta<1/2`$ in each cell, realize a maximizing combination for $`D(t)`$ by reflected pieces. On the rest of the left half use the periods from the proof of (5), now allocating the background pairs in their given proportions within each period, scaled by $`t`$. Reflect with opposite odd signs on the right. For precision, stop doubling the shells at $`1/4`$ and use $`N`$ equal periods between $`1/4`$ and the central interval. On the two outer strips of width $`\gamma=t^{a+1}`$ use the background half means $`t(d\mp u)`$ directly.
+
+At integer contacts this gives the convex mixture with weights $`1-\beta,\beta`$ up to error $`O(\gamma t^2)`$, since only the outer strips change the background quadratic average. The background average is nonpositive for small $`t`$ by (8). The central gain is at least $`\beta D(t)`$, so every integer contact falls strictly. Each endpoint with $`B_d(k)\lt0`$ retains a margin at least a constant times $`t`$ for small fixed $`\beta`$.
+
+Compared to interpolation of the new endpoint values, the deviation is now
+```math
+t\rho H_k\cdot u+O(t\rho/N)+O(\beta t\rho)+O_N(t^2(1+p)\rho).
+```
+For the new central error, replacing the background half means there changes the first variation by $`O(\beta t)`$. When $`\rho\lt1/4`$ neither cut meets the central interval. The change is then exactly its value at the nearer integer, so the deviation from its own interpolation is $`O(\beta t\rho)`$. For larger $`\rho`$ the uniform bound suffices. The period and translation estimates are the same as for (5), since each period has boundedly many pieces. Choose the odd scaling first, then $`\beta`$ small, $`N`$ large and $`p`$ large in that order. The previous interval argument applies, and the coefficient sum is again $`O_N(t(1+p))`$. Equation (6) gives ordinary exchanges. Rational approximations of the piece widths preserving the reflected pairing also work, by strict slack and continuity in integral norm of the resulting profiles and uniform continuity of their overlaps in that norm.
+
+This proves equivalence under (8). If (8) fails, the integer alternative alone gives no positive conclusion on open contact intervals.
+
 ## An eight-cell restriction on a 34-cell word
 
 Take the [earlier word](adjacent-contacts.md#four-consecutive-zero-slope-knots-on-a-34-cell-word) `1111101000010000001010001111111100`. Both distance ranks are 33, the peak count is eight, and every cell is an endpoint of a maximizing pair. In increasing order the contacts are
@@ -190,8 +257,10 @@ In this case a fixed subdivision works with varying weights. Use the following r
 ```
 Use $`a+t w+t^3 d_1`$. The means of $`w`$ are $`d_0`$. The first variation is strictly negative at every noninteger contact knot of the thirds grid. At 4 the leading decrease is $`2t^2/3`$. At $`-12,-8,3,6`$ the aligned autocorrelation of $`w`$ vanishes, and the second move gives a decrease with leading term $`t^3`$. At $`-10`$ there is exactly one pair in $`R`$, and the decrease is $`t^4+3t^6`$. In particular the slopes at that contact vanish at both orders used for the change.
 
+The same $`w`$ also gives (8). Divide its entries by three to respect the unit cap. Take the reflected outer thirds as a pair with weight $`2/3`$ and the middle third paired with itself with weight $`1/3`$. The even mean is $`d_0/3`$ and the odd mean has $`H_3\cdot u=-2/9`$. The expected quadratics on $`Z`$ are the aligned products just checked, divided by nine.
+
 The [checker](check_successive_moves.py) finds signed expansions for both changes on the thirds grid using the original word. At $`t=1/8192`$ it checks the nonnegative complementary coefficients, every fine height and every signed overlap. The uncomplemented peak occurs at $`-10`$ and the normalized improvement is $`(t^4+3t^6)/17`$. For all small enough positive $`t`$ the same expansions give ordinary weights by the uniform reserve. The negative leading terms and interpolation give the strict improvement.
 
 Run `python3 -I -O -B check_successive_moves.py` here. The script also checks the two rounds, both linear combinations used in the native obstruction, the contributing pairs and 2,058 instances of (6). The general theorem is a written proof. There is no Lean claim.
 
-**Scope and attribution.** The [first-order alternative](cell-transfers.md), [simultaneous weak vector, odd spans and same-color test](adjacent-contacts.md), [moving means](moving-cell-means.md) and [harmonic correction](harmonic-correction.md) precede this work. [Fang](https://hexagonmath.org/pdf/2612.00872v1) studies fixed parent means. [Ercan, Theorem 14.1](https://hexagonmath.org/2612.07534v1) gives a global minimax criterion using convex penalties. Here we use successively weaker sets of linear constraints at one binary word, a covering condition on the cells forced to remain fixed, and a subdivision that separates the two colors while retaining the interval inequalities. No spacing bound or upper restriction on the peak ratio is used. The two hypotheses for the positive real-peak conclusion and the exclusion of stalled sets in general remain issues for [the full problem](https://github.com/1337isnot1337/solved-conjectures/issues/1278).
+**Scope and attribution.** The [first-order alternative](cell-transfers.md), [simultaneous weak vector, odd spans and same-color test](adjacent-contacts.md), [moving means](moving-cell-means.md) and [harmonic correction](harmonic-correction.md) precede this work. [Fang](https://hexagonmath.org/pdf/2612.00872v1) studies fixed parent means. [Ercan, Theorem 14.1](https://hexagonmath.org/2612.07534v1) gives a global minimax criterion using convex penalties. Here we use successively weaker sets of linear constraints at one binary word, a covering condition on the cells forced to remain fixed, and a subdivision that separates the two colors while retaining the interval inequalities. No spacing bound or upper restriction on the peak ratio is used. The interval condition and the exclusion of local obstructions in general remain issues for [the full problem](https://github.com/1337isnot1337/solved-conjectures/issues/1278).

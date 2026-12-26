@@ -131,6 +131,32 @@ def thirds(second):
         corr(4) == F(2, 3) and all(corr(abs(k)) == 0 for k in Z if k != 4),
         "thirds products",
     )
+    outer = [F(x + y, 6) for x, y in zip(w[::3], w[2::3], strict=True)]
+    mid = [F(x, 3) for x in w[1::3]]
+    odd = [F(y - x, 6) for x, y in zip(w[::3], w[2::3], strict=True)]
+    expansions(columns(A), [outer, mid])
+    expansions([odd_column(A, j) for j in range(1, len(A))], [odd])
+    mean = [(2 * x + y) / 3 for x, y in zip(outer, mid, strict=True)]
+    require(mean == [F(x, 3) for x in signed([1, 0, 1, 0, 1, 1, 0, 0])], "even mean")
+    require(
+        all(
+            0 <= SIG[i] * x <= 1
+            for i in range(len(A))
+            for x in (outer[i] - odd[i], outer[i] + odd[i], mid[i])
+        ),
+        "pair box",
+    )
+    require(F(2, 3) * dot(midpoint_row(A, 3), odd) == F(-2, 9), "odd mean")
+
+    def auto(vector, j):
+        return dot(vector[:-j], vector[j:])
+
+    for k in K:
+        j = abs(k)
+        require(
+            2 * (auto(outer, j) + auto(odd, j)) + auto(mid, j) == corr(j) / 3,
+            "paired quadratics",
+        )
     rank, (u, z) = expansions(columns(fine), [w, v])
     require(rank == 99, "thirds distance rank")
     h = 8192
