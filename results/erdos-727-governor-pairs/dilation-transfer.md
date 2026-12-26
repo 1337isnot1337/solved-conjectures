@@ -1,6 +1,6 @@
 # From smooth consecutive integers to two central binomial divisibilities
 
-**Conditional theorem, December 2026.** Both [Erdős #727](https://www.erdosproblems.com/727) and [Erdős #396](https://www.erdosproblems.com/396) would follow from a fixed-order joint smoothness law with **no assumptions on carries**. The hypothesis concerns large prime factors alone. I do not know how to prove the required joint law. The [source comparison and checks](transfer-audit.md) discuss the gap.
+**Conditional theorem, December 2026.** Both [Erdős #727](https://www.erdosproblems.com/727) and [Erdős #396](https://www.erdosproblems.com/396) would follow from a fixed-order joint smoothness law with **no assumptions on carries**. The hypothesis concerns large prime factors alone. The [original audit](transfer-audit.md) records the hypothesis. [Pouly’s later product law](https://github.com/Vulkin-prog/affine-elliott-lean/blob/0ab1014590b54c25ad1ccee5bb29ad43281ac785/ElliottSolution.lean#L98-L108), together with Dickman’s estimate, supplies that joint law.
 
 The [two-site proof](pair-density.md) replaces the full smoothness hypothesis in this special case. The subsequent [relative estimate](relative-carries.md) reduces the logarithmic version for all lengths to positive mass of the particular smooth block.
 
