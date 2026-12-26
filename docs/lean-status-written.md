@@ -215,7 +215,7 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 ### Erdős Matching Conjecture: matroid basis families
 
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range.
 
 ### Alon–Tarsi conjecture: fixed autotopism strata
 

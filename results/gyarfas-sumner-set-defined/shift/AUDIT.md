@@ -35,7 +35,7 @@ and [the unified result](https://github.com/1337isnot1337/solved-conjectures/iss
 The publication uses the same argument and gives its constants after
 reduction to dimension two. The three research notes count as one
 result. [Issue 320](https://github.com/1337isnot1337/solved-conjectures/issues/320)
-concerns the larger Gyárfás–Sumner question and stays open.
+concerns the larger Gyárfás–Sumner question. [Hodor, Illingworth, Micek and Steiner](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) give the general qualitative theorem.
 
 ## Proof checks
 

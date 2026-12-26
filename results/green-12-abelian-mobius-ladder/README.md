@@ -7,6 +7,8 @@
 
 **Lean status:** partial. The spectral theorem and the low-moment bound are formalized; the quarter-density theorem, the rooted bound, the flexible test and the sparse examples are not. [Lean scope](FORMALIZATION.md). Written proof and supplementary exact checks. [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/349fd6c16ecf487de834f4b94002fb07ea5f6699)
 
+**External strengthening.** [Miles Bimrose’s Lean theorem](https://github.com/MBimrose/formal-results/blob/0577eab82fab7e6120d87198b859469364e73a97/results/green-12-density-one-seventh/Solution.lean#L5336-L5346) lowers the density condition for the ten-vertex abelian sum problem to one seventh. A cyclic relabeling of the five columns changes the test at positions $`i,i+1,i+2`$ into the one at $`i-1,i,i+1`$. The [source and attribution](https://github.com/MBimrose/formal-results/blob/b7e66ab3fdbf13ba855396cba231be9907e431fa/results/green-12-density-one-seventh/README.md#credit) credit Claude agents, Peng and Wu’s rung operator, this project’s quarter-density argument and the Formal Conjectures statement. This [registered proof](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000132&version=1) concerns the ten-vertex sum case. Our normalized kernel theorem assumes $`0\le W\le4`$ almost everywhere with row and column means one. It covers every odd length from five, with strict inequality unless $W=1$ almost everywhere. In host language the density threshold for this theorem is one quarter. Densities below one seventh remain outside the external statement.
+
 **Quarter-density theorem, 12 December 2026.** The [new operator
 proof](QUARTER.md) establishes Sidorenko's inequality for every
 biregular host of density at least one quarter and all odd Möbius

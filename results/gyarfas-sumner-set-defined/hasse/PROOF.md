@@ -14,8 +14,8 @@ one leaf at each of any pairwise nonconsecutive vertices of a path
 is χ-bounding. Indeed, keep the spine and just the requested leaves
 in the comb. In the ladder keep one rail and the corresponding vertices
 of the other rail. The spacing means that the latter are independent.
-This allows arbitrarily many branch vertices. The theorem leaves open
-the general tree question in [Davies and Yuditsky, Problem 4.3](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9).
+This allows arbitrarily many branch vertices. The later [general theorem](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) answers
+the tree question in [Davies and Yuditsky, Problem 4.3](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9).
 
 The proof uses the [finite shift-union theorem](../shift/PROOF.md)
 of Cinna Davis. We first find directed paths on which finite

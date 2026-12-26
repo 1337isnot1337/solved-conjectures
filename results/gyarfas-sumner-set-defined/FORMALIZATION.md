@@ -3,7 +3,7 @@
 The [Lean source](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the main theorem
 of the [set-defined proof](PROOF.md) in full, with no `sorry` and no custom axioms. The other
 results in this directory (edge-stable classes, geometric applications, shift subgraphs and
-Hasse diagram combs) are not part of this module.
+the Hasse diagram comb-or-ladder result) are not part of this module.
 
 ## Main statements
 

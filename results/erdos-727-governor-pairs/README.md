@@ -2,7 +2,7 @@
 
 **Partial result on [Erdős 727](https://www.erdosproblems.com/727) and [Erdős 396](https://www.erdosproblems.com/396).** The estimates here concern positive density at length two.
 
-**Arbitrary lengths.** [Erdős Ledger](https://erdosledger.com/problems/396) reports approval of [Elias’s proof of 396](https://conjectures.io/results/ffdec10d-9647-4cb7-a69b-ace4ac5032b5). [Tianyue Dai](https://github.com/Timony2008/erdos-727#result) credits the combination of its governor runs with [the equivalence by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/35c2ccc4faf94e20c17fa3b8bbf6eacd8435cfba/research/erdos-727-factorial-divisibility/consecutive-runs.md) for 727. Dai’s [Lean statements](https://github.com/Timony2008/erdos-727/blob/a5c2dfbca4469cabffe22538d72760ff7800abdf/lean/Theorem727.lean#L18-L27) include arbitrarily long blocks. The Ledger lists [727 as claimed](https://erdosledger.com/problems/727). Existence alone gives no positive lower density.
+**Arbitrary lengths.** [Erdős Ledger](https://erdosledger.com/problems/396) reports approval of [Elias’s proof of 396](https://conjectures.io/results/ffdec10d-9647-4cb7-a69b-ace4ac5032b5). [Tianyue Dai](https://github.com/Timony2008/erdos-727#result) credits the combination of its governor runs with [the equivalence by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/35c2ccc4faf94e20c17fa3b8bbf6eacd8435cfba/research/erdos-727-factorial-divisibility/consecutive-runs.md) for 727. Dai’s [Lean statements](https://github.com/Timony2008/erdos-727/blob/a5c2dfbca4469cabffe22538d72760ff7800abdf/lean/Theorem727.lean#L18-L27) include arbitrarily long blocks. The Ledger lists [727 as claimed](https://erdosledger.com/problems/727). For each fixed length, [Rahil Banthia](https://github.com/anotb/central-binomial-runs/blob/4369a1b6c0ec7d63c384330ac943abe4e8265591/Runs/Main.lean#L64-L76) later proved positive lower natural density in every fixed arithmetic progression, both for factorial divisibility and for the backward product. The [source credits](https://github.com/anotb/central-binomial-runs/blob/4369a1b6c0ec7d63c384330ac943abe4e8265591/formalization.yaml#L67-L107) and [Palomar record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-21-000124-v1.json) concern the external proofs.
 
 Call $`m`$ a *governor* if it divides $`B(m)=\binom{2m}m`$. How often are two consecutive integers both governors?
 
@@ -33,7 +33,9 @@ The [relative estimate](relative-carries.md) handles any fixed length $`k`$. Sup
 \times \text{weight of these smooth blocks} - o(1),
 ```
 
-where all weights are normalized by the total window weight. For instance the coefficient for three integers and sixth roots is $`11/32`$. Proving that the smooth blocks occupy positive weight on some such windows would suffice when the coefficient is positive. This remains open in general.
+where all weights are normalized by the total window weight. For instance the coefficient for three integers and sixth roots is $`11/32`$. [Dai extracted](https://github.com/Timony2008/erdos-727/blob/a5c2dfbca4469cabffe22538d72760ff7800abdf/lean/Inputs727.lean#L36-L52) a positive lower bound for the smooth-block weight on a family of logarithmic windows from [Elias’s proof](https://conjectures.io/results/ffdec10d-9647-4cb7-a69b-ace4ac5032b5). As [Banthia explains](https://github.com/anotb/central-binomial-runs/blob/4369a1b6c0ec7d63c384330ac943abe4e8265591/paper/runs.tex#L245-L257), [Pouly’s product law](https://github.com/Vulkin-prog/affine-elliott-lean/blob/0ab1014590b54c25ad1ccee5bb29ad43281ac785/ElliottSolution.lean#L98-L108) and Dickman’s estimate give positive ordinary density for these blocks. Partial summation then gives a positive limiting weight on every sequence of such windows.
+
+Pouly’s paper assumes Dirichlet GRH. The [registered Lean proof](https://data.palomar-registry.org/entries/PALOMAR-2026-12-19-000126-v1.json) supplies the [nonvanishing theorem](https://github.com/Vulkin-prog/affine-elliott-lean/blob/0ab1014590b54c25ad1ccee5bb29ad43281ac785/AffineGRH/New/Reduction/OneSidedBound.lean#L242-L252) from Levent Alpöge’s proof in [Anthropic’s edition](https://github.com/Vulkin-prog/affine-elliott-lean/blob/0ab1014590b54c25ad1ccee5bb29ad43281ac785/formalization.yaml#L96-L101).
 
 ## The argument
 
@@ -46,7 +48,7 @@ A pair of smooth integers can still have the wrong base-prime digits. The proof 
 
 ## Verification
 
-Written proofs by OpenAI Codex for Cinna Davis's collection. No Lean formalization. No independent mathematical review. The [finite verifier](verify-transfer.py) checks the local arithmetic and substitutions.
+The proofs in this directory are written proofs by OpenAI Codex for Cinna Davis’s collection. They have no Lean formalization or independent mathematical review. The [finite verifier](verify-transfer.py) checks the local arithmetic and substitutions.
 
 <details>
 <summary>Citation and sources</summary>

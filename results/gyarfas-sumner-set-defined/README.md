@@ -1,6 +1,6 @@
 # Gyárfás–Sumner for edge-stable graphs and shift subgraphs
 
-**Lean status:** partial. [`GyarfasSumnerSetDefined.lean`](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the [theorem for arbitrary set-defined classes](PROOF.md) with no hypotheses and only the standard axioms. The shift-subgraph, edge-stable, algebraic, comb-or-ladder and caterpillar results are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`GyarfasSumnerSetDefined.lean`](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the [theorem for arbitrary set-defined classes](PROOF.md) with no hypotheses and only the standard axioms. The shift-subgraph, edge-stable, algebraic and comb-or-ladder results are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 **Polynomial bound for every edge-stable class.** Fix a finite forest
 $`F`$ and an upper bound $`D`$ on neighborhood Littlestone dimension.
@@ -30,8 +30,7 @@ own piece and keeps the bound polynomial.
 For each fixed dimension, the bound applies to intersection graphs of
 affine lines and to orthogonality graphs of spheres. These give positive
 answers to the line question in Problem 4.1 and all of Problem 4.2 of
-[Davies and Yuditsky](https://doi.org/10.5802/igt.17). The segment question
-in Problem 4.1 remains open here.
+[Davies and Yuditsky](https://doi.org/10.5802/igt.17). Our argument leaves the segment question in Problem 4.1 to the general theorem below.
 
 * [Proof for both families](algebraic/PROOF.md)
 * [Source and scope](algebraic/README.md)
@@ -77,30 +76,13 @@ deleted. Those deletions need not preserve the original equality test.
 * [Source and verification record](shift/AUDIT.md)
 * [Finite checks for the two reductions](shift/check.py)
 
-## Full combs in Hasse diagrams
+## Hasse diagrams and the general theorem
 
-For every fixed path length, sufficiently high chromatic number forces
-an induced path with one extra leaf at **every vertex**, including
-consecutive positions. This gives every caterpillar of maximum degree
-at most three. The case of an arbitrary excluded tree in
-[Davies and Yuditsky, Problem 4.3](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9)
-remains open.
+The earlier [comb-or-ladder argument](hasse/PROOF.md) forces either a comb or a ladder in Hasse diagrams of sufficiently high chromatic number. See the [source comparison](hasse/AUDIT.md) and [checks](hasse/check.py). The [general qualitative theorem](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) also answers the arbitrary-tree question in [Davies and Yuditsky, Problem 4.3](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9).
 
-For graphs that map to a shift graph, **every fixed caterpillar** is
-forced, with no restriction on how many vertices receive the same
-pair of labels. The proof covers multiple leaves per position in this
-case. The [coloring lemma](combs/COLORING.md) controls differences of
-unions of neighborhoods. In a Hasse diagram the proof switches to an
-earlier leaf when a later vertex would spoil the induced tree.
+**Priority correction, 26 December 2026.** [Hodor, Illingworth, Micek and Steiner](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) give the general qualitative theorem. Fix a finite tree and a clique bound. Among finite graphs satisfying the clique bound and excluding that tree as an induced subgraph, the theorem bounds the chromatic number independently of graph order. The authors [credit large language models for the mathematical ideas](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/a6ddb25a09861a21d057407c49386b3de282a165/README.md) and [GPT-6 with OpenAI Codex for formalization](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/formalization.yaml). The linked statement is dated 13 December, before the [14 December comb supplement](https://github.com/1337isnot1337/solved-conjectures/blob/28d7851d71ff25b51720b281d3975f4f1babcff1/results/gyarfas-sumner-set-defined/combs/PROOF.md). A Hasse diagram has no triangle since the long edge would bypass a cover. A graph mapping to a shift graph is triangle-free since the two larger neighbors of a least pair in a putative triangle would have the same first label. In the third case, with spine length $n$ counted in vertices and $`n\ge2`$, the closed-walk balance condition through length $n+3$ includes triangles, which cannot have equal numbers of forward and backward arcs. Thus clique bound two already gives all three qualitative tree consequences of the supplement. For [Erdős 738](https://www.erdosproblems.com/738), compactness supplies finite induced subgraphs of arbitrarily high chromatic number, so an infinite triangle-free graph of infinite chromatic number contains every finite tree as an induced subgraph. The general theorem gives no polynomial dependence in its statement. The earlier polynomial estimates and explicit constructions have separate scope.
 
-* [Proofs of the three caterpillar results](combs/PROOF.md)
-* [Scope, sources and checks](combs/README.md) · [Finite diagnostics](combs/check.py)
-* Earlier [comb or ladder proof](hasse/PROOF.md), [audit](hasse/AUDIT.md) and [tests](hasse/check.py)
-
-The caterpillar supplement has an internal review by a second AI worker. The earlier arguments have author checks only. Only the set-defined theorem has Lean verification.
-The shift-witness Conjecture 1.11 and the [unrestricted Gyárfás–Sumner
-conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320)
-remain outside the conclusions.
+The arguments here have author checks. Only the set-defined theorem has local Lean verification. The shift-witness Conjecture 1.11 remains outside these results.
 
 <details>
 <summary>Credit and citation</summary>
@@ -108,7 +90,7 @@ remain outside the conclusions.
 If you use these results, please credit [Cinna Davis](https://itsdavis.com/)
 and cite the [edge-stable proof](edge-stable/PROOF.md),
 [geometric applications](algebraic/PROOF.md), [set-defined proof](PROOF.md),
-[shift-subgraph proof](shift/PROOF.md) or [Hasse diagram proof](combs/PROOF.md)
+[shift-subgraph proof](shift/PROOF.md) or [comb-or-ladder proof](hasse/PROOF.md)
 you used. For the Hasse result credit OpenAI Codex and Cinna Davis.
 Credit [Davies and Yuditsky](https://doi.org/10.5802/igt.17) for
 the line, sphere and Hasse diagram questions. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)

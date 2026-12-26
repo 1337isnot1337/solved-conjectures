@@ -23,8 +23,8 @@ conjecture for graphs of bounded boxicity*](https://doi.org/10.5802/igt.17),
 [p. 45, Problems 4.1 and 4.2](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9)
 ([arXiv v1, Problems 8 and 9](https://arxiv.org/pdf/2407.16882v1#page=7)).
 The first problem asks two questions. The corollary answers the one
-about lines. The question about segments stays open here, as do the
-different questions about Hasse diagrams and strings in Problem 4.3.
+about lines. The [general qualitative theorem](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) also covers segments and the
+questions about Hasse diagrams and disjointness graphs of plane strings in Problem 4.3.
 The second problem, about orthogonal spheres, is answered in full.
 
 The authors give box intersection graphs as a positive case. They
