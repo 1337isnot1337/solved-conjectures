@@ -1,6 +1,6 @@
 # Source and proof audit for Komornik’s upper gaps
 
-Author check on 12 December 2026. The [written proof](square-pisot.md) is a partial result. No independent mathematical review, external referee report or Lean verification is claimed. The [owner’s review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission.
+Author check on 12 December 2026. The [written proof](square-pisot.md) is a partial result. No independent mathematical review, external referee report or Lean verification is claimed. Lean coverage of the square-Pisot theorem was added later; see [FORMALIZATION.md](FORMALIZATION.md). The [owner’s review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission.
 
 ## Target and attribution
 

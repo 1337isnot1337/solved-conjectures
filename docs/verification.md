@@ -1799,6 +1799,8 @@ python3 -I -B results/komornik-upper-gaps/check-universal.py
 python3 -I -B -O results/komornik-upper-gaps/check-expanding.py
 ```
 
+The Lean module [`KomornikSquarePisot.lean`](../lean/Conjectures/KomornikSquarePisot.lean) proves the square-Pisot theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/komornik-upper-gaps/FORMALIZATION.md).
+
 The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The fourth checks two entire intervals of starting values and 15,345 finite sumsets for the [universal expansion theorem](../results/komornik-upper-gaps/universal-expansions.md). The fifth compares 2,331 window counts with two explicit densities and tests cubic bases on both sides of the threshold for [expanding bases](../results/komornik-upper-gaps/expanding-checks.md). The linked written proofs establish the infinite claims.
 
 ## Audenaert’s two-row norm-compression conjecture
