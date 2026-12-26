@@ -1,0 +1,5 @@
+Let G be any finite simple graph that is claw-free, meaning that among any three distinct neighbors of any vertex, some two are adjacent. The chromatic number of a graph is the least number of colors needed to color its vertices so that adjacent vertices have different colors. Its clique number is the largest size of a set of pairwise adjacent vertices.
+
+For every pair of integers s and t with 2 ≤ s ≤ t, suppose that G has chromatic number exactly s + t − 1 and that its clique number is strictly smaller than its chromatic number. Then there is a set S of vertices such that the graph induced by S has chromatic number at least s and the graph induced by all vertices outside S has chromatic number at least t.
+
+The two parts are disjoint and cover every vertex. Each induced graph retains all edges of G with both endpoints in its part. Edges between the parts are unrestricted. The thresholds may be equal, and either induced graph may exceed its threshold. The empty graph has chromatic number zero, so neither part can be empty.

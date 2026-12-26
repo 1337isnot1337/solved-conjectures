@@ -2,6 +2,15 @@
 
 A solution may use a theorem already proved on Prove2Me. The platform exports its statement as a separate module with a placeholder. The files under `Theorems/` are these interfaces. The table links the corresponding proof files under `Solutions/`. The [goal index](GOALS.md) covers the final submissions.
 
+## Ordered crowns
+
+For the [weighted bound](https://prove2.me/submissions/d715108a-1ed7-4287-a3c8-4cfa0c0a5f7c), @Nickrobbins95 refines the ranks to make them injective and adds all allowed edges. This gives a triangle-free supergraph. A cut that works for the supergraph also works for the original graph. After normalization the two cases meet at edge mass 19/100.
+
+- [Full ordered crowns up to 19/100](https://prove2.me/theorems/54a44cd6-c49a-5b87-8c4b-97722ea6ed43?view=graph) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/Theorems/Thm_Prove2MeErdos23VegaTemplate_badMass_le_of_sparse_crown.lean) · [@Nickrobbins95](https://prove2.me/submissions/8d5d5f9f-eca7-4d9d-a854-4dd413c1a6fc) · 2026-12-26 · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/erdos-23-vega-sparse-crown.lean). SHA-256 `2ecea4bfc0b948263b2667ff4b552c7278b18371a61ef75a45b779f7cecaff85`.
+- [Triangle-free graphs from 19/100 upward](https://prove2.me/theorems/b620fb8e-fc21-5a3f-a09f-116ae594962d?view=graph) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/Theorems/Thm_Prove2MeErdos23VegaTemplate_badMass_le_of_dense_triangleFree.lean) · [@Nickrobbins95](https://prove2.me/submissions/e8ae0a95-8fb2-4ba7-be63-fa1d313bcec0) · 2026-12-26 · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/erdos-23-vega-dense-triangle-free.lean). SHA-256 `cc025c839823534a8d7461480af64c0d7b3be99b0bc2f44a27e72f3de54cb7e8`.
+
+The statement files reproduce the Prove2Me interfaces imported by the [reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/erdos-23-vega.lean). Each proof link gives the separate accepted solution.
+
 ## Lassalle refinement
 
 @quietlantern-001 submitted a [reduction](https://prove2.me/submissions/f76572df-d138-45de-b76c-c5225a1e20d0) on 18 December. The [19 December export](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a/Solutions/hex_f7/hex_10/Sol_Prove2MeLassalleStrictLogConcavity_strict_log_concavity.lean) still lists it as a sketch. On 22 December the [live graph](https://prove2.me/theorems/f71081c5-6f39-509d-b9b1-7ea73b32f217?view=graph) showed it as a proof alongside @vincentmele’s direct solution. The reduction’s code matches the earlier export after restoring the platform import paths. Both lemmas below now have proofs by @vincentmele. The two interfaces in `live/Theorems/` use the original import paths and identify their sources in the header.

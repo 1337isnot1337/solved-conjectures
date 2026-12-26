@@ -4,6 +4,50 @@
 
 A new Lean module proves the [minimum order, uniqueness and cutoff bounds for connected residual graphs](results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md).
 
+## 26 December 2026 — Weighted bipartization for ordered crowns
+
+Prove2Me verified [@Nickrobbins95’s proof](https://prove2.me/submissions/d715108a-1ed7-4287-a3c8-4cfa0c0a5f7c) for every ordered crown with nonnegative vertex weights. The [archive](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns) includes both supporting proofs. The full triangle-free conjecture remains open.
+
+## 27 December 2026 — Lean proof of the symmetric root count results
+
+A new Lean module proves the [results on Erdős’s symmetric root count question](results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the angle distribution results
+
+A new Lean module proves the [limiting orders for small and nearly straight angles](results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the singular radii results
+
+A new Lean module proves the [results on the Erdős–Rényi singular radii question](results/erdos-renyi-singular-radii/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the induced tree result
+
+A new Lean module proves the [induced tree estimates at fixed excess](results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the rearranged dot product results
+
+A new Lean module proves the [full-ray constructions for rearranged dot products](results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
+
+## 26 December 2026 — Repository layout
+
+The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.
+
+## 26 December 2026 — Full independent sets from finite colorings of radius-three balls
+
+The pentagon relation fails after adding uncountably many Cohen reals. A radius-three coloring argument gives the positive relation for every longer odd cycle in ZFC. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md).
+
+## 26 December 2026 — Prescribed Tihany splits in claw-free graphs
+
+The claw-free case of Erdős 628 admits every prescribed split. The proof includes the companion result for cliques of each size and uses the earlier Schläfli rounding theorem. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/CLAW-REVIEW.md).
+
+## 26 December 2026 — How many edges can one line cross?
+
+Three cuts give two crossing inequalities at every edge count. Companion estimates cover the conjecture through $`k=404`$ and the sharp sparse range $`n\ge23k`$. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md).
+
+## 26 December 2026 — How many translates touch each tile?
+
+[OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/TRANSLATES.md) prove the Erdős–Rogers lower bound at every tile of a translative tiling through dimension five and for zonotopes in all dimensions. The same argument gives Dolbilin’s upper bound on facet-dimensional neighbors in this range. The new Lean goal covers the first assertion through dimension five. [Scope and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/REVIEW.md)
+
 ## 26 December 2026 — The sharp finite coloring number at the successor of aleph omega
 
 Erdős and Hajnal’s upper bound is attained at the successor of aleph omega. The construction uses the stationary families of Magidor and Shelah, with earlier transversal work of Shelah and finite graph constructions of Erdős and Hajnal. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md).
@@ -302,7 +346,7 @@ Among the 344 ranked results, 247 have complete Lean proofs, 65 have partial pro
 
 ## 26 December 2026 — Contributors
 
-The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.
+The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.
 
 ## 26 December 2026 — Nineteen external Lean proofs
 
@@ -573,7 +617,7 @@ A [polynomial moment formula](results/erdos-unit-distance-moments/) recovers the
 
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
-The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
+The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/docs/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
 
 ## 22 December 2026 — Lean proof of the exact rate for forbidden distances
 

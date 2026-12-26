@@ -1826,6 +1826,8 @@ The Lean module [`Erdos711DistinctMultiples.lean`](../lean/Conjectures/Erdos711D
 
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
+The [ordered-crown proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#triangle-free-bipartization) cover the general weighted estimate and its sparse improvement. The [Prove2Me record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns) gives the two accepted lemmas used to prove the general estimate.
+
 For the [three-colour proof](../results/erdos-23-vega/THREE-COLOURS.md), read the [switching estimates](../results/erdos-23-vega/THREE-COLOUR-IMBALANCE-MOMENTS.md) and run `python3 results/erdos-23-vega/check_three_colours.py` without optimization. The exact checker verifies strict negativity on 307 orbits of 622,995 coloured samples. The [audit](../results/erdos-23-vega/THREE-COLOUR-AUDIT.md) records the author checks and absence of independent review.
 
 The [domination theorem](../results/erdos-23-vega/DOMINATION-THREE.md) uses the three-colour theorem. Check the five cuts and the weighted sum of the link inequalities in (3). No further computation is required.
@@ -4129,6 +4131,26 @@ The [scoped verification receipt](verification/first-short-proof-lean-batch.md) 
 `WaringGapSymmetryCore.source_symmetry_counterexample` proves the counterexample at each of exponents 64 and 128 with the paper’s uniform cutoff. The [source-matched receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records the exact strict build, all-owned axiom audit and stock-kernel replay. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetryUniform --require WaringGapSymmetryCore.source_symmetry_counterexample --out .candidate-artifacts/waring-gap-symmetry`.
 
 The seven-module source closure of `Conjectures.WaringGapSymmetry` passed strict compilation, all-owned axiom audit (335 declarations, 248 theorems, 108 private declarations, 14 required endpoints), and stock-kernel replay at `1229c35ae49d53008b91239b105c2dd15fdde6af`. The [result-level receipt](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) records the source hashes and exact conjecture scope. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetry --require WaringGapSymmetryCore.not_conjecture10_1 --require WaringGapSymmetryCore.not_reflection_conjecture --out .candidate-artifacts/waring-gap-symmetry`. Package-wide verification is separate.
+
+## Erdős–Weiss’s rearranged dot products
+
+The Lean module [`ErdosWeissDotProducts.lean`](../lean/Conjectures/ErdosWeissDotProducts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
+
+## Erdős–Rényi’s singular radii question
+
+The Lean module [`ErdosRenyiSingularRadii.lean`](../lean/Conjectures/ErdosRenyiSingularRadii.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-renyi-singular-radii/FORMALIZATION.md).
+
+## Conway–Croft–Erdős–Guy’s angle distribution problem
+
+The Lean module [`ConwayCroftAngles.lean`](../lean/Conjectures/ConwayCroftAngles.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).
+
+## Erdős’s symmetric root count question
+
+The Lean module [`ErdosSymmetricRootCounts.lean`](../lean/Conjectures/ErdosSymmetricRootCounts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
+## Erdős–Saks–Sós on induced trees at fixed excess
+
+The Lean module [`ErdosSaksSosInducedTrees.lean`](../lean/Conjectures/ErdosSaksSosInducedTrees.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
 
 ## Erdős–Harary–Klawe on connected residual graphs
 

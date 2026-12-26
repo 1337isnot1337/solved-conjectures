@@ -32,11 +32,11 @@ On the same exponents, suitable coefficients with $`k|c_k|\to1`$ realize every n
 
 There is a further growth constraint if we keep $`n_k-n_{k-1}>\eta^k`$. A fixed upper bound on $`n_k/\eta^k`$ forces all radii to be singular for every unbounded series. For any prescribed bound tending to infinity, however slowly, we can keep the ratio below that bound eventually and still realize a single singular radius with positive nonincreasing coefficients bounded by $`2/k`$. This construction changes both the support and the weights.
 
-OpenAI Codex developed the construction and independently checked the underlying argument. The proof is written mathematics without Lean verification.
+OpenAI Codex developed the construction and independently checked the underlying argument. Both theorems are [proved in Lean](FORMALIZATION.md).
 
 - Proof of both theorems · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/PROOF.md>
 - Source comparison and mathematical review · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-renyi-singular-radii) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-renyi-singular-radii) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

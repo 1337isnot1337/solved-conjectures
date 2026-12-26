@@ -32,7 +32,7 @@ The proof gives the deduction from Young's example in §2, the short constructio
 The source comparison and checks explain the difference between the fixed pair in Question 1 and the universal quantifier in Theorem 2. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/REVIEW.md>
 
 OpenAI Codex developed the examples, checked both constructions in a separate mathematical review and wrote the proof.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-weiss-unbounded-cycle-lengths) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-weiss-unbounded-cycle-lengths) states the joint statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
