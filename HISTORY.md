@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the threshold subgraph bound
+
+A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).
+
 ## 26 December 2026 — The maximum number of isosceles triangles in space
 
 Erdős and Purdy used a circle and its perpendicular axis for the spatial lower bound. Concentration and an exact circle count now give the maximum. The second paper treats orthogonal configurations in higher dimensions. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/REVIEW.md).
