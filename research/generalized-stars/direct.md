@@ -44,9 +44,9 @@ Take a test $`i,j`$ for each permutation of an obstructing relation. [Partition 
 ```
 Again retain a largest common vector of group indices over all orders. These two choices account for $`V`$. [Use separate vertex classes](StarHost.lean) for the coordinates, so each retained row gives a distinct edge.
 
-Suppose a copy exists. Its [root-to-leaf paths](StarRoutes.lean) may realize different permutations of the classes. Choose one realized by [at least a $`1/r!`$ fraction](StarPathCount.lean). Fix its test $`i,j`$, and any prefix through level $`i`$ that occurs in this order.
+Suppose a copy exists. Its [root-to-leaf paths](StarRoutes.lean) may realize different permutations of the classes. [Counting paths](StarPathCount.lean) gives an order realized by at least a $`1/r!`$ fraction. Fix its test $`i,j`$, and any prefix through level $`i`$ that occurs in this order.
 
-Every edge continuing this prefix uses the class designated for position $`j`$ somewhere beyond the prefix. A support of size one would force a common vertex below two distinct children, which is impossible. Otherwise the support has size at most $`D_{ij}/(2r!)`$. Each of those vertices can serve at level $`j`$ on at most $`D_{jr}`$ paths, since it labels just one node. Hence [at most a fraction $`1/(2r!)`$](StarOrder.lean) of the $`D_{ir}`$ continuations use the chosen order. Summing over prefixes contradicts the choice of order. This verifies the path counting argument of [PR 1920](reduction.md#lower-bound), including the small-product case.
+Every edge continuing this prefix uses the class designated for position $`j`$ somewhere beyond the prefix. A support of size one would force a common vertex below two distinct children, which is impossible. Otherwise the support has size at most $`D_{ij}/(2r!)`$. Each of those vertices can serve at level $`j`$ on at most $`D_{jr}`$ paths, since it labels just one node. Hence the [fixed-order bound](StarOrder.lean) allows at most a fraction $`1/(2r!)`$ of the $`D_{ir}`$ continuations to use the chosen order. Summing over prefixes contradicts the choice of order. This verifies the path counting argument of [PR 1920](reduction.md#lower-bound), including the small-product case.
 
 ## A direct construction using all the descendants
 
