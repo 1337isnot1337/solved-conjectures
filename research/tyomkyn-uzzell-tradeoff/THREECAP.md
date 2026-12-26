@@ -43,6 +43,8 @@ As in [the two-part endpoint](ENDPOINT.md), $`\Delta(\min(z,x))`$ is the minimum
 
 for integer $`a`$. By the sum of squared deviations, the second bonus requires $`z\le V+2+O(\sqrt m)`$ and so implies the first. Both vanish at $`\alpha\lt3/4`$ by the strict bound on $`3^\xi\alpha`$.
 
+[Section 5](#5-the-first-loss-beyond-capacity) gives the next transition when $`H`$ exceeds the capacity in this theorem.
+
 ## 1. Construction
 
 Use [Section 1 of TRIPLE.md](TRIPLE.md#1-construction), with independent pivots and row cliques
@@ -140,10 +142,54 @@ Any part-2 and part-3 vertices seeing the same adjacent pivots, at least one an 
 
 Therefore a two-pivot witness can only certify the missing edge to that other part-2 or part-3 vertex, already forced by their contacts. This leaves at most seven single all-$`d`$ users in either part. There are only $`m`$ marks of its label, proving the desired size bound and completing the proof.
 
+## 5. The first loss beyond capacity
+
+Retain the assumptions above except for the bound on $`H`$. Write $`Q=3\cdot3^m+m+\binom m2`$ and $`w=H-Q`$. For $`1\le w\le\rho+m+5`$ we have
+
+```math
+         S=3+5m+H-\mathbf 1_{\{w>\rho+4+\mathbf 1_{\{\rho>0\}}\}}.    \tag{4}
+```
+
+**Construction.** Denote the loss indicated in (4) by $`\lambda`$. Use $`H-\lambda`$ users with balanced parts. The remaining edge budget is $`\tau=\rho+\lambda(m-1)`$. Use the table of Section 1 with $`a=0`$ for $`\tau=0`$, otherwise $`a=1`$. In addition to the all-$`d`$ user of part 2 seeing all pivots, give another such word in part 2 just $`z_1,z_2`$. Add a part-4 user seeing only $`z_3`$, missing all $`b_s`$ and missing only the first of those two part-2 users among other users. In particular the new part-4 user stays adjacent to all the part-3 users even though they share $`z_3`$. The two extra users save one additional edge between them, canceled by the missing pair.
+
+A five-clique containing the new part-4 user would need a part-2 neighbor seeing $`z_3`$, impossible. For the absent $`z_3`$ contact of the new part-2 user, take the new part-4 user and all-$`d`$ users of parts 1 and 3. For the absent contacts of the new part-4 user take $`c_s`$ and all-$`d`$ users in parts 1 and 2, choosing the new one in part 2. Its omissions of $`b_s`$ are blocked by $`z_3`$ and all-$`d`$ users in parts 1 and 3. The preceding witnesses and distinctions persist.
+
+The table and these additions supply $`4+2a`$ places beyond $`Q`$ at cost $`a`$. Use all one- and two-row choices, then $`\max(0,w-\lambda-4-2a)\le \tau-a`$ three-row choices. Fill to $`H-\lambda`$ with ordinary words, splitting across the three active parts counting one all-$`d`$ word in each. The count fits the alphabets. From $`H=\alpha n-\Theta(n/L)`$ and $`H=3\cdot3^m+O(m^2)`$ we have $`n/4-3^m=\Omega(n/L)`$, giving ample room in every part.
+
+**Excluding singleton parts.** The new lower bound differs by at most one from the previous baseline, so the earlier structural estimates apply. In particular $`h_{\mathrm s}\ge H-O(1)`$ and $`v=O(1)`$. Let $`F`$ count core singles seeing a foreign pivot. The sum of the numbers of missing cross pairs above $`m`$ per user is $`O(F)+o(n)`$. Indeed before doubling the pairs of users, counting edges gives
+
+```math
+ \sum_x(\ell_x-m)+e(R_{\mathrm{miss}})
+ \le \lfloor\alpha n L\rfloor-t_4(n)+t_4(N)+Z
+       -(m-1)h+\sum_x(t_x-1).
+```
+
+Here $`R_{\mathrm{miss}}`$ denotes the missing-pair graph of users. The first terms through $`-(m-1)h`$ are at most $`O(2^m+m^2)`$, and every user with multiple contacts is counted in $`F`$, lies outside the core or is nonsingle. Doubling the missing user pairs at most doubles this bound.
+
+It follows that $`F=o(n/L)`$. Otherwise along a subsequence with $`F\ge c'n/L`$ for some $`c'>0`$, one fixed part and contact pattern contains $`s=\Omega(F)`$ such singles. By [the foreign-pivot estimate](WINDOW.md#2-cost-of-using-another-parts-pivot) their mean cross misses are at least $`\log_3 s+(1-\log_3 2)m=m+\Omega(L)`$, contradicting the sum bound. Since only $`o(n/L)`$ vertices lie outside the core, each part has at most $`3^m+o(n/L)`$ users. Thus no nonuser is single.
+
+**Sharpness.** It suffices to consider $`S\ge3+5m+H`$. Equation (3) applies with $`j=d=0`$ by the earlier bound $`h_{\mathrm s}\le H+\omega`$. Section 4 excludes a three-cycle or adjacent pivots and Section 3 gives $`l=v=0`$. Every user is therefore single.
+
+A part-4 user's contacts determine all its omissions. For each contact $`i`$ they must include every mark of the third active label $`a(i)`$ of [TRIPLE.md](TRIPLE.md#3-forced-omissions) and every user there seeing $`z_i`$. No further omission can be witnessed since a clique at $`z_i`$ needs that label. There are at most seven such users. If one sees $`z_3`$ and another pivot, it misses all $`b_s,c_s`$, so $`E\ge m-2`$. Hence $`\rho=E=m-2`$ with no negative saving left for any three-row or larger choice. The bounds of two and four all-$`d`$ types in parts 2 and 3 together with seven part-4 users then give $`w\le11`$, within the threshold in (4) for large $`m`$.
+
+Otherwise the part-2 all-$`d`$ users and a possible part-4 user seeing only $`z_3`$ give at most two places beyond the one part-2 word already counted in $`Q`$. As in [TRIPLE.md, Section 4](TRIPLE.md#4-the-exact-saving), their net saving is at most two. Let $`b`$ count all-$`d`$ users in part 3 and $`y`$ count the other part-4 users with contacts among $`z_1,z_2`$. Let their combined saving after missing user pairs be $`2-\delta`$. By Section 3 we have $`\delta\ge\max(0,b-2)`$. We claim
+
+```math
+                  b+y-1-\delta\le 2+\mathbf 1_{\{\delta>0\}} .
+```
+
+This is immediate for $`y\le1`$. For $`y=2`$ each $`X`$ costs at least $`|X|`$ missing pairs, so $`\delta\ge1`$, enough since $`b\le 2+\delta`$. For $`y=3`$ every nonempty $`X`$ costs $`|X|+1`$ pairs. At least $`b-1`$ sets are nonempty, so $`\delta\ge b`$.
+
+Section 3 and (3) give $`E+\delta\le\rho`$. Counting at most $`E`$ three-row or larger choices, we get $`w\le h_{\mathrm s}-Q\le E+2+(b+y-1)\le \rho+4+\mathbf 1_{\{\rho>0\}}`$, proving (4).
+
+**Both values occur arbitrarily far out.** For each large $`m`$ consider orders from $`n_0=\lceil3\cdot3^m/\alpha\rceil`$ to $`\lfloor n_0(1+2C/(\alpha m))\rfloor`$. Throughout this interval the logarithmic test holds. The expansion of $`L(\alpha-H/n)`$ in [RANKFOUR.md](RANKFOUR.md#interior-coefficients-above-powers) gives $`H-Q=-\Theta(n/L)`$ at the first order and $`H-Q=\Theta(n/L)`$ at the last. By the mean value theorem, the numerator defining $`H`$ increases by $`\alpha m+O(1)`$ per step, strictly between zero and $`m-1`$. Hence $`w`$ takes every intermediate integer. In particular $`w=1`$ gives no loss and $`w=m+4`$ gives a loss of one, independently of the remainder.
+
 ## Checks and scope
 
 Run `python3 -I -B check_threecap.py` from this directory. The [script](check_threecap.py) checks the contact table and the upper bound on the saving for each group size, and tests the cap optimizations over 3,474 size pairs. Its nine graph examples through order 1,091 passed the [integer budget, clique and twin checks](check_triple.py). Every missing pair, 433,079 in total, already had a common triangle.
 
 For example, at $`m=5,\alpha=3/4,n=1017`$ we obtain $`H=652,\rho=3,t=2`$ and $`\Delta(252)=1`$, giving both bonuses in the test. At order 1,091 it uses three users with three double rows, paying the whole remainder for one bonus. At $`m=4,\alpha=3/5`$ the order 573 has $`H=253`$, meeting the capacity with equality. The next order exceeds it.
 
-These finite examples check the ingredients without a small-order optimality claim. This is a written result with the same [core](CORE.md) and [rigidity](WINDOW.md#1-rigidity-of-the-main-choices) inputs of Cinna Davis's project as [TRIPLE.md](TRIPLE.md). The [Lean verification](DOUBLE.md#verification-and-scope) concerns only the selection of representatives. General orders remain open.
+For Section 5 the script enumerates 5,940 contact profiles satisfying the necessary witness conditions tested there, with budgets from zero to $`2m-3`$ for $`13\le m\le22`$. Nine additional graphs through order 1,145 passed the same checks, including 411,427 missing pairs. At $`m=4,\alpha=2/3`$, orders 477 and 478 have the same $`H=258`$ with remainders 0 and 2. The construction uses 257 users and 258 users respectively.
+
+These finite examples check the ingredients without a small-order optimality claim. This is a written result with the same [core](CORE.md) and [rigidity](WINDOW.md#1-rigidity-of-the-main-choices) inputs of Cinna Davis's project as [TRIPLE.md](TRIPLE.md). The [Lean verification in the two-part proof](DOUBLE.md#verification-and-scope) concerns the selection of representatives. The integer counts here are written arguments. General orders remain open.

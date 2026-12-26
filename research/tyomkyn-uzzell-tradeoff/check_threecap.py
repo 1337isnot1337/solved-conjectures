@@ -30,6 +30,8 @@ def contact_checks():
             continue
         value = sum(x.bit_count() for x in xs) + int(3 in ys)
         value -= sum(bool(x & y) for x, y in product(xs, ys))
+        delta = 2 - value
+        assert len(xs) + len(ys) - 1 - delta <= 2 + int(delta > 0)
         best[len(xs)] = max(best[len(xs)], value)
         if (xs, ys) in TABLE:
             # The construction also needs the reverse witnesses.
@@ -75,7 +77,14 @@ def distribute(total, k):
 
 def graph(n, m, a=3, b=4):
     h, rho, t, cost, bonus = test(n, m, a, b)
-    assert h <= 3 * 3**m + m + comb(m, 2)
+    surplus = h - (3 * 3**m + m + comb(m, 2))
+    assert surplus <= rho + m + 5
+    if surplus > 0:
+        assert bonus == 0
+        loss = int(surplus > rho + 4 + int(rho > 0))
+        h -= loss
+        rho += loss * (m - 1)
+        t = int(rho > 0)
     total = n - 3
     sizes = distribute(total, 4)
     if bonus == 2:
@@ -114,7 +123,7 @@ def graph(n, m, a=3, b=4):
                 deleted.add(frozenset((v, row[letter])))
         return v
 
-    xs, ys = TABLE[t] if bonus == 2 else ([3], [])
+    xs, ys = TABLE[t] if bonus == 2 or surplus > 0 else ([3], [])
     x_users = {x: add(2, x | 4, "d" * m) for x in xs}
     y_users = {y: add(3, y, "c" * m) for y in ys}
     for x, y in product(xs, ys):
@@ -122,6 +131,10 @@ def graph(n, m, a=3, b=4):
             deleted.add(frozenset((x_users[x], y_users[y])))
 
     extra = max(0, sizes[0] - 2 * m - 1 - 3**m - m) if bonus else comb(m, 2)
+    if surplus > 0:
+        add(1, 3, "d" * m)
+        fourth = add(3, 4, "b" * m)
+        extra += max(0, surplus - loss - 4 - 2 * t)
     options = [rowset for k in [1, 2, 3] for rowset in combinations(range(m), k)]
     assert m + extra <= len(options)
     for pattern in options[:m + extra]:
@@ -136,7 +149,9 @@ def graph(n, m, a=3, b=4):
         counts[2] = sizes[2] - used[2] - 1
         free.remove(2)
     # When part 3 is uncapped, include its all-d user in the even split.
-    left = h - (0 if 2 in free else len(xs)) - len(ys) - m - extra - sum(counts)
+    left = h - (len(xs) - int(2 in free)) - len(ys) - m - extra - sum(counts)
+    if surplus > 0:
+        left -= 2  # One additional user in each of parts 2 and 4.
     for i, count in zip(free, distribute(left, len(free)), strict=True):
         counts[i] = count - int(i == 2)
 
@@ -159,7 +174,9 @@ def graph(n, m, a=3, b=4):
             (required if forced else spare).append((mask, w))
         assert len(required) <= counts[i] <= len(required) + len(spare), (n, i, counts)
         for mask, word in (required + spare)[:counts[i]]:
-            add(i, mask, word)
+            vertex = add(i, mask, word)
+            if surplus > 0 and i == 1 and mask == 7:
+                deleted.add(frozenset((vertex, fourth)))
     for i, p in enumerate(parts):
         rest = p[used[i]:]
         if (i == 0 and bonus) or (i == 2 and bonus == 2):
@@ -173,10 +190,40 @@ def graph(n, m, a=3, b=4):
             if frozenset((x, y)) not in deleted:
                 g.join(x, y)
     paid = cost if bonus == 2 else max(0, extra - comb(m, 2))
+    if surplus > 0:
+        paid += t
     assert paid <= rho and len(expected) == 3 + 5 * m + h + bonus
     assert g.deficit() == exact_budget(n, a, b) - rho + paid
     assert g.finish(0, expected) == g.deficit()
     return n * (n - 1) // 2 - turan(n, 4) + g.deficit()
+
+
+def transitions():
+    # At fixed m, maximize H minus the ordinary and one/two-row allowance,
+    # counting all admissible contact profiles and charging the remaining
+    # spare edges for three-row users. Take m large enough for the step.
+    options = []
+    for flags in product(range(2), repeat=13):
+        second = [4 * i for i in range(2) if flags[i]]
+        third = [i for i in range(4) if flags[2 + i]]
+        fourth = [i for i in range(1, 8) if flags[5 + i]]
+        if 0 in second and not any(y & 4 for y in fourth):
+            continue
+        if any(not any(y & bit and not y & x for y in fourth)
+               for x in third for bit in [1, 2] if not x & bit):
+            continue
+        gain = sum(1 + x.bit_count() for x in second) + sum(x.bit_count() for x in third)
+        gain += sum(y.bit_count() - 1 for y in fourth)
+        gain -= sum(bool(x & y) for x, y in product(second + third, fourth))
+        mixed = sum(y > 4 for y in fourth)
+        slots = len(second) + len(third) + len(fourth) - 2
+        options.append((slots, 4 - gain, mixed))
+    for m in range(13, 23):
+        for budget in range(2 * m - 2):
+            best = max(slots + budget - cost - m * mixed
+                       for slots, cost, mixed in options if cost + m * mixed <= budget)
+            assert best == 4 + budget + int(budget > 0)
+    return len(options)
 
 
 if __name__ == "__main__":
@@ -189,3 +236,8 @@ if __name__ == "__main__":
     assert test(573, 4, 3, 5)[0] == 253 and test(574, 4, 3, 5)[0] == 254
     assert test(1017, 5) == (652, 3, 2, 3, 2)
     assert test(1091, 5)[-1] == 1 and test(1092, 5)[-1] == 0
+    print("Contact profiles", transitions())
+    orders = [476, 477, 478, 479, 480, 481, 482, 485]
+    assert [test(n, 4, 2, 3)[:2] for n in orders[:3]] == [(257, 0), (258, 0), (258, 2)]
+    steps = [(n, 4, 2, 3) for n in orders] + [(1145, 5)]
+    print("Step graphs", len(steps), "nonedges", sum(graph(*case) for case in steps))
