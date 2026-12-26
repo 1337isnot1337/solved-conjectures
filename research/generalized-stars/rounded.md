@@ -7,6 +7,8 @@ and for four-cliques in a triple system with pair degrees at most five.
 Every optimizer in either problem comes from deleting one point of a
 Steiner system $`S(2,7,49)`$.
 
+See also [equality for all remainders](residues.md), [higher host ranks](ranks.md), [large orders](asymptotic.md) and the [pair correction](pairs.md).
+
 ## The rounded bound
 
 Let $`E`$ be a family of $`r`$-sets on $`n`$ points, with $`1\le i\le n`$ and
@@ -56,7 +58,7 @@ conjecture proved by [Chase](https://doi.org/10.19086/aic.16788) using
 their reduction. We give the counting argument directly for the family,
 following [Chao and Dong](https://doi.org/10.37236/10972),
 [Theorem 1 and Lemma 2](https://arxiv.org/pdf/2201.05181v2#page=1),
-to track equality.
+to track equality. For the graph equality case see [Chakraborti and Chen, Theorem 1.2](https://arxiv.org/pdf/2003.07943#page=2) when the remainder supports a clique and [Zhao and Peng, Lemma 2.10](https://arxiv.org/pdf/2608.25746v1#page=10) for the graph covered by its cliques. See also the [existing Lean development of the graph bound](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Combinatorics/ExtremalGraphTheory/MaxDegreeCliques.lean#L11-L32).
 
 Let $`h_v`$ count edges meeting $`C_v`$. We claim
 ```math

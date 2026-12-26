@@ -50,6 +50,50 @@ def verify(q, k, d, i):
     print((n, d, i), len(edges), len(links), tagged_ceiling(n, d))
 
 
+def check_pair_maximum(blocks, n, t, r, s, maximum):
+    """Search the host using the two least vertices of each candidate."""
+    vertices = sorted(set().union(*blocks))
+    assert len(vertices) == n
+    pairs = Counter(p for b in blocks for p in combinations(b, 2))
+    assert pairs == dict.fromkeys(combinations(vertices, 2), 1)
+    host = {e for b in blocks for e in combinations(b, s)}
+    expected = {f for b in blocks for f in combinations(b, r)}
+    support = {p: set() for p in pairs}
+    degree = Counter()
+    for e in host:
+        for p in combinations(e, 2):
+            support[p].update(set(e) - set(p))
+            degree[p] += 1
+    assert max(degree.values()) == comb(t, s-2)
+    found = set()
+    for (x, y), remaining in support.items():
+        # Every further vertex must lie in a host edge through this pair.
+        for tail in combinations(sorted(z for z in remaining if y < z), r-2):
+            f = (x, y) + tail
+            if all(e in host for e in combinations(f, s)):
+                found.add(f)
+    assert found == expected
+    a, b = divmod(n-1, t+1)
+    assert len(found) == maximum
+    assert maximum*r == n*(a*comb(t+1, r-1) + comb(b, r-1))
+    print(f"On {n} points found {maximum} cliques of size {r} at host rank {s}.")
+
+
+def check_translates():
+    starter = [0, 1, 3, 8, 14]
+    long = [sorted((x+y) % 23 for x in starter) for y in range(23)]
+    leave = [sorted([y, (y+4) % 23]) for y in range(23)]
+    check_pair_maximum(long + leave, 23, 3, 4, 3, 115)
+
+    # Index (x, y) as x + 8*y in the two six-point starters.
+    starters = [[0, 1, 10, 17, 22, 44], [0, 2, 8, 26, 41, 61]]
+    long = [sorted(((z % 8 + x) % 8, (z // 8 + y) % 8) for z in base)
+            for base in starters for x, y in product(range(8), repeat=2)]
+    short = [sorted((x+i, y+j) for i, j in product([0, 4], repeat=2))
+             for x, y in product(range(4), repeat=2)]
+    check_pair_maximum(long + short, 64, 4, 4, 3, 1936)
+
+
 def check_deleted_plane():
     """Reconstruct the host, then find its four-cliques independently."""
     lines = [[(x, (a*x + b) % 7) for x in range(7)]
@@ -57,6 +101,7 @@ def check_deleted_plane():
     lines += [[(x, y) for y in range(7)] for x in range(7)]
     lines = [sorted(set(line) - {(0, 0)}) for line in lines]
     assert Counter(map(len, lines)) == {7: 48, 6: 8}
+    check_pair_maximum(lines, 48, 5, 6, 4, 344)
     host = {e for line in lines for e in combinations(line, 3)}
     edges = {e for line in lines for e in combinations(line, 4)}
     assert (len(host), len(edges)) == (1840, 1800)
@@ -73,6 +118,7 @@ def check_deleted_plane():
 
 if __name__ == "__main__":
     check_deleted_plane()
+    check_translates()
     verify(7, 7, (2, 2, 2), 2)
     verify(7, 7, (1, 2, 3, 1), 3)
     verify(7, 5, (2, 2, 1), 2)

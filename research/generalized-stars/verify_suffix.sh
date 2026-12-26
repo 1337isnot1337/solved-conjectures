@@ -27,7 +27,7 @@ for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
     lean -j1 -M2200 -DwarningAsError=true -o "$module.olean" "$module.lean"
 done
-lean -j1 -M2200 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
 import StarMaxima
