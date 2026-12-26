@@ -1,6 +1,6 @@
 # Mirror disagreements on tied intervals in Erdős #36
 
-**Partial theorem. Independent review pending.** Consider a balanced word with peak below half the size of a color class. Suppose all cells can move inward together without increasing any maximizing overlap to first order. We give a directed graph on just the cells that disagree with their reflections. If two specified sets are disconnected in the indicated direction, the full real peak can be lowered. This excludes finite attainment. For a move by distance exchanges we specify which vectors must come from the original distance columns.
+**Partial theorem. Internally reviewed.** Consider a balanced word with peak below half the size of a color class. Suppose all cells can move inward together without increasing any maximizing overlap to first order. We give a directed graph on just the cells that disagree with their reflections. If two specified sets are disconnected in the indicated direction, the full real peak can be lowered. This excludes finite attainment. For a move by distance exchanges we specify which vectors must come from the original distance columns.
 
 The criterion allows any number of consecutive maximizing shifts, on both signs, with no bound on their spread. It includes a simple case where the middle of the board is symmetric. Conversely, in the absence of a strict separation of some red and blue cells by a stationary probability, a finite minimizer would have to carry a specific flow through the graph. Neither alternative has been excluded in general.
 
@@ -128,7 +128,7 @@ If (1) holds, a simultaneous strict interior sign from any vector would suffice 
 ```math
 G(x)=\int \big(b(x+y)-a(x-y)\big)\,d\nu(y)
 ```
-is continuous. On every open cell $`i`$ its derivative equals $`\sum_e\pi_e H_k(i)=0`$ by integrating each translated step function on a unit interval. It is constant on the whole board. Hence the integrated first variation vanishes on every bounded, balanced perturbation. The law is supported on real maximizers. In particular the interval masses must also meet [Ercan, Theorem 14.6](https://hexagonmath.org/pdf/2612.07534v1#page=49) after rescaling distances by $`n`$ and centering the board. This last observation uses that preprint and is not needed for the graph argument.
+is continuous. On every open cell $`i`$ its derivative equals $`\sum_e\pi_e H_k(i)=0`$ by integrating each translated step function on a unit interval. It is constant on the whole board. Hence the integrated first variation vanishes on every bounded, balanced perturbation. The law is supported on real maximizers. At a minimizer of the unrestricted problem the interval masses must also meet the first four rows of [Ercan, Theorem 14.6](https://hexagonmath.org/pdf/2612.07534v1#page=49) after rescaling distances by $`n`$ and centering the board. The last row assumes an even source. This last observation uses that preprint and is not needed for the graph argument.
 
 Give **each arc** of $`\mathcal A_e`$ weight $`\pi_e`$. Write $`f`$ for this flow, with divergence outgoing minus incoming and $`\mathbf e_i`$ a coordinate vector. Then
 ```math
@@ -180,6 +180,6 @@ Take `010010001111111010101100001100`. All 30 cells are maximizing endpoints. He
 =(3,2,2,2,1,2,1).
 ```
 
-Run `python3 -I -O -B check_mirror_paths.py` here. The script also checks the mirror identity on an antisymmetric basis and the reachability rule for every balanced word through fourteen cells. The general argument is a written proof with independent review pending. No Lean verification is claimed.
+Run `python3 -I -O -B check_mirror_paths.py` here. The script also checks the mirror identity on an antisymmetric basis and the reachability rule for every balanced word through fourteen cells. A [separate internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2934#issuecomment-8081706323) checked the written argument and both examples, including a direct reconstruction at every fine knot on 26 cells. No Lean verification is claimed.
 
 **Scope and comparison.** [Fang](https://hexagonmath.org/pdf/2612.00872v1) treats fixed-mean subdivisions. The cited earlier repository results supply the incidence and pulse constructions. [Ercan, sections 6–7 and 14](https://hexagonmath.org/pdf/2612.07534v1) discusses stationary probabilities and endpoint restrictions. The directed graph, mirror correction and flow above address tied intervals for binary words. The published moment reconstruction concerns approximation of the limiting constant. The unrestricted exchange and finite attainment questions remain open. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278)
