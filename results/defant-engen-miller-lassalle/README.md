@@ -4,7 +4,7 @@
 
 **Lean status:** full. The stack-sorting counts agree with the coefficient recurrence. The uniform estimate and the checked finite ranges prove the original log-concavity conjecture and strict inequality at every interior index. [Lean source](../../lean/Conjectures/LassalleComplete.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#lassallecomplete)
 
-**External Lean proof.** [pmaster’s formal proof](https://github.com/lefttosolve2/open-math-agents/pull/143556) adapts Davis’s analytic and finite-row framework. It supplies a Bessel-free proof and a combinatorial bridge, proves the strict quotient inequality and deduces the weak form of Conjecture 7.1. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
+**External Lean proof.** [pmaster’s formal proof](https://github.com/lefttosolve2/open-math-agents/pull/143556) adapts Davis’s analytic and finite-row framework. It supplies a Bessel-free proof and a combinatorial bridge, proves the strict quotient inequality and deduces the weak form of Conjecture 7.1. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md). [Statement](../../integrations/mission-proofs/open-math-agents/OMAStatements/S_arxiv_1809_01340.lean) · [Lean proof](../../integrations/mission-proofs/open-math-agents/OMAProofs/P_arxiv_1809_01340.lean) · [Sources and checks](../../integrations/mission-proofs/OTHER-SOURCES.md#open-math-agents)
 
 - [Complete proof](PROOF.md)
 - [Independent audit and earlier work](AUDIT.md)
