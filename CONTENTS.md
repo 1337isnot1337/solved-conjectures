@@ -378,6 +378,24 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | For $`n\ge6`$ planar points with a noncollinear triple, the least ratio of largest to smallest positive triangle area is $`\lfloor(n-1)/2\rfloor`$. Up to affine maps, all extremizers lie in two parallel rows except a centered regular hexagon at seven points and a square grid at nine. | Not formalized | [Sharp value and attainment](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/PROOF.md) · [Equality classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/EQUALITY.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md) |
 
+## How often the Lebesgue function is large
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s interpolation length problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) | For every $`0<b\le2`$, the largest $`c`$ guaranteeing length at least $`b`$ where $`L_X>c\log n`$ for every row of $`n`$ nodes in $`[-1,1]`$ is $`(2-b)/\pi`$. The Chebyshev roots give a strictly larger limiting length than the infimum at every interior level. | Not formalized | [Sharp lengths and constructions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/REVIEW.md) |
+
+## Prescribing critical points in the unit disk
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | Every list of $`n\ge1`$ points in the closed unit disk occurs as the critical points of a polynomial of degree $`n+1`$ with all roots of modulus at most $`\sqrt3`$. The antipodal pair forces this sharp uniform radius. | Not formalized | [Root radius and degree estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/REVIEW.md) |
+
+## Maximal power sums on the unit circle
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s aggregate power-sum question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) | For every sequence on the unit circle, the sum over $`1\le k\le n`$ of the maximum modulus of the $`k`$th power sum over the first $`n`$ prefixes exceeds $`n\log n/(2\pi)`$. A companion proof gives the exact weighted minimum for limit superiors. | Not formalized | [Prefix bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/PROOF.md) · [Sharp limsup theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/SHARP.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |
