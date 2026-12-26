@@ -5,7 +5,7 @@ from itertools import combinations, product
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_cyclic_propagation import endpoint_counts, exchange
+from check_cyclic_propagation import endpoint_counts, exchange, slope
 from check_cyclic_timing import setup
 from check_plateau_exchanges import correlate_heights, require
 
@@ -17,13 +17,18 @@ def path(a, info):
     eta = 128 * length
     scale = 4 * eta * eta
     large = 32 * length
+    extra = {}
     exceptional = set()
     for k in contacts:
         v = radius[k]
         j = -k
         if k < 0 and v and not g[v] and g[j + v] == 2 and deficit(k, v + 1) == 1:
             if not any(g[i] * g[v - 1 - i] for i in range(v)):
-                return None
+                p = next(i for i, z in enumerate(g) if z < 2)
+                if any(g[v : v + p + 1]):
+                    return None
+                extra[v + 1] = length - v - p - 1
+                continue
             exceptional.add(k)
     raw = {}
     for s in range(1, depth + 2):
@@ -42,6 +47,8 @@ def path(a, info):
 
         add(2 * s, scale)
         add(2 * (length - s), q)
+        if s in extra:
+            add(2 * extra[s], scale // 8)
         if s == 1 and g[1] == 0:
             for j in range(1, length - 1):
                 add(2 * j, scale // eta)
@@ -211,6 +218,12 @@ def examples():
     a = list(map(int, "1000000011101001111000101011110110"))
     info = setup(a)
     require(info[6] and path(a, info) is None, "remaining case")
+    require(
+        max(info[4].values()) == 2
+        and info[4][-6] == 2
+        and slope(a, -6, exchange(a, 6)) < 0,
+        "last direction",
+    )
     red = [3 * v for v in a]
     for i in range(len(a) - 7):
         delta = a[i + 7] - a[i]
@@ -220,6 +233,11 @@ def examples():
         min(red) >= 0 and max(red) <= 3 and sum(red) == 3 * sum(a), "alternate move"
     )
     require(9 * info[0] - max(correlate_heights(red, 3)) == 5, "drop of 5/9")
+    a = list(map(int, "10000000111000111100010011111110"))
+    info = setup(a)
+    require(info[3][:4] == [2, 0, 0, 0] and info[4][-6] == 2, "long variant")
+    require(2 * (len(a) - 4) in path(a, info)[1][3], "additional column")
+    print("long variant", replay(a, info, 2**40))
 
 
 if __name__ == "__main__":

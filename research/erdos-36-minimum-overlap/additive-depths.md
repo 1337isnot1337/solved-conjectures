@@ -166,6 +166,25 @@ For $`r=1`$, twice this midpoint coefficient divided by $`\alpha_1^2`$ is
 ```
 For $`r\ge2`$ twice the coefficient is $`A_*-\alpha_1\alpha_r N(X_r,y)(j)`$. Since $`|X_r|\le3`$ and $`|y|\le2\eta`$ entrywise, the error is at most $`12L\eta M^2`$, smaller than (7). Thus every tied midpoint falls strictly. All remaining half-grid knots have original slack. The new overlap is affine between successive half-grid knots, proving the theorem.
 
+## Two further ways to handle a missing sum
+
+**A longer exchange at the same step.** Let $`p`$ be the first positive depth with $`g_p\lt2`$. In place of (2) at an exceptional radius $`r`$ it suffices to have
+```math
+ g_r=g_{r+1}=\cdots=g_{r+p}=0 .
+ \tag{10}
+```
+In particular this handles some words with many consecutive zeros. Whenever (2) fails and (10) holds add $`V_{L-r-p-1}/8`$ to $`X_{r+1}`$, once per such radius. All other exceptional radii must satisfy (2) or (10).
+
+Indeed $`p\le r`$ and $`2r+1\le L-1`$. This exchange pairs left depth $`t`$ to right depth $`r+p-t`$ for $`0\le t\le r+p`$. Both bits agree if $`t\lt p`$ or $`t>r`$. Consequently the exchange acts only at depths $`p`$ through $`r`$. At depth $`r`$ its left and right values before division by eight are $`a_{e-p}`$ and $`-b_p`$. Their absolute values sum to $`2-g_p>0`$.
+
+At contacts of radius greater than $`r`$ the slope vanishes by the zero blocks. At radius $`r`$ only the last two entries can contribute. On the positive side the cost is at most $`2/8`$ against a strict slope of size at least one, since $`g_r=0`$. On the negative side the contribution is nonpositive and at an exceptional contact it is $`-(2-g_p)/8`$. At smaller radii the earlier leading term has already acted.
+
+Here are the product details for using several such additions. At a contact of radius $`v`$ an addition in column $`s`$ paired with an original column $`i`$ gives zero if $`i+s\le v`$. Its partners and both neighbors used by the original column are in the constant blocks. At a remaining exceptional contact with $`i+s=v+1`$ the same holds except at depth $`s-1`$, where the outer neighbors at magnitude $`j+v`$ give values $`1,-1`$ for the original column on the two sides. Hence the product contributes nonnegatively to the autocorrelation. Two additions cannot meet at those separations since each occupies only depths up to its index minus one, and $`v+1\le j\le L-v-1`$. The odd cross terms in (9) still vanish by the same blocks and the bound $`|X_s|\le3`$ still holds. Thus the proof applies with the stated change.
+
+**A last direction.** More generally let $`r`$ be the least exceptional radius still untreated. Collect every untreated contact at that radius, every other exceptional contact at that radius, and **all** contacts of larger radius. It suffices to find an ordinary native direction strictly lowering those contacts to first order. This is automatic for at most two such contacts by the [two-contact theorem](two-active-distances.md).
+
+Indeed truncate the construction after $`X_{r+1}`$. Substitute $`t=u^2`$ and add $`u^{4r+7}`$ times that direction. All contacts of smaller radius have already fallen, as have all nonexceptional contacts of radius $`r`$. At remaining contacts all the earlier coefficients vanish and the new slope precedes every possible product. The same comparison applies at midpoints, using (8) and (9) and averaging the new endpoint slopes. An added inward column preserves the first inward sign. This argument needs no information about the signs of products at the untreated radius.
+
 ## Examples and reproduction
 
 The [checker](check_additive_depths.py) computes the leading coefficients directly from the half-cell exchanges at all original maximizing knots and midpoints. It also checks (4) and (6) on all 256 binary words of length eight, using both endpoint values 0 and 1 for each long coefficient. The identities are affine in each coefficient separately. It checks all 178 words through twenty cells in the below-one case left by the earlier above-one argument, including the four requiring an exceptional transfer there. The following words have every cell in a maximizing pair.
@@ -186,6 +205,6 @@ At $`t=2^{-40}`$ the checker constructs the actual nonnegative coefficients for 
 | C | 10 | −8 | 8 |
 | D | 12 | −19, −18 | 18 |
 
-D has ten consecutive negative contacts. Its exceptional radii are three and four. The respective sums in (2) can use $`0+2`$ and $`1+2`$. In contrast, the word `1000000011101001111000101011110110` fails (2) at radius two since $`g_1=g_2=0`$. Distance seven with weight one third still lowers its raw peak by $`5/9`$. None of these examples is evidence of an obstruction to all exchanges.
+D has ten consecutive negative contacts. Its exceptional radii are three and four. The respective sums in (2) can use $`0+2`$ and $`1+2`$. In contrast, the word `1000000011101001111000101011110110` fails (2) at radius two since $`g_1=g_2=0`$. The only exceptional contact there is $`-6`$, of maximum radius, so the last-direction argument applies with $`V_6`$. Distance seven with weight one third also lowers its raw peak by $`5/9`$. On `10000000111000111100010011111110` the first four values of the end statistic are 2,0,0,0. The radius-two exception fails (2) and satisfies (10). The checker verifies the extra long exchange in (3) on this word. None of these examples is evidence of an obstruction to all exchanges.
 
 Run `python3 -I -O -B check_additive_depths.py` with Python 3.12 in this directory. These are author checks of the construction. The case where (2) fails, words without the initial weak mixture and the general problem of [Erdős #36](https://github.com/1337isnot1337/solved-conjectures/issues/1278) remain open in general.
