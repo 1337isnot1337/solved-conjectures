@@ -1,6 +1,6 @@
 # Shrinking strips and the rate of descent in Erdős #36
 
-**Partial theorem. Independent review is pending.** On every finite balanced partition, at any real distance cap, we characterize the best limiting drop in peak per unit of total color change. We give finite approximations with an explicit error bound. The formula includes several distances at which the exchange vanishes, even if a whole interval of distances does nothing.
+**Partial theorem. Independent review is pending.** On every finite balanced partition, at any real distance cap, we characterize the best limiting drop in peak per unit of total color change. At prescribed integral change $`X`$ the rate differs from its limiting value by $`O(\sqrt X)`$. Finite tests with $`p^2`$ strip widths approximate the limit to within $`(10L+8)/p`$ on $`L`$ cells. The formula includes several distances at which the exchange vanishes, even if a whole interval of distances does nothing.
 
 The distinction between small total change and small height change matters for finding improvements. On the word
 ```text
@@ -96,45 +96,58 @@ $`|H|\le 2N`$, using $`u=0`$ for a lower bound.
 ```
 Finite atomic measures suffice for the supremum. If the rate is positive, fixed distances and finitely many distances approaching null integers lower the peak for all sufficiently small $`t>0`$. The construction uses only ordinary nonnegative exchanges. For rational caps, [finite tests with explicit error](#finite-approximation-with-an-error-bound) approximate (3) to any desired accuracy.
 
-### Constructing exchanges
+### Clipping wide strips
 
-Use $`v_t=(w_t+t d)/(1+t\|d\|_\infty)`$. This preserves the box and has size $`t N+O(t^2)`$. The normalization changes the overlap by $`O(t^2)`$ uniformly, since it changes the profile by that much in integral norm and all heights stay bounded. The quadratic terms involving $`t d`$ are also $`O(t^2)`$. On $`|x-k|\le 2tY`$ the rescaled excess over $`m`$ therefore equals the first expression in (2) up to $`O(t)`$, using the Lipschitz bound for $`B_d`$.
+We may normalize to $`N=1`$ by multiplying all widths and $`d`$ by the same factor. This scales $`H`$ by that factor too, after rescaling $`u`$ in (2). On these normalized data $`d`$ has bounded supremum norm and $`B_d`$ has bounded Lipschitz constant, uniformly for the fixed board and cap. This follows from the finite grid of non-null columns and additivity of size.
 
-In the remaining middle of every maximizing interval the strip contribution is the constant in the second list. There $`B_d`$ reaches its maximum at a grid point or a truncated endpoint, the latter covered by the first list. On a side leaving a contact with positive deficit, beyond the strips the old overlap falls at speed at least one and the linear correction $`t B_d`$ has Lipschitz constant tending to zero. Thus up to a fixed small neighborhood boundary its maximum with the strip term is at the near end. Away from all contact neighborhoods and all maximizing intervals there is fixed slack. These observations give $`P(v_t)=m+t H+O(t^2)`$. This proves one inequality in (3).
-
-### Capturing arbitrary concentrations
-
-Take any sequence of feasible moves with $`X\to0`$. We may assume $`X>0`$. In fixed disjoint neighborhoods of the null integers the non-null distances have coordinates $`s=j+e y`$ as above. Take the neighborhood radii below $`1/8`$. Only the portions with $`N(s)>0`$ matter. There $`N(s)=y N(j+e)\ge y`$. The weight elsewhere is $`O(X)`$ since the remaining non-null portions are bounded away from the zero set.
-
-We can split $`v=w+z`$, where $`w`$ uses those sides through width $`b`$, so that
+For real $`p\ge1`$ define $`H^{[p]}`$ by restricting the first list to $`|u|\le p`$ and retaining the full second list. Replace every width $`y>p`$ by $`p`$, without changing its weight. Transfer the excess to the fixed distances as follows. For each pair $`(j,e)`$ project
 ```math
-b\to0,\qquad X/b\to0,\qquad bM=o(X),
+\frac1t\int_{y>p} V_{j+e t(y-p)}\,d\mu_{j,e}(y)
+```
+to the fixed grid and add the result to $`d`$, using any sufficiently small $`t>0`$. Denote the new maximum by $`H'`$. The new data have the same size one, satisfy the height bounds and obey
+```math
+H'\le H^{[p]}+8/p\le H+8/p .
 \tag{4}
 ```
-with $`M`$ the total weight used by $`z`$. Indeed take the dyadic $`b`$ in $`[X^{2/3},X^{1/3}]`$. For each width $`y`$ the sum of the $`b\lt y`$ is at most $`2y`$. Thus the sum of $`bM`$ over the choices is $`O(X)`$, and the number of choices tends to infinity. Choose one minimizing $`bM`$. In particular $`M=o(1)`$.
 
-Use the measures in $`w`$ with their actual widths as the strip data, so $`Y=b`$. Inward signs give the height bound. Project $`z`$ to the fixed grid to obtain $`d`$, so $`N=X`$. All quadratic terms involving $`z`$ together have absolute value at most $`4MX=o(X)`$ by $`\|z\|_\infty\le2M`$. For $`|u|\le 2b`$ we have
+Indeed, every removed part of a strip has depths between $`t p`$ and $`t y`$ from its cell edge. For $`|u|\le p`$ at lag $`k+t u`$ the linear kernel on this removed part samples exactly the same pair of colors as at lag $`k`$, up to endpoints. It is constant on that cell at lag $`k`$. Thus the removed part contributes precisely the same linear term as the equal-width replacement at lag $`k`$. At each fixed interior grid point all the strips sample constant colors on each side of every cell, so the replacement preserves those linear terms too. Projection preserves all the indicated values and the size. Clipping only reduces absolute heights in the strip data.
+
+The removed weight comes from widths above $`p`$, of total weight at most $`1/p`$ by the size constraint. Hence the change in strip height is at most $`1/p`$ and the rescaled quadratic changes by at most $`2/p`$, expanding the difference of the two products. For either set of strips and any $`|u|\ge p`$ we also have $`|q_k(u)|\le4/p`$. In the rescaled coordinates the two factors at lag $`k+t u`$ are at depths from their respective cuts with sum at least $`|u|`$. Only cuts separated by $`k`$ can pair for sufficiently small $`t`$. At least one depth is at least $`p/2`$, where absolute height is at most $`2/p`$ by the same weight estimate. Bound that factor by its height and integrate the other, summing the two choices. For the clipped strips the linear term is constant separately on each tail starting at $`\pm p`$ since every width is at most $`p`$. The deficit cannot decrease outwards. Comparison with the original value at $`p`$ or $`-p`$ now costs at most $`8/p`$ in the quadratic. This proves (4).
+
+### Exchanges at a prescribed size
+
+In fact, writing $`S`$ for the right side of (3), we have
 ```math
-|B_z(k+u)-B_d(k)|\le 4(L+1) M |u|=o(X).
+\sup_{\|v\|_1=X}\frac{m-P(v)}{X}= S+O(\sqrt X)
+\qquad (X\downarrow0)
 ```
-This follows by translating the two original colors, each of total variation at most $`L+1`$, and using exact projection at $`k`$.
+over feasible ordinary exchanges. The constants may depend on the word and cap. This also proves (3). Use $`p=X^{-1/2}`$ in both directions.
 
-Consequently the actual excess over $`m`$ at $`k+u`$ equals the first expression in (2) up to $`o(X)`$. Here the strip rescaling identities hold at scale one since $`4b\lt1`$. Every fixed interior grid point of a maximizing interval is eventually outside the boundary neighborhoods. At each of these points the excess is the second expression up to $`o(X)`$. Thus $`P(v)\ge m+H-o(X)`$. This proves the converse even for an arbitrary sequence of measures and arbitrarily many scales.
+**Construction.** Start with any normalized data and apply (4), so that all widths are now at most $`p`$. In this paragraph use $`w_t,d,H`$ for these clipped data. Set
+```math
+t=\frac{X}{1-X\|d\|_\infty},\qquad
+v=\frac{w_t+t d}{1+t\|d\|_\infty}.
+```
+The move has size exactly $`X`$ by the inward signs and preserves the box. It respects the cap for all sufficiently small $`X`$ since $`tp=O(\sqrt X)`$ and there are finitely many available sides. The normalization changes overlaps by $`O(X^2)`$ uniformly, since the profile changes by that much in integral norm and heights stay bounded. Quadratic terms involving $`t d`$ are also $`O(X^2)`$.
+
+On $`|x-k|\le 2tp`$ the excess over $`m`$ divided by $`X`$ equals the first expression in (2) up to $`O(\sqrt X)`$. Use the Lipschitz bound for $`B_d`$, $`t/X=1+O(X)`$ and $`p_k(u)=O(p)`$. In the remaining middle of each maximizing interval the strip contribution is constant and its quadratic vanishes. There $`B_d`$ attains its maximum at a grid point or a truncated endpoint, the latter already covered. On a side leaving a contact with positive deficit the old overlap falls at speed at least one. Beyond the strips up to a fixed small neighborhood boundary, the strip contribution is constant and $`t B_d`$ has Lipschitz constant tending to zero, so the near end gives the upper bound. Away from those neighborhoods and the maximizing intervals there is fixed slack. Thus $`P(v)\le m+X(H+O(\sqrt X))`$ uniformly. Accounting for (4) proves the lower bound on the best rate at size $`X`$.
+
+**Converse.** Given an arbitrary feasible exchange $`v`$ of size $`X`$, fix disjoint neighborhoods of the null integers of radius $`\rho\lt1/8`$. Choose $`\rho`$ also below one quarter of the least positive grid spacing. Take the part in those neighborhoods as strips $`w_X`$, using width coordinate $`y=|s-j|/X`$. The largest width needed is at most $`\rho/X`$. The height bound follows by the inward signs. The remaining part $`z`$ of the exchange has total weight $`O(X)`$ since all remaining non-null distances are bounded away from the zero set of $`N(s)`$. Project $`z/X`$ to the fixed grid for $`d`$. These data are normalized to size one.
+
+At every lag $`k+Xu`$ with $`|u|\le p`$ the strip identities hold at scale $`X`$ since $`2\rho+Xp\lt1`$. At each fixed interior grid point the strips give their constant interior values. Terms of the quadratic involving $`z`$ are $`O(X^2)`$ since $`\|z\|_\infty=O(X)`$. At the fixed nodes projection is exact for the linear term. At $`k+Xu`$ we have
+```math
+|B_z(k+Xu)/X-B_d(k)|=O(X|u|)=O(\sqrt X)
+```
+by translating the two original colors of total variation at most $`L+1`$ each. Thus $`(P(v)-m)/X\ge H^{[p]}-O(\sqrt X)`$. By (4), $`H^{[p]}\ge H'-8/p\ge -S-8/p`$. This proves the upper bound on the rate, even for measures with arbitrarily many scales of concentration.
 
 ### Finite approximation with an error bound
 
-For an integer $`p\ge4L`$ restrict widths to the positive multiples of $`1/p`$ through $`2^p`$, and restrict $`1/2\le N\le1`$. Write $`G_p`$ for the supremum of $`-H/N`$ there. Then
+For an integer $`p\ge4L`$ restrict widths to $`1/p,2/p,\ldots,p^2/p`$ and impose $`1/2\le N\le1`$. Write $`G_p`$ for the supremum of $`-H/N`$ there. Then
 ```math
-0\le\Gamma_R-G_p\le\frac{26L+24}{p}.
+0\le\Gamma_R-G_p\le\frac{10L+8}{p}.
 \tag{5}
 ```
-The bound is for convergence. The grid can be very large.
-
-First scale any data to $`N=1`$ by multiplying all widths and $`d`$ by the same factor. This scales $`H`$ by that factor too, after rescaling $`u`$ in (2). Choose $`b`$ among $`2^0,2^1,\ldots,2^{p-1}`$ so that the total strip weight $`M`$ on widths above $`b`$ satisfies $`bM\le2/p`$. This follows from the same sum as in (4) and $`N_w\le1`$.
-
-Keep the shorter strips. Transfer the longer ones to $`d`$ by forming their move at some sufficiently small scale $`t`$, projecting it to the fixed grid and dividing the result by $`t`$. This preserves $`N`$ and every linear term at the native knots. At interior grid points choose $`t`$ small enough that all strips give their constant interior values. The second list is then unchanged. In the first list we need only $`|u|\le2b`$ for the new data. There the linear error is at most $`8(L+1)bM`$ by the translation estimate before division by $`t`$ with lag change $`t u`$. The quadratic error is at most $`4M`$ by bounding the removed heights by $`2M`$ and using $`N_w\le1`$. Hence $`H`$ increases by at most $`(16L+24)/p`$.
-
-Round every remaining width down to a multiple of $`1/p`$, discarding zero. This can only decrease absolute strip heights. The loss in $`N`$ is $`\delta\le2L/p`$, since the sum of the limiting heights in absolute value on all $`2L`$ cell sides is at most $`2L`$. The linear terms change by at most $`\delta`$ and the quadratic terms by at most $`2\delta`$, by the integral norm bound and heights at most one. The old and new maxima can be compared on the common domain of all $`u`$. Thus the ratio changes by at most $`5\delta`$, using the bound $`|H_{\mathrm{new}}|\le2N_{\mathrm{new}}`$ for the change of denominator. This proves (5) and the finite-atom assertion.
+Normalize and clip by (4). Round every remaining width down to a multiple of $`1/p`$, discarding zero. This can only decrease absolute strip heights. The loss in $`N`$ is $`\delta\le2L/p`$, since the sum of the limiting heights in absolute value on all $`2L`$ cell sides is at most $`2L`$. The linear terms change by at most $`\delta`$ and the quadratic terms by at most $`2\delta`$, by the integral norm bound and heights at most one. The old and new maxima can be compared on the common domain of all $`u`$. Thus the ratio changes by at most $`5\delta`$, using the bound $`|H_{\mathrm{new}}|\le2N_{\mathrm{new}}`$ for the change of denominator. This proves (5) and the finite-atom assertion.
 
 Only finitely many offsets are needed on this grid. The linear terms and strip correlations interpolate affinely between multiples of $`1/p`$ since all strip boundaries in the rescaled coordinates lie on that mesh. For rational $`R`$ the resulting test of a proposed rational rate uses polynomial inequalities of degree at most two with rational coefficients in finitely many weights. For example, a rate at least $`c`$ requires every entry in (2) to be at most $`-c N`$. The feasible weights are bounded by the height and size constraints and form a closed set after removing null columns. Thus the maximum exists and real closed field decision and bisection suffice in principle.
 
@@ -197,6 +210,6 @@ The verifier evaluates the proposed peak minus each overlap at $`t=0,1/24,2/24,3
 
 ## Checks and scope
 
-Run `python3 -I -O -B check_shrinking_strips.py` here. The [checker](check_shrinking_strips.py) reuses the [existing exact exchange and correlation primitives](check_real_exchange_cutoff.py). It also tests strip scaling on every balanced word through eight cells, using all available sides of all null distances simultaneously. It checks 3,480 instances of grid projection at selected lags. The proof of the rate formula and error bound is written. There is no Lean verification.
+Run `python3 -I -O -B check_shrinking_strips.py` here. The [checker](check_shrinking_strips.py) reuses the [existing exact exchange and correlation primitives](check_real_exchange_cutoff.py). It also tests clipping and strip scaling on every balanced word through eight cells, using all available sides of all null distances simultaneously. It checks 3,480 instances of grid projection at selected lags. The proof of the rate formula and error bound is written. There is no Lean verification.
 
 [The earlier integral-norm obstruction](local-exchange-mass.md) handles even arbitrarily slow strict improvement under hypotheses on a supporting probability. The new formula treats all partitions and caps, including zero sets with intervals, for descent proportional to integral norm. [The successive tests](successive-moves.md) study small height changes. [Fang](https://hexagonmath.org/pdf/2612.00872v1) studies fixed cell means and [Ercan, sections 5–6](https://hexagonmath.org/pdf/2612.07534v1#page=11) studies dilation and repair at jumps. The [published reconstruction](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-36-minimum-overlap) concerns approximation to the unrestricted constant. The 42-cell example tests a method and lies above the known upper bound. The unrestricted exchange question, finite attainment and the value of the constant remain open. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278)

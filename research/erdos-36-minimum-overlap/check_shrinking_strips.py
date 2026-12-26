@@ -119,6 +119,15 @@ def check_strips():
             mixed += int(len(atoms) > 2)
             fine, v = fine_exchange(a, 16, atoms)
             sparse, z = fine_exchange(a, 24, atoms)
+            # Clip the second width from two to one. Its excess becomes
+            # two copies of the unit-width column on that side.
+            first = [(j, y, w) for j, y, w in atoms if abs(y) == 1]
+            _, single = fine_exchange(a, 16, first)
+            clipped = [3 * x for x in single]
+            replacement = [2 * x for x in single]
+            moved = [2 * (x + y) for x, y in zip(left, right, strict=True)]
+            require(norm(v) == norm(clipped) + norm(moved), "clipped size")
+
             require(
                 norm(v) == norm(z) == 5 * (norm(left) + norm(right)), "additive size"
             )
@@ -129,7 +138,24 @@ def check_strips():
                     j, b = 16 * k + h, 24 * k + h
                     require(slope(fine, j, v) == slope(sparse, b, z), "linear scaling")
                     require(corr(v, v, j) == corr(z, z, b), "quadratic scaling")
+                    if abs(h) <= 1:
+                        require(
+                            slope(fine, j, v)
+                            == slope(fine, j, clipped) + slope(a, k, moved),
+                            "clipped linear term",
+                        )
+                    if abs(h) >= 2:
+                        near = k * 16 + (1 if h > 0 else -1)
+                        require(
+                            slope(fine, j, clipped) == slope(fine, near, clipped),
+                            "constant tail",
+                        )
                     if abs(h) >= 4:
+                        require(
+                            slope(fine, j, v)
+                            == slope(fine, j, clipped) + slope(fine, j, replacement),
+                            "interior transfer",
+                        )
                         require(corr(v, v, j) == 0, "support")
                 require(
                     slope(fine, 16 * k + 4, v) == slope(fine, 16 * k + 12, v), "gap"
