@@ -1,6 +1,6 @@
-# A split of score at most 45 and three completion tests
+# Two starts of score at most 45 and four completion tests
 
-**Partial result for [#155](https://github.com/1337isnot1337/solved-conjectures/issues/155).** In any one-factorization of $`K_{16}`$ with **any prescribed root**, some six ordinary vertices admit a legal split of score at most **45**, with no colour tripled on the seven points. At least [six distinct six-sets reach 46 or better](extensions.md). These counts are nested. Neither bound guarantees a completion for the unrestricted order-15 case of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6).
+**Partial result for [#155](https://github.com/1337isnot1337/solved-conjectures/issues/155).** In any one-factorization of $`K_{16}`$ with **any prescribed root**, at least **two distinct six-sets** of ordinary vertices admit a legal split of score at most **45**, with no colour tripled on the seven points. At least [one reaches 44](exchanges44.md) and [six reach 46](extensions.md). The counts are nested. Completion remains open in the unrestricted order-15 case of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6).
 
 Use the [order-15 reduction](README.md) and [Krystian Boruszewski's endgame](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/README.md). On seven vertices including the root, discard any set with a colour on three edges. A colour on two edges is a double. Each of the $`h`$ doubles meeting the root forbids the split into triples that puts its other three vertices together. On a remaining split the score is $`36+h+3j`$, where $`j`$ counts ordinary doubles with two endpoints on each side.
 
@@ -37,7 +37,32 @@ The true joining colours would satisfy every test. This uses the pair compatibil
 2098  3113  3429  2826  4460  2462  3854  2751  1850  820  4452
 ```
 
-For reproducibility, the search sorts by decreasing number of absent colours used and visits increasing subsequences. It keeps only later stars compatible with every selected star. If $`r`$ places remain, a deficit greater than $`r`$ for either colour is impossible. If the next star uses $`b`$ absent colours, the remaining places together can supply at most $`rb`$ uses. Forced conflicts already present persist under further selections. Thus no realizable choice of six is skipped. This proves the local statement and hence the bound at 45.
+For reproducibility, the search sorts by decreasing number of absent colours used and visits increasing subsequences. It keeps only later stars compatible with every selected star. If $`r`$ places remain, a deficit greater than $`r`$ for either colour is impossible. If the next star uses $`b`$ absent colours, the remaining places together can supply at most $`rb`$ uses. Forced conflicts already present persist under further selections. Thus no realizable choice of six is skipped. This proves the local statement and hence the bound at 45. Row 10 admits a shortcut. The kernel check `row10Blank45` shows that every retained star omits both absent colours. At least two direct extensions thus reach 45 in this row.
+
+### Two distinct starts at 45
+
+In fact there are **at least two distinct six-sets** scoring at most 45, both retaining at least **three** of the five ordinary core vertices. At least one retains four or more by the preceding argument. The cases of at most one old double already give two extensions of the full core.
+
+With two old doubles, take any **five** of the valid exterior vertices. Each absent colour occurs on at least one of their stars, since only four stars omit it. Suppose there is no qualifying start using ordinary vertices of the core and between one and three of the five chosen vertices. The five stars must pass the single-star and pair tests above. They must also pass the following test for each of their ten triples.
+
+For a triple of stars, assign to the three joining edges three distinct colours from their respective pair lists. Test all ten seven-sets consisting of the root, these three centres and three of the five ordinary core vertices. To pass, some assignment must avoid the target on all ten seven-sets. Each triple can use its own assignment, even when two triples share an edge. This relaxation is valid because the actual three joining colours would pass the test on every triple.
+
+[The checker](exchanges.cpp) searches for five stars with initial deficits one and one, testing the ten triangles whenever a complete five passes the earlier tests. It finds no such five in any row. Thus each five yields a start. To see why the starts can be made distinct, take the start given by the preceding six-star argument and remove one of its exterior vertices from the chosen six valid vertices. The remaining five yield a start omitting that vertex. This proves the two-start bound. The triangle test is a C++ computation. The Lean replay covers the six-star pair argument only.
+
+### What Lean verifies about the six-star search
+
+[WildPair.excludesSix](WildPair.lean) proves the following for arbitrary tables of absent-colour uses and joining-colour masks. If the search returns false, no six distinct indices can use each absent colour at least twice and admit permitted joining colours that are distinct at each centre. The proof puts any purported six into the sorted order by filtering a permutation of all indices. It follows the selected indices through the search, proving the separate and combined deficit bounds, preservation under compatibility filtering and the singleton-mask test. The result allows masks larger than the true option sets.
+
+For an optional executable replay, run from the repository root with a C++17 compiler and the pinned Lean environment. Allow about 110 MiB of temporary space.
+
+```sh
+cd lean
+lake env bash ../research/wild-number-complete-graphs/replay_pairs.sh
+```
+
+The `--tables` mode writes the rows in the order above, and each row in the original star enumeration order. Each row starts with the number of stars, then one byte per star (bits 0 and 1 record uses of colours 13 and 14), then a colour mask for each pair in lower triangular order $`(i,j),\ 0\le j<i`$, first by $`i`$ and then by $`j`$. Counts and masks are unsigned 16-bit little-endian integers. Pairs the C++ search never queried get all fifteen colours, so a missing cache entry only relaxes the search.
+
+[WildPairReplay.lean](WildPairReplay.lean) runs the same Lean function as the theorem on these tables and rejects all eleven rows. This is a compiled computation. The kernel checks the general implication. The particular negative outputs, the generation of the tables in C++ and their correspondence with the graph still rely on computation or the written argument.
 
 ## Completion tests on the ordinary edges
 
@@ -80,6 +105,6 @@ cd lean
 lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh
 ```
 
-The Python and Lean checks recover the counts of all 32,115 labelled stars independently of the C++ program. The Lean packing counts one assignment without blanks once, and every assignment with one or two blanks twice to label the absent colours. Lean also checks the two one-double price inequalities, the zero-double case, the two-use and forced-edge implications and the small pairing tables. The pair search is a C++ computation. The graph interpretation, the reduction to the search and the use of the cited completion theorems are written arguments. This is partial Lean verification.
+The Python and Lean checks recover the counts of all 32,115 labelled stars independently of the C++ program. The Lean packing counts one assignment without blanks once, and every assignment with one or two blanks twice to label the absent colours. Lean also checks the two one-double price inequalities, the zero-double case, the two-use and forced-edge implications and the small pairing tables. The pair tables and triangle checks use C++. The optional Lean executable rechecks the six-star exclusions using those tables. The graph interpretation, the reduction to the search and the use of the cited completion theorems are written arguments. This is partial Lean verification.
 
-I checked the original paper, [the existing campaign](README.md), Boruszewski's endgame and rooted searches, and current upstream branches and pull requests on 24 December 2026. I found the previous guarantee of five starts at 46 in [#2864](https://github.com/1337isnot1337/solved-conjectures/pull/2864). I found no earlier universal 45 bound or these sufficient conditions on the leftover edges. No independent mathematical review is claimed.
+For the original [#2868](https://github.com/1337isnot1337/solved-conjectures/pull/2868) I checked the paper, [the existing campaign](README.md), Boruszewski's endgame and rooted searches, and current upstream branches and pull requests on 24 December 2026. I found the previous guarantee of five starts at 46 in [#2864](https://github.com/1337isnot1337/solved-conjectures/pull/2864). I found no earlier universal 45 bound or these sufficient conditions on the leftover edges. No independent mathematical review is claimed.
