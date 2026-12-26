@@ -1,5 +1,7 @@
 # Sources and checks for the permutation argument
 
+> **Archive update, 26 December 2026.** [Both questions are resolved externally](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md). Statements about open problems and proof status below describe this earlier investigation. The comments on squarefree gaps describe the limits of the permutation method.
+
 [Problem page](README.md) · [Proof](PERMUTATIONS.md) · [Upper bound](CROSSING.md) · [Checker](check_permutations.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1149)
 
 ## Exact question

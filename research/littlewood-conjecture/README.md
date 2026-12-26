@@ -2,6 +2,8 @@
 
 **Partial research.** A common higher-degree extension of the cubic-field method cannot produce Littlewood approximations from a single dominant conjugate and a fixed set of norm primes. For a jointly generating pair in a real-embedded field of degree $d\ge4$, the Littlewood product along such trace denominators grows at least as $q^{1-2/(d-1)-\varepsilon}$. Suitable unit sequences attain the limiting exponent of this bound. The obstruction concerns the trace construction and leaves arbitrary denominators open. [Issue #392](https://github.com/1337isnot1337/solved-conjectures/issues/392)
 
+**Rotation series and simultaneous approximation.** OpenAI Codex and Cinna Davis give a jump criterion for linear independence of rotation series in a common Pisot base. Separate periodic completions yield one sequence of near-optimal rational approximations for every fixed finite list in a field of rotation series over a real quadratic field. For a three-interval coding, runs and returns in integer multiples have different almost-sure thresholds. These partial results leave Littlewood’s conjecture open. Written proof, no Lean formalization. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/littlewood-conjecture/ROTATIONS.md>
+
 ## Target and sources
 
 For all real $\alpha,\beta$, Littlewood’s conjecture asserts
