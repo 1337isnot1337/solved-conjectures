@@ -34,6 +34,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **[Erdős–Purdy triangle maxima in even dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/README.md).** For fixed even $`d\ge6`$ and large $`n`$, only equilateral triangles maximize the congruent count. For similarity the winner changes in dimension six precisely at $`n=12k\pm j`$ with composite $`k`$ and $`1\le j\le3`$. The general problem in odd dimensions remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/PROOF.md)
+- **[Matching size Ramsey numbers for stars with a subdivided edge](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/README.md).** For every $`d\ge3`$ and $`t\ge1`$ the exact size Ramsey number of $`tK_2`$ versus a star with one of its $`d`$ edges subdivided is $`(d+1)t`$. This gives connected examples without a universal vertex. Mao settled the question allowing isolates. The scope of Si’s later paper remains uncertain. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/PROOF.md)
 - **Binary symmetric channel reliability.** [Decoding and pure error detection](results/bsc-reliability/) have equivalent optimal exponents after a change of crossover and an additive correction at every positive rate up to critical. A walk on the cube gives matching bounds including the polynomial factor on a subcritical interval. The low-rate energy minimum remains open.
 - **Trifference and the weighted fourth moment (partial).** [Proof](results/trifference/) · [Review](results/trifference/REVIEW.md). For trifferent ternary codes, the bound on signed triple sums is linear in the code size at fixed length. The exact growth rate remains open. The estimate is [proved in Lean](results/trifference/FORMALIZATION.md).
 - **Hadamard conjecture: sparse cut certificates and compression.** Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. [Proof and audit](results/hadamard-sparse-cut-certificates/PROOF.md)
@@ -569,6 +571,30 @@ These entries have later solutions, pending claims or earlier work that affects 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | A saturated set of sums determines its partition up to exchanging the two classes exactly when every positive length $`a`$ in its arithmetic closure has a successor at most $`2a`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/REVIEW.md) |
+
+## Sites with a prescribed number of visits
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on exact visit counts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md) | Every subpolynomial range of visit counts has the same peaks as the singleton count on the $`(\log n)^2`$ scale. A series of finite walk counts determines the unscaled liminf and limsup for each prescribed sequence. | Not formalized | [Simultaneous comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/PROOF.md) · [Boundary test](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/BOUNDARY.md) · [Block criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/CRITERION.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/REVIEW.md) |
+
+## Extreme zeros and the arcsine law
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős on contracted orthogonal zeros](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md) | An even entire potential with $`Q''\ge2`$ gives a weight decaying faster than every $`e^{-\lvert x\rvert^k}`$ for $`k>0`$ whose contracted zeros have a semicircle limit along a subsequence. For monotone tails a slow variation criterion characterizes the arcsine law. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/REVIEW.md) |
+
+## Partial coverage and escape in transient dimensions
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | In transient dimensions a variational formula gives the largest partially covered cube and the visit profile at every near-maximizing center. A finite time budget attains the unrestricted limit exactly when $`d\ge5`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/REVIEW.md) |
+
+## How many edges can disjoint complete bipartite graphs retain?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | Every graph with $`m`$ edges contains a union of vertex-disjoint bicliques with any prescribed number of edges up to $`\frac{\mathrm e}{2\sqrt2}\sqrt m\log m-\Theta(\sqrt m\log\log m)`$. The leading constant and deficit order are sharp. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/REVIEW.md) |
 
 ## Hard-core occupancy and the degree sequence
 
