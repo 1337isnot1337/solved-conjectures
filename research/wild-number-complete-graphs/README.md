@@ -24,11 +24,13 @@ A start is a six-set which, together with the root, has no tripled colour and ad
 
 These improve on [one at 44](exchanges44.md), [two at 45](exchanges.md) and [six at 46](extensions.md). Each pair of vertices belongs to at least [eight rainbow five-sets](structure.md#eight-rainbow-five-sets-through-a-prescribed-pair). A score of at most 39 always suffices for completion.
 
+If the prescribed root lies in a [rainbow six-set](pivot42.md), a start of score at most 42 keeps the root and at least four of the other five vertices. One example has minimum 45 on every direct extension of the whole six-set. A rainbow six-set need not exist through the root.
+
 [Five profiles at score 43](profile.md) guarantee a completion with the split fixed, using only the colours of the 21 edges on the seven points. [Regrouping](regroup.md) keeps these points and changes the split. It gives a split of score at most 48 with at least one unmarked triple through every exterior point, or a split of score at most 52 with at least two through each point. Neither property alone gives a partition into three unmarked triples. The two additional [completion criteria](regroup.md#statement-and-application) require bounds on the distribution of the marks.
 
 The [original four completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) can all fail at every root. [Additional tests](avoid.md) cover the binary and cyclic examples. On the remaining nine points, [two tests on distinct blocked triples](completion.md) guarantee completion of the chosen split. There are also [legal splits at 43, 44 and 45](completion.md#trapped-splits-at-all-three-scores) that fail until the six points are regrouped. The general order-15 case remains open.
 
-The [Lean replay](verify_extensions.sh) checks 130 supporting declarations across 13 modules. From `lean/` run `lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh`. Each linked proof distinguishes the Lean lemmas from the written reductions and the C++ or Python searches. In particular, the score-43 search uses C++ for the pair and triangle tests. Lean checks the initial counts of individual stars.
+The [Lean replay](verify_extensions.sh) checks 134 supporting declarations across 14 modules. From `lean/` run `lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh`. Each linked proof distinguishes the Lean lemmas from the written reductions and the C++ or Python searches. In particular, the score-43 search uses C++ for the pair and triangle tests. Lean checks the initial counts of individual stars.
 
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.
 
