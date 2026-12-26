@@ -3,7 +3,7 @@
 import sys
 from collections import defaultdict
 from fractions import Fraction as F
-from itertools import combinations_with_replacement, pairwise, product
+from itertools import combinations, combinations_with_replacement, pairwise, product
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -168,7 +168,114 @@ def four_distances():
     return result
 
 
+def check_all_ranges():
+    # Combine both widths on every available null side, in sixteenths.
+    # The signs are deliberately asymmetric between the two directions.
+    checks = joint = activity = 0
+    for n in range(1, 5):
+        for red in combinations(range(2 * n), n):
+            a = [int(i in red) for i in range(2 * n)]
+            size = len(a)
+            f = repeat(a, 16)
+            cols = [exchange(a, j) for j in range(size + 1)]
+            pairs = [
+                (j, e)
+                for j in range(1, size + 1)
+                for e in [-1, 1]
+                if not any(cols[j]) and 0 <= j + e <= size and any(cols[j + e])
+            ]
+            v = [x + 2 * y for x, y in zip(exchange(f, 1), exchange(f, 2), strict=True)]
+            w = [0] * len(f)
+            traces = []
+            for j, e in pairs:
+                u = exchange(f, 16 * j + e)
+                z = exchange(f, 16 * j + 2 * e)
+                for i, (x, y) in enumerate(zip(u, z, strict=True)):
+                    w[i] += (2 + e) * x + y
+                for i, x in enumerate(u):
+                    if x:
+                        traces.append(((i + 1) // 16, x, 4 + e))
+            if not pairs:
+                continue
+            active = {i for i, x, c in traces}
+            den = 4 * size + 10
+            total = [x + y for x, y in zip(v, w, strict=True)]
+            require(
+                all(0 <= den * z + y <= den for z, y in zip(f, total, strict=True)),
+                "joint box",
+            )
+            singled = (
+                pairs == [(size, -1)]
+                and a[0] == 1
+                and not any(not any(cols[j]) for j in range(1, size))
+            )
+
+            def bit(i, blue, a=a, size=size):
+                return (a[i] ^ blue) if 0 <= i < size else 0
+
+            def ends(i, blue, active=active, bit=bit):
+                if i in active:
+                    return (0, 1)
+                return bit(i - 1, blue), bit(i, blue)
+
+            for k in range(1 - size, size):
+                if k == 0:
+                    continue
+                bound = sum(
+                    c * min(x * (b - r) for b in ends(i + k, 1) for r in ends(i - k, 0))
+                    for i, x, c in traces
+                )
+                for h in range(-4, 5):
+                    lag = 16 * k + h
+                    value = (
+                        den * slope(f, lag, w)
+                        - corr(total, total, lag)
+                        + corr(v, v, lag)
+                    )
+                    require(value >= den * bound, "full range")
+                    checks += 1
+                    activity += int(value != 0)
+                    if abs(h) == 4:
+                        tail = sum(
+                            c
+                            * x
+                            * (bit(i + k - int(h < 0), 1) - bit(i - k - int(h > 0), 0))
+                            for i, x, c in traces
+                        )
+                        require(value == den * tail, "tail")
+                    if singled:
+                        j = abs(k)
+                        eps = 1 if k > 0 else -1
+                        left = a[j - 1] - a[size - j]
+                        right = a[j] - a[size - 1 - j]
+                        require(
+                            value >= 3 * den * (min(left, right) - eps), "joint bound"
+                        )
+                        if abs(h) == 4:
+                            require(
+                                value
+                                == 3 * den * ((right if h * eps > 0 else left) - eps),
+                                "joint tail",
+                            )
+                        if k > 0:
+                            jumps = [r - l for l, r in pairwise(a)]
+                            require(
+                                corr(jumps, jumps, k)
+                                + (
+                                    2 * corr(a, [1 - i for i in a], k)
+                                    - corr(a, [1 - i for i in a], k + 1)
+                                    - corr(a, [1 - i for i in a], k - 1)
+                                )
+                                == left - right,
+                                "boundary",
+                            )
+                        joint += 1
+    require(activity > 0 and joint > 0, "active null strips")
+    return checks, joint, activity
+
+
 if __name__ == "__main__":
+    print("Full range, joint, nonzero:", *check_all_ranges())
     print("Fixed-distance slopes:", check_word())
     print("Height-cut comparisons:", check_profiles())
     print("Two-width identities:", check_polynomials())

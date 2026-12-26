@@ -1,6 +1,6 @@
 # How many short exchanges does descent need in Erdős #36?
 
-**Partial theorem, independent review pending.** For integer caps a single linear test gives a necessary condition for a drop proportional to total change when zero is the only null distance in range. It is also sufficient under a condition on the neighboring deficits of isolated maxima and the ends of maximizing intervals. It permits runs of any length. The new estimate compares the worst quadratic cost of a decreasing strip profile to its mass below a chosen height.
+**Partial theorem, independent review pending.** For integer caps a single linear test gives a necessary condition for a drop proportional to total change when zero is the only null distance in range. It is also sufficient under a condition on the neighboring deficits of isolated maxima and the ends of maximizing intervals. It permits runs of any length. With extra columns the necessary test covers every word at full range. For words without an equal proper prefix and suffix, an endpoint condition lets us absorb the extra column and recover the equivalence under the same deficit conditions. The new estimate compares the worst quadratic cost of a decreasing strip profile to its mass below a chosen height.
 
 For a partition of 42 cells passing the endpoint test, the minimum number of distances needed to improve the peak with arbitrarily small total change is **four** at range $`2+66/79`$. Three distances actually raise the peak at least proportionally to the change near the initial coloring. This holds with unrestricted weights and real distances varying with the size of the move. We also find the exact range thresholds for a proportional drop with two or three distances. The example illustrates the general comparison and does not restrict what larger moves can do.
 
@@ -253,8 +253,57 @@ Interpolation gives $`10^6 H=312420`$ and $`10^6 U=2277910`$. Thus (10) holds at
 \frac{97453177259}{3851867187500000000}.
 ```
 
+## A necessary linear test with all distances allowed
+
+Here $`R=L`$ and the word is arbitrary. A null integer $`j>0`$ can give extra strips. In particular $`L`$ is always null. Keep the columns of (3) for the non-null integers and write $`B(k)=\sum_j x_j B_{V_j}(k)`$. Use the following finite additional columns.
+
+Take all pairs $`p=(j,e)`$ with $`j>0`$ null, $`e=\pm1`$, $`j+e`$ in range and non-null. For each cut $`i=0,\ldots,L`$ and side $`l=-,+`$ let $`r_p(i,l)`$ be the value of $`V_{j+e/4}`$ immediately on that side of the cut. It is zero off board. At distance $`j+e y`$ for small $`y>0`$ the same entries occur on strips of width $`y`$ and the rest vanishes. This is the [null-column formula](shrinking-strips.md#two-kinds-of-terms), which also treats null intervals.
+
+For either color $`f=a,b`$ write $`f_i^- = f_{i-1}`$ and $`f_i^+ = f_i`$ for its two traces, including zero off board. At every integer cut form an interval $`I_f(i)`$ as the convex hull of its two traces. Enlarge it to $`[0,1]`$ if any of the extra entries $`r_p(i,l)`$ is nonzero there. Define
+```math
+\begin{aligned}
+L_p(k)&=\sum_{i,l}\min_{\xi\in I_b(i+k),\ \zeta\in I_a(i-k)}
+              r_p(i,l)(\xi-\zeta),
+\\ E_p(k,h)&=\sum_{i,l} r_p(i,l)(b_{i+k}^h-a_{i-k}^{-h}),\qquad h=\pm1 .
+\end{aligned}
+```
+Here the superscript denotes the indicated side. The following inequalities with nonnegative coefficients are **necessary for a positive rate**, even for arbitrary distance measures.
+```math
+\begin{aligned}
+B(k)+w W_k+\sum_p z_p L_p(k)&\lt0 &&(k\in K),
+\\ B(k)+\sum_p z_p E_p(k,h)&\lt0 &&(k,k+h\in K,\ h=\pm1).
+\end{aligned}
+\tag{11}
+```
+As in (3), if even the weak inequalities have no nonzero solution, all sufficiently small moves raise the peak at least proportionally to their size.
+
+To prove this, apply the [rate formula](shrinking-strips.md#the-rate-theorem) on the integer grid. Work in its rescaled strip coordinates. Take the native coefficients for the fixed part, $`w=H`$ from the strips approaching zero, and $`z_p=\int y\,d\mu_p(y)`$ for the other strip families. Their common maximum width is $`Y`$. The extra change $`v_e`$ after the short change $`v_s`$ contributes, at lag $`x`$,
+```math
+[v_e,b-v_s-v_e/2]_x-[a+v_s+v_e/2,v_e]_x .
+```
+The two intermediate colors lie in the box by the common inward signs. For $`x=k+t u`$ with $`|u|\le2Y`$, every translated sample of either intermediate color from an extra strip lies within $`3tY`$ of the corresponding integer cut. It belongs to the interval just specified, since the short change alone mixes only the two adjacent values. Dividing by $`t`$ bounds the extra contribution below by $`\sum_p z_p L_p(k)`$. Use the offset for (7) giving at least $`H W_k`$ to obtain the first row. At $`u=2hY`$ into a maximizing interval every strip product vanishes and the short linear contribution is zero. The traces there give the second row exactly. One may take $`Y>0`$ even if there are no strips. Fixed terms in the formula contribute $`B(k)`$ in both cases. Finally the sum of the coefficients is at least a fixed positive multiple of the strip formula's total size by (5) and the finite column sizes. The compact simplex argument therefore gives the linear increase as well.
+
+### When the extra column reduces to a native one
+
+Suppose there is no equal nonempty proper prefix and suffix. Reflect to put red first and blue last. The only extra pair is $`p=(L,-1)`$. Put $`v_i=a_i-a_{L-1-i}`$ on the cells. At $`k=\epsilon j\in K`$, $`j>0`$, $`\epsilon=\pm1`$, direct substitution for the tails and a joint estimate at the interior cuts give
+```math
+\begin{aligned}
+L_p^{\mathrm{joint}}(k)&=\min(v_{j-1},v_j)-\epsilon,
+\\ E_p(k,\epsilon)&=v_j-\epsilon=B_{V_{L-1}}(k),\qquad
+E_p(k,-\epsilon)=v_{j-1}-\epsilon .
+\end{aligned}
+```
+In the first row of (11) we can replace the separate lower bound $`L_p(k)`$ by the displayed joint bound. Indeed the terminal strips have opposite equal changes at equal depth. For each depth the two on-board partners at the interior cuts $`j,L-j`$ are reflected positions. The short exchange mixes the two colors there with the same coefficient at reflected depths. Thus their difference is between $`v_{j-1}`$ and $`v_j`$, and the remaining terms give $`-\epsilon`$. This uses $`1\le j\le L-1`$ and the fact that extra strips occur only at the terminals.
+
+In particular assume
+```math
+v_{j-1}\ge v_j\quad\text{whenever } k=\epsilon j\in K,\ k+\epsilon\notin K .
+\tag{12}
+```
+Then (3) is necessary with **all distances allowed**. For a knot without an outward neighbor use the joint bound and absorb $`z_p`$ into the coefficient of $`V_{L-1}`$. If the outward neighbor maximizes, the second row already gives the desired inequality unless $`W_k>0`$. In this exception $`D_k=0`$ and $`T_k>0`$. The two boundary products in (1) give $`T_k+D_k=v_{j-1}-v_j`$ on the positive side and zero on the negative side, so the joint bound again works. Thus under (12) and the two sufficient conditions stated after (3), that test is exact at full range. Under (12) alone, if no maximum is isolated, a positive rate is equivalent to strict native first-order descent, since every $`W_k`$ is then nonnegative.
+
 ## Reproduction and scope
 
-Run `python3 -I -O -B check_strip_widths.py` here. The [checker](check_strip_widths.py) verifies the original word, the slopes and the displayed strip data. It compares (4) to direct odd correlations on a small height grid and checks the polynomial expansions by interpolation. For the four-distance witness it reconstructs the step profile and sweeps all differences of cuts, using the slope changes given by minus the cross-correlation of the red and blue jumps. The inequalities for arbitrary real weights and widths are written arguments. No Lean verification is claimed.
+Run `python3 -I -O -B check_strip_widths.py` here. The [checker](check_strip_widths.py) verifies the original word, the slopes and the displayed strip data. It compares (4) to direct odd correlations on a small height grid and checks the polynomial expansions by interpolation. For the four-distance witness it reconstructs the step profile and sweeps all differences of cuts, using the slope changes given by minus the cross-correlation of the red and blue jumps. It also checks the full-range lower bounds and exact tails with simultaneous null strips on all balanced words through eight cells. The inequalities for arbitrary real weights and widths are written arguments. No Lean verification is claimed.
 
 The [integral size bound](local-exchange-mass.md), [variable-width formula](shrinking-strips.md) and its 42-cell example are earlier work in this campaign. [Fang](https://hexagonmath.org/pdf/2612.00872v1) treats refinement at fixed means. [Ercan, sections 5–6](https://hexagonmath.org/pdf/2612.07534v1#page=11) studies variations and repair near jumps. The height comparison, sharp one- and two-width bounds and resulting range distinctions concern exchanges of the original word. The comparison covered those sources, both repository branches and the [tracking thread](https://github.com/1337isnot1337/solved-conjectures/issues/1278). The example starts above the known upper bound for the limiting constant. These results leave open universal exchange descent at unrestricted distances and amplitudes, finite attainment and the value of the constant.
