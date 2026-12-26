@@ -32,6 +32,8 @@ A [score of at most 43 with four or more unbalanced ordinary doubles](regroup43.
 
 The [original four completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) can all fail at every root. [Additional tests](avoid.md) cover the binary and cyclic examples. On the remaining nine points, [two tests on distinct blocked triples](completion.md) guarantee completion of the chosen split. There are also [legal splits at 43, 44 and 45](completion.md#trapped-splits-at-all-three-scores) that fail until the six points are regrouped. The general order-15 case remains open.
 
+In a [six-set using exactly fourteen colours](rootcount.md), **at least three of its vertices** can be deleted with ten wild edges sufficient on the remaining fifteen vertices. This uses the regrouping results above and Krystian Boruszewski’s criteria. One example without a rainbow six-set has at least ten such deletions across the whole graph. The proof combines a written reduction and four finite C++ searches.
+
 The [Lean replay](verify_extensions.sh) checks 143 supporting declarations across 16 modules. From `lean/` run `lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh`. Each linked proof distinguishes the Lean lemmas from the written reductions and the C++ or Python searches. In particular, the score-43 search uses C++ for the pair and triangle tests. Lean checks the initial counts of individual stars.
 
 [Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.

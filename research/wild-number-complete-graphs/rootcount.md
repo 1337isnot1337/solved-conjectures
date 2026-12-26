@@ -96,4 +96,6 @@ python3 "$dir/rootcount_examples.py"
 
 A single mask argument replays just that row. A complete replay requires all four. On one local replay the four separate runs took about 332 seconds in total with peak memory under 650 MiB. The four exclusions use a single-threaded C++ computation and the reduction is a written argument. The example uses the Python standard library. No Lean verification of the new search is claimed.
 
+A separate Codex review reconstructed the four orbits and all 251,504 admissible single stars. It matched the retained sets and the example, and checked samples of the pair and triangle tests against direct split enumeration. A second full replay reproduced all four rows.
+
 On 26 December 2026 I compared the claim with the linked one-repeat result, the prescribed-candidate rainbow search, the endgame criteria and the existing prescribed-root results in this project. The distinction is the location and number of winning deletions under the fourteen-colour hypothesis. The general problem at order 15 remains open.
