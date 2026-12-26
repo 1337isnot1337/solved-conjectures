@@ -8,7 +8,7 @@ A **double** is a colour used twice inside $`U`$. It is ordinary if neither edge
 s=36+h+3j,\qquad h+j+k=6+x.
 ```
 
-At score 42 the new regrouping argument handles $`(h,j)=(3,1)`$ with $`x\ge2`$. In this case **if the initial split fails, at least six layouts succeed after regrouping**. If both edges of the balanced ordinary double cross the split, at least **36** layouts succeed. A layout here consists of the split of the six ordinary points and a partition of the other nine into triples, with no order imposed on either.
+At score 42 the new regrouping argument handles $`(h,j)=(3,1)`$ with $`x\ge2`$. In this case **if the initial split fails, at least six layouts succeed after regrouping**. Under that same failure hypothesis the bound rises to **36** when both edges of the balanced ordinary double cross the split. A layout here consists of the split of the six ordinary points and a partition of the other nine into triples, with no order imposed on either.
 
 The [prescribed-root bound](exchanges43.md) gives a start of score at most 43. It does not force the hypotheses here. Order 15 of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6) remains open.
 
