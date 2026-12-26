@@ -2443,7 +2443,7 @@ Run `python3 -I -O -B results/fishburn-polygon-rigidity/verify.py` to check the 
 
 Run `python3 results/ruzsa-periodic-attainment/verify_criterion.py` for the Fourier comparisons, cycle counts and binary maxima. Run `python3 results/ruzsa-periodic-attainment/verify_period.py` for exact local congruence and signed density checks. See the [general audit](../results/ruzsa-periodic-attainment/criterion-checks.md) and [source comparison](../results/ruzsa-periodic-attainment/criterion-sources.md). The [criterion](../results/ruzsa-periodic-attainment/criterion.md) involves an infinite sequence.
 
-Run `python3 results/ruzsa-periodic-attainment/verify.py` for the constructions, original congruences and exact small maxima. Run `python3 results/ruzsa-periodic-attainment/verify_bounds.py` for rounding checks and finite tests of the parity lemma. See the [explicit formula](../results/ruzsa-periodic-attainment/) for $`x+y=kz`$ and the [family audit](../results/ruzsa-periodic-attainment/checks.md).
+The Lean module [`RuzsaPeriodicAttainment.lean`](../lean/Conjectures/RuzsaPeriodicAttainment.lean) proves the odd-$`k`$, $`k=2`$ and universal-bound rows and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ruzsa-periodic-attainment/FORMALIZATION.md). Run `python3 results/ruzsa-periodic-attainment/verify.py` for the constructions, original congruences and exact small maxima. Run `python3 results/ruzsa-periodic-attainment/verify_bounds.py` for rounding checks and finite tests of the parity lemma. See the [explicit formula](../results/ruzsa-periodic-attainment/) for $`x+y=kz`$ and the [family audit](../results/ruzsa-periodic-attainment/checks.md).
 
 ## Sidon products, pattern packings and the four-cycle threshold
 

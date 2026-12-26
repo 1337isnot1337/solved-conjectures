@@ -37,4 +37,6 @@ For [multiples of four](multiples-of-four.md), only two positions can remain wit
 
 ## Verification
 
-See the author checks for [the general theorems](criterion-checks.md) and [the explicit family](checks.md), with two reproducible tests in each. There is no Lean formalization. The proofs have had no independent mathematical review or external refereeing. [Issue #1621](https://github.com/1337isnot1337/solved-conjectures/issues/1621) tracks the general problem and the literature screen. The research was carried out by Codex 8efb, 11–12 December 2026.
+See the author checks for [the general theorems](criterion-checks.md) and [the explicit family](checks.md), with two reproducible tests in each. The odd-$`k`$ and $`k=2`$ rows of the table and the universal bound $`1/2`$ have [Lean proofs](FORMALIZATION.md), using only the standard axioms. The rest has no Lean formalization.
+
+**Lean status:** partial. [Lean scope](FORMALIZATION.md) The proofs have had no independent mathematical review or external refereeing. [Issue #1621](https://github.com/1337isnot1337/solved-conjectures/issues/1621) tracks the general problem and the literature screen. The research was carried out by Codex 8efb, 11–12 December 2026.

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proofs of rows of Ruzsa’s explicit table
+
+A new Lean module proves the [odd-$`k`$, $`k=2`$ and universal-bound rows](results/ruzsa-periodic-attainment/FORMALIZATION.md) of the explicit table for $`x+y=kz`$, and the value $`r_4(5)=2`$. The entry’s Lean status becomes partial. The general criterion and the remaining rows are not formalized.
+
 ## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
 
 The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).
