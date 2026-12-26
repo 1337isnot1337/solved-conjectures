@@ -55,7 +55,7 @@ theorem gain_sum (G : SimpleGraph V) (S : Finset V) :
   rw [sum_const, card_erase_of_mem hy, nsmul_eq_mul, Nat.cast_sub pos, Nat.cast_one]
   rfl
 
-theorem compare (hi : MaxDegreeAtMost G S 26) :
+theorem compare (G : SimpleGraph V) (S : Finset V) :
     (∑ x ∈ S, (d G S x : ℤ) * ((d G S x : ℤ) - 1) * g (d G S x)) ≤
       ∑ v ∈ S, gain G S v := by
   let P := fun x _y : V => ((d G S x : ℤ) - 1) * g (d G S x)
@@ -67,7 +67,7 @@ theorem compare (hi : MaxDegreeAtMost G S 26) :
     apply sum_le_sum
     intro y hy
     obtain ⟨hy, xy⟩ := mem_nb.mp hy
-    exact reverse_pair (positive_degree hy xy) (hi x hx) (positive_degree hx xy.symm) (hi y hy)
+    exact reverse_pair (positive_degree hy xy) (positive_degree hx xy.symm)
   simp only [sum_add_distrib] at a
   rw [← flip G S P, ← flip G S Q] at a
   rw [gain_sum]
@@ -75,17 +75,17 @@ theorem compare (hi : MaxDegreeAtMost G S 26) :
     omega
   simpa only [P, Q, sum_const, nsmul_eq_mul, d, mul_assoc] using h
 
-theorem total_cost (hi : MaxDegreeAtMost G S 26) :
-    ∑ v ∈ S, cost G S v ≤ ∑ v ∈ S, (10000 + gain G S v) := by
+theorem total_cost (G : SimpleGraph V) (S : Finset V) :
+    ∑ v ∈ S, cost G S v ≤ ∑ v ∈ S, (1000000 + gain G S v) := by
   unfold cost
   rw [sum_add_distrib, sum_add_distrib, flip]
-  have point := sum_le_sum (s := S) (fun x hx => (value (hi x hx)).2)
+  have point := sum_le_sum (s := S) (fun x _ => value (d G S x))
   simp only [add_mul, one_mul, sum_add_distrib] at point
-  have c := compare hi
+  have c := compare G S
   simp only [sum_const, nsmul_eq_mul, d] at *
   linarith only [point, c]
 
-theorem local_estimate (ht : G.CliqueFree 3) (hi : MaxDegreeAtMost G S 26) (hv : v ∈ S) :
+theorem local_estimate (ht : G.CliqueFree 3) (hv : v ∈ S) :
     (∑ x ∈ S, f (d G S x)) + gain G S v ≤
       cost G S v + ∑ x ∈ rest G S v, f (d G (rest G S v) x) := by
   have hn : v ∉ nb G S v := fun h => G.irrefl (mem_nb.mp h).2
@@ -101,20 +101,19 @@ theorem local_estimate (ht : G.CliqueFree 3) (hi : MaxDegreeAtMost G S 26) (hv :
     have := d_rest G hx
     omega
   rw [← ds]
-  exact tangent (mono G (smaller G hv).1 x) (hi _ (mem_rest.mp hx).1)
+  exact tangent (mono G (smaller G hv).1 x)
 
 theorem weighted (ht : G.CliqueFree 3) (S : Finset V) :
-    MaxDegreeAtMost G S 26 → (∑ x ∈ S, f (d G S x)) ≤ 10000 * (alpha G S : ℤ) := by
+    (∑ x ∈ S, f (d G S x)) ≤ 1000000 * (alpha G S : ℤ) := by
   induction S using Finset.strongInductionOn with
   | _ S ih =>
-    intro hi
     rcases S.eq_empty_or_nonempty with he|ne
     · rw [he, sum_empty]
       positivity
-    obtain ⟨v, hv, h⟩ := exists_le_of_sum_le ne (total_cost hi)
+    obtain ⟨v, hv, h⟩ := exists_le_of_sum_le ne (total_cost G S)
     have s := smaller G hv
-    have k := ih _ s (hi.down s.1)
-    have l := local_estimate ht hi hv
+    have k := ih _ s
+    have l := local_estimate ht hv
     have := step_alpha G hv
     omega
 

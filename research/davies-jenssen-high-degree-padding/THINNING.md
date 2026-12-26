@@ -10,6 +10,8 @@ This is a partial result for [issue 1919](https://github.com/1337isnot1337/solve
 
 Thus $m<3\alpha/4$ if $n\le10\alpha$. This includes every graph in the class with maximum degree at most 26 or order at most 270. The new linear bound improves the earlier one for $543n<7280\alpha$. Keep the earlier bound at lower independence densities.
 
+The [residual degree argument](RESIDUAL-DEGREES.md) uses the same thinning estimate to extend the maximum degree range to 28 and the order range to 309. It also treats all average degrees through 27.1.
+
 ## Removing a random part of the sample
 
 For an independent set $I$, let $H(I)$ be the subgraph induced by vertices outside $I$ with no neighbour in $I$. Sample $I$ uniformly and write $H=H(I)$. If $v\in H$, let $d_v$ be its degree in $H$. The two identities in the repository proof are
@@ -68,14 +70,14 @@ as required. For $n\le10\alpha$, the right side of the proposed bound on $1480m$
 
 ## Degree and order
 
-For maximum degree at most 26 we prove a finite version of [Shearer’s degree-sequence bound](https://research.ibm.com/publications/a-note-on-the-independence-number-of-triangle-free-graphs-ii). Scale the weights by 10,000 and round down at every step. Use $f(0)=10000$ and, for $1\le d\le26$,
+For the original maximum degree bound of 26 we use a finite version of [Shearer’s degree-sequence bound](https://research.ibm.com/publications/a-note-on-the-independence-number-of-triangle-free-graphs-ii). The updated table scales the weights by 1,000,000, rounding down at every step through 42. Use $f(0)=10^6$ and, for $1\le d\le42$,
 
 ```math
-f(d)=\left\lfloor\frac{10000+d(d-1)f(d-1)}{1+d^2}\right\rfloor,\qquad
+f(d)=\left\lfloor\frac{10^6+d(d-1)f(d-1)}{1+d^2}\right\rfloor,\qquad
 g(d)=f(d-1)-f(d).
 ```
 
-The [integer table](TriangleDegreeWeights.lean) satisfies $f(d)\ge1011$, with $g$ nonincreasing on the positive degrees. Direct checks also give $(d+1)f(d)\le10000+d(d-1)g(d)$, taking $g(0)=0$.
+The [integer table](TriangleDegreeWeights.lean) satisfies $f(d)\ge101777$ through 26, with $g$ nonincreasing on the positive degrees. Direct checks also give $(d+1)f(d)\le10^6+d(d-1)g(d)$, taking $g(0)=0$.
 
 Let $W$ be the sum of $f(d_v)$ over vertices. Delete a vertex $v$ with its neighbours. Each path $v,u,y$ with $y\ne v$ ends outside the deleted set by triangle-freeness. It accounts for one unit of degree lost at $y$, which increases the weight there by at least $g(d_y)$. Over all choices of $v$, the [total gain](TriangleDegreeSum.lean) is at least
 
@@ -83,7 +85,7 @@ Let $W$ be the sum of $f(d_v)$ over vertices. Delete a vertex $v$ with its neigh
 \sum_{u\to y}(d_u-1)g(d_y)\ge\sum_y d_y(d_y-1)g(d_y).
 ```
 
-Here each edge contributes both orientations. Pairing them proves the inequality since $(d_u-d_y)(g(d_y)-g(d_u))\ge0$. The deleted vertices cost $\sum_v(d_v+1)f(d_v)$ in total. Thus some closed-neighbourhood deletion costs at most 10,000 net. Induction from the empty graph, adjoining the chosen vertex to an independent set in the remainder, gives $1011n\le W\le10000\alpha$. In particular $n\le10\alpha$.
+Here each edge contributes both orientations. Pairing them proves the inequality since $(d_u-d_y)(g(d_y)-g(d_u))\ge0$. The deleted vertices cost $\sum_v(d_v+1)f(d_v)$ in total. Thus some closed-neighbourhood deletion costs at most 1,000,000 net. Induction from the empty graph, adjoining the chosen vertex to an independent set in the remainder, gives $101777n\le W\le10^6\alpha$. In particular $n\le10\alpha$.
 
 For $n\le270$ it remains to consider a vertex of degree at least 27. Its neighbours form an independent set, so $\alpha\ge27$ suffices.
 
@@ -111,4 +113,4 @@ lake exe cache get Mathlib.Combinatorics.SimpleGraph.Clique Mathlib.Combinatoric
 lake env python3 -I -B ../research/davies-jenssen-high-degree-padding/verify_thinning.py
 ```
 
-The local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). The verifier checks the toolchain and Mathlib revision and compiles the published module and 15 extension modules in a fresh directory with warnings as errors. It checks the full edge statement, compares three signatures with their published versions after changing the constants and removing the edge premise, and checks the two corollaries separately. All six axiom reports listed only `propext`, `Classical.choice` and `Quot.sound`. Kernel replay with `leanchecker` passed for all 16 modules.
+The updated local run used Lean 4.35.0 and [Mathlib at `56a00585`](https://github.com/leanprover-community/mathlib4/commit/56a005855ea17e0b0958f73ec801ae140b0a1679). The verifier checks the toolchain and Mathlib revision and compiles the published module and 20 extension modules in a fresh directory with warnings as errors. It checks the full edge statement, compares three signatures with their published versions after changing the constants and removing the edge premise, checks the two corollaries separately and checks the ten additional [residual degree and order statements](RESIDUAL-DEGREES.md). All 16 axiom reports listed only `propext`, `Classical.choice` and `Quot.sound`. Kernel replay with `leanchecker` passed for all 21 modules.
