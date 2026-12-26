@@ -1,0 +1,43 @@
+{
+  "name": "The exact minimax value for sampling monic polynomials with unit roots",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosPolynomialSampling.sharp_sampling_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosPolynomialSampling",
+      "title": "Samples, roots and the extremal value",
+      "file": "Definitions/Def_Prove2MeErdosPolynomialSampling.lean",
+      "natural_language_statement": "For a positive integer n put N = n + 1. Fix an N-tuple of points on the complex unit circle. Minimize the largest sampled modulus of a monic polynomial of degree n with every root on the unit circle. Both samples and roots may repeat. A regular design consists of N distinct points with the same Nth power.\n\nP. Erdős, Extremal problems on polynomials (1976), p. 354, after (2), <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The exact minimax value for sampling monic polynomials with unit roots, https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials (1976), p. 354, after (2), https://static.renyi.hu/~p_erdos/1976-12.pdf#page=8)",
+      "tags": [
+        "polynomials",
+        "extremal-problems",
+        "interpolation"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "57d80cfc94a1172871003880d02477e13105788ce02836de1ae26a86feb7ec56"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosPolynomialSampling.sharp_sampling_bound",
+      "title": "The exact minimax value for sampling monic polynomials with unit roots",
+      "file": "missions/erdos-polynomial-sampling/goal.lean",
+      "natural_language_statement": "For each n the minimum exists for every design. Its largest value over designs is N sin(π/(2N)), attained exactly by the regular designs.\n\nP. Erdős, Extremal problems on polynomials (1976), p. 354, after (2), <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The exact minimax value for sampling monic polynomials with unit roots, https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials (1976), p. 354, after (2), https://static.renyi.hu/~p_erdos/1976-12.pdf#page=8)",
+      "tags": [
+        "polynomials",
+        "extremal-problems",
+        "interpolation"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "47b889ba01585501bc62191c69ca2b93d3483672ea420a913ea3d19fd912872f"
+    }
+  ]
+}

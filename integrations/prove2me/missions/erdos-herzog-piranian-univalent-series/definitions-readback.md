@@ -1,0 +1,11 @@
+# D1 — Definitions in plain English
+
+Let $`E`$ be any subset of the natural numbers, which include zero. All indices and cutoffs below are nonnegative integers. The file defines five quantities and two conditions on $`E`$. It assumes neither condition.
+
+- **shell.** Shell $`j`$ is the finite set of elements $`n`$ of $`E`$ satisfying $`2^j<n\le 2^{j+1}`$. Shell zero can contain only 2. Every power $`2^k`$ with $`k\ge1`$ belongs to shell $`k-1`$ if it is in $`E`$. Neither 0 nor 1 occurs in any shell.
+- **occupiedCount.** Write $`C(J)`$ for the number of indices $`j`$ with $`0\le j<J`$ whose shell contains at least one element. Each occupied shell counts once, regardless of its size. $`C(0)=0`$.
+- **upperShellDensity.** Take the limit superior as $`j`$ tends to infinity of the real ratios $`C(j+1)/(j+1)`$. The numerator counts occupied shells among indices 0 through $`j`$, inclusive, and the denominator counts all those indices. The first denominator is 1.
+- **deficit.** For each $`i`$ from 0 through $`J`$, take the length $`J-i`$ of the interval of shell indices $`i\le j<J`$ and subtract 16 times the number $`C(J)-C(i)`$ of occupied shells in it. The deficit is the largest of these values after truncating at zero. All subtractions are natural-number subtractions, so a negative difference gives zero. The choice $`i=J`$ contributes zero, and the deficit at $`J=0`$ is zero.
+- **shellMass.** Sum the real reciprocals $`1/n`$ over the members of shell $`j`$, counting each once. An empty shell has mass zero.
+- **DivergentReciprocals.** The family of real reciprocals indexed by all elements of $`E`$ has no finite real sum. This uses the whole set, including 1 if present, which contributes 1. If 0 is present its real inverse is defined to be 0. Every finite set, including the empty set, fails this condition.
+- **GapsTendToInfinity.** For every natural bound $`B`$ there must exist a natural cutoff $`N`$, allowed to depend on $`B`$, such that every pair $`m,n\in E`$ with $`N\le m<n`$ satisfies $`n-m\ge B`$. This includes pairs with intervening elements of $`E`$. Equality at the cutoff and at the gap bound is allowed. The bound zero is automatic. For finite $`E`$ the condition holds vacuously by choosing $`N`$ above all its elements, and for the empty set any $`N`$ works.

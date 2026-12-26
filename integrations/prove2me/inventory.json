@@ -2050,6 +2050,20 @@
       ]
     },
     {
+      "id": "erdos-hajnal-countable-cliques",
+      "title": "The countable Erdős–Hajnal clique assertion and its sharp monochromatic cutoff",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1017/bsl.2025.1",
+      "scope": "Assume the continuum hypothesis. There is a two-coloured graph on ω₁ with no monochromatic clique of type ω + 2 such that every uncountable subset contains cliques of every countable type and induced copies of all countable two-coloured ordinal graphs with that exclusion. In ZFC, if every uncountable set in a finitely coloured graph on ω₁ contains an edge, some colour has a clique of type ω + 1.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-countable-cliques",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/REVIEW.md",
+      "catalogue": [
+        "erdos-hajnal-countable-cliques"
+      ]
+    },
+    {
       "id": "erdos-hajnal-ordinal-square-chromatic",
       "title": "The mixed ordinal order spectrum for chromatic incompactness",
       "status": "written_unformalized",
@@ -2116,6 +2130,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/REVIEW.md",
       "catalogue": [
         "erdos-harary-klawe-residual-graphs"
+      ]
+    },
+    {
+      "id": "erdos-herzog-piranian-univalent-series",
+      "title": "A weighted restriction on exponents of nonabsolutely convergent univalent series",
+      "status": "written_unformalized",
+      "source": "https://msp.org/pjm/1951/1-1/pjm-v1-n1-p07-s.pdf#page=2",
+      "scope": "Suppose a bounded injective holomorphic function on the open unit disk has a Taylor series whose absolute coefficient sum diverges. Let E contain every positive exponent with a nonzero coefficient. Then ∑ₙ∈E 1/n diverges, limsup D(J)/J > 1/16, and ∑ⱼ Sⱼ 2^(−R(j+1)) diverges. There is also an infinite E containing 1 with growing gaps and divergent reciprocal sum but zero upper density of occupied intervals.",
+      "difficulty": "advanced",
+      "mission": "erdos-herzog-piranian-univalent-series",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/4b629b881c4c9e2c666c0bb949c42fa4e7150365/research/erdos-herzog-piranian-univalent-series/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/4b629b881c4c9e2c666c0bb949c42fa4e7150365/research/erdos-herzog-piranian-univalent-series/REVIEW.md",
+      "catalogue": [
+        "erdos-herzog-piranian-univalent-series"
       ]
     },
     {
@@ -2245,6 +2273,34 @@
       ]
     },
     {
+      "id": "erdos-nathanson-squarefree-partitions",
+      "title": "Oscillating bases and nonbases in a partition of the squarefree integers",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1979-02.pdf#page=11",
+      "scope": "There is a partition Q = A ⊔ B such that for every finite F ⊆ A and G ⊆ B, the set (A ∖ F) ∪ G is a basis of order two exactly when |F| ≤ |G|, and (B ∖ G) ∪ F is a basis of order two exactly when |G| < |F|.",
+      "difficulty": "advanced",
+      "mission": "erdos-nathanson-squarefree-partitions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/REVIEW.md",
+      "catalogue": [
+        "erdos-nathanson-squarefree-partitions"
+      ]
+    },
+    {
+      "id": "erdos-ney-random-intervals",
+      "title": "The crossing criterion and count for the one-sided Erdős–Ney process",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1974-32.pdf#page=2",
+      "scope": "For each profile, almost surely the number of changes diverges exactly when W(t) diverges, in which case it is asymptotic to 2W(t). Otherwise the eventual colour is white exactly when ∑uᵢ diverges. Put A = 1/(ρ log(p/q)). If i uᵢ = a log log i + c log log log i + O(1) with a > 0, divergence holds exactly when a < A or a = A and c ≤ 2A.",
+      "difficulty": "advanced",
+      "mission": "erdos-ney-random-intervals",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/REVIEW.md",
+      "catalogue": [
+        "erdos-ney-random-intervals"
+      ]
+    },
+    {
       "id": "erdos-path-irregular-even-host",
       "title": "Induced embeddings in path irregular graphs for each even length",
       "status": "written_unformalized",
@@ -2298,6 +2354,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/0851c6e3173a9547fed814b52871998cb36aed0c/research/erdos-symmetric-root-counts/REVIEW.md",
       "catalogue": [
         "erdos-symmetric-root-counts"
+      ]
+    },
+    {
+      "id": "erdos-polynomial-sampling",
+      "title": "The exact minimax value for sampling monic polynomials with unit roots",
+      "status": "written_unformalized",
+      "source": "https://static.renyi.hu/~p_erdos/1976-12.pdf#page=8",
+      "scope": "For each n the minimum exists for every design. Its largest value over designs is N sin(π/(2N)), attained exactly by the regular designs.",
+      "difficulty": "advanced",
+      "mission": "erdos-polynomial-sampling",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8a50531dd7fe15141e060cb5466266a373028f6f/research/erdos-polynomial-sampling/REVIEW.md",
+      "catalogue": [
+        "erdos-polynomial-sampling"
       ]
     },
     {

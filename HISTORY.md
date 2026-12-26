@@ -1,5 +1,25 @@
 # History
 
+## 26 December 2026 — Oscillating bases and nonbases in a partition of the squarefree integers
+
+Erdős and Nathanson gave separate reflection constructions and proved the obstruction to unrestricted additions. The simultaneous construction must preserve both exchange thresholds. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/REVIEW.md).
+
+## 26 December 2026 — The exact minimax value for sampling monic polynomials with unit roots
+
+The proof uses real interpolation on the circle. It credits Erdős’s earlier interpolation argument, Nagy and Révész on the weighted trigonometric extremum, and Ambrus and Grundbacher on signed vector sums. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/REVIEW.md).
+
+## 26 December 2026 — The crossing criterion and count for the one-sided Erdős–Ney process
+
+Erdős and Ney gave sufficient conditions in opposite directions. The argument credits the asymmetric compact percolation model and adapts the survival calculation of Sun, Swart and Yu. The remaining comparison controls encounters between moving boundaries. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/REVIEW.md).
+
+## 26 December 2026 — The countable Erdős–Hajnal clique assertion and its sharp monochromatic cutoff
+
+Todorčević proved the positive consistency result. The counterexample under CH also embeds every countable ordered coloured graph satisfying the monochromatic exclusion. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md).
+
+## 26 December 2026 — A weighted restriction on exponents of nonabsolutely convergent univalent series
+
+Erdős, Herzog and Piranian proved the reciprocal-sum condition. A distortion estimate applied to the derivative now controls the growth across occupied intervals. The review identifies earlier papers unavailable in full. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/REVIEW.md).
+
 ## 26 December 2026 — Simultaneous estimates for sites visited exactly k times
 
 Major studied growing visit counts. Feng and Hao proved the singleton constant, and Kiwi S1264 gave the corresponding edge constant. The comparison controls all levels together, while the block argument couples the occupation fields of walks with different prefixes. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/REVIEW.md).

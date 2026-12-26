@@ -596,6 +596,36 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | Every graph with $`m`$ edges contains a union of vertex-disjoint bicliques with any prescribed number of edges up to $`\frac{\mathrm e}{2\sqrt2}\sqrt m\log m-\Theta(\sqrt m\log\log m)`$. The leading constant and deficit order are sharp. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/REVIEW.md) |
 
+## Which side of the partition remains a basis after an exchange?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Nathanson on squarefree partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) | The positive squarefree integers admit a partition into an oscillating basis and an oscillating nonbasis of order two. After every finite exchange within that universe the first part is a basis exactly when it loses no more elements than it gains. In every other case the second part is the basis. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/REVIEW.md) |
+
+## Where should the samples lie on the circle?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős on sampling at the vertices of a regular polygon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) | Choose $`N=n+1`$ points on the unit circle, then minimize the largest sampled modulus over monic degree-$`n`$ polynomials with all roots on the circle. The regular $`N`$-gon uniquely maximizes this minimum, up to rotation and ordering, with value $`N\sin(\pi/(2N))`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/REVIEW.md) |
+
+## When does the origin change colour infinitely often?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Ney on one-sided random intervals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md) | For every independent starting profile, a weighted sum over gaps characterizes infinitely many colour changes at the origin in the one-sided process. In the divergent case the number of changes through time $`t`$ is almost surely asymptotic to twice the sum through $`t`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/REVIEW.md) |
+
+## Can a finite partition prevent every colour from containing all countable clique types?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | Under CH a two-coloured graph contains all countable clique types inside every uncountable subset of $`\omega_1`$, yet neither colour contains a clique of type $`\omega+2`$. The countable assertion is independent of ZFC, assuming consistency. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md) |
+
+## Which gaps force absolute convergence?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | For a bounded univalent Taylor series with divergent absolute coefficient sum, the occupied dyadic intervals have upper density strictly greater than $`1/16`$. A weighted reciprocal sum gives a local restriction even at upper density one. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |
