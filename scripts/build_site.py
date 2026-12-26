@@ -447,6 +447,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős similarity for two summands": "erdos-120-similarity",
     "Abelian planar difference sets": "abelian-planar-difference-sets",
     "Erdős’s problem on perfect difference sets": "erdos-1194-perfect-differences",
+    "Aharoni–Berger two-pattern cycle blocks": "aharoni-berger-cycle-blocks",
     "Hegyvári–Hennecart–Plagne bounded-gap threshold": "hhp-restricted-sumset-gaps",
     "Erdős–Graham dyadic irrationality problem": "erdos-263-dyadic",
     "Erdős and Graham’s factorial excess": "erdos-400-factorial-excess",

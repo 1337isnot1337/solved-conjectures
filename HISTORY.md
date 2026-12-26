@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of a case of the Aharoni–Berger cycle-block theorem
+
+A new Lean module proves the [case of disjoint even cycles](results/aharoni-berger-cycle-blocks/FORMALIZATION.md) of the two-pattern cycle-block theorem. The entry's Lean status becomes partial. Forest parts are not formalized, and the conjecture remains open.
+
 ## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
 
 The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).
