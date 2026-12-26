@@ -251,6 +251,7 @@ struct Search {
     }
 };
 
+#ifndef WILD_EXCHANGES44_NO_MAIN
 int main() {
     initCosts();
     // First eleven rows as in WildExtensions, then the one-double and
@@ -270,3 +271,4 @@ int main() {
     Search({6,24,0,0}).check(13, 6104, 2627180, 1526);
     Search({0,0,0,0}).check(14, 360, 9480, 0);
 }
+#endif
