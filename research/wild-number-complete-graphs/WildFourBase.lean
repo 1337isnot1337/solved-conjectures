@@ -1,4 +1,4 @@
-import WildThreeMass
+import WildFourMass
 
 /-!
 # Deleting a vertex from a seven-set
@@ -7,7 +7,7 @@ A seven-set with six doubles and no triple has at least three deletions
 giving two-double cores under the six-set colour bound.
 -/
 
-namespace WildThree.Factorization
+namespace WildFour.Factorization
 open Finset
 
 variable {V C : Type*} [DecidableEq V] (F : Factorization V C)
@@ -76,7 +76,7 @@ theorem deletion_sum {U : Finset V} (h7 : U.card = 7) (h : F.NoTriple U) :
 so at least three deletions attain two. -/
 theorem three_cores (hc : Fintype.card C = 15) {U : Finset V}
     (h7 : U.card = 7) (h : F.NoTriple U) (hd : (F.doubles U).card = 6)
-    (hsix : ∀ T : Finset V, T.card = 6 → 2 ≤ (F.missing T).card) :
+    (hsix : ∀ T : Finset V, T ⊆ U → T.card = 6 → 2 ≤ (F.missing T).card) :
     ∃ S ⊆ U, 3 ≤ S.card ∧ ∀ x ∈ S, F.Core (U.erase x) := by
   have six (x : V) (hx : x ∈ U) : (U.erase x).card = 6 := by
     rw [card_erase_of_mem hx, h7]
@@ -90,7 +90,7 @@ theorem three_cores (hc : Fintype.card C = 15) {U : Finset V}
       3 ≤ (F.doubles (U.erase x)).card + if good x then 1 else 0 := by
     have he := F.relation (clean x hx)
     rw [six x hx, hc] at he
-    have bound := hsix _ (six x hx)
+    have bound := hsix _ (erase_subset _ _) (six x hx)
     unfold good
     split <;> omega
   refine ⟨U.filter good, filter_subset _ _, ?_, ?_⟩
@@ -106,10 +106,10 @@ theorem three_cores (hc : Fintype.card C = 15) {U : Finset V}
 the six-set colour bound. -/
 theorem six_base (hc : Fintype.card C = 15) {p : V} {U : Finset V} (hp : p ∉ U)
     (h7 : U.card = 7) (h : F.NoTriple U) (hd : (F.doubles U).card = 6)
-    (hsix : ∀ T : Finset V, T.card = 6 → 2 ≤ (F.missing T).card) :
+    (hsix : ∀ T : Finset V, T ⊆ U → T.card = 6 → 2 ≤ (F.missing T).card) :
     F.Base p U 6 := by
   obtain ⟨S, sub, hn, core⟩ := F.three_cores hc h7 h hd hsix
   obtain ⟨x, hx⟩ := card_pos.mp (show 0 < S.card by omega)
   exact ⟨hp, h7, h, hd, x, sub hx, core x hx⟩
 
-end WildThree.Factorization
+end WildFour.Factorization

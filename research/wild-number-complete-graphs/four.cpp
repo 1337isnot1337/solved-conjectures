@@ -1,4 +1,4 @@
-// Three winning deletions. See three.md.
+// Four winning deletions. See four.md.
 // The direct scorer and packed costs are adapted from rootcount.cpp,
 // now with all seven positions available as roots.
 #include <algorithm>
@@ -9,6 +9,7 @@
 #include <iostream>
 #include <vector>
 #include <set>
+#include <string>
 #include <cstdlib>
 
 #ifdef NDEBUG
@@ -158,7 +159,7 @@ using Pattern = std::array<Mask, 7>; // one padding zero for n=6
 using Seven = std::array<int, 7>;
 Mask encode(Mask a, Mask b) { return std::min(a,b) + 128 * std::max(a,b); }
 
-Pattern canonical(const Pattern& d, bool forced) {
+Pattern canonical(const Pattern& d, int fixed, int marked = -1) {
     int degree[7]{};
     for (Mask v : d) for (int i = 0; i < 7; ++i)
         if ((v | (v >> 7)) & bit(i)) ++degree[i];
@@ -166,9 +167,10 @@ Pattern canonical(const Pattern& d, bool forced) {
     best.fill(1u << 16);
     Seven p{0,1,2,3,4,5,6};
     do {
-        if (forced && p[6] != 6) continue;
+        if (marked >= 0 && p[5] != marked) continue;
+        if (fixed > 0 && p[6] != 6) continue;
         bool sorted = true;
-        for (int i = 1; i < (forced ? 6 : 7); ++i)
+        for (int i = 1; i < 7-fixed; ++i)
             if (degree[p[i-1]] > degree[p[i]]) sorted = false;
         if (!sorted) continue;
         Pattern z{};
@@ -186,12 +188,31 @@ Pattern canonical(const Pattern& d, bool forced) {
     return best;
 }
 
-// Use index 0 for the forced case C+p; indices 6 and 7 count
-// doubled colours on a base avoiding both exceptional vertices.
-constexpr int forcedCase = 0;
+// O: all seven vertices ordinary. P: one exception appended to an
+// ordinary six. S: the first five ordinary vertices are rainbow and
+// have only exceptional productive extensions. See the table in four.md.
+enum Family { O6, O7, P, S0, S6, S7 };
+struct Config {
+    const char* name;
+    int doubles;
+    Mask blocked;
+    int limit;
+    std::array<int,3> target;
+};
+constexpr Config configs[] = {
+    {"O6",6, 0,3,{6,0,0}}, {"O7",7, 0,3,{1,3,7}},
+    {"P", 6,64,2,{7,0,0}}, {"S0",6,96,0,{6,0,0}},
+    {"S6",6,32,2,{7,0,0}}, {"S7",7,32,2,{2,4,9}}
+};
+
 struct Bases {
-    std::set<Pattern> patterns[8];
-    int raw[8]{};
+    std::set<Pattern> patterns[6];
+    int raw[6]{};
+
+    void record(Family family, const Pattern& d, int fixed, int p = -1) {
+        ++raw[family];
+        patterns[family].insert(canonical(d,fixed,p));
+    }
 
     void extend(Frame f, int i, Mask used) {
         if (i < 6) {
@@ -211,18 +232,23 @@ struct Bases {
             d[k++] = encode(f.edge[c], f.ends[c] ^ f.edge[c]);
         }
         assert(k == 6 || k == 7);
+        int left[7]{};
         for (int t = 0; t < 7; ++t) {
-            int left = 0;
-            for (Mask v : d) if (v && !((v | (v >> 7)) & bit(t))) ++left;
-            if (left < 2) return;
+            for (Mask v : d) if (v && !((v | (v >> 7)) & bit(t))) ++left[t];
+            if (left[t] < 2) return;
         }
-        if (k == 6 && f.misses(63)) {
-            ++raw[forcedCase];
-            patterns[forcedCase].insert(canonical(d,true));
-        }
-        if (f.misses(127)) {
-            ++raw[k];
-            patterns[k].insert(canonical(d,false));
+        if (k == 6 && f.misses(63)) record(P,d,1);
+        if (f.misses(127)) record(k == 6 ? O6 : O7,d,0);
+
+        // The first two pairs in d were already doubled on the six-set.
+        // Removing their common vertex p leaves the rainbow five.
+        Mask common = (d[0] | (d[0] >> 7)) & (d[1] | (d[1] >> 7)) & 63;
+        for (; common; common &= common-1) {
+            int p = first(common);
+            bool both = k == 6 && left[p] == 2;
+            if (!both && left[p] != 3) continue;
+            if (f.misses((both ? 63 : 127) ^ bit(p)))
+                record(both ? S0 : k == 6 ? S6 : S7,d,2,p);
         }
     }
 
@@ -268,13 +294,16 @@ struct Star {
 
 struct Stats {
     Word stars[3]{}, prefixes[3]{}, pairs = 0, singles = 0;
-    Word extra = 0;
+    Word extra = 0, triangles = 0;
 };
 
 struct Search {
-    bool forced;
-    int n;
+    Family family;
+    bool saturated;
+    int n, limit;
+    Mask blocked;
     Stats& stats;
+    int g[7][7]{};
     Frame core;
     Cut six[7], five[21];
     Mask freeAt[7]{};
@@ -282,9 +311,10 @@ struct Search {
     bool extra = false;
     Weights target;
 
-    Search(int family, const Pattern& d, Stats& out)
-        : forced(family == forcedCase), n(forced ? 6 : family), stats(out) {
-        int g[7][7]{}, next = n;
+    Search(Family f, const Pattern& d, Stats& out)
+        : family(f), saturated(f >= S0), n(configs[f].doubles), limit(configs[f].limit),
+          blocked(configs[f].blocked), stats(out), target(configs[f].target) {
+        int next = n;
         for (int i = 1; i < 7; ++i) for (int j = 0; j < i; ++j) {
             Mask e = bit(i) | bit(j);
             int c = -1;
@@ -309,22 +339,44 @@ struct Search {
                     cut.add(g[i][j], cut.at[i] | cut.at[j]);
             }
         }
-        target = forced ? Weights{6,0,0} : n == 6 ? Weights{7,0,0} : Weights{2,4,9};
+        if (saturated) assert(count(five[20].used) == 10);
     }
 
     // Replace t by the centre of a single star. Return the two possibilities
     // separately, as a tuple may serve in either role.
     void consider(Star& a, int r) {
-        if (forced) {
-            // On the first six vertices the star must have type T or I.
+        bool normal = true;
+        bool exceptional = limit > 0 && r <= 1;
+        if (family == P || family == S0) {
             Mask x = a.used ^ bit(a.colour[6]);
             int old = count(x & six[6].twice), missing = count(x & ~six[6].used);
-            if (!((old == 0 && missing == 0) || (old == 1 && missing == 2))) return;
+            if (family == P) {
+                int delta = 2*old - missing;
+                normal = 0 <= delta && delta <= 2;
+                exceptional = exceptional && delta <= 0;
+            } else if (!((old == 0 && missing == 0) || (old == 1 && missing == 2))) {
+                return;
+            }
         }
-        bool normal = true;
-        bool exceptional = !forced && r <= 1;
+        if (saturated) {
+            Mask x = a.used ^ bit(a.colour[5]) ^ bit(a.colour[6]);
+            int rank = count(x & ~five[20].used);
+            normal = rank == 2;
+            exceptional = exceptional && rank == 3;
+        }
+        if (!normal && !exceptional) return;
+        for (int i = 20; i >= 0; --i) {
+            const Cut& cut = five[i];
+            Mask x = a.used ^ bit(a.colour[cut.a]) ^ bit(a.colour[cut.b]);
+            int colours = count(x | cut.used);
+            if (colours >= 14) return;
+            Mask remaining = blocked & ~(bit(cut.a) | bit(cut.b));
+            if (saturated && normal && !remaining && colours == 13 && !(x & cut.twice))
+                return;
+            a.projection[i] = x;
+        }
         bool sample = (++stats.singles % 65537 == 0);
-        for (int t = 0; t < 7; ++t) {
+        for (int t = 6; t >= 0; --t) {
             const Cut& cut = six[t];
             Mask x = a.used ^ bit(a.colour[t]);
             if (x & cut.twice) continue;
@@ -335,23 +387,24 @@ struct Search {
                 if (x & bit(c)) m |= bit(t) | bit(a.to[c]);
                 total.add(*price[m][cut.frame.edge[c]]);
             }
-            Mask others = (forced ? 63 : 127) & ~bit(t);
+            Mask others = (127 ^ blocked) & ~bit(t);
             if (sample) {
                 Frame f = cut.frame;
                 for (int i = 0; i < 7; ++i) if (i != t)
                     f.add(a.colour[i], bit(t) | bit(i));
-                for (Mask roots : {127u,others})
+                for (Mask roots : {others | bit(t),others})
                     assert(total.misses(roots,zero) == f.misses(roots));
             }
             if (!total.misses(others,zero)) return;
-            if ((n == 7 && total.n == 6) || !total.misses(bit(t),zero)) normal = false;
+            if (!total.misses(bit(t),zero)) normal = false;
+            if (total.n == 6) {
+                if (family == O7) normal = false;
+                if (family == S7 && t >= 5) {
+                    normal = false;
+                    if (t == 5) exceptional = false;
+                }
+            }
             if (!normal && !exceptional) return;
-        }
-        for (int i = 0; i < 21; ++i) {
-            const Cut& cut = five[i];
-            Mask x = a.used ^ bit(a.colour[cut.a]) ^ bit(a.colour[cut.b]);
-            if (count(x | cut.used) >= 14) return;
-            a.projection[i] = x;
         }
         for (int e = 0; e <= 1; ++e) {
             if (!(e ? exceptional : normal)) continue;
@@ -368,6 +421,10 @@ struct Search {
     }
 
     void enumerate(Star& a, int i = 0, int r = 0) {
+        if (saturated && i == 5) {
+            int rank = count(a.used & ~five[20].used);
+            if (rank != 2 && !(rank == 3 && limit && r <= 1 && !extra)) return;
+        }
         if (i == 7) {
             if (!extra || (r == 3 && a.carries())) consider(a,r);
             return;
@@ -389,8 +446,8 @@ struct Search {
     // Join the two centres by a colour unused on their spokes. In the
     // induced seven-sets their local bits are 32 and 64 respectively.
     Mask joins(const Star& a, const Star& b, Mask keep, Mask roots) const {
-        if (n == 7 && roots == 127) {
-            for (int i = 0; i < 21; ++i) {
+        if ((family == O7 && roots == 127) || (family == S7 && count(roots) >= 6)) {
+            for (int i = family == S7 ? 20 : 0; i < 21; ++i) {
                 Mask x = a.projection[i], y = b.projection[i];
                 Mask p = five[i].used, q = five[i].twice;
                 if ((p & x & y) | (q & (x | y))) continue;
@@ -416,7 +473,9 @@ struct Search {
                 if (y & bit(c)) m |= 64 | cut.at[b.to[c]];
                 total.add(*price[m][e]);
             }
-            Mask eligible = forced ? roots & ~cut.at[6] : roots;
+            Mask eligible = roots;
+            if (blocked & 32) eligible &= ~cut.at[5];
+            if (blocked & 64) eligible &= ~cut.at[6];
             if (total.misses(eligible,extraOne)) continue;
             if (!total.misses(eligible,zero)) keep &= p;
             for (Mask s = keep & p & ~q; s; s &= s-1) {
@@ -445,37 +504,112 @@ struct Search {
                     if (count(m) == 6) tripled = true;
                     if (count(m) == 4) ++doubles;
                 }
-                if (!g.misses(forced ? roots & ~cut.at[6] : roots) ||
-                    (n == 7 && roots == 127 && !tripled && doubles == 6))
+                Mask eligible = roots;
+                for (int t = 0; t < 7; ++t) if (blocked & bit(t)) eligible &= ~cut.at[t];
+                bool forbid = (family == O7 && roots == 127) ||
+                    (family == S7 && count(roots) >= 6 && cut.a == 6 && cut.b == 5);
+                if (!g.misses(eligible) || (forbid && !tripled && doubles == 6))
                     keep ^= s & -s;
             }
         }
         return keep;
     }
 
-    bool compatible(const Star& a, const Star& b) {
+    Mask options(const Star& a, const Star& b) {
         for (int i = 0; i < 7; ++i) if (a.colour[i] == b.colour[i]) return false;
         Mask keep = all & ~(a.used | b.used);
         if (n == 7 && !a.carries() && !b.carries()) keep &= bit(14);
         Mask roots = 127 ^ (a.exceptional ? 32 : 0) ^ (b.exceptional ? 64 : 0);
         Mask result = joins(a,b,keep,roots);
         if (++stats.pairs % 262147 == 0) assert(result == direct(a,b,keep,roots));
-        return result != 0;
+        return result;
     }
 
     using List = std::vector<const Star*>;
     const Star* chosen[9]{};
 
-    // Cache second-group neighbours of the first chosen star. The first
-    // group is fixed before the search and never gains another element.
-    std::vector<List> neighbours;
-    std::vector<bool> ready;
+    // A matching has at least k-1 edges in U plus k chosen centres.
+    // Upper-bound possible joins both by their number and by the number
+    // of incident vertices divided by two.
+    bool capacity(int k) {
+        int known[15]{}, lists[15]{};
+        Mask endpoints[15]{};
+        for (int c = 0; c < 15; ++c) known[c] = count(core.ends[c])/2;
+        for (int i = 0; i < k; ++i) {
+            for (int c : chosen[i]->colour) ++known[c];
+            for (int j = 0; j < i; ++j) {
+                Mask m = options(*chosen[i],*chosen[j]);
+                for (; m; m &= m-1) {
+                    int c = first(m);
+                    ++lists[c];
+                    endpoints[c] |= bit(i) | bit(j);
+                }
+            }
+        }
+        for (int c = 0; c < 15; ++c)
+            if (known[c] + std::min(lists[c],count(endpoints[c])/2) < k-1) return false;
+        return true;
+    }
+
+    // For each three selected centres require a consistent colouring of
+    // their joining triangle. Different triples can have different witnesses.
+    bool supports(const Star& a, const Star& b, const Star& c) {
+        Mask ab = options(a,b), ac = options(a,c), bc = options(b,c);
+        for (Mask x = ab; x; x &= x-1)
+        for (Mask y = ac & ~(x & -x); y; y &= y-1)
+        for (Mask z = bc & ~((x & -x) | (y & -y)); z; z &= z-1) {
+            bool ok = true;
+            for (Mask w = 1; w < 128; ++w) if (count(w) == 3) {
+                int i = first(w), j = first(w ^ bit(i)), l = first(w ^ bit(i) ^ bit(j));
+                Frame f;
+                f.add(first(x), bit(i) | bit(j));
+                f.add(first(y), bit(i) | bit(l));
+                f.add(first(z), bit(j) | bit(l));
+                for (int r = 0; r < 7; ++r) if (!(w & bit(r))) {
+                    f.add(a.colour[r], bit(i) | bit(r));
+                    f.add(b.colour[r], bit(j) | bit(r));
+                    f.add(c.colour[r], bit(l) | bit(r));
+                    for (int t = 0; t < r; ++t) if (!(w & bit(t)))
+                        f.add(g[r][t], bit(r) | bit(t));
+                }
+                int d = 0;
+                bool triple = false;
+                for (Mask end : f.ends) {
+                    if (count(end) == 6) triple = true;
+                    if (count(end) == 4) ++d;
+                }
+                if (triple) continue;
+                Mask roots = 127 ^ (a.exceptional ? bit(i) : 0) ^
+                    (b.exceptional ? bit(j) : 0) ^ (c.exceptional ? bit(l) : 0);
+                if ((roots == 127 && d == 6) || !f.misses(roots)) {
+                    ok = false;
+                    break;
+                }
+            }
+            if (ok) return true;
+        }
+        return false;
+    }
+
+    bool triangles(int k) {
+        if (family != O7) return true;
+        ++stats.triangles;
+        for (int i = 2; i < k; ++i) for (int j = 1; j < i; ++j)
+            for (int h = 0; h < j; ++h)
+                if (!supports(*chosen[i],*chosen[j],*chosen[h])) return false;
+        return true;
+    }
+
+    // Only the current first star is cached. The two lists hold later
+    // groups filtered for compatibility with this first star alone.
+    List neighbours[2];
+    bool ready[2]{};
 
     bool possible(int stage, int k, int absent, int exceptions, Weights sum,
                   const List& candidates) {
         ++stats.prefixes[stage];
         if (sum[stage] >= target[stage]) {
-            if (n == 6 || stage == 2) return true;
+            if (n == 6 || stage == 2) return capacity(k) && triangles(k);
             // Add newly eligible stars after the unchosen suffix. Only
             // the last group needs a second enumeration (r=3 carriers).
             if (stage == 1 && !extra) {
@@ -485,25 +619,21 @@ struct Search {
                 enumerate(a);
             }
             List next = candidates;
-            auto append = [&](const Star& a, int start) {
-                if ((absent == 2 && !a.carries()) || (exceptions == 2 && a.exceptional))
-                    return;
-                for (int i = start; i < k; ++i) if (!compatible(*chosen[i],a)) return;
-                next.push_back(&a);
-            };
-            if (stage == 0) {
-                // All stars in group 1 are noncarriers.
-                if (absent < 2) {
-                    int i = int(chosen[0] - rows[0].data());
-                    if (!ready[i]) {
-                        for (const Star& a : rows[1])
-                            if (compatible(*chosen[0],a)) neighbours[i].push_back(&a);
-                        ready[i] = true;
-                    }
-                    for (const Star* a : neighbours[i]) append(*a,1);
+            // The middle group contains only noncarriers.
+            if (stage == 1 || absent < 2) {
+                if (!ready[stage]) {
+                    neighbours[stage].clear();
+                    for (const Star& a : rows[stage+1])
+                        if (options(*chosen[0],a)) neighbours[stage].push_back(&a);
+                    ready[stage] = true;
                 }
-            } else {
-                for (const Star& a : rows[2]) append(a,0);
+                for (const Star* a : neighbours[stage]) {
+                    if (exceptions == limit && a->exceptional) continue;
+                    bool ok = true;
+                    for (int i = 1; i < k; ++i)
+                        if (!options(*chosen[i],*a)) { ok = false; break; }
+                    if (ok) next.push_back(a);
+                }
             }
             return possible(stage+1, k, absent, exceptions, sum, next);
         }
@@ -511,7 +641,7 @@ struct Search {
         for (int i = 0; i < int(candidates.size()); ++i) {
             const Star& a = *candidates[i];
             int exc = exceptions + a.exceptional;
-            assert(exc <= 2);
+            assert(exc <= limit);
             int missing = absent + (n == 7 && !a.carries());
             List next;
             Weights now = sum;
@@ -519,13 +649,14 @@ struct Search {
             int bound = now[stage];
             for (int j = i+1; j < int(candidates.size()); ++j) {
                 const Star& b = *candidates[j];
-                if ((missing == 2 && !b.carries()) || (exc == 2 && b.exceptional)) continue;
-                if (compatible(a,b)) {
+                if ((missing == 2 && !b.carries()) || (exc == limit && b.exceptional)) continue;
+                if (options(a,b)) {
                     next.push_back(&b);
                     bound += b.w[stage];
                 }
             }
             if (bound < target[stage]) continue;
+            if (!k) ready[0] = ready[1] = false;
             chosen[k] = &a;
             if (possible(stage, k+1, missing, exc, now, next)) return true;
         }
@@ -535,27 +666,33 @@ struct Search {
     bool survives() {
         Star a;
         enumerate(a);
+        std::stable_sort(rows[0].begin(),rows[0].end(),[](const Star& a, const Star& b) {
+            return a.w[1] > b.w[1];
+        });
         List first;
         for (const Star& s : rows[0]) first.push_back(&s);
-        neighbours.resize(first.size());
-        ready.resize(first.size());
         return possible(0,0,0,0,{},first);
     }
 };
 
-int main() {
+int main(int argc, char** argv) {
+    assert(argc <= 2);
     initCosts();
     Bases bases;
-    for (int n : {forcedCase,6,7}) {
+    int runs = 0;
+    for (Family family : {O6,O7,P,S0,S6,S7}) {
+        const char* name = configs[family].name;
+        if (argc == 2 && std::string(argv[1]) != name) continue;
+        ++runs;
         Stats stats;
-        std::cout << "Case " << n << " presentations " << bases.raw[n]
-                  << " representatives " << bases.patterns[n].size() << std::endl;
-        int k = 0;
-        for (const Pattern& d : bases.patterns[n]) {
-            Search s(n,d,stats);
+        std::cout << "Case " << name << " presentations " << bases.raw[family]
+                  << " representatives " << bases.patterns[family].size() << std::endl;
+        int k = 0, alive = 0;
+        for (const Pattern& d : bases.patterns[family]) {
+            Search s(family,d,stats);
             if (s.survives()) {
                 std::cerr << "Survivor at index " << k << std::endl;
-                return EXIT_FAILURE;
+                ++alive;
             }
             ++k;
             if (k % 256 == 0) std::cerr << "Completed " << k << std::endl;
@@ -565,6 +702,9 @@ int main() {
         std::cout << "\nPrefixes";
         for (Word w : stats.prefixes) std::cout << " " << w;
         std::cout << "\nFinal stage used on " << stats.extra << " bases"
-                  << "\nSurvivors 0" << std::endl;
+                  << "\nTriangle selections " << stats.triangles
+                  << "\nSurvivors " << alive << std::endl;
+        if (alive) return EXIT_FAILURE;
     }
+    assert(runs > 0);
 }

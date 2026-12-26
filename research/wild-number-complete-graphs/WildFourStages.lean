@@ -1,16 +1,17 @@
-import WildThreeDefs
+import WildFourDefs
 
 /-!
-# Completeness of the three-stage selection rule
+# Completeness of the three-stage selection rule with a terminal test
 
 Stars are ordered by their first positive weight, with arbitrary tie breaking.
 A search state records the current target and the chosen stars. The candidate
 set is the suffix of the exposed groups that passes the pair and budget tests.
-The result concerns this abstract search, assuming the pool, weights and pair
-tests are supplied. It does not verify the generation of the pool.
+Since a branch can stop before exhausting a witness, the witness must
+justify the terminal test for each subset. The pool, weights, pair tests
+and terminal test are parameters of the search.
 -/
 
-namespace WildThree
+namespace WildFour
 
 open Finset
 
@@ -23,6 +24,8 @@ structure Search (α : Type*) where
   ok : α → α → Prop
   missing : α → Prop
   exceptional : α → Prop
+  limit : ℕ
+  guard : Finset α → Prop
 
 namespace Search
 
@@ -39,7 +42,7 @@ noncomputable def exceptions (s : Finset α) : ℕ := by
   exact (s.filter P.exceptional).card
 
 /-- The two budgets are separate, so a star may count against both. -/
-def Budget (s : Finset α) : Prop := P.absent s ≤ 2 ∧ P.exceptions s ≤ 2
+def Budget (s : Finset α) : Prop := P.absent s ≤ 2 ∧ P.exceptions s ≤ P.limit
 
 /-- A witness need not include every star in the candidate pool. -/
 structure Feasible (s : Finset α) : Prop where
@@ -47,8 +50,9 @@ structure Feasible (s : Finset α) : Prop where
   size : s.card ≤ 9
   compatible : ∀ x ∈ s, ∀ y ∈ s, x ≠ y → P.ok x y
   missing_le : P.absent s ≤ 2
-  exceptions_le : P.exceptions s ≤ 2
+  exceptions_le : P.exceptions s ≤ P.limit
   quota : ∀ i, P.target i ≤ ∑ x ∈ s, P.w x i
+  terminal : ∀ t ⊆ s, P.guard t
 
 def total (i : Fin 3) (s : Finset α) : ℕ := ∑ x ∈ s, P.w x i
 
@@ -83,7 +87,7 @@ theorem mem_candidates {i : Fin 3} {t : Finset α} {x : α} :
 A choice must pass the upper bound using the total weight of its remaining
 compatible suffix, even before the search is allowed to continue. -/
 inductive Success : Fin 3 → Finset α → Prop
-  | done {t} (met : P.target 2 ≤ P.total 2 t) : Success 2 t
+  | done {t} (met : P.target 2 ≤ P.total 2 t) (passed : P.guard t) : Success 2 t
   | advance {i j : Fin 3} {t} (next : i.val + 1 = j.val)
       (met : P.target i ≤ P.total i t) (tail : Success j t) : Success i t
   | choose {i t x} (need : P.total i t < P.target i) (room : t.card < 9)
@@ -92,7 +96,7 @@ inductive Success : Fin 3 → Finset α → Prop
       (tail : Success i (insert x t)) : Success i t
 
 /-- At the empty prefix, only the first group is exposed. -/
-theorem mem_initial {x : α} :
+theorem mem_initial {x : α} (admissible : x ∈ P.pool → P.exceptional x → 0 < P.limit) :
     x ∈ P.candidates 0 ∅ ↔ x ∈ P.pool ∧ 0 < P.w x 0 := by
   rw [P.mem_candidates]
   constructor
@@ -103,7 +107,11 @@ theorem mem_initial {x : α} :
     refine ⟨hx, ⟨0, le_rfl, hp⟩, by simp, ?_⟩
     classical
     unfold Budget absent exceptions
-    constructor <;> exact (card_filter_le _ _).trans (by simp)
+    constructor
+    · exact (card_filter_le _ _).trans (by simp)
+    · by_cases he : P.exceptional x
+      · exact (card_filter_le _ _).trans (by simp; exact admissible hx he)
+      · simp [filter_singleton, he]
 
 /-- After a choice, filter its later suffix by the pair test and the
 updated budgets for exceptional stars and stars lacking the missing colour. -/
@@ -179,7 +187,7 @@ private theorem continue_prefix (ordered : P.Ordered) {s : Finset α} (good : P.
   by_cases met : P.target i ≤ P.total i t
   · by_cases last : i = 2
     · subst i
-      exact .done met
+      exact .done met (good.terminal t pre.1)
     let j : Fin 3 := ⟨i.val + 1, by omega⟩
     exact .advance (j := j) rfl met (continue_prefix ordered good j t pre)
   have need := lt_of_not_ge met
@@ -221,4 +229,4 @@ theorem complete_of_feasible (ordered : P.Ordered) {s : Finset α} (good : P.Fea
   P.continue_prefix ordered good 0 ∅ ⟨empty_subset _, by simp⟩
 
 end Search
-end WildThree
+end WildFour

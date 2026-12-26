@@ -1,4 +1,4 @@
-import WildThreeDefs
+import WildFourDefs
 
 /-!
 # Four-vertex links in an edge-coloured complete graph
@@ -9,7 +9,7 @@ counted with multiplicity. A five-set is rainbow if all its four-element
 faces have zero link.
 -/
 
-namespace WildThree.Factorization
+namespace WildFour.Factorization
 open Finset
 
 variable {V C : Type*} [DecidableEq V] [DecidableEq C] (F : Factorization V C)
@@ -127,7 +127,8 @@ theorem rainbow_of_faces {S : Finset V} (h5 : S.card = 5)
         card_insert_of_notMem (by simp [Ne.symm out.2, (F.mate_inj d).ne (Ne.symm out.1)]),
         card_pair (F.ne d b).symm]
   have subA : A ⊆ S := by
-    simp [A, Finset.insert_subset_iff, (mem_filter.mp ha).1, (mem_filter.mp ha).2, (mem_filter.mp hb).1, (mem_filter.mp hb).2]
+    simp [A, Finset.insert_subset_iff, (mem_filter.mp ha).1, (mem_filter.mp ha).2,
+      (mem_filter.mp hb).1, (mem_filter.mp hb).2]
   obtain ⟨x, hx, omitx⟩ := exists_mem_notMem_of_card_lt_card (show A.card < S.card by omega)
   have eq : A = S.erase x := by
     apply eq_of_subset_of_card_le
@@ -169,4 +170,4 @@ theorem rainbow_five {a b c d x : V} (h5 : ({a,b,c,d,x} : Finset V).card = 5)
 
 end Rainbow
 
-end WildThree.Factorization
+end WildFour.Factorization

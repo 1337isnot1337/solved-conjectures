@@ -1,4 +1,4 @@
-import WildThreeMass
+import WildFourMass
 
 /-!
 # Exterior stars of a seven-set
@@ -6,7 +6,7 @@ import WildThreeMass
 Each spoke records its colour on one vertex of the base. The exceptional
 flag marks a centre that we do not require to be a losing deletion.
 -/
-namespace WildThree
+namespace WildFour
 open Finset
 
 structure Star {V : Type*} (U : Finset V) (C : Type*) where
@@ -18,10 +18,6 @@ variable {V C : Type*} {U : Finset V}
 def Star.used [DecidableEq C] (s : Star U C) : Finset C := univ.image s.spoke
 
 def Star.e (s : Star U C) : ℕ := s.exceptional.toNat
-
-def target (forced : Bool) (n : ℕ) (i : Fin 3) : ℕ :=
-  if n = 6 then if i = 0 then (if forced then 6 else 7) else 0
-  else if i = 0 then 2 else if i = 1 then 4 else 9
 
 namespace Factorization
 
@@ -62,4 +58,4 @@ def weight (forced : Bool) (n : ℕ) (s : Star U C) (i : Fin 3) : ℕ :=
   else 3 + c - (r + 2*e)
 
 end Factorization
-end WildThree
+end WildFour

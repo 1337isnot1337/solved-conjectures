@@ -1,12 +1,13 @@
-import WildThreeIncidence
+import WildFourFamily
+import WildFourIncidence
 
 /-!
-# The quotas for two possible winning deletions
+# The quotas for three possible winning deletions
 
-The ordinary bases have two exterior exceptional centres. A forced base
-contains one exception and discards the other, at cost at most three.
+The number of exterior exceptions depends on the family. Case S0
+contains two exceptions and discards the other, at cost at most three.
 -/
-namespace WildThree.Factorization
+namespace WildFour.Factorization
 open Finset
 
 variable {V C : Type*} [DecidableEq V] [Fintype C] (F : Factorization V C)
@@ -134,34 +135,38 @@ theorem seven_quotas {α : Type*} (forced : Bool) (E : Finset α) (s : α → St
 
 /-- Retaining only the selected stars still meets every search quota. -/
 theorem selected_quota (hv : Fintype.card V = 16) (hc : Fintype.card C = 15)
-    (h : F.Base p U n) (hn : n = 6 ∨ n = 7)
-    (count : (E \ U).card = if forced then 1 else 2) (i : Fin 3) :
-    target forced n i ≤ ∑ x ∈ F.selected E U forced n, F.weight forced n (F.star E U x) i := by
+    (he : E.card = 3) (f : Family) (h : F.Base p U f.n)
+    (count : (E ∩ U).card = f.flags) (i : Fin 3) :
+    f.target i ≤ ∑ x ∈ F.selected E U f.forced f.n, F.weight f.forced f.n (F.star E U x) i := by
   classical
-  rw [sum_subset (show F.selected E U forced n ⊆ Uᶜ from filter_subset ..)
-    (fun x hx hnsel => F.dropped hc h hn (F.star E U x)
+  rw [sum_subset (show F.selected E U f.forced f.n ⊆ Uᶜ from filter_subset ..)
+    (fun x hx hnsel => F.dropped hc h f.six_or_seven (F.star E U x)
       (fun hr => hnsel (mem_filter.mpr ⟨hx,hr⟩)) i)]
   have hE : (Uᶜ).card = 9 := by rw [card_compl, hv, h.2.1]
   have hr := F.sum_hits E h.2.1
   rw [h.2.2.2.1] at hr
-  have he := F.flag_total E U
-  rw [count] at he
-  rcases hn with rfl | rfl
-  · by_cases hi : i = 0
+  have flags := F.flag_total E U
+  rw [card_sdiff, inter_comm U E, he, count] at flags
+  rcases f.six_or_seven with hn | hn
+  · rw [hn] at hr ⊢
+    by_cases hi : i = 0
     · subst i
       have q := sum_le_sum (s := Uᶜ) fun x _ =>
-        show 3 ≤ F.weight forced 6 (F.star E U x) 0 + F.hits (F.star E U x) +
-            (if forced then 3 else 1) * (F.star E U x).e by
+        show 3 ≤ F.weight f.forced 6 (F.star E U x) 0 + F.hits (F.star E U x) +
+            (if f.forced then 3 else 1) * (F.star E U x).e by
           simp only [weight, ite_true]
           omega
-      simp only [sum_add_distrib, ← mul_sum, sum_const, nsmul_eq_mul, Nat.cast_id, hE, hr, he] at q
-      cases forced <;> simp [target] at q ⊢ <;> omega
-    simp [target, hi]
-  · have hc' := F.sum_carries E U
+      simp only [sum_add_distrib, ← mul_sum, sum_const, nsmul_eq_mul, Nat.cast_id, hE, hr, flags] at q
+      cases f <;> simp [Family.n, Family.target, Family.flags, Family.forced] at q hn ⊢ <;> omega
+    simp [Family.target, hn, hi]
+  · rw [hn] at hr ⊢
+    have hc' := F.sum_carries E U
     rw [h.2.1, show (F.missing U).card = 1 by have := F.missing_card hc h; omega] at hc'
-    have q := F.seven_quotas forced Uᶜ (F.star E U) hE hr hc'
-    rw [he] at q
-    have : (if forced then 1 else 2 : ℕ) ≤ 2 := by split <;> decide
-    rcases (show i = 0 ∨ i = 1 ∨ i = 2 by omega) with rfl | rfl | rfl <;> simp [target] <;> omega
+    have q := F.seven_quotas f.forced Uᶜ (F.star E U) hE hr hc'
+    rw [flags] at q
+    cases f <;> simp [Family.n] at hn
+    all_goals
+      rcases (show i = 0 ∨ i = 1 ∨ i = 2 by omega) with rfl | rfl | rfl <;>
+        simp [Family.target, Family.n, Family.flags] at q ⊢ <;> omega
 
-end WildThree.Factorization
+end WildFour.Factorization

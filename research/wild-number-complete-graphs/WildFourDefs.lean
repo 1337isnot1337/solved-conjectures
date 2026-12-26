@@ -7,7 +7,7 @@ import Mathlib.Tactic.Ring
 /-! A one-factorization via its edge colours and the mate of each vertex in
 each matching. The colour on the diagonal is ignored. -/
 
-namespace WildThree
+namespace WildFour
 open Finset
 
 structure Factorization (V C : Type*) where
@@ -56,4 +56,4 @@ def Base (p : V) (U : Finset V) (n : ℕ) : Prop :=
     ∃ x ∈ U, F.Core (U.erase x)
 
 end Factorization
-end WildThree
+end WildFour

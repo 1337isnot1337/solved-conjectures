@@ -1,4 +1,4 @@
-import WildThreeStars
+import WildFourStars
 
 /-!
 # Exterior incidences of the doubled and missing colours
@@ -8,7 +8,7 @@ the exterior stars carrying that colour. Summing first by colour gives
 the total numbers of doubled-colour spokes and missing-colour spokes.
 -/
 
-namespace WildThree.Factorization
+namespace WildFour.Factorization
 open Finset
 
 variable {V C : Type*} [DecidableEq V] (F : Factorization V C)
@@ -110,4 +110,4 @@ theorem flag_total (E U : Finset V) :
   refine sum_congr rfl fun x _ => ?_
   by_cases h : x ∈ E <;> simp [Star.e, star, h]
 
-end WildThree.Factorization
+end WildFour.Factorization

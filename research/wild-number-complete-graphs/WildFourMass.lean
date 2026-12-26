@@ -1,8 +1,8 @@
-import WildThreeDefs
+import WildFourDefs
 
 /-! Counting coloured incidences within a vertex set. -/
 
-namespace WildThree.Factorization
+namespace WildFour.Factorization
 open Finset
 
 variable {V C : Type*} [DecidableEq V] [Fintype C] (F : Factorization V C)
@@ -43,4 +43,4 @@ theorem relation {U : Finset V} (h : F.NoTriple U) :
     F.mass, sum_const_nat (m := 2) (fun _ _ => rfl), card_univ, mul_comm (Fintype.card C)] at heq
   exact heq
 
-end WildThree.Factorization
+end WildFour.Factorization
