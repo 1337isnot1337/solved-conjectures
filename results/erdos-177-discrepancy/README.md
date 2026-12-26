@@ -19,7 +19,9 @@ Write `D(d)` for the supremum of the absolute sum of the signs over finite arith
 
 For example, `g(d) = √(d log(2d))` already forces zero entropy. Replacing the logarithm by its power `1 + ε` allows positive entropy for every positive `ε`. The theorem deals with uniform bounds on all progressions, including those with very large starting point.
 
-**Status.** Written partial theorems prepared with OpenAI Codex for Cinna Davis's collection. The proof uses the finite signing argument in Samuel Korsky's December 3 preprint. The entropy dichotomy, finite estimate and automatic-sequence obstructions are the contributions proposed here. The [author checks](CHECKS.md) include an [exact finite verifier](verify.py). There is no Lean formalization or independent review. No external acceptance is claimed.
+**Status.** Written partial theorems prepared with OpenAI Codex for Cinna Davis's collection. The proof uses the finite signing argument in Samuel Korsky's December 3 preprint. The entropy dichotomy, finite estimate and automatic-sequence obstructions are the contributions proposed here. The [author checks](CHECKS.md) include an [exact finite verifier](verify.py). There is no independent review. No external acceptance is claimed.
+
+**Lean status:** partial. The necessity half of the entropy threshold and the singularity statement are [formalized in Lean](FORMALIZATION.md); the converse and the other theorems are not.
 
 <details>
 <summary>Citation and sources</summary>
