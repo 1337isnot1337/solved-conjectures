@@ -77,4 +77,3 @@ From the `lean` directory, run `lake build Conjectures.ErdosSaksSosInducedTrees`
 | `example_four` | at excess $`\lceil n/L\rceil`$ the coefficient is four |
 
 The general formula for the excess of the line graph of a tree and the equality of $`t(L(T))`$ with the diameter of $`T`$ are not formalized. The construction used here does not need them.
-

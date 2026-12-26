@@ -2682,4 +2682,6 @@ import Conjectures.CillerueloQuasiSidon
 import Conjectures.SobolewskiUlasExceptionDirect
 import Conjectures.ErdosWeissDotProducts
 import Conjectures.ErdosRenyiSingularRadii
+import Conjectures.ConwayCroftAngles
+import Conjectures.ErdosSymmetricRootCounts
 import Conjectures.ErdosSaksSosInducedTrees

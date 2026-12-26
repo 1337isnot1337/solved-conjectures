@@ -1,5 +1,17 @@
 # History
 
+## 26 December 2026 — Weighted bipartization for ordered crowns
+
+Prove2Me verified [@Nickrobbins95’s proof](https://prove2.me/submissions/d715108a-1ed7-4287-a3c8-4cfa0c0a5f7c) for every ordered crown with nonnegative vertex weights. The [archive](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns) includes both supporting proofs. The full triangle-free conjecture remains open.
+
+## 27 December 2026 — Lean proof of the symmetric root count results
+
+A new Lean module proves the [results on Erdős’s symmetric root count question](results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the angle distribution results
+
+A new Lean module proves the [limiting orders for small and nearly straight angles](results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the singular radii results
 
 A new Lean module proves the [results on the Erdős–Rényi singular radii question](results/erdos-renyi-singular-radii/FORMALIZATION.md).
