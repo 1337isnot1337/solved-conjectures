@@ -25,11 +25,11 @@ The reduction uses [Caleshu's angular sign and variance formula](https://github.
 
 Suppose a smallest counterexample has $`n\ge100z^2(1+\log z)`$. Write $`D=\binom n2`$, $`X`$ for the forward count in a uniform order, $`F(q)=n!\,\mathbb E q^X`$, and $`\phi(t)=\mathbb E e^{it(X-D/2)}`$. Reversal gives symmetry with center $`D/2`$. Grouping by the first vertex gives $`F=\sum_v q^{p_v}F_{T-v}`$ where $`p_v`$ is its outdegree.
 
-Our class is closed under vertex deletion. The child polynomials are unimodal with center $`(D-n+1)/2`$. Hence for $`1\le j\le D/2`$ the difference $`[q^j]F-[q^{j-1}]F`$ is nonnegative whenever $`2j-1\le D-n+1`$. In the remaining range put $`d=D-2j+1`$, so $`1\le d<n-1`$. By Fourier inversion, with $`\operatorname{sinc}(u)=\sin(u)/u`$ extended continuously at zero, this difference is
+Our class is closed under vertex deletion. The child polynomials are unimodal with center $`(D-n+1)/2`$. Hence for $`1\le j\le D/2`$ the difference $`[q^j]F-[q^{j-1}]F`$ is nonnegative whenever $`2j-1\le D-n+1`$. In the remaining range put $`d=D-2j+1`$, so $`1\le d<n-1`$. By Fourier inversion, with $`\mathop{\mathrm{sinc}}(u)=\sin(u)/u`$ extended continuously at zero, this difference is
 ```math
  \frac{n!d}{2\pi n^{9/2}}
  \int_0^{\pi n^{3/2}} y^2
- \operatorname{sinc}(t/2)\operatorname{sinc}(dt/2)\phi(t)\,dy,
+ \mathop{\mathrm{sinc}}(t/2)\mathop{\mathrm{sinc}}(dt/2)\phi(t)\,dy,
  \qquad t=y/n^{3/2}.
  \tag{2}
 ```
@@ -37,10 +37,10 @@ Indeed the kernel before rescaling is $`2\sin(t/2)\sin(dt/2)`$.
 
 By the [angular sign](two-exceptions.md#two-bounds-for-the-characteristic-function), $`\phi(t)\ge0`$ through $`2\pi/n`$, and both sinc factors are nonnegative there. The variance identity gives
 ```math
- \operatorname{Var}(X)=\frac{D+\sum_v(2p_v-n+1)^2}{12}
+ \mathop{\mathrm{Var}}(X)=\frac{D+\sum_v(2p_v-n+1)^2}{12}
  \le\frac{n(n-1)(2n+5)}{72}\le\frac{n^3}{32}.
 ```
-For the first inequality, $`\sum_v\binom{p_v}{2}`$ counts transitive triples and is maximized by a transitive tournament. Thus on $`0\le y\le8`$ the characteristic function is at least $`1-y^2/64`$. Both sinc arguments are at most $`4/\sqrt n\le0.4`$, so their product exceeds $`0.94`$ by $`\operatorname{sinc}(u)\ge1-u^2/6`$. The integral through $`y=2\pi\sqrt n`$ therefore contributes at least
+For the first inequality, $`\sum_v\binom{p_v}{2}`$ counts transitive triples and is maximized by a transitive tournament. Thus on $`0\le y\le8`$ the characteristic function is at least $`1-y^2/64`$. Both sinc arguments are at most $`4/\sqrt n\le0.4`$, so their product exceeds $`0.94`$ by $`\mathop{\mathrm{sinc}}(u)\ge1-u^2/6`$. The integral through $`y=2\pi\sqrt n`$ therefore contributes at least
 ```math
  0.94\int_0^8 y^2(1-y^2/64)\,dy>64.
  \tag{3}
