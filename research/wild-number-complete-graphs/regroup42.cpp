@@ -2,28 +2,17 @@
 // absent colours. See regroup42.md for the reduction to six rows.
 #include <algorithm>
 #include <array>
-#include <bit>
-#include <cstdint>
+#include "projection.hpp"
 #include <iostream>
-#include <stdexcept>
 #include <string>
-#include <vector>
 
 namespace {
-using Bits = std::uint64_t;
-using Part = std::array<int, 3>;
-using std::popcount;
-constexpr int W = 511, S = 31;
+using namespace projection;
+const Model model;
 constexpr Bits allOdd = (Bits{1} << 40) - 1;
 constexpr Bits allEdges = (Bits{1} << 36) - 1;
 
-void require(bool ok) {
-    if (!ok) throw std::logic_error("regroup42 check failed");
-}
-
 struct Placement { Bits marks, edges; };
-std::vector<int> edges, triples;
-std::vector<Part> parts;
 std::vector<Placement> choices[128][9];
 int oddIndex[512], odd[40];
 Placement chosen[15];
@@ -58,62 +47,15 @@ void save(char kind, int p, Bits used, const std::vector<int>& marks) {
     }
 }
 
-// p is the exterior root partner, or zero for F,G. The points in m
-// are paired to ordinary interior vertices, with the same notation as
-// in the table in profile.md.
-void generate(char kind, int p, int m, int left, int next = 0, Bits used = 0) {
-    if (left) {
-        for (int i = next; i < 36; ++i)
-            if ((edges[i] & m) == edges[i])
-                generate(kind, p, m ^ edges[i], left-1, i+1, used | (Bits{1} << i));
-        return;
-    }
-    auto add = [&](int q, std::vector<int>& v) {
-        for (Bits b = used; b; b &= b-1) v.push_back(q | edges[std::countr_zero(b)]);
-    };
-    std::vector<int> v;
-    if (p) add(p, v);
-    if (kind == 'O') {
-        for (int t : triples)
-            if ((m & t) == t && t < (m ^ t)) save(kind, p, used, {v.front(), t, m ^ t});
-    } else if (kind == 'I') {
-        for (int a = m; a; a &= a-1) {
-            auto w = v;
-            add(a & -a, w);
-            w.push_back(m ^ (a & -a));
-            save(kind, p, used, w);
-        }
-    } else if (kind == 'G') {
-        for (int t : triples) if ((m & t) == t) save(kind, p, used, {t});
-    } else {
-        if (kind == 'J')
-            for (int a = m; a; a &= a-1) add(a & -a, v);
-        if (kind != 'C') v.push_back(m | p);
-        save(kind, p, used, v);
-    }
-}
-
 void prepare() {
     int n = 0;
-    for (unsigned t = 0; t <= W; ++t) {
-        if (popcount(t) == 2) edges.push_back(t);
-        if (popcount(t) == 3) {
-            triples.push_back(t);
-            if (popcount(unsigned(t & S)) % 2) {
-                oddIndex[t] = n;
-                odd[n++] = t;
-            }
+    for (int t : model.triples)
+        if (popcount(unsigned(t & S)) % 2) {
+            oddIndex[t] = n;
+            odd[n++] = t;
         }
-    }
-    for (int a : triples) for (int b : triples)
-        if (a < b && !(a & b) && b < (W ^ a ^ b)) parts.push_back({a, b, W ^ a ^ b});
-    require(edges.size() == 36 && triples.size() == 84 && parts.size() == 280 && n == 40);
-    for (int p = 1; p <= W; p *= 2) {
-        for (char c : std::string("OICDJ"))
-            generate(c, p, W ^ p, c == 'O' ? 1 : (c == 'I' || c == 'C') ? 2 : 3);
-    }
-    generate('F', 0, W, 3);
-    generate('G', 0, W, 2);
+    require(n == 40);
+    model.templates(save);
     for (int t = 0; t < 40; ++t) {
         bool mixed = (odd[t] & S) != odd[t];
         require(popcount(fMask[t]) == 15*mixed && popcount(gMask[t]) == 45*mixed);
@@ -130,28 +72,9 @@ struct Stats {
 // triple, including all ten splits. A common mark rules it out entirely.
 void check() {
     ++stats.complete;
-    int cost[512]{};
-    for (int i = 0; i < 15; ++i) {
-        int p = i < 9 ? 1 << i : 0;
-        Bits used = chosen[i].edges;
-        int n = popcount(used), m = W ^ p;
-        for (Bits b = used; b; b &= b-1) {
-            int e = edges[std::countr_zero(b)];
-            if (p) cost[p | e] += 10;
-            m ^= e;
-        }
-        if (n == 3) cost[m | p] += 10;
-        if (n < 3 || !p)
-            for (int t = m; t; t = (t-1) & m)
-                if (popcount(unsigned(t)) == 3) ++cost[t];
-        if ((n == 2 && p) || n == 3)
-            for (Bits b = used; b; b &= b-1) {
-                int e = edges[std::countr_zero(b)];
-                for (int a = m; a; a &= a-1) cost[e | (a & -a)] += n == 3 && p ? 2 : 1;
-            }
-    }
+    auto cost = model.costs(chosen);
     int best = 10, total = 0;
-    for (auto [a,b,c] : parts) {
+    for (auto [a,b,c] : model.parts) {
         int v = cost[a]+cost[b]+cost[c];
         best = std::min(best, v);
         total += std::max(0, 7-v);
