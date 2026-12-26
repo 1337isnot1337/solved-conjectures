@@ -63,7 +63,7 @@ An independent OpenAI Codex review checked the underlying construction, the arbi
 - **Accumulating singular directions.** Off the prescribed closed set the rotations of a closed sector lie in a common compact set omitting 1. At an atom divide by the positive radial sum before passing to the limit. Each quotient in the integral is bounded by one, even for atoms near the chosen direction. Closedness then supplies all accumulation points.
 - **Different coefficient bounds.** The arbitrarily slow upper factor is obtained with a separate support and stage weights. The number of indices in a stage may be arbitrarily large compared with its starting index. Assigning mass one to each stage keeps the block estimates summable. The proof gives no uniform harmonic-weight conclusion for this construction. The bounded-factor obstruction uses the additional lower bound $`\Delta n_k>\eta^k`$.
 
-These checks concern the written argument. There is no machine-checked proof or external referee report.
+These checks concern the written argument. There is no external referee report. The theorems are also [proved in Lean](FORMALIZATION.md).
 
 ## Other comparisons and limits of the search
 
