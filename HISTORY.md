@@ -1,5 +1,9 @@
 # History
 
+## 26 December 2026 — Nineteen external Lean proofs
+
+[Jaaaayden](https://github.com/Jaaaayden) contributed [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2915) and [one further proof](https://github.com/1337isnot1337/solved-conjectures/pull/2916) with Claude Opus 5.6. Each proves a supporting statement in the mission definitions. The [Open Math Agents guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/OTHER-SOURCES.md#open-math-agents) credits seven further proofs and explains what each covers. All nineteen passed kernel replay with Lean 4.33.1.
+
 ## 26 December 2026 — 64 more Prove2Me missions
 
 The [Prove2Me archive](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) now covers 194 completed missions. The update adds 66 accepted solutions and 55 supporting proofs. Each entry links to the statement and names the contributor. The ranked totals above the catalogue count proofs of the published results separately.
