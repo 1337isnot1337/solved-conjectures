@@ -16,6 +16,7 @@ be the largest number of edges in a simple r-graph on n vertices avoiding this s
  \min\big\{n^4,\max\{n(abc)^3,n^2(bc)^2,n^3c,n^2a^2b\}\big\}.
 ```
   See the [complete rule allowing ones](small.md) and [integer evaluator](examples.py). These bounds use a computer-assisted ordering lemma in exact real arithmetic.
+* For **uniformity six** the [sharp formula](six.md) for every branching list adds three terms to the four- and five-uniform rule. Each can improve its order by a polynomial factor. The [finite verification](six_order.py) checks the upper bound by counting projections. [Lean](SupportCount.lean) proves the general counting steps. The [integer evaluator](six_examples.py) includes examples where the new terms are needed.
 * In **every uniformity**, with at least two genuine splits, write D for the product of all degrees and B for the larger of the two products obtained by removing the first or last split. For $`D\lt n`$ we give an [explicit maximum of monomials G](large.md) with
 ```math
  G\ll_r E_r(n,d)\ll_r\max\{G,n^{r-2}B^2\}.
@@ -29,4 +30,4 @@ be the largest number of edges in a simple r-graph on n vertices avoiding this s
 
 The [common reduction](reduction.md) replaces avoidance by a constraint on the possible entries in a list of tuples. A tuple order fails when, after fixing a prefix through an active split, a later coordinate has too few possible values compared with the intervening product of degrees. Every ordering must fail somewhere. A copy need not use the same order of vertex classes on every path. This is why the reverse direction counts paths and treats the smallest branching numbers separately.
 
-The full constant-factor answer for unrestricted r remains open here. This is distinct from [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815), where one optimizes over all patterns, and from the one-split case proved in the literature. No independent mathematical review or Lean verification.
+The full constant-factor answer for unrestricted r remains open here. This is distinct from [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815), where one optimizes over all patterns, and from the one-split case proved in the literature. This work has no independent mathematical review. Lean covers the projection counting steps of the six-uniform result only.
