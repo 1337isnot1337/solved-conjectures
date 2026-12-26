@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
+
+A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
 ## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
 
 The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).
