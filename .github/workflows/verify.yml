@@ -609,6 +609,11 @@ jobs:
         run: |
           python3 results/soukup-complementary-graph-product/verify_grid_patterns.py
           python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py
+      - name: Check Property B dyadic covers and restarted query laws
+        if: ${{ !contains(steps.scope.outputs.skip, ',v567,') }}
+        run: |
+          python3 -I -B -O results/erdos-901-property-b/check_rounds.py
+          python3 -I -B -O results/erdos-901-property-b/check_restarts.py
       - name: Check Property B capped second moment and exposure
         if: ${{ !contains(steps.scope.outputs.skip, ',v566,') }}
         run: python3 -I -B -O results/erdos-901-property-b/check_capped.py
