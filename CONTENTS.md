@@ -366,6 +366,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | Every graph with more than $`n^2/4`$ edges has a triangle whose sorted degrees strictly exceed $`n/2`$, $`(\sqrt2-1)n`$ and $`n/3`$ together. Each coordinate has a sharp integer bound at every admissible edge count. | Not formalized | [Proof and extremal examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/PROOF.md) · [Earlier bounds and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/REVIEW.md) |
 
+## Distinct sums of divisor chains of a primorial
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | For the product $`m`$ of the first $`h`$ primes, the number of distinct integers at most $`m`$ that are sums of divisor chains exceeds $`m^\delta`$ eventually for every fixed $`0<\delta<1`$. Its $`h`$th root is asymptotic to $`h/(e\log 2)`$. | Not formalized | [Proof and asymptotic estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |

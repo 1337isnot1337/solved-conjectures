@@ -1,4 +1,5 @@
 {
+  "erdos-loxton-chain-sums": ["Erdős", "Erdos", "Loxton", "primorial", "divisor chain sums", "partitio numerorum", "representable numbers", "ordered set partitions", "1979"],
   "erdos-triangle-degree-triples": ["Caccetta", "Erdős", "Erdos", "Vijayan", "triangle degrees", "feasible triples", "degree sequence", "Mantel threshold", "JCMCC", "1989 Problem 2", "adjacent vertices of large degree", "sorted degrees"],
   "erdos-girth-six": ["Erdos", "Faudree", "Gyárfás", "Gyarfas", "Schelp", "girth 6", "girth six", "2n-7", "Heawood graph", "3-collapsible", "3-core-critical", "minimum degree three", "minimum degree 3", "1988"],
   "kvwx-colorability": ["Kothari", "Vempala", "Wein", "Xu", "quiet planting", "weak separation", "Conjecture 19", "Conjecture 2.19", "2303.00252", "k-wise independence"],
