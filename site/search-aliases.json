@@ -1,4 +1,9 @@
 {
+  "erdos-nathanson-squarefree-partitions": ["Erdős", "Erdos", "Nathanson", "1979", "oscillating bases", "square-free integers", "minimal bases", "maximal nonbases"],
+  "erdos-polynomial-sampling": ["Erdős", "Erdos", "1976", "unit circle", "regular polygon", "monic polynomials", "sampling design"],
+  "erdos-ney-random-intervals": ["Erdős", "Erdos", "Ney", "1974", "annihilating particles", "random intervals", "one-sided crossings"],
+  "erdos-hajnal-countable-cliques": ["Erdős", "Erdos", "Hajnal", "Komjáth", "Komjath", "Problem IV", "countable ordinals", "partition relation", "continuum hypothesis"],
+  "erdos-herzog-piranian-univalent-series": ["Erdős", "Erdos", "Herzog", "Piranian", "1951", "schlicht functions", "Taylor series", "dyadic density"],
   "erdos-revesz-occupation-counts": ["Erdős", "Erdos", "Révész", "Revesz", "Question 13", "1987", "visit multiplicities", "once-crossed edges", "local times"],
   "erdos-contracted-zeros": ["Erdős", "Erdos", "orthogonal polynomials", "arcsine law", "contracted zeros", "rapid decay", "1972"],
   "erdos-purdy-triangle-shapes": ["Erdős", "Erdos", "Purdy", "1971", "1975", "triangle shapes", "six dimensions", "congruence", "similarity", "Lenz configurations"],

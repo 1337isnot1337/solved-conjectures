@@ -340,6 +340,11 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős–Nathanson on squarefree partitions": "erdos-nathanson-squarefree-partitions",
+    "Erdős on sampling at the vertices of a regular polygon": "erdos-polynomial-sampling",
+    "Erdős–Ney on one-sided random intervals": "erdos-ney-random-intervals",
+    "Erdős–Hajnal Problem IV in Komjáth’s countable formulation": "erdos-hajnal-countable-cliques",
+    "Erdős–Herzog–Piranian on exponents of univalent series": "erdos-herzog-piranian-univalent-series",
     "Erdős–Révész on exact visit counts": "erdos-revesz-occupation-counts",
     "Erdős on contracted orthogonal zeros": "erdos-contracted-zeros",
     "Erdős–Purdy triangle maxima in even dimensions": "erdos-purdy-triangle-shapes",
