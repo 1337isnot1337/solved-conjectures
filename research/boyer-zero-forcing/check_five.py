@@ -45,7 +45,10 @@ def counts(adj):
         moves = [adj[v] & white for v in vertices(blue)]
         moves = [bit for bit in moves if bit.bit_count() == 1]
         forcing[blue] = any(forcing[blue | bit] for bit in moves)
-        contains_fort[white] = not moves or any(
+        # Check the fort definition directly, without using the move list.
+        is_fort = all((adj[i] & white).bit_count() != 1
+                      for i in range(n) if not white & (1 << i))
+        contains_fort[white] = is_fort or any(
             contains_fort[white ^ (1 << v)] for v in vertices(white)
         )
         assert forcing[blue] != contains_fort[white]

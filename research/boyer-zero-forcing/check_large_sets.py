@@ -35,7 +35,7 @@ def check_levels(a, b, k, counts):
         assert (j+1) * counts[j+1] >= (a-j*D) * counts[j]
     assert (M*D-a) * counts[M] >= 0
 
-    # Compare (2) and the path target exactly by clearing the exponent.
+    # Compare (2) and the stronger target exactly by clearing the exponent.
     x = Q(b, n) - Q(1, 2)
     lam = Q(23, 30) / (1 + Q(7, 3)*x)
     for m in range(M+1):
@@ -43,7 +43,7 @@ def check_levels(a, b, k, counts):
     value = sum(counts[m] * lam**m for m in range(M+1))
     rhs = (1 + D*lam)**r.numerator
     assert value**r.denominator >= rhs
-    assert comb(b, k)**r.denominator * rhs >= comb(n-k-1, k)**r.denominator
+    assert comb(b, k)**r.denominator * rhs >= comb(n-k, k)**r.denominator
     return value**r.denominator == rhs
 
 
