@@ -1784,6 +1784,20 @@
       ]
     },
     {
+      "id": "erdos-critical-points-sharp-radius",
+      "title": "The sharp root radius for polynomials with prescribed critical points",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1983-24.pdf#page=7",
+      "scope": "The set of uniform radii has least element √3.",
+      "difficulty": "advanced",
+      "mission": "erdos-critical-points-sharp-radius",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/b0bfa8b9474ad26560999d3d1870610f256a3825/research/erdos-prescribed-critical-points/REVIEW.md",
+      "catalogue": [
+        "erdos-prescribed-critical-points"
+      ]
+    },
+    {
       "id": "erdos-galvin-hajnal-four-configuration-avoidance",
       "title": "Erdős–Galvin–Hajnal four-configuration avoidance, relative independence",
       "status": "written_unformalized",
@@ -1951,6 +1965,34 @@
       ]
     },
     {
+      "id": "erdos-lebesgue-all-orders",
+      "title": "Sharp superlevel lengths for Lagrange interpolation",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1983-24.pdf#page=8",
+      "scope": "For c ≥ 0 and 0 < b ≤ 2, the lower bound D(X,c log n) ≥ b holds for all positive integers n and all rows of size n if and only if c ≤ (2−b)/π.\n\nFor each fixed c ≥ 0, the infimum of D(X,c log n) over all n-node rows converges as n tends to infinity to max(0,2−πc).\n\nFor every d strictly between 0 and Euler’s constant minus 1/2 there exists an integer N ≥ 2 such that for every n ≥ N, every row X of size n and every u > 0, one has D(X,u) ≥ 2−πu/(log n+d).\n\nFor 0 < c < 2/π put t = πc/2, a = (1−t²)/(1+t²). For every positive n the rows X(n,0) and X(n,a) are admissible and D(X(n,0),c log n) ≥ (4/π) arccos t. The lengths for X(n,0) converge to this lower bound. Those for X(n,a) converge to (4/π) arcsin √a, which is strictly smaller.",
+      "difficulty": "advanced",
+      "mission": "erdos-lebesgue-all-orders",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/cbec922bd41274d4d47adab85589f4c37d61bd70/research/erdos-interpolation-length/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/cbec922bd41274d4d47adab85589f4c37d61bd70/research/erdos-interpolation-length/REVIEW.md",
+      "catalogue": [
+        "erdos-interpolation-length"
+      ]
+    },
+    {
+      "id": "erdos-limsup-power-sums",
+      "title": "The sharp weighted minimum for limit superiors of prefix power sums",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1983-24.pdf#page=4",
+      "scope": "For each integer q ≥ 2 the minimum over all unit sequences of the sum of (1−k/q)Lₖ for 1 ≤ k < q is one quarter of the sum of 1/sin(πr/q) for 1 ≤ r < q. As n tends to infinity the infimum over unit sequences of the sum of Lₖ for 1 ≤ k ≤ n, divided by n log n, tends to 1/(2π).",
+      "difficulty": "advanced",
+      "mission": "erdos-limsup-power-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8b79cc73cc9b005891ffa1f10e20cf31c366657e/research/erdos-aggregate-power-sums/SHARP.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8b79cc73cc9b005891ffa1f10e20cf31c366657e/research/erdos-aggregate-power-sums/REVIEW.md",
+      "catalogue": [
+        "erdos-aggregate-power-sums"
+      ]
+    },
+    {
       "id": "erdos-loxton-primorial-powers",
       "title": "How many integers are sums of a chain of divisors of a primorial?",
       "status": "written_unformalized",
@@ -1976,6 +2018,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/59d55d01cd8dad11f527fa1e1f10e3793e05fdad/research/erdos-loxton-chain-sums/REVIEW.md",
       "catalogue": [
         "erdos-loxton-chain-sums"
+      ]
+    },
+    {
+      "id": "erdos-maximal-prefix-power-sums",
+      "title": "Erdős’s aggregate inequality for maximal prefix power sums",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1983-24.pdf#page=4",
+      "scope": "For every such sequence and every integer n ≥ 1, the sum of Bₖ over 1 ≤ k ≤ n is strictly greater than n log n divided by 2π.",
+      "difficulty": "advanced",
+      "mission": "erdos-maximal-prefix-power-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/8b79cc73cc9b005891ffa1f10e20cf31c366657e/research/erdos-aggregate-power-sums/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/8b79cc73cc9b005891ffa1f10e20cf31c366657e/research/erdos-aggregate-power-sums/REVIEW.md",
+      "catalogue": [
+        "erdos-aggregate-power-sums"
       ]
     },
     {
@@ -2061,6 +2117,34 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/6848524e6652fd9e69dd584fa6d88c69e1bd2ec4/research/erdos-purdy-straus-areas/REVIEW.md",
       "catalogue": [
         "erdos-purdy-straus-areas"
+      ]
+    },
+    {
+      "id": "erdos-revesz-favourite-sites-cubic-order",
+      "title": "Cubic logarithmic growth of the number of distinct favourite sites",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2",
+      "scope": "For the same simple symmetric walk, Dₙ is integrable for each n. Its expectation lies between positive constant multiples of (log n)³ for all sufficiently large n. There are deterministic real numbers 0 < c < C such that almost surely c(log n)³ ≤ Dₙ ≤ C(log n)³ for all sufficiently large n. Almost surely log Dₙ divided by log log n tends to 3.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-favourite-sites-cubic-order",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/GROWTH.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-favourite-sites"
+      ]
+    },
+    {
+      "id": "erdos-revesz-favourite-sites-polylog",
+      "title": "The Erdős–Révész bound for distinct favourite sites",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1987-26.pdf#page=2",
+      "scope": "There exists a real exponent p > 0 such that, with probability one, there is an integer N ≥ 3 for which every integer n ≥ N satisfies Dₙ < (log n)ᵖ.",
+      "difficulty": "advanced",
+      "mission": "erdos-revesz-favourite-sites-polylog",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/68cc26c74a57448112c1c84acde9ceba54b70076/research/erdos-revesz-favourite-sites/REVIEW.md",
+      "catalogue": [
+        "erdos-revesz-favourite-sites"
       ]
     },
     {
