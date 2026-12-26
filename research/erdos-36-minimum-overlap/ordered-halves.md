@@ -1,6 +1,8 @@
 # Ordered reflected halves in Erdős #36
 
-**Conditional partial theorem, awaiting independent review.** Suppose that every pair of cells disagreeing with its reflection has the same color on the left. The pairs may be scattered arbitrarily. At a potential minimizing ratio we give one vector that works simultaneously on the interiors of **all** maximizing unit intervals. Combining it with a strictly inward weak first move excludes finite attainment. Ordinary distance exchanges suffice under the additional span conditions below.
+**Conditional partial theorem.** [Two internal reviews](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8082351766) covered the original proof. The [moment test](#a-test-using-only-moments) below is a later supplement awaiting review.
+
+Suppose that every pair of cells disagreeing with its reflection has the same color on the left. The pairs may be scattered arbitrarily. At a potential minimizing ratio we give one vector that works simultaneously on the interiors of **all** maximizing unit intervals. Combining it with a strictly inward weak first move excludes finite attainment. Ordinary distance exchanges suffice under the additional span conditions below.
 
 The earlier [single-block proof](central-intervals.md) used one central interval and required either a filled block or a short window. Here we average central intervals with a signed weight. This permits arbitrary gaps, using only an upper bound on the number of disagreements and an upper bound on their total distance from the center. Both bounds come from the estimates in [Ercan v1, pp. 3–4](https://hexagonmath.org/pdf/2612.07534v1#page=3). The numerical inputs from that preprint remain external hypotheses.
 
@@ -153,3 +155,54 @@ It suffices to use squares of side $`1/X`$ divided by both diagonals. Within eac
 **Between nodes.** Add $`\mathop{\mathrm{Var}}(g')/(16X^2)`$ for $`F_g`$ as in the preceding proof, and $`\max|w'|/(8X^2)`$ for $`W(r)`$ since $`r`$ is affine on each strip. Trapezoidal integration of $`w`$ to the nodes is exact. The remaining shift terms on each strip are affine or constant. Closed windows give upper estimates from either side. Thus the checked bounds apply to every required shift. As a separate check, the verifier compares (8) integrated on individual cell rectangles with the correlation difference and prefix formula for $`w(t)=2-2t`$, $`\beta=2`$. The four triangle centroids integrate the affine pieces exactly. This checks 9,800 identities through 48 cells.
 
 **Scope and attribution.** The [reviewed block result](https://github.com/1337isnot1337/solved-conjectures/pull/2936#issuecomment-8081953347) supplies the primitive argument and the earlier certificates. Ercan supplies the external estimates and the cosine residual method. The weighted correction, cost of the disagreement integral and three joint bounds above remove the block and width restrictions under the ordering in (1). The comparison obstruction to (3), the exchange conditions (4), and mixed orientations remain open. No Lean or external referee claim. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278)
+
+## A test using only moments
+
+Wade Davis and OpenAI Codex · 26 December 2026 · Research supplement awaiting independent review
+
+Conclusion (2) and its consequences under (3) and (4) still hold with the following changes to the hypotheses. Keep the ordering in (1) and assume
+```math
+0.3806\le M\le0.380857,\qquad
+\int_0^1 yV(y)\,dy\le0.00282.
+```
+For one common sign $`\eta`$, require $`p_l=\int_0^1 f(t)\cos(\pi lt/2)\,dt`$ to satisfy the same 24 intervals for $`10^4p_l`$ as above. These are explicit tests on the word. We derive the mass bound and shift cutoff needed for the calculation from these tests. The inward direction in (3) is still needed for descent and the span conditions in (4) for its ordinary implementation.
+
+**Total disagreement.** Put $`d=\int_0^1V`$. Since $`0\le V\le1`$, the product $`(y-d)(V(y)-1_{[0,d]}(y))`$ is nonnegative. Integration gives
+```math
+d^2/2\le\int_0^1 yV(y)\,dy\le0.00282,\qquad d\lt0.0751.
+```
+This replaces the separate hypothesis $`d\le0.0696`$.
+
+**Large shifts.** Put $`s=11/50`$ and $`Q(t)=\cos^{10}(\pi t/2)`$. Its mean on $`[0,1]`$ is $`252/1024`$. Expanding the power and using $`\int_0^1 f=0`$ gives
+```math
+1024\int_0^1 fQ=420p_2+240p_4+90p_6+20p_8+2p_{10}.
+```
+The respective lower endpoints in units of $`10^{-4}`$ are $`1889,-396,579,-243,-157`$. On $`[0,s]`$ we have $`Q(t)\ge1-5(11t/7)^2`$ by $`\pi\lt22/7`$ and $`(1-u)^5\ge1-5u`$ for $`u=\sin^2(\pi t/2)`$. Since $`0\le Q\le1`$ and $`|f|\le1/2`$,
+```math
+\begin{aligned}
+\int_0^s f
+&\ge \int_0^1 fQ-\tfrac12\int_0^1|1_{[0,s]}-Q|
+\\ &\ge\int_0^1 fQ+\tfrac12(s-252/1024)-\tfrac53(11/7)^2s^3
+\\ &\ge 29937353/1881600000>0.01591.
+\end{aligned}
+```
+
+At any shift $`x\ge1+s`$, the overlap uses only the red mass to the left of $`-s`$ and the blue mass to the right of $`s`$. Each mass separately bounds the normalized overlap. At shift $`-x`$ exchange left and right. The smaller of the two masses in either orientation is at most
+```math
+\frac{1-s}{2}+\frac12\int_s^1 V(y)\,dy-\left|\int_s^1 f(y)\,dy\right|
+\le\frac{1-s}{2}+\frac{0.00282}{2s}-\int_0^s f
+\lt0.3805.
+```
+Indeed $`a(\pm y)=1/2+\eta f(y)\mp V(y)/2`$ and the sign of the disagreement term is favorable for the negative shift. This rules out both signs at and beyond $`1.22`$, including the excluded negative endpoint of the middle row.
+
+**Same certificates.** In (9) replace $`0.4771`$ by $`0.4776`$ since $`2-4M\le0.4776`$. In the strip estimate use $`0.00282Y+0.0751U`$. All prices and all other data are unchanged. The [checker](check_ordered_halves.py) evaluates both sets of bounds and checks the cutoff calculation. In the order of the original table the new upper bounds rounded up are
+
+| Range of $`\alpha`$ | Upper bound with the moment tests |
+|---|---|
+| $`[0,0.72]`$ | 0.205725590 |
+| $`[0.72,0.78]`$ | 0.230549976 |
+| $`[0.78,1]`$ | 0.238180437 |
+
+They are below $`0.2382`$. Now $`\delta=1-2M\ge0.238286`$, so the strict margin in (2) holds. The rest of the proof is unchanged.
+
+**Application to a putative finite minimizer.** The peak range follows already from [Samar's finite lower bound](https://github.com/jsamar/erdos36-lower-bound-lean4/blob/6cd32947f50778308988f564845b4fe4eabb715a/Erdos36LowerBound.lean#L111-L113) and [pinfloyd's upper witness](https://github.com/pinfloyd/minimum-overlap-1b-219136-lean/blob/52aa3ea0d36fa4eb188237236fbcfba4c3038576/Solution.lean#L40-L70) using the continuous formulation. [Ercan v1, Theorem 1.2](https://hexagonmath.org/pdf/2612.07534v1#page=3) supplies the first moment and the 24 intervals if assumed. The reported tighter constant bounds in Theorem 1.1 and the large-shift estimate used in Theorem 14.6 are unnecessary here. Application to every ordered finite minimizer remains conditional on the moment estimates. No independent certification of the preprint or Lean verification of this supplement is claimed.
