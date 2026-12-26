@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of a one-vertex interval for Erdős 1011
+
+A new Lean module proves the [one-vertex interval](results/erdos-1011/FORMALIZATION.md) $`h(r-2)\le g(r)\le h(r-2)+1`$ for Simonovits's parameter, with the Mycielskian facts it needs. The entry's Lean status becomes partial. The threshold theorems are not formalized.
+
 ## 26 December 2026 — The Erdős–Révész bound for distinct favourite sites
 
 The historical count of distinct favourite sites has order (log n)³ almost surely and in expectation. The proof includes all ties and gives the same lower order using only sites that once led outright. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md).
