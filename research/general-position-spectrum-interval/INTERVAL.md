@@ -107,6 +107,7 @@ The formal statement in [GPJoins.lean](GPJoins.lean) uses a finite vertex type a
 - [GPWeightedOrder.lean](GPWeightedOrder.lean) proves the weighted order argument. [GPTop.lean](GPTop.lean) characterizes exactly when the score one below the maximum occurs. [GPBridges.lean](GPBridges.lean) gives the full interval in [traceable graphs with a bridge](BRIDGE.md), including the leaf case.
 - [GPComparability.lean](GPComparability.lean) combines the [suffix constructions](GPSuffixScores.lean), [induced path orders](GPPathOrder.lean) and [two-clique case](GPTwoCliques.lean) to give the [comparability suffix theorem](COMPARABILITY.md).
 - [GPBounded.lean](GPBounded.lean) gives the [maximum degree bound](SEPARATED.md) using two separated paths. [GPNoOdd.lean](GPNoOdd.lean) combines [adjacent high-degree vertices](GPDoubleStar.lean) and [path chord arguments](GPShortChords.lean) in [graphs without triangles and five-cycles](ODD-GIRTH.md).
+- [GPTriangleBand.lean](GPTriangleBand.lean) proves the [upper interval for triangle-free traceable graphs](TRIANGLE-FREE.md#reduction-to-the-terminal-vertices). The small-score part uses a separate C++ search.
 
 Run the [verification script](verify_interval.sh) from the repository root with the pinned Lean dependencies built.
 
@@ -115,7 +116,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-The twenty-one modules compiled with warnings treated as errors on Lean 4.35.0. The script checked twenty-one conclusions, audited 154 declarations for axioms and replayed all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+The twenty-two modules compiled with warnings treated as errors on Lean 4.35.0. The script checked twenty-two conclusions, audited 159 declarations for axioms and replayed all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 

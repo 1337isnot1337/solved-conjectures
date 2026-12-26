@@ -10,7 +10,7 @@ export LEAN_PATH="$work:${LEAN_PATH:-}"
 export LEAN_NUM_THREADS=1
 
 modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite GPWeightedOrder GPTop GPBridges GPSuffixScores GPPathOrder GPTwoCliques GPComparability
-         GPBounded GPShortChords GPDoubleStar GPNoOdd)
+         GPBounded GPShortChords GPDoubleStar GPNoOdd GPTriangleBand)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -21,6 +21,7 @@ import GPBridges
 import GPComparability
 import GPBounded
 import GPNoOdd
+import GPTriangleBand
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -161,6 +162,12 @@ example (tri : ∀ x y z, U x y → U y z → ¬ U z x)
     (five : ∀ a b c d e, U a b → U b c → U c d → U d e → ¬ U e a)
     (path : HasPath U univ) : Interval U :=
   Rank.traceable_odd_girth_interval U sym loopless tri five path
+
+omit adj in
+example (tri : ∀ x y z, U x y → U y z → ¬ U z x)
+    (path : HasPath U univ) (t : ℕ) (lo : 2 * (Fintype.card V - cap U univ) + 6 ≤ t)
+    (hi : t ≤ cap U univ) : ∃ D, Orients U D ∧ score D = t :=
+  Rank.triangle_high_band U sym loopless tri path t lo hi
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -172,9 +179,9 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 154
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 159
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 154
-echo 'Checked twenty-one conclusions and 154 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 159
+echo 'Checked twenty-two conclusions and 159 axiom reports.'
 leanchecker -v "${modules[@]}"
