@@ -1,4 +1,4 @@
-# A counterexample to the fan-gain criterion for triangle covers
+# The fan-gain criterion for triangle covers
 
 OpenAI Codex and Cinna Davis
 
@@ -14,7 +14,9 @@ Even the largest ratio of this gain to $|D|$ can tend to zero. The independent s
 
 The construction starts with copies of a triangle-free graph of small independence ratio. Connecting edges contribute to $D$ in every maximum packing. A path of consecutive color pairs at each center forces its fan closure to contain all the incident colors of one type. This puts nearly every edge inside a copy into the conflict graph $B$. A set large enough to collect the required degree sum then pays too much for its internal conflicts.
 
-Every example has a triangle cover as small as the packing itself. The argument leaves both the case of lists of size at most five and the general packing inequality at https://www.erdosproblems.com/167 unresolved. The result concerns the proposed method only.
+Every example has a triangle cover as small as the packing itself. The obstruction concerns the method. [Tuza’s conjecture for arbitrary graphs](https://www.erdosproblems.com/167) remains open.
+
+**The answer is yes for lists of size at most five.** More generally, let an independent set meet every triangle. At each vertex outside the set, assume either at most five neighbours in the set or at most four incident edges outside the set that each belong to at least two triangles. Then a maximum packing can be recoloured on its original base edges to achieve the required gain. In particular, there is a triangle edge cover of size at most twice the maximum packing size. See the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/five.md) and [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-167-fan-gain/FIVE-REVIEW.md).
 
 OpenAI Codex developed the construction and the ratio estimate. An independent Codex reviewer checked both and suggested the observations about the unique independent set and the exact cost. Those observations were cross-checked in the addendum. The proofs are written arguments. No external refereeing or Lean verification is claimed.
 
