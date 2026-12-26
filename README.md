@@ -2,7 +2,7 @@
 
 [**Search the collection**](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Partial results](docs/partial-results.md#partial-results-on-open-problems) · [History](HISTORY.md)
 
-Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/).
+Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md)
 
 **Lean proofs of the 344 ranked results:** ✅ 235 verified · 🟡🟢 63 partial · ⬜ 46 none
 
