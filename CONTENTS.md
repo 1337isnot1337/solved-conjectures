@@ -430,7 +430,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | Every finite simple graph embeds as an induced subgraph of a connected $`k`$-path irregular graph for every even $`k\ge2`$. For $`k=2t\ge4`$ one host also works for every odd length up to $`3t-2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/REVIEW.md) |
+| [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | Every finite simple graph embeds as an induced subgraph of a connected $`k`$-path irregular graph for every even $`k\ge2`$. For $`k=2t\ge4`$ one host also works for every odd length up to $`3t-2`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/REVIEW.md) · [Lean scope](results/erdos-irregular-path-hosts/FORMALIZATION.md) |
 
 ## Uniform sets and equal intersection sizes
 
