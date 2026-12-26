@@ -10,7 +10,7 @@ Graph, turan = tools["Graph"], tools["turan"]
 
 def exact_budget(n, a, b):
     """Floor of (a/b)n log_3 n, using integer powers only."""
-    assert n > 1 and 3 * b < 4 * a <= 4 * b
+    assert n > 1 and 0 < a <= b
     value = n**(a * n)
     lo, hi = 0, value.bit_length()
     while hi > lo + 1:

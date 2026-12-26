@@ -22,7 +22,7 @@ For an integer $`m>1`$ put $`B=D_*-t_r(n)+t_r(n-k)`$.
                      S=\frac{B+kq^m}{m-1}+O_{r,\alpha}(m^2 p^m).       \tag{1}
 ```
 
-Thus the saving over $`B/(m-1)`$ is asymptotic to $`kq^m/(m-1)`$. In particular the coefficient is linear in the number of active parts. Giving each ordered pair of active parts all possible double contacts would violate a clique constraint. The integer answer at general orders remains open. The next results [determine a second saving](STAR.md), [count the marks in rank four](RANKFOUR.md) and [give an exact formula for four active parts in rank four](PAIRS.md).
+Thus the saving over $`B/(m-1)`$ is asymptotic to $`kq^m/(m-1)`$. In particular the coefficient is linear in the number of active parts. Giving each ordered pair of active parts all possible double contacts would violate a clique constraint. The integer answer at general orders remains open. The next results [determine a second saving](STAR.md), [count the marks in rank four](RANKFOUR.md) and give exact formulas for [three active parts](TRIPLE.md) and [four active parts](PAIRS.md) in that rank.
 
 ## 1. Construction
 
