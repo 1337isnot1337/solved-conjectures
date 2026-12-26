@@ -36,18 +36,19 @@ Fix a **weak move** $`d`$ with
 ```
 Write $`M=\{i:d_i\ne0\}`$, $`Z=\{k\in K:B_d(k)=0\}`$, and $`E=\{k:k,k+1\in Z\}`$. For $`k\in E`$ its inner magnitude is $`j(k)=\max(k,-k-1)`$. The intervals on the two signs with inner magnitude $`j`$ start at $`j`$ and $`-j-1`$.
 
-1. **Integer shifts.** Suppose the central $`2w`$ cells $`n-w,\ldots,n+w-1`$ lie in $`M`$, with $`1\le w\le n`$. If
-   ```math
-   |k|+r\le w-2\qquad(k\in Z),
-   \tag{3}
-   ```
-   there is an inward balanced move on the original cells with **strictly negative** first variation at every maximizer. It suffices to perturb $`d`$ by a small symmetric balanced vector on the central cells.
-2. **Tied intervals.** Suppose now that $`M`$ is the whole board. If
-   ```math
-   j(k)+r\le n-1\qquad(k\in E),
-   \tag{4}
-   ```
-   a balanced box-valued profile strictly lowers the full real peak. The isolated members of $`Z`$ may be arbitrarily far away. There is no restriction on the changes of the opposite counts along a run.
+**Integer shifts.** Suppose the central $`2w`$ cells $`n-w,\ldots,n+w-1`$ lie in $`M`$, with $`1\le w\le n`$. If
+```math
+|k|+r\le w-2\qquad(k\in Z),
+\tag{3}
+```
+there is an inward balanced move on the original cells with **strictly negative** first variation at every maximizer. It suffices to perturb $`d`$ by a small symmetric balanced vector on the central cells.
+
+**Tied intervals.** Suppose now that $`M`$ is the whole board. If
+```math
+j(k)+r\le n-1\qquad(k\in E),
+\tag{4}
+```
+a balanced box-valued profile strictly lowers the full real peak. The isolated members of $`Z`$ may be arbitrarily far away. There is no restriction on the changes of the opposite counts along a run.
 
 Empty sets impose no restrictions. The [ordinary distance conditions](#ordinary-distance-exchanges) below apply to both conclusions. The proof of (4) also gives an interval correction supported on the central $`2w`$ cells if $`n`$ on its right side is replaced by $`w`$.
 
