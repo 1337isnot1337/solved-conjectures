@@ -18069,7 +18069,8 @@ run_cmd do
     `Conjectures.QuadraticTriplicate.Triplicate.cond2_imp_cond1,
     `Conjectures.QuadraticTriplicate.Triplicate.cond2_imp_cond3,
     `Conjectures.QuadraticTriplicate.Triplicate.cond3_imp_cond4,
-    `Conjectures.QuadraticTriplicate.Triplicate.exists_u]
+    `Conjectures.QuadraticTriplicate.Triplicate.exists_u,
+    `CillerueloQuasiSidon.goal_proved]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,6 +1,8 @@
 # An infinite quasi-sum-Sidon sequence of quadratic growth
 
-**Negative answer.** We give a construction for the question asked by Javier Cilleruelo in [*Quasi Sidon sets*, p. 2, immediately after (1.2)](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2). See [the source and self-audit](REVIEW.md), [the finite checks](verify.py) and [issue 1552](https://github.com/1337isnot1337/solved-conjectures/issues/1552). There has been no independent review or Lean verification.
+**Negative answer.** We give a construction for the question asked by Javier Cilleruelo in [*Quasi Sidon sets*, p. 2, immediately after (1.2)](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2). See [the source and self-audit](REVIEW.md), [the finite checks](verify.py) and [issue 1552](https://github.com/1337isnot1337/solved-conjectures/issues/1552). The [Lean formalization](FORMALIZATION.md) proves the theorem completely. There has been no independent human review of the written proof.
+
+**Lean status:** complete. [`CillerueloQuasiSidon.lean`](../../lean/Conjectures/CillerueloQuasiSidon.lean) and the modules in its folder prove `goal_proved`, using only the standard axioms.
 
 **Theorem.** There is a strictly increasing sequence of positive integers $`a_1,a_2,\ldots`$ such that, writing $`A_N=\{a_1,\ldots,a_N\}`$,
 ```math

@@ -4,6 +4,10 @@
 
 OpenAI Codex and Cinna Davis prove that every sufficiently large uniformity $n$ requires more than $`10^{-18}\,2^n\sqrt n`$ edges for a hypergraph without a proper two-coloring. The [proof](results/erdos-901-property-b/ROUNDS.md) restarts the exposure of vertices at selected block boundaries, removing the iterated logarithm from the previous estimate. The [independent internal review and checks](results/erdos-901-property-b/ROUNDS-AUDIT.md) cover a written partial theorem. The exact order in [Erdős 901](https://www.erdosproblems.com/901) remains open. The existing Lean verification concerns codegrees.
 
+## 26 December 2026 — Lean proof of Cilleruelo’s infinite quasi-sum-Sidon question
+
+New Lean modules prove the [full theorem](results/cilleruelo-infinite-quasi-sidon/FORMALIZATION.md): a strictly increasing sequence of positive integers of quadratic growth whose prefix sumsets have density one half. The entry’s Lean status becomes complete. The modules use only the standard axioms.
+
 ## 25 December 2026 — Strong edge coloring in degree five
 
 OpenAI Codex and Cinna Davis give a computer-assisted proof that 31
