@@ -1,6 +1,6 @@
 # Interpolating the first variation on both signs in Erdős #36
 
-**Partial theorem, awaiting independent review.** A polynomial of the coloring gives a sufficient condition to lower the peak even when the maximizing shifts form long runs on both signs. The left half may disagree with its reflection in either direction. The condition counts the sign changes of the polynomial and needs a weak first move. We give a separate criterion for realizing the improvement by ordinary distance exchanges. We also give an exact polynomial test beyond the sign-change bound.
+**Partial theorem.** An [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2940#issuecomment-8082825334) checked the interpolation proof and reproduced the example. A polynomial of the coloring gives a sufficient condition to lower the peak even when the maximizing shifts form long runs on both signs. The left half may disagree with its reflection in either direction. The condition counts the sign changes of the polynomial and needs a weak first move. We give a separate criterion for realizing the improvement by ordinary distance exchanges. We also give an exact polynomial test beyond the sign-change bound.
 
 On a [26-cell example](#a-partition-with-a-directed-path), every cell is a maximizing endpoint. With the specified change of cell means, the single incidence direction has the wrong sign on two intervals and the earlier directed path test is inconclusive. The new construction gives an ordinary exchange lowering the full peak. [Exact replay](check_reflected_polynomial.py)
 
@@ -168,7 +168,7 @@ A rational Sturm count gives $`r=5`$, and the largest inner magnitude is 7. Thus
 ```math
 (0,1,-1,0,-1,-2,-2,-2,2,-2,0,-3,-2).
 ```
-It gives $`H_j\cdot z=-1`$ for every $`0\le j\le7`$. We have $`\sigma\cdot z=4`$ and $`\sigma\cdot I d=18`$. Hence $`u=9z-2I d\in O`$ has all eight responses equal to $`-9`$.
+It gives $`H_j\cdot z=-1`$ for every $`0\le j\le7`$. We have $`\sigma\cdot z=4`$ and $`\sigma\cdot I d=18`$. Hence $`u=9z-2I d\in O`$ satisfies $`H_k\cdot u=-9`$ on the eight rows under consideration, $`k\in E=\{-8,-7,1,2,3,4,5,6\}`$. The zero shift is outside $`E`$. There $`H_0\cdot I d=-58`$, giving $`H_0\cdot u=107`$.
 
 ### An explicit exchange
 
@@ -191,6 +191,6 @@ For implementation write $`d=\sum b_s V_s`$, $`u=\sum p_s D_s`$ and $`|d|=\sum q
 ```
 Thus subtracting the scaled signed coefficients from the uniform fine-grid reserve $`1/(13N)`$ gives nonnegative weights and realizes the complement. Its peak occurs at shift $`-4`$. This example addresses the prescribed weak move and lies above the known upper bound for a minimizing ratio. It makes no claim that other changes of the means fail.
 
-Run `python3 -I -O -B check_reflected_polynomial.py` here. In addition to the example the script tests (5) on bases, for every balanced word of lengths four through ten. These are exact author checks. The general proof is written and has no Lean verification.
+Run `python3 -I -O -B check_reflected_polynomial.py` here. In addition to the example the script tests (5) on bases, for every balanced word of lengths four through ten. The internal review reproduced the original checks. We added a separate check of the zero shift after that review. The general proof is written and has no Lean verification.
 
 **Scope and comparison.** [Fang](https://hexagonmath.org/pdf/2612.00872v1) studies fixed-mean subdivisions. [Ercan, sections 6–7 and 14](https://hexagonmath.org/pdf/2612.07534v1) studies stationary probabilities and contact restrictions. The earlier [reciprocal criterion](moving-cell-means.md#a-reciprocal-polynomial-criterion-for-two-signs) concerns the polynomial of a moving direction, and the [endpoint criterion](endpoint-correlations.md) uses the antisymmetric part of the coloring. Here the polynomial comes from its symmetric part. The new argument interpolates the responses by magnitude and uses the existing pulse and distance identities to turn the signs into descent. Finding suitable weak moves, ruling out the general obstruction and determining the exact constant remain open. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278)

@@ -232,6 +232,9 @@ def example():
         "primitive",
     )
     u = [9 * x - y for x, y in zip(z, prim, strict=True)]
+    require(starts == [-8, -7, 1, 2, 3, 4, 5, 6], "tied intervals")
+    h0 = midpoint_row(A, 0)
+    require(dot(h0, prim) == -116 and dot(h0, u) == 107, "outside the tied intervals")
     require(slopes(h, u) == [-9] * 8 and dot(sig, u) == 0, "lift to odd space")
     mag = list(map(abs, D))
     re, (b,) = expansions(columns(A), [D])
