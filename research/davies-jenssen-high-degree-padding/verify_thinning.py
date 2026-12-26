@@ -28,6 +28,10 @@ MODULES = (
     "TriangleFreeCounts",
     "TriangleFreeTenth",
     "TriangleFreeDegrees",
+    "TriangleResidualMoves",
+    "TriangleResidualBounds",
+    "TriangleResidualTests",
+    "TriangleResidualDegrees",
 )
 QUALIFIER = "TriangleFreeIndependenceRatio."
 TARGETS = {
@@ -50,12 +54,19 @@ AUDIT = (
     "Thinning.four_thirds_of_density",
     "Thinning.four_thirds_of_degree",
     "Thinning.four_thirds_of_order",
+    "Moves.transport",
+    "Moves.linear_29",
+    "Moves.linear_32",
+    "Moves.four_thirds_of_excess",
+    "Moves.four_thirds_of_degree",
+    "Moves.four_thirds_of_order",
+    "Moves.four_thirds_of_average",
 )
 
 
 def check_source(original):
     """Check the original edge statement, the new constants and the removal of the premise."""
-    code = """import TriangleFreeDegrees
+    code = """import TriangleResidualDegrees
 open Finset SimpleGraph TriangleFreeIndependenceRatio
 universe u
 example : ∀ (W : Type u) [Finite W] (H : SimpleGraph W) (k : ℕ),
@@ -85,6 +96,43 @@ example [Nonempty V] [DecidableRel G.Adj] (hG : G.CliqueFree 3) (hd : G.maxDegre
 example [Nonempty V] (hG : G.CliqueFree 3) (hn : Fintype.card V ≤ 270) :
     4 * meanIndepSize G / 3 < (G.indepNum : ℚ) :=
   Thinning.four_thirds_of_order hG hn
+
+open scoped Classical
+example (ht : G.CliqueFree 3) (w : ℕ → ℕ) (hw : Antitone w) :
+    (∑ I ∈ indepSets G, ∑ v ∈ avail G I, (nbr G I v).card *
+      (2 ^ ((nbr G I v).card - 1) - 1) * w ((nbr G I v).card - 1)) ≤
+    ∑ J ∈ indepSets G, ∑ v ∈ avail G J,
+      ((univ.filter (G.Adj v)).card - (nbr G J v).card) * w (nbr G J v).card :=
+  Moves.transport ht w hw
+
+example [Nonempty V] (ht : G.CliqueFree 3) :
+    916896 * meanIndepSize G < 650000 * (G.indepNum : ℚ) +
+      3648 * (Fintype.card V : ℚ) + 123 * ((∑ v, ((univ.filter (G.Adj v)).card - 29)) : ℕ) :=
+  Moves.linear_29 ht
+
+example [Nonempty V] (ht : G.CliqueFree 3) :
+    916460 * meanIndepSize G < 650000 * (G.indepNum : ℚ) +
+      3635 * (Fintype.card V : ℚ) + 118 * ((∑ v, ((univ.filter (G.Adj v)).card - 32)) : ℕ) :=
+  Moves.linear_32 ht
+
+example [Nonempty V] (ht : G.CliqueFree 3)
+    (he : 14592 * Fintype.card V + 492 * (∑ v, ((univ.filter (G.Adj v)).card - 29)) ≤
+      150688 * G.indepNum) :
+    4 * meanIndepSize G / 3 < (G.indepNum : ℚ) :=
+  Moves.four_thirds_of_excess ht he
+
+example [Nonempty V] [DecidableRel G.Adj] (ht : G.CliqueFree 3) (hd : G.maxDegree ≤ 28) :
+    4 * meanIndepSize G / 3 < (G.indepNum : ℚ) :=
+  Moves.four_thirds_of_degree ht hd
+
+example [Nonempty V] (ht : G.CliqueFree 3) (hn : Fintype.card V ≤ 299) :
+    4 * meanIndepSize G / 3 < (G.indepNum : ℚ) :=
+  Moves.four_thirds_of_order ht hn
+
+example [Nonempty V] [DecidableRel G.Adj] (ht : G.CliqueFree 3)
+    (hd : 10 * (∑ v, G.degree v) ≤ 271 * Fintype.card V) :
+    4 * meanIndepSize G / 3 < (G.indepNum : ℚ) :=
+  Moves.four_thirds_of_average ht hd
 """
     for name in AUDIT:
         code += f"#check {QUALIFIER}{name}\n#print axioms {QUALIFIER}{name}\n"
@@ -134,8 +182,8 @@ def verify(work):
     ]
     if not deps:
         raise SystemExit("Missing dependency paths. Run under lake env from lean/.")
-    env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(work), *deps]), LEAN_NUM_THREADS="2")
-    lean = ["lean", "-j2", "-M4500", "-DwarningAsError=true"]
+    env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(work), *deps]), LEAN_NUM_THREADS="1")
+    lean = ["lean", "-j1", "-M2500", "-DwarningAsError=true"]
     files = [SOURCE, *(Path(f"{name}.lean") for name in MODULES)]
     for file in files:
         print("Checking", file, flush=True)
@@ -161,7 +209,7 @@ def verify(work):
     print(result.stdout, end="", flush=True)
     result.check_returncode()
     check_axioms(result.stdout)
-    print("All six theorem types and axiom reports passed.", flush=True)
+    print(f"All {len(AUDIT)} theorem types and axiom reports passed.", flush=True)
     env["LEAN_NUM_THREADS"] = "1"
     names = [".".join(f.with_suffix("").parts) for f in files]
     subprocess.run(["leanchecker", "-v", *names], cwd=work, env=env, check=True)
