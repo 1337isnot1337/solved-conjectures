@@ -52,8 +52,7 @@ This is positive for $`0\lt j\lt q+h`$, since the first $`h`$ terms equal one, t
 
 For each row require the integer coverage
 ```math
- [\ell-h,\ell+h]\ \subseteq\
- \bigcup_{i\in E}[i-\ell,i+\ell].
+ [\ell-h,\ell+h]\subseteq \bigcup_{i\in E}[i-\ell,i+\ell].
  \tag{2}
 ```
 In particular one depth in $`[h,2\ell-h]`$ suffices. On the right two depths bracketing $`h`$ and separated by at most $`2h+1`$ suffice.
