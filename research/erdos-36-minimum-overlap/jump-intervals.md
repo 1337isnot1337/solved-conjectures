@@ -1,13 +1,13 @@
 # Two adjacent tied intervals after the one-cell exchange
 
-**Partial result for Erdős #36. Independent review pending.** Suppose the two ends agree and the one-cell distance exchange has nonpositive first variation at every maximum. Make a small positive move at this distance. The following two hypotheses suffice to exclude attainment at the original word.
+**Partial result for Erdős #36.** A [separate Codex review](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8100333008) checked the argument and replayed the verifier. This was an internal review. Suppose the two ends agree and the one-cell distance exchange has nonpositive first variation at every maximum. Make a small positive move at this distance. The following two hypotheses suffice to exclude attainment at the original word.
 
 * Each surviving maximizing knot is the difference of two cells made fractional by the move.
 * After identifying reflected intervals, all surviving unit intervals of maxima lie in a single interval of length two. There can be arbitrarily many isolated maximizing knots.
 
 The proof handles the case where two consecutive midpoint rows are exact negatives. A separate deletion rule allows longer runs. We give sufficient conditions for ordinary nonnegative distance exchanges and explicit examples with every cell covered by maximizing pairs. We have no general proof that the required corrections belong to the distance spaces or that the two hypotheses always hold.
 
-[Erdős, `18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Fang, Theorem 1, Proposition 2 and `4](https://hexagonmath.org/pdf/2612.00872v1#page=2) · [Exact checks](check_jump_intervals.py)
+[Erdős, §18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Fang, Theorem 1, Proposition 2 and §4](https://hexagonmath.org/pdf/2612.00872v1#page=2) · [Exact checks](check_jump_intervals.py)
 
 Fang proves the free-pair criterion for zero or one active edge, provides a second-order correction principle, and asks about several consecutive plateaus. Here we exploit the special form of the parent obtained by a one-cell exchange. The new steps are the choice of two coordinates at an extreme cut and the construction at a dependence of the two rows. We also give a [restriction for arbitrary fractional parents](#two-vanishing-rows-on-a-general-parent). Neither the general refinement question nor the minimum-overlap problem is settled.
 

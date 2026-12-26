@@ -1,12 +1,12 @@
 # Moving color changes while preserving cancellations in Erdős #36
 
-**Partial theorem. Independent mathematical review pending.** Suppose the two end colors agree. If the one-cell distance exchange has nonpositive slope at every maximizing shift, the partition cannot attain the limiting minimum. This holds for arbitrary runs of ties on either sign. It requires no rank condition, no partner on the opposite sign and no assumption on how many tied shifts are still left after the one-cell move.
+**Partial theorem.** A [separate Codex review](https://github.com/1337isnot1337/solved-conjectures/issues/1278#issuecomment-8100333008) checked the argument and replayed the verifier. This was an internal review. Suppose the two end colors agree. If the one-cell distance exchange has nonpositive slope at every maximizing shift, the partition cannot attain the limiting minimum. This holds for arbitrary runs of ties on either sign. It requires no rank condition, no partner on the opposite sign and no assumption on how many tied shifts are still left after the one-cell move.
 
 The proof moves each color change on the half grid, keeping its mean position fixed. The distribution of the difference between two independently moved cuts depends only on their original separation. Thus all cancellations at a given separation persist, even when a long run forces the movement to reach the ends of the board.
 
 The more general test below covers either choice of end colors. For **ordinary nonnegative distance exchanges** we prove the conclusion at full even and odd rank with a boundary condition, and at the indicated ranks for palindromes. The rank-free conclusion concerns finite attainment. Universal exchange descent, general finite attainment and the exact constant are open.
 
-[Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Exact checker](check_displaced_jumps.py)
+[Erdős, §18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704#page=2) · [Exact checker](check_displaced_jumps.py)
 
 ## Statement and comparison
 
@@ -30,7 +30,7 @@ Write $`D_q=2m-C(q-1)-C(q+1)`$ on $`K`$. By the [unit slope identity](jump-layer
 
 With opposite ends one-cell weakness alone allows an extra case. At a positive contact with $`D_q=1`$, both $`J_q,J_{L-q}`$ can equal $`-1`$, giving $`T_q=1`$. At negative contacts $`T_q=-D_q`$. Hence under weak slopes the indicated extra case is the only possible failure of (1).
 
-The earlier [jump weights](jump-layers.md), [delayed correction](delayed-correction.md) and [two-interval refinement](jump-intervals.md) give ways past particular ties, including implementation tests. The new finite-attainment argument uses none of their extra conditions on surviving shifts. The [paired monotone-run proof](monotone-runs.md) already gives ordinary exchanges for palindromes satisfying (1). Our construction also applies to asymmetric words. The argument changes cell means, so it leaves the general fixed-mean question in [Fang, section 4](https://hexagonmath.org/pdf/2612.00872v1#page=4) separate.
+The earlier [jump weights](jump-layers.md), [delayed correction](delayed-correction.md) and [two-interval refinement](jump-intervals.md) give ways past particular ties, including implementation tests. The new finite-attainment argument uses none of their extra conditions on surviving shifts. The [paired monotone-run proof](monotone-runs.md) already gives ordinary exchanges for palindromes satisfying (1). Our construction also applies to asymmetric words. The argument changes cell means, so it leaves the general fixed-mean question in [Fang, §4](https://hexagonmath.org/pdf/2612.00872v1#page=4) separate.
 
 ## The cut distributions
 
@@ -195,7 +195,7 @@ Here are larger checks with $`B=128,t=2^{-56}`$. All cells in each word are endp
 | `110011111100000000111010` | 6 | Ordinary, ranks 23 and 23 | 16 |
 | `110001000100010111111010` | 6 | Ordinary, ranks 23 and 23 | −17 |
 | `1111110000001111000000000000000011110111111111111110000010` | 15 | Ordinary, ranks 57 and 57 | −42 |
-| `1110111000001001000001110111` | 6 | Ordinary, ranks 13 and 14 | −16 |
+| `1110111000001001000001110111` | 6 | Ordinary, ranks 13 and 14 | −16 and 16 |
 | `111000111110100000000111` | 6 | Profile only | 18 |
 
 The first word has a positive run from 5 through 10 and negative ties at −6 and −5. The second has an eight-knot negative run. The third is the eleven-knot example from [intermediate distances](intermediate-distances.md). The fourth appeared in [reflection rates](reflection-rates.md). The last has a dependence obstructing the [first jump weights](jump-layers.md) and was also treated by [delayed correction](delayed-correction.md). The checker uses rational elimination and verifies all ordinary weights in the first four examples exceed $`1/(2L)`$. The drops can be very small. The check uses exact integers at every fine knot.

@@ -229,9 +229,9 @@ For $`f=a`$ this includes every success of (7) with the earlier site rule. Indee
 For a fine contact $`k`$ let $`r=r(k)`$ be the distance to the nearest mark as in (4)–(5), and $`d=\lfloor r/2\rfloor`$. Define
 ```math
  h(k)=\begin{cases}
- 1 & d=0,\\
- 3d-1 & d\ge1\text{ and some nearest mark has }T^f_q\lt0,\\
- 3d+1 & \text{otherwise}.
+ 1 & d=0,
+ \\ 3d-1 & d\ge1\text{ and some nearest mark has }T^f_q\lt0,
+ \\ 3d+1 & \text{otherwise}.
  \end{cases}
  \tag{13}
 ```
