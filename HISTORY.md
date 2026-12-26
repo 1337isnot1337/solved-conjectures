@@ -4,6 +4,10 @@
 
 A new Lean module proves the [full-ray constructions for rearranged dot products](results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
 
+## 26 December 2026 — Repository layout
+
+The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.
+
 ## 26 December 2026 — Full independent sets from finite colorings of radius-three balls
 
 The pentagon relation fails after adding uncountably many Cohen reals. A radius-three coloring argument gives the positive relation for every longer odd cycle in ZFC. [Paper by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md) and [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md).
@@ -318,7 +322,7 @@ Among the 344 ranked results, 247 have complete Lean proofs, 65 have partial pro
 
 ## 26 December 2026 — Contributors
 
-The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.
+The [contributor list](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md) links GitHub contributions, reviews, Lean submissions, original arguments and earlier work to the relevant records.
 
 ## 26 December 2026 — Nineteen external Lean proofs
 
@@ -589,7 +593,7 @@ A [polynomial moment formula](results/erdos-unit-distance-moments/) recovers the
 
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
-The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
+The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/docs/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
 
 ## 22 December 2026 — Lean proof of the exact rate for forbidden distances
 
