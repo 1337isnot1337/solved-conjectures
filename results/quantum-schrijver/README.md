@@ -39,3 +39,11 @@ This is a written proof with an author audit. There has been no independent revi
 **Lean status:** partial. [`QuantumSchrijver.lean`](../../lean/Conjectures/QuantumSchrijver.lean) proves the order-two counterexample with no extra hypothesis, and both lower inequalities in every order assuming the published Anari–Oveis Gharan pairing theorem as an explicit hypothesis. See the [formalization scope](FORMALIZATION.md).
 
 Run `python3 -I -B check_bounds.py`, `python3 -I -B check_sharp_three.py` and `python3 -I -B check_cycle.py` in this directory to reproduce the finite checks. They are supplementary to the proof.
+
+## Prove2Me submissions
+
+- [The sharp quantum Schrijver factor in order three](../../integrations/prove2me/missions/quantum-schrijver/goal.lean) · [@1-13rm0d](https://prove2.me/submissions/523f1e23-8e10-40a8-ad77-fa5ec0b64c02) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/quantum-schrijver.lean)
+
+  For three positive semidefinite complex matrices Aᵢ of order three with trace one and sum I, the mixed discriminant of Aᵢ(I − Aᵢ) is at least 7/4 times the product of det(I − Aᵢ), and no larger factor works. OpenAI Codex and Cinna Davis proved the sharp bound in the first part of Eriksson’s Problem 8.2. @1-13rm0d submitted the Lean proof of the bound and its sharpness. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/9c0f5a44ed41ce469b1f960bc87703a2b70ae440/results/quantum-schrijver/sharp-three.md)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

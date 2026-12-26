@@ -13,3 +13,11 @@ If you use this proof, please cite Cinna Davis’s project and this result recor
 ## External Lean proof of the mission goal
 
 [Coefficient reciprocity in the genus-two family of Bogo and Li](../../integrations/prove2me/missions/bogo-li-pi17-partial-hasse/goal.lean) · [Lean proof](../../integrations/mission-proofs/cartier_reciprocity.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6 and Claude Opus 5.5. This is the scaling symmetry of the coefficients of $`f^{(p-1)/2}`$. It is elementary, and the hypotheses on $`p`$ and $`u`$ are not used. Marcus Buffett’s [earlier Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/96322) of 30 November 2026 gives the same symmetry for the normalized Cartier–Manin entries. Hasse invariants and the conjecture itself are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Coefficient reciprocity in the genus-two family of Bogo and Li](../../integrations/prove2me/missions/bogo-li-pi17-partial-hasse/goal.lean) · [@vincentmele](https://prove2.me/submissions/ef577b8f-620d-4504-b5ed-cc2b1554b349) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/bogo-li-pi17-partial-hasse.lean)
+
+  For primes other than 2 and 17, the coefficients of the indicated power of Bogo and Li’s quintic satisfy the degree bound and reflection identity for every index, leaving the passage to reduced partial Hasse polynomials outside this proof. @vincentmele submitted a Laurent polynomial proof for Bogo and Li’s family. Marcus Buffett proved a related normalized symmetry earlier. Jaaaayden’s separate Lean proof uses Claude Opus 5.6 and 5.5. · [Earlier symmetry](https://github.com/lefttosolve2/open-math-agents/blob/346b15b3f0cb0dd1de90389419aef8dc93dce15b/proofs/arxiv-2601.16944.lean) · [Separate proof](https://github.com/1337isnot1337/solved-conjectures/blob/9fb95d5cd3bea7088f1a15a579139a05ac2a9b7f/integrations/mission-proofs/cartier_reciprocity.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

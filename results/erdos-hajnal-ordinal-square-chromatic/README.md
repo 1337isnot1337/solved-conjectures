@@ -19,3 +19,11 @@ A later theorem characterizes every possible vertex order for the two chromatic 
 ## External Lean proof of a mission statement
 
 [At regular κ only positive finite powers occur](../../integrations/prove2me/missions/erdos-hajnal-ordinal-square-chromatic/pure-powers.lean) · [Lean proof](../../integrations/mission-proofs/pure_powers.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The theorem is an equivalence for orders of cardinality κ. A graph exists on the order exactly when the order is a positive finite power of κ and a corresponding graph exists on κ itself. It reduces the question to that cardinal and does not answer it. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Two successive cardinals and the exact mixed ordinal powers](../../integrations/prove2me/missions/erdos-hajnal-ordinal-square-chromatic/goal.lean) · [@vincentmele](https://prove2.me/submissions/dd27d0c9-df99-4f2f-bdb9-3b9ad80c8c9d) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/erdos-hajnal-ordinal-square-chromatic.lean)
+
+  For infinite μ, λ = μ⁺, κ = λ⁺ and |τ| = κ, a λ-chromatic graph on τ whose induced subgraphs of smaller order type are μ-colourable exists exactly when a cardinal-local witness on κ exists and τ = κ^d · λ^e for integers d ≥ 1 and e ≥ 0. Jaaaayden used Claude Opus 5.6 in an automated harness for the mixed-order classification by OpenAI Codex and Cinna Davis. @vincentmele ported the Lean proof to Prove2Me. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/f45f1798363a3cce6d38e6bf541cadf6a6bc16fb/integrations/mission-proofs/mixed_orders.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

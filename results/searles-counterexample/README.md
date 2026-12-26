@@ -40,3 +40,11 @@ for the counterexample, proof and integer certificate. Please cite
 or [witness data](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/searles-counterexample/witnesses.csv)
 you use. When curator context helps, see Cinna Davis on
 [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+
+## Prove2Me submissions
+
+- [Thirty-five facets of an eight-atom probability chamber](../../integrations/prove2me/missions/searles-counterexample/goal.lean) · [@vincentmele](https://prove2.me/submissions/91b49a75-5d62-4f8e-8ec0-156d59f07498) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/searles-counterexample.lean)
+
+  The eight-atom chamber has at least 35 distinct six-dimensional facets, exceeding the predicted 34, with no upper bound or flippable-pair count in the submitted statement. @farilyaz supplied the counterexample, integer witnesses and original Lean certificate. @vincentmele reused the certificate and proved that the witnesses give distinct facets. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/d4d2f269779610cfb43d7b2c25455af6687fc8cc/lean/Conjectures/SearlesCertificate.lean) · [Certificate](https://github.com/farilyaz/MathProofs/blob/61082fc8258430363ce9f41dd2bdd6e5c6b07da9/conjectures/searles-counterexample/SearlesCertificate.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

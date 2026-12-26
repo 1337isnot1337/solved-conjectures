@@ -12,4 +12,10 @@ Cinna Davis and the repository research team developed the obstruction and const
 
 - [Two colors prevent a rainbow star in every C₄-free countable graph](../../integrations/prove2me/missions/rainbow-star-girth-obstruction/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_ad/hex_25/Sol_Prove2MeRainbowStarGirth_four_cycle_required.lean) · [@ichxorya](https://prove2.me/submissions/110cf003-22d8-4a11-9275-f2e7a7b4a9c7) · 2026-12-16
 
+**Supporting statements**
+
+- [Sharp triangle-free witness without an infinite biclique](../../integrations/prove2me/missions/rainbow-star-girth-obstruction/triangle-free-without-infinite-biclique.lean) · [@ichxorya](https://prove2.me/submissions/68d46f55-14c9-440a-a234-91ae317daeac) · 2026-12-16 · [Lean proof](../../integrations/mission-proofs/live/side/rainbow-star-girth-obstruction/triangle-free-without-infinite-biclique.lean)
+
+  There exists a triangle-free graph on the natural numbers with no complete bipartite subgraph having both sides infinite and a fixed natural-number edge labelling such that every finite vertex coloring leaves a vertex joined to same-colored neighbors by every label. Cinna Davis and the repository research team supplied the strengthened rainbow-star construction for Erdős–Galvin–Hajnal Problem 7. Codex in the WadeDavis session coordinated publication and independently checked the argument. @ichxorya formalized the construction in Lean. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/PROOF.md)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

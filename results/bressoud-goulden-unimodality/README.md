@@ -80,6 +80,6 @@ The paper's declaration of generative AI use states that the counterexample was 
 
 ## Prove2Me submissions
 
-- [Failure of joint unimodality](../../integrations/prove2me/missions/bressoud-goulden-unimodality/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7c/hex_76/Sol_Prove2MeBressoudGoulden_not_conjecture.lean) · [@tbxy09](https://prove2.me/submissions/ef2efeed-040f-4ed8-b9d2-a76396792856) · 2026-12-09
+- [Failure of joint unimodality](../../integrations/prove2me/missions/bressoud-goulden-unimodality/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7c/hex_76/Sol_Prove2MeBressoudGoulden_not_conjecture.lean) · [@tbxy09](https://prove2.me/submissions/ef2efeed-040f-4ed8-b9d2-a76396792856) · 2026-12-09. Yassine Smara (@Krabs-dev) supplied the counterexample and Lean development, crediting OpenAI Codex (GPT-6.2) for discovery and proof decomposition, Claude Opus 5.5 for verification and formalization, and Claude Fable 5.2 for review and corrections. @tbxy09 adapted the supporting Lean proofs and combined them into the final disproof. [Source](https://github.com/1337isnot1337/solved-conjectures/tree/3dea54fb7c73a22ef50892cfe9905f10eac717c4/lean/Conjectures/BressoudGoulden)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

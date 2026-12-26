@@ -128,4 +128,10 @@ The [one-deletion closure](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md
 
 - [A short power-of-two cycle for every voltage assignment](../../integrations/prove2me/missions/erdos-gyarfas-abelian-covers/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_82/hex_fe/Sol_Prove2MeAbelianCoverPowerCycles_power_cycle_at_most_32.lean) · [@kaiyue](https://prove2.me/submissions/ac688614-8b28-4a72-9268-ccd7f9efea3a) · 2026-12-14
 
+**Supporting statements**
+
+- [The sharp example on nineteen sheets](../../integrations/prove2me/missions/erdos-gyarfas-abelian-covers/sharp-nineteen-sheets.lean) · [@kaiyue](https://prove2.me/submissions/28d89ec9-fb6d-45e5-a189-950cc9225b71) · 2026-12-14 · [Lean proof](../../integrations/mission-proofs/live/side/erdos-gyarfas-abelian-covers/sharp-nineteen-sheets.lean)
+
+  Subdividing one edge of K₄ gives a graph with a connected 19-sheeted cyclic cover that has no simple cycle of length 4, 8 or 16. @kaiyue formalized the 95-vertex sharpness example with the same chord labels 1, 8 and 0 as in the written proof by OpenAI Codex and Cinna Davis. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/e49bb6a86efa055e651889efa5dfa95317ba8efb/results/erdos-gyarfas-abelian-covers/PROOF.md#sharpness)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

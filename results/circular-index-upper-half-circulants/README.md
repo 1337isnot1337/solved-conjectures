@@ -77,6 +77,12 @@ Optional checks, not run by CI:
 
 ## Prove2Me submissions
 
-- [The 4g-regular, 4g-connected circulant of index 4g+2/3](../../integrations/prove2me/missions/circular-index-upper-half-circulants/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-circulants.lean) · [@vincentmele](https://prove2.me/theorems/a679631b-eb15-5f53-881f-757d8a7ddf31?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [The 4g-regular, 4g-connected circulant of index 4g+2/3](../../integrations/prove2me/missions/circular-index-upper-half-circulants/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-circulants.lean) · [@vincentmele](https://prove2.me/submissions/f51dc838-8043-4a83-99ed-db130e22f37f) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/CircularIndexTheorems.lean).
+
+**Supporting statements**
+
+- [The 18-connected circulant of index 75/4](../../integrations/prove2me/missions/circular-index-upper-half-circulants/denominator-four.lean) · [@vincentmele](https://prove2.me/submissions/909252e4-5638-4384-b3f3-4cb15c5d6687) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/circular-index-upper-half-circulants/denominator-four.lean)
+
+  The circulant on 25 vertices with steps 1 through 3 and 7 through 12 is 18-regular, stays connected after deletion of fewer than 18 vertices and has circular chromatic index 75/4. @aadrianvv constructed this example with Claude Opus 5.5. @vincentmele ported the Lean proof by OpenAI Codex and Cinna Davis and identified the two graph and coloring definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/0474fef815bda6dd641b82490a42b3f07cc150f9/lean/Conjectures/CircularIndexTheorems.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

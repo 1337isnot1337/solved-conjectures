@@ -14,6 +14,6 @@ Cinna Davis constructs the higher-dimensional examples from Ajtai’s planar arr
 
 ## Prove2Me submissions
 
-- [An explicit deficit below the fraction two to the negative dimension](../../integrations/prove2me/missions/dallara-dumitrescu-cube-covering/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_ab/hex_fc/Sol_Prove2MeCubeCovering_strict_cube_covering.lean) · [@N3thunt3r69](https://prove2.me/submissions/e2fc8efd-107a-4244-8ff4-f1001d0f8453) · 2026-12-18
+- [An explicit deficit below the fraction two to the negative dimension](../../integrations/prove2me/missions/dallara-dumitrescu-cube-covering/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_ab/hex_fc/Sol_Prove2MeCubeCovering_strict_cube_covering.lean) · [@N3thunt3r69](https://prove2.me/submissions/e2fc8efd-107a-4244-8ff4-f1001d0f8453) · 2026-12-18. @N3thunt3r69 adapted Cinna Davis’s grid and even-integer slice argument, changing the central squares from side 14 to side 12 to obtain a finite witness at the stated bound. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/dallara-dumitrescu-cube-covering/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

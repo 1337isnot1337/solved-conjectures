@@ -20,7 +20,7 @@ If you use these results, please credit the authors of the original problem and 
 
 ## Prove2Me submissions
 
-- [A uniform secant bound for every spread](../../integrations/prove2me/missions/erdos-bounded-blocking-set/goal.lean) · [Lean port](../../integrations/mission-proofs/live/erdos-bounded-blocking-set.lean) · [@vincentmele](https://prove2.me/theorems/0a8d5845-9409-5351-b271-5cbfae1718eb?view=graph) · 2026-12-20. Port of [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/tree/0bececa0313285a61ee2ecaee9c04bc044e8d076), written with Claude Opus 5.5 and adapted here.
+- [A uniform secant bound for every spread](../../integrations/prove2me/missions/erdos-bounded-blocking-set/goal.lean) · [Lean port](../../integrations/mission-proofs/live/erdos-bounded-blocking-set.lean) · [@vincentmele](https://prove2.me/submissions/9929e6f7-672b-4014-89cb-67f82ce2a6f1) · 2026-12-20. Port of [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/tree/0bececa0313285a61ee2ecaee9c04bc044e8d076), written with Claude Opus 5.5 and adapted here.
 
 This goal concerns translation planes with fixed kernel parameters.
 

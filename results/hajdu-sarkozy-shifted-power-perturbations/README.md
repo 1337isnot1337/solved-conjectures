@@ -17,6 +17,6 @@ A determinant forbids four-cycles in thin multiplicative intervals. Summing the 
 
 ## Prove2Me submissions
 
-- [Sparse perturbations of all nonzero shifted powers](../../integrations/prove2me/missions/hajdu-sarkozy-shifted-power-perturbations/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hajdu-sarkozy-shifted-power-perturbations.lean) · [@vincentmele](https://prove2.me/theorems/b5f489f4-f2d5-5914-bede-57067af6deed?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Sparse perturbations of all nonzero shifted powers](../../integrations/prove2me/missions/hajdu-sarkozy-shifted-power-perturbations/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hajdu-sarkozy-shifted-power-perturbations.lean) · [@vincentmele](https://prove2.me/submissions/7f6d9169-a714-408d-b688-579bfb99ad8a) · 2026-12-20. Cinna Davis recorded the proof, building on Hajdu–Sárközy, Gyarmati and C. H. Yip. @vincentmele ported the repository’s Lean development and translated the sparsity and total-primitivity hypotheses. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HajduSarkozy.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

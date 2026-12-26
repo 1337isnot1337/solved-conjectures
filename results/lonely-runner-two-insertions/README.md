@@ -43,6 +43,12 @@ If the measure of times when all runners clear $`1/N`$ strictly tends to zero, t
 
 ## Prove2Me submissions
 
-- [Common good time for every pair of positive integer speeds](../../integrations/prove2me/missions/lonely-runner-two-insertions/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_bc/hex_d5/Sol_Prove2MeTwoLonelyRunnerInsertions_two_insertions.lean) · [@sakusakushiitake](https://prove2.me/submissions/5c6ed1a7-bb91-4c56-bf8f-460fc283ed85) · 2026-12-10. Reuses Lean code from this repository.
+- [Common good time for every pair of positive integer speeds](../../integrations/prove2me/missions/lonely-runner-two-insertions/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_bc/hex_d5/Sol_Prove2MeTwoLonelyRunnerInsertions_two_insertions.lean) · [@sakusakushiitake](https://prove2.me/submissions/5c6ed1a7-bb91-4c56-bf8f-460fc283ed85) · 2026-12-10. Reuses Lean code from this repository. @sakusakushiitake ported the repository’s Loneliness Lean modules and proved equivalence with the mission’s floor-based phase distance. [Source](https://github.com/1337isnot1337/solved-conjectures/tree/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures)
+
+**Supporting statements**
+
+- [The same separation after two additions to an accelerated base](../../integrations/prove2me/missions/lonely-runner-two-insertions/simultaneous-acceleration.lean) · [@vincentmele](https://prove2.me/submissions/47d81684-63a8-47ce-b062-bb4358ddc3e2) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/lonely-runner-two-insertions/simultaneous-acceleration.lean)
+
+  For every integer p ≥ 3, every Goddyn–Wong simultaneous acceleration of speeds 1 through p−1 satisfying their gcd criterion, and any two positive integer speeds, some time in [1/(p+2), 1/p] gives every speed distance at least 1/(p+2) from the nearest integer. L. Goddyn and E. Wong supplied the tight base family and gcd criterion. OpenAI Codex and Cinna Davis supplied the insertion result and repository Lean development. @vincentmele ported 26 modules and added the phase-distance equivalence and final theorem. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/LonelinessTwoInsertionsAccelerations.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

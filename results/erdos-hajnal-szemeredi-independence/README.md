@@ -36,7 +36,7 @@ If you use these results, please credit the authors of the original problem and 
 
 ## Prove2Me submissions
 
-- [Countable coloring for graphs injecting into the reals](../../integrations/prove2me/missions/erdos-hajnal-szemeredi-independence/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7f/hex_22/Sol_Prove2MeErdosHajnalVectorColoring_finite_vector_bound.lean) · [@N3thunt3r69](https://prove2.me/submissions/b656fa4f-549e-4fa3-b6d9-53e6a88ccd6f) · 2026-12-18
+- [Countable coloring for graphs injecting into the reals](../../integrations/prove2me/missions/erdos-hajnal-szemeredi-independence/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7f/hex_22/Sol_Prove2MeErdosHajnalVectorColoring_finite_vector_bound.lean) · [@N3thunt3r69](https://prove2.me/submissions/b656fa4f-549e-4fa3-b6d9-53e6a88ccd6f) · 2026-12-18. @N3thunt3r69 formalized the repository’s continuum obstruction argument using countably many sign tests on finite approximants. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-szemeredi-independence/PROOF.md)
 
 The submitted goal is the countable-coloring theorem under a vector-coloring hypothesis. It covers only part of the independence result.
 

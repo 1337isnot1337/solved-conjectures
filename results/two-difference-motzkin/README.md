@@ -83,6 +83,6 @@ witnesses. [Exact formalized scope](../../docs/lean-checkpoints-1.md#complete-tw
 
 ## Prove2Me submissions
 
-- [Measure supremum equals the character supremum](../../integrations/prove2me/missions/two-difference-motzkin/goal.lean) · [Lean port](../../integrations/mission-proofs/live/two-difference-motzkin.lean) · [@vincentmele](https://prove2.me/theorems/315c41d1-0fee-57e8-9e77-8444af901fd7?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Uses modules by Formal Frontier Agents from restricted-product-duality, group-theory and complex-analysis.
+- [Measure supremum equals the character supremum](../../integrations/prove2me/missions/two-difference-motzkin/goal.lean) · [Lean port](../../integrations/mission-proofs/live/two-difference-motzkin.lean) · [@vincentmele](https://prove2.me/submissions/77cec2f0-4b7a-4a08-94b5-d48ec092cc7c) · 2026-12-20. Uses modules by Formal Frontier Agents from restricted-product-duality, group-theory and complex-analysis. OpenAI Codex and Cinna Davis supplied the result and repository formalization, incorporating Formal Frontier Agents’ restricted-product-duality, group-theory and complex-analysis modules. @vincentmele ported the combined Lean proof. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/MotzkinCompact.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -56,4 +56,10 @@ Issue #163 already published the identical symbolic negative minor. The newer Be
 
 - [A negative coefficient in the first three-by-three minor](../../integrations/prove2me/missions/zhu-jacobi-stirling/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_60/hex_bb/Sol_Prove2MeZhuJacobiStirling_negative_coefficient.lean) · [@Yasufumi Nakata](https://prove2.me/submissions/775eb8bb-5fdd-47e6-975c-717ad0645aa2) · 2026-12-08
 
+**Supporting statements**
+
+- [The exact determinant over any commutative ring](../../integrations/prove2me/missions/zhu-jacobi-stirling/determinant-formula.lean) · [Yasufumi Nakata](https://prove2.me/submissions/01927ca7-03ba-491c-8482-6b95b872cc0b) · 2026-12-08 · [Lean proof](../../integrations/mission-proofs/live/side/zhu-jacobi-stirling/determinant-formula.lean)
+
+  For all a, b and x in any commutative ring, the leading 3×3 Hankel determinant of Zhu’s unweighted generalized Jacobi–Stirling row polynomials equals 2x³((a+b)(2a+b)(3a+b)−2a²x), with coefficient extraction and the quantified disproof left separate. @Yasufumi Nakata formalized the determinant identity from Cinna Davis’s disproof. Joshua W. Davis independently obtained the same counterexample. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/ef48eb78921621ca09ab246ae8f32e85e043387a/lean/Conjectures/ZhuJacobiStirling.lean)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

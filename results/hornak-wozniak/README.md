@@ -21,3 +21,17 @@ An optional symbolic cross-check uses `z3-solver` to test the two local endpoint
 ```bash
 python3 results/hornak-wozniak/verify_symbolic.py
 ```
+
+## Prove2Me submissions
+
+- [Every admissible tripod realizes every positive partition of its order](../../integrations/prove2me/missions/hornak-wozniak/goal.lean) · [@vincentmele](https://prove2.me/submissions/1aaf32db-26f3-4b08-9684-bc4dbb77d852) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/hornak-wozniak.lean)
+
+  Every tripod with arm orders 2 ≤ a ≤ b ≤ c passing Horňák and Woźniak’s five tests at indices 1 through a + b − 2 admits a connected partition for every list of positive sizes summing to its order. @vincentmele ported @FarzanAhmedHossain’s Lean proof with Claude Opus 5.6, building on the earlier tripod modules and argument by OpenAI Codex and Cinna Davis. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/6cb76194d22a6701160008d038cd763f6b38a5ac/lean/Conjectures/HornakWozniakAVD.lean)
+
+**Supporting statements**
+
+- [The additional one-edge arm preserves decomposability under the two tests](../../integrations/prove2me/missions/hornak-wozniak/admissible-four-arms.lean) · [@vincentmele](https://prove2.me/submissions/b3f81e53-c0cc-4aaf-8e8b-f9880e139cad) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/side/hornak-wozniak/admissible-four-arms.lean)
+
+  For integers 2 ≤ a ≤ b ≤ c, if the arm orders (a,b,c) and (2,a,b,c) both pass all five admissibility tests for every modulus from 1 through a+b−2, the four-arm tree admits a connected vertex partition for every list of positive sizes summing to its order, proving §4 Conjecture 2. Written proof and earlier Lean modules by Cinna Davis. Claude Opus 5.6 completed the Lean proof of both conjectures and the existence theorem. @vincentmele ported the repository development and exposed the four-arm theorem. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/6cb76194d22a6701160008d038cd763f6b38a5ac/lean/Conjectures/HornakWozniakAVD.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

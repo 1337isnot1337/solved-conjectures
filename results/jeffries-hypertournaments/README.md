@@ -19,3 +19,11 @@ The proof is self-reviewed. There is no independent review. The construction doe
 ## Citation
 
 If you use this result, please credit the authors, cite [Cinna Davis](https://itsdavis.com/) and the [specific proof or check](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/jeffries-hypertournaments) you used, and cite [Jeffries's original conjecture](https://hdl.handle.net/20.500.12876/Ewpa01Ov). For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+
+## Prove2Me submissions
+
+- [Polynomial-size dice realizing simultaneous hypertournament scores](../../integrations/prove2me/missions/jeffries-hypertournaments/goal.lean) · [@vincentmele](https://prove2.me/submissions/3b2ebe9a-b652-479e-ac1a-0586c5497b19) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/jeffries-hypertournaments.lean)
+
+  For every 2 ≤ r ≤ n, layered dice with at most C(r) nʳ faces per die satisfy the exact win-count formula for arbitrary rankings, including ties, prescribed separately for every group of two through r players. OpenAI Codex and Cinna Davis used Joel Jeffries’s balanced layers. @vincentmele ported @FarzanAhmedHossain’s Lean proofs with Claude Opus 5.5 and 5.6 and related the layer bounds and win counts to the mission definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/ca359107116653b9a4e8f3fe0fbc7b507a881224/lean/Conjectures/JeffriesHypertournamentsPolynomial.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

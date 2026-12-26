@@ -12,7 +12,11 @@
 
 ## Prove2Me submissions
 
-- [Both lower bounds and the unique graph attaining equality](../../integrations/prove2me/missions/braun-bruegge-minimum-facets/goal.lean) · [Lean port](../../integrations/mission-proofs/live/braun-bruegge-minimum-facets.lean) · [@vincentmele](https://prove2.me/theorems/11101828-fde4-5802-a4fd-ec75db0ded1e?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Both lower bounds and the unique graph attaining equality](../../integrations/prove2me/missions/braun-bruegge-minimum-facets/goal.lean) · [Lean port](../../integrations/mission-proofs/live/braun-bruegge-minimum-facets.lean) · [@vincentmele](https://prove2.me/submissions/7873bb4b-01cd-4362-a4b5-a9a7ae8ca456) · 2026-12-20. Mori, Mori and Ohsugi previously proved the bipartite case and uniqueness. @vincentmele ported the repository’s general Lean proof and added BraunMinBridge. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/BraunBrueggeMinimum.lean)
+
+- [Bound and equality at the exact maximum matching size](../../integrations/prove2me/missions/braun-bruegge-fixed-matching-facets/goal.lean) · [@vincentmele](https://prove2.me/submissions/544f9ba5-b0cd-4caf-8744-2e831b7c9c38) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/braun-bruegge-fixed-matching-facets.lean)
+
+  For every connected simple graph on n ≥ 3 vertices with matching number m, the symmetric edge polytope has at least 2^(n−m) + 2^m − 2 facets, with equality precisely for the complete bipartite graph with parts of sizes m and n−m. Jaaaayden contributed the Lean proof of the fixed-matching refinement using Claude Opus 5.6. @vincentmele added the Prove2Me wrapper. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs/sharp_matching_bound.lean) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/results/braun-bruegge-minimum-facets/FIXED-MATCHING.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
 

@@ -13,6 +13,6 @@ A finite grid gadget makes all atomic factorizations correspond to the maximal c
 
 ## Prove2Me submissions
 
-- [One subset realizes each spectrum in both monoids](../../integrations/prove2me/missions/fan-tringali-power-monoid-lengths/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_be/hex_e9/Sol_Prove2MeFanTringaliPowerLengths_same_spectrum_both_monoids.lean) · [@ichxorya](https://prove2.me/submissions/9ad1b77d-2238-439d-ac51-c4643bbdac30) · 2026-12-17. Reuses Lean code from this repository.
+- [One subset realizes each spectrum in both monoids](../../integrations/prove2me/missions/fan-tringali-power-monoid-lengths/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_be/hex_e9/Sol_Prove2MeFanTringaliPowerLengths_same_spectrum_both_monoids.lean) · [@ichxorya](https://prove2.me/submissions/9ad1b77d-2238-439d-ac51-c4643bbdac30) · 2026-12-17. Reuses Lean code from this repository. @ichxorya ported Cinna Davis’s Lean formalization, added compatibility lemmas and restated its endpoint using the platform definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FanTringaliMonoid.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

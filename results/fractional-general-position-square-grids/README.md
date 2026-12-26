@@ -11,3 +11,11 @@ This resolves both assertions of [Conjecture 5.38 of Ullas Chandran, Klavžar an
 ## External Lean proof of the mission goal
 
 [Exact values for even side lengths at least four and odd side lengths at least three](../../integrations/prove2me/missions/fractional-general-position-square-grids/goal.lean) · [Lean proof](../../integrations/mission-proofs/exact_fractional_value.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Exact square-grid value with the source parity thresholds](../../integrations/prove2me/missions/fractional-general-position-square-grids/goal.lean) · [@vincentmele](https://prove2.me/submissions/a3dc1e1e-7d2d-4335-ac89-96e8619fbcb2) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/fractional-general-position-square-grids.lean)
+
+  Conjecture 5.38 holds for square grids of every even side length at least four by the corner-truncation formula and every odd side length at least three by the two-candidate checkerboard formula. Fitzpatrick, Janssen and Nowakowski supplied the lower bounds, and OpenAI Codex and Cinna Davis supplied the matching upper bounds. @vincentmele added a submission wrapper to Jaaaayden’s Lean proof written with Claude Opus 5.6. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/7db2b1c7dffd510737e2a6d4b198e8c6266adc78/integrations/mission-proofs/exact_fractional_value.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

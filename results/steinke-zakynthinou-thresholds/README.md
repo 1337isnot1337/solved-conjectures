@@ -105,7 +105,7 @@ lake env python3 ../scripts/replay_lean.py --root Conjectures.SteinkeZakynthinou
 
 ## Prove2Me submissions
 
-- [One proper learner with both distribution-independent bounds](../../integrations/prove2me/missions/steinke-zakynthinou-thresholds/goal.lean) · [Lean port](../../integrations/mission-proofs/live/steinke-zakynthinou-thresholds.lean) · [@vincentmele](https://prove2.me/theorems/eab42f2d-c4c2-51eb-9719-4137e040f444?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [One proper learner with both distribution-independent bounds](../../integrations/prove2me/missions/steinke-zakynthinou-thresholds/goal.lean) · [Lean port](../../integrations/mission-proofs/live/steinke-zakynthinou-thresholds.lean) · [@vincentmele](https://prove2.me/submissions/d600fb73-cd23-477d-98d3-a55d3c5a0116) · 2026-12-20. @vincentmele ported the repository’s Lean proof and added the AgBridge equivalences for the measure-theoretic definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/SteinkeZakynthinou.lean)
 
 The mission asks for at most 300 nats. The repository now gives a stronger 3.83-nat bound.
 

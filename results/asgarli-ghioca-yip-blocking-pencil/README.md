@@ -16,6 +16,6 @@ If you use this result, please credit its authors, cite [Cinna Davis’s site](h
 
 ## Prove2Me submissions
 
-- [Uniform logarithmic order over all finite fields](../../integrations/prove2me/missions/asgarli-ghioca-yip-blocking-pencil/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_0d/hex_71/Sol_Prove2MeProjectiveBlockingPencil_logarithmic_order.lean) · [@ichxorya](https://prove2.me/submissions/7e12247d-24ba-4788-a90d-44992556496c) · 2026-12-17. Reuses Lean code from this repository.
+- [Uniform logarithmic order over all finite fields](../../integrations/prove2me/missions/asgarli-ghioca-yip-blocking-pencil/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_0d/hex_71/Sol_Prove2MeProjectiveBlockingPencil_logarithmic_order.lean) · [@ichxorya](https://prove2.me/submissions/7e12247d-24ba-4788-a90d-44992556496c) · 2026-12-17. Reuses Lean code from this repository. Cinna Davis contributed the written result. Adam Benazouz (@adamben04) developed and completed the Lean proof. @ichxorya ported it and added AGYBridge and the final theorem. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/AsgarliGhiocaYipComplete.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

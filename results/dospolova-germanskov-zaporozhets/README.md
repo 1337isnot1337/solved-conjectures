@@ -28,3 +28,13 @@ Three independent mathematical reviews passed. No computation or Lean verificati
 Coordination: [issue #199](https://github.com/1337isnot1337/solved-conjectures/issues/199).
 
 A [partial Lean formalization](../../lean/Conjectures/DospolovaGermanskovZaporozhets.lean) checks the factorial equalities and the strict expected-range inequality against deterministic local-range limits for Gaussian processes under explicit assumptions. Intrinsic volumes, determinism of local limits, and Vitale’s limit remain open in Lean. Strict compilation and isolated kernel replay passed; the full repository gate is pending.
+
+## Prove2Me submissions
+
+**Supporting statements**
+
+- [Strict positivity and equality in every proposed test](../../integrations/prove2me/missions/dospolova-germanskov-zaporozhets/all-necessary-inequalities.lean) · [@jianyq](https://prove2.me/submissions/9928f669-0161-4d7d-b89c-ba220ee1e910) · 2026-12-14 · [Lean proof](../../integrations/mission-proofs/live/side/dospolova-germanskov-zaporozhets/all-necessary-inequalities.lean)
+
+  For every c > 0 the sequence cᵏ/k! starts at 1, is positive and attains equality in every proposed ultra-log-concavity inequality, leaving geometric nonrealizability outside this proof. @jianyq used the factorial recurrence to verify the inequalities of Dospolova, Germanskov and Zaporozhets for the counterexamples of OpenAI Codex and Cinna Davis. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/ca195a285f5c5a8a915d58ec42096e9fb99232c5/results/dospolova-germanskov-zaporozhets/PROOF.md) · [Setup](https://github.com/1337isnot1337/solved-conjectures/blob/9176483da6b36fa8743d425513ad35bbf678b4fc/lean/Conjectures/DospolovaGermanskovZaporozhets.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

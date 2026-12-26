@@ -20,6 +20,6 @@ The full conjecture and recorded quantitative bounds are Lean verified for all m
 
 ## Prove2Me submissions
 
-- [Eventual max counts, quantitative excess, and tail-minimum divergence](../../integrations/prove2me/missions/hartke-stolee-west-yancey-matching-excess/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hartke-stolee-west-yancey-matching-excess.lean) · [@vincentmele](https://prove2.me/theorems/e728b3c5-7c69-57ea-ba65-4dfa926975c4?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Eventual max counts, quantitative excess, and tail-minimum divergence](../../integrations/prove2me/missions/hartke-stolee-west-yancey-matching-excess/goal.lean) · [Lean port](../../integrations/mission-proofs/live/hartke-stolee-west-yancey-matching-excess.lean) · [@vincentmele](https://prove2.me/submissions/3bd8a306-65d6-4306-8cef-e3f293f76de4) · 2026-12-20. Cinna Davis recorded the proof. @vincentmele ported the repository’s Lean development and identified the extremal counts on the two vertex representations. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HartkeMatchingExcessStatement.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

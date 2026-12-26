@@ -58,3 +58,11 @@ surjective and injective in canonical closing-end order, and the weights are
 identified with literal crossings, nestings, alignments, and size.
 
 Fresh strict source compilation, an all-owned audit of 449 declarations and all 20 required theorem endpoints, and independent stock-kernel replay passed. Only `propext`, `Classical.choice`, and `Quot.sound` occur as transitive axioms. [Validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/gilmore-receipt.json). The combined repository gate and hosted validation remain separate.
+
+## Prove2Me submissions
+
+- [First-column identity including alignment weights](../../integrations/prove2me/missions/gilmore-crossing-nesting/goal.lean) · [@vincentmele](https://prove2.me/submissions/d2945fda-1678-4d9f-b59a-4e3bd5624ddb) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/gilmore-crossing-nesting.lean)
+
+  For every row n ≥ 2 over a commutative semiring, Gilmore’s first column counts perfect matchings of 2(n − 1) points by crossings, nestings and alignments, with the size parameter set to one. @vincentmele extended the Lean proof by OpenAI Codex and Cinna Davis from commutative rings to commutative semirings and proved that the finite matrix product and fixed-point-free involutions give the same weights as the original matrix and arc lists. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/2a8e2b66a2a6f6ae3044e276c4fc12bdd75dda2c/lean/Conjectures/GilmoreCrossingNesting.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

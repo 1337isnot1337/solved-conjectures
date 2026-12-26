@@ -26,6 +26,6 @@ Complete Lean formalization. `Haralambis.three_difference_theorem` proves the ex
 
 ## Prove2Me submissions
 
-- [Exact all-triple density and pair-sum periodic attainment](../../integrations/prove2me/missions/haralambis-three-differences/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_13/hex_77/Sol_Prove2MeThreeDifferences_exact_density.lean) · [@ichxorya](https://prove2.me/submissions/24baec11-3085-4fae-93f1-0c04ed54dcd6) · 2026-12-17. Reuses Lean code from this repository.
+- [Exact all-triple density and pair-sum periodic attainment](../../integrations/prove2me/missions/haralambis-three-differences/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_13/hex_77/Sol_Prove2MeThreeDifferences_exact_density.lean) · [@ichxorya](https://prove2.me/submissions/24baec11-3085-4fae-93f1-0c04ed54dcd6) · 2026-12-17. Reuses Lean code from this repository. @ichxorya ported the repository’s Lean formalization and added compatibility lemmas and the ThreeBridge translation to the mission definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HaralambisTheorem.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

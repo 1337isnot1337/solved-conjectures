@@ -26,6 +26,6 @@ The complete theorem for every translated symmetric four-point integer set, both
 
 ## Prove2Me submissions
 
-- [Sharp formulas for both densities and every coprime pair](../../integrations/prove2me/missions/symmetric-four-point-density/goal.lean) · [Lean port](../../integrations/mission-proofs/live/symmetric-four-point-density.lean) · [@vincentmele](https://prove2.me/theorems/39f1107d-1c90-5dd0-9d22-8f25cbb1cea1?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Sharp formulas for both densities and every coprime pair](../../integrations/prove2me/missions/symmetric-four-point-density/goal.lean) · [Lean port](../../integrations/mission-proofs/live/symmetric-four-point-density.lean) · [@vincentmele](https://prove2.me/submissions/5d65ff8d-21f4-4c14-aedd-9ac322b70dac) · 2026-12-20. @vincentmele ported the repository’s Lean proof and extended its symmetric-window arguments to the mission’s one-sided prefix densities. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/SymmetricFourPointResult.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

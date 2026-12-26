@@ -13,6 +13,6 @@ This is Conjecture 3 of the journal article and Conjecture 2.10 of the preprint.
 
 ## Prove2Me submissions
 
-- [A Cartesian product with a six-vertex maximal set and arbitrarily large factor minima](../../integrations/prove2me/missions/welton-khudairi-tuite-lower-gp-product/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_00/hex_56/Sol_Prove2MeWeltonCompleteFactorLowerGP_complete_factor_gap.lean) · [@N3thunt3r69](https://prove2.me/submissions/72d61b67-0ed2-45e6-b90f-c19b0ed8d308) · 2026-12-18
+- [A Cartesian product with a six-vertex maximal set and arbitrarily large factor minima](../../integrations/prove2me/missions/welton-khudairi-tuite-lower-gp-product/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_00/hex_56/Sol_Prove2MeWeltonCompleteFactorLowerGP_complete_factor_gap.lean) · [@N3thunt3r69](https://prove2.me/submissions/72d61b67-0ed2-45e6-b90f-c19b0ed8d308) · 2026-12-18. River Zhang first refuted the conjecture with a different construction attaining five. @N3thunt3r69 formalized the repository’s later complete-factor construction. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/welton-khudairi-tuite-lower-gp-product/PROOF.md)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

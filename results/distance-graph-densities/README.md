@@ -34,7 +34,13 @@ Complete Lean formalization. The `ThreeDistanceGraph` modules prove the density 
 
 ## Prove2Me submissions
 
-- [Exact independence and circle values over the full family](../../integrations/prove2me/missions/distance-graph-gap-5/goal.lean) · [Lean port](../../integrations/mission-proofs/live/distance-graph-gap-5.lean) · [@vincentmele](https://prove2.me/theorems/64f89ef6-f1fd-5532-ac41-75aff75628c0?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
-- [Exact independence and circle values over the full family](../../integrations/prove2me/missions/distance-graph-gap-7/goal.lean) · [Lean port](../../integrations/mission-proofs/live/distance-graph-gap-7.lean) · [@vincentmele](https://prove2.me/theorems/1ad11dec-3840-52c8-b0c0-3a5b5d38eadb?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Exact independence and circle values over the full family](../../integrations/prove2me/missions/distance-graph-gap-5/goal.lean) · [Lean port](../../integrations/mission-proofs/live/distance-graph-gap-5.lean) · [@vincentmele](https://prove2.me/submissions/a6fed3ca-0cd1-43fb-b4e7-96c6e3d981d4) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/ThreeDistanceGraphTheorem.lean).
+- [Exact independence and circle values over the full family](../../integrations/prove2me/missions/distance-graph-gap-7/goal.lean) · [Lean port](../../integrations/mission-proofs/live/distance-graph-gap-7.lean) · [@vincentmele](https://prove2.me/submissions/095f4318-ddd7-42e3-bfb3-b6c5275ed25b) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/ThreeDistanceGraphTheorem.lean).
+
+**Supporting statements**
+
+- [The strictly discrepant residue subclass](../../integrations/prove2me/missions/distance-graph-gap-7/infinite-disagreement.lean) · [@vincentmele](https://prove2.me/submissions/143bd4bb-8752-4420-a0d0-ace47537468b) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/distance-graph-gap-7/infinite-disagreement.lean)
+
+  For k ≥ 50 congruent to 5 modulo 9, the prediction in Carraher et al.’s Conjecture 39 exceeds the maximal upper density of integer sets avoiding differences 1, k and k + 7 by exactly (k − 41)/(9(k + 1)(k + 8)). OpenAI Codex and Cinna Davis proved and formalized the density formulas. @vincentmele ported the Lean proof and showed that the two definitions of packing density agree. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/a7b1ca1a96abc67e1dbc6c547629409c25ad2964/lean/Conjectures/ThreeDistanceGraphCounterexamples.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

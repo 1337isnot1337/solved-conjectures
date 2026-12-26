@@ -34,6 +34,12 @@ Research and review: [issue 157](https://github.com/1337isnot1337/solved-conject
 
 ## Prove2Me submissions
 
-- [Four full distributions with a maximum at two](../../integrations/prove2me/missions/chen-kitaev-zhang-records/goal.lean) · [Lean port](../../integrations/mission-proofs/live/chen-kitaev-zhang-records.lean) · [@vincentmele](https://prove2.me/theorems/39880122-1345-53ff-9458-f2b9960b7b36?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Includes the [trureturing proof of the tail bound](https://github.com/the-omega-institute/trureturing/tree/bba1aad31d92f0ac31774c3a7e7c04a3db945c56).
+- [Four full distributions with a maximum at two](../../integrations/prove2me/missions/chen-kitaev-zhang-records/goal.lean) · [Lean port](../../integrations/mission-proofs/live/chen-kitaev-zhang-records.lean) · [@vincentmele](https://prove2.me/submissions/96d434f4-ca8d-44db-8dde-33b1b132e489) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/CKZBridge.lean). Includes the [trureturing proof of the tail bound](https://github.com/the-omega-institute/trureturing/tree/bba1aad31d92f0ac31774c3a7e7c04a3db945c56).
+
+**Supporting statements**
+
+- [Four restrictions decreasing from one record](../../integrations/prove2me/missions/chen-kitaev-zhang-records/four-component-distributions.lean) · [@vincentmele](https://prove2.me/submissions/3bba58c3-258a-4793-9e23-1440de5620d6) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/chen-kitaev-zhang-records/four-component-distributions.lean)
+
+  At every positive length, counts decrease weakly from one record onward for right maxima and left minima of reducible separable permutations and for left maxima and right minima of irreducible ones, proving Chen–Kitaev–Zhang Conjecture 3. OpenAI Codex and Cinna Davis combined the trureturing project’s earlier tail proof and decomposition with new coefficient comparisons. @vincentmele ported the Lean modules and proved that the pattern, class and record counts agree. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/CKZBridge.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -11,3 +11,11 @@ If you use this disproof, please cite Cinna Davis’s project and this result re
 ## External Lean proof of the mission goal
 
 [The asymmetric two-gap bound for the Hayashi–Yoshida estimator](../../integrations/prove2me/missions/djellout-yang-hayashi-yoshida-ldp/goal.lean) · [Lean proof](../../integrations/mission-proofs/rayleigh.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the existence of a unit vector that gives the lower bound on the two-gap quadratic form for every $`-1\lt\rho\lt1`$, an elementary step. The identification of that form with the Hayashi–Yoshida matrix and the disproof itself are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [The asymmetric two-gap bound for the Hayashi–Yoshida estimator](../../integrations/prove2me/missions/djellout-yang-hayashi-yoshida-ldp/goal.lean) · [@vincentmele](https://prove2.me/submissions/ab20a1da-8ae9-46b0-ae52-c566e06fa094) · 2026-12-23 · [Lean proof](../../integrations/mission-proofs/live/djellout-yang-hayashi-yoshida-ldp.lean)
+
+  For every −1 < ρ < 1 and positive b and t, a unit vector realizes the Rayleigh lower bound for the asymmetric two-gap quadratic form, leaving the matrix identification and the large-deviation disproof outside the theorem. @vincentmele proved the two-gap bound in Lean. Hacene Djellout and Sen Yang posed the conjecture and developed the one-gap framework. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/d15ac1593d1c38b06a0929c0327b7b56d33a730f/results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Separate mission proof](https://github.com/1337isnot1337/solved-conjectures/blob/9fb95d5cd3bea7088f1a15a579139a05ac2a9b7f/integrations/mission-proofs/rayleigh.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

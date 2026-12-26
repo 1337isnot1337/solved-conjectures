@@ -23,3 +23,11 @@ If you use this result, please credit the problem authors and Cinna Davis’s pr
 ## External Lean proof of the mission goal
 
 [Every regular four-cycle-free graph requires superlinear deletion distance](../../integrations/prove2me/missions/erdos-85-four-cycle-threshold/goal.lean) · [Lean proof](../../integrations/mission-proofs/affine_deletion_barrier.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. Whether any graph satisfying its hypotheses exists is open, so the statement may be vacuous. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Every regular four-cycle-free graph requires superlinear deletion distance](../../integrations/prove2me/missions/erdos-85-four-cycle-threshold/goal.lean) · [@vincentmele](https://prove2.me/submissions/98f7f8d8-d4e2-4b3f-b241-737c21438739) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/erdos-85-four-cycle-threshold.lean)
+
+  For any field F of order q = 2^k ≥ 1024, every q-regular four-cycle-free graph on F² omits more than q^(3/2)/100 edges of the affine polarity graph, leaving existence in Erdős Problem 85 open. Jaaaayden used Claude Opus 5.6 in an automated harness to formalize the affine deletion bound from Cinna Davis’s project. @vincentmele ported that proof to Prove2Me. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/f45f1798363a3cce6d38e6bf541cadf6a6bc16fb/integrations/mission-proofs/affine_deletion_barrier.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -42,3 +42,11 @@ The target is the full proportional regime for all four families. The separate c
 The interior-proportion central limit theorem was already proved in issue #92. The stronger uniform lattice local limit, proved in Section 5, is retained here.
 
 [Uniform lattice local limit](LOCAL-LIMIT.md) · [Supplement audit](LOCAL-LIMIT-AUDIT.md)
+
+## Prove2Me submissions
+
+- [Normal limit for each of the four q-Stirling families](../../integrations/prove2me/missions/sagan-swanson-q-stirling-normality/goal.lean) · [@vincentmele](https://prove2.me/submissions/ef896cfb-0dc9-4056-b5da-37f174a672e8) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/sagan-swanson-q-stirling-normality.lean)
+
+  For n and k tending to infinity with k ≤ n and k/n tending to any α strictly between 0 and 1, the standardized coefficient distributions of all four ordinary and type B q-Stirling families converge to the standard normal distribution. OpenAI Codex and Cinna Davis proved Sagan and Swanson’s Conjecture 7.8. @vincentmele ported @FarzanAhmedHossain’s Lean proof written with Claude Opus 5.6. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/18072aae04336ce2c61264224409b251599c56ed/lean/Conjectures/SaganSwansonNormality.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

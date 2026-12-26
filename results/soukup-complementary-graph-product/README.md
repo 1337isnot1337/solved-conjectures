@@ -24,6 +24,12 @@ A ZFC description of the product color classes gives a countable family of regre
 
 This is a component lemma for matchable pairs. The general ZFC question is separate.
 
+**Supporting statements**
+
+- [The only unmatchable pair with nonisolated endpoints has one common sole neighbor](../../integrations/prove2me/missions/soukup-complementary-graph-product/leaf-obstruction.lean) · [@ichxorya](https://prove2.me/submissions/e8f956d8-ef96-47ee-af69-390ebe4fafba) · 2026-12-11 · [Lean proof](../../integrations/mission-proofs/live/side/soukup-complementary-graph-product/leaf-obstruction.lean)
+
+  For every bipartite relation, two distinct nonisolated left vertices cannot be matched to distinct right vertices exactly when their neighborhoods are the same singleton. Cinna Davis’s component lemma, formalized in Lean by @ichxorya and subsequently ported to the shared Lean package by Cinna Davis. [Lean source](https://github.com/prove2me/formalpedia/blob/eee3e402d49b55c0598ee76165c35d003f093b42/envs/0df444a/Solutions/hex_4d/hex_a1/Sol_Prove2MeSoukupMatchingComponents_leaf_obstruction.lean) · [Archived proof](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/integrations/mission-proofs/leaf_obstruction.lean) · [Shared proof](https://github.com/1337isnot1337/solved-conjectures/blob/d4d2f269779610cfb43d7b2c25455af6687fc8cc/lean/Conjectures/SoukupMatching.lean#L326)
+
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
 
 ## External Lean proof of the mission goal

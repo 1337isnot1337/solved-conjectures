@@ -30,3 +30,13 @@ If you use these results, please credit the authors of the original problem and 
 ## External Lean proof of the mission goal
 
 [All colorings and all dense vertex subsets simultaneously](../../integrations/prove2me/missions/multicolor-steiner-sail/goal.lean) · [Lean proof](../../integrations/mission-proofs/random_steiner_density.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers the random-system theorem: for every fixed number of colors and every fixed density, almost every labeled Steiner triple system has a positive density of monochromatic sails in every vertex subset of at least that density, simultaneously for all block colorings. The packing results and the arbitrary-host multicolor question are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+**Supporting statements**
+
+- [Polynomial independence-number bound for every sail-free colored linear triple system](../../integrations/prove2me/missions/multicolor-steiner-sail/linear-threshold.lean) · [@vincentmele](https://prove2.me/submissions/33c4f466-cc3f-47f9-a3e6-f0a94bf78a80) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/multicolor-steiner-sail/linear-threshold.lean)
+
+  For every integer t ≥ 1 there is a constant C > 0 such that every n-vertex linear triple system with independence number at most a and a t-coloring of its blocks without a monochromatic sail satisfies n ≤ C a^(2−2^(−t)). Granath, Gyárfás, Hardee, Watson and Wu posed the problem. OpenAI Codex and Cinna Davis supplied the written argument. Jaaaayden supplied the Lean proof written by Claude Opus 5.5 in an automated proving harness. @vincentmele ported the existing repository adaptation to Prove2Me. [Lean source](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeMulticolorSteinerSails/linear_threshold.lean) · [Archived proof](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/integrations/mission-proofs/linear_threshold.lean) · [Shared proof](https://github.com/1337isnot1337/solved-conjectures/blob/e0a95d728c13a61baca79ed8c078b89a4937d428/lean/Conjectures/MulticolorSteinerSails.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

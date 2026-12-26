@@ -13,3 +13,17 @@ This does not contradict the theorem for the globally imposed periodic delay equ
 ## External Lean proof of the mission goal
 
 [Smooth counterexamples at every nonresonant period](../../integrations/prove2me/missions/steinerberger-one-sided-delay-rigidity/goal.lean) · [Lean proof](../../integrations/mission-proofs/all_nonresonant_periods.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The obstruction at resonant periods is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Smooth counterexamples at every nonresonant period](../../integrations/prove2me/missions/steinerberger-one-sided-delay-rigidity/goal.lean) · [@Alegonca](https://prove2.me/submissions/522c33d2-5107-48a8-8a2e-67b5da4485ad) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/steinerberger-one-sided-delay-rigidity.lean)
+
+  For every T > 0 with 1/T nonintegral, the one-sided delay equation has a smooth sign-changing, mean-zero, nonsinusoidal solution of least period T with exactly two simple zeros per period. Carlos Garzón and José Madrid’s earlier work implies a counterexample. OpenAI Codex and Cinna Davis gave the explicit period classification. @Alegonca credits Claude Fable 5.2 with the Lean proof and explanation. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/46d13bcd6f776fa187a8d996de991eaf708a6bf3/results/steinerberger-one-sided-delay-rigidity/PROOF.md) · [Earlier result](https://arxiv.org/abs/2610.24953) · [Separate mission proof](https://github.com/1337isnot1337/solved-conjectures/blob/444220c5cb046163abfc14c0af471a73c600c1fa/integrations/mission-proofs/all_nonresonant_periods.lean)
+
+**Supporting statements**
+
+- [A resonant-period solution with a negative point is constant](../../integrations/prove2me/missions/steinerberger-one-sided-delay-rigidity/resonant-obstruction.lean) · [@vincentmele](https://prove2.me/submissions/b3621b00-e83a-4cf8-b839-d671b68b37a9) · 2026-12-20 · [Lean proof](../../integrations/mission-proofs/live/side/steinerberger-one-sided-delay-rigidity/resonant-obstruction.lean)
+
+  For every positive period T with integer reciprocal, any real C¹ T-periodic function satisfying Steinerberger’s shifted differential identity wherever it is negative is constant if it takes a negative value. @vincentmele supplied a new Mathlib formalization of the resonant obstruction from the written argument curated by OpenAI Codex and Cinna Davis. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/results/steinerberger-one-sided-delay-rigidity/PROOF.md)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

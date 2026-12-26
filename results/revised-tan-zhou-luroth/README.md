@@ -9,6 +9,6 @@
 
 ## Prove2Me submissions
 
-- [Exact dimension for every allowed monotone approximation function](../../integrations/prove2me/missions/revised-tan-zhou-luroth/goal.lean) · [Lean port](../../integrations/mission-proofs/live/revised-tan-zhou-luroth.lean) · [@vincentmele](https://prove2.me/theorems/d92a17c7-f79b-53dc-ab75-14936c1e2952?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+- [Exact dimension for every allowed monotone approximation function](../../integrations/prove2me/missions/revised-tan-zhou-luroth/goal.lean) · [Lean port](../../integrations/mission-proofs/live/revised-tan-zhou-luroth.lean) · [@vincentmele](https://prove2.me/submissions/55859d13-7fcb-4c17-8840-9a3d6074af18) · 2026-12-20. AlexisFimeyer formalized the repository’s proof of the revised Tan–Zhou conjecture, using the Beresnevich–Velani mass transference principle. @vincentmele ported the Lean development and added RevisedTanZhouBridge. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/0cb117e8bed609420b6143f833996b6c5de92375/lean/Conjectures/RevisedTanZhou.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

@@ -9,3 +9,11 @@
 - [Reproducible finite diagnostics](check.py)
 
 **Lean status:** full. [`SaganWilsonPlacticStability.lean`](../../lean/Conjectures/SaganWilsonPlacticStability.lean) proves both clauses of the conjecture with the cutoff of the written proof, with only the standard axioms and no assumed theorem. It also proves the facts about the tropical representation that the written proof cites. See the [formalization scope](FORMALIZATION.md).
+
+## Prove2Me submissions
+
+- [Every centralizer is fixed beyond the explicit cutoff](../../integrations/prove2me/missions/sagan-wilson-plactic/goal.lean) · [@vincentmele](https://prove2.me/submissions/1c16f9dc-1f82-44dc-bd0b-5ce501875d39) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/sagan-wilson-plactic.lean)
+
+  For any word u on the positive integers with largest letter m, all powers with exponent at least m(m + 1)/2 + 2 have the same plactic centralizer, equal to the union of the centralizers of all positive powers. OpenAI Codex and Cinna Davis proved Sagan and Wilson’s Conjecture 7.2. @FarzanAhmedHossain formalized it with Claude Opus 5.6. @vincentmele adapted that proof to the mission’s Knuth relations. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/d8eac93dce5bdf282becbad0f039f28eccc2e4ee/lean/Conjectures/SaganWilsonPlacticStability.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

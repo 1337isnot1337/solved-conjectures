@@ -18,6 +18,6 @@ Run `python3 verify_counterexample.py` with SymPy 1.14.0 installed. Both exact r
 
 ## Prove2Me submissions
 
-- [Counterexample family for both dual Chow real-rootedness assertions](../../integrations/prove2me/missions/caiolo-ferroni-hoster/goal.lean) · [Lean port](../../integrations/mission-proofs/live/caiolo-ferroni-hoster.lean) · [@vincentmele](https://prove2.me/theorems/bdd1a9d2-6455-405b-99bc-8474e7805701?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). The construction method is due to Bérczi, Coron, Eur and Li.
+- [Counterexample family for both dual Chow real-rootedness assertions](../../integrations/prove2me/missions/caiolo-ferroni-hoster/goal.lean) · [Lean port](../../integrations/mission-proofs/live/caiolo-ferroni-hoster.lean) · [@vincentmele](https://prove2.me/submissions/7edf775d-baec-4221-b970-38526ca2156e) · 2026-12-20. Port of [the Lean proof at 63769c62](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/CaioloFerroniHoster.lean). The construction method is due to Bérczi, Coron, Eur and Li.
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

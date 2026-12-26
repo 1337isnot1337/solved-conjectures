@@ -54,3 +54,11 @@ The script checks generic symbolic derivative and crossing identities, 72 coeffi
 ## External Lean proof of the mission goal
 
 [Unique permanent minimizer at and above the threshold](../../integrations/prove2me/missions/pula-song-wanless-permanent-threshold/goal.lean) · [Lean proof](../../integrations/mission-proofs/threshold_unique_minimizer.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the direction at and above the threshold, including equality. The cohesive direction below it has the separate proof above. Neither statement covers the claim that the support is not barycentric below the threshold. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me submissions
+
+- [Unique permanent minimizer at and above the threshold](../../integrations/prove2me/missions/pula-song-wanless-permanent-threshold/goal.lean) · [@vincentmele](https://prove2.me/submissions/5a69dc54-3ed2-4b0b-a9c9-19aa7620789d) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/pula-song-wanless-permanent-threshold.lean)
+
+  For positive integers m and n with n > 1 and n ≥ m + √m, the stated boundary matrix uniquely minimizes the permanent on the Pula–Song–Wanless face, with the exact minimum including equality at the threshold. OpenAI Codex and Cinna Davis proved the threshold direction. @vincentmele ported Jaaaayden’s Lean proof written with Claude Opus 5.6, adjusting the heartbeat limit and theorem name. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/444220c5cb046163abfc14c0af471a73c600c1fa/integrations/mission-proofs/threshold_unique_minimizer.lean)
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
