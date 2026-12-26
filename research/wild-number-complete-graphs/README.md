@@ -32,7 +32,9 @@ If the prescribed root lies in a [rainbow six-set](pivot42.md), a start of score
 
 The [original four completion tests](exchanges.md#completion-tests-on-the-ordinary-edges) can all fail at every root. [Additional tests](avoid.md) cover the binary and cyclic examples. On the remaining nine points, [two tests on distinct blocked triples](completion.md) guarantee completion of the chosen split. There are also [legal splits at 43, 44 and 45](completion.md#trapped-splits-at-all-three-scores) that fail until the six points are regrouped. The general order-15 case remains open.
 
-In [every one-factorization of order sixteen](six.md), **at least six vertices** can each be deleted so that ten wild edges suffice on the remaining fifteen vertices. The choices of wild edges may differ. This strengthens the [four-deletion theorem](four.md). The proof does not select an arbitrary prescribed vertex.
+In [every one-factorization of order sixteen](nine.md), **at least seven vertices** can each be deleted so that ten wild edges suffice on the remaining fifteen vertices. Equivalently, a winning deletion lies outside any prescribed six vertices. The choices of wild edges may differ. This strengthens the [six-deletion theorem](six.md) and [four-deletion theorem](four.md). The prescribed-deletion question remains open.
+
+The [ten-vertex reduction](seven.md) uses seven-sets that may include a point outside the ten. [Lean](nine.md#what-is-proved-in-lean) proves the counting alternative for every ten-set and the reduction to the stated prior results and three further finite exclusions. The exclusions use exhaustive C++ searches.
 
 [Every eleven vertices contain seven with at most seven pairs of same-coloured edges](seven11.md). The threshold of eleven is sharp. [Lean](six.md#verification-and-scope) verifies this lemma, the ten-vertex example and the reduction to the earlier six-set result and three seven-set tests. The tests use exhaustive C++ searches.
 
