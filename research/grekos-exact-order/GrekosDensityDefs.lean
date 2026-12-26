@@ -1,0 +1,67 @@
+import GrekosDensity
+import Conjectures.GrekosUniformSides
+
+/-! Fixed-size tuple arrays for the quantitative deletion bound. -/
+namespace GrekosDensity
+open GrekosOrderGrowth.Uniform GrekosGroupOrders
+open Pointwise
+noncomputable section
+
+abbrev Grid (m : ℕ) := Fin (d m) → Fin (m+1)
+abbrev Row (H : Type*) (n : ℕ) := Fin n → H
+abbrev Entry (H : Type*) (n m : ℕ) := Row H n → Grid m → H
+
+theorem card_grid (m : ℕ) : Fintype.card (Grid m) = G m := by
+  simp [Grid, G]
+
+variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m n : ℕ}
+
+def guardSet (pool : Finset H) (S : Fin n → Finset H) :=
+  pool ∪ Finset.univ.biUnion S
+
+def Valid {α : Type*} (guard : Finset H) (A : Set H) (m : ℕ)
+    (U : Finset α) (M : α → Finset (Grid m)) (f : α → Grid m → H) : Prop :=
+  ∀ t ∈ U, ∀ w ∈ M t, f t w ∈ Sums A m ∧ f t w ∉ Sums (↑guard : Set H) m
+
+def Positive (I : Finset (Fin n)) (f : Entry H n m) : Prop :=
+  ∀ t w, ∀ i ∈ I, ∀ c, f (Function.update t i c) w + t i = f t w + c
+
+def Active (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H)
+    (j loss : ℕ) (f : Entry H n m) : Prop :=
+  ∃ (z : H) (U : Finset (Row H n)) (M : Row H n → Finset (Grid m)),
+    U ⊆ Fintype.piFinset S ∧ N m ^ n ≤ D m j * U.card ∧
+    (∀ t ∈ U, (M t).Nonempty ∧ P m * (G m - (M t).card) ≤ loss) ∧
+    Valid (guardSet pool S) A m U M (fun t w => z + f t w)
+
+def Q (m n p : ℕ) := p * 2^(G m) * N m ^ (n-1)
+def R (m p : ℕ) := p * N m
+def discarded (m n : ℕ) := (1+m*G m)*N m^n
+
+def PairRule (m : ℕ) (S : Fin n → Finset H) : Prop :=
+  ∀ (I : Finset (Fin n)) (U : Finset (Row H n))
+    (M : Row H n → Finset (Grid m)) (i : Row H n → Fin n) (F : Row H n → Finset H),
+    I.Nonempty → U ⊆ Fintype.piFinset S →
+    (∀ t ∈ U, i t ∈ I) → (∀ t ∈ U, (F t).card ≤ m*G m) →
+    2 * Q m n I.card * discarded m n ≤ U.card^2 →
+    ∃ (c : H) (V : Finset (Row H n)), (∃ k, c ∈ S k) ∧ V ⊆ U ∧
+      U.card^2 ≤ 2 * Q m n I.card * R m I.card * V.card ∧
+      ∀ t ∈ V, c ≠ t (i t) ∧ c ∉ F t ∧
+        let t' := Function.update t (i t) c
+        t' ∈ U ∧ M t' = M t ∧ i t' = i t
+
+def LossStep (m p loss loss' : ℕ) : Prop :=
+  loss' = P m * G m ∨ (p = P m ∧ loss' = loss + (m-1)*G m)
+
+structure Moves (pool : Finset H) (A : Set H) (m : ℕ) (S : Fin n → Finset H) : Prop where
+  start : ∀ f : Entry H n m, (∀ t ∈ Fintype.piFinset S, ∀ w, f t w ∈ Sums A m) →
+    Active pool A m S 0 (P m * G m) f
+  flip : ∀ {j loss : ℕ} {f : Entry H n m}, j < J m → Active pool A m S j loss f →
+    Active pool A m S (j+1) loss (fun t w => -(f t w))
+  step : ∀ {j loss loss' : ℕ} {f : Entry H n m} (I : Finset (Fin n)) (v : Entry H n m),
+    j < J m → m ≤ I.card → I.card ≤ P m → Positive I f →
+    (∀ t ∈ Fintype.piFinset S, ∀ w, v t w ∈ A) →
+    LossStep m I.card loss loss' → Active pool A m S j loss f →
+    Active pool A m S (j+1) loss' (fun t w => f t w - v t w)
+
+end
+end GrekosDensity

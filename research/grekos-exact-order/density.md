@@ -126,15 +126,20 @@ The last inequality uses $`m\ge2`$. No sharpness is claimed.
 
 ## Verification and scope
 
-This is a written proof by OpenAI Codex for Clear1nsight. A separate Codex reviewer checked the argument and read the nine public Lean statements. There has been no external refereeing.
+The [earlier Lean proof](../../lean/Conjectures/GrekosUniformBound.lean) gives an existential constant. Here the bound is explicit. The new proof reuses the earlier definitions, reflection facts, repair argument and translatable-semigroup lemma.
 
-[GrekosDensity.lean](GrekosDensity.lean) proves the pair inequality from the class sizes and discard bound, the accumulation of missing labels, the numerical line inequality and the parameter estimates for every $`m\ge2`$. In `pair_selection` take $`Q=p\,2^G N^{r-1}`$, $`R=pN`$ and $`b=(1+mG)N^r`$. The function `D` gives $`1/\rho_j`$. The array construction, interpretation of the pairs, incidence count and deduction of the deletion theorem remain written.
+- [GrekosDensityBound.lean](GrekosDensityBound.lean) proves the sharper count `(P m + m) * N m` under the condition that for every $`g\in H`$ only finitely many $`n\in T`$ have $`n-g\notin T`$ (`relative_bound`). It deduces the displayed doubly exponential bound in the group and semigroup settings (`uniform_bound` and `semigroup_bound`).
+- [GrekosDensityNat.lean](GrekosDensityNat.lean) transports the statement to $`\mathbb N`$, including finite complements and exact sumsets. The theorem `nat_bound` takes only $`h\ge3`$, $`A\subseteq\mathbb N`$ and cofiniteness of $`hA`$.
 
-The existing [Lean uniform bound](../../lean/Conjectures/GrekosUniformBound.lean) gives an existential constant. The new estimates use Mathlib's `Finset.sum_mul_sq_le_sq_mul_sq` and `Finset.exists_le_of_sum_le` with the repository's pinned Lean and Mathlib. To reproduce the [checks](verify_density.sh) from the repository root with the Lean dependencies built, run
+The [pair count](GrekosDensityPairs.lean) and [choice of an insertion](GrekosDensityCandidate.lean) use [the numerical estimates](GrekosDensity.lean) with $`Q=p\,2^G N^{r-1}`$, $`R=pN`$ and $`b=(1+mG)N^r`$. The function `D` gives $`1/\rho_j`$. In [the construction](GrekosDensityMoves.lean) all $`m+P`$ sides are present from the start. An unused coordinate has coefficient zero. Initially the entries repeat the same value across the grid. One surviving label per tuple suffices until the [grid shifts](GrekosDensityShifts.lean) start, at which point we copy that entry to every label. The [final line argument](GrekosDensityGrid.lean) counts incidences and contradicts an omission.
+
+From the repository root with the pinned Lean and Mathlib dependencies built, run
 
 ```sh
 cd lean
 lake env bash ../research/grekos-exact-order/verify_density.sh
 ```
 
-The module compiled with warnings treated as errors on Lean 4.35.0. The nine axiom checks reported only subsets of `propext`, `Classical.choice` and `Quot.sound`. The module replayed with `leanchecker`.
+The [script](verify_density.sh) compiles five existing modules and the twelve density modules from source with warnings treated as errors. It checks all four conclusions against their stated hypotheses, audits 30 public theorems for axioms and replays the modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`.
+
+OpenAI Codex developed this refinement for Clear1nsight. A separate Codex review checked the written proof and parameter estimates. The general exact-order question remains open.

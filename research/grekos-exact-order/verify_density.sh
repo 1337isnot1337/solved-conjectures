@@ -2,18 +2,72 @@
 # From lean/ run lake env bash ../research/grekos-exact-order/verify_density.sh.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
+project="$here/../../lean"
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 cd "$work"
 export LEAN_PATH="$work:$LEAN_PATH"
 export LEAN_NUM_THREADS=1
+check=(lean -j1 -M3600 -s64000 -DwarningAsError=true)
+lean --version | grep -F 'version 4.35.0,'
+mkdir Conjectures
 
-cp "$here/GrekosDensity.lean" .
-lean -j1 -DwarningAsError=true -o GrekosDensity.olean GrekosDensity.lean
-echo 'import GrekosDensity' > Audit.lean
-awk '/^theorem / { print "#print axioms GrekosDensity." $2 }' GrekosDensity.lean >> Audit.lean
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 9
-lean -j1 -DwarningAsError=true Audit.lean | tee audit.txt
+# Compile the existing imports from source so the run needs only the
+# project's pinned third-party dependencies, not a build of Conjectures.
+prior=(GrekosGroupOrders GrekosGrowthUniform GrekosUniformArray GrekosUniformSides
+       GrekosGrowthTranslatable)
+for name in "${prior[@]}"; do
+    echo "Checking Conjectures.$name"
+    cp "$project/Conjectures/$name.lean" Conjectures/
+    "${check[@]}" -o "Conjectures/$name.olean" "Conjectures/$name.lean"
+done
+
+modules=(GrekosDensity GrekosDensityDefs GrekosDensityPairs GrekosDensityScale
+         GrekosDensityReflect GrekosDensityCandidate GrekosDensityGrow GrekosDensityGrid
+         GrekosDensityShifts GrekosDensityMoves GrekosDensityBound GrekosDensityNat)
+for name in "${modules[@]}"; do
+    echo "Checking $name"
+    cp "$here/$name.lean" .
+    "${check[@]}" -o "$name.olean" "$name.lean"
+done
+
+cat > Audit.lean <<'LEAN'
+import GrekosDensityNat
+open Pointwise GrekosDensity
+open scoped symmDiff
+variable {H : Type*} [AddCommGroup H] {h : ℕ}
+
+example (hh : 3 ≤ h) (T A : Set H)
+    (shift : ∀ g, {n | n ∈ T ∧ n - g ∉ T}.Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < (P (h-1) + (h-1)) * N (h-1) :=
+  relative_bound hh T A shift base
+
+example (hh : 3 ≤ h) (T A : Set H)
+    (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2 ^ (2 ^ (6 * (h-1)^5)) :=
+  uniform_bound hh T A diff base
+
+example (hh : 3 ≤ h) (T A : Set H)
+    (closed : ∀ a ∈ T, ∀ b ∈ T, a+b ∈ T) (diff : T - T = Set.univ)
+    (shift : ∀ a ∈ T, (T \ (T + {a})).Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2 ^ (2 ^ (6 * (h-1)^5)) :=
+  semigroup_bound hh T A closed diff shift base
+
+example (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard < 2 ^ (2 ^ (6 * (h-1)^5)) :=
+  nat_bound hh A base
+LEAN
+
+for name in "${modules[@]}"; do
+    awk '/^theorem / { print "#print axioms GrekosDensity." $2 }' "$name.lean" >> Audit.lean
+done
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 30
+"${check[@]}" Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext, (Classical.choice, )?Quot.sound\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 9
-leanchecker -v GrekosDensity
+test "$(grep -Ec "$allowed" audit.txt)" -eq 30
+echo 'Checked four conclusions and 30 axiom reports.'
+leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"

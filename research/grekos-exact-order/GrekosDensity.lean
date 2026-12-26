@@ -3,7 +3,7 @@ import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith
 
 /-! Counting and parameter estimates in density.md.
-The passage from omissions to arrays is a written argument. -/
+The full deletion bounds are in GrekosDensityBound and GrekosDensityNat. -/
 
 namespace GrekosDensity
 open Finset
