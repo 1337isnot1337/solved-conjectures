@@ -62,3 +62,7 @@ The example arose from a search over six-weight circular residue orders, followe
 ## Even dimensions
 
 The [uniform construction](EVEN.md) gives both strict inequalities in every even dimension from eight onward. [Replay the finite examples](verify_even.py).
+
+## Restricted binary-block bounds
+
+The [three-extra theorem](residue-blocks/SEARLES-THREE-EXTRA.md) determines the maximum in a restricted offset range. The [four-, five-, and six-extra analysis](residue-blocks/SEARLES-MORE-EXTRAS.md) uses exact fractional chamber checks in the stated half-span range. The [circular residue argument](residue-blocks/SEARLES-CIRCLE.md) gives related lower bounds and a six-weight witness. The previously merged [two-extra proof](../searles-two-extra/PROOF.md) supplies the adjacent case.
