@@ -9,9 +9,10 @@ cd "$work"
 export LEAN_PATH="$work:$LEAN_PATH"
 export LEAN_NUM_THREADS=1
 
-modules=(WildStructure WildThreeDefs WildThreeMass WildThreeBase WildThreeStars
-         WildThreeIncidence WildThreeCore WildThreeLink WildThreeDeficit WildThreeRainbow
-         WildThreeFrames WildThreeStages WildThreeQuotas WildThreeReduction WildThreeWitness)
+modules=(WildThreeDefs WildThreeMass WildThreeBase WildThreeStars
+         WildThreeIncidence WildThreeCore WildThreeLink WildThreeBlocks WildThreeDeficit
+         WildThreeRainbow WildThreeFrames WildThreeStages WildThreeQuotas
+         WildThreeReduction WildThreeWitness)
 
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
@@ -22,6 +23,14 @@ done
 cat > Audit.lean <<'LEAN'
 import WildThreeWitness
 open Finset WildThree WildThree.Factorization
+
+-- Expand the counting predicate in this check. There is no six-set or search hypothesis.
+open scoped Classical in
+example {V C : Type*} [DecidableEq V] [Fintype V] [DecidableEq C]
+    (F : Factorization V C) {E : Finset V} (hv : Fintype.card V = 16) (he : E.card = 2) :
+    28 ≤ (((univ \ E).powersetCard 5).filter
+      (fun W => ∀ e, (F.ends W e).card = 0 ∨ (F.ends W e).card = 2)).card :=
+  F.rainbow_pair_count hv he
 
 variable {V C : Type*} [DecidableEq V] [Fintype V] [DecidableEq C] [Fintype C]
     (F : Factorization V C) {E U : Finset V} (hv : Fintype.card V = 16)
@@ -57,15 +66,14 @@ LEAN
 # Each module places all its public theorems in a single namespace.
 for module in "${modules[@]}"; do
     case "$module" in
-        WildStructure) ns=WildStructure ;;
-        WildThreeDeficit) ns=WildThree ;;
+        WildThreeBlocks|WildThreeDeficit) ns=WildThree ;;
         WildThreeStages) ns=WildThree.Search ;;
         *) ns=WildThree.Factorization ;;
     esac
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$module.lean" >> Audit.lean
 done
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
-# 55 new public theorems plus 9 from WildStructure.
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 64
-test "$(grep -Ec "does not depend on any axioms$|depends on axioms: \\[propext(, Classical.choice, Quot.sound|, Quot.sound)?\\]$" audit.txt)" -eq 64
+# Check the axiom lists for all 57 public theorems.
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 57
+test "$(grep -Ec "does not depend on any axioms$|depends on axioms: \\[propext(, Classical.choice, Quot.sound|, Quot.sound)?\\]$" audit.txt)" -eq 57
 leanchecker -v "${modules[@]}"

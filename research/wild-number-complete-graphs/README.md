@@ -36,7 +36,7 @@ In [every one-factorization of order sixteen](three.md), **at least three vertic
 
 In a [six-set using exactly fourteen colours](rootcount.md), **at least three of its vertices** can be deleted with ten wild edges sufficient on the remaining fifteen vertices. This uses the regrouping results above and Krystian Boruszewski’s criteria. One example without a rainbow six-set has at least ten such deletions across the whole graph. The proof combines a written reduction and four finite C++ searches.
 
-The [three-deletion verification](three.md#lean-scope) checks the existence of a rainbow five-set outside any prescribed pair and the reduction to an abstract search. The concrete C++ exclusions are separate.
+The [three-deletion verification](three.md#lean-scope) checks the bound of at least 28 rainbow five-sets outside any prescribed pair and the reduction to an abstract search. The concrete C++ exclusions are separate.
 
 The [earlier Lean replay](verify_extensions.sh) checks 143 supporting declarations across 16 modules. From `lean/` run `lake env bash ../research/wild-number-complete-graphs/verify_extensions.sh`. Each linked proof distinguishes the Lean lemmas from the written reductions and the C++ or Python searches. In particular, the score-43 search uses C++ for the pair and triangle tests. Lean checks the initial counts of individual stars.
 

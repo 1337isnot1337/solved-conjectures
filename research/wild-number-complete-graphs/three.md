@@ -100,7 +100,9 @@ Stars count retained tuples summed over the representatives, counting the ordina
 
 ## Lean scope
 
-For any one-factorization on sixteen vertices and prescribed pair, [WildThreeRainbow.lean](WildThreeRainbow.lean) proves that a rainbow five-set avoiding the pair exists. Its proof uses [a weaker graph estimate](WildThreeDeficit.lean) sufficient for existence. The count of 28 above is a written result.
+[WildThreeRainbow.lean](WildThreeRainbow.lean) proves `rainbow_pair_count` for every one-factorization of order sixteen. At least 28 rainbow five-sets avoid each prescribed pair, with no hypothesis about six-sets or search outcomes. The [graph estimate](WildThreeDeficit.lean) counts ordered pairs of nonadjacent neighbours. For total deficit at most six, it uses degree-three vertices when there is no four-clique component and charges pairs to degree-two vertices when there is no triangle component. If [both components occur](WildThreeBlocks.lean), the proof restricts to the five remaining vertices.
+
+For complementary pairs of a rainbow four-set, each failed extension is seen by at least one pair, so $`L_{ab}(cd)+L_{cd}(ab)\le 2+r(B)`$. Each rainbow five-set contributes $`5\cdot4\cdot3\cdot2=120`$ ordered quadruples, giving the bound $`2(182\cdot18-38\cdot42)/120=28`$.
 
 The [reduction](WildThreeWitness.lean) works with the original labels and a parameter $`J`$ representing the local seven-vertex test. Assuming the six-set colour bound and passage of every labelled seven-set through $`J`$, `branch` supplies one of the three kinds of seven-set and proves success of any ordered search covering its admissible stars and pairs. This includes the [forced case](WildThreeCore.lean), the [weight targets](WildThreeQuotas.lean) and [completeness of the abstract selection procedure](WildThreeStages.lean). The corollary `local_obstruction` assumes that a covering search excludes every such presentation. It concludes that some six-set uses at least fourteen colours or a labelled seven-set fails $`J`$.
 
@@ -110,7 +112,7 @@ The instantiation of $`J`$ by the local completion criteria, reduction to repres
 lake env bash ../research/wild-number-complete-graphs/verify_three.sh
 ```
 
-The [script](verify_three.sh) compiled fourteen new modules and [WildStructure.lean](WildStructure.lean) on Lean 4.35.0 with warnings treated as errors. Six statement checks, 64 public theorem axiom checks and kernel replay of all fifteen modules passed. The axiom lists contain only subsets of `propext`, `Classical.choice` and `Quot.sound`.
+The [script](verify_three.sh) compiled all fifteen `WildThree` modules on Lean 4.35.0 with warnings treated as errors. Seven statement checks, 57 public theorem axiom checks and kernel replay of all fifteen modules passed. The axiom lists contain only subsets of `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Reproduction and scope
 
