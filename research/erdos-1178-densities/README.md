@@ -313,3 +313,18 @@ If you use these estimates, please credit OpenAI Codex and Cinna Davis and cite 
 - <https://x.com/1337isnot1337>
 
 </details>
+
+## Higher uniformity at the same threshold
+
+For a simple $`r`$-uniform system require that every $`k`$ distinct edges span at least $`(r-2)k+4`$ points. Write $`b(r,k)`$ for the limit superior of the maximum edge count divided by $`n^2`$ at fixed $`r\ge3`$, $`k\ge4`$.
+
+* [The weighted shadow](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1178-densities/WEIGHTED.md) gives $`b(r,k)=O(k/r^4)`$, including $`b(4,4)<889/74240`$. It counts all completions of a pair and controls the second moment of the degrees.
+* [Two edges in a link](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1178-densities/LINKS.md) sharpens the four-uniform estimate to $`b(4,k)<19(k-3)/1600`$ by testing both triples that remain when the common point is deleted. In particular $`b(4,4)<19/1600`$ and $`b(4,5)<19/800`$.
+* [Projected component sizes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1178-densities/COMPONENTS.md) gives the following finite estimate even when the parameters vary.
+
+```math
+ m\le \frac{n^2}{r^2(r-2)}
+ \left(1-\frac{1}{1+(r-2)(2r+13)}\right)+\frac{3kn}{r}.
+```
+
+Take the smallest leading coefficient at fixed parameters. For $`r=4`$, the joint estimate improves the bound for $`k=4,5`$ and the component estimate is stronger for $`k\ge6`$. The explicit error term applies only to the component argument. All three proofs have independent written AI checks. None establishes zero density or has Lean verification or external peer review.
