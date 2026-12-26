@@ -174,9 +174,9 @@ m=10,\qquad K=(-13,-12,2,3,5,7,8,9,10,11,12).
 Both colors have size 21. Every cell is covered by a maximizing pair, so the sum of the two fractions in the [endpoint test](plateau-exchanges.md#a-necessary-condition-on-sums-of-maximizing-shifts) is $`20/21`$. For the columns of distances $`1,2,3`$ the slopes at 5 and 9 and the column sizes are
 ```math
 \begin{pmatrix}
--3&1&2\\
-2&2&-1\\
-34&38&38
+-3&1&2
+\\ 2&2&-1
+\\ 34&38&38
 \end{pmatrix}.
 ```
 Three times the first row plus five times the second gives $`(1,13,1)`$. Including the zero column and interpolating shows that every ordinary exchange through three satisfies
