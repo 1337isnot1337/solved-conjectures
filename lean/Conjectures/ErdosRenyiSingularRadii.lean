@@ -3160,4 +3160,3 @@ theorem all_residues (Q m M : ℕ) (hQ : 0 < Q) (hm : 2 * Q ^ 2 ≤ m) (t : ℕ)
   rw [ea, eb]; ring
 
 end ErdosRenyiSingularRadii
-

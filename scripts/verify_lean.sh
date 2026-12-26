@@ -10218,6 +10218,7 @@ modules=(
   Conjectures.GaussLegendre.Main
   Conjectures.GaussLegendre.Minkowski
   Conjectures.GaussLegendre.Unimodular
+  Conjectures.ErdosWeissDotProducts
   Conjectures.ErdosRenyiSingularRadii
 )
 # Build proof modules one at a time so independent certificate reductions do

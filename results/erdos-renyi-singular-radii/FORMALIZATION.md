@@ -57,4 +57,3 @@ The goal `Prove2MeErdosRenyiSingularRadii.one_singular_radius` in `integrations/
 | `block_sizes`, `Y_linear` | the size estimates for the blocks |
 | `no_hadamard` | the support of a series with one singular radius has no Hadamard gaps |
 | `all_residues` | the exponents of one block form cover every residue class |
-

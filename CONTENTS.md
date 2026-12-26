@@ -471,7 +471,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | One pair realizes every rearranged dot product from its minimum $`D`$ through infinity without the proposed subsequences. Only one permutation realizes $`D+1`$, and it has cycles of every finite length. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/REVIEW.md) |
+| [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | One pair realizes every rearranged dot product from its minimum $`D`$ through infinity without the proposed subsequences. Only one permutation realizes $`D+1`$, and it has cycles of every finite length. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/REVIEW.md) · [Lean scope](results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md) |
 
 ## An extremal integral on a polynomial lemniscate
 
