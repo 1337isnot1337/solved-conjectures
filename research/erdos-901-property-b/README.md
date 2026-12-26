@@ -15,11 +15,11 @@ suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
 2^n\sqrt{n/\log n}\ \ll\ m(n)\ \ll\ n^2 2^n.
 ```
 
-## A proposed square-root bound
+## A square-root lower bound
 
-The [unreviewed draft](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/ROUNDS.md) proposes $`m(n)>10^{-18}2^n\sqrt n`$ for all sufficiently large $n$. It restarts the query procedure on smaller families of edges. The main points to review are the choice of stopping times, the probability estimate across all branches and the conditional law of the ranks at a restart.
+The [reviewed proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/ROUNDS.md) gives $`m(n)>10^{-18}2^n\sqrt n`$ for all sufficiently large $n$. It restarts the query procedure on smaller families of edges. The [independent internal review](ROUNDS-AUDIT.md) checks the stopping times, the probability estimate across branches and the conditional law of the ranks at each restart. The [restart checker](check_restarts.py) tests that conditional law on the Fano plane.
 
-The [finite checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_rounds.py) tests the dyadic covering argument and a change of measure in small examples. The [published partial result](https://github.com/1337isnot1337/solved-conjectures/blob/bc442581c0553d9904910a2cf6bb2c48d3c9c080/results/erdos-901-property-b/CAPPED.md) retains the iterated logarithm.
+The [finite checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_rounds.py) tests the dyadic covering argument and a change of measure in small examples. The [earlier published partial result](https://github.com/1337isnot1337/solved-conjectures/blob/bc442581c0553d9904910a2cf6bb2c48d3c9c080/results/erdos-901-property-b/CAPPED.md) retains the iterated logarithm.
 
 ## A lower bound with an iterated logarithm
 
