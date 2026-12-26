@@ -17,7 +17,8 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarOneSmall StarSingle StarComplete StarLeftover StarRoundedEquality StarRoundedHost
          StarRigidity StarFortyEight StarHostRank StarHostRankSharp StarHostRankWidth
          StarRoundedCliques StarRankPuncture StarFortyEightRank
-         StarTwentyThree StarSixtyFour StarRoundedExamples StarVertexBlocks StarVertexCliques)
+         StarTwentyThree StarSixtyFour StarRoundedExamples StarVertexBlocks StarVertexCliques
+         StarExceptionalPairs StarGoodBlocks StarShadowTransfer)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -37,6 +38,8 @@ import StarVertexCliques
 import StarFortyEightRank
 import StarHostRankSharp
 import StarHostRankWidth
+import StarGoodBlocks
+import StarShadowTransfer
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -472,6 +475,70 @@ example (z : A) (low : i+1 < j+1) (high : j+1 ≤ r)
 
 end
 
+-- Control the exceptional set and recover the blocks through a good point.
+section
+variable {A : Type*} [DecidableEq A] {V : Finset A} {E : Finset (Finset A)} {r t B : ℕ}
+    (cap : ShortLinks E 2 t) (u : Uniform E r) (sub : ∀ F ∈ E, F ⊆ V)
+include cap u sub
+
+example (gap : 4 ≤ r) (fit : r ≤ 2+t)
+    (loss : V.card * rounded (V.card-1) (t+1) (r-1) - E.card * r ≤ B) :
+    let L := ((V.card-1) % (t+1)) * t.choose (r-2) + (r-1) * B
+    let X := badPoints V E r t
+    X.card ≤ B ∧ (∀ x ∈ V, (deficientNeighbors V E t x).card ≤ L) ∧
+      (X ∪ X.biUnion (deficientNeighbors V E t)).card ≤ B * (1+L) :=
+  ⟨cap.bad_points_le u gap V sub loss,
+    fun _ hx => cap.deficient_neighbors_le u gap fit V sub loss hx,
+    cap.exceptional_points_le u gap fit V sub loss⟩
+
+example (gap : 4 ≤ r) (fit : r ≤ t+2) {v : A} (hv : v ∈ V) (good : v ∉ badPoints V E r t) :
+    ∃ C, RoundedBlocks (V \ {v}) C 0 t (r-1) ∧
+      linkFamily E {v} = C.biUnion (powersetCard (r-1)) ∧
+      ∀ X ∈ C, (∀ y ∈ X, linkBlock E {v,y} = insert v X) ∧
+        (X.card = t+1 → FullPairBlock E t (insert v X)) :=
+  cap.good_partition u gap fit V sub hv good
+
+example (gap : 4 ≤ r) (fit : r ≤ t+2) {v : A} (hv : v ∈ V) (good : v ∉ badPoints V E r t) :
+    let b := (V.card-1) % (t+1)
+    let W := deficientNeighbors V E t v
+    (∃ C : Finset (Finset A), C.card = (V.card-1)/(t+1) ∧
+      ∀ Y, Y ∈ C ↔ Y ⊆ V ∧ v ∈ Y ∧ FullPairBlock E t Y) ∧
+    W.card = b ∧ ∀ y ∈ W, linkBlock E {v,y} = if b < r-1 then {v,y} else insert v W :=
+  ⟨cap.good_full_blocks u gap fit V sub hv good, cap.good_deficient u gap fit V sub hv good⟩
+
+example {X : Finset A} (inside : X ⊆ V) (size : X.card = t+2)
+    (recover : ∀ P ⊆ X, P.card = 2 → linkBlock E P = X)
+    (maximal : ∀ G, E ⊆ G → Uniform G r → (∀ F ∈ G, F ⊆ V) → ShortLinks G 2 t → G ⊆ E) :
+    powersetCard r X ⊆ E :=
+  FullPairBlock.fill ⟨size, recover⟩ cap u sub inside maximal
+end
+
+-- The transfer to clique counts holds at every threshold on finite sets.
+section
+variable {i j t D r n : ℕ} (low : i < j+1) (high : j+1 ≤ r) (fit : r ≤ i+t)
+    (range : (j = i ∧ D = t) ∨ HostRankRoom (r-i) (j+1-i) t D)
+include low high fit range
+
+example (A : Type*) [DecidableEq A] [Fintype A] (budget : t.choose (j+1-i) ≤ D) (m : ℕ) :
+    (∃ H : Finset (Finset A), Uniform H (j+1) ∧
+      (∀ P : Finset A, P.card = i → linkDegree H P ≤ D) ∧ m ≤ (cliques H j r).card) ↔
+      ∃ E : Finset (Finset A), Uniform E r ∧ ShortLinks E i t ∧ m ≤ E.card :=
+  clique_threshold_iff low high fit budget range m
+
+example (budget : t.choose (j+1-i) ≤ D) :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H (j+1) ∧
+      (∀ P : Finset (Fin n), P.card = i → linkDegree H P ≤ D) ∧
+      (cliques H j r).card = m} (linkMaximum r n i t) :=
+  clique_linkMaximum_isGreatest low high fit budget range n
+
+example {H : Finset (Finset (Fin n))}
+    (degree : ∀ P : Finset (Fin n), P.card = i → linkDegree H P ≤ D) :
+    (cliques H j r).card = linkMaximum r n i t ↔
+      ∃ E : Finset (Finset (Fin n)), Uniform E r ∧ ShortLinks E i t ∧
+        E.card = linkMaximum r n i t ∧ E.biUnion (powersetCard (j+1)) ⊆ H :=
+  clique_linkMaximum_iff degree low high fit range
+end
+
 -- Concrete optima for small and large remainders.
 example :
     IsGreatest {m : ℕ | ∃ E : Finset (Finset (ZMod 23)), Uniform E 4 ∧ ShortLinks E 2 3 ∧
@@ -613,6 +680,17 @@ run_cmd do
       ``Stars.twenty_three_cliques, ``Stars.sixty_four_links, ``Stars.sixty_four_cliques,
       ``Stars.exists_vertex_blocks, ``Stars.vertex_cliques_isGreatest,
       ``Stars.triple_eight_isGreatest,
+      ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
+      ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
+      ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,
+      ``Stars.RoundedBlocks.singleton_block, ``Stars.ShortLinks.good_partition,
+      ``Stars.ShortLinks.full_pair_of_good, ``Stars.FullPairBlock.inter_le_one,
+      ``Stars.FullPairBlock.edge_subset, ``Stars.FullPairBlock.complete, ``Stars.FullPairBlock.fill,
+      ``Stars.ShortLinks.good_full_blocks, ``Stars.ShortLinks.good_deficient,
+      ``Stars.ShortLinks.shadow, ``Stars.ShortLinks.shadow_degree, ``Stars.subset_cliques_iff_shadow,
+      ``Stars.cliques_short_of_range, ``Stars.shortLinks_iff_clique_subfamily,
+      ``Stars.clique_threshold_iff, ``Stars.clique_linkMaximum_isGreatest,
+      ``Stars.cliques_eq_of_optimal_shadow, ``Stars.clique_linkMaximum_iff,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do
