@@ -9,11 +9,12 @@ cd "$work"
 export LEAN_PATH="$work:${LEAN_PATH:-}"
 export LEAN_NUM_THREADS=1
 
-modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable)
+modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
 import GPTraceable
+import GPBipartite
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -56,6 +57,22 @@ example (path : HasPath U univ) (size : 2 ≤ Fintype.card V) :
       ∃ D, Orients U D ∧ (score D = t ∨ score D = t + 1) :=
   Track.traceable_no_consecutive U sym loopless path size
 
+omit adj in
+example (path : HasPath U univ) (size : 3 ≤ Fintype.card V) :
+    ∃ D, Orients U D ∧ score D = 3 :=
+  Bip.three U sym loopless path size
+
+omit adj loopless in
+example (part : V → Bool) (bip : ∀ u v, U u v → part u ≠ part v)
+    (path : HasPath U univ) (size : 2 ≤ Fintype.card V) (k : ℕ) :
+    (∃ D, Orients U D ∧ score D = k) ↔ 2 ≤ k ∧ k ≤ Fintype.card V :=
+  Bip.traceable_bipartite_spectrum U sym part bip path size k
+
+omit adj loopless in
+example (part : V → Bool) (bip : ∀ u v, U u v → part u ≠ part v)
+    (path : HasPath U univ) : Interval U :=
+  Bip.traceable_bipartite_interval U sym part bip path
+
 omit loopless in
 example (pos : 1 ≤ (univ \ X).card) (big : (univ \ X).card + 1 < X.card) :
     (∃ D, Orients U D ∧ score D = 2) ↔
@@ -82,9 +99,9 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 87
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 104
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 87
-echo 'Checked eight conclusions and 87 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 104
+echo 'Checked eleven conclusions and 104 axiom reports.'
 leanchecker -v "${modules[@]}"

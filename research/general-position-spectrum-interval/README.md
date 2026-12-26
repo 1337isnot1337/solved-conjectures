@@ -6,6 +6,8 @@ The [unicyclic case](UNICYCLIC.md) extends the unrestricted interval result to e
 
 The [interval theorem](INTERVAL.md) covers all complete multipartite graphs and joins of an independent set of size $`r\ge2`$ with any graph of order $`s\ge1`$ if the join is traceable or $`r>s+1`$. The [full-spectrum classification](MULTIPARTITE.md) decides exactly which complete multipartite graphs attain every value from two through their order. Both results have [Lean proofs](INTERVAL.md#lean-verification).
 
+Every [traceable bipartite graph](BIPARTITE-TRACEABLE.md) of order $`n\ge2`$ has spectrum $`[2,n]`$. Its [Lean proof](GPBipartite.lean) uses moves at selected vertices, keeping an initial part of the Hamilton path geodesic.
+
 The [bound on gaps along any path](TRACEABLE.md) also has a Lean proof. In particular, no two consecutive scores inside the range can both be missing in a traceable graph. Two written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md) and [exact spectra for a universal vertex over traceable components](UNIVERSAL.md).
 
 ## Source forcing
