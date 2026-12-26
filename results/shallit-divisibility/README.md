@@ -14,4 +14,4 @@ This leaves the unrestricted yes-or-no question open. A machine can have easy wi
 
 The proof builds on the project’s [November residue lemma](https://github.com/1337isnot1337/solved-conjectures/commit/cedf57558e706c0b622759ec1def8a2b49368f45), using results of Corvaja and Zannier and of Petridis. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/229)
 
-**Lean status:** None. Written proof with author checks under the [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent review or external refereeing is claimed.
+**Lean status:** partial. The residue-length lemma for moduli coprime to the base has a [Lean proof](FORMALIZATION.md) using only the standard axioms. Written proof with author checks under the [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent review or external refereeing is claimed.

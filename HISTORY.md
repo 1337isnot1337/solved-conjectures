@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
+
+A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
 ## 26 December 2026 — External results and scope corrections
 
 [Zhuang, Li, Cai and Yang](https://arxiv.org/html/2612.28414v1#S1.SS2.p5.1) give all the limit points, including the middle third. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range. [Hodor, Illingworth, Micek and Steiner](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) give the general qualitative theorem. The Gyárfás–Sumner result predates the [14 December comb supplement](https://github.com/1337isnot1337/solved-conjectures/tree/28d7851d71ff25b51720b281d3975f4f1babcff1/results/gyarfas-sumner-set-defined/combs) by OpenAI Codex and Cinna Davis. We withdraw its three qualitative consequences as discovery claims and retire the associated checker. The earlier comb-or-ladder argument, the polynomial bounds and the tuple formalization remain. [Miles Bimrose](https://github.com/MBimrose/formal-results/blob/0577eab82fab7e6120d87198b859469364e73a97/results/green-12-density-one-seventh/Solution.lean#L5336-L5346) also extends the ten-vertex sum case of Green’s Problem 12 to density one seventh. The ranked entries retain their existing order and verification levels.
