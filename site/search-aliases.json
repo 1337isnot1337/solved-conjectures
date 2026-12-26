@@ -1,4 +1,10 @@
 {
+  "erdos-purdy-isosceles-triangles": ["Erdős", "Erdos", "Purdy", "isosceles triangles", "noncollinear triples", "ordinary triangles", "1957", "1971", "circle and axis"],
+  "erdos-balog-distinct-circumradii": ["Erdős", "Erdos", "Balog", "Elekes", "circumradius", "circumradii", "regular polygon", "1975"],
+  "erdos-turan-conjugacy-class-orders": ["Erdős", "Erdos", "Turán", "Turan", "conjugacy classes", "integer partitions", "symmetric group", "first missing prime power", "1970", "1971"],
+  "erdos-linial-moran-dihedral-displacement": ["Erdős", "Erdos", "Linial", "Moran", "dihedral permutations", "cyclic displacement", "reversal", "Wei and Zhang", "1987"],
+  "erdos-harary-klawe-residual-graphs": ["Erdős", "Erdos", "Harary", "Klawe", "complete residual", "Cartesian product", "closed neighbourhood", "Conjecture 2", "1980"],
+  "alladi-erdos-hoggatt-additive-partitions": ["Erdős", "Erdos", "Alladi", "Hoggatt", "Evans", "unique additive partitions", "saturated sets", "1978"],
   "erdos-revesz-waiting-times": ["Erdős", "Erdos", "Révész", "Revesz", "random walk", "new site", "discovery gap", "starving walk", "1987", "Question 20"],
   "erdos-random-series-convergence": ["Erdős", "Erdos", "Dvoretzky", "Dvoretzky–Erdős", "random Fourier series", "random signs", "Hausdorff dimension", "logarithmic sharpness", "1959", "1964"],
   "erdos-stretched-exponential-frequencies": ["Erdős", "Erdos", "lacunary series", "trigonometric sums", "stretched exponential", "central limit theorem", "Murai", "1962", "1964"],

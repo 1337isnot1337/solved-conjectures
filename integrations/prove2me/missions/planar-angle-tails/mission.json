@@ -2,7 +2,7 @@
   "name": "The two tails of the minimum planar angle distribution",
   "mission_type": "ResearchPaper",
   "fields": [
-    "geometry"
+    "discrete-geometry"
   ],
   "description": "description.md",
   "goal": "Prove2MePlanarAngleTails.two_orders",

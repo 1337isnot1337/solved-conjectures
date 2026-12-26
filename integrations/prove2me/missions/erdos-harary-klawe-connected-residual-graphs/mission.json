@@ -1,0 +1,43 @@
+{
+  "name": "The smallest connected residually complete graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosHararyKlawe.connected_residual_minimum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosHararyKlawe",
+      "title": "Iterated deletion of closed neighbourhoods",
+      "file": "Definitions/Def_Prove2MeErdosHararyKlawe.lean",
+      "natural_language_statement": "At each move choose a vertex of the current graph and delete it with all its current neighbours. With moves remaining, the current graph must be nonempty. Require every sequence of m choices to leave a complete graph on n vertices. Connectivity is imposed on the initial finite simple graph.\n\nP. Erdős, F. Harary and M. Klawe, Conjecture 2 (1980), <https://users.renyi.hu/~p_erdos/1980-37.pdf#page=7>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/REVIEW.md>\n\nFor the earlier statements see <https://www.jcomputers.us/vol7/jcp0706-27.pdf#page=5> and <https://cqnuj.cqnu.edu.cn/cqsfdxxbzrb/article/pdf/180514#page=2>. For the clique partition implication see <https://arxiv.org/pdf/2411.07090#page=2>.",
+      "source": "OpenAI Codex and Cinna Davis, The smallest connected residually complete graphs, https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/PROOF.md (problem source, P. Erdős, F. Harary and M. Klawe, Conjecture 2 (1980), https://users.renyi.hu/~p_erdos/1980-37.pdf#page=7)",
+      "tags": [
+        "graph-theory",
+        "extremal-graph-theory",
+        "graph-products"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "881438345dbb7e5eea9ac957f0041f9f952358d261c97d873ec3331bf395e771"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHararyKlawe.connected_residual_minimum",
+      "title": "The smallest connected residually complete graphs",
+      "file": "missions/erdos-harary-klawe-connected-residual-graphs/goal.lean",
+      "natural_language_statement": "For positive integers m,n with n > 2m(m+1), the Cartesian product of complete graphs of orders m+1 and n+m is connected and meets the deletion requirement. Every such connected graph has at least (m+1)(n+m) vertices. Every graph attaining that minimum is isomorphic to the product.\n\nP. Erdős, F. Harary and M. Klawe, Conjecture 2 (1980), <https://users.renyi.hu/~p_erdos/1980-37.pdf#page=7>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/REVIEW.md>\n\nFor the earlier statements see <https://www.jcomputers.us/vol7/jcp0706-27.pdf#page=5> and <https://cqnuj.cqnu.edu.cn/cqsfdxxbzrb/article/pdf/180514#page=2>. For the clique partition implication see <https://arxiv.org/pdf/2411.07090#page=2>.",
+      "source": "OpenAI Codex and Cinna Davis, The smallest connected residually complete graphs, https://github.com/1337isnot1337/solved-conjectures/blob/33aa517516a1a23c8e8ace52e7b13b76a5a3b18e/research/erdos-harary-klawe-residual-graphs/PROOF.md (problem source, P. Erdős, F. Harary and M. Klawe, Conjecture 2 (1980), https://users.renyi.hu/~p_erdos/1980-37.pdf#page=7)",
+      "tags": [
+        "graph-theory",
+        "extremal-graph-theory",
+        "graph-products"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "4cc2d3989a6d544c634e5c55490a373d8ae6f40112602757f5073085c855b405"
+    }
+  ]
+}

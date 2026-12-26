@@ -534,6 +534,42 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | For $`m\to\infty`$ with $`\log m=o(\log n)`$, the chance of a new site in the next $`m`$ steps is asymptotic to $`1-\exp(-(\log m)^2/\log n)`$. The count has sharp relative tails, moment estimates and a mixed normal limit in the longer windows. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/REVIEW.md) |
 
+## Isosceles triangles in fixed dimension at least three
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | In three dimensions every maximizing set of sufficiently large size lies on a circle and its perpendicular axis. The two papers give exact eventual maxima for noncollinear isosceles triangles in every fixed dimension $`d\ge3`$. | Not formalized | [Spatial proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/PROOF.md) · [Higher dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/REVIEW.md) |
+
+## The minimum outside a line or circle
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős and Balog on distinct circumradii](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md) | For all sufficiently large $`n`$, the fewest distinct circumradii among planar $`n`$-point sets on neither a line nor a circle is $`\min_{N\ge n-1}(\lceil N/2\rceil-\mathbf1_{3\mid N})`$. Every minimizer consists of a polygon centre and selected vertices of a regular polygon. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/REVIEW.md) |
+
+## A prime-power cutoff for uniform conjugacy classes
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | For a uniformly chosen conjugacy class the probability that the element order contains every prime power through the Erdős–Turán cutoff tends to $`\exp(-8\sqrt\pi\,e^{-x/2})`$ for every fixed real $`x`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/REVIEW.md) |
+
+## The last length with equal cyclic and dihedral radii
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | The last length with equal cyclic and dihedral radii in the interval $`k(k-1)\le n\lt k(k+1)`$ is $`k(k-1)+2\sqrt2\,k^{1/4}+O(1)`$. The equality lengths form an initial interval. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/REVIEW.md) |
+
+## An exact minimum and a unique product for residual graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | For $`n>2m(m+1)`$ the smallest connected graphs that always leave $`K_n`$ after $`m`$ closed-neighbourhood deletions have $`(m+1)(n+m)`$ vertices. Only $`K_{m+1}\square K_{n+m}`$ attains the minimum up to isomorphism. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/REVIEW.md) |
+
+## Uniqueness for saturated sets of sums
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | A saturated set of sums determines its partition up to exchanging the two classes exactly when every positive length $`a`$ in its arithmetic closure has a successor at most $`2a`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/REVIEW.md) |
+
 ## Hard-core occupancy and the degree sequence
 
 | Result | Scope | Lean status | Evidence |

@@ -338,6 +338,12 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Erdős–Purdy on isosceles triangles in space": "erdos-purdy-isosceles-triangles",
+    "Erdős and Balog on distinct circumradii": "erdos-balog-distinct-circumradii",
+    "Erdős–Turán on orders of conjugacy classes": "erdos-turan-conjugacy-class-orders",
+    "Erdős–Linial–Moran on dihedral displacement": "erdos-linial-moran-dihedral-displacement",
+    "Erdős–Harary–Klawe on connected residual graphs": "erdos-harary-klawe-residual-graphs",
+    "Alladi–Erdős–Hoggatt on unique partitions": "alladi-erdos-hoggatt-additive-partitions",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",

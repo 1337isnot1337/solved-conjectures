@@ -1,0 +1,45 @@
+{
+  "name": "The first missing prime power in a random conjugacy class",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability",
+    "number-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosTuranConjugacyClassOrders.prime_power_limit",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosTuranConjugacyClassOrders",
+      "title": "Uniform conjugacy classes and an inclusive prime-power cutoff",
+      "file": "Definitions/Def_Prove2MeErdosTuranConjugacyClassOrders.lean",
+      "natural_language_statement": "Give each integer partition of n equal mass and let M be the least common multiple of its parts. This is the element order in a uniformly chosen conjugacy class of the symmetric group. Put L = log n and B = (2π/√6)(√n/L)(1 + (5 log L − x)/L), using natural logarithms.\n\nP. Erdős and P. Turán, On some problems of a statistical group theory, VI, p. 176, <https://users.renyi.hu/~p_erdos/1971-12.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The first missing prime power in a random conjugacy class, https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/PROOF.md (problem source, P. Erdős and P. Turán, On some problems of a statistical group theory, VI, p. 176, https://users.renyi.hu/~p_erdos/1971-12.pdf#page=2)",
+      "tags": [
+        "random-partitions",
+        "symmetric-group",
+        "poisson-limits"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8878f08e88ae396a15a7ed209031dca366f92cd26b620b4a408283b6c71c8695"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosTuranConjugacyClassOrders.prime_power_limit",
+      "title": "The first missing prime power in a random conjugacy class",
+      "file": "missions/erdos-turan-conjugacy-class-orders/goal.lean",
+      "natural_language_statement": "For each fixed real x the proportion of partitions for which every prime power p^r ≤ B with integer r ≥ 1 divides M tends to exp(−8√π exp(−x/2)) as n tends to infinity.\n\nP. Erdős and P. Turán, On some problems of a statistical group theory, VI, p. 176, <https://users.renyi.hu/~p_erdos/1971-12.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The first missing prime power in a random conjugacy class, https://github.com/1337isnot1337/solved-conjectures/blob/81b95c1c1c50aaac18569ded640f9f4f137e5a6b/research/erdos-turan-conjugacy-class-orders/PROOF.md (problem source, P. Erdős and P. Turán, On some problems of a statistical group theory, VI, p. 176, https://users.renyi.hu/~p_erdos/1971-12.pdf#page=2)",
+      "tags": [
+        "random-partitions",
+        "symmetric-group",
+        "poisson-limits"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "4044d28cde8b816854169932b44ad646e1ca30d96fc8d1f5a34e08785825cffc"
+    }
+  ]
+}
