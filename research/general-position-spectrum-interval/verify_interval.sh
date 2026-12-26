@@ -9,12 +9,14 @@ cd "$work"
 export LEAN_PATH="$work:${LEAN_PATH:-}"
 export LEAN_NUM_THREADS=1
 
-modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite)
+modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoins GPValueTwo GPTraceable GPBipartite GPWeightedOrder GPTop GPBridges)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
 import GPTraceable
 import GPBipartite
+import GPTop
+import GPBridges
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -88,6 +90,23 @@ example {ι : Type*} [DecidableEq ι] (p : V → ι) (i : ι)
       X.card ≤ (univ \ X).card + 1 ∨
         (X.card = 4 ∧ (univ \ X).card = 2 ∧ ∀ a ∉ X, ∀ b ∉ X, p a = p b) :=
   Two.multipartite_full p i X part largest pos
+omit adj in
+example [Nonempty V] :
+    (∃ D, Orients U D ∧ score D = cap U univ - 1) ↔
+      ∃ x y z : V, y ≠ z ∧ U x y ∧ U x z :=
+  Rank.penultimate_iff U sym loopless
+
+omit adj in
+example (path : HasPath U univ)
+    (cut : ∃ A : Set V, ∃ a ∈ A, ∃ b ∉ A, U a b ∧
+      ∀ x ∈ A, ∀ y ∉ A, U x y → x = a ∧ y = b) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  Rank.traceable_bridge_spectrum U sym loopless path cut t
+
+omit adj in
+example (path : HasPath U univ) (leaf : ∃ q p, ∀ v, U q v ↔ v = p) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  Rank.traceable_leaf_spectrum U sym loopless path leaf t
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -99,9 +118,9 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 104
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 127
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 104
-echo 'Checked eleven conclusions and 104 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 127
+echo 'Checked fourteen conclusions and 127 axiom reports.'
 leanchecker -v "${modules[@]}"

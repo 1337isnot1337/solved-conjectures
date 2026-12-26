@@ -104,6 +104,7 @@ The formal statement in [GPJoins.lean](GPJoins.lean) uses a finite vertex type a
 - [GPShortJoins.lean](GPShortJoins.lean) and [GPLongJoins.lean](GPLongJoins.lean) bound the size of an independent part when two is attained. [GPValueTwo.lean](GPValueTwo.lean) proves the exceptional case and its converse (`Two.large_join_two`), then the full-spectrum classification (`Two.multipartite_full`).
 - [GPTraceable.lean](GPTraceable.lean) proves the [gap bound for an arbitrary path](TRACEABLE.md) and both endpoints for a spanning path. It combines a change at a selected vertex with reversal of one arc.
 - [GPBipartite.lean](GPBipartite.lean) gives [all scores from two through the order](BIPARTITE-TRACEABLE.md) in bipartite graphs with a spanning path, and score three in any traceable graph with at least three vertices.
+- [GPWeightedOrder.lean](GPWeightedOrder.lean) proves the weighted order argument. [GPTop.lean](GPTop.lean) characterizes exactly when the score one below the maximum occurs. [GPBridges.lean](GPBridges.lean) gives the full interval in [traceable graphs with a bridge](BRIDGE.md), including the leaf case.
 
 Run the [verification script](verify_interval.sh) from the repository root with the pinned Lean dependencies built.
 
@@ -112,7 +113,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-The ten modules compiled with warnings treated as errors on Lean 4.35.0. The script checked eleven conclusions, audited 104 declarations for axioms and replayed all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+The thirteen modules compiled with warnings treated as errors on Lean 4.35.0. The script checked fourteen conclusions, audited 127 declarations for axioms and replayed all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 

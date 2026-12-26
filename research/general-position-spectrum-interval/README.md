@@ -10,6 +10,8 @@ Every [traceable bipartite graph](BIPARTITE-TRACEABLE.md) of order $`n\ge2`$ has
 
 More generally the [comparability argument](COMPARABILITY.md) gives the full spectrum for every traceable comparability graph. A [terminal five-cycle argument](FIVE-CYCLE.md) shows that every traceable graph attains each score from two through the smaller of five and its maximum. These extensions are written proofs with finite checks.
 
+Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) bounds the number of missing scores in a traceable graph in terms of its maximum degree alone.
+
 The [bound on gaps along any path](TRACEABLE.md) also has a Lean proof. In particular, no two consecutive scores inside the range can both be missing in a traceable graph. Two written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md) and [exact spectra for a universal vertex over traceable components](UNIVERSAL.md).
 
 ## Source forcing
