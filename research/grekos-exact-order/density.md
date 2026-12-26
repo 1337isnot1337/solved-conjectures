@@ -14,6 +14,8 @@ h+\log_2\!\left(4+2\log_2(h-1)+2^{-h}\right)
 =h+O(\log\log h).
 ```
 
+The [refinement using short representations](short-representations.md) lowers the additive term to $`O(\log\log\log h)`$ by inserting several terms at once. Both arguments use the same finite box and the same comparison of densities.
+
 Sums use exactly the stated number of terms with repetitions allowed. This includes translatable semigroups as in the [uniform extension](extension.md). We count both deletions that destroy the basis and those that raise the order past $`2h-1`$.
 
 The [uniform argument](extension.md) gives a finite bound by iterating finite product Ramsey bounds. We keep the [original proof's](upper.md) two uses of an omission and the final line argument. We replace complete subproducts by a count of pairs differing in one coordinate. An [earlier quantitative proof](https://github.com/Clear1nsight/solved-conjectures/blob/62833e5ea1b8e7a3e6f14f84bde6ff79b3f719ec/research/grekos-exact-order/density.md) matched the sets of surviving grid points before pairing and bounded the total number of missing points. Its inner exponent was $`6m^5`$.
@@ -162,6 +164,6 @@ cd lean
 lake env bash ../research/grekos-exact-order/verify_density.sh
 ```
 
-The [script](verify_density.sh) compiles three existing modules and the eleven new modules from source with warnings treated as errors. It checks the signatures of four deletion bounds, two parameter estimates and the arbitrary-table result, audits 21 public theorems for axioms and replays all fourteen modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`. The asymptotic description above is an interpretation of the verified integer formula.
+The [script](verify_density.sh) compiles three existing modules and the 22 modules for these two bounds from source with warnings treated as errors. Its 20 statement checks cover thirteen deletion estimates, five parameter estimates and two arbitrary-table bounds. It audits 53 public theorems for axioms and replays all 25 modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`. The asymptotic descriptions interpret the verified integer formulas. The [logarithmic refinement](GrekosShortLog.lean) also verifies the iterated ceiling-logarithm inequality directly.
 
 OpenAI Codex developed this refinement for Clear1nsight. Earlier Codex reviews checked the fifth-power estimate, the first cubic argument and the stated thresholds in the primary sources. The general exact-order question remains open.

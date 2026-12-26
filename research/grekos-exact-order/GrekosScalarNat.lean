@@ -55,17 +55,28 @@ theorem nat_exceptions (A : Set ℕ) (k : ℕ) :
   · rintro ⟨⟨a, ha, rfl⟩, hbad⟩
     exact ⟨a, ⟨ha, (transfer a).mp hbad⟩, rfl⟩
 
+/-- Preserve any predicate on the finite exceptional count when passing
+from the embedded nonnegative integers back to the natural numbers. -/
+theorem nat_transfer {h : ℕ} (P : ℕ → Prop) (A : Set ℕ) (base : (Set.univ \ h • A).Finite)
+    (cert : (Int.ofNatHom '' Set.univ \ h • (Int.ofNatHom '' A)).Finite →
+      let E := {a | a ∈ Int.ofNatHom '' A ∧
+        (Int.ofNatHom '' Set.univ \ (2*h-1) • (Int.ofNatHom '' A \ {a})).Infinite}
+      E.Finite ∧ P E.ncard) :
+    let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ P E.ncard := by
+  have hi : Function.Injective Int.ofNatHom := Int.ofNat_injective
+  have hb := base.image Int.ofNatHom
+  rw [Set.image_sdiff hi, Set.image_nsmul] at hb
+  obtain ⟨fin, sz⟩ := cert hb
+  rw [← nat_exceptions] at fin sz
+  rw [Set.ncard_image_of_injective _ hi] at sz
+  exact ⟨fin.of_finite_image hi.injOn, sz⟩
+
 /-- Quantitative exceptional-deletion bound for asymptotic bases of ℕ. -/
 theorem nat_pool {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
     let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
     E.Finite ∧ E.ncard < dim (h-1) + 1 := by
-  have hi : Function.Injective Int.ofNatHom := Int.ofNat_injective
-  have hb := base.image Int.ofNatHom
-  rw [Set.image_sdiff hi, Set.image_nsmul] at hb
-  obtain ⟨fin, sz⟩ := uniform_pool hh _ _ nat_translate hb
-  rw [← nat_exceptions] at fin sz
-  rw [Set.ncard_image_of_injective _ hi] at sz
-  exact ⟨fin.of_finite_image hi.injOn, sz⟩
+  exact nat_transfer (· < dim (h-1) + 1) A base (uniform_pool hh _ _ nat_translate)
 
 /-- The new estimate for every order h ≥ 3. -/
 theorem nat_rate {h : ℕ} (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :

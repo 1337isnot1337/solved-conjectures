@@ -17,7 +17,7 @@ variable {H : Type*} [AddCommGroup H] {m d : ℕ}
 
 private abbrev Box (d : ℕ) := Fin d → Fin d
 
-private def advance [NeZero d] (i : Fin d) : Equiv.Perm (Box d) where
+private def boxStep [NeZero d] (i : Fin d) : Equiv.Perm (Box d) where
   toFun w := Function.update w i (w i + 1)
   invFun w := Function.update w i (w i - 1)
   left_inv w := by simp
@@ -48,19 +48,19 @@ private def value (a : Fin d → H) (e : H) (w : Box d) : H :=
 
 private def boxAxes [NeZero d] (a : Fin d → H) (e : H) :
     Axes a e (value a e) where
-  step := advance
+  step := boxStep
   face := topFace
   small := face_size
   shift i w hw := by
     have inc : (w i).val + 1 < d := by
       have h : (w i).val + 1 ≠ d := fun he => hw (mem_filter.mpr ⟨mem_univ _, he⟩)
       omega
-    have eq (j : Fin d) : ((advance i w) j).val • (a j - e) =
+    have eq (j : Fin d) : ((boxStep i w) j).val • (a j - e) =
         (w j).val • (a j - e) + if j = i then a i - e else 0 := by
       by_cases h : j = i
       · subst j
-        simp [advance, Fin.val_add_one_of_lt' inc, add_smul]
-      simp [advance, h]
+        simp [boxStep, Fin.val_add_one_of_lt' inc, add_smul]
+      simp [boxStep, h]
     simp only [value, eq, sum_add_distrib, sum_ite_eq', mem_univ, ite_true]
     abel
 
@@ -102,35 +102,45 @@ private theorem sparse_all [DecidableEq H] {a : Fin d → H} {e : H} {u : Λ →
   refine best U (mem_filter.mpr ⟨mem_univ _, -f, ⟨revAxes af⟩, b, ?_⟩)
   simpa only [Pi.neg_apply, sub_eq_add_neg] using hU
 
-/-- Choose distinct marks and an extra element as in GrekosDensityBound.
-In dimension 6 m² N, the upper density is strictly below 1/N. -/
-theorem pool_lt [DecidableEq H] (hm : 2 ≤ m) (hyp : Hyp T A m pool) :
-    pool.card < dim m + 1 := by
+/-- A lower density of 1/n for arbitrary finite nonempty tables forces
+a pool bound by comparison with the upper density in dimension 6 m² n. -/
+theorem pool_of_seed [DecidableEq H] {n : ℕ} (hm : 2 ≤ m) (hn : 0 < n)
+    (hyp : Hyp T A m pool)
+    (seeded : ∀ (L : Type) [Fintype L] [DecidableEq L] [Nonempty L], m*n ≤ pool.card →
+      ∀ u : L → H, ∃ (z : H) (W : Finset L), Fintype.card L ≤ n*W.card ∧
+        ∀ w ∈ W, z + u w ∈ Sums A m) :
+    pool.card < 6*m^2*n + 1 := by
   by_contra! many
+  let d := 6*m^2*n
   have hm' : 0 < m := by omega
-  have hN : 0 < N m := lt_of_lt_of_le (by decide : 0 < 4) (N_ge m hm)
-  have hd : 0 < dim m := by unfold dim; positivity
-  let : NeZero (dim m) := ⟨hd.ne'⟩
-  have size : m*N m ≤ pool.card := by
+  have hd : 0 < d := by unfold d; positivity
+  let : NeZero d := ⟨hd.ne'⟩
+  have size : m*n ≤ pool.card := by
     have le : m ≤ 6*m^2 := by nlinarith
-    exact (Nat.mul_le_mul_right _ le).trans ((Nat.le_succ (dim m)).trans many)
+    exact (Nat.mul_le_mul_right _ le).trans ((Nat.le_succ d).trans many)
   obtain ⟨b⟩ := Function.Embedding.nonempty_of_card_le
-    (show Fintype.card (Fin (dim m + 1)) ≤ Fintype.card pool by
+    (show Fintype.card (Fin (d + 1)) ≤ Fintype.card pool by
       rw [Fintype.card_fin, Fintype.card_coe]
       exact many)
-  let a : Fin (dim m) → H := fun i => (b i.castSucc).val
-  let e := (b (Fin.last (dim m))).val
+  let a : Fin d → H := fun i => (b i.castSucc).val
+  let e := (b (Fin.last d)).val
   have inj : Function.Injective a :=
     fun _ _ h => Fin.castSucc_injective _ (b.injective (Subtype.ext h))
   have ha : ∀ i, Bad T A m (a i) := fun i => hyp.bad _ (b i.castSucc).property
-  have he : e ∈ A := (hyp.bad _ (b (Fin.last (dim m))).property).1
+  have he : e ∈ A := (hyp.bad _ (b (Fin.last d)).property).1
   have hne : ∀ i, e ≠ a i :=
     fun i h => Fin.castSucc_ne_last i (b.injective (Subtype.ext h.symm))
-  obtain ⟨z, W, dense, rep⟩ := seed hm hyp size (value a e)
+  obtain ⟨z, W, dense, rep⟩ := seeded (Box d) size (value a e)
   have upper := sparse_all hm hyp hd inj ha he hne (boxAxes a e) z W rep
   have lower := Nat.mul_le_mul_left (6*m^2) dense
-  rw [← Nat.mul_assoc, ← dim] at lower
+  rw [← Nat.mul_assoc] at lower
   have strict : 5*m^2 < 6*m^2 := Nat.mul_lt_mul_of_pos_right (by decide) (by positivity)
   exact (Nat.mul_lt_mul_of_pos_right strict Fintype.card_pos).not_ge (lower.trans upper)
+
+/-- The ordinary seed gives the uniform bound for all m ≥ 2. -/
+theorem pool_lt [DecidableEq H] (hm : 2 ≤ m) (hyp : Hyp T A m pool) :
+    pool.card < dim m + 1 :=
+  pool_of_seed (n := N m) hm ((by decide : 0 < 4).trans_le (N_ge m hm)) hyp
+    (fun _ _ _ _ size u => seed hm hyp size u)
 
 end GrekosScalar

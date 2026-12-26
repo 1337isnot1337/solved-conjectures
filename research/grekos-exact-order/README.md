@@ -8,7 +8,14 @@
 
 The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7) by one. The lower bound is the [prescribed-orders construction](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At $`h=3`$ the [separate order-three construction](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order) gives the upper endpoint. The choice of endpoint for general $`h\ge4`$ remains open here.
 
-The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It applies also to translatable semigroups, including all infinite abelian groups. A [counting argument](density.md) bounds the number of deletions failing at order $`2h-1`$ by less than $`2(16(h-1)^2)^{2^h}`$ for $`h\ge3`$. The iterated base-two logarithm of this bound is $`h+O(\log\log h)`$. The proof finds one translation that puts a fraction of any finite table into $`(h-1)A`$, with that fraction depending only on $`h`$. A finite box of offsets then gives a contradiction if there are too many exceptions. At three the earlier order-three result already gives the stronger bound of two.
+The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It also applies to translatable semigroups, including all infinite abelian groups. For $`h\ge3`$ the [counting argument](density.md) and its [refinement using short representations](short-representations.md) give the following two bounds on the number of deletions failing at order $`2h-1`$.
+
+```math
+|E|\lt\min\left\{2(16(h-1)^2)^{2^h},\quad
+\big(2^{19}\lceil\log_2(h-1)\rceil^2\big)^{2^h}\right\}.
+```
+
+The second bound has iterated base-two logarithm $`h+O(\log\log\log h)`$. Its proof uses short representations to insert several terms at once. At order three the earlier result already gives the stronger bound of two.
 
 ## Work on the remaining case
 
@@ -22,4 +29,4 @@ At order four the [finite extension with one protected element](finite-extension
 
 The proof uses only finite products and the condition that the set of putative bad elements is infinite. For every step first choose the number of variables and sizes needed at the output. The product argument gives a finite input size, and each induction on the number of variables requests arrays of all finite sizes. The set of shifts can be huge but is fixed before choosing the number of positive variables in the final induction. The unused position is selected uniformly over the shifts. Its reserve is larger than the total number of terms in all retained representations. The second reflection can always make the next translate as large as required. In the grid argument, two equal values at different points can use different representations, and the count of incidences remains valid.
 
-This self-check concerns the original written array proof. The [quantitative refinement](density.md#verification-and-scope) includes a complete Lean proof of the explicit bound, including the statement over the natural numbers.
+This self-check concerns the original written array proof. The [quantitative refinements](density.md#verification-and-scope) include complete Lean proofs of both explicit bounds, including the statements over the natural numbers.

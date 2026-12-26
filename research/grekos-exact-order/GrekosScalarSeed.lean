@@ -1,45 +1,42 @@
 import GrekosScalarParams
-import GrekosScalarPairs
-import GrekosScalarReflect
+import GrekosShortParams
+import GrekosShortStep
 
-/-! Shift an arbitrary finite table by one common constant. The density
-is measured on individual (label, tuple) pairs throughout. -/
+/-! One translation for a fraction of any finite table. -/
 
 namespace GrekosScalar
 open GrekosOrderGrowth.Uniform GrekosGroupOrders Finset
 open Pointwise
 
-variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m : ℕ}
+variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m n j K : ℕ}
     {T A : Set H} {pool : Finset H} {Λ : Type*} [Fintype Λ] [DecidableEq Λ]
 
-private def total (x : Fin m → Fin (N m) → H) (t : Fin m → Fin (N m)) :=
-  ∑ i, x i (t i)
-
-private def Filled (A : Set H) (pool : Finset H)
-    (x : Fin m → Fin (N m) → H) (v : Λ → H) (j : ℕ) : Prop :=
-  ∃ (z : H) (U : Finset (Row Λ m (N m))), Fintype.card (Row Λ m (N m)) ≤ D m j * U.card ∧
-    ∀ t ∈ U, let y := z + total x t.2 - v t.1
-      y ∈ Sums A m ∧ y ∉ Sums (↑pool : Set H) m
-
-omit [DecidableEq H] in
-private theorem replace_total (x : Fin m → Fin (N m) → H) (t : Fin m → Fin (N m))
-    (i : Fin m) (b : Fin (N m)) :
-    total x (Function.update t i b) + x i (t i) = total x t + x i b := by
-  unfold total
-  rw [← sum_erase_add _ _ (mem_univ i), ← sum_erase_add _ (fun j => x j (t j)) (mem_univ i)]
-  have same : (∑ j ∈ univ.erase i, x j (Function.update t i b j)) =
-      ∑ j ∈ univ.erase i, x j (t j) := by
-    apply sum_congr rfl
-    intro j hj
-    rw [Function.update_of_ne (ne_of_mem_erase hj)]
-  rw [same, Function.update_self, add_right_comm]
+/-- Every j-term table can be incorporated, with the stated cost.
+The variable sides can depend on the table after a restart. -/
+def Prepared (A : Set H) (pool : Finset H) (Λ : Type*) [Fintype Λ] (m n j K : ℕ) : Prop :=
+  ∀ v : Λ → H, (∀ w, v w ∈ j • A) →
+    ∃ x : Fin m → Fin n → H, (∀ i a, x i a ∈ pool) ∧ (∀ i, Function.Injective (x i)) ∧
+      Filled A pool x v K
 
 omit [DecidableEq Λ] in
-private theorem start (hm : 2 ≤ m) (hyp : Hyp T A m pool)
-    (large : 2*m ≤ pool.card) (x : Fin m → Fin (N m) → H)
-    (mem : ∀ i b, x i b ∈ pool) : Filled A pool x (fun _ : Λ => 0) 0 := by
-  let f (t : Row Λ m (N m)) := total x t.2
-  have good (t : Row Λ m (N m)) (_ : t ∈ univ) : f t ∈ Sums A m := by
+/-- Two reflections give the initial denominator four. -/
+theorem start_rows (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+    (large : 2*m ≤ pool.card) (size : m*n ≤ pool.card) :
+    Prepared A pool Λ m n 0 4 := by
+  intro v hv
+  have eq : v = fun _ => 0 := by funext w; simpa using hv w
+  rw [eq]
+  obtain ⟨e⟩ := Function.Embedding.nonempty_of_card_le
+    (show Fintype.card (Fin m × Fin n) ≤ Fintype.card pool by
+      rw [Fintype.card_prod,Fintype.card_fin,Fintype.card_fin,Fintype.card_coe]
+      exact size)
+  let x (i : Fin m) (b : Fin n) := (e (i,b)).val
+  have mem : ∀ i b, x i b ∈ pool := fun i b => (e (i,b)).property
+  have inj : ∀ i b j c, x i b = x j c → i = j ∧ b = c :=
+    fun _ _ _ _ eq => Prod.mk.inj (e.injective (Subtype.ext eq))
+  refine ⟨x, mem, fun i _ _ h => (inj i _ i _ h).2, ?_⟩
+  let f (t : Row Λ m n) := total x t.2
+  have good (t : Row Λ m n) (_ : t ∈ univ) : f t ∈ Sums A m := by
     refine ⟨(univ : Finset (Fin m)).val.map (fun i => x i (t.2 i)), by simp, ?_, rfl⟩
     intro a ha
     obtain ⟨i, _, rfl⟩ := Multiset.mem_map.mp ha
@@ -49,67 +46,11 @@ private theorem start (hm : 2 ≤ m) (hyp : Hyp T A m pool)
     reflect hm hyp large U (fun t => w - f t) (fun t ht => (hy t ht).1)
   refine ⟨z-w, V, ?_, ?_⟩
   · rw [card_univ] at hu
-    rw [D]
     omega
   intro t ht
+  refine ⟨fun i j h => (inj i _ j _ h).1, ?_⟩
   simp only [sub_zero, show z - w + total x t.2 = z - (w - f t) by unfold f; abel]
   exact hz t ht
-
-private theorem advance (hm : 2 ≤ m) (hyp : Hyp T A m pool)
-    (large : 2*m ≤ pool.card) (x : Fin m → Fin (N m) → H)
-    (mem : ∀ i b, x i b ∈ pool) (inj : ∀ i b j c, x i b = x j c → i = j ∧ b = c)
-    {j : ℕ} (hj : j < m+1) {v : Λ → H} (act : Filled A pool x v j)
-    (u : Λ → H) (hu : ∀ w, u w ∈ A) :
-    Filled A pool x (fun w => v w + u w) (j+1) := by
-  obtain ⟨z, U, size, valid⟩ := act
-  let f (t : Row Λ m (N m)) := z + total x t.2 - v t.1
-  have hf (t) (ht : t ∈ U) : f t ∈ Sums A m := (valid _ ht).1
-  choose! r hr using hf
-  let F (t) := (r t).toFinset
-  have small t (ht : t ∈ U) : (F t).card ≤ m :=
-    (Multiset.toFinset_card_le _).trans (hr t ht).1.le
-  have own t (ht : t ∈ U) : ∃ i, x i (t.2 i) ∉ F t := by
-    by_contra! bad
-    have sub : univ.image (fun i => x i (t.2 i)) ⊆ F t := by
-      intro y hy
-      obtain ⟨i, _, rfl⟩ := mem_image.mp hy
-      exact bad i
-    have eq := eq_of_subset_of_card_le sub (by
-      rw [card_image_of_injective _ (fun i j h => (inj i _ j _ h).1), card_univ, Fintype.card_fin]
-      exact small t ht)
-    refine (valid t ht).2 ⟨r t, (hr t ht).1, ?_, (hr t ht).2.2⟩
-    intro y hy
-    obtain ⟨i, _, rfl⟩ := mem_image.mp (eq.symm ▸ (Multiset.mem_toFinset.mpr hy : y ∈ F t) :
-      y ∈ univ.image (fun i => x i (t.2 i)))
-    exact mem i _
-  have hk := D_ge hm j
-  obtain ⟨i,b,V,sub,den,neighbors⟩ := pairs hm (show 0 < D m j by omega) (D_ready hm hj)
-    x (fun i _ _ h => (inj i _ i _ h).2) U F size small own
-  let c := x i b
-  have safe t (ht : t ∈ U) (avoid : c ∉ F t) : f t ∈ Sums (A \ {c}) m := by
-    obtain ⟨hcard,hA,hsum⟩ := hr t ht
-    refine ⟨r t,hcard,?_,hsum⟩
-    intro a ha
-    refine ⟨hA a ha, ?_⟩
-    rintro (rfl : a = c)
-    exact avoid (Multiset.mem_toFinset.mpr ha)
-  have good t (ht : t ∈ V) : Good A m (f t) c := by
-    obtain ⟨ne,h₁,ht',h₂⟩ := neighbors t ht
-    refine ⟨safe t (sub ht) h₁, ?_⟩
-    have eq : f t + c = f (swapIn t i b) + x i (t.2 i) := by
-      simp only [f, c, swapIn, sub_add_eq_add_sub, add_assoc, replace_total]
-    rw [eq, ← nsmul_eq_sums, succ_nsmul]
-    exact Set.mem_add.mpr ⟨f (swapIn t i b),by rw [nsmul_eq_sums]; exact safe _ ht' h₂,
-      x i (t.2 i),⟨(hyp.bad _ (mem i _)).1, ne.symm⟩,rfl⟩
-  obtain ⟨w,hw⟩ := shrink hm hyp (hyp.bad _ (mem i b)) V f good
-  obtain ⟨z',Y,_,bound,hy⟩ := reflect hm hyp large V (fun t => w-f t+u t.1)
-    (fun t ht => hw t ht _ (hu t.1))
-  refine ⟨z'-w+z,Y,den.trans ?_,?_⟩
-  · exact (Nat.mul_le_mul_left _ bound).trans_eq (by rw [D]; ring)
-  intro t ht
-  dsimp only
-  rw [show z'-w+z+total x t.2-(v t.1+u t.1)=z'-(w-f t+u t.1) by unfold f; abel]
-  exact hy t ht
 
 private theorem slice {β : Type*} [Fintype β] [DecidableEq β] [Nonempty β] {k : ℕ}
     (U : Finset (Λ × β)) (bound : Fintype.card (Λ × β) ≤ k*U.card) :
@@ -124,48 +65,72 @@ private theorem slice {β : Type*} [Fintype β] [DecidableEq β] [Nonempty β] {
       exact bound)
   exact ⟨b, hb⟩
 
-/-- One translation works on at least a 1/N fraction of any finite table.
-Repeated values are counted with their label multiplicities. -/
-theorem seed (hm : 2 ≤ m) (hyp : Hyp T A m pool)
-    (size : m*N m ≤ pool.card) (u : Λ → H) :
-    ∃ (z : H) (W : Finset Λ), Fintype.card Λ ≤ N m*W.card ∧
+private theorem finish_rows {p : ℕ} (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+    (large : 2*m ≤ pool.card) (hK : 0 < K)
+    (init : Prepared A pool Λ m n p K)
+    (budget : finalCost m K j ≤ n) :
+    Prepared A pool Λ m n (p+j) (finalCost m K j) := by
+  induction j with
+  | zero => exact init
+  | succ j ih =>
+    have pos (r : ℕ) : 0 < finalCost m K r := by
+      induction r with
+      | zero => exact hK
+      | succ r h =>
+        rw [finalCost]
+        have : 0 < m := by omega
+        positivity
+    rw [finalCost] at budget ⊢
+    have room : 2*(m+1)*m*finalCost m K j ≤ n :=
+      (Nat.mul_le_mul (by nlinarith) (Nat.le_self_pow (by decide) _)).trans budget
+    have prev := ih ((Nat.le_mul_of_pos_left _ (by
+      have : 0 < m := by omega
+      positivity)).trans room)
+    intro v hv
+    simp only [Nat.add_succ, succ_nsmul] at hv
+    choose y hy u hu eq using fun w => Set.mem_add.mp (hv w)
+    obtain ⟨x,mem,inj,act⟩ := prev y hy
+    refine ⟨x,mem,inj,?_⟩
+    simpa only [eq] using advance hm (pos j) room hyp large x mem inj act u hu
+
+/-- After a prefix of length p, pay for the remaining ordinary steps.
+Translate the target table into hA and average over the tuple variable. -/
+theorem seed_of_rows {p : ℕ} (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+    (large : 2*m ≤ pool.card) (hn : 0 < n) (hK : 0 < K) (hp : p ≤ m+1)
+    (init : Prepared A pool Λ m n p K)
+    (budget : finalCost m K (m+1-p) ≤ n) (u : Λ → H) :
+    ∃ (z : H) (W : Finset Λ), Fintype.card Λ ≤ n*W.card ∧
       ∀ w ∈ W, z + u w ∈ Sums A m := by
-  have hn := N_ge m hm
-  let : NeZero (N m) := ⟨by omega⟩
-  have large : 2*m ≤ pool.card := by
-    rw [mul_comm]
-    exact (Nat.mul_le_mul_left m (by omega : 2 ≤ N m)).trans size
-  obtain ⟨e⟩ := Function.Embedding.nonempty_of_card_le
-    (show Fintype.card (Fin m × Fin (N m)) ≤ Fintype.card pool by
-      rw [Fintype.card_prod,Fintype.card_fin,Fintype.card_fin,Fintype.card_coe]
-      exact size)
-  let x (i : Fin m) (b : Fin (N m)) := (e (i,b)).val
-  have mem : ∀ i b, x i b ∈ pool := fun i b => (e (i,b)).property
-  have inj : ∀ i b j c, x i b = x j c → i = j ∧ b = c :=
-    fun _ _ _ _ eq => Prod.mk.inj (e.injective (Subtype.ext eq))
-  have shifts (j : ℕ) (hj : j ≤ m+1) (v : Λ → H) (hv : ∀ w, v w ∈ j • A) :
-      Filled A pool x v j := by
-    induction j generalizing v with
-    | zero =>
-      have eq : v = fun _ => 0 := by funext w; simpa using hv w
-      rw [eq]
-      exact start hm hyp large x mem
-    | succ j ih =>
-      simp only [succ_nsmul] at hv
-      choose y hy y' hy' h using fun w => Set.mem_add.mp (hv w)
-      have act := advance hm hyp large x mem inj hj (ih (by omega) y hy) y' hy'
-      simpa only [h] using act
+  let : NeZero n := ⟨hn.ne'⟩
+  have steps := finish_rows hm hyp large hK init budget
+  rw [Nat.add_sub_of_le hp] at steps
   obtain ⟨X,hX,base⟩ := hyp.base_avoid univ u
   obtain ⟨c,hc⟩ := card_pos.mp (show 0 < pool.card by omega)
   obtain ⟨y,ht,out,_⟩ := (hyp.bad _ hc).omit hX
   have reps w : y-u w ∈ (m+1) • A := by
     rw [nsmul_eq_sums]
     exact base _ ht out _ (mem_univ w)
-  obtain ⟨z,U,den,valid⟩ := shifts _ le_rfl _ reps
-  obtain ⟨t, bound⟩ := slice U (k := N m) den
+  obtain ⟨x,_,_,z,U,den,valid⟩ := steps _ reps
+  obtain ⟨t,bound⟩ := slice U (den.trans (Nat.mul_le_mul_right _ budget))
   refine ⟨z+total x t-y,_,bound,?_⟩
   intro w hw
   rw [show z+total x t-y+u w = z+total x t-(y-u w) by abel]
-  exact (valid (w,t) (mem_filter.mp hw).2).1
+  exact (valid (w,t) (mem_filter.mp hw).2).2.1
+
+/-- The ordinary iteration works for every order m+1 ≥ 3. -/
+theorem seed (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+    (size : m*N m ≤ pool.card) (u : Λ → H) :
+    ∃ (z : H) (W : Finset Λ), Fintype.card Λ ≤ N m*W.card ∧
+      ∀ w ∈ W, z + u w ∈ Sums A m := by
+  have hn := N_ge m hm
+  have large : 2*m ≤ pool.card := by
+    rw [mul_comm]
+    exact (Nat.mul_le_mul_left m (by omega : 2 ≤ N m)).trans size
+  have cost (i : ℕ) : finalCost m 4 i = D m i := by
+    induction i with
+    | zero => rfl
+    | succ i ih => rw [finalCost, D, ih]
+  exact seed_of_rows hm hyp large (by omega) (by decide) (Nat.zero_le _)
+    (start_rows hm hyp large size) (cost _).le u
 
 end GrekosScalar
