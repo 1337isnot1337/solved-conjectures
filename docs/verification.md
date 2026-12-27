@@ -4196,6 +4196,10 @@ The Lean module [`ErdosThresholdSubgraphs.lean`](../lean/Conjectures/ErdosThresh
 
 The Lean module [`ErdosTriangleDegreeTriples.lean`](../lean/Conjectures/ErdosTriangleDegreeTriples.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-triangle-degree-triples/FORMALIZATION.md).
 
+## Gyárfás–Sárközy on equal matchings under condition A
+
+The Lean module [`GyarfasSarkozyEqualMatchings.lean`](../lean/Conjectures/GyarfasSarkozyEqualMatchings.lean) proves the exact threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

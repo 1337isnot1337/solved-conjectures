@@ -12,6 +12,10 @@ A new Lean module proves the [sharp threshold subgraph bound, the finite degree 
 
 A new Lean module proves [Baek's interweaving conjecture](results/baek-laced-cups/FORMALIZATION.md).
 
+## 27 December 2026 — Lean proof of the equal matchings threshold
+
+A new Lean module proves the [exact threshold for equal matchings](results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the path irregular host theorems
 
 A new Lean module proves the [even and simultaneous induced path irregular hosts](results/erdos-irregular-path-hosts/FORMALIZATION.md).

@@ -18211,7 +18211,12 @@ run_cmd do
     `ErdosTriangleDegreeTriples.feasible_triples_eventually_iff,
     `ErdosTriangleDegreeTriples.fixed_order_iff,
     `ErdosTriangleDegreeTriples.max_edges,
-    `ErdosTriangleDegreeTriples.admissible_iff]
+    `ErdosTriangleDegreeTriples.admissible_iff,
+    `GyarfasSarkozyEqualMatchings.exact_threshold,
+    `GyarfasSarkozyEqualMatchings.graph_exact_threshold,
+    `GyarfasSarkozyEqualMatchings.tournament_cover_isCover,
+    `GyarfasSarkozyEqualMatchings.max_colors_A,
+    `GyarfasSarkozyEqualMatchings.max_colors_C]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
