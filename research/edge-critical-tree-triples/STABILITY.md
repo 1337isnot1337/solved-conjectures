@@ -22,8 +22,8 @@ Here and below these assertions apply to every sequence with $`n\to\infty`$. Thi
 **Extremal theorem.** If in addition $`T`$ has a critical edge, then for all sufficiently large $`n`$ there are constants depending only on $`T`$ such that
 ```math
  \begin{aligned}
- \operatorname{ex}(n,T^3)&=\tfrac{t}{2}n^2+\alpha n+\beta,
- \\ \operatorname{ex}(n,K_3,T^\triangle)&=\tfrac{t}{4}n^2+\gamma n+\eta_{n\bmod 2}.
+ \mathop{\mathrm{ex}}(n,T^3)&=\tfrac{t}{2}n^2+\alpha n+\beta,
+ \\ \mathop{\mathrm{ex}}(n,K_3,T^\triangle)&=\tfrac{t}{4}n^2+\gamma n+\eta_{n\bmod 2}.
  \end{aligned}
 ```
 The second maximum counts triangles. We give a finite template description, without an effective bound on its size. In particular the two errors from the usual cover constructions are $`O_T(n)`$. Both can have linear order, even for the same tree.
@@ -38,7 +38,7 @@ Choose a minimizing $`I`$ in the definition of $`\sigma`$ of largest possible si
 ```
 In particular $`i\ge r+1`$ and $`i\ge2`$. For each $`xz\in E(R)`$, the two sets of neighbors in $`I`$ are disjoint, so $`d(x)+d(z)\le i`$. We have $`r\ge1`$ precisely when $`\sigma\lt\tau_{\rm ind}`$. In that case every edge of $`R`$ is critical, as witnessed by the same $`I`$ after deletion.
 
-There is a vertex $`v\in I`$ having just one nonleaf neighbor $`u`$. Indeed, contract each edge of $`R`$, obtaining a bipartite tree on $`I`$ and the contracted components. No member of $`I`$ was incident to both endpoints of an edge of $`R`$. Delete all leaves on the component side, which were ordinary leaves of $`T`$. The remaining tree connects all $`i\ge2`$ members of $`I`$ and its leaves are on that side.
+There is a vertex $`v\in I`$ having just one nonleaf neighbor $`u`$. Indeed, contract each edge of $`R`$, obtaining a bipartite tree on $`I`$ and the contracted components. No member of $`I`$ was incident to both endpoints of an edge of $`R`$. Delete all leaves on the component side, which were ordinary leaves of $`T`$. The remaining tree connects all $`i\ge2`$ members of $`I`$ and all its leaves lie in $`I`$.
 
 Make a forest $`F`$ on $`J`$ and new vertices by attaching $`d(x)`$ distinct new leaves at each $`x`$ of $`R`$. Its components are stars with at most $`i`$ leaves and double stars with at most $`i`$ leaves in total besides their two centers.
 
