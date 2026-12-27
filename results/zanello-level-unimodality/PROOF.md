@@ -38,7 +38,7 @@ since an element $`a\in A_l`$ killed by all functionals on the right satisfies $
 
 We prove Theorem 1. Extending the field changes neither the hypotheses nor the Hilbert function, so let $`k`$ be algebraically closed. Let $`S=k[x,y,z]`$ and let $`A`$ be level of type $`t`$ and socle degree $`e`$. Suppose that
 ```math
- h_{a-1}>h_a\quad\text{and}\quad h_{b-1}<h_b\qquad(a<b).
+ h_{a-1}>h_a\quad\text{and}\quad h_{b-1}\lt h_b\qquad(a\lt b).
 ```
 Put $`i=b-1`$ and $`m=e-i\ge1`$. We show $`t\ge5`$.
 

@@ -15,7 +15,7 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Claude fo
 
 ## Mathematical readings
 
-Two independent Codex sessions that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) and tried to break it. Both passed both theorems and compared the questions with the two sources. They read the version with SHA-256 `39639f0e8e5ebced2a1bf2bd6ae7a91e8c5db9f78bc7fd1d19bf9cd6efbde0a0`. The published text differs from it in two places that the readers suggested. One display now says in symbols what it said in words, and one sentence of the introduction states its restriction to characteristic zero more clearly.
+Two independent Codex sessions that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) and tried to break it. Both passed both theorems and compared the questions with the two sources. They read the version with SHA-256 `39639f0e8e5ebced2a1bf2bd6ae7a91e8c5db9f78bc7fd1d19bf9cd6efbde0a0`. The published text differs from it in two places that the readers suggested. One display now says in symbols what it said in words, and one sentence of the introduction states its restriction to characteristic zero more clearly. One other display writes its inequality signs differently for GitHub’s renderer.
 
 These are internal readings of the mathematics. They do not judge priority.
 
