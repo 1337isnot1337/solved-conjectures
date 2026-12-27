@@ -8,9 +8,11 @@ Hynd conjectured that $`K\subset\mathbb R^3`$ is extreme if and only if, for alm
 
 **Theorem 1.** Let $`d\ge3`$ and $`\varepsilon>0`$. There are an extreme body $`K\subset\mathbb R^d`$ of constant width one and a closed set $`A\subset S^{d-1}`$ with $`|S^{d-1}\setminus A|<\varepsilon`$ such that $`R_K(u)=\tfrac12I`$ for almost every $`u\in A`$. The body can be chosen within Hausdorff distance $`\varepsilon`$ of the ball of radius $`\tfrac12`$.
 
-So the condition is not necessary, and the conjecture is false. All principal radii of an extreme body can equal $`\tfrac12`$ in almost all directions.
+So the condition is not necessary, and the conjecture is false. All principal radii of an extreme body can equal $`\tfrac12`$ in almost all directions. Ali Uyar [disproved the conjecture earlier](https://aliuyar.dev/math/hynd-constant-width-extreme-disproof-lean4/), on 2 December 2026, by a different construction in $`\mathbb R^3`$.
 
 **Theorem 2.** For $`d=3`$ the condition is sufficient.
+
+This was also [proved earlier](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/discrete-geometry-and-tilings/s0777-constant-width-extremality/PROOF.md), on 17 December 2026, in the Kiwi collection. That proof uses the Bochner identity.
 
 The reason for the failure is topological. In the circle, a set $`A`$ of positive measure cuts its complement into arcs, and an extreme body cannot have $`0<R_K<1`$ on $`A`$. For $`d\ge3`$ a closed set $`A`$ of almost full measure can have a connected and dense complement $`U`$. We construct a body for which every eigenvalue of $`R_K`$ is 0 or 1 almost everywhere on $`U`$. In any decomposition of $`K`$ the summands are then determined on $`U`$ up to a single translation, and by density everywhere.
 
@@ -77,7 +79,7 @@ The constants in $`O`$ depend on $`\chi`$, $`f`$ and $`w`$ but not on $`s`$ or $
 L_{\psi_m+\omega_s}(u)=\mathop{\mathrm{diag}}(\lambda_1,\dots,\lambda_{d-1})+\tau(u)\,e_{m+1}\otimes e_{m+1}+E(u),\qquad\tau=\chi\,w''(sf)\in[\alpha,\beta],\quad|E(u)|<\tfrac\sigma2 .
 ```
 
-(Here the tangent spaces near $`x`$ are identified with $`x^\perp`$ by an orthonormal frame.) The first two terms form a diagonal matrix with entries in $`[-\tfrac12+\sigma,\tfrac12-\sigma]`$. So all eigenvalues of $`L_{\psi_m+\omega_s}`$ lie in $`(-\tfrac12,\tfrac12)`$ on $`B\setminus N_s`$. Where $`\chi=1`$, we have $`\lambda+\tau=\pm(\tfrac12-\sigma)`$. There the $`m+1`$ first diagonal entries have absolute value at least $`\tfrac12-\theta+\sigma`$, because $`2\sigma<\theta`$. So at least $`m+1`$ eigenvalues of $`L_{\psi_m+\omega_s}`$ have absolute value greater than $`\tfrac12-\theta`$.
+(Here the tangent spaces near $`x`$ are identified with $`x^\perp`$ by an orthonormal frame.) The first two terms form a diagonal matrix with entries in $`[-\tfrac12+\sigma,\tfrac12-\sigma]`$. The error $`E`$ moves each eigenvalue, in increasing order, by less than $`\sigma/2`$, and the same holds for the absolute values of the eigenvalues in increasing order, which are the singular values. So all eigenvalues of $`L_{\psi_m+\omega_s}`$ lie in $`(-\tfrac12,\tfrac12)`$ on $`B\setminus N_s`$. Where $`\chi=1`$, we have $`\lambda+\tau=\pm(\tfrac12-\sigma)`$. There the $`m+1`$ first diagonal entries have absolute value at least $`\tfrac12-\theta+\sigma`$, because $`2\sigma<\theta`$. So at least $`m+1`$ eigenvalues of $`L_{\psi_m+\omega_s}`$ have absolute value greater than $`\tfrac12-\theta`$.
 
 Around every point of $`G_m`$ that is not good, all sufficiently small balls $`B`$ are of this kind. Around every good point all sufficiently small balls consist of good points. By Vitali’s covering theorem, applied in an open hemisphere, there are finitely many closed balls $`B_1,\dots,B_n\subset G_m`$ of these two types such that $`\pm B_1,\dots,\pm B_n`$ are pairwise disjoint and cover $`G_m`$ up to measure $`\theta/2`$. In each ball $`B_i`$ of the first type choose $`\chi_i`$ equal to 1 on an open set that misses only a small part of $`B_i`$, so that these parts and their reflections have total measure less than $`\theta/2`$. Then choose one large $`s`$ for all of them. Let $`\psi_{m+1}`$ be the sum of $`\psi_m`$, of the functions $`\omega_{s,i}(u)`$ and of the functions $`-\omega_{s,i}(-u)`$. It is odd. Since $`L_g(-u)=-L_g(u)`$ for odd $`g`$, the statements about absolute values hold in $`-B_i`$ as well. The support of $`\psi_{m+1}-\psi_m`$ is a compact subset of $`U`$, so $`\psi_{m+1}`$ and its gradient vanish on $`A`$. Let $`W_{m+1}`$ be $`W_m`$ without the finitely many closed null sets $`\pm N_{s,i}`$. Then $`\psi_{m+1}\in V_0`$ with the set $`W_{m+1}`$. For large $`s`$ the $`C^1`$ distance to $`\psi_m`$ is at most $`\theta`$. Let $`G_{m+1}`$ be the union of the interiors of the balls $`\pm B_i`$ of the second type and of the interiors of the sets $`\{\chi_i=1\}`$ without $`N_{s,i}`$, with their reflections. It has the required properties.
 
@@ -101,7 +103,7 @@ Let $`d=3`$. Suppose that for almost every $`u`$ the smallest eigenvalue of $`R_
 
 **(5)** $`D^2G`$ has rank at most one almost everywhere.
 
-We use the following theorem of [Kirchheim and Pakzad](https://arxiv.org/pdf/1302.0075), stated there as Proposition 1.3. *Let $`\Omega\subset\mathbb R^2`$ be a bounded convex domain, and let $`F\in W^{1,2}(\Omega,\mathbb R^2)`$ have a symmetric derivative of determinant 0 almost everywhere. Then $`F`$ is continuous, and each $`x\in\Omega`$ has a neighbourhood on which $`F`$ is constant or lies on a segment that joins two boundary points of $`\Omega`$ and on which $`F`$ is constant.*
+We use the following theorem of Kirchheim and Pakzad (Pakzad 2004, restated as Proposition 1.3 of [Liu and Pakzad](https://arxiv.org/pdf/1302.0075)). *Let $`\Omega\subset\mathbb R^2`$ be a bounded convex domain, and let $`F\in W^{1,2}(\Omega,\mathbb R^2)`$ have a symmetric derivative of determinant 0 almost everywhere. Then $`F`$ is continuous, and each $`x\in\Omega`$ has a neighbourhood on which $`F`$ is constant or lies on a segment that joins two boundary points of $`\Omega`$ and on which $`F`$ is constant.*
 
 **(6)** *Let $`p\in S^2`$. Then $`\nabla G`$ is constant near $`p`$, or it is constant on a great circle through $`p`$.*
 
@@ -109,7 +111,7 @@ We use the following theorem of [Kirchheim and Pakzad](https://arxiv.org/pdf/130
 
 If $`\nabla\varphi`$ is constant near 0, then $`\varphi`$ is affine near 0. So $`G`$ is linear near $`p`$, and $`\nabla G`$ is constant near $`p`$.
 
-Otherwise, for each $`n`$ there is a segment through 0 that joins two boundary points of the disc of radius $`n`$ and on which $`\nabla\varphi`$ is constant. By compactness of the directions and continuity of $`\nabla\varphi`$, there is a line $`\mathbb Rv`$ with $`v\in p^\perp`$, $`|v|=1`$, on which $`\nabla\varphi`$ is equal to a constant $`b\in p^\perp`$. Write $`\nabla G(p+sv)=b+c(s)p`$. By Euler’s identity,
+Otherwise, for each $`n`$ there is a segment through 0 that joins two boundary points of the disc of radius $`n`$ and on which $`\nabla\varphi`$ is constant. It is a diameter. By compactness of the directions and continuity of $`\nabla\varphi`$, there is a line $`\mathbb Rv`$ with $`v\in p^\perp`$, $`|v|=1`$, on which $`\nabla\varphi`$ is equal to a constant $`b\in p^\perp`$. Write $`\nabla G(p+sv)=b+c(s)p`$. By Euler’s identity,
 
 ```math
 \varphi(0)+s\langle b,v\rangle=\varphi(sv)=\langle\nabla G(p+sv),p+sv\rangle=c(s)+s\langle b,v\rangle ,
@@ -122,7 +124,7 @@ Let $`N`$ be the closed set of all $`p\in S^2`$ such that $`\nabla G`$ is not co
 ## 7. Remarks
 
 1. The proof of Theorem 1 uses $`d\ge3`$ only for the set $`U`$ in Section 2. In the plane the conclusion is false, by Kallay’s theorem.
-2. [Bárány and Schneider](https://arxiv.org/pdf/1404.7019) proved that for a typical body of constant width one, in the sense of Baire category, almost every $`R_K(u)`$ is the identity or has the eigenvalue 0. So for $`d=3`$ typical bodies satisfy Hynd’s condition. By Theorem 2 they are extreme. The bodies of Theorem 1 are typical only in the smaller space $`V`$.
+2. [Bárány and Schneider](https://arxiv.org/pdf/1404.7019) proved that for a typical body of constant width one, in the sense of Baire category, almost every $`R_K(u)`$ is the identity or has the eigenvalue 0 (their Theorem 1.1). So for $`d=3`$ typical bodies satisfy Hynd’s condition. By Theorem 2 they are extreme. The bodies of Theorem 1 are typical only in the smaller space $`V`$.
 3. Hynd proved that $`K`$ is not extreme if the eigenvalues of $`R_K`$ lie in $`[\delta,1-\delta]`$ almost everywhere on a nonempty open set, for some $`\delta>0`$. The set $`A`$ of Theorem 1 has no interior.
 
 ## Sources
