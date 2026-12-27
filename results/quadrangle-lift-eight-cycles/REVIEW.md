@@ -11,11 +11,11 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 | [CASES](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/CASES.md) | Two sessions, the whole page in its research form | `489f9733` |
 | [COVERED](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/COVERED.md), [REVERSE](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/REVERSE.md), [ALIGNED](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/ALIGNED.md) | The calculations, in their research form | `7a05ad6b`, `7eebd16e`, `3cf779ac` |
 | [PARAMETERS](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/PARAMETERS.md) | One session for Sections 1 and 2. Two sessions for Sections 3 and 4, each with its own code for the polynomials, the resultants and their greatest common divisor. | `14c1bbb8` |
-| How the pages for $`p\ge5`$ join | One session on the research pages with PATHS, and one on the pages here | pending |
+| How the pages for $`p\ge5`$ join | One session on the research pages with PATHS, and one on the pages here | `4a5c0caf` for README, `3fcbe21b` for CASES |
 | [ternary/START](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/ternary/START.md), [ternary/CUBIC](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/ternary/CUBIC.md) | All of START, Sections 1 and 2 of PATHS for $`p=3`$, and the statement and first section of CUBIC. The rest of CUBIC was read in its research form. | `f4123b20`, `7a4be321` |
 | [ternary/TWO](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/ternary/TWO.md), [ternary/ALL](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/ternary/ALL.md) | The new first sections and every step that had used a zero digit of $`N`$ or a bound on the number of twos. The moment calculations were read in their research form. | `ca31c4e0`, `a7e673ef` |
 
-The last column gives the first eight digits of the SHA-256 of the text each reader had.
+The last column gives the first eight digits of the SHA-256 of the text each reader had. Afterwards only formula typesetting and link names changed in the proof pages. The last reader also corrected the link to Problem 11 and asked for the words "in the first three coordinates" on the landing page.
 
 ## Calculations
 

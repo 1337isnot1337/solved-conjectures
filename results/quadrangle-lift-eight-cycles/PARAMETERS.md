@@ -93,9 +93,9 @@ Substitute (2) and (3), then clear the nonzero factors $`(x)_r(y)_r(C)_{2r}`$. T
 ```math
 \begin{aligned}
 W_r(x,y)={}&\sum_{i,j=0}^r (-1)^{i+j}\binom ri\binom rj
-(x+r-1/2)_i(y+r-1/2)_j\\
-&\quad\cdot (x+i)_{r-i}(y+j)_{r-j}(C+i+j)_{2r-i-j}\\
-&\quad\cdot\left((C-1/2)_{i+j}-(-1)^r(x-1/2)_i(y-1/2)_j\right).
+(x+r-1/2)_i(y+r-1/2)_j
+\\ &\quad\cdot (x+i)_{r-i}(y+j)_{r-j}(C+i+j)_{2r-i-j}
+\\ &\quad\cdot\left((C-1/2)_{i+j}-(-1)^r(x-1/2)_i(y-1/2)_j\right).
 \end{aligned}
 \tag{4}
 ```
@@ -158,9 +158,9 @@ The polynomial $`W_r`$ has total degree at most $`4r`$ in $`x,y`$. Substituting 
 
 ```math
 \begin{aligned}
-(2B)^{8}W_2&=-8(8u+1)^5(4u-3)(u+1)\,q_2(u),\\
-(2B)^{12}W_3&=-8(8u+1)^7(4u-3)\,q_3(u),\\
-(2B)^{16}W_4&=-16(8u+1)^9(4u-3)\,q_4(u),
+(2B)^{8}W_2&=-8(8u+1)^5(4u-3)(u+1)\,q_2(u),
+\\ (2B)^{12}W_3&=-8(8u+1)^7(4u-3)\,q_3(u),
+\\ (2B)^{16}W_4&=-16(8u+1)^9(4u-3)\,q_4(u),
 \end{aligned}
 ```
 
@@ -171,7 +171,7 @@ The linear factors cannot vanish. If $`4u=3`$ then $`A=14`$ and $`B=7`$, so $`v=
 Hence $`u`$ is a common root of $`q_2,q_3,q_4`$ in $`\mathbb F_p`$. Then $`p`$ divides the Sylvester determinants of both $`(q_2,q_3)`$ and $`(q_2,q_4)`$. These are nonzero integers with
 
 ```math
-\gcd\big(\operatorname{Res}(q_2,q_3),\operatorname{Res}(q_2,q_4)\big)=2^{91}\,3^{11}\,7^5 .
+\gcd\big(\mathop{\mathrm{Res}}(q_2,q_3),\mathop{\mathrm{Res}}(q_2,q_4)\big)=2^{91}\,3^{11}\,7^5 .
 ```
 
 No prime $`p\ge17`$ divides this number. This contradiction excludes case 5 for $`p\ge17`$. Together with [the five cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/CASES.md) it completes the proof for every $`p\ge5`$.

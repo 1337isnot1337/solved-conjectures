@@ -79,8 +79,8 @@ Here $`S(C)=-2`$. For any polynomial $`U(w)`$ of total degree at most $`D_0`$ in
 
 ```math
 \begin{aligned}
-S(U)&=-U(y)-U(z)+\text{terms of total degree at most }D_0-(q-1),\\
-S(CU)&=-U(y)-U(z)-rU'(y)+rU'(z)
+S(U)&=-U(y)-U(z)+\text{terms of total degree at most }D_0-(q-1),
+\\ S(CU)&=-U(y)-U(z)-rU'(y)+rU'(z)
        +\text{terms of total degree at most }D_0-(q-1).
 \end{aligned}
 ```
@@ -110,9 +110,9 @@ In characteristic three the first coefficient in $`V`$ inside the parentheses is
 ```math
 \begin{array}{c|c}
 d & (1-X)U(X)V(X)\\ \hline
-3k & (X+X^2+2X^3+X^4+X^5)J_{k-1}^2\\
-3k+1 & -(1-X)^2J_k^2\\
-3k+2 & -(1-X^2)^2J_k^2
+3k & (X+X^2+2X^3+X^4+X^5)J_{k-1}^2
+\\ 3k+1 & -(1-X)^2J_k^2
+\\ 3k+2 & -(1-X^2)^2J_k^2
 \end{array}
 ```
 
@@ -129,8 +129,8 @@ In fact $`h_3(C)=-2`$ also in characteristic three. To avoid dividing by six, pu
 ```math
 \begin{aligned}
 \prod_{v\ne0,1}\left(1-\frac{U}{v(1-v)}\right)
- &=\prod_{v\ne0,1}(1-h/v)^2\\
- &=\left(\frac{1-h^{q-1}}{1-h}\right)^2.
+ &=\prod_{v\ne0,1}(1-h/v)^2
+ \\ &=\left(\frac{1-h^{q-1}}{1-h}\right)^2.
 \end{aligned}
 ```
 

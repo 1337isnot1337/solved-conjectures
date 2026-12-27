@@ -167,8 +167,8 @@ Write $`F(z-1)=\sum c_j z^j`$. Convolution gives
 ```math
 c_j=(-1)^j\binom nj\binom{n+d-j}{d-j}
 =\begin{cases}
-0&j\lt a,\\
-(-1)^d\binom nj\binom{d-a}{j-a}&a\le j\le d .
+0&j\lt a,
+\\ (-1)^d\binom nj\binom{d-a}{j-a}&a\le j\le d .
 \end{cases}
 ```
 

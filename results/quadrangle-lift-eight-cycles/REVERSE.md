@@ -111,8 +111,8 @@ For $`X\gt0`$ even, $`A\ge0`$, $`K=2A+X\lt P`$ consider the weight vector with g
 
 ```math
 \begin{aligned}
-\sum_j v_j\rho_j &=(-1)^A\binom{f+X}{X+A}=:\eta,\\
-\sum_j v_j F_{j,K-j} &=-2(-1)^{X/2}4^{-A}\binom{f+A}{A+X/2}=:-2\delta .
+\sum_j v_j\rho_j &=(-1)^A\binom{f+X}{X+A}=:\eta,
+\\ \sum_j v_j F_{j,K-j} &=-2(-1)^{X/2}4^{-A}\binom{f+A}{A+X/2}=:-2\delta .
 \end{aligned}
 \tag{4}
 ```

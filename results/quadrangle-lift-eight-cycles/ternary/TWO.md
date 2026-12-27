@@ -63,8 +63,8 @@ For $`j,r>0`$ this is $`C^{-r/2}\sum_s E_{j,r}(s)`$. Odd $`r`$ have zero sum by 
 
 ```math
 \begin{aligned}
-W&=\sum_{r=0}^{H}b_r\left(\binom{L+r-h}{X}-\binom{(r-h)^\sharp}{X}\right),\\
-F_0&=\sum_{\substack{0\le r\le H\\r\ {\rm even}}} b_r
+W&=\sum_{r=0}^{H}b_r\left(\binom{L+r-h}{X}-\binom{(r-h)^\sharp}{X}\right),
+\\ F_0&=\sum_{\substack{0\le r\le H\\r\ {\rm even}}} b_r
  \sum_{j\preceq X} Z(j,r)Z(X-j,H-r).
 \end{aligned}
 ```
@@ -101,10 +101,10 @@ For the second sum in $`W`$, write $`R_0`$ for the number of $`r\preceq H`$ such
 ```math
 \begin{array}{c|c}
 \text{positions}&\text{matrix}\\ \hline
-\text{outside } S\cup T & I_2\\
-T\setminus S & P=\begin{pmatrix}2&1\\1&2\end{pmatrix}\\
-S\cap T & \begin{pmatrix}0&1\\0&1\end{pmatrix}\\
-S\setminus T & \begin{pmatrix}0&0\\0&1\end{pmatrix}.
+\text{outside } S\cup T & I_2
+\\ T\setminus S & P=\begin{pmatrix}2&1\\1&2\end{pmatrix}
+\\ S\cap T & \begin{pmatrix}0&1\\0&1\end{pmatrix}
+\\ S\setminus T & \begin{pmatrix}0&0\\0&1\end{pmatrix}.
 \end{array}
 ```
 
@@ -127,11 +127,11 @@ Write $`\sigma=[i\in T]`$ and $`c=c_i`$. Substituting $`l_i=2\sigma-r_i`$ into (
 
 ```math
 \begin{array}{c|l}
-AA,CC & \sigma=0,\ c=0\\
-BB,DD & \sigma=0,\ c=1\\
-AB,CD & \sigma=1\\
-AC,BD & r_i=\sigma\\
-AD,BC & \sigma=1,\quad r_i=-c\text{ for }AD,\quad r_i=2+c\text{ for }BC
+AA,CC & \sigma=0,\ c=0
+\\ BB,DD & \sigma=0,\ c=1
+\\ AB,CD & \sigma=1
+\\ AC,BD & r_i=\sigma
+\\ AD,BC & \sigma=1,\quad r_i=-c\text{ for }AD,\quad r_i=2+c\text{ for }BC
 \end{array}
 ```
 
@@ -139,9 +139,9 @@ The last row uses residues modulo three, so its forced digits are even. Let $`w=
 
 ```math
 F_0=\begin{cases}
-2(-1)^g+1 & w=0,\\
--1 & w=1,\\
-1 & w=2 .
+2(-1)^g+1 & w=0,
+\\ -1 & w=1,
+\\ 1 & w=2 .
 \end{cases}
 \tag{6}
 ```

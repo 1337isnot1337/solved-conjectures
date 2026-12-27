@@ -101,12 +101,12 @@ Write $`w=|S\cap T|`$, $`t_0=|T\setminus S|`$. Call an open cyclic gap between s
 
 ```math
 \begin{aligned}
-W&=[S=T]-R_0,\\
-R_0&=\begin{cases}
-0&\text{if some occupied gap is followed by a member of }S\cap T,\\
-(-1)^{g_0}&\text{otherwise},
-\end{cases}\\
-Z(X,H)&=[S\subseteq T]+[S\cap T=\varnothing].
+W&=[S=T]-R_0,
+\\ R_0&=\begin{cases}
+0&\text{if some occupied gap is followed by a member of }S\cap T,
+\\ (-1)^{g_0}&\text{otherwise},
+\end{cases}
+\\ Z(X,H)&=[S\subseteq T]+[S\cap T=\varnothing].
 \end{aligned}
 \tag{4}
 ```
@@ -230,8 +230,8 @@ Group $`i=j-1`$ and $`j`$ into a block of radix nine. There $`D`$ has value five
 ```math
 \begin{array}{c|c|c}
 H_{\rm block}&r_{\rm block}&\text{weights in order}\\ \hline
-4&0,1,2,3,4&1,1,2,1,1\\
-6&1,2,3,4,5&1,1,2,1,1.
+4&0,1,2,3,4&1,1,2,1,1
+\\ 6&1,2,3,4,5&1,1,2,1,1.
 \end{array}
 ```
 

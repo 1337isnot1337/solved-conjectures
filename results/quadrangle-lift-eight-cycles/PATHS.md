@@ -69,8 +69,8 @@ with the lists
 
 ```math
 \begin{aligned}
-E_j(s)&=\tau^j\big(a(M+Rs)-a(M+Rt)\big)+a(M+Rt)-a(M),\\
-J_j(s)&=(2s)^{-j}\big(a(M+Rs)-a(M-Rs)\big).
+E_j(s)&=\tau^j\big(a(M+Rs)-a(M+Rt)\big)+a(M+Rt)-a(M),
+\\ J_j(s)&=(2s)^{-j}\big(a(M+Rs)-a(M-Rs)\big).
 \end{aligned}
 ```
 

@@ -7,8 +7,8 @@ This is the scalar polynomial calculation used in [Path moments](https://github.
 ```math
 \begin{aligned}
 E_s&=\frac{-t\,a(M+s)+s\,a(M+t)}{s-t}-a(M),
-& s\in F^\times,\quad t=C/s,\\
-J_d&=\frac{a(M+d)-a(M-d)}{2d},
+& s\in F^\times,\quad t=C/s,
+\\ J_d&=\frac{a(M+d)-a(M-d)}{2d},
 & d\in F^\times .
 \end{aligned}
 ```
