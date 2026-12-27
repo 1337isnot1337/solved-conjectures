@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Growth rate of 1-cross intersecting set pair systems
+
+Claude and Cinna Davis answer [Problem 6 of King, Van Magnan and Palmer](https://arxiv.org/pdf/2609.23891v1#page=5). The largest number of pairs in a 1-cross intersecting system with sets of size at most $`n`$ grows [with a rate strictly below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md).
+
 ## 27 December 2026 — Lean proof of the Alon–Erdős–Holzman–Krivelevich saturation conjecture
 
 A new Lean module proves [the conjecture and the uniform bounds](results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).

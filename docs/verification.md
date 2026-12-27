@@ -122,6 +122,16 @@ For [Bukh’s second-term question](https://github.com/1337isnot1337/solved-conj
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) constructs the required matrices over every field. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) checks the root counts, diagonal and rank, both axes of the eight-by-eight table, and the first case of the induction. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PRIOR-ART.md) for the earlier exponents and special cases. No computation is needed.
 
+## King–Van Magnan–Palmer on 1-cross intersecting set pair systems
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/one-cross-set-pairs/check_matrices.py
+```
+
+It tests the matrices of the proof on known product systems with up to 625 pairs. It does not test the theorem for all systems.
+
 ## Frankl–Pach’s shattered matchings in maximal intersecting families
 
 The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md) and the [proof for sets of size n/2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/SLICE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/REVIEW.md) records who read them. The following check uses only the Python standard library.
