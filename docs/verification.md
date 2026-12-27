@@ -1854,15 +1854,16 @@ The Lean module [`TuranGrowingFacets.lean`](../lean/Conjectures/TuranGrowingFace
 
 ## Strict growth for rectangular density
 
-Run all three commands from the repository root.
+Run these commands from the repository root.
 
 ```sh
 python3 results/bulinski-rectangular-density/check.py
 python3 results/bulinski-rectangular-density/check_rows.py
 python3 -I -B results/bulinski-rectangular-density/check_endpoints.py
+python3 -I -B results/bulinski-rectangular-density/check_shifts.py
 ```
 
-The Lean module [`BulinskiRectangularDensity.lean`](../lean/Conjectures/BulinskiRectangularDensity.lean) proves the growth bound from Bulinski’s truncated Plünnecke inequality and the density comparison, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bulinski-rectangular-density/FORMALIZATION.md). The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [endpoint checker](../results/bulinski-rectangular-density/check_endpoints.py) compares the distribution estimate with exact counts in cyclic groups through order seven and two-row boxes up to width four. It also tests the equality classification in cyclic groups. See the [test ranges and integer bounds](../results/bulinski-rectangular-density/ENDPOINT-COUNTS-REVIEW.md#reproducible-finite-checks). The arguments are independent of the enumerations. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
+The Lean module [`BulinskiRectangularDensity.lean`](../lean/Conjectures/BulinskiRectangularDensity.lean) proves the growth bound from Bulinski’s truncated Plünnecke inequality and the density comparison, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bulinski-rectangular-density/FORMALIZATION.md). The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [endpoint checker](../results/bulinski-rectangular-density/check_endpoints.py) compares the distribution estimate with exact counts in cyclic groups through order seven and two-row boxes up to width four. It also tests the equality classification in cyclic groups. See the [test ranges and integer bounds](../results/bulinski-rectangular-density/ENDPOINT-COUNTS-REVIEW.md#reproducible-finite-checks). A [separate checker](../results/bulinski-rectangular-density/check_shifts.py) tests directed midpoints, prescribed totals with exclusions, and cross-row counts before and after clipping a shift. See the [coverage and expected counts](../results/bulinski-rectangular-density/PAIR-CHECKS.md). The arguments are independent of the enumerations. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
 
 ## Tyomkyn–Uzzell’s question on the number of vertices with twins
 
