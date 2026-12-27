@@ -10273,6 +10273,7 @@ modules=(
   Conjectures.ErdosHananiSignedCesaro.Written
   Conjectures.ErdosHananiSignedCesaro
   Conjectures.KomornikSquarePisot
+  Conjectures.Erdos509QuadraticPowerMaps
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

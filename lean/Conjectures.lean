@@ -2705,3 +2705,4 @@ import Conjectures.ErdosAggregatePowerSums
 import Conjectures.Erdos177EntropyNecessity
 import Conjectures.ErdosHananiSignedCesaro
 import Conjectures.KomornikSquarePisot
+import Conjectures.Erdos509QuadraticPowerMaps
