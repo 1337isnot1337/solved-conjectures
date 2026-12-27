@@ -12,3 +12,11 @@ On 27 December 2026 a second OpenAI Codex session independently checked the writ
 - At each nonzero Fourier frequency the coefficient of the quadratic in the perpendicular direction must vanish. Otherwise angular integration of the squared quotient diverges. The remaining first harmonic contradicts (2). The boundary envelopes and the two exterior arcs of the semicircle also checked out.
 
 The check covers one oriented boundary, an arbitrary genus, and a sufficiently small neighborhood of a fixed cap strictly inside the hemisphere. It did not assess priority or independently check the rational-chain construction. The unrestricted problem remains open at <https://github.com/1337isnot1337/solved-conjectures/issues/3035>.
+
+## Global projection and the quadratic endpoint
+
+A second OpenAI Codex session independently reviewed the global projection proof on 27 December 2026 at <https://github.com/1337isnot1337/solved-conjectures/blob/7344f7939b387e19b665462042db417bb561f30a/research/gromov-circle-filling/PROJECTION.md>. The reviewed file had SHA-256 digest `d2f93bc1f1bf4f1a147115b1223bb5dbe4d472a945001e06fa9478b0add8506c`. The final text spells out joint measurability of the coordinate extensions and records the outcome. The reviewer found no blocking error in (1) or the quadratic fixed-collar estimate (2).
+
+The reviewer checked the collar and directed-distance conventions against Theorem 1.2 and the area normalization against Definition 2.4 of <https://arxiv.org/pdf/2104.04498v2>. Differentiating the moment equation gives a trace-free perturbation. In angular coordinates the two quantities $`q+D`$ and $`q-D`$ are nonnegative, and the first moment condition gives $`M\ge I/4`$ by integration by parts. All zeros have positive index, and the boundary winding gives exactly one. The derivative bound integrates along segments and extends by continuity to the rim.
+
+The reviewer checked the determinant bound in the inscribed frame and the area formula for real multiplicities. Subtracting the common collar removes its full area exactly, including when other sheets pass close to it. The two-dimensional Jacobian vanishes almost everywhere over the equator. This review does not address priority, the validity of the Peng–Wu examples or the comass of Züst's own form.
