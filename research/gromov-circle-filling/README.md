@@ -1,10 +1,30 @@
 # Local filling minimality of a round cap with no genus bound
 
-**Partial result, 27 December 2026.** This is a local theorem for Gromov's circle problem, ProofAtlas rank 254. See <https://www.proofatlas.ai/open-problems/#problem-gromovs-filling-area-conjecture> and <https://github.com/1337isnot1337/solved-conjectures/issues/3035>. An independent mathematical check is recorded in the accompanying review. The neighborhood below depends on the cap. The full hemisphere and arbitrary distant competitors remain open.
+**Partial result, 27 December 2026.** This is a local theorem for Gromov's circle problem, ProofAtlas rank 254. See <https://www.proofatlas.ai/open-problems/#problem-gromovs-filling-area-conjecture> and <https://github.com/1337isnot1337/solved-conjectures/issues/3035>. An independent mathematical check is recorded in the accompanying review. The neighborhood below depends on the cap. The unrestricted hemisphere remains open.
+
+**Global comparison for smaller radii.** The rescaled sine projection gives sharp minimality for spherical disks up to the radius $`R`$ determined by $`R\tan R=\pi/3`$ in $`(0,\pi/2)`$. There is no closeness or topology assumption on the competitor. It also gives the sharp mass bound for real rectifiable currents in this range. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SCALED.md>. The original sine projection, including its global estimates for the full profile space, is at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SINE.md>.
+
+**One-sided systoles.** The conformal extremum theorem at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/FLOW.md> gives a different constraint on possible counterexamples. The squared shortest length of an orientation-reversing loop divided by area has no smooth conformal local maximum outside the projective plane. This still allows singular or degenerating limits.
+
+A comparison on conformal branched covers of the round projective plane uses the odd cycles in the permutations of the sheets along projective lines. It gives the strict one-sided inequality for odd abelian covers of the sphere on which the involution acts on the deck group by inversion. The examples include nonhyperelliptic conformal structures in every odd nonorientable genus at least five. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SHEETS.md>.
+
+In a fixed conformal class, the minimizing density in the relaxed problem has a square-integrable weak derivative. One can represent the density by the mean arclength of a probability distribution of simple loops. A weak geodesic equation holds along almost every loop in the distribution. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SOBOLEV.md>.
+
+A counterexample to the proposed one-sided inequality in the smallest possible odd genus would yield a relaxed minimum in a fixed conformal class. A nonzero holomorphic differential on the orientation cover would then bound its density from below. Almost every loop in the representing probability would belong to a finite collection of free homotopy classes. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/GLOBAL.md>.
+
+Two further restrictions on this possible limiting metric are known from the argument here. Finitely many ordinary cone points in an otherwise smooth metric cannot account for the shortfall in area. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/POINTS.md>. Even without smoothness, the conditional directions would have to violate the angular regularity estimates in <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/ANGLE.md>.
 
 The related proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/PROJECTION.md> extends the projection to the whole circle hull. It gives a quadratic mass error for real rectifiable currents that agree with the hemisphere on a fixed rim collar.
 
 For the specific two-form in Züst’s Theorem 1.1 the quadratic comass estimate fails in both directions. The sharp logarithmic corrections are proved at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/COMASS.md>.
+
+## Extensions beyond the cap proof
+
+The theorem at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SIMPLE.md> gives local volume comparison and equality rigidity for every simple Riemannian surface. Higher dimensions require injectivity of the geodesic two-tensor transform modulo potentials. This includes round caps in every dimension. The competing manifold can be nonorientable. At folds, pairs of identical values cancel by a parity calculation.
+
+The stronger local result at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/MEASURE.md> allows an exceptional set of small volume. Boundary distances must dominate, and the one-sided additive comparison below is required only on the remaining set containing the boundary. Both tolerances depend on the reference metric. It also gives a consequence for weak convergence of degree-one fillings.
+
+The original proof below uses an elementary Fourier argument in place of the general tensor theorem. It applies directly to the equatorial labels on the hemisphere.
 
 ## Statement
 
