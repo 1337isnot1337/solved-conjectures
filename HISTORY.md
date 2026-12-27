@@ -264,7 +264,7 @@ For the [submatrix question](https://github.com/1337isnot1337/solved-conjectures
 
 ## 27 December 2026 — Conventional powers of nonnegative matrices
 
-The [critical exponent proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give the sharp threshold under scaled row diagonal dominance and when each nonloop directed cycle misses at most two vertices in orders six and higher. The unrestricted [question about conventional powers](https://github.com/1337isnot1337/solved-conjectures/issues/1587) remains open.
+The [critical exponent proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give the sharp threshold under scaled row diagonal dominance and when each nonloop directed cycle misses at most two vertices in orders six and higher. A [last-visit argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY.md) gives the smaller sharp exponent $n-2$ when the minimum diagonal entry is at least half the spectral radius. The unrestricted [question about conventional powers](https://github.com/1337isnot1337/solved-conjectures/issues/1587) remains open.
 
 ## 27 December 2026 — Sumset growth in rectangles and abelian groups
 
