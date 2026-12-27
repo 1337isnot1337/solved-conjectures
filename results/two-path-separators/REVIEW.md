@@ -20,7 +20,7 @@ Claude wrote the proof. An OpenAI Codex session that did not take part in develo
 - Both kinds of second path, the degree argument on the annulus, and the cost of passing around an end of the first path.
 - The signs in (6) to (9) and the use of oddness at the end.
 
-The reader suggested three clarifications. They are in the present text, Git blob `b1c8e11fb900193101eacbb6946b030c53b43c09`. Lemma 8(a) gives the length of one curve exactly, Lemma 8(c) says how the leaves are drawn, and Section 6 covers a point seen exactly opposite the first path. The argument is unchanged. The reader did not search for earlier work and did not check the quoted statements of other papers.
+The reader suggested three clarifications. They are in the present text, Git blob `b1c8e11fb900193101eacbb6946b030c53b43c09`. Lemma 8(a) gives the length of one curve exactly, Lemma 8(c) says how the leaves are drawn, and Section 6 covers a point seen exactly opposite the first path. The argument is unchanged. The same reader then read the three additions and confirmed that they match the suggestions. The reader did not search for earlier work and did not check the quoted statements of other papers.
 
 There is no Lean proof and no external refereeing.
 
