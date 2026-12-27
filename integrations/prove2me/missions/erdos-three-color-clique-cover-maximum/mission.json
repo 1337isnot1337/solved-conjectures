@@ -1,0 +1,62 @@
+{
+  "name": "Monochromatic clique covers of three-coloured complete graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosThreeColorCliqueCover.eventual_maximum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosThreeColorCliqueCover",
+      "title": "Monochromatic edge covers and the five-part colouring",
+      "file": "Definitions/Def_Prove2MeErdosThreeColorCliqueCover.lean",
+      "natural_language_statement": "Use three colours on unordered pairs of n vertices. Diagonal values have no effect. The cover number is the fewest monochromatic cliques of at least two vertices whose edges cover every pair. Overlap is allowed. In the five-part form the nonempty parts differ in size by at most one. Up to permuting colours, edges inside parts are green. The parts lie in cyclic order, with red edges between consecutive parts and blue edges across diagonals. Some edges between parts may be changed to green. These changes form a matching between each pair of parts and no green triangle meets three distinct parts.\n\nD. de Caen, P. Erdős, N. J. Pullmann and N. C. Wormald, Extremal clique coverings of complementary graphs (1986), concluding remarks, pp. 313–314, <https://users.renyi.hu/~p_erdos/1986-06.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Monochromatic clique covers of three-coloured complete graphs, https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/PROOF.md (problem source, D. de Caen, P. Erdős, N. J. Pullmann and N. C. Wormald, Extremal clique coverings of complementary graphs (1986), concluding remarks, pp. 313–314, https://users.renyi.hu/~p_erdos/1986-06.pdf#page=5)",
+      "tags": [
+        "graph-theory",
+        "edge-coloring",
+        "clique-cover"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "56aaf4339a549938d00092fc0c5556f16afde777409b357b5a934d9c2a9f0f05"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosThreeColorCliqueCover.eventual_maximum",
+      "title": "Monochromatic clique covers of three-coloured complete graphs",
+      "file": "missions/erdos-three-color-clique-cover-maximum/goal.lean",
+      "natural_language_statement": "For every sufficiently large integer n, every three-colouring of the edges of the complete graph on n vertices has cover number at most ⌊2n²/5⌋ + 5, and at least one colouring attains that value.\n\nD. de Caen, P. Erdős, N. J. Pullmann and N. C. Wormald, Extremal clique coverings of complementary graphs (1986), concluding remarks, pp. 313–314, <https://users.renyi.hu/~p_erdos/1986-06.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Monochromatic clique covers of three-coloured complete graphs, https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/PROOF.md (problem source, D. de Caen, P. Erdős, N. J. Pullmann and N. C. Wormald, Extremal clique coverings of complementary graphs (1986), concluding remarks, pp. 313–314, https://users.renyi.hu/~p_erdos/1986-06.pdf#page=5)",
+      "tags": [
+        "graph-theory",
+        "edge-coloring",
+        "clique-cover"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "74f4c0872128bc65d2b05883bfa1fa2800a684ec296cbcc64a62a8ace3d56d22"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosThreeColorCliqueCover.eventual_equality_iff",
+      "title": "Every extremal three-colouring has the five-part form",
+      "file": "missions/erdos-three-color-clique-cover-maximum/erdos-three-color-clique-cover-equality.lean",
+      "natural_language_statement": "For every sufficiently large integer n, a three-colouring of the edges of the complete graph has cover number ⌊2n²/5⌋ + 5 if and only if it has the five-part form.\n\nD. de Caen, P. Erdős, N. J. Pullmann and N. C. Wormald, Extremal clique coverings of complementary graphs (1986), concluding remarks, pp. 313–314, <https://users.renyi.hu/~p_erdos/1986-06.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Monochromatic clique covers of three-coloured complete graphs, https://github.com/1337isnot1337/solved-conjectures/blob/319004a2b3c9b24f5b8c09a32a7a782e9db91d5d/research/erdos-three-colour-clique-covers/PROOF.md (problem source, D. de Caen, P. Erdős, N. J. Pullmann and N. C. Wormald, Extremal clique coverings of complementary graphs (1986), concluding remarks, pp. 313–314, https://users.renyi.hu/~p_erdos/1986-06.pdf#page=5)",
+      "tags": [
+        "graph-theory",
+        "edge-coloring",
+        "clique-cover"
+      ],
+      "readback": "erdos-three-color-clique-cover-equality-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6cde092e92f54cf5fb4af0d2d544b037c9dfe67d6614df6350d30928fcf1421a"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeErdosThreeColorCliqueCover.eventual_equality_iff"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Periodic tilings below the conjectured Erdős–Rogers star number",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosRogersStarNumber.tiling_star_bounds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosRogersStarNumber",
+      "title": "Locally finite tilings and the star number",
+      "file": "Definitions/Def_Prove2MeErdosRogersStarNumber.lean",
+      "natural_language_statement": "A tiling of Euclidean n-space is a set of closed convex sets with nonempty interiors that cover space and have pairwise disjoint interiors. Require a common upper bound on their diameters and only finitely many tiles meeting any compact set. A tile counts every tile intersecting it, including itself and all boundary contacts. A bound on the star number applies to every one of these counts.\n\nP. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies (1964), p. 41, <https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/REVIEW.md>\n\nSix-dimensional construction and extension to all higher dimensions, <https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/SIX.md>",
+      "source": "OpenAI Codex and Cinna Davis, Periodic tilings below the conjectured Erdős–Rogers star number, https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/PROOF.md (problem source, P. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies (1964), p. 41, https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1)",
+      "tags": [
+        "convex-geometry",
+        "tilings",
+        "coverings"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "0e318f9f5fc5da041d95b967144763c3e97849ca95e0bded1048def4e06d4190"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosRogersStarNumber.tiling_star_bounds",
+      "title": "Periodic tilings below the conjectured Erdős–Rogers star number",
+      "file": "missions/erdos-rogers-star-number/goal.lean",
+      "natural_language_statement": "For every n ≥ 6 there is such a tiling with star number at most 124 · 2^(n−6) − 1. Also, if r ≥ 1 and 0 ≤ t < 8 are integers, there is such a tiling in dimension 8r+t with star number at most an integer k satisfying 12(k+1) ≤ 169 · 2^t · 204^r.\n\nP. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies (1964), p. 41, <https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/REVIEW.md>\n\nSix-dimensional construction and extension to all higher dimensions, <https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/SIX.md>",
+      "source": "OpenAI Codex and Cinna Davis, Periodic tilings below the conjectured Erdős–Rogers star number, https://github.com/1337isnot1337/solved-conjectures/blob/d21540a25298e4181ae62fc9414b29fb471234ca/research/erdos-rogers-star-number/PROOF.md (problem source, P. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies (1964), p. 41, https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1)",
+      "tags": [
+        "convex-geometry",
+        "tilings",
+        "coverings"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "6e0e5fa9f801579b717ba6f347afddf9ae29209ef020f2f143c324cb98ed795a"
+    }
+  ]
+}

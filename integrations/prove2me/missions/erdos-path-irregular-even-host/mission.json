@@ -1,0 +1,62 @@
+{
+  "name": "Induced embeddings in path irregular graphs for each even length",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosPathIrregular.even_induced_host",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosPathIrregular",
+      "title": "Path lengths and degree comparisons in a connected host",
+      "file": "Definitions/Def_Prove2MeErdosPathIrregular.lean",
+      "natural_language_statement": "A finite simple graph is k-path irregular if k ≥ 1, the graph is connected and every simple path with exactly k edges has endpoints of unequal degrees in that graph. Paths may have chords. An induced embedding is an injection preserving adjacency and nonadjacency.\n\nY. Alavi, A. J. Boals, G. Chartrand, O. R. Oellermann and P. Erdős, K-Path Irregular Graphs (1988), Problem 3 on p. 209, <https://users.renyi.hu/~p_erdos/1988-15.pdf#page=9>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Induced embeddings in path irregular graphs for each even length, https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/PROOF.md (problem source, Y. Alavi, A. J. Boals, G. Chartrand, O. R. Oellermann and P. Erdős, K-Path Irregular Graphs (1988), Problem 3 on p. 209, https://users.renyi.hu/~p_erdos/1988-15.pdf#page=9)",
+      "tags": [
+        "graph-theory",
+        "induced-subgraphs",
+        "graph-embeddings"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "86804c64b98b650a68035aa3843befe8acc5200ccc70b71f7cd6ba2f3268f5a6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosPathIrregular.even_induced_host",
+      "title": "Induced embeddings in path irregular graphs for each even length",
+      "file": "missions/erdos-path-irregular-even-host/goal.lean",
+      "natural_language_statement": "For each even integer k ≥ 2 and each finite simple graph G, there exists a finite connected simple graph H containing an induced copy of G such that H is k-path irregular.\n\nY. Alavi, A. J. Boals, G. Chartrand, O. R. Oellermann and P. Erdős, K-Path Irregular Graphs (1988), Problem 3 on p. 209, <https://users.renyi.hu/~p_erdos/1988-15.pdf#page=9>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Induced embeddings in path irregular graphs for each even length, https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/PROOF.md (problem source, Y. Alavi, A. J. Boals, G. Chartrand, O. R. Oellermann and P. Erdős, K-Path Irregular Graphs (1988), Problem 3 on p. 209, https://users.renyi.hu/~p_erdos/1988-15.pdf#page=9)",
+      "tags": [
+        "graph-theory",
+        "induced-subgraphs",
+        "graph-embeddings"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "3828246ccd65ec10b6fb20df83fd106e9e90e24edfb942abc0e51b1a8ce59685"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosPathIrregular.simultaneous_induced_host",
+      "title": "One induced host for an even length and all specified odd lengths",
+      "file": "missions/erdos-path-irregular-even-host/erdos-path-irregular-simultaneous-host.lean",
+      "natural_language_statement": "For each integer t ≥ 2 and each finite simple graph G, one finite connected simple graph H containing an induced copy of G is 2t-path irregular and is k-path irregular for every positive odd k ≤ 3t−2.\n\nY. Alavi, A. J. Boals, G. Chartrand, O. R. Oellermann and P. Erdős, K-Path Irregular Graphs (1988), Problem 3 on p. 209, <https://users.renyi.hu/~p_erdos/1988-15.pdf#page=9>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Induced embeddings in path irregular graphs for each even length, https://github.com/1337isnot1337/solved-conjectures/blob/77a22c0c438ed05fea5078ca66107d3f8351af06/research/erdos-irregular-path-hosts/PROOF.md (problem source, Y. Alavi, A. J. Boals, G. Chartrand, O. R. Oellermann and P. Erdős, K-Path Irregular Graphs (1988), Problem 3 on p. 209, https://users.renyi.hu/~p_erdos/1988-15.pdf#page=9)",
+      "tags": [
+        "graph-theory",
+        "induced-subgraphs",
+        "graph-embeddings"
+      ],
+      "readback": "erdos-path-irregular-simultaneous-host-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "235bce03d3814be5088b216ca7f189d25af0c38539a9250003ab7cd65167d2b4"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeErdosPathIrregular.simultaneous_induced_host"
+  ]
+}

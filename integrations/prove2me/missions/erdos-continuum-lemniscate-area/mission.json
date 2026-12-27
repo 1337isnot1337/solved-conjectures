@@ -1,0 +1,43 @@
+{
+  "name": "Area of polynomial lemniscates with zeros in a continuum",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosContinuumLemniscateArea.quadratic_area_bounds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosContinuumLemniscateArea",
+      "title": "Transfinite diameter and planar area",
+      "file": "Definitions/Def_Prove2MeErdosContinuumLemniscateArea.lean",
+      "natural_language_statement": "A continuum is a compact connected subset of the complex plane. Here it contains at least two points. Its transfinite diameter is the limit, as m tends to infinity, of the largest geometric mean of the pairwise distances among m points in the set. For n roots, with repetitions allowed, take the planar Lebesgue measure of the set where the product of the distances to the roots is at most one.\n\nP. Erdős, Extremal problems on polynomials (1976), p. 348, Section 2, <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Area of polynomial lemniscates with zeros in a continuum, https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials (1976), p. 348, Section 2, https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2)",
+      "tags": [
+        "lemniscates",
+        "logarithmic-capacity",
+        "complex-analysis"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "99b4a30d352fd177f61f28e07c579da8e1148ae6b5a3c0bb018774f1248dc839"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosContinuumLemniscateArea.quadratic_area_bounds",
+      "title": "Area of polynomial lemniscates with zeros in a continuum",
+      "file": "missions/erdos-continuum-lemniscate-area/goal.lean",
+      "natural_language_statement": "There are positive absolute constants a and b such that for every 0 < c < 1 and every positive degree, every tuple of roots in any continuum of transfinite diameter 1−c gives area at least a c². The real segment [−2(1−c),2(1−c)] has that transfinite diameter and admits some positive degree and tuple of roots with area at most b c².\n\nP. Erdős, Extremal problems on polynomials (1976), p. 348, Section 2, <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Area of polynomial lemniscates with zeros in a continuum, https://github.com/1337isnot1337/solved-conjectures/blob/9a751af90e1ac39717b11c9b490ec963a95e2828/research/erdos-continuum-lemniscate-area/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials (1976), p. 348, Section 2, https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2)",
+      "tags": [
+        "lemniscates",
+        "logarithmic-capacity",
+        "complex-analysis"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "01268fe3d257ff11b67a4876e360f4c5c35003b37ea37fc3dfbd6f03399d428c"
+    }
+  ]
+}
