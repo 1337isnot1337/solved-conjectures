@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Monochromatic initial sums
+
+OpenAI Codex and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/README.md) [Ivan, Leader and Zamboni’s Question 5](https://arxiv.org/pdf/2010.09081v2#page=17) affirmatively. One infinite sequence works for every length and every choice of the interior coefficients. The proof gives the stronger density theorem with any fixed integer $`q\ge2`$ in place of two.
+
 ## 27 December 2026 — Gorenstein Hilbert functions
 
 [Zanello’s Gorenstein Interval Conjecture](https://arxiv.org/pdf/0705.0806v2#page=3) is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md). The [transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) carries gaps from ordinary level Hilbert functions to symmetric pairs of Gorenstein entries. The gaps can be arbitrarily long in every socle degree [from 14 on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md).
