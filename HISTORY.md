@@ -1,8 +1,8 @@
 # History
 
-## 27 December 2026 — Asymptotics for Cameron’s biplane problem
+## 27 December 2026 — Word-representability of de Bruijn graphs
 
-Claude and Cinna Davis determine the [least number of blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/README.md) in Cameron’s 1999 extremal problem, raised by Gutin, up to a factor tending to one. The answer is $`(1+o(1))n`$, where the best upper bound was $`(2+o(1))n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/PROOF.md) merges small pieces from many lines of an affine plane into few large blocks. The exact value remains open.
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) a [question of Huang, Kitaev and Pyatkin](https://doi.org/10.1016/j.dam.2023.12.017) on de Bruijn graphs whose words have consecutive letters at least $`m`$ apart. Their sufficient condition for word-representability is also necessary for words of length three. It is not necessary for any longer length, because all of these graphs are then word-representable. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) for length at least four is by hand. Length three uses a computer-checked calculation. Petyuk’s related conjecture had already been refuted by others in November 2026.
 
 ## 27 December 2026 — Sublinear rank with distinct integer labels
 
@@ -43,6 +43,10 @@ Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/
 ## 27 December 2026 — Turán numbers of graph expansions
 
 Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) [Conjecture 4.4 of Gerbner, Tompkins and Zhou](https://arxiv.org/pdf/2410.07455#page=11). It gives the asymptotic number of hyperedges when both the expansion of a graph $`G`$ with $`\chi(G) \gt r`$ and $`s+1`$ disjoint edges are forbidden, for large fixed $`s`$. Cliques were known. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) also bounds the answer from both sides for every graph with $`\chi(G) \gt r`$.
+
+## 27 December 2026 — Asymptotics for Cameron’s biplane problem
+
+Claude and Cinna Davis determine the [least number of blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/README.md) in Cameron’s 1999 extremal problem, raised by Gutin, up to a factor tending to one. The answer is $`(1+o(1))n`$, where the best upper bound was $`(2+o(1))n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/PROOF.md) merges small pieces from many lines of an affine plane into few large blocks. The exact value remains open.
 
 ## 27 December 2026 — Small maximal matchings and independent domination
 

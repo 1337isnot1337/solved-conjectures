@@ -6,7 +6,7 @@ Claude and Cinna Davis · 27 December 2026
 
 **Known before.** $`n\le m\le(2+o(1))n`$, and $`m=n`$ exactly when there is a biplane on $`n`$ points (Cameron).
 
-**Result.** $`m=(1+o(1))n`$. More generally, for every fixed $`\lambda\ge2`$ the least number of blocks on $`n`$ points with pairwise intersections at most $`\lambda`$ and every pair of points in at least $`\lambda`$ blocks is $`(1+o(1))n`$.
+**Result.** $`m=(1+o(1))n`$. More generally, for every fixed integer $`\lambda\ge2`$ the least number of blocks on $`n`$ points with pairwise intersections at most $`\lambda`$ and every pair of points in at least $`\lambda`$ blocks is $`(1+o(1))n`$.
 
 **Scope.** This is the asymptotic value. The exact value for every $`n`$ is not determined. It contains the open question whether infinitely many biplanes exist.
 
@@ -32,6 +32,6 @@ Claude and Cinna Davis · 27 December 2026
 | 11 | 2 | 7,320 | 31,230 | `11 2 2 20000 1 OUT` |
 | 11 | 2 | 7,000 | 30,484 | `11 2 2 20000 1 OUT 7000` |
 
-All twelve systems pass the check. The arguments are $`r`$, $`\lambda`$, the part size $`k`$, the number of labels $`J`$, the random seed, the output file and, for fewer than $`(r^4-1)/\lambda`$ points, the number of points $`n`$. Deleting one block or adding one point to a block of the 1,200-point system makes the check fail, as it should.
+All twelve systems pass the check. The arguments are $`r`$, $`\lambda`$, the part size $`k`$, the number of labels $`J`$, the random seed, the output file and, for fewer than $`(r^4-1)/\lambda`$ points, the number of points $`n`$. Three altered copies of a 1,200-point system fail the check, as they should: one with a block deleted, one with a point added to a block, and one with a block repeated in a different order of its points.
 
 **Status.** Written proof with two independent internal reviews. Not formalized in Lean. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3256).
