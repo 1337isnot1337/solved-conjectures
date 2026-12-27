@@ -2,10 +2,10 @@
 
 The [scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) records the catalogue results verified by the submissions below.
 
-The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 204 completed missions at 05:24 UTC on 27 December 2026. Prove2Me verified 208 solutions for those goals, covering 198 catalogue entries. Four goals have two solutions each. The archive also includes 55 proofs of other mission statements and 41 proofs of dependencies.
+The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 206 completed missions at 09:24 UTC on 27 December 2026. Prove2Me verified 210 solutions for those goals, covering 200 catalogue entries. Four goals have two solutions each. The archive also includes 55 proofs of other mission statements and 41 proofs of dependencies.
 
 - [First 130 goals](GOALS.md) and [70 more goals](GOALS-20261226.md)
-- [Four goals added on 27 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md)
+- [Six goals added on 27 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md)
 - [Supporting statements](SIDE-PROOFS.md) and [imported lemmas](SUPPORT.md)
 - [Other Lean sources and independent checks](OTHER-SOURCES.md)
 - [Proofs checked directly against the mission definitions](#proofs-checked-against-the-mission-definitions)
@@ -18,7 +18,7 @@ Prove2Me verified the submissions with Lean 4.33.1 and [Mathlib 0df444a](https:/
 
 - [Formalpedia](formalpedia/) preserves the exact paths and bytes of 77 goal solutions, 34 supporting solutions and their imported modules from the [19 December export](https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a). We checked the file hashes against that revision and selected solutions marked `ACCEPTED`. The export adds a metadata header and rewrites imports to include the theorem’s directory prefix. Dates in the indexes and on result pages give the UTC acceptance date. A header may show an earlier creation date.
 - [Live proofs](live/) contains 128 goal proofs, [55 side proofs](live/side/) and seven lemmas for Lassalle, ordered crowns and restricted two-stamp bases. The files preserve the platform imports, comments and layout. We compared all 190 files byte for byte with the accepted submissions. These include 57 files first saved from public proof panels on 22 December. The submission links now identify the exact records behind those panels. The [mission definitions](../prove2me/Definitions/) give the local notation.
-- Three [submissions by @garyholm](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) reuse Jaaaayden’s existing files. Replacing just the final theorem name with `solution` reproduces the accepted bytes in each case.
+- Five [submissions by @garyholm](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) reuse Jaaaayden’s existing files. All five rename the final theorem to `solution`. That is the only change for the simplex, Soukup and Wang–Yang proofs. The matrix-ring submission also adds `universe u`. The third-largest-terminal submission also changes one word in a comment.
 - Read each solution on its own. Multiple submissions declare `solution`. A `Theorems/` file is a statement with a placeholder, paired with a separate proof or an upstream theorem record in the [dependency guide](SUPPORT.md). This source archive is separate from the build of the 80 proofs below.
 
 The [Prove2Me terms](https://prove2.me/terms) and [Formalpedia license](https://github.com/prove2me/formalpedia/blob/919d330fa98a790175cff0dde487f3b2602b875f/LICENSE) cover public contributions under [Apache 2.0](LICENSE). Retain earlier notices as well, including the [MIT license](../../LICENSE) for code from this repository the [MIT notice for farilyaz’s certificate](live/NOTICE.farilyaz) and the [Left to Solve notice](live/NOTICE.open-math-agents). OpenAI Codex and Cinna Davis maintain this collection. Credit the authors of each argument and formalization you use.

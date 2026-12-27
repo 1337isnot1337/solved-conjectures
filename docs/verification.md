@@ -4,6 +4,10 @@
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) has two independent parts, the exact monotone maximum and the growth rate for general drawings. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) record the digests that were read, an exhaustive check of the monotone formulas for at most five vertices and a random test of the main lemma. Neither computation is a step of the proof. It has no Lean verification.
 
+## Distel and coauthors on blowups of graphs of bounded pathwidth
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
@@ -902,6 +906,10 @@ Run `python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verif
 ## APN distance from the binary inverse
 
 The Lean module [`APNInverseDistance.lean`](../lean/Conjectures/APNInverseDistance.lean) proves the bounds from two special cases of Weil’s bound as explicit hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/apn-inverse-distance/FORMALIZATION.md). Run `python3 -I -B results/apn-inverse-distance/check.py` from the repository root. The [verifier](../results/apn-inverse-distance/check.py) checks the Kloosterman maxima, triple counts and forced pairs for the finite part of the [proof](../results/apn-inverse-distance/PROOF.md). It requires only the Python standard library. The character-sum and counting arguments are written. See [scope and sources](../results/apn-inverse-distance/REVIEW.md).
+
+## Matrix preimages of large sets
+
+The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) uses a uniform density bound in (6) and a fixed compact minimal left ideal in (8). Check how the diagonal rows and the extra grid transfer both conclusions to the input variables. In the [strong centrality proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), the interval selector is constant on each minimal left ideal, and the obstruction uses every nonzero relation among distinct rows. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) distinguishes the rank question from Question 4.11. Both proofs are written, with no computational certificate or Lean verification.
 
 ## Finite sums and image maximality
 
@@ -2284,6 +2292,10 @@ The first three scripts check the earlier constructions, including every five-ve
 ## Fixed off-diagonal Ramsey numbers
 
 Run `python3 results/off-diagonal-ramsey-order/check_smoothing.py`, `python3 results/off-diagonal-ramsey-order/check_projection.py` and `python3 -B results/off-diagonal-ramsey-order/check_flags.py` with Python 3.12 and assertions enabled. They check Poisson identities numerically, finite covariance and ordering examples, projective cuts, incidences, subspace intersections, weighted variance, group thinning, restrictions to earlier neighborhoods and the label separation argument on small examples. See the [written proof](../results/off-diagonal-ramsey-order/proof.md) and the [scope of the tests](../results/off-diagonal-ramsey-order/review.md).
+
+## Krill’s problems on trees and the κ-Erdős–Pósa property
+
+Compare [Problems 1.13 to 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md). In Lemma 2.2, check that the greedy choice of children also works at limit stages. In Theorem 5.2, check the case of singular size, where the closures are taken for different cardinals. In Section 7, check that the least moved ordinal is regular and has the stated property. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
 
 ## Soukup’s complementary graph products
 

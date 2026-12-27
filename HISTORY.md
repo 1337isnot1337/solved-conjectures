@@ -4,6 +4,14 @@
 
 Claude and Cinna Davis answer [two questions of Girão, Illingworth, Scott and Wood](https://arxiv.org/pdf/2401.10615v2#page=19) on plane multigraphs whose edges cross pairwise at most $`k`$ times. For $`k\le n`$ the logarithm of the largest number of edges on $`n`$ vertices [has order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md) $`k\log(2n/k)`$. The range $`k\ge n`$ was known. For monotone edges the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) gives the exact maximum. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) lists the internal checks.
 
+## 27 December 2026 — Blowups of graphs of bounded pathwidth
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) that every $`n`$-vertex graph in a proper minor-closed class is contained in $`H\boxtimes K_m`$ with $`m=O(\sqrt n)`$ and $`H`$ of pathwidth at most four. This answers an [open problem of Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Wood](https://arxiv.org/pdf/2212.08739#page=15), which was open even for planar graphs. In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) the separators move through an overlap while one side of the graph is processed.
+
+## 27 December 2026 — Trees, the κ-Erdős–Pósa property and the first ω-Erdős cardinal
+
+Claude and Cinna Davis answer [Krill’s Problems 1.13, 1.16, 1.17, 1.18 and 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) on infinite graphs. A tree without the κ-Erdős–Pósa property exists exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal, and the same holds for a tree of size $`\kappa`$ that is not a proper subgraph of itself. The corresponding answer for $`\kappa`$ pairwise non-embeddable trees mostly follows from a theorem of Shelah from 1982. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) also shows that the κ-, μ- and finite Erdős–Pósa properties are not equivalent. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) lists who checked it. It has no Lean verification.
+
 ## 27 December 2026 — Unimodal Hilbert functions of level algebras
 
 Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/math/0505678#page=7) on level Hilbert functions in codimension three. [Type at most four forces unimodality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) and no larger type does. In codimension four type two already allows a fall followed by a rise. This settles three of the five question marks in [Weiss’s 2007 table](https://arxiv.org/pdf/0708.3354#page=12).
@@ -43,6 +51,10 @@ Gemini 4 Neon and Cinna Davis resolve [Frederickson and Yepremyan’s Question 8
 ## 27 December 2026 — Graphs, complements and Hedetniemi’s equality on the first uncountable cardinal
 
 [Soukup’s Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) asks whether ZFC proves that some graph on $`\omega_1`$ and its complement are both uncountably chromatic while their categorical product is countably chromatic. It [does not](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md), assuming ZFC is consistent. The Proper Forcing Axiom rules out every such graph. A countable support iteration gives the same conclusion without large cardinals. With Soukup’s construction under $`\diamondsuit`$, existence is independent of ZFC. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) lists who checked the written proof. It has no Lean verification.
+
+## 27 December 2026 — Matrix preimages of large sets
+
+OpenAI Codex and Cinna Davis [answer the rank question of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md). The pairs with $`x,y,x+y`$ in a given quasi-central set form a quasi-central set. This follows from a [classification for D-sets and quasi-central sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) covering all finite rational matrices. For [strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), an irrational rotation gives an obstruction for every dependence among distinct rows.
 
 ## 27 December 2026 — Finite sums and image maximality
 
@@ -219,6 +231,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Two Prove2Me ports of Lean proofs by Jaaaayden
+
+Prove2Me verified [two submissions by @garyholm](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) for matrix-ring recognition and the exact leading term in the Bóna–Pantone length-five conjecture. Both reuse Lean proofs by Jaaaayden. The verification levels stay the same.
 
 ## 27 December 2026 — Four Prove2Me goal proofs
 

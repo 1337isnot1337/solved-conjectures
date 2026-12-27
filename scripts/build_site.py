@@ -372,6 +372,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",
     "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
     "Achour’s saturation conjecture": "achour-saturation",
@@ -705,6 +706,7 @@ STATUS_LABEL_SLUGS = {
     "Xie–Xu for two successive matroid quotients": "xie-xu-matroid-quotients",
     "Erdős–Lovász Property B problem": "erdos-901-property-b",
     "Fixed off-diagonal Ramsey numbers": "off-diagonal-ramsey-order",
+    "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
     "Balan–Jiang factorization constant": "balan-jiang-factorization",
     "Sharp GTZ bound for six equal-norm rows": "gtz-real-submatrices",
@@ -810,6 +812,7 @@ STATUS_LABEL_SLUGS = {
     "Jeffries’s hypertournament conjecture": "jeffries-hypertournaments",
     "Mauldin’s matrix-ring dimension problem": "mauldin-matrix-subrings",
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+    "Hindman–Strauss on matrix preimages of large sets": "hindman-strauss-largeness",
     "Hindman–Leader–Strauss on finite sums and image maximality": "hindman-leader-strauss-consecutive-triples",
     "Ivan–Leader–Zamboni on monochromatic initial sums": "ivan-leader-zamboni-initial-sums",
     "Ackelsberg–Richter’s density sumset stability problem": "ackelsberg-richter-density-stability",
