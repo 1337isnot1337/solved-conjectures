@@ -1,0 +1,43 @@
+{
+  "name": "Singular radii of power series with exponential gaps",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosRenyiSingularRadii.one_singular_radius",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosRenyiSingularRadii",
+      "title": "Exponents, partial sums and singular radii",
+      "file": "Definitions/Def_Prove2MeErdosRenyiSingularRadii.lean",
+      "natural_language_statement": "Start the strictly increasing exponents at n₀ = 0 and the series at j = 1. For an analytic function in the unit disc, a direction ξ on the unit circle is singular when |G(ru)| is unbounded with 0 < r < 1 and u ranging over each neighbourhood of ξ on the unit circle.\n\nP. Erdős and A. Rényi, On singular radii of power series, p. 167, <https://users.renyi.hu/~p_erdos/1958-11.pdf#page=9>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d9388d66bde649911133f22a640479c8727a45a0/research/erdos-renyi-singular-radii/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d9388d66bde649911133f22a640479c8727a45a0/research/erdos-renyi-singular-radii/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Singular radii of power series with exponential gaps, https://github.com/1337isnot1337/solved-conjectures/blob/d9388d66bde649911133f22a640479c8727a45a0/research/erdos-renyi-singular-radii/PROOF.md (problem source, P. Erdős and A. Rényi, On singular radii of power series, p. 167, https://users.renyi.hu/~p_erdos/1958-11.pdf#page=9)",
+      "tags": [
+        "analysis",
+        "power-series",
+        "complex-analysis"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e48d8d91709d25286c64efb5ad74f390dcd8993dd9fb56d541bde8352cfa8d9e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosRenyiSingularRadii.one_singular_radius",
+      "title": "Singular radii of power series with exponential gaps",
+      "file": "missions/erdos-renyi-singular-radii/goal.lean",
+      "natural_language_statement": "For every real η > 1 there is such a sequence with nₖ₊₁−nₖ > η^(k+1) for every k ≥ 0 and nₖ^(1/k) tending to η. The infimum of (nₖ−nⱼ)^(1/(k−j)) over 1 ≤ j and j+m < k tends to η as m tends to infinity. The series ∑ z^(nⱼ)/j converges unconditionally inside the unit disc and uniformly on compact subsets of the closed disc avoiding 1. Its sum is analytic and unbounded inside, with 1 as its only singular radius.\n\nP. Erdős and A. Rényi, On singular radii of power series, p. 167, <https://users.renyi.hu/~p_erdos/1958-11.pdf#page=9>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d9388d66bde649911133f22a640479c8727a45a0/research/erdos-renyi-singular-radii/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d9388d66bde649911133f22a640479c8727a45a0/research/erdos-renyi-singular-radii/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Singular radii of power series with exponential gaps, https://github.com/1337isnot1337/solved-conjectures/blob/d9388d66bde649911133f22a640479c8727a45a0/research/erdos-renyi-singular-radii/PROOF.md (problem source, P. Erdős and A. Rényi, On singular radii of power series, p. 167, https://users.renyi.hu/~p_erdos/1958-11.pdf#page=9)",
+      "tags": [
+        "analysis",
+        "power-series",
+        "complex-analysis"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c1e15f081a65af237d1241edc82865461ee9c038de14c10f3c248e340702f1ac"
+    }
+  ]
+}

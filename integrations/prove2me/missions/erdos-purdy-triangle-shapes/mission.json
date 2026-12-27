@@ -1,0 +1,44 @@
+{
+  "name": "The largest family of congruent or similar triangles in even dimensions",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosPurdyTriangleShapes.eventual_maxima_in_even_dimensions",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosPurdyTriangleShapes",
+      "title": "Triangle classes, circle sizes and the exceptional six-dimensional score",
+      "file": "Definitions/Def_Prove2MeErdosPurdyTriangleShapes.lean",
+      "natural_language_statement": "Count unordered noncollinear triples on n distinct sites in Euclidean dimension 2r, with one common sorted length triple (congruence) or its positive multiples (similarity). For r nonnegative integers uᵢ summing to n put R = ∑ uᵢuⱼuₗ + ∑ᵢ (uᵢ − 1{4 does not divide uᵢ})(n−uᵢ), summing the first term over i < j < l. Set A₀ = R + ∑ᵢ (4⌊uᵢ/12⌋ + max(0,(uᵢ mod 12)−8)). For n = 12k + σj, σ = ±1, put m = 4k, h = σj and E = m³ + (6+h)m² + 4hm + 1{j=3}(4−2σ) − 16p, where p is the least prime factor of composite k.\n\nP. Erdős and G. Purdy, Some extremal problems in geometry, p. 251, Section 4, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The largest family of congruent or similar triangles in even dimensions, https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/PROOF.md (problem source, P. Erdős and G. Purdy, Some extremal problems in geometry, p. 251, Section 4, https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6)",
+      "tags": [
+        "triangles",
+        "euclidean-geometry",
+        "extremal-geometry"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "8df5cc27ed0507569ea4963311e9235db75808df7be349e9e5a73fd419cb9dc8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosPurdyTriangleShapes.eventual_maxima_in_even_dimensions",
+      "title": "The largest family of congruent or similar triangles in even dimensions",
+      "file": "missions/erdos-purdy-triangle-shapes/goal.lean",
+      "natural_language_statement": "For each r ≥ 3 and all sufficiently large n, the congruence maximum over sets and triangle types equals max R and requires equilateral triangles. Let A = max A₀, the attained equilateral similarity maximum. The unrestricted similarity maximum S is attained. All maximizing triangles are equilateral if S = A and none are equilateral otherwise. If r ≥ 4 then S = A. For r = 3 and n = 12k + σj with 0 ≤ j ≤ 6, one has S > A exactly when k is composite and 1 ≤ j ≤ 3. In that case S = E. Otherwise S = A.\n\nP. Erdős and G. Purdy, Some extremal problems in geometry, p. 251, Section 4, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The largest family of congruent or similar triangles in even dimensions, https://github.com/1337isnot1337/solved-conjectures/blob/a97aeb8be3183ad48b75225f0ebb6efca10a5a16/research/erdos-purdy-triangle-shapes/PROOF.md (problem source, P. Erdős and G. Purdy, Some extremal problems in geometry, p. 251, Section 4, https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6)",
+      "tags": [
+        "triangles",
+        "euclidean-geometry",
+        "extremal-geometry"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "39536228d0309ce849ebdb53eb8369c13ede213b403b95e945ec07b839f8c560"
+    }
+  ]
+}
