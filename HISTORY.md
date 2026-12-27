@@ -4,6 +4,10 @@
 
 The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
 
+## 27 December 2026 — The optimal power for harmonic overshoots
+
+OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
+
 ## 27 December 2026 — Rosen’s greedy pair count (Erdős 954)
 
 The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
@@ -73,6 +77,10 @@ The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 ## 27 December 2026 — Lifting projective covers in characteristic two
 
 Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
+
+## 27 December 2026 — A square-root saving for cycle sets
+
+The [new upper bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/README.md) is $`f(n)\le 2^{n-\Omega(\sqrt n)}`$. It removes the logarithmic loss in Nenadov’s estimate and gives the optimal exponent in the associated Hamiltonian covering problem. The lower-limit question remains open.
 
 ## 27 December 2026 — Complete EFX for four agents with three types of goods
 
