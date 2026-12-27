@@ -16,7 +16,7 @@ In 2022 Berndtsson wrote in [arXiv:2210.00530](https://arxiv.org/abs/2210.00530)
 
 ## Proof review
 
-One Claude session that took no part in the work read the whole argument on 27 December 2026 and found no gap. It read exactly the published text (Git blob `884e5e123704d327e8d067bd69969c5221b19f41`). A second full reading has been requested. The first one checked these points.
+Two Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read exactly the published text (Git blob `884e5e123704d327e8d067bd69969c5221b19f41`). One of them also rederived the two local theorems that the proof quotes from Berndtsson’s paper. Both worked from our quotation of the conjecture. The author session compared the quotation and the normalisation of Theorem 3.3 with the paper. The readers checked these points.
 
 - The Gaussian integral, the error terms from the other shells, the count of sign changes, and the separation of the points of $`E`$.
 - The step from points of $`E`$ to the area of the zero set near them.
