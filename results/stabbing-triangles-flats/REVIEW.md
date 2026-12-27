@@ -25,7 +25,13 @@ B. Bukh, J. Matoušek and G. Nivasch, [*Stabbing simplices by points and flats*]
 
 ## Proof review
 
-Claude wrote the proof. Two other Claude sessions that took no part in the work read the full text at Git blob `8a429f0c76aea2d7d89f63ec9c9152ccb9952cd6` ([research commit 84b4ee9e](https://github.com/1337isnot1337/solved-conjectures/blob/84b4ee9ee76ea76c8d0b53b7e5dff944e019287f/research/stabbing-triangles-flats/PROOF.md)) and found no gap. They checked these points.
+Claude wrote the proof. Three other sessions that took no part in the work read the full text: two Claude sessions and one OpenAI Codex session. They found no gap in the main argument.
+
+- All three read Git blob `8a429f0c76aea2d7d89f63ec9c9152ccb9952cd6` ([research commit 84b4ee9e](https://github.com/1337isnot1337/solved-conjectures/blob/84b4ee9ee76ea76c8d0b53b7e5dff944e019287f/research/stabbing-triangles-flats/PROOF.md)).
+- The Codex reader asked for three small additions: general position for at most $`d`$ points, the case in which no point lies outside the exceptional set, and the case of at most one such point in Theorem 2. A separate sweep of the pull request found the last two cases independently.
+- They are in blob `2dcadec8653be6458a445203d629d2d1c22c9680` ([research commit 032d5be2](https://github.com/1337isnot1337/solved-conjectures/blob/032d5be242a51072bda0fb829d8ccb9899749655/research/stabbing-triangles-flats/PROOF.md)). All three readers then compared the two versions and confirmed the additions.
+
+The readings covered these points.
 
 - Lemma 4 with the count of dimensions, also for $`d=2`$.
 - The choice of $`\theta`$, the number of critical ranks in Lemma 5 and that $`K`$ depends only on $`d`$.
@@ -34,7 +40,7 @@ Claude wrote the proof. Two other Claude sessions that took no part in the work 
 - Triangles with two or three points in one block, the identity for transitive triples and the final constant.
 - Theorem 2 with its additive term.
 
-The published text differs from the reviewed blob only in the line with the authors and date and in the delimiters of inline formulas. A script confirmed this.
+The published text differs from the second blob only in the line with the authors and date and in the delimiters of inline formulas. A script confirmed this.
 
 This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not check the cited theorems at their sources. The value of $`c_{d,d-2}`$ uses Theorem 1.6 of the 2010 paper for the lower estimate.
 
