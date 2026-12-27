@@ -43,6 +43,19 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - Date by GitHub's push records, `gh api repos/PrincipiaMathOrg/math-solutions/activity`. Commit dates can be set by the author.
 - Earlier resolutions found here: Juhnke (problem 405093), Wagner, Kovalev, Rowland–Sistos Barrón, and two Athanasiadis–Chapoton conjectures.
 
+**Kiwi** (`aadrianvv/kiwi-math-slopdrop`).
+
+- Clone the repository with its full history and search the full text at the tip of every branch, not only `main`, for the source's arXiv number, the problem number and the proposers' surnames. Search the files that later commits deleted as well (`git log --all --diff-filter=D --name-only`). GitHub code search returns only part of the files.
+- The default catalogue `catalog.tsv` on `main` lists titles, sources and scopes, but it is not complete. It misses a [proof for Problem 6.19 of Hayman and Lingham](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md), which is only on the branch `opus-research`.
+- Date by GitHub's push records, `gh api repos/aadrianvv/kiwi-math-slopdrop/activity`. An entry can have an earlier draft under another number.
+- Earlier resolutions found here: Problems 7.48, 7.53, 8.19 and 6.19 of Hayman and Lingham (R429, S0156, R264 and the proof above).
+
+**`Infinilux/xiaoti-kuangzuo`.** Written answers to questions from recent arXiv papers, some with Lean proofs.
+
+- Clone the repository and search the full text at the tip of every branch for the source's arXiv number, the proposers' surnames and the objects. The repository had no issues on 27 December 2026, so a search of issues does not find it.
+- Date by GitHub's push records, `gh api repos/Infinilux/xiaoti-kuangzuo/activity`.
+- Earlier resolution found here: Question 3 of [Roldán-Pensado](https://arxiv.org/abs/2612.40327) on alternating Tverberg partitions. The [version with constant 24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) also implies the answer to the question of Alon and coauthors on interleaving points.
+
 **Lee Marshall's `ai-math-results`.**
 
 - Check the releases and the `results/` folders.
@@ -63,6 +76,8 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - `NikolSavova/erdos-838-convex-subsets` (Erdős–Hammer coefficient one half)
 - `rjwalters/lean-genius` (Erdős 85 Lean development)
 - `rainwangphy/aftd-platform` (AFTD Lean results, with a blog of announcements)
+- `shalunov/math` (planar graphs of bounded degree in one bounded-degree graph; its `invariants-and-universality/Source/index-problems.tex` lists many answered questions on universality and set theory)
+- `Pengbinghui/pipeline-math` (Problems 4, 20, 27 and 30c of Cahen–Fontana–Frisch–Glaz on commutative rings, Erdős 477 and 1038 and several COLT problems, with papers and some Lean). `gh api -X GET search/issues` with the topic found it when arXiv, DataCite and web searches did not.
 - `munimtechnologies/shifted-lonely-runner` and `NOELOO6/wild-number` (later results that credit earlier ones)
 
 **Other AI result collections, through GitHub code search.** Search the source's arXiv number with `gh search code "<arXiv number>"`. This reads file contents, so it finds repositories that title and abstract searches miss. Earlier resolution found here: `kolinhuang0427/open-math-results` (Petyuk's conjecture on de Bruijn graphs, `targets/petyuk-2210.14762-conj1`). Its `targets/` folders are named by author and arXiv number and include audits with literature notes.
@@ -85,12 +100,14 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
   - Garzón–Madrid (Steinerberger's one-sided delay conjecture)
   - Jin–Li–Hara–Chen (Han–Sabag–Kostina–Hassibi)
   - Salazar (Wang–Yang)
+  - Adam–Chabert, a 2023 Springer chapter that answers Problem 17 of Cahen–Fontana–Frisch–Glaz in the last sentence of its abstract. Crossref has no abstract for it, but `ideas.repec.org` does.
 
 ## Other venues to check
 
 These have produced partial overlaps or later duplicates, or hold many AI-assisted results.
 
-- **hexagonmath.org.** Search with `https://hexagonmath.org/api/v1/works?q=<terms>&per_page=100`, which returns `createdAt` and `publishedAt`; TeX sources are at `/api/v1/works/<id>/source`. It holds many Erdős-problem papers, including Justin Sun Prize submissions.
+- **hexagonmath.org.** Search with `https://hexagonmath.org/api/v1/works?q=<terms>&per_page=100`, which returns `createdAt` and `publishedAt`; TeX sources are at `/api/v1/works/<id>/source`. It holds many Erdős-problem papers, including Justin Sun Prize submissions. The search reads titles and abstracts. For a full pass, list a subject with `subject=math.CV` and follow `page.next_cursor`. An answer to [Hayman–Lingham 5.72](https://hexagonmath.org/abs/2612.08320v1) appeared here one day before ours, and our search had left this site out.
+- **Dave Goel’s papers.** The site mathpreprints.org and the GitHub account `david44hello` hold several hundred papers from 2026, many on named questions in analysis. One of them answers [Hayman–Lingham 4.24](https://hexagonmath.org/abs/2611.00154v3).
 - **The Palomar registry.** Search with `https://data.palomar-registry.org/api/v1/results?q=<terms>`; it lists Lean-backed claims.
 - **Justin Sun Prize submissions.** These are pull requests on `TheJustinSunPrize/awards`, with catalogue numbers `JSP-…`.
 - **Erdős problems.**

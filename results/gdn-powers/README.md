@@ -18,6 +18,10 @@ The general [question of Han, Johnson and Paparella](https://arxiv.org/pdf/1407.
 
 The [diagonal dominance theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/DOMINANCE.md) proves the same resolvent inequality for all nonnegative matrices that are row diagonally dominant after positive diagonal similarity, including limits. It uses first returns of walks and has no spectral hypothesis. For the diagonalizable members with real nonnegative spectrum the power threshold is again sharp in every order.
 
+## When every diagonal entry is at least half the spectral radius
+
+For diagonalizable $A$ with nonnegative real spectrum and $`2\min_i A_{ii}\ge\rho(A)`$, the sharp threshold drops to $n-2$. The [proof by last visits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY.md) uses the binomial series on shorter paths and a beta integral on paths through all vertices. A [variance estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY-SOURCES.md) gives the same threshold if the smallest eigenvalue is positive and the largest is at most $`1+1/\sqrt n`$ times the smallest.
+
 **Lean status:** none. The arguments are written proofs. The exact checks cover examples and do not enter the proofs.
 
 ## A polynomial for each set
