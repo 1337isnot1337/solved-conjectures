@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proofs for Erdős–Moser bilevel subgraphs
+
+New Lean modules prove [the three structural theorems and the guarantees of the construction](results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md). Its running time is not formalized.
+
 ## 27 December 2026 — Word-representability of de Bruijn graphs
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) a [question of Huang, Kitaev and Pyatkin](https://doi.org/10.1016/j.dam.2023.12.017) on de Bruijn graphs whose words have consecutive letters at least $`m`$ apart. Their sufficient condition for word-representability is also necessary for words of length three. It is not necessary for any longer length, because all of these graphs are then word-representable. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) for length at least four is by hand. Length three uses a computer-checked calculation. Petyuk’s related conjecture had already been refuted by others in November 2026.

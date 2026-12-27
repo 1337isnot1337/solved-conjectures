@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 462 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 121 none
+**Lean proofs of the 462 ranked results:** ✅ 273 verified · 🟡🟢 69 partial · ⬜ 120 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -93,7 +93,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **99.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ | **305.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ |
 | **100.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ✅ | **306.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | ✅ |
 | **101.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **307.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
-| **102.** [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | ⬜ | **308.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
+| **102.** [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | 🟡 | **308.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
 | **103.** [The three-colour clique cover problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) | ⬜ | **309.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
 | **104.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **310.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
 | **105.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ✅ | **311.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |

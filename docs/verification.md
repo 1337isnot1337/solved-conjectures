@@ -4611,6 +4611,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Erdős–Moser on bilevel subgraphs
+
+The Lean modules under [`ErdosMoserBilevelSubgraphs.lean`](../lean/Conjectures/ErdosMoserBilevelSubgraphs.lean) prove Theorems 1 to 3 and the guarantees of the Theorem 4 construction, and are part of the `scripts/verify_lean.sh` package gate. Running time is not covered. See the [formalization scope](../results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

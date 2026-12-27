@@ -71,6 +71,6 @@ The algorithm chooses both sets of vertices before updating the classes. A label
 
 ## Scope of review
 
-Separate OpenAI Codex readings checked the original question, the leading and exact-count arguments, stability, the density formula, the deficit calculation and the polynomial-time guarantee. These are mathematical checks of the underlying arguments. No external referee report or Lean proof is claimed.
+Separate OpenAI Codex readings checked the original question, the leading and exact-count arguments, stability, the density formula, the deficit calculation and the polynomial-time guarantee. These are mathematical checks of the underlying arguments. No external referee report is claimed. Theorems 1 to 3 and the guarantees of the construction were later [proved in Lean](FORMALIZATION.md); the running time was not.
 
 The literature checks included citations of the original paper and searches under bilevel graphs, vertex-disjoint bicliques, maximum edge biclique packing, bipartite cluster graphs and biclique partitions. We found no earlier derivation of the matching sharp lower constant for disjoint packings in the sources checked. Citation coverage was incomplete, and we make no claim to priority for the order of growth or the random graph method.
