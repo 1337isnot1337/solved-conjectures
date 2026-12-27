@@ -85,7 +85,7 @@ There is a two-sided version of the interval and outliers in [point 4 of Tao’s
  \limsup_{n\to\infty}\min_{|A|=n}\frac{W_{k+1}}{W_k}
  \le 1+\frac{2}{3^k-1}.
 ```
-We have a matching lower limit for $`k=2`$. The argument above does not determine the optimal constants for larger $`k`$.
+We have [a matching lower limit](https://github.com/1337isnot1337/solved-conjectures/blob/b4bfcde5ba9cc5c0a081140b26b266f761d27f5c/research/petrov-pair-triple-sums/ASYMPTOTIC.md) for $`k=2`$. The argument above does not determine the optimal constants for larger $`k`$.
 
 Put $`b_i=(3^i-1)/2`$, so $`b_1=1`$ and $`b_{i+1}=3b_i+1`$. Take $`N\ge k`$ and start with the integer interval $`[0,N]`$. At each step $`1\le i\lt k`$, adjoin the pair $`-b_iN,(b_i+1)N`$. Write $`A_i`$ for the set just before step $`i`$ and $`A_k`$ for the final set. We show
 ```math
