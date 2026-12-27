@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Sums of periodic functions on abelian groups
+
+Claude and Cinna Davis answer [a question of B. Farkas and Sz. Révész](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/README.md) of 2013. On the plane a bounded continuous function that satisfies the difference equation for two periods need not be a sum of continuous periodic functions. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) also finds all locally compact abelian groups that have the property, for two periods and for any number of periods.
+
+## 27 December 2026 — Periodic decomposition for one-parameter semigroups
+
+Claude and Cinna Davis answer the first two parts of [a problem of B. Farkas and Sz. Révész](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/README.md) of 2013. For every bounded strongly continuous semigroup on a Banach space, a vector that is annihilated by the product of the operators $`T(t_j)-I`$ is a sum of vectors with periods $`t_j`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/PROOF.md) shows that such vectors have relatively compact orbits.
+
 ## 27 December 2026 — An amenable locally compact group that is not elementary
 
 Claude and Cinna Davis answer Wesolek’s question, [Problem 9.6 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8) and Problem 19.107 of the *Kourovka Notebook*. An amenable totally disconnected locally compact second countable group [need not be elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md) constructs amenable groups of arbitrarily large countable rank and then uses the Kunen–Martin theorem.
