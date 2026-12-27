@@ -28,12 +28,17 @@ For $`p=1/D^2`$ and $`J=(x_1^D,\ldots,x_n^D)`$ this is Conjecture 3.9, since $`p
 
 This answers both parts of Question 5.4. Part (i) asks whether the limit is always 1, and it is not, even for constant $`p`$. Part (ii) asks for functions $`f,g`$ such that the limit is 1 if $`p\ll f`$ or $`p\gg g`$.
 
-**Corollary 5.** Let $`k`$ have characteristic zero.
+**Corollary 5.** Let $`f`$ and $`g`$ be functions with positive values.
 
-1. The function $`f(D)=D^{-(n-1)}`$ has the required property. Every $`f`$ with the required property satisfies $`f(D)=O(D^{-(n-1)})`$.
-2. If some probabilities satisfy $`p\gg g`$, then $`g`$ does not have the required property.
+1. If $`k`$ has characteristic zero, then $`f(D)=D^{-(n-1)}`$ has the required property. Every $`f`$ with the required property satisfies $`f(D)=O(D^{-(n-1)})`$.
+2. If $`k`$ has positive characteristic, then no $`f`$ has the required property.
+3. If some probabilities satisfy $`p\gg g`$, then $`g`$ does not have the required property, over any field.
 
-*Proof.* The first sentence is Theorem 4, part 3. Suppose that $`f(D)D^{n-1}`$ is unbounded. It tends to infinity along an infinite set of integers $`D`$. Put $`p(D)=D^{-(n-1)}`$ on this set and $`p(D)=\min(f(D),1)/(D+1)`$ elsewhere. Then $`p\ll f`$, while the limit is not 1 by Theorem 4, part 2, with $`\lambda=1`$ along this set. If $`p\gg g`$ for some $`p\le1`$, then $`g\to0`$. So the constant $`p=1/2`$ also satisfies $`p\gg g`$, and the limit is not 1 by Theorem 4, part 1. ∎
+*Proof.* The first sentence of part 1 is Theorem 4, part 3. Suppose that $`f(D)D^{n-1}`$ is unbounded. It tends to infinity along an infinite set of integers $`D`$. Put $`p(D)=D^{-(n-1)}`$ on this set and $`p(D)=\min(f(D),1)/(D+1)`$ elsewhere. Then $`p\ll f`$, while the limit is not 1 by Theorem 4, part 2, with $`\lambda=1`$ along this set.
+
+For part 2 let $`k`$ have characteristic $`r\gt0`$ and put $`p(D)=\min(f(D),D^{-(n-1)})/(D+1)`$. Then $`p\ll f`$ and $`pD^{n-1}\to0`$. By Section 4.3, $`B`$ has exactly one element $`x^b`$ with probability tending to 1, and then $`x^b`$ is uniformly distributed among the monomials of degree $`D`$. Let $`D=2L`$, where $`L`$ is a power of $`r`$. At most $`n\binom{L+n-1}{n-1}`$ of the $`\binom{2L+n-1}{n-1}`$ monomials of degree $`D`$ have an exponent $`b_i\ge L`$. This proportion tends to $`n/2^{n-1}\le3/4`$. Suppose that all $`b_i\lt L`$. In $`A=S/(x_1^{b_1+1},\ldots,x_n^{b_n+1})`$ all $`x_i^L`$ are zero, so $`\ell^L=0`$ for every linear form $`\ell`$. The Hilbert series $`\prod_i(1+z+\cdots+z^{b_i})`$ is a product of symmetric unimodal polynomials. So it is unimodal and symmetric about the degree $`L`$, and $`h_A(d)\le h_A(d+1)`$ for $`d\lt L`$. If $`A`$ had the WLP, then $`\ell:A_d\to A_{d+1}`$ would be injective for some $`\ell`$ and all $`d\lt L`$, against $`\ell^L=0`$. Hence the limit is not 1.
+
+For part 3, if $`p\gg g`$ for some $`p\le1`$, then $`g\to0`$. So the constant $`p=1/2`$ also satisfies $`p\gg g`$, and the limit is not 1 by Theorem 4, part 1. ∎
 
 Part 2 of Theorem 4 with $`\lambda=(n-1)!`$ shows that [Corollary 5.6(ii)](https://arxiv.org/pdf/2402.17618#page=18) of the paper needs $`p\ll D^{-(n-1)}`$ in place of $`p\le(n-1)!\,D^{-(n-1)}`$.
 

@@ -20,6 +20,10 @@ The paper uses the exponent $`D`$ in Conjecture 3.9 and $`D+1`$ in Corollary 3.5
 
 [Corollary 5.6(ii)](https://arxiv.org/pdf/2402.17618#page=18) of the arXiv version says that $`p\le(n-1)!\,D^{-(n-1)}`$ gives limit 1. At this bound the expected number of chosen monomials is about 1, so two or more of them occur with positive probability. Theorem 4, part 2, shows that the limit is not 1 there. The statement holds for $`p\ll D^{-(n-1)}`$.
 
+The paper works over an infinite field and does not fix the characteristic in the question. Part 2 of Corollary 5 covers positive characteristic, where the paper’s Corollary 5.6(ii) also needs characteristic zero.
+
+Part 3 of our Corollary 5 is about thresholds in the literal sense $`p\gg g`$. It says nothing against Corollary 5.6(i) of the paper, where $`1-p`$ is at most $`(n-1)!\,D^{-(n-1)}`$.
+
 ## Inputs
 
 * Monomial complete intersections have the weak Lefschetz property in characteristic zero, by [Stanley](https://doi.org/10.1137/0601021) and [Watanabe](https://doi.org/10.2969/aspm/01110303). This is used only for the statements with limit 1 and the converse in Corollary 2.
@@ -28,7 +32,7 @@ The paper uses the exponent $`D`$ in Conjecture 3.9 and $`D+1`$ in Corollary 3.5
 
 ## Mathematical readings
 
-Two independent readings have been requested.
+Two sessions that took no part in the work, one of Claude and one of OpenAI Codex, read the whole proof on 27 December 2026 and found no gap. The Codex session noted that the question on thresholds does not fix the characteristic, and suggested an argument for positive characteristic. Part 2 of Corollary 5 is a shorter form of that argument. It was added after both readings and is now being read as well.
 
 ## Computer check
 
