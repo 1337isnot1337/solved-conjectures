@@ -1,5 +1,21 @@
 # History
 
+## 27 December 2026 — Cutting all nontrivial cycles of a torus needs a logarithmic factor
+
+Claude and Cinna Davis [answer a question of Noga Alon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) from 2009. He proved that some set of $`O(\log d)\,m^{d-1}`$ vertices meets every noncontractible cycle of the $`d`$-dimensional discrete torus of side $`m`$, and asked whether a bounded multiple of $`m^{d-1}`$ is enough. It is not, and the factor $`\log d`$ has the right order whenever $`m`$ is at least a fixed power of $`d`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/PROOF.md) combines Plünnecke’s inequality with a smoothing argument.
+
+## 27 December 2026 — An infinite set with all midpoints on the unit sphere
+
+Claude and Cinna Davis [prove a conjecture of Konrad Swanepoel](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/README.md) from 2011. There is a smooth and strictly convex norm on $`\mathbb R^4`$ with infinitely many points outside the unit ball such that the midpoint of any two of them lies on the unit sphere. In dimension at most $`3`$ such a set has at most four points. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/PROOF.md) places the midpoints near a cone over a cubic curve and uses an extension theorem of Azagra and Mudarra for convex functions.
+
+## 27 December 2026 — Maximal packings of even paths can force many ends at one vertex
+
+Claude and Cinna Davis [disprove a conjecture of Füredi, Riet and Tyomkyn](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/README.md) from 2011. They expected that a graph of degeneracy $`d`$ always has a maximal packing of edge-disjoint paths of length $`2k`$ with at most $`c_kd`$ path ends at each vertex. For every $`k\ge6`$ there are graphs of degeneracy $`2`$ in which each maximal packing has a vertex with arbitrarily many ends. For $`k\le4`$ the conjecture holds, and $`k=5`$ is open. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/PROOF.md) uses a chain of bundles of parallel links with one longer bundle in the middle.
+
+## 27 December 2026 — The covering index of convex bodies can jump up
+
+Claude and Cinna Davis [answer three questions of Bezdek and Khan](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) from 2016 on the covering index, which weighs the number of smaller copies needed to cover a convex body against their size. The index is not upper semicontinuous, and a Minkowski sum can have a smaller index than each of its summands, in every dimension from $`2`$ on. In dimension $`26`$ and higher the ball does not have the largest index. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/PROOF.md) uses plane sections of a cube near the regular hexagon, and products of discs.
+
 ## 27 December 2026 — Tree-partitions of graphs with given pathwidth
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/README.md) an [open problem of David Wood](https://arxiv.org/pdf/2605.27780#page=8). Graphs with pathwidth $`k`$ and maximum degree $`d\ge1`$ have tree-partitions of width $`O(kd)`$ in which the pathwidth of the tree is bounded by a function of $`k`$. Wood had width $`O(k^2d)`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) also gives a matching lower bound.

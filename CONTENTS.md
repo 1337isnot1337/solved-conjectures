@@ -953,6 +953,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Croft’s question on rotating a body inside a convex set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) | A convex body $`K`$ contains a convex body $`S`$ in every orientation. Croft asked whether any copy of $`S`$ can always be moved continuously into any other copy within $`K`$. The answer is no in every dimension $`d\ge3`$. The case $`d=3`$ is [Question 5.1 of Janzer](https://arxiv.org/pdf/2209.09728v2#page=24), who settled $`d=2`$ and $`d\ge4`$. The answer is yes in every dimension if $`S`$ is the convex hull of a compact family of balls centred on a line, which answers his Question 5.2. | Not formalized | [Counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) · [Hulls of balls on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md) |
 
+## Covering a convex body by smaller copies
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bezdek and Khan on the covering index of convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) | The covering index of a convex body $`K`$ is $`\mathop{\mathrm{coin}}(K)=\inf_{0\lt\lambda\le1/2}N_\lambda(K)/(1-\lambda)`$, where $`N_\lambda(K)`$ translates of $`\lambda K`$ are needed to cover $`K`$. Three questions of [Bezdek and Khan (2016)](https://arxiv.org/abs/1503.03111) have negative answers. The index is not upper semicontinuous in any dimension $`d\ge2`$. The index of a Minkowski sum can be smaller than the index of every summand, for each $`d\ge2`$. The ball does not have the largest index when $`d\ge26`$. The last question is open for $`3\le d\le25`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/REVIEW.md) |
+
 ## Systolic geometry
 
 | Result | Scope | Lean status | Evidence |
@@ -1451,6 +1457,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | For maximum degrees $`D,d`$ a fixed bound on triple common neighborhoods in the first graph gives packing at $`n\ge D+1+C_t Dd/\log(D+2)`$. With bounded pair codegrees it also suffices that $`n\ge D+C_t d^2`$. | Complete | [Proof](results/packing-bounded-codegree/PROOF.md) · [Random bijection](results/packing-bounded-codegree/BIJECTION.md) · [Larger orders](results/packing-bounded-codegree/GROUPS.md) · [Sources](results/packing-bounded-codegree/SOURCES.md) · [Self-audit](results/packing-bounded-codegree/REVIEW.md) · [Lean scope](results/packing-bounded-codegree/FORMALIZATION.md) |
 
+## Maximal packings of paths with few ends at each vertex
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Füredi, Riet and Tyomkyn on packings of even paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/README.md) | [Füredi, Riet and Tyomkyn (2011)](https://arxiv.org/abs/1007.4287) conjectured that every graph of degeneracy $`d`$ has a maximal collection of edge-disjoint paths of length $`2k`$ in which each vertex is an end of at most $`c_kd`$ paths. This is false for every $`k\ge6`$, already for bipartite graphs of degeneracy $`2`$, and true for $`k\le4`$. The case $`k=5`$ is open. The question of the same paper about trees with even distances between leaves has a negative answer. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/REVIEW.md) |
+
 ## Poissonian correlations and spectral gaps
 
 | Result | Scope | Lean status | Evidence |
@@ -1663,6 +1675,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | Every graph of treewidth at most $`k\ge1`$ has a 2-coloring in which vertices joined by a path of one color are at distance at most $`4k^2+3k-2`$. This answers [Problem 28 of the 2026 Barbados workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf), which asked for a bound polynomial in $`k`$ in place of the $`k^{O(k)}`$ of [Dvořák and Norin](https://arxiv.org/pdf/2202.07293). A weighted version gives Assouad–Nagata dimension at most 1 with a quadratic constant. Whether a linear bound holds is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/REVIEW.md) |
+
+## Cutting all nontrivial cycles of a discrete torus
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | A set of vertices that meets every noncontractible cycle of the graph on $`\mathbb Z_m^d`$ with steps $`\pm e_i`$ has at least $`\frac15\log(2d+1)\,m^{d-1}`$ elements when $`m\ge(10d+2)\log(2d+1)`$. So no constant multiple of $`m^{d-1}`$ is enough for all $`d`$, which answers a question of [Alon (2009)](https://web.math.princeton.edu/~nalon/PDFS/torusone1.pdf). His construction shows that the order $`(\log d)\,m^{d-1}`$ is correct whenever $`m\ge d^\varepsilon`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/REVIEW.md) |
 
 ## Hypertournaments
 
@@ -1897,6 +1915,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
 | [De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/README.md) | [Problem 6.5](https://arxiv.org/pdf/2505.04267v1.pdf#page=24) has the answer yes. A normed space that is both rotund and smooth is tiled by pairwise disjoint closed unit balls. Every normed space embeds isometrically in a space with such a tiling, and rotundity and smoothness are kept. The space is not complete, and the question for Banach spaces stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/SOURCES.md) |
+
+## Points whose midpoints lie on the unit sphere of a norm
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Swanepoel’s conjecture on infinite midpoint sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/README.md) | For every $`d\ge4`$ there is a smooth and strictly convex norm on $`\mathbb R^d`$ and an infinite set of vectors of norm greater than $`1`$ such that all midpoints of two of them have norm exactly $`1`$. The case $`d=4`$ is Conjecture 1 of [Swanepoel (2011)](https://arxiv.org/abs/1006.1049), who proved that such sets have at most $`4`$ points when $`d\le3`$. They are finite in every dimension if the unit sphere is a $`C^2`$ surface with positive curvature. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/REVIEW.md) |
 
 ## PS ear decompositions
 

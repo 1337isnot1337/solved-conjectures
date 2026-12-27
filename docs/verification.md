@@ -182,9 +182,17 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) and the [theorem on hulls of balls centred on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) have written proofs that use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md) gives the reviewed versions, the points checked, a numerical cross-check of the counterexample and the search for earlier work.
 
+## Bezdek and Khan on the covering index of convex bodies
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/REVIEW.md) gives the reviewed version, the points checked, a small numerical test and the search for earlier work.
+
 ## Pilipczuk on weak diameter colorings of bounded treewidth graphs
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/REVIEW.md) gives the reviewed version, the points checked, numerical tests and the search for earlier work.
+
+## Alon’s question on eliminating cycles in the torus
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/REVIEW.md) gives the reviewed version, the points checked, a small numerical test and the search for earlier work.
 
 ## Distel and coauthors on the logarithmic factor for blowups of fans
 
@@ -320,6 +328,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Nguyen on fractional chromatic number and polynomial χ-boundedness
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/REVIEW.md) gives the reviewed version, the points checked, small numerical tests and the search for earlier work.
+
+## Swanepoel’s conjecture on infinite midpoint sets
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/PROOF.md) is written and uses no computation. It takes an extension theorem of Azagra and Mudarra from the literature. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
 ## Mohar–Wu’s fractional Erdős–Hajnal conjecture
 
@@ -1189,6 +1201,10 @@ For the original finite examples, run `python3 -I -B results/ruzsa-uniform-progr
 The [triple-codegree theorem](../lean/Conjectures/TripleResult.lean) covers all orders with no degree ratio restriction. The [pair-codegree theorem](../lean/Conjectures/PackingBoundedCodegree.lean) gives the constant 30000t. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/packing-bounded-codegree/FORMALIZATION.md). Run `python3 results/packing-bounded-codegree/check.py` for the exact deletion probabilities, conflict rotations on four vertices and exponent comparisons. The [proof](../results/packing-bounded-codegree/PROOF.md) is analytic. See the [self-audit](../results/packing-bounded-codegree/REVIEW.md) for the test scope and the separate checks on the large-order dependency.
 
 For [random quartic graphs](../results/proper-conflict-free-coloring/random/README.md) run `python3 -I -B results/proper-conflict-free-coloring/random/check.py` to check the rational Bernstein bounds, entropy constants, legal words and cycle traces. The [proof audit](../results/proper-conflict-free-coloring/random/AUDIT.md) distinguishes the finite checks from the limiting argument.
+
+## Füredi, Riet and Tyomkyn on packings of even paths
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/REVIEW.md) gives the reviewed version, the points checked, small tests and the search for earlier work.
 
 ## Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations
 
