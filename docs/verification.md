@@ -1,5 +1,9 @@
 # Verification
 
+## Uniform distribution in a Pisot Cantor set
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/PROOF.md) combines a stationary binary law with a correction at every positive integral frequency. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/REVIEW.md) identifies the versions read and checks the conditional jump probabilities, uniform angle estimates, boundary laws and convergence of the mixture. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) discusses an earlier claim based on private manuscripts. This written proof has no computational dependency or Lean verification.
+
 ## Terminal sets in graphs of diameter four
 
 The [graph proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/GRAPH.md) uses a finite metric and a family of graph copies. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/AUDIT.md) records the extension theorem, source comparison and independent readings. From the repository root run `python3 -I -B results/welton-khudairi-tuite-terminal-set/check_transfer.py` to check the six-cell choices, distances and witness restriction for all 27 three-point metrics with distances two, three and four. The test graphs are small examples. The written existence proof does not rely on them.

@@ -436,6 +436,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",
+    "Mendès France on uniform distribution in Pisot Cantor sets": "mendes-france-pisot-cantor",
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
     "Baader–Jörg–Kosanović on the growth of sparse curve systems": "sparse-curve-systems",
     "Erdős–Révész on centres of covered cubes": "erdos-revesz-covered-cube-centres",
