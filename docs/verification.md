@@ -4418,6 +4418,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Bollobás–Erdős on a fixed irrational parameter
+
+The Lean module [`BollobasErdosFixedIrrational.lean`](../lean/Conjectures/BollobasErdosFixedIrrational.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

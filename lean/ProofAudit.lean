@@ -18299,7 +18299,14 @@ run_cmd do
     `AbdiSchwarczMfmcTest.isMFMC_iff_small_tests,
     `AbdiSchwarczMfmcTest.cycles_sharp,
     `AbdiSchwarczMfmcTest.Q6_least,
-    `AbdiSchwarczMfmcTest.Q6_not_MFMC]
+    `AbdiSchwarczMfmcTest.Q6_not_MFMC,
+    `BollobasErdosFixedIrrational.codegree_deviations_and_short_paths,
+    `BollobasErdosFixedIrrational.theorem_one,
+    `BollobasErdosFixedIrrational.corollary,
+    `BollobasErdosFixedIrrational.jumbled,
+    `BollobasErdosFixedIrrational.varying_parameters,
+    `BollobasErdosFixedIrrational.not_two_sided_bound,
+    `BollobasErdosFixedIrrational.table_same_differences]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
