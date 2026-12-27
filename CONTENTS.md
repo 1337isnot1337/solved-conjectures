@@ -564,6 +564,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | For every digit law the entropy dimension survives bad approximation. A specified approximation constant has a sharp first-order cost. With bounded digit-count errors a Brownian eigenvalue gives a second cost. The proof also treats self-similar sets of full affine span under the open set condition. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) · [Fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) · [Joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) · [Local covers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) |
 
+## Queffélec’s question on normal continued fractions and low digit complexity
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Queffélec’s question on normal continued fractions and low digit complexity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/README.md) | In any prescribed integer base, continued fraction normal numbers can use only 0 and 1 with arbitrarily sparse ones and linear block complexity. The upper limit of complexity divided by length can be any value in [2, 5/2]. | Not formalized | [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/PROOF.md) · [Lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/LOWER.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) |
+
 ## Recurrent continued fraction patterns in integer multiples
 
 | Result | Scope | Lean status | Evidence |
