@@ -10,6 +10,10 @@ The [short-factor theorem](SHORT-FACTORS.md) proves the bound if the vertices pa
 
 For a connected core with degrees two and three and at least one degree-three vertex, the [long-edge criterion](LONG-EDGES.md) characterises when induced cycles can retain every edge between degree-three vertices. If the graph of subdivided chains on those vertices has $c$ components, all of even order, the [cubic completion](CUBIC-COMPLETION.md) exceeds the half-order bound by at least $c$ vertices. A [finite check](check_long_edges.py) compares the construction and exact constrained optimum with direct vertex-set enumeration.
 
+## A distribution when short edges form a matching
+
+In a bridgeless graph of degrees two and three, suppose the edges between degree-three vertices form a matching. The [perfect matching construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/henning-joos-lowenstein-sasse-induced-cycles/MATCHING.md) yields a distribution on induced unions of cycles covering each degree-three vertex with probability at least $3/4$ and each degree-two vertex with probability $1/2$. It proves the marked test below for these pieces. A cubic graph of order $n$ has the half-order bound if removing at most $n/6$ vertices at pairwise distance at least three leaves such a graph. The examples include graphs of girth at least five for which the remaining long edges form odd cycles.
+
 ## The bridge part is exactly a one-terminal inequality
 
 Call $H$ a one-terminal graph if it is finite, connected, simple, and cubic except at a specified vertex $x$ of degree two. Define $a(H)$ to be the largest size of an induced 2-regular vertex set avoiding $x$, and $m(H)=c_{\rm ind}(H)$ with no restriction. Include the empty set for the calculation of these maxima.
