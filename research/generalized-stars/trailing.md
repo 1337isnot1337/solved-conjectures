@@ -11,14 +11,26 @@ $`r`$. Use $`n\ge 2r`$ for the hypergraph conclusions. The relation results
 hold for every positive $`n`$. If $`D\ge n`$ the full relation works, so
 $`M_r=n^r`$. Assume $`D\lt n`$ below.
 
-**Stabilization.** Keep the same degrees through $`b`$ and put $`s=\max(3,3b-1)`$.
+**Stabilization.** Keep the same degrees through $`b`$.
+A sufficient cutoff for all $`b`$ is $`\lceil(94b+86)/37\rceil`$.
+To include smaller ranks, take the least nonnegative integer $`e`$
+with $`\binom{e+2}{2}\ge b`$ and set
+```math
+ s=
+ \begin{cases}
+ 5 & b=2,\\
+ \lceil(5b+e)/2\rceil & b\le78,\quad b\ne2,\\
+ \lceil(94b+86)/37\rceil & b\ge79.
+ \end{cases}
+```
 For every $`r\ge s`$,
 ```math
  \frac{M_r}{n^r}=\frac{M_s}{n^s},
  \qquad E_r\asymp_r n^{r-s}E_s.
 ```
 This reduces the [previous threshold](stability.md) of $`b(b+2)`$ to a
-linear one. There can be any number of earlier splits.
+linear one. There can be any number of earlier splits. This common
+density is the minimum over all ranks $`u\ge b+1`$.
 
 **Two splits.** Suppose only $`a\lt b`$ split, with $`A=d_a`$, $`B=d_b`$,
 $`g=b-a`$, $`t=\min(g,a+1)`$ and $`d=r-2b\ge1`$. Set
@@ -60,29 +72,9 @@ successively at cost $`q`$ per point after the rest of $`X`$ is known.
 Indeed, each nonempty remainder fails safety somewhere. Unless otherwise
 stated, use $`X=V`$ and $`q=D`$.
 
-**Covering step.** In any $`C\subseteq V`$ choose $`I\subseteq C`$
-inclusion-maximal containing no nonempty safe subset. For each
-$`x\in C\setminus I`$ choose $`J_x\subseteq I`$ with $`\{x\}\cup J_x`$ safe.
-Such a set exists by maximality. Let $`H=\bigcup_x J_x`$, $`h=|H|`$.
-Choose a smallest set $`P`$ of indices whose $`J_x`$ cover $`H`$. Then
-$`|P|\le h`$, by taking an index for each element. The set
-$`U_0=P\cup H`$ is safe by union closure, and so is $`U_0\cup\{x\}`$ for
-each of the $`|C|-|I|-|P|`$ unused indices $`x\in C\setminus(I\cup P)`$.
-
-**Ordering step.** Let $`N`$ consist of any $`b`$ unused indices if
-available. Enlarge $`U_0`$ to an inclusion-maximal safe $`U`$ disjoint
-from $`N`$. Put $`Y=V\setminus(U\cup N)`$.
-
-* Given $`N`$, specify $`Y`$ at cost $`D`$ per point. For any nonempty
-  remainder $`T\subseteq Y`$, the set $`U\cup T`$ fails safety by maximality,
-  and no member of $`U`$ can witness this failure.
-* In an order whose first $`b`$ points avoid $`U`$, no test can target a point
-  in $`U`$ or $`N`$. For $`x\in N`$, the set $`U\cup\{x\}`$ remains safe by
-  union closure, and any prefix for a test targeting $`x`$ avoids this set.
-
 ## Stabilization for any number of splits
 
-We prove $`M_r/n^r\le M_u/n^u`$ for $`r\ge s`$ and $`u\ge 2b`$. Reversing
+We prove $`M_r/n^r\le M_u/n^u`$ for $`r\ge s`$ and $`u\ge b+1`$. Reversing
 the roles when both ranks are at least $`s`$ gives equality, then the
 reduction gives the hypergraph comparison.
 
@@ -102,57 +94,181 @@ $`u=2`$ since $`D\lt n`$.
 In rank $`u`$ one can restrict $`b+1`$ coordinates to $`D`$ symbols, testing
 their last member from the earliest split. Hence $`M_u/n^u\ge(D/n)^{b+1}`$.
 Consider an obstructing $`R`$ of rank $`r`$ exceeding this density.
-Use the covering step with $`C=V`$. We have $`|I|\le b`$, since otherwise
-specifying $`I`$ after its complement contradicts the density assumption.
+Choose $`I\subseteq V`$ inclusion-maximal containing no nonempty safe
+subset. Write $`h=|I|`$. Then $`h\le b`$, since otherwise specifying
+$`I`$ after its complement contradicts the density assumption. For each
+$`x\notin I`$ choose $`J_x\subseteq I`$ with $`\{x\}\cup J_x`$ safe.
+Such a set exists by maximality. Put $`H=\bigcup_xJ_x`$, $`f=|H|`$.
 
-**At least $`b`$ unused indices.** Use $`b`$ of them as $`N`$.
-Then $`|Y|\le b`$ by the ordering step and the same
-density assumption. Apply the [earlier transfer argument](stability.md)
-with $`Y`$ as the retained coordinates. Fix all coordinates outside $`Y`$
-to a choice leaving at least $`|R|/n^{r-|Y|}`$ tuples, and extend these
-with $`u-|Y|\ge b`$ unrestricted coordinates.
+Choose a smallest set $`P`$ of indices whose $`J_x`$ cover $`H`$.
+Write $`p=|P|\le f`$, $`N=V\setminus(I\cup P)`$ and $`Y=I\setminus H`$.
+Thus $`P\cup H`$ is safe and remains safe when any member of $`N`$ is
+adjoined, by union closure.
 
-For any order of the extension, copy its first $`b`$ positions to the
-original ground set, keeping members of $`Y`$ and replacing unrestricted
-coordinates by distinct members of $`N`$. Complete the order arbitrarily.
-Its test targets a member of $`Y`$ by the ordering step. The conditioning
-prefix agrees on $`Y`$. Fixing coordinates outside $`Y`$ can only decrease
-conditional supports, and adding unrestricted coordinates leaves them
-unchanged for targets in $`Y`$. If the target was after $`b`$,
-its position may have changed, but the intervening product is unchanged.
-The test therefore transfers to the new order. This gives an obstructing
-relation of density at least $`|R|/n^r`$.
+### Transferring the order
 
-**Fewer than $`b`$ unused indices.** Since $`|P|\le h\le |I|\le b`$,
-this forces $`r=3b-1`$ and $`|P|=h=|I|=b`$. Every $`J_x`$ is empty or a
-singleton. A set of size at least two could be completed to a cover
-with at most $`b-2`$ further indices. Write $`x_i`$ for the representative
-in $`P`$ with $`J_{x_i}=\{i\}`$, for $`i\in I`$. There are $`b`$ disjoint
-safe pairs $`\{i,x_i\}`$ and $`b-1`$ unused indices forming a set $`N`$.
+Take $`b\ge3`$ and $`r\ge s`$.
 
-Put $`N`$ first, followed by $`i`$ at position $`b`$, then $`x_i`$.
-No target is possible from a split before $`b`$, since the prefix avoids
-all the pairs, whose union is safe and remains safe on adjoining any
-one point of $`N`$. From level $`b`$ the only possible
-target is the remaining member of the pair $`\{i,x_i\}`$. Thus $`x_i`$ has
-at most $`d_b`$ choices given $`N\cup\{i\}`$.
+**Fixing coordinates.** Adapt the [earlier transfer argument](stability.md).
+Fix the coordinates outside $`I`$ to a choice leaving a fiber on $`I`$
+of size at least $`|R|/n^{r-h}`$, and adjoin $`u-h`$ unrestricted
+coordinates. The new relation has at least the same density.
+Suppose it admits a successful order, meaning an order with no test.
+We will construct one for the original relation. This will contradict
+obstruction, proving that the new relation is obstructing as required.
 
-Some $`i`$ belongs to just one $`J_x`$, since there are only $`2b-1`$
-indices for the $`b`$ elements. Now put $`b-2`$ points of $`N`$ first,
-then $`i,x_i`$. The other pairs have safe union, still safe on adjoining
-any member of $`N`$ because no unused index requires $`i`$. No test can
-start before $`b-1`$ or target anything outside the special pair.
-Thus level $`b-1`$ is active and $`x_i`$ has at most $`d_{b-1}`$ choices
-given $`N\cup\{i\}`$. Specifying $`N\cup I`$ first now gives
+We retain all of $`Y`$ and some members of $`H`$. This means that
+a retained point among the first $`b`$ stays in its original position
+and a retained point after $`b`$ stays after $`b`$. Call positions
+through $`b`$ outside $`Y`$ the **slots**, and let $`B`$ be their number.
+Members of $`H`$ that we do not retain go after $`b`$. All remaining slots
+will be filled by members of $`N\cup P`$, whose coordinates were fixed.
+After $`b`$ use the remaining points in any order.
+
+No test can target any retained point. Indeed, among the points of
+$`I`$ in its conditioning prefix we have only a subset of those in the
+successful order. Every other coordinate of this prefix was fixed on
+the fiber. Thus the original support is at least the corresponding
+support in the successful order. The test product is unchanged, even
+if the target moved from one position after $`b`$ to another.
+
+If $`B\le|N|`$, retain just $`Y`$ and use $`B`$ elements of $`N`$.
+No test can target the remaining points. The union $`P\cup H`$ is
+safe and remains safe on adjoining any one index of $`N`$.
+Suppose, then, that
 ```math
- |R|\le n^{r-b}d_b^{b-1}d_{b-1}
- \le n^{r-b}D^{b-1}d_{b-1}.
+  1\le v=B-|N|\le\delta=b-|N|.
 ```
-The [cyclic construction](large.md) gives $`M_u\ge n^{u-b}D^{b-1}d_{b-1}`$.
-On $`b`$ coordinates use $`D`$ symbols and restrict the sum modulo $`D`$ to
-$`d_{b-1}`$ residues. If the last of these coordinates is in position $`b`$,
-test it from $`b-1`$. If it is later, use the earliest split. This completes
-the comparison.
+
+**Private points.** Each $`x\in P`$ has a point $`i_x\in J_x`$
+belonging to no other $`J_y`$ with $`y\in P`$, by minimality.
+Reserve one representative in $`P`$ for each point of
+$`H\setminus\{i_x:x\in P\}`$, choosing a representative covering it.
+The set $`A`$ of unreserved indices has size
+```math
+  |A|\ge 2p-f\ge 2r-5b+2\delta,
+```
+since $`p=r-h-b+\delta`$ and $`h,f\le b`$.
+For any $`S\subseteq A`$, the remaining $`P\setminus S`$ cover
+exactly $`H\setminus\{i_x:x\in S\}`$.
+In particular each $`y\in N`$ has $`i_x\in J_y`$ for at most
+one $`x\in A`$. Two such indices could be replaced by $`y`$
+in the minimum cover. Call $`y`$ attached to that $`x`$ when it exists.
+
+Choose indices $`S\subseteq A`$, retaining the corresponding $`i_x`$
+in the successful order. Put each $`x\in S`$ in a slot before
+$`i_x`$. If $`i_x`$ occurs by $`b`$, put all attached indices there
+before $`i_x`$ as well. Use arbitrary other members of $`N`$ to fill
+the remaining slots. Such an arrangement rules out all tests.
+
+* The retained points have already been dealt with.
+* The union of the remaining representatives with the points of $`H`$
+  they cover is safe and disjoint from the first $`b`$ positions.
+* A prefix for a test targeting $`x\in S`$ avoids $`\{x\}\cup J_x`$,
+  since its only possible retained point is $`i_x`$ and that comes later.
+  For $`y\in N`$ the prefix avoids $`\{y\}\cup J_y`$ for the same reason,
+  including the case with no retained point. These sets are safe.
+
+**Fitting the positions.** If at least $`v`$ of the $`i_x`$ for
+$`x\in A`$ come after $`b`$, select any $`v`$ of those indices.
+Use them and all of $`N`$ as slot fillers. Otherwise select all
+$`a\lt v`$ of these late indices. We also need
+$`k=\lceil(v-a)/2\rceil`$ early indices.
+Order the $`l=|A|-a`$ early candidates by the slots of their points
+$`i_x`$ in the successful order. Candidate $`j`$ has deadline at
+least $`j`$ in slot numbers, and requires $`2+\lambda_j`$ slots
+through that deadline, counting its $`i_x`$, its representative and
+its $`\lambda_j`$ attachments. The attachment sets are disjoint.
+
+We claim that some $`k`$ of these candidates fit. It suffices that
+in each prefix of the selected candidates the total slot requirement is
+at most the deadline of the last one. Indeed put their $`i_x`$ exactly
+at their deadlines and assign each candidate's other points to earlier
+empty slots, working in increasing order.
+
+Put $`z=2r-5b`$, so $`z\ge1`$,
+$`l\ge z+2\delta-a`$ and $`2k\le\delta-a+1`$.
+Consider a candidate as a job of size $`w_j=2+\lambda_j`$
+with deadline reduced to $`j`$. Use the [Moore–Hodgson scheduling rule](https://doi.org/10.1287/mnsc.15.1.102).
+Process the jobs in order, keeping each new job but deleting one longest
+job whenever the retained workload would exceed $`j`$. One deletion
+suffices since it removes at least the size just added. By induction
+the retained jobs meet the reduced deadlines. Earlier prefix constraints
+still hold and the newest constraint holds by construction.
+
+Suppose no $`k`$ candidates fit. For any integer $`t\ge2`$, let
+$`q_t`$ count all jobs seen so far with size at most $`t`$, and let
+$`W_t`$ be the total size of the retained jobs of size at most $`t`$.
+At every step
+```math
+ W_t>q_t-t.
+```
+This holds initially. If a job of size at most $`t`$ is deleted at
+step $`j`$, all jobs present have size at most $`t`$. The remaining
+workload is greater than $`j-t\ge q_t-t`$. Otherwise, if $`q_t`$
+increases, $`W_t`$ increases by at least as much, and if $`q_t`$
+is unchanged so is $`W_t`$.
+
+At termination sum $`q_t\le W_t+t-1`$ over $`2\le t\le T`$.
+Each job contributes $`\max(0,T+1-w_j)\ge T-1-\lambda_j`$ to the
+left. Each retained job contributes at most
+$`A_T=\lfloor(T+1)^2/4\rfloor`$ to the workload sum, by maximizing
+$`w_j\max(0,T+1-w_j)`$. There are at most $`k-1`$ retained jobs. Hence
+```math
+ b-\delta=|N|\ge\sum_{j=1}^l\lambda_j
+ \ge (T-1)l-A_T(k-1)-\binom{T}{2}. \tag{1}
+```
+
+Use (1) twice with $`T=13`$ and once with $`T=14`$. Then
+```math
+ 3(b-\delta)\ge37l-154k-93
+ \ge37z-3\delta+40a-170,
+```
+so $`37r\le94b+85`$. This contradicts the assumed failure whenever
+$`r\ge\lceil(94b+86)/37\rceil`$.
+
+For $`3\le b\le78`$ take $`T=e+2\le13`$ in (1), noting
+$`z\ge e`$. For $`2\le T\le13`$ one has $`2(T-1)\le A_T\le4T-2`$.
+Substituting the bounds on $`l,k`$ yields
+```math
+ b\ge (T-1)z+(2T-1-A_T/2)\delta+
+ (A_T/2-T+1)a+A_T/2-\binom{T}{2}
+ \ge1+\binom{e+2}{2},
+```
+using $`\delta\ge1`$ and $`a\ge0`$. This is again impossible.
+
+**Finishing the placement.** We have $`k`$ candidates meeting their
+deadlines. After assigning the $`a`$ late representatives and the
+$`2k`$ early points and representatives, the number of positions for
+members of $`N`$ is $`B-a-2k`$, either $`|N|`$ or $`|N|-1`$.
+If the chosen early candidates require all of $`N`$ as attachments,
+every unchosen early candidate has none. There are
+$`l-k\ge k+\delta\ge2k`$ such candidates, so instead take every
+second one among their first $`2k`$. These fit, since each needs
+only two positions. Thus at least one member of $`N`$ can be left
+out if necessary, using $`|N|\ge r-2b\ge1`$. Fill all remaining slots
+as described, completing the forbidden successful order.
+
+### Last split at level two
+
+Take $`b=2`$ and $`r\ge5`$. If $`|N|\ge2`$, the transfer above works
+by retaining just $`Y`$. Otherwise $`p\le f\le h\le2`$ forces
+$`p=f=h=2`$, $`r=5`$ and $`|N|=1`$. All $`J_x`$ have size at most one,
+or one index alone would cover $`H`$. There are two disjoint safe
+pairs $`\{i,x_i\}`$, $`i\in I`$, and one unused index $`y`$.
+
+Choose $`i\notin J_y`$ in $`I`$ and write $`j`$ for its other element.
+Put $`i,x_i`$ first. The other pair together with $`y`$ is safe, so
+the only possible test starts at level one and targets $`x_i`$.
+Thus $`d_1>1`$ and $`x_i`$ has cost $`d_1`$ given $`i`$. Next consider
+the order beginning $`y,j`$. The union of both pairs is safe,
+ruling out level one. Only $`x_j`$ can be targeted from level two.
+Specifying $`I\cup\{y\}`$ first now yields
+$`|R|\le n^{r-2}d_1 d_2\le n^{r-2}d_1 D`$.
+The [cyclic construction](large.md) gives $`M_u\ge n^{u-2}d_1 D`$.
+On two coordinates use $`D`$ symbols with sum modulo $`D`$ in a fixed
+set of $`d_1`$ residues. Test their last member from level one.
+This proves the comparison.
 
 ## Two splits
 
@@ -340,6 +456,13 @@ $`M_3=12`$. It checks 26,953 cases of
 covering and maximal enlargement in union-closed families on at most
 four points and 1,440 assignments of unused indices to the safe pairs
 or singletons at $`r=3b-1`$ for $`2\le b\le5`$.
+
+For the transfer, 87,380 lists of job sizes test the workload invariant
+and the bound against a minimum-slot recurrence. The script also checks
+20 tight deadline examples and 56,180 slot bounds through $`b=500`$. In 740 seeded examples
+through $`b=40`$ it constructs the prefix, then checks at every cut that earlier
+retained coordinates occur in the original prefix and each unretained
+target belongs to a safe set disjoint from that cut.
 
 The script tests 119,298 cover extensions on sets with at most three
 points in $`I`$ and 25,164 steps of the greedy estimate on lines over

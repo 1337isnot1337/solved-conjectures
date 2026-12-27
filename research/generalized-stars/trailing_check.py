@@ -1,6 +1,7 @@
 """Finite checks for trailing.md. Python 3.10+, standard library only."""
 
 from itertools import combinations, combinations_with_replacement, product
+from random import Random
 
 
 def first_level_checks():
@@ -103,6 +104,165 @@ def boundary_checks():
                 raise ValueError((b, labels, i))
             total += 1
     return total
+
+
+def workload_checks(costs):
+    """Compare longest-job deletion to the minimum-slot recurrence."""
+    length = len(costs)
+    best = [0] + [length+1]*length
+    kept = []
+    seen = [0]*15
+    for j, work in enumerate(costs, 1):
+        for i in range(j, 0, -1):
+            end = best[i-1] + work
+            if end <= j:
+                best[i] = min(best[i], end)
+        kept.append(work)
+        if sum(kept) > j:
+            kept.remove(max(kept))
+        if best[len(kept)] > j:
+            raise ValueError((costs, j, kept))
+        restricted = 0
+        for t in range(2, 15):
+            seen[t] += work <= t
+            restricted += t*kept.count(t)
+            if restricted <= seen[t] - t:
+                raise ValueError((costs, j, kept, t))
+    return max(i for i in range(length+1) if best[i] <= length)
+
+
+def deadline_checks():
+    """Test the workload estimate and extremal deadline lists."""
+    tested = 0
+    for length in range(1, 9):
+        for jobs in product(range(2, 6), repeat=length):
+            k = workload_checks(jobs) + 1
+            for t in range(2, 15):
+                lower = (t-1)*length - ((t+1)**2//4)*(k-1) - t*(t-1)//2
+                if sum(jobs) - 2*length < lower:
+                    raise ValueError((jobs, k, t))
+            tested += 1
+
+
+    for k in range(1, 21):
+        jobs = list(range(2, 7)) + [7]*(7*k-6) + list(range(8, 15))
+        attachments = sum(jobs) - 2*len(jobs)
+        if workload_checks(jobs) != k-1 or attachments != 35*k+43:
+            raise ValueError(k)
+        for t in (13, 14):
+            if attachments != (t-1)*len(jobs) - ((t+1)**2//4)*(k-1) - t*(t-1)//2:
+                raise ValueError((k, t))
+    return tested
+
+
+def cutoff(b):
+    if b == 2:
+        return 5
+    if b >= 79:
+        return (94*b + 122)//37
+    e = next(i for i in range(12) if (i+1)*(i+2)//2 >= b)
+    return (5*b + e + 1)//2
+
+
+def schedule_bounds():
+    """At the cutoff, check the workload estimate for every positive deficit."""
+    total = 0
+    for b in range(3, 501):
+        r = cutoff(b)
+        z = 2*r-5*b
+        for delta in range(1, 3*b-r+1):
+            # Twice the lower bound for each t, using a >= 0.
+            bounds = [2*(t-1)*(z+2*delta) - ((t+1)**2//4)*(delta-1) - t*(t-1)
+                      for t in range(2, 15)]
+            if max(bounds) <= 2*(b-delta) or z < 1:
+                raise ValueError((b, r, delta, z))
+            total += 1
+    return total
+
+
+def transfer_trial(gen, b):
+    """Construct a prefix and directly check every possible conditioning cut."""
+    r = cutoff(b)
+    h = gen.randint((r-b)//2 + 1, b)
+    delta = gen.randint(1, 2*h+b-r)
+    p = r-b-h+delta
+    f = gen.randint(p, h)
+    n = b-delta
+    # The first p sets cover H. No set covers two of the distinguished
+    # points 0,...,p-1, so no smaller cover is possible.
+    sets = [{i} for i in range(p)] + [set() for _ in range(n)]
+    for x in sets[p:]:
+        if gen.randrange(6):
+            x.add(gen.randrange(p))
+    reserved = set()
+    for j in range(p, f):
+        for _ in range(gen.randint(1, 4)):
+            sets[gen.randrange(p)].add(j)
+        reserved.add(min(i for i in range(p) if j in sets[i]))
+        for _ in range(gen.randint(0, 3)):
+            sets[gen.randrange(p, p+n)].add(j)
+    candidates = set(range(p)) - reserved
+    u = gen.choice((b+1, 2*b, r+1))
+    order = list(range(h))
+    gen.shuffle(order)
+    if gen.randrange(3):
+        # Earlier candidates have harder deadlines.
+        order.sort(key=lambda x: x not in candidates)
+        order.extend([None]*(u-h))
+    else:
+        order.extend([None]*(u-h))
+        gen.shuffle(order)
+    slots = [j for j, x in enumerate(order[:b]) if x is None or x < f]
+    prefix = [None if j in slots else x for j, x in enumerate(order[:b])]
+    v = len(slots)-n
+    chosen = set()
+    extra = set(range(p, p+n))
+    if v > 0:
+        late = [x for x in candidates if x not in order[:b]]
+        chosen.update(late[:v])
+        if len(late) < v:
+            k = (v-len(late)+1)//2
+            early = [x for x in order[:b] if x in candidates]
+            # Minimum workload for each feasible candidate count.
+            best = {0: (0, [])}
+            for x in early:
+                work = 2 + sum(x in sets[y] for y in extra)
+                for i in sorted(best, reverse=True):
+                    size, seq = best[i]
+                    finish = size + work
+                    if (finish <= slots.index(order.index(x))+1
+                            and finish < best.get(i+1, (10**6,))[0]):
+                        best[i+1] = (finish, seq+[x])
+            chosen.update(best[k][1])
+    before = [x for x in order[:b] if x in chosen]
+    for x in before:
+        prefix[order.index(x)] = x
+    fillers = list(chosen)
+    for x in before:
+        group = [x] + [y for y in extra if x in sets[y]]
+        fillers.remove(x)
+        extra.difference_update(group)
+        for j in group:
+            prefix[prefix.index(None)] = h+j
+    for j in fillers:
+        prefix[prefix.index(None)] = h+j
+    for j in extra:
+        if None not in prefix:
+            break
+        prefix[prefix.index(None)] = h+j
+    if None in prefix or len(set(prefix)) != b:
+        raise ValueError(prefix)
+    known = set()
+    stars = [x | {h+i} for i, x in enumerate(sets)]
+    retained = chosen | set(range(f, h))
+    for j in range(1, b+1):
+        known.add(prefix[j-1])
+        if not (known & set(range(h))) <= set(order[:j]):
+            raise ValueError((prefix, j, order))
+        safe = set().union(*(x for x in stars if not x & known))
+        if set(range(r)) - known - safe - retained:
+            raise ValueError((prefix, j, order, sets))
+    return 1
 
 
 def extension_checks():
@@ -265,6 +425,10 @@ if __name__ == "__main__":
     print("First-level maxima", *first_level_checks())
     print("Cover and enlargement checks", cover_checks())
     print("Boundary checks", boundary_checks())
+    print("Deadline lists", deadline_checks())
+    print("Slot bounds", schedule_bounds())
+    gen = Random(9)
+    print("Prefix checks", sum(transfer_trial(gen, b) for b in range(4, 41) for _ in range(20)))
     print("Cover extensions", extension_checks())
     print("Greedy checks", greedy_checks())
     print("Tight covers", equality_checks())
