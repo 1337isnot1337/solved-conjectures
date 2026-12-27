@@ -28,6 +28,12 @@ As a separate check of the first example, run `python3 -I -B -O check.py` in thi
 
 The verifier splits by the number of tops containing $x$. At the largest degree with all allowed monomials present, each divisor involving $x$ must be covered by these tops. It checks the capacity of the remaining binary tops at each degree before enumerating completions. Accepted for this research checkpoint after static review. The execution receipt is pending. Neither mathematical proof depends on this check.
 
+## Degree seven and the finite threshold
+
+A separate proof gives the failure with degree vector $(1,3,6,10,15,21,a,6)$ and missing $a=17$. One of the two readers checked the argument at blob `6fe8dcd64cea8a8540a0507515bc91af36fdab92`. This included both constructions, the cyclic pairing, all possibilities with one zero and the exclusion of a double zero. This proof also stands independently of any computation.
+
+The same reader examined the degree threshold explanation at `89657d0663fe4309df4d14954dac671dc16ebbb0` and the code at `10a68747f7e083a71553b8e3fe43ecd58518d3cf`. They checked the update from the previous dictionary, agreement of mask indices across degrees, coverage of every coordinate including the top entry and the exhaustive comparisons for two additional examples. No objection was found. The minimum socle degree and the two additional examples require the finite check. Run `python3 -I -B -O check_small.py` in this directory. This research revision records the program after static review. The execution receipt is pending.
+
 ## Bounded prior-work search
 
 I checked the source, later versions, the authors’ survey, indexed citing literature and [the MathDB entry](https://mathdb.com/p/319694/the-interval-conjecture-for-pure-o-sequences). The negative result for four variables already answers that broader entry. Searches used the author names, BMMNZ, ICP, Conjecture 4.1, survey and monograph identifiers, interval property, pure order ideals, codimension three, three variables, monomial level Hilbert functions and spelling variants of pure O-sequences.
