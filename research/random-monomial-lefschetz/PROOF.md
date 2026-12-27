@@ -171,7 +171,7 @@ As $`j\to\infty`$, also $`D\to\infty`$, and $`j`$ and $`\nu_j`$ are bounded by p
 ```math
 h_A(d-1)-h_A(d)=m_d-m_{d-1}-\binom{d+n-2}{n-2}.
 ```
-Here $`E\,m_d=\rho_jN_d=\rho_j\dfrac{d+n-1}{n-1}\dbinom{d+n-2}{n-2}`$, which is asymptotic to $`\dfrac n{n-1}\dbinom{d+n-2}{n-2}`$. Two of the events counted by $`m_d`$ are independent unless the monomials have a common multiple of degree $`D`$. For a given monomial there are at most $`\nu_j^2`$ such partners, since it has $`\nu_j`$ multiples of degree $`D`$ and each of these has at most $`\nu_j`$ divisors of degree $`d`$. So the variance of $`m_d`$ is at most $`\nu_j^2\rho_jN_d`$, and
+Here $`E\,m_d=\rho_jN_d=\rho_j\frac{d+n-1}{n-1}\binom{d+n-2}{n-2}`$, which is asymptotic to $`\frac n{n-1}\binom{d+n-2}{n-2}`$. Two of the events counted by $`m_d`$ are independent unless the monomials have a common multiple of degree $`D`$. For a given monomial there are at most $`\nu_j^2`$ such partners, since it has $`\nu_j`$ multiples of degree $`D`$ and each of these has at most $`\nu_j`$ divisors of degree $`d`$. So the variance of $`m_d`$ is at most $`\nu_j^2\rho_jN_d`$, and
 ```math
 \frac{\mathrm{Var}(m_d)}{(E\,m_d)^2}\le\frac{\nu_j^2}{\rho_jN_d}\le\frac{\nu_j^2D}{nN_d}\cdot(1+o(1))\to0,
 ```
