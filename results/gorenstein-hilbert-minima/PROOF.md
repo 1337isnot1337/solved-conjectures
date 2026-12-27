@@ -82,7 +82,7 @@ Indeed the orthogonal complement of the right side in $`A_l`$ is $`J_l`$, by per
 From $`W\subseteq J_i`$ we get $`c_D+c_i\le n`$. Applying maximality to $`J_i`$ and using $`A_tJ_i\subseteq J_j`$ gives
 
 ```math
- \Delta=c_D-c_{D-t}\ \ge\ d(J_i)\ \ge\
+ \Delta=c_D-c_{D-t}\ \ge\ d(J_i)\ \ge
       (n-c_i)-(h_j-c_j)=\delta+c_j-c_i. \tag{4}
 ```
 
@@ -97,7 +97,7 @@ We prove
 First take $`Y\subseteq B_{D-t}`$ and let $`W'\subseteq W=B_D^*`$ be the annihilator of $`B_tY`$ under (3). The image $`A_tW'`$ lies in the annihilator of $`Y`$ in $`B_{D-t}^*`$. Hence
 
 ```math
- \Delta\ \ge\ d(W')\ \ge\
+ \Delta\ \ge\ d(W')\ \ge
       c_D-\dim B_tY-(c_{D-t}-\dim Y)
       =\Delta+\dim Y-\dim B_tY .
 ```
