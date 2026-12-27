@@ -1,0 +1,45 @@
+# Reciprocal sums after a block of powers of two
+
+OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026
+
+[Yang’s Problem 5.3](https://files.sciengine.com/pdfs/1674-7216/3NvsX74oSKhDF8fQo.pdf#page=19) asks whether a sequence of distinct increasing positive integers can have reciprocal sum greater than $`2.10`$ if no term is a sum of distinct earlier terms. It is part of [Erdős problem 876](https://www.erdosproblems.com/876). The [original question](https://users.renyi.hu/~p_erdos/1977-27.pdf#page=10) asks for the full maximum.
+
+**Partial result.** Fix the initial terms $`1,2,\ldots,2^{r-1}`$ consisting of the first $`r\ge1`$ powers of two. How much reciprocal weight can a continuation add if the next term must be at least $`N`$? Write $`d=2^r`$ and let $`R_d(N)`$ be the supremum of the added weight. Choose the unique positive integer $`k`$ maximizing $`\log(k+1)/(d-1+k)`$ and put $`q=d-1+k`$. For fixed $`d`$ we obtain
+```math
+ R_d(N)=\frac{\log(k+1)}q+
+ \frac{2}{(k+2)N}\bigl(\log N-\log\log N\bigr)+O_d(1/N).
+```
+The whole sum includes another $`2-2/d`$. Its limiting supremum is always below $`2.01`$. For instance, after the single term 1 we have $`q=3`$ and $`k=2`$. One can approach the limiting tail weight $`\log(3)/3`$ with a progression of step 3 between $`N`$ and $`3N`$. Suitable translates of the progression give both correction terms.
+
+The statements apply more generally to every integer $`d\ge2`$ if one forbids representations of a tail term by distinct earlier tail terms plus a remainder between 0 and $`d-1`$, allowing the empty sum. For powers of two these are exactly the remainders supplied by the fixed terms.
+
+**Structure.** Let $`K`$ be fixed. Every tail within $`K/N`$ of the supremum has minimum $`M=N+O_{d,K}(N/\log N)`$. In the interval $`[M,(k+1)M)`$ it differs in only $`O_{d,K}(1)`$ positions from
+```math
+ \bigcup_{i=1}^{k}\{y\in[iM,(i+1)M):y\equiv 1+i(M-1)\pmod q\}.
+```
+For $`d\ge3`$, only $`M\equiv0,1\pmod q`$ are possible for large $`N`$. For $`d=2`$ all three classes are possible. The expansion above holds with $`M=N`$ prescribed in any of the permitted classes. In every other class there is a fixed gap below the limiting value.
+
+**Growing initial block.** There is a [separate uniform formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/GROWING.md) as $`d`$ grows, valid for every $`N\ge d`$ with an absolute error bound,
+```math
+ dR_d(N)=\log\frac d{\log d}+
+       \log\left(1+\frac{d^2}{N\log d}\right)+O(1).
+```
+In particular if $`d`$ is the first omitted power of two, the supremum of the **whole** sum is
+```math
+ 2+\frac{2\log d-2\log\log d+O(1)}d .
+```
+The proof finds two nearby subset sums with disjoint supports and controls both the weight spent on them and the size of the smaller sum. It uses the sparse bound from the limiting theorem and can be read independently of the fixed-$`d`$ classification.
+
+## Reading the proof for a fixed block
+
+Start with [the main theorem and construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/CORRECTIONS.md). Its five ingredients are as follows.
+
+1. [The sharp limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/PROOF.md) comes from translating neighborhoods at distances in the limiting support. A coupling accounts for different reciprocal weights in successive unit intervals.
+2. [Stability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/STABILITY.md) recovers the residue classes from equality in the limit. It excludes even isolated terms of the wrong class away from the interval endpoints.
+3. [The endpoint estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/ENDPOINTS.md) pairs misplaced terms with holes and bounds the net loss of reciprocal weight.
+4. [The packing lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/PACKING.md) finds a long interval of subset sums with remainders and controls how many later terms fit in an interval of that length.
+5. [The harmonic estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/HARMONIC.md) uses pairs and reflection to find a second long interval. It bounds how long the later terms can retain a high density.
+
+The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/AUDIT.md) explains which arguments build on existing work for sequences without a prescribed prefix. [The research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3476) tracks the unrestricted question.
+
+**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform estimate has an unspecified absolute constant. Neither yields the numerical bound needed for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
