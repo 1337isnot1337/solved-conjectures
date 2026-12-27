@@ -7,309 +7,309 @@ For a family $`\mathcal F`$ of $`k`$-subsets of $`[n]`$, list the numbers of mem
  D_\ell(n,k)=\binom{n-2}{k-2}+\binom{n-\ell-1}{k-\ell}.
 ```
 
-**Theorem.** There is a $`k_0`$ such that for all $`k\ge k_0`$, $`4\le\ell\le k`$ and $`n\ge4k-4`$, every intersecting family $`\mathcal F\subseteq\binom{[n]}k`$ satisfies
+**Theorem.** Let $`4\le\ell\le k`$ and $`n\ge4k-4`$. Every intersecting family $`\mathcal F`$ of $`k`$-subsets of $`[n]`$ satisfies
 ```math
  d_{\ell+1}(\mathcal F)\le D_\ell(n,k). \tag{1}
 ```
 For $`\ell=4`$ and $`2k\lt n\lt4k-4`$ the bound fails.
 
-**Corollary.** There is an absolute constant $`C`$ such that (1) holds for all $`4\le\ell\le k`$, all $`n\gt Ck`$ and all intersecting $`\mathcal F`$.
+[Huang and Rao, Question 5.5](https://arxiv.org/pdf/2602.01692v3#page=12) ask whether there is an absolute constant $`C`$ such that (1) holds for all $`4\le\ell\le k`$ and $`n\gt Ck`$, and what the smallest such constant is. The theorem answers both questions. The smallest constant is 4: if $`C\lt4`$, take $`k`$ large, $`\ell=4`$ and $`n=4k-5`$. In the notation of [Frankl and Wang, Problem 1.10](https://arxiv.org/pdf/2511.15508v1#page=3) it gives $`n_0(k,\ell)\le4k-5`$ for all $`4\le\ell\le k`$, with equality for $`\ell=4`$.
 
-[Huang and Rao, Question 5.5](https://arxiv.org/pdf/2602.01692v3#page=12) asks whether such a constant exists and, if so, for its smallest value. The corollary answers the first part. For the second, the theorem shows that no constant below 4 works and that 4 works for all large $`k`$. In the notation of [Frankl and Wang, Problem 1.10](https://arxiv.org/pdf/2511.15508v1#page=3) it gives $`n_0(k,\ell)\le4k-5`$ for all $`4\le\ell\le k`$ and $`n_0(k,4)=4k-5`$, for large $`k`$. The value of $`k_0`$ is not explicit, so the proof does not decide whether 4 also works for the smaller ranks.
-
-**Earlier ranges.** [Frankl and Wang, Theorem 1.12](https://arxiv.org/pdf/2511.15508v1#page=4) proved (1) for $`4\le\ell\le k`$ and $`n\gt2\ell^2k`$. [Huang and Rao, Theorem 1.6](https://arxiv.org/pdf/2602.01692v3#page=2) proved it for $`\varepsilon k\le\ell\le k+1`$, $`n\gt C_\varepsilon k`$ and large $`k`$. The [first version](https://arxiv.org/pdf/2602.01692v1#page=2) of their paper stated it for $`20\le\ell\le k`$ and $`n\gt k^2/\ell+64k`$. None of these ranges is linear in $`k`$ uniformly in $`\ell`$.
+**Earlier ranges.** [Frankl and Wang, Theorem 1.12](https://arxiv.org/pdf/2511.15508v1#page=4) proved (1) for $`n\gt2\ell^2k`$. [Huang and Rao, Theorem 1.6](https://arxiv.org/pdf/2602.01692v3#page=2) proved it for $`\varepsilon k\le\ell\le k+1`$, $`n\gt C_\varepsilon k`$ and large $`k`$. The [first version](https://arxiv.org/pdf/2602.01692v1#page=2) of their paper stated it for $`20\le\ell\le k`$ and $`n\gt k^2/\ell+64k`$.
 
 Two families explain the bound and the order $`4k-4`$.
 
 * All $`k`$-sets that contain 1 and meet $`\{2,\ldots,\ell+1\}`$, together with all $`k`$-sets containing $`\{2,\ldots,\ell+1\}`$. The points $`2,\ldots,\ell+1`$ have degree exactly $`D_\ell(n,k)`$, so (1) is sharp.
-* All $`k`$-sets with at least three points in $`[5]`$. Call this family $`\mathcal L`$. Its five largest degrees equal $`6\binom{n-5}{k-3}+4\binom{n-5}{k-4}+\binom{n-5}{k-5}`$. Expanding $`\binom{n-2}{k-2}`$ over three points, [Frankl and Wang](https://arxiv.org/pdf/2511.15508v1#page=4) find
+* The family $`\mathcal L`$ of all $`k`$-sets with at least three points in $`[5]`$. Its five largest degrees equal $`6\binom{n-5}{k-3}+4\binom{n-5}{k-4}+\binom{n-5}{k-5}`$. By [Frankl and Wang, Example 1.13](https://arxiv.org/pdf/2511.15508v1#page=4)
 ```math
  d_5(\mathcal L)-D_4(n,k)=3\binom{n-5}{k-3}-\binom{n-5}{k-2}, \tag{2}
 ```
 which is positive exactly when $`n-k-2\lt3(k-2)`$, that is $`n\lt4k-4`$.
 
-*Proof of the corollary.* For $`k\lt k_0`$ use [Frankl and Wang, Theorem 1.12](https://arxiv.org/pdf/2511.15508v1#page=4), which gives (1) for $`n\gt2\ell^2k`$. So $`C=\max(4,2k_0^2)`$ suffices. ∎
+**Outline.** Suppose (1) fails. We move the family into five or six of its points of largest degree by shifting. Members with disjoint traces on those points then meet in several points elsewhere, which bounds the product of the numbers of members with these traces. Counting degrees shows that almost every member contains one point $`z`$. Each member avoiding $`z`$ excludes many sets through $`z`$, and Kruskal–Katona shows that one of the $`\ell+1`$ points loses more than it gains.
 
-**Outline.** Suppose there are counterexamples with $`k\to\infty`$. We move the family into five or six of its points of largest degree by shifting. Members with disjoint traces on those points then meet in several points elsewhere, which makes one of the two traces rare. A finite comparison of degrees leaves only two possibilities: the family is close to $`\mathcal L`$, or almost every member contains one point $`z`$. The first is excluded by adding five degrees. In the second, each member avoiding $`z`$ excludes many sets through $`z`$, and Kruskal–Katona shows that at least one of the $`\ell+1`$ points loses more than it gains.
+**Conventions.** Binomial coefficients $`\binom ab`$ with integers $`b\lt0`$ or $`b\gt a\ge0`$ are zero. Throughout, $`4\le\ell\le k`$ and $`n\ge4k-4`$. We assume that (1) fails for $`\mathcal F`$, and $`T`$ is a set of $`\ell+1`$ points of degree more than $`D_\ell(n,k)`$.
 
-## 1. Conventions
-
-Fix a sequence of counterexamples with $`k\to\infty`$ and $`n\ge4k-4`$. Let $`T`$ consist of $`\ell+1`$ points of largest degree, so every $`i\in T`$ has degree more than $`D_\ell(n,k)`$. Write $`p=k/n`$, $`q=1-p`$. Pass to a subsequence with $`p\to p_0\in[0,\frac14]`$ and put $`q_0=1-p_0`$, and $`\beta=p_0/q_0\le\frac13`$. The index $`\ell`$ may vary with $`k`$. All $`o(1)`$ terms refer to this sequence. We may pass to further subsequences.
-
-The **density** of a family of $`a`$-sets on $`M`$ points is its size divided by $`\binom Ma`$.
+## 1. Two counting lemmas
 
 **Kruskal–Katona.** We use the [Lovász form](https://arxiv.org/pdf/1009.2375v2#page=1). If a nonempty family of $`w`$-sets has $`\binom yw`$ members with $`y\ge w`$ real, then at least $`\binom yu`$ sets of size $`u\le w`$ lie inside its members.
 
-Take a nonempty family $`\mathcal A`$ of $`a`$-sets on $`M`$ points, let $`a+b\le M`$, and write $`|\mathcal A|=\binom{M-x}{M-a}`$ with $`0\le x\le a`$. Applying the statement to complements shows that at least $`\binom{M-x}b`$ of the $`b`$-sets are disjoint from some member of $`\mathcal A`$. If $`a/M`$ and $`b/M`$ tend to $`p_0`$ and $`x`$ is bounded, then
+**Lemma 1.** Let $`\mathcal A`$ be a nonempty family of $`a`$-sets on $`M`$ points, let $`a+b\le M`$, and write $`|\mathcal A|=\binom{M-x}{M-a}`$ with $`0\le x\le a`$. Let $`\mathcal B`$ be the family of $`b`$-sets that are disjoint from some member of $`\mathcal A`$.
+
+1. $`|\mathcal B|\ge\binom{M-x}b`$. In particular, if $`c\le a`$ is a nonnegative integer and $`|\mathcal A|\gt\binom{M-c}{M-a}`$, then $`|\mathcal B|\ge\binom{M-c}b`$.
+2. If $`c`$ is an integer with $`\max(0,a-b)\le c\le a`$ and $`|\mathcal A|\le\binom{M-c}{M-a}`$, then $`|\mathcal B|\ge|\mathcal A|`$.
+
+*Proof.* The complements of the members of $`\mathcal A`$ are $`(M-a)`$-sets, and $`\mathcal B`$ consists of the $`b`$-sets inside them. This gives the first part, as $`\binom yb`$ is increasing for $`y\ge b`$. For the second part, $`x\ge c\ge a-b`$. For $`y\ge M-a`$ the quotient $`\binom yb/\binom y{M-a}`$ is a constant divided by $`\prod_{b\le s\lt M-a}(y-s)`$, so it does not decrease as $`x=M-y`$ grows. If $`a\ge b`$, it equals 1 at $`x=a-b`$. If $`a\lt b`$, it is at least its value $`\binom Mb/\binom Ma`$ at $`x=0`$, which is at least 1 because $`a\lt b\le M-a`$. ∎
+
+**Lemma 2.** Let $`r\ge1`$, let $`a,b\le(M+1)/2`$, and let $`\mathcal A,\mathcal B`$ be families of $`a`$-sets and $`b`$-sets on $`[M]`$ with $`|A\cap B|\ge r`$ for all $`A\in\mathcal A`$, $`B\in\mathcal B`$. Then there are integers $`u,v\ge0`$ with $`u+v=2r`$ and
 ```math
- \binom{M-x}{M-a}/\binom Ma=p_0^x+o(1),\qquad \binom{M-x}b/\binom Mb=q_0^x+o(1). \tag{3}
+ |\mathcal A|\,|\mathcal B|\le\binom M{a-u}\binom M{b-v}.
 ```
 
-## 2. The case of a point in almost all members
-
-Let $`z`$ be a point, $`N=n-1`$ and $`V=[n]\setminus\{z\}`$. Let $`\mathcal G`$ consist of the members of $`\mathcal F`$ avoiding $`z`$ and put $`g=|\mathcal G|`$. Let $`\mathcal H`$ consist of the $`(k-1)`$-sets $`L\subset V`$ with $`L\cup\{z\}\notin\mathcal F`$. Every $`(k-1)`$-set disjoint from a member of $`\mathcal G`$ belongs to $`\mathcal H`$.
-
-Suppose that $`A\subseteq V`$ and each $`i\in A`$ has $`d_i(\mathcal F)\gt\binom{n-2}{k-2}+\Delta`$, where $`\Delta\ge0`$. As $`\binom{N-1}{k-2}`$ sets of size $`k`$ contain both $`z`$ and $`i`$,
-```math
- d_{\mathcal G}(i)-d_{\mathcal H}(i)\gt\Delta\qquad(i\in A). \tag{4}
-```
-Let $`e_i`$ be the number of members of $`\mathcal G`$ that miss $`i`$. If $`e_i\gt0`$, write $`e_i=\binom{N-1-x_i}{N-1-k}`$ with $`0\le x_i\le k`$. The members counted by $`e_i`$ lie in $`V\setminus\{i\}`$. The $`(k-2)`$-sets there that are disjoint from one of them give, after adding $`i`$, members of $`\mathcal H`$. By Section 1,
-```math
- d_{\mathcal H}(i)\ge\binom{N-1-x_i}{k-2}=R(x_i)\,e_i,\qquad
- R(x)=\prod_{s=0}^{N-2k}\frac{k-1+s}{k-x+1+s}. \tag{5}
-```
-The function $`R`$ increases on $`[0,k]`$. For an integer $`2\le x\le k`$ we also have $`\binom{N-1-x}{N-1-k}=\binom{N-1-x}{k-x}`$, so
-```math
- R(x)=\prod_{r=k-x}^{k-3}\frac{N-1-x-r}{r+1}\ge\left(\frac{N+2-2k}{k-2}\right)^{x-2}\ge2^{x-2}. \tag{6}
-```
-For fixed $`x`$ and $`p_0\gt0`$, (3) gives $`R(x)\to(q_0/p_0)^{x-2}`$.
-
-Since $`d_{\mathcal G}(i)\le g`$, (4) and (5) give, for each $`i\in A`$ with $`e_i\gt0`$,
-```math
- \binom{N-1-x_i}{k-2}\lt g,\qquad e_i\lt g/R(x_i). \tag{7}
-```
-Put $`\gamma=g/\binom Nk`$. The first inequality in (7) says
-```math
- \binom{N-1-x_i}{k-2}/\binom{N-1}{k-2}\lt\gamma\,\frac{N(N-k+1)}{k(k-1)}. \tag{8}
-```
-
-**Lemma 1.** A sequence of counterexamples cannot have points $`z`$ with one of the following properties.
-
-* (a) $`p_0=0`$ and $`\gamma=O(p^3)`$.
-* (b) $`p_0\gt0`$ and $`\limsup\gamma\le p_0^4`$.
-* (c) $`p_0\gt0`$, $`\ell=4`$ and $`\limsup\gamma\lt p_0^2q_0^2`$.
-
-*Proof.* Choose $`A\subseteq T\setminus\{z\}`$ with $`|A|=\ell`$ and use (4) with $`\Delta=\binom{n-\ell-1}{k-\ell}=\binom{N-\ell}{k-\ell}`$. At most $`\Delta`$ members of $`\mathcal G`$ contain $`A`$. If every $`e_i`$ vanishes, then $`d_{\mathcal G}(i)=g\le\Delta`$, which contradicts (4). Otherwise let $`e_j`$ be the largest. Then
-```math
- d_{\mathcal G}(j)=g-e_j\le\Delta+\sum_{i\in A\setminus\{j\}}e_i\le\Delta+(\ell-1)e_j .
-```
-With (4) and (5) this gives
-```math
- R(x_j)\lt\ell-1. \tag{9}
-```
-It remains to show that $`R(x_i)\ge\ell-1`$ whenever $`e_i\gt0`$, for large $`k`$.
-
-In case (c) suppose $`x_i`$ stays bounded on a subsequence. The left side of (8) is $`q_0^{x_i}+o(1)`$, and the right side has upper limit less than $`q_0^3`$. So $`x_i\ge3+c`$ for a fixed $`c\gt0`$ and all large indices, and $`R(x_i)\ge R(3+c)\to(q_0/p_0)^{1+c}\ge3^{1+c}`$. This contradicts (9).
-
-In case (a) the right side of (8) is $`O(p)`$. For bounded $`x`$ the left side tends to one, so $`x_i\to\infty`$ uniformly in $`i`$. In case (b) the right side of (8) has upper limit at most $`p_0^2q_0`$, so every limit point of the $`x_i`$ is at least
-```math
- 1+\frac{2\log(1/p_0)}{\log(1/q_0)}\ge1+\frac{2\log4}{\log(4/3)}\gt10 .
-```
-Hence $`R(x_i)\ge1001`$ for large $`k`$ in both cases: use (6) in the first and $`R(10)\to(q_0/p_0)^8\ge3^8`$ in the second. This contradicts (9) if $`\ell\le1001`$.
-
-Let $`\ell\gt1001`$. By (7) the members of $`\mathcal G`$ omit on average fewer than $`\ell/1001`$ points of $`A`$. So at least $`g/2`$ members contain at least $`\ell-s`$ points of $`A`$, where $`s=\lfloor\ell/500\rfloor`$. As $`k/N\le0.26`$ for large $`k`$,
-```math
- g\le2\binom\ell s\binom{N-\ell+s}{k-\ell+s}
- \le2(500e)^{\ell/500}\left(\frac kN\right)^{\ell-s}\binom Nk,
-```
-and the right side of (8) is at most
-```math
- 2.1\,(500e)^{\ell/500}\left(\frac kN\right)^{0.998\ell-2}\le40\cdot0.27^{\,\ell}.
-```
-Suppose $`x_i\lt X:=3+\log_2\ell`$. Then $`\lceil X\rceil=O(\log k)`$, and the left side of (8) is at least
-```math
- \prod_{t=1}^{\lceil X\rceil}\left(1-\frac{k-2}{N-t}\right)\ge0.7^{\,X+1}\ge0.24\,\ell^{-0.52}.
-```
-This is false for $`\ell\gt1001`$. So $`x_i\ge X`$, and (6) with the monotonicity of $`R`$ gives $`R(x_i)\ge2^{\lfloor x_i\rfloor-2}\ge\ell`$, contradicting (9). ∎
-
-## 3. Shifting into a few points
-
-Let $`T'\subseteq T`$ have $`m`$ points, where $`m`$ is 5 or 6. For $`u\notin T'`$ and $`j\in T'`$ replace $`F\in\mathcal F`$ by $`(F\setminus\{u\})\cup\{j\}`$ whenever $`u\in F`$, $`j\notin F`$ and the new set is not in $`\mathcal F`$. This keeps the size of the family and the intersection property, and no degree in $`T'`$ decreases ([Huang and Rao, Section 2](https://arxiv.org/pdf/2602.01692v3#page=3)). Repeat for all such pairs until nothing changes. The process stops, because each effective step raises the sum of the degrees in $`T'`$. Let $`\mathcal F'`$ be the result. Then $`|\mathcal F'|=|\mathcal F|`$, all degrees in $`T'`$ still exceed $`D_\ell(n,k)`$, and
-```math
- F\in\mathcal F',\ u\in F\setminus T',\ j\in T'\setminus F\ \Longrightarrow\ (F\setminus\{u\})\cup\{j\}\in\mathcal F'. \tag{10}
-```
-
-For $`X\subseteq T'`$ let $`\mathcal F'(X)`$ consist of the sets $`F\setminus X`$ with $`F\in\mathcal F'`$ and $`F\cap T'=X`$. These are $`(k-|X|)`$-sets on $`n-m`$ points. Let $`\alpha_X`$ be the density of $`\mathcal F'(X)`$.
-
-**Lemma 2.** Let $`X,Y\subseteq T'`$.
-
-1. If $`X\subseteq Y`$, then $`\alpha_X\le\alpha_Y`$.
-2. If $`X\cap Y=\emptyset`$, any member of $`\mathcal F'(X)`$ and any member of $`\mathcal F'(Y)`$ have at least $`r=m+1-|X|-|Y|`$ common points.
-
-*Proof.* By (10), $`\mathcal F'(X\cup\{j\})`$ contains all sets obtained by deleting one point from a member of $`\mathcal F'(X)`$. The density of this shadow is at least $`\alpha_X`$, by counting inclusions. For the second part take $`F,F'\in\mathcal F'`$ with traces $`X`$ and $`Y`$. If they had at most $`m-|X|-|Y|`$ common points, we could use (10) to replace these points in $`F`$ by distinct points of $`T'\setminus(X\cup Y)`$. The result would be a member of $`\mathcal F'`$ disjoint from $`F'`$. ∎
-
-**Lemma 3.** Let $`\mathcal A`$ and $`\mathcal B`$ be families of $`a`$-sets and $`b`$-sets on $`[M]`$ such that $`|A\cap B|\ge r`$ for all $`A\in\mathcal A`$, $`B\in\mathcal B`$, with $`r\ge1`$ fixed, $`M\to\infty`$ and $`a/M,b/M\to p_0`$. Let $`\alpha,\alpha'`$ be their densities.
-
-1. If $`p_0\gt0`$, then $`\alpha\alpha'\le\beta^{2r}+o(1)`$.
-2. If $`p_0=0`$ and $`a,b\le p'M`$ with $`p'\to0`$, then $`\alpha\alpha'=O(p'^{\,2r})`$.
-3. If $`p_0\gt0`$ and $`\alpha\to p_0^x`$ with $`x\ge0`$, then $`\alpha'\le1-q_0^x+o(1)`$. Also $`\min(\alpha,\alpha')\le p_0+o(1)`$.
-
-*Proof.* Part 3 follows from (3). For its last statement, if $`\alpha\gt p_0+c`$ then the corresponding $`x`$ is less than one by a fixed amount, and $`1-q_0^x\lt p_0`$.
-
-For parts 1 and 2 apply the usual shifts that replace a point by a smaller one, simultaneously to both families. They keep the sizes and the condition $`|A\cap B|\ge r`$. So we may assume that both families are closed under such replacements.
+*Proof.* We may assume that both families are nonempty. Apply the usual shifts that replace a point by a smaller one, simultaneously to both families. They keep the sizes and the condition $`|A\cap B|\ge r`$. So we may assume that both families are closed under such replacements.
 
 *Claim (Frankl, The shifting technique in extremal set theory, 1987).* For all $`A\in\mathcal A`$ and $`B\in\mathcal B`$ there is an $`i`$ with $`|A\cap[i]|+|B\cap[i]|\ge i+r`$.
 
 Suppose the claim fails for a pair $`(A,B)`$, and choose such a pair with $`|A\cap B|`$ as small as possible. Let $`j`$ be the $`r`$th smallest point of $`A\cap B`$. Then $`|(A\cup B)\cap[j]|+r\lt j+r`$, so some $`i\lt j`$ lies outside $`A\cup B`$. Put $`A'=(A\setminus\{j\})\cup\{i\}\in\mathcal A`$. For $`i\le s\lt j`$ the set $`A\cup B`$ misses $`i`$ and $`A\cap B`$ has fewer than $`r`$ points in $`[s]`$. Hence $`|A'\cap[s]|+|B\cap[s]|\le1+(s-1)+(r-1)`$. For other $`s`$ the sum is the same as for $`A`$. So the claim fails for $`(A',B)`$, and $`|A'\cap B|=|A\cap B|-1`$, a contradiction.
 
-Let $`\lambda(A)=\max_{0\le i\le M}(2|A\cap[i]|-i)\ge0`$, and let $`u`$ and $`v`$ be the smallest values of $`\lambda`$ on $`\mathcal A`$ and $`\mathcal B`$. For sets attaining them, $`|A\cap[i]|+|B\cap[i]|\le i+(u+v)/2`$ for every $`i`$. The claim gives $`u+v\ge2r`$. So $`\alpha\alpha'`$ is at most the product of the probabilities that $`\lambda\ge u`$ for a random $`a`$-set and $`\lambda\ge v`$ for a random $`b`$-set. We may lower $`u,v`$ to nonnegative integers with sum $`2r`$.
+Let $`\lambda(A)=\max_{0\le i\le M}(2|A\cap[i]|-i)\ge0`$, and let $`u`$ and $`v`$ be the smallest values of $`\lambda`$ on $`\mathcal A`$ and $`\mathcal B`$. For sets attaining them, $`|A\cap[i]|+|B\cap[i]|\le i+(u+v)/2`$ for every $`i`$. The claim gives $`u+v\ge2r`$.
 
-If $`p_0\gt0`$, the event $`\lambda\ge u`$ says that a walk with steps $`+1`$ for points of the set and $`-1`$ for other points reaches $`u`$. For a random $`a`$-set the first $`L`$ steps converge in law to independent steps with probability $`p_0`$ of $`+1`$. By Hoeffding's inequality for sampling without replacement, the probability that the walk is nonnegative at some time after $`L`$ is at most $`\sum_{i\gt L}e^{-ci}`$ with $`c\gt0`$ fixed. So the probability of reaching $`u`$ tends to $`\beta^u`$, the value for the walk with independent steps.
+It remains to count the $`a`$-sets with $`\lambda\ge u`$. They correspond to walks from 0 with $`a`$ steps $`+1`$ and $`M-a`$ steps $`-1`$ that reach $`u`$. For $`u=0`$ there are $`\binom Ma`$. For $`u\ge1`$ the walk ends at $`2a-M\le1\le u`$. Reflecting the part after the first visit to $`u`$ gives a bijection with the walks ending at $`2u-2a+M`$. There are $`\binom M{a-u}`$ of them. The same holds for $`b`$ and $`v`$. As $`\binom M{a-u}`$ does not increase with $`u`$, we may lower $`u`$ and $`v`$ until their sum is $`2r`$. ∎
 
-If $`p_0=0`$, the union bound gives for $`u\ge1`$
+## 2. A point in almost all members
+
+Let $`z`$ be a point and $`V=[n]\setminus\{z\}`$. Let $`\mathcal G`$ consist of the members of $`\mathcal F`$ avoiding $`z`$ and put $`g=|\mathcal G|`$. Let $`\mathcal H`$ consist of the $`(k-1)`$-sets $`L\subset V`$ with $`L\cup\{z\}\notin\mathcal F`$. Every $`(k-1)`$-subset of $`V`$ disjoint from a member of $`\mathcal G`$ belongs to $`\mathcal H`$.
+
+Suppose that each point $`i`$ of a set $`A\subseteq V`$ has degree more than $`\binom{n-2}{k-2}+\Delta`$ in $`\mathcal F`$, where $`\Delta\ge0`$. As $`\binom{n-2}{k-2}`$ sets of size $`k`$ contain both $`z`$ and $`i`$,
 ```math
- \Pr(\lambda\ge u)\le\sum_{i\ge u}\binom i{\lceil(i+u)/2\rceil}p'^{\,\lceil(i+u)/2\rceil}
- \le p'^{\,u}\sum_{t\ge0}2^{u+t}p'^{\,t/2}=O(p'^{\,u}).
+ d_{\mathcal G}(i)-d_{\mathcal H}(i)\gt\Delta\qquad(i\in A). \tag{3}
 ```
-This proves the lemma. ∎
-
-**Limits.** For $`p_0\gt0`$ pass to a subsequence on which every $`\alpha_X`$ converges, and denote the limit by $`\alpha_X`$ as well. Put
+Let $`e_i`$ be the number of members of $`\mathcal G`$ that miss $`i`$. If $`e_i\gt0`$, write $`e_i=\binom{n-2-x_i}{n-2-k}`$ with $`0\le x_i\le k`$. The members counted by $`e_i`$ lie in the $`n-2`$ points of $`V\setminus\{i\}`$. The $`(k-2)`$-sets there that are disjoint from one of them give, after adding $`i`$, members of $`\mathcal H`$. By Lemma 1
 ```math
- w_j=p_0^{\,j-1}q_0^{\,m-j}\quad(1\le j\le m),\qquad
- \delta_i=\sum_{i\in X\subseteq T'}w_{|X|}\,\alpha_X .
+ d_{\mathcal H}(i)\ge\binom{n-2-x_i}{k-2}=R(x_i)\,e_i,\qquad R(x)=\binom{n-2-x}{k-2}/\binom{n-2-x}{n-2-k}. \tag{4}
 ```
-As $`\binom{n-m}{k-j}/\binom{n-1}{k-1}\to w_j`$, the degree of $`i\in T'`$ in $`\mathcal F'`$ divided by $`\binom{n-1}{k-1}`$ tends to $`\delta_i`$. Hence $`\delta_i\ge p_0`$ for all $`i\in T'`$. If $`\ell=4`$, then $`\delta_i\ge p_0+p_0^3q_0`$.
-
-We drop the index 0 of $`p_0,q_0`$ in Sections 4 and 5. For disjoint $`X,Y`$ Lemma 3 gives
+As in the proof of Lemma 1, $`R`$ increases on $`[0,k]`$. For an integer $`c`$ with $`2\le c\le k`$,
 ```math
- \alpha_X\alpha_Y\le\beta^{2(m+1-|X|-|Y|)},\qquad \min(\alpha_X,\alpha_Y)\le p,\qquad
- \alpha_X=p^x\ \Rightarrow\ \alpha_Y\le1-q^x. \tag{11}
+ R(c)=\binom{n-2-c}{k-2}/\binom{n-2-c}{k-c}=\prod_{s=0}^{c-3}\frac{n-k-2-s}{k-2-s}\ge\left(\frac{n-k-2}{k-2}\right)^{c-2}\ge3^{c-2}, \tag{5}
 ```
-The last statement includes $`x=\infty`$ for $`\alpha_X=0`$. We write $`X^c=T'\setminus X`$. We say that a set **has weight** $`j`$ for $`W\subseteq T'`$ if it contains $`j`$ points of $`W`$. Then $`\sum_{i\in W}\delta_i`$ is the sum of $`|X\cap W|\,w_{|X|}\alpha_X`$ over $`X`$, and we group each $`X`$ with $`X^c`$. The following comparison is used repeatedly. For $`\alpha_X=p^x`$, $`|X|=j\lt m/2`$ and weights $`a,b`$ with $`b\gt0`$,
+because $`n-k-2\ge3(k-2)`$. Since $`d_{\mathcal G}(i)\le g`$, (3) and (4) give for each $`i\in A`$ with $`e_i\gt0`$
 ```math
- a\,w_j\alpha_X+b\,w_{m-j}\alpha_{X^c}\le b\,w_{m-j}\quad\text{whenever}\quad a\,\beta^x\le b\,\beta^{\,m-2j}, \tag{12}
+ \binom{n-2-x_i}{k-2}\lt g,\qquad e_i\lt g/R(x_i). \tag{6}
 ```
-because $`w_j/w_{m-j}=\beta^{-(m-2j)}`$ and $`p^x=\beta^xq^x`$.
+The left side of the first inequality decreases as $`x_i`$ grows on $`[0,k]`$, since $`n-2-k\ge k-2`$.
 
-Numerical values below are at $`p=\frac14`$. They bound the expressions for all $`0\lt p\le\frac14`$, since each term $`p^aq^b`$ that occurs with $`a\ge1`$ is increasing for $`p\le a/(a+b)`$. The two exceptions $`pq^4`$ and $`pq^5`$ are at most $`0.082`$ and $`0.067`$.
+**Lemma 3.** The following cannot occur.
+
+* (a) $`\ell=4`$ and $`g\le\binom{n-5}{k-2}`$ for some point $`z`$.
+* (b) $`\ell\ge5`$ and $`g\lt\binom{n-5}{k-4}`$ for some point $`z`$.
+
+*Proof.* Choose $`A\subseteq T\setminus\{z\}`$ with $`|A|=\ell`$ and use (3) with $`\Delta=\binom{n-\ell-1}{k-\ell}`$. At most $`\Delta`$ members of $`\mathcal G`$ contain $`A`$. If every $`e_i`$ vanishes, then $`d_{\mathcal G}(i)=g\le\Delta`$, which contradicts (3). Otherwise let $`e_j`$ be the largest. Then
+```math
+ d_{\mathcal G}(j)=g-e_j\le\Delta+\sum_{i\in A\setminus\{j\}}e_i\le\Delta+(\ell-1)e_j .
+```
+With (3) and (4) this gives
+```math
+ R(x_j)\lt\ell-1. \tag{7}
+```
+
+(a) By (6), $`\binom{n-2-x_j}{k-2}\lt\binom{n-5}{k-2}`$. So $`x_j\gt3`$ and $`R(x_j)\ge R(3)\ge3`$, which contradicts (7).
+
+(b) For $`4\le t\le\ell`$, (5) and $`\frac{k-t}{n-1-k}\le\frac{k-4}{3k-5}\lt\frac13`$ give
+```math
+ \binom{n-2-t}{k-2}\ge3^{t-2}\binom{n-2-t}{k-t}=3^{t-2}\,\frac{n-1-k}{n-1-t}\binom{n-1-t}{k-t}\ge\frac34\,3^{t-2}\binom{n-1-t}{k-t}. \tag{8}
+```
+Let $`t\in[4,\ell]`$ be the largest integer with $`g\le2\binom{n-1-t}{k-t}`$. It exists, since $`t=4`$ has this property. By (8), $`\binom{n-2-t}{k-2}\gt g`$. So (6) gives $`x_i\gt t`$ and $`R(x_i)\ge3^{t-2}`$ whenever $`i\in A`$ and $`e_i\gt0`$.
+
+We claim that $`R(x_i)\ge2(t+1)`$ for these $`i`$. This is clear for $`t\ge5`$. For $`t=4`$ we use $`g\lt\binom{n-5}{k-4}`$. By (8) and $`\frac{k-2}{n-6}\le\frac{k-2}{4k-10}\le\frac3{10}`$,
+```math
+ \binom{n-7}{k-2}=\left(1-\frac{k-2}{n-6}\right)\binom{n-6}{k-2}\ge\frac7{10}\cdot\frac{27}4\binom{n-5}{k-4}\gt g .
+```
+So $`x_i\gt5`$ and $`R(x_i)\ge R(5)\ge27`$.
+
+Suppose $`t\lt\ell`$, and take $`t+1`$ points of $`A`$. By (6) at most $`g/2`$ members of $`\mathcal G`$ miss one of them. The others contain all $`t+1`$ points, so $`g\le2\binom{n-1-(t+1)}{k-(t+1)}`$. This contradicts the choice of $`t`$. Hence $`t=\ell`$ and $`R(x_j)\ge3^{\ell-2}\ge\ell-1`$, which contradicts (7). ∎
+
+## 3. Shifting into a few points
+
+Let $`T'\subseteq T`$ have $`m`$ points, where $`m`$ is 5 or 6. For $`u\notin T'`$ and $`j\in T'`$ replace $`F\in\mathcal F`$ by $`(F\setminus\{u\})\cup\{j\}`$ whenever $`u\in F`$, $`j\notin F`$ and the new set is not in $`\mathcal F`$. This keeps the size of the family and the intersection property ([Huang and Rao, Section 2](https://arxiv.org/pdf/2602.01692v3#page=3)), and no degree in $`T'`$ decreases. Repeat for all such pairs until nothing changes. The process stops, because each effective step raises the sum of the degrees in $`T'`$. Let $`\mathcal F'`$ be the result. Then $`|\mathcal F'|=|\mathcal F|`$, all degrees in $`T'`$ still exceed $`D_\ell(n,k)`$, and
+```math
+ F\in\mathcal F',\ u\in F\setminus T',\ j\in T'\setminus F\ \Longrightarrow\ (F\setminus\{u\})\cup\{j\}\in\mathcal F'. \tag{9}
+```
+
+For $`X\subseteq T'`$ let $`\mathcal F'(X)`$ consist of the sets $`F\setminus X`$ with $`F\in\mathcal F'`$ and $`F\cap T'=X`$. These are $`(k-|X|)`$-sets on $`n-m`$ points. Put
+```math
+ N_X=|\mathcal F'(X)|,\qquad W_j=\binom{n-m}{k-j},\qquad X^c=T'\setminus X .
+```
+So $`N_X\le W_{|X|}`$, and the degree of $`i\in T'`$ in $`\mathcal F'`$ is the sum of $`N_X`$ over the sets $`X`$ containing $`i`$. More generally, for $`S\subseteq T'`$ the sum of the degrees of the points of $`S`$ is $`\sum_X|X\cap S|\,N_X`$. We call $`|X\cap S|`$ the **weight** of $`X`$.
+
+**Lemma 4.** Let $`X,Y\subseteq T'`$.
+
+1. If $`X\subseteq Y`$ and $`|Y|\le k`$, then $`N_X/W_{|X|}\le N_Y/W_{|Y|}`$.
+2. If $`X\cap Y=\emptyset`$ and $`s=2m+2-|X|-|Y|`$, then $`N_XN_Y\le W_{\lfloor s/2\rfloor}W_{\lceil s/2\rceil}`$.
+3. If $`N_X\le\binom{n-m-c}{k-|X|-c}`$ for an integer $`c`$ with $`\max(0,m-2|X|)\le c\le k-|X|`$, and $`m-|X|\le k`$, then $`N_X+N_{X^c}\le W_{m-|X|}`$.
+4. If $`N_X\gt\binom{n-m-c}{k-|X|-c}`$ for an integer $`c`$ with $`0\le c\le k-|X|`$, and $`m-|X|\le k`$, then $`N_{X^c}\le W_{m-|X|}-\binom{n-m-c}{k-m+|X|}`$.
+
+*Proof.* 1. By (9), $`\mathcal F'(X\cup\{j\})`$ contains all sets obtained by deleting one point from a member of $`\mathcal F'(X)`$. Counting inclusions shows that the density does not decrease.
+
+2. Let $`F,F'\in\mathcal F'`$ have traces $`X`$ and $`Y`$. If they had at most $`m-|X|-|Y|`$ common points, we could use (9) to replace these points in $`F`$ by distinct points of $`T'\setminus(X\cup Y)`$. The result would be a member of $`\mathcal F'`$ disjoint from $`F'`$. So they have at least $`r=m+1-|X|-|Y|`$ common points. The sizes $`k-|X|`$ and $`k-|Y|`$ are at most $`(n-m+1)/2`$, because $`n-m+1\ge4k-4-m+1\ge2k`$ for $`m=5,k\ge4`$ and for $`m=6,k\ge5`$. Lemma 2 gives $`N_XN_Y\le W_{|X|+u}W_{|Y|+v}`$ with $`u+v=2r`$, and the two indices add up to $`s`$. Binomial coefficients are log-concave, so the product is largest when the indices are as equal as possible.
+
+3 and 4. Part 3 is clear if $`N_X=0`$. Every member of $`\mathcal F'(X)`$ meets every member of $`\mathcal F'(X^c)`$. Apply Lemma 1 with $`M=n-m`$, $`a=k-|X|`$ and $`b=k-m+|X|`$. Here $`a+b=2k-m\le M`$, $`a-b=m-2|X|`$ and $`\binom{M-c}{M-a}=\binom{M-c}{a-c}`$. ∎
 
 ## 4. Five points
 
-Let $`\ell=4`$ and $`p_0\gt0`$. Take $`T'=T`$, so $`m=5`$. We may replace $`\mathcal F`$ by $`\mathcal F'`$, which is a counterexample too. Here $`w_1=q^4`$, $`w_2=pq^3`$, $`w_3=p^2q^2`$, $`w_4=p^3q`$, $`w_5=p^4`$. Let
+Let $`\ell=4`$, $`T'=T`$ and $`m=5`$, so $`W_j=\binom{n-5}{k-j}`$. For $`j\ge2`$
 ```math
- \delta_{\mathcal L}=6w_3+4w_4+w_5
+ \frac{W_{j+1}}{W_j}=\frac{k-j}{n-k-4+j}\le\frac13, \tag{10}
 ```
-be the value of each $`\delta_i`$ for the family $`\mathcal L`$. A direct expansion gives
+and splitting $`\binom{n-2}{k-2}`$ over three points gives
 ```math
- p+p^3q-\delta_{\mathcal L}=p(1-4p)(1-p)^2\ge0. \tag{13}
+ D_4(n,k)=W_2+3W_3+4W_4+W_5. \tag{11}
 ```
+Put $`E=\binom{n-6}{k-3}=\frac{k-2}{n-5}W_2`$, and let $`\Gamma`$ be the graph of the pairs $`X\subset T`$ with $`N_X\gt E`$. By (10) and $`\frac{n-5}{n-k-2}=1+\frac{k-3}{n-k-2}\le\frac43`$,
+```math
+ \frac{W_4^2}E=\frac{k-3}{n-k-1}\cdot\frac{n-5}{n-k-2}\,W_4\le\frac49W_4\le\frac4{81}W_2. \tag{12}
+```
+In particular $`W_4\lt E`$. So no two edges of $`\Gamma`$ are disjoint, by Lemma 4(2) with $`s=8`$. Hence $`\Gamma`$ is empty, a triangle, or a star with at most four leaves.
 
-Let $`\Gamma`$ be the graph of the pairs $`X\subset T`$ with $`\alpha_X\gt p`$. By (11) its edges pairwise intersect. So $`\Gamma`$ is empty, a triangle, or a star with at most four leaves.
+Let $`e`$ be an edge of $`\Gamma`$. Lemma 4(2) with $`s=8,9,10`$, (10) and (12) give
+```math
+ N_X\le\frac4{81}W_2,\qquad N_X\le\frac4{243}W_2,\qquad N_X\le\frac4{729}W_2 \tag{13}
+```
+for a pair $`X`$ disjoint from $`e`$, a point $`X`$ outside $`e`$ and $`X=\emptyset`$, respectively. Lemma 4(4) with $`c=1`$ gives
+```math
+ N_{e^c}\le W_3-\binom{n-6}{k-3}=\binom{n-6}{k-4}=\frac{k-3}{n-5}W_3\le\frac14W_3. \tag{14}
+```
+If a pair $`X`$ is not an edge, Lemma 4(3) with $`c=1`$ gives
+```math
+ N_X+N_{X^c}\le W_3. \tag{15}
+```
 
 ### 4.1. No edges
 
-All pairs have $`\alpha\le p`$, and so do all single points by Lemma 2. For single points $`i\ne j`$ (11) gives $`\alpha_i\alpha_j\le\beta^8`$, so all but at most one of them, say point 1, have $`\alpha_i\le\beta^4\le p^3`$. Let $`W=\{2,3,4,5\}`$ and use (12).
-
-* A pair $`\{1,j\}`$ has weight 1 and its complement weight 3. As $`\beta^x\le\beta\lt3\beta`$, the two contribute at most $`3w_3`$, with equality only if $`x=\infty`$.
-* A pair $`\{i,j\}\subset W`$ has weight 2 and its complement weight 2. They contribute at most $`2w_3`$.
-* A point $`j\in W`$ has weight 1 and its complement weight 3. Here $`x\ge3`$, so they contribute at most $`3w_4`$. The complement of $`\{1\}`$ contributes at most $`4w_4`$, and $`T`$ at most $`4w_5`$.
-
-The total is at most $`24w_3+16w_4+4w_5=4\delta_{\mathcal L}`$. So $`4(p+p^3q)\le4\delta_{\mathcal L}`$. By (13) this forces $`p_0=\frac14`$ and equality throughout. In particular $`\alpha_{1j}=0`$ for all $`j`$, and $`\alpha_1=0`$ by Lemma 2. Now add all five $`\delta_i`$ in the same way. A pair and its complement have weights 2 and 3, a point and its complement 1 and 4, and all points have $`x\ge3`$. The total is at most $`5\delta_{\mathcal L}`$, with equality only if every pair has $`x=\infty`$. Hence $`\alpha_X=0`$ for $`|X|\le2`$ and $`\alpha_X=1`$ for $`|X|\ge3`$.
-
-This is excluded by an exact count. Let $`1\le|X|\le2`$, and suppose that $`\mathcal F(X)`$ has $`s\gt0`$ members. Put $`M=n-5`$, $`a=k-|X|`$, $`b=k-5+|X|`$ and $`s=\binom{M-x}{M-a}`$. The density of $`\mathcal F(X)`$ tends to zero, so $`x\to\infty`$. By Section 1 at least $`\binom{M-x}b`$ of the $`b`$-sets are disjoint from a member of $`\mathcal F(X)`$ and thus missing from $`\mathcal F(X^c)`$. Their number divided by $`s`$ is
+By Lemma 4(2) with $`s=10`$, two different points have $`N_iN_j\le W_5^2`$. So all but at most one point, say 1, have $`N_i\le W_5`$. Moreover
 ```math
- \prod_{i=0}^{M-a-b-1}\frac{b+1+i}{a-x+1+i},
+ \frac{W_5}{\binom{n-8}{k-4}}=\frac{n-5}{n-k}\cdot\frac{n-6}{n-k-1}\cdot\frac{n-7}{n-k-2}\cdot\frac{k-4}{n-k-3}\le\left(\frac43\right)^3\cdot\frac13\lt1 .
 ```
-which increases with $`x`$. At $`x=10`$ it tends to $`3^{\,10-(a-b)}\ge3^7`$. So $`|X^c|`$ times the number of missing sets exceeds $`|X|s`$, and
+So Lemma 4(3) with $`c=3`$ applies to the points $`X=\{j\}`$ with $`j\ge2`$ and gives $`N_X+N_{X^c}\le W_4`$.
+
+Let $`S=\{2,3,4,5\}`$ and add the degrees of its points.
+
+* A pair $`\{1,j\}`$ has weight 1 and its complement weight 3. Together they contribute at most $`3W_3`$ by (15).
+* A pair in $`S`$ has weight 2 and its complement weight 2. They contribute at most $`2W_3`$.
+* A point $`j\in S`$ has weight 1 and its complement weight 3. They contribute at most $`3W_4`$.
+* The set $`S`$ contributes at most $`4W_4`$, and $`T`$ at most $`4W_5`$.
+
+The sum of the four degrees is at most $`24W_3+16W_4+4W_5`$. So some point of $`T`$ has degree at most
 ```math
- \sum_{i\in T}d_i(\mathcal F)=\sum_{X\subseteq T}|X|\,|\mathcal F(X)|
- \le\sum_{|X|\ge3}|X|\binom{n-5}{k-|X|}=5\,d_5(\mathcal L).
+ 6W_3+4W_4+W_5=D_4(n,k)-(W_2-3W_3)\le D_4(n,k)
 ```
-So $`d_5(\mathcal F)\le d_5(\mathcal L)\le D_4(n,k)`$ by (2) and $`n\ge4k-4`$. This contradicts the choice of $`\mathcal F`$.
+by (11) and (10). This is a contradiction.
 
 ### 4.2. A triangle or a star with at most three leaves
 
-Let $`e`$ be an edge of $`\Gamma`$. By (11), pairs disjoint from $`e`$ have $`\alpha\le\eta:=\beta^4/p`$, points outside $`e`$ have $`\alpha\le\zeta:=\beta^6/p\le p^3`$, and $`\alpha_{e^c}\le p`$.
+*Two uncovered points.* Suppose that $`\Gamma`$ has an edge and misses the points 4 and 5. This covers the triangle and the stars with one or two leaves. We add the degrees of 4 and 5.
 
-*Two uncovered points.* Suppose that $`\Gamma`$ misses the points 4 and 5, and let $`e=\{1,2\}`$. Take $`W=\{4,5\}`$.
+* The six pairs with exactly one point in $`\{4,5\}`$ are not edges, and their complements also have weight 1. By (15) they contribute at most $`6W_3`$.
+* The pair $`\{4,5\}`$ is disjoint from an edge and contributes at most $`\frac8{81}W_2`$. The points 4 and 5 lie outside an edge and contribute at most $`\frac8{243}W_2`$.
+* The triples containing 4 and 5 are the complements of the pairs in $`\{1,2,3\}`$, and one of these pairs is an edge. By (14) they contribute at most $`2(2+\frac14)W_3`$.
+* The sets of size 4 contribute at most $`8W_4`$, and $`T`$ at most $`2W_5`$.
 
-* The six pairs with one point in $`W`$ are not edges. By (12) each contributes at most $`w_3`$ together with its complement, which also has weight 1.
-* The pair $`\{4,5\}`$ contributes at most $`2w_2\eta`$. The complements of $`\{1,2\},\{1,3\},\{2,3\}`$ contribute at most $`2w_3(p+1+1)`$.
-* The points 4 and 5 with their complements contribute at most $`2w_4`$, since $`x\ge3`$. The complements of 1, 2, 3 contribute at most $`6w_4`$, and $`T`$ at most $`2w_5`$.
-
-Dividing by $`p`$ gives
+By (11) and $`W_3\le\frac13W_2`$, the sum minus $`2D_4(n,k)`$ is at most
 ```math
- \frac{\delta_4+\delta_5}p\le10pq^2+2p^2q^2+\frac{2p^3}q+8p^2q+2p^3\le1.925\lt2 .
+ \frac92W_3+\left(\frac8{81}+\frac8{243}\right)W_2-2W_2\le\left(\frac32+\frac{32}{243}-2\right)W_2\lt0 .
 ```
-One of the two is less than $`p`$, a contradiction. This covers the triangle and the stars with one or two leaves.
+So one of the two degrees is less than $`D_4(n,k)`$, a contradiction.
 
-*Three leaves.* Let the edges be $`\{1,2\},\{1,3\},\{1,4\}`$. We bound $`\delta_5`$. We have $`\alpha_5\le\zeta`$ and $`\alpha_{15}\le p`$. The other pairs containing 5 are disjoint from an edge. The triples $`\{i,j,5\}`$ with $`i,j\in\{2,3,4\}`$ are complements of edges. So
+*Three leaves.* Let the edges be $`\{1,2\},\{1,3\},\{1,4\}`$. We bound the degree of 5. The point 5 and the pairs $`\{2,5\},\{3,5\},\{4,5\}`$ are each disjoint from an edge. The pair $`\{1,5\}`$ is not an edge, so $`N_{\{1,5\}}\le E\le\frac{k-2}{4k-9}W_2\le\frac27W_2`$. The triples $`\{i,j,5\}`$ with $`i,j\in\{2,3,4\}`$ are complements of edges. So the degree of 5 is at most
 ```math
- \frac{\delta_5}p\le\frac{p^4}{q^2}+q^3(p+3\eta)+pq^2(3+3p)+4p^2q+p^3
- =\frac{p^4}{q^2}+pq^3+\frac{3p^3}q+3pq^2(1+p)+4p^2q+p^3\le0.906\lt1 .
+ \left(\frac4{243}+\frac27+\frac{12}{81}\right)W_2+3W_3+\frac34W_3+4W_4+W_5 .
 ```
+By (11) and $`\frac34W_3\le\frac14W_2`$, this minus $`D_4(n,k)`$ is at most $`(\frac4{243}+\frac27+\frac4{27}+\frac14-1)W_2\lt0`$, a contradiction.
 
 ### 4.3. A star with four leaves
 
-Now $`\alpha_{1i}\gt p`$ for $`i=2,\ldots,5`$. Let $`z=1`$. The limit of $`\gamma`$ from Section 2 is the sum of $`p^{|X|}q^{4-|X|}\alpha_X`$ over $`X\subseteq\{2,3,4,5\}`$. Triples are complements of edges, and every smaller $`X`$ is disjoint from an edge. By (11),
+Let $`z=1`$ be the center, and let $`g`$ be the number of members of $`\mathcal F'`$ avoiding 1. Their traces lie in $`\{2,3,4,5\}`$. The triples there are complements of edges, and every smaller set is disjoint from an edge. By (13), (14) and (10)
 ```math
-\begin{aligned}
- \lim\gamma&\le p^4+4p^3q\cdot p+6p^2q^2\cdot\frac{\beta^4}p+4pq^3\cdot\frac{\beta^6}p+q^4\cdot\frac{\beta^8}p\\  &=p^4\left(1+4q+\frac{6p}{q^2}+\frac{4p^2}{q^3}+\frac{p^3}{q^4}\right).
-\end{aligned}
+ g\le W_4+4\cdot\frac14W_3+\left(6\cdot\frac4{81}+4\cdot\frac4{243}+\frac4{729}\right)W_2\le\left(\frac19+\frac13+\frac{268}{729}\right)W_2=\frac{592}{729}W_2\lt\binom{n-5}{k-2}.
 ```
-Here $`p^2`$ times the bracket is increasing and at most $`0.457`$, while $`q^2\ge0.5625`$. So $`\lim\gamma\lt p^2q^2`$, and Lemma 1(c) gives a contradiction. This proves the theorem for $`\ell=4`$ when $`p_0\gt0`$.
+The family $`\mathcal F'`$ also violates (1), with the same set $`T`$. Lemma 3(a) applied to $`\mathcal F'`$ gives a contradiction. This proves the theorem for $`\ell=4`$.
 
 ## 5. Six points
 
-Let $`\ell\ge5`$ and $`p_0\gt0`$. Choose any six points $`T'\subseteq T`$, so $`m=6`$ and $`w_j=p^{j-1}q^{6-j}`$. We use only $`\delta_i\ge p`$ for the six points.
+Let $`\ell\ge5`$, so $`k\ge5`$. Choose six points $`T'\subseteq T`$, so $`m=6`$ and $`W_j=\binom{n-6}{k-j}`$. We use only that the degrees in $`T'`$ exceed
+```math
+ D=\binom{n-2}{k-2}=W_2+4W_3+6W_4+4W_5+W_6. \tag{16}
+```
+Here $`W_{j+1}/W_j=\frac{k-j}{n-k-5+j}`$, so
+```math
+ W_3\le\frac{k-2}{3k-7}W_2,\qquad W_4\le\frac{k-3}{3(3k-7)}W_2\le\frac19W_2,\qquad W_{j+1}\le\frac13W_j\quad(j\ge3). \tag{17}
+```
+In particular $`W_5\le\frac1{27}W_2`$. Put
+```math
+ E=\binom{n-8}{k-4}=\frac{(k-2)(k-3)}{(n-6)(n-7)}W_2,\qquad \frac{W_4}E=\frac{n-6}{n-k-2}\cdot\frac{n-7}{n-k-3}\le\frac{16}9, \tag{18}
+```
+where both factors are at most $`1+\frac{k-4}{n-k-3}\le\frac43`$. Let $`\Gamma`$ be the graph of the pairs $`X\subset T'`$ with $`N_X\gt E`$. Since $`W_5\le\frac13W_4\lt E`$, Lemma 4(2) with $`s=10`$ shows that no two edges are disjoint. So $`\Gamma`$ is empty, a triangle or a star.
 
-Let $`\Gamma`$ be the graph of the pairs with $`\alpha\gt p^2`$. Disjoint pairs have $`\alpha_X\alpha_Y\le\beta^6\le p^4`$, because $`p\le q^3`$. So the edges of $`\Gamma`$ pairwise intersect.
+Let $`e`$ be an edge. Lemma 4(2) with $`s=9,10,11`$ bounds $`N_X`$ for a set $`X`$ disjoint from $`e`$:
+```math
+ N_X\le\frac{W_4W_5}E\le\frac{16}9W_5\ (|X|=3),\qquad N_X\le\frac{W_5^2}E\le\frac{16}{27}W_5\ (|X|=2),\qquad N_X\le\frac{W_5W_6}E\le\frac{16}{81}W_5\ (|X|=1). \tag{19}
+```
+If a pair $`X`$ is not an edge, Lemma 4(3) with $`c=2`$ gives $`N_X+N_{X^c}\le W_4`$. For a triple $`X`$, Lemma 4(3) with $`c=0`$ gives $`N_X+N_{X^c}\le W_3`$.
 
 ### 5.1. No edges
 
-All pairs and points have $`\alpha\le p^2`$. All but at most one point have $`\alpha\le\beta^5`$. Take $`W=T'`$. By (12) with $`x\ge2`$ a pair and its complement contribute at most $`4w_4`$. Two complementary triples have $`\alpha_X+\alpha_{X^c}\le1`$ by (11) and contribute at most $`3w_3`$. The points contribute at most $`5w_1\beta^5+w_1p^2`$. Hence
+By Lemma 4(2) with $`s=12`$, all but at most one point have $`N_i\le W_6`$. For the remaining point, Lemma 4(1) and the absence of edges give
 ```math
- \frac1p\sum_{i\in T'}\delta_i\le30pq^3+60p^2q^2+30p^3q+6p^4+5p^4+pq^5\le5.74\lt6,
+ N_i\le\frac{W_1}{W_2}E=\frac{n-k-4}{k-1}\cdot\frac{(k-2)(k-3)}{(n-6)(n-7)}W_2\le\frac{k-3}{n-7}W_2\le\frac14W_2 .
 ```
-a contradiction.
+Add all six degrees. A pair and its complement have weights 2 and 4 and contribute at most $`4W_4`$. Two complementary triples contribute at most $`3W_3`$. So the sum is at most
+```math
+ 60W_4+30W_3+30W_5+6W_6+5W_6+\frac14W_2 .
+```
+By (16) and (17), the sum minus $`6D`$ is at most
+```math
+ 6W_3+24W_4+6W_5+5W_6+\frac14W_2-6W_2\le\left(\frac{14k-36}{3k-7}+\frac6{27}+\frac5{81}+\frac14-6\right)W_2\lt0,
+```
+since $`\frac{14k-36}{3k-7}\lt\frac{14}3`$. This is a contradiction.
 
 ### 5.2. Two uncovered points
 
-Let $`e`$ be an edge. By (11), pairs disjoint from $`e`$ have $`\alpha\le\eta:=\beta^6/p^2`$, points outside $`e`$ have $`\alpha\le\zeta:=\beta^8/p^2`$, triples disjoint from $`e`$ have $`\alpha\le\tau:=\beta^4/p^2`$, and $`\alpha_{e^c}\le1-q^2`$.
+Suppose that $`\Gamma`$ has an edge $`e=\{1,2\}`$ and misses the points 5 and 6. This covers a triangle and all stars with at most three leaves. Add the degrees of 5 and 6.
 
-Suppose that $`\Gamma`$ misses 5 and 6, and let $`e=\{1,2\}`$. Take $`W=\{5,6\}`$.
+* The points 5 and 6 contribute at most $`\frac{32}{81}W_5`$, and the pair $`\{5,6\}`$ at most $`\frac{32}{27}W_5`$, by (19).
+* The eight pairs with exactly one point in $`\{5,6\}`$ are not edges, and their complements have weight 1. They contribute at most $`8W_4`$. The six 4-sets containing 5 and 6 contribute at most $`12W_4`$.
+* The twelve triples with exactly one point in $`\{5,6\}`$ form six complementary pairs and contribute at most $`6W_3`$. The triples $`\{i,5,6\}`$ contribute at most $`4W_3`$ for $`i=1,2`$ and at most $`4\cdot\frac{16}9W_5`$ for $`i=3,4`$, by (19).
+* The 5-sets contribute at most $`10W_5`$, and $`T'`$ at most $`2W_6`$.
 
-* The points 5 and 6 contribute at most $`2w_1\zeta`$, the six 5-sets at most $`10w_5`$, and $`T'`$ at most $`2w_6`$.
-* The eight pairs with one point in $`W`$ have $`x\ge2`$. With their complements they contribute at most $`8w_4`$ by (12). The pair $`\{5,6\}`$ contributes at most $`2w_2\eta`$. The complements of the six pairs in $`\{1,2,3,4\}`$ contribute at most $`2w_4(5+1-q^2)`$.
-* The twelve triples with one point in $`W`$ form six complementary pairs, contributing at most $`6w_3`$. The triples $`\{i,5,6\}`$ contribute at most $`2w_3(2+2\tau)`$.
-
-Therefore
+By (16) and (17), the sum minus $`2D`$ is at most
 ```math
- \frac{\delta_5+\delta_6}p\le\frac{2p^5}{q^3}+10p^3q+2p^4+8p^2q^2+\frac{2p^4}{q^2}+2p^2q^2(6-q^2)+10pq^3+\frac{4p^3}q\le1.946\lt2,
+ 2W_3+8W_4+\left(2+\frac{32}{81}+\frac{32}{27}+\frac{64}9\right)W_5-2W_2\le\left(\frac{14k-36}{3(3k-7)}+\frac{10.7}{27}-2\right)W_2\le\left(\frac{14}9+0.4-2\right)W_2\lt0,
 ```
-a contradiction. This covers a triangle and all stars with at most three leaves.
+a contradiction.
 
 ### 5.3. A star with at least four leaves
 
-Let $`\{1,2\},\ldots,\{1,5\}`$ be edges. We claim that $`\alpha_{16}\gt p`$. Suppose not, and bound $`\delta_6`$. The pairs $`\{j,6\}`$ with $`2\le j\le5`$, the triples $`\{i,j,6\}`$ with $`2\le i\lt j\le5`$ and the point 6 are disjoint from an edge. The four 4-sets that contain 6 and miss 1 are complements of edges. So
-```math
- \frac{\delta_6}p\le\frac{p^5}{q^3}+q^4(p+4\eta)+pq^3(4+6\tau)+p^2q^2(6+4(1-q^2))+5p^3q+p^4\le0.994\lt1,
-```
-a contradiction. Since $`p\gt p^2`$, all five pairs $`\{1,i\}`$ are edges, and the claim applies to each of them in turn. So $`\alpha_{1i}\gt p`$ for $`2\le i\le6`$.
+Let $`\{1,2\},\ldots,\{1,5\}`$ be edges, and put $`E_1=\binom{n-7}{k-3}=\frac{k-2}{n-6}W_2`$. We claim that $`N_{\{1,6\}}\gt E_1`$. Suppose not, and bound the degree of 6.
 
-**The shifted family.** Use the notation of Section 2 for $`\mathcal F'`$ with $`z=1`$ and $`A'=\{2,\ldots,6\}`$, with primes on $`\mathcal G',\mathcal H',g',\gamma'`$. As in 4.3,
+* The point 6, the pairs $`\{j,6\}`$ with $`2\le j\le5`$ and the triples $`\{i,j,6\}`$ with $`2\le i\lt j\le5`$ are disjoint from an edge. By (19) they contribute at most $`(\frac{16}{81}+4\cdot\frac{16}{27}+6\cdot\frac{16}9)W_5`$.
+* The pair $`\{1,6\}`$ contributes at most $`E_1`$, and the triples $`\{1,j,6\}`$ at most $`4W_3`$.
+* The six 4-sets containing 1 and 6 contribute at most $`6W_4`$. The other four 4-sets containing 6 are complements of edges. By Lemma 4(4) with $`c=2`$ each contributes at most
 ```math
-\begin{aligned}
- \lim\gamma'&\le p^5+5p^4q\cdot p+10p^3q^2\cdot\frac{\beta^4}p+10p^2q^3\cdot\frac{\beta^6}p+5pq^4\cdot\frac{\beta^8}p+q^5\cdot\frac{\beta^{10}}p\\  &=p^5\left(1+5q+\frac{10p}{q^2}+\frac{10p^2}{q^3}+\frac{5p^3}{q^4}+\frac{p^4}{q^5}\right).
-\end{aligned}
+ W_4-\binom{n-8}{k-4}=\left(1-\frac{(n-k-2)(n-k-3)}{(n-6)(n-7)}\right)W_4\le\frac7{16}W_4 ,
 ```
-Denote the bracket by $`S`$. The function $`p^3S`$ is increasing and at most $`0.171`$, while $`q^6\ge0.177`$. The right side of (8) therefore has upper limit at most $`p^3qS\lt q^7`$, so $`x_i\ge7`$ for large $`k`$ and all $`i\in A'`$ with $`e_i\gt0`$. As $`R(7)\to(q/p)^5\ge243`$, (7) gives $`e_i\lt g'/240`$. Fewer than $`g'/48`$ members of $`\mathcal G'`$ miss a point of $`A'`$, so $`g'\le\frac{48}{47}\binom{N-5}{k-5}`$.
+where the last step is (18).
+* The 5-sets contribute at most $`5W_5`$, and $`T'`$ at most $`W_6`$.
 
-By (4), $`d_{\mathcal H'}(i)\lt g'`$ for $`i\in A'`$. So $`\mathcal F'`$ contains all but $`5g'`$ of the $`k`$-sets that contain 1 and meet $`A'`$. Therefore
+By (16) and (17), the degree of 6 minus $`D`$ is at most
 ```math
- \liminf\frac{|\mathcal F'|}{\binom{n-1}{k-1}}\ge1-q^5-5.2\,p^4q. \tag{14}
+ E_1+\frac74W_4+\left(1+\frac{16}{81}+\frac{64}{27}+\frac{32}3\right)W_5-W_2\le\left(\frac{k-2}{4k-10}+\frac7{12}\cdot\frac{k-3}{3k-7}+\frac{14.3}{27}-1\right)W_2 .
+```
+The first two terms add up to $`\frac49+\frac{7-k}{36(2k-5)(3k-7)}`$. This is at most $`0.446`$ for $`k\ge5`$, and $`\frac{14.3}{27}\lt0.53`$. So the degree of 6 is less than $`D`$, a contradiction.
+
+This proves the claim. Since $`E_1\gt E`$, all five pairs $`\{1,i\}`$ are edges, and the claim applies to each of them in turn. So $`N_{\{1,i\}}\gt E_1`$ for $`2\le i\le6`$.
+
+**The shifted family.** Let $`g'`$ be the number of members of $`\mathcal F'`$ avoiding 1. Their traces lie in $`A'=\{2,\ldots,6\}`$. By Lemma 4(4) with $`c=1`$, a 4-set $`X\subset A'`$ has $`N_X\le W_4-\binom{n-7}{k-4}=\binom{n-7}{k-5}\le W_5`$. Every smaller subset of $`A'`$ is disjoint from a pair $`\{1,i\}`$, and
+```math
+ \frac{W_4}{E_1}=\frac{n-6}{n-k-3}\cdot\frac{k-3}{n-k-2}\le\frac43\cdot\frac13=\frac49 .
+```
+Lemma 4(2) with $`s=9,10,11,12`$ bounds $`N_X`$ by $`\frac49W_5,\frac4{27}W_5,\frac4{81}W_5,\frac4{243}W_5`$ for $`|X|=3,2,1,0`$. Therefore
+```math
+ g'\le\left(1+5+\frac{40}9+\frac{40}{27}+\frac{20}{81}+\frac4{243}\right)W_5\lt12.2\,W_5\lt0.46\,W_2\lt\left(1-\frac{k-2}{n-6}\right)W_2=\binom{n-7}{k-2}.
+```
+The last inequality uses $`\frac{k-2}{n-6}\le\frac3{10}`$. Now use Section 2 for $`\mathcal F'`$ with $`z=1`$, $`A=A'`$ and $`\Delta=0`$, and mark the corresponding quantities by primes. If $`e'_i\gt0`$ for some $`i\in A'`$, then (6) gives $`x'_i\gt5`$, so $`R(x'_i)\ge27`$ by (5) and $`e'_i\lt g'/27`$. So at least $`\frac{22}{27}g'`$ members avoiding 1 contain $`A'`$, and
+```math
+ g'\le\frac{27}{22}\binom{n-6}{k-5}=\frac{27}{22}W_5 .
+```
+By (3), $`d_{\mathcal H'}(i)\le g'`$ for $`i\in A'`$. So $`\mathcal F'`$ contains all but at most $`5g'`$ of the $`k`$-sets that contain 1 and meet $`A'`$. Therefore
+```math
+ |\mathcal F'|\ge\binom{n-1}{k-1}-\binom{n-6}{k-1}-5g'. \tag{20}
 ```
 
-**The original family.** We have $`|\mathcal F|=|\mathcal F'|`$. Let $`z`$ be a point of largest degree in $`\mathcal F`$. By [Kupavskii and Zakharov, Theorem 2](https://arxiv.org/pdf/1611.03129v2#page=6) with $`u=4`$, if at least $`\binom{n-5}{n-k-1}`$ members of $`\mathcal F`$ avoid $`z`$, then
+**The original family.** We have $`|\mathcal F|=|\mathcal F'|`$. Let $`z`$ be a point of largest degree in $`\mathcal F`$. By [Kupavskii and Zakharov, Theorem 2](https://arxiv.org/pdf/1611.03129v2#page=6) with $`u=4`$, if at least $`\binom{n-5}{n-k-1}=\binom{n-5}{k-4}`$ members of $`\mathcal F`$ avoid $`z`$, then
 ```math
- |\mathcal F|\le\binom{n-1}{k-1}+\binom{n-5}{n-k-1}-\binom{n-5}{k-1}.
+ |\mathcal F|\le\binom{n-1}{k-1}+\binom{n-5}{k-4}-\binom{n-5}{k-1}.
 ```
-Divided by $`\binom{n-1}{k-1}`$, the right side tends to $`1+p^3q-q^4`$. By (14) this would give $`pq(q^3-p^2-5.2p^3)\le0`$, but the bracket is at least $`0.27`$. So fewer than $`\binom{n-5}{k-4}`$ members of $`\mathcal F`$ avoid $`z`$, and $`\limsup\gamma\le p^4`$. Lemma 1(b) gives a contradiction. This proves the theorem for $`p_0\gt0`$.
-
-## 6. Sparse families
-
-Let $`p_0=0`$ and $`\ell\ge4`$. Choose any five points $`T'\subseteq T`$ and shift into them, so $`m=5`$. We have $`\binom{n-5}{k-j}/\binom{n-1}{k-1}=(1+o(1))p^{j-1}`$ for $`1\le j\le5`$. The degree conditions become
+With (20), $`\binom{n-5}{k-1}-\binom{n-6}{k-1}=W_2`$ and $`\binom{n-5}{k-4}=W_4+W_5`$ this would give
 ```math
- \alpha_i+p\sum_{j\in T'\setminus\{i\}}\alpha_{ij}+O(p^2)\ge(1-o(1))p\qquad(i\in T'). \tag{15}
+ W_2\le W_4+W_5+5g'\le\left(\frac19+\frac1{27}+\frac{135}{22\cdot27}\right)W_2\lt0.4\,W_2,
 ```
-By Lemmas 2 and 3, $`\alpha_X\alpha_Y=O(p^{2(6-|X|-|Y|)})`$ for disjoint $`X,Y`$. In particular, all but at most one point have $`\alpha_i=O(p^4)`$. Let $`\Gamma`$ be the graph of the pairs with $`\alpha\gt\frac15`$. Its edges pairwise intersect for small $`p`$. By (15) every point with $`\alpha_i=O(p^4)`$ lies on an edge. So $`\Gamma`$ covers at least four points, and it is a star with center $`z'`$ and at least three leaves. A point not covered by $`\Gamma`$ would be disjoint from an edge and would have $`\alpha_i=O(p^6)`$. So it would be covered after all. Hence $`\Gamma`$ has four leaves.
-
-Let $`i`$ be a leaf. Then $`\alpha_i=O(p^6)`$, and for another leaf $`j`$ the pair $`\{i,j\}`$ is disjoint from an edge, so $`\alpha_{ij}=O(p^4)`$. By (15), $`\alpha_{z'i}\ge1-o(1)`$ for all four leaves. Counting only members whose trace is one of these pairs,
-```math
- |\mathcal F|=|\mathcal F'|\ge(4-o(1))\,p\binom{n-1}{k-1}.
-```
-Let $`z`$ be a point of largest degree in $`\mathcal F`$. If at least $`\binom{n-4}{n-k-1}`$ members avoid $`z`$, the theorem of Kupavskii and Zakharov with $`u=3`$ gives
-```math
- |\mathcal F|\le\binom{n-1}{k-1}+\binom{n-4}{k-3}-\binom{n-4}{k-1}=(3+o(1))\,p\binom{n-1}{k-1},
-```
-a contradiction. So fewer than $`\binom{n-4}{k-3}\le p^2\binom{n-1}{k-1}`$ members avoid $`z`$. Since $`\binom{n-1}{k-1}=\frac k{n-k}\binom{n-1}k`$, this means $`\gamma=O(p^3)`$. Lemma 1(a) gives a contradiction and completes the proof of the theorem. The statement for $`2k\lt n\lt4k-4`$ is (2). ∎
+a contradiction. So fewer than $`\binom{n-5}{k-4}`$ members of $`\mathcal F`$ avoid $`z`$, and Lemma 3(b) gives a contradiction. This proves (1) for $`\ell\ge5`$. The statement for $`\ell=4`$ and $`2k\lt n\lt4k-4`$ is (2), since then $`\binom{n-5}{k-3}\gt0`$. ∎
