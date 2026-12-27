@@ -18,10 +18,17 @@ This settles Conjecture 10.4 of C. P. Anil Kumar and S. K. Prajapati, https://ar
 
 For example, the upper bounds at orders 7, 9 and 11 drop from 43, 73 and 111 to 40, 69 and 106.
 
-The two inequalities use the same projection count. A line containing three chosen points splits the other points into rows and columns. A projection of one row and a projection of one column must avoid each other. This forces many repeated values. The geometry of the plane sections limits how many repetitions the two families can supply together.
+**The deficiency grows faster than linearly.** For some absolute $`c\gt0`$ and all sufficiently large odd prime powers we prove
+
+```math
+ \mu(q)\le q^2+1-cq^{5/4}.
+```
+
+The three inequalities use the same projection count. A line containing two or more chosen points splits the other points into rows and columns. A projection of one row and a projection of one column must avoid each other. This forces many repeated values. The geometry of the plane sections limits how many repetitions the two families can supply together.
 
 - [Strictness and the non-commuting consequence](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/tallini-partial-ovoids/tallini-strict.md) use only elementary counting and linear algebra.
 - [The larger gap](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/tallini-partial-ovoids/linear-gap.md) uses the planar Kakeya bound and Segre’s theorem on ovals. It includes the case in which no three points are collinear.
+- [The superlinear deficiency](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/tallini-partial-ovoids/global-gap.md) sums the projection inequality over all lines meeting the set in exactly two points. If the deficiency were too small, two plane sections would contain large arcs on conics. Matching their secants would produce two perpendicular points of the set.
 - [A construction by digits](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/tallini-partial-ovoids/ovoid-digits.md) gives $`\mu(p)\ge p^{3/2}/64`$ for prime fields and $`\mu(q)\ge q^{1+1/28}`$ for all prime powers. This gives partial progress on Question 10.3. Neither a positive quadratic density for every odd order nor the limiting density follows.
 - [Sources, priority search, independent review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/tallini-partial-ovoids/audit.md) explain what was verified. The proofs are written and have no Lean formalization.
 
