@@ -16,6 +16,10 @@ The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
 
+## Noncommuting sets in unitriangular groups
+
+Run the [matrix check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/check_strata.py) with Python 3 and assertions enabled. It classifies every strictly upper triangular matrix of dimension five over the fields of orders two and three. Over the two-element field it also checks the commuting components at indices four and five and the intersections of the families at smaller indices. The general bound and the obstruction to polynomiality use the written argument. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+
 ## Partial ovoids in symplectic three-space
 
 The [projection check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_tallini.py) covers two transversal counts, examples of sizes 7 and 18 and the arithmetic of the linear estimates. The [weighted count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_global_gap.py) checks the polar moments and all ordinary secants in four examples. The [digit check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_ovoid_digits.py) checks the integer and polynomial recursions. Run all three with Python 3 and assertions enabled. The general bounds follow from written proofs. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
