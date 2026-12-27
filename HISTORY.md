@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — The Stanley–Iarrobino property in codimension four
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) of [Migliore and Favacchio’s Conjecture 10.10](https://reference-global.com/download/article/10.2478/aupcsm-2025-0002.pdf#page=38) gives the remaining growth inequalities for the first differences through the middle. In characteristic zero this [characterizes the Gorenstein Hilbert functions in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md).
+
 ## 27 December 2026 — Zero forcing in powers of grids
 
 Gemini, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) [Conjecture 12 of Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker](https://arxiv.org/pdf/2610.03892v1#page=7) for all $`b\le\ell`$. The $`k`$-th power of the $`b\times\ell`$ grid has zero forcing number and maximum nullity $`k\min(b,\ell)`$ whenever $`\max(b,\ell)>k`$. The printed statement omits the condition $`b\le\ell`$ and fails without it, as the [Omega Institute](https://github.com/the-omega-institute/trureturing/blob/8ad6bb3e94bb5eb7db407d39bcaff411e14bf398/Problems/abiad-flagg-ghasemi-nezhad-zeijlemaker-2026-grid-power-zero-forcing.md) had recorded.
