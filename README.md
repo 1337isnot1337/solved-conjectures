@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 409 ranked results:** ✅ 268 verified · 🟡🟢 68 partial · ⬜ 73 none
+**Lean proofs of the 409 ranked results:** ✅ 269 verified · 🟡🟢 68 partial · ⬜ 72 none
 
 ## Results
 
@@ -146,7 +146,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **151.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **331.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
 | **152.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 | **332.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ✅ |
 | **153.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **333.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
-| **154.** [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | ⬜ | **334.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
+| **154.** [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | ✅ | **334.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
 | **155.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ✅ | **335.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
 | **156.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | 🟡 | **336.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |
 | **157.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **337.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ✅ |
