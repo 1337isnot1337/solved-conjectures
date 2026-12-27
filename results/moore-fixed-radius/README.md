@@ -27,7 +27,9 @@ Let $`M(d,k)=1+d\sum_{a=0}^{k-1}(d-1)^a`$. The [companion theorem](PROOF.md) giv
 
 The new cases are $`k=4`$ and all $`k\ge6`$. [Garbe](https://arxiv.org/abs/2611.26037) already proves stronger estimates for $`k=3,5`$ than this general argument requires. Our proof combines integer discriminants of large irreducible factors with traces of small factors. Together these would force rational spectral weights at an endpoint of a path, which are impossible in the new cases.
 
-At diameter three the [trace norm bound](diameter-three/TRACE-NORM.md) improves the square-root defect estimate of Garbe's Theorem 1.3 to $`\Omega(d^{4/5})`$. It controls the multiplicities of repeated paths by grouping them according to their first two edges. The [linear bound](https://arxiv.org/pdf/2611.26037v1#page=21) remains open. See the [supplement](diameter-three/README.md) for the earlier entropy bound and the verification record.
+At diameter three the [written six-sevenths bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES.md) gives a defect of at least $`(8^{-5/7}-o(1))d^{6/7}`$. The proof moves an entire sequence of repeated pairs to neighboring vertices. When its ends are adjacent, the moved sequence uniquely determines the original one. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES-AUDIT.md) records two independent internal readings. The six-sevenths bound has no Lean verification.
+
+The earlier [trace norm bound](diameter-three/TRACE-NORM.md) improves the square-root defect estimate of Garbe's Theorem 1.3 to $`\Omega(d^{4/5})`$. It controls the multiplicities of repeated paths by grouping them according to their first two edges. The [linear bound](https://arxiv.org/pdf/2611.26037v1#page=21) remains open. See the [supplement](diameter-three/README.md) for the earlier entropy bound and the verification record.
 
 These results leave open the fixed-degree problems of Bollobás, the existence of a degree-57 Moore graph of diameter two and the best exponents of the gaps.
 

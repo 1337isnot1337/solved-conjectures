@@ -1039,6 +1039,7 @@ jobs:
           python3 -B results/moore-fixed-radius/check_even.py
           python3 -B results/moore-fixed-radius/diameter-three/check.py
           python3 -B results/moore-fixed-radius/diameter-three/check_lists.py
+          python3 -B results/moore-fixed-radius/diameter-three/check_route.py
       - name: Check the Yan–Peng linear hypergraph calculations
         if: ${{ !contains(steps.scope.outputs.skip, ',v181,') }}
         run: |

@@ -241,6 +241,8 @@ Follow the [setup guide](docs/setup.md) to run the [checks for each result](docs
 
 [Scope notes](CONTENTS.md#precise-scope) · [Primary sources](CONTENTS.md#primary-sources) · [Supplements](docs/partial-results.md#supplements-and-corrections) · [Research in progress](https://github.com/1337isnot1337/solved-conjectures/tree/research/research)
 
+The [diameter-three Moore bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES.md) now has exponent 6/7 in a written supplement. The Lean proof for the ranked result covers exponent 4/5.
+
 The [joint cycle law for free-group words](results/feray-nonpower-words/JOINT-CYCLES.md) extends the Féray entry to inverse letters and powers. The [Lean proof](results/feray-nonpower-words/JOINT-LEAN.md) allows all the words to use the same random permutations.
 
 <details>
