@@ -1,6 +1,8 @@
 # Lean formalization: strong valency and countable colorings
 
-Source: [ErdosGalvinHajnalStrongValency.lean](../../lean/Conjectures/ErdosGalvinHajnalStrongValency.lean), namespace `ErdosGalvinHajnalStrongValency`.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3316) with Claude Sonnet 5.6.
+
+The [source file](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) uses the namespace `ErdosGalvinHajnalStrongValency`.
 
 The Lean module proves the ZFC theorems and implications of the written account. It does not prove any consistency or independence statement, so it does not settle Problem 1 in ZFC.
 

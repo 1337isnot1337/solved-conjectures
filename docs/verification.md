@@ -4647,7 +4647,7 @@ The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.l
 
 ## Erdős–Galvin–Hajnal’s strong-valency problem
 
-The Lean module [`ErdosGalvinHajnalStrongValency.lean`](../lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) proves the ZFC theorems and implications of the written account and is part of the `scripts/verify_lean.sh` package gate. It proves no consistency statement. See the [formalization scope](../results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md).
+The Lean module [`ErdosGalvinHajnalStrongValency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) proves the ZFC theorems and implications of the written account and is part of the `scripts/verify_lean.sh` package gate. It proves no consistency statement. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md).
 
 ## The separable derangement limit
 

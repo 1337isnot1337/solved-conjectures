@@ -2,7 +2,7 @@
 
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
-A new Lean module proves the [ZFC implications](results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md). The consistency and independence statements are not formalized.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.
 
 ## 27 December 2026 — Bodies with symmetric projections
 
