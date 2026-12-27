@@ -37,7 +37,7 @@ L_a(i)\le K^{-1}L_b(j)\quad\text{if } a\lt b,\text{ for all } i,j,\qquad
 L_b(i)\le K^{-1}L_b(j)\quad\text{if } b\ge1,\ i\lt j. \tag{1}
 ```
 
-The set is in general position. For $`i_0\lt\dots\lt i_d`$ the determinant of the matrix $`(x_a(i_l))_{l,a}`$ has the diagonal term $`\prod_a x_a(i_a)`$. For any other permutation $\pi$ let $b$ be the largest index with $`\pi(b)\ne b`$. Then $`\pi(b)\lt b`$, so the logarithm of the term $`\prod_a x_a(i_{\pi(a)})`$ is smaller than that of the diagonal term by at least $`(1-d/K)L_b(i_b)\ge K/2`$. The diagonal term therefore exceeds the sum of all others if $K$ is large.
+The set is in general position. For $`i_0\lt\dots\lt i_d`$ the determinant of the matrix $`(x_a(i_l))_{l,a}`$ has the diagonal term $`\prod_a x_a(i_a)`$. For any other permutation $\pi$ let $b$ be the largest index with $`\pi(b)\ne b`$. Then $`\pi(b)\lt b`$, so the logarithm of the term $`\prod_a x_a(i_{\pi(a)})`$ is smaller than that of the diagonal term by at least $`(1-d/K)L_b(i_b)\ge K/2`$. The diagonal term therefore exceeds the sum of all others if $K$ is large. If $`n\le d`$, the same argument with the coordinates $`x_0,\dots,x_{n-1}`$ shows that the $n$ points are affinely independent.
 
 Let $F$ be a $`(d-2)`$-flat. Write $`F=\varphi^{-1}(0)`$ with a surjective affine map $`\varphi:\mathbb R^d\to\mathbb R^2`$,
 
@@ -147,7 +147,7 @@ So $F$ meets the triangle if and only if $`[q_i,q_j]`$, $`[q_j,q_k]`$, $`[q_k,q_
 
 *Three different blocks.* Write $`I\to J`$ if $`[q_i,q_j]\gt0`$ for $`i\in I`$, $`j\in J`$. By Proposition 3 this is a tournament on the blocks. The flat meets the triangle if and only if the three blocks form a cyclic triple.
 
-It remains to bound the number $C$ of triangles that come from cyclic triples of blocks. Let $`n_I=|I|`$, $`m=\sum n_I\le n`$, $`s_2=\sum n_I^2`$, $`s_3=\sum n_I^3`$, and let $`a_I`$ and $`b_I`$ be the sums of $`n_J`$ over all $J$ with $`I\to J`$ and with $`J\to I`$, respectively. Then $`a_I+b_I=m-n_I`$. Let $T$ be the number of triples with indices in three different blocks that form a transitive triple. Each transitive triple has exactly one source and exactly one sink. Counting by the source and by the sink gives
+It remains to bound the number $C$ of triangles that come from cyclic triples of blocks. If $`X=\{1,\dots,n\}`$, then $`C=0`$. Otherwise $`M\ge1`$. Let $`n_I=|I|`$, $`m=\sum n_I\le n`$, $`s_2=\sum n_I^2`$, $`s_3=\sum n_I^3`$, and let $`a_I`$ and $`b_I`$ be the sums of $`n_J`$ over all $J$ with $`I\to J`$ and with $`J\to I`$, respectively. Then $`a_I+b_I=m-n_I`$. Let $T$ be the number of triples with indices in three different blocks that form a transitive triple. Each transitive triple has exactly one source and exactly one sink. Counting by the source and by the sink gives
 
 ```math
 T=\sum_I\frac{n_I}2\Bigl(a_I^2-\sum_{I\to J}n_J^2\Bigr)=\sum_I\frac{n_I}2\Bigl(b_I^2-\sum_{J\to I}n_J^2\Bigr).
@@ -167,7 +167,7 @@ C\le\frac{m^3-3ms_2+2s_3}6-\frac{m^3-4ms_2+3s_3}8=\frac{m^3-s_3}{24}\le\frac{m^3
 
 because $`s_3\ge m^3/M^2`$ by the power mean inequality. With $`m\le n`$ and $`M\le2d-1`$ this proves the first part of Theorem 1. The value of $`c_{d,d-2}`$ follows together with the lower bound of [1, Theorem 1.6]. ∎
 
-**Proof of Theorem 2.** If $`m=0`$ then $`n\le 2d-2`$ and there is nothing to prove. Otherwise let $I$ be a largest block, so that $`n_I\ge m/M`$. Since $`a_I+b_I=m-n_I`$, one of $`a_I,b_I`$ is at most
+**Proof of Theorem 2.** If at most one index lies outside $X$, that is, $`m\le1`$, then $`n\le 2d-1`$, and every closed halfspace that contains $F$ will do. Let $`m\ge2`$. Then $`q_i\ne0`$ for every $i$ outside $X$, since $`[q_i,q_j]\ne0`$ for another such $j$. Let $I$ be a largest block, so that $`n_I\ge m/M`$. Since $`a_I+b_I=m-n_I`$, one of $`a_I,b_I`$ is at most
 
 ```math
 \frac m2\Bigl(1-\frac1M\Bigr)\le\frac m2\Bigl(1-\frac1{2d-1}\Bigr)=\frac{d-1}{2d-1}\,m .
