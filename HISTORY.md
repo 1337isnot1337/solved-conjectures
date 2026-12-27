@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the threshold subgraph bound
+
+A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the laced cups conjecture
 
 A new Lean module proves [Baek's interweaving conjecture](results/baek-laced-cups/FORMALIZATION.md).

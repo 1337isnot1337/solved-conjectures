@@ -18194,7 +18194,18 @@ run_cmd do
     `ErdosPolynomialSampling.sharp_l2_all,
     `ErdosPolynomialSampling.minimizers_ncard,
     `BaekLacedCups.interweaving,
-    `BaekLacedCups.interweaving_sharp]
+    `BaekLacedCups.interweaving_sharp,
+    `ErdosThresholdSubgraphs.sharp_threshold_bound,
+    `ErdosThresholdSubgraphs.sharp_bounds,
+    `ErdosThresholdSubgraphs.finite_inequality,
+    `ErdosThresholdSubgraphs.sharp_constant,
+    `ErdosThresholdSubgraphs.array_equality,
+    `ErdosThresholdSubgraphs.cycle_complement_equality,
+    `ErdosThresholdSubgraphs.prism_example,
+    `ErdosThresholdSubgraphs.degree_book,
+    `ErdosThresholdSubgraphs.prism_exact,
+    `ErdosThresholdSubgraphs.book_lower_three,
+    `ErdosThresholdSubgraphs.arrayGraph_colorable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
