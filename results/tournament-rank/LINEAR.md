@@ -53,8 +53,8 @@ For $`i\ne j`$ the block $`(i,j)`$ of $`M`$ is
 
 ```math
 \begin{aligned}
-M_{ij}&=\alpha b_iDE_{ij}+\beta b_jE_{ij}D+\alpha b_j(J-E_{ij})D+\beta b_iD(J-E_{ij})\\
-&=(\alpha-\beta)(b_iDE_{ij}-b_jE_{ij}D)+\alpha b_jJD+\beta b_iDJ .
+M_{ij}&=\alpha b_iDE_{ij}+\beta b_jE_{ij}D+\alpha b_j(J-E_{ij})D+\beta b_iD(J-E_{ij})
+\\ &=(\alpha-\beta)(b_iDE_{ij}-b_jE_{ij}D)+\alpha b_jJD+\beta b_iDJ .
 \end{aligned}
 ```
 
