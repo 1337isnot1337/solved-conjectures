@@ -64,7 +64,7 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | GNRS conjecture (partial) | Not formalized | [Written edge-sum theorem](../results/gnrs-edge-sums/) for one exceptional vertex per bounded-genus piece, with finite checks. General clique sums remain open. |
 | Online bipartite matching in random vertex order | Not formalized | [Partial theorem](../results/random-order-online-matching/) with [integer certificates](../results/random-order-online-matching/audit.md) and a [perfect-matching extension](../results/random-order-online-matching/perfect.md). The exact optimum remains open. |
 | Local stability of the Gaussian tetrahedron | Not formalized | [Written local four-cell theorem](../results/standard-simplex/) and [local voting result](../results/standard-simplex/FOUR_VOTE.md) at every positive correlation below one. Global optimality remains open. |
-| Mixing profiles from a prescribed vertex of a regular expander | Not formalized | [Gaussian mixtures and covers](../results/transitive-expander-cutoff/radial-profiles.md) and [construction for each delay law](../results/transitive-expander-cutoff/profile-realization.md). The examples use a prescribed start. |
+| Cutoff and mixing profiles on expanders | Not formalized | [Gaussian mixtures and covers](../results/transitive-expander-cutoff/radial-profiles.md) and [construction for each delay law](../results/transitive-expander-cutoff/profile-realization.md). The examples use a prescribed start. The [orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) proves cutoff for some transitive families. |
 | Ramsey growth, balanced colourings and stability | Not formalized | [Integrated comparison](../results/erdos-77-ramsey-limit/proof.md) and [deletion theorem](../results/erdos-77-ramsey-limit/stability.md). The [finite check](../results/erdos-77-ramsey-limit/check.py) covers orders through five. |
 | Shannon capacity and the limits of finite product tests | Not formalized | [Gap reduction](../results/shannon-capacity/INITIAL-POWERS.md), [limits of bounded tests](../results/shannon-capacity/ALL-SPLITS.md) and [bounds for growing tests](../results/shannon-capacity/FINITE-CERTIFICATES.md). |
 | Relay channels, initial slope and exponential converse | Not formalized | [Written criterion](../results/relay-initial-slope/PROOF.md) for unit slope and strict linear converse under stochastic degradation and conditional independence. [Exponential converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) for finite relay channels. |
@@ -197,9 +197,9 @@ The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the t
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
 
-### Mixing profiles from a prescribed vertex of a regular expander
+### Cutoff and mixing profiles on expanders
 
-The [profile classification and cover transfer](../results/transitive-expander-cutoff/) have written proofs and an [internal review](../results/transitive-expander-cutoff/AUDIT.md). There is no Lean formalization.
+The [orbit variance estimate](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) and the [profile classification and cover transfer](../results/transitive-expander-cutoff/) have written proofs and an [internal review](../results/transitive-expander-cutoff/AUDIT.md). There is no Lean formalization.
 
 ### Ramsey growth, balanced colourings and stability
 

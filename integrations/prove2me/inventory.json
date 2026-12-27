@@ -5896,6 +5896,20 @@
       ]
     },
     {
+      "id": "transitive-expander-orbit-variance",
+      "title": "A bound on endpoint information from automorphism orbits",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2508.21055v1#page=26",
+      "scope": "For every degree bound D and every gap bound 0 < γ ≤ 1 there exists C > 0 with the following property. Let G be a finite, simple, vertex-transitive graph on n ≥ 2 vertices of degree at most D, with simple random walk matrix P and gap of I − P at least γ. Fix a subgroup A of automorphisms. Let H be the entropy of the A-orbit of a uniform vertex, and J ≥ 1 an upper bound for the size of every conjugacy class in A. From every start x and at every t > 0, the variance of −log pₜ(x,Xₜ) for the rate-one continuous-time walk is at most C(1 + t)(1 + H + log J). All logarithms are natural.",
+      "difficulty": "advanced",
+      "mission": "transitive-expander-orbit-variance",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md#internal-review",
+      "catalogue": [
+        "transitive-expander-cutoff"
+      ]
+    },
+    {
       "id": "turan-augmented-pentagon",
       "title": "An upper bound for augmented three-chromatic graphs",
       "status": "written_lean_incomplete",

@@ -573,7 +573,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s spanning hypercube problem": "erdos-1035-spanning-hypercube",
     "Ruzsa’s question on progressions in uniform sets": "ruzsa-uniform-progressions",
     "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
-    "Mixing profiles from a prescribed vertex of a regular expander": "transitive-expander-cutoff",
+    "Cutoff and mixing profiles on expanders": "transitive-expander-cutoff",
     "Ramsey growth, balanced colourings and stability": "erdos-77-ramsey-limit",
     "Shannon capacity and the limits of finite product tests": "shannon-capacity",
     "Relay channels, initial slope and exponential converse": "relay-initial-slope",
