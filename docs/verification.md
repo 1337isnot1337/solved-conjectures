@@ -6,13 +6,25 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Pythagorean averages in multiplicative actions
+
+For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
+
 ## Vertex-transitive Seymour orientations
 
 The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
 
-## Smooth isosystolic surfaces
+## Extremal pairs in graph packing
 
-The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) cover the metric at all gluing points, the distance between opposite edges, and the lift of a shortest loop through each point. The [construction in genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md) also uses a four-vertex perimeter estimate and the flat strip theorem. For the variation theorem the review follows the invariant measure through the angular transform, the Jacobi equation, geodesic transitivity and the conformal variation. The arguments are written proofs. There is no numerical certificate or Lean verification step.
+The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) use no computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+
+The [Kaul–Reiniger proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) cover all orders. To check both classifications through order seven, run the [verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/check.py) from the repository root with Python 3.12. It uses only the standard library.
+
+```sh
+python3 -I -B results/kaul-reiniger-graph-packing/check.py
+```
+
+The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/REVIEW.md) explains the graph generation and the independent packing search.
 
 ## Shared Lean proofs of 18 December 2026
 
@@ -26,6 +38,10 @@ also tests the combined imports and required declarations.
 ## Abdi–Schwarcz test for ideal clutters
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/PROOF.md) reduces a least failure of the max-flow min-cut property to a missing integer sum in a cone. The [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/AUDIT.md) checked the large-multiple argument, halving by minimal even sublists, the rank bound and the transfer to ideal clutters. No computer calculation or Lean proof is required to read the argument.
+
+## Smooth isosystolic surfaces
+
+The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) cover the metric at all gluing points, the distance between opposite edges, and the lift of a shortest loop through each point. The [construction in genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md) also uses a four-vertex perimeter estimate and the flat strip theorem. For the variation theorem the review follows the invariant measure through the angular transform, the Jacobi equation, geodesic transitivity and the conformal variation. The arguments are written proofs. There is no numerical certificate or Lean verification step.
 
 ## Erdős’s planar unit-distance problem
 

@@ -186,6 +186,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 PARTIAL_CATEGORIES = {
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "erdos-628-antiprismatic": "Graph theory and discrete geometry",
+    "pythagorean-averages": "Number theory, packing and partitions",
     "erdos-lovasz-simmons-straus-line-crossings": "Graph theory and discrete geometry",
     "erdos-faudree-rousseau-schelp-tree-splits": "Graph theory and discrete geometry",
     "erdos-kleitman-maximal-unions": "Combinatorics",
@@ -350,9 +351,12 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
+    "Kaul–Reiniger graph packing questions": "kaul-reiniger-graph-packing",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
+    "Pythagorean recurrence in multiplicative actions": "pythagorean-averages",
     "Erdős–Lovász–Simmons–Straus on line crossings": "erdos-lovasz-simmons-straus-line-crossings",
     "Erdős–Hajnal on finite coloring numbers": "erdos-hajnal-finite-coloring-number",
     "Erdős–Révész on ties among the longest head runs": "erdos-revesz-longest-head-runs",

@@ -1,5 +1,11 @@
 # History
 
+## 27 December 2026 — Sharp graph packing bounds
+
+[Żak’s size and maximum-degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) holds for all sufficiently large orders, with a unique obstruction at the next integer. A companion theorem identifies all equality cases for a size bound attained at square degree deficits. The known small counterexample still excludes the all-orders statement.
+
+The [Kaul–Reiniger classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) give all failures at the two thresholds in Questions 6 and 7. The paper also gives a counterexample to the logarithmic degree-sum test and a criterion for extending prescribed placements. The general Bollobás–Eldridge–Catlin problem remains open.
+
 ## 26 December 2026 — Lean proof of the Ackelsberg–Richter common-radius obstruction
 
 A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
@@ -8,9 +14,9 @@ A new Lean module proves the [common-radius dimension bound](results/ackelsberg-
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
-## 27 December 2026 — Smooth isosystolic surfaces
+## 27 December 2026 — Pythagorean averages under prime approximation
 
-[Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) has an affirmative existence answer. Shortest noncontractible loops pass through every point in smooth examples of genus two and of [every genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md). The [variation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) rules out smooth local maximizers of the systolic ratio in any conformal class on a closed surface of negative Euler characteristic. The results appear together with [independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md).
+The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
 
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
@@ -39,6 +45,10 @@ A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/
 ## 27 December 2026 — Lean proof of the necessity half of the Erdős 177 entropy threshold
 
 A new Lean module proves that [positive entropy forces summability of the reciprocal squares](results/erdos-177-discrepancy/FORMALIZATION.md) of the envelope, and singularity of spectral measures otherwise. The converse is not formalized, and the entry’s Lean status becomes partial.
+
+## 27 December 2026 — Smooth isosystolic surfaces
+
+[Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) has an affirmative existence answer. Shortest noncontractible loops pass through every point in smooth examples of genus two and of [every genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md). The [variation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) rules out smooth local maximizers of the systolic ratio in any conformal class on a closed surface of negative Euler characteristic. The results appear together with [independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md).
 
 ## 27 December 2026 — Inscribed squares on arms and spirals
 
