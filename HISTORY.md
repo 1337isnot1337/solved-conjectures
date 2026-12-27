@@ -56,6 +56,10 @@ The [degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main
 
 A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
 
+## 27 December 2026 — Counts for random initial segments in Green's Problem 12
+
+OpenAI Codex and Cinna Davis prove that, with probability tending to one, [every initial segment of a uniformly random ordering](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/green-12-abelian-mobius-ladder/ORDERINGS.md) of a finite abelian group satisfies Green's bound. For an initial segment of size $`m`$ tending to infinity, the [labelled count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/green-12-abelian-mobius-ladder/COUNT.md) is asymptotic to $`(m/N)^{15}N^{10}+2Nm^5`$, where $`N`$ is the group order. A [reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/green-12-abelian-mobius-ladder/DISTINCT.md) shows that a positive lower bound on the normalized count of tuples with fifteen distinct sums for a restricted family would suffice. The assertion for every prescribed set remains open.
+
 ## 27 December 2026 — The most likely labels in Letac’s dice problem
 
 A [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports.md) shows that when one die has a single lighter label, a uniform sum forces its most likely labels to form a direct sum of arithmetic progressions with strictly separated steps. Their number must be composite. The general problem remains open.

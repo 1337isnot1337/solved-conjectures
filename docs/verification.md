@@ -1767,6 +1767,8 @@ Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_moment.py` to
 
 Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py` for the [quarter-density certificates](../results/green-12-abelian-mobius-ladder/QUARTER-CHECKS.md) and `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py` for the [sparse separation examples](../results/green-12-abelian-mobius-ladder/VARIANCE-CHECKS.md). [Lean](../results/green-12-abelian-mobius-ladder/FORMALIZATION.md) proves the spectral theorem and the low-moment bound as part of the `scripts/verify_lean.sh` package gate; the quarter-density theorem and the rooted bound are not formalized. The general inequality remains open.
 
+Run `python3 -I -B results/green-12-abelian-mobius-ladder/check_exterior.py` with assertions enabled. It checks the rational constants and compares the three-step walk identities with direct counts on 262 small sets. See the [review and exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/green-12-abelian-mobius-ladder/EXTERIOR-AUDIT.md). The [uniform result for random orderings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/green-12-abelian-mobius-ladder/ORDERINGS.md) uses written arguments for concentration and the asymptotic estimates.
+
 ## Erdős’s primorial gap problem
 
 Run the following from the repository root with assertions enabled.

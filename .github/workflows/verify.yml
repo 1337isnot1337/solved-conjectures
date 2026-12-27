@@ -1327,6 +1327,7 @@ jobs:
         run: |
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py
+          python3 -I -B results/green-12-abelian-mobius-ladder/check_exterior.py
       - name: Check primorial gap repairs, sample translations and sieve identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v226,') }}
         run: |
