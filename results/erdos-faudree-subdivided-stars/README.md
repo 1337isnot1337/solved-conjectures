@@ -38,7 +38,8 @@ OpenAI Codex developed the uniform deletion argument and wrote the proof. Separa
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/PROOF.md>
 - Mathematical review and earlier results · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/REVIEW.md>
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3309) with Claude Sonnet 5.6. The [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) is unconditional for $`d\ge5`$. For $`d=3,4`$ it assumes the domination theorem of Shan, Sohn, Yuan and Henning. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-faudree-subdivided-stars) is a statement with a proof placeholder.
+
+**Lean status:** partial. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3309) with Claude Sonnet 5.6. The [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) is unconditional for $`d\ge5`$. For $`d=3,4`$ it assumes the domination theorem of Shan, Sohn, Yuan and Henning. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-faudree-subdivided-stars) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
