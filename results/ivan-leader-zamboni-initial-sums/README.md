@@ -12,8 +12,8 @@ have one color. This answers [Ivan, Leader and Zamboni, Question 5](https://arxi
 For example, at length four the same color must occur on all four integers
 ```math
 \begin{aligned}
-y_1+y_2+y_3+y_4,\qquad & y_1+2y_2+y_3+y_4,\\
-y_1+y_2+2y_3+y_4,\qquad & y_1+2y_2+2y_3+y_4.
+y_1+y_2+y_3+y_4,\qquad & y_1+2y_2+y_3+y_4,
+\\ y_1+y_2+2y_3+y_4,\qquad & y_1+2y_2+2y_3+y_4.
 \end{aligned}
 ```
 At length five these four choices extend to eight. The proof maintains a condition that allows all choices to extend together, indefinitely.
