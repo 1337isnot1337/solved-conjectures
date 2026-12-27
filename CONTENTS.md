@@ -803,6 +803,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | Proves Conjecture 15 of Cambie, Cames van Batenburg, Davies and Kang. For each fixed $r\ge3$, a $K_r$-free correspondence cover of maximum degree at most $d$ has a full packing at $k=\lceil C_r d/\log d\rceil$ for sufficiently large $d$. | Complete | [Lean proof](lean/Conjectures/CliqueFreePackingGeneral.lean) · [Scope](results/clique-free-correspondence-packing/README.md#lean-verification) · [Proof](results/clique-free-correspondence-packing/PROOF.md) · [Sources and author audit](results/clique-free-correspondence-packing/REVIEW.md) · [Finite checks](results/clique-free-correspondence-packing/check.py) |
 
+## Moving bodies inside convex sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Croft’s question on rotating a body inside a convex set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) | A convex body $`K`$ contains a convex body $`S`$ in every orientation. Croft asked whether any copy of $`S`$ can always be moved continuously into any other copy within $`K`$. The answer is no in every dimension $`d\ge3`$. The case $`d=3`$ is [Question 5.1 of Janzer](https://arxiv.org/pdf/2209.09728v2#page=24), who settled $`d=2`$ and $`d\ge4`$. The answer is yes in every dimension if $`S`$ is the convex hull of a compact family of balls centred on a line, which answers his Question 5.2. | Not formalized | [Counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) · [Hulls of balls on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md) |
+
 ## Systolic geometry
 
 | Result | Scope | Lean status | Evidence |
