@@ -1,6 +1,8 @@
 # Lean formalization: a half-rank bound for testing the max-flow min-cut property
 
-[Lean source](../../lean/Conjectures/AbdiSchwarczMfmcTest.lean) · [Written proof](PROOF.md)
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3109) with Claude Sonnet 5.6. OpenAI Codex and Cinna Davis wrote the [mathematical proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/PROOF.md).
+
+[Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AbdiSchwarczMfmcTest.lean)
 
 The theorem of the written proof, the test it gives, the lemma on integer sums and the two-cycle sharpness example are proved in Lean, in the namespace `AbdiSchwarczMfmcTest`. No published result is assumed: linear programming duality is proved in the file from a separation theorem in Mathlib.
 

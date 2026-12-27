@@ -2581,4 +2581,3 @@ theorem Q6_tight : exactRank Q6 (fun _ => 1) = 4 ∧ (supp (fun _ : Fin 6 => 1))
 end Further
 
 end AbdiSchwarczMfmcTest
-
