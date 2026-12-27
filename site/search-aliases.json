@@ -60,6 +60,7 @@
   "erdos-revesz-waiting-times": ["Erdős", "Erdos", "Révész", "Revesz", "random walk", "new site", "discovery gap", "starving walk", "1987", "Question 20"],
   "erdos-random-series-convergence": ["Erdős", "Erdos", "Dvoretzky", "Dvoretzky–Erdős", "random Fourier series", "random signs", "Hausdorff dimension", "logarithmic sharpness", "1959", "1964"],
   "erdos-stretched-exponential-frequencies": ["Erdős", "Erdos", "lacunary series", "trigonometric sums", "stretched exponential", "central limit theorem", "Murai", "1962", "1964"],
+  "mendes-france-pisot-cantor": ["Mendès France", "Mendes France", "Michel Mendès France", "Bugeaud", "Problem 10.61", "1967", "Pisot number", "Cantor set", "equidistribution", "uniform distribution modulo one", "stationary measures", "Stephan", "10.1007/BF02786669"],
   "erdos-revesz-local-time-histogram": ["Erdős", "Erdos", "Révész", "Revesz", "random walk", "local time", "visit histogram", "multiplicity", "1991"],
   "erdos-revesz-covered-cube-centres": ["Erdős", "Erdos", "Révész", "Revesz", "random walk", "covered cube", "center", "centre", "record time", "deadline", "Question 17(b)"],
   "erdos-revesz-planar-short-windows": ["Erdős", "Erdos", "Révész", "Revesz", "planar random walk", "short window", "fresh range", "discovery count", "Question 19(i)", "1987"],

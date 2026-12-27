@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Uniform distribution in a Pisot Cantor set
+
+OpenAI Codex and Cinna Davis give a [counterexample to Mendès France’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md). A stationary binary process and four-path exchanges give a point with a uniformly distributed orbit for each member of an infinite family of cubic Pisot bases. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) records an earlier announcement of private manuscripts. Priority is uncertain.
+
 ## 27 December 2026 — A graph without a terminal set
 
 OpenAI Codex and Cinna Davis disprove the [Welton–Khudairi–Tuite terminal-set conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/README.md). The counterexample has diameter four. For every sufficiently large order there is even a graph where every general-position set [leaves a positive fraction of vertices unwitnessed](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/ROBUST.md). The proof has internal mathematical review and no Lean verification.

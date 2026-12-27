@@ -544,6 +544,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | A logarithmic energy condition admits an explicit larger coefficient sequence for which the randomly signed series almost surely takes every prescribed value on a set of Hausdorff dimension one in every arc. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md) |
 
+## Uniform distribution in a Pisot Cantor set
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | For infinitely many cubic Pisot numbers $`\alpha>2`$, some point $`\xi`$ of the associated two-digit Cantor set has $`(\xi\alpha^n)_{n\ge1}`$ uniformly distributed modulo one. This disproves Bugeaud Problem 10.61. An earlier announcement reports private manuscripts. Priority is uncertain. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/PROOF.md) · [Stationary law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/STATE.md) · [Arithmetic](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/ANGLES.md) · [Four paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/CYCLES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) |
+
 ## Central limit theorem for stretched exponential frequencies
 
 | Result | Scope | Lean status | Evidence |
