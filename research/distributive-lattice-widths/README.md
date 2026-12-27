@@ -16,7 +16,7 @@ Let $`w(L)`$ be the size of the largest antichain of $`L`$. Their paper [*On the
 w(L)\le\frac{1.55\,N}{\sqrt{\log_2N}}.
 ```
 
-The lattices of all subsets show that the order of magnitude is best possible. It follows that a distributive lattice of width $`w\ge2`$ has at least $`0.64\,w\sqrt{\log_2w}`$ elements, a bound of the order that Ulrich Faigle and Bill Sands expected in 1986.
+The lattices of all subsets show that the order of magnitude is best possible. It follows that a distributive lattice of width $`w\ge2`$ has at least $`0.64\,w\sqrt{\log_2w}`$ elements. Ulrich Faigle and Bill Sands conjectured a bound of this order in 1986. In 2001 Dwight Duffus and Sands [still called it unsettled](https://doi.org/10.1017/S144678870000238X) (p. 348).
 
 ## Idea of the proof
 

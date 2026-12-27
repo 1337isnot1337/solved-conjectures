@@ -120,7 +120,7 @@ So $`|\mathcal A|\le C\,N/\sqrt{\log N}`$ with $`C=1/(2\kappa\sqrt{\log2})=1.283
 
 ## 5. Remarks
 
-**Size in terms of width.** Since $`N\ge w=w(L)`$, the theorem gives $`|L|\ge0.64\,w\sqrt{\log_2w}`$ for $`w\ge2`$. U. Faigle and B. Sands [FS] proved $`|L|\ge3w`$ for $`w\ge7`$ and expected a lower bound of order $`w\sqrt{\log w}`$.
+**Size in terms of width.** Since $`N\ge w=w(L)`$, the theorem gives $`|L|\ge0.64\,w\sqrt{\log_2w}`$ for $`w\ge2`$. U. Faigle and B. Sands [FS] proved $`|L|\ge3w`$ for $`w\ge7`$ and conjectured a lower bound of order $`w\sqrt{\log w}`$. D. Duffus and Sands [DS, p. 348] still described this conjecture as unsettled in 2001.
 
 **What is used about $`L`$.** The proof uses only two things. Every interval that occurs can be split into two intervals of comparable sizes, and uniform elements of the two halves can be coupled monotonically. For the larger class of [meet-distributive lattices](https://github.com/1337isnot1337/solved-conjectures/issues/3535) no such bound holds, and the ratio $`w(L)/|L|`$ does not even tend to 0.
 
@@ -129,6 +129,7 @@ So $`|\mathcal A|\le C\,N/\sqrt{\log N}`$ with $`C=1/(2\kappa\sqrt{\log2})=1.283
 ## References
 
 - [D] D. E. Daykin, *A lattice is distributive iff |A||B| ≤ |A∨B||A∧B|*, Nanta Math. 10 (1977), 58–60. It is also a special case of the four functions theorem of R. Ahlswede and D. E. Daykin, [Z. Wahrscheinlichkeitstheorie verw. Gebiete 43 (1978), 183–185](https://doi.org/10.1007/BF00536201).
+- [DS] D. Duffus and B. Sands, *Minimum sized fibres in distributive lattices*, [J. Austral. Math. Soc. 70 (2001), 337–350](https://doi.org/10.1017/S144678870000238X).
 - [FS] U. Faigle and B. Sands, *A size-width inequality for distributive lattices*, [Combinatorica 6 (1986), 29–33](https://doi.org/10.1007/BF02579406).
 - [H] R. Holley, *Remarks on the FKG inequalities*, [Comm. Math. Phys. 36 (1974), 227–231](https://doi.org/10.1007/BF01645980).
 - [KS] J. Kahn and M. Saks, *On the widths of finite distributive lattices*, [Discrete Math. 63 (1987), 183–195](https://doi.org/10.1016/0012-365X(87)90007-0).
