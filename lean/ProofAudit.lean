@@ -18239,7 +18239,17 @@ run_cmd do
     `Erdos177EntropyNecessity.card_internalWords_lt_exp,
     `Erdos177EntropyNecessity.spectralMeasure_mutuallySingular,
     `Erdos177EntropyNecessity.exists_isSpectralMeasure,
-    `Erdos177EntropyNecessity.entropy_limit_exists]
+    `Erdos177EntropyNecessity.entropy_limit_exists,
+    `ErdosHananiSignedCesaro.main_theorem,
+    `ErdosHananiSignedCesaro.full_support,
+    `ErdosHananiSignedCesaro.problem_four_a_false,
+    `ErdosHananiSignedCesaro.problem_four_b_false,
+    `ErdosHananiSignedCesaro.signingConjecture_false,
+    `ErdosHananiSignedCesaro.signingConjecture_iff,
+    `ErdosHananiSignedCesaro.short_example,
+    `ErdosHananiSignedCesaro.power_saving,
+    `ErdosHananiSignedCesaro.explicit_1961,
+    `ErdosHananiSignedCesaro.main_theorem_delta]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

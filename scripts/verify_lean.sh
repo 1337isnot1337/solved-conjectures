@@ -10262,6 +10262,16 @@ modules=(
   Conjectures.ErdosPrescribedCriticalPoints
   Conjectures.ErdosAggregatePowerSums
   Conjectures.Erdos177EntropyNecessity
+  Conjectures.ErdosHananiSignedCesaro.Framework
+  Conjectures.ErdosHananiSignedCesaro.Example
+  Conjectures.ErdosHananiSignedCesaro.BlockNumbers
+  Conjectures.ErdosHananiSignedCesaro.Block
+  Conjectures.ErdosHananiSignedCesaro.FullRange
+  Conjectures.ErdosHananiSignedCesaro.Consequences
+  Conjectures.ErdosHananiSignedCesaro.Cells
+  Conjectures.ErdosHananiSignedCesaro.PowerSaving
+  Conjectures.ErdosHananiSignedCesaro.Written
+  Conjectures.ErdosHananiSignedCesaro
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

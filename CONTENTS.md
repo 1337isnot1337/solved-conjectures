@@ -465,7 +465,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | Both alternatives fail at every interior exponent. In the full-support example positive integers $`a_n=o(n)`$ have exactly $`2\mathbb Z`$ as their attainable signed Cesàro sums, disproving the general 1961 conjecture as well. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/REVIEW.md) |
+| [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | Both alternatives fail at every interior exponent. In the full-support example positive integers $`a_n=o(n)`$ have exactly $`2\mathbb Z`$ as their attainable signed Cesàro sums, disproving the general 1961 conjecture as well. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/REVIEW.md) · [Lean scope](results/erdos-hanani-signed-cesaro/FORMALIZATION.md) |
 
 ## Prescribing a dot product by a permutation
 

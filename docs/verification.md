@@ -4220,6 +4220,10 @@ The Lean module [`ErdosPrescribedCriticalPoints.lean`](../lean/Conjectures/Erdos
 
 The Lean module [`ErdosAggregatePowerSums.lean`](../lean/Conjectures/ErdosAggregatePowerSums.lean) proves the finite prefix bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-aggregate-power-sums/FORMALIZATION.md).
 
+## Erdős–Hanani’s signed Cesàro sum problem
+
+The Lean module [`ErdosHananiSignedCesaro.lean`](../lean/Conjectures/ErdosHananiSignedCesaro.lean) proves the results of the paper and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-hanani-signed-cesaro/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
