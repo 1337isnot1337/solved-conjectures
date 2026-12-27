@@ -25,7 +25,8 @@ done
 
 modules=(GrekosExactDefs GrekosExactBands GrekosExactCover GrekosExactIsolation
          GrekosExactMark GrekosExactLimit GrekosExactOrder
-         GrekosFourMoments GrekosFourCarries GrekosFourResets)
+         GrekosFourMoments GrekosFourCarries GrekosFourResets
+         GrekosSixLift GrekosSixSample GrekosSixGuard)
 for name in "${modules[@]}"; do
     echo "Checking $name"
     cp "$here/$name.lean" .
@@ -36,6 +37,9 @@ cat >Audit.lean <<'LEAN'
 import GrekosExactOrder
 import GrekosFourMoments
 import GrekosFourResets
+import GrekosSixLift
+import GrekosSixSample
+import GrekosSixGuard
 open GrekosFour GrekosOrderGrowth GrekosOrderGrowth.Block
 open scoped Pointwise
 
@@ -155,7 +159,7 @@ example : GapExtension h ↔
   obtain ⟨B, R, valid, same, miss⟩ := gap s.A s.R s.C (unpack s) b hb
   exact ⟨pack valid, same, rfl, miss⟩
 
--- Check the two explicit orders, including the number of summands after deletion.
+-- Check the three explicit orders, including the number of summands after deletion.
 example (gap : ∀ s : Stage 4, ∀ b ∈ s.C, ∃ t : Stage 4,
     (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧ t.C = s.C ∧
     ∃ N > s.R, N ≤ t.R ∧ N ∉ (6 : ℕ) • (t.A \ {b})) : S 4 = 7 :=
@@ -165,6 +169,11 @@ example (gap : ∀ s : Stage 5, ∀ b ∈ s.C, ∃ t : Stage 5,
     (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧ t.C = s.C ∧
     ∃ N > s.R, N ≤ t.R ∧ N ∉ (8 : ℕ) • (t.A \ {b})) : S 5 = 9 :=
   order_of_gap_extension (h := 5) (by decide) gap
+
+example (gap : ∀ s : Stage 6, ∀ b ∈ s.C, ∃ t : Stage 6,
+    (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧ t.C = s.C ∧
+    ∃ N > s.R, N ≤ t.R ∧ N ∉ (10 : ℕ) • (t.A \ {b})) : S 6 = 11 :=
+  order_of_gap_extension (h := 6) (by decide) gap
 
 example {A : Set ℕ} {c : ℕ} : Protected 4 A c ↔
     ∀ u ∈ A, ∀ v ∈ A, c+u+v ∉ (3 : ℕ) • (A \ {c}) := by
@@ -368,18 +377,192 @@ example {U V : ℕ → Set ℤ} (hp : p = 3 ∨ p = 4) (hq : q = 3 ∨ q = 4)
   exact sum_congr rfl fun j hj => by rw [(ok j (mem_range.mp hj)).2.2]
 
 end DigitChecks
+
+section LiftChecks
+open GrekosExact
+
+variable {A : Set ℕ} {l u H a b : ℕ}
+variable {ι : Type*} {s : Finset ι} {S : ι → Set ℕ} {lo hi : ι → ℕ} {j : ι}
+
+example (bounds : A ⊆ Set.Icc l u) (left : l ∈ A) (right : u ∈ A)
+    (step : ∀ x ∈ A, x < u → ∃ y ∈ A, x < y ∧ y ≤ x + H) (wide : a + H ≤ b + 1) :
+    Set.Icc a b + A = Set.Icc (a + l) (b + u) :=
+  LiftRange.add_interval ⟨bounds, left, right, step⟩ wide
+
+example (ranges : ∀ i ∈ s, LiftRange (S i) (lo i) (hi i) H) (wide : a + H ≤ b + 1) :
+    Set.Icc a b + (∑ i ∈ s, S i) = Set.Icc (a + ∑ i ∈ s, lo i) (b + ∑ i ∈ s, hi i) :=
+  add_lift_ranges ranges wide
+
+example (hj : j ∈ s) (full : S j = Set.Icc (lo j) (hi j)) (wide : lo j + H ≤ hi j + 1)
+    (ranges : ∀ i ∈ s, i ≠ j → LiftRange (S i) (lo i) (hi i) H) :
+    (∑ i ∈ s, S i) = Set.Icc (∑ i ∈ s, lo i) (∑ i ∈ s, hi i) :=
+  sum_lift_ranges hj full wide ranges
+
+example (positive : 0 < H) (order : l ≤ u) (bounds : A ⊆ Set.Icc l u)
+    (grid : {x | x ∈ Set.Icc l u ∧ ∃ k : ℕ, x = l + k * H ∨ x + k * H = u} ⊆ A) :
+    LiftRange A l u H :=
+  LiftRange.of_grid positive order grid bounds
+
+example (positive : 0 < H) (hj : j ∈ s) (full : S j = Set.Icc (lo j) (hi j))
+    (wide : lo j + H ≤ hi j + 1)
+    (slots : ∀ i ∈ s, i ≠ j → lo i ≤ hi i ∧ endpointGrid (lo i) (hi i) H ⊆ S i ∧
+      S i ⊆ Set.Icc (lo i) (hi i)) :
+    (∑ i ∈ s, S i) = Set.Icc (∑ i ∈ s, lo i) (∑ i ∈ s, hi i) :=
+  sum_grid_lifts positive hj full wide slots
+
+example {S : Fin 4 → Set ℕ} {lo hi : Fin 4 → ℕ} {j : Fin 4} {L n : ℕ}
+    (bounds : ∀ i, S i ⊆ Set.Icc (lo i) (hi i)) (ends : ∀ i, lo i ∈ S i ∧ hi i ∈ S i)
+    (cap : ∀ i, hi i ≤ L) (full : S j = Set.Icc 0 L)
+    (target : (∑ i, lo i) ≤ n ∧ n ≤ ∑ i, hi i) :
+    ∃ f : Fin 4 → ℕ, (∀ i, f i ∈ S i) ∧ ∑ i, f i = n :=
+  lift_quadruple bounds ends cap full target
+
+end LiftChecks
+
+section SampleChecks
+open GrekosSix
+
+variable {b d : ℕ} {R : Type*} [DecidableEq R]
+
+example (code : R → Fin b → Bool) (inj : Function.Injective code)
+    (rows : Finset R) (few : rows.card ≤ 10) :
+    ∃ probe : Fin 45 → Option (Fin b),
+      Function.Injective (fun r : rows => readBits probe (code r)) :=
+  separating_probes code inj rows few
+
+example (code : R → Fin b → Bool) (inj : Function.Injective code)
+    (occ : Finset (R × Fin 5)) (few : occ.card ≤ 10) (miss : ∀ r, ∃ i, (r,i) ∉ occ) :
+    ∃ g : Sample b, ∀ p ∈ occ, pick g (code p.1) ≠ p.2 :=
+  sample_avoids code inj occ few miss
+
+example (b : ℕ) :
+    Fintype.card ((Fin 45 → Option (Fin b)) × ((Fin 45 → Bool) → Fin 5)) =
+      (b+1)^45 * 5^(2^45) :=
+  sample_card b
+
+example (room : (b+1)^45 * 5^(2^45) ≤ d) :
+    ∃ schedule : ℕ → Sample b, ∀ g, ∃ j, 0 < j ∧ j ≤ d ∧ schedule j = g :=
+  schedule_exists room
+
+example (code : R → Fin b → Bool) (inj : Function.Injective code)
+    (schedule : ℕ → Sample b) (all : ∀ g, ∃ j, 0 < j ∧ j ≤ d ∧ schedule j = g)
+    (occ : Finset (R × Fin 5)) (few : occ.card ≤ 10) (miss : ∀ r, ∃ i, (r,i) ∉ occ) :
+    ∃ j, 0 < j ∧ j ≤ d ∧ ∀ p ∈ occ, pick (schedule j) (code p.1) ≠ p.2 :=
+  schedule_avoids code inj schedule all occ few miss
+
+example (C lower : ℕ) :
+    ∃ d b : ℕ, lower ≤ d ∧ C*(d+1) ≤ 2^b ∧ (b+1)^45 * 5^(2^45) ≤ d :=
+  schedule_room C lower
+
+example [Fintype R] (codes : Fintype.card R ≤ 2^b) (room : (b+1)^45 * 5^(2^45) ≤ d) :
+    ∃ code : R → Fin b → Bool, Function.Injective code ∧ ∃ schedule : ℕ → Sample b,
+      ∀ occ : Finset (R × Fin 5), occ.card ≤ 10 → (∀ r, ∃ i, (r,i) ∉ occ) →
+      ∃ j, 0 < j ∧ j ≤ d ∧ ∀ p ∈ occ, pick (schedule j) (code p.1) ≠ p.2 :=
+  selector_exists codes room
+
+end SampleChecks
+
+section GuardChecks
+open Finset GrekosSix GrekosSix.Guard
+
+variable {B a b : ℤ} {d : ℕ} {c u v : ℕ → ℤ}
+
+example (eq : b + (∑ k ∈ range (d+1), (u k - v k) * B^k) = a * B^(d+1)) :
+    ∃ c : ℕ → ℤ, c 0 = b ∧ c (d+1) = a ∧
+      ∀ k < d+1, c k + u k - v k = B * c (k+1) :=
+  carries_of_offset eq
+
+example (large : 6000 ≤ B) (bounds : ∀ k < d+1, |u k - v k| ≤ 10 * (B + 501) + 5500)
+    (start : |c 0| < 10) (step : ∀ k < d+1, c k + u k - v k = B * c (k+1)) :
+    ∀ k ≤ d+1, |c k| ≤ 12 :=
+  Guard.carry_bound large bounds start step
+
+example (large : 6000 ≤ B) (small : |b| < 10)
+    (bounds : ∀ k < d+1, |u k - v k| ≤ 10 * (B + 501) + 5500)
+    {j : ℕ} (hj : j ≤ d) (lo : 500 ≤ u j - v j) (hi : u j - v j ≤ 5500) :
+    b + (∑ k ∈ range (d+1), (u k - v k) * B^k) ≠ a * B^(d+1) :=
+  Guard.guard_discrepancy large small bounds hj lo hi
+
+example (j μ e t : ℤ) (r : ℕ → ℤ) :
+    coefficient B d j μ e t r = (j * 1000000 + t) * B^(d+1) +
+      ∑ k ∈ range (d+1), ((if k = 0 then e else -(100 * μ)) + r k) * B^k :=
+  expansion B d j μ e t r
+
+example : K B d = 500 * 1000000 * B^(d+1) +
+    ∑ k ∈ range (d+1), Guard.digit 55 0 (fun _ => 0) k * B^k :=
+  target_expansion B d
+
+variable {ι : Type*} {s : Finset ι} {P N : ℤ} {μ e low : ι → ℤ} {r : ι → ℕ → ℤ}
+
+example {w : ι → ℤ} {k : ℤ} (size : s.card ≤ 10)
+    (pos : 0 < P) (rep : ∀ i ∈ s, 0 ≤ low i ∧ low i < P) (target : 0 ≤ N ∧ N < P)
+    (eq : (∑ i ∈ s, (low i + w i * P)) = N + k * P) :
+    let b := ((∑ i ∈ s, low i) - N) / P
+    b + (∑ i ∈ s, w i) = k ∧ 0 ≤ b ∧ b < 10 :=
+  initial_carry size pos rep target eq
+
+example (large : 6000 ≤ B) (size : s.card ≤ 10)
+    (lam : ∀ i ∈ s, 0 ≤ μ i ∧ μ i ≤ 5) (err : ∀ i ∈ s, |e i| ≤ 1)
+    (rad : ∀ i ∈ s, ∀ k ≤ d, |r i k| < B)
+    (skip : ∃ k, 0 < k ∧ k ≤ d ∧ ∀ i ∈ s, r i k = 0)
+    (small : |b| < 10) (j t : ι → ℤ) :
+    b + (∑ i ∈ s, coefficient B d (j i) (μ i) (e i) (t i) (r i)) ≠ K B d :=
+  coefficient_exclusion large size lam err rad skip small j t
+
+example (large : 6000 ≤ B) (size : s.card ≤ 10)
+    (pos : 0 < P) (rep : ∀ i ∈ s, 0 ≤ low i ∧ low i < P) (target : 0 ≤ N ∧ N < P)
+    (lam : ∀ i ∈ s, 0 ≤ μ i ∧ μ i ≤ 5) (err : ∀ i ∈ s, |e i| ≤ 1)
+    (rad : ∀ i ∈ s, ∀ k ≤ d, |r i k| < B)
+    (skip : ∃ k, 0 < k ∧ k ≤ d ∧ ∀ i ∈ s, r i k = 0) (j t : ι → ℤ) :
+    (∑ i ∈ s, (low i + coefficient B d (j i) (μ i) (e i) (t i) (r i) * P)) ≠
+      N + K B d * P :=
+  gap_exclusion large size pos rep target lam err rad skip j t
+
+example {R : Type*} [Fintype R] {bits : ℕ} (large : 6000 ≤ B)
+    (codes : Fintype.card R ≤ 2^bits) (room : (bits+1)^45 * 5^(2^45) ≤ d) :
+    ∃ code : R → Fin bits → Bool, Function.Injective code ∧
+    ∃ schedule : ℕ → Sample bits,
+    ∀ {ι : Type*} (s : Finset ι) (label : ι → Option (R × Fin 5))
+      (P N : ℤ) (low j μ e t : ι → ℤ) (r : ι → ℕ → ℤ),
+      s.card ≤ 10 → 0 < P → (∀ i ∈ s, 0 ≤ low i ∧ low i < P) → 0 ≤ N ∧ N < P →
+      (∀ i ∈ s, 0 ≤ μ i ∧ μ i ≤ 5) → (∀ i ∈ s, |e i| ≤ 1) →
+      (∀ i ∈ s, ∀ k ≤ d, |r i k| < B) →
+      (∀ a, ∃ slot, ∀ i ∈ s, label i ≠ some (a, slot)) →
+      (∀ i ∈ s, ∀ k, 0 < k → k ≤ d → r i k ≠ 0 →
+        ∃ a, label i = some (a, pick (schedule k) (code a))) →
+      (∑ i ∈ s, (low i + coefficient B d (j i) (μ i) (e i) (t i) (r i) * P)) ≠
+        N + K B d * P :=
+  scheduled_exclusion large codes room
+
+-- Expand both the signed coefficients and the target at the construction's radix.
+example {ι : Type*} (s : Finset ι) (size : s.card ≤ 10) (d : ℕ)
+    (P N : ℤ) (low j μ e t : ι → ℤ) (r : ι → ℕ → ℤ) (pos : 0 < P)
+    (rep : ∀ i ∈ s, 0 ≤ low i ∧ low i < P) (target : 0 ≤ N ∧ N < P)
+    (lam : ∀ i ∈ s, 0 ≤ μ i ∧ μ i ≤ 5) (err : ∀ i ∈ s, |e i| ≤ 1)
+    (rad : ∀ i ∈ s, ∀ k ≤ d, |r i k| < 1048576)
+    (skip : ∃ k, 0 < k ∧ k ≤ d ∧ ∀ i ∈ s, r i k = 0) :
+    (∑ i ∈ s, (low i +
+      (j i * (1000000 * 1048576^(d+1)) - μ i * (100 * ∑ k ∈ range d, 1048576^(k+1))
+        + e i + t i * 1048576^(d+1) + ∑ k ∈ range (d+1), r i k * 1048576^k) * P)) ≠
+      N + (5 * (100 * (1000000 * 1048576^(d+1)))
+        - 55 * (100 * ∑ k ∈ range d, 1048576^(k+1))) * P :=
+  gap_exclusion (B := 1048576) (by decide) size pos rep target lam err rad skip j t
+
+end GuardChecks
 LEAN
 
 for name in "${modules[@]}"; do
     ns=GrekosFour
-    if [[ "$name" == GrekosExact* ]]; then ns=GrekosExact; fi
+    if [[ "$name" == GrekosExact* || "$name" == GrekosSixLift ]]; then ns=GrekosExact; fi
     if [[ "$name" == GrekosFourMoments ]]; then ns=GrekosFour.Moments; fi
+    if [[ "$name" == GrekosSixSample ]]; then ns=GrekosSix; fi
+    if [[ "$name" == GrekosSixGuard ]]; then ns=GrekosSix.Guard; fi
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$name.lean" >>Audit.lean
 done
-test "$(grep -c '^example ' Audit.lean)" -eq 41
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 31
+test "$(grep -c '^example ' Audit.lean)" -eq 65
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 53
 "${check[@]}" Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 31
-echo 'Checked 31 theorem signatures, ten additional statement checks and 31 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 53
+echo 'Checked 53 theorem signatures, twelve additional statement checks and 53 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"
