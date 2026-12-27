@@ -425,13 +425,13 @@ Use
 ```
 
 ```math
- N_P=(T-1)W+n_0+q\sum_{j<J}(F/2)F^j.
+ N_P=(T-1)W+n_0+q\sum_{j\lt J}(F/2)F^j.
 ```
 
 Thus $`(T-1)W\le N_P<P`$. Represent the middle classes by integers
 
 ```math
- z+aW+q\sum_{j<J}d_jF^j .
+ z+aW+q\sum_{j\lt J}d_jF^j .
 ```
 
 Keep the old singletons at their actual values $`z`$ with zero top
@@ -533,7 +533,7 @@ $`(U+11)W`$, with auxiliary entries below $`602W`$ and old terms
 below $`W`$. In particular
 
 ```math
- 4(U+11)+1<T,\qquad 6\cdot602+4(U+11)<T-1 .
+ 4(U+11)+1\lt T,\qquad 6\cdot602+4(U+11)\lt T-1 .
 ```
 
 A sum of four representatives with two marks is below $`P`$.
@@ -578,7 +578,7 @@ marks also give a value below $`P`$. On a regular long version
 $`0\le Y<(T+303)W`$, and
 
 ```math
- (T+303+4(U+11))W<N_P+P .
+ (T+303+4(U+11))W\lt N_P+P .
 ```
 
 Thus $`Y`$ plus a quadruple congruent in total to $`N_P`$ must
@@ -699,7 +699,7 @@ with $`k\le4`$. For clarity the reading of a monomial with required
 sum $`S`$ of its values imposes
 
 ```math
- |10000 S-e_j-Fc_{j+1}|\le B_m,\qquad 0\le10000 S<F/10 .
+ |10000 S-e_j-Fc_{j+1}|\le B_m,\qquad 0\le10000 S\lt F/10 .
 ```
 
 Hence there is at most one reading. For any small set of $`p`$
@@ -876,7 +876,7 @@ from every possible opposite height. For a competing target use
 low and high long rows respectively when
 
 ```math
- k<K-b_s,\qquad k>K-a_s,
+ k\lt K-b_s,\qquad k>K-a_s,
 ```
 
 with intervals $`[0,K-b_s-1]`$ and $`[K-a_s+1,6L]`$.
@@ -1141,7 +1141,7 @@ still forces all five terms avoiding the mark to be short. But
 these five together are strictly less than
 
 ```math
- 5LP+5(U+11)W=(5L+1)P+555W<T_0 .
+ 5LP+5(U+11)W=(5L+1)P+555W\lt T_0 .
 ```
 
 Thus neither side could use a new term. Protection persists.
