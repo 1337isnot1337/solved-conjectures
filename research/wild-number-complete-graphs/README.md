@@ -99,6 +99,14 @@ I cross-checked these five totals for each input by enumerating the 15,400 parti
 
 **Why an anchor-by-anchor proof cannot work as stated.** In the last input the anchor consisting of points 2, 6 and 12 has counts 3282, 2152, 490, 50 and 1. Its contribution is $-3422$ despite the positive global sum. One needs a joint inequality or further information about which graphs occur.
 
+## Repairs at orders 33 and 34
+
+Partition the 33 ordinary points into triples, keeping a prescribed singleton at order 34. Call a partition eligible when just one colour fails and its two components each meet at least two triples. The [starting count](avoidance.md) raises Krystian Boruszewski’s [guarantee](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/two-triple-cuts/one-failure) for winning or eligible partitions from 25,898 to **33,260 per million**.
+
+The [repair theorem](repair.md) guarantees a win or an eligible partition with at least **36 exchanges** that fix the failed colour and break at most two others. At least eight preserve any two successful colours named after seeing the partition. The [exchange bound and examples](switch33.md) show why choosing the start matters. For a [Steiner colouring](repair.md#steiner-colourings), any counterexample would have a nonempty family of eligible partitions, each with at least nine reversible exchanges to others in the family.
+
+These are written partial results with [reproducible finite checks](repair.md#replaying-the-checks). The unrestricted cases at orders 33 and 34 remain open.
+
 ## Further work
 
 [Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.
