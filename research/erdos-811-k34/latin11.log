@@ -1,0 +1,15 @@
+0 type=2.2.2.2.3. before=60816 after=60816 key=0 min=6544 prefixes=1,1240,0,0,0,0,0,0,0,0
+1 type=2.2.2.5. before=39328 after=38488 key=0 min=3352 prefixes=1,72,0,0,0,0,0,0,0,0
+2 type=2.2.3.4. before=21896 after=20692 key=4 min=740 prefixes=1,4,0,0,0,0,0,0,0,0
+3 type=2.2.7. before=26508 after=25038 key=0 min=1928 prefixes=1,8,0,0,0,0,0,0,0,0
+4 type=2.3.3.3. before=28944 after=25488 key=2 min=240 prefixes=1,24,0,0,0,0,0,0,0,0
+5 type=2.3.6. before=25272 after=22704 key=2 min=440 prefixes=1,0,0,0,0,0,0,0,0,0
+6 type=2.4.5. before=24200 after=17680 key=2 min=910 prefixes=1,0,0,0,0,0,0,0,0,0
+7 type=2.9. before=24300 after=17964 key=2 min=1506 prefixes=1,0,0,0,0,0,0,0,0,0
+8 type=3.3.5. before=117936 after=68598 key=0 min=3240 prefixes=1,165,0,0,0,0,0,0,0,0
+9 type=3.4.4. before=34396 after=17488 key=0 min=944 prefixes=1,0,0,0,0,0,0,0,0,0
+10 type=3.8. before=57608 after=25920 key=0 min=1040 prefixes=1,0,0,0,0,0,0,0,0,0
+11 type=4.7. before=43438 after=13160 key=4 min=792 prefixes=1,0,0,0,0,0,0,0,0,0
+12 type=5.6. before=55818 after=7680 key=0 min=726 prefixes=1,0,0,0,0,0,0,0,0,0
+13 type=11. before=54797 after=11908 key=0 min=982 prefixes=1,0,0,0,0,0,0,0,0,0
+All types checked. No uncovered square.
