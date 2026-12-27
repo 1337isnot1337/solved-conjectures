@@ -29,6 +29,11 @@ Two independent internal Codex readers reviewed the full integral argument and i
 * `PROOF.md` — `30a788fca754c7698415d63da5290f96a234a15b1dc4f5d343dde1457d4e287b`
 * `JUNCTIONS.md` — `33230cb2ce183fde3d05ee37c938df3b4c41bfe5fcda36a3ed09055c6903f22a`
 
+The [reviewed sources](https://github.com/1337isnot1337/solved-conjectures/tree/027efa3e9d00ac3d53d4d313f38f10d93286c913/research/finch-continuous-maximum) precede a whitespace change for GitHub’s display of multiline formulas. We checked that removing whitespace gives identical proof text in each case. The published SHA-256 digests are
+
+* `PROOF.md` — `5d0fcafcf09bd937c6f8995a88a95b2f1daf8b49f3730061144a9b9c91221a06`
+* `JUNCTIONS.md` — `45bf4b168ef3f10a3103c0e0d6b8f3876c8e4d9658cfcb3a805de76863ecff8d`
+
 For the level-set estimate the readers checked why the second point lies beyond 2 even when the ratio threshold exceeds 1. For the modification they checked the signs of the two supporting-line gaps, the diagonal and every choice of which variable is in the lowered interval. The gain coefficient $`1/72`$ exceeds the two loss coefficients $`49/4000`$ and $`2\cdot10^{-4}`$ by more than $`1/1000`$. The maximum recursion agrees at each integer cutoff and its maximizing argument is unique.
 
 For the coincidences the discrete supporting inequality remains valid even when the test index is at or below the contact. Completing the square works simultaneously in both domains. The first coordinates in all three rows were traced by hand, including the step from $`(1781,93925,85)`$. For the classification, the derivative of the contact map stays positive on either analytic side. The inverse sends two distinct one-sided curvature limits to two distinct limits. Finite descent to $`(2,8]`$ rules out unlisted junctions.

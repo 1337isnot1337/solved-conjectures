@@ -22,9 +22,9 @@ From each triple form its successor repeatedly by
 For every triple so obtained, including the starting ones, $`a(k)=c_k=v`$. Among $`x>1`$ the points where $`a`$ fails to be real analytic are exactly 2 and the first coordinates of all the successors. The first few coordinates, with the starting ones shown, are
 ```math
  \begin{array}{r|rrrrr}
- 1&3&12&84&1781&245395\\
- 2&5&27&276&12460&\cdots\\
- 2&8&45&657&49312&\cdots
+ 1&3&12&84&1781&245395
+ \\ 2&5&27&276&12460&\cdots
+ \\ 2&8&45&657&49312&\cdots
  \end{array}
 ```
 There can be other integer coincidences. For example both functions have value 12 at 6, inside a linear piece.
