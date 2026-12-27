@@ -664,6 +664,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | Under CH a two-coloured graph contains all countable clique types inside every uncountable subset of $`\omega_1`$, yet neither colour contains a clique of type $`\omega+2`$. The countable assertion is independent of ZFC, assuming consistency. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md) |
 
+## Is there a tree of every uncountable size that is not a proper subgraph of itself?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Krill’s problems on trees and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/README.md) | Trees without the κ-Erdős–Pósa property, trees of size $`\kappa`$ that are not proper subgraphs of themselves, and $`\kappa`$ pairwise non-embeddable trees all exist exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal. Part of this follows from a 1982 theorem of Shelah. For trees without infinite paths the second threshold is a smaller strongly inaccessible cardinal. The κ-, μ- and finite Erdős–Pósa properties of infinite graphs are not equivalent. Whether the finite property implies the $`\aleph_0`$ version stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) |
+
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 
 | Result | Scope | Lean status | Evidence |
@@ -1029,6 +1035,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | For n ≥ 13 the largest subset of 1 through 2n avoiding the pair sums of five distinct positive integers has size n + z(n), where z(n) counts distinct positive Fibonacci numbers through n. All sufficiently large extremizers are classified. This resolves C3 in the positive variant of Erdős 866. | Partial | [Proof](results/erdos-866-positive-five/proof.md) · [Sources](results/erdos-866-positive-five/prior-art.md) · [Two exhaustive checks and review limits](results/erdos-866-positive-five/review.md) · [Lean scope](docs/verification/shared-lean-20261218.md#erdos866positivefive) |
+
+## Product structure of minor-closed classes
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Distel and coauthors on blowups of graphs of bounded pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) | The [question](https://arxiv.org/pdf/2212.08739#page=15) has a positive answer for every proper minor-closed class. Every $`n`$-vertex graph in the class is contained in $`H\boxtimes K_m`$ with $`m=O(\sqrt n)`$ and $`H`$ of pathwidth at most four. Fans were known to work with an extra factor $`\log^2n`$. Pathwidths two and three are not decided. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md) |
 
 ## Local Ramsey graphs
 
