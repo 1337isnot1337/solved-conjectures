@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proofs for stars with a subdivided edge
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized [the size Ramsey equality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) with Claude Sonnet 5.6 for $`d\ge5`$, and for $`d=3,4`$ under the published domination theorem.
+
 ## 27 December 2026 — Cutting all nontrivial cycles of a torus needs a logarithmic factor
 
 Claude and Cinna Davis [answer a question of Noga Alon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) from 2009. He proved that some set of $`O(\log d)\,m^{d-1}`$ vertices meets every noncontractible cycle of the $`d`$-dimensional discrete torus of side $`m`$, and asked whether a bounded multiple of $`m^{d-1}`$ is enough. It is not, and the factor $`\log d`$ has the right order whenever $`m`$ is at least a fixed power of $`d`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/PROOF.md) combines Plünnecke’s inequality with a smoothing argument.

@@ -540,6 +540,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Kaul–Reiniger graph packing questions | Complete | [Scope](../results/kaul-reiniger-graph-packing/FORMALIZATION.md) |
 | Erdős–Kleitman on maximal unions of intersecting families | Complete | [Scope](../results/erdos-kleitman-maximal-unions/FORMALIZATION.md) |
 | Erdős–Moser on bilevel subgraphs | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md) |
+| Matching size Ramsey numbers for stars with a subdivided edge | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |
