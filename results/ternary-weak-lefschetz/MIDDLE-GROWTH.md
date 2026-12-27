@@ -13,7 +13,7 @@ Let $`A=S/I`$ be a standard graded Artinian Gorenstein algebra over a field of c
 
 Consequently, for any failure the Sperner number $`h_m`$ satisfies
 ```math
-  h_m\ \ge\
+  h_m\ge
   \begin{cases}
       4m-2 & (e=2m+1),
       \\ 5m-8 & (e=2m).
