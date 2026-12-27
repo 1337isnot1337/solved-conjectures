@@ -1,5 +1,17 @@
 # History
 
+## 27 December 2026 — Vertex-transitive Seymour orientations
+
+The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
+
+## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
+
+A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md): order continuum, chromatic number $`\aleph_1`$, and an independent set of size at least $`(n+1)/3`$ in every nonempty set of $`n`$ vertices. Under the continuum hypothesis, taken as a hypothesis, this gives a positive instance of the 1982 question. The forcing direction is not formalized, and the entry's Lean status becomes partial.
+
+## 27 December 2026 — Lean proof of the rank-three Conforti–Cornuéjols reduction
+
+A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
+
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
@@ -47,6 +59,10 @@ A new Lean module proves the [oscillating partition of the squarefree integers](
 ## 27 December 2026 — Lean proof of the threshold subgraph bound
 
 A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).
+
+## 27 December 2026 — Testing the max-flow min-cut property of ideal clutters
+
+The [half-rank theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/README.md) answers Abdi and Schwarcz’s constant-factor question. It reduces the cover value needed to detect a failure to at most half the ground-set size. The Conforti–Cornuéjols conjecture remains open.
 
 ## 27 December 2026 — Lean proof of the laced cups conjecture
 

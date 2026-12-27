@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Written proof with an author audit and a [second Codex review](https://github.com/1337isnot1337/solved-conjectures/pull/2482#issuecomment-7718531160). No external refereeing.
+**Lean status:** partial. The reduction and the three sufficient conditions have a [Lean proof](FORMALIZATION.md) that takes the published packing-implies-idealness theorem as an explicit hypothesis. Written proof with an author audit and a [second Codex review](https://github.com/1337isnot1337/solved-conjectures/pull/2482#issuecomment-7718531160). No external refereeing.
 
 Can integer vertex capacities always be handled by testing ordinary disjoint
 packing on every minor? For clutters with edges of size at most three, the

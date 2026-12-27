@@ -10274,6 +10274,8 @@ modules=(
   Conjectures.ErdosHananiSignedCesaro
   Conjectures.KomornikSquarePisot
   Conjectures.Erdos509QuadraticPowerMaps
+  Conjectures.ConfortiCornuejolsRankThree
+  Conjectures.ErdosHajnalSzemerediContinuumTree
   Conjectures.NguyenSplitting
 )
 # Build proof modules one at a time so independent certificate reductions do

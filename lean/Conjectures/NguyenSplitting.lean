@@ -10,7 +10,7 @@ import Mathlib.Combinatorics.SimpleGraph.Finite
 
 Formalization of `results/nguyen-splitting/PROOF.md`.
 
-* `obstruction` (Theorem 1) and `not_pathSplittable_of_cut`;
+* `theorem_one` (Theorem 1), using `obstruction`;
 * `four_vertex_counterexamples` (Corollary 2);
 * `nguyen_lemma` (Lemma 3.5 of Nguyen, proved here following his Appendix B);
 * `rooted_classification` and `rooted_counterexamples` (Theorem 3);
@@ -971,7 +971,7 @@ theorem nguyen_lemma (x y : ℝ) (hx : 0 < x) (hxy : x ≤ y) (hy : y ≤ 1 / 25
       have : x ^ 2 ≤ t ^ 4 := by
         have := pow_le_pow_left₀ hx.le hxy 2
         rwa [← pow_mul] at this
-        
+
       refine le_trans ?_ this
       exact pow_le_pow_of_le_one hx.le (by linarith) (by norm_num)
     exact hn4.trans_le (mul_le_mul_of_nonneg_right h1 hn0.le)

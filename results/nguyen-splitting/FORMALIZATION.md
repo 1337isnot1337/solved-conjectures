@@ -42,7 +42,8 @@ Throughout, the parameters satisfy $`0\lt x\le y\le 1/256`$ where both occur.
 
 | Lean theorem | Statement |
 |---|---|
-| `obstruction_parts`, `theorem_one_terminal` | the terminal parts are stable in the counterexample graph |
+| `obstruction_parts` | the terminal parts are cliques in the complement of the counterexample graph |
+| `theorem_one_terminal` | the terminal parts are stable in the counterexample graph, which has no large pure pair |
 | `pathSplittable_iff_rooted` | path splittability is rooted splittability at an endpoint |
 | `thinRoot_iff` | a characterization of the thin rooted graphs |
 | `four_vertex_any_fraction` | the four-vertex failure for any fixed positive width fraction |
