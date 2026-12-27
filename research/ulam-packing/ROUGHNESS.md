@@ -133,9 +133,9 @@ bound and integrating now gives
 \tag{3}
 ```
 
-Since $(Tf)^-$ is at most the average of the twelve negative parts,
-the mean of $((Tf)^{-} - N L)_+$ is bounded by that of $(f^{-} - N L)_+$.
-By integration of (3) this is at most $C L/\sqrt N$. Fix $N\ge1$ large
+By convexity, the expected excess of the negative part of $Tf$ above
+$N L$ is at most the corresponding expected excess for $f$ itself.
+Integrating (3) bounds it by $C L/\sqrt N$. Fix $N\ge1$ large
 enough to leave $`\mathbb E\min\{(Tf)^-,N L\}\ge c_0 L/2`$.
 On the other hand
 
