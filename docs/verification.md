@@ -4306,6 +4306,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Abdi–Schwarcz test for ideal clutters
+
+The Lean module [`AbdiSchwarczMfmcTest.lean`](../lean/Conjectures/AbdiSchwarczMfmcTest.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

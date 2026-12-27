@@ -18293,7 +18293,13 @@ run_cmd do
     `KVWXColorability.no_weak_separation,
     `KVWXColorability.correction,
     `KVWXColorability.approximate_moments,
-    `KVWXColorability.Extra.sum_sq_signed_moments_zero]
+    `KVWXColorability.Extra.sum_sq_signed_moments_zero,
+    `AbdiSchwarczMfmcTest.half_rank,
+    `AbdiSchwarczMfmcTest.exists_small_failure,
+    `AbdiSchwarczMfmcTest.isMFMC_iff_small_tests,
+    `AbdiSchwarczMfmcTest.cycles_sharp,
+    `AbdiSchwarczMfmcTest.Q6_least,
+    `AbdiSchwarczMfmcTest.Q6_not_MFMC]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
