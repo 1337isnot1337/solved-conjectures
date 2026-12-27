@@ -51,7 +51,7 @@ It is acyclic, because the second coordinate grows along arcs.
 
 **Lemma 2.** Suppose that $`S`$ can be colored with $`K`$ colors so that $`x`$ and $`y`$ have different colors whenever $`|y-\zeta x|\le\eta`$, for some $`\eta\gt0`$. Then $`2d\le(K-1)(p-1)`$.
 
-*Proof.* Let $`A_1,\dots,A_K`$ be the color classes. We may assume that they are nonempty. Put $`\varphi_i(x)=\max(0,\eta/2-\operatorname{dist}(x,A_i))`$. These functions are continuous and their sum is positive. We have $`\varphi_i(x)\varphi_i(\zeta x)=0`$. Otherwise there are $`a,b\in A_i`$ with $`|x-a|\lt\eta/2`$ and $`|\zeta x-b|\lt\eta/2`$, so $`|b-\zeta a|\lt\eta`$ although $`a`$ and $`b`$ have the same color.
+*Proof.* Let $`A_1,\dots,A_K`$ be the color classes. We may assume that they are nonempty. Put $`\varphi_i(x)=\max(0,\eta/2-\mathop{\mathrm{dist}}(x,A_i))`$. These functions are continuous and their sum is positive. We have $`\varphi_i(x)\varphi_i(\zeta x)=0`$. Otherwise there are $`a,b\in A_i`$ with $`|x-a|\lt\eta/2`$ and $`|\zeta x-b|\lt\eta/2`$, so $`|b-\zeta a|\lt\eta`$ although $`a`$ and $`b`$ have the same color.
 
 Let $`h(x)\in\mathbb R^K`$ be the vector with entries $`\varphi_i(x)/\sum_j\varphi_j(x)`$. Its entries add up to $`1`$. If $`\varphi_i(x)\gt0`$, then $`\varphi_i(\zeta x)=0`$, so $`h(x)\ne h(\zeta x)`$. Let $`W`$ be the space of all $`(w_0,\dots,w_{p-1})\in(\mathbb R^K)^p`$ with $`\sum_jw_j=0`$ in which the entries of every $`w_j`$ add up to $`0`$. Its dimension is $`(K-1)(p-1)`$. The group $`\mathbb Z_p`$ acts on it by cyclic shifts. As $`p`$ is prime, a vector fixed by a nontrivial shift has $`w_0=\dots=w_{p-1}`$, so it is $`0`$. The action on $`W\setminus\{0\}`$ is therefore free. The map
 

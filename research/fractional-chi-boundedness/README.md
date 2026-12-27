@@ -8,7 +8,7 @@ In [Problem 16 of the 2026 Barbados Graph Theory Workshop list](https://web.math
 
 Here $`\chi^\star`$ is the fractional chromatic number.
 
-**Candidate answer: no to both.** The proof has not been read independently yet. For every prime $`p`$, every $`k\ge p`$ and every $`\varepsilon\gt0`$ there is a finite graph $`H`$ with clique number $`p`$, chromatic number larger than $`k`$ and fractional chromatic number at most $`p+\varepsilon`$. Its induced subgraphs with clique number $`m\lt p`$ have chromatic number at most $`\binom{m+2}3`$. Tracked in [issue 3438](https://github.com/1337isnot1337/solved-conjectures/issues/3438).
+**Answer: no to both.** Two independent AI readings of the proof found no gap. There has been no external refereeing. For every prime $`p`$, every $`k\ge p`$ and every $`\varepsilon\gt0`$ there is a finite graph $`H`$ with clique number $`p`$, chromatic number larger than $`k`$ and fractional chromatic number at most $`p+\varepsilon`$. Its induced subgraphs with clique number $`m\lt p`$ have chromatic number at most $`\binom{m+2}3`$. Tracked in [issue 3438](https://github.com/1337isnot1337/solved-conjectures/issues/3438).
 
 **Idea.** The construction of Briański, Davies and Walczak ([arXiv 2201.08814](https://arxiv.org/abs/2201.08814)) is applied to a digraph built from the Borsuk graph for the group $`\mathbb Z_p`$. Dold's theorem makes the chromatic number large. Random sectors in the complex plane make the fractional chromatic number small.
 
