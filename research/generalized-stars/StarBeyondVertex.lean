@@ -70,7 +70,8 @@ theorem beyond_vertex_isGreatest (A : Type*) [DecidableEq A] [Fintype A]
   rintro m ⟨H, _, degree, rfl⟩
   exact (beyond_bound lo hi fit wide room hit rank cost degree).1
 
-private theorem full_block_base (hi : j+1 ≤ r) (fit : r < k)
+/-- Attaining all r-cliques at order k forces the complete vertex degree. -/
+theorem full_block_base (hi : j+1 ≤ r) (fit : r < k)
     (size : Fintype.card A = k)
     (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ D)
     (count : (cliques H j r).card = k.choose r) :

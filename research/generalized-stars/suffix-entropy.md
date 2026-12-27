@@ -127,7 +127,7 @@ cd lean
 lake env bash ../research/generalized-stars/verify_suffix.sh
 ```
 
-The script compiles 84 modules, checks 62 explicit statements including the numerical examples, audits 265 public theorems and replays the modules with `leanchecker`. These include the [finite hypergraph reduction and the direct bounds](direct.md), the [one-point deletion theorem](rounded.md), [all remainders](residues.md), [higher ranks](ranks.md), [the exact vertex degree interval](sharp.md) and [local recovery of full blocks](pairs.md#verification-boundary). The comparison with other estimates and the strict improvement family are written arguments.
+The script compiles 93 modules, checks 67 explicit statements including the numerical examples, audits 285 public theorems and replays the modules with `leanchecker`. These include the [finite hypergraph reduction and the direct bounds](direct.md), the [one-point deletion theorem](rounded.md), [all remainders](residues.md), [higher ranks](ranks.md), [the exact vertex degree interval](sharp.md), [the four-clique counts at six and seven](four.md) and [local recovery of full blocks](pairs.md#verification-boundary). The [classification at seven](four.md#equality-at-cap-seven), the comparison with other estimates and the strict improvement family are written arguments.
 
 ## Checks and scope
 

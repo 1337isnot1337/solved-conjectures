@@ -20,6 +20,8 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarTwentyThree StarSixtyFour StarRoundedExamples StarVertexBlocks StarVertexCliques
          StarBeyondDefs StarBeyondOverlap StarBeyondPrivate StarBeyondSize StarBeyondMissing
          StarBeyondHit StarBeyondUpper StarBeyondWidth StarBeyond StarBeyondVertex
+         StarFourLocal StarFour StarSevenOverlap StarSevenTight StarSevenBlock
+         StarSevenCubic StarSevenBound StarSeven StarSevenExample
          StarExceptionalPairs StarGoodBlocks StarShadowTransfer)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
@@ -38,6 +40,7 @@ import StarFortyEight
 import StarRoundedExamples
 import StarVertexCliques
 import StarBeyondVertex
+import StarSevenExample
 import StarFortyEightRank
 import StarHostRankSharp
 import StarHostRankWidth
@@ -645,6 +648,34 @@ example : ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
   extra_clique_witness (j := 2) (r := 11) (k := 12)
     (Fintype.card_fin 13) (by decide) (by decide) (by decide)
 
+-- For four-cliques in triples the cap-six equality case has a block description.
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)} (u : Uniform H 3) :
+    ((∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 6) ∧
+      (cliques H 2 4).card = rounded (Fintype.card A) 5 4) ↔
+    ∃ B, RoundedBlocks univ B 0 4 4 ∧ B.biUnion (powersetCard 3) ⊆ H ∧
+       ∀ T ∈ H, T ∉ B.biUnion (powersetCard 3) → powersetCard 1 T ⊆ B :=
+  triple_four_iff u
+
+-- The same count holds at degree seven.
+example {D : ℕ} :
+    (∀ n : ℕ, IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H 3 ∧
+      (∀ P : Finset (Fin n), P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H 2 4).card = m}
+      (n / 5 * 5 + (n % 5).choose 4)) ↔ 6 ≤ D ∧ D ≤ 7 :=
+  triple_four_degree_range
+
+example : IsGreatest (vertexCliqueCounts (Fin 8) 2 4 7) 5 :=
+  triple_four_degree_isGreatest (Fin 8) (D := 7) (by decide) le_rfl
+
+example : ∃ H : Finset (Finset (Fin 9)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 9), P.card = 1 → linkDegree H P ≤ 7) ∧
+    (cliques H 2 4).card = 6 ∧ ¬ ShortLinks (cliques H 2 4) 1 4 :=
+  triple_four_seven_example
+
+example : ∃ H : Finset (Finset (Fin 6)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 6), P.card = 1 → linkDegree H P ≤ 8) ∧ 5 < (cliques H 2 4).card :=
+  extra_clique_witness (j := 2) (r := 4) (k := 5)
+    (Fintype.card_fin 6) (by decide) (by decide) (by decide)
+
 open Lean
 run_cmd do
   for name in [
@@ -735,6 +766,13 @@ run_cmd do
       ``Stars.extra_clique_geometry, ``Stars.extra_clique_room, ``Stars.beyond_bound,
       ``Stars.beyond_vertex_iff, ``Stars.beyond_vertex_isGreatest, ``Stars.beyond_vertex_range,
       ``Stars.beyond_vertex_range_of_width, ``Stars.triple_eleven_isGreatest,
+      ``Stars.through_count, ``Stars.pair_small, ``Stars.meet_pair, ``Stars.through_three_cost,
+      ``Stars.triple_four_block, ``Stars.triple_four_strict_or_short, ``Stars.triple_four_bound,
+      ``Stars.triple_four_iff, ``Stars.triple_four_isGreatest, ``Stars.full_block_base,
+      ``Stars.seven_near, ``Stars.seven_core, ``Stars.seven_tight, ``Stars.seven_block,
+      ``Stars.seven_not_cubic, ``Stars.seven_bound_on, ``Stars.triple_four_seven_bound,
+      ``Stars.triple_four_degree_isGreatest, ``Stars.triple_four_degree_range,
+      ``Stars.triple_four_seven_example,
       ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
       ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
       ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,

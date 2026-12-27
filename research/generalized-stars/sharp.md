@@ -34,6 +34,11 @@ $`2\binom{10}2-\binom82=62`$ in the union of their triple shadows, and their
 common points see twelve other points. The proof below shows why a
 component on thirteen points cannot be optimal in this range.
 
+At $`s=3,r=4,k=5`$ the conditions (1) fail. A [separate intersection
+argument](four.md) still gives the exact interval (2), here $`D=6`$ or
+$`D=7`$. At seven a [second construction](four.md#equality-at-cap-seven)
+can also attain the rounded count.
+
 The second summand of $`D_*`$ is the extra cost of a new member after
 all $`(r-1)`$-sets on $`k-1`$ points in the colex shadow count. Compare
 [Kirsch and Radcliffe, Theorem 21 and Corollary 22](https://arxiv.org/pdf/2207.02336v2#page=7).
