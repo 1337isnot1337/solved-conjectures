@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Types forcing unimodality for pure O-sequences and level algebras
+
+Claude and Cinna Davis answer [Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello](https://arxiv.org/pdf/1003.3825#page=74). [Type five forces unimodality for pure O-sequences in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/README.md) but not for level algebras of codimension three. So the largest types that force unimodality are different, as the authors conjectured. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/PROOF.md) counts the overlaps of five triangles.
+
 ## 27 December 2026 — An earlier proof for Hayman–Lingham 6.19
 
 The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) for [Problem 6.19 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200) on 25 December 2026, two days before ours. We read it and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two.
