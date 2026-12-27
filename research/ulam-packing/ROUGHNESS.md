@@ -37,7 +37,7 @@ $b/\sqrt L$,
 
 ```math
 \|F-P\|_1\ge cL,\qquad
-\left\|\sum_{b/\sqrt L<j\le A/\sqrt L} F_j\right\|_1\ge cL,
+\left\|\sum_{b/\sqrt L\lt j\le A/\sqrt L} F_j\right\|_1\ge cL,
 \tag{2}
 ```
 
@@ -110,7 +110,7 @@ $12(U+s)<-3a/4+11(5/4)a/50<-12\alpha L$.
 For $-1<d<1$ let $M_d$ average over the circle of directions making
 dot product $d$ with the given direction. Condition on $Rx$.
 The preceding implication gives
-$1_{\{f<-a\}}\le\sum_{y\ne x} M_{x\cdot y}1_{E_a}$
+$`1_{\{f<-a\}}\le\sum_{y\ne x} M_{x\cdot y}1_{E_a}`$
 almost everywhere. The operator $M_d$ is self-adjoint by symmetry of the
 pair. Its square samples a final dot product distributed as
 $d^2+(1-d^2)\cos\theta$ for a uniform angle $\theta$, with uniform
@@ -136,7 +136,7 @@ bound and integrating now gives
 Since $(Tf)^-$ is at most the average of the twelve negative parts,
 the mean of $((Tf)^--N L)_+$ is bounded by that of $(f^--N L)_+$.
 By integration of (3) this is at most $C L/\sqrt N$. Fix $N\ge1$ large
-enough to leave $\mathbb E\min\{(Tf)^-,N L\}\ge c_0 L/2$.
+enough to leave $`\mathbb E\min\{(Tf)^-,N L\}\ge c_0 L/2`$.
 On the other hand
 
 ```math
@@ -144,7 +144,7 @@ On the other hand
 ```
 
 Truncate at $N L$, use subadditivity of truncation on nonnegative
-arguments and $\min\{q/12,N L\}\le N\min\{q,L\}$. After decreasing
+arguments and $`\min\{q/12,N L\}\le N\min\{q,L\}`$. After decreasing
 $\alpha$ and $\tau$ if necessary this yields
 
 ```math
@@ -171,12 +171,12 @@ $\ell>0$ that
 
 Take first a polytope and triangulate the facets of
 $H=\mathrm{conv}(Y\cup(-Y))$ using their vertices. As in Section 1 of
-the radial estimate put $p=\|\cdot\|_Y-1$, $j=\|\cdot\|_{-Y}-1$ on the
+the radial estimate put $`p=\|\cdot\|_Y-1`$, $`j=\|\cdot\|_{-Y}-1`$ on the
 boundary of $H$. On each triangle either one of these nonnegative gauges
 minus one vanishes identically, or we can parametrize segments from one
 edge to the opposite vertex so that, after interchanging the functions
 if necessary, $p(0)=j(1)=0$. The probability weight along each segment
-is $2(1-s)\,ds$.
+is $`2(1-s)\,ds`$.
 
 If they cross at zero then their minimum vanishes throughout by
 convexity. Otherwise let $p(r)=j(r)=a>0$ with $0<r<1$. Comparing with
@@ -197,7 +197,7 @@ $p+j=|p-j|+2\min(p,j)$ we get on each triangle
 
 with respect to uniform area. Multiply by the distance of the facet
 plane from zero and sum. The resulting measure in radial coordinates is
-proportional to $\rho_H^3\,d\sigma$, by computing volumes of cones.
+proportional to $`\rho_H^3\,d\sigma`$, by computing volumes of cones.
 This weight is bounded above and below by positive constants. At
 $\rho_H(u)u$ one has $1+p=\rho_H/\rho_Y$ and $1+j=\rho_H/\rho_{-Y}$,
 so $q_Y\le \rho_H-(\rho_Y)_{\rm ev}\le C(p+j)$ and
@@ -206,7 +206,7 @@ with uniform inner and outer bounds gives the general case.
 
 ## 3. Subtracting a smooth odd function
 
-Suppose $\psi$ is smooth and odd with $\|\psi\|_1\le L$. Suppose its
+Suppose $\psi$ is smooth and odd with $`\|\psi\|_1\le L`$. Suppose its
 value, spherical gradient and spherical Hessian operator norm are
 bounded in absolute value or norm by $\eta$, where $\eta>0$ is a small
 absolute constant to be fixed. We will prove
@@ -290,8 +290,8 @@ In view of (4), choosing $\eta$ sufficiently small proves (6).
 ## 4. From a cap to every angle
 
 Clip $F$ to the interval $[-ML,ML]$, obtaining $W$. The parameter $M$
-is a large absolute constant. The integral of $\min\{|F-W|,L\}$ is at
-most $L/M$ by $\|F\|_1\le L$. Choose $1/M<c_2/2$. Smooth $W$ by a
+is a large absolute constant. The integral of $`\min\{|F-W|,L\}`$ is at
+most $L/M$ by $`\|F\|_1\le L`$. Choose $1/M<c_2/2$. Smooth $W$ by a
 nonnegative rotationally invariant kernel of mass one supported on
 angular distances at most $r=H\sqrt L$ with $H$ a fixed large constant.
 For example use a fixed smooth nonnegative function of
@@ -312,10 +312,10 @@ c_2L/2\le\|W-\psi\|_1\le 2M\sup_{0\le s\le r}J(s),
 since clipping contracts distances and the clipped difference is at
 most $2ML$.
 
-For $0<t<\pi$ write $t_*=\min(t,\pi-t)$ and
-$m=\lceil r/(2t_*)\rceil$. Divide a short geodesic of length $s\le r$
+For $0<t<\pi$ write $`t_*=\min(t,\pi-t)`$ and
+$`m=\lceil r/(2t_*)\rceil`$. Divide a short geodesic of length $s\le r$
 into $m$ equal pieces. Each piece can be replaced by two legs of length
-$t$ on the sphere. In fact for endpoints at distance $d\le 2t_*$,
+$t$ on the sphere. In fact for endpoints at distance $`d\le 2t_*`$,
 a unit vector with scalar product $\cos t$ against both exists since
 $|\cos t|\le\cos(d/2)$, using the unit bisector and a perpendicular.
 Apply the same uniform rotation to the whole path. The truncated absolute
@@ -351,7 +351,7 @@ $2\Phi_{2n}-\Phi_n$ reproduces it, with normalized circle measure and
 ```
 
 Indeed the Fourier coefficients of $\Phi_m$ are $(1-|j|/m)_+$ by the
-finite geometric sum. Also $\|\Phi_m'\|_1\le C m$. For $|x|\le 1/m$
+finite geometric sum. Also $`\|\Phi_m'\|_1\le C m`$. For $|x|\le 1/m$
 use the $O(m^2)$ bound from the coefficients. For $1/m<|x|\le\pi$
 differentiate the quotient to get $O(|x|^{-2}+m^{-1}|x|^{-3})$ and
 integrate. The integral norm of the circle derivative is therefore at
@@ -359,7 +359,7 @@ most $Cn$ times the integral norm on the circle. Integrate the derivative
 over a segment and average over all rotations to obtain the claim. For
 degree zero the left side vanishes.
 
-Now take $t=\sqrt L$. If $\|F-P\|_1\le L$, then $\|P\|_1\le 2L$ and
+Now take $t=\sqrt L$. If $`\|F-P\|_1\le L`$, then $`\|P\|_1\le 2L`$ and
 
 ```math
 cL\le J(\sqrt L)
@@ -370,7 +370,7 @@ This proves the first inequality of (2) for sufficiently small $b$.
 Use as $P$ the orthogonal projection through degree $\lfloor b/\sqrt L\rfloor$.
 The tail after degree $A/\sqrt L$ has integral norm at most its
 $L^2$ norm, which is at most $C L/A$. Indeed the spherical harmonics
-are complete and the sum of $j(j+1)\|F_j\|_2^2$ is bounded by (9),
+are complete and the sum of $`j(j+1)\|F_j\|_2^2`$ is bounded by (9),
 by integration by parts and Bessel's inequality applied to normalized
 gradients of nonconstant harmonics. Take $A$ sufficiently large and
 apply the triangle inequality. This gives the other bound in (2)
