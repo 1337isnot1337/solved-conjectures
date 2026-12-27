@@ -1,5 +1,9 @@
 # Verification
 
+## Berndtsson’s conjecture on zeros close to the reals
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Dvořák and coauthors on nearest-neighbour graphs in products
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/PROOF.md) is written. A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/check.py) checks the construction for $`L\le4`$ in exact integer arithmetic, and the proof does not depend on it. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

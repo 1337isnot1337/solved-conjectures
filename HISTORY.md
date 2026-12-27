@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Zeros of bounded analytic functions close to the reals
+
+Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$, formulated with the normalisation of his density theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.
+
 ## 27 December 2026 — Nearest-neighbour graphs and products with grids
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) a [conjecture of Dvořák, Huynh, Joret, Liu and Wood](https://arxiv.org/pdf/2001.08860#page=14). In every dimension $`d\ge3`$ and for every $`k\ge2`$ there are $`k`$-nearest-neighbour graphs that are not contained in the strong product of $`d-1`$ paths and a graph of bounded treewidth. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/PROOF.md) uses points that imitate a ball in hyperbolic space. The same graphs answer Open Problem 29 of that paper negatively for $`d\ge3`$.
