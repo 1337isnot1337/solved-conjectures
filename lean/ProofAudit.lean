@@ -18303,7 +18303,15 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `TournamentTrianglesBothSides.three_colorable,
+    `TournamentTrianglesBothSides.exists_vertex_both_sides,
+    `TournamentTrianglesBothSides.isLeast_four,
+    `TournamentTrianglesBothSides.lemma1,
+    `TournamentTrianglesBothSides.lemma2,
+    `TournamentTrianglesBothSides.lemma3_subset,
+    `TournamentTrianglesBothSides.example_chi,
+    `TournamentTrianglesBothSides.example_no_vertex]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof for cyclic triangles on both sides of a vertex
+
+A new Lean module proves the [threshold theorem and the eight-vertex example](results/tournament-triangles-both-sides/FORMALIZATION.md).
+
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
 Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan](https://arxiv.org/pdf/2211.02540v3#page=17). Hierarchically closed fractional intersecting families with pairwise distinct set sizes have at most $`O(\sqrt{n\log\log n})`$ members, and this [order is attained](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md). So the expected bound $`O(\sqrt n)`$ fails.

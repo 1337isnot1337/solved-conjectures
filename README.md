@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 476 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 135 none
+**Lean proofs of the 476 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 134 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -238,7 +238,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **244.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ✅ | **457.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
 | **245.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ | **458.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
 | **246.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ | **459.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | ✅ |
-| **247.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ⬜ | **460.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | ✅ |
+| **247.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ✅ | **460.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | ✅ |
 | **248.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 | **461.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
 | **249.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ✅ | **462.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | ✅ |
 | **250.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **463.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
