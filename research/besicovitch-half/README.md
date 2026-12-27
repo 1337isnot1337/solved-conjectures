@@ -2,7 +2,7 @@
 
 [Issue 3041](https://github.com/1337isnot1337/solved-conjectures/issues/3041) tracks [ProofAtlas 429](https://www.proofatlas.ai/open-problems/#problem-besicovitch-planar-half-lower-density-rectifiability). Besicovitch's question remains open here. This note gives a local obstruction, then a conditional consequence for the density threshold.
 
-[The quantitative note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/threshold.md) gives a separate computer-assisted argument for a threshold of 0.691. It uses the same idea of allowing a radius above one and does not assume Lin’s classification. [The four-ball note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/growth.md) records another test using a nearly diametral pair. These are research drafts.
+[The quantitative note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/threshold.md) gives a separate computer-assisted argument for a threshold of 0.69. It allows a radius above one and bounds the actual support inside a ball by using a second packing. It does not assume Lin’s classification. [The four-ball note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/growth.md) records another test using a nearly diametral pair. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/audit.md) records the two checks and the independent review. A [separate sharp result for four points](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/cycle.md) concerns the one-stable optimization problem. These are research drafts.
 
 ## The question
 
