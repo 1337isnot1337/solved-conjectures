@@ -94,6 +94,10 @@ The first checks four determinants, six integrations and 256 ordered samples inc
 
 Two other project sessions checked the [count for arbitrary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT.md), the [cut lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/CUT.md) and the [sharp covering estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/WEIGHT.md). Two more checked the cut lemma. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT-REVIEW.md) records the scope, source comparison and proof versions. The argument is entirely combinatorial.
 
+## Level components and pants decompositions
+
+The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/REVIEW.md) cover the two directions of the discrete equivalence, the short cut systems, the count of boundary circles on the two closed sides of each separator, the charging of lengths introduced during the recursion, and the lower examples with prescribed perimeters. They also cover the homology carried by disjoint graph neighborhoods and the bounded-gonality lift. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/SOURCES.md) separates the sum estimates from the open maximum-length problem. No numerical certificate or Lean proof is involved.
+
 ## Binary symmetric channel reliability
 
 Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.

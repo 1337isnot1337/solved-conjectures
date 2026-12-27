@@ -185,6 +185,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 PARTIAL_CATEGORIES = {
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
+    "guth-level-components": "Riemannian geometry",
     "erdos-628-antiprismatic": "Graph theory and discrete geometry",
     "fox-trapezoidal": "Knot theory",
     "pythagorean-averages": "Number theory, packing and partitions",
@@ -418,6 +419,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Linial–Moran on dihedral displacement": "erdos-linial-moran-dihedral-displacement",
     "Erdős–Harary–Klawe on connected residual graphs": "erdos-harary-klawe-residual-graphs",
     "Alladi–Erdős–Hoggatt on unique partitions": "alladi-erdos-hoggatt-additive-partitions",
+    "Guth’s question on level lengths and pants decompositions": "guth-level-components",
     "Gromov’s question on smooth isosystolic surfaces": "smooth-isosystolic",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
