@@ -1,8 +1,40 @@
 # History
 
+## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
+
+A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md): order continuum, chromatic number $`\aleph_1`$, and an independent set of size at least $`(n+1)/3`$ in every nonempty set of $`n`$ vertices. Under the continuum hypothesis, taken as a hypothesis, this gives a positive instance of the 1982 question. The forcing direction is not formalized, and the entry's Lean status becomes partial.
+
+## 27 December 2026 — Lean proof of the rank-three Conforti–Cornuéjols reduction
+
+A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
+
+## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
+
+A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
+
+## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
+
+A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/FORMALIZATION.md): the gap dichotomy for a Pisot spectrum plus a scaled copy. The corollary for square roots uses Feng’s theorem as an explicit hypothesis in one direction. The entry’s Lean status becomes partial, and the conjecture remains open.
+
+## 27 December 2026 — Lean proof of the necessity half of the Erdős 177 entropy threshold
+
+A new Lean module proves that [positive entropy forces summability of the reciprocal squares](results/erdos-177-discrepancy/FORMALIZATION.md) of the envelope, and singularity of spectral measures otherwise. The converse is not formalized, and the entry’s Lean status becomes partial.
+
+## 27 December 2026 — Lean proof of the aggregate power-sum bound
+
+A new Lean module proves the [finite bound for maximal prefix power sums](results/erdos-aggregate-power-sums/FORMALIZATION.md) and the rotation upper bound. The sharp weighted theorem for limit superiors is not formalized, so the entry’s Lean status is partial.
+
+## 27 December 2026 — Lean proof of the sharp radius for prescribed critical points
+
+A new Lean module proves that [√3 is the sharp uniform root radius](results/erdos-prescribed-critical-points/FORMALIZATION.md), with prescribed multiplicities and the equality case. The degree asymptotic is not formalized, so the entry’s Lean status is partial.
+
 ## 27 December 2026 — Lean proof of the edge-deletion theorem at fixed dichromatic number
 
 A new Lean module proves the [fixed-parameter theorem](results/erdos-vertex-critical-orientations/FORMALIZATION.md). The uniform and balanced estimates are not formalized, so the entry’s Lean status is partial.
+
+## 27 December 2026 — Lean proof of the signed Cesàro sum results
+
+A new Lean module proves the [answers to the Erdős–Hanani signing questions](results/erdos-hanani-signed-cesaro/FORMALIZATION.md).
 
 ## 27 December 2026 — Lean proof of the primorial chain-sum power bound
 

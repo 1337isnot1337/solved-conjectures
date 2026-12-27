@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 267 verified · 🟡🟢 65 partial · ⬜ 74 none
+**Lean proofs of the 406 ranked results:** ✅ 268 verified · 🟡🟢 68 partial · ⬜ 70 none
 
 ## Results
 
@@ -50,7 +50,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **55.** [Erdős–Reddy’s reciprocal approximation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/README.md) | ⬜ | **233.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ✅ |
 | **56.** [Erdős–Révész on the largest visit class](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md) | ⬜ | **234.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | 🟡 |
 | **57.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **235.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ✅ |
-| **58.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ | **236.** [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | ⬜ |
+| **58.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ | **236.** [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | ✅ |
 | **59.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **237.** [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | ✅ |
 | **60.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ | **238.** [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | ⬜ |
 | **61.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **239.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ |
@@ -86,7 +86,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **91.** [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | ⬜ | **269.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **92.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **270.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
 | **93.** [Erdős on contracted orthogonal zeros](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md) | ⬜ | **271.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
-| **94.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | ⬜ | **272.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
+| **94.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | 🟡 | **272.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **95.** [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | ✅ | **273.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ✅ |
 | **96.** [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | ⬜ | **274.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |
 | **97.** [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | ⬜ | **275.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
@@ -95,7 +95,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **100.** [Erdős–Révész on ties among the longest head runs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) | ⬜ | **278.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | 🟡 |
 | **101.** [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | ⬜ | **279.** [Malek's conjecture](results/malek-subpermanent/) | 🟡 |
 | **102.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **280.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
-| **103.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **281.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
+| **103.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **281.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **104.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ✅ | **282.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **105.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **283.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |
 | **106.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **284.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |
@@ -103,7 +103,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **108.** [Baek’s interweaving conjecture for laced cups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) | ✅ | **286.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ✅ |
 | **109.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | ✅ | **287.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
 | **110.** [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | 🟡 | **288.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ✅ |
-| **111.** [Erdős’s aggregate power-sum question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) | ⬜ | **289.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
+| **111.** [Erdős’s aggregate power-sum question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) | 🟡 | **289.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **112.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | 🟡 | **290.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ✅ |
 | **113.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | 🟡 | **291.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **114.** [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | 🟡 | **292.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |

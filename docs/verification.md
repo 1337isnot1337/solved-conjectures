@@ -69,7 +69,7 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 ## Conforti–Cornuéjols replication in rank three
 
-The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
+The Lean module [`ConfortiCornuejolsRankThree.lean`](../lean/Conjectures/ConfortiCornuejolsRankThree.lean) proves the reduction and sufficient conditions, conditional on the cited idealness theorem, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/conforti-cornuejols-rank-three/FORMALIZATION.md). The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
 
 ## Tuza’s conjecture: single-spine triangles
 
@@ -1246,7 +1246,7 @@ The Lean module [`ShiuHarmonicDenominators.lean`](../lean/Conjectures/ShiuHarmon
 
 ## Erdős’s common-difference discrepancy problem
 
-Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-fraction intersections, stopped continued-fraction partitions and automatic block correlations. The general conclusions rest on [written proofs](../results/erdos-177-discrepancy/). [Author checks and scope](../results/erdos-177-discrepancy/CHECKS.md)
+The Lean module [`Erdos177EntropyNecessity.lean`](../lean/Conjectures/Erdos177EntropyNecessity.lean) proves the necessity half of the entropy threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-177-discrepancy/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-fraction intersections, stopped continued-fraction partitions and automatic block correlations. The general conclusions rest on [written proofs](../results/erdos-177-discrepancy/). [Author checks and scope](../results/erdos-177-discrepancy/CHECKS.md)
 
 ## Klotz’s logarithmic densities
 
@@ -1572,7 +1572,7 @@ The Lean module [`SylverCoinageGrundyFour.lean`](../lean/Conjectures/SylverCoina
 
 ## Erdős–Herzog–Piranian disk-covering conjecture
 
-Run `python3 -I -B results/erdos-509-disk-covering/check_power_maps.py`. The [finite checks](../results/erdos-509-disk-covering/check_power_maps.py) compare the disk recurrence with exhaustive cutoff minimization, test examples on rays and check Chebyshev doublings. The [proofs](../results/erdos-509-disk-covering/) establish the analytic inequalities and the sharp limits. The unrestricted covering conjecture remains open. The [two-interval comparison](../results/erdos-509-disk-covering/TWO-CONTINUA.md) is a written proof using logarithmic capacity. Its [audit](../results/erdos-509-disk-covering/POWER-AUDIT.md) explains the positive mixture and the gap limit.
+The Lean module [`Erdos509QuadraticPowerMaps.lean`](../lean/Conjectures/Erdos509QuadraticPowerMaps.lean) proves the inverse-image bound and the quadratic composition bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-509-disk-covering/FORMALIZATION.md). Run `python3 -I -B results/erdos-509-disk-covering/check_power_maps.py`. The [finite checks](../results/erdos-509-disk-covering/check_power_maps.py) compare the disk recurrence with exhaustive cutoff minimization, test examples on rays and check Chebyshev doublings. The [proofs](../results/erdos-509-disk-covering/) establish the analytic inequalities and the sharp limits. The unrestricted covering conjecture remains open. The [two-interval comparison](../results/erdos-509-disk-covering/TWO-CONTINUA.md) is a written proof using logarithmic capacity. Its [audit](../results/erdos-509-disk-covering/POWER-AUDIT.md) explains the positive mixture and the gap limit.
 
 ## Green’s Problem 12 on the Möbius ladder
 
@@ -1802,6 +1802,8 @@ python3 -I -B results/komornik-upper-gaps/check-sparse.py
 python3 -I -B results/komornik-upper-gaps/check-universal.py
 python3 -I -B -O results/komornik-upper-gaps/check-expanding.py
 ```
+
+The Lean module [`KomornikSquarePisot.lean`](../lean/Conjectures/KomornikSquarePisot.lean) proves the square-Pisot theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/komornik-upper-gaps/FORMALIZATION.md).
 
 The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The fourth checks two entire intervals of starting values and 15,345 finite sumsets for the [universal expansion theorem](../results/komornik-upper-gaps/universal-expansions.md). The fifth compares 2,331 window counts with two explicit densities and tests cubic bases on both sides of the threshold for [expanding bases](../results/komornik-upper-gaps/expanding-checks.md). The linked written proofs establish the infinite claims.
 
@@ -2521,7 +2523,7 @@ The [five-vertex proof](../results/gyarfas-nearly-bipartite/PROOF.md) uses the f
 
 ## Written results from the November 26 group
 
-The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) links the statements, proofs, primary sources and open cases. The [independence-ratio package](../results/erdos-hajnal-szemeredi-independence/) now includes the [CH example](../results/erdos-hajnal-szemeredi-independence/continuum-tree.md), [forcing proof](../results/erdos-hajnal-szemeredi-independence/iteration.md) and [audit](../results/erdos-hajnal-szemeredi-independence/coloring-audit.md). The original grid certificate now appears with [the full five-vertex proof](../results/gyarfas-nearly-bipartite/). The checks below reproduce finite parts of the other arguments, including the 45-color sail constructions and matching bounds. The forcing and consistency arguments are checked in writing. Their conclusions and scope are described on the individual result pages.
+The Lean module [`ErdosHajnalSzemerediContinuumTree.lean`](../lean/Conjectures/ErdosHajnalSzemerediContinuumTree.lean) proves the continuum tree graph and its consequence under CH and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md). The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) links the statements, proofs, primary sources and open cases. The [independence-ratio package](../results/erdos-hajnal-szemeredi-independence/) now includes the [CH example](../results/erdos-hajnal-szemeredi-independence/continuum-tree.md), [forcing proof](../results/erdos-hajnal-szemeredi-independence/iteration.md) and [audit](../results/erdos-hajnal-szemeredi-independence/coloring-audit.md). The original grid certificate now appears with [the full five-vertex proof](../results/gyarfas-nearly-bipartite/). The checks below reproduce finite parts of the other arguments, including the 45-color sail constructions and matching bounds. The forcing and consistency arguments are checked in writing. Their conclusions and scope are described on the individual result pages.
 
 | Problem | Run from the repository root | Exact checks |
 | --- | --- | --- |
@@ -4215,6 +4217,18 @@ The Lean module [`ErdosNathansonSquarefreePartitions.lean`](../lean/Conjectures/
 ## Erdős’s edge-deletion question at fixed dichromatic number
 
 The Lean module [`ErdosVertexCriticalOrientations.lean`](../lean/Conjectures/ErdosVertexCriticalOrientations.lean) proves the fixed-parameter theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-vertex-critical-orientations/FORMALIZATION.md).
+
+## Erdős’s prescribed critical point problem
+
+The Lean module [`ErdosPrescribedCriticalPoints.lean`](../lean/Conjectures/ErdosPrescribedCriticalPoints.lean) proves the sharp radius theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-prescribed-critical-points/FORMALIZATION.md).
+
+## Erdős’s aggregate power-sum question
+
+The Lean module [`ErdosAggregatePowerSums.lean`](../lean/Conjectures/ErdosAggregatePowerSums.lean) proves the finite prefix bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-aggregate-power-sums/FORMALIZATION.md).
+
+## Erdős–Hanani’s signed Cesàro sum problem
+
+The Lean module [`ErdosHananiSignedCesaro.lean`](../lean/Conjectures/ErdosHananiSignedCesaro.lean) proves the results of the paper and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-hanani-signed-cesaro/FORMALIZATION.md).
 
 ## The separable derangement limit
 
