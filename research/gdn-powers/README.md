@@ -1,4 +1,4 @@
-# A cycle test for nonnegative conventional matrix powers
+# Nonnegative conventional matrix powers from cycles and walks
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · [Research on Question 4.7](https://github.com/1337isnot1337/solved-conjectures/issues/1587)
 
@@ -9,6 +9,8 @@ OpenAI Codex and Cinna Davis · 27 December 2026 · [Research on Question 4.7](h
              A^{2n-3}(A+uI)^{-1}\ge 0\qquad (u>0)
 ```
 entrywise. For diagonalizable $A$ this gives $A^t\ge 0$ for all real $t\ge 2n-4$. The bound is sharp within this class for every order. In fact [Colbrook's lower-bound family](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/faca5a23724b8c24a7106120f48169c9e0898981/references/colbrook-matrix-functions-2026-09-11/manuscripts/MF-15.tex) has just one cycle of length $n$.
+
+**Cycles omitting two vertices.** For $n\ge6$ the [comparison of reciprocal polynomials](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/TWO.md) gives the same conclusion under the weaker assumption that each cycle has length at least $n-2$. This needs no extra test on the two omitted vertices.
 
 The general [question of Han, Johnson and Paparella](https://arxiv.org/pdf/1407.7059v3#page=7) is open here. The test below also applies to much shorter cycles under a hypothesis on their complements. See [sources and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/SOURCES.md).
 
@@ -99,3 +101,19 @@ Under the hypotheses of the theorem, let $h$ be the largest size of a path verte
 The constant here is nonnegative since $\lambda_1$ dominates the spectral radius of the principal submatrix. This recovers the two-vertex trace test in Li's proof. Thus, for instance, if every cycle visits at least $n-2$ vertices, it suffices to check the sum of the two omitted diagonal entries against $\lambda_1+\lambda_2$ for each cycle omitting two vertices.
 
 For a complement $B$ of size $r\ge 1$, a more restrictive but simple sufficient condition is $\rho(A[B,B])\le \lambda_r$. Expand $p_B$ in powers of $x-\lambda_r$. Its coefficients are nonnegative since its real roots are at most $\lambda_r$ and each conjugate pair contributes a quadratic with nonnegative coefficients in that variable. For $j\lt r$, multiplication of $L_j$ by $x-\lambda_r$ gives $L_{j+1}+(\lambda_{j+1}-\lambda_r)L_j$. Induction through degree $r$ proves admissibility. The convention when $B$ is empty remains $p_B=1$.
+
+
+## When both initial tests fail
+
+For each odd $n\ge7$, set $g=n-2$, $d_1=0$ and $d_i=4i$ for $2\le i\le n$. Take a directed cycle in the order $1,2,\ldots,n,1$ and add the arrow $g\to1$, all arrows of weight one. This matrix satisfies the [two-omission theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/TWO.md). It cannot be a limit of matrices with scaled row diagonal dominance, since the full cycle has positive weight and the product of the diagonals is zero.
+
+Put $S=\{1,\ldots,g\}$ and $B=V\setminus S$. Then
+```math
+             p=(b_S-1)b_B-1,\qquad p_B=b_B,\qquad G_S=b_B+1.
+```
+At zero the characteristic polynomial is negative. At one and at each $d_i\pm1$ for $i\ge2$ it has the sign of $b_V$. Indeed at these points $|b_S|\ge3$ and $|b_B|\ge3$. Hence there is one simple root in each of $(0,1)$ and $(d_i-1,d_i+1)$ for $i\ge2$. Both largest roots lie above $d_g+1$, where $1/(b_S-1)$ decreases strictly. At these roots $b_B=1/(b_S-1)$, giving
+```math
+          0>b_B(\lambda_1)-b_B(\lambda_2)
+            =(\lambda_1-\lambda_2)(\lambda_1+\lambda_2-d_{n-1}-d_n).
+```
+The path through $1,2,\ldots,g$ therefore fails both Newton tests in (1). Its two quadratics have the same negative coefficient of $L_1$.
