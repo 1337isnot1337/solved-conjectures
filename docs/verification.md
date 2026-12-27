@@ -1,5 +1,9 @@
 # Verification
 
+## Cameron’s question on inverses of cliques in Cayley graphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/inverse-cliques/check_exact.py`. It needs only the standard library and takes a few seconds. It verifies the examples on grids with $`n=4,6,8`$ and on the $`2\times2`$ matrices over $`\mathbb F_4`$. It does not check that the groups are primitive.
+
 ## Two supplements on commutative rings
 
 The proofs on [absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) and on [repeated factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md) are written. The review records ([absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/REVIEW.md), [factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/REVIEW.md)) give the versions that were read. Small programs test the [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/check.py) and the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/check.py), and the proofs do not depend on them.

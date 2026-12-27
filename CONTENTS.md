@@ -493,6 +493,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Aljohani–Bamberg–Cameron on forbidden single-point intersections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) | For $`k\ge4`$ and $`n=k^2-k+1`$, the largest families of $`k`$-subsets of an $`n`$-set with no two members meeting in exactly one element are exactly the families of all $`k`$-sets containing two fixed elements. The graph joining sets that meet in one element has chromatic number at least $`n+1`$. This proves [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://arxiv.org/pdf/1706.01365v2#page=16). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/check_exact.py) |
 
+## Cayley graphs of primitive groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | Counterexamples to the statement in [Problem 20 on Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html), on $`n\times n`$ grids for every even $`n\ge4`$ and on $`2\times2`$ matrices over $`\mathbb F_q`$ for every $`q=2^k\ge4`$. The question whether [synchronizing and separating agree](https://arxiv.org/pdf/1811.12671#page=12) for groups with a regular subgroup is not answered. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/check_exact.py) |
+
 ## Countable colorings and strong valency
 
 | Result | Scope | Lean status | Evidence |
