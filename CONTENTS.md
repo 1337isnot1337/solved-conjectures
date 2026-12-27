@@ -969,6 +969,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | The fixed, mixed finite, mixed countable and simultaneous versions are strictly increasing in strength on the positive integers and integers. Each weaker condition with signed polynomials can hold while the next fails even for the identity. This answers [De–Hindman–Strauss 2.9](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=11) and [4.5](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=20) and [Goswami–Luperi Baglini–Patra 23](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/PROOF.md) · [Countable case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/BRANCHES.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/AUDIT.md) |
 
+## Unavoidable polynomial equations in J-sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | An equation in differences has a nonconstant solution with repetitions allowed in every J-set exactly when its zero set contains a rational line through the origin. For polynomial tests the criterion uses polynomial curves. The two examples answer [Goswami–Luperi Baglini–Patra 20, 21](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11) and [22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) |
+
 ## Finite sums and image maximality
 
 | Result | Scope | Lean status | Evidence |

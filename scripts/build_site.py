@@ -870,6 +870,7 @@ STATUS_LABEL_SLUGS = {
     "Hindman–Strauss on images in dense sets and J-sets": "hindman-strauss-density-j",
     "Hindman–Strauss on matrix preimages of large sets": "hindman-strauss-largeness",
     "Four strictly different conclusions of the central sets theorem": "central-sets-strict-hierarchy",
+    "Unavoidable polynomial equations in J-sets": "unavoidable-equations-j-sets",
     "Hindman–Leader–Strauss on finite sums and image maximality": "hindman-leader-strauss-consecutive-triples",
     "Ivan–Leader–Zamboni on monochromatic initial sums": "ivan-leader-zamboni-initial-sums",
     "Ackelsberg–Richter’s density sumset stability problem": "ackelsberg-richter-density-stability",
