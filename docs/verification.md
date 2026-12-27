@@ -4,6 +4,10 @@
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
+## Achour’s saturation conjecture
+
+Run `python3 -I -B results/achour-saturation/verify.py` with Python 3 and its standard library. It takes a few seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/verify.py) computes the independent domination number and the smallest maximal matching exactly for the counterexamples of maximum degree 3, 4 and 5 and for several joined copies. A second search confirms the 28-vertex case. Both methods are first compared with exhaustive search on 200 small random graphs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) covers every maximum degree and does not depend on the program.
+
 ## Zero forcing in powers of grids
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/REVIEW.md) gives the reviewed versions and the search for earlier work. As a cross-check, run `python3 -I -B results/grid-power-zero-forcing/check_exact.py matrix 2 3 4 5 6 7` and `python3 -I -B results/grid-power-zero-forcing/check_exact.py force 4 4 1 4 4 2 4 4 3 4 5 1 4 5 2 5 3 2`. They need only the standard library and take a few seconds. The first checks the zero pattern and nullity of the matrices exactly over a finite field for all $`b\le\ell\le7`$ and $`k\lt\ell`$. The second excludes all smaller forcing sets in six grids.
@@ -1262,6 +1266,10 @@ Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stati
 ## Minimal bases of orders four and five
 
 Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. It has had self-review only and has no Lean formalization.
+
+## Ruzsa’s exponent gap for higher sumsets
+
+Check the [upper bound and interval construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/PROOF.md) first. The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/EXACT.md) adjusts the smaller sumset by exact overlaps of translates. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/REVIEW.md) gives the proof digests and two calculations by hand, including a three-point starting set. No computation is needed for the proof.
 
 ## Ruzsa’s two-sided stability question at the proposed sublogarithmic rate
 

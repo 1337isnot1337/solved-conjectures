@@ -373,6 +373,7 @@ LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
+    "Achour’s saturation conjecture": "achour-saturation",
     "The Stanley–Iarrobino property in codimension four": "gorenstein-four-si",
     "Zero forcing in powers of grids": "grid-power-zero-forcing",
     "Metsch’s conjecture on lines blocking the planes of PG(5,q)": "metsch-plane-blockers",
@@ -834,6 +835,7 @@ STATUS_LABEL_SLUGS = {
     "Hegyvári–Hennecart–Plagne’s restricted-gap conjecture": "hhp-gap-monotonicity",
     "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
     "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
+    "Ruzsa’s exponent gap for higher sumsets": "ruzsa-higher-sumsets",
     "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
     "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
     "Grekos’s typical order problem": "grekos-typical-order",

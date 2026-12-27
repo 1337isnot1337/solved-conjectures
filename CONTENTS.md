@@ -1054,6 +1054,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | The $`k`$-th power of the $`b\times\ell`$ grid has zero forcing number and maximum nullity $`k\min(b,\ell)`$ whenever $`\max(b,\ell)>k`$. This proves [Conjecture 12 of Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker](https://arxiv.org/pdf/2610.03892v1#page=7) for $`b\le\ell`$, the exact range in which it holds. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/REVIEW.md) · [Exact small cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/check_exact.py) |
 
+## Small maximal matchings and independent domination
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | [Conjecture 1](https://doi.org/10.5281/zenodo.21801900) bounds the smallest maximal matching by half the product of the maximum degree and the independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger maximum degree. The smallest example given has 28 vertices. The excess is unbounded at every fixed maximum degree from three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) · [Exact check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/verify.py) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/REVIEW.md) |
+
 ## Random induced subgraphs
 
 | Result | Scope | Lean status | Evidence |
@@ -1180,6 +1186,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Non-bent components of quadratic APN maps](results/quadratic-apn-mask-bound/) | For every quadratic binary APN map on $`2m`$ bits, the number of nonzero non-bent components is at least $`c\,m2^m`$ for an absolute $`c>0`$. An unranked strengthening of earlier component bounds. | Not formalized | [Proof](results/quadratic-apn-mask-bound/PROOF.md) · [Matrix lemma](results/quadratic-apn-mask-bound/MATRICES.md) · [Audit](results/quadratic-apn-mask-bound/REVIEW.md) |
+
+## Growth between two iterated sumsets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | For finite sets in a torsion-free abelian group with $`\lvert A\rvert=m`$ and $`\lvert A+B\rvert=m+D`$, the largest second increase is of order $`D^{3/2}`$ for $`1\le D\le m`$. The general theorem gives both size ranges for every fixed pair of positive orders. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/PROOF.md) · [All fixed orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/EXACT.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/SCREEN.md) · [Checks and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/REVIEW.md) |
 
 ## Dense iterated sumsets
 
