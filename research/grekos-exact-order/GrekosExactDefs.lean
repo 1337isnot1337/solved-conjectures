@@ -3,7 +3,7 @@ import Conjectures.GrekosGrowthDefs
 import Mathlib.Data.Set.Card
 
 /-!
-# Stage conditions for the order-four construction
+# Stage conditions for exact-order constructions
 
 Every stage is specified by a finite prefix and a periodic tail. The
 two extension hypotheses concern one new mark or one new omission.
@@ -12,21 +12,21 @@ Neither requires any compatibility beyond the previous cutoff.
 
 open scoped Pointwise
 
-namespace GrekosFour
+namespace GrekosExact
 
-/-- Any three-term sum with c has no three-term representation avoiding c. -/
-def Protected (A : Set ℕ) (c : ℕ) : Prop :=
-  ∀ u ∈ A, ∀ v ∈ A, c + u + v ∉ (3 : ℕ) • (A \ {c})
+/-- A sum of h−1 terms containing c has no representation of that length avoiding c. -/
+def Protected (h : ℕ) (A : Set ℕ) (c : ℕ) : Prop :=
+  ∀ x ∈ (h-2) • A, c+x ∉ (h-1) • (A \ {c})
 
 /-- Above R, membership in A is periodic and the tail residues give
-all residues as four-term sums. -/
-def OrdinaryTail (A : Set ℕ) (R : ℕ) : Prop :=
-  ∃ (d : ℕ) (P : Set ℕ), GrekosOrderGrowth.Ordinary P 5 d ∧
+all residues as sums of h terms. -/
+def OrdinaryTail (h : ℕ) (A : Set ℕ) (R : ℕ) : Prop :=
+  ∃ (d : ℕ) (P : Set ℕ), GrekosOrderGrowth.Ordinary P (h+1) d ∧
     ∀ x > R, x ∈ A ↔ x ∈ P
 
 /-- A finite set of marks in the fixed prefix through R. Zero and one
-remain unmarked, and every natural number has a four-term representation. -/
-structure Stage where
+remain unmarked, and every natural number has a representation by h terms. -/
+structure Stage (h : ℕ) where
   A : Set ℕ
   R : ℕ
   C : Finset ℕ
@@ -34,27 +34,27 @@ structure Stage where
   zero : 0 ∈ A
   one : 1 ∈ A
   marks : ∀ c ∈ C, c ∈ A ∧ 1 < c ∧ c ≤ R
-  protect : ∀ c ∈ C, Protected A c
-  full : (4 : ℕ) • A = Set.univ
-  tail : OrdinaryTail A R
+  protect : ∀ c ∈ C, Protected h A c
+  full : h • A = Set.univ
+  tail : OrdinaryTail h A R
 
 /-- Agreement through the earlier cutoff. -/
-def Stage.Agrees (s t : Stage) : Prop :=
+def Stage.Agrees {h : ℕ} (s t : Stage h) : Prop :=
   ∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A
 
 /-- Add one fresh mark beyond the cutoff. -/
-def MarkExtension : Prop :=
-  ∀ s : Stage, ∃ t : Stage, s.Agrees t ∧ ∃ b > s.R, t.C = insert b s.C
+def MarkExtension (h : ℕ) : Prop :=
+  ∀ s : Stage h, ∃ t : Stage h, s.Agrees t ∧ ∃ b > s.R, t.C = insert b s.C
 
-/-- At one prescribed mark freeze a new six-term omission within the new prefix. -/
-def GapExtension : Prop :=
-  ∀ s : Stage, ∀ b ∈ s.C, ∃ t : Stage, s.Agrees t ∧ t.C = s.C ∧
-    ∃ N > s.R, N ≤ t.R ∧ N ∉ (6 : ℕ) • (t.A \ {b})
+/-- At one prescribed mark freeze a new omission at order 2h−2 within the new prefix. -/
+def GapExtension (h : ℕ) : Prop :=
+  ∀ s : Stage h, ∀ b ∈ s.C, ∃ t : Stage h, s.Agrees t ∧ t.C = s.C ∧
+    ∃ N > s.R, N ≤ t.R ∧ N ∉ (2*h-2) • (t.A \ {b})
 
-/-- A natural-number witness for the lower bound of seven at order four. -/
-def Witness : Prop :=
-  ∃ A : Set ℕ, (4 : ℕ) • A = Set.univ ∧
-    {b : ℕ | b ∈ A ∧ ((6 : ℕ) • (A \ {b}))ᶜ.Infinite}.Infinite
+/-- A natural-number witness for the lower bound of 2h−1 at order h. -/
+def Witness (h : ℕ) : Prop :=
+  ∃ A : Set ℕ, h • A = Set.univ ∧
+    {b : ℕ | b ∈ A ∧ ((2*h-2) • (A \ {b}))ᶜ.Infinite}.Infinite
 
 /-- Relate the indexed representations in the digit construction to pointwise sums. -/
 theorem rep_iff_mem {A : Set ℕ} {k n : ℕ} :
@@ -79,4 +79,4 @@ theorem rep_iff_mem {A : Set ℕ} {k n : ℕ} :
       | succ i => simpa using hx i
     simp [Fin.sum_univ_succ, add_comm]
 
-end GrekosFour
+end GrekosExact

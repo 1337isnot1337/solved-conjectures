@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# From lean/ run lake env bash ../research/grekos-exact-order/verify_four.sh.
+# From lean/ run lake env bash ../research/grekos-exact-order/verify_orders.sh.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 project="$here/../../lean"
@@ -23,8 +23,8 @@ for name in "${prior[@]}"; do
     "${check[@]}" -o "$path.olean" "$path.lean"
 done
 
-modules=(GrekosFourDefs GrekosFourBands GrekosFourCover GrekosFourIsolation
-         GrekosFourMark GrekosFourLimit GrekosFourOrder
+modules=(GrekosExactDefs GrekosExactBands GrekosExactCover GrekosExactIsolation
+         GrekosExactMark GrekosExactLimit GrekosExactOrder
          GrekosFourMoments GrekosFourCarries GrekosFourResets)
 for name in "${modules[@]}"; do
     echo "Checking $name"
@@ -33,78 +33,84 @@ for name in "${modules[@]}"; do
 done
 
 cat >Audit.lean <<'LEAN'
-import GrekosFourOrder
+import GrekosExactOrder
 import GrekosFourMoments
 import GrekosFourResets
 open GrekosFour GrekosOrderGrowth GrekosOrderGrowth.Block
 open scoped Pointwise
 
+section OrderChecks
+open GrekosExact
+variable {h : ℕ}
+
 example {A : Set ℕ} {k n : ℕ} :
     (∃ x : Fin k → ℕ, (∀ i, x i ∈ A) ∧ ∑ i, x i = n) ↔ n ∈ k • A :=
   rep_iff_mem
 
-example {X M : ℕ} (xp : 0 < X) (large : 40 < M) :
-    ∃ b : ℕ, X ≤ b ∧ X ∣ b ∧ (∀ i < 17, digit X M i b = 16) ∧
-      (∀ i, 17 ≤ i → i < 34 → digit X M i b = 8) :=
-  exists_bands xp large
+example {X M : ℕ} {B : Finset ℕ} (hh : 3 ≤ h) (xp : 0 < X) (s : Alphabet (h+1) M B) :
+    ∃ b : ℕ, X ≤ b ∧ X ∣ b ∧ ∀ r, 1 ≤ r → r ≤ h-1 →
+      ∀ i, (r-1)*(4*h) ≤ i → i < r*(4*h) → digit X M i b = 4*(h+1)/r :=
+  exists_bands hh xp s
 
-example {P : Set ℕ} {m n : ℕ} (op : Ordinary P 5 m) (R : ℕ)
-    (hn : 4*(R+m) ≤ n) : n ∈ (4 : ℕ) • {x | R < x ∧ x ∈ P} :=
-  rep_iff_mem.mp (tail_four op R hn)
+example {P : Set ℕ} {m n : ℕ} (op : Ordinary P (h+1) m) (hh : 1 ≤ h) (R : ℕ)
+    (hn : h*(R+m) ≤ n) : n ∈ h • {x | R < x ∧ x ∈ P} :=
+  rep_iff_mem.mp (tail_exact op hh R hn)
 
-example {P : Set ℕ} {m R X M L n : ℕ} {B : Finset ℕ} (op : Ordinary P 5 m)
-    (hd : m ∣ X) (high : R < X) (wide : 4*(R+m) ≤ X) (s : Alphabet 5 M B)
-    (hn : X ≤ n) : n ∈ (4 : ℕ) • {x | R < x ∧ x ∈ P ∧ (bad X M B L x).card ≤ 2} :=
-  rep_iff_mem.mp (cover_four op hd high wide s L hn)
+example {P : Set ℕ} {m R X M L n : ℕ} {B : Finset ℕ} (op : Ordinary P (h+1) m)
+    (hh : 3 ≤ h) (hd : m ∣ X) (high : R < X) (wide : h*(R+m) ≤ X) (s : Alphabet (h+1) M B)
+    (hn : X ≤ n) : n ∈ h • {x | R < x ∧ x ∈ P ∧ (bad X M B L x).card ≤ 2} :=
+  rep_iff_mem.mp (cover_exact op hh hd high wide s L hn)
 
-example {A : Set ℕ} {X M b : ℕ} {B : Finset ℕ} (s : Alphabet 5 M B)
-    (first : ∀ i < 17, digit X M i b = 16)
-    (second : ∀ i, 17 ≤ i → i < 34 → digit X M i b = 8)
-    (few : ∀ a ∈ A, a ≠ b → (bad X M B 34 a).card ≤ 2) :
-    ∀ u ∈ A, ∀ v ∈ A, b + u + v ∉ (3 : ℕ) • (A \ {b}) :=
-  triple_isolation s first second few
+example {A : Set ℕ} {X M b : ℕ} {B : Finset ℕ} (hh : 3 ≤ h) (s : Alphabet (h+1) M B)
+    (digits : ∀ r, 1 ≤ r → r ≤ h-1 → ∀ i, (r-1)*(4*h) ≤ i → i < r*(4*h) →
+      digit X M i b = 4*(h+1)/r)
+    (few : ∀ a ∈ A, a ≠ b → (bad X M B ((h-1)*(4*h)) a).card ≤ 2) :
+    ∀ x ∈ (h-2) • A, b+x ∉ (h-1) • (A \ {b}) :=
+  isolation hh s digits few
 
-example (s : Stage) : ∃ t : Stage, (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧
+example (hh : 3 ≤ h) (s : Stage h) : ∃ t : Stage h, (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧
     ∃ b > s.R, t.C = insert b s.C :=
-  mark_extension s
+  mark_extension hh s
 
 example {A B : Set ℕ} {k n : ℕ} (same : ∀ x ≤ n, x ∈ A ↔ x ∈ B) :
     n ∈ k • A ↔ n ∈ k • B :=
   prefix_sums same
 
-example (gap : GapExtension) :
-    ∃ A : Set ℕ, 0 ∈ A ∧ 1 ∈ A ∧ (4 : ℕ) • A = Set.univ ∧
-      {b : ℕ | b ∈ A ∧ 1 < b ∧ (∀ u ∈ A, ∀ v ∈ A, b+u+v ∉ (3 : ℕ) • (A \ {b})) ∧
-        ((6 : ℕ) • (A \ {b}))ᶜ.Infinite}.Infinite :=
-  protected_limit mark_extension gap
+example (hh : 3 ≤ h) (gap : GapExtension h) :
+    ∃ A : Set ℕ, 0 ∈ A ∧ 1 ∈ A ∧ h • A = Set.univ ∧
+      {b : ℕ | b ∈ A ∧ 1 < b ∧ (∀ x ∈ (h-2) • A, b+x ∉ (h-1) • (A \ {b})) ∧
+        ((2*h-2) • (A \ {b}))ᶜ.Infinite}.Infinite :=
+  protected_limit hh (mark_extension hh) gap
 
-example (gap : GapExtension) :
-    ∃ A : Set ℕ, (4 : ℕ) • A = Set.univ ∧
-      {b : ℕ | b ∈ A ∧ ((6 : ℕ) • (A \ {b}))ᶜ.Infinite}.Infinite :=
-  GrekosFour.limit mark_extension gap
+example (hh : 3 ≤ h) (gap : GapExtension h) :
+    ∃ A : Set ℕ, h • A = Set.univ ∧
+      {b : ℕ | b ∈ A ∧ ((2*h-2) • (A \ {b}))ᶜ.Infinite}.Infinite :=
+  GrekosExact.limit hh (mark_extension hh) gap
 
-example (w : ∃ A : Set ℕ, (4 : ℕ) • A = Set.univ ∧
-    {b : ℕ | b ∈ A ∧ ((6 : ℕ) • (A \ {b}))ᶜ.Infinite}.Infinite) : S 4 = 7 :=
-  order_four_of_witness w
+example (hh : 3 ≤ h) (w : ∃ A : Set ℕ, h • A = Set.univ ∧
+    {b : ℕ | b ∈ A ∧ ((2*h-2) • (A \ {b}))ᶜ.Infinite}.Infinite) :
+    S h = ((2*h-1 : ℕ) : ℕ∞) :=
+  order_of_witness hh w
 
-example (gap : ∀ s : Stage, ∀ b ∈ s.C, ∃ t : Stage,
+example (hh : 3 ≤ h) (gap : ∀ s : Stage h, ∀ b ∈ s.C, ∃ t : Stage h,
     (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧ t.C = s.C ∧
-    ∃ N > s.R, N ≤ t.R ∧ N ∉ (6 : ℕ) • (t.A \ {b})) : S 4 = 7 :=
-  order_four_of_gap_extension gap
+    ∃ N > s.R, N ≤ t.R ∧ N ∉ (2*h-2) • (t.A \ {b})) :
+    S h = ((2*h-1 : ℕ) : ℕ∞) :=
+  order_of_gap_extension hh gap
 
 -- Independently expand the entire remaining assumption, including the
--- periodic tail, the fourfold residue condition and triple protection.
-private def Valid (A : Set ℕ) (R : ℕ) (C : Finset ℕ) : Prop :=
+-- periodic tail, the h-fold residue condition and protection at order h−1.
+private def Valid (h : ℕ) (A : Set ℕ) (R : ℕ) (C : Finset ℕ) : Prop :=
   1 ≤ R ∧ 0 ∈ A ∧ 1 ∈ A ∧
   (∀ c ∈ C, c ∈ A ∧ 1 < c ∧ c ≤ R) ∧
-  (∀ c ∈ C, ∀ u ∈ A, ∀ v ∈ A, c + u + v ∉ (3 : ℕ) • (A \ {c})) ∧
-  (4 : ℕ) • A = Set.univ ∧
+  (∀ c ∈ C, ∀ x ∈ (h-2) • A, c+x ∉ (h-1) • (A \ {c})) ∧
+  h • A = Set.univ ∧
   ∃ (d : ℕ) (P : Set ℕ), 0 < d ∧ 0 ∈ P ∧
     (∀ x y : ℕ, x ≡ y [MOD d] → (x ∈ P ↔ y ∈ P)) ∧
-    (∀ y : ℕ, ∃ z ∈ (4 : ℕ) • P, z ≡ y [MOD d]) ∧
+    (∀ y : ℕ, ∃ z ∈ h • P, z ≡ y [MOD d]) ∧
     (∀ x > R, x ∈ A ↔ x ∈ P)
 
-private theorem unpack (s : Stage) : Valid s.A s.R s.C := by
+private theorem unpack (s : Stage h) : Valid h s.A s.R s.C := by
   obtain ⟨d, P, op, tail⟩ := s.tail
   refine ⟨s.low, s.zero, s.one, s.marks, s.protect, s.full,
     d, P, op.pos, op.zero, op.periodic, ?_, tail⟩
@@ -112,36 +118,79 @@ private theorem unpack (s : Stage) : Valid s.A s.R s.C := by
   obtain ⟨x, mem, eq⟩ := op.full y
   exact ⟨_, rep_iff_mem.mp ⟨x, mem, rfl⟩, eq⟩
 
-private def pack {A R C} (h : Valid A R C) : Stage where
+private def pack {A R C} (p : Valid h A R C) : Stage h where
   A := A
   R := R
   C := C
-  low := h.1
-  zero := h.2.1
-  one := h.2.2.1
-  marks := h.2.2.2.1
-  protect := h.2.2.2.2.1
-  full := h.2.2.2.2.2.1
+  low := p.1
+  zero := p.2.1
+  one := p.2.2.1
+  marks := p.2.2.2.1
+  protect := p.2.2.2.2.1
+  full := p.2.2.2.2.2.1
   tail := by
-    obtain ⟨d, P, pos, zero, periodic, full, tail⟩ := h.2.2.2.2.2.2
+    obtain ⟨d, P, pos, zero, periodic, full, tail⟩ := p.2.2.2.2.2.2
     refine ⟨d, P, ⟨pos, zero, periodic, ?_⟩, tail⟩
     intro y
     obtain ⟨z, mem, eq⟩ := full y
     obtain ⟨x, hx, rfl⟩ := rep_iff_mem.mpr mem
     exact ⟨x, hx, eq⟩
 
-example : GapExtension ↔
-    ∀ (A : Set ℕ) (R : ℕ) (C : Finset ℕ), Valid A R C → ∀ b ∈ C,
-      ∃ (B : Set ℕ) (R' : ℕ), Valid B R' C ∧ (∀ x ≤ R, x ∈ A ↔ x ∈ B) ∧
-      ∃ N > R, N ≤ R' ∧ N ∉ (6 : ℕ) • (B \ {b}) := by
+example {A : Set ℕ} {R : ℕ} {C : Finset ℕ} :
+    Valid h A R C ↔ ∃ s : Stage h, s.A = A ∧ s.R = R ∧ s.C = C := by
+  refine ⟨fun ok => ⟨pack ok, rfl, rfl, rfl⟩, ?_⟩
+  rintro ⟨s, rfl, rfl, rfl⟩
+  exact unpack s
+
+example : GapExtension h ↔
+    ∀ (A : Set ℕ) (R : ℕ) (C : Finset ℕ), Valid h A R C → ∀ b ∈ C,
+      ∃ (B : Set ℕ) (R' : ℕ), Valid h B R' C ∧ (∀ x ≤ R, x ∈ A ↔ x ∈ B) ∧
+      ∃ N > R, N ≤ R' ∧ N ∉ (2*h-2) • (B \ {b}) := by
   constructor
-  · intro gap A R C h b hb
-    obtain ⟨t, same, marks, miss⟩ := gap (pack h) b hb
+  · intro gap A R C valid b hb
+    obtain ⟨t, same, marks, miss⟩ := gap (pack valid) b hb
     change t.C = C at marks
     exact ⟨t.A, t.R, marks ▸ unpack t, same, miss⟩
   intro gap s b hb
-  obtain ⟨B, R, h, same, miss⟩ := gap s.A s.R s.C (unpack s) b hb
-  exact ⟨pack h, same, rfl, miss⟩
+  obtain ⟨B, R, valid, same, miss⟩ := gap s.A s.R s.C (unpack s) b hb
+  exact ⟨pack valid, same, rfl, miss⟩
+
+-- Check the two explicit orders, including the number of summands after deletion.
+example (gap : ∀ s : Stage 4, ∀ b ∈ s.C, ∃ t : Stage 4,
+    (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧ t.C = s.C ∧
+    ∃ N > s.R, N ≤ t.R ∧ N ∉ (6 : ℕ) • (t.A \ {b})) : S 4 = 7 :=
+  order_of_gap_extension (h := 4) (by decide) gap
+
+example (gap : ∀ s : Stage 5, ∀ b ∈ s.C, ∃ t : Stage 5,
+    (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ t.A) ∧ t.C = s.C ∧
+    ∃ N > s.R, N ≤ t.R ∧ N ∉ (8 : ℕ) • (t.A \ {b})) : S 5 = 9 :=
+  order_of_gap_extension (h := 5) (by decide) gap
+
+example {A : Set ℕ} {c : ℕ} : Protected 4 A c ↔
+    ∀ u ∈ A, ∀ v ∈ A, c+u+v ∉ (3 : ℕ) • (A \ {c}) := by
+  change (∀ x ∈ (2 : ℕ) • A, c+x ∉ (3 : ℕ) • (A \ {c})) ↔ _
+  rw [two_nsmul]
+  constructor
+  · intro h u hu v hv
+    rw [add_assoc]
+    exact h _ ⟨u, hu, v, hv, rfl⟩
+  rintro h _ ⟨u, hu, v, hv, rfl⟩
+  rw [← add_assoc]
+  exact h u hu v hv
+
+example {A : Set ℕ} {c : ℕ} : Protected 5 A c ↔
+    ∀ u ∈ A, ∀ v ∈ A, ∀ w ∈ A, c+u+v+w ∉ (4 : ℕ) • (A \ {c}) := by
+  change (∀ x ∈ (2+1 : ℕ) • A, c+x ∉ (4 : ℕ) • (A \ {c})) ↔ _
+  rw [succ_nsmul, two_nsmul]
+  constructor
+  · intro h u hu v hv w hw
+    rw [add_assoc c u v, add_assoc]
+    exact h _ ⟨u+v, ⟨u, hu, v, hv, rfl⟩, w, hw, rfl⟩
+  rintro h _ ⟨_, ⟨u, hu, v, hv, rfl⟩, w, hw, rfl⟩
+  rw [← add_assoc, ← add_assoc]
+  exact h u hu v hv w hw
+
+end OrderChecks
 
 section MomentChecks
 open GrekosFour.Moments
@@ -323,13 +372,14 @@ LEAN
 
 for name in "${modules[@]}"; do
     ns=GrekosFour
+    if [[ "$name" == GrekosExact* ]]; then ns=GrekosExact; fi
     if [[ "$name" == GrekosFourMoments ]]; then ns=GrekosFour.Moments; fi
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$name.lean" >>Audit.lean
 done
-test "$(grep -c '^example ' Audit.lean)" -eq 36
+test "$(grep -c '^example ' Audit.lean)" -eq 41
 test "$(grep -c '^#print axioms ' Audit.lean)" -eq 31
 "${check[@]}" Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
 test "$(grep -Ec "$allowed" audit.txt)" -eq 31
-echo 'Checked 31 theorem signatures, five additional statement checks and 31 axiom reports.'
+echo 'Checked 31 theorem signatures, ten additional statement checks and 31 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"
