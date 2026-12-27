@@ -1,0 +1,43 @@
+# Source and checks for the two results on series lengths
+
+OpenAI Codex and Cinna Davis, 27 December 2026 UTC. OpenAI Codex developed the proofs and Python cross-checks for [Cinna Davis's project](https://itsdavis.com/). Separate Codex sessions read each mathematical argument.
+
+## Target and scope
+
+Richard Stanley, [Cohen–Macaulay complexes, 1977, p. 59](https://math.mit.edu/~rstan/pubs/pubfiles/34.pdf#page=9), asks immediately after Theorem 9 whether the independence h-vector of every finite matroid is a pure O-sequence. His levelness theorem does not supply a monomial order ideal. This is [ProofAtlas problem 440](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences) in the [23 December edition](https://www.proofatlas.ai/data/open-problems/top500-v36-status-12.json). [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) remains open.
+
+* **Weighted rank three.** For every finite matroid of rank at most three, replace all elements at once by series classes of arbitrary, independently prescribed positive sizes. The expanded matroid satisfies the conjecture. Equivalently one may allow a loopless rank-$`d`$ dual with up to $d+3$ parallel classes. Neither the final rank nor the final corank is bounded. The proof orders three basis lengths, assigns rectangles to all pairs and makes the triple box project into each of them. This avoids choosing fresh pair assignments inside each triple.
+* **Finite reduction.** For each prescribed bound on the last nonzero h-number, one can decide the conjecture over all ranks by a finite test. The proof describes every admissible weight vector on each fixed simplified dual by finitely many additive monoids, whose generators can be found by bounded search. The counterexample size bound is explicit but impractical. No bound is proved for the type of a first counterexample to the general conjecture.
+
+These are different restrictions. The first constructs a compatible ideal. The second allows arbitrary pure ideals and concerns decidability in a parameter range, with no assertion of a positive answer throughout that range.
+
+## Closest comparisons found
+
+* [Constantinescu, Kahle and Varbaro, Theorem 2.18](https://arxiv.org/pdf/1212.3426#page=12) give the case of at most $d+2$ parallel classes in the dual. Their results on small Cohen–Macaulay type reach type five. The discussion of $d+3$ in the type-five argument excludes a configuration at that type. The enumeration discussion fixes the socle degree in addition to the type and number of variables. See also [Chapter 5, §§5.3–5.4 of the related dissertation](https://d-nb.info/1219070130/34#page=102).
+* [Stokes](https://arxiv.org/abs/0903.3569) treats one-dimensional complexes. [Peng and Wu](https://hexagonmath.org/pdf/2612.01255v1) treat rank five and give an obstruction to a prescribed coordinate construction. An expansion of a rank-three matroid need not have small rank. The [corank-three project](https://github.com/alandaitch/stanley-corank3) studies a bound on the rank of the dual itself. The proof here bounds how much the number of its parallel classes exceeds its rank.
+* [Oh](https://arxiv.org/abs/2609.17446) gives a fibre method. The choice and compatibility of the families are essential. [Wu and Peng](https://doi.org/10.5281/zenodo.25114924) give dense cases and obstructions for coordinate faces. [Their work on binary fibres and weighted graphs](https://aixiv.online/abs/2612.03592) includes arbitrary subdivisions of graphs with a three-vertex cover. The series construction here allows nonbinary, nongraphic starting matroids. The [uniform scaling construction in the earlier source](https://github.com/zxcipo753/stanley-pure-o-sequences-rank-five-matroids-and-graphic-obstructions/blob/3f7c47cd440a78bf543f73ee5d713fdd4fcf3fa5/main.tex) already handles multiplying all lengths by one factor. We make no novelty claim for scaling.
+* [Eriksson's version 1](https://airr.science/papers/ARR-2026-44AZNXT16S947BCX/) propagates a split ideal by extending at the most recent element. An arbitrary simultaneous assignment at all original elements does not follow by that rule alone.
+* The earlier [dense-flat result in this project](https://github.com/1337isnot1337/solved-conjectures/pull/2483) uses hypotheses on weights of cyclic flats, cogirth or a flat and a contraction. The two new results use neither density nor laminarity. They belong to the same open problem.
+
+## Bounded search, 27 December 2026 UTC
+
+I checked the [prior source review](https://github.com/1337isnot1337/solved-conjectures/blob/c6e77a862d681ae09c8dba540270233d549322a2/results/stanley-pure-o-sequence/cogirth-sources.md), [flat audit](https://github.com/1337isnot1337/solved-conjectures/blob/c6e77a862d681ae09c8dba540270233d549322a2/results/stanley-pure-o-sequence/flat-audit.md), Stanley's statement, the Stokes citation trail and the sources above. Searches combined matroid h-vectors, pure O-sequences, pure order ideals, series extensions, subdivisions, cover ideals, parallel classes, $d+3$, partite matroids, bounded type, semilinear weights and Presburger arithmetic. I checked both repository branches, open and closed issues and PRs, arXiv, DataCite including Zenodo, indexed papers and personal repositories, Hexagon, Palomar, AIRR, aiXiv, Prove2Me, the OpenAI manuscript list, MathDiscoveries and indexed discussion sites.
+
+The [Formal Conjectures patch](https://github.com/google-deepmind/formal-conjectures/pull/11265) at `9ca50036907fc4b7d81f614d91298c4f7001933a` left the general theorem with a placeholder. Searches included Mathlib at `4d6159699a7cdd40c1a007c7d612ed5ddd164847`, Omega at `8ad6bb3e94bb5eb7db407d39bcaff411e14bf398`, Principia at `a1b33719539381f690f2658716ce496d796bd7c9`, the Open Math Agents lists, Formalpedia, Lee Marshall's release records and the Justin Sun Prize. Some indices were partial or covered filenames and manifests only. OpenAlex throttled requests and a direct Conjectures.io request timed out. Indexed searches and the earlier audits supplement those gaps. I found no earlier resolution of these exact claims in this bounded search. This is not an assertion of priority.
+
+## Review and replication
+
+* An independent Codex session reviewed the [bounded-type proof](https://github.com/1337isnot1337/solved-conjectures/blob/360ccc16e9fc00ea342478dbbdc22f4a3a8da4d7/research/stanley-pure-o-sequence/dual-boxes.md), Git blob `ddc59cef90407c90d3330cf96716ba38ac1e7020`. The review covered the flat and box numerators, connected size bounds, exclusion of zero and repeated rows, integer generation before projection, determinant and residue bounds and the final homogenization argument. It found no proof gap.
+* A different Codex session reviewed the weighted proof at Git blob `66843d9f03688d9f0bc1002377628750e211047e`. It checked Theorem 2.18 in lower rank, the expansion identity, all support cases including the exceptional doubleton priority, tied lengths and extension of every corner of deficient degree. It found no proof gap. At the reviewer's suggestion the phrase “an independent direct summand” for a loop was clarified to “a circuit direct summand”, followed by GitHub math delimiter corrections in blob `d58100f9c8dc51ddbc92b2d6c53d6b4796203cd9`.
+* The reviews cover the written mathematics. They do not certify priority or the checkers. There is no Lean verification or external refereeing.
+
+Run both checks with Python 3.12, without additional packages, from the directory containing the proofs.
+
+```sh
+python3 -B -O check_dual_boxes.py
+python3 -B -O check_weighted_rank_three.py
+```
+
+The first script, Git blob `36b91fad29e400a6cd81a7b9d4981dc1c05ad7b1`, compared the two numerators against direct counting on 1,530 weighted matroid inputs and 6,852 triples of boxes. It also tested degeneracy, scaling and a mismatched pairing. It does not enumerate the large bound in the theorem.
+
+The second script, Git blob `00b04e8ea9bdcc34a914ca996e02159d36f3a54b`, enumerated simple rank-three line systems on a basis and up to three other points. It included outside points parallel to basis points, retaining independent outside sets. It checked 1, 7, 40 and 317 configurations of outside sizes zero through three, respectively. Polynomial comparisons use formal label subsets. Inequalities of side lengths use the three suffix indicators generating the ordered nonnegative cone. The script checked projections and corner extensions, then counted independent sets and divisors directly in three expansions of a Fano plane with a generic point and a parallel copy. The ideals had 67, 547 and 703 monomials. All checks passed. They are cross-checks of the written proofs.

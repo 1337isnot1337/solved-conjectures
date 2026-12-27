@@ -2,6 +2,10 @@
 
 **Partial result, 27 December 2026.** This is a local theorem for Gromov's circle problem, ProofAtlas rank 254. See <https://www.proofatlas.ai/open-problems/#problem-gromovs-filling-area-conjecture> and <https://github.com/1337isnot1337/solved-conjectures/issues/3035>. An independent mathematical check is recorded in the accompanying review. The neighborhood below depends on the cap. The full hemisphere and arbitrary distant competitors remain open.
 
+The related proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/PROJECTION.md> extends the projection to the whole circle hull. It gives a quadratic mass error for real rectifiable currents that agree with the hemisphere on a fixed rim collar.
+
+For the specific two-form in Züst’s Theorem 1.1 the quadratic comass estimate fails in both directions. The sharp logarithmic corrections are proved at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/COMASS.md>.
+
 ## Statement
 
 Let $`H`$ be the open upper unit hemisphere. Fix a closed cap
