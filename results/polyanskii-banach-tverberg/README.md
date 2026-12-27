@@ -4,7 +4,7 @@ OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
 **Open Problem 27 of [Alexander Polyanskii](https://arxiv.org/pdf/2506.13451v1.pdf#page=12) holds for $`\ell_\infty`$ and fails for $`\ell_1`$ whenever $`k \ge 4`$; the same threshold holds for its inter-color companion, and the zero-sum hyperplane $`\ell_1^0`$ attains the universal upper bound $`(k - 1)/k`$ in Open Problem 29 for all parameters in both normalizations.**
 
-Given pairwise disjoint $`k`$-point sets $`Q_1, \dots, Q_r`$ in a real Banach space $`X`$ ($`k \ge 2`$, $`r \ge 1`$), let $`R_c(X, k, r)`$ be the smallest normalized radius such that some transversal partition $`\{P_1, \dots, P_k\}`$ ($`\lvert P_a \cap Q_j\rvert = 1`$) admits a closed ball of radius $`R_c(X, k, r)\max_{j \in [r]} \mathop{\mathrm{diam}}_X Q_j`$ meeting every $`\mathop{\mathrm{conv}} P_a`$. For $`r \ge 2`$, let $`R_c'(X, k, r)`$ be the companion constant normalized by the inter-color diameter $`\max\{\|x - y\|_X : x \in Q_i,\, y \in Q_j,\, i \ne j\}`$.
+For $`k\ge 2`$ and $`r\ge 1`$, consider any $`r`$ pairwise disjoint $`k`$-point sets $`Q_1,\ldots,Q_r`$ in a nonzero real Banach space $`X`$. Partition their union into $`k`$ parts $`P_a`$, each containing one point from every $`Q_j`$. Take the infimum of the radii of closed balls meeting every $`\mathop{\mathrm{conv}} P_a`$ over all such partitions and centers. Divide by $`\max_j \mathop{\mathrm{diam}}_X Q_j`$. The supremum over the choices of the sets is $`R_c(X,k,r)`$. For $`r\ge 2`$, using the inter-color diameter $`\max\{\|x-y\|_X:x\in Q_i,\,y\in Q_j,\,i\ne j\}`$ gives $`R_c'(X,k,r)`$.
 
 ## Main results
 
@@ -46,7 +46,7 @@ Every Banach space satisfies $`R_c(X, k, r) \le \frac{k - 1}{k}`$ and $`R_c'(X, 
 L_1^0([0,1]) := \left\{f \in L_1([0,1]) : \int_0^1 f(t)\,dt = 0\right\},
 ```
 
-and for each fixed $`(k, r)`$ in dimension $`kr - 1`$ by $`\ell_1^{kr,0}`$. It is also attained across other geometries — for example by the $`r(k - 1)`$-dimensional space $`\bigl(\bigoplus_{j=1}^r H_k\bigr)_{\ell_1}`$ (for $`R_c`$), the $`(kr - 1)`$-dimensional space $`V_{k,r}`$ (for $`R_c'`$), and their countable $`\ell_1`$-direct sum $`\mathcal{U}`$ — and is preserved by $`(1 + \varepsilon)`$-complemented embeddings.
+and by the countable direct sum $`\mathcal U`$ in Theorem 5.6. For a fixed pair, $`\ell_1^{kr,0}`$ of dimension $`kr-1`$ attains the ceiling for $`R_c`$, and also for $`R_c'`$ if $`r\ge 2`$. The $`r(k-1)`$-dimensional space $`X_{k,r}`$ suffices for $`R_c`$, while the single separable space $`X_1`$ works for $`R_c`$ for every pair. When $`r\ge 2`$, the $`(kr-1)`$-dimensional space $`V_{k,r}`$ works for $`R_c'`$. Theorem 5.6 also gives a sufficient condition using copies of the corresponding finite-dimensional maximizers with distortion and projection norm at most $`1+\varepsilon`$ for every $`\varepsilon>0`$.
 
 ## How the proof works
 

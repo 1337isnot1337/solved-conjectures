@@ -32,7 +32,11 @@ R_c'(X, k, r) := \sup_{Q_1, \dots, Q_r} \inf_{\{P_1, \dots, P_k\}} \inf_{o \in X
 
 where the supremum runs over all collections of pairwise disjoint $`k`$-point subsets $`Q_1, \dots, Q_r \subset X`$ and the first infimum runs over all transversal partitions $`\{P_1, \dots, P_k\}`$. For $`r = 1`$, each part $`P_a`$ is a singleton, so $`J_k(X) := R_c(X, k, 1)`$ is the $`k`$-point Jung constant of $`X`$.
 
-**Remark 1.1 (Closed-ball attainment).** Polyanskii phrases Open Problem 20 and Problem 31 in terms of the smallest constant $`R`$ for which a ball of radius $`R \cdot D`$ (respectively $`R \cdot D'`$) intersects every $`\mathop{\mathrm{conv}} P_a`$. Every upper bound proved below — the universal ceiling $`\frac{k-1}{k}`$ (Corollary 2.2), the bound $`\frac{1}{2}`$ for $`\ell_\infty`$, $`c_0`$, and $`C([0,1])`$ (Theorem 2.3), and the bounds for $`\ell_1`$ (Corollary 3.3 and Theorems 3.4–3.5) — yields an actual center $`o \in X`$ whose closed ball of exact radius $`R \cdot D`$ or $`R \cdot D'`$ intersects every $`\mathop{\mathrm{conv}} P_a`$.
+**Remark 1.1 (Closed-ball attainment).** Polyanskii asks for balls meeting all the convex hulls at the stated radius. The definitions above use infima. For the universal ceiling in Corollary 2.2, the global centroid gives the required center. Theorem 2.3 supplies a center for the supremum-norm spaces. In $`\ell_1`$, Corollary 3.3 and Theorems 3.4–3.5 also give actual centers. The argument after Corollary 2.2 explains how to use Theorem 3.4 even when some centroids coincide.
+
+In fact, in $`\ell_1`$ and $`L_1([0,1])`$ the infimum for each input is attained, including in the limiting argument of Remark 4.2. Write either space as $`L_1(\mu)`$, using counting measure for $`\ell_1`$. Fix a transversal partition. In a minimizing sequence for $`\max_a\|p_a-o\|_1`$ with $`p_a\in\mathop{\mathrm{conv}} P_a`$, pass to a subsequence on which every $`p_a`$ converges in norm, using compactness of these finite convex hulls. Put $`g=\sum_{j=1}^r\sum_{q\in Q_j}|q|`$. Every candidate $`p_a`$ lies pointwise between $`-g`$ and $`g`$ almost everywhere. Clipping the centers to this interval cannot increase any distance.
+
+Write the clipped centers as $`g h_n`$ with $`|h_n|\le 1`$, taking $`h_n=0`$ where $`g=0`$. The measure $`g\,d\mu`$ is finite, so a subsequence of $`h_n`$ converges weakly in the Hilbert space $`L_2(g\,d\mu)`$ to some $`h`$. Multiplication by $`g`$ maps this space boundedly into $`L_1(\mu)`$ by Cauchy–Schwarz. Thus the centers converge weakly along this subsequence to $`g h`$. Weak lower semicontinuity of the norm gives the minimum at this center and the limiting hull points. Taking the best of finitely many partitions gives the asserted closed ball for either normalization.
 
 ---
 
@@ -80,6 +84,8 @@ R_c(X, k, r) \le J_k(X) \le \frac{k - 1}{k} \quad (r \ge 1), \qquad R_c'(X, k, r
 Combined with Lemma 2.1, this gives both closed-ball bounds at $`\frac{k-1}{k}`$ (and at $`r = 1`$ reproduces Bohnenblust's bound $`J_k(X) \le \frac{k-1}{k}`$).
 
 To prove $`\inf_{x \in X} \max_{a \in [k]} \|c_a - x\|_X \le J_k(X)\,\Delta`$: if $`\Delta = 0`$, take $`x = c_1`$. If $`\Delta > 0`$, pick a unit vector $`u \in X`$ and for any $`\delta > 0`$ choose distinct scalars $`\eta_1, \dots, \eta_k \in [0, \delta]`$ so that the points $`\tilde{c}_a := c_a + \eta_a u`$ are pairwise distinct. Then $`\mathop{\mathrm{diam}}_X\{\tilde{c}_1, \dots, \tilde{c}_k\} \le \Delta + 2\delta`$. By the definition of $`J_k(X)`$, for every $`\varepsilon > 0`$ there exists $`x \in X`$ such that $`\|\tilde{c}_a - x\|_X \le (J_k(X) + \varepsilon)(\Delta + 2\delta)`$ for all $`a \in [k]`$, hence $`\|c_a - x\|_X \le (J_k(X) + \varepsilon)(\Delta + 2\delta) + \delta`$. Letting $`\delta \to 0`$ and $`\varepsilon \to 0`$ gives $`\inf_{x \in X} \max_{a \in [k]} \|c_a - x\|_X \le J_k(X)\,\Delta`$. Applying Lemma 2.1 completes the proof. $`\square`$
+
+**Centers in $`\ell_1`$.** The limiting argument above bounds an infimum in a general space. In $`\ell_1`$, apply the upper-bound proof of Theorem 3.4 directly to the list $`c_1,\dots,c_k`$. If $`\Delta=0`$, take $`x=c_1`$. Otherwise, for odd $`k`$ the truncation and median argument allows repeated entries, and for even $`k`$ the mean works by the estimate above. Thus a single $`x\in\ell_1`$ satisfies $`\|c_a-x\|_1\le J_k(\ell_1)\Delta`$ for every $`a`$. Each $`c_a`$ belongs to $`\mathop{\mathrm{conv}} P_a`$, and Lemma 2.1 bounds $`\Delta`$ by $`D`$ and also by $`D'`$ when $`r\ge 2`$.
 
 **Theorem 2.3 (Exact values for $`\ell_\infty`$, $`c_0`$, and $`C([0,1])`$).** *Let $`X \in \{\ell_\infty, c_0, C([0,1])\}`$. Then*
 
@@ -264,7 +270,7 @@ For odd $`k \ge 5`$, the colorful constant $`R_c(\ell_1, k, r)`$ strictly drops 
 2. *$`\lim_{r \to \infty} R_c(\ell_1, k, r) = \frac{k - 1}{k + 1}`$ for every odd $`k \ge 3`$.*
 3. *For every odd $`k \ge 5`$, $`R_c(\ell_1, k, r) \lt R_c(\ell_1, k, 1) = \frac{k - 2}{k - 1}`$ whenever $`r > \frac{(k-1)^2(k+1)}{k(k-3)}`$ (for example, for $`k = 5`$ and all $`r \ge 10`$, $`R_c(\ell_1, 5, r) \le \frac{2}{3} + \frac{4}{5r} \lt \frac{3}{4}`$).*
 
-*Proof.* The lower bound is Theorem 3.2, and the first upper bound $`R_c(\ell_1, k, r) \le J_k(\ell_1) = \frac{k - 2}{k - 1}`$ follows from Corollary 2.2 and Theorem 3.4. It remains to prove $`R_c(\ell_1, k, r) \le \frac{k - 1}{k + 1} + \frac{k - 1}{kr}`$ with closed-ball attainment.
+*Proof.* The lower bound is Theorem 3.2, and the first upper bound $`R_c(\ell_1, k, r) \le J_k(\ell_1) = \frac{k - 2}{k - 1}`$ uses the closed-ball argument after Corollary 2.2 and the value in Theorem 3.4. It remains to prove $`R_c(\ell_1, k, r) \le \frac{k - 1}{k + 1} + \frac{k - 1}{kr}`$ with closed-ball attainment.
 
 Let $`Q_1, \dots, Q_r \subset \ell_1`$ be pairwise disjoint $`k`$-point sets with $`D := D(Q_1, \dots, Q_r)`$. For each $`j \in [r]`$, let $`x^*_j \in \ell_1`$ be the coordinatewise median of $`Q_j`$; since $`\lvert (x^*_j)_c\rvert \le \sum_{q \in Q_j} \lvert q_c\rvert`$ in every coordinate $`c`$, we have $`x^*_j \in \ell_1`$.
 
@@ -339,7 +345,7 @@ R_c'(\ell_1, k, r) \ge \frac{1}{2\left(1 - \dfrac{(s - 1)m}{(r - 1)k}\right)} > 
 
 *Consequently, $`R_c'(\ell_1, k, r) = \frac{1}{2}`$ holds if and only if $`k \in \{2, 3\}`$.*
 
-*Proof.* For (1), Corollary 2.2 and Theorem 3.4 give $`R_c'(\ell_1, k, r) \le J_k(\ell_1) = \frac{1}{2}`$ for $`k \in \{2, 3\}`$, while the standard basis configuration $`Q_j = \{e_{(j-1)k+1}, \dots, e_{jk}\} \subset \ell_1`$ has $`D' = 2`$ and pairwise distance $`2`$ between points of distinct convex hulls $`\mathop{\mathrm{conv}} P_a`$, giving $`R_c'(\ell_1, k, r) \ge \frac{1}{2}`$.
+*Proof.* For (1), the closed-ball argument after Corollary 2.2 and the value in Theorem 3.4 give $`R_c'(\ell_1, k, r) \le J_k(\ell_1) = \frac{1}{2}`$ for $`k \in \{2, 3\}`$, while the standard basis configuration $`Q_j = \{e_{(j-1)k+1}, \dots, e_{jk}\} \subset \ell_1`$ has $`D' = 2`$ and pairwise distance $`2`$ between points of distinct convex hulls $`\mathop{\mathrm{conv}} P_a`$, giving $`R_c'(\ell_1, k, r) \ge \frac{1}{2}`$.
 
 For (2), assume $`k \ge 4`$ and $`r \ge 2`$. Then $`2 \le s \le \min(r, \lfloor k/2 \rfloor)`$ and $`m \ge 1`$ satisfy $`sm \le \lfloor k/2 \rfloor \le k/2`$. In particular,
 
@@ -640,18 +646,21 @@ with the right-hand side also equal to $`\frac{k - 1}{k} D'`$ whenever $`r \ge 2
 \mathcal{U} := \left(\bigoplus_{n=2}^\infty H_n \;\oplus\; \bigoplus_{\substack{k \ge 2 \\ r \ge 2}} V_{k,r}\right)_{\ell_1}.
 ```
 
-*Then $`\mathcal{U}`$ also attains $`R_c(\mathcal{U}, k, r) = \frac{k - 1}{k}`$ ($`\forall\, k \ge 2, r \ge 1`$) and $`R_c'(\mathcal{U}, k, r) = \frac{k - 1}{k}`$ ($`\forall\, k \ge 2, r \ge 2`$). More generally, any Banach space $`X`$ containing $`(1+\varepsilon)`$-isomorphic, $`(1+\varepsilon)`$-complemented copies of $`\ell_1^{kr,0}`$ or $`X_{k,r}`$ (respectively $`\ell_1^{kr,0}`$ or $`V_{k,r}`$) for every $`\varepsilon > 0`$ — for instance $`(Z \oplus \ell_1^0)_{\ell_1}`$ or $`(Z \oplus \mathcal{U})_{\ell_1}`$ for an arbitrary Banach space $`Z`$ — satisfies $`R_c(X, k, r) = \frac{k - 1}{k}`$ (respectively $`R_c'(X, k, r) = \frac{k - 1}{k}`$).*
+*Then $`\mathcal{U}`$ also attains $`R_c(\mathcal{U}, k, r) = \frac{k - 1}{k}`$ ($`\forall\, k \ge 2, r \ge 1`$) and $`R_c'(\mathcal{U}, k, r) = \frac{k - 1}{k}`$ ($`\forall\, k \ge 2, r \ge 2`$). More generally, fix $`k\ge 2`$ and $`r\ge 1`$, with $`r\ge 2`$ for the inter-color assertion. Any Banach space $`X`$ containing $`(1+\varepsilon)`$-isomorphic, $`(1+\varepsilon)`$-complemented copies of $`\ell_1^{kr,0}`$ or $`X_{k,r}`$ (respectively $`\ell_1^{kr,0}`$ or $`V_{k,r}`$) for every $`\varepsilon > 0`$ — for instance $`(Z \oplus \ell_1^0)_{\ell_1}`$ or $`(Z \oplus \mathcal{U})_{\ell_1}`$ for an arbitrary Banach space $`Z`$ — satisfies $`R_c(X, k, r) = \frac{k - 1}{k}`$ (respectively $`R_c'(X, k, r) = \frac{k - 1}{k}`$).*
 
 *Proof.* As a countable $`\ell_1`$-direct sum of finite-dimensional normed spaces, $`\mathcal{U}`$ is separable. The coordinate projections $`\mathcal{U} \to X_1`$ and $`\mathcal{U} \to V_{k,r}`$ have norm $`1`$, so Proposition 5.4, Theorems 5.2–5.3, and Corollary 2.2 give both equalities for $`\mathcal{U}`$. (Moreover, $`H_k`$ embeds isometrically and $`1`$-complementedly into $`H_{jk}`$ by cloning each coordinate $`j`$ times and projecting by block averages, so $`\mathcal{U}`$ directly contains a $`1`$-complemented isometric copy of $`X_{k,r}`$.) The general permanence statement follows from Proposition 5.4 by letting $`\varepsilon \to 0`$. $`\square`$
 
-**Summary of the maximizing landscape.** Every Banach space $`X`$ satisfies $`R_c(X, k, r) \le \frac{k-1}{k}`$ and $`R_c'(X, k, r) \le \frac{k-1}{k}`$. This universal maximum is attained simultaneously for all valid $`(k, r)`$ by the classical codimension-$`1`$ hyperplanes $`\ell_1^0`$ and $`L_1^0([0,1])`$, as well as by $`\mathcal{U}`$ and $`(Z \oplus \ell_1^0)_{\ell_1}`$ for any Banach space $`Z`$ (so the maximizer is neither unique nor confined to a single isomorphism type). For each fixed $`(k, r)`$, it is attained in finite dimension $`kr - 1`$ by $`\ell_1^{kr,0}`$ (for both $`R_c`$ and $`R_c'`$), as well as by $`X_{k,r}`$ (for $`R_c`$) and $`V_{k,r}`$ (for $`R_c'`$). Note the sharp contrast between $`\ell_1`$ and its codimension-$`1`$ hyperplane $`\ell_1^0`$: for odd $`k \ge 3`$, $`\ell_1^0`$ attains $`\frac{k-1}{k}`$ whereas $`\ell_1`$ drops to at most $`\frac{k-2}{k-1}`$ (and $`\frac{1}{2}`$ at $`k = 3`$), reflecting the fact that $`\ell_1^0`$ is not $`1`$-complemented in $`\ell_1`$.
+**Maximizing spaces.** The ceiling $`\frac{k-1}{k}`$ holds for every nonzero real Banach space, for $`R_c`$ when $`r\ge 1`$ and for $`R_c'`$ when $`r\ge 2`$. The hyperplanes $`\ell_1^0`$ and $`L_1^0([0,1])`$, the space $`\mathcal{U}`$, and $`(Z \oplus \ell_1^0)_{\ell_1}`$ for any Banach space $`Z`$ attain it simultaneously for every admissible pair. For $`R_c`$, Theorem 5.2 also gives the single space $`X_1`$ for all pairs.
+
+For fixed $`k\ge 2`$ and $`r\ge 1`$, the space $`X_{k,r}`$ has dimension $`r(k-1)`$ and attains the ceiling for $`R_c`$. The space $`\ell_1^{kr,0}`$ of dimension $`kr-1`$ attains it for $`R_c`$ and, when $`r\ge 2`$, for $`R_c'`$ as well. For $`r\ge 2`$, the space $`V_{k,r}`$ of dimension $`kr-1`$ attains it for $`R_c'`$. These finite-dimensional examples depend on the chosen pair. For odd $`k\ge 3`$, $`R_c(\ell_1,k,r)\le (k-2)/(k-1)`$ while $`R_c(\ell_1^0,k,r)=(k-1)/k`$. By Proposition 5.4 this rules out a norm-one projection of $`\ell_1`$ onto $`\ell_1^0`$.
 
 | Banach space $`X`$ | $`R_c(X, k, r)`$ ($`k \ge 2, r \ge 1`$) | $`R_c'(X, k, r)`$ ($`k \ge 2, r \ge 2`$) | Attains global max $`\frac{k-1}{k}`$? |
 | :--- | :--- | :--- | :--- |
 | $`\ell_\infty, c_0, C([0,1])`$ | $`\frac{1}{2}`$ | $`\frac{1}{2}`$ | Only for $`k = 2`$ |
 | $`\ell_1, L_1([0,1])`$ | $`\frac{k-1}{k}`$ (even $`k`$); $`\frac{k-2}{k-1}`$ ($`r=1`$, odd $`k`$); $`\to \frac{k-1}{k+1}`$ ($`r \to \infty`$, odd $`k`$) | $`\frac{1}{2}`$ ($`k \in \{2,3\}`$); $`\gt \frac{1}{2}`$ ($`k \ge 4`$) | For $`R_c`$: all even $`k`$, never odd $`k \ge 3`$ |
 | Spaces of Rademacher type $`p \in (1, 2]`$ (e.g. $`\ell_q, L_q`$ for $`1 \lt q \lt \infty`$, with $`p = \min(q, 2)`$) | $`O_X(r^{-(p-1)/p}) \to 0`$ as $`r \to \infty`$ (Ivanov 2021) | $`O_X(r^{-(p-1)/p}) \to 0`$ as $`r \to \infty`$ | Never for large $`r`$ |
-| $`\ell_1^{kr,0}`$ (dim $`kr-1`$) | $`\frac{k-1}{k}`$ | $`\frac{k-1}{k}`$ | Fixed $`(k, r)`$ for both $`R_c`$ and $`R_c'`$ |
-| $`X_{k,r}`$ (dim $`r(k-1)`$), $`X_1`$ | $`\frac{k-1}{k}`$ | $`\le \frac{k-1}{k}`$ | All $`(k, r)`$ for $`R_c`$ |
-| $`V_{k,r}`$ (dim $`kr-1`$) | $`\le \frac{k-1}{k}`$ | $`\frac{k-1}{k}`$ | Fixed $`(k, r)`$ for $`R_c'`$ |
+| $`\ell_1^{kr,0}`$ (dim $`kr-1`$) | $`\frac{k-1}{k}`$ | $`\frac{k-1}{k}`$ | Fixed $`(k,r)`$ for $`R_c`$ and, if $`r\ge 2`$, for $`R_c'`$ |
+| $`X_{k,r}`$ (dim $`r(k-1)`$) | $`\frac{k-1}{k}`$ | $`\le \frac{k-1}{k}`$ | Fixed $`(k,r)`$ for $`R_c`$ |
+| $`X_1`$ | $`\frac{k-1}{k}`$ | $`\le \frac{k-1}{k}`$ | All $`(k,r)`$ for $`R_c`$ |
+| $`V_{k,r}`$ (dim $`kr-1`$, $`r\ge 2`$) | $`\le \frac{k-1}{k}`$ | $`\frac{k-1}{k}`$ | Fixed $`(k, r)`$ with $`r\ge 2`$ for $`R_c'`$ |
 | $`\ell_1^0`$, $`L_1^0([0,1])`$, $`\mathcal{U}`$, $`(Z \oplus \ell_1^0)_{\ell_1}`$ | $`\frac{k-1}{k}`$ | $`\frac{k-1}{k}`$ | All valid $`(k, r)`$ for both $`R_c`$ and $`R_c'`$ |
