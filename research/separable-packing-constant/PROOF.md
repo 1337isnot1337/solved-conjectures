@@ -12,11 +12,11 @@ All spaces are real. Let $`X`$ be a normed space with closed unit ball $`B_X`$. 
 \gamma(X)=\inf\{r\gt 0:\ X\text{ has a 2-separated }r\text{-dense subset}\},
 ```
 
-and $`\gamma^*(X)`$ is the same infimum over subsets that are also subgroups. Always $`1\le\gamma(X)\le 2`$.
+and $`\gamma^*(X)`$ is the same infimum over subsets that are also subgroups. For $`X\ne\{0\}`$ we have $`1\le\gamma(X)\le 2`$.
 
 **Theorem 1.** Every separable normed space $`X`$ satisfies $`\gamma(X)\lt 2`$. If the completion of $`X`$ contains an isomorphic copy of $`c_0`$, then $`\gamma(X)\le 16/9`$.
 
-**Theorem 2.** Every super-reflexive space $`X`$, of any density, satisfies $`\gamma(X)\lt 2`$. If $`|\cdot|`$ is an equivalent uniformly convex norm on an infinite-dimensional $`X`$, with modulus of convexity $`\Delta`$, then $`\gamma(X)\le 2-\Delta(1/3)/20`$.
+**Theorem 2.** Every super-reflexive Banach space $`X`$, of any density, satisfies $`\gamma(X)\lt 2`$. If $`|\cdot|`$ is an equivalent uniformly convex norm on an infinite-dimensional $`X`$, with modulus of convexity $`\Delta`$, then $`\gamma(X)\le 2-\Delta(1/3)/20`$.
 
 No bound below 2 holds for all separable super-reflexive spaces at once, because $`\gamma(\ell_p)=2^{1-1/p}\to 2`$ as $`p\to\infty`$.
 
@@ -70,9 +70,9 @@ Here $`B_X`$ is the ball of the original norm. Each $`Y\in\mathcal Y`$ is closed
 \delta=\eta=\Delta_0/10
 ```
 
-and choose $`Y_0\in\mathcal Y`$ with $`h(Y_0)\le L+\eta`$. Then $`L\le h(Y)\le L+\eta`$ whenever $`Y_0\subseteq Y\in\mathcal Y`$.
+and choose $`Y_*\in\mathcal Y`$ with $`h(Y_*)\le L+\eta`$. Then $`L\le h(Y)\le L+\eta`$ whenever $`Y_*\subseteq Y\in\mathcal Y`$.
 
-**Lemma 3.1.** Let $`Y_0\subseteq Y\subseteq Y'`$ be in $`\mathcal Y`$. Let $`v\in B_X\cap Y'`$ with $`d(v,Y)\ge L-\eta`$, and let $`u\in B_X`$ with $`d(u,Y')\ge L-\eta`$. Then for all $`q\in Y`$ and $`\varsigma=\pm1`$,
+**Lemma 3.1.** Let $`Y_*\subseteq Y\subseteq Y'`$ be in $`\mathcal Y`$. Let $`v\in B_X\cap Y'`$ with $`d(v,Y)\ge L-\eta`$, and let $`u\in B_X`$ with $`d(u,Y')\ge L-\eta`$. Then for all $`q\in Y`$ and $`\varsigma=\pm1`$,
 
 ```math
 \bigl\|q+\tfrac12\varsigma v+u\bigr\|\gt 1+\delta .
@@ -95,7 +95,7 @@ which is false. ∎
 Now put $`\varepsilon=\delta/2`$, so $`\varepsilon\le1/20`$. Let $`(x_\alpha)_{\alpha\lt\kappa}`$ be dense in $`X`$. We define $`F_\alpha`$, for $`\alpha\lt\kappa`$, by recursion. Each stage adds at most one point. Let $`F_{\lt\alpha}=\bigcup_{\beta\lt\alpha}F_\beta`$, a 2-separated set.
 
 - If $`\inf_{f\in F_{\lt\alpha}}\|x_\alpha-f\|\le R`$, let $`F_\alpha=F_{\lt\alpha}`$ and $`u_\alpha=0`$.
-- Otherwise let $`Y_\alpha`$ be the closed span of $`Y_0\cup F_{\lt\alpha}\cup\{x_\beta:\beta\le\alpha\}\cup\{u_\beta:\beta\lt\alpha\}`$. It belongs to $`\mathcal Y`$. Choose $`u_\alpha\in B_X`$ with $`d(u_\alpha,Y_\alpha)\ge L-\eta`$.
+- Otherwise let $`Y_\alpha`$ be the closed span of $`Y_*\cup F_{\lt\alpha}\cup\{x_\beta:\beta\le\alpha\}\cup\{u_\beta:\beta\lt\alpha\}`$. It belongs to $`\mathcal Y`$. Choose $`u_\alpha\in B_X`$ with $`d(u_\alpha,Y_\alpha)\ge L-\eta`$.
 
 In the second case we check the hypothesis of Lemma 2.1 for $`x=x_\alpha`$, $`F=F_{\lt\alpha}`$ and $`u=u_\alpha`$. Suppose $`f\ne g`$ in $`F_{\lt\alpha}`$ satisfy (2.1). Let $`h`$ be the one added later, at stage $`\beta\lt\alpha`$, and $`e`$ the other. Then $`h=x_\beta+\sigma'tu_\beta+a`$ with $`\|a\|\le\varepsilon`$, and $`e\in F_{\lt\beta}`$. Lemma 2.2 gives $`\|q+\frac12\varsigma u_\beta+u_\alpha\|\lt1+2\varepsilon=1+\delta`$ with $`q=\tau(x_\beta-e)/(2t)\in Y_\beta`$. Since $`Y_\beta\subseteq Y_\alpha`$ and $`u_\beta\in Y_\alpha`$, this contradicts Lemma 3.1 with $`Y=Y_\beta`$ and $`Y'=Y_\alpha`$. So Lemma 2.1 applies. Let $`F_\alpha=F_{\lt\alpha}\cup\{d\}`$ with the $`d`$ it provides.
 
@@ -148,7 +148,7 @@ This is a tree: it is closed under initial segments. For a tree $`T`$ and a one-
 
 *Proof.* We use induction on $`\alpha`$.
 
-*Case $`\alpha=0`$.* By Riesz's lemma there are $`x_m\in B_X`$ with $`\|x_m-x_n\|\ge1`$ for $`m\ne n`$. Take $`N'=N`$, $`\mathcal F=\{\{m\}:m\in N\}`$ and $`y(\{m\})=x_m`$.
+*Case $`\alpha=0`$.* Choose unit vectors $`x_m`$ one at a time, each at distance exactly $`1`$ from the span of the previous ones: take a vector outside this finite-dimensional span, subtract a nearest point of the span and normalise. Then $`\|x_m-x_n\|\ge1`$ for $`m\ne n`$. Take $`N'=N`$, $`\mathcal F=\{\{m\}:m\in N\}`$ and $`y(\{m\})=x_m`$.
 
 *Case $`\alpha+1`$.* Apply the induction hypothesis with $`(1+b)/2`$ to get $`N_1,\mathcal F,y`$. Lemma 4.3 gives $`q,\varsigma`$ and $`N'\subseteq N_1`$ such that
 
@@ -198,7 +198,7 @@ As $`\Lambda\to1`$ and $`c\to0`$ we have $`\theta\to3\varepsilon`$ and $`t-c-\La
 
 By James' distortion theorem there are $`u_1,u_2,\dots\in X`$ with $`\Lambda^{-1}\max|a_i|\le\|\sum a_iu_i\|\le\max|a_i|`$ for all finitely supported scalars. The coordinate functionals extend to $`\varphi_i\in X^*`$ with $`\varphi_i(u_j)=\delta_{ij}`$ and $`\|\varphi_i\|\le\Lambda`$. Since $`X`$ is separable, we may pass to a subsequence and assume that $`\varphi_i\to\varphi`$ weak*.
 
-Let $`(x_n)`$ be dense in $`X`$, and let $`K_b=2b+6`$. We build points $`f_1,f_2,\dots`$ and finite sets $`I_1\subseteq I_2\subseteq\cdots\subseteq\mathbb N`$ such that
+Let $`(x_n)`$ be dense in $`X`$, and let $`K_b=2b+6`$. We build points $`f_1,f_2,\dots`$ and finite sets $`\varnothing=I_0\subseteq I_1\subseteq I_2\subseteq\cdots\subseteq\mathbb N`$ such that
 
 ```math
 \#\{i\in I_b:|\varphi_i(f_b-f_a)|\ge2\theta\}\ge K_b\qquad\text{for }a\lt b. \tag{5.2}
@@ -246,7 +246,7 @@ The points $`f_a`$ form a 2-separated set within distance $`R`$ of every $`x_n`$
 
 **Proposition 6.1.** If $`K`$ is a nonempty compact metrisable space, then $`\gamma^*(C(K))=1`$.
 
-*Proof.* We build points $`p_1,p_2,\dots`$ of $`K`$ and functions $`\psi_1,\psi_2,\dots`$ in $`C(K)`$ with
+*Proof.* We build a finite or infinite list of points $`p_1,p_2,\dots`$ of $`K`$ and functions $`\psi_1,\psi_2,\dots`$ in $`C(K)`$ with
 
 ```math
 \psi_j(p_j)=1,\qquad \psi_j(p_i)=0\quad\text{for }i\lt j. \tag{6.1}
@@ -266,4 +266,4 @@ Choose $`c_i\in2\mathbb Z`$ with $`|y(q_i)-c_i|\le1`$ and let $`h=\sum_ic_i\psi_
 
 Since each member of a dense set is treated for arbitrarily small $`\varepsilon_n`$, the group $`G`$ is $`r`$-dense for every $`r\gt1`$. ∎
 
-For $`K=[0,1]`$ this group can be taken to be the even integer combinations of the Faber–Schauder functions. The nonmetrisable case of Problem 7.3 is not treated here.
+For $`K=[0,1]`$ one can take the even integer combinations of the Faber–Schauder functions. That special case is contained in the quantisation theorem of Dilworth, Odell, Schlumprecht and Zsák for the Schauder basis of $`C([0,1])`$ ([Theorem 3.2](https://arxiv.org/pdf/math/0606317v1.pdf#page=11)). The nonmetrisable case of Problem 7.3 is not treated here.

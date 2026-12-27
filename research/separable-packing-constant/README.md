@@ -9,8 +9,9 @@ For a normed space $`X`$, the constant $`\gamma(X)`$ is the infimum of the $`r`$
 ## Results
 
 1. If $`X`$ is a separable normed space, then $`\gamma(X)\lt2`$. If in addition its completion contains $`c_0`$, then $`\gamma(X)\le16/9`$.
-2. If $`X`$ is super-reflexive, of any density, then $`\gamma(X)\lt2`$. If $`X`$ is infinite-dimensional and $`\Delta`$ is the modulus of convexity of any equivalent uniformly convex norm, then $`\gamma(X)\le2-\Delta(1/3)/20`$.
-3. If $`K`$ is a nonempty compact metrisable space, then $`\gamma^*(C(K))=1`$, where $`\gamma^*`$ allows only subgroups $`D`$. This is the metrisable case of [Problem 7.3](https://arxiv.org/pdf/2602.12934v2.pdf#page=38).
+2. If $`X`$ is a super-reflexive Banach space, of any density, then $`\gamma(X)\lt2`$. If $`X`$ is infinite-dimensional and $`\Delta`$ is the modulus of convexity of any equivalent uniformly convex norm, then $`\gamma(X)\le2-\Delta(1/3)/20`$.
+3. For infinite-dimensional Banach spaces the same bounds hold for the lattice constant $`\gamma^*(X)\ge\gamma(X)`$, where $`D`$ must be a subgroup.
+4. If $`K`$ is a nonempty compact metrisable space, then $`\gamma^*(C(K))=1`$. This is the metrisable case of [Problem 7.3](https://arxiv.org/pdf/2602.12934v2.pdf#page=38).
 
 No bound below 2 works for all separable spaces at once, since $`\gamma(\ell_p)=2^{1-1/p}`$ tends to 2.
 
@@ -23,7 +24,7 @@ The set $`D`$ is built greedily. When a point $`x`$ is farther than $`2-\varepsi
 - **Separable spaces, first case.** Suppose $`X`$ has no copy of $`c_0`$. If no good sequence of displacements exists, Nash-Williams' partition theorem gives bounded cubes $`z+\sum\epsilon_iw_i`$ with long edges, organised in trees of every countable rank. In a separable space this forces an infinite cube, hence a copy of $`c_0`$.
 - **Separable spaces, second case.** If $`X`$ contains $`c_0`$, take random signs on a long block of an almost isometric $`c_0`$ basis. Points already in the set differ in many coordinates, so with positive probability at most one of them blocks.
 
-The full argument is in [PROOF.md](PROOF.md). Sources and the prior-art search are in [SOURCES.md](SOURCES.md).
+[PROOF.md](PROOF.md) proves results 1, 2 and 4. [LATTICE.md](LATTICE.md) proves result 3 by running the same greedy step with a discrete group. Sources and the prior-art search are in [SOURCES.md](SOURCES.md), and the independent readings are recorded in [REVIEW.md](REVIEW.md).
 
 ## Scope
 
