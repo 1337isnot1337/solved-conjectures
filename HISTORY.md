@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Fractional chromatic number and polynomial χ-boundedness
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) that a χ-bounded hereditary class can have fractional chromatic number at most $`\omega(G)^3`$ without being polynomially χ-bounded. They also find a class that is not χ-bounded although its fractional chromatic number is at most 4 and its triangle-free graphs are 4-colorable. This answers both questions of Tung Nguyen in [Problem 16 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf) in the negative. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/PROOF.md) applies the construction of [Briański, Davies and Walczak](https://arxiv.org/abs/2201.08814) to a digraph built from Borsuk graphs.
+
 ## 27 December 2026 — Discriminants and capacity of compact plane sets
 
 Claude and Cinna Davis answer [two questions of Pommerenke](https://arxiv.org/pdf/1809.07200v2#page=161) in the problem list of Hayman and Lingham. The first one goes back to his paper of 1964. The [largest product of distances between $`n`$ points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) of a compact plane set of capacity 1 is at least that for the unit disc. For connected sets it exceeds this value at most by a factor $`16^n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) is written and uses subharmonic functions, Faber polynomials and Grunsky’s inequality. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) lists the readings and the search for earlier answers.

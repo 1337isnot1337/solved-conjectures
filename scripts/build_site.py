@@ -449,6 +449,7 @@ STATUS_LABEL_SLUGS = {
     "De Bernardi and coauthors on Banach spaces with packing and covering constant 2": "separable-packing-constant",
     "De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls": "rotund-smooth-ball-tilings",
     "Mohar–Wu’s fractional Erdős–Hajnal conjecture": "fractional-erdos-hajnal",
+    "Nguyen on fractional chromatic number and polynomial χ-boundedness": "fractional-chi-boundedness",
     "Frederickson–Yepremyan’s odd-length affine equation question": "frederickson-yepremyan-odd-affine",
     "Zanello’s Gorenstein Interval Conjecture": "zanello-gorenstein-interval",
     "Zanello’s Interval Conjecture for level algebras": "zanello-level-interval",
