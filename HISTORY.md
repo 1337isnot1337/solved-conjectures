@@ -16,6 +16,10 @@ The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
 
+## 27 December 2026 — Degree and balanced bipartite thresholds
+
+The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) is strict for infinitely many bicliques. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) counts alternating cycles to force a rainbow $`K_{2,t}`$ in $`K_{3t-2}`$ for every $`t\ge3`$. The local threshold is exact when $`t-1`$ is a positive power of three. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/SOURCES.md), [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md) and [issue 3104](https://github.com/1337isnot1337/solved-conjectures/issues/3104).
+
 ## 27 December 2026 — Rainbow rectangles in proper edge-colorings
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) answers the [question opening Section 3 of Cho, Cummings, Defant and Sonneborn](https://arxiv.org/pdf/1412.3066v3#page=6). The positive cases end at three. For each larger width the proof constructs an array with a minimum palette in which every two columns intersect and no pair of rows admits a rainbow rectangle of the required width.
