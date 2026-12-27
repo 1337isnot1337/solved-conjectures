@@ -650,6 +650,7 @@ STATUS_LABEL_SLUGS = {
     "Abelian planar difference sets": "abelian-planar-difference-sets",
     "Erdős’s problem on perfect difference sets": "erdos-1194-perfect-differences",
     "Aharoni–Berger two-pattern cycle blocks": "aharoni-berger-cycle-blocks",
+    "Erdős’s triangle threshold under a chromatic constraint": "erdos-1011",
     "Hegyvári–Hennecart–Plagne bounded-gap threshold": "hhp-restricted-sumset-gaps",
     "Erdős–Graham dyadic irrationality problem": "erdos-263-dyadic",
     "Erdős and Graham’s factorial excess": "erdos-400-factorial-excess",
