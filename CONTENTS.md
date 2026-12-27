@@ -931,6 +931,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Hindman–Strauss on images in dense sets and J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md) | [Question 5.7](http://www.nhindman.us/research/largeiprpost.pdf#page=16). For finite rational matrices, image partition regularity and an integral preimage of the all-ones vector characterize both existence and preservation for positive upper Banach density. A twelve-row system satisfying both requirements has no image in one J-set. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) · [J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) · [Translates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) |
 
+## Matrices preserving essential combinatorial richness
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Matrices preserving essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/README.md) | A finite rational matrix takes every essential CR target over the positive integers to a CR preimage precisely when it is image partition regular and some rational input gives all ones. The preimage is then essential CR. Schur pairs give a negative answer to [Debnath, Question 1.9](https://arxiv.org/pdf/2402.14732v2#page=2) even with this stronger target hypothesis. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/AUDIT.md) |
+
 ## Matrix preimages of large sets
 
 | Result | Scope | Lean status | Evidence |
