@@ -1,12 +1,35 @@
 # Grekos's exact typical order
 
-**Partial result.** We obtain
+**Proposed formula for review.** The [general construction](general-order.md)
+gives the following written argument at every $`h\ge4`$.
 
 ```math
-2h-2\ \le\ S(h)\ \le\ 2h-1\qquad(h\ge3).
+S(h)=2h-1.
 ```
 
-The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7) by one. The lower bound is the [prescribed-orders construction](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At $`h=3`$ the [separate order-three construction](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order) gives the upper endpoint. The written constructions at [order four](order-four.md), [order five](order-five.md) and [order six](order-six.md) give $`S(4)=7`$, $`S(5)=9`$ and $`S(6)=11`$. The choice of endpoint for $`h\ge7`$ remains open here.
+One basis of least order $`h`$ has infinitely many marks. After
+removing any one mark it remains a basis, but its $`(2h-2)`$-fold
+sum misses infinitely many integers. The [upper bound](upper.md)
+then forces equality for all but finitely many of the marks.
+
+The [previous bounds](https://github.com/1337isnot1337/solved-conjectures/tree/64537da6f4f1775cf15103f796d43510b8627a85/results/grekos-order-growth)
+were $`2h-2\le S(h)\le2h-1`$ for $`h\ge3`$. The upper bound improves
+the earlier $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7)
+by one. The [order-three proof](https://github.com/1337isnot1337/solved-conjectures/tree/d37513ffdd12be665456992cf1a10b436e4e4c93/results/grekos-typical-order)
+already gives $`S(3)=5`$, and [Grekos, p. 92](https://dml.cz/bitstream/handle/10338.dmlcz/120520/ActaOstrav_06-1998-1_11.pdf#page=7)
+records $`S(2)=3`$. The earlier integer constructions for
+[order four](order-four.md), [order five](order-five.md) and
+[order six](order-six.md) give the same values at those orders.
+
+The [verification notes](general-order.md#lean-verification-and-finite-checks)
+separate the written and formal parts. Lean proves the equivalence to
+[finite certificates](GrekosExactCertificate.lean), the
+[protection test for periodic tails](GrekosExactTailIff.lean) and
+[binary reconstruction and gluing](GrekosBinary.lean). The Lean
+endpoint result still assumes the gap extension at that order. Its
+existence for every stage is the main written argument.
+
+## Bounds on exceptional deletions
 
 The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It also applies to translatable semigroups, including all infinite abelian groups. For $`h\ge3`$ write $`E`$ for the set of elements whose deletion leaves infinitely many omissions at order $`2h-1`$. Let $`L(x)=\lceil\log_2 x\rceil`$ for positive integers and $`L(0)=0`$.
 

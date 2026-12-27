@@ -25,8 +25,10 @@ done
 
 modules=(GrekosExactDefs GrekosExactBands GrekosExactCover GrekosExactIsolation
          GrekosExactMark GrekosExactLimit GrekosExactOrder GrekosExactLeast
+         GrekosExactTail GrekosExactTailIff GrekosExactCertificate
          GrekosFourMoments GrekosFourCarries GrekosFourResets
-         GrekosSixLift GrekosSixSample GrekosSixGuard)
+         GrekosSixLift GrekosSixSample GrekosSixGuard GrekosBinary)
+test "${#modules[@]}" -eq 18
 for name in "${modules[@]}"; do
     echo "Checking $name"
     cp "$here/$name.lean" .
@@ -36,11 +38,13 @@ done
 cat >Audit.lean <<'LEAN'
 import GrekosExactOrder
 import GrekosExactLeast
+import GrekosExactCertificate
 import GrekosFourMoments
 import GrekosFourResets
 import GrekosSixLift
 import GrekosSixSample
 import GrekosSixGuard
+import GrekosBinary
 open GrekosFour GrekosOrderGrowth GrekosOrderGrowth.Block
 open scoped Pointwise
 
@@ -585,6 +589,197 @@ example {ι : Type*} (s : Finset ι) (size : s.card ≤ 10) (d : ℕ)
   gap_exclusion (B := 1048576) (by decide) size pos rep target lam err rad skip j t
 
 end GuardChecks
+
+section TailChecks
+open GrekosExact Finset
+
+variable {h q T Z M c n k L b : ℕ} {F Q : Finset ℕ} {s : Stage h}
+
+example : n ∈ k • F ↔ n ∈ k • (F : Set ℕ) :=
+  Tail.sum_mem
+
+example (hc : c < T) :
+    restore F Q q T \ {c} = restore (F.erase c) Q q T :=
+  Tail.erased hc
+
+example (mem : n ∈ k • restore F Q q T) :
+    ∃ y ∈ k • (residues q F ∪ Q), y ≡ n [MOD q] :=
+  Tail.project mem
+
+example {A : Set ℕ} (mem : n ∈ (k+1) • A) (big : (k+1)*M < n) :
+    ∃ x ∈ A, M < x ∧ ∃ y ∈ k • A, x+y = n :=
+  Tail.large_term mem big
+
+example (low : n < T) : n ∈ k • restore F Q q T ↔ n ∈ k • F :=
+  Tail.before low
+
+example (hh : 3 ≤ h) (hc : c < T)
+    (guard : Disjoint
+      (({c % q} + (h-2) • (F.image (· % q) ∪ Q)).image (· % q))
+      (((((F.erase c).filter (M < ·)).image (· % q) ∪ Q) +
+        (h-2) • ((F.erase c).image (· % q) ∪ Q)).image (· % q)))
+    (left : n ∈ (h-2) • restore F Q q T)
+    (right : c+n ∈ (h-1) • (restore F Q q T \ {c})) :
+    c+n ≤ (h-1)*M :=
+  TailGuard.bound guard hh hc left right
+
+example (guard : TailGuard h q M c F Q) (hh : 3 ≤ h) (hc : c < T)
+    (small : (h-1)*M < T) (finite : Disjoint ({c} + (h-2) • F) ((h-1) • F.erase c)) :
+    Protected h {x | x ∈ F ∨ T ≤ x ∧ x % q ∈ Q} c :=
+  guard.protect hh hc small finite
+
+example (seeds : ∀ y ∈ range q, ∃ n ∈ h • (F.filter fun x => x % q ∈ Q), n ≤ Z ∧ n % q = y)
+    (pos : 0 < q) (zero : 0 ∈ Q) :
+    Ordinary {x | x % q ∈ Q} (h+1) q :=
+  TailSeeds.ordinary seeds pos zero
+
+example (seeds : TailSeeds h q Z F Q) (pos : 0 < q) (zero : 0 ∈ Q) (below : F ⊆ range T) :
+    OrdinaryTail h (restore F Q q T) T :=
+  seeds.periodic pos zero below
+
+example (seeds : TailSeeds h q Z F Q) (pos : 0 < q) (hh : 1 ≤ h)
+    (cover : range (T+Z) ⊆ h • F) : h • restore F Q q T = Set.univ :=
+  seeds.full pos hh cover
+
+example (cert : TailData s b) (hh : 3 ≤ h) (hb : b ∈ s.C)
+    (protect : ∀ c ∈ s.C, Protected h (restore cert.F cert.Q cert.q cert.T) c) :
+    ∃ t : Stage h, s.Agrees t ∧ t.C = s.C ∧ t.R = cert.T ∧
+      t.A = restore cert.F cert.Q cert.q cert.T ∧
+      cert.N ∉ (2*h-2) • (t.A \ {b}) :=
+  cert.extend hh hb protect
+
+example (cert : TailCertificate s b) (hh : 3 ≤ h) (hb : b ∈ s.C) :
+    ∃ t : Stage h, s.Agrees t ∧ t.C = s.C ∧ t.R = cert.T ∧
+      t.A = restore cert.F cert.Q cert.q cert.T ∧
+      cert.N ∉ (2*h-2) • (t.A \ {b}) :=
+  cert.extend hh hb
+
+example (hh : 3 ≤ h) (make : ∀ s : Stage h, ∀ b ∈ s.C, Nonempty (TailCertificate s b)) :
+    GapExtension h :=
+  gap_of_tail_certificates hh make
+
+example (pos : 0 < q) (reduced : Q ⊆ range q) (T : ℕ)
+    (mem : n ∈ (Q + k • (F.image (· % q) ∪ Q)).image (· % q)) :
+    ∃ L : ℕ, ∀ y ≥ L, y % q = n → y ∈ (k+1) • restore F Q q T :=
+  withTail_eventually pos reduced T mem
+
+example : Protected h (F : Set ℕ) c ↔
+    Disjoint ({c} + (h-2) • F) ((h-1) • F.erase c) :=
+  protected_finset_iff
+
+example (hh : 3 ≤ h) (hc : c < T) (pos : 0 < q)
+    (below : F ⊆ range T) (reduced : Q ⊆ range q) :
+    Protected h (restore F Q q T) c ↔
+    let D := (range ((h-1)*T+1)).filter fun x => x ∈ F ∨ T ≤ x ∧ x % q ∈ Q
+    Disjoint ({c} + (h-2) • D) ((h-1) • D.erase c) ∧
+      Disjoint (({c % q} + withTail (h-3) q F Q).image (· % q))
+        (withTail (h-2) q (F.erase c) Q) :=
+  protected_restore_iff hh hc pos below reduced
+
+example {S : Set ℕ} (hh : 2 ≤ h)
+    (small : ∃ m ∈ h • S, m ≤ Z ∧ m ≡ n [MOD q])
+    (sub : S ⊆ F) (lift : ∀ x ∈ S, ∀ k : ℕ, q ∣ k → x+k < T → x+k ∈ F)
+    (multiple : q ∣ L) (wide : Z ≤ L) (fit : Z+L < T) (lo : T ≤ n) (hi : n < T+Z) :
+    n ∈ h • F :=
+  cover_strip hh small sub lift multiple wide fit lo hi
+
+example (hh : 3 ≤ h) {t : Stage h} (same : s.Agrees t) (marks : t.C = s.C)
+    (fresh : s.R < n) (early : n ≤ t.R) (gap : n ∉ (2*h-2) • (t.A \ {b})) :
+    Nonempty (ExactCertificate s b) :=
+  exact_certificate_of_stage hh same marks fresh early gap
+
+example (hh : 3 ≤ h) (hb : b ∈ s.C) :
+    (∃ t : Stage h, s.Agrees t ∧ t.C = s.C ∧
+      ∃ N > s.R, N ≤ t.R ∧ N ∉ (2*h-2) • (t.A \ {b})) ↔ Nonempty (ExactCertificate s b) :=
+  gap_at_iff hh hb
+
+example (hh : 3 ≤ h) :
+    GapExtension h ↔ ∀ s : Stage h, ∀ b ∈ s.C, Nonempty (ExactCertificate s b) :=
+  gap_extension_iff hh
+
+-- Expand all fields of the exact certificate, including the strip above T.
+example (hh : 3 ≤ h) :
+    GapExtension h ↔ ∀ s : Stage h, ∀ b ∈ s.C,
+    ∃ (F Q : Finset ℕ) (q T Z N : ℕ),
+      0 < q ∧ 0 ∈ Q ∧ Q ⊆ range q ∧ F ⊆ range T ∧
+      (∀ x ≤ s.R, x ∈ s.A ↔ x ∈ F) ∧ s.R < N ∧ N < T ∧ N ∉ (2*h-2) • (F.erase b) ∧
+      range (T+Z) ⊆ h • F ∧
+      (∀ y ∈ range q, ∃ n ∈ h • (F.filter fun x => x % q ∈ Q), n ≤ Z ∧ n % q = y) ∧
+      ∀ c ∈ s.C, TailTest h q T c F Q := by
+  rw [gap_extension_iff hh]
+  constructor
+  · intro make s b hb
+    obtain ⟨w⟩ := make s b hb
+    exact ⟨w.F, w.Q, w.q, w.T, w.Z, w.N, w.pos, w.zero, w.reduced, w.below, w.keep,
+      w.fresh, w.early, w.gap, w.cover, w.seeds, w.test⟩
+  intro make s b hb
+  obtain ⟨F, Q, q, T, Z, N, pos, zero, red, low, keep, fresh, early, gap, cover, seeds, test⟩ :=
+    make s b hb
+  exact ⟨⟨F, Q, q, T, Z, N, pos, zero, red, low, keep, fresh, early, gap, cover, seeds⟩, test⟩
+
+-- A single residue can seed a period of length one.
+example : TailSeeds 3 1 0 {0} {0} := by
+  unfold TailSeeds
+  decide
+
+-- The avoiding and marked residue classes are disjoint.
+example : Protected 3 (restore {0,1,3} {0} 11 4) 3 := by
+  apply (protected_restore_iff (by decide) (by decide) (by decide) (by decide) (by decide)).mpr
+  unfold TailTest
+  decide
+
+-- Through eight, direct checks alone miss the collision 3+11 = 7+7.
+example : Disjoint ({3} + (1 : ℕ) • ({0,1,3,7} : Finset ℕ))
+    ((2 : ℕ) • ({0,1,7} : Finset ℕ)) := by decide
+
+example : ¬ Protected 3 (restore {0,1,3} {0,7} 11 4) 3 := by
+  rw [protected_restore_iff (by decide) (by decide) (by decide) (by decide) (by decide)]
+  unfold TailTest
+  decide
+
+end TailChecks
+
+section BinaryChecks
+open GrekosBinary
+variable {ι : Type*} {U V : Multiset (ι → Bool)} {S : Finset ι}
+    {f : Finset ι → ℕ} {k n : ℕ}
+
+-- The measurements and restrictions retain repeated words. The local
+-- premise queries degree at most k, including on a larger window.
+example : reading U S = (U.filter fun w => ∀ i ∈ S, w i = true).card := rfl
+
+example : project U S = U.map (fun w (i : S) => w i) := rfl
+
+example : Fits f k S U ↔
+    ∀ T ⊆ S, T.card ≤ k → (U.filter fun w => ∀ i ∈ T, w i = true).card = f T :=
+  Iff.rfl
+
+example : reading U ∅ = U.card := reading_empty U
+
+example (size : U.card ≤ k)
+    (agree : ∀ T : Finset ι, T.card ≤ k → reading U T = reading V T) :
+    U = V :=
+  GrekosBinary.unique size agree
+
+example (size : U.card ≤ k)
+    (agree : ∀ T ⊆ S, T.card ≤ k → reading U T = reading V T) :
+    project U S = project V S :=
+  project_unique size agree
+
+example (size : f ∅ ≤ k)
+    (loc : ∀ S : Finset ι, S.card ≤ (if k ≤ 1 then k else k+1) →
+      ∃ U, Fits f k S U) :
+    ∃ W, ∀ T : Finset ι, T.card ≤ k → reading W T = f T :=
+  glue_small size loc
+
+example (kn : k ≤ n) (size : f ∅ ≤ k)
+    (loc : ∀ S : Finset ι, S.card ≤ n+k-1 → ∃ U, Fits f k S U) :
+    ∃ W, W.card = f ∅ ∧
+      (∀ T : Finset ι, T.card ≤ k → reading W T = f T) ∧
+      ∀ S : Finset ι, ∀ U, Fits f k S U → project W S = project U S :=
+  glue kn size loc
+
+end BinaryChecks
 LEAN
 
 for name in "${modules[@]}"; do
@@ -593,12 +788,13 @@ for name in "${modules[@]}"; do
     if [[ "$name" == GrekosFourMoments ]]; then ns=GrekosFour.Moments; fi
     if [[ "$name" == GrekosSixSample ]]; then ns=GrekosSix; fi
     if [[ "$name" == GrekosSixGuard ]]; then ns=GrekosSix.Guard; fi
+    if [[ "$name" == GrekosBinary ]]; then ns=GrekosBinary; fi
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$name.lean" >>Audit.lean
 done
-test "$(grep -c '^example ' Audit.lean)" -eq 70
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 57
+test "$(grep -c '^example ' Audit.lean)" -eq 103
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 82
 "${check[@]}" Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 57
-echo 'Checked 57 theorem signatures, thirteen additional statement checks and 57 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 82
+echo 'Checked 18 local modules, 82 theorem signatures, 21 additional statements and 82 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"

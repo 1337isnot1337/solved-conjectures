@@ -1214,11 +1214,12 @@ From the repository root, with the pinned Lean dependencies built, run
 (cd lean && lake env bash ../research/grekos-exact-order/verify_orders.sh)
 ```
 
-The [script](verify_orders.sh) rebuilds nine existing modules and
-fourteen research modules, checks 57 theorem signatures and thirteen
-additional statements, audits the 57 theorems for standard axioms and
-runs `leanchecker`. The statement checks include the hypothesis on
-ten-term omissions and the least-order conclusion for $`h=6`$.
+The [order-six verifier](https://github.com/1337isnot1337/solved-conjectures/blob/e5ea2b64b351aed47c678ef3456cb6ea2419730c/research/grekos-exact-order/verify_orders.sh)
+rebuilt nine existing modules and fourteen research modules, checked
+57 theorem signatures and thirteen additional statements, audited the
+57 theorems for standard axioms and ran `leanchecker`. The [current
+script](verify_orders.sh) retains the checks of the ten-term omission
+hypothesis and least order at six and adds the [general checks](general-order.md#lean-verification-and-finite-checks).
 
 From this directory run `python3 -I -B check_six.py` for the
 [finite arithmetic checks](check_six.py). They cover middle digit
