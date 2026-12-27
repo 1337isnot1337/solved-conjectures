@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof that square-complementary graphs have unbounded chromatic number
+
+A new Lean module proves [both theorems and the unboundedness](results/squco-chromatic-number/FORMALIZATION.md).
+
 ## 27 December 2026 — Shattered matchings in maximal intersecting families
 
 Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.

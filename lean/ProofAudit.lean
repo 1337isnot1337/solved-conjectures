@@ -18303,7 +18303,14 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `SqucoChromaticNumber.theorem_one,
+    `SqucoChromaticNumber.theorem_two,
+    `SqucoChromaticNumber.squco_unbounded,
+    `SqucoChromaticNumber.chromaticNumber_squco_not_bounded,
+    `SqucoChromaticNumber.lemma_one,
+    `SqucoChromaticNumber.lemma_four,
+    `SqucoChromaticNumber.inequality_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
