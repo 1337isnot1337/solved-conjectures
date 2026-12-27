@@ -184,6 +184,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "symmetric-powers-fixed-degree": "Number theory, packing and partitions",
     "alon-erdos-holzman-krivelevich": "Graph theory and discrete geometry",
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "guth-level-components": "Riemannian geometry",
@@ -375,6 +376,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
     "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
