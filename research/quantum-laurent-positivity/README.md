@@ -61,4 +61,6 @@ The note on one further step received two typesetting corrections after review. 
 
 The arithmetic, imaginary-component and first-degree notes received typesetting changes to named operators after review. Two displays in the arithmetic note also had their line breaks moved for GitHub.
 
+The arithmetic, imaginary-component, first-degree, divisors-of-six and ordered-projection notes also received inline math delimiters for GitHub rendering after review.
+
 The [initial literature screen](https://github.com/1337isnot1337/solved-conjectures/issues/3042) distinguishes positive Laurent coefficients of cluster monomials from structure constants and general wall factors. For instance [Nakanishi's negative wall exponents](https://arxiv.org/abs/2202.01588) do not supply a counterexample to this target.
