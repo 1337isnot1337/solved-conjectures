@@ -293,6 +293,7 @@ PARTIAL_CATEGORIES = {
     "erdos-423-hofstadter": "Number theory, packing and partitions",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
     "ryser-latin-square": "Combinatorics",
+    "fuglede-cyclic-density": "Analysis and geometry",
     "besicovitch-half": "Analysis and geometry",
     "erdos-120-similarity": "Analysis and geometry",
     "erdos-1194-perfect-differences": "Number theory, packing and partitions",
@@ -357,6 +358,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Hà–Stokes–Zanello’s shifted-sum conjecture": "hsz-shifted-sums",
     "Anil Kumar–Prajapati on Tallini’s partial ovoid bound": "tallini-partial-ovoids",
     "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
     "Kaul–Reiniger graph packing questions": "kaul-reiniger-graph-packing",
@@ -537,6 +539,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Purdy equal-volume simplices": "erdos-purdy-simplex-volumes",
     "Turán density on one more vertex than the uniformity": "turan-growing-facets",
     "Ryser’s Latin square conjecture": "ryser-latin-square",
+    "Fuglede’s conjecture in cyclic groups above density one thirtieth": "fuglede-cyclic-density",
     "Besicovitch’s planar one-half problem": "besicovitch-half",
     "Erdős similarity for two summands": "erdos-120-similarity",
     "Abelian planar difference sets": "abelian-planar-difference-sets",

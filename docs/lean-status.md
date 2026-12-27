@@ -156,6 +156,8 @@ The [rainbow rectangle classification](https://github.com/1337isnot1337/solved-c
 
 The [congruence for small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) has a [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md) and direct counts in small orders. Neither the square case nor the extension to higher dimensions has a Lean proof.
 
+The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
+
 Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) and [Kaul–Reiniger](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md).
 
 The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.
@@ -531,6 +533,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Harary’s edge reconstruction conjecture (partial) | Partial | `EdgeReconstructionMinDegree.layers_after_stripping` proves parts 1–3 of the written result for a hypothetical pair of nonisomorphic graphs with the same edge deck and at least four edges, after stripping isolated vertices: both graphs have the same minimum degree $`d`$, no two degree-$`d`$ vertices are adjacent, and two adjacent vertices of remaining degree $`d`$ force the induced four-vertex path with the stated external neighbourhoods (`four_path`). The Laplacian eigenvalue conditions and the five-position cancellation are not formalized. [Scope](../results/edge-reconstruction/FORMALIZATION.md) |
 | Zhu’s vertex coloring game questions | Complete | Palette reversal on connected graphs for all 6 ≤ k < L. The vertex count and optional searches lie outside the statement. [Details](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-receipts-20261226.md#receipt-38) |
 | Chae–Lee’s dense sumset conjecture | Partial | `ChaeLeeThreefoldSumsets.chaeLee_conjecture_5_1_false` disproves [Conjecture 5.1](../results/chae-lee-threefold-sumsets/) through binary vector spaces and odd summand counts. Other groups and even counts are not covered. [Scope](../results/chae-lee-threefold-sumsets/FORMALIZATION.md) |
+| Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |
 | Erdős–Hanani’s signed Cesàro sum problem | Complete | [Scope](../results/erdos-hanani-signed-cesaro/FORMALIZATION.md) |
 | Gyárfás–Sárközy on equal matchings under condition A | Complete | [Scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md) |

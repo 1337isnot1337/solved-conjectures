@@ -4,7 +4,7 @@ OpenAI Codex and Cinna Davis, 26 December 2026
 
 The written argument proves the weak-separation bound in Conjecture 19 of Kothari, Vempala, Wein and Xu for $`D=\lfloor(\log n)^{3/2}\rfloor`$. Equation numbers below refer to <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/ROOTED.md> unless a source is named. For the relation to exact independence see <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md>.
 
-OpenAI Codex developed the argument. One independent OpenAI Codex reviewer reconstructed the squared-moment estimate and checked the source statement. A second checked the use of the same construction for individual moments through $`\lceil(\log n)^6\rceil`$ in the exact-independence argument. Both reviews concern the coefficients $`c_B=(-1)^{e_B+1}3^{e_B}/(v_B q^{v_B-1})`$ and the conditional normalization in (5). The checks below are by hand. The reviews cover the written argument, which has no Lean formalization.
+OpenAI Codex developed the argument. One independent OpenAI Codex reviewer reconstructed the squared-moment estimate and checked the source statement. A second checked the use of the same construction for individual moments through $`\lceil(\log n)^6\rceil`$ in the exact-independence argument. Both reviews concern the coefficients $`c_B=(-1)^{e_B+1}3^{e_B}/(v_B q^{v_B-1})`$ and the conditional normalization in (5). The checks below are by hand. The reviews cover the written argument. The main theorem was later [proved in Lean](FORMALIZATION.md).
 
 ## The published question
 
