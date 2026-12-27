@@ -1,8 +1,8 @@
 # History
 
-## 27 December 2026 — Alternating records for multicolour triangles
+## 27 December 2026 — Submatrices containing every symbol
 
-The [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating.md) for Erdős 554 raises the triangle lower bound to $`(c\sqrt{k/\log k})^k`$ for all sufficiently large $`k`$. Its [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating-audit.md) records the prior bound and the external guessing theorem used for large palette differences. The five-cycle ratio remains open. The earlier Lean theorems are unchanged.
+For the [submatrix question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26), the worst minimum square side is asymptotic to $\sqrt{n\log n/2}$. A [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/MISSING.md) gives the asymptotic number of distinct symbols guaranteed for every pair of sublinear side lengths. The [cover consequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/COVER-SIZE.md) determines the leading term of the worst deficit of a largest minimal cover from $3n$.
 
 ## 27 December 2026 — Clique saturation under a maximum degree bound
 
@@ -28,9 +28,17 @@ OpenAI Codex and Cinna Davis prove the [bounded-gonality case of Guth’s questi
 
 OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
 
+## 27 December 2026 — Approximation to E-values
+
+The [degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/DEGREES.md) lowers the general irrationality-exponent estimate from $`D(D+1)`$ to $`2D`$ for rational-coefficient $`E`$-functions at real algebraic arguments of degree $`D`$. A [second argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/CONTINUED.md) shows that every irrational automatic continued fraction is quadratic over $`\mathbb Q`$ or transcendental over the field of all broad $`E`$-values. Both use a [preprint input from Barez](https://hexagonmath.org/pdf/2612.05926v1#page=9). [Fischler and Rivoal’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/3111) remains open.
+
 ## 27 December 2026 — Lean proof of the test for ideal clutters
 
 A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
+
+## 27 December 2026 — The most likely labels in Letac’s dice problem
+
+A [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports.md) shows that when one die has a single lighter label, a uniform sum forces its most likely labels to form a direct sum of arithmetic progressions with strictly separated steps. Their number must be composite. The general problem remains open.
 
 ## 27 December 2026 — Common tiling complements in cyclic groups
 
@@ -39,6 +47,8 @@ The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/
 ## 27 December 2026 — Strictness in Tallini’s bound
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
+
+The [asymptotic supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/density-audit.md) proves a gap of at least $`2q^{3/2}/9`$ from $`q^2+1`$ for odd $`q\ge10^6`$. The [trace construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/cubic-lift.md) and [extra coordinate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/extra-coordinate.md) give $`1+q^{4/3}/64`$ points at every order and $`1+q^{5/3}`$ on cubes. The limiting density remains open.
 
 ## 27 December 2026 — Isolated edges in proper rainbow saturation
 
@@ -85,6 +95,14 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Lean proof of the second-largest-terminal constant
+
+The [Lean corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term.lean) combines two results contributed by Jaaaayden in [PR 3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077) to obtain the leading term of Pantone–Bóna’s Conjecture 6.3. The differential-equation question is separate.
+
+## 27 December 2026 — Alternating records for multicolour triangles
+
+The [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating.md) for Erdős 554 raises the triangle lower bound to $`(c\sqrt{k/\log k})^k`$ for all sufficiently large $`k`$. Its [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating-audit.md) records the prior bound and the external guessing theorem used for large palette differences. The five-cycle ratio remains open. The earlier Lean theorems are unchanged.
 
 ## 27 December 2026 — Pantone–Bóna asymptotics at length five
 

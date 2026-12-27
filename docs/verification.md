@@ -22,7 +22,9 @@ Run the [matrix check](https://github.com/1337isnot1337/solved-conjectures/blob/
 
 ## Partial ovoids in symplectic three-space
 
-The [projection check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_tallini.py) covers two transversal counts, examples of sizes 7 and 18 and the arithmetic of the linear estimates. The [weighted count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_global_gap.py) checks the polar moments and all ordinary secants in four examples. The [digit check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_ovoid_digits.py) checks the integer and polynomial recursions. Run all three with Python 3 and assertions enabled. The general bounds follow from written proofs. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
+The [projection check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_tallini.py) covers two transversal counts, examples of sizes 7 and 18 and the arithmetic of the linear estimates. The [weighted count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_global_gap.py) checks the polar moments and all ordinary secants in four examples. The [digit check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_ovoid_digits.py) checks the integer and polynomial recursions. [Review of the original proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
+
+The [plane check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_simple_points.py) tests the polar-pair identity at order three, tangent signs, interpolation and the common secant count. The [cubic check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_cubic_lift.py) verifies the norm identity at orders 27 and 125 and the transfer on a pair of bases when the smaller field has order nine and the larger one has order $`3^9`$. Run the five scripts with Python 3.10 or later and assertions enabled. The general bounds follow from the written proofs. [Supplementary review and output hashes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/density-audit.md).
 
 ## Klee–Nugent’s conjecture on PS ear decompositions
 
@@ -99,6 +101,10 @@ Two other project sessions checked the [count for arbitrary graphs](https://gith
 ## Level components and pants decompositions
 
 The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/REVIEW.md) cover the two directions of the discrete equivalence, the short cut systems, the count of boundary circles on the two closed sides of each separator, the charging of lengths introduced during the recursion, and the lower examples with prescribed perimeters. They also cover the homology carried by disjoint graph neighborhoods and the bounded-gonality lift. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/SOURCES.md) separates the sum estimates from the open maximum-length problem. No numerical certificate or Lean proof is involved.
+
+## Rational approximation to E-values
+
+Separate OpenAI Codex sessions checked the [degree estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/DEGREES.md), the [product argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/PRODUCTS.md), the [continued-fraction criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/CONTINUED.md) and the [comparison with Long’s theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/OVERLAP.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/REVIEW.md) identifies the source versions and preprint assumptions. The proofs are written and use no numerical certificate or Lean verification.
 
 ## Binary symmetric channel reliability
 
@@ -1621,6 +1627,16 @@ python3 -I -B results/cho-rainbow-rectangles/check.py
 
 The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/check.py) checks properness, intersecting column palettes and an odd cycle for each pair of rows at every width from 4 through 64. It also tests every selection of two rows and half the columns at widths 4 through 8.
 
+## Submatrices containing every symbol
+
+The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) give asymptotic results. For the [finite examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md), run the following at the repository root using Python 3.11 or later with assertions enabled.
+
+```sh
+python3 -I -B results/latin-square-symbol-coverage/check_rectangles.py
+```
+
+The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/check_rectangles.py) tests the averaging formula, both directions of the cover argument on every reduced square of orders two through four, and counts of switches in nine bipartite graphs. The asymptotic proofs are independent of these checks.
+
 ## Small covers of even Latin squares
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-PARITY.md) applies in every positive even order. To reproduce the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md), run this command at the repository root with Python 3.11 or later and assertions enabled.
@@ -1850,6 +1866,8 @@ The Lean module [`Erdos1158AffineBoxes.lean`](../lean/Conjectures/Erdos1158Affin
 ## Letac’s dice conjecture with at most two representations per sum
 
 The Lean module [`LetacUnfairDice.lean`](../lean/Conjectures/LetacUnfairDice.lean) proves the theorem in full generality and is part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/letac-unfair-dice/FORMALIZATION.md). For an independent finite cross-check, run `python3 -I -B results/letac-unfair-dice/check_r2.py`. The [checker](../results/letac-unfair-dice/check_r2.py) tests the arithmetic, sparse path polynomials and recovery of difference triples on small supports. The [proof](../results/letac-unfair-dice/README.md) works for arbitrary finite supports and is independent of those checks. The [audit](../results/letac-unfair-dice/audit.md) records the scope and limitations.
+
+The [supplement on one lighter label](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports.md) uses Theorems 1–3 of [twinheterodox](https://hexagonmath.org/pdf/2612.03716v1). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports-audit.md) identifies the exact proof and the two independent readings. This argument has no computational step or Lean verification.
 
 ## Induced cycles with short factors
 

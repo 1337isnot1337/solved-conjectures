@@ -1,5 +1,9 @@
 # Lean formalization of the second-largest-terminal conjecture
 
+The [Lean corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term.lean) proves the exact [mission statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/pantone-bona-second-largest-terminal/goal.lean) using the two limits in [PR 3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077). The two namespaces use the same definition of increasing-pattern avoidance. The formal proof below follows a separate route.
+
+## Shared Lean package
+
 Lean verifies the canonical decomposition and the final limit reduction for
 Bóna–Pantone’s Conjecture 6.3. The [decomposition module](../../lean/Conjectures/PantoneBonaTerminal.lean)
 identifies the general increasing-prefix rule at length five with the literal
@@ -25,7 +29,7 @@ defines the gap statistics on the actual permutations and derives the
 normalized limit $`27\sqrt3/(32\pi)`$ under the counting identity, Regev's
 front asymptotic and bound, and the two gap estimates.
 
-The Lean scope is partial. The correspondence assembling the local
+This shared-package argument is partial. The correspondence assembling the local
 interleavings into the binomial counting identity, the Regev inputs, and
 the probabilistic proofs of the gap estimates remain hypotheses in the
 asymptotic reduction. The [written proof](PROOF.md) supplies those arguments.
