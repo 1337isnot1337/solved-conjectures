@@ -31,7 +31,7 @@ In particular (1) is an equality throughout this range for odd prime powers. For
 
 A $`k`$-crown consists of $`k`$ pairwise disjoint edges and a base meeting each of them. Whenever a plane of order $`q`$ exists, [Ramani, Corollary 3.4](https://arxiv.org/pdf/2608.16035v1#page=5) applied to the construction in (1) gives
 ```math
- \operatorname{ex}^{\mathrm{lin}}_{q+1}(n,C^{q+1}_{1,k})
+ \mathop{\mathrm{ex}}^{\mathrm{lin}}_{q+1}(n,C^{q+1}_{1,k})
  \ \ge\ \left(\frac qh+\frac1q\right)n-O_{q,h}(\sqrt n).
 ```
 Here the left side is the largest number of edges in a linear $`(q+1)`$-uniform hypergraph on $`n`$ vertices containing no $`k`$-crown. The upper bound below concerns the intersecting-block parameter. The unrestricted Turán number and the general determination of $`\rho`$ outside our range remain open.

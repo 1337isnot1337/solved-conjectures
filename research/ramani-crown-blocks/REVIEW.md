@@ -23,6 +23,8 @@ The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/16755
 
 Two arithmetic checks illustrate the endpoints. At $`q=3,h=2`$ the first construction has eleven lines and a transversal of size six. At $`q=8,h=5`$ the ten lines of a dual hyperoval account for nine deletions. There are $`73-9=64`$ surviving lines and $`73-36=37`$ transversal points. The comparison with the pencil is strict by $`64\cdot40-69\cdot37=7`$.
 
+The publication version has SHA-256 `04347a965a39ee6827ca0b13d2d109ce2639f3066e62f25156dd2303f0f13c69`. In the displayed Turán bound the operator for the extremal number uses the TeX spelling supported by GitHub. Replacing that one operator with its original spelling recovers the reviewed bytes exactly.
+
 The argument is by hand. It uses no search certificate or numerical optimization. There has been no Lean verification or external refereeing.
 
 ## Search for an earlier answer
