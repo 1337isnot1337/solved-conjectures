@@ -556,6 +556,14 @@ The [Kaul–Reiniger classifications](https://github.com/1337isnot1337/solved-co
 
 Claude and Cinna Davis disprove a conjecture of Benjamini and Schramm from 1998, [Conjecture 11.18 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). There is a Cayley graph with p_u < 1 that has a [unique infinite cluster at p_u and a disconnected free minimal spanning forest](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md). Hutchcroft and Pan had [refuted the version with p_u = 1](https://arxiv.org/abs/2409.12283) and noted that the case p_u < 1 remained open.
 
+## 27 December 2026 — Uniqueness threshold and invariant spanning trees
+
+Claude and Cinna Davis answer [Question 11.31 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). For Cayley graphs with p_u < 1 there is no implication between having several infinite clusters at p_u and having no invariant random spanning tree. One new graph has [several clusters at p_u and an invariant spanning tree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md). The other direction fails by the [counterexample to the Benjamini–Schramm conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md).
+
+## 27 December 2026 — One end in the wired minimal spanning forest
+
+Claude and Cinna Davis answer [Question 6.5 of Lyons, Peres and Schramm](https://arxiv.org/abs/math/0412263), which is Question 11.13 in the [book of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). On every nonamenable quasi-transitive graph, in particular if the automorphism group is not unimodular, [every tree of the wired minimal spanning forest has one end](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/PROOF.md). The proof uses the exponential decay theorem of [Hermon and Hutchcroft](https://arxiv.org/abs/1904.10448).
+
 ## 26 December 2026 — Lean proof of the Ackelsberg–Richter common-radius obstruction
 
 A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
