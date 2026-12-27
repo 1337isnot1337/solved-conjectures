@@ -9,9 +9,14 @@
 from collections import Counter
 
 
+def need(ok, what):
+    """Stop with exit status 1 if a check fails. Unlike assert, this also works under python3 -O."""
+    if not ok: raise SystemExit("FAILED: " + what)
+
+
 def group(q):
     n = 2 ** q; h = n // 2
-    A = sorted({1, n - 1, 1 + h, n - 1 - h}); assert len(A) == 4
+    A = sorted({1, n - 1, 1 + h, n - 1 - h}); need(len(A) == 4, "four multipliers")
     els = [(b, a, c) for b in range(n) for a in A for c in range(4) if (b - c) % 2 == 0]
     def mul(g, k): return ((g[0] + g[1] * k[0]) % n, g[1] * k[1] % n, (g[2] + k[2]) % 4)
     return els, mul
@@ -53,12 +58,15 @@ def partitions(n, top=None):
 
 for q in (3, 4, 5):
     els, mul = group(q); S = set(els)
-    assert len(els) == 2 ** (q + 3) and all(mul(g, k) in S for g in els for k in els)
+    need(len(els) == 2 ** (q + 3), f"order of G_{q}")
+    need(all(mul(g, k) in S for g in els for k in els), f"closure of G_{q}")
     gens = [(1, 1, 1), (0, 2 ** q - 1, 0), (0, 1 + 2 ** (q - 1), 0)]
-    assert all(mul(mul(g, k), l) == mul(g, mul(k, l)) for g in gens for k in els for l in els)
+    need(all(mul(mul(g, k), l) == mul(g, mul(k, l)) for g in gens for k in els for l in els), f"associativity of G_{q}")
     T = types(els, mul)
-    assert {(q, 1), (2, 2), (2, 1, 1), (1, 1, 1, 1)} <= T
-    if q == 4: assert all(p in T for p in partitions(4)); print("order 128 contains all abelian groups of order 16")
+    need({(q, 1), (2, 2), (2, 1, 1), (1, 1, 1, 1)} <= T, f"subgroups of G_{q} in Lemma 1")
+    if q == 4:
+        need(all(p in T for p in partitions(4)), "abelian groups of order 16 in G_4")
+        print("order 128 contains all abelian groups of order 16")
     print("q =", q, "order", len(els), "abelian subgroup types", sorted(t for t in T if t))
 
 
@@ -68,12 +76,13 @@ def f(m): return sum(m // i for i in range(1, m + 1))
 CAPS = lambda q: ((q, 1, 0, 0), (2, 2, 0, 0), (2, 1, 1, 0), (1, 1, 1, 1))
 for m in range(6, 31):
     K = m // 6; quads = [(K + n, m // 2 + 1 - n, m - 2 * K + n, m - K + n) for n in range(1, K + 1)]
-    used = [i for Q in quads for i in Q]; assert len(set(used)) == 4 * K and 1 <= min(used) and max(used) <= m
+    used = [i for Q in quads for i in Q]
+    need(len(set(used)) == 4 * K and 1 <= min(used) and max(used) <= m, f"distinct indices for m = {m}")
     order = sum(m // Q[0] + 3 for Q in quads) + sum(m // i for i in range(1, m + 1) if i not in used)
-    assert order == f(m) - K
+    need(order == f(m) - K, f"order of H for m = {m}")
     for lam in partitions(m):
-        L = lam + (0,) * (m - len(lam)); assert all(L[i] <= m // (i + 1) for i in range(m))
+        L = lam + (0,) * (m - len(lam)); need(all(L[i] <= m // (i + 1) for i in range(m)), f"cyclic factors for {lam}")
         for Q in quads:
             v = [L[i - 1] for i in Q]
-            assert m // Q[0] >= 3 and any(all(a <= b for a, b in zip(v, c)) for c in CAPS(m // Q[0]))
+            need(m // Q[0] >= 3 and any(all(a <= b for a, b in zip(v, c)) for c in CAPS(m // Q[0])), f"embedding for {lam}")
 print("Theorem 2 embedding checked for all partitions of m, 6 <= m <= 30")

@@ -1,6 +1,6 @@
 # Verification
 
-## Cameron and coauthors on minimum covers of abelian groups
+## Cameron’s question on groups containing all abelian groups of order p^m
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/abelian-minimum-covers/check_exact.py`. It needs only the standard library and takes about a second. It lists all abelian subgroups of the groups of order 64, 128 and 256, and checks the embedding for all abelian groups of order $`2^m`$ with $`6\le m\le30`$.
 
@@ -62,7 +62,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked, what was known and the search for earlier work.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md).
 
 ## Rubel’s question on ranges and bounded univalent perturbations
 
@@ -117,6 +117,10 @@ For words of length three, `verify.py cnf s135.cnf` writes the finite system. Re
 ## The order of growth of Pach’s selection constant
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+## Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
 ## Alon and coauthors on interleaving points on convex curves
 
@@ -584,7 +588,7 @@ The Lean module [`EdgeReconstructionMinDegree.lean`](../lean/Conjectures/EdgeRec
 
 ## Weak Lefschetz in three variables
 
-The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) gives the checked versions and earlier results. The [growth criteria](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) use the minimal resolution and the restriction of a vector bundle to a line. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) uses families of plane schemes cut out by conics. Both are written partial results. Neither depends on a computational search.
+The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) gives the checked versions and earlier results. The [growth criteria](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) use the minimal resolution and the restriction of a vector bundle to a line. They were [already public](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md) and are kept as an independent later proof. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) uses families of plane schemes cut out by conics. Both are written partial results. Neither depends on a computational search.
 
 ## Lipschitz extension on Euclidean products
 

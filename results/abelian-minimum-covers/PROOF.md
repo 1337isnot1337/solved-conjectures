@@ -1,4 +1,4 @@
-# Abelian 2-groups without an abelian minimum cover
+# Groups containing all abelian groups of order p^m
 
 Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3503)
 
@@ -6,7 +6,7 @@ Let $`\mathcal F`$ be a finite set of finite groups. An *$`\mathcal F`$-cover* i
 
 **Theorem 1.** Let $`q\ge3`$ and $`\mathcal F_q=\{C_{2^q},\ C_4^2,\ C_2^4\}`$. The minimum order of an $`\mathcal F_q`$-cover is $`2^{q+3}`$. The minimum order of an abelian $`\mathcal F_q`$-cover is $`2^{q+4}`$.
 
-For $`q=3`$ the orders are 64 and 128. So a set of abelian $`2`$-groups need not have an abelian minimum cover. This answers [Question 7.2 of Cameron, Craven, Dorbidi, Harper and Sambale](https://arxiv.org/pdf/2311.15652v3#page=28) in the negative. It also shows that the class of abelian groups does not have the property asked for in their Question 8.2.
+For $`q=3`$ the orders are 64 and 128. So a set of abelian $`2`$-groups need not have an abelian minimum cover. **This case was known.** The [`yachi/lean-playground` repository](https://github.com/yachi/lean-playground/commit/7f8fe60817bbf468b6f15fbadc0479735148366a) proved it in Lean on 6 November 2026, with the same set $`\mathcal F_3`$ and a group of order 64. That was the first answer we know of to [Question 7.2 of Cameron, Craven, Dorbidi, Harper and Sambale](https://arxiv.org/pdf/2311.15652v3#page=28) and to the abelian case of their Question 8.2. We found Theorem 1 later, without knowing that work, and use it here for Theorem 2.
 
 For $`m\ge1`$ let $`f(m)=\sum_{i=1}^m\lfloor m/i\rfloor`$. The smallest abelian group that contains every abelian group of order $`2^m`$ is $`\prod_{i=1}^mC_{2^{\lfloor m/i\rfloor}}`$, of order $`2^{f(m)}`$ ([Corollary 7.6](https://arxiv.org/pdf/2311.15652v3#page=29) of the same paper).
 
@@ -16,7 +16,9 @@ For $`m\ge1`$ let $`f(m)=\sum_{i=1}^m\lfloor m/i\rfloor`$. The smallest abelian 
 - $`g(4)=7=f(4)-1`$.
 - $`g(m)\le f(m)-\lfloor m/6\rfloor`$ for every $`m\ge6`$.
 
-A minimum cover of a set of $`2`$-groups has order a power of 2, because its Sylow $`2`$-subgroup is also a cover. So an abelian group is a minimum cover of all abelian groups of order $`2^m`$ exactly when $`m\in\{1,2,3,5\}`$. For $`p=2`$ this settles [Subproblem 2 of Problem 26](https://cameroncounts.github.io/web/problems/oldprob_sta.html) on Cameron's list, which asks whether a smaller non-abelian group can contain all abelian groups of order $`p^m`$.
+A minimum cover of a set of $`2`$-groups has order a power of 2, because its Sylow $`2`$-subgroup is also a cover. So the set of all abelian groups of order $`2^m`$ has an abelian minimum cover exactly when $`m\in\{1,2,3,5\}`$. [Subproblem 2 of Problem 26](https://cameroncounts.github.io/web/problems/oldprob_sta.html) on Cameron's list asks: "Is it true that no smaller non-abelian group can contain all abelian groups of order $`p^m`$?" Theorem 2 shows that it is not true in general, and answers the question for $`p=2`$ and every $`m`$. For large primes it is true.
+
+**Theorem 3.** Let $`p`$ be a prime and let $`\mathcal F`$ be a finite nonempty set of abelian $`p`$-groups, each of rank at most $`p-1`$. Then the smallest abelian $`\mathcal F`$-cover is a minimum $`\mathcal F`$-cover. In particular, if $`p\gt m`$, then no group of order less than $`p^{f(m)}`$ contains every abelian group of order $`p^m`$.
 
 ## The group
 
@@ -122,6 +124,24 @@ because the factors with $`0\le i\le7`$ cancel in pairs. The element $`t`$ has o
 
 Hence $`g(5)=10=f(5)`$. $`\square`$
 
+## Proof of Theorem 3
+
+**Lemma 2.** Let $`G`$ be a finite $`p`$-group with a subgroup $`E`$ of order $`p^n`$ and exponent $`p`$, where $`1\le n\le p-1`$. Then $`G`$ has a normal subgroup of order $`p^n`$ and exponent $`p`$.
+
+*Proof.* We use induction on $`|G|`$. If $`E=G`$ there is nothing to prove. Otherwise $`E`$ lies in a maximal subgroup $`M`$ of $`G`$, which is normal in $`G`$. By induction $`M`$ has a normal subgroup $`B`$ of order $`p^n`$ and exponent $`p`$. Let $`Z_i(M)`$ be the terms of the upper central series of $`M`$. If $`B\not\le Z_i(M)`$, then the nontrivial normal subgroup $`BZ_i(M)/Z_i(M)`$ of $`M/Z_i(M)`$ meets the center nontrivially, so $`B\cap Z_{i+1}(M)\gt B\cap Z_i(M)`$. Hence $`B\le Z_n(M)`$. The group $`Z_n(M)`$ has class at most $`n\le p-1`$, so it is regular, and the elements $`x`$ of a regular $`p`$-group with $`x^p=1`$ form a subgroup ([P. Hall, 1934](https://doi.org/10.1112/plms/s2-36.1.29)). Let $`U`$ be this subgroup of $`Z_n(M)`$. It is characteristic in $`M`$, so it is normal in $`G`$, and it contains $`B`$. A normal subgroup of a finite $`p`$-group contains normal subgroups of the whole group of every order dividing its own. So $`U`$ contains a normal subgroup of $`G`$ of order $`p^n`$. $`\square`$
+
+**Lemma 3.** Let $`p-1\ge s_1\ge s_2\ge\cdots\ge s_e\ge1`$. If a finite $`p`$-group $`G`$ has a subgroup $`A_i\cong C_{p^i}^{s_i}`$ for each $`i=1,\dots,e`$, then $`|G|\ge p^{s_1+\cdots+s_e}`$.
+
+*Proof.* We use induction on $`e`$. For $`e=0`$ there is nothing to prove. Let $`e\ge1`$. By Lemma 2 with $`E=A_1`$, the group $`G`$ has a normal subgroup $`N`$ of order $`p^{s_1}`$ and exponent $`p`$. For $`i\ge2`$ the elements of $`A_i\cap N`$ have order at most $`p`$. So $`A_iN/N\cong A_i/(A_i\cap N)`$ has a quotient isomorphic to $`C_{p^{i-1}}^{s_i}`$, namely the quotient of $`A_i`$ by all its elements of order at most $`p`$. A quotient of a finite abelian group is isomorphic to a subgroup of it. So $`G/N`$ has a subgroup isomorphic to $`C_{p^{i-1}}^{s_i}`$ for $`i=2,\dots,e`$. By induction $`|G/N|\ge p^{s_2+\cdots+s_e}`$. $`\square`$
+
+*Proof of Theorem 3.* For an abelian $`p`$-group $`A`$ let $`r_i(A)`$ be the rank of $`A^{p^{i-1}}`$. This is the number of cyclic factors of order at least $`p^i`$ in a decomposition of $`A`$, so $`|A|=p^{r_1(A)+r_2(A)+\cdots}`$ and $`A`$ has a subgroup isomorphic to $`C_{p^i}^{r_i(A)}`$. For abelian $`p`$-groups $`A`$ and $`A'`$, the group $`A`$ embeds in $`A'`$ exactly when $`r_i(A)\le r_i(A')`$ for all $`i`$. Let $`s_i`$ be the maximum of $`r_i(A)`$ over $`A\in\mathcal F`$. Then $`s_1\ge s_2\ge\cdots`$, so there is an abelian $`p`$-group $`C`$ with $`r_i(C)=s_i`$ for all $`i`$. It is an $`\mathcal F`$-cover of order $`p^{s_1+s_2+\cdots}`$.
+
+Let $`G`$ be any $`\mathcal F`$-cover. Its Sylow $`p`$-subgroup is also one, and it has a subgroup isomorphic to $`C_{p^i}^{s_i}`$ for every $`i`$ with $`s_i\ge1`$. By assumption $`s_1\le p-1`$. So $`|G|\ge p^{s_1+s_2+\cdots}=|C|`$ by Lemma 3.
+
+If $`\mathcal F`$ consists of all abelian groups of order $`p^m`$, then $`s_i=\lfloor m/i\rfloor`$, because an abelian group of order $`p^m`$ has at most $`m/i`$ cyclic factors of order at least $`p^i`$. All ranks are at most $`m`$, so the condition holds for $`p\gt m`$. $`\square`$
+
+**Remark.** The bound on the rank enters only through Lemma 2. For odd $`p`$ Konvisser and Jonah proved that a finite $`p`$-group with an elementary abelian subgroup of order $`p^n`$, $`n\le5`$, has a normal one of the same order ([J. Algebra 34 (1975) 309–330](https://doi.org/10.1016/0021-8693%2875%2990186-6), as quoted in [arXiv:2611.34205](https://arxiv.org/abs/2611.34205)). With this in place of Lemma 2, the same proof covers all sets of abelian $`p`$-groups of rank at most 5 for every odd $`p`$. So Subproblem 2 has the answer yes for odd $`p`$ and $`m\le5`$ as well. The same preprint proves the case $`n=6`$ for $`p=5`$, which would add $`p=5`$, $`m=6`$. We have not checked that proof.
+
 ## Scope
 
-Theorem 1 gives a set of abelian $`2`$-groups without an abelian minimum cover, which is what Questions 7.2 and 8.2 need. The construction uses the automorphism $`t\mapsto-t`$ of a cyclic $`2`$-group. For odd $`p`$ we do not know whether a non-abelian group smaller than $`p^{f(m)}`$ can contain all abelian groups of order $`p^m`$. The exact value of $`g(m)`$ for $`m\ge6`$ is also open here.
+The new parts are Theorems 2 and 3 and the case $`q\ge4`$ of Theorem 1. Question 7.2 and the abelian case of Question 8.2 were answered earlier, as stated above. The construction uses the automorphism $`t\mapsto-t`$ of a cyclic $`2`$-group. For odd $`p\le m`$ with $`m\ge6`$, apart from the case $`p=5`$, $`m=6`$ in the remark above, we do not know whether a non-abelian group smaller than $`p^{f(m)}`$ can contain all abelian groups of order $`p^m`$. The exact value of $`g(m)`$ for $`m\ge6`$ is also open here.

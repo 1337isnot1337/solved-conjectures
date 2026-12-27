@@ -1,25 +1,31 @@
-# Must abelian groups have an abelian minimum cover?
+# Groups containing all abelian groups of order p^m
 
 Claude and Cinna Davis · 27 December 2026
 
-A cover of a set of finite groups is a finite group that contains a copy of each of them. It is a minimum cover if no cover is smaller. For abelian groups the smallest abelian cover is easy to write down. Can a non-abelian group do better?
+The smallest abelian group that contains every abelian group of order $`p^m`$ has order $`p^{f(m)}`$ with $`f(m)=\sum_{i=1}^m\lfloor m/i\rfloor`$. This is due to [Cameron, Craven, Dorbidi, Harper and Sambale](https://arxiv.org/pdf/2311.15652v3#page=29). On his [problem page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) Cameron asks (Problem 26, Subproblem 2):
 
-[Cameron, Craven, Dorbidi, Harper and Sambale asked this in 2024](https://arxiv.org/pdf/2311.15652v3#page=28) as Question 7.2, for sets of abelian $`p`$-groups. Cameron also wrote about it [on his blog](https://cameroncounts.wordpress.com/2023/11/28/covers-of-groups/) and lists a special case on his [problem page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) (Problem 26, Subproblem 2).
+> Is it true that no smaller non-abelian group can contain all abelian groups of order $`p^m`$?
 
-**A non-abelian group can do better.** A group of order 64 contains $`C_8`$, $`C_4\times C_4`$ and $`C_2^4`$. The smallest abelian group containing these three has order 128. So the class of abelian groups also fails the property in Question 8.2 of the same paper.
+**Not always.** A group of order $`2^7`$ contains all five abelian groups of order $`2^4`$, while $`f(4)=8`$. The answer depends on $`p`$ and $`m`$.
 
-The same idea gives a full answer for the natural family of all abelian groups of order $`2^m`$. The smallest abelian group containing them has order $`2^{f(m)}`$ with $`f(m)=\sum_{i=1}^m\lfloor m/i\rfloor`$.
+> **Theorem.**
+>
+> - For $`p=2`$ the statement is true for $`m=1,2,3,5`$ and false for every other $`m`$. For $`m\ge6`$ a group of order $`2^{f(m)-\lfloor m/6\rfloor}`$ is enough.
+> - For $`p\gt m`$ the statement is true. For odd $`p`$ it is also true for $`m\le5`$.
 
-> **Theorem.** This abelian group is a minimum cover exactly for $`m=1,2,3,5`$. For $`m=4`$ the minimum order is $`2^7`$, while $`f(4)=8`$. For $`m\ge6`$ some cover has order $`2^{f(m)-\lfloor m/6\rfloor}`$.
+We do not settle odd $`p\le m`$ with $`m\ge6`$. A [recent preprint](https://arxiv.org/abs/2611.34205) would add $`p=5`$, $`m=6`$ to the true cases.
+
+## Earlier work on the general question
+
+The same paper asks in Question 7.2 whether every set of abelian $`p`$-groups has an abelian minimum cover. **That was answered before us.** The [`yachi/lean-playground` repository](https://github.com/yachi/lean-playground/commit/7f8fe60817bbf468b6f15fbadc0479735148366a) gave a counterexample with a Lean proof on 6 November 2026. Its set is $`C_8`$, $`C_4\times C_4`$ and $`C_2^4`$, which fit in a group of order 64 but in no abelian group of order below 128. That repository does not discuss the set of all abelian groups of order $`p^m`$.
 
 ## Idea
 
-- Start with the maps $`t\mapsto at+b`$ on $`\mathbb Z/2^q`$, where $`a`$ is one of $`\pm1`$, $`\pm(1+2^{q-1})`$. Attach a coordinate in $`\mathbb Z/4`$ that has the same parity as $`b`$. This group has order $`2^{q+3}`$.
-- The translation $`t\mapsto t+1`$ gives a cyclic group of order $`2^q`$. The reflections $`t\mapsto b-t`$ allow both a copy of $`C_2^4`$ and a copy of $`C_4\times C_4`$. An abelian group with these three subgroups has order at least $`2^{q+4}`$.
-- For all abelian groups of order $`2^m`$ we split the cyclic factors of the abelian cover into groups of four and replace $`\lfloor m/6\rfloor`$ of these by the group above. No abelian group of order $`2^m`$ is large in all four places at once, so nothing is lost.
-- For $`m=5`$ a cover of order $`2^9`$ would be a product of $`C_{32}`$ and $`C_2^5`$. The possible groups of this kind have no subgroup $`C_8\times C_4`$.
-
-For odd primes the special case on Cameron's page remains open.
+- Start with the maps $`t\mapsto at+b`$ on $`\mathbb Z/2^q`$, where $`a`$ is one of $`\pm1`$, $`\pm(1+2^{q-1})`$. Attach a coordinate in $`\mathbb Z/4`$ that has the same parity as $`b`$. This group has order $`2^{q+3}`$. It contains $`C_{2^q}\times C_2`$, $`C_4\times C_4`$, $`C_4\times C_2^2`$ and $`C_2^4`$. An abelian group with these subgroups has order at least $`2^{q+4}`$.
+- For $`q=4`$ these subgroups, with $`C_{16}`$ and $`C_8\times C_2`$ inside the first, include all five abelian groups of order 16.
+- For $`m\ge6`$ we split cyclic factors of the abelian cover into groups of four and replace $`\lfloor m/6\rfloor`$ of these by the group above. No abelian group of order $`2^m`$ is large in all four places at once, so nothing is lost.
+- For $`m=5`$ and $`p=2`$, a cover of order $`2^9`$ would be a product set $`PE`$ of subgroups $`P\cong C_{32}`$ and $`E\cong C_2^5`$ that share two elements. No group of this form has a subgroup $`C_8\times C_4`$.
+- For $`p\gt m`$ we show that a cover $`G`$ has a normal subgroup $`N`$ of order $`p^m`$ and exponent $`p`$. The quotient $`G/N`$ still contains a copy of $`C_{p^{i-1}}^{\lfloor m/i\rfloor}`$ for every $`i\ge2`$, and induction gives the bound.
 
 ## Proof and checks
 
