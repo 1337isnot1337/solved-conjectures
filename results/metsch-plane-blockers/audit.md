@@ -6,7 +6,7 @@
 
 ## Prior work
 
-Searches on 27 December 2026 covered arXiv, the forward citations of the source, DataCite and the registries in the [venue list](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/prior-art-venues.md). None gave a proof of the exact statement. These are the closest records.
+Searches on 27 December 2026 covered arXiv, the forward citations of the source, DataCite and the registries in the [venue list](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/prior-art-venues.md). None gave a proof of the exact statement. One of the reviewing sessions repeated the search on its own, with the notation $`T_q(6,3,2)`$ and $`C_q(6,4,3)`$, the formula, its small values and the [journal version of the source](https://doi.org/10.1007/s10623-025-01678-w). It found no earlier solution either. These are the closest records.
 
 - Cody Chambers determines [other $`q`$-covering numbers](https://doi.org/10.5281/zenodo.24636253), namely $`C_q(3m-1,2m-1,2)`$ for $`m\ge3`$. They do not include $`C_q(6,4,3)`$.
 - A Zenodo deposit edited by Michael Braun, [10.5281/zenodo.25338526](https://doi.org/10.5281/zenodo.25338526), is restricted. A search engine excerpt of its former description says that 115 lines are not enough for $`q=2`$, leaving the range 116 to 122. We could not read the deposit.
