@@ -24,7 +24,7 @@ for name in "${prior[@]}"; do
 done
 
 modules=(GrekosExactDefs GrekosExactBands GrekosExactCover GrekosExactIsolation
-         GrekosExactMark GrekosExactLimit GrekosExactOrder
+         GrekosExactMark GrekosExactLimit GrekosExactOrder GrekosExactLeast
          GrekosFourMoments GrekosFourCarries GrekosFourResets
          GrekosSixLift GrekosSixSample GrekosSixGuard)
 for name in "${modules[@]}"; do
@@ -35,6 +35,7 @@ done
 
 cat >Audit.lean <<'LEAN'
 import GrekosExactOrder
+import GrekosExactLeast
 import GrekosFourMoments
 import GrekosFourResets
 import GrekosSixLift
@@ -198,6 +199,41 @@ example {A : Set ℕ} {c : ℕ} : Protected 5 A c ↔
   rintro h _ ⟨_, ⟨u, hu, v, hv, rfl⟩, w, hw, rfl⟩
   rw [← add_assoc, ← add_assoc]
   exact h u hu v hv w hw
+
+section LeastChecks
+variable {A : Set ℕ} {b : ℕ}
+
+example (zero : 0 ∈ A) (one : 1 ∈ A) (full : h • A = Set.univ) (hb : 1 < b) :
+    (h * b) • (A \ {b}) = Set.univ :=
+  delete_full zero one full hb
+
+example (hh : 2 ≤ h) (gaps : (h • (A \ {b}))ᶜ.Infinite)
+    (F : Finset ℕ) (many : h ≤ F.card)
+    (safe : ∀ c ∈ F, c ∈ A \ {b} ∧ Protected h A c) :
+    ((h-1) • A)ᶜ.Infinite :=
+  lower_omissions hh gaps F many safe
+
+example (hh : 3 ≤ h) (zero : 0 ∈ A)
+    (marks : {b : ℕ | b ∈ A ∧ 1 < b ∧ Protected h A b ∧
+      ((2*h-2) • (A \ {b}))ᶜ.Infinite}.Infinite) :
+    ∀ k < h, (k • A)ᶜ.Infinite :=
+  least_of_protected hh zero marks
+
+example (hh : 3 ≤ h) (gap : GapExtension h) :
+    ∃ A : Set ℕ, 0 ∈ A ∧ 1 ∈ A ∧ h • A = Set.univ ∧
+      (∀ k < h, (k • A)ᶜ.Infinite) ∧
+      {b : ℕ | b ∈ A ∧ 1 < b ∧ Protected h A b ∧
+        ((2*h-2) • (A \ {b}))ᶜ.Infinite ∧ (h*b) • (A \ {b}) = Set.univ}.Infinite :=
+  least_limit hh gap
+
+example (gap : GapExtension 6) :
+    ∃ A : Set ℕ, 0 ∈ A ∧ 1 ∈ A ∧ (6 : ℕ) • A = Set.univ ∧
+      (∀ k : ℕ, k < 6 → (k • A)ᶜ.Infinite) ∧
+      {b : ℕ | b ∈ A ∧ 1 < b ∧ (∀ x ∈ (4 : ℕ) • A, b+x ∉ (5 : ℕ) • (A \ {b})) ∧
+        ((10 : ℕ) • (A \ {b}))ᶜ.Infinite ∧ (6*b) • (A \ {b}) = Set.univ}.Infinite :=
+  least_limit (h := 6) (by decide) gap
+
+end LeastChecks
 
 end OrderChecks
 
@@ -559,10 +595,10 @@ for name in "${modules[@]}"; do
     if [[ "$name" == GrekosSixGuard ]]; then ns=GrekosSix.Guard; fi
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$name.lean" >>Audit.lean
 done
-test "$(grep -c '^example ' Audit.lean)" -eq 65
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 53
+test "$(grep -c '^example ' Audit.lean)" -eq 70
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 57
 "${check[@]}" Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 53
-echo 'Checked 53 theorem signatures, twelve additional statement checks and 53 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 57
+echo 'Checked 57 theorem signatures, thirteen additional statement checks and 57 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"
