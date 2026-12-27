@@ -1,5 +1,11 @@
 # History
 
+## 27 December 2026 — Sharp graph packing bounds
+
+[Żak’s size and maximum-degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) holds for all sufficiently large orders, with a unique obstruction at the next integer. A companion theorem identifies all equality cases for a size bound attained at square degree deficits. The known small counterexample still excludes the all-orders statement.
+
+The [Kaul–Reiniger classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) give all failures at the two thresholds in Questions 6 and 7. The paper also gives a counterexample to the logarithmic degree-sum test and a criterion for extending prescribed placements. The general Bollobás–Eldridge–Catlin problem remains open.
+
 ## 26 December 2026 — Lean proof of the Ackelsberg–Richter common-radius obstruction
 
 A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
