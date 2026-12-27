@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Conventional powers of nonnegative matrices
+
+The [critical exponent proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give the sharp threshold under scaled row diagonal dominance and when each nonloop directed cycle misses at most two vertices in orders six and higher. The unrestricted [question about conventional powers](https://github.com/1337isnot1337/solved-conjectures/issues/1587) remains open.
+
 ## 27 December 2026 — Clique saturation under a maximum degree bound
 
 OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
