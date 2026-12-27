@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 483 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 142 none
+**Lean proofs of the 483 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 141 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -89,7 +89,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **95.** [Erdős–Révész on centres of covered cubes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/README.md) | ⬜ | **312.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ✅ |
 | **96.** [Erdős on sampling at the vertices of a regular polygon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) | ✅ | **313.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 |
 | **97.** [Csáki–Erdős–Révész on ranked excursions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md) | ⬜ | **314.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ✅ |
-| **98.** [Erdős’s interpolation length problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) | ⬜ | **315.** [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | ⬜ |
+| **98.** [Erdős’s interpolation length problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) | ⬜ | **315.** [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | ✅ |
 | **99.** [Erdős–Ney on one-sided random intervals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md) | ⬜ | **316.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ |
 | **100.** [Erdős and Balog on distinct circumradii](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md) | ⬜ | **317.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ✅ |
 | **101.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **318.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | 🟡 |

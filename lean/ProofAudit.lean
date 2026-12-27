@@ -18303,7 +18303,12 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `BestMarbachStonesWanless.latinSquare_covers_congruence,
+    `BestMarbachStonesWanless.card_covers_congruence,
+    `BestMarbachStonesWanless.latinHypercube_covers_congruence,
+    `BestMarbachStonesWanless.card_covers_eq_card_transversals,
+    `BestMarbachStonesWanless.isLatinSquare_add]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
