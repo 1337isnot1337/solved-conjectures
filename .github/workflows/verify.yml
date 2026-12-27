@@ -843,6 +843,15 @@ jobs:
       - name: Check determinants on subgroups of free groups
         if: ${{ !contains(steps.scope.outputs.skip, ',v3208,') }}
         run: python3 -I -B results/free-pro-p-perfect-automorphisms/check_determinants.py
+      - name: Check unimodality of pure O-sequences by codimension
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3279,') }}
+        working-directory: results/pure-o-unimodality
+        run: |
+          python3 -I -B -O check_codim13.py
+          g++ -std=c++17 -O3 -march=native -fopenmp -Wall five_variables.cpp -o "$RUNNER_TEMP/five-variables"
+          "$RUNNER_TEMP/five-variables" 1 1 4 | tee "$RUNNER_TEMP/five-variables.txt"
+          grep -q "impossible, 88792 classes, 26252151 joins" "$RUNNER_TEMP/five-variables.txt"
+          "$RUNNER_TEMP/five-variables" 1 0 4 | grep "possible, for example"
       - name: Check the examples of non-unimodal level algebras
         if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
         run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
@@ -2605,6 +2614,9 @@ jobs:
       - name: Check intersecting families with distinct set sizes
         if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
         run: python3 -I -B results/distinct-size-fractional-families/check_construction.py
+      - name: Check shattered matchings in small maximal intersecting families
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3328,') }}
+        run: python3 -I -B results/shattered-matchings/check_small.py
       - name: Check symmetric tournament matrices with few labels and rational linear functions
         if: ${{ !contains(steps.scope.outputs.skip, ',v3238,') }}
         env:
@@ -2619,6 +2631,9 @@ jobs:
           python3 -I -B results/metsch-plane-blockers/small_fields.py colorings3
           python3 -I -B results/metsch-plane-blockers/small_fields.py colorings2
           python3 -I -B results/metsch-plane-blockers/small_fields.py lines2
+      - name: Check the half-conics for square-complementary graphs with large chromatic number
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3259,') }}
+        run: python3 -I -B results/squco-chromatic-number/check.py
       - name: Check exact rational Banach-space Tverberg constructions for Polyanskii Open Problems 27 and 29
         if: ${{ !contains(steps.scope.outputs.skip, ',v3179,') }}
         run: python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py
