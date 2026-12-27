@@ -42,3 +42,8 @@ The search used both paper titles, the arXiv and DOI identifiers, author combina
 * Both repository branches were checked through [main](https://github.com/1337isnot1337/solved-conjectures/tree/689ccefa97d01c786b311e03c09cdbfd6462e62c) and [research](https://github.com/1337isnot1337/solved-conjectures/tree/bf27b7510fc0f899e8d4fec932b6f23f1e1f7ef8), along with open and closed issues and pull requests. [Erdős 810](https://github.com/1337isnot1337/solved-conjectures/issues/879) asks how dense an $n$ by $n$ array on at most $n$ symbols can be if every complete two-by-two subarray is rainbow. The [two-by-four](https://github.com/1337isnot1337/solved-conjectures/issues/3074) and [three-by-four](https://github.com/1337isnot1337/solved-conjectures/issues/3072) projects concern balanced complete graphs. None asks for the host classification proved here.
 
 This search found no earlier full resolution. [OpenAlex](https://openalex.org/W3034471218) reported three citations but rate-limited the requests for the list. Conjectures.io and some supplemental DataCite requests timed out. Some institutional pages were unavailable. A negative search does not establish priority.
+
+## Display revision
+
+The [reviewed proof](https://github.com/1337isnot1337/solved-conjectures/blob/6ff62ed261d29906b12b074ba7590da90751b86e/research/cho-rainbow-rectangles/PROOF.md) used six TeX row separators at the ends of lines. The present version moves them to the starts of the next lines so that GitHub renders them correctly. Reversing just these moves recovers the reviewed file byte for byte. The display revision has SHA-256
+`b90c7f4054078cc3745489e471397e66cbce93c1f615e91c95740f44c327a72c`.

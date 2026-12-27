@@ -34,8 +34,8 @@ In row $`O_x`$ put
 ```math
 L_i=A_{x+i},\qquad E_h=B_{x+h},\qquad
 R_j=\begin{cases}
-D_h & \text{if }j=2x+h\text{ for some }0\le h<2t,\\
-B_{j-x} & \text{otherwise}.
+D_h & \text{if }j=2x+h\text{ for some }0\le h<2t,
+\\ B_{j-x} & \text{otherwise}.
 \end{cases}
 ```
 The index $h$ is unique when it exists. In row $`S_s`$ put
@@ -52,8 +52,8 @@ For rows $`O_x,S_s`$ choose a fixed point $h$ of $`\sigma_s`$. The three columns
 ```math
 \begin{array}{c|ccc}
  & E_h & L_{x+h-s} & R_{2x+h}\\ \hline
-O_x & B_{x+h} & A_{2x+h-s} & D_h\\
-S_s & D_h & B_{x+h} & A_{2x+h-s}
+O_x & B_{x+h} & A_{2x+h-s} & D_h
+\\ S_s & D_h & B_{x+h} & A_{2x+h-s}
 \end{array}
 ```
 Each of these three symbols is used once in each row here. No other column in these rows contains any of them. Selecting whole columns cannot give them all exactly once.
@@ -65,11 +65,11 @@ Each of these three symbols is used once in each row here. No other column in th
 For $m=5$ take the following array. Each digit is one symbol.
 ```math
 \begin{array}{c|ccccc|ccccc}
-S_0&0&6&7&8&9&5&1&2&3&4\\
-S_1&8&2&5&6&7&4&0&1&9&3\\
-O_2&2&3&4&0&1&7&8&9&5&6\\
-O_3&3&4&0&1&2&8&9&5&6&7\\
-O_4&4&0&1&2&3&9&5&6&7&8
+S_0&0&6&7&8&9&5&1&2&3&4
+\\ S_1&8&2&5&6&7&4&0&1&9&3
+\\ O_2&2&3&4&0&1&7&8&9&5&6
+\\ O_3&3&4&0&1&2&8&9&5&6&7
+\\ O_4&4&0&1&2&3&9&5&6&7&8
 \end{array}
 ```
 Each row contains all ten symbols and the entries in each column are distinct. Call $`0,\ldots,4`$ low and $`5,\ldots,9`$ high. Two left columns share a low symbol, since each has at least three. Two right columns similarly share a high symbol. Each of the first two left columns contains every low symbol except 1, and each right column contains a low symbol other than 1. Each of the three remaining left columns contains two high symbols whose difference is $`\pm2`$ modulo five. The high symbols missing in any right column are contained in a consecutive pair modulo five. So every left column meets every right column.
