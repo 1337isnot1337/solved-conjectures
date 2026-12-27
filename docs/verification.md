@@ -1,5 +1,7 @@
 # Verification
 
+The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results without Lean verification.
+
 The [composant proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/checks.md) have independent internal mathematical reviews covering the winding argument, returns in finite trees, uniform growth and the order of an orbit. These are written proofs without Lean verification.
 
 The [direct submission review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) records the scope of Lean proofs submitted on GitHub and their overlap with accepted Prove2Me submissions.
