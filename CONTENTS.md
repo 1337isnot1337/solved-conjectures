@@ -566,6 +566,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | For every digit law the entropy dimension survives bad approximation. A specified approximation constant has a sharp first-order cost. With bounded digit-count errors a Brownian eigenvalue gives a second cost. The proof also treats self-similar sets of full affine span under the open set condition. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) · [Fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) · [Joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) · [Local covers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) |
 
+## Pointwise normality in arbitrary real bases
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Pointwise normality in arbitrary real bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/README.md) | The greedy orbit is normal for any fixed target base greater than one under the Hochman–Shmerkin spectral hypothesis or for an ergodic measure of positive entropy in a multiplicatively independent real base. Includes self-similar measures with overlaps and an incommensurable contraction. | Not formalized | [Scenery](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/PROOF.md) · [Positive entropy](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/HOST.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/SOURCES.md) |
+
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
 | Result | Scope | Lean status | Evidence |
