@@ -39,8 +39,7 @@ where binomial coefficients outside their usual range of lower indices vanish. O
 
 **Theorem 2.** For all the parameters above,
 ```math
- \max_{0\le i\le r}c_i\ \le\ g\ \le\
- c_0+\sum_{i=1}^r\max\{0,c_i-c_{i-1}\}.
+ \max_{0\le i\le r}c_i\ \le\ g\ \le\ c_0+\sum_{i=1}^r\max\{0,c_i-c_{i-1}\}.
  \tag{2}
 ```
 In particular the two sides coincide for a weakly unimodal sequence.
