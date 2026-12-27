@@ -60,14 +60,14 @@ theorem region_sub (q : V) (e : ℕ) (B : Finset V) : region q e B ⊆ insert q 
   · exact subset_insert _ _
   exact Subset.rfl
 
-private def before (A : Finset V) (r : V → ℕ) (k : ℕ) := A.filter fun x => r x < k
+def before (A : Finset V) (r : V → ℕ) (k : ℕ) := A.filter fun x => r x < k
 
-private theorem move_cut (base : Cut U A ∅ W p q r) {k : ℕ} (le : k ≤ r p) :
-    Cut U (A \ before A r k) (before A r k) W p q (fun x => r x - k) ∧
-      HasPath U (before A r k) := by
+/-- Restriction to an initial segment leaves two ordered paths. -/
+theorem path_parts (path : PathOrder U A r) {k : ℕ} (le : k ≤ A.card) :
+    (A \ before A r k).card = A.card - k ∧
+    PathOrder U (A \ before A r k) (fun x => r x - k) ∧
+      PathOrder U (before A r k) r := by
   let B := before A r k
-  have path := base.path
-  have last := base.last
   have ba : B ⊆ A := filter_subset _ _
   have cb : B.card = k := by
     refine (card_bij (t := range k) (fun x _ => r x)
@@ -81,11 +81,11 @@ private theorem move_cut (base : Cut U A ∅ W p q r) {k : ℕ} (le : k ≤ r p)
   have atRank (x : V) : x ∈ A \ B ↔ x ∈ A ∧ k ≤ r x := by
     simp [B, before]
     grind
-  have hp : p ∈ A \ B := (atRank _).mpr ⟨base.hp, le⟩
   have part : PathOrder U (A \ B) (fun x => r x - k) := by
     constructor
     · intro x hx
       have := path.lt x (mem_sdiff.mp hx).1
+      have := ((atRank x).mp hx).2
       omega
     · intro j hj
       obtain ⟨x, hx, eq⟩ := path.onto (k+j) (by omega)
@@ -98,11 +98,30 @@ private theorem move_cut (base : Cut U A ∅ W p q r) {k : ℕ} (le : k ≤ r p)
       obtain ⟨ua, lu⟩ := (atRank _).mp hu
       obtain ⟨va, lv⟩ := (atRank _).mp hv
       exact path.next u ua v va (by omega)
+  refine ⟨ca, part, ?_⟩
+  change PathOrder U B r
+  refine ⟨fun x hx => ((mem_filter.mp hx).2 : r x < k).trans_eq cb.symm, ?_,
+    fun u hu v hv => path.inj u (ba hu) v (ba hv),
+    fun u hu v hv => path.next u (ba hu) v (ba hv)⟩
+  intro j hj
+  obtain ⟨x, hx, eq⟩ := path.onto j (by omega)
+  exact ⟨x, mem_filter.mpr ⟨hx, eq.trans_lt (hj.trans_eq cb)⟩, eq⟩
+
+private theorem move_cut (base : Cut U A ∅ W p q r) {k : ℕ} (le : k ≤ r p) :
+    Cut U (A \ before A r k) (before A r k) W p q (fun x => r x - k) ∧
+      HasPath U (before A r k) := by
+  let B := before A r k
+  have ba : B ⊆ A := filter_subset _ _
+  have last := base.last
+  have hp : p ∈ A \ B := mem_sdiff.mpr ⟨base.hp, fun h =>
+    Nat.not_lt_of_le le (mem_filter.mp h).2⟩
+  obtain ⟨ca, part, first⟩ := path_parts base.path (show k ≤ A.card by omega)
   refine ⟨⟨base.sym, base.loopless, part, hp, ?_, sdiff_disjoint,
     disjoint_of_subset_left sdiff_subset base.aw, disjoint_of_subset_left ba base.aw,
     fun h => base.qa (sdiff_subset h), fun h => base.qa (ba h), base.qw, ?_, ?_,
-    fun _ h => base.gate _ (sdiff_subset h)⟩, r, ?_⟩
+    fun _ h => base.gate _ (sdiff_subset h)⟩, r, first⟩
   · change r p - k + 1 = (A \ B).card
+    change (A \ B).card = _ at ca
     omega
   · intro x
     rcases base.cover x with hx | hx | hx | hx
@@ -114,13 +133,6 @@ private theorem move_cut (base : Cut U A ∅ W p q r) {k : ℕ} (le : k ≤ r p)
     exact .inr (.inr (.inr hx))
   · intro x hx y hy edge
     exact (mem_sdiff.mp hp).2 ((base.gate x (ba hx) y hy edge) ▸ hx)
-  · change PathOrder U B r
-    refine ⟨fun x hx => ((mem_filter.mp hx).2 : r x < k).trans_eq cb.symm, ?_,
-      fun u hu v hv => path.inj u (ba hu) v (ba hv),
-      fun u hu v hv => path.next u (ba hu) v (ba hv)⟩
-    intro j hj
-    obtain ⟨x, hx, eq⟩ := path.onto j (by omega)
-    exact ⟨x, mem_filter.mpr ⟨hx, eq.trans_lt (hj.trans_eq cb)⟩, eq⟩
 
 /-- Choose a nonempty prefix with the requested capacity, and keep the
 cut obtained by returning the last vertex of that prefix to the path. -/
