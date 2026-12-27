@@ -41,3 +41,21 @@ The subsequent transfer to $\mathrm{Sp}_8$ was read separately on 27 December. T
 ## Reproduction of the exceptional calculation
 
 The standalone checker passed on 27 December with the source hash above and SHA-256 output digest `7797b81898d78107cefbe5c3271577e6ba30c9b15e870370f8a518516905df2f`. It found 32278 nonzero Gram entries. The four mixed tensors had respectively zero, four, zero and zero nonzero entries before reduction. All four were in the required spans. The four remaining pairings vanished before reduction. A second implementation during the search used a change of basis between the ordered products of raising and lowering operators in place of the Gram matrix. It produced the same vanishing tests.
+
+## The remaining vector cover
+
+On 27 December the first reader checked the final rank-four construction with proof digest `3d0788eb3d83ca41af0415dea6bcfeeccca12cb094f7479ad5f8f03d42459c6f` and script digest `0d49d4cb33e84ed63de8d9fffc14228cc27c50ee128dcc7c7c321244b0a50a80`. The reader checked the two kinds of simple-root strings, the two spin orbits giving 32 additional copies in the socle, and the separation of weight zero from the spin parameters. The static review included the contraction over the common target, opposition on the left input, the lowest times highest test and cancellation leaving 240 copies of the Steinberg dimension. The reader agreed with the corollary on simple factors and iteration to all Frobenius kernels after checking the scope of the cited results in type $A$ and rank two. No blocking gap was found, assuming the outputs of the calculations and the earlier group-theoretic inputs. The reader did not rerun the scripts.
+
+An independent reader also checked the final step in the consolidated proof at digest `7533cefc37f362b1074666391a4e984a163a363de49eac33b2245bf44551edfa`. Given the individual cases, the reader agreed with the simple-type list, induction over the Frobenius kernels and the argument for direct products.
+
+## Reproduction of the four added summands
+
+The final checker passed with assertions enabled on 27 December 2026. Its SHA-256 was `0d49d4cb33e84ed63de8d9fffc14228cc27c50ee128dcc7c7c321244b0a50a80` and the output digest was `b3e5394e13b50901c17063ff55859b006b4d071648b9fa1417ce902a9f75e2e0`. The two sets of maps both had ranks 1, 2 and 4 on the three tested spaces and nonzero spin parameter. All three pairings involving spin vanished. The remaining pairing had 171 entries. The four corrections had 145, 133, 172 and 147 entries. Their sum over the field of two elements cancelled the pairing entry by entry. Only the heading in the vector-cover argument changed after the review.
+
+The earlier checks passed in the same characteristic, with these SHA-256 output digests.
+
+* Rank three gave projection rank 64, map rank 384 and zero Gram matrix. The digest was `163ddb9c5c0321ae315cd3c17cf7b0e0249973de285826b4c451e7a99342889f`.
+* The two separate families for the short-root kernel gave socle ranks 1 and 3, 1 respectively, with zero Gram pairings within each family. The digest was `290ed404ec52b72d4705875b043e38e004952b0d97928cd4aaecbcb334eb766d`.
+* The vector sector gave both alternating identities, both vanishing bracket contractions and the required endpoint ranks. The digest was `bd46e738294ad6fc08c78b852407ff5e809c7f3c3fdf8ac60754cf1d5ca8f494`.
+
+See also the [separate source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/application-review.md) for the two deductions about tilting modules.

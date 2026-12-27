@@ -28,3 +28,15 @@ The reviewed results have written proofs, with exact calculations in the excepti
 - For a simple group of Coxeter number $h$, Theorem 1.2.1 of <https://arxiv.org/abs/2209.04675> covers $p\ge 2h-4$. Donkin and Geranios finished rank two with a subquotient of a tilting module for $G_2$ in characteristic two, <https://arxiv.org/abs/2606.23954>.
 
 The 27 December screen searched the two repository branches and the issue and pull request history by name, Frobenius kernel, projective indecomposables, tilting and arXiv identifiers. The papers above and their available forward citations, DataCite, Hexagon, Palomar, the Omega problem texts, Principia Math, Mathlib and the other proof registries checked yielded no resolution for these cases at this prime. The Open Math Agents statement <https://github.com/lefttosolve2/open-math-agents/blob/1f7396065144b85423a68e19d70aba3a2991d3a5/statements/arxiv-2609.13483.lean> concerns the Levi coefficient identity in §5.2. The original publisher copy, some citation records and Conjectures.io were unavailable. The screened records do not establish priority.
+
+## The final vector cover
+
+The proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/stable-vector.md> uses four additional projective summands to construct two mutually orthogonal injections. Its quotient supplies the missing vector cover. Run `python3 research/humphreys-verma/check_stable.py` with Python 3.10 or later and assertions enabled. It imports the three other scripts for types $D_4$ and $F_4$.
+
+Together the six constructions apply in types $B_3,C_3,B_4,C_4,D_4,F_4$. Using the results in type $A$ through $A_4$ from <https://arxiv.org/pdf/2609.13483#page=8> and the rank-two results in <https://arxiv.org/pdf/2606.23954#page=14>, the conclusion holds for every Frobenius kernel in characteristic two when every simple factor has rank at most four. This is a partial result on the general conjecture.
+
+## Two consequences for tilting modules
+
+For $\mathrm{Sp}_6$ at this prime, the argument at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/sp6-tilting.md> gives the prescribed tilting lifts at every height. It uses the small weights in a Frobenius contraction to split off two projectives over the rational group.
+
+For $\mathrm{Spin}_9$ the comparison at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/et.md> gives an example at each height where all first extension groups in the individual-weight criterion of Bendel, Nakano, Pillen and Sobaje vanish but the tilting module splits on the kernel. The [source and review notes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/application-review.md) identify the earlier results used in these deductions.

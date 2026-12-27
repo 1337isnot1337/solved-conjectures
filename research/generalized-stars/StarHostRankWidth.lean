@@ -12,7 +12,7 @@ namespace Stars
 
 variable {m t u : ℕ}
 
-private theorem choose_growth {a b l : ℕ} (fit : a+l ≤ b+1) (k : ℕ) :
+theorem choose_growth {a b l : ℕ} (fit : a+l ≤ b+1) (k : ℕ) :
     (a+l).choose (k+1) ≤ a.choose (k+1) + l * b.choose k := by
   induction l with
   | zero => simp
@@ -24,7 +24,7 @@ private theorem choose_growth {a b l : ℕ} (fit : a+l ≤ b+1) (k : ℕ) :
 
 /-- Shifting l consecutive first differences up by h changes their sum
 by at most l h times an upper bound on the second difference. -/
-private theorem choose_shift {a b h l d : ℕ} (shift : b = a+h) (fit : b+l ≤ d+2) (k : ℕ) :
+theorem choose_shift {a b h l d : ℕ} (shift : b = a+h) (fit : b+l ≤ d+2) (k : ℕ) :
     (b+l).choose (k+2) + a.choose (k+2) ≤
       (a+l).choose (k+2) + b.choose (k+2) + l*h*d.choose k := by
   induction l with
