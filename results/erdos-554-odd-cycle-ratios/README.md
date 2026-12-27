@@ -1,26 +1,40 @@
 # Erdős–Graham odd-cycle ratios
 
-[Tracking issue 1454](https://github.com/1337isnot1337/solved-conjectures/issues/1454) · [Problem 554](https://www.erdosproblems.com/554) · [Triangle lower bound](triangle.md) · [Five-cycle upper bound](five.md) · [Audit](audit.md) · [Exact small checks](verify.py)
+[Erdős problem 554](https://www.erdosproblems.com/554) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1454) · [Alternating records](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating.md) · [Original triangle proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/triangle.md) · [Five-cycle bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/five.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/verify.py)
 
-**Partial results, written proofs with author checks.** For all sufficiently large $`k`$ the triangle Ramsey number is at least $`(c\sqrt{k}/(\log k)^3)^k`$ for some constant $`c>0`$. Consequently
+**Partial results.** For a fixed odd cycle of length at least seven, its Ramsey number divided by the triangle Ramsey number tends to zero as the number of colours grows. The five-cycle case remains open.
+
+## Triangle lower bound
+
+The [alternating records argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating.md) gives an absolute $`c>0`$ such that for every sufficiently large $`k`$,
+
+```math
+ R_k(K_3)\ge\left(c\sqrt{\frac{k}{\log k}}\right)^k.
+```
+
+This improves the base by a factor of order $`\sqrt{\log\log k}`$ over [Theorem 1 of Note II in Juan Soriano's project](https://github.com/juankysoriano/erdos-554-adaptive/blob/0311d1481655f82a576c2119fb5b82475e04aa46/paper/iterated.tex). We use its Theorem 2 when two palettes differ in many colours.
+
+A history records when each colour first appears. An outside vertex can guess that time from the preceding history. The two endpoints of an edge in that colour have identical histories until the earlier occurrence, so a guess at that occurrence cannot also hit the later one. For nearby palettes we alternate short records on the two histories. Each record chooses the next prediction schedule on the opposite side. If a schedule fails, the preceding record belongs to a list on which the other player can force a hit. See the [source and review notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating-audit.md).
+
+## Odd cycles
+
+The [original triangle bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/triangle.md) with base $`c\sqrt{k}/(\log k)^3`$ already suffices for
 
 ```math
  \lim_{k\to\infty}\frac{R_k(C_{2\ell+1})}{R_k(K_3)}=0
- \qquad\text{for every fixed }\ell\ge3 .
+ \qquad\text{for every fixed }\ell\ge3.
 ```
 
-The additional case is the seven-cycle. The five-cycle remains open here. This package does not claim a new resolution of [Erdős 183](https://www.erdosproblems.com/183), whose superexponential growth question was answered by OpenAI.
-
-The construction remembers when a colour first appears. A vertex in another block can base a guess of that time on the preceding history. Two endpoints of an old edge of that colour have identical histories up to the earlier occurrence, so a guess cannot hit both. This extra information lets a short list be covered adaptively.
-
-For the five-cycle we also obtain
+The additional case there was the seven-cycle. OpenAI had already answered the superexponential growth question in [Erdős 183](https://www.erdosproblems.com/183). For the five-cycle, a [random ordering argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/five.md) gives
 
 ```math
  R_k(C_5)\le 1+10^6 k^4\sqrt{k!}\exp(12\sqrt k).
 ```
 
-This removes an exponential loss in the previous upper bound. A random ordering uses two-edge walks whose last edge belongs to no triangle of its colour. The comparison with the triangle lower bound still has a polylogarithmic gap in the bases.
+The two current bounds leave a factor of order $`\sqrt{\log k}`$ between their bases.
 
-Both proofs are analytic. Run `python3 -I -O -B verify.py` from this directory to check all 987 nonempty lists of up to three summaries in the specified three-time example, and all 5,778 pairs and 204,156 triples of an explicit colouring of 108 histories. The script also tests the neighbourhood and witness properties on all 13,922 labelled six-vertex graphs containing no five-cycle. There is no independent review.
+## Verification
 
-**Lean status:** full for the partial results above. [`Erdos554OddCycleRatios.lean`](../../lean/Conjectures/Erdos554OddCycleRatios.lean) and its submodules prove the triangle bound, the ratio limit and the five-cycle bound with only the standard axioms and no assumed theorem. The five-cycle ratio remains open. See the [formalization scope](FORMALIZATION.md).
+[Lean](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/FORMALIZATION.md) proves the original triangle bound, the ratio limit for fixed odd lengths at least seven and the five-cycle upper bound. See the [original audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/audit.md). The stronger triangle bound by alternating records has a reviewed written proof. The Lean statements cover the earlier estimates.
+
+Run `python3 -I -O -B verify.py` in this directory. The [script](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/verify.py) compares prediction strategies and binary trees on all lists of records of widths $`(4,2,2)`$ and $`(2,3,2)`$. It also checks 987 nonempty lists in the original example, 5,778 pairs and 204,156 triples of a colouring of 108 histories, and the neighbourhood and witness properties on all 13,922 labelled six-vertex graphs without a five-cycle.
