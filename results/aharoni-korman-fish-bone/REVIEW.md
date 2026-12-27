@@ -11,8 +11,9 @@ Claude wrote the proof. OpenAI Codex sessions that had not worked on it read it 
 | Codex session 9 | `132646b7e301a17d8c7d83ff2b8f67d8a35a2fb08e8549156104cd6573af9077` | Whole text | No gap |
 | Codex session 2 | `132646b7e301a17d8c7d83ff2b8f67d8a35a2fb08e8549156104cd6573af9077` | Whole text | No gap |
 | Codex session 2 | `b00b7ed1d0566c7aa0df0550148db8fa440a84ea3447c8d8112468021c9abaa2` | Changes listed below | No gap |
+| Codex session 9 | `b00b7ed1d0566c7aa0df0550148db8fa440a84ea3447c8d8112468021c9abaa2` | Changes listed below | No gap |
 
-The [text they read](https://github.com/1337isnot1337/solved-conjectures/blob/98fe2bb6d4c2f599613085d6115e6dc60be81f44/research/3265-finite-width-aharoni-korman/FULL-PROOF.md) is on the research branch. The published text has SHA-256 `b00b7ed1d0566c7aa0df0550148db8fa440a84ea3447c8d8112468021c9abaa2`. It differs from the text they read in these places.
+The [text they read](https://github.com/1337isnot1337/solved-conjectures/blob/98fe2bb6d4c2f599613085d6115e6dc60be81f44/research/3265-finite-width-aharoni-korman/FULL-PROOF.md) is on the research branch. The published text has SHA-256 `e79ef116c6e9260fe794f7faa9ad61f7d48fb7c10b628d686a678428decfbbb0`. It differs from the text they read in these places.
 
 - The introduction, one paragraph of Section 1 and Section 14 credit Shan's earlier proof for countable posets.
 - One sentence in Lemma 9 says more clearly that $`\kappa`$-down-ends in $`B`$ exist.
@@ -21,6 +22,8 @@ The [text they read](https://github.com/1337isnot1337/solved-conjectures/blob/98
 - The cofinality of a cardinal is written differently.
 
 The two readers proposed the changes in Lemma 9, Lemma 19 and Proposition 27. No argument changed.
+
+After their second reading the italics in three definitions (stable, admissible, has room) were shortened so that GitHub shows the formula after them. A script confirmed that the two texts are the same once asterisks are removed.
 
 ## The question
 
