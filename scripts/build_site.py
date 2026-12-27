@@ -388,6 +388,8 @@ STATUS_LABEL_SLUGS = {
     "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
     "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
     "Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area": "univalent-positive-area-boundary",
+    "Rubel’s question on ranges and bounded univalent perturbations": "rubel-range-univalent-perturbation",
+    "Rubel’s question on entire functions bounded on a set and bounded away from zero off it": "rubel-bounded-entire",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Ortel–Schneider on radial limits of power series with bounded coefficients": "radial-limits-small-coefficients",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
