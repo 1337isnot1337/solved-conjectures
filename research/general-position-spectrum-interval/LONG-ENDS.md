@@ -33,6 +33,16 @@ The following adapts the [last cases of the degree-two proof](DEGREE-TWO.md#the-
 3. We may now assume $`|N|\ge2`$ and $`y`$ sees at most $`z`$ in $`C`$. Put $`H=C\cup\{x,y\}\cup D`$, a terminal set of order $`t`$. Orient $`C\cup\{x,y\}`$ transitively with $`y`$ a sink, and linearly order $`D`$ with neighbours of $`y`$ first, directing all edges between $`D`$ and $`y`$ towards $`y`$. This is transitive since there are no other edges between the two parts. If $`y`$ sees $`D`$, then $`H`$ is connected. No vertex is universal, since $`y`$ misses $`N`$ and the two parts apart from $`y`$ are anticomplete. Deleting a vertex of $`D`$ leaves the nonedge $`xz`$. Deleting any other vertex leaves a nonedge between $`D`$ and $`C\cup\{x\}`$. Thus the [connected terminal criterion](GPConnectedTerminal.lean) gives $`t`$.
 4. If $`y`$ misses $`D`$ and all of $`C`$, deleting $`x`$ leaves the disjoint cliques $`C,\{y\},D`$. Now $`x`$ meets $`C`$ partially and sees $`y`$, giving $`t`$. Finally suppose $`y`$ misses $`D`$ and sees precisely $`z`$ in $`C`$. For distinct $`u,v\in N`$, put $`y,x,v,z,u`$ first in an order of $`H`$. The induced paths $`y,x,v`$ and $`y,z,u`$ and $`x,v,z`$ point forward and have empty common intersection. This gives $`t`$ by the terminal ordering criterion.
 
+## Distant endpoints
+
+**Corollary.** A Hamilton path whose endpoints have distance at least seven in the original graph gives the full orientation spectrum $`[2,c(G)]\cap\mathbb Z`$. The distance here is the length of a shortest undirected path between the two specified endpoints.
+
+From each end take the shortest noncomplete initial segment. Such segments exist since the endpoints are nonadjacent. Each consists of a clique and one more vertex, hence lies within two steps of the respective endpoint. Each contains an induced three-vertex path. No vertex lies in both closed neighbourhoods of these segments, since that would give a walk of length at most six between the endpoints. Thus they are disjoint and anticomplete. Write $`U,V`$ for these segments.
+
+The preceding result covers the scores through $`c(U)+c(V)`$. For higher scores start at $`H=U\cup V`$, then enlarge $`H`$ one vertex at a time from one end of the intervening path. Each set is terminal, and the two induced paths still have disjoint closed neighbourhoods in $`G[H]`$. Hence $`c(H)`$ occurs by the [separated-path theorem](SEPARATED.md). Since the capacities start at $`c(U)+c(V)`$, end at $`c(G)`$ and increase by at most one per step, the full interval follows.
+
+[GPLongEnds.lean](GPLongEnds.lean) proves `distant_endpoints_spectrum` and `distant_endpoints_interval` with the metric hypothesis expressed as absence of any walk of length at most six between the two endpoints.
+
 ## Lean verification
 
 [GPEndSegments.lean](GPEndSegments.lean) proves `end_segments`, which rules out a missing score in the stated lower range. It uses [the case of contact with the opposite clique](GPLongContact.lean) and [the other terminal cases](GPLongCases.lean), generalizing two earlier [degree-two lemmas](GPDegreeFar.lean). Clear1nsight used OpenAI Codex for the proof and formalization. The [script](verify_interval.sh) checks the results and replays their modules.

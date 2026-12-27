@@ -18,12 +18,13 @@ For a traceable graph $`G`$ of order at least two, write $`c(G)`$ for the larges
 
 The [Lean proof](GPTwoCut.lean) permits the two vertices anywhere on a Hamilton path. Its main reductions use the [consecutive case](CONSECUTIVE-PAIR.md), extending the [triangle-free argument](ANTICOMPLETE.md), and the [endpoint case](ENDPOINT-CUT.md), which already gives the result on a Hamilton cycle. A [separated segment](HIGH.md) of the path handles a further case. A [twelve-vertex example](TWO-CUT.md#why-a-separate-argument-is-necessary) rules out all three placements in every Hamilton order.
 
-Several intermediate results are useful on their own.
+Several related criteria give the full interval.
 
 - A [vertex of degree two](DEGREE-TWO.md) suffices. The [Lean proof](GPDegreeFull.lean) allows triangles through the vertex. [Shorter proofs](DEGREE-TWO-SHORT.md) cover the triangle-free case and give an upper interval in terms of clique number.
 - A [clique in which each vertex has the same two outside neighbours](CLIQUE-EAR.md) gives examples with [unbounded minimum degree](CLIQUE-EAR.md#examples-with-unbounded-minimum-degree). This yields the [small component case](GPTwinSmall.lean).
 - A [path](PATH-COMPONENT.md) or [clique](CLIQUE-COMPONENT.md) component after deleting two vertices suffices even if the remainder consists of just that component. This includes [all components of order at most three](CLIQUE-COMPONENT.md#three-vertices).
 - The [placement lemma](SEPARATED-MIDDLE.md#placing-the-segment) applies if a path between the two deleted vertices has interior exactly one remaining component $`X`$. The [lower range](GPMiddle.lean) gives every score through $`c(V(G)\setminus X)`$, and with at least one more component the [upper range](GPDualMiddle.lean) completes the interval.
+- A [Hamilton path whose endpoints are at distance at least seven](LONG-ENDS.md#distant-endpoints) also gives the full interval. The distance is measured in the original graph.
 
 The [verification script](INTERVAL.md#lean-verification) checks the full interval conclusions, including both endpoints.
 

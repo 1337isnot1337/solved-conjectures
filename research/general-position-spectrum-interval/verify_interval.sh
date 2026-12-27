@@ -29,7 +29,7 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPDual GPDualFloor GPDualCrossing GPDualClique GPDualJoin GPDualForce GPDualMiddle
          GPLongContact GPLongCases GPEndSegments GPScatteredDefs GPScatteredGeometry GPScatteredPlacement
          GPScatteredStart GPScatteredTransfer GPScatteredReach GPScatteredJoin GPScatteredLow GPScatteredNext
-         GPScatteredGrowth GPScatteredHigh GPTwoCut)
+         GPScatteredGrowth GPScatteredHigh GPTwoCut GPLongEnds)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -55,6 +55,7 @@ import GPPathComponent
 import GPComponentSmall
 import GPDualMiddle
 import GPTwoCut
+import GPLongEnds
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -545,6 +546,19 @@ omit adj in
 example (path : HasPath U univ) (p q : V) (pq : p ≠ q)
     (cut : DisconnectedOn U ((univ.erase p).erase q)) : Interval U :=
   two_cut_interval U sym loopless path p q pq cut
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (start : r p = 0) (finish : r q + 1 = Fintype.card V)
+    (far : ∀ k ≤ 6, ¬ Walk U k p q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  distant_endpoints_spectrum U sym loopless ord p q start finish far t
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (start : r p = 0) (finish : r q + 1 = Fintype.card V)
+    (far : ∀ k ≤ 6, ¬ Walk U k p q) : Interval U :=
+  distant_endpoints_interval U sym loopless ord p q start finish far
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -556,11 +570,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 134
-test "$(grep -c '^example ' Audit.lean)" -eq 70
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 462
+test "${#modules[@]}" -eq 135
+test "$(grep -c '^example ' Audit.lean)" -eq 72
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 465
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 462
-echo 'Checked 70 conclusions and 462 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 465
+echo 'Checked 72 conclusions and 465 axiom reports.'
 leanchecker -v "${modules[@]}"
