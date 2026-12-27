@@ -250,3 +250,49 @@ Finally, increasing $`d`$ by one replaces $`C`$ by a number larger by the factor
  \frac{(2d-t+2)(2d-t+1)}{(d+1)(d-t+1)}>2,
 ```
 since $`2d-t+2>2(d-t+1)`$ and $`2d-t+1>d+1`$. Thus all the positive-degree constants are less than the value of $`C`$ at $`d=k`$, and this value is at most $`K_0`$. There are only finitely many widths for fixed $`k,t`$, which proves the common-constant assertion. ∎
+
+## 7. A nonintegral sharp constant
+
+Take $`t=2`$, $`j=1`$, $`w=5`$ and any $`k\ge9`$. We show that
+```math
+ K=3007+\frac1{35}>\binom{14}8=3003.
+```
+Here $`d=8`$, $`m=14`$ and $`\gamma=7/6`$. Let $`\mathcal B`$ consist of one seven-set $`Y`$. Take as $`\mathcal A`$ all eight-sets meeting $`Y`$ in at least two points. This excludes seven eight-sets, the complements of the six-subsets of $`Y`$. The only seven-set absent from $`\partial\mathcal A`$ is the complement of $`Y`$. The pair satisfies the intersection condition, and
+```math
+ D(\mathcal A)=\tfrac76\cdot2996-3431=\tfrac{193}3,
+ \qquad
+ 2996+\frac{193/3}{7-7/6}=3007+\frac1{35}.
+```
+
+For the upper bound take any pair in (3). Write $`R=|\partial\mathcal B|/|\mathcal B|`$, so $`R\ge7/5`$ by (7) and Section 3. Let $`\mathcal D`$ consist of the complements of the eight-sets outside $`\mathcal A`$. Put $`q=|\mathcal D|`$ and let $`p`$ count the seven-sets all of whose six-subsets lie in $`\mathcal D`$. By complementation, $`p`$ counts the missing members of $`\partial\mathcal A`$ in the full seventh layer. Subtracting $`C`$ from (3) now gives
+```math
+ \frac{143/2+p-Rq}{R-7/6},
+ \qquad
+ \tfrac76\binom{14}8-\binom{14}7=\tfrac{143}2.
+ \tag{15}
+```
+Every six-set containing all but at most one point of some member of $`\mathcal B`$ belongs to $`\mathcal D`$. In particular $`q\ge7`$, by extending a member to a seven-set and taking its six-subsets.
+
+Write $`q=\binom x6`$ for real $`7\le x\le14`$. We use the [Lovász form of Kruskal–Katona](https://arxiv.org/pdf/0806.2023#page=1). A family of $`\binom ya`$ sets of rank $`a`$, with $`y\ge a`$, has at least $`\binom y{a-1}`$ sets in its shadow. Applying this to the seven-sets counted by $`p`$ gives $`p/q\le(x-6)/7`$, also valid for $`p=0`$.
+
+If $`q\ge84=\binom96`$, then
+```math
+ Rq-p\ge\binom x6\left(\frac75-\frac{x-6}7\right)>\frac{143}2.
+```
+Indeed on $`[9,14]`$ the middle expression is a product of positive affine factors up to a positive multiplier. Its logarithm is concave, so the minimum is at an endpoint. The endpoint values are $`84\cdot34/35`$ and $`3003\cdot9/35`$. Thus (15) is negative.
+
+Suppose $`q\lt84`$. If $`\ell\le5`$, extend a member of $`\mathcal B`$ to a five-set. All six-sets meeting this five-set in at least four points lie in $`\mathcal D`$, giving $`q\ge5\binom92+9=189`$. If $`\ell=6`$, a single member gives $`q\ge1+6\cdot8=49`$. All nine six-sets containing any given member of $`\partial\mathcal B`$ belong to $`\mathcal D`$, whence $`6q\ge9|\partial\mathcal B|`$. This forces $`|\partial\mathcal B|\lt56=\binom85`$, so $`|\mathcal B|\lt\binom86`$ and $`R\ge2`$ by Kruskal–Katona. Hence $`Rq-p\ge49(2-3/7)=77`$, again enough.
+
+It remains to handle $`\ell=7`$. Here $`\partial\mathcal B\subseteq\mathcal D`$. Writing $`|\mathcal B|=\binom y7`$ gives $`y\le x`$ and $`R\ge7/(x-6)`$. For $`28=\binom86\le q\lt84`$ we have
+```math
+ Rq-p\ge f(x):=\binom x6\frac{(13-x)(x+1)}{7(x-6)}
+ \ge f(8)=90.
+```
+In fact, for $`8\le x\le9`$,
+```math
+ (\log f)'(x)=\sum_{i=0}^5\frac1{x-i}-\frac1{13-x}
+ +\frac1{x+1}-\frac1{x-6}
+ \ge\frac69-\frac14+\frac1{10}-\frac12=\frac1{60}.
+```
+
+Finally let $`q\lt28`$, so $`h=|\mathcal B|\le7`$ and $`p/q\le2/7`$. Two distinct seven-sets share at most one six-subset. Thus $`q\ge|\partial\mathcal B|\ge7h-\binom h2`$. For $`h=2,3`$ we have $`q\ge13`$ and $`R\ge6`$. For $`4\le h\le7`$ we have $`q\ge22`$ and $`R\ge4`$. Both $`13(6-2/7)`$ and $`22(4-2/7)`$ exceed $`143/2`$. For $`h=1`$ we have $`R=7`$. If $`q\ge8`$ then $`Rq-p\ge8(7-2/7)>48`$, while for $`q=7`$ we have $`p\le1`$ by Kruskal–Katona. Thus at this fixed $`R`$ the maximum in (15) occurs at $`q=7`$, $`p=1`$, as in the construction. ∎
