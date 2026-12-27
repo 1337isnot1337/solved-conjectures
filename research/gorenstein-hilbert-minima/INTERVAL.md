@@ -1,16 +1,14 @@
 # Every intermediate entry over every field
 
-OpenAI Codex and Cinna Davis, 27 December 2026 · [Issue 3260](https://github.com/1337isnot1337/solved-conjectures/issues/3260)
+OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026 · [Issue 3260](https://github.com/1337isnot1337/solved-conjectures/issues/3260)
 
-Candidate written proof. Independent review is pending.
-
-**Theorem.** Fix a field $`k`$, a socle degree $`e`$, indices $`1\le i\lt j\le\lfloor e/2\rfloor`$ and an integer $`n\ge1`$. Among standard graded Artinian Gorenstein algebras over $`k`$ with $`h_i=n`$, the possible values of $`h_j`$ form the entire integer interval from [the minimum in (1)](https://github.com/1337isnot1337/solved-conjectures/blob/11b0def8cd6c3f6895dbddd083a498c4cfb3cc23/research/gorenstein-hilbert-minima/PROOF.md) to the Macaulay upper bound $`F_{i,j}(n)`$. In particular the possible Hilbert vectors of socle degree four or five are the same over all fields.
+**Theorem.** Fix a field $`k`$, a socle degree $`e`$, indices $`1\le i\lt j\le\lfloor e/2\rfloor`$ and an integer $`n\ge1`$. Among standard graded Artinian Gorenstein algebras over $`k`$ with $`h_i=n`$, the possible values of $`h_j`$ form the entire integer interval from [the minimum in (1)](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gorenstein-hilbert-minima/PROOF.md) to the Macaulay upper bound $`F_{i,j}(n)`$. In particular the possible Hilbert vectors of socle degree four or five are the same over all fields.
 
 [R401, §6](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md) proves the interval in characteristic zero and characteristic greater than $`e`$. For upper values it interpolates at distinct field elements. Here we give a construction that works even over the field of two elements. A finite algebra with a perfect multiplication pairing takes the place of the points. Only $`h_i`$ and $`h_j`$ are being prescribed.
 
 ## 1. Reducing to interpolation
 
-For values at most $`n`$, take the monomials $`\mathcal O`$ giving the minimum in [§5 of the minimum proof](https://github.com/1337isnot1337/solved-conjectures/blob/11b0def8cd6c3f6895dbddd083a498c4cfb3cc23/research/gorenstein-hilbert-minima/PROOF.md). If that minimum equals $`n`$ use pure powers. Otherwise delete maximal monomials one at a time, increasing the number of separate pure powers to keep $`h_i=n`$. At each deletion the drop in (8) changes by at most one since its two index ranges are disjoint. It ends at zero for the empty collection. Thus (9) realizes every intervening value.
+For values at most $`n`$, take the monomials $`\mathcal O`$ giving the minimum in [§5 of the minimum proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gorenstein-hilbert-minima/PROOF.md). If that minimum equals $`n`$ use pure powers. Otherwise delete maximal monomials one at a time, increasing the number of separate pure powers to keep $`h_i=n`$. At each deletion the drop in (8) changes by at most one since its two index ranges are disjoint. It ends at zero for the empty collection. Thus (9) realizes every intervening value.
 
 For $`1\le d\le j`$, let $`B_d(s)`$ count the degree $`d`$ divisors of the first $`s`$ degree $`j`$ monomials in colex order. The monomial with smaller exponent at the last variable where they differ comes first. For $`s\ge1`$ put $`B_0(s)=1`$. By [the colex description of Macaulay growth](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md), $`B_d(s)=\min\{a:F_{d,j}(a)\ge s\}`$ for $`1\le d\le j`$.
 
@@ -19,11 +17,13 @@ We will construct for every $`s\ge1`$ a finite-dimensional commutative unital $`
 * some linear functional $`\lambda:R\to k`$ makes $`\lambda(ab)`$ a perfect pairing on $`R`$,
 * the image $`R_{\le d}`$ of polynomials of total degree at most $`d`$ has dimension $`B_d(s)`$ for $`0\le d\le j`$, and $`R_{\le j}=R`$.
 
-Given this, homogenize with a variable $`y`$. On forms of degree $`e`$ use the functional obtained by setting $`y=1`$, mapping to $`R`$ and applying $`\lambda`$. Take the Gorenstein quotient as in [the minimum proof](https://github.com/1337isnot1337/solved-conjectures/blob/11b0def8cd6c3f6895dbddd083a498c4cfb3cc23/research/gorenstein-hilbert-minima/PROOF.md). For $`d\le j`$ its $`h_d`$ is $`B_d(s)`$ because degree $`e-d\ge j`$ maps onto $`R`$, so the pairing detects the entire image $`R_{\le d}`$.
+Given this, homogenize with a variable $`y`$. On forms of degree $`e`$ use the functional obtained by setting $`y=1`$, mapping to $`R`$ and applying $`\lambda`$. Take the Gorenstein quotient as in [the minimum proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gorenstein-hilbert-minima/PROOF.md). For $`d\le j`$ its $`h_d`$ is $`B_d(s)`$ because degree $`e-d\ge j`$ maps onto $`R`$, so the pairing detects the entire image $`R_{\le d}`$.
 
 Now let $`n\le b\le F_{i,j}(n)`$. As $`s`$ goes from $`1`$ to $`b`$, the integer $`s-B_i(s)`$ starts at zero, increases at any step by at most one and ends at least at $`b-n`$. Choose $`s`$ giving $`b-n`$. Adding $`b-s`$ separate pure powers to the functional adds $`b-s`$ to each internal entry because the pairing splits into independent blocks. This gives $`h_i=n`$ and $`h_j=b`$. Macaulay growth excludes larger values.
 
 ## 2. A family of finite algebras
+
+The shift operators below are related to [Gatto and Santiago’s exterior algebra formulation of Schubert calculus](https://arxiv.org/abs/math/0702759). We give a direct proof of the interpolation property we need.
 
 For $`r\ge1`$, $`1\le a\le j`$ we first construct such an algebra for the full set of monomials of total degree at most $`j`$ in $`r`$ variables with exponent of $`X_r`$ less than $`a`$. Precisely, the kernel in degrees at most $`j`$ will be
 
@@ -45,7 +45,7 @@ On $`W=\bigwedge^r V`$ use the determinant pairing induced by this pairing. It i
  \bigwedge^r(1+uT)=1+uE_1+\cdots+u^r E_r.
 ```
 
-They are self-adjoint and commute. Indeed the exterior powers for two independent parameters commute by functoriality and are self-adjoint by the determinant formula. Compare coefficients. In particular $`E_r=\bigwedge^r T`$.
+They are self-adjoint and commute. Indeed the exterior powers for two independent parameters commute by functoriality and are self-adjoint by the determinant formula. Compare coefficients in the polynomial ring, even over a finite field. In particular $`E_r=\bigwedge^r T`$.
 
 Let $`v=1\wedge t\wedge\cdots\wedge t^{r-1}`$. We claim that
 
