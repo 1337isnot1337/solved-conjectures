@@ -1075,6 +1075,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs. | Complete | [Proof](results/linear-chord-fraction/PROOF.md) · [Sources and author audit](results/linear-chord-fraction/REVIEW.md) · [Finite checks](results/linear-chord-fraction/checks.py) · [Lean scope](results/linear-chord-fraction/FORMALIZATION.md) |
 
+## Bounded-degree universal graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | [Problem 35.3](https://dimag.ibs.re.kr/home/cook/wp-content/uploads/sites/14/2026/09/Open_Problems_Matrix_IBS_2023-tinyupdate2026.pdf#page=26) has a negative answer. A class of locally finite graphs with at most exponentially many balls of radius $`r`$ always has a countable universal graph of finite maximum degree, even for induced subgraphs. If a growth function exceeds every exponential infinitely often, some class of graphs of maximum degree 3 within that bound has none. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) |
+
 ## Subgraphs of large girth and large fractional chromatic number
 
 | Result | Scope | Lean status | Evidence |

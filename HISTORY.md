@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Universal graphs for classes with few balls
+
+Claude and Cinna Davis answer [Lehner’s Problem 35.3](https://dimag.ibs.re.kr/home/cook/wp-content/uploads/sites/14/2026/09/Open_Problems_Matrix_IBS_2023-tinyupdate2026.pdf#page=26) from the MATRIX–IBS workshop list. Every class of locally finite graphs with at most exponentially many balls of radius $`r`$ [has a countable universal graph of finite maximum degree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) also shows that no weaker bound on the number of balls is enough, even for graphs of maximum degree 3.
+
 ## 27 December 2026 — The logarithmic factor for blowups of fans
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) that planar graphs on $`n`$ vertices are not all contained in $`O(\sqrt n)`$-blowups of fans. So the factor $`\log^2n`$ in a [theorem of Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/pdf/2407.05936#page=3) cannot be removed, and the part about fans of a [2026 question](https://arxiv.org/pdf/2612.21399#page=15) has a negative answer. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) puts a plane set of Vituškin, Ivanov and Mel’nikov on a grid. The exact rate and the part about outerplanar graphs stay open.

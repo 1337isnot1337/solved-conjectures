@@ -63,6 +63,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - `NikolSavova/erdos-838-convex-subsets` (Erdős–Hammer coefficient one half)
 - `rjwalters/lean-genius` (Erdős 85 Lean development)
 - `rainwangphy/aftd-platform` (AFTD Lean results, with a blog of announcements)
+- `shalunov/math` (planar graphs of bounded degree in one bounded-degree graph; its `invariants-and-universality/Source/index-problems.tex` lists many answered questions on universality and set theory)
 - `munimtechnologies/shifted-lonely-runner` and `NOELOO6/wild-number` (later results that credit earlier ones)
 
 **The conjecture authors' own sites and repositories.** Ryan Halper's proof of Alexandersson's Fuss–Catalan conjecture was first posted on Alexandersson's site, `PerAlexandersson/symmetricfunctions.com`. Problem lists maintained by the authors can also mark solutions.
