@@ -10,6 +10,8 @@ In a fixed conformal class, the minimizing density in the relaxed problem has a 
 
 A counterexample to the proposed one-sided inequality in the smallest possible odd genus would yield a relaxed minimum in a fixed conformal class. A nonzero holomorphic differential on the orientation cover would then bound its density from below. Almost every loop in the representing probability would belong to a finite collection of free homotopy classes. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/GLOBAL.md>.
 
+Two further restrictions on this possible limiting metric are known from the argument here. Finitely many ordinary cone points in an otherwise smooth metric cannot account for the shortfall in area. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/POINTS.md>. Even without smoothness, the conditional directions would have to violate the angular regularity estimates in <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/ANGLE.md>.
+
 The related proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/PROJECTION.md> extends the projection to the whole circle hull. It gives a quadratic mass error for real rectifiable currents that agree with the hemisphere on a fixed rim collar.
 
 For the specific two-form in Züst’s Theorem 1.1 the quadratic comass estimate fails in both directions. The sharp logarithmic corrections are proved at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/COMASS.md>.

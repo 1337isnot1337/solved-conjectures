@@ -116,3 +116,5 @@ Test with an arbitrary bounded loop function times the indicator of a fixed time
 On almost every such fiber the function $`u+iHu`$ belongs to $`L^2`$ and has only nonnegative angular frequencies, with mean one. Its square is in $`L^1`$, still has only nonnegative frequencies and is real by $`u\,Hu=0`$. It is therefore constant, with mean one. This follows directly by approximating the original function by its finite nonnegative-frequency sums in $`L^2`$. Hence the analytic power series with boundary data $`u+iHu`$ has square one in the disk. Its value at zero is one, so it is identically one. This proves uniformity.
 
 For the last assertion, uniform directions make the expected transverse crossing count equal to $`2/(\pi A)`$ by Section 3 of the least-genus reduction. That count is at most one. Thus a least-genus counterexample with $`A\lt2/\pi`$ must violate (1). This argument does not assume differentiability of a geodesic flow.
+
+A separate OpenAI Codex session checked this written proof. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/REVIEW.md>. There is no Lean verification.
