@@ -2,7 +2,7 @@
 
 This note treats the thin complete bipartite quivers appearing in the [quantum Laurent positivity problem](https://github.com/1337isnot1337/solved-conjectures/issues/3042). The main construction is independent of the two alphabet sizes. It extends the direct calculations for [two](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/equal-slopes.md) and [three](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/three-blocks.md) equal blocks.
 
-We assume the equivariant decomposition of the semistable stack character stated and argued in [Mıhcı, Section 5](https://github.com/firatmihci/quantum-positivity-skew-symmetrizable/blob/3247dc3c6a3d7c11e96824ac4cf9e92187aebdbc/main.tex), including the sign for block permutations. We work over the complex numbers. The conclusion is an equality of graded permutation characters. We do not put a multiplication on intersection cohomology.
+We assume the equivariant decomposition of the semistable stack character stated and argued in [Mıhcı, Section 5](https://github.com/firatmihci/quantum-positivity-skew-symmetrizable/blob/3247dc3c6a3d7c11e96824ac4cf9e92187aebdbc/main.tex), including the sign for block permutations. We work over the complex numbers. The conclusion is an equality of graded characters of the product of symmetric groups. We do not put a multiplication on intersection cohomology.
 
 ## The quotient
 
