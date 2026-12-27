@@ -4815,6 +4815,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Alon–Erdős–Holzman–Krivelevich clique saturation conjecture
+
+The Lean module [`AlonErdosHolzmanKrivelevich.lean`](../lean/Conjectures/AlonErdosHolzmanKrivelevich.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

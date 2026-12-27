@@ -18306,7 +18306,15 @@ run_cmd do
     `AharoniBergerCyclePacking.matching_apart,
     `Erdos1011Mycielskian.mycielskian_cliqueFree_three,
     `Erdos1011Mycielskian.mycielskian_chromaticNumber,
-    `Erdos1011Mycielskian.g_mem_interval]
+    `Erdos1011Mycielskian.g_mem_interval,
+    `AlonErdosHolzmanKrivelevich.conjecture_one,
+    `AlonErdosHolzmanKrivelevich.coreParam_eq,
+    `AlonErdosHolzmanKrivelevich.isLeast_coreValues,
+    `AlonErdosHolzmanKrivelevich.satNumber_asymptotic,
+    `AlonErdosHolzmanKrivelevich.satNumber_bounds,
+    `AlonErdosHolzmanKrivelevich.minMaxDegree_bounds,
+    `AlonErdosHolzmanKrivelevich.hajnal_inequality,
+    `AlonErdosHolzmanKrivelevich.tendsto_satNumber_div]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

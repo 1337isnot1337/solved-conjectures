@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 505 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 164 none
+**Lean proofs of the 505 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 163 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -148,7 +148,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **154.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **382.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ✅ |
 | **155.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **383.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **156.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ✅ | **384.** [Welton–Khudairi–Tuite terminal-set conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/README.md) | ⬜ |
-| **157.** [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | ⬜ | **385.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ⬜ |
+| **157.** [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | ✅ | **385.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ⬜ |
 | **158.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **386.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ✅ |
 | **159.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **387.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **160.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | 🟡 | **388.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
