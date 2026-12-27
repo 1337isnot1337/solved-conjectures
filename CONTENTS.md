@@ -572,6 +572,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bugeaud’s unequal approximation exponents on the middle-third Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) | Within the middle-third Cantor set every quadratic gap in [0,1) occurs on a set of positive Hausdorff dimension. One can also prescribe unequal Mahler and Koksma exponents simultaneously in all degrees above explicit thresholds. | Not formalized | [Finite degrees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/PROOF.md) · [All degrees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/ALLDEGREES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) |
 
+## Queffélec’s question on normal continued fractions and low digit complexity
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Queffélec’s question on normal continued fractions and low digit complexity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/README.md) | In any prescribed integer base, continued fraction normal numbers can use only 0 and 1 with arbitrarily sparse ones and linear block complexity. The upper limit of complexity divided by length can be any value in [2, 5/2]. | Not formalized | [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/PROOF.md) · [Lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/LOWER.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) |
+
 ## Recurrent continued fraction patterns in integer multiples
 
 | Result | Scope | Lean status | Evidence |
