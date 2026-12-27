@@ -336,3 +336,119 @@ We have obtained an extremizer in which $`y,z`$ occur in no triple with two cent
 The same difference holds for $`s\lfloor m^2/4\rfloor`$. At the two initial sizes the cover lemma proves that the stated finite problems give the actual constants. This proves (15).
 
 The upper estimate for $`C_{s,i}`$ follows from $`D\le2s^3`$ and at most $`\binom s3`$ triples wholly on the centers. For the lower estimate use balanced bipartite links on $`B`$ at the centers, add no triples meeting $`A`$ twice and take all triples across a balanced three-partition of $`A`$. At any center the two link graphs are bipartite on disjoint sets. At every other vertex the link is bipartite too. $`\square`$
+
+## 5. Polynomial bounds on the exceptional vertices
+
+The Ramsey bound in Section 1 suffices to establish the form of the answer. We can avoid that bound in computing it. Let $`\lambda=1-1/q`$.
+
+**Theorem 5.** For every $`m\ge400s^3q^4`$,
+```math
+ -s^3q^3\le E_{s,q}(m)-\tfrac12 s\lambda m^2-\rho m\le4s^5q^4 .
+ \tag{17}
+```
+In every extremizer with the cover of Section 1, each center link on $`B`$ is $`q`$-partite. At most $`16s^5q^4`$ cross pairs are missing, counted over all the links together. There exists an extremizer obtained from a template with at most $`36s^5q^4`$ noncenters.
+
+For all $`s,q`$ one can produce a list as in Theorem 1 using $`2^{\mathrm{poly}(sq)}`$ bit operations, now covering all $`m\ge0`$. This bound also holds for a threshold in (1). The list uses separate congruences for different entries. It need not expand them into a table of the common period.
+
+### Degree estimates
+
+Take an extremizer with cover $`A`$ and notation $`G_a,S_{ac},D`$ as in Section 4, now for general $`q`$. Put
+```math
+ \epsilon_a=\lambda m^2/2-e(G_a),\qquad W=\sum_a\epsilon_a .
+```
+Each $`\epsilon_a`$ is nonnegative. Since $`t(m,q)\ge\lambda m^2/2-q/8`$, comparison with $`s\,t(m,q)`$ gives
+```math
+ W\le m\binom s2+\binom s3+sq/8\le s^2m.
+```
+For $`x\in B`$ write $`d_a(x)=\deg_{G_a}(x)`$. Cloning $`x`$ an additional $`u`$ times in the graph $`G_a`$ preserves $`K_{q+1}`$-freeness. Hence
+```math
+ e(G_a)+u d_a(x)\le\lambda(m+u)^2/2.
+```
+Taking $`u=\lceil\sqrt{\epsilon_a+1}\rceil`$ gives $`d_a(x)\le\lambda m+2\sqrt{\epsilon_a+1}`$.
+
+As in (16), replacing $`x`$ by a twin of any $`y\in B`$ costs at most $`s`$ of the triples through $`y`$. Comparing degrees with the average on $`B`$ and allowing $`\binom s2`$ pairs of centers at $`x`$ gives
+```math
+ \sum_a d_a(x)\ge s\lambda m-2W/m-s-\binom s2
+ \ge s\lambda m-3s^2 .
+ \tag{18}
+```
+Subtract the upper estimates for all centers other than $`a`$ and use Cauchy–Schwarz. We obtain
+```math
+ d_a(x)\ge\lambda m-3s^2-2\sqrt{s(W+s)}
+ \ge \lambda m-6s^{3/2}\sqrt m
+ > \frac{3q-4}{3q-1}m .
+```
+The last inequality follows from $`m\ge400s^3q^4`$, since the gap between the two fractions is $`1/(q(3q-1))`$. By the [Andrásfai–Erdős–Sós theorem](https://preprint.math.uni-hamburg.de/public/papers/hbm/hbm463.pdf#page=2) each $`G_a`$ is $`q`$-partite.
+
+Write $`P_{aj}`$ for its parts, $`u_{aj}=|P_{aj}|-m/q`$, and $`P_a(x)`$ for the part of $`x`$. If $`F`$ is the total number of missing cross pairs, then
+```math
+ W=F+\tfrac12\sum_{a,j}u_{aj}^2 .
+ \tag{19}
+```
+Let $`w_x`$ count the missing cross pairs incident to $`x`$, summed over the centers. By (18), (19) and Cauchy–Schwarz,
+```math
+ w_x=\sum_a(m-|P_a(x)|-d_a(x))\le 3s^2+\sqrt{2sW}=:R .
+ \tag{20}
+```
+
+### Comparing the doubles with the linear optimization
+
+At $`x\in B`$ let $`v(x)`$ record its part numbers and $`D_x`$ its graph of center pairs. We will delete a bounded number of edges from the graphs $`D_x`$ to obtain graphs allowed in Section 2.
+
+For every ordered pair $`a,c`$ of distinct centers, some part $`P_{aj}`$ has
+```math
+ |S_{ac}\cap P_{aj}|\le(q-1)R .
+```
+Otherwise choose successively one vertex of $`S_{ac}`$ in each part, adjacent in $`G_a`$ to all earlier choices. Each earlier choice excludes at most $`R`$ vertices in the new part. The resulting clique together with $`c`$ contradicts avoidance at $`a`$. Set $`b_{ac}=j`$. Over all $`x`$, deleting all pairs that fail (3) costs at most $`s(s-1)qR`$.
+
+Next, for each unordered pair $`ac`$ of centers delete $`ac`$ at every $`x`$ for which
+```math
+ |P_a(x)\cap P_c(x)|\le 2R .
+```
+There are $`q^2`$ possible intersections for a fixed pair, so this costs at most $`2\binom s2 q^2R`$ over all $`x`$. Each remaining graph is $`K_q`$-free. Indeed, if there was a clique on a set $`Y`$ of $`q`$ centers in $`D_x`$, then the parts $`P_a(x)`$ for $`a\in Y`$ had to cover all but at most $`w_x`$ vertices of $`B`$. Any uncovered vertex adjacent to $`x`$ in all those links would extend the clique at $`x`$. For any two of its centers we therefore have
+```math
+ |P_a(x)\cap P_c(x)|\le\sum_{d\in Y}|P_d(x)|-m+w_x
+ \le\sqrt{2qW}+R\le 2R,
+```
+using $`q\le s`$ when such a clique exists. Thus every such clique loses all its edges.
+
+Finally, the mass one at each $`v(x)`$ gives total mass $`m`$, with marginals $`|P_{aj}|`$. Make them all $`m/q`$ by moving fractional masses from surplus to deficit letters at one coordinate at a time. This leaves every other marginal unchanged. The total moved mass is $`\tfrac12\sum_{a,j}|u_{aj}|\le\tfrac12\sqrt{2sqW}`$. The value of $`g_v`$ can change by at most $`\binom s2`$ for each unit moved. Apply (4) after dividing by $`m`$. The two deletions and the marginal adjustment give
+```math
+ D\le \rho m+s(s-1)qR+2\binom s2 q^2R
+       +\tfrac12\binom s2\sqrt{2sqW}
+ \le \rho m+2s^2q^2R .
+ \tag{21}
+```
+
+For the other direction take an optimal extreme point in (4). It has at most $`sq`$ positive coordinates, since any dependence among the corresponding constraint columns would allow perturbations in both directions. Round each $`mp_v`$ up or down to a total of $`m`$ as in (7). This costs at most $`sq\binom s2`$ doubles. Every part size changes from $`m/q`$ by at most $`sq`$, costing at most $`(sq)^3/2`$ in the single-center triples. This proves the lower bound in (17).
+
+Write $`U_0=\tfrac12s\lambda m^2+\rho m`$. By (20)–(21),
+```math
+ E_{s,q}(m)-U_0\le
+ -W+6s^4q^2+2s^2q^2\sqrt{2sW}+\binom s3 .
+ \tag{22}
+```
+Maximizing the terms involving $`\sqrt W`$ gives $`2s^5q^4`$ for their sum, including $`-W`$. Since $`q\ge2`$, this gives the upper bound in (17). Instead using $`2s^2q^2\sqrt{2sW}\le W/2+4s^5q^4`$ and the lower bound in (17) gives $`W\le16s^5q^4`$. In particular $`F`$ satisfies the asserted bound.
+
+### A smaller list with a complexity bound
+
+Mark the endpoints of the missing pairs. By (19) there are at most $`32s^5q^4`$ marked vertices. Keep them as individual vertices with fixed part labels. Every pair of noncenters with at least one unmarked endpoint occurs in precisely those center links where the labels differ.
+
+Treat each unmarked vertex initially as its own type, with its own graph $`D_x`$ and multiplicity one. At fixed part sizes and with the marked vertices unchanged, the number of triples is linear in the multiplicities up to a constant. Indeed all center links on $`B`$ have fixed numbers of edges by (19), and only the doubles can change. Replacing types by any nonnegative numbers of twins preserves avoidance and the cover.
+
+Put $`d=sq`$. For each unmarked type make a column of length $`d`$ recording its membership in the $`q`$ parts at every center. If there are at least $`4d^2`$ positive types, take that many columns. Their $`2^{4d^2}`$ subset sums take at most $`(4d^2+1)^d`$ values, strictly fewer since $`4d^2+1\lt 2^{4d}`$. Subtract two subsets with the same sum. This gives a nonzero integral direction with entries $`0,\pm1`$ that preserves the part sizes, hence also the total multiplicity. Orient it so that the objective does not decrease and take whole steps until some type disappears. This preserves extremality. Repeating proves the claimed bound of $`32s^5q^4+4d^2\le36s^5q^4`$ noncenters in the template.
+
+Here are details of the bit bound. Enumerate all templates with the indicated bounds on marked vertices and unmarked types, and all their part labels. Require the cover and link prohibitions of Section 1, the exact rule for pairs with an unmarked endpoint, and the absence of within-part edges in each $`G_a`$. Use each marked vertex once. The number of choices and the cost of testing them are at most $`2^{\mathrm{poly}(sq)}`$ by direct enumeration. For $`m\lt400s^3q^4`$ use direct enumeration on $`m+s`$ vertices instead, giving entries valid at a single argument.
+
+For the larger arguments fix $`m=qk+h`$, $`0\le h\lt q`$, and enumerate the part sizes $`k+c_{aj}`$, with integer $`|c_{aj}|\le8s^3q^2`$ and $`\sum_j c_{aj}=h`$ for each $`a`$. This suffices by (19) and the bound on $`W`$. The multiplicity vector $`z`$ of the unmarked types must satisfy
+```math
+ Vz=k\mathbf1+c',
+ \qquad z\ge0\text{ integral},
+```
+where $`V`$ has the columns just described and $`c'`$ subtracts the marked counts from $`c`$. The objective is a fixed quadratic in $`k`$ plus a linear function of $`z`$.
+
+If free columns are dependent, find a nonzero integral dependence with coefficients bounded by $`d!`$ in absolute value. Use a maximal independent set of columns, a nonsingular minor on them and Cramer's rule for one further column. Each column sums to one within the rows of a given center, so the dependence has both signs. Orient it to be nondecreasing for the linear objective. As in Section 1 some optimum has one of the involved coordinates less than the absolute value of its coefficient. Branch over these choices and values, move the fixed contributions to the right-hand side and repeat.
+
+When the remaining columns are independent, solve on a nonsingular minor. This gives a unique rational affine candidate in $`k`$. Check all remaining equations and nonnegativity by linear conditions on $`k`$, and take residues modulo the absolute determinant to enforce integrality. If no columns remain, just check the equations. These steps give exactly the intervals and congruences needed for the candidate, with a quadratic value and an explicit construction.
+
+There are at most $`4d^2`$ recursive steps along a branch, with at most $`4d^2 d!`$ children per step and at most $`d!`$ terminal residues. The fixed counts and minors have polynomial bit length in $`d`$, as do all affine assignments and their quadratic values. Thus the total cost has the stated bound. The finite interval endpoints have polynomial bit length. So do upper bounds on the absolute values of the real roots of all nonzero pairwise polynomial differences, by clearing denominators and applying the elementary polynomial root bound. Above these bounds comparisons depend only on which entries are applicable. On each residue class modulo a common multiple of the entry moduli and (6) a single polynomial therefore wins throughout this range. It equals the polynomial in (1) at infinitely many arguments, hence identically. This proves the threshold assertion without first expanding the period. $`\square`$
