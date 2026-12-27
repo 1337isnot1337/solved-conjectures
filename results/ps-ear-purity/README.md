@@ -16,6 +16,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 * [Boundaries in the sphere](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/SPHERE.md) gives a pure construction whenever every ball boundary lies in the initial sphere. Thus at least two added balls are necessary.
 * [Size thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/THRESHOLDS.md) shows that **with exactly two added balls**, a counterexample requires both dimension at least five and at least ten vertices. This proof uses a finite list of [explicit monomial triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/ps-two-ball-witnesses.txt). It makes no such size claim with more added balls.
+* [The least number of variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/VARIABLES.md) is three. For any number of added balls, at most two variables guarantee purity. A second family on three variables gives counterexamples from dimension six on, again starting at ten vertices.
 
 ## Verification
 

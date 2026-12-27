@@ -26,6 +26,6 @@ Fix $`\varepsilon>0`$. Write $`s=n-M\ge2`$ and suppose $`e(G)+e(H)\le(3-\varepsi
 ```
 Equality requires $`s=m^2`$. Each graph must consist of a star on $`n-s+1`$ vertices and $`m-1`$ disjoint cliques of order $`m+1`$. These are Żak's examples, and all of them fail to pack in this range.
 
-For a single graph $`F`$, the result implies the large-order form of [Żak's self-embedding conjecture](https://home.agh.edu.pl/~zakandrz/Publikacje/size_maxdegree.pdf#page=4). If $`e(F)+\Delta(F)\le2n-7`$, then $`F`$ packs with itself. At $`2n-6`$ the only failure for large $`n`$ is a star together with two disjoint copies of $`K_4`$.
+For a single graph $`F`$, the result implies the large-order form of [Żak's self-embedding conjecture](https://home.agh.edu.pl/~zakandrz/Publikacje/size_maxdegree.pdf#page=4). If $`e(F)+\Delta(F)\le2n-7`$, then $`F`$ packs with itself. The [smallest counterexample to the all-orders assertion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) has eleven vertices. At $`2n-6`$ the only failure for large $`n`$ is a star together with two disjoint copies of $`K_4`$.
 
 [Sources, scope and independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-8110997521)

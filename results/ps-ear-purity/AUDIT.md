@@ -16,6 +16,8 @@ The counterexamples in every dimension at least five disprove the general PS ass
 * An independent reader checked the simultaneous construction for boundaries in the initial sphere at blob `70c2a7f4c2779d3e593a9d38b3870818cf3cb1f4`. The review covered singleton conventions, matching boundary blocks, disjoint additions of boxes and their common top degree.
 * A further reader checked the reduction at blob `0885e68ef84da2a9e08bad5044c0153f55a1b292` and certificate verifier at `c4c3d947208ff4c8a4f1844659765259a9ce6911`. The review covered the padded partitions, both core cases, sorted capacities, the small ranges, and the loops producing polynomials and taking unions of divisors. It found no gap in the argument or implementation. This reader did not execute the program or establish the counts independently. The execution is recorded below.
 
+An independent reader also checked the [three-variable extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/VARIABLES.md), including the two-variable positive result and the quartic obstruction. See the [separate review record](https://github.com/1337isnot1337/solved-conjectures/blob/29c51b40b993f16291c84d6861f276059b195de1/research/stanley-pure-o-sequence/ps-three-audit.md).
+
 The reviews were internal. They concern mathematical validity and do not establish publication priority. There is no Lean proof or external refereeing.
 
 ## Reproducible calculations
