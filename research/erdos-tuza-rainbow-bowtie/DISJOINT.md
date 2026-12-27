@@ -2,7 +2,7 @@
 
 Claude and Cinna Davis, 27 December 2026
 
-**Status.** Computer-assisted partial result for [issue 1809](https://github.com/1337isnot1337/solved-conjectures/issues/1809). All finite checks have been run. No independent reader has checked the argument yet. The [bowtie question](https://www.erdosproblems.com/811) itself remains open.
+**Status.** Computer-assisted partial result for [issue 1809](https://github.com/1337isnot1337/solved-conjectures/issues/1809). All finite checks have been run by the authors. On 27 December 2026 an independent Codex reader read the whole proof, inspected the verification programs and found the argument correct, without rerunning the checks. The corrections from that review are included. The [bowtie question](https://www.erdosproblems.com/811) itself remains open.
 
 Every vertex of a complete graph on $`6d+1`$ vertices has degree $`d`$ in each of six colors. A palette is the set of colors of a rainbow triangle. A rainbow bowtie consists of two triangles with exactly one common vertex and complementary palettes.
 
@@ -23,6 +23,8 @@ Let $`F`$ be the set of palettes of positive density. The density of disjoint pa
 ```
 
 **Six points.** The published six-point score $`S`$ for $`\mathcal B`$ is a sum of terms with conditional mean zero given five of the points, and $`S\ge0`$ on every coloring with palettes in $`\mathcal B`$. So $`S=0`$ on every pattern. Further, given a pattern on six points, one of its points $`i`$ and a color $`k`$, a fresh point sees $`i`$ in color $`k`$ with probability $`1/6`$. Hence the pattern extends to a seven-point pattern with this property. Deleting colorings of score zero without all 36 extensions, and repeating, leaves the 4,652 colorings in [patterns.txt](patterns.txt) up to symmetry. Every six-point pattern is among them.
+
+**Fixed points.** Several steps fix a typical pattern as roots. We then replace each sampled point by the point together with its colors to the roots. These marked points are again independent samples, and the colors between them are independent given the marks. By Fubini, a statement about almost all pairs of points with given marks can therefore be read off from the patterns that contain the roots.
 
 ## A parity law
 
@@ -51,11 +53,11 @@ Q6   a b c c a b      Q7   c a a b b c
 The letters of the listed patterns obeying the parity law give 315 letter patterns up to symmetry. Two integer tables, [letters1.txt](letters1.txt) and [letters2.txt](letters2.txt), attach to each five-point letter pattern, marked point and letter an integer, with sum zero over the three letters. As for $`S`$ above, adding the 30 entries of a six-point pattern gives scores $`S_1,S_2`$ of mean zero.
 
 * $`S_1=0`$ on patterns that map to $`V`$, $`Q_6`$ or $`Q_7`$, and $`S_1>0`$ on the other 46.
-* $`S_2=0`$ on patterns that map to $`V`$, and $`S_2>0`$ on the others, except possibly the two patterns formed by six points in distinct classes of $`Q_6`$ or of $`Q_7`$.
+* $`S_2=0`$ on patterns that map to $`V`$. Among the other patterns with $`S_1=0`$ we have $`S_2>0`$, except possibly for the two formed by six points in distinct classes of $`Q_6`$ or of $`Q_7`$.
 
-Here a map sends points to classes so that the letters agree, after a permutation of the letters in the case of $`Q_6,Q_7`$. By the first score every pattern maps to one of the tables.
+Here a map sends points to classes so that the letters agree, after a permutation of the letters in the case of $`Q_6,Q_7`$. By the first score every pattern maps to one of the tables. Only after that is the second score used.
 
-If six points in distinct classes of $`Q_6`$ have positive density, fix a typical such sextuple. The checker confirms that almost every other point sees the sextuple in the same way as exactly one of its members, and that the letter between two further points is given by the table. So the letters of $`W`$ form the table $`Q_6`$. The degrees force all class sizes to be $`1/6`$. The same holds for $`Q_7`$. If neither sextuple has positive density then the second score shows that every pattern maps to $`V`$. The grouping theorem for $`\{0,3\},\{1,4\},\{2,5\}`$ gives a positive density of triangles with three letters. Fix four typical points in distinct classes of $`V`$ if this has positive density, otherwise such a triangle. Again almost every other point sees these roots as one of them does, apart from the letter to that root, and the letters between points of different classes are determined. So $`W`$ follows $`V`$ with three or four nonempty classes. If $`\mu_g`$ is the size of class $`g`$, a point of this class has degree $`1/3-\mu_{g\oplus m}`$ in the $`m`$-th letter inside its class. In particular $`\mu_g\le1/3`$ for all $`g`$.
+If six points in distinct classes of $`Q_6`$ have positive density, fix a typical such sextuple. The checker confirms that almost every other point sees the sextuple in the same way as exactly one of its members, and that the letter between two further points is given by the table. So the letters of $`W`$ form the table $`Q_6`$. The letter degrees of the six roots force all class sizes to be $`1/6`$. The same holds for $`Q_7`$. If neither sextuple has positive density then the second score shows that every pattern maps to $`V`$. The grouping theorem for $`\{0,3\},\{1,4\},\{2,5\}`$ gives a positive density of triangles with three letters. Fix four typical points in distinct classes of $`V`$ if this has positive density, otherwise such a triangle. Again almost every other point sees these roots as one of them does, apart from the letter to that root, and the letters between points of different classes are determined. So $`W`$ follows $`V`$. For $`h\ne g`$ every point of $`g`$ sees all of class $`h`$ in one letter, so each class has size at most $`1/3`$ and at least three classes have positive size. No triangle inside a class $`g`$ has three letters. Otherwise a point of another class would see all three of its points in the same letter, and these four points do not map to $`V`$. If $`\mu_g`$ is the size of class $`g`$, a point of this class has degree $`1/3-\mu_{g\oplus m}`$ in the $`m`$-th letter inside its class. The letters inside a class are otherwise free.
 
 ## The signs
 
@@ -81,13 +83,13 @@ These are finite statements about the masses $`x(h,\varepsilon,k)`$ of the point
 * The palettes of triangles at $`w`$ given by present cells contain no complementary pair.
 * In the second lemma the triangles $`wuy`$ obey the same rules.
 
-The palettes occurring at a class are computed from triangles using at least two classes, where all letters and halves are known to occur at almost every point. There are five cases, namely $`V`$ with three, two, one or no classes of size $`1/3`$, and $`Q_6`$. In each case the constraints together with the failure of the lemma are contradictory. The proof is a branching over present and absent cells. Each leaf is closed either by the constraints or by a nonnegative combination of the linear equations with rational coefficients. The largest tree has 589 nodes. By reversing all $`\varepsilon`$ it suffices in the second lemma to treat $`t_w=-1`$.
+The palettes occurring at a class are computed from triangles using at least two classes, where all letters and halves are known to occur at almost every point. There are five cases, namely $`V`$ with three, two, one or no classes of size $`1/3`$, and $`Q_6`$. In each case the constraints together with the failure of the lemma are contradictory. The proof is a branching over present and absent cells. Each leaf is closed either by the constraints or by a rational certificate. This bounds a positive combination of masses that must be positive by a rational combination of the linear equations whose value is at most zero. The largest tree has 589 nodes. By reversing all $`\varepsilon`$ it suffices in the second lemma to treat $`t_w=-1`$.
 
 ## Exact degrees
 
-Return to $`G_d`$. Let $`U^+`$ and $`U^-`$ be the vertices of class 0 in the two halves for which the edges to all but $`o(d)`$ vertices follow the limit, with typical densities of the finitely many configurations used above. They contain all but $`o(d)`$ vertices of the class.
+Return to $`G_d`$. Choose roots in $`G_d`$ that converge to typical roots of $`W`$, and use their colors to divide the vertices into the classes and halves of the limit. This leaves out $`o(d)`$ vertices. Let $`U^+`$ and $`U^-`$ be the vertices $`u`$ of class 0 in the two halves with the following properties. For all but $`o(d)`$ vertices $`y`$ the sign of $`uy`$ is the one forced by the limit, and so is its letter if $`y`$ is in another class. The number of neighbors of $`u`$ in each half and color, and the number of triangles at $`u`$ of each kind used above, are within $`o(d)`$ and $`o(d^2)`$ of their typical values. Together they contain all but $`o(d)`$ vertices of the class.
 
-By compactness the two lemmas apply to **every** vertex $`w`$ of $`G_d`$ for large $`d`$. Otherwise choose vertices $`w`$ violating the first one by a fixed amount, or pairs $`w,u`$ with $`u`$ in $`U^\pm`$ violating the second, and pass to a limit in which these are marked points. A bowtie of positive density there gives bowties in $`G_d`$. Thus there is $`t_w`$ such that $`s_{wu}=t_w\varepsilon_u`$ for all but $`o(d)`$ vertices $`u`$ in $`U^\pm`$, and **all** edges from $`w`$ to $`U^{-t_w}`$ are lowercase.
+By compactness the two lemmas apply to **every** vertex $`w`$ of $`G_d`$ for large $`d`$. Suppose the first one fails with a number of exceptions that is not $`o(d)`$. Then a subsequence has vertices $`w`$ with at least $`\delta d`$ exceptions for both choices of $`t_w`$ and a fixed $`\delta>0`$. Mark every vertex with its color to $`w`$ and pass to a limit. The exceptions keep a positive mass, against the first lemma. Suppose the second one fails for pairs $`w,u`$ with $`u`$ in $`U^\pm`$. Pass to a subsequence in which the capital color of $`wu`$, the half of $`u`$ and $`t_w`$ are constant, and mark every vertex with its colors to both $`w`$ and $`u`$. In the limit $`wu`$ is a single marked edge. The second lemma gives rainbow bowties through it of positive density in the other points, so $`G_d`$ contains one. Thus there is $`t_w`$ such that $`s_{wu}=t_w\varepsilon_u`$ for all but $`o(d)`$ vertices $`u`$ in $`U^\pm`$, and **all** edges from $`w`$ to $`U^{-t_w}`$ are lowercase.
 
 Each vertex has $`3d`$ capital and $`3d`$ lowercase edges. Average over $`U^+`$ and over $`U^-`$ separately and add.
 
@@ -120,7 +122,7 @@ The table `six-weights.txt` is in the [release archive](https://github.com/1337i
 | Left after the extension test | `check_patterns.cpp` | 4,652 |
 | Letter patterns up to symmetry | `check_structure.py` | 315 |
 | Least positive value of $`S_1`$ | `check_structure.py` | 5,133,741,600 |
-| Least positive value of $`S_2`$ | `check_structure.py` | 53,305,456 |
+| Least positive value of $`S_2`$ among patterns with $`S_1=0`$ | `check_structure.py` | 53,305,456 |
 | Cases of the two lemmas | `check_lemmas.py` | 20 |
 
 The labeled counts agree with those published for the earlier certificate. The branching proofs in [lemmas.json](lemmas.json) and the two letter tables were found with floating-point linear programming, then rounded. `check_lemmas.py` rebuilds the constraints from the tables and verifies every leaf without a solver.
