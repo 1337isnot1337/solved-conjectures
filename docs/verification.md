@@ -122,7 +122,7 @@ It builds the construction for small parameters, checks every pair and triple of
 
 ## Zero-sum triples on the sphere
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) bounds a spherical averaging operator on even functions. The table gives rational checks for the first few modes and one inequality for the entire tail in each dimension. The [independent reading and two sample calculations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md) cover the strict thresholds. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) for which dimensions improve.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) bounds a spherical averaging operator on even functions. The table gives rational checks for the first few modes and one inequality for the entire tail in each dimension. The [independent reading and two sample calculations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md) cover the strict thresholds. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) for which dimensions improve. The [asymptotic proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames.md) compares two latitude averages. See the [independent reading](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames-review.md) for the spectral and small-denominator estimates.
 
 ## Squares of totally real quintics
 
