@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Minimum covers of abelian groups
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) [Question 7.2 of Cameron, Craven, Dorbidi, Harper and Sambale](https://arxiv.org/pdf/2311.15652v3#page=28) from 2024 in the negative. A group of order 64 contains $`C_8`$, $`C_4^2`$ and $`C_2^4`$, and every abelian group with these subgroups has order at least 128. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) also shows that the smallest abelian group containing all abelian groups of order $`2^m`$ is a minimum cover exactly for $`m=1,2,3,5`$.
+
 ## 27 December 2026 — Zeros of bounded analytic functions close to the reals
 
 Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$, formulated with the normalisation of his density theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.

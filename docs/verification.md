@@ -1,5 +1,9 @@
 # Verification
 
+## Cameron and coauthors on minimum covers of abelian groups
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/abelian-minimum-covers/check_exact.py`. It needs only the standard library and takes about a second. It lists all abelian subgroups of the groups of order 64, 128 and 256, and checks the embedding for all abelian groups of order $`2^m`$ with $`6\le m\le30`$.
+
 ## Berndtsson’s conjecture on zeros close to the reals
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

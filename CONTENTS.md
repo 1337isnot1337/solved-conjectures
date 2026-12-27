@@ -490,6 +490,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Aljohani–Bamberg–Cameron on forbidden single-point intersections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) | For $`k\ge4`$ and $`n=k^2-k+1`$, the largest families of $`k`$-subsets of an $`n`$-set with no two members meeting in exactly one element are exactly the families of all $`k`$-sets containing two fixed elements. The graph joining sets that meet in one element has chromatic number at least $`n+1`$. This proves [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://arxiv.org/pdf/1706.01365v2#page=16). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/check_exact.py) |
 
+## Small groups containing prescribed subgroups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Cameron and coauthors on minimum covers of abelian groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) | A set of abelian $`2`$-groups need not have an abelian minimum cover. The smallest group containing $`C_{2^q}`$, $`C_4^2`$ and $`C_2^4`$ has order $`2^{q+3}`$ for $`q\ge3`$, and the smallest abelian one has order $`2^{q+4}`$. This answers [Question 7.2 of Cameron and coauthors](https://arxiv.org/pdf/2311.15652v3#page=28). For all abelian groups of order $`2^m`$ the abelian cover is minimum exactly when $`m\in\{1,2,3,5\}`$. The second statement is not settled for odd primes. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/check_exact.py) |
+
 ## Countable colorings and strong valency
 
 | Result | Scope | Lean status | Evidence |
