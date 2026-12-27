@@ -9,7 +9,6 @@ from functools import lru_cache
 from math import isqrt
 from typing import NamedTuple
 
-
 class Triangle(NamedTuple):
     opposite: tuple
     lower: int
@@ -19,9 +18,8 @@ class Triangle(NamedTuple):
     half: tuple
     twice_mean: int
 
-
 N = 10**8
-C = 1382 * N // 1000
+C = 1380 * N // 1000
 UNIT = (N, N)
 ZERO = (0, 0)
 DIRECTION = (-N, N)
@@ -181,6 +179,65 @@ def five(A, B, d):
     return False
 
 
+def split_fits(x, y, length):
+    """Some radii in [0,N] adding to length are strictly below x,y."""
+    return min(x, y) > length - N and x+y > length
+
+
+def midpoint(x, y, separation):
+    # Upper bound for distance to the midpoint of two centres.
+    return (isqrt(max(0, 2*(x*x+y*y)-separation**2))+2)//2
+
+
+def covered(A, B, d):
+    """A first packing restricts the red support used in a second packing."""
+    z, lower, radii = (A.opposite, A.lower, A.radii)
+    l, L = z[0]
+    m, M = B.opposite[0]
+    first = lower + m + extra(lower+m)
+    second = l + m + extra(l+m)
+    E = [max(d[i][j][1]-z[i][0] for i in range(3)) for j in range(3)]
+    for k in (2, 1):
+        f = 3-k
+        for s in (N, 9*N//10, 8*N//10, 7*N//10):
+            if L-s > N:
+                continue
+            # Costs of the other red ball in the second packing.
+            free = [second-(d[f][j][1]+L-s) for j in (1, 2)]
+            if not split_fits(*free, M):
+                continue
+            for rate in (5, 10, 15, 20, 30, 40, 50):
+                eps = N*rate//100
+                # Test adding a ball of radius eps on the red side.
+                t = first + extra(eps)
+                if t <= s+L+N:
+                    continue
+                caps = [min(t+eps-lower-E[j], t-s-d[k][j][1])
+                        for j in (1, 2)]
+                if not split_fits(*caps, M):
+                    continue
+                # The supported part of the k-ball now lies in three lenses.
+                available = []
+                for j in (1, 2):
+                    upper = 0
+                    for i in (0, 1, 2):
+                        r = radii[i]+eps
+                        bound = d[i][j][1]+r
+                        if i != k:
+                            distance = z[3-i-k][0]
+                            if distance > s+r:
+                                continue
+                            bound = min(bound, midpoint(d[i][j][1], d[k][j][1], distance)
+                                        + midpoint(r, s, distance))
+                        upper = max(upper, bound)
+                    available.append(min(free[j-1], second-min(upper, d[k][j][1]+s)))
+                if split_fits(*available, M):
+                    return True
+                # A larger enlargement gives no sharper support bound.
+                break
+    return False
+
+
 def trim(block):
     l, a, b, t = block
     a = meet(a, (max(b[0], l[0]-b[1], l[0]//2), N))
@@ -215,6 +272,9 @@ def verify():
             continue
         if five(A, B, d) or five(B, A, e):
             counts['other'] += 1
+            continue
+        if covered(A, B, d) or covered(B, A, e):
+            counts['cover'] += 1
             continue
         box = r+s
         weights = (7, 8, 8, 5)*2

@@ -1,17 +1,17 @@
-# A candidate density threshold of 0.691 for planar rectifiability
+# A candidate density threshold of 0.69 for planar rectifiability
 
-This note concerns the threshold in [Besicovitch's problem](https://github.com/1337isnot1337/solved-conjectures/issues/3041). Take $`c=1.382`$ and $`h=c-1`$.
+This note concerns the threshold in [Besicovitch's problem](https://github.com/1337isnot1337/solved-conjectures/issues/3041). Take $`c=1.38`$ and $`h=c-1`$.
 
 **Research claim.** If a Borel set $`E`$ in the plane has finite Hausdorff length and
 
 ```math
 \liminf_{r\downarrow0}\frac{\mathcal H^1(E\cap B(x,r))}{2r}
-\ge \frac{c}{2}=0.691
+\ge \frac{c}{2}=0.69
 ```
 
 for $`\mathcal H^1`$-almost every $`x\in E`$, then $`E`$ is countably rectifiable. In fact the infimum of sufficient thresholds in [De Lellis, Glaudo, Massaccesi and Vittone, Definition 1.2](https://arxiv.org/pdf/2404.17536v2#page=2) is strictly below $`c/2`$. The conjectured threshold is $`1/2`$ with a strict pointwise inequality. That case remains open here.
 
-The proof checks arrangements of two roots and four children. It takes the four-child and triangle packings from [Yongxi Lin's analysis of the six-centre problem](https://github.com/CoolRmal/Besicovitchs-1-2/blob/8b0e98aa712374c96da7e619624f5b36ed8d5fd3/paper/six-point-constant.tex). The change is to allow a radius above the root separation when its ball is disjoint from all the other balls. We give the finite tests explicitly and check them independently of the classification in that paper.
+The proof checks arrangements of two roots and four children. It takes the four-child and triangle packings from [Yongxi Lin's analysis of the six-centre problem](https://github.com/CoolRmal/Besicovitchs-1-2/blob/8b0e98aa712374c96da7e619624f5b36ed8d5fd3/paper/six-point-constant.tex). We allow a radius above the root separation when its ball is disjoint from all the other balls. We also use one packing to restrict the portion of the support that can occur in another. We give the finite tests explicitly and check them independently of the classification in that paper.
 
 ## Reduction to six points
 
@@ -96,6 +96,58 @@ The cross terms are short enough if $`u\lt t+G-E_i`$ and $`v\lt t+G-E_j`$. Impos
 
 Indeed the two strict upper bounds are positive. The sum of any two upper bounds, one per radius, exceeds $`t`$ whenever at least one of them is strict. Also $`V_i+V_j\ge 2\ge t`$. Thus the two intervals of permitted radii have a sum containing $`t`$, as required. Neither radius can exceed two. We try all three blue edges, then interchange colours for all the triangle tests.
 
+## Using one packing to bound the support in another
+
+The next test needs one more point, whose location is unknown. We first constrain its possible positions with a packing. Then another packing can use a smaller diameter bound. This test uses only radii at most one.
+
+Let $`A`$ consist of all limits of red points on further subsequences of the normalized compact pairs. For any one point $`z\in A`$ we may include $`z`$ among the red centres in (1). Indeed take a subsequence realizing that limit before shrinking the radii. We only use points within distance two of the red root, so the same leakage estimate applies. We will also use the sharper observation that for a red ball with centre $`p_k`$ and radius $`s\le1`$, its cross term with a blue ball of radius $`v_j`$ can be replaced by
+
+```math
+U_j+v_j,\qquad
+U_j\ge\sup\{|z-(e-w_j)|:z\in A,\ |z-p_k|\le s\}.
+```
+
+To justify this, count only the supported red and blue pieces as in (1). If the improved bound failed by a fixed positive amount along a subsequence, choose points in the two pieces witnessing that failure. The red points have a convergent subsequence with limit in the displayed set. The blue points are within $`v_j+o(1)`$ of the limiting blue centre. This contradicts the triangle inequality. There are only finitely many pairs of balls.
+
+We use the following elementary test twice. A blue pair of radii from zero to one, adding to $`M`$ and strictly less than $`x,y`$ respectively, exists if
+
+```math
+\min(x,y)>M-1,\qquad x+y>M.
+\tag{2}
+```
+
+This follows by intersecting $`[M-1,1]`$ with $`(M-y,x)`$.
+
+Fix $`k\in\{1,2\}`$ and $`L-1\le s\le1`$. Suppose some $`z\in A`$ at distance at most $`s`$ from $`p_k`$ has $`|z-p_i|\ge r_i+\varepsilon`$ for all three red indices, with $`0\lt\varepsilon\le1`$. Add its ball of radius $`\varepsilon`$ to the red triangle. Use the blue siblings with radii adding to $`M`$. Put $`T=c(R+M)+h\varepsilon`$. The target is $`T+\varepsilon`$. The new within-colour terms are short if $`s+L+1\lt T`$. The cross terms are short if the blue radii are strictly below the respective bounds
+
+```math
+\min\bigl(T+\varepsilon-R-E_j,\ T-s-d_{kj}\bigr)
+\quad(j=1,2).
+```
+
+If these tests pass, using (2), the hypothetical $`z`$ would violate (1). Thus every supported point of the closed $`s`$-ball about $`p_k`$ lies in one of the three closed balls with centres $`p_i`$ and radii $`r_i+\varepsilon`$.
+
+For the resulting intersection of two balls with centres $`p_i,p_k`$ and respective radii $`a,s`$, use the bound
+
+```math
+\begin{aligned}
+|z-(e-w_j)|&\le F(d_{ij},d_{kj},b)+F(a,s,b),
+\\ F(x,y,b)&=\tfrac12\sqrt{2x^2+2y^2-b^2},
+\qquad b=|p_i-p_k|.
+\end{aligned}
+```
+
+This is the triangle inequality through the midpoint, followed by the parallelogram identity. We can omit an intersection if $`a+s\lt b`$. Otherwise take the minimum with the two triangle bounds $`d_{ij}+a`$ and $`d_{kj}+s`$. Taking the maximum over the three intersections gives an upper bound $`U_j`$.
+
+Finally put radius $`s`$ at $`p_k`$ and $`L-s`$ at the other red child $`p_f`$. Choose blue sibling radii adding to $`M`$ again. Test (2) with the two bounds
+
+```math
+c(L+M)-\max\bigl(U_j,d_{fj}+L-s\bigr)
+\quad(j=1,2).
+```
+
+If it passes, every term in the improved diameter bound is too short. We try the same argument with colours reversed.
+
 ## Covering the arrangements
 
 [The integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/bounds.py) subdivides eight real intervals. Here is the parametrization and the justification for discarding boxes.
@@ -141,6 +193,8 @@ We use upper endpoints on the left sides of strict tests and lower endpoints on 
 
 Whenever an intersection is empty or a packing test succeeds, the whole box is discarded. Otherwise bisect a coordinate at an interior grid point and retain both closed halves. The choice of coordinate affects only the work required. An undecided box without such a split, or exhaustion of the visit budget, stops the checker with an error.
 
-Run the linked checker with Python 3.11 or later. It prints the scaled constant, the scale and traversal counts when both orientations have been exhausted. A second implementation in C++ of these tests on a different grid visited 155,706 boxes to a maximum depth of 74, with 117 empty boxes, 31,172 four-child exclusions and 46,565 triangle exclusions. We use the accompanying Python implementation for reproducibility.
+For the support test, the first upper bound $`T+\varepsilon-R-E_j`$ is evaluated as $`M+h(R+M)+c\varepsilon-E_j`$, so a lower bound on $`R`$ suffices here as well. Both midpoint estimates take upper bounds for the two distances and a lower bound for the separation. The grid tries $`s=1,0.9,0.8,0.7`$ and $`\varepsilon=0.05,0.1,0.15,0.2,0.3,0.4,0.5`$. Once the first packing test works at a given $`s`$, further increases in $`\varepsilon`$ only enlarge the covering balls, so the code can proceed to the next $`s`$.
 
-The test is complete when no box remains. This contradicts (1), and hence the infimum of sufficient thresholds is strictly less than $`0.691`$. The check uses integer arithmetic. Neither the geometric argument nor its translation to code has been formally verified.
+Run the linked checker with Python 3.11 or later. It prints the scaled constant, the scale and traversal counts once both orientations have been exhausted. The reviewed Python checker exhausted both orientations in 37,114 boxes to a maximum depth of 44. It discarded 183 empty boxes and ruled out 5,959 boxes by the four-child test, 10,016 by the triangle tests and 2,400 by restricting the supported pieces. The separate C++ prototype, on a coarser grid of scale $`10^7`$, visited 36,712 boxes to a maximum depth of 44. It found 135 empty boxes, ruled out 5,837 by the four-child test and 9,999 by the triangle tests, and excluded the last 2,386 by the additional support test.
+
+Every possible arrangement would belong to at least one surviving box. There are none. This contradicts (1) with the supported-piece observation, giving a sufficient threshold strictly below $`0.69`$. The computation uses integer arithmetic. The geometric argument and its implementation have not been formally verified.
