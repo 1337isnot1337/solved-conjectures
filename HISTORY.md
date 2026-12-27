@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Depth of flats in the stretched grid
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/README.md) a conjecture of Boris Bukh and Gabriel Nivasch from 2012. The depth of a flat in a set of $`n`$ points is the smallest number of points in a closed halfspace that contains the flat. The centerflat conjecture says that some $`k`$-flat in $`\mathbb R^d`$ always has depth about $`\frac{k+1}{k+d+1}n`$ and that no larger fraction is possible. Bukh and Nivasch [showed](https://arxiv.org/abs/1107.3421) the second part for lines, with a grid whose coordinates grow extremely fast, and expected the same grid to work for every $`k`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md) confirms this. The first part of the centerflat conjecture stays open for $`1\le k\le d-3`$.
+
 ## 27 December 2026 — Lean proofs for the Kaul–Reiniger questions
 
 New Lean modules prove the [degree-sum, forest, leaf and truncation results](results/kaul-reiniger-graph-packing/FORMALIZATION.md).
