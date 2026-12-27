@@ -4637,6 +4637,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Matching size Ramsey numbers for stars with a subdivided edge
+
+The Lean module [`ErdosFaudreeSubdividedStars.lean`](../lean/Conjectures/ErdosFaudreeSubdividedStars.lean) proves the equality for $`d\ge5`$ and, assuming the domination theorem of Shan, Sohn, Yuan and Henning, for every $`d\ge3`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-faudree-subdivided-stars/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

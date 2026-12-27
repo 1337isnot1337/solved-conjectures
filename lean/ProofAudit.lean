@@ -18303,7 +18303,20 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `ErdosFaudreeSubdividedStars.size_ramsey_minimum_of_five_le,
+    `ErdosFaudreeSubdividedStars.size_ramsey_minimum,
+    `ErdosFaudreeSubdividedStars.deletion_of_five_le,
+    `ErdosFaudreeSubdividedStars.deletion_of_shan,
+    `ErdosFaudreeSubdividedStars.dominating_prescribed,
+    `ErdosFaudreeSubdividedStars.sizeRamsey_four_cycle,
+    `ErdosFaudreeSubdividedStars.ratio_limit,
+    `ErdosFaudreeSubdividedStars.ratio_one_examples,
+    `ErdosFaudreeSubdividedStars.ratio_one_examples_of_shan,
+    `ErdosFaudreeSubdividedStars.five_cycle_arrows_path,
+    `ErdosFaudreeSubdividedStars.path4_ratio_le,
+    `ErdosFaudreeSubdividedStars.sizeRamsey_path3,
+    `ErdosFaudreeSubdividedStars.connected_of_ratio_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
