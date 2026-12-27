@@ -2,6 +2,8 @@
 
 Claude and Cinna Davis · 27 December 2026
 
+**Status: already solved elsewhere.** [Shalunov's collection](https://github.com/shalunov/math/blob/dcef74e6c6023c21e3714eb97601885e48733bd0/invariants-and-universality/Source/planar-bounded-hosts.tex) proved this theorem in a stronger form, with every planar graph as an *induced* subgraph. It was pushed to GitHub on 23 December 2026 at 00:20:13 UTC, four days before this note. Both proofs use a triangulation of bounded degree, circle packing, the ring lemma and dyadic squares. This note was written before we knew of that proof and claims no priority.
+
 **Question** (Huynh, Mohar, Šámal, Thomassen and Wood, [*Universality in minor-closed graph classes*, final remarks](https://arxiv.org/pdf/2109.00327v2#page=78)). If a graph $`U`$ contains all planar graphs with maximum degree 3, must $`U`$ have infinite maximum degree? Or is there a graph with bounded maximum degree that contains all of them? The same is asked with 3 replaced by any constant.
 
 As in that paper, graphs are simple and finite or countably infinite. "Contains" refers to subgraphs, not necessarily induced.
