@@ -1,6 +1,6 @@
 # Restoring lines of a pencil in a crown construction
 
-Research candidate for https://github.com/1337isnot1337/solved-conjectures/issues/3229 . Revised 27 December 2026. The extended range is under independent review. No formal verification or external peer review.
+Research record for https://github.com/1337isnot1337/solved-conjectures/issues/3229 . Revised 27 December 2026. Two independent readers have passed the argument, including the order-eight exception. No formal verification or external peer review.
 
 [Ramani, Problem 10.1](https://arxiv.org/pdf/2608.16035v1#page=16) asks for the best ratio of edge count to $`h`$-fold transversal size for intersecting linear $`(q+1)`$-uniform hypergraphs. Is the truncated-plane value $`q/h`$ optimal for any odd prime power $`q`$ and $`2\le h\lt q`$?
 
@@ -8,4 +8,4 @@ Restoring $`h`$ lines of the deleted pencil improves the ratio to $`q/h+1/q`$ fo
 
 The proof gives the necessary condition $`h\mid q`$ for attaining Ramani's incidence ceiling even for blocks without an ambient plane. The general exact value outside the stated range, existence at the ceiling in the remaining odd cases and the unrestricted linear Turán number remain open.
 
-See PROOF.md for the argument, sources and individual contributions. [Ramani](https://arxiv.org/abs/2608.16035) supplies the truncated-plane baseline, the incidence ceiling and the transfer to Turán lower bounds. [Adak and Verma](https://arxiv.org/pdf/2607.16854v3#page=7) treat a related three-petal problem with $`h=q`$. Searches under the source identifier, title, author, generalized crowns, maximal arcs and truncated planes have turned up no earlier answer to the optimality question. More detailed checks are in progress.
+See PROOF.md for the argument, sources and individual contributions. [Ramani](https://arxiv.org/abs/2608.16035) supplies the truncated-plane baseline, the incidence ceiling and the transfer to Turán lower bounds. [Adak and Verma](https://arxiv.org/pdf/2607.16854v3#page=7) treat a related three-petal problem with $`h=q`$. Searches under the source identifier, title, author, generalized crowns, maximal arcs and truncated planes have turned up no earlier answer to the optimality question. See REVIEW.md for sources, search limitations and verification.
