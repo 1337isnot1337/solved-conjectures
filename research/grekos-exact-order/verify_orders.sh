@@ -27,8 +27,15 @@ modules=(GrekosExactDefs GrekosExactBands GrekosExactCover GrekosExactIsolation
          GrekosExactMark GrekosExactLimit GrekosExactOrder GrekosExactLeast
          GrekosExactTail GrekosExactTailIff GrekosExactCertificate
          GrekosFourMoments GrekosFourCarries GrekosFourResets
-         GrekosSixLift GrekosSixSample GrekosSixGuard GrekosBinary)
-test "${#modules[@]}" -eq 18
+         GrekosSixLift GrekosSixSample GrekosSixGuard GrekosBinary
+         GrekosScheduleReset GrekosScheduleSample GrekosScheduleBlocks GrekosScheduleSpace
+         GrekosGuardWindows GrekosGuardDigits GrekosGuardIntervals
+         GrekosVerifyAssignment GrekosVerifyLocal GrekosVerify
+         GrekosComposeModel GrekosComposeProbes GrekosComposeTests GrekosComposeReadings
+         GrekosComposePins
+         GrekosHeightPair GrekosHeightClip GrekosHeightDigits GrekosHeightRows
+         GrekosHeightAnchor GrekosHeightCover GrekosHeightRadix GrekosHeightPerturb GrekosHeightGuard)
+test "${#modules[@]}" -eq 42
 for name in "${modules[@]}"; do
     echo "Checking $name"
     cp "$here/$name.lean" .
@@ -45,6 +52,14 @@ import GrekosSixLift
 import GrekosSixSample
 import GrekosSixGuard
 import GrekosBinary
+import GrekosScheduleReset
+import GrekosScheduleSpace
+import GrekosGuardIntervals
+import GrekosVerify
+import GrekosComposePins
+import GrekosHeightCover
+import GrekosHeightRadix
+import GrekosHeightGuard
 open GrekosFour GrekosOrderGrowth GrekosOrderGrowth.Block
 open scoped Pointwise
 
@@ -780,6 +795,698 @@ example (kn : k ≤ n) (size : f ∅ ≤ k)
   glue kn size loc
 
 end BinaryChecks
+
+section ScheduleChecks
+open Finset GrekosSchedule
+
+variable {B m L : ℕ} {slots : Finset (ℕ × ℕ)}
+
+example {u v : ℕ} (hu : u < m) (hv : v < m+1) (block : ℕ) :
+    let B := m*(m+1)
+    ∃ j, block*(B+1) ≤ j ∧ j < block*(B+1)+B ∧
+      j % (B+1) % m = u ∧ j % (B+1) % (m+1) = v :=
+  middle_pair hu hv block
+
+example {u : ℕ} (hu : u < m) (block : ℕ) :
+    ∃ j, block*(m+1) ≤ j ∧ j < block*(m+1)+m ∧ j % (m+1) % m = u :=
+  upper_slot hu block
+
+example (wide : m ≤ B) (few : slots.card < m)
+    (sizes : ∀ p ∈ slots, m ≤ p.1 ∧ p.1 ∣ B) (i : ℕ) :
+    ∃ j, i ≤ j ∧ j < i+(m+1) ∧ j % (B+1) < B ∧ ∀ p ∈ slots, j % (B+1) % p.1 ≠ p.2 :=
+  reset_often wide few sizes i
+
+example (few : slots.card < m) (sizes : ∀ p ∈ slots, p.1 = m ∨ p.1 = m+1) (i : ℕ) :
+    ∃ j, i ≤ j ∧ j < i+(m+1) ∧ Reset (m*(m+1)) slots j :=
+  middle_often few sizes i
+
+example (few : slots.card < m) (sizes : ∀ p ∈ slots, p.1 = m) (i : ℕ) :
+    ∃ j, i ≤ j ∧ j < i+(m+1) ∧ Reset m slots j :=
+  upper_often few sizes i
+
+example {i k : ℕ} (often : ∀ a, ∃ j, a ≤ j ∧ j < a+(m+1) ∧ Reset B slots j)
+    (seg : ResetInterval (Reset B slots) L i k) : k ≤ i+m :=
+  interval_bound often seg
+
+-- At h = 4 one special digit and two blocked offsets show why four are needed.
+example : (∀ j ∈ range 3, ¬Reset 12 {(3,0),(4,1)} (12+j)) ∧ Reset 12 {(3,0),(4,1)} 15 := by
+  unfold Reset
+  decide
+
+variable {R C : Type*} {b w : ℕ} {width : R → ℕ} {versioned : R → Bool}
+  {occ : Finset (Occurrence R b)} {fixed : (r : R) → Option (Fin (width r))}
+
+example (words : Finset (Bits b)) (few : words.card ≤ 2*m) :
+    ∃ p : Fin ((2*m).choose 2) → Option (Fin b),
+      ∀ x ∈ words, ∀ y ∈ words, sampled p x = sampled p y → x = y :=
+  separating_sample words few
+
+example (g : Guard m b width) {r : R} (off : versioned r = false)
+    (x y : Bits b) (i j : ℕ) :
+    GrekosSchedule.choice versioned g (r, x, i) = GrekosSchedule.choice versioned g (r, y, j) :=
+  unversioned g off x y i j
+
+example (few : occ.card ≤ 2*m) (miss : Incomplete versioned width occ)
+    (compat : Compatible fixed occ) :
+    ∃ g : Guard m b width, (∀ r i, fixed r = some i → ∀ key, g.2 r key = i) ∧
+      ∀ a ∈ occ, GrekosSchedule.choice versioned g a ≠ a.2.2 :=
+  guard_avoids few miss compat
+
+example (few : occ.card ≤ 2*m) :
+    (∃ g : Guard m b width, Works versioned fixed occ g) ↔
+      (∀ r, ∀ id : Bits b, ∃ i : Fin (width r),
+        ∀ a ∈ occ, a.1 = r → identifier versioned a = id → i.val ≠ a.2.2) ∧
+      (∀ r i, fixed r = some i → ∀ a ∈ occ, a.1 = r → i.val ≠ a.2.2) :=
+  guard_iff few
+
+example [Fintype R] [DecidableEq R] :
+    Fintype.card (Guard m b width) =
+      (b+1)^((2*m).choose 2) * ∏ r, (width r)^(2^((2*m).choose 2)) :=
+  guard_card m b width
+
+example [DecidableEq R] (labels : Finset (R × ℕ)) (short : ∀ r, labels.card < width r) :
+    ∃ take : (r : R) → Fin (width r),
+      ∀ r, (r, (take r).val) ∉ labels ∧ ∀ i < (take r).val, (r,i) ∈ labels :=
+  least_missing labels short
+
+example [DecidableEq R] (few : occ.card ≤ 2*m)
+    (miss : Incomplete versioned width occ) (labels : Finset (R × ℕ))
+    (short : ∀ r, labels.card < width r) (apart : ∀ a ∈ occ, a.1 ∉ labels.image Prod.fst) :
+    ∃ g : Guard m b width, (∀ a ∈ occ, GrekosSchedule.choice versioned g a ≠ a.2.2) ∧
+      ∀ r ∈ labels.image Prod.fst, ∃ i : Fin (width r), (r,i.val) ∉ labels ∧ ∀ s, g.2 r s = i :=
+  coarse_guard few miss labels short apart
+
+example [Fintype C] (degree : C → ℕ) :
+    Fintype.card (Reading w degree) = ∑ c, ∑ k : Fin (degree c), w^(k.val+1) :=
+  reading_card w degree
+
+example [Fintype R] [DecidableEq R] [Fintype C] (degree : C → ℕ)
+    (positive : ∀ r, 0 < width r) :
+    (∃ s : ℕ → Guard m b width ⊕ Reading w degree,
+      ∀ a, ∃ j < L, j % (B+1) = B ∧ s j = a) ↔
+      ((b+1)^(budget m) * (∏ r, (width r)^(2^(budget m))) +
+        (∑ c, ∑ k : Fin (degree c), w^(k.val+1))) * (B+1) ≤ L :=
+  schedule_iff degree positive
+
+example [DecidableEq R] {degree : C → ℕ}
+    {s : ℕ → Guard m b width ⊕ Reading w degree} (run : Runs B L s)
+    (xs : List (Occurrence R b)) (few : xs.length ≤ 2*m)
+    (miss : Incomplete versioned width xs.toFinset) (compat : Compatible fixed xs.toFinset) :
+    ∃ j < L, j % (B+1) = B ∧ ∃ g, s j = Sum.inl g ∧
+      (∀ r i, fixed r = some i → ∀ key, g.2 r key = i) ∧
+      ∀ a ∈ xs, GrekosSchedule.choice versioned g a ≠ a.2.2 :=
+  scheduled_guard run xs few miss compat
+
+example {degree : C → ℕ} {s : ℕ → Guard m b width ⊕ Reading w degree}
+    (run : Runs B L s) (c : C) (k : Fin (degree c)) (indices : Fin (k.val+1) → Fin w) :
+    ∃ j < L, j % (B+1) = B ∧ s j = Sum.inr ⟨c, k, indices⟩ :=
+  scheduled_reading run c k indices
+
+example [Fintype R] [DecidableEq R] [Fintype C]
+    (degree : C → ℕ) (m B I E : ℕ) (positive : ∀ r, 0 < width r)
+    (bounded : ∀ c, degree c ≤ m-1) :
+    ∃ W : ℕ, ∀ x ≥ W, ∀ b ≤ x^I, ∀ w ≤ x^E,
+      ∃ s : ℕ → Guard m b width ⊕ Reading w degree, Runs B (2^x) s :=
+  schedule_eventually width degree m B I E positive bounded
+
+end ScheduleChecks
+
+section CarryWindowChecks
+open Finset GrekosGuard
+
+variable {p h L i k w : ℕ} {Q b a T : ℤ} {R : ℕ → Prop}
+  {c d e : ℕ → ℤ} {finish : ℤ → Prop} {Digit : ℕ → Set ℤ}
+  {lo hi : ℕ → Fin p → ℤ}
+
+example : Window Q b Digit e finish L i k ↔
+    ∃ path : ℕ → ℤ, (∀ n, i ≤ n → n ≤ k → |path n| ≤ b) ∧
+      (∀ n, i ≤ n → n < k → Q * path (n+1) - path n + e n ∈ Digit n) ∧
+      (i = 0 → path 0 = 0) ∧ (k = L → finish (path L)) :=
+  Iff.rfl
+
+example (le : i ≤ k) : Window Q b Digit e finish L i k ↔
+    ∃ path : Fin (k-i+1) → ↥(Finset.Icc (-b) b),
+      (∀ r : Fin (k-i), Q * (path r.succ).val - (path r.castSucc).val + e (i+r.val)
+        ∈ Digit (i+r.val)) ∧
+      (i = 0 → (path 0).val = 0) ∧ (k = L → finish (path (Fin.last (k-i))).val) :=
+  finite_window_iff le
+
+example {D : ℕ → Set ℤ} {f : ℕ → ℤ} (ok : Window Q b Digit e finish L i k)
+    (incl : ∀ n, i ≤ n → n < k → Digit n ⊆ D n)
+    (same : ∀ n, i ≤ n → n < k → e n = f n) :
+    Window Q b D f finish L i k :=
+  window_mono ok incl same
+
+example {x y u v z t : ℤ} (big : 2*b < Q) (hx : |x| ≤ b) (hy : |y| ≤ b)
+    (left : Q*u-x+t = z) (right : Q*v-y+t = z) : x = y ∧ u = v :=
+  GrekosGuard.reset_unique big hx hy left right
+
+example (big : 2*b < Q) (fixed : ∀ j < L, R j → ∃ z, Digit j = {z}) :
+    Window Q b Digit e finish L 0 L ↔ ∀ i k, GrekosFour.ResetInterval R L i k →
+      Window Q b Digit e finish L (i-1) (min (k+1) L) :=
+  GrekosGuard.reset_intervals_iff big fixed
+
+example (big : 2*b < Q) (fixed : ∀ j < L, R j → ∃ z, Digit j = {z})
+    (gap : ∀ i, i+w ≤ L → ∃ j, i ≤ j ∧ j < i+w ∧ R j) :
+    Window Q b Digit e finish L 0 L ↔ ∀ i k, i ≤ k → k ≤ L → k ≤ i+w+1 →
+      Window Q b Digit e finish L i k :=
+  windows_iff big fixed gap
+
+example (pos : 0 < Q) (nonneg : 0 ≤ b) (bd : ∀ j < L, |d j - e j| ≤ b*(Q-1))
+    (start : c 0 = 0) (step : ∀ j < L, c j + d j - e j = Q * c (j+1)) :
+    ∀ j ≤ L, |c j| ≤ b :=
+  GrekosGuard.carry_bound pos nonneg bd start step
+
+example (pos : 0 < Q) (nonneg : 0 ≤ b)
+    (bd : ∀ j < L, ∀ z ∈ Digit j, |z - e j| ≤ b*(Q-1)) :
+    (∃ d : ℕ → ℤ, (∀ j < L, d j ∈ Digit j) ∧ ∃ u, finish u ∧
+      (∑ j ∈ range L, (d j - e j) * Q^j) = u * Q^L) ↔
+      Window Q b Digit e finish L 0 L :=
+  digits_iff pos nonneg bd
+
+example (nb : 0 ≤ b) (big : 2*b < Q)
+    (bd : ∀ j < L, ∀ z ∈ Digit j, |z - e j| ≤ b*(Q-1))
+    (fixed : ∀ j < L, R j → ∃ z, Digit j = {z})
+    (gap : ∀ i, i+w ≤ L → ∃ j, i ≤ j ∧ j < i+w ∧ R j) :
+    (∃ d : ℕ → ℤ, (∀ j < L, d j ∈ Digit j) ∧
+      (∑ j ∈ range L, (d j - e j) * Q^j) ≡ a * Q^L [ZMOD T * Q^L]) ↔
+      ∀ i k, i ≤ k → k ≤ L → k ≤ i+w+1 →
+        Window Q b Digit e (fun u => u ≡ a [ZMOD T]) L i k :=
+  modEq_windows_iff nb big bd fixed gap
+
+example (nb : 0 ≤ b) (big : 2*b < Q)
+    (bd : ∀ j < L, ∀ z ∈ Digit j, |z - e j| ≤ b*(Q-1))
+    (fixed : ∀ j < L, R j → ∃ z, Digit j = {z})
+    (gap : ∀ i, i+w ≤ L → ∃ j, i ≤ j ∧ j < i+w ∧ R j) :
+    (∃ d : ℕ → ℤ, (∀ j < L, d j ∈ Digit j) ∧
+      (∑ j ∈ range L, (d j - e j) * Q^j) = a * Q^L) ↔
+      ∀ i k, i ≤ k → k ≤ L → k ≤ i+w+1 → Window Q b Digit e (fun u => u = a) L i k :=
+  exact_windows_iff nb big bd fixed gap
+
+example {l u : Fin p → ℤ} {z : ℤ} (ord : ∀ r, l r ≤ u r) :
+    z ∈ Set.Icc (∑ r, l r) (∑ r, u r) ↔
+      ∃ x : Fin p → ℤ, (∀ r, x r ∈ Set.Icc (l r) (u r)) ∧ ∑ r, x r = z :=
+  sum_intervals_iff ord
+
+variable (few : p+1 ≤ h) (big : 200*(h : ℤ) < Q)
+  (ord : ∀ j < L, ∀ r, lo j r ≤ hi j r)
+  (bd : ∀ j < L, ∀ r, -(2*Q) ≤ lo j r ∧ hi j r ≤ 2*Q)
+  (target : ∀ j < L, |e j| ≤ 2*Q)
+
+include few big ord bd target
+
+example (fixed : ∀ j < L, R j → ∀ r, lo j r = hi j r)
+    (gap : ∀ i, i+w ≤ L → ∃ j, i ≤ j ∧ j < i+w ∧ R j) :
+    (∃ x : ℕ → Fin p → ℤ, (∀ j < L, ∀ r, x j r ∈ Set.Icc (lo j r) (hi j r)) ∧
+      (∑ j ∈ range L, ((∑ r, x j r) - e j) * Q^j) ≡ a * Q^L [ZMOD T * Q^L]) ↔
+      ∀ i k, i ≤ k → k ≤ L → k ≤ i+w+1 →
+        Window Q (100*h) (fun j => Set.Icc (∑ r, lo j r) (∑ r, hi j r)) e
+          (fun u => u ≡ a [ZMOD T]) L i k :=
+  candidate_iff few big ord bd target fixed gap
+
+-- Use the simultaneous reset schedules directly at both scales.
+variable {m : ℕ} {occ : Finset (ℕ × ℕ)}
+
+example (card : occ.card < m) (sizes : ∀ t ∈ occ, t.1 = m ∨ t.1 = m+1)
+    (fixed : ∀ j < L, GrekosSchedule.Reset (m*(m+1)) occ j → ∀ r, lo j r = hi j r) :
+    (∃ x : ℕ → Fin p → ℤ, (∀ j < L, ∀ r, x j r ∈ Set.Icc (lo j r) (hi j r)) ∧
+      (∑ j ∈ range L, ((∑ r, x j r) - e j) * Q^j) ≡ a * Q^L [ZMOD T * Q^L]) ↔
+      ∀ i k, i ≤ k → k ≤ L → k ≤ i+(m+1)+1 →
+        Window Q (100*h) (totals lo hi) e (fun u => u ≡ a [ZMOD T]) L i k :=
+  candidate_iff few big ord bd target fixed
+    (fun i _ => GrekosSchedule.middle_often card sizes i)
+
+example (card : occ.card < m) (sizes : ∀ t ∈ occ, t.1 = m)
+    (fixed : ∀ j < L, GrekosSchedule.Reset m occ j → ∀ r, lo j r = hi j r) :
+    (∃ x : ℕ → Fin p → ℤ, (∀ j < L, ∀ r, x j r ∈ Set.Icc (lo j r) (hi j r)) ∧
+      (∑ j ∈ range L, ((∑ r, x j r) - e j) * Q^j) = a * Q^L) ↔
+      ∀ i k, i ≤ k → k ≤ L → k ≤ i+(m+1)+1 →
+        Window Q (100*h) (totals lo hi) e (fun u => u = a) L i k := by
+  simpa only [zero_mul, Int.ModEq, Int.emod_zero] using
+    candidate_iff (a := a) (T := 0) few big ord bd target fixed
+      (fun i _ => GrekosSchedule.upper_often card sizes i)
+
+end CarryWindowChecks
+
+section VerifyAssignmentChecks
+open GrekosVerify
+variable {α β G : Type*} {k : ℕ}
+
+example (x : Fin k → α) : bag x = (List.ofFn x : Multiset α) := rfl
+
+example {f : α → β} {U : Multiset α} {h : Fin k → β}
+    (matchHeaders : U.map f = bag h) :
+    ∃ x : Fin k → α, bag x = U ∧ f ∘ x = h :=
+  assign matchHeaders
+
+example (x : Fin k → α) (σ : Equiv.Perm (Fin k)) :
+    bag (x ∘ σ) = bag x :=
+  bag_perm x σ
+
+example {x y : Fin k → α} {f : α → β} {h : Fin k → β}
+    (same : bag x = bag y) (left : f ∘ x = h) (right : f ∘ y = h) :
+    ∃ σ : Equiv.Perm (Fin k), h ∘ σ = h ∧ x ∘ σ = y :=
+  reassign same left right
+
+example (check : β → α → Prop) (h : Fin k → β) (x : Fin k → α)
+    (σ : Equiv.Perm (Fin k)) (preserve : h ∘ σ = h) :
+    (∀ i, check (h i) ((x ∘ σ) i)) ↔ ∀ i, check (h i) (x i) :=
+  check_perm check h x σ preserve
+
+variable [AddCommMonoid G]
+
+example (allowed : β → α → Set G) (h : Fin k → β) (x : Fin k → α) :
+    totals allowed h x =
+      {s | ∃ z : Fin k → G, (∀ i, z i ∈ allowed (h i) (x i)) ∧ ∑ i, z i = s} :=
+  rfl
+
+example (allowed : β → α → Set G) (h : Fin k → β) (x : Fin k → α)
+    (σ : Equiv.Perm (Fin k)) (preserve : h ∘ σ = h) :
+    totals allowed h (x ∘ σ) = totals allowed h x :=
+  totals_perm allowed h x σ preserve
+
+example {D Q : Type*} (target : (D → G) → Prop)
+    (allowed : D → β → α → Set G) (h : Fin k → β) (x : Fin k → α)
+    (query : Q → D → Fin k → Set G)
+    (enlarge : ∀ q d i, allowed d (h i) (x i) ⊆ query q d i)
+    (sharp : ∃ q, ∀ d i, query q d i = allowed d (h i) (x i)) :
+    (∃ z : D → G, target z ∧ ∀ d, z d ∈ totals (allowed d) h x) ↔
+      ∀ q, ∃ z : D → G, target z ∧ ∀ d,
+        ∃ u : Fin k → G, (∀ i, u i ∈ query q d i) ∧ ∑ i, u i = z d :=
+  interval_probes target allowed h x query enlarge sharp
+
+end VerifyAssignmentChecks
+
+section VerifyChecks
+open GrekosBinary GrekosVerify
+variable {ι : Type*} {k b : ℕ} {H : Finset ι} {h : Fin k → H → Bool}
+    {f : Finset ι → ℕ} {V : Tests ι k}
+
+example (S : Finset ι) (U : Multiset (S → Bool)) :
+    Measured f k S U ↔ ∀ (T : Finset ι) (sub : T ⊆ S), T.card ≤ k →
+      (U.filter fun w => ∀ i ∈ T.attach, w ⟨i, sub i.property⟩ = true).card = f T :=
+  Iff.rfl
+
+example {x : Fin k → ι → Bool}
+    (reads : ∀ T : Finset ι, T.card ≤ k → reading (bag x) T = f T) (S : Finset ι) :
+    Measured f k S (bag (bits S ∘ x)) :=
+  measured_bits reads S
+
+example {h : Fin k → H → Bool} (empty : f ∅ = k)
+    (small : ∀ S : Finset ι, S.card ≤ 2*k-1 → ∃ U, Measured f k S U)
+    (head : Measured f k H (bag h)) :
+    ∃ x : Fin k → ι → Bool, bits H ∘ x = h ∧
+      (∀ T : Finset ι, T.card ≤ k → reading (bag x) T = f T) ∧
+      ∀ (S : Finset ι) (inside : H ⊆ S) (y : Fin k → S → Bool),
+        Measured f k S (bag y) → narrow inside ∘ y = h →
+        ∃ σ : Equiv.Perm (Fin k), h ∘ σ = h ∧ (bits S ∘ x) ∘ σ = y :=
+  reconstruct empty small head
+
+example {s Q b p d e c c' : ℤ} {r r' : ℕ}
+    (gap : 2*b < s) (room : s*p + 2*b < Q)
+    (cap : (r : ℤ) ≤ p) (cap' : (r' : ℤ) ≤ p)
+    (left : |s*r+d-e-Q*c| ≤ b) (right : |s*r'+d-e-Q*c'| ≤ b) :
+    r = r' ∧ c = c' :=
+  reading_unique gap room cap cap' left right
+
+-- The spacing and carry bounds used for the monomial digits.
+example {h Q p d e c c' : ℤ} {r r' : ℕ}
+    (positive : 0 < h) (many : 1 ≤ p) (large : 10000*h*p < Q)
+    (cap : (r : ℤ) ≤ p) (cap' : (r' : ℤ) ≤ p)
+    (left : |1000*h*r+d-e-Q*c| ≤ 100*h) (right : |1000*h*r'+d-e-Q*c'| ≤ 100*h) :
+    r = r' ∧ c = c' := by
+  apply reading_unique (s := 1000*h) (b := 100*h) _ _ cap cap' left right
+  · omega
+  · have step := Int.mul_le_mul_of_nonneg_left many positive.le
+    rw [Int.mul_one] at step
+    rw [Int.mul_assoc] at large
+    rw [Int.mul_assoc]
+    omega
+
+example (valid : GrekosVerify.Valid V h b) (empty : f ∅ = k) :
+    ¬ Candidate V h f ↔ Refuted V h f b :=
+  absent_iff valid empty
+
+-- Expand both sides and give only the three semantic hypotheses on tests.
+example (empty : f ∅ = k)
+    (bounded : ∀ j q, (V.need j q).card ≤ b)
+    (stable : ∀ (j : V.Index) (x : Fin k → ι → Bool), bits H ∘ x = h →
+      (∀ i, V.rank i < V.rank j → V.require i x) →
+      ∀ σ : Equiv.Perm (Fin k), h ∘ σ = h → (V.require j (x ∘ σ) ↔ V.require j x))
+    (test : ∀ (j : V.Index) (x : Fin k → ι → Bool), bits H ∘ x = h →
+      (∀ i, V.rank i < V.rank j → V.require i x) →
+      (V.require j x ↔ ∀ q, V.pass j q (bits (V.need j q) ∘ x))) :
+    (¬ ∃ x : Fin k → ι → Bool, bits H ∘ x = h ∧
+      (∀ T : Finset ι, T.card ≤ k → reading (bag x) T = f T) ∧
+      ∀ j, V.require j x) ↔
+    (∃ S : Finset ι, S.card ≤ 2*k-1 ∧ ¬ ∃ U, Measured f k S U) ∨
+    ¬ Measured f k H (bag h) ∨
+    ∃ (j : V.Index) (q : Equiv.Perm (Fin k) → V.Probe j)
+      (S : Finset ι) (inside : H ⊆ S),
+      S.card ≤ H.card + k.factorial * b ∧
+      ∃ useBits : ∀ σ, V.need j (q σ) ⊆ S,
+        ∀ y : Fin k → S → Bool, Measured f k S (bag y) → narrow inside ∘ y = h →
+          ∃ σ, ¬ V.pass j (q σ) (narrow (useBits σ) ∘ y) :=
+  absent_iff (V := V) (h := h) (b := b) ⟨bounded, stable, test⟩ empty
+
+end VerifyChecks
+
+section ComposeChecks
+open GrekosCompose GrekosVerify GrekosBinary Finset
+
+variable {ι : Type*} {k n a b : ℕ} {D : Model ι k n}
+  {x : Fin k → ι → Bool} {place f : Finset ι → ℕ}
+
+-- Expand the solution predicate all the way down to the legal digits.
+example : Solution D ↔ ∃ y : Fin k → ι → Bool,
+    (∀ r, bits D.H (y r) = D.header r ∧
+      ∀ t, D.accept t (D.header r) (bits (D.inspect t) (y r))) ∧
+    ∃ z : ℕ → Fin (k+n) → ℤ,
+      (∀ j < D.L, ∀ r, z j r ∈ Set.Icc (row D y j r).1 (row D y j r).2) ∧
+      (∑ j ∈ range D.L, ((∑ r, z j r) - D.e j) * D.Q^j) ≡
+        D.a * D.Q^D.L [ZMOD D.T * D.Q^D.L] :=
+  Iff.rfl
+
+example (bd : Bounds D) (ok : ∀ r, Good D r (x r)) :
+    Equation D x ↔ ∀ s, feasible D s (row D x) :=
+  equation_iff bd ok
+
+example (σ : Equiv.Perm (Fin k)) (hdr : D.header ∘ σ = D.header) :
+    aggregate (row D (x ∘ σ)) = aggregate (row D x) :=
+  aggregate_perm D x σ hdr
+
+variable [DecidableEq ι]
+
+example (s : Span D.L D.width) (laws : Probes D a b) (q : Probe D s) :
+    (need D s q).card ≤ max a ((D.width+1)*k*b) :=
+  need_bound s laws q
+
+example (s : Span D.L D.width) (laws : Probes D a b) (ok : ∀ r, Good D r (x r)) :
+    feasible D s (row D x) ↔
+      ∀ q, feasible D s (opened D s q (bits (need D s q) ∘ x)) :=
+  probe_iff s laws ok
+
+example (laws : Probes D a b) : Valid (tests D) D.header (budget D a b) :=
+  GrekosCompose.valid laws
+
+example (bd : Bounds D) :
+    Candidate (tests D) D.header f ↔ ∃ y : Fin k → ι → Bool, (∀ r, Good D r (y r)) ∧
+      (∀ U : Finset ι, U.card ≤ k → reading (bag y) U = f U) ∧ Equation D y :=
+  decoded_iff bd
+
+example (bd : Bounds D) (laws : Probes D a b) (empty : f ∅ = k) :
+    (¬ ∃ y : Fin k → ι → Bool, (∀ r, Good D r (y r)) ∧
+      (∀ U : Finset ι, U.card ≤ k → reading (bag y) U = f U) ∧ Equation D y) ↔
+    Refuted (tests D) D.header f (budget D a b) :=
+  decoded_absent_iff bd laws empty
+
+example (bd : Bounds D) (d : Displays D place) (ok : ∀ r, Good D r (x r))
+    (eq : Equation D x) (U : Finset ι) (ne : U.Nonempty) (size : U.card ≤ k) :
+    counts D (place U) = {reading (bag x) U} :=
+  forced_count bd d ok eq U ne size
+
+example (bd : Bounds D) (d : Displays D place) (ok : ∀ r, Good D r (x r))
+    (eq : Equation D x) :
+    ∀ U : Finset ι, U.card ≤ k → reading (bag x) U = table D place U :=
+  forced_table bd d ok eq
+
+example (bd : Bounds D) (d : Displays D place) :
+    Solution D ↔ Candidate (tests D) D.header (table D place) :=
+  solution_iff bd d
+
+example (bd : Bounds D) (d : Displays D place) (laws : Probes D a b) :
+    ¬ Solution D ↔ Refuted (tests D) D.header (table D place) (budget D a b) :=
+  GrekosCompose.absent_iff bd d laws
+
+-- A zero terminal modulus gives exact signed equality.
+example (bd : Bounds D) (d : Displays D place) (laws : Probes D a b) (zero : D.T = 0) :
+    (¬ ∃ y : Fin k → ι → Bool, (∀ r, Good D r (y r)) ∧
+      ∃ z : ℕ → Fin (k+n) → ℤ,
+        (∀ j < D.L, ∀ r, z j r ∈ Set.Icc (row D y j r).1 (row D y j r).2) ∧
+        (∑ j ∈ range D.L, ((∑ r, z j r) - D.e j) * D.Q^j) = D.a * D.Q^D.L) ↔
+      Refuted (tests D) D.header (table D place) (budget D a b) := by
+  simpa only [Solution, Equation, zero, zero_mul, Int.ModEq, Int.emod_zero] using
+    GrekosCompose.absent_iff bd d laws
+
+example (bd : Bounds D) (d : Displays D place) (laws : Probes D a b) (no : ¬ Solution D) :
+    ∃ P ⊆ range D.L, P.card ≤
+      (∑ t ∈ range (k+1), (max (2*k-1)
+        (D.H.card + k.factorial * max a ((D.width+1)*k*b))).choose t) + (D.width+1) ∧
+      ∀ v : ℕ → ℤ, (∀ j < D.L, |v j| ≤ 2*D.Q) →
+        (∀ j ∈ P, v j = D.e j) → ¬ Solution {D with e := v} :=
+  pinning bd d laws no
+
+end ComposeChecks
+
+section HeightChecks
+open GrekosHeight Finset
+
+section
+variable {p m C L : ℕ}
+variable {x y : Tuple p} {a b : ℕ}
+
+example (rows : Forced m x y) (arity : p + 1 = m) :
+    2 ≤ x.full.card ∧ 2 ≤ y.full.card ∧ x.fullᶜ.card + y.fullᶜ.card ≤ m-3 :=
+  Forced.counts rows arity
+
+example (rows : Forced m x y) (arity : p + 1 = m)
+    (cx : x.Bounded C) (cy : y.Bounded C) (left : x.Inherits a) (right : y.Inherits b) :
+    a + b ≤ (m-3) * C :=
+  joint_bound rows arity cx cy left right
+
+example (rows : Forced m x y) (arity : p + 1 = m)
+    (cx : x.Bounded C) (cy : y.Bounded C) (left : x.Inherits a) :
+    a + ∑ i, y.lower i ≤ (m-3) * C ∧ a + ∑ i, y.upper i ≤ (m-3) * C :=
+  complementary_bounds rows arity cx cy left
+
+example {x y : Tuple 2} (rows : Forced 3 x y)
+    (cx : x.Bounded C) (cy : y.Bounded C) (left : x.Inherits a) (right : y.Inherits b)
+    {α : Type*} {c mark : α} (retained : c ≠ mark → ∃ i, i ∉ x.full) :
+    x.full = univ ∧ y.full = univ ∧ a = 0 ∧ b = 0 ∧ c = mark :=
+  order_four rows cx cy left right retained
+
+example (rows : Forced m x y) (arity : p + 1 = m)
+    {S : Fin p → Set ℕ} {lo hi : Fin p → ℕ}
+    (bounds : ∀ i, S i ⊆ Set.Icc (lo i) (hi i))
+    (ends : ∀ i, lo i ∈ S i ∧ hi i ∈ S i)
+    (cap : ∀ i, hi i ≤ L) (full : ∀ i ∈ y.full, S i = Set.Icc 0 L) :
+    (∑ i, lo i) + 2 * L ≤ ∑ i, hi i ∧
+    ∀ n ∈ Set.Icc (∑ i, lo i) (∑ i, hi i),
+      ∃ f : Fin p → ℕ, (∀ i, f i ∈ S i) ∧ ∑ i, f i = n :=
+  complementary_heights rows arity bounds ends cap full
+
+end
+
+section
+variable {m C p : ℕ} (s : Scale m C)
+
+example (n e : Endpoint) (hn : n.Small m) (he : e.Small m)
+    (bound : n.weight + e.weight ≤ (m-3)*C) :
+    (n.lead < m*(C : ℤ)-e.lead ∧ n.val s + (s.G+1)/2 ≤ s.K - e.val s) ∨
+    (m*(C : ℤ)-e.lead ≤ n.lead ∧ s.K - e.val s + (3*C*s.Δ-2*m) ≤ n.val s ∧
+      (m*(C : ℤ)-e.lead < n.lead → s.K - e.val s + (s.G+1)/2 ≤ n.val s)) :=
+  crossed s n e hn he bound
+
+example (A Z e : Endpoint) (ha : A.Small m) (hz : Z.Small m) (he : e.Small m)
+    (bound : A.weight + Z.weight + e.weight ≤ (m-3)*C)
+    (inside : s.K - e.val s ∈ Set.Icc (A.val s) (Z.val s)) :
+    A.lead < m*(C : ℤ)-e.lead ∧ m*(C : ℤ)-e.lead ≤ Z.lead :=
+  displaced s A Z e ha hz he bound inside
+
+example {x y : Tuple p} (rows : Forced m x y) (arity : p + 1 = m)
+    (cx : x.Bounded C) (cy : y.Bounded C) (A Z a b : Endpoint)
+    (row : x.Inherits (A.weight + Z.weight))
+    (lo : y.Inherits a.weight) (hi : y.Inherits b.weight)
+    (hA : A.Small m) (hZ : Z.Small m) (ha : a.Small m) (hb : b.Small m)
+    (nominal : A.val s + 10*m*s.G ≤ Z.val s)
+    (actual : a.val s + 2*s.L ≤ b.val s)
+    (meets : max (A.val s) (s.K - b.val s) ≤ min (Z.val s) (s.K - a.val s)) :
+    4*m*s.H ≤ s.margin ∧
+    max (A.val s) (s.K - b.val s) + s.margin ≤ min (Z.val s) (s.K - a.val s) :=
+  clipped_width s rows arity cx cy A Z a b row lo hi hA hZ ha hb nominal actual meets
+
+end
+
+section
+variable {m n B d : ℕ}
+
+example (cap : Fin m → ℕ) (fits : n ≤ ∑ i, cap i) :
+    ∃ t : Fin m → ℕ, (∀ i, t i ≤ cap i) ∧ ∑ i, t i = n :=
+  distribute cap fits
+
+example {sel : ℕ → Fin m} {t : Fin m → ℕ} {i : Fin m}
+    (mem : n ∈ slot B d sel t i) : n ≤ t i * B^d + (B^d-1) :=
+  slot_bound mem
+
+example (pos : 0 < B) (d : ℕ) (sel : ℕ → Fin m) (t : Fin m → ℕ) :
+    (∑ i, slot B d sel t i) = Set.Icc 0 (((∑ i, t i) + 1) * B^d - 1) :=
+  displacement_range pos d sel t
+
+end
+
+section
+variable {m H w B d : ℕ}
+
+example (pos : 0 < H) (wide : 4*m*H ≤ w) (room : Fin m → ℕ)
+    (reserve : ∀ i, H-1 ≤ room i) (total : w ≤ ∑ i, room i) :
+    ∃ t : Fin m → ℕ, (∑ i, t i) = w/(2*H) ∧ ∀ i, t i * H + (H-1) ≤ room i :=
+  capacities pos wide room reserve total
+
+example (order : 3 ≤ m) (pos : 0 < B) (d : ℕ)
+    (l u z v : Fin m → ℕ) (a b : ℕ)
+    (low : ∑ i, z i = a) (high : ∑ i, v i = b)
+    (left : ∀ i, l i ≤ z i ∧ z i + (B^d-1) ≤ u i)
+    (right : ∀ i, l i + (B^d-1) ≤ v i ∧ v i ≤ u i)
+    (wide : a + 4*m*B^d ≤ b) :
+    ∃ t r : Fin m → ℕ,
+      (∑ i, t i) = (b-a)/(2*B^d) ∧ (∑ i, r i) = (b-a)/(2*B^d) ∧
+      ∀ sel sel' : ℕ → Fin m,
+        (∀ i, lowerRow B d z t sel i ⊆ Set.Icc (l i) (u i) ∧
+          upperRow B d v r sel' i ⊆ Set.Icc (l i) (u i)) ∧
+        (∑ i, lowerRow B d z t sel i) ∪ (∑ i, upperRow B d v r sel' i) = Set.Icc a b :=
+  guarded_rows order pos d l u z v a b low high left right wide
+
+end
+
+section
+variable {m C : ℕ} {s : Scale m C}
+
+example (s : Scale m C) (f : Fin m → Endpoint) :
+    (aggregate f).val s = ∑ i, (f i).val s :=
+  aggregate_val s f
+
+example (f : Fin m → Endpoint) (hf : ∀ i, (f i).Small 1) :
+    (aggregate f).Small m :=
+  aggregate_small f hf
+
+example (r : Resolution s) (l u : Fin m → Endpoint) (h : Profile s l u)
+    (e : Endpoint) (small : e.Small m)
+    (joint : (aggregate l).weight + (aggregate u).weight + e.weight ≤ (m-3)*C)
+    (inside : s.K - e.val s ∈ Set.Icc ((aggregate l).val s) ((aggregate u).val s))
+    (R : Fin m → ℤ) (tiny : ∀ i, |R i| ≤ r.D) (zero : ∑ i, R i = 0) :
+    ∃ z : Fin m → Anchor, Split r l u e R z :=
+  displaced_anchors r l u h e small joint inside R tiny zero
+
+end
+
+section
+variable {m C p B d L : ℕ} {s : Scale m C}
+
+example (r : Resolution s) (pos : 0 < B) (height : s.H = (↑(B^d) : ℤ))
+    (limit : s.L = L) {x y : Tuple p} (rows : Forced m x y) (arity : p+1 = m)
+    (cx : x.Bounded C) (cy : y.Bounded C) (l u : Fin m → Endpoint) (profile : Profile s l u)
+    (legal : ∀ i, 0 ≤ (l i).val s ∧ (l i).val s + 10*s.G ≤ (u i).val s)
+    (row : x.Inherits ((aggregate l).weight + (aggregate u).weight))
+    (a b : Endpoint) (lo : y.Inherits a.weight) (hi : y.Inherits b.weight)
+    (ha : a.Small m) (hb : b.Small m) (S : Fin p → Set ℕ) (f g : Fin p → ℕ)
+    (bounds : ∀ i, S i ⊆ Set.Icc (f i) (g i)) (ends : ∀ i, f i ∈ S i ∧ g i ∈ S i)
+    (cap : ∀ i, g i ≤ L) (full : ∀ i ∈ y.full, S i = Set.Icc 0 L)
+    (first : a.val s = ↑(∑ i, f i)) (last : b.val s = ↑(∑ i, g i))
+    (R₁ R₂ : Fin m → ℤ) (tiny₁ : ∀ i, |R₁ i| ≤ r.D) (zero₁ : ∑ i, R₁ i = 0)
+    (tiny₂ : ∀ i, |R₂ i| ≤ r.D) (zero₂ : ∑ i, R₂ i = 0)
+    (meets : max ((aggregate l).val s) (s.K - b.val s) ≤
+      min ((aggregate u).val s) (s.K - a.val s)) :
+    let e₁ := max ((aggregate l).val s) (s.K - b.val s)
+    let e₂ := min ((aggregate u).val s) (s.K - a.val s)
+    4*m*s.H ≤ s.margin ∧ e₁ + s.margin ≤ e₂ ∧
+    ∃ z v t q : Fin m → ℕ, ↑(∑ i, z i) = e₁ ∧ ↑(∑ i, v i) = e₂ ∧
+      Placed r l u l b R₁ z ∧ Placed r l u u a R₂ v ∧
+      (∑ i, t i) = (e₂.toNat-e₁.toNat)/(2*B^d) ∧
+      (∑ i, q i) = (e₂.toNat-e₁.toNat)/(2*B^d) ∧
+      ∀ sel sel' : ℕ → Fin m,
+        (∀ i, lowerRow B d z t sel i ⊆ Set.Icc ((l i).val s).toNat ((u i).val s).toNat ∧
+          upperRow B d v q sel' i ⊆ Set.Icc ((l i).val s).toNat ((u i).val s).toNat) ∧
+        let completed := (∑ i, lowerRow B d z t sel i) ∪ (∑ i, upperRow B d v q sel' i)
+        completed = Set.Icc e₁.toNat e₂.toNat ∧
+        ∀ n ∈ completed, ∃ w : Fin p → ℕ, (∀ i, w i ∈ S i) ∧ (n : ℤ) + ↑(∑ i, w i) = s.K :=
+  guarded_cover r pos height limit rows arity cx cy l u profile legal row a b lo hi ha hb
+    S f g bounds ends cap full first last R₁ R₂ tiny₁ zero₁ tiny₂ zero₂ meets
+
+end
+
+section
+
+example {m C : ℕ} {s : Scale m C} (r : Resolution s)
+    (B : ℤ) (d : ℕ) (leading : r.W = B*B^(d+1)) (weight : r.Y = powers B (d+1))
+    (z : Anchor) (t : ℤ) (v : ℕ → ℤ) :
+    z.val r + t*B^(d+1) + ∑ j ∈ range (d+1), v j * B^j =
+      (B*z.J - z.α + t)*B^(d+1) +
+        ∑ j ∈ range (d+1), ((if j = 0 then z.ε else -z.α) + v j) * B^j :=
+  anchor_expansion r B d leading weight z t v
+
+example {ι : Type*} [Fintype ι] (B : ℤ) (a c e : ι → ℤ) (large : 2 ≤ B)
+    (small : ∀ i, 10*|c i| < B) :
+    ∃ N : ℕ, ∀ d ≥ N, ∀ i,
+      0 < a i * B^(d+1) - c i * powers B d + e i ↔
+        0 < a i ∨ (a i = 0 ∧ (c i < 0 ∨ (c i = 0 ∧ 0 < e i))) :=
+  stable_tests B a c e large small
+
+end
+
+section
+variable {ρ : Type*} {p : ℕ}
+
+example (E : ρ × Fin p → ℕ) (r : ρ) (R : ℤ) :
+    ∑ i, R * perturb E r i = 0 :=
+  perturb_sum E r R
+
+variable [Fintype ρ]
+
+example (E : ρ × Fin p → ℕ) (inj : Function.Injective E)
+    (f : ρ → Fin (p+1) → ℕ) (size : ∑ r, ∑ i, f r i ≤ 2*(p+1))
+    (cancel : ∑ r, ∑ i, (f r i : ℤ) * perturb E r i = 0) :
+    ∀ r i, f r i = f r (Fin.last p) :=
+  perturb_rigid E inj f size cancel
+
+end
+
+section
+variable {ρ : Type*} [Fintype ρ] {m p C : ℕ} {s : Scale m C}
+
+example (f : ρ → Fin m → ℕ) (size : ∑ r, ∑ i, f r i ≤ 2*m)
+    (a : ρ → Fin m → ℤ) {A R D : ℤ} (cap : 0 ≤ A) (bound : ∀ r i, |a r i| ≤ A)
+    (pos : 0 < R) (large : 100*(m : ℤ)^2*R*(1+A) < D) :
+    2*m*|R * weighted f a| < D :=
+  perturb_small f size a cap bound pos large
+
+example {s : Scale (p+1) C} (res : Resolution s)
+    (E : ρ × Fin p → ℕ) (inj : Function.Injective E)
+    (f : ρ → Fin (p+1) → ℕ) (size : ∑ r, ∑ i, f r i ≤ 2*(p+1))
+    (used : ∃ r i, 0 < f r i) (missing : ∀ r, ∃ i, f r i = 0)
+    {A R : ℤ} (cap : 0 ≤ A) (bound : ∀ r i, |perturb E r i| ≤ A)
+    (rp : 0 < R)
+    (step : (↑(p+1 : ℕ) : ℤ)*R ∣ res.D)
+    (large : 100*(↑(p+1 : ℕ) : ℤ)^2*R*(1+A) < res.D)
+    (z : ρ → Fin (p+1) → Anchor)
+    (split : ∀ r, ∃ l u e, Split res l u e (fun i => R*perturb E r i) (z r))
+    (N : ℤ) :
+    R ≤ |res.D*N - weighted f (fun r i => (z r i).α)| :=
+  displaced_discrepancy res E inj f size used missing cap bound rp step large z split N
+
+example (r : Resolution s) {x y : Tuple p} (rows : Forced m x y)
+    (arity : p+1 = m) (cx : x.Bounded C) (cy : y.Bounded C)
+    (l u l' u' : Fin m → Endpoint)
+    (left : x.Inherits ((aggregate l).weight + (aggregate u).weight))
+    (right : y.Inherits ((aggregate l').weight + (aggregate u').weight))
+    (a b : Fin m → ℕ)
+    (first : ∀ i, a i = (l i).weight ∨ a i = (u i).weight)
+    (second : ∀ i, b i = (l' i).weight ∨ b i = (u' i).weight) :
+    100*((m : ℤ)+1) < 3*C*r.D ∧
+    3*C*r.D ≤ r.D*(m*(C : ℤ) - ↑(∑ i, a i) - ↑(∑ i, b i)) :=
+  nominal_discrepancy r rows arity cx cy l u l' u' left right a b first second
+
+example (r : Resolution s) (B c : ℤ) (a : Fin (2*m) → ℤ)
+    (cap : ∀ i, |a i| ≤ ((C : ℤ)+2)*r.D)
+    (radix : 2*(r.D*(2*m*((C : ℤ)+2)+m*C)) < B)
+    (carry : |c| ≤ 100*((m : ℤ)+1))
+    (lower : 100*((m : ℤ)+1) < |r.D*(m*(C : ℤ)) - ∑ i, a i|) :
+    |r.D*(m*(C : ℤ)) - ∑ i, a i| ≤ r.D*(2*m*((C : ℤ)+2)+m*C) ∧
+    ¬ B ∣ r.D*(m*(C : ℤ)) - ∑ i, a i + c :=
+  guard_digit r B c a cap radix carry lower
+
+end
+
+end HeightChecks
 LEAN
 
 for name in "${modules[@]}"; do
@@ -789,12 +1496,17 @@ for name in "${modules[@]}"; do
     if [[ "$name" == GrekosSixSample ]]; then ns=GrekosSix; fi
     if [[ "$name" == GrekosSixGuard ]]; then ns=GrekosSix.Guard; fi
     if [[ "$name" == GrekosBinary ]]; then ns=GrekosBinary; fi
+    if [[ "$name" == GrekosSchedule* ]]; then ns=GrekosSchedule; fi
+    if [[ "$name" == GrekosGuard* ]]; then ns=GrekosGuard; fi
+    if [[ "$name" == GrekosVerify* ]]; then ns=GrekosVerify; fi
+    if [[ "$name" == GrekosCompose* ]]; then ns=GrekosCompose; fi
+    if [[ "$name" == GrekosHeight* ]]; then ns=GrekosHeight; fi
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$name.lean" >>Audit.lean
 done
-test "$(grep -c '^example ' Audit.lean)" -eq 103
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 82
+test "$(grep -c '^example ' Audit.lean)" -eq 190
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 158
 "${check[@]}" Audit.lean | tee audit.txt
-allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 82
-echo 'Checked 18 local modules, 82 theorem signatures, 21 additional statements and 82 axiom reports.'
+allowed='does not depend on any axioms$|depends on axioms: \[(Quot\.sound|propext(, (Classical\.choice, )?Quot\.sound)?)\]$'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 158
+echo 'Checked 42 local modules, 158 theorem signatures, 32 additional statements and 158 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"
