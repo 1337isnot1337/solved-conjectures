@@ -549,6 +549,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on centres of covered cubes": "erdos-revesz-covered-cube-centres",
     "Erdős–Révész on discoveries in short planar windows": "erdos-revesz-planar-short-windows",
     "Erdős’s weighted lemniscate maximum": "erdos-lemniscate-integral-maximum",
+    "Chow and Yu on missing-digit measures in independent bases": "chow-yu-independent-bases",
     "Erdős–Reddy’s reciprocal approximation problem": "erdos-reddy-reciprocal-approximation",
     "Erdős–Rényi’s singular radii question": "erdos-renyi-singular-radii",
     "Burr–Erdős’s perturbation questions": "burr-erdos-perturbed-sequences",

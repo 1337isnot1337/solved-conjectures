@@ -139,6 +139,7 @@
   "erdos-revesz-covered-cube-centres": ["Erdős", "Erdos", "Révész", "Revesz", "random walk", "covered cube", "center", "centre", "record time", "deadline", "Question 17(b)"],
   "erdos-revesz-planar-short-windows": ["Erdős", "Erdos", "Révész", "Revesz", "planar random walk", "short window", "fresh range", "discovery count", "Question 19(i)", "1987"],
   "erdos-lemniscate-integral-maximum": ["Erdős", "Erdos", "polynomial lemniscate", "weighted area", "complex polynomials", "mixture formula", "1976"],
+  "chow-yu-independent-bases": ["Sam Chow", "Han Yu", "On a conjecture of Velani", "2610.28839", "Chow and Yu §1.4.1", "Chow and Yu §1.4.3", "Chow and Yu §1.4.4", "multiplicatively independent bases", "digit changes", "Fourier sums", "missing-digit measures", "missing digits", "Cantor measure", "dyadic approximation", "lacunary Diophantine approximation", "nonmonotone approximation", "moving targets", "shrinking targets", "Berry–Esseen bound", "central limit theorem", "Green–Kubo variance", "quantitative normality", "Borel–Cantelli lemma"],
   "erdos-reddy-reciprocal-approximation": ["Erdős", "Erdos", "Reddy", "rational approximation", "geometric convergence", "beta median", "entire functions", "1976 Problem 2"],
   "erdos-renyi-singular-radii": ["Erdős", "Erdos", "Rényi", "Renyi", "power series", "singular direction", "exponential gaps", "gap series", "1958", "1959"],
   "burr-erdos-perturbed-sequences": ["Erdős", "Erdos", "Burr", "perturbations", "subcomplete sequences", "golden ratio", "subset sums", "1981"],

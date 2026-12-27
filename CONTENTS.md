@@ -595,6 +595,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Pointwise normality in arbitrary real bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/README.md) | The greedy orbit is normal for any fixed target base greater than one under the Hochman–Shmerkin spectral hypothesis or for an ergodic measure of positive entropy in a multiplicatively independent real base. Includes self-similar measures with overlaps and an incommensurable contraction. | Not formalized | [Scenery](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/PROOF.md) · [Positive entropy](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/HOST.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/SOURCES.md) |
 
+## Chow and Yu on missing-digit measures in independent bases
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Chow and Yu on missing-digit measures in independent bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/README.md) | For multiplicatively independent integer bases, the proof gives Fourier bounds, an almost sure count of visits to moving targets without monotonicity and a quantitative central limit theorem in dimension one. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/PROOF.md) · [Visits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/TARGETS.md) · [Fluctuations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/LIMIT.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/SOURCES.md) |
+
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
 | Result | Scope | Lean status | Evidence |
