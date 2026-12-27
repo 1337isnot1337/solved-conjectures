@@ -154,20 +154,20 @@ Finally let $`s>q`$. Every restriction to $`q`$ layers is near extremal by (1) a
 
 ## 3. Triples with a matching constraint
 
-For $`t\ge 2`$ let $`J_t`$ have distinct vertices $`w_1,\ldots,w_t,b_1,\ldots,b_{t-1}`$ and triples
+For $`t\ge 2`$ let $`F_{P,t}`$ have distinct vertices $`w_1,\ldots,w_t,b_1,\ldots,b_{t-1}`$ and triples
 ```math
  \{b_i,w_i,w_j\}\qquad(1\le i\lt j\le t).
 ```
-This is $`F_{P,t}`$ of [Chen, Liu, Qi and Yang, Construction 2](https://arxiv.org/pdf/2511.17000v1#page=3). In their Theorem 1.4 the error is $`O(n)`$. Here we give an exact formula for fixed parameters, including the change of extremizer when $`s=t-1`$.
+We follow [Chen, Liu, Qi and Yang, Construction 2](https://arxiv.org/pdf/2511.17000v1#page=3). In their Theorem 1.4 the error is $`O(n)`$. Here we give an exact formula for fixed parameters, including the change of extremizer when $`s=t-1`$.
 
-Write $`U_a(n)`$ for all triples meeting a fixed set of $`a`$ vertices and $`u_a(n)=\binom n3-\binom{n-a}3`$. Let $`c(s,q)`$ be the maximum number of triples in a $`J_q`$-free system on $`s`$ vertices, with no matching condition. This constant can be computed independently of $`n`$. For example, let $`\mathcal J`$ consist of all distinct copies of $`J_q`$ on subsets of $`[s]`$, identified with their sets of triples. Then $`c(s,q)`$ is the degree of the polynomial
+Write $`U_a(n)`$ for all triples meeting a fixed set of $`a`$ vertices and $`u_a(n)=\binom n3-\binom{n-a}3`$. Let $`c(s,q)`$ be the maximum number of triples in a $`F_{P,q}`$-free system on $`s`$ vertices, with no matching condition. This constant can be computed independently of $`n`$. For example, let $`\mathcal J`$ consist of all distinct copies of $`F_{P,q}`$ on subsets of $`[s]`$, identified with their sets of triples. Then $`c(s,q)`$ is the degree of the polynomial
 ```math
  \sum_{\mathcal D\subseteq\mathcal J}(-1)^{|\mathcal D|}
  z^{|\bigcup\mathcal D|}(1+z)^{\binom s3-|\bigcup\mathcal D|}.
 ```
 Indeed, inclusion-exclusion counts the avoiding systems by size. In particular $`c(s,q)=\binom s3`$ for $`s\lt 2q-1`$. We do not estimate the cost of this finite computation or claim a simple expression for the general unrestricted Turán number.
 
-**Theorem 3.** Fix $`q\ge3`$ and $`s\ge1`$. For all sufficiently large $`n`$, the largest number of triples on $`n`$ vertices with no $`J_{q+1}`$ and no matching of size $`s+1`$ is
+**Theorem 3.** Fix $`q\ge3`$ and $`s\ge1`$. For all sufficiently large $`n`$, the largest number of triples on $`n`$ vertices with no $`F_{P,q+1}`$ and no matching of size $`s+1`$ is
 ```math
  \begin{cases}
  u_s(n) & s\lt q,
@@ -176,13 +176,13 @@ Indeed, inclusion-exclusion counts the avoiding systems by size. In particular $
  \end{cases}
  \tag{6}
 ```
-In the first two cases the only extremizers up to isomorphism are the indicated $`U_a(n)`$. In the last case choose $`s`$ vertices $`A`$, put any extremal $`J_q`$-free system on $`A`$, and partition the remaining vertices $`B`$ into $`q`$ balanced parts. Add all triples with one vertex of $`A`$ and two vertices in different parts of $`B`$. These are all the extremizers.
+In the first two cases the only extremizers up to isomorphism are the indicated $`U_a(n)`$. In the last case choose $`s`$ vertices $`A`$, put any extremal $`F_{P,q}`$-free system on $`A`$, and partition the remaining vertices $`B`$ into $`q`$ balanced parts. Add all triples with one vertex of $`A`$ and two vertices in different parts of $`B`$. These are all the extremizers.
 
 ### Constructions and high-degree vertices
 
-The vertex cover number of $`J_{q+1}`$ is $`q`$. If a cover misses $`k\ge1`$ of the $`w`$'s, it must contain the labels $`b_i`$ of all but the last of these $`k`$ vertices. Conversely, taking all labels works. This proves the assertions of avoidance for $`U_a(n)`$ when $`a\lt q`$.
+The vertex cover number of $`F_{P,q+1}`$ is $`q`$. If a cover misses $`k\ge1`$ of the $`w`$'s, it must contain the labels $`b_i`$ of all but the last of these $`k`$ vertices. Conversely, taking all labels works. This proves the assertions of avoidance for $`U_a(n)`$ when $`a\lt q`$.
 
-In the last construction every triple meets $`A`$ in an odd number of vertices. In a putative copy of $`J_{q+1}`$ the triples on the pair $`b_1,w_1`$ force $`w_2,\ldots,w_{q+1}`$ all to lie on the same side. If that side is $`A`$, all labels from $`b_2`$ onwards are there too, giving $`J_q`$ inside $`A`$. If it is $`B`$, these $`q`$ vertices must occupy different parts. Exactly one of $`b_1,w_1`$ lies in $`B`$ and would have to avoid all $`q`$ parts. Both alternatives are impossible. In every construction a cover of size at most $`s`$ gives the matching bound.
+In the last construction every triple meets $`A`$ in an odd number of vertices. In a putative copy of $`F_{P,q+1}`$ the triples on the pair $`b_1,w_1`$ force $`w_2,\ldots,w_{q+1}`$ all to lie on the same side. If that side is $`A`$, all labels from $`b_2`$ onwards are there too, giving $`F_{P,q}`$ inside $`A`$. If it is $`B`$, these $`q`$ vertices must occupy different parts. Exactly one of $`b_1,w_1`$ lies in $`B`$ and would have to avoid all $`q`$ parts. Both alternatives are impossible. In every construction a cover of size at most $`s`$ gives the matching bound.
 
 Take an extremizer $`H`$. We argue along sequences with $`n\to\infty`$, passing to subsequences as needed. In particular, if there were counterexamples of unbounded order we could take such a sequence. Set
 ```math
@@ -226,7 +226,7 @@ Use $`B`$ for the remaining set of size $`k=m-O(\sqrt m)`$. Theorem 2 gives a ba
 
 Here is an embedding used in both remaining cases. Suppose $`h\ge2`$, and a triple $`abx`$ uses two distinct vertices $`a,b`$ of $`A`$ corresponding to partite layers and a vertex $`x\in B`$. Suppose that for some part $`D`$, color $`b`$ is present from $`x`$ to all but $`o(k)`$ vertices outside $`D`$. This always holds for a typical $`x`$, taking its own part. Then we get a forbidden copy.
 
-Take $`w_1=x,b_1=b,w_2=a`$ and $`b_2=y`$ for a typical $`y\in D`$ different from $`x`$. For the remaining $`q-1`$ core positions use one representative of each of the other $`h-1`$ parts, preceded by $`q-h`$ additional vertices in those parts. For the stars at the additional vertices use the $`q-h`$ complete layers of the model. For the stars at the representatives, except the final one, take $`h-2`$ distinct partite layers other than $`a,b`$. There are enough such layers. All choices of new core vertices can be made distinct and typical, with the required colors to earlier vertices. Indeed, each prescribed part has linear size and only $`o(k)`$ choices are lost to each earlier requirement, including colors $`b`$ from $`x`$ and $`a`$ from $`y`$. The initial triple is $`abx`$, so all triples of $`J_{q+1}`$ are present.
+Take $`w_1=x,b_1=b,w_2=a`$ and $`b_2=y`$ for a typical $`y\in D`$ different from $`x`$. For the remaining $`q-1`$ core positions use one representative of each of the other $`h-1`$ parts, preceded by $`q-h`$ additional vertices in those parts. For the stars at the additional vertices use the $`q-h`$ complete layers of the model. For the stars at the representatives, except the final one, take $`h-2`$ distinct partite layers other than $`a,b`$. There are enough such layers. All choices of new core vertices can be made distinct and typical, with the required colors to earlier vertices. Indeed, each prescribed part has linear size and only $`o(k)`$ choices are lost to each earlier requirement, including colors $`b`$ from $`x`$ and $`a`$ from $`y`$. The initial triple is $`abx`$, so all triples of $`F_{P,q+1}`$ are present.
 
 ### More colors than stars
 
@@ -238,7 +238,7 @@ so the expected sum to $`Q`$ is at most $`s+o(1)`$. All bounds are uniform in $`
 
 Thus for some part $`D`$ all but $`o(k)`$ pairs from $`x`$ outside $`D`$ are full. Indeed, the indicators of empty pairs in the transversal are independent. Their sum equals one with probability tending to one, so its variance tends to zero. The sum of their individual variances tends to zero, and their means sum to $`1+o(1)`$. Exactly one part therefore has empty-pair probability $`1-o(1)`$, and the probability of a pair neither full nor empty in any part is $`o(1)`$.
 
-There is consequently no triple meeting $`A`$ twice. Also $`H[A]`$ is $`J_q`$-free. Any such copy would give the last $`q`$ core vertices and their labels, and a full pair of $`B`$ would supply $`b_1,w_1`$. The upper bound is now $`s\,t(k,q)+c(s,q)`$ by (1). Equality forces precisely the stated examples by Theorem 1.
+There is consequently no triple meeting $`A`$ twice. Also $`H[A]`$ is $`F_{P,q}`$-free. Any such copy would give the last $`q`$ core vertices and their labels, and a full pair of $`B`$ would supply $`b_1,w_1`$. The upper bound is now $`s\,t(k,q)+c(s,q)`$ by (1). Equality forces precisely the stated examples by Theorem 1.
 
 ### Equal numbers of colors and stars
 
