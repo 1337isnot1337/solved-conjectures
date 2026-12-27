@@ -95,7 +95,7 @@ Put $`g=\min E_{66L}`$. We will show that for
 ```
 there are exactly two lengths
 ```math
-               E_s=E_{66L}=\{g,h\},\qquad L<g<h\le2L .
+               E_s=E_{66L}=\{g,h\},\qquad L\lt g\lt h\le2L .
                \tag{5}
 ```
 Here $`s>400L`$ by the contradiction hypothesis.
@@ -131,7 +131,7 @@ We have $`s\le A_*-2K`$ since $`g>L`$. Suppose there is a third length $`c`$ in 
 
 Set $`R=2N-Lg-480L>0`$. We have
 ```math
-                         R<gh/q .
+                         R\lt gh/q .
                          \tag{8}
 ```
 For $`q=1`$ this follows from (7). For $`q>1`$, (6) and (4) give $`N<47L+gh/q`$ and $`N<47L+Lg`$, which give (8).
