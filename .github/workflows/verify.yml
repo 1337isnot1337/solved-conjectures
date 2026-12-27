@@ -1240,6 +1240,9 @@ jobs:
       - name: Check the rainbow rectangle constructions for proper edge-colorings
         if: ${{ !contains(steps.scope.outputs.skip, ',v582,') }}
         run: python3 -I -B results/cho-rainbow-rectangles/check.py
+      - name: Check the rectangle and minimal cover arguments in small Latin squares
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3119,') }}
+        run: python3 -I -B results/latin-square-symbol-coverage/check_rectangles.py
       - name: Check the congruence for small covers of even Latin squares
         if: ${{ !contains(steps.scope.outputs.skip, ',v579,') }}
         run: python3 -I -B results/best-marbach-stones-wanless/check_cover.py
@@ -2524,6 +2527,8 @@ jobs:
           python3 -I -B results/tallini-partial-ovoids/check_tallini.py
           python3 -I -B results/tallini-partial-ovoids/check_global_gap.py
           python3 -I -B results/tallini-partial-ovoids/check_ovoid_digits.py
+          python3 -I -B results/tallini-partial-ovoids/check_simple_points.py
+          python3 -I -B results/tallini-partial-ovoids/check_cubic_lift.py
       - name: Check commuting components in upper unitriangular groups
         if: ${{ !contains(steps.scope.outputs.skip, ',v583,') }}
         run: python3 -I -B results/unitriangular-cliques/check_strata.py
