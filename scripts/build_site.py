@@ -385,6 +385,7 @@ STATUS_LABEL_SLUGS = {
     "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
     "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
+    "Ortel–Schneider on radial limits of power series with bounded coefficients": "radial-limits-small-coefficients",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Alon and coauthors on interleaving points on convex curves": "interleaving-convex-curves",
