@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. The case in which the support is a disjoint union of even cycles has a [Lean proof](FORMALIZATION.md) using only the standard axioms; forest parts are not formalized.
 
 The exact full-rainbow threshold holds on pseudoforest supports when every color offers an entire alternating pattern or nothing on each cycle. Colors may skip different cycles; forest edges are unrestricted. The general conjecture is open.
 

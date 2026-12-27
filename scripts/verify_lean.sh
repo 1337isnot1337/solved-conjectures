@@ -10293,6 +10293,11 @@ modules=(
   Conjectures.KVWXColorability.Count
   Conjectures.KVWXColorability
   Conjectures.AbdiSchwarczMfmcTest
+  Conjectures.AharoniBergerCyclePacking
+  Conjectures.Erdos1011Mycielskian
+  Conjectures.TransitiveSpheres
+  Conjectures.HajnalSingularCardinalThreshold
+  Conjectures.BollobasErdosFixedIrrational
   Conjectures.KaulReinigerGraphPacking.Basic
   Conjectures.KaulReinigerGraphPacking.Tools
   Conjectures.KaulReinigerGraphPacking.Forest
