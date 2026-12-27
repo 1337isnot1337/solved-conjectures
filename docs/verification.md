@@ -1,5 +1,9 @@
 # Verification
 
+## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
+
 ## White’s question on Volterra values of holomorphic operator functions
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/REVIEW.md) gives the reviewed versions, the points checked, the standard theorems that are cited and the search for earlier work.

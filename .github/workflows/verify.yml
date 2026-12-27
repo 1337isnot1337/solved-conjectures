@@ -2086,6 +2086,22 @@ jobs:
           cat "$RUNNER_TEMP"/bbk-rect-*.txt
           test "$failed" = 0
           test "$(grep -c '^a=[0-9]* .* ok ' <(cat "$RUNNER_TEMP"/bbk-rect-*.txt))" = 75
+      - name: Check the numerators for the odd q-products
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3278,') }}
+        working-directory: results/bbk-nonnegative-numerators
+        run: |
+          g++ -std=c++17 -O3 -march=native steps.cpp -o "$RUNNER_TEMP/bbk-steps"
+          pids=()
+          for range in "9 67" "68 73" "74 77" "78 80"; do
+            "$RUNNER_TEMP/bbk-steps" $range > "$RUNNER_TEMP/bbk-steps-${range% *}.txt" &
+            pids+=("$!")
+          done
+          failed=0
+          for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
+          cat "$RUNNER_TEMP"/bbk-steps-*.txt
+          test "$failed" = 0
+          test "$(grep -c '^a=[0-9]* .* ok ' <(cat "$RUNNER_TEMP"/bbk-steps-*.txt))" = 72
+          python3 -I -B tails.py
       - name: Check Erdős–Gyárfás exterior matching and acyclic cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v384,') }}
         run: |
