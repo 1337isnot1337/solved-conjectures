@@ -12,6 +12,14 @@ Consequently, with three parts of linear size and $`s=o(n)`$, the maximum defect
 
 [Proof, including the higher-color extension](PROOF.md) · [Finite check of the counting lemma](check_rank.py)
 
+## A three-quarter degree threshold
+
+[The new three-part theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/THREE-QUARTERS.md) concerns any three linear-sized sets covering all but $`o(n)`$ vertices. For each $`\varepsilon>0`$, a positive proportion of the vertices of some part must miss at least a $`1/4-\varepsilon`$ fraction of one of the other parts. This strengthens the $`1/6-o(1)`$ bound on the maximum missing fraction for equal parts above.
+
+In a coloring after a cross edge is deleted, call a color private to a part if it occurs there and in neither other part. When all cross degrees have a fixed margin above three quarters of the opposite side, sampling bounds how many selected colorings can fail to provide private colors. In the remaining colorings an internal edge forces a large independent set in another part. Counting its witnesses leads to a contradiction.
+
+A second reader checked the sampling estimate, the private-color and witness arguments, and the final application of the earlier counting lemma. A December 27 search for related bounds, including the sources cited below, found no prior result of this form. The exponent $`3/4`$ in Yu's work concerns the order of the defect, a different quantity.
+
 ## At the balanced threshold
 
 The [second argument](THRESHOLD.md) applies to three disjoint sets of size $`t`$ missing only $`o(t^2)`$ cross edges. It forces at least $`t-o(t)`$ vertices outside. When the outside has size $`t+o(t)`$, the total number of edges is at most $`(1/4+o(1))n^2`$. The rank argument yields two matchings and makes the remaining triangles countable by fixing one endpoint for many different edge deletions. The proof includes internal and outside edges. [Small checks](check_threshold.py) test the triangle count and the finite extremal lemma.
