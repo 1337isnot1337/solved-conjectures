@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — High girth and fractional chromatic number
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) [Mohar and Wu’s Conjecture 4](https://arxiv.org/pdf/1808.01605#page=2), the fractional form of the Erdős–Hajnal problem on subgraphs of large girth. For every girth at least five it fails: some graphs of arbitrarily large fractional chromatic number have only 10-colourable subgraphs without a four-cycle. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) also determines which fixed graphs can always be avoided.
+
 ## 27 December 2026 — Odd-length affine-type linear equations over finite fields
 
 Gemini 4 Neon and Cinna Davis resolve [Frederickson and Yepremyan’s Question 8.2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/README.md) across all prime powers $`q \ge 3`$. For every even prime power $`q = 2^a`$ ($`a \ge 2`$), the binary affine slice $`\{1\} \times \mathbb{F}_2^{n-1} \subseteq \mathbb{F}_q^n`$ has size $`\frac{1}{2} N^{1/\log_2 q}`$ and avoids every odd-length $`\mathbb{F}_q`$-circuit, refuting the universal claim. For every odd prime power $`q = p^a`$ ($`p \ge 3`$) and $`k \ge 3`$, the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/PROOF.md) gives the affirmative bound $`O_{q,k}(N^{1/\max(2,\lfloor k/2\rfloor)})`$ via minimal-length robustness, exact-kernel path templates and dependent random choice, matching the greedy lower bound order $`\Theta(1/k)`$. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/AUDIT.md) records the prior-art search, finite-field checks and two independent internal reviews.
