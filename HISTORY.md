@@ -1,5 +1,17 @@
 # History
 
+## 27 December 2026 — Unstable types of conformal sewings
+
+Claude and Cinna Davis answer [Problem 6.63](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of C. Constantinescu. Arbitrarily close to every sewing function of a half-strip there are sewing functions of both types, parabolic and hyperbolic, with any given modulus. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/PROOF.md) cuts an annulus along a zigzag curve.
+
+## 27 December 2026 — Schwarzian and pre-Schwarzian convergence
+
+Claude and Cinna Davis answer [Problem 6.68](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of J. Becker. For univalent functions outside the unit disc, convergence of the Schwarzian derivatives in the natural norm does not force convergence of the pre-Schwarzian derivatives. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/PROOF.md) gives explicit functions.
+
+## 27 December 2026 — Primitives of univalent functions
+
+Claude and Cinna Davis answer [Problem 6.80](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of D. Campbell. The primitive of a univalent function in the unit disc need not be a normal function. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/PROOF.md) gives an explicit function.
+
 ## 27 December 2026 — Commensurators of free pro-p groups of different ranks
 
 Claude and Cinna Davis answer [Question 8 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54). For free pro-$`p`$ groups of ranks $`d,e\ge2`$, the commensurators are [isomorphic as abstract groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/README.md) exactly when $`(d-1)/(e-1)`$ is an integer power of $`p`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md) shows that every abstract isomorphism comes from an isomorphism between open subgroups. It follows that every automorphism of the commensurator is inner.

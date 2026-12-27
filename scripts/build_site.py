@@ -377,6 +377,9 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Constantinescu’s question on the stability of hyperbolic sewings": "constantinescu-sewing-stability",
+    "Becker’s question on Schwarzian and pre-Schwarzian convergence": "becker-schwarzian-convergence",
+    "Campbell’s question on primitives of univalent functions": "campbell-primitive-univalent",
     "Squares of totally real quintics of even discriminant": "quintic-squares",
     "Migliore–Nagel–Zanello on unimodal pure O-sequences": "pure-o-unimodality",
     "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
