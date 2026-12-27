@@ -26,6 +26,10 @@ The second reader checked the geometry, the modification of stable events, the e
 
 The first reader has not read these changes.
 
+## Changes after the readings
+
+Only the optional program `check.py` changed. A failed check now stops it with an error also under `python -O`. The two infinite series for Lemmas 8 and 11 use closed forms instead of cut-off sums, after a check that they converge. Its output says that the constants are numerical samples. Three altered expectations were tried and each was reported as a failure. The proof is the version read by the second reader.
+
 ## Search for earlier answers
 
 Done on 27 December 2026 by the author session.

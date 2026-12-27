@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Optimal tree-decompositions for maximum degree four
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) a [question of Hendrey and Wood](https://arxiv.org/pdf/2511.22196#page=23). Every graph of maximum degree at most $`4`$ has an optimal tree-decomposition in which all bags have treewidth at most $`4`$, and this is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) uses a local exchange around a vertex with three neighbours in a bag.
+
 ## 27 December 2026 — Tree-decompositions of 3-dimensional grids
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/README.md) a [question of Liu, Norin and Wood](https://arxiv.org/pdf/2410.20333#page=39). Triangulated 3-dimensional grids have no tree-decompositions in which all bags induce subgraphs of bounded treewidth. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) glues the decompositions of the bags to a contractible two-dimensional complex and uses a fixed-point argument.
@@ -571,6 +575,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Three more Prove2Me submissions using proofs by Jaaaayden
+
+Prove2Me verified [three submissions by @garyholm](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md). Two use the existing proofs for the tiny Li term and fixed-length progressions in random sumsets with only the final theorem renamed. The third applies the rectangular translate theorem for Chen–Khare–Sahi at r = 0. All three results retain their previous Lean status.
 
 ## 27 December 2026 — Cyclic generators and permanental compounds
 
