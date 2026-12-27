@@ -8,9 +8,17 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Alexander coefficients for alternating links
+
+The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) use directed trees and mixed volumes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/REVIEW.md) lists the inputs and prior bounds. The five Python entry points enumerate winding-level counts, complementary trees, vector bases and marked contractions, and compare the split vertex determinants with the original tree sums. The examples use exact arithmetic. No theorem depends on exhaustion.
+
 ## Pythagorean averages in multiplicative actions
 
 For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
+
+## Noncommuting sets in unitriangular groups
+
+Run the [matrix check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/check_strata.py) with Python 3 and assertions enabled. It classifies every strictly upper triangular matrix of dimension five over the fields of orders two and three. Over the two-element field it also checks the commuting components at indices four and five and the intersections of the families at smaller indices. The general bound and the obstruction to polynomiality use the written argument. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
 
 ## Partial ovoids in symplectic three-space
 
@@ -75,6 +83,10 @@ python3 -I -B results/erdos-unit-distance-moments/verify_binary.py
 ```
 
 The first checks four determinants, six integrations and 256 ordered samples including collisions. The second checks the two-circle change of variables, 5,040 orders of seven points and 256 lattice displacements. The third checks 1,680 pairs of circles, 438 centre reconstructions and four weighted multiplication matrices. The fourth checks all 134,217,728 subsets of leaves at height three by grouping them into 667 classes. It also checks 16 pairs of embeddings on a scaled lattice. The fifth checks 65,536 binary overlap patterns at height four, 1,464 at greater heights, 256 maps with alternate parents and 5,160 paths of length five. These examples do not evaluate the full moment formula or prove the general assertions.
+
+## Cycle sets of graphs
+
+Two other project sessions checked the [count for arbitrary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT.md), the [cut lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/CUT.md) and the [sharp covering estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/WEIGHT.md). Two more checked the cut lemma. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT-REVIEW.md) records the scope, source comparison and proof versions. The argument is entirely combinatorial.
 
 ## Binary symmetric channel reliability
 
@@ -1552,6 +1564,16 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Xie–Xu for two successive matroid quotients
 
 The Lean module [`XieXuMatroidQuotients.lean`](../lean/Conjectures/XieXuMatroidQuotients.lean) proves the unconstrained case from two Lorentzian-polynomial facts, explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/xie-xu-matroid-quotients/FORMALIZATION.md). Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
+## Rainbow rectangles in proper edge-colorings
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/PROOF.md) works for every positive width without computation. To reproduce the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md), run the following command at the repository root with Python 3.
+
+```sh
+python3 -I -B results/cho-rainbow-rectangles/check.py
+```
+
+The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/check.py) checks properness, intersecting column palettes and an odd cycle for each pair of rows at every width from 4 through 64. It also tests every selection of two rows and half the columns at widths 4 through 8.
 
 ## Small covers of even Latin squares
 

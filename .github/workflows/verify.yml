@@ -1219,6 +1219,9 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check the rainbow rectangle constructions for proper edge-colorings
+        if: ${{ !contains(steps.scope.outputs.skip, ',v582,') }}
+        run: python3 -I -B results/cho-rainbow-rectangles/check.py
       - name: Check the congruence for small covers of even Latin squares
         if: ${{ !contains(steps.scope.outputs.skip, ',v579,') }}
         run: python3 -I -B results/best-marbach-stones-wanless/check_cover.py
@@ -1266,6 +1269,14 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check Alexander coefficient bounds for alternating links
+        if: ${{ !contains(steps.scope.outputs.skip, ',v590,') }}
+        run: |
+          python3 -I -B results/fox-trapezoidal/check_levels.py
+          python3 -I -B results/fox-trapezoidal/check_first.py
+          python3 -I -B results/fox-trapezoidal/check_quotas.py
+          python3 -I -B results/fox-trapezoidal/check_split.py
+          python3 -I -B results/fox-trapezoidal/check_pairs.py
       - name: Check self-avoiding walk gluing, grid marks and finite bridge polynomials
         if: ${{ !contains(steps.scope.outputs.skip, ',v517,') }}
         run: python3 -I -B results/square-lattice-saw/check.py
@@ -2490,3 +2501,6 @@ jobs:
           python3 -I -B results/tallini-partial-ovoids/check_tallini.py
           python3 -I -B results/tallini-partial-ovoids/check_global_gap.py
           python3 -I -B results/tallini-partial-ovoids/check_ovoid_digits.py
+      - name: Check commuting components in upper unitriangular groups
+        if: ${{ !contains(steps.scope.outputs.skip, ',v583,') }}
+        run: python3 -I -B results/unitriangular-cliques/check_strata.py
