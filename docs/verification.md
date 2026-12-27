@@ -1,5 +1,9 @@
 # Verification
 
+## Two supplements on commutative rings
+
+The proofs on [absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) and on [repeated factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md) are written. The review records ([absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/REVIEW.md), [factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/REVIEW.md)) give the versions that were read. Small programs test the [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/check.py) and the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/check.py), and the proofs do not depend on them.
+
 ## Berndtsson’s conjecture on zeros close to the reals
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

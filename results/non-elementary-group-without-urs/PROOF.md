@@ -32,8 +32,8 @@ Let $`H`$ be admissible, acting on $`Z`$. Fix $`o\in Z`$ and a compact open subg
 * $`W`$ is the group of all $`g\in N`$ with all labels in $`U`$, with the product topology of $`U^I`$. It is a compact open subgroup of $`N`$ and fixes $`0\in\Omega`$. The actions of $`N`$ on the countable sets $`\Omega`$ and $`I`$ have open point stabilisers. So $`W`$ has finite orbits on $`I`$.
 * $`h^{[i]}`$ is the element with label $`h\in H`$ at $`i`$ and 1 elsewhere. The map $`h\mapsto h^{[i]}`$ is a topological isomorphism from $`H`$ onto a closed subgroup $`H^{[i]}`$. The element $`h^{[i]}`$ fixes all points outside $`\Omega_i`$ and all indices whose level is at least the level of $`i`$.
 * The group $`Q`$ acts on $`\Omega`$ and $`I`$ by moving levels, $`q(\lambda,s)=(q\lambda,s\circ q^{-1})`$. It fixes $`0\in\Omega`$, it normalises $`N`$ and $`W`$, and $`qh^{[i]}q^{-1}=h^{[qi]}`$. The group $`H'=N\rtimes Q`$ acts faithfully on $`\Omega`$, $`N`$ is open and $`Q`$ is discrete.
-* [S, Lemma 4]: $`N`$ is transitive on $`\Omega`$ and on the indices of each level, and the subgroups $`H^{[i]}`$ generate a dense subgroup of $`N`$.
-* [S, Proposition 5]: $`H'`$ is admissible with its action on $`\Omega`$. Every nontrivial closed normal subgroup of $`H'`$ contains $`N`$. For $`i=(\lambda,0)`$ let
+* By Lemma 4 of [S], $`N`$ is transitive on $`\Omega`$ and on the indices of each level, and the subgroups $`H^{[i]}`$ generate a dense subgroup of $`N`$.
+* By Proposition 5 of [S], $`H'`$ is admissible with its action on $`\Omega`$. Every nontrivial closed normal subgroup of $`H'`$ contains $`N`$. For $`i=(\lambda,0)`$ let
 
 ```math
 L_i=\{g\in N: g(j)\in U\text{ for all } j\ne i\},\qquad \pi_i:L_i\to H,\quad \pi_i(g)=g(i).

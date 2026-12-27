@@ -23,7 +23,7 @@ They read the version with SHA-256 `3082f861499deacde9dd5f460bba96fb4999065f398a
 
 * The first reader found that Remark 4 in Section 6 claimed too much for other starting groups. It now says that $`S`$ is not elementary if the starting group is not elementary. The theorem does not use this remark.
 * As the second reader suggested, Step 5 of Section 4 now says that the argument is made for each of the two values of $`c`$.
-* The link to the other proof points to its published copy.
+* The link to the other proof points to its published copy, and its Lemma 4 and Proposition 5 are cited in words.
 
 These are internal readings of the mathematics. They do not judge priority. The proof uses no computation.
 
