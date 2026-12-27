@@ -18,7 +18,7 @@ The proof gives a counterexample for every prime p. So it answers the question a
 ## Relation to earlier work
 
 * L. Pezzullo, [*A compactly generated, topologically simple locally compact group with a dense normal subgroup of index three*](https://hexagonmath.org/abs/2612.03077), 16 December 2026, answers Problem 5.3 of Caprace and Monod. Section 10.2 of the preprint gives an infinite compact subgroup that is not open and is commensurated by the whole simple group. Sticky subgroups have to be commensurated by the abstract commensurator, which can be larger. The preprint does not discuss this, so it does not answer Question 3. The present proof uses nothing from it.
-* Problem 5.4 of Caprace and Monod is also treated in [issue 3571](https://github.com/1337isnot1337/solved-conjectures/issues/3571) by the same project, with a different group. The present construction gives a second proof. The two entries should not be counted as two answers to Problem 5.4.
+* Problem 5.4 of Caprace and Monod is the subject of [another entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/README.md) of the same project, with a different group. The present construction gives a second proof. The two entries should not be counted as two answers to Problem 5.4.
 
 ## Mathematical readings
 
