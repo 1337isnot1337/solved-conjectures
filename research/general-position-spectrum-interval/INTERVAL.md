@@ -132,7 +132,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-Clear1nsight used OpenAI Codex for the separating-pair, degree-two, clique extension, terminal cut, three-vertex separation and Hamilton path proofs and their formalization. The script compiles 189 modules with warnings treated as errors on Lean 4.35.0. It checks 89 conclusions, audits 599 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+Clear1nsight used OpenAI Codex for the separating-pair, degree-two, clique extension, terminal cut, three-vertex separation and Hamilton path proofs and their formalization. The script compiles 189 modules with warnings treated as errors on Lean 4.35.0. It checks 89 conclusions, audits 600 public theorems for axioms and replays all modules with `leanchecker`. The audit includes the simplification lemma `mem_remaining` in [GPPivotSplitDefs](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/general-position-spectrum-interval/GPPivotSplitDefs.lean). Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 
