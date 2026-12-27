@@ -17,8 +17,8 @@ So $`G_n=P`$ for all $`n`$ is an infinite sequence as in the question. The answe
 * An index of level $`\lambda`$ is a pair $`i=(\lambda,s)`$ with $`s\in X^{(\{\kappa>\lambda\})}`$. An element $`g`$ is given by labels $`g(i)\in A`$, almost all in $`U`$, through $`(gz)_\lambda=g(\lambda,z|\lambda)z_\lambda`$, where $`z|\lambda`$ is the restriction of $`z`$ to $`\{\kappa>\lambda\}`$. It acts on indices and preserves levels. The labels satisfy $`(gh)(i)=g(hi)h(i)`$ and, for $`i=g^{-1}j`$, $`(gwg^{-1})(j)=g(wi)w(i)g(i)^{-1}`$.
 * The elements with all labels in $`U`$ form a compact open subgroup with the product topology. This determines the group topology.
 * $`a^{[i]}`$ is the element with label $`a`$ at $`i`$ and 1 elsewhere. The map $`a\mapsto a^{[i]}`$ is a topological isomorphism from $`A`$ onto a closed subgroup $`A^{[i]}`$.
-* [S, Lemma 3]: $`N_\Lambda(A,U)\in\mathcal E`$.
-* [S, Lemma 4]: The subgroups $`A^{[i]}`$ generate a dense subgroup. If $`A`$ is transitive on $`X`$, then $`N_\Lambda(A,U)`$ is transitive on $`X^{(\Lambda)}`$ and on the indices of each level.
+* By Lemma 3 of [S], $`N_\Lambda(A,U)\in\mathcal E`$.
+* By Lemma 4 of [S], the subgroups $`A^{[i]}`$ generate a dense subgroup. If $`A`$ is transitive on $`X`$, then $`N_\Lambda(A,U)`$ is transitive on $`X^{(\Lambda)}`$ and on the indices of each level.
 
 The proofs of these statements in [S] use only that $`\Lambda`$ is a countable totally ordered set, and the statements without a transitivity assumption do not use that $`A`$ is transitive or topologically perfect.
 
