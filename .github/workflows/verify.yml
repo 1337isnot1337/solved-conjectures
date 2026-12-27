@@ -200,6 +200,9 @@ jobs:
       - name: Check circle tangencies and the five-colour sphere construction
         if: ${{ !contains(steps.scope.outputs.skip, ',v016,') }}
         run: python3 -I -O -B results/malen-five-sphere/verify.py
+      - name: Check the planar Besicovitch density bound
+        if: ${{ !contains(steps.scope.outputs.skip, ',v570,') }}
+        run: python3 -I -B results/besicovitch-half/bounds.py
       - name: Check the sphere cover coefficients, Petersen subgraphs and cube inequalities
         if: ${{ !contains(steps.scope.outputs.skip, ',v017,') }}
         run: python3 -I -O -B results/simplex-sphere-cover/verify.py
@@ -1202,7 +1205,7 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
       - name: Check the congruence for small covers of even Latin squares
-        if: ${{ !contains(steps.scope.outputs.skip, ',v570,') }}
+        if: ${{ !contains(steps.scope.outputs.skip, ',v579,') }}
         run: python3 -I -B results/best-marbach-stones-wanless/check_cover.py
       - name: Check binary near-transversals and connected affine lifts
         if: ${{ !contains(steps.scope.outputs.skip, ',v522,') }}
@@ -2466,3 +2469,9 @@ jobs:
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/check_G3_return.py
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_ABC_full_iv.py
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_D_full_iv.py --part all --workers 2
+      - name: Check symplectic partial ovoid projections and digit constructions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v578,') }}
+        run: |
+          python3 -I -B results/tallini-partial-ovoids/check_tallini.py
+          python3 -I -B results/tallini-partial-ovoids/check_global_gap.py
+          python3 -I -B results/tallini-partial-ovoids/check_ovoid_digits.py
