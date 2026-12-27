@@ -189,6 +189,7 @@ PARTIAL_CATEGORIES = {
     "fox-trapezoidal": "Knot theory",
     "pythagorean-averages": "Number theory, packing and partitions",
     "erdos-lovasz-simmons-straus-line-crossings": "Graph theory and discrete geometry",
+    "erdos-84-cycle-sets": "Graph theory and discrete geometry",
     "erdos-faudree-rousseau-schelp-tree-splits": "Graph theory and discrete geometry",
     "erdos-kleitman-maximal-unions": "Combinatorics",
     "sidon-four-basis": "Number theory, packing and partitions",
@@ -359,6 +360,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Anil Kumar–Prajapati on noncommuting sets in unitriangular groups": "unitriangular-cliques",
     "Hà–Stokes–Zanello’s shifted-sum conjecture": "hsz-shifted-sums",
     "Anil Kumar–Prajapati on Tallini’s partial ovoid bound": "tallini-partial-ovoids",
     "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
@@ -375,6 +377,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Hajnal on finite coloring numbers": "erdos-hajnal-finite-coloring-number",
     "Erdős–Révész on ties among the longest head runs": "erdos-revesz-longest-head-runs",
     "Erdős–Reddy on rational approximation at a finite limit": "erdos-reddy-monotone-rational-approximation",
+    "Erdős–Faudree on the number of cycle sets (Erdős 84)": "erdos-84-cycle-sets",
     "Erdős–Faudree–Rousseau–Schelp on tree complements": "erdos-faudree-rousseau-schelp-tree-splits",
     "Erdős–Kleitman on maximal unions of intersecting families": "erdos-kleitman-maximal-unions",
     "Simultaneous minimality at orders three and four": "sidon-four-basis",
@@ -495,6 +498,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
     "Kitaev’s half-order bound": "kitaev-word-representation",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
+    "Erdős–Graham’s optimal power for harmonic overshoots": "erdos-314-harmonic-overshoots",
     "Erdős–Graham on two harmonic intervals": "erdos-288-harmonic-intervals",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",
