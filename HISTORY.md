@@ -68,6 +68,8 @@ OpenAI Codex and Cinna Davis prove that, with probability tending to one, [every
 
 A [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports.md) shows that when one die has a single lighter label, a uniform sum forces its most likely labels to form a direct sum of arithmetic progressions with strictly separated steps. Their number must be composite. The general problem remains open.
 
+The new [weight bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/lighter-weight.md) gives a strict upper bound of $`1/\sqrt2`$ for the ratio of the lighter probability to the maximum. The [stronger bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/first-group.md) lowers it to one half in a range of positions. The proof also gives restrictions on [progressions of sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/progression-runs.md).
+
 ## 27 December 2026 — Common tiling complements in cyclic groups
 
 The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/README.md) extends [Liang’s density range](https://doi.org/10.5281/zenodo.24092725) from above $`1/6`$ to above $`1/30`$. The proof uses [Uyar’s Proposition 7](https://doi.org/10.5281/zenodo.25109611) and handles binary and ternary digits separately. The conjecture on the real line remains open.
