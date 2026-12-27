@@ -3663,4 +3663,3 @@ theorem fract_sq_inj {α d : ℝ} (hα : Irrational α) {s t : ℕ}
 end Further
 
 end BollobasErdosFixedIrrational
-

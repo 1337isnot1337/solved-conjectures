@@ -1,6 +1,6 @@
 # Lean formalization
 
-Source: [BollobasErdosFixedIrrational.lean](../../lean/Conjectures/BollobasErdosFixedIrrational.lean), namespace `BollobasErdosFixedIrrational`. It covers the written results of sections 1 to 7 of the [proof](PROOF.md). The only axioms used are `propext`, `Classical.choice` and `Quot.sound`. No published theorem is assumed: the differencing estimate, the equidistribution of the pair of phases and the overlap formula are proved in the file.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3154) with Claude Sonnet 5.6. The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BollobasErdosFixedIrrational.lean) uses the namespace `BollobasErdosFixedIrrational`. It covers the written results of sections 1 to 7 of the [proof](PROOF.md). The only axioms used are `propext`, `Classical.choice` and `Quot.sound`. No published theorem is assumed: the differencing estimate, the equidistribution of the pair of phases and the overlap formula are proved in the file.
 
 ## Definitions
 
