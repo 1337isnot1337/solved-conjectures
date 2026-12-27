@@ -6,7 +6,9 @@ All spaces are real Hausdorff topological vector spaces. A **body** in $`X`$ is 
 
 For a body $`C`$ and $`p\in C`$ let $`\mathrm{supp}_pC`$ be the convex cone of all linear functionals on $`X`$ whose maximum on $`C`$ is attained at $`p`$. It contains the zero functional, and for $`p\in\mathrm{int}\,C`$ it contains nothing else. Its dimension is the dimension of its linear span. We say that a tiling has **order at most** $`s`$ if $`\dim\mathrm{supp}_pC\le s`$ for every tile $`C`$ and every $`p\in C`$.
 
-**Conjecture (Klee and Tricot, 1987).** Let $`s\ge1`$. If a countable tiling of a complete metric linear space $`X`$ with $`\dim X\ge s`$ has order at most $`s`$, then every tile contains a flat of codimension at most $`s`$.
+**Conjecture (Klee and Tricot, 1987, with the printed "$`\geqq s`$" read as "at most $`s`$").** Let $`s\ge1`$. If a countable tiling of a complete metric linear space $`X`$ with $`\dim X\ge s`$ has order at most $`s`$, then every tile contains a flat of codimension at most $`s`$.
+
+The paper prints "codimension $`\geqq s`$", which is trivially true. The correction is our inference, explained in Remark 1 of Section 5. Below, "the conjecture" always means the "at most" version stated here.
 
 **Theorem 1.** Let $`s\ge1`$, let $`X`$ be a complete metric linear space with $`\dim X\ge s`$, and let $`m\in\{0,1,2,\dots,\infty\}`$ be the dimension of the space $`X^*`$ of continuous linear functionals on $`X`$.
 

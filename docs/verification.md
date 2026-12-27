@@ -1,6 +1,6 @@
 # Verification
 
-## Klee–Tricot’s conjecture on flats in convex tilings
+## Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
