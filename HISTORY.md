@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Lean proof of the sharp radius for prescribed critical points
+
+A new Lean module proves that [√3 is the sharp uniform root radius](results/erdos-prescribed-critical-points/FORMALIZATION.md), with prescribed multiplicities and the equality case. The degree asymptotic is not formalized, so the entry’s Lean status is partial.
+
+## 27 December 2026 — Lean proof of the edge-deletion theorem at fixed dichromatic number
+
+A new Lean module proves the [fixed-parameter theorem](results/erdos-vertex-critical-orientations/FORMALIZATION.md). The uniform and balanced estimates are not formalized, so the entry’s Lean status is partial.
+
 ## 27 December 2026 — Lean proof of the signed Cesàro sum results
 
 A new Lean module proves the [answers to the Erdős–Hanani signing questions](results/erdos-hanani-signed-cesaro/FORMALIZATION.md).

@@ -2699,4 +2699,6 @@ import Conjectures.ErdosTriangleDegreeTriples
 import Conjectures.GyarfasSarkozyEqualMatchings
 import Conjectures.ErdosLoxtonChainSums
 import Conjectures.ErdosNathansonSquarefreePartitions
+import Conjectures.ErdosVertexCriticalOrientations
+import Conjectures.ErdosPrescribedCriticalPoints
 import Conjectures.ErdosHananiSignedCesaro

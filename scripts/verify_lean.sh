@@ -10258,6 +10258,8 @@ modules=(
   Conjectures.GyarfasSarkozyEqualMatchings
   Conjectures.ErdosLoxtonChainSums
   Conjectures.ErdosNathansonSquarefreePartitions
+  Conjectures.ErdosVertexCriticalOrientations
+  Conjectures.ErdosPrescribedCriticalPoints
   Conjectures.ErdosHananiSignedCesaro.Framework
   Conjectures.ErdosHananiSignedCesaro.Example
   Conjectures.ErdosHananiSignedCesaro.BlockNumbers
