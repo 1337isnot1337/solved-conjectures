@@ -23,7 +23,9 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPTwinDetour GPMiddleStart GPMiddleReversal GPMiddleForce GPMiddleJoin GPMiddleProfileCore
          GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall
          GPMiddleReposition GPMiddle
-         GPMiddleOutside GPPathComponentUpper GPPathComponentPair GPPathComponent)
+         GPMiddleOutside GPPathComponentUpper GPPathComponentPair GPPathComponent
+         GPComponentDefs GPComponentThree GPComponentSource GPComponentTournament GPComponentForce
+         GPComponentSplit GPComponentTripleCount GPComponentTriple GPComponentCliquePath GPComponentClique GPComponentSmall)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -46,6 +48,7 @@ import GPDegreeFull
 import GPTwinSmall
 import GPMiddle
 import GPPathComponent
+import GPComponentSmall
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -462,6 +465,32 @@ example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q 
     {s : V → ℕ} (ord : PathOrder U X s)
     (induced : ∀ z ∈ X, ∀ v ∈ X, U z v → s z + 1 = s v ∨ s v + 1 = s z) : Interval U :=
   traceable_path_component_interval U sym loopless path X p q pq px qx ne cut ord induced
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (cl : Pair.Clique U X) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_clique_component_spectrum U sym loopless path X p q pq px qx ne cut cl t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (cl : Pair.Clique U X) : Interval U :=
+  traceable_clique_component_interval U sym loopless path X p q pq px qx ne cut cl
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 3)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_three_cut_spectrum U sym loopless path X p q pq px qx ne small cut t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 3)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q) : Interval U :=
+  traceable_three_cut_interval U sym loopless path X p q pq px qx ne small cut
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -473,11 +502,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 101
-test "$(grep -c '^example ' Audit.lean)" -eq 60
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 384
+test "${#modules[@]}" -eq 112
+test "$(grep -c '^example ' Audit.lean)" -eq 64
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 413
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 384
-echo 'Checked 60 conclusions and 384 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 413
+echo 'Checked 64 conclusions and 413 axiom reports.'
 leanchecker -v "${modules[@]}"
