@@ -50,6 +50,8 @@ The [companion algebraic proof](https://github.com/1337isnot1337/solved-conjectu
 
 For three sinks there is also a [direct calculation of the relations](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/three-blocks.md). The [calculation on monomial orbits](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/three-buckets.md) covers both sign twists even at equal slopes. Together these arguments leave a specific obstacle to the local rule at widths two and three. Both inputs have type one, with at least four copies of the alphabet of length two and at least six copies of the alphabet of length three.
 
+The [hook-length comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hooks.md) gives positivity in this remaining local case for every sufficiently large number of arrows per pair, at each fixed pair of vertex counts. The current operators leave a quotient controlled by symmetric polynomials on two sets of variables. A neighboring representation occurs with a known multiplicity in low degrees. Its contribution there bounds the quotient in all degrees once a finite inequality holds. The threshold depends on the two counts.
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -79,6 +81,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Occupancies for three sinks | Two readers checked the cyclic relation on exponents, the stabilizer eigenspaces, the three changes of occupancy and the preimage counts | `73b9a077f0ea5d8099b447c7d44dd5409c32737c1d67882c421801f52d62ba87` |
 | Cyclic quotient | Three readers checked the chain identities and contraction, the change of basis after localization, depth and the signs in the equivariant Euler characteristic. Assumes the stated stack, cycle and Eilenberg–Zilber inputs | `3e7c01d62b464ca7694024c553b9136c1054a6fc36b4ae4879d5f65ad872668a` |
 | Algebraic two-alphabet formula | Two readers checked the induction without the stack character, the slope filtration, normalizations and signs, assuming the cyclic exactness and grouping argument | `d022b7520e3bd1c1d82e190747779db3b1d2d39a0734d6919f008754e3288c53` |
+| Hook-length comparison | Two readers checked the block Vandermondes, the inclusive cut threshold, the hooks at the smallest sizes and the use of neighboring degrees, assuming the character and Lefschetz inputs | `e09f3d40102397c94043434cfa1001438bb175c7683eeedba38f24ad8a66ab11` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
