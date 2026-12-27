@@ -18249,7 +18249,14 @@ run_cmd do
     `ErdosHananiSignedCesaro.short_example,
     `ErdosHananiSignedCesaro.power_saving,
     `ErdosHananiSignedCesaro.explicit_1961,
-    `ErdosHananiSignedCesaro.main_theorem_delta]
+    `ErdosHananiSignedCesaro.main_theorem_delta,
+    `KomornikSquarePisot.gaps_tendsto_zero,
+    `KomornikSquarePisot.uniformlySeparated_of_mem,
+    `KomornikSquarePisot.dichotomy,
+    `KomornikSquarePisot.consecutive_gaps_tendsto_zero,
+    `KomornikSquarePisot.gaps_tendsto_zero_of_sq_pisot,
+    `KomornikSquarePisot.not_gaps_tendsto_zero_of_pisot,
+    `KomornikSquarePisot.gaps_tendsto_zero_iff_of_feng]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
+
+A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/FORMALIZATION.md): the gap dichotomy for a Pisot spectrum plus a scaled copy. The corollary for square roots uses Feng’s theorem as an explicit hypothesis in one direction. The entry’s Lean status becomes partial, and the conjecture remains open.
+
 ## 27 December 2026 — Lean proof of the necessity half of the Erdős 177 entropy threshold
 
 A new Lean module proves that [positive entropy forces summability of the reciprocal squares](results/erdos-177-discrepancy/FORMALIZATION.md) of the envelope, and singularity of spectral measures otherwise. The converse is not formalized, and the entry’s Lean status becomes partial.
