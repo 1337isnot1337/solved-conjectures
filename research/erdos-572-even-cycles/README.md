@@ -138,4 +138,5 @@ For any lift $`h\in K_k`$ of such a matrix, $`\det(h-(1+u)I)=0`$ through degree 
 - [Simultaneous restrictions on the leading point and direction powers](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/leading-pair.md).
 - [Arbitrary columns for fields of orders 9 and 27](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/small.md).
 - [A fourth-power moment in characteristic five and arbitrary columns at order 25](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/four.md).
+- [Three required digits in characteristic three and arbitrary columns at order 81](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/ternary.md).
 - [Sources, prior work, written reviews and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/SOURCES.md).
