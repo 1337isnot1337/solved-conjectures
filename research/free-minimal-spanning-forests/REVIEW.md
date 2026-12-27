@@ -21,12 +21,16 @@ The reader did not check the cited questions, the remarks or priority.
 
 These changes have not been read again.
 
+## Correction on 27 December 2026
+
+The first version of these files called the bounded-degree question open. The author session then read Thom's paper of 2013 on the expected degree of minimal spanning forests. Together with Gaboriau's theorem on the cost of a treeing it answers the question in a few lines. The short proof is on the [landing page](README.md). No independent reader has checked it yet. The claim of a new resolution was withdrawn.
+
 ## Search for earlier answers
 
 Done on 27 December 2026 by the author session.
 
 - The book in its edition of 19 August 2026, the 2006 paper of Lyons, Peres and Schramm, and the paper of Pete and Timár. None answers the bounded-degree version.
 - Shmalo's preprint in both versions. It states the general bounded-degree case and the case of Cayley graphs of virtually free groups as open.
-- arXiv, DataCite, Zenodo, GitHub code search, the Omega Institute tracker, Principia, `formal-conjectures`, `wispiANt/lean-proofs`, this collection and web search. No other answer was found.
+- arXiv, DataCite, Zenodo, GitHub code search, the Omega Institute tracker, Principia, `formal-conjectures`, `wispiANt/lean-proofs`, this collection and web search. No other explicit answer was found. The search missed at first that the known theorems of Thom and Gaboriau imply the answer.
 
 Not searched: MathSciNet, zbMATH and citation indexes.

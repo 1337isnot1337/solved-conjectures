@@ -13,7 +13,7 @@ Question 11.37 of Lyons and Peres asks whether the free minimal spanning forest 
 * **As worded**, with no bound on the degrees, Yitzchak Shmalo answered it with no on 6 December 2026. The examples there are roughly isometric to a ray and have unbounded degrees.
 * **For graphs of bounded degree**, Shmalo proved that the answer is yes when the tree has branching number one, and in some further cases. The general case stayed open, and so did the question whether a Cayley graph of a virtually free group can have a disconnected forest.
 
-Theorem A answers the bounded-degree version with no, and Theorem B gives such a Cayley graph.
+Theorem A answers the bounded-degree version with no, and Theorem B gives such a Cayley graph. After these proofs were written we found that both answers also follow quickly from known theorems of Thom and Gaboriau. The [landing page](README.md) gives that short proof, and this file is kept for its elementary argument.
 
 ## 1. Two general facts
 
@@ -116,7 +116,7 @@ On $`D`$, Lemma 1 puts $`h`$ and $`ch`$ in different components of $`F(G)`$. The
 
 1. **What was known at $`p_u=1`$.** The graph of Theorem B has more than one end, so $`p_u=1`$ (Lyons–Peres, Exercise 7.9(b)). Lyons and Peres already ask in Exercise 11.30 for a Cayley graph with $`p_u=1`$ whose free minimal spanning forest is not a tree. So such graphs were known, and Conjecture 6.9 in the 2006 paper was already known to need the hypothesis $`p_u\lt 1`$ that Conjecture 11.18 of the book includes. Theorem B says nothing about that conjecture. The examples of Cayley graphs described in Chapter 11 of the book come from groups with no invariant random spanning tree. Virtually free groups do have such trees. This is a standard fact that the proof does not use.
 2. **Two-point function.** The probability that $`h`$ and $`ch`$ are joined in $`G[p]`$ jumps at a point $`p^*\lt p_u=1`$.
-3. **Not claimed.** The proof gives no explicit $`N`$ for Theorem B. It does not decide whether the answer depends on the generating set of $`\Gamma`$.
+3. **Not claimed.** The proof gives no explicit $`N`$ for Theorem B. It does not decide whether the answer depends on the generating set of $`\Gamma`$. For the free group on two generators it does, by the short proof on the [landing page](README.md).
 
 ## References
 

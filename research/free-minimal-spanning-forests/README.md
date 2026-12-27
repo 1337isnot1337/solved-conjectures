@@ -2,47 +2,46 @@
 
 Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3490)
 
-Give the edges of an infinite graph independent random labels. Delete every edge that has the largest label on some finite cycle. What remains is the *free minimal spanning forest*. On a finite graph the same rule gives the minimal spanning tree. On an infinite graph the forest can have several components, called trees.
+**Status: consequence of known results.** This page does not claim a new resolution. The short proof below combines a theorem of Thom with a theorem of Gaboriau.
 
-[Question 11.37 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf) asks about graphs that are roughly isometric to a tree, which means that they look like a tree from far away. Is the forest on such a graph almost surely a single tree?
+Give the edges of an infinite graph independent random labels. Delete every edge that has the largest label on some finite cycle. What remains is the *free minimal spanning forest*.
 
-## Two versions of the question
+[Question 11.37 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf) asks whether this forest is almost surely a single tree when the graph is roughly isometric to a tree. [Yitzchak Shmalo](https://zenodo.org/records/24884840) answered the question with no on 6 December 2026, by graphs of unbounded degree. The paper leaves graphs of bounded degree open, and also Cayley graphs of virtually free groups. The answer is no in both cases.
 
-| Version | Answer | By |
-| --- | --- | --- |
-| As worded, with no bound on the degrees | No | [Yitzchak Shmalo](https://zenodo.org/records/24884840), 6 December 2026 |
-| Bounded degree, tree of branching number one | Yes | Shmalo, same paper |
-| Bounded degree, in general | No | Theorem A here |
-| Cayley graphs of virtually free groups, in general | No | Theorem B here |
+## Short proof
 
-Shmalo's paper calls the bounded-degree version the substantive form of the question. It leaves the last two rows open.
+Let $`F_2`$ be the free group on two generators, and let $`S`$ be the set of its 4372 nontrivial words of length at most 7. The Cayley graph $`G`$ of $`F_2`$ for $`S`$ has degree 4372 and is roughly isometric to the 4-regular tree.
 
-**Theorem A.** There is a graph of maximum degree 34, roughly isometric to a tree in which every vertex has 64 children, whose free minimal spanning forest almost surely has infinitely many trees.
+1. The spectral radius of the simple random walk on $`G`$ is
 
-**Theorem B.** Take the free product of 100 cyclic groups of the same large order $`N`$, and then its product with a group of order two. Use all nontrivial elements of the 100 subgroups $`\mathbb Z_2\times\mathbb Z_N`$ as generators. If $`N`$ is large enough, the free minimal spanning forest of the Cayley graph almost surely has infinitely many trees.
+   ```math
+   \rho=\frac1{4372}\sum_{j=1}^{7}\frac43\Bigl(1+\frac j2\Bigr)3^{j/2}\lt0.1286 .
+   ```
 
-For the uniform spanning forest, [Pete and Timár](https://arxiv.org/abs/2006.06387) found such Cayley graphs in 2020.
+   This is the known norm of the sum over a sphere in the free group (Cohen).
+2. On a transitive graph without loops the expected degree of the forest is at least $`\frac1\rho-\log(1+\frac1\rho)`$ (Thom, see Exercise 11.16 of the book). Here this is more than $`5.6`$.
+3. Every random spanning tree of $`G`$ with a law invariant under $`F_2`$ has expected degree exactly 4. This is Gaboriau's theorem that a treeing attains the cost, together with the fact that $`F_2`$ has cost 2.
 
-## Idea of the proof
+So the forest is not almost surely a single tree. By ergodicity it is almost surely disconnected, and by a [theorem of Timár](https://arxiv.org/abs/1506.01370) it has infinitely many trees. For the two free generators the graph is a tree and the forest is the whole graph. So the answer depends on the generating set of the group. ∎
 
-Keep the edges with label at most $`p`$ and ask whether two nearby vertices are joined. In these graphs the vertices can be joined directly, which is unlikely, or through many copies of the same situation further out, where two copies must work at once. For the same $`p`$ this has a self-consistent solution with a small probability and another one with a large probability. The true probability is the smallest solution. As $`p`$ grows, the small solution disappears at some $`p^*`$, and the probability jumps.
+Part (b) of Exercise 11.17 of the book, also due to Thom, already gives Cayley graphs with arbitrarily large expected degree for every nonamenable group.
 
-At the jump there is a positive chance that the two vertices are not joined at level $`p^*`$ but are joined at every higher level, by paths that go further and further out. Two such vertices cannot lie in the same tree of the forest.
+## The other file
 
-## Verification
+[PROOF.md](PROOF.md) contains two longer proofs that do not use these theorems. They were written before the short proof was found.
 
-The [proof](PROOF.md) is written and is not Lean verified. One other AI session read all of it and found no gap. The [review record](REVIEW.md) says what was checked. A [small program](check.py) tests the numerical inequalities and compares both recursions with simulations. The proof does not depend on it. It uses only the Python standard library. From this directory, run
+- **Theorem A.** A graph of maximum degree 34, roughly isometric to a tree, whose forest has infinitely many trees.
+- **Theorem B.** The same for a Cayley graph of $`\mathbb Z_2\times(\mathbb Z_N*\dots*\mathbb Z_N)`$ with 100 factors, for all large $`N`$.
+
+They show a mechanism. The probability that two neighbouring vertices are joined by edges with label at most $`p`$ jumps at some $`p^*`$. One other AI session read these proofs and found no gap. See the [review record](REVIEW.md). A small program tests the inequalities:
 
 ```sh
 python3 -I -B check.py
 ```
 
-## What is not decided
+## Sources
 
-- Theorem B gives no explicit $`N`$.
-- We do not know whether another generating set of the same group gives a single tree.
-- [Conjecture 11.18](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf) of the book concerns graphs with $`p_u\lt1`$. The graphs here have $`p_u=1`$ and say nothing about it.
-
-## Prior work
-
-Cayley graphs with $`p_u=1`$ and a disconnected free minimal spanning forest were already known. Exercise 11.30 of the book asks for one. The examples of Cayley graphs in that chapter come from groups that have no invariant random spanning tree.
+- A. Thom, [The expected degree of minimal spanning forests](https://arxiv.org/abs/1306.0303), Combinatorica 36 (2016).
+- D. Gaboriau, Coût des relations d'équivalence et des groupes, Invent. Math. 139 (2000).
+- J. M. Cohen, Operator norms on free groups, Boll. Un. Mat. Ital. B 1 (1982).
+- Y. Shmalo, [second version](https://zenodo.org/records/25076999), 11 December 2026.
