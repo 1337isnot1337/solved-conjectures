@@ -369,6 +369,7 @@ STATUS_LABEL_SLUGS = {
     "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
     "Żak’s self-embedding conjecture": "zak-self-embedding",
     "Kaul–Reiniger graph packing questions": "kaul-reiniger-graph-packing",
+    "Lane–Morrison on isolated edges in proper rainbow saturation": "lane-morrison-isolated",
     "Gilboa–Hefetz comparison for rainbow bicliques": "gilboa-hefetz-degree",
     "Cho–Cummings–Defant–Sonneborn on rainbow rectangles": "cho-rainbow-rectangles",
     "Best–Marbach–Stones–Wanless on small covers of Latin squares": "best-marbach-stones-wanless",

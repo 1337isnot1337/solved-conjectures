@@ -1,6 +1,7 @@
 {
   "zak-graph-packing": ["Żak", "Zak", "Győri", "Kostochka", "McConvey", "Yager", "graph packing", "embedding in the complement", "1508.03672"],
   "zak-self-embedding": ["Żak", "Zak", "self-packing", "graph packing", "embedding in the complement", "subcubic", "clique unions", "Gale Ryser", "10.1016/j.disc.2014.04.001"],
+  "lane-morrison-isolated": ["Andrew Lane", "Natasha Morrison", "proper rainbow saturation", "Question 5.7", "isolated edge", "degree anti-Ramsey", "rainbow clique", "proper edge coloring", "Alon", "2409.15444", "10.1016/j.disc.2026.115001"],
   "gilboa-hefetz-degree": ["Gilboa", "Hefetz", "degree anti-Ramsey", "local anti-Ramsey", "rainbow bicliques", "complete bipartite", "proper edge coloring", "K2,t", "1507.07381", "10.1016/j.ejc.2016.09.002"],
   "kaul-reiniger-graph-packing": ["Kaul", "Reiniger", "Sauer Spencer", "Brandt", "graph packing", "degree sums", "excess leaves", "2111.12762"],
   "erdos-hajnal-ordinal-pentagon": ["Erdős", "Erdos", "Hajnal", "ordinal partition relations", "Cohen forcing", "pentagon", "odd cycles", "independent sets"],
