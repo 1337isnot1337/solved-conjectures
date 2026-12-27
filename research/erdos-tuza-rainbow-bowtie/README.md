@@ -1,5 +1,7 @@
 # A local palette restriction for the six-color bowtie
 
+The [cut criterion and construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/CUT.md) give a sharp lower bound in order near a three-color Latin square between two parts, with no additional pattern required inside the parts.
+
 **27 December 2026.** A [further argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/FOUR.md) rules out a vertex with only four palettes in a coloring with no rainbow bowtie. The heavy triples can still be the first row below when additional lighter triples occur.
 
 **Partial result for [issue 1809](https://github.com/1337isnot1337/solved-conjectures/issues/1809).** Give every vertex of a complete graph exactly $d$ neighbors in each of six colors, where $d$ is a positive integer. The graph has $6d+1$ vertices. A rainbow bowtie consists of two triangles sharing exactly one vertex and using all six colors once. This is one case of [Erdős and Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7) and [Erdős 811](https://www.erdosproblems.com/811). The [December 2026 open regimes](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L734-L741) separate it from the case of disjoint triangles.
