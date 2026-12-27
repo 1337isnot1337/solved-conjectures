@@ -350,6 +350,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
     "Erdős–Lovász–Simmons–Straus on line crossings": "erdos-lovasz-simmons-straus-line-crossings",
