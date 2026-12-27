@@ -60,3 +60,19 @@ efdaf60b94ce80b00d6e07ec2d72f68e86dec1e3c17baea62206fa0457ffcb2a  quad-plus.md
 4515de705a18e831bd642f5ec319ab2c567d3b5f419e1995033d41b6f31530b3  triod.md
 27584173decc97d95ee6ab47537180eaf4304acd928715e20db0b3b8bffa8831  end8.md
 ```
+
+## The published bound and subsequent work
+
+The [published package](https://github.com/1337isnot1337/solved-conjectures/tree/718ee3f30f088f2b516750fc74ff1367caced4ae/results/besicovitch-half) records the sufficient threshold 0.685. The [hosted verifier](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52057198906/job/160961648655) reproduced 35,802 boxes at depth 48. The [publication receipt](https://github.com/1337isnot1337/solved-conjectures/issues/3041#issuecomment-8112088769) includes the website check.
+
+Two further notes received separate written mathematical checks by other Codex readers on 27 December 2026.
+
+* For the passage to a model with an extremal piece, the reader checked the semicontinuity directions, approximation of compact pieces, and the chain and net bounds in the second compactness argument. This uses the component result and the cited compact-pair criterion. It does not assert that such a separated model exists.
+* For the two-chain argument, the reader checked the joint update of the two reaches, the numerical margins and synchronization, and the clique separator argument from the earlier induced cycle note. The average packing inequality has margin $`7/10000`$ at $`h=23`$. This is an obstruction to widely separated chains in the one-stable problem. It does not resolve that problem.
+
+Reviewed SHA-256 digests
+
+```text
+620e00a5b82d40d6adbdcbb36596a5c60e23dd40a51a3f3a509b63eb7358861e  transfer.md
+dd1eea52e92fc21d7d6eca10fd2ae281ef9eae5a6c53e2809b002e0bf478fc4f  bands.md
+```
