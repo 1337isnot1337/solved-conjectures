@@ -10245,6 +10245,7 @@ modules=(
   Conjectures.AlladiErdosHoggattPartitions
   Conjectures.PachRazSolymosiRigidity
   Conjectures.ErdosWeakDeltaSystems
+  Conjectures.ErdosIrregularPathHosts
   Conjectures.ErdosPolynomialSampling.Basic
   Conjectures.ErdosPolynomialSampling.Design
   Conjectures.ErdosPolynomialSampling.Norm

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the path irregular host theorems
+
+A new Lean module proves the [even and simultaneous induced path irregular hosts](results/erdos-irregular-path-hosts/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the weak Δ-system bounds
 
 A new Lean module proves the [lower bound for weak Δ-free families and the matching tree upper bound](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md).

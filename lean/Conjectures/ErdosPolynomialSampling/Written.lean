@@ -101,7 +101,7 @@ theorem repeated_samples {v : Fin (n + 1) → ℂ} (hv : ∀ j, ‖v j‖ = 1)
   · intro h; simp [h]
 
 /-- Rotation invariance: the concavity function `B` is the sampled minimum of any sorted `t`. -/
-theorem B_of_sorted {Φ : Seminorm ℝ (Fin (n + 1) → ℝ)} 
+theorem B_of_sorted {Φ : Seminorm ℝ (Fin (n + 1) → ℝ)}
     {t lam : Fin (n + 1) → ℝ} (ht : IsSorted t) (hlam : ∀ j, 0 < lam j) :
     sInf {M | ∃ P, IsAdm n P ∧ Φ (samp t lam P) = M}
       = B Φ (fun j => nxt t j - t j, fun j => Real.log (lam j)) := by
