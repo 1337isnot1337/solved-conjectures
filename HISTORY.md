@@ -432,6 +432,10 @@ A new Lean module proves the [full-ray constructions for rearranged dot products
 
 The [partial classification for Erdős 596](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) covers all finite clique pairs with a target of size at least two. It also decides the triangle case when every nonempty link of the forbidden graph is connected. The ranked list is unchanged.
 
+## 27 December 2026 — The exponent in Ruzsa’s higher sumset question
+
+OpenAI Codex and Cinna Davis settle [Ruzsa’s exponent gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) for finite sums in torsion-free abelian groups. When the first addition increases an integer set by $`D`$ points, at most its starting size, the largest second increase has order $`D^{3/2}`$. The proof gives matching bounds at prescribed sizes for every pair of fixed positive orders.
+
 ## 26 December 2026 — Repository layout
 
 The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.

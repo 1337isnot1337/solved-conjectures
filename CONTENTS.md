@@ -1169,6 +1169,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Non-bent components of quadratic APN maps](results/quadratic-apn-mask-bound/) | For every quadratic binary APN map on $`2m`$ bits, the number of nonzero non-bent components is at least $`c\,m2^m`$ for an absolute $`c>0`$. An unranked strengthening of earlier component bounds. | Not formalized | [Proof](results/quadratic-apn-mask-bound/PROOF.md) · [Matrix lemma](results/quadratic-apn-mask-bound/MATRICES.md) · [Audit](results/quadratic-apn-mask-bound/REVIEW.md) |
 
+## Growth between two iterated sumsets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | For finite sets in a torsion-free abelian group with $`\lvert A\rvert=m`$ and $`\lvert A+B\rvert=m+D`$, the largest second increase is of order $`D^{3/2}`$ for $`1\le D\le m`$. The general theorem gives both size ranges for every fixed pair of positive orders. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/PROOF.md) · [All fixed orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/EXACT.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/SCREEN.md) · [Checks and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/REVIEW.md) |
+
 ## Dense iterated sumsets
 
 | Result | Scope | Lean status | Evidence |
