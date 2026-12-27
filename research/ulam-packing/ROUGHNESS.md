@@ -134,7 +134,7 @@ bound and integrating now gives
 ```
 
 Since $(Tf)^-$ is at most the average of the twelve negative parts,
-the mean of $((Tf)^--N L)_+$ is bounded by that of $(f^--N L)_+$.
+the mean of $((Tf)^{-} - N L)_+$ is bounded by that of $(f^{-} - N L)_+$.
 By integration of (3) this is at most $C L/\sqrt N$. Fix $N\ge1$ large
 enough to leave $`\mathbb E\min\{(Tf)^-,N L\}\ge c_0 L/2`$.
 On the other hand
