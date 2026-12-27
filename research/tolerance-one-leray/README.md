@@ -16,14 +16,21 @@ Fix a set $`Y`$ of $`r`$ vertices. Consider the sets $`F`$ for which $`F\cup Y`$
 
 The cochain complexes of all these small pieces form one complex $`D`$ of modules over the lattice of subsets, and $`D`$ has regularity at most $`d`$ because $`K`$ is $`d`$-Leray. The sphere is seen in the lowest degree of $`D`$. Each of its $`r`$ facets gives its own map into $`D`$, and each map hits the generator of the cohomology of the sphere. The $`r`$ facets together pin down exactly the sets $`F`$ above. So the module of these sets is a direct summand of the $`r`$-th tensor power of $`D`$, moved by $`r(r-1)`$ degrees. This gives the bound $`rd-r(r-1)=r(d+1-r)`$, which answers Selvaraja's question. An inclusion–exclusion sequence over all $`Y`$ gives the bound for $`T_1(K)`$.
 
+## The stronger form
+
+Kim and Lew also made a conjecture of a more combinatorial kind. A complex is *$`d`$-collapsible* if it can be taken apart by removing, again and again, a face with at most $`d`$ elements that lies in only one maximal face, together with all faces above it. This property is stronger than $`d`$-Leray. If $`K`$ is $`d`$-collapsible, then $`T_t(K)`$, the complex for the removal of at most $`t`$ elements, should satisfy the same bound as a collapsible complex.
+
+A [second proof](COLLAPSE.md) settles this for $`d=1`$ and all $`t`$, where the bound is $`2t+1`$, and for $`d=2`$ and $`t=1`$, where it is 5. For $`d=1`$ the complexes are the clique complexes of chordal graphs. Selvaraja had proved the cases $`t\le3`$ and some classes of chordal graphs.
+
 ## What remains open
 
-Kim and Lew state their conjecture for the removal of any number $`t`$ of elements, and also for $`d`$-collapsible complexes with a $`d`$-collapsible conclusion. Both remain open for general $`t`$ and $`d`$. For $`t\ge2`$ the method only gives some finite bound.
+The conjecture for Leray numbers is open for $`t\ge2`$, where the method only gives some finite bound. The conjecture for collapsibility is open in all cases not listed above.
 
 ## Verification
 
-The [proof](PROOF.md) is written. It is not Lean verified. It uses only standard facts on squarefree modules, with proofs or short reasons, and for the colourful theorem a published theorem of Kalai and Meshulam. A [finite check](check_leray.py) computes Leray numbers of random complexes and of the extremal examples for $`d\le3`$. It does not prove the theorems. From the repository root, with Python 3.10 or later, run
+The proofs are written. They are not Lean verified. The [main proof](PROOF.md) uses only standard facts on squarefree modules, with proofs or short reasons, and for the colourful theorem a published theorem of Kalai and Meshulam. Two finite checks accompany the proofs. [One](check_leray.py) computes Leray numbers of random complexes and of the extremal examples for $`d\le3`$. [The other](check_collapse.py) carries out the collapses of the second proof on random examples. They do not prove the theorems. From the repository root, with Python 3.10 or later, run
 
 ```sh
 python3 -I -B results/tolerance-one-leray/check_leray.py
+python3 -I -B results/tolerance-one-leray/check_collapse.py
 ```
