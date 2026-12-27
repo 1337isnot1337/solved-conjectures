@@ -1231,6 +1231,9 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check distances and witnesses in terminal-set constructions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v869,') }}
+        run: python3 -I -B results/welton-khudairi-tuite-terminal-set/check_transfer.py
       - name: Check the ordered cycles for clique saturation
         if: ${{ !contains(steps.scope.outputs.skip, ',v3116,') }}
         run: python3 -I -B results/alon-erdos-holzman-krivelevich/check_saturation.py

@@ -1,5 +1,9 @@
 # Verification
 
+## Terminal sets in graphs of diameter four
+
+The [graph proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/GRAPH.md) uses a finite metric and a family of graph copies. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/AUDIT.md) records the extension theorem, source comparison and independent readings. From the repository root run `python3 -I -B results/welton-khudairi-tuite-terminal-set/check_transfer.py` to check the six-cell choices, distances and witness restriction for all 27 three-point metrics with distances two, three and four. The test graphs are small examples. The written existence proof does not rely on them.
+
 The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results without Lean verification.
 
 The [composant proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/checks.md) have independent internal mathematical reviews covering the winding argument, returns in finite trees, uniform growth and the order of an orbit. These are written proofs without Lean verification.
