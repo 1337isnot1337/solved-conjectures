@@ -84,6 +84,10 @@ A new Lean module proves the [exact threshold for equal matchings](results/gyarf
 
 A new Lean module proves the [even and simultaneous induced path irregular hosts](results/erdos-irregular-path-hosts/FORMALIZATION.md).
 
+## 27 December 2026 — A cutoff criterion for transitive expanders
+
+The [orbit variance bound](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) gives cutoff when an abelian group of automorphisms has a subpolynomial number of orbits. A [Cayley graph criterion](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md) uses the number of conjugacy classes. Two examples show the range and limits of the symmetry assumptions. Peres’s question remains open for general bounded-degree vertex-transitive expanders.
+
 ## 27 December 2026 — Lean proof of the weak Δ-system bounds
 
 A new Lean module proves the [lower bound for weak Δ-free families and the matching tree upper bound](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md).
