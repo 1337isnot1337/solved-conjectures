@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Two shortest paths do not halve every planar graph
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) that some planar graphs have no balanced separator made of two shortest paths. Diot and Gavoille [asked this in 2010](https://dept-info.labri.fr/~gavoille/article/DG10.pdf), Conjecture 1 of [Diot’s thesis](https://theses.fr/api/v1/document/2011BOR14425) from 2011 stated the opposite, and Codsi posed it again as [Problem 31 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/PROOF.md) uses fine triangulations of a sphere with a slightly perturbed metric. Three shortest paths always suffice, as Thorup showed.
+
 ## 27 December 2026 — Pach’s selection constant
 
 Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) the order of growth of the constant in Pach’s selection theorem of 1998. For $`d+1`$ sets of $`n`$ points in $`\mathbb R^d`$ one can keep a fraction $`e^{-(2+o(1))d\ln d}`$ of each set so that all simplices with one vertex in each part have a common point. Karasev, Kynčl, Paták, Patáková and Tancer [showed](https://arxiv.org/abs/1403.8147) that no fraction above $`e^{-(1/2-o(1))d\ln d}`$ is possible in general. The best lower bound was $`2^{-O(d^2\log d)}`$, by [Fox, Pach and Suk](https://arxiv.org/abs/1502.01730). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) chooses one simplex with a nearly maximal determinant and controls exchanges of its vertices with a lemma on principal minors.

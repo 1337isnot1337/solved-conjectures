@@ -396,6 +396,7 @@ STATUS_LABEL_SLUGS = {
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",
     "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
+    "Diot–Gavoille’s two-path separator question for planar graphs": "two-path-separators",
     "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
