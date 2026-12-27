@@ -1,5 +1,9 @@
 # Stanley’s tree-isomorphism conjecture
 
+## Both endpoints of a largest split
+
+Delete each edge and list the smaller component orders. If the largest occurs once and both endpoints of its edge have degree at least the second largest order, the ordinary chromatic symmetric function distinguishes the tree among all finite trees. The proof counts peripheral stars and factors the polynomial for connected sets meeting either endpoint. The general problem remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/PAIRS.md) · [Exact check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_pairs.py)
+
 ## Path counts and arbitrary reduced topologies
 
 The ordinary invariant determines the distributions of unions of arbitrary randomly prescribed paths. Even when every tree has the same diameter, the numbers of pairs of maximum-length paths with a common endpoint cannot be extracted by a universal linear transformation. [Research obstruction and exact check](CORRELATED-PATHS.md)
