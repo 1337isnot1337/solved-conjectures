@@ -15,7 +15,7 @@ Let $`b_1,\ldots,b_s`$ be Pisot numbers and $`y_1,\ldots,y_s`$ real. The followi
 1. The vectors $`(T_{b_i}^n y_i)_{i=1}^s`$ equidistribute for $`\bigotimes_i P_{b_i}`$.
 2. The vectors $`(b_i^n y_i v(b_i)\bmod 1)_{i=1}^s`$ equidistribute for Haar probability on the product of the corresponding tori.
 
-Here equidistribution means weak convergence of the empirical probabilities, starting at $`n=1`$. In the first assertion we work on $`[0,1]^s`$. No independence of the bases is needed for the equivalence. For one base this is [Annie Bertrand-Mathis, Théorème VIII, p. 284](https://www.numdam.org/item/10.24033/bsmf.2058.pdf#page=15). We give a proof for the product. Separate marginal tests would not determine the joint law.
+Here equidistribution means weak convergence of the empirical probabilities, starting at $`n=1`$. In the first assertion we work on $`[0,1]^s`$. No independence of the bases is needed for the equivalence. For one base this is [Anne Bertrand-Mathis, Théorème VIII, p. 284](https://www.numdam.org/item/10.24033/bsmf.2058.pdf#page=15). We give a proof for the product. Separate marginal tests would not determine the joint law.
 
 ## The invariant probabilities
 
