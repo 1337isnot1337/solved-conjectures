@@ -6,7 +6,17 @@ Written partial theorem with an author audit and an [internal review](https://gi
 
 The [ordered-preference extension](ORDER.md) covers some full-rank matrices. [Successive groups of goods](LAYERS.md) give further existence results, including two ranges for three types of goods. The [source and scope audit](SOURCES.md) records the literature screen and checks.
 
-[ProofAtlas 390](https://www.proofatlas.ai/open-problems/#problem-existence-of-efx-allocations-for-additive-indivisible-goods) asks for a complete EFX allocation for arbitrary nonnegative additive valuations. [Issue 2451](https://github.com/1337isnot1337/solved-conjectures/issues/2451) tracks the full problem. This note proves a **partial result** for the rank-two question of [Davidiuk, Dementiev, Ignatiev and Sagunov, Open Question 1(a)](https://arxiv.org/pdf/2601.03438#page=26). It uses the path and exchange arguments of [Wu and Peng, Sections 2–4](https://doi.org/10.5281/zenodo.24991541).
+[ProofAtlas 352](https://www.proofatlas.ai/open-problems/#problem-existence-of-efx-allocations-for-additive-indivisible-goods) asks for a complete EFX allocation for arbitrary nonnegative additive valuations. [Issue 2451](https://github.com/1337isnot1337/solved-conjectures/issues/2451) tracks the full problem. This note proves a **partial result** for the rank-two question of [Davidiuk, Dementiev, Ignatiev and Sagunov, Open Question 1(a)](https://arxiv.org/pdf/2601.03438#page=26). It uses the path and exchange arguments of [Wu and Peng, Sections 2–4](https://doi.org/10.5281/zenodo.24991541).
+
+## Complete allocations for four agents
+
+**Theorem.** Four agents with nonnegative additive valuations admit a complete EFX allocation whenever there are at most three types of goods. Goods of a type have the same value to each of the four agents. Their multiplicities are arbitrary, and the comparison tests deletions of zero-valued goods too.
+
+The [reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/THREE-TYPES.md) uses Yaqiao Li's [offer theorem and structural lemmas](https://arxiv.org/html/2612.36871v1). It forces a counterexample, after putting aside equal shares, to have exactly three copies of a common top type. The [rounding proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/ROUNDING.md) splits the two copies held by the envied agent and allocates the lower types so that two agents improve and the third loses nothing. This contradicts the choice of the partial allocation.
+
+A [separate result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/OFFERS.md) allows any number of goods types and a monotone fourth agent when one of the three additive agents respects all unanimous weak comparisons of the other two. It also gives a sufficient condition based on agreement about each singleton.
+
+These written results concern existence. They give no Pareto optimality guarantee. The [source audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/FOUR-AUDIT.md) compares earlier bounds and the [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/FOUR-REVIEW.md) records the independent checks. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/check_rounding.py) tests the rounding step on 10,000 examples. The new results have no Lean proof here. OpenAI Codex developed them for Cinna Davis's project.
 
 ## The result
 
