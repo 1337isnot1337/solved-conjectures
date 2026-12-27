@@ -25,9 +25,9 @@ The sets $`Q,F`$ have sizes $`d-2,d-1`$. Use the sphere and balls
 
 ```math
  \begin{aligned}
- S &=\partial B\ast\partial C\ast\partial D,\\
- E_1 &=\Delta\{a\}\ast\partial K\ast\partial Q,\\
- E_2 &=\Delta\{a,b\}\ast\partial F.
+ S &=\partial B\ast\partial C\ast\partial D,
+ \\ E_1 &=\Delta\{a\}\ast\partial K\ast\partial Q,
+ \\ E_2 &=\Delta\{a,b\}\ast\partial F.
  \end{aligned}
 ```
 
@@ -49,8 +49,8 @@ Writing $`H=\sum_{i=0}^d h_i t^i`$, we have
  (h_0,h_1,h_2)=(1,4,9),\qquad
  (h_{d-3},h_{d-2},h_{d-1},h_d)=
  \begin{cases}
- (11,10,6,3)&d=6,\\
- (12,10,6,3)&d\ge7.
+ (11,10,6,3)&d=6,
+ \\ (12,10,6,3)&d\ge7.
  \end{cases}
 ```
 
