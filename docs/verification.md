@@ -16,6 +16,10 @@ For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 The [projection check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_tallini.py) covers two transversal counts, examples of sizes 7 and 18 and the arithmetic of the linear estimates. The [weighted count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_global_gap.py) checks the polar moments and all ordinary secants in four examples. The [digit check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_ovoid_digits.py) checks the integer and polynomial recursions. Run all three with Python 3 and assertions enabled. The general bounds follow from written proofs. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
 
+## Hà–Stokes–Zanello’s shifted-sum conjecture
+
+Run `python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py` from the repository root. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/check_shifted_sum.py) tests the input conditions through degree 100 and excludes all 31,626 pairs of distinct quintics in six variables for the first example. The [written argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) covers every degree at least five. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) for independent reviews and the comparison with the separate survey problem.
+
 ## Vertex-transitive Seymour orientations
 
 The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
@@ -23,6 +27,15 @@ The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 ## Extremal pairs in graph packing
 
 The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) use no computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+
+The [two counterexamples and classification for clique unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) use no computation. The [subcubic and small-order classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) uses [a C++20 checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/check.cpp). From the repository root, run
+
+```sh
+g++ -std=c++20 -O3 results/zak-self-embedding/check.cpp -o check-self-embedding
+./check-self-embedding extended
+```
+
+The output has 24 rows of counts after its header. The only exceptional graphs occur at orders eleven and fourteen. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/REVIEW.md) records the mathematical checks.
 
 The [Kaul–Reiniger proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) cover all orders. To check both classifications through order seven, run the [verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/check.py) from the repository root with Python 3.12. It uses only the standard library.
 
@@ -1356,6 +1369,10 @@ For the first explicit bound run `python3 -I -B results/erdos-616-local-transver
 
 Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. The [admissible-tuple tradeoff](../results/erdos-467-two-prime-covers/balanced-partitions.md) permits arbitrary residues under a different assumption on the primes. The three proofs are written. The unrestricted problem remains open.
 
+## Fuglede’s conjecture in cyclic groups above density one thirtieth
+
+The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/checks.md) cover the reduction at odd primes, the binary and ternary digit arguments, the list of remaining indices and the exclusion of $`360/13`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/proof.md) includes the finite arithmetic. No program is needed.
+
 ## Besicovitch’s planar one-half problem
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/PROOF.md) uses a [Python checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) to eliminate every box in two parametrizations of six centres. Run `python3 -I -B results/besicovitch-half/bounds.py` from the repository root. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/AUDIT.md) gives the 35,802-box count, review scope and source digests.
@@ -2513,7 +2530,7 @@ Run `python3 -I -O -B results/fishburn-polygon-rigidity/verify.py` to check the 
 
 Run `python3 results/ruzsa-periodic-attainment/verify_criterion.py` for the Fourier comparisons, cycle counts and binary maxima. Run `python3 results/ruzsa-periodic-attainment/verify_period.py` for exact local congruence and signed density checks. See the [general audit](../results/ruzsa-periodic-attainment/criterion-checks.md) and [source comparison](../results/ruzsa-periodic-attainment/criterion-sources.md). The [criterion](../results/ruzsa-periodic-attainment/criterion.md) involves an infinite sequence.
 
-Run `python3 results/ruzsa-periodic-attainment/verify.py` for the constructions, original congruences and exact small maxima. Run `python3 results/ruzsa-periodic-attainment/verify_bounds.py` for rounding checks and finite tests of the parity lemma. See the [explicit formula](../results/ruzsa-periodic-attainment/) for $`x+y=kz`$ and the [family audit](../results/ruzsa-periodic-attainment/checks.md).
+The Lean module [`RuzsaPeriodicAttainment.lean`](../lean/Conjectures/RuzsaPeriodicAttainment.lean) proves the odd-$`k`$, $`k=2`$ and universal-bound rows and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ruzsa-periodic-attainment/FORMALIZATION.md). Run `python3 results/ruzsa-periodic-attainment/verify.py` for the constructions, original congruences and exact small maxima. Run `python3 results/ruzsa-periodic-attainment/verify_bounds.py` for rounding checks and finite tests of the parity lemma. See the [explicit formula](../results/ruzsa-periodic-attainment/) for $`x+y=kz`$ and the [family audit](../results/ruzsa-periodic-attainment/checks.md).
 
 ## Sidon products, pattern packings and the four-cycle threshold
 
@@ -4295,6 +4312,10 @@ The Lean module [`ErdosHananiSignedCesaro.lean`](../lean/Conjectures/ErdosHanani
 ## Nguyen’s splitting question for induced paths
 
 The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lean) proves the theorems of the written pages and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/nguyen-splitting/FORMALIZATION.md).
+
+## Kothari–Vempala–Wein–Xu’s coloring conjecture
+
+The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
 ## The separable derangement limit
 

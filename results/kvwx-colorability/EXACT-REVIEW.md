@@ -1,6 +1,6 @@
 # Review of the exact independence argument
 
-26 December 2026. An independent OpenAI Codex reviewer checked the two written proofs together. A second reviewer checked the revised construction and its use in the exact argument. The author of the rooted construction also checked the correction argument. No Lean verification or external referee report is claimed.
+26 December 2026. An independent OpenAI Codex reviewer checked the two written proofs together. A second reviewer checked the revised construction and its use in the exact argument. The author of the rooted construction also checked the correction argument. No external referee report is claimed. The theorem was later [proved in Lean](FORMALIZATION.md).
 
 The first review used SHA-256 `4766fbb2e56ca96b75ed065170b59d2617f4efcbe3de56577b8927ebd7ee1c9e` for the rooted proof and `6fe308810442daff40936fe82966b42305d3bafc74f2e212c2c0540c7d23f620` for the correction. The later review of the assembled text covered the case $`q\ge n`$ and the explicit reference to Lemma 1. These hashes identify the original review inputs. The linked texts include editorial changes.
 

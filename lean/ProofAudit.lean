@@ -18283,7 +18283,17 @@ run_cmd do
     `AckelsbergRichterBohr.bohrT_lowerDensity_ge,
     `AckelsbergRichterBohr.translate_common_radius_log_dimension,
     `AckelsbergRichterBohr.translate_common_radius_log_dimension_log,
-    `AckelsbergRichterBohr.centered_common_radius_log_dimension_log]
+    `AckelsbergRichterBohr.centered_common_radius_log_dimension_log,
+    `RuzsaPeriodicAttainment.density_le_half,
+    `RuzsaPeriodicAttainment.R_odd,
+    `RuzsaPeriodicAttainment.R_two,
+    `RuzsaPeriodicAttainment.rk_four_five,
+    `RuzsaPeriodicAttainment.two_fifths_mem_ratioSet_four,
+    `KVWXColorability.exact_moments,
+    `KVWXColorability.no_weak_separation,
+    `KVWXColorability.correction,
+    `KVWXColorability.approximate_moments,
+    `KVWXColorability.Extra.sum_sq_signed_moments_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
