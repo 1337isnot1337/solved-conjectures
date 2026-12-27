@@ -40,9 +40,11 @@ For all positive $`n,k`$, Theorem 6 gives an exact finite formula for a polynomi
 - Written argument · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/PROOF.md>
 - Sources, distinctions between counting questions and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/REVIEW.md>
 
-OpenAI Codex developed and wrote the argument. A separate OpenAI Codex reading checked the underlying notes and the scope of the question. This is a written proof without formal verification or external refereeing.
+OpenAI Codex developed and wrote the argument. A separate OpenAI Codex reading checked the underlying notes and the scope of the question. There is no external refereeing.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-kleitman-maximal-unions) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) [formalized the two-colour logarithmic limit, the lower bound for three or more colours and the exact counting formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/FORMALIZATION.md) with Claude Sonnet 5.6. The bit complexity argument remains written. The leading term for three or more colours remains open.
+
+The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-kleitman-maximal-unions) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
