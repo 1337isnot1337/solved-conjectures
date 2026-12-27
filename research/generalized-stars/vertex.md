@@ -16,7 +16,7 @@ F(n)=F(n-k)+\binom kr.
 ```
 Moreover $`F(n)=R(n)`$ for **all** orders of this residue if and only if $`F(N_b)=R(N_b)`$. Thus one finite calculation per remainder suffices. Even if a test fails, $`F(n)-R(n)`$ is constant for $`n\ge N_b`$ in this residue.
 
-For example, to count four-cliques in triples of maximum vertex degree ten take $`k=6`$. The six test orders in increasing order of the residue are $`0,1,14,21,28,23`$. The first two are immediate, leaving just $`14,21,28,23`$. This reduction leaves those four counts to be determined. The [smaller case of degree six](four.md) has a separate proof at all orders.
+For example, to count four-cliques in triples of maximum vertex degree ten take $`k=6`$. The six test orders in increasing order of the residue are $`0,1,14,21,28,23`$. The first two are immediate. The [six-vertex deletion argument](ten.md) gives the remaining four maxima $`30,45,61,50`$ in that order, together with all equality cases. The [smaller case of degree six](four.md) has a separate proof at all orders.
 
 ## A vertex at equality
 
