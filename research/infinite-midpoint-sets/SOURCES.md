@@ -17,7 +17,7 @@ D. Azagra, C. Mudarra, *Whitney extension theorems for convex functions of the c
 ## Search for earlier work, 27 December 2026
 
 - This repository, both branches, issues and pull requests.
-- The full text of `aadrianvv/kiwi-math-slopdrop` and its archive, and the indexed catalogues of `wispiANt/lean-proofs`, `alvinhhh/solved-conjectures`, Principia, Omega, AFTD and Shalunov.
+- The full text of `aadrianvv/kiwi-math-slopdrop`, its archive and 75 branch tips, 62 Yachi branch tips, and the indexed catalogues of `wispiANt/lean-proofs`, `alvinhhh/solved-conjectures`, Principia, Omega, AFTD and Shalunov.
 - DataCite, which includes Zenodo and arXiv records.
 - Crossref, which counts no citation of the paper. Semantic Scholar refused the request for the list of citing papers.
 - Web search for the title, the conjecture and the terms M-set and midpoint set.

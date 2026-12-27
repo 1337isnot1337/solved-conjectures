@@ -8,4 +8,4 @@ Swanepoel conjectured in 2011 that there is a smooth, strictly convex 4-dimensio
 - [SOURCES.md](SOURCES.md) gives the exact target and the search for earlier work.
 - [check.py](check.py) checks the inequalities of Lemma 5 in exact arithmetic for the first seven indices. The proof does not depend on it.
 
-Status: written proof, not yet read independently. No Lean proof.
+Status: written proof, passed by two independent readers, see [REVIEW.md](REVIEW.md). No Lean proof.
