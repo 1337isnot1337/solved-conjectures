@@ -8,6 +8,10 @@ A new Lean module proves the [common-radius dimension bound](results/ackelsberg-
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Pythagorean averages under prime approximation
+
+The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
+
 ## 27 December 2026 — Invariant subcontinua and plane fixed points
 
 A [partial result on Scottish Book 107](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/README.md) excludes composant preservation on a nonmeager set in the minimal plane setting. A separate return argument answers the homeomorphism case of [Hagopian, Marsh and Prajs, Question 1](https://webpages.csus.edu/mmarsh/fpfhomeo.pdf#page=6). The ranked list is unchanged.

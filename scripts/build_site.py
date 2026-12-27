@@ -186,6 +186,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 PARTIAL_CATEGORIES = {
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "erdos-628-antiprismatic": "Graph theory and discrete geometry",
+    "pythagorean-averages": "Number theory, packing and partitions",
     "erdos-lovasz-simmons-straus-line-crossings": "Graph theory and discrete geometry",
     "erdos-faudree-rousseau-schelp-tree-splits": "Graph theory and discrete geometry",
     "erdos-kleitman-maximal-unions": "Combinatorics",
@@ -354,6 +355,7 @@ STATUS_LABEL_SLUGS = {
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
+    "Pythagorean recurrence in multiplicative actions": "pythagorean-averages",
     "Erdős–Lovász–Simmons–Straus on line crossings": "erdos-lovasz-simmons-straus-line-crossings",
     "Erdős–Hajnal on finite coloring numbers": "erdos-hajnal-finite-coloring-number",
     "Erdős–Révész on ties among the longest head runs": "erdos-revesz-longest-head-runs",
