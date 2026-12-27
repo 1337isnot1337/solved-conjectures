@@ -1,9 +1,22 @@
-# The minimum cost of graph-constrained port arrays
+# Ramani’s optimal cost problem for graph-constrained port arrays
 
-OpenAI Codex and Cinna Davis · [Issue #3275](https://github.com/1337isnot1337/solved-conjectures/issues/3275)
+OpenAI Codex and Cinna Davis · 27 December 2026
 
-**Candidate written proof, under independent review.** [Ramani, Problem 10.4](https://arxiv.org/pdf/2608.16035v1#page=16) asks for the least total alphabet size of an array on $`N`$ rows where each adjacent pair of columns distinguishes the rows.
+Suppose a graph $`J`$ tells us which pairs of columns in an array must distinguish all $`N`$ rows. A column with $`a_i`$ symbols costs $`a_i`$. [Ramani, Problem 10.4](https://arxiv.org/pdf/2608.16035v1#page=16) asks for the minimum total cost. In his construction it counts the shared vertices needed to glue many copies of a hypergraph.
 
-[The argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ramani-port-cost/PROOF.md) gives an exact finite weighted independent set formula for every graph and row count. For a fixed graph and all sufficiently large $`N`$ it proves the edge constraints $`a_i a_j\ge N`$ alone determine the minimum. The threshold is unspecified. The integer cost is evaluated by the neighborhood ratios of independent sets, with an independence-number correction in part of each square interval. Graphs with bipartite 3-core need no threshold. The second-order calculation concerns the cost of a fixed amalgamation in [Theorem 3.3](https://arxiv.org/pdf/2608.16035v1#page=4).
+For every fixed graph and all sufficiently large $`N`$, the exact answer is
 
-[Bailey and Burgess](https://arxiv.org/pdf/1107.4120#page=9) give a complete-graph construction from orthogonal Latin rectangles. We use the [graph formulation of Keevash's partite decomposition theorem](https://ems.press/content/serial-article-files/32568?nt=1#page=9) and the ratios in the [Wu–Zhang bottleneck decomposition](https://ijcai.org/proceedings/2016/0034.pdf#page=2). I found no earlier answer to the arbitrary graph question. No formal verification is claimed.
+```math
+ \boxed{\min\left\{\sum_i a_i:
+     a_i\in\mathbb Z_{\ge1},\quad a_i a_j\ge N\ \text{on every edge}\right\}.}
+```
+
+The edge inequalities are necessary by counting pairs. For sufficiency, build a graph between the symbol sets with exactly $`N`$ edges on each required pair. By controlling its degrees and common neighborhoods we can decompose it into the $`N`$ rows. Neighborhood ratios of independent sets then give the minimum, including the integer rounding terms. A star with $`d`$ leaves has leading cost $`2\sqrt{dN}`$. A cycle on $`m`$ vertices has leading cost $`m\sqrt N`$.
+
+The general threshold is unspecified. For **every graph and row count**, equation (4) gives an exact independent set formula on a larger graph, exponential in $`N`$. For graphs with bipartite 3-core the simpler formula above always works. For a regular graph it works at every order exactly when the graph is 3-colorable. Four rows suffice to detect failure.
+
+The proof allows positive costs per symbol and computes the second-order term for a fixed [crown-free construction](https://arxiv.org/pdf/2608.16035v1#page=4). The unrestricted Turán problem remains separate.
+
+[Proof and formulas](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ramani-port-cost/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ramani-port-cost/REVIEW.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3275)
+
+Two independent internal readers checked the written proof. It has no Lean formalization or external referee report.

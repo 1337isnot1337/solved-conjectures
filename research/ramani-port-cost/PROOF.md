@@ -100,6 +100,8 @@ All edges from an earlier group to a later one start in the earlier $`Y`$. Its l
 
 First suppose $`J`$ is bipartite and any positive labels satisfying (1) are prescribed. Number the rows from $`0`$ through $`N-1`$. On one side partition them into $`a_i`$ consecutive intervals of sizes differing by at most one, allowing empty intervals. On the other side use residues modulo $`a_j`$. Every interval in column $`i`$ has length at most $`\lceil N/a_i\rceil\le a_j`$ when $`ij`$ is an edge. Hence residues are distinct within the interval.
 
+The two-column extension below is the packing case of [Akhtar and Maity, Lemma 1](https://arxiv.org/pdf/1508.07393#page=6). Their pairwise balance gives counts zero or one when the product of the two alphabet sizes is at least the number of rows. We include the argument in this case.
+
 Any equitable array extends across a new vertex with at most two old neighbors. Make a bipartite multigraph with one edge per row, joining the row's symbols in the two neighbor columns. Replace each missing column by a fresh column with all rows distinct. If the new label is $`a`$, then each old neighbor $`i`$ has fibers of size at most $`\lceil N/a_i\rceil\le a`$. Thus the multigraph has maximum degree at most $`a`$ and has a proper edge coloring with $`a`$ colors by König's edge coloring theorem.
 
 Balance the color classes as follows. If two differ in size by at least two, their union consists of alternating paths and even cycles, ignoring isolated vertices. Some path has one more edge of the larger class. Interchange the two colors on it. This preserves properness and strictly decreases the sum of squared class sizes. Once the sizes differ by at most one the colors give the required new column.
@@ -194,3 +196,21 @@ Here are two examples from the [extremal blocks for the truncated-plane question
 * In the order-eight construction a port is the intersection of two of the nine deleted lines. Two ports have a retained joining line exactly when their pairs of deleted lines are disjoint. This graph on $`\binom92=36`$ vertices is regular of positive degree and has independence number eight. Indeed a pairwise intersecting family of two-element sets either has a common point or lies in a triangle. Thus $`P_N=36t-8\epsilon_N`$ for all sufficiently large $`N`$.
 
 In both examples the regular part needs no removals in (2), since counting incident edges gives $`|\Gamma(S)|\ge |S|`$ for every independent set in a positive regular graph.
+
+## 7. When do the products suffice at every order?
+
+Here is a finite test for the graphs whose nonisolates need no removals in (2). It applies, for instance, to every regular graph with unit costs. It also applies to any graph if we weight each nonisolate by its degree, by counting edges from an independent set.
+
+**Theorem 3.** Suppose $`w(I)\le w(\Gamma(I))`$ for every independent set $`I`$ of nonisolates. Then the following are equivalent.
+
+1. $`P_N=L_N`$ for every positive integer $`N`$.
+2. $`P_4=L_4`$.
+3. $`J`$ is 3-colorable.
+
+Whenever these hold, there is an equitable optimal array at every order.
+
+*Proof.* Discard the isolates and assume there is at least one edge. The first implication is immediate. For $`N=4`$ we have $`L_4=2w(V)`$ on the remaining graph. Equality forces every label to be two. Indeed, in the residual flow of Section 3 a label one would send positive weight to labels at least four, at a strict cost of at least five per matched unit instead of four. With no label one, positivity of the weights forces all labels to equal two. Each column therefore partitions the four rows into two pairs, since it has a neighbor and the four ordered binary pairs must all occur. Adjacent vertices use different partitions. The three partitions give a proper 3-coloring.
+
+Conversely fix a 3-coloring. Use the minimizing residual labels in (2), assigning $`t-1`$ to a maximum-weight independent set only if $`\epsilon_N=1`$, and $`t`$ to everyone else. Make three equitable columns of size $`t`$ that distinguish the rows in every pair. This is possible by Section 4 on a triangle since $`t^2\ge N`$. Give each vertex with label $`t`$ the column for its color. The neighbors of a vertex with label $`t-1`$ all have label $`t`$ and use at most two different columns, since its own color is excluded. The extension argument of Section 4 applies to those column types, using $`t(t-1)\ge N`$. These extensions are independent because the low vertices have no edges between them. This proves the result. ∎
+
+For example, the pencil formula in Section 6 holds for every $`N`$ exactly when $`q+1-h\le3`$. In contrast, the graph in the order-eight example contains a four-clique from four disjoint pairs, so its product formula fails at $`N=4`$.
