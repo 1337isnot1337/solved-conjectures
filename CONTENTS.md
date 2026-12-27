@@ -1653,6 +1653,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Kovalev's conjecture](results/kovalev-hardy-duality/) | Disproof of Conjecture 6.1. A uniform positive diagonal matrix family violates the lower Hardy-duality comparison in every order at least 500001. The supporting functional has dual norm exactly one; analytic Gaussian bounds give a strict rational separation. The separate upper inequality is not resolved. | Complete | [Lean scope](results/kovalev-hardy-duality/FORMALIZATION.md) · [Proof](results/kovalev-hardy-duality/PROOF.md) · [Sources](results/kovalev-hardy-duality/SOURCES.md) · [Priority audit](results/kovalev-hardy-duality/PRIOR_AUDIT.md) · [Algebra review](results/kovalev-hardy-duality/ALGEBRA_REVIEW.md) · [Root review](results/kovalev-hardy-duality/ROOT_REVIEW.md) · [Checker](results/kovalev-hardy-duality/verify.py) · [Issue 209](https://github.com/1337isnot1337/solved-conjectures/issues/209) |
 
+## Multiplicity of a fixed graph eigenvalue
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | For every fixed totally real algebraic integer of degree $`d>1`$, the maximum multiplicity in simple graphs on $`n`$ vertices is $`n/d-O_\lambda(n/\log n)`$. A symmetric integer matrix of order $`4dm`$ always attains multiplicity at least $`4m-1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) · [Error estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md) |
+
 ## Rank of symmetric tournament matrices
 
 | Problem | Result | Formalization | Evidence |
