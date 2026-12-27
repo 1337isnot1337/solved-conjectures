@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Two supplements on commutative rings
+
+Claude and Cinna Davis answer a question of [Peng, Tao, Wang and Yu](https://github.com/Pengbinghui/pipeline-math/blob/7d53ba2bd68f6bb336f758fe1534664cd2c83f82/papers/absorb.pdf#page=9), who disproved the Anderson–Badawi conjecture in June 2026. The absorbing number of an ideal [can rise by any amount](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) in a polynomial extension. It rises from $`n\ge2`$ to [at most $`2n-2`$](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/BOUND.md), and every value between occurs. A second supplement determines [where the factorials of a set of integers can repeat](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md), after [Adam and Chabert](https://doi.org/10.1007/978-3-031-28847-0_2) showed in 2023 that this can happen infinitely often. Both tracking issues first claimed the underlying problems as unanswered, and those claims were withdrawn.
+
 ## 27 December 2026 — Zeros of bounded analytic functions close to the reals
 
 Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$, formulated with the normalisation of his density theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.
