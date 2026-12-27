@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Treewidth-two blowups of minor-closed classes
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/README.md) that every $`n`$-vertex graph in a proper minor-closed class is contained in $`H\boxtimes K_m`$ with $`m=O(\sqrt n)`$ and $`H`$ an apex-forest. This solves two [open problems of Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Wood](https://arxiv.org/pdf/2212.08739#page=14) and [Question 6.2 of a December 2026 paper](https://arxiv.org/pdf/2612.21399#page=15). Treewidth three was known before. In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/PROOF.md) every random cut comes with parallel copies for later rounds, and vertices of high degree on the copies are deleted.
+
 ## 27 December 2026 — Families with no intersection of size one
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://arxiv.org/pdf/1706.01365v2#page=16) from 2017. For $`k\ge4`$ and $`n=k^2-k+1`$, the largest families of $`k`$-subsets of an $`n`$-set with no two members meeting in exactly one element are exactly the families of all $`k`$-sets containing two fixed elements. The maximum size was known from [Cherkashin](https://arxiv.org/abs/2408.00484).
