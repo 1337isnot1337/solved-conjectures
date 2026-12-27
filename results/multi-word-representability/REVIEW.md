@@ -24,7 +24,7 @@ The source writes $`\mathrm{cov}_{\mathrm{comp}}(G)`$ for the number called $`c(
 The reviewed proof has SHA-256 `7f905af1e2387abf430445637346fbe65973b9ebc7e5c5d0ac52aaed8fc26891`. The readers are AI sessions that took no part in the work. They read the text without running code.
 
 - **Section 3 (Theorem 1)** was read in full by two OpenAI Codex sessions and one Claude session. They checked both applications of the sparseness bound, the probability estimates, the cleaning of the layers, the growth step, the closing edge and the passage to a critical subgraph. None found a gap.
-- **Sections 2 and 4 (Theorem 2 and Corollary 3)** were read in full by both Codex sessions, separately. They checked the maximal choice in Lemma A for overlapping coverings, the thresholds in the induction, all three constructions for Question 1, the answers to Questions 3 and 4 and the corona product. Neither found a gap.
+- **Sections 2 and 4 (Theorem 2 and Corollary 3)** were read in full by all three sessions, separately. They checked the maximal choice in Lemma A for overlapping coverings, the thresholds in the induction, all three constructions for Question 1, the answers to Questions 3 and 4 and the corona product. None found a gap.
 - All three sessions had also passed an earlier version of Sections 2 and 4. It treated only coverings by two graphs and answered part three of Question 1 only for $`\mu(G_2)=1`$. The Claude session pointed out this limit, and the general Theorem 2 removes it.
 
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
