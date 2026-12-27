@@ -72,6 +72,9 @@ jobs:
       - name: Check Saxton–Yu coefficient identities and essential cube covers
         if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
         run: python3 -I -B results/saxton-yu/check.py
+      - name: Check the Kaul–Reiniger packing classifications through order seven
+        if: ${{ !contains(steps.scope.outputs.skip, ',v568,') }}
+        run: python3 -I -B results/kaul-reiniger-graph-packing/check.py
       - name: Check the Graph Atlas inequalities and the 31-color theorem
         if: ${{ !contains(steps.scope.outputs.skip, ',v561,') }}
         run: |

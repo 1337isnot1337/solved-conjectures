@@ -434,6 +434,13 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | For $`L=\log_2\log_2 n`$ and $`\rho\sim cn/L`$ with fixed $`c>0`$, the minimum possible largest induced tree in a connected $`n`$-vertex graph with $`n-1+\rho`$ edges has order $`(2+2/c+o(1))L`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/REVIEW.md) · [Lean scope](results/erdos-saks-sos-induced-trees/FORMALIZATION.md) |
 
+## Extremal pairs in graph packing
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Żak’s graph packing conjecture for large orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) | The large-order bound with constant seven, all first failures and the sharp size bound away from universal vertices. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/PROOF.md), [square deficits and self-embedding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/SQUARE.md), [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) |
+| [Kaul–Reiniger graph packing questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) | All exceptions at equality in the degree-sum theorem and at the next integer in the forest bound. The proposed logarithmic truncation fails. | Not formalized | [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/REVIEW.md), [finite enumeration](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/check.py) |
+
 ## Threshold subgraphs just above Mantel’s bound
 
 | Result | Scope | Lean status | Evidence |
