@@ -66,6 +66,27 @@ The [absolute threshold](https://github.com/1337isnot1337/solved-conjectures/blo
 
 For two arbitrary distinct primes $`p,q`$, an [interval decomposition and coefficient estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/two-primes.md) use Hall's theorem on steps of lengths $`p,q`$. With compatibility integers 1 and $`pq`$ this proves nonnegativity through degree $`2(pq+p+q)-1`$, assuming the scattering and two-alphabet inputs. The preceding results give a stronger bound for six.
 
+## Through total frozen degree 100
+
+For compatibility integers 1 and 6, or a common positive scaling of them, the [finite comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hundred.md) gives **nonnegative Laurent coefficients through total frozen degree 100** under the stated transport, character, duality and numerical hard Lefschetz inputs. This bound applies in every rank, without a bound on the mutation path or a common divisor condition on the pairings. The degree refers to the increase of the principal frozen exponents from the leading term at the expansion seed.
+
+The two intermediate single letters that can invalidate the local sorting rule must cost at least 46 and 55 respectively. There are 28 triples of two multiplicities and one width below those cutoffs after the earlier boundary cases. The hook inequality handles the infinite tails in the arrow count. Of 1,093 cases below those thresholds, reflection and the other inequalities leave 15 distinct reduced cases for exact coefficient calculations. All 15 passed.
+
+To reproduce, put [hn.py](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hn.py) and [hundred.py](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hundred.py) in the same directory. Run the following there with assertions enabled.
+
+```sh
+python3 -B hn.py > hn.log
+python3 -B hundred.py > hundred.log
+sha256sum hn.log hundred.log
+```
+
+On 27 December 2026 the first command compared the full and truncated calculations in 30 cases. It produced identical output with Python integers and with GMP integers. The second command used Python 3.12.3 with the optional gmpy2 2.2.1 acceleration. The SHA-256 hashes of the two outputs in the displayed order were
+
+```text
+057a0c8f48365ddfe5efa249c376bb741145591aa2cc82e5ecf1f09b800ceea3
+86a428e77b2671ff1ad61abf2e45662bb75895af7bbe6819f695032a34281ddc
+```
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -104,6 +125,9 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Absolute threshold | Two readers checked subgroup alternation, the cut inequalities, deletion and reconstruction, the designated weight and both entropy comparisons under the preceding inputs | `ff2ecbcc9ed1d608105ba6640c0ec0deec198f90e8284e25e08efab745886553` |
 | Common divisor theorem | Two readers checked closure, rescaling, compatibility and the mutation-cyclic example, assuming the earlier results, heredity and the stated reddening theorem | `63702c8ba81cb2e8b1434d419ac68f73bf58c81fd862ebcaf183b2ec4b1a7329` |
 | Two primes | Two readers checked the Hall condition and reflected ideal, the two Schur factorizations and all six sorting cases under the stated inputs | `d2cd1fba6595f277658dc0fea6bae26efd050f21634b23f89fd7d8e0e51d1263` |
+| Degree 100 | Two readers checked the degree reductions, slope inversion, cycle formula, integer packing and the extended cutoff, under the earlier inputs | `5f505984c75e78450c73503ead82b0d51a933c88d81fee30cc78e41f154c8527` |
+| Coefficient code | The same two readers checked the recurrence, truncation, shifts, integer operations and optional GMP path | `cbb9f7773ba25c4d0119a303bfe99c4a734faee5edbb18a4c0541759b6b6401c` |
+| Case enumeration | The same two readers checked the screen, reflections, bounds and final comparisons | `6255f5faec4386f514936065f03b6baac2765d10067f1cff2f24c2181d96f675` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
