@@ -47,6 +47,22 @@ If $`d`$ is the first omitted power of two, the supremum of the **whole** sum is
 
 The [replacement argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/REPLACEMENTS.md) finds two subset sums separated by at least a constant times $`d/\log d`$ but less than $`d`$. To get this much separation at small cost, it replaces groups of terms by nearby single terms. Every successful replacement decreases the sum by at least one. A comparison of gaps early and late in the sequence then gives the upper bound. This part uses the sparse bound from the limiting theorem and can be read independently of the fixed-$`d`$ classification.
 
+## After an arbitrary fixed prefix
+
+Let $`P`$ be any finite admissible set, let $`B`$ consist of its subset sums, including zero, and suppose that the next term must exceed $`N`$. As $`N`$ tends to infinity, the supremum of the weight that can be added to $`P`$ tends to a computable number $`H_B`$. There is an [interval formula](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/ESCAPE.md) for this number. Choose a modulus $`q`$ and a finite union of bounded open intervals $`U_r`$ for each residue. For points $`x_j\in U_{r_j}`$, require that
+```math
+ \sum_j x_j\notin U_{b+\sum_j r_j}\qquad(b\in B)
+```
+for any positive number of summands, except one summand with $`b=0`$. Repetitions are allowed. Then
+```math
+ H_B=\sup_{q,U}\frac1q\sum_r\int_{U_r}\frac{dx}{x}
+```
+with rational endpoints at least one. An [explicit bound on the endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/WINDOW.md) depends only on the sum of $`P`$, after rescaling to start at one.
+
+The [proof and approximation procedure](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/SPECTRUM.md) use the largest Fourier coefficients to forbid sums of two or more terms. A binary sequence recorded at the same time keeps track of which individual differences are forbidden by $`P`$. Enumerating interval patterns supplies lower bounds. A compactness argument gives a terminating search for strict upper bounds. The procedure need not be efficient.
+
+Every fixed positive pattern can be beaten by a legal continuation consisting of a discretization and several translated copies. Hence if no admissible set attains the full supremum in [Levine and O’Sullivan’s question](https://matwbn.icm.edu.pl/ksiazki/aa/aa34/aa3412.pdf#page=9), a maximizing sequence has a subsequence converging on each finite interval to a finite prefix $`P`$ for which approaching $`H_B`$ requires unbounded periods or unbounded numbers of intervals.
+
 ## When only the first term is prescribed
 
 Let $`R(n)`$ denote the supremum when the least term is $`n`$ and there is no prescribed earlier block. A [separate argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/THIRD.md) gives the constant term at scale $`1/n`$,
@@ -73,6 +89,6 @@ For the next coefficient, [the endpoint calculation](https://github.com/1337isno
 
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/AUDIT.md) explains which arguments build on existing work for sequences without a prescribed prefix. [The research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3476) tracks the unrestricted question.
 
-**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform approximation has no explicit error for small $`d`$. Neither yields the numerical bound needed for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
+**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform approximation has no explicit error for small $`d`$. The arbitrary-prefix results concern a limit or give a conditional obstruction to loss of weight. These results leave the numerical bound open for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
 
-**Lean status.** Not formalized. Independent internal readers checked all fifteen arguments. The audit records the scope of each reading.
+**Lean status.** Not formalized. Independent internal readers checked all eighteen arguments. The audit records the scope of each reading.
