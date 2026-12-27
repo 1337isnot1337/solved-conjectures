@@ -1,5 +1,17 @@
 # Verification
 
+## Murai’s question on deficient values of Hadamard gap series
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) covers every Hadamard gap series in the disc with unbounded characteristic and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) gives the reviewed version, a small numerical check of the main inequality and the search for earlier work.
+
+## Ransford’s question on power series bounded on their singular set
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) covers every singular set, with bounds that may depend on the point, and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) covers every Hadamard gap series with unbounded coefficients and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## White’s question on Volterra values of holomorphic operator functions
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/REVIEW.md) gives the reviewed versions, the points checked, the standard theorems that are cited and the search for earlier work.
@@ -55,6 +67,10 @@ python3 -I -B results/distinct-size-fractional-families/check_construction.py
 ```
 
 It builds the construction for small parameters, checks every pair and triple of sets, and checks the lemmas of the upper bound on these families. The proof does not use it.
+
+## Multiplicity of a fixed graph eigenvalue
+
+The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) and [error estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) are written and use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md) includes the independent readings, explicit checks at the denominator prime 5 and the diagonal of each graph block. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PRIOR-ART.md) explains the difference between exact representability and the graph limit.
 
 ## Rank of symmetric tournament matrices
 

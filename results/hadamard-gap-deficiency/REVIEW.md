@@ -4,6 +4,8 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Claude fo
 
 ## Statement checked
 
+The claim was announced in [issue #3335](https://github.com/1337isnot1337/solved-conjectures/issues/3335).
+
 [Problem 5.71 in arXiv:1809.07200v2, page 111 of the text](https://arxiv.org/pdf/1809.07200v2#page=112) takes an analytic function $`f(z)=\sum_{k\ge1}a_kz^{n_k}`$ in the unit disc with $`n_{k+1}/n_k\ge q\gt1`$ and $`T(r,f)\to\infty`$ as $`r\to1`$. It asks: “Does $`\delta(w,f)=0`$ hold for every (finite) complex number $`w`$?” The theorem here answers yes.
 
 ## Mathematical readings
@@ -11,7 +13,7 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Claude fo
 * A second Codex session of the campaign read the whole proof and compared the statement with the source. Verdict: no gap.
 * A second Claude session read the whole proof and rederived each step by hand. Verdict: no gap. It did not check the remarks on earlier results.
 
-Both readings used the file with SHA-256 `96690a2f7a5902c3379547f7c563b9b8686e1cd141fe99a971b3a5986df60f5e`, which is the published file.
+Both readings used the file with SHA-256 `96690a2f7a5902c3379547f7c563b9b8686e1cd141fe99a971b3a5986df60f5e`. The published file has SHA-256 `3c352335dde3229467dec3a3681c1d647d7aff4c805048abb73cad2b5a7bb148`. It differs only in formatting that GitHub needs. 2 operator names were rewritten, and one display formula inside a list was moved into the text line. A script undid these changes and recovered the reviewed file byte for byte.
 
 These are internal readings of the mathematics. They do not judge priority.
 

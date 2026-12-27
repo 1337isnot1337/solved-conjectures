@@ -29,7 +29,7 @@ $`K`$ denotes absolute constants that may change from line to line.
 **Lemma 1.** Let $`F\subset\mathbb T`$ be closed and nonempty, and $`O=\mathbb T\setminus F`$. There are functions $`\chi_i\in C_c^\infty(O)`$, $`0\le\chi_i\le1`$, numbers $`0\lt r_i\le2\pi`$ and points $`y_i\in F`$, for $`i`$ in a countable set, such that
 
 * $`\sum_i\chi_i=1`$ on $`O`$ and $`\sum_ir_i\lt\infty`$,
-* $`|x-y_i|\le r_i`$ for $`x\in\operatorname{supp}\chi_i`$, and $`m(\operatorname{supp}\chi_i)\le r_i`$,
+* $`|x-y_i|\le r_i`$ for $`x\in\mathop{\mathrm{supp}}\chi_i`$, and $`m(\mathop{\mathrm{supp}}\chi_i)\le r_i`$,
 * $`|\chi_i'|\le Kr_i^{-1}`$ and $`|\chi_i''|\le Kr_i^{-2}`$.
 
 *Proof.* The components of $`O`$ are open arcs $`\{e^{i(\alpha+t)}:0\lt t\lt L\}`$ whose endpoints $`e^{i\alpha},e^{i(\alpha+L)}`$ are in $`F`$, and their lengths have sum at most $`2\pi`$. (The endpoints coincide if $`F`$ is a single point.) Take one component. Let $`\eta\in C^\infty(\mathbb R)`$ be nondecreasing with $`\eta(t)=0`$ for $`t\le1`$ and $`\eta(t)=1`$ for $`t\ge2`$. Use the functions
@@ -40,7 +40,7 @@ $`K`$ denotes absolute constants that may change from line to line.
 
 For $`0\lt t\lt L`$ we have $`\sum_{j\ge1}\lambda_j(t)=1-\eta(4t/L)`$. This vanishes for $`t\ge L/2`$, and $`\sum_{j\ge1}\lambda_j(L-t)=1-\eta(4(L-t)/L)`$ vanishes for $`t\le L/2`$. Since $`uv+(1-u)+(1-v)=1+(1-u)(1-v)`$, all the functions together have sum 1. The first function is supported in $`[L/4,3L/4]`$. Give it $`r=L`$ and either endpoint. The function $`\lambda_j`$ is supported in $`[2^{-j-2}L,2^{-j}L]`$. Give it $`r=2^{-j}L`$ and the endpoint $`e^{i\alpha}`$. Treat $`\lambda_j(L-t)`$ in the same way with the other endpoint. The bounds for the derivatives hold with a constant that depends only on $`\eta`$. The numbers $`r`$ of one component have sum $`3L`$. ∎
 
-**Lemma 2.** Let $`0\lt r\le2\pi`$ and $`y\in\mathbb T`$. Let $`\psi\in C^2(\mathbb T)`$ satisfy $`|x-y|\le r`$ on $`\operatorname{supp}\psi`$, $`m(\operatorname{supp}\psi)\le r`$ and $`|\psi|\le D`$, $`|\psi'|\le Dr^{-1}`$, $`|\psi''|\le Dr^{-2}`$. Let $`c_p,\dots,c_q`$ be complex numbers with $`\bigl|\sum_{n=p}^sc_ny^n\bigr|\le M`$ for $`p\le s\le q`$. Then
+**Lemma 2.** Let $`0\lt r\le2\pi`$ and $`y\in\mathbb T`$. Let $`\psi\in C^2(\mathbb T)`$ satisfy $`|x-y|\le r`$ on $`\mathop{\mathrm{supp}}\psi`$, $`m(\mathop{\mathrm{supp}}\psi)\le r`$ and $`|\psi|\le D`$, $`|\psi'|\le Dr^{-1}`$, $`|\psi''|\le Dr^{-2}`$. Let $`c_p,\dots,c_q`$ be complex numbers with $`\bigl|\sum_{n=p}^sc_ny^n\bigr|\le M`$ for $`p\le s\le q`$. Then
 
 ```math
 \Bigl|\int\psi(x)\sum_{n=p}^qc_nx^n\,dm(x)\Bigr|\le KDMr .
@@ -108,7 +108,7 @@ By (2), $`|P^{(k)}_{p,q}|\le2C`$ on $`A`$, because $`x^{n_k}P^{(k)}_{p,q}(x)`$ i
 
 For fixed $`i`$ the function $`\chi_i\varphi h`$ is in $`C_c^\infty(U)`$. By dominated convergence and (3), the $`i`$-th term tends to $`\langle b,\chi_i\varphi h\rangle=0`$ as $`j\to\infty`$.
 
-It remains to bound the terms uniformly in $`j`$. Let $`d>0`$ be the distance from $`\operatorname{supp}\varphi`$ to $`\mathbb T\setminus V`$ (any $`d>0`$ if $`V=\mathbb T`$). Consider an $`i`$ with $`r_i\lt d`$ and $`\operatorname{supp}\chi_i\cap\operatorname{supp}\varphi\ne\emptyset`$. Then $`y_i\in V`$, so $`y_i\in A`$. All the sums $`\sum_{m=p_j}^sc^{(j)}_my_i^m`$ are at most $`2C`$ in modulus. The function $`\psi=\chi_i\varphi h`$ satisfies the hypotheses of Lemma 2 with $`y=y_i`$, $`r=r_i`$ and a number $`D`$ that depends only on $`\varphi`$ and $`h`$. So the $`i`$-th term of (4) is at most $`2KCD\,r_i`$ for every $`j`$. As $`\sum r_i\lt\infty`$, only finitely many $`i`$ have $`r_i\ge d`$. So the series (4) converges uniformly in $`j`$, and its sum tends to 0. ∎
+It remains to bound the terms uniformly in $`j`$. Let $`d>0`$ be the distance from $`\mathop{\mathrm{supp}}\varphi`$ to $`\mathbb T\setminus V`$ (any $`d>0`$ if $`V=\mathbb T`$). Consider an $`i`$ with $`r_i\lt d`$ and $`\mathop{\mathrm{supp}}\chi_i\cap\mathop{\mathrm{supp}}\varphi\ne\emptyset`$. Then $`y_i\in V`$, so $`y_i\in A`$. All the sums $`\sum_{m=p_j}^sc^{(j)}_my_i^m`$ are at most $`2C`$ in modulus. The function $`\psi=\chi_i\varphi h`$ satisfies the hypotheses of Lemma 2 with $`y=y_i`$, $`r=r_i`$ and a number $`D`$ that depends only on $`\varphi`$ and $`h`$. So the $`i`$-th term of (4) is at most $`2KCD\,r_i`$ for every $`j`$. As $`\sum r_i\lt\infty`$, only finitely many $`i`$ have $`r_i\ge d`$. So the series (4) converges uniformly in $`j`$, and its sum tends to 0. ∎
 
 ## 4. The limit has a bounded density on the arc
 

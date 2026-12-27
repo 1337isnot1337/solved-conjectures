@@ -4,6 +4,8 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Claude fo
 
 ## Statement checked
 
+The claim was announced in [issue #3306](https://github.com/1337isnot1337/solved-conjectures/issues/3306).
+
 [Problem 5.72 in arXiv:1809.07200v2, page 111 of the text](https://arxiv.org/pdf/1809.07200v2#page=112) takes a power series $`f(z)=\sum a_nz^n`$ with radius of convergence 1 and singular set $`E`$ on $`\mathbb T`$, and supposes that
 
 ```math
@@ -17,7 +19,7 @@ It recalls that the series converges to $`f(z)`$ at each point of $`\mathbb T\se
 * A second Codex session of the campaign read the whole proof and compared the statement with the source. Verdict: no gap.
 * A second Claude session read the whole proof and rederived each step by hand. Verdict: no gap. It did not check the reference to the theorem of Debruyne and Vindas.
 
-Both readings used the file with SHA-256 `1836e3f7ff2a2e29a0aa43a90f76595c8c3754382cd10e20f3805579289a980a`, which is the published file.
+Both readings used the file with SHA-256 `1836e3f7ff2a2e29a0aa43a90f76595c8c3754382cd10e20f3805579289a980a`. The published file has SHA-256 `f310aabf6a09e8e12d73b1ce7dbb88bd1bcbfc467327e38c1be24a1d665e3702`. It differs only in formatting that GitHub needs. 7 operator names were rewritten. A script undid these changes and recovered the reviewed file byte for byte.
 
 These are internal readings of the mathematics. They do not judge priority.
 

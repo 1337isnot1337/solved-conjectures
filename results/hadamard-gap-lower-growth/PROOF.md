@@ -147,12 +147,12 @@ For $`t\ge0`$ let $`U(t)=\sqrt{1+\log^+t}`$.
 **Lemma 2.** Let $`|z|\ge2`$, $`w\in\mathbb C`$, $`\zeta=w/z`$ and $`L=1+\log|z|`$. Then
 
 ```math
-U(|z+w|)\le U(|z|)+\frac1{2\sqrt L}\operatorname{Re}\Bigl(\zeta-\frac{\zeta^2}2\Bigr)-\frac1{8L^{3/2}}(\operatorname{Re}\zeta)^2+C|\zeta|^3 .
+U(|z+w|)\le U(|z|)+\frac1{2\sqrt L}\mathop{\mathrm{Re}}\Bigl(\zeta-\frac{\zeta^2}2\Bigr)-\frac1{8L^{3/2}}(\mathop{\mathrm{Re}}\zeta)^2+C|\zeta|^3 .
 ```
 
-*Proof.* Let $`|\zeta|\le\frac12`$. Then $`|z+w|\ge1`$ and $`U(|z+w|)=\sqrt{L+\rho}`$ with $`\rho=\operatorname{Re}\log(1+\zeta)`$. Here $`|\rho-\operatorname{Re}(\zeta-\zeta^2/2)|\le|\zeta|^3`$, and $`\rho^2\ge(\operatorname{Re}\zeta)^2-C|\zeta|^3`$. The lemma follows from $`\sqrt{L+\rho}\le\sqrt L+\frac{\rho}{2\sqrt L}-\frac{\rho^2}{8L^{3/2}}+C|\rho|^3`$ and $`L\ge1`$. If $`|\zeta|\gt\frac12`$, then $`\log^+|z+w|\le\log|z|+|\zeta|`$, so $`U(|z+w|)\le U(|z|)+\frac12|\zeta|`$. All terms that involve $`\zeta`$ are now at most $`C|\zeta|^3`$ in modulus. ∎
+*Proof.* Let $`|\zeta|\le\frac12`$. Then $`|z+w|\ge1`$ and $`U(|z+w|)=\sqrt{L+\rho}`$ with $`\rho=\mathop{\mathrm{Re}}\log(1+\zeta)`$. Here $`|\rho-\mathop{\mathrm{Re}}(\zeta-\zeta^2/2)|\le|\zeta|^3`$, and $`\rho^2\ge(\mathop{\mathrm{Re}}\zeta)^2-C|\zeta|^3`$. The lemma follows from $`\sqrt{L+\rho}\le\sqrt L+\frac{\rho}{2\sqrt L}-\frac{\rho^2}{8L^{3/2}}+C|\rho|^3`$ and $`L\ge1`$. If $`|\zeta|\gt\frac12`$, then $`\log^+|z+w|\le\log|z|+|\zeta|`$, so $`U(|z+w|)\le U(|z|)+\frac12|\zeta|`$. All terms that involve $`\zeta`$ are now at most $`C|\zeta|^3`$ in modulus. ∎
 
-Take the mean over $`J`$. Since $`\mathbb E(\operatorname{Re}\zeta)^2=\frac12\mathbb E|\zeta|^2+\frac12\operatorname{Re}\mathbb E\zeta^2`$, (5) gives with $`L=1+\log s`$
+Take the mean over $`J`$. Since $`\mathbb E(\mathop{\mathrm{Re}}\zeta)^2=\frac12\mathbb E|\zeta|^2+\frac12\mathop{\mathrm{Re}}\mathbb E\zeta^2`$, (5) gives with $`L=1+\log s`$
 
 ```math
 \mathbb EU(|z+w|)\le U(s)+C\Bigl(\frac1s+\frac{\sqrt T}{s^2}+\frac{T^{3/2}}{s^3}\Bigr)-\frac{T'}{16L^{3/2}s^2}\le U(s)+Cs^{-3/4}-\frac{T'}{16L^{3/2}s^2}. \tag{6}
@@ -163,9 +163,7 @@ By (5) also $`\mathbb P(|w|\gt s/2)\le CT^2s^{-4}=C/s`$, where $`\mathbb P`$ is 
 * If equality holds in (b), then $`T'=T`$. As $`\mu(x')\ge\mu(x)`$, we have $`Z(x',\theta)\le|z+w|`$, so $`\mathbb EU(Z(x',\cdot))\le U(s)+Cs^{-3/4}-\frac1{16}L^{-3/2}s^{-1/2}`$.
 * If equality holds in (a), then $`Z(x',\theta)=|z+w|/2`$. Where $`|w|\le s/2`$ we have $`2\le|z+w|\le3s/2`$, hence
 
-  ```math
-  U(|z+w|/2)\le U(|z+w|)-\frac{\log2}{2U(|z+w|)}\le U(|z+w|)-\frac{\log2}{2\sqrt{2L}}.
-  ```
+  $`\displaystyle U(|z+w|/2)\le U(|z+w|)-\frac{\log2}{2U(|z+w|)}\le U(|z+w|)-\frac{\log2}{2\sqrt{2L}}.`$
 
   This happens with probability at least $`\frac12`$ if $`s_0`$ is large. So $`\mathbb EU(Z(x',\cdot))\le U(s)+Cs^{-3/4}-\frac1{10}L^{-1/2}`$.
 
@@ -237,7 +235,7 @@ Then $`M_m(0)=1`$ and $`M_m(-1)=2`$, so
 
 By (2), $`|F_m'(u+iy)|\le\sum_k2\lambda_ke^{-\lambda_k(1+y)}\le C/(1+y)`$ for $`y\gt-1`$. By (9) and the choice of $`x_m`$, $`|F_m(0)|=Z(x_m,\theta_m)\to\ell_0`$. The function $`\log M_m`$ is convex and decreasing, and its values at $`-1`$ and $`0`$ are $`\log2`$ and $`0`$, so $`\log M_m(y)\ge-y\log2`$ for $`y\ge0`$. Hence after passing to a subsequence
 
-* $`F_m\to F`$ locally uniformly in the half-plane $`\Pi=\{\operatorname{Im}w\gt-1\}`$, with $`F`$ analytic and $`|F(0)|=\ell_0`$,
+* $`F_m\to F`$ locally uniformly in the half-plane $`\Pi=\{\mathop{\mathrm{Im}}w\gt-1\}`$, with $`F`$ analytic and $`|F(0)|=\ell_0`$,
 * $`M_m\to M`$ locally uniformly on $`(-1,\infty)`$, with $`M\gt0`$, $`\log M`$ convex and nonincreasing, $`M(0)=1`$.
 
 Let $`w=u+iy\in\Pi`$ be fixed and let $`m`$ be large. By (10) with $`|I|=2mh_m`$, the set of $`u'\in[-m,m]`$ with $`\theta_m+h_mu'\notin G_m`$ has measure at most $`2/m`$. So there is $`u'`$ with $`|u'-u|\le3/m`$ and $`\theta_m+h_mu'\in G_m`$. Since $`x_m+h_my\le(m+1)x_m\lt\tau_m`$, (9) gives $`|F_m(u'+iy)|\ge(1-\frac2m)\ell_0M_m(y)`$. In the limit
@@ -328,13 +326,13 @@ The first sum is $`F_m(0)-b_\nu-\sum_{k\gt\nu}b_k\to e^{i\alpha}-e^{i\alpha}-0=0
 
 ### The contradiction
 
-Let $`X=\operatorname{Re}g_m`$ and write $`X^-=\max(-X,0)`$. On $`I_m\cap G_m`$ (16) gives $`|1+g_m|\ge1-o(1)`$, that is $`2X+|g_m|^2\ge-o(1)`$ with a uniform $`o(1)`$, so $`2X^-\le|g_m|^2+o(1)`$ there. On the rest of $`I_m`$, whose proportion tends to 0, we use the Cauchy–Schwarz inequality and the bound for $`\mathbb E|g_m|^2`$. Hence
+Let $`X=\mathop{\mathrm{Re}}g_m`$ and write $`X^-=\max(-X,0)`$. On $`I_m\cap G_m`$ (16) gives $`|1+g_m|\ge1-o(1)`$, that is $`2X+|g_m|^2\ge-o(1)`$ with a uniform $`o(1)`$, so $`2X^-\le|g_m|^2+o(1)`$ there. On the rest of $`I_m`$, whose proportion tends to 0, we use the Cauchy–Schwarz inequality and the bound for $`\mathbb E|g_m|^2`$. Hence
 
 ```math
 2\,\mathbb EX^-\le\varepsilon^2+o(1),\qquad \mathbb E|X|=\mathbb EX+2\,\mathbb EX^-\le\varepsilon^2+o(1).
 ```
 
-On the other hand $`\mathbb EX^2=\frac12\mathbb E|g_m|^2+\frac12\operatorname{Re}\mathbb Eg_m^2\to\frac12\varepsilon^2`$ and $`\limsup\mathbb EX^4\le C\varepsilon^4`$. Hölder’s inequality $`\mathbb EX^2\le(\mathbb E|X|)^{2/3}(\mathbb EX^4)^{1/3}`$ gives
+On the other hand $`\mathbb EX^2=\frac12\mathbb E|g_m|^2+\frac12\mathop{\mathrm{Re}}\mathbb Eg_m^2\to\frac12\varepsilon^2`$ and $`\limsup\mathbb EX^4\le C\varepsilon^4`$. Hölder’s inequality $`\mathbb EX^2\le(\mathbb E|X|)^{2/3}(\mathbb EX^4)^{1/3}`$ gives
 
 ```math
 \tfrac12\varepsilon^2\le(\varepsilon^2)^{2/3}(C\varepsilon^4)^{1/3}=C^{1/3}\varepsilon^{8/3}.

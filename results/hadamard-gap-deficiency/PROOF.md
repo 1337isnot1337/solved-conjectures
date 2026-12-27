@@ -35,7 +35,7 @@ The rest of this file proves Theorem 1.
 $`C`$ and $`c`$ denote positive constants that depend only on $`q`$ and may change from line to line. We drop the terms with $`c_k=0`$, so there are finitely or infinitely many indices $`k=1,2,\dots`$, all with $`c_k\ne0`$. Fix $`A`$ and put
 
 ```math
-F(z)=A+\sum_kc_ke^{in_kz}\qquad(\operatorname{Im}z\ge0),\qquad T_m=\sum_{k\ge m}|c_k|^2 .
+F(z)=A+\sum_kc_ke^{in_kz}\qquad(\mathop{\mathrm{Im}}z\ge0),\qquad T_m=\sum_{k\ge m}|c_k|^2 .
 ```
 
 $`F`$ is bounded and continuous in the closed upper half-plane, analytic in the open half-plane, and not identically 0. For $`z=u+iy`$ with $`y\gt0`$ let
@@ -139,9 +139,7 @@ Then $`F(t+iy')=a_0+K(t)+h(t)`$, and $`|K|\le C_3s\sqrt R`$ on $`J`$ by (4). For
 * $`\mathbb M|h|^4\le Cs^4`$. To see this let $`p`$ be the least integer with $`q^p\ge4`$ and split the indices into $`p`$ classes modulo $`p`$. It is enough to treat one class, in which $`n_k\ge4n_j`$ for $`k\gt j`$. Expand into terms $`h_ah_b\bar h_c\bar h_d\,\mathbb Me^{i(n_a+n_b-n_c-n_d)t}`$. Those with $`\{a,b\}=\{c,d\}`$ contribute at most $`2s^4`$. If the two pairs share exactly one index, it cancels in the exponent, and these terms contribute at most $`4s^2\sum_{j\ne k}|h_jh_k|\,2/(|n_j-n_k||J|)\le Cs^4`$. If the pairs are disjoint and $`g`$ is the largest index, the exponent has modulus at least $`n_g-2n_g/4=n_g/2`$. There are at most $`4(g-m+1)^3`$ such quadruples, so they contribute at most $`Cs^4`$.
 * $`|\mathbb M(K\bar h)|\le Cs^2/\sqrt R`$. Indeed, with $`\tau=t-u`$, $`j\lt m\le k`$ and $`e_{jk}=\mathbb M\bigl((e^{in_j\tau}-1)e^{-in_k\tau}\bigr)`$ we have $`|e_{jk}|\le C\min(1,n_j|J|)/(n_k|J|)`$. For $`n_j|J|\le1`$ this follows from one integration by parts, and otherwise from the bound for $`\mathbb Me^{i\omega t}`$. By (2) and (3),
 
-  ```math
-  \sum_{j\lt m}|c_j|\min(1,n_j|J|)\le s\sum_{j\lt m}\Bigl(\frac{n_m}{n_j}\Bigr)^{1/2}\min(1,n_j|J|)\le Cs(n_m|J|)^{1/2}=Cs\sqrt R,
-  ```
+  $`\displaystyle \sum_{j\lt m}|c_j|\min(1,n_j|J|)\le s\sum_{j\lt m}\Bigl(\frac{n_m}{n_j}\Bigr)^{1/2}\min(1,n_j|J|)\le Cs(n_m|J|)^{1/2}=Cs\sqrt R,`$
 
   and $`\sum_{k\ge m}|h_k|/(n_k|J|)\le Cs/R`$.
 
@@ -189,7 +187,7 @@ with respect to $`P_{y-y'}(u-t)\,dt`$. If $`|F(t+iy')|\ge c_1s`$, then $`|F(t+iy
 
 Let $`k_1`$ be the least index with $`n_{k_1}\gt2n_{m''}`$. If there is none, (7) is clear. The left side of (7) is $`T_{m''}-T_{k_1}`$. If $`m'`$ exists and $`k_1\ge m'`$, then $`T_{k_1}\le T_{m'}\lt\frac18T_m\lt\frac14T_{m''}`$. Otherwise there is no record $`k`$ with $`m''\lt k\le k_1`$. So $`k_1`$ is not a record, and by the remark after (2) there is a record $`j\lt k_1`$ with $`T_{k_1}n_{k_1}\lt T_jn_j`$. Then $`j\le m''`$ and $`T_jn_j\le T_{m''}n_{m''}`$, hence $`T_{k_1}\lt T_{m''}n_{m''}/n_{k_1}\lt\frac12T_{m''}`$. This proves (7).
 
-The sum in (7) has at most $`1+\log2/\log q`$ terms. So one of them satisfies $`|c_k|\ge\delta_0T_{m''}^{1/2}`$ with $`\delta_0\gt0`$ depending only on $`q`$. By Lemmas 3 and 2 for the record $`m''`$, $`\mathbb E_{z''}\log^+(T_{m''}^{1/2}/|F|)\le C`$ for every $`z''`$ with $`\operatorname{Im}z''=1/n_{m''}`$. Since $`s\lt\sqrt2\,T_{m''}^{1/2}`$, the average (1) of this inequality, or the inequality itself if $`m''=m`$, gives $`W_Q(F,m,u)\le\frac12\log2+C`$.
+The sum in (7) has at most $`1+\log2/\log q`$ terms. So one of them satisfies $`|c_k|\ge\delta_0T_{m''}^{1/2}`$ with $`\delta_0\gt0`$ depending only on $`q`$. By Lemmas 3 and 2 for the record $`m''`$, $`\mathbb E_{z''}\log^+(T_{m''}^{1/2}/|F|)\le C`$ for every $`z''`$ with $`\mathop{\mathrm{Im}}z''=1/n_{m''}`$. Since $`s\lt\sqrt2\,T_{m''}^{1/2}`$, the average (1) of this inequality, or the inequality itself if $`m''=m`$, gives $`W_Q(F,m,u)\le\frac12\log2+C`$.
 
 This proves (6). So $`B_Q\le C/c_0`$ for all $`Q`$, and by monotone convergence
 

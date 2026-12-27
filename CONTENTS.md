@@ -1716,6 +1716,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Balachandran and coauthors on intersecting families with distinct set sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/README.md) | Suppose any two and any three sets of a family on $`n`$ points meet in $`\theta`$ times the size of one of them, and all sizes differ. The largest number of sets has order exactly $`\sqrt{n\log\log n}`$ for every rational $`0\lt\theta\lt1`$. This refutes the expected $`O(\sqrt n)`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/REVIEW.md) · [Finite check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/check_construction.py) |
 
+## Multiplicity of a fixed graph eigenvalue
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | For every fixed totally real algebraic integer of degree $`d>1`$, the maximum multiplicity in simple graphs on $`n`$ vertices is $`n/d-O_\lambda(n/\log n)`$. A symmetric integer matrix of order $`4dm`$ always attains multiplicity at least $`4m-1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) · [Error estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md) |
+
 ## Rank of symmetric tournament matrices
 
 | Problem | Result | Formalization | Evidence |
