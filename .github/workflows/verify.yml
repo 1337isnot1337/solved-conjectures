@@ -396,6 +396,17 @@ jobs:
           python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
           python3 results/unavoidable-hypergraphs/eight_pair.py z3
           python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
+      - name: Check even linear star traces and arrow patterns
+        if: ${{ !contains(steps.scope.outputs.skip, ',v956,') }}
+        run: python3 -I -B results/hou-wang-even-linear-stars/check.py
+      - name: Check odd shared-neighbor expanded-tree structures and bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3164,') }}
+        run: python3 -I -B results/hou-wang-shared-neighbors/check.py
+      - name: Check the elimination and ternary sums for quadrangle lifts
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3057,') }}
+        run: |
+          python3 -I -B results/quadrangle-lift-eight-cycles/parameters_check.py
+          python3 -I -B results/quadrangle-lift-eight-cycles/ternary/start_check.py
       - name: Check generalized star bounds and ordering lemmas
         if: ${{ !contains(steps.scope.outputs.skip, ',v059,') }}
         run: |
@@ -829,6 +840,27 @@ jobs:
       - name: Check the shifted-sum counterexamples for pure O-sequences
         if: ${{ !contains(steps.scope.outputs.skip, ',v580,') }}
         run: python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py
+      - name: Check determinants on subgroups of free groups
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3208,') }}
+        run: python3 -I -B results/free-pro-p-perfect-automorphisms/check_determinants.py
+      - name: Check unimodality of pure O-sequences by codimension
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3279,') }}
+        working-directory: results/pure-o-unimodality
+        run: |
+          python3 -I -B -O check_codim13.py
+          g++ -std=c++17 -O3 -march=native -fopenmp -Wall five_variables.cpp -o "$RUNNER_TEMP/five-variables"
+          "$RUNNER_TEMP/five-variables" 1 1 4 | tee "$RUNNER_TEMP/five-variables.txt"
+          grep -q "impossible, 88792 classes, 26252151 joins" "$RUNNER_TEMP/five-variables.txt"
+          "$RUNNER_TEMP/five-variables" 1 0 4 | grep "possible, for example"
+      - name: Check the Eulerian lattice counterexample
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3347,') }}
+        run: python3 -I -B results/eulerian-lattice-upper-bound/check_lattice.py
+      - name: Check the examples of non-unimodal level algebras
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
+        run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
+      - name: Check the gaps in Hilbert functions of level algebras
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3165,') }}
+        run: python3 -I -B -O results/zanello-level-interval/check_level_gaps.py
       - name: Check the PS ear counterexample and two-ball thresholds
         if: ${{ !contains(steps.scope.outputs.skip, ',v600,') }}
         run: |
@@ -1231,6 +1263,9 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check distances and witnesses in terminal-set constructions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v869,') }}
+        run: python3 -I -B results/welton-khudairi-tuite-terminal-set/check_transfer.py
       - name: Check the ordered cycles for clique saturation
         if: ${{ !contains(steps.scope.outputs.skip, ',v3116,') }}
         run: python3 -I -B results/alon-erdos-holzman-krivelevich/check_saturation.py
@@ -1324,6 +1359,7 @@ jobs:
         run: |
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py
+          python3 -I -B results/green-12-abelian-mobius-ladder/check_exterior.py
       - name: Check primorial gap repairs, sample translations and sieve identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v226,') }}
         run: |
@@ -1343,7 +1379,9 @@ jobs:
           python3 -I -B results/erdos-purdy-simplex-volumes/check_eleven.py
       - name: Check the seven-summand construction and enlargement criteria
         if: ${{ !contains(steps.scope.outputs.skip, ',v229,') }}
-        run: python3 -I -O -B results/erdos-866-pairwise-sums/verify.py
+        run: |
+          python3 -I -O -B results/erdos-866-pairwise-sums/verify.py
+          python3 -I -O -B results/erdos-866-pairwise-sums/verify-spectral.py
       - name: Check the maximal arcs and repeated-color facet counts
         if: ${{ !contains(steps.scope.outputs.skip, ',v230,') }}
         run: python3 -I -B results/turan-growing-facets/verify.py
@@ -1352,6 +1390,8 @@ jobs:
         run: |
           python3 results/bulinski-rectangular-density/check.py
           python3 results/bulinski-rectangular-density/check_rows.py
+          python3 -I -B results/bulinski-rectangular-density/check_endpoints.py
+          python3 -I -B results/bulinski-rectangular-density/check_shifts.py
       - name: Check the Tyomkyn-Uzzell twin counts and constructions
         if: ${{ !contains(steps.scope.outputs.skip, ',v232,') }}
         working-directory: results/tyomkyn-uzzell-tradeoff
@@ -2038,6 +2078,42 @@ jobs:
       - name: Install NumPy, SciPy and SymPy for later steps
         if: ${{ !contains(steps.scope.outputs.skip, ',v565,') }}
         run: python3 -m pip install numpy==2.2.6 scipy==1.15.3 sympy==1.14.0 mpmath==1.3.0
+      - name: Check the coefficients and constants for the odd q-product conjectures
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3189,') }}
+        working-directory: results/bbk-q-product-monotonicity
+        run: |
+          python3 -I -B small.py
+          python3 -I -B phi.py
+          python3 -I -B cert.py
+          g++ -std=c++17 -O3 -march=native low.cpp -o "$RUNNER_TEMP/bbk-low"
+          g++ -std=c++17 -O3 -march=native rect.cpp -o "$RUNNER_TEMP/bbk-rect"
+          "$RUNNER_TEMP/bbk-low" 81 2631 5264
+          pids=()
+          for range in "6 67" "68 73" "74 77" "78 80"; do
+            "$RUNNER_TEMP/bbk-rect" $range > "$RUNNER_TEMP/bbk-rect-${range% *}.txt" &
+            pids+=("$!")
+          done
+          failed=0
+          for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
+          cat "$RUNNER_TEMP"/bbk-rect-*.txt
+          test "$failed" = 0
+          test "$(grep -c '^a=[0-9]* .* ok ' <(cat "$RUNNER_TEMP"/bbk-rect-*.txt))" = 75
+      - name: Check the numerators for the odd q-products
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3278,') }}
+        working-directory: results/bbk-nonnegative-numerators
+        run: |
+          g++ -std=c++17 -O3 -march=native steps.cpp -o "$RUNNER_TEMP/bbk-steps"
+          pids=()
+          for range in "9 67" "68 73" "74 77" "78 80"; do
+            "$RUNNER_TEMP/bbk-steps" $range > "$RUNNER_TEMP/bbk-steps-${range% *}.txt" &
+            pids+=("$!")
+          done
+          failed=0
+          for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
+          cat "$RUNNER_TEMP"/bbk-steps-*.txt
+          test "$failed" = 0
+          test "$(grep -c '^a=[0-9]* .* ok ' <(cat "$RUNNER_TEMP"/bbk-steps-*.txt))" = 72
+          python3 -I -B tails.py
       - name: Check Erdős–Gyárfás exterior matching and acyclic cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v384,') }}
         run: |
@@ -2535,3 +2611,44 @@ jobs:
       - name: Check commuting components in upper unitriangular groups
         if: ${{ !contains(steps.scope.outputs.skip, ',v583,') }}
         run: python3 -I -B results/unitriangular-cliques/check_strata.py
+      - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
+        run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check intersecting families with distinct set sizes
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
+        run: python3 -I -B results/distinct-size-fractional-families/check_construction.py
+      - name: Check the matrices for 1-cross intersecting set pair systems
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3346,') }}
+        run: python3 -I -B results/one-cross-set-pairs/check_matrices.py
+      - name: Check shattered matchings in small maximal intersecting families
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3328,') }}
+        run: python3 -I -B results/shattered-matchings/check_small.py
+      - name: Check symmetric tournament matrices with few labels and rational linear functions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3238,') }}
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python3 -I -B results/tournament-rank/check_few_values.py
+          python3 -I -B results/tournament-rank/check_linear.py
+      - name: Check the orders two and three for lines blocking the planes of PG(5,q)
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3157,') }}
+        run: |
+          python3 -I -B results/metsch-plane-blockers/small_fields.py colorings3
+          python3 -I -B results/metsch-plane-blockers/small_fields.py colorings2
+          python3 -I -B results/metsch-plane-blockers/small_fields.py lines2
+      - name: Check the half-conics for square-complementary graphs with large chromatic number
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3259,') }}
+        run: python3 -I -B results/squco-chromatic-number/check.py
+      - name: Check exact rational Banach-space Tverberg constructions for Polyanskii Open Problems 27 and 29
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3179,') }}
+        run: python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py
+      - name: Check the counterexamples to Achour's saturation conjecture
+        if: ${{ !contains(steps.scope.outputs.skip, ',v584,') }}
+        run: python3 -I -B results/achour-saturation/verify.py
+      - name: Check the orientation of simplified de Bruijn graphs and the refutation checker
+        if: ${{ !contains(steps.scope.outputs.skip, ',v585,') }}
+        run: |
+          python3 -I -B results/simplified-de-bruijn/verify.py
+          g++ -O2 -std=c++17 -o "$RUNNER_TEMP/rup" results/simplified-de-bruijn/rup.cpp
+          python3 -I -B results/simplified-de-bruijn/test_rup.py "$RUNNER_TEMP/rup"

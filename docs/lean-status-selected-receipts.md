@@ -20,7 +20,7 @@ Complete for Conjecture 5.11 of Fu–Tang–Han–Zeng in its equivalent form: f
 
 **Blázsik–Lemons one-intersection conjecture**
 
-The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md) The [reconfiguration theorem](../results/blazsik-lemons-one-intersection/reconfiguration.md) is a written proof with finite checks and no formalization.
+Lean verification covers the [single-type rainbow-block theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/shared-lean-20261218.md#rainbowblocks). The [linear rank theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-RANK.md) has a [written proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-REVIEW.md). The matroid case, strong coloring extension, minimum-order bound and reconfiguration results also have written proofs. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/AUDIT.md) records which arguments have finite checks.
 
 ## Receipt 4
 
@@ -32,7 +32,7 @@ The [rank theorem, matroid case, strong coloring extension and minimum-order bou
 
 **Erdős’s triangle threshold at six colors**
 
-The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have written proofs with finite computations. No Lean formalization is included. See the [replay instructions](../results/erdos-1011/CONSTANT.md#6-replay) for the Python and C++ checks. The [seven-color coefficient](../results/erdos-1011/SEVEN.md) uses 80 checked colorings and a published graph census. C++ verifiers check the [87-vertex construction](../results/erdos-1011/small_lift.cpp) and the [order-23 bounds](../results/erdos-1011/deletions.cpp) with 88 further certificates. The additional [support](../results/erdos-1011/SUPPORT.md) and [vertex-cover](../results/erdos-1011/COVERS.md) arguments are written proofs.
+The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have written proofs with finite computations. The [one-vertex interval](../results/erdos-1011/FORMALIZATION.md) for the linear coefficient has a Lean proof; the threshold theorems do not. See the [replay instructions](../results/erdos-1011/CONSTANT.md#6-replay) for the Python and C++ checks. The [seven-color coefficient](../results/erdos-1011/SEVEN.md) uses 80 checked colorings and a published graph census. C++ verifiers check the [87-vertex construction](../results/erdos-1011/small_lift.cpp) and the [order-23 bounds](../results/erdos-1011/deletions.cpp) with 88 further certificates. The additional [support](../results/erdos-1011/SUPPORT.md) and [vertex-cover](../results/erdos-1011/COVERS.md) arguments are written proofs.
 
 ## Receipt 6
 

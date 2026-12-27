@@ -10293,6 +10293,10 @@ modules=(
   Conjectures.KVWXColorability.Count
   Conjectures.KVWXColorability
   Conjectures.AbdiSchwarczMfmcTest
+  Conjectures.AharoniBergerCyclePacking
+  Conjectures.Erdos1011Mycielskian
+  Conjectures.TransitiveSpheres
+  Conjectures.HajnalSingularCardinalThreshold
   Conjectures.BollobasErdosFixedIrrational
 )
 # Build proof modules one at a time so independent certificate reductions do

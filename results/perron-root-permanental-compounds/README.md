@@ -64,6 +64,12 @@ The [integer permanent sampler](../../lean/Conjectures/CompoundTraceJSVPackets.l
 
 The [verification record](https://github.com/1337isnot1337/solved-conjectures/issues/140#issuecomment-7883193756) covers strict Lean compilation and the axiom audit for all declarations across 181 project modules. Only the standard axioms were allowed.
 
+### Trace estimate verified by Prove2Me
+
+On 27 December 2026, Prove2Me verified [@Nickrobbins95’s proof](https://prove2.me/submissions/02db3665-ee94-4322-ad67-3effa4a09c72) of equation (1) for every nonnegative real matrix of positive order and every positive integer power. The estimate bounds the sum of the traces in terms of the largest compound spectral radius. The algorithm above has its own proof.
+
+[Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/permanental-compound-trace-bound/goal.lean) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/permanental-compound-trace-bound.lean) · [Theorem graph](https://prove2.me/theorems/fea95757-257e-5024-9b42-f39e7d42d24f?view=graph)
+
 ## Files
 
 | File | Contents |
