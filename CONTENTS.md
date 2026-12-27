@@ -870,6 +870,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | For every infinite abelian group $`G`$ and $`h\ge2`$, the typical order after one deletion is $`S_G(h)=2h-1`$. For every translatable semigroup $`T`$, $`2h-2\le S_T(h)\le2h-1`$ with the upper value attained at two and three. This answers the [asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9) uniformly. For finite deletions we compare typical and maximal orders, determine growth in both parameters separately and disprove universal strict inequality. We characterize regular deletions in monoids finitely generated modulo their units and detect translatability by comparing the growth rates in unbounded exponent. | Partial | [Reduction and lifts](results/grekos-group-orders/uniform.md) · [Prime-field construction](results/grekos-group-orders/sharp.md) · [Symmetric bases](results/grekos-group-orders/proof.md) · [Finite deletions](results/grekos-group-orders/sets.md) · [Bounded exponent](results/grekos-group-orders/bounded.md) · [Faces](results/grekos-group-orders/faces.md) · [Boundary construction](results/grekos-group-orders/boundary.md) · [Review](results/grekos-group-orders/REVIEW.md) · [Lean scope](results/grekos-group-orders/FORMALIZATION.md) |
 
+## Matrix preimages of large sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | [Rank problem and Question 4.11](https://nyjm.albany.edu/j/2020/26-12p.pdf#page=26). A finite rational matrix preserves D-sets and quasi-central sets exactly when it is image partition regular. It preserves strong centrality exactly when all entries are nonnegative and the distinct rows are independent. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) · [Strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) |
+
 ## Finite sums and image maximality
 
 | Result | Scope | Lean status | Evidence |

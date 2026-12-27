@@ -38,4 +38,4 @@ A [program](https://github.com/1337isnot1337/solved-conjectures/blob/3285fa7eda0
 
 ## Earlier work
 
-Searches on 27 December 2026 covered arXiv, the papers citing Janzer’s article in Semantic Scholar, Hexagon, OpenAlex, DataCite, GitHub, the openai/math index, the web and this collection. None gave an answer to Question 5.1 or 5.2. This is a bounded search and does not rule out unindexed work.
+Searches on 27 December 2026 covered arXiv, the papers citing Janzer’s article in Semantic Scholar, Hexagon, OpenAlex, DataCite, GitHub, the openai/math index, the web and this collection. None gave an answer to Question 5.1 or 5.2. A [public catalogue of open problems](https://github.com/10m-u/open-problems-catalog/blob/HEAD/problems/mathematics/combinatorics-graph-theory-part-4.md) that lists both questions (Q5012 and Q5013) found no answer in its review of 13 October 2026. This is a bounded search and does not rule out unindexed work.

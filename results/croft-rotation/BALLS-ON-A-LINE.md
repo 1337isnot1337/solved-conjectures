@@ -40,9 +40,9 @@ Compactness of $`\Gamma`$ gives:
 
 (1) If $`W_v=\{w\}`$ is a single point and $`(v_j,w_j)\in\Gamma`$ with $`v_j\to v`$, then $`w_j\to w`$.
 
-Call $`v`$ *free* if $`S_v+w\subseteq\operatorname{int}K`$ for some $`w`$, and *critical* otherwise. Let $`Z`$ be the set of critical $`v`$. The set of free $`v`$ is open, so $`Z`$ is compact. Let $`c(v)`$ be the point of $`W_v`$ nearest to the origin.
+Call $`v`$ *free* if $`S_v+w\subseteq\mathop{\mathrm{int}}K`$ for some $`w`$, and *critical* otherwise. Let $`Z`$ be the set of critical $`v`$. The set of free $`v`$ is open, so $`Z`$ is compact. Let $`c(v)`$ be the point of $`W_v`$ nearest to the origin.
 
-(2) *$`c`$ is continuous on the set of free axes.* Let $`S_v+w^*\subseteq\operatorname{int}K`$. For $`w\in W_v`$ and $`0<s\le1`$ the point $`w_s=(1-s)w+sw^*`$ satisfies $`S_v+w_s\subseteq\operatorname{int}K`$, so $`w_s\in W_{v'}`$ for all $`v'`$ near $`v`$. Taking $`w=c(v)`$ and $`s\to0`$ shows $`\limsup_{v'\to v}|c(v')|\le|c(v)|`$. Every limit point of $`c(v')`$ as $`v'\to v`$ lies in $`W_v`$ and has norm at most $`|c(v)|`$, so it is $`c(v)`$.
+(2) *$`c`$ is continuous on the set of free axes.* Let $`S_v+w^*\subseteq\mathop{\mathrm{int}}K`$. For $`w\in W_v`$ and $`0<s\le1`$ the point $`w_s=(1-s)w+sw^*`$ satisfies $`S_v+w_s\subseteq\mathop{\mathrm{int}}K`$, so $`w_s\in W_{v'}`$ for all $`v'`$ near $`v`$. Taking $`w=c(v)`$ and $`s\to0`$ shows $`\limsup_{v'\to v}|c(v')|\le|c(v)|`$. Every limit point of $`c(v')`$ as $`v'\to v`$ lies in $`W_v`$ and has norm at most $`|c(v)|`$, so it is $`c(v)`$.
 
 (3) *Certificates.* Let $`x\in Z`$. There are unit vectors $`u_1,\dots,u_m`$ and $`\lambda_i>0`$ with $`\sum\lambda_i=1`$, $`\sum\lambda_iu_i=0`$, and a number $`\mu>0`$ with the following properties. Put $`T(y)=\sum\lambda_iF(\langle u_i,y\rangle)`$ for $`y\in\mathbb R^d`$. Then
 
@@ -58,7 +58,7 @@ T(y)\ge T(x)+\mu\langle x,y-x\rangle\quad\text{for all }y,\tag{3b}
 \mu|\langle x,e\rangle|\le L\sum\lambda_i|\langle u_i,e\rangle|\quad\text{for all }e.\tag{3c}
 ```
 
-*Proof.* Fix $`w\in W_x`$ and let $`N`$ be the compact set of unit $`u`$ with $`\langle w,u\rangle+F(\langle u,x\rangle)=h_K(u)`$. If $`0`$ is not in the convex hull of $`N`$, there is a $`z`$ with $`\langle z,u\rangle<0`$ on $`N`$. For small $`\eta>0`$ we then have $`\langle w+\eta z,u\rangle+F(\langle u,x\rangle)<h_K(u)`$ for all unit $`u`$, so $`S_x+w+\eta z\subseteq\operatorname{int}K`$, contrary to $`x\in Z`$. So there are $`u_i\in N`$ and $`\lambda_i`$ as stated, and summing the equalities gives (3a).
+*Proof.* Fix $`w\in W_x`$ and let $`N`$ be the compact set of unit $`u`$ with $`\langle w,u\rangle+F(\langle u,x\rangle)=h_K(u)`$. If $`0`$ is not in the convex hull of $`N`$, there is a $`z`$ with $`\langle z,u\rangle<0`$ on $`N`$. For small $`\eta>0`$ we then have $`\langle w+\eta z,u\rangle+F(\langle u,x\rangle)<h_K(u)`$ for all unit $`u`$, so $`S_x+w+\eta z\subseteq\mathop{\mathrm{int}}K`$, contrary to $`x\in Z`$. So there are $`u_i\in N`$ and $`\lambda_i`$ as stated, and summing the equalities gives (3a).
 
 For unit $`y`$ take $`w_y\in W_y`$. Summing $`\langle w_y,u_i\rangle+F(\langle u_i,y\rangle)\le h_K(u_i)`$ gives $`T(y)\le T(x)`$. As $`T`$ is convex, $`T\le T(x)`$ on the closed unit ball. Let $`a_i`$ be a subgradient of $`F`$ at $`\langle u_i,x\rangle`$, so $`|a_i|\le L`$, and put $`q=\sum\lambda_ia_iu_i`$. Then $`T(y)\ge T(x)+\langle q,y-x\rangle`$ for all $`y`$. So $`\langle q,y\rangle\le\langle q,x\rangle`$ whenever $`|y|\le1`$, which means $`q=\mu x`$ with $`\mu=|q|\ge0`$. This is (3b), and $`\mu\langle x,e\rangle=\sum\lambda_ia_i\langle u_i,e\rangle`$ gives (3c).
 
