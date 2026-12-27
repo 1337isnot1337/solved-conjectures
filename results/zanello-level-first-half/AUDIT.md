@@ -37,10 +37,13 @@ Three independent agent sessions, one running OpenAI Codex and two running Claud
 
 ## Computer check
 
-The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/check.py) draws level algebras from structured random functionals in three variables, with socle degree 2 to 9 and type at most 5. It computes their Hilbert functions exactly over a finite field and tests both conclusions. Runs of 35 seconds gave 20,616 algebras over the field with 2 elements, 19,895 over 3 elements and 10,123 over 1,000,003 elements. All passed. They cover 1,995, 1,737 and 867 distinct Hilbert functions. The proof does not depend on these runs.
+This is a check on samples, not part of the proof. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/check.py) draws level algebras from structured random functionals in three variables, with socle degree 2 to 9 and type at most 5. It computes their Hilbert functions exactly over a finite field and tests both conclusions. Runs of 30 seconds with seed 1 drew 25,923 algebras over the field with 2 elements, 21,980 over 3 elements and 10,479 over 1,000,003 elements. No conclusion failed. The samples contain 2,195, 1,761 and 855 distinct Hilbert functions.
+
+The program requires a prime number of elements. It rejects a time limit that is not finite and positive, fails if it completes no example, and does not rely on `assert`, so `python3 -O` changes nothing. `--control` tests the false sequence $`(1,3,6,9,10,11,13,13,11,10,9,6,3)`$ and must exit with status 1. We ran it with and without `-O`.
 
 ```sh
-python3 -I -B check.py 2 1 35
+python3 -I -B check.py 2 1 30
+python3 -I -B check.py --control
 ```
 
 ## Search for an earlier answer
