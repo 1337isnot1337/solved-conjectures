@@ -134,7 +134,7 @@ Let $`n\ge1`$. Suppose that $`u_k,v_k`$ are chosen for $`|k|\le n-1`$, and that 
 |\Phi_{n-1}(\ell(u_k))-x_k|\lt r_k,\qquad|\Phi_{n-1}(p(v_k))-i-y_k|\lt r_k\qquad(|k|\le n-1). \tag{4}
 ```
 
-*First we choose $`u_{\pm n}`$ and $`v_{\pm n}`$* such that
+*First step.* We choose $`u_{\pm n}`$ and $`v_{\pm n}`$ such that
 
 ```math
 \Phi_{n-1}(\ell(u_{\pm n}))=x_{\pm n},\qquad\Phi_{n-1}(p(v_{\pm n}))=i+y_{\pm n}. \tag{5}
@@ -144,7 +144,7 @@ This is possible with $`u_{-n}\lt u_{-n+1}`$, $`u_{n-1}\lt u_n`$, $`v_{-n}\lt v_
 
 *Tolerances.* Let $`|k|=n`$, or $`k=0`$ if $`n=1`$. By Lemma 3 there is $`\tau_k>0`$ such that the following holds for every partial domain $`E`$ with $`|a_E-a_{E_{n-1}}|\le\tau_k`$ and $`|b_E-b_{E_{n-1}}|\le\tau_k`$. If a point $`\zeta`$ of the lower side of $`E`$ satisfies $`|m_E(\zeta)-m_{E_{n-1}}(\ell(u_k))|\le\tau_k`$, then $`|\Phi_E(\zeta)-x_k|\lt r_k`$. If a point $`\zeta`$ of the upper side of $`E`$ satisfies $`|m_E(\zeta)-m_{E_{n-1}}(p(v_k))|\le\tau_k`$, then $`|\Phi_E(\zeta)-i-y_k|\lt r_k`$.
 
-*Then we add the cells with the indices $`k=n-1`$ and $`k=-n`$,* that is $`W_{n-1}`$, $`V_n-2\pi i`$, $`W_{-n}`$ and $`V_{-n+1}-2\pi i`$, with one number $`g_{n-1}=g_{-n}=\gamma_n`$. The result is $`E_n`$. Let $`G_n`$ be the union of the four gaps. As $`\gamma_n\to0`$, the four gaps shrink to the points $`p(v_{n-1})`$, $`\ell(u_n)`$, $`p(v_{-n})`$ and $`\ell(u_{-n+1})`$. Points have harmonic measure 0. So we can choose $`\gamma_n`$ so small that (1) holds for these two $`k`$ and
+*Second step.* We add the cells with the indices $`k=n-1`$ and $`k=-n`$, that is $`W_{n-1}`$, $`V_n-2\pi i`$, $`W_{-n}`$ and $`V_{-n+1}-2\pi i`$, with one number $`g_{n-1}=g_{-n}=\gamma_n`$. The result is $`E_n`$. Let $`G_n`$ be the union of the four gaps. As $`\gamma_n\to0`$, the four gaps shrink to the points $`p(v_{n-1})`$, $`\ell(u_n)`$, $`p(v_{-n})`$ and $`\ell(u_{-n+1})`$. Points have harmonic measure 0. So we can choose $`\gamma_n`$ so small that (1) holds for these two $`k`$ and
 
 ```math
 \delta_n:=\omega(G_n;E_{n-1})\le2^{-n-1}\min\{\mu,\tau_k:|k|\le n\}. \tag{6}
