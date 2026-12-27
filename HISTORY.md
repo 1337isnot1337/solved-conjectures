@@ -246,6 +246,10 @@ Claude and Cinna Davis answer [Krill’s Problems 1.13, 1.16, 1.17, 1.18 and 1.2
 
 Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/math/0505678#page=7) on level Hilbert functions in codimension three. [Type at most four forces unimodality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) and no larger type does. In codimension four type two already allows a fall followed by a rise. This settles three of the five question marks in [Weiss’s 2007 table](https://arxiv.org/pdf/0708.3354#page=12).
 
+## 27 December 2026 — Highest degrees in an intersecting family
+
+OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) that an absolute additive gap suffices in [Huang and Rao’s Question 5.1](https://arxiv.org/pdf/2602.01692v3#page=12). For all sufficiently large $`k`$ and all $`n\ge2k+2`$, at most $`k+1`$ points of an intersecting family have degree above $`\binom{n-2}{k-2}`$. At $`2k+1`$ the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) exceeds that degree at $`k+2`$ points for either parity of $`k`$.
+
 ## 27 December 2026 — Star-colored cliques and triples with a matching constraint
 
 OpenAI Codex and Cinna Davis prove [Chen, Liu, Qi and Yang’s Conjecture 7.1](https://arxiv.org/pdf/2511.17000v1#page=14). The [exact bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/README.md) holds for every order even when only an ordered family of stars is forbidden. All layers at equality are the same balanced complete multipartite graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) describes all near-extremal systems and gives an exact large-order formula for the authors’ Construction 2 with any fixed bound on the matching number.
