@@ -9,7 +9,7 @@ Benny George Kenkireth, Gopalan Sajith and Sreyas Sasidharan, *On graph products
 - **Question 1** asks for the exact value of $`\mu(G_1\circ G_2)`$ when $`c(G_2)>\max\{\mu(G_1),\mu(G_2)\}`$ and then asks three yes/no questions for a maximum of at least two. The three questions are answered. The proof also shows that $`\mu(G_1)`$, $`\mu(G_2)`$ and $`c(G_2)`$ do not determine the value. A description by other invariants is not given.
 - **Questions 2, 3 and 4** are answered in full.
 
-The source writes $`\operatorname{cov}_{comp}(G)`$ for the number called $`c(G)`$ here.
+The source writes $`\mathrm{cov}_{\mathrm{comp}}(G)`$ for the number called $`c(G)`$ here.
 
 ## What was already known
 
