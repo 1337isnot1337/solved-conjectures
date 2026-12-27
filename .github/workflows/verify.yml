@@ -72,6 +72,15 @@ jobs:
       - name: Check Saxton–Yu coefficient identities and essential cube covers
         if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
         run: python3 -I -B results/saxton-yu/check.py
+      - name: Check the small-order and subcubic self-embedding classifications
+        if: ${{ !contains(steps.scope.outputs.skip, ',v581,') }}
+        run: |
+          g++ -std=c++20 -O3 results/zak-self-embedding/check.cpp -o "$RUNNER_TEMP/check-self-embedding"
+          "$RUNNER_TEMP/check-self-embedding" extended > "$RUNNER_TEMP/self-embedding.txt"
+          printf '%s  %s\n' 5716745ce68a127a581f80eeda1c2eca24f48c8781206d3bcbf3acf8c5a61883 "$RUNNER_TEMP/self-embedding.txt" | sha256sum -c -
+      - name: Check the Kaul–Reiniger packing classifications through order seven
+        if: ${{ !contains(steps.scope.outputs.skip, ',v568,') }}
+        run: python3 -I -B results/kaul-reiniger-graph-packing/check.py
       - name: Check the Graph Atlas inequalities and the 31-color theorem
         if: ${{ !contains(steps.scope.outputs.skip, ',v561,') }}
         run: |
@@ -102,6 +111,9 @@ jobs:
           python3 -I -B results/erdos-unit-distance-moments/verify_anchors.py
           python3 -I -B results/erdos-unit-distance-moments/verify_trees.py
           python3 -I -B results/erdos-unit-distance-moments/verify_binary.py
+      - name: Check Rosen partner windows and the greedy pair count
+        if: ${{ !contains(steps.scope.outputs.skip, ',v954,') }}
+        run: python3 -I -B results/erdos-954-rosen-sequence/src/check_rosen_rows.py
       - name: Check Erdős–Turán numeral substitutions and read-once paths
         if: ${{ !contains(steps.scope.outputs.skip, ',v555,') }}
         run: python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
@@ -160,7 +172,9 @@ jobs:
         run: python3 results/erdos-676-square-density/check.py
       - name: Check Pareto-preserving EFX completion examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v520,') }}
-        run: python3 results/efx-additive-goods/check.py
+        run: |
+          python3 results/efx-additive-goods/check.py
+          python3 -I -B results/efx-additive-goods/check_rounding.py
       - name: Check Rota exchange budgets and joint two-row completions
         if: ${{ !contains(steps.scope.outputs.skip, ',v556,') }}
         run: |
@@ -197,6 +211,9 @@ jobs:
       - name: Check circle tangencies and the five-colour sphere construction
         if: ${{ !contains(steps.scope.outputs.skip, ',v016,') }}
         run: python3 -I -O -B results/malen-five-sphere/verify.py
+      - name: Check the planar Besicovitch density bound
+        if: ${{ !contains(steps.scope.outputs.skip, ',v570,') }}
+        run: python3 -I -B results/besicovitch-half/bounds.py
       - name: Check the sphere cover coefficients, Petersen subgraphs and cube inequalities
         if: ${{ !contains(steps.scope.outputs.skip, ',v017,') }}
         run: python3 -I -O -B results/simplex-sphere-cover/verify.py
@@ -379,6 +396,17 @@ jobs:
           python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
           python3 results/unavoidable-hypergraphs/eight_pair.py z3
           python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
+      - name: Check even linear star traces and arrow patterns
+        if: ${{ !contains(steps.scope.outputs.skip, ',v956,') }}
+        run: python3 -I -B results/hou-wang-even-linear-stars/check.py
+      - name: Check odd shared-neighbor expanded-tree structures and bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3164,') }}
+        run: python3 -I -B results/hou-wang-shared-neighbors/check.py
+      - name: Check the elimination and ternary sums for quadrangle lifts
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3057,') }}
+        run: |
+          python3 -I -B results/quadrangle-lift-eight-cycles/parameters_check.py
+          python3 -I -B results/quadrangle-lift-eight-cycles/ternary/start_check.py
       - name: Check generalized star bounds and ordering lemmas
         if: ${{ !contains(steps.scope.outputs.skip, ',v059,') }}
         run: |
@@ -809,7 +837,18 @@ jobs:
           printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
           c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
-      - name: Check Stanley purity for cyclic flat weights, large cogirth and laminar contractions
+      - name: Check the shifted-sum counterexamples for pure O-sequences
+        if: ${{ !contains(steps.scope.outputs.skip, ',v580,') }}
+        run: python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py
+      - name: Check the gaps in Hilbert functions of level algebras
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3165,') }}
+        run: python3 -I -B -O results/zanello-level-interval/check_level_gaps.py
+      - name: Check the PS ear counterexample and two-ball thresholds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v600,') }}
+        run: |
+          python3 -I -B -O results/ps-ear-purity/check_ps_five.py
+          python3 -I -B -O results/ps-ear-purity/check_ps_thresholds.py
+      - name: Check Stanley purity results on density, series expansions and bounded type
         if: ${{ !contains(steps.scope.outputs.skip, ',v521,') }}
         run: |
           python3 -B results/stanley-pure-o-sequence/check_cogirth.py
@@ -817,6 +856,10 @@ jobs:
           python3 -B results/stanley-pure-o-sequence/check_flat.py
           python3 -B results/stanley-pure-o-sequence/check_laminar.py
           python3 -B results/stanley-pure-o-sequence/check_half.py
+          python3 -B -O results/stanley-pure-o-sequence/check_dual_boxes.py
+          python3 -B -O results/stanley-pure-o-sequence/check_weighted_rank_three.py
+          python3 -B -O results/stanley-pure-o-sequence/check_pointed_rank_three.py
+          python3 -B -O results/stanley-pure-o-sequence/check_fixed_contraction.py
       - name: Check tree chromatic Ramsey estimates
         if: ${{ !contains(steps.scope.outputs.skip, ',v143,') }}
         run: |
@@ -974,6 +1017,7 @@ jobs:
           python3 results/erdos-general-position-pinned-distances/check_circle_concentration.py
           python3 results/erdos-general-position-pinned-distances/check_bisector_moments.py
           python3 results/erdos-general-position-pinned-distances/check_four_grids.py
+          python3 results/erdos-general-position-pinned-distances/check_axis_separation.py
           python3 results/erdos-general-position-pinned-distances/check_sparse_trapezoids.py
           python3 results/erdos-general-position-pinned-distances/check_sparse_pair_moments.py
           python3 results/erdos-general-position-pinned-distances/check_atomic_limits.py
@@ -1018,6 +1062,7 @@ jobs:
           python3 -B results/moore-fixed-radius/check_even.py
           python3 -B results/moore-fixed-radius/diameter-three/check.py
           python3 -B results/moore-fixed-radius/diameter-three/check_lists.py
+          python3 -B results/moore-fixed-radius/diameter-three/check_route.py
       - name: Check the Yan–Peng linear hypergraph calculations
         if: ${{ !contains(steps.scope.outputs.skip, ',v181,') }}
         run: |
@@ -1098,6 +1143,8 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v197,') }}
         run: |
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power_prefix.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
@@ -1198,6 +1245,24 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check distances and witnesses in terminal-set constructions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v869,') }}
+        run: python3 -I -B results/welton-khudairi-tuite-terminal-set/check_transfer.py
+      - name: Check the ordered cycles for clique saturation
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3116,') }}
+        run: python3 -I -B results/alon-erdos-holzman-krivelevich/check_saturation.py
+      - name: Check the first strict degree anti-Ramsey comparison
+        if: ${{ !contains(steps.scope.outputs.skip, ',v591,') }}
+        run: python3 -I -B results/gilboa-hefetz-degree/check.py
+      - name: Check the rainbow rectangle constructions for proper edge-colorings
+        if: ${{ !contains(steps.scope.outputs.skip, ',v582,') }}
+        run: python3 -I -B results/cho-rainbow-rectangles/check.py
+      - name: Check the rectangle and minimal cover arguments in small Latin squares
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3119,') }}
+        run: python3 -I -B results/latin-square-symbol-coverage/check_rectangles.py
+      - name: Check the congruence for small covers of even Latin squares
+        if: ${{ !contains(steps.scope.outputs.skip, ',v579,') }}
+        run: python3 -I -B results/best-marbach-stones-wanless/check_cover.py
       - name: Check binary near-transversals and connected affine lifts
         if: ${{ !contains(steps.scope.outputs.skip, ',v522,') }}
         run: python3 -I -B results/ryser-brualdi-stein/check.py
@@ -1242,6 +1307,17 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check ordinary matrix powers, cycles and walk assignments
+        if: ${{ !contains(steps.scope.outputs.skip, ',v1587,') }}
+        run: python3 -I -B results/gdn-powers/check_walks.py
+      - name: Check Alexander coefficient bounds for alternating links
+        if: ${{ !contains(steps.scope.outputs.skip, ',v590,') }}
+        run: |
+          python3 -I -B results/fox-trapezoidal/check_levels.py
+          python3 -I -B results/fox-trapezoidal/check_first.py
+          python3 -I -B results/fox-trapezoidal/check_quotas.py
+          python3 -I -B results/fox-trapezoidal/check_split.py
+          python3 -I -B results/fox-trapezoidal/check_pairs.py
       - name: Check self-avoiding walk gluing, grid marks and finite bridge polynomials
         if: ${{ !contains(steps.scope.outputs.skip, ',v517,') }}
         run: python3 -I -B results/square-lattice-saw/check.py
@@ -1265,6 +1341,7 @@ jobs:
         run: |
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py
+          python3 -I -B results/green-12-abelian-mobius-ladder/check_exterior.py
       - name: Check primorial gap repairs, sample translations and sieve identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v226,') }}
         run: |
@@ -1277,9 +1354,16 @@ jobs:
       - name: Check the equal-volume exchange examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v228,') }}
         run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py
+      - name: Check the equal-volume simplex entropy inequalities
+        if: ${{ !contains(steps.scope.outputs.skip, ',v955,') }}
+        run: |
+          python3 -I -B results/erdos-purdy-simplex-volumes/check_weights.py
+          python3 -I -B results/erdos-purdy-simplex-volumes/check_eleven.py
       - name: Check the seven-summand construction and enlargement criteria
         if: ${{ !contains(steps.scope.outputs.skip, ',v229,') }}
-        run: python3 -I -O -B results/erdos-866-pairwise-sums/verify.py
+        run: |
+          python3 -I -O -B results/erdos-866-pairwise-sums/verify.py
+          python3 -I -O -B results/erdos-866-pairwise-sums/verify-spectral.py
       - name: Check the maximal arcs and repeated-color facet counts
         if: ${{ !contains(steps.scope.outputs.skip, ',v230,') }}
         run: python3 -I -B results/turan-growing-facets/verify.py
@@ -1288,6 +1372,8 @@ jobs:
         run: |
           python3 results/bulinski-rectangular-density/check.py
           python3 results/bulinski-rectangular-density/check_rows.py
+          python3 -I -B results/bulinski-rectangular-density/check_endpoints.py
+          python3 -I -B results/bulinski-rectangular-density/check_shifts.py
       - name: Check the Tyomkyn-Uzzell twin counts and constructions
         if: ${{ !contains(steps.scope.outputs.skip, ',v232,') }}
         working-directory: results/tyomkyn-uzzell-tradeoff
@@ -1798,6 +1884,14 @@ jobs:
       - name: Check the Markoff collision identities and bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
         run: python3 -B results/markov-uniqueness/check_power.py
+      - name: Check the characteristic-two projective lifts through rank four
+        if: ${{ !contains(steps.scope.outputs.skip, ',v569,') }}
+        run: |
+          python3 -B results/humphreys-verma-char-two/check_tensor.py
+          python3 -B results/humphreys-verma-char-two/check_short.py
+          python3 -B results/humphreys-verma-char-two/check_vector.py
+          python3 -B results/humphreys-verma-char-two/check_contraction.py
+          python3 -B results/humphreys-verma-char-two/check_stable.py
       - name: Check sharp examples and clearing identities for Koiran’s real tau problem
         if: ${{ !contains(steps.scope.outputs.skip, ',v518,') }}
         run: python3 -I -B results/koiran-real-tau/check.py
@@ -2452,3 +2546,17 @@ jobs:
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/check_G3_return.py
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_ABC_full_iv.py
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_D_full_iv.py --part all --workers 2
+      - name: Check symplectic partial ovoid projections and digit constructions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v578,') }}
+        run: |
+          python3 -I -B results/tallini-partial-ovoids/check_tallini.py
+          python3 -I -B results/tallini-partial-ovoids/check_global_gap.py
+          python3 -I -B results/tallini-partial-ovoids/check_ovoid_digits.py
+          python3 -I -B results/tallini-partial-ovoids/check_simple_points.py
+          python3 -I -B results/tallini-partial-ovoids/check_cubic_lift.py
+      - name: Check commuting components in upper unitriangular groups
+        if: ${{ !contains(steps.scope.outputs.skip, ',v583,') }}
+        run: python3 -I -B results/unitriangular-cliques/check_strata.py
+      - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
+        run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py

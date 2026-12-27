@@ -46,10 +46,15 @@ The repository's argument is formalized in full, not assumed:
 * **Sign argument** (`sign_argument`). This lemma covers the frequencies 3 and 9, the double angle at 6, the difference kernels $`H_t`$ for $`6\le t\le13.5`$, and their nonnegativity through the sinc comparison, proved from concavity of sine. It then uses the intermediate value theorem on $`[6,13.5]`$ and the final three-frequency contradiction with $`G`$.
 * **Elementary bounds.** Cosine and sine are enclosed by Taylor polynomials with the remainder bound from `Complex.exp_bound'`, evaluated in exact rationals by kernel `decide`. The six pointwise comparisons are `num_sin94`, `num_R45`, `num_R3`, `num_R9`, `num_F6` and `num_F135`. Positivity of $`F`$ on $`[6,13.5]`$ (`num_F_pos`) uses 60 subintervals. The bound $`G\gt-0.41`$ on $`[-1/2,1/2]`$ (`num_G`) uses 100 subintervals and evenness. On each subinterval a first-order trigonometric expansion with explicit remainder replaces the source's second-derivative interpolation. The source and the formalization prove the same inequalities by slightly different finite certificates.
 
+## Upper-tail theorem for restricted bases
+
+[@Nickrobbins95](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) formalized the [upper-tail theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kohonen-extremal-symmetry/restricted.md) using finite sums. If K ≥ 100,000 nonnegative integers have pair sums covering every integer from zero through N ≥ 0.403 K², more than 0.000004 K of the integers exceed 0.500001 N. A restricted basis has every element at most N/2, so it cannot attain this range.
+
+Prove2Me accepted the [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/kohonen-extremal-symmetry.lean) and its [three supporting lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#restricted-two-stamp-bases) on 27 December 2026 under Lean 4.33.1. The [proof record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) gives the exact submissions and Mathlib revision. This is separate from the shared package check.
+
 ## What is not covered
 
 * The ordinary lower construction, with limit $`\ge35999939169432/89293673918089`$, is a separate written result. It enters `extremizer_discrepancy` only as the hypothesis `hlow`. The unconditional statement that every sufficiently long extremizer is asymmetric therefore depends on that external result and its unstated size threshold.
-* The stronger separation for asymmetric and restricted bases in [restricted.md](restricted.md), with its kernel bounds in [kernels.md](kernels.md), is not formalized.
 
 ## Build
 

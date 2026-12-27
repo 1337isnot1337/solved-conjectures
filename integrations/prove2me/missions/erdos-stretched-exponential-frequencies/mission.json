@@ -1,0 +1,44 @@
+{
+  "name": "A Gaussian limit for stretched exponential frequencies",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis",
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosStretchedExponentialFrequencies.gaussian_limit",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosStretchedExponentialFrequencies",
+      "title": "Frequencies, phases and the variance scale",
+      "file": "Definitions/Def_Prove2MeErdosStretchedExponentialFrequencies.lean",
+      "natural_language_statement": "Given integers m(k) and real phases θ(k), take the sum of cos(2πm(k)x + θ(k)) from k = 1 through N, multiplied by √(2/N). The variable x is distributed according to normalized Lebesgue measure on a positive-measure Borel subset of [0,1).\n\nP. Erdős, trigonometric sums with a general base (1964), following the base e question of 1962, <https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/REVIEW.md>\n\nFor the base e question see <https://static.renyi.hu/~p_erdos/1962-16.pdf#page=6>. The general formulation continues on <https://static.renyi.hu/~p_erdos/1964-15.pdf#page=4>. Murai’s criterion appears in <https://doi.org/10.1017/S0027763000019954>.",
+      "source": "OpenAI Codex and Cinna Davis, A Gaussian limit for stretched exponential frequencies, https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/PROOF.md (problem source, P. Erdős, trigonometric sums with a general base (1964), following the base e question of 1962, https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3)",
+      "tags": [
+        "harmonic-analysis",
+        "central-limit-theorem",
+        "lacunary-series"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "dabfc001bd63fa68e87864c1f642d85b81364ce92ae2097f50881266cf7a2af0"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosStretchedExponentialFrequencies.gaussian_limit",
+      "title": "A Gaussian limit for stretched exponential frequencies",
+      "file": "missions/erdos-stretched-exponential-frequencies/goal.lean",
+      "natural_language_statement": "For every c > 1, α > 0 and A,C ≥ 0, if |m(k) − c^(k^α)| ≤ C k^A for every k ≥ 1, the normalized sums converge in distribution to a standard real Gaussian for every phase sequence and each such Borel set. The distribution functions converge at every real threshold.\n\nP. Erdős, trigonometric sums with a general base (1964), following the base e question of 1962, <https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/REVIEW.md>\n\nFor the base e question see <https://static.renyi.hu/~p_erdos/1962-16.pdf#page=6>. The general formulation continues on <https://static.renyi.hu/~p_erdos/1964-15.pdf#page=4>. Murai’s criterion appears in <https://doi.org/10.1017/S0027763000019954>.",
+      "source": "OpenAI Codex and Cinna Davis, A Gaussian limit for stretched exponential frequencies, https://github.com/1337isnot1337/solved-conjectures/blob/cdf75eb5331ea2b5cfe8fb87ae20a02b56726e9c/research/erdos-stretched-exponential-frequencies/PROOF.md (problem source, P. Erdős, trigonometric sums with a general base (1964), following the base e question of 1962, https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3)",
+      "tags": [
+        "harmonic-analysis",
+        "central-limit-theorem",
+        "lacunary-series"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f782009fda856c01180909a81afa081c3d9b28a60d16ecc37bd0de851ff9d797"
+    }
+  ]
+}

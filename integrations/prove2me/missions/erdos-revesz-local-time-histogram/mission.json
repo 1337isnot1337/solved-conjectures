@@ -1,0 +1,43 @@
+{
+  "name": "The largest class of equally visited sites on the line",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosReveszLocalTimeHistogram.liminf_eq_half_almost_surely",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosReveszLocalTimeHistogram",
+      "title": "The histogram of positive visit counts",
+      "file": "Definitions/Def_Prove2MeErdosReveszLocalTimeHistogram.lean",
+      "natural_language_statement": "For the simple symmetric walk on the integers started at zero, count visits at times 1 through n. The histogram entry at a positive integer r is the number of distinct sites visited exactly r times. M_n is the greatest such entry.\n\nP. Erdős and P. Révész, Three problems on the random walk in Z^d (1991), first conjecture in section 5, pp. 319–320, <https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=327>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/REVIEW.md>\n\nThe convention for visits is given on <https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=317>. The conjecture continues on <https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=328>.",
+      "source": "OpenAI Codex and Cinna Davis, The largest class of equally visited sites on the line, https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/PROOF.md (problem source, P. Erdős and P. Révész, Three problems on the random walk in Z^d (1991), first conjecture in section 5, pp. 319–320, https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=327)",
+      "tags": [
+        "random-walk",
+        "local-time",
+        "lower-envelope"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a6738b4ba8c1f5997ba0299c62afc2f09aefba0dc9c236b452edc11014b10e37"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosReveszLocalTimeHistogram.liminf_eq_half_almost_surely",
+      "title": "The largest class of equally visited sites on the line",
+      "file": "missions/erdos-revesz-local-time-histogram/goal.lean",
+      "natural_language_statement": "Almost surely the lower limit as n tends to infinity of M_n log log n / log n is 1/2.\n\nP. Erdős and P. Révész, Three problems on the random walk in Z^d (1991), first conjecture in section 5, pp. 319–320, <https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=327>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/REVIEW.md>\n\nThe convention for visits is given on <https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=317>. The conjecture continues on <https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=328>.",
+      "source": "OpenAI Codex and Cinna Davis, The largest class of equally visited sites on the line, https://github.com/1337isnot1337/solved-conjectures/blob/64fbc85a04d2b6d9e229cd5433340d9fbaa72426/research/erdos-revesz-local-time-histogram/PROOF.md (problem source, P. Erdős and P. Révész, Three problems on the random walk in Z^d (1991), first conjecture in section 5, pp. 319–320, https://real-j.mtak.hu/5468/1/StudScientMath_26.pdf#page=327)",
+      "tags": [
+        "random-walk",
+        "local-time",
+        "lower-envelope"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5f059c18bd51ef7349670875ee03216fc258c198b7d7f2e03632e8b47f3af414"
+    }
+  ]
+}

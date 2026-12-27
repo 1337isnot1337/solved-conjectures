@@ -8,9 +8,9 @@ Fix an even $k\ge 2$ and a rank bound $r\ge 2$. A *type* is a family of sets of 
 
 1. Each vertex belongs to at most $`(r-1)^{r-1}`$ edges of any given type, and has pair degree at most $k$.
 2. Suppose $U$ has $m\ge r+1$ vertices. Put a hole at one vertex of $U$ and distinct tokens on the others. Suppose slides along pairs in $U$ can reach every arrangement of these tokens and the hole. Then $U$ is a clique of $G$.
-3. In particular every $U$ with $m\ge\max(10,r+1)$ vertices and minimum internal pair degree at least $9m/10$ is a clique. Every maximal clique of size at least $r+1$ has size at most $k$ and each vertex outside it has at most one neighbor in it. These maximal cliques are disjoint.
+3. In particular every $U$ with $m\ge\max(10,r+1)$ vertices and minimum internal pair degree at least $9m/10$ is a clique. Every maximal clique of size at least $r+1$ has size at most $k$ and each vertex outside it has at most one neighbor in it. Distinct maximal cliques of size at least $r+1$ meet in at most one vertex, and any two whose sizes sum to more than $k+2$ are disjoint (in particular, all such maximal cliques of size greater than $(k+2)/2$ are pairwise disjoint).
 
-The last assertion concerns maximal cliques of the specified size. The reduction alone does not rule out a counterexample.
+The last assertions concern maximal cliques of size at least $r+1$. The reduction alone does not rule out a counterexample.
 
 ## Branching inside a type
 
@@ -34,6 +34,6 @@ For any missing pair $xy$ we now have, in one type $t$, an edge through $x,y$ fo
 
 If the minimum degree inside $U$ is at least $9m/10$ and $m\ge 10$, fix any root $x$ for the hole. For each pair $uv$ away from $x$, choose a common neighbor of $x,u,v$, possible by the degree bound. Slide to it, go around its triangle with $u,v$ and slide back. This transposes the tokens at $u,v$. Since deleting $x$ leaves a connected graph, these transpositions generate every permutation with hole at $x$. The hole itself can reach every position.
 
-If an exterior vertex $w$ has two neighbors $x,y$ in a clique of size at least $r+1$, take $x$ as root. Triangle moves transpose $w$ with $y$ and permute all clique positions other than the root. Thus the enlarged set is again a clique. This proves the claimed neighbor bound for a maximal clique and implies disjointness. Finally maximum degree bounds clique size by $k+1$, and a clique of that size is impossible. Its $k$ matchings would contain at most $k^2/2$ pairs, fewer than required because $k$ is even.
+If an exterior vertex $w$ has two neighbors $x,y$ in a clique of size at least $r+1$, take $x$ as root. Triangle moves transpose $w$ with $y$ and permute all clique positions other than the root. Thus the enlarged set is again a clique. This proves the claimed neighbor bound for a maximal clique. Consequently any two distinct maximal cliques $A,B$ of size at least $r+1$ meet in at most one vertex, since any point of $`B\setminus A`$ has at most one neighbor in $A$. If they share a vertex $v$, its pair neighbors in $`A\setminus\{v\}`$ and $`B\setminus\{v\}`$ are disjoint, so $`\deg_G(v)\ge |A|+|B|-2`$. Since $`\Delta(G)\le k`$, such cliques are disjoint whenever $`|A|+|B|>k+2`$. Finally maximum degree bounds clique size by $k+1$, and a clique of that size is impossible. Its $k$ matchings would contain at most $k^2/2$ pairs, fewer than required because $k$ is even.
 
-These are written arguments with author checks only.
+These are written arguments; see the [linear-rank review](LINEAR-REVIEW.md) for the 27 December 2026 disjointness correction and review record.

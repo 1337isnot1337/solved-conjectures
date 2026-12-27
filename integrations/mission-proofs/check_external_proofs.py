@@ -90,6 +90,10 @@ MISSIONS = [
     "soukup-induced-matching-short-orders/no-short-open-decoder",
     "steinerberger-greedy-fourier/exact-frequency",
     "separable-derangement-limit/slower-than-every-power",
+    "pantone-bona-third-largest-terminal/goal",
+    "pantone-bona-second-smallest-terminal/goal",
+    "pantone-bona-second-largest-terminal/all-pattern-lengths",
+    "pantone-bona-second-largest-terminal/goal",
 ]
 
 

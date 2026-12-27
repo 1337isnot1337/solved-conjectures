@@ -53,6 +53,7 @@ The module checks with only the axioms `propext`, `Classical.choice` and `Quot.s
 
 ## Not covered
 
+- The [bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-bound.md) $`f(N)\ge cN^{2/3}`$ and its [extension after a prescribed beginning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-prefix.md).
 - The finite bound $`f(N)\ge c\sqrt{N\log N}`$ in [lower.md](lower.md), which uses the Delcourt–Postle matching theorem. The function $`f(N)`$ is not defined in the module.
 - The constructions and estimates in [all-scales.md](all-scales.md), [quadratic.md](quadratic.md), [infinite.md](infinite.md), [windows.md](windows.md), [prime-windows.md](prime-windows.md) and [short-lengths.md](short-lengths.md).
 - Whether $`a_n=o(n^3)`$ holds at all indices, and whether $`f(N)=o(N)`$. Both remain open.

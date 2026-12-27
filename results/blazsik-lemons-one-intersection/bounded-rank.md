@@ -17,7 +17,7 @@ Assume a counterexample and take the one from [the structural reduction](dense-b
 
 Write $G$ for the original graph of pairs. Its maximum degree is at most $k$. The total number of larger edges through any vertex is at most $`k(r-1)^{r-1}\le k^{1.005}`$ by the reduction. Also $r\le k^{0.005}$.
 
-Call the maximal cliques of $G$ of size at least $(1-\delta)k$ the *blocks*. They are disjoint, have size at most $k$ and every outside vertex has at most one neighbor per block. These facts hold for large $k$ since $(1-\delta)k>r+1$. Write $D$ for their union. There is one other consequence we will use.
+Call the maximal cliques of $G$ of size at least $(1-\delta)k$ the *blocks*. They are disjoint, have size at most $k$ and every outside vertex has at most one neighbor per block. These facts hold for large $k$ since $(1-\delta)k>r+1$ and any two blocks have combined size at least $2(1-\delta)k>k+2$. Write $D$ for their union. There is one other consequence we will use.
 
 > A subset of vertices outside $D$ of size between $(1-\delta/2)k$ and $k$ contains at least $\epsilon k^2$ missing pairs of $G$.
 

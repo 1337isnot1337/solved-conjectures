@@ -14,4 +14,4 @@ Adam Benazouz contributed the full proof. [Original contribution](https://github
 
 ## External Lean proof of the mission goal
 
-[Projective equivalence from equal orientation laws when the first support has Hausdorff dimension greater than one](../../integrations/prove2me/missions/de-verclos-projective-rigidity/goal.lean) · [Lean proof](../../integrations/mission-proofs/projective_equivalence.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Projective equivalence from equal orientation laws when the first support has Hausdorff dimension greater than one](../../integrations/prove2me/missions/de-verclos-projective-rigidity/goal.lean) · [Lean proof](../../integrations/mission-proofs/projective_equivalence.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6 and Claude Opus 5.5. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
