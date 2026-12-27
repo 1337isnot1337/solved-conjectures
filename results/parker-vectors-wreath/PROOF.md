@@ -77,7 +77,7 @@ h_i=f_i(y_0)f_i(y_1)\cdots f_i(y_{M_i-1})\in G_i,\qquad \ell_i=\lambda(x_i,h_i).
 **Lemma 2.** Let $`J`$ be an up-set and let $`i\notin J`$ with $`U(i)\subseteq J`$. Then $`M_i`$ divides $`L_J`$, and
 
 ```math
-L_{J\cup\{i\}}=\operatorname{lcm}(L_J,\,M_i\ell_i).
+L_{J\cup\{i\}}=\mathrm{lcm}(L_J,\,M_i\ell_i).
 ```
 
 *Proof.* A power $`f^t`$ that fixes $`x_J`$ fixes its projection $`x_{U(i)}`$. So $`M_i`$ divides $`L_J`$. If $`f^t`$ fixes $`x_{U(i)\cup\{i\}}`$, then $`M_i`$ divides $`t`$. The power $`f^{M_i}`$ fixes $`x_{U(i)}`$ and takes $`x_i`$ to $`x_ih_i`$. So $`f^{M_ir}`$ takes $`x_i`$ to $`x_ih_i^r`$, and the cycle through $`x_{U(i)\cup\{i\}}`$ has length $`M_i\ell_i`$. Finally, $`f^t`$ fixes $`x_{J\cup\{i\}}`$ if and only if it fixes both $`x_J`$ and $`x_{U(i)\cup\{i\}}`$. $`\square`$

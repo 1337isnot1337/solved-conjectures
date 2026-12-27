@@ -20,6 +20,7 @@ The [proof page](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 - An OpenAI Codex session that took no part in the work passed the first version (SHA-256 `3af5d9c725bff7a301d517a4bd68d35332438020ea4520a57c159d0a2a2adf0e`), which proved part 2 of the theorem. It found the thesis above and suggested the formula in part 1.
 - Since the first reviewer had contributed, a second Codex session read the whole new version and passed it (SHA-256 `67a379662d981300fb10098f05bf7f7739702ab366a1ba68d711ca9ec3c0c41e`). It checked the proof of Parker's lemma, the independence of the random elements at different levels, the induction over chains, and both directions of part 2.
+- After that reading the author changed only the notation for the least common multiple in one formula, from `\operatorname{lcm}` to `\mathrm{lcm}`, because GitHub does not display the first form. No other byte changed. The published file has SHA-256 `9b3d9ead4095ac6b3571ac8661bf6c84867f22e82ab3e2f06c3baf164aa814ee`.
 
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 

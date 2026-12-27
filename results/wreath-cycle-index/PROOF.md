@@ -133,7 +133,7 @@ So the numbers $`M_m(G)`$ and the cycle index, or the modified cycle index, dete
 **Parker vectors.** Let $`\tau`$ be a cycle of length $`k`$ and let $`X`$ be finite. By (3), $`M_\tau(G)=k\,\partial Z(G)/\partial s_k`$ at $`s=(1,1,\dots)`$. This is the $`k`$-th entry $`P_k(G)`$ of the Parker vector of $`G`$. A partition of the $`k`$ points that is invariant under $`\tau`$ is determined by the number $`d`$ of its blocks, a divisor of $`k`$, and refinement corresponds to divisibility. Theorem 2 becomes
 
 ```math
-P_k(W)=\sum_{(d_i)}\ \prod_{i\in I}P_{d_i/e_i}(G_i),\qquad e_i=\operatorname{lcm}\{d_j:j\gt i\},
+P_k(W)=\sum_{(d_i)}\ \prod_{i\in I}P_{d_i/e_i}(G_i),\qquad e_i=\mathrm{lcm}\{d_j:j\gt i\},
 ```
 
-where the sum runs over all families of divisors $`d_i`$ of $`k`$ with $`e_i\mid d_i`$ for all $`i`$ and $`\operatorname{lcm}\{d_i:i\in I\}=k`$. We use this case for [Problem 28 on Cameron's page](https://github.com/1337isnot1337/solved-conjectures/issues/3559).
+where the sum runs over all families of divisors $`d_i`$ of $`k`$ with $`e_i\mid d_i`$ for all $`i`$ and $`\mathrm{lcm}\{d_i:i\in I\}=k`$. We use this case for [Problem 28 on Cameron's page](https://github.com/1337isnot1337/solved-conjectures/issues/3559).

@@ -20,6 +20,7 @@ After the two known orbit counts it continues:
 
 - An OpenAI Codex session that took no part in the work passed the first version (SHA-256 `e0859316f15fc69846996451b0285ed37f06d2d7e58a6a3a822e14d8fe47d34f`), which proved Theorem 2 for finite groups. It then suggested a proof of Theorem 2 that counts fixed orbits and also covers oligomorphic groups. The page now uses that proof.
 - Since the first reviewer had contributed, a second Codex session read the whole new version and passed it (SHA-256 `5cba082ac5fbba9f08decc94a1101c768bf8704c45f80a2c347a03cc24906132`). It checked the bijection between tuples and families of local maps, the independence of the group elements at different levels, the reduction of a cycle of blocks to a power of $`\tau`$, both parts of Lemma 1, and the special case of Parker vectors.
+- After that reading the author changed only the notation for the least common multiple in two formulas, from `\operatorname{lcm}` to `\mathrm{lcm}`, because GitHub does not display the first form. No other byte changed. The published file has SHA-256 `3aeb1df7ee2e5d07d29d6671a09b25a00a551d4c7c7cc4960fce3cf9dfcfddbd`.
 
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 
