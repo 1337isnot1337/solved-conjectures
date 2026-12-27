@@ -1344,6 +1344,10 @@ For the first explicit bound run `python3 -I -B results/erdos-616-local-transver
 
 Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. The [admissible-tuple tradeoff](../results/erdos-467-two-prime-covers/balanced-partitions.md) permits arbitrary residues under a different assumption on the primes. The three proofs are written. The unrestricted problem remains open.
 
+## Besicovitch’s planar one-half problem
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/PROOF.md) uses a [Python checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) to eliminate every box in two parametrizations of six centres. Run `python3 -I -B results/besicovitch-half/bounds.py` from the repository root. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/AUDIT.md) gives the 35,802-box count, review scope and source digests.
+
 ## Erdős similarity for two summands
 
 The Lean module [`Erdos120Sumsets.lean`](../lean/Conjectures/Erdos120Sumsets.lean) proves the two-summand theorem and both examples. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-120-similarity/FORMALIZATION.md). Run `python3 -I -B -O results/erdos-120-similarity/check_sumsets.py`. The [audit](../results/erdos-120-similarity/AUDIT.md) explains the exact phase, interval and probability checks. The [two-summand theorem](../results/erdos-120-similarity/SUMSETS.md) is a written partial result.
