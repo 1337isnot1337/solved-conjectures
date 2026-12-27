@@ -12,7 +12,9 @@ Our Corollary B is this statement. It uses their Proposition 6.8, formula (13), 
 
 ## Mathematical readings
 
-No independent reading has been recorded yet.
+A Claude session that did not develop the proof read all of it on 27 December 2026 and found no gap. It checked every lemma, the proof of Theorem A and the step to Corollary B by hand. It opened the cited statements of Karu, Ehrenborg, Billera and Ehrenborg, and Faustini, Ferroni and Piazza and compared them with their use here. It read the file `PROOF.md` with SHA-256 `909d670e52310683fa9f661795e0b89b5ccef40a477308fd18c94e2f076d7458`.
+
+The same session wrote its own program in exact arithmetic without looking at ours. That program confirms the identities for words of degree up to 8, and (5.1) and (5.2) up to degree 7. On 55 polytopes of dimension 2 to 5 it confirms Lemma 3, (3.2), (4.1), (4.2), Lemma 6 and both inequalities of Theorem A, for every vertex and every word. The session did not check the proofs inside the cited papers and did not search for earlier work.
 
 ## Calculations
 
