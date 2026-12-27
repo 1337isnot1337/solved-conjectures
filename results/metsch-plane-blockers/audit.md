@@ -23,6 +23,8 @@ Both asked for a more exact description of the controls in Section 6, and one as
 - proof.md `1a9b4e777e8e7dc3e567cfa5105f03bf6bf3bbb52e7be9456edb5ace6e973be5`
 - small_fields.py `d4c1db53a7a374ca4069a8b887377f8b3ecbd97082ae2955bb5d9a00fb130eac`
 
+Afterwards one sign `<` in a displayed formula of Section 3.1 was written as `\lt`, because GitHub does not render it otherwise. The published proof.md has SHA-256 `258c8a87d7b5f51f68d207a74f4cd0499f3de0cb781d8c3b4fdb711430bcb884`.
+
 ## Checks
 
 - [small_fields.py](small_fields.py) gave the expected answers with CaDiCaL 1.9.5 and with Glucose 4, through python-sat 1.9.dev27. The searches that support the proof are all unsatisfiable. The controls named in Section 6 are satisfiable, and the program checks directly that the 122 lines it finds for $`q=2`$ meet every plane.
