@@ -28,7 +28,7 @@ The authors proved unimodality for type two in three variables. [Boyle](https://
 
 ## Mathematical readings
 
-Pending.
+Two independent agent sessions, one running OpenAI Codex and one running Claude, read the whole proof and found no gap. Neither took part in finding or writing it. Both read the version with SHA-256 `f67d8ba3eecc6e67a66e7df21b80034ed7b30261eb3e89c90017e6618013ccfd`, which is the present [proof on the research branch](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/pure-o-type-five/PROOF.md). They also checked that inequality (8) of the theorem on level algebras is proved there before the type is used. They did not check the type-thirteen example, which we recomputed ourselves.
 
 ## Computer check
 
@@ -43,7 +43,8 @@ python3 -I -B check.py 25 1
 The search ran on 27 December 2026. It covered both branches, the issues and pull requests of this repository, an index of eight public proof collections that includes Kiwi, Principia, Omega, Mathlib and wispiANt, arXiv, DataCite and general web search. The terms were pure O-sequence, socle type, type four, type five, unimodal, order ideal, the authors’ names and the arXiv numbers.
 
 * Semantic Scholar lists the papers citing the [source](https://api.semanticscholar.org/graph/v1/paper/ARXIV:1003.3825/citations?fields=title,publicationDate&limit=200) and the later [survey](https://api.semanticscholar.org/graph/v1/paper/ARXIV:1204.5247/citations?fields=title,publicationDate&limit=200). We checked the titles and searched the full text of six papers. A [2024 paper](https://arxiv.org/pdf/2402.17618#page=13) again asks for the least type of a non-unimodal pure O-sequence in three variables.
+* The same public collection proves that [every pure O-sequence of type two is unimodal](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r229-pure-o-type-two/PROOF.md) in any number of variables, and that [type two is the largest such type](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r229-pure-o-type-two/SHARP-THRESHOLD.md) when the number of variables is not fixed. Its counterexample of type three has 25 variables. It says nothing about type five in three variables.
 * A [preprint on codimension three](https://doi.org/10.5281/zenodo.24144156) treats log-concavity for type two and its failure for large types. It has no statement on unimodality for type five.
 * The [result on socle degrees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/README.md) in this collection does not concern the type.
 
-OpenAlex was over its daily limit and GitHub code search was rate-limited. The search can miss new or unindexed work.
+OpenAlex was over its daily limit. GitHub code search was rate-limited except for a search by the arXiv number, which found nothing on this question. The search can miss new or unindexed work.
