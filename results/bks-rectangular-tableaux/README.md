@@ -2,7 +2,7 @@
 
 **Proposed computer-assisted proof of [Conjecture 8.3(1)](https://arxiv.org/pdf/1905.00975#page=25).** Take a rectangle with at least two rows, at least two columns and more than 30 cells. Count its standard Young tableaux by major index, beginning at the smallest possible value. The counts are symmetric and start $`1,0,1`$. From the zero they rise weakly to the middle. This gives the single dip and recovery required for near unimodality.
 
-In the two-row case this settles the consecutive comparisons for the MacMahon $`q`$-Catalan polynomials of index at least 16. The proof works with any number of rows.
+For two rows this is the conjecture of [Chen, Wang and Wang](https://arxiv.org/pdf/0708.2574#page=11) on MacMahon’s $`q`$-Catalan numbers, for every index from 16 on. [Veronica Phan](https://hexagonmath.org/2610.00579v1) proved that case first, in October 2026. The proof here does not use Phan’s paper and works with any number of rows.
 
 1. [The theorem and main proof](RECTANGLES.md) give the exact finite reduction and the integral for an adjacent difference.
 2. [The central estimate](CENTRAL-ARCS.md) and [bounds away from the center of the integral](OUTER-ARCS.md) cover small tilts.
