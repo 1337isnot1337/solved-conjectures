@@ -4,14 +4,14 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 523 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 182 none
+**Lean proofs of the 523 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 181 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
-| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **26.** [Hindman–Leader–Strauss on finite sums and image maximality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/README.md) | ⬜ |
+| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **26.** [Hindman–Leader–Strauss on finite sums and image maximality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/README.md) | ✅ |
 | **2.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **27.** [Ivan–Leader–Zamboni on monochromatic initial sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/README.md) | ⬜ |
 | **3.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **28.** [Partitions of polynomial J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/README.md) | ⬜ |
 | **4.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **29.** [Hindman–Strauss on images in dense sets and J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md) | ⬜ |
