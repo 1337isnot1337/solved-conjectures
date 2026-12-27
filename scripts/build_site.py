@@ -374,6 +374,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Pairs of Gorenstein Hilbert function entries over every field": "gorenstein-hilbert-minima",
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",
     "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",

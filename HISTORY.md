@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Pairs of Gorenstein Hilbert function entries over every field
+
+The [new criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) for [Migliore, Nagel and Zanello’s Question 12](https://arxiv.org/pdf/math/0609414v3#page=7) gives a test for equality in their [degree two bound](https://arxiv.org/pdf/math/0609414v3#page=3). The [minimum formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/PROOF.md) and [interpolation proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/INTERVAL.md) extend the interval of possible later entries to fields of every characteristic and size.
+
 ## 27 December 2026 — Sublinear rank with distinct integer labels
 
 OpenAI Codex and Cinna Davis answer [Open Problem 16 of Balachandran, Mathew and Mishra](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p40/pdf/#page=10) in the negative. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) determines how large distinct integer labels must be to permit sublinear rank. Claude and Cinna Davis determine the [sharp constant for at most a fixed number of values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FEW-VALUES.md) and extend the counterexample to [rational linear functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/LINEAR.md). The question about bisection-closed families remains open. [Review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md).
