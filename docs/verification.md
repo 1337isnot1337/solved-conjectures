@@ -349,6 +349,10 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Caprace and Monod on topologically simple elementary groups
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
 ## Barnea and coauthors on perfect automorphism groups of free pro-p groups
 
 Run `python3 -I -B results/free-pro-p-perfect-automorphisms/check_determinants.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/check_determinants.py) computes exact determinants on finite-index subgroups for small primes and ranks and compares them with the formulas in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md). The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/AUDIT.md) lists the independent readings.
@@ -371,7 +375,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Types forcing unimodality for pure O-sequences and level algebras
 
-Run `python3 -I -B results/pure-o-type-five/check.py 25 1` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/check.py) recomputes the counting steps of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/PROOF.md) on random sets of at most five monomials in three variables and tests unimodality. The arguments are the time in seconds and the seed. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/AUDIT.md) lists the independent readings.
+Run `python3 -I -B results/pure-o-type-five/check.py 30 1` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/check.py) recomputes the counting steps of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/PROOF.md) on a sample of random sets of at most five monomials in three variables and tests unimodality. The arguments are the time in seconds and the seed. With `--control` it gets one wrong count and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/AUDIT.md) lists the independent readings.
 
 ## Migliore–Nagel–Zanello on unimodal pure O-sequences
 
