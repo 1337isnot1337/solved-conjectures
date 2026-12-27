@@ -7,6 +7,109 @@ The [problem and source check](https://github.com/1337isnot1337/solved-conjectur
 records the reduction and the open step. No drawing is inferred from
 survival in a relaxation.
 
+## Sharp local tests with prescribed crossing data
+
+[Jandhyala's general theorem](https://hexagonmath.org/pdf/2612.02564v2)
+allows one to detect genus at least $`h`$ on at most $`4h`$ edges
+when all crossings and rotations have been prescribed. The paper
+gives sharpness examples with an underlying matching. The following
+notes concern connected graphs and a formula for the effect of an
+insertion on **every** edge set.
+
+* [One path or one cycle](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/sharp.md)
+  suffices for sharpness in each genus. There are $`h`$ edge-disjoint
+  blocks of four consecutive edges, and the genus on any subset
+  is the number of intact blocks. The proof includes all the local
+  face walks and deletion drawings.
+* [Two even cycles with one shared vertex](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/exception.md)
+  can have just one exceptional four-edge set, even at lengths
+  six and six. Each prescribed restriction omitting a member of
+  that set is planar. This example also shows why one cannot
+  simply drop the fourth edge from the disk test.
+* [The substitution rule](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/substitution.md)
+  increases the genus of the projected edge set by exactly one
+  when the four new path edges are all present. Combined with
+  the two-hexagon example it gives the same sharp threshold on
+  figure-eights with two sufficiently long even cycles.
+
+These examples do not exclude any pair of cycle lengths for
+**freely chosen** crossing data. In particular the exceptional set
+is wholly within one lobe. The construction cannot be used to infer
+that two already planar lobes fit together. It also cannot be used
+to rule out another set of crossing orders on those lobes.
+
+The [standalone checker for the signed rows](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/check_exception.py)
+has no dependency on the searches. To reproduce the six face counts
+and check every nonempty restriction run the following command with
+Python 3 from [the program directory](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-thrackle/route-test).
+
+```sh
+python3 check_exception.py
+```
+
+The earlier search supplied the rows by retaining one assembled
+pattern and labelling each cycle in its own forward order. The
+theorems here do not depend on coverage, the choices made by that
+search, or enumerating possible route lists.
+
+### Source comparison
+
+On 27 December 2026, in addition to the [general screen](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/screen.md),
+we checked the [author's account](https://vamshij.com/research/genus-graph-arrangements/)
+and version 2 of [A sharp genus bound for pairwise intersecting graph
+arrangements](https://hexagonmath.org/pdf/2612.02564v2), in particular
+Sections 4 and 6. The paths used there are the individual members
+of the arrangement. For the sharp signed examples the *original*
+graph, before subdivision at crossings, is a matching. Here that
+original graph may itself be one path. The handle construction
+uses that distinction. Its endpoint bend follows the
+[classical edge insertion](https://dmtcs.episciences.org/articles/4534/download#page=3).
+
+Searches for prescribed thrackle data, sharp genus bounds, local
+obstructions, signed orders on paths and cycles and four-edge
+restrictions returned the [aiXiv record](https://aixiv.online/abs/2612.05753),
+the general theorem, [thrackles on other surfaces](https://arxiv.org/abs/2506.11808)
+and the [finite exclusion work](https://arxiv.org/abs/2612.39642).
+We found no match for the restriction formula on these connected
+graphs in the sources checked. The search was bounded and gives
+no guarantee of priority.
+
+### Independent internal checks on 27 December 2026
+
+Three other Codex sessions checked separate steps.
+
+* For the path and cycle theorem, SHA-256
+  `213f85e1451d161fec49057dd5e49ccc4108eb12f0b906b85870d7a37ee52b45`,
+  the reviewer followed all sixteen rays of the capped piece and
+  checked the four deletion sign sequences. The review covered the
+  triangle starter, consecutive pairs using opposite ends of one
+  connector, the rounding at the repeated contact and orthogonality
+  of the handle summands.
+* For the single exception, SHA-256
+  `69c30c8d77f2079b069c8c9d1358733d107854228325a9d9f70da0468410255b`,
+  the reviewer checked transcription of the rows into the program,
+  SHA-256
+  `a2407cb2e0b693651b525ded2bba9fe297dbec10b7d89125f22647da7def157d`,
+  inspected the permutation and Euler characteristic calculation,
+  and hand-traced the two walks of lengths 4 and 16 on the exceptional
+  path. The review covered the deletion argument, including a missing
+  radius at an endpoint. The reviewer did not run the program or
+  enumerate the five larger examples by hand.
+* For the substitution formula, SHA-256
+  `b3cc636ea6ed1ab733d01375cfbb74465b2a4d4c4c6f4fe63b61fbb73d495101`,
+  the reviewer assumed the preceding two constructions. The review
+  checked trimming for each choice of surviving strand, reversing
+  the returning strand, projection of the local walks into the cap,
+  lifting the base cycles and invariance of the intersection rank
+  in the ribbon neighborhood.
+
+The reviewers reported no gap in those steps. They did not assess
+priority. The author run of the signed-row checker on 27 December
+confirmed the six face counts and found 3,839 nonempty restrictions
+of genus zero and 256 of genus one. The output had SHA-256
+`20d4f9e5f2e134e9ff108fb3ac649b4cbc24e497a15e498c59f3939b1b475533`.
+No formal verification is claimed.
+
 ## What the pairwise test misses
 
 For a six-cycle with two pendant edges there are 728 labeled oriented
