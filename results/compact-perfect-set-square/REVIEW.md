@@ -12,11 +12,11 @@ The survey takes the question from K. C. Ciesielski and J. Jasinski, [*Smooth Pe
 
 ## Proof review
 
-Claude wrote the proof. A Claude session (Claude Opus 5.6) that did not develop it read the complete [text](https://github.com/1337isnot1337/solved-conjectures/blob/738bcfea9dd7f8b78ad0f56a583fa5d3ca75583d/research/ciesielski-seoane-problems/SQUARE.md) with SHA-256 `6246dcbf6ecdb262d368d7df420fb0f20467fc02355b1832b62ee4fd0599cd08` and found no gap. The reader checked the successor and limit steps in the countable case, the fixed point argument and the absence of atoms, the sets $`P_n`$, the shift of cube indices, the count of bad cubes, the local inequality, Lemma 2 and the final induction.
+Claude wrote the proof. Two separate Claude sessions (Claude Opus 5.6) that did not develop it each read the complete [text](https://github.com/1337isnot1337/solved-conjectures/blob/738bcfea9dd7f8b78ad0f56a583fa5d3ca75583d/research/ciesielski-seoane-problems/SQUARE.md) with SHA-256 `6246dcbf6ecdb262d368d7df420fb0f20467fc02355b1832b62ee4fd0599cd08` and found no gap. The readers checked the successor and limit steps in the countable case, the fixed point argument and the absence of atoms, the sets $`P_n`$, the shift of cube indices, the count of bad cubes, the local inequality, Lemma 2 and the final induction.
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/PROOF.md) with SHA-256 `f08b62e84e5ccf48102004e8dafc40f590cac7d2d8caee563cdaad19c7fbd8db`, one less-than sign is written with `\lt`, and the end mark in one formula was replaced by a symbol that GitHub displays. The mathematics is unchanged.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized. The reader did not search for earlier work.
+This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not search for earlier work.
 
 ## Earlier work
 

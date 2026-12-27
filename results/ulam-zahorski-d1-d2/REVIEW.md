@@ -12,11 +12,11 @@ Here $`D^n`$ is the class of $`n`$ times differentiable functions on the line an
 
 ## Proof review
 
-Claude wrote the proof. A Claude session (Claude Opus 5.6) that did not develop it read the complete [text](https://github.com/1337isnot1337/solved-conjectures/blob/738bcfea9dd7f8b78ad0f56a583fa5d3ca75583d/research/ciesielski-seoane-problems/INTERPOLATION.md) with SHA-256 `f5e73cdb8fd868a73bec246afe2839bb837fa1e4ad051b387ec0a3420e85a648` and found no gap. The reader checked the convex case, the one-sided derivative of the envelope at $`y`$, the components of the set where the envelope is larger than $`g`$, that both ends are contact points, the estimate (4), and the constants in the final check of Whitney’s condition for both orders of the points. The reader also compared the statement with Problem 6.5 and with the text after Theorem 4.5 of the survey.
+Claude wrote the proof. Two separate Claude sessions (Claude Opus 5.6) that did not develop it each read the complete [text](https://github.com/1337isnot1337/solved-conjectures/blob/738bcfea9dd7f8b78ad0f56a583fa5d3ca75583d/research/ciesielski-seoane-problems/INTERPOLATION.md) with SHA-256 `f5e73cdb8fd868a73bec246afe2839bb837fa1e4ad051b387ec0a3420e85a648` and found no gap. The readers checked the convex case, the one-sided derivative of the envelope at $`y`$, the components of the set where the envelope is larger than $`g`$, that both ends are contact points, the estimate (4), and the constants in the final check of Whitney’s condition for both orders of the points. One of them also compared the statement with Problem 6.5 and with the text after Theorem 4.5 of the survey.
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/PROOF.md) with SHA-256 `9e244d2885e1bee77a0c2715b73fae2edb08e636bebd948f3e6f83ea613c08ac`, less-than signs in front of letters are written with `\lt`. Nothing else changed.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized. The reader did not search for earlier work.
+This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not search for earlier work.
 
 ## Earlier work
 

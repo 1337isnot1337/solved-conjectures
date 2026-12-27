@@ -24,7 +24,7 @@ The proof uses no computation. Small tests looked for mistakes in the statements
 
 ## Earlier work
 
-A. Kroó and V. Totik, *Density of bivariate homogeneous polynomials on non-convex curves*, Proc. Amer. Math. Soc. 147 (2019), 167–177, treat $`d=2`$, and A. Kroó, *Weierstrass type approximation by weighted polynomials in $`\mathbb R^d`$*, J. Approx. Theory 246 (2019), 85–101, treats rational $`\alpha`$ in all dimensions, according to the survey.
+A. Kroó and V. Totik, *Density of bivariate homogeneous polynomials on non-convex curves*, Proc. Amer. Math. Soc. 147 (2019), 167–177, treat $`d=2`$, and A. Kroó, *Weierstrass type approximation by weighted polynomials in ℝᵈ*, J. Approx. Theory 246 (2019), 85–101, treats rational $`\alpha`$ in all dimensions, according to the survey.
 
 ## Search for earlier resolutions
 

@@ -26,6 +26,6 @@ With the survey’s results this completes the table. $`C^2`$ is the best class 
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/PROOF.md)
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/REVIEW.md)
 
-The proof does not depend on any computation. It was read by an independent AI session and has not been refereed.
+The proof does not depend on any computation. It was read by two independent AI sessions and has not been refereed.
 
 **Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3545).
