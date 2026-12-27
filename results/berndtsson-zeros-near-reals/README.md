@@ -12,7 +12,7 @@ Take a bounded analytic function $`F\not\equiv0`$ of $`n\ge2`$ variables on a pr
 
 Let $`E`$ be a set of points in a cone with distances at least $`h\gt0`$, and let $`e_k`$ of them lie in the $`k`$-th shell. If $`\sum(2^{-kn}e_k)^2=\infty`$, then only $`F=0`$ vanishes on $`E`$. Before, this was known if $`2^{-kn}e_k`$ does not tend to $`0`$.
 
-For two variables this gives a new sufficient condition in the Müntz–Szász problem for monomials $`x^py^q`$ on the unit square. J. Korevaar’s conjecture on that problem ([Problem 7.19](https://arxiv.org/pdf/1809.07200) in the list of Hayman and Lingham) stays open. The example shows that it becomes false if only one of the two exponents has to be an integer.
+For two variables there is a link to the Müntz–Szász problem for monomials $`x^py^q`$ on the unit square. J. Korevaar conjectured ([Problem 7.19](https://arxiv.org/pdf/1809.07200) in the list of Hayman and Lingham) that the monomials with integer exponents in an angle are complete if $`\sum1/(pq)=\infty`$. An earlier preprint of [Christopher D. Long](https://hexagonmath.org/2612.07128v1), posted on 24 December 2026, gives a proof. Our condition for integer exponents is weaker and follows from his theorem. We compared the statements and did not check his proof. Our example has one coordinate that is not an integer. It shows that the conjecture becomes false if only one of the two exponents has to be an integer.
 
 ## The idea
 
