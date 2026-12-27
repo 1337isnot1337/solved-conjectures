@@ -1,11 +1,20 @@
-# Even linear stars and expanded trees
+# Hou–Wang’s even linear stars and expanded trees
 
 OpenAI Codex and Cinna Davis
 
-**Candidate under review, 27 December 2026.** [Written argument](PROOF.md) for [Hou and Wang, Problem 4.1(a)](https://arxiv.org/pdf/2610.15447v1#page=26), tracked in [issue 3159](https://github.com/1337isnot1337/solved-conjectures/issues/3159). No claim of completed verification or formalization.
+For each even $`k\ge4`$ and each uniformity $`r\ge4`$, we determine the **exact maximum number of edges and every extremal family** for all sufficiently large orders in [Hou and Wang, Problem 4.1(a)](https://arxiv.org/pdf/2610.15447v1#page=26).
 
-The question asks for three exact Turán numbers with all the extremizers for sufficiently large orders. The proof treats even $`k\ge4`$ and fixed $`r\ge4`$. It would settle the even case for stars meeting in one vertex in the [Duke–Erdős problem](https://www.renyi.hu/~p_erdos/1977-32.pdf#page=1), the variant also forbidding two disjoint stars with one fewer petal, and expansion of every tree whose smaller class has minimum degree $`k`$. It leaves other core sizes and Problem 4.1(b) aside.
+* Forbidding a linear $`k`$-star gives the same maximum as forbidding both that star and two disjoint linear $`(k-1)`$-stars. A linear star has one common vertex and no further intersections. Write $`c_r(n)`$ for the [explicit binomial sum](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/hou-wang-even-linear-stars/PROOF.md#1-construction-and-theorem). In both cases the unique extremal family up to isomorphism has this size.
+* Let a tree have a smaller color class of size $`a`$ and minimum degree $`k`$ on that class. Expand each edge by $`r-2`$ private vertices. The unique extremal family avoiding the expansion takes all $`r`$-sets meeting a fixed set of $`a-1`$ vertices, and the star extremizer on the remaining vertices. Its size is
 
-[Chung and Frankl](https://fanchung.ucsd.edu/mypaps/fanpap/94_nostar.pdf) solved the triple problem. [Kupavskii and Noskov](https://arxiv.org/pdf/2511.17142v1#page=2) and [Hou and Wang](https://arxiv.org/pdf/2610.15447v1#page=5) give higher-uniformity results for odd petal counts. A fourth-order example in Hou and Wang precludes their simplest extension to even counts. The proposed construction allows a trace to miss the distinguished vertex if it contains the opposite side in full. The classification uses the first two terms in a count of extensions and then a local intersection argument at the unique deficient vertex.
+```math
+\binom nr-\binom{n-a+1}r+c_r(n-a+1).
+```
 
-The preliminary search covered the current literature and bibliographic indexes, both repository branches, closed and active work, and proof catalogues, using the authors and preprint identifiers in addition to linear stars, fixed-intersection sunflowers and expanded trees. It found no earlier resolution of the exact question. Additional source checks, independent mathematical review and tests of the construction are in progress.
+The star construction lives on a core of $`2k-1`$ points. One vertex $`x`$ has degree $`k-2`$ in the core graph. Its nonneighbors form a balanced complete bipartite graph. When $`x`$ is isolated in a trace, the other points must meet both sides. They can contain a distinguished vertex on one side or **all points on the opposite side**. The second possibility supplies the traces missing from a direct extension of the triple construction. At four petals it adds one four-point trace, giving $`\binom{n-7}{r-4}`$ extra edges.
+
+The proof counts extensions of pairs through vertex links. It then uses the [three-uniform theorem of Chung and Frankl](https://fanchung.ucsd.edu/mypaps/fanpap/94_nostar.pdf#page=2) to determine which triples must occur. Their presence forces the entire trace rule. The tree proof combines a forest count with [Füredi–Jiang stability](https://arxiv.org/pdf/1505.03210#page=6).
+
+[Proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/hou-wang-even-linear-stars/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/hou-wang-even-linear-stars/AUDIT.md) · [Small cases](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/hou-wang-even-linear-stars/check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3159)
+
+**Verification.** Independently reviewed written proof within the project. The small cases are supplementary. No Lean proof.
