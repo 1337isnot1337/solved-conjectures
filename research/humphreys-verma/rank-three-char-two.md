@@ -96,9 +96,9 @@ Thus the following are decompositions over $N_C$.
 
 ```math
 \begin{aligned}
-E=S\otimes V &\simeq P_A,\\
-S\otimes A &\simeq P_V\oplus S^{\oplus 2},\\
-W=S\otimes S &\simeq P_k\oplus P_A^{\oplus 2}\oplus S^{\oplus 16}.
+E=S\otimes V &\simeq P_A,
+\\ S\otimes A &\simeq P_V\oplus S^{\oplus 2},
+\\ W=S\otimes S &\simeq P_k\oplus P_A^{\oplus 2}\oplus S^{\oplus 16}.
 \end{aligned}
 ```
 
@@ -127,15 +127,15 @@ P=1+d w+j c_3 w.
 
 For verification, the inverse tensor of $b_2$ on the full exterior square acts on $x\otimes y$ as the flip plus $b(x,y)\sum_j u_j\otimes u^j$, by expansion in the symplectic basis. The removed term $\omega\otimes\omega$ contributes zero on $V\otimes\bigwedge^2 V$ because $\omega$ acts as the identity on $V$ and hence as zero by derivations on $\bigwedge^2 V$. Applying the flip terms to the two exterior slots gives $1+d w$. The other terms give $j$ applied to $b(v,x)y+b(v,y)x$ on $v\otimes(x\wedge y)$. On primitive sums this is $j c_3 w$, since the extra term $b(x,y)v$ sums to zero.
 
-Now $w d=3\,\mathrm{id}$ and $w j=0$. Thus $P$ lands in $S$ and restricts to its identity. Invariance of both forms makes $P$ self-adjoint in characteristic two. In particular the product form restricts nondegenerately to $S$.
+Now $`w d=3\,\mathrm{id}`$ and $w j=0$. Thus $P$ lands in $S$ and restricts to its identity. Invariance of both forms makes $P$ self-adjoint in characteristic two. In particular the product form restricts nondegenerately to $S$.
 
 We also need the identity
 
 ```math
-\sum_{i<j} b_2(x,[a^i,a^j])[a_i,a_j]=0\qquad(x\in A).
+\sum_{i\lt j} b_2(x,[a^i,a^j])[a_i,a_j]=0\qquad(x\in A).
 ```
 
-The map on the left is equivariant. It is the bracket composed with its transpose for the determinant form on $\bigwedge^2 A$. By simplicity it suffices to test $x=e_1\wedge e_2$. Take the twelve root vectors and any basis of the diagonal two-space. The terms with one diagonal vector sum to zero because the diagonal weight functional pairs with itself under the inverse alternating form on this two-space. More explicitly, if $[h,x]=\alpha(h)x$, this coefficient is $\sum_h\alpha(h)\alpha(h^*)$ for dual diagonal bases. Of the pairs of root vectors, only the following unordered pairs can contribute, by weight.
+The map on the left is equivariant. It is the bracket composed with its transpose for the determinant form on $\bigwedge^2 A$. By simplicity it suffices to test $x=e_1\wedge e_2$. Take the twelve root vectors and any basis of the diagonal two-space. The terms with one diagonal vector sum to zero because the diagonal weight functional pairs with itself under the inverse alternating form on this two-space. More explicitly, if $[h,x]=\alpha(h)x$, this coefficient is $`\sum_h\alpha(h)\alpha(h^*)`$ for dual diagonal bases. Of the pairs of root vectors, only the following unordered pairs can contribute, by weight.
 
 ```math
 (e_1\wedge e_3,e_2\wedge f_3),\qquad
@@ -175,9 +175,9 @@ The image is totally isotropic. For $v,w'\in V$ the coefficient obtained by pair
 =\sum_r b(v,a_r w') b_2(a^r,[a^i,a^j]).
 ```
 
-This follows from $P^*=P=P^2$ and invariance. For fixed $r$ these coefficients in $i,j$ are alternating. In the other tensor factor the two ordered terms for $i,j$ and $j,i$ therefore combine to the action of $[a_i,a_j]$, since the $D_a$ are self-adjoint and $D$ is a Lie action. The bracket identity with $x=a^r$ now gives $F^*F=0$.
+This follows from $`P^*=P=P^2`$ and invariance. For fixed $r$ these coefficients in $i,j$ are alternating. In the other tensor factor the two ordered terms for $i,j$ and $j,i$ therefore combine to the action of $[a_i,a_j]$, since the $D_a$ are self-adjoint and $D$ is a Lie action. The bracket identity with $x=a^r$ now gives $`F^*F=0`$.
 
-Write $W_0$ for the complementary sum of blocks to $S$ in $W$. The two summands are orthogonal by self-duality of $S$ and absence of maps between distinct blocks. The image $U=F(E)$ lies in $W_0$, and $U\subset U^\perp$ there. The induced surjection $W_0\to U^*$ splits over $N_C$ by projectivity. The inclusion $U\to U^\perp$ splits over $N_C$ by injectivity. Since $E$ is self-dual, Krull–Schmidt gives
+Write $W_0$ for the complementary sum of blocks to $S$ in $W$. The two summands are orthogonal by self-duality of $S$ and absence of maps between distinct blocks. The image $U=F(E)$ lies in $W_0$, and $U\subset U^\perp$ there. The induced surjection $`W_0\to U^*`$ splits over $N_C$ by projectivity. The inclusion $U\to U^\perp$ splits over $N_C$ by injectivity. Since $E$ is self-dual, Krull–Schmidt gives
 
 ```math
 U^\perp/U\simeq P_k\qquad\text{over }N_C .
