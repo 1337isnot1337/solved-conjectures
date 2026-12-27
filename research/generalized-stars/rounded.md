@@ -7,7 +7,7 @@ and for four-cliques in a triple system with pair degrees at most five.
 Every optimizer in either problem comes from deleting one point of a
 Steiner system $`S(2,7,49)`$.
 
-See also [equality for all remainders](residues.md), [higher host ranks](ranks.md), [large orders](asymptotic.md) and the [pair correction](pairs.md).
+See also [equality for all remainders](residues.md), [higher host ranks](ranks.md), [the sharp vertex degree range](sharp.md), [large orders](asymptotic.md) and the [pair correction](pairs.md).
 
 ## The rounded bound
 
