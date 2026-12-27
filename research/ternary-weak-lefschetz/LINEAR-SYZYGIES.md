@@ -2,7 +2,9 @@
 
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026 · [Issue 3223](https://github.com/1337isnot1337/solved-conjectures/issues/3223)
 
-**Research draft, awaiting independent review.** The result below applies in unbounded socle degree. It is a sufficient condition in the [compressed reduction](https://arxiv.org/pdf/1302.5742#page=4) of [Migliore and Zanello, Question 3.8](https://arxiv.org/pdf/0803.3413#page=10). It leaves the unrestricted question open.
+**Earlier work.** This theorem was already public in aadrianvv’s [GENERATOR-COUNTS](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/GENERATOR-COUNTS.md), committed on 14 December 2026. We found that file after writing this note.
+
+**Research draft.** The result below applies in unbounded socle degree. It is a sufficient condition in the [compressed reduction](https://arxiv.org/pdf/1302.5742#page=4) of [Migliore and Zanello, Question 3.8](https://arxiv.org/pdf/0803.3413#page=10). It leaves the unrestricted question open.
 
 **Theorem.** Let $`A=S/I`$ be a standard graded Artinian Gorenstein quotient of $`S=\mathbf k[x_0,x_1,x_2]`$ in characteristic zero, of socle degree $`2d-1`$ with $`d\ge2`$ and $`I_{d-1}=0`$. Write $`s`$ for the dimension of the vector space of linear syzygies on a basis of $`I_d`$. If $`s\ge d-2`$ then $`A`$ has the weak Lefschetz property. Equivalently the sufficient condition is that $`I`$ have at least $`2d-1`$ minimal generators in total.
 
