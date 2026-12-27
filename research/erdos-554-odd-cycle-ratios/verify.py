@@ -171,7 +171,49 @@ def five_cycle_check():
     print(f"{graphs} labelled C5-free graphs, {triangles} with triangles")
 
 
+def alternating_records():
+    """Check Section 2 by direct enumeration on two variable-width alphabets."""
+    for widths in ((4, 2, 2), (2, 3, 2)):
+        alphabets = [range(w) for w in widths]
+        words = list(product(*alphabets))
+        bit = {word: 1 << i for i, word in enumerate(words)}
+        prefixes = [prefix for depth in range(len(widths))
+                    for prefix in product(*alphabets[:depth])]
+        options = [alphabets[len(prefix)] for prefix in prefixes]
+        # Play each possible deterministic rule. Passing cannot help, since
+        # the next stage always has fresh guesses, whatever happened earlier.
+        possible = bytearray(1 << len(words))
+        strategies = 0
+        for values in product(*options):
+            guess = dict(zip(prefixes, values))
+            mask = sum(bit[w] for w in words if any(
+                guess[w[:b]] == x for b, x in enumerate(w)))
+            possible[mask] = 1
+            strategies += 1
+        # A rule that wins on a set of words also wins on any sublist.
+        for mask in range(len(possible) - 1, 0, -1):
+            if possible[mask]:
+                for flag in bit.values():
+                    possible[mask & ~flag] = 1
+
+        def trees(prefix):
+            if len(prefix) == len(widths):
+                return [bit[prefix]]
+            children = [trees(prefix + (x,)) for x in alphabets[len(prefix)]]
+            return [a | b for left, right in combinations(children, 2)
+                    for a in left for b in right]
+
+        obstructions = trees(())
+        require(len(obstructions) == len(set(obstructions)))
+        require(all(t.bit_count() == 2 ** len(widths) for t in obstructions))
+        for mask, win in enumerate(possible):
+            require(bool(win) == all(mask & t != t for t in obstructions))
+        print(f"{widths}, {strategies} strategies, {len(obstructions)} trees, "
+              f"{len(possible)} lists, {possible.count(0)} losing")
+
+
 if __name__ == "__main__":
+    alternating_records()
     print(f"{small_lists()} nonempty lists checked")
     pairs, triples, adaptive = coloring()
     print(f"108 histories, {pairs} pairs, {triples} triples, {adaptive} adaptive edges")
