@@ -24,7 +24,7 @@ Fix $`\mathcal G`$. Constants $`A,A_0,e_0,C,K,B`$ depend only on $`\mathcal G`$,
 
 For a measure $`\nu`$ on a finite set we write $`\nu(v)`$ for $`\nu(\{v\})`$. All measures are finite and nonnegative.
 
-**Lemma 1.** There are constants $`A,A_0\ge1`$ such that the following holds. Let $`F\in\mathcal G`$ and let $`\nu`$ be a measure on $`V(F)`$ with $`\nu(v)\lt\nu(V(F))/A_0`$ for every vertex $`v`$. Then there are closed intervals $`I_v\subseteq[0,1]`$ for $`v\in V(F)`$, possibly single points, such that
+**Lemma 1.** There are constants $`A,A_0\ge1`$ such that the following holds. Let $`F\in\mathcal G`$ be nonempty and let $`\nu`$ be a measure on $`V(F)`$ with $`\nu(v)\lt\nu(V(F))/A_0`$ for every vertex $`v`$. Then there are closed intervals $`I_v\subseteq[0,1]`$ for $`v\in V(F)`$, possibly single points, such that
 
 * (a) $`I_u\cap I_v\ne\emptyset`$ for every edge $`uv`$,
 * (b) $`\sum_v|I_v|^2\le A^2`$,
@@ -37,7 +37,7 @@ Let $`\varphi(x)=\min\{1,\max\{0,4x-5\}\}`$ and $`I_v=\{\varphi(|y|):y\in D_v\}`
 *Proof for general classes.* Let $`h\ge3`$ be such that $`K_h\notin\mathcal G`$. We only use that $`F`$ has no $`K_h`$ minor. Adding an edge between two components does not create such a minor, so let $`F`$ be connected. Let $`\nu(V(F))=1`$. For $`\omega:V(F)\to[0,\infty)`$ let $`d_\omega`$ be the shortest-path pseudometric in which an edge $`uv`$ has length $`\frac12(\omega(u)+\omega(v))`$. Constants $`c_1,c_2,\dots`$ depend only on $`h`$. We use two results.
 
 * *Spreading weights* (Kelner, Lee, Price and Teng, [*Metric uniformization and spectral bounds for graphs*](https://arxiv.org/pdf/1008.3594), Theorem 2.4 with Corollaries 3.6 and 4.2, as in the proof of Theorem 5.1). Let $`F'`$ be a $`K_h`$-minor-free graph with $`m\ge c_1`$ vertices and let $`q=\lfloor m/4\rfloor`$. There is $`\omega:V(F')\to[0,\infty)`$ with $`\sum_v\omega(v)^2=1`$ such that for every set $`S`$ of $`q`$ vertices the average over $`(x,y)\in S^2`$ of the least $`\omega`$-weight of a path from $`x`$ to $`y`$, with both ends counted, is at least $`c_2>0`$.
-* *Padded partitions* (Klein, Plotkin and Rao, in the form of [Theorem 2.1 of the same paper](https://arxiv.org/pdf/1008.3594#page=8)). There is $`c_3\ge1`$ such that for every connected $`K_h`$-minor-free graph $`F'`$, every shortest-path pseudometric $`d`$ on it and every $`\Delta>0`$ there is a partition of $`V(F')`$ into clusters of $`d`$-diameter at most $`\Delta`$ for which at least half of the vertices $`x`$ are *padded*: the ball $`\{y:d(x,y)\le\Delta/c_3\}`$ lies in the cluster of $`x`$.
+* *Padded partitions* (Klein, Plotkin and Rao, in the form of [Theorem 2.1 of the same paper](https://arxiv.org/pdf/1008.3594#page=8)). There is $`c_3\ge1`$ such that for every connected $`K_h`$-minor-free graph $`F'`$, every shortest-path pseudometric $`d`$ on it and every $`\Delta>0`$ there is a partition of $`V(F')`$ into clusters of $`d`$-diameter at most $`\Delta`$ for which at least half of the vertices $`x`$ are *padded*: the ball $`\{y:d(x,y)\le\Delta/c_3\}`$ lies in the cluster of $`x`$. The source states this for graphs without a $`K_{h,h}`$ minor. This applies because $`K_{h,h}`$ has a $`K_h`$ minor.
 
 To pass from the counting measure to $`\nu`$, let $`M`$ be an integer with $`M\ge100|V(F)|`$, and let $`F'`$ be the graph $`F`$ in which every vertex $`v`$ gets $`\lfloor M\nu(v)\rfloor`$ new neighbours of degree one, the *leaves* of $`v`$. It has no $`K_h`$ minor. The number of leaves is between $`0.99M`$ and $`M`$. So $`m=|V(F')|`$ satisfies $`0.99M\le m\le1.01M`$. Let $`M`$ be so large that $`m\ge c_1`$ and $`q\ge0.24M`$, and take $`\omega`$ as above.
 
@@ -129,9 +129,9 @@ A cut from round $`i`$ is used in round $`j\ge i`$ through the sets $`S_c(j-i)`$
 **Processing a region** $`V\in\mathcal V_{j-1}`$ in round $`j`$.
 
 1. Let $`V'=V\setminus(\Phi_j\cup\Lambda_j)`$, with $`\Phi_j`$ and $`\Lambda_j`$ taken at the beginning of round $`j`$.
-2. Start with the set $`V'`$. As long as there is a set $`U`$ with $`\nu_j(U)>K`$, make a cut $`c`$ with $`U_c=U`$ and replace $`U`$ by the two sets $`U_c^-`$ and $`U_c^+`$. The measure $`\nu_j`$ and the cut are described below. The sets with $`\nu_j(U)\le K`$ that remain are put into $`\mathcal V_j`$.
+2. Start with the set $`V'`$. As long as there is a set $`U`$ with $`\nu_j(U)>K`$, make a cut $`c`$ with $`U_c=U`$ and replace $`U`$ by the two sets $`U_c^-`$ and $`U_c^+`$. The measure $`\nu_j`$ and the cut are described below. The sets with $`\nu_j(U)\le K`$ that remain are put into $`\mathcal V_j`$. Empty sets are discarded.
 
-The sets that occur in step 2 form a binary tree, the *cut tree* of $`V`$. Its root is $`V'`$, its inner nodes are the sets $`U_c`$, and its leaves are the regions of round $`j`$ inside $`V`$.
+The sets that occur in step 2 form a binary tree, the *cut tree* of $`V`$. Its root is $`V'`$, its inner nodes are the sets $`U_c`$, and its leaves are the regions of round $`j`$ inside $`V`$. A set that is not changed in a round is a region of two rounds. We treat regions of different rounds as different objects, even if they are equal as sets.
 
 **The measures.** For $`i\le j`$ let
 ```math
@@ -151,7 +151,7 @@ A single vertex $`v`$ has $`\nu_i(v)\le10`$, because $`D_j\le n`$, $`d_v\le\sqrt
 * (C1) $`|S_\theta(k)|\le4Ap_k\sqrt{|U|}`$.
 * (C2) The sum of $`d_v`$ over all $`v\in S_\theta(k)`$ with $`d_v\lt\tau_{i+k}`$ is at most $`4Ap_kM_U(\tau_{i+k})^{1/2}`$.
 * (C3) At most $`4Ap_kN_U(\tau_{i+k})^{1/2}`$ vertices $`v\in S_\theta(k)`$ have $`d_v\ge\tau_{i+k}`$.
-* (C4) $`\sum_{k\ge1}|P_\theta(k)|\le20s\gamma_i|U|`$, and $`|X_\theta|\le5(4s+2)A^2/\gamma_i`$ if $`i\lt s`$. If $`i=s`$, then $`X_\theta=\emptyset`$.
+* (C4) If $`i\lt s`$, then $`\sum_{k\ge1}|P_\theta(k)|\le20s\gamma_i|U|`$ and $`|X_\theta|\le5(4s+2)A^2/\gamma_i`$. If $`i=s`$, then $`X_\theta=\emptyset`$ and there are no sets $`P_\theta(k)`$.
 
 Let $`X_c`$ consist of $`X_\theta`$ and the vertices in (C3) for all $`k`$. Let $`S_c(k)=S_\theta(k)\setminus X_c`$, $`P_c(k)=P_\theta(k)\setminus X_c`$ and $`U_c^\pm=U^\pm\setminus X_c`$, and keep the depths. This is the cut $`c`$. By construction
 ```math
@@ -200,15 +200,15 @@ For $`W\in\mathcal V_s`$ let $`W^*\in\mathcal V_{s-1}`$ be the region that conta
 
 Let $`v\in\Phi_j(V)`$ and $`j\lt s`$. Then $`v\in S_c(j-i)`$ for a cut $`c`$ from a round $`i\le j`$. We claim that $`W\subseteq U_c`$. If $`i\lt j`$, this follows from Lemma 5 as before. Let $`i=j`$. Then $`U_c`$ and $`W`$ are nodes of the cut tree of $`V`$. If $`W\not\subseteq U_c`$, then they are disjoint, because $`W`$ is a leaf. So there is a cut $`c'`$ in this tree such that $`U_c`$ and $`W`$ are contained in different sets $`U_{c'}^\pm`$. By Lemma 2(b), $`u`$ and $`v`$ are not adjacent, a contradiction. So $`W\subseteq U_c`$ in both cases. By Lemma 5, $`u`$ has depth more than $`2(j-i)`$ with respect to $`c`$, and by Lemma 2(c) it has depth at most $`2(j-i)+2`$. So $`u\in P_c(j+1-i)\cup S_c(j+1-i)\subseteq\Lambda_{j+1}\cup\Phi_{j+1}`$.
 
-(c) Let $`v\notin X\cup W`$ be adjacent to $`u\in W`$. Suppose first that $`v\notin V`$. Then $`j\ge2`$, and (c) for $`j-1`$ gives $`v\in\Phi_{j-1}(V^*)`$. By (b) for $`j-1`$ we have $`u\in\Phi_j\cup\Lambda_j`$. These sets were removed from $`V`$ in step 1 (the cuts of round $`j-1`$ or earlier are all made before round $`j`$), a contradiction to $`u\in W`$. So $`v\in V`$. By the construction, $`V\setminus X`$ is the union of $`\Phi_j(V)`$, $`\Lambda_j(V)`$ and the regions of round $`j`$ inside $`V`$. By (b), $`v\notin\Lambda_j(V)`$. If $`v`$ is in another region of round $`j`$ inside $`V`$, then some cut separates the two regions, which contradicts Lemma 2(b). So $`v\in\Phi_j(V)`$. ∎
+(c) Let $`v\notin X\cup W`$ be adjacent to $`u\in W`$. Suppose first that $`v\notin V`$. Then $`j\ge2`$, and (c) for $`j-1`$ gives $`v\in\Phi_{j-1}(V^*)`$. By (b) for $`j-1`$ we have $`u\in\Phi_j\cup\Lambda_j`$. These sets were removed from $`V`$ in step 1 (the cuts of round $`j-1`$ or earlier are all made before round $`j`$), a contradiction to $`u\in W`$. So $`v\in V`$. By the construction, every vertex of $`V`$ outside $`X`$ is in $`\Phi_j(V)`$, in $`\Lambda_j(V)`$ or in a region of round $`j`$ inside $`V`$. By (b), $`v\notin\Lambda_j(V)`$. If $`v`$ is in another region of round $`j`$ inside $`V`$, then some cut separates the two regions, which contradicts Lemma 2(b). So $`v\in\Phi_j(V)`$. ∎
 
-**The tree.** The nodes are the regions $`V\in\mathcal V_0\cup\dots\cup\mathcal V_s`$ with bags $`\beta(V)`$ and one node for each component $`Q`$ of a graph $`G[\Lambda_j(V)\setminus\beta(V)]`$ with $`V\in\mathcal V_{j-1}`$, $`1\le j\le s`$, or $`G[W\setminus\beta(W)]`$ with $`W\in\mathcal V_s`$. The bag of the latter node is $`V(Q)`$. The parent of a region $`V\in\mathcal V_j`$ with $`j\ge1`$ is the region of round $`j-1`$ that contains it, and the parent of $`Q`$ is the region $`V`$ or $`W`$ from which it comes. The root is $`V(G_0)`$.
+**The tree.** The nodes are the regions of the rounds $`0,\dots,s`$ with bags $`\beta(V)`$ and one node for each component $`Q`$ of a graph $`G[\Lambda_j(V)\setminus\beta(V)]`$ with $`V\in\mathcal V_{j-1}`$, $`1\le j\le s`$, or $`G[W\setminus\beta(W)]`$ with $`W\in\mathcal V_s`$. The bag of the latter node is $`V(Q)`$. The parent of a region $`V\in\mathcal V_j`$ with $`j\ge1`$ is the region of round $`j-1`$ that contains it, and the parent of $`Q`$ is the region $`V`$ or $`W`$ from which it comes. The root is the region $`V(G_0)`$ of round $`0`$. Bags may be empty.
 
 **Lemma 7.** This is a tree-partition of $`G-X`$, and the bags of the nodes $`Q`$ have at most $`\sqrt n`$ vertices.
 
-*Proof.* The last statement holds because $`Y(V)\subseteq\beta(V)`$. A set $`V\in\mathcal V_{j-1}`$ with $`j\le s`$ is, up to vertices of $`X`$, the disjoint union of $`\beta(V)`$, the bags of the components $`Q`$ that come from $`V`$, and the regions of round $`j`$ inside $`V`$, by Lemma 6(a). So the bags partition $`V(G)\setminus X`$.
+*Proof.* The last statement holds because $`Y(V)\subseteq\beta(V)`$. Let $`V\in\mathcal V_{j-1}`$ with $`j\le s`$. Up to vertices of $`X`$, the set $`V`$ is the disjoint union of $`\beta(V)`$, the bags of the components $`Q`$ that come from $`V`$, and the regions of round $`j`$ inside $`V`$, by Lemma 6(a). So the bags partition $`V(G)\setminus X`$.
 
-Let $`uv`$ be an edge of $`G-X`$. Let $`V`$ be the smallest region that contains both ends. (The region $`V(G_0)`$ contains them.) If $`V\in\mathcal V_s`$, then $`u`$ and $`v`$ are in $`\beta(V)`$ or in components that come from $`V`$. Since different components are not adjacent, the edge is allowed. Let $`V\in\mathcal V_{j-1}`$ with $`j\le s`$. If neither end is in a region of round $`j`$, then the ends are in $`\beta(V)`$ or in components from $`V`$, and the edge is allowed as before. Let $`u\in W\in\mathcal V_j`$. By the choice of $`V`$, $`v\notin W`$. By Lemma 6(c), $`v\in\Phi_j(V)\subseteq\beta(V)`$. So $`u\in W\cap N(\beta(V))\subseteq\beta(W)`$, and $`W`$ is a child of $`V`$. ∎
+Let $`uv`$ be an edge of $`G-X`$. Let $`V`$ be the region of the latest round that contains both ends. (The region $`V(G_0)`$ of round $`0`$ contains them, and the regions of one round are disjoint.) If $`V\in\mathcal V_s`$, then $`u`$ and $`v`$ are in $`\beta(V)`$ or in components that come from $`V`$. Since different components are not adjacent, the edge is allowed. Let $`V\in\mathcal V_{j-1}`$ with $`j\le s`$. If neither end is in a region of round $`j`$, then the ends are in $`\beta(V)`$ or in components from $`V`$, and the edge is allowed as before. Let $`u\in W\in\mathcal V_j`$. By the choice of $`V`$, $`v\notin W`$. By Lemma 6(c), $`v\in\Phi_j(V)\subseteq\beta(V)`$. So $`u\in W\cap N(\beta(V))\subseteq\beta(W)`$, and $`W`$ is a child of $`V`$. ∎
 
 ## 5. Counting
 
@@ -268,7 +268,7 @@ So $`|X|\le C\sqrt n`$.
 * The part of $`\Phi_i(V)`$ in the front at the beginning of round $`i`$ has at most $`K\sqrt n`$ vertices, because $`\eta_{i-1,i}=1`$. (For $`i=1`$ it is empty.)
 * The cuts $`c`$ made in $`V`$ in round $`i`$ have by (C1) and Lemma 8(b) together at most $`C\sqrt{\nu_i(V')|V'|}`$ vertices in the sets $`S_c(0)`$. Since $`\lambda_{i-1,i-1}=1`$, we have $`D_{i-1}|V|/n\le\nu_{i-1}(V)\le K`$. With (5) the bound is at most $`C\sqrt{4KLD_{i-1}\cdot Kn/D_{i-1}}\le C\sqrt n`$.
 * By (C4), Lemma 8(c) and (5), all sets $`P_c(k)`$ of all cuts of round $`i'\le s-1`$ have together at most $`20s\gamma_{i'}\cdot C(\log n)n`$ vertices. Since $`\gamma_{i'}\le n^{1/8-9/20}`$, the sets $`\Lambda_i`$ have at most $`Cs^2(\log n)n^{27/40}\le n^{3/4}`$ vertices for large $`n`$. So $`|Y(V)|\le Cn^{3/4}/n^{1/4}=C\sqrt n`$ by Lemma 3.
-* Let $`i\ge2`$. By Lemma 6(c), every edge between $`V`$ and $`\beta(V^*)`$ has an end in $`\Phi_{i-1}(V^*)`$. The number of these edges is $`E_{i-1}(V)\le K\sqrt n`$. So $`|V\cap N(\beta(V^*))|\le K\sqrt n`$.
+* Let $`i\ge2`$. By Lemma 6(c), every edge between $`V`$ and $`\beta(V^*)`$ has an end in $`\Phi_{i-1}(V^*)`$. The number of these edges is at most $`E_{i-1}(V)\le K\sqrt n`$. So $`|V\cap N(\beta(V^*))|\le K\sqrt n`$.
 
 Finally let $`W\in\mathcal V_s`$. Then $`\nu_s(W)\le K`$, so $`|W|\le Kn/D_s=Kn^{3/4}`$ and $`E_s(W)\le K\sqrt n`$. As before, $`|\beta(W)|\le C|W|/n^{1/4}+K\sqrt n\le C\sqrt n`$. By Lemma 7, all other bags have at most $`\sqrt n`$ vertices. This proves Theorem 2. ∎
 
