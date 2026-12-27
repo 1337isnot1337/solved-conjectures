@@ -1443,6 +1443,8 @@ Run these standard-library checks from the repository root with assertions enabl
 
 ```sh
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power_prefix.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
@@ -1451,7 +1453,7 @@ python3 -I -B results/erdos-357-distinct-consecutive-sums/check_prime_windows.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_short.py
 ```
 
-The Lean module [`Erdos357Greedy.lean`](../lean/Conjectures/Erdos357Greedy.lean) proves the greedy-sequence theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-357-distinct-consecutive-sums/FORMALIZATION.md). The scripts test conflict lists, block congruences, perturbation slopes, exact floors of perturbed cubic marks, 2-adic rounding, greedy rejections, prime-power congruences and exponential floors. See the [local proof audit](../results/erdos-357-distinct-consecutive-sums/local-review.md) for the two short-sum checks. The asymptotic results use written arguments. See the [finite audit](../results/erdos-357-distinct-consecutive-sums/lower-review.md), [block audit](../results/erdos-357-distinct-consecutive-sums/block-review.md) and [sequence audit](../results/erdos-357-distinct-consecutive-sums/sequence-review.md).
+The Lean module [`Erdos357Greedy.lean`](../lean/Conjectures/Erdos357Greedy.lean) proves the greedy-sequence theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-357-distinct-consecutive-sums/FORMALIZATION.md). The [power bound checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-review.md) compare sorted positive differences, test the cuts between rows and exclude collisions with an old mark in a fixed interval. The other scripts test conflict lists, block congruences, perturbation slopes, exact floors of perturbed cubic marks, 2-adic rounding, greedy rejections, prime-power congruences and exponential floors. See the [local proof audit](../results/erdos-357-distinct-consecutive-sums/local-review.md) for the two short-sum checks. The asymptotic results use written arguments. See the [finite audit](../results/erdos-357-distinct-consecutive-sums/lower-review.md), [block audit](../results/erdos-357-distinct-consecutive-sums/block-review.md) and [sequence audit](../results/erdos-357-distinct-consecutive-sums/sequence-review.md).
 
 ## Erdős essential-component conjecture
 

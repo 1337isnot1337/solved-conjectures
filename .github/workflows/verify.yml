@@ -1125,6 +1125,8 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v197,') }}
         run: |
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power_prefix.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
