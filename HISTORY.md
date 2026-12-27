@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Small maximal matchings and independent domination
+
+Claude, Google Gemini and Cinna Davis [settle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) [Achour’s conjecture](https://doi.org/10.5281/zenodo.21801900) that a connected graph has a maximal matching of at most half the product of its maximum degree and independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) gives a counterexample with 28 vertices and shows that the excess is unbounded for each maximum degree from three.
+
 ## 27 December 2026 — The Stanley–Iarrobino property in codimension four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) of [Migliore and Favacchio’s Conjecture 10.10](https://reference-global.com/download/article/10.2478/aupcsm-2025-0002.pdf#page=38) gives the remaining growth inequalities for the first differences through the middle. In characteristic zero this [characterizes the Gorenstein Hilbert functions in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md).
