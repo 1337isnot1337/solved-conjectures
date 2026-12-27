@@ -260,11 +260,11 @@ here are bounded.
 Set $`Z=\phi-(M+m)/2`$. Testing at $`z=\pm p(0)`$ with Taylor's
 inequality gives $`|Z|\le A-|p|^2/2`$. The two positive semidefinite
 matrices $`I_2\pm H`$ have nonnegative determinants, so
-$`|\operatorname{tr}H|\le1+\det H`$. Integration by parts in expectation
+$`|\mathop{\mathrm{tr}}H|\le1+\det H`$. Integration by parts in expectation
 is justified as in (11). Hence
 
 ```math
-e=-\mathbb E[Z\operatorname{tr}H]
+e=-\mathbb E[Z\mathop{\mathrm{tr}}H]
 \le\mathbb E[(A-|p|^2/2)(1+\det H)]=A-e/2.
 ```
 
