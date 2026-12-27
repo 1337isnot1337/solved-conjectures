@@ -4705,6 +4705,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Gilboa–Hefetz comparison for rainbow bicliques
+
+The Lean module [`GilboaHefetzDegree.lean`](../lean/Conjectures/GilboaHefetzDegree.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gilboa-hefetz-degree/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

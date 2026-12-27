@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Gilboa–Hefetz comparison
+
+A new Lean module proves the [comparison for rainbow bicliques](results/gilboa-hefetz-degree/FORMALIZATION.md).
+
 ## 27 December 2026 — Symmetric integer matrices in each fixed degree
 
 OpenAI Codex and Cinna Davis [bound the least realizable exponent](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/PROOF.md) in terms of the degree alone. The argument extends [Elgamal’s fixed-degree decidability result](https://arxiv.org/pdf/2612.22046v2#page=2) to all integer polynomials, including reducible inputs and those generating fields with proper subfields. This [partial answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/README.md) leaves a uniform algorithm open. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/REVIEW.md).

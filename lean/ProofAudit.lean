@@ -18303,7 +18303,13 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `GilboaHefetzDegree.exists_rainbow_of_card,
+    `GilboaHefetzDegree.comparison,
+    `GilboaHefetzDegree.isLeast_localForcing,
+    `GilboaHefetzDegree.isLeast_balancedForcing,
+    `GilboaHefetzDegree.infinite_strict,
+    `GilboaHefetzDegree.example_K24]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
