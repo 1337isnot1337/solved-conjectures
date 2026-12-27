@@ -19,7 +19,7 @@ class Triangle(NamedTuple):
     twice_mean: int
 
 N = 10**8
-C = 1380 * N // 1000
+C = 1370 * N // 1000
 UNIT = (N, N)
 ZERO = (0, 0)
 DIRECTION = (-N, N)
@@ -184,57 +184,121 @@ def split_fits(x, y, length):
     return min(x, y) > length - N and x+y > length
 
 
-def midpoint(x, y, separation):
-    # Upper bound for distance to the midpoint of two centres.
-    return (isqrt(max(0, 2*(x*x+y*y)-separation**2))+2)//2
+
+def extend(s, a, side, cap, target, blue):
+    """Test a split at radius s, with supported distance >= a from p."""
+    l, L = side
+    if not 0 < s <= l or not 2*max(L, blue) < target:
+        return False
+    x, X = l-s, L-s
+    delta = max(0, s-a)
+    g = N*delta//(C-N)+1
+    if (g > N or g+delta > s or X+g+delta > cap
+            or 2*L+2*g+delta >= target+g+extra(g)
+            or (s > N and 2*blue+g > target)):
+        return False
+    diff = max(0, isqrt((2*x+delta)*N)-isqrt(delta*N)-1)
+    r = 2*g+delta
+    return (2*s-delta)*diff**2 > N*r*(2*X+r)
 
 
-def covered(A, B, d):
-    """A first packing restricts the red support used in a second packing."""
-    z, lower, radii = (A.opposite, A.lower, A.radii)
-    l, L = z[0]
-    m, M = B.opposite[0]
-    first = lower + m + extra(lower+m)
-    second = l + m + extra(l+m)
-    E = [max(d[i][j][1]-z[i][0] for i in range(3)) for j in range(3)]
-    for k in (2, 1):
-        f = 3-k
-        for s in (N, 9*N//10, 8*N//10, 7*N//10):
-            if L-s > N:
-                continue
-            # Costs of the other red ball in the second packing.
-            free = [second-(d[f][j][1]+L-s) for j in (1, 2)]
-            if not split_fits(*free, M):
-                continue
-            for rate in (5, 10, 15, 20, 30, 40, 50):
-                eps = N*rate//100
-                # Test adding a ball of radius eps on the red side.
-                t = first + extra(eps)
-                if t <= s+L+N:
-                    continue
-                caps = [min(t+eps-lower-E[j], t-s-d[k][j][1])
-                        for j in (1, 2)]
-                if not split_fits(*caps, M):
-                    continue
-                # The supported part of the k-ball now lies in three lenses.
-                available = []
-                for j in (1, 2):
-                    upper = 0
-                    for i in (0, 1, 2):
-                        r = radii[i]+eps
-                        bound = d[i][j][1]+r
-                        if i != k:
-                            distance = z[3-i-k][0]
-                            if distance > s+r:
-                                continue
-                            bound = min(bound, midpoint(d[i][j][1], d[k][j][1], distance)
-                                        + midpoint(r, s, distance))
-                        upper = max(upper, bound)
-                    available.append(min(free[j-1], second-min(upper, d[k][j][1]+s)))
-                if split_fits(*available, M):
+def split(A, B, d):
+    """Use one endpoint of a nearly diametral pair to extend an edge."""
+    M = B.opposite[0][1]
+    R = B.lower
+    E = [max(d[i][j][1]-B.opposite[j][0] for j in range(3)) for i in range(3)]
+    V = [max(N, min(d[i][j][0]-B.radii[j] for j in range(3))) for i in range(3)]
+    for k, side in enumerate(A.opposite):
+        l, L = side
+        h = extra(l+R)
+        for i, f in (((k+1)%3, (k+2)%3), ((k+2)%3, (k+1)%3)):
+            s = max(1, E[f]-h+1)
+            if s <= V[i] and extend(s, l+h-E[i], side, V[f], l+R+h, M):
+                return True
+
+    # Alternative opposite packing, variable radii at the blue children.
+    l, L = A.opposite[0]
+    m = B.opposite[0][0]
+    t = l+m+extra(l+m)
+    p, q = ((d[i][1][1], d[i][2][1]) for i in (1, 2))
+    def limit(row):
+        return min(t-M+N-max(row), t-(M+sum(row)+1)//2)
+    mixed = 2*t-M-max(p[0]+q[1], p[1]+q[0])
+    for first, second in ((p, q), (q, p)):
+        low = max(L-N, L-limit(second)+1)
+        hi = limit(first)
+        pivot = min(N, max(low, hi+L-mixed))
+        for s in (N, pivot, 9*N//10, 8*N//10, 7*N//10, 6*N//10, low):
+            if low <= s <= N:
+                a = min(hi, mixed-L+s)-1
+                if extend(s, a, A.opposite[0], N, t, M):
                     return True
-                # A larger enlargement gives no sharper support bound.
-                break
+    return False
+
+
+
+def far_bound(s, D, py, qy, pq):
+    """Lower bound on |z-q| if |z-p| <= s and |z-y| >= D."""
+    ans = max(0, D-qy, pq-s)
+    for a in range(1, 8):
+        b = 8-a
+        m = (isqrt(max(0, 8*b*py**2+8*a*qy**2-a*b*pq**2))+8)//8
+        square = (64*max(0, D-m)**2-8*b*s*s+a*b*pq**2)//(8*a)
+        if square > ans**2:
+            ans = isqrt(square)
+    return ans
+
+
+def marked(A, B, d):
+    """Force the first endpoint to be far from a specified blue child."""
+    l, L = A.opposite[0]
+    m, M = B.opposite[0]
+    t = l+m+extra(l+m)
+    R = A.lower
+    E = [max(d[i][j][1]-A.opposite[i][0] for i in range(3)) for j in range(3)]
+    for p in (2, 1):
+        f = 3-p
+        cap = max(N, min(d[f][j][0] for j in (1, 2))-N)
+        for j in (1, 2):
+            v = 3-j
+            py, fy = d[p][j][1], d[f][j][1]
+            for s in (N, 9*N//10, 8*N//10, 7*N//10, 6*N//10, N//2, 4*N//10):
+                if L-s > N:
+                    continue
+                # Both t-M and t-M-W are nondecreasing in both edge lengths.
+                W = max(d[f][v][1]+l-s, d[p][v][1]+s)
+                if W >= t-m+N:
+                    continue
+                D = min(t-m+N, 2*t-m-W)-1
+                if D < fy+l-s:
+                    continue
+                a = D-py
+                if a > s:
+                    return True
+                if a <= 0:
+                    continue
+                b = far_bound(s, D, py, fy, l)
+                if b > L+s:
+                    return True
+                g = min(a, (a+b-L)//2, cap+a-L)
+                if g > 0 and 2*L+s-a+2*g < L+m+g+extra(L+m+g):
+                    limit = t+extra(g)
+                    caps = [limit-max(d[f][k][1]+l-a, d[p][k][1]+s) for k in (1, 2)]
+                    if split_fits(*caps, m):
+                        return True
+                r = A.radii
+                if a <= r[p] or b <= r[f]:
+                    continue
+                o = far_bound(s, D, py, d[0][j][1], A.opposite[f][0])
+                eps = min(N, a-r[p], b-r[f], o-r[0])
+                if eps <= 0:
+                    continue
+                target = R+m+extra(R+m+eps)
+                if s+L+N >= target:
+                    continue
+                caps = [min(target+eps-R-E[k], target-s-d[p][k][1]) for k in (1, 2)]
+                if split_fits(*caps, m):
+                    return True
     return False
 
 
@@ -273,8 +337,11 @@ def verify():
         if five(A, B, d) or five(B, A, e):
             counts['other'] += 1
             continue
-        if covered(A, B, d) or covered(B, A, e):
-            counts['cover'] += 1
+        if split(A, B, d) or split(B, A, e):
+            counts['split'] += 1
+            continue
+        if marked(A, B, d) or marked(B, A, e):
+            counts['marked'] += 1
             continue
         box = r+s
         weights = (7, 8, 8, 5)*2

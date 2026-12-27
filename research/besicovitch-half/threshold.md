@@ -1,17 +1,17 @@
-# A candidate density threshold of 0.69 for planar rectifiability
+# A candidate density threshold of 0.685 for planar rectifiability
 
-This note concerns the threshold in [Besicovitch's problem](https://github.com/1337isnot1337/solved-conjectures/issues/3041). Take $`c=1.38`$ and $`h=c-1`$.
+This note concerns the threshold in [Besicovitch's problem](https://github.com/1337isnot1337/solved-conjectures/issues/3041). Take $`c=1.37`$ and $`h=c-1`$.
 
 **Research claim.** If a Borel set $`E`$ in the plane has finite Hausdorff length and
 
 ```math
 \liminf_{r\downarrow0}\frac{\mathcal H^1(E\cap B(x,r))}{2r}
-\ge \frac{c}{2}=0.69
+\ge \frac{c}{2}=0.685
 ```
 
 for $`\mathcal H^1`$-almost every $`x\in E`$, then $`E`$ is countably rectifiable. In fact the infimum of sufficient thresholds in [De Lellis, Glaudo, Massaccesi and Vittone, Definition 1.2](https://arxiv.org/pdf/2404.17536v2#page=2) is strictly below $`c/2`$. The conjectured threshold is $`1/2`$ with a strict pointwise inequality. That case remains open here.
 
-The proof checks arrangements of two roots and four children. It takes the four-child and triangle packings from [Yongxi Lin's analysis of the six-centre problem](https://github.com/CoolRmal/Besicovitchs-1-2/blob/8b0e98aa712374c96da7e619624f5b36ed8d5fd3/paper/six-point-constant.tex). We allow a radius above the root separation when its ball is disjoint from all the other balls. We also use one packing to restrict the portion of the support that can occur in another. We give the finite tests explicitly and check them independently of the classification in that paper.
+The proof checks arrangements of two roots and four children. It takes the four-child and triangle packings from [Yongxi Lin's analysis of the six-centre problem](https://github.com/CoolRmal/Besicovitchs-1-2/blob/8b0e98aa712374c96da7e619624f5b36ed8d5fd3/paper/six-point-constant.tex). We allow a radius above the root separation when its ball is disjoint from all the other balls. When these tests leave too much slack, we use a nearly diametral segment in the supported pieces. One endpoint supplies a new centre for a second packing. We give the finite tests explicitly and check them independently of the classification in that paper.
 
 ## Reduction to six points
 
@@ -32,7 +32,7 @@ c\sum_i r_i\ \le\ \max_{i,j}(|x_i-x_j|+r_i+r_j).
 
 To see this extension, let $`\eta_n`$ be the maximum displacement of the six points at the $`n`$th stage of normalization from their limits. Replace the radii by $`\max(0,r_i-2\eta_n)`$. Disjoint pairs stay disjoint. Count all the mass in balls of radius above one. In each other ball count only the mass on the corresponding side. These pieces are pairwise disjoint. The smaller balls miss the opposite side, and the leakage from each of them is at most $`4/n`$, by the leakage estimate on the ball of radius four at the red root. The larger balls still lie in the range of the lower bounds, since the gap was chosen less than one third of the original radius range. The mass of the union is bounded by its diameter. Passing to the limit proves (1), including the case of a zero radius.
 
-We show that some choice violates (1). Throughout, $`c>1.37`$. We use $`2hc>1`$, $`c^2>2(2-c)`$ and $`3c>4`$.
+We show that some choice violates (1). We use $`2hc>1`$, $`c^2>2(2-c)`$ and $`3c>4`$.
 
 ## Four children
 
@@ -96,57 +96,127 @@ The cross terms are short enough if $`u\lt t+G-E_i`$ and $`v\lt t+G-E_j`$. Impos
 
 Indeed the two strict upper bounds are positive. The sum of any two upper bounds, one per radius, exceeds $`t`$ whenever at least one of them is strict. Also $`V_i+V_j\ge 2\ge t`$. Thus the two intervals of permitted radii have a sum containing $`t`$, as required. Neither radius can exceed two. We try all three blue edges, then interchange colours for all the triangle tests.
 
-## Using one packing to bound the support in another
+## Splitting a ball at an endpoint of a long segment
 
-The next test needs one more point, whose location is unknown. We first constrain its possible positions with a packing. Then another packing can use a smaller diameter bound. This test uses only radii at most one.
-
-Let $`A`$ consist of all limits of red points on further subsequences of the normalized compact pairs. For any one point $`z\in A`$ we may include $`z`$ among the red centres in (1). Indeed take a subsequence realizing that limit before shrinking the radii. We only use points within distance two of the red root, so the same leakage estimate applies. We will also use the sharper observation that for a red ball with centre $`p_k`$ and radius $`s\le1`$, its cross term with a blue ball of radius $`v_j`$ can be replaced by
+Take any red edge $`p,f`$ of length $`l`$. On the blue side take the canonical triangle or the sibling edge. Write $`y_j,v_j`$ for the blue centres and radii. All blue radii are at most one. In the sibling case they add to the sibling distance $`M`$. Put $`R=\sum_j v_j`$ and $`T=c(l+R)`$. The blue diameter terms are at most $`2M`$. For each red point $`q`$ put
 
 ```math
-U_j+v_j,\qquad
-U_j\ge\sup\{|z-(e-w_j)|:z\in A,\ |z-p_k|\le s\}.
+V_q=\max\left(1,\min_j(|q-y_j|-v_j)\right).
 ```
 
-To justify this, count only the supported red and blue pieces as in (1). If the improved bound failed by a fixed positive amount along a subsequence, choose points in the two pieces witnessing that failure. The red points have a convergent subsequence with limit in the displayed set. The blue points are within $`v_j+o(1)`$ of the limiting blue centre. This contradicts the triangle inequality. There are only finitely many pairs of balls.
-
-We use the following elementary test twice. A blue pair of radii from zero to one, adding to $`M`$ and strictly less than $`x,y`$ respectively, exists if
-
-```math
-\min(x,y)>M-1,\qquad x+y>M.
-\tag{2}
-```
-
-This follows by intersecting $`[M-1,1]`$ with $`(M-y,x)`$.
-
-Fix $`k\in\{1,2\}`$ and $`L-1\le s\le1`$. Suppose some $`z\in A`$ at distance at most $`s`$ from $`p_k`$ has $`|z-p_i|\ge r_i+\varepsilon`$ for all three red indices, with $`0\lt\varepsilon\le1`$. Add its ball of radius $`\varepsilon`$ to the red triangle. Use the blue siblings with radii adding to $`M`$. Put $`T=c(R+M)+h\varepsilon`$. The target is $`T+\varepsilon`$. The new within-colour terms are short if $`s+L+1\lt T`$. The cross terms are short if the blue radii are strictly below the respective bounds
-
-```math
-\min\bigl(T+\varepsilon-R-E_j,\ T-s-d_{kj}\bigr)
-\quad(j=1,2).
-```
-
-If these tests pass, using (2), the hypothetical $`z`$ would violate (1). Thus every supported point of the closed $`s`$-ball about $`p_k`$ lies in one of the three closed balls with centres $`p_i`$ and radii $`r_i+\varepsilon`$.
-
-For the resulting intersection of two balls with centres $`p_i,p_k`$ and respective radii $`a,s`$, use the bound
+Take nonnegative red radii $`s,x`$ with $`s+x=l`$ and a number $`\delta\ge0`$. Assume
 
 ```math
 \begin{aligned}
-|z-(e-w_j)|&\le F(d_{ij},d_{kj},b)+F(a,s,b),
-\\ F(x,y,b)&=\tfrac12\sqrt{2x^2+2y^2-b^2},
-\qquad b=|p_i-p_k|.
+2\max(l,M)&<T,\\
+|p-y_j|+s+v_j&\le T+\delta,\\
+|f-y_j|+x+v_j&<T
 \end{aligned}
 ```
 
-This is the triangle inequality through the midpoint, followed by the parallelogram identity. We can omit an intersection if $`a+s\lt b`$. Otherwise take the minimum with the two triangle bounds $`d_{ij}+a`$ and $`d_{kj}+s`$. Taking the maximum over the three intersections gives an upper bound $`U_j`$.
-
-Finally put radius $`s`$ at $`p_k`$ and $`L-s`$ at the other red child $`p_f`$. Choose blue sibling radii adding to $`M`$ again. Test (2) with the two bounds
+for all blue indices. If there is a number $`g>0`$ such that
 
 ```math
-c(L+M)-\max\bigl(U_j,d_{fj}+L-s\bigr)
-\quad(j=1,2).
+\begin{aligned}
+hg&>\delta,\qquad g\le1,\qquad g+\delta\le s\le V_p,\qquad x+g+\delta\le V_f,\\
+2l+2g+\delta&<T+cg,\qquad 2M+g\le T\ \text{if } s>1,\\
+(2s-\delta)(\sqrt{2x+\delta}-\sqrt{\delta})^2
+&>(2g+\delta)(2x+2g+\delta),
+\end{aligned}
 ```
 
-If it passes, every term in the improved diameter bound is too short. We try the same argument with colours reversed.
+then this arrangement is impossible.
+
+Use the balls in the normalized compact pairs, shrinking them as before. For a radius above one count the mass in the union of the compact pieces. Its leakage is bounded using a ball of radius five about the red root. For a radius at most one count only mass in the corresponding compact piece. The caps ensure that the counted pieces are disjoint. Their union has mass at least $`T-o(1)`$. In particular it has diameter at least that large. Only pairs involving $`p`$ and a blue ball can reach this limit. Taking endpoints of nearly diametral pairs along a further subsequence gives a point $`z`$ of one of the limiting sides and a blue index $`j`$ with
+
+```math
+|z-p|\le s,\qquad |z-y_j|\ge T-v_j=:D,\qquad |z-p|\ge s-\delta.
+```
+
+We claim $`|z-f|>x+2g+\delta`$. For $`0<t<1`$ set $`m=(1-t)p+tf`$. The two cross bounds and the triangle inequality give
+
+```math
+|z-m|\ge (1-t)(s-\delta)+tx .
+```
+
+Indeed $`|m-y_j|\le(1-t)(D-s+\delta)+t(D-x)`$. The identity for a weighted mean now gives
+
+```math
+\begin{aligned}
+|z-f|^2
+&=\frac{|z-m|^2-(1-t)|z-p|^2}{t}+(1-t)l^2\\
+&\ge x^2+(1-t)(2s-\delta)(2x+\delta)
+-\frac{1-t}{t}(2s-\delta)\delta .
+\end{aligned}
+```
+
+The strict test implies $`x>0`$. Choose $`t=\sqrt{\delta/(2x+\delta)}`$, taking the limit as $`t`$ tends to zero when $`\delta=0`$. This proves the claim.
+
+Give $`p,f,z`$ radii $`s-g-\delta,x+g+\delta,g`$ respectively. The three balls are disjoint by the claim and the lower bound on $`|z-p|`$. They have radii at most two since the first two add to $`l\le2`$. If $`s\le1`$ the marked point $`z`$ comes from the red compact set. If $`s>1`$, use $`2M+g\le T`$ to see that for every blue index $`i`$,
+
+```math
+|z-y_i|\ge T-v_j-|y_j-y_i|\ge v_i+g.
+```
+
+Thus the ball at $`z`$ can always be counted. The caps still apply to the two other red balls. All centres stay in a bounded region, so the leakage used for the new balls still tends to zero. The new within-side terms are at most $`\max(2M,2l+2g+\delta)`$, since $`|z-f|\le s+l`$. Each cross term increases by at most $`g+\delta`$ relative to $`T`$, using $`|z-y_i|\le s+|p-y_i|`$. All terms are strictly below $`T+cg`$, contradicting the mass bound for the new packing.
+
+### Choosing the parameters
+
+Use the same grid of scale $`N`$ as for the four-child and triangle tests. The checker chooses a lower bound $`a`$ for the permitted quantity $`s-\delta`$ in the cross bounds, and then sets $`\delta=\max(0,s-a)`$. It takes $`g`$ to be the least grid value strictly greater than $`\delta/h`$.
+
+In the triangle case write $`H=h(l+R)`$ and $`E_q=\max_j(|q-y_j|+v_j-R)`$. Choose $`s>E_f-H`$ and $`a\le l+H-E_p`$. These are precisely the required cross bounds, and the checker takes the smallest positive grid value of $`s`$ allowed by the strict test. We use lower bounds for $`H,l`$ and upper bounds for $`E_f,E_p`$. The caps are lower bounds obtained as in the previous triangle test.
+
+In the sibling case use only unit caps. For a row $`u=(u_1,u_2)`$ of upper bounds on distances to the two blue children, write
+
+```math
+F(u)=\min\left(T-M+1-\max(u_1,u_2),\ T-(M+u_1+u_2)/2\right).
+```
+
+Use rows $`u`$ for $`p`$ and $`w`$ for $`f`$. Set $`J=2T-M-\max(u_1+w_2,u_2+w_1)`$. We require
+
+```math
+x<F(w),\qquad a<F(u),\qquad a+x<J.
+```
+
+Indeed the two blue radii must add to $`M`$ and be strictly below $`T-\max(u_i+a,w_i+x)`$ for the respective indices. Both strict bounds exceed $`M-1`$ and their sum exceeds $`M`$ by the three tests, so the split is possible. In the implementation use a lower bound on $`T`$, upper bounds on $`M,x`$, and round upper limits for $`a`$ downwards before subtracting a grid step. The choice among the listed trial values for $`s`$ affects only which sufficient tests are attempted.
+
+Finally the last square-root test uses a lower bound for $`x`$ on the left and an upper bound on the right. All quantities compared before squaring are nonnegative. The expression for the difference of square roots is rounded down and clipped below at zero.
+
+## Forcing a particular pair
+
+We can also arrange that only one cross pair is eligible to attain the required diameter. This gives additional lower bounds for distances to the new point. Use the red sibling edge $`p,f`$ at distance $`L`$ and the blue sibling edge $`y_j,y_v`$ at distance $`M`$. Put $`T=c(L+M)`$, give the red pair radii $`s,L-s`$ both at most one, and set
+
+```math
+W=\max(|f-y_v|+L-s,|p-y_v|+s),\qquad
+D_*=\min(T-M+1,2T-M-W).
+```
+
+Suppose $`W<T-M+1`$ and $`D_*>|f-y_j|+L-s`$. Choose the blue radius $`v_v`$ as close to $`\min(1,T-W)`$ as needed from below, or equal when allowed. We can take $`v_v\ge M-1`$, including when $`M=2`$ since then $`T-W>1`$. The radius at $`y_j`$ is $`M-v_v`$. Thus every cross term except $`p,y_j`$ is strictly below $`T`$, and $`T-(M-v_v)`$ approaches $`D_*`$. Within-side terms are strictly below $`T`$. The limiting segment argument produces a red point $`z`$ on a further subsequence with
+
+```math
+|z-p|\le s,\qquad |z-y_j|\ge D
+```
+
+for any fixed $`D<D_*`$. Only a single such choice is needed.
+
+Let $`a=D-|p-y_j|`$. For either $`q=f`$ or $`q=O`$, the red root, we obtain a lower bound for $`|z-q|`$ from $`D-|q-y_j|`$, $`|p-q|-s`$ and the following estimates for $`t=1/8,2/8,\ldots,7/8`$. With $`m=(1-t)p+tq`$ use
+
+```math
+\begin{aligned}
+|m-y_j|^2&=(1-t)|p-y_j|^2+t|q-y_j|^2-t(1-t)|p-q|^2,\\
+t|z-q|^2&\ge \max(0,D-|m-y_j|)^2-(1-t)s^2+t(1-t)|p-q|^2 .
+\end{aligned}
+```
+
+Call the resulting nonnegative lower bounds $`b,o`$ respectively. It is impossible to have $`a>s`$ or $`b>L+s`$. There are two further tests when $`a>0`$.
+
+* Take $`g`$ positive and at most $`a,(a+b-L)/2,V+a-L`$, where $`V=\max(1,\min_i |f-y_i|-1)`$ for $`i=j,v`$. Use radii $`a-g,L-a+g,g`$ at $`p,f,z`$ and split $`M`$ between the blue children with unit caps. Disjointness follows from the three distance lower bounds $`L,a,b`$. When the radius at $`f`$ exceeds one it still misses both blue balls, by $`V`$. It suffices that $`2L+s-a+2g<c(L+M+g)`$ and that the blue radii can be chosen strictly below
+  $`T+hg-\max(|f-y_i|+L-a, |p-y_i|+s)`$. Indeed $`|z-f|\le L+s`$ and $`|z-y_i|\le s+|p-y_i|`$, so every term is then short enough.
+* Instead attach a ball of radius $`\varepsilon>0`$ at $`z`$ to the old red triangle. Use $`\varepsilon\le\min(1,a-r_p,b-r_f,o-r_O)`$ for its disjointness. Let $`R`$ be the red semiperimeter and $`E_i`$ the red triangle quantities. Take $`U=c(R+M)+h\varepsilon`$. The new within-side terms are short enough when $`s+L+1<U`$, since every red centre is at distance at most $`L`$ from $`p`$. The old terms are below $`c(R+M)`$ within each colour. The cross terms are short if the two blue radii adding to $`M`$ can be chosen strictly below $`\min(U+\varepsilon-R-E_i,U-s-|p-y_i|)`$.
+
+All blue splits in these last tests use unit caps. For bounds $`X,Y`$ the sufficient and necessary strict tests are $`\min(X,Y)>M-1`$ and $`X+Y>M`$.
+
+For the interval implementation, $`T-M+1-W`$ and $`D_*-(|f-y_j|+L-s)`$ are nondecreasing in both $`L,M`$ when the distance bounds are fixed. This follows by expanding both maxima and minima into affine terms. Thus the checker tests them at the lower endpoints and takes $`D`$ one grid unit below the computed lower bound on $`D_*`$. In each later split test the bound for an individual radius minus $`M-1`$, and the sum of bounds minus $`M`$, are again nondecreasing in the variables set to lower endpoints. For the comparison with $`2L+s-a+2g`$ use the upper endpoint for $`L`$ on both sides because $`c<2`$. All estimates on $`a,b,o`$ are lower estimates. Each use of a square root follows the indicated direction of the bound.
 
 ## Covering the arrangements
 
@@ -193,8 +263,6 @@ We use upper endpoints on the left sides of strict tests and lower endpoints on 
 
 Whenever an intersection is empty or a packing test succeeds, the whole box is discarded. Otherwise bisect a coordinate at an interior grid point and retain both closed halves. The choice of coordinate affects only the work required. An undecided box without such a split, or exhaustion of the visit budget, stops the checker with an error.
 
-For the support test, the first upper bound $`T+\varepsilon-R-E_j`$ is evaluated as $`M+h(R+M)+c\varepsilon-E_j`$, so a lower bound on $`R`$ suffices here as well. Both midpoint estimates take upper bounds for the two distances and a lower bound for the separation. The grid tries $`s=1,0.9,0.8,0.7`$ and $`\varepsilon=0.05,0.1,0.15,0.2,0.3,0.4,0.5`$. Once the first packing test works at a given $`s`$, further increases in $`\varepsilon`$ only enlarge the covering balls, so the code can proceed to the next $`s`$.
+Run the linked checker with Python 3.11 or later. It prints the scaled constant, the scale and traversal counts once both orientations have been exhausted. The Python checker discharged all 35,802 visited boxes, to depth 48. There were 311 empty boxes, 2,410 four-child exclusions, 3,994 triangle exclusions, 7,316 endpoint splits and 3,871 exclusions using a specified pair. A separate exploratory C++ implementation of the same tests gave 35,426 visits and the same maximum depth. The proof uses the Python program.
 
-Run the linked checker with Python 3.11 or later. It prints the scaled constant, the scale and traversal counts once both orientations have been exhausted. The reviewed Python checker exhausted both orientations in 37,114 boxes to a maximum depth of 44. It discarded 183 empty boxes and ruled out 5,959 boxes by the four-child test, 10,016 by the triangle tests and 2,400 by restricting the supported pieces. The separate C++ prototype, on a coarser grid of scale $`10^7`$, visited 36,712 boxes to a maximum depth of 44. It found 135 empty boxes, ruled out 5,837 by the four-child test and 9,999 by the triangle tests, and excluded the last 2,386 by the additional support test.
-
-Every possible arrangement would belong to at least one surviving box. There are none. This contradicts (1) with the supported-piece observation, giving a sufficient threshold strictly below $`0.69`$. The computation uses integer arithmetic. The geometric argument and its implementation have not been formally verified.
+Every possible arrangement would belong to at least one surviving box. There are none. This contradicts the packing inequalities, giving a sufficient threshold strictly below $`0.685`$. The computation uses integer arithmetic. The geometric argument and its implementation have not been formally verified.
