@@ -12,7 +12,7 @@ Together with the quartic counterexample, this identifies the first socle degree
 
 Write $`V`$ for an $`r`$-dimensional vector space and $`W`$ for a $`t`$-dimensional subspace of cubic polynomials on it. Let
 ```math
- A=D_V W=\operatorname{span}\{D_v F:v\in V,\ F\in W\}
+ A=D_V W=\mathop{\mathrm{span}}\{D_v F:v\in V,\ F\in W\}
 ```
 be its first derivatives. Here we use ordinary homogeneous polynomials and directional differentiation. In characteristic zero, polarization identifies this description with symmetric trilinear forms up to invertible scalar factors in each degree. As in the quartic proof, the level vector is $`(1,r,a,t)`$ precisely when $`A`$ has dimension $`a`$ and the common radical $`\{v:D_v W=0\}`$ is zero. The cubic space and its quadratic derivatives have the same common radical, by commuting derivatives. The **support dimension** of a family is the codimension of its common radical.
 

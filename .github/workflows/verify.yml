@@ -396,6 +396,12 @@ jobs:
           python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
           python3 results/unavoidable-hypergraphs/eight_pair.py z3
           python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
+      - name: Check even linear star traces and arrow patterns
+        if: ${{ !contains(steps.scope.outputs.skip, ',v956,') }}
+        run: python3 -I -B results/hou-wang-even-linear-stars/check.py
+      - name: Check odd shared-neighbor expanded-tree structures and bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3164,') }}
+        run: python3 -I -B results/hou-wang-shared-neighbors/check.py
       - name: Check generalized star bounds and ordering lemmas
         if: ${{ !contains(steps.scope.outputs.skip, ',v059,') }}
         run: |
@@ -830,7 +836,7 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v580,') }}
         run: python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py
       - name: Check the gaps in Hilbert functions of level algebras
-        if: ${{ !contains(steps.scope.outputs.skip, ',v3162,') }}
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3165,') }}
         run: python3 -I -B -O results/zanello-level-interval/check_level_gaps.py
       - name: Check the PS ear counterexample and two-ball thresholds
         if: ${{ !contains(steps.scope.outputs.skip, ',v600,') }}

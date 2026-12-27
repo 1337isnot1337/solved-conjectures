@@ -153,6 +153,9 @@ class StatusChecks(unittest.TestCase):
         with TemporaryDirectory() as directory:
             b = Builder(Path(directory), 'https://example.test/', 1)
             for slug, parent, supplement in (
+                ('blazsik-lemons-one-intersection', 'partial', 'dense-blocks.md'),
+                ('blazsik-lemons-one-intersection', 'partial', 'bounded-rank.md'),
+                ('blazsik-lemons-one-intersection', 'partial', 'AUDIT.md'),
                 ('efx-additive-goods', 'partial', 'ROUNDING.md'),
                 ('erdos-357-distinct-consecutive-sums', 'partial', 'power-prefix.md'),
                 ('erdos-general-position-pinned-distances', 'full', 'LOCAL-AXES.md'),

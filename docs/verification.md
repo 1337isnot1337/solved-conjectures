@@ -96,6 +96,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AbdiSchwarczMfmcTest.lean) proves the half-rank bound, the finite test and the sharpness of the integer-sum lemma. Run `scripts/verify_lean.sh` to check the package. The [formalization notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) give the exact statements and the six-element example.
 
+## The growth of topological curve types
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/PROOF.md) normalizes Dehn twists by a median winding, passes to finitely many fixed surfaces and applies the counting lemma of the entropy result below. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/REVIEW.md) record the digests that were read. The proof uses no numerical certificate. It has no Lean verification.
+
 ## Entropy of curves with bounded self-intersection
 
 The [counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/PIECES.md) gives random directions and sheets to short pieces of geodesics and counts binary words by their inversions. [Long windings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/WINDING.md) extends it to cusps, and the [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/LOWER.md) projects typical geodesics from finite covers. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) cover every file and record the digests that were read. The proof uses no numerical certificate. It has no Lean verification.
@@ -790,6 +794,14 @@ The [Lean proof](verification/shared-lean-20261218.md#oddequationmain) includes 
 ## Zhu’s vertex coloring game questions
 
 The Lean modules [`ZhuColoringGame`](../lean/Conjectures/ZhuColoringGame.lean) prove the theorem for all stated parameters and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zhu-coloring-game/FORMALIZATION.md). Run `python3 results/zhu-coloring-game/check_reversal.py` for sample graph orders, move counts and minimax in both local endgames. The [proof](../results/zhu-coloring-game/reversal.md) covers all stated parameters without computation. See the [source and check record](../results/zhu-coloring-game/audit.md).
+
+## Hou–Wang’s even linear stars and expanded trees
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) is independent of the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/check.py). Run `python3 -I -B results/hou-wang-even-linear-stars/check.py` from the repository root to check all nonempty core subsets for four, six and eight petals and all arrow patterns on four through seven points. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/AUDIT.md) includes the expected counts and a separate four-petal calculation.
+
+## Hou–Wang’s expanded trees with shared minimum-degree neighbors
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) and [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) do not depend on the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/check.py). Run `python3 -I -B results/hou-wang-shared-neighbors/check.py` from the repository root to check the arrow-pattern classification for uniformities four through seven, the Tutte–Berge graph bound at three petals, triangle minimization over all 4-regular graphs on nine vertices, the cyclic pair graphs $`J`$, exact core trace counts, the uniformity-four absorption bound and the missing-pair embedding witness. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/AUDIT.md) records the expected counts and review scopes.
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 

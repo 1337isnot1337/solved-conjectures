@@ -28,7 +28,7 @@ Suppose a level algebra of socle degree $`e`$ and type $`t`$ over an infinite fi
 ```
 in coordinates $`y_1,\ldots,y_k`$ and $`x_{i\ell}`$ on $`V`$, where $`Q_{i1},\ldots,Q_{ip}`$ is a basis of one space $`C`$ of forms of degree $`e-1`$, the same for every $`i`$.
 
-*Proof.* Choose a basis $`F_1,\ldots,F_t`$ whose members all have the maximum first-contraction rank $`b`$ in the space. Put $`A_i=D_VF_i`$ and $`K_i=\ker(v\mapsto D_vF_i)`$. For any order of the basis and $`2\le i\le t`$, let $`\alpha_i`$ be the increase in $`\dim\sum_{j\le i}A_j`$ and $`\rho_i`$ the increase in $`\operatorname{codim}\bigcap_{j\le i}K_j`$. Then
+*Proof.* Choose a basis $`F_1,\ldots,F_t`$ whose members all have the maximum first-contraction rank $`b`$ in the space. Put $`A_i=D_VF_i`$ and $`K_i=\ker(v\mapsto D_vF_i)`$. For any order of the basis and $`2\le i\le t`$, let $`\alpha_i`$ be the increase in $`\dim\sum_{j\le i}A_j`$ and $`\rho_i`$ the increase in $`\mathop{\mathrm{codim}}\bigcap_{j\le i}K_j`$. Then
 ```math
  \sum_{i\ge2}\alpha_i=a-b,\qquad \sum_{i\ge2}\rho_i=r-b,\qquad
  \rho_i\le b-\alpha_i,\qquad \rho_i\le N_{e-1}(\alpha_i).
@@ -61,7 +61,7 @@ For (2) let $`S_j`$ be the span of the contractions of $`C`$ of degree $`j`$ and
 ```
 The contractions of degree $`j`$ involving one $`x`$ direction span $`S_j`$, and those involving two vanish. The others are $`D_gF_i`$ for $`g`$ of degree $`e-j`$ in the $`y`$ directions. The part of $`D_gF_i`$ that contains an $`x`$ variable is $`\sum_\ell x_{i\ell}D_gQ_{i\ell}`$. It vanishes exactly when $`D_gC=0`$, so for each $`i`$ these parts span a space of dimension $`s_{e-j}`$. Different $`i`$ use different variables. The elements with no $`x`$ part make up
 ```math
- S_j+\operatorname{span}\{D_gU_i:\ 1\le i\le t,\ D_gC=0\},
+ S_j+\mathop{\mathrm{span}}\{D_gU_i:\ 1\le i\le t,\ D_gC=0\},
  \tag{6}
 ```
 a space of forms in the $`y`$ variables of some dimension $`q_j`$ as claimed.

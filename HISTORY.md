@@ -4,6 +4,14 @@
 
 [Zanello’s 2009 Interval Conjecture](https://arxiv.org/pdf/0705.0806#page=3) for level algebras is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/PROOF.md). With the other entries $`1,15,12,2`$ fixed, the middle entry can be 16 or 18 but not 17. The conjecture fails in [every socle degree from four on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/SOCLE.md) and, in characteristic zero, [holds up to socle degree three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/CUBIC.md). The [Gorenstein version](https://arxiv.org/pdf/0705.0806#page=3) is a separate question.
 
+## 27 December 2026 — Expanded trees with shared minimum-degree neighbors
+
+OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://arxiv.org/pdf/2610.15447v1#page=26) for every fixed uniformity at least four. The [exact classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/README.md) compares the one-core and two-clique families across the excluded-pair threshold $`c=\lceil q(q-b)/2\rceil`$ against $`l=(k-1)/2`$ and resolves the tie at $`c=l`$ in favor of the first family. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) uses a [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) adapted from the even-case argument, tree stability and triangle minimization.
+
+## 27 December 2026 — The number of topological curve types
+
+[Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) is true. Count primitive curves up to the mapping class group with self-intersection ι(γ,γ) at most K, where each self-crossing contributes two. The logarithm of the count divided by √K tends to π√(−χ). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/PROOF.md) removes the length bound from the preceding entropy theorem and uses its counting lemma. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/REVIEW.md) lists the internal checks.
+
 ## 27 December 2026 — Entropy of curves with bounded self-intersection
 
 [Parlier on the entropy of curves with bounded self-intersection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/README.md) settles a question from October 2026. Count multicurves of length at most L with at most εL² self-intersections on a surface with q = −χ. Their growth rate divided by √ε tends to π√(2q) as ε tends to zero. A sharp [entropy inequality for geodesic currents](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/CURRENTS.md) follows on closed surfaces. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) lists the internal checks.
@@ -47,6 +55,10 @@ The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob
 ## 27 December 2026 — Noncommuting sets in unitriangular groups
 
 The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+
+## 27 December 2026 — Even linear stars and expanded trees
+
+OpenAI Codex and Cinna Davis answer [Hou and Wang’s Problem 4.1(a)](https://arxiv.org/pdf/2610.15447v1#page=26) for every fixed uniformity at least four. The [extremal families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/README.md) allow an additional trace through a vertex of degree one below the maximum. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) recovers the three-uniform classification and uses it to force all larger traces.
 
 ## 27 December 2026 — The growth constant for sparse curve systems
 

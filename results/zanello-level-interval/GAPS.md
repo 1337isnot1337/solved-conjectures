@@ -24,7 +24,7 @@ In particular, the last two leave $`t-1`$ consecutive missing integers. Any $`t\
 
 Use the symmetric multilinear description and monomial convention from the quartic proof. For necessity extend scalars to an infinite field. The $`t`$-dimensional space of quartics has a basis $`F_1,\ldots,F_t`$ all of whose members have maximum first-contraction rank $`b`$. Indeed the maximum is attained on a nonempty open set, which spans the space.
 
-Set $`A_i=D_VF_i`$ and $`K_i=\ker(v\mapsto D_vF_i)`$, with $`V`$ of dimension $`r`$. Take the basis in any order. For the $`i`$-th step, $`2\le i\le t`$, let $`\alpha_i`$ denote the increase in $`\dim\sum_{j\le i} A_j`$ and $`\rho_i`$ the increase in $`\operatorname{codim}\bigcap_{j\le i}K_j`$. Their sums are $`a-b`$ and $`r-b`$, respectively. We use the inequalities
+Set $`A_i=D_VF_i`$ and $`K_i=\ker(v\mapsto D_vF_i)`$, with $`V`$ of dimension $`r`$. Take the basis in any order. For the $`i`$-th step, $`2\le i\le t`$, let $`\alpha_i`$ denote the increase in $`\dim\sum_{j\le i} A_j`$ and $`\rho_i`$ the increase in $`\mathop{\mathrm{codim}}\bigcap_{j\le i}K_j`$. Their sums are $`a-b`$ and $`r-b`$, respectively. We use the inequalities
 ```math
  \rho_i\le b-\alpha_i,\qquad
  \rho_i\le N_3(\alpha_i).

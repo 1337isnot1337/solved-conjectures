@@ -30,7 +30,7 @@ The two coordinates of multiplication to $`A_4`$ give independent symmetric four
 ```
 Indeed, a nonzero element in a degree below four admits a nonzero product with a linear form, and this can be repeated up to the top. Thus the products against complementary degrees detect every element. The ranks above follow by duality.
 
-Conversely, given independent $`F,G`$ with zero common radical, quotient $`\operatorname{Sym} V`$ in each degree $`i\le4`$ by all $`u`$ with $`F(uv)=G(uv)=0`$ for every $`v`$ of degree $`4-i`$. Kill every degree above four. Associativity of multiplication makes this an ideal. The same complementary products show there is no lower socle, and the resulting algebra has the stated dimensions.
+Conversely, given independent $`F,G`$ with zero common radical, quotient $`\mathop{\mathrm{Sym}} V`$ in each degree $`i\le4`$ by all $`u`$ with $`F(uv)=G(uv)=0`$ for every $`v`$ of degree $`4-i`$. Kill every degree above four. Associativity of multiplication makes this an ideal. The same complementary products show there is no lower socle, and the resulting algebra has the stated dimensions.
 
 In coordinates we label a symmetric multilinear form by its coefficients on unordered tuples of basis vectors. A monomial denotes the form with coefficient one at just that tuple. Thus $`D_v`$ for a basis vector removes one occurrence of its variable, with coefficient one if present. This is the divided-power convention. It avoids restrictions on characteristic.
 

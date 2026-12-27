@@ -10,7 +10,7 @@ Part (ii) of the conjecture, for Gorenstein algebras, is a separate statement.
 
 ## Mathematical readings
 
-Reviews of the pinned files are recorded in the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3162). They are internal and concern mathematical validity.
+Reviews of the pinned files are recorded in the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3162). They are internal and concern mathematical validity. The files published here differ from the reviewed blobs only in links to this repository and in the notation for five named operators, which GitHub’s renderer required. Undoing that notation change gives the reviewed blobs exactly.
 
 * **[Quartic counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/PROOF.md)**, Git blob `c83923f41b5e15b61069c5d2f5a0b981e5143f6e`. Two independent Codex readers and Claude checked the whole proof against the source.
 * **[Quartic gaps](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/GAPS.md)**, blob `c22039ed5e32ac00e204c07e793025f5f4aa2e42`. One independent Codex reader and two Claude sessions that did not write it checked the whole proof.
