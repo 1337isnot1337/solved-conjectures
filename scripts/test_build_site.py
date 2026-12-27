@@ -465,6 +465,32 @@ class SourceDates(unittest.TestCase):
 
 
 class MathRendering(unittest.TestCase):
+    def test_article_heading_renders_math_and_respects_catalogue_title(self):
+        with TemporaryDirectory() as directory:
+            b = Builder(Path(directory), 'https://example.test/', 1)
+            slug = 'example'
+            b.result_map[slug] = Result(slug, 'Catalogue & title', 'Math', 'none', 'Summary')
+            b.groups[slug] = []
+            for name in ('PROOF.md', 'README.md'):
+                source = f'results/{slug}/{name}'
+                with self.subTest(source=source):
+                    route = b.route_for(source)
+                    ast = read_markdown([], text='# Norms & $`\\ell_1`$\n\nBody.')
+                    anchor = ast['blocks'][0]['c'][1][0]
+                    page = Document(source, route, ast, r'Norms & \ell_1', '')
+                    b.documents[source] = page
+                    b.build_document(page)
+                    html = (b.output / route / 'index.html').read_text()
+                    self.assertEqual(html.count('<h1 '), 1)
+                    heading = html.split(f'<h1 id="{anchor}">', 1)[1].split('</h1>', 1)[0]
+                    if name == 'PROOF.md':
+                        self.assertIn('Norms &amp; <math', heading)
+                        self.assertIn(r'<annotation encoding="application/x-tex">\ell_1</annotation>', heading)
+                        self.assertEqual(html.count('<math'), 1)
+                    else:
+                        self.assertEqual(heading, 'Catalogue &amp; title')
+                        self.assertNotIn('<math', html)
+
     def test_github_math_also_renders_as_mathml(self):
         ast = read_markdown([], text=r"""Write $`|r|_N=\min(r\bmod N,(-r)\bmod N)`$.
 
