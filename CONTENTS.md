@@ -559,6 +559,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bugeaud’s irrationality exponent problem for lacunary binary sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) | An exact formula from the positions of the ones for every increasing lacunary sequence in Problem 10.40. Bounded shifts can change the exponent from two to any prescribed finite value above two. For linear recurrence positions the exponent is algebraic and computable. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) · [Examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) · [Uniform bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) · [Recurrence positions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/SOURCES.md) |
 
+## Bugeaud’s self-normality question for Cantor parameters
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bugeaud’s self-normality question for Cantor parameters](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/README.md) | For almost every point t under the middle-third Cantor probability, the greedy expansion of 1 in base 1+t has the Parry frequencies for every block. The theorem allows more general singular parameter laws and varying starting points. | Not formalized | [Parameter theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) · [Invariant measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/RIGIDITY.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/SOURCES.md) |
+
 ## Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
 | Result | Scope | Lean status | Evidence |
