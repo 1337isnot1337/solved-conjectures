@@ -20,9 +20,11 @@ A start is a six-set which, together with the root, has no tripled colour and ad
 | ---: | ---: | --- |
 | 43 | [1](exchanges43.md) | The replacement proof keeps the root. |
 | 44 | [4](structure.md) | Given any one ordinary vertex, some qualifying set avoids it. |
-| 46 | [9](structure-count.md) | The counting argument also gives at least 38 rainbow five-sets through the root. |
+| 46 | [16](rooted-five.md) | Every prescribed root belongs to at least 71 rainbow five-sets. |
 
-These improve on [one at 44](exchanges44.md), [two at 45](exchanges.md) and [six at 46](extensions.md). Each pair of vertices belongs to at least [eight rainbow five-sets](structure.md#eight-rainbow-five-sets-through-a-prescribed-pair). A score of at most 39 always suffices for completion.
+These improve on [one at 44](exchanges44.md), [two at 45](exchanges.md), [six at 46](extensions.md) and [nine at 46](structure-count.md). Each pair of vertices belongs to at least [eight rainbow five-sets](structure.md#eight-rainbow-five-sets-through-a-prescribed-pair). A score of at most 39 always suffices for completion.
+
+The [Lean proof of the rainbow count](WildRootCount.lean) uses only the factorization and its order. The [start count](WildRootStarts.lean) assumes the [local extension bound](rooted-five.md#consequence-for-starts) for each six-point core.
 
 If the prescribed root lies in a [rainbow six-set](pivot42.md), a start of score at most 42 keeps the root and at least four of the other five vertices. One example has minimum 45 on every direct extension of the whole six-set. A rainbow six-set need not exist through the root.
 
