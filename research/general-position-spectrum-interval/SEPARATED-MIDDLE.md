@@ -2,7 +2,7 @@
 
 **Theorem.** Let $`G`$ be a finite simple graph with a Hamilton order $`L,X,R`$, all three blocks nonempty. Write $`p`$ for the last vertex of $`L`$ and $`q`$ for the first vertex of $`R`$. Suppose every edge from $`X`$ to its complement ends at $`p`$ or $`q`$. Write $`U=L\cup R`$. Every integer from two through $`c(U)`$ occurs as the general position number of an orientation of $`G`$.
 
-Here $`c(B)`$ is the largest order of an induced comparability subgraph of $`G[B]`$, called its capacity. We write $`c(G)=c(V(G))`$. The block $`X`$ can have arbitrary chords. The attachments $`p,q`$ need only have the adjacencies required by the Hamilton path, and the edge $`pq`$ is optional. The result leaves open any scores between $`c(U)`$ and $`c(G)`$ not covered by other arguments.
+Here $`c(B)`$ is the largest order of an induced comparability subgraph of $`G[B]`$, called its capacity. We write $`c(G)=c(V(G))`$. The block $`X`$ can have arbitrary chords. The attachments $`p,q`$ need only have the adjacencies required by the Hamilton path, and the edge $`pq`$ is optional. When another vertex remains outside the segment and its two attachments, the [upper range](HIGH.md) completes the interval.
 
 This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran, Di Stefano, Erskine, Haritha, Thomas and Tuite, Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25). It generalizes the lower part of the [clique argument in #3056](https://github.com/1337isnot1337/solved-conjectures/pull/3056) by keeping just one vertex of the block off the geodesic. We use the [degree-two proof from #3051](https://github.com/1337isnot1337/solved-conjectures/pull/3051) for the exterior portions of the Hamilton path.
 

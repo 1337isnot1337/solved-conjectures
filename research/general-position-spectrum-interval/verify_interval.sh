@@ -25,7 +25,8 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPMiddleReposition GPMiddle
          GPMiddleOutside GPPathComponentUpper GPPathComponentPair GPPathComponent
          GPComponentDefs GPComponentThree GPComponentSource GPComponentTournament GPComponentForce
-         GPComponentSplit GPComponentTripleCount GPComponentTriple GPComponentCliquePath GPComponentClique GPComponentSmall)
+         GPComponentSplit GPComponentTripleCount GPComponentTriple GPComponentCliquePath GPComponentClique GPComponentSmall
+         GPDual GPDualFloor GPDualCrossing GPDualClique GPDualJoin GPDualForce GPDualMiddle)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -49,6 +50,7 @@ import GPTwinSmall
 import GPMiddle
 import GPPathComponent
 import GPComponentSmall
+import GPDualMiddle
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -491,6 +493,41 @@ example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q 
     (ne : X.Nonempty) (small : X.card ≤ 3)
     (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q) : Interval U :=
   traceable_three_cut_interval U sym loopless path X p q pq px qx ne small cut
+
+omit adj in
+example (A B : Finset V) (q : V) (dis : Disjoint A B)
+    (sep : ∀ x ∈ A, ∀ y ∈ B, ¬ U x y) (qa : q ∉ A) (qb : q ∉ B)
+    (left : ContainsP3 U A) (right : ContainsP3 U B)
+    (outside : HasPath U (univ \ insert q (A ∪ B))) (t : ℕ)
+    (lo : Pair.anchoredCap U q (insert q (A ∪ B)) ≤ t)
+    (hi : t ≤ cap U (insert q (A ∪ B))) :
+    ∃ E, Orients U E ∧ score E = t :=
+  Pair.dual_score sym loopless dis sep qa qb left right outside lo hi
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (pq : r p + 1 < r q) (inside : ∀ z, z ∈ X ↔ r p < r z ∧ r z < r q)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (outside : 3 ≤ (univ \ X).card) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  separated_middle_spectrum U sym loopless ord X p q pq inside cut outside t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (left : ∀ z ∈ X, s z = 0 → U p z) (right : ∀ z ∈ X, s z + 1 = X.card → U z q)
+    (outside : 3 ≤ (univ \ X).card) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_block_spectrum U sym loopless path X p q pq px qx ne cut ord left right outside t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (left : ∀ z ∈ X, s z = 0 → U p z) (right : ∀ z ∈ X, s z + 1 = X.card → U z q)
+    (outside : 3 ≤ (univ \ X).card) : Interval U :=
+  traceable_block_interval U sym loopless path X p q pq px qx ne cut ord left right outside
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -502,11 +539,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 112
-test "$(grep -c '^example ' Audit.lean)" -eq 64
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 413
+test "${#modules[@]}" -eq 119
+test "$(grep -c '^example ' Audit.lean)" -eq 68
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 430
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 413
-echo 'Checked 64 conclusions and 413 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 430
+echo 'Checked 68 conclusions and 430 axiom reports.'
 leanchecker -v "${modules[@]}"

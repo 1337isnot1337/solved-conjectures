@@ -115,6 +115,7 @@ The formal statement in [GPJoins.lean](GPJoins.lean) uses a finite vertex type a
 - [GPMiddle.lean](GPMiddle.lean) proves the [inclusive interval through the outside capacity](SEPARATED-MIDDLE.md) for a segment with arbitrary chords. [GPMiddleReposition.lean](GPMiddleReposition.lean) places a prescribed traversal in a Hamilton order.
 - [GPPathComponent.lean](GPPathComponent.lean) proves the [full interval for a path component](PATH-COMPONENT.md) with [a capacity step](GPPathComponentUpper.lean) above the exterior bound.
 - [GPComponentClique.lean](GPComponentClique.lean) proves the [clique component theorem](CLIQUE-COMPONENT.md) via [a tournament construction](GPComponentTournament.lean) and [the three-clique case](GPComponentTriple.lean). [GPComponentSmall.lean](GPComponentSmall.lean) gives the [corollary for at most three vertices](CLIQUE-COMPONENT.md#three-vertices).
+- [GPDualMiddle.lean](GPDualMiddle.lean) gives the [full interval](HIGH.md) when a vertex remains outside the segment and its two attachments. It combines the preceding proofs with [two exclusion orders sharing a vertex](DUAL.md) and [forcing outside the segment](GPDualForce.lean).
 - [GPDegreePath.lean](GPDegreePath.lean) gives a [shorter degree-two bound](DEGREE-TWO-SHORT.md) in terms of the clique number. [GPTriangleDegree.lean](GPTriangleDegree.lean) completes the triangle-free case with a [direct proof of scores five through seven](DEGREE-TWO-SHORT.md#scores-five-through-seven-without-enumeration).
 - [GPTriangleBand.lean](GPTriangleBand.lean) proves the [upper interval for triangle-free traceable graphs](TRIANGLE-FREE.md#reduction-to-the-terminal-vertices). The small-score part uses a separate C++ search.
 
@@ -125,7 +126,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-Clear1nsight used OpenAI Codex for the separating-pair, degree-two and clique extension proofs and their formalization. The script compiles 112 modules with warnings treated as errors on Lean 4.35.0. It checks 64 conclusions, audits 413 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+Clear1nsight used OpenAI Codex for the separating-pair, degree-two and clique extension proofs and their formalization. The script compiles 119 modules with warnings treated as errors on Lean 4.35.0. It checks 68 conclusions, audits 430 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 
