@@ -36,3 +36,13 @@ For the planar step, cap a selected group of short boundary circles by hemispher
 ## Bounded gonality
 
 [The branched-cover argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/COVER.md) gives a Morse function with every entire level of length at most $`C\sqrt{dA}`$ on a closed orientable Riemannian surface admitting a conformal branched cover of the sphere of degree $`d`$. It also bounds total pants length by $`O_d(\sqrt{(g+s+1)A})`$ with $`s`$ marked points or hyperbolic cusps. For a bounded degree this gives Guth’s estimate with a constant depending only on the degree bound. The argument leaves unbounded degree and the full question open.
+
+## Sharp boundary dependence on a sphere
+
+Fix the area $`A`$ and the lengths $`l_i>0`$ of $`b\ge4`$ boundary circles, of sum $`L`$. Among compact Riemannian spheres with these data the supremum of the infimal total interior pants length has order
+
+```math
+\sqrt{bA}+\sum_{i=1}^b l_i\log\!\left(2+\frac{b l_i}{L}\right).
+```
+
+[The proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/DYNAMIC.md) activates the length of each large circle only when the number of holes in the current region has fallen far enough. Thin strips give the matching examples. A sufficient condition for a logarithm-free total pants estimate in positive genus would be a cut system whose $`j`$th longest curve costs at most $`C\sqrt{gA/j}`$. This distribution estimate is open in the present argument. In particular, a slit across a pair of parallel bands can restore planarity but increase the active perimeter by twice the slit length.
