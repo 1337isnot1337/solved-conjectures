@@ -3,11 +3,11 @@ import GPPairDefs
 /-!
 # An exclusion order with prescribed first vertex
 
-When deleting q leaves a connected graph, an induced three-vertex path
-suffices to exclude every forward transitive set of anchored capacity.
-We enlarge each such set directly. In the case of a path inside the
-neighbours of q we use the fact that all new arcs in `one_extension`
-point into the chosen path.
+A strict loss with q first is possible precisely when some induced
+three-vertex path avoids q or has it as an endpoint. If q may appear
+anywhere in the order, any induced three-vertex path suffices.
+For a path inside the neighbours of q we use the fact that all new
+arcs in `one_extension` point into the chosen path.
 -/
 
 namespace GPInterval.Rank.Pair
@@ -50,12 +50,13 @@ private theorem prepend (out : q ∉ B) (j : V → ℕ) :
   intro u hu v hv lt
   exact le_of_not_gt fun gt => lt.not_ge (mono v u (by simp [diff hu, diff hv, gt])).le
 
-/-- The path lies inside the neighbours of q, or q is isolated.
-In either case no new arc can leave the neighbours of q. -/
+/-- A path witnessing a loss for B also works after prepending q if no
+new arc directed into the path can leave the neighbours of q. -/
 private theorem path_case (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (out : q ∉ B) {a b c : V} (ha : a ∈ B) (hb : b ∈ B) (hc : c ∈ B)
     (ab : U a b) (bc : U b c) (ac : a ≠ c) (no : ¬ U a c)
-    (adj : ∀ u ∈ B, U u q → U a q ∧ U b q ∧ U c q) : Prescribed U q B := by
+    (adj : ∀ u ∈ B, U u q → ∀ v ∈ B, U u v → (v = a ∨ v = b ∨ v = c) → U v q) :
+    Prescribed U q B := by
   obtain ⟨j, _, _, extend⟩ := one_extension sym loopless ha hb hc ab bc ac no
   obtain ⟨k, inj, first, mono⟩ := prepend out j
   refine ⟨k, fun _ _ _ _ e => inj e, first, ?_⟩
@@ -81,8 +82,7 @@ private theorem path_case (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬
     · have qu := ((o u q).2.2 uq).resolve_left
         (fun e => (first u (small us)).not_ge (fwd u (old us) q qs e).le)
       exact (sym q v).mp ((o q v).1 (tr q qs u (old us) v (old vs) qu uv))
-    obtain ⟨aq, bq, cq⟩ := adj u (subT hu) uq
-    rcases point with rfl | rfl | rfl <;> assumption
+    exact adj u (subT hu) uq v (subT hv) ((oe u v).1 edge) point
   obtain ⟨F, ofF, tf, _, sink⟩ := insert_sink sym loopless (reverse_orients sym oe)
     (reverse_transitive te) q closed
   have bound := anchored_le (q := q) (insert_subset_insert q subT)
@@ -236,12 +236,10 @@ private theorem crossing_case (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u
   exact src u ((mem_insert.mp hu).resolve_left uw)
     ((fixed q u (fun e => out (e.symm ▸ hw)) uw).mpr edge)
 
-/-- Prescribe q first in an order excluding every forward transitive set
-of anchored capacity. Connectedness of B is expressed by the existence
-of an edge across every nontrivial cut. -/
-theorem prescribed_order_connected (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
-    (connected : ∀ A ⊆ B, A.Nonempty → A ≠ B → ∃ x ∈ A, ∃ y ∈ B, y ∉ A ∧ U x y)
-    (out : q ∉ B) (p3 : ContainsP3 U (insert q B)) :
+/-- A crossing edge from a neighbour to a non-neighbour of q suffices
+to put q first, even when deleting q leaves several components. -/
+theorem prescribed_order_crossing (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (out : q ∉ B) (cross : ∃ x ∈ B, ∃ w ∈ B, U x q ∧ ¬ U w q ∧ U x w) :
     ∃ k : V → ℕ, (∀ u ∈ insert q B, ∀ v ∈ insert q B, k u = k v → u = v) ∧
       (∀ x ∈ B, k q < k x) ∧
       ∀ S ⊆ insert q B, ∀ D, Orients U D → TransitiveOn D S →
@@ -254,40 +252,99 @@ theorem prescribed_order_connected (sym : ∀ u v, U u v ↔ U v u) (loopless : 
     obtain ⟨ax, aq⟩ := (mem a).mp ha
     obtain ⟨bx, bq⟩ := (mem b).mp hb
     obtain ⟨cx, cq⟩ := (mem c).mp hc
-    exact path_case sym loopless out ax bx cx ab bc ac no (fun _ _ _ => ⟨aq, bq, cq⟩)
+    exact path_case sym loopless out ax bx cx ab bc ac no
+      (fun _ _ _ _ _ _ h => by rcases h with rfl | rfl | rfl <;> assumption)
+  obtain ⟨x, hx, w, hw, xq, wq, xw⟩ := cross
+  exact crossing_case sym loopless out mem inner ((mem x).mpr ⟨hx, xq⟩) hw
+    (fun h => wq ((mem w).mp h).2) xw
+
+/-- A strict loss with q first is possible exactly when an induced
+three-vertex path either avoids q or has q as an endpoint. -/
+theorem prescribed_order_iff (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (out : q ∉ B) :
+    (∃ k : V → ℕ, (∀ u ∈ insert q B, ∀ v ∈ insert q B, k u = k v → u = v) ∧
+      (∀ x ∈ B, k q < k x) ∧
+      ∀ S ⊆ insert q B, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → k u < k v) → S.card < anchoredCap U q (insert q B)) ↔
+    ContainsP3 U B ∨ ∃ x ∈ B, ∃ w ∈ B, U x q ∧ ¬ U w q ∧ U x w := by
+  classical
+  constructor
+  · rintro ⟨k, inj, first, small⟩
+    by_contra bad
+    obtain ⟨noPath, noCross⟩ := not_or.mp bad
+    -- Reverse the decreasing-key orientation. With no induced path of
+    -- either kind, the entire set is transitive in the proposed order.
+    obtain ⟨E, oe, dec, shortcut⟩ := key_order sym loopless k
+    let D : Arcs V := fun u v => E v u
+    have fwd (u : V) (hu : u ∈ insert q B) (v : V) (hv : v ∈ insert q B)
+        (uv : D u v) : k u < k v := by
+      refine lt_of_le_of_ne (dec v u uv) fun eq => ?_
+      obtain rfl := inj u hu v hv eq
+      exact loopless u ((oe u u).1 uv)
+    have later {u v : V} (hu : u ∈ insert q B) (hv : v ∈ insert q B) (uv : D u v) :
+        v ∈ B := by
+      apply (mem_insert.mp hv).resolve_left
+      intro vq
+      have h := fwd u hu v hv uv
+      rw [vq] at h
+      rcases mem_insert.mp hu with rfl | ub
+      · exact lt_irrefl _ h
+      exact (first u ub).not_ge h.le
+    have tr : TransitiveOn D (insert q B) := by
+      intro u hu v hv w hw uv vw
+      obtain ⟨ne, step⟩ := shortcut w v u vw uv
+      apply step
+      have vb := later hu hv uv
+      have wb := later hv hw vw
+      have vu := (oe v u).1 uv
+      have wv := (oe w v).1 vw
+      by_contra gap
+      rcases mem_insert.mp hu with rfl | ub
+      · exact noCross ⟨v, vb, w, wb, vu, gap, (sym w v).mp wv⟩
+      exact noPath ⟨w, wb, v, vb, u, ub, wv, vu, ne, gap⟩
+    apply (small _ Subset.rfl D (reverse_orients sym oe) tr fwd).not_ge
+    unfold anchoredCap
+    exact Finset.sup_le (fun T h => card_le_card (mem_powerset.mp (mem_filter.mp h).1))
+  intro good
+  by_cases cross : ∃ x ∈ B, ∃ w ∈ B, U x q ∧ ¬ U w q ∧ U x w
+  · exact prescribed_order_crossing sym loopless out cross
+  obtain ⟨a, ha, b, hb, c, hc, ab, bc, ac, no⟩ := good.resolve_right cross
+  apply path_case sym loopless out ha hb hc ab bc ac no
+  intro u hu uq v hv uv _
+  exact by_contra fun gap => cross ⟨u, hu, v, hv, uq, gap, uv⟩
+
+/-- Prescribe q first in an order excluding every forward transitive set
+of anchored capacity. Connectedness of B is expressed by the existence
+of an edge across every nontrivial cut. -/
+theorem prescribed_order_connected (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (connected : ∀ A ⊆ B, A.Nonempty → A ≠ B → ∃ x ∈ A, ∃ y ∈ B, y ∉ A ∧ U x y)
+    (out : q ∉ B) (p3 : ContainsP3 U (insert q B)) :
+    ∃ k : V → ℕ, (∀ u ∈ insert q B, ∀ v ∈ insert q B, k u = k v → u = v) ∧
+      (∀ x ∈ B, k q < k x) ∧
+      ∀ S ⊆ insert q B, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → k u < k v) → S.card < anchoredCap U q (insert q B) := by
+  classical
+  apply (prescribed_order_iff sym loopless out).mpr
   obtain ⟨a, ha, b, hb, c, hc, ab, bc, ac, no⟩ := p3
-  by_cases nx : X.Nonempty
-  case neg =>
-    have inside {u v : V} (hu : u ∈ insert q B) (hv : v ∈ insert q B) (e : U u v) :
-        u ∈ B := by
-      apply (mem_insert.mp hu).resolve_left
-      rintro rfl
-      have vb := (mem_insert.mp hv).resolve_left (fun eq => loopless u (eq ▸ e))
-      exact nx ⟨v, (mem v).mpr ⟨vb, (sym u v).mp e⟩⟩
-    exact path_case sym loopless out (inside ha hb ab) (inside hb hc bc)
-      (inside hc hb ((sym b c).mp bc)) ab bc ac no
-      (fun u hu uq => (nx ⟨u, (mem u).mpr ⟨hu, uq⟩⟩).elim)
-  have proper : X ≠ B := by
-    intro eq
-    have all (u : V) (hu : u ∈ B) : U u q := ((mem u).mp (eq.symm ▸ hu)).2
-    rcases mem_insert.mp ha with rfl | h
-    · exact no ((sym a c).mpr (all c ((mem_insert.mp hc).resolve_left ac.symm)))
-    rcases mem_insert.mp hc with rfl | h'
-    · exact no (all a h)
-    -- The closed neighbourhood of a omits c. Crossing this cut gives
-    -- an induced three-vertex path entirely inside X = B.
-    let N := B.filter (fun u => u = a ∨ U a u)
-    have an : a ∈ N := mem_filter.mpr ⟨h, .inl rfl⟩
-    have cn : c ∉ N := fun e => no (((mem_filter.mp e).2).resolve_left ac.symm)
-    have proper : N ≠ B := fun e => cn (e.symm ▸ h')
-    obtain ⟨x, xn, y, yb, yn, xy⟩ := connected N (filter_subset _ _) ⟨a, an⟩ proper
-    have ay : ¬ U a y := fun e => yn (mem_filter.mpr ⟨yb, .inr e⟩)
-    obtain ⟨xb, rfl | ax⟩ := mem_filter.mp xn
-    · exact ay xy
-    rw [eq] at inner
-    exact inner ⟨a, h, x, xb, y, yb, ax, xy, fun e => yn (e ▸ an), ay⟩
-  obtain ⟨x, hx, w, hw, wx, xw⟩ := connected X (filter_subset _ _) nx proper
-  exact crossing_case sym loopless out mem inner hx hw wx xw
+  -- If q is an endpoint of this path, the middle vertex has a crossing edge.
+  rcases mem_insert.mp ha with rfl | h
+  · exact .inr ⟨b, (mem_insert.mp hb).resolve_left (fun e => loopless a (e ▸ ab)),
+      c, (mem_insert.mp hc).resolve_left ac.symm, (sym a b).mp ab,
+      fun ca => no ((sym c a).mp ca), bc⟩
+  rcases mem_insert.mp hc with rfl | h'
+  · exact .inr ⟨b, (mem_insert.mp hb).resolve_left (fun e => loopless c (e ▸ bc)),
+      a, h, bc, no, (sym a b).mp ab⟩
+  -- Otherwise B contains the nonadjacent vertices a and c. Crossing
+  -- the closed neighbourhood of a gives an induced path entirely in B.
+  let N := B.filter (fun u => u = a ∨ U a u)
+  have an : a ∈ N := mem_filter.mpr ⟨h, .inl rfl⟩
+  have cn : c ∉ N := fun e => no (((mem_filter.mp e).2).resolve_left ac.symm)
+  have proper : N ≠ B := fun e => cn (e.symm ▸ h')
+  obtain ⟨x, xn, y, yb, yn, xy⟩ := connected N (filter_subset _ _) ⟨a, an⟩ proper
+  have ay : ¬ U a y := fun e => yn (mem_filter.mpr ⟨yb, .inr e⟩)
+  obtain ⟨xb, rfl | ax⟩ := mem_filter.mp xn
+  · exact (ay xy).elim
+  exact .inl ⟨a, h, x, xb, y, yb, ax, xy, fun e => yn (e ▸ an), ay⟩
 
 /-- Prescribe q first in an order excluding every forward transitive set
 of anchored capacity, provided B has a spanning path and adjoining q
@@ -299,5 +356,35 @@ theorem prescribed_order (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ 
       ∀ S ⊆ insert q B, ∀ D, Orients U D → TransitiveOn D S →
         (∀ u ∈ S, ∀ v ∈ S, D u v → k u < k v) → S.card < anchoredCap U q (insert q B) :=
   prescribed_order_connected sym loopless (path_connected sym path) out p3
+
+/-- For an arbitrary remainder, exclude every forward transitive set
+of anchored capacity. We allow q to move in the order when no edge
+crosses between its neighbours and non-neighbours in B minus q. -/
+theorem leaf_order (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (hq : q ∈ B) (p3 : ContainsP3 U B) :
+    ∃ k : V → ℕ, (∀ u ∈ B, ∀ v ∈ B, k u = k v → u = v) ∧
+      ∀ S ⊆ B, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → k u < k v) → S.card < anchoredCap U q B := by
+  by_cases cross : ∃ x ∈ B.erase q, ∃ w ∈ B.erase q, U x q ∧ ¬ U w q ∧ U x w
+  · obtain ⟨k, inj, _, small⟩ := prescribed_order_crossing sym loopless (notMem_erase q B) cross
+    rw [insert_erase hq] at inj small
+    exact ⟨k, inj, small⟩
+  -- With no crossing edge, every transitive set can take q as a sink.
+  have bound : cap U B ≤ anchoredCap U q B := by
+    obtain ⟨D, o⟩ := simple_orientation U sym loopless
+    obtain ⟨T, E, sub, oe, te, size⟩ := cap_attained U D o B
+    have pred : ∀ u ∈ T, u ≠ q → ∀ v ∈ T, E u v → U v q → U u q := by
+      intro u hu uq v hv edge vq
+      by_contra no
+      have ne : v ≠ q := fun e => loopless q (e ▸ vq)
+      exact cross ⟨v, mem_erase.mpr ⟨ne, sub hv⟩, u, mem_erase.mpr ⟨uq, sub hu⟩,
+        vq, no, (sym u v).mp ((oe u v).1 edge)⟩
+    obtain ⟨F, ofF, tf, _, sink⟩ := insert_sink sym loopless oe te q pred
+    rw [← size]
+    exact (card_le_card (subset_insert q T)).trans
+      (anchored_le (insert_subset hq sub) ⟨F, ofF, tf, fun _ v _ => sink v⟩)
+  obtain ⟨a, ha, b, hb, c, hc, ab, bc, ac, no⟩ := p3
+  obtain ⟨k, inj, small⟩ := excluding_order U sym loopless B ha hb hc ab bc ac no
+  exact ⟨k, inj, fun S sub D o tr fwd => (small S sub D o tr fwd).trans_le bound⟩
 
 end GPInterval.Rank.Pair

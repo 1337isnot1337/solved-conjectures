@@ -110,6 +110,9 @@ The formal statement in [GPJoins.lean](GPJoins.lean) uses a finite vertex type a
 - [GPCutVertex.lean](GPCutVertex.lean) proves the full interval for a [traceable graph with a cut vertex](CUT-VERTEX.md). The [two-end theorem](GPAnticomplete.lean) and [separating pair argument](GPAnticompleteCuts.lean) also handle [a consecutive pair in the triangle-free case](ANTICOMPLETE.md).
 - [GPConsecutivePair.lean](GPConsecutivePair.lean) covers [consecutive separating vertices](CONSECUTIVE-PAIR.md) without a triangle restriction. Its [one-side transfer](GPPairTransfer.lean) uses an [order with a prescribed first vertex](GPPairOrder.lean).
 - [GPEndpointCut.lean](GPEndpointCut.lean) treats a [cut vertex after deleting a Hamilton path endpoint](ENDPOINT-CUT.md). [GPHamiltonianCut.lean](GPHamiltonianCut.lean) rotates a Hamilton cycle to cover any separating pair and proves the degree-two corollary.
+- [GPDegreeFull.lean](GPDegreeFull.lean) gives the [exact spectrum for every traceable graph with a vertex of degree two](DEGREE-TWO.md). [GPCrossTerminal.lean](GPCrossTerminal.lean) and [GPDegreeFar.lean](GPDegreeFar.lean) handle the cases with and without a crossing edge of small exterior capacity.
+- [GPTwinFull.lean](GPTwinFull.lean) covers a [clique with two common outside neighbours](CLIQUE-EAR.md). It uses [orientations within the clique](GPTwinUpper.lean) for high scores and [moving a vertex onto a geodesic](GPTwinGate.lean) for lower scores. [GPTwinSmall.lean](GPTwinSmall.lean) gives the corollary for a component of order at most two after deleting two vertices.
+- [GPDegreePath.lean](GPDegreePath.lean) gives a [shorter degree-two bound](DEGREE-TWO-SHORT.md) in terms of the clique number. [GPTriangleDegree.lean](GPTriangleDegree.lean) completes the triangle-free case with a [direct proof of scores five through seven](DEGREE-TWO-SHORT.md#scores-five-through-seven-without-enumeration).
 - [GPTriangleBand.lean](GPTriangleBand.lean) proves the [upper interval for triangle-free traceable graphs](TRIANGLE-FREE.md#reduction-to-the-terminal-vertices). The small-score part uses a separate C++ search.
 
 Run the [verification script](verify_interval.sh) from the repository root with the pinned Lean dependencies built.
@@ -119,7 +122,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-Clear1nsight used OpenAI Codex for the separating-pair proofs and their formalization. The script compiles 53 modules with warnings treated as errors on Lean 4.35.0. It checks 38 conclusions, audits 241 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+Clear1nsight used OpenAI Codex for the separating-pair, degree-two and clique extension proofs and their formalization. The script compiles 90 modules with warnings treated as errors on Lean 4.35.0. It checks 56 conclusions, audits 351 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 

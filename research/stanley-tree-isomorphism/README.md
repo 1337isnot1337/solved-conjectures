@@ -1,5 +1,13 @@
 # Stanley’s tree-isomorphism conjecture
 
+## A path through all branch vertices
+
+For trees of maximum degree three, the ordinary invariant gives a signed polynomial of subsets of reduced edges. It determines which twig lengths occur together at a branch vertex, as a multiset of bags. When all branch vertices lie on a path, the tree is determined among all finite trees if the spacings are equal. For arbitrary spacings the same conclusion holds if the two absolute differences between the end twig lengths differ, either difference is zero, or some end length never occurs on the interior. The general question remains open.
+
+- [Edge polynomial and equal spacings](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/SPINE-TRANSFER.md)
+- [Unequal spacings](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/ENDPOINT-POLES.md)
+- [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_spine_transfer.py)
+
 ## Both endpoints of a largest split
 
 Delete each edge and list the smaller component orders. If the largest occurs once and both endpoints of its edge have degree at least the second largest order, the ordinary chromatic symmetric function distinguishes the tree among all finite trees. The proof counts peripheral stars and factors the polynomial for connected sets meeting either endpoint. The general problem remains open. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/PAIRS.md) · [Exact check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_pairs.py)

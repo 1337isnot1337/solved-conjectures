@@ -14,7 +14,13 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPExtraClique GPSinkGlueDefs GPInducedSide GPSinkGlue GPExtraCliqueCut GPCliqueCut GPCutVertex
          GPPairDefs GPPairChoice GPPairClique GPPairEnds GPPairForce GPPairOrder GPPairUpper GPPairLower GPPairCount GPPairTransfer
          GPPairSideBridge GPPairSide GPConsecutivePair
-         GPEndpointDefs GPEndpointBase GPEndpointClique GPEndpointLower GPEndpointSingle GPEndpointUpper GPEndpointCut GPHamiltonianCut)
+         GPEndpointDefs GPEndpointBase GPEndpointClique GPEndpointLower GPEndpointSingle GPEndpointUpper GPEndpointCut GPHamiltonianCut
+         GPDegreeRotation GPDegreeDetour GPDegreeGate GPDegreeSplit GPDegreePath
+         GPEndLoss GPEndParity GPFirstFive GPDegreeFive GPTriangleDegree
+         GPDegreeDefs GPClusterEntry GPConnectedTerminal GPFrontRotation GPTransitiveJoins
+         GPDegreeProfile GPCrossBase GPCrossTerminal GPDegreeOuter GPDegreeFar GPDegreeFull
+         GPTwinDefs GPTwinUpperCore GPTwinUpper GPTwinPath GPTwinRotation GPTwinForce GPTwinTransfer GPTwinGate
+         GPTwinDetour GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -31,6 +37,10 @@ import GPCutVertex
 import GPConsecutivePair
 import GPEndpointCut
 import GPHamiltonianCut
+import GPDegreePath
+import GPTriangleDegree
+import GPDegreeFull
+import GPTwinSmall
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -290,6 +300,131 @@ example {r : V → ℕ} (ord : PathOrder U univ r)
     (close : ∀ x y, r x + 1 = Fintype.card V → r y = 0 → U x y)
     (degree : ∃ v, (univ.filter (U v)).card = 2) : Interval U :=
   hamiltonian_degree_two_interval U sym loopless ord close degree
+
+omit adj in
+example (B : Finset V) (q : V) (out : q ∉ B) :
+    (∃ k : V → ℕ, (∀ u ∈ insert q B, ∀ v ∈ insert q B, k u = k v → u = v) ∧
+      (∀ x ∈ B, k q < k x) ∧
+      ∀ S ⊆ insert q B, ∀ D, Orients U D → TransitiveOn D S →
+        (∀ u ∈ S, ∀ v ∈ S, D u v → k u < k v) → S.card < Pair.anchoredCap U q (insert q B)) ↔
+    ContainsP3 U B ∨ ∃ x ∈ B, ∃ w ∈ B, U x q ∧ ¬ U w q ∧ U x w :=
+  Pair.prescribed_order_iff sym loopless out
+
+omit adj in
+example (A : Finset V) (x p q : V) (s : V → ℕ)
+    (ord : PathOrder U A s) (hp : p ∈ A) (first : s p = 0)
+    (hx : x ∉ A) (hq : q ∉ A) (qx : q ≠ x) (neighbours : ∀ y, U x y ↔ y = p ∨ y = q)
+    (p3 : ContainsP3 U ((univ \ A).erase x)) :
+    ∃ D, Orients U D ∧ score D = cap U (univ \ A) :=
+  Pair.degree_gate sym loopless ord hp first hx hq qx neighbours rfl p3
+
+omit adj in
+example (path : HasPath U univ) (k : ℕ)
+    (bound : ∀ H : Finset V, (∀ a ∈ H, ∀ b ∈ H, a ≠ b → U a b) → H.card ≤ k)
+    (degree : ∃ x, (univ.filter (U x)).card = 2)
+    (t : ℕ) (lo : 3*k + 2 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  traceable_degree_two_band U sym loopless path bound degree t lo hi
+
+omit adj in
+example (path : HasPath U univ) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (degree : ∃ x, (univ.filter (U x)).card = 2)
+    (t : ℕ) (lo : 8 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  triangle_degree_two_band U sym loopless path tri degree t lo hi
+
+omit adj in
+example (s : V → ℕ) (ord : PathOrder U univ s) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (i j : ℕ) (left : 3 ≤ i) (right : 3 ≤ j) (span : i+j ≤ Fintype.card V)
+    (trans : ∃ D, Orients U D ∧ TransitiveOn D (front s i ∪ front (reverseRank s) j)) :
+    ∃ D, Orients U D ∧ score D = i+j :=
+  Pair.end_loss_pair sym loopless ord tri left right span trans
+
+omit adj in
+example (s : V → ℕ) (ord : PathOrder U univ s) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (p x q a b : V) (px : s p + 1 = s x) (xq : s x + 1 = s q)
+    (neighbours : ∀ y, U x y ↔ y = p ∨ y = q)
+    (ap : s a ≤ s p) (qb : s q ≤ s b) (edge : U a b)
+    (t : ℕ) (close : s a + reverseRank s b + 4 ≤ t) (hi : t < cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.short_detour sym loopless ord tri px xq neighbours ap qb edge close hi
+
+omit adj in
+example (path : HasPath U univ) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (degree : ∃ x, (univ.filter (U x)).card = 2) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_triangle_degree_two_spectrum U sym loopless path tri degree t
+
+omit adj in
+example (path : HasPath U univ) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
+    (degree : ∃ x, (univ.filter (U x)).card = 2) : Interval U :=
+  traceable_triangle_degree_two_interval U sym loopless path tri degree
+
+omit adj in
+example (H : Finset V) (path : HasPath U (univ \ H)) (out : H ≠ univ)
+    (v : V) (hv : v ∈ H) (p3 : ContainsP3 U H)
+    (cl : ¬ ContainsP3 U (H.erase v))
+    (uniform : ∀ a ∈ H.erase v, ∀ b ∈ H.erase v, U a b → U v a → U v b) :
+    ∃ D, Orients U D ∧ score D = H.card + 1 :=
+  Pair.entry_clusters sym loopless path out v hv p3 cl uniform
+
+omit adj in
+example (H : Finset V) (path : HasPath U (univ \ H)) (big : 5 ≤ H.card)
+    (conn : ∀ A ⊆ H, A.Nonempty → A ≠ H → ∃ x ∈ A, ∃ y ∈ H, y ∉ A ∧ U x y)
+    (tr : ∃ D, Orients U D ∧ TransitiveOn D H)
+    (missing : ∀ x ∈ H, ∃ y ∈ H, x ≠ y ∧ ¬ U x y)
+    (del : ∀ x ∈ H, ¬ Pair.Clique U (H.erase x)) : ∃ D, Orients U D ∧ score D = H.card :=
+  Pair.connected_terminal sym loopless path big conn tr missing del
+
+omit adj in
+example (path : HasPath U univ) (degree : ∃ x, (univ.filter (U x)).card = 2) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_degree_two_spectrum U sym loopless path degree t
+
+omit adj in
+example (path : HasPath U univ) (degree : ∃ x, (univ.filter (U x)).card = 2) :
+    Interval U :=
+  traceable_degree_two_interval U sym loopless path degree
+
+omit adj in
+example (cl : Pair.Clique U X) (hom : ∀ a ∈ X, ∀ b ∈ X, ∀ y, y ∉ X → (U a y ↔ U b y))
+    (big : 2 ≤ X.card) (p3 : ContainsP3 U (univ \ X)) (t : ℕ)
+    (lo : cap U (univ \ X) < t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.twin_upper sym loopless cl hom big p3 t lo hi
+
+omit adj in
+example (p q x y : V) (ear : Pair.Ear U X p q) (hx : x ∈ X) (hy : y ∈ X) (xy : x ≠ y)
+    (P : Finset V) (s : V → ℕ) (ord : PathOrder U P s) (dis : Disjoint X P)
+    (hp : p ∈ P) (first : s p = 0) (later : q ∈ P → 0 < s q)
+    (p3 : ContainsP3 U ((univ \ X) \ P)) :
+    ∃ D, Orients U D ∧ score D = cap U (insert x (insert y ((univ \ X) \ P))) :=
+  Pair.twin_gate sym loopless ear hx hy xy ord dis hp first later p3
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (ne : X.Nonempty)
+    (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (links : ∀ z ∈ X, ∀ v, U z v ↔ (v ∈ X ∧ v ≠ z) ∨ v = p ∨ v = q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_ear_spectrum U sym loopless path X p q ne ⟨links, px, qx, pq⟩ t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (ne : X.Nonempty)
+    (ear : Pair.Ear U X p q) : Interval U :=
+  traceable_ear_interval U sym loopless path X p q ne ear
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 2)
+    (cut : ∀ x ∈ X, ∀ y, U x y → y ∈ X ∨ y = p ∨ y = q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_small_cut_spectrum U sym loopless path X p q pq px qx ne small cut t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 2)
+    (cut : ∀ x ∈ X, ∀ y, U x y → y ∈ X ∨ y = p ∨ y = q) : Interval U :=
+  traceable_small_cut_interval U sym loopless path X p q pq px qx ne small cut
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -301,11 +436,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 53
-test "$(grep -c '^example ' Audit.lean)" -eq 38
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 241
+test "${#modules[@]}" -eq 90
+test "$(grep -c '^example ' Audit.lean)" -eq 56
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 351
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 241
-echo 'Checked 38 conclusions and 241 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 351
+echo 'Checked 56 conclusions and 351 axiom reports.'
 leanchecker -v "${modules[@]}"

@@ -21,3 +21,11 @@ The reader checked the central quotient, the list of restricted weights, the mul
 No blocking error was found in this scope, subject to the cited results, the weight tables and the stated finite calculations. The reader did not execute the script, independently audit the source tables, assess priority or check a combined quotient.
 
 After review the type $F_4$ draft changed only in inline formula delimiters and display line breaks.
+
+## Vector central character of type D₄
+
+At 01:55 UTC on 27 December 2026 the same reader reviewed the vector-sector proof with SHA-256 digest `76cdaf98d0dc4d4d41f6d19b7d35b4a7232e79807fb2eca945e82293b5fe8d7d` and inspected the script with digest `95e4fd81fce9ee6d34babbae589067569b1b1cae60f66834c35950c4e110f49a`.
+
+The reader checked the exclusion of other Steinberg weights, the socle coefficients, the two alternating operators and the cancellation over different slots in the third exterior power. They checked why the correction from the two extra diagonal bivectors occurs twice per slot, how the inverse determinant tensor acts, and why the contractions vanish on exterior multiplication. They verified the projective dimensions in units of 4096 and the counts from triality and the two special kernels.
+
+The reader found no blocking error subject to the representation tables, identifications of kernels and standard representation theory used in the draft. The review did not assess priority, execute the script or verify any formalization. Only math formatting changed after review.

@@ -70,7 +70,7 @@ variable [Fintype V] {r : V → ℕ} {i j m n t : ℕ}
 private theorem front_incl (le : m ≤ i) : front r m ⊆ front r i :=
   fun _ h => mem_front.mpr ((mem_front.mp h).trans_le le)
 
-private theorem opposite (span : i + j ≤ Fintype.card V) :
+theorem opposite (span : i + j ≤ Fintype.card V) :
     Disjoint (front r i) (front (reverseRank r) j) := by
   apply disjoint_left.mpr
   intro v hv hw
@@ -81,7 +81,7 @@ private theorem opposite (span : i + j ≤ Fintype.card V) :
 
 variable [DecidableEq V]
 
-private theorem intervening (ord : PathOrder U univ r) (span : i + j ≤ Fintype.card V) :
+theorem intervening (ord : PathOrder U univ r) (span : i + j ≤ Fintype.card V) :
     HasPath U (univ \ (front r i ∪ front (reverseRank r) j)) := by
   refine ⟨_, middle_order ord _ i (Fintype.card V - j) (by omega) (by omega) ?_⟩
   intro x
@@ -187,7 +187,7 @@ private theorem star_entry (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, �
   · exact extreme.resolve_left h y hy
   exact h x hx
 
-private theorem end_five (sym : ∀ u v, U u v ↔ U v u)
+theorem end_five (sym : ∀ u v, U u v ↔ U v u)
     (loopless : ∀ u, ¬ U u u) (ord : PathOrder U univ r) (size : 5 ≤ Fintype.card V)
     (left : ContainsP3 U (front r 3))
     (sep : ∀ x ∈ front r 3, ∀ y ∈ front (reverseRank r) 1, ¬ U x y) :
