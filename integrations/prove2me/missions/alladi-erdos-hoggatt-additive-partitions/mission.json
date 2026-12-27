@@ -1,0 +1,44 @@
+{
+  "name": "When a saturated set determines its additive partition",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAlladiErdosHoggatt.unique_iff_length_gaps",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAlladiErdosHoggatt",
+      "title": "Partitions avoiding a prescribed set of sums",
+      "file": "Definitions/Def_Prove2MeAlladiErdosHoggatt.lean",
+      "natural_language_statement": "A two-colouring of the positive integers avoids S if distinct integers whose sum belongs to S have different colours. A set S is saturated if a colouring avoids S and none avoids any enlargement by one missing integer greater than two. Form L as the least set of nonnegative integers containing 0, 1 and s−1 for s in S, closed under inserting 2a−b when a < b < 2a.\n\nK. Alladi, P. Erdős and V. E. Hoggatt Jr., final question on p. 211 (1978), <https://users.renyi.hu/~p_erdos/1978-16.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/REVIEW.md>\n\nEvans’s counterexample appears on pp. 244–245, <https://mathweb.ucsd.edu/~revans/Additive.pdf#page=6> and <https://mathweb.ucsd.edu/~revans/Additive.pdf#page=7>.",
+      "source": "OpenAI Codex and Cinna Davis, When a saturated set determines its additive partition, https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/PROOF.md (problem source, K. Alladi, P. Erdős and V. E. Hoggatt Jr., final question on p. 211 (1978), https://users.renyi.hu/~p_erdos/1978-16.pdf#page=11)",
+      "tags": [
+        "additive-number-theory",
+        "graph-coloring",
+        "combinatorics-on-words"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "523fdeabfb3e2bde0638f7821446fd3784ded838f0177a25a7788c886d36c26e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlladiErdosHoggatt.unique_iff_length_gaps",
+      "title": "When a saturated set determines its additive partition",
+      "file": "missions/alladi-erdos-hoggatt-additive-partitions/goal.lean",
+      "natural_language_statement": "For every saturated S the avoiding colouring is unique up to a global exchange of colours if and only if for every positive a in L there is b in L with a < b ≤ 2a.\n\nK. Alladi, P. Erdős and V. E. Hoggatt Jr., final question on p. 211 (1978), <https://users.renyi.hu/~p_erdos/1978-16.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/REVIEW.md>\n\nEvans’s counterexample appears on pp. 244–245, <https://mathweb.ucsd.edu/~revans/Additive.pdf#page=6> and <https://mathweb.ucsd.edu/~revans/Additive.pdf#page=7>.",
+      "source": "OpenAI Codex and Cinna Davis, When a saturated set determines its additive partition, https://github.com/1337isnot1337/solved-conjectures/blob/4fc53b7e508dcf2e3d76f02d058be4b37c77e2a4/research/alladi-erdos-hoggatt-additive-partitions/PROOF.md (problem source, K. Alladi, P. Erdős and V. E. Hoggatt Jr., final question on p. 211 (1978), https://users.renyi.hu/~p_erdos/1978-16.pdf#page=11)",
+      "tags": [
+        "additive-number-theory",
+        "graph-coloring",
+        "combinatorics-on-words"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a13ffcd3ad7726636e44a1e5282cd021de291a80399a3a025680d2d4a0842305"
+    }
+  ]
+}

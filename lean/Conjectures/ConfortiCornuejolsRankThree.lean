@@ -2210,4 +2210,3 @@ theorem mfmc_of_card_le_fifteen (hCGM : PackingImpliesIdeal V) (H : Finset (Fins
   omega
 
 end ConfortiCornuejolsRankThree
-

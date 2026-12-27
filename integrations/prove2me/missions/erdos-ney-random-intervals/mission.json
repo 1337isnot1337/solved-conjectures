@@ -1,0 +1,43 @@
+{
+  "name": "The crossing criterion and count for the one-sided Erdős–Ney process",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosNeyRandomIntervals.crossings_at_zero",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosNeyRandomIntervals",
+      "title": "Independent starts, simultaneous updates and a race between two walks",
+      "file": "Definitions/Def_Prove2MeErdosNeyRandomIntervals.lean",
+      "natural_language_statement": "At site i ≥ 0 start white independently with probability uᵢ. In a simultaneous update each site independently copies the old colour to its right with probability q, takes white if either old colour is white with probability p − q, and retains its colour with probability 1 − p, where 0 < q < p ≤ 1. Count changes at site zero through t updates. Set ρ = (p − q)/(p(1 − q)). In an independent sample mark site i with probability ρuᵢ. For successive marked sites i < j weight the pair by the chance that the (i + 1)st q-success strictly precedes the jth p-success in two independent sequences. W(t) is the expected sum of these weights for 1 ≤ i ≤ t.\n\nP. Erdős and P. Ney, Some Problems on Random Intervals and Annihilating Particles (1974), Question 2′, pp. 829–830, <https://users.renyi.hu/~p_erdos/1974-32.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The crossing criterion and count for the one-sided Erdős–Ney process, https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/PROOF.md (problem source, P. Erdős and P. Ney, Some Problems on Random Intervals and Annihilating Particles (1974), Question 2′, pp. 829–830, https://users.renyi.hu/~p_erdos/1974-32.pdf#page=2)",
+      "tags": [
+        "random-walks",
+        "recurrence",
+        "interacting-particle-systems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "658ef6681132e8969838c7e30971b780bfc6273dd1c3f574fbfb3092938a9dd0"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosNeyRandomIntervals.crossings_at_zero",
+      "title": "The crossing criterion and count for the one-sided Erdős–Ney process",
+      "file": "missions/erdos-ney-random-intervals/goal.lean",
+      "natural_language_statement": "For each profile, almost surely the number of changes diverges exactly when W(t) diverges, in which case it is asymptotic to 2W(t). Otherwise the eventual colour is white exactly when ∑uᵢ diverges. Put A = 1/(ρ log(p/q)). If i uᵢ = a log log i + c log log log i + O(1) with a > 0, divergence holds exactly when a < A or a = A and c ≤ 2A.\n\nP. Erdős and P. Ney, Some Problems on Random Intervals and Annihilating Particles (1974), Question 2′, pp. 829–830, <https://users.renyi.hu/~p_erdos/1974-32.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The crossing criterion and count for the one-sided Erdős–Ney process, https://github.com/1337isnot1337/solved-conjectures/blob/d67fdbea548d6ab237da549b0e90841d5b187412/research/erdos-ney-random-intervals/PROOF.md (problem source, P. Erdős and P. Ney, Some Problems on Random Intervals and Annihilating Particles (1974), Question 2′, pp. 829–830, https://users.renyi.hu/~p_erdos/1974-32.pdf#page=2)",
+      "tags": [
+        "random-walks",
+        "recurrence",
+        "interacting-particle-systems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "29eb48b8cedae6f83381b1af2d8f9e7cd93c33eb568c8399f199c58b8ae1a603"
+    }
+  ]
+}

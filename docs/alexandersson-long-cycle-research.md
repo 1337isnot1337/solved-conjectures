@@ -1,19 +1,18 @@
 # Alexandersson's long-cycle excedance conjecture
 
-Status: open research, no proof or counterexample claimed. Scope is every k>=3 and every n>=k, not a fixed-k or bounded-n case. Coordination: solved-conjectures issue55.
+**Resolved externally.** [ProgramComputer and Bowen Zuo](https://github.com/ProgramComputer/open-math-research/blob/1eb3ace0bcf767f7fedca893ace017b1ce2963d6/topics/long-cycle-excedances/all-cutoffs/README.md) proved consecutive interlacing for every minimum cycle length of at least three and every admissible size. After removing the common factor t, the roots are simple, strictly negative and strictly interlacing. [Bowen Zuo](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/blob/e632c19bc246b819cd6b882cbf22c2fa9bc453de/paper/main.tex#L18-L35) proved real-rootedness for ordinary descents over the same range. The descent question asks only for real roots. See the [statement comparison](https://github.com/1337isnot1337/solved-conjectures/issues/81#issuecomment-8107012872) for both results.
+
+The notes below record the earlier work in [issue 55](https://github.com/1337isnot1337/solved-conjectures/issues/55) and [issue 81](https://github.com/1337isnot1337/solved-conjectures/issues/81).
 
 ## Canonical statement and literature check
 
 For permutations pi of [n] whose cycles all have length at least k, define E_{n,k}(t) as the sum of t^{exc(pi)}, where exc(pi) counts indices i with pi(i)>i. The conjecture asserts real-rootedness of every E_{n,k} and consecutive interlacing in n, allowing common roots.
 
-Primary statement: Per Alexandersson, SymCat, 'Real-rooted polynomials: open problems', section 'Permutations with long cycles', page dated2026-11-19:
-https://www.symmetricfunctions.com/realRootedOpenProblems.htm
+Per Alexandersson gave the [original statements](https://github.com/PerAlexandersson/symmetricfunctions.com/blob/b4a005205cfd78dd987facedf2e1916ef1e308fd/tex-source/realRootedOpenProblems.tex#L40-L96) in *Real-rooted polynomials: open problems*.
 
-Current author issue2590 explicitly retains this cycle analogue as open for k>=3:
+The November 2026 search also checked the author’s broader question on block weights.
 https://github.com/PerAlexandersson/RealRooted/issues/2590
-Its comments endpoint was checked2026-11-20 and returned no comments. Exact phrase and related-term searches (long-cycle excedance, minimum-cycle-length Eulerian, associated Eulerian, restricted-cycle real-rootedness) revealed no resolution. The generalizations called r-derangements can instead concern distinguished elements in separate cycles and must not be conflated. The k=2 derangement case is known. Descent polynomials are a separate conjecture and are not the target.
-
-Our repository's live issue list was checked before the claim; no long-cycle lane was present. This is a recently author-posed named conjecture, not an Erdős problem.
+The issue had no comments on 20 November 2026. Exact phrase and related-term searches (long-cycle excedance, minimum-cycle-length Eulerian, associated Eulerian, restricted-cycle real-rootedness) revealed no resolution. The generalizations called r-derangements can instead concern distinguished elements in separate cycles and must not be conflated. The k=2 derangement case is known. Descent polynomials are a separate conjecture and are not the target.
 
 ## Exact combinatorial recurrence
 
@@ -66,11 +65,11 @@ The k=3 case alone is NOT a counterexample to this proposed induction: its repea
 
 Thus one must quantitatively bound the lag term against the derivative term where their signs oppose. Simply citing a real-rootedness-preserving differential operator and positivity of the extra term is invalid.
 
-## Diagnostics and remaining gap
+## Earlier diagnostics
 
 [`long_cycle_probe.py`](long_cycle_probe.py) builds exact integer rows from the recurrence and gamma coefficients. Selected first multi-cycle rows were tested with exact Sturm root counts; no failure appeared in the completed sampled checks. The original of that script was never committed. The present one was rewritten from the recurrence above on 24 December 2026 and checks its rows against direct enumeration for k=3,4,5 up to n=7. [`long_cycle_interlace.py`](long_cycle_interlace.py) imports it, uses floating-point roots only to screen for candidate failures, and invokes exact root counts on proposed linear combinations before treating one as an obstruction. A run on 24 December 2026 covered k from 3 to 33 and k<=n<3k+5 with no failure. No counterexample has been certified.
 
-These computations are reconnaissance, not a claimed result and not a proof for all n or k. The original conjecture remains unresolved in this work. Promising next steps require a full quantitative lag inequality, a genuinely compatible refinement, or a structural real-rootedness representation. An ordinary product-interlacing assertion is insufficient for the reason above.
+These computations tested finitely many rows. The all-size proof cited above settles the conjecture.
 
 ## Boundary: Pólya-frequency length weights alone are insufficient
 

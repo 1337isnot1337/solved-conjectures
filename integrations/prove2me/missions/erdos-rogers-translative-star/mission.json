@@ -1,0 +1,43 @@
+{
+  "name": "A lower bound at every tile of a translative tiling through dimension five",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTranslativeStar.star_lower_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTranslativeStar",
+      "title": "Translative tilings and the tiles meeting a given tile",
+      "file": "Definitions/Def_Prove2MeTranslativeStar.lean",
+      "natural_language_statement": "In real Euclidean d-space let K be a compact convex set with nonempty interior. A set X of translation vectors gives a tiling if the sets K + x for x in X cover the whole space and their interiors are pairwise disjoint. Count the distinct vectors y in X for which K + y meets K + x, including x and all boundary contacts.\n\nP. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies, p. 41, <https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/TRANSLATES.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, A lower bound at every tile of a translative tiling through dimension five, https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/TRANSLATES.md (problem source, P. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies, p. 41, https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1)",
+      "tags": [
+        "convex-geometry",
+        "tilings",
+        "star-number"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "7e0ef01341e35ad694d0f056d58413b208740e59b2b5c62751b5702b1b157c6e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTranslativeStar.star_lower_bound",
+      "title": "A lower bound at every tile of a translative tiling through dimension five",
+      "file": "missions/erdos-rogers-translative-star/goal.lean",
+      "natural_language_statement": "For every integer d from 1 through 5, every such K and X, and every x in X, at least 2^(d+1) − 1 distinct translates in the tiling meet K + x, counting that tile itself.\n\nP. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies, p. 41, <https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/TRANSLATES.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, A lower bound at every tile of a translative tiling through dimension five, https://github.com/1337isnot1337/solved-conjectures/blob/b470ba2b694edcd484b356eee2d20dea5f9e40a5/research/erdos-rogers-star-number/TRANSLATES.md (problem source, P. Erdős and C. A. Rogers, The star number of coverings of space with convex bodies, p. 41, https://users.renyi.hu/~p_erdos/1964-31.pdf#page=1)",
+      "tags": [
+        "convex-geometry",
+        "tilings",
+        "star-number"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "bf80473ae5717acee7262244ef5c71ec0d45fa81153ff4f50b3cb6a738fe9b98"
+    }
+  ]
+}

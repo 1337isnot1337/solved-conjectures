@@ -1,6 +1,6 @@
 # Scope and verification for Erdős 177
 
-**December 11, 2026.** These are author checks of the four written proofs. There has been no independent review, Lean formalization or external acceptance. The [owner's December 11 instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication of checked proofs during the stated week without independent review.
+**December 11, 2026.** These are author checks of the four written proofs. There has been no independent review, Lean formalization or external acceptance. A partial [Lean formalization](FORMALIZATION.md) was added later. The [owner's December 11 instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication of checked proofs during the stated week without independent review.
 
 ## What was checked
 

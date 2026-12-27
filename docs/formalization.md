@@ -2076,4 +2076,4 @@ finite-instance probabilities.
 
 ## Unranked aside on self-avoiding walks
 
-In the [xkcd 2529 aside](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529), the [root module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/Asides/Xkcd2529.lean) brings together a transfer rule, the four-mark example and two limits. At fixed spacing the expected share tends to zero. At a fixed number of at least two marks, the expected maximum tends to two as the spacing grows. The optimal rate at fixed spacing is open here.
+In the [xkcd 2529 aside](https://github.com/1337isnot1337/solved-conjectures/tree/main/docs/xkcd-2529), the [root module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/Asides/Xkcd2529.lean) brings together a transfer rule, the four-mark example and two limits. At fixed spacing the expected share tends to zero. At a fixed number of at least two marks, the expected maximum tends to two as the spacing grows. The optimal rate at fixed spacing is open here.

@@ -1,0 +1,43 @@
+{
+  "name": "Counting maximal unions of intersecting families",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosKleitmanMaximalUnions.sharp_logarithmic_asymptotic",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosKleitmanMaximalUnions",
+      "title": "Maximal unions on a labelled ground set",
+      "file": "Definitions/Def_Prove2MeErdosKleitmanMaximalUnions.lean",
+      "natural_language_statement": "On the n labelled points, an intersecting family has nonempty intersection for every pair of its members, even equal members. A two-union is the union of two distinct inclusion-maximal intersecting families. M(n) counts distinct two-unions maximal under inclusion among all two-unions. A union is counted only once regardless of its representations.\n\nP. Erdős and D. J. Kleitman, question (3), p. 285, <https://users.renyi.hu/~p_erdos/1974-09.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Counting maximal unions of intersecting families, https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/PROOF.md (problem source, P. Erdős and D. J. Kleitman, question (3), p. 285, https://users.renyi.hu/~p_erdos/1974-09.pdf#page=5)",
+      "tags": [
+        "combinatorics",
+        "set-systems",
+        "enumeration"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "103d864cea42d11a8116e87ea8423a57eadb5a41e12fe5c0d97e5a72b01b13ca"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosKleitmanMaximalUnions.sharp_logarithmic_asymptotic",
+      "title": "Counting maximal unions of intersecting families",
+      "file": "missions/erdos-kleitman-maximal-unions/goal.lean",
+      "natural_language_statement": "As n tends to infinity, log₂ M(n) divided by the central binomial coefficient binom(n,⌊n/2⌋) tends to 1/2.\n\nP. Erdős and D. J. Kleitman, question (3), p. 285, <https://users.renyi.hu/~p_erdos/1974-09.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-kleitman-maximal-unions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Counting maximal unions of intersecting families, https://github.com/1337isnot1337/solved-conjectures/blob/3f5b6d1c8c862991071a28cd516cc84298d0b025/research/erdos-kleitman-maximal-unions/PROOF.md (problem source, P. Erdős and D. J. Kleitman, question (3), p. 285, https://users.renyi.hu/~p_erdos/1974-09.pdf#page=5)",
+      "tags": [
+        "combinatorics",
+        "set-systems",
+        "enumeration"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "30e5719975bf91a51ea9492782fe009deae364aa473b974a4bb26297cce375c2"
+    }
+  ]
+}

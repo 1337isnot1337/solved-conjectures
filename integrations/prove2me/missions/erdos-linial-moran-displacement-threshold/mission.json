@@ -1,0 +1,59 @@
+{
+  "name": "When reversal changes the worst displacement",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosLinialMoran.sharp_displacement_threshold",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosLinialMoran",
+      "title": "Displacement of a permutation after relabeling positions",
+      "file": "Definitions/Def_Prove2MeErdosLinialMoran.lean",
+      "natural_language_statement": "On positions 0 to n − 1, measure the largest ordinary absolute difference between each position and the value there. Minimize over rotations of the positions, then maximize over permutations, to obtain G(n). Allow reversed rotations in the same minimum to obtain H(n). Both values at n = 0 are set to zero.\n\nP. Erdős, N. Linial and S. Moran, conjecture on displacement with reversal (1987), <https://users.renyi.hu/~p_erdos/1987-04.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/REVIEW.md>\n\nFor the cyclic value see <https://users.renyi.hu/~p_erdos/1987-04.pdf#page=5>. For prior bounds and the two possible answers see <https://arxiv.org/pdf/1703.00500#page=13> and <https://arxiv.org/pdf/1905.08098#page=12>.",
+      "source": "OpenAI Codex and Cinna Davis, When reversal changes the worst displacement, https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/PROOF.md (problem source, P. Erdős, N. Linial and S. Moran, conjecture on displacement with reversal (1987), https://users.renyi.hu/~p_erdos/1987-04.pdf#page=11)",
+      "tags": [
+        "permutations",
+        "covering-radius",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5c2d12f2d3ac53716721500533a08f314e11305c7aa858e2ed5c7a158689f844"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosLinialMoran.sharp_displacement_threshold",
+      "title": "When reversal changes the worst displacement",
+      "file": "missions/erdos-linial-moran-displacement-threshold/goal.lean",
+      "natural_language_statement": "For all sufficiently large positive integers k, the positive n satisfying n ≤ H(n) + k have a greatest element. It equals k(k − 1) + 2√2 k^(1/4) + O(1), with a uniform additive error.\n\nP. Erdős, N. Linial and S. Moran, conjecture on displacement with reversal (1987), <https://users.renyi.hu/~p_erdos/1987-04.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/REVIEW.md>\n\nFor the cyclic value see <https://users.renyi.hu/~p_erdos/1987-04.pdf#page=5>. For prior bounds and the two possible answers see <https://arxiv.org/pdf/1703.00500#page=13> and <https://arxiv.org/pdf/1905.08098#page=12>.",
+      "source": "OpenAI Codex and Cinna Davis, When reversal changes the worst displacement, https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/PROOF.md (problem source, P. Erdős, N. Linial and S. Moran, conjecture on displacement with reversal (1987), https://users.renyi.hu/~p_erdos/1987-04.pdf#page=11)",
+      "tags": [
+        "permutations",
+        "covering-radius",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "448b6719c0413e71e0d47c69e4696c80989ae3f9b29acbe6a56513a23ddf6df7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosLinialMoran.reversal_equality_count",
+      "title": "Counting lengths at which reversal leaves the radius unchanged",
+      "file": "missions/erdos-linial-moran-displacement-threshold/erdos-linial-moran-reversal-equality-count.lean",
+      "natural_language_statement": "For integer X tending to infinity, the number of positive n ≤ X with G(n) = H(n) is (8√2/5) X^(5/8) + O(√X).\n\nP. Erdős, N. Linial and S. Moran, conjecture on displacement with reversal (1987), <https://users.renyi.hu/~p_erdos/1987-04.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/REVIEW.md>\n\nFor the cyclic value see <https://users.renyi.hu/~p_erdos/1987-04.pdf#page=5>. For prior bounds and the two possible answers see <https://arxiv.org/pdf/1703.00500#page=13> and <https://arxiv.org/pdf/1905.08098#page=12>.",
+      "source": "OpenAI Codex and Cinna Davis, When reversal changes the worst displacement, https://github.com/1337isnot1337/solved-conjectures/blob/ddb6f8bf2a13f4397525235775ec2ee65ae3f77a/research/erdos-linial-moran-dihedral-displacement/PROOF.md (problem source, P. Erdős, N. Linial and S. Moran, conjecture on displacement with reversal (1987), https://users.renyi.hu/~p_erdos/1987-04.pdf#page=11)",
+      "tags": [
+        "permutations",
+        "covering-radius",
+        "extremal-combinatorics"
+      ],
+      "readback": "erdos-linial-moran-reversal-equality-count-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ba5af04cdc0518fc1816bd2f128d323ef3d55b53b7ce1fd8ec4e46682028e92c"
+    }
+  ]
+}
