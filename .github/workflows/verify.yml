@@ -396,6 +396,9 @@ jobs:
           python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
           python3 results/unavoidable-hypergraphs/eight_pair.py z3
           python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
+      - name: Check even linear star traces and arrow patterns
+        if: ${{ !contains(steps.scope.outputs.skip, ',v956,') }}
+        run: python3 -I -B results/hou-wang-even-linear-stars/check.py
       - name: Check generalized star bounds and ordering lemmas
         if: ${{ !contains(steps.scope.outputs.skip, ',v059,') }}
         run: |

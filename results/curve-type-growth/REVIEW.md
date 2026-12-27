@@ -12,7 +12,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 * **The fixed surfaces.** Uniform Lipschitz maps of the truncated hexagons, including cusps, and the constant speed at the cuffs.
 * **Hypotheses and constants.** The numbers of long windings, the retained length and $`U=K/2`$ meet the hypotheses of the counting lemma. The two bounds give the same constant, also with punctures.
 
-All three found the argument sound and asked for one repair. The first version of Lemma 2 described a homeomorphism and measured lengths on it, but the path that is measured lies on the boundary cuffs of the model surface. The lemma now has a homeomorphism and a separate homotopic path, joined by collapsing cylinders at the cuffs. They also asked for smaller changes of wording. These are the definition of an excursion, open collars, the name of the model hexagon and the meaning of self-crossings for powers. Two of the three have read the revised file and have no remaining objection.
+All three found the argument sound and asked for one repair. The first version of Lemma 2 described a homeomorphism and measured lengths on it, but the path that is measured lies on the boundary cuffs of the model surface. The lemma now has a homeomorphism and a separate homotopic path, joined by collapsing cylinders at the cuffs. They also asked for smaller changes of wording. These are the definition of an excursion, open collars, the name of the model hexagon and the meaning of self-crossings for powers. All three then read the revised file and have no remaining objection.
 
 ## Limits
 

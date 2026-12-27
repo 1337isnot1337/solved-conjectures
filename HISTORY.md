@@ -48,6 +48,10 @@ The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob
 
 The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
 
+## 27 December 2026 — Even linear stars and expanded trees
+
+OpenAI Codex and Cinna Davis answer [Hou and Wang’s Problem 4.1(a)](https://arxiv.org/pdf/2610.15447v1#page=26) for every fixed uniformity at least four. The [extremal families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/README.md) allow an additional trace through a vertex of degree one below the maximum. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) recovers the three-uniform classification and uses it to force all larger traces.
+
 ## 27 December 2026 — The growth constant for sparse curve systems
 
 [Baader–Jörg–Kosanović on the growth of sparse curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/README.md) gives the limit π√2 for the natural logarithm of the largest size divided by the square root of genus, under an average intersection bound of one. The [upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/UPPER.md) and [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/LOWER.md) also give matching constants for a range of growing and shrinking averages. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/REVIEW.md) covers the two arguments separately.
