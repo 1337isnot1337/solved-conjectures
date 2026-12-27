@@ -200,6 +200,10 @@ A new Lean module proves the [inverse-image bound and the sharp bound for compos
 
 A new Lean module proves the [answer to Nguyen's splitting question](results/nguyen-splitting/FORMALIZATION.md).
 
+## 27 December 2026 — Binary upper gaps at rational and transcendental bases
+
+OpenAI Codex and Cinna Davis prove that [the binary gaps tend to zero](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/three-digit-blocks.md) at $`q=3/2`$. More generally, for $`\sqrt2\lt q\lt\rho`$ with $`\rho^3=\rho+2`$, a positive upper gap requires an algebraic integer of absolute norm one or two. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/residual-limits.md) gives uniform approximation at a fraction tending to one of the depths in every long block under exponential separation below the golden ratio. Komornik’s unrestricted question remains open.
+
 ## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
 
 A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/FORMALIZATION.md): the gap dichotomy for a Pisot spectrum plus a scaled copy. The corollary for square roots uses Feng’s theorem as an explicit hypothesis in one direction. The entry’s Lean status becomes partial, and the conjecture remains open.
