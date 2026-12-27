@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Expanded trees with shared minimum-degree neighbors
+
+OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://arxiv.org/pdf/2610.15447v1#page=26) for every fixed uniformity at least four. The [exact classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/README.md) compares the one-core and two-clique families across the excluded-pair threshold $`c=\lceil q(q-b)/2\rceil`$ against $`l=(k-1)/2`$ and resolves the tie at $`c=l`$ in favor of the first family. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) uses a [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) adapted from the even-case argument, tree stability and triangle minimization.
+
 ## 27 December 2026 — Entropy of curves with bounded self-intersection
 
 [Parlier on the entropy of curves with bounded self-intersection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/README.md) settles a question from October 2026. Count multicurves of length at most L with at most εL² self-intersections on a surface with q = −χ. Their growth rate divided by √ε tends to π√(2q) as ε tends to zero. A sharp [entropy inequality for geodesic currents](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/CURRENTS.md) follows on closed surfaces. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) lists the internal checks.
