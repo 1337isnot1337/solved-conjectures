@@ -149,6 +149,28 @@ class StatusChecks(unittest.TestCase):
             self.assertIn(f'<meta http-equiv="refresh" content="0; url={target}">', html)
             self.assertIn(f'href="{target}"', html)
 
+    def test_written_supplements_do_not_inherit_overview_badges(self):
+        with TemporaryDirectory() as directory:
+            b = Builder(Path(directory), 'https://example.test/', 1)
+            for slug, parent, supplement in (
+                ('efx-additive-goods', 'partial', 'ROUNDING.md'),
+                ('erdos-357-distinct-consecutive-sums', 'partial', 'power-prefix.md'),
+                ('erdos-general-position-pinned-distances', 'full', 'LOCAL-AXES.md'),
+                ('erdos-local-transversals', 'partial', 'fixed-seven/INTEGRAL.md'),
+                ('moore-fixed-radius', 'full', 'diameter-three/SEQUENCES-AUDIT.md'),
+            ):
+                b.result_map[slug] = Result(slug, 'Example', 'Math', parent, 'Summary')
+                b.groups[slug] = []
+                for name, expected in ((supplement, 'none'), ('README.md', parent)):
+                    source = f'results/{slug}/{name}'
+                    with self.subTest(source=source):
+                        route = b.route_for(source)
+                        page = Document(source, route, {'blocks': []}, 'Example', '')
+                        with patch.object(b, 'render_blocks', return_value=('', [])):
+                            b.build_document(page)
+                        html = (b.output / route / 'index.html').read_text()
+                        self.assertIn(f'<span class="status" data-status="{expected}">', html)
+
     def test_landing_status_is_explicit(self):
         self.assertEqual(landing_lean_status('**Lean status:** partial. See checked scope.'), 'partial')
         self.assertEqual(landing_lean_status('pending Lean formalization'), 'none')
