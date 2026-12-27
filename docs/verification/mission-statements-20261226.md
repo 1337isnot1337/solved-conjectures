@@ -287,7 +287,9 @@ For every L at least two, two patterns of length 3L + 1 agree in the first L pac
 
 [Erdős's triangle-free bipartization conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-23-vega/README.md) · **Partial**
 
-An ordered crown with normalized nonnegative weights and edge mass at most 4/25 admits a bipartition leaving mass at most 399/10000 within the parts. This is the sparse case.
+For a finite graph with an ordered crown labelling and any nonnegative vertex weights of total mass W, a cut leaves at most W²/25 in monochromatic edges. The [definitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/Definitions/Def_Prove2MeErdos23VegaTemplate.lean) allow missing template edges and count each undirected edge once. Normalization is internal to the proof. The second proof improves the bound to 399/10000 when W = 1 and the edge mass is at most 4/25. The unrestricted triangle-free problem remains open.
+
+- [`Prove2MeErdos23VegaTemplate.weighted_bound`](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/erdos-23-vega.lean) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-23-vega/goal.lean) · [@Nickrobbins95 on Prove2Me](https://prove2.me/submissions/d715108a-1ed7-4287-a3c8-4cfa0c0a5f7c) · [Accepted dependencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns). Prove2Me verified these files in Lean 4.33.1. The earlier GitHub audit applies to the separate sparse estimate below.
 
 - [`Prove2MeErdos23VegaTemplate.sparse_improvement`](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/mission-proofs/sparse_improvement.lean) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/prove2me/missions/erdos-23-vega/sparse-improvement.lean) · [Jaaaayden, using Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/2818)
 

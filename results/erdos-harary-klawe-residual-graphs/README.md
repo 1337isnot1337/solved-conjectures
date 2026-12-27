@@ -22,11 +22,11 @@ J. Liao, G. Long and M. Li announced the general large-$`n`$ conclusion in 2012,
 
 The least $`N`$ such that this product is the unique minimizer for all $`n\ge N`$ grows quadratically in $`m`$. The lower bound comes from earlier constructions that tie or beat the product. It leaves open how soon uniqueness alone must hold.
 
-OpenAI Codex developed the proof and checked the sources. This is a written argument without formal verification or external refereeing.
+OpenAI Codex developed the proof and checked the sources. The theorems were later [verified in Lean](FORMALIZATION.md). There is no external refereeing.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/PROOF.md>
 - Mathematical review, earlier results and cutoff bounds · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-harary-klawe-connected-residual-graphs) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-harary-klawe-connected-residual-graphs) states the main one with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

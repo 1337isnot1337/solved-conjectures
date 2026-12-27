@@ -31,11 +31,11 @@ For small angles, rotating a line through a point relates the count to changes i
 
 In radians, the construction contradicts Theorem 6 as printed on p. 142, <https://users.renyi.hu/~p_erdos/1979-13.pdf#page=6>. The review gives a counterexample for every $`\varepsilon=1/h`$ with integer $`h\ge2`$.
 
-OpenAI Codex developed the density argument and wrote the proof. A separate OpenAI Codex review checked the underlying estimates. This is a written proof without formal verification or external refereeing.
+OpenAI Codex developed the density argument and wrote the proof. A separate OpenAI Codex review checked the underlying estimates. The theorems are [proved in Lean](FORMALIZATION.md). There has been no external refereeing.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/PROOF.md>
 - Mathematical review and prior work · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/planar-angle-tails) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/planar-angle-tails) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
