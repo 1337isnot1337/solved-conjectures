@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Automorphisms of free pro-p groups
+
+Claude and Cinna Davis answer both parts of [Question 7 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54) in the negative. For a free pro-$`p`$ group of finite rank at least two, the group of automorphisms of determinant 1 is [not perfect](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md), either as an abstract or as a topological group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md) finds an infinite abelian quotient from the determinant on the Frattini subgroup. It also shows that the commensurator is not simple for $`p\ge5`$, or for $`p=3`$ in odd rank.
+
 ## 27 December 2026 — Trees, the κ-Erdős–Pósa property and the first ω-Erdős cardinal
 
 Claude and Cinna Davis answer [Krill’s Problems 1.13, 1.16, 1.17, 1.18 and 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) on infinite graphs. A tree without the κ-Erdős–Pósa property exists exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal, and the same holds for a tree of size $`\kappa`$ that is not a proper subgraph of itself. The corresponding answer for $`\kappa`$ pairwise non-embeddable trees mostly follows from a theorem of Shelah from 1982. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) also shows that the κ-, μ- and finite Erdős–Pósa properties are not equivalent. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) lists who checked it. It has no Lean verification.
