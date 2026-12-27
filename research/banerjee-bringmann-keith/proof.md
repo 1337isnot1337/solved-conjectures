@@ -71,9 +71,9 @@ The case $|I|=1$ is empty. Let $|I|=k\ge2$ and $e=\gcd(I)$.
 
 *Case $e=1$, $a\ge6$, $b\ge a^2+3a$, $k\ge4$.* The bound of Erdős and Graham gives $g(I)\le i_k(i_{k-1}/2-1)\le(2a+1)(2a-3)/2\lt2b+3$. All $M_j$ are in $\langle I\rangle$.
 
-*Case $e=1$, $k=2$, $I=\{x\lt y\}$.* We need one $M_j$ in $\langle I\rangle$. If $x\le a-1$, some $M_j$ is an odd multiple of $x$. Let $x\ge a$ and $\delta=y-x\in[2,a+1]$. For odd $n$ the numbers $nx+i\delta$ with $0\le i\le n$ are odd elements of $\langle I\rangle$. Let $U$ be their union over odd $n$. Consecutive elements of $U$ above $nx$ have distance at most $\max(\delta,2x-n\delta)$. This is at most $2a-2$ once $n\ge(2x-2a+2)/\delta$. The right side is at most $a$ because $x\le2a+1-\delta$, so the bound on gaps holds above $(a+1)(2a-1)=2a^2+a-1\lt2b+3$. If no $M_j$ were in $U$, then two consecutive elements of $U$ would have distance at least $2a$. So some $M_j$ is in $U$.
+*Case $e=1$, $k=2$, $I=\{x\lt y\}$.* We need one $M_j$ in $\langle I\rangle$. If $x\le a-1$, some $M_j$ is an odd multiple of $x$. Let $x\ge a$ and $\delta=y-x\in[2,a+1]$. For odd $n$ the numbers $nx+i\delta$ with $0\le i\le n$ are odd elements of $\langle I\rangle$. Let $U$ be their union over odd $n$. Consecutive elements of $U$ above $nx$ have distance at most $\max(\delta,2x-n\delta)$. This is at most $2a-2$ once $n\ge(2x-2a+2)/\delta$. The right side is at most $a$ because $x\le2a+1-\delta$, so we may take for $n$ the odd one of $a$ and $a+1$, and the bound on gaps holds above $(a+1)(2a-1)=2a^2+a-1\lt2b+3$. If no $M_j$ were in $U$, then two consecutive elements of $U$ would have distance at least $2a$. So some $M_j$ is in $U$.
 
-*Case $e=1$, $k=3$, $I=\{x\lt y\lt z\}$.* We need two of the $M_j$. If $2x\le a-1$, two of them are odd multiples of $x$. Let $2x\ge a$. One of the pairs $\{x,y\}$ and $\{y,z\}$, say $\{x',y'\}$, has $\delta=y'-x'\le(z-x)/2\le3a/4+1/2$. Define $U$ as before with $x',y'$. If at most one $M_j$ were in $U$, then two adjacent gaps of $U$ would have sum at least $2a$. Above $nx'$ the sum of two adjacent gaps is at most $\max(2\delta,\delta+2x'-n\delta)$. Here $2\delta\le3a/2+1\le2a-2$ since $a\ge6$, and $\delta+2x'-n\delta\le2a-2$ once $n-1\ge(2x'-2a+2)/\delta$, for which $n\ge a+1$ is enough. So the bound holds above $(a+2)(2a-1)=2a^2+3a-2$. Since $2b+3\ge2a^2+6a+3$, two of the $M_j$ are in $U$. $\square$
+*Case $e=1$, $k=3$, $I=\{x\lt y\lt z\}$.* We need two of the $M_j$. If $2x\le a-1$, two of them are odd multiples of $x$. Let $2x\ge a$. One of the pairs $\{x,y\}$ and $\{y,z\}$, say $\{x',y'\}$, has $\delta=y'-x'\le(z-x)/2\le3a/4+1/2$. Define $U$ as before with $x',y'$. If at most one $M_j$ were in $U$, then two adjacent gaps of $U$ would have sum at least $2a$. Above $nx'$ the sum of two adjacent gaps is at most $\max(2\delta,\delta+2x'-n\delta)$. (Each row $nx',nx'+\delta,\dots,nx'+n\delta$ has at least two elements, so of two adjacent gaps at most one lies between rows.) Here $2\delta\le3a/2+1\le2a-2$ since $a\ge6$, and $\delta+2x'-n\delta\le2a-2$ once $n-1\ge(2x'-2a+2)/\delta$, for which $n\ge a+1$ is enough. So the bound holds above $(a+2)(2a-1)=2a^2+3a-2$. Since $2b+3\ge2a^2+6a+3$, two of the $M_j$ are in $U$. $\square$
 
 ## 3. The range $a\le80$
 
@@ -140,7 +140,7 @@ As $m\ge5264\gt\pi^2\cdot80^2/12$, we get $\sigma\lt1/80$.
 D(\sigma,\theta)=\sum_x\bigl[d_\eta(2z\sigma)-d_\eta(2z'\sigma)\bigr],\qquad \eta=\theta/\sigma . \tag{4.3}
 ```
 
-$D(0,\theta)$ is defined by continuity for $|\theta|\lt2\pi/(2A+3)$. Let $\psi(\theta)=\arg E(\sigma+i\theta)-t\theta$, continuous with $\psi(0)=0$.
+$D(0,\theta)$ is defined by continuity for $(2S+3)|\theta|\lt2\pi$. (There no $\sinh(z'u)$ or $\sinh(zu)$ vanishes at $u=i\theta\ne0$.) Let $\psi(\theta)=\arg E(\sigma+i\theta)-t\theta$, continuous with $\psi(0)=0$.
 
 ## 5. Lemmas on $D$ and $\psi$
 
@@ -153,7 +153,7 @@ Put $\alpha=\eta\beta$. A direct computation gives
 
 Write $n_0=\beta\coth(\beta/2)-2$, $\Delta=\cosh\beta-1$, $\delta=2-\alpha\cot(\alpha/2)$ and $\epsilon=1-\cos\alpha$. For $0\lt\alpha\lt2\pi$ we have $\delta\ge\alpha^2/6$ and $\epsilon\le\alpha^2/2$, so $\epsilon\le3\delta$.
 
-**Lemma 5.1.** For $0\lt\alpha\lt2\pi$, $\mathcal E(\alpha,\beta)$ is positive and decreasing in $\beta$. Hence $D(\sigma,\theta)$ is decreasing in $\sigma\ge0$ if $0\lt(2S+3)\theta\le2\pi$.
+**Lemma 5.1.** For $0\lt\alpha\lt2\pi$, $\mathcal E(\alpha,\beta)$ is positive and decreasing in $\beta$. Hence $D(\sigma,\theta)$ is decreasing in $\sigma\ge0$ if $0\lt(2S+3)\theta\lt2\pi$.
 
 *Proof.* $\mathcal E=\epsilon(n_0+\delta)/(2(\Delta+\epsilon))$. We must show $n_0'(\Delta+\epsilon)\le(n_0+\delta)\sinh\beta$, where $n_0'=(\sinh\beta-\beta)/\Delta$. First, $n_0'\Delta=\sinh\beta-\beta\le n_0\sinh\beta=\beta(\cosh\beta+1)-2\sinh\beta$, because $3\sinh\beta\le\beta\cosh\beta+2\beta$. Second, $n_0'\le\frac13\sinh\beta$, because this is $4\sinh\beta-3\beta\le\frac12\sinh2\beta$, which holds coefficient by coefficient. So $n_0'\epsilon\le\delta\sinh\beta$. For the last claim, (4.3) and (5.1) give $D(\sigma,\theta)=\sum_x\int_z^{z'}\mathcal E(2r\theta,2r\sigma)\,dr/r$. $\square$
 
@@ -169,7 +169,7 @@ Write $n_0=\beta\coth(\beta/2)-2$, $\Delta=\cosh\beta-1$, $\delta=2-\alpha\cot(\
 
 *Proof.* (i) $d_\eta\ge0$ and $d_\eta(\beta)\le\frac12\sin^2(\eta\beta/2)/\sinh^2(\beta/2)\le\frac12\eta^2h(\beta)$. (ii) By Lemma 5.1, $D(\sigma,\theta)\le D(0,\theta)=\sum_x\int_{z\theta}^{z'\theta}(1/r-\cot r)\,dr$. Here $r\le1.5(1+1.5/S)\le1.5141$, and $(1/r-\cot r)\cdot3/r$ is increasing in $r$ and at most $1.2$ there. So $D(0,\theta)\le0.2\,\theta^2\sum_x(z'^2-z^2)=0.6\,V\theta^2$. $\square$
 
-**Lemma 5.5 (bounds for $\psi$).** (i) For $\sigma\gt0$, $|\psi(\theta)|\le\frac16\eta^3\sum_xg_3(x\sigma)$. (ii) If $S\sigma\le2$ and $|\theta|\le1.5/S$, then $|\psi(\theta)|\le\frac{1.29}{45}\,\sigma|\theta|^3\sum_xz'^4$.
+**Lemma 5.5 (bounds for $\psi$).** (i) For $\sigma\gt0$, $|\psi(\theta)|\le\frac16|\eta|^3\sum_xg_3(x\sigma)$. (ii) If $S\sigma\le2$ and $|\theta|\le1.5/S$, then $|\psi(\theta)|\le\frac{1.29}{45}\,\sigma|\theta|^3\sum_xz'^4$.
 
 *Proof.* Let $\theta\ge0$. (i) From $\sinh(ru)=\frac12e^{ru}(1-e^{-2ru})$ and $\varphi'(\sigma)=t$ we get $\psi=\sum_x[\lambda(2z)-\lambda(2z')]$ with $\lambda(r)=\sum_{k\ge1}\frac1ke^{-kr\sigma}(kr\theta-\sin kr\theta)$. Here $0\le\lambda(r)\le\frac{\theta^3}6r^3\sum_kk^2e^{-kr\sigma}=\frac{\eta^3}6g_3(r\sigma)$. So $|\psi|$ is at most the larger of $\sum_x\lambda(2z)$ and $\sum_x\lambda(2z')$, and $g_3$ is decreasing.
 
@@ -179,7 +179,7 @@ Write $n_0=\beta\coth(\beta/2)-2$, $\Delta=\cosh\beta-1$, $\delta=2-\alpha\cot(\
 \kappa(v,w)=\arctan\frac v{1-w}-\arctan\frac v{1+w}-\frac{2vw}{1+v^2}.
 ```
 
-With $s_0=1+v^2$ we have $\partial_w\kappa=\dfrac{2vw^2(4-s_0-w^2)}{s_0\,((s_0+w^2)^2-4w^2)}$. Here $v\le(S+1.5)\cdot2/(\pi S)\lt0.65$ and $w\lt0.49$, so $\partial_w\kappa\ge0$. Also $s_0\ge1$ gives $\partial_w\kappa\le2vw^2(3-w^2)/(1-w^2)^2=\partial_w\bigl(2vw^3/(1-w^2)\bigr)$. So $0\le\kappa\le2vw^3/(1-w^2)$ and $0\le\lambda^*(r)\le\frac{\sigma\theta^3r^4}{45}k(r\theta)$ with $k(y)=\frac{90}{\pi^4}\sum_nn^{-4}(1-y^2/(\pi n)^2)^{-1}$. Finally $k(y)\le1.29$ for $y\le1.5141$. $\square$
+With $s_0=1+v^2$ we have $\partial_w\kappa=\dfrac{2vw^2(4-s_0-w^2)}{s_0\,((s_0+w^2)^2-4w^2)}$. Here $v\le(S+1.5)\cdot2/(\pi S)\lt0.65$ and $w\lt0.49$, so $\partial_w\kappa\ge0$. Also $s_0\ge1$ gives $\partial_w\kappa\le2vw^2(3-w^2)/(1-w^2)^2=\partial_w\bigl(2vw^3/(1-w^2)\bigr)$. So $0\le\kappa\le2vw^3/(1-w^2)$ and $0\le\lambda^*(r)\le\frac{\sigma\theta^3r^4}{45}k(r\theta)$ with $k(y)=\frac{90}{\pi^4}\sum_nn^{-4}(1-y^2/(\pi n)^2)^{-1}$. Finally $k$ is increasing and $k(1.5141)\le1.29$. $\square$
 
 **Counting.** For $r\ge0$ let $\omega(r)=\#\{x\in X:z\le r\lt z'\}$. The points $z$ are $i+\frac32$ with $1\le i\le A$, and this gives
 
@@ -242,12 +242,12 @@ Since $h$ and $g_3$ are decreasing, $\sum_xh(x\sigma)\le\mathcal H/(2\sigma)$ an
 
 ```math
 \begin{aligned}
-D&\ge\frac{\eta^2}{4\sigma}\mathcal D_1,&\mathcal D_1&=\int_0^6(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/4)(-h'(\beta))\,d\beta-0.002\cdot\mathbf 1_{p\gt5.88}&&(0\le\eta\le\tfrac12),\\
-D&\ge\frac{\eta^2}{4\sigma}\mathcal D_2,&\mathcal D_2&=\int_0^{3.5}(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/2)(-h'(\beta))\,d\beta-0.07\cdot\mathbf 1_{p\gt3.43}&&(\tfrac12\le\eta\le1).
+D&\ge\frac{\eta^2}{4\sigma}\mathcal D_1,&\mathcal D_1&=\int_0^6(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/4)(-h'(\beta))\,d\beta-0.002\cdot\mathbf 1_{(1+3/160)p\gt6}&&(0\le\eta\le\tfrac12),\\
+D&\ge\frac{\eta^2}{4\sigma}\mathcal D_2,&\mathcal D_2&=\int_0^{3.5}(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/2)(-h'(\beta))\,d\beta-0.07\cdot\mathbf 1_{(1+3/160)p\gt3.5}&&(\tfrac12\le\eta\le1).
 \end{aligned}
 ```
 
-Consider the first line. We have $d_\eta(\beta')\le d_\eta(6)$ for all $\beta'\ge6$. For $\beta'\le2\pi/\eta$ this is Lemma 5.1, as $d_\eta$ is decreasing there. For $\beta'\ge2\pi/\eta\ge4\pi$ we use $d_\eta(\beta')\le\frac12\eta^2h(4\pi)\le d_\eta(6)$, where the last step is checked at $\eta=\frac12$ and follows for smaller $\eta$, since $d_\eta(6)/\eta^2$ is decreasing in $\eta\in(0,\frac12]$. So a summand of (4.3) with $x\sigma\le6$ is at least $\int(-d_\eta')$ over $[x\sigma,\min(6,(x+2B)\sigma)]$, and Lemma 5.2 applies on that interval. A summand with $x\sigma\gt6$ is at least $-d_\eta((x+2B)\sigma)\ge-\frac12\eta^2h((x+2B)\sigma)$. Such $x$ exist only if $p(1+\frac3{2A})\gt6$. Then $2w\ge p\gt5.88$, and the sum of these terms is at least $-\frac{\eta^2}{4\sigma}\int_{11.84}^\infty h\ge-\frac{\eta^2}{4\sigma}\cdot0.002$. The second line is proved in the same way with $6$ replaced by $3.5$, with $\frac12\eta^2h(2\pi)\le\frac12\log(1+\eta^2h(3.5)\,\mathrm{sinc}^2(1.75))\le d_\eta(3.5)$ for $\eta\le1$, and with $\int_{6.91}^\infty h\le0.07$.
+Consider the first line. We have $d_\eta(\beta')\le d_\eta(6)$ for all $\beta'\ge6$. For $\beta'\le2\pi/\eta$ this is Lemma 5.1, as $d_\eta$ is decreasing there. For $\beta'\ge2\pi/\eta\ge4\pi$ we use $d_\eta(\beta')\le\frac12\eta^2h(4\pi)\le d_\eta(6)$, where the last step is checked at $\eta=\frac12$ and follows for smaller $\eta$, since $d_\eta(6)/\eta^2$ is decreasing in $\eta\in(0,\frac12]$. So a summand of (4.3) with $x\sigma\le6$ is at least $\int(-d_\eta')$ over $[x\sigma,\min(6,(x+2B)\sigma)]$, and Lemma 5.2 applies on that interval. A summand with $x\sigma\gt6$ is at least $-d_\eta((x+2B)\sigma)\ge-\frac12\eta^2h((x+2B)\sigma)$. Such $x$ exist only if $p(1+\frac3{2A})\gt6$. Then $2w\ge p\gt6/(1+\frac3{160})$, so $(x+2B)\sigma=x\sigma+2w\gt11.88$. These points have spacing $2\sigma\le\frac1{40}$ and $h$ is decreasing, so the sum of these terms is at least $-\frac{\eta^2}{4\sigma}\int_{11.84}^\infty h\ge-\frac{\eta^2}{4\sigma}\cdot0.002$. The second line is proved in the same way with $6$ replaced by $3.5$, with $\frac12\eta^2h(2\pi)\le\frac12\log(1+\eta^2h(3.5)\,\mathrm{sinc}^2(1.75))\le d_\eta(3.5)$ for $\eta\le1$, and with $\int_{6.91}^\infty h\le0.07$. The number $6.91$ comes from $3.5+3.5/(1+\frac3{160})-\frac1{40}\gt6.91$.
 
 *Errors.* By Lemma 5.5(i) and the first line, the $\psi^2$ term is at most $R_{II}\widehat M$. By the second line, the part $\frac12\le|\eta|\le1$ is at most $R_{II}'\widehat M$. Here
 
@@ -256,7 +256,7 @@ R_{II}=\frac{15}{72}\,\mathcal G^2\mathcal H^{1/2}\mathcal D_1^{-7/2}\cdot2\sigm
 R_{II}'=2e^{-Y/8}\min\bigl(\tfrac12,\tfrac2Y\bigr)\sqrt{\frac{\mathcal H}{2\pi\cdot2\sigma}},\quad Y=\frac{\mathcal D_2}{2\sigma}.
 ```
 
-Both increase with $\sigma$ for fixed $p$. So we may take $2\sigma=\min(p/80,1/40)$. An interval computation over $p\in(0,\infty)$ gives $R_{II}+R_{II}'\le0.54$ (certificate `II`; for $p\le\frac12$ it uses that $\Omega_p/p$ is decreasing in $p$ and that $\mathcal G\le2p$, $\mathcal H\le p$). So the main arc contributes at least $0.45\,\widehat M\,E(\sigma)e^{-t\sigma}$.
+Both increase with $\sigma$ for fixed $p$: $\mathcal D_1$ and $\mathcal D_2$ decrease in $\sigma$, and $e^{-Y/8}\sigma^{-1/2}$ increases in $\sigma$ as long as $Y\ge4$, which the certificate checks in every cell. So we may take $2\sigma=\min(p/80,1/40)$. An interval computation over $p\in(0,\infty)$ gives $R_{II}+R_{II}'\le0.54$ (certificate `II`; for $p\le\frac12$ it uses that $\Omega_p/p$ is decreasing in $p$ and that $\mathcal G\le2p$, $\mathcal H\le p$). So the main arc contributes at least $0.45\,\widehat M\,E(\sigma)e^{-t\sigma}$.
 
 ## 7. The outer arcs
 
@@ -290,7 +290,7 @@ Here $x\theta/2\le\pi/2$, so every term of $J$ is increasing in $\theta$, and $J
 \frac12\log\Bigl(1+\frac{\sin^2(1.5\zeta)}{\sinh^2(w\zeta)}\Bigr)-\log\coth(w(1+\zeta)),\qquad\zeta=\frac x{2B}\le1.02,\quad\tfrac12\le w\le2,\quad w(1+\zeta)\le2.02 .
 ```
 
-An interval computation (certificate `Delta`) shows that each term is at least $0.18$, and at least $0.37$ when $w=\frac12$. In the latter case $\Gamma\le2.05A/24\le0.086A$. So $J(\theta_1)-C-\Gamma\ge0.18A$ always, and at least $0.284A$ when $s\gt\sigma$. With (7.1) the contribution of this range and of the two short segments is less than $0.001$ for $A=80$ (certificate `Phi`). The bounds decrease in $A$.
+The first logarithm is decreasing in $\zeta$ and in $w$, and $\log\coth$ is decreasing, so each cell of a grid in $(\zeta,w)$ needs only its corners. This interval computation (certificate `Delta`) shows that each term is at least $0.18$, and at least $0.37$ when $w=\frac12$. In the latter case $\Gamma\le2.05A/24\le0.086A$. So $J(\theta_1)-C-\Gamma\ge0.18A$ always, and at least $0.284A$ when $s\gt\sigma$. With (7.1) the contribution of this range and of the two short segments is in total less than $0.001$ for $A=80$ (certificate `Delta`). The bounds decrease in $A$.
 
 *Case II.* This range is empty unless $\sigma\lt\pi/(2A+3)$. The difference $J(\sigma)-C$ is the sum over $x$ of
 
@@ -364,22 +364,23 @@ If $\delta\ge k\varrho/(2N)$ with $\varrho\in\{\pi,\frac\pi2\}$, $k\le4$, $\delt
   $\mathcal L\ge N\bigl[\sum_{k\le4}\frac1k(0.9995a_kG(k\nu)-U_k^{(\pi)})-e_0\bigr]-2$.
 * **Zone 1b:** $0.2\le\theta\le\pi/8$. Here $\sum_{k\le4}\frac1k\mathcal U_k(k\theta)\le\sum_{k\le4}\frac1k\mathcal U_k(0.2k)\le4.1$ and $\sum_{k\le4}o_k/k\le8.34$. So
   $\mathcal L\ge N\bigl[\sum_{k\le4}\frac1k0.9995a_kG(k\nu)-e_0\bigr]-12.44$.
-* **Zone 2:** $\pi/8\le\theta\le7\pi/8$. For $k=1$ we have $\mathrm{Re}\,g(s+i\theta)\le1.4$ by $\mathcal U_1(\pi/8)\le1.4$ and (7.4). For $k=2$ we have $\mathrm{Re}\,g(2s+2i\theta)\le0.76+0.3423Ne^{-2\nu}$ by $\mathcal U_2(\pi/4)\le0.76$ and (7.4) with $\delta/\sin\delta\le\pi/2$. We drop $k=4$ and use the bound above for $k=3$. So
+* **Zone 2:** $\pi/8\le\theta\le7\pi/8$. For $k=1$ we have $\mathrm{Re}\,g(s+i\theta)\le1.4$. For $\theta\le\pi/2$ this is $\mathcal U_1(\pi/8)\le1.4$. For $\theta\gt\pi/2$ it follows from the first inequality in (7.4), because $\cosh s/(2\sin\frac\pi8)\le1.4$. For $k=2$ we have $\mathrm{Re}\,g(2s+2i\theta)\le0.76+0.3423Ne^{-2\nu}$ by $\mathcal U_2(\pi/4)\le0.76$ and (7.4) with $\delta/\sin\delta\le\pi/2$. We drop $k=4$ and use the bound above for $k=3$. So
   $\mathcal L\ge N\bigl[0.9995a_1G(\nu)+\frac12(0.9995G(2\nu)-0.3423e^{-2\nu})-e_3-e_0\bigr]-7.8$.
 * **Zone 3a:** $\theta=\pi-\delta$ with $2N\delta\le\pi/2$. Here $-\mathrm{Re}\,g(s+i\theta)=\sum_je^{-(2j+1)s}\cos((2j+1)\delta)$, and both factors are positive and decreasing in $j$. By Chebyshev's inequality the sum is at least $g_1\cdot\frac{\sin2N\delta}{2N\sin\delta}\ge\frac2\pi g_1$. So
   $\mathcal L\ge N\bigl[0.9995(a_1+0.6366)G(\nu)-e_3-e_0\bigr]-4$.
-* **Zone 3b, $\nu\le1.5$:** $\theta=\pi-\delta$ with $\frac\pi{4N}\le\delta\le\frac\pi8$. For $k=1,3$ use (7.4) with $\delta/\sin\delta\le1.0262$ and $3\delta/\sin3\delta\le1.2752$, for $k=2,4$ use $U_k^{(\pi/2)}$. The offsets are at most $2a_1+2+2+\frac43+1\le2a_1+6.34$. So
+* **Zone 3b, $\nu\le1.5$:** $\theta=\pi-\delta$ with $\frac\pi{4N}\le\delta\le\frac\pi8$. For $k=1,3$ use (7.4) with $\delta/\sin\delta\le1.0262$ and $3\delta/\sin3\delta\le1.2752$, for $k=2,4$ use $U_k^{(\pi/2)}$. The offsets $o_k/k$ add up to at most $2a_1+2+2+\frac43+1\le2a_1+6.34$. So
   $\mathcal L\ge N\bigl[0.9995a_1G(\nu)-0.2231e^{-\nu}+\frac12(0.9995G(2\nu)-U_2^{(\pi/2)})+\frac13(0.9995a_3G(3\nu)-0.2774e^{-3\nu})+\frac14(0.9995G(4\nu)-U_4^{(\pi/2)})-e_0\bigr]-2a_1-6.34$.
+  This is increasing in $a_1$, since $0.9995NG(\nu)\gt2$ for $\nu\le1.5$.
 * **Zone 3b, $\nu\ge1.5$:** the same $\theta$, using only $k=1$ and the bound for $k=3$:
   $\mathcal L\ge N\bigl[0.9995a_1G(\nu)-0.2231e^{-\nu}-e_3-e_0\bigr]-4$.
 
-These are lower bounds of the form $N\ell-\text{const}$. By (7.1) the contribution of each zone is at most $\frac{2\pi}{\widehat M}\sup e^{\Gamma-\mathcal L}$ relative to $\widehat M E(\sigma)e^{-t\sigma}$. The constants $a_k$ are increasing in $w$. We have:
+The zones cover the whole range $\max(\theta_1,\frac\pi{2A+3})\le\theta\le\pi$: zone 3a ends and zone 3b starts at $\delta=\frac\pi{4N}$, and at $\nu=1.5$ both forms of zone 3b are valid. The second form of zone 3b holds for every $\nu$. All these lower bounds have the form $N\ell-\text{const}$, and they increase with every $a_k$, hence with $w$. The range has length less than $\pi$. So by (7.1) its whole contribution relative to $\widehat M E(\sigma)e^{-t\sigma}$ is at most $\frac{2\pi}{\widehat M}\sup e^{\Gamma-\mathcal L}$, where the supremum is over the union of the zones. We have:
 
 * Case I with $s\gt\sigma$: $w=\frac12$, $\nu=N/B\le1.025$, $\Gamma\le A(1.05+\nu)/24$, and $2\pi/\widehat M\le2.28\sqrt A\,N/\nu$.
 * Case I with $s=\sigma$: $w\ge\max(\frac12,0.4878\nu)$, $\nu\le2.05$, $B=2Nw/\nu\le4N/\nu$, and $2\pi/\widehat M\le9.1\sqrt A\,N/\nu$.
 * Case II: $w\ge\max(1,0.4878\nu)$ and $2\pi/\widehat M\le5.02\sqrt A\,N/\nu$.
 
-In all cases $1/\nu\le A+4$. Certificate `outerB` runs over cells in $\nu\in(0,3.13]$ with $A=80$ and gives a contribution of at most $e^{-3.1}\lt0.05$ in Case I and at most $e^{-4.6}\lt0.011$ in Case II. In each cell the bracket minus $\Gamma/N$ is at least $0.15$. The logarithm of the prefactor grows in $A$ with slope at most $\frac1{2A}+\frac1N+\frac1{A+4}\lt0.04$. So the bounds decrease in $A$.
+In all cases $1/\nu\le A+4$. Certificate `outerB` runs over cells in $\nu$ with $A=80$, separately for the three lines above. It bounds the contribution of all zones together by $e^{-3.1}\lt0.05$ in Case I and by $e^{-4.6}\lt0.011$ in Case II with $\nu\le3.13$. In each cell the bracket minus $\Gamma/N$ is at least $0.15$. The logarithm of the prefactor grows in $A$ with slope at most $\frac1{2A}+\frac1N+\frac1{A+4}\lt0.04$. So the bounds decrease in $A$.
 
 For $\nu\ge3.13$ we are in Case II and $\theta\ge\sigma=s$. For $\delta\ge ks$ we have $\mathcal U_k(\delta)\le\frac{0.501}{2ks}(1+2e^{-k\nu})$, since $\sinh^2ks+\sin^2\delta\ge\sinh^2ks+\sin^2ks\ge2(ks)^2(1-10^{-5})$ and $r/(\sinh^2ks+r^2)\le1/(2\sinh ks)$. With $g_k\ge\frac{0.9995}{2ks}(1-e^{-k\nu})$ the same zones give
 
@@ -391,7 +392,7 @@ For $\nu\ge3.13$ we are in Case II and $\theta\ge\sigma=s$. For $\delta\ge ks$ w
 \end{aligned}
 ```
 
-(In Zone 2 we also drop $k=2$.) The brackets increase in $\nu$. Here $\frac1{2s}\ge40$ and $2\pi/\widehat M\le\sqrt{2\pi\cdot1.645}\,\sigma^{-3/2}$. At $\nu=3.13$, $s=\frac1{80}$ the resulting contributions are at most $e^{-11}$, and they decrease as $s$ decreases.
+(In Zone 2 we also drop $k=2$.) The brackets increase in $\nu$. Here $\frac1{2s}\ge40$ and $2\pi/\widehat M\le\sqrt{2\pi\cdot1.645}\,\sigma^{-3/2}$. At $\nu=3.13$, $s=\frac1{80}$ the resulting bound for all zones together is at most $e^{-11}$, and it decreases as $s$ decreases.
 
 ### 7.4. Conclusion of (4.2)
 
@@ -473,7 +474,7 @@ So $p_m=s_m-p_{m'}\ge(c-\Phi)-(c+\Phi)+\min_{t\le2}y(AB-t)\gt0$ by (8.2). This f
 | `small.py` | $a\le5$ in Section 3 | Python integers, all coefficients up to $D$ plus two periods, and a check of (1.1) |
 | `rect.cpp` | $6\le a\le80$, $a\le b\le a^2+3a$ in Section 3 | for fixed $a$, iterates $P_{a,b}=P_{a,b-1}\frac{1-q^{2a+2b-1}}{1-q^{2b+1}}$ in integer arithmetic modulo $2^{64K}$ |
 | `low.cpp` | $81\le a\le b\le2631$, $m\le5264$ in Section 3 | the same recurrence in $b$, and $P_{a+1,b}=P_{a,b}\frac{1-q^{2a+2b+1}}{1-q^{2a+3}}$ |
-| `cert.py` | the numerical constants in Sections 5 to 8 | interval arithmetic (`mpmath.iv`) with monotone enclosures on cells |
+| `cert.py` | the numerical constants in Sections 5 to 8 | exact fractions, with outward rounded interval values (`mpmath.iv`) of the transcendental functions |
 
 *Why arithmetic modulo $2^{64K}$ is exact.* The true coefficients satisfy an a priori bound below $2^{64K-1}$, so residues determine them. For `rect.cpp` the bound is
 
@@ -483,4 +484,4 @@ So $p_m=s_m-p_{m'}\ge(c-\Phi)-(c+\Phi)+\min_{t\le2}y(AB-t)\gt0$ by (8.2). This f
 
 since each of the $2^{a-1}$ terms of the numerator contributes at most the number of solutions of $\sum_{j\ge2}x_jn_j\le m$, which is at most the volume of a simplex. For `low.cpp` the bound is $|p_m|\le e^{ms+\pi^2/(8s)}$ for every $s>0$, because $\sum_{x\ge3\text{ odd}}\log\frac{1+e^{-xs}}{1-e^{-xs}}\le\frac{\pi^2}{8s}$. The minimum over $s$ is $e^{\pi\sqrt{m/2}}\lt2^{234}$ for $m\le5264$, and the program uses 320 bits.
 
-*Condition $\Phi\le0.39c$ in `rect.cpp`.* This is evaluated in double precision from the product formula for $|R_\zeta|$ in Lemma 8.1. The largest value of $\Phi/c$ is $0.3712$, at $a=b=6$, so rounding errors are irrelevant.
+*Condition $\Phi\le0.39c$ in `rect.cpp`.* This is evaluated in double precision from the product formula for $|R_\zeta|$ in Lemma 8.1. The largest value of $\Phi/c$ is $0.3712$, at $a=b=6$. Each logarithm of a residue is a sum of fewer than $10^4$ double precision terms of size at most $10$, so its error is far below $10^{-6}$, and the margin to $0.39$ is $5\%$.

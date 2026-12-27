@@ -1,6 +1,6 @@
 # Conjecture 5.2 of Banerjee, Bringmann and Keith
 
-**Status (27 December 2026): complete written proof, computer-assisted. Independent review is pending, and one of the finite computations (a from 51 to 80) is still queued. Do not cite this as a finished result yet.**
+**Status (27 December 2026): complete written proof, computer-assisted. Sections 1 to 3 and 8 have passed one independent reading. The re-reading of Sections 4 to 7 after corrections and one finite computation (a from 51 to 80) are pending. Do not cite this as a finished result yet.**
 
 Source: K. Banerjee, K. Bringmann, W. J. Keith, *On a conjecture of Andrews and Bachraoui*, [arXiv:2601.04014v1](https://arxiv.org/abs/2601.04014v1), Section 5. Tracking issue: [#189](https://github.com/1337isnot1337/solved-conjectures/issues/189).
 
@@ -8,7 +8,7 @@ With $G_{k,n}(q)=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}$, the conjecture says that all c
 
 - [proof.md](proof.md): the proof.
 - [small.py](small.py), [rect.cpp](rect.cpp), [low.cpp](low.cpp): the exact finite checks.
-- [cert.py](cert.py): interval arithmetic for the constants in the estimates.
+- [cert.py](cert.py): the constants in the estimates, with exact fractions and outward rounded interval values.
 
 ## How the proof goes
 
@@ -23,7 +23,7 @@ With $G_{k,n}(q)=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}$, the conjecture says that all c
 python3 small.py                       # needs a few seconds
 g++ -O3 -march=native -std=c++17 -o rect rect.cpp && ./rect 6 80
 g++ -O3 -march=native -std=c++17 -o low low.cpp && ./low 81 2631 5264
-for p in I II Delta outerB Phi; do python3 cert.py $p; done   # needs mpmath
+python3 cert.py                        # needs mpmath, about 10 seconds
 ```
 
 The C++ programs need an x86-64 compiler with `_addcarry_u64`. Each program ends with `ALL OK`, except `small.py`, which prints the single negative case $(a,b)=(2,2)$.
@@ -34,4 +34,4 @@ The C++ programs need an x86-64 compiler with `_addcarry_u64`. Each program ends
 | `low 81 2631 5264` | 3,255,076 pairs, `ALL OK` | done, in four parts |
 | `cert.py` | all five parts `ALL OK` | done |
 | `rect 6 50` | `ALL OK` | done |
-| `rect 51 80` | | queued |
+| `rect 51 80` | | pending |
