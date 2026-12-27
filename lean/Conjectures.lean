@@ -2709,3 +2709,5 @@ import Conjectures.Erdos509QuadraticPowerMaps
 import Conjectures.ConfortiCornuejolsRankThree
 import Conjectures.ErdosHajnalSzemerediContinuumTree
 import Conjectures.NguyenSplitting
+import Conjectures.ShallitResidueLength
+import Conjectures.AckelsbergRichterBohr
