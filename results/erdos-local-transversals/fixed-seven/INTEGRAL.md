@@ -116,7 +116,7 @@ Request $`L=\max(v+w,\delta+u)`$ points of $`C`$, including $`Y,Z`$, and $`T-L`$
 
 ```math
  u+r\le T,\qquad h\le\max(P-T,2u+2\delta-k),
- \qquad d\le\max(\delta+w,2\delta+u-v)<v .
+ \qquad d\le\max(\delta+w,2\delta+u-v)\lt v .
 ```
 
 Indeed $`2(\delta+w)\le v+9\delta-k-1<2v`$ by $`v>b\ge z`$. Also $`5v>k+5\delta+1`$ since $`2v\ge k-2\delta+1`$ and $`5k\ge34\delta`$. Together with (3) this gives $`2\delta+u-v<v`$. Thus $`d\le b`$ by minimality of $`v`$. Now $`A,C,D`$ has sizes $`v,d,r`$, so $`r>b`$ by exclusion 1, and therefore $`r\ge v`$.
@@ -157,7 +157,7 @@ by $`r\ge v`$ and (4). This covers (2), proving that **no pair meets in $`[z,M]`
 Suppose we have a good triple with
 
 ```math
- M<u\le F,\qquad w\le v<z,\qquad P\le k+\delta .
+ M\lt u\le F,\qquad w\le v\lt z,\qquad P\le k+\delta .
  \tag{5}
 ```
 
@@ -197,8 +197,8 @@ Use one request for $`X`$ and $`t`$ points of $`DC_0`$. Put the remaining $`r-t`
 ```math
  \begin{aligned}
  T+V+W+2(r-t)+(u-h)+(k-v-w-r)
- &=T+k+u+d+e+r-h-2t\\
- &\le T+2k+u-2t\le3T
+ &=T+k+u+d+e+r-h-2t
+ \\&\le T+2k+u-2t\le3T
  \end{aligned}
 ```
 
@@ -207,7 +207,7 @@ since $`3u\le2k-4\delta`$. Thus these divisions fit and (2) is covered.
 Finally suppose $`V+r-t>T`$, interchanging $`v,w`$ and the corresponding regions if necessary. From $`e+r+x\le k`$ we get
 
 ```math
- x<u+v-k+2\delta\le k-2\delta-2u+v .
+ x\lt u+v-k+2\delta\le k-2\delta-2u+v .
 ```
 
 Use one request for $`Y,BD`$. Put $`X`$ in each remaining request, adding $`Z,DA_0`$ to one and dividing all of $`C_0`$ between the two. The total for these two is $`2u+w+x+k-v-w<2T`$. It remains to check $`u+w+x\le T`$. We have $`u+w+x<u+P-k+2\delta`$. If $`P\le T`$ this suffices since $`u\le k-2\delta`$. Otherwise $`e\le\delta+v`$ and $`r\le k-v-w`$, so $`V+r-t>T`$ implies $`u+v-w>k-3\delta`$. Thus $`v+w<u+\delta`$ since $`2v\le k-2\delta`$. Hence $`u+P<3u+\delta\le2k-3\delta`$ as required.
@@ -227,13 +227,13 @@ If $`U>T`$ too, we can start over with the good triple $`A,C,D`$ and its sizes $
 
 ```math
  r>T-u\ge(k+\delta)/3>z,\qquad
- r+x<\delta+v,\qquad x<u+v-k+2\delta<v ,
+ r+x<\delta+v,\qquad x\lt u+v-k+2\delta\lt v ,
 ```
 
 since $`r+x+y\le k`$ and $`v+y>T`$. By the gap, $`r>M`$. We have $`r<\delta+z\le F`$ by $`5k\ge34\delta`$ and $`2k\ge13\delta`$. Also $`r+v+x<\delta+2v\le T`$ and
 
 ```math
- 2v+x<u+3v-k+2\delta\le k-2\delta .
+ 2v+x\lt u+3v-k+2\delta\le k-2\delta .
 ```
 
 Thus the new triple satisfies (5) and the **first** inequality of (6). It is already ruled out by the case $`V,W\le T`$ above. This proves the claim without recursion.
