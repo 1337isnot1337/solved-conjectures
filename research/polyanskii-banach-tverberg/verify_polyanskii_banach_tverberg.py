@@ -3,26 +3,28 @@
 results/polyanskii-banach-tverberg/PROOF.md.
 
 Uses only Python's standard library (exact Fractions, no floating point).
+The finite samples use cyclic shifts for transversal partitions unless indicated.
+These spot checks leave the general bounds, spanning and limits to the proof.
 Checks:
   1. Theorem 3.2 (l_1 disjoint-block configurations): pairwise distinctness,
      exact diameter D = 2*binom(k-2, m-1), and zero-median lower bound
-     (k-1)/(2*(k-m)) across arbitrary test weights and centers.
+     (k-1)/(2*(k-m)) for the chosen weights and two centers.
   2. Theorem 3.4 (odd-k r=1 Jung constant of l_1): exact convex decomposition
-     p = sum w_l p^(l) and leave-one-out median interval inclusion for all
-     permutations and orderings.
+     p = sum w_l p^(l) and leave-one-out median interval inclusion for each
+     deletion in three sorted lists per m, with three test weight vectors.
   3. Theorem 3.5 (odd-k median gap inequality and greedy spread preservation):
-     exact verification of the gap inequality and spread preservation bound.
+     gap inequality on three example lists and 15 greedy steps per m.
   4. Theorem 4.1 (l_1 inter-color R_c' configurations): pairwise distinctness,
-     exact intra- and inter-color distances, exact norm, and zero-median lower
-     bound 1 / (2 * (1 - (s-1)*m / ((r-1)*k))) for all (k, r) in a grid.
-  5. Theorem 5.2 (H_{sk} block simplex construction): zero-sum membership,
-     exact pairwise distances = 1, and exact dual-average cancellation.
-  6. Theorem 5.3 (V_{k,r} inter-color maximizer): spanning check, exact
+     exact intra- and inter-color distances, exact norm, support counts
+     for cyclic partitions, and the ratio 1 / (2 * (1 - (s-1)*m / ((r-1)*k))) for eight (k, r) pairs.
+  5. Lemma 5.1 blocks used in Theorem 5.2: zero-sum membership,
+     exact pairwise distances = 1, and one sample dual inequality per (k, s).
+  6. Theorem 5.3 (V_{k,r} inter-color maximizer): generator membership, exact
      inter-color diameter = 1, dual norm <= 1, evaluation = (k-1)/k on all
      points of P_a, zero sum on V_{k,r}, and explicit primal attainment of
      (k-1)/k by o = 0, p_a = c(P_a).
   7. Theorem 5.5 (classical zero-sum hyperplane l_1^{kr,0}): all pairwise
-     distances = 2, indicator functional bound |phi_S(x)| <= ||x||_1 / 2,
+     distances = 2, sampled indicator bound |phi_S(x)| <= ||x||_1 / 2,
      exact evaluation (k-1)/k on every point of P_a, zero sum on l_1^{kr,0},
      and exact attainment ||c(P_a) - 0||_1 = 2*(k-1)/k.
 """
@@ -67,7 +69,7 @@ def check_theorem_3_2():
                 raw = [Fraction(a + 2 * j + 1) for j in range(r)]
                 tot = sum(raw)
                 lam.append([v / tot for v in raw])
-            # Arbitrary transversal permutations
+            # Cyclic transversal permutations
             perms = [tuple((a + j) % k for a in range(k)) for j in range(r)]
             p = []
             for a in range(k):
@@ -215,7 +217,7 @@ def check_theorem_4_1():
                         d = sum(abs(a - b) for a, b in zip(Q[i1][j1], Q[i2][j2]))
                         assert d == expected_inter, f"Bad inter dist at ({k},{r}): {d} != {expected_inter}"
 
-        # Verify at every coordinate at most floor(k/2) transversals are nonzero (for arbitrary permutations)
+        # Verify at every coordinate at most floor(k/2) transversals are nonzero for the cyclic partition
         perms = [tuple((a + j) % k for a in range(k)) for j in range(r)]
         for idx, (T, As) in enumerate(coords):
             active = {a for a in range(k) if any(Q[perms[j][a]][j][idx] for j in range(r))}
@@ -229,7 +231,7 @@ def check_theorem_4_1():
 
 
 def check_theorem_5_2():
-    """Verify Lemma 5.1 and Theorem 5.2 (H_{sk} block simplex construction)."""
+    """Check the H_{sk} blocks in Lemma 5.1 used in Theorem 5.2."""
     for k in range(2, 7):
         for s in range(1, 4):
             n = s * k
@@ -256,7 +258,7 @@ def check_theorem_5_2():
 
 
 def check_theorem_5_3():
-    """Verify Theorem 5.3 (V_{k,r} spanning, diameter=1, dual functionals, primal attainment)."""
+    """Verify Theorem 5.3 (V_{k,r} generators, diameter=1, dual functionals, primal attainment)."""
     for k in range(2, 6):
         for r in range(2, 5):
             n = k * r
@@ -299,7 +301,7 @@ def check_theorem_5_3():
             assert psi_dual == 1
             assert sum(p * (a - b) for p, a, b in zip(psi, Q[0][0], Q[0][1])) == 1
 
-            # Check dual functionals phi_a for arbitrary transversal partition
+            # Check dual functionals phi_a for the cyclic transversal partition
             perms = [tuple((a + j) % k for a in range(k)) for j in range(r)]
             phis = []
             for a in range(k):
@@ -361,7 +363,7 @@ def check_theorem_5_5():
                     d = sum(abs(x - y) for x, y in zip(pts[a], pts[b]))
                     assert d == 2
 
-            # Arbitrary transversal partition + non-uniform convex weights + nontrivial zero-sum center o
+            # Cyclic transversal partition + non-uniform convex weights + nontrivial zero-sum center o
             perms = [tuple((a + j) % k for a in range(k)) for j in range(r)]
             lam = []
             for a in range(k):
