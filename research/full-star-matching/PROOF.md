@@ -257,3 +257,82 @@ For $`h\ge1`$ keep just the short-direction summands in (14). Completing the squ
 The second inequality uses integrality and the last one uses (13). Since $`1\le q-h\le r`$, the distance to a multiple of $`r`$ is at least $`\min(q-h,h-1)`$. This gives precisely the upper bound in (10). $`\square`$
 
 **Other sizes.** When the plane exists, the same constant words determine $`\rho`$ in more cases. For any $`s\le r^2`$ take an arbitrary subset of the points. Each pair is still counted in $`r`$ directions and each graph is $`r`$-partite, so $`\rho=r\binom s2/(r+1)`$. For $`s=dr^2`$ or $`dr^2\pm1`$ with $`d\ge1`$, take $`d`$ copies of each point and add or remove a copy as necessary. Omit all pairs of copies of the same point and give them arbitrary forbidden letters. The direction graphs are balanced complete $`r`$-partite graphs, so $`\rho=t(s,r)`$.
+
+## 4. Three leaves and the two parity constants
+
+Here $`q=2`$, so $`J_3`$ is the complete triple system on four vertices minus one edge. By (5) the linear coefficient vanishes. We give a smaller computation for the remaining term, with an explicit threshold. For $`i=0,1`$ put $`u_i=100s^3+i`$. Take a labeled set $`A`$ of size $`s`$ and $`u_i`$ other vertices. Among the triple systems on this set in which every triple meets $`A`$ and all links are triangle-free, let $`C_{s,i}`$ be the maximum number of triples minus $`s\lfloor u_i^2/4\rfloor`$.
+
+**Theorem 4.** For every $`s\ge1`$ and $`m\ge100s^3`$,
+```math
+ E_{s,2}(m)=s\lfloor m^2/4\rfloor+C_{s,m\bmod2}.
+ \tag{15}
+```
+In particular the two constants require only triple systems of order at most $`100s^3+s+1`$. They satisfy
+```math
+ \lfloor s/3\rfloor^3\le C_{s,i}\le 3s^3.
+```
+This gives a uniform reduction for all $`s`$. For example, [Qi and Ding](https://doi.org/10.1016/j.dam.2026.08.011) evaluated the constants for $`s=3`$ with a smaller threshold. Their formula gives $`C_{3,0}=2`$ and $`C_{3,1}=3`$.
+
+### Where the double triples can occur
+
+Fix an extremizer, with cover $`A`$ and remaining set $`B`$ as in Section 1. For $`a\in A`$ let $`G_a`$ be its link on $`B`$. For each pair $`ac`$ of centers put $`S_{ac}=\{x\in B:acx\in H\}`$. Write
+```math
+ \epsilon_a=m^2/4-e(G_a),\qquad
+ W=\sum_a\epsilon_a,\qquad D=\sum_{ac\in\binom A2}|S_{ac}|.
+```
+Each $`\epsilon_a`$ is nonnegative by Mantel's theorem. Comparing with $`s\lfloor m^2/4\rfloor`$ gives
+```math
+ W\le D+\binom s3+s/4.
+```
+
+Let $`|S_{ac}|=l`$. This set is independent in both $`G_a`$ and $`G_c`$, since a pair in it would form a link triangle with the other center. At $`x\in S_{ac}`$ the two neighborhoods $`N_a(x),N_c(x)`$ in these graphs are disjoint, since a common neighbor would give a triangle with $`a,c`$ in the link at $`x`$. Applying Mantel's theorem off $`S_{ac}`$ yields
+```math
+ e(G_a)+e(G_c)\le (m-l)^2/2+l(m-l)=m^2/2-l^2/2 .
+```
+Thus $`l^2\le2(\epsilon_a+\epsilon_c)`$. Summing and using Cauchy–Schwarz gives
+```math
+ D^2\le s(s-1)^2 W,\qquad D\le(s^3+W)/2 .
+```
+Consequently $`W\le s^3+2\binom s3+s/2\le2s^3`$ and $`D\le2s^3`$.
+
+Every $`G_a`$ is bipartite. Indeed, deleting a vertex and using Mantel's theorem gives minimum degree at least $`m/2-1/4-\epsilon_a>2m/5`$. In a triangle-free graph a shortest odd cycle has length $`g\ge5`$ and is induced. Any outside vertex has at most two neighbors on it. Otherwise between consecutive neighbors the arcs have lengths at least two and some arc is odd of length at most $`g-4`$, giving a shorter odd cycle. Counting neighbors on the cycle from all vertices gives at most $`2m`$, contradicting the degree bound.
+
+Fix the two parts of each $`G_a`$. Their sizes are within $`\sqrt{\epsilon_a}`$ of $`m/2`$, and $`G_a`$ lacks at most $`\epsilon_a`$ pairs across the parts. Call $`X`$ the set of vertices in any $`S_{ac}`$ or incident with any missing cross pair in any $`G_a`$. Then $`|X|\le D+2W\le6s^3`$. Call the vertices of $`B\setminus X`$ ordinary.
+
+### Aligning opposite vertices
+
+For $`x\in B`$ let $`w_x`$ count its missing cross pairs, summed over all centers. We have the useful pointwise estimate
+```math
+ w_x\le4s^2.
+ \tag{16}
+```
+To see this, let $`d_H(x)`$ be its triple degree. For any other $`y\in B`$, replacing $`x`$ by a twin of $`y`$ is allowed by the argument of Section 1. At most $`s`$ triples use both $`x,y`$, so the new vertex belongs to at least $`d_H(y)-s`$ triples. Therefore $`d_H(x)\ge d_H(y)-s`$. Average over $`y\in B`$, including $`y=x`$, and use the sizes of the parts for the opposite inequality. This gives
+```math
+ sm/2-2W/m-s
+ \le d_H(x)
+ \le sm/2+\sqrt{sW}-w_x+\binom s2 .
+```
+The bounds on $`W,m`$ imply (16).
+
+Join centers $`a,c`$ in a graph if $`S_{ac}`$ is nonempty. Take a spanning forest and choose one witness $`x\in S_{ac}`$ for each forest edge. The two disjoint neighborhoods of that witness leave out at most
+```math
+ m-|N_a(x)|-|N_c(x)|
+ \le\sqrt{\epsilon_a}+\sqrt{\epsilon_c}+w_x
+ \le7s^2
+```
+vertices of $`B`$. Ignore these vertices for each forest edge and ignore $`X`$. In all we ignore at most $`13s^3`$ vertices. On the remaining set, the bipartitions along each forest edge agree up to a flip. Indeed for an ordinary vertex, membership in each displayed neighborhood is exactly membership in the part opposite the witness, and it belongs to exactly one of the two neighborhoods. Thus on the remaining set all bipartitions within each component agree up to flips.
+
+In each component we can choose two remaining vertices opposite in all its bipartitions, since each part has size at least $`m/2-\sqrt{2s^3}>13s^3`$. The choice may depend on the component. Apply a permutation of the ordinary vertices simultaneously to all $`G_a`$ in that component so that the chosen two vertices go to a fixed pair $`y,z`$, the same pair for all components. Keep all other triples fixed.
+
+This operation preserves the edge count and all prohibitions. At a center it just relabels its link, fixing $`X`$ and all other centers. At an ordinary vertex the link is bipartite. At a vertex of $`X`$ the graph on the centers is unchanged. A new triangle there would have to use two centers $`a,c`$ and an ordinary vertex. But $`a,c`$ are in the same component since they make a triple with that vertex of $`X`$, so both incidences with the ordinary vertex underwent the same permutation. The triangle would have existed before. The cover still holds.
+
+### Adding and deleting the pair
+
+We have obtained an extremizer in which $`y,z`$ occur in no triple with two centers and have full opposite neighborhoods in every $`G_a`$. Deleting both therefore costs exactly $`s(m-1)`$ triples. Adding a twin of each, with the two new vertices together forming a triple with each center, gains exactly $`s(m+1)`$ triples. This is ordinary cloning, so it preserves avoidance. Using addition at $`m`$ and deletion at $`m+2`$ gives
+```math
+ E_{s,2}(m+2)=E_{s,2}(m)+s(m+1)
+ \qquad(m\ge100s^3).
+```
+The same difference holds for $`s\lfloor m^2/4\rfloor`$. At the two initial sizes the cover lemma proves that the stated finite problems give the actual constants. This proves (15).
+
+The upper estimate for $`C_{s,i}`$ follows from $`D\le2s^3`$ and at most $`\binom s3`$ triples wholly on the centers. For the lower estimate use balanced bipartite links on $`B`$ at the centers, add no triples meeting $`A`$ twice and take all triples across a balanced three-partition of $`A`$. At any center the two link graphs are bipartite on disjoint sets. At every other vertex the link is bipartite too. $`\square`$
