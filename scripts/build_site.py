@@ -149,6 +149,7 @@ UNRANKED_SUPPLEMENTS = {
     "han-sabag-kostina-hassibi",
     "heim-neuhauser-ordinary-darcais-root",
     "hkm-ehrhart",
+    "interleaving-convex-curves",
     "juhnke-lattice-paths",
     "lambie-hanson-uhrik-disjoint-type-guessing",
     "ma-tang-random-subset-sums",

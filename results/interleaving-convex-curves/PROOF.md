@@ -1,5 +1,7 @@
 # Interleaving sets on convex curves: linearly many points are enough
 
+**Prior work (noted 27 December 2026).** The repository [xiaoti-kuangzuo](https://github.com/Infinilux/xiaoti-kuangzuo) of Infinilux proved Corollary 5 first, with the constant [257](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) and then [24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md), on 26 December 2026. Its second version proves the statement of Theorem 3 for order-type homogeneous sequences with $`24d`$ blocks, by the same method of Cauchy coefficients. The linear bound in Theorem 1 follows from it with $`j=24d+1`$, as the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md#earlier-answer) shows. The constant 13 and Theorem 2 are not in that text.
+
 ## Result
 
 A *convex curve* here is a continuous injective curve $`\gamma:T\to\mathbb R^d`$ on an interval $`T\subseteq\mathbb R`$ such that every hyperplane contains at most $`d`$ points of it. The moment curve $`(t,t^2,\dots,t^d)`$ is the standard example. Points of the curve are ordered by their parameters. Two finite sets $`A,B`$ on the curve are *interleaving* if there is a point of $`B`$ strictly between any two points of $`A`$ and a point of $`A`$ strictly between any two points of $`B`$.
@@ -128,7 +130,9 @@ For large $`r`$ we have $`m\ge3`$ and $`\alpha_{m-1}(\ell)\le\lceil\log_2\ell\rc
 
 **Alternating Tverberg partitions.** Call points $`x_1,\dots,x_n\in\mathbb R^d`$ *order-type homogeneous* if all $`(d+1)`$-tuples $`(x_{i_1},\dots,x_{i_{d+1}})`$ with $`i_1<\dots\lt i_{d+1}`$ have the same nonzero orientation. For $`r\ge2`$ let $`c_0(d,r)`$ be the smallest $`n`$ such that for all such sequences of length $`n`$ the convex hulls of the $`r`$ sets $`\{x_i:i\equiv j\pmod r\}`$ have a common point. With $`c_t(d,r)`$ this is required after the removal of any $`t`$ points. The problem of finding $`c_0(d,r)`$ was posed by García-Colín, Raggi and Roldán-Pensado ([arXiv:1606.01559](https://arxiv.org/abs/1606.01559), Problem 3.3). The known upper bounds have order $`\min(dr^2,d^2r)`$. Roldán-Pensado asked whether $`c_0(d,r)\le Cdr`$ for an absolute constant $`C`$ ([arXiv:2612.40327](https://arxiv.org/abs/2612.40327), Question 3).
 
-**Corollary 5.** Yes: $`c_0(d,r)\le13dr`$ and $`c_t(d,r)\le r(t+13d)`$ for all $`d\ge1`$, $`r\ge2`$, $`t\ge0`$.
+The first positive answer is in the [earlier text](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) named at the top of this page. Our constant is smaller.
+
+**Corollary 5.** $`c_0(d,r)\le13dr`$ and $`c_t(d,r)\le r(t+13d)`$ for all $`d\ge1`$, $`r\ge2`$, $`t\ge0`$.
 
 *Proof.* An order-type homogeneous sequence has order at most $`d`$. Suppose an affine function $`f`$ had alternating signs at $`d+2`$ of the points, $`x_{i_1},\dots,x_{i_{d+2}}`$ with $`i_1<\dots\lt i_{d+2}`$. The affine dependence $`\sum_k\lambda_kx_{i_k}=0`$, $`\sum_k\lambda_k=0`$ is unique up to a factor, and by Cramer's rule its coefficients are nonzero with alternating signs. So all terms of $`\sum_k\lambda_kf(x_{i_k})=0`$ would have the same sign, a contradiction. Now divide $`13dr`$ points into $`13d`$ consecutive blocks of length $`r`$. Each of the $`r`$ sets has an index in each block, and Theorem 3 gives the common point. For $`t\ge1`$ use $`r(t+13d)`$ points and blocks of length $`r`$. After the removal of $`t`$ points at least $`13d`$ blocks are intact. ∎
 
