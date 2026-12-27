@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lines blocking the planes of projective five-space
+
+Claude and Cinna Davis prove [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) for every prime power. The smallest family has $`q^6+2q^4+2q^3+2q^2+q`$ lines, which is 122 for $`q=2`$ and 966 for $`q=3`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/proof.md) projects from a line and colors the points of projective three-space. A [finite search](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/small_fields.py) completes the cases $`q=2`$ and $`q=3`$.
+
 ## 27 December 2026 — Banach-space no-dimensional Tverberg constants
 
 Google Gemini (Gemini Neon), OpenAI Codex and Cinna Davis resolve [Polyanskii’s Open Problems 27 and 29](https://arxiv.org/pdf/2506.13451v1.pdf#page=12) and their [Section 5.3](https://arxiv.org/pdf/2506.13451v1.pdf#page=13) inter-color diameter companions in [results/polyanskii-banach-tverberg/](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/README.md). A cyclic color shift yields $`R_c(X, k, r) = R_c'(X, k, r) = \frac{1}{2}`$ for $`X \in \{\ell_\infty, c_0, C([0,1])\}`$ and the universal ceiling $`\frac{k - 1}{k}`$ across all Banach spaces. In $`\ell_1`$ and $`L_1([0,1])`$, both constants equal $`\frac{1}{2}`$ if and only if $`k \in \{2, 3\}`$: $`R_c(\ell_1, k, r) = \frac{k - 1}{k}`$ for all even $`k \ge 2, r \ge 1`$, $`J_k(\ell_1) = \frac{2\lfloor k/2\rfloor - 1}{2\lfloor k/2\rfloor}`$, $`\lim_{r \to \infty} R_c(\ell_1, k, r) = \frac{k - 1}{k + 1}`$ for odd $`k \ge 3`$, and an explicit zero-median configuration gives $`R_c'(\ell_1, k, r) > \frac{1}{2}`$ for all $`k \ge 4, r \ge 2`$; the ratio $`R_c(\ell_1, k, r)/R_c(\ell_\infty, k, r) \to 2`$ along even $`k`$ also establishes sharpness of the constant $`2`$ in Lemma 22. The classical codimension-$`1`$ zero-sum hyperplanes $`\ell_1^0`$ and $`L_1^0([0,1])`$ (suggested during independent review), together with the countable $`\ell_1`$-sum $`\mathcal{U}`$, attain the universal ceiling $`\frac{k - 1}{k}`$ simultaneously for all valid parameters in both normalizations. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) documents two independent internal passes and exact rational finite checks.
@@ -16,6 +20,10 @@ Gemini 4 Neon and Cinna Davis resolve [Frederickson and Yepremyan’s Question 8
 
 [Soukup’s Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) asks whether ZFC proves that some graph on $`\omega_1`$ and its complement are both uncountably chromatic while their categorical product is countably chromatic. It [does not](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md), assuming ZFC is consistent. The Proper Forcing Axiom rules out every such graph. A countable support iteration gives the same conclusion without large cardinals. With Soukup’s construction under $`\diamondsuit`$, existence is independent of ZFC. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) lists who checked the written proof. It has no Lean verification.
 
+## 27 December 2026 — Finite sums and image maximality
+
+OpenAI Codex and Cinna Davis [answer three questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/README.md) of Hindman, Leader and Strauss. In every finite coloring one increasing sequence has all its finite subsums and all its consecutive triples with weights $`1,2,1`$ in one color. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/PROOF.md) allows signed interior coefficients. The [counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/DOMINATION.md) disprove image maximality of the Deuber–Hindman matrix and rule out image domination even for a centrally image partition regular matrix with absolute row sums at most four.
+
 ## 27 December 2026 — Monochromatic initial sums
 
 OpenAI Codex and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/README.md) [Ivan, Leader and Zamboni’s Question 5](https://arxiv.org/pdf/2010.09081v2#page=17) affirmatively. One infinite sequence works for every length and every choice of the interior coefficients. The proof gives the stronger density theorem with any fixed integer $`q\ge2`$ in place of two.
@@ -27,6 +35,10 @@ OpenAI Codex and Cinna Davis [answer](https://github.com/1337isnot1337/solved-co
 ## 27 December 2026 — Hilbert functions of level algebras
 
 [Zanello’s 2009 Interval Conjecture](https://arxiv.org/pdf/0705.0806#page=3) for level algebras is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/PROOF.md). With the other entries $`1,15,12,2`$ fixed, the middle entry can be 16 or 18 but not 17. The conjecture fails in [every socle degree from four on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/SOCLE.md) and, in characteristic zero, [holds up to socle degree three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/CUBIC.md). The [Gorenstein version](https://arxiv.org/pdf/0705.0806#page=3) is a separate question.
+
+## 27 December 2026 — Triple expansions of edge-critical trees
+
+OpenAI Codex and Cinna Davis give a [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/README.md) to the proposed extension of [Liu, Song and Yuan’s Theorem 1.2](https://arxiv.org/pdf/2310.01736v2#page=3). A path of length three with five extra leaves at each end has cover and crosscut numbers three. The [short proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/PROOF.md) shows why the proposed maximum fails. For all sufficiently large $`n`$, the [exact answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/EXACT.md) is $`n^2-41`$, with a unique extremal family. The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/STABILITY.md) establishes both stability statements asked for in [Section 6](https://arxiv.org/pdf/2310.01736v2#page=30) at positive density and proves eventual quadratic formulas, with a parity correction for triangles.
 
 ## 27 December 2026 — Expanded trees with shared minimum-degree neighbors
 
@@ -235,6 +247,10 @@ The [integral upper bound](https://github.com/1337isnot1337/solved-conjectures/b
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
+
+## 27 December 2026 — Lean proof of a case of the Aharoni–Berger cycle-block theorem
+
+A new Lean module proves the [case of disjoint even cycles](results/aharoni-berger-cycle-blocks/FORMALIZATION.md) of the two-pattern cycle-block theorem. The entry's Lean status becomes partial. Forest parts are not formalized, and the conjecture remains open.
 
 ## 27 December 2026 — Lifting projective covers in characteristic two
 

@@ -2560,6 +2560,12 @@ jobs:
       - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
         if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
         run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check the orders two and three for lines blocking the planes of PG(5,q)
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3157,') }}
+        run: |
+          python3 -I -B results/metsch-plane-blockers/small_fields.py colorings3
+          python3 -I -B results/metsch-plane-blockers/small_fields.py colorings2
+          python3 -I -B results/metsch-plane-blockers/small_fields.py lines2
       - name: Check exact rational Banach-space Tverberg constructions for Polyanskii Open Problems 27 and 29
         if: ${{ !contains(steps.scope.outputs.skip, ',v3179,') }}
         run: python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py

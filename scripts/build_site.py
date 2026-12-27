@@ -209,6 +209,7 @@ PARTIAL_CATEGORIES = {
     "abdi-schwarcz-mfmc-test": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
     "erdos-nesetril": "Graph theory and discrete geometry",
+    "edge-critical-tree-triples": "Graph theory and discrete geometry",
     "edge-reconstruction": "Graph theory and discrete geometry",
     "gnrs-edge-sums": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
@@ -371,6 +372,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Metsch’s conjecture on lines blocking the planes of PG(5,q)": "metsch-plane-blockers",
     "Polyanskii’s Banach-space no-dimensional Tverberg problems": "polyanskii-banach-tverberg",
     "Mohar–Wu’s fractional Erdős–Hajnal conjecture": "fractional-erdos-hajnal",
     "Frederickson–Yepremyan’s odd-length affine equation question": "frederickson-yepremyan-odd-affine",
@@ -520,6 +522,7 @@ STATUS_LABEL_SLUGS = {
     "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
     "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
     "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
+    "Liu–Song–Yuan on triple expansions of edge-critical trees": "edge-critical-tree-triples",
     "Hou–Wang’s even linear stars and expanded trees": "hou-wang-even-linear-stars",
     "Hou–Wang’s expanded trees with shared minimum-degree neighbors": "hou-wang-shared-neighbors",
     "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
@@ -586,6 +589,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős similarity for two summands": "erdos-120-similarity",
     "Abelian planar difference sets": "abelian-planar-difference-sets",
     "Erdős’s problem on perfect difference sets": "erdos-1194-perfect-differences",
+    "Aharoni–Berger two-pattern cycle blocks": "aharoni-berger-cycle-blocks",
     "Hegyvári–Hennecart–Plagne bounded-gap threshold": "hhp-restricted-sumset-gaps",
     "Erdős–Graham dyadic irrationality problem": "erdos-263-dyadic",
     "Erdős and Graham’s factorial excess": "erdos-400-factorial-excess",
@@ -800,6 +804,7 @@ STATUS_LABEL_SLUGS = {
     "Jeffries’s hypertournament conjecture": "jeffries-hypertournaments",
     "Mauldin’s matrix-ring dimension problem": "mauldin-matrix-subrings",
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+    "Hindman–Leader–Strauss on finite sums and image maximality": "hindman-leader-strauss-consecutive-triples",
     "Ivan–Leader–Zamboni on monochromatic initial sums": "ivan-leader-zamboni-initial-sums",
     "Ackelsberg–Richter’s density sumset stability problem": "ackelsberg-richter-density-stability",
     "Bienvenu–Girard–Lê’s typical order problem for translatable semigroups": "grekos-group-orders",
