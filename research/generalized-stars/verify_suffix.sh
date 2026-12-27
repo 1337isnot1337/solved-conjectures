@@ -10,7 +10,10 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          SuffixPowers SuffixObstruction SuffixGrowth SuffixLower SuffixCode SuffixScale SuffixBounds
          StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
          StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
-         StarBlocks StarMaxima StarLocal StarWalk StarSteiner StarStability
+         StarBlocks StarMaxima StarGreedy StarGreedySuffix
+         StarFirstDefs StarFirstCost StarFirstGreedy StarFirstExposure
+         StarFirstClosure StarFirstLower StarFirst
+         StarLocal StarWalk StarSteiner StarStability
          StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple
          StarConvex StarPointwise StarNeighborhood StarRounding StarResidual StarResidue
          StarPuncture StarDeletion StarStrict StarRigid StarRigidLink StarVariable
@@ -18,28 +21,41 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarRigidity StarFortyEight StarHostRank StarHostRankSharp StarHostRankWidth
          StarRoundedCliques StarRankPuncture StarFortyEightRank
          StarTwentyThree StarSixtyFour StarRoundedExamples StarVertexBlocks StarVertexCliques
-         StarExceptionalPairs StarGoodBlocks StarShadowTransfer)
+         StarBeyondDefs StarBeyondOverlap StarBeyondPrivate StarBeyondSize StarBeyondMissing
+         StarBeyondHit StarBeyondUpper StarBeyondWidth StarBeyond StarBeyondVertex
+         StarFourLocal StarFour StarSevenOverlap StarSevenTight StarSevenBlock
+         StarSevenDefs StarSevenGrouping StarSevenIncidence StarSevenNine StarSevenPattern
+         StarSevenCubic StarSevenBound StarShadowTransfer StarSeven StarSevenExample
+         StarExceptionalPairs StarGoodBlocks
+         StarStrictLYM StarKKShadow StarKKEquality StarKKNext StarVertexDegree
+         StarVertexMaximum StarVertexExtend StarVertexPeel StarVertexRecurrence
+         StarVertexGround StarVertexTest)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
-    lean -j1 -M2200 -DwarningAsError=true -o "$module.olean" "$module.lean"
+    lean -j1 -M2500 -DwarningAsError=true -o "$module.olean" "$module.lean"
 done
-lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M2950 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
 import StarMaxima
+import StarGreedySuffix
+import StarFirst
 import StarRigidity
 import StarFortyEight
 import StarRoundedExamples
 import StarVertexCliques
+import StarBeyondVertex
+import StarSevenExample
 import StarFortyEightRank
 import StarHostRankSharp
 import StarHostRankWidth
 import StarGoodBlocks
 import StarShadowTransfer
+import StarVertexTest
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -209,6 +225,100 @@ example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
       ∃ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) ∧ (¬ ∃ U, Branch E d r ∅ U) ∧
         R.card ≤ v * E.card) :=
   finite_reduction r n d room pos split
+
+-- An obstruction in the greedy order bounds every step up to its target.
+example (r n : ℕ) (d : ℕ → ℕ) (R : Finset (Fin r → Fin n)) (obs : Obstructing R d) :
+    ∃ i j : ℕ, 1 ≤ i ∧ i < j ∧ j ≤ r ∧ 1 < d i ∧
+      R.card ≤ n^(r-(j-i)) * (min n (∏ k ∈ Ico i j, d k))^(j-i) :=
+  greedy_obstruction_bound R r n d (Fintype.card_fin r) (Fintype.card_fin n).le obs
+
+example (r n : ℕ) (d : ℕ → ℕ) :
+    relationMaximum r n d ≤ ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      (Ioc i r).sup fun j => n^(r-(j-i)) * (∏ k ∈ Ico i j, d k)^(j-i) :=
+  greedy_relation_maximum r n d
+
+example {A : Type*} [DecidableEq A] [Fintype A] (E : Finset (Finset A))
+    (r n : ℕ) (d : ℕ → ℕ) (size : Fintype.card A ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (uniform : ∀ e ∈ E, e.card = r) (free : ¬ ∃ U, Branch E d r ∅ U) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    ∃ i j : ℕ, 1 ≤ i ∧ i < j ∧ j ≤ r ∧ 1 < d i ∧
+      E.card ≤ u * (n^(r-(j-i)) * (min n (∏ k ∈ Ico i j, d k))^(j-i)) :=
+  greedy_star_bound E r n d size pos split uniform free
+
+-- Only the last degree has to be maximal. All suffix products may exceed n.
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (last : ∀ k ∈ Ico 1 r, d k ≤ d (r-1)) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let f := ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      n^i * (min n (∏ k ∈ Ico i r, d k))^(r-i)
+    starMaximum r n d ≤ u * relationMaximum r n d ∧
+      relationMaximum r n d ≤ f ∧ f ≤ (4*r)^r * starMaximum r n d :=
+  greedy_suffix_bounds room pos split last
+
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (mono : MonotoneOn d (Set.Ico 1 r)) (fit : (∏ k ∈ Ico 1 r, d k) ≤ n) :
+    let f := ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      n^i * (∏ k ∈ Ico i r, d k)^(r-i)
+    relationMaximum r n d ≤ f ∧ f ≤ (4*r)^r * starMaximum r n d := by
+  have h := (greedy_suffix_bounds room pos split (lastDegreeMaximal_of_monotone mono)).2
+  rw [suffixMaximum_of_fits pos fit] at h
+  exact h
+
+-- In (2,2,1,1,1,2) the first two degrees have greater product than the last two.
+def greedyDegrees (i : ℕ) : ℕ := if i ≤ 2 ∨ i = 6 then 2 else 1
+
+example : (∏ k ∈ Ico 5 7, greedyDegrees k) < (∏ k ∈ Ico 1 3, greedyDegrees k) ∧
+    relationMaximum 7 16 greedyDegrees ≤ 33554432 := by
+  have h := greedy_suffix_bounds (r := 7) (n := 16) (d := greedyDegrees)
+    (by decide) (by decide +kernel) (by decide +kernel)
+    (by unfold LastDegreeMaximal; decide +kernel)
+  exact ⟨by decide +kernel, h.2.1.trans (by unfold suffixMaximum; decide +kernel)⟩
+
+-- The first degree is arbitrary. Only the degrees from level two
+-- onward must be at most the final one.
+example (r n : ℕ) (d : ℕ → ℕ) (hr : 3 ≤ r) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (last : ∀ k ∈ Ico 2 r, d k ≤ d (r-1)) (fit : (∏ k ∈ Ico 1 r, d k) ≤ n) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    let s := ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      n^i * (∏ k ∈ Ico i r, d k)^(r-i)
+    let m := (Ico 2 r).sup fun i =>
+      n^(r-i) * (∏ k ∈ Ico 1 i, d k)^(i-1) * ∏ k ∈ Ico 1 (i+1), d k
+    starMaximum r n d ≤ u * relationMaximum r n d ∧
+      relationMaximum r n d ≤ max s m ∧
+      max s m ≤ max ((4*r)^r) v * starMaximum r n d := by
+  have h := greedy_first_bounds hr room pos split last
+  change blockProduct d 1 r ≤ n at fit
+  rw [firstMaximum, ite_eq_left fit, suffixMaximum_of_fits pos fit] at h
+  exact h
+
+example (r n : ℕ) (d : ℕ → ℕ) (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (split : ∃ i ∈ Ico 1 r, 1 < d i) (full : n ≤ ∏ k ∈ Ico 1 r, d k) :
+    relationMaximum r n d = n^r :=
+  first_full_relation pos split full
+
+example (r n i : ℕ) (d : ℕ → ℕ) (lo : 2 ≤ i) (hi : i < r) (split : 1 < d 1)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (fit : (∏ k ∈ Ico 1 r, d k) ≤ n) :
+    ∃ R : Finset (Fin r → Fin n), Obstructing R d ∧
+      R.card = n^(r-i) * (∏ k ∈ Ico 1 i, d k)^(i-1) * ∏ k ∈ Ico 1 (i+1), d k :=
+  first_marked_lower lo hi split pos fit
+
+-- The marked pair gives a strictly larger term than every suffix.
+def firstDegrees (i : ℕ) : ℕ := if i = 1 then 6 else if i = 6 then 2 else 1
+
+example : suffixMaximum 7 17 firstDegrees = 50761728 ∧
+    relationMaximum 7 17 firstDegrees = 51114852 := by
+  have suffix : suffixMaximum 7 17 firstDegrees = 50761728 := by decide +kernel
+  have marked : firstMaximum 7 17 firstDegrees = 51114852 := by decide +kernel
+  have strict : suffixMaximum 7 17 firstDegrees < firstMaximum 7 17 firstDegrees := by
+    rw [suffix, marked]
+    decide
+  exact ⟨suffix, (first_relation_exact (by decide) (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) strict).trans marked⟩
 
 -- Equation (2) on the finite maxima, with the factors expanded.
 example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
@@ -596,6 +706,141 @@ example (A : Type*) [DecidableEq A] [Fintype A] {D : ℕ} (lo : 28 ≤ D) (hi : 
       ((Fintype.card A / 9) * (9 : ℕ).choose 8 + (Fintype.card A % 9).choose 8) :=
   triple_eight_isGreatest A lo hi
 
+-- The degree interval describes an optimum valid simultaneously for every n.
+example {k r j c D : ℕ} (width : r+c = k) (fit : r < k) (lo : 2 ≤ j) (hi : j+1 ≤ r)
+    (large : (c*c+3*c+1)*(j-1) ≤ k-2) (hit : (j+1)^2*c < k) :
+    (∀ n : ℕ, IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H (j+1) ∧
+      (∀ P : Finset (Fin n), P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H j r).card = m}
+      ((n / k) * k.choose r + (n % k).choose r)) ↔
+    (k-1).choose j ≤ D ∧ D < (k-1).choose j + (r-2).choose (j-1) :=
+  beyond_vertex_range_of_width width fit lo hi large hit
+
+-- Equality recovers the smaller support bound and the partition.
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
+    {k r j c D : ℕ} (width : r+c = k) (fit : r < k) (lo : 2 ≤ j) (hi : j+1 ≤ r)
+    (large : (c*c+3*c+1)*(j-1) ≤ k-2) (hit : (j+1)^2*c < k)
+    (cost : D < (k-1).choose j + (r-2).choose (j-1))
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ D) :
+    ((cliques H j r).card = rounded (Fintype.card A) k r →
+      ShortLinks (cliques H j r) 1 (k-1)) ∧
+    ((cliques H j r).card = rounded (Fintype.card A) k r ↔
+      ∃ B, RoundedBlocks univ B 0 (k-1) r ∧ B.biUnion (powersetCard (j+1)) ⊆ H) := by
+  obtain ⟨wide, room⟩ := extra_clique_geometry width fit lo hi large
+  have rank := extra_clique_room width fit lo hi large (D := D) cost
+  rw [show c = k+1-r-1 by omega] at hit
+  exact ⟨(beyond_bound lo hi fit wide room hit rank cost degree).2,
+    beyond_vertex_iff lo hi fit wide room hit rank cost degree⟩
+
+-- In triples the support cap can fail at 62. The count persists through 63.
+example : ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 13), P.card = 1 → linkDegree H P ≤ 62) ∧ ¬ ShortLinks (cliques H 2 11) 1 11 :=
+  exists_large_clique_support (A := Fin 13) (i := 1) (t := 11) (r := 11) (j := 2) (D := 62)
+    (by simp) (by decide) (by decide) (by decide) (by decide) (by unfold HostRankRoom; decide)
+
+example {D : ℕ} :
+    (∀ n : ℕ, IsGreatest (vertexCliqueCounts (Fin n) 2 11 D) (rounded n 12 11)) ↔
+      55 ≤ D ∧ D < 64 :=
+  beyond_vertex_range_of_width (c := 1) (k := 12) (r := 11) (j := 2)
+    rfl (by decide) (by decide) (by decide) (by decide) (by decide)
+
+example : IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 13), P.card = 1 → linkDegree H P ≤ 63) ∧ (cliques H 2 11).card = m} 12 :=
+  triple_eleven_isGreatest (Fin 13) (D := 63) (by decide) le_rfl
+
+example : ∃ H : Finset (Finset (Fin 13)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 13), P.card = 1 → linkDegree H P ≤ 64) ∧ 12 < (cliques H 2 11).card :=
+  extra_clique_witness (j := 2) (r := 11) (k := 12)
+    (Fintype.card_fin 13) (by decide) (by decide) (by decide)
+
+-- For four-cliques in triples the cap-six equality case has a block description.
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)} (u : Uniform H 3) :
+    ((∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 6) ∧
+      (cliques H 2 4).card = rounded (Fintype.card A) 5 4) ↔
+    ∃ B, RoundedBlocks univ B 0 4 4 ∧ B.biUnion (powersetCard 3) ⊆ H ∧
+       ∀ T ∈ H, T ∉ B.biUnion (powersetCard 3) → powersetCard 1 T ⊆ B :=
+  triple_four_iff u
+
+-- The same count holds at degree seven.
+example {D : ℕ} :
+    (∀ n : ℕ, IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H 3 ∧
+      (∀ P : Finset (Fin n), P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H 2 4).card = m}
+      (n / 5 * 5 + (n % 5).choose 4)) ↔ 6 ≤ D ∧ D ≤ 7 :=
+  triple_four_degree_range
+
+example : IsGreatest (vertexCliqueCounts (Fin 8) 2 4 7) 5 :=
+  triple_four_degree_isGreatest (Fin 8) (D := 7) (by decide) le_rfl
+
+example : ∃ H : Finset (Finset (Fin 9)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 9), P.card = 1 → linkDegree H P ≤ 7) ∧
+    (cliques H 2 4).card = 6 ∧ ¬ ShortLinks (cliques H 2 4) 1 4 :=
+  triple_four_seven_example
+
+example : ∃ H : Finset (Finset (Fin 6)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 6), P.card = 1 → linkDegree H P ≤ 8) ∧ 5 < (cliques H 2 4).card :=
+  extra_clique_witness (j := 2) (r := 4) (k := 5)
+    (Fintype.card_fin 6) (by decide) (by decide) (by decide)
+
+-- In a residual family with all clique degrees at most three, equality
+-- on at least five vertices forces two triples and three common leaves.
+example {A : Type*} [DecidableEq A] [Fintype A] {H E : Finset (Finset A)} {V : Finset A}
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7)
+    (sub : E ⊆ cliques H 2 4) (onV : ∀ F ∈ E, F ⊆ V)
+    (large : 5 ≤ V.card) (light : ∀ x : A, linkDegree E {x} ≤ 3)
+    (eq : E.card = rounded V.card 5 4) :
+    ∃ P Q L : Finset A, P.card = 3 ∧ Q.card = 3 ∧ L.card = 3 ∧
+      Disjoint P Q ∧ Disjoint P L ∧ Disjoint Q L ∧ V = P ∪ Q ∪ L ∧
+        E = L.image (fun x => insert x P) ∪ L.image (fun x => insert x Q) :=
+  (seven_light_bound degree sub onV large light).2 eq
+
+-- Test the descriptions both for the entire clique family and for the
+-- host, which may contain extra triples subject to the degree cap.
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7) :
+    (cliques H 2 4).card = rounded (Fintype.card A) 5 4 ↔
+      SevenPattern univ (cliques H 2 4) :=
+  triple_four_seven_pattern_iff degree
+
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7) :
+    (cliques H 2 4).card = Fintype.card A / 5 * 5 + (Fintype.card A % 5).choose 4 ↔
+      ∃ E, SevenPattern univ E ∧ E.biUnion (powersetCard 3) ⊆ H :=
+  triple_four_seven_iff degree
+
+example {A : Type*} [DecidableEq A] {F : Finset (Finset A)} {m t u : ℕ}
+    (pos : 1 ≤ u) (gap : u < m) (fit : m ≤ t) :
+    (Uniform F m ∧ (F.biUnion (powersetCard u)).card = t.choose u ∧ F.card = t.choose m) ↔
+      ∃ X : Finset A, X.card = t ∧ F = powersetCard m X :=
+  kk_iff pos gap fit
+
+example {A : Type*} [DecidableEq A] {F : Finset (Finset A)} {m t u : ℕ}
+    (pos : 1 ≤ u) (gap : u < m) (fit : m ≤ t) (unif : Uniform F m)
+    (large : t.choose m < F.card) :
+    t.choose u + (m-1).choose (u-1) ≤ (F.biUnion (powersetCard u)).card :=
+  kk_next pos gap fit unif large
+
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)} {V : Finset A}
+    {j r t : ℕ} (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ t.choose j)
+    (low : 1 ≤ j) (high : j+1 < r) (fit : r ≤ t+1) (inside : ∀ T ∈ H, T ⊆ V)
+    (many : V.card * t.choose (r-1) < (cliques H j r).card * r + V.card) :
+    ∃ X ⊆ V, X.card = t+1 ∧ X.powersetCard (j+1) ⊆ H ∧
+      (∀ T ∈ H, ¬Disjoint T X → T ⊆ X) ∧
+      ∀ F ∈ cliques H j r, ¬Disjoint F X → F ⊆ X :=
+  vertex_forced_block degree low high fit inside many
+
+example {j t r : ℕ} {n : ℕ} (low : 1 ≤ j) (high : j+1 < r) (fit : r ≤ t+1)
+    (big : vertexCutoff t r (n % (t+1)) < n + (t+1)) :
+    vertexOpt (n+(t+1)) j r (t.choose j) =
+      vertexOpt n j r (t.choose j) + (t+1).choose r :=
+  vertexOpt_step low high fit big
+
+example {j t r : ℕ} (low : 1 ≤ j) (high : j+1 < r) (fit : r ≤ t+1) :
+    (∀ n, vertexOpt n j r (t.choose j) = rounded n (t+1) r) ↔
+    (∀ b < t+1, vertexOpt (vertexTest t r b) j r (t.choose j) =
+      rounded (vertexTest t r b) (t+1) r) :=
+  vertexOpt_iff low high fit
+
+example : (List.range 6).map (vertexTest 5 4) = [0, 1, 14, 21, 28, 23] := by decide
+
 open Lean
 run_cmd do
   for name in [
@@ -633,6 +878,16 @@ run_cmd do
       ``Stars.conditionalSupport_le, ``Stars.obstructing_iff,
       ``Stars.starMaximum_isGreatest, ``Stars.relationMaximum_isGreatest,
       ``Stars.maxima_reduction, ``Stars.maxima_nonempty,
+      ``Stars.greedy_obstruction_bound, ``Stars.greedy_star_bound, ``Stars.greedy_relation_maximum,
+      ``Stars.lastDegreeMaximal_of_monotone, ``Stars.greedy_interval_le_suffix,
+      ``Stars.greedy_suffix_relation, ``Stars.suffix_maximum_lower, ``Stars.greedy_suffix_bounds,
+      ``Stars.suffixMaximum_of_fits,
+      ``Stars.peak_mono, ``Stars.greedy_order, ``Stars.words_step,
+      ``Stars.words_interval, ``Stars.greedy_test_bound, ``Stars.greedy_interval_le_suffix_from,
+      ``Stars.first_prefix_mono, ``Stars.first_cost_bound, ``Stars.first_marked_inactive,
+      ``Stars.first_assignments, ``Stars.first_exposure, ``Stars.first_closure,
+      ``Stars.first_marked_lower, ``Stars.first_full_relation, ``Stars.first_relation_bound,
+      ``Stars.first_construction_bound, ``Stars.first_relation_exact, ``Stars.greedy_first_bounds,
       ``Stars.linkMaximum_isGreatest, ``Stars.linkMaximum_bound, ``Stars.linkMaximum_le,
       ``Stars.polynomial_maximum_lower, ``Stars.plane_maximum,
       ``Stars.subset_linkBlock, ``Stars.subset_linkBlock_of_edge, ``Stars.ShortLinks.block_card_le,
@@ -680,6 +935,23 @@ run_cmd do
       ``Stars.twenty_three_cliques, ``Stars.sixty_four_links, ``Stars.sixty_four_cliques,
       ``Stars.exists_vertex_blocks, ``Stars.vertex_cliques_isGreatest,
       ``Stars.triple_eight_isGreatest,
+      ``Stars.choose_growth, ``Stars.choose_shift,
+      ``Stars.touching_diff, ``Stars.zone_disjoint, ``Stars.private_cover, ``Stars.zone_card,
+      ``Stars.missing_point, ``Stars.double_hit_bound, ``Stars.extra_clique_witness,
+      ``Stars.extra_clique_geometry, ``Stars.extra_clique_room, ``Stars.beyond_bound,
+      ``Stars.beyond_vertex_iff, ``Stars.beyond_vertex_isGreatest, ``Stars.beyond_vertex_range,
+      ``Stars.beyond_vertex_range_of_width, ``Stars.triple_eleven_isGreatest,
+      ``Stars.through_count, ``Stars.pair_small, ``Stars.meet_pair, ``Stars.through_three_cost,
+      ``Stars.triple_four_block, ``Stars.triple_four_strict_or_short, ``Stars.triple_four_bound,
+      ``Stars.triple_four_iff, ``Stars.triple_four_isGreatest, ``Stars.full_block_base,
+      ``Stars.seven_near, ``Stars.seven_core, ``Stars.seven_tight, ``Stars.seven_block,
+      ``Stars.seven_group_data, ``Stars.seven_core_subset, ``Stars.seven_groups_disjoint,
+      ``Stars.seven_grouping, ``Stars.seven_incidence, ``Stars.seven_arithmetic,
+      ``Stars.seven_nine, ``Stars.SevenPattern.data, ``Stars.seven_light_bound,
+      ``Stars.seven_pattern_iff, ``Stars.triple_four_seven_pattern_iff, ``Stars.triple_four_seven_iff,
+      ``Stars.seven_not_cubic, ``Stars.seven_bound_on, ``Stars.triple_four_seven_bound,
+      ``Stars.triple_four_degree_isGreatest, ``Stars.triple_four_degree_range,
+      ``Stars.triple_four_seven_example,
       ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
       ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
       ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,
@@ -691,6 +963,18 @@ run_cmd do
       ``Stars.cliques_short_of_range, ``Stars.shortLinks_iff_clique_subfamily,
       ``Stars.clique_threshold_iff, ``Stars.clique_linkMaximum_isGreatest,
       ``Stars.cliques_eq_of_optimal_shadow, ``Stars.clique_linkMaximum_iff,
+      ``Stars.strict_lym, ``Stars.KK.complete_shadow, ``Stars.KK.split_card,
+      ``Stars.KK.split_shadow, ``Stars.KK.link_uniform, ``Stars.KK.on_layer,
+      ``Stars.KK.over_layer, ``Stars.kk_eq, ``Stars.KK.relabel,
+      ``Stars.kk_eq_on, ``Stars.kk_bound, ``Stars.kk_iff,
+      ``Stars.kk_next, ``Stars.kk_bound_of_lt_next, ``Stars.clique_codegree,
+      ``Stars.clique_codegree_next, ``Stars.clique_link_complete, ``Stars.clique_codegree_block,
+      ``Stars.clique_vertex_degree, ``Stars.clique_vertex_degree_next, ``Stars.clique_vertex_block,
+      ``Stars.vertexMax_spec, ``Stars.vertexMax_congr, ``Stars.vertexMax_extend,
+      ``Stars.vertexMax_rounded, ``Stars.vertex_forced_block, ``Stars.vertexMax_peel,
+      ``Stars.vertexMax_recurrence, ``Stars.vertexMax_residue_iff, ``Stars.vertexMax_residue_single,
+      ``Stars.vertexMax_card, ``Stars.vertexMax_ground, ``Stars.vertexTest_spec,
+      ``Stars.vertexOpt_step, ``Stars.vertexOpt_residue, ``Stars.vertexOpt_iff,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do
