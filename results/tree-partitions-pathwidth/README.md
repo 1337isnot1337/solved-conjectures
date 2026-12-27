@@ -8,7 +8,7 @@ A tree-partition sorts the vertices of a graph into bags that are arranged along
 
 **The answer is yes, and the optimal order of the width is $`kd`$.**
 
-- **Upper bound.** One can take $`f(k,d)=74d(k+1)`$ and $`g(k)=(k+1)(1+\log_2(k+2))`$.
+- **Upper bound.** For $`d\ge1`$ one can take $`f(k,d)=74d(k+1)`$ and $`g(k)=(k+1)(1+\log_2(k+2))`$.
 - **Lower bound.** For all $`k,d\ge3`$ there are graphs with pathwidth $`k`$ and maximum degree $`d`$ for which every tree-partition has width at least $`c\,kd`$, where $`c>0`$ is a constant. So no choice of $`g`$ allows a smaller order.
 - **With Wood's bound for the tree.** For $`k\ge1`$ the tree can have pathwidth at most $`2k+1`$ if the width is allowed to be $`O(k(d+\log^*k))`$. This is $`O(kd)`$ unless $`d`$ is smaller than the iterated logarithm of $`k`$. In that small range we do not know whether both bounds are possible together.
 

@@ -18,13 +18,13 @@ Let $`t_0=1`$, $`t_1=2`$, $`t_2=4`$, $`t_3=8`$, and $`t_{s+1}=2^{t_s/2}`$ for $`
 
 **Theorem 2.** There is a constant $`c\gt0`$ such that for all integers $`k\ge3`$ and $`d\ge3`$ there is a graph with pathwidth at most $`k`$, maximum degree at most $`d`$ and tree-partition-width at least $`c\,kd`$.
 
-**Answer to the problem.** Theorem 1 with $`b=0`$ gives such functions, namely
+**Answer to the problem.** Theorem 1 with $`b=0`$ gives such functions. For $`d\ge1`$ they are
 
 ```math
 f(k,d)=74\,d(k+1),\qquad g(k)=(k+1)(1+\log_2(k+2)).
 ```
 
-By Theorem 2 this $`f`$ is optimal up to a constant factor for all $`k,d\ge3`$, whatever $`g`$ is. One can also keep the bound $`2k+1`$ of Wood's Theorem 3. Let $`\ell(k)`$ be the least $`b`$ with $`t_b\ge 2\log_2(k+2)`$. Then $`\ell(k)=\log^*k+O(1)`$, where $`\log^*`$ is the iterated logarithm. For $`k\ge1`$, Theorem 1 with $`b=\ell(k)`$ gives $`\mathrm{pw}(T)\le\frac32(k+1)\le 2k+1`$ and width at most $`74(d+\ell(k))(k+1)`$. This is $`O(kd)`$ as well if $`d\ge\ell(k)`$. For smaller $`d`$ we do not know whether $`\mathrm{pw}(T)=O(k)`$ and width $`O(kd)`$ are possible together.
+By Theorem 2 this $`f`$ is optimal up to a constant factor for all $`k,d\ge3`$, whatever $`g`$ is. (A graph with maximum degree $`0`$ has no edges and has a $`T`$-partition of width $`1`$, so one can put $`f(k,0)=1`$.) One can also keep the bound $`2k+1`$ of Wood's Theorem 3. Let $`\ell(k)`$ be the least $`b`$ with $`t_b\ge 2\log_2(k+2)`$. Then $`\ell(k)=\log^*k+O(1)`$, where $`\log^*`$ is the iterated logarithm. For $`k\ge1`$, Theorem 1 with $`b=\ell(k)`$ gives $`\mathrm{pw}(T)\le\frac32(k+1)\le 2k+1`$ and width at most $`74(d+\ell(k))(k+1)`$. This is $`O(kd)`$ as well if $`d\ge\ell(k)`$. For smaller $`d`$ we do not know whether $`\mathrm{pw}(T)=O(k)`$ and width $`O(kd)`$ are possible together.
 
 ## 1. Slabs
 
@@ -197,7 +197,7 @@ For a column $`j`$ let $`S_j=\{r:M(r,j)\in C\}`$. Then $`|S_{j_1}|=a`$, and $`\s
 \tfrac a4\le|S|\le\tfrac{3a}4,\ \text{ and at least }\tfrac{\eta a}4\text{ edges of }F\text{ have exactly one end in }S.
 ```
 
-Let $`\delta=\eta/48`$ and $`L=\lceil\delta d\rceil`$. Consider the two sets of columns $`\{j_0,\dots,j_0+L-1\}`$ and $`\{j_0-L+1,\dots,j_0\}`$. Both are contained in $`\{1,\dots,N\}`$. A row that switches inside the first or the second set has $`\sigma_r`$ congruent to one of the $`2(L-1)`$ consecutive numbers $`j_0-L+1,\dots,j_0+L-2`$. Here $`2(L-1)\lt2\delta d\lt d`$. By Lemma 8 at most $`\lceil2\delta a\rceil`$ rows switch in one of the two sets, and no row switches in both. So in one of them, which we call $`J`$, at most $`\lfloor\frac12\lceil2\delta a\rceil\rfloor\le2\delta a`$ rows switch. (If $`2\delta a\le1`$, then this number is $`0`$. Otherwise it is at most $`\frac12(2\delta a+1)\le2\delta a`$.) At most $`6\delta a=\eta a/8`$ edges of $`F`$ have an end in such a row. So there is a set $`\mathcal E`$ of at least $`\eta a/8`$ edges $`rr'`$ of $`F`$ with $`r\in S`$ and $`r'\notin S`$ such that $`r`$ and $`r'`$ do not switch inside $`J`$.
+Let $`\delta=\eta/48`$ and $`L=\lceil\delta d\rceil`$. Consider the two sets of columns $`\{j_0,\dots,j_0+L-1\}`$ and $`\{j_0-L+1,\dots,j_0\}`$. Both are contained in $`\{1,\dots,N\}`$. If $`L=1`$, then each set has only one column, so no row switches inside it, and we let $`J`$ be either of them. Now let $`L\ge2`$. A row that switches inside the first or the second set has $`\sigma_r`$ congruent to one of the $`2(L-1)`$ consecutive numbers $`j_0-L+1,\dots,j_0+L-2`$. Here $`1\le2(L-1)\lt2\delta d\lt d`$. By Lemma 8 at most $`\lceil2\delta a\rceil`$ rows switch in one of the two sets, and no row switches in both. So in one of them, which we call $`J`$, at most $`\lfloor\frac12\lceil2\delta a\rceil\rfloor\le2\delta a`$ rows switch. (If $`2\delta a\le1`$, then this number is $`0`$. Otherwise it is at most $`\frac12(2\delta a+1)\le2\delta a`$.) In both cases at most $`2\delta a`$ rows switch inside $`J`$, and at most $`6\delta a=\eta a/8`$ edges of $`F`$ have an end in such a row. So there is a set $`\mathcal E`$ of at least $`\eta a/8`$ edges $`rr'`$ of $`F`$ with $`r\in S`$ and $`r'\notin S`$ such that $`r`$ and $`r'`$ do not switch inside $`J`$.
 
 Let $`rr'\in\mathcal E`$ with $`r\in S`$, and let $`j\in J`$. Then $`M(r,j)=M(r,j_0)\in C`$ and $`M(r',j)=M(r',j_0)\notin C`$. The vertex $`(r,j)`$ is adjacent to a vertex of $`C`$, so it is in $`C\cup Z`$. If it is in $`C`$, then its neighbour $`(r',j)`$ is in $`C\cup Z`$. If $`(r',j)\in C`$, then its neighbour $`M(r',j)`$ is in $`C\cup Z`$ and so in $`Z`$, which means that $`(r',j)\in C\cap N(Z)`$. In all cases one of $`(r,j)`$ and $`(r',j)`$ is in $`Z\cup(C\cap N(Z))`$. Every vertex of $`G`$ occurs in this way for at most $`3`$ pairs in $`\mathcal E\times J`$, because $`F`$ has maximum degree at most $`3`$. By (2) we get
 

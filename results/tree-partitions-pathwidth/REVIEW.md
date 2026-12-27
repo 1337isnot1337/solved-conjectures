@@ -6,7 +6,7 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 
 David R. Wood, *Tree-partitions of graphs with given pathwidth*, [arXiv 2605.27780](https://arxiv.org/abs/2605.27780), version 1 of 27 May 2026. The [last paragraph of Section 3](https://arxiv.org/pdf/2605.27780#page=8) asks for the optimal width bound in his Theorem 3, and in particular for functions $`f`$ and $`g`$ with $`f(k,d)\in o(k^2d)`$ such that every graph $`G`$ with pathwidth $`k`$ and maximum degree $`d`$ has a $`T`$-partition of width at most $`f(k,d)`$ for some tree $`T`$ with pathwidth at most $`g(k)`$.
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) gives such functions with $`f(k,d)=74d(k+1)`$, and shows that $`f(k,d)=\Omega(kd)`$ is necessary for all $`k,d\ge3`$ and every $`g`$.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) gives such functions with $`f(k,d)=74d(k+1)`$ for $`d\ge1`$, and shows that $`f(k,d)=\Omega(kd)`$ is necessary for all $`k,d\ge3`$ and every $`g`$.
 
 **What is not settled.** Theorem 3 of Wood has the bound $`2k+1`$ for the pathwidth of the tree. With this bound we get width $`O(k(d+\log^*k))`$, which has the optimal order if $`d\ge\log^*k+C`$ for a constant $`C`$. The exact constants, the case $`k=2`$, and the range of smaller $`d`$ with a tree of pathwidth $`O(k)`$ remain open here.
 
@@ -19,7 +19,11 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read all
 - The disjoint separators and the condition at the root when a path-decomposition is folded.
 - The choice of the column and of the window in the lower bound, also for small parameters.
 
-The reader suggested the remark on exact parameters, and Claude added it as the last paragraph of Section 4 after the reading. It is the only difference between the text that was read and the published text, whose SHA-256 is `359abc2ff8bf6cc74caf61dc9b02a64d683e0c470fd2bc01da2e5374edbbb886`.
+The published text has SHA-256 `6882a910dca954af15c8285d99387b90e53c7b40e12a9e2c32bab92af4cdd1b3`. It differs from the text that was read in three places. The same reader then checked these changes, and passed them.
+
+- The last paragraph of Section 4, on exact parameters, is new. The reader had suggested it.
+- A second internal review, made before the merge, asked for the condition $`d\ge1`$ with the bound $`74d(k+1)`$. For $`d=0`$ the bound would be $`0`$, but width $`1`$ is needed and suffices. Theorem 1 always had this condition. It is now also stated with the answer.
+- The same review pointed out that the lower bound used Lemma 8 for the case $`L=1`$, where its condition $`D\ge1`$ fails. In this case each window has only one column and no row switches inside it, so the bound holds without the lemma. The proof now says so.
 
 Claude also ran the construction of the upper bound with a program on about 2,900 random graphs with path-decompositions. In all cases the result was a valid tree-partition, and both bounds of Theorem 1 held. The proof does not use this experiment.
 
