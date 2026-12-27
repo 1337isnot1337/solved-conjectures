@@ -1733,9 +1733,16 @@ Run `python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning
 
 ## Erdős–Purdy equal-volume simplices
 
-Run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the repository root. The [exact checks](../results/erdos-purdy-simplex-volumes/REVIEW.md) cover two conic products and the endpoint inequalities in the induction. The geometric classification and counting arguments are [written proofs](../results/erdos-purdy-simplex-volumes/) with no Lean formalization or independent review.
+For the original [geometric and endpoint checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/REVIEW.md) run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the repository root. Run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` for the two-edge examples.
 
-Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` for the two-edge examples.
+For the unpinned extension run the two rational certificates with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-purdy-simplex-volumes/check_weights.py
+python3 -I -B results/erdos-purdy-simplex-volumes/check_eleven.py
+```
+
+The [first calculation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/WEIGHTS-REVIEW.md) checks the six parameter rows for simplex dimensions nine and ten. The [second](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/ELEVEN-REVIEW.md) checks nine rows for dimension eleven. Both also check the final rational comparisons. The geometry and entropy arguments are [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/README.md). Independent model reviews cover the later proofs within the scopes of the review notes. There is no Lean verification.
 
 ## Erdős’s seven-summand problem
 

@@ -1,8 +1,8 @@
 # Erdős–Purdy equal-volume simplices
 
-**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension seven in both versions. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
+**Partial result.** The first ambient dimension in which a positive fraction of the simplices can have one common volume is $`2k+2`$ for $`k`$-simplices, or $`2k`$ if one extra vertex is prescribed. At these thresholds the orthogonal-circle construction gives the sharp leading term through $`k=11`$ without a prescribed vertex and through $`k=7`$ with one. The general leading constants remain open.
 
-**Lean status:** none. These are written proofs with [exact example checks](verify.py). There has been no independent review. See the [source and proof audit](REVIEW.md) and [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
+**Verification.** These are written proofs. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/REVIEW.md) distinguishes the original author checks from the later independent model reviews. Two rational calculations certify the scalar inequalities in the extension to $`k=9,10,11`$. There is no Lean proof or external referee report. See [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
 
 ## The question
 
@@ -27,12 +27,22 @@ The sharp leading terms at the thresholds are
 
 ```math
 \begin{aligned}
-g_{2k+2}^{(k)}(n)&=(1+o(1))\left(\frac n{k+1}\right)^{k+1} &&(2\le k\le7),
+g_{2k+2}^{(k)}(n)&=(1+o(1))\left(\frac n{k+1}\right)^{k+1} &&(2\le k\le11),
 \\ G_{2k}^{(k)}(n)&=(1+o(1))\left(\frac nk\right)^k &&(2\le k\le7).
 \end{aligned}
 ```
 
 The leading constants beyond those ranges remain unresolved here. The power savings give upper bounds. We do not establish a pure-power asymptotic equivalent below the threshold.
+
+For a bound in every dimension, put $`r=k+1`$ without a prescribed vertex and $`r=k`$ with one. Let $`d_r`$ be the limiting maximum fraction of the $`\binom nr`$ choices at the corresponding threshold. The [halfspace argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/SHARP.md) gives, in either version,
+
+```math
+\liminf_{r\to\infty}\frac{-\log d_r}{r}
+\ge\log 2+h-\frac32 h^2>\frac45,
+\qquad h=\frac{\log(2-e^{-5})}{5}.
+```
+
+The circle construction gives $`d_r\ge r!/r^r`$, so the corresponding upper limit of the rate is at most one. An exact rate would still leave the leading coefficient at each fixed order to determine.
 
 ## Proof guide
 
@@ -42,10 +52,20 @@ The leading constants beyond those ranges remain unresolved here. The power savi
 4. The [link argument](links.md) removes a circle at which the velocity is normal to the simplex span. In a minimum maximizing support, any competing edge must either use this circle in the same role or have at least two factors blocking it. This proves both leading terms through $k=4$. A [direct argument for tetrahedra](tetrahedra.md) gives a different view of the low-dimensional geometry.
 5. [Counting the blockers on perpendicular planes](offsets.md) and using the second derivative test at the maximum yield $k=5$.
 6. The [center restriction](centers.md) proves the sharp weighted bound at every order if all centers lie in an affine subspace of dimension at most four, including the origin in lifted problems. For lifted products it also suffices that each edge separately has its centers in a linear subspace of dimension at most two. Neither hypothesis is known for arbitrary extremizers.
-7. A [second moment and deletion argument](deletion.md) gives the new unrestricted cases. Two different edges cannot share all but one vertex on a pair-covered lifted support. Counting what remains after deleting two vertices gives the positive-height result at order seven, which in turn gives the unpinned result at order eight.
-8. A [refined count at height zero](pinned-seven.md) gives the matching prescribed-vertex range. It uses a larger set of blockers and a separate estimate when a sink occurs on many edges.
+7. A [second moment and deletion argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/deletion.md) proves the unrestricted unpinned cases through simplex dimension seven. Two different edges cannot share all but one vertex on a pair-covered lifted support. Counting what remains after deleting two vertices gives the positive-height result at order seven, which in turn gives the unpinned result at order eight.
+8. A [refined count at height zero](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/pinned-seven.md) gives the prescribed-vertex result through seven. It uses a larger set of blockers and a separate estimate when a sink occurs on many edges.
+9. The [eight-simplex proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/EIGHT.md) uses both axes of a circle and the minor axis of a noncircular ellipse to find removable vertices. Its appendices give the finite reduction and ellipse structure used in the next two steps.
+10. [Repeated deletion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/WEIGHTS.md) treats $`k=9,10`$. It lifts a perpendicular direction through every earlier projection, then uses the entropy of a law on the surviving edges to control dispersed weights.
+11. The [eleven-simplex proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/ELEVEN.md) uses the excluded probability to bound the weight of every blocker. Two second-moment estimates then retain enough of the entropy penalty for $`k=11`$.
 
-The [audit](REVIEW.md) details the inputs and limits of the argument. To reproduce the exact arithmetic checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
+To reproduce the two rational certificates, run the following commands from the repository root with Python assertions enabled.
+
+```sh
+python3 -I -B results/erdos-purdy-simplex-volumes/check_weights.py
+python3 -I -B results/erdos-purdy-simplex-volumes/check_eleven.py
+```
+
+The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/REVIEW.md) details the inputs and limits of the argument. For the earlier example and endpoint checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
 
 ## Exchange bounds on 12 December 2026
 
