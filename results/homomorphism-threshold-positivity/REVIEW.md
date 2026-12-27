@@ -14,6 +14,8 @@ Claude wrote the proof. Other Claude sessions that had no part in the work read 
 
 They did not run the program.
 
+After these readings the program was changed so that a wrong result ends the run with an error. Copies with one deliberate mistake each were run under `python -O`, and all of them failed as they should. The session that wrote the proof did this.
+
 The [text they read](https://github.com/1337isnot1337/solved-conjectures/blob/e92f7554e20f0a05ae9a3e0f12df87ed889b63f4/research/homomorphism-threshold-positivity/PROOF.md) has SHA-256 `1ed1ba6407fb2c76eb15674dcf24e9c9569660acb22f5c79ef878585fe9fa120`. The published text differs from it in three places. The last two were proposed by the readers.
 
 - The line with the status of the draft is gone.

@@ -25,4 +25,4 @@ The known constructions turn a template into dense graphs $`G`$ without short od
 
 ## Checks
 
-[check_host.py](check_host.py) computes the shortest odd cycle of the dense graphs in three small cases. It needs Python and numpy. The proof does not depend on it.
+[check_host.py](check_host.py) computes the shortest odd cycle of the dense graphs in three small cases. It needs Python and numpy. It ends with `OK`, and a mismatch gives exit status 1, also under `python -O`. The proof does not depend on it.

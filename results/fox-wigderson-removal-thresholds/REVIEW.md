@@ -17,6 +17,8 @@ Claude wrote the proofs. Other Claude sessions that had no part in the work read
 
 They took the cited theorems as given and did not run the programs.
 
+After these readings the two programs were changed so that every result is compared with its expected value and a mismatch ends the run with an error. Copies with one deliberate mistake each were run under `python -O`, and all of them failed as they should. The session that wrote the proofs did this.
+
 The [first text they read](https://github.com/1337isnot1337/solved-conjectures/blob/a181771515184cc83e53b80a13f4009c3f0946f8/research/fox-wigderson-threshold-order/PROOF.md) has SHA-256 `a12994a30d003a9f423273132a3ec57d3ae4de299bdcaa63fc9b962139995871`. The [second](https://github.com/1337isnot1337/solved-conjectures/blob/f28c7c50060946491cb14ab4d50d4693428be7e6/research/fox-wigderson-linear-removal-spectrum/PROOF.md) has SHA-256 `3f18ee601239115076201ee4aaa74995c88d764ee9fe6453b4c2bd62c64b8e25`. The published texts differ from them in two places, both proposed by the readers.
 
 - In the proof of Proposition 3 of the first text the number $`\omega`$ is now chosen rational and at most 1.

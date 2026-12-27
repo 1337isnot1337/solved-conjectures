@@ -28,4 +28,4 @@ The graph removal lemma says that a graph with few copies of $`H`$ can be made $
 
 ## Checks
 
-[check_small.py](check_small.py) tests two finite steps of the first proof. It needs Python and networkx. Run it with the argument `3`, `4` or `b`. [check_vega.py](check_vega.py) tests the finite facts about Vega graphs and small cases of the graphs $`H`$. It needs Python and python-sat. The proofs do not depend on them.
+[check_small.py](check_small.py) tests two finite steps of the first proof. It needs Python and networkx. Run it with the argument `3`, `4` or `b`. [check_vega.py](check_vega.py) tests the finite facts about Vega graphs and small cases of the graphs $`H`$. It needs Python and python-sat. Both compare every result with the expected value and end with `OK`. A mismatch gives exit status 1, also under `python -O`. The proofs do not depend on them.
