@@ -1108,6 +1108,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Caprace and Monod on dense normal subgroups of just infinite groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/README.md) | Answers [Problem 3.2](https://arxiv.org/pdf/1801.05187#page=2) of the list by Caprace and Monod. There is a hereditarily just infinite profinite group, not virtually abelian, with a proper dense normal subgroup. The group is an inverse limit of finite soluble groups, and the dense subgroup is the normal closure of a finite set. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) |
 
+## Elementary locally compact groups
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Caprace and Monod on topologically simple elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md) | Answers the question in [Problem 9.3](https://arxiv.org/pdf/1801.05187#page=8) of the list by Caprace and Monod. Topologically simple elementary groups need not have rank 2. Every elementary group is a quotient of a closed subgroup of one. The characterisation of these groups that the problem also asks for stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) |
+
 ## Partial Hasse polynomials of Hilbert modular surfaces
 
 | Result | Scope | Lean status | Evidence |
