@@ -803,6 +803,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | Proves Conjecture 15 of Cambie, Cames van Batenburg, Davies and Kang. For each fixed $r\ge3$, a $K_r$-free correspondence cover of maximum degree at most $d$ has a full packing at $k=\lceil C_r d/\log d\rceil$ for sufficiently large $d$. | Complete | [Lean proof](lean/Conjectures/CliqueFreePackingGeneral.lean) · [Scope](results/clique-free-correspondence-packing/README.md#lean-verification) · [Proof](results/clique-free-correspondence-packing/PROOF.md) · [Sources and author audit](results/clique-free-correspondence-packing/REVIEW.md) · [Finite checks](results/clique-free-correspondence-packing/check.py) |
 
+## Bodies with symmetric projections
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | [Question 1.1](https://arxiv.org/abs/2609.27192v1) asks whether a convex body in $`\mathbb R^n`$ is a ball if each of its projections of a fixed dimension $`j`$ is completely symmetric up to translation, where $`2\le j\le n-1`$ and the symmetry group may vary. The answer is yes for every $`j\ge3`$. The authors proved it for bodies with a centre of symmetry and gave counterexamples for $`j=2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/check.py) |
+
 ## Moving bodies inside convex sets
 
 | Result | Scope | Lean status | Evidence |
