@@ -1,5 +1,9 @@
 # Verification
 
+## Dvořák–Wood on blowups for touching graphs of balls
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
