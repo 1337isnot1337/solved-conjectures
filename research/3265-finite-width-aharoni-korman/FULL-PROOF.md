@@ -141,7 +141,7 @@ By (4.4) and Lemma 5 every subset of $`B_t`$ has a $`\kappa`$-stable set. If a $
 
 **Lemma 9.** For every $`t\in z`$ there is a $`\kappa`$-down-end contained in $`B\setminus B_t`$.
 
-*Proof.* Otherwise every $`\kappa`$-down-end in $`B`$ has a tail in $`B_t`$. If $`e,f`$ are such ends and $`U(f)\cap B\subsetneq U(e)\cap B`$, then $`U(f)\cap B_t\subsetneq U(e)\cap B_t`$, because low terms of $`e`$ are in $`B_t`$ and not in $`U(f)`$. By (4.4) and Lemma 5(1), applied to $`B_t`$, there is a $`\kappa`$-down-end $`e`$ in $`B`$ for which $`U(e)\cap B`$ is minimal. One such end is $`\tau`$, so there is something to minimize. Let $`B'=U(e)\cap D(z)`$. As $`e`$ is in $`U(\tau)`$, we have $`B'\subseteq B`$. Let $`u\in B'`$ and suppose that $`|I(u)\cap B'|\ge\kappa`$. By (4.4) this set contains a $`\kappa`$-down-end $`f`$. Then $`U(f)\cap B\subseteq U(e)\cap B`$, so $`U(f)\cap B=U(e)\cap B\ni u`$, a contradiction. So $`B'`$ is $`\kappa`$-stable in itself. This contradicts (4.2) for $`e`$ and $`z`$. ∎
+*Proof.* Otherwise every $`\kappa`$-down-end in $`B`$ has a tail in $`B_t`$. If $`e,f`$ are such ends and $`U(f)\cap B\subsetneq U(e)\cap B`$, then $`U(f)\cap B_t\subsetneq U(e)\cap B_t`$, because low terms of $`e`$ are in $`B_t`$ and not in $`U(f)`$. By (4.4) and Lemma 5(1), applied to $`B_t`$, there is a $`\kappa`$-down-end $`e`$ in $`B`$ for which $`U(e)\cap B`$ is minimal. Here we use that $`\tau`$ is a $`\kappa`$-down-end in $`B`$, so that such ends exist. Let $`B'=U(e)\cap D(z)`$. As $`e`$ is in $`U(\tau)`$, we have $`B'\subseteq B`$. Let $`u\in B'`$ and suppose that $`|I(u)\cap B'|\ge\kappa`$. By (4.4) this set contains a $`\kappa`$-down-end $`f`$. Then $`U(f)\cap B\subseteq U(e)\cap B`$, so $`U(f)\cap B=U(e)\cap B\ni u`$, a contradiction. So $`B'`$ is $`\kappa`$-stable in itself. This contradicts (4.2) for $`e`$ and $`z`$. ∎
 
 **Lemma 10.**
 
@@ -327,7 +327,7 @@ Choose $`e`$ among the ends $`e_j`$ such that $`T\cap V^-(e)`$ is minimal with r
 
 As $`e\subseteq B`$ is a $`\nu`$-end and all $`R(e,t)`$ are contained in $`B`$, we have $`\sigma(e)=\nu`$. If $`e`$ is a down-end, then by (b) and (c) $`V^-(e)`$ contains no $`\nu`$-end, so $`|V^-(e)|\lt\nu`$ by (3.2). If $`e`$ is an up-end and $`t\in e`$, then $`\{v\in D(e):v\not\ge t\}`$ contains no $`\nu`$-end, because by (b) and (c) such an end would be equivalent to $`e`$, and it would have terms $`\ge t`$. So this set has fewer than $`\nu`$ elements by (3.2). Hence $`e`$ is good. The last claim is Lemma 15(1). ∎
 
-**Lemma 19.** Let $`\kappa`$ be an infinite cardinal, and let $`Z`$ be a poset of finite width with $`|Z|=\kappa`$ and $`|I(x)|\lt\kappa`$ for all $`x\in Z`$ for which the graph of incomparability is connected. Then $`Z`$ is a $`\kappa`$-tower, or the dual of a $`\kappa`$-tower, or for every $`p\in Z`$ the set $`\{v:v\not\lt p\}`$ is a $`\kappa`$-tower and $`\{v:v\not\gt p\}`$ is the dual of a $`\kappa`$-tower.
+**Lemma 19.** Let $`\kappa`$ be an infinite cardinal, and let $`Z`$ be a poset of finite width with $`|Z|=\kappa`$ and $`|I(x)|\lt\kappa`$ for all $`x\in Z`$. Suppose that the graph on $`Z`$ in which incomparable elements are adjacent is connected. Then $`Z`$ is a $`\kappa`$-tower, or the dual of a $`\kappa`$-tower, or for every $`p\in Z`$ the set $`\{v:v\not\lt p\}`$ is a $`\kappa`$-tower and $`\{v:v\not\gt p\}`$ is the dual of a $`\kappa`$-tower.
 
 *Proof.* Let $`z`$ be a $`\kappa`$-up-end of $`Z`$. There is no $`x\in Z`$ with $`x\parallel z`$. So $`Z`$ is the disjoint union of $`D(z)`$ and $`\{x:x\gt z\}`$. As the graph is connected, $`D(z)=Z`$. Dually $`U(y)=Z`$ for every $`\kappa`$-down-end $`y`$ of $`Z`$. By (3.2) and duality we may assume that there is a $`\kappa`$-up-end $`z`$.
 
@@ -341,14 +341,14 @@ Suppose that there is a $`\kappa`$-down-end, and let $`p\in Z`$. Let $`Z_+=\{v:v
 
 *Proof.* The set $`X=\{v:v\ge t\}`$ has $`\nu`$ elements by (9.1). It is the union of the increasing family of the sets $`X_s=\{v:t\le v\le s\}`$ with $`s\in h`$ and $`s\gt t`$. Suppose that $`|X_s|\lt m`$ for all $`s`$. Let $`\theta\le\nu`$ be the cofinality of $`h`$. Then $`\nu\le\theta\cdot m`$, so $`\theta=\nu`$. As $`\theta`$ is regular and $`m\lt\theta`$, any $`m`$ elements of $`X`$ are contained in some $`X_s`$, a contradiction. ∎
 
-**Lemma 21.** Let $`\nu`$ be an uncountable cardinal with $`\operatorname{cf}\nu\gt\omega`$, and let $`\delta\lt\nu`$ be an infinite cardinal. Let $`V`$ be a poset such that
+**Lemma 21.** Let $`\nu`$ be an uncountable cardinal with $`\mathrm{cf}(\nu)\gt\omega`$, and let $`\delta\lt\nu`$ be an infinite cardinal. Let $`V`$ be a poset such that
 
 1. $`V`$ is a $`\nu`$-tower, or
 2. there is $`p\in V`$ such that $`V_+=\{v:v\not\lt p\}`$ is a $`\nu`$-tower and $`V_-=\{v:v\not\gt p\}`$ is the dual of a $`\nu`$-tower.
 
 Then there are a cardinal $`\sigma`$ with $`\delta\le\sigma\lt\nu`$ and a set $`B=B_1\cap B_2`$ with $`|B|=\sigma`$ such that $`B_1`$ is up-closed, $`B_2`$ is down-closed, the assumptions of Lemma 4 hold for $`U=V`$ and $`\kappa=\sigma`$, and at most $`\sigma`$ elements of $`V`$ are incomparable to some element of $`B`$. In the first case $`B_1=V`$.
 
-*Proof.* (1) Let $`h`$ be as in (9.1). For $`t\in h`$ let $`d(t)=|\{v:v\not\ge t\}|\lt\nu`$. By repeated use of Lemma 20 we get $`t_0\lt t_1\lt\cdots`$ in $`h`$ such that $`|\{v:t_n\le v\le t_{n+1}\}|\ge m_n`$, where $`m_n=\max(d(t_n),\delta)`$. Let $`\sigma=\sup_nm_n`$. Then $`\delta\le\sigma\lt\nu`$ since $`\operatorname{cf}\nu\gt\omega`$. Let $`B_1=V`$ and $`B=B_2=\bigcup_n\{v:v\le t_n\}`$. Since $`v\le t_n`$ implies $`v\not\ge t_{n+1}`$, we have $`|B|\le\sum_nd(t_{n+1})\le\sigma`$. Let $`k\in B`$, say $`k\le t_n`$. For all $`r\ge n`$ there are at least $`m_r`$ elements of $`B`$ that are $`\ge t_r\ge k`$. The sequence $`(m_r)`$ is nondecreasing, so at least $`\sigma`$ elements of $`B`$ are larger than $`k`$. In particular $`|B|=\sigma`$. If $`u\parallel k`$, then $`u\not\ge t_n`$. So the number of elements of $`V`$ that are incomparable to some element of $`B`$ is at most $`\sum_nd(t_n)\le\sigma`$.
+*Proof.* (1) Let $`h`$ be as in (9.1). For $`t\in h`$ let $`d(t)=|\{v:v\not\ge t\}|\lt\nu`$. By repeated use of Lemma 20 we get $`t_0\lt t_1\lt\cdots`$ in $`h`$ such that $`|\{v:t_n\le v\le t_{n+1}\}|\ge m_n`$, where $`m_n=\max(d(t_n),\delta)`$. Let $`\sigma=\sup_nm_n`$. Then $`\delta\le\sigma\lt\nu`$ since $`\mathrm{cf}(\nu)\gt\omega`$. Let $`B_1=V`$ and $`B=B_2=\bigcup_n\{v:v\le t_n\}`$. Since $`v\le t_n`$ implies $`v\not\ge t_{n+1}`$, we have $`|B|\le\sum_nd(t_{n+1})\le\sigma`$. Let $`k\in B`$, say $`k\le t_n`$. For all $`r\ge n`$ there are at least $`m_r`$ elements of $`B`$ that are $`\ge t_r\ge k`$. The sequence $`(m_r)`$ is nondecreasing, so at least $`\sigma`$ elements of $`B`$ are larger than $`k`$. In particular $`|B|=\sigma`$. If $`u\parallel k`$, then $`u\not\ge t_n`$. So the number of elements of $`V`$ that are incomparable to some element of $`B`$ is at most $`\sum_nd(t_n)\le\sigma`$.
 
 (2) Let $`h\subseteq V_+`$ be an up-end as in (9.1) for $`V_+`$, and let $`h'\subseteq V_-`$ be the corresponding down-end for $`V_-`$. We may assume that all terms of $`h`$ are larger than $`p`$ and all terms of $`h'`$ are smaller than $`p`$, because $`p\in V_+\cap V_-`$. For $`t\in h`$ and $`s\in h'`$ let
 
@@ -362,7 +362,7 @@ Every $`v\in V`$ is in $`V_+`$ or in $`V_-`$. So (9.1) for $`V_+`$ and its dual 
 
 *Proof.* By Lemma 21 $`|Y|\le\sigma`$. As $`B\ne\varnothing`$, we have $`T\ne\varnothing`$. By $`(\mathrm M_\sigma)`$ $`T`$ has a spine partition. The set $`T`$ $`\sigma`$-attacks all elements of $`B\setminus T`$, and by Lemma 4 it $`\sigma`$-attacks all elements of $`Y\setminus B`$. Now use Lemma 15(2) and Lemma 16 with $`m=1`$. ∎
 
-**Proposition 23.** Let $`\kappa`$ be an uncountable cardinal with $`\operatorname{cf}\kappa\gt\omega`$, and suppose that $`(\mathrm M_\nu)`$ holds for all infinite $`\nu\lt\kappa`$.
+**Proposition 23.** Let $`\kappa`$ be an uncountable cardinal with $`\mathrm{cf}(\kappa)\gt\omega`$, and suppose that $`(\mathrm M_\nu)`$ holds for all infinite $`\nu\lt\kappa`$.
 
 1. $`(\mathrm M_\kappa)`$ holds.
 2. $`(\mathrm S_\kappa)`$ holds.
@@ -409,7 +409,7 @@ If the sequence is finite with last member $`\lambda^n`$, then $`\mathcal P_n`$ 
 
 ## 12. Towers of countable cofinality
 
-**Proposition 26.** Let $`\kappa`$ be an uncountable cardinal with $`\operatorname{cf}\kappa=\omega`$. Suppose that $`(\mathrm M_\nu)`$ holds for all infinite $`\nu\lt\kappa`$ and $`(\mathrm S_\nu)`$ holds for all uncountable $`\nu\lt\kappa`$. Let $`V`$ be a $`\kappa`$-tower. Then there are good ends $`\lambda^0,\lambda^1,\dots`$ of $`V`$ and a spine partition of $`V`$ such that $`\sigma(\lambda^k)\lt\kappa`$ for all $`k`$, $`\sup_k\sigma(\lambda^k)=\kappa`$, $`V=\bigcup_kV^-(\lambda^k)`$, and the partition has room at every $`\lambda^k`$. In particular $`(\mathrm S_\kappa)`$ holds.
+**Proposition 26.** Let $`\kappa`$ be an uncountable cardinal with $`\mathrm{cf}(\kappa)=\omega`$. Suppose that $`(\mathrm M_\nu)`$ holds for all infinite $`\nu\lt\kappa`$ and $`(\mathrm S_\nu)`$ holds for all uncountable $`\nu\lt\kappa`$. Let $`V`$ be a $`\kappa`$-tower. Then there are good ends $`\lambda^0,\lambda^1,\dots`$ of $`V`$ and a spine partition of $`V`$ such that $`\sigma(\lambda^k)\lt\kappa`$ for all $`k`$, $`\sup_k\sigma(\lambda^k)=\kappa`$, $`V=\bigcup_kV^-(\lambda^k)`$, and the partition has room at every $`\lambda^k`$. In particular $`(\mathrm S_\kappa)`$ holds.
 
 *Proof.* Let $`h`$ be as in (9.1) for $`\nu=\kappa`$. For an infinite cardinal $`\delta\lt\kappa`$ let $`E_\delta`$ be the set of all good ends $`e`$ of $`V`$ with $`\delta\le\sigma(e)\lt\kappa`$. If $`e\in E_\delta`$, then $`|V^-(e)|\le\sigma(e)\lt\kappa`$, so $`V^-(e)`$ has a spine. Hence Corollary 25 can be applied to all elements of $`E_\delta`$.
 
@@ -457,9 +457,9 @@ Let $`t\in\lambda`$ with $`t\ge t_0`$. Since $`|R(t)|\ge\sigma`$, at least $`\si
 - Let $`q\in S'\setminus S`$. Dually, there are at least $`\rho`$ classes $`X`$ of $`\mathcal P`$ with $`q\parallel X`$. Here we note that no elements have been removed from the classes $`G_c\subseteq M^-`$.
 - Let $`q\in M\setminus T'`$. Then $`M`$ is infinite, and $`T'`$ $`\nu`$-attacks $`q`$. By Lemma 15(2) $`q\parallel H_c`$ for at least $`\nu`$ indices $`c`$.
 
-Since $`|S|\le\sigma`$, $`|S'|\le\rho`$ and $`|M\setminus T'|\le\nu`$, Lemma 16 with $`m\le3`$ gives a spine partition of $`Z`$. ∎
+We have $`|S|\le\sigma`$ and $`|S'|\le\rho`$. If $`M`$ is infinite, then $`|M\setminus T'|\le\nu`$, and if $`M`$ is finite, then $`M\setminus T'=\varnothing`$. So Lemma 16 with $`m=3`$ or $`m=2`$ gives a spine partition of $`Z`$. ∎
 
-**Proof of Theorem 1.** Finite posets of course have spines. We show by induction that $`(\mathrm M_\kappa)`$ holds for every infinite cardinal $`\kappa`$ and $`(\mathrm S_\kappa)`$ holds for every uncountable cardinal $`\kappa`$. Suppose that this is true for all smaller cardinals. If $`\kappa=\aleph_0`$, use Proposition 17. If $`\operatorname{cf}\kappa\gt\omega`$, use Proposition 23. If $`\kappa`$ is uncountable and $`\operatorname{cf}\kappa=\omega`$, use Propositions 26 and 27. ∎
+**Proof of Theorem 1.** Finite posets of course have spines. We show by induction that $`(\mathrm M_\kappa)`$ holds for every infinite cardinal $`\kappa`$ and $`(\mathrm S_\kappa)`$ holds for every uncountable cardinal $`\kappa`$. Suppose that this is true for all smaller cardinals. If $`\kappa=\aleph_0`$, use Proposition 17. If $`\mathrm{cf}(\kappa)\gt\omega`$, use Proposition 23. If $`\kappa`$ is uncountable and $`\mathrm{cf}(\kappa)=\omega`$, use Propositions 26 and 27. ∎
 
 ## 14. Earlier work
 
