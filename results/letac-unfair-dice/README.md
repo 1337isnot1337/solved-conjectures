@@ -10,6 +10,10 @@
 
 **Lean status:** full. The [Lean module](../../lean/Conjectures/LetacUnfairDice.lean) proves the theorem for arbitrary finite integer supports and real probabilities. [Formalization scope](FORMALIZATION.md).
 
+## Written supplement on one lighter label
+
+Suppose exactly one label on one die is less likely than the rest. If the sum is uniform on its support, the most likely labels must form a direct sum of at least two arithmetic progressions. In particular their number must be composite. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports.md) allows any number of representations per sum. Its [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports-audit.md) records the external inputs and two independent readings. This supplement has no Lean verification.
+
 ## Proof at a glance
 
 Normalize each die so that its largest weight is one. The first two fractional weights sum to one. Write a and b for the minimum weights. We assume at least one die is unfair and derive contradictions in two cases.
