@@ -101,8 +101,7 @@ This is precisely the uniform exponent needed in the resampling criterion.
 Let $`A(v)`$ be the greedy one-digit interval containing $`v`$. There is an exact update from one level to the next,
 ```math
  (t,\lambda,X,Y)\longmapsto
- \left(t,\ (T_b)_*\frac{\lambda|_{A(Y)}}{\lambda(A(Y))},\
- T_bX,\ T_bY\right).
+ \left(t,\ (T_b)_*\frac{\lambda|_{A(Y)}}{\lambda(A(Y))},\ T_bX,\ T_bY\right).
  \tag{6}
 ```
 Indeed revealing one more digit restricts the conditional law to that interval and the new remainder is its image under $`T_b`$. The update may be defined arbitrarily where undefined. For $`P`$-almost every tuple it is continuous, since $`X,Y`$ avoid the finitely many endpoints, $`\lambda`$ gives the endpoints zero mass and $`\lambda(A(Y))>0`$ by (4). Thus telescoping in the averages makes $`P`$ invariant for (6).
