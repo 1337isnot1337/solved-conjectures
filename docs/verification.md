@@ -24,6 +24,34 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
 
+## Pommerenke’s questions on the discriminants of compact plane sets
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
+
+## Shapiro’s question on the disc algebra and homeomorphisms of the circle
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) covers both parts of the problem as printed and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## An unbranched level curve of infinite length for a bounded analytic function
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/PROOF.md) constructs the function and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/REVIEW.md) gives the reviewed version, a small numerical check of the constants and the search for earlier work.
+
+## Absolutely convergent Taylor series and the choice of the centre
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) covers both parts and uses no computation. Its second part uses the [univalent function whose boundary curve has positive area](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) gives the reviewed version, small numerical checks and the search for earlier work.
+
+## Hendrey–Wood on optimal tree-decompositions for maximum degree four
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Liu–Norin–Wood on tree-decompositions of 3-dimensional grids
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) is written and self-contained, apart from the remark on maximum degree $`7`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Two supplements on commutative rings
+
+The proofs on [absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) and on [repeated factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md) are written. The review records ([absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/REVIEW.md), [factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/REVIEW.md)) give the versions that were read. Small programs test the [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/check.py) and the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/check.py), and the proofs do not depend on them.
+
 ## Berndtsson’s conjecture on zeros close to the reals
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -54,7 +82,7 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 ## Ransford’s question on power series bounded on their singular set
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) covers every singular set, with bounds that may depend on the point, and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) covers every singular set, with bounds that may depend on the point, and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://hexagonmath.org/abs/2612.08320v1).
 
 ## The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series
 
@@ -144,7 +172,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Alon and coauthors on interleaving points on convex curves
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) gives the reviewed versions, the points checked and a comparison with the [earlier proof](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md).
 
 ## Croft’s question on rotating a body inside a convex set
 
@@ -158,6 +186,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Balogh–Linz–Patkós on intersecting families with bounded chains
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) reduces the odd-order maximum to a comparison of two levels. It uses a boundary estimate and strict shadow expansion to prove eventual equality, then a matching argument to compare successive finite levels. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) identifies the checked versions, prior counterexamples, and the remaining finite problem of Li and Wu. No computation is required.
+
 ## Balachandran and coauthors on intersecting families with distinct set sizes
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/REVIEW.md) records who read it. The following check uses only the Python standard library.
@@ -167,6 +199,10 @@ python3 -I -B results/distinct-size-fractional-families/check_construction.py
 ```
 
 It builds the construction for small parameters, checks every pair and triple of sets, and checks the lemmas of the upper bound on these families. The proof does not use it.
+
+## Reciprocal sums after a block of powers of two
+
+The [limiting argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/PROOF.md) has a finite rational table. Check equality in its coupling against the [residue classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/STABILITY.md). For the [correction terms](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/CORRECTIONS.md), check the net cost of endpoint changes, the density from packing and the range of the harmonic sum. The [uniform argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/GROWING.md) uses only the sparse bound from the limit proof. Its two starting scales control the error independently of the next term. For the [third term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/THIRD.md), check the displacement accumulated by successive translations. With a fixed block, compare the [endpoint counts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/PRICES.md), the [optimal sizes of the first translated groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/PROFILE.md) and the [matching construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/SHARP.md). The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/AUDIT.md) records the internal readings, proof digests, previous work and remaining gap in [Erdős 876](https://www.erdosproblems.com/876).
 
 ## Zero-sum triples on the sphere
 
@@ -273,6 +309,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/PROOF.md) is written and self-contained apart from the Hahn–Banach theorem and standard convex analysis. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/REVIEW.md) gives the reviewed version and the points checked. A small [numerical check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/check.py) of the construction in dimension 17 is a sanity test and not part of the proof. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/SOURCES.md) lists the known results and the search for earlier work.
 
+## Nguyen on fractional chromatic number and polynomial χ-boundedness
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/REVIEW.md) gives the reviewed version, the points checked, small numerical tests and the search for earlier work.
+
 ## Mohar–Wu’s fractional Erdős–Hajnal conjecture
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
@@ -302,6 +342,10 @@ The [parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/m
 ## Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
 The [elementary proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) combines counts of digit blocks with the spacing of reduced fractions and continued fraction folding. The [fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) uses effective equidistribution on the space of lattices and a two-scale bound for simultaneous exclusions. The [joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) adds a Brownian confinement estimate for count errors. The [covering argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) treats packing and Assouad dimensions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) identifies the independently checked versions and their dependencies. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) for earlier results. These are written proofs with no Lean verification.
+
+## Pointwise normality in arbitrary real bases
+
+The [scenery theorem and self-similar application](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/PROOF.md) and the [positive-entropy theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/HOST.md) concern the iterated greedy map in any fixed real base greater than one. Both use the [greedy cylinder decomposition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/GREEDY.md), [branch count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/BRANCHES.md) and [entropy estimate for resampling](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/PROJECTION.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/REVIEW.md) identifies the exact versions read and the inputs used by each reader. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/SOURCES.md) explains the earlier Pisot restriction and the scope of the prior-work search. There is no Lean verification.
 
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
@@ -369,6 +413,14 @@ The [plane check](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Barnea, Ershov and Weigel on commensurators of just infinite groups
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Wesolek on amenable groups that are not elementary
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
 ## Caprace and Monod on dense normal subgroups of just infinite groups
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) lists the results it takes from the literature and the independent readings.
@@ -416,6 +468,8 @@ Run `python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py` from the re
 ## Vertex-transitive Seymour orientations
 
 The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
+
+The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TransitiveSpheres.lean) proves the classification and converse, including the sphere inequality used in the written proof. It covers the Cayley case and the application to equality in the directed girth bound. See the [exact statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/FORMALIZATION.md). Run `scripts/verify_lean.sh` to check the package.
 
 ## Extremal pairs in graph packing
 
@@ -4829,6 +4883,10 @@ The [scoped verification receipt](verification/first-short-proof-lean-batch.md) 
 
 The seven-module source closure of `Conjectures.WaringGapSymmetry` passed strict compilation, all-owned axiom audit (335 declarations, 248 theorems, 108 private declarations, 14 required endpoints), and stock-kernel replay at `1229c35ae49d53008b91239b105c2dd15fdde6af`. The [result-level receipt](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) records the source hashes and exact conjecture scope. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetry --require WaringGapSymmetryCore.not_conjecture10_1 --require WaringGapSymmetryCore.not_reflection_conjecture --out .candidate-artifacts/waring-gap-symmetry`. Package-wide verification is separate.
 
+## Finch’s continuous convex maximization problem
+
+In the [integral argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/PROOF.md), check the logarithmic measure of the upper level sets, the two line comparisons that confine the cost and the gain on the lowered interval. The [junction proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/JUNCTIONS.md) uses a common supporting slope and finite descent through the maximizing contact. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/AUDIT.md) records the internal reviews and distinguishes the earlier discrete theorem. The precise supremum and its attainment remain undetermined here.
+
 ## Erdős–Weiss’s rearranged dot products
 
 The Lean module [`ErdosWeissDotProducts.lean`](../lean/Conjectures/ErdosWeissDotProducts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
@@ -4928,6 +4986,18 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 ## Kothari–Vempala–Wein–Xu’s coloring conjecture
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
+
+## Hajnal’s singular ordinal threshold
+
+The Lean module [`HajnalSingularCardinalThreshold.lean`](../lean/Conjectures/HajnalSingularCardinalThreshold.lean) proves Theorems 1 and 2 and is part of the `scripts/verify_lean.sh` package gate. The independence argument is not formalized. See the [formalization scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md).
+
+## Bollobás–Erdős on a fixed irrational parameter
+
+The Lean module [`BollobasErdosFixedIrrational.lean`](../lean/Conjectures/BollobasErdosFixedIrrational.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md).
+
+## Lean proofs for Kaul–Reiniger graph packing
+
+The Lean modules under [`KaulReinigerGraphPacking.lean`](../lean/Conjectures/KaulReinigerGraphPacking.lean) prove the written results and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kaul-reiniger-graph-packing/FORMALIZATION.md).
 
 ## The separable derangement limit
 
