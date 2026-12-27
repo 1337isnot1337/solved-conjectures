@@ -156,6 +156,8 @@ The [congruence for small covers of Latin squares](https://github.com/1337isnot1
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
 
+The [optimal power for harmonic overshoots](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/README.md) has a [reviewed written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md). Neither the subspace theorem nor its harmonic-sum application has been formalized here.
+
 Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) and [Kaul–Reiniger](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md).
 
 The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.

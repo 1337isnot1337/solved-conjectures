@@ -1157,6 +1157,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | A single sequence avoiding consecutive sums has reciprocal sum of order $`(\log\log x)^2`$ at every sufficiently large cutoff. This disproves the suggestion after (20) in 1992. Both density questions in Erdős 839 remain open. | Complete | [Proof](results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) · [Sources and checks](results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md) · [Lean scope](results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md) |
 
+## How close a harmonic block can get to one
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Graham’s optimal power for harmonic overshoots](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/README.md) | If $`\epsilon_n`$ is the first excess over one for consecutive reciprocals starting at $`n`$, then $`n^{2+\delta}\epsilon_n\to+\infty`$ for every $`\delta>0`$, as [Erdős and Graham proposed](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). The proof gives a logarithmic loss in place of $`n^\delta`$ and allows every terminal index on either side of one. | Not formalized | [Harmonic sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) · [Subspace theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) |
+
 ## Denominators of harmonic numbers
 
 | Result | Scope | Lean status | Evidence |

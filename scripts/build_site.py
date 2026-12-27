@@ -490,6 +490,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
     "Kitaev’s half-order bound": "kitaev-word-representation",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
+    "Erdős–Graham’s optimal power for harmonic overshoots": "erdos-314-harmonic-overshoots",
     "Erdős–Graham on two harmonic intervals": "erdos-288-harmonic-intervals",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",

@@ -1372,6 +1372,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The Lean module [`Erdos120Sumsets.lean`](../lean/Conjectures/Erdos120Sumsets.lean) proves the two-summand theorem and both examples. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-120-similarity/FORMALIZATION.md). Run `python3 -I -B -O results/erdos-120-similarity/check_sumsets.py`. The [audit](../results/erdos-120-similarity/AUDIT.md) explains the exact phase, interval and probability checks. The [two-summand theorem](../results/erdos-120-similarity/SUMSETS.md) is a written partial result.
 
+## Erdős–Graham’s optimal power for harmonic overshoots
+
+The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) gives the sources and digests of the two arguments. In the [subspace proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md), compare the count of equations in (8) with the Wronskian order in (10). In the [application](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md), the four forms in Section 1 give the power bound directly in Section 2. Section 3 uses them again after the continued-fraction expansion, retaining the square of the common divisor. The proof uses no numerical computation and requires no executable check.
+
 ## Growing totals in two harmonic intervals
 
 Run `python3 -I -O -B results/erdos-288-harmonic-intervals/check.py` with Python 3.12. The [audit](../results/erdos-288-harmonic-intervals/audit.md) lists the exact rational examples for the inverse expansions, pivots, Taylor orders and derivative ranks. The [uniform separation estimate](../results/erdos-288-harmonic-intervals/proof.md) is a written argument.
