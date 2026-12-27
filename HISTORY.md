@@ -78,6 +78,10 @@ A new Lean module proves the [common-radius dimension bound](results/ackelsberg-
 
 A new Lean module proves the [odd-$`k`$, $`k=2`$ and universal-bound rows](results/ruzsa-periodic-attainment/FORMALIZATION.md) of the explicit table for $`x+y=kz`$, and the value $`r_4(5)=2`$. The entry’s Lean status becomes partial. The general criterion and the remaining rows are not formalized.
 
+## 27 December 2026 — A logarithmic saving for pairwise sums
+
+For [Erdős 866](https://github.com/1337isnot1337/solved-conjectures/issues/1364), the [upper bound at seven summands](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral.md) improves to $`O(N^{7/8}/(\log N)^{1/400})`$. It allows the requirement that the summands be positive and all their sums different. The argument gives a logarithmic saving for each larger fixed number of summands as well. The order remains open. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral-review.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral-sources.md).
+
 ## 27 December 2026 — A power lower bound for Erdős–Harzheim
 
 A [construction with distinct consecutive sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-bound.md) gives strictly increasing lists of length at least $`cN^{2/3}`$ in $`[1,N]`$, improving the earlier $`c\sqrt{N\log N}`$ bound. Any fixed valid beginning can be [prescribed](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-prefix.md) for all sufficiently large $`N`$. Whether the maximum length is $`o(N)`$ remains open.

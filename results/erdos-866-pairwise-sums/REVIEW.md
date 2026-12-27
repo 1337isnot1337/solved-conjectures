@@ -2,6 +2,8 @@
 
 [The two conventions](README.md) · [Integer stability proof](rigidity.md) · [Source comparison](sources.md) · [Finite verifier](verify.py)
 
+The [logarithmic saving](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral.md) has its own [independent review and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral-review.md). The checks below concern the earlier reduction and stability statements.
+
 ## What the statement covers
 
 The growth question at seven remains open. The [earlier work of Koch](https://doi.org/10.5281/zenodo.24543678) bounds the integer threshold using twice a five-average extremum at half the argument. The new bound has coefficient one and bounded additive error. A second conclusion concerns all avoiding sets within $N^\theta$ of maximum size for any fixed $0\lt\theta\lt 1/48$. For all sufficiently large $N$, their even elements occupy just one class modulo four. For positive summands we prove a comparison with additive logarithmic error.
