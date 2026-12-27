@@ -47,8 +47,8 @@ Assume the real box theorem of
 [Barez, Theorem 9](https://hexagonmath.org/pdf/2612.05926v1#page=9)
 for the fraction field of rational broad $`E`$-values. Then every
 irrational number with an automatic sequence of partial quotients
-is quadratic or transcendental over the field of all broad
-$`E`$-values. In the latter case, it and $`e`$ are algebraically
+is quadratic over $`\mathbb Q`$ or transcendental over the field of all
+broad $`E`$-values. In the latter case, it and $`e`$ are algebraically
 independent over $`\mathbb Q`$. Indeed the full field lies in
 an algebraic extension of the rational field of values by the
 descent in the degree estimate.
@@ -297,6 +297,7 @@ the automatic complexity deduction. It found no gap assuming
 the companion product estimate and the field descent, reviewed
 separately. The proof now links to the product estimate,
 credits Long's criterion and places a display row break on the
-following line. The review
-did not verify the preprint input or priority and did not
-include a formalization.
+following line. The statement now spells out that quadratic means
+quadratic over $`\mathbb Q`$, as required by the independence of
+$`1,\xi,\xi^2`$ in the first paragraph. The review did not verify the
+preprint input or priority and did not include a formalization.
