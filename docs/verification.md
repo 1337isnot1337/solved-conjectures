@@ -4196,6 +4196,14 @@ The Lean module [`ErdosThresholdSubgraphs.lean`](../lean/Conjectures/ErdosThresh
 
 The Lean module [`ErdosTriangleDegreeTriples.lean`](../lean/Conjectures/ErdosTriangleDegreeTriples.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-triangle-degree-triples/FORMALIZATION.md).
 
+## Gyárfás–Sárközy on equal matchings under condition A
+
+The Lean module [`GyarfasSarkozyEqualMatchings.lean`](../lean/Conjectures/GyarfasSarkozyEqualMatchings.lean) proves the exact threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md).
+
+## Erdős–Loxton’s primorial chain sums
+
+The Lean module [`ErdosLoxtonChainSums.lean`](../lean/Conjectures/ErdosLoxtonChainSums.lean) proves the power lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-loxton-chain-sums/FORMALIZATION.md).
+
 ## Erdős–Nathanson on squarefree partitions
 
 The Lean module [`ErdosNathansonSquarefreePartitions.lean`](../lean/Conjectures/ErdosNathansonSquarefreePartitions.lean) proves both theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-squarefree-partitions/FORMALIZATION.md).

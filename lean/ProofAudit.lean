@@ -18212,6 +18212,12 @@ run_cmd do
     `ErdosTriangleDegreeTriples.fixed_order_iff,
     `ErdosTriangleDegreeTriples.max_edges,
     `ErdosTriangleDegreeTriples.admissible_iff,
+    `GyarfasSarkozyEqualMatchings.exact_threshold,
+    `GyarfasSarkozyEqualMatchings.graph_exact_threshold,
+    `GyarfasSarkozyEqualMatchings.tournament_cover_isCover,
+    `GyarfasSarkozyEqualMatchings.max_colors_A,
+    `GyarfasSarkozyEqualMatchings.max_colors_C,
+    `ErdosLoxtonChainSums.primorial_power_lower_bound,
     `ErdosNathansonSquarefreePartitions.theorem1,
     `ErdosNathansonSquarefreePartitions.theorem2]
   for name in required do

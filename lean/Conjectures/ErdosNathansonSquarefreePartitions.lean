@@ -1926,4 +1926,3 @@ theorem review_complement_not_basis {w : ℕ → ℕ} (hw : ∀ i, 8 * w i + 4 <
 end Further
 
 end ErdosNathansonSquarefreePartitions
-
