@@ -25,7 +25,7 @@ They asked for three changes outside the main argument.
 - The upper bound needs $`d\ge2`$, because $`\log1=0`$.
 - A remark claimed that the set in Alon's Lemma 2 has the smallest possible boundary up to a constant. This does not follow from Proposition 3 when the boundary is counted in the torus. The remark was removed.
 
-The Codex reader then read the changed passages and Steps 1–3 again in the current version, Git blob `fbd62acebb2d2b83342abaaf3a092f3f27b4bbde`, and passed them. The Claude reader was asked for the same check and had not replied when this record was written.
+Both readers then checked the changed passages in the current version, Git blob `fbd62acebb2d2b83342abaaf3a092f3f27b4bbde`, and passed it. The Codex reader also read Steps 1–3 again.
 
 The readers took the inequality of Plünnecke and Petridis as given and did not search for earlier work. There is no Lean proof and no external refereeing.
 
