@@ -1,5 +1,9 @@
 # Verification
 
+## Zero forcing in powers of grids
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/REVIEW.md) gives the reviewed versions and the search for earlier work. As a cross-check, run `python3 -I -B results/grid-power-zero-forcing/check_exact.py matrix 2 3 4 5 6 7` and `python3 -I -B results/grid-power-zero-forcing/check_exact.py force 4 4 1 4 4 2 4 4 3 4 5 1 4 5 2 5 3 2`. They need only the standard library and take a few seconds. The first checks the zero pattern and nullity of the matrices exactly over a finite field for all $`b\le\ell\le7`$ and $`k\lt\ell`$. The second excludes all smaller forcing sets in six grids.
+
 ## Banach-space no-dimensional Tverberg constants
 
 Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py) uses `fractions.Fraction` to spot-check finite examples from Sections 3–5, including three sorted lists per median parameter, eight inter-color configurations, the block inequality in Lemma 5.1 and explicit primal and dual witnesses. The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/PROOF.md) establishes the general bounds, spanning and limits without computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) identifies the reviewed versions and the scope of each check. There is no Lean formalization.

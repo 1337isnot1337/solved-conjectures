@@ -1,4 +1,5 @@
 {
+  "grid-power-zero-forcing": ["Abiad", "Flagg", "Ghasemi Nezhad", "Zeijlemaker", "zero forcing number", "maximum nullity", "minimum rank", "graph powers", "grid graph", "Cartesian product of paths", "inverse eigenvalue problem", "Conjecture 12", "2610.03892"],
   "polyanskii-banach-tverberg": ["Alexander Polyanskii", "Polyanskii", "Open Problem 27", "Open Problem 29", "no-dimensional Tverberg", "colorful no-dimensional Tverberg", "Banach spaces", "R_c", "R_c'", "inter-color diameter", "Jung constant", "l1", "l_infinity", "zero-sum hyperplane", "2506.13451", "arXiv:2506.13451", "2408.05814"],
   "fractional-erdos-hajnal": ["Mohar", "Hehui Wu", "fractional chromatic number", "large girth", "high girth", "Erdős", "Erdos", "Hajnal", "Erdős problem 108", "four-cycle", "C4-free subgraphs", "avoidable graphs", "1808.01605", "10.1017/S0963548321000250"],
   "frederickson-yepremyan-odd-affine": ["Frederickson", "Yepremyan", "Bryce Frederickson", "Liana Yepremyan", "Question 8.2", "affine-type", "linearly generic", "odd circuits", "symmetric linear equations", "finite fields", "2610.02177", "10.48550/arXiv.2610.02177"],

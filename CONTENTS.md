@@ -1042,6 +1042,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | [Conjecture 4](https://arxiv.org/pdf/1808.01605#page=2) is false for every girth at least five. Some graphs have arbitrarily large fractional chromatic number while all their subgraphs without a four-cycle are 10-colourable. A fixed graph can always be avoided while keeping large fractional chromatic number exactly when it is not bipartite. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) |
 
+## Zero forcing and maximum nullity
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | The $`k`$-th power of the $`b\times\ell`$ grid has zero forcing number and maximum nullity $`k\min(b,\ell)`$ whenever $`\max(b,\ell)>k`$. This proves [Conjecture 12 of Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker](https://arxiv.org/pdf/2610.03892v1#page=7) for $`b\le\ell`$, the exact range in which it holds. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/REVIEW.md) · [Exact small cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/check_exact.py) |
+
 ## Random induced subgraphs
 
 | Result | Scope | Lean status | Evidence |
