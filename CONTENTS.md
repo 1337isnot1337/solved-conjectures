@@ -980,6 +980,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | At independence ratio 1/8192 a uniform random vertex subset retains the full independence number with probability tending to one. One counterexample to Conjectures 2.8, 2.9 and 5.1, with a regular version. Levine’s game remains open. | Complete | [Proof](results/afkk-random-induced-subgraphs/proof.md), [audit](results/afkk-random-induced-subgraphs/audit.md), [checks](results/afkk-random-induced-subgraphs/verify.py) · [Lean scope](results/afkk-random-induced-subgraphs/FORMALIZATION.md) |
 
+## Clique saturation with a maximum degree bound
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | For every $`k\ge4`$, the core parameter is $`2(k-2)`$ throughout $`2/3\le c\lt 1`$. For fixed $`k`$ and $`2/3\lt c\lt 1`$ the minimum edge count under the degree cap differs from $`2(k-2)n`$ by a bounded amount. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/saturation.md) · [Growing clique sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/REVIEW.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/check_saturation.py) |
+
 ## Counting sumsets modulo a prime
 
 | Result | Scope | Lean status | Evidence |
