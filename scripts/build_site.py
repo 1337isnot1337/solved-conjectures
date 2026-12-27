@@ -454,6 +454,7 @@ STATUS_LABEL_SLUGS = {
     "Gromov’s question on smooth isosystolic surfaces": "smooth-isosystolic",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
+    "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
     "Recurrent continued fraction patterns in integer multiples": "continued-fraction-patterns-multiples",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",
     "Mendès France on uniform distribution in Pisot Cantor sets": "mendes-france-pisot-cantor",

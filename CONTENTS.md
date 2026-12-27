@@ -544,6 +544,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | A logarithmic energy condition admits an explicit larger coefficient sequence for which the randomly signed series almost surely takes every prescribed value on a set of Hausdorff dimension one in every arc. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md) |
 
+## Bugeaud’s irrationality exponent problem for lacunary binary sums
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bugeaud’s irrationality exponent problem for lacunary binary sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) | An exact formula from the positions of the ones for every increasing lacunary sequence in Problem 10.40. Bounded shifts can change the exponent from two to any prescribed finite value above two. For linear recurrence positions the exponent is algebraic and computable. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) · [Examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) · [Uniform bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) · [Recurrence positions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/SOURCES.md) |
+
 ## Recurrent continued fraction patterns in integer multiples
 
 | Result | Scope | Lean status | Evidence |
