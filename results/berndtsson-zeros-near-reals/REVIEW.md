@@ -16,9 +16,9 @@ In 2022 Berndtsson wrote in [arXiv:2210.00530](https://arxiv.org/abs/2210.00530)
 
 ## Proof review
 
-Two Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read the version with Git blob `884e5e123704d327e8d067bd69969c5221b19f41`. The published version (blob `7f9ee2bcd46bb1e1e3100e07ddcdb485b6f50300`) differs from it only in the sentence before (1). It now says that the paper does not write the analogue as a formula and that we use the normalisation of Theorem 3.3. No formula and no step of the argument changed.
+Three Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read the version with Git blob `884e5e123704d327e8d067bd69969c5221b19f41`. The published version (blob `7f9ee2bcd46bb1e1e3100e07ddcdb485b6f50300`) differs from it only in the sentence before (1). It now says that the paper does not write the analogue as a formula and that we use the normalisation of Theorem 3.3. No formula and no step of the argument changed. The third reader also saw the new sentence.
 
-One of the readers also rederived the two local theorems that the proof quotes from Berndtsson’s paper. Both worked from our quotation of the conjecture. The author session compared the quotation and the normalisation of Theorem 3.3 with the paper. The readers checked these points.
+The third reader compared (1) with Sections 2 and 3 of Berndtsson’s paper: the weight is that of Theorem 3.3, for $`n=1`$ the condition is his (iii) restricted to $`|y|\lt t`$, and in his Example 3.2 it holds exactly under his condition on $`t`$. The second reader had only our quotation, and rederived the two local theorems that the proof quotes from the paper. The first reader also had only our quotation. The readers checked these points.
 
 - The Gaussian integral, the error terms from the other shells, the count of sign changes, and the separation of the points of $`E`$.
 - The step from points of $`E`$ to the area of the zero set near them.
