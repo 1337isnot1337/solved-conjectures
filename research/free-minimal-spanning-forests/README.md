@@ -12,13 +12,7 @@ Give the edges of an infinite graph independent random labels. Delete every edge
 
 Let $`F_2`$ be the free group on two generators, and let $`S`$ be the set of its 4372 nontrivial words of length at most 7. The Cayley graph $`G`$ of $`F_2`$ for $`S`$ has degree 4372 and is roughly isometric to the 4-regular tree.
 
-1. The spectral radius of the simple random walk on $`G`$ is
-
-   ```math
-   \rho=\frac1{4372}\sum_{j=1}^{7}\frac43\Bigl(1+\frac j2\Bigr)3^{j/2}\lt0.1286 .
-   ```
-
-   This is the known norm of the sum over a sphere in the free group (Cohen).
+1. The spectral radius $`\rho`$ of the simple random walk on $`G`$ is $`\frac1{4372}\sum_{j=1}^{7}\frac43(1+\frac j2)3^{j/2}`$, which is less than $`0.1286`$. This is the known norm of the sum over a sphere in the free group (Cohen).
 2. On a transitive graph without loops the expected degree of the forest is at least $`\frac1\rho-\log(1+\frac1\rho)`$ (Thom, see Exercise 11.16 of the book). Here this is more than $`5.6`$.
 3. Every random spanning tree of $`G`$ with a law invariant under $`F_2`$ has expected degree exactly 4. This is Gaboriau's theorem that a treeing attains the cost, together with the fact that $`F_2`$ has cost 2.
 
