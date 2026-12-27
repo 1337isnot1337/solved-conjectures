@@ -4532,7 +4532,7 @@ The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.l
 
 ## Erdős–Kleitman on maximal unions of intersecting families
 
-The Lean modules under [`ErdosKleitmanMaximalUnions.lean`](../lean/Conjectures/ErdosKleitmanMaximalUnions.lean) prove the written results and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-kleitman-maximal-unions/FORMALIZATION.md).
+The Lean modules under [`ErdosKleitmanMaximalUnions.lean`](../lean/Conjectures/ErdosKleitmanMaximalUnions.lean) prove the two-colour logarithmic limit, the lower bound for three or more colours and the exact counting formula. They are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-kleitman-maximal-unions/FORMALIZATION.md).
 
 ## The separable derangement limit
 

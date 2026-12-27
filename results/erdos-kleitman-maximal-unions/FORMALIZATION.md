@@ -1,5 +1,7 @@
 # Lean formalization of the count of maximal unions
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3225) with Claude Sonnet 5.6.
+
 The formalization follows [the written proof](PROOF.md). The namespace is `ErdosKleitmanMaximalUnions`. The main file is [ErdosKleitmanMaximalUnions.lean](../../lean/Conjectures/ErdosKleitmanMaximalUnions.lean); it imports [Basic](../../lean/Conjectures/ErdosKleitmanMaximalUnions/Basic.lean), [Upper](../../lean/Conjectures/ErdosKleitmanMaximalUnions/Upper.lean) and [Lower](../../lean/Conjectures/ErdosKleitmanMaximalUnions/Lower.lean).
 
 ## Definitions
