@@ -373,6 +373,7 @@ STATUS_LABEL_SLUGS = {
     "Cho–Cummings–Defant–Sonneborn on rainbow rectangles": "cho-rainbow-rectangles",
     "Best–Marbach–Stones–Wanless on small covers of Latin squares": "best-marbach-stones-wanless",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
+    "Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem": "regressive-hajnal-mate",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
     "Log-concavity of Alexander coefficients for alternating links": "fox-trapezoidal",

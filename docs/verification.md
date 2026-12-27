@@ -2255,6 +2255,10 @@ Read the [proof](../results/zhang-uncountable-triple-rainbow/PROOF.md) and the [
 
 Run `python3 -I -B results/random-cayley-independence/check_thinning.py`, `python3 -I -B results/random-cayley-independence/check_layers.py` and `python3 -I -B results/random-cayley-independence/check_sharing.py`. Keep assertions enabled. The scripts check finite identities and examples. The [written proofs](../results/random-cayley-independence/) give the asymptotic bounds. See the [audit](../results/random-cayley-independence/AUDIT.md) for limitations. [Lean](../results/random-cayley-independence/FORMALIZATION.md) proves the main theorems as part of the `scripts/verify_lean.sh` package gate.
 
+## Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem
+
+Compare [Question 6.3](https://arxiv.org/pdf/2312.01828v1#page=15) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md). At a successor stage, check the two equality cases separately from the finite exceptional neighborhoods. At a limit stage, check that the two finite supports intersect only in the bounded root. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md) gives the proof digest, the three written reviews and the final coloring check. The argument uses no computation or Lean formalization.
+
 ## Erdős–Galvin–Hajnal’s half-overlap hypergraph problem
 
 Run `python3 results/erdos-galvin-hajnal-half-overlap-hypergraphs/verify_rectangles.py` from the repository root. The checks cover mixed-width intersections, single-vertex trimming and finite row-color witnesses. The infinite cardinal and strong-coloring arguments are in the [proof](../results/erdos-galvin-hajnal-half-overlap-hypergraphs/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md).
