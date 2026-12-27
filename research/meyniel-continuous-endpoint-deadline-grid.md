@@ -28,6 +28,9 @@ Induct backward through the finite play tree **on limiting states**, without tak
 
 ### Audit, prior art, and limits
 
+The [earlier one-grid rational test](https://github.com/1337isnot1337/solved-conjectures/issues/2026#issuecomment-8072259354) gave a sufficient denominator exponential in `kT`; the [staged-grid test](https://github.com/1337isnot1337/solved-conjectures/issues/2026#issuecomment-8072497845) used a linear-in-`k` refinement factor but different grids at different turns. This checkpoint gives a smaller bound for a single grid used throughout, in the stated equal-jump model.
+
+
 - The proof uses compactness only for finitely many turns and only for positive jump \(p\). Strict distance constraints, whole-path capture, randomized play, differing budgets and unbounded capture deadlines are not covered by the stated result.
 - The [previous matched-refinement monotonicity note](https://github.com/1337isnot1337/solved-conjectures/blob/78f92e42b070dbd5d1b402b00b29009b2ef2fd6c/research/meyniel-matched-refinement-monotonicity.md) gives a deadline-preserving comparison between finite grids but not an explicit finite stopping rule for the continuous deadline.
 - [Mohar’s geodesic-space game](https://arxiv.org/abs/2205.11633) studies metric graphs with a robber-selected agility sequence and distinguishes approaching from exact capture. Its claims are not used to infer this fixed-budget finite-deadline equivalence. [Jackson et al.](https://sites.cos.unt.edu/~ntrang/CopsandRobbers_92922.pdf) investigate unpowered subdivisions, a different scaling. These are related primary sources, not an exhaustive priority search.
