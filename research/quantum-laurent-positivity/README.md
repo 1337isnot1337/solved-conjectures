@@ -52,6 +52,8 @@ For three sinks there is also a [direct calculation of the relations](https://gi
 
 The [hook-length comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hooks.md) gives positivity in this remaining local case for every sufficiently large number of arrows per pair, at each fixed pair of vertex counts. The current operators leave a quotient controlled by symmetric polynomials on two sets of variables. A neighboring representation occurs with a known multiplicity in low degrees. Its contribution there bounds the quotient in all degrees once a finite inequality holds. The threshold depends on the two counts.
 
+The [extension of the comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hook-extension.md) gives an explicit cutoff, a bound after the first relation enters, and two reflections that reduce some larger pairs to smaller ones. The comparison can be inconclusive at small arrow counts.
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -82,6 +84,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Cyclic quotient | Three readers checked the chain identities and contraction, the change of basis after localization, depth and the signs in the equivariant Euler characteristic. Assumes the stated stack, cycle and Eilenberg–Zilber inputs | `3e7c01d62b464ca7694024c553b9136c1054a6fc36b4ae4879d5f65ad872668a` |
 | Algebraic two-alphabet formula | Two readers checked the induction without the stack character, the slope filtration, normalizations and signs, assuming the cyclic exactness and grouping argument | `d022b7520e3bd1c1d82e190747779db3b1d2d39a0734d6919f008754e3288c53` |
 | Hook-length comparison | Two readers checked the block Vandermondes, the inclusive cut threshold, the hooks at the smallest sizes and the use of neighboring degrees, assuming the character and Lefschetz inputs | `e09f3d40102397c94043434cfa1001438bb175c7683eeedba38f24ad8a66ab11` |
+| Extension and reflection | Two readers checked the conjugation, parity, ten-block estimate and simplex bounds, assuming the preceding estimates and two-alphabet formula | `2061174e4d0d79b6654b98bc685fd339940f598d48cc622785ffe51af04778d3` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
