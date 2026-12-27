@@ -164,6 +164,10 @@ The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
 
+## 27 December 2026 — Linear rank in the Blázsik–Lemons conjecture
+
+For every sufficiently large even $`k`$, the [one-intersection coloring bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-RANK.md) now holds for rank at most $`\gamma k`$ with an absolute $`\gamma>0`$. The proof bounds how many colors larger edges can exclude during two random coloring steps. The unrestricted conjecture remains open.
+
 ## 27 December 2026 — A power gain in counting cycle sets
 
 For arbitrary graphs the [bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) now gives $`f(n)\le 2^{n-n^{0.5969}}`$ for all sufficiently large $`n`$. The proof retains certain isolated cycle lengths in a sparse subgraph and uses a projection theorem of Katz and Tao to count the exceptions. The lower-limit question remains open.

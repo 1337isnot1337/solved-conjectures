@@ -20,7 +20,7 @@ Complete for Conjecture 5.11 of Fu–Tang–Han–Zeng in its equivalent form: f
 
 **Blázsik–Lemons one-intersection conjecture**
 
-The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md) The [reconfiguration theorem](../results/blazsik-lemons-one-intersection/reconfiguration.md) is a written proof with finite checks and no formalization.
+Lean verification covers the [single-type rainbow-block theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/shared-lean-20261218.md#rainbowblocks). The [linear rank theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-RANK.md) has a [written proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-REVIEW.md). The matroid case, strong coloring extension, minimum-order bound and reconfiguration results also have written proofs. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/AUDIT.md) records which arguments have finite checks.
 
 ## Receipt 4
 
