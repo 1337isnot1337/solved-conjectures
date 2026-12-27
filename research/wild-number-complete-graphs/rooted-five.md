@@ -37,9 +37,9 @@ We have $`h\le4`$. If $`h=4`$ and $`v>0`$, the ten edges on the five points cons
 
 ```math
 \begin{aligned}
-R &\ge 420+6d+15t-T+F-315+\sum_{q>0}v,\\
-3R &\ge 525+16d+39t-3T+2F+B\\
-   &= 420+18d+42t-2T+B+N/3 .
+R &\ge 420+6d+15t-T+F-315+\sum_{q>0}v,
+\\ 3R &\ge 525+16d+39t-3T+2F+B
+\\    &= 420+18d+42t-2T+B+N/3 .
 \end{aligned}
 ```
 
@@ -148,8 +148,8 @@ Let $`s=N+9r-6m`$ and $`L=90+2C-T`$, both nonnegative integers. Use $`T=105+2F-2
 ```math
 \begin{aligned}
 9R
-&\ge1155+49d+93t-6T+7B+3H+2F+2N\\
-&\ge615+31d+57t+6L+F+m+2s.
+&\ge1155+49d+93t-6T+7B+3H+2F+2N
+\\ &\ge615+31d+57t+6L+F+m+2s.
 \end{aligned}
 ```
 
