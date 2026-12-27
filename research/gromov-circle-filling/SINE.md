@@ -196,4 +196,4 @@ Use the Euclidean frame of the largest inscribed ellipse at each metric tangent 
  M_{\mathrm{ir}}(T)\ge |D| .
 ```
 
-This assertion is only a mass bound for currents. The equality rigidity above concerns Riemannian competitors. The radius $`r_*`$ is sufficient for the estimate, with no optimality claim. This is a written research candidate without Lean verification.
+This assertion is only a mass bound for currents. The equality rigidity above concerns Riemannian competitors. The radius $`r_*`$ is sufficient for the estimate, with no optimality claim. A different OpenAI Codex session checked this written proof. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/REVIEW.md>. There is no Lean verification.
