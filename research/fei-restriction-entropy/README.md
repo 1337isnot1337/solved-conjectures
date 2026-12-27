@@ -6,6 +6,8 @@ The [selection proof](https://github.com/1337isnot1337/solved-conjectures/blob/r
 
 The [adaptive-program note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/adaptive.md) gives a separate bound in terms of the entropy of the first query in a frequency. It implies logarithmic dependence on the width for adaptive read-once programs with a bounded number of possible query layers per variable.
 
+The [segment argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/segments.md) extends the logarithmic-width order to programs in which the total number of vertices querying each label is at most a fixed power of the width. It also bounds the entropy using the number of occurrences weighted by influence.
+
 Let $`f`$ be a nonconstant sign on a finite uniform cube. Write $`\mu(S)=\widehat f(S)^2`$ for its squared Walsh law, $`K=|S|`$ for the sample size, $`I=\mathbb E K`$ for total flip influence and $`M_d=\mathbb E\min(K,d)`$. Use **natural logarithms** throughout, with $`h(u)=u\ln(1/u)`$ and $`h(0)=0`$.
 
 **Cutoff bound.** For every integer $`d\ge1`$,

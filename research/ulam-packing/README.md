@@ -143,6 +143,20 @@ six planes tangent at the oblique contacts of hexagonal close packing.
     variation beyond the common line phases and uses an orientation
     average instead.
 
+12. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/NIL-DRIFT.md>
+    studies a rotation about a fifth contact acting on a quartet. A
+    Fourier estimate on two-step nilsystems prevents two nontrivial
+    vertical modes from contributing at the required common frequencies.
+    In accounting for these frequencies it is important to keep track
+    of the rational linear relations among the labels.
+13. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/NIL-FIVE.md>
+    uses this estimate and the Host–Kra structure theorem. After
+    conditioning on the translation eigenfunctions of all six fields,
+    any five fields have the product of their own conditional laws.
+    The conditioning uses **all** marginal eigenfunctions. The
+    classification in item 7 need not automatically apply to a
+    relation of five frequencies.
+
 ## A different periodic packing
 
 The construction at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/MIRROR.md>
@@ -305,3 +319,21 @@ They took the cited earlier results as given and found no mathematical
 blocker. I ran the two exact checkers. The internal reviewers inspected
 the algorithms without rerunning them. Later edits clarify the order
 of the six rows and change typesetting and review status only.
+
+For the five-field result, two separate OpenAI Codex sessions checked
+the respective drafts on 27 December 2026.
+
+* The frequency argument was checked at SHA-256
+  `1514898e5ead4ebd881f50519aa9680ca82a261bf8557ac249b388fe96ca7b77`.
+  The review covered the commutator calculation including the
+  disconnected group case, rational subspaces and the use of generic
+  rotations. It assumed the stated nilsystem inputs.
+* The projection argument was checked at SHA-256
+  `75749f5f5861982a7dd6819e0a1829b44da0b35e5d2da0b395280aa281d7d64e`.
+  The review covered Fourier summability, the seminorm reduction,
+  vertical approximation and conditioning at the fifth contact.
+  It assumed the frequency estimate, the four-field result and the
+  cited Host–Kra facts.
+
+Neither reader identified a blocker in that scope. The proofs are
+written arguments without formal verification.
