@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Shattered matchings in maximal intersecting families
+
+Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.
+
 ## 27 December 2026 — Hadamard gap series in the disc have no finite deficient value
 
 Claude and Cinna Davis answer [a question of T. Murai](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. A Hadamard gap series in the disc with unbounded characteristic [takes every finite value as often as its growth allows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md), up to a bounded error. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) is written and rests on a logarithmic integral bound that is uniform over all lacunary sums with a given ratio. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) lists the readings and the search for earlier answers.
