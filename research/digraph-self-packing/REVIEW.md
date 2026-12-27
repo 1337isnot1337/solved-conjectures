@@ -1,0 +1,21 @@
+# Scope and sources for directed self-packing
+
+OpenAI Codex and Cinna Davis, 27 December 2026
+
+[Issue 156](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-8113108316) records the question and initial search. Our target is the packing statement in [Żak’s author manuscript, Conjecture 13](https://home.agh.edu.pl/~zakandrz/Publikacje/size_maxdegree.pdf#page=11). The attribution there is to Benhocine and Wojda. [Their paper](https://ris.utwente.nl/ws/files/6560785/Benhocine85on.pdf#page=5) gives a self-complementary completion theorem for digraphs of order at least three with at most as many arcs as vertices. We use Theorem 2 for the unmarked case. The stronger conjecture following it concerns completion.
+
+## Earlier packing results
+
+[Görlich and Żak](https://doi.org/10.1137/090748056) study the asymptotic packing bound. [Jandhyala’s December 2026 preprint](https://hexagonmath.org/pdf/2612.06178v1#page=2) proves the bound of twice the order minus four for sufficiently large orders and for orders four through nine. It also gives obstructions with one extra arc. See the [author’s description](https://vamshij.com/research/self-packing-digraphs/) and [archived record](https://doi.org/10.5281/zenodo.25541514).
+
+Section 5.2 of that preprint handles a center with very few missing neighbors in both directions. The division into neighbor types, the accounting at leaves, and the use of preimages from the set of nonneighbors come from that argument. Here the marked packing lemma controls the remaining permutation. It works even when no vertex doubled to the center is isolated after that center is removed. The proof also deals directly with the orientations on four degree-three vertices and tracks the number of spare vertices needed for each choice.
+
+[Győri, Kostochka, McConvey and Yager’s list packing problem](https://arxiv.org/abs/1501.02488) is related to the lemma. Our marks impose forbidden pairs, but the bound counts the sizes of the sets on the two sides, even when a single pair of sets forbids a large product of positions. [Cisiński and Żak](https://arxiv.org/abs/2612.18481) treat a different problem about two digraphs with unequal arc bounds.
+
+## Search and review
+
+The bounded source search included [MathOverflow 266367](https://mathoverflow.net/questions/266367), [Math Stack Exchange 4972783](https://math.stackexchange.com/questions/4972783), [the formalized bounds](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/mo-266367.lean), searches by author, conjecture, degree, marks and list packing, public proof indexes, Principia, Omega and Mathlib mirrors, and the two branches and issue and PR records for this repository. The branch screen included [main](https://github.com/1337isnot1337/solved-conjectures/tree/a47968643fa408a8922f2c0d4a94f322ee8dd9eb) and [research](https://github.com/1337isnot1337/solved-conjectures/tree/b00cbafabf1492bfff91f1d44f3db763e5a4d977) and a further check of changes through [main](https://github.com/1337isnot1337/solved-conjectures/tree/66edfebf97fc7f32cb5af2944b8c99ba1362ba6e) and [research](https://github.com/1337isnot1337/solved-conjectures/tree/99f2149b67de357905f46ddfdb9d8689e8968b2a). I found no proof of the general conjecture or of this all-order degree criterion there. Priority remains subject to further evidence.
+
+Two independent internal Codex readers examined the proof at SHA-256 `3637cb1eaf51f698020bf0d89d0da5a8c13022a3d7f6eaa8b85c6c3017926167`. Their checks included the small double exception, both signs of the reduction on a single arc component, the leaf counts, the exceptional two nonneighbors, the marking cost, the distance equality and the final orientations. One pointed out that a transposition after equation (3) could overwrite a specified image if the target already belonged to the domain. The only change in SHA-256 `4aaa2e6bcd79231f4e6ed33328679082046134cf98ed2c11c0e16b9b17438e41` restricts that observation to disjoint sets, as in each of its applications. The reader who raised the point checked the corrected version and its applications.
+
+This is a written partial result. The intermediate degrees are unresolved here. There is no claim of formal verification or external peer review.
