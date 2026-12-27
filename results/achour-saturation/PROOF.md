@@ -95,7 +95,7 @@ A connected graph of maximum degree 1 is a single edge, with $`s=i=1`$. A connec
 
 ## What remains true
 
-Every graph satisfies $`s(G)\le(\Delta(G)+1)\,i(G)/2`$, because $`s(G)\le|V(G)|/2`$ and $`|V(G)|\le(\Delta(G)+1)\,i(G)`$. Let $`c_\Delta`$ be the least constant for which $`s(G)\le c_\Delta\, i(G)+O(1)`$ holds for all connected graphs of maximum degree $`\Delta`$. Then for $`\Delta\ge3`$ Theorem 2 gives
+Every graph satisfies $`s(G)\le(\Delta(G)+1)\,i(G)/2`$, because $`s(G)\le|V(G)|/2`$ and $`|V(G)|\le(\Delta(G)+1)\,i(G)`$. Let $`c_\Delta`$ be the infimum of the constants $`c`$ for which $`s(G)\le c\, i(G)+O(1)`$ holds for all connected graphs of maximum degree $`\Delta`$. Then for $`\Delta\ge3`$ Theorem 2 gives
 
 ```math
 \frac\Delta2\lt\frac{\Delta^2+\Delta-1}{2\Delta+1}\le c_\Delta\le\frac{\Delta+1}2 .

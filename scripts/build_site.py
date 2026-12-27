@@ -373,7 +373,10 @@ LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Achour’s saturation conjecture": "achour-saturation",
+    "The Stanley–Iarrobino property in codimension four": "gorenstein-four-si",
+    "Zero forcing in powers of grids": "grid-power-zero-forcing",
     "Metsch’s conjecture on lines blocking the planes of PG(5,q)": "metsch-plane-blockers",
+    "Polyanskii’s Banach-space no-dimensional Tverberg problems": "polyanskii-banach-tverberg",
     "Mohar–Wu’s fractional Erdős–Hajnal conjecture": "fractional-erdos-hajnal",
     "Frederickson–Yepremyan’s odd-length affine equation question": "frederickson-yepremyan-odd-affine",
     "Zanello’s Gorenstein Interval Conjecture": "zanello-gorenstein-interval",
@@ -804,6 +807,7 @@ STATUS_LABEL_SLUGS = {
     "Jeffries’s hypertournament conjecture": "jeffries-hypertournaments",
     "Mauldin’s matrix-ring dimension problem": "mauldin-matrix-subrings",
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+    "Hindman–Leader–Strauss on finite sums and image maximality": "hindman-leader-strauss-consecutive-triples",
     "Ivan–Leader–Zamboni on monochromatic initial sums": "ivan-leader-zamboni-initial-sums",
     "Ackelsberg–Richter’s density sumset stability problem": "ackelsberg-richter-density-stability",
     "Bienvenu–Girard–Lê’s typical order problem for translatable semigroups": "grekos-group-orders",

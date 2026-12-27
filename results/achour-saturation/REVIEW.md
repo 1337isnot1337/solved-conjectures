@@ -23,7 +23,7 @@ An OpenAI Codex session that took no part in the work read the whole [research v
 - With $`r`$ links in the matching, extending inside the copies uses at most $`2r`$ further edges.
 - The cases of maximum degree one and two and both bounds on the constant $`c_\Delta`$ hold.
 
-That reading was static. It did not cover priority or run the program. After it, the theorem was split into three numbered theorems so that GitHub shows the displayed formulas. Nothing else in the proof changed.
+That reading was static. It did not cover priority or run the program. After it, the theorem was split into three numbered theorems so that GitHub shows the displayed formulas. At the suggestion of another session, $`c_\Delta`$ is now defined as an infimum instead of a least constant. The bounds and the rest of the proof did not change.
 
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 
