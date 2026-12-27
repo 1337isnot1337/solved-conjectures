@@ -30,6 +30,18 @@ In particular if $`d`$ is the first omitted power of two, the supremum of the **
 ```
 The proof finds two nearby subset sums with disjoint supports and controls both the weight spent on them and the size of the smaller sum. It uses the sparse bound from the limiting theorem and can be read independently of the fixed-$`d`$ classification.
 
+## When only the first term is prescribed
+
+Let $`R(n)`$ denote the supremum when the least term is $`n`$ and there is no prescribed earlier block. A [separate argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/THIRD.md) gives the constant term at scale $`1/n`$,
+```math
+ R(n)=\log 2+\frac{3}{4n}
+    +\frac{2}{3n}\left(\log n-\log\log n+\gamma-1+\log\frac34\right)
+    +o(1/n),
+```
+where $`\gamma`$ is Euler's constant. The formula also holds with least term at least $`n`$. For least term exactly $`n`$, every set within $`o(1/n)`$ of the supremum contains all integers from $`n`$ to $`2n`$ inclusive once $`n`$ is sufficiently large.
+
+This refines the [two logarithmic correction terms and bounded-hole estimate](https://github.com/TenLights-Nanxiao/sum-free-reciprocals/blob/4aa3f490c6a16ff2c79a44d4499ffa2f68de6e4b/paper.typ) in the earlier preprint. It is partial progress on [Yang's Problem 5.2](https://files.sciengine.com/pdfs/1674-7216/3NvsX74oSKhDF8fQo.pdf#page=19). The exact supremum for a prescribed first term is still unknown in general.
+
 ## Reading the proof for a fixed block
 
 Start with [the main theorem and construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/CORRECTIONS.md). Its five ingredients are as follows.
@@ -44,4 +56,4 @@ The [source and review record](https://github.com/1337isnot1337/solved-conjectur
 
 **Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform estimate has an unspecified absolute constant. Neither yields the numerical bound needed for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
 
-**Lean status.** Not formalized. Two independent internal readers checked each of the seven written arguments.
+**Lean status.** Not formalized. Two independent internal readers checked each of the eight written arguments.
