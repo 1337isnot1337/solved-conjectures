@@ -28,6 +28,8 @@ A Codex reader checked the full coloring proof, SHA-256 `832bf2eaaa1b8aae4f2d313
 
 A different Codex reader and a Claude reader independently checked the entire splitting proof, SHA-256 `c85864fe80d9bc548559ec52ca193100d8ded004e5143367e8bb9dba458d6483`, and Lemmas 1–3 of the coloring proof. Both checked the source conventions, matching of variables, count of critical values, support bound, scalar extension, derivative argument, cardinal obstruction and countable construction.
 
+To keep GitHub from duplicating a backslash, we joined two lines of display (2) in the splitting proof. The published file has SHA-256 `ecdbea77486ebd6880ff582c48f940a2ff3b6d8be794154a75dcdb1b023f0a34`. Restoring that one newline recovers the independently checked file byte for byte.
+
 These readings on 27 December 2026 found no mathematical gap. The arguments use no computer calculation. No external refereeing or Lean verification is claimed.
 
 ## Search for earlier solutions
