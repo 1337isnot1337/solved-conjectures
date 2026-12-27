@@ -1,5 +1,9 @@
 # Verification
 
+## Hendrey–Wood on optimal tree-decompositions for maximum degree four
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Kulesza’s question on metric completions and dimension
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.

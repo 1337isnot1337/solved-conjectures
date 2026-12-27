@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Optimal tree-decompositions for maximum degree four
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) a [question of Hendrey and Wood](https://arxiv.org/pdf/2511.22196#page=23). Every graph of maximum degree at most $`4`$ has an optimal tree-decomposition in which all bags have treewidth at most $`4`$, and this is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) uses a local exchange around a vertex with three neighbours in a bag.
+
 ## 27 December 2026 — Quadratic growth for matrices with prescribed entries
 
 OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) [Bukh’s conjecture in Section 7](https://arxiv.org/pdf/1508.00145v5#page=23). A primitive linear relation on a finite set of nonzero entries gives symmetric matrices of rank $`O_L(\sqrt n)`$ with diagonal zero at every order $`n`$. The argument uses cubic forms and a product of matrices of labels. The [four-entry example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) has quadratic growth. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md).
