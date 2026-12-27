@@ -16,7 +16,9 @@ The two ideals need not arise as a deletion and a link in one matroid. [Stanleyâ
 
 ## Verification
 
-The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) records the source comparison, scope, independent internal reviews and checks. The proof is written, with no Lean verification or external refereeing. The [Python checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/check_shifted_sum.py) verifies the inputs in degrees 5 to 100 and independently examines all 31,626 pairs of distinct quintics on six variables.
+The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) records the source comparison, scope, independent internal reviews and checks. The written proof has no external refereeing.
+
+**Lean status:** partial. The counterexamples and the degree-four results are [proved in Lean](FORMALIZATION.md); the statement that five is the first failing degree for a principal second input assumes the published Theorem 3.9 of the source. The [Python checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/check_shifted_sum.py) verifies the inputs in degrees 5 to 100 and independently examines all 31,626 pairs of distinct quintics on six variables.
 
 Run from the repository root with Python 3.10 or later.
 

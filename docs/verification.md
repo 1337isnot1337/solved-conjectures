@@ -4725,6 +4725,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Hà–Stokes–Zanello’s shifted-sum conjecture
+
+The Lean module [`HszShiftedSums.lean`](../lean/Conjectures/HszShiftedSums.lean) proves the counterexamples and the degree-four results and is part of the `scripts/verify_lean.sh` package gate. One corollary assumes a published theorem as a hypothesis; see the [formalization scope](../results/hsz-shifted-sums/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

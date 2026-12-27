@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 484 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 143 none
+**Lean proofs of the 484 ranked results:** ✅ 273 verified · 🟡🟢 69 partial · ⬜ 142 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -78,7 +78,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **84.** [Żak’s graph packing conjecture for large orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) | ⬜ | **301.** [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | ✅ |
 | **85.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ | **302.** [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | ⬜ |
 | **86.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ | **303.** [Klee–Nugent’s conjecture on PS ear decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/README.md) | ⬜ |
-| **87.** [Distel and coauthors on the logarithmic factor for blowups of fans](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) | ⬜ | **304.** [Hà–Stokes–Zanello’s shifted-sum conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) | ⬜ |
+| **87.** [Distel and coauthors on the logarithmic factor for blowups of fans](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) | ⬜ | **304.** [Hà–Stokes–Zanello’s shifted-sum conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) | 🟡 |
 | **88.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **305.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ |
 | **89.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ | **306.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ✅ |
 | **90.** [Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) | ⬜ | **307.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ |

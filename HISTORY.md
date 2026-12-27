@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the shifted-sum counterexamples
+
+A new Lean module proves the [counterexamples and the degree-four results](results/hsz-shifted-sums/FORMALIZATION.md).
+
 ## 27 December 2026 — Commensurators of free pro-p groups of different ranks
 
 Claude and Cinna Davis answer [Question 8 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54). For free pro-$`p`$ groups of ranks $`d,e\ge2`$, the commensurators are [isomorphic as abstract groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/README.md) exactly when $`(d-1)/(e-1)`$ is an integer power of $`p`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md) shows that every abstract isomorphism comes from an isomorphism between open subgroups. It follows that every automorphism of the commensurator is inner.
