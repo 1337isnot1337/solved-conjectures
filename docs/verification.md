@@ -1,14 +1,32 @@
 # Verification
 
+The [composant proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/checks.md) have independent internal mathematical reviews covering the winding argument, returns in finite trees, uniform growth and the order of an orbit. These are written proofs without Lean verification.
+
 The [direct submission review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) records the scope of Lean proofs submitted on GitHub and their overlap with accepted Prove2Me submissions.
 
 For externally checked Lean proofs, see the [Prove2Me statement comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md). These identify the exact submissions, separate their coverage from the shared build and explain how they affect the ranked table.
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Pythagorean averages in multiplicative actions
+
+For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
+
 ## Vertex-transitive Seymour orientations
 
 The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
+
+## Extremal pairs in graph packing
+
+The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) use no computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+
+The [Kaul–Reiniger proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) cover all orders. To check both classifications through order seven, run the [verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/check.py) from the repository root with Python 3.12. It uses only the standard library.
+
+```sh
+python3 -I -B results/kaul-reiniger-graph-packing/check.py
+```
+
+The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/REVIEW.md) explains the graph generation and the independent packing search.
 
 ## Shared Lean proofs of 18 December 2026
 
@@ -22,6 +40,10 @@ also tests the combined imports and required declarations.
 ## Abdi–Schwarcz test for ideal clutters
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/PROOF.md) reduces a least failure of the max-flow min-cut property to a missing integer sum in a cone. The [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/AUDIT.md) checked the large-multiple argument, halving by minimal even sublists, the rank bound and the transfer to ideal clutters. No computer calculation or Lean proof is required to read the argument.
+
+## Smooth isosystolic surfaces
+
+The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) cover the metric at all gluing points, the distance between opposite edges, and the lift of a shortest loop through each point. The [construction in genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md) also uses a four-vertex perimeter estimate and the flat strip theorem. For the variation theorem the review follows the invariant measure through the angular transform, the Jacobi equation, geodesic transitivity and the conformal variation. The arguments are written proofs. There is no numerical certificate or Lean verification step.
 
 ## Erdős’s planar unit-distance problem
 
@@ -63,6 +85,10 @@ The Lean module [`EFXAdditiveGoods.lean`](../lean/Conjectures/EFXAdditiveGoods.l
 
 The Lean module [`SampleCompressionVotes.lean`](../lean/Conjectures/SampleCompressionVotes.lean) proves both theorems, the voting upper bound from the ε-net theorem as an explicit hypothesis, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sample-compression-votes/FORMALIZATION.md). The [audit and internal review](../results/sample-compression-votes/AUDIT.md) check independence of the intersection witnesses from the unselected draws, the finite minimax step and the order of the quantifiers in the lower bound. The [proof](../results/sample-compression-votes/PROOF.md) is analytic and has no computational dependency.
 
+## Lifting projectives in characteristic two
+
+The [five Python checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md#reproduction) run with the standard library and assertions enabled. The first three check tensor identities, small modules, multiplicities and maps. The last two check the injections on the socles and all pairings needed to remove the surplus summands. The [group-theoretic proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/PROOF.md) identifies the resulting covers and treats all kernel heights.
+
 ## Koiran’s real τ-conjecture for two products
 
 Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses only the standard library. The [script](../results/koiran-real-tau/check.py) checks a reciprocal unit-binomial example at three rational points, counts positive roots in the first two sharp examples, and checks additional products and clearing identities. The lower bound is proved in [`KoiranRealTau.lean`](../lean/Conjectures/KoiranRealTau.lean) and its submodules, part of the `scripts/verify_lean.sh` package gate. See the [superlinear construction](../results/koiran-real-tau/LOWER.md), [comparable-gap theorem](../results/koiran-real-tau/COMPARABLE.md) and [divisibility-chain bound](../results/koiran-real-tau/PROOF.md). See the [audit](../results/koiran-real-tau/AUDIT.md) for scope and sources.
@@ -79,9 +105,9 @@ The Lean module [`ConfortiCornuejolsRankThree.lean`](../lean/Conjectures/Confort
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
 
-## Mixing profiles from a prescribed vertex of a regular expander
+## Cutoff and mixing profiles on expanders
 
-The [radial comparison](../results/transitive-expander-cutoff/radial-profiles.md) bounds the error from clipping nonbacktracking endpoint probabilities. The [converse](../results/transitive-expander-cutoff/profile-realization.md) constructs expanders with controlled branch delays. The [internal review](../results/transitive-expander-cutoff/AUDIT.md) checks the uniform gap, passage times, limiting laws and the extra spectral hypotheses for covers. Both arguments are analytic and require no numerical verifier.
+The [radial comparison](../results/transitive-expander-cutoff/radial-profiles.md) bounds the error from clipping nonbacktracking endpoint probabilities. The [converse](../results/transitive-expander-cutoff/profile-realization.md) constructs expanders with controlled branch delays. The [internal review](../results/transitive-expander-cutoff/AUDIT.md) checks the uniform gap, passage times, limiting laws and the extra spectral hypotheses for covers. The [orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) uses a martingale variance bound. Its [internal review](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md#internal-review) checks the orbit coupling, the conditional endpoint laws, the passage to mixing times and the example’s spectral gap. The [reachability estimate](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md) extends the coupling. Two further arguments compare abelian and nonabelian actions. See the [review of the estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-expander-cutoff/AUDIT.md#the-companion-estimates-27-december-2026). These proofs are analytic and require no numerical verifier.
 
 ## Ramsey growth, balanced colourings and stability
 
@@ -137,6 +163,10 @@ The replay covers 1,253 host graphs through order seven. The size theorem relies
 ## Harary’s edge reconstruction conjecture
 
 The Lean module [`EdgeReconstructionMinDegree.lean`](../lean/Conjectures/EdgeReconstructionMinDegree.lean) proves the minimum-degree layers and the four-vertex path and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/edge-reconstruction/FORMALIZATION.md). Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
+
+## Lipschitz extension on Euclidean products
+
+The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/naor-extension-products/AUDIT.md) cover the signed tests and the upper bounds using probability measures. For line products the checks include the dependence on the largest gap ratio. For products of nets they include the transition between the two regimes and the retraction for full-space nets. Neither proof relies on a computation or has a Lean formalization.
 
 ## GNRS conjecture for edge sums
 
@@ -1168,7 +1198,7 @@ The Lean module [`Erdos361OddTarget.lean`](../lean/Conjectures/Erdos361OddTarget
 
 ## Ackelsberg–Richter’s Freiman theorem for density
 
-Run `python3 results/ackelsberg-richter-density-freiman/check.py` from the repository root. It tests dyadic widths with both endpoint conventions and the residue obstructions for a common radius. These finite checks are supplementary. The [proof](../results/ackelsberg-richter-density-freiman/PROOF.md) uses a lattice of characters and a limiting argument. See the [source and scope audit](../results/ackelsberg-richter-density-freiman/REVIEW.md).
+The Lean module [`AckelsbergRichterBohr.lean`](../lean/Conjectures/AckelsbergRichterBohr.lean) proves the common-radius dimension bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ackelsberg-richter-density-freiman/FORMALIZATION.md). Run `python3 results/ackelsberg-richter-density-freiman/check.py` from the repository root. It tests dyadic widths with both endpoint conventions and the residue obstructions for a common radius. These finite checks are supplementary. The [proof](../results/ackelsberg-richter-density-freiman/PROOF.md) uses a lattice of characters and a limiting argument. See the [source and scope audit](../results/ackelsberg-richter-density-freiman/REVIEW.md).
 
 ## Erdős–Pomerance’s mean matching conjecture
 

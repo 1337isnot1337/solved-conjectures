@@ -10278,6 +10278,7 @@ modules=(
   Conjectures.ErdosHajnalSzemerediContinuumTree
   Conjectures.NguyenSplitting
   Conjectures.ShallitResidueLength
+  Conjectures.AckelsbergRichterBohr
   Conjectures.RuzsaPeriodicAttainment
 )
 # Build proof modules one at a time so independent certificate reductions do
