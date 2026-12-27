@@ -151,3 +151,110 @@ Condition on this anchor event. Each further vertex has palette $`P`$ to both an
 In the finite systems, condition on the same event for uniformly sampled anchors. The expected fraction of unclassifiable vertices and the expected fraction of incorrectly colored pairs of classified vertices both tend to zero. The expected squared deviation of each class proportion from $`1/h`$ also tends to zero, by the one- and two-vertex probabilities just computed. All these limits concern at most $`2h+2`$ indices. Select anchors with the sum of these errors tending to zero. Assign the exceptional vertices, restore discarded vertices and balance the parts by moving $`o(n)`$ vertices. The total number of layer edits is $`o(n^2)`$, as claimed.
 
 Finally let $`s>q`$. Every restriction to $`q`$ layers is near extremal by (1) and averaging, since the number of restrictions is fixed. Comparing restrictions differing in just one layer shows that every layer has density $`1-1/q+o(1)`$. Thus in each restriction the conclusion for $`s=q`$ must have $`h=q`$, since otherwise one layer has density tending to one along a subsequence. Any two layers occur together in some restriction, so a single balanced partition works for all. $`\square`$
+
+## 3. Triples with a matching constraint
+
+For $`t\ge 2`$ let $`J_t`$ have distinct vertices $`w_1,\ldots,w_t,b_1,\ldots,b_{t-1}`$ and triples
+```math
+ \{b_i,w_i,w_j\}\qquad(1\le i\lt j\le t).
+```
+This is $`F_{P,t}`$ of [Chen, Liu, Qi and Yang, Construction 2](https://arxiv.org/pdf/2511.17000v1#page=3). In their Theorem 1.4 the error is $`O(n)`$. Here we give an exact formula for fixed parameters, including the change of extremizer when $`s=t-1`$.
+
+Write $`U_a(n)`$ for all triples meeting a fixed set of $`a`$ vertices and $`u_a(n)=\binom n3-\binom{n-a}3`$. Let $`c(s,q)`$ be the maximum number of triples in a $`J_q`$-free system on $`s`$ vertices, with no matching condition. This constant can be computed independently of $`n`$. For example, let $`\mathcal J`$ consist of all distinct copies of $`J_q`$ on subsets of $`[s]`$, identified with their sets of triples. Then $`c(s,q)`$ is the degree of the polynomial
+```math
+ \sum_{\mathcal D\subseteq\mathcal J}(-1)^{|\mathcal D|}
+ z^{|\bigcup\mathcal D|}(1+z)^{\binom s3-|\bigcup\mathcal D|}.
+```
+Indeed, inclusion-exclusion counts the avoiding systems by size. In particular $`c(s,q)=\binom s3`$ for $`s\lt 2q-1`$. We do not estimate the cost of this finite computation or claim a simple expression for the general unrestricted Turán number.
+
+**Theorem 3.** Fix $`q\ge3`$ and $`s\ge1`$. For all sufficiently large $`n`$, the largest number of triples on $`n`$ vertices with no $`J_{q+1}`$ and no matching of size $`s+1`$ is
+```math
+ \begin{cases}
+ u_s(n) & s\lt q,
+ \\ u_{q-1}(n) & s=q,
+ \\ s\,t(n-s,q)+c(s,q) & s>q.
+ \end{cases}
+ \tag{6}
+```
+In the first two cases the only extremizers up to isomorphism are the indicated $`U_a(n)`$. In the last case choose $`s`$ vertices $`A`$, put any extremal $`J_q`$-free system on $`A`$, and partition the remaining vertices $`B`$ into $`q`$ balanced parts. Add all triples with one vertex of $`A`$ and two vertices in different parts of $`B`$. These are all the extremizers.
+
+### Constructions and high-degree vertices
+
+The vertex cover number of $`J_{q+1}`$ is $`q`$. If a cover misses $`k\ge1`$ of the $`w`$'s, it must contain the labels $`b_i`$ of all but the last of these $`k`$ vertices. Conversely, taking all labels works. This proves the assertions of avoidance for $`U_a(n)`$ when $`a\lt q`$.
+
+In the last construction every triple meets $`A`$ in an odd number of vertices. In a putative copy of $`J_{q+1}`$ the triples on the pair $`b_1,w_1`$ force $`w_2,\ldots,w_{q+1}`$ all to lie on the same side. If that side is $`A`$, all labels from $`b_2`$ onwards are there too, giving $`J_q`$ inside $`A`$. If it is $`B`$, these $`q`$ vertices must occupy different parts. Exactly one of $`b_1,w_1`$ lies in $`B`$ and would have to avoid all $`q`$ parts. Both alternatives are impossible. In every construction a cover of size at most $`s`$ gives the matching bound.
+
+Take an extremizer $`H`$. We argue along sequences with $`n\to\infty`$, passing to subsequences as needed. In particular, if there were counterexamples of unbounded order we could take such a sequence. Set
+```math
+ A=\{v:\deg_H(v)>3sn\},\qquad a=|A|,\qquad
+ B=V(H)\setminus A,\qquad m=|B|.
+```
+Then $`a\le s`$ and the matching number in $`B`$ is at most $`s-a`$. Indeed, if $`a\ge s+1`$ choose $`s+1`$ centers in $`A`$ and build a matching through them successively. Otherwise start with any matching of size $`s-a+1`$ in $`B`$, if one exists, and continue through $`A`$. At each step at most $`3s`$ vertices are forbidden, counting used vertices and future centers. At most $`3sn`$ triples through the current center meet these vertices. Both procedures would contradict the matching bound.
+
+The union of a maximal matching in $`B`$ covers its triples, so $`e(H[B])\le 9s^2 n`$. For each $`a_0\in A`$ its link on $`B`$ consists of those pairs $`xy`$ giving a triple with $`a_0`$. The $`a`$ links avoid the ordered pattern, since the distinct colors would supply the $`b_i`$. Thus, apart from $`O(n)`$ triples, the total count is bounded by $`a\binom m2`$ if $`a\lt q`$ and by $`a\,t(m,q)`$ if $`a\ge q`$.
+
+Comparison of quadratic coefficients with the examples forces $`a=s`$ except when $`s=q`$, where $`a=q-1`$ is also possible. In fact the coefficients after multiplying by two are $`a`$ below $`q`$ and $`a(1-1/q)`$ from $`q`$ onwards, with a tie only at $`q-1,q`$. For $`a=s`$ there is no triple in $`B`$. This already proves the case $`s\lt q`$, since every triple must meet $`A`$.
+
+### The case of one fewer high-degree vertex
+
+Suppose $`s=q`$ and $`a=q-1`$. The example $`U_a(n)`$ contains every triple meeting $`A`$. Hence the total $`L`$ of missing pairs in the links on $`B`$, counted with multiplicity, satisfies $`L\le e(H[B])=O(n)`$.
+
+Call a vertex of $`B`$ bad if it is incident with at least $`m/4`$ missing link pairs, counting all colors. Only $`O(1)`$ vertices are bad. Each triple in $`B`$ must contain at least two bad vertices. Otherwise take two nonbad vertices as $`w_q,w_{q+1}`$ and the third as $`b_q`$. The two have at least $`m/2-O(1)`$ common neighbors joined fully to both, outside this triple. Among these choose $`q-1`$ vertices inducing a full clique. This is possible because only $`O(m)`$ pairs anywhere are nonfull, so a random fixed-size subset of a linear-sized set is full with probability tending to one. They give the earlier $`w_i`$, with the $`q-1`$ vertices of $`A`$ as labels, a contradiction.
+
+Also no pair in $`B`$ belongs to a positive fraction of $`m`$ triples in $`B`$, along any subsequence. Otherwise use that pair for $`b_1,w_1`$ and find a full clique of size $`q`$ among its possible third vertices by the same argument. These vertices give $`w_2,\ldots,w_{q+1}`$ with the remaining labels in $`A`$. Consequently every pair belongs to $`o(m)`$ triples in $`B`$, uniformly. The bounded number of bad pairs now gives $`e(H[B])=o(m)`$. Then $`L=o(m)`$ and there are no bad vertices at all. Thus $`H[B]`$ is empty and equality requires $`U_{q-1}(n)`$.
+
+### Pruning the links
+
+It remains to treat $`a=s\ge q`$, so every triple meets $`A`$. Write $`f(k)`$ for the asserted maximum (6) at order $`s+k`$. When $`s=q`$ we have
+```math
+ f(k)=(q-1)\binom k2+\binom q2 k+\binom q3.
+ \tag{7}
+```
+This counts triples meeting a fixed $`q-1`$ vertices of $`A`$. In both cases
+```math
+ f(k)-f(k-1)=s\big(t(k,q)-t(k-1,q)\big)+O(1).
+```
+Since triples meeting $`A`$ in at least two vertices number $`O(m)`$, the links have total size within $`O(m)`$ of $`s\,t(m,q)`$. With $`k`$ vertices currently left in $`B`$, delete any vertex of total link degree less than
+```math
+ s\big(t(k,q)-t(k-1,q)\big)-\sqrt m.
+```
+The shortfall of the links from $`s\,t(k,q)`$ stays nonnegative by (1) and drops by more than $`\sqrt m`$ each time. There are $`O(\sqrt m)`$ deletions. A deleted vertex belongs to at most $`\binom s2`$ further triples, so each deletion costs strictly less than $`f(k)-f(k-1)`$ for large $`m`$. It suffices to prove the bound $`f(k)`$ for the remaining system. Equality in the original problem will then force no deletions.
+
+Use $`B`$ for the remaining set of size $`k=m-O(\sqrt m)`$. Theorem 2 gives a balanced partition, with all but $`o(k^2)`$ pairs having the prescribed palettes. Along a subsequence we may fix the number of parts $`h`$ and the sets of colors. For $`s>q`$ there are $`h=q`$ parts and all $`s`$ layers are partite in the model. For $`s=q`$ there are $`h`$ partite layers and $`q-h`$ complete layers in the model. Call a vertex typical if all but $`o(k)`$ of its incident pairs agree with the model. We choose a uniform error bound tending to zero as a fraction of $`k`$, with $`k-o(k)`$ typical vertices, possible by averaging.
+
+### A triple using two partite colors
+
+Here is an embedding used in both remaining cases. Suppose $`h\ge2`$, and a triple $`abx`$ uses two distinct vertices $`a,b`$ of $`A`$ corresponding to partite layers and a vertex $`x\in B`$. Suppose that for some part $`D`$, color $`b`$ is present from $`x`$ to all but $`o(k)`$ vertices outside $`D`$. This always holds for a typical $`x`$, taking its own part. Then we get a forbidden copy.
+
+Take $`w_1=x,b_1=b,w_2=a`$ and $`b_2=y`$ for a typical $`y\in D`$ different from $`x`$. For the remaining $`q-1`$ core positions use one representative of each of the other $`h-1`$ parts, preceded by $`q-h`$ additional vertices in those parts. For the stars at the additional vertices use the $`q-h`$ complete layers of the model. For the stars at the representatives, except the final one, take $`h-2`$ distinct partite layers other than $`a,b`$. There are enough such layers. All choices of new core vertices can be made distinct and typical, with the required colors to earlier vertices. Indeed, each prescribed part has linear size and only $`o(k)`$ choices are lost to each earlier requirement, including colors $`b`$ from $`x`$ and $`a`$ from $`y`$. The initial triple is $`abx`$, so all triples of $`J_{q+1}`$ are present.
+
+### More colors than stars
+
+Suppose $`s>q`$. We show that the preceding embedding applies to every $`x`$. Choose a random transversal $`Q`$ independently and uniformly from the $`q`$ parts, excluding $`x`$. With probability $`1-o(1)`$ it is full. On this event the deficit sum from $`x`$ to $`Q`$ is at least $`s`$ by the Hall argument in Section 1. On the other hand the minimum total link degree after pruning gives
+```math
+ \sum_{v\in B\setminus\{x\}}d(xv)\le sk/q+o(k),
+```
+so the expected sum to $`Q`$ is at most $`s+o(1)`$. All bounds are uniform in $`x`$. With probability $`1-o(1)`$ the transversal is full and the sum equals $`s`$, by integrality. Section 1 then gives one empty pair from $`x`$ and all others full.
+
+Thus for some part $`D`$ all but $`o(k)`$ pairs from $`x`$ outside $`D`$ are full. Indeed, the indicators of empty pairs in the transversal are independent. Their sum equals one with probability tending to one, so its variance tends to zero. The sum of their individual variances tends to zero, and their means sum to $`1+o(1)`$. Exactly one part therefore has empty-pair probability $`1-o(1)`$, and the probability of a pair neither full nor empty in any part is $`o(1)`$.
+
+There is consequently no triple meeting $`A`$ twice. Also $`H[A]`$ is $`J_q`$-free. Any such copy would give the last $`q`$ core vertices and their labels, and a full pair of $`B`$ would supply $`b_1,w_1`$. The upper bound is now $`s\,t(k,q)+c(s,q)`$ by (1). Equality forces precisely the stated examples by Theorem 1.
+
+### Equal numbers of colors and stars
+
+Suppose $`s=q`$. For each vertex $`x`$ and each of the $`h`$ partite colors there is a part in which $`x`$ has just $`o(k)`$ neighbors in that color. Otherwise, along a subsequence, some $`x`$ has a positive fraction of neighbors in every part in a single partite color. Put $`x`$ first using this color, followed by $`q-h`$ additional vertices and then one representative of each part, all chosen among these neighbors. The additional vertices use the $`q-h`$ complete colors of the model, and the representatives use the remaining $`h-1`$ partite colors. Choosing typical vertices successively from linear-sized sets gives all these pairs, a contradiction.
+
+These $`h`$ colors already account for at least $`h(k/h-o(k))=k-o(k)`$ missing incidences at each vertex. The minimum total link degree bounds the total missing incidences there by $`k+o(k)`$. Hence every vertex has only $`o(k)`$ missing neighbors in the complete colors of the model, uniformly. The $`h`$ partite layers must themselves avoid the ordered pattern on $`h+1`$ vertices. Otherwise prepend $`q-h`$ fresh centers, one at a time, using the complete colors. At each step all but $`o(k)`$ vertices have the required color to every vertex already chosen.
+
+Theorem 1, including its trivial one-color case, now bounds the link total by
+```math
+ (q-h)\binom k2+h\,t(k,h)
+ \le (q-1)\binom k2+\frac{h-1}{2}k.
+```
+If $`h\ge2`$, the embedding above excludes any triple with two partite colors and a typical third vertex. Thus triples meeting $`A`$ twice contribute at most
+```math
+ \left(\binom q2-\binom h2\right)k+o(k).
+```
+Adding the at most $`\binom q3`$ triples in $`A`$ gives, by (7), a total at most $`f(k)-(h-1)^2k/2+o(k)`$, strictly too small.
+
+If $`h=1`$, the one partite layer is empty. Every triple then meets the other $`q-1`$ vertices of $`A`$, so there are at most $`f(k)`$ triples, with equality only for the full cover. In every case the pruning argument rules out deletions at equality. This finishes (6) and the characterization. $`\square`$
