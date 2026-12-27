@@ -372,6 +372,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
     "Achour’s saturation conjecture": "achour-saturation",
     "The Stanley–Iarrobino property in codimension four": "gorenstein-four-si",
     "Zero forcing in powers of grids": "grid-power-zero-forcing",

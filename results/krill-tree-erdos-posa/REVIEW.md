@@ -4,7 +4,7 @@
 
 ## Who checked what
 
-Claude wrote the proof. Three OpenAI Codex sessions that had not worked on it then read it separately.
+Claude wrote the proof. Three OpenAI Codex sessions and another Claude session, none of which had worked on it, then read it separately.
 
 | Reader | Text read (SHA-256) | Scope | Result |
 | --- | --- | --- | --- |
@@ -14,12 +14,14 @@ Claude wrote the proof. Three OpenAI Codex sessions that had not worked on it th
 | Codex session 2 | `d79ee1da0ba41746574e1a3a27027df7dc228143d2a2be84af0309631000b088` | The changes in Sections 1 to 8 | No gap |
 | Codex sessions 3 and 9 | `d79ee1da0ba41746574e1a3a27027df7dc228143d2a2be84af0309631000b088` | The changes in Sections 2, 3 and 7 | No gap |
 | Codex sessions 2 and 3 | `42e444741812d1f15a3079ca342276aacd576c113143ac1d94f2f3ef428ce36c` | Theorem D, the answers in Section 1, and Section 9 | No gap |
+| Claude session 20 | `42e444741812d1f15a3079ca342276aacd576c113143ac1d94f2f3ef428ce36c` | Sections 1 to 3 | No gap |
+| Claude session 20 | `3b67e5fc22c8a3a3a31d69fc832ddd976a6b9a74e789b654aceb736cb58aaf08` | Sections 4 to 9 | No gap |
 
 The gap was in the case of singular size in the proof of Theorem 5.2. The tree was written as a union of smaller sets, and the argument did not add the sets with limit index. The sets are now taken from an enumeration of the tree, so that each one is contained in the next. The same reader confirmed the correction. Two readers also asked for small clarifications in Lemma 2.1 and in the recursion in Section 7, which were made.
 
-The published text has SHA-256 `3b67e5fc22c8a3a3a31d69fc832ddd976a6b9a74e789b654aceb736cb58aaf08`. After the last reading, one formula in Lemma 2.2 was moved out of an italic phrase so that GitHub displays it. Nothing else changed.
+The published text has SHA-256 `3b67e5fc22c8a3a3a31d69fc832ddd976a6b9a74e789b654aceb736cb58aaf08`. It differs from the text `42e44474…` only in Lemma 2.2, where a formula was moved out of an italic phrase so that GitHub displays it.
 
-Only one reader checked Sections 4, 5, 6 and 8. Theorem A for cardinals at or above the threshold, Theorem C and the implications between statements 2 to 6 of Theorem A depend on those sections.
+Every section was read by at least two sessions. The last reader took the facts quoted from Krill’s Theorems 1.11 and 5.2 as given. The two readers of Section 9 compared them with his paper.
 
 ## The question
 
