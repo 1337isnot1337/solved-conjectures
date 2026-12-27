@@ -421,6 +421,7 @@ STATUS_LABEL_SLUGS = {
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
     "Diot–Gavoille’s two-path separator question for planar graphs": "two-path-separators",
     "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
+    "Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes": "tree-alpha-fragile-independence-degeneracy",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
     "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",

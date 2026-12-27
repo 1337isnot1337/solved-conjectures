@@ -1562,6 +1562,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | [Problem 24 of the 2024 Barbados workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6) has a positive answer. Every tournament of chromatic number at least four has a vertex with a cyclic triangle among its out-neighbors and another among its in-neighbors. This was known from chromatic number five on and fails at three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/check.py) |
 
+## Independence degeneracy and tree-independence number
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/README.md) | [Conjecture 1.4 of Dallard, Milanič, Munaro and Yang](https://arxiv.org/abs/2506.12424) is true. Every fractionally tree-α-fragile graph class has bounded independence degeneracy. A $`\beta`$-general cover with $`\beta\gt\frac12`$ by sets of tree-independence number at most $`k`$ gives the bound $`\frac{2k(k+1)}{2\beta-1}`$. The answer to Question 7.3 of the same paper is yes. The largest clique cover degeneracy of a $`g`$-map graph lies between $`2+\lfloor\sqrt{2g}\rfloor`$ and $`8+\sqrt{8g}`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/check.py) |
+
 ## Square-complementary graphs
 
 | Result | Scope | Lean status | Evidence |
