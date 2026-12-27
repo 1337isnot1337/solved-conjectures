@@ -3,10 +3,10 @@ import GPTwinProfile
 import GPTwinRotation
 
 /-!
-# A minimum crossing around a clique
+# A minimum crossing around a separated block
 
-If the successor of a lies inside the clique it can see only one
-vertex of the opposite side, the attachment q. The bound on the
+If the successor of a lies inside the block its only possible
+neighbour on the opposite side is the attachment q. The bound on the
 outside capacity excludes that possibility in the shorter case.
 -/
 
@@ -46,8 +46,8 @@ theorem cross_full (m : MissingDegree U t) (path : GapPath U t r X p q)
   omega
 
 /-- A crossing from y would force a complete prefix if y is still
-on the left. If y has entered the clique then a = p and b = q,
-leaving strictly fewer than t vertices outside the clique. -/
+on the left. If y has entered the block then a = p and b = q,
+leaving strictly fewer than t vertices outside the block. -/
 theorem cross_partial (m : MissingDegree U t) (path : GapPath U t r X p q)
     (e : Admissible U t r p q a b) (eq : r a + reverseRank r b + 3 = t)
     (inc : ¬ Clique U (insert a (front r (r a)))) (ay : r a + 1 = r y) :
@@ -66,8 +66,8 @@ theorem cross_partial (m : MissingDegree U t) (path : GapPath U t r X p q)
   · rw [← path.step a, ay] at inc
     exact inc (profile m path (path.short m.sym left (by omega) edge (by omega))).1
   have inside := (path.inside y).mpr (by omega)
-  rcases (path.ear.adj y inside d).mp edge with h | h | h
-  · have := (path.inside d).mp h.1
+  rcases path.ear.adj y inside d edge with h | h | h
+  · have := (path.inside d).mp h
     omega
   · subst d
     omega

@@ -3,10 +3,10 @@ import GPTwinOuter
 import GPTwinRotation
 
 /-!
-# A clique with two attachment vertices and no admissible detour
+# A separated block with no admissible detour
 
 The two outer cliques give the same terminal cases as for a degree-two
-vertex. The required reordering leaves the whole middle clique in place.
+vertex. The required reordering leaves the whole middle block in place.
 -/
 
 namespace GPInterval.Rank.Pair.Gap

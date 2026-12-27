@@ -1,5 +1,17 @@
 # A local palette restriction for the six-color bowtie
 
+For [six nearly equal classes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/SIX.md) with one color per class pair and within each class up to $`o(d^2)`$ exceptions, the sharp bound is $`\Omega(d^4)`$. This covers the six-part pattern of 6l5uar as well as all other such tables.
+
+For [any prescribed color](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/ACTIVE.md), at least $`4d+2`$ vertices belong to a rainbow triangle using it. Thus if there is no rainbow bowtie, at most $`2d-1`$ vertices can realize the ten palettes omitting that color.
+
+The [uniform cut theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/NEARCUT.md) proves the sharp lower bound $`\Omega(d^3)`$ if three colors are used inside the two parts and the other three across, with $`o(d)`$ errors at each vertex uniformly. No pattern of individual colors is required.
+
+The [twelve-part theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/TWELVE.md) gives a sharp order of $`d^3`$ near the balanced twelve-part pattern of 6l5uar. The matching construction also gives a general upper bound of $`O(d^3)`$ on the minimum number of rainbow bowties.
+
+The [cut criterion and construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/CUT.md) give a sharp lower bound in order near a three-color Latin square between two parts, with no additional pattern required inside the parts.
+
+**27 December 2026.** A [further argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/FOUR.md) rules out a vertex with only four palettes in a coloring with no rainbow bowtie. The heavy triples can still be the first row below when additional lighter triples occur.
+
 **Partial result for [issue 1809](https://github.com/1337isnot1337/solved-conjectures/issues/1809).** Give every vertex of a complete graph exactly $d$ neighbors in each of six colors, where $d$ is a positive integer. The graph has $6d+1$ vertices. A rainbow bowtie consists of two triangles sharing exactly one vertex and using all six colors once. This is one case of [Erdős and Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7) and [Erdős 811](https://www.erdosproblems.com/811). The [December 2026 open regimes](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L734-L741) separate it from the case of disjoint triangles.
 
 **Lemma.** Fix a vertex $v$. Write $t(P)$ for the number of rainbow triangles through $v$ with unordered color triple $P$. Call a triple **heavy** when $t(P)\ge6d/5$. If $v$ is not the center of a rainbow bowtie, then, after a permutation of the colors depending on $v$, the heavy triples include all members of at least one row below.

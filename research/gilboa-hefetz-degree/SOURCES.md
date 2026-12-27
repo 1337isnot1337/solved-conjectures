@@ -1,0 +1,36 @@
+# Source and prior work
+
+OpenAI Codex and Cinna Davis, 27 December 2026
+
+## What the comparison asks
+
+Gilboa and Hefetz define $`AR_d`$ and $`AR`$ on [page 1](https://arxiv.org/pdf/1507.07381v1#page=1) of *On degree anti-Ramsey numbers*, [European Journal of Combinatorics 60 (2017), 31–41](https://doi.org/10.1016/j.ejc.2016.09.002). The subscript $`d`$ refers to maximum degree. Their [Section 5, equation (6)](https://arxiv.org/pdf/1507.07381v1#page=11) compares three ways to force a rainbow complete bipartite graph in a proper edge-coloring.
+
+* $`AR_d(K_{s,t})`$ minimizes maximum degree over all finite simple hosts.
+* $`f(s,t)`$ uses balanced complete bipartite hosts $`K_{n,n}`$.
+* $`g(s,t)`$ uses $`K_{s,n}`$.
+
+They give the weak inequalities in that order. On [page 12](https://arxiv.org/pdf/1507.07381v1#page=12) they report no instance of strictness in the first inequality and invite further comparison. The [tracking question](https://github.com/1337isnot1337/solved-conjectures/issues/3104) asks whether strictness occurs. The theorem gives infinitely many affirmative examples. It does not classify all equality cases. No formula for $`AR_d(K_{2,t})`$ is claimed.
+
+## What was already known
+
+* [Alon](https://www.math.tau.ac.il/~nogaa/PDFS/degar3.pdf) studies the degree parameter. A complete forcing host of order $`n`$ always gives an upper bound of $`n-1`$ on that parameter. For $`K_{2,t}`$ the general degeneracy bound of [Gilboa and Hefetz, Theorem 1.1](https://arxiv.org/pdf/1507.07381v1#page=2) gives $`AR(K_{2,t})\le5t`$.
+* [Keevash, Mubayi, Sudakov and Verstraëte, Lemma 2.3](https://mathweb.ucsd.edu/~jverstra/PAPERS/rainbowturan.pdf) and [Cho, Cummings, Defant and Sonneborn, Theorem 2.1](https://arxiv.org/pdf/1412.3066v3) give bipartite forcing bounds. The two-row bound using $`3t-2`$ columns directly yields a forcing clique of order $`3t`$ by reserving two further vertices as rows. In a clique on only $`3t-2`$ vertices there are $`3t-4`$ available columns per row pair.
+* The exact $`f(2,t)`$ for $`t-1`$ a power of three and the ternary construction are due to [Gilboa and Hefetz](https://arxiv.org/pdf/1507.07381v1#page=11). Changing from differences to sums just permutes one side of the bipartite example. The same sum rule gives the lower bound in the complete host.
+* The elementary use of degree-two graphs to analyze two rows is also present in [QingCaiA, Lemma 1](https://github.com/QingCaiA/anti-ramsey-palettes/blob/fb0f174a97426913fd19260d4b13d502cf90ca82/PAPER.md#L19-L23) and in the [Cho width classification](https://github.com/1337isnot1337/solved-conjectures/blob/8aff4938c8c38176d6440d835d53cd3ed75e50a3/results/cho-rainbow-rectangles/PROOF.md). The former takes a multiple of three columns and studies changes in the number of colors on a fixed host. The latter fixes the host to $`K_{m,2m}`$ and the target to $`K_{2,m}`$. In both cases the host or the quantifiers differ.
+* [How many colours does it take to avoid a rainbow square?](https://doi.org/10.5281/zenodo.25135745) and its [source repository](https://github.com/QingCaiA/anti-ramsey-palettes/tree/fb0f174a97426913fd19260d4b13d502cf90ca82) already answer both questions on non-monotonicity at the end of the same Section 5. Those questions are separate. [Prescribed counts](https://doi.org/10.5281/zenodo.25134339) and [completely balanced colorings](https://github.com/QingCaiA/balanced-rainbow-books) impose different constraints. Proper colorings can use arbitrarily many colors, with each color used at most once at any vertex.
+
+The new argument analyzes a deficit of one column from a multiple of three, forces a common palette after merging, and compares row permutations to alternating cycles from pairs of perfect matchings. The resulting complete-host theorem for every $`t\ge3`$ gives both the local threshold on a sequence and the strict comparison.
+
+## Search record
+
+I checked the preprint, journal record, author listings, recent arXiv results and papers citing the work. The [Semantic Scholar](https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.ejc.2016.09.002/citations?fields=title,externalIds,publicationDate,abstract&limit=1000) and [OpenCitations](https://api.opencitations.net/index/v2/citations/doi:10.1016/j.ejc.2016.09.002) records led to [color-class decompositions](https://doi.org/10.3390/math12233665) and [rainbow matchings in complete split graphs](https://doi.org/10.1016/j.ejc.2018.01.010). Neither gives the comparison. I also checked the [related literature search for the width question](https://github.com/1337isnot1337/solved-conjectures/blob/8aff4938c8c38176d6440d835d53cd3ed75e50a3/results/cho-rainbow-rectangles/AUDIT.md).
+
+Searches used Gilboa, Hefetz, the arXiv and journal identifiers, proper edge-colorings, local and degree anti-Ramsey numbers, rainbow bicliques, the two-row and four-column case, Latin rectangles, relative permutation cycles, palette restrictions and thresholds for complete and bipartite hosts. I checked the following sources.
+
+* [DataCite](https://api.datacite.org/dois?query=degree%20anti-Ramsey&page%5Bsize%5D=50), including Zenodo, figshare, ResearchGate and Valency Hub indexing, and Crossref. The search for [rainbow bicliques](https://api.datacite.org/dois?query=rainbow%20biclique&page%5Bsize%5D=50) returned the prescribed-count project above.
+* The Omega Institute problem records, issues and PRs, including [the project at the searched revision](https://github.com/the-omega-institute/trureturing/tree/8ad6bb3e94bb5eb7db407d39bcaff411e14bf398/Problems), [Principia Math](https://github.com/PrincipiaMathOrg/math-solutions/tree/a1b33719539381f690f2658716ce496d796bd7c9), Lee Marshall's releases and results index, Mathlib, formal-conjectures, Open Math Agents, public proof repositories and the Justin Sun Prize. A [rainbow-rectangle hit](https://github.com/lefttosolve2/open-math-agents/pull/358736) concerns the density problem [Erdős 810](https://www.erdosproblems.com/810).
+* Hexagon, Palomar, mathdiscoveries.org, OpenAI's manuscript index, the graph-theory-AI and open-problems-catalog indexes, count-ex-machina, and indexed searches of research forums, aiXiv and public announcements. Palomar's anti-Ramsey item on [Erdős 1105](https://www.erdosproblems.com/1105) concerns paths and cycles.
+* Both project catalogues, result directories, open and closed issues, PRs and concurrent claims. At the claim check the revisions were [main](https://github.com/1337isnot1337/solved-conjectures/tree/3d77bd0374c455a034f3a5ec6a0f449bc0d0e3be) and [research](https://github.com/1337isnot1337/solved-conjectures/tree/5c59d94fc0bfeeede9ce8c7a989a36ac629f3440). The overlapping author-name hits included [the width problem](https://github.com/1337isnot1337/solved-conjectures/issues/3084) and [its publication](https://github.com/1337isnot1337/solved-conjectures/pull/3096).
+
+This bounded search found no earlier solution of the strict comparison or the stated complete-host bound. Some supplementary DataCite requests timed out, Conjectures.io returned 522 and OpenAlex was rate-limited. The Open Math Agents proofs index was truncated. I also checked its separate statement list and live PRs. Search coverage does not establish priority.

@@ -20,7 +20,16 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPDegreeDefs GPClusterEntry GPConnectedTerminal GPFrontRotation GPTransitiveJoins
          GPDegreeProfile GPCrossBase GPCrossTerminal GPDegreeOuter GPDegreeFar GPDegreeFull
          GPTwinDefs GPTwinUpperCore GPTwinUpper GPTwinPath GPTwinRotation GPTwinForce GPTwinTransfer GPTwinGate
-         GPTwinDetour GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall)
+         GPTwinDetour GPMiddleStart GPMiddleReversal GPMiddleForce GPMiddleJoin GPMiddleProfileCore
+         GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall
+         GPMiddleReposition GPMiddle
+         GPMiddleOutside GPPathComponentUpper GPPathComponentPair GPPathComponent
+         GPComponentDefs GPComponentThree GPComponentSource GPComponentTournament GPComponentForce
+         GPComponentSplit GPComponentTripleCount GPComponentTriple GPComponentCliquePath GPComponentClique GPComponentSmall
+         GPDual GPDualFloor GPDualCrossing GPDualClique GPDualJoin GPDualForce GPDualMiddle
+         GPLongContact GPLongCases GPEndSegments GPScatteredDefs GPScatteredGeometry GPScatteredPlacement
+         GPScatteredStart GPScatteredTransfer GPScatteredReach GPScatteredJoin GPScatteredLow GPScatteredNext
+         GPScatteredGrowth GPScatteredHigh GPTwoCut GPLongEnds)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -41,6 +50,12 @@ import GPDegreePath
 import GPTriangleDegree
 import GPDegreeFull
 import GPTwinSmall
+import GPMiddle
+import GPPathComponent
+import GPComponentSmall
+import GPDualMiddle
+import GPTwoCut
+import GPLongEnds
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -425,6 +440,125 @@ example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q 
     (ne : X.Nonempty) (small : X.card ≤ 2)
     (cut : ∀ x ∈ X, ∀ y, U x y → y ∈ X ∨ y = p ∨ y = q) : Interval U :=
   traceable_small_cut_interval U sym loopless path X p q pq px qx ne small cut
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (pq : r p + 1 < r q) (inside : ∀ z, z ∈ X ↔ r p < r z ∧ r z < r q)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (t : ℕ) (lo : 2 ≤ t) (hi : t ≤ cap U (univ \ X)) :
+    ∃ D, Orients U D ∧ score D = t :=
+  separated_middle U sym loopless ord X p q pq inside cut t lo hi
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (left : ∀ z ∈ X, s z = 0 → U p z) (right : ∀ z ∈ X, s z + 1 = X.card → U z q)
+    (t : ℕ) (lo : 2 ≤ t) (hi : t ≤ cap U (univ \ X)) :
+    ∃ D, Orients U D ∧ score D = t :=
+  traceable_block U sym loopless path X p q pq px qx ne cut ord left right t lo hi
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (induced : ∀ z ∈ X, ∀ v ∈ X, U z v → s z + 1 = s v ∨ s v + 1 = s z) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_path_component_spectrum U sym loopless path X p q pq px qx ne cut ord induced t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (induced : ∀ z ∈ X, ∀ v ∈ X, U z v → s z + 1 = s v ∨ s v + 1 = s z) : Interval U :=
+  traceable_path_component_interval U sym loopless path X p q pq px qx ne cut ord induced
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (cl : Pair.Clique U X) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_clique_component_spectrum U sym loopless path X p q pq px qx ne cut cl t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (cl : Pair.Clique U X) : Interval U :=
+  traceable_clique_component_interval U sym loopless path X p q pq px qx ne cut cl
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 3)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_three_cut_spectrum U sym loopless path X p q pq px qx ne small cut t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 3)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q) : Interval U :=
+  traceable_three_cut_interval U sym loopless path X p q pq px qx ne small cut
+
+omit adj in
+example (A B : Finset V) (q : V) (dis : Disjoint A B)
+    (sep : ∀ x ∈ A, ∀ y ∈ B, ¬ U x y) (qa : q ∉ A) (qb : q ∉ B)
+    (left : ContainsP3 U A) (right : ContainsP3 U B)
+    (outside : HasPath U (univ \ insert q (A ∪ B))) (t : ℕ)
+    (lo : Pair.anchoredCap U q (insert q (A ∪ B)) ≤ t)
+    (hi : t ≤ cap U (insert q (A ∪ B))) :
+    ∃ E, Orients U E ∧ score E = t :=
+  Pair.dual_score sym loopless dis sep qa qb left right outside lo hi
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (pq : r p + 1 < r q) (inside : ∀ z, z ∈ X ↔ r p < r z ∧ r z < r q)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (outside : 3 ≤ (univ \ X).card) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  separated_middle_spectrum U sym loopless ord X p q pq inside cut outside t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (left : ∀ z ∈ X, s z = 0 → U p z) (right : ∀ z ∈ X, s z + 1 = X.card → U z q)
+    (outside : 3 ≤ (univ \ X).card) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_block_spectrum U sym loopless path X p q pq px qx ne cut ord left right outside t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (left : ∀ z ∈ X, s z = 0 → U p z) (right : ∀ z ∈ X, s z + 1 = X.card → U z q)
+    (outside : 3 ≤ (univ \ X).card) : Interval U :=
+  traceable_block_interval U sym loopless path X p q pq px qx ne cut ord left right outside
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q)
+    (cut : ∃ C : Set V, ∃ a ∈ (univ.erase p).erase q, ∃ b ∈ (univ.erase p).erase q,
+      a ∈ C ∧ b ∉ C ∧ ∀ x ∈ (univ.erase p).erase q, ∀ y ∈ (univ.erase p).erase q,
+        U x y → (x ∈ C ↔ y ∈ C)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  two_cut_spectrum U sym loopless path p q pq cut t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q)
+    (cut : DisconnectedOn U ((univ.erase p).erase q)) : Interval U :=
+  two_cut_interval U sym loopless path p q pq cut
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (start : r p = 0) (finish : r q + 1 = Fintype.card V)
+    (far : ∀ k ≤ 6, ¬ Walk U k p q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  distant_endpoints_spectrum U sym loopless ord p q start finish far t
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (start : r p = 0) (finish : r q + 1 = Fintype.card V)
+    (far : ∀ k ≤ 6, ¬ Walk U k p q) : Interval U :=
+  distant_endpoints_interval U sym loopless ord p q start finish far
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -436,11 +570,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 90
-test "$(grep -c '^example ' Audit.lean)" -eq 56
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 351
+test "${#modules[@]}" -eq 135
+test "$(grep -c '^example ' Audit.lean)" -eq 72
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 465
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 351
-echo 'Checked 56 conclusions and 351 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 465
+echo 'Checked 72 conclusions and 465 axiom reports.'
 leanchecker -v "${modules[@]}"

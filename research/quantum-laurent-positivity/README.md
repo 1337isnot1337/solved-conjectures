@@ -6,6 +6,8 @@ For any integral compatible quantum seed, expand a cluster monomial in the norma
 
 ## What the reductions give
 
+The [common divisor theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/large-pairings.md) covers all cluster monomials in every seed when the compatibility integers, up to a common scaling, are contained in $`\{1,2,6\}`$ or $`\{1,3,6\}`$ and the normalized exchange pairings have a sufficiently large common divisor. It uses the geometric and scattering inputs specified there. The theorem includes mutation-cyclic examples of rank four with the divisor prime to six.
+
 - [Repeated mutations](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/returns.md). Positivity for an inside word in the smaller rank implies positivity after surrounding it by two mutations at the same unused label. Together with disjoint concatenation this proves positivity for any number of nested pairs without interlacing.
 - [Coefficients near an extreme exponent](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/slices.md). A monomial substitution identifies a specified number of entire coefficient layers. The number is the absolute exchange entry between two directions. This also handles interlacing words $i k U i k$ when the final coupling vanishes or is at least the starting coupling and the intervening path is positive with the two labels frozen.
 - [One step past a return](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/peeling.md). The word $i U i k$ with $U$ avoiding $i$ and $k\ne i$ is positive provided $U$ and $Uk$ are positive after the first mutation with $i$ frozen. This removes the exchange-entry comparison in the previous example. The proof separates two positive sums on a chain of five seeds before transferring the extreme layers.
@@ -52,6 +54,39 @@ For three sinks there is also a [direct calculation of the relations](https://gi
 
 The [hook-length comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hooks.md) gives positivity in this remaining local case for every sufficiently large number of arrows per pair, at each fixed pair of vertex counts. The current operators leave a quotient controlled by symmetric polynomials on two sets of variables. A neighboring representation occurs with a known multiplicity in low degrees. Its contribution there bounds the quotient in all degrees once a finite inequality holds. The threshold depends on the two counts.
 
+The [extension of the comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hook-extension.md) gives an explicit cutoff, a bound after the first relation enters, and two reflections that reduce some larger pairs to smaller ones. The comparison can be inconclusive at small arrow counts.
+
+For [three pairs of vertex counts](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/small-hooks.md) the comparison works for every positive number of arrows. This raises the conditional bound for 1 and 6 to **total frozen degree 58**. A negative coefficient would need at least 49 in the width-one directions and at least 10 in the width-six directions.
+
+The [marked vertex proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/regular.md) removes the geometric assumptions from the large-arrow conclusion at fixed counts. It compares traces at all permutations to the dimension in the middle degrees. Its estimate does not supply the explicit cutoff in the preceding calculation.
+
+The [one-sided estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/one-side.md) allows one multiplicity to vary without bound. With the geometric inputs, fixing either multiplicity leaves at most finitely many exceptional pairs of the other multiplicity and the number of arrows. The [linear estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/uniform.md) allows both to vary. It suffices that the number of arrows be at least an absolute constant times the smaller multiplicity. Neither proof gives a numerical constant.
+
+The [absolute threshold](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/absolute.md) removes even the dependence on the smaller multiplicity. Alternation within each selected part of a cut bounds how much of the cut product can occur at the lowest exponents. This gives simultaneous freedom in five partitions in the lower degrees. At larger degrees a prefix count on one side and a fixed Specht polynomial on the other suffice.
+
+For two arbitrary distinct primes $`p,q`$, an [interval decomposition and coefficient estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/two-primes.md) use Hall's theorem on steps of lengths $`p,q`$. With compatibility integers 1 and $`pq`$ this proves nonnegativity through degree $`2(pq+p+q)-1`$, assuming the scattering and two-alphabet inputs. The preceding results give a stronger bound for six.
+
+## Through total frozen degree 100
+
+For compatibility integers 1 and 6, or a common positive scaling of them, the [finite comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hundred.md) gives **nonnegative Laurent coefficients through total frozen degree 100** under the stated transport, character, duality and numerical hard Lefschetz inputs. This bound applies in every rank, without a bound on the mutation path or a common divisor condition on the pairings. The degree refers to the increase of the principal frozen exponents from the leading term at the expansion seed.
+
+The two intermediate single letters that can invalidate the local sorting rule must cost at least 46 and 55 respectively. There are 28 triples of two multiplicities and one width below those cutoffs after the earlier boundary cases. The hook inequality handles the infinite tails in the arrow count. Of 1,093 cases below those thresholds, reflection and the other inequalities leave 15 distinct reduced cases for exact coefficient calculations. All 15 passed.
+
+To reproduce, put [hn.py](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hn.py) and [hundred.py](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hundred.py) in the same directory. Run the following there with assertions enabled.
+
+```sh
+python3 -B hn.py > hn.log
+python3 -B hundred.py > hundred.log
+sha256sum hn.log hundred.log
+```
+
+On 27 December 2026 the first command compared the full and truncated calculations in 30 cases. It produced identical output with Python integers and with GMP integers. The second command used Python 3.12.3 with the optional gmpy2 2.2.1 acceleration. The SHA-256 hashes of the two outputs in the displayed order were
+
+```text
+057a0c8f48365ddfe5efa249c376bb741145591aa2cc82e5ecf1f09b800ceea3
+86a428e77b2671ff1ad61abf2e45662bb75895af7bbe6819f695032a34281ddc
+```
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -82,6 +117,17 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Cyclic quotient | Three readers checked the chain identities and contraction, the change of basis after localization, depth and the signs in the equivariant Euler characteristic. Assumes the stated stack, cycle and Eilenberg–Zilber inputs | `3e7c01d62b464ca7694024c553b9136c1054a6fc36b4ae4879d5f65ad872668a` |
 | Algebraic two-alphabet formula | Two readers checked the induction without the stack character, the slope filtration, normalizations and signs, assuming the cyclic exactness and grouping argument | `d022b7520e3bd1c1d82e190747779db3b1d2d39a0734d6919f008754e3288c53` |
 | Hook-length comparison | Two readers checked the block Vandermondes, the inclusive cut threshold, the hooks at the smallest sizes and the use of neighboring degrees, assuming the character and Lefschetz inputs | `e09f3d40102397c94043434cfa1001438bb175c7683eeedba38f24ad8a66ab11` |
+| Extension and reflection | Two readers checked the conjugation, parity, ten-block estimate and simplex bounds, assuming the preceding estimates and two-alphabet formula | `2061174e4d0d79b6654b98bc685fd339940f598d48cc622785ffe51af04778d3` |
+| Three small pairs | Independent hand check of the cost minima, coefficients, polynomial comparisons, reflections and degree 58. A separate exact integer calculation checked the listed small coefficients | `6944d8f3a07e27e85cc81e92d6ca1f56075c9087180eca4255fe649f6c3236cb` |
+| Marked vertex | Two readers checked the filtration, independent monomials, nonidentity traces, dimension ratio and low degrees, taking the algebraic formulas as inputs | `ad837466393e666b7fcdc0380a6fb460ddb18fe61f3abad4725a2df99cb59cd8` |
+| One fixed multiplicity | Two readers checked the residual contribution, cut losses, monomial injection, subset count and all logarithmic comparisons under the preceding inputs | `0ec344c80ed93f332cce7b9e20a447d8b0c80bf379abb032c966e29a8d549611` |
+| Linear threshold | Two readers checked the reduction, minimal sink degree projection, prefix rotation and uniform entropy estimates under the preceding inputs | `6c0e1779ff3a585ed8d64b0e2203b3b6d4fd37f2638154a03461647d8d911966` |
+| Absolute threshold | Two readers checked subgroup alternation, the cut inequalities, deletion and reconstruction, the designated weight and both entropy comparisons under the preceding inputs | `ff2ecbcc9ed1d608105ba6640c0ec0deec198f90e8284e25e08efab745886553` |
+| Common divisor theorem | Two readers checked closure, rescaling, compatibility and the mutation-cyclic example, assuming the earlier results, heredity and the stated reddening theorem | `63702c8ba81cb2e8b1434d419ac68f73bf58c81fd862ebcaf183b2ec4b1a7329` |
+| Two primes | Two readers checked the Hall condition and reflected ideal, the two Schur factorizations and all six sorting cases under the stated inputs | `d2cd1fba6595f277658dc0fea6bae26efd050f21634b23f89fd7d8e0e51d1263` |
+| Degree 100 | Two readers checked the degree reductions, slope inversion, cycle formula, integer packing and the extended cutoff, under the earlier inputs | `5f505984c75e78450c73503ead82b0d51a933c88d81fee30cc78e41f154c8527` |
+| Coefficient code | The same two readers checked the recurrence, truncation, shifts, integer operations and optional GMP path | `cbb9f7773ba25c4d0119a303bfe99c4a734faee5edbb18a4c0541759b6b6401c` |
+| Case enumeration | The same two readers checked the screen, reflections, bounds and final comparisons | `6255f5faec4386f514936065f03b6baac2765d10067f1cff2f24c2181d96f675` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 

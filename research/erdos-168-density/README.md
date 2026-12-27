@@ -1,6 +1,8 @@
 # Irrationality in Erdős Problem 168
 
-**Partial results for [issue 1362](https://github.com/1337isnot1337/solved-conjectures/issues/1362).** The irrationality question remains open. The argument below gives a continued fraction criterion for transcendence, proves a denominator bound for the actual density and identifies what happens at almost every nearby ordering slope.
+**Partial results for [issue 1362](https://github.com/1337isnot1337/solved-conjectures/issues/1362).** These notes give continued fraction criteria for transcendence, prove a denominator bound for the actual density and identify what happens at almost every nearby ordering slope.
+
+**Later work, checked 27 December 2026.** Yi Yu's [23 December preprint](https://zenodo.org/records/25554630) claims transcendence of the actual limit, which would also settle irrationality. The [26 December version](https://zenodo.org/records/25646723) credits the [14 December notes](https://github.com/1337isnot1337/solved-conjectures/tree/0751d0ba9a3d990616081fc184827636be71359d/research/erdos-168-density) and treats the remaining continued fraction cases in §§5–9 and Appendices A–D. The author reports AI-assisted checks and no human peer review. This is a record of the external claim. The results below retain their original scope.
 
 Let $F(N)$ be the maximum size of a subset of $`\{1,\ldots,N\}`$ containing no triple $`\{m,2m,3m\}`$. Write
 

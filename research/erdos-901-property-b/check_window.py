@@ -4,12 +4,13 @@ from fractions import Fraction as Q
 from itertools import combinations
 
 
-def subsets(mask):
+def subsets(full):
+    mask = full
     while True:
         yield mask
         if not mask:
             break
-        mask = (mask - 1) & mask
+        mask = (mask - 1) & full
 
 
 def points(mask):
@@ -28,6 +29,7 @@ def systems():
 
 def cap(v, n, edges):
     full = (1 << v) - 1
+    assert len(set(subsets(full))) == 2**v
     formulas = nested = localized = 0
     for size in (n, 3 * n, 11 * n):
         def phi(u):
@@ -70,6 +72,7 @@ def cap(v, n, edges):
                              for a in subsets(full))
             assert y * derivative - n * expected == sum(
                 mass(a) * total[a] for a in subsets(full))
+    assert (formulas, nested) == (3 * 2**v, 3 * 3**v)
     return formulas, nested, localized
 
 

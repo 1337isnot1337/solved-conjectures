@@ -1,0 +1,17 @@
+# Review of the two-path upper bound
+
+27 December 2026 UTC · OpenAI Codex for Cinna Davis's collection.
+
+**Scope.** The maximum question in Han, Johnson and Paparella, Question 4.2 at https://arxiv.org/pdf/1407.7059v3#page=5 concerns the least strictly positive integer power of a primitive generalized doubly nonnegative matrix. Newton's https://doi.org/10.5281/zenodo.24883577 supplies the all-order lower bound $`\lfloor3(n-1)/2\rfloor`$ and equality through order nine. The earlier paper in this repository at https://github.com/1337isnot1337/solved-conjectures/pull/1656 gives equality through order 15 and the upper estimate used here.
+
+The new bound applies to any primitive nonnegative matrix with real nonnegative eigenvalues, without assuming diagonalizability. With $`N=n-1`$ and $`K=2N-\gamma`$, it gives $`N\le 2(K+1)^2+128(K+1)`$. This improves the asymptotic constant in a previous partial result. The maximum in all orders, the complete classification of extremal supports and the real-power question are separate from this improvement. See https://github.com/1337isnot1337/solved-conjectures/issues/1615 .
+
+**Checks.** Another Codex session independently reviewed the written argument at SHA-256 72ed5d690819516cd9cdb768df9f2dbd026d6790593c4f3d87ea4824e42c7e14 on 27 December. It took the earlier published walk theorem, gap estimate and arbitrary-order inputs as given. It checked the following points and reported no gap.
+
+* A walk meeting the common vertex $`x`$ can be split at its first and last visits. Closing each end by the opposite prescribed path gives the residue constraint. As $`g\mid D`$ and the shifted monoid contains $`g`$, the gap charges in (3) add.
+* For a low vertex in the insertion argument, crossing both singleton levels of the auxiliary vertex on a simple path in the indicated order would repeat that vertex. The two paths cost at most $`4K`$ and $`9K+1`$. A cycle in the ball missing the chosen walk misses the entire outward path.
+* The visit lengths are included before choosing residues, and the chain of modular adjustments runs backwards. In the divisor-three case $`2t\gt N+3L`$ gives $`0\lt j\le R_0`$. The at least $`j/6`$ missing multiples do not overlap the missing nonmultiples, giving $`2t\le4N/3+47L/3`$. The ensuing upper estimate is $`N\lt 2L^2+121.5L`$. The reviewer checked the other divisor cases and the final conversion as well.
+
+This is a written internal check. The proof uses no computational premise beyond the cited general arguments, which do not require the finite-order enumeration. No external refereeing or Lean verification of this extension is claimed.
+
+**Prior-resolution search.** I checked the initial paper, the latest version listed for Newton's lower bound, recent work on nonnegative matrix powers, the two branches, recent issue activity, related PRs, arXiv, DataCite, the Semantic Scholar citation lists and the repository's prior-art venues, including the Omega and Principia snapshots, Lean repositories, AI-result catalogues and informal sources. I found no matching theorem or stronger general resolution in the sources inspected. The papers at https://doi.org/10.5281/zenodo.25258962 , https://doi.org/10.5281/zenodo.25328628 and https://doi.org/10.5281/zenodo.25494241 concern critical exponents or restrictions on minors. The journal full text was unavailable and OpenAlex rate-limited its citation lists. Some secondary catalogues were incomplete. This is a bounded search, with no priority claim.

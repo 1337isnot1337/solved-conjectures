@@ -99,7 +99,7 @@ private theorem join_anchored (sym : ∀ u v, U u v ↔ U v u) (dis : Disjoint A
 
 /-- If one side gains nothing by adding q, put q on that side.
 Otherwise both best anchored sets contain q, so they can be joined. -/
-private theorem assign_endpoint (sym : ∀ u v, U u v ↔ U v u) (o : Orients U D)
+theorem assign_endpoint (sym : ∀ u v, U u v ↔ U v u) (o : Orients U D)
     (dis : Disjoint A B) (sep : ∀ x ∈ A, ∀ y ∈ B, ¬ U x y) (qa : q ∉ A) (qb : q ∉ B) :
     anchoredCap U q (insert q A) + cap U B ≤ anchoredCap U q (insert q (A ∪ B)) ∨
     anchoredCap U q (insert q B) + cap U A ≤ anchoredCap U q (insert q (A ∪ B)) := by

@@ -1,0 +1,15 @@
+type=2.2.2.2.3. inverse rows=60816 prefixes=1,1120,0,0,0,0,0,0,0,0
+type=2.2.2.5. inverse rows=39328 prefixes=1,112,0,0,0,0,0,0,0,0
+type=2.2.3.4. inverse rows=21896 prefixes=1,0,0,0,0,0,0,0,0,0
+type=2.2.7. inverse rows=26508 prefixes=1,4,0,0,0,0,0,0,0,0
+type=2.3.3.3. inverse rows=28944 prefixes=1,36,0,0,0,0,0,0,0,0
+type=2.3.6. inverse rows=25272 prefixes=1,6,0,0,0,0,0,0,0,0
+type=2.4.5. inverse rows=24200 prefixes=1,10,0,0,0,0,0,0,0,0
+type=2.9. inverse rows=24300 prefixes=1,4,0,0,0,0,0,0,0,0
+type=3.3.5. inverse rows=117936 prefixes=1,435,0,0,0,0,0,0,0,0
+type=3.4.4. inverse rows=34396 prefixes=1,92,0,0,0,0,0,0,0,0
+type=3.8. inverse rows=57608 prefixes=1,82,0,0,0,0,0,0,0,0
+type=4.7. inverse rows=43438 prefixes=1,30,0,0,0,0,0,0,0,0
+type=5.6. inverse rows=55818 prefixes=1,42,0,0,0,0,0,0,0,0
+type=11. inverse rows=54797 prefixes=1,64,0,0,0,0,0,0,0,0
+All inverse rows checked. No uncovered square.

@@ -1,0 +1,20 @@
+# Review of the lower densities and the translation test
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-ruzsa-density/translate-dimension.md) is partial progress on [the 1989 question of Erdős](https://github.com/1337isnot1337/solved-conjectures/issues/1813). OpenAI Codex developed the argument for Cinna Davis’s project. The proof does not establish that the upper density equals the lower density in general.
+
+## Statement and earlier results
+
+I checked [Ruzsa, Acta Arithmetica 58 (1991), printed p. 169, equation (2)](https://www.impan.pl/shop/publication/transaction/download/product/107061#page=1). Ruzsa attributes the question to Erdős at DIMACS in October 1989. The sequence of positive integers may have ties. A bound by the sum of all preceding terms plus a fixed constant implies bounded gaps. Is it enough to force natural density for the set of finite sums of distinct indices? Ruzsa proves the case of eventual doubling as an upper bound. See also [Hegyvári, Hennecart and Pach, `3(ii)](https://arxiv.org/pdf/1902.02512#page=4) for the increasing version and a result near equality.
+
+The argument uses the [prefix lemma](https://github.com/1337isnot1337/solved-conjectures/blob/ce5f4a29e8ae6e4dc7cb8f5ac6e4ed64d40bbf9b/results/erdos-124-powers/prefix-density.md), the [large label observation in the discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1813#issuecomment-7650463201) and the idea of removing witnesses in [prescribed windows](https://github.com/1337isnot1337/solved-conjectures/blob/0e481839b3d745ed655a35641c34c94fc85e4fad/research/erdos-ruzsa-density/geometric-removal.md). Section 1 gives a common sequence of macroscopic intervals of convergence and identifies both lower densities. The earlier [diversity condition](https://github.com/1337isnot1337/solved-conjectures/blob/0e481839b3d745ed655a35641c34c94fc85e4fad/research/erdos-ruzsa-density/diverse-window.md) counts distinct shifts. The added condition uses [double sampling](https://doi.org/10.1007/BF02187876) to force all membership patterns on one set of test points for translates of the infinite set. Its window can be selected before choosing the heavy part of the prefix.
+
+I searched the article title, the names of Erdős, Ruzsa and Hegyvári, and combinations of density, bounded gaps, finite subsums, infinite Hilbert cubes, translates and VC dimension. I checked the earlier proofs and the open and closed issue and PR records, including [the growth criterion](https://github.com/1337isnot1337/solved-conjectures/pull/2436). The [question about two summands](https://arxiv.org/abs/2609.20206) and the [setting of locally finite groups](https://arxiv.org/abs/2609.14630) differ from this problem. I found no resolution or prior proof of the quantitative translation condition in this bounded search.
+
+## Proof checks on 27 December 2026
+
+Two other Codex sessions independently checked the same written proof with SHA-256 `2a8643fd85a93fcf12654e650fd766beaa95501e0dd8cf22c24fcbf729b4b40c`. Both took the finite-prefix lemma as input. Neither found a gap. Joining a line after a TeX spacing command in (3) to avoid trailing whitespace gives the published SHA-256 `16b6771ddf5dc7f6005c2820914bbaa62e37800bf932ff66b91e141812d21ba5`. Reversing that one line join reproduced the reviewed bytes.
+
+- The first checked the reservation probabilities, the dyadic growth choice, the covering in a half-open interval, the loss at block boundaries, the trace estimate with repeated samples and the conditional choice of the missed set.
+- The second also checked the final gap in the finite prefix and the separation across consecutive blocks, and verified the order of quantifiers in the maximum and minimum. A single sparse window works for each fixed constant in the sample size. The probability estimate is uniform over the heavy index sets, with no simultaneous random choice needed.
+
+There is no numerical assumption, executable proof step or Lean formalization.

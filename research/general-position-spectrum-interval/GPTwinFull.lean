@@ -16,36 +16,6 @@ open Finset
 variable {V : Type*} [Fintype V] [DecidableEq V] {U : Arcs V} {X : Finset V}
   {p q : V} {r : V → ℕ} {t : ℕ}
 
-private theorem ear_cut (sym : ∀ u v, U u v ↔ U v u) (ear : Ear U X p q)
-    (ne : X.Nonempty) (out : 3 ≤ (univ \ X).card) :
-    DisconnectedOn U ((univ.erase p).erase q) := by
-  obtain ⟨x, hx⟩ := ne
-  obtain ⟨z, hz, zp, zq⟩ : ∃ z, z ∉ X ∧ z ≠ p ∧ z ≠ q := by
-    by_contra! h
-    have sub : univ \ X ⊆ ({p,q} : Finset V) := by
-      intro z hz
-      by_cases zp : z = p
-      · simp [zp]
-      exact mem_insert_of_mem (mem_singleton.mpr (h z (mem_sdiff.mp hz).2 zp))
-    have := (card_le_card sub).trans_eq (card_pair ear.pq)
-    omega
-  have xp : x ≠ p := fun eq => ear.px (eq ▸ hx)
-  have xq : x ≠ q := fun eq => ear.qx (eq ▸ hx)
-  refine ⟨↑X, x, by simp [xp, xq], z, by simp [zp, zq], hx, hz, ?_⟩
-  have stay (a b : V) (ha : a ∈ X) (hb : b ∈ (univ.erase p).erase q) (e : U a b) :
-      b ∈ X := by
-    simp only [mem_erase] at hb
-    exact ((ear.adj _ ha _).mp e).elim And.left (fun h => (h.elim hb.2.1 hb.1).elim)
-  exact fun a ha b hb e => ⟨fun h => stay _ _ h hb e, fun h => stay _ _ h ha ((sym a b).mp e)⟩
-
-private theorem not_first (m : MissingDegree U t) (ear : Ear U X p q) (ne : X.Nonempty)
-    (high : t ≤ cap U (univ \ X)) (ord : PathOrder U univ r) : r p ≠ 0 := by
-  have := high.trans (capacity_le_card U _)
-  have := m.low
-  intro zero
-  exact m.miss ((endpoint_cut_spectrum U m.sym m.loopless ord q p zero
-    (ear_cut m.sym ear ne (by omega)) t).mpr ⟨by omega, m.high.le⟩)
-
 omit [DecidableEq V] in
 /-- Membership propagates back along an interval, provided no attachment
 is the predecessor of a clique vertex in that interval. -/
@@ -80,8 +50,8 @@ private theorem turn_ear (m : MissingDegree U t) (ear : Ear U X p q)
     have alt := turn_prefix m.sym ord first (ear.cl x hx w hw xw)
     have zero : (if r v < r w then r w - 1 - r v else r v) = 0 := by split <;> omega
     rcases att with rfl | rfl
-    · exact not_first m ear ⟨x,hx⟩ high alt zero
-    · exact not_first m ear.rev ⟨x,hx⟩ high alt zero
+    · exact Boundary.not_first m (Boundary.of_ear ear) ⟨x,hx⟩ high alt zero
+    · exact Boundary.not_first m (Boundary.of_ear ear.rev) ⟨x,hx⟩ high alt zero
   refine ⟨_, turn_prefix m.sym ord first ((ear.adj x hx _).mpr (.inr (.inr rfl))), ?_⟩
   intro z hz
   have := below z hz
@@ -125,7 +95,7 @@ private theorem position (m : MissingDegree U t) (ear : Ear U X p q)
     exact ⟨left z hz, by omega⟩
   obtain ⟨x, hx⟩ := ne
   have := bound x hx
-  refine ⟨ord, ear, by omega, ?_, ?_, high⟩
+  refine ⟨ord, Boundary.of_ear ear, by omega, ?_, ?_, high⟩
   · intro z
     refine ⟨bound z, fun ⟨pz,zq⟩ => ?_⟩
     rcases le_total (r z) (r x) with h | h
@@ -138,8 +108,8 @@ private theorem position (m : MissingDegree U t) (ear : Ear U X p q)
     unfold reverseRank at lo step hi
     rcases att with rfl | rfl <;> omega
   intro _
-  have := not_first m ear ⟨x,hx⟩ high ord
-  have := not_first m ear.rev ⟨x,hx⟩ high rev
+  have := Boundary.not_first m (Boundary.of_ear ear) ⟨x,hx⟩ high ord
+  have := Boundary.not_first m (Boundary.of_ear ear.rev) ⟨x,hx⟩ high rev
   omega
 
 /-- The endpoint theorem and at most one prefix reversal put the clique
@@ -165,7 +135,7 @@ theorem reposition (m : MissingDegree U t) (ear : Ear U X p q)
 
 /-- Minimize the strict outer length among all admissible crossings.
 The path may be reversed and its ends reordered. -/
-private theorem no_gap (m : MissingDegree U t) (path : GapPath U t r X p q) : False := by
+theorem no_gap (m : MissingDegree U t) (path : GapPath U t r X p q) : False := by
   classical
   apply far_impossible m path
   intro s Y u v z w good edge

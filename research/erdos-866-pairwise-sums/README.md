@@ -188,3 +188,13 @@ lies in $[1,\lceil N/2\rceil]$ and has size at most $F_5(\lceil N/2\rceil)$. Oth
 The middle two terms are bounded above by an absolute constant. For the first case of (2), use [Koch, Theorem 3](https://doi.org/10.5281/zenodo.24543678), or the [later cubic-field construction of mnn31](https://github.com/google-deepmind/formal-conjectures/pull/9000) giving $T_7(N)\gg N^{2/3}$ for both choices of $D$. An extremal $A$ has $|A|-N=T_7(N)-1$, so for large $N$ it cannot be in the first case. Increasing the constant handles smaller $N$.
 
 This finishes the reduction. The proof also shows that an extremal $A$ misses only $O(\log(2N))$ odd numbers and contains only $O(\log(2N))$ even numbers in the minority residue class modulo four. Indeed, the lower bound and the last inequality force $m/2\le O((m+1)^{31/32})+O(\log(2N))$, and then (2) applies.
+
+## Further work on the order
+
+A [packing argument with translated triples](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/triples.md) bounds the product of the number of translated squares and the number of translates of three of their corners. It reduces an improvement of the upper exponent at seven to a lower estimate for the number of three-dimensional cubes with one vertex omitted. That lower estimate is open here. See the [comparison with Koch and earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/triples-sources.md).
+
+Session 22 independently checked the packing argument and its conditional implication at SHA-256 `e3a8fe00795ddff4cef7db3ff0fd8db1071c0ccaf5479de5d4792505edeb9121`. This internal review assumes the existing threshold comparison. It makes no claim on the missing inequality.
+
+The [projection estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/bessel.md) applies the packing argument one intersection earlier than Koch's December proof. It replaces $`(19/20)2^{-1/4}`$ by $`789/1000`$ in the upper bound for $`F_5(n)/n^{7/8}`$ in the limit superior, with a corresponding improvement for all fixed $`r\ge5`$ and integer roots. This estimate is unconditional and leaves the exponent unchanged.
+
+Session 22 independently checked SHA-256 `641e9ed996ac0d22fd0c235ae7be631f9b8c9f52a61f04d8befc351e11257aa5` against Koch's Lemma 4, including the uniform estimates for long shifts, projection, averaging, and numerical comparisons. The review assumed the cited comparisons between thresholds and average sets. It was a mathematical review within this project.

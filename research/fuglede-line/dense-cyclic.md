@@ -2,6 +2,8 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · <https://github.com/1337isnot1337/solved-conjectures/issues/3037>
 
+**Priority correction, 27 December 2026.** [Ali Uyar, condition (5), Lemmas 2–6 and Proposition 7](https://zenodo.org/records/25109611/files/fuglede-cyclic-groups-pnm-lean4.pdf) already gives the odd-prime reduction under exactly $`h\lt ps`$, including the matching of the two lists and the transfer of a common complement. The present historical argument predates our identification of this overlap. The [consolidated proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fuglede-line/complement.md) uses the prior proposition directly. See also the [issue correction](https://github.com/1337isnot1337/solved-conjectures/issues/3037#issuecomment-8112196562).
+
 Let $`A,B\subseteq\mathbb Z_N`$ be nonempty sets of the same size $`m`$. They form a **spectral pair** if their character matrix $`M=(\exp(2\pi ixy/N))_{x\in A,y\in B}`$ satisfies $`MM^*=m I`$. A **common complement** for $`B`$ is a set $`D\subseteq\mathbb Z_N`$ such that every element of $`\mathbb Z_N`$ has exactly one representation as $`x+d`$ with $`x\in A`$ and $`d\in D`$, for every spectral partner $`A`$ of $`B`$.
 
 **Theorem.** Write $`R=N/m`$. We have the following two conclusions for arbitrary cyclic groups.

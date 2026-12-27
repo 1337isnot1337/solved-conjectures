@@ -10,7 +10,23 @@ The [prime-length argument](prime-windows.md) bounds the total length of disjoin
 
 The [rounded exponential construction](short-lengths.md) shows why controlling only the short lengths presents a difficulty. At a fixed positive density one can avoid all collisions between lengths through a constant times the square root of $`\log N/\log\log N`$, or even a constant times $`\log N`$ along a subsequence. [Exact examples and longer collisions](check_short.py).
 
-## A lower bound beyond the square-root scale
+## A power lower bound
+
+The [array construction](https://github.com/1337isnot1337/solved-conjectures/blob/c4a56f7c150c7a3f3c3d67314a3d5106be860de2/research/erdos-357-distinct-consecutive-sums/power-bound.md) gives, for some absolute $`c>0`$ and all sufficiently large $`N`$,
+
+```math
+ f(N)\ge cN^{2/3}.
+```
+
+Two modular parabolas separate differences in an array of marks. Trimming the beginning and end of each row lets the gaps increase across joins. The [extension after a fixed valid beginning](https://github.com/1337isnot1337/solved-conjectures/blob/56b1967c25fb35aabf90af6da753ffc90060c184/research/erdos-357-distinct-consecutive-sums/power-prefix.md) gives an infinite sequence with $`a_n=O(n^{3/2})`$ along a subsequence. Whether $`f(N)=o(N)`$ remains open.
+
+[Sources, internal reviews and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-357-distinct-consecutive-sums/power-review.md)
+
+Two restrictions explain a limitation of this proof. Under the linear approximation in the [array note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-357-distinct-consecutive-sums/power-limit.md), testing entire columns before cutting the rows bounds the final length by $`O_C(N^{3/4})`$. For [quadratic row offsets modulo any integer above a fixed threshold](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-357-distinct-consecutive-sums/power-quadratic-limit.md), this improves to $`O_C(N^{2/3})`$. This matches the construction within that class. Neither is an upper bound for general lists.
+
+Session 03 checked the general array restriction at SHA-256 `9a91be925fa8b028edc2f9b0b92818fce88dd7c956c20ca25c4b66b27076b93b`, including full-width joins, the two averages and the modular restriction. The same session independently checked the sharper result at SHA-256 `2e549cc7f63adc7658d94e03012f31cbc5cd40a1efeff95670531aca65c2d367`, covering both moduli ranges, both applications of the counting estimate and the comparison of the averages. These are internal written reviews.
+
+## The earlier matching bound
 
 The [finite proof](lower.md) gives, for some absolute positive constant $`c`$ and all sufficiently large $`N`$,
 

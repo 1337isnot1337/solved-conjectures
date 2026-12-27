@@ -2,7 +2,27 @@
 
 [Erdős #84](https://www.erdosproblems.com/84) · [Issue #820](https://github.com/1337isnot1337/solved-conjectures/issues/820).
 
-**Status:** the lower-limit assertion $`f(n)/2^{n/2}\to\infty`$ remains open. The first assertion $`f(n)=o(2^n)`$ is [Verstraëte's theorem](https://mathweb.ucsd.edu/~jverstra/numcyc.pdf), strengthened by [Nenadov](https://arxiv.org/abs/2501.09904). [Botsford](https://zenodo.org/records/22966207) gives a constant-factor lower bound, not divergence. This note proves an exact obstruction for *all widths* of his zero-extra-vertex tile construction, including any final tile with the same terminal-path condition. It does not bound general cycle sets.
+**Status:** the lower-limit assertion $`f(n)/2^{n/2}\to\infty`$ remains open. The first assertion $`f(n)=o(2^n)`$ is [Verstraëte's theorem](https://mathweb.ucsd.edu/~jverstra/numcyc.pdf), strengthened by [Nenadov](https://arxiv.org/abs/2501.09904). [Botsford](https://zenodo.org/records/22966207) gives a constant-factor lower bound, not divergence. The tile analysis below proves an exact obstruction for *all widths* of his zero-extra-vertex tile construction, including any final tile with the same terminal-path condition. That obstruction only applies to this construction.
+
+## A power gain over the square root, 27 December 2026
+
+For every fixed $`\theta\lt 1/\alpha`$, with $`\alpha=1.67513\ldots`$ the root of $`x^3-4x+2=0`$ in $`(1,2)`$, and for all sufficiently large $`n`$, we have
+
+```math
+ f(n)\le 2^{n-n^\theta}.
+```
+
+One may take $`\theta=0.5969`$. The [counting argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/POWER.md) applies the Katz–Tao theorem on projections to lengths that admit many independent shortenings. A [bound on the number of vertices incident with extra edges](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/ENDPOINTS.md) and a [thinning lemma for isolated cycle lengths](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/THINNING.md) give a short description that forbids many patterns. See the [source comparison and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/POWER-REVIEW.md). This strengthens the upper estimate. Divergence of the ratio in Erdős 84 remains open.
+
+## A square-root saving for unrestricted graphs, 27 December 2026
+
+For the number $`f(n)`$ of distinct sets of simple cycle lengths of $`n`$-vertex graphs, we prove
+
+```math
+ f(n)\le 2^{n-\Omega(\sqrt n)}.
+```
+
+The [global argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/SQUARE-ROOT.md) pairs collections of replacements on disjoint intervals of a long cycle. The [cut lemma](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/CUT.md) encodes links at a common cut by short coordinate lists. Together they remove the logarithmic loss discussed in [Nenadov, Section 6](https://arxiv.org/html/2501.09904v2#S6). The [Hamiltonian covering bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/WEIGHT.md) attains the sharp exponent for Lemma 4.2 throughout its stated range. See the [source comparison and written reviews](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-84-cycle-sets/SQUARE-ROOT-REVIEW.md). The lower-limit question remains open.
 
 ## Boundary counts, 11 December 2026
 

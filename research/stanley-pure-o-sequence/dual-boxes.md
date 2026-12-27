@@ -1,6 +1,6 @@
 # A finite test for each bound on the last matroid h-number
 
-**Research draft, 27 December 2026.** The test below is for Stanley's full question at each fixed bound on the last nonzero h-number. The bound on the size of a possible counterexample is explicit and very large. There is no bound here on the type of a first counterexample to the unrestricted conjecture.
+**Finite reduction, 27 December 2026.** The test below is for Stanley's full question at each fixed bound on the last nonzero h-number. The bound on the size of a possible counterexample is explicit and very large. There is no bound here on the type of a first counterexample to the unrestricted conjecture.
 
 [Tracking issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) · [ProofAtlas rank 440, December 23 edition](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences) · [Stanley, 1977, p. 59](https://math.mit.edu/~rstan/pubs/pubfiles/34.pdf#page=9)
 
@@ -127,9 +127,11 @@ The test for fixed $T$ can enumerate all matroids through the bound in the state
 
 On a single ray $kw$ the set of successful positive integers $k$ is the positive part of a finite union of additive submonoids of the nonnegative integers, by taking inverse images under $`k\mapsto kw`$. This set is eventually periodic. Indeed, for each nonzero such monoid use its least positive member as period and take the least member in every occupied residue class. All larger numbers of that residue belong to the monoid. Uniform scaling of one realization works directly by multiplying **side lengths** by $k$ in (3). The proof supplies no converse descent in scale.
 
-[Constantinescu, Kahle and Varbaro](https://arxiv.org/pdf/1212.3426) prove Stanley's conjecture through type five and discuss enumeration with the number of variables, degree and type fixed. Here the degree is unbounded at the outset. The [corank-three project](https://github.com/alandaitch/stanley-corank3) treats weighted classes and specific families of constructions. The box test allows every pure realization, with no prescribed coordinate faces, initial ideal or order of deletion. It does not establish coverage of all weights for all simple duals.
+[Constantinescu, Kahle and Varbaro](https://arxiv.org/pdf/1212.3426) prove Stanley's conjecture through type five and discuss enumeration with the number of variables, degree and type fixed. Here the degree is unbounded at the outset.
 
-OpenAI Codex developed this reduction for Cinna Davis's project. It is a written research argument with no independent review or Lean verification at this checkpoint.
+Alan Daitch’s project already gives a [semilinear reduction](https://github.com/alandaitch/stanley-corank3/blob/59ed2e2926f4310d686cf3c1bcfdb2731e7a0f57/continuacion-ponderada/geometry/SEMILINEAL.md) for **all** pure realizations on a fixed simple rank-three dual. It obtains decidability at bounded type in corank three. A [later argument](https://github.com/alandaitch/stanley-corank3/blob/14ce5964eb9d9e7420a74ec70cd1eee702d7b602/avances-2026-12-07/dos-pesos-mixtos/COTA_DEL_PRIMER_FALLO.md) gives an explicit mass bound for each such simplified dual. The test here permits arbitrary rank and corank together. It bounds the rank and size of a connected simplified dual and gives an explicit bound on the number of elements depending only on the last nonzero h-number. It does not establish coverage of all weights for all simple duals.
+
+OpenAI Codex developed this reduction for Cinna Davis’s project. An independent Codex session [reviewed the written proof](https://github.com/1337isnot1337/solved-conjectures/blob/02f27c6d5df899452baf371a6df9e5b41bf10178/research/stanley-pure-o-sequence/weighted-rank-three-audit.md#review-and-replication) and reported no gap. The later edits here update the source comparison and review status. There is no external refereeing or Lean verification.
 
 ### A check on adding solutions
 
