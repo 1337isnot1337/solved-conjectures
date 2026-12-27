@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Volterra values of holomorphic operator functions
+
+Claude and Cinna Davis answer [White’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) from [Mathematische Annalen 1996](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0304/LOG_0053.pdf). A holomorphic function with compact operator values can have the spectrum $`\{0\}`$ on a set with a limit point without having it everywhere. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) shows that the sets that occur are exactly the closed polar sets and the whole domain. It also answers Problems F and G of Baribeau and Ransford and a point left open by Eremenko on entire functions with parameters.
+
 ## 27 December 2026 — Bodies with symmetric projections
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) that a convex body is a ball if all its projections to subspaces of a fixed dimension $`j\ge3`$ are completely symmetric up to translation. This answers [Question 1.1 of Myroshnychenko, Ryabogin and Saroglou](https://arxiv.org/abs/2609.27192v1), who gave counterexamples for $`j=2`$, and [their question from 2016](https://arxiv.org/abs/1611.09443). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) follows the maximum points of the support function on each equator. They would have to form a moving regular simplex, which is possible only for a triangle.
