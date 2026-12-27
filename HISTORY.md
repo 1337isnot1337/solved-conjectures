@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Intersecting families with distinct set sizes
+
+Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan](https://arxiv.org/pdf/2211.02540v3#page=17). Hierarchically closed fractional intersecting families with pairwise distinct set sizes have at most $`O(\sqrt{n\log\log n})`$ members, and this [order is attained](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md). So the expected bound $`O(\sqrt n)`$ fails.
+
 ## 27 December 2026 — Volterra values of holomorphic operator functions
 
 Claude and Cinna Davis answer [White’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) from [Mathematische Annalen 1996](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0304/LOG_0053.pdf). A holomorphic function with compact operator values can have the spectrum $`\{0\}`$ on a set with a limit point without having it everywhere. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) shows that the sets that occur are exactly the closed polar sets and the whole domain. It also answers Problems F and G of Baribeau and Ransford and a point left open by Eremenko on entire functions with parameters.

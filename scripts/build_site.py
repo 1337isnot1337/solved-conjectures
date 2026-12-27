@@ -477,6 +477,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
     "Aougab–Souto’s conjecture on the number of curve types": "curve-type-growth",
     "Parlier on the entropy of curves with bounded self-intersection": "geodesic-intersection-entropy",
+    "Balachandran and coauthors on intersecting families with distinct set sizes": "distinct-size-fractional-families",
     "Balachandran–Mathew–Mishra’s linear rank question": "tournament-rank",
     "Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs": "non-homotopic-multigraph-growth",
     "Baader–Jörg–Kosanović on the growth of sparse curve systems": "sparse-curve-systems",
