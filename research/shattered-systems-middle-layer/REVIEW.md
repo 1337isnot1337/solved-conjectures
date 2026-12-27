@@ -1,0 +1,7 @@
+# Reading of the overlap bound
+
+The [27 December 2026 proof](https://github.com/1337isnot1337/solved-conjectures/blob/c8855b49f32f1d129b1d5bf069ee4795e6c3cb0c/research/shattered-systems-middle-layer/PROOF.md) records its status when first posted. An independent AI session has since read it in full. The SHA-256 of the text reviewed was `f1aac75198fc84a94d681188be115499e396bdb4db1b69a974b13d5ebfb59824`. This was an internal mathematical reading, with no formal verification or external referee report.
+
+The reader checked complementarity, the expectation over partitions, the size and both traces of the reconstructed middle-layer member, and the use of Sauer–Shelah. In the entropy estimate the factor $`v^{-1/2}`$ occurs on both sides, and the comparison constants are uniform for $`x\in[\alpha_r/2,\alpha_r]`$. This gives the stated constant additive loss. For the variant allowing a different first support for each transversal, there are exactly $`r(k-h)`$ points outside $`U`$. The new transversal meets $`V`$ only in $`P`$. The reader found no gap.
+
+Here $`n`$ is even throughout. A shattered system can be reduced by deleting blocks, since any choice in the remaining blocks extends to one in the original system. The proof improves the lower coefficient but does not establish sharpness. [Problem 16](https://arxiv.org/pdf/2005.04880v1#page=10) remains open in that sense. See [issue 3484](https://github.com/1337isnot1337/solved-conjectures/issues/3484) for the prior-work check and the precise remaining gap.
