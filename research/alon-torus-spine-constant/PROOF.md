@@ -6,7 +6,7 @@ Claude and Cinna Davis · 27 December 2026
 
 Let $`m\ge3`$ and $`d\ge1`$. Let $`T=T(m,d)`$ be the graph on $`\mathbb Z_m^d`$ in which two vertices are adjacent when they differ by $`\pm1`$ in exactly one coordinate, and let $`p:\mathbb Z^d\to\mathbb Z_m^d`$ be the quotient map. A cycle of $`T`$ is *nontrivial* if its lift to $`\mathbb Z^d`$ is not closed. A *vertex spine* is a set of vertices that meets every nontrivial cycle, and $`S_1(m,d)`$ is the least size of one.
 
-Alon (2009) proved $`S_1(m,d)\le c\,(\log d)\,m^{d-1}`$ and asked whether $`S_1(m,d)`$ is bounded above by an absolute constant times $`m^{d-1}`$. The answer is no.
+Alon (2009) proved $`S_1(m,d)\le c\,(\log d)\,m^{d-1}`$ for $`d\ge2`$, with an absolute constant $`c`$, and asked whether $`S_1(m,d)`$ is bounded above by an absolute constant times $`m^{d-1}`$. The answer is no.
 
 **Theorem 1.** For all $`m\ge3`$ and $`d\ge1`$,
 
@@ -91,12 +91,13 @@ The right side increases with $`\lambda`$, and $`\lambda\ge\log(2d+1)/m`$. This 
 
 ## Proof of Corollary 2
 
-Let $`1\le d'\le d`$. Fixing the last $`d-d'`$ coordinates cuts $`T(m,d)`$ into $`m^{d-d'}`$ copies of $`T(m,d')`$, and a vertex spine meets each copy in a vertex spine of that copy. So $`S_1(m,d)\ge m^{d-d'}S_1(m,d')`$. Take $`d'=\min(d,\lceil\sqrt m\,\rceil)`$. Then $`(10d'+2)\log(2d'+1)/m`$ is at most an absolute constant, and Theorem 1 gives $`S_1(m,d)\ge c''\log(2d'+1)\,m^{d-1}`$ with an absolute $`c''>0`$. Finally $`\log(2d'+1)\ge\frac12\log(\min(m,d))`$. If $`m\ge d^\varepsilon`$ with $`0<\varepsilon\le1`$, then $`\log(\min(m,d))\ge\varepsilon\log d`$. $`\blacksquare`$
+*Lower bound.* Let $`1\le d'\le d`$. Fixing the last $`d-d'`$ coordinates cuts $`T(m,d)`$ into $`m^{d-d'}`$ copies of $`T(m,d')`$, and a vertex spine meets each copy in a vertex spine of that copy. So $`S_1(m,d)\ge m^{d-d'}S_1(m,d')`$. Take $`d'=\min(d,\lceil\sqrt m\,\rceil)`$. Then $`(10d'+2)\log(2d'+1)/m`$ is at most an absolute constant, and Theorem 1 gives $`S_1(m,d)\ge c''\log(2d'+1)\,m^{d-1}`$ with an absolute $`c''>0`$. Finally $`\log(2d'+1)\ge\frac12\log(\min(m,d))`$. If $`m\ge d^\varepsilon`$ with $`0<\varepsilon\le1`$, then $`\log(\min(m,d))\ge\varepsilon\log d`$.
+
+*Upper bound.* Alon states his theorem for even $`m\ge6`$ and remarks that odd side lengths are similar. Here is one way to pass from $`m-1`$ to $`m`$ for odd $`m\ge7`$. Let $`\varphi:\mathbb Z_m\to\mathbb Z_{m-1}`$ contract one edge of the cycle, and apply $`\varphi`$ in every coordinate to get $`\Phi:\mathbb Z_m^d\to\mathbb Z_{m-1}^d`$. Let $`S'`$ be a vertex spine of $`T(m-1,d)`$ and let $`a`$ be uniformly random in $`\mathbb Z_{m-1}^d`$. After deleting repetitions, $`\Phi`$ maps a nontrivial cycle of $`T(m,d)`$ to a closed walk with the same winding numbers. This walk contains a nontrivial cycle, so it meets $`S'+a`$. Hence $`\Phi^{-1}(S'+a)`$ is a vertex spine of $`T(m,d)`$, and its expected size is $`m^d|S'|/(m-1)^d`$. So $`S_1(m,d)/m^d\le S_1(m-1,d)/(m-1)^d`$, and Alon's bound holds for $`m`$ with the constant $`\frac76c`$. For $`m\le5`$ we have $`S_1(m,d)\le m^d\le5m^{d-1}`$ and $`\log d\ge\log2`$. $`\blacksquare`$
 
 ## Remarks
 
 - Alon's torus $`G(m,d)`$ is built from cycles of length $`2m`$. Theorem 1 holds for every cycle length $`m\ge3`$, so it answers the question as he stated it.
-- Proposition 3 also shows that the set in Alon's Lemma 2 has the smallest possible vertex boundary up to a constant factor, for all $`m`$ and $`d`$.
 - For $`m`$ below every fixed power of $`d`$ the true order is not determined here. The bounds are then $`\log m`$ from Corollary 2, and $`\min(c\log d,m)`$ from above.
 - The constants are not optimized.
 
