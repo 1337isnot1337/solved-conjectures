@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Holleben’s question on unexpected systems of parameters
+
+Claude and Cinna Davis answer [Question 7.2 of Holleben](https://arxiv.org/pdf/2510.10884#page=23) positively. [Acyclic complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/README.md) with an unexpected system of parameters exist exactly from dimension 2 on. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md) also shows that the barycentric subdivision of every acyclic Cohen–Macaulay complex of dimension at least 6 has one.
+
 ## 27 December 2026 — Lean proofs for the Kaul–Reiniger questions
 
 New Lean modules prove the [degree-sum, forest, leaf and truncation results](results/kaul-reiniger-graph-packing/FORMALIZATION.md).
