@@ -1,20 +1,12 @@
-# First differences of Gorenstein Hilbert functions in four variables
+# The Stanley–Iarrobino property in codimension four
 
 OpenAI Codex and Cinna Davis, 27 December 2026
 
-Research draft for [the codimension-four SI question](https://github.com/1337isnot1337/solved-conjectures/issues/3189). This is a partial result. It leaves open the case of high socle degree and high initial degree together.
+Candidate proof for [the codimension-four question](https://github.com/1337isnot1337/solved-conjectures/issues/3189). Independent review is pending.
 
-Let $`A=S/I`$ be standard graded Artinian Gorenstein of socle degree $`e`$ over a field of characteristic zero, where $`S`$ is a polynomial ring in four variables and $`I_1=0`$. Write $`h_j=\dim A_j`$, $`h_{-1}=0`$, $`D_j=h_j-h_{j-1}`$ and $`m=\lfloor e/2\rfloor`$. The initial degree $`\alpha`$ is the least degree of a nonzero relation. By symmetry, the Stanley–Iarrobino (SI) property says exactly that $`D_0,\ldots,D_m`$ is the start of a Hilbert function of a standard graded algebra.
+**Theorem.** Let $`A=S/I`$ be standard graded Artinian Gorenstein of socle degree $`e`$ over a field of characteristic zero, where $`S`$ is a polynomial ring in four variables and $`I_1=0`$. Write $`h_j=\dim A_j`$, $`h_{-1}=0`$, $`D_j=h_j-h_{j-1}`$ and $`m=\lfloor e/2\rfloor`$. Then $`D_0,\ldots,D_m`$ is the start of a Hilbert function of a standard graded algebra. In other words the Hilbert function of $`A`$ is an SI-sequence.
 
-**Theorem.** If $`e\le47`$ or $`\alpha\le21`$, the Hilbert function is SI. More precisely, any failure of Macaulay growth from $`D_i`$ to $`D_{i+1}`$, $`i+1\le m`$, would require
-```math
-  p=i+2-(D_{i+1}-D_i)\ge24,\qquad
-  \alpha\ge22,\qquad
-  \dim(0:_A L)_{i-1}\ge4p-8
-```
-for a general linear form $`L`$.
-
-[Migliore, Nagel and Zanello, pp. 2 and 13](https://arxiv.org/pdf/math/0703901#page=2) ask the SI question and prove the property for $`h_4\le33`$. We use the recent [unimodality result](https://doi.org/10.5281/zenodo.25493846), specifically its [two-section theorem and lifting identity (3)](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r402-codimension-four-unimodality/supporting/codimension-four-gorenstein-unimodality-high-characteristic.md). We adapt the contraction and pencil arguments of [R401, §§2 and 4](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md). The new estimate compares the two kernels of a single pencil with the restrictions of the relations to a general line.
+[Migliore, Nagel and Zanello, pp. 2 and 13](https://arxiv.org/pdf/math/0703901#page=2) ask the SI question and prove the property for $`h_4\le33`$. We use the recent [unimodality result](https://doi.org/10.5281/zenodo.25493846), specifically its [two-section theorem and lifting identity (3)](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r402-codimension-four-unimodality/supporting/codimension-four-gorenstein-unimodality-high-characteristic.md). We adapt the contraction and pencil arguments of [R401, §§2 and 4](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md). The proof measures how a failure of Macaulay growth would affect the two kernels of a pencil. On a general line the equations would then have a large subsystem divisible by one binary form. Section 4 shows that this form comes from a fixed surface. Section 5 compares the pencil on the surface with multiplication on its polar algebra.
 
 ## 1. Relations on a line
 
@@ -28,7 +20,7 @@ Write $`N_i=\binom{i+2}2`$ and $`T(q)=\binom{q+1}2`$, with zero values at negati
 ```math
    t_i=\dim I_i-\dim I_{i-1}=N_i-D_i .
 ```
-Suppose there is a failure as in the theorem, with $`i\ge1`$ since $`D_0=1,D_1=3`$. Write $`c=D_{i+1}-D_i`$. Necessarily $`c>0`$. Set $`B=A/LA`$, $`b_j=\dim B_j`$, $`k=e+1-i`$ and $`s=\dim(0:_A L)_{i-1}`$. Then
+Suppose Macaulay growth fails from $`D_i`$ to $`D_{i+1}`$ for some $`i+1\le m`$, with $`i\ge1`$ since $`D_0=1,D_1=3`$. Write $`c=D_{i+1}-D_i`$. Necessarily $`c>0`$. Set $`B=A/LA`$, $`b_j=\dim B_j`$, $`k=e+1-i`$ and $`s=\dim(0:_A L)_{i-1}`$. Then
 ```math
        s=b_k,\qquad D_i=b_i-s,\qquad c=b_{i+1}-b_i-(b_{k-1}-b_k).
 ```
@@ -60,7 +52,7 @@ Use zeros beyond degree $`i`$. We have $`\dim R_1 U_j=2a_j-a_{j+1}`$ by the sing
  w=a-a_1,\qquad
  a+w=\dim R_1 U\le p.                                             \tag{3}
 ```
-The last inequality follows since $`R_1U`$ is in the restriction of $`I_{i+1}`$, which has dimension at most $`i+2-c`$.
+In fact with $`r=b_{k-1}-b_k\ge0`$ we have $`a+w\le p-r`$, since $`R_1U`$ is in the restriction of $`I_{i+1}`$, which has dimension at most $`i+2-c-r`$.
 
 If $`w=1`$ then $`U=gR_{a-1}`$, by taking $`g`$ from the one-dimensional space $`U_{a-1}`$. Its common factor has degree $`i+1-a\ge c`$. Restricting a fixed system to a general line preserves the degree of its greatest common divisor, since the base locus after dividing it out has codimension at least two. This contradicts (2). Hence $`w\ge2`$.
 
@@ -112,6 +104,8 @@ Now $`\sum_{d=1}^iN_{i-d}=\dim S_{i-1}`$ and $`x_k=s`$. Sum (4) and use $`\sum_{
 
 For $`m\le l\le k`$ we have $`x_l=s`$, since on $`B_{l+1}^*`$ contraction by $`M`$ is injective whenever $`l+1>m`$. Moreover $`x_0,\dots,x_m`$ is a Hilbert function in at most three variables. Here are details of the contraction argument from [R401, §2](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md). View $`W`$ as degree-$`k`$ forms in the dual of the plane ring. Write $`C_l=M^{k-l}W`$ and $`D'_l=\ker(M:C_l\to C_{l-1})`$ with $`C_{-1}=0`$. The maps are surjective. Contraction by any linear form $`Y`$ carries $`D'_l`$ to $`D'_{l-1}`$ for $`l\ge1`$. Indeed for an element $`M^{k-l}v`$ of $`D'_l`$ differentiate $`M^{k-l+1}v(M)=0`$ in direction $`Y`$, using a rational section $`v(M)\in W`$. The result puts $`YM^{k-l}v`$ in $`C_{l-1}`$, and $`M`$ kills it. Thus the $`D'_l`$ form an inverse system annihilated by $`M`$, giving a Hilbert function in two variables. Adjoin one polynomial variable to take its partial sums $`x_l`$. Here $`s>0`$ by (3), (5), and $`x_0=1`$ by polarization.
 
+We will use two features of this argument. First, the pencil estimate for a map $`L:X\to Y`$ holds for an arbitrary pencil of vector space maps. In the proof pair $`X`$ with $`Y^*`$ by $`\langle Lx,y^*\rangle`$ and use the transpose pencil for the second kernel. For multiplication in a graded algebra the same Taylor coefficient argument works on the algebra and on its graded dual. Second, the contraction argument works for any nonzero space of ternary forms of degree $`k`$, with a general direction $`M`$. The resulting ranks form a Hilbert function in at most three variables through $`k`$.
+
 ## 3. A long row on the general line
 
 Put $`n=p-2`$ and $`b=n-q_1`$. Then $`1\le b`$ and $`\sum q_\nu\le n`$. A Hilbert function in three variables normalized by $`N_l`$ is nonincreasing. This follows for a monomial initial ideal by deleting a uniformly random letter from a uniformly random monomial of degree $`l+1`$. It gives a uniform monomial of degree $`l`$, and divisors of standard monomials are standard. As $`k\ge m+2`$ and $`m\ge i+1\ge p`$, we have
@@ -124,38 +118,59 @@ If $`q_1\le n/2`$ then $`\sum q_\nu^2\le n^2/2`$ and $`\sum q_\nu^3\le n^3/4`$. 
   s>2n+3+b(n-b),\qquad
   2(n+7)s\le n^3-n-3n b(n-b).
 ```
-Hence $`n^2>4n+5b(n-b)`$. Since $`n>2b`$, solving the quadratic yields
+Hence $`n^2>5b(n-b)`$. Since $`n>2b`$, this implies $`n>3b`$. Put
 ```math
- n>\frac{5b+4+\sqrt{5b^2+40b+16}}2,\qquad
- p>\frac72 b+7\quad (b\ge2),                                     \tag{8}
+              q=q_1,\qquad \beta=\sum_{\nu\ge2}q_\nu,\qquad
+              q>2b,\qquad \beta+r\le b.                          \tag{8}
 ```
-where the second bound uses $`\sqrt{5b^2+40b+16}\ge2b+6`$.
-
-On the line, $`U_{q_2}`$ is $`g_\lambda R_{q_1-q_2-1}`$ where $`g_\lambda`$ spans $`U_{q_1-1}`$ and has degree $`i+1-q_1`$. This follows by the inclusion of multiples and the dimension formula (3). We call the factor fixed if it is the restriction up to scalar of one polynomial $`P`$ of that degree in $`S`$.
-
-**Fixed factor estimate.** If the factor is fixed then
+The last inequality follows from the sharpened version of (3) and $`w\ge2`$. We shall also use the immediate consequence of (6) and the normalized Hilbert function bound
 ```math
-           t_i\le T(q_1)+\sum_{\nu\ge2}\binom{q_\nu+2}3 .           \tag{9}
-```
-For the part of the relations divisible by $`P`$ this is (2). To bound the remaining part work in $`S/(P)`$. Both generic linear cuts are nonzerodivisors at their respective steps. On the final line the space of forms of degree $`i-j`$ whose degree-$`j`$ multiples are in the image of $`U`$ is just the image of $`U_j`$, since $`U`$ contains all multiples of $`g_\lambda`$ of degree $`i`$. Its dimension is $`a_j-(q_1-j)_+`$. Apply the lifting rule of §2 first with $`L`$ and then, to each resulting space modulo $`L`$, with $`M`$. A piece at the two indices $`u,v`$ has all degree-$`(u+v)`$ multiples in the image of $`U`$. Thus the image of $`I_i`$ modulo $`P`$ has dimension at most
-```math
-              \sum_{u,v\ge0}\sum_{\nu\ge2}(q_\nu-u-v)_+
-                        =\sum_{\nu\ge2}\binom{q_\nu+2}3 ,
-```
-as required.
-
-In particular a fixed factor forces $`b\ge20`$. Indeed (1) and (9) give $`T(p)-T(n-b)<\binom{b+2}3`$, or $`6p<(b+1)(b+3)`$. This is impossible for $`b=1`$, and for $`2\le b\le19`$ it contradicts (8) since $`(b+1)(b+3)\le21b+42`$.
-
-We next rule out $`q_2=1`$, including moving factors. For such a value take a general plane $`H`$ defined by $`L`$. The image $`V_H`$ of $`(I_i:L)`$ modulo $`L`$ is nonzero. Indeed the colon is nonzero since $`s>0`$, and if the first layer vanished then all deeper layers would vanish by the lifting rule in a polynomial ring. For a general line in $`H`$ the restriction of $`V_H`$ lies in $`U_1`$, by that same rule. Thus every member of $`V_H`$ vanishes on the roots of $`g_\lambda`$.
-
-This implies the factor is fixed. For clarity we give the incidence argument from [the two-section theorem, §§2–3](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r402-codimension-four-unimodality/supporting/codimension-four-gorenstein-unimodality-high-characteristic.md). The binary equation is rational in the general line by kernel elimination. Take the reduced incidence of its roots over the open set of general lines. Each component dominating the lines has dimension four, with finite fibres over the lines. If a component dominated projective three-space, then through a general point $`x`$ its fibre would contain an open part of a curve of directions in the projective plane of lines through $`x`$. The directions in a general plane through $`x`$ form a line meeting this curve away from the finitely many excluded directions. Thus after adjoining a plane through the line the incidence dominates point-plane flags. It also dominates line-plane flags, and is irreducible on the chosen component since the added choice is a projective line. We can therefore impose the generic conditions on the line in the plane while retaining dominance. For a general $`H`$ the roots would sweep a dense subset of $`H`$ and $`V_H`$ would vanish, a contradiction.
-
-Each point image must then have dimension two, since a fibre of lines through a point has dimension at most two. The component is dense in the incidence of the resulting irreducible surface with lines through its points. General lines meet the surface transversely, with different surfaces giving disjoint sections. The multiplicity of the binary root is generically constant on each component. Multiplying the surface equations to those powers gives the required fixed polynomial. Now (9) would give $`t_i\le T(q_1)+w-1\le T(n)`$ when $`q_2=1`$, contradicting (1). We have proved
-```math
-                              q_2\ge2.                            \tag{10}
+                   s\le\frac{q^3+\beta^3}{2(k+3)} .              \tag{9}
 ```
 
-## 4. Numerical consequences
+On the line let $`g_\lambda`$ span the one-dimensional space $`U_{q-1}`$. It has degree $`d=i+1-q`$. From (3) and the inclusion of multiples,
+```math
+             U_j=g_\lambda R_{q-j-1}\quad(q_2\le j<q).
+```
+In particular $`U`$ contains $`g_\lambda R_{q-1}`$. The goal is to prove that $`g_\lambda`$ comes from one fixed degree-$`d`$ polynomial $`P`$ on projective three-space, and then use this $`P`$ to rule out (1).
+
+## 4. Descent of the binary factor
+
+Let $`V\subset S_{i-1}`$ consist of the forms whose restriction belongs to $`U_1`$ on a general line. This is a fixed linear space containing $`I_{i-1}`$. Equivalently impose the condition over the function field of the Grassmannian. We first show that a large part of $`W`$ lies in $`\bar V=V/I_{i-1}`$.
+
+### 4.1. Multiplication on the first kernel
+
+Set $`X=S_1/\langle L\rangle`$ and $`Z=S_1W\subset(0:_A L)_i`$. Multiplication by a general member of $`X`$ is injective on $`W`$ by the two-section theorem, and $`\dim Z\le b_{k-1}=s+r`$. Dualizing the multiplication map gives
+```math
+                         Z^*\subset W^*\otimes X^*.
+```
+For a general $`x\in X^*`$ let $`H_x=\{u\in W^*:u\otimes x\in Z^*\}`$. Let $`H`$ be the span of these spaces and $`G\subset Z^*`$ the span of their products with the corresponding $`x`$. Take these spans over a dense open set on which a rational basis of $`H_x`$ is defined. Write $`h=\dim H`$. Evaluation on a general member of $`X`$ maps $`Z^*`$ onto $`W^*`$ and sends $`G`$ into $`H`$. Consequently
+```math
+                         \dim G-h\le r .
+```
+
+We claim $`h\le\binom r2`$. If $`h>0`$, take a rational basis $`u_1(x),\ldots,u_t(x)`$ of $`H_x`$ on an affine chart of the parameter plane. Evaluate on all $`w\in W`$ to get the vector functions
+```math
+                     (u_1(x)(w),\dots,u_t(x)(w)).
+```
+Their linear span has dimension $`h`$, by its common kernel in $`W`$. Multiplying these vector functions by the three coordinates of $`x`$ gives a span of dimension $`\dim G`$, by the same argument on $`W\otimes X`$. Clearing a common denominator and homogenizing to one degree gives vector-valued polynomials. On the affine chart the three multipliers are $`1`$ and the two chart coordinates, so homogenization realizes exactly multiplication by the three variables.
+
+A space of such homogeneous polynomials of dimension $`h`$ that grows by at most $`r`$ upon multiplication by the three variables has $`h\le\binom r2`$. To see this, take distinct leading terms of an echelon basis in a monomial order on the free module. Their multiples give a lower bound on the new dimension. In one component with $`u`$ monomials of some degree, multiplication by the three variables gives at least $`u+v`$ monomials, where $`v`$ is least with $`u\le\binom v2`$. This is Macaulay's theorem for the ideal generated by those monomials, or the degree comparison used in (1) applied to the complementary Hilbert entries. Summing over components proves the claim since $`\sum\binom{v_j}2\le\binom{\sum v_j}2`$.
+
+Now $`W^\circ=H^\perp\subset W`$ has codimension at most $`\binom r2`$. For a general two-dimensional subspace $`Y\subset X`$ with annihilator spanned by $`x`$, the annihilator of $`YW`$ in $`Z^*`$ is exactly $`H_x\otimes x`$. Therefore $`XW^\circ\subset YW`$. Lift $`Y`$ by the two equations defining a general line in projective three-space, chosen independently of $`L`$. It follows that every lift of an element of $`W^\circ`$ belongs to $`V`$. Indeed its products by all linear forms restrict to elements of the restriction of $`I_i`$ on that line. This holds on a common dense open set, as can be checked on a basis.
+
+Writing $`s_*=\dim(W\cap\bar V)`$, (5) and (8) now give
+```math
+ s_*\ge s-\binom r2>T(p)-T(q)-T(b)=qb+2p-1.                   \tag{10}
+```
+
+### 4.2. A lower bound for the fixed space
+
+The family $`W\cap\bar V`$ is the kernel of multiplication by $`L`$ on the fixed subspace $`\bar V`$. Apply the Taylor coefficient argument in §2 along a general pencil to this kernel. Since its span lies in $`\bar V`$, counting the coefficients themselves, including order zero, gives
+```math
+          \dim V\ge\sum_{l=0}^{k}\dim M^{k-l}(W\cap\bar V).
+```
+The entries on the right form a Hilbert function in at most three variables with last entry $`s_*`$.
 
 Here is a useful form of Macaulay's bound. If a Hilbert function in at most three variables has value at least $`s_0`$ at degree $`m\ge p`$ and $`s_0\le N_p`$, then the sum through $`m`$ is at least the total number of monomials of degrees $`0,\ldots,p`$ dividing the first $`s_0`$ degree-$`p`$ monomials in colex order. We order first by increasing exponent of the last variable, then by increasing exponent of the middle variable.
 
@@ -165,25 +180,113 @@ For a fixed final degree $`d`$ this divisor bound is Macaulay's theorem applied 
 ```
 Each full row includes all smaller degrees at that last exponent. For the partial row the count at successive degrees is $`\min(v,1),\min(v,2),\ldots,\min(v,d+1-u)`$. With $`\binom v2=v(v-1)/2`$ for all integers the correct count is the maximum of $`F_d(u)`$ for $`0\le u\le d+1`$. In fact $`F_d(u+1)-F_d(u)=(d-u)(v-(d+1-u))`$. At a maximizing full-row count with $`v\ge0`$ we have $`F_{d+1}(u)-F_d(u)=(u+1)v\ge0`$. This proves the bound.
 
-Since $`2\le q_2\le b<n/2`$, the sums on the right of (5) and (6) are maximized, for the corresponding convex functions of the parts, by the two parts $`p-4,2`$. Thus
+Use this bound with final degree $`k`$ and comparison degree $`D=q+\lfloor(b-1)/2\rfloor\le k`$ in place of $`m,p`$. The first $`b`$ complete rows at degree $`D`$ have $`b(D+1)-\binom b2\le b(q+1)`$ entries, fewer than $`s_*`$ by (10). We conclude that
 ```math
-        s\ge4p-8,\qquad \sum_{l=0}^k x_l\le\binom{p-3}3+1 .
+                 \dim V\ge\sum_{j=0}^{b-1}T(D+1-j).             \tag{11}
 ```
-We already have $`p\ge15`$ by (8). The first $`4p-8`$ monomials at degree $`p`$ are four rows with the last six entries removed. Their divisors number
-```math
-  T(p+1)+T(p)+T(p-1)+T(p-2)-T(6)=2p^2-19.
-```
-Adding at least two more entries equal to $`s`$ beyond degree $`m`$ gives
-```math
-               2p^2+8p-35\le\binom{p-3}3+1,
-       \qquad p^3-24p^2-p+156\ge0 .
-```
-Hence $`p\ge24`$. If $`b\ge3`$ use instead the parts $`p-5,3`$. These give $`s\ge5p-15`$ and upper bound $`\binom{p-4}3+4`$. Now the first five rows lose their last ten entries, so the sum through $`m`$ is at least
-```math
-       \sum_{j=0}^4 T(p+1-j)-T(10)=\frac{5p^2-5p}2-50 .
-```
-Adding $`2(5p-15)`$ and comparing with the upper bound gives $`p^3-30p^2+29p+384\ge0`$, thus $`p\ge29`$.
 
-Finally let $`Q`$ be a nonzero relation of degree $`\alpha\le i`$, and put $`q=i+1-\alpha`$. The restriction of $`Q`$ belongs to $`U_{q-1}`$, so $`q\le q_1`$. If $`q>q_2`$ it is divisible on the general line by $`g_\lambda`$. The point images of all root components then lie on the surface of $`Q`$, so the factor is fixed by the incidence argument in §3. This forces $`b\ge20`$, giving $`\alpha\ge p-q_1=b+2\ge22`$.
+### 4.3. Moving roots would make the fixed space too small
 
-If $`q\le q_2`$ we have $`\alpha\ge p-b`$. For $`b=2`$ this is at least 22 since $`p\ge24`$. For $`3\le b\le5`$ use $`p\ge29`$, and for $`b\ge6`$ use (8). In all cases $`\alpha\ge22`$. Since $`m\ge p\ge24`$, we also have $`e\ge48`$. This proves the theorem.
+The equation $`g_\lambda`$ is rational up to scalar on the general line by elimination. Suppose a component of the reduced incidence of its roots dominates projective three-space. We use the incidence observation in [the two-section theorem, §2](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r402-codimension-four-unimodality/supporting/codimension-four-gorenstein-unimodality-high-characteristic.md). Over the open set of general lines the component has dimension four and finite fibres over the lines. Through a general point $`x`$ its fibre contains an open part of a curve of directions in the projective plane of lines through $`x`$. The directions in a general plane through $`x`$ form a line meeting this curve away from the finitely many excluded directions. Thus after adjoining a plane through the line, the incidence dominates point-plane flags. It also dominates line-plane flags, and is irreducible on this component since the added choice is a projective line. We can impose the generic conditions on the line in the plane while retaining dominance. For a general plane the roots from this component therefore sweep a dense subset of the plane.
+
+Apply the lifting rule of §2 to $`V`$ with this plane as the first cut. The piece of index $`u`$ on the plane restricts on a general line of that plane into $`U_{u+1}`$, by definition of $`V`$ and the multiplication inclusion in that rule. Hence if $`u+1\ge q_2`$ every such restriction vanishes on the roots, and the piece on the plane is zero by density. For $`u+1<q_2`$ apply the lifting rule again on the plane. The piece of second index $`v`$ lies in $`U_{u+v+1}`$. Therefore
+```math
+ \dim V\le \sum_{l=1}^{q_2-1}\sum_\nu T((q_\nu-l)_+)
+       \le\sum_{j=1}^{b-1} T(q-j)+\binom{b+1}3 .                 \tag{12}
+```
+For the short rows the last bound uses $`\sum_{\nu\ge2}q_\nu\le b`$. But even after subtracting $`\sum_{j=0}^{b-1}T(q-j)`$ from the right side of (11), the remainder is at least
+```math
+        b(D+1-q)(q-b+2)\ge b^2(q-b+2)/2>\binom{b+1}3 ,
+```
+since $`q>2b`$. This contradicts (12).
+
+Thus the point image of each component has dimension two, since the fibre of lines through a point has dimension at most two. Each component is dense in the incidence of its irreducible surface with lines through points of the surface. General lines meet the surface transversely and different surfaces give disjoint sections. The multiplicity of a root is generically constant on each component. Multiplying the surface equations to those powers gives a fixed polynomial $`P`$ of degree $`d`$ restricting to $`g_\lambda`$ up to scalar.
+
+## 5. The comparison on the fixed surface
+
+Set $`C=S/(I:P)`$, $`D=A/(P)`$ and $`j=i-d=q-1`$. We allow $`C=0`$. Otherwise it is Gorenstein of socle degree $`e-d`$. For any quotient $`F`$ write $`B_F=F/LF`$.
+
+### 5.1. The two kernels on the surface
+
+In the ring $`S/(P)`$ let $`\mathcal I`$ be the image of $`I`$, and write $`\mathcal J`$ for its further image modulo $`L`$. Both generic cuts are nonzerodivisors at their respective steps on the hypersurface ring. On the final line, the space of forms of degree $`i-l`$ whose degree-$`l`$ multiples are in the image of $`U`$ is exactly the image of $`U_l`$. Indeed $`U`$ contains every degree-$`i`$ multiple of $`g_\lambda`$. The dimension of this space is $`a_l-(q-l)_+`$ since all multiples of $`g_\lambda`$ at degree $`i-l`$ belong to $`U_l`$. As in (4) we get
+```math
+       \dim(\mathcal J_i:M^u)
+              \le \sum_{\nu\ge2} T((q_\nu-u)_+).                 \tag{13}
+```
+In particular $`\dim\mathcal J_i\le T(\beta)`$.
+
+Put $`Z_D=(0:_D L)_{i-1}`$ and $`y_u=\dim M^u Z_D`$ for $`u\ge0`$. We claim
+```math
+                  \sum_{u\ge0} y_u\le\binom{\beta+1}3 .          \tag{14}
+```
+Use the pencil estimate of §2 for multiplication $`D_{i-1}\to D_i`$. The other kernel is $`(B_D)_i^*`$, and its contraction by $`M^u`$ has rank
+```math
+         \dim (S/(P,L))_{i-u}-\dim(\mathcal J_i:M^u).
+```
+The sum of the first terms over $`u=1,\ldots,i`$ is $`\dim(S/(P))_{i-1}`$. Counting the two orthogonal spans as in (6) therefore gives
+```math
+  \dim\mathcal I_{i-1}+\sum_{u\ge0}y_u
+     \le\sum_{u=1}^i\dim(\mathcal J_i:M^u)
+     \le\sum_{\nu\ge2}\binom{q_\nu+1}3 .
+```
+This proves (14).
+
+### 5.2. Comparing the two quotients
+
+Multiplication by $`P`$ identifies $`C`$ with the ideal $`PA`$, shifted in degree. Reduction modulo $`L`$ gives an exact sequence
+```math
+ Z_D\xrightarrow{\eta}(B_C)_j\xrightarrow{P}B_i\longrightarrow (B_D)_i\longrightarrow0.
+```
+Indeed lift $`z\in Z_D`$ to $`w\in A_{i-1}`$ and write $`Lw=Pu`$. Then $`u`$ is unique in $`C_j`$, and changing the lift changes $`u`$ by a multiple of $`L`$. Set $`\eta(z)=[u]`$. This describes precisely the kernel of the next map. Since $`\dim(B_D)_i=N_i-T(q)-\dim\mathcal J_i`$ and $`D_i=b_i-s`$,
+```math
+       t_i=T(q)+\dim\mathcal J_i+\delta,\qquad
+       \delta=s-\dim(B_C)_j+\dim\eta(Z_D).                       \tag{15}
+```
+
+Let $`a_*=\lfloor\beta/3\rfloor`$ and choose another general linear form $`N`$ independently of $`L,M`$. On $`Z_D`$ the rank of $`N^{a_*}`$ is $`y_{a_*}`$. If $`N^{a_*}z=0`$ then in the above notation $`N^{a_*}w=Pv`$ for some $`v`$, hence $`N^{a_*}u=Lv`$ in $`C`$. Consequently
+```math
+ \delta\le s+y_{a_*}-
+            \mathrm{rank}\big(N^{a_*}:(B_C)_j\to(B_C)_{j+a_*}\big).   \tag{16}
+```
+
+We lower bound that rank by passing part of $`W`$ into the dual of $`B_C`$. The space $`M^{a_*}W`$ has dimension at least $`sN_{k-a_*}/N_k`$ by the normalized contraction bound of §§2–3. Its image in $`D`$ has dimension at most $`y_{a_*}`$ since $`W`$ maps into $`Z_D`$. Division of $`M^{a_*}W\cap PA`$ by $`P`$ gives a subspace
+```math
+   V_C\subset(0:_C L)_{j-1+a_*},\qquad
+   \dim V_C\ge s\,N_{k-a_*}/N_k-y_{a_*}.                       \tag{17}
+```
+
+We use an injectivity consequence of the two-section theorem. In any Gorenstein quotient $`F`$ of $`S`$ of socle degree $`f`$, a product of $`t`$ independently chosen general linear forms is injective on $`(0:_F L)_l`$ if $`t\le f-2l`$. To check each successive factor, pass to the polar quotient of $`F`$ by the product of the preceding $`v`$ factors, that is, quotient by the annihilator of this product. Multiplication by the product identifies that quotient with the product ideal up to shift. If nonzero it has socle degree $`f-v>2l`$. The two-section theorem, by the perfect pairing, excludes a nonzero element of degree $`l`$ killed by both $`L`$ and the next factor. They are jointly general over the preceding factors. This proves the assertion by induction, including the empty product.
+
+Here $`k-j=e-2i+1+d`$ and $`d=i+1-q\ge\beta+1`$ by (3). We may take
+```math
+   t=k-j-2a_*\ge0,\qquad
+   t\le (e-d)-2(j-1+a_*).
+```
+The product sends $`V_C`$ injectively into
+```math
+       (0:_C L)_{e-i-a_*}=(B_C)_{j+a_*}^* ,
+```
+using socle duality. In case $`C=0`$ both spaces are zero. We may choose the product before choosing $`N`$. Applying $`N^{a_*}`$ to this image as a space of ternary forms retains at least the fraction $`N_j/N_{j+a_*}`$ of its dimension by the same normalized contraction bound. This is precisely a restriction of the transpose of the map in (16). By (17),
+```math
+     \delta\le (1-\gamma)s+2y_{a_*},\qquad
+     \gamma=\frac{N_{k-a_*}}{N_k}\frac{N_j}{N_{j+a_*}}.         \tag{18}
+```
+
+### 5.3. The contradiction
+
+Since $`j+1=q`$ and $`k\ge q`$, each ratio in $`\gamma`$ is at least $`1-2a_*/q`$, by the product formula for $`N_l`$. As $`k\ge q+\beta`$, (9) gives
+```math
+ (1-\gamma)s
+    \le \frac{2a_*}q\,\frac{q^3+\beta^3}{q+\beta}
+    = \frac{2a_*}q(q^2-q\beta+\beta^2)
+    \le 2a_*q-a_*\beta .
+```
+The last step uses $`q>2\beta`$. By monotonicity of the ranks $`y_u`$ and (14),
+```math
+          2y_{a_*}\le\frac{2}{a_*+1}\binom{\beta+1}3\le\beta^2 .
+```
+Thus $`\delta\le (2q-\beta)\beta/3+\beta^2\le q\beta`$. Substitution into (15) and use of (13) give
+```math
+           t_i\le T(q)+T(\beta)+q\beta=T(q+\beta)\le T(p).
+```
+This contradicts (1), proving the theorem.
