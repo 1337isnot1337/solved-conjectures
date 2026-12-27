@@ -1,17 +1,39 @@
 # Zanello’s Interval Conjecture for level Hilbert functions
 
-OpenAI Codex and Cinna Davis, 27 December 2026.
+OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
-**Research candidate under review** for [issue 3162](https://github.com/1337isnot1337/solved-conjectures/issues/3162). The [written disproof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/PROOF.md) concerns [Conjecture 1.1(i), page 3 of the preprint](https://arxiv.org/pdf/0705.0806#page=3), published in [Journal of Algebra 321 (2009), 2705–2715](https://doi.org/10.1016/j.jalgebra.2007.09.030).
+**Disproof.** [Zanello’s Interval Conjecture, Conjecture 1.1(i)](https://arxiv.org/pdf/0705.0806#page=3), says that if two level Hilbert functions differ in a single entry, every integer between the two values also occurs there. It is false. Over every field
+```math
+ (1,15,16,12,2)\quad\text{and}\quad(1,15,18,12,2)
+```
+are level Hilbert functions and $`(1,15,17,12,2)`$ is not.
 
-Fix the dimensions in degrees one, three and four at $`15,12,2`$. The middle dimension can be $`16`$ or $`18`$. If a level algebra with these outer entries exists, its two quartics have six common cubic first derivatives on three variables. Let $`s`$ be the dimension of the quadratic derivatives of those cubics. The middle dimension lies between $`3s`$ and $`2s+6`$, so it cannot be $`17`$. The same argument gives a family of gaps over every field.
+An algebra with the last vector would be given by two quartic forms. The entries $`15`$ and $`12`$ force the first derivatives of the two quartics to share a six-dimensional space of cubics in three variables. If the derivatives of these cubics span $`s`$ quadrics, the middle entry lies between $`3s`$ and $`2s+6`$. As $`s\le6`$, it is $`18`$ or at most $`16`$.
 
-This is the ordinary interval question. The [Gorenstein interval problem](https://arxiv.org/abs/1804.08745) also varies the reflected position. The [monomial interval problem](https://www.matteovarbaro.com/hvectorsmatroids.pdf#page=6) only considers pure O-sequences. Neither restriction is used to exclude the missing vector.
+## Where the conjecture holds
 
-## Nearby results
+The socle degree of a level algebra is the degree of its last nonzero entry. Restricted to one socle degree at a time, the conjecture has the following answer in characteristic zero.
 
-* [Iarrobino’s pencil estimates](https://arxiv.org/pdf/math/0412361#page=7) and [Zanello’s analysis of type two](https://arxiv.org/pdf/math/0411228#page=12) concern generic Gorenstein quotients and the range of the penultimate entry.
-* The subsequent [type-two projection theorem](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/e89d4a3912c078e21f8fd5851885930fe3a0ffa6/results/algebra-and-coding/s0988-zanello-type-two-penultimate-interval/PROOF.md) and [Alexander’s work on support bounds](https://github.com/ascendnoosphere/Stuff/blob/f8bd392a4bd99d0fc15418303176c80aa6d9dd51/Dec20/ContractionRanks.tex) give sharp results when the earlier internal entries are allowed to vary. The construction here uses the same kind of shared monomial blocks. The obstruction comes from the ranks of their **second** contractions at fixed outer entries.
-* [Zanello’s Theorems 3.5 and 3.7](https://arxiv.org/pdf/0705.0806#page=11) and [a later cubic census](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/e89d4a3912c078e21f8fd5851885930fe3a0ffa6/results/algebra-and-coding/s0103-fixed-socle-level-hilbert-census/PROOF.md) cover parts of the preceding socle degree. The question whether any earlier socle degree fails is separate from the disproof.
+| Socle degree | Interval Conjecture | Proof |
+| --- | --- | --- |
+| at most $`3`$ | true | [Cubic theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/CUBIC.md) |
+| $`4`$ | false, with gaps of any length | [First counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/PROOF.md), [longer gaps](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/GAPS.md) |
+| each $`e\ge5`$ | false, with gaps of any length | [All higher degrees](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/SOCLE.md) |
 
-Review and the full source audit are in progress. No Lean formalization or external refereeing is claimed.
+The three negative results hold over every field. The [quartic gap theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/GAPS.md) finds a family in which the middle entry takes exactly three values, two of them adjacent and the third as far away as desired. Zanello proved the conjecture in socle degree two and for [part of socle degree three](https://arxiv.org/pdf/0705.0806#page=11). His [2022 paper on log-concavity](https://arxiv.org/pdf/2210.09447#page=8) still says that both parts of the conjecture “have so far resisted all attempts of a proof (or a counterexample)”.
+
+## Related questions
+
+* The [Gorenstein Interval Conjecture](https://arxiv.org/pdf/0705.0806#page=3), part (ii) of the same statement, varies two symmetric entries of a Hilbert function of type one. These examples have type at least two and do not address it.
+* The corresponding property for pure O-sequences, which are the level Hilbert functions of monomial algebras, was already known to fail. The [first example](https://www.matteovarbaro.com/hvectorsmatroids.pdf#page=6) is not a counterexample here, because [its missing vector is level](https://arxiv.org/pdf/1204.5247#page=8).
+* [Work of Iarrobino](https://arxiv.org/pdf/math/0412361#page=7), [Zanello](https://arxiv.org/pdf/math/0411228#page=12) and [others](https://github.com/ascendnoosphere/Stuff/blob/f8bd392a4bd99d0fc15418303176c80aa6d9dd51/Dec20/ContractionRanks.tex) describes the possible next-to-last entries when the earlier ones may vary. Here all other entries are fixed.
+
+## Verification
+
+These are written proofs, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/AUDIT.md) records the independent internal reviews and the search for earlier work.
+
+A [short program](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-level-interval/check_level_gaps.py) builds the forms, contracts them by all monomials and confirms the Hilbert functions that occur, through socle degree six. It needs Python 3.10 or later. The proofs exclude the missing values without computation.
+
+```sh
+python3 -I -B -O research/zanello-level-interval/check_level_gaps.py
+```
