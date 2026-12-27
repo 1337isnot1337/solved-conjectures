@@ -374,9 +374,9 @@ of a list, obtained by differentiating the Rodrigues polynomial.
 
 ```math
 \begin{aligned}
-&1,\qquad z,\qquad (2n-1)z^2-1,\qquad z((2n-1)z^2-3),\\
-&(2n-1)(2n-3)z^4-6(2n-3)z^2+3,\\
-&z((2n-1)(2n-3)z^4-10(2n-3)z^2+15).
+&1,\qquad z,\qquad (2n-1)z^2-1,\qquad z((2n-1)z^2-3),
+\\ &(2n-1)(2n-3)z^4-6(2n-3)z^2+3,
+\\ &z((2n-1)(2n-3)z^4-10(2n-3)z^2+15).
 \end{aligned}
 ```
 

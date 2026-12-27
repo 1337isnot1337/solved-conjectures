@@ -16,8 +16,8 @@ $`i=1,2,3`$. For every integrable function $`b`$ of the rotation,
 
 ```math
 \int b(R)\prod_{i=1}^3 f_{i,n}(Ra_i)\,dR
-\ \longrightarrow\
-\int b(R)\prod_{i=1}^3 f_i(Ra_i)\,dR.
+\ \longrightarrow
+\ \int b(R)\prod_{i=1}^3 f_i(Ra_i)\,dR.
 \tag{1}
 ```
 
@@ -71,7 +71,7 @@ the classical estimate
 
 ```math
 |P_\ell(\cos t)|\le \frac{C}{\sqrt{\ell\sin t}}
-\qquad (0<t<\pi,\ \ell\ge1).
+\qquad (0\lt t<\pi,\ \ell\ge1).
 \tag{3}
 ```
 
