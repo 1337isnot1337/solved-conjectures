@@ -8,4 +8,6 @@ Füredi, Riet and Tyomkyn conjectured in 2011 that for every $`k`$ there is a co
 - [SOURCES.md](SOURCES.md) gives the exact target and the search for earlier work.
 - [check.py](check.py) is a small optional check. The proof does not depend on it.
 
-Status: written proof, not yet read independently. No Lean proof.
+The graphs in the counterexample are bipartite: every cycle lies in one block and has length $`4`$ or $`6`$.
+
+Status: written proof, passed by three independent readers, see [REVIEW.md](REVIEW.md). No Lean proof.
