@@ -1,5 +1,7 @@
 # Verification
 
+The [composant proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/checks.md) have independent internal mathematical reviews covering the winding argument, returns in finite trees, uniform growth and the order of an orbit. These are written proofs without Lean verification.
+
 The [direct submission review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) records the scope of Lean proofs submitted on GitHub and their overlap with accepted Prove2Me submissions.
 
 For externally checked Lean proofs, see the [Prove2Me statement comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md). These identify the exact submissions, separate their coverage from the shared build and explain how they affect the ranked table.
@@ -42,6 +44,10 @@ also tests the combined imports and required declarations.
 ## Abdi–Schwarcz test for ideal clutters
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/PROOF.md) reduces a least failure of the max-flow min-cut property to a missing integer sum in a cone. The [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/AUDIT.md) checked the large-multiple argument, halving by minimal even sublists, the rank bound and the transfer to ideal clutters. No computer calculation or Lean proof is required to read the argument.
+
+## Smooth isosystolic surfaces
+
+The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) cover the metric at all gluing points, the distance between opposite edges, and the lift of a shortest loop through each point. The [construction in genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md) also uses a four-vertex perimeter estimate and the flat strip theorem. For the variation theorem the review follows the invariant measure through the angular transform, the Jacobi equation, geodesic transitivity and the conformal variation. The arguments are written proofs. There is no numerical certificate or Lean verification step.
 
 ## Erdős’s planar unit-distance problem
 
@@ -161,6 +167,10 @@ The replay covers 1,253 host graphs through order seven. The size theorem relies
 ## Harary’s edge reconstruction conjecture
 
 The Lean module [`EdgeReconstructionMinDegree.lean`](../lean/Conjectures/EdgeReconstructionMinDegree.lean) proves the minimum-degree layers and the four-vertex path and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/edge-reconstruction/FORMALIZATION.md). Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
+
+## Lipschitz extension on Euclidean products
+
+The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/naor-extension-products/AUDIT.md) cover the signed tests and the upper bounds using probability measures. For line products the checks include the dependence on the largest gap ratio. For products of nets they include the transition between the two regimes and the retraction for full-space nets. Neither proof relies on a computation or has a Lean formalization.
 
 ## GNRS conjecture for edge sums
 
