@@ -6,11 +6,11 @@ A partial answer to [Blázsik and Lemons, Conjecture 3.1](https://arxiv.org/pdf/
 
 Equivalently, a counterexample for large even one-intersection chromatic number needs rank greater than a constant times that number. There is no restriction on the number of vertices. The unrestricted conjecture remains open.
 
-The [earlier bounded rank argument](https://github.com/1337isnot1337/solved-conjectures/blob/07d307955b34f1bbc227683f0514b930391abd7e/results/blazsik-lemons-one-intersection/bounded-rank.md), called **Bounded** below, required $`r^{200r}\le k`$ for rank $`r`$. We keep the structure of the pair graph and the way it saves colors. For the larger edges we use a count by edge size, the [weighted local lemma and sum over colors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/COLOR-COST.md), called **Cost**, and a simultaneous extension of two groups of vertices. All constants in the proof are absolute.
+The [earlier bounded rank argument](bounded-rank.md), called **Bounded** below, required $`r^{200r}\le k`$ for rank $`r`$. We keep the structure of the pair graph and the way it saves colors. For the larger edges we use a count by edge size, the [weighted local lemma and sum over colors](COLOR-COST.md), called **Cost**, and a simultaneous extension of two groups of vertices. All constants in the proof are absolute.
 
 ## 1. Choosing the graph and bounding the larger edges
 
-Take a minimum-order counterexample at rank at most $`r=\lfloor\gamma k\rfloor`$, with $`\gamma\lt 1/10`$ to be fixed. Choose the reduced instance of [Large sets of movable positions](https://github.com/1337isnot1337/solved-conjectures/blob/07d307955b34f1bbc227683f0514b930391abd7e/results/blazsik-lemons-one-intersection/dense-blocks.md). Thus edges are inclusion-minimal, assigned to single types, and counts by increasing size have been maximized in lexicographic order. Let $`G`$ be the graph of edges of size two and $`\mathcal E`$ the family of all other edges. We have $`\Delta(G)\le k`$. For every vertex $`v`$,
+Take a minimum-order counterexample at rank at most $`r=\lfloor\gamma k\rfloor`$, with $`\gamma\lt 1/10`$ to be fixed. Choose the reduced instance of [Large sets of movable positions](dense-blocks.md). Thus edges are inclusion-minimal, assigned to single types, and counts by increasing size have been maximized in lexicographic order. Let $`G`$ be the graph of edges of size two and $`\mathcal E`$ the family of all other edges. We have $`\Delta(G)\le k`$. For every vertex $`v`$,
 ```math
  |\{E\in\mathcal E:v\in E,\ |E|=j\}|
  \le k(j-1)r^{j-2}\qquad (3\le j\le r).
@@ -23,7 +23,7 @@ Use the constants of **Bounded**,
  \tau=10^{-3},\quad \delta=10^{-14},\quad
  \epsilon=\delta/10000,\quad a=\tau^3/100 .
 ```
-Call maximal cliques of $`G`$ of size at least $`(1-\delta)k`$ blocks, and let $`D`$ be their union. By the same structural reduction these are disjoint, each has size at most $`k`$, and any exterior vertex has at most one neighbor in a given block. Every subset of at least $`(1-\delta/2)k`$ points outside $`D`$ has at least $`\epsilon k^2`$ missing pairs. Indeed, if it had fewer, deleting the points missing more than $`k/20`$ neighbors among the others removes at most $`40\epsilon k`$ points. The remainder has minimum internal degree at least nine tenths of its size and hence is a clique by the reduction. It lies in a block, a contradiction. All size thresholds there apply since $`r\lt k/10`$.
+Call maximal cliques of $`G`$ of size at least $`(1-\delta)k`$ blocks, and let $`D`$ be their union. By the same structural reduction these are disjoint (as any two blocks have combined size at least $`2(1-\delta)k>k+2`$ for large $`k`$), each has size at most $`k`$, and any exterior vertex has at most one neighbor in a given block. Every subset of at least $`(1-\delta/2)k`$ points outside $`D`$ has at least $`\epsilon k^2`$ missing pairs. Indeed, if it had fewer, deleting the points missing more than $`k/20`$ neighbors among the others removes at most $`40\epsilon k`$ points. The remainder has minimum internal degree at least nine tenths of its size and hence is a clique by the reduction. It lies in a block, a contradiction. All size thresholds there apply for large $`k`$ since $`r\lt k/10`$ and $`2(1-\delta)k>k+2`$.
 
 For $`v\notin D`$ put $`Z_v=N_G(v)\cap D`$, $`m_v=|Z_v|`$. Split these outside vertices into $`H`$ with $`m_v\ge\tau k`$ and $`L`$ with $`m_v\lt \tau k`$. No auxiliary pairs are used.
 
