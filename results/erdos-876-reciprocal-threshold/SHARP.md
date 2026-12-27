@@ -76,8 +76,8 @@ Summing the positive layers gives
 ```math
  \begin{aligned}
  \frac{(k+2)n}2\, w(Y\setminus A)
- &=\frac{cn^2}U\sum_{i=1}^b\frac{\alpha_i}{i}+o(1)\\
- &=\ell-\log\ell+\log(c/\omega)+\gamma-1
+ &=\frac{cn^2}U\sum_{i=1}^b\frac{\alpha_i}{i}+o(1)
+ \\ &=\ell-\log\ell+\log(c/\omega)+\gamma-1
       -\frac{k+1}{k}(H_m-1)+o(1).
  \end{aligned}
 ```
