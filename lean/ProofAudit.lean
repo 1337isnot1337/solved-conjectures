@@ -18277,7 +18277,9 @@ run_cmd do
     `NguyenSplitting.rooted_classification,
     `NguyenSplitting.semidense_alternative,
     `NguyenSplitting.theorem_one_terminal,
-    `NguyenSplitting.thinRoot_iff]
+    `NguyenSplitting.thinRoot_iff,
+    `ShallitResidueLength.shallit_residue_length,
+    `ShallitResidueLength.residue_length_fintype]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
