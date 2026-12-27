@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the signed Cesàro sum results
+
+A new Lean module proves the [answers to the Erdős–Hanani signing questions](results/erdos-hanani-signed-cesaro/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the primorial chain-sum power bound
 
 A new Lean module proves the [power lower bound](results/erdos-loxton-chain-sums/FORMALIZATION.md) for the primorial chain-sum count. The growth asymptotics are not formalized, so the entry’s Lean status is partial.

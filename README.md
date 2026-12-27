@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 267 verified · 🟡🟢 64 partial · ⬜ 75 none
+**Lean proofs of the 406 ranked results:** ✅ 268 verified · 🟡🟢 64 partial · ⬜ 74 none
 
 ## Results
 
@@ -50,7 +50,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **55.** [Erdős–Reddy’s reciprocal approximation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/README.md) | ⬜ | **233.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ✅ |
 | **56.** [Erdős–Révész on the largest visit class](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md) | ⬜ | **234.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | 🟡 |
 | **57.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **235.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ✅ |
-| **58.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ | **236.** [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | ⬜ |
+| **58.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ | **236.** [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | ✅ |
 | **59.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **237.** [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | ✅ |
 | **60.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ | **238.** [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | ⬜ |
 | **61.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **239.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ |

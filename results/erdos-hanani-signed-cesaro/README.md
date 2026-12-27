@@ -29,7 +29,7 @@ The construction in Erdős and Hanani’s Theorem 4 already yields $`SC(a)=2\mat
 * Source comparison, earlier work and mathematical checks appear at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/REVIEW.md>.
 
 OpenAI Codex developed the constructions, wrote the proof and checked the arguments in separate review passes.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hanani-problem-four) groups the statements from this paper. Each theorem awaits a proof.
+**Lean status:** complete. The results of the paper are [proved in Lean](FORMALIZATION.md). The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hanani-problem-four) groups the statements with proof placeholders.
 
 <details>
 <summary>Citation</summary>

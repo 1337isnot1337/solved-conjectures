@@ -18219,7 +18219,17 @@ run_cmd do
     `GyarfasSarkozyEqualMatchings.max_colors_C,
     `ErdosLoxtonChainSums.primorial_power_lower_bound,
     `ErdosNathansonSquarefreePartitions.theorem1,
-    `ErdosNathansonSquarefreePartitions.theorem2]
+    `ErdosNathansonSquarefreePartitions.theorem2,
+    `ErdosHananiSignedCesaro.main_theorem,
+    `ErdosHananiSignedCesaro.full_support,
+    `ErdosHananiSignedCesaro.problem_four_a_false,
+    `ErdosHananiSignedCesaro.problem_four_b_false,
+    `ErdosHananiSignedCesaro.signingConjecture_false,
+    `ErdosHananiSignedCesaro.signingConjecture_iff,
+    `ErdosHananiSignedCesaro.short_example,
+    `ErdosHananiSignedCesaro.power_saving,
+    `ErdosHananiSignedCesaro.explicit_1961,
+    `ErdosHananiSignedCesaro.main_theorem_delta]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
