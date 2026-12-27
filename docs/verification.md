@@ -169,6 +169,10 @@ Run `python3 -I -B -O results/zanello-level-unimodality/check_types.py` from the
 
 Run `python3 -I -B -O results/zanello-level-interval/check_level_gaps.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/check_level_gaps.py) contracts the constructed forms by all monomials and confirms 35 Hilbert functions that occur, through socle degree six. The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) exclude the missing values without computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/AUDIT.md) lists the independent readings.
 
+## Pairs of Gorenstein Hilbert function entries over every field
+
+The [minimum proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/PROOF.md) uses Fortin and Reutenauer’s rank theorem to obtain monomial counts in arbitrary characteristic. The [interval proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/INTERVAL.md) constructs a finite algebra with a perfect pairing even over the two-element field. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/AUDIT.md) identifies the earlier characteristic restriction and four independent readings. Neither proof needs a computational search.
+
 ## The Stanley–Iarrobino property in codimension four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses the two-section theorem for Gorenstein algebras in at most four variables. It bounds both kernels of a pencil of linear forms and descends a binary factor to a fixed surface. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/AUDIT.md) gives the exact source, the corrected Macaulay threshold and the independent readings. The argument uses no computational search.

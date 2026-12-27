@@ -381,6 +381,7 @@ STATUS_LABEL_SLUGS = {
     "Banerjee–Bringmann–Keith’s q-product positivity conjectures": "bbk-q-product-monotonicity",
     "Aljohani–Bamberg–Cameron on forbidden single-point intersections": "one-intersection-cocliques",
     "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
+    "Pairs of Gorenstein Hilbert function entries over every field": "gorenstein-hilbert-minima",
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",
     "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
