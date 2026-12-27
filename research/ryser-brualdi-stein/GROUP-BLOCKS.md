@@ -104,8 +104,8 @@ The sum of the elements of $V$ is zero since $`d\ge2`$. For a box at line $e$ an
 \sum_{e\ni v} A_{ve}u_{ve}=m_v t_v,\qquad
 \sum_{v\in e}u_{ve}=
 \begin{cases}
--h_e&\text{on exceptional lines},\\
-0&\text{otherwise}.
+-h_e&\text{on exceptional lines},
+\\ 0&\text{otherwise}.
 \end{cases}
 ```
 
