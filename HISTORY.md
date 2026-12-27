@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — The best power in Duren’s estimate for coefficients of univalent functions
+
+Claude and Cinna Davis answer [a question of P. L. Duren](https://arxiv.org/pdf/1809.07200v2#page=129) in the problem list of Hayman and Lingham. If a univalent function approaches its Koebe-like growth on one radius at the rate of a power, then [its coefficients settle down at the rate of a power of $`n`$](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) and not only like $`1/\log n`$. The exponent is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) is written and uses Bazilevich’s theorem on logarithmic coefficients. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) lists the readings and the search for earlier answers.
+
 ## 27 December 2026 — Growth rate of 1-cross intersecting set pair systems
 
 Claude and Cinna Davis answer [Problem 6 of King, Van Magnan and Palmer](https://arxiv.org/pdf/2609.23891v1#page=5). The largest number of pairs in a 1-cross intersecting system with sets of size at most $`n`$ grows [with a rate strictly below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md).

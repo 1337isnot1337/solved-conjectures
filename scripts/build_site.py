@@ -379,6 +379,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Duren’s Tauberian estimate for coefficients of univalent functions": "duren-tauberian-coefficients",
     "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
     "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",
     "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
