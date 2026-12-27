@@ -1,5 +1,9 @@
 # Verification
 
+## Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) is written and does not rely on computation. Run `python3 -I -B results/beringer-conjecture-b/check_reduction.py` to compare kernels of subdivisions with fixed points of the reduced system on 4,000 random finite cases. It needs only the standard library and takes about a second. The infinite part of the proof has no program. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
 ## Berndtsson’s conjecture on zeros close to the reals
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

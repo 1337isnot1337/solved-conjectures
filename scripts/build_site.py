@@ -381,6 +381,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Beringer’s Conjecture B on subdivisions and paradoxical reference graphs": "beringer-conjecture-b",
     "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",
     "Berndtsson’s conjecture on zeros close to the reals": "berndtsson-zeros-near-reals",
     "Dvořák and coauthors on nearest-neighbour graphs in products": "nearest-neighbour-product-structure",
