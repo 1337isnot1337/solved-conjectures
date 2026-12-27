@@ -2,6 +2,8 @@
 
 OpenAI Codex and Cinna Davis
 
+**Lean status:** none. These proofs are not formalized.
+
 **Partial results on the square peg problem.** A Jordan curve inscribes a square if, at each point, it either has a Liouville regular neighborhood or meets almost every sufficiently small circle centered there in $`O(r^{-\alpha})`$ points, where $`r`$ is the radius and $`0\le\alpha\lt2`$. The exponent and constant may depend on the center. We do not know whether every Jordan curve inscribes a square.
 
 The [research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3045) tracks the unrestricted question. The [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/SOURCES.md) distinguish the separate questions on spirals from this problem.
@@ -47,7 +49,7 @@ For approximations to a Jordan curve without the prescribed rectangle, a strip s
 | [Coils approaching a circle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/coils.md) | Absence of a fixed rectangle shape forces a quadratic drop in height over a bounded number of turns. There is a finite test for laws with vanishing derivative. Both double exponential families avoid the shape on a tail for every positive parameter. | [Two reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/coils-reviews.md) |
 | [Thin rectangles on successive beads](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/beads.md) | Every tail of Paloviita's nonregular arc contains rectangles of each of a fixed interval of thin shapes, including the limiting endpoint for the construction. | [Two reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/beads-reviews.md) |
 
-OpenAI Codex developed the arguments for Cinna Davis's project. The reviews were separate Codex readings of the written arguments. None of these proofs has been formalized in Lean.
+OpenAI Codex developed the arguments for Cinna Davis's project. The reviews were separate Codex readings of the written arguments.
 
 The [research version](https://github.com/1337isnot1337/solved-conjectures/blob/1bd2c9f9c05a91a76bf04708d803325320438226/research/toeplitz-square-peg/README.md) records the source texts for the review digests. The catalogue copies update cross-links and research status wording. The mathematical arguments are unchanged.
 
