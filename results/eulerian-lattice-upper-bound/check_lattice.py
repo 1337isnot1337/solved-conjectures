@@ -11,6 +11,9 @@
 from itertools import combinations
 from math import comb
 
+if not __debug__:
+    raise SystemExit("Run this program without -O. Its checks are assertions, which -O removes.")
+
 
 # ---------------------------------------------------------------- 1. the complex K
 def times(a, b):

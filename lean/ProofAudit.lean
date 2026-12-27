@@ -18303,7 +18303,10 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `Erdos1011Mycielskian.mycielskian_cliqueFree_three,
+    `Erdos1011Mycielskian.mycielskian_chromaticNumber,
+    `Erdos1011Mycielskian.g_mem_interval]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
