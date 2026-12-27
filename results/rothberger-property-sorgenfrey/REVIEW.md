@@ -8,7 +8,7 @@ Problem 534Z(e) in D. H. Fremlin, *Measure Theory*, Volume 5, [Chapter 53](https
 
 ## Proof review
 
-Claude wrote the proof. Two Claude sessions and one Codex session that did not develop it each read the complete argument in the version with SHA-256 `1c4ef18fec102fe87a4b2068739323615eed72b175e1bbcc2e41c613cfa04abe` and found no gap. Two of them suggested saying that the sets $`K\cap I_s`$ are open in $`K`$, which the proof of continuity uses. The published proof adds two sentences for this after equation (1) and changes the TeX command for the interior. It is otherwise the version that they read. They checked these points.
+Claude wrote the proof. Two Claude sessions and one Codex session that did not develop it each read the complete argument in the version with SHA-256 `1c4ef18fec102fe87a4b2068739323615eed72b175e1bbcc2e41c613cfa04abe` and found no gap. Two of them suggested saying that the sets $`K\cap I_s`$ are open in $`K`$, which the proof of continuity uses. The published proof adds two sentences for this after equation (1). For display on GitHub and the website, it also changes the notation for the interior in three places and uses ordinary fractions in the continued fraction for the map onto the unit interval. These edits leave the argument unchanged. The readers checked the following points.
 
 - The interiors of Sorgenfrey-open sets cover all but countably many points, and the homeomorphism of the line that moves these points to the rational numbers.
 - The compactness of $`K`$, equation (1), the continuity of $`\varphi`$, and that $`\varphi`$ is at most two-to-one and restricts to a homeomorphism onto the irrational numbers.

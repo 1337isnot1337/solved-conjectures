@@ -54,7 +54,7 @@ This is clear for $`d_\emptyset=\max K`$. If $`s=tn`$, then $`I_{t(n+1)}`$ is th
 **A map onto $`[0,1]`$.** We use continued fractions
 
 ```math
-[a_1,a_2,\dots]=\cfrac1{a_1+\cfrac1{a_2+\cdots}} .
+[a_1,a_2,\dots]=\frac1{a_1+\frac1{a_2+\cdots}} .
 ```
 
 Let $`\varphi:K\to[0,1]`$ be defined by $`\varphi(\psi(x))=[x(0)+1,x(1)+1,\dots]`$ for $`x\in\mathbb N^{\mathbb N}`$ and $`\varphi(d_s)=[s(0)+1,\dots,s(n-1)+1]`$ for $`s\in\mathbb N^n`$, in particular $`\varphi(d_\emptyset)=0`$. This map is continuous. At a point of $`P`$ this holds since $`\varphi[K\cap I_s]`$ is contained in the set of all numbers whose expansion begins with $`s(0)+1,\dots,s(n-1)+1`$, and the diameter of this set tends to 0 for $`n\to\infty`$. At $`d_s`$ it holds since the sets $`\{d_s\}\cup\bigcup_{n\ge m}(K\cap I_{sn})`$ are a base of neighbourhoods of $`d_s`$ in $`K`$ by (1), and $`[s(0)+1,\dots,s(n-1)+1,a,\dots]`$ converges to $`[s(0)+1,\dots,s(n-1)+1]`$ if $`a\to\infty`$, uniformly in the terms after $`a`$.
