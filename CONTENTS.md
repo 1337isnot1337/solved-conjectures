@@ -676,7 +676,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | Arbitrarily large graphs rule out the four-vertex path alternative with the original pure blockade bounds. Stronger examples exclude every pure pair of fixed positive linear width while every induced subgraph on at least two vertices fails to split at any $`0<x\le1/2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/REVIEW.md) |
+| [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | Arbitrarily large graphs rule out the four-vertex path alternative with the original pure blockade bounds. Stronger examples exclude every pure pair of fixed positive linear width while every induced subgraph on at least two vertices fails to split at any $`0<x\le1/2`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/REVIEW.md) · [Lean scope](results/nguyen-splitting/FORMALIZATION.md) |
 
 ## How many components can be separated in each degree?
 

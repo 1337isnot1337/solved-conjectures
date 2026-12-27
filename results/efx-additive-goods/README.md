@@ -14,7 +14,7 @@ The [ordered-preference extension](ORDER.md) covers some full-rank matrices. [Su
 
 The [reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/THREE-TYPES.md) uses Yaqiao Li's [offer theorem and structural lemmas](https://arxiv.org/html/2612.36871v1). It forces a counterexample, after putting aside equal shares, to have exactly three copies of a common top type. The [rounding proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/ROUNDING.md) splits the two copies held by the envied agent and allocates the lower types so that two agents improve and the third loses nothing. This contradicts the choice of the partial allocation.
 
-A [separate result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/OFFERS.md) allows any number of goods types and a monotone fourth agent when one of the three additive agents respects all unanimous weak comparisons of the other two. It also gives a sufficient condition based on agreement about each singleton.
+A [separate result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/OFFERS.md) allows any number of goods types and a monotone fourth agent when one of the three additive agents respects all unanimous weak comparisons of the other two. A second condition suffices on its own. For each good, some pair of the three additive agents must agree on every comparison of that good with a bundle, including ties. The pair may vary with the good.
 
 These written results concern existence. They give no Pareto optimality guarantee. The [source audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/FOUR-AUDIT.md) compares earlier bounds and the [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/FOUR-REVIEW.md) records the independent checks. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/check_rounding.py) tests the rounding step on 10,000 examples. The new results have no Lean proof here. OpenAI Codex developed them for Cinna Davis's project.
 
@@ -106,6 +106,6 @@ Exchanging left and right gives a minimal envied subset $E_R$ from $K_L$ and $D_
 
 The obstruction is necessary for a good to remain unused in the chosen maximal state. Its presence alone does not imply failure. For example the good $(3,3)$ and the other two goods $(4,0),(0,4)$ give roots $1/4$ and $3/4$. With just the two endpoint agents, giving each her preferred axis good and adding the middle good to either bundle is EFX.
 
-The remaining rank-two case allows a missing good above the lower boundary, with the two discarded sets each cheaper than that good throughout the open interval between the roots. Higher rank also loses the source shortcut used here. Neither the full rank-two question nor ProofAtlas 390 is settled.
+The remaining rank-two case allows a missing good above the lower boundary, with the two discarded sets each cheaper than that good throughout the open interval between the roots. Higher rank also loses the source shortcut used here. The full rank-two question and the unrestricted additive EFX problem remain open.
 
 See [sources and checks](SOURCES.md) for the target screen and scope of verification.

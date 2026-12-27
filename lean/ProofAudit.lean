@@ -18268,7 +18268,16 @@ run_cmd do
     `ConfortiCornuejolsRankThree.mfmc_of_link_matching_le_three,
     `ConfortiCornuejolsRankThree.mfmc_of_card_le_fifteen,
     `ErdosHajnalSzemerediContinuumTree.exists_continuum_graph,
-    `ErdosHajnalSzemerediContinuumTree.problem2_of_continuum_hypothesis]
+    `ErdosHajnalSzemerediContinuumTree.problem2_of_continuum_hypothesis,
+    `NguyenSplitting.theorem_one,
+    `NguyenSplitting.four_vertex_counterexamples,
+    `NguyenSplitting.nguyen_lemma,
+    `NguyenSplitting.rooted_alternative,
+    `NguyenSplitting.rooted_counterexamples,
+    `NguyenSplitting.rooted_classification,
+    `NguyenSplitting.semidense_alternative,
+    `NguyenSplitting.theorem_one_terminal,
+    `NguyenSplitting.thinRoot_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
