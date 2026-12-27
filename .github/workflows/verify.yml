@@ -2066,6 +2066,26 @@ jobs:
       - name: Install NumPy, SciPy and SymPy for later steps
         if: ${{ !contains(steps.scope.outputs.skip, ',v565,') }}
         run: python3 -m pip install numpy==2.2.6 scipy==1.15.3 sympy==1.14.0 mpmath==1.3.0
+      - name: Check the coefficients and constants for the odd q-product conjectures
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3189,') }}
+        working-directory: results/bbk-q-product-monotonicity
+        run: |
+          python3 -I -B small.py
+          python3 -I -B phi.py
+          python3 -I -B cert.py
+          g++ -std=c++17 -O3 -march=native low.cpp -o "$RUNNER_TEMP/bbk-low"
+          g++ -std=c++17 -O3 -march=native rect.cpp -o "$RUNNER_TEMP/bbk-rect"
+          "$RUNNER_TEMP/bbk-low" 81 2631 5264
+          pids=()
+          for range in "6 67" "68 73" "74 77" "78 80"; do
+            "$RUNNER_TEMP/bbk-rect" $range > "$RUNNER_TEMP/bbk-rect-${range% *}.txt" &
+            pids+=("$!")
+          done
+          failed=0
+          for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
+          cat "$RUNNER_TEMP"/bbk-rect-*.txt
+          test "$failed" = 0
+          test "$(grep -c '^a=[0-9]* .* ok ' <(cat "$RUNNER_TEMP"/bbk-rect-*.txt))" = 75
       - name: Check Erdős–Gyárfás exterior matching and acyclic cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v384,') }}
         run: |
@@ -2566,6 +2586,9 @@ jobs:
       - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
         if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
         run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check intersecting families with distinct set sizes
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
+        run: python3 -I -B results/distinct-size-fractional-families/check_construction.py
       - name: Check symmetric tournament matrices with few labels and rational linear functions
         if: ${{ !contains(steps.scope.outputs.skip, ',v3238,') }}
         env:
