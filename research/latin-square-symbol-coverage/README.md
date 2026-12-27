@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
-Take an order-$n$ Latin square and choose some of its rows and columns. How large must the two sets be to see every symbol at their intersections? The [question after Theorem 14 of Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26) also asks how many distinct symbols are guaranteed when the dimensions are prescribed.
+Take a Latin square of order $n$ and choose some of its rows and columns. How large must the two sets be to see every symbol at their intersections? The [question after Theorem 14 of Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26) also asks how many distinct symbols are guaranteed when the dimensions are prescribed.
 
 ## The square case
 

@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
-Let $`b_n(a)`$ be the least $b$ such that in every order-$n$ Latin square one can choose $a$ rows and $b$ columns whose intersections contain every symbol. We prescribe the **number** of rows. Both sets of labels may be chosen after seeing the square.
+Let $`b_n(a)`$ be the least $b$ such that in every Latin square of order $n$ one can choose $a$ rows and $b$ columns whose intersections contain every symbol. We prescribe the **number** of rows. Both sets of labels may be chosen after seeing the square.
 
 **Corollary.** Suppose $a\to\infty$ and $a=o(n)$. Put $q=n/a$ and $h=\min(a,q)$. Using natural logarithms,
 
