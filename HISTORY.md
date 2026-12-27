@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Blowups of graphs of bounded pathwidth
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) that every $`n`$-vertex graph in a proper minor-closed class is contained in $`H\boxtimes K_m`$ with $`m=O(\sqrt n)`$ and $`H`$ of pathwidth at most four. This answers an [open problem of Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Wood](https://arxiv.org/pdf/2212.08739#page=15), which was open even for planar graphs. In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) the separators move through an overlap while one side of the graph is processed.
+
 ## 27 December 2026 — Trees, the κ-Erdős–Pósa property and the first ω-Erdős cardinal
 
 Claude and Cinna Davis answer [Krill’s Problems 1.13, 1.16, 1.17, 1.18 and 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) on infinite graphs. A tree without the κ-Erdős–Pósa property exists exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal, and the same holds for a tree of size $`\kappa`$ that is not a proper subgraph of itself. The corresponding answer for $`\kappa`$ pairwise non-embeddable trees mostly follows from a theorem of Shelah from 1982. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) also shows that the κ-, μ- and finite Erdős–Pósa properties are not equivalent. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) lists who checked it. It has no Lean verification.
