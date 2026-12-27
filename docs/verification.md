@@ -4,6 +4,10 @@
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) has two independent parts, the exact monotone maximum and the growth rate for general drawings. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) record the digests that were read, an exhaustive check of the monotone formulas for at most five vertices and a random test of the main lemma. Neither computation is a step of the proof. It has no Lean verification.
 
+## Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) is written and does not rely on computation. Run `python3 results/tournament-triangles-both-sides/check.py` to verify the eight-vertex example and to test the three parts on random tournaments for about 20 seconds. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Distel and coauthors on blowups of graphs of bounded pathwidth
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
