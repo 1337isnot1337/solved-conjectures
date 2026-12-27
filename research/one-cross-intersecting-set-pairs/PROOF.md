@@ -58,7 +58,7 @@ W(r)=(1+\delta_r)\frac{m^2}r .
 
 **Proposition 3.** There is an absolute constant $`\delta_0\in(0,1]`$ such that $`\max(\delta_r,\delta_{r'})\ge\delta_0`$ whenever $`r=3q`$ and $`r'=4q`$ for an integer $`q\ge1`$ with $`4q\le m`$.
 
-*Proof.* Let $`\delta=\max(\delta_r,\delta_{r'})`$. We assume that $`\delta`$ is small and derive a contradiction. The notation $`O(\cdot)`$ involves absolute constants only. In particular they do not depend on $`m`$ and $`q`$.
+*Proof.* Let $`\delta`$ be a positive number with $`\max(\delta_r,\delta_{r'})\le\delta`$. We assume that $`\delta`$ is small and derive a contradiction. The notation $`O(\cdot)`$ involves absolute constants only. In particular they do not depend on $`m`$ and $`q`$.
 
 *Notation.* Let $`C=C_r`$, $`C'=C_{r'}`$, $`s=m/r`$ and $`s'=m/r'=\frac34s`$. Let $`\Pi,\Pi'`$ be the projections of Lemma 2 for $`C,C'`$. Then $`E=C-s\Pi`$ and $`E'=C'-s'\Pi'`$ satisfy
 
