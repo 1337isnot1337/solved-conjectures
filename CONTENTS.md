@@ -1755,6 +1755,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | For every fixed totally real algebraic integer of degree $`d>1`$, the maximum multiplicity in simple graphs on $`n`$ vertices is $`n/d-O_\lambda(n/\log n)`$. A symmetric integer matrix of order $`4dm`$ always attains multiplicity at least $`4m-1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) · [Error estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) · [Sharpness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md) |
 
+## Quadratic growth for matrices with prescribed entries
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | A primitive linear relation on the allowed nonzero entries gives symmetric zero-diagonal matrices of every order $`n`$ and rank $`O_L(\sqrt n)`$, over every field. This excludes growth strictly between linear and quadratic. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) |
+
 ## Rank of symmetric tournament matrices
 
 | Problem | Result | Formalization | Evidence |
