@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — A non-elementary group without nontrivial uniformly recurrent subgroups
+
+Claude and Cinna Davis answer the question in the second sentence of [Problem 9.5 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). A group whose only uniformly recurrent subgroups are the trivial ones [need not be elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/PROOF.md) builds a topologically simple example from $`\mathrm{SL}_2(\mathbb Q_p)`$ with repeated wreath powers.
+
 ## 27 December 2026 — Topologically simple elementary groups of large rank
 
 Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). Topologically simple elementary groups [need not have rank 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md), and every elementary group is a quotient of a closed subgroup of one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) takes a limit of wreath powers along the dyadic rationals.
