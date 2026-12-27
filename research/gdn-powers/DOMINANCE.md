@@ -16,8 +16,8 @@ The condition permits short intersecting cycles and arbitrarily dense support. I
 
 Positive diagonal similarity preserves the signs, and scaling reduces (1) to $u=1$. We may assume row diagonal dominance. Write
 ```math
- A=D(I+P),\qquad D=\operatorname{diag}(d_i),\qquad
- q_i=\frac{d_i}{1+d_i},\qquad Q=\operatorname{diag}(q_i).
+ A=D(I+P),\qquad D=\mathop{\mathrm{diag}}(d_i),\qquad
+ q_i=\frac{d_i}{1+d_i},\qquad Q=\mathop{\mathrm{diag}}(q_i).
 ```
 Here $P$ is nonnegative with zero diagonal and row sums at most one. Use a zero row if $d_i=0$. All $q_i$ lie in $[0,1)$. The inverse of $I+A$ is $(I+QP)^{-1}(I+D)^{-1}$, with an absolutely convergent geometric series in $-QP$. For the limit assertion, all eigenvalues before passing to the limit have nonnegative real part by the row disks. The closed right half-plane condition persists, so $A+uI$ stays invertible.
 
@@ -46,8 +46,8 @@ In $A^h$ the contribution of $W$ comes from inserting $h-k$ stays at the $k+1$ p
  \begin{aligned}
  \sum_{r\ge1} B_r(W)z^{r-1}
    &=\frac{\displaystyle\prod_{a=0}^k
-            \frac{1+d_{x_a}}{1-zd_{x_a}}-1}{1+z}\\
-   &=\frac{\displaystyle\prod_{a=0}^k
+            \frac{1+d_{x_a}}{1-zd_{x_a}}-1}{1+z}
+   \\ &=\frac{\displaystyle\prod_{a=0}^k
             \big(1-(1+z)q_{x_a}\big)^{-1}-1}{1+z}.
  \end{aligned}
 ```

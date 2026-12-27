@@ -18,9 +18,11 @@ The general [question of Han, Johnson and Paparella](https://arxiv.org/pdf/1407.
 
 The [diagonal dominance theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/DOMINANCE.md) proves the same resolvent inequality for all nonnegative matrices that are row diagonally dominant after positive diagonal similarity, including limits. It uses first returns of walks and has no spectral hypothesis. For the diagonalizable members with real nonnegative spectrum the power threshold is again sharp in every order.
 
+**Lean status:** none. The arguments are written proofs. The exact checks cover examples and do not enter the proofs.
+
 ## A polynomial for each set
 
-Write $V=\{1,\ldots,n\}$, $d_i=a_{ii}$, and use
+Write $`V=\{1,\ldots,n\}`$, $d_i=a_{ii}$, and use
 ```math
   p_U(x)=\det(xI-A[U,U]),\qquad p=p_V,\qquad
   b_S(x)=\prod_{i\in S}(x-d_i).
@@ -107,7 +109,7 @@ For a complement $B$ of size $r\ge 1$, a more restrictive but simple sufficient 
 
 For each odd $n\ge7$, set $g=n-2$, $d_1=0$ and $d_i=4i$ for $2\le i\le n$. Take a directed cycle in the order $1,2,\ldots,n,1$ and add the arrow $g\to1$, all arrows of weight one. This matrix satisfies the [two-omission theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/TWO.md). It cannot be a limit of matrices with scaled row diagonal dominance, since the full cycle has positive weight and the product of the diagonals is zero.
 
-Put $S=\{1,\ldots,g\}$ and $B=V\setminus S$. Then
+Put $`S=\{1,\ldots,g\}`$ and $B=V\setminus S$. Then
 ```math
              p=(b_S-1)b_B-1,\qquad p_B=b_B,\qquad G_S=b_B+1.
 ```
