@@ -14,4 +14,6 @@ Think of a color as an entry of an $m$ by $2m$ array. A rainbow copy uses either
 * The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md) compares earlier examples, records two independent mathematical readings and explains the limits of the search for prior resolutions.
 * The [Python verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/check.py) checks widths 4 through 64 and directly enumerates the two-row candidates through width 8. Run `python3 -I -B check.py` in this directory. The proof uses no computational assumption.
 
-This result has no Lean formalization. It concerns proper colorings of a particular family of bipartite hosts. The [balanced complete-graph problem](https://www.erdosproblems.com/811) is separate.
+
+
+**Lean status:** full. The written theorem is [proved in Lean](FORMALIZATION.md). It concerns proper colorings of a particular family of bipartite hosts. The [balanced complete-graph problem](https://www.erdosproblems.com/811) is separate.
