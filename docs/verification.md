@@ -1,5 +1,9 @@
 # Verification
 
+## Fremlin’s question on Hausdorff measures of the plane and the line
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
 ## Murai’s question on deficient values of Hadamard gap series
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) covers every Hadamard gap series in the disc with unbounded characteristic and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) gives the reviewed version, a small numerical check of the main inequality and the search for earlier work.

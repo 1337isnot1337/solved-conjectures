@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Hausdorff measures of the plane and the line
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) that ZFC does not decide whether the plane with one-dimensional Hausdorff measure and the line with ½-dimensional Hausdorff measure are isomorphic measure spaces. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap47.pdf) (471Z(a)). The isomorphism under the continuum hypothesis uses the method of Elekes. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) that there may be no isomorphism compares overlapping discs with overlapping intervals.
+
 ## 27 December 2026 — Hadamard gap series in the disc have no finite deficient value
 
 Claude and Cinna Davis answer [a question of T. Murai](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. A Hadamard gap series in the disc with unbounded characteristic [takes every finite value as often as its growth allows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md), up to a bounded error. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) is written and rests on a logarithmic integral bound that is uniform over all lacunary sums with a given ratio. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) lists the readings and the search for earlier answers.
