@@ -136,7 +136,7 @@ Lemma 2(a) holds with the same proof. The residue of $`\ell_v(u)`$ modulo 4 does
 Let $`t`$ be the top of $`F`$. Statement (2) holds as before. For $`w`$ on a path in the forest from $`t`$ to a vertex of $`F`$ let $`c_w`$ be the value of $`\ell_w-\lambda`$ on $`F\cap B(w)`$, and let $`U_w=c_w+\frac52`$. Since $`-\frac12\le\lambda<\frac52`$ on $`F`$,
 
 ```math
-\ell_w(g)<U_w\le\ell_w(g)+3\qquad\text{for all }g\in F\cap B(w). \tag{4}
+\ell_w(g)\lt U_w\le\ell_w(g)+3\qquad\text{for all }g\in F\cap B(w). \tag{4}
 ```
 
 **Lemma 4′.** Let $`R=U_t-\min_{B(t)}\ell_t`$. Let $`w`$ be on the path from $`t`$ to a vertex of $`F`$ in the forest, and let $`y\in B(w)`$ with $`\ell_w(y)<U_w`$. Then some vertex of $`B(t)`$ has distance at most $`R-(U_w-\ell_w(y))`$ from $`y`$.
