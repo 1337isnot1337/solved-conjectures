@@ -8,7 +8,7 @@ W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https:/
 
 ## Proof review
 
-Four Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read the [first version](https://github.com/1337isnot1337/solved-conjectures/blob/8400a979fa40ee98709cc9321c304a3f133b6674/research/rubel-range-univalent-perturbation/PROOF.md) (Git blob `887c840d4a5aaa9b53e3fcebe7ec298fbae614c5`). They checked these points.
+Five Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read the [first version](https://github.com/1337isnot1337/solved-conjectures/blob/8400a979fa40ee98709cc9321c304a3f133b6674/research/rubel-range-univalent-perturbation/PROOF.md) (Git blob `887c840d4a5aaa9b53e3fcebe7ec298fbae614c5`). They checked these points.
 
 - Section 1: the order of the choices, the total length of the excluded intervals, and the distances between the zones.
 - Lemma 1: the overlaps of the parts of each tentacle, and that a tentacle meets no other zone.
@@ -24,4 +24,4 @@ These are internal mathematical reviews by AI systems. The proof has not been re
 
 ## Earlier work
 
-Searches on 27 December 2026 covered arXiv, DataCite and Zenodo, Hexagon, GitHub, public collections of problems solved with AI, the web and this collection. None gave an answer to the question. This is a bounded search and does not rule out unindexed work.
+Searches on 27 December 2026 covered arXiv, DataCite and Zenodo, Hexagon, GitHub, public collections of problems solved with AI, the web and this collection. I found no previous resolution. An [October 2026 draft in Alec Kriebel’s repository](https://github.com/AlecKriebel/Math/pull/502) studies a different surjection, $`2z(1+z)/(1-z)^2`$. Its [affine perturbation result](https://github.com/AlecKriebel/Math/blob/9ebec2aac70dded778d3efdff47ba9cf72dfcdba/unsolved_math_prioritization/attempts/2306052/artifacts/PROOF.md) gives bounded univalent perturbations preserving that function’s range. Rubel’s question asks whether such a perturbation exists for every surjection. This is a bounded search and does not rule out unindexed work.

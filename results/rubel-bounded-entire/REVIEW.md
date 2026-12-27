@@ -8,7 +8,9 @@ W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https:/
 
 ## Proof review
 
-Two Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read exactly the published text (Git blob `8d7c3e520570c6d97642d2a1a001a7a5456e5e78`). They checked these points.
+Three Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read the [version before the publication edit](https://github.com/1337isnot1337/solved-conjectures/blob/3c632a9e24c9fb9321a3ccf18c1d5a5108907ee0/results/rubel-bounded-entire/PROOF.md) (Git blob `8d7c3e520570c6d97642d2a1a001a7a5456e5e78`). A Codex reviewer later expanded only the second remark, citing the sectorial asymptotics and moving any zeros on the boundary rays as well as those in the open sector. The theorem and its proof are unchanged. The three readings predate that edit.
+
+The three readers checked the following points.
 
 - Section 1: that $`E`$ is closed, the bound for $`e^zP(z)`$ on the sector and on the discs, and the lower bound for the product $`g`$.
 - Step 1: Jensen’s formula on the circle around $`x_n`$, that the scaled discs do not meet the two fixed domains, and the two uses of Harnack’s inequality.
