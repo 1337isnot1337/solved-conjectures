@@ -133,8 +133,7 @@ This flat length element defines a compact length metric inducing the surface to
 For any fixed angle $`\alpha`$,
 
 ```math
- \int|\sin(\theta-\alpha)|\,d\mu_x(\theta)\ \ge\
- \frac1k\sum_{j=0}^{k-1}\sin(\pi j/k)=c_k . \tag{4}
+ \int|\sin(\theta-\alpha)|\,d\mu_x(\theta)\ \ge\ \frac1k\sum_{j=0}^{k-1}\sin(\pi j/k)=c_k . \tag{4}
 ```
 
 To see this, use the polynomial of degree at most $`k-1`$ interpolating $`\sqrt{s}`$ at the distinct values $`s=\sin^2(\pi j/k)`$ and matching its derivative at the interior values. This gives exactly $`k`$ conditions, since the interior nodes occur twice in the list. The polynomial is a lower bound on $`[0,1]`$. For a direct remainder argument first interpolate $`\sqrt{s+\epsilon}`$ for $`\epsilon>0`$. The sign of its $`k`$-th derivative is $`(-1)^{k-1}`$. In the interpolation remainder the product has the same sign, since the simple nodes are zero and, only when $`k`$ is even, one. Let $`\epsilon\downarrow0`$. The bound is strict off the nodes, as the absolute derivative of order $`k`$ is bounded below uniformly for $`0\lt\epsilon\le1`$ on this interval.
