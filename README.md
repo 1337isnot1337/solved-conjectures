@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 408 ranked results:** ✅ 268 verified · 🟡🟢 68 partial · ⬜ 72 none
+**Lean proofs of the 408 ranked results:** ✅ 269 verified · 🟡🟢 68 partial · ⬜ 71 none
 
 ## Results
 
@@ -145,7 +145,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **150.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **329.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ✅ |
 | **151.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 | **330.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
 | **152.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **331.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ✅ |
-| **153.** [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | ⬜ | **332.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
+| **153.** [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | ✅ | **332.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
 | **154.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ✅ | **333.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
 | **155.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | 🟡 | **334.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
 | **156.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **335.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |

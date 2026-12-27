@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
+
+A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
 ## 27 December 2026 — Smooth isosystolic surfaces
 
 [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) has an affirmative existence answer. On a smooth genus-two example, shortest noncontractible loops pass through every point. The [variation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) rules out smooth local maximizers of the systolic ratio in any conformal class on a closed surface of negative Euler characteristic. The two results appear together with [independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md).
@@ -19,6 +23,10 @@ A new Lean module proves the [rank-three reduction and three sufficient conditio
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
+
+## 27 December 2026 — Lean proof of the induced path splitting results
+
+A new Lean module proves the [answer to Nguyen's splitting question](results/nguyen-splitting/FORMALIZATION.md).
 
 ## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
 
