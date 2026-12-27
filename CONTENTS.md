@@ -1447,6 +1447,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | [Problem 24 of the 2024 Barbados workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6) has a positive answer. Every tournament of chromatic number at least four has a vertex with a cyclic triangle among its out-neighbors and another among its in-neighbors. This was known from chromatic number five on and fails at three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/check.py) |
 
+## Square-complementary graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Sivaraman’s question on coloring square-complementary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) | [Problem 30 of the 2024 Barbados workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf) has a negative answer. For every prime power $`q\equiv3\pmod4`$ with $`q\ge43`$ there is a graph on $`q^3`$ vertices whose square is isomorphic to its complement and whose chromatic number and clique number are both $`q`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/check.py) |
+
 ## Hypertournaments
 
 | Result | Scope | Lean status | Evidence |

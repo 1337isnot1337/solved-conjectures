@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Square-complementary graphs with unbounded chromatic number
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) that graphs whose square is isomorphic to their complement can have arbitrarily large chromatic number and clique number. This answers [Problem 30 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf), posed by Sivaraman. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/PROOF.md) uses halves of conics in finite projective planes. It builds on a criterion of [idyllic47](https://github.com/idyllic47/squco-chromatic-lean4), who gave one such graph with chromatic number 67.
+
 ## 27 December 2026 — Lean disproof of Achour’s saturation conjecture
 
 A new Lean module proves the [disproof and the classification by maximum degree](results/achour-saturation/FORMALIZATION.md).
