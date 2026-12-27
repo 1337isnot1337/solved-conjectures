@@ -2,6 +2,18 @@
 
 [Power bounds for the maximum and both companions](power-bounds.md) · [Sources and checks](power-audit.md)
 
+## Quotient descent, 27 December 2026
+
+The largest prime power dividing a repeated maximum $`M`$ must be less than $`M^{1/\sqrt2}`$. Also, each member $`Z`$ of the complementary split below satisfies $`(3M)^{70}\lt2^{49}Z^{239}`$. These are partial results. They strengthen the factor tests without excluding all collisions.
+
+- The proof is at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/markov-uniqueness/quotient-descent.md .
+- The arithmetic cross-check is at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/markov-uniqueness/check_quotient_descent.py . On 27 December, Python checked the height constants, all stopping words of length below five and 84 reverse examples. These examples test the divisions and congruences. They do not prove the universal bounds.
+- A second OpenAI Codex session independently checked the written argument with SHA-256 `2fc713c4a22e0eebb971033169faf31884e8296db579faaf79cd0e073ce3ae70`. It verified the norm input against the published result, the three divisions, the conserved divisor, both height recurrences, the short words and the reverse congruences for prime powers. It reported no gap. The review did not assess priority or the program. The new bounds have no Lean verification.
+
+The 27 December screen covered both spellings of Markov, unicity, repeated maxima, ambiguous classes and the companion and prime-power tests. It included the sources below, papers citing Zhang, DataCite, Hexagon, Palomar, personal repositories, the repository’s prior-art venues and both branch histories. Some sources were accessible only through indexes. No matching exponent or unconditional solution was found. The scope check at https://github.com/1337isnot1337/solved-conjectures/issues/400#issuecomment-8107869237 distinguishes the finite range left by Theorem 1.1 of https://hexagonmath.org/pdf/2612.05259v5#page=2 from the much larger bound in its landing-page abstract. Neither endpoint is used in this descent.
+
+## Earlier denominator argument
+
 **Partial research.** The odd part of any repeated largest Markov coordinate must factor into two coprime members of a set with $`O((\log X)^4)`$ elements up to $`X`$. The factor condition comes from sums and differences of normalized characteristic roots. It gives a positive-density set of cofactors $`e`$ for which uniqueness holds at every $`e p^j`$ with $`p`$ an odd prime coprime to $`e`$. Exact certificates give some of these entire arithmetic families. The unrestricted conjecture remains open. [Issue #400](https://github.com/1337isnot1337/solved-conjectures/issues/400)
 
 ## Target and sources
