@@ -16,7 +16,7 @@ We write $`x\parallel y`$ if $`x`$ and $`y`$ are incomparable, and $`I(x)=\{y:y\
 \varphi_P(T)=\{x\in P: |I(x)\cap T|\lt\kappa\}.
 ```
 
-We call $`T`$ *$`\kappa`$-stable in $`P`$* if $`\varphi_P(T)=T`$. So every element of $`T`$ is incomparable to fewer than $`\kappa`$ elements of $`T`$, and every element of $`P\setminus T`$ is incomparable to at least $`\kappa`$ of them. We say that $`T`$ *$`\kappa`$-attacks* $`x`$ if $`|I(x)\cap T|\ge\kappa`$.
+We call $`T`$ *$`\kappa`$-stable* in $`P`$ if $`\varphi_P(T)=T`$. So every element of $`T`$ is incomparable to fewer than $`\kappa`$ elements of $`T`$, and every element of $`P\setminus T`$ is incomparable to at least $`\kappa`$ of them. We say that $`T`$ *$`\kappa`$-attacks* $`x`$ if $`|I(x)\cap T|\ge\kappa`$.
 
 **Theorem 2.** Let $`\kappa`$ be an infinite cardinal. Every poset of finite width has a $`\kappa`$-stable subset.
 
@@ -28,7 +28,7 @@ The axiom of choice is used throughout. All statements have dual versions, in wh
 
 ## 2. Admissible sets
 
-Fix $`\kappa`$. Let $`P`$ be any poset and $`\varphi=\varphi_P`$. If $`S\subseteq T`$, then $`\varphi(T)\subseteq\varphi(S)`$. Also $`\varphi(S\cup T)=\varphi(S)\cap\varphi(T)`$. A set $`K\subseteq P`$ is *admissible in $`P`$* if $`K\subseteq\varphi(K)`$ and $`K\subseteq\varphi(\varphi(K))`$. In words, for each $`k\in K`$ the set $`I(k)\cap K`$ has fewer than $`\kappa`$ elements, and $`K`$ $`\kappa`$-attacks all but fewer than $`\kappa`$ elements of $`I(k)`$. Stable sets are admissible. If $`|I(x)|\lt\kappa`$, then $`\{x\}`$ is admissible.
+Fix $`\kappa`$. Let $`P`$ be any poset and $`\varphi=\varphi_P`$. If $`S\subseteq T`$, then $`\varphi(T)\subseteq\varphi(S)`$. Also $`\varphi(S\cup T)=\varphi(S)\cap\varphi(T)`$. A set $`K\subseteq P`$ is *admissible* in $`P`$ if $`K\subseteq\varphi(K)`$ and $`K\subseteq\varphi(\varphi(K))`$. In words, for each $`k\in K`$ the set $`I(k)\cap K`$ has fewer than $`\kappa`$ elements, and $`K`$ $`\kappa`$-attacks all but fewer than $`\kappa`$ elements of $`I(k)`$. Stable sets are admissible. If $`|I(x)|\lt\kappa`$, then $`\{x\}`$ is admissible.
 
 **Lemma 3.** If every nonempty subset $`U`$ of $`P`$ has a nonempty subset that is admissible in $`U`$, then $`P`$ has a $`\kappa`$-stable set.
 
@@ -301,7 +301,7 @@ For a good up-end $`D(e)`$ is the union of $`R(e,t)`$ and the set in the second 
 
 If $`e\sim f`$ and $`t\in e`$, then $`R(f,s)\subseteq R(e,t)`$ for all late terms $`s`$ of $`f`$. So $`\sigma(e)`$, $`V^-(e)`$ and the property of being good depend only on the equivalence class of $`e`$. If $`W`$ is a down-closed subset of $`V`$ and $`e\subseteq W`$, then $`V^-(e)`$ and all $`R(e,t)`$ are contained in $`W`$. So they, $`\sigma(e)`$ and the property of being good are the same in $`V`$ and in $`W`$.
 
-Let $`e`$ be an end of $`V`$. A spine partition of a subset of $`V`$ *has room at $`e`$* if for each $`t\in e`$ at least $`\sigma(e)`$ of its classes are contained in $`R(e,t)`$. It suffices to check this for all late terms $`t`$. This property too depends only on the equivalence class of $`e`$.
+Let $`e`$ be an end of $`V`$. A spine partition of a subset of $`V`$ *has room* at $`e`$ if for each $`t\in e`$ at least $`\sigma(e)`$ of its classes are contained in $`R(e,t)`$. It suffices to check this for all late terms $`t`$. This property too depends only on the equivalence class of $`e`$.
 
 Let $`\nu`$ be an infinite cardinal. A *$`\nu`$-tower* is a poset $`V`$ of finite width with $`|V|=\nu`$ that has an up-end $`h`$ such that $`V=D(h)`$ and
 
