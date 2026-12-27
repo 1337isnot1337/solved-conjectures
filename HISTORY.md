@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Vertex-transitive Seymour orientations
+
+The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
+
 ## 27 December 2026 — Complete EFX for four agents with three types of goods
 
 [Four agents can divide any number of copies of three types of goods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/README.md#complete-allocations-for-four-agents) with envy eliminated by deleting any one good from the observed bundle. A second argument gives sufficient conditions on the preferences of three agents when the fourth is monotone.
@@ -55,6 +59,10 @@ A new Lean module proves the [oscillating partition of the squarefree integers](
 ## 27 December 2026 — Lean proof of the threshold subgraph bound
 
 A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).
+
+## 27 December 2026 — Testing the max-flow min-cut property of ideal clutters
+
+The [half-rank theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/README.md) answers Abdi and Schwarcz’s constant-factor question. It reduces the cover value needed to detect a failure to at most half the ground-set size. The Conforti–Cornuéjols conjecture remains open.
 
 ## 27 December 2026 — Lean proof of the laced cups conjecture
 
