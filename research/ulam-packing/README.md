@@ -193,6 +193,21 @@ six planes tangent at the oblique contacts of hexagonal close packing.
     projection of a common ambient direction at enough contacts
     to apply the previous estimate. Thus with positive probability
     at least one field must have gradients spanning its whole plane.
+16. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/PLANE-SHIFTS.md>
+    keeps the frequencies in a fixed plane through the origin.
+    Conditional independence for any three fields permits a
+    six-dimensional space of simultaneous shifts. This gives a
+    projection bound and a sufficient test for a strict loss of
+    gradient energy on passing to those frequencies. Whether a
+    polynomial weight passes the test in that note is unresolved.
+17. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/TILT.md>
+    retains two complete fields. After conditioning near an
+    extremum in the first one, a change of measure improves the
+    estimate at the second in return for a covariance term at the
+    other four. Fourier expansion reduces the off-diagonal
+    constraints on a positive semidefinite matrix to five linear
+    equations per pair of contacts. This gives additional tests
+    for the plane energy estimate.
 
 ## A different periodic packing
 
@@ -416,3 +431,14 @@ with assertions enabled. The 1,092 strict integer comparisons
 and the checks of the vanishing coefficients passed. The internal
 reviews found no blocker in the steps checked. These are written
 proofs with a small exact calculation, without formal verification.
+
+A separate OpenAI Codex session checked the plane argument at
+SHA-256 `17d22219aab37f79b64422e4aa07b2a626ee726377e520f01f3e42b18872d1bc`
+and the change of measure at
+SHA-256 `39589798d3ee652fba6123c5ed4a878105c3205e3435380e8c254b8ffb46d69d`.
+The former review covered the restricted conditional distribution,
+the projections and the implication from (6) to (7). The latter
+covered the Hessian estimate, the weighted joint laws and the
+quartic constraints, assuming the restricted distribution. Neither
+review establishes the existence of a suitable averaging weight.
+The edits since the reviews are typesetting and review status.
