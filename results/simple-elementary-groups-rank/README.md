@@ -10,7 +10,7 @@ The characterisation is not given here.
 
 ## What follows
 
-Reid and Wesolek list seven kinds of topologically characteristically simple groups. They [did not know](https://arxiv.org/pdf/1601.07317#page=47) whether the sixth kind, built from topologically simple groups of rank greater than $`\omega+1`$, contains elementary groups. It does, because e Silva constructed [elementary groups of rank $`\omega^n+2`$ for every $`n`$](https://arxiv.org/abs/2310.13239), and the theorem applies to them.
+Reid and Wesolek list seven kinds of topologically characteristically simple groups. They [did not know](https://arxiv.org/pdf/1601.07317#page=47) whether the sixth kind, built from topologically simple groups of rank greater than $`\omega+1`$, contains elementary groups. It does, because e Silva constructed elementary groups of rank $`\omega^n+2`$ for every $`n`$ ([Main Theorem](https://arxiv.org/abs/2310.13239)), and the theorem applies to them.
 
 ## Idea of the proof
 
