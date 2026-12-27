@@ -171,6 +171,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
+## Chen–Liu–Qi–Yang on full stars with bounded matching number
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) computes a list of quadratics with admissible ranges and congruences for the exact extremal number. The arguments give bounds on missing pairs in the links and a construction for each list entry. The computation may take singly exponential time in a polynomial of the two parameters. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/REVIEW.md) records independent readings of all five sections and the comparison with earlier special cases. No numerical certificate is required.
+
 ## Achour’s saturation conjecture
 
 Run `python3 -I -B results/achour-saturation/verify.py` with Python 3 and its standard library. It takes a few seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/verify.py) computes the independent domination number and the smallest maximal matching exactly for the counterexamples of maximum degree 3, 4 and 5 and for several joined copies. A second search confirms the 28-vertex case. Both methods are first compared with exhaustive search on 200 small random graphs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) covers every maximum degree and does not depend on the program.
