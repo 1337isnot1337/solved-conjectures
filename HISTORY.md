@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — The logarithmic factor for blowups of fans
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) that planar graphs on $`n`$ vertices are not all contained in $`O(\sqrt n)`$-blowups of fans. So the factor $`\log^2n`$ in a [theorem of Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/pdf/2407.05936#page=3) cannot be removed, and the part about fans of a [2026 question](https://arxiv.org/pdf/2612.21399#page=15) has a negative answer. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) puts a plane set of Vituškin, Ivanov and Mel’nikov on a grid. The exact rate and the part about outerplanar graphs stay open.
+
 ## 27 December 2026 — Blowups of graphs of bounded pathwidth
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) that every $`n`$-vertex graph in a proper minor-closed class is contained in $`H\boxtimes K_m`$ with $`m=O(\sqrt n)`$ and $`H`$ of pathwidth at most four. This answers an [open problem of Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Wood](https://arxiv.org/pdf/2212.08739#page=15), which was open even for planar graphs. In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) the separators move through an overlap while one side of the graph is processed.
