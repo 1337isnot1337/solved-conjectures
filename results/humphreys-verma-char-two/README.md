@@ -14,7 +14,7 @@ For example, the final quotient for the short-root kernel in type $F_4$ has dime
 
 Read the [proof and its dependencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/PROOF.md) and the [independent review and reproduction record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/REVIEW.md). The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3038) concerns the unrestricted conjecture.
 
-The written proof uses exact finite calculations in characteristic two. It has no Lean verification.
+The written proof uses exact finite calculations in characteristic two. It has no Lean formalization.
 
 ## Two questions about tilting modules
 
