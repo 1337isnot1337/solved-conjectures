@@ -378,6 +378,9 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
+    "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",
+    "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
     "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
     "The order of growth of Pach’s selection constant": "pach-selection-constant",
     "Squares of totally real quintics of even discriminant": "quintic-squares",
