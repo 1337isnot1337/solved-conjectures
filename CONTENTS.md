@@ -1398,6 +1398,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | Proves the 2015 conjecture in full: for $`m\ge n\ge1`$, $`(1+q^n){m \brack n-1}_q`$ is unimodal when $`n`$ is odd, and $`(1+q^n)[j]_q{m \brack n-1}_q`$ is unimodal for every even $`j\ge2`$ when $`n`$ is even. The conjecture reduces to inequalities between multiplicities of centred intervals of the partitions-in-a-box polynomial $`G(a,b)`$. Small heights use explicit formulas, heights five to ten a quasi-polynomial kernel and the concavity of a B-spline, larger heights Fourier inversion, and a finite range of 14 888 rectangles an exact computation. Contributed by [@Krabs-dev](https://github.com/Krabs-dev). | Complete: the full conjecture, both parts, for all $`m`$, $`n`$ and $`j`$; the finite computations are checked by the kernel without `native_decide` | [Lean scope](results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/jin-nebel-unimodality/verification/receipt.json) · [Proof](results/jin-nebel-unimodality/PROOF.md) · [Paper](https://doi.org/10.5281/zenodo.24805344) · [Issue #82](https://github.com/1337isnot1337/solved-conjectures/issues/82) |
 
+## PS ear decompositions
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Klee–Nugent’s conjecture on PS ear decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/README.md) | [Conjecture 10](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v27i3p17/pdf/#page=6) fails in every dimension from five on. Two added balls are necessary and sufficient. With two added balls the least dimension is five and the least number of vertices is ten. The examples fail circuit elimination. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/PROOF.md) · [Boundaries in the sphere](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/SPHERE.md) · [Thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/THRESHOLDS.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/AUDIT.md) |
+
 ## Shifted sums of pure O-sequences
 
 | Problem | Result | Formalization | Evidence |

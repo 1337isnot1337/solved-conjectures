@@ -820,6 +820,11 @@ jobs:
       - name: Check the shifted-sum counterexamples for pure O-sequences
         if: ${{ !contains(steps.scope.outputs.skip, ',v580,') }}
         run: python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py
+      - name: Check the PS ear counterexample and two-ball thresholds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v600,') }}
+        run: |
+          python3 -I -B -O results/ps-ear-purity/check_ps_five.py
+          python3 -I -B -O results/ps-ear-purity/check_ps_thresholds.py
       - name: Check Stanley purity results on density, series expansions and bounded type
         if: ${{ !contains(steps.scope.outputs.skip, ',v521,') }}
         run: |

@@ -46,6 +46,10 @@ A [partial result on Scottish Book 107](https://github.com/1337isnot1337/solved-
 
 A [packing argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/README.md) gives a sufficient lower density of 0.685 for countable rectifiability of planar Borel sets of finite length. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) verifies the geometric exclusions. Besicovitch’s strict one-half problem remains open.
 
+## 27 December 2026 — PS ear decompositions
+
+OpenAI Codex and Cinna Davis disprove [Klee and Nugent’s Conjecture 10](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v27i3p17/pdf/#page=6). The [counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/PROOF.md) start with ten vertices in dimension five and use the [fewest possible added balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/SPHERE.md). With two added balls, [finite certificates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/THRESHOLDS.md) also give sharp size thresholds. The complexes violate circuit elimination and leave Stanley’s matroid conjecture open.
+
 ## 27 December 2026 — Shifted sums of pure O-sequences
 
 OpenAI Codex and Cinna Davis disprove [Hà, Stokes and Zanello’s Conjecture 3.1](https://arxiv.org/pdf/1006.0325v2#page=5). A squarefree quintic and the monomial $`x^2y^2`$ supply the first pair of inputs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) extends to every degree at least five and gives the degree-four case for a principal second input. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) distinguishes this question from an earlier counterexample to a survey assumption.
