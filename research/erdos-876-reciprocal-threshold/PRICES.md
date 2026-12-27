@@ -43,7 +43,7 @@ by the trapezoid rule.
 
 Use as reference all integers congruent to 1 modulo $`q`$ in
 ```math
- [M,(k+1)M+D+q\tbinom{k+1}{2}).
+ [M,(k+1)M+D+q\binom{k+1}{2}).
  \tag{3}
 ```
 A sum of $`s`$ terms for $`2\le s\le k`$ cannot reach another term with remainder between $`0`$ and $`D`$, by residues. For $`s=k+1`$ the only possible remainder is $`D`$ and the least sum with that remainder is the excluded right endpoint. Larger $`s`$ overshoot. Spacing handles a single summand. Formula (2) gives $`b_1`$.
