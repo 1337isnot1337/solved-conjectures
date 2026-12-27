@@ -20,6 +20,8 @@ A Claude session that did not develop the proof read all of it on 27 December 20
 
 The same session wrote its own program and did not run ours. That program confirms the 16-vertex complex, its Euler characteristic 24 and the condition on all of its links. It builds the lattice of rank 6 and confirms its face numbers, the intersections of facets and the balance of the intervals above every nonempty cell. The session did not search for earlier work.
 
+After that reading, one guard was added to our program. It now stops with an error under `python3 -O`, which would remove the checks. The checks themselves and the proof are unchanged.
+
 ## Calculations
 
 The [checking program](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/eulerian-lattice-upper-bound/check_lattice.py) proves the finite statement used in Section 3 of the proof. It then builds the lattice with 784 atoms explicitly. It checks that intersections of facets are elements, that the poset is graded and that all intervals have alternating sum zero. It rebuilds the surfaces of Section 4 for $`m=5,\dots,8`$, checks the counts of Lemma 5 for $`m<60`$, and evaluates explicit counterexamples for $`d=5,7,9,10,\dots,14`$.
