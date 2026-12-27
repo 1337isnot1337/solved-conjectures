@@ -1,0 +1,354 @@
+# Trailing levels of degree one
+
+**Partial answer to [Bucić, Draganić, Sudakov and Tran, Question 6.4](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28).**
+Use the [generalized star](README.md) with last splitting level $`b`$, so
+$`d_b>1`$ and all later degrees are one. Write $`D=\prod_{i=1}^b d_i`$.
+The [conditional support reduction](reduction.md) of
+[PR 1920](https://github.com/1337isnot1337/solved-conjectures/pull/1920)
+compares its Turán number $`E_r`$ with the maximum size $`M_r`$ of an
+obstructing relation in $`[n]^r`$. The comparison constants depend only on
+$`r`$. Use $`n\ge 2r`$ for the hypergraph conclusions. The relation results
+hold for every positive $`n`$. If $`D\ge n`$ the full relation works, so
+$`M_r=n^r`$. Assume $`D\lt n`$ below.
+
+**Stabilization.** Keep the same degrees through $`b`$ and put $`s=\max(3,3b-1)`$.
+For every $`r\ge s`$,
+```math
+ \frac{M_r}{n^r}=\frac{M_s}{n^s},
+ \qquad E_r\asymp_r n^{r-s}E_s.
+```
+This reduces the [previous threshold](stability.md) of $`b(b+2)`$ to a
+linear one. There can be any number of earlier splits.
+
+**Two splits.** Suppose only $`a\lt b`$ split, with $`A=d_a`$, $`B=d_b`$,
+$`g=b-a`$, $`t=\min(g,a+1)`$ and $`d=r-2b\ge1`$. Set
+```math
+ p=\min(d,g),\qquad
+ L=p+2d-1+\sum_{j=1}^{d-1}\lfloor j/p\rfloor.
+```
+If $`L\ge a-g`$ then
+```math
+ E_r\asymp_r G,\qquad M_r\le G,\qquad
+ G=\max\{n^{r-b-1}D^{b+1},\ n^{r-a-1}D^{a+1-t}A^t\}.
+```
+Several cases give $`M_r=G`$ below. The [separated split result](chains.md)
+already gives the order for $`g\ge a+1`$.
+
+For $`1\le g\le a`$, two convenient sufficient conditions follow.
+First, $`L\ge3d-1`$ as shown below, so it suffices that
+```math
+ r\ge 2b+\lfloor(a-g)/3\rfloor+1.
+```
+Second, for fixed $`g`$ one needs only $`2b+O_g(\sqrt b)`$ levels since
+$`L\ge d(d-1)/(2g)`$ by bounding each floor below by its argument
+minus one. For adjacent levels the test is exactly $`d(d+3)/2\ge a-1`$.
+
+## Safe sets and individual extensions
+
+In an obstructing relation $`R`$ on a set $`V`$ of $`r`$ coordinates, every
+order has a test. Given the prefix through some splitting level $`i`$, the
+maximum conditional support of the coordinate in a later position $`j`$
+is at most $`\prod_{p=i}^{j-1}d_p`$. Call that coordinate the target.
+Specifying one coordinate at cost $`q`$ means it has at most $`q`$ choices
+given those already specified. Further conditioning preserves this bound.
+Multiplying the costs bounds $`|R|`$, with cost $`n`$ available everywhere.
+
+On ground set $`X\subseteq V`$ call $`U\subseteq X`$ safe at $`q`$ if
+$`\Delta_R(x\mid X\setminus U)>q`$ for every $`x\in U`$. Safe sets are
+union-closed. A set containing no nonempty safe subset can be specified
+successively at cost $`q`$ per point after the rest of $`X`$ is known.
+Indeed, each nonempty remainder fails safety somewhere. Unless otherwise
+stated, use $`X=V`$ and $`q=D`$.
+
+**Covering step.** In any $`C\subseteq V`$ choose $`I\subseteq C`$
+inclusion-maximal containing no nonempty safe subset. For each
+$`x\in C\setminus I`$ choose $`J_x\subseteq I`$ with $`\{x\}\cup J_x`$ safe.
+Such a set exists by maximality. Let $`H=\bigcup_x J_x`$, $`h=|H|`$.
+Choose a smallest set $`P`$ of indices whose $`J_x`$ cover $`H`$. Then
+$`|P|\le h`$, by taking an index for each element. The set
+$`U_0=P\cup H`$ is safe by union closure, and so is $`U_0\cup\{x\}`$ for
+each of the $`|C|-|I|-|P|`$ unused indices $`x\in C\setminus(I\cup P)`$.
+
+**Ordering step.** Let $`N`$ consist of any $`b`$ unused indices if
+available. Enlarge $`U_0`$ to an inclusion-maximal safe $`U`$ disjoint
+from $`N`$. Put $`Y=V\setminus(U\cup N)`$.
+
+* Given $`N`$, specify $`Y`$ at cost $`D`$ per point. For any nonempty
+  remainder $`T\subseteq Y`$, the set $`U\cup T`$ fails safety by maximality,
+  and no member of $`U`$ can witness this failure.
+* In an order whose first $`b`$ points avoid $`U`$, no test can target a point
+  in $`U`$ or $`N`$. For $`x\in N`$, the set $`U\cup\{x\}`$ remains safe by
+  union closure, and any prefix for a test targeting $`x`$ avoids this set.
+
+## Stabilization for any number of splits
+
+We prove $`M_r/n^r\le M_u/n^u`$ for $`r\ge s`$ and $`u\ge 2b`$. Reversing
+the roles when both ranks are at least $`s`$ gives equality, then the
+reduction gives the hypergraph comparison.
+
+**The first level alone.** For $`b=1`$ we have $`M_2=nD`$ by one test and
+the matching construction restricting the sum modulo $`n`$ to $`D`$ residues.
+For $`r\ge3`$ the maximum is $`n^{r-2}D^2`$. Indeed, for each possible first
+coordinate $`x`$ choose a target $`y`$ with $`\Delta_R(y\mid\{x\})\le D`$,
+and draw an arrow from $`x`$ to $`y`$. A directed path on three distinct
+points gives two successive costs of $`D`$. If there is no such path,
+every arrow is reciprocated. There must then be two disjoint pairs,
+again giving two costs of $`D`$. Restricting two coordinates to $`D`$
+symbols each attains the bound. This proves the comparison also for
+$`u=2`$ since $`D\lt n`$.
+
+**General case.** Take $`b\ge2`$.
+
+In rank $`u`$ one can restrict $`b+1`$ coordinates to $`D`$ symbols, testing
+their last member from the earliest split. Hence $`M_u/n^u\ge(D/n)^{b+1}`$.
+Consider an obstructing $`R`$ of rank $`r`$ exceeding this density.
+Use the covering step with $`C=V`$. We have $`|I|\le b`$, since otherwise
+specifying $`I`$ after its complement contradicts the density assumption.
+
+**At least $`b`$ unused indices.** Use $`b`$ of them as $`N`$.
+Then $`|Y|\le b`$ by the ordering step and the same
+density assumption. Apply the [earlier transfer argument](stability.md)
+with $`Y`$ as the retained coordinates. Fix all coordinates outside $`Y`$
+to a choice leaving at least $`|R|/n^{r-|Y|}`$ tuples, and extend these
+with $`u-|Y|\ge b`$ unrestricted coordinates.
+
+For any order of the extension, copy its first $`b`$ positions to the
+original ground set, keeping members of $`Y`$ and replacing unrestricted
+coordinates by distinct members of $`N`$. Complete the order arbitrarily.
+Its test targets a member of $`Y`$ by the ordering step. The conditioning
+prefix agrees on $`Y`$. Fixing coordinates outside $`Y`$ can only decrease
+conditional supports, and adding unrestricted coordinates leaves them
+unchanged for targets in $`Y`$. If the target was after $`b`$,
+its position may have changed, but the intervening product is unchanged.
+The test therefore transfers to the new order. This gives an obstructing
+relation of density at least $`|R|/n^r`$.
+
+**Fewer than $`b`$ unused indices.** Since $`|P|\le h\le |I|\le b`$,
+this forces $`r=3b-1`$ and $`|P|=h=|I|=b`$. Every $`J_x`$ is empty or a
+singleton. A set of size at least two could be completed to a cover
+with at most $`b-2`$ further indices. Write $`x_i`$ for the representative
+in $`P`$ with $`J_{x_i}=\{i\}`$, for $`i\in I`$. There are $`b`$ disjoint
+safe pairs $`\{i,x_i\}`$ and $`b-1`$ unused indices forming a set $`N`$.
+
+Put $`N`$ first, followed by $`i`$ at position $`b`$, then $`x_i`$.
+No target is possible from a split before $`b`$, since the prefix avoids
+all the pairs, whose union is safe and remains safe on adjoining any
+one point of $`N`$. From level $`b`$ the only possible
+target is the remaining member of the pair $`\{i,x_i\}`$. Thus $`x_i`$ has
+at most $`d_b`$ choices given $`N\cup\{i\}`$.
+
+Some $`i`$ belongs to just one $`J_x`$, since there are only $`2b-1`$
+indices for the $`b`$ elements. Now put $`b-2`$ points of $`N`$ first,
+then $`i,x_i`$. The other pairs have safe union, still safe on adjoining
+any member of $`N`$ because no unused index requires $`i`$. No test can
+start before $`b-1`$ or target anything outside the special pair.
+Thus level $`b-1`$ is active and $`x_i`$ has at most $`d_{b-1}`$ choices
+given $`N\cup\{i\}`$. Specifying $`N\cup I`$ first now gives
+```math
+ |R|\le n^{r-b}d_b^{b-1}d_{b-1}
+ \le n^{r-b}D^{b-1}d_{b-1}.
+```
+The [cyclic construction](large.md) gives $`M_u\ge n^{u-b}D^{b-1}d_{b-1}`$.
+On $`b`$ coordinates use $`D`$ symbols and restrict the sum modulo $`D`$ to
+$`d_{b-1}`$ residues. If the last of these coordinates is in position $`b`$,
+test it from $`b-1`$. If it is later, use the earliest split. This completes
+the comparison.
+
+## Two splits
+
+The [polynomial constructions](common-index.md#strict-improvement-over-the-polynomial-formula)
+give the lower bound up to constants. Put $`c=r-b`$. Here $`r-a\ge b+1`$ and
+$`n^b B^c\le n^{r-b-1}D^{b+1}`$. Suppose $`|R|>G`$.
+
+Call a set *free* if it contains no nonempty safe subset. Choose a largest
+free set $`I`$ and put $`h=|I|`$. We have $`h\le b`$ by specifying
+$`I`$ last at cost $`D`$ per point. For each outside point $`x`$, choose $`J_x\subseteq I`$
+with $`\{x\}\cup J_x`$ safe by maximality.
+
+Use the [set selection fact](large.md#a-set-selection-fact)
+based on [Frankl–Katona, as stated by Bradač, Bucić and Sudakov,
+Proposition 6](https://people.math.ethz.ch/~sudakovb/sunflowers-turan-number.pdf#page=7).
+On a ground set of size $`m`$, if a union-closed family containing
+the empty set has no member of size $`s`$ with $`1\le s\le m`$,
+some set of $`\min(s,m-s+1)`$ points contains no nonempty member.
+
+In particular a safe $`c`$-set exists, since
+$`h\le b\lt\min(c,b+1)`$. For any safe $`c`$-set $`C`$, put $`Z=V\setminus C`$. Then
+
+* every $`a`$-subset of $`Z`$ yields a test at cost $`A`$ into the rest
+  of $`Z`$, by taking $`Z`$ first and using safety of $`C`$,
+* $`|I\cap C|\le a-g`$.
+
+Indeed, on ground set $`Z`$ at threshold $`A`$ the first assertion
+excludes every safe set of size $`g`$. The set selection fact therefore
+gives $`t=\min(a+1,g)`$ points in $`Z`$ specifiable at cost
+$`A`$ after the rest of $`Z`$. If $`t=a+1`$ this already contradicts
+$`|R|>G`$. We may assume $`g\le a`$ and $`t=g`$. Then $`I\cap C`$ can
+be specified last at cost $`D`$ per point. Having at least $`a+1-g`$
+of them would imply $`|R|\le n^{r-a-1}D^{a+1-g}A^g`$.
+
+**Extending a cover.** Put $`T=c-h-1\ge0`$. For any
+$`P\subseteq V\setminus I`$ of size at most $`T`$, put
+$`H=\bigcup_{x\in P}J_x`$ and $`S=P\cup H`$. Then $`S`$ is safe.
+It extends to a safe $`c`$-set avoiding any prescribed
+$`N\subseteq V\setminus S`$ with $`|N|\le b-h`$.
+
+To prove this, on $`V\setminus(S\cup N)`$ call $`K`$ admissible if
+$`S\cup K`$ is safe. These sets are union-closed and include the empty
+set. A subset $`F`$ containing no nonempty admissible set has
+$`|F|\le h-|H|`$. Otherwise $`F\cup H`$ contains a nonempty safe set by
+maximal size of $`I`$. That safe set meets $`F`$ since $`H\subseteq I`$.
+Taking its union with $`S`$ shows that its intersection with $`F`$
+is admissible, impossible. Both
+```math
+ c-|S|\ge h-|H|+1,\qquad
+ r-|S|-|N|-(c-|S|)+1=b-|N|+1\ge h+1
+```
+hold, so the set selection fact gives an admissible $`(c-|S|)`$-set.
+
+**How many indices can be covered?** In particular $`|P|\le T`$
+implies $`|H|\le a-g`$, by extending and using the bound on
+$`I\cap C`$. Put $`q=\min(g,b-h)`$. We claim that there cannot be $`q`$
+additional indices $`y`$ with $`J_y\subseteq H`$. This statement also
+excludes $`q=0`$.
+
+Suppose otherwise. Take these indices as $`N`$ and extend $`S`$
+to a safe $`c`$-set $`C`$ avoiding $`N`$. Each $`C\cup\{y\}`$ with
+$`y\in N`$ is safe. Hence no test in the first assertion about $`Z`$
+can target a point of $`N`$. If $`q=g`$, use $`Z\setminus N`$ as the
+$`a`$-subset, a contradiction.
+
+Suppose $`q\lt g`$, so $`h=b-q>a`$. First specify $`V\setminus I`$
+freely. Start specifying $`I`$ in its order at cost $`D`$, stopping
+as soon as exactly $`g`$ points of $`Z`$ remain unknown. This is possible
+since $`|I\cap Z|\ge h-(a-g)>g`$. When the number of unknown points of
+$`Z`$ is $`g-j`$ for $`0\le j\le q`$, form an $`a`$-subset of $`Z`$ by
+omitting those unknown points and $`j`$ arbitrary members of $`N`$.
+Here $`N\cap I=\varnothing`$. This known subset gives a test to one of
+the unknown points at cost $`A`$. We get $`q+1`$ successive costs of
+$`A`$. Finish the original order at cost $`D`$, skipping known points.
+Write $`T_j=n^{r-j}D^j(A/D)^{b+1-j}`$. We have
+$`|R|\le T_h`$, and $`T_h^g=T_{a+1}^{b+1-h}T_{b+1}^{h-a-1}`$
+gives $`T_h\le\max(T_{a+1},T_{b+1})=G`$.
+This proves the claim.
+
+**Greedy count.** Thus $`1\le q\le g`$. Select $`T`$ indices successively,
+each maximizing the number of new points of $`I`$ that its $`J_x`$ covers.
+After $`i\lt T`$ choices covering $`H`$, consider the remaining sets
+$`J_x\setminus H`$. Choose a subcollection covering their union by
+taking one index for each point, at most $`h-|H|`$ indices. At least
+$`q`$ indices remain outside the subcollection since
+```math
+ r-h-i-(h-|H|)\ge r-h-T-h=b+1-h\ge q.
+```
+If the largest remaining set had size at most $`\lfloor(T-i)/q\rfloor`$,
+the union of any $`q`$ outside sets would have at most $`T-i`$ points.
+It could then be covered by at most $`T-i`$ members of the subcollection.
+Together with the first $`i`$ choices this would cover $`q`$ additional
+indices, a contradiction. Consequently the $`T`$ chosen sets cover at
+least
+```math
+ \sum_{j=1}^{T}(1+\lfloor j/q\rfloor)
+ \ \ge\
+ \sum_{j=1}^{d+q-1}(1+\lfloor j/q\rfloor)
+ =q+2d-1+\sum_{j=1}^{d-1}\lfloor j/q\rfloor
+```
+points, since $`T=d+b-h-1\ge d+q-1`$.
+The final expression is nonincreasing up to $`q=d`$. Increasing
+$`q\lt d`$ by one decreases the sum by at least one, from the term with
+$`j=q`$ alone. The expression increases after $`q=d`$, where its value
+is $`3d-1`$. Its minimum over $`1\le q\le g`$ is therefore $`L\ge3d-1`$.
+Since $`|H|\le a-g\le L`$, the greedy count and the bounds leading
+from it to $`L`$ must all be equalities.
+
+**The equality case.** Let $`P`$ consist of all $`T`$ chosen indices,
+so $`|H|=a-g=L`$. We have $`T=d+q-1`$, so
+$`h=b-q`$. Write
+```math
+ k=h-|H|=2g-q\ge q,\qquad w=L+q\ge3,\qquad b=w+k.
+```
+For each of the $`b+1`$ remaining indices let $`F_x=J_x\setminus H`$
+on the $`k`$ uncovered points. Fewer than $`q`$ of these sets are
+empty by the claim, so at least $`h+2`$ are nonempty. Each has size
+at most $`1+\lfloor1/q\rfloor`$, since the last greedy step attained
+its lower bound and can only decrease the other sizes.
+
+Adding one index $`y`$ with $`|F_y|=k`$ to $`P`$ gives a safe union
+of size $`T+1+h=c`$ meeting $`I`$ in more than $`L`$ points, impossible.
+In particular $`k\ge2`$. Some uncovered point $`z`$ lies in at most
+$`w+1`$ remaining sets. For $`q\ge2`$ the average incidence is at
+most $`(w+k+1)/k\lt w+2`$. For $`q=1`$, $`k`$ is odd and at least
+three, so the average is at most $`2(w+k+1)/k\le2+2(w+1)/3\lt w+2`$.
+
+Since $`w+1\lt h+2`$, choose an index $`y`$ with $`F_y`$ nonempty
+and avoiding $`z`$. Put $`f=|F_y|`$. There are at least
+$`b-(w+1)=k-1\ge k-f`$ further indices avoiding $`z`$.
+Choose $`k-f`$ of these. On the $`k-f-1`$ points outside
+$`F_y\cup\{z\}`$ among the uncovered points, apply the
+[Frankl–Katona intersection lemma](large.md#a-set-selection-fact)
+to the complements of their $`F_x`$ in this ground set. Some $`j`$
+of them have intersection of size $`j-1`$. Thus those indices
+bring $`k-f-j`$ fresh points of $`I`$ beyond $`H\cup F_y`$.
+Taking the safe union for $`P`$, $`y`$ and those $`j`$ indices gives
+```math
+ T+1+j+|H|+f+(k-f-j)=c
+```
+points and meets $`I`$ in at least $`|H|+f>L`$ points.
+This contradicts the bound on $`I\cap C`$ and proves the theorem.
+
+### Exact relation maxima in some cases
+
+If the first term gives $`G`$, the alphabet restriction on $`b+1`$ points
+already gives $`M_r=G`$. The second term is also attained exactly whenever
+$`g=1`$, $`g\ge a`$, or $`B`$ is a prime power at least $`a+1`$.
+
+Indeed, put $`p=a+1`$ and $`k=p-t`$. On $`p`$ marked coordinates use symbols
+in $`[A]\times[B]`$, with arbitrary first entries and second entries drawn
+from $`B^k`$ words determined by any $`k`$ positions. Use one constant word
+for $`k=0`$, all constant words for $`k=1`$, or words summing to zero modulo
+$`B`$ for $`k=p-1`$. For the prime power case use evaluations of polynomials
+of degree below $`k`$ at $`p`$ distinct field elements, as in the
+[earlier construction](small.md#proof-of-every-lower-bound).
+
+All unmarked coordinates are unrestricted. If the last marked position
+is after $`b`$, its alphabet gives a test from $`a`$. Otherwise at most $`g`$
+marked positions occur after $`a`$. The prefix through $`a`$ contains at least
+$`\max(0,p-g)=k`$ marked positions, so it determines the last marked
+second entry. This leaves at most $`A`$ choices, giving a test from $`a`$.
+The count is $`n^{r-p}A^pB^k`$. These exact counts concern relations.
+The hypergraph conclusion remains up to factors depending on $`r`$.
+
+### Strict improvements
+
+For $`a\ge2`$, $`1\le g\le a`$, $`d\ge1`$ and $`L\ge a-g`$ take
+$`A=B=x`$, $`n=x^{r+3}`$ with integer $`x\ge2`$. Then
+$`n^r/G=x^{(a+1)(r+1)+g}`$. The [recursive bound](chains.md) is at
+least $`x^gG`$. Taking the first split as pivot gives a term
+$`n^r/x^{(a+1)(r+1)}`$, and taking the last as pivot gives a child term
+$`n^r/x^{g(r+2)}`$. The [suffix bound](suffix-entropy.md) also contains
+the former term. The [large-product estimate](large.md) contains
+$`n^r/x^{2r+4}`$. At $`g=1`$ the [consecutive-split entropy estimate](adjacent-entropy.md)
+still contains $`n^r/x^{3r+1-a}`$. Each estimate leaves a polynomial gap
+in this family.
+
+## Finite checks and scope
+
+Run `python3 trailing_check.py` with Python 3.10 or newer. At $`b=1`$, $`n=3`$ and
+$`D=2`$ the [standard-library script](trailing_check.py) enumerates the
+possible tests and their allowed sets of symbols, giving $`M_2=6`$ and
+$`M_3=12`$. It checks 26,953 cases of
+covering and maximal enlargement in union-closed families on at most
+four points and 1,440 assignments of unused indices to the safe pairs
+or singletons at $`r=3b-1`$ for $`2\le b\le5`$.
+
+The script tests 119,298 cover extensions on sets with at most three
+points in $`I`$ and 25,164 steps of the greedy estimate on lines over
+the fields of orders two, three and five. It checks 3,833 residual
+set systems in the equality case, 3,080 cutoff
+comparisons through $`a=20`$, 8,855 steps giving the smaller cost, the
+interpolation identity, 2,713 gap comparisons and 146 injective projections
+of the words used in the exact examples.
+
+These are finite checks of written proofs. The constant-factor answer
+for unrestricted degree lists remains open here.
+See [sources and credits](sources.md#trailing-levels-of-degree-one).
