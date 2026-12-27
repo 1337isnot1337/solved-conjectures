@@ -572,6 +572,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Three more Prove2Me submissions using proofs by Jaaaayden
+
+Prove2Me verified [three submissions by @garyholm](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md). Two use the existing proofs for the tiny Li term and fixed-length progressions in random sumsets with only the final theorem renamed. The third applies the rectangular translate theorem for Chen–Khare–Sahi at r = 0. All three results retain their previous Lean status.
+
 ## 27 December 2026 — Cyclic generators and permanental compounds
 
 [@Nickrobbins95](https://prove2.me/submissions/4262f401-976f-477c-a34f-409083b5582d) proved Frankl’s half-frequency bound for [cyclic span-four generators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-generator-families/README.md) at every cycle length. This completes the Lean proofs of the two classes on the result page. Frankl’s general conjecture remains open. Prove2Me also verified the same contributor’s [trace estimate for permanental compounds](https://prove2.me/submissions/02db3665-ee94-4322-ad67-3effa4a09c72).

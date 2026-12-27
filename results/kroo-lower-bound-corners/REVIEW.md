@@ -14,11 +14,11 @@ Here $`D_2`$ is the square $`|x|+|y|=1`$. The theorem is stated for $`n\ge2`$, b
 
 ## Proof review
 
-Claude wrote the proof. An OpenAI Codex session (gpt-6.3-astra) that did not develop it read the complete [text](https://github.com/1337isnot1337/solved-conjectures/blob/a3591b04730a5c90628bb36730b1b28c0f0d3c77/research/kroo-homogeneous-approximation/LOWER.md) with SHA-256 `7e4ff311afcc15b29efd5feca5f597b20ad4f5ebc969316289e35573febb5ae3` and found no gap. The reader checked the comparison of the proof with Problems 3 and 4 in the source, the linear lower bound from the two supporting functionals, the Cauchy density in the Jensen estimate, the uniform bound for the outer contribution, the constants in the second difference, and the small and the odd degrees.
+Claude wrote the proof. An OpenAI Codex session (gpt-6.3-astra) and a Claude session (Claude Opus 5.6) that did not develop it each read the complete [text](https://github.com/1337isnot1337/solved-conjectures/blob/a3591b04730a5c90628bb36730b1b28c0f0d3c77/research/kroo-homogeneous-approximation/LOWER.md) with SHA-256 `7e4ff311afcc15b29efd5feca5f597b20ad4f5ebc969316289e35573febb5ae3` and found no gap. The readers checked the linear lower bound from the two supporting functionals, the Cauchy density in the Jensen estimate, the uniform bound for the outer contribution, the constants in the second difference, and the small and the odd degrees. The Codex session also compared the theorem with Problems 3 and 4 in the source.
 
-Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/PROOF.md) with SHA-256 `11e89bfcf039ba0d089c564c53a921524ba1c15b05a294c7b906c510f61bf98e`, a byline and the source line were added, less-than signs in front of letters are written with `\lt`, and the final remark was rewritten. The reader had asked for this, because the first version described the comparison of scales too loosely. The remark is not used in the proof.
+Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/PROOF.md) with SHA-256 `11e89bfcf039ba0d089c564c53a921524ba1c15b05a294c7b906c510f61bf98e`, a byline and the source line were added, less-than signs in front of letters are written with `\lt`, and the final remark was rewritten. The Codex session had asked for this, because the first version described the comparison of scales too loosely. The remark is not used in the proof.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized. The reader did not search for earlier work.
+This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not search for earlier work.
 
 ## Numerical checks
 
