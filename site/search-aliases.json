@@ -27,6 +27,7 @@
   "nguyen-splitting": ["Tung H. Nguyen", "Erdős–Hajnal", "2610.24887", "pure blockade", "splittable", "induced paths", "Erdős 61"],
   "erdos-167-fan-gain": ["Erdős 167", "Erdős #167", "Erdos 167", "Tuza’s triangle packing conjecture", "Jandhyala", "fan-gain criterion", "list edge coloring"],
   "erdos-450-divisor-windows": ["Erdős", "Erdos", "Erdős 450", "Erdos 450", "Erdős #450", "Erdos #450", "divisor window", "multiplication table", "Erdős and Graham"],
+  "fischler-rivoal-e-values": ["Fischler", "Rivoal", "Fischler–Rivoal", "E-functions", "E-values", "irrationality exponent", "automatic continued fractions", "partial quotients", "Barez", "2301.01158", "10.5802/jep.249"],
   "smooth-isosystolic": ["Mikhail Gromov", "Filling Riemannian manifolds", "5.6.B", "systolic geometry", "homotopy systole", "genus two", "conformal systolic ratio", "geodesic flow", "Katz", "Sabourau"],
   "erdos-rogers-star-number": ["Erdős", "Erdos", "Rogers", "1964", "coverings", "tilings", "star number", "A15", "neighbor number", "neighbour number", "Lichtenbaum"],
   "erdos-continuum-lemniscate-area": ["Erdős", "Erdos", "lemniscates", "1976", "transfinite diameter", "capacity", "Brennan", "Bishop", "conformal maps"],

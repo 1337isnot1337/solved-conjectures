@@ -94,6 +94,10 @@ The first checks four determinants, six integrations and 256 ordered samples inc
 
 Two other project sessions checked the [count for arbitrary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT.md), the [cut lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/CUT.md) and the [sharp covering estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/WEIGHT.md). Two more checked the cut lemma. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT-REVIEW.md) records the scope, source comparison and proof versions. The argument is entirely combinatorial.
 
+## Rational approximation to E-values
+
+Separate OpenAI Codex sessions checked the [degree estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/DEGREES.md), the [product argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/PRODUCTS.md), the [continued-fraction criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/CONTINUED.md) and the [comparison with Long’s theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/OVERLAP.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/REVIEW.md) identifies the source versions and preprint assumptions. The proofs are written and use no numerical certificate or Lean verification.
+
 ## Binary symmetric channel reliability
 
 Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.

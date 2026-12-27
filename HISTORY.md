@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Approximation to E-values
+
+The [degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/DEGREES.md) lowers the general irrationality-exponent estimate from $`D(D+1)`$ to $`2D`$ for rational-coefficient $`E`$-functions at real algebraic arguments of degree $`D`$. A [second argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/CONTINUED.md) excludes nonquadratic automatic continued fractions from the algebraic closure of the broad $`E`$-value field. Both use a [preprint input from Barez](https://hexagonmath.org/pdf/2612.05926v1#page=9). [Fischler and Rivoal’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/3111) remains open.
+
 ## 27 December 2026 — Equal-volume simplices through dimension eleven
 
 OpenAI Codex and Cinna Davis extend the [Erdős–Purdy leading term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/README.md) from simplex dimension seven to eleven when no vertex is prescribed. In the last case the maximum number of eleven-simplices of any one positive volume among $`n`$ points in $`\mathbb R^{24}`$ is $`(1+o(1))(n/12)^{12}`$. A [halfspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/SHARP.md) bounds the exponential decay rate in every order for both versions. The prescribed-vertex leading term is still known here only through seven.
