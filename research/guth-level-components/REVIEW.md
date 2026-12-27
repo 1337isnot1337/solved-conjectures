@@ -12,3 +12,14 @@ The convention in the proof is that a Morse function has nondegenerate critical 
 ## Review of the cut-system bound
 
 Reader 23 checked all five sections of the proof with SHA-256 `54aec4c3c1ad3f93674b665e7b93dc7d1039e28af685f769f6236c6ae0acce0a` on 27 December 2026 UTC. The reader checked the reflection classes of interval pairs, the transverse arc proving nonseparation, connectedness of the unused bands before the disk cap, the two planar pieces joined along one interface, and the sum over genus drops. The check included the contour construction, small numbers of holes, the net and its radii, the homology argument for cellularity, and gluing along the tree of thick components. The reader reported no mathematical objection, assuming the standard thin decomposition, geodesic tightening and surface classification. This review addressed the proof of the upper bounds and made no claim of optimality or priority.
+
+Reader 15 separately checked the same cut-system proof on 27 December 2026, including comparison of the exponents to Parlier’s Theorems 1.1 and 1.2. The reader confirmed the involution on the intervals, the cut and connection counts in each case, the decreasing-genus integral, the contour construction and the estimates with cusps. For the graph construction, crossing between distinct connected components of the thick remainder would require crossing a removed collar of width greater than two. Thus the ambient net cannot join different enlarged components. The reader also checked the homology argument with boundary and the spanning-tree count for the core geodesics. No substantive gap was reported.
+
+## Review of the stronger pants bound
+
+Two Codex readers checked the proof with SHA-256 `8bd2a71e1704cbb9589b797b0f318f9642bedc18c09c97192fa6bc11a33d0f97` on 27 December 2026. Both used the preceding cut-system argument as an input.
+
+* Reader 23 checked all five sections. This included balanced competitors on the more heavily marked side, jumps at boundary points and their error, the number of holes and internal cuts in a central piece, redistribution of both labels, the sign and cancellation of the entropy terms, the leaf length estimate, the summation by dyadic ranges and the choice of the interval count at each genus.
+* Reader 09 checked §§1–4 and the estimates in §5 conditional on the cut-system input. This covered simple arcs after repeated visits are erased, the degree and Jacobian bounds for the map to a square, the seam images, the central chain of circles, the final annuli and graph lengths, and both the sum and squared-sum estimates for the selected cuts.
+
+The two readers reported no blocking error. This is an internal written check of the new total-length estimate. Neither the optimum order of this sum nor the maximum cuff problem is settled here.

@@ -20,3 +20,9 @@ The remaining problem is the uniform bound itself. A two-contact exchange can mo
 ## A shorter cut system
 
 [The total-length bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/CUT.md) uses a metric refinement of Parlier’s chord selection. On a complete orientable hyperbolic surface of genus $`g`$ with $`s`$ cusps, no boundary and $`N=2g-2+s>0`$, it gives a cut system of total length at most $`C N\sqrt g`$ and a pants decomposition of total length at most $`C N\sqrt{g+1}\log(2+N)`$. For closed surfaces both orders improve the previous estimates by a factor of $`\sqrt{\log g}`$. This is a partial result for the present question because a bound on the sum allows a few very long curves.
+
+## The stronger sum bound
+
+[The planar estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/PANTS.md) gives a pants decomposition of a closed orientable hyperbolic surface with total length at most $`C g^{3/2}\sqrt{\log g}`$. This saves a factor of $`\log g`$ compared with [Parlier, Theorem 1.1](https://arxiv.org/pdf/2611.12473v1#page=2). A separate choice of interval count optimizes the cut-system result above. The two optimizations need not give the same curves.
+
+For the planar step, cap a selected group of short boundary circles by hemispheres and temporarily collapse the others to points. Short separators in this metric lift to cuts with a controlled cost for restoring the collapsed circles. An ordered binary tree keeps track of how much of each original boundary passes to the two child pieces. See also the [written reviews](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/REVIEW.md).
