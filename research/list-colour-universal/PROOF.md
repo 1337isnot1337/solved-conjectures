@@ -16,7 +16,7 @@ By compactness, an infinite graph is $`d`$-choosable if and only if all its fini
 
 Let $`d\ge3`$, let $`r\ge1`$ and $`m=rd`$. The graph $`J_0`$ has no edges. Its vertex set is the disjoint union of a set $`A_0`$ of size $`m`$ and a set $`E_0`$ of size $`r`$.
 
-Let $`t\ge1`$, and suppose that $`J_{t-1}`$ and sets $`A_{t-1},E_{t-1}\subseteq V(J_{t-1})`$ of sizes $`m`$ and $`r`$ are given. *Round $`t`$* adds $`m`$ new vertices $`v_{t,b,i}`$ for $`1\le b\le r`$ and $`1\le i\le d`$. For each $`b`$ the vertices $`v_{t,b,1},\dots,v_{t,b,d}`$ form a clique, which we call a *block*. Moreover choose a bijection $`y_t:\{1,\dots,r\}\times\{1,\dots,d\}\to A_{t-1}`$ and join $`v_{t,b,i}`$ to $`y_t(b,i)`$. There are no other new edges. This gives $`J_t`$. Put
+Let $`t\ge1`$, and suppose that $`J_{t-1}`$ and sets $`A_{t-1},E_{t-1}\subseteq V(J_{t-1})`$ of sizes $`m`$ and $`r`$ are given. Round $`t`$ adds $`m`$ new vertices $`v_{t,b,i}`$ for $`1\le b\le r`$ and $`1\le i\le d`$. For each $`b`$ the vertices $`v_{t,b,1},\dots,v_{t,b,d}`$ form a clique, which we call a *block*. Moreover choose a bijection $`y_t:\{1,\dots,r\}\times\{1,\dots,d\}\to A_{t-1}`$ and join $`v_{t,b,i}`$ to $`y_t(b,i)`$. There are no other new edges. This gives $`J_t`$. Put
 
 ```math
 E_t=\{v_{t,b,1}:1\le b\le r\},\qquad A_t=\{v_{t,b,i}:1\le b\le r,\ 1\le i\le d-1\}\cup E_{t-1}.
