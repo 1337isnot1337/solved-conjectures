@@ -1,0 +1,90 @@
+lower-bound families ok
+k 3 candidates 6 extreme coord 6 box 20
+D(X0,.) [(2, 2), (3, 4)]
+D-hist [(2, 2), (3, 1), (4, 12)]
+candidates by position of z_J in the path: 2 4
+j=2 k=3 raw=30 distinct=9 candidates=6 asym=0/0  D-hist: 2:2 3:1 4:12
+a_2(3) = 3   C(k,j-1) = 3   nodes=2
+k 4 candidates 10 extreme coord 8 box 24
+D(X0,.) [(2, 2), (3, 4), (4, 4)]
+D-hist [(2, 6), (3, 5), (4, 4), (5, 30)]
+candidates by position of z_J in the path: 4 6
+j=2 k=4 raw=46 distinct=17 candidates=10 asym=0/0  D-hist: 2:6 3:5 4:4 5:30
+a_2(4) = 4   C(k,j-1) = 4   nodes=3
+k 6 candidates 20 extreme coord 12 box 32
+D(X0,.) [(2, 2), (3, 4), (4, 4), (5, 4), (6, 6)]
+D-hist [(2, 12), (3, 15), (4, 12), (5, 8), (6, 10), (7, 133)]
+candidates by position of z_J in the path: 8 12
+j=2 k=6 raw=74 distinct=31 candidates=20 asym=0/0  D-hist: 2:12 3:15 4:12 5:8 6:10 7:133
+a_2(6) = 6   C(k,j-1) = 6   nodes=5
+m=2 |s_i|<=8: arcs 17 pairs 136 largest number 15 mismatches 0
+m=3 |s_i|<=5: arcs 121 pairs 7260 largest number 19 mismatches 0
+m=4 |s_i|<=2: arcs 125 pairs 7750 largest number 11 mismatches 0
+m=5 |s_i|<=1: arcs 81 pairs 3240 largest number 7 mismatches 0
+candidates by position of z_J in the path: 4 6 20
+j=3 k=4 raw=288 distinct=91 candidates=30 asym=0/0  D-hist: 3:38 4:54 5:343
+a_3(4) = 6   C(k,j-1) = 6   nodes=5
+candidates by position of z_J in the path: 8 18 44
+j=3 k=5 raw=544 distinct=189 candidates=70 asym=0/0  D-hist: 3:116 4:188 5:226 6:1885
+a_3(5) = 10   C(k,j-1) = 10   nodes=15
+candidates by position of z_J in the path: 10 16 16 80
+j=4 k=5 raw=2708 distinct=723 candidates=122 asym=0/0  D-hist: 4:318 5:585 6:6478
+a_4(5) = 10   C(k,j-1) = 10   nodes=30
+candidates by position of z_J in the path: 28 30 78
+j=3 k=6 raw=912 distinct=353 candidates=136 asym=0/0  D-hist: 3:236 4:422 5:524 6:557 7:7441
+a_3(6) = 15   C(k,j-1) = 15   nodes=22
+candidates by position of z_J in the path: 40 46 64 226
+j=4 k=6 raw=6374 distinct=1945 candidates=376 asym=0/0  D-hist: 4:1230 5:2759 6:4423 7:62088
+a_4(6) = 20   C(k,j-1) = 20   nodes=158
+candidates by position of z_J in the path: 20 40 58 42 296
+j=5 k=6 raw=24792 distinct=5565 candidates=456 asym=0/0  D-hist: 5:2108 6:4888 7:96744
+a_5(6) = 15   C(k,j-1) = 15   nodes=460
+candidates by position of z_J in the path: 54 62 128
+j=3 k=7 raw=1376 distinct=559 candidates=244 asym=0/0  D-hist: 3:430 4:812 5:1042 6:1179 7:1384 8:24799
+a_3(7) = 21   C(k,j-1) = 21   nodes=42
+candidates by position of z_J in the path: 76 120 198
+j=3 k=8 raw=1996 distinct=875 candidates=394 asym=0/0  D-hist: 3:706 4:1388 5:1806 6:2133 7:2556 8:2820 9:66012
+a_3(8) = 28   C(k,j-1) = 28   nodes=83
+candidates by position of z_J in the path: 138 174 294
+j=3 k=9 raw=2748 distinct=1245 candidates=606 asym=0/0  D-hist: 3:1104 4:2192 5:2930 6:3389 7:4250 8:4738 9:5214 10:159498
+a_3(9) = 36   C(k,j-1) = 36   nodes=142
+candidates by position of z_J in the path: 208 252 432
+j=3 k=10 raw=3732 distinct=1793 candidates=892 asym=0/0  D-hist: 3:1644 4:3296 5:4392 6:5239 7:6562 8:7446 9:8258 10:9017 11:351532
+a_3(10) = 45   C(k,j-1) = 45   nodes=293
+candidates by position of z_J in the path: 94 156 168 522
+j=4 k=7 raw=12914 distinct=4299 candidates=940 asym=0/0  D-hist: 4:3232 5:7963 6:13625 7:18689 8:397821
+a_4(7) = 35   C(k,j-1) = 35   nodes=669
+chk j=3 k=4 slack=3 all part 0: paths searched 46, candidates 4
+chk j=3 k=4 slack=3 all part 1: paths searched 57, candidates 6
+chk j=3 k=4 slack=3 all part 2: paths searched 111, candidates 20
+chk j=3 k=5 slack=3 all part 0: paths searched 70, candidates 8
+chk j=3 k=5 slack=3 all part 1: paths searched 118, candidates 18
+chk j=3 k=5 slack=3 all part 2: paths searched 176, candidates 44
+chk j=3 k=6 slack=3 all part 0: paths searched 132, candidates 28
+chk j=3 k=6 slack=3 all part 1: paths searched 168, candidates 30
+chk j=3 k=6 slack=3 all part 2: paths searched 277, candidates 78
+chk j=4 k=5 slack=4 few part 0: paths searched 235, candidates 10
+chk j=4 k=5 slack=4 few part 1: paths searched 460, candidates 16
+chk j=4 k=5 slack=4 few part 2: paths searched 712, candidates 16
+chk j=4 k=5 slack=4 few part 3: paths searched 1608, candidates 80
+chk j=4 k=6 slack=3 all part 0: paths searched 438, candidates 40
+chk j=4 k=6 slack=3 all part 1: paths searched 533, candidates 46
+chk j=4 k=6 slack=3 all part 2: paths searched 726, candidates 64
+chk j=4 k=6 slack=3 all part 3: paths searched 1686, candidates 226
+chk j=5 k=6 slack=4 all part 0: paths searched 1944, candidates 20
+chk j=5 k=6 slack=4 all part 3: paths searched 4453, candidates 42
+chk j=5 k=6 slack=4 few part 1: paths searched 2135, candidates 40
+chk j=5 k=6 slack=4 few part 2: paths searched 2834, candidates 58
+chk j=5 k=6 slack=4 few part 4: paths searched 12155, candidates 296
+chk j=3 k=4 merged: candidates=30  D-hist: 3:38 4:54 5:343
+largest set with X0: 6
+chk j=3 k=5 merged: candidates=70  D-hist: 3:116 4:188 5:226 6:1885
+largest set with X0: 10
+chk j=4 k=5 merged: candidates=122  D-hist: 4:318 5:585 6:6478
+largest set with X0: 10
+chk j=3 k=6 merged: candidates=136  D-hist: 3:236 4:422 5:524 6:557 7:7441
+largest set with X0: 15
+chk j=4 k=6 merged: candidates=376  D-hist: 4:1230 5:2759 6:4423 7:62088
+largest set with X0: 20
+chk j=5 k=6 merged: candidates=456  D-hist: 5:2108 6:4888 7:96744
+largest set with X0: 15
