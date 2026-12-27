@@ -94,7 +94,7 @@ with equality only if the totals are $`q+1,q,\ldots,q`$ or $`D,1,\ldots,1`$, in 
 If a color is missing, $`r=0`$ and $`\sum n_i^2\le D^2+q^2`$, and $`c(D^2+q^2-C)=q^2-2/D`$. Otherwise let $`a\le b`$ be the two smallest totals. A complete line is determined by its points of these colors, so $`r\le ab`$. If $`a=q`$, the totals are $`q+1,q,\ldots,q`$ and (3) holds. Let $`a=q-t`$ with $`1\le t\le q-1`$. The other $`q`$ totals are at least $`b`$ and have sum $`q^2+1+t`$. For fixed $`b`$ the sum of squares is largest if all but one of them equal $`b`$. The resulting bound for the left side of (3) is a convex function of real $`b`$ in $`[a,q+(t+1)/q]`$. At $`b=a`$ it equals $`q^2-2tQ(a-1)/D`$. At the right end it equals
 
 ```math
- q^2-t(q-1)+1-\frac{t(t+1)}q+c\Bigl(t^2-1+\frac{(t+1)^2}q\Bigr)<q^2 .
+ q^2-t(q-1)+1-\frac{t(t+1)}q+c\Bigl(t^2-1+\frac{(t+1)^2}q\Bigr)\lt q^2 .
 ```
 
 So (3) holds, and equality needs $`a=b=1`$ and totals $`D,1,\ldots,1`$.
