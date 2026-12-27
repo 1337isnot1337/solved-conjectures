@@ -835,6 +835,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | A connected graph is finite if every vertex has a finite, connected, noncomplete strongly regular link with the same parameters. The proof treats local nonadjacent pairs with exactly one common neighbor, completing the earlier results of Weetman and Chen. | Partial | [Proof](results/weetman-locally-strongly-regular/PROOF.md) · [Sources and self-audit](results/weetman-locally-strongly-regular/REVIEW.md) · [Exact algebra check](results/weetman-locally-strongly-regular/check.py) · [Lean scope](results/weetman-locally-strongly-regular/FORMALIZATION.md) |
 
+## Noncommuting sets in unitriangular groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) | For every fixed $`n\ge5`$ the maximum size of a pairwise noncommuting subset of $`U_n(q)`$ is asymptotic to $`q^{\binom{n-1}{2}}`$. No single polynomial gives the exact answer for all sufficiently large prime powers. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/proof.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md) |
+
 ## Partial ovoids in symplectic three-space
 
 | Result | Scope | Lean status | Evidence |
