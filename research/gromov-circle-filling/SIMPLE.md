@@ -94,8 +94,8 @@ There are positive constants depending only on the reference data such that
 ```math
  \begin{aligned}
  1-J&\ge c(a_0+B+D_0)-c'|C|^2,
- \\ |1-J|+|Q-I|^2&\le c''(a_0+B+D_0+|C|^2). \tag{5}
- \end{aligned}
+ \\ |1-J|+|Q-I|^2&\le c''(a_0+B+D_0+|C|^2).
+ \end{aligned} \tag{5}
 ```
 
 For $`H\ge1/2`$, $`|Q-HI|^2\le c_1 D_0`$ on the bounded range of $`A`$. Divide $`Q`$ by $`H`$ and apply compactness on nonnegative eigenvalues of sum $`n`$. The gap between one and the square root of their product has positive quadratic part on the sum constraint at the all-ones vector, and vanishes only there. Now use (4) and $`1-J=D_0+(1-H^{n/2})`$. The ratio $`(1-H^{n/2})/(1-H)`$, extended at one, has positive lower and upper bounds. Absorb the mixed term by Young's inequality. For $`H\lt1/2`$ the left side of the first estimate is bounded away from zero, and all the fields are bounded. Equation (4) bounds $`a_0+B+|C|^2`$ away from zero in this case, proving the second estimate too.
