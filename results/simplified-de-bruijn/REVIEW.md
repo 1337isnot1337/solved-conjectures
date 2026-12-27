@@ -27,15 +27,16 @@ Two OpenAI Codex sessions that took no part in the work each read the whole [fir
 - The reduction to $`S_1(3,5)`$ and the necessity of its constraints.
 - The quoted statements in both source papers.
 
-Neither review reran the finite computation or audited priority. Afterwards the opening section was rewritten, because the first version presented the result as a refutation of Petyuk’s conjecture. The orientation, both lemmas and the case analysis did not change. One of the two sessions then confirmed that the new opening section is accurate and answers the question in full.
+Neither review reran the finite computation or audited priority. Afterwards the opening section was rewritten, because the first version presented the result as a refutation of Petyuk’s conjecture. The orientation, both lemmas and the case analysis did not change. Both sessions then confirmed that the new opening section is accurate and answers the question in full.
 
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 
 ## Computation
 
 - The orientation was checked by brute force on 16 graphs, the largest with 2,187 vertices. As a control, the same check was run on $`S(4,3)`$ and $`S(4,4)`$ with all 256 ways to choose $`P`$. It accepts exactly ten, including the one used here, and a separate C++ program accepts the same number.
-- The system for $`S_1(3,5)`$ has 310 variables and 6,288 clauses. Glucose 4 produced a refutation, and the separate checker [rup.cpp](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) accepted all 63,970 steps it needed. The refutation is about 7 MB and is not stored here. Its SHA-256 is `9acc6a973e20ce8bf998edc719fc1a0308f8f12a3f2264ad340e4003de495c2f`. Any solver that writes DRUP proofs can regenerate one.
-- The checker rejects a truncated refutation and a false step.
+- The system for $`S_1(3,5)`$ has 310 variables and 6,288 clauses. Glucose 4 produced a refutation, and the separate checker [rup.cpp](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) accepted all 63,970 steps it needed. [DRAT-trim](https://github.com/marijnheule/drat-trim), a standard checker written by others, also verifies it. The refutation is about 6 MB and is not stored here. Its SHA-256 is `9acc6a973e20ce8bf998edc719fc1a0308f8f12a3f2264ad340e4003de495c2f`. Any solver that writes DRUP proofs can regenerate one.
+- The repository maintainers found a fault in the first version of the checker. It read a blank or non-numeric line in the formula as the empty clause and could then accept a satisfiable formula. The current version reads and validates both files in full before it checks anything. The formula used here had no such line. The corrected checker accepts the same refutation with the same number of steps.
+- [test_rup.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/test_rup.py) is the control for the checker. It runs 46 small inputs, most of them malformed, and 1,000 random formulas that are compared with truth tables. Given the real refutation, it also confirms that truncated, false and malformed versions are refused.
 - CaDiCaL 1.5.3 also reports this system and a second encoding without the source condition unsatisfiable.
 
 ## Search for earlier resolutions

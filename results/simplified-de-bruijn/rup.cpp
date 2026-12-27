@@ -1,6 +1,10 @@
 // Forward checker for clausal (DRUP) refutations.  Usage: rup FORMULA.cnf PROOF.drup
 // Every added clause must follow by unit propagation; deletions are honoured except for unit clauses.
+// Both files are read and validated in full first.  A record is a list of nonzero literals ended by the token 0; it may span lines,
+// blank lines and lines starting with the token "c" are skipped, and anything else malformed is an error.
+// Exit status: 0 verified, 1 not verified, 2 malformed input or wrong usage.
 #include <algorithm>
+#include <charconv>
 #include <cstdio>
 #include <cstdlib>
 #include <fstream>
@@ -34,12 +38,36 @@ static bool add(Clause c){                                         // permanent;
   if(c.size()==1||value(c[1])==-1){if(value(c[0])==0) assign(c[0]);}  // unit under the permanent assignment
   if(c.size()>1){int id=db.size(); db.push_back(c); dead.push_back(0); watch[W(c[0])].push_back(id); watch[W(c[1])].push_back(id); index_[key].push_back(id);}
   return propagate();}
+[[noreturn]] static void bad(const string&file,long line,const string&why){fprintf(stderr,"MALFORMED %s:%ld: %s\n",file.c_str(),line,why.c_str()); exit(2);}
+static bool number(const string&t,long&x){auto r=from_chars(t.data(),t.data()+t.size(),x); return r.ec==errc()&&r.ptr==t.data()+t.size();}
+struct Record{bool del; Clause c;};
+// The formula has a header "p cnf VARIABLES CLAUSES"; the proof has none and may mark deletions with "d".
+static vector<Record> read(const string&file,bool formula,int&n){
+  ifstream in(file); if(!in) bad(file,0,"cannot open"); vector<Record> out; string line,t; long no=0,m=-1; bool open=false; Record r{false,{}};
+  while(getline(in,line)){no++; istringstream s(line); bool first=true;
+    while(s>>t){bool start=first; first=false;
+      if(start&&t=="c") break;
+      if(formula&&start&&t=="p"){string kind,a,b,extra; long v=0; if(m>=0) bad(file,no,"second header");
+        if(!(s>>kind>>a>>b)||(s>>extra)||kind!="cnf"||!number(a,v)||!number(b,m)||v<0||v>100000000||m<0) bad(file,no,"bad header");
+        n=int(v); break;}
+      if(formula&&m<0) bad(file,no,"clause before the header");
+      if(!formula&&!open&&t=="d"){r.del=open=true; continue;}
+      long x; if(!number(t,x)) bad(file,no,"not an integer: "+t);
+      if(t=="0"){out.push_back(r); r=Record{false,{}}; open=false; continue;}
+      if(x==0||x>n||x<-long(n)) bad(file,no,"literal out of range: "+t);
+      r.c.push_back(int(x)); open=true;}}
+  if(in.bad()||!in.eof()) bad(file,no,"read error");
+  if(open) bad(file,no,"last record has no terminating 0");
+  if(formula&&m<0) bad(file,no,"no header");
+  if(formula&&long(out.size())!=m) bad(file,no,"header says "+to_string(m)+" clauses, found "+to_string(out.size()));
+  return out;}
 int main(int argc,char**argv){
-  if(argc!=3) return 2; ifstream f(argv[1]),p(argv[2]); string line; int n=0,m=0; bool done=false; long added=0;
-  while(getline(f,line)){istringstream s(line); if(line[0]=='c') continue; if(line[0]=='p'){string a,b; s>>a>>b>>n>>m; val.assign(n+1,0); watch.resize(2*n+2); continue;}
-    Clause c; int l; while(s>>l&&l) c.push_back(l); if(!done&&add(c)) done=true;}
-  while(!done&&getline(p,line)){istringstream s(line); bool del=line[0]=='d'; if(del){string d; s>>d;} Clause c; int l; while(s>>l&&l) c.push_back(l);
-    if(del){if(c.size()<2) continue; sort(c.begin(),c.end()); auto it=index_.find(c); if(it==index_.end()||it->second.empty()) continue; int id=it->second.back();
+  if(argc!=3){fprintf(stderr,"usage: rup FORMULA.cnf PROOF.drup\n"); return 2;}
+  int n=0; vector<Record> formula=read(argv[1],true,n),proof=read(argv[2],false,n); bool done=false; long added=0;
+  val.assign(n+1,0); watch.resize(2*size_t(n)+2);
+  for(auto&r:formula) if(add(r.c)){done=true; break;}
+  for(auto&r:proof){if(done) break; Clause&c=r.c;
+    if(r.del){if(c.size()<2) continue; sort(c.begin(),c.end()); c.erase(unique(c.begin(),c.end()),c.end()); auto it=index_.find(c); if(it==index_.end()||it->second.empty()) continue; int id=it->second.back();
       bool reason=false; for(int x:db[id]) if(value(x)==1) reason=true; if(reason) continue;   // keep clauses that are true at the top level
       it->second.pop_back(); dead[id]=1; continue;}
     size_t base=trail.size(); bool conflict=false;

@@ -203,6 +203,7 @@ PARTIAL_CATEGORIES = {
     "erdos-450-divisor-windows": "Number theory, packing and partitions",
     "fischler-rivoal-e-values": "Number theory, packing and partitions",
     "erdos-purdy-triangle-shapes": "Graph theory and discrete geometry",
+    "ternary-weak-lefschetz": "Commutative algebra",
     "naor-extension-products": "Analysis and geometry",
     "erdos-faudree-subdivided-stars": "Graph theory and discrete geometry",
     "conforti-cornuejols-rank-three": "Combinatorics",
@@ -373,7 +374,9 @@ LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
+    "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
+    "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",
     "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
@@ -510,6 +513,7 @@ STATUS_LABEL_SLUGS = {
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Erdős–Nešetřil conjecture (partial)": "erdos-nesetril",
     "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
+    "Weak Lefschetz in three variables": "ternary-weak-lefschetz",
     "Lipschitz extension on Euclidean products": "naor-extension-products",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
     "Caccetta–Häggkvist conjecture (partial)": "caccetta-haggkvist",

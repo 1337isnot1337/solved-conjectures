@@ -4,6 +4,14 @@
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) a [question of Huang, Kitaev and Pyatkin](https://doi.org/10.1016/j.dam.2023.12.017) on de Bruijn graphs whose words have consecutive letters at least $`m`$ apart. Their sufficient condition for word-representability is also necessary for words of length three. It is not necessary for any longer length, because all of these graphs are then word-representable. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) for length at least four is by hand. Length three uses a computer-checked calculation. Petyuk’s related conjecture had already been refuted by others in November 2026.
 
+## 27 December 2026 — The logarithmic factor for blowups of fans
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) that planar graphs on $`n`$ vertices are not all contained in $`O(\sqrt n)`$-blowups of fans. So the factor $`\log^2n`$ in a [theorem of Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/pdf/2407.05936#page=3) cannot be removed, and the part about fans of a [2026 question](https://arxiv.org/pdf/2612.21399#page=15) has a negative answer. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) puts a plane set of Vituškin, Ivanov and Mel’nikov on a grid. The exact rate and the part about outerplanar graphs stay open.
+
+## 27 December 2026 — Cyclic triangles on both sides of a vertex
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) that every tournament of chromatic number four has a vertex whose out-neighbors include a cyclic triangle and whose in-neighbors include a cyclic triangle. This answers [Problem 24 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6), posed by Nguyen, Scott and Seymour, who knew the answer for every other chromatic number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) splits any tournament without such a vertex into three transitive parts.
+
 ## 27 December 2026 — Automorphisms of free pro-p groups
 
 Claude and Cinna Davis answer both parts of [Question 7 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54) in the negative. For a free pro-$`p`$ group of finite rank at least two, the group of automorphisms of determinant 1 is [not perfect](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md), either as an abstract or as a topological group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md) finds an infinite abelian quotient from the determinant on the Frattini subgroup. It also shows that the commensurator is not simple for $`p\ge5`$, or for $`p=3`$ in odd rank.
@@ -31,6 +39,10 @@ Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/s
 ## 27 December 2026 — Small maximal matchings and independent domination
 
 Claude, Google Gemini and Cinna Davis [settle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) [Achour’s conjecture](https://doi.org/10.5281/zenodo.21801900) that a connected graph has a maximal matching of at most half the product of its maximum degree and independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) gives a counterexample with 28 vertices and shows that the excess is unbounded for each maximum degree from three.
+
+## 27 December 2026 — Weak Lefschetz in three variables
+
+The [two partial results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) on [Migliore and Zanello’s Question 3.8](https://arxiv.org/pdf/0803.3413#page=10) give conditions for weak Lefschetz in arbitrary socle degree and exclude a quadratic annihilator for a middle kernel in the compressed odd case.
 
 ## 27 December 2026 — The Stanley–Iarrobino property in codimension four
 

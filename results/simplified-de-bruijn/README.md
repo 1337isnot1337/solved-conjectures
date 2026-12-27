@@ -25,7 +25,7 @@ With this rule every directed path first shifts forward and then backward. Long 
 
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md).
 - [Check of the rule](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/verify.py) on 16 small graphs, and the generator of the finite system for $`S_1(3,5)`$.
-- [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) for the refutation of that system.
+- [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) for the refutation of that system, with its [controls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/test_rup.py).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/REVIEW.md).
 
 **Lean status.** Not formalized. The proof for $`n\ge4`$ does not depend on any computation. The case $`n=3`$ does. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3246).
