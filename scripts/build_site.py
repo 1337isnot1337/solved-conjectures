@@ -378,6 +378,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Liu–Norin–Wood on tree-decompositions of 3-dimensional grids": "tree-treewidth-3d-grids",
     "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
     "The order of growth of Pach’s selection constant": "pach-selection-constant",
     "Squares of totally real quintics of even discriminant": "quintic-squares",

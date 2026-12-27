@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Tree-decompositions of 3-dimensional grids
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/README.md) a [question of Liu, Norin and Wood](https://arxiv.org/pdf/2410.20333#page=39). Triangulated 3-dimensional grids have no tree-decompositions in which all bags induce subgraphs of bounded treewidth. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) glues the decompositions of the bags to a contractible two-dimensional complex and uses a fixed-point argument.
+
 ## 27 December 2026 — Quadratic growth for matrices with prescribed entries
 
 OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) [Bukh’s conjecture in Section 7](https://arxiv.org/pdf/1508.00145v5#page=23). A primitive linear relation on a finite set of nonzero entries gives symmetric matrices of rank $`O_L(\sqrt n)`$ with diagonal zero at every order $`n`$. The argument uses cubic forms and a product of matrices of labels. The [four-entry example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) has quadratic growth. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md).
