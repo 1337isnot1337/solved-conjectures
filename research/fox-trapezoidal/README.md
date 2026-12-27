@@ -3,6 +3,8 @@
 Research for https://github.com/1337isnot1337/solved-conjectures/issues/3039, ProofAtlas rank 491 at <https://www.proofatlas.ai/open-problems/#problem-fox-strict-trapezoid-alternating-knot-alexander-polynomial>.
 The question asks whether the absolute Alexander coefficients of every alternating knot rise strictly to one central plateau and then fall strictly. The constant case is included. This is the shape question attached to Problem 12 in R. H. Fox, *Some problems in knot theory* (1962). See the historical statement at <https://www.mdpi.com/2073-8994/16/4/495> and Conjecture 1.1 at <https://arxiv.org/pdf/2612.39215>.
 
+Two further notes address the coefficient problem. The winding-level note at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fox-trapezoidal/LEVELS.md> gives mixed volumes for the joint counts of Crowell trees. The first-layer note at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fox-trapezoidal/FIRST.md> proves row and column log-concavity in Boninger’s first coupling layer and all six coefficient comparisons for the three-mark gluing.
+
 **Partial result.** For two directed cycles with three marked vertices each, we give a positive formula for the mixed term in their gluing, for arbitrary six gap lengths and either orientation. A deletion and contraction argument extends the formula to a class of Eulerian graphs defined below. This proves the trapezoidal and signature bounds for alternating diagrams with the specified two-block checkerboard form. The general conjecture remains open in this work.
 
 ## Context

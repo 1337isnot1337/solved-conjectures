@@ -1,0 +1,21 @@
+# Scope and sources for the dyadic projection proof
+
+27 December 2026 · <https://github.com/1337isnot1337/solved-conjectures/issues/3037#issuecomment-8108841382>
+
+## Which question this answers
+
+David E. Andersen states the pinned-slice cyclic dyadic coordinate elimination conjecture near the end of the revision at <https://github.com/davidx/block-gram-fuglede/blob/4542b3097b0dd51e1ff70cc1211ad4a6c70e25ea/paper/manuscript.tex>. That version is important. The earlier archive <https://doi.org/10.5281/zenodo.25637946> predates a change to the question. The new projection statement concerns a pair of size $`p^v s`$ in order $`2^a p^n s`$, with $`p`$ an odd prime, $`1\le v\lt n`$, $`p>2^{a-1}`$ and $`s>1`$ odd, square-free and coprime to $`p`$. The proof here drops the bound comparing the primes and the square-free hypothesis, and includes the endpoints $`v=0,n`$ and $`s=1`$.
+
+For instance, it permits size $`3^2 5^2 7^2`$ in order $`2^6 3^6 5^2 7^2`$. The theorem allows at most one odd prime in the group order to have a smaller positive exponent in the size. The proof gives no general treatment of several such primes. It does not resolve the full equivalence between spectrality and tiling on the real line.
+
+## Inputs and overlaps
+
+* The odd-prime decomposition and the determinant argument are due to Zichen Huang. See <https://github.com/Moonlight-1210/fuglede-cyclic-blocks/blob/99515a92b399f7df2a6a86755b27a0926d0ee200/Manuscripts/Blocks.md> and <https://github.com/Moonlight-1210/fuglede-cyclic-blocks/blob/99515a92b399f7df2a6a86755b27a0926d0ee200/Manuscripts/Digits.md>. The proof restates the needed facts, including the identification of the ranks used in the determinant. See also the related tiling criteria at <https://github.com/Moonlight-1210/fuglede-cyclic-blocks/blob/99515a92b399f7df2a6a86755b27a0926d0ee200/Manuscripts/ThreeMixed.md>.
+* Ali Uyar's Theorem B gives projection and tiling for size $`p^v s`$ in order $`p^n s t`$ with the stated coprimality hypotheses when the power of two dividing $`t`$ is less than $`p`$. See <https://github.com/aliuyar1234/fuglede-cyclic-pnm-lean4/tree/f37d1a414b28823c9a151c5403edd9ced82377ba>. Andersen's Theorem 6 includes the case $`s=1`$ with no upper bound on the power of two.
+* Fangge Cui proves odd projection when the odd part of the order has at most two prime factors, counted without multiplicity, and common complements for cardinalities having at most two distinct prime factors in arbitrary cyclic groups. See <https://doi.org/10.5281/zenodo.25177122>. Cui also uses characteristic two, residue trees and lifting. The argument here assigns bases at successive complementary cuts and uses the ranks of the off-diagonal blocks to bound branching above each fixed transverse coordinate.
+* Jiahui Liang treats order $`\ell p^a q^b`$ for three distinct primes at <https://doi.org/10.5281/zenodo.25594049> and cardinality the product of three distinct primes at <https://doi.org/10.5281/zenodo.25141656>. Other relevant results concern high density and large primes at <https://doi.org/10.5281/zenodo.24092725> and <https://doi.org/10.5281/zenodo.24092760>. Proving the existence of a complement and proving that the original projected character matrix is complex orthogonal are different conclusions.
+* Background cases include square-free groups and elimination of odd prime coordinates in <https://arxiv.org/abs/2610.02218> and the two-prime problem in <https://arxiv.org/abs/2611.38476>.
+
+## Search limits
+
+The check covered the revision history of the statement, the above authors' related manuscripts, GitHub repositories and issue discussions, DataCite records including the Zenodo deposits, arXiv, Hexagon and Palomar. Search phrases included “pinned-slice”, “dyadic coordinate elimination”, “odd-cardinality”, “projection to odd order”, “common tiling complements” and “spectral pair”, combined with cyclic groups, Fuglede and prime powers. This followed the broader searches for the parent question. We found extensive overlap in special cases, but no earlier proof covering the whole projection statement above. This is a bounded search. A more recent deposit or differently phrased theorem could change the priority assessment.

@@ -2,6 +2,12 @@
 
 **Research note, 27 December 2026.** This is a partial estimate for [Friedgut–Kalai, ProofAtlas rank 277](https://www.proofatlas.ai/open-problems/#problem-fourier-entropy-influence-conjecture). The logarithmic factor remains. See the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2389), [sources](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/SOURCES.md) and [checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/check.py).
 
+The [selection proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/selection.md) treats arbitrary selections of frequencies and proves a moment estimate. The [limiting exponent](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/endpoint.md) gives the sharp coefficient on the influence ratio. The [positive-part estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/excess.md) improves the two constants in the fair-cube bound (S2) with total influence deficit. [Uyar, Section 7.6](https://doi.org/10.5281/zenodo.25126903) already implies the order of the cutoff estimate below. The comparison is in the [source notes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/SOURCES.md).
+
+The [adaptive-program note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/adaptive.md) gives a separate bound in terms of the entropy of the first query in a frequency. It implies logarithmic dependence on the width for adaptive read-once programs with a bounded number of possible query layers per variable.
+
+The [segment argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/segments.md) extends the logarithmic-width order to programs in which the total number of vertices querying each label is at most a fixed power of the width. It also bounds the entropy using the number of occurrences weighted by influence.
+
 Let $`f`$ be a nonconstant sign on a finite uniform cube. Write $`\mu(S)=\widehat f(S)^2`$ for its squared Walsh law, $`K=|S|`$ for the sample size, $`I=\mathbb E K`$ for total flip influence and $`M_d=\mathbb E\min(K,d)`$. Use **natural logarithms** throughout, with $`h(u)=u\ln(1/u)`$ and $`h(0)=0`$.
 
 **Cutoff bound.** For every integer $`d\ge1`$,

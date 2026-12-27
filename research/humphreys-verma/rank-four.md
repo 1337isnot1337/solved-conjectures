@@ -1,0 +1,15 @@
+# Transferring the trivial cover from F₄
+
+Working note for <https://github.com/1337isnot1337/solved-conjectures/issues/3038>. Assume the construction in <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/contraction.md>. Its subquotient lifting the trivial cover for the short-root kernel $N$ of type $F_4$ also gives the trivial cover for the corresponding kernel $K$ of $\mathrm{Sp}_8$.
+
+Work over an algebraically closed field of characteristic two. On the symplectic eight-space $V$ use the exterior model
+```math
+A=\ker(c:\bigwedge^2 V\longrightarrow k)/k\omega
+```
+from <https://github.com/1337isnot1337/solved-conjectures/blob/771010a556f4ed0d8cbf3a6bdb1d6c61cef0db37/research/humphreys-verma/short-kernel.md>. On this 26-space the image of $\mathrm{Sp}_8(k)$ is contained in the image of $F_4(k)$. Indeed this holds on the short-root groups by the common $D_4$ model. For the long root $2e_i$ the symplectic root element sends $f_i$ to $f_i+te_i$ and fixes all other basis vectors. Its action on $A$ is the identity plus $t$ times the shift from each short-root vector of weight $\beta$ to the one of weight $\beta+2e_i$ whenever that is a short root. It fixes the toral two-space. This is exactly the long-root group action for $F_4$ on its short ideal. The opposite root is handled by interchanging $e_i$ and $f_i$. The root subgroups generate the symplectic group.
+
+In particular every subquotient constructed using $F_4$-stable subspaces of tensor and exterior powers of $A$ carries the corresponding rational symplectic action. Stability on points suffices since the symplectic group is smooth. This includes $X$ as an exterior subquotient and $S$ as a subspace of $A\otimes X$. Therefore it includes $W_0$ and the two successive subspaces of $W_0$ used to obtain the lift, regardless of the parametrizations of the two injections.
+
+On the first kernel of $\mathrm{Spin}_8$ the actions coincide as group scheme actions. Indeed on $A$ both are the conjugation action on the quotient of the Lie algebra by its centre, and this equality persists through all the tensor operations and subquotients. The kernel $K$ is the image of this first kernel in $\mathrm{Sp}_8$, as shown in <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/vector-sector.md>. The map to $N$ kills the entire centre, whereas the map to $K$ kills a subgroup of it. Passing between these three kernels keeps the trivial central-character summand of the module category unchanged, since all these central kernels are diagonalizable. This proves the assertion on the trivial projective cover.
+
+Together with the other covers in the two preceding arguments this gives thirteen of the sixteen covers for $\mathrm{Spin}_8$. In each of $\mathrm{Sp}_8$ and $\mathrm{Spin}_9$ it gives fourteen by the tensor argument for the two very special isogenies. Only the eight-dimensional simple types in $D_4$ and the corresponding vector type for $K$ remain to be handled by these methods.
