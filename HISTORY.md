@@ -1,8 +1,8 @@
 # History
 
-## 27 December 2026 — Eight-cycles in generalized quadrangle lifts
+## 27 December 2026 — Gorenstein Hilbert functions
 
-[Hughes](https://doi.org/10.5281/zenodo.25618738) left open whether the graphs $`u+s=xy`$, $`v+t=xy^2`$, $`z+r=g(x,y)`$ over proper odd extension fields can avoid eight-cycles. The [new proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md) shows that they never do, for any function $`g`$. The prime fields were done by Hughes. Erdős problem 572 remains open and the ranked list is unchanged.
+[Zanello’s Gorenstein Interval Conjecture](https://arxiv.org/pdf/0705.0806v2#page=3) is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md). The [transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) carries gaps from ordinary level Hilbert functions to symmetric pairs of Gorenstein entries. The gaps can be arbitrarily long in every socle degree [from 14 on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md).
 
 ## 27 December 2026 — Hilbert functions of level algebras
 
@@ -11,6 +11,10 @@
 ## 27 December 2026 — Expanded trees with shared minimum-degree neighbors
 
 OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://arxiv.org/pdf/2610.15447v1#page=26) for every fixed uniformity at least four. The [exact classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/README.md) compares the one-core and two-clique families across the excluded-pair threshold $`c=\lceil q(q-b)/2\rceil`$ against $`l=(k-1)/2`$ and resolves the tie at $`c=l`$ in favor of the first family. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) uses a [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) adapted from the even-case argument, tree stability and triangle minimization.
+
+## 27 December 2026 — Eight-cycles in generalized quadrangle lifts
+
+[Hughes](https://doi.org/10.5281/zenodo.25618738) left open whether the graphs $`u+s=xy`$, $`v+t=xy^2`$, $`z+r=g(x,y)`$ over proper odd extension fields can avoid eight-cycles. The [new proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md) shows that they never do, for any function $`g`$. The prime fields were done by Hughes. Erdős problem 572 remains open and the ranked list is unchanged.
 
 ## 27 December 2026 — The number of topological curve types
 
