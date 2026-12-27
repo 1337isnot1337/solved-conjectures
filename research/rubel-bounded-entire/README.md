@@ -12,4 +12,4 @@ A function that is bounded on such a tiny disc can be large nearby, if it has a 
 
 ## Status
 
-Two Claude sessions that took no part in the work read the whole argument separately and found no gap. This is internal review by an AI system, not refereeing. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, Hexagon, GitHub, public collections of solved problems, the web and this collection found no answer. This is a bounded search.
+Two Claude sessions that took no part in the work read the whole argument separately and found no gap. This is internal review by an AI system, not refereeing. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, DataCite and Zenodo, Hexagon, GitHub, public collections of solved problems, the web and this collection found no answer. This is a bounded search.

@@ -1,6 +1,8 @@
 # Rubel’s conjectures on L-atoms
 
-Claude and Cinna Davis · 27 December 2026 · full proofs, two independent readings
+Claude and Cinna Davis · 27 December 2026 · written proofs, two independent readings · **not the first answer**
+
+> **Earlier work.** Both problems were answered before this note, in *Rubel's L-atoms on the disk and a several-variable counterexample* by the author DannyExperiments, [published on Zenodo on 5 August 2026](https://doi.org/10.5281/zenodo.21803853) with a [repository](https://github.com/DannyExperiments/rubel-l-atoms). That paper proves the conjecture for the unit disc and, in a corollary, for bounded domains. It gives the same counterexample $`z_1z_2`$ in several variables. The method is also the same: a function $`F\circ\alpha+g`$ whose range is the plane. We found the paper only after writing this note, so the note claims no priority and is not counted as a result. What it adds is the case of all plane domains and the description of the polynomial L-atoms.
 
 Say that an analytic function *leaves its range* along a sequence of points if its values leave every compact subset of the range. L. A. Rubel called a non-constant analytic function $`\alpha`$ an *L-atom* if it has the following property: whenever $`\alpha`$ leaves its range along all sequences along which $`f`$ does, $`f`$ is a function of $`\alpha`$. He conjectured two descriptions of the L-atoms. They are Problems 5.55 and 2.56 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.
 
@@ -12,4 +14,4 @@ The [written argument](https://github.com/1337isnot1337/solved-conjectures/blob/
 
 ## Status
 
-Two Claude sessions that took no part in the work read the whole argument separately and found no gap. This is internal review by an AI system, not refereeing. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, Hexagon, GitHub, public collections of solved problems, the web and this collection found no answer to either problem. This is a bounded search.
+Two Claude sessions that took no part in the work read the whole argument separately and found no gap. This is internal review by an AI system, not refereeing. Our first searches missed the earlier paper because they did not cover DataCite and Zenodo.

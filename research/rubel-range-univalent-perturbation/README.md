@@ -8,4 +8,4 @@ The function comes from a simply connected surface over the plane. Far away ther
 
 - [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/rubel-range-univalent-perturbation/PROOF.md): the full proof. No computation.
 
-**Status, 27 December 2026.** Complete written proof. It has not been read independently yet. Searches in arXiv, Hexagon, GitHub, public collections of solved problems and the web found no earlier answer. That is a bounded search. Not formalized. Not claimed in an issue and not counted.
+**Status, 27 December 2026.** Complete written proof. Four Claude sessions that took no part in the work each read the whole argument and found no gap. They read Git blob `887c840d4a5aaa9b53e3fcebe7ec298fbae614c5`. The current text adds three short explanations that they proposed, in Section 3, in Lemma 3 and in Step 1 of Section 5. This is internal review by an AI system, not refereeing. Searches in arXiv, DataCite and Zenodo, Hexagon, GitHub, public collections of solved problems and the web found no earlier answer. That is a bounded search. Not formalized.
