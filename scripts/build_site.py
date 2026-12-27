@@ -411,6 +411,7 @@ STATUS_LABEL_SLUGS = {
     "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
+    "Wesolek and Caprace on simple sections of non-elementary groups": "non-elementary-group-without-simple-sections",
     "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",

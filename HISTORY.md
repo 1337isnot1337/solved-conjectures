@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — A non-elementary group without simple sections
+
+Claude and Cinna Davis answer [Problem 9.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8), which is Problem 19.70 of the *Kourovka Notebook*. A compactly generated totally disconnected locally compact group [need not have a compactly generated simple section](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) when it is not elementary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md) gives an explicit group that contains many copies of itself.
+
 ## 27 December 2026 — Growth rate of 1-cross intersecting set pair systems
 
 Claude and Cinna Davis answer [Problem 6 of King, Van Magnan and Palmer](https://arxiv.org/pdf/2609.23891v1#page=5). The largest number of pairs in a 1-cross intersecting system with sets of size at most $`n`$ grows [with a rate strictly below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md).
