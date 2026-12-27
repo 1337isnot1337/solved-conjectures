@@ -16,4 +16,4 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026 · [Tracking
 
 **Check.** `check_tree.py` tests the forest claim of Lemma 4 in small groups. The proof does not use it.
 
-**Status.** Written proof, checked by the author only. An independent proof review and a separate search for earlier answers are requested.
+**Status.** Written proof, read in full by one independent reader ([review record](REVIEW.md)). A separate search for earlier answers is still open.

@@ -30,7 +30,7 @@ The strict inequality $`h<\ell v`$ alone does not answer the question. It says t
 
 1. $`F(x,z)\ge F(x,y)F(y,z)`$. So $`d_G`$ is a left-invariant distance. It is symmetric because $`S`$ is, and $`d_G\le\lambda d`$ with $`\lambda=\log|S|`$.
 2. (Ancona, see [Blachère–Haïssinsky–Mathieu](https://arxiv.org/abs/0806.3915), Theorem 3.7.) For each $`r\ge0`$ there is $`A(r)`$ such that $`d_G(x,z)\ge d_G(x,y)+d_G(y,z)-A(r)`$ whenever $`y`$ is within distance $`r`$ of a geodesic segment from $`x`$ to $`z`$.
-3. (Blachère–Haïssinsky–Mathieu, Theorem 1.5.) (b) and (c) are equivalent.
+3. (Blachère–Haïssinsky–Mathieu, Theorem 1.5.) (b) and (c) are equivalent. The theorem assumes that $`d_G`$ is hyperbolic and quasi-isometric to $`d`$. This is their Corollary 1.2, since $`\mu`$ is symmetric with finite support and generates $`\Gamma`$.
 4. $`\Gamma`$ is non-amenable. So there is $`\rho<1`$ with $`P(X_t=x)\le\rho^t`$ for all $`t`$ and $`x`$.
 5. (Kaimanovich.) $`X_t`$ converges almost surely to a point $`X_\infty\in\partial\Gamma`$, and the law of $`X_\infty`$ has no atoms.
 

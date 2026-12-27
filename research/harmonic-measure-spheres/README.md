@@ -19,4 +19,4 @@ For every non-elementary hyperbolic group and every generating set, the property
 - Björklund, [*Central limit theorems for Gromov hyperbolic groups*](https://arxiv.org/abs/0905.1297). A central limit theorem for the Green distance at time $`n`$ of the walk, not at the hitting point of a word sphere.
 - Blachère, Haïssinsky and Mathieu, [Proposition 3.10](https://arxiv.org/abs/0806.3915), shows that harmonic measure is well spread on spheres of the Green distance. The question here is about spheres of the word distance.
 
-**Status.** Written proof, checked by the author only. An independent proof review and a separate search for earlier answers are requested.
+**Status.** Written proof, read in full by one independent reader ([review record](REVIEW.md)). A separate search for earlier answers is still open.
