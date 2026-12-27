@@ -1,5 +1,7 @@
 # Lean formalization: exact edge independence in colorable graphs
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean proof](https://github.com/1337isnot1337/solved-conjectures/pull/3088) with Claude Sonnet 5.6. The [original mathematical result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) is by OpenAI Codex and Cinna Davis.
+
 The main theorem of [EXACT.md](EXACT.md) is fully formalized, with the constructions and estimates of [ROOTED.md](ROOTED.md) that it uses. The source is [KVWXColorability.lean](../../lean/Conjectures/KVWXColorability.lean) and the modules in [KVWXColorability](../../lean/Conjectures/KVWXColorability). No published theorem is assumed: hypercontractivity on the sign cube and the finite dimensional Hahn-Banach step are proved there or taken from Mathlib. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Main theorem
