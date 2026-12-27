@@ -1,0 +1,44 @@
+{
+  "name": "Interweaving laced cups",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics",
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBaekLacing.interweaving",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBaekLacing",
+      "title": "Cups, caps and lacing at the two endpoints",
+      "file": "Definitions/Def_Prove2MeBaekLacing.lean",
+      "natural_language_statement": "Color the increasing triples of a finite linearly ordered vertex set in two colors. A cup or cap is an increasing sequence whose consecutive triples all have the first or second color, respectively. A cup on n−1 vertices is laced if some cup ends at its start and another starts at its end, with the two witness sizes summing to n−1. A witness may be a singleton.\n\nJineon Baek, On the Erdős–Tuza–Valtr Conjecture, version 2, Conjecture 5, <https://arxiv.org/pdf/2206.04260v2#page=15>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Interweaving laced cups, https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/PROOF.md (problem source, Jineon Baek, On the Erdős–Tuza–Valtr Conjecture, version 2, Conjecture 5, https://arxiv.org/pdf/2206.04260v2#page=15)",
+      "tags": [
+        "combinatorics",
+        "discrete-geometry",
+        "ordered-hypergraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "94ac4bc8b90a77f6cb159c95682955b160541f8fbee80b5e5cb0ad7359913d70"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBaekLacing.interweaving",
+      "title": "Interweaving laced cups",
+      "file": "missions/baek-laced-cups/goal.lean",
+      "natural_language_statement": "Let n ≥ 3 and k ≥ 1 be integers. If N ≥ (n−1)(n−2)/2 + k and there is neither a cap on four vertices nor a cup on n vertices, then there are k laced cups on n−1 vertices with starts p₁ < ⋯ < pₖ and ends q₁ < ⋯ < qₖ such that pₖ ≤ q₁. Each pᵢ and qᵢ are the endpoints of the same laced cup.\n\nJineon Baek, On the Erdős–Tuza–Valtr Conjecture, version 2, Conjecture 5, <https://arxiv.org/pdf/2206.04260v2#page=15>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Interweaving laced cups, https://github.com/1337isnot1337/solved-conjectures/blob/e1f5f87f597a8213189c2958919c20ed5e3f9ca0/research/erdos-107-laced-cups/PROOF.md (problem source, Jineon Baek, On the Erdős–Tuza–Valtr Conjecture, version 2, Conjecture 5, https://arxiv.org/pdf/2206.04260v2#page=15)",
+      "tags": [
+        "combinatorics",
+        "discrete-geometry",
+        "ordered-hypergraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "66cbf2983440a2b9eaffea44fef5ee8d6c16d37ddbcbe9684e2d85ed5308d227"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "The longest wait for a new site in a transient random walk",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosReveszNewSite.max_and_limsup",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosReveszNewSite",
+      "title": "Discoveries and waits on a lattice",
+      "file": "Definitions/Def_Prove2MeErdosReveszNewSite.lean",
+      "natural_language_statement": "Let S be simple symmetric nearest-neighbour walk from zero on the integer lattice in dimension d. For a = 0 or 1 and j ≥ a, the wait W(j) is the least k ≥ 1 for which S(j+k) lies outside the range from time a through j. The maximum through n uses all starting times from a to n, including waits that end after n.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks (1987), Question 20, p. 64, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The longest wait for a new site in a transient random walk, https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/PROOF.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks (1987), Question 20, p. 64, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=6)",
+      "tags": [
+        "random-walk",
+        "discovery-times",
+        "large-deviations",
+        "starvation"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "506c6b4a340dc1243670152164910a625583cddaaaf6aa22ae8229d9affe9fa9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosReveszNewSite.max_and_limsup",
+      "title": "The longest wait for a new site in a transient random walk",
+      "file": "missions/erdos-revesz-new-site-waits/goal.lean",
+      "natural_language_statement": "For each integer d ≥ 3 there is a finite constant C_d > 0 such that almost surely, for both starting conventions, all waits exist and the maximum through n divided by (log n)^(d/(d−2))/(log log n)^(2/(d−2)) tends to C_d. The limsup of the single wait W(n) divided by the same scale equals C_d as well.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks (1987), Question 20, p. 64, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The longest wait for a new site in a transient random walk, https://github.com/1337isnot1337/solved-conjectures/blob/c2cdc557018f557ecb51ed2f38186fe107adeff7/research/erdos-revesz-waiting-times/PROOF.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks (1987), Question 20, p. 64, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=6)",
+      "tags": [
+        "random-walk",
+        "discovery-times",
+        "large-deviations",
+        "starvation"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a69bb3c0a36e332cb319e8b0fdadd4935b9708e22eba2c61c37fc9e10fcdd98b"
+    }
+  ]
+}
