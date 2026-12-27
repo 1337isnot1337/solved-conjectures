@@ -15,7 +15,7 @@ point inversions.
 
 **Theorem.** There is an absolute constant $T$ such that for every
 nonempty compact convex set $C$ and every positive $t$ satisfying
-$t\ge T\,\mathrm{diam}(C)$, the outer parallel body $C+tB$ has a
+$`t\ge T\,\mathrm{diam}(C)`$, the outer parallel body $C+tB$ has a
 double-lattice packing of density at least $\delta_0$. The inequality is
 strict if $C+tB$ is not an ellipsoid. The set $C$ may be lower dimensional
 or asymmetric.
@@ -214,7 +214,7 @@ over $u$ yields
 \sigma(q\ge\lambda)\le 4\sigma(E_\lambda).
 ```
 
-Integrate against $2\lambda\,d\lambda$ from zero to two and use
+Integrate against $`2\lambda\,d\lambda`$ from zero to two and use
 $q\le2$ to obtain (4). No differentiability of $k$ is required.
 
 Now suppose $K=(1-\eta)B+\eta L$ for $0<\eta\le1/4$, with $L$ as
@@ -272,8 +272,8 @@ This follows by changing directions by $v=e^{sZ}u/|e^{sZ}u|$. The
 inverse spherical Jacobian is $|e^{-sZ}v|^{-3}$ by the transformation
 of volumes of radial cones, and homogeneity contributes one more
 inverse power. Differentiating at the minimum gives
-$\int p(v)v^{\mathsf T}Zv\,d\sigma(v)=0$, exactly the degree-two
-condition. Set $a_0=3\int v p(v)\,d\sigma(v)$ and put
+$`\int p(v)v^{\mathsf T}Zv\,d\sigma(v)=0`$, exactly the degree-two
+condition. Set $`a_0=3\int v p(v)\,d\sigma(v)`$ and put
 
 ```math
 K=(A K_0-a_0)/\mu,\qquad h(u)=(p(u)-a_0\cdot u)/\mu.
