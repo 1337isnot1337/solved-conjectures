@@ -80,7 +80,7 @@ h_e=h_{2c-e}=\binom{e+3}3\quad(0\le e\le c),\qquad h_e=0\quad(e>2c).
 
 Let $`J_0`$ be $`I_t`$ or $`\mathrm{in}(I_t)`$. Both quotients $`R/J_0`$ are Cohen–Macaulay of dimension $`n^2-4`$ and have the same Hilbert function. So for every linear system of parameters $`\theta`$ the ring $`R/(J_0,\theta)`$ has the Hilbert function (3). For general $`\theta`$ and general $`L`$ it has the SLP with respect to $`L`$ [[Yu, Lemma 2.2]](https://arxiv.org/pdf/2506.05193#page=4).
 
-Since $`R/J_0`$ is Cohen–Macaulay, the minimal generators of $`\mathrm{gin}(J_0)`$ only involve $`Y_1,\ldots,Y_4`$. Let $`\Gamma\subset T=K[Y_1,\ldots,Y_4]`$ be the ideal with the same generators. Since the order is reverse lexicographic [[Yu, Section 2]](https://arxiv.org/pdf/2506.05193#page=5), for general $`\theta,L`$ and all $`s\ge1`$ the algebras
+Since $`R/J_0`$ is Cohen–Macaulay, the minimal generators of $`\mathrm{gin}(J_0)`$ only involve $`Y_1,\ldots,Y_4`$. Let $`\Gamma\subset T=K[Y_1,\ldots,Y_4]`$ be the ideal with the same generators. Since the order is reverse lexicographic [[Yu, Lemma 2.4]](https://arxiv.org/pdf/2506.05193#page=5), for general $`\theta,L`$ and all $`s\ge1`$ the algebras
 ```math
 T/(\Gamma,Y_4^s)\quad\text{and}\quad R/(J_0,\theta,L^s)
 ```
