@@ -1880,10 +1880,19 @@ class Builder:
         parts = PurePosixPath(document.source).parts
         result = self.result_map.get(parts[1]) if parts[0] == "results" and len(parts) > 1 else None
         original_heading = next((node["c"][1][0] for node in document.ast["blocks"] if node.get("t") == "Header" and node["c"][0] == 1), "page-title")
-        body, toc = self.render_blocks(document.ast["blocks"], document.source, strip_title=True)
-        document.ast.clear()
         result_landing = result is not None and parts[2:] == ("README.md",)
         display_title = result.title if result_landing else document.title
+        heading_html = escape(display_title)
+        blocks = document.ast["blocks"]
+        # Render the original title's math before render_blocks consumes the H1.
+        # Catalogue titles and explicit source titles take precedence.
+        if (not result_landing and document.source not in SOURCE_TITLES
+                and blocks and blocks[0].get("t") == "Header" and blocks[0]["c"][0] == 1
+                and any(node.get("t") == "Math" for node in nodes(blocks[0]))):
+            heading_html, _ = self.render_blocks([{"t": "Plain", "c": blocks[0]["c"][2]}], document.source)
+            heading_html = heading_html.strip()
+        body, toc = self.render_blocks(blocks, document.source, strip_title=True)
+        document.ast.clear()
         role = ""
         if result and not result_landing:
             folders = parts[2:-1]
@@ -2023,7 +2032,7 @@ class Builder:
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><span>{escape(display_title)}</span>'
             status = scope = credit = ""
         content = f'''<nav class="breadcrumbs" aria-label="Breadcrumb">{parent}</nav>
-<header class="article-header"><h1 id="{escape(original_heading)}">{escape(display_title)}</h1>{status}{scope}{credit}</header>
+<header class="article-header"><h1 id="{escape(original_heading)}">{heading_html}</h1>{status}{scope}{credit}</header>
 <div class="article-layout">{self.sidebar(document, result, toc)}<article class="prose">{body}</article></div>'''
         rendered = self.shell(content, title=title, description=description, route=document.route, source=document.source)
         self.save_page(document.route, rendered, title, description, document.source, lastmod=document.lastmod)
