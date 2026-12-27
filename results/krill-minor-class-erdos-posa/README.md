@@ -17,7 +17,7 @@ So $`\mathcal T(G)`$ and $`\mathcal M(G)`$ do not have the κ-EPP. They do not h
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3243)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The theorem, its corollary and the remark that the graph must depend on $`\kappa`$ are [proved in Lean](FORMALIZATION.md), with no published theorem assumed.
 
 ## How the proof works
 

@@ -10332,6 +10332,12 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.KrillMinorClass.Basic
+  Conjectures.KrillMinorClass.Stationary
+  Conjectures.KrillMinorClass.Labels
+  Conjectures.KrillMinorClass.Core
+  Conjectures.KrillMinorClass.Small
+  Conjectures.KrillMinorClass
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

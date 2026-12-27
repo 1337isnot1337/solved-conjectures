@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof on minors and the κ-Erdős–Pósa property
+
+New Lean modules prove [the answer to Krill’s Problem 1.20](results/krill-minor-class-erdos-posa/FORMALIZATION.md), including the part of Komjáth’s theorem that the construction uses.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.

@@ -18387,7 +18387,12 @@ run_cmd do
     `ErdosGalvinHajnalStrongValency.not_strongValencyAssertion_of_nonstationary_dense,
     `ErdosGalvinHajnalStrongValency.countably_colorable_of_transversal,
     `ErdosGalvinHajnalStrongValency.exists_coloring_of_noUncountableDisjoint,
-    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring]
+    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring,
+    `KrillMinorClass.exists_graphs,
+    `KrillMinorClass.exists_graph_no_epp,
+    `KrillMinorClass.krill_problem_1_20,
+    `KrillMinorClass.hasKappaEPP_of_card_lt,
+    `KrillMinorClass.exists_uncountable_hasKappaEPP]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
