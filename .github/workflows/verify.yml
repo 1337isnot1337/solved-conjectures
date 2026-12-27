@@ -2614,6 +2614,12 @@ jobs:
       - name: Check intersecting families with distinct set sizes
         if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
         run: python3 -I -B results/distinct-size-fractional-families/check_construction.py
+      - name: Check the matrices for 1-cross intersecting set pair systems
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3346,') }}
+        run: python3 -I -B results/one-cross-set-pairs/check_matrices.py
+      - name: Check shattered matchings in small maximal intersecting families
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3328,') }}
+        run: python3 -I -B results/shattered-matchings/check_small.py
       - name: Check symmetric tournament matrices with few labels and rational linear functions
         if: ${{ !contains(steps.scope.outputs.skip, ',v3238,') }}
         env:
@@ -2628,6 +2634,9 @@ jobs:
           python3 -I -B results/metsch-plane-blockers/small_fields.py colorings3
           python3 -I -B results/metsch-plane-blockers/small_fields.py colorings2
           python3 -I -B results/metsch-plane-blockers/small_fields.py lines2
+      - name: Check the half-conics for square-complementary graphs with large chromatic number
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3259,') }}
+        run: python3 -I -B results/squco-chromatic-number/check.py
       - name: Check exact rational Banach-space Tverberg constructions for Polyanskii Open Problems 27 and 29
         if: ${{ !contains(steps.scope.outputs.skip, ',v3179,') }}
         run: python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py
