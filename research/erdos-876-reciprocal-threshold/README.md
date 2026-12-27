@@ -65,6 +65,20 @@ Every fixed positive pattern can be beaten by a legal continuation consisting of
 
 The [extension to measurable probabilities](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/REGULAR.md) gives another necessary condition in this case. For any maximizing description in terms of residues and a finite-dimensional torus, the probabilities of the local binary words must vary by at least a constant times $`t\log(1/t)`$ in integrated absolute difference under some translations of size at most $`t`$, for every sufficiently small $`t`$. This rules out probabilities with an integrated translation bound of order $`t`$. It does not guarantee the existence of a maximizing description with that bound.
 
+## Prefixes whose subset sums fill a central interval
+
+Suppose $`B`$ contains every integer from $`D`$ through $`S-D`$, where $`S=\max B`$ and $`1\le D\le S/3`$. Let $`k`$ be the largest size of a subset of $`\{0,\ldots,D-1\}`$ with no positive difference in $`B`$. The [central interval estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/CENTRAL.md) compares the limiting weight $`H_B`$ to the supremum $`R_B(S+1)`$ when the next term can be any integer above $`S`$. For example, if $`\log D=o(\log S)`$, then
+```math
+ H_B\sim k\frac{\log S}{S},\qquad R_B(S+1)\sim2 k\frac{\log S}{S}.
+```
+A [construction with varying group sizes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/WIDTH.md) shows that $`R_B(S+1)>H_B`$ eventually when $`D=S^{\beta+o(1)}`$, $`k=S^{\eta+o(1)}`$, $`\beta\lt1`$ and $`(1-\beta)^2>\eta(1-\eta)`$. Thus in these families a sufficiently large prefix cannot be the finite limit of a maximizing sequence that loses weight at infinity.
+
+There is a sharper [formula for two missing remainders](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/HOLES.md). Suppose the only missing integers in $`[0,S]`$ are $`g,S-g`$, for fixed $`g\ge1`$. Then
+```math
+ S H_B=2\log S-2\log\log S-2-\log\big((g+1)(2g+1)\big)+o(1).
+```
+The construction uses two residue classes with different left endpoints. If the first active time in a pattern is normalized to have infimum 1, the first time at which two sites at distance $`g`$ are available must approach $`(2g+1)/(g+1)`$ for sufficiently close approximations. Taking $`g=4`$ gives examples starting with $`1,2,5,9`$ and repeatedly appending the current sum minus four.
+
 ## When only the first term is prescribed
 
 Let $`R(n)`$ denote the supremum when the least term is $`n`$ and there is no prescribed earlier block. A [separate argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/THIRD.md) gives the constant term at scale $`1/n`$,
@@ -91,6 +105,6 @@ For the next coefficient, [the endpoint calculation](https://github.com/1337isno
 
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/AUDIT.md) explains which arguments build on existing work for sequences without a prescribed prefix. [The research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3476) tracks the unrestricted question.
 
-**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform approximation has no explicit error for small $`d`$. The arbitrary-prefix results concern a limit or give a conditional obstruction to loss of weight. These results leave the numerical bound open for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
+**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform approximation has no explicit error for small $`d`$. The results on arbitrary prefixes give a limiting formula and rule out loss of weight for certain families. These results leave the numerical bound open for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
 
-**Lean status.** Not formalized. Independent internal readers checked all nineteen arguments. The audit records the scope of each reading.
+**Lean status.** Not formalized. Independent internal readers checked all twenty-two arguments. The audit records the scope of each reading.
