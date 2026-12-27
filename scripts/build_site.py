@@ -412,6 +412,7 @@ STATUS_LABEL_SLUGS = {
     "Diot–Gavoille’s two-path separator question for planar graphs": "two-path-separators",
     "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
+    "Colinot–Newman on domination and the fractional dichromatic number of tournaments": "tournament-domination-fractional-dichromatic",
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
     "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",

@@ -1529,6 +1529,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | [Problem 24 of the 2024 Barbados workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6) has a positive answer. Every tournament of chromatic number at least four has a vertex with a cyclic triangle among its out-neighbors and another among its in-neighbors. This was known from chromatic number five on and fails at three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/check.py) |
 
+## Domination and the fractional dichromatic number of tournaments
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Colinot–Newman on domination and the fractional dichromatic number of tournaments](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/README.md) | [Conjectures 4 and 5 of Colinot and Newman](https://arxiv.org/abs/2609.35186v2) are false. They bound the size $`\gamma^+`$ of a smallest dominating set of a tournament by the fractional dichromatic number $`\vec\chi_f`$, rounded down plus one or rounded up. There are tournaments with $`\gamma^+=4`$ and $`\vec\chi_f\le3`$, with $`\gamma^+=5`$ and $`\vec\chi_f\le\frac{23}6`$, and with $`\gamma^+=3t`$ and $`\vec\chi_f\le t\left(2+\frac1m\right)`$ for all $`t\ge1`$ and $`m\ge3`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/check.py) |
+
 ## Square-complementary graphs
 
 | Result | Scope | Lean status | Evidence |
