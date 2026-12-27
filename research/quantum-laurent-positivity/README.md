@@ -13,6 +13,10 @@ For any integral compatible quantum seed, expand a cluster monomial in the norma
 
 In a shortest failure ending in two noncommuting directions $i,k$, the starting variable exhibiting a negative coefficient must already have poles at both labels before those last two steps. Their orders must strictly exceed $|b_{ik}|$ at $i$ and $|b_{ki}|$ at $k$. The proofs leave open the case of two larger poles.
 
+## An arithmetic case for all words
+
+The [criterion on the compatibility integers](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/widths.md) combines the prime-power theorem in Mıhcı's December manuscript with the accompanying folding argument. It applies when the least common multiple of the compatibility integers, divided by its gcd with all entries of $DB$, is one or a prime power. For example, when $D=\operatorname{diag}(2,2,3,3)$, it suffices that $b_{34}$ be even or $b_{12}$ be divisible by three. This implication depends on the external prime-power theorem, which has not been independently verified here.
+
 ## Scope of the checks
 
 OpenAI Codex derived these reductions for Cinna Davis's project. Three independent Codex sessions checked the written arguments on 27 December 2026. None found a blocking error. These checks concern the implications in the notes. They do not certify novelty or settle general positivity. No Lean verification is claimed.
@@ -23,6 +27,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Three independe
 | Coefficient layers | Strict cutoff, negative powers, monomial isomorphism after exchange and interlacing corollary | `3a6e7dc338ec856f57863fd315cb02beba41c00b7e48a54403a1b69a261564fc` |
 | One further step | Degree reversal, removal of positive sums, the resulting bound and shorter frozen paths, taking the two preceding notes as inputs | `c84165ceade3c8e382495d16c82592e2dc03205c5971a94634358f313dc25fd7` |
 | Two pole conditions | Degree-zero comparison including the equality case, induction with negative powers, homogeneous split and minimality | `4758ea4573c4cbaeb7d7291c31adcb9cc5e392138f20ce4b7fc9e82203dcd90a` |
+| Arithmetic criterion | Uniform row divisibility and its converse for the indicated method, the lift, distinguished copy and shift identities. Assumes the prime-power theorem | `07773081c20a4d802bd2710b4b03552d2a57b0aca9af24bcac43e4b68175f3d8` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
