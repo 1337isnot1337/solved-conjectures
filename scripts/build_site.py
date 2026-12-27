@@ -383,6 +383,11 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Okunev–Tkachenko on suitable sets in free groups of compact spaces": "free-groups-suitable-sets",
+    "Dikranjan–Tkachenko–Tkachuk on suitable sets in extensions and countable unions": "suitable-set-extensions",
+    "Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups": "bohr-suitable-sets",
+    "Tkachenko’s question on suitable sets in linearly orderable groups": "ordered-group-suitable-sets",
+    "Tkachenko’s questions on ω-bounded groups without suitable sets": "omega-bounded-suitable-sets",
     "Hendrey–Wood on optimal tree-decompositions for maximum degree four": "optimal-tree-decompositions-degree-four",
     "Liu–Norin–Wood on tree-decompositions of 3-dimensional grids": "tree-treewidth-3d-grids",
     "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",
