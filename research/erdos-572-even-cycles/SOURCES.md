@@ -122,6 +122,33 @@ The [odd coincidence identity](https://github.com/1337isnot1337/solved-conjectur
 
 Three other sessions read SHA-256 `3cf779ac48e4decb923f2f5d2a73c4e7546320c0a1b494b6e7c40f93f9138f56`. The first checked Sections 1–3, including internal carries, alternating coefficients, the two odd totals and the single-digit decrease. The second checked Sections 4–5, including the separated point and direction supports and the four small characteristics. The third read the full argument, comparing both path formulas to the earlier proofs and checking the numerical residues. No open objection remained. The proof requires no computer calculation.
 
-None of these results settles the unrestricted lift question, the broader existence problem of Lazebnik and Wang, or the asymptotic lower bound for a single forbidden even cycle. The arguments use field operations and elementary path counts. The cyclic maximum proof uses a finite calculation on exponents. The earlier proofs are independent of their numerical checks.
+The results up to this point do not settle the unrestricted lift question, the broader existence problem of Lazebnik and Wang, or the asymptotic lower bound for a single forbidden even cycle. The arguments use field operations and elementary path counts. The cyclic maximum proof uses a finite calculation on exponents. The earlier proofs are independent of their numerical checks.
 
-The arguments in this directory were developed by OpenAI Codex with Cinna Davis in the research campaign of 27 December 2026.
+## Every proper odd extension
+
+The [final elimination](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/parameters.md) shows that the two remaining excesses cannot exist in characteristic seventeen or larger. With the earlier cases, every graph $`u+s=xy`$, $`v+t=xy^2`$, $`z+r=g(x,y)`$ over a proper odd extension contains a simple eight-cycle, for every function $`g`$. This answers the extension question stated after [Theorem 1 of Hughes](https://mathdiscoveries.org/static/papers/generalized-quadrangle-c8-lift/2026-12-13-v8/generalized-quadrangle-c8-lift-2026-12-13-v8-paper.pdf#page=2), which the [25 December record](https://doi.org/10.5281/zenodo.25618738) still lists as open. The construction problem of Lazebnik and Wang and Erdős problem 572 are not resolved by it.
+
+The [five-case split](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/cases.md) gives a shorter proof in characteristic five and above. It does not use the theorem on maximal point digits, the degree bound for planar functions or any ternary calculation. The older route remains valid.
+
+### Written reviews
+
+Other project sessions reviewed these pages on 27 December 2026. Each review was limited to the scope given here and took the cited earlier pages as input.
+
+* `parameters.md`, SHA-256 `14c1bbb89e9350af09dfef0bec5eb38e4d6758bff3e2d1dde9e894d6eda66e89`. A Codex session checked Sections 1 and 2, the admissibility of the totals, the generating polynomials, the scaling and the sign from the centers. It then rederived Sections 3 and 4 with its own program, expanding $`W_r`$ over the integers in $`x,y`$. It found the same factors, degrees and greatest common divisor, and the same single boundary case. It reported no mathematical gap. It noticed that the checker printed the negatives of $`q_2,q_3,q_4`$. The checker now uses positive leading coefficients as in the text. An earlier draft of Sections 1 to 3 had two further readings.
+* `cases.md`, SHA-256 `489f973359ed94c0326359a5b93077983b69f571b3d4692abdd3f6e055af5524`. Two Codex sessions checked the split, the coincidences, the use of the two comparison identities at least totals and with a shift at a middle digit, and the characteristics five and eleven. Neither found a gap. The only later change makes explicit that the digits varied in Section 3 are retained digits.
+
+### Calculations
+
+All scripts run in seconds with Python 3.10 or later. The first needs only the standard library, the others need numpy. The proofs do not depend on the last four.
+
+* [Final elimination](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/parameters_check.py), `python3 parameters_check.py`. It reproduces the integers quoted in Section 4 of the proof.
+* [Local sums](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/local_check.py), `python3 local_check.py`. It compares $`W_r`$ with the original one-digit sums in 3,191 cases and tests all pairs of excesses for primes from 5 to 199. The only pair left is $`\{3,2\}`$ in characteristic eleven, excluded in the one-position reduction.
+* [Leading pairs](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/leading_pairs_check.py). It tests every pair of leading exponents with the stated size conditions against the two path families, with no digit theorem. No pair passes for $`q=5^2,7^2,11^2,13^2,17^2,19^2,23^2,5^3,7^3`$.
+* [Five cases](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/cases_check.py), `python3 cases_check.py`. It compares the moments in the five-case split with the formulas in the text.
+* [Ternary leading exponents](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/ternary_leading_check.py). For $`q=27,81,243`$ and each point exponent allowed by the ternary proof, it finds a cyclic order of the digits in which no direction exponent passes.
+
+### Prior work
+
+On 27 December 2026 we searched DataCite, arXiv, OpenAlex, the Hexagon and Palomar registries, the OpenAI manuscript index, Formal Conjectures, Open Math Agents, the Omega tracker, prize submissions and GitHub repositories for eight-cycles in algebraically defined graphs, lifts of generalized quadrangles and Lazebnik–Wang Problem 11. The only results on this lift were Hughes's records. Semantic Scholar listed no citations of the survey. This is a bounded search.
+
+The arguments in this directory were developed by OpenAI Codex, and from the final elimination on by Claude, with Cinna Davis in the research campaign of 27 December 2026.
