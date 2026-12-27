@@ -8,6 +8,14 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Conventional powers of generalized doubly nonnegative matrices
+
+The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give entrywise signs of shifted resolvents and ordinary real powers. The [source notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/SOURCES.md) describe the restrictions and internal review. The checker compares both sides of a cycle identity, reconstructs the erased walks, checks the prefix condition and evaluates example resolvents by integer determinants. The proof does not depend on these finite checks.
+
+```sh
+python3 -I -B results/gdn-powers/check_walks.py
+```
+
 ## Alexander coefficients for alternating links
 
 The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) use directed trees and mixed volumes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/REVIEW.md) lists the inputs and prior bounds. The five Python entry points enumerate winding-level counts, complementary trees, vector bases and marked contractions, and compare the split vertex determinants with the original tree sums. The examples use exact arithmetic. No theorem depends on exhaustion.
@@ -2299,6 +2307,10 @@ Read the [proof](../results/zhang-uncountable-triple-rainbow/PROOF.md) and the [
 ## Sparse random Cayley graphs and forbidden sums
 
 Run `python3 -I -B results/random-cayley-independence/check_thinning.py`, `python3 -I -B results/random-cayley-independence/check_layers.py` and `python3 -I -B results/random-cayley-independence/check_sharing.py`. Keep assertions enabled. The scripts check finite identities and examples. The [written proofs](../results/random-cayley-independence/) give the asymptotic bounds. See the [audit](../results/random-cayley-independence/AUDIT.md) for limitations. [Lean](../results/random-cayley-independence/FORMALIZATION.md) proves the main theorems as part of the `scripts/verify_lean.sh` package gate.
+
+## Lambie-Hanson and Soukup’s maximal triangle-free colourings
+
+Compare [Problems 5.3–5.5](https://arxiv.org/pdf/2002.02480v2#page=15) and [Winter School Question 4](https://www.winterschool.eu/files/1311-Problem_Session.pdf#page=2) with the [two proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md). In the [CH construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md), check that each processed colour requiring a witness has one even when an exceptional vertex uses that colour first. In the [Sacks construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md), check the shared factors, the finite avoidances in the countable model and the joint test on pairs in (10). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md) gives both proof digests and the independent written checks. No computation or Lean formalisation is involved.
 
 ## Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem
 
