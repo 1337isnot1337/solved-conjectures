@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 268 verified · 🟡🟢 67 partial · ⬜ 71 none
+**Lean proofs of the 406 ranked results:** ✅ 268 verified · 🟡🟢 68 partial · ⬜ 70 none
 
 ## Results
 
@@ -95,7 +95,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **100.** [Erdős–Révész on ties among the longest head runs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) | ⬜ | **278.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | 🟡 |
 | **101.** [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | ⬜ | **279.** [Malek's conjecture](results/malek-subpermanent/) | 🟡 |
 | **102.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **280.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
-| **103.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | ⬜ | **281.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
+| **103.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **281.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **104.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ✅ | **282.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **105.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **283.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |
 | **106.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **284.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |

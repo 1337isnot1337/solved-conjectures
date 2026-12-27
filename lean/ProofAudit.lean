@@ -18266,7 +18266,9 @@ run_cmd do
     `ConfortiCornuejolsRankThree.IsWitness.bounds,
     `ConfortiCornuejolsRankThree.mfmc_of_triple_cover,
     `ConfortiCornuejolsRankThree.mfmc_of_link_matching_le_three,
-    `ConfortiCornuejolsRankThree.mfmc_of_card_le_fifteen]
+    `ConfortiCornuejolsRankThree.mfmc_of_card_le_fifteen,
+    `ErdosHajnalSzemerediContinuumTree.exists_continuum_graph,
+    `ErdosHajnalSzemerediContinuumTree.problem2_of_continuum_hypothesis]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

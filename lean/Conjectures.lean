@@ -2707,3 +2707,4 @@ import Conjectures.ErdosHananiSignedCesaro
 import Conjectures.KomornikSquarePisot
 import Conjectures.Erdos509QuadraticPowerMaps
 import Conjectures.ConfortiCornuejolsRankThree
+import Conjectures.ErdosHajnalSzemerediContinuumTree
