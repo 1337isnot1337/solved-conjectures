@@ -16,7 +16,7 @@ variable {A : Type*} [DecidableEq A] {F E : Finset (Finset A)} {V : Finset A} {t
 
 /-- Two triangles beyond a complete layer require three additional edges.
 The cases t = 3 and t = 4 give the bounds on five and eight edges. -/
-private theorem two_more (u : Uniform F 3) (fit : 3 ≤ t) (rich : t.choose 3 + 2 ≤ F.card) :
+theorem two_more (u : Uniform F 3) (fit : 3 ≤ t) (rich : t.choose 3 + 2 ≤ F.card) :
     t.choose 2 + 3 ≤ (F.biUnion (powersetCard 2)).card := by
   obtain ⟨n, _, C, hu, size, shadow, _⟩ := KK.relabel u 2
   have room : t < n := by

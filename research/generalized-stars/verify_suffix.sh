@@ -31,7 +31,12 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarVertexMaximum StarVertexExtend StarVertexPeel StarVertexRecurrence
          StarVertexGround StarVertexTest
          StarTenDefs StarTenTriangles StarTenDense StarTenInternal
-         StarTenCrossing StarTenPairs StarTenPeel StarTen)
+         StarTenCrossing StarTenPairs StarTenPeel StarTen
+         StarElevenDefs StarElevenBase StarElevenDelete StarElevenFive StarElevenFan
+         StarElevenSupport StarElevenNeighbors StarElevenAvoid StarElevenRemoval StarElevenCompact
+         StarElevenLift StarElevenDense StarElevenAverage StarElevenGroup StarElevenSmall
+         StarElevenCommon StarElevenPairs StarElevenOutside StarElevenTen StarElevenBound
+         StarEleven)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -59,6 +64,7 @@ import StarGoodBlocks
 import StarShadowTransfer
 import StarVertexTest
 import StarTen
+import StarEleven
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -827,6 +833,21 @@ example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)} (u : Uni
        ∀ T ∈ H, T ∉ B.biUnion (powersetCard 3) → powersetCard 1 T ⊆ B :=
   triple_ten_iff u
 
+-- Exactly the degree caps ten and eleven give the six-vertex formula at every order.
+example {D : ℕ} :
+    (∀ n : ℕ, IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H 3 ∧
+      (∀ P : Finset (Fin n), P.card = 1 → linkDegree H P ≤ D) ∧ (cliques H 2 4).card = m}
+      (n / 6 * 15 + (n % 6).choose 4)) ↔ 10 ≤ D ∧ D ≤ 11 :=
+  triple_six_degree_range
+
+example : IsGreatest (vertexCliqueCounts (Fin 10) 2 4 11) 16 :=
+  triple_six_degree_isGreatest (Fin 10) (D := 11) (by decide) le_rfl
+
+example : ∃ H : Finset (Finset (Fin 7)), Uniform H 3 ∧
+    (∀ P : Finset (Fin 7), P.card = 1 → linkDegree H P ≤ 12) ∧ 15 < (cliques H 2 4).card :=
+  extra_clique_witness (j := 2) (r := 4) (k := 6)
+    (Fintype.card_fin 7) (by decide) (by decide) (by decide)
+
 example {A : Type*} [DecidableEq A] {F : Finset (Finset A)} {m t u : ℕ}
     (pos : 1 ≤ u) (gap : u < m) (fit : m ≤ t) :
     (Uniform F m ∧ (F.biUnion (powersetCard u)).card = t.choose u ∧ F.card = t.choose m) ↔
@@ -973,10 +994,22 @@ run_cmd do
       ``Stars.seven_not_cubic, ``Stars.seven_bound_on, ``Stars.triple_four_seven_bound,
       ``Stars.triple_four_degree_isGreatest, ``Stars.triple_four_degree_range,
       ``Stars.triple_four_seven_example,
-      ``Stars.Ten.triangle_support, ``Stars.Ten.dense_six, ``Stars.Ten.inside_bound,
+      ``Stars.Ten.two_more, ``Stars.Ten.triangle_support, ``Stars.Ten.dense_six, ``Stars.Ten.inside_bound,
       ``Stars.Ten.crossing_bound, ``Stars.Ten.outside_at, ``Stars.Ten.outside_bound,
       ``Stars.Ten.count_bound, ``Stars.Ten.peel, ``Stars.triple_ten_strict_or_short,
       ``Stars.triple_ten_bound, ``Stars.triple_ten_iff, ``Stars.triple_ten_isGreatest,
+      ``Stars.Eleven.Setup.sub, ``Stars.Eleven.Setup.cap, ``Stars.Eleven.mem_nbr,
+      ``Stars.Eleven.Setup.nbr_subset, ``Stars.Eleven.trim, ``Stars.Eleven.delete_bound,
+      ``Stars.Eleven.five_triangles, ``Stars.Eleven.fan_bound, ``Stars.Eleven.spare_edges,
+      ``Stars.Eleven.neighbors_bound, ``Stars.Eleven.two_blocks, ``Stars.Eleven.through_five,
+      ``Stars.Eleven.avoid_bound, ``Stars.Eleven.remove_few, ``Stars.Eleven.remove_pair,
+      ``Stars.Eleven.compact_remove, ``Stars.Eleven.setup_graph, ``Stars.Eleven.lift_group,
+      ``Stars.Eleven.block_inter, ``Stars.Eleven.high, ``Stars.Eleven.eight,
+      ``Stars.Eleven.average_group, ``Stars.Eleven.average_light, ``Stars.Eleven.group_rim,
+      ``Stars.Eleven.small_group, ``Stars.Eleven.common_nbr, ``Stars.Eleven.Setup.host_uniform,
+      ``Stars.Eleven.Setup.host_inside, ``Stars.Eleven.Setup.host_nbr, ``Stars.Eleven.outside_many,
+      ``Stars.Eleven.ten_impossible, ``Stars.Eleven.stopped_bound, ``Stars.triple_cap_eleven_bound,
+      ``Stars.triple_six_degree_isGreatest, ``Stars.triple_six_degree_range,
       ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
       ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
       ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,
