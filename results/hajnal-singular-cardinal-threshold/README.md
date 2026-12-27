@@ -32,12 +32,12 @@ At $`\aleph_\omega`$ the cardinal statement with the GCH assumption removed is i
 
 Hajnal’s Theorem 10 gives the regular ordinal case under GCH, <https://real-j.mtak.hu/7407/1/MTA_ActaMathHung_11.pdf#page=330>. The cardinal answer to 37(A) also follows by a reduction in Section 6 from either of two solutions of the related free-set problem, W. Howe, G. Huffman, J. Kohlmeyer and L. Kruer, <https://hexagonmath.org/pdf/2611.00784v1#page=1>, and A. Gomez and D. Motwani, <https://raw.githubusercontent.com/divij-mot/erdos1173/e473185945ca3fc44a9d1c6a1ac49e0924cec2fd/paper.pdf#page=1>.
 
-OpenAI Codex wrote the proof and the comparison with earlier work. Separate OpenAI Codex readings checked the underlying arguments and source statements. [Theorems 1 and 2 are proved in Lean](FORMALIZATION.md); the independence argument is not. There is no external refereeing. The source comparison makes no priority claim.
+OpenAI Codex wrote the proof and the comparison with earlier work. Separate OpenAI Codex readings checked the underlying arguments and source statements. There is no external refereeing. The source comparison makes no priority claim.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/REVIEW.md>
 
-**Lean status:** partial. [Theorems 1 and 2 are proved in Lean](FORMALIZATION.md). The independence argument has a written proof only. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/hajnal-singular-cardinal-threshold) is a statement with a proof placeholder.
+**Lean status:** partial. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) [formalized Theorems 1 and 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) with Claude Sonnet 5.6. The independence argument has a written proof only. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/hajnal-singular-cardinal-threshold) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

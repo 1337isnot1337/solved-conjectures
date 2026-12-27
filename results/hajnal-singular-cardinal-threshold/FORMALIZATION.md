@@ -1,6 +1,6 @@
 # Lean formalization: almost disjoint families at singular cardinals
 
-Source: [HajnalSingularCardinalThreshold.lean](../../lean/Conjectures/HajnalSingularCardinalThreshold.lean), namespace `HajnalSingularCardinalThreshold`. The written argument is in [PROOF.md](PROOF.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3127) with Claude Sonnet 5.6. The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HajnalSingularCardinalThreshold.lean) uses the namespace `HajnalSingularCardinalThreshold`. See the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/PROOF.md).
 
 Theorems 1 and 2 are proved in full. The independence statement of Theorem 3 is not formalized. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
