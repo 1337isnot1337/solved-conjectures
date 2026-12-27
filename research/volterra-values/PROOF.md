@@ -38,7 +38,7 @@ Eremenko’s theorem and Section 2 already answer White’s question for the uni
 
 ## 1. Tools
 
-Let $`\Omega\subset\mathbb C^N`$ be a pseudoconvex open set and let $`E\subset\Omega`$ be compact. We call $`E`$ *convex* in $`\Omega`$ if for every $`x\in\Omega\setminus E`$ there is an $`h\in\mathcal O(\Omega)`$ with $`|h(x)|>\max_E|h|`$. We use four standard facts (L. Hörmander, *An Introduction to Complex Analysis in Several Variables*, Section 4.3 for the first two, Chapter 5 for the last).
+Let $`\Omega\subset\mathbb C^N`$ be a pseudoconvex open set and let $`E\subset\Omega`$ be compact. We call $`E`$ *convex* in $`\Omega`$ if for every $`x\in\Omega\setminus E`$ there is an $`h\in\mathcal O(\Omega)`$ with $`|h(x)|>\max_E|h|`$. We use four standard facts (L. Hörmander, *An Introduction to Complex Analysis in Several Variables*, Theorem 4.3.4 for the first, Section 4.3 for the second, Chapter 5 for the last).
 
 1. $`E`$ is convex in $`\Omega`$ if for every $`x\in\Omega\setminus E`$ there is a psh function $`\psi`$ on $`\Omega`$ with $`\psi(x)>\sup_E\psi`$.
 2. If $`E`$ is convex in $`\Omega`$, then every function that is holomorphic in a neighbourhood of $`E`$ is a uniform limit on $`E`$ of functions in $`\mathcal O(\Omega)`$.
