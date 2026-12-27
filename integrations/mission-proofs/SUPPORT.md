@@ -2,6 +2,14 @@
 
 A solution may use a theorem already proved on Prove2Me. The platform exports its statement as a separate module with a placeholder. The files under `Theorems/` are these interfaces. The table links the corresponding proof files under `Solutions/`. The [goal index](GOALS.md) covers the final submissions.
 
+## Restricted two-stamp bases
+
+The [upper-tail proof](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) uses a finite convolution argument and two trigonometric estimates. @Nickrobbins95 proved all three supporting theorems. Prove2Me accepted the proofs on 27 December 2026 with Lean 4.33.1. Each statement file records the imported interface. The proof links lead to the corresponding accepted source.
+
+- [First trigonometric bound](https://prove2.me/theorems/c7a3fb91-f5dd-599e-9fd6-da5a7f5c5f73?view=graph) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/Theorems/Thm_U425_kern1.lean) · [Accepted submission](https://prove2.me/submissions/49e843bc-ba21-4069-818e-2f5369546723) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/kohonen-kernel-one.lean) · SHA-256 `f8decbe990802f48cb448081f78074924abc2838fa362f44ce544dcbddb08579`
+- [Second trigonometric bound](https://prove2.me/theorems/9dc51235-7578-56d2-adf4-7fc710dfa1b1?view=graph) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/Theorems/Thm_U425_kern2.lean) · [Accepted submission](https://prove2.me/submissions/10ef7595-f68c-4397-b448-9b45fef71e01) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/kohonen-kernel-two.lean) · SHA-256 `4e9989f93ffeb440158acfca45024368dbee75c58890ef753d36871a21504436`
+- [Convolution obstruction](https://prove2.me/theorems/29f32822-8b08-5661-a008-8e45c938c47d?view=graph) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/Theorems/Thm_U425_core.lean) · [Accepted submission](https://prove2.me/submissions/281da5ae-cac1-41ed-bcd8-4c17d8fa5c3d) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/kohonen-convolution.lean) · SHA-256 `d372c2162fd1112fb6586b57d1b0c5441fed4eae14b0bd1e0c2a90bbeeef92d5`
+
 ## Ordered crowns
 
 For the [weighted bound](https://prove2.me/submissions/d715108a-1ed7-4287-a3c8-4cfa0c0a5f7c), @Nickrobbins95 refines the ranks to make them injective and adds all allowed edges. This gives a triangle-free supergraph. A cut that works for the supergraph also works for the original graph. After normalization the two cases meet at edge mass 19/100.
