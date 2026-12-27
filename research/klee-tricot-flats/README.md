@@ -14,7 +14,7 @@ For $`s=2`$ and $`X=\mathbb R^3`$ this says that in a tiling without corners eve
 
 ## The counterexample in three dimensions
 
-1. Take a round disc $`G`$ in the plane and fill the rest of the plane with countably many squares. The squares get smaller and smaller towards the disc.
+1. Take a round disc $`G`$ in the plane and fill the rest of the plane with countably many squares. The squares get smaller and smaller towards the disc. (Klee and Tricot mention this step themselves.)
 2. Multiply everything by a line. This gives square columns and one round column.
 3. Cut only the round column, by the horizontal planes at integer heights. The pieces $`G\times[n,n+1]`$ are bounded, so they contain no line.
 
@@ -27,6 +27,6 @@ Repeating the idea in higher dimensions makes the gap grow. For every $`s\ge2`$ 
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/REVIEW.md).
 
-**Scope.** The paper prints "codimension $`\geqq s`$" in the conclusion. That is a misprint. As printed, a single point would do, and the two cases that the authors call known give codimension at most $`s`$. The conjecture is true for locally finite tilings of $`\mathbb R^d`$, as they note. In the counterexample infinitely many squares accumulate at the disc. It stays open whether some weaker bound holds, for example whether every tile contains a flat of codimension at most 3 when $`s=2`$.
+**Scope.** The paper prints "codimension $`\geqq s`$" in the conclusion. We read this as a misprint for $`\leqq s`$. As printed, a single point would do, and the two cases that the authors call known give codimension at most $`s`$. We know of no published erratum. The conjecture is true for locally finite tilings of $`\mathbb R^d`$, as they note. In the counterexample infinitely many squares accumulate at the disc. It stays open whether some weaker bound holds, for example whether every tile contains a flat of codimension at most 3 when $`s=2`$.
 
 **Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3453).
