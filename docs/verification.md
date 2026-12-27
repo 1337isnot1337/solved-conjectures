@@ -1,5 +1,7 @@
 # Verification
 
+For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
+
 The [direct submission review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) records the scope of Lean proofs submitted on GitHub and their overlap with accepted Prove2Me submissions.
 
 For externally checked Lean proofs, see the [Prove2Me statement comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md). These identify the exact submissions, separate their coverage from the shared build and explain how they affect the ranked table.

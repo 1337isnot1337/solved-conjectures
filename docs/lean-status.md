@@ -154,6 +154,8 @@ The [Searles counterexample](../results/searles-counterexample/) uses an exact i
 
 Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md).
 
+The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.
+
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
 | Regular-simplex sphere covering conjecture | Partial | Strict improvements in every dimension at least five. Dimension four and stability remain. [Rank 21](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-21). |
