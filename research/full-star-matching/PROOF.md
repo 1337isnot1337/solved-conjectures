@@ -149,3 +149,111 @@ We record a consequence for later use. Equality in (8) means each small type is 
 Any dependence of the columns of $`W`$ has coefficient sum zero by summing the rows of one center. It would contradict negative definiteness. Thus there are at most $`1+s(q-1)`$ large coordinates, since the row sums within each center give the same all-ones vector. The equation $`W\alpha_{\mathrm{large}}=\mathbf{1}/q`$ gives denominators dividing $`q`$ times the absolute determinant of a nonsingular square minor of full column rank. Each column has norm at most $`\sqrt s`$, so Hadamard's inequality bounds this determinant by $`s^{1+s(q-1)}`$.
 
 To conclude, retain one winning affine assignment for each residue of the initial period. The slopes have common denominator dividing (6). Each assignment remains integral and nonnegative for all sufficiently large arguments congruent to any one of its winning arguments modulo (6). Its value has the same quadratic and linear coefficients as the others. On each class modulo (6) take the largest constant among the assignments valid there. These assignments are feasible constructions and include an eventual winner for every argument. This proves (6). Finally (5) follows from Turán's theorem for $`D_v`$ and the probability at most $`1-1/q`$ for each pair to satisfy (3). $`\square`$
+
+## 3. An affine plane and the effect of removing one point
+
+Write $`r=q-1\ge2`$. By an affine plane of order $`r`$ we mean $`r^2`$ points with lines of size $`r`$, one line through each pair of points, and a unique parallel through any point off a line. Two lines are parallel if they coincide or are disjoint. The $`r+1`$ parallel classes are called directions. Each partitions the plane into $`r`$ lines. For example, for a prime power $`r`$ take the ordinary affine lines in the two-dimensional space over the field of order $`r`$.
+
+**Theorem 3.** Let $`s=r^2`$ or $`s=r^2-1`$. The two upper bounds in (5) coincide, and
+```math
+ \rho=U:=\frac{r}{r+1}\binom s2=t(s,r)
+ \quad\Longleftrightarrow\quad
+ \text{there is an affine plane of order }r.
+ \tag{9}
+```
+If such a plane exists, let $`C`$ be the number of noncollinear triples in the plane or in the plane with one point removed, respectively. Explicitly
+```math
+ C=\binom s3-
+ \begin{cases}
+ qr\binom r3 & s=r^2,
+ \\ q\big((r-1)\binom r3+\binom{r-1}3\big) & s=r^2-1.
+ \end{cases}
+```
+Write $`m=qk+h`$ with $`0\le h\lt q`$. Then for all sufficiently large $`m`$
+```math
+ E_{s,q}(m)=s\,t(m,q)+Um+C+
+ \begin{cases}
+ \dfrac{r-1}{2}\max\{0,q+1-2h\} & s=r^2-1,\ h\ge1,
+ \\ 0 & \text{otherwise}.
+ \end{cases}
+ \tag{10}
+```
+
+### Recovering the plane
+
+For these two values of $`s`$, a balanced partition into $`r`$ classes has all sizes $`r`$, or one size $`r-1`$ and the rest $`r`$. Counting pairs across the classes gives $`U`$.
+
+Suppose the optimum in (4) is $`U`$, and for each word of positive weight take a maximizing graph $`D_v`$. Each $`D_v`$ must be a balanced complete $`r`$-partite graph by equality in Turán's theorem. Also each pair $`ac`$ must have absence probability exactly $`1/q`$, since each has absence probability at least $`1/q`$. On the support of the distribution this gives
+```math
+ ac\notin D_v
+ \quad\Longleftrightarrow\quad v_a=b_{ac}
+ \quad\Longleftrightarrow\quad v_c=b_{ca}.
+ \tag{11}
+```
+Indeed each letter event forces absence and already has the full probability $`1/q`$.
+
+For each center $`a`$ and letter $`j`$ put
+```math
+ L_{a,j}=\{a\}\cup\{c\ne a:b_{ac}=j\}.
+```
+Choose a supported word with $`v_a=j`$. By (11), $`L_{a,j}`$ is the part of $`a`$ in $`D_v`$. In particular it has the allowed part size and equals $`L_{c,v_c}`$ for every $`c`$ in it. Thus any two distinct points lie on exactly one of these lines. At a point the $`q`$ lines partition the other points after removal of that point.
+
+For $`s=r^2-1`$ call lines of size $`r-1`$ short. Exactly one line through each point is short, by counting the $`s-1`$ other points. Hence the short lines partition $`A`$ and there are $`q`$ of them. Add a single new point to every short line. This also works when $`r=2`$, in which case the short lines are singletons.
+
+In both cases we now have $`r^2`$ points, lines of size $`r`$, and a unique line on each pair. Each point is on $`r+1`$ lines by counting pairs. From a point off a given line exactly $`r`$ of its lines meet that line, leaving exactly one parallel. This is the required plane. In particular each line through a center before the possible addition of the extra point can now be labeled by its direction, relabeling the letters separately at each center.
+
+### A construction
+
+Conversely take the points of the plane as $`A`$, deleting a point $`o`$ if $`s=r^2-1`$. Use as $`b_{ac}=b_{ca}`$ the direction of the line through $`a,c`$. Write $`L_{a,j}`$ for the points of $`A`$ on the line of direction $`j`$ through $`a`$. Give each constant word of length $`s`$ probability $`1/q`$. For the word of direction $`j`$ use all pairs between distinct lines of direction $`j`$. This gives the balanced graphs required for (9).
+
+Here is the construction for the first three terms in (10). Distribute the noncenters as evenly as possible among the $`q`$ constant words. Use the triples with one and two centers from the lower bound in Section 2 with the graphs just specified. Add as triples in $`A`$ all the noncollinear triples. The link of a center $`a`$ is $`q`$-partite. Give each other center $`c`$ the direction of $`ac`$ and each noncenter its letter at $`a`$. All link edges go across parts. At a noncenter its graph on the centers is $`K_q`$-free, so the full link avoids $`K_{q+1}`$.
+
+For the punctured plane with $`h\ge1`$ we have a second construction. Take $`k`$ copies of each constant word, one more copy in $`h-1`$ distinct directions, and a single exceptional vertex $`x`$. Its letter at $`a`$ is the direction of $`ao`$. As before, use different letters at $`a`$ to form the triples with only center $`a`$. Take for $`D_x`$ all pairs across the $`q`$ short lines. This still gives $`q`$-partite links at the centers. At $`x`$ the graph $`D_x`$ can have a $`q`$-clique, but each such clique uses one point from each short line. Any other noncenter has a constant word and therefore agrees with $`x`$ at one of those points. It cannot extend the clique in the link of $`x`$. This proves avoidance at every vertex.
+
+The exceptional graph adds $`r(r-1)/2`$ edges over $`U`$. A center whose short direction has an extra constant word has part sizes $`k+2`$, $`h-2`$ copies of $`k+1`$ and the rest $`k`$, losing one edge from $`t(m,q)`$. This happens at $`(r-1)(h-1)`$ centers. All other center partitions are balanced. Taking the better construction gives the lower bound in (10).
+
+### The upper bound, including the constant
+
+Use an eventual winning assignment as in Section 2. Its large types give equality in (4). Every large type with word $`v`$ must use all the pairs in (11), since its own graph is $`K_q`$-free and its contribution is maximal. We obtain the plane as above.
+
+In the link of any center $`a`$, all the noncenters have assigned parts, including the small types by (8). If $`x`$ is a noncenter assigned direction $`j`$ at $`a`$, then $`acx`$ is impossible for $`c\ne a`$ in $`L_{a,j}`$. Otherwise $`c,x`$ and one large representative from every other part give a $`K_{q+1}`$ at $`a`$, by (11) and the complete adjacency of $`x`$ to those large parts. For the same reason no collinear triple $`acd`$ is allowed. At $`a`$ take $`c,d`$ and one large representative from every part other than their common direction. Thus there are at most $`C`$ triples in $`A`$.
+
+For the full plane, at any $`x`$ every center has at most $`s-r`$ neighbors in $`D_x`$, the graph of center pairs making a triple with $`x`$. This gives $`e(D_x)\le s(s-r)/2=U`$, and Turán's theorem on the noncenters gives the desired bound.
+
+For the punctured plane write $`b=r-1`$, so $`s=bq`$ and $`2U=s(s-r)+b`$. At a noncenter $`x`$ let each center choose the line through it in its assigned direction at $`x`$. Let $`k_x`$ count the centers choosing their short line, and let $`P_x`$ count the ordered pairs $`(a,c)`$ for which $`a`$ chooses a line containing $`c`$ but $`c`$ chooses a line missing $`a`$. The ordered exclusions count each forbidden unordered pair twice except these one-sided exclusions. Thus
+```math
+ 2e(D_x)\le s(s-r)+k_x-P_x.
+ \tag{12}
+```
+
+We can replace $`k_x`$ by either $`b`$ or $`s`$ at an error of at most $`P_x`$. If some full line is chosen by all its points, compare with the constant word of that direction. Every point choosing another direction chooses a line meeting that full line at a point which does not reciprocate. Each such choice contributes at least one to $`P_x`$. The constant word has exactly $`b`$ short choices. If no full line is chosen by all its points, every choice of a full line gives a one-sided exclusion, so $`s-k_x\le P_x`$.
+
+For each center $`a`$ let $`z_{aj}`$ be its noncenter part sizes, and $`z_a`$ the size in its short direction. Put $`K=\sum_a z_a=\sum_x k_x`$ and $`P=\sum_x P_x`$. We have proved that for some integer $`Z\ge0`$
+```math
+ |K-bm-brZ|\le P .
+ \tag{13}
+```
+Here $`Z`$ counts the replacements by $`s`$ and $`s-b=br`$.
+
+The deficit of each center link on the noncenters from $`t(m,q)`$ is at least
+```math
+ \tfrac12\sum_j (z_{aj}-k)(z_{aj}-k-1)
+```
+by counting cross pairs. Each summand is nonnegative by integrality. Writing $`\Delta=E_{s,q}(m)-s\,t(m,q)-Um-C`$, we have from (12)
+```math
+ 2\Delta\le K-bm-P-\sum_{a,j}(z_{aj}-k)(z_{aj}-k-1).
+ \tag{14}
+```
+If $`h=0`$, for each center the sum over $`j`$ is $`\sum_j(z_{aj}-k)^2\ge z_a-k`$, and $`bm=sk`$. Hence $`\Delta\le0`$.
+
+For $`h\ge1`$ keep just the short-direction summands in (14). Completing the square gives
+```math
+ \begin{aligned}
+ 2\Delta&\le s-bh-P-\sum_a(z_a-k-1)^2
+ \\ &\le b(q-h)-P-|K-s(k+1)|
+ \\ &\le b(q-h)-b|q-h-rZ|.
+ \end{aligned}
+```
+The second inequality uses integrality and the last one uses (13). Since $`1\le q-h\le r`$, the distance to a multiple of $`r`$ is at least $`\min(q-h,h-1)`$. This gives precisely the upper bound in (10). $`\square`$
+
+**Other sizes.** When the plane exists, the same constant words determine $`\rho`$ in more cases. For any $`s\le r^2`$ take an arbitrary subset of the points. Each pair is still counted in $`r`$ directions and each graph is $`r`$-partite, so $`\rho=r\binom s2/(r+1)`$. For $`s=dr^2`$ or $`dr^2\pm1`$ with $`d\ge1`$, take $`d`$ copies of each point and add or remove a copy as necessary. Omit all pairs of copies of the same point and give them arbitrary forbidden letters. The direction graphs are balanced complete $`r`$-partite graphs, so $`\rho=t(s,r)`$.
