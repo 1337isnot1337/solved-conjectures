@@ -1,10 +1,10 @@
 # Berndtsson’s conjecture on zeros close to the reals
 
-Claude and Cinna Davis · 27 December 2026 · full proof, independent readings pending
+Claude and Cinna Davis · 27 December 2026 · full proof, two independent readings, publication in [pull request 3469](https://github.com/1337isnot1337/solved-conjectures/pull/3469)
 
-Take a bounded analytic function $`F\not\equiv0`$ of $`n\ge2`$ variables on a product of half-planes, or on another tube domain. How many zeros can it have near the points with real coordinates? In one variable the answer is classical. The zeros $`a`$ in an angle satisfy $`\sum1/|a|\lt\infty`$. In 1978 [B. Berndtsson](https://doi.org/10.1007/BF02385999) proved a density theorem for several variables. He called it “a natural conjecture” that zeros very close to the reals, for instance at distance at most $`1`$, satisfy a convergence condition like the one in one variable.
+Take a bounded analytic function $`F\not\equiv0`$ of $`n\ge2`$ variables on a product of half-planes, or on another tube domain. How many zeros can it have near the points with real coordinates? In one variable the answer is classical. The zeros $`a`$ in an angle satisfy $`\sum1/|a|\lt\infty`$. In 1978 [B. Berndtsson](https://doi.org/10.1007/BF02385999) proved a density theorem for several variables. He called it “a natural conjecture” that zeros very close to the reals, for instance at distance at most $`1`$, satisfy a convergence condition like the one in one variable. His paper does not write this condition as a formula. We use the normalisation of his Theorem 3.3 to formulate it.
 
-**The conjecture is false for every $`n\ge2`$.** The [written argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/berndtsson-zeros-near-reals/PROOF.md) gives a bounded analytic function on a product of $`n`$ half-planes that vanishes on a set $`E`$ of real points in a cone, with distances at least $`1`$ and $`\sum_{a\in E}|a|^{-n}=\infty`$. All coordinates of these points except one are integers.
+**The conjecture in this form is false for every $`n\ge2`$.** The [written argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/berndtsson-zeros-near-reals/PROOF.md) gives a nonzero bounded analytic function on a product of $`n`$ half-planes that vanishes on a set $`E`$ of real points in a cone, with distances at least $`1`$ and $`\sum_{a\in E}|a|^{-n}=\infty`$. All coordinates of these points except one are integers.
 
 **What is true instead.** Let $`s_k`$ be the density of the zeros at distances between $`2^k`$ and $`2^{k+1}`$ from the origin. The conjecture says $`\sum s_k\lt\infty`$. We prove $`\sum s_k^2\lt\infty`$, and the exponent $`2`$ is best possible.
 
