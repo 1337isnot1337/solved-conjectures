@@ -21,6 +21,10 @@ Checks:
      inter-color diameter = 1, dual norm <= 1, evaluation = (k-1)/k on all
      points of P_a, zero sum on V_{k,r}, and explicit primal attainment of
      (k-1)/k by o = 0, p_a = c(P_a).
+  7. Theorem 5.5 (classical zero-sum hyperplane l_1^{kr,0}): all pairwise
+     distances = 2, indicator functional bound |phi_S(x)| <= ||x||_1 / 2,
+     exact evaluation (k-1)/k on every point of P_a, zero sum on l_1^{kr,0},
+     and exact attainment ||c(P_a) - 0||_1 = 2*(k-1)/k.
 """
 
 from fractions import Fraction
@@ -337,6 +341,73 @@ def check_theorem_5_3():
     print("PASS: Theorem 5.3 (V_{k,r} dual functionals, exact diam'=1, and primal (k-1)/k certificate)")
 
 
+def check_theorem_5_5():
+    """Verify Theorem 5.5 (classical zero-sum hyperplane l_1^{kr,0} maximizer)."""
+    for k in range(2, 7):
+        for r in range(1, 5):
+            n = k * r
+            Q = [[None] * r for _ in range(k)]
+            for i in range(k):
+                for j in range(r):
+                    v = [Fraction(-1, n)] * n
+                    v[i * r + j] += 1
+                    assert sum(v) == 0
+                    Q[i][j] = v
+
+            # Check all pairwise l_1 distances equal 2
+            pts = [Q[i][j] for i in range(k) for j in range(r)]
+            for a in range(n):
+                for b in range(a + 1, n):
+                    d = sum(abs(x - y) for x, y in zip(pts[a], pts[b]))
+                    assert d == 2
+
+            # Arbitrary transversal partition + non-uniform convex weights + nontrivial zero-sum center o
+            perms = [tuple((a + j) % k for a in range(k)) for j in range(r)]
+            lam = []
+            for a in range(k):
+                raw = [Fraction(a + 2 * j + 1) for j in range(r)]
+                tot = sum(raw)
+                lam.append([v / tot for v in raw])
+            p = []
+            for a in range(k):
+                pa = [Fraction(0)] * n
+                for j in range(r):
+                    q = Q[perms[j][a]][j]
+                    for c in range(n):
+                        pa[c] += lam[a][j] * q[c]
+                assert sum(pa) == 0
+                p.append(pa)
+
+            o_raw = [Fraction((c * 5 + 1) % 7) for c in range(n)]
+            mean = sum(o_raw) / n
+            o = [v - mean for v in o_raw]
+            assert sum(o) == 0
+
+            # Indicator functionals S_a = {(perms[j][a], j) : j in range(r)}
+            sum_phi_o = Fraction(0)
+            sum_norm = Fraction(0)
+            for a in range(k):
+                S_a = {perms[j][a] * r + j for j in range(r)}
+                phi_pa = sum(p[a][c] for c in S_a)
+                assert phi_pa == Fraction(k - 1, k)
+                diff = [p[a][c] - o[c] for c in range(n)]
+                phi_diff = sum(diff[c] for c in S_a)
+                l1_diff = sum(abs(v) for v in diff)
+                assert abs(phi_diff) <= l1_diff / 2
+                sum_phi_o += sum(o[c] for c in S_a)
+                sum_norm += l1_diff
+            assert sum_phi_o == 0
+            assert sum_norm >= 2 * (k - 1)
+
+            # Check exact primal attainment by centroids c(P_a) and o = 0:
+            # c(P_a) has r entries equal to 1/r - 1/(kr) = (k-1)/(kr) and (k-1)r entries equal to -1/(kr),
+            # so ||c(P_a)||_1 = r*(k-1)/(kr) + (k-1)*r/(kr) = 2*(k-1)/k!
+            for a in range(k):
+                c_a = [sum(Q[perms[j][a]][j][c] for j in range(r)) / r for c in range(n)]
+                assert sum(abs(v) for v in c_a) == Fraction(2 * (k - 1), k)
+    print("PASS: Theorem 5.5 (l_1^{kr,0} pairwise dist=2, dual bound, and exact primal 2(k-1)/k)")
+
+
 def main():
     check_theorem_3_2()
     check_theorem_3_4()
@@ -344,6 +415,7 @@ def main():
     check_theorem_4_1()
     check_theorem_5_2()
     check_theorem_5_3()
+    check_theorem_5_5()
     print("ALL EXACT RATIONAL CHECKS PASSED.")
 
 
