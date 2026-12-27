@@ -224,7 +224,7 @@ large integer $`u`$ and put
 
 ```math
 L=2^u,\qquad Q=2^{12u},\qquad H=mQ^L,\qquad
- N=n_0+100000H+m\sum_{j<L}(Q/2)Q^j,
+ N=n_0+100000H+m\sum_{j\lt L}(Q/2)Q^j,
 ```
 
 where $`0\le n_0<m`$ represents $`n`$. In particular
@@ -233,7 +233,7 @@ $`100000H\le N<100002H`$.
 An individual term has the form
 
 ```math
-z+aH+m\sum_{j<L}d_jQ^j.
+z+aH+m\sum_{j\lt L}d_jQ^j.
 ```
 
 Here $`z`$ is its chosen low representative and $`a`$ is its top. Keep

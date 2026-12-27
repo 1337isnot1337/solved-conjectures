@@ -368,15 +368,15 @@ and put
 $`L_*=2^u`$, $`Q=2^{12u}`$, $`H=mQ^{L_*}`$. Use the integer gap
 
 ```math
-N=n_0+100000H + m\sum_{j<L_*}(Q/2)Q^j,
- \qquad 0\le n_0<m,\quad n_0\equiv n\pmod m.
+N=n_0+100000H + m\sum_{j\lt L_*}(Q/2)Q^j,
+ \qquad 0\le n_0\lt m,\quad n_0\equiv n\pmod m.
 ```
 
 In particular $`100000H\le N<100002H`$. A class of individual terms has
 the shape
 
 ```math
-z+aH + m\sum_{j<L_*} d_j Q^j.
+z+aH + m\sum_{j\lt L_*} d_j Q^j.
 ```
 
 Here $`0\le z\le Z`$ is fixed, $`a`$ is fixed, and the digits are independent
@@ -638,7 +638,7 @@ The equality against the candidate pair, once the residue check has
 passed, can be written
 
 ```math
-\sum_{j<L_*}(d_j+d'_j-e_j)Q^j=a_\star Q^{L_*}.
+\sum_{j\lt L_*}(d_j+d'_j-e_j)Q^j=a_\star Q^{L_*}.
 ```
 
 Here $`d_j,d'_j`$ are the candidate digits. Write $`a,z`$ for the totals
@@ -842,6 +842,8 @@ chosen mark, above the old cutoff and at most the new one.
 The [order comparison](GrekosExactOrder.lean) embeds the resulting set
 in the integers and uses `GrekosOrderGrowth.S_le`. In particular the
 signature of the final theorem is
+
+**Lean excerpt**
 
 ```lean
 GrekosExact.order_of_gap_extension {h : ℕ} (hh : 3 ≤ h)
