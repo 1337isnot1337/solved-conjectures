@@ -1307,6 +1307,10 @@ Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It che
 
 Check the [upper bound and interval construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/PROOF.md) first. The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/EXACT.md) adjusts the smaller sumset by exact overlaps of translates. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/REVIEW.md) gives the proof digests and two calculations by hand, including a three-point starting set. No computation is needed for the proof.
 
+## Griffiths’s question on consecutive restricted sumsets
+
+Check the [single-element deletion formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/PROOF.md) and the parity of the two layers, then the factorial moments and the nonzero integral. The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/RANGE.md) moves the drop in the fraction of distinct sums to the typical number of singleton pairs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/REVIEW.md) includes a small hand check of the signs. No computation is needed for the proof.
+
 ## Ruzsa’s two-sided stability question at the proposed sublogarithmic rate
 
 Run `python3 -I -O -B results/ruzsa-slow-bases/check.py` to check the finite-field counts, digit carries, quotient transfer, graph reconstruction, shifted prime powers and frequency classes. The [audit](../results/ruzsa-slow-bases/audit.md) describes the tests and the [proof](../results/ruzsa-slow-bases/) treats the infinite set.

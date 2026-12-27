@@ -1226,6 +1226,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | For finite sets in a torsion-free abelian group with $`\lvert A\rvert=m`$ and $`\lvert A+B\rvert=m+D`$, the largest second increase is of order $`D^{3/2}`$ for $`1\le D\le m`$. The general theorem gives both size ranges for every fixed pair of positive orders. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/PROOF.md) · [All fixed orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/EXACT.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/SCREEN.md) · [Checks and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/REVIEW.md) |
 
+## Consecutive restricted sumsets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | The fraction of possible sums realized by distinct integers can increase up to the middle layer. For each order in a fixed interval of proportions below the middle, all sufficiently large even set sizes admit counterexamples. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/PROOF.md) · [Range of orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/RANGE.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/SCREEN.md) · [Checks and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/REVIEW.md) |
+
 ## Dense iterated sumsets
 
 | Result | Scope | Lean status | Evidence |
