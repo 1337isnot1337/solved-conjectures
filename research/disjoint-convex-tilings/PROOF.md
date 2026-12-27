@@ -14,9 +14,9 @@ For a tiling $`\mathcal T`$ let $`S`$ be the union of the boundaries of all tile
 
 **Corollary 4.** No WCG Banach space of dimension at least 2 has a tiling by rotund bodies.
 
-**Corollary 5.** A Chebyshev set in a Hilbert space all of whose points are isolated consists of one point.
+**Corollary 5 (Klee).** A Chebyshev set in a Hilbert space all of whose points are isolated consists of one point.
 
-Corollary 3 for $`\ell_2(\mathfrak c)`$ answers Problem 6.2 of De Bernardi, Russo and Somaglia, which repeats Question 3.4 of Klee.
+Corollary 3 for $`\ell_2(\mathfrak c)`$ answers Problem 6.2 of De Bernardi, Russo and Somaglia and the second part of Question 3.4 of Klee. Corollary 5 is not new. Klee proved it in 1981 for all uniformly rotund Banach spaces (Remark 3.7 of the same paper) from a theorem of Vlasov. We include it because it follows quickly from Corollary 3.
 
 **Idea.** Suppose that all points of $`S`$ in some open set are singular. We build tiles $`C_1,C_2,\dots`$ and smooth boundary points $`k_j\in\partial C_j`$ with outer normals $`\nu_j`$ that converge very fast to a point $`k_\infty`$. A tile that contains $`k_\infty`$ has an interior point $`k_\infty+u`$, and it can avoid the interior of $`C_j`$ only if $`\nu_j(u)`$ is bounded below by a positive constant, for all large $`j`$. On the other hand, the construction can be steered so that for each $`w`$ in a prescribed countable set $`D`$ we have $`\nu_j(w)\le0`$ infinitely often. Weak compactness provides a point of the closed span of $`D`$ at which all $`\nu_j`$ have the same values as at $`u`$. This is a contradiction.
 

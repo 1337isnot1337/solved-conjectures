@@ -5,7 +5,8 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 ## Where the question comes from
 
 - C. A. De Bernardi, T. Russo and J. Somaglia, *Lattice tilings of Hilbert spaces*, [`arXiv:2505.04267v1`](https://arxiv.org/abs/2505.04267), [Trans. Amer. Math. Soc.](https://doi.org/10.1090/tran/9826) (2026). [Problem 6.3, p. 23](https://arxiv.org/pdf/2505.04267v1.pdf#page=23): "Does there exists a point-finite covering by closed balls in $`\ell_2(\mathfrak c)`$?" The paper calls the question for $`\ell_p(\mathfrak c)`$, $`1\lt p\lt\infty`$, long-standing. Its Proposition 3.5 gives a point-countable covering of $`\ell_2(\mathfrak c)`$ by balls of radius 1.
-- V. Klee, [*Dispersed Chebyshev sets and coverings by balls*](https://doi.org/10.1007/BF01458288), Math. Ann. 257 (1981), 251–260, Question 2.6. We quote it from Problem 1.1 of the next paper.
+- V. Klee, [*Dispersed Chebyshev sets and coverings by balls*](https://doi.org/10.1007/BF01458288), Math. Ann. 257 (1981), 251–260, [free scan](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0257/LOG_0043.pdf#page=7). Question 2.6, p. 256: "For $`n\ge\aleph_0`$, does $`l^1(n)`$ ⟨resp. $`l^p(n)`$ for $`1\lt p\lt\infty`$⟩ admit a locally finite ⟨resp. point-finite⟩ covering by closed balls or open balls?"
+- V. Klee, *Do infinite-dimensional Banach spaces admit nice tilings?*, Studia Sci. Math. Hungar. 21 (1986), Theorem 3.2, claims that Klee's covering of $`\ell_p(\Gamma)`$ is point-finite. Section 6 of `arXiv:2505.04267` explains that the argument is erroneous, because it uses a wrong statement about separated sequences in the unit ball. For $`p=2`$ our theorem shows that the claim is false. We did not open the 1986 paper.
 
 ## Earlier results
 
@@ -32,4 +33,4 @@ The proof uses none of these theorems.
 | Hexagon, Palomar, OpenAI manuscript index, Left to Solve, Principia Math, Sun Prize submissions, `formal-conjectures` | terms | no match |
 | MathOverflow and web search | statement of the problem and of the theorem | no solution found |
 
-Limits: Klee's paper itself was not opened. GitHub code search was unavailable because of a rate limit.
+Limits: Klee's 1986 paper was not opened. GitHub code search was unavailable because of a rate limit.

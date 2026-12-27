@@ -8,7 +8,7 @@ All spaces are real. A complex Hilbert space is also a real one with the same ba
 
 For $`\ell_2(\mathfrak c)`$ this answers Problem 6.3 of De Bernardi, Russo and Somaglia. For $`\ell_2(\Gamma)`$ with any infinite $`\Gamma`$ it answers the part of Klee's Question 2.6 about closed balls and $`p=2`$.
 
-**Notation.** $`H`$ is an infinite-dimensional Hilbert space and $`\mathcal B`$ is a point-finite covering of $`H`$ by closed balls of positive radius. We derive a contradiction. The ball $`B\in\mathcal B`$ has centre $`c_B`$, radius $`\rho_B\gt0`$ and interior $`B^\circ`$. For $`x\in H`$ let $`\mathcal D(x)`$ be the finite nonempty set of all $`B\in\mathcal B`$ with $`x\in B`$. The open ball with centre $`x`$ and radius $`\delta`$ is $`U(x,\delta)`$. The **uncovered set** is
+**Notation.** $`H`$ is an infinite-dimensional Hilbert space and $`\mathcal B`$ is a point-finite covering of $`H`$ by closed balls of positive radius. We derive a contradiction. The covering is a set of balls, so balls with the same centre and radius count once. The ball $`B\in\mathcal B`$ has centre $`c_B`$, radius $`\rho_B\gt0`$ and interior $`B^\circ`$. For $`x\in H`$ let $`\mathcal D(x)`$ be the finite nonempty set of all $`B\in\mathcal B`$ with $`x\in B`$. The open ball with centre $`x`$ and radius $`\delta`$ is $`U(x,\delta)`$. The **uncovered set** is
 
 ```math
 S=H\setminus\bigcup_{B\in\mathcal B}B^\circ .
@@ -132,7 +132,7 @@ so $`h=0`$. ∎
 
 **Lemma 5.** There are a good pair $`(z,\mathcal D)`$ with $`z\in V`$ and $`\delta_0\gt0`$ such that, with $`E=E_{\mathcal D}`$, for every $`x'\in S\cap E\cap U(z,\delta_0)`$ and every $`B\in\mathcal D(x')\setminus\mathcal D`$ we have $`B\cap E=\{x'\}`$.
 
-*Proof.* Suppose not. Choose $`x_0\in V\cap S`$, $`\eta\gt0`$ with $`U(x_0,\eta)\subset V`$, and a good pair $`(x_0,\mathcal D_0)`$. Suppose that a good pair $`(x_n,\mathcal D_n)`$ with $`|x_n-x_0|\le(1-2^{-n})\eta`$ is given. By assumption it does not have the property in the lemma for $`\delta_0=2^{-n-1}\eta`$. So there is a point $`x_{n+1}\in S\cap E_{\mathcal D_n}`$ with $`|x_{n+1}-x_n|\lt2^{-n-1}\eta`$ for which the conclusion of Lemma 4(b) fails. Hence there is a good pair $`(x_{n+1},\mathcal D_{n+1})`$ with $`\mathcal D_{n+1}\supsetneq\mathcal D_n`$. The sequence $`(x_n)`$ converges to a point $`x_\infty`$. If $`B\in\mathcal D_n`$, then $`x_k\in B`$ for all $`k\ge n`$, so $`x_\infty\in B`$. Thus $`x_\infty`$ lies in infinitely many balls, a contradiction. ∎
+*Proof.* Suppose not. Choose $`x_0\in V\cap S`$, $`\eta\gt0`$ with $`U(x_0,\eta)\subset V`$, and a good pair $`(x_0,\mathcal D_0)`$. Suppose that a good pair $`(x_n,\mathcal D_n)`$ with $`|x_n-x_0|\le(1-2^{-n})\eta`$ is given, so $`x_n\in V`$. By assumption it does not have the property in the lemma for $`\delta_0=2^{-n-1}\eta`$. So there is a point $`x_{n+1}\in S\cap E_{\mathcal D_n}`$ with $`|x_{n+1}-x_n|\lt2^{-n-1}\eta`$ for which the conclusion of Lemma 4(b) fails. Hence there is a good pair $`(x_{n+1},\mathcal D_{n+1})`$ with $`\mathcal D_{n+1}\supsetneq\mathcal D_n`$. The sequence $`(x_n)`$ converges to a point $`x_\infty`$. If $`B\in\mathcal D_n`$, then $`x_k\in B`$ for all $`k\ge n`$, so $`x_\infty\in B`$. Thus $`x_\infty`$ lies in infinitely many balls, a contradiction. ∎
 
 Fix $`(z,\mathcal D)`$ and $`\delta_0`$ from Lemma 5, and $`E`$, $`Z`$, $`L`$, $`o`$, $`R`$ as in (6).
 

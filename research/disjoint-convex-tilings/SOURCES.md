@@ -7,7 +7,11 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 - C. A. De Bernardi, T. Russo and J. Somaglia, *Lattice tilings of Hilbert spaces*, [`arXiv:2505.04267v1`](https://arxiv.org/abs/2505.04267), [Trans. Amer. Math. Soc.](https://doi.org/10.1090/tran/9826) (2026).
   - [Problem 6.2, p. 23](https://arxiv.org/pdf/2505.04267v1.pdf#page=23): "Does there exists a disjoint tiling by bounded convex bodies in $`\ell_2(\mathfrak c)`$?" The authors write that it "remains open whether a disjoint tiling of a Hilbert space might be possible at all" and that they "repeat (and rephrase)" Question 3.4 of Klee.
   - Theorem A: for $`\Gamma^\omega=\Gamma`$ the space $`\ell_2(\Gamma)`$ has a lattice tiling by translates of a bounded symmetric convex body. Theorem 3.9 shows for this tiling that the regular points are dense in the boundary of each tile. Our Theorem 1 gives dense regular points in the union of the boundaries for every convex tiling.
-- V. Klee, [*Dispersed Chebyshev sets and coverings by balls*](https://doi.org/10.1007/BF01458288), Math. Ann. 257 (1981), 251–260. Question 3.4, the disjoint tiling of $`\ell_1(\Gamma)`$ and Proposition 3.3 (density below $`2^{\aleph_0}`$) are quoted from the paper above and from [`arXiv:2609.35180`](https://arxiv.org/abs/2609.35180).
+- V. Klee, [*Dispersed Chebyshev sets and coverings by balls*](https://doi.org/10.1007/BF01458288), Math. Ann. 257 (1981), 251–260. There is a [free scan](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0257/LOG_0043.pdf). A *simple* covering is a covering by pairwise disjoint sets.
+  - Question 3.4, p. 258: "Which topological vector spaces admit simple coverings by closed convex proper subsets with nonempty interiors? Does every normed linear space of density character $`\ge2^{\aleph_0}`$ admit such a covering?" Corollary 3 answers the second question in the negative and gives a partial answer to the first.
+  - Proposition 3.3, p. 258: a topological vector space with such a covering has density at least $`2^{\aleph_0}`$.
+  - Remark 3.7, p. 259: "There is no discrete Chebyshev set in a uniformly rotund Banach space." The proof uses Vlasov's theorem that locally compact Chebyshev sets in such spaces are suns. This contains our Corollary 5.
+  - Theorem 3.8, p. 259: a uniformly rotund or uniformly smooth normed space has no simple covering by balls. The proof is omitted there.
 
 ## Earlier results
 
@@ -40,4 +44,4 @@ For separable spaces Theorem 1 follows from Baire's theorem, because there are o
 | Hexagon, Palomar, OpenAI manuscript index, Left to Solve, Principia Math, Sun Prize submissions, `formal-conjectures` | tiling, Chebyshev, Klee, Banach, rotund | no match |
 | MathOverflow and web search | statement of the problem and of the theorem | no solution found |
 
-Limits: the 1981, 1986, 1987 and 2000 papers were not opened. GitHub code search was unavailable because of a rate limit. We found no earlier statement of the corollary on Chebyshev sets, but it is close to a large classical literature, and we do not claim that it was open.
+Limits: the 1986 paper of Klee, Maluta and Zanco and the 2000 paper of Fonf, Pezzotta and Zanco were not opened, because their sites block automated access. For nonseparable spaces we found no earlier statement of Corollary 4. GitHub code search was unavailable because of a rate limit.
