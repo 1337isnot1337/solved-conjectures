@@ -9,6 +9,63 @@ For distinct positive integer speeds and arbitrary starting phases write
 ```
 Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
 
+**Priority correction, 27 December 2026.** [SU-sakana’s research note of 18 December 2026](https://github.com/SU-sakana/inazuma-474-en/blob/7c757bb59dbd74e01d5b4b208f45e304d00458b3/research-notes.md) gives stronger bounds for the same quantity. It reports # Extending a deleted speed in a shifted runner cover
+
+OpenAI Codex and Cinna Davis, 27 December 2026
+
+For distinct positive integer speeds and arbitrary starting phases write
+```math
+  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
+        \|v_at+s_a\|=\frac1{n+1+E_n}.
+```
+Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
+
+\lfloor n/95\rfloor`$ for all positive # Extending a deleted speed in a shifted runner cover
+
+OpenAI Codex and Cinna Davis, 27 December 2026
+
+For distinct positive integer speeds and arbitrary starting phases write
+```math
+  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
+        \|v_at+s_a\|=\frac1{n+1+E_n}.
+```
+Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
+
+n`$, # Extending a deleted speed in a shifted runner cover
+
+OpenAI Codex and Cinna Davis, 27 December 2026
+
+For distinct positive integer speeds and arbitrary starting phases write
+```math
+  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
+        \|v_at+s_a\|=\frac1{n+1+E_n}.
+```
+Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
+
+\lfloor n/94\rfloor`$ for # Extending a deleted speed in a shifted runner cover
+
+OpenAI Codex and Cinna Davis, 27 December 2026
+
+For distinct positive integer speeds and arbitrary starting phases write
+```math
+  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
+        \|v_at+s_a\|=\frac1{n+1+E_n}.
+```
+Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
+
+n\ge51{,}675`$, and a limiting lower bound of # Extending a deleted speed in a shifted runner cover
+
+OpenAI Codex and Cinna Davis, 27 December 2026
+
+For distinct positive integer speeds and arbitrary starting phases write
+```math
+  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
+        \|v_at+s_a\|=\frac1{n+1+E_n}.
+```
+Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
+
+498607/46541393`$. The construction below illustrates an iterated replacement. Neither the floor with denominator 119 nor the limiting bound below sets a record.
+
 **Proposition.** Put $`a=30461/3456000`$. For $`n\ge1`$ take any integers $`I\ge2`$, $`J\ge3`$ with $`96\min(9^I,4^J)\ge2n`$. Then
 ```math
  E_n\ \ge\
@@ -20,7 +77,7 @@ In particular,
  \liminf_{n\to\infty}\frac{E_n}{n}\ge\frac{30461}{3425539}.
 ```
 
-The comparison is with Chengyi Fang, Theorem 2 at [https://hexagonmath.org/pdf/2611.01188v1#page=4](https://hexagonmath.org/pdf/2611.01188v1#page=4), which gives $`\lfloor n/125\rfloor`$, a second affine bound, and the limiting lower bound $`577511/69406489`$. We use Daria Poliakova's local rules from [https://arxiv.org/abs/2609.23952](https://arxiv.org/abs/2609.23952) and six of Fang's finite certificates. The new step replaces a deletion at $`q`$ by two deletions, one at $`4q`$ where the same step can apply again.
+An earlier comparison is Chengyi Fang, Theorem 2 at [https://hexagonmath.org/pdf/2611.01188v1#page=4](https://hexagonmath.org/pdf/2611.01188v1#page=4), which gives $`\lfloor n/125\rfloor`$, a second affine bound, and the limiting lower bound $`577511/69406489`$. We use Daria Poliakova's local rules from [https://arxiv.org/abs/2609.23952](https://arxiv.org/abs/2609.23952) and six of Fang's finite certificates. The step below replaces a deletion at $`q`$ by two deletions, one at $`4q`$ where the same step can apply again.
 
 This is a quantitative partial result for [https://github.com/1337isnot1337/solved-conjectures/issues/110](https://github.com/1337isnot1337/solved-conjectures/issues/110). It settles no new size among 58–62, 68–78 and 85–94 in Zhang's Question 8.5.
 
