@@ -46,7 +46,7 @@ So $`W(1)=m^2`$ and $`W(N+1)=m`$.
 
 **Lemma 2.** Let $`1\le r\le\min(m,N+1)`$, let $`s=m/r`$, and let $`\Pi`$ be an orthogonal projection of rank $`r`$ whose range contains the column space of $`C_r`$. Then $`\|C_r-s\Pi\|^2=W(r)-ms`$. In particular $`W(r)\ge m^2/r`$.
 
-*Proof.* We have $`\Pi C_r=C_r`$, so $`\langle C_r,\Pi\rangle=\operatorname{tr}(\Pi C_r)=\operatorname{tr}C_r=m`$. Also $`\|\Pi\|^2=r`$. So $`\|C_r-s\Pi\|^2=W(r)-2sm+s^2r=W(r)-ms`$. ∎
+*Proof.* We have $`\Pi C_r=C_r`$, so $`\langle C_r,\Pi\rangle=\mathop{\mathrm{tr}}(\Pi C_r)=\mathop{\mathrm{tr}}C_r=m`$. Also $`\|\Pi\|^2=r`$. So $`\|C_r-s\Pi\|^2=W(r)-2sm+s^2r=W(r)-ms`$. ∎
 
 The matrix $`C_{N+1}=I`$ has rank $`m`$, and its rank is at most $`N+1`$. So $`N+1\ge m`$, and $`C_r`$ is defined for all $`r\le m`$. Define $`\delta_r\ge0`$ for $`1\le r\le m`$ by
 
@@ -81,7 +81,7 @@ ss'\langle\Pi,\Pi'\rangle=\langle C-E,C'-E'\rangle\ge\langle C,C'\rangle-\|E\|\|
 Dividing by $`ss'`$ gives $`\langle\Pi,\Pi'\rangle\ge r-O(\sqrt\delta)r`$. Therefore
 
 ```math
-\|(I-\Pi')\Pi\|^2=\operatorname{tr}\Pi-\operatorname{tr}\Pi'\Pi\le O(\sqrt\delta)r .
+\|(I-\Pi')\Pi\|^2=\mathop{\mathrm{tr}}\Pi-\mathop{\mathrm{tr}}\Pi'\Pi\le O(\sqrt\delta)r .
 ```
 
 We have $`\Pi'C'=C'`$. So $`(I-\Pi')X=(I-\Pi')C=s(I-\Pi')\Pi+(I-\Pi')E`$, and
