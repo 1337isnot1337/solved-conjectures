@@ -2691,3 +2691,4 @@ import Conjectures.BurrErdosPerturbedSequences
 import Conjectures.AlladiErdosHoggattPartitions
 import Conjectures.PachRazSolymosiRigidity
 import Conjectures.ErdosWeakDeltaSystems
+import Conjectures.ErdosIrregularPathHosts
