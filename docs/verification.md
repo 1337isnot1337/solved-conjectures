@@ -795,6 +795,10 @@ The Lean modules [`ZhuColoringGame`](../lean/Conjectures/ZhuColoringGame.lean) p
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) is independent of the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/check.py). Run `python3 -I -B results/hou-wang-even-linear-stars/check.py` from the repository root to check all nonempty core subsets for four, six and eight petals and all arrow patterns on four through seven points. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/AUDIT.md) includes the expected counts and a separate four-petal calculation.
 
+## Hou–Wang’s expanded trees with shared minimum-degree neighbors
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) and [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) do not depend on the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/check.py). Run `python3 -I -B results/hou-wang-shared-neighbors/check.py` from the repository root to check the arrow-pattern classification for uniformities four through seven, the Tutte–Berge graph bound at three petals, triangle minimization over all 4-regular graphs on nine vertices, the cyclic pair graphs $`J`$, exact core trace counts, the uniformity-four absorption bound and the missing-pair embedding witness. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/AUDIT.md) records the expected counts and review scopes.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [Lean proof](../lean/Conjectures/StrongSixAsymptotic.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/erdos-584-strong-c6/README.md#lean-verification).
