@@ -738,6 +738,7 @@ STATUS_LABEL_SLUGS = {
     "Permutation digraph general position conjecture": "permutation-digraph-general-position",
     "General position number of oriented trees": "general-position-oriented-trees",
     "Builder–Blocker general position complexity conjecture": "builder-blocker-general-position-complexity",
+    "Welton–Khudairi–Tuite terminal-set conjecture": "welton-khudairi-tuite-terminal-set",
     "Fractional general position conjecture for square grids": "fractional-general-position-square-grids",
     "Erdős’s one-third pinned-distance conjecture": "erdos-general-position-pinned-distances",
     "Cioba–Savvas shutout number conjecture": "cioba-savvas-shutout-number",
