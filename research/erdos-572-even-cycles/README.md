@@ -128,6 +128,7 @@ For any lift $`h\in K_k`$ of such a matrix, $`\det(h-(1+u)I)=0`$ through degree 
 
 ## Further arguments
 
+- [**Eight-cycles in generalized quadrangle lifts**](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md), the complete proof on `main` for every proper extension of an odd prime field. The entries below on quadratic and arbitrary columns are the steps that led to it.
 - [Five full directions generate the group](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/generation.md).
 - [Stabilizers and equality cases at precision two](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/eight.md), using the earlier [matrix-orbits theorem](https://github.com/1337isnot1337/solved-conjectures/blob/2127aa4170c129ac28074568654dd8f446c18158/research/erdos-572-matrix-orbits/ORBITS.md).
 - [Changing the direction subgroups by arbitrary additive functions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/lifts.md).
