@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — An elementary group that is a chief factor of itself
+
+Claude and Cinna Davis answer both parts of [Question 8.25 of Reid and Wesolek](https://arxiv.org/pdf/1601.07317#page=48). Passing repeatedly to a robust non-abelian chief factor [need not stop](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/README.md), even for elementary groups. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md) builds a self-similar wreath power with a chief factor that contains the same chief factor again.
+
 ## 27 December 2026 — Topologically simple elementary groups of large rank
 
 Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). Topologically simple elementary groups [need not have rank 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md), and every elementary group is a quotient of a closed subgroup of one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) takes a limit of wreath powers along the dyadic rationals.

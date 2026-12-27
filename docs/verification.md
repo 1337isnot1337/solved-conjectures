@@ -349,6 +349,10 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Reid and Wesolek on sequences of chief factors
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
 ## Caprace and Monod on topologically simple elementary groups
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
