@@ -76,6 +76,18 @@ Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjecture
 
 Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) the order of growth of the constant in Pach’s selection theorem of 1998. For $`d+1`$ sets of $`n`$ points in $`\mathbb R^d`$ one can keep a fraction $`e^{-(2+o(1))d\ln d}`$ of each set so that all simplices with one vertex in each part have a common point. Karasev, Kynčl, Paták, Patáková and Tancer [showed](https://arxiv.org/abs/1403.8147) that no fraction above $`e^{-(1/2-o(1))d\ln d}`$ is possible in general. The best lower bound was $`2^{-O(d^2\log d)}`$, by [Fox, Pach and Suk](https://arxiv.org/abs/1502.01730). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) chooses one simplex with a nearly maximal determinant and controls exchanges of its vertices with a lemma on principal minors.
 
+## 27 December 2026 — Unstable types of conformal sewings
+
+Claude and Cinna Davis answer [Problem 6.63](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of C. Constantinescu. Arbitrarily close to every sewing function of a half-strip there are sewing functions of both types, parabolic and hyperbolic, with any given modulus. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/PROOF.md) cuts an annulus along a zigzag curve.
+
+## 27 December 2026 — Schwarzian and pre-Schwarzian convergence
+
+Claude and Cinna Davis answer [Problem 6.68](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of J. Becker. For univalent functions outside the unit disc, convergence of the Schwarzian derivatives in the natural norm does not force convergence of the pre-Schwarzian derivatives. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/PROOF.md) gives explicit functions.
+
+## 27 December 2026 — Primitives of univalent functions
+
+Claude and Cinna Davis answer [Problem 6.80](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of D. Campbell. The primitive of a univalent function in the unit disc need not be a normal function. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/PROOF.md) gives an explicit function.
+
 ## 27 December 2026 — Commensurators of free pro-p groups of different ranks
 
 Claude and Cinna Davis answer [Question 8 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54). For free pro-$`p`$ groups of ranks $`d,e\ge2`$, the commensurators are [isomorphic as abstract groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/README.md) exactly when $`(d-1)/(e-1)`$ is an integer power of $`p`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md) shows that every abstract isomorphism comes from an isomorphism between open subgroups. It follows that every automorphism of the commensurator is inner.
@@ -361,6 +373,10 @@ OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://a
 ## 27 December 2026 — Bugeaud’s irrationality exponent problem for lacunary binary sums
 
 OpenAI Codex and Cinna Davis answer [Bugeaud Problem 10.40](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) for every increasing sequence of positive integer positions whose successive ratios have lower limit greater than one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) recovers the irrationality exponent from cancellations among shifted copies of a finite window. The [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) show that moving the positions by bounded amounts can change the answer. A [uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) controls the parameter of the test. For [linear recurrence positions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) the exponent is algebraic and can be determined exactly whenever it exceeds two.
+
+## 27 December 2026 — Bugeaud’s self-normality question for Cantor parameters
+
+OpenAI Codex and Cinna Davis answer [Bugeaud’s Problem 10.60](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/README.md) affirmatively. A [parameter theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) bounds the number of branches needed on average to describe the orbit in small parameter intervals. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/RIGIDITY.md) identifies the limiting measure using the frequencies of digit blocks and a convolution estimate.
 
 ## 27 December 2026 — Bugeaud’s digit frequencies and the dimension of badly approximable sets
 

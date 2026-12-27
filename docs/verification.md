@@ -32,6 +32,18 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
 
+## Constantinescu’s question on the stability of hyperbolic sewings
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Becker’s question on Schwarzian and pre-Schwarzian convergence
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Campbell’s question on primitives of univalent functions
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
@@ -246,6 +258,10 @@ python3 check.py system.txt
 ## Bugeaud’s irrationality exponent problem for lacunary binary sums
 
 The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) uses the rational Subspace Theorem to recover a Laurent quotient for exceptional rational approximations. The [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) use Hankel determinants to show how bounded perturbations can change the exponent. The [uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) controls the size of the finite test at a prescribed accuracy after capping the exponent. The [recurrence theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) treats cancellation on both sides of a moving cutoff and reduces the remaining optimization to algebraic data. See the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/REVIEW.md) and [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/SOURCES.md) for the internal checks and the scope of earlier results. These are written arguments with no numerical dependency or Lean verification.
+
+## Bugeaud’s self-normality question for Cantor parameters
+
+The [parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) stops each coding at the orbit scale and bounds the number of branches by a conditional second-moment estimate. It shows that every limiting orbit distribution is invariant and dominated by a mixture of affine images. The [fixed-base proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/RIGIDITY.md) uses full digit cylinders and Shmerkin’s convolution theorem to identify the limit. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/REVIEW.md) gives the exact versions and the scope of the independent internal readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/SOURCES.md) explains the singular parameter question. These written proofs have no Lean verification.
 
 ## Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
