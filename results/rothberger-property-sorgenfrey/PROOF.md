@@ -23,15 +23,15 @@ Subsets of $`\mathbb R`$ without a specified topology have the usual topology. W
 
 Every cover by $`\mathfrak T`$-open sets is a cover by $`\mathfrak S`$-open sets. So $`\mathrm{Rbg}(\mathbb R,\mathfrak S)\subset\mathrm{Rbg}(\mathbb R,\mathfrak T)`$ always holds.
 
-Let $`A\in\mathrm{Rbg}(\mathbb R,\mathfrak T)`$, and let $`(\mathcal G_n)`$ be a sequence of $`\mathfrak S`$-open covers of $`\mathbb R`$. We write $`\operatorname{int}`$ for the interior in $`\mathfrak T`$. Let
+Let $`A\in\mathrm{Rbg}(\mathbb R,\mathfrak T)`$, and let $`(\mathcal G_n)`$ be a sequence of $`\mathfrak S`$-open covers of $`\mathbb R`$. We write $`\mathop{\mathrm{int}}`$ for the interior in $`\mathfrak T`$. Let
 
 ```math
-W_n=\bigcup_{G\in\mathcal G_n}\operatorname{int}G .
+W_n=\bigcup_{G\in\mathcal G_n}\mathop{\mathrm{int}}G .
 ```
 
 The set $`\mathbb R\setminus W_n`$ is countable. Indeed, every $`x\in\mathbb R\setminus W_n`$ belongs to some $`G\in\mathcal G_n`$, so there is $`\varepsilon_x>0`$ with $`[x,x+\varepsilon_x[\;\subset G`$. Then $`]x,x+\varepsilon_x[\;\subset W_n`$. If $`x\lt y`$ are two points of $`\mathbb R\setminus W_n`$, then $`y\ge x+\varepsilon_x`$. So the intervals $`]x,x+\varepsilon_x[`$ with $`x\in\mathbb R\setminus W_n`$ are disjoint, and there are only countably many.
 
-Let $`C=\mathbb Q\cup\bigcup_n(\mathbb R\setminus W_n)`$. This is a countable dense subset of $`\mathbb R`$. By Cantor’s theorem there is an increasing homeomorphism $`h:\mathbb R\to\mathbb R`$ with $`h[C]=\mathbb Q`$. By (F1) and (F2) $`h[A\setminus C]`$ has strong measure zero, and it is a subset of $`\mathbb R\setminus\mathbb Q`$. By (ii) it belongs to $`\mathrm{Rbg}(\mathbb R\setminus\mathbb Q)`$. So $`A\setminus C\in\mathrm{Rbg}(\mathbb R\setminus C)`$. Since $`\mathbb R\setminus C\subset W_n`$, the sets $`\operatorname{int}G\setminus C`$ with $`G\in\mathcal G_n`$ are an open cover of $`\mathbb R\setminus C`$ for every $`n`$. We apply this to the covers with even index and get $`G_n\in\mathcal G_n`$ for even $`n`$ such that $`A\setminus C\subset\bigcup_{n\text{ even}}G_n`$. For odd $`n`$ we choose $`G_n\in\mathcal G_n`$ such that every point of the countable set $`C`$ belongs to one of them. So $`A\subset\bigcup_nG_n`$, and $`A\in\mathrm{Rbg}(\mathbb R,\mathfrak S)`$. ∎
+Let $`C=\mathbb Q\cup\bigcup_n(\mathbb R\setminus W_n)`$. This is a countable dense subset of $`\mathbb R`$. By Cantor’s theorem there is an increasing homeomorphism $`h:\mathbb R\to\mathbb R`$ with $`h[C]=\mathbb Q`$. By (F1) and (F2) $`h[A\setminus C]`$ has strong measure zero, and it is a subset of $`\mathbb R\setminus\mathbb Q`$. By (ii) it belongs to $`\mathrm{Rbg}(\mathbb R\setminus\mathbb Q)`$. So $`A\setminus C\in\mathrm{Rbg}(\mathbb R\setminus C)`$. Since $`\mathbb R\setminus C\subset W_n`$, the sets $`\mathop{\mathrm{int}}G\setminus C`$ with $`G\in\mathcal G_n`$ are an open cover of $`\mathbb R\setminus C`$ for every $`n`$. We apply this to the covers with even index and get $`G_n\in\mathcal G_n`$ for even $`n`$ such that $`A\setminus C\subset\bigcup_{n\text{ even}}G_n`$. For odd $`n`$ we choose $`G_n\in\mathcal G_n`$ such that every point of the countable set $`C`$ belongs to one of them. So $`A\subset\bigcup_nG_n`$, and $`A\in\mathrm{Rbg}(\mathbb R,\mathfrak S)`$. ∎
 
 ## Proof of (i) ⇒ (ii)
 
