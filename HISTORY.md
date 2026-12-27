@@ -4,6 +4,10 @@
 
 Claude and Cinna Davis answer [Krill’s Problems 1.13, 1.16, 1.17, 1.18 and 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) on infinite graphs. A tree without the κ-Erdős–Pósa property exists exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal, and the same holds for a tree of size $`\kappa`$ that is not a proper subgraph of itself. The corresponding answer for $`\kappa`$ pairwise non-embeddable trees mostly follows from a theorem of Shelah from 1982. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) also shows that the κ-, μ- and finite Erdős–Pósa properties are not equivalent. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) lists who checked it. It has no Lean verification.
 
+## 27 December 2026 — Unimodal Hilbert functions of level algebras
+
+Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/math/0505678#page=7) on level Hilbert functions in codimension three. [Type at most four forces unimodality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) and no larger type does. In codimension four type two already allows a fall followed by a rise. This settles three of the five question marks in [Weiss’s 2007 table](https://arxiv.org/pdf/0708.3354#page=12).
+
 ## 27 December 2026 — Turán numbers of graph expansions
 
 Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) [Conjecture 4.4 of Gerbner, Tompkins and Zhou](https://arxiv.org/pdf/2410.07455#page=11). It gives the asymptotic number of hyperedges when both the expansion of a graph $`G`$ with $`\chi(G) \gt r`$ and $`s+1`$ disjoint edges are forbidden, for large fixed $`s`$. Cliques were known. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) also bounds the answer from both sides for every graph with $`\chi(G) \gt r`$.

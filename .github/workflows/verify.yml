@@ -840,6 +840,9 @@ jobs:
       - name: Check the shifted-sum counterexamples for pure O-sequences
         if: ${{ !contains(steps.scope.outputs.skip, ',v580,') }}
         run: python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py
+      - name: Check the examples of non-unimodal level algebras
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
+        run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
       - name: Check the gaps in Hilbert functions of level algebras
         if: ${{ !contains(steps.scope.outputs.skip, ',v3165,') }}
         run: python3 -I -B -O results/zanello-level-interval/check_level_gaps.py
