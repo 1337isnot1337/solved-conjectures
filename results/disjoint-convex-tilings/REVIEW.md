@@ -24,6 +24,6 @@ The theorem of Davis, Figiel, Johnson and Pełczyński and the differentiability
 
 ## Changes after the readings
 
-- PROOF.md: Corollary 5, on Chebyshev sets whose points are all isolated, is now credited to Klee, who proved it in 1981 for all uniformly rotund Banach spaces. The introduction also says that Corollary 3 answers the second part of Klee's Question 3.4. No argument changed.
+- PROOF.md: Corollary 5, on Chebyshev sets whose points are all isolated, is now credited to Klee, who proved it in 1981 for all uniformly rotund Banach spaces. The introduction also says that Corollary 3 answers the second part of Klee's Question 3.4. No argument changed. Later the notation for interior and distance was written with a different command, because GitHub no longer displays the first one. The printed formulas are the same.
 - README.md and SOURCES.md: the same credit, Klee's theorem on disjoint coverings by balls, and the exact wording of his question. We checked these statements in a free scan of his paper.
 - SOURCES.md: a quotation from a 1991 paper of Klee, Maluta and Zanco, pointed out by the second reader, that gives the background of Corollaries 3 and 4.

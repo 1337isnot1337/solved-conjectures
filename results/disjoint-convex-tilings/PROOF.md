@@ -28,7 +28,7 @@ Let $`X`$ be a WCG Banach space with closed unit ball $`B`$. By the factorizatio
 
 - $`(\ast)`$ For all $`n\in\mathbb N`$ and $`\eta\gt0`$ there is $`\tau\in(0,1]`$ such that for every $`t\in(0,\tau]`$ there is $`r\gt0`$ with $`k+th+rB\subset C`$ for all $`h\in nK`$ with $`\nu(h)\le-\eta`$.
 
-*Proof.* By a translation we may assume $`0\in\operatorname{int}C`$. Let $`f`$ be the gauge of $`C`$. It is sublinear and nonnegative, $`f\le\lambda\|\cdot\|`$ for some $`\lambda\gt0`$, $`C=\{f\le1\}`$ and $`\partial C=\{f=1\}`$. Take $`z\in\partial C\cap O`$. The function $`g(s)=f(z+Ts)`$ is convex and continuous on the reflexive space $`R`$. Reflexive spaces are Asplund spaces, so $`g`$ is Fréchet differentiable at points $`s`$ arbitrarily close to $`0`$. Choose such an $`s`$ so close to $`0`$ that $`z'=z+Ts`$ satisfies $`f(z')\gt0`$ and $`k=z'/f(z')\in O`$. Then $`k\in\partial C`$.
+*Proof.* By a translation we may assume $`0\in\mathop{\mathrm{int}}C`$. Let $`f`$ be the gauge of $`C`$. It is sublinear and nonnegative, $`f\le\lambda\|\cdot\|`$ for some $`\lambda\gt0`$, $`C=\{f\le1\}`$ and $`\partial C=\{f=1\}`$. Take $`z\in\partial C\cap O`$. The function $`g(s)=f(z+Ts)`$ is convex and continuous on the reflexive space $`R`$. Reflexive spaces are Asplund spaces, so $`g`$ is Fréchet differentiable at points $`s`$ arbitrarily close to $`0`$. Choose such an $`s`$ so close to $`0`$ that $`z'=z+Ts`$ satisfies $`f(z')\gt0`$ and $`k=z'/f(z')\in O`$. Then $`k\in\partial C`$.
 
 Let $`\varphi\in X^*`$ be a subgradient of $`f`$ at $`z'`$. Since $`f`$ is sublinear, $`\varphi(z')=f(z')`$ and $`\varphi\le f`$ on $`X`$. So $`\varphi(k)=1\ge\varphi`$ on $`C`$ and $`\varphi\ne0`$. Put $`\nu=\varphi/\|\varphi\|`$. The functional $`\varphi\circ T`$ is a subgradient of $`g`$ at $`s`$, so it is the Fréchet derivative of $`g`$ at $`s`$. Hence for each $`n`$
 
@@ -44,11 +44,11 @@ We call $`(k,\nu)`$ as in Lemma 6 a **smooth pair** of $`C`$.
 
 *Proof.* Let $`Q`$ be the closed convex hull of $`D\cap K`$. It is a weakly closed subset of $`K`$, so it is weakly compact. Let $`F=\{\varphi_1,\varphi_2,\dots\}`$ and $`Q_l=\{q\in Q:\varphi_i(q)=\varphi_i(u/n)\text{ for }i\le l\}`$. We show $`Q_l\ne\emptyset`$. The set $`A=\{(\varphi_1(q),\dots,\varphi_l(q)):q\in Q\}\subset\mathbb R^l`$ is compact and convex. If it does not contain $`p=(\varphi_1(u/n),\dots,\varphi_l(u/n))`$, there is $`a\in\mathbb R^l`$ with $`a\cdot p\gt\max_{A}a\cdot(\,\cdot\,)`$. As $`A`$ is bounded, we can take $`a\in\mathbb Q^l`$. Then $`\varphi=\sum a_i\varphi_i\in F`$ satisfies $`\varphi(u/n)\gt\max_Q\varphi\ge\max_{D\cap K}\varphi=\max_K\varphi`$, which contradicts $`u/n\in K`$. So the sets $`Q_l`$ are nonempty, weakly compact and decreasing. Take $`y_0\in\bigcap_lQ_l`$ and $`y=ny_0`$. ∎
 
-**Facts about tilings.** Let $`\mathcal T`$ be a tiling of $`X`$. A convex body is the closure of its interior. So for two different tiles $`C,C'`$ we have $`C\cap\operatorname{int}C'=\emptyset`$. Consequently every point outside $`S`$ is an interior point of one tile and lies in no other tile, and $`S`$ is closed.
+**Facts about tilings.** Let $`\mathcal T`$ be a tiling of $`X`$. A convex body is the closure of its interior. So for two different tiles $`C,C'`$ we have $`C\cap\mathop{\mathrm{int}}C'=\emptyset`$. Consequently every point outside $`S`$ is an interior point of one tile and lies in no other tile, and $`S`$ is closed.
 
 - (1) Let $`k\in S`$ be singular, let $`W`$ be an open ball with centre $`k`$ and let $`\mathcal T_0\subset\mathcal T`$ be finite. Then $`W\cap\partial C\ne\emptyset`$ for some $`C\in\mathcal T\setminus\mathcal T_0`$.
 
-To see this, let $`k\in\partial C'`$ with $`C'\in\mathcal T`$. Infinitely many tiles meet $`W`$. Let $`C`$ be one of them that is neither in $`\mathcal T_0`$ nor equal to $`C'`$. The set $`W\cap\operatorname{int}C'`$ is nonempty and disjoint from $`C`$. So the connected set $`W`$ meets $`C`$ but is not contained in $`C`$, and therefore it meets $`\partial C`$.
+To see this, let $`k\in\partial C'`$ with $`C'\in\mathcal T`$. Infinitely many tiles meet $`W`$. Let $`C`$ be one of them that is neither in $`\mathcal T_0`$ nor equal to $`C'`$. The set $`W\cap\mathop{\mathrm{int}}C'`$ is nonempty and disjoint from $`C`$. So the connected set $`W`$ meets $`C`$ but is not contained in $`C`$, and therefore it meets $`\partial C`$.
 
 ## 2. Proof of Theorem 1
 
@@ -84,7 +84,7 @@ If $`\nu_j(w_j)\le0`$, this is possible by (1) and Lemma 6, because $`k_j\in S\c
 k_j-tw_j+rB\subset C_j .
 ```
 
-By (1) there is a tile $`C\notin\{C_1,\dots,C_j\}`$ whose boundary meets the open ball with centre $`k_j`$ and radius $`r`$. So this ball contains a point $`y\in\operatorname{int}C`$. Then $`y-tw_j\in\operatorname{int}C_j`$, and hence $`y-tw_j\notin C`$. Let $`t^*`$ be the largest number in $`[0,t]`$ with $`z:=y-t^*w_j\in C`$. Then $`0\lt t^*\lt t`$, $`z\in\partial C`$ and $`\|z-k_j\|\lt r+t\|w_j\|\lt s_j/2`$. Let $`\delta\gt0`$ with $`y+\delta B\subset C`$. By Lemma 6 there is a smooth pair $`(k,\nu)`$ of $`C`$ with $`\|k-z\|\lt\min(\delta/2,s_j/2)`$. Then $`k\in U_{j+1}`$ and
+By (1) there is a tile $`C\notin\{C_1,\dots,C_j\}`$ whose boundary meets the open ball with centre $`k_j`$ and radius $`r`$. So this ball contains a point $`y\in\mathop{\mathrm{int}}C`$. Then $`y-tw_j\in\mathop{\mathrm{int}}C_j`$, and hence $`y-tw_j\notin C`$. Let $`t^*`$ be the largest number in $`[0,t]`$ with $`z:=y-t^*w_j\in C`$. Then $`0\lt t^*\lt t`$, $`z\in\partial C`$ and $`\|z-k_j\|\lt r+t\|w_j\|\lt s_j/2`$. Let $`\delta\gt0`$ with $`y+\delta B\subset C`$. By Lemma 6 there is a smooth pair $`(k,\nu)`$ of $`C`$ with $`\|k-z\|\lt\min(\delta/2,s_j/2)`$. Then $`k\in U_{j+1}`$ and
 
 ```math
 \nu(y)+\delta\le\max_C\nu=\nu(k)\le\nu(z)+\tfrac\delta2=\nu(y)-t^*\nu(w_j)+\tfrac\delta2 ,
@@ -114,13 +114,13 @@ But $`w=d_{a,b}`$ for some $`a,b`$, so $`w=w_j`$ for infinitely many $`j`$. By (
 
 Among all open balls $`W'\subset W`$ with centre in $`S`$ choose one for which $`S\cap W'`$ is covered by the least possible number $`q`$ of closed hyperplanes $`L_1,\dots,L_q`$. If $`q\ge2`$, then $`S\cap W'\not\subset L_1`$, and a small ball with centre in $`(S\cap W')\setminus L_1`$ that misses $`L_1`$ contradicts the choice of $`q`$. So $`q=1`$. Write $`L=L_1`$ and let $`x\in L`$ be the centre of $`W'`$.
 
-The set $`W'\setminus L`$ is the union of two open half-balls. They are connected and disjoint from $`S`$, so each of them lies in the interior of a tile, say $`E`$ and $`E'`$. If $`E=E'`$, then $`W'\subset E`$ because $`E`$ is closed, and $`x\in\operatorname{int}E`$, which contradicts $`x\in S`$. So $`E\ne E'`$. Then $`L\cap W'\subset E\cap E'\subset S`$, and thus $`S\cap W'=L\cap W'`$. A tile that meets $`W'`$ has interior points in $`W'\setminus L`$, so it is $`E`$ or $`E'`$. Hence $`x\in G`$. ∎
+The set $`W'\setminus L`$ is the union of two open half-balls. They are connected and disjoint from $`S`$, so each of them lies in the interior of a tile, say $`E`$ and $`E'`$. If $`E=E'`$, then $`W'\subset E`$ because $`E`$ is closed, and $`x\in\mathop{\mathrm{int}}E`$, which contradicts $`x\in S`$. So $`E\ne E'`$. Then $`L\cap W'\subset E\cap E'\subset S`$, and thus $`S\cap W'=L\cap W'`$. A tile that meets $`W'`$ has interior points in $`W'\setminus L`$, so it is $`E`$ or $`E'`$. Hence $`x\in G`$. ∎
 
 **Corollary 3.** Let $`\mathcal T`$ be a disjoint tiling of a WCG Banach space. The set $`S`$ is not empty, because $`X`$ is connected and tiles are closed sets different from $`X`$. By Corollary 2 there are a point $`x\in S`$ and a neighbourhood $`W`$ of $`x`$ that meets exactly two tiles $`E,E'`$, with $`S\cap W=L\cap W`$. By the last paragraph of the previous proof $`x\in E\cap E'`$. This contradicts disjointness. ∎
 
 **Corollary 4.** The set $`S`$ is not empty, as before. By Corollary 2 and its proof there is a nonempty relatively open part $`L\cap W'`$ of a hyperplane $`L`$ that lies in $`E\cap E'\subset\partial E`$ for some tiles $`E\ne E'`$. As $`\dim L\ge1`$, it contains a segment of positive length. ∎
 
-**Corollary 5.** Let $`H`$ be a Hilbert space and let $`A\subset H`$ be a Chebyshev set, that is, every $`x\in H`$ has exactly one nearest point in $`A`$. Suppose that all points of $`A`$ are isolated in $`A`$ and that $`A`$ has at least two points. For $`a\in A`$ let $`C_a=\{x\in H:\|x-a\|\le\|x-a'\|\text{ for all }a'\in A\}`$. This is an intersection of closed half-spaces and contains the ball with centre $`a`$ and radius $`\frac12\operatorname{dist}(a,A\setminus\{a\})\gt0`$. So the sets $`C_a`$ are convex bodies. They cover $`H`$ and are pairwise disjoint, because nearest points exist and are unique. This contradicts Corollary 3, since $`H`$ is reflexive. ∎
+**Corollary 5.** Let $`H`$ be a Hilbert space and let $`A\subset H`$ be a Chebyshev set, that is, every $`x\in H`$ has exactly one nearest point in $`A`$. Suppose that all points of $`A`$ are isolated in $`A`$ and that $`A`$ has at least two points. For $`a\in A`$ let $`C_a=\{x\in H:\|x-a\|\le\|x-a'\|\text{ for all }a'\in A\}`$. This is an intersection of closed half-spaces and contains the ball with centre $`a`$ and radius $`\frac12\mathop{\mathrm{dist}}(a,A\setminus\{a\})\gt0`$. So the sets $`C_a`$ are convex bodies. They cover $`H`$ and are pairwise disjoint, because nearest points exist and are unique. This contradicts Corollary 3, since $`H`$ is reflexive. ∎
 
 ## 4. Remarks
 
