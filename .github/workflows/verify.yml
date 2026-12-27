@@ -2614,6 +2614,9 @@ jobs:
       - name: Check intersecting families with distinct set sizes
         if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
         run: python3 -I -B results/distinct-size-fractional-families/check_construction.py
+      - name: Check shattered matchings in small maximal intersecting families
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3328,') }}
+        run: python3 -I -B results/shattered-matchings/check_small.py
       - name: Check symmetric tournament matrices with few labels and rational linear functions
         if: ${{ !contains(steps.scope.outputs.skip, ',v3238,') }}
         env:

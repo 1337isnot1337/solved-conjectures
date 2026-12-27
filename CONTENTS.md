@@ -1796,6 +1796,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | A primitive linear relation on the allowed nonzero entries gives symmetric zero-diagonal matrices of every order $`n`$ and rank $`O_L(\sqrt n)`$, over every field. This excludes growth strictly between linear and quadratic. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) |
 
+## Shattered matchings in maximal intersecting families
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Frankl–Pach’s shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/README.md) | Every maximal intersecting family of subsets of $`n`$ points shatters a system of $`\lfloor n/(2r-1)\rfloor`$ disjoint $`r`$-element sets, and for fixed $`r`$ no guarantee above $`(1/(2r-1)+o(1))n`$ is possible. For matchings the size is $`(1/3+o(1))n`$. For families of $`n/2`$-element sets the upper bound improves to $`(2/7+o(1))n`$, which leaves a gap. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md) · [Sets of size n/2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/SLICE.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/REVIEW.md) · [Finite check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/check_small.py) |
+
 ## Rank of symmetric tournament matrices
 
 | Problem | Result | Formalization | Evidence |
