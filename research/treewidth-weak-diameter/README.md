@@ -4,7 +4,7 @@ Dvořák and Norin proved that there is a function $`f`$ such that the vertices 
 
 > Can we prove a better upper bound, ideally polynomial in $`k`$?
 
-**Candidate answer, not yet independently reviewed.** Yes. $`f(k)\le4k^2+3k-2`$ for every $`k\ge1`$. The lower bound $`f(k)\ge k-2`$ comes from triangulated grids. Tracked in [issue 3323](https://github.com/1337isnot1337/solved-conjectures/issues/3323).
+**Answer.** Yes. One independent AI reading of the full proof found no gap. There has been no external refereeing. $`f(k)\le4k^2+3k-2`$ for every $`k\ge1`$. The lower bound $`f(k)\ge k-2`$ comes from triangulated grids. Tracked in [issue 3323](https://github.com/1337isnot1337/solved-conjectures/issues/3323).
 
 The same method gives
 

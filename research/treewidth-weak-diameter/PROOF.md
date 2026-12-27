@@ -123,7 +123,7 @@ Again $`\varphi`$ is strictly increasing, $`\varphi(a)\equiv a`$ modulo 4, and $
 
 Lemma 2(a) holds with the same proof. The residue of $`\ell_v(u)`$ modulo 4 does not depend on $`v`$. We write $`\rho(u)`$ for it.
 
-**The subgraph $`F`$.** Let $`x_0,\dots,x_m`$ be as in the theorem. We may assume that they are black; for white, add 2 to all residues below. Let $`F`$ be the union of shortest paths from $`x_{i-1}`$ to $`x_i`$ for $`i=1,\dots,m`$, or the single vertex $`x_0`$ if $`m=0`$. It is connected. If $`y`$ and $`y'`$ are adjacent, then they are in a common set $`B(v)`$ by (D2), and $`|\ell_v(y)-\ell_v(y')|\le d(y,y')`$. Every vertex $`y`$ of $`F`$ is joined to some $`x_i`$ by a path of length at most $`\frac12`$. So $`\rho(y)`$ differs by at most $`\frac12`$ from the residue $`\rho(x_i)\in[0,2)`$, and there is a unique
+**The subgraph $`F`$.** Let $`x_0,\dots,x_m`$ be as in the theorem. We may assume that they are black. For white, subtract 2 from all residues in the definition of $`\lambda`$ below; this changes nothing else, because only differences of values of $`\lambda`$ and differences $`\ell_w-\lambda`$ up to a constant are used. Let $`F`$ be the union of shortest paths from $`x_{i-1}`$ to $`x_i`$ for $`i=1,\dots,m`$, or the single vertex $`x_0`$ if $`m=0`$. It is connected. If $`y`$ and $`y'`$ are adjacent, then they are in a common set $`B(v)`$ by (D2), and $`|\ell_v(y)-\ell_v(y')|\le d(y,y')`$. Every vertex $`y`$ of $`F`$ is joined to some $`x_i`$ by a path of length at most $`\frac12`$. So the circular distance modulo 4 between $`\rho(y)`$ and $`\rho(x_i)\in[0,2)`$ is at most $`\frac12`$, and there is a unique
 
 ```math
 \lambda(y)\in[-\tfrac12,\tfrac52)\quad\text{with}\quad\lambda(y)\equiv\rho(y)\pmod4 .
