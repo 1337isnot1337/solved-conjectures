@@ -1,6 +1,8 @@
 # Lean formalization of the classification of vertex-transitive Seymour orientations
 
-[Lean source](../../lean/Conjectures/TransitiveSpheres.lean), namespace `TransitiveSpheres`. It formalizes the written [proof](PROOF.md) and proves the sphere inequality that the written proof cites from Hamidoune.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3117) with Claude Sonnet 5.6.
+
+The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TransitiveSpheres.lean) uses the namespace `TransitiveSpheres`. It formalizes the written [proof](PROOF.md) and proves the sphere inequality that the written proof cites from Hamidoune.
 
 ## Model
 
