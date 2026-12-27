@@ -399,6 +399,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Linial–Moran on dihedral displacement": "erdos-linial-moran-dihedral-displacement",
     "Erdős–Harary–Klawe on connected residual graphs": "erdos-harary-klawe-residual-graphs",
     "Alladi–Erdős–Hoggatt on unique partitions": "alladi-erdos-hoggatt-additive-partitions",
+    "Gromov’s question on smooth isosystolic surfaces": "smooth-isosystolic",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",

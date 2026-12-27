@@ -762,6 +762,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | Proves Conjecture 15 of Cambie, Cames van Batenburg, Davies and Kang. For each fixed $r\ge3$, a $K_r$-free correspondence cover of maximum degree at most $d$ has a full packing at $k=\lceil C_r d/\log d\rceil$ for sufficiently large $d$. | Complete | [Lean proof](lean/Conjectures/CliqueFreePackingGeneral.lean) · [Scope](results/clique-free-correspondence-packing/README.md#lean-verification) · [Proof](results/clique-free-correspondence-packing/PROOF.md) · [Sources and author audit](results/clique-free-correspondence-packing/REVIEW.md) · [Finite checks](results/clique-free-correspondence-packing/check.py) |
 
+## Systolic geometry
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) | In genus two and in every genus at least 12, a smooth closed orientable surface can have a shortest noncontractible loop through every point. On every closed connected surface of negative Euler characteristic, every smooth metric admits a smooth conformal change increasing the squared systole divided by area. | Not formalized | [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/CONSTRUCTION.md) · [Large genera](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md) · [Variation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/AUDIT.md) · [Written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) |
+
 ## Complex analysis
 
 | Result | Scope | Lean status | Evidence |
