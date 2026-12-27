@@ -2,6 +2,12 @@
 
 For a finite hypergraph $H$ with edges of size at least two, join two of its edges when they meet in exactly one vertex. Blázsik and Lemons conjecture that if this graph has even chromatic number $k$, then $H$ admits a weak proper $k$-coloring. They proved the cases $k=2,4$. Gyárfás, Riasanovsky and Sherman-Bennett proved the bound for all uniform triple systems when $k\ge2$. The general conjecture remains open here. [Blázsik and Lemons, Conjecture 3.1](https://doi.org/10.1016/j.disc.2025.114810) · [Preprint](https://arxiv.org/abs/2406.12118) · [Uniform triples](https://arxiv.org/abs/1509.00551) · [Issue #842](https://github.com/1337isnot1337/solved-conjectures/issues/842).
 
+## Linear rank for large even palettes
+
+For some absolute constant $`\gamma>0`$ the desired coloring exists for every sufficiently large even $`k`$ when every edge has at most $`\gamma k`$ vertices. This improves the previous condition $`r^{200r}\le k`$ on the rank $`r`$. We count edges through a vertex separately by size and bound the number of colors excluded during two random coloring steps. The degree of a vertex in the full hypergraph can be much larger than any fixed power of $`k`$. The unrestricted problem remains open.
+
+[Proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/blazsik-lemons-one-intersection/LINEAR-RANK.md) · [Weighted estimates](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/blazsik-lemons-one-intersection/COLOR-COST.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/blazsik-lemons-one-intersection/LINEAR-REVIEW.md)
+
 ## Independent transversals that partition all vertices
 
 Let $F$ be a hypergraph with no one-point intersections between different edges. Partition its vertices into arbitrary blocks of the same size $b\ge2$. There is a proper weak $b$-coloring of $F$ using every color exactly once in each block. In particular joining all pairs within the blocks to $F$ still gives a $b$-colorable hypergraph. This covers palette gadgets made of mutually disjoint complete graphs of order $b$, coupled by an arbitrary single edge class with no one-point intersections.
