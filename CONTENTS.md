@@ -1499,6 +1499,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Diot–Gavoille’s two-path separator question for planar graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) | Two shortest paths do not always separate a planar graph into components with at most half of the vertices, even if the second path need only be shortest after the first is removed. A component with more than $`(\frac12+c)n`$ vertices can remain, for a constant $`c>0`$. This disproves Conjecture 1 of [Diot’s thesis](https://theses.fr/api/v1/document/2011BOR14425) and answers [Diot and Gavoille](https://dept-info.labri.fr/~gavoille/article/DG10.pdf) and [Problem 31 of the 2026 Barbados workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). Three paths suffice by a theorem of Thorup. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/REVIEW.md) |
 
+## Two-colorings of graphs of bounded treewidth with small weak diameter
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | Every graph of treewidth at most $`k\ge1`$ has a 2-coloring in which vertices joined by a path of one color are at distance at most $`4k^2+3k-2`$. This answers [Problem 28 of the 2026 Barbados workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf), which asked for a bound polynomial in $`k`$ in place of the $`k^{O(k)}`$ of [Dvořák and Norin](https://arxiv.org/pdf/2202.07293). A weighted version gives Assouad–Nagata dimension at most 1 with a quadratic constant. Whether a linear bound holds is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/REVIEW.md) |
+
 ## Hypertournaments
 
 | Result | Scope | Lean status | Evidence |

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Weak diameter colorings of bounded treewidth graphs with a quadratic bound
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) that every graph of treewidth at most $`k`$ has a 2-coloring in which vertices joined by a path of one color are at distance at most $`4k^2+3k-2`$. Michał Pilipczuk asked for a polynomial bound in [Problem 28 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). The bound of [Dvořák and Norin](https://arxiv.org/pdf/2202.07293) was $`k^{O(k)}`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) assigns integer labels along the tree decomposition and colors by parity.
+
 ## 27 December 2026 — A just infinite group with a dense normal subgroup
 
 Claude and Cinna Davis answer [Problem 3.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=2). There is a hereditarily just infinite profinite group, not virtually abelian, that has a [proper dense normal subgroup](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md) builds the group as an inverse limit of finite soluble groups. Its dense subgroup is the normal closure of a finite set.
