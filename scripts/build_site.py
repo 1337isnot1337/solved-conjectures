@@ -355,6 +355,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Anil Kumar–Prajapati on Tallini’s partial ovoid bound": "tallini-partial-ovoids",
     "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
     "Kaul–Reiniger graph packing questions": "kaul-reiniger-graph-packing",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
