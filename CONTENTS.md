@@ -1465,6 +1465,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Zanello’s Interval Conjecture for level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) | [Conjecture 1.1(i)](https://arxiv.org/pdf/0705.0806#page=3) is false. The level vectors $`(1,15,16,12,2)`$ and $`(1,15,18,12,2)`$ occur over every field and $`(1,15,17,12,2)`$ does not. Gaps of any length occur in every socle degree from four on. In characteristic zero the conjecture is true in socle degree at most three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/PROOF.md) · [Longer gaps](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/GAPS.md) · [Higher socle degrees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/SOCLE.md) · [Socle degree three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/CUBIC.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/AUDIT.md) |
 
+## Gorenstein Hilbert functions
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Zanello’s Gorenstein Interval Conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md) | [Conjecture 1.1(ii)](https://arxiv.org/pdf/0705.0806v2#page=3) fails. In each socle degree from 14 on, a symmetric pair of entries can have an arbitrarily long gap with the other entries fixed. | Not formalized | [Transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) · [Initial drop](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/RIGIDITY.md) · [Degree 14](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/AUDIT.md) |
+
 ## PS ear decompositions
 
 | Problem | Result | Formalization | Evidence |
