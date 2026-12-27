@@ -1,5 +1,17 @@
 # History
 
+## 27 December 2026 — Hadamard gap series in the disc have no finite deficient value
+
+Claude and Cinna Davis answer [a question of T. Murai](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. A Hadamard gap series in the disc with unbounded characteristic [takes every finite value as often as its growth allows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md), up to a bounded error. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) is written and rests on a logarithmic integral bound that is uniform over all lacunary sums with a given ratio. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Power series that are bounded on their singular set
+
+Claude and Cinna Davis answer [Ransford’s question](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. If the partial sums of a power series are [bounded at each of its singular points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/README.md) on the unit circle, then the coefficients tend to 0, whatever the measure of the singular set. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) is written and short. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — The lower radial growth of Hadamard gap series
+
+Claude and Cinna Davis answer [a question of Gnuschke and Pommerenke](https://arxiv.org/pdf/1809.07200v2#page=110) in the problem list of Hayman and Lingham. For a power series with Hadamard gaps and unbounded coefficients, [the lower limit of the function divided by its largest term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/README.md) is 0 on almost every radius. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) lists the readings and the search for earlier answers.
+
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
 Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan](https://arxiv.org/pdf/2211.02540v3#page=17). Hierarchically closed fractional intersecting families with pairwise distinct set sizes have at most $`O(\sqrt{n\log\log n})`$ members, and this [order is attained](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md). So the expected bound $`O(\sqrt n)`$ fails.

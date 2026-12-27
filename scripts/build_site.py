@@ -374,6 +374,9 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
+    "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",
+    "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
