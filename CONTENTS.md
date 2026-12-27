@@ -943,6 +943,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | For each fixed $`r\ge3`$, the disjoint union of two Lagrangian-perfect $`r`$-graphs of orders at least $`r`$ is perfect whenever the sum of the orders is sufficiently large. A separate corollary allows any fixed pattern as the smaller constituent. | Complete | [Splitting proof](results/yan-peng-disjoint-unions/PROOF.md) · [Sources and audit](results/yan-peng-disjoint-unions/AUDIT.md) · [Finite checks](results/yan-peng-disjoint-unions/check.py) · [Lean scope](results/yan-peng-disjoint-unions/FORMALIZATION.md) |
 
+## Linear stars and expanded trees
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Hou–Wang’s even linear stars and expanded trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/README.md) | Exact large-order Turán numbers and all extremizers for even $`k\ge4`$ and uniformity $`r\ge4`$. The same family avoids a linear $`k`$-star and two disjoint $`(k-1)`$-stars. The tree result uses minimum degree $`k`$ on the smaller color class. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/AUDIT.md) · [Small cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/check.py) |
+
 ## Lagrangian and Turán densities of linear hypergraphs
 
 | Result | Scope | Lean status | Evidence |

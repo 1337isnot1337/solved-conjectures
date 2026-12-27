@@ -787,6 +787,10 @@ The [Lean proof](verification/shared-lean-20261218.md#oddequationmain) includes 
 
 The Lean modules [`ZhuColoringGame`](../lean/Conjectures/ZhuColoringGame.lean) prove the theorem for all stated parameters and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zhu-coloring-game/FORMALIZATION.md). Run `python3 results/zhu-coloring-game/check_reversal.py` for sample graph orders, move counts and minimax in both local endgames. The [proof](../results/zhu-coloring-game/reversal.md) covers all stated parameters without computation. See the [source and check record](../results/zhu-coloring-game/audit.md).
 
+## Hou–Wang’s even linear stars and expanded trees
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) is independent of the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/check.py). Run `python3 -I -B results/hou-wang-even-linear-stars/check.py` from the repository root to check all nonempty core subsets for four, six and eight petals and all arrow patterns on four through seven points. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/AUDIT.md) includes the expected counts and a separate four-petal calculation.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [Lean proof](../lean/Conjectures/StrongSixAsymptotic.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/erdos-584-strong-c6/README.md#lean-verification).
