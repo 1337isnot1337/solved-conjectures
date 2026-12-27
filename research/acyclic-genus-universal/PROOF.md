@@ -42,7 +42,7 @@ Let $`(x,D)\in X`$ be adjacent to a vertex $`(y,D')`$ of $`Q`$ outside $`X`$. Th
 
 (1) Every node $`w`$ and all ancestors of $`w`$ that are adjacent to $`w`$ have pairwise different colours.
 
-Let $`t_1,t_2,\dots`$ be an enumeration of the nodes of $`T`$ in which ancestors come first. The vertices of $`T\langle\kappa\rangle\boxtimes P_\infty`$ are the pairs $`(t_i,p)`$, where $`p`$ is an integer. Two different vertices $`(t_i,p),(t_j,q)`$ are adjacent if $`|p-q|\le1`$, and $`t_i=t_j`$ or $`t_it_j`$ is an edge. Give $`(t_i,p)`$ the colour $`(\kappa(t_i),p\bmod3)`$. This colouring is proper. It also has the following property.
+Every node of $`T`$ has only finitely many ancestors. So the nodes have an enumeration $`t_1,t_2,\dots`$ in which ancestors come first. The vertices of $`T\langle\kappa\rangle\boxtimes P_\infty`$ are the pairs $`(t_i,p)`$, where $`p`$ is an integer. Two different vertices $`(t_i,p),(t_j,q)`$ are adjacent if $`|p-q|\le1`$, and $`t_i=t_j`$ or $`t_it_j`$ is an edge. Give $`(t_i,p)`$ the colour $`(\kappa(t_i),p\bmod3)`$. This colouring is proper. It also has the following property.
 
 (2) Let $`(t_i,p)`$ have two neighbours $`(t_j,q)`$ and $`(t_l,r)`$ of the same colour, where $`j,l\le i`$. Then they are equal.
 
@@ -58,7 +58,7 @@ Lemmas 1 and 2 prove the theorem for $`g=0`$, even with 21 colours in place of $
 
 **Lemma 3.** Every graph $`G`$ of Euler genus at most $`g`$ has a finite set $`S`$ of vertices such that $`G-S`$ is planar and every vertex outside $`S`$ has at most three neighbours in $`S`$.
 
-*Proof.* Euler genus is additive over the components of a finite graph ([Miller 1987](https://doi.org/10.1016/0095-8956(87)90028-1)). So $`G`$ has at most $`g`$ pairwise disjoint finite nonplanar subgraphs. Let $`S^0`$ be the vertex set of the union of a maximal family of such subgraphs. Every finite subgraph of $`G-S^0`$ is planar. So $`G-S^0`$ is planar, because a countable graph is planar if all its finite subgraphs are.
+*Proof.* Every finite subgraph of $`G`$ also has Euler genus at most $`g`$. Euler genus is additive over the components of a finite graph ([Miller 1987](https://doi.org/10.1016/0095-8956(87)90028-1)). So $`G`$ has at most $`g`$ pairwise disjoint finite nonplanar subgraphs. Let $`S^0`$ be the vertex set of the union of a maximal family of such subgraphs. Every finite subgraph of $`G-S^0`$ is planar. So $`G-S^0`$ is planar, because a countable graph is planar if all its finite subgraphs are.
 
 A finite graph with $`n`$ vertices and Euler genus at most $`g`$ has at most $`3n+3g`$ edges, by Euler's formula. So $`3|S|-e(G[S])\ge-3g`$ for every finite $`S\subseteq V(G)`$. Among all finite sets $`S\supseteq S^0`$ choose one for which $`3|S|-e(G[S])`$ is minimal. If a vertex outside $`S`$ had four neighbours in $`S`$, adding it to $`S`$ would make this number smaller. ∎
 
