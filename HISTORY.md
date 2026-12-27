@@ -78,6 +78,10 @@ OpenAI Codex and Cinna Davis disprove [Klee and Nugent’s Conjecture 10](https:
 
 OpenAI Codex and Cinna Davis disprove [Hà, Stokes and Zanello’s Conjecture 3.1](https://arxiv.org/pdf/1006.0325v2#page=5). A squarefree quintic and the monomial $`x^2y^2`$ supply the first pair of inputs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) extends to every degree at least five and gives the degree-four case for a principal second input. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) distinguishes this question from an earlier counterexample to a survey assumption.
 
+## 27 December 2026 — A transversal bound for seven members
+
+The [integral upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL.md) for Erdős 644(i) has leading coefficient $`29/34`$ without restrictions on the family of $`k`$-sets beyond the local condition. The proposed $`3/4`$ remains open. The [source comparison and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL-AUDIT.md) cover the written proof.
+
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
