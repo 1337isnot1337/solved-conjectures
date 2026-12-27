@@ -10,6 +10,7 @@
   "alon-erdos-holzman-krivelevich": ["Alon", "Erdős", "Erdos", "Holzman", "Krivelevich", "Hajnal", "Hanson", "Seyffarth", "clique saturation", "maximum degree", "maximal clique-free graphs", "saturated graphs with restrictions on the degrees", "ordered cycles", "Conjecture 1", "10.1002/(SICI)1097-0118(199609)23:1<1::AID-JGT1>3.0.CO;2-O"],
   "erdos-hajnal-ordinal-pentagon": ["Erdős", "Erdos", "Hajnal", "ordinal partition relations", "Cohen forcing", "pentagon", "odd cycles", "independent sets"],
   "guth-level-components": ["Larry Guth", "Question 8.7.3", "Morse level components", "Buser conjecture", "Bers constant", "Riemannian surfaces", "gonality", "short pants", "cut systems", "Hugo Parlier", "punctured spheres"],
+  "quadrangle-lift-eight-cycles": ["Erdős", "Erdos", "572", "Hughes", "Lazebnik", "Wang", "Problem 11", "C8", "octagon", "even cycles", "generalized quadrangle", "Turán number", "Wenger graphs", "finite fields", "planar functions"],
   "erdos-596-edge-ramsey": ["Erdős", "Erdos", "Hajnal", "596", "infinite edge coloring", "countable colours", "edge Ramsey", "Folkman", "monochromatic triangle", "treewidth", "cliques", "odd wheels", "shift graphs"],
   "erdos-628-antiprismatic": ["Erdős", "Erdos", "628", "Lovász", "Lovasz", "Tihany", "claw-free graphs", "antiprismatic graphs", "chromatic number", "Schläfli"],
   "gdn-powers": ["Han", "Johnson", "Paparella", "Question 4.7", "MF-15", "GDN", "critical exponent", "ordinary real powers", "diagonal dominance", "shifted resolvent", "1407.7059"],

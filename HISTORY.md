@@ -12,6 +12,10 @@
 
 OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://arxiv.org/pdf/2610.15447v1#page=26) for every fixed uniformity at least four. The [exact classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/README.md) compares the one-core and two-clique families across the excluded-pair threshold $`c=\lceil q(q-b)/2\rceil`$ against $`l=(k-1)/2`$ and resolves the tie at $`c=l`$ in favor of the first family. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) uses a [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) adapted from the even-case argument, tree stability and triangle minimization.
 
+## 27 December 2026 — Eight-cycles in generalized quadrangle lifts
+
+[Hughes](https://doi.org/10.5281/zenodo.25618738) left open whether the graphs $`u+s=xy`$, $`v+t=xy^2`$, $`z+r=g(x,y)`$ over proper odd extension fields can avoid eight-cycles. The [new proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md) shows that they never do, for any function $`g`$. The prime fields were done by Hughes. Erdős problem 572 remains open and the ranked list is unchanged.
+
 ## 27 December 2026 — The number of topological curve types
 
 [Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) is true. Count primitive curves up to the mapping class group with self-intersection ι(γ,γ) at most K, where each self-crossing contributes two. The logarithm of the count divided by √K tends to π√(−χ). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/PROOF.md) removes the length bound from the preceding entropy theorem and uses its counting lemma. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/REVIEW.md) lists the internal checks.
