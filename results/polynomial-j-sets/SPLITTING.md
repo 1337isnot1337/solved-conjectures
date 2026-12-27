@@ -34,8 +34,7 @@ To do so, enumerate these countably many requests with infinite repetition. At e
 
 Now define
 ```math
- A=\mathbb N\ \cup\
- \{s\in S:\text{the type }\rho\text{ of }s\text{ is nonzero and }\pi(s)\in B_\rho\}.
+ A=\mathbb N\ \cup\ \{s\in S:\text{the type }\rho\text{ of }s\text{ is nonzero and }\pi(s)\in B_\rho\}.
 \tag{2}
 ```
 It has size $`\kappa`$, since one may take the same allowed positive constant term for every $`X_\xi`$.
