@@ -1,5 +1,9 @@
 # Verification
 
+## Two supplements on commutative rings
+
+The proofs on [absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) and on [repeated factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md) are written. The review records ([absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/REVIEW.md), [factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/REVIEW.md)) give the versions that were read. Small programs test the [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/check.py) and the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/check.py), and the proofs do not depend on them.
+
 ## Berndtsson’s conjecture on zeros close to the reals
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -134,6 +138,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Balogh–Linz–Patkós on intersecting families with bounded chains
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) reduces the odd-order maximum to a comparison of two levels. It uses a boundary estimate and strict shadow expansion to prove eventual equality, then a matching argument to compare successive finite levels. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) identifies the checked versions, prior counterexamples, and the remaining finite problem of Li and Wu. No computation is required.
+
 ## Balachandran and coauthors on intersecting families with distinct set sizes
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/REVIEW.md) records who read it. The following check uses only the Python standard library.
@@ -143,6 +151,10 @@ python3 -I -B results/distinct-size-fractional-families/check_construction.py
 ```
 
 It builds the construction for small parameters, checks every pair and triple of sets, and checks the lemmas of the upper bound on these families. The proof does not use it.
+
+## Reciprocal sums after a block of powers of two
+
+The [limiting argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/PROOF.md) has a finite rational table. Check equality in its coupling against the [residue classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/STABILITY.md). For the [correction terms](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/CORRECTIONS.md), check the net cost of endpoint changes, the density from packing and the range of the harmonic sum. The [uniform argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/GROWING.md) uses only the sparse bound from the limit proof. Its two starting scales control the error independently of the next term. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/AUDIT.md) records the two internal readings, proof digests, previous work and remaining gap in [Erdős 876](https://www.erdosproblems.com/876).
 
 ## Zero-sum triples on the sphere
 

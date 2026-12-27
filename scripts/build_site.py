@@ -185,6 +185,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "erdos-876-reciprocal-threshold": "Number theory, packing and partitions",
     "bukh-zero-sum-sphere": "Graph theory and discrete geometry",
     "quintic-squares": "Number theory, packing and partitions",
     "symmetric-powers-fixed-degree": "Number theory, packing and partitions",
@@ -355,6 +356,7 @@ PARTIAL_CATEGORIES = {
     "sokal-domb": "Combinatorics",
     "random-cayley-independence": "Graph theory and discrete geometry",
     "erdos-local-transversals": "Combinatorics",
+    "deep-intersecting-shadows": "Combinatorics",
     "frankl-generator-families": "Combinatorics",
     "erdos-1045-even": "Graph theory and discrete geometry",
     "lonely-runner-two-insertions": "Lonely runners",
@@ -394,6 +396,7 @@ STATUS_LABEL_SLUGS = {
     "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
     "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
     "The order of growth of Pach’s selection constant": "pach-selection-constant",
+    "Reciprocal sums after a block of powers of two": "erdos-876-reciprocal-threshold",
     "Zero-sum triples on the sphere": "bukh-zero-sum-sphere",
     "Constantinescu’s question on the stability of hyperbolic sewings": "constantinescu-sewing-stability",
     "Becker’s question on Schwarzian and pre-Schwarzian convergence": "becker-schwarzian-convergence",
@@ -523,6 +526,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
     "Aougab–Souto’s conjecture on the number of curve types": "curve-type-growth",
     "Parlier on the entropy of curves with bounded self-intersection": "geodesic-intersection-entropy",
+    "Balogh–Linz–Patkós on intersecting families with bounded chains": "deep-intersecting-shadows",
     "Balachandran and coauthors on intersecting families with distinct set sizes": "distinct-size-fractional-families",
     "Bukh’s conjecture on graph eigenvalue multiplicity": "bukh-graph-multiplicity",
     "Bukh’s conjecture on quadratic growth for matrices with few distinct entries": "bukh-primitive-relations",

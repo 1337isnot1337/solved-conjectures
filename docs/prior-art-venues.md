@@ -64,6 +64,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - `rjwalters/lean-genius` (Erdős 85 Lean development)
 - `rainwangphy/aftd-platform` (AFTD Lean results, with a blog of announcements)
 - `shalunov/math` (planar graphs of bounded degree in one bounded-degree graph; its `invariants-and-universality/Source/index-problems.tex` lists many answered questions on universality and set theory)
+- `Pengbinghui/pipeline-math` (Problems 4, 20, 27 and 30c of Cahen–Fontana–Frisch–Glaz on commutative rings, Erdős 477 and 1038 and several COLT problems, with papers and some Lean). `gh api -X GET search/issues` with the topic found it when arXiv, DataCite and web searches did not.
 - `munimtechnologies/shifted-lonely-runner` and `NOELOO6/wild-number` (later results that credit earlier ones)
 
 **Other AI result collections, through GitHub code search.** Search the source's arXiv number with `gh search code "<arXiv number>"`. This reads file contents, so it finds repositories that title and abstract searches miss. Earlier resolution found here: `kolinhuang0427/open-math-results` (Petyuk's conjecture on de Bruijn graphs, `targets/petyuk-2210.14762-conj1`). Its `targets/` folders are named by author and arXiv number and include audits with literature notes.
@@ -86,6 +87,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
   - Garzón–Madrid (Steinerberger's one-sided delay conjecture)
   - Jin–Li–Hara–Chen (Han–Sabag–Kostina–Hassibi)
   - Salazar (Wang–Yang)
+  - Adam–Chabert, a 2023 Springer chapter that answers Problem 17 of Cahen–Fontana–Frisch–Glaz in the last sentence of its abstract. Crossref has no abstract for it, but `ideas.repec.org` does.
 
 ## Other venues to check
 
