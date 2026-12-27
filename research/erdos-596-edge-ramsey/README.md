@@ -1,0 +1,11 @@
+# Finite and countable edge colorings in Erdős Problem 596
+
+When can a forbidden graph be avoided while forcing a monochromatic target for every finite number of edge colors, yet never for countably many? We use ordinary subgraph copies. The forbidden graph and the target are finite. The host can have any cardinality.
+
+**Triangle target.** The paper on triangle Ramsey graphs in this directory, §1 and §8, settles all cones. For a finite base graph $`B`$, the cone over $`B`$ is exceptional against the triangle exactly when $`B`$ is bipartite and contains a cycle. In particular, a cone over a pentagon can be excluded while still forcing a monochromatic triangle in any prescribed infinite number of edge colors. The host depends on the palette.
+
+The proof gives the same classification for all finite $`F`$ with rational cycle space spanned by triangles, in the form $`\chi(F)\le3`$ and $`\mathop{\mathrm{tw}}(F)\ge3`$. Two successive lifts impose opposite order conditions on edges of every triangle. These conditions rule out short odd cycles in every neighborhood and yield a signed weight argument on the rational cycle space. Section 8 exhibits a four-chromatic graph where the weight argument fails. The unrestricted classification remains open.
+
+**Other targets.** The earlier [odd-cycle shift witnesses](https://github.com/1337isnot1337/solved-conjectures/blob/4be7f131d18e05ff8735cf4bfd3c592e3d2a98e4/research/erdos-596-edge-ramsey/shift-odd-cycle-witnesses.md) treat targets that fit into higher shift graphs. The [apex-bipartite analysis](https://github.com/1337isnot1337/solved-conjectures/blob/4be7f131d18e05ff8735cf4bfd3c592e3d2a98e4/research/erdos-hajnal-finite-countable-edge-ramsey/APEX-BIPARTITE.md) already covers the even wheels for a triangle target.
+
+[Problem 596](https://www.erdosproblems.com/596) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1085) · [Triangle Ramsey graphs with no short odd cycle in any neighborhood](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-596-edge-ramsey/WHEELS.md) · [Proof and source review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-596-edge-ramsey/WHEELS-REVIEW.md)

@@ -15,9 +15,9 @@ variable {V : Type u} [Fintype V] [DecidableEq V] {G : SimpleGraph V}
 omit [DecidableEq V] in
 theorem density_count (ht : G.CliqueFree 3) (hi : MaxDegreeAtMost G univ 26) :
     1011 * Fintype.card V ≤ 10000 * G.indepNum := by
-  have lo := sum_le_sum (s := univ) (fun x hx => (Degree.value (hi x hx)).1)
+  have lo := sum_le_sum (s := univ) (fun x hx => Degree.through_26 (hi x hx))
   rw [sum_const, card_univ, nsmul_eq_mul] at lo
-  have w := Degree.weighted ht univ hi
+  have w := Degree.weighted ht univ
   obtain ⟨I, _, ind, e⟩ := attain G univ
   have := ind.card_le_indepNum
   omega

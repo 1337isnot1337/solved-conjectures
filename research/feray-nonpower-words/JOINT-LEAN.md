@@ -1,6 +1,8 @@
 # Lean progress on joint cycle laws
 
-The first step of the [joint proof](JOINT-CYCLES.md#1-a-joint-law-for-the-phases) concerns a single random row. Even far apart, its entries can be dependent because all the words use the same permutations. The [phase limit](../../lean/Conjectures/JointWordPhase.lean) controls that dependence in probability, even if one chooses the colorings after seeing the permutations. The [verification issue](https://github.com/1337isnot1337/solved-conjectures/issues/2433) tracks the remaining work.
+**This is the earlier research checkpoint.** The [complete Lean proof on main](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-nonpower-words/JOINT-LEAN.md) constructs the root classes from arbitrary nonidentity words and transfers the three conclusions across conjugation and inversion. For the full verification, run the commands in that guide from a checkout of main. The commands below check the earlier statements on research.
+
+The first step of the [joint proof](JOINT-CYCLES.md#1-a-joint-law-for-the-phases) concerns a single random row. Even far apart, its entries can be dependent because all the words use the same permutations. The [phase limit](../../lean/Conjectures/JointWordPhase.lean) controls that dependence in probability, even if one chooses the colorings after seeing the permutations. The [verification issue](https://github.com/1337isnot1337/solved-conjectures/issues/2433) records the final kernel replay and publication.
 
 ## What the estimate says
 

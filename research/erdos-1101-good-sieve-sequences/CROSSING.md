@@ -1,5 +1,7 @@
 # An upper bound for the normalized sieve gaps
 
+> **Archive update, 26 December 2026.** [Both questions are resolved externally](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md). Statements about open problems and proof status below describe this earlier investigation.
+
 [Problem page](README.md) · [Permutation lower bound](PERMUTATIONS.md) · [Source comparison and audit](permutation-review.md) · [Integer checks](check_crossing.py)
 
 ## Result

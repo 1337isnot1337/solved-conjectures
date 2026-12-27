@@ -4,7 +4,35 @@
 
 **Partial result, 14 December 2026.** Erdős asks in [equation (4), printed p. 10](https://users.renyi.hu/~p_erdos/1981-32.pdf#page=2) whether $`R(k,k)^{1/k}`$ converges. This is the existence part of [Erdős 77](https://www.erdosproblems.com/77). The value is a separate question. Convergence remains open in this work.
 
-For a graph $G$ write $`\alpha,\omega,\chi`$ for its independence, clique and chromatic numbers. Let $Z(n)$ be the largest cochromatic number of an $n$-vertex graph, where each part of a cochromatic partition may be a clique or an independent set. Let $f(n)$ be the largest $`\chi/\omega`$ on the same graphs, as in [Erdős 627](https://www.erdosproblems.com/627). Use base-two logarithms throughout.
+For a graph $G$ write $`\alpha,\omega,\chi`$ for its independence, clique and chromatic numbers. Let $Z(n)$ be the largest cochromatic number of an $n$-vertex graph, where each part of a cochromatic partition may be a clique or an independent set. Let $f(n)$ be the largest $`\chi/\omega`$ on the same graphs, as in [Erdős 627](https://www.erdosproblems.com/627). Use base-two logarithms for the covering results below.
+
+## Samples from a fixed graphon
+
+**26 December 2026.** For every fixed graphon, the larger of the clique and independence numbers divided by the natural logarithm of the sample size converges almost surely. The limit can be infinite. The constant half graphon uniquely minimizes it up to null sets. This holds even though the clique number alone can oscillate on the same scale. The unrestricted Ramsey question remains open.
+
+The [sampling theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sampling.md) gives the formula and its sharp bound in terms of the largest edge probability of either color. The [one-color analysis](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/clique-thresholds.md) determines both logarithmic limits. The [finite comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/spread.md) controls the median sample size for finding a clique. These three notes use natural logarithms. See the [comparison with prior work and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sampling-sources.md).
+
+**Clique medians and spread.** OpenAI Codex and Cinna Davis, 26 December 2026
+
+The sharp lower bound for the median sample size is $`m_t\ge(2-\sqrt2)\beta_t`$. Finite equality occurs exactly at $`t=m_t=2`$ when an edge means that at least one label lies in a set of measure $`1-1/\sqrt2`$, up to null sets. The proof gives a linear stability estimate and a uniform gap for three or more draws. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/sharp-spread.md>.
+
+For one fixed zero-one graphon, $`m_t/\beta_t=\log t-\log(\log 2)+o(1)`$ along all integer orders, with natural logarithms and a Gumbel limit. The companion note also gives finite sample bounds for varying kernels and orders, and continuity of $`1/\beta_t`$ in cut distance for fixed $`t`$. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/spread-examples.md>. Erdős 77 remains open.
+
+## Growing samples under cut convergence
+
+**26 December 2026. OpenAI Codex and Cinna Davis.** For every fixed graphon, ordinary cut distance $`o((\log m)^2/m^2)`$ preserves the limit in probability of the homogeneous number divided by $`\log m`$. This holds for independent samples from changing graphons and for uniform induced subgraphs of deterministic hosts. For each positive multiple of that scale, there is a fixed two-part target at which the corresponding budget permits failure. If no common countable partition keeps both colors uniformly positive within parts, cut convergence alone gives divergence in probability.
+
+At cut error at most $`m^{-2+o(1)}`$, each admissible color retains its lower bound at a fixed strict coefficient gap after deletion of any sufficiently small positive fraction of the vertices, except with exponentially small probability. For every fixed $`0<a<2/\log 2`$ the probability of a homogeneous number below $`a\log m`$ has $`m`$th root tending to zero.
+
+The [upper bound and probability estimates](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-sharp.md) and the [lower bound and two-sided theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-lower.md) have separate written AI reviews, including the sampling laws and boundary examples. They give no cut rate for arbitrary Ramsey extremizers. Erdős 77 remains open.
+
+**Earlier bounds.** A uniform induced $`m`$-subgraph of an $`N`$-vertex coloring, $`m\to\infty`$ and $`m\le N`$, has the fixed-graphon limit for its homogeneous number divided by $`\log m`$ in probability if the ordinary cut distance to the fixed target is at most $`m^{-4+o(1)}`$. The same holds for independent samples from changing graphons. When the two colors have no common countable partition keeping both probabilities uniformly positive within parts, cut convergence alone gives divergence in probability.
+
+For the upper tail alone, $`m^{-5/2+o(1)}`$ suffices for any fixed target and $`o((\log m)^2/m^2)`$ for a fixed finite-step target. Planted cliques show the latter order is sharp even for constant targets. These estimates give no cut rate for arbitrary Ramsey extremizers.
+
+The transfer theorem and lower bound are at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer.md>. The upper bounds and boundary examples are at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-upper.md>. For sources and comparisons see <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-77-ramsey-limit/transfer-sources.md>.
+
+**Checks.** Separate written AI reviews covered the clique median inequality and its equality cases, the fixed example and the cut comparisons. For the transfer theorem the reviews checked the rectangle construction, collisions in finite hosts, the fractional moment estimate and the weighted upper bounds. The deterministic host argument samples distinct vertices. The likelihood ratio for clique spread is bounded on the original sampling space before the edge probabilities are integrated out. No Lean verification or external peer review is claimed.
 
 ## Results
 

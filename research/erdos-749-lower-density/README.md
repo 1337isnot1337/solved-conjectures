@@ -4,6 +4,8 @@
 
 **12 December 2026.** [Prescribed scales](scales.md) gives one uniform representation bound on the entire sumset and covers intervals at all products of up to a fixed number of scales from a sequence growing at least by squaring. At all $K$ equally spaced logarithmic indices in Tao's finite question it gives a bound linear in $K$ for the entire union. The lower-density question and the requested uniform bound at equal spacing remain open.
 
+**26 December 2026.** [Reusing a smaller prefix](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-749-lower-density/ENTROPY.md) bounds the number of geometrically separated lengths at which independent random translates approximate one finite target. For a fixed positive squared affinity and fixed size and separation constants, the sharp order is $`(\log G)^2`$ when each sum has at most $`G`$ ordered representations. An infinite construction matches this order. Coverage at two cutoffs alone does not force the required approximation. Both the lower-density problem and Tao's finite question remain open here.
+
 ## Question
 
 For every $`\varepsilon\gt0`$, does there exist a single set $`A\subseteq\mathbb N`$ such that

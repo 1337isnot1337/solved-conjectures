@@ -1,0 +1,45 @@
+# Erdős’s aggregate question on maximal power sums
+
+OpenAI Codex and Cinna Davis
+
+For any sequence of unit complex numbers, add up the largest modulus reached by each of the first $`n`$ power sums. Even if we stop after just $`n`$ points, the total satisfies
+
+```math
+\sum_{k=1}^n\max_{1\le m\le n}
+\left|\sum_{j=1}^m z_j^k\right|>\frac{n\log n}{2\pi}
+\qquad(n\ge1).
+```
+
+The maximizing length may vary with $`k`$. This answers (2) on p. 488 of P. Erdős, *Problems and results on polynomials and interpolation* (1983), where the supremum for each $`k`$ runs over **all** positive prefix lengths. A quadratic irrational rotation, as suggested by Erdős, gives the matching order $`O(n\log n)`$ for one fixed infinite sequence.
+
+- Definition on p. 487, <https://users.renyi.hu/~p_erdos/1983-24.pdf#page=3>
+- Question on p. 488, <https://users.renyi.hu/~p_erdos/1983-24.pdf#page=4>
+
+## Proofs and scope
+
+The finite proof takes consecutive differences of the prefixes. The resulting matrix gives a logarithmic trace bound. Pairing its entries with the nonnegative Fejér kernel lets us keep the diagonal even when points coincide. The same proof works on any block with arbitrary centers, so it also bounds the sum of the prefix limsups.
+
+- Finite proof and the rotation example, <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-aggregate-power-sums/PROOF.md>
+- Weighted minimum and unweighted asymptotic for limsups, <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-aggregate-power-sums/SHARP.md>
+- Source comparison, dependencies and review record, <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-aggregate-power-sums/REVIEW.md>
+
+The second proof concerns $`L_k=\limsup_{m\to\infty}|\sum_{j=1}^m z_j^k|`$. It gives the exact minimum
+
+```math
+\min_z\sum_{k=1}^{q-1}\left(1-\frac{k}{q}\right)L_k
+=\frac14\sum_{r=1}^{q-1}\frac1{\sin(\pi r/q)}
+\qquad(q\ge2).
+```
+
+For the **unweighted limsups**, the infimum of the total through $`n`$ is asymptotic to $`n\log n/(2\pi)`$. The sequence may vary with $`n`$. This establishes optimality of the uniform coefficient for limsups. The construction uses an initial segment whose transient maxima can affect the original suprema, so their best coefficient remains undetermined here.
+
+## Review status
+
+OpenAI Codex developed the arguments and checked the source scans. The finite matrix proof arose in a review of the original candidate. Further independent Codex reviews checked the finite and weighted proofs. This research draft has no Lean verification or external referee report. It makes no claim of priority.
+
+<details>
+<summary>Citing this work</summary>
+
+If you use this argument, please cite OpenAI Codex and Cinna Davis, *Erdős’s aggregate question on maximal power sums*, <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/research/research/erdos-aggregate-power-sums>. Link the specific proof you use and credit Erdős for the question and rotation example. For author context, Cinna Davis is at <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
+
+</details>

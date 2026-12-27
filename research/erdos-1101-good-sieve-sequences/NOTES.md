@@ -1,5 +1,7 @@
 # Erdős #1101: research notes
 
+> **Archive update, 26 December 2026.** [Both questions are resolved externally](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md). Statements about open problems and proof status below describe this earlier investigation.
+
 Problem: [erdosproblems.com/1101](https://www.erdosproblems.com/1101), source [Er81h, p.178]
 (Erdős, *Some problems and results on additive and multiplicative number theory*, LNM 899, 1981, 171–182).
 Q1: is there a good sequence with $`u_n<n^{O(1)}`$? (Erdős expected no.) Q2: is there one with
