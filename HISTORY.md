@@ -1,5 +1,13 @@
 # History
 
+## 26 December 2026 — Lean proof of the Ackelsberg–Richter common-radius obstruction
+
+A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
+
+## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
+
+A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
 ## 27 December 2026 — Invariant subcontinua and plane fixed points
 
 A [partial result on Scottish Book 107](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/README.md) excludes composant preservation on a nonmeager set in the minimal plane setting. A separate return argument answers the homeomorphism case of [Hagopian, Marsh and Prajs, Question 1](https://webpages.csus.edu/mmarsh/fpfhomeo.pdf#page=6). The ranked list is unchanged.
@@ -20,6 +28,10 @@ A new Lean module proves the [rank-three reduction and three sufficient conditio
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
 
+## 27 December 2026 — Lean proof of the induced path splitting results
+
+A new Lean module proves the [answer to Nguyen's splitting question](results/nguyen-splitting/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
 
 A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/FORMALIZATION.md): the gap dichotomy for a Pisot spectrum plus a scaled copy. The corollary for square roots uses Feng’s theorem as an explicit hypothesis in one direction. The entry’s Lean status becomes partial, and the conjecture remains open.
@@ -27,6 +39,10 @@ A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/
 ## 27 December 2026 — Lean proof of the necessity half of the Erdős 177 entropy threshold
 
 A new Lean module proves that [positive entropy forces summability of the reciprocal squares](results/erdos-177-discrepancy/FORMALIZATION.md) of the envelope, and singularity of spectral measures otherwise. The converse is not formalized, and the entry’s Lean status becomes partial.
+
+## 27 December 2026 — Inscribed squares on arms and spirals
+
+Added [partial results on the square peg problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/README.md) by OpenAI Codex and Cinna Davis. The new criterion permits almost-everywhere circle counts growing with any pointwise exponent below two. The package also gives strict limiting spectral bounds, a uniform boundary estimate for low-energy strips, and results on winding, spiral pitches, actions, pole positions and coils. The [general question](https://github.com/1337isnot1337/solved-conjectures/issues/3045) remains open. The written proofs have internal mathematical reviews.
 
 ## 27 December 2026 — Lean proof of the aggregate power-sum bound
 
@@ -75,6 +91,10 @@ A new Lean module proves the [exact threshold for equal matchings](results/gyarf
 ## 27 December 2026 — Lean proof of the path irregular host theorems
 
 A new Lean module proves the [even and simultaneous induced path irregular hosts](results/erdos-irregular-path-hosts/FORMALIZATION.md).
+
+## 27 December 2026 — A cutoff criterion for transitive expanders
+
+The [orbit variance bound](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) gives cutoff when an abelian group of automorphisms has a subpolynomial number of orbits. A [Cayley graph criterion](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md) uses the number of conjugacy classes. Two examples show the range and limits of the symmetry assumptions. Peres’s question remains open for general bounded-degree vertex-transitive expanders.
 
 ## 27 December 2026 — Lean proof of the weak Δ-system bounds
 
