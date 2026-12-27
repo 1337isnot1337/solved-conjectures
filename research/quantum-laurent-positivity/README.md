@@ -33,6 +33,8 @@ With principal coefficients at the starting seed, [a tree calculation](https://g
 
 With principal coefficients at the expansion seed, [a different argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/six.md) keeps certain alphabets together when two walls cross. It gives four explicit lower bounds, one of which any negative coefficient would have to meet, if the compatibility integers divide six. For entries 1 and 6 alone this gives positivity through total degree 21 and in two unbounded regions. This result assumes the two-alphabet theorem and the scattering and transport results specified in the note.
 
+The [quiver calculation with three sinks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/three-sinks.md) raises the bound for 1 and 6 to total degree 36. It also covers every coefficient with first degree at most 28 or sixth degree at most 7, counting the total for each compatibility integer. It uses the description of the two-alphabet coefficients by permutation representations on the cohomology of quiver moduli. In this calculation the two vertex counts are coprime.
+
 ## Scope of the checks
 
 OpenAI Codex derived these reductions for Cinna Davis's project. Independent Codex sessions checked the written arguments on 27 December 2026. None found a blocking error. These checks concern the implications in the notes. They do not certify novelty or settle general positivity. No Lean verification is claimed.
@@ -48,6 +50,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | First frozen degree | Promoted matrix and opposite support, row signs, insertion and removal, exact division and classical specialization. Assumes the cited separation, sign and duality results | `15a781a4319e3c53a9c6f1e104d6f0f4f08d606feb0683967f931f804539cdd6` |
 | Squarefree frozen degrees | Arrangement, signs at joints, identification with classical walls, principal grading, matching and quantum recurrence. Two readings, followed by a check of the clarifications on disjoint inputs and the principal map | `f6bb8510cbd9b192262dc5bf33ab5a985136730c3e2faccedd0785c0d2719dce` |
 | Divisors of six | Two readers checked the positive quotients, regrouping, all six sorting cases, charge bounds, truncated induction and final action. The stated external inputs are assumed | `6e2f2e01a0d4e2d6c4b2592074df26e35af5f55f216a0e20609b13e486f98c7e` |
+| Three sinks | Two readers checked the standard representation, comparison of multiplicities, monomial quotient, injection of orbits and revised cutoffs. Assumes the moduli formula, presentation and previous sorting result | `3b0f1ed0e69fba5c5f95c5e9f594ff6a7eabe4d4f89e29ca4834ee8714830222` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
