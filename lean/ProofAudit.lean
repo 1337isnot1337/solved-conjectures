@@ -18303,7 +18303,13 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `KomornikFeng.fengInput,
+    `KomornikFeng.gaps_tendsto_zero_iff,
+    `KomornikFeng.consecutive_gaps_tendsto_zero_iff,
+    `KomornikFeng.exists_enumeration_of_not_pisot,
+    `KomornikFeng.finite_of_separated,
+    `KomornikFeng.isPisot_of_finite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

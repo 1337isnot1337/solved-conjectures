@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of Feng’s theorem for the upper gap problem
+
+A new Lean module proves [the gap equivalence up to the square root of the alphabet size](results/komornik-upper-gaps/FORMALIZATION.md) with no assumed theorem. The full question remains open.
+
 ## 27 December 2026 — Completions of metric spaces
 
 Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) metrizable spaces with small inductive dimension 0 such that every completion contains a cube of any prescribed dimension. No extra set-theoretic assumption is used. This answers [Kulesza’s question](https://doi.org/10.1016/B978-044452208-5/50067-3) from 2007. Mrówka had found such a space in 1997 under a large cardinal hypothesis. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) extends a construction of Wiman and Codex from open sets to countable intersections of open sets.
