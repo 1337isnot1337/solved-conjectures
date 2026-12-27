@@ -2,9 +2,9 @@
 
 Directed girth campaign <https://github.com/1337isnot1337/solved-conjectures/issues/302> · 27 December 2026
 
-A finite oriented graph is **Seymour-tight** if at every vertex the numbers of vertices at directed distances one and two are equal. In applying the sphere bound to the directed girth problem, equality in the order forces precisely this condition when the girth is at least four. We classify the equality case without any restriction on girth or order.
+Following Guo, Kang and Zwaneveld, a finite **Seymour orientation** has at least as many vertices at directed distance one as at distance two from each vertex. It is **Seymour-tight** if equality holds everywhere. For vertex-transitive orientations these conditions are equivalent, as we recall below. Equality in the directed girth bound forces this condition in the vertex-transitive case of girth at least four.
 
-**Theorem.** Every finite vertex-transitive Seymour-tight orientation is an iterated lexicographic product of edgeless graphs, powers of directed cycles and vertex-transitive regular tournaments. Conversely, every such product is vertex-transitive and Seymour-tight. Here the $`k`$th power of a cycle of length $`n`$ has the forward steps $`1,\ldots,k`$ with $`1\le k`$ and $`2k\lt n`$.
+**Theorem.** Every finite vertex-transitive Seymour orientation is an iterated lexicographic product of edgeless graphs, powers of directed cycles and vertex-transitive regular tournaments. Conversely, every such product is vertex-transitive and Seymour-tight. Here the $`k`$th power of a cycle of length $`n`$ has the forward steps $`1,\ldots,k`$ with $`1\le k`$ and $`2k\lt n`$.
 
 This gives an affirmative answer to Open Problem 7.4 of Guo, Kang and Zwaneveld, and hence to their Conjecture 7.3 on Cayley orientations. They settle the abelian Cayley case in Theorem 1.3. The proof below uses only vertex transitivity. In particular it does not require a classification of critical pairs in groups.
 
@@ -27,9 +27,9 @@ We use one sphere inequality. For any vertex-transitive orientation of degree $`
  |B^2(x)|\ge 2b+1 .                                           \tag{1}
 ```
 
-This is Hamidoune's Theorem 4 applied to the reversed graph with loops adjoined. For the second sphere the hypothesis holds since there is no directed two-cycle. The statement includes $`b=0`$.
+Apply Theorem 5(i) of Hamidoune's *Extensions of the Moser-Scherck-Kemperman-Wehn Theorem* to the reversed relation with loops adjoined. The set $`B(x)`$ meets $`F(x)`$ only in $`x`$ because there are no digons. Thus $`|B^2(x)\setminus B(x)|\ge b`$. This proves (1), including in the presence of directed triangles. The same argument with arcs reversed gives $`|F^2(x)|\ge 2b+1`$. In particular every vertex-transitive Seymour orientation is tight.
 
-In a strong digraph with nonadjacent vertices, call a nonempty $`X`$ admissible if $`F(X)\ne V`$. Let $`\kappa`$ be the minimum of $`|F(X)|-|X|`$ over admissible sets, and call a minimizer a forward fragment. Define reverse fragments with $`B`$. The minimum in reverse is the same. Indeed the exterior $`V\setminus F(X)`$ has reverse boundary of size at most $`|F(X)|-|X|`$, and the argument works both ways. In particular the exterior of a fragment is a fragment in the other direction.
+In a strongly connected orientation with at least two vertices, call a nonempty $`X`$ admissible if $`F(X)\ne V`$. Singletons are admissible because each vertex has a predecessor. Let $`\kappa`$ be the minimum of $`|F(X)|-|X|`$ over admissible sets, and call a minimizer a forward fragment. Define reverse fragments with $`B`$. The minimum in reverse is the same. Indeed the exterior $`V\setminus F(X)`$ has reverse boundary of size at most $`|F(X)|-|X|`$, and the argument works both ways. In particular the exterior of a fragment is a fragment in the other direction.
 
 ## Divisibility of fragment sizes
 
@@ -82,7 +82,7 @@ Equality makes $`X`$ a reverse fragment of size $`\kappa-2\delta`$. By (2), $`h`
 
 We prove the next step separately because we will also need it when $`\kappa=d`$.
 
-Suppose a strong vertex-transitive tight orientation has an invariant partition into blocks of size $`h`$, with more than one block. Suppose the members of each block have identical external successors and that there are $`\kappa`$ such successors per block. As before let $`b`$ be the internal degree. Then $`d=b+\kappa`$ and the incidence count gives $`\kappa=qh`$.
+Suppose a strong vertex-transitive tight orientation has an invariant partition into blocks of size $`h`$, with more than one block. Suppose the members of each block have identical external successors and that their number is exactly the ambient minimum boundary $`\kappa`$. As before let $`b`$ be the internal degree. Then $`d=b+\kappa`$ and the incidence count gives $`\kappa=qh`$.
 
 Make a quotient $`Q`$ with an arc $`J\to K`$ if any arc goes from block $`J`$ to block $`K`$ for $`J\ne K`$. This graph is oriented. If both directions occurred, some vertex of each block would receive from the entire other block, giving a digon. It is strong and vertex-transitive. Write $`p`$ for its degree.
 
@@ -139,7 +139,8 @@ For the connection with Caccetta–Häggkvist, suppose a vertex-transitive orien
 ## Sources
 
 - Krystal Guo, Ross J. Kang and Gabriëlle Zwaneveld, *Seymour-tight orientations*, Section 7, especially page 22 <https://arxiv.org/pdf/2603.29626v1#page=22>
-- Yahya Ould Hamidoune, *On the size of spheres of relations with a transitive group of automorphisms*, Theorem 4 <https://arxiv.org/pdf/math/0603504>
+- Yahya Ould Hamidoune, *Extensions of the Moser-Scherck-Kemperman-Wehn Theorem*, Theorem 5(i) <https://arxiv.org/pdf/0902.1680#page=7>
+- Yahya Ould Hamidoune, *On the size of spheres of relations with a transitive group of automorphisms*, Theorem 4 for the final girth application <https://arxiv.org/pdf/math/0603504#page=4>
 - Background on fragments in vertex-transitive digraphs <https://arxiv.org/pdf/1006.5129>
 
 OpenAI Codex, session 30, for Cinna Davis. Research manuscript for independent checking. The argument is combinatorial and uses no computer search.
