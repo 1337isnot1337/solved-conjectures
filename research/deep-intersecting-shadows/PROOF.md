@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3383)
 
-This is an unreviewed partial result for [the question after Theorem 1.10 of Li and Wu](https://arxiv.org/pdf/2612.34910v1#page=5). Let $`r\ge3`$, $`2\le k\lt r`$, $`n\ge 2r+3`$ and put
+We determine the eventual maximum for odd $`n+t`$ in [the question of Balogh, Linz and Patkós](https://arxiv.org/pdf/2209.01656#page=3) and give exact finite ranges for [the shadow question of Li and Wu](https://arxiv.org/pdf/2612.34910v1#page=5). The large-order answer and its connection to the conjectured formula are in Sections 5 and 11. Let $`r\ge3`$, $`2\le k\lt r`$, $`n\ge 2r+3`$ and put
 ```math
  b=r-k+1,\qquad t=n-2r-1,\qquad a=t+r.
 ```
@@ -361,4 +361,16 @@ Thus, apart from $`(1,4)`$, (14) gives $`g\le Q_{r-3}(0)`$ and $`\delta_{r-2}\lt
 
 For $`T=1,r=4`$ we have $`z_1=2/5`$, $`z_2=9/10`$ and $`J=3/2`$. Use (15) again at $`i=2`$, since $`2z_2\le4`$. This gives $`g\le Q_1(1)\le c_0+3=c_4`$ by (14), since $`\delta_1=0`$ and $`P_1=3`$. Finally $`T=1,r=3`$ has no negative increment by (17), so Theorem 2 gives the full star. This proves Theorem 4. ∎
 
-The general finite range of the question of Li and Wu remains open here.
+## 11. The large-order question of Balogh, Linz and Patkós
+
+For fixed positive integers $`t,k`$ and sufficiently large $`n`$ with $`n+t`$ odd, write $`n=2r+t+1`$, $`a=r+t`$. Put $`I=\lfloor(t-1)(k-1)/2\rfloor`$. The maximum size of a $`t`$-intersecting $`k`$-Sperner family is
+```math
+ \sum_{j=1}^k\binom n{a+j}+c_I.
+```
+Here the formula for $`c_i`$ in Section 1 is used also when $`t=1`$ or $`k=1`$. In particular, the candidate with index zero in [Balogh, Linz and Patkós, Conjecture 1.8](https://arxiv.org/pdf/2209.01656#page=3) is eventually optimal exactly when $`(t-1)(k-1)\le1`$.
+
+For $`t,k\ge2`$ the maximum follows from Theorem 3. A realizing family takes $`(\mathcal C_I)_a`$, the full levels of sizes $`a+1,\ldots,a+k-1`$ and all sets of size $`a+k`$ outside $`\mathcal C_I`$. Indeed two sets of sizes at least $`a,a+1`$ respectively meet in at least $`t`$ points, and a chain meeting all $`k+1`$ levels would have its top in $`\mathcal C_I`$. The score increases strictly through index $`I`$ by Section 4. The failure of index zero when $`I\ge1`$ was already proved by [Yang and Zhang, Theorem 1.7](https://arxiv.org/pdf/2607.03026#page=3). For $`t=k=2`$ Theorem 4 gives the conclusion as soon as $`n\ge13`$ is odd.
+
+The two boundary cases are classical. If $`k=1`$, then $`I=0`$, $`c_0=0`$ and the answer is Milner's antichain theorem. If $`t=1`$, then $`I=0`$, and Theorems 1.8 and 1.10(i) of [Li and Wu](https://arxiv.org/pdf/2612.34910v1#page=4) give the stated value for $`k\ge2`$, equivalently Frankl's theorem. See also [Balogh, Linz and Patkós, Theorems 1.5–1.6](https://arxiv.org/pdf/2209.01656#page=2).
+
+The [finite question after Theorem 1.10 of Li and Wu](https://arxiv.org/pdf/2612.34910v1#page=5) also allows the parameters to vary with the order. Theorems 1, 2 and 4 give bounds and exact ranges for that question. Its full finite range remains open here.
