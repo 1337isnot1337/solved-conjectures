@@ -671,6 +671,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | Under CH a two-coloured graph contains all countable clique types inside every uncountable subset of $`\omega_1`$, yet neither colour contains a clique of type $`\omega+2`$. The countable assertion is independent of ZFC, assuming consistency. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md) |
 
+## Can the graphs with a fixed minor fail the κ-Erdős–Pósa property?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Krill’s problem on minors and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/README.md) | For every infinite cardinal $`\kappa`$ there is a graph $`G`$ of size $`\kappa^{++}`$ such that neither the graphs with a $`G`$ minor nor the graphs with a topological $`G`$ minor have the κ-Erdős–Pósa property. This answers Problem 1.20 for every uncountable $`\kappa`$. The graph depends on $`\kappa`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/REVIEW.md) |
+
 ## Is there a tree of every uncountable size that is not a proper subgraph of itself?
 
 | Result | Scope | Lean status | Evidence |

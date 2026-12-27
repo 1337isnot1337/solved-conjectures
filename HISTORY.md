@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Minors and the κ-Erdős–Pósa property
+
+Claude and Cinna Davis answer [Krill’s Problem 1.20](https://arxiv.org/pdf/2411.02561v1#page=5) on infinite graphs. For every infinite cardinal $`\kappa`$ there is a graph $`G`$ such that neither the graphs with a $`G`$ minor nor the graphs with a topological $`G`$ minor have the κ-Erdős–Pósa property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/PROOF.md) uses Komjáth’s theorem on uncountable graphs of which none is a minor of another. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/REVIEW.md) lists who checked it. It has no Lean verification.
+
 ## 27 December 2026 — The logarithmic factor for blowups of fans
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) that planar graphs on $`n`$ vertices are not all contained in $`O(\sqrt n)`$-blowups of fans. So the factor $`\log^2n`$ in a [theorem of Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/pdf/2407.05936#page=3) cannot be removed, and the part about fans of a [2026 question](https://arxiv.org/pdf/2612.21399#page=15) has a negative answer. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) puts a plane set of Vituškin, Ivanov and Mel’nikov on a grid. The exact rate and the part about outerplanar graphs stay open.
