@@ -566,6 +566,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | For every digit law the entropy dimension survives bad approximation. A specified approximation constant has a sharp first-order cost. With bounded digit-count errors a Brownian eigenvalue gives a second cost. The proof also treats self-similar sets of full affine span under the open set condition. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) · [Fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) · [Joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) · [Local covers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) |
 
+## Algom’s question on Rajchman measures in Pisot bases
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Algom’s question on Rajchman measures in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/README.md) | Non-atomic Rajchman self-similar probabilities give the product of the greedy invariant laws in any fixed list of distinct Pisot bases. These are exactly the bases valid for every such probability. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md) · [Converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) |
+
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
 | Result | Scope | Lean status | Evidence |
