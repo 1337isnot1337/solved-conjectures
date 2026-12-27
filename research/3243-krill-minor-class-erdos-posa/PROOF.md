@@ -8,7 +8,7 @@ Graphs are simple and undirected. A graph $`G`$ is a *minor* of a graph $`\Gamma
 
 Let $`\kappa`$ be an infinite cardinal. A class $`\mathcal G`$ of graphs has the *$`\kappa`$-EPP* if every graph $`\Gamma`$ either contains $`\kappa`$ disjoint subgraphs that are in $`\mathcal G`$, or has a set $`X`$ of fewer than $`\kappa`$ vertices such that $`\Gamma-X`$ has no subgraph in $`\mathcal G`$. It has the *EPP* if there is $`f:\mathbb N\to\mathbb N`$ such that for all $`k\in\mathbb N`$ every graph $`\Gamma`$ contains $`k`$ disjoint subgraphs that are in $`\mathcal G`$, or has a set $`X`$ of at most $`f(k)`$ vertices such that $`\Gamma-X`$ has no subgraph in $`\mathcal G`$.
 
-Problem 1.20 asks whether there are an uncountable cardinal $`\kappa`$ and a graph $`G`$ such that $`\mathcal T(G)`$ or $`\mathcal M(G)`$ does not have the $`\kappa`$-EPP, and whether such a graph exists for every uncountable $`\kappa`$. Both answers are yes, with the same graph for $`\mathcal T`$ and $`\mathcal M`$.
+Problem 1.20 asks whether there are an uncountable cardinal $`\kappa`$ and a graph $`G`$ such that $`\mathcal T(G)`$ or $`\mathcal M(G)`$ does not have the $`\kappa`$-EPP, and whether such a graph exists for every uncountable $`\kappa`$. Both answers are yes, with the same graph for $`\mathcal T`$ and $`\mathcal M`$. The graph depends on $`\kappa`$.
 
 **Theorem.** For every infinite cardinal $`\kappa`$ there are graphs $`G`$ and $`\Gamma`$ such that
 
@@ -37,7 +37,7 @@ Apply the operation $`A\mapsto A^+`$ twice to each graph in Komjáth's theorem. 
 
 Let $`\lambda=\kappa^+`$ and $`\mu=\lambda^+`$.
 
-*The core $`H`$.* Let $`P`$ be a set of size $`\lambda`$, let $`[P]^2`$ be the set of its two-element subsets, and let $`L=P\cup[P]^2`$. Partition $`P`$ into sets $`S_\alpha`$ $`(\alpha\lt\kappa)`$ of size $`\lambda`$. The vertices of $`H`$ are the elements of $`L`$ and further vertices $`t_\alpha`$ $`(\alpha\lt\kappa)`$. The edges are
+*The core $`H`$.* Let $`P`$ be a set of size $`\lambda`$, let $`[P]^2`$ be the set of its two-element subsets, and let $`L=P\cup[P]^2`$. We choose $`P`$ disjoint from $`[P]^2`$. Partition $`P`$ into sets $`S_\alpha`$ $`(\alpha\lt\kappa)`$ of size $`\lambda`$. The vertices of $`H`$ are the elements of $`L`$ and further vertices $`t_\alpha`$ $`(\alpha\lt\kappa)`$. The edges are
 
 - $`p\{p,q\}`$ for all distinct $`p,q\in P`$, and
 - $`t_\alpha p`$ for all $`\alpha\lt\kappa`$ and $`p\in S_\alpha`$.
@@ -95,7 +95,7 @@ This proves (∗) and the theorem. ∎
 ## 5. Remarks
 
 - The proof works in ZFC. For $`\kappa=\aleph_0`$ there are simpler examples, such as the ray.
-- The graph $`G`$ has size $`\kappa^{++}`$. If $`\kappa`$ is uncountable and $`|G|\lt\kappa`$, then $`\mathcal T(G)`$ and $`\mathcal M(G)`$ do have the $`\kappa`$-EPP. Every graph in one of these classes has a subgraph in the class of size at most $`\max(|G|,\aleph_0)\lt\kappa`$, and disjoint ones can be chosen one after another. We do not know whether there are examples of size $`\kappa`$ or $`\kappa^+`$ for every uncountable $`\kappa`$. Problem 1.20 does not ask for this.
+- The graph $`G`$ has size $`\kappa^{++}`$. If $`\kappa`$ is uncountable and $`|G|\lt\kappa`$, then $`\mathcal T(G)`$ and $`\mathcal M(G)`$ do have the $`\kappa`$-EPP. Every graph in one of these classes has a subgraph in the class of size at most $`\max(|G|,\aleph_0)\lt\kappa`$, and disjoint ones can be chosen one after another. We did not optimize the size of $`G`$, and Problem 1.20 does not ask for it.
 - Krill's Corollary 1.19 states that $`\mathcal T(T)`$ has the $`\kappa`$-EPP for every tree $`T`$ and every uncountable $`\kappa`$. So $`G`$ cannot be replaced by a tree in the part about $`\mathcal T(G)`$.
 
 ## 6. Earlier work
