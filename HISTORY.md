@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Characters that vanish along an ideal
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/characters-vanishing-along-ideals/README.md) a [question of Zhong, Tang and Zhao](https://arxiv.org/pdf/2612.37061#page=11). There is an analytic P-ideal along which nonzero characters can tend to zero at every point, on every infinite compact abelian group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/characters-vanishing-along-ideals/PROOF.md) defines the ideal by chromatic numbers of graphs. It also shows that this cannot happen for ideals from non-pathological submeasures.
+
 ## 27 December 2026 — Optimal tree-decompositions for maximum degree four
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) a [question of Hendrey and Wood](https://arxiv.org/pdf/2511.22196#page=23). Every graph of maximum degree at most $`4`$ has an optimal tree-decomposition in which all bags have treewidth at most $`4`$, and this is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) uses a local exchange around a vertex with three neighbours in a bag.

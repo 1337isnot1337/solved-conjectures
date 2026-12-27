@@ -985,6 +985,7 @@ STATUS_LABEL_SLUGS = {
     "Chern–Fu–Lin’s three-statistic equidistribution conjecture": "chern-fu-lin-three-statistic",
     "Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture": "gawron-miska-ulas-thue-morse-sign-density",
     "Fan–Tringali’s power-monoid length-set conjecture": "fan-tringali-power-monoid-lengths",
+    "Zhong–Tang–Zhao on characters that vanish along an ideal": "characters-vanishing-along-ideals",
     "Sokal’s little Domb and Domb conjectures": "sokal-domb",
     "Sokal’s Apéry moment threshold": "sokal-apery-moment-threshold",
     "Burstein’s descent-top shape-Wilf conjecture": "burstein-descent-top-shape-wilf",

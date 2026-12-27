@@ -1,5 +1,9 @@
 # Verification
 
+## Zhong–Tang–Zhao on characters that vanish along an ideal
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/characters-vanishing-along-ideals/PROOF.md) is written and uses Solecki’s representation of analytic P-ideals by submeasures. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/characters-vanishing-along-ideals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Hendrey–Wood on optimal tree-decompositions for maximum degree four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
