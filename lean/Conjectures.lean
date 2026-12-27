@@ -2706,3 +2706,4 @@ import Conjectures.Erdos177EntropyNecessity
 import Conjectures.ErdosHananiSignedCesaro
 import Conjectures.KomornikSquarePisot
 import Conjectures.Erdos509QuadraticPowerMaps
+import Conjectures.ConfortiCornuejolsRankThree

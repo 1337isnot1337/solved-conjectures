@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the rank-three Conforti–Cornuéjols reduction
+
+A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
+
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.

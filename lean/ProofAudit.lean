@@ -18261,7 +18261,12 @@ run_cmd do
     `Erdos509QuadraticPowerMaps.diskCost_preimage_pow_le,
     `Erdos509QuadraticPowerMaps.hasDiskCover_quadratic_composition,
     `Erdos509QuadraticPowerMaps.exists_quadratic_composition_sharp,
-    `Erdos509QuadraticPowerMaps.isGreatest_diskCost_quadratic_composition]
+    `Erdos509QuadraticPowerMaps.isGreatest_diskCost_quadratic_composition,
+    `ConfortiCornuejolsRankThree.exists_witness_of_not_mfmc,
+    `ConfortiCornuejolsRankThree.IsWitness.bounds,
+    `ConfortiCornuejolsRankThree.mfmc_of_triple_cover,
+    `ConfortiCornuejolsRankThree.mfmc_of_link_matching_le_three,
+    `ConfortiCornuejolsRankThree.mfmc_of_card_le_fifteen]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
