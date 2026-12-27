@@ -2,7 +2,7 @@
 
 **Theorem.** In every finite tree other than $K_2$, one choice of vertex signs makes **all** adjacency eigenvalues with rational square main simultaneously. In particular the switching conjecture holds for every tree whose eigenvalues all have integral squares, including all integral trees. No diameter bound is needed.
 
-The other eigenvalues can be arbitrary. This is a partial answer to [Akbari, Kumar, Mohar and Pragada, Problem 1.6](https://arxiv.org/pdf/2609.27046#page=4) and [issue #306](https://github.com/1337isnot1337/solved-conjectures/issues/306). A [second criterion](#a-consequence-for-the-other-eigenvalues) below sometimes covers the remaining eigenvalues as well.
+The other eigenvalues can be arbitrary. This is a partial answer to [Akbari, Kumar, Mohar and Pragada, Problem 1.6](https://arxiv.org/pdf/2609.27046#page=5) and [issue #306](https://github.com/1337isnot1337/solved-conjectures/issues/306). A [second criterion](#a-consequence-for-the-other-eigenvalues) below sometimes covers the remaining eigenvalues as well.
 
 ## Groups and a support bound
 
