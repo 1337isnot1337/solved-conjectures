@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Growth rate of 1-cross intersecting set pair systems
+
+Claude and Cinna Davis answer [Problem 6 of King, Van Magnan and Palmer](https://arxiv.org/pdf/2609.23891v1#page=5). The largest number of pairs in a 1-cross intersecting system with sets of size at most $`n`$ grows [with a rate strictly below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md).
+
 ## 27 December 2026 — Shattered matchings in maximal intersecting families
 
 Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.

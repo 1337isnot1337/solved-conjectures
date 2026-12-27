@@ -1822,6 +1822,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | A primitive linear relation on the allowed nonzero entries gives symmetric zero-diagonal matrices of every order $`n`$ and rank $`O_L(\sqrt n)`$, over every field. This excludes growth strictly between linear and quadratic. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) |
 
+## Growth rate of 1-cross intersecting set pair systems
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [King–Van Magnan–Palmer on 1-cross intersecting set pair systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/README.md) | There is an absolute constant $`\varepsilon\gt0`$ such that a 1-cross intersecting set pair system with sets of size at most $`a`$ and $`b`$ has at most $`e^{(1-\varepsilon)\sqrt{ab}}`$ pairs. So the limit of $`m(n,n,1)^{1/n}`$ is smaller than $`e`$. The value of the limit stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/REVIEW.md) · [Finite check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/check_matrices.py) |
+
 ## Shattered matchings in maximal intersecting families
 
 | Problem | Result | Formalization | Evidence |
