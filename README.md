@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 433 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 92 none
+**Lean proofs of the 433 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 91 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -139,7 +139,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **145.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ✅ | **337.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
 | **146.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ✅ | **338.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | ✅ |
 | **147.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ✅ | **339.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ✅ |
-| **148.** [Kaul–Reiniger graph packing questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) | ⬜ | **340.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
+| **148.** [Kaul–Reiniger graph packing questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) | ✅ | **340.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
 | **149.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **341.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
 | **150.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **342.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
 | **151.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **343.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |

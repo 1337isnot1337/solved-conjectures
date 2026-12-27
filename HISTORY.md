@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proofs for the Kaul–Reiniger questions
+
+New Lean modules prove the [degree-sum, forest, leaf and truncation results](results/kaul-reiniger-graph-packing/FORMALIZATION.md).
+
 ## 27 December 2026 — Gorenstein Hilbert functions
 
 [Zanello’s Gorenstein Interval Conjecture](https://arxiv.org/pdf/0705.0806v2#page=3) is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md). The [transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) carries gaps from ordinary level Hilbert functions to symmetric pairs of Gorenstein entries. The gaps can be arbitrarily long in every socle degree [from 14 on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md).
