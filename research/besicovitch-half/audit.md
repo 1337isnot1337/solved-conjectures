@@ -76,3 +76,33 @@ Reviewed SHA-256 digests
 620e00a5b82d40d6adbdcbb36596a5c60e23dd40a51a3f3a509b63eb7358861e  transfer.md
 dd1eea52e92fc21d7d6eca10fd2ae281ef9eae5a6c53e2809b002e0bf478fc4f  bands.md
 ```
+
+## Further quantitative check on 27 December 2026
+
+**Research result.** The infimum of sufficient thresholds is strictly less than $`0.6825`$. Consequently lower density at least $`0.6825`$ almost everywhere suffices for countable rectifiability of a Borel subset of the plane of finite Hausdorff length. The proof combines the [published tests](https://github.com/1337isnot1337/solved-conjectures/blob/718ee3f30f088f2b516750fc74ff1367caced4ae/results/besicovitch-half/PROOF.md), the first part of [the transfer note](https://github.com/1337isnot1337/solved-conjectures/blob/b966f62c4f1c585e20e3154ce2a2b317d333e4ee/research/besicovitch-half/transfer.md), and [two additional tests](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/repairs.md). The conjectured half remains open.
+
+From any directory inside a checkout of this revision, with Python 3.11 or later, run
+
+```sh
+python3 -I -B "$(git rev-parse --show-toplevel)/research/besicovitch-half/fastcap.py"
+```
+
+The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/fastcap.py) reads a [list of hints](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/hint-receipt.txt) in the same directory. A row begins with the ordinal of a local search trial. The first digit of the following word selects the colour, the rest select packing attempts in traversal order. Zero skips an attempt. Digits 1 through 5 select masks 13, 8, 9, 0 and 4 respectively, where bit $`i`$ removes point $`i`$. A missing row skips that trial. No digit can certify a box. The checker recomputes the proposed radii and verifies the diameter, disjointness and mass inequalities in integers. It needs no compiler or additional packages.
+
+The final line of the replay was
+
+```text
+136500000 100000000 Counter({'visited': 139522, 'marked': 25271, 'indexed': 18441, 'split': 14415, 'other': 6150, 'four': 4114, 'trials': 1526, 'empty': 932, 'nearby': 439, 'depth': 63})
+```
+
+The two orientations start separate binary subdivisions. Their 69,762 leaves include 18,441 exclusions using the realized diameter and 439 using the extra pair of points. Every undecided box splits again, with a hard error if this cannot be done. The unaccelerated search was interrupted at its time budget during exploration. Its first progress report at 10,000 boxes agreed with the accelerated one. A local C++ implementation of the assignment step supplied search hints for this replay. It has no role in the verification. A separate exploratory C++ subdivision with slightly different tests closed 139,998 boxes. The conclusion above uses the Python replay.
+
+Another Codex reader checked the written argument, the index and radius bounds, the local subdivisions, the test of each candidate packing and the subsequent diff that enabled hint selection. The reader found no gap. This was written review assuming the earlier setup. The computations were run by the author. There is no Lean proof or outside referee report. A further literature check on 27 December used the numerical thresholds, the problem name, the authors of the earlier bounds, Palomar and Hexagon. The closest outside result found was still [Lin's](https://github.com/CoolRmal/Besicovitchs-1-2/tree/8b0e98aa712374c96da7e619624f5b36ed8d5fd3). See the earlier audit above for coverage and access limits.
+
+SHA-256 digests of the written tests, the checker and its input
+
+```text
+c34cd33c3be4903b422ba05301bd6d3e706248bc3fd79cfafeabcfe68697ab20  repairs.md
+fde62fc864d1b92121e7b29462827b367ad052aa450400c05e9026b52c0ccfaf  fastcap.py
+277ce27e8d9e3a14cf7b667476620de572b2260f925cf5cfcd616421cd4489f5  hint-receipt.txt
+```
