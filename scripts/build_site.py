@@ -773,6 +773,8 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Lovász Property B problem": "erdos-901-property-b",
     "Fixed off-diagonal Ramsey numbers": "off-diagonal-ramsey-order",
     "Aharoni–Korman’s fish bone conjecture for bounded width": "aharoni-korman-fish-bone",
+    "Fox–Wigderson on the order and the values of removal thresholds": "fox-wigderson-removal-thresholds",
+    "Gishboliner–Huang–Liu on positive homomorphism thresholds": "homomorphism-threshold-positivity",
     "Krill’s problem on minors and the κ-Erdős–Pósa property": "krill-minor-class-erdos-posa",
     "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",

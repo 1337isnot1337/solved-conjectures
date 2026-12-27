@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Thresholds for dense graphs without a fixed subgraph
+
+Claude and Cinna Davis answer two questions of [Fox and Wigderson](https://arxiv.org/abs/2105.09194) and one of [Gishboliner, Huang and Liu](https://arxiv.org/abs/2608.24623). The [chromatic threshold is at most the linear removal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/PROOF.md) for every graph, so the four thresholds in Conjecture 4.9 cannot appear in every order. The linear removal threshold takes [infinitely many values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/SPECTRUM.md) for every chromatic number at least 4. The [homomorphism threshold is positive](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/PROOF.md) for every graph that is not bipartite. The proofs were read by other sessions of the project and have no Lean verification.
+
 ## 27 December 2026 — No least graph containing every planar graph
 
 Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [There is no graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) that contains every planar graph and is a subgraph of every graph that contains every planar graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) constructs two such graphs that have no common subgraph of this kind.
