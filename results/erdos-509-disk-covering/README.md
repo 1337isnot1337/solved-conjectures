@@ -2,7 +2,7 @@
 
 **Partial result.** [Erdős 509](https://www.erdosproblems.com/509) asks whether the set $`\{z:|P(z)|\le1\}`$ of every monic nonconstant complex polynomial admits a finite disk cover of total radius at most two. [Leo Gao’s general solution](https://github.com/Leo66Gao/erdos509-palomar/tree/54ebacfd169df0bb6e1002b40183d8d706f95416) gives at most $`n`$ closed disks of positive radii for degree $`n\ge1`$. His [registered Lean port](https://data.palomar-registry.org/entries/PALOMAR-2026-12-19-000181-v1.json) includes optimality of two. The results here give separate estimates for special families.
 
-**Lean status:** none. Written proofs with author checks. No independent review. The [rational tests](check_power_maps.py) check finite instances of the construction. [Sources and proof audit](POWER-AUDIT.md) · [Issue #839](https://github.com/1337isnot1337/solved-conjectures/issues/839)
+**Lean status:** partial. The inverse-image bound and the sharp bound for compositions of monic quadratics have a [Lean proof](FORMALIZATION.md) using only the standard axioms. Written proofs with author checks. No independent review. The [rational tests](check_power_maps.py) check finite instances of the construction. [Sources and proof audit](POWER-AUDIT.md) · [Issue #839](https://github.com/1337isnot1337/solved-conjectures/issues/839)
 
 ## Two connected components
 
