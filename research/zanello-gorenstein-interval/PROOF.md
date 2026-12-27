@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026
 
-[Zanello’s Gorenstein Interval Conjecture, Conjecture 1.1(ii)](https://arxiv.org/pdf/0705.0806#page=3), asks whether two Gorenstein Hilbert functions that agree outside a symmetric pair of entries admit every intermediate value at that pair. We give a counterexample in socle degree 16, at degrees 5 and 11.
+[Zanello’s Gorenstein Interval Conjecture, Conjecture 1.1(ii)](https://arxiv.org/pdf/0705.0806#page=3), asks whether two Gorenstein Hilbert functions that agree outside a symmetric pair of entries admit every intermediate value at that pair. We give a counterexample in socle degree 15 at degrees 5 and 10. In every socle degree at least 15 the number of consecutive missing values can be arbitrarily large.
 
 The point of the construction is that an ordinary level Hilbert function can be recovered from **any** Gorenstein realization of a specified vector. A construction in just the forward direction would leave open the possibility that an unrelated Gorenstein algebra fills the gap.
 
@@ -10,9 +10,9 @@ The point of the construction is that an ordinary level Hilbert function can be 
 
 Work over a field $`K`$ of characteristic zero. All algebras are standard graded and Artinian. An algebra is level of socle degree $`e`$ and type $`t`$ if its socle, the annihilator of the positive-degree ideal, is precisely its degree-$`e`$ part of dimension $`t`$. Type one is the Gorenstein case. The Hilbert function lists the dimensions of the graded pieces starting at degree zero.
 
-Fix $`e\ge2`$, $`r\ge3`$ and $`t\ge1`$. Write
+Fix $`e\ge2`$, $`r\ge3`$, $`t\ge1`$ and $`d\ge2e+7`$. Write
 ```math
- k=r+t+1,\qquad c=e+5,\qquad d=2e+8,\qquad D=d-1.
+ k=r+t+1,\qquad c=d-e-3,\qquad D=d-1.
 ```
 Let $`S`$ be the polynomial ring in the $`k`$ variables
 ```math
@@ -37,7 +37,7 @@ Let $`v=(1,v_1,\ldots,v_{e-1},t)`$ be a vector of positive integers with $`v_1\l
  a_{3+j}=a_{d-3-j}=v_j\quad(0\le j\le e),
  \qquad a_l=0\ \text{elsewhere}.
 ```
-The two copies stop on either side of the middle degree $`e+4`$.
+The first copy ends at $`3+e`$ and the reflected copy starts at $`c\ge4+e`$.
 
 **Transfer theorem.** The symmetric vector
 ```math
@@ -46,11 +46,15 @@ The two copies stop on either side of the middle degree $`e+4`$.
 ```
 is a Gorenstein Hilbert function over $`K`$ if and only if $`v`$ is a level Hilbert function over $`K`$.
 
-**Counterexample.** Take $`e=4`$, $`t=2`$ and $`r=15`$. The [quartic pencil theorem for ordinary level functions](https://github.com/1337isnot1337/solved-conjectures/blob/4af3aba901e0a18bd0e970805d8f43f856b88535/research/zanello-level-interval/PROOF.md) gives realizations of
+**Counterexample.** Take $`d=15`$, $`e=4`$, $`t=2`$ and $`r=15`$. The [quartic pencil theorem for ordinary level functions](https://github.com/1337isnot1337/solved-conjectures/blob/4af3aba901e0a18bd0e970805d8f43f856b88535/research/zanello-level-interval/PROOF.md) gives realizations of
 ```math
  (1,15,16,12,2),\qquad (1,15,18,12,2)
 ```
-and excludes $`(1,15,17,12,2)`$. Applying (3) to these three vectors gives the asserted gap. Everything except $`h_5=h_{11}`$ stays fixed. The level theorem is the input about quartics. The proof below gives the transfer.
+and excludes $`(1,15,17,12,2)`$. Applying (3) to these three vectors gives the asserted gap. Everything except $`h_5=h_{10}`$ stays fixed.
+
+**Unbounded gaps.** More generally fix any $`d\ge15`$ and any desired number $`m\ge1`$ of missing values. By [the quartic gap theorem](https://github.com/1337isnot1337/solved-conjectures/blob/fcac35663ae4715eae0f39381be37941df93fa5b/research/zanello-level-interval/GAPS.md) there are level vectors of socle degree four and type $`m+1`$ agreeing except at degree two and leaving $`m`$ consecutive unattainable values there. Take $`r`$ at least three and at least their common first positive entry. Applying (3) with $`e=4`$ shows that all those missing values, translated by $`C_5+C_{d-5}`$, remain impossible at degrees $`5,d-5`$. Both endpoints occur.
+
+We prove the transfer next. The two results about quartics are used only for these applications.
 
 ## 2. The coefficient ring
 
@@ -62,9 +66,9 @@ Set $`b_l=C_l-C_{l-1}`$ for $`0\le l\le D`$, using $`C_{-1}=0`$. These count the
 ```math
  x^2 y_t^{c-3} u_r^{D-c+1}.
 ```
-It has more than two factors other than $`u_2`$. Removing this last term does not remove any quadratic divisor, since every allowed quadric extends using $`u_2`$. Also $`q>b_2`$.
+It has more than two factors other than $`u_2`$. Removing this last term does not remove any quadratic divisor, since every allowed quadric extends using $`u_2`$. This also gives $`q\gt b_2`$. By telescoping, $`C_l=\sum_{a=0}^l b_a`$.
 
-Now let $`A`$ realize (3). Its first two positive entries are
+Now let $`A`$ realize (3) over the given characteristic-zero field. Its first two positive entries are
 ```math
  h_1=M+k,\qquad h_2=C_{D-1}+C_2,\qquad h_1-h_2=q-b_2.
  \tag{4}
@@ -100,12 +104,16 @@ Indeed a nonzero product with $`W`$ can be multiplied further to reach the socle
 ```
 This argument applies whenever (5) holds.
 
-In the middle, $`a_{e+4}=0`$. Since $`e+4=c-1`$, formula (7) says $`P`$ vanishes on all products of two elements of $`g S_{e+1}`$. Products of two degree-$`e+1`$ forms span $`S_{2e+2}`$, so
+For $`0\le j\le e`$ the left input in (7) at $`l=3+j`$ is $`g S_j`$. On the right we have
 ```math
- P(g^2 S_{d-6})=0.
+ I_{d-3-j}=I_{c+e-j}= I_c S_{e-j}
  \tag{8}
 ```
-Define degree-$`e`$ functionals on $`S`$ by $`F_\nu(s)=P(gp_\nu s)`$. For $`0\le j\le e`$ the left input of (7) at $`l=3+j`$ is $`g S_j`$. The other input has degree $`c+e-j`$. By (6) and (8) only its terms $`p_\nu S_{e-j}`$ contribute. Consequently
+by (6). Thus a single space of degree-$`e`$ functionals controls all these pairings. Take
+```math
+ \mathcal F=\{F_p:p\in I_c\},\qquad F_p(s)=P(gps)\quad(s\in S_e).
+```
+Taking $`j=e`$ in (7) shows $`\dim\mathcal F=v_e=t`$, since multiplication by $`g`$ identifies $`S_e`$ with $`I_{3+e}`$. Choose a basis $`F_1,\ldots,F_t`$ of $`\mathcal F`$. At general $`j`$, an element $`gs`$ of $`g S_j`$ pairs to zero against (8) precisely when all $`F_\nu`$ vanish on $`s S_{e-j}`$. Hence
 ```math
  v_j=\operatorname{rank}\left(
  S_j\longrightarrow \bigoplus_{\nu=1}^t (S_{e-j})^\vee,\quad
@@ -113,7 +121,6 @@ Define degree-$`e`$ functionals on $`S`$ by $`F_\nu(s)=P(gp_\nu s)`$. For $`0\le
  \right).
  \tag{9}
 ```
-In particular $`v_e=t`$ says the $`F_\nu`$ are independent.
 
 The kernels in (9), together with everything in degrees above $`e`$, form a homogeneous ideal. The quotient is level, since any nonzero class in degree $`j\lt e`$ has a nonzero product into degree $`e`$ by the definition of this kernel. Its Hilbert function is $`v`$. This proves necessity.
 
@@ -128,10 +135,10 @@ Take $`I^0`$ as in (1), with $`g=x^3`$ and $`p_\nu=x^2y_t^{c-3}y_\nu`$. Define $
  \text{ in the }u\text{ variables},
  \tag{10}
 ```
-and put $`P=0`$ on all other monomials. The lists for different $`\nu`$ are disjoint. In particular (8) holds, and $`P(gp_\nu s)=F_\nu(s)`$ on all of $`S_e`$.
+and put $`P=0`$ on all other monomials. The lists for different $`\nu`$ are disjoint. In particular $`P(gp_\nu s)=F_\nu(s)`$ on all of $`S_e`$. Also $`P`$ vanishes on $`g^2 S_{d-6}`$, since all terms there contain at least six copies of $`x`$. Thus the space $`\mathcal F`$ obtained from $`I^0_c`$ is exactly the span of the prescribed functionals.
 
 For every allowed monomial $`T`$ of degree $`D`$ introduce a new variable $`z_T`$. Extend $`P`$ to a degree-$`d`$ functional $`\Phi`$ on the enlarged ring by setting $`\Phi(z_T T)=1`$ and making it zero on every other degree-$`d`$ monomial that contains a new variable. Use the Gorenstein quotient defined by $`\Phi`$, killing in each degree the kernel of multiplication against the complementary degree followed by $`\Phi`$. As in (9), these kernels define an ideal and the quotient has perfect complementary pairings.
 
 The images of the $`z_T`$ span an $`M`$-dimensional square-zero subspace $`W`$, by pairing with the individual $`T`$. The annihilator of $`W`$ on $`S`$ in degrees through $`D`$ is exactly $`I^0`$. Indeed a monomial outside $`I^0`$ extends to an allowed $`T`$ by multiplying by a power of $`u_1`$. Pairing with this power times $`z_T`$ detects the coefficient of the original monomial alone. Every forbidden monomial pairs to zero. This also gives independence of the old degree-one generators modulo $`W`$. We have proved (5) in this construction.
 
-Apply (7) with the annihilator just computed. In degrees below three the rank is zero. Equations (8)–(10) give the prescribed ranks $`v_j`$ in degrees $`3+j`$ and zero in the middle. Symmetry gives the remaining entries. This proves (3) and the theorem.
+Apply (7) with the annihilator just computed. In degrees below three the rank is zero. Equations (8)–(10) give the prescribed ranks $`v_j`$ in degrees $`3+j`$. If $`3+e\lt l\lt c`$, both $`I^0_l`$ and $`I^0_{d-l}`$ consist entirely of multiples of $`g`$, so their pairing has rank zero. Symmetry gives the remaining entries. This proves (3) and the theorem.
