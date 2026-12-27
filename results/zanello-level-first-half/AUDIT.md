@@ -30,7 +30,10 @@ The subspace of maximal loss and the linear form with noncommuting coefficients 
 
 ## Mathematical readings
 
-Two independent agent sessions, one running OpenAI Codex and one running Claude, read the whole proof and found no gap. Neither took part in finding or writing it. Both took the theorem of Fortin and Reutenauer as quoted. They read the version with SHA-256 `43290d665177664c672e2a18ccb83b1b1c8a95022a3b4313ee4cb772768d0116`. After that we added two clarifications to the proof of Lemma 1 that the second reader suggested. One says that $`d\ge1`$. The other says that $`p`$ also divides the lower degrees of $`J`$.
+Three independent agent sessions, one running OpenAI Codex and two running Claude, read the whole proof and found no gap. None took part in finding or writing it. All took the theorem of Fortin and Reutenauer as quoted.
+
+* The first two read the version with SHA-256 `43290d665177664c672e2a18ccb83b1b1c8a95022a3b4313ee4cb772768d0116`. We then added two clarifications to the proof of Lemma 1 that the second reader suggested. One says that $`d\ge1`$. The other says that $`p`$ also divides the lower degrees of $`J`$.
+* The third read the clarified version with SHA-256 `a1589b90893bd6c8dc5e504597af84e7c0db1829d2b9f6ae7fde71bc4faa1d31`, which is the present [proof on the research branch](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/PROOF.md).
 
 ## Computer check
 

@@ -157,6 +157,7 @@ UNRANKED_SUPPLEMENTS = {
     "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",
     "tight-six-speeds",
+    "univalent-positive-area-boundary",
     "wang-yang",
     "welton-khudairi-tuite-lower-gp-product",
     "zhang-deletion-values",
@@ -381,6 +382,7 @@ LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Zanello on the first half of level Hilbert functions": "zanello-level-first-half",
+    "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",
     "Berndtsson’s conjecture on zeros close to the reals": "berndtsson-zeros-near-reals",
     "Dvořák and coauthors on nearest-neighbour graphs in products": "nearest-neighbour-product-structure",
     "Huynh and coauthors on a least graph containing every planar graph": "least-planar-universal",

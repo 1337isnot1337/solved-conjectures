@@ -4,6 +4,18 @@
 
 OpenAI Codex, Claude and Cinna Davis answer two parts of [Zanello’s Question 6](https://arxiv.org/pdf/2210.09447#page=7). [Every level Hilbert function in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/README.md) satisfies $`h_i\le h_j`$ for $`i\le j\le e-i`$, and its first differences through the middle count a set of monomials closed under divisors. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/PROOF.md) covers all types and all fields. It does not use the Lefschetz properties, from which these statements were known to follow.
 
+## 27 December 2026 — An earlier proof for Hayman–Lingham 6.19
+
+The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) for [Problem 6.19 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200) on 25 December 2026, two days before ours. We read it and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two.
+
+## 27 December 2026 — Earlier proof of the growth criteria for weak Lefschetz
+
+The growth criteria in our page on [weak Lefschetz in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) were not new. aadrianvv’s collection has them in [SMALL-RISE](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md), [EVEN-CENTER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/EVEN-CENTER.md) and [SPERNER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SPERNER.md), committed on 14 December 2026. Our search missed these files. The pages now credit them, and our proof stays as an independent later one. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) is not affected. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) compares the statements.
+
+## 27 December 2026 — Triangles stabbed by a flat of codimension two
+
+Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) the largest share of triangles that a $`(d-2)`$-flat can always meet. For every set of $`n`$ points in $`\mathbb R^d`$ some $`(d-2)`$-flat meets at least $`\frac1{24}\bigl(1-(2d-1)^{-2}\bigr)n^3-O(n^2)`$ of the triangles, by a [theorem](https://arxiv.org/abs/0804.4464) of Bukh, Matoušek and Nivasch from 2010. They suspected that this is sharp. It was known for the plane and, with the help of [analytical software](https://arxiv.org/abs/2001.00782), for lines in space. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/PROOF.md) shows it in every dimension. For points whose coordinates grow extremely fast, a flat can distinguish only $`2d-1`$ groups of points.
+
 ## 27 December 2026 — Zeros of bounded analytic functions close to the reals
 
 Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$, formulated with the normalisation of his density theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.
@@ -149,6 +161,8 @@ OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conj
 ## 27 December 2026 — A univalent series with a boundary curve of positive area
 
 Claude and Cinna Davis answer [Problem 6.19](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200). A univalent power series with absolutely summable coefficients can map the unit circle onto a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) grows a tree of thin channels whose Taylor coefficients cancel because of a product structure.
+
+**Corrected 27 December 2026.** This answer was not the first. An [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) was posted on 25 December 2026. The entry is no longer ranked.
 
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
