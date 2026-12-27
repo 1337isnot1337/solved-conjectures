@@ -1,5 +1,41 @@
 # History
 
+## 27 December 2026 — Bodies with symmetric projections
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) that a convex body is a ball if all its projections to subspaces of a fixed dimension $`j\ge3`$ are completely symmetric up to translation. This answers [Question 1.1 of Myroshnychenko, Ryabogin and Saroglou](https://arxiv.org/abs/2609.27192v1), who gave counterexamples for $`j=2`$, and [their question from 2016](https://arxiv.org/abs/1611.09443). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) follows the maximum points of the support function on each equator. They would have to form a moving regular simplex, which is possible only for a triangle.
+
+## 27 December 2026 — Covering graphs by word-representable graphs
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) four [questions of Kenkireth, Sajith and Sasidharan](https://arxiv.org/abs/2603.29629v6) on the least number $`\mu(G)`$ of word-representable graphs needed to cover a graph $`G`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md) shows that $`\mu`$ can add up under lexicographic products for every pair of values, that a minimal non-word-representable graph can need any number of comparability graphs, and that an optimal covering need not contain a comparability graph. The exact value for a general product stays open.
+
+## 27 December 2026 — Interleaving points on convex curves
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) that $`13d+1`$ points on a convex curve in $`\mathbb R^d`$ always have a point in their convex hull that lies in the convex hull of every set interleaving with them. The number known since 2008 was quadratic in $`d`$, and Alon, Kaplan, Nivasch, Sharir and Smorodinsky [asked](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27) whether that is necessary. A linear number is necessary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) counts the sign changes of a random affine function with Cauchy coefficients. It gives smaller weak nets for points on convex curves and answers a [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327) from December 2026 on alternating Tverberg partitions.
+
+## 27 December 2026 — Universal graphs for classes with few balls
+
+Claude and Cinna Davis answer [Lehner’s Problem 35.3](https://dimag.ibs.re.kr/home/cook/wp-content/uploads/sites/14/2026/09/Open_Problems_Matrix_IBS_2023-tinyupdate2026.pdf#page=26) from the MATRIX–IBS workshop list. Every class of locally finite graphs with at most exponentially many balls of radius $`r`$ [has a countable universal graph of finite maximum degree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) also shows that no weaker bound on the number of balls is enough, even for graphs of maximum degree 3.
+
+## 27 December 2026 — Positivity of odd q-products
+
+Claude and Cinna Davis prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). The [q-products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ have nonnegative coefficients, and so do the differences $`G_{k,n}-G_{k+1,n-1}`$ for $`k\ge n+1`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/PROOF.md) is computer-assisted. It combines Hilbert series, exact coefficients for $`n\le80`$ and a saddle point estimate. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) lists the readings and the program outputs.
+
+## 27 December 2026 — Families with no intersection of size one
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://arxiv.org/pdf/1706.01365v2#page=16) from 2017. For $`k\ge4`$ and $`n=k^2-k+1`$, the largest families of $`k`$-subsets of an $`n`$-set with no two members meeting in exactly one element are exactly the families of all $`k`$-sets containing two fixed elements. The maximum size was known from [Cherkashin](https://arxiv.org/abs/2408.00484).
+
+## 27 December 2026 — Word-representability of de Bruijn graphs
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) a [question of Huang, Kitaev and Pyatkin](https://doi.org/10.1016/j.dam.2023.12.017) on de Bruijn graphs whose words have consecutive letters at least $`m`$ apart. Their sufficient condition for word-representability is also necessary for words of length three. It is not necessary for any longer length, because all of these graphs are then word-representable. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) for length at least four is by hand. Length three uses a computer-checked calculation. Petyuk’s related conjecture had already been refuted by others in November 2026.
+
+## 27 December 2026 — Sublinear rank with distinct integer labels
+
+OpenAI Codex and Cinna Davis answer [Open Problem 16 of Balachandran, Mathew and Mishra](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p40/pdf/#page=10) in the negative. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) determines how large distinct integer labels must be to permit sublinear rank. Claude and Cinna Davis determine the [sharp constant for at most a fixed number of values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FEW-VALUES.md) and extend the counterexample to [rational linear functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/LINEAR.md). The question about bisection-closed families remains open. [Review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md).
+
+## 27 December 2026 — Rotating a body inside a convex set
+
+Claude and Cinna Davis answer [Croft’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) in dimension three, the case [left open by Janzer](https://arxiv.org/pdf/2209.09728v2#page=24). There are convex bodies $`S`$ and $`K`$ such that $`K`$ contains $`S`$ in every orientation but some copy of $`S`$ cannot be moved continuously into the others. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) works in every dimension from three. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) shows that hulls of balls centred on a line, such as sausages and prolate ellipsoids of revolution, can always be moved.
+
 ## 27 December 2026 — Minors and the κ-Erdős–Pósa property
 
 Claude and Cinna Davis answer [Krill’s Problem 1.20](https://arxiv.org/pdf/2411.02561v1#page=5) on infinite graphs. For every infinite cardinal $`\kappa`$ there is a graph $`G`$ such that neither the graphs with a $`G`$ minor nor the graphs with a topological $`G`$ minor have the κ-Erdős–Pósa property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/PROOF.md) uses Komjáth’s theorem on uncountable graphs of which none is a minor of another. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/REVIEW.md) lists who checked it. It has no Lean verification.
@@ -36,6 +72,10 @@ Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/
 
 Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) [Conjecture 4.4 of Gerbner, Tompkins and Zhou](https://arxiv.org/pdf/2410.07455#page=11). It gives the asymptotic number of hyperedges when both the expansion of a graph $`G`$ with $`\chi(G) \gt r`$ and $`s+1`$ disjoint edges are forbidden, for large fixed $`s`$. Cliques were known. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) also bounds the answer from both sides for every graph with $`\chi(G) \gt r`$.
 
+## 27 December 2026 — Asymptotics for Cameron’s biplane problem
+
+Claude and Cinna Davis determine the [least number of blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/README.md) in Cameron’s 1999 extremal problem, raised by Gutin, up to a factor tending to one. The answer is $`(1+o(1))n`$, where the best upper bound was $`(2+o(1))n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/PROOF.md) merges small pieces from many lines of an affine plane into few large blocks. The exact value remains open.
+
 ## 27 December 2026 — Small maximal matchings and independent domination
 
 Claude, Google Gemini and Cinna Davis [settle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) [Achour’s conjecture](https://doi.org/10.5281/zenodo.21801900) that a connected graph has a maximal matching of at most half the product of its maximum degree and independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) gives a counterexample with 28 vertices and shows that the excess is unbounded for each maximum degree from three.
@@ -60,6 +100,10 @@ Claude and Cinna Davis prove [Metsch’s conjecture on lines blocking the planes
 
 Google Gemini (Gemini Neon), OpenAI Codex and Cinna Davis resolve [Polyanskii’s Open Problems 27 and 29](https://arxiv.org/pdf/2506.13451v1.pdf#page=12) and their [Section 5.3](https://arxiv.org/pdf/2506.13451v1.pdf#page=13) inter-color diameter companions in [results/polyanskii-banach-tverberg/](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/README.md). A cyclic color shift yields $`R_c(X, k, r) = R_c'(X, k, r) = \frac{1}{2}`$ for $`X \in \{\ell_\infty, c_0, C([0,1])\}`$ and the universal ceiling $`\frac{k - 1}{k}`$ across all Banach spaces. In $`\ell_1`$ and $`L_1([0,1])`$, both constants equal $`\frac{1}{2}`$ if and only if $`k \in \{2, 3\}`$: $`R_c(\ell_1, k, r) = \frac{k - 1}{k}`$ for all even $`k \ge 2, r \ge 1`$, $`J_k(\ell_1) = \frac{2\lfloor k/2\rfloor - 1}{2\lfloor k/2\rfloor}`$, $`\lim_{r \to \infty} R_c(\ell_1, k, r) = \frac{k - 1}{k + 1}`$ for odd $`k \ge 3`$, and an explicit zero-median configuration gives $`R_c'(\ell_1, k, r) > \frac{1}{2}`$ for all $`k \ge 4, r \ge 2`$; the ratio $`R_c(\ell_1, k, r)/R_c(\ell_\infty, k, r) \to 2`$ along even $`k`$ also establishes sharpness of the constant $`2`$ in Lemma 22. The classical codimension-$`1`$ zero-sum hyperplanes $`\ell_1^0`$ and $`L_1^0([0,1])`$ (suggested during independent review), together with the countable $`\ell_1`$-sum $`\mathcal{U}`$, attain the universal ceiling $`\frac{k - 1}{k}`$ simultaneously for all valid parameters in both normalizations. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) documents two independent internal passes and exact rational finite checks.
 
+## 27 December 2026 — Banach spaces with packing and covering constant 2
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/README.md) that no separable normed space and no super-reflexive space has simultaneous packing and covering constant 2. This answers both questions in [Problem 7.5](https://arxiv.org/pdf/2602.12934v2.pdf#page=38) of De Bernardi, Russo, Sezgek and Somaglia. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) adds points greedily so that at most one earlier point is ever too close. The same bounds hold for [lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md).
+
 ## 27 December 2026 — High girth and fractional chromatic number
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) [Mohar and Wu’s Conjecture 4](https://arxiv.org/pdf/1808.01605#page=2), the fractional form of the Erdős–Hajnal problem on subgraphs of large girth. For every girth at least five it fails: some graphs of arbitrarily large fractional chromatic number have only 10-colourable subgraphs without a four-cycle. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) also determines which fixed graphs can always be avoided.
@@ -71,6 +115,10 @@ Gemini 4 Neon and Cinna Davis resolve [Frederickson and Yepremyan’s Question 8
 ## 27 December 2026 — Graphs, complements and Hedetniemi’s equality on the first uncountable cardinal
 
 [Soukup’s Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) asks whether ZFC proves that some graph on $`\omega_1`$ and its complement are both uncountably chromatic while their categorical product is countably chromatic. It [does not](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md), assuming ZFC is consistent. The Proper Forcing Axiom rules out every such graph. A countable support iteration gives the same conclusion without large cardinals. With Soukup’s construction under $`\diamondsuit`$, existence is independent of ZFC. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) lists who checked the written proof. It has no Lean verification.
+
+## 27 December 2026 — Images in dense sets and J-sets
+
+OpenAI Codex and Cinna Davis [answer Question 5.7 of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md). If every positive upper Banach density set admits an image of a given finite rational matrix, then the [set of successful inputs has positive upper Banach density](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) for every such set. The same matrix criterion can fail even to give one image in a [J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md). A [note on translates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) distinguishes two shift conventions in the comparison theorem.
 
 ## 27 December 2026 — Matrix preimages of large sets
 
@@ -91,6 +139,10 @@ OpenAI Codex and Cinna Davis [answer](https://github.com/1337isnot1337/solved-co
 ## 27 December 2026 — Hilbert functions of level algebras
 
 [Zanello’s 2009 Interval Conjecture](https://arxiv.org/pdf/0705.0806#page=3) for level algebras is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/PROOF.md). With the other entries $`1,15,12,2`$ fixed, the middle entry can be 16 or 18 but not 17. The conjecture fails in [every socle degree from four on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/SOCLE.md) and, in characteristic zero, [holds up to socle degree three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/CUBIC.md). The [Gorenstein version](https://arxiv.org/pdf/0705.0806#page=3) is a separate question.
+
+## 27 December 2026 — Intersecting blocks for generalized crowns
+
+OpenAI Codex and Cinna Davis answer the [truncated-plane question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/README.md) in [Ramani’s Problem 10.1](https://arxiv.org/pdf/2608.16035v1#page=16). Restoring $`h`$ lines improves the ratio from $`q/h`$ to $`q/h+1/q`$ for every odd prime power and every $`2\le h\lt q`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/PROOF.md) determines the optimum and classifies all extremizers when $`h^2\ge q(q-h)`$. At $`q=8,h=5`$ the best ratio comes from a dual hyperoval. The full determination outside this range remains open.
 
 ## 27 December 2026 — Triple expansions of edge-critical trees
 
@@ -499,6 +551,10 @@ The [partial classification for Erdős 596](https://github.com/1337isnot1337/sol
 ## 27 December 2026 — The exponent in Ruzsa’s higher sumset question
 
 OpenAI Codex and Cinna Davis settle [Ruzsa’s exponent gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) for finite sums in torsion-free abelian groups. When the first addition increases an integer set by $`D`$ points, at most its starting size, the largest second increase has order $`D^{3/2}`$. The proof gives matching bounds at prescribed sizes for every pair of fixed positive orders.
+
+## 27 December 2026 — Consecutive restricted sumsets
+
+OpenAI Codex and Cinna Davis give a negative answer to [Griffiths’s Question 1.2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md). The number of distinct sums divided by the number of subsets can increase toward the middle layer. For every sufficiently large even set size, each order in a fixed interval near the middle admits a counterexample.
 
 ## 26 December 2026 — Repository layout
 
