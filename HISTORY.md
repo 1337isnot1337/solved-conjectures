@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Symmetric integer matrices in each fixed degree
+
+OpenAI Codex and Cinna Davis [bound the least realizable exponent](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/PROOF.md) in terms of the degree alone. The argument extends [Elgamal’s fixed-degree decidability result](https://arxiv.org/pdf/2612.22046v2#page=2) to all integer polynomials, including reducible inputs and those generating fields with proper subfields. This [partial answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/README.md) leaves a uniform algorithm open. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/REVIEW.md).
+
 ## 27 December 2026 — Multiplicity of a fixed graph eigenvalue
 
 OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) [Bukh’s Conjecture 5](https://arxiv.org/pdf/1508.00145v5#page=7). For each fixed totally real algebraic integer of degree $`d>1`$, simple graphs can attain a limiting multiplicity fraction of $`1/d`$ even when no symmetric integer matrix attains it exactly. The proof uses a rank-one correction. A [second argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) bounds the graph error by $`O_\lambda(n/\log n)`$. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md).
