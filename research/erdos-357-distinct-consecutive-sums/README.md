@@ -10,7 +10,19 @@ The [prime-length argument](prime-windows.md) bounds the total length of disjoin
 
 The [rounded exponential construction](short-lengths.md) shows why controlling only the short lengths presents a difficulty. At a fixed positive density one can avoid all collisions between lengths through a constant times the square root of $`\log N/\log\log N`$, or even a constant times $`\log N`$ along a subsequence. [Exact examples and longer collisions](check_short.py).
 
-## A lower bound beyond the square-root scale
+## A power lower bound
+
+The [array construction](https://github.com/1337isnot1337/solved-conjectures/blob/c4a56f7c150c7a3f3c3d67314a3d5106be860de2/research/erdos-357-distinct-consecutive-sums/power-bound.md) gives, for some absolute $`c>0`$ and all sufficiently large $`N`$,
+
+```math
+ f(N)\ge cN^{2/3}.
+```
+
+Two modular parabolas separate differences in an array of marks. Trimming the beginning and end of each row lets the gaps increase across joins. The [extension after a fixed valid beginning](https://github.com/1337isnot1337/solved-conjectures/blob/56b1967c25fb35aabf90af6da753ffc90060c184/research/erdos-357-distinct-consecutive-sums/power-prefix.md) gives an infinite sequence with $`a_n=O(n^{3/2})`$ along a subsequence. Whether $`f(N)=o(N)`$ remains open.
+
+[Sources, internal reviews and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-357-distinct-consecutive-sums/power-review.md)
+
+## The earlier matching bound
 
 The [finite proof](lower.md) gives, for some absolute positive constant $`c`$ and all sufficiently large $`N`$,
 
