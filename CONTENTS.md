@@ -1783,6 +1783,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [De Bernardi and coauthors on Banach spaces with packing and covering constant 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/README.md) | Both questions in [Problem 7.5](https://arxiv.org/pdf/2602.12934v2.pdf#page=38) have the answer no. Every separable normed space and every super-reflexive space has simultaneous packing and covering constant below 2. The lattice constant is also below 2 when such a Banach space is infinite-dimensional. For the metrisable case of [Problem 7.3](https://arxiv.org/pdf/2602.12934v2.pdf#page=38), the lattice constant of $`C(K)`$ is 1 for every nonempty compact metrisable $`K`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) · [Lattice version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/SOURCES.md) |
 
+## Tilings of normed spaces by balls
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/README.md) | [Problem 6.5](https://arxiv.org/pdf/2505.04267v1.pdf#page=24) has the answer yes. A normed space that is both rotund and smooth is tiled by pairwise disjoint closed unit balls. Every normed space embeds isometrically in a space with such a tiling, and rotundity and smoothness are kept. The space is not complete, and the question for Banach spaces stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/SOURCES.md) |
+
 ## PS ear decompositions
 
 | Problem | Result | Formalization | Evidence |

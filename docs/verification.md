@@ -217,6 +217,10 @@ Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_t
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) and its [lattice version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md) are written and use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/REVIEW.md) gives the reviewed versions and the points checked. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/SOURCES.md) lists the published theorems used and the search for earlier work.
 
+## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/PROOF.md) is written and self-contained apart from the Hahn–Banach theorem and standard convex analysis. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/REVIEW.md) gives the reviewed version and the points checked. A small [numerical check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/check.py) of the construction in dimension 17 is a sanity test and not part of the proof. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/SOURCES.md) lists the known results and the search for earlier work.
+
 ## Mohar–Wu’s fractional Erdős–Hajnal conjecture
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
