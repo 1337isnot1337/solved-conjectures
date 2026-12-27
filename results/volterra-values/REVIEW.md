@@ -17,19 +17,21 @@ Eremenko’s Theorem 1 gives, for every compact set $`P`$ of zero capacity in th
 
 ## Proof review
 
-A Claude session that took no part in the work read the whole [first version](https://github.com/1337isnot1337/solved-conjectures/blob/39a9468bbda8bd03391e469596ca5a51444db52a/research/volterra-values/PROOF.md) (Git blob `29f1d9c483880d5ea1e71958f86613ac3a725ce2`) and found no gap. It then read Corollary 4, which was added in the [second version](https://github.com/1337isnot1337/solved-conjectures/blob/b540ebec4d31008fca505e8cd7127a24cd09a7cb/research/volterra-values/PROOF.md) (Git blob `980c19463e8cd6c3bea7395acab05811eb106c93`), and found no gap. It checked these points.
+Three Claude sessions that took no part in the work each read the whole argument and found no gap. Two of them read the [second version](https://github.com/1337isnot1337/solved-conjectures/blob/b540ebec4d31008fca505e8cd7127a24cd09a7cb/research/volterra-values/PROOF.md) (Git blob `980c19463e8cd6c3bea7395acab05811eb106c93`). The third read the [first version](https://github.com/1337isnot1337/solved-conjectures/blob/39a9468bbda8bd03391e469596ca5a51444db52a/research/volterra-values/PROOF.md) (Git blob `29f1d9c483880d5ea1e71958f86613ac3a725ce2`) and then Corollary 4, which was added in the second. They checked these points.
 
-- Section 2: the decay of $`\gamma_l`$, the bound for $`\pi_l`$, the recursion and the sign in the eigenvalue equation, and the step from (b) to (c) by the logarithm of the spectral radius.
-- Section 3: the psh separations for $`E`$ and for $`X\cap Y`$, the covering, the additive splitting with bounds from the open mapping theorem, the multiplicative gluing, the normalization at $`u=0`$, and the limit with the theorems of Hurwitz and Rouché.
+- Section 2: the decay of $`\gamma_l`$, the bound for $`\pi_l`$, the recursion and the sign in the eigenvalue equation, and the step from (b) to (c) by the logarithm of the spectral radius and Riesz projections.
+- Section 3: the psh separations for $`E`$ and for $`X\cap Y`$, the covering, the additive splitting with bounds from the open mapping theorem, the order in which the constants are chosen, the multiplicative gluing, the normalization at $`u=0`$, and the limit with the theorems of Hurwitz and Rouché.
 - Section 4: the scaling factors and the infinitely many zeros.
 - Section 5: the Evans potentials, the bidisc example, and in Corollary 4 the case of empty $`Q`$, the local boundedness, the pseudoconvexity and the omitted values.
-- Section 6: the elementary construction.
+- Section 6: the elementary construction. With Section 2 it answers White’s question without Section 3.
 
-The published text differs from the second version only in the citation for Fact 1, which now names the theorem in Hörmander’s book. The reader had suggested this. The reader did not check priority and did not open the papers of White and Eremenko. The author session compared the statements with those papers.
+One reader compared the quotations from Eremenko and from Baribeau and Ransford with the sources. The author session also compared the statement of White’s question with the scan of his paper. The readers did not check priority.
+
+The published text differs from the second version in two points that the readers suggested. The citation for Fact 1 names the theorem in Hörmander’s book, and the proposition in Section 3 has the number 5, so that it is not confused with Corollary 4.
 
 The proof cites these results without proof: the theorems of Oka, Cartan and Hörmander listed in Section 1, Evans’s theorem on potentials, the theorem of Lelong and Tsuji for the bidisc example, and the theorem of Aupetit and Zraïbi for the remark that polar sets are the largest possible.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 
 ## Earlier work
 

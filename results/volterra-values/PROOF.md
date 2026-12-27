@@ -81,7 +81,7 @@ and $`T(z)`$ is a Volterra operator if and only if $`F(z,\cdot)`$ has no zeros. 
 
 Let (c) hold. For $`s>0`$ let $`\Delta_s=\{u\in\mathbb C:|u|\le s\}`$.
 
-**Proposition 4.** *For every $`z_*\in D\setminus P`$ there is an $`F\in\mathcal O(D\times\mathbb C)`$ with $`F(z,0)=1`$ for all $`z\in D`$ such that $`F(z,\cdot)`$ has no zeros for $`z\in P`$ and $`F(z_*,\cdot)`$ has a zero.*
+**Proposition 5.** *For every $`z_*\in D\setminus P`$ there is an $`F\in\mathcal O(D\times\mathbb C)`$ with $`F(z,0)=1`$ for all $`z\in D`$ such that $`F(z,\cdot)`$ has no zeros for $`z\in P`$ and $`F(z_*,\cdot)`$ has a zero.*
 
 *Proof.* Let $`K_0=\{z_*\}`$. Let $`K_1\subset K_2\subset\cdots`$ be compact sets that are convex in $`D`$, with $`z_*\in K_1`$, whose interiors cover $`D`$. Sublevel sets of a continuous psh exhaustion function have these properties. Let $`P_n=P\cap K_n`$. So $`P_0=\varnothing`$. Let $`F_0(z,u)=1-u`$. We construct $`F_n\in\mathcal O(D\times\mathbb C)`$, $`n\ge1`$, such that
 
@@ -136,7 +136,7 @@ defines a function $`G\in\mathcal O(W)`$. It has the properties (2).
 
 ## 4. Proof of (c) ⇒ (a)
 
-Let $`F`$ and $`z_*`$ be as in Proposition 4. By Hurwitz’s theorem $`F(z,\cdot)`$ has a zero for all $`z`$ near $`z_*`$. The product of two functions as in Proposition 4 has the zeros of both and no zeros for $`z\in P`$. So for every compact set $`L\subset D\setminus P`$ there is a $`G_L\in\mathcal O(D\times\mathbb C)`$ with $`G_L(z,0)=1`$ for all $`z\in D`$ such that $`G_L(z,\cdot)`$ has no zeros for $`z\in P`$ and has a zero for every $`z\in L`$.
+Let $`F`$ and $`z_*`$ be as in Proposition 5. By Hurwitz’s theorem $`F(z,\cdot)`$ has a zero for all $`z`$ near $`z_*`$. The product of two functions as in Proposition 5 has the zeros of both and no zeros for $`z\in P`$. So for every compact set $`L\subset D\setminus P`$ there is a $`G_L\in\mathcal O(D\times\mathbb C)`$ with $`G_L(z,0)=1`$ for all $`z\in D`$ such that $`G_L(z,\cdot)`$ has no zeros for $`z\in P`$ and has a zero for every $`z\in L`$.
 
 Let $`L_1,L_2,\dots`$ be compact subsets of $`D\setminus P`$ such that every point of $`D\setminus P`$ belongs to infinitely many of them. Let $`K_j`$ be as in Section 3. Since $`G_{L_j}(z,0)=1`$, there is a $`\lambda_j\in(0,1)`$ with $`|G_{L_j}(z,\lambda_ju)-1|\le2^{-j}`$ for $`z\in K_j`$ and $`|u|\le j`$. The product
 
