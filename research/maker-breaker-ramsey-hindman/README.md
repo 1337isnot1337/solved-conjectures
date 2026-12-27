@@ -14,7 +14,7 @@ Here $`G_M`$ is the hypergraph of Maker’s edges, and the edges of $`H`$ are al
 
 **Theorem 1.** Let $`k,b\ge1`$. Suppose that Breaker claims up to $`b`$ sets in each of his turns. Then Maker has a strategy, described explicitly in Section 1, such that after $`\omega`$ turns there is an infinite set $`A\subset\mathbb N`$ for which she has claimed all sets in $`[A]^{\le k}`$.
 
-So **the answer to Question 6.3 is yes** for every $`k`$, and Maker also wins on the $`\le k`$-regular hypergraph.
+So Maker wins on the $`\le k`$-regular hypergraph, and **the answer to Question 6.3 is yes** for every $`k`$. In the game of Question 6.3 only sets with exactly $`k`$ elements can be claimed. There Maker follows the same strategy and imagines the claims of smaller sets, without answers by Breaker. She has to imagine only finitely many claims before each real one, because the theorem holds for every infinite sequence of claims that the strategy can produce, see (P2) below.
 
 **Theorem 2.** Breaker has a strategy such that at the end there is no infinite set $`A\subset\mathbb N`$ for which Maker has claimed all nonempty finite subsets of $`A`$.
 
@@ -42,7 +42,7 @@ The *record* of a play is the sequence of the sets that Maker has claimed so far
 
 In (P2) different initial segments may come from different plays.
 
-Theorem 1 follows from this. In the real game Maker follows $`\tau_k`$. When she has to call, she chooses for $`u`$ a number which is greater than all elements of all sets claimed so far. Then (S) is true. Claims of Breaker that contain a vertex which is not given are ignored in $`\Gamma_k`$, and by (S) such a vertex will never be given. After $`\omega`$ turns the sequence of all sets claimed by Maker is as in (P2).
+Theorem 1 follows from this. In the real game Maker follows $`\tau_k`$. When she has to call, she chooses for $`u`$ a number which is greater than all elements of all sets claimed so far. Then (S) is true. Claims of Breaker that contain a vertex which is not given are ignored in $`\Gamma_k`$, and by (S) such a vertex will never be given. After $`\omega`$ turns the sequence of all sets claimed by Maker is as in (P2). If only sets with $`k`$ elements can be claimed, then her claims of smaller sets are made in $`\Gamma_k`$ only, and Breaker does not answer them. By (P2) no infinite sequence of claims contains only finitely many sets with $`k`$ elements. So she always reaches her next real claim after finitely many steps.
 
 *The strategy* $`\tau_1`$. She calls and claims $`\{u\}`$, again and again. (P1) and (P2) are clear.
 
@@ -108,6 +108,6 @@ After $`\omega`$ turns let $`M`$ be the set of all elements of $`X`$ which she h
 
 ## 4. Remarks
 
-- The proof of Theorem 3 works for other theorems on 2-colourings of the finite subsets of $`\mathbb N`$, if a homogeneous object can be found in a Borel way. For Ramsey’s theorem it gives Question 6.3 again, but no explicit strategy and nothing on the $`\le k`$-regular hypergraph. In that case one adds a dummy element to $`D_n`$ if the number of $`k`$-element sets with maximum $`n`$ is odd.
-- There is no such principle without the condition on Borel sets. Let $`U`$ be a nonprincipal ultrafilter on a countable set $`X`$. For every $`M\subset X`$ one of the sets $`M`$ and $`X\setminus M`$ is in $`U`$. Suppose that Maker had a strategy to claim a set in $`U`$. Then Breaker could follow the same strategy from his first turn on. He ignores the first element $`x`$ that Maker has claimed, and pretends to own $`x`$ if the strategy tells him to claim it. So the players would own two disjoint sets in $`U`$.
+- The proof of Theorem 3 works for other theorems on 2-colourings of the finite subsets of $`\mathbb N`$, if a homogeneous object can be found in a Borel way. For Ramsey’s theorem it gives Question 6.3 again, but no explicit strategy and nothing on the $`\le k`$-regular hypergraph. In that case one adds a dummy element to $`D_n`$ if the number of $`k`$-element sets with maximum $`n`$ is odd. When a strategy tells Maker to claim the dummy element, she claims any other free set in the real game.
+- There is no such principle without the condition on Borel sets. Let $`U`$ be a nonprincipal ultrafilter on a countable set $`X`$. For every $`M\subset X`$ one of the sets $`M`$ and $`X\setminus M`$ is in $`U`$. Suppose that Maker had a strategy to claim a set in $`U`$. Then Breaker could follow the same strategy from his first turn on, as if Maker had not claimed her first element $`x`$. If the strategy tells him to claim $`x`$ or an element that he already owns, then he claims any free element and continues as if he had claimed the one he was told to. At the end he owns all elements given by the strategy with the possible exception of $`x`$. They form a set in $`U`$, because $`U`$ is nonprincipal. So the players would own two disjoint sets in $`U`$.
 - We do not know an explicit strategy for Theorem 3. We also do not know who wins if Breaker may claim two sets in each turn.
