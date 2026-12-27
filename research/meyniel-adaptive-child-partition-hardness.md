@@ -1,0 +1,40 @@
+# Adaptive child-partition hardness at high girth
+
+Meyniel research checkpoint, 2026-12-27. The problem is finding the child partition for a specified path in the adaptive transit-guard protocol. Ordinary endpoint play, equal movement limit \(p\) in the base. Self-audited, not independently reviewed or formally verified, no priority or conjecture resolution claimed.
+
+## Permanently uncapturable endpoints
+
+At the root, let \(P\) be the prescribed path; let \(W\) consist of all vertices at ambient distance greater than \(p\) from every vertex of \(P\). Use the [adaptive protocol](https://github.com/1337isnot1337/solved-conjectures/blob/7c676374af40f482de311d5b688db896cf7770f1/research/meyniel-adaptive-regional-transit-sweeps.md): the cop begins confined to the path except for delivering a capture, must guarantee capture or reach a ready state, and after activation must immediately punish any robber reply not legal in its intrinsic child.
+
+Every adaptive certificate must put each \(x,y\in W\) with \(d_H(x,y)\le p\) in a child containing a route of length at most \(p\) between them. To prove it, the robber starts at \(x\) and stays until activation. It cannot be caught by a confined cop and indefinite failure to activate violates the acquisition requirement, so a ready state at \(x\) must be reached. The reply \(y\) then cannot be captured from any path position; it must be allowed inside the child. If a single path post \(a\) sees every vertex outside \(W\), the condition is sufficient as well: start at \(a\), capture immediately on visible initial locations, activate immediately at every \(x\in W\), and punish every subsequent visible reply from the same post. Moves between uncatchable positions have the required intrinsic routes. Thus in this regime neither moving the guard nor using history improves the optimum partition.
+
+The certificate decision problem is in NP even without this post promise: guess the partition and verify the finite safety and reachability fixed points on path-index and robber-location states. This is not a claim about minimizing ordinary cop number.
+
+## Hardness for every fixed \(p\ge2\)
+
+Fix any path length \(0\le L\le p-1\), and write \(r=\lfloor p/2\rfloor\), \(q=p-r\). Start from Set Cover on \(E\) with \(m=|E|\ge1\), sets \(S_j\) whose union is \(E\), and optimum \(\tau\). Remove empty sets and handle uncovered elements before constructing the graph. Begin with the prescribed path \(P\) of length \(L\) ending at \(a\); the rest of the graph connects to \(P\) only via edge \(ac\) to a new hub \(c\). Create terminals \(s,w,t_e\) for \(e\in E\), a helper \(h\), and selectors \(z_j\). Construct paths with private interiors:
+- from \(c\) to each helper or selector, length \(q\);
+- from \(h\) to \(w\) and each \(t_e\), length \(r\);
+- from \(z_j\) to \(s\) and each \(t_e\) for \(e\in S_j\), length \(r\).
+
+There are no other edges. Bipartiteness follows by coloring vertices on the corridors by depth parity, with \(c\) at depth zero, selectors and helper at depth \(q\), terminals at depth \(q+r\), and the stem and guard path colored away from \(c\). The graph is connected. The terminals are exactly the locations uncapturable from every position of \(P\): their distance from \(a\) is \(1+q+r=p+1\), and all other vertices are within \(p\) of \(a\) (all corridor interiors have depth at most \(p-1\) from \(c\), and \(P\) has length at most \(p-1\)). The distance to a terminal is computed by entering the corridor network at \(c\), taking at least \(q\) edges to a selector or helper and then \(r\) to a first terminal. Also **every vertex is within \(p\) of \(c\)**, including \(P\), so the square or higher power in question is cop-win.
+
+For distinct terminals any simple path of length at most \(p\) must traverse exactly two length-\(r\) incidence corridors through a common helper or selector. Visiting another terminal en route uses at least \(4r>p\); using two distinct selectors via \(c\) uses at least \(2r+2q=2p>p\). Terminal pairs with a common selector or helper do have a short route since \(2r\le p\).
+
+Thus:
+1. The pairs \(w,t_e\) force one common child containing all these terminals, \(h\), and the \(m+1\) full corridors from \(h\) to those terminals. Each such pair has only the short route via \(h\).
+2. The pairs \(s,t_e\) force \(s\) into that child and require at least one full route via a selector \(z_j\) with \(e\in S_j\). Every selector used for this purpose contributes its vertex and \(r-1\) private interiors on \(s\)-to-selector, a cost \(r\) per chosen selector. The child also needs at least one set of \(r-1\) private interiors on a selector-to-\(t_e\) corridor for each element. The chosen selectors cover \(E\).
+
+It follows that the maximum child size is at least
+\[
+ m+3+(2m+1)(r-1)+r\tau.
+\]
+Conversely use a minimum cover. Place in one child all terminals, \(h\), its \(m+1\) terminal corridors, the chosen selectors and their corridors to \(s\), and a single selected corridor to each element terminal. This child is connected: all elements join \(h\), at least one joins \(s\), and each chosen selector joins \(s\). Put all remaining vertices outside \(P\) in singleton children. A demanded short route between two non-\(s\) terminals can always use \(h\); between \(s\) and an element terminal use its selected corridor via its selector. There is no demanded route \(s\) to \(w\). The one-post rule proves acquisition and readiness, so the bound is exact. Setting \(b=m+3+(2m+1)(r-1)+rk\) encodes Set Cover with budget \(k\). The reduction size is linear in incidence size for each fixed \(p\).
+
+Finally, after discarding the pendant stem/path, a cycle either avoids \(c\) and must traverse at least four incidence corridors, or uses \(c\) and must traverse two \(q\)-corridors and at least two \(r\)-corridors. Its length is at least \(\min(4r,2p)=4r\). Consequently hardness holds at girth at least \(2p\) for even \(p\), and at least \(2p-2\) for odd \(p\), with no assumption that the actual pursuit game is hard. For the same best-post formulation, girth greater than \(2p\) gives a polynomial algorithm: the forced terminal pairs above have unique short paths, and one merges every vertex on each mandatory route; the resulting connected hyperedge components are the canonical finest partition. For even \(p\) this brackets the threshold exactly. This polynomial claim is for the best-post formulation, not a general high-girth algorithm for arbitrary mobile-guard paths.
+
+## Audit and attribution
+
+For each \(p=2,\ldots,8\), direct distance and intrinsic-child checks covered all 115 covering families of distinct nonempty subsets on one to three elements and all 2,138 proposed selector subsets (14,966 subset checks total). I checked that \(c\) dominates the corresponding power, that the terminals are precisely the uncapturable locations, and that the constructed child handles their jumps exactly when the chosen selectors cover the universe, with the stated cardinality. The lower bound applies to all possible adaptive strategies in the confined protocol, not just the tables enumerated.
+
+[Karp's Set Covering](https://www.cs.umd.edu/~gasarch/BLOGPAPERS/Karp.pdf) supplies the hardness input. [How to Guard a Graph?](https://cris.maastrichtuniversity.nl/en/publications/how-to-guard-a-graph-2/) and [González Hermosillo de la Maza and Mohar's wide-shadow work](https://arxiv.org/abs/2406.01068) are related guarding problems, not results about this partition-size objective. The preceding [free-label static case](https://github.com/1337isnot1337/solved-conjectures/blob/7c534722f9e7e102ba62c86cc4cba7a0f520f7e4/research/meyniel-free-label-child-partition-hardness.md) relied on forcing labels at states an adaptive guard could potentially capture before readiness. The present construction instead makes the robber uncatchable at each state needed for the lower bound. [Erde v2](https://arxiv.org/abs/2611.36721) still concerns weak Meyniel, not the square-root conjecture. These targeted checks do not establish exhaustive priority.
