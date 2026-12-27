@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — A power lower bound for Erdős–Harzheim
+
+A [construction with distinct consecutive sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-bound.md) gives strictly increasing lists of length at least $`cN^{2/3}`$ in $`[1,N]`$, improving the earlier $`c\sqrt{N\log N}`$ bound. Any fixed valid beginning can be [prescribed](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-prefix.md) for all sufficiently large $`N`$. Whether the maximum length is $`o(N)`$ remains open.
+
 ## 27 December 2026 — Strictness in Tallini’s bound
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
