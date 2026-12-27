@@ -1,4 +1,4 @@
-# Sources and checks for reciprocal sums after a fixed initial block
+# Sources and checks for reciprocal sums after a block of powers of two
 
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
@@ -19,13 +19,15 @@ Shi Chun Yang, [*An upper bound for Erdős reciprocal sum of the sum-free sequen
 
 For $`d\ge2`$ the optimum in the first part of the sequence changes. A full interval of integers is no longer allowed, and the relevant length, density and residues must be determined together. The proof first optimizes the limiting integral over translated paths, then uses equality to recover the residue classes. To control the error on the scale $`1/N`$, we charge misplaced terms to missing ones and prove a packing estimate with coefficient $`k/q`$. The resulting coefficient of $`(\log N-\log\log N)/N`$ is $`2/(k+2)`$.
 
+The [uniform theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/GROWING.md) allows $`d`$ to grow, including when the first omitted power of two is $`d`$ and the minimum allowed continuation is only $`d+1`$. Its lower bound uses a progression whose endpoint allows for the sum of the first $`k+1`$ distinct terms, related to Section 5 of Puniru’s report. For the upper bound we enlarge an interval using close subset sums, because two terms of the sequence cannot be closer than $`d`$. Two different starting scales give the transition in the answer as $`N`$ passes $`d^2/\log d`$.
+
 ## Literature check
 
-On 27 December 2026 we searched for the reciprocal-sum question, Yang’s title and DOI, the threshold, fixed prefixes, powers of two, prescribed minima, stability, limits and correction terms. We checked the source and discussion, English and Chinese searches, arXiv, citation indexes, DataCite, GitHub issues, personal proof repositories, both branches of this repository and public catalogues including Omega, Principia, Hexagon and Palomar. [OpenAlex’s citations to Yang](https://api.openalex.org/works?filter=cites:W2326655908) previously returned [Finch’s addenda](https://arxiv.org/abs/2001.00578). We also checked [citations to Levine](https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/0022-314X(80)90061-X/citations?fields=title,abstract,externalIds&limit=100). Some OpenAlex requests were rate limited and some DataCite requests timed out. The narrower DataCite queries succeeded. We found neither this fixed-prefix theorem for general $`d\ge2`$ nor a resolution of the $`2.10`$ question. The search cannot establish priority.
+On 27 December 2026 we searched for the reciprocal-sum question, Yang’s title and DOI, the threshold, fixed and growing prefixes, first omitted powers of two, prescribed minima, stability, limits and correction terms. We checked the source and discussion, English and Chinese searches, arXiv, citation indexes, DataCite, GitHub issues, personal proof repositories, both branches of this repository and public catalogues including Omega, Principia, Hexagon and Palomar. [OpenAlex’s citations to Yang](https://api.openalex.org/works?filter=cites:W2326655908) previously returned [Finch’s addenda](https://arxiv.org/abs/2001.00578). We also checked [citations to Levine](https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/0022-314X(80)90061-X/citations?fields=title,abstract,externalIds&limit=100). Some OpenAlex requests were rate limited and some DataCite requests timed out. The narrower DataCite queries succeeded. We found no earlier proof of either expansion for $`d\ge2`$ and no resolution of the $`2.10`$ question. The search cannot establish priority.
 
 ## Written checks
 
-Two independent internal Codex readers checked each stage on 27 December 2026. Both read each of the six arguments, with the later ones conditional on the preceding results. Neither found a mathematical gap.
+Two independent internal Codex readers checked each stage on 27 December 2026. Both read all seven arguments, with the later ones conditional on the preceding results. Neither found a mathematical gap.
 
 * **Limit.** Both read the [first version](https://github.com/1337isnot1337/solved-conjectures/blob/865057ce91d38e707fb280ead30934b6a521c078/research/erdos-876-reciprocal-threshold/PROOF.md) at SHA-256 `748926551be2566d63c1664e44ed7966e10260f5490582be18648be0c56d02b7`. They checked the normalization, the distinct approximating terms, the path inequality, the coupling and the envelope. One independently recomputed all fifteen table rows with exact fractions. The other checked the tight row at $`D=4`$. A [typesetting correction](https://github.com/1337isnot1337/solved-conjectures/commit/f4a41be75c4fe761293f4ca95c792b0bc41ac0cf) restored four math fence lines.
 * **Stability.** They checked median normalization, coincident intervals, equality in the coupling, recovery of translated indicators, the diameter argument, exclusions of individual exceptions and the converse construction.
@@ -33,6 +35,7 @@ Two independent internal Codex readers checked each stage on 27 December 2026. B
 * **Packing.** They checked the consecutive cardinalities for a fixed index sum, the disjoint representations needed for sampling, reflection through the middle of the subset sums and the row count giving the coefficient $`k/q`$.
 * **Harmonic estimate.** They checked the retained minima, the two pair estimates, the accumulated shift and the cost of disjoint pairs. Both checked the removal of the diagonal in reflection, the two density alternatives and the optimization.
 * **Assembly.** They checked repeated projected summands, the absence of carries, the coefficient of both corrections, absorption of the error proportional to the number of discrepancies and the two stability scales.
+* **Growing prefix.** Both checked the costs in the dyadic lemma, the accumulation of shifts, the choice between two cutoffs, the disjointness in reflection and the uniform estimates for arbitrarily large $`N`$. They also checked the progression and both logarithms in the two bounds.
 
 The SHA-256 digests of the written proofs, including the fence correction, are
 
@@ -42,5 +45,6 @@ The SHA-256 digests of the written proofs, including the fence correction, are
 * [PACKING.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/PACKING.md) — `d7b0d1b2072fac4b4ac263073db5a4377ec80e37a078f87b29ed3be3c7007f44`
 * [HARMONIC.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/HARMONIC.md) — `64fa481a54714821d6c99f02c3a4aa17e26bc8366c7241e44961cc650125f903`
 * [CORRECTIONS.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/CORRECTIONS.md) — `586dddc79827cd1c0f67ab6ad7dd049c0af172501983be97bfbcbf0833964556`
+* [GROWING.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/GROWING.md) — `9e7eb855709f2658514b5e8d18ba23b91d6eba0ffbd0122617dbb515e69950ac`
 
-These are internal written readings. There is no external referee report or formal verification of the fixed-prefix result.
+These are internal written readings. There is no external referee report or formal verification of these two asymptotic results.

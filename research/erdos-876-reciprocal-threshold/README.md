@@ -1,4 +1,4 @@
-# Reciprocal sums after a fixed initial block
+# Reciprocal sums after a block of powers of two
 
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
@@ -19,7 +19,18 @@ The statements apply more generally to every integer $`d\ge2`$ if one forbids re
 ```
 For $`d\ge3`$, only $`M\equiv0,1\pmod q`$ are possible for large $`N`$. For $`d=2`$ all three classes are possible. The expansion above holds with $`M=N`$ prescribed in any of the permitted classes. In every other class there is a fixed gap below the limiting value.
 
-## Reading the proof
+**Growing initial block.** There is a [separate uniform formula](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/GROWING.md) as $`d`$ grows, valid for every $`N\ge d`$ with an absolute error bound,
+```math
+ dR_d(N)=\log\frac d{\log d}+
+       \log\left(1+\frac{d^2}{N\log d}\right)+O(1).
+```
+In particular if $`d`$ is the first omitted power of two, the supremum of the **whole** sum is
+```math
+ 2+\frac{2\log d-2\log\log d+O(1)}d .
+```
+The proof finds two nearby subset sums with disjoint supports and controls both the weight spent on them and the size of the smaller sum. It uses the sparse bound from the limiting theorem and can be read independently of the fixed-$`d`$ classification.
+
+## Reading the proof for a fixed block
 
 Start with [the main theorem and construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/CORRECTIONS.md). Its five ingredients are as follows.
 
@@ -31,4 +42,4 @@ Start with [the main theorem and construction](https://github.com/1337isnot1337/
 
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/AUDIT.md) explains which arguments build on existing work for sequences without a prescribed prefix. [The research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3476) tracks the unrestricted question.
 
-**Scope.** The expansion gives no explicit cutoff for $`N`$. It does not bound every continuation with a small next term or with $`d`$ growing with $`N`$. Yang’s threshold and the full maximum remain open in the sources checked.
+**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform estimate has an unspecified absolute constant. Neither yields the numerical bound needed for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
