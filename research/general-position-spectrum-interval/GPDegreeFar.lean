@@ -206,46 +206,50 @@ private theorem exceptional_contact (m : MissingDegree U t)
 
 /-- After reordering, the first three vertices induce a path. The
 outer-ends reduction now necessarily leaves a clique of size two. -/
-private theorem early_gap (m : MissingDegree U t) (path : DegreePath U r p x q)
-    (none : ∀ ⦃s : V → ℕ⦄ ⦃u y v z w : V⦄, DegreePath U s u y v →
-      ¬ Admissible U t s y z w)
+theorem early_gap (m : MissingDegree U t) (ord : PathOrder U univ r)
+    (lo : 2 ≤ i) (fit : i + 3 ≤ t)
+    (cl : Clique U (front r i)) (dl : Clique U (front (reverseRank r) (t-i-2)))
+    (sep : ∀ b ∈ front r (i+2), ∀ c ∈ front (reverseRank r) (t-i-2), ¬ U b c)
     (ra : r a = 0) (ru : r u = 1) (rz : r z = 2) (az : ¬ U a z) : False := by
-  obtain ⟨i, lo, _, fit, cl, _, dl, sep⟩ := outer_ends m path none
   have ha : a ∈ front r i := mem_front.mpr (by omega)
   have hu : u ∈ front r i := mem_front.mpr (by omega)
   have hi : i ≤ 2 := by
     by_contra! gt
     exact az (cl a ha z (mem_front.mpr (by omega)) (fun e => by have := congrArg r e; omega))
   have za : ¬ U z a := fun e => az ((m.sym _ _).mp e)
-  have zu := (m.sym u z).mp (path.ord.next u (mem_univ _) z (mem_univ _) (by omega))
-  refine single_contact m path.ord (show r z = i by omega) fit cl dl sep hu zu ha za ?_
+  have zu := (m.sym u z).mp (ord.next u (mem_univ _) z (mem_univ _) (by omega))
+  refine single_contact m ord (show r z = i by omega) fit cl dl sep hu zu ha za ?_
   intro b hb zb
   have := mem_front.mp hb
   have nz : r b ≠ 0 := by
     intro e
-    have eq := path.ord.inj b (mem_univ _) a (mem_univ _) (e.trans ra.symm)
+    have eq := ord.inj b (mem_univ _) a (mem_univ _) (e.trans ra.symm)
     exact za (eq ▸ zb)
-  exact path.ord.inj b (mem_univ _) u (mem_univ _) (by omega)
+  exact ord.inj b (mem_univ _) u (mem_univ _) (by omega)
 
-/-- A missing score must allow some admissible detour on some
-Hamilton order through a degree-two vertex. -/
-theorem far_impossible (m : MissingDegree U t) (path : DegreePath U r p x q)
-    (none : ∀ ⦃s : V → ℕ⦄ ⦃u y v z w : V⦄, DegreePath U s u y v →
-      ¬ Admissible U t s y z w) : False := by
-  obtain ⟨i, lo, ix, fit, cl, stop, dl, sep⟩ := outer_ends m path none
+/-- The terminal cases only require the outer cliques and the exclusion
+of a reordering that puts an induced path in the first three positions. -/
+theorem terminal_contacts (m : MissingDegree U t) (ord : PathOrder U univ r)
+    (lo : 2 ≤ i) (fit : i + 3 ≤ t)
+    (cl : Clique U (front r i)) (stop : ¬ Clique U (front r (i+1)))
+    (dl : Clique U (front (reverseRank r) (t-i-2)))
+    (sep : ∀ b ∈ front r (i+2), ∀ c ∈ front (reverseRank r) (t-i-2), ¬ U b c)
+    (forbid : ∀ ⦃a y : V⦄, r a = i → r y = i+1 → ∀ w z h : V,
+      r w < i → r z < i → r h < i → U a w → ¬ U a z → U h y → w ≠ h → z ≠ h → False) :
+    False := by
   have size := m.size
-  obtain ⟨a, ha, ra⟩ := path.ord.onto i (by rw [card_univ]; omega)
-  obtain ⟨y, hy, ry⟩ := path.ord.onto (i+1) (by rw [card_univ]; omega)
-  obtain ⟨v, hv, rv⟩ := path.ord.onto (i-1) (by rw [card_univ]; omega)
-  have ay := path.ord.next a ha y hy (by omega)
-  have av := (m.sym v a).mp (path.ord.next v hv a ha (by omega))
+  obtain ⟨a, ha, ra⟩ := ord.onto i (by rw [card_univ]; omega)
+  obtain ⟨y, hy, ry⟩ := ord.onto (i+1) (by rw [card_univ]; omega)
+  obtain ⟨v, hv, rv⟩ := ord.onto (i-1) (by rw [card_univ]; omega)
+  have ay := ord.next a ha y hy (by omega)
+  have av := (m.sym v a).mp (ord.next v hv a ha (by omega))
   have vc : v ∈ front r i := mem_front.mpr (by omega)
   have ac : a ∉ front r i := fun h => by have := mem_front.mp h; omega
   have yc : y ∉ front r i := fun h => by have := mem_front.mp h; omega
   obtain ⟨z, zc, az⟩ : ∃ z ∈ front r i, ¬ U a z := by
     by_contra! all
     apply stop
-    rw [next_front path.ord ra]
+    rw [next_front ord ra]
     intro b hb c hc ne
     rcases mem_insert.mp hb with rfl | hb' <;> rcases mem_insert.mp hc with rfl | hc'
     · exact (ne rfl).elim
@@ -253,18 +257,18 @@ theorem far_impossible (m : MissingDegree U t) (path : DegreePath U r p x q)
     · exact (m.sym _ _).mp (all b hb')
     · exact cl b hb' c hc' ne
   by_cases only : ∀ b ∈ front r i, U a b → b = v
-  · exact single_contact m path.ord ra fit cl dl sep vc av zc az only
+  · exact single_contact m ord ra fit cl dl sep vc av zc az only
   push Not at only
   obtain ⟨u, uc, au, uv⟩ := only
   have span : i + 2 + (t-i-2) ≤ Fintype.card V := by omega
   have dis : Disjoint (front r (i+2)) (front (reverseRank r) (t-i-2)) := opposite span
-  have mid := intervening path.ord span
+  have mid := intervening ord span
   have count : (front r (i+2) ∪ front (reverseRank r) (t-i-2)).card = t := by
-    rw [card_union_of_disjoint dis, card_front path.ord _ (by omega),
-      card_front (reverse_order m.sym path.ord) _ (by omega)]
+    rw [card_union_of_disjoint dis, card_front ord _ (by omega),
+      card_front (reverse_order m.sym ord) _ (by omega)]
     omega
   have ends : front r (i+2) = insert y (insert a (front r i)) :=
-    (next_front path.ord ry).trans (congrArg (insert y) (next_front path.ord ra))
+    (next_front ord ry).trans (congrArg (insert y) (next_front ord ra))
   rw [ends] at mid dis sep count
   apply m.miss
   rw [← count]
@@ -276,10 +280,8 @@ theorem far_impossible (m : MissingDegree U t) (path : DegreePath U r p x q)
       by_cases uh : u = h
       · exact ⟨v, vc, av, fun e => uv (uh.trans e.symm)⟩
       exact ⟨u, uc, au, uh⟩
-    obtain ⟨s, step, sa, sw, sz⟩ := reorder_front m path (show r a + 1 = r y by omega)
-      (by omega) (by rwa [ra]) w z h (by rw [ra]; exact mem_front.mp wc)
-      (by rw [ra]; exact mem_front.mp zc) (by rw [ra]; exact mem_front.mp hc) aw az edge wh (Ne.symm hz)
-    exact early_gap m step none sa sw sz az
+    exact forbid ra ry w z h (mem_front.mp wc) (mem_front.mp zc) (mem_front.mp hc)
+      aw az edge wh (Ne.symm hz)
   push Not at iso
   obtain ⟨h, hc, edge⟩ := iso
   have yz := (m.sym _ _).mp (show U z y from unique h hc edge ▸ edge)
@@ -288,5 +290,18 @@ theorem far_impossible (m : MissingDegree U t) (path : DegreePath U r p x q)
   exact exceptional_contact m mid cl dl dis sep ac yc ay uc vc zc uv uz vz av az yz
     (fun e => uz (unique u uc ((m.sym _ _).mp e)))
     (fun e => vz (unique v vc ((m.sym _ _).mp e)))
+
+/-- A missing score must allow some admissible detour on some
+Hamilton order through a degree-two vertex. -/
+theorem far_impossible (m : MissingDegree U t) (path : DegreePath U r p x q)
+    (none : ∀ ⦃s : V → ℕ⦄ ⦃u y v z w : V⦄, DegreePath U s u y v →
+      ¬ Admissible U t s y z w) : False := by
+  obtain ⟨i, lo, ix, fit, cl, stop, dl, sep⟩ := outer_ends m path none
+  refine terminal_contacts m path.ord lo fit cl stop dl sep ?_
+  intro a y ra ry w z h wc zc hc aw az edge wh zh
+  obtain ⟨s, step, sa, sw, sz⟩ := reorder_front m path (show r a + 1 = r y by omega)
+    (by omega) (by rwa [ra]) w z h (by omega) (by omega) (by omega) aw az edge wh zh
+  obtain ⟨_, lo', _, fit', cl', _, dl', sep'⟩ := outer_ends m step none
+  exact early_gap m step.ord lo' fit' cl' dl' sep' sa sw sz az
 
 end GPInterval.Rank.Pair
