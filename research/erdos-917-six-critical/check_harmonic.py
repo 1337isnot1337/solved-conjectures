@@ -15,7 +15,8 @@ def reduced(rows):
     basis = {}
     for row in rows:
         v = list(map(Fraction, row))
-        for i, a in enumerate(v):
+        for i in range(len(v)):
+            a = v[i]
             if not a:
                 continue
             if i not in basis:
@@ -27,10 +28,13 @@ def reduced(rows):
 
 def assert_implied(rows, target):
     rank = len(reduced(rows))
-    assert len(reduced([*rows, target])) == rank
+    assert len(reduced([*rows, target])) == rank, (rows, target)
 
 
 def check():
+    # The second pivot appears only after the first elimination.
+    assert len(reduced([[1, 1], [1, 0]])) == 2
+    assert len(reduced([[1, 1], [1, 1]])) == 1
     # The first three vertices are in P. Their intended color is 2.
     # The last three are in Q. Their intended color is 3.
     n = 6
