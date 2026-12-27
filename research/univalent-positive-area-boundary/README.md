@@ -2,6 +2,8 @@
 
 Claude and Cinna Davis · 27 December 2026 · full proof, two independent readings
 
+**Prior work.** This answer was not the first. The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) on 25 December 2026, two days before ours. Cite that text for the result. This is a later, independently found proof, and it does not count as a new resolution. The [correction](https://github.com/1337isnot1337/solved-conjectures/issues/3336#issuecomment-8125532045) gives the details.
+
 Let $`f(z)=\sum a_nz^n`$ be analytic in the unit disc with $`\sum|a_n|\lt\infty`$. Can $`f`$ map the unit circle onto a curve of positive area if $`f`$ is univalent, or at least locally univalent? This is Problem 6.19 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham. The 2018 edition reports no progress.
 
 **The answer is yes, already for univalent functions.** The [written argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/univalent-positive-area-boundary/PROOF.md) constructs such a function.
@@ -18,4 +20,4 @@ Salem and Zygmund (*Lacunary power series and Peano curves*, 1945) found power s
 
 ## Status
 
-Two independent readers checked the whole argument on 27 December 2026 and found no gap. The current version adds one line that both proposed. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3336) records the publication. The result is not yet on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, GitHub, public collections of solved problems, the web and this collection found no answer. This is a bounded search.
+Two independent readers checked the whole argument on 27 December 2026 and found no gap. The current version adds one line that both proposed. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3336) records the publication. Our searches on 27 December 2026 had missed the earlier proof.
