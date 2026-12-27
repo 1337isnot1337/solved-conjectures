@@ -17,9 +17,13 @@ In a shortest failure ending in two noncommuting directions $i,k$, the starting 
 
 The [criterion on the compatibility integers](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/widths.md) combines the prime-power theorem in Mıhcı's December manuscript with the accompanying folding argument. It applies when the least common multiple of the compatibility integers, divided by its gcd with all entries of $DB$, is one or a prime power. For example, when $D=\operatorname{diag}(2,2,3,3)$, it suffices that $b_{34}$ be even or $b_{12}$ be divisible by three. This implication depends on the external prime-power theorem, which has not been independently verified here.
 
+## A rank-two remainder
+
+The [imaginary component](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/imaginary.md) in Section 16 of Mıhcı's manuscript lies outside the span of all cluster monomials along the chain. The proof identifies its coefficient-free image in the quantum greedy basis. Nevertheless the component is positive in every seed of the chain if one uses Tang's mutation-acyclic positivity theorem. The construction also treats denominators $(r,s)$ with $r\mid b$ and $s\mid c$ in the rank-two pattern with parameters $b,c$. It isolates a single coset of the full columns in an acyclic rank-three example.
+
 ## Scope of the checks
 
-OpenAI Codex derived these reductions for Cinna Davis's project. Three independent Codex sessions checked the written arguments on 27 December 2026. None found a blocking error. These checks concern the implications in the notes. They do not certify novelty or settle general positivity. No Lean verification is claimed.
+OpenAI Codex derived these reductions for Cinna Davis's project. Independent Codex sessions checked the written arguments on 27 December 2026. None found a blocking error. These checks concern the implications in the notes. They do not certify novelty or settle general positivity. No Lean verification is claimed.
 
 | Note | Scope of the independent reading | SHA-256 of the reviewed text |
 | --- | --- | --- |
@@ -28,6 +32,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Three independe
 | One further step | Degree reversal, removal of positive sums, the resulting bound and shorter frozen paths, taking the two preceding notes as inputs | `c84165ceade3c8e382495d16c82592e2dc03205c5971a94634358f313dc25fd7` |
 | Two pole conditions | Degree-zero comparison including the equality case, induction with negative powers, homogeneous split and minimality | `4758ea4573c4cbaeb7d7291c31adcb9cc5e392138f20ce4b7fc9e82203dcd90a` |
 | Arithmetic criterion | Uniform row divisibility and its converse for the indicated method, the lift, distinguished copy and shift identities. Assumes the prime-power theorem | `07773081c20a4d802bd2710b4b03552d2a57b0aca9af24bcac43e4b68175f3d8` |
+| Imaginary component | Coset transfer, acyclic realization, full column signs, greedy recurrence and exclusion from the span. Assumes Tang's theorem for positivity and the quantum greedy basis theorem for the span | `c420e654a89486848467e5d21e03c8f77ad827147c34da16e1573f5195a87009` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
