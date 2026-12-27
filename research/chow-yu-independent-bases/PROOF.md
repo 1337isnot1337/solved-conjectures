@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3551)
 
-[Chow and Yu, On a conjecture of Velani](https://arxiv.org/abs/2610.28839v2) proved Velani’s conjecture. In [§1.4.1](https://arxiv.org/pdf/2610.28839v2#page=5) they ask whether the prime base and coprimality hypotheses can be replaced throughout by multiplicative independence. We give an affirmative answer. The same estimate also gives the nonmonotone and central limit statements of [§§1.4.3–4](https://arxiv.org/pdf/2610.28839v2#page=5).
+[Chow and Yu, On a conjecture of Velani](https://arxiv.org/abs/2610.28839v2) proved Velani’s conjecture. In [§1.4.1](https://arxiv.org/pdf/2610.28839v2#page=5) they predict that multiplicative independence can replace the prime base and coprimality hypotheses throughout. We prove this prediction. The same estimate also gives the nonmonotone and central limit statements of [§§1.4.3–4](https://arxiv.org/pdf/2610.28839v2#page=5).
 
 Let $`p,q\ge2`$ be integers with $`\log p/\log q\notin\mathbb Q`$. For example, $`p=12`$ and $`q=18`$ are allowed. In dimension $`d\ge1`$ let
 
@@ -41,7 +41,7 @@ S_N(x)=\sum_{k=0}^{N-1}f(p^kx),\qquad
 
 If $`\sigma_f>0`$, the distribution function of $`S_N/(\sigma_f\sqrt N)`$ under $`\mu`$ differs uniformly from the standard normal distribution function by $`O(N^{-c/\log\log N})`$ for some $`c>0`$. This includes all the real $`C^1`$ observables in [§1.4.4](https://arxiv.org/pdf/2610.28839v2#page=6). For zero variance, $`S_N/\sqrt N\to0`$ in $`L^2(\mu)`$.
 
-In both cases, $`S_N(x)=O_x(\sqrt N\log^2(N+2))`$ almost surely. This last assertion holds also for every centered continuous function with Fourier coefficients $`O((1+|j|)^{-\alpha})`$ for some $`\alpha>1`$. After division by $`N`$ this yields [Theorem 1.8](https://arxiv.org/pdf/2610.28839v2#page=5) and [Theorem 6.1](https://arxiv.org/pdf/2610.28839v2#page=29).
+In both cases, $`S_N(x)=O_x(\sqrt N\log^2(N+2))`$ almost surely. This last assertion holds also for every centered continuous function with Fourier coefficients $`O((1+|j|)^{-\alpha})`$ for some $`\alpha>1`$. For complex-valued functions apply this last bound to the real and imaginary parts, as in [the almost sure estimates](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/chow-yu-independent-bases/LIMIT.md#2-almost-sure-estimates). After division by $`N`$ this yields [Theorem 1.8](https://arxiv.org/pdf/2610.28839v2#page=5) and [Theorem 6.1](https://arxiv.org/pdf/2610.28839v2#page=29).
 
 ## Proof
 
