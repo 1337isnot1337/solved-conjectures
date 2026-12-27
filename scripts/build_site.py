@@ -1844,6 +1844,13 @@ class Builder:
             # These written supplements fall outside the parent entry’s formalization.
             page_status = result.status
             if document.source in {
+                "results/bulinski-rectangular-density/ENDPOINT-COUNTS-REVIEW.md",
+                "results/bulinski-rectangular-density/ENDPOINT-COUNTS.md",
+                "results/bulinski-rectangular-density/TWO-ROWS.md",
+                "results/bulinski-rectangular-density/actions.md",
+                "results/bulinski-rectangular-density/diagonal.md",
+                "results/bulinski-rectangular-density/paired.md",
+                "results/bulinski-rectangular-density/profiles.md",
                 "results/cameron-clow-co-diamond-path-perfect/HALL-CONSTRUCTION.md",
                 "results/cameron-clow-co-diamond-path-perfect/HAMILTONIAN.md",
                 "results/cameron-clow-twok2-free-path-perfect/SELECTORS.md",

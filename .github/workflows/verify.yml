@@ -1357,6 +1357,7 @@ jobs:
         run: |
           python3 results/bulinski-rectangular-density/check.py
           python3 results/bulinski-rectangular-density/check_rows.py
+          python3 -I -B results/bulinski-rectangular-density/check_endpoints.py
       - name: Check the Tyomkyn-Uzzell twin counts and constructions
         if: ${{ !contains(steps.scope.outputs.skip, ',v232,') }}
         working-directory: results/tyomkyn-uzzell-tradeoff

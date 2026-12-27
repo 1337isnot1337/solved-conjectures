@@ -100,6 +100,7 @@
   "sample-compression-votes": ["Littlestone–Warmuth", "sample compression", "fractional Helly theorem", "Vapnik–Chervonenkis dimension", "ProofAtlas 218"],
   "erdos-177-discrepancy": ["Erdős problem 177", "Erdos 177", "arithmetic progressions", "positive entropy", "automatic sequences", "square-root discrepancy"],
   "plane-fixed-point": ["Sternbach", "Scottish Book 107", "nonseparating plane continua", "fixed point property", "tree-like continuum", "invariant subcontinuum", "composant-preserving", "Hagopian", "Marsh", "Prajs", "BFMOT", "negative outchannel"],
+  "bulinski-rectangular-density": ["Kamil Bulinski", "Alexander Fish", "Plünnecke", "Plunnecke", "rectangular lower density", "tableau density", "Banach density", "two rows", "iterated sumsets", "1604.01462", "10.37236/6221", "1407.4174"],
   "transitive-expander-cutoff": ["Peres", "Salez Problem 2.3", "TV cutoff", "random walks", "Gaussian mixture", "nonbacktracking", "graph covers", "vertex-transitive expanders", "orbit entropy", "varentropy", "abelian automorphisms", "Cayley graphs", "ProofAtlas 417", "ProofAtlas 461"],
   "erdos-77-ramsey-limit": ["Erdős 77", "Erdős 627", "cochromatic number", "diagonal Ramsey growth constant", "chromatic number", "clique number", "ProofAtlas 343"],
   "shannon-capacity": ["Shannon capacity", "independence numbers", "strong products", "Boche and Deppe", "graph spectrum", "product tests", "ProofAtlas 275"],

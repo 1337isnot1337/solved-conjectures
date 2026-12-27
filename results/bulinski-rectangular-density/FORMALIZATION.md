@@ -62,6 +62,7 @@ theorem infinite_growth (hPl : TruncatedPlunnecke) (r k : ℕ) (hr : 0 < r) (hrk
 
 ## Not covered
 
+- The [endpoint counts](ENDPOINT-COUNTS.md), [left-edge condition](TWO-ROWS.md), [pair of cuts](paired.md), [diagonal patterns](diagonal.md), [probability actions](actions.md) and [density profiles](profiles.md) added on 27 December are written proofs.
 - Bulinski's truncated Plünnecke inequality is a hypothesis and is not proved.
 - The sharpness half of Theorem 2 is not formalized. That half states that the infimum of $`d_T(A)`$ subject to $`d_R(A)\ge a`$ equals $`H^{-1}(a)`$.
 - The remark that the infinite Theorem 1 holds for nonempty $`B`$ without $`0\in B`$ is not formalized. Neither are the two-row estimates of `ROWS.md`.
