@@ -10,6 +10,10 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
 
+## Smooth isosystolic surfaces
+
+The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) cover the metric at all gluing points, the distance between opposite edges, and the lift of a shortest loop through each point. For the second theorem the review follows the invariant measure through the angular transform, the Jacobi equation, geodesic transitivity and the conformal variation. Both arguments are written proofs. There is no numerical certificate or Lean verification step.
+
 ## Shared Lean proofs of 18 December 2026
 
 Start with the [proofs and reproduction commands](verification/shared-lean-20261218.md).

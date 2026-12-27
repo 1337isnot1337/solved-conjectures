@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Smooth isosystolic surfaces
+
+[Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) has an affirmative existence answer. On a smooth genus-two example, shortest noncontractible loops pass through every point. The [variation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) rules out smooth local maximizers of the systolic ratio in any conformal class on a closed surface of negative Euler characteristic. The two results appear together with [independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md).
+
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
