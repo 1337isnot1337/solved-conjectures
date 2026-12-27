@@ -1743,6 +1743,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Kovalev's conjecture](results/kovalev-hardy-duality/) | Disproof of Conjecture 6.1. A uniform positive diagonal matrix family violates the lower Hardy-duality comparison in every order at least 500001. The supporting functional has dual norm exactly one; analytic Gaussian bounds give a strict rational separation. The separate upper inequality is not resolved. | Complete | [Lean scope](results/kovalev-hardy-duality/FORMALIZATION.md) · [Proof](results/kovalev-hardy-duality/PROOF.md) · [Sources](results/kovalev-hardy-duality/SOURCES.md) · [Priority audit](results/kovalev-hardy-duality/PRIOR_AUDIT.md) · [Algebra review](results/kovalev-hardy-duality/ALGEBRA_REVIEW.md) · [Root review](results/kovalev-hardy-duality/ROOT_REVIEW.md) · [Checker](results/kovalev-hardy-duality/verify.py) · [Issue 209](https://github.com/1337isnot1337/solved-conjectures/issues/209) |
 
+## Intersecting families with bounded chains
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Balogh–Linz–Patkós on intersecting families with bounded chains](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/README.md) | Exact large-order maximum for every fixed intersection and chain parameter in [the odd case of Section 3](https://escholarship.org/content/qt8236n14k/qt8236n14k.pdf?t=s0ycfj#page=14). The proof characterizes the shadow optimizers and gives separate finite ranges. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) |
+
 ## Intersecting families with distinct set sizes
 
 | Problem | Result | Formalization | Evidence |

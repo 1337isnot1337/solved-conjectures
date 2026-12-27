@@ -46,6 +46,10 @@ OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-con
 
 OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT.md) that this error is sharp at $`2\cos(2\pi/21)`$, answering the [second-term question](https://arxiv.org/pdf/1508.00145v5#page=23) in degree greater than one. For quadratic irrational eigenvalues the deficit is bounded when the two conjugates sum to $`-2,-1`$ or $`0`$, and has order $`\sqrt n`$ otherwise. [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-REVIEW.md).
 
+## 27 December 2026 — Intersecting families with bounded chains
+
+OpenAI Codex and Cinna Davis give the [eventual maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/README.md) in the [odd-order question of Balogh, Linz and Patkós](https://escholarship.org/content/qt8236n14k/qt8236n14k.pdf?t=s0ycfj#page=14). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) determines the number of marked points needed in the construction for every fixed pair of parameters. It also finds the switch between a full star and a clique when both parameters are two. The more general finite shadow problem remains open.
+
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
 Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan](https://arxiv.org/pdf/2211.02540v3#page=17). Hierarchically closed fractional intersecting families with pairwise distinct set sizes have at most $`O(\sqrt{n\log\log n})`$ members, and this [order is attained](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md). So the expected bound $`O(\sqrt n)`$ fails.
