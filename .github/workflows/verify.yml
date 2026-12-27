@@ -2578,3 +2578,6 @@ jobs:
       - name: Check the counterexamples to Achour's saturation conjecture
         if: ${{ !contains(steps.scope.outputs.skip, ',v584,') }}
         run: python3 -I -B results/achour-saturation/verify.py
+      - name: Check the orientation of simplified de Bruijn graphs
+        if: ${{ !contains(steps.scope.outputs.skip, ',v585,') }}
+        run: python3 -I -B results/simplified-de-bruijn/verify.py

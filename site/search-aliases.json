@@ -1,4 +1,5 @@
 {
+  "simplified-de-bruijn": ["Huang", "Kitaev", "Pyatkin", "Petyuk", "de Bruijn graph", "simplified de Bruijn graph", "word-representable", "semi-transitive orientation", "2312.10377", "2210.14762", "10.1016/j.dam.2023.12.017"],
   "pathwidth-four-blowups": ["Marc Distel", "Vida Dujmović", "Dujmovic", "David Eppstein", "Robert Hickingbotham", "Gwenaël Joret", "Piotr Micek", "Pat Morin", "Michał Seweryn", "David Wood", "Alon–Seymour–Thomas", "graph product structure theory", "strong product", "blowup", "bounded pathwidth", "planar graphs", "minor-closed class", "2212.08739", "2407.05936"],
   "gtz-expansion-matching": ["Dániel Gerbner", "Daniel Gerbner", "Casey Tompkins", "Junpeng Zhou", "Conjecture 4.4", "graph expansions", "expanded graphs", "bounded matching number", "hypergraph Turán problem", "Turan numbers", "Alon Frankl", "matching number", "2410.07455", "10.1016/j.ejc.2025.104155"],
   "achour-saturation": ["Achour", "Hassine Achour", "saturation number", "minimum maximal matching", "smallest maximal matching", "edge domination", "independent domination number", "maximum degree", "10.5281/zenodo.21801900", "10.5281/zenodo.21801899"],

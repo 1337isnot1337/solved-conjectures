@@ -372,6 +372,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",

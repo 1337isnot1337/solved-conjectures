@@ -1,5 +1,11 @@
 # Verification
 
+## Huang–Kitaev–Pyatkin’s de Bruijn graph question
+
+Run `python3 -I -B results/simplified-de-bruijn/verify.py` with Python 3 and its standard library. It takes less than a second. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/verify.py) checks the orientation used for words of length at least four on 16 small graphs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) covers all lengths and alphabets and does not depend on this check.
+
+For words of length three, `verify.py cnf s135.cnf` writes the finite system. Refute it with a SAT solver that writes DRUP proofs, such as Glucose 4 through python-sat. Compile the [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) with `g++ -O2 -std=c++17 -o rup rup.cpp` and run `./rup s135.cnf s135.drup`. The hosted checks do not repeat this refutation.
+
 ## Growth of non-homotopic multigraphs
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) has two independent parts, the exact monotone maximum and the growth rate for general drawings. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) record the digests that were read, an exhaustive check of the monotone formulas for at most five vertices and a random test of the main lemma. Neither computation is a step of the proof. It has no Lean verification.
