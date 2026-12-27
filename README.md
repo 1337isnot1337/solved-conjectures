@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 409 ranked results:** ✅ 269 verified · 🟡🟢 68 partial · ⬜ 72 none
+**Lean proofs of the 409 ranked results:** ✅ 269 verified · 🟡🟢 69 partial · ⬜ 71 none
 
 ## Results
 
@@ -163,7 +163,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **168.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **348.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
 | **169.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | 🟢 | **349.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
 | **170.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ | **350.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture](results/separable-derangements-asymptotic/) | 🟡 |
-| **171.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **351.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | ✅ |
+| **171.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | 🟡 | **351.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | ✅ |
 | **172.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 | **352.** [Bevan’s two-coin asymptotic (OEIS A165885)](results/bevan-two-coin-asymptotic/) | ✅ |
 | **173.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | ✅ | **353.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
 | **174.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ✅ | **354.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
