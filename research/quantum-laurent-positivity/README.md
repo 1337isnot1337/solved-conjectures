@@ -35,6 +35,13 @@ With principal coefficients at the expansion seed, [a different argument](https:
 
 The [quiver calculation with three sinks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/three-sinks.md) raises the bound for 1 and 6 to total degree 36. It also covers every coefficient with first degree at most 28 or sixth degree at most 7, counting the total for each compatibility integer. It uses the description of the two-alphabet coefficients by permutation representations on the cohomology of quiver moduli. In this calculation the two vertex counts are coprime.
 
+Four more steps give a bound of **46** for total degree when only 1 and 6 occur. More precisely a negative coefficient would need at least 37 in the width-one directions and at least 10 in the width-six directions. The local calculations concern the two alphabets of lengths two and three, taken with their own multiplicities.
+
+* [Current algebra operators](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/currents.md) compare two Specht multiplicities in any graded quotient of a polynomial ring with the indicated permutation action. This handles coprime counts if at least one input has type zero.
+* [The diagonal class in a monomial quotient](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/diagonal.md) pairs only monomials that saturate all the stability bounds. This supplies missing Schur terms in an adjacent degree even with both sign twists.
+* [Two sinks at width three](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/two-sinks.md) uses hard Lefschetz and changes one exponent in a monomial orbit. Together the coprime results give the bound 44.
+* [Two sinks at equal slopes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/equal-slopes.md) removes the coprimality restriction for that side. The proof constructs a polynomial quotient with the intersection cohomology character. It assumes the semistable stack decomposition of Section 5 of Mıhcı's manuscript, including the action interchanging equal blocks. This gives the bound 46.
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -56,11 +63,15 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Divisors of six | Two readers checked the positive quotients, regrouping, all six sorting cases, charge bounds, truncated induction and final action. The stated external inputs are assumed | `6e2f2e01a0d4e2d6c4b2592074df26e35af5f55f216a0e20609b13e486f98c7e` |
 | Three sinks | Two readers checked the standard representation, comparison of multiplicities, monomial quotient, injection of orbits and revised cutoffs. Assumes the moduli formula, presentation and previous sorting result | `3b0f1ed0e69fba5c5f95c5e9f594ff6a7eabe4d4f89e29ca4834ee8714830222` |
 | Ordered projection | Two readers checked the retained windows, stabilization, signed lengths, transposes and quadratic shift. Assumes the cited finite cluster formulas and sign coherence | `05a2facd4d85d5b226eb1e52e5d1b2d33fdeb83ed5459f22c8b3346e7319e9fa` |
+| Current algebra | Two readers checked the polynomial quotient, the block power sums and constant action, the adjoint partition, Lefschetz comparison and local application | `ce854f5b8d871e3d62fefdb763181c0e15a6aba13f9f00eb4880f83cdbfb0f4d` |
+| Diagonal | Two readers checked the projective bundle calculation, saturation, dual injection and use of distinct neighboring degrees | `c27c8d9be2d57d6a8d610da781ea5835d5de7bd5c998cfe6287c98977053c7b6` |
+| Two sinks | Two readers checked the lower half by hard Lefschetz, both changes of occupancy, the two shifts and the bound 44 | `bd98bab2b5c0395e1feff00c83877ed497aaa340f5035daf21577a9e923e0ffd` |
+| Equal slopes | Two readers checked the ideal and localization, block sign, multiset interchanges and the bounds, assuming the stack decomposition and preceding inputs | `d3b0af8509c309a7d22405e70753a902eb50467de48be37ec4cf29625075291d` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
 The arithmetic, imaginary-component and first-degree notes received typesetting changes to named operators after review. Two displays in the arithmetic note also had their line breaks moved for GitHub.
 
-The arithmetic, imaginary-component, first-degree, divisors-of-six and ordered-projection notes also received inline math delimiters for GitHub rendering after review.
+The arithmetic, imaginary-component, first-degree, divisors-of-six, ordered-projection, current algebra, diagonal, two-sink and equal-slope notes also received inline math delimiters for GitHub rendering after review. The current algebra note explicitly states that the group action respects the grading, as suggested in review.
 
 The [initial literature screen](https://github.com/1337isnot1337/solved-conjectures/issues/3042) distinguishes positive Laurent coefficients of cluster monomials from structure constants and general wall factors. For instance [Nakanishi's negative wall exponents](https://arxiv.org/abs/2202.01588) do not supply a counterexample to this target.
