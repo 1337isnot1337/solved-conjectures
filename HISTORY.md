@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Tree-partitions of graphs with given pathwidth
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/README.md) an [open problem of David Wood](https://arxiv.org/pdf/2605.27780#page=8). Graphs with pathwidth $`k`$ and maximum degree $`d`$ have tree-partitions of width $`O(kd)`$ in which the pathwidth of the tree is bounded by a function of $`k`$. Wood had width $`O(k^2d)`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) also gives a matching lower bound.
+
 ## 27 December 2026 — Shattered matchings in maximal intersecting families
 
 Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.
