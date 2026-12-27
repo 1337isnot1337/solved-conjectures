@@ -376,6 +376,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Migliore–Nagel–Zanello on unimodal pure O-sequences": "pure-o-unimodality",
     "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
     "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
