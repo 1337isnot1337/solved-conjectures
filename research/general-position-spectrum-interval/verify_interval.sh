@@ -26,7 +26,10 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPMiddleOutside GPPathComponentUpper GPPathComponentPair GPPathComponent
          GPComponentDefs GPComponentThree GPComponentSource GPComponentTournament GPComponentForce
          GPComponentSplit GPComponentTripleCount GPComponentTriple GPComponentCliquePath GPComponentClique GPComponentSmall
-         GPDual GPDualFloor GPDualCrossing GPDualClique GPDualJoin GPDualForce GPDualMiddle)
+         GPDual GPDualFloor GPDualCrossing GPDualClique GPDualJoin GPDualForce GPDualMiddle
+         GPLongContact GPLongCases GPEndSegments GPScatteredDefs GPScatteredGeometry GPScatteredPlacement
+         GPScatteredStart GPScatteredTransfer GPScatteredReach GPScatteredJoin GPScatteredLow GPScatteredNext
+         GPScatteredGrowth GPScatteredHigh GPTwoCut)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -51,6 +54,7 @@ import GPMiddle
 import GPPathComponent
 import GPComponentSmall
 import GPDualMiddle
+import GPTwoCut
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -528,6 +532,19 @@ example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q 
     (left : ∀ z ∈ X, s z = 0 → U p z) (right : ∀ z ∈ X, s z + 1 = X.card → U z q)
     (outside : 3 ≤ (univ \ X).card) : Interval U :=
   traceable_block_interval U sym loopless path X p q pq px qx ne cut ord left right outside
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q)
+    (cut : ∃ C : Set V, ∃ a ∈ (univ.erase p).erase q, ∃ b ∈ (univ.erase p).erase q,
+      a ∈ C ∧ b ∉ C ∧ ∀ x ∈ (univ.erase p).erase q, ∀ y ∈ (univ.erase p).erase q,
+        U x y → (x ∈ C ↔ y ∈ C)) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  two_cut_spectrum U sym loopless path p q pq cut t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q)
+    (cut : DisconnectedOn U ((univ.erase p).erase q)) : Interval U :=
+  two_cut_interval U sym loopless path p q pq cut
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -539,11 +556,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 119
-test "$(grep -c '^example ' Audit.lean)" -eq 68
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 430
+test "${#modules[@]}" -eq 134
+test "$(grep -c '^example ' Audit.lean)" -eq 70
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 462
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 430
-echo 'Checked 68 conclusions and 430 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 462
+echo 'Checked 70 conclusions and 462 axiom reports.'
 leanchecker -v "${modules[@]}"

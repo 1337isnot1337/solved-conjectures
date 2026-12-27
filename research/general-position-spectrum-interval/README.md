@@ -14,21 +14,18 @@ For [triangle-free graphs with a Hamilton path](TRIANGLE-FREE.md), let $`k`$ be 
 
 The [full interval for maximum degree at most three](SUBCUBIC.md) holds for every triangle-free graph with a Hamilton path. More generally, a triangle-free terminal segment of maximum degree at most three gives all scores through its own maximum in any graph with a Hamilton path. The finite proof examines suffixes through order twenty.
 
-The spectrum over all orientations is $`[2,c(G)]`$ in each of the following cases, where $`c(G)`$ is the largest order of an induced comparability subgraph.
+For a traceable graph $`G`$ of order at least two, write $`c(G)`$ for the largest order of an induced comparability subgraph. The [cut-vertex theorem](CUT-VERTEX.md) and [separating-pair theorem](TWO-CUT.md) give the full interval $`[2,c(G)]`$ whenever deleting one or two vertices disconnects $`G`$. In particular any counterexample among traceable graphs of order at least four would have to be 3-connected.
 
-- The graph has a Hamilton path and a [cut vertex](CUT-VERTEX.md).
-- Deleting [two consecutive vertices of a Hamilton path](CONSECUTIVE-PAIR.md) disconnects the graph. This extends the [triangle-free case](ANTICOMPLETE.md).
-- Deleting [an endpoint of a Hamilton path](ENDPOINT-CUT.md) leaves a graph with a cut vertex. The two deleted vertices need not be adjacent.
-- The graph has a Hamilton cycle and a separating pair. Start a Hamilton path at one of the two vertices to apply the preceding case.
-- The graph has a Hamilton path and [a vertex of degree two](DEGREE-TWO.md). The [Lean proof](GPDegreeFull.lean) allows triangles even through that vertex. [Shorter proofs](DEGREE-TWO-SHORT.md) give the triangle-free case and an upper interval in terms of clique number.
-- The graph has a Hamilton path and a [nonempty clique whose vertices have exactly two common outside neighbours](CLIQUE-EAR.md), with no other outside neighbours. This also covers [a separating pair with a component of order one or two](GPTwinSmall.lean).
-- The graph has a Hamilton path and deleting two vertices leaves a [path component of any positive order](PATH-COMPONENT.md). Edges from the path to the two deleted vertices are arbitrary.
-- The graph has a Hamilton path and deleting two vertices leaves a [clique component of any positive order](CLIQUE-COMPONENT.md), with arbitrary edges to the two deleted vertices. Together with the path case this covers [every component of order at most three](CLIQUE-COMPONENT.md#three-vertices).
-- A Hamilton path has a [nonempty interior segment](HIGH.md) whose edges to the rest of the graph all end at the immediately preceding and following path vertices. At least one more vertex must lie outside the segment and those two attachments. The segment may have arbitrary chords.
+The [Lean proof](GPTwoCut.lean) permits the two vertices anywhere on a Hamilton path. Its main reductions use the [consecutive case](CONSECUTIVE-PAIR.md), extending the [triangle-free argument](ANTICOMPLETE.md), and the [endpoint case](ENDPOINT-CUT.md), which already gives the result on a Hamilton cycle. A [separated segment](HIGH.md) of the path handles a further case. A [twelve-vertex example](TWO-CUT.md#why-a-separate-argument-is-necessary) rules out all three placements in every Hamilton order.
 
-The [Lean verification](INTERVAL.md#lean-verification) checks the exact spectra, including both endpoints. The degree-two theorem includes [examples](DEGREE-TWO.md#an-example-outside-the-separating-pair-positions) in which the only separating pair consists of nonconsecutive internal vertices of every Hamilton path. Such [examples with a larger clique](CLIQUE-EAR.md#examples-with-unbounded-minimum-degree) can have arbitrarily large minimum degree. Whether an arbitrary separating pair suffices in every traceable graph remains outside these proofs.
+Several intermediate results are useful on their own.
 
-The [placement lemma](SEPARATED-MIDDLE.md#placing-the-segment) permits an arbitrary Hamilton path of the graph if there is a path from $`p`$ to $`q`$ whose interior consists of all vertices in a component $`X`$ of $`G-\{p,q\}`$ and no others. With at least one other component the [full interval](GPDualMiddle.lean) follows. Even without that condition the [lower range](GPMiddle.lean) gives every score from two through $`c(V(G)\setminus X)`$.
+- A [vertex of degree two](DEGREE-TWO.md) suffices. The [Lean proof](GPDegreeFull.lean) allows triangles through the vertex. [Shorter proofs](DEGREE-TWO-SHORT.md) cover the triangle-free case and give an upper interval in terms of clique number.
+- A [clique in which each vertex has the same two outside neighbours](CLIQUE-EAR.md) gives examples with [unbounded minimum degree](CLIQUE-EAR.md#examples-with-unbounded-minimum-degree). This yields the [small component case](GPTwinSmall.lean).
+- A [path](PATH-COMPONENT.md) or [clique](CLIQUE-COMPONENT.md) component after deleting two vertices suffices even if the remainder consists of just that component. This includes [all components of order at most three](CLIQUE-COMPONENT.md#three-vertices).
+- The [placement lemma](SEPARATED-MIDDLE.md#placing-the-segment) applies if a path between the two deleted vertices has interior exactly one remaining component $`X`$. The [lower range](GPMiddle.lean) gives every score through $`c(V(G)\setminus X)`$, and with at least one more component the [upper range](GPDualMiddle.lean) completes the interval.
+
+The [verification script](INTERVAL.md#lean-verification) checks the full interval conclusions, including both endpoints.
 
 Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) gives every score from $`3\Delta^3-4\Delta^2+4`$ through the maximum in a traceable graph of maximum degree $`\Delta\ge2`$. It also has a Lean proof.
 

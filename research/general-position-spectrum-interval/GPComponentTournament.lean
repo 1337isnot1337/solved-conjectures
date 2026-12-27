@@ -99,7 +99,7 @@ private theorem source_iff (hx : x ∈ X) (same : Outside D E x)
   exact g _ (mem_erase.mpr ⟨ux,hu⟩) _ (mem_erase.mpr ⟨vx,hv⟩)
     _ (mem_erase.mpr ⟨endpt pos' r,hw⟩) uv vw uw ((cmp u v w ux vx).mpr ev)
 
-private theorem place_source (sym : ∀ u v, U u v ↔ U v u) (cl : Clique U X)
+theorem place_source (sym : ∀ u v, U u v ↔ U v u) (cl : Clique U X)
     (hx : x ∈ X) (o : Orients U D) :
     ∃ E, Orients U E ∧ (∀ v ∈ X, v ≠ x → E x v) ∧
       ∀ T ⊆ X, General (restricted E X) T ↔ General (restricted D (X.erase x)) (T.erase x) := by
@@ -127,7 +127,7 @@ private theorem place_sink (sym : ∀ u v, U u v ↔ U v u) (cl : Clique U X)
   rw [reverse_general, part T sub, reverse_general]
 
 
-private theorem extreme_size (hx : x ∈ X)
+theorem extreme_size (hx : x ∈ X)
     (part : ∀ T ⊆ X, General (restricted E X) T ↔ General (restricted D (X.erase x)) (T.erase x)) :
     scoreOn E X = scoreOn D (X.erase x) + 1 ∧
     ∀ T ⊆ X, General (restricted E X) T → T.card = scoreOn E X →
