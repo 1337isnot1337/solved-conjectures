@@ -18,5 +18,6 @@ so $`S_1(m,d)\ge\frac15\log(2d+1)\,m^{d-1}`$ once $`m\ge(10d+2)\log(2d+1)`$. Sli
 
 - [Proof](PROOF.md)
 - [Sources and prior work](SOURCES.md)
+- [Numerical test](test.py) of the inequalities on small examples
 
 **Status.** Written proof with two independent internal reviews. Not formalized in Lean. Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3429

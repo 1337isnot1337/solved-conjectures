@@ -13,8 +13,10 @@
 ## Search for earlier resolutions (27 December 2026)
 
 - The papers that cite the three primary sources in Semantic Scholar and OpenAlex. Those with a title close to the subject were opened: https://arxiv.org/abs/2402.07810 , https://arxiv.org/abs/2301.02862 , https://arxiv.org/abs/2211.09729 . None treats the vertex problem for this graph.
-- DataCite descriptions and titles (torus with spine, discrete torus, nontrivial cycles), GitHub code and issue search for the title and for "toric spine", `aadrianvv/kiwi-math-slopdrop`, this repository on both branches with its issues, and several web searches in different wording.
-- The 60 newest arXiv abstracts that contain "discrete torus". Zenodo's own search refused the request, so Zenodo was only searched through DataCite.
+- DataCite descriptions and titles, in separate queries: toric spine, vertex spine, noncontractible cycles, nontrivial cycles with torus, discrete torus with logarithmic, discrete torus with isoperimetric, eliminating cycles, and records of 2026 that name Alon with a torus.
+- The 60 newest arXiv abstracts that contain "discrete torus", and several web searches in different wording.
+- `aadrianvv/kiwi-math-slopdrop`, the result list of `openai/math`, hexagonmath, the Palomar registry, the issues and pull requests of `the-omega-institute/trureturing` and `google-deepmind/formal-conjectures`, GitHub code and issue search for the title, and this repository on both branches with its issues.
+- Not answered: Zenodo's own search refused the requests, so Zenodo was only searched through DataCite. A code search inside `shalunov/math` was refused with a rate limit.
 
 No lower bound that grows with $`d`$ and no answer to the question was found.
 
