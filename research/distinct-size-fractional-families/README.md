@@ -1,25 +1,30 @@
-# Hierarchically closed fractional intersecting families with distinct set sizes
+# Intersecting families with distinct set sizes can exceed every multiple of √n
 
-**Status: written proof, independent review requested. Not Lean verified.** Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3270 .
+Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3270)
 
-A family of subsets of $[n]$ is *$r$-closed $\theta$-intersecting* if the intersection of any $q$ distinct members, $2\le q\le r$, has size $\theta|A|$ for one of these members $A$. Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan (Electron. J. Combin. 30(4), 2023, P4.37, https://arxiv.org/pdf/2211.02540v3#page=17 ) ask about families whose members have pairwise distinct sizes:
+Fix a fraction $`\theta`$ strictly between 0 and 1. In a *hierarchically closed $`\theta`$-intersecting family*, any two sets, and any three sets, meet in exactly $`\theta|A|`$ points for one of the sets $`A`$ involved. Suppose also that no two sets have the same size. How many sets can there be on $`n`$ points?
 
-- Question 4.4: are there at most $O(\sqrt n)$ members?
-- Question 4.5: are there at most $o(n)$ members?
+Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan expected $`O(\sqrt n)`$ and asked for a proof ([Question 4.4](https://arxiv.org/pdf/2211.02540v3#page=17), Electron. J. Combin. 30(4), 2023, P4.37). As a first step they asked whether the number is $`o(n)`$ (Question 4.5).
 
-**Result.** For every rational $\theta\in(0,1)$ and every $r\ge 3$ the maximum has order exactly $\sqrt{n\log\log n}$, with constants depending only on $\theta$. The answer to Question 4.4 is therefore no, and the answer to Question 4.5 is yes. The families that show the lower bound are $r$-closed for all $r$ at once.
+**The exact order is $`\sqrt{n\log\log n}`$ for every rational $`\theta\in(0,1)`$.** So the answer to Question 4.4 is no, and the answer to Question 4.5 is yes.
 
-A second theorem confirms the authors' belief (page 16) that families of exceptional sets have $O(\sqrt n)$ members.
+- The upper bound uses only intersections of two and three sets. The examples satisfy the condition for any number of sets. So the same order holds for the paper's $`r`$-closed families with every $`r\ge3`$, with constants that depend only on $`\theta`$.
+- A second theorem confirms a belief stated [on page 16 of the paper](https://arxiv.org/pdf/2211.02540v3#page=16). Families of *exceptional* sets, in which any two sets meet in $`\theta`$ times the larger set, have $`O(\sqrt n)`$ members.
 
-## Files
+## Where the double logarithm comes from
 
-- [PROOF.md](PROOF.md): complete proof of both theorems.
-- [check_construction.py](check_construction.py): exact checks of small cases. It builds the towers and complete families (up to 513 sets), tests all pairs and triples and random larger tuples, tests the lemmas of the upper bound on these families, and tests the numerical inequalities of the lower bound for heights 2 to 9.
+If every pair of sets meets in $`\theta`$ times the smaller set, then the sets have disjoint *petals*. Petals of $`m`$ different sizes need about $`m^2`$ points, which gives $`\sqrt n`$. To do better, a typical point has to lie in many petals at once.
 
-Run `python3 check_construction.py`, which takes about two minutes, or split it into independent parts such as `python3 check_construction.py 0 1 2 numbers` and `python3 check_construction.py 3 4 tower`.
+Suppose a point lies in the petals of sets with sizes $`a_1\lt a_2\lt a_3\lt\dots`$. The petals of two such sets share $`\theta`$ times the difference of the sizes, and the condition on three sets makes these shared parts nested. A second-moment count then shows that the difference $`a_{k+1}-a_1`$ is roughly the square of $`a_k-a_1`$, measured in units of the smallest difference. So a typical point lies in $`O(\log\log n)`$ petals. A construction that glues copies of a smaller example along lines of an affine plane attains this rate.
 
 ## Scope
 
-- The constants are not optimised and no limit constant is claimed.
-- Problems 4.1 to 4.3 of the paper, on the exact maxima of families with repeated sizes, stay open here.
-- The case $r=2$ is not covered.
+The constants are not optimised. The exact maxima in the paper's Problems 4.1 to 4.3, where sizes may repeat, stay open. So does the linear upper bound that is conjectured for families with a condition only on pairs of sets.
+
+## Verification
+
+The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md). It is not Lean verified. A [finite check](check_construction.py) builds complete examples with up to 513 sets, tests all pairs and triples, and tests the lemmas of the upper bound on them. The proof does not use it. From the repository root, with Python 3.10 or later, run
+
+```sh
+python3 -I -B results/distinct-size-fractional-families/check_construction.py
+```
