@@ -18,6 +18,8 @@ An OpenAI Codex session that took no part in the work read the whole [proof page
 - The probability $`i(k-i)/k^2`$ for pairs with one element in each set, and the value $`h(2)=\frac{3-k}{k-1}`$.
 - The threshold in Wilson's theorem, and that two 2-stars always share a member.
 
+A Claude session outside the work also read the same version in full and found no gap. It rederived the eigenvalue formula and the equality case, checked the averages in the second step, and compared Conjecture 6.1 with its source. It did not check the cited papers of Wilson and Cherkashin, the $`k=3`$ enumeration or novelty.
+
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 
 ## Computer checks
