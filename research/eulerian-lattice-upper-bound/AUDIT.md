@@ -30,6 +30,6 @@ The [checking program](https://github.com/1337isnot1337/solved-conjectures/blob/
 
 The search ran on 27 December 2026 UTC and found no earlier answer.
 
-* **Citing papers.** [Semantic Scholar](https://api.semanticscholar.org/graph/v1/paper/arXiv:2204.02568/citations?fields=title,year&limit=100) lists nine entries citing Hinman's earlier paper on Bárány's question. Going by titles, none treats this conjecture.
+* **Citing papers.** [Semantic Scholar](https://api.semanticscholar.org/graph/v1/paper/arXiv:2204.02568/citations?fields=title,year&limit=100) lists nine entries citing Hinman's earlier paper on Bárány's question. Going by titles, none treats this conjecture. For [the paper that states it](https://doi.org/10.1007/s11856-025-2887-y), both [Semantic Scholar](https://api.semanticscholar.org/graph/v1/paper/arXiv:2409.08427/citations?fields=title,year&limit=50) and [OpenAlex](https://openalex.org/W7116711160) list no citing work.
 * **Preprint and data indexes.** arXiv was searched for “Eulerian lattices” with “upper bound” and with “f-vector”, and for “generalized upper bound” with polytopes. Zenodo was searched for “Eulerian lattices”, “generalized upper bound” with polytopes and “face numbers” with polytopes. No record concerns the conjecture.
 * **Public proof collections.** GitHub issues and pull requests were searched for the conjecture and for face numbers of polytopes, without a relevant result.
