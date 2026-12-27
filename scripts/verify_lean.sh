@@ -10279,6 +10279,7 @@ modules=(
   Conjectures.NguyenSplitting
   Conjectures.ShallitResidueLength
   Conjectures.AckelsbergRichterBohr
+  Conjectures.RuzsaPeriodicAttainment
   Conjectures.KVWXColorability.Basic
   Conjectures.KVWXColorability.Correction
   Conjectures.KVWXColorability.Moments

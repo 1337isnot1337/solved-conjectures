@@ -22,6 +22,10 @@ The [Kaul–Reiniger classifications](https://github.com/1337isnot1337/solved-co
 
 A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
 
+## 27 December 2026 — Lean proofs of rows of Ruzsa’s explicit table
+
+A new Lean module proves the [odd-$`k`$, $`k=2`$ and universal-bound rows](results/ruzsa-periodic-attainment/FORMALIZATION.md) of the explicit table for $`x+y=kz`$, and the value $`r_4(5)=2`$. The entry’s Lean status becomes partial. The general criterion and the remaining rows are not formalized.
+
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
@@ -46,6 +50,10 @@ The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
 
+## 27 December 2026 — Complete EFX for four agents with three types of goods
+
+[Four agents can divide any number of copies of three types of goods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/README.md#complete-allocations-for-four-agents) with envy eliminated by deleting any one good from the observed bundle. A second argument gives sufficient conditions on the preferences of three agents when the fourth is monotone.
+
 ## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
 
 A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md): order continuum, chromatic number $`\aleph_1`$, and an independent set of size at least $`(n+1)/3`$ in every nonempty set of $`n`$ vertices. Under the continuum hypothesis, taken as a hypothesis, this gives a positive instance of the 1982 question. The forcing direction is not formalized, and the entry's Lean status becomes partial.
@@ -53,6 +61,10 @@ A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemere
 ## 27 December 2026 — Lean proof of the rank-three Conforti–Cornuéjols reduction
 
 A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
+
+## 27 December 2026 — Three partial results on Stanley’s pure O-sequence conjecture
+
+OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loopless matroids of each fixed rank with series classes of size at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/short-series.md). They also give a [construction for simultaneous pointed 2-sums on hosts of rank at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-rank-three.md), including [arbitrary series lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three.md), and a [finite reduction for each bound on the last nonzero h-number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/dual-boxes.md). The general question remains open.
 
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
