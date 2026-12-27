@@ -1,5 +1,16 @@
 # Verification
 
+## Rank of symmetric tournament matrices
+
+The [distinct-label proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) and its two extensions are written. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) for a hand check of the cancellation and a parameter choice giving rank below $`0.42n`$. The following examples use Python 3 with NumPy 2.2.6 for the first script. Run them from the repository root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B results/tournament-rank/check_few_values.py
+python3 -I -B results/tournament-rank/check_linear.py
+```
+
+The first script checks the arithmetic recursion and example matrices. It computes ranks modulo 32749 for orders 14 and 483 and estimates the rank numerically for order 1911. These are consistency checks only. The second checks the divisibility and block formulas for rational linear functions with exact arithmetic. None of the three proofs uses a computed rank.
+
 ## Growth of non-homotopic multigraphs
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) has two independent parts, the exact monotone maximum and the growth rate for general drawings. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) record the digests that were read, an exhaustive check of the monotone formulas for at most five vertices and a random test of the main lemma. Neither computation is a step of the proof. It has no Lean verification.

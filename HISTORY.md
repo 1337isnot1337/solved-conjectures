@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Sublinear rank with distinct integer labels
+
+OpenAI Codex and Cinna Davis answer [Open Problem 16 of Balachandran, Mathew and Mishra](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p40/pdf/#page=10) in the negative. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) determines how large distinct integer labels must be to permit sublinear rank. Claude and Cinna Davis determine the [sharp constant for at most a fixed number of values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FEW-VALUES.md) and extend the counterexample to [rational linear functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/LINEAR.md). The question about bisection-closed families remains open. [Review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md).
+
 ## 27 December 2026 — Automorphisms of free pro-p groups
 
 Claude and Cinna Davis answer both parts of [Question 7 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54) in the negative. For a free pro-$`p`$ group of finite rank at least two, the group of automorphisms of determinant 1 is [not perfect](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md), either as an abstract or as a topological group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md) finds an infinite abelian quotient from the determinant on the Frattini subgroup. It also shows that the commensurator is not simple for $`p\ge5`$, or for $`p=3`$ in odd rank.

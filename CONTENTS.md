@@ -1613,6 +1613,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Kovalev's conjecture](results/kovalev-hardy-duality/) | Disproof of Conjecture 6.1. A uniform positive diagonal matrix family violates the lower Hardy-duality comparison in every order at least 500001. The supporting functional has dual norm exactly one; analytic Gaussian bounds give a strict rational separation. The separate upper inequality is not resolved. | Complete | [Lean scope](results/kovalev-hardy-duality/FORMALIZATION.md) · [Proof](results/kovalev-hardy-duality/PROOF.md) · [Sources](results/kovalev-hardy-duality/SOURCES.md) · [Priority audit](results/kovalev-hardy-duality/PRIOR_AUDIT.md) · [Algebra review](results/kovalev-hardy-duality/ALGEBRA_REVIEW.md) · [Root review](results/kovalev-hardy-duality/ROOT_REVIEW.md) · [Checker](results/kovalev-hardy-duality/verify.py) · [Issue 209](https://github.com/1337isnot1337/solved-conjectures/issues/209) |
 
+## Rank of symmetric tournament matrices
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Balachandran–Mathew–Mishra’s linear rank question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/README.md) | Give each vertex a distinct positive integer. A symmetric matrix with zero diagonal that uses one endpoint label at each off-diagonal pair can have rank $`o(n)`$. With labels at most $`A(n)\ge n`$, this holds exactly when $`A(n)/n\to\infty`$. With repetitions and at most $`G`$ positive values, the sharp asymptotic rank fraction is $`1/G`$. | None | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) · [Few values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FEW-VALUES.md) · [Linear functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/LINEAR.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) |
+
 ## Spectral spread of symmetric matrices
 
 | Problem | Result | Formalization | Evidence |
