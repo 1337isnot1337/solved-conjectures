@@ -1048,6 +1048,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | [Conjecture 4](https://arxiv.org/pdf/1808.01605#page=2) is false for every girth at least five. Some graphs have arbitrarily large fractional chromatic number while all their subgraphs without a four-cycle are 10-colourable. A fixed graph can always be avoided while keeping large fractional chromatic number exactly when it is not bipartite. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) |
 
+## Zero forcing and maximum nullity
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | The $`k`$-th power of the $`b\times\ell`$ grid has zero forcing number and maximum nullity $`k\min(b,\ell)`$ whenever $`\max(b,\ell)>k`$. This proves [Conjecture 12 of Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker](https://arxiv.org/pdf/2610.03892v1#page=7) for $`b\le\ell`$, the exact range in which it holds. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/REVIEW.md) · [Exact small cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/check_exact.py) |
+
 ## Random induced subgraphs
 
 | Result | Scope | Lean status | Evidence |
@@ -1518,7 +1524,14 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
+| [The Stanley–Iarrobino property in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md) | [Conjecture 10.10](https://reference-global.com/download/article/10.2478/aupcsm-2025-0002.pdf#page=38) holds. In characteristic zero the Gorenstein Hilbert functions in codimension four are exactly the SI-sequences beginning with 1, 4. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/AUDIT.md) |
 | [Zanello’s Gorenstein Interval Conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md) | [Conjecture 1.1(ii)](https://arxiv.org/pdf/0705.0806v2#page=3) fails. In each socle degree from 14 on, a symmetric pair of entries can have an arbitrarily long gap with the other entries fixed. | Not formalized | [Transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) · [Initial drop](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/RIGIDITY.md) · [Degree 14](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/AUDIT.md) |
+
+## Banach-space no-dimensional Tverberg problems
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Polyanskii’s Banach-space no-dimensional Tverberg problems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/README.md) | Resolves [Open Problems 27 and 29](https://arxiv.org/pdf/2506.13451v1.pdf#page=12) and their [Section 5.3](https://arxiv.org/pdf/2506.13451v1.pdf#page=13) inter-color companions: $`R_c(X,k,r)=R_c'(X,k,r)=\frac{1}{2}`$ for $`X\in\{\ell_\infty,c_0,C([0,1])\}`$; in $`\ell_1`$ and $`L_1([0,1])`$, both equal $`\frac{1}{2}`$ iff $`k\in\{2,3\}`$, with $`R_c(\ell_1,k,r)=\frac{k-1}{k}`$ for even $`k`$, $`J_k(\ell_1)=\frac{2\lfloor k/2\rfloor-1}{2\lfloor k/2\rfloor}`$, $`\lim_{r\to\infty}R_c(\ell_1,k,r)=\frac{k-1}{k+1}`$ for odd $`k`$, and explicit $`R_c'(\ell_1,k,r)>\frac{1}{2}`$ for all $`k\ge 4,r\ge 2`$; the universal ceiling $`\frac{k-1}{k}`$ is attained simultaneously for all parameters in both normalizations by $`\ell_1^0`$, $`L_1^0([0,1])`$, and $`\mathcal{U}`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/PROOF.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/SOURCES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py) |
 
 ## PS ear decompositions
 
