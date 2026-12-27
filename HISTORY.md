@@ -824,6 +824,14 @@ OpenAI Codex and Cinna Davis give a negative answer to [Griffiths’s Question 1
 
 OpenAI Codex and Cinna Davis answer [Petrov’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) affirmatively. The number of sums of three different elements is at least the number of sums of two different elements for any set of six or more integers. Equality occurs only for one family of six-element sets. The minimum ratio tends to 5/4.
 
+## 27 December 2026 — Two problems on differentiable functions and perfect sets
+
+Claude and Cinna Davis answer Problems 6.3 and 6.5 in the [survey](https://arxiv.org/abs/1806.10994) of Ciesielski and Seoane-Sepúlveda. Every differentiable function [agrees with a C² function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/README.md) on a perfect set, which settles the last case of the Ulam–Zahorski interpolation problem. A compact set with at least two points [has no differentiable map onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md).
+
+## 27 December 2026 — Kroó’s problems on homogeneous polynomials
+
+Claude and Cinna Davis answer Problems 2 to 9 in the [survey](https://drna.padovauniversitypress.it/system/files/papers/KrooSurvey2023.pdf) of A. Kroó on sums of two homogeneous polynomials of consecutive degrees. The results are the [rate 1/n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/README.md) on smooth convex bodies, a [logarithmic lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/README.md) at corners, the answers for [bodies without symmetry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/README.md), the [exceptional set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/README.md) for irrational exponents and a [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/README.md) for polytopes that are not convex. Problem 1 was solved by [M. J. Colbrook](https://arxiv.org/abs/2610.38877) in October 2026.
+
 ## 26 December 2026 — Repository layout
 
 The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.
