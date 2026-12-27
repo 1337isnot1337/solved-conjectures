@@ -42,7 +42,11 @@ The last difference is in grounded coordinates. For example a pair of marks on a
 
 Then $P_K$ is a positive constant times a Laurent monomial times an inward tree polynomial with four separately balanced colors, allowing a product of tree polynomials on different components. Its coefficients are log-concave with no internal zeros along exchanges of two variables with the others fixed. These comparisons still hold after merging any groups of variables with arbitrary positive constant multipliers. In particular the absolute Alexander coefficients are log-concave with no internal zeros.
 
-The same conclusions hold with the roles of the two checkerboard sides exchanged, applying the conditions to $B$ and the transposed coupling.
+If the conditions instead hold for pieces of $B$ with the transposed coupling, the tree representation holds for
+```math
+                 P_K(z^{-1},w^{-1},x^{-1},y^{-1}).
+```
+All the coefficient conclusions above still hold for $P_K$ itself.
 
 ## A piece satisfying (2)
 
@@ -98,4 +102,6 @@ Empty determinants are one and an empty incidence has zero projection. All matri
 
 The balanced-color tree theorem follows from the projected simplex formula and Alexandrov–Fenchel. See [the volume proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/LEVELS.md). Identify one ground from each connected graph to realize a product of tree polynomials. Merging colors preserves balance. Positive real multipliers on colors or on whole balanced subgraphs can be approximated by rational multipliers, which are handled by parallel copies after clearing denominators. Support is unchanged throughout since the terms have positive weights. A fixed Laurent monomial and positive scalar do not change any comparison.
 
-The centered unsigned Alexander polynomial in powers of $u^2$ is $P_K(u^{-1},u,u^{-1},u)$. This merges the variables in two groups, giving the asserted ordinary log-concavity in consecutive degrees. The symmetry under coefficient reversal then gives the strict increase to a plateau and strict decrease. To exchange the sides first take the simultaneous reciprocal of all four variables, then exchange their two pairs in (1). The coupling changes to $-C^{\mathsf T}$, with the overall sign immaterial. The same argument applies since the dual incidence relation and the circulation-space equality used above hold with primal and dual interchanged. Simultaneous reversal preserves every comparison.
+The centered unsigned Alexander polynomial in powers of $u^2$ is $P_K(u^{-1},u,u^{-1},u)$. This merges the variables in two groups, giving the asserted ordinary log-concavity in consecutive degrees. The symmetry under coefficient reversal then gives the strict increase to a plateau and strict decrease.
+
+For the dual case substitute $(z^{-1},w^{-1},x^{-1},y^{-1})$ in (1) and interchange the two blocks of rows and columns. The diagonal blocks become $L_B(x^{-1},y^{-1})$ and $L_A(z,w)$. The coupling changes to $-C^{\mathsf T}$, with the overall sign immaterial. The same argument applies since the dual incidence relation and the circulation-space equality used above hold with primal and dual interchanged. The substitution permutes the two pairs of exponents and negates all four. It therefore takes every exchange line to an exchange line with the order reversed. For a merger of variables in $P_K$, use the permuted groups and the reciprocals of the positive multipliers in the transformed polynomial, then invert each group variable. This again reverses the coefficient lines and preserves log-concavity and the absence of internal zeros.

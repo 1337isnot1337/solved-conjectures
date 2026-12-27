@@ -22,6 +22,10 @@ The volume arguments use Alexandrov–Fenchel and the mixed volumes of consecuti
 * Cimasoni and coauthors prove the swap assertion in their Proposition 3.13 for diagrammatic Murasugi sums of length at most two. A [separate calculation for odd pretzel links](https://doi.org/10.5281/zenodo.25646580) treats a length-three model. Our inequalities do not require the existence of a successful crossing swap.
 * The hypersimplex formula records both signs and individual color totals in a basis. In addition to the two diagram classes, it gives the power inequality for the first layer of **any** connected alternating diagram.
 
+## Scope of the dual construction
+
+A further scope review caught an overstatement in the original split theorem. When the negative dual side satisfies the hypotheses, the proof represents $P_K(z^{-1},w^{-1},x^{-1},y^{-1})$ by tree counts up to a positive constant and a Laurent monomial. Reversing and permuting exponent lines transfers the inequalities to $P_K$. The [corrected statement and proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/SPLIT.md) specify how positive multipliers change when colors are merged.
+
 ## Independent internal review
 
 Each reader was a separate OpenAI Codex session. Their reviews covered the written implications under the cited inputs. The revisions below identify the research arguments before publication link and typesetting changes.
