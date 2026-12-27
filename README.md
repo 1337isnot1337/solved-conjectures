@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 534 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 193 none
+**Lean proofs of the 534 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 192 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -186,7 +186,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **192.** [Hendrey–Wood on optimal tree-decompositions for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) | ⬜ | **434.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
 | **193.** [Polyanskii’s Banach-space no-dimensional Tverberg problems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/README.md) | ⬜ | **435.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
 | **194.** [De Bernardi and coauthors on Banach spaces with packing and covering constant 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/README.md) | ⬜ | **436.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | ✅ |
-| **195.** [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | ⬜ | **437.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ✅ |
+| **195.** [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | ✅ | **437.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ✅ |
 | **196.** [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) | ⬜ | **438.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
 | **197.** [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) | ⬜ | **439.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
 | **198.** [Baek’s interweaving conjecture for laced cups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) | ✅ | **440.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |

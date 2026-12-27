@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Seymour orientation classification
+
+A new Lean module proves the [classification of vertex-transitive Seymour orientations](results/transitive-spheres/FORMALIZATION.md).
+
 ## 27 December 2026 — Fractional chromatic number and polynomial χ-boundedness
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) that a χ-bounded hereditary class can have fractional chromatic number at most $`\omega(G)^3`$ without being polynomially χ-bounded. They also find a class that is not χ-bounded although its fractional chromatic number is at most 4 and its triangle-free graphs are 4-colorable. This answers both questions of Tung Nguyen in [Problem 16 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf) in the negative. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/PROOF.md) applies the construction of [Briański, Davies and Walczak](https://arxiv.org/abs/2201.08814) to a digraph built from Borsuk graphs.
