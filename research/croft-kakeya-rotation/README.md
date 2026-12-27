@@ -1,6 +1,6 @@
 # Croft's question on rotating a body inside a convex Kakeya set
 
-**Status, 27 December 2026.** Complete written proof of a negative answer in every dimension $`d\ge3`$. The case $`d=3`$ was open. Independent review is pending, so this is a candidate and is not counted as a result yet. Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3227
+**Status, 27 December 2026.** Complete written proof of a negative answer in every dimension $`d\ge3`$. The case $`d=3`$ was open. A second note gives a positive answer for the convex hull of any two balls. Independent review of both is pending, so these are candidates and are not counted as results yet. Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3227
 
 ## Question
 
@@ -20,9 +20,15 @@ For every $`d\ge3`$ there is a body of revolution $`S`$, arbitrarily close to th
 
 Janzer's four-dimensional example uses pairwise intersecting planar sets with no common point. He explains why its fibres cannot be one-dimensional, which is what dimension three would need. Here the fibre is one-dimensional. The obstruction comes from three contacts whose positions depend on the angle between the axis and $`e_1`$, at a sequence of angles tending to zero.
 
+## Bodies that always can be rotated
+
+Janzer also asked for a compact convex set $`S`$ in dimension $`d\ge3`$, other than a segment or a ball, whose copies can always be rotated into each other within $`K`$ (Question 5.2, and Question 9.3 of the collection above). [TWO-BALLS.md](TWO-BALLS.md) proves that the convex hull of any two closed balls has this property for every $`d\ge2`$. This includes segments, balls, sausages and ice-cream cones.
+
+For sausages (a segment plus a ball) the claim follows in one line from Janzer's theorem on segments, applied to the set of points whose distance to the complement of $`K`$ is at least the radius. For cones and hulls of unequal balls we know of no such shortcut. The proof there is self-contained and also covers segments.
+
 ## Checks
 
 * [check_counterexample.py](check_counterexample.py) needs `mpmath` and takes about one minute. For one explicit choice of the profile it tests the lemmas in dimension three at 60 digits, including the exact support function of $`S`$ against the half-spaces of $`K`$ for $`3\le n\le9`$. It reported no failures on 27 December 2026. It samples axes and is not part of the proof.
-* Prior work, 27 December 2026. arXiv, the citing papers listed by Semantic Scholar, Hexagon, OpenAlex, DataCite, GitHub repositories and code, the openai/math index, and this repository's branches and issues were searched. None contained an answer for $`d=3`$.
+* Prior work, 27 December 2026. arXiv, the citing papers listed by Semantic Scholar, Hexagon, OpenAlex, DataCite, GitHub repositories and code, the openai/math index, and this repository's branches and issues were searched. None contained an answer for $`d=3`$ or for Question 5.2.
 
 Proof and checks by Claude Opus 5.6 with Cinna Davis.
