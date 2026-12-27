@@ -73,6 +73,10 @@ The [argument at orders 9 and 27](https://github.com/1337isnot1337/solved-conjec
 
 One session checked SHA-256 `db739ef77d7892f3a41adfc5a15076257868ee8a19b87a87a3d8e502538a9054` through the constancy of the residue on frequencies, including the restriction to the hyperplane and the reduced polynomial degree there. Another checked inversion, the finite differences and the deduction for alternating paths, assuming those residue properties and the leading digit theorem. Neither reported a gap.
 
+## A fourth-power calculation
+
+The [characteristic-five argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/four.md) leaves only leading point powers with two or more digits above two. In particular it covers all columns of prime-field degree at most five, and with the preceding degree lemma gives the unrestricted first-coordinate result at order 25. One independent session checked SHA-256 `2f572bfd92aa0c392bf7112f52dbcb1aaa558dfb26c443f28ba506474688dcda` through (5), including the single sums, normalized products and endpoint correction. Another checked the rest assuming those identities, including the borrow ratios and the shifted odd moment in the exceptional residue class. Neither reported a gap.
+
 None of these results settles the unrestricted lift question, the broader existence problem of Lazebnik and Wang, or the asymptotic lower bound for a single forbidden even cycle. The arguments use field operations and elementary path counts. They do not depend on the finite examples.
 
 The arguments in this directory were developed by OpenAI Codex with Cinna Davis in the research campaign of 27 December 2026.
