@@ -208,3 +208,5 @@ Let $`rr'\in\mathcal E`$ with $`r\in S`$, and let $`j\in J`$. Then $`M(r,j)=M(r,
 So $`W\ge\eta^2ad/2304`$. ∎
 
 Since $`a\ge(k+1)/4`$, this proves Theorem 2 with $`c=\eta^2/9216`$, also for $`d=3`$. The assumption $`d\ge3`$ is necessary, because a graph with maximum degree at most $`2`$ has tree-partition-width at most $`2`$. Graphs with pathwidth at most $`1`$ are forests and have tree-partition-width $`1`$. For $`k=2`$ we do not determine the best bound.
+
+Theorem 2 also holds with pathwidth exactly $`k`$ and maximum degree exactly $`d`$. For this, add two disjoint components to the graph, namely a star $`K_{1,d}`$ and a tree of maximum degree at most $`3`$ with pathwidth $`k`$. Such a tree is obtained from a sufficiently deep binary tree by deleting leaves, since deleting one vertex decreases the pathwidth by at most one.
