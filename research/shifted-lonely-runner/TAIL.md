@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026
 
-**Alternative proof under numerical review.** The [uniform bound](https://github.com/1337isnot1337/solved-conjectures/blob/e3069db61335dd75972f42d6128816f5bcb5d737/research/shifted-lonely-runner/UNIFORM.md) has a short proof using a published calculation by David H. Silver. Here we supply a second way to check the large sizes. Its only external inputs are the fourteen tables of moves. The [new checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/shifted-lonely-runner/check_tail.py) uses the [ordinary moves and allocation routine](https://github.com/1337isnot1337/solved-conjectures/blob/e3069db61335dd75972f42d6128816f5bcb5d737/research/shifted-lonely-runner/check_layers.py) and the [direct small-range routines](https://github.com/1337isnot1337/solved-conjectures/blob/e3069db61335dd75972f42d6128816f5bcb5d737/research/shifted-lonely-runner/check_uniform.py). It does not call the transfer calculation.
+**Alternative proof with an exact replay.** The [uniform bound](https://github.com/1337isnot1337/solved-conjectures/blob/e3069db61335dd75972f42d6128816f5bcb5d737/research/shifted-lonely-runner/UNIFORM.md) has a short proof using a published calculation by David H. Silver. Here we supply a second way to check the large sizes. Its only external inputs are the fourteen tables of moves. The [new checker](https://github.com/1337isnot1337/solved-conjectures/blob/e393087754052f1a63b50726fd0fdc95f9ced9a6/research/shifted-lonely-runner/check_tail.py) uses the [ordinary moves and allocation routine](https://github.com/1337isnot1337/solved-conjectures/blob/e3069db61335dd75972f42d6128816f5bcb5d737/research/shifted-lonely-runner/check_layers.py) and the [direct small-range routines](https://github.com/1337isnot1337/solved-conjectures/blob/e3069db61335dd75972f42d6128816f5bcb5d737/research/shifted-lonely-runner/check_uniform.py). It does not call the transfer calculation.
 
 The target of this check is
 $$
@@ -59,3 +59,31 @@ For $n\ge H$, let $k=\lfloor100n/8799\rfloor$ and $N=n+k$. Then $k\le100N/8899\l
 Between $56{,}320{,}000$ and $H-1$, check the first $n$ at which each required $k$ occurs, starting with the left endpoint. If $s=T(n+k)\ge k$, the same schedule retuned at larger budgets proves the claim through every subsequent block requiring at most $s$ savings. Resume at $s+1$. The checker rejects any shortfall. This is the retuning argument in [the uniform proof](https://github.com/1337isnot1337/solved-conjectures/blob/e3069db61335dd75972f42d6128816f5bcb5d737/research/shifted-lonely-runner/UNIFORM.md), and is independent of the monotonicity of the numerical lower bound.
 
 The checker also exercises touching endpoints, identical labels, a nontrivial scale divisor, a same-window collision, the order of cancellation and outward rounding. It takes the same optional absolute data directory as the layer checker. It uses integer and rational arithmetic throughout. No earlier output or hosted verification log is used as an input.
+
+## Reproduction and review
+
+The first run at [the initial revision](https://github.com/1337isnot1337/solved-conjectures/commit/4c493164b4159f75de314d8d95261a310211f047) stopped before reading the tables. One control had the wrong expected interval. In the test window $[10,200)$ with labels 1 and 11, the larger scale $11c$ is eligible for $N/c$ in $[110,200)$. The unblocked interval is therefore $[10,110)$. [The correction](https://github.com/1337isnot1337/solved-conjectures/commit/e393087754052f1a63b50726fd0fdc95f9ced9a6) changes only that expected answer. The rule for computing conflicts and all numerical parameters are unchanged.
+
+Two independent internal readers checked the argument by inspection. Both found the prime decomposition, conflict cutoffs, one-sided bound, pairing and retuning valid. The second reader identified the bad control and confirmed that the reading covers the corrected interval. Those readings were conditional on the actual computation. The replay below is the authors’ numerical check. No formal verification or external referee report is claimed.
+
+Run [check_tail.py](https://github.com/1337isnot1337/solved-conjectures/blob/e393087754052f1a63b50726fd0fdc95f9ced9a6/research/shifted-lonely-runner/check_tail.py) with Python 3.10 or newer alongside [check_uniform.py](https://github.com/1337isnot1337/solved-conjectures/blob/e393087754052f1a63b50726fd0fdc95f9ced9a6/research/shifted-lonely-runner/check_uniform.py) and [check_layers.py](https://github.com/1337isnot1337/solved-conjectures/blob/e393087754052f1a63b50726fd0fdc95f9ced9a6/research/shifted-lonely-runner/check_layers.py). The first two files verify the digest of the next file before importing it. Python 3.13.18 with `-I -B` took 26.51 seconds on a standard CPU on 27 December 2026. All three files were checked against their digests and all fourteen input tables were fetched and checked. No earlier saved count is required.
+
+| File | SHA-256 at the corrected revision |
+| --- | --- |
+| check_tail.py | `2116fe1823265f8a2a62c3287a76c83019ec941a6632ef80f71c0d3b446e2f8f` |
+| check_uniform.py | `276ea033c99acec6e2be6708863394c6e7f161a187c0a7c850f887fac45a57e5` |
+| check_layers.py | `03cccdc08fd70626496507ff17ec072c0f7cb4cdac753b3deece2488ce60c18e` |
+
+The output SHA-256 including the final newline was `4fdd772a52a7607bdc6101b75de3fe8844ef9d694d0ae0aa4bf9cdb8e4634ebd`.
+
+```text
+core 520 intervals 28080 jumps 10507 pieces 514 entries 991982
+kept 1342 mass 1413 loss 60193704612989 seed x 10^15 11240263782431
+bridge 9688 first 640072 last 7983071 end 702430454
+start tier 151 windows 59933
+direct checks 6272 last block 640072 misses 1 last misses [(20341, 20340)]
+denominator 87.99066 from 1787820 and 87.99 from 1789819
+PASS
+```
+
+Here “loss” is $10^{21}L$ and the printed slope is rounded down. The large-size calculation gives $H=702{,}430{,}454$ and needs 9,688 intermediate evaluations. The single miss in the direct check is the block requiring 20,341 in the stronger statement. The routine checks the two neighboring budgets as in the uniform proof. The bound with denominator 87.99066 has no exceptional size in the stated range.
