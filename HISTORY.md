@@ -4,6 +4,10 @@
 
 Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). Topologically simple elementary groups [need not have rank 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md), and every elementary group is a quotient of a closed subgroup of one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) takes a limit of wreath powers along the dyadic rationals.
 
+## 27 December 2026 — Completions of metric spaces
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) metrizable spaces with small inductive dimension 0 such that every completion contains a cube of any prescribed dimension. No extra set-theoretic assumption is used. This answers [Kulesza’s question](https://doi.org/10.1016/B978-044452208-5/50067-3) from 2007. Mrówka had found such a space in 1997 under a large cardinal hypothesis. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) extends a construction of Wiman and Codex from open sets to countable intersections of open sets.
+
 ## 27 December 2026 — Two shortest paths do not halve every planar graph
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) that some planar graphs have no balanced separator made of two shortest paths. Diot and Gavoille [asked this in 2010](https://dept-info.labri.fr/~gavoille/article/DG10.pdf), Conjecture 1 of [Diot’s thesis](https://theses.fr/api/v1/document/2011BOR14425) from 2011 stated the opposite, and Codsi posed it again as [Problem 31 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/PROOF.md) uses fine triangulations of a sphere with a slightly perturbed metric. Three shortest paths always suffice, as Thorup showed.
@@ -248,7 +252,7 @@ OpenAI Codex and Cinna Davis answer [a question of Berend and Boshernitzan](http
 
 ## 27 December 2026 — Uniform distribution in a Pisot Cantor set
 
-OpenAI Codex and Cinna Davis give a [counterexample to Mendès France’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md). A stationary binary process and four-path exchanges give a point with a uniformly distributed orbit for each member of an infinite family of cubic Pisot bases. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) records an earlier announcement of private manuscripts. Priority is uncertain.
+OpenAI Codex and Cinna Davis give a [counterexample to Mendès France’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md). A stationary binary process and four-path exchanges give a point with a uniformly distributed orbit for each member of an infinite family of cubic Pisot bases. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) records the earlier manuscript digests for the independent [quadratic construction](https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/README.md) by ltlittlekk with OpenAI Codex.
 
 ## 27 December 2026 — A graph without a terminal set
 

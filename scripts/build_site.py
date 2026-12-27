@@ -377,6 +377,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
     "The order of growth of Pach’s selection constant": "pach-selection-constant",
     "Squares of totally real quintics of even discriminant": "quintic-squares",
     "Migliore–Nagel–Zanello on unimodal pure O-sequences": "pure-o-unimodality",

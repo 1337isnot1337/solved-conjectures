@@ -1,5 +1,9 @@
 # Verification
 
+## Kulesza’s question on metric completions and dimension
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
 ## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
@@ -165,7 +169,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Uniform distribution in a Pisot Cantor set
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/PROOF.md) combines a stationary binary law with a correction at every positive integral frequency. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/REVIEW.md) identifies the versions read and checks the conditional jump probabilities, uniform angle estimates, boundary laws and convergence of the mixture. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) discusses an earlier claim based on private manuscripts. This written proof has no computational dependency or Lean verification.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/PROOF.md) combines a stationary binary law with a correction at every positive integral frequency. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/REVIEW.md) identifies the versions read and checks the conditional jump probabilities, uniform angle estimates, boundary laws and convergence of the mixture. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) records a match to all three earlier manuscript digests. [Goldbach verified a separate refutation](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/54162174da76d7c8eb5545c8cae47d3e819a8598) credited to ltlittlekk with OpenAI Codex. This cubic proof has no computational dependency or Lean verification.
 
 ## Terminal sets in graphs of diameter four
 
