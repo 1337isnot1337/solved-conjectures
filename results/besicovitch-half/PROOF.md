@@ -110,9 +110,9 @@ Take nonnegative red radii $`s,x`$ with $`s+x=l`$ and a number $`\delta\ge0`$. A
 
 ```math
 \begin{aligned}
-2\max(l,M)&<T,\\
-|p-y_j|+s+v_j&\le T+\delta,\\
-|f-y_j|+x+v_j&<T
+2\max(l,M)&\lt T,
+\\ |p-y_j|+s+v_j&\le T+\delta,
+\\ |f-y_j|+x+v_j&\lt T
 \end{aligned}
 ```
 
@@ -120,9 +120,9 @@ for all blue indices. If there is a number $`g>0`$ such that
 
 ```math
 \begin{aligned}
-hg&>\delta,\qquad g\le1,\qquad g+\delta\le s\le V_p,\qquad x+g+\delta\le V_f,\\
-2l+2g+\delta&<T+cg,\qquad 2M+g\le T\ \text{if } s>1,\\
-(2s-\delta)(\sqrt{2x+\delta}-\sqrt{\delta})^2
+hg&>\delta,\qquad g\le1,\qquad g+\delta\le s\le V_p,\qquad x+g+\delta\le V_f,
+\\ 2l+2g+\delta&\lt T+cg,\qquad 2M+g\le T\ \text{if } s>1,
+\\ (2s-\delta)(\sqrt{2x+\delta}-\sqrt{\delta})^2
 &>(2g+\delta)(2x+2g+\delta),
 \end{aligned}
 ```
@@ -135,7 +135,7 @@ Use the balls in the normalized compact pairs, shrinking them as before. For a r
 |z-p|\le s,\qquad |z-y_j|\ge T-v_j=:D,\qquad |z-p|\ge s-\delta.
 ```
 
-We claim $`|z-f|>x+2g+\delta`$. For $`0<t<1`$ set $`m=(1-t)p+tf`$. The two cross bounds and the triangle inequality give
+We claim $`|z-f|>x+2g+\delta`$. For $`0\lt t<1`$ set $`m=(1-t)p+tf`$. The two cross bounds and the triangle inequality give
 
 ```math
 |z-m|\ge (1-t)(s-\delta)+tx .
@@ -146,8 +146,8 @@ Indeed $`|m-y_j|\le(1-t)(D-s+\delta)+t(D-x)`$. The identity for a weighted mean 
 ```math
 \begin{aligned}
 |z-f|^2
-&=\frac{|z-m|^2-(1-t)|z-p|^2}{t}+(1-t)l^2\\
-&\ge x^2+(1-t)(2s-\delta)(2x+\delta)
+&=\frac{|z-m|^2-(1-t)|z-p|^2}{t}+(1-t)l^2
+\\ &\ge x^2+(1-t)(2s-\delta)(2x+\delta)
 -\frac{1-t}{t}(2s-\delta)\delta .
 \end{aligned}
 ```
@@ -177,7 +177,7 @@ F(u)=\min\left(T-M+1-\max(u_1,u_2),\ T-(M+u_1+u_2)/2\right).
 Use rows $`u`$ for $`p`$ and $`w`$ for $`f`$. Set $`J=2T-M-\max(u_1+w_2,u_2+w_1)`$. We require
 
 ```math
-x<F(w),\qquad a<F(u),\qquad a+x<J.
+x\lt F(w),\qquad a\lt F(u),\qquad a+x\lt J.
 ```
 
 Indeed the two blue radii must add to $`M`$ and be strictly below $`T-\max(u_i+a,w_i+x)`$ for the respective indices. Both strict bounds exceed $`M-1`$ and their sum exceeds $`M`$ by the three tests, so the split is possible. In the implementation use a lower bound on $`T`$, upper bounds on $`M,x`$, and round upper limits for $`a`$ downwards before subtracting a grid step. The choice among the listed trial values for $`s`$ affects only which sufficient tests are attempted.
@@ -193,28 +193,28 @@ W=\max(|f-y_v|+L-s,|p-y_v|+s),\qquad
 D_*=\min(T-M+1,2T-M-W).
 ```
 
-Suppose $`W<T-M+1`$ and $`D_*>|f-y_j|+L-s`$. Choose the blue radius $`v_v`$ as close to $`\min(1,T-W)`$ as needed from below, or equal when allowed. We can take $`v_v\ge M-1`$, including when $`M=2`$ since then $`T-W>1`$. The radius at $`y_j`$ is $`M-v_v`$. Thus every cross term except $`p,y_j`$ is strictly below $`T`$, and $`T-(M-v_v)`$ approaches $`D_*`$. Within-side terms are strictly below $`T`$. The limiting segment argument produces a red point $`z`$ on a further subsequence with
+Suppose $`W\lt T-M+1`$ and $`D_*>|f-y_j|+L-s`$. Choose the blue radius $`v_v`$ as close to $`\min(1,T-W)`$ as needed from below, or equal when allowed. We can take $`v_v\ge M-1`$, including when $`M=2`$ since then $`T-W>1`$. The radius at $`y_j`$ is $`M-v_v`$. Thus every cross term except $`p,y_j`$ is strictly below $`T`$, and $`T-(M-v_v)`$ approaches $`D_*`$. Within-side terms are strictly below $`T`$. The limiting segment argument produces a red point $`z`$ on a further subsequence with
 
 ```math
 |z-p|\le s,\qquad |z-y_j|\ge D
 ```
 
-for any fixed $`D<D_*`$. Only a single such choice is needed.
+for any fixed $`D\lt D_*`$. Only a single such choice is needed.
 
 Let $`a=D-|p-y_j|`$. For either $`q=f`$ or $`q=O`$, the red root, we obtain a lower bound for $`|z-q|`$ from $`D-|q-y_j|`$, $`|p-q|-s`$ and the following estimates for $`t=1/8,2/8,\ldots,7/8`$. With $`m=(1-t)p+tq`$ use
 
 ```math
 \begin{aligned}
-|m-y_j|^2&=(1-t)|p-y_j|^2+t|q-y_j|^2-t(1-t)|p-q|^2,\\
-t|z-q|^2&\ge \max(0,D-|m-y_j|)^2-(1-t)s^2+t(1-t)|p-q|^2 .
+|m-y_j|^2&=(1-t)|p-y_j|^2+t|q-y_j|^2-t(1-t)|p-q|^2,
+\\ t|z-q|^2&\ge \max(0,D-|m-y_j|)^2-(1-t)s^2+t(1-t)|p-q|^2 .
 \end{aligned}
 ```
 
 Call the resulting nonnegative lower bounds $`b,o`$ respectively. It is impossible to have $`a>s`$ or $`b>L+s`$. There are two further tests when $`a>0`$.
 
-* Take $`g`$ positive and at most $`a,(a+b-L)/2,V+a-L`$, where $`V=\max(1,\min_i |f-y_i|-1)`$ for $`i=j,v`$. Use radii $`a-g,L-a+g,g`$ at $`p,f,z`$ and split $`M`$ between the blue children with unit caps. Disjointness follows from the three distance lower bounds $`L,a,b`$. When the radius at $`f`$ exceeds one it still misses both blue balls, by $`V`$. It suffices that $`2L+s-a+2g<c(L+M+g)`$ and that the blue radii can be chosen strictly below
+* Take $`g`$ positive and at most $`a,(a+b-L)/2,V+a-L`$, where $`V=\max(1,\min_i |f-y_i|-1)`$ for $`i=j,v`$. Use radii $`a-g,L-a+g,g`$ at $`p,f,z`$ and split $`M`$ between the blue children with unit caps. Disjointness follows from the three distance lower bounds $`L,a,b`$. When the radius at $`f`$ exceeds one it still misses both blue balls, by $`V`$. It suffices that $`2L+s-a+2g\lt c(L+M+g)`$ and that the blue radii can be chosen strictly below
   $`T+hg-\max(|f-y_i|+L-a, |p-y_i|+s)`$. Indeed $`|z-f|\le L+s`$ and $`|z-y_i|\le s+|p-y_i|`$, so every term is then short enough.
-* Instead attach a ball of radius $`\varepsilon>0`$ at $`z`$ to the old red triangle. Use $`\varepsilon\le\min(1,a-r_p,b-r_f,o-r_O)`$ for its disjointness. Let $`R`$ be the red semiperimeter and $`E_i`$ the red triangle quantities. Take $`U=c(R+M)+h\varepsilon`$. The new within-side terms are short enough when $`s+L+1<U`$, since every red centre is at distance at most $`L`$ from $`p`$. The old terms are below $`c(R+M)`$ within each colour. The cross terms are short if the two blue radii adding to $`M`$ can be chosen strictly below $`\min(U+\varepsilon-R-E_i,U-s-|p-y_i|)`$.
+* Instead attach a ball of radius $`\varepsilon>0`$ at $`z`$ to the old red triangle. Use $`\varepsilon\le\min(1,a-r_p,b-r_f,o-r_O)`$ for its disjointness. Let $`R`$ be the red semiperimeter and $`E_i`$ the red triangle quantities. Take $`U=c(R+M)+h\varepsilon`$. The new within-side terms are short enough when $`s+L+1\lt U`$, since every red centre is at distance at most $`L`$ from $`p`$. The old terms are below $`c(R+M)`$ within each colour. The cross terms are short if the two blue radii adding to $`M`$ can be chosen strictly below $`\min(U+\varepsilon-R-E_i,U-s-|p-y_i|)`$.
 
 All blue splits in these last tests use unit caps. For bounds $`X,Y`$ the sufficient and necessary strict tests are $`\min(X,Y)>M-1`$ and $`X+Y>M`$.
 

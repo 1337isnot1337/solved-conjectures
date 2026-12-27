@@ -36,7 +36,7 @@ The SHA-256 digests are
 
 ```text
 5a8fc8c66c88a5ea716b19d80c526bb9ec47228129e9f9f020bf5ac99de4a772  reviewed research proof
-ae26145a5d1f79cac81419e74225d3ca29a40cd30ceb422561cb384c776c5231  publication proof
+da26619abe2e09ddfba884460349501bffbb6f55d93f856868791fda344d080f  publication proof
 3ee07f8b2c8ceaefa89d02c020ee238dad15f483a79f47c6999a4bca2043c3ca  Python checker
 ```
 
