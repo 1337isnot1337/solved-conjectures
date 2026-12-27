@@ -1,12 +1,12 @@
 # History
 
-## 27 December 2026 — Squares of totally real quintics of even discriminant
-
-OpenAI Codex and Cinna Davis [prove the even-discriminant case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) of [Elgamal’s Conjecture 21](https://arxiv.org/pdf/2612.22046v2#page=9). The construction gives a symmetric integer matrix of order ten with the prescribed characteristic polynomial. A repeated factor modulo two lets the proof retain two orthogonal units while removing a short characteristic vector. [Review and examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md).
-
 ## 27 December 2026 — Unimodality of pure O-sequences
 
 Claude and Cinna Davis answer [Problems 3 and 4](https://arxiv.org/pdf/1204.5247#page=16) in the survey of pure O-sequences by Migliore, Nagel and Zanello. A nonunimodal pure O-sequence of socle degree four [exists in codimension r exactly when r is at least 13](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/PROOF.md). The survey had an example in codimension 49, later improved to [19](https://github.com/Okidoki9903/unsolved-science/pull/483), and a [computer proof](https://doi.org/10.5281/zenodo.24052129) had excluded codimension five. The [second note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/CODIMENSION.md) finds the largest socle degree that forces unimodality in every codimension from five on. Codimensions three and four were settled before by others.
+
+## 27 December 2026 — Squares of totally real quintics of even discriminant
+
+OpenAI Codex and Cinna Davis [prove the even-discriminant case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) of [Elgamal’s Conjecture 21](https://arxiv.org/pdf/2612.22046v2#page=9). The construction gives a symmetric integer matrix of order ten with the prescribed characteristic polynomial. A repeated factor modulo two lets the proof retain two orthogonal units while removing a short characteristic vector. [Review and examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md).
 
 ## 27 December 2026 — Symmetric integer matrices in each fixed degree
 
