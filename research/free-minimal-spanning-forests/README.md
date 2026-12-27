@@ -31,10 +31,10 @@ At the jump there is a positive chance that the two vertices are not joined at l
 
 ## Verification
 
-The [proof](PROOF.md) is written and is not Lean verified. One other AI session read all of it and found no gap. The [review record](REVIEW.md) says what was checked. A [small program](check.py) tests the numerical inequalities and compares both recursions with simulations. The proof does not depend on it. From this directory, with Python 3.10 or later and NumPy, run
+The [proof](PROOF.md) is written and is not Lean verified. One other AI session read all of it and found no gap. The [review record](REVIEW.md) says what was checked. A [small program](check.py) tests the numerical inequalities and compares both recursions with simulations. The proof does not depend on it. It uses only the Python standard library. From this directory, run
 
 ```sh
-python3 -B check.py
+python3 -I -B check.py
 ```
 
 ## What is not decided

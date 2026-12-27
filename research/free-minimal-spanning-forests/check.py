@@ -3,8 +3,6 @@ import math
 import random
 from fractions import Fraction as F
 
-import numpy as np
-
 
 def psi_a(p, a):
     return 1 - (1 - p**4) * (1 - p**3 * a * a) ** 32
@@ -47,14 +45,14 @@ for depth, runs in ((1, 4000), (2, 1500)):
         assert abs(seen - a) < 4.5 * math.sqrt(a * (1 - a) / runs), (depth, p, seen, a)
         print(f"Theorem A, depth {depth}, p={p}: recursion {a:.4f}, simulation {seen:.4f}")
 
-rng = np.random.default_rng(11)
-
 
 def block(n, p, beta, runs):
     """Estimate Phi_p(beta) on a block with n vertices and fibres {2i, 2i+1}."""
+    pairs = n * (n - 1) // 2
+    mean, sd = pairs * p, math.sqrt(pairs * p * (1 - p))
     hits = 0
     for _ in range(runs):
-        parent = list(range(n))
+        parent = [i - (i % 2) if i > 1 and random.random() < beta else i for i in range(n)]
 
         def find(x):
             while parent[x] != x:
@@ -62,14 +60,11 @@ def block(n, p, beta, runs):
                 x = parent[x]
             return x
 
-        # Multigraph version of G(n,p), which has slightly fewer distinct edges.
-        k = rng.binomial(n * (n - 1) // 2, p)
-        for x, y in zip(rng.integers(0, n, k).tolist(), rng.integers(0, n, k).tolist()):
+        # Random pairs with repetition, so slightly fewer distinct edges than in G(n,p).
+        for _ in range(max(0, round(random.gauss(mean, sd)))):
+            x, y = int(random.random() * n), int(random.random() * n)
             if x // 2 != y // 2:
                 parent[find(x)] = find(y)
-        for i in np.flatnonzero(rng.random(n // 2) < beta).tolist():
-            if i:
-                parent[find(2 * i)] = find(2 * i + 1)
         hits += find(0) == find(1)
     return hits / runs
 
@@ -79,7 +74,7 @@ p0 = 3 / (4 * n)
 low = 1 - (1 - p0) * (1 - 3 / n) ** (m - 1)
 r = n * p0 * (1 + low)
 assert p0 * r / (1 - r) < 3 / n
-high = block(n, p0, 1 - (1 - p0) * 0.95 ** (m - 1), 600)
+high = block(n, p0, 1 - (1 - p0) * 0.95 ** (m - 1), 2000)
 print(f"Theorem B, N={n // 2}: low bound {p0 * r / (1 - r):.6f} < {3 / n:.6f}, high value {high:.3f} (needed > 0.05)")
 assert high > 0.05
 print("all checks passed")
