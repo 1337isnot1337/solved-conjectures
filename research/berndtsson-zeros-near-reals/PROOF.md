@@ -355,7 +355,7 @@ Korevaar’s conjecture itself, for points with two integer coordinates, is not 
 ## References
 
 - [B] B. Berndtsson, [Zeros of analytic functions of several variables](https://doi.org/10.1007/BF02385999), Ark. Mat. 16 (1978), 251–262.
-- [B2] B. Berndtsson, [Plurisubharmonic functions and real submanifolds of $\mathbb C^n$](https://arxiv.org/abs/2210.00530), Indag. Math. 34 (2023).
+- [B2] B. Berndtsson, [Plurisubharmonic functions and real submanifolds of ℂⁿ](https://arxiv.org/abs/2210.00530), Indag. Math. 34 (2023).
 - [HL] W. K. Hayman and E. F. Lingham, [Research Problems in Function Theory](https://arxiv.org/pdf/1809.07200), Problem 7.19.
 - [KH] J. Korevaar and S. Hellerstein, Discrete sets of uniqueness for bounded holomorphic functions $f(z,w)$, Proc. Sympos. Pure Math. 11 (1968), 273–284.
 - [R] L. I. Ronkin, Some questions of completeness and uniqueness for functions of several variables, Funct. Anal. Appl. 7 (1973), 37–45.
