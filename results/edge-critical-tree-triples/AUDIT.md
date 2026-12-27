@@ -22,7 +22,7 @@ For a direct check of the count, set $`m=n-8`$. The first type contributes $`m(m
 
 Three independent readers, one using OpenAI Codex and two using Gemini, checked all four sections of the [exact proof](https://github.com/1337isnot1337/solved-conjectures/blob/c16a9a0bef66ed478026afb6c6d3cc85236b99de/research/edge-critical-tree-triples/EXACT.md), SHA-256 `a5b8e4a8c8daba8b96d88418536b36c633ddc29e52e68f13c4bd135ceee1aa41`. They checked the hub’s exceptional triple, the matching constraint at each vertex, the count by heavy pairs, the disjointness of the supports, the bound on the exceptional set and the two remaining degree sequences. The matching bound uses the [Tutte–Berge formula, Theorem 2](https://courses.grainger.illinois.edu/cs598csc/sp2010/Lectures/Lecture7.pdf#page=1). The calculation on eight and nine vertices is by hand. No mathematical gap was reported.
 
-Two clarifications in the publication copy make explicit that at most 79 vertices are excluded when completing 40 heavy pairs and that the bound outside the largest support refers to the pairs counted by $`m_2`$. Reversing these two wording changes recovers the reviewed file. The publication digest is `763de5e5dbeb041707dc4728e323d6189681d76e077e177ca80ce488f0136d9e`.
+Two clarifications in the publication copy make explicit that at most 79 vertices are excluded when completing 40 heavy pairs and that the bound outside the largest support refers to the pairs counted by $`m_2`$. The three edges of the expanded path in item 2 of Section 2 are set inline to display correctly on GitHub. Reversing the formatting and two wording changes recovers the reviewed file. The publication digest is `55bd06d35c2e439f797235b02db7e3eab27276c24626b3bf6bd2d1e60d4b09f1`.
 
 ### Stability and eventual formulas
 
