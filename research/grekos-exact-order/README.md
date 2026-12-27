@@ -25,9 +25,12 @@ The [verification notes](general-order.md#lean-verification-and-finite-checks)
 separate the written and formal parts. Lean proves the equivalence to
 [finite certificates](GrekosExactCertificate.lean), the
 [protection test for periodic tails](GrekosExactTailIff.lean) and
-[binary reconstruction and gluing](GrekosBinary.lean). The Lean
-endpoint result still assumes the gap extension at that order. Its
-existence for every stage is the main written argument.
+[binary reconstruction and gluing](GrekosBinary.lean). The
+[local certificate theorems](local-certificates.md) also verify the digit
+schedules, bounded refutations for signed candidates, stability under
+changes away from pinned digits, and coverage between the paired endpoints.
+The Lean endpoint result still assumes the gap extension at that order.
+Its existence for every stage is the main written argument.
 
 ## Bounds on exceptional deletions
 
@@ -56,7 +59,7 @@ The [single-mark](finite-extension.md) and [several-mark](several-marks.md) cycl
 
 The [order-six construction](order-six.md) protects the marks while creating infinitely many gaps in tenfold sums after each marked deletion. At this order, two complementary quadruples can each contain a term whose value has yet to be fixed. Recording allowable intervals in the low residues lets the argument test collisions before choosing the final coefficients.
 
-All three constructions are **written proofs for review**. The [Lean reduction](GrekosExactOrder.lean) applies to every $`h\ge3`$. It proves $`S(h)=2h-1`$ assuming [one gap extension](GrekosExactDefs.lean) at that order. The [mark extension](GrekosExactMark.lean) is unconditional. The [limit proof](GrekosExactLimit.lean) turns the two extension steps into infinitely many marked deletions, each with infinitely many gaps. At order four there are also Lean proofs of the carry bounds, pair decoding and reset tests. At six, Lean checks [interval filling](GrekosSixLift.lean), [the schedule of slots](GrekosSixSample.lean) and [the exclusion for incomplete rows](GrekosSixGuard.lean). The gap constructions themselves, including the local validators, still require written arguments. See the verification notes for [order four](order-four.md#verification-and-scope) and [order six](order-six.md#limit-and-scope).
+All three constructions are **written proofs for review**. The [Lean reduction](GrekosExactOrder.lean) applies to every $`h\ge3`$. It proves $`S(h)=2h-1`$ assuming [one gap extension](GrekosExactDefs.lean) at that order. The [mark extension](GrekosExactMark.lean) is unconditional. The [limit proof](GrekosExactLimit.lean) turns the two extension steps into infinitely many marked deletions, each with infinitely many gaps. At order four there are also Lean proofs of the carry bounds, pair decoding and reset tests. At six, Lean checks [interval filling](GrekosSixLift.lean), [the schedule of slots](GrekosSixSample.lean) and [the exclusion for incomplete rows](GrekosSixGuard.lean). Instantiating the validators and constructing the extensions at every stage still require written arguments. See the verification notes for [order four](order-four.md#verification-and-scope) and [order six](order-six.md#limit-and-scope).
 
 ## Target
 
