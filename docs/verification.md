@@ -1621,6 +1621,16 @@ python3 -I -B results/cho-rainbow-rectangles/check.py
 
 The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/check.py) checks properness, intersecting column palettes and an odd cycle for each pair of rows at every width from 4 through 64. It also tests every selection of two rows and half the columns at widths 4 through 8.
 
+## Submatrices containing every symbol
+
+The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) give asymptotic results. For the [finite examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md), run the following at the repository root using Python 3.11 or later with assertions enabled.
+
+```sh
+python3 -I -B results/latin-square-symbol-coverage/check_rectangles.py
+```
+
+The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/check_rectangles.py) tests the averaging formula, both directions of the cover argument on every reduced square of orders two through four, and counts of switches in nine bipartite graphs. The asymptotic proofs are independent of these checks.
+
 ## Small covers of even Latin squares
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-PARITY.md) applies in every positive even order. To reproduce the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md), run this command at the repository root with Python 3.11 or later and assertions enabled.
