@@ -100,6 +100,10 @@ Two other project sessions checked the [count for arbitrary graphs](https://gith
 
 The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/REVIEW.md) cover the two directions of the discrete equivalence, the short cut systems, the count of boundary circles on the two closed sides of each separator, the charging of lengths introduced during the recursion, and the lower examples with prescribed perimeters. They also cover the homology carried by disjoint graph neighborhoods and the bounded-gonality lift. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/SOURCES.md) separates the sum estimates from the open maximum-length problem. No numerical certificate or Lean proof is involved.
 
+## Rational approximation to E-values
+
+Separate OpenAI Codex sessions checked the [degree estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/DEGREES.md), the [product argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/PRODUCTS.md), the [continued-fraction criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/CONTINUED.md) and the [comparison with Long’s theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/OVERLAP.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/REVIEW.md) identifies the source versions and preprint assumptions. The proofs are written and use no numerical certificate or Lean verification.
+
 ## Binary symmetric channel reliability
 
 Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.

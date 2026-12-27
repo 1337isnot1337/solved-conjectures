@@ -24,6 +24,10 @@ OpenAI Codex and Cinna Davis prove the [bounded-gonality case of Guth’s questi
 
 OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
 
+## 27 December 2026 — Approximation to E-values
+
+The [degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/DEGREES.md) lowers the general irrationality-exponent estimate from $`D(D+1)`$ to $`2D`$ for rational-coefficient $`E`$-functions at real algebraic arguments of degree $`D`$. A [second argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/CONTINUED.md) shows that every irrational automatic continued fraction is quadratic over $`\mathbb Q`$ or transcendental over the field of all broad $`E`$-values. Both use a [preprint input from Barez](https://hexagonmath.org/pdf/2612.05926v1#page=9). [Fischler and Rivoal’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/3111) remains open.
+
 ## 27 December 2026 — Lean proof of the test for ideal clutters
 
 A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
