@@ -27,8 +27,8 @@ Theorem 4.3 on p. 249 instead prints $`m\ge n^2/4`$, <https://users.renyi.hu/~p_
 * The proof gives the stronger finite inequality, examples at every order and equality cases for the inequality. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/PROOF.md>
 * The review compares the two source statements, checks the counting argument and describes the earlier results on books in graphs. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/REVIEW.md>
 
-OpenAI Codex developed the proof and checked the argument in separate passes. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-threshold-subgraphs-above-mantel) groups the statements from this paper. Each theorem awaits a proof.
+OpenAI Codex developed the proof and checked the argument in separate passes. The theorems were later [verified in Lean](FORMALIZATION.md). There is no external refereeing.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-threshold-subgraphs-above-mantel) states them with proof placeholders.
 
 <details>
 <summary>Citation</summary>

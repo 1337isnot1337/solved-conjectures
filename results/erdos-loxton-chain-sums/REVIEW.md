@@ -54,7 +54,7 @@ The search through 26 December 2026 found no earlier answer to this precise prim
 
 The search also covered arXiv, DataCite, OEIS, indexed web and GitHub results, selected formal libraries, public problem catalogues and research registries. Some checks used file names or search indexes only. OpenAlex rate limits, DataCite timeouts and incomplete access to Conjectures.io and the Erdős Problems forum limited coverage. Unindexed work and papers using other terminology may have been missed. These checks do not establish priority.
 
-OpenAI Codex carried out the mathematical and source checks. This is an internal review of a written proof. No external refereeing or formal verification is claimed.
+OpenAI Codex carried out the mathematical and source checks. This is an internal review of a written proof. No external refereeing is claimed. This review covers the written proof; the [Lean formalization](FORMALIZATION.md) of the power bound came later.
 
 ## Checks on the sharper estimates
 

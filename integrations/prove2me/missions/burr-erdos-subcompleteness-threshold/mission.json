@@ -1,0 +1,62 @@
+{
+  "name": "Two questions of Burr and Erdős on perturbed sequences",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBurrErdosPerturbations.subcompleteness_threshold",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBurrErdosPerturbations",
+      "title": "Finite subset sums and upward perturbations",
+      "file": "Definitions/Def_Prove2MeBurrErdosPerturbations.lean",
+      "natural_language_statement": "Finite sums use distinct indices, allowing equal values at different indices and the empty sum. A positive integer sequence is subcomplete if these sums contain an infinite arithmetic progression of positive step and complete if they contain all sufficiently large integers. A budget X allows replacing a term sₙ by an integer in [sₙ,sₙ+Xₙ].\n\nS. A. Burr and P. Erdős, Completeness properties of perturbed sequences (1981), p. 455, <https://users.renyi.hu/~p_erdos/1981-02.pdf#page=10>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Two questions of Burr and Erdős on perturbed sequences, https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/PROOF.md (problem source, S. A. Burr and P. Erdős, Completeness properties of perturbed sequences (1981), p. 455, https://users.renyi.hu/~p_erdos/1981-02.pdf#page=10)",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "subset-sums"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d190608fff26fac9c130938cef640729736d6fad097b3241c141ce144dc887ec"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBurrErdosPerturbations.subcompleteness_threshold",
+      "title": "Two questions of Burr and Erdős on perturbed sequences",
+      "file": "missions/burr-erdos-subcompleteness-threshold/goal.lean",
+      "natural_language_statement": "Write φ for the golden ratio. For each fixed nonnegative integer B there is a positive integer sequence with successive ratios tending to φ such that no upward perturbation bounded by B is subcomplete. For every real 0 < β < φ, such a resistant sequence exists for the budget ⌊β^(n+1)⌋, indexed from n = 0, if and only if β ≤ 1.\n\nS. A. Burr and P. Erdős, Completeness properties of perturbed sequences (1981), p. 455, <https://users.renyi.hu/~p_erdos/1981-02.pdf#page=10>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Two questions of Burr and Erdős on perturbed sequences, https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/PROOF.md (problem source, S. A. Burr and P. Erdős, Completeness properties of perturbed sequences (1981), p. 455, https://users.renyi.hu/~p_erdos/1981-02.pdf#page=10)",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "subset-sums"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "855d6550eec6b6433a57489fa8d81f16dd39028b973e3013646c09121c19f836"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBurrErdosPerturbations.no_complete_unit_perturbation",
+      "title": "A subcomplete sequence that resists all upward unit perturbations to completeness",
+      "file": "missions/burr-erdos-subcompleteness-threshold/burr-erdos-unit-perturbation.lean",
+      "natural_language_statement": "There exists a subcomplete sequence of positive integers s indexed from zero with sₙ/2^(n+1) tending to zero such that, for every choice tₙ ∈ {sₙ,sₙ+1}, the finite subset sums of t omit arbitrarily large natural numbers.\n\nS. A. Burr and P. Erdős, Completeness properties of perturbed sequences (1981), p. 455, <https://users.renyi.hu/~p_erdos/1981-02.pdf#page=10>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/burr-erdos-perturbed-sequences/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Two questions of Burr and Erdős on perturbed sequences, https://github.com/1337isnot1337/solved-conjectures/blob/2f0f9970da2b157cef4a0b3a9fc6a263e9a8c18e/research/burr-erdos-perturbed-sequences/PROOF.md (problem source, S. A. Burr and P. Erdős, Completeness properties of perturbed sequences (1981), p. 455, https://users.renyi.hu/~p_erdos/1981-02.pdf#page=10)",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "subset-sums"
+      ],
+      "readback": "burr-erdos-unit-perturbation-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ae27ffd037016ddbb2542650291ee880654e0a224017267eda9eae4c82629931"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeBurrErdosPerturbations.no_complete_unit_perturbation"
+  ]
+}
