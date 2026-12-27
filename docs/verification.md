@@ -8,6 +8,14 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Conventional powers of generalized doubly nonnegative matrices
+
+The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give entrywise signs of shifted resolvents and ordinary real powers. The [source notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/SOURCES.md) describe the restrictions and internal review. The checker compares both sides of a cycle identity, reconstructs the erased walks, checks the prefix condition and evaluates example resolvents by integer determinants. The proof does not depend on these finite checks.
+
+```sh
+python3 -I -B results/gdn-powers/check_walks.py
+```
+
 ## Alexander coefficients for alternating links
 
 The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) use directed trees and mixed volumes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/REVIEW.md) lists the inputs and prior bounds. The five Python entry points enumerate winding-level counts, complementary trees, vector bases and marked contractions, and compare the split vertex determinants with the original tree sums. The examples use exact arithmetic. No theorem depends on exhaustion.
