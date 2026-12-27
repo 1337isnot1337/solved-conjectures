@@ -158,7 +158,7 @@ The [Gilboa–Hefetz comparison, rainbow rectangles and Latin square congruence]
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) and [Kaul–Reiniger](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
 
 The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.
 
@@ -537,6 +537,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
+| Kaul–Reiniger graph packing questions | Complete | [Scope](../results/kaul-reiniger-graph-packing/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 533 ranked results:** ✅ 275 verified · 🟡🟢 69 partial · ⬜ 189 none
+**Lean proofs of the 533 ranked results:** ✅ 276 verified · 🟡🟢 69 partial · ⬜ 188 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -224,7 +224,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **230.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ✅ | **472.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | ✅ |
 | **231.** [King–Van Magnan–Palmer on 1-cross intersecting set pair systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/README.md) | ⬜ | **473.** [Bevan’s two-coin asymptotic (OEIS A165885)](results/bevan-two-coin-asymptotic/) | ✅ |
 | **232.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ✅ | **474.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
-| **233.** [Kaul–Reiniger graph packing questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) | ⬜ | **475.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
+| **233.** [Kaul–Reiniger graph packing questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) | ✅ | **475.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
 | **234.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **476.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
 | **235.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **477.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
 | **236.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **478.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |

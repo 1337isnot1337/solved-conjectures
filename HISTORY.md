@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proofs for the Kaul–Reiniger questions
+
+New Lean modules prove the [degree-sum, forest, leaf and truncation results](results/kaul-reiniger-graph-packing/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the fixed irrational deviations
 
 A new Lean module proves the [deviation and short path theorems](results/bollobas-erdos-fixed-irrational/FORMALIZATION.md).

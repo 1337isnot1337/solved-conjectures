@@ -18325,7 +18325,25 @@ run_cmd do
     `BollobasErdosFixedIrrational.jumbled,
     `BollobasErdosFixedIrrational.varying_parameters,
     `BollobasErdosFixedIrrational.not_two_sided_bound,
-    `BollobasErdosFixedIrrational.table_same_differences]
+    `BollobasErdosFixedIrrational.table_same_differences,
+    `KaulReinigerGraphPacking.degree_sum_classification,
+    `KaulReinigerGraphPacking.degree_sum_equality,
+    `KaulReinigerGraphPacking.packs_of_topSum_le,
+    `KaulReinigerGraphPacking.packs_of_topSum_lt,
+    `KaulReinigerGraphPacking.forest_classification,
+    `KaulReinigerGraphPacking.exception_topSum,
+    `KaulReinigerGraphPacking.leaf_bound_classification,
+    `KaulReinigerGraphPacking.packs_of_leaf_bound,
+    `KaulReinigerGraphPacking.exists_leaf_bound_sharp,
+    `KaulReinigerGraphPacking.exists_testSufficient_iff,
+    `KaulReinigerGraphPacking.connected_counterexample,
+    `KaulReinigerGraphPacking.connected_ratios_tendsto_zero,
+    `KaulReinigerGraphPacking.not_testSufficient_log,
+    `KaulReinigerGraphPacking.extends_of_short_sums,
+    `KaulReinigerGraphPacking.packs_of_short_sums,
+    `KaulReinigerGraphPacking.cliques_all_small,
+    `KaulReinigerGraphPacking.exists_starException,
+    `KaulReinigerGraphPacking.join_matchingSide]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
