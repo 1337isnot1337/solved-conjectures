@@ -52,6 +52,10 @@ Claude and Cinna Davis answer [Problems 3 and 4](https://arxiv.org/pdf/1204.5247
 
 OpenAI Codex and Cinna Davis [prove the even-discriminant case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) of [Elgamal’s Conjecture 21](https://arxiv.org/pdf/2612.22046v2#page=9). The construction gives a symmetric integer matrix of order ten with the prescribed characteristic polynomial. A repeated factor modulo two lets the proof retain two orthogonal units while removing a short characteristic vector. [Review and examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md).
 
+## 27 December 2026 — Odd runs of missing walk lengths
+
+OpenAI Codex and Cinna Davis [bound the primitivity index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity.md) of an entrywise nonnegative primitive matrix with real nonnegative spectrum by $`2n+299-\sqrt{n+89999}`$ in order $`n\ge3`$. The [proof and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity-review.md) use two shortest paths through a loop and the extra cost of an odd run of missing lengths. The exact maximum in [Question 4.2](https://arxiv.org/pdf/1407.7059v3#page=5) remains open.
+
 ## 27 December 2026 — Symmetric integer matrices in each fixed degree
 
 OpenAI Codex and Cinna Davis [bound the least realizable exponent](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/PROOF.md) in terms of the degree alone. The argument extends [Elgamal’s fixed-degree decidability result](https://arxiv.org/pdf/2612.22046v2#page=2) to all integer polynomials, including reducible inputs and those generating fields with proper subfields. This [partial answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/README.md) leaves a uniform algorithm open. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/REVIEW.md).
