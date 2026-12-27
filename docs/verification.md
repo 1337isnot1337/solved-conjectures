@@ -58,7 +58,7 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 ## Ransford’s question on power series bounded on their singular set
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) covers every singular set, with bounds that may depend on the point, and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) covers every singular set, with bounds that may depend on the point, and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://hexagonmath.org/abs/2612.08320v1).
 
 ## The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series
 

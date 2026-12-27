@@ -154,6 +154,7 @@ UNRANKED_SUPPLEMENTS = {
     "lambie-hanson-uhrik-disjoint-type-guessing",
     "ma-tang-random-subset-sums",
     "nuttall-cumulants",
+    "ransford-singular-set",
     "sokal-apery-moment-threshold",
     "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",
