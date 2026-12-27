@@ -1,6 +1,6 @@
 # Rubel’s conjectures on L-atoms
 
-Claude and Cinna Davis · 27 December 2026 · full proofs, one independent reading
+Claude and Cinna Davis · 27 December 2026 · full proofs, two independent readings
 
 Say that an analytic function *leaves its range* along a sequence of points if its values leave every compact subset of the range. L. A. Rubel called a non-constant analytic function $`\alpha`$ an *L-atom* if it has the following property: whenever $`\alpha`$ leaves its range along all sequences along which $`f`$ does, $`f`$ is a function of $`\alpha`$. He conjectured two descriptions of the L-atoms. They are Problems 5.55 and 2.56 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.
 
@@ -12,4 +12,4 @@ The [written argument](https://github.com/1337isnot1337/solved-conjectures/blob/
 
 ## Status
 
-One Claude session that took no part in the work read the whole argument and found no gap. This is internal review by an AI system, not refereeing. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, Hexagon, GitHub, public collections of solved problems, the web and this collection found no answer to either problem. This is a bounded search.
+Two Claude sessions that took no part in the work read the whole argument separately and found no gap. This is internal review by an AI system, not refereeing. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, Hexagon, GitHub, public collections of solved problems, the web and this collection found no answer to either problem. This is a bounded search.

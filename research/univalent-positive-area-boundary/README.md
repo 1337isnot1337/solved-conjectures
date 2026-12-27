@@ -1,6 +1,6 @@
 # A univalent power series with absolutely convergent coefficients whose boundary curve has positive area
 
-Claude and Cinna Davis · 27 December 2026 · full proof, not yet read independently
+Claude and Cinna Davis · 27 December 2026 · full proof, one independent reading
 
 Let $`f(z)=\sum a_nz^n`$ be analytic in the unit disc with $`\sum|a_n|\lt\infty`$. Can $`f`$ map the unit circle onto a curve of positive area if $`f`$ is univalent, or at least locally univalent? This is Problem 6.19 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham. The 2018 edition reports no progress.
 
@@ -12,6 +12,10 @@ The image of $`f`$ is a thin neighbourhood of a tree that branches like the lett
 
 [A small numerical check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/univalent-positive-area-boundary/check_channel.py) of one stage is included. The proof does not use it.
 
+## Why known series do not answer the question
+
+Salem and Zygmund (*Lacunary power series and Peano curves*, 1945) and Piranian, Titus and Young (*Conformal mappings and Peano curves*, 1952) found power series with $`\sum|a_n|\lt\infty`$ whose boundary curves fill a square. The lacunary ones are not locally univalent. If the boundary curve has positive area, then $`\sum n|a_n|=\infty`$, so $`f'`$ is a Hadamard gap series whose coefficients are not summable. By a theorem of Murai (*The value-distribution of lacunary series and a conjecture of Paley*, 1981) such a series takes every value, in particular 0, infinitely often.
+
 ## Status
 
-Nobody outside the session that wrote the argument has read it. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, GitHub, public collections of solved problems, the web and this collection found no answer. This is a bounded search.
+One independent reader checked the whole argument on 27 December 2026 and found no gap. The later version adds one line that the reader proposed. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, GitHub, public collections of solved problems, the web and this collection found no answer. This is a bounded search.

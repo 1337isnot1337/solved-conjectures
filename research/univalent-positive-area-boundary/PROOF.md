@@ -311,7 +311,7 @@ So $`F`$ is injective on $`\overline D`$. By 5.3 and 5.4 we have $`F'\ne0`$ on $
 
 ### 5.6 The end of the channel
 
-*Proof of (d).* Let $`z\in V_i`$ with $`t\ge\frac78`$, and let $`X\ne0`$ be as in (iii). For $`\mathop{\mathrm{Re}}X\ge0`$ we have $`\mathop{\mathrm{Re}}\log(1+X)\ge0`$ and $`|\log(1+X)|\ge\frac14\log(1+|X|)`$. With (10) it follows that $`|\arg\Psi(X)|\le\frac\pi2+o(1)`$. Since $`F(z)-F(\zeta_i)=-w\gamma_i'(1)\Psi`$, the angle between $`F(z)-F(\zeta_i)`$ and $`\gamma_i'(1)`$ is at least $`\frac\pi2-o(1)>\frac\pi3`$. For all other $`z\in\overline D`$ the point $`F(z)`$ has distance $`o(1)`$ from $`f(\overline D)\cup\bigcup_{k\ne i}\gamma_k\cup\gamma_i([0,\frac78])`$ by (7), and $`F(\zeta_i)=\gamma_i(1)+o(1)`$. So $`|F(z)-F(\zeta_i)|\ge2\varrho_i-o(1)>\varrho_i`$. ∎
+*Proof of (d).* Let $`z\in V_i`$ with $`t\ge\frac78`$, and let $`X\ne0`$ be as in (iii). For $`\mathop{\mathrm{Re}}X\ge0`$ we have $`\mathop{\mathrm{Re}}\log(1+X)\ge0`$ and $`|\log(1+X)|\ge\frac14\log(1+|X|)`$. (For $`|X|\ge\frac12`$ use $`|1+X|^2\ge1+|X|^2`$, and for $`|X|\le\frac12`$ use $`|\log(1+X)-X|\le\frac12|X|`$.) With (10) it follows that $`|\arg\Psi(X)|\le\frac\pi2+o(1)`$. Since $`F(z)-F(\zeta_i)=-w\gamma_i'(1)\Psi`$, the angle between $`F(z)-F(\zeta_i)`$ and $`\gamma_i'(1)`$ is at least $`\frac\pi2-o(1)>\frac\pi3`$. For all other $`z\in\overline D`$ the point $`F(z)`$ has distance $`o(1)`$ from $`f(\overline D)\cup\bigcup_{k\ne i}\gamma_k\cup\gamma_i([0,\frac78])`$ by (7), and $`F(\zeta_i)=\gamma_i(1)+o(1)`$. So $`|F(z)-F(\zeta_i)|\ge2\varrho_i-o(1)>\varrho_i`$. ∎
 
 ## Remarks
 
