@@ -35,7 +35,7 @@ Suppose $`H`$ were pure. Its top coefficient is two, so it counts the divisors o
 The coefficient of degree $`e-1`$ is $`2e-3`$. A monomial has one immediate divisor per variable in its support. The two maximal monomials have one common immediate divisor if $`\deg C=e-1`$, and none otherwise. In the former case $`u+v=2e-2`$, so $`C`$ has $`(2e-2)-(e+1)=e-3`$ variables. Each of $`U,V`$ would add at most one, too few to reach $`e+1`$. Thus
 
 ```math
-u+v=2e-3,\qquad |\operatorname{supp} C|=e-4.
+u+v=2e-3,\qquad |\mathop{\mathrm{supp}} C|=e-4.
 ```
 
 Set $`N=2^{e-5}`$. Counting all monomials gives
