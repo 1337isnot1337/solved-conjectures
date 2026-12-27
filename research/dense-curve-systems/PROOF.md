@@ -26,7 +26,7 @@ the sum being over unordered pairs of different curves. If the contractible curv
 
 **Corollary 4 (fixed genus).** Fix $`g`$. For $`F\to\infty`$, $`M(g,F)`$ has the exact order $`F^{3g-3}`$. Equivalently, the least crossing number $`\mathrm{cr}(k;g)`$ of $`k`$ pairwise non-isotopic simple closed curves on $`S_g`$ has the exact order $`k^{2+1/(3g-3)}`$ for $`k\to\infty`$.
 
-The upper bound for $`\mathrm{cr}(k;g)`$ is due to [Jörg](https://arxiv.org/pdf/2403.05148v1#page=27), who writes that the precise order remains open. Her Question 3 asks about the system $`S(L)`$ of all simple closed geodesics of length at most $`L`$ on a closed hyperbolic surface of genus $`g`$.
+The upper bound for $`\mathrm{cr}(k;g)`$ is due to [Jörg](https://arxiv.org/pdf/2403.05148v1#page=27), where the precise order is left open. Question 3 there asks about the system $`S(L)`$ of all simple closed geodesics of length at most $`L`$ on a closed hyperbolic surface of genus $`g`$.
 
 **Corollary 5 (answer to Jörg's Question 3).** $`\mathrm{cr}(S(L))`$ has the exact order $`(\#S(L))^{2+1/(3g-3)}`$ for $`L\to\infty`$. In particular $`\log\mathrm{cr}(S(L))/\log\#S(L)\to2+\frac1{3g-3}`$.
 
