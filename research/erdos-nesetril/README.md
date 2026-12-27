@@ -2,9 +2,38 @@
 
 Tracking issue: [#339](https://github.com/1337isnot1337/solved-conjectures/issues/339).
 
-**Status: open; all-degree bound for the fractional relaxation only.** No integral strong edge-coloring bound of the conjectured strength is obtained. We give an explicit local bound, combining two published ingredients with a neighborhood-cut decomposition. We have not found an earlier statement of this particular combination and do not claim priority.
+The all-degree conjecture remains open. For all sufficiently large $`d=2r+\pi`$, where $`\pi\in\{0,1\}`$, Ross J. Kang proved the sharp maximum $`d^2+r^2`$ and characterized equality by the presence of a particular five-cycle blow-up. See <https://doi.org/10.5281/zenodo.25481458>.
 
-## Target and status
+Among graphs of maximum degree at most $`d`$ which exclude that blow-up as a subgraph, we obtain the second maximum
+
+```math
+d^2+r^2-r-1+2\pi.
+```
+
+A graph in this class reaches the bound exactly when it has a strong clique of that size. The proof gives no effective degree threshold.
+
+- [Second maximum and sharp examples](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/SECOND.md)
+- [Equality cases](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CLASSIFICATION.md)
+- [Independent review, sources and scope](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/second-review.md)
+
+## Strong 29-edge-colorings in degree five
+
+OpenAI Codex and Cinna Davis, 26 December 2026
+
+For finite simple graphs of maximum degree at most five, 29 colors suffice if at most **32** edges have endpoint degree sum at least nine. The same conclusion holds for tree routings with at most six routes per tree edge and the count defined in Theorem 2 at most **32** per node. Both bounds use the computer-assisted strong clique lemma of Lu, Qiao, Ying and Song. We have not independently replayed their certificates. The cut and critical graph reductions are independent of that input. The unrestricted 29-color question remains open here.
+
+- Proof and hypotheses at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CRITICAL.md>
+- Internal review and computational dependencies at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-nesetril/CRITICAL-REVIEW.md>
+
+### Follow-up on small restrictions
+
+[Mikita Aharodni with OpenAI Codex](LAYERS.md) gives a candidate proof for any **61 selected edges**, keeping all host conflicts. An obstruction must still contain a 27-critical graph on at least 53 vertices after any three induced matchings are removed. Combined with the low-edge and cut arguments above, the new bounds raise the high-edge and tree node thresholds to **42**. The unrestricted 29-color question remains open. Independent review is pending.
+
+The [58-edge lemma](RESTRICTIONS.md) and its [check](check_58.cpp) supply the small-order input. The [new enumeration](enumerate_layers.cpp) and [local checks](check_layers.py) are described in the [replay instructions](LAYERS.md#replay).
+
+## Earlier fractional bound and its original context
+
+The earlier argument below gives a local fractional bound at every degree. It combines two published ingredients with a neighborhood-cut decomposition.
 
 The strong chromatic index of a finite simple graph $`G`$ is $`\chi'_s(G)=\chi(L(G)^2)`$, where $`L(G)`$ is its line graph. This is the minimum number of induced matchings in a partition of $`E(G)`$. The Erdős–Nešetřil conjecture ([Erdős Problem #149](https://www.erdosproblems.com/149)) proposes $`5\Delta^2/4`$ colors for even maximum degree $`\Delta`$, and $`(5\Delta^2-2\Delta+1)/4`$ for odd $`\Delta`$. Its asymptotic even-degree constant is tight on balanced blowups of the five-cycle.
 

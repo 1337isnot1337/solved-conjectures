@@ -1,6 +1,6 @@
 # Alexandersson's long-cycle conjecture
 
-Status: active research; neither assertion is proved or disproved here.
+**Resolved externally.** [ProgramComputer and Bowen Zuo](https://github.com/ProgramComputer/open-math-research/blob/1eb3ace0bcf767f7fedca893ace017b1ce2963d6/topics/long-cycle-excedances/all-cutoffs/README.md) proved consecutive interlacing for every minimum cycle length of at least three and every admissible size. After removing the common factor t, the roots are simple, strictly negative and strictly interlacing. [Bowen Zuo](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/blob/e632c19bc246b819cd6b882cbf22c2fa9bc453de/paper/main.tex#L18-L35) proved real-rootedness for ordinary descents over the same range. The descent question asks only for real roots. See the [statement comparison](https://github.com/1337isnot1337/solved-conjectures/issues/81#issuecomment-8107012872) for both results.
 
 Issue: [#81](https://github.com/1337isnot1337/solved-conjectures/issues/81).
 Research date: 2026-11-20.
@@ -10,7 +10,7 @@ Research date: 2026-11-20.
 For $k\geq3$, let $\mathfrak S_n^{(k)}$ consist of permutations all of whose cycles have length at least $k$.
 Write $E_{n,k}(t)$ for their excedance polynomial and $D_{n,k}(t)$ for their ordinary descent polynomial.
 
-Alexandersson's current [open-problem page](https://www.symmetricfunctions.com/realRootedOpenProblems.htm#permutations-with-long-cycles) states two separate conjectures:
+Alexandersson’s [original question](https://github.com/PerAlexandersson/symmetricfunctions.com/blob/b4a005205cfd78dd987facedf2e1916ef1e308fd/tex-source/realRootedOpenProblems.tex#L40-L96) consists of two assertions.
 
 1. For every $k\geq3$ and $n\geq k$, $E_{n,k}$ is real-rooted, and $E_{n,k}\preceq E_{n+1,k}$.
 2. For every $k\geq3$ and $n\geq k$, $D_{n,k}$ is real-rooted.
@@ -19,7 +19,7 @@ The source does not conjecture consecutive interlacing for the descent polynomia
 
 These are all-parameter targets. Proving a fixed value of $k$, or extending a finite verification range, would not resolve them and will not be counted as a result.
 
-## Status search
+## Literature search on 20 November 2026
 
 Read the author's page dated 2026-11-19 and [arXiv:2609.07325v2](https://arxiv.org/html/2609.07325v2), dated 2026-10-24. The paper proves the $k=2$ descent statement. Its larger deletion-stable family is defined by a different recurrence and does not immediately cover a minimum cycle length restriction.
 
@@ -134,6 +134,6 @@ On 2026-11-20:
 
 These computations supply no resolution and are not listed under results.
 
-## Next mathematical question
+## Questions raised during the original investigation
 
 Can one find a refinement of the minimum-cycle-length condition whose ordered polynomial row is preserved by insertion? Alternatively, can the Eulerian transform of the necklace product be controlled by a uniform root-location theorem? Neither needed invariant has been established in this work.

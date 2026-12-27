@@ -1,4 +1,19 @@
-# Three fixed subplanes for scalar multipliers of order three
+# Composite orders of abelian planar difference sets
+
+For every composite integer $`n\ge 2`$ we ask whether some abelian group of order $`n^2+n+1`$ contains $`n+1`$ elements whose ordered differences represent each nonzero element exactly once. Up to $`X`$ there are at most
+
+```math
+O\left(\frac{X}{(\log X)^{3/2}}\right)
+```
+
+such integers. The count includes composite prime powers. This does not exclude every order with two distinct prime factors. The abelian prime-power conjecture and the general projective-plane problem remain open.
+
+- [Scalar orbits and a large prime factor](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/abelian-planar-difference-sets/ORBITS.md)
+- [Sieve and counting theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/abelian-planar-difference-sets/SIEVE.md)
+- [Sources, scope and review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/abelian-planar-difference-sets/SIEVE-REVIEW.md)
+
+## Earlier work on three fixed subplanes
+
 
 [Issue 2441](https://github.com/1337isnot1337/solved-conjectures/issues/2441) tracks [ProofAtlas rank 487, v36 correction 5](https://www.proofatlas.ai/open-problems/#problem-omission-w057061.abelian-planar-difference-set-prime-power). The prime-power conjecture asks if a planar difference set of order $n\ge2$ in a finite abelian group forces $n$ to be a prime power. This is the exact [Gordon formulation, p. 1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v1i1r6/pdf/). It is a restricted setting of the [projective-plane problem](../erdos-dot-4/erdos-723/README.md).
 

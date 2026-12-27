@@ -6,6 +6,7 @@
 #include <cassert>
 #include <iostream>
 #include <numeric>
+#include <string>
 #include <vector>
 
 #ifdef NDEBUG
@@ -155,12 +156,60 @@ struct Search {
         return true;
     }
 
-    // Try six distinct stars. Among any six of the ten exterior
-    // vertices each colour absent on the core must occur at least twice.
-    bool possible(List& selected, const List& candidates, int needA, int needB) {
-        int left = 6 - int(selected.size());
+    // Put the three exterior centres at 4,5,6. Retain the root and
+    // each of the ten triples of ordinary core vertices in turn.
+    bool allAvoid(Graph& r, int u, int v, int w) const {
+        for (int i = 1; i < 6; ++i) {
+            for (int j = 1; j < i; ++j) {
+                for (int k = 1; k < j; ++k) {
+                    const int old[] = {0, i, j, k};
+                    for (int x = 0; x < 4; ++x) {
+                        for (int y = 0; y < x; ++y) add(r, x, y, g[old[x]][old[y]]);
+                        add(r, x, 4, stars[u][old[x]]);
+                        add(r, x, 5, stars[v][old[x]]);
+                        add(r, x, 6, stars[w][old[x]]);
+                    }
+                    if (!avoids(r, 7)) return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    // Different triangles may choose their joining colours independently.
+    bool triangle(int u, int v, int w) {
+        Graph r{};
+        Mask uv = join(u, v), uw = join(u, w), vw = join(v, w);
+        for (int a = 0; a < 15; ++a) {
+            if (!(uv & bit(a))) continue;
+            add(r, 4, 5, a);
+            for (int b = 0; b < 15; ++b) {
+                if (a == b || !(uw & bit(b))) continue;
+                add(r, 4, 6, b);
+                for (int c = 0; c < 15; ++c) {
+                    if (c == a || c == b || !(vw & bit(c))) continue;
+                    add(r, 5, 6, c);
+                    if (allAvoid(r, u, v, w)) return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    bool triangles(const List& s) {
+        for (int i = 0; i < 5; ++i)
+            for (int j = 0; j < i; ++j)
+                for (int k = 0; k < j; ++k)
+                    if (!triangle(s[i], s[j], s[k])) return false;
+        return true;
+    }
+
+    // Only four stars omit each absent colour. Six stars need two uses,
+    // five need one. In the latter search also test all ten triangles.
+    bool possible(List& selected, const List& candidates, int needA, int needB, int goal) {
+        int left = goal - int(selected.size());
         if (std::max(needA, needB) > left) return false;
-        if (!left) return true;
+        if (!left) return goal == 6 || triangles(selected);
         for (int i = 0; i + left <= int(candidates.size()); ++i) {
             int u = candidates[i];
             if (needA + needB > left * blanks(u)) break;
@@ -172,14 +221,29 @@ struct Search {
                         if (join(u, candidates[j])) next.push_back(candidates[j]);
                 }
                 if (possible(selected, next, std::max(0, needA - uses(stars[u], 13)),
-                              std::max(0, needB - uses(stars[u], 14)))) return true;
+                              std::max(0, needB - uses(stars[u], 14)), goal)) return true;
             }
             selected.pop_back();
         }
         return false;
     }
 
-    void check(const Row& row, int expected) {
+    // Optional binary input to the Lean replay. Work in enumeration order,
+    // before sorting. An unqueried pair gets every colour, so skipped
+    // table entries can never produce a false exclusion.
+    void writeTables() const {
+        auto word = [](int v) {
+            std::cout.put(v & 255);
+            std::cout.put(v >> 8);
+        };
+        word(int(stars.size()));
+        for (const auto& s : stars)
+            std::cout.put(uses(s, 13) + 2 * uses(s, 14));
+        for (const auto& r : cache)
+            for (int m : r) word(m < 0 ? 32767 : m);
+    }
+
+    void check(const Row& row, int expected, bool tables) {
         g = core(row);
         enumerate(g, stars);
         int n = int(stars.size());
@@ -189,12 +253,18 @@ struct Search {
         std::stable_sort(order.begin(), order.end(),
                          [&](int u, int v) { return blanks(u) > blanks(v); });
         for (int i = 0; i < n; ++i) cache.emplace_back(i, -1);
-        assert(!possible(selected, order, 2, 2));
-        std::cout << n << " stars, no compatible six\n";
+        assert(!possible(selected, order, 2, 2, 6));
+        if (tables) writeTables();
+        else {
+            assert(!possible(selected, order, 1, 1, 5));
+            std::cout << n << " stars, no compatible six, no five passing the triangle tests\n";
+        }
     }
 };
 
-int main() {
+int main(int argc, char* argv[]) {
+    bool tables = argc == 2 && std::string(argv[1]) == "--tables";
+    if (argc != 1 && !tables) return 2;
     // Same order and old edge masks as WildExtensions.rows.
     const Row rows[] = {
         {3,12,5,10}, {3,12,5,18}, {3,12,5,24}, {3,12,5,48},
@@ -202,5 +272,6 @@ int main() {
         {3,12,20,40}, {6,24,10,20}, {6,24,10,36}
     };
     const int counts[] = {2098, 3113, 3429, 2826, 4460, 2462, 3854, 2751, 1850, 820, 4452};
-    for (int i = 0; i < 11; ++i) Search{}.check(rows[i], counts[i]);
+    for (int i = 0; i < 11; ++i) Search{}.check(rows[i], counts[i], tables);
+    return std::cout.flush() ? 0 : 1;
 }

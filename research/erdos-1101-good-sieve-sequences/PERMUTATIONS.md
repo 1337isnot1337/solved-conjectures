@@ -1,6 +1,8 @@
 # Early covers from permutations of the Chinese remainder assignments
 
-[The open problem](README.md) · [Proof checks and prior work](permutation-review.md) · [Finite tests](check_permutations.py) · [Issue 1149](https://github.com/1337isnot1337/solved-conjectures/issues/1149)
+> **Archive update, 26 December 2026.** [Both questions are resolved externally](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md). Statements about open problems and proof status below describe this earlier investigation.
+
+[Problem and current status](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md) · [Proof checks and prior work](permutation-review.md) · [Finite tests](check_permutations.py) · [Issue 1149](https://github.com/1337isnot1337/solved-conjectures/issues/1149)
 
 ## 1. Which sequences does this exclude?
 

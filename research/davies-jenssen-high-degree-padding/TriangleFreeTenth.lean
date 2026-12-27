@@ -22,7 +22,7 @@ lemma price_nonneg (d : ℕ) : 0 ≤ price d := by
   unfold price
   positivity
 
-private lemma price_step (d : ℕ) (hd : 8 ≤ d) :
+lemma price_step (d : ℕ) (hd : 8 ≤ d) :
     price (d+1) ≤ 6/5 * price d := by
   have h : z ^ (d+1-1) = z ^ (d-1) * z := by
     rw [← pow_succ, Nat.sub_add_cancel (by omega : 1 ≤ d)]

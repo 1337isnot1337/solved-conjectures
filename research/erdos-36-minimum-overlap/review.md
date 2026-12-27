@@ -1,6 +1,16 @@
 # Sources, scope and checks for Erdős 36
 
-See the [December 8 source correction and window-mass results](#december-8-source-correction-and-window-mass-results) for the priority of the variance theorem and the current lower bound.
+See the [December 8 source correction and window-mass results](#december-8-source-correction-and-window-mass-results) for the priority of the variance theorem. See the [December 26 comparison](#december-26-bound-status) for the later bounds.
+
+## December 26 bound status
+
+The [25 December snapshot of the bounds catalogue](https://github.com/teorth/optimizationproblems/blob/44576ec7446320f8f2509c7a89475530d2c89b4b/constants/1b.md#L74-L107) distinguishes results with formal sources from stronger claims pending replay. The December 9 entries below describe the search at that time.
+
+* J. P. Samar’s [finite lower bound](https://github.com/jsamar/erdos36-lower-bound-lean4/blob/6cd32947f50778308988f564845b4fe4eabb715a/Erdos36LowerBound.lean#L111-L140) gives at least 0.38063623 after normalization for every positive size and for the lower limit.
+* The [upper witness of pinfloyd](https://github.com/pinfloyd/minimum-overlap-1b-219136-lean/blob/52aa3ea0d36fa4eb188237236fbcfba4c3038576/Solution.lean#L40-L70) has 219,136 cells. The [statement](https://github.com/pinfloyd/minimum-overlap-1b-219136-lean/blob/52aa3ea0d36fa4eb188237236fbcfba4c3038576/Challenge.lean) includes admissibility and all real shifts. Its peak is strictly below 0.380854836288324906. The [continuous formulation](https://arxiv.org/pdf/2201.05704#page=2) identifies the constant with the discrete limit.
+* [Eren Ercan, Theorem 1.1](https://hexagonmath.org/pdf/2612.07534v1#page=3) reports strict bounds of 0.380740200030115 and 0.3808548362376560720. Both entries carry asterisks pending independent replay. [Archived preprint and data](https://doi.org/10.5281/zenodo.25618379)
+
+The [ordered-halves supplement](ordered-halves.md#a-test-using-only-moments) needs just the wider peak interval for a hypothetical finite minimizer. Its additional hypotheses are the 24 cosine intervals and a first-moment bound from Ercan’s Theorem 1.2. The [published window-moment theorem](https://github.com/1337isnot1337/solved-conjectures/tree/28d7851d71ff25b51720b281d3975f4f1babcff1/results/erdos-36-minimum-overlap) concerns reconstruction and a finite exclusion. It makes a different claim. This comparison reads the sources without rechecking the external certificates.
 
 ## Identity and prior work
 

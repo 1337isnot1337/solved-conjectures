@@ -1,8 +1,8 @@
 # Erdős–Purdy equal-volume simplices
 
-**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension seven in both versions. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
+**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold holds through simplex dimension eight without a prescribed vertex and through seven with one prescribed vertex. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
 
-**Lean status:** none. These are written proofs with [exact example checks](verify.py). There has been no independent review. See the [source and proof audit](REVIEW.md) and [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
+**Lean status:** none. These are written proofs with [exact example checks](verify.py). Two independent internal written reviews covered the new eight-simplex argument and its geometric inputs. These do not cover every earlier result. The exact example checks do not certify the new theorem. See the [source and proof audit](REVIEW.md) and [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
 
 ## The question
 
@@ -27,12 +27,24 @@ The sharp leading terms at the thresholds are
 
 ```math
 \begin{aligned}
-g_{2k+2}^{(k)}(n)&=(1+o(1))\left(\frac n{k+1}\right)^{k+1} &&(2\le k\le7),
+g_{2k+2}^{(k)}(n)&=(1+o(1))\left(\frac n{k+1}\right)^{k+1} &&(2\le k\le8),
 \\ G_{2k}^{(k)}(n)&=(1+o(1))\left(\frac nk\right)^k &&(2\le k\le7).
 \end{aligned}
 ```
 
 The leading constants beyond those ranges remain unresolved here. The power savings give upper bounds. We do not establish a pure-power asymptotic equivalent below the threshold.
+
+**Bounds in every order.** Fix $`r\ge2`$ in $`\mathbb R^{2r}`$. Among the $`\binom nr`$ sets of moving points, let $`d_r^{\rm pin}`$ and $`d_r^{\rm free}`$ be the limiting maximum fractions giving a common positive volume as $`n\to\infty`$. The simplex has dimension $`r`$ with one prescribed extra vertex and $`r-1`$ without it. Both fractions equal $`1/2`$ at order two. For $`r\ge3`$,
+
+```math
+\begin{aligned}
+\frac{r!}{r^r}&\le d_r^{\rm pin}\le 2^{1-r},
+\\ \frac{r!}{r^r}&\le d_r^{\rm free}\le
+\min\left\{\frac{2(r-2)^{r-2}}{(r-1)^r},\ \frac23 r\,2^{2-r}\right\}.
+\end{aligned}
+```
+
+Thus either density $`d_r`$ satisfies $`d_r\le(13/3072)^{r/13}\lt e^{-21r/50}`$ for $`r\ge3`$. Taking $`r\to\infty`$ after the point-count limit, we obtain $`\log 2+1/10\le\liminf_{r\to\infty}(-\log d_r)/r\le\limsup_{r\to\infty}(-\log d_r)/r\le1`$. Oppenheim's use of the Lenz construction gives the lower bounds on the densities. The general sharp coefficient remains open.
 
 ## Proof guide
 
@@ -44,6 +56,13 @@ The leading constants beyond those ranges remain unresolved here. The power savi
 6. The [center restriction](centers.md) proves the sharp weighted bound at every order if all centers lie in an affine subspace of dimension at most four, including the origin in lifted problems. For lifted products it also suffices that each edge separately has its centers in a linear subspace of dimension at most two. Neither hypothesis is known for arbitrary extremizers.
 7. A [second moment and deletion argument](deletion.md) gives the new unrestricted cases. Two different edges cannot share all but one vertex on a pair-covered lifted support. Counting what remains after deleting two vertices gives the positive-height result at order seven, which in turn gives the unpinned result at order eight.
 8. A [refined count at height zero](pinned-seven.md) gives the matching prescribed-vertex range. It uses a larger set of blockers and a separate estimate when a sink occurs on many edges.
+
+9. [Eight-simplices in eighteen dimensions](EIGHT.md) extends the unpinned result to nine moving vertices. Projecting a whole link along one perpendicular axis gives a second incidence count. This closes the positive-height induction at order eight and gives the required unpinned step at order nine. The appendices include the finite reduction and the ellipse proof.
+
+10. [Exponential bounds for equal-volume simplices](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-purdy-simplex-volumes/DEPTH.md) uses simplicial depth and the positions of the ellipse centers to bound both fractions at every order.
+11. [An improved exponential rate for equal-volume simplices](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-purdy-simplex-volumes/RATE.md) combines a rank bound for extensions of an edge with a weighted depth inequality.
+
+The [review of the two papers](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-purdy-simplex-volumes/DEPTH-REVIEW.md) records the probability conventions, endpoint checks and scope of the written proofs.
 
 The [audit](REVIEW.md) details the inputs and limits of the argument. To reproduce the exact arithmetic checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
 

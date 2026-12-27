@@ -1,5 +1,7 @@
 # Erdős #1101: any super-polynomial growth admits a good sequence (partial result)
 
+> **Archive update, 26 December 2026.** [Both questions are resolved externally](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1101-good-sieve-sequences/README.md). Statements about open problems and proof status below describe this earlier investigation. The fixed-tolerance corollary uses the construction for tolerance one when $`\epsilon>1`$.
+
 **Status: PARTIAL.** Q1 of [Erdős #1101](https://www.erdosproblems.com/1101) (is there a good sequence with $`u_n<n^{O(1)}`$?) stays open. Q2 (is there a good sequence with $`u_n\le e^{o(n)}`$?) was answered before this note.
 
 - **Prior work.** Peter Li answered Q2 on 27 Apr 2026, on the [forum thread](https://www.erdosproblems.com/forum/thread/1101) with a [PDF on Google Drive](https://drive.google.com/file/d/1rRfKzo0JMjUYlzgJ0kGvj_HUVXiit9-M/view).
@@ -39,7 +41,7 @@ Every such sequence satisfies $`G(x)>(1+o(1))t_xD^{-1}`$ (the easy sieve bound q
 - Theorem 1 implies the positive answer to Q2: $`\psi(n)=\sqrt n/\log n`$ gives $`u_n\le e^{\sqrt n}`$. (Li's theorem is sharper about the exact growth, $`\log u_n=\sqrt n+O(n^{-1/2})`$.) Theorem 1 also gives quasi-polynomial good sequences, for example $`u_n\le n^{\log\log n}`$.
 - If Erdős's expected answer "no" to Q1 is right, then polynomial growth is exactly the threshold.
 - Theorem 2 shows that any proof of "no" for Q1 must use the requirement "for every $`\epsilon`$". For each fixed $`\epsilon>0`$ some sequence
-  with $`u_n=O(n^{91/\epsilon})`$ satisfies $`G(x)<(1+\epsilon)t_xD^{-1}`$ for all large $`x`$.
+  with $`u_n=O(n^{91/\min(\epsilon,1)})`$ satisfies $`G(x)<(1+\epsilon)t_xD^{-1}`$ for all large $`x`$.
 
 ## 2. The random block construction
 

@@ -15,11 +15,23 @@ suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
 2^n\sqrt{n/\log n}\ \ll\ m(n)\ \ll\ n^2 2^n.
 ```
 
-## A proposed square-root bound
+## Recoloring under a condition on the initial cut
 
-The [unreviewed draft](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/ROUNDS.md) proposes $`m(n)>10^{-18}2^n\sqrt n`$ for all sufficiently large $n$. It restarts the query procedure on smaller families of edges. The main points to review are the choice of stopping times, the probability estimate across all branches and the conditional law of the ranks at a restart.
+[Conditional recoloring and simultaneous singleton contacts](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/BIASED-CUTS.md) studies up to $`2^n\sqrt n(\log n)^\delta`$ edges for any fixed $`0<\delta<1/6`$. In one sufficient condition, put $`B=(\log n)^{2/3}`$. Draw the bias uniformly from the interval in the paper, then color independently at that bias. If with probability bounded away from zero both monochromatic families have maximum degree at most $`e^B/(\log n)^3`$, then a proper two-coloring exists for all sufficiently large $`n`$.
 
-The [finite checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_rounds.py) tests the dyadic covering argument and a change of measure in small examples. The [published partial result](https://github.com/1337isnot1337/solved-conjectures/blob/bc442581c0553d9904910a2cf6bb2c48d3c9c080/results/erdos-901-property-b/CAPPED.md) retains the iterated logarithm.
+In a noncolorable family, one earlier random draw must simultaneously produce singleton intersections at almost all points of many distinct edges. The draw may have small probability. The proof gives necessary structure and a conditional coloring result. The unconditional lower bound below is unchanged.
+
+## A square-root lower bound
+
+The [reviewed proof](https://github.com/1337isnot1337/solved-conjectures/blob/e27443ab956ecdcfd5eef8e22b917834d36c2bf2/results/erdos-901-property-b/ROUNDS.md) gives $`m(n)>10^{-18}2^n\sqrt n`$ for all sufficiently large $n$. It restarts the query procedure on smaller families of edges. The [independent internal review](ROUNDS-AUDIT.md) checks the stopping times, the probability estimate across branches and the conditional law of the ranks at each restart. The [restart checker](check_restarts.py) tests that conditional law on the Fano plane.
+
+The [finite checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-901-property-b/check_rounds.py) tests the dyadic covering argument and a change of measure in small examples. The [earlier published partial result](https://github.com/1337isnot1337/solved-conjectures/blob/bc442581c0553d9904910a2cf6bb2c48d3c9c080/results/erdos-901-property-b/CAPPED.md) retains the iterated logarithm.
+
+## Bounded defects after greedy coloring
+
+The [weighted extension](DEFECTS.md) is a **research candidate awaiting independent review**. For each fixed $C$ and at most $`C2^n\sqrt n`$ edges, it would bound the number of surviving monochromatic edges by a constant depending only on $C$. One large set of orders would control the failure probability of every test set of size $n$. The [finite checker](check_defects.py) tests the restriction on orders and a minimax example. Eliminating the remaining defects is open.
+
+The [post-pass repair criterion](REPAIR.md) gives a sufficient condition for two sets of flips to correct every defect. Its proposed application to the square-root scale depends on the unreviewed weighted argument. The [repair checks](check_repair.py) also exhibit cases where the criterion leaves a possible repair undetected.
 
 ## A lower bound with an iterated logarithm
 
