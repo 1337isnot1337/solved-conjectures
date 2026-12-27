@@ -49,6 +49,8 @@ It allows sparse exceptional lengths. The
 overlap with recent work on approximation at a positive proportion
 of scales.
 
+**Lean status:** none. The proofs have been checked in writing.
+
 [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/REVIEW.md) ·
 [Open problem](https://github.com/1337isnot1337/solved-conjectures/issues/3111)
 

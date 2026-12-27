@@ -120,7 +120,8 @@ changes after review. The research copies are at the commits for
 the [degree proof](https://github.com/1337isnot1337/solved-conjectures/commit/2b5363493b71150f81f038a2bd11d6a0a406d8d0),
 the [product proof](https://github.com/1337isnot1337/solved-conjectures/commit/4b250b95264a4c5e5a5f7d5d57922d3f9cba9d9f)
 and [applications and comparison](https://github.com/1337isnot1337/solved-conjectures/commit/a3bd9fd9c0ed894cdadb1bc653f0a26f71e2122a).
-The publication changes internal links to point to this package.
+The publication changes internal links to point to this package
+and moves a row break in the degree estimate for GitHub rendering.
 The proofs use no finite search or numerical certificate. They
 have no Lean verification, and the reviews assume the cited
 preprint inputs.

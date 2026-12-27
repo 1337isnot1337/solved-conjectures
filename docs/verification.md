@@ -92,6 +92,8 @@ The first checks four determinants, six integrations and 256 ordered samples inc
 
 ## Cycle sets of graphs
 
+The [stronger upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) uses [a count of vertices incident with extra edges](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/ENDPOINTS.md), [edge deletion preserving certain isolated lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/THINNING.md) and the Katz–Tao projection theorem. Two independent project sessions reviewed each part. See the [source comparison and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER-REVIEW.md) for proof versions and checks.
+
 Two other project sessions checked the [count for arbitrary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT.md), the [cut lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/CUT.md) and the [sharp covering estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/WEIGHT.md). Two more checked the cut lemma. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT-REVIEW.md) records the scope, source comparison and proof versions. The argument is entirely combinatorial.
 
 ## Rational approximation to E-values
@@ -2269,6 +2271,10 @@ Read the [proof](../results/zhang-uncountable-triple-rainbow/PROOF.md) and the [
 ## Sparse random Cayley graphs and forbidden sums
 
 Run `python3 -I -B results/random-cayley-independence/check_thinning.py`, `python3 -I -B results/random-cayley-independence/check_layers.py` and `python3 -I -B results/random-cayley-independence/check_sharing.py`. Keep assertions enabled. The scripts check finite identities and examples. The [written proofs](../results/random-cayley-independence/) give the asymptotic bounds. See the [audit](../results/random-cayley-independence/AUDIT.md) for limitations. [Lean](../results/random-cayley-independence/FORMALIZATION.md) proves the main theorems as part of the `scripts/verify_lean.sh` package gate.
+
+## Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem
+
+Compare [Question 6.3](https://arxiv.org/pdf/2312.01828v1#page=15) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md). At a successor stage, check the two equality cases separately from the finite exceptional neighborhoods. At a limit stage, check that the two finite supports intersect only in the bounded root. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md) gives the proof digest, the three written reviews and the final coloring check. The argument uses no computation or Lean formalization.
 
 ## Erdős–Galvin–Hajnal’s half-overlap hypergraph problem
 

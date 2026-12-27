@@ -61,8 +61,8 @@ such polynomials,
 ```math
 w_n(\alpha)\le
 \begin{cases}
-d(n+1)-1&\alpha\in\mathbb R,\\
-d(n+1)/2-1&\alpha\notin\mathbb R.
+d(n+1)-1&\alpha\in\mathbb R,
+\\ d(n+1)/2-1&\alpha\notin\mathbb R.
 \end{cases}
 \tag{4}
 ```
