@@ -197,6 +197,9 @@ jobs:
       - name: Check circle tangencies and the five-colour sphere construction
         if: ${{ !contains(steps.scope.outputs.skip, ',v016,') }}
         run: python3 -I -O -B results/malen-five-sphere/verify.py
+      - name: Check the planar Besicovitch density bound
+        if: ${{ !contains(steps.scope.outputs.skip, ',v570,') }}
+        run: python3 -I -B results/besicovitch-half/bounds.py
       - name: Check the sphere cover coefficients, Petersen subgraphs and cube inequalities
         if: ${{ !contains(steps.scope.outputs.skip, ',v017,') }}
         run: python3 -I -O -B results/simplex-sphere-cover/verify.py

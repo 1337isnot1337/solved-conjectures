@@ -8,6 +8,10 @@ A new Lean module proves the [common-radius dimension bound](results/ackelsberg-
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Lower density and planar rectifiability
+
+A [packing argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/README.md) gives a sufficient lower density of 0.685 for countable rectifiability of planar Borel sets of finite length. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) verifies the geometric exclusions. Besicovitch’s strict one-half problem remains open.
+
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
