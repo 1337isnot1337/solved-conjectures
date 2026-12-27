@@ -1,8 +1,11 @@
 # Erdős–Hajnal's ω₁² → (ω₁ω, 3, …, 3) problem (Erdős Problem #1171)
 
-**Status: partial result.**
-The statement cannot be refuted in ZFC, because $`\mathrm{MA}_{\aleph_1}`$ implies it (Baumgartner). The case $k=1$ is a
-ZFC theorem of Erdős and Hajnal. Whether the statement is a ZFC theorem is still open; the first open case is $k=2$.
+**Prior resolution verified on 27 December 2026.** Theorem 1.1 of Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer, https://hexagonmath.org/pdf/2611.00584v1#page=1 , proves the relation for **every finite** $`k`$ in ZFC. For pairs from the ordinal square $`\omega_1^2`$ the alternatives are a colour-0 copy of $`\omega_1\cdot\omega`$ or a triangle in one of the other $`k`$ colours. The final argument at https://hexagonmath.org/pdf/2611.00584v1#page=6 reflects the homogeneous set from a Cohen extension to the ground model. The introduction also credits Baumgartner and Hajnal for $`k=2`$. See https://erdosproblems.ai/wiki/problems/set_theory/E1171 and the tracking issue https://github.com/1337isnot1337/solved-conjectures/issues/1141 .
+
+The reduction and construction attempts below are historical research notes from 28 November 2026. The original search did not locate the earlier two-positive-colour theorem. No new solution is claimed here.
+
+## Earlier partial argument
+
 We prove in ZFC a **reduction theorem**: for every $k\ge 1$,
 
 ```math
@@ -12,8 +15,8 @@ We prove in ZFC a **reduction theorem**: for every $k\ge 1$,
 So the $k$-th case for $`\omega_1^2`$ follows from the $(k-1)$-th case for the much smaller ordinal $`\omega_1\omega`$. In
 particular, $k=2$ holds in every model of $`\omega_1\omega\to(\omega_1\omega,3)^2`$. Any counterexample for $k=2$ therefore needs
 $`\omega_1\omega\not\to(\omega_1\omega,3)^2`$, which is known to follow from CH. We also prove a structure theorem for hypothetical
-counterexamples with $k=2$, and a no-go result that rules out the natural "block" constructions under CH. We did not decide
-$k=2$ under CH, and the question as stated remains open.
+counterexamples with $k=2$, and a no-go result that rules out the natural "block" constructions under CH. This approach alone did not decide
+$k=2$ under CH.
 
 ## Statement and sources
 
@@ -245,7 +248,7 @@ Searched on 2026-11-28:
 * Web searches for the relation with two or more triangle-free colours found nothing. Komjáth's *The Erdős–Hajnal problem list*
   (Bull. Symb. Logic 2025) is paywalled and could not be checked.
 
-No resolution of the problem was found.
+That search did not find the resolution cited above.
 
 ## Remarks on CH constructions (heuristic, not claimed as theorems)
 
@@ -275,7 +278,9 @@ These notes record why the obvious CH constructions fail, to save time for anyon
   the form "a triangle-free graph killing every $`\omega_1\omega`$-like set on infinite cliques of a given graph on the rows". We
   could not complete these tasks: every invariant we tried led to a matching argument producing an unkillable infinite clique.
 
-## What remains
+## Former research directions
+
+The ZFC theorem above rules out all the proposed counterexamples. The proposed equivalence also fails under CH, since the smaller ordinal relation fails there.
 
 * **The case $k=2$ under CH (or ◇).** By Theorem A and Theorem B, a CH counterexample must be built from Erdős–Hajnal graphs for
   $`\omega_1\omega\not\to(\omega_1\omega,3)^2`$ sitting inside the colour-$`i`$ neighbourhoods. By (B3) they must be present
