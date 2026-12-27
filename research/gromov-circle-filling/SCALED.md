@@ -151,3 +151,5 @@ For a compactly supported real rectifiable two-current $`T`$ in a metric space, 
 ```
 
 Letting $`r'`$ tend to $`r`$ proves the mass assertion. No rigidity assertion for real currents or optimality claim for $`R`$ is made.
+
+A separate OpenAI Codex session checked this proof. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/REVIEW.md>. There is no Lean verification.
