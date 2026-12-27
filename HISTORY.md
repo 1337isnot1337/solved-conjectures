@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Families with no intersection of size one
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://arxiv.org/pdf/1706.01365v2#page=16) from 2017. For $`k\ge4`$ and $`n=k^2-k+1`$, the largest families of $`k`$-subsets of an $`n`$-set with no two members meeting in exactly one element are exactly the families of all $`k`$-sets containing two fixed elements. The maximum size was known from [Cherkashin](https://arxiv.org/abs/2408.00484).
+
 ## 27 December 2026 — Cyclic triangles on both sides of a vertex
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) that every tournament of chromatic number four has a vertex whose out-neighbors include a cyclic triangle and whose in-neighbors include a cyclic triangle. This answers [Problem 24 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6), posed by Nguyen, Scott and Seymour, who knew the answer for every other chromatic number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) splits any tournament without such a vertex into three transitive parts.
