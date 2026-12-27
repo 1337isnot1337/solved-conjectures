@@ -49,10 +49,10 @@ Its $`L^1`$ norm can be arbitrarily small. On an interval of rational length $`b
 Use the following changes, with each mask evaluated at $`x`$ and each vector at the cell index.
 ```math
 \begin{aligned}
- Z_1&=U_1+S(uD_1+vD_e)+\eta w D_1+f(V_1+S D_1),\\
- Z_2&=M U_2-3\tau T+\xi S D_2,\\
- Z_s&=U_s+\xi S D_s\qquad(s\ge3),\\
- z(t)&=\sum_{s=1}^{\max(2,1+\max r)} t^{q_s}Z_s,\qquad
+ Z_1&=U_1+S(uD_1+vD_e)+\eta w D_1+f(V_1+S D_1),
+\\ Z_2&=M U_2-3\tau T+\xi S D_2,
+\\ Z_s&=U_s+\xi S D_s\qquad(s\ge3),
+\\ z(t)&=\sum_{s=1}^{\max(2,1+\max r)} t^{q_s}Z_s,\qquad
  q_1=4,\quad q_s=3s+2\quad(s\ge2).
 \end{aligned}
 \tag{2}
@@ -73,8 +73,8 @@ This telescopes the two directed differences. Subtract two such formulas and mul
 For a native vector $`X`$, an even mask $`c`$ and an odd mask $`o`$, the slopes at $`k+h`$ for $`0\le h\le1`$ are
 ```math
 \begin{aligned}
- B_{cX}(k+h)&= B_X(k)\int_0^{1-h}c+B_X(k+1)\int_{1-h}^1 c,\\
- B_{oX}(k+h)&=(P_X(k+1)-P_X(k))\int_{1-h}^1 o.
+ B_{cX}(k+h)&= B_X(k)\int_0^{1-h}c+B_X(k+1)\int_{1-h}^1 c,
+\\ B_{oX}(k+h)&=(P_X(k+1)-P_X(k))\int_{1-h}^1 o.
 \end{aligned}
 ```
 Split the red and blue slots at the translated cell boundaries and reflect the second slot. In particular $`S`$ gives the triangular factor $`\min(h,1-h)`$.
@@ -103,8 +103,8 @@ Consider an edge of contacts at magnitudes $`j,j+1`$ on one sign. Let $`l,b'`$ b
 ```math
 \begin{cases}
  -(1-u)(2(l+b')+h_{j-1})-(1-v)h_j-(u+v)h_{j+1}
-   &\text{positive},\\
- -2(1-u)(l+b')+(1-v)g_j+(1+v)g_{j+1}
+   &\text{positive},
+\\ -2(1-u)(l+b')+(1-v)g_j+(1+v)g_{j+1}
    &\text{negative}.
 \end{cases}
 ```
@@ -132,8 +132,8 @@ At an unmarked knot use its radius $`r`$. On an unmarked edge use the smaller of
 **Linear terms.** All slopes through column $`r`$ vanish. For the even terms this is the [cyclic boundary calculation](cyclic-timing.md#where-the-next-cyclic-slope-acts) and $`B_T=0`$. For the odd terms use (3). At column $`r+1`$ the native cyclic slopes at a knot of radius $`r`$ are
 ```math
  \begin{aligned}
- B_{U_{r+1}}(j)&=-2d_{r+1}-h_{j-r-1},\\
- B_{U_{r+1}}(-j)&=-2d_{r+1}+g_{j+r}
+ B_{U_{r+1}}(j)&=-2d_{r+1}-h_{j-r-1},
+\\ B_{U_{r+1}}(-j)&=-2d_{r+1}+g_{j+r}
              -b_1a_{j-r}-a_{e-1}b_{e-j+r}.
  \end{aligned}
  \tag{4}
