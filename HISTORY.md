@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the sharp exponent for higher sumsets
+
+A new Lean module proves [the written theorems](results/ruzsa-higher-sumsets/FORMALIZATION.md).
+
 ## 27 December 2026 — No least graph containing every planar graph
 
 Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [There is no graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) that contains every planar graph and is a subgraph of every graph that contains every planar graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) constructs two such graphs that have no common subgraph of this kind.

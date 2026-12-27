@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 513 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 172 none
+**Lean proofs of the 513 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 171 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -61,7 +61,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **67.** [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | ⬜ | **299.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ✅ |
 | **68.** [Erdős on bounded loss of lemniscate components](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) | ⬜ | **300.** [Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question](results/gyarfas-one-intersection/) | ✅ |
 | **69.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ | **301.** [Ramani’s truncated-plane question for generalized crowns](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/README.md) | ⬜ |
-| **70.** [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | ⬜ | **302.** [Best–Marbach–Stones–Wanless on submatrices containing every symbol](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) | ⬜ |
+| **70.** [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | ✅ | **302.** [Best–Marbach–Stones–Wanless on submatrices containing every symbol](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) | ⬜ |
 | **71.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ✅ | **303.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ✅ |
 | **72.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **304.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ✅ |
 | **73.** [Erdős–Révész on exact visit counts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md) | ⬜ | **305.** [Gyárfás–Sárközy on equal matchings under condition A](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) | ✅ |
