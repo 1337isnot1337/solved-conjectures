@@ -432,6 +432,7 @@ STATUS_LABEL_SLUGS = {
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
+    "Baader–Jörg–Kosanović on the growth of sparse curve systems": "sparse-curve-systems",
     "Erdős–Révész on centres of covered cubes": "erdos-revesz-covered-cube-centres",
     "Erdős–Révész on discoveries in short planar windows": "erdos-revesz-planar-short-windows",
     "Erdős’s weighted lemniscate maximum": "erdos-lemniscate-integral-maximum",

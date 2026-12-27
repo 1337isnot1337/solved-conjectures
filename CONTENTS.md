@@ -776,6 +776,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) | In genus two and in every genus at least 12, a smooth closed orientable surface can have a shortest noncontractible loop through every point. On every closed connected surface of negative Euler characteristic, every smooth metric admits a smooth conformal change increasing the squared systole divided by area. | Not formalized | [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/CONSTRUCTION.md) · [Large genera](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md) · [Variation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/AUDIT.md) · [Written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) |
 
+## Curves on surfaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Baader–Jörg–Kosanović on the growth of sparse curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/README.md) | For simple closed curves of average geometric intersection at most one, the logarithm of the maximum size divided by the square root of genus tends to π√2. The same constant describes a range of sublinear intersection bounds. | Not formalized | [Counting proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/UPPER.md) · [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/LOWER.md) · [Prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/SOURCES.md) · [Written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/REVIEW.md) |
+
 ## Complex analysis
 
 | Result | Scope | Lean status | Evidence |
