@@ -6,7 +6,7 @@ Candidate answer to two questions of Gishboliner, Jin and Sudakov, not yet indep
 
 All graphs are finite and simple. The minimum degree of $`G`$ is written $`\delta(G)`$, and $`H\to F`$ means that there is a homomorphism from $`H`$ to $`F`$. A copy of $`H`$ in $`G`$ is an injective homomorphism $`H\to G`$.
 
-For a graph $`H`$ with $`h`$ vertices, $`\varepsilon>0`$ and $`\gamma\in[0,1]`$ let $`\delta(\varepsilon,H;\gamma)`$ be the largest $`\delta\in[0,1]`$ such that every $`n`$-vertex graph with minimum degree at least $`\gamma n`$ and with $`\varepsilon n^2`$ edge-disjoint copies of $`H`$ contains at least $`\delta n^h`$ copies of $`H`$. The *polynomial removal threshold* $`\delta_{\rm poly}(H)`$ is the infimum of all $`\gamma`$ for which there is $`\mu>0`$ with $`\delta(\varepsilon,H;\gamma)\ge\mu\varepsilon^{1/\mu}`$ for all $`\varepsilon>0`$. This is the definition of Fox and Wigderson [FW], as stated in [GJS, Definition 1.1].
+For a graph $`H`$ with $`h`$ vertices, $`\varepsilon\in(0,1]`$ and $`\gamma\in[0,1]`$ let $`\delta(\varepsilon,H;\gamma)`$ be the largest $`\delta\in[0,1]`$ such that every $`n`$-vertex graph with minimum degree at least $`\gamma n`$ and with $`\varepsilon n^2`$ edge-disjoint copies of $`H`$ contains at least $`\delta n^h`$ copies of $`H`$. The *polynomial removal threshold* $`\delta_{\rm poly}(H)`$ is the infimum of all $`\gamma`$ for which there is $`\mu>0`$ with $`\delta(\varepsilon,H;\gamma)\ge\mu\varepsilon^{1/\mu}`$ for all $`\varepsilon\in(0,1]`$. This is the definition of Fox and Wigderson [FW], as stated in [GJS, Definition 1.1].
 
 Gishboliner, Jin and Sudakov proved $`\delta_{\rm poly}(C_{2k+1})=\frac1{2k+1}`$ and asked in [GJS, Section 6]:
 
@@ -93,7 +93,7 @@ h^g\cdot k\cdot M^{gk-1}\cdot n^{h-g}\le\frac{h^gk}{M}\,n^h ,
 
 because $`n\ge|J_v|=M^k`$.
 
-**Conclusion.** By (J1) $`G`$ has at least $`\varepsilon n^2`$ edge-disjoint copies of $`H`$, where $`\varepsilon=(m|X|)^k/n^2`$. Since $`n=O(M^k)=O(m^k)`$ with constants that do not depend on $`m`$, Lemma 6 gives $`\varepsilon\ge c_1e^{-kC\sqrt{\log m}}`$ with $`c_1>0`$ independent of $`m`$. On the other hand $`\delta(\varepsilon,H;\gamma)\le h^gk/M\le C_1/m`$. If $`\delta(\varepsilon,H;\gamma)\ge\mu\varepsilon^{1/\mu}`$ held for some $`\mu>0`$ and all $`\varepsilon>0`$, we would get $`C_1/m\ge\mu\big(c_1e^{-kC\sqrt{\log m}}\big)^{1/\mu}`$ for all large $`m`$, which is false. So no $`\gamma<1-\frac2r`$ has the property in the definition of $`\delta_{\rm poly}(H)`$, and $`\delta_{\rm poly}(H)\ge1-\frac2r`$. ∎
+**Conclusion.** By (J1) $`G`$ has at least $`\varepsilon n^2`$ edge-disjoint copies of $`H`$, where $`\varepsilon=(m|X|)^k/n^2`$. Since $`n=O(M^k)=O(m^k)`$ with constants that do not depend on $`m`$, Lemma 6 gives $`\varepsilon\ge c_1e^{-kC\sqrt{\log m}}`$ with $`c_1>0`$ independent of $`m`$. On the other hand $`\delta(\varepsilon,H;\gamma)\le h^gk/M\le C_1/m`$. If $`\delta(\varepsilon,H;\gamma)\ge\mu\varepsilon^{1/\mu}`$ held for some $`\mu>0`$ and all $`\varepsilon\in(0,1]`$, we would get $`C_1/m\ge\mu\big(c_1e^{-kC\sqrt{\log m}}\big)^{1/\mu}`$ for all large $`m`$, which is false. So no $`\gamma<1-\frac2r`$ has the property in the definition of $`\delta_{\rm poly}(H)`$, and $`\delta_{\rm poly}(H)\ge1-\frac2r`$. ∎
 
 *Remark.* For fixed $`m`$ one can replace every vertex of $`G`$ by $`b`$ independent copies, where $`b\ge h`$ is a prime. A blow-up of $`H`$ with classes $`\{v\}\times\mathbb Z_b`$ splits into the $`b^2`$ copies $`v\mapsto i+jv`$, where $`V(H)=\{0,\dots,h-1\}`$ and $`i,j\in\mathbb Z_b`$. So the same bounds, up to constant factors, hold for arbitrarily large $`n`$ and fixed $`\varepsilon`$.
 
@@ -180,7 +180,7 @@ that is, $`\frac{pc}2\le0`$, a contradiction. ∎
 ## 5. Remarks
 
 1. For $`H=C_{2k+1}`$ and $`H=K_3`$ Theorem 1 gives the known values $`\frac1{2k+1}`$ and $`\frac13`$. For $`K_4`$ it gives $`\frac12`$, while $`\delta_{\rm poly}(K_4)=\frac35`$ by [FW], so the bound is not sharp in general.
-2. The graphs $`H`$ in Theorem 3 are very large. A small example of a 3-chromatic graph that is not homomorphic to $`C_5`$ is the 8-cycle with two crossing long chords $`04`$ and $`26`$; by Corollary 4(b) its threshold is greater than $`\frac15`$. Its circular chromatic number is $`\frac83`$ (by computer, not used in this proof), so Theorem 1 gives at least $`\frac14`$.
+2. The graphs $`H`$ in Theorem 3 are very large. A small example for Corollary 4(b) is the 8-cycle $`0,1,\dots,7`$ with the two chords $`04`$ and $`26`$, called $`H_8`$ here. It is not homomorphic to $`C_5`$: each end of the edge $`04`$ has a common neighbour with each end of the edge $`26`$, so a homomorphism to $`C_5`$ would give two edges of $`C_5`$ such that each end of the first is equal to or at distance 2 from each end of the second, and $`C_5`$ has no such edges. The map $`i\mapsto3i`$ is a homomorphism $`H_8\to K_{8/3}`$. So $`\frac52<\chi_c(H_8)\le\frac83`$. By the proof of Lemma 5, $`\chi_c(H_8)`$ is a fraction with numerator at most 8, hence it is $`\frac83`$, and Theorem 1 gives $`\delta_{\rm poly}(H_8)\ge\frac14`$.
 3. We do not determine $`\delta_{\rm poly}(H)`$ for the graphs in Theorem 3, and we do not answer the third question of [GJS, Section 6], whether $`\delta_{\rm poly}(H)=\delta_{\rm hom}(\mathcal I_H)`$ always holds.
 
 ## References
