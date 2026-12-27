@@ -1,4 +1,5 @@
 {
+  "connected-edge-partitions": ["Jünger", "Junger", "Juenger", "Reinelt", "Pulleyblank", "s-partition", "connected edge partition", "edge decomposition", "3-edge-connected", "cubic graph", "Ellingham–Horton graph", "non-Hamiltonian", "bipartite cubic", "2612.40746"],
   "optimal-tree-decompositions-degree-four": ["Kevin Hendrey", "David Wood", "Optimal tree-decompositions with bags of bounded treewidth", "tree-treewidth", "tree-decomposition", "treewidth", "maximum degree 4", "minimal triangulation", "potential maximal clique", "2511.22196"],
   "tree-treewidth-3d-grids": ["Chun-Hung Liu", "Sergey Norin", "Sergey Norine", "David Wood", "Product Structure and Tree-Decompositions", "Open Problem 4.30", "tree-treewidth", "tree-tw", "tree-decomposition", "treewidth", "three-dimensional grid", "triangulated grid", "bramble", "Lefschetz fixed-point theorem", "2410.20333"],
   "berndtsson-zeros-near-reals": ["B. Berndtsson", "Berndtsson 1978", "zeros of bounded analytic functions", "several complex variables", "tube domain", "Blaschke condition", "uniqueness sets", "Müntz–Szász in two variables", "heat equation"],

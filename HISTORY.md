@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Connected edge partitions
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/README.md) the [Jünger–Reinelt–Pulleyblank conjecture](https://arxiv.org/pdf/2612.40746v1#page=1) of 1985. For every $`s\ge53868`$ there is a 3-connected cubic graph with $`267s`$ edges that has no partition into connected subgraphs with $`s`$ edges. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/PROOF.md) turns such a partition into a nearly Hamiltonian subgraph of a cubic bipartite graph. The values $`5\le s<53868`$ stay open.
+
 ## 27 December 2026 — Optimal tree-decompositions for maximum degree four
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) a [question of Hendrey and Wood](https://arxiv.org/pdf/2511.22196#page=23). Every graph of maximum degree at most $`4`$ has an optimal tree-decomposition in which all bags have treewidth at most $`4`$, and this is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) uses a local exchange around a vertex with three neighbours in a bag.

@@ -856,6 +856,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | Proves Conjecture 12 of Cambie, Cames van Batenburg, Davies and Kang. The correspondence packing number is at most $(1+o(1))d/\log d$ for triangle-free graphs of maximum degree at most $d$. The cover theorem also gives Conjecture 15 for $r=3$ only. | Complete | [Lean proof](lean/Conjectures/CliqueFreePackingSharpResult.lean) · [Proof](results/triangle-free-correspondence-packing/PROOF.md) · [Sources and author audit](results/triangle-free-correspondence-packing/REVIEW.md) · [Finite checks](results/triangle-free-correspondence-packing/check.py) |
 
+## Partitioning edges into connected pieces of equal size
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/README.md) | Jünger, Reinelt and Pulleyblank conjectured in 1985 that the edges of every 3-edge-connected graph can be divided, for every $`s`$, into connected pieces with $`s`$ edges and one piece with at most $`s`$ edges. This is false for every $`s\ge53868`$. The counterexamples are simple, cubic and 3-connected and have $`267s`$ edges. The conjecture holds for $`s\le4`$ by the 1985 paper. Values from $`5`$ to $`53867`$ are not settled. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/PROOF.md) · [Check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/check.py) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/REVIEW.md) |
+
 ## Word-representable graphs
 
 | Result | Scope | Lean status | Evidence |
