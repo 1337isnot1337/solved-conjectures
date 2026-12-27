@@ -1,5 +1,17 @@
 # History
 
+## 27 December 2026 — No least graph containing every planar graph
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [There is no graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) that contains every planar graph and is a subgraph of every graph that contains every planar graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) constructs two such graphs that have no common subgraph of this kind.
+
+## 27 December 2026 — Universal graphs for list-colourable graphs
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. The class of countable $`d`$-list-colourable graphs [has a universal graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) if $`d\le2`$ and none if $`d\ge3`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md) for $`d\ge3`$ shows that a fixed graph in the class contains a certain random graph in the class with probability 0.
+
+## 27 December 2026 — One graph for Euler genus g with few acyclic colours
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [One countable graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) contains every graph of Euler genus at most $`g`$ and has an acyclic colouring with $`O(g^{4/7})`$ colours. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) loses at most 21 colours against the largest acyclic chromatic number of a single graph.
+
 ## 27 December 2026 — Square-complementary graphs with unbounded chromatic number
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) that graphs whose square is isomorphic to their complement can have arbitrarily large chromatic number and clique number. This answers [Problem 30 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf), posed by Sivaraman. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/PROOF.md) uses halves of conics in finite projective planes. It builds on a criterion of [idyllic47](https://github.com/idyllic47/squco-chromatic-lean4), who gave one such graph with chromatic number 67.
