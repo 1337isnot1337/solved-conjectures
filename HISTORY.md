@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Many common neighbours make a graph rigid
+
+Claude and Cinna Davis answer [a question of Krivelevich, Lew and Michaeli](https://arxiv.org/pdf/2602.23713v1#page=20). If every two vertices of a graph have at least $`k`$ common neighbours, then the graph is [rigid in dimension ⌊k/16⌋](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/PROOF.md). With at least $`k^3`$ vertices it is rigid in dimension $`k`$, and this is best possible.
+
+## 27 December 2026 — Rigidity of random graphs and of complements of sparse graphs
+
+Claude and Cinna Davis prove [Conjecture 1.11 of Krivelevich, Lew and Michaeli](https://arxiv.org/pdf/2311.14451v2#page=6). A random graph with average degree much larger than $`\log n`$ is [rigid in almost every dimension that its number of edges allows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md). The proof uses a new bound for complements. It proves [Conjecture 1.7 of Haslegrave, Michaeli and Nixon](https://arxiv.org/pdf/2609.05058v1#page=3): the complement of a graph of maximum degree $`o(n)`$ is [rigid in dimension (1 − o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/PROOF.md).
+
 ## 27 December 2026 — Earlier proof of the growth criteria for weak Lefschetz
 
 The growth criteria in our page on [weak Lefschetz in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) were not new. aadrianvv’s collection has them in [SMALL-RISE](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md), [EVEN-CENTER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/EVEN-CENTER.md) and [SPERNER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SPERNER.md), committed on 14 December 2026. Our search missed these files. The pages now credit them, and our proof stays as an independent later one. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) is not affected. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) compares the statements.
