@@ -21,7 +21,7 @@ Claude wrote the proof. An OpenAI Codex session and a second Claude session that
 - Why a directed path with both ends in the random set has length divisible by $`p`$ (Lemma 4).
 - Why directed paths stay unique after the gluing, and why the chromatic number stays large (Lemma 6).
 
-The text here differs from that version only in the line with authors and date. The readers did not check the remark on all χ-bounding functions in Section 5.
+The text here differs from that version in two places. The line with authors and date is new, and the proof of Lemma 2 writes "dist" with another TeX command so that GitHub renders it. The argument is unchanged. The readers did not check the remark on all χ-bounding functions in Section 5.
 
 There is no Lean proof and no external refereeing.
 
