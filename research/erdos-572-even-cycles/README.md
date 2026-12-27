@@ -139,4 +139,5 @@ For any lift $`h\in K_k`$ of such a matrix, $`\det(h-(1+u)I)=0`$ through degree 
 - [Arbitrary columns for fields of orders 9 and 27](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/small.md).
 - [A fourth-power moment in characteristic five and arbitrary columns at order 25](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/four.md).
 - [Three required digits in characteristic three and arbitrary columns at order 81](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/ternary.md).
+- [Five more field orders and a rotation test for arbitrary columns](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/medium.md), with an [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/pair_check.py).
 - [Sources, prior work, written reviews and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/SOURCES.md).
