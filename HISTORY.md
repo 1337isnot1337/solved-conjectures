@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Weak diameter colorings of bounded treewidth graphs with a quadratic bound
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) that every graph of treewidth at most $`k`$ has a 2-coloring in which vertices joined by a path of one color are at distance at most $`4k^2+3k-2`$. Michał Pilipczuk asked for a polynomial bound in [Problem 28 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). The bound of [Dvořák and Norin](https://arxiv.org/pdf/2202.07293) was $`k^{O(k)}`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) assigns integer labels along the tree decomposition and colors by parity.
+
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
 Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan](https://arxiv.org/pdf/2211.02540v3#page=17). Hierarchically closed fractional intersecting families with pairwise distinct set sizes have at most $`O(\sqrt{n\log\log n})`$ members, and this [order is attained](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md). So the expected bound $`O(\sqrt n)`$ fails.

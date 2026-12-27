@@ -38,6 +38,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) and the [theorem on hulls of balls centred on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) have written proofs that use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md) gives the reviewed versions, the points checked, a numerical cross-check of the counterexample and the search for earlier work.
 
+## Pilipczuk on weak diameter colorings of bounded treewidth graphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/REVIEW.md) gives the reviewed version, the points checked, numerical tests and the search for earlier work.
+
 ## Distel and coauthors on the logarithmic factor for blowups of fans
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

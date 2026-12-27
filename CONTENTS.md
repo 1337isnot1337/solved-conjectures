@@ -1437,6 +1437,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | [Problem 24 of the 2024 Barbados workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6) has a positive answer. Every tournament of chromatic number at least four has a vertex with a cyclic triangle among its out-neighbors and another among its in-neighbors. This was known from chromatic number five on and fails at three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/check.py) |
 
+## Two-colorings of graphs of bounded treewidth with small weak diameter
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | Every graph of treewidth at most $`k\ge1`$ has a 2-coloring in which vertices joined by a path of one color are at distance at most $`4k^2+3k-2`$. This answers [Problem 28 of the 2026 Barbados workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf), which asked for a bound polynomial in $`k`$ in place of the $`k^{O(k)}`$ of [Dvořák and Norin](https://arxiv.org/pdf/2202.07293). A weighted version gives Assouad–Nagata dimension at most 1 with a quadratic constant. Whether a linear bound holds is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/REVIEW.md) |
+
 ## Hypertournaments
 
 | Result | Scope | Lean status | Evidence |
