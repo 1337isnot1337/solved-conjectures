@@ -1,0 +1,38 @@
+# Meyniel's conjecture: exact cop-win test on matched bipartite powers
+
+2026-12-27 research checkpoint, self-audited and not independently reviewed. This is an exact recognition theorem and a refinement of a transfer bound, not a solution of Meyniel's conjecture. No priority claim.
+
+Let \(M(G)\) be the matched bipartite double cover (edges across the two copies for base edges or equality). Use ordinary endpoint pursuit on \(H=M(G)^p\), \(p\ge1\). The [previous checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/2026#issuecomment-8120096489) proved \(c(G^p)\le c(H)\le c(G^p)+1\).
+
+## Exact test: simultaneous dismantling at radii \(p-1\) and \(p\)
+
+For \(S\subseteq V(G)\) and \(u\in S\), use the two balls
+\[
+A_u(S)=S\cap B^G_{p-1}(u),\qquad C_u(S)=S\cap B^G_p(u).
+\]
+Always take distances in the original \(G\), not in the induced graph on \(S\). Start with \(S=V(G)\) and delete any \(u\) for which another \(v\in S\) has \(A_u(S)\subseteq A_v(S)\) and \(C_u(S)\subseteq C_v(S)\). **The power \(H\) is cop-win exactly when this procedure reduces to one base vertex.** Any sequence that continues until stuck gives the correct yes/no answer.
+
+**Neighborhood audit.** In the matched cover the minimum distance with a given phase change is the least integer at least the base distance with that parity. In the induced power on both copies of \(S\), the closed neighborhood of \((u,i)\) in phase \(i+(p\bmod2)\) has base projection \(C_u(S)\); on the other phase it projects to \(A_u(S)\). Consequently domination by \((v,i)\) is exactly the simultaneous test. Domination by \((v,1-i)\) requires \(C_u(S)\subseteq A_v(S)\) and \(A_u(S)\subseteq C_v(S)\); the first inclusion and the nesting at each vertex already imply the simultaneous test against the same-phase copy of \(v\).
+
+**Deletion and converse.** Whenever the test passes for distinct \(u,v\), fold each copy of \(u\) onto its same-phase copy of \(v\), deleting the two copies in either order. Closed-neighborhood domination remains valid on deleting the first copy, and such folds preserve cop number. If the algorithm stops with one base vertex, its two copies form an edge and one cop wins. Suppose it stalls with \(|S|>1\). No domination between distinct base fibers is possible by the neighborhood audit. Within the fiber over \(u\), a domination is possible precisely when \(A_u(S)=C_u(S)\), in which case the two copies have identical closed neighborhoods. Delete one of each such true-twin pair. This does not create any new domination between surviving vertices: a deleted witness to a failed neighborhood inclusion can be replaced by its kept twin, which has identical incidence to both tested vertices (with closed neighborhoods). Thus the resulting graph, still with at least \(|S|\) vertices, has no closed-neighborhood folds. By the Nowakowski–Winkler/Quilliot characterization it is not cop-win. The argument proves the same answer for every greedy deletion order; the pair deletions preserve ordinary cop number even when the answer is not one.
+
+**Algorithm and consequences.** Compute distances once, initialize a violation count per ordered pair \(u,v\) for vertices witnessing either failed inclusion, then decrement those counts for the deleted vertex. With a scan of ordered pairs per round, the running time is \(O(n^3)\), including distance computation, with \(O(n^2)\) space. Two special cases:
+
+* If \(\operatorname{diam}(G)\le p\), the \(C\)-condition is vacuous. Therefore \(c(M(G)^p)=1\) if \(G^{p-1}\) is cop-win and \(2\) otherwise, by the previous transfer. At \(p=1\), interpret \(G^0\) as edgeless.
+* If \(G\) is cop-win, then \(M(G)^p\) is cop-win for all \(p\ge2\). Use a usual dismantling order of \(G\). A closed-neighborhood fold preserves distances among all remaining vertices, since mapping the removed vertex to its dominator changes a path to a no-longer walk with the same remaining endpoints. By induction the distances in each residual graph equal the original distances between its remaining vertices. A vertex whose closed neighborhood is contained in its dominator's has its radius-\(q\) ball contained in the dominator's for every \(q\ge1\): replace the first step of a shortest path from the removed vertex by a step from the dominator, allowing equality. Thus the order passes both tests.
+
+I compared the simultaneous test with ordinary closed-neighborhood dismantling of the explicitly built cover power, using independent shortest-path computations for base and cover. All 3,860 connected labeled graph/exponent tests (orders 1–5, exponents 1–5) agreed.
+
+## Optional sharper transfer from the forced-shadow game
+
+Let \(a_p(G)\) be the maximum, over connected components of the exact-distance-\(p\) graph of \(G\), of the number of cops needed when the robber is confined to that component and must move exactly distance \(p\) each turn, while cops move freely in \(G^p\). Cop starts can depend on which component contains the robber. A singleton with no available robber move is lost for the robber on that turn; using one cop instead on such a component also gives the following bound. Then
+\[
+c(M(G)^p)\le \max\{c(G^p),\,1+a_p(G)\}.
+\]
+Use the original base strategy until projection agrees, reserving no extra cops unless the maximum requires them. Mismatch after a cop move produces the previous note's shadow. A surviving robber must move exactly distance \(p\) and with the prescribed phase parity, so stays within the now-known exact-distance component. The nonshadow cops reset to the winning configuration for that component, align phases with one pass-or-matching step, and simulate its strategy. This reasoning uses no equality with standard cop number in the forced-move variant. As a sufficient structural condition, \(a_p(G)\le1\) if each exact-distance component is cop-win as an ordinary graph, since cops can use that component's edges and the robber cannot leave. In that case the matched cover loses no cops whenever \(c(G^p)\ge2\).
+
+For example, for \(G=C_{3p}\), \(p\ge2\), the exact-distance components are triangles. The base power needs two cops: its closed neighborhoods are distinct intervals on the cycle of the same size \(2p+1<3p\), so no vertex is dominated. Two cops suffice by posting one at coordinate zero and advancing the other clockwise from zero in jumps of \(p\). A surviving robber after each reply lies in the interval \([p+1,3p-p-1]\), because otherwise the stationary cop captures. The moving cop captures if within \(p\) ahead; otherwise it advances \(p\). The robber cannot jump from ahead to more than \(p\) behind that moving cop in one reply (nor wrap across the reserved interval outside the robber's safe interval). So the moving cop sweeps the interval. It follows that \(c(M(C_{3p})^p)=c(C_{3p}^p)=2\), contrasting with the sharp additive gap on \(C_{2p}\).
+
+## Prior art and scope
+
+Classical one-cop characterization: [Nowakowski–Winkler, 1983](https://www.sciencedirect.com/science/article/pii/0012365X83901607), independently Quilliot. [Bonato–Cushman–Marbach, Theorem 4.5](https://cdm.ucalgary.ca/article/download/77299/58834#page=16) treat the ordinary, unmatched double cover; this test uses the vertical matching and does not apply there. Targeted searches for dismantling of matched bipartite powers and forced exact-distance pursuit did not establish priority. [Erde v2](https://arxiv.org/html/2611.36721v2) addresses the weak power-saving bound, not the original universal square-root conjecture. The recognition theorem gives exact cop number only in the one-cop cases and in the two-valued transfer regime when the base power is already cop-win.
