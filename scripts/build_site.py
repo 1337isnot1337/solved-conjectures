@@ -184,7 +184,9 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "alon-erdos-holzman-krivelevich": "Graph theory and discrete geometry",
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
+    "guth-level-components": "Riemannian geometry",
     "erdos-628-antiprismatic": "Graph theory and discrete geometry",
     "fox-trapezoidal": "Knot theory",
     "pythagorean-averages": "Number theory, packing and partitions",
@@ -422,6 +424,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Linial–Moran on dihedral displacement": "erdos-linial-moran-dihedral-displacement",
     "Erdős–Harary–Klawe on connected residual graphs": "erdos-harary-klawe-residual-graphs",
     "Alladi–Erdős–Hoggatt on unique partitions": "alladi-erdos-hoggatt-additive-partitions",
+    "Guth’s question on level lengths and pants decompositions": "guth-level-components",
     "Gromov’s question on smooth isosystolic surfaces": "smooth-isosystolic",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
@@ -637,6 +640,7 @@ STATUS_LABEL_SLUGS = {
     "Pikhurko–Yang–Zhu’s augmented pentagon problem": "turan-augmented-pentagon",
     "Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions": "rosa-skolem-pivots",
     "Yan–Peng’s sparse hypergraph conjecture": "yan-peng-sparse-perfection",
+    "Alon–Erdős–Holzman–Krivelevich clique saturation conjecture": "alon-erdos-holzman-krivelevich",
     "Hall–Tenenbaum’s mean minimum conjecture": "hall-tenenbaum-minimum",
     "Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question": "gyarfas-one-intersection",
     "Unrestricted fast Johnson–Lindenstrauss embeddings": "fast-johnson-lindenstrauss",

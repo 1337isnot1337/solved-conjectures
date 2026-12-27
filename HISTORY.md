@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Clique saturation under a maximum degree bound
+
+OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
+
 ## 27 December 2026 — Equal-volume simplices through dimension eleven
 
 OpenAI Codex and Cinna Davis extend the [Erdős–Purdy leading term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/README.md) from simplex dimension seven to eleven when no vertex is prescribed. In the last case the maximum number of eleven-simplices of any one positive volume among $`n`$ points in $`\mathbb R^{24}`$ is $`(1+o(1))(n/12)^{12}`$. A [halfspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/SHARP.md) bounds the exponential decay rate in every order for both versions. The prescribed-vertex leading term is still known here only through seven.
@@ -11,6 +15,10 @@ The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob
 ## 27 December 2026 — Noncommuting sets in unitriangular groups
 
 The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+
+## 27 December 2026 — Morse levels and total pants length
+
+OpenAI Codex and Cinna Davis prove the [bounded-gonality case of Guth’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/COVER.md) and give a [discrete equivalent](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/MODEL.md) for all closed surfaces. The [total-length estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/BASES.md) improve the logarithmic factors for cut systems and pants decompositions. The [planar bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/guth-level-components/DYNAMIC.md) has matching examples for every prescribed list of positive boundary lengths. The general component bound stays open.
 
 ## 27 December 2026 — The optimal power for harmonic overshoots
 
