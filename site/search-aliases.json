@@ -1,4 +1,5 @@
 {
+  "pathwidth-four-blowups": ["Marc Distel", "Vida Dujmović", "Dujmovic", "David Eppstein", "Robert Hickingbotham", "Gwenaël Joret", "Piotr Micek", "Pat Morin", "Michał Seweryn", "David Wood", "Alon–Seymour–Thomas", "graph product structure theory", "strong product", "blowup", "bounded pathwidth", "planar graphs", "minor-closed class", "2212.08739", "2407.05936"],
   "gtz-expansion-matching": ["Dániel Gerbner", "Daniel Gerbner", "Casey Tompkins", "Junpeng Zhou", "Conjecture 4.4", "graph expansions", "expanded graphs", "bounded matching number", "hypergraph Turán problem", "Turan numbers", "Alon Frankl", "matching number", "2410.07455", "10.1016/j.ejc.2025.104155"],
   "achour-saturation": ["Achour", "Hassine Achour", "saturation number", "minimum maximal matching", "smallest maximal matching", "edge domination", "independent domination number", "maximum degree", "10.5281/zenodo.21801900", "10.5281/zenodo.21801899"],
   "grid-power-zero-forcing": ["Abiad", "Flagg", "Ghasemi Nezhad", "Zeijlemaker", "zero forcing number", "maximum nullity", "minimum rank", "graph powers", "grid graph", "Cartesian product of paths", "inverse eigenvalue problem", "Conjecture 12", "2610.03892"],
@@ -1012,6 +1013,7 @@
   ],
   "curve-type-growth": ["Tarik Aougab", "Juan Souto", "Counting curve types", "Aougab–Souto conjecture", "mapping class group orbits", "closed curves on surfaces", "self-intersection number", "curve types", "hyperbolic surfaces", "1606.06067"],
   "geodesic-intersection-entropy": ["Hugo Parlier", "Counting curves with bounded intersection", "Tina Torkaman", "geodesic currents", "closed geodesics", "self-intersection number", "multicurves", "hyperbolic surfaces", "Liouville current", "2610.32723", "2604.05174"],
+  "non-homotopic-multigraph-growth": ["António Girão", "Freddie Illingworth", "Alex Scott", "David Wood", "Non-Homotopic Drawings of Multigraphs", "Géza Tóth", "crossing lemma", "k-crossing multigraph", "monotone drawing", "systems of arcs", "punctured sphere", "2401.10615", "2509.14074"],
   "sparse-curve-systems": ["Sebastian Baader", "Jasmin Jörg", "Danica Kosanović", "Sparse curve systems have intermediate growth type", "sysp", "simple closed curves", "average geometric intersection", "crossing number", "hyperbolic surfaces", "finite covers", "2510.14429"],
   "spivey-multiplayer-war": [
     "Spivey Question 5",
