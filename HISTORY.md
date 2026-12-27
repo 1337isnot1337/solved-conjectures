@@ -42,6 +42,10 @@ The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
 
+## 27 December 2026 — Complete EFX for four agents with three types of goods
+
+[Four agents can divide any number of copies of three types of goods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/README.md#complete-allocations-for-four-agents) with envy eliminated by deleting any one good from the observed bundle. A second argument gives sufficient conditions on the preferences of three agents when the fourth is monotone.
+
 ## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
 
 A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md): order continuum, chromatic number $`\aleph_1`$, and an independent set of size at least $`(n+1)/3`$ in every nonempty set of $`n`$ vertices. Under the continuum hypothesis, taken as a hypothesis, this gives a positive instance of the 1982 question. The forcing direction is not formalized, and the entry's Lean status becomes partial.

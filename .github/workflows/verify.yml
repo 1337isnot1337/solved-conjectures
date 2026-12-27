@@ -163,7 +163,9 @@ jobs:
         run: python3 results/erdos-676-square-density/check.py
       - name: Check Pareto-preserving EFX completion examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v520,') }}
-        run: python3 results/efx-additive-goods/check.py
+        run: |
+          python3 results/efx-additive-goods/check.py
+          python3 -I -B results/efx-additive-goods/check_rounding.py
       - name: Check Rota exchange budgets and joint two-row completions
         if: ${{ !contains(steps.scope.outputs.skip, ',v556,') }}
         run: |
