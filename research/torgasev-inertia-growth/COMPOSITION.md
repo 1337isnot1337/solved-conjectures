@@ -14,7 +14,7 @@ Starting from $`(1-y_1)(1-y_2)`$, which is a $`(2,1)`$-polynomial, this gives
 
 with ratios $`2,\ 7/3,\ 12/5,\ 41/17,\ldots`$ The second step is exactly the [source's seven-variable polynomial](https://arxiv.org/pdf/2609.06319v1#page=5).
 
-**Limitation.** With $`\rho=P/N`$ the ratio becomes $`(3\rho+1)/(\rho+1)`$. This map is increasing and its positive fixed point solves $`\rho^2-2\rho-1=0`$, so the ratios increase to $`1+\sqrt2=2.4142\ldots`$ and never reach it. The source reports finding $`(32,12)`$-polynomials, ratio $`8/3`$, [without printing one](https://arxiv.org/pdf/2609.06319v1#page=9). Its definition allows any positive full coefficient. If that is correct, the iteration does not improve the best exponent. What it adds is a written construction for every exponent below $`1+\sqrt2`$, where the printed proof reaches $`7/3`$.
+**Limitation.** With $`\rho=P/N`$ the ratio becomes $`(3\rho+1)/(\rho+1)`$. This map is increasing and its positive fixed point solves $`\rho^2-2\rho-1=0`$, so the ratios increase to $`1+\sqrt2=2.4142\ldots`$ and never reach it. The source reports finding $`(32,12)`$-polynomials, ratio $`8/3`$, [without printing one](https://arxiv.org/pdf/2609.06319v1#page=9). Its definition allows any positive full coefficient. If that is correct, the iteration does not improve the best exponent. What it adds is a written construction for every exponent below $`1+\sqrt2`$, where the printed proof reaches $`7/3`$. A [three-copy step](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/torgasev-inertia-growth/THREE_COPIES.md) reaches the slightly larger exponent $`201/82=2.4512\ldots`$.
 
 ## Proof
 
