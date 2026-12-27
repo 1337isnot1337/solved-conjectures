@@ -63,6 +63,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - `NikolSavova/erdos-838-convex-subsets` (Erdős–Hammer coefficient one half)
 - `rjwalters/lean-genius` (Erdős 85 Lean development)
 - `rainwangphy/aftd-platform` (AFTD Lean results, with a blog of announcements)
+- `shalunov/math` (planar graphs of bounded degree in one bounded-degree graph; its `invariants-and-universality/Source/index-problems.tex` lists many answered questions on universality and set theory)
 - `munimtechnologies/shifted-lonely-runner` and `NOELOO6/wild-number` (later results that credit earlier ones)
 
 **Other AI result collections, through GitHub code search.** Search the source's arXiv number with `gh search code "<arXiv number>"`. This reads file contents, so it finds repositories that title and abstract searches miss. Earlier resolution found here: `kolinhuang0427/open-math-results` (Petyuk's conjecture on de Bruijn graphs, `targets/petyuk-2210.14762-conj1`). Its `targets/` folders are named by author and arXiv number and include audits with literature notes.
