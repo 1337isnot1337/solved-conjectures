@@ -18228,7 +18228,12 @@ run_cmd do
     `ErdosPrescribedCriticalPoints.exists_polynomial_roots_le_sqrt_three,
     `ErdosPrescribedCriticalPoints.exists_root_norm_ge_sqrt_three,
     `ErdosPrescribedCriticalPoints.exists_strict_iff,
-    `ErdosPrescribedCriticalPoints.sharp_uniform_radius]
+    `ErdosPrescribedCriticalPoints.sharp_uniform_radius,
+    `ErdosAggregatePowerSums.finite_estimate,
+    `ErdosAggregatePowerSums.aggregate_max_bound,
+    `ErdosAggregatePowerSums.aggregate_limsup_bound,
+    `ErdosAggregatePowerSums.aggregate_prefix_bound,
+    `ErdosAggregatePowerSums.rotation_upper_bound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

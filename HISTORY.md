@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the aggregate power-sum bound
+
+A new Lean module proves the [finite bound for maximal prefix power sums](results/erdos-aggregate-power-sums/FORMALIZATION.md) and the rotation upper bound. The sharp weighted theorem for limit superiors is not formalized, so the entry’s Lean status is partial.
+
 ## 27 December 2026 — Lean proof of the sharp radius for prescribed critical points
 
 A new Lean module proves that [√3 is the sharp uniform root radius](results/erdos-prescribed-critical-points/FORMALIZATION.md), with prescribed multiplicities and the equality case. The degree asymptotic is not formalized, so the entry’s Lean status is partial.

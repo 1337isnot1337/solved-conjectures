@@ -2701,3 +2701,4 @@ import Conjectures.ErdosLoxtonChainSums
 import Conjectures.ErdosNathansonSquarefreePartitions
 import Conjectures.ErdosVertexCriticalOrientations
 import Conjectures.ErdosPrescribedCriticalPoints
+import Conjectures.ErdosAggregatePowerSums
