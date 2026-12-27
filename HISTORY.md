@@ -20,6 +20,10 @@ A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/
 
 A new Lean module proves that [positive entropy forces summability of the reciprocal squares](results/erdos-177-discrepancy/FORMALIZATION.md) of the envelope, and singularity of spectral measures otherwise. The converse is not formalized, and the entry’s Lean status becomes partial.
 
+## 27 December 2026 — Inscribed squares on arms and spirals
+
+Added [partial results on the square peg problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/README.md) by OpenAI Codex and Cinna Davis. The new criterion permits almost-everywhere circle counts growing with any pointwise exponent below two. The package also gives strict limiting spectral bounds, a uniform boundary estimate for low-energy strips, and results on winding, spiral pitches, actions, pole positions and coils. The [general question](https://github.com/1337isnot1337/solved-conjectures/issues/3045) remains open. The written proofs have internal mathematical reviews.
+
 ## 27 December 2026 — Lean proof of the aggregate power-sum bound
 
 A new Lean module proves the [finite bound for maximal prefix power sums](results/erdos-aggregate-power-sums/FORMALIZATION.md) and the rotation upper bound. The sharp weighted theorem for limit superiors is not formalized, so the entry’s Lean status is partial.
