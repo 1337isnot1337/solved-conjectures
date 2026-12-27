@@ -3684,7 +3684,7 @@ The [checker](../results/wild-number-complete-graphs/order-51/verify_51.py) chec
 
 ## Shallit’s divisibility problem for finite automata
 
-Run `python3 results/shallit-divisibility/check_regular_divisors.py` with assertions enabled to check divisor loops, row congruences and small modular orbits. The [written proof](../results/shallit-divisibility/regular-divisors.md) gives the general equivalence. The [source audit](../results/shallit-divisibility/source-and-checks.md) explains the role of the shorter residue representatives and the literature on divisibility tests.
+The Lean module [`ShallitResidueLength.lean`](../lean/Conjectures/ShallitResidueLength.lean) proves the residue-length lemma for moduli coprime to the base and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/shallit-divisibility/FORMALIZATION.md). Run `python3 results/shallit-divisibility/check_regular_divisors.py` with assertions enabled to check divisor loops, row congruences and small modular orbits. The [written proof](../results/shallit-divisibility/regular-divisors.md) gives the general equivalence. The [source audit](../results/shallit-divisibility/source-and-checks.md) explains the role of the shorter residue representatives and the literature on divisibility tests.
 
 ## Černý’s conjecture for swaps and directed three-cycles
 
@@ -4235,6 +4235,10 @@ The Lean module [`ErdosAggregatePowerSums.lean`](../lean/Conjectures/ErdosAggreg
 ## Erdős–Hanani’s signed Cesàro sum problem
 
 The Lean module [`ErdosHananiSignedCesaro.lean`](../lean/Conjectures/ErdosHananiSignedCesaro.lean) proves the results of the paper and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-hanani-signed-cesaro/FORMALIZATION.md).
+
+## Nguyen’s splitting question for induced paths
+
+The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lean) proves the theorems of the written pages and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/nguyen-splitting/FORMALIZATION.md).
 
 ## The separable derangement limit
 
