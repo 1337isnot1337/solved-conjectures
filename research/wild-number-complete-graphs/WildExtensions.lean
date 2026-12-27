@@ -1,7 +1,7 @@
 import Std
 
 /-!
-# Local price bounds and enumeration of stars avoiding score 45
+# Local price bounds and enumeration of stars avoiding scores 44 and 45
 
 Each bit of a natural number represents one assignment of old single colours
 or blanks to the six new edges. The theorem statements evaluate these finite
@@ -45,13 +45,14 @@ def columns (r : Row) (all : Nat) : List Column :=
 def selectBits (c : Column) (p : Nat → Bool) : Nat :=
   c.foldl (fun m (e, v) => if p e then m ||| v else m) 0
 
--- Bits with at least one, two, three, four or five hits.
+-- Bits with at least one through six hits.
 structure Counts where
   one : Nat := 0
   two : Nat := 0
   three : Nat := 0
   four : Nat := 0
   five : Nat := 0
+  six : Nat := 0
 
 def tally (ms : List Nat) : Counts :=
   ms.foldl (fun c m => {
@@ -59,7 +60,8 @@ def tally (ms : List Nat) : Counts :=
     two := c.two ||| (c.one &&& m)
     three := c.three ||| (c.two &&& m)
     four := c.four ||| (c.three &&& m)
-    five := c.five ||| (c.four &&& m) }) {}
+    five := c.five ||| (c.four &&& m)
+    six := c.six ||| (c.five &&& m) }) {}
 
 def below (all : Nat) (t : Counts) : Nat → Nat
   | 0 => 0
@@ -88,26 +90,31 @@ def ends (r : Row) (all : Nat) (cs : List Column) : List Column :=
 
 def twoOrMore (x : Nat) : Bool := x &&& (x - 1) != 0
 
-def hard (at45 : Bool) (ds : List Column) (h : Counts) (a : Nat) : Nat :=
+inductive Target where
+  | s44 | s45 | s46
+
+def hard (target : Target) (ds : List Column) (h : Counts) (a : Nat) : Nat :=
   let b := 126 ^^^ a
   let blocked := ds.foldl (fun m c => m ||| selectBits c
     (fun e => e == a + 1 || e == b + 1)) 0
   let j := tally (ds.map fun c => selectBits c fun e =>
     e &&& 1 == 0 && twoOrMore (e &&& a) && twoOrMore (e &&& b))
-  -- A legal split misses the target at h + 3j ≥ 10 or ≥ 11, respectively.
-  if at45 then blocked ||| j.four ||| (j.three &&& h.one) ||| (j.two &&& h.four)
-  else blocked ||| j.four ||| (j.three &&& h.two) ||| (j.two &&& h.five)
+  -- A legal split misses the target at h + 3j ≥ 9, 10 or 11, respectively.
+  match target with
+  | .s44 => blocked ||| j.three ||| (j.two &&& h.three) ||| (j.one &&& h.six)
+  | .s45 => blocked ||| j.four ||| (j.three &&& h.one) ||| (j.two &&& h.four)
+  | .s46 => blocked ||| j.four ||| (j.three &&& h.two) ||| (j.two &&& h.five)
 
 def lengthOf (r : Row) := vertices.foldl (fun t i => t * (choices r i).length) 1
 
-def unresolved (r : Row) (at45 : Bool) (all : Nat) (cs : List Column) (wanted : Nat) : Nat :=
+def unresolved (r : Row) (target : Target) (all : Nat) (cs : List Column) (wanted : Nat) : Nat :=
   let repeated := edges.foldl (fun m e =>
     m ||| (tally (cs.map fun c => selectBits c (· == e))).two) 0
   let ds := ends r all cs
   let h := tally (ds.map fun c => selectBits c fun e => e &&& 1 != 0)
   let candidates := wanted &&& (all ^^^ repeated)
   [14, 22, 26, 28, 38, 42, 44, 50, 52, 56].foldl
-    (fun m a => m &&& hard at45 ds h a) candidates
+    (fun m a => m &&& hard target ds h a) candidates
 
 def noViolation (r : Row) (blanks : Option Nat) : Bool :=
   let all := ones (lengthOf r)
@@ -117,7 +124,7 @@ def noViolation (r : Row) (blanks : Option Nat) : Bool :=
     | some n =>
       let b := tally (cs.map (selectBits · (· == 0)))
       if n == 0 then all ^^^ b.one else b.one ^^^ b.two
-  unresolved r false all cs wanted == 0
+  unresolved r .s46 all cs wanted == 0
 
 def check (r : Row) : Bool :=
   r.target > 0 && r.target ≤ 5 &&
@@ -221,14 +228,14 @@ def singleCheck (r : Row) : Bool :=
   4 * r.unused + (r.fees.map (·.2.2)).sum < 7 * r.target &&
     r.target > 0 && r.target ≤ 5 &&
     r.fees.all (fun (i, e, _) => i < 6 && e != 0 && (choices r (vertices[i]?.getD 0)).contains e) &&
-    unresolved r true all cs cheap == 0
+    unresolved r .s45 all cs cheap == 0
 
 theorem rainbow45 :
     let r : Row := ⟨(0, 0), (0, 0), 1, 0, []⟩
     let all := ones (lengthOf r)
     let cs := columns r all
     let blanks := (tally (cs.map (selectBits · (· == 0)))).one
-    unresolved r true all cs (all ^^^ blanks) = 0 := by decide +kernel
+    unresolved r .s45 all cs (all ^^^ blanks) = 0 := by decide +kernel
 
 theorem root45 : singleCheck
     ⟨(3, 12), (0, 0), 1, 1, [(1, 9, 1), (3, 48, 1)]⟩ = true := by decide +kernel
@@ -250,14 +257,17 @@ def population (n bits : Nat) : Nat :=
     (x &&& mask) + ((x >>> s) &&& mask)) bits
   total % ones 32
 
-def starCount (r : Row) : Nat :=
+def countStars (r : Row) (target : Target) (absent : Nat) : Nat :=
   let n := lengthOf r
   let all := ones n
   let cs := columns r all
   let b := tally (cs.map (selectBits · (· == 0)))
-  let bad := unresolved r true all cs (all ^^^ b.three)
-  -- One or two blanks can be filled in two ways. No blank gives one way.
-  population n bad + population n (bad &&& b.one)
+  let bad := unresolved r target all cs (below all b (absent + 1))
+  -- A nonempty choice of blank positions has two labellings exactly
+  -- when the core has two absent colours. Otherwise it has one.
+  population n bad + (if absent == 2 then population n (bad &&& b.one) else 0)
+
+def starCount (r : Row) := countStars r .s45 2
 
 theorem stars1 : starCount row1 = 2098 := by decide +kernel
 theorem stars2 : starCount row2 = 3113 := by decide +kernel
@@ -271,11 +281,38 @@ theorem stars9 : starCount row9 = 1850 := by decide +kernel
 theorem stars10 : starCount row10 = 820 := by decide +kernel
 theorem stars11 : starCount row11 = 4452 := by decide +kernel
 
+theorem avoid44row1 : countStars row1 .s44 2 = 5544 := by decide +kernel
+theorem avoid44row2 : countStars row2 .s44 2 = 7438 := by decide +kernel
+theorem avoid44row3 : countStars row3 .s44 2 = 8184 := by decide +kernel
+theorem avoid44row4 : countStars row4 .s44 2 = 6944 := by decide +kernel
+theorem avoid44row5 : countStars row5 .s44 2 = 12182 := by decide +kernel
+theorem avoid44row6 : countStars row6 .s44 2 = 7340 := by decide +kernel
+theorem avoid44row7 : countStars row7 .s44 2 = 8870 := by decide +kernel
+theorem avoid44row8 : countStars row8 .s44 2 = 8165 := by decide +kernel
+theorem avoid44row9 : countStars row9 .s44 2 = 6006 := by decide +kernel
+theorem avoid44row10 : countStars row10 .s44 2 = 3412 := by decide +kernel
+theorem avoid44row11 : countStars row11 .s44 2 = 15801 := by decide +kernel
+
+theorem avoid44root :
+    countStars ⟨(3, 12), (0, 0), 0, 0, []⟩ .s44 1 = 5480 := by decide +kernel
+theorem avoid44ordinary :
+    countStars ⟨(6, 24), (0, 0), 0, 0, []⟩ .s44 1 = 6104 := by decide +kernel
+theorem avoid44rainbow :
+    countStars ⟨(0, 0), (0, 0), 0, 0, []⟩ .s44 0 = 360 := by decide +kernel
+
 -- The two rows with no old double meeting the root pay for
 -- at most four high extensions, improving the multiplicity bound.
 theorem ordinaryBudgets :
     [row10, row11].all (fun r =>
       8 * r.unused + (r.fees.map (·.2.2)).sum < 5 * r.target) = true := by
+  decide +kernel
+
+-- In row 10 no star that uses an absent colour misses score 45.
+theorem row10Blank45 :
+    let all := ones (lengthOf row10)
+    let cs := columns row10 all
+    let b := tally (cs.map (selectBits · (· == 0)))
+    unresolved row10 .s45 all cs (b.one ^^^ b.three) = 0 := by
   decide +kernel
 
 end WildExtensions

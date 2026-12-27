@@ -1,0 +1,33 @@
+# Review of the four-location estimate
+
+OpenAI Codex and Cinna Davis, 26 December 2026
+
+**Verdict.** The independent mathematical review found the improvement to a pair coefficient strictly below 4 correct under the stated sieve estimates. The coefficient $`4-1/40000`$ gives four locations for one gap and $`8m^2`$ for $`m`$ consecutive gaps at positive dyadic frequency. The conclusion concerns a finite union of alternatives. The two-location case of Erdős problem 5 at https://www.erdosproblems.com/5 remains open. This is a written proof without Lean verification.
+
+## Scope and sources
+
+The author of the underlying five-location argument checked the separate linear sieve argument. The original extension had SHA-256 `bd05f119543e5c1aba7ab41fc00069310d3083701ed05be57d560bdcad97df0e`. It used the chain argument with SHA-256 `b7d4db7c1e5110f453ef2e53877c5be60e3da2393624e036f71cd2024c4ca4c8`. The version in this package makes the one-sided detector support explicit and specializes the small parameter to $`1/100`$. The numerical inequalities below were checked separately. The resulting proof has SHA-256 `1c8c95641b44ef68892817bd9b8e2c7743985fe0f47ccad0276ba3a1173ca08b`.
+
+The review used OpenAI's Proposition 5.1, Lemmas 5.2–5.4 and formulas (23)–(29) at https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/main.pdf , SHA-256 `7a4a37fa92b30f4e9749ed16a6e8d715eb98ab0c0332cc5061ac6b2a067009ed`. The Bombieri–Vinogradov input is the usual level strictly below $`1/2`$. The linear sieve is Merikoski's Lemma 14 on pp. 14–15 of https://arxiv.org/pdf/1811.03008v3#page=14 . Section 6 of the same version corrects the treatment of shared divisors.
+
+## Mathematical checks
+
+1. Bonferroni applies before expanding the nonnegative summands. Inserting $`d`$ and the short squarefree multiplier $`e`$ costs at most $`X^{\theta+2\rho+o(1)}`$ in modulus. Each prime of that modulus can have at most $`2^{j+2}`$ placements in the divisors and receives at most one additional factor 2. This gives the absolute saving after summing the discrepancies in Lemma 5.2. The full density tail with $`e`$ long is bounded by $`2^{-(\log L)^2+O(1)}`$ times a fixed power of $`L`$, sufficient even after summing shift patterns.
+
+2. At a small prime the residue of $`v`$ is forbidden. The additional ban on the residue of $`z`$ removes exactly one of $`p-1`$ classes when new, and kills all terms forcing this class. At zero this gives $`(p-\nu_p)/(p-1)`$. Removing one factor $`1-1/p`$ and the $`t`$ pole factors leaves $`(1-\nu_p/p)(1-1/p)^{-t-2}`$. The additive comparison handles $`p=2`$ and any other vanished local factor. For $`p\mid d`$ the shift $`z`$ is distinct from every other shift modulo $`p`$, so no other divisor may include that prime. This addresses the common-divisor issue raised in Merikoski §6.
+
+3. The relative local change $`O_j(1/p)`$ for $`p\mid d`$ is used only at large primes. Directly comparing the normalized integrals before replacing either by a leading asymptotic retains the small total cost $`O(L^4(\log L)^{O_j(1)}/T)`$ after summing the moduli and both extra shifts. The pole product bound $`L^{-t}`$ times a polynomial follows from (29) for frequencies bounded by $`\sqrt L`$. The complementary frequencies have arbitrary logarithmic savings by Schwartz decay after removing $`V(T)/\varphi(d)`$. The argument still works for $`t=0`$ or $`M_H=0`$.
+
+4. The sieve sequence is nonnegative after deletion and its index can be restricted to the squarefree product of the sifting primes. The dimension hypothesis with an absolute constant follows from the Mertens product on these primes and the convergent correction factors. For $`S_2`$ each extra prime is above the sifted range, and each remainder modulus is charged at most its number of prime factors. The common lower-level partition removes any need for pointwise uniformity as the lower-sieve argument tends to 2. The relative $`\log^{-1/6}`$ errors cost $`o(1)`$ after the sifted density and bounded harmonic mass.
+
+5. The bracket $`1-k/2+\binom k3/2`$ takes the values $`1,1/2,0,0`$ at $`0,1,2,3`$ and is increasing from 3. For the cubic error the two detectors are indeed 1 when needed. All divisors of both squared detectors and the original weights lie below the smallest extra prime. Counting common congruences with $`pqr`$ therefore gains $`1/(pqr)`$ with total floor error bounded by $`X^{-1+3\beta+2\rho+0.4}`$ times a fixed power of $`L`$. The exponent tends to $`-0.1`$. The harmonic triple sum is at most $`(\log(1+h_0)+o(1))^3/6`$. The constant 121 is harmless.
+
+6. For $`h_0=1/100`$, the level is $`\theta=0.499999`$, the total support satisfies $`2\rho\lt 10^{-6}`$ and $`\beta\lt 0.168`$. Thus the exponent $`3\beta+2\rho+0.4`$ in the count of divisor tuples is less than $`0.904001`$. The smooth detector on the real line needs to vanish only for arguments at least $`1/10`$.
+
+7. The upper integral is bounded by $`h_0^2/4`$ and $`2/\theta\le4+9h_0^3`$. In the lower integral use $`\log(1+x)\ge x/(1+h_0)`$. The denominator $`(1+h_0)^2(2+h_0)`$ equals $`2.050401`$, whose product with $`1.46`$ is $`2.99358546\lt 3`$. The upper, subtracted and cubic terms therefore sum to at most $`4-0.46h_0^2+21h_0^3=4-h_0^2/4`$. This calculation fixes the strict saving before any profile is chosen.
+
+## Prior work and limits of the search
+
+Merikoski's Theorem 1 gives four-point hitting for ordinary subsequential limits. The additional assertion here is a lower frequency for every fixed neighborhood of the finite set of differences on every sufficiently large dyadic interval. The proof adapts the medium-prime subtraction of Merikoski's §3 to a weight with two deleted shifts. It uses a small-prime cutoff in the weighted level of distribution and bounds the three-factor term by two Selberg squares and congruence counting. The application to longer chains also uses the cutting argument in Chen's correction at https://doi.org/10.5281/zenodo.24315678 .
+
+The 26 December 2026 search included variants of “prime gaps”, “positive proportion”, “four-point”, “positive lower density” and “empirical distribution” in DataCite, arXiv, indexed web sources and GitHub issue and pull request records. Earlier OpenAlex citation searches for the Banks–Freiberg–Maynard and Merikoski papers were also checked. The reduction at https://github.com/lefttosolve2/open-math-agents/pull/129878 concerns the ordinary set of limit points. No matching positive-frequency theorem was identified in this search. Incomplete citation indexing, truncated repository results and rate limits on additional OpenAlex searches leave priority uncertain.
