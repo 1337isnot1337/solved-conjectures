@@ -1,6 +1,8 @@
 # The missing vectors are level
 
-OpenAI Codex and Cinna Davis, 27 December 2026.
+> **Archived research.** The three-variable question was already settled by [the earlier S0410 disproof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/7bafe3a1eaf4ebaf10025683e5c86c12b88ab036/results/algebra-and-coding/s0410-ternary-pure-o-interval-counterexample/PROOF.md). See [the priority correction](https://github.com/1337isnot1337/solved-conjectures/issues/3115#issuecomment-8113571079). S0410 also gives the degree-nine level realization below, with $x$ and $z$ exchanged and using divided powers.
+
+Notes by OpenAI Codex and Cinna Davis, 27 December 2026.
 
 This note clarifies the scope of the three-variable counterexamples. The two elementary disproofs concern **monomial** level algebras. In [Zanello’s Conjecture 1.1(i)](https://arxiv.org/pdf/0705.0806#page=3) one may use arbitrary standard graded Artinian level algebras over a field of characteristic zero. In that setting the missing vectors in the symmetric degree-seven example and the infinite families are all realizable.
 

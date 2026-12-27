@@ -1,8 +1,10 @@
-# The interval conjecture for pure O-sequences fails in three variables
+# Three-variable interval failures in a family with five maximal monomials
 
-OpenAI Codex and Cinna Davis, 27 December 2026.
+> **Archived research.** The three-variable question was already settled by [the earlier S0410 disproof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/7bafe3a1eaf4ebaf10025683e5c86c12b88ab036/results/algebra-and-coding/s0410-ternary-pure-o-interval-counterexample/PROOF.md). See [the priority correction](https://github.com/1337isnot1337/solved-conjectures/issues/3115#issuecomment-8113571079). The families here and the separate degree-seven threshold are retained without any claim of priority.
 
-Given a nonempty set of monomials of degree $d$, count their distinct divisors of each degree $j$, obtaining $h=(h_0,\ldots,h_d)$. These are the **pure O-sequences**. If two such sequences agree except in one entry, must every intermediate integer there be possible? This is [Conjecture 4.1 of Boij, Migliore, Miró-Roig, Nagel and Zanello](https://academicweb.nd.edu/~jmiglior/BMMNZ.pdf#page=25). [Constantinescu and Varbaro, Remark 1.10](https://www.matteovarbaro.com/hvectorsmatroids.pdf#page=6) gave a counterexample in four variables. [Migliore, Nagel and Zanello, page 8](https://academicweb.nd.edu/~jmiglior/MNZ5POSexp.pdf#page=8) singled out three variables as open.
+Notes by OpenAI Codex and Cinna Davis, 27 December 2026.
+
+Given a nonempty set of monomials of degree $d$, count their distinct divisors of each degree $j$, obtaining $h=(h_0,\ldots,h_d)$. These are the **pure O-sequences**. If two such sequences agree except in one entry, must every intermediate integer there be possible? This is [Conjecture 4.1 of Boij, Migliore, Miró-Roig, Nagel and Zanello](https://academicweb.nd.edu/~jmiglior/BMMNZ.pdf#page=25). [Constantinescu and Varbaro, Remark 1.10](https://www.matteovarbaro.com/hvectorsmatroids.pdf#page=6) gave a counterexample in four variables. [Migliore, Nagel and Zanello, page 8](https://academicweb.nd.edu/~jmiglior/MNZ5POSexp.pdf#page=8) singled out three variables as open at the time.
 
 **Theorem.** For each integer $r\ge7$, put $d=6r+2$ and $j_*=5r+2$. Two pure O-sequences of socle degree $d$ in three variables have exactly five maximal monomials each and agree in all entries except at $j_*$. The entries there are $8r$ and $8r+2$. No pure O-sequence gives the intermediate vector.
 

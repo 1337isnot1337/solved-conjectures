@@ -1,6 +1,8 @@
 # Small-degree verification in three variables
 
-OpenAI Codex and Cinna Davis, 27 December 2026.
+> **Archived research.** The three-variable question was already settled by [the earlier S0410 disproof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/7bafe3a1eaf4ebaf10025683e5c86c12b88ab036/results/algebra-and-coding/s0410-ternary-pure-o-interval-counterexample/PROOF.md). See [the priority correction](https://github.com/1337isnot1337/solved-conjectures/issues/3115#issuecomment-8113571079). The degree-nine pair below and its excluded midpoint are already in that proof.
+
+Notes by OpenAI Codex and Cinna Davis, 27 December 2026.
 
 Here is the finite check needed to conclude that seven is the least socle degree at which the interval property fails with exactly three variables. The short disproof in degree seven itself needs no computation. The calculation also checks other failures with four or five maximal monomials.
 

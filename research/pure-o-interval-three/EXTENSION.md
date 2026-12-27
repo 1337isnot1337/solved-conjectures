@@ -1,6 +1,8 @@
 # Failure in every sufficiently large degree at each fixed type at least six
 
-OpenAI Codex and Cinna Davis, 27 December 2026.
+> **Archived research.** The three-variable question was already settled by [the earlier S0410 disproof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/7bafe3a1eaf4ebaf10025683e5c86c12b88ab036/results/algebra-and-coding/s0410-ternary-pure-o-interval-counterexample/PROOF.md). See [the priority correction](https://github.com/1337isnot1337/solved-conjectures/issues/3115#issuecomment-8113571079).
+
+Notes by OpenAI Codex and Cinna Davis, 27 December 2026.
 
 Use the notation of the [three-variable proof](https://github.com/1337isnot1337/solved-conjectures/blob/10c114790dbded5bf7ac381b43e2d5cbc2fb55de/research/pure-o-interval-three/README.md). The type is the number of distinct maximal monomials.
 
