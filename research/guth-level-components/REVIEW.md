@@ -23,3 +23,19 @@ Two Codex readers checked the proof with SHA-256 `8bd2a71e1704cbb9589b797b0f318f
 * Reader 09 checked §§1–4 and the estimates in §5 conditional on the cut-system input. This covered simple arcs after repeated visits are erased, the degree and Jacobian bounds for the map to a square, the seam images, the central chain of circles, the final annuli and graph lengths, and both the sum and squared-sum estimates for the selected cuts.
 
 The two readers reported no blocking error. This is an internal written check of the new total-length estimate. Neither the optimum order of this sum nor the maximum cuff problem is settled here.
+
+## The planar bound without a joining graph
+
+Readers 09 and 23 checked SHA-256 `7db39dabf3688578b4b7172b6aa83d1e162e8a2b4a2ae25daec276d9a1e57a89` on 27 December 2026, taking the earlier planar argument as an input. They checked the closed-side argument including double counts, the weights after removing visited points, children with few boundaries, the dyadic multiplicity, both kinds of charges, and the scaling of Balacheff, Parlier and Sabourau’s Theorem 6.10. They also checked the long-cylinder construction, simultaneous compression, and coarea on the annular ends. Neither reported a gap.
+
+## The graph argument for arbitrary metrics
+
+Readers 07 and 15 checked SHA-256 `4589c3eaf2589a9bb2a0d67883df31bba0c94916babbb086e8fd434e87590b9f` on 27 December 2026 under the stated graph and planar inputs. Reader 15 recommended specifying connectedness and finite area explicitly. These two qualifications were added to the first sentence, giving SHA-256 `2889041e3e7858dcf59dd3e8d9e1388f9ed8b71be39b1c575b33751cc323aa7d`. The proof is unchanged.
+
+Both readers checked that exterior intervals return to the same circle, that near-minimality gives the claimed lower area estimate, and that comparison loops have length less than the homological systole. The checks covered selection by a spanning forest, capping and smoothing, the rank of the intersection pairing on graph neighborhoods, dual loops and the implication from independence to connected complement. Both checked the two sums and found no blocking mathematical error.
+
+## The degree-dependent bounds
+
+Reader 05 checked SHA-256 `c0937f86f25311f7e263db95ccdbfbc7ce81709cbb026a0199456018a37f0aab` on 27 December 2026 under the stated planar and Riemannian estimates. The reader checked Liokumovich’s boundary and whole-fiber statement, the inverse-branch sum metric, the radial interpolation and collar costs, repeated critical values, filling and pruning disks, and the sum over covering degrees including the use of Riemann–Roch. No gap was reported. These are internal checks of the arguments, without a claim of external verification or priority.
+
+Reader 23 checked the same degree-dependent proof separately, including the area identity, the shrinking-circle integral, regular boundary collars with positive radial derivative, the marked and relative statements and the degree and perimeter sums. No blocker was reported. For boundary regularity in the cited theorem, the normal derivative condition in [Liokumovich, Lemma 18](https://arxiv.org/pdf/1401.0060#page=15) and the collar constructions in Lemmas 19–20 clarify the convention used in Definition 16.

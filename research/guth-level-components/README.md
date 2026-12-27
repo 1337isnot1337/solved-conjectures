@@ -26,3 +26,13 @@ The remaining problem is the uniform bound itself. A two-contact exchange can mo
 [The planar estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/PANTS.md) gives a pants decomposition of a closed orientable hyperbolic surface with total length at most $`C g^{3/2}\sqrt{\log g}`$. This saves a factor of $`\log g`$ compared with [Parlier, Theorem 1.1](https://arxiv.org/pdf/2611.12473v1#page=2). A separate choice of interval count optimizes the cut-system result above. The two optimizations need not give the same curves.
 
 For the planar step, cap a selected group of short boundary circles by hemispheres and temporarily collapse the others to points. Short separators in this metric lift to cuts with a controlled cost for restoring the collapsed circles. An ordered binary tree keeps track of how much of each original boundary passes to the two child pieces. See also the [written reviews](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/REVIEW.md).
+
+## Arbitrary metrics and punctures
+
+[Counting all boundaries at every split](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/FREE.md) removes the need to connect distant holes by a graph. A sphere of area $`A`$ with $`s`$ marked points or finite-area punctures admits a pants decomposition of total length $`O(\sqrt{sA})`$.
+
+[The homology argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/BASES.md) locates the handles in disjoint graph neighborhoods. On a connected orientable Riemannian surface of finite area $`A`$, genus $`g`$ and $`s`$ marks or complete punctures, the cut-system sum is at most $`Cg\sqrt A`$. For negative Euler characteristic after removing the marks, the pants sum is at most $`C(\sqrt s+g\log(2+g))\sqrt A`$, or alternatively $`C\sqrt{(g+s)(1+g)\log(2+g)A}`$. The first bound removes a logarithm for fixed genus as the number of punctures increases.
+
+## Bounded gonality
+
+[The branched-cover argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/COVER.md) gives a Morse function with every entire level of length at most $`C\sqrt{dA}`$ on a closed orientable Riemannian surface admitting a conformal branched cover of the sphere of degree $`d`$. It also bounds total pants length by $`O_d(\sqrt{(g+s+1)A})`$ with $`s`$ marked points or hyperbolic cusps. For a bounded degree this gives Guth’s estimate with a constant depending only on the degree bound. The argument leaves unbounded degree and the full question open.
