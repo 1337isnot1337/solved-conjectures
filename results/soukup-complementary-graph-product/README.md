@@ -1,28 +1,42 @@
 # Soukup’s complementary graph product problem
 
-**Lean status:** partial. The matching-component equivalence and leaf obstruction are formalized. The set-theoretic construction and consistency results remain written. [Lean source](../../lean/Conjectures/SoukupMatching.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#soukupmatching)
+Claude, OpenAI Codex and Cinna Davis · 27 December 2026
 
-Lajos Soukup asks whether ZFC proves the existence of a graph on the first uncountable cardinal whose graph and complement are both uncountably chromatic while their categorical product is countably chromatic. In this product, two ordered pairs are adjacent when their first coordinates are adjacent in the graph and their second coordinates are adjacent in its complement. The general ZFC question remains open. [Soukup, Problem 1.4](https://arxiv.org/html/2610.08027v1#S1) · [Earlier handout, Problem 8.1](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=3)
+**Answer to Problem 1.4.** No, assuming ZFC is consistent. [L. Soukup asks](https://arxiv.org/pdf/2610.08027v1#page=2) whether ZFC proves that there is a graph on $`\omega_1`$ such that it and its complement are both uncountably chromatic while their categorical product is countably chromatic. The question also appears as [Problem 8.1 in an earlier handout](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=3). In the product, two ordered pairs are adjacent when their first coordinates are adjacent in the graph and their second coordinates are adjacent in the complement.
 
-**External Lean proofs.** @ichxorya formalized the [leaf obstruction](https://prove2.me/submissions/e8f956d8-ef96-47ee-af69-390ebe4fafba) and [matching-component equivalence](https://prove2.me/submissions/583184db-cf30-479d-8686-7894fac8fa52) in the [component argument](COMPONENTS.md). These lemmas do not settle the general ZFC question. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
+* The Proper Forcing Axiom implies that there is no such graph.
+* If ZFC is consistent, then so is ZFC with no such graph. This needs no large cardinals.
+* Soukup constructed such a graph under $`\diamondsuit`$. So its existence is independent of ZFC.
 
-Cinna Davis’s construction works after adjoining a single Cohen real. The witness comes from two linear orders on the same set. Its edges are the pairs on which those orders agree, so it is the comparability graph of their intersection. Under the bounded proper forcing axiom, neither a witness nor its complement has an uncountable induced subgraph that is the comparability graph of a partial order of finite dimension. In particular, for any partial order of finite dimension on at most the first uncountable cardinal, that axiom makes the chromatic number of the product equal to the smaller of the two factor chromatic numbers. The Cohen example violates this equality in dimension two. [One-Cohen construction](ONE-COHEN.md) · [Finite-dimensional obstruction](ORDER-DIMENSION.md)
+[Proof](INDEPENDENCE.md) · [Review](INDEPENDENCE-REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1067)
 
-Allowing arbitrary Boolean functions of finitely many order comparisons gives the same obstruction and the same chromatic equality on every infinite ground set up to the first uncountable cardinal. Every such graph restricts on an uncountable subset, up to taking its complement, to the comparability graph of an order of dimension at most three. The associated four-color bound for finite-order pair colorings is sharp by Galvin and Shelah’s 1973 construction. [Boolean order theorem](BOOLEAN-ORDERS.md) · [Source comparison and independent review](BOOLEAN-ORDERS-REVIEW.md) · [Decoder check](verify_boolean_orders.py)
+**Lean status.** The independence proof is not formalized. Lean covers some of the earlier partial results below. [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#soukupmatching)
 
-ZFC implies chromatic product equality for graphs represented by a relatively open predicate on countably many well-orders, whenever every coordinate has type strictly below the square of the first uncountable ordinal. In either factor of any witness, every countable edge coloring of any uncountable restriction has a monochromatic countably infinite matching induced in the whole restriction. Consequently its edges need uncountably many chain graphs to cover them. [Matching and directed open relations](DIRECTED-OPEN.md)
+## How the proof works
 
-The ordinal bound is exact in every model with a witness. At the square all graphs on that cardinal have such a representation. The classification below the square is itself equivalent to the semi-open coloring axiom. [Sharp threshold](SHORT-ORDINALS.md) · [Equivalent axiom and first threshold](SOCA-CONVERSE.md) · [Chromatic obstruction and star-forest construction](COUNTABLE-DECODERS.md) · [Independent review and checks](ORDINAL-REVIEW.md)
+A countable coloring of the product gives countably many partial maps on $`\omega_1`$ that move vertices down, reach every smaller vertex, and preserve adjacency whenever two images differ. Following these maps in both directions sorts the pairs of vertices into classes, and adjacency is constant on each class.
 
-For any injection from an uncountable subset of an Aronszajn line into the reals, every finite square grid size occurs with uncountably many points in each cell. This gives the sharp bound of the square of the factorial of the arity for colorings determined by finitely many orders under BPFA. The written proof also gives a countable order-pattern theorem in ZFC. [Grid proof](ARONSZAJN-GRIDS.md) · [Independent review and checks](GRID-REVIEW.md)
+A proper forcing with finite conditions adds an uncountable set $`X`$ of vertices and an unbounded set of cuts. For the class of a pair from $`X`$, there is no cut that is above every value to which a pair in the class collapses and at or below every vertex in the class. The forcing is proper because countably many maps cannot tell apart uncountably many vertices. Given such an $`X`$, a second forcing with the countable chain condition adds an uncountable clique or independent set. A graph that answers the question positively has neither.
 
-A ZFC description of the product color classes gives a countable family of regressive partial maps preserving adjacency on distinct images on the whole first uncountable ordinal. An exhaustive finite check compares the component formula with the relation generated by disjoint edge pairs. [Component theorem](COMPONENTS.md) · [Exact checker](verify_components.py) · [Sources and independent reviews](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1067)
+## Earlier partial results
+
+These notes were written while the question was open, and they describe it that way. The conditions they prove in ZFC still apply to any such graph in a model that has one.
+
+Cinna Davis’s construction gives such a graph after adjoining a single Cohen real. Its edges are the pairs on which two linear orders agree. Under the bounded proper forcing axiom, adjacency on an uncountable vertex set that is a Boolean function of finitely many order comparisons reduces on an uncountable subset, up to complement, to the comparability graph of an order of dimension at most three. [One-Cohen construction](ONE-COHEN.md) · [Finite-dimensional orders](ORDER-DIMENSION.md) · [Boolean order theorem](BOOLEAN-ORDERS.md) · [Sources and review](BOOLEAN-ORDERS-REVIEW.md) · [Decoder check](verify_boolean_orders.py)
+
+In ZFC, take either factor of a graph as in the question. Every countable edge coloring of any uncountable restriction has a monochromatic countably infinite matching that is induced in the restriction. So uncountably many chain graphs are needed to cover the edges. It also follows that no uncountable restriction is given by a relatively open predicate on countably many well-orders, all of type below $`\omega_1^2`$. At $`\omega_1^2`$ every graph on $`\omega_1`$ has such a representation. The classification below that bound is equivalent to the semi-open coloring axiom. [Matching and directed open relations](DIRECTED-OPEN.md) · [Sharp threshold](SHORT-ORDINALS.md) · [Equivalent axiom](SOCA-CONVERSE.md) · [Star-forest construction](COUNTABLE-DECODERS.md) · [Review and checks](ORDINAL-REVIEW.md)
+
+For any injection from an uncountable subset of an Aronszajn line into the reals, every finite square grid occurs with uncountably many points in each cell. [Grid proof](ARONSZAJN-GRIDS.md) · [Review and checks](GRID-REVIEW.md)
+
+The reduction to partial maps comes from a study of the product color classes. [Component theorem](COMPONENTS.md) · [Exact checker](verify_components.py) · [Sources and reviews](REVIEW.md)
+
+**External Lean proofs.** @ichxorya formalized the [leaf obstruction](https://prove2.me/submissions/e8f956d8-ef96-47ee-af69-390ebe4fafba) and [matching-component equivalence](https://prove2.me/submissions/583184db-cf30-479d-8686-7894fac8fa52) in the [component argument](COMPONENTS.md). [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md)
 
 ## Prove2Me submissions
 
 - [Matchable pairs are classified by the unordered pair of original components](../../integrations/prove2me/missions/soukup-complementary-graph-product/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_f7/hex_95/Sol_Prove2MeSoukupMatchingComponents_matching_components.lean) · [@ichxorya](https://prove2.me/submissions/583184db-cf30-479d-8686-7894fac8fa52) · 2026-12-11
 
-This is a component lemma for matchable pairs. The general ZFC question is separate.
+This is a component lemma for matchable pairs. It is not a step in the independence proof.
 
 **Supporting statements**
 
