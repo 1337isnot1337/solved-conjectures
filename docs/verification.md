@@ -42,6 +42,16 @@ The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Balachandran and coauthors on intersecting families with distinct set sizes
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/distinct-size-fractional-families/check_construction.py
+```
+
+It builds the construction for small parameters, checks every pair and triple of sets, and checks the lemmas of the upper bound on these families. The proof does not use it.
+
 ## Rank of symmetric tournament matrices
 
 The [distinct-label proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) and its two extensions are written. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) for a hand check of the cancellation and a parameter choice giving rank below $`0.42n`$. The following examples use Python 3 with NumPy 2.2.6 for the first script. Run them from the repository root.
