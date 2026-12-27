@@ -12,6 +12,14 @@ Consequently, with three parts of linear size and $`s=o(n)`$, the maximum defect
 
 [Proof, including the higher-color extension](PROOF.md) · [Finite check of the counting lemma](check_rank.py)
 
+## Three quasirandom cross pairs
+
+Suppose three linear-sized parts cover all but $o(n)$ vertices and each pair has a limiting density $p$ with $e(X,Y)=p|X||Y|+o(n^2)$ uniformly on its subpairs. [Two of the three densities have sum at most one](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/QUASIRANDOM.md), regardless of the internal graphs. Consequently the quarter bound holds in this setting if the parts span only $o(n^2)$ internal edges. There is no lower bound on the smallest of the three cross densities.
+
+A [finite empty rectangle theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/RECTANGLE.md) deals with incoming degrees above one half by a fixed margin, without assuming quasirandomness. Two of the parts must contain linear-sized subsets with no edges between them. The argument handles a third color in the witness rectangles by ordering deleted edges according to their common neighbors in the remaining part.
+
+Separate readers checked the finite theorem and the extension to unequal densities. A December 27 search including [Conrules's updated bound of 0.304](https://github.com/Conrules/Erdos-917/tree/94ca2f41229e10cc4ce3c8d0a09991f1b2d42228) found no matching statement in the material inspected. The specific partition hypotheses remain essential to the proofs here.
+
 ## Three parts with unequal degree thresholds
 
 Take three linear-sized parts covering all but $`o(n)`$ vertices. Fix $`\varepsilon>0`$. The [stronger degree theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/THREE-QUARTERS.md) rules out the following combination for large orders. Every vertex in either other part sees a fraction at least $`3/4+\varepsilon`$ of the first part, and the corresponding fractions into the second and third parts are both at least $`2/3+\varepsilon`$.
