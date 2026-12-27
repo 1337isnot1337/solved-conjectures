@@ -10,6 +10,9 @@
 import itertools
 import numpy as np
 
+if not __debug__:
+    raise SystemExit("Run without -O: the checks are assertions.")
+
 rng = np.random.default_rng(1)
 
 
