@@ -31,7 +31,9 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPScatteredStart GPScatteredTransfer GPScatteredReach GPScatteredJoin GPScatteredLow GPScatteredNext
          GPScatteredGrowth GPScatteredHigh GPTwoCut GPLongEnds
          GPGeoDefs GPGeoMoves GPGeoSeed GPGeoCross GPGeoPotential GPGeoReversal GPGeoWeights
-         GPGeoExtend GPGeoOrder GPGeoRank GPGeoRaise GPGeoEnd GPGeoCut GPGeoTerminal GPGeoSuffix)
+         GPGeoExtend GPGeoOrder GPGeoRank GPGeoRaise GPGeoEnd GPGeoCut GPGeoTerminal GPGeoSuffix
+         GPThreeDefs GPThreeBase GPThreeCommon GPThreeGrow GPThreePaths GPThreeForce GPThreeConnector
+         GPThreeMiddles GPThreeContacts GPThreeSplit GPThreeReroute GPThreeJoint GPThreeCut)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -59,6 +61,7 @@ import GPDualMiddle
 import GPTwoCut
 import GPLongEnds
 import GPGeoSuffix
+import GPThreeCut
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -598,6 +601,48 @@ example {r : V → ℕ} (ord : PathOrder U univ r) (H : Finset V) (e : V)
       ∀ x ∈ H.erase e, ∀ y ∈ H.erase e, U x y → (x ∈ C ↔ y ∈ C)) :
     ∃ D, Orients U D ∧ score D = cap U H :=
   Pair.suffix_cut_score sym loopless ord suffix eh cut
+
+omit adj in
+example (x a b c y : V) (t : ℕ) (lo : 5 ≤ t) (hi : t < cap U univ)
+    (miss : ¬ ∃ D, Orients U D ∧ score D = t)
+    (loss : ∃ f : V → ℕ, Function.Injective f ∧
+      ∀ T ⊆ univ \ {x,a,b,c,y}, ∀ D, Orients U D → TransitiveOn D T →
+        (∀ u ∈ T, ∀ v ∈ T, D u v → f u < f v) → T.card + 2 < t)
+    (size : ({x,a,b,c,y} : Finset V).card = 5)
+    (xa : U x a) (ab : U a b) (bc : U b c) (cy : U c y)
+    (xb : ¬ U x b) (xc : ¬ U x c) (xy : ¬ U x y)
+    (ac : ¬ U a c) (ay : ¬ U a y) (by' : ¬ U b y) :
+    (∃ u, U x u ∧ U u c) ∧ (∃ v, U a v ∧ U v y) :=
+  Pair.four_force ⟨sym, loopless, lo, hi, miss⟩ loss size xa ab bc cy xb xc xy ac ay by'
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q z : V)
+    (pq : r p < r q) (qz : r q < r z) (C : Finset V)
+    (split : ∀ x ∉ ({p,q,z} : Finset V), ∀ y ∉ ({p,q,z} : Finset V),
+      U x y → (x ∈ C ↔ y ∈ C))
+    (ci : ∀ x, r x < r p → x ∈ C) (cj : ∀ x, r z < r x → x ∉ C)
+    (left : ∃ a b, r a < r p ∧ r b < r p ∧ a ≠ b ∧ ¬ U a b)
+    (right : ∃ a b, r z < r a ∧ r z < r b ∧ a ≠ b ∧ ¬ U a b) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ := by
+  refine three_cut_spectrum U sym loopless ord p q z pq qz C split ci cj ?_ ?_ t
+  · obtain ⟨a,b,ha,hb,ne,gap⟩ := left
+    exact fun cl => gap (cl _ (mem_front.mpr ha) _ (mem_front.mpr hb) ne)
+  obtain ⟨a,b,ha,hb,ne,gap⟩ := right
+  have last (v : V) (hv : r z < r v) : v ∈ front (reverseRank r) (reverseRank r z) := by
+    have h : r v < Fintype.card V := by simpa using ord.lt v (mem_univ _)
+    apply mem_front.mpr
+    unfold reverseRank
+    omega
+  exact fun cl => gap (cl _ (last a ha) _ (last b hb) ne)
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q z : V)
+    (pq : r p < r q) (qz : r q < r z) (C : Finset V)
+    (split : Pair.ThreeSplit U C {p,q,z})
+    (ci : ∀ x, r x < r p → x ∈ C) (cj : ∀ x, r z < r x → x ∉ C)
+    (left : ¬ Pair.Clique U (front r (r p)))
+    (right : ¬ Pair.Clique U (front (reverseRank r) (reverseRank r z))) : Interval U :=
+  three_cut_interval U sym loopless ord p q z pq qz C split ci cj left right
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -609,11 +654,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 150
-test "$(grep -c '^example ' Audit.lean)" -eq 76
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 484
+test "${#modules[@]}" -eq 163
+test "$(grep -c '^example ' Audit.lean)" -eq 79
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 533
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 484
-echo 'Checked 76 conclusions and 484 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 533
+echo 'Checked 79 conclusions and 533 axiom reports.'
 leanchecker -v "${modules[@]}"
