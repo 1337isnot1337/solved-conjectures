@@ -42,6 +42,33 @@ desired density gain, for example, when a sequence of odd parts can be
 approximated in integral norm to error $o(L)$ by polynomials of degree
 $o(1/\sqrt L)$. This argument does not exclude the required oscillations.
 
+## Constant width and dependence at six contacts
+
+For bodies of constant width two, measure the volume-radius deficit
+$d$ from the unit ball. If a sequence approaches the ball without a
+positive first-order density gain in $d$, examine its odd support
+function on the angular scale $\sqrt d$ and divide its values by $d$.
+The following results concern the resulting random functions in the
+six planes tangent at the oblique contacts of hexagonal close packing.
+
+1. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/LIMIT.md>
+   shows that their joint limit is stationary under simultaneous shifts
+   coming from infinitesimal rotations. In almost every ergodic component,
+   any two fields are independent. A planar estimate on the mean squared
+   gradient forces at least two fifths of the components to have dependent
+   fields. Every such component requires a relation among nonzero
+   translation frequencies.
+2. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/INCIDENCE.md>
+   proves a rigidity lemma. For triples of directions in the stated
+   general position, three measurable tangent vectors, each depending
+   only on its own direction, can sum to zero on a set of rotations
+   of positive measure only by vanishing almost everywhere on that set.
+3. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/TRIPLE.md>
+   applies the lemma to the possible translation frequencies. It gives
+   independence of every three fields and raises the necessary proportion
+   of dependent components to five eighths. Relations involving four or
+   more directions remain possible.
+
 ## A uniform result for rounded bodies
 
 The proof at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/UNIFORM.md
@@ -111,3 +138,19 @@ It used the two earlier estimates, checked the negative tail, truncated
 convex hull, supporting-plane estimates, propagation through all angles
 and both spectral bounds, and reported no gap. This was an internal
 mathematical review, without a formal check or assessment of priority.
+
+A separate OpenAI Codex session checked the limit argument at SHA-256
+`439e5b5485440c571409026f034dc6abc5200a5e63c67eba2e4561087b857e3a`.
+It checked the normalization, stationary energy, generic line argument,
+decomposition and tensor projection, taking the previous two packing
+constructions and multiplier input as given. Another session checked
+the standalone incidence lemma at SHA-256
+`ce4b9f5091d41ffb72a583c448aacfb9abd42a18f6a236a0087111d2411a0474`,
+including the positive-measure restriction, finite graph and two
+differentiations. The first reviewer then checked the use of both
+results at SHA-256
+`f4a4efcb79db9802ef5da00b95877cd5a400527231e058860dd56bea8de503d4`,
+including the conditional laws, enumeration of frequencies and atoms,
+and the stronger proportion. These reviews found no mathematical
+blocker. The incidence proof now makes truncation outside the retained
+set explicit. The reviews cover the written arguments only.
