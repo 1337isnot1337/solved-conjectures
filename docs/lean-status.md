@@ -152,11 +152,13 @@ proofs are documented separately in the catalogue and result package.
 
 The [Searles counterexample](../results/searles-counterexample/) uses an exact integer certificate. The [two checks](../results/searles-counterexample/PUBLICATION-REVIEW.md) are separate from the contributor's external formal work. The shared package has a [Lean proof](../results/searles-counterexample/FORMALIZATION.md) of both counts.
 
+The [rainbow rectangle classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) has a [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md). The Python checks cover a finite range. No part of the proof has been formalized in Lean.
+
 The [congruence for small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) has a [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md) and direct counts in small orders. Neither the square case nor the extension to higher dimensions has a Lean proof.
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) and [Kaul–Reiniger](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) and [Kaul–Reiniger](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
 
 The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.
 
