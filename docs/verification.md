@@ -1838,7 +1838,7 @@ The Lean module [`TuranGrowingFacets.lean`](../lean/Conjectures/TuranGrowingFace
 
 ## Strict growth for rectangular density
 
-Run all three commands from the repository root.
+Run these commands from the repository root.
 
 ```sh
 python3 results/bulinski-rectangular-density/check.py
