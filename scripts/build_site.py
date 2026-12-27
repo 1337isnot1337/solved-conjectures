@@ -385,6 +385,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Unique unions in circuit systems of matroids": "circuit-systems-unique-union",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
