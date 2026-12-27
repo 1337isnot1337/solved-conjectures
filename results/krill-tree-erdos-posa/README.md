@@ -16,7 +16,7 @@ A graph $`G`$ has the *κ-Erdős–Pósa property* (κ-EPP) if every graph eithe
 
 If $`\kappa(\omega)`$ does not exist, read $`\kappa\lt\kappa(\omega)`$ as true for every $`\kappa`$. So a positive answer to any of the first three problems is equivalent to the statement that there is no $`\omega`$-Erdős cardinal. ZFC proves none of them if such a cardinal is consistent.
 
-**Still open.** We do not know whether the finite Erdős–Pósa property implies the $`\aleph_0`$-EPP for infinite graphs. Krill’s Problems 1.3, 1.7 and 1.20 are not treated here.
+**Still open.** We do not know whether the finite Erdős–Pósa property implies the $`\aleph_0`$-EPP for infinite graphs. Krill’s Problems 1.3 and 1.7 are not treated here. Problem 1.20 is answered on [its own page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/README.md).
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3212)
 
