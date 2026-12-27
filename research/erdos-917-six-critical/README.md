@@ -1,4 +1,4 @@
-# A linear obstruction to dense three-part counterexamples
+# Density obstructions for six-critical graphs
 
 [Issue 1387](https://github.com/1337isnot1337/solved-conjectures/issues/1387) concerns [Erdős 917(ii)](https://www.erdosproblems.com/917). Is every six-chromatic graph on $`n`$ vertices in which deleting any edge lowers the chromatic number bounded above by $`(1/4+o(1))n^2`$ edges? See [Erdős 1969, p. 28](https://users.renyi.hu/~p_erdos/1969-13.pdf#page=2). The lower coefficient follows from Dirac's join of two odd cycles.
 
@@ -15,6 +15,16 @@ Consequently, with three parts of linear size and $`s=o(n)`$, the maximum defect
 ## At the balanced threshold
 
 The [second argument](THRESHOLD.md) applies to three disjoint sets of size $`t`$ missing only $`o(t^2)`$ cross edges. It forces at least $`t-o(t)`$ vertices outside. When the outside has size $`t+o(t)`$, the total number of edges is at most $`(1/4+o(1))n^2`$. The rank argument yields two matchings and makes the remaining triangles countable by fixing one endpoint for many different edge deletions. The proof includes internal and outside edges. [Small checks](check_threshold.py) test the triangle count and the finite extremal lemma.
+
+## Almost complete cuts
+
+Suppose a cut into two parts $`A,B`$ misses $`M`$ cross edges. Put $`d=\lfloor\sqrt M\rfloor+1`$. If the smaller part has at least $`10d`$ vertices, then the number of internal edges on either side is at most $`9d`$ times its order. In particular for two linear parts and $`M=o(n^2)`$ we obtain $`e(G)=|A||B|+o(n^2)`$. No hypothesis on either induced graph is needed.
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/HARMONIC.md) propagates a proposed color change through a fixed bipartite subgraph. It uses a linear system on this subgraph to track an obstruction at any of the exceptional vertices. A second set of linear conditions deals with a light color that can vary from one deletion to another. The [finite check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/check_harmonic.py) uses rational row reduction.
+
+A second reader independently checked the proof, including the signs in the propagation, the choice of the bipartite subgraph, the witness counts and the dimension calculation. This check covered the written argument only. The result concerns one class of cuts and leaves the general edge asymptotic open.
+
+The December 27 search included the recent [Nistal manuscript for nine or more colors](https://aixiv.online/pdf/2612.05555), [Lopez's bound of 0.306](https://github.com/Javilop/erdos-917-six-critical/tree/cf69e974d538e08b63554f0f883edaa8167073c5) and [Conrules's reported bound of 0.3045](https://github.com/Conrules/Erdos-917/tree/ee25d2c5050b4fcded7cbb29dd4c09c9b32d7b96). The proof credits the related positive propagation in the last source. I found no earlier two-part theorem of the form above in the papers, registries or repository work I could inspect. Access to the forum and the forward citation lists was incomplete.
 
 ## Source and scope
 
