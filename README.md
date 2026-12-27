@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 418 ranked results:** ✅ 270 verified · 🟡🟢 69 partial · ⬜ 79 none
+**Lean proofs of the 418 ranked results:** ✅ 271 verified · 🟡🟢 69 partial · ⬜ 78 none
 
 ## Results
 
@@ -103,7 +103,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **108.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **292.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
 | **109.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **293.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **110.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | 🟡 | **294.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
-| **111.** [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | ⬜ | **295.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |
+| **111.** [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | ✅ | **295.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |
 | **112.** [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) | ⬜ | **296.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |
 | **113.** [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) | ⬜ | **297.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ✅ |
 | **114.** [Baek’s interweaving conjecture for laced cups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) | ✅ | **298.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ✅ |

@@ -4347,6 +4347,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations
+
+The Lean module [`TransitiveSpheres.lean`](../lean/Conjectures/TransitiveSpheres.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/transitive-spheres/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

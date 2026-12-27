@@ -11,4 +11,6 @@ The classification also answers [Conjecture 7.3](https://arxiv.org/pdf/2603.2962
 - [Proof, converse and application to directed girth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md)
 - [Source comparison, mathematical review and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md)
 
-This is a written proof by OpenAI Codex for Cinna Davis. Two independent Codex sessions checked the mathematics. No Lean proof is claimed. The argument grew out of [the directed girth campaign](https://github.com/1337isnot1337/solved-conjectures/issues/302). The unrestricted Caccetta–Häggkvist conjecture remains open.
+This is a written proof by OpenAI Codex for Cinna Davis. Two independent Codex sessions checked the mathematics. The written results are [proved in Lean](FORMALIZATION.md).
+
+**Lean status:** full. The written results are [proved in Lean](FORMALIZATION.md). The argument grew out of [the directed girth campaign](https://github.com/1337isnot1337/solved-conjectures/issues/302). The unrestricted Caccetta–Häggkvist conjecture remains open.

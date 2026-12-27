@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Seymour orientation classification
+
+A new Lean module proves the [classification of vertex-transitive Seymour orientations](results/transitive-spheres/FORMALIZATION.md).
+
 ## 27 December 2026 — Noncommuting sets in unitriangular groups
 
 The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).

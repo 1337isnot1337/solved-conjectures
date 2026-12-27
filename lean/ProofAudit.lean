@@ -18299,7 +18299,14 @@ run_cmd do
     `AbdiSchwarczMfmcTest.isMFMC_iff_small_tests,
     `AbdiSchwarczMfmcTest.cycles_sharp,
     `AbdiSchwarczMfmcTest.Q6_least,
-    `AbdiSchwarczMfmcTest.Q6_not_MFMC]
+    `AbdiSchwarczMfmcTest.Q6_not_MFMC,
+    `TransitiveSpheres.classification,
+    `TransitiveSpheres.secondSphere_eq_of_iterated,
+    `TransitiveSpheres.cayley_classification,
+    `TransitiveSpheres.girth_equality,
+    `TransitiveSpheres.moser_bound,
+    `TransitiveSpheres.product_decomp,
+    `TransitiveSpheres.cycle_power_case]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
