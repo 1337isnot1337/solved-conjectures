@@ -1925,6 +1925,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [King–Van Magnan–Palmer on 1-cross intersecting set pair systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/README.md) | There is an absolute constant $`\varepsilon\gt0`$ such that a 1-cross intersecting set pair system with sets of size at most $`a`$ and $`b`$ has at most $`e^{(1-\varepsilon)\sqrt{ab}}`$ pairs. So the limit of $`m(n,n,1)^{1/n}`$ is smaller than $`e`$. The value of the limit stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/REVIEW.md) · [Finite check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/check_matrices.py) |
 
+## Leray numbers and Helly-type theorems with tolerance
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Kim–Lew on Leray numbers of complexes with tolerance one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/README.md) | If the simplicial complex $`K`$ is $`d`$-Leray, then the complex of all sets that become faces of $`K`$ after deleting at most one element is $`(\lfloor(d+3)^2/4\rfloor-1)`$-Leray. This is the case $`t=1`$ of Conjecture 1.3 of the source, and the bound is best possible. Question 6.2 of Selvaraja is answered positively. The conjecture stays open for $`t\ge2`$. The collapsibility version is proved for $`d=1`$ and all $`t`$, and for $`d=2`$, $`t=1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) · [Collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) · [Finite check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/check_leray.py) |
+
 ## Shattered matchings in maximal intersecting families
 
 | Problem | Result | Formalization | Evidence |
