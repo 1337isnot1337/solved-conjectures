@@ -1,172 +1,203 @@
-# A six-sevenths bound for seven sets
+# The integral six-sevenths bound for local transversals
 
-OpenAI Codex and Cinna Davis, 27 December 2026. Research for <https://github.com/1337isnot1337/solved-conjectures/issues/786>.
+OpenAI Codex and Cinna Davis, 27 December 2026. Research on part (i) of <https://www.erdosproblems.com/644>, tracked at <https://github.com/1337isnot1337/solved-conjectures/issues/786>.
 
-**Theorem.** Let $`\mathcal H`$ be a family of $`k`$-element sets in which every seven members can be hit by two points. Then
+**Theorem.** Let $`\mathcal H`$ be any family of sets of size $`k\ge1`$. If every seven distinct members can be hit by two points, then
 
 ```math
- \tau(\mathcal H)\le 6k/7+6 .
+ \tau(\mathcal H)\le \max\{6,\lceil 6k/7\rceil\}.
 ```
 
-The leading constant in part (i) of <https://www.erdosproblems.com/644> is conjectured to be $`3/4`$. Theorem 2 of Fon-Der-Flaass, Kostochka and Woodall, <https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf#page=5>, gives $`\lceil7k/8\rceil`$. Our first arrangement of four requests uses their Lemma 1. The second arrangement and the feedback of pair restrictions appeared in our [earlier bound](https://github.com/1337isnot1337/solved-conjectures/blob/f09262a3e477f75b38c26f5402e87cda431bb814/research/erdos-fon-der-flaass-kostochka-tuza/fixed-seven/avoidance.md). Here we use that feedback to rule out the whole interval from two to three in units where a member has size seven. A fourth member chosen by controlling its overlap with one set then works even if it meets a double region of the first three.
+The constant six accounts for families with fewer than seven members. The conjectured leading coefficient is $`3/4`$. The theorem does not settle that question or the separate convergence question.
 
-## Requests and units
+[The 1999 paper of Fon-Der-Flaass, Kostochka and Woodall](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf#page=5) proves the upper bound with leading constant $`7/8`$. [Xiang, Theorem 1.1](https://aixiv.online/pdf/2612.03865#page=2), reports $`\lfloor173k/200\rfloor+10`$. The [September Ansatz report](https://github.com/uclanlp/continual-graph-memory/blob/23367c6568c344d9c4dbf59be3f39b39f5d54324/results/erdos_644.pdf) claims $`\lceil(6k+3)/7\rceil+1`$ for $`k\ge150`$, with two covering arguments left in outline. Here is a complete proof with the smaller integer bound above. We use an interval of excluded pair sizes, the least intersection above the interval, and a construction with four disjoint traces. No computational result is required.
 
-Suppose the bound fails. There are at least seven members. Thus even up to seven choices with repetitions can be hit by two points. Replace each point by a half-open interval of length $`7/k`$, using disjoint intervals, and each set by the union of its intervals. Write $`|S|`$ for length and $`AB`$ for intersection. Each member has size seven. A request for a region of size at most six selects a member avoiding that region. In fact, for the requests below one needs to avoid at most $`6k/7+6`$ original points.
+## Requests
 
-To see the rounding convention, concatenate the point intervals of a region in any order when partitioning it into pieces of prescribed lengths. A partition into $`n`$ parts cuts at most $`n-1`$ point intervals. A request uses at most six cuts, as recorded below. Request avoidance of every point whose interval it touches. Membership regions defined by the selected members are again unions of whole intervals. Empty parts are allowed. A hitting pair for the original members would also hit the unions.
+Suppose the bound fails. There must be at least seven members, so any selection of at most seven members, with repetitions allowed, has a hitting pair. A **request** for a set of at most $`\max\{6,\lceil 6k/7\rceil\}`$ points selects a member avoiding it. We will cover all possible hitting pairs for some initial members by requests, meaning that each pair lies together in one of the requested sets. No pair then hits the initial members and all the responses.
 
-A triple $`A,B,C`$ is **good** if $`ABC=\varnothing`$. Set
+For $`k\le6`$, select two disjoint members by requesting the first one. Divide each of them into two parts of size at most three. Four requests, one for each union of a part from each member, cover all possible pairs.
+
+Henceforth $`k\ge7`$. Put
+
+```math
+ \delta=\lfloor k/7\rfloor,\qquad T=k-\delta=\lceil6k/7\rceil,
+ \qquad b=(k-2\delta)/2,\quad M=\lceil(k-\delta)/2\rceil .
+```
+
+Thus $`T`$ is the request budget, $`k\ge7\delta`$ and $`\delta\ge1`$. In particular
+
+```math
+ 3\delta\le M\le k-4\delta,\quad 3M\le2k-3\delta,\quad M+b\le T .
+```
+
+Write $`AB`$ for intersection. A triple $`A,B,C`$ is **good** if $`ABC=\varnothing`$. Put
 
 ```math
  X=AB,\quad Y=AC,\quad Z=BC,\qquad
  u=|X|,\quad v=|Y|,\quad w=|Z|,\quad P=u+v+w .
 ```
 
-Write $`A_0,B_0,C_0`$ for the three single regions, of sizes
+The regions $`A_0,B_0,C_0`$ belonging to just one member have sizes $`k-u-v,k-u-w,k-v-w`$. Every pair hitting the triple has one point in a double region and the other in the opposite set, for instance in $`X`$ and $`C`$.
+
+## Two arrangements of four requests
+
+**First arrangement.** A good triple is impossible if $`u\le M`$, $`v,w\le b`$ and $`v+w\le k-3\delta`$.
+
+Use the arrangement in Lemma 1 of the 1999 paper. Put $`X`$ in requests 1, 2, 3, put $`Y`$ in 1, 4 and $`Z`$ in 2, 4. Distribute $`A_0`$ over 2, 4, $`B_0`$ over 1, 4 and $`C_0`$ over 1, 2, 3. This covers all possible pairs. The spare capacities after placing the double regions are
 
 ```math
- a=7-u-v,\qquad b=7-u-w,\qquad c=7-v-w .
+ T-u-v,\quad T-u-w,\quad T-u,\quad T-v-w .
 ```
 
-A pair hitting the triple has one point in a double region and the other in the opposite set, for example in $`X`$ and $`C`$. We will put each possible pair together in some request. The response to that request misses the pair.
+The two capacities for $`A_0`$ suffice since $`2w\le k-2\delta`$, and likewise for $`B_0`$. Their joint capacity in 1, 2, 4 suffices since $`v+w\le k-3\delta`$. Place as much of them as possible in 4 and send the remaining amounts to 2 and 1 respectively, first ensuring that the amounts exceeding those two capacities go into 4. The initial spare capacity in 1, 2, 3 suffices for $`C_0`$ since $`3u\le2k-3\delta`$. Also the total required size including $`C_0`$ is $`3k+u\le4T`$. Thus $`C_0`$ fits, whether 4 is full or all of $`A_0,B_0`$ went there.
 
-## Four requests
-
-**First arrangement.** A good triple is impossible when $`u\le3`$, $`v,w\le5/2`$ and $`v+w\le4`$.
-
-Put $`X`$ in requests 1, 2, 3, put $`Y`$ in 1, 4 and $`Z`$ in 2, 4. Distribute $`A_0`$ over 2, 4, $`B_0`$ over 1, 4 and $`C_0`$ over 1, 2, 3. This covers all pairs. The spare capacities after placing the double regions are
+**Second arrangement.** A good triple with sizes $`u_1=u,u_2=v,u_3=w`$ at most $`M`$ is impossible if
 
 ```math
- 6-u-v,\quad6-u-w,\quad6-u,\quad6-v-w .
-```
-
-The capacities for $`A_0`$ suffice since $`2w\le5`$, and likewise for $`B_0`$. Their joint capacity suffices since $`v+w\le4`$. Place as much as possible of these two regions in 4, sending the rest to 2 and 1 respectively. The initial capacity in 1, 2, 3 is at least $`c`$ since $`3u\le11`$. The total required size is $`21+u\le24`$. Hence $`C_0`$ fits using what remains in 1, 2, 3. This uses at most four cuts.
-
-**Second arrangement.** A good triple is impossible when the three sizes $`u_1=u,u_2=v,u_3=w`$ are at most three and
-
-```math
- \sum_{i=1}^3(2u_i-5)_+\le P-6,\qquad t_+=\max(t,0).
+ \sum_{i=1}^3 (2u_i-k+2\delta)_+ \le P-T,\qquad z_+=\max(z,0).
  \tag{1}
 ```
 
-Choose $`(2u_i-5)_+\le p_i\le u_i`$ of sum $`P-6`$. Of double region $`i`$ put a piece of size $`p_i`$ into requests 1, 2, 3 and the rest into requests 0 and $`i`$. Its opposite single region goes into request $`i`$. This covers every pair across distinct double regions and each double region with its opposite single region. Request 0 costs six and request $`i`$ costs
+Choose integers $`(2u_i-k+2\delta)_+\le p_i\le u_i`$ summing to $`P-T`$. This is possible by (1) and $`M\le k-2\delta`$. Of double region $`i`$ put $`p_i`$ points in all of requests 1, 2, 3, and the rest in requests 0 and $`i`$. Its opposite single region goes in request $`i`$. Each pair across distinct double regions is covered, as is each double region with its opposite single region. Request 0 costs $`T`$ and request $`i`$ costs
 
 ```math
- u_i+(7-P+u_i)+\sum_{j\ne i}p_j=1+2u_i-p_i\le6 .
+ u_i+(k-P+u_i)+\sum_{j\ne i}p_j=\delta+2u_i-p_i\le T .
 ```
 
-This uses at most three cuts.
+These give three exclusions, assuming all three sizes are at most $`M`$ and allowing any permutation.
 
-We will use the following consequences, with the sizes in any order and all at most three.
+1. At least two sizes are at most $`b`$. Take the largest as $`u`$. Use the first arrangement when $`v+w\le k-3\delta`$. Otherwise $`P>3(k-3\delta)/2\ge T`$ and $`v+w>k-3\delta\ge u+\delta`$, so (1) holds.
+2. Two sizes $`u,v`$ exceed $`b`$, the third $`w\le b`$, and $`u+v-w\le k-3\delta`$. This is (1).
+3. All sizes exceed $`b`$ and $`P\le k+\delta`$. This suffices for (1) since $`k+\delta\le2k-5\delta`$.
 
-* If at least two are at most $`5/2`$, take the largest as $`u`$. When $`v+w\le4`$ use the first arrangement. Otherwise $`P>6`$ and $`v+w>4\ge u+1`$, giving (1).
-* If $`u,v>5/2`$ and $`w\le5/2`$, (1) holds when $`u+v-w\le4`$.
-* If all exceed $`5/2`$, (1) holds since $`P\le9`$.
+## Surviving pairs after a fourth member
 
-## After a fourth member
-
-We first record what remains when a fourth member $`D`$ avoids $`Y,Z`$. Put
+When a fourth member $`D`$ avoids $`Y,Z`$, put
 
 ```math
  h=|DX|,\quad r=|DC_0|=|CD|,\quad
- x=|DA_0|,\quad y=|DB_0|,\qquad d=x+h=|AD|,\quad e=y+h=|BD|.
+ x=|DA_0|,\quad y=|DB_0|,\quad d=x+h=|AD|,\quad e=y+h=|BD| .
 ```
 
-Thus $`d+e+r\le7+h`$. Both $`A,C,D`$ and $`B,C,D`$ are good. Any pair surviving the first four members lies across at least one of
+Thus $`d+e+r\le k+h`$. The triple $`A,C,D`$ is good. Every pair hitting the four members lies across at least one of
 
 ```math
  (X,DC_0),\qquad(Y,DB_0),\qquad(Z,DA_0),\qquad(DX,C).
  \tag{2}
 ```
 
-Indeed if the point in the double region belongs to $`D`$, it lies in $`DX`$. Otherwise its partner must belong to $`D`$. We have three requests left. Whenever $`h>0`$ we must include $`DX`$ with every part of $`C`$ at least once.
+Indeed if the point in the double region belongs to $`D`$, it lies in $`DX`$. Otherwise its partner belongs to $`D`$. We still have three requests.
 
-## An interval of impossible intersections
+## A forbidden interval for all pairs
 
-For any pair meeting in length $`s\le6`$, request their intersection and $`(6-s)/2`$ from each difference. The response completes a good triple, with both new sizes at most $`(8-s)/2`$. This uses at most two cuts.
+Given a pair with intersection size $`s\le T`$, request the intersection and divide the rest of the budget as evenly as possible between the two differences. The response completes a good triple. The new sizes have sum at most $`k+\delta-s`$, and each is at most $`\lceil(k+\delta-s)/2\rceil`$.
 
-If $`2\le s\le5/2`$, both sizes are at most three. If either is at most $`5/2`$, the first consequence above applies. Otherwise their sum minus $`s`$ is at most $`8-2s\le4`$ and the second applies. Thus the interval $`[2,5/2]`$ is impossible for **any** pair.
+If $`2\delta\le s\le b`$, all sizes are at most $`M`$. If either new size is at most $`b`$, exclusion 1 applies. Otherwise the sum of the new sizes minus $`s`$ is at most $`k+\delta-2s\le k-3\delta`$ and exclusion 2 applies. Hence **no pair meets in $`[2\delta,b]`$**.
 
-Suppose now that $`5/2<s\le3`$. Take the same balanced request and write $`u=s`$, $`v\ge w`$ for the two new sizes. By the three consequences and the gap just proved we must have
+Suppose $`b<s\le3\delta`$. Apply the same request and put $`u=s`$, $`v\ge w`$ for the new sizes. All sizes are at most $`M`$. Exclusions 1 and 3 give $`v>b`$, $`w\le b`$. By the balanced request and exclusion 2,
 
 ```math
- v>5/2,\qquad 2v+u\le8,\qquad w<u+v-4\le u/2\le3/2 .
+ 2v+u\le k+\delta+1,\qquad w\le u+v-k+3\delta-1 .
  \tag{3}
 ```
 
-Request $`Y,Z`$ and enough of $`C_0`$ to bring the amount requested in $`C`$ to $`L=\max(v+w,1+u)`$. Spend the remaining $`6-L`$ in $`X`$. Indeed $`v+w<u+2v-4\le4`$, so $`1+u\le L\le4`$ and $`6-L\le u`$. There are at most two cuts. For the response $`D`$ we have
+Consequently $`v+w\le4\delta`$ and $`2w\le u+7\delta-k-1\le3\delta-1`$.
+
+Request $`L=\max(v+w,\delta+u)`$ points of $`C`$, including $`Y,Z`$, and $`T-L`$ of $`X`$. This fits since $`L\le4\delta`$ and $`2u>k-2\delta`$. The response $`D`$ satisfies
 
 ```math
- u+r\le6,\qquad h\le u-2,\qquad
- d\le 7-u-v+h\le5-v<5/2 .
+ u+r\le T,\qquad h\le u+4\delta-T,\qquad
+ d\le k-u-v+h\le5\delta-v<b .
 ```
 
-Thus $`d<2`$ by the gap. The good triple $`A,C,D`$ has sizes $`v,d,r`$. If $`r\le5/2`$ the first consequence rules it out, so $`r>5/2`$.
+By the gap $`d<2\delta`$. Now $`A,C,D`$ has sizes $`v,d,r`$, so $`r>b`$ by exclusion 1.
 
-Put $`X,DC_0`$ into the first of the last three requests. If $`v+e\le6`$, use $`Y,BD`$ in the second and $`Z,AD`$ in the third. The latter costs $`w+d<7/2`$. Otherwise put $`Y,DX`$ into both the second and third, add $`Z,DA_0`$ to one and distribute $`DB_0`$ between them. This fits by
+Take $`X,DC_0`$ in one request. If $`v+e\le T`$, take $`Y,BD`$ in another and $`Z,AD`$ in the third, which costs $`w+d<4\delta`$. Otherwise put $`Y,DX`$ in both remaining requests, add $`Z,DA_0`$ to one, and distribute $`DB_0`$ between them. This fits since
 
 ```math
  \begin{aligned}
- v+w+d &< u+2v-2\le6,\\
- 2v+e+w+d &\le2v+w+7+h-r< 8+3/2+5/2=12 .
+ v+w+d &\le 6\delta\le T,\\
+ 2v+w+d+e &\le 2v+w+k+h-r
+      \le k+6\delta+1+w-r\le k+5\delta\le2T .
  \end{aligned}
 ```
 
-In both arrangements $`DX`$ is in all three requests. If $`h>0`$, distribute the rest of $`C_0`$ across their spare capacities. In the more expensive arrangement the total including this addition is
+Here $`2w\le3\delta-1`$ and $`2r\ge k-2\delta+1`$ imply $`w-r\le-\delta-1`$.
+
+All three requests contain $`DX`$. Add the remaining points of $`C_0`$ wherever there is room, thereby covering (2). In the more expensive arrangement the resulting total is
 
 ```math
- u+c+2v+e+w+d=7+u+v+e+d
- \le14+u+v+h-r<19/2+2u+v\le18 ,
+ k+u+v+d+e\le k+5\delta+2u+v-r\le k+11\delta\le3T ,
 ```
 
-using $`2u+v\le17/2`$ by (3). These partitions use at most three cuts and cover (2). We have proved that **no pair meets in length in $`[2,3]`$**.
+since $`4u+2v\le k+10\delta+1`$ by (3) and $`2r\ge k-2\delta+1`$. Thus **no pair meets in $`[2\delta,\max(b,3\delta)]`$**.
 
-## The first three members
+## The smallest intersection above the interval
 
-If a pair meets in length in $`(3,7/2]`$, take a pair with the **smallest** such length $`u`$. Apply the balanced request. Both new sizes are at most $`(8-u)/2<5/2`$, hence less than two. In this case any intersection smaller than $`u`$ has size less than two.
+Suppose a pair meets in size strictly above $`\max(b,3\delta)`$ and at most $`k/2`$. Choose such a pair with the **smallest** intersection size $`u`$. Apply the balanced request. Each new size is at most $`\lceil(k-2\delta-1)/2\rceil\le b`$, so both are less than $`2\delta`$. Write them as $`v\ge w`$. Any intersection of size less than $`u`$ is now smaller than $`2\delta`$.
 
-Otherwise let $`m`$ be the maximum intersection size at most $`7/2`$ between two members. This exists since the sizes are discrete and requesting six from a member gives an intersection of size at most one. We have $`m<2`$. Apply the balanced request to a pair meeting in length $`m`$. The three sizes cannot all be at most $`m`$ by the first consequence, so some new size $`u`$ exceeds $`7/2`$. Since $`u\le(8-m)/2`$, we have $`m<1`$. At most one new size exceeds $`7/2`$ since the two new intersections are disjoint inside one member. Thus the other two sizes are at most $`m`$.
-
-After relabeling, assume $`v\ge w`$. We have two possibilities.
-
-1. $`3<u\le7/2`$ and $`v,w<2`$.
-2. $`7/2<u\le4-m/2`$ and $`v,w\le m<1`$.
-
-## The last four requests
-
-**First possibility with $`P>6`$.** Choose $`0<\epsilon<\min(1/2,u-3,2-v)`$. Request $`L=\max(v+w,7-u+\epsilon)`$ from $`C`$, including $`Y,Z`$, and $`6-L`$ from $`X`$. This fits since $`7-u<L\le4`$ and uses at most two cuts. Now $`r\le7-L<u`$, hence $`r<2`$ by the minimality of $`u`$. Also $`h\le\max(P-6,1+\epsilon)\le3/2`$. Thus
+**When $`P>T`$**, request $`L=\max(v+w,k-u+1)`$ points in $`C`$, including $`Y,Z`$, and $`T-L`$ in $`X`$. This works since $`v+w<4\delta`$, $`u>3\delta`$ and $`T-L\le u`$. The response $`D`$ has $`r<u`$, hence $`r<2\delta`$. Also
 
 ```math
- v+e\le v+7-u-w+h=7-P+2v+h<6,
- \qquad
- w+d\le7-P+2w+h<6 .
+ h\le\max(P-T,\delta+1).
 ```
 
-Indeed if $`h\le P-6`$ use $`v<2`$, and otherwise use $`P>6`$ and $`\epsilon<2-v`$.
-
-Use $`X,DC_0`$ in one request, $`Y,BD`$ in another and $`Z,AD`$ in the last. All fit since also $`u+r<6`$. If $`h>0`$, distribute the rest of $`C_0`$ over the three requests, which all contain $`DX`$. This uses at most two cuts and fits since the total including that addition is
+Use requests $`X,DC_0`$, then $`Y,BD`$, then $`Z,AD`$. The first fits since $`u+r\le k/2+2\delta\le T`$. For the other two we have
 
 ```math
- u+c+v+e+w+d=7+u+e+d\le21-P+2h<18 .
+ v+e,\ w+d\ \le k-P+2v+h .
 ```
 
-**First possibility with $`P\le6`$.** Request $`X,Y,Z`$ and fill to six from $`C_0`$, using at most one cut. We have $`h=0`$ and $`r\le1+u`$. Write $`U=u+r,V=v+y,W=w+x`$. Both $`V,W`$ are at most $`7-u+v<6`$. If $`U\le6`$, use one request per task in (2). If $`V+W\le6`$, use one request for those two tasks and put $`X`$ into each remaining request, splitting $`DC_0`$ between them since $`2u+r\le3u+1\le23/2`$.
-
-Otherwise put $`q=V+W-6`$. Since $`U>6`$ and $`U+V+W\le P+7\le13`$, we have $`0<q<1`$. As $`v+w+y\le7-u+v\le6`$, we have $`q\le x`$. Take one request for $`Y,DB_0,Z`$ and all but $`q`$ of $`DA_0`$. Put $`X`$ into both remaining requests. In one also put $`Z`$ and the omitted portion of $`DA_0`$, using $`w+q<5/2\le6-u`$ by $`2w\le6-u`$. Distribute $`DC_0`$ between these two requests. Indeed $`r\le7-x-y=1+v+w-q`$, so
+If $`h\le P-T`$, this is at most $`\delta+2v\le T`$. Otherwise it is at most $`(\delta-1)+2(2\delta-1)+(\delta+1)\le T`$. Distribute the rest of $`C_0`$ over the three requests. This covers (2) because they all contain $`DX`$. The required total is
 
 ```math
- 12-2u-r\ge11-u-P+q\ge3/2+q>w+q .
+ k+u+d+e\le3k-P+2h\le3T .
 ```
 
-This uses at most two cuts.
+For the last inequality, $`h\le P-T`$ gives $`P\le k+\delta\le 2k-5\delta`$ from the balanced request, while $`h\le\delta+1`$ gives $`P-2h\ge T+1-2(\delta+1)\ge3\delta`$.
 
-**Second possibility.** Make the same fourth request as for $`P\le6`$, since $`P\le4+3m/2<6`$. Now $`d,e\le7-u<7/2`$, so both are at most $`m`$. We again have $`h=0`$, $`r\le1+u`$. When $`2u+r\le12`$, put $`X`$ into two requests and split $`DC_0`$ between them. One further request holds $`Y,Z,DB_0,DA_0`$ since their total size is at most $`4m`$.
+**When $`P\le T`$**, request $`X,Y,Z`$ and fill to $`T`$ from $`C_0`$. Then $`h=0`$ and $`r\le\delta+u`$. Put $`U=u+r,V=v+y,W=w+x`$. Both $`V,W`$ are at most $`k-u+v\le T`$. If $`U\le T`$, take one request per nonempty task in (2). If $`V+W\le T`$, take one for these two tasks and split $`DC_0`$ between two copies of $`X`$ since $`2u+r\le3u+\delta\le2T`$.
 
-Otherwise $`3u+1>12`$ implies $`m<2/3`$. Put all of $`DC_0`$ and a piece of $`X`$ of size $`6-r`$ into one request. Put the rest of $`X`$ into both other requests, adding $`Y,DB_0`$ to one and $`Z,DA_0`$ to the other. Divide $`DC_0`$ between these two requests as well. The part in either before this division costs at most $`u+r-6+2m\le3+m`$. The total cost across all three is at most
+Otherwise put $`q=V+W-T`$. We have $`0<q<\delta`$ since $`U>T`$ and $`U+V+W\le P+k\le T+k`$. Also $`q\le x`$ since $`v+w+y\le k-u+v\le T`$. Request $`Y,DB_0,Z`$ and all but $`q`$ points of $`DA_0`$. Put $`X`$ in each remaining request. Add $`Z`$ and the omitted part of $`DA_0`$ to one of them. This fits since $`2w\le T-u`$ and $`T-u\ge2\delta`$. Divide $`DC_0`$ between the two requests, using $`r\le k-x-y=\delta+v+w-q`$ and
 
 ```math
- 6+2(u+r-6)+4m+r\le5u-3+4m\le17+3m/2<18 .
+ 2T-2u-r\ge 2k-3\delta-u-P+q
+          \ge k-2\delta-u+q\ge w+q .
 ```
 
-This uses at most two cuts. In every case the responses to the requests rule out all hitting pairs, a contradiction.
+The last step uses $`u\le k-3\delta`$ and $`2w\le T-u`$. This rules out the chosen pair in both cases.
+
+## Four disjoint traces
+
+Every intersection of size at most $`k/2`$ must now be smaller than $`2\delta`$. Let $`m`$ be the largest such size, which exists since requesting $`T`$ from one member gives an intersection of size at most $`\delta`$. Make the balanced request at a pair meeting in size $`m`$. Some new size must exceed $`k/2`$ by exclusion 1, so $`m\le\delta`$ by the bound $`\lceil(k+\delta-m)/2\rceil`$.
+
+If $`k=7`$ and $`m=0`$, this triple has sizes $`u\le4,v=w=0`$ after relabeling. Put $`X`$ in all four requests and partition $`C`$ between them. This works since $`4(T-u)\ge8`$.
+
+Choose $`A,B_1`$ with $`|AB_1|=m`$. We will choose $`B_2,B_3,B_4`$, making their traces $`P_i=AB_i`$ on $`A`$ pairwise disjoint. Write $`p_i=|P_i|`$. At each step request $`\lceil k/2\rceil`$ points of $`A`$ including all previous traces. The new trace has size at most $`k/2`$, hence at most $`m`$. Thus all earlier traces always fit, since $`3m\le3\delta`$. In addition each request can specify
+
+```math
+ B=\lfloor k/2\rfloor-\delta\ge2\delta
+```
+
+points outside $`A`$.
+
+For $`B_2`$ specify $`B`$ points of $`B_1\setminus A`$. Put $`R=B_1B_2`$ and $`r=|R|`$. Then $`r\le k-m-B`$. In fact $`r>k/2`$, since otherwise the good triple $`A,B_1,B_2`$ would have all sizes at most $`m`$, contrary to exclusion 1.
+
+For $`k\ge8`$, $`3B\ge k`$. Indeed $`k\ge6\delta+3`$ suffices, which holds for $`\delta\ge3`$, and the even cases $`k=8,14`$ also work. Thus $`2B-r\ge m`$. Partition $`R`$ into pieces of sizes $`r-B`$ and $`B`$. For $`B_3`$ specify the first piece and additional points outside $`A`$ as follows.
+
+* Take $`m-p_2`$ points in $`B_2\setminus(A\cup B_1)`$.
+* Take $`2B-r-m+p_2`$ points in $`B_1\setminus(A\cup B_2)`$.
+
+These lengths are nonnegative, sum with the first piece to $`B`$ and fit in the indicated regions of sizes $`k-r-p_2,k-r-m`$ since $`2B+p_2\le k`$. For $`B_4`$ specify the second piece of $`R`$. No point lies in all four $`B_i`$. Put $`T_i=\bigcap_{j\ne i} B_j`$, where the indices range from 1 to 4. We have
+
+```math
+ |T_1|\le k-r-m,\quad |T_2|\le k-2B-p_2,\quad
+ |T_3|\le r-B,\quad |T_4|\le B .
+```
+
+Indeed $`T_1`$ lies in $`B_2\setminus(A\cup B_1)`$, avoiding the first additional selection, and likewise for $`T_2`$. Thus $`P_1,T_1,P_3,T_3`$ fit together in one request, costing at most $`k-B+p_3\le T`$. Similarly $`P_2,T_2,P_4,T_4`$ fit in another.
+
+The remaining case is $`k=7,m=1`$. Then $`B=2,r=4`$. Use one half of $`R`$ for $`B_3`$ and the other half for $`B_4`$, again in addition to the requests inside $`A`$. Here $`|T_3|,|T_4|\le2`$, $`|T_1|\le3-p_2`$ and $`|T_2|\le2`$. If $`p_2=1`$, use the same two final groupings. Otherwise $`P_2`$ is empty, so use one request for $`P_1,T_1`$ and one for $`P_3,T_3,P_4,T_4`$. Both cost at most six.
+
+In either case a point of $`A`$ in a hitting pair must lie in some $`P_i`$, since the other point cannot hit all four $`B_j`$. It lies in only that trace, so the other point lies in $`T_i`$. The two final requests cover every such pair. This contradiction proves the theorem.
