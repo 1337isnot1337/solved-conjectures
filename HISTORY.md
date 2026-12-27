@@ -80,6 +80,10 @@ A new Lean module proves the [residue-length lemma](results/shallit-divisibility
 
 The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
 
+## 27 December 2026 — Two notions of Hajnal–Máté graph
+
+The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md) answers [Question 6.3 of Lambie-Hanson and Uhrik](https://arxiv.org/pdf/2312.01828v1#page=15) negatively relative to the consistency of ZFC. A fixed partition into stationary sets lets one color every sparse graph within each class while preserving an obstruction to countable coloring across classes. The [source notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SOURCES.md) distinguish this question from disjoint-type guessing. Three independent reviewers [checked the written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md).
+
 ## 27 December 2026 — Pythagorean averages under prime approximation
 
 The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
