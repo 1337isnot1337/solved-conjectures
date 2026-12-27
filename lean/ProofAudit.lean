@@ -18303,7 +18303,18 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `ErdosKleitmanMaximalUnions.theorem_one_two,
+    `ErdosKleitmanMaximalUnions.theorem_one_three,
+    `ErdosKleitmanMaximalUnions.half_lt_logb_three,
+    `ErdosKleitmanMaximalUnions.theorem_six,
+    `ErdosKleitmanMaximalUnions.theorem_six_eval,
+    `ErdosKleitmanMaximalUnions.theorem_six_minimum,
+    `ErdosKleitmanMaximalUnions.theorem_six_bcount,
+    `ErdosKleitmanMaximalUnions.container,
+    `ErdosKleitmanMaximalUnions.lemma_three,
+    `ErdosKleitmanMaximalUnions.lemma_four,
+    `ErdosKleitmanMaximalUnions.liminf_logb_Cmax]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

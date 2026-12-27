@@ -90,6 +90,6 @@ In particular the answer for $`k>n`$ depends on the supply of distinct classes. 
 
 ## Scope of review
 
-OpenAI Codex developed and wrote the proofs. A separate OpenAI Codex reading of the underlying notes checked the source, both logarithmic bounds and the counting formula. The examples and checks above are mathematical arguments. No external referee report or machine-checked proof is claimed. The proposed Lean statement covers only Theorem 1(i).
+OpenAI Codex developed and wrote the proofs. A separate OpenAI Codex reading of the underlying notes checked the source, both logarithmic bounds and the counting formula. The examples and checks above are mathematical arguments. No external referee report is claimed. The written results were later [proved in Lean](FORMALIZATION.md). The proposed Lean statement in the mission covers only Theorem 1(i).
 
 The comparisons above concern the cited results. Searches for the original wording, maximal unions of intersecting families, and maximal colorable induced subgraphs of disjointness graphs did not locate an earlier derivation of (1) or (2). Such searches cannot certify priority. The general fixed-$`k`$ problem still has a gap between $`(\log_2 3)/3`$ and 1 in the lower and upper bounds for the normalized logarithm when $`k\ge3`$.

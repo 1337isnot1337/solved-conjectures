@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Erdős–Kleitman counting results
+
+New Lean modules prove the [two asymptotic bounds and the counting formula](results/erdos-kleitman-maximal-unions/FORMALIZATION.md).
+
 ## 27 December 2026 — The Stanley–Iarrobino property in codimension four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) of [Migliore and Favacchio’s Conjecture 10.10](https://reference-global.com/download/article/10.2478/aupcsm-2025-0002.pdf#page=38) gives the remaining growth inequalities for the first differences through the middle. In characteristic zero this [characterizes the Gorenstein Hilbert functions in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md).
