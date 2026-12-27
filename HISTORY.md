@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Submatrices containing every symbol
+
+For the [submatrix question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26), the worst minimum square side is asymptotic to $\sqrt{n\log n/2}$. A [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/MISSING.md) gives the asymptotic number of distinct symbols guaranteed for every pair of sublinear side lengths. The [cover consequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/COVER-SIZE.md) determines the leading term of the worst deficit of a largest minimal cover from $3n$.
+
 ## 27 December 2026 — Clique saturation under a maximum degree bound
 
 OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
@@ -91,6 +95,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Four Prove2Me goal proofs
+
+[@Nickrobbins95](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) formalized the upper-tail theorem for restricted two-stamp bases with three supporting lemmas. The [four goal records](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) also identify three proofs by Jaaaayden that @garyholm submitted under the platform theorem name. Verification levels are unchanged.
 
 ## 27 December 2026 — Lean proof of the second-largest-terminal constant
 

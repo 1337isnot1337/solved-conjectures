@@ -1320,6 +1320,8 @@ It tests decoding with carries, signed and simultaneous differences, all targets
 
 The Lean module [`KohonenExtremalSymmetry.lean`](../lean/Conjectures/KohonenExtremalSymmetry.lean) proves the finite upper bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kohonen-extremal-symmetry/FORMALIZATION.md). Run `python3 -I -B results/kohonen-extremal-symmetry/verify.py` from the repository root for the [finite estimates](../results/kohonen-extremal-symmetry/bounds.md) and the [kernel bounds](../results/kohonen-extremal-symmetry/kernels.md) for [all restricted bases](../results/kohonen-extremal-symmetry/restricted.md). The [proof](../results/kohonen-extremal-symmetry/README.md) also uses the [ordinary lower construction](../results/rohrbach-finite-bases/README.md). See the [scope and audit](../results/kohonen-extremal-symmetry/REVIEW.md).
 
+[@Nickrobbins95](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) formalized the upper-tail bound in finite sums. The [accepted proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#restricted-two-stamp-bases) include two trigonometric estimates and the convolution obstruction. The ordinary lower construction is still a hypothesis of the Lean result for extremizers.
+
 ## Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture
 
 Run `python3 results/tengely-ulas-zygadlo/check.py` from the repository root. It checks the six small term counts and classifies the possible omissions directly through 320 summands. The [written argument](../results/tengely-ulas-zygadlo/PROOF.md) proves unbounded multiplicity in every arithmetic progression of term counts. The [source and audit](../results/tengely-ulas-zygadlo/REVIEW.md) distinguish the other questions about the equation.
@@ -1628,6 +1630,16 @@ python3 -I -B results/cho-rainbow-rectangles/check.py
 ```
 
 The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/check.py) checks properness, intersecting column palettes and an odd cycle for each pair of rows at every width from 4 through 64. It also tests every selection of two rows and half the columns at widths 4 through 8.
+
+## Submatrices containing every symbol
+
+The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) give asymptotic results. For the [finite examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md), run the following at the repository root using Python 3.11 or later with assertions enabled.
+
+```sh
+python3 -I -B results/latin-square-symbol-coverage/check_rectangles.py
+```
+
+The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/check_rectangles.py) tests the averaging formula, both directions of the cover argument on every reduced square of orders two through four, and counts of switches in nine bipartite graphs. The asymptotic proofs are independent of these checks.
 
 ## Small covers of even Latin squares
 
