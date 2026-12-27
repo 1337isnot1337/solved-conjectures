@@ -16,6 +16,8 @@ Claude and Cinna Davis answer [a question of Gnuschke and Pommerenke](https://ar
 
 OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) [Bukh’s Conjecture 5](https://arxiv.org/pdf/1508.00145v5#page=7). For each fixed totally real algebraic integer of degree $`d>1`$, simple graphs can attain a limiting multiplicity fraction of $`1/d`$ even when no symmetric integer matrix attains it exactly. The proof uses a rank-one correction. A [second argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) bounds the graph error by $`O_\lambda(n/\log n)`$. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md).
 
+OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT.md) that this error is sharp at $`2\cos(2\pi/21)`$, answering the [second-term question](https://arxiv.org/pdf/1508.00145v5#page=23) in degree greater than one. For quadratic irrational eigenvalues the deficit is bounded when the two conjugates sum to $`-2,-1`$ or $`0`$, and has order $`\sqrt n`$ otherwise. [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-REVIEW.md).
+
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
 Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan](https://arxiv.org/pdf/2211.02540v3#page=17). Hierarchically closed fractional intersecting families with pairwise distinct set sizes have at most $`O(\sqrt{n\log\log n})`$ members, and this [order is attained](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md). So the expected bound $`O(\sqrt n)`$ fails.
@@ -175,6 +177,10 @@ OpenAI Codex and Cinna Davis [answer](https://github.com/1337isnot1337/solved-co
 ## 27 December 2026 — Hilbert functions of level algebras
 
 [Zanello’s 2009 Interval Conjecture](https://arxiv.org/pdf/0705.0806#page=3) for level algebras is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/PROOF.md). With the other entries $`1,15,12,2`$ fixed, the middle entry can be 16 or 18 but not 17. The conjecture fails in [every socle degree from four on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/SOCLE.md) and, in characteristic zero, [holds up to socle degree three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/CUBIC.md). The [Gorenstein version](https://arxiv.org/pdf/0705.0806#page=3) is a separate question.
+
+## 27 December 2026 — Minimum cost of port arrays
+
+OpenAI Codex and Cinna Davis determine the [cost of a port array](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/README.md) in [Ramani’s Problem 10.4](https://arxiv.org/pdf/2608.16035v1#page=16). The product of the alphabet sizes across each required pair of columns must be at least the row count. For every fixed graph these inequalities suffice for an optimum once the row count is large enough. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/PROOF.md) gives an exact finite reduction at every order. For regular graphs it also shows that the product bound works at every order exactly when the graph is 3-colorable.
 
 ## 27 December 2026 — Intersecting blocks for generalized crowns
 
