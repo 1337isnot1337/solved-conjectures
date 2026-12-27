@@ -981,6 +981,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | An equation in differences has a nonconstant solution with repetitions allowed in every J-set exactly when its zero set contains a rational line through the origin. For polynomial tests the criterion uses polynomial curves. The two examples answer [Goswami–Luperi Baglini–Patra 20, 21](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11) and [22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) |
 
+## Prescribed differences of J-sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Prescribed differences of J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md) | For thick sets of positive integers, exact realization as the positive differences of a J-set is equivalent to meeting every infinite finite-sums set. Realization by a CR set requires a uniform finite length. A C-set can fail the two-column CR test. This answers [Hindman–Hosseini–Strauss–Tootkaboni 3.5](http://www.nhindman.us/research/CRsets.pdf#page=11) and [Debnath–Patra 3.4(b)](https://arxiv.org/pdf/2405.07019v3#page=4). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PROOF.md) · [Idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PATTERNS.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/AUDIT.md) |
+
 ## Finite sums and image maximality
 
 | Result | Scope | Lean status | Evidence |
