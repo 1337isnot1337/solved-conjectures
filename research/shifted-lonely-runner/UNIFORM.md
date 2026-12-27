@@ -2,11 +2,12 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026
 
-**Research candidate, pending the full numerical check.** For every integer $n\ge 1{,}787{,}820$ we seek to prove
+**Revised research statement.** For every integer $n\ge 1{,}787{,}820$, the bound we obtain is
 $$
- E_n\ \ge\ \left\lfloor\frac{100n}{8799}\right\rfloor
-       = \left\lfloor\frac{n}{87.99}\right\rfloor.
+ E_n\ \ge\ \left\lfloor\frac{n}{87.99066}\right\rfloor.
 $$
+We obtain the stronger $E_n\ge\lfloor n/87.99\rfloor$ throughout this range except for the fourteen integers $1{,}789{,}805\le n\le1{,}789{,}818$. In particular that stronger bound holds for all $n\ge1{,}789{,}819$. The fourteen exceptions describe a limitation of the proof. We have no upper bound ruling out the stronger statement there.
+
 Here $1/(n+1+E_n)$ is the infimum, over distinct positive integer speeds and arbitrary real phases, of the greatest distance of the nearest runner to the origin. This is a finite companion to the [asymptotic bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/shifted-lonely-runner/LAYERS.md). It leaves the outstanding small sizes in [Zhang’s Question 8.5](https://arxiv.org/pdf/2608.13599v3#page=18) open.
 
 [David H. Silver](https://github.com/silverdavi/lonely-runner/blob/45499b244b281e753f162a4f0f89c1e3dabaf585/paper/lonely-runner-shifted-beyond-1-88.tex) proved the corresponding bound with denominator $88$ and this same starting size. We use a specific feature of his proof for the large sizes. The numerical bound on $E_n$ by itself would not be sufficient. Below $56{,}320{,}000$ we use a direct calculation of our own with his input templates.
@@ -63,7 +64,7 @@ For $640{,}000\le h<80{,}000{,}000$, the required extra saving is largest at the
 
 ## Direct check below 56,320,000
 
-For each required saving $k=\lfloor100n/8799\rfloor$ in the remaining range take the smallest allowed $n$, namely $\max(1{,}787{,}820,\lceil8799k/100\rceil)$, and set $N=n+k$. The possible $k$ range from $20{,}318$ through $640{,}072$. Here we use just one greedy schedule on the full set $P$ of the 28 auxiliary primes. Set $B=56{,}319{,}999+640{,}072$ and $M=\lfloor B/624\rfloor$. Since $N\le B<624(M+1)$, one [sweep](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/shifted-lonely-runner/check_layers.py) suffices.
+For each required saving $k=\lfloor100n/8799\rfloor$ in the remaining range take the smallest allowed $n$, namely $\max(1{,}787{,}820,\lceil8799k/100\rceil)$, and set $N=n+k$. The possible $k$ range from $20{,}318$ through $640{,}072$. We can use the old profitable helper windows with $G$ because their label budgets are all below $4320$, where $G=F$. No new profitable window can arise since $G\ge F$. Here we use just one greedy schedule on the full set $P$ of the 28 auxiliary primes. Set $B=56{,}319{,}999+640{,}072$ and $M=\lfloor B/624\rfloor$. Since $N\le B<624(M+1)$, one [sweep](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/shifted-lonely-runner/check_layers.py) suffices.
 
 Let $D$ be that sweep’s extra saving function, and $R(x)$ the count of positive integers up to $x$ coprime to $210\prod_{p\in P}p$. The following are two ways of writing the same total saving, where $J$ is the jump list of $G$ with multiplicity and $e_v$ are the signed jumps of $D$.
 $$
@@ -72,4 +73,8 @@ $$
 $$
 The middle sum uses the roots counted by $R$. For speed, sum the point values for $r\le N/150000$. For the other roots sum only the jumps at $v\le150000$, each weighted by $R(N/v)-R(N/150000)$. This partitions the roots exactly.
 
-If $S(N)\ge k$, the same schedule works up to the block requiring $S(N)$, by the retuning argument. The next check is therefore at $S(N)+1$. The certificate requires every check to pass. A separate check at $N=1{,}787{,}820+20{,}316$ handles the first block for the weaker bound.
+If $S(N)\ge k$, the same schedule works up to the block requiring $S(N)$, by the retuning argument. The next check is therefore at $S(N)+1$. The checker records exactly one missed block start. At $k=20{,}341$, $n=1{,}789{,}805$ and $N=1{,}810{,}146$, the saving is $20{,}340$. A schedule saving $s=20{,}340$ at $N$ would use $N-s=n+1$ speeds. We therefore separately check at $N-1$ that the same saving $s$ is available. This proves $E_n\ge20{,}340$ at the start of the block and at every later size. At $N+14=1{,}810{,}160$ the saving reaches $20{,}341$. The scan resumes at $k=20{,}342$. The exact inequality
+$$
+ 1{,}789{,}818 \cdot 100000 < 20{,}341 \cdot 8799066
+$$
+gives the stated uniform denominator on the fourteen remaining sizes. A separate calculation at $N=1{,}787{,}820+20{,}316$ also checks the initial block for the auxiliary bound with denominator $87.994$.

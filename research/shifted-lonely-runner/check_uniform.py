@@ -148,7 +148,13 @@ def direct(new, records, primes):
         h = max(k, h)+1
     print("direct checks", count, "last block", last, "misses", len(missed),
           "last misses", missed[-4:], flush=True)
-    check(not missed, "small range")
+    check(missed == [(20341, 20340)], "small range")
+    budget = 1_789_805 + 20_341
+    check((8799*20341+99)//100 == 1_789_805, "exception start")
+    check(saving(budget-1, True) >= 20340, "short block")
+    check(saving(budget+14, True) >= 20341, "end of short block")
+    check(1_789_818 * 100000 < 20_341 * 8799066, "remaining sizes")
+    print("denominator 87.99066 from 1787820 and 87.99 from 1789819")
 
 
 def main(root):
