@@ -1,7 +1,7 @@
 import GPTwinProfile
 
 /-!
-# Two outer cliques around a clique with two attachment vertices
+# Two outer cliques around a separated block
 
 When no crossing edge is admissible, the two first noncomplete
 prefixes cannot both fit in the target. Keep the first outer clique
@@ -58,8 +58,8 @@ theorem outer_ends (m : MissingDegree U t) (path : GapPath U t r X p q)
   · exact none path (path.short m.sym ap qb.le edge (by omega))
   -- Only the first vertex of X can lie in this prefix beyond p.
   have ax := (path.inside a).mpr ⟨by omega, by omega⟩
-  rcases (path.ear.adj a ax b).mp edge with h | h | h
-  · exact qb.asymm ((path.inside b).mp h.1).2
+  rcases path.ear.adj a ax b edge with h | h | h
+  · exact qb.asymm ((path.inside b).mp h).2
   · subst b
     omega
   · subst b

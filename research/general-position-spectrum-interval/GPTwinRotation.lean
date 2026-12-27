@@ -7,7 +7,7 @@ import GPTwinPath
 Move the vertex just beyond the clique to rank zero. The final vertex
 of the reordered clique must see the next vertex of the original path.
 The suffix starting there stays fixed, including both attachments
-and the clique between them. The prefix permutation is the one in
+and the separated block between them. The prefix permutation is the one in
 GPFrontRotation, with a separate argument for the whole middle interval.
 -/
 
@@ -27,8 +27,8 @@ private theorem retain_middle (sym : ∀ u v, U u v ↔ U v u) (path : GapPath U
   have before : r y ≤ r p := by
     by_contra! no
     have inside := (path.inside y).mpr ⟨no, by omega⟩
-    rcases (path.ear.adj y inside h).mp ((sym _ _).mp hy) with h | e | e
-    · have := (path.inside _).mp h.1
+    rcases path.ear.adj y inside h ((sym _ _).mp hy) with h | e | e
+    · have := (path.inside _).mp h
       omega
     all_goals have := congrArg r e; omega
   have fp := fix p before

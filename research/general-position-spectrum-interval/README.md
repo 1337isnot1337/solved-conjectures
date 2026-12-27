@@ -25,6 +25,8 @@ The spectrum over all orientations is $`[2,c(G)]`$ in each of the following case
 
 The [Lean verification](INTERVAL.md#lean-verification) checks the exact spectra, including both endpoints. The degree-two theorem includes [examples](DEGREE-TWO.md#an-example-outside-the-separating-pair-positions) in which the only separating pair consists of nonconsecutive internal vertices of every Hamilton path. Such [examples with a larger clique](CLIQUE-EAR.md#examples-with-unbounded-minimum-degree) can have arbitrarily large minimum degree. Whether an arbitrary separating pair suffices in every traceable graph remains outside these proofs.
 
+For a [separated segment](SEPARATED-MIDDLE.md) $`X`$ of a Hamilton path, suppose all edges leaving the segment end at the two path vertices immediately before and after it. The [Lean proof](GPMiddle.lean) gives every score from two through $`c(V(G)\setminus X)`$. Chords within the segment are unrestricted.
+
 Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) gives every score from $`3\Delta^3-4\Delta^2+4`$ through the maximum in a traceable graph of maximum degree $`\Delta\ge2`$. It also has a Lean proof.
 
 The [bound on gaps along any path](TRACEABLE.md) also has a Lean proof. In particular, no two consecutive scores inside the range can both be missing in a traceable graph. Two written proofs give [exact spectra for traceable joins](TRACEABLE_JOINS.md) and [exact spectra for a universal vertex over traceable components](UNIVERSAL.md).

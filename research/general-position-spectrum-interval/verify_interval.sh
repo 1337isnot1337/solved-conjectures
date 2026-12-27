@@ -20,7 +20,9 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPDegreeDefs GPClusterEntry GPConnectedTerminal GPFrontRotation GPTransitiveJoins
          GPDegreeProfile GPCrossBase GPCrossTerminal GPDegreeOuter GPDegreeFar GPDegreeFull
          GPTwinDefs GPTwinUpperCore GPTwinUpper GPTwinPath GPTwinRotation GPTwinForce GPTwinTransfer GPTwinGate
-         GPTwinDetour GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall)
+         GPTwinDetour GPMiddleStart GPMiddleReversal GPMiddleForce GPMiddleJoin GPMiddleProfileCore
+         GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall
+         GPMiddleReposition GPMiddle)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -41,6 +43,7 @@ import GPDegreePath
 import GPTriangleDegree
 import GPDegreeFull
 import GPTwinSmall
+import GPMiddle
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -425,6 +428,23 @@ example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q 
     (ne : X.Nonempty) (small : X.card ≤ 2)
     (cut : ∀ x ∈ X, ∀ y, U x y → y ∈ X ∨ y = p ∨ y = q) : Interval U :=
   traceable_small_cut_interval U sym loopless path X p q pq px qx ne small cut
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
+    (pq : r p + 1 < r q) (inside : ∀ z, z ∈ X ↔ r p < r z ∧ r z < r q)
+    (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    (t : ℕ) (lo : 2 ≤ t) (hi : t ≤ cap U (univ \ X)) :
+    ∃ D, Orients U D ∧ score D = t :=
+  separated_middle U sym loopless ord X p q pq inside cut t lo hi
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (left : ∀ z ∈ X, s z = 0 → U p z) (right : ∀ z ∈ X, s z + 1 = X.card → U z q)
+    (t : ℕ) (lo : 2 ≤ t) (hi : t ≤ cap U (univ \ X)) :
+    ∃ D, Orients U D ∧ score D = t :=
+  traceable_block U sym loopless path X p q pq px qx ne cut ord left right t lo hi
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -436,11 +456,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 90
-test "$(grep -c '^example ' Audit.lean)" -eq 56
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 351
+test "${#modules[@]}" -eq 97
+test "$(grep -c '^example ' Audit.lean)" -eq 58
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 376
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 351
-echo 'Checked 56 conclusions and 351 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 376
+echo 'Checked 58 conclusions and 376 axiom reports.'
 leanchecker -v "${modules[@]}"

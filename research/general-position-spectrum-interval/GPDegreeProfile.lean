@@ -18,7 +18,7 @@ variable {V : Type*} [Fintype V] [DecidableEq V] {U : Arcs V} {r s : V → ℕ}
   {p x q a b v : V} {t : ℕ} {H P : Finset V}
 
 /-- Put q last. No directed two-edge path inside H can use the leaf x. -/
-private theorem leaf_cap (m : MissingDegree U t)
+theorem leaf_cap (m : MissingDegree U t)
     (only : ∀ y ∈ H, U x y ↔ y = q) (cl : ¬ ContainsP3 U (H.erase x)) :
     cap U H = H.card := by
   obtain ⟨D, o, dec, step⟩ := key_order m.sym m.loopless (fun y => if y = q then 0 else 1)
@@ -44,7 +44,7 @@ private theorem leaf_cap (m : MissingDegree U t)
     k, mem_erase.mpr ⟨kx, hk⟩, (o _ _).1 ij, (o _ _).1 jk, ne, gap⟩
 
 omit [Fintype V] [DecidableEq V] in
-private theorem piece_clique (sym : ∀ u v, U u v ↔ U v u)
+theorem piece_clique (sym : ∀ u v, U u v ↔ U v u)
     (cl : ¬ ContainsP3 U H) (sub : P ⊆ H) (path : HasPath U P) : Clique U P := by
   apply (clique_or_path sym path).resolve_right
   rintro ⟨i, hi, j, hj, k, hk, rest⟩
@@ -52,7 +52,7 @@ private theorem piece_clique (sym : ∀ u v, U u v ↔ U v u)
 
 /-- After appending v, any remaining neighbour w of q would form an
 induced path x,q,w in a set to which the first-entry argument applies. -/
-private theorem one_step (m : MissingDegree U t) (hx : x ∈ H) (hq : q ∈ H)
+theorem one_step (m : MissingDegree U t) (hx : x ∈ H) (hq : q ∈ H)
     (only : ∀ y ∈ H, U x y ↔ y = q) (cl : ¬ ContainsP3 U (H.erase x))
     (size : H.card = t) (hv : v ∈ H) (vx : v ≠ x) (vq : v ≠ q)
     (app : HasPath U (univ \ H.erase v))
