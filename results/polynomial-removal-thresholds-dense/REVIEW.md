@@ -27,7 +27,7 @@ The two questions are in [Section 6](https://arxiv.org/pdf/2301.13789#page=12) o
 
 The [journal paper](https://www.research-collection.ethz.ch/server/api/core/bitstreams/7a74d61d-0ae9-4159-8f51-50d3aaccbc0a/content#page=19) has the same questions in Section 6. The upper bound used as Theorem 1.4 in the preprint is Theorem 1.5 in the journal. The [comparison with the homomorphism threshold](https://github.com/1337isnot1337/solved-conjectures/issues/3649) is a separate problem.
 
-For display on GitHub, less-than signs directly before letters use the equivalent TeX command `\lt`. The SHA-256 of the proof in this package is `87543241bdca7bf6e8b8d1e7d9e6098066fc382c6237d9dad94a07106b8a948f`.
+For display on GitHub, less-than signs directly before letters use the equivalent TeX command `\lt`. In Section 2 the introductory phrase “By Theorem 1.4 of [GJS]” keeps Markdown from interpreting the citation as a link definition. The inequality and the reference are unchanged. The SHA-256 of the proof in this package is `144da3a6afbe31fa8c1a4bdb3a1d27f606370539998e18b0d445401453d9dd19`.
 
 ## Earlier work
 

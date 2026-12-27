@@ -36,7 +36,7 @@ So both questions have the answer yes.
 
 Let $`\mathcal I_H`$ be the set of minimal graphs $`H'`$ with $`H\to H'`$, and let $`\delta_{\rm hom}(\mathcal I_H)`$ be its homomorphism threshold: the infimum of all $`\gamma`$ for which there is an $`\mathcal I_H`$-free graph $`F`$ such that every $`\mathcal I_H`$-free graph $`G`$ with $`\delta(G)\ge\gamma|V(G)|`$ is homomorphic to $`F`$. A graph $`G`$ is $`\mathcal I_H`$-free if and only if $`H\not\to G`$. We use two known results.
 
-* [GJS, Theorem 1.4]: $`\delta_{\rm poly}(H)\le\delta_{\rm hom}(\mathcal I_H)`$ for every graph $`H`$.
+* By Theorem 1.4 of [GJS], $`\delta_{\rm poly}(H)\le\delta_{\rm hom}(\mathcal I_H)`$ for every graph $`H`$.
 * Tardif [T]: the graphs $`K_{p/q}`$ with $`2\le p/q<4`$ are multiplicative. That is, if a categorical product $`A\times B`$ is homomorphic to $`K_{p/q}`$, then $`A`$ or $`B`$ is homomorphic to $`K_{p/q}`$. For odd cycles $`K_{(2k+1)/k}`$ this is due to Häggkvist, Hell, Miller and Neumann Lara [HHMN].
 
 Let $`K`$ be the integer of Theorem 2 for $`p,q,c`$; we may take $`K\ge3`$. Let $`L_1,\dots,L_s`$ be all graphs, up to isomorphism, that have at most $`K`$ vertices and are not homomorphic to $`K_{p/q}`$. The triangle is one of them, because $`\chi_c(K_3)=3>p/q`$. Put $`H=L_1\times\dots\times L_s`$.
