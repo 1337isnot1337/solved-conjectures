@@ -162,8 +162,6 @@ The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjec
 
 Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) and [Kaul–Reiniger](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
 
-The [Hajnal–Máté separation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md) has a written proof with [three independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md) and no Lean formalization.
-
 The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.
 
 | Note | Status | Checked scope and remaining gap |
