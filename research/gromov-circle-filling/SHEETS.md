@@ -14,7 +14,7 @@ Let $`N`$ be a closed connected nonorientable Riemannian surface, and let $`L`$ 
  f:N\longrightarrow \mathbb{RP}^2
 ```
 
-is a conformal branched cover of degree $`d`$ to the quotient of the unit sphere by the antipodal map. Let $`g_*`$ be the pullback of the round metric off the ramification points, and let $`dA_*`$ be its area measure, of mass $`2\pi d`$. This metric has the same conformal structure as the given metric. In the applications one starts with the orientation double $`X`$ of $`N`$, its antiholomorphic involution $`\tau`$, and a meromorphic map $`F:X\to\mathbb {CP}^1`$ satisfying
+is a conformal branched cover of degree $`d`$ to the quotient of the unit sphere by the antipodal map. Let $`g_*`$ be the pullback of the round metric off the ramification points, and let $`dA_*`$ be its area measure, of mass $`2\pi d`$. This metric has the same conformal structure as the given metric. In the applications one starts with the orientation double $`X`$ of $`N`$, its antiholomorphic involution $`\tau`$, and a meromorphic map $`F:X\to\mathbb{CP}^1`$ satisfying
 
 ```math
  F\circ \tau = a\circ F,\qquad a(z)=-1/\overline z .
@@ -25,7 +25,7 @@ Then $`f`$ is the quotient map induced by $`F`$ and has the same degree.
 Take a random projective line $`\ell`$ with the rotation-invariant probability law. Almost surely it avoids all branch values. The permutation of its sheets after one circuit has cycles of lengths $`r_1,\ldots,r_s`$. The multiset does not depend on the choice of start or direction. Set
 
 ```math
- S=\mathbb E_\ell\sum_{j:\ r_j\ {\rm odd}}\frac{1}{r_j}.
+ S=\mathbb E_\ell\sum_{j:\ r_j\ \mathrm{odd}}\frac{1}{r_j}.
 ```
 
 At a regular preimage $`x`$ of a point off the branch values, choose a uniform unoriented direction. Follow the corresponding projective line from $`f(x)`$ starting on the sheet $`x`$. Put $`w(x,\theta)=1/r`$ if the permutation cycle of that sheet has odd length $`r`$, and put $`w=0`$ if it has even length. Neglect the null set of lines through branch values. Define
@@ -41,8 +41,7 @@ These functions are measurable. For instance the monodromy in local sheet labels
 
 ```math
  0\lt T\le S,\qquad
- \mathop{\mathrm{area}}(N)\ \ge\
- \frac{2}{\pi}L^2\frac{S^2}{T}
+ \mathop{\mathrm{area}}(N)\ \ge\ \frac{2}{\pi}L^2\frac{S^2}{T}
  \ \ge\ \frac{2}{\pi}L^2 S . \tag{1}
 ```
 
@@ -56,7 +55,7 @@ Choose a uniform point on $`\ell`$. Its law on the projective plane is normalize
 
 ```math
  \frac1{2\pi}\int_N\mathbb E_\theta w^2\,dA_*
- =\mathbb E_\ell\sum_{j:\ r_j\ {\rm odd}}r_j(1/r_j)^2=S .
+ =\mathbb E_\ell\sum_{j:\ r_j\ \mathrm{odd}}r_j(1/r_j)^2=S .
 ```
 
 Jensen's inequality gives $`T\le S`$. Positivity of $`S`$ and nonnegativity of $`w`$ imply $`T>0`$.
@@ -66,7 +65,7 @@ Write the original metric as $`\rho^2g_*`$ on the regular set. Its area is $`\in
 ```math
  \begin{aligned}
  LS
- &\le\mathbb E_\ell\sum_{j:\ r_j\ {\rm odd}}
+ &\le\mathbb E_\ell\sum_{j:\ r_j\ \mathrm{odd}}
         \frac1{r_j}\int_{C_j}\rho\,ds_*
  \\ &=\frac12\int_N \rho u\,dA_*
  \le \frac12\sqrt{\mathop{\mathrm{area}}(N)\,2\pi T}.
