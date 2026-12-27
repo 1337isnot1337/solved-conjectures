@@ -39,7 +39,7 @@ The proof is written and depends on the computations below and on those of the p
 ```sh
 cd results/bbk-nonnegative-numerators
 python3 tails.py                                          # about 2 minutes, needs mpmath
-g++ -O3 -march=native -std=c++17 -o steps steps.cpp && ./steps 9 80      # about 25 minutes
+g++ -O3 -march=native -std=c++17 -o steps steps.cpp && ./steps 9 80      # about 16 minutes
 ```
 
 The C++ program needs an x86-64 processor. Both programs end with `ALL OK` when every check passes, and a failed check gives a nonzero exit status.

@@ -23,8 +23,8 @@ These are internal readings of the mathematics. They do not judge priority.
 
 | Program | Range | Result |
 | --- | --- | --- |
-| `steps.cpp` | $`9\le a\le80`$, $`a\lt b\lt a^2+3a`$ | `ALL OK` for $`9\le a\le45`$ and $`a=55`$. The run for the other values is in progress. |
-| `tails.py` | $`3\le a\le80`$, all $`b`$ below the bound of Section 2 | `ALL OK`, 180,258 pairs, 48 of them by `pairs.json` |
+| `steps.cpp` | $`9\le a\le80`$, $`a\lt b\lt a^2+3a`$ | `ALL OK` in all 72 rows, 24,356,859,156 coefficients, in the [hosted run](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52099239145/job/161096011682) |
+| `tails.py` | $`3\le a\le80`$, all $`b`$ below the bound of Section 2 | `ALL OK`, 180,258 pairs, 48 of them by `pairs.json`, in the same run |
 
 Two short programs written separately agree with these. One expands both sides for the 48 listed pairs as power series, past the point where they are periodic. The other computes the coefficients for $`9\le a\le17`$ and every $`b`$ in Python integers. The smallest quotient of $`y(N-t)`$ and $`c/r`$ there is 1.025, at $`a=9`$.
 
