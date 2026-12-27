@@ -17,6 +17,8 @@ Claude wrote the proof. Three OpenAI Codex sessions that had not worked on it th
 
 The gap was in the case of singular size in the proof of Theorem 5.2. The tree was written as a union of smaller sets, and the argument did not add the sets with limit index. The sets are now taken from an enumeration of the tree, so that each one is contained in the next. The same reader confirmed the correction. Two readers also asked for small clarifications in Lemma 2.1 and in the recursion in Section 7, which were made.
 
+The published text has SHA-256 `3b67e5fc22c8a3a3a31d69fc832ddd976a6b9a74e789b654aceb736cb58aaf08`. After the last reading, one formula in Lemma 2.2 was moved out of an italic phrase so that GitHub displays it. Nothing else changed.
+
 Only one reader checked Sections 4, 5, 6 and 8. Theorem A for cardinals at or above the threshold, Theorem C and the implications between statements 2 to 6 of Theorem A depend on those sections.
 
 ## The question
