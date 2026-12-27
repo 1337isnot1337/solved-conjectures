@@ -16,7 +16,9 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPPairSideBridge GPPairSide GPConsecutivePair
          GPEndpointDefs GPEndpointBase GPEndpointClique GPEndpointLower GPEndpointSingle GPEndpointUpper GPEndpointCut GPHamiltonianCut
          GPDegreeRotation GPDegreeDetour GPDegreeGate GPDegreeSplit GPDegreePath
-         GPEndLoss GPEndParity GPFirstFive GPDegreeFive GPTriangleDegree)
+         GPEndLoss GPEndParity GPFirstFive GPDegreeFive GPTriangleDegree
+         GPDegreeDefs GPClusterEntry GPConnectedTerminal GPFrontRotation GPTransitiveJoins
+         GPDegreeProfile GPCrossBase GPCrossTerminal GPDegreeOuter GPDegreeFar GPDegreeFull)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -35,6 +37,7 @@ import GPEndpointCut
 import GPHamiltonianCut
 import GPDegreePath
 import GPTriangleDegree
+import GPDegreeFull
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -353,6 +356,32 @@ omit adj in
 example (path : HasPath U univ) (tri : ∀ u v w, U u v → U v w → ¬ U w u)
     (degree : ∃ x, (univ.filter (U x)).card = 2) : Interval U :=
   traceable_triangle_degree_two_interval U sym loopless path tri degree
+
+omit adj in
+example (H : Finset V) (path : HasPath U (univ \ H)) (out : H ≠ univ)
+    (v : V) (hv : v ∈ H) (p3 : ContainsP3 U H)
+    (cl : ¬ ContainsP3 U (H.erase v))
+    (uniform : ∀ a ∈ H.erase v, ∀ b ∈ H.erase v, U a b → U v a → U v b) :
+    ∃ D, Orients U D ∧ score D = H.card + 1 :=
+  Pair.entry_clusters sym loopless path out v hv p3 cl uniform
+
+omit adj in
+example (H : Finset V) (path : HasPath U (univ \ H)) (big : 5 ≤ H.card)
+    (conn : ∀ A ⊆ H, A.Nonempty → A ≠ H → ∃ x ∈ A, ∃ y ∈ H, y ∉ A ∧ U x y)
+    (tr : ∃ D, Orients U D ∧ TransitiveOn D H)
+    (missing : ∀ x ∈ H, ∃ y ∈ H, x ≠ y ∧ ¬ U x y)
+    (del : ∀ x ∈ H, ¬ Pair.Clique U (H.erase x)) : ∃ D, Orients U D ∧ score D = H.card :=
+  Pair.connected_terminal sym loopless path big conn tr missing del
+
+omit adj in
+example (path : HasPath U univ) (degree : ∃ x, (univ.filter (U x)).card = 2) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_degree_two_spectrum U sym loopless path degree t
+
+omit adj in
+example (path : HasPath U univ) (degree : ∃ x, (univ.filter (U x)).card = 2) :
+    Interval U :=
+  traceable_degree_two_interval U sym loopless path degree
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -364,11 +393,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 63
-test "$(grep -c '^example ' Audit.lean)" -eq 46
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 271
+test "${#modules[@]}" -eq 74
+test "$(grep -c '^example ' Audit.lean)" -eq 50
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 305
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 271
-echo 'Checked 46 conclusions and 271 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 305
+echo 'Checked 50 conclusions and 305 axiom reports.'
 leanchecker -v "${modules[@]}"

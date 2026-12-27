@@ -10,7 +10,7 @@ For a finite simple graph $`G`$, let $`c(G)`$ be the largest order of a transiti
 
 The proof here uses the finite computation in [check_triangle_free.cpp](check_triangle_free.cpp). It allows five-cycles. This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878).
 
-If the graph has a vertex of degree two, a [separate Lean proof](DEGREE-TWO.md) gives the full interval without the finite computation.
+If the graph has a vertex of degree two, a [shorter Lean proof](DEGREE-TWO-SHORT.md) gives the full interval without the finite computation. The [general degree-two theorem](DEGREE-TWO.md) also allows triangles.
 
 ## Reduction to the terminal vertices
 

@@ -19,7 +19,7 @@ open Finset
 variable {V : Type*} [DecidableEq V] {U D : Arcs V} {P L W : Finset V}
     {r : V → ℕ} {x p q : V} {k t : ℕ}
 
-private theorem capacity_sum (o : Orients U D) (L W : Finset V) :
+theorem capacity_sum (o : Orients U D) (L W : Finset V) :
     cap U (L ∪ W) ≤ cap U L + cap U W := by
   obtain ⟨S, F, sub, of', tr, sz⟩ := cap_attained U D o (L ∪ W)
   have sw : S \ L ⊆ W := fun _ h =>
@@ -53,7 +53,7 @@ private theorem three_paths {B : Finset V} (sym : ∀ u v, U u v ↔ U v u)
 
 variable [Fintype V]
 
-private theorem choose_prefix (o : Orients U D) (ord : PathOrder U P r)
+theorem choose_prefix (o : Orients U D) (ord : PathOrder U P r)
     (last : q ∈ P → r q + 1 = P.card)
     (endcap : cap U (univ \ P.erase q) ≤ t) (hi : t < cap U univ) :
     ∃ m, 0 < m ∧ m ≤ P.card ∧ q ∉ before P r m ∧ cap U (univ \ before P r m) = t := by

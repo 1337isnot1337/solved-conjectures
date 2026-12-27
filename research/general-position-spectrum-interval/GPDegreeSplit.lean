@@ -33,26 +33,16 @@ private theorem first_capacity (ord : PathOrder U univ r) (o : Orients U D)
   have := (card_le_card sub).trans_eq (card_front ord m md)
   omega
 
-/-- A common upper bound k on clique size permits the two initial
-noncomplete segments to fit in a total budget of at least 2k+2. -/
-theorem degree_split (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
-    (ord : PathOrder U univ r) (span : i + j ≤ Fintype.card V)
-    (bound : ∀ H, Clique U H → H.card ≤ k)
-    (left : ¬ Clique U (front r i)) (right : ¬ Clique U (front (reverseRank r) j))
-    (t : ℕ) (lo : 2*k+2 ≤ t)
+/-- The two initial clique lengths suffice when the next step on
+each side breaks completeness. -/
+theorem degree_split_at {l w : ℕ} (sym : ∀ u v, U u v ↔ U v u)
+    (loopless : ∀ u, ¬ U u u) (ord : PathOrder U univ r) (span : i + j ≤ Fintype.card V)
+    (L : Gap U r i l) (W : Gap U (reverseRank r) j w) (t : ℕ) (lo : l+w+2 ≤ t)
     (hi : t ≤ cap U (front r i) + cap U (front (reverseRank r) j))
     (far : ∀ a ∈ front r i, ∀ b ∈ front (reverseRank r) j, U a b →
       t ≤ cap U (front r (r a)) + cap U (front (reverseRank r) (reverseRank r b)) + 1) :
     ∃ D, Orients U D ∧ score D = t := by
   have rev := reverse_order sym ord
-  obtain ⟨l, L⟩ := first_gap sym loopless ord (by omega) left
-  obtain ⟨w, W⟩ := first_gap sym loopless rev (by omega) right
-  have li := L.hi
-  have wj := W.hi
-  have lk := bound _ L.cl
-  have wk := bound _ W.cl
-  rw [card_front ord l (by omega)] at lk
-  rw [card_front rev w (by omega)] at wk
   have := L.big
   have := W.big
   let a := min (t-(w+1)) (cap U (front r i))
@@ -73,5 +63,27 @@ theorem degree_split (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u 
     omega
   exact anticomplete_band U sym loopless ord (by omega) sep (al.trans am) (wr.trans bn)
     L.p3 W.p3 t ((Nat.add_le_add L.size W.size).trans (by omega)) (by omega)
+
+/-- A common upper bound k on clique size permits the two initial
+noncomplete segments to fit in a total budget of at least 2k+2. -/
+theorem degree_split (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (ord : PathOrder U univ r) (span : i + j ≤ Fintype.card V)
+    (bound : ∀ H, Clique U H → H.card ≤ k)
+    (left : ¬ Clique U (front r i)) (right : ¬ Clique U (front (reverseRank r) j))
+    (t : ℕ) (lo : 2*k+2 ≤ t)
+    (hi : t ≤ cap U (front r i) + cap U (front (reverseRank r) j))
+    (far : ∀ a ∈ front r i, ∀ b ∈ front (reverseRank r) j, U a b →
+      t ≤ cap U (front r (r a)) + cap U (front (reverseRank r) (reverseRank r b)) + 1) :
+    ∃ D, Orients U D ∧ score D = t := by
+  have rev := reverse_order sym ord
+  obtain ⟨l, L⟩ := first_gap sym loopless ord (by omega) left
+  obtain ⟨w, W⟩ := first_gap sym loopless rev (by omega) right
+  have li := L.hi
+  have wj := W.hi
+  have lk := bound _ L.cl
+  have wk := bound _ W.cl
+  rw [card_front ord l (by omega)] at lk
+  rw [card_front rev w (by omega)] at wk
+  exact degree_split_at sym loopless ord span L W t (by omega) hi far
 
 end GPInterval.Rank.Pair

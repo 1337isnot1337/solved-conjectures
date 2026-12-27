@@ -1,6 +1,6 @@
 import GPSuffixScores
 
-/-! # A sink separating two cliques -/
+/-! # A sink separating several cliques -/
 
 namespace GPInterval.Rank
 open Finset
@@ -9,10 +9,10 @@ variable {V : Type*} [Fintype V] {U : Arcs V} {H C D : Finset V} {v : V}
 
 /-- Put the neighbours of v first and v last. Each two-edge path ending
 at v begins at a neighbour, and every other one lies in a single clique. -/
-theorem two_orientation (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+private theorem cluster_orientation (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (parts : ∀ x, x ∈ H ↔ x = v ∨ x ∈ C ∨ x ∈ D)
     (cl : ∀ a ∈ C, ∀ b ∈ C, a ≠ b → U a b)
-    (dl : ∀ a ∈ D, ∀ b ∈ D, a ≠ b → U a b)
+    (dl : ∀ a ∈ D, ∀ b ∈ D, ∀ c ∈ D, U a b → U b c → a ≠ c → U a c)
     (sep : ∀ a ∈ C, ∀ b ∈ D, ¬ U a b) :
     ∃ E, Orients U E ∧ TransitiveOn E H ∧ ∀ x ∈ H, ¬ E v x := by
   classical
@@ -50,7 +50,18 @@ theorem two_orientation (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U
   by_cases h : y ∈ C
   · exact cl x (xC.mpr h) z (zC.mpr h) ne
   exact dl x ((((parts x).mp hx).resolve_left xv).resolve_left (mt xC.mp h))
-    z ((((parts z).mp hz).resolve_left zv).resolve_left (mt zC.mp h)) ne
+    y ((((parts y).mp hy).resolve_left yv).resolve_left h)
+    z ((((parts z).mp hz).resolve_left zv).resolve_left (mt zC.mp h)) ((o x y).1 xy) ((o y z).1 yz) ne
+
+/-- The special case with a single clique on each side of v. -/
+theorem two_orientation (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (parts : ∀ x, x ∈ H ↔ x = v ∨ x ∈ C ∨ x ∈ D)
+    (cl : ∀ a ∈ C, ∀ b ∈ C, a ≠ b → U a b)
+    (dl : ∀ a ∈ D, ∀ b ∈ D, a ≠ b → U a b)
+    (sep : ∀ a ∈ C, ∀ b ∈ D, ¬ U a b) :
+    ∃ E, Orients U E ∧ TransitiveOn E H ∧ ∀ x ∈ H, ¬ E v x := by
+  exact cluster_orientation sym loopless parts cl
+    (fun a ha _ _ c hc _ _ => dl a ha c hc) sep
 
 end GPInterval.Rank
 
@@ -283,22 +294,23 @@ end GPInterval.Rank
 namespace GPInterval.Rank
 open Finset
 
-/-- A sink joining two cliques, with at least one missing adjacency
-to the first clique. The complementary path may be empty. -/
-theorem two_cliques {V : Type*} [Fintype V] [DecidableEq V]
+/-- A sink joining a partially adjacent clique to a disjoint union of
+other cliques. Only the first clique is used by the sink moves and the
+final arc reversal. The complementary path may be empty. -/
+theorem cluster_cliques {V : Type*} [Fintype V] [DecidableEq V]
     {U : Arcs V} {H C D : Finset V} {v c w : V}
     (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (path : HasPath U (univ \ H)) (hv : v ∈ H)
     (parts : ∀ x, x ∈ H ↔ x = v ∨ x ∈ C ∨ x ∈ D)
     (vc : v ∉ C) (_vd : v ∉ D) (dis : Disjoint C D)
     (cl : ∀ a ∈ C, ∀ b ∈ C, a ≠ b → U a b)
-    (dl : ∀ a ∈ D, ∀ b ∈ D, a ≠ b → U a b)
+    (dl : ∀ a ∈ D, ∀ b ∈ D, ∀ c ∈ D, U a b → U b c → a ≠ c → U a c)
     (sep : ∀ a ∈ C, ∀ b ∈ D, ¬ U a b)
     (hc : c ∈ C) (miss : ¬ U v c) (adj : ∃ u ∈ C, U v u)
     (hw : w ∈ D) (vw : U v w) : ∃ E, Orients U E ∧ score E = H.card := by
   by_contra absent
   have missing : Bip.Missing U H.card := fun E o eq => absent ⟨E,o,eq⟩
-  obtain ⟨F,of',tr,sink⟩ := two_orientation sym loopless parts cl dl sep
+  obtain ⟨F,of',tr,sink⟩ := cluster_orientation sym loopless parts cl dl sep
   obtain ⟨E,st,inner,hi⟩ := Bip.start sym path of' tr
   obtain ⟨S,g,big,pair⟩ := large_selection missing st hi
   have ch : C ⊆ H := fun a ha => (parts a).mpr (.inr (.inl ha))
@@ -378,5 +390,21 @@ theorem two_cliques {V : Type*} [Fintype V] [DecidableEq V]
   have vu' : G v u := .inr ⟨rfl,rfl⟩
   exact no_chain missing sg (by omega) wh wv' vu'
     (send c hc (fun e => miss (e ▸ vu))) (apart u hu) miss (distinct c hc) (apart c hc) far
+
+/-- A sink joining two cliques, with at least one missing adjacency
+to the first clique. The complementary path may be empty. -/
+theorem two_cliques {V : Type*} [Fintype V] [DecidableEq V]
+    {U : Arcs V} {H C D : Finset V} {v c w : V}
+    (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (path : HasPath U (univ \ H)) (hv : v ∈ H)
+    (parts : ∀ x, x ∈ H ↔ x = v ∨ x ∈ C ∨ x ∈ D)
+    (vc : v ∉ C) (_vd : v ∉ D) (dis : Disjoint C D)
+    (cl : ∀ a ∈ C, ∀ b ∈ C, a ≠ b → U a b)
+    (dl : ∀ a ∈ D, ∀ b ∈ D, a ≠ b → U a b)
+    (sep : ∀ a ∈ C, ∀ b ∈ D, ¬ U a b)
+    (hc : c ∈ C) (miss : ¬ U v c) (adj : ∃ u ∈ C, U v u)
+    (hw : w ∈ D) (vw : U v w) : ∃ E, Orients U E ∧ score E = H.card := by
+  exact cluster_cliques sym loopless path hv parts vc _vd dis cl
+    (fun a ha _ _ b hb _ _ => dl a ha b hb) sep hc miss adj hw vw
 
 end GPInterval.Rank

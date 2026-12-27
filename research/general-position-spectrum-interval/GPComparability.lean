@@ -136,17 +136,20 @@ private theorem same_side (sym : ∀ u v, U u v ↔ U v u)
   exact (cluster.subset (show R ⊆ H.erase v from filter_subset _ _)).complete sym right
     x (mem_filter.mpr ⟨hx, h⟩) y (mem_filter.mpr ⟨hy, mt side.mpr h⟩) ne
 
-/-- Take C to be the clique of a specified vertex c. All remaining
-vertices apart from v are on the other side of v along the path, and
-hence also form a clique. Each clique must meet v by connectedness. -/
-private theorem decompose (sym : ∀ u v, U u v ↔ U v u)
-    (ord : PathOrder U univ r) (s : Suffix r H) (hv : v ∈ H)
-    (cluster : Cluster U (H.erase v))
+omit [Fintype V] in
+/-- In a connected set H where deleting v leaves a disjoint union
+of cliques, separate the component of c from the other components.
+If there are at least two, v has neighbours in both parts. -/
+theorem Pair.cluster_parts (sym : ∀ u v, U u v ↔ U v u)
+    (conn : ∀ A ⊆ H, A.Nonempty → A ≠ H → ∃ x ∈ A, ∃ y ∈ H, y ∉ A ∧ U x y)
+    (hv : v ∈ H)
+    (cluster : ∀ x ∈ H.erase v, ∀ y ∈ H.erase v, ∀ z ∈ H.erase v,
+      U x y → U y z → x ≠ z → U x z)
     (gap : ¬ (∀ a ∈ H.erase v, ∀ b ∈ H.erase v, a ≠ b → U a b))
     {c : V} (hc : c ∈ H.erase v) :
     ∃ C D : Finset V, (∀ x, x ∈ H ↔ x = v ∨ x ∈ C ∨ x ∈ D) ∧
       v ∉ C ∧ v ∉ D ∧ Disjoint C D ∧
-      (∀ a ∈ C, ∀ b ∈ C, a ≠ b → U a b) ∧ (∀ a ∈ D, ∀ b ∈ D, a ≠ b → U a b) ∧
+      (∀ a ∈ C, ∀ b ∈ C, a ≠ b → U a b) ∧
       (∀ a ∈ C, ∀ b ∈ D, ¬ U a b) ∧ c ∈ C ∧ (∃ u ∈ C, U v u) ∧ (∃ w ∈ D, U v w) := by
   classical
   let C := (H.erase v).filter fun x => x = c ∨ U x c
@@ -179,31 +182,49 @@ private theorem decompose (sym : ∀ u v, U u v ↔ U v u)
     rcases (mem_filter.mp hx).2 with eq | xc
     · exact eq ▸ yx
     exact cluster y (subD hy) x (subC hx) c hc yx xc ne
-  have other (x : V) (hx : x ∈ D) : ¬ (r x < r v ↔ r c < r v) := by
-    intro same
-    exact far x hx (.inr (same_side sym ord s hv cluster x (subD hx) c hc same
-      (fun eq => far x hx (.inl eq))))
-  have dl (x : V) (hx : x ∈ D) (y : V) (hy : y ∈ D) : x ≠ y → U x y := by
-    apply same_side sym ord s hv cluster x (subD hx) y (subD hy)
-    have := other x hx
-    have := other y hy
-    omega
   have nonempty : D.Nonempty := by
     by_contra empty
     have all (x : V) (hx : x ∈ H.erase v) : x ∈ C :=
       by_contra fun h => empty ⟨x, mem_sdiff.mpr ⟨hx, h⟩⟩
     exact gap (fun x hx y hy => cl x (all x hx) y (all y hy))
   refine ⟨C, D, parts, vc, vd, disjoint_left.mpr (fun _ h g => (mem_sdiff.mp g).2 h),
-    cl, dl, sep, cC, ?_, ?_⟩
-  · obtain ⟨x, hx, y, hy, out, xy⟩ := path_connected sym (s.path ord) C
+    cl, sep, cC, ?_, ?_⟩
+  · obtain ⟨x, hx, y, hy, out, xy⟩ := conn C
       (subC.trans (erase_subset _ _)) ⟨c, cC⟩ (fun eq => vc (eq.symm ▸ hv))
     have eq := ((parts y).mp hy).resolve_right fun h => sep x hx y (h.resolve_left out) xy
     exact ⟨x, hx, eq ▸ (sym x y).mp xy⟩
-  · obtain ⟨x, hx, y, hy, out, xy⟩ := path_connected sym (s.path ord) D
+  · obtain ⟨x, hx, y, hy, out, xy⟩ := conn D
       (subD.trans (erase_subset _ _)) nonempty (fun eq => vd (eq.symm ▸ hv))
     have eq := ((parts y).mp hy).resolve_right fun h =>
       sep y (h.resolve_right out) x hx ((sym x y).mp xy)
     exact ⟨x, hx, eq ▸ (sym x y).mp xy⟩
+
+/-- Take C to be the clique of a specified vertex c. All remaining
+vertices apart from v are on the other side of v along the path, and
+hence also form a clique. Each clique must meet v by connectedness. -/
+private theorem decompose (sym : ∀ u v, U u v ↔ U v u)
+    (ord : PathOrder U univ r) (s : Suffix r H) (hv : v ∈ H)
+    (cluster : Cluster U (H.erase v))
+    (gap : ¬ (∀ a ∈ H.erase v, ∀ b ∈ H.erase v, a ≠ b → U a b))
+    {c : V} (hc : c ∈ H.erase v) :
+    ∃ C D : Finset V, (∀ x, x ∈ H ↔ x = v ∨ x ∈ C ∨ x ∈ D) ∧
+      v ∉ C ∧ v ∉ D ∧ Disjoint C D ∧
+      (∀ a ∈ C, ∀ b ∈ C, a ≠ b → U a b) ∧ (∀ a ∈ D, ∀ b ∈ D, a ≠ b → U a b) ∧
+      (∀ a ∈ C, ∀ b ∈ D, ¬ U a b) ∧ c ∈ C ∧ (∃ u ∈ C, U v u) ∧ (∃ w ∈ D, U v w) := by
+  obtain ⟨C, D, parts, vc, vd, dis, cl, sep, cC, first, second⟩ :=
+    Pair.cluster_parts sym (path_connected sym (s.path ord)) hv cluster gap hc
+  refine ⟨C, D, parts, vc, vd, dis, cl, ?_, sep, cC, first, second⟩
+  have subD : D ⊆ H.erase v := fun x hx => mem_erase.mpr
+    ⟨fun eq => vd (eq ▸ hx), (parts x).mpr (.inr (.inr hx))⟩
+  have other (x : V) (hx : x ∈ D) : ¬ (r x < r v ↔ r c < r v) := by
+    intro same
+    exact sep c cC x hx (same_side sym ord s hv cluster c hc x (subD hx) same.symm
+      (fun eq => disjoint_left.mp dis cC (eq.symm ▸ hx)))
+  intro x hx y hy
+  apply same_side sym ord s hv cluster x (subD hx) y (subD hy)
+  have := other x hx
+  have := other y hy
+  omega
 
 /-- Handle a vertex meeting all induced three-vertex paths. A clique
 after deleting v, or a universal v, allows the shorter suffix. In the
@@ -237,32 +258,23 @@ private theorem common_vertex_score (sym : ∀ u v, U u v ↔ U v u)
     decompose sym ord s hv cluster cl (mem_erase.mpr ⟨cv, hc⟩)
   exact two_cliques sym loopless (s.before ord) hv parts vc vd dis clC clD sep cC miss adj hw vw
 
-/-- The extremal selected set omits at most one suffix vertex. Put every
-remaining edge in the prescribed order, in particular the two arcs of a
-directed induced path avoiding the possible omission. -/
-private theorem no_common_score (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
-    (ord : PathOrder U univ r) (s : Suffix r H) (big : 5 ≤ H.card)
-    (o : Orients U D) (trans : TransitiveOn D H)
-    (no : ¬ ∃ v ∈ H, Cluster U (H.erase v)) :
+/-- Every possible single omission still leaves a forward induced
+three-vertex path. Such an order forces the exact terminal score. -/
+theorem Pair.ordered_terminal (sym : ∀ u v, U u v ↔ U v u)
+    (path : HasPath U (univ \ H)) (ne : H.Nonempty)
+    (tr : ∃ D, Orients U D ∧ TransitiveOn D H)
+    (q : V → ℕ) (inj : ∀ u ∈ H, ∀ v ∈ H, q u = q v → u = v)
+    (ordered : ∀ x ∈ H, ∃ a ∈ H, ∃ b ∈ H, ∃ c ∈ H, U a b ∧ U b c ∧ ¬ U a c ∧
+      a ≠ x ∧ b ≠ x ∧ c ≠ x ∧ q a < q b ∧ q b < q c) :
     ∃ E, Orients U E ∧ score E = H.card := by
-  have avoid (x : V) (hx : x ∈ H) :
-      ∃ a ∈ H, ∃ b ∈ H, ∃ c ∈ H, U a b ∧ U b c ∧ a ≠ c ∧
-        ¬ U a c ∧ a ≠ x ∧ b ≠ x ∧ c ≠ x := by
-    have h : ¬ Cluster U (H.erase x) := fun e => no ⟨x, hx, e⟩
-    unfold Cluster at h
-    push Not at h
-    obtain ⟨a, ha, b, hb, c, hc, ab, bc, ac, gap⟩ := h
-    exact ⟨a, mem_of_mem_erase ha, b, mem_of_mem_erase hb, c, mem_of_mem_erase hc,
-      ab, bc, ac, gap, ne_of_mem_erase ha, ne_of_mem_erase hb, ne_of_mem_erase hc⟩
-  obtain ⟨q, inj, ordered⟩ :=
-    path_order sym loopless big (path_connected sym (s.path ord)) avoid
-  obtain ⟨E, state, _, hi⟩ := Bip.start sym (s.before ord) o trans
+  obtain ⟨D, o, trans⟩ := tr
+  obtain ⟨E, state, _, hi⟩ := Bip.start sym path o trans
   by_contra missing
   obtain ⟨S, sub, F, ofF, tr, fwd, size⟩ :=
     selected_order U sym H q inj state hi (fun G og eq => missing ⟨G, og, eq⟩)
   have omitOne : ∃ x ∈ H, ∀ y ∈ H, y ≠ x → y ∈ S := by
     by_cases full : S = H
-    · obtain ⟨x, hx⟩ := card_pos.mp (show 0 < H.card by omega)
+    · obtain ⟨x, hx⟩ := ne
       exact ⟨x, hx, fun _ h _ => full.symm ▸ h⟩
     obtain ⟨x, hx, out⟩ := (ssubset_iff_of_subset sub).mp
       (show S ⊂ H from ⟨sub, fun e => full (Subset.antisymm sub e)⟩)
@@ -279,6 +291,25 @@ private theorem no_common_score (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀
   have fab := ((ofF a b).2.2 ab).resolve_right (fun h => lt_asymm f (fwd b sb a sa h))
   have fbc := ((ofF b c).2.2 bc).resolve_right (fun h => lt_asymm g (fwd c sc b sb h))
   exact gap ((ofF a c).1 (tr a sa b sb c sc fab fbc))
+
+private theorem no_common_score (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (ord : PathOrder U univ r) (s : Suffix r H) (big : 5 ≤ H.card)
+    (o : Orients U D) (trans : TransitiveOn D H)
+    (no : ¬ ∃ v ∈ H, Cluster U (H.erase v)) :
+    ∃ E, Orients U E ∧ score E = H.card := by
+  have avoid (x : V) (hx : x ∈ H) :
+      ∃ a ∈ H, ∃ b ∈ H, ∃ c ∈ H, U a b ∧ U b c ∧ a ≠ c ∧
+        ¬ U a c ∧ a ≠ x ∧ b ≠ x ∧ c ≠ x := by
+    have h : ¬ Cluster U (H.erase x) := fun e => no ⟨x, hx, e⟩
+    unfold Cluster at h
+    push Not at h
+    obtain ⟨a, ha, b, hb, c, hc, ab, bc, ac, gap⟩ := h
+    exact ⟨a, mem_of_mem_erase ha, b, mem_of_mem_erase hb, c, mem_of_mem_erase hc,
+      ab, bc, ac, gap, ne_of_mem_erase ha, ne_of_mem_erase hb, ne_of_mem_erase hc⟩
+  obtain ⟨q, inj, ordered⟩ :=
+    path_order sym loopless big (path_connected sym (s.path ord)) avoid
+  exact Pair.ordered_terminal sym (s.before ord) (card_pos.mp (by omega))
+    ⟨D, o, trans⟩ q inj ordered
 
 /-- A noncomplete connected suffix of order at most three is an induced
 three-vertex path. Its middle vertex is universal. -/

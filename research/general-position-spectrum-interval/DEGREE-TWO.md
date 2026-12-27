@@ -1,14 +1,16 @@
-# A degree-two vertex on a Hamilton path
+# Full spectra for traceable graphs with a degree-two vertex
 
-**Theorem.** Let $`G`$ be a finite simple graph with a Hamilton path and a vertex of degree two. If every clique has order at most $`k`$, then every integer from $`3k+2`$ through $`c(G)`$ is the general position number of an orientation of $`G`$. Here $`c(S)`$ is the largest order of a transitively orientable induced subgraph of $`G[S]`$, and $`c(G)=c(V(G))`$.
+**Theorem.** Let $`G`$ be a finite simple graph with a Hamilton path and a vertex of degree two. Its spectrum of general position numbers over all orientations is exactly $`[2,c(G)]\cap\mathbb Z`$, where $`c(S)`$ is the largest order of a transitively orientable induced subgraph of $`G[S]`$ and $`c(G)=c(V(G))`$.
 
-**Corollary.** If $`G`$ is triangle-free, the spectrum is exactly $`[2,c(G)]`$. Indeed $`k=2`$ gives every score from eight to the maximum. A [direct argument](#scores-five-through-seven-without-enumeration) completes the interval. The graph may contain five-cycles. The [example below](#an-example-outside-the-separating-pair-positions) has unbounded maximum degree and requires an unbounded number of deletions to become bipartite.
+The theorem allows triangles, including one through the degree-two vertex. The [examples below](#an-example-outside-the-separating-pair-positions) have no Hamilton cycle. In every Hamilton path their unique separating pair consists of two nonconsecutive internal vertices. The [proof in Lean](GPDegreeFull.lean) covers the entire interval.
 
-This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran, Di Stefano, Erskine, Haritha, Thomas and Tuite, Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25). We use their [Theorem 4.4 and Lemma 4.9](https://arxiv.org/html/2604.15909v1#S4) for the maximum and the Hamilton path orientation. The [Hamilton cycle result](ENDPOINT-CUT.md) covers the degree-two case with triangles when a spanning cycle is available. Here only a spanning path is required, and triangles are allowed in the upper interval.
+This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran, Di Stefano, Erskine, Haritha, Thomas and Tuite, Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25). We use their [Theorem 4.4 and Lemma 4.9](https://arxiv.org/html/2604.15909v1#S4) for the maximum and the Hamilton path orientation. The case of an arbitrary separating pair in a traceable graph remains outside this argument.
+
+The main step is to follow a path from one neighbour of the degree-two vertex until the vertices left over have capacity equal to a prescribed score. A missing score would force a particularly simple structure on those vertices. We first establish the ordering and orientation facts used to analyze that structure. [Shorter proofs](DEGREE-TWO-SHORT.md) are available for an upper interval in terms of the clique number and for the triangle-free case.
 
 ## Two facts about orders
 
-A set is in general position if each directed geodesic meets it in at most two vertices. The **score** is the largest size of such a set. Every general position set induces a transitive orientation, since a two-edge directed path lacking a forward shortcut is geodesic. Conversely a transitive set with all its boundary edges pointing outward is in general position. Thus $`c(G)`$ is the maximum score. Capacity increases by at most one when adding a vertex. Restricting a transitive orientation to each side of a partition gives $`c(C\cup D)\le c(C)+c(D)`$.
+Throughout, a union of disjoint cliques means that there are no edges between the cliques. A set is in general position if each directed geodesic meets it in at most two vertices. The **score** is the largest size of such a set. Every general position set induces a transitive orientation, since a two-edge directed path lacking a forward shortcut is geodesic. Conversely a transitive set with all its boundary edges pointing outward is in general position. Thus $`c(G)`$ is the maximum score. Capacity increases by at most one when adding a vertex. Restricting a transitive orientation to each side of a partition gives $`c(C\cup D)\le c(C)+c(D)`$.
 
 We use the [missing-score argument](BRIDGE.md#using-a-missing-score). Suppose all boundary edges point into a set $`H`$ and some orientation of this cut scores at least $`t`$. If $`t`$ is missing, for any order of $`H`$ we can find an orientation of the same cut with score above $`t`$ and a maximum set whose selected edges in $`H`$ all point forward. Indeed, making a selected vertex a sink drops the score by at most one, so it preserves the strict threshold. Maximizing a weight in which forward edges of earlier rank dominate those of later rank forces the desired order. The bound on the drop also holds for making a selected vertex a source, by reversing all arcs.
 
@@ -32,55 +34,86 @@ Orient the path on $`A`$ forward with its chords backward, and direct the bounda
 
 Make $`x`$ a source, retaining score at least $`t`$. The only edge from $`x`$ into $`A`$ now points to its first vertex $`p`$, so the path $`x,A`$ is geodesic. The entire boundary points into $`B`$. Force the order of $`B`$ again. A score above $`t`$ would now be at most $`2+(t-2)=t`$, a contradiction.
 
-## Following a path from one neighbour
+## Orientation lemmas for terminal sets
 
-Fix a target $`3k+2\le t<c(G)`$. Let $`P`$ be a path starting at $`p`$ which avoids $`x`$ and meets $`q`$ only at its last position, if at all. Suppose the vertices outside $`P`$ and $`x`$ are partitioned into two sets $`C,D`$, each supporting a spanning path. Either may be empty. We claim the score $`t`$ occurs whenever
+Call $`H`$ a **terminal set** if its complement has a spanning path or is empty. In the cut orientation direct this path forward with chords backward, and direct the boundary into $`H`$. At most two vertices off $`H`$ can be selected. In particular, the union of an initial and a disjoint final segment of a Hamilton path is terminal, since the intervening vertices form a path.
+
+Suppose $`H`$ admits a transitive orientation. This gives a cut orientation of score at least $`|H|`$. If $`|H|`$ is missing, impose any order on $`H`$ by the [missing-score argument](BRIDGE.md#using-a-missing-score). A maximum set in the resulting orientation omits at most one vertex of $`H`$. Thus **an order directing induced three-vertex paths with empty common intersection suffices to attain $`|H|`$**. Each such path needs an omission, as its three vertices cannot all be selected with both edges pointing forward.
+
+Similarly, if $`H`$ contains an induced three-vertex path and a cut orientation scores at least $`|H|+1`$, then the score $`|H|+1`$ occurs. Missing it would force all of $`H`$ to be selected, impossible after imposing the order of that path.
+
+**Adding one vertex.** Suppose $`H`$ contains an induced three-vertex path, its complement is nonempty, and deleting $`v\in H`$ leaves disjoint cliques, each wholly adjacent or wholly nonadjacent to $`v`$. Then $`|H|+1`$ occurs.
+
+Use the [first-entry argument](COMPARABILITY.md). If $`v`$ has a neighbour outside $`H`$, choose one as $`z`$ and make $`v`$ a sink within $`H`$. Otherwise choose any $`z`$ outside and make $`v`$ a source within $`H`$. For $`u\in H`$, let $`f(u)`$ be the shortest distance from $`z`$ to $`u`$ first entering $`H`$ at $`u`$, or infinity if no such path exists. In the two cases $`f(v)`$ is respectively one or infinity. Order each clique by nonincreasing $`f`$. This gives a transitive orientation with $`f`$ nonincreasing along every arc inside $`H`$. Any path from $`z`$ to $`u`$ that enters at $`w\ne u`$ has length at least $`f(w)+1>f(u)`$. Thus $`H\cup\{z\}`$ is in general position and the preceding paragraph applies.
+
+**Several cliques.** Suppose deleting $`v`$ from $`H`$ leaves disjoint cliques. One of them, $`C`$, contains a neighbour $`u`$ and a non-neighbour $`c`$ of $`v`$. Another contains a neighbour $`w`$ of $`v`$. Then $`|H|`$ occurs.
+
+Extend the [two-clique proof](GPTwoCliques.lean). Make $`v`$ a sink and linearly order each clique with neighbours of $`v`$ first. The orientation on $`H`$ is transitive. Suppose $`|H|`$ is missing. Every maximum set omits at most one vertex of $`H`$, also after making a selected vertex of $`H`$ a sink, since this drops the score by at most one.
+
+If $`u`$ is selected, make it a sink. The directed path $`w,v,u`$ needs an omission, so $`c`$ must now be selected. Make $`c`$ a sink. Now $`w,v,u,c`$ is geodesic, since every route from $`w`$ to $`C`$ uses $`v`$, which misses $`c`$, and no path leaves $`H`$. This needs two omissions.
+
+Consequently all neighbours of $`v`$ in $`C`$ were omitted from the original maximum set. Hence $`u`$ is unique and $`v`$ was selected. Reverse only $`u\to v`$. The same geodesic $`w,v,u,c`$ now bounds the score by $`|H|`$. For equality, the old set has size $`|H|+1`$ since it omits $`u`$ and uses at most two vertices outside $`H`$. Removing $`v`$ leaves a set in general position in the new orientation. A new geodesic violating this must use $`v\to u`$, since the old sink $`v`$ could not occur in a shorter old path between retained vertices. From $`u`$ the path goes directly to its endpoint in $`C`$, so any internal retained vertex occurs before $`v`$. The prefix ending at $`v`$ was shortest in the old orientation. Any shorter route using $`u\to v`$ would reach $`u`$ earlier, and any other shorter route would still exist. This contradicts old general position.
+
+**Connected terminal sets.** Let $`H`$ be connected, transitively orientable and of order at least five. If $`H`$ has no universal vertex and deleting any one vertex leaves a noncomplete graph, then $`|H|`$ occurs. Indeed, if the induced three-vertex paths have no common vertex, the [ordering lemma](COMPARABILITY.md#ordering-induced-three-vertex-paths) gives an order directing such paths with empty common intersection. Otherwise deleting a common vertex $`v`$ leaves disjoint cliques. There are at least two, and connectivity makes $`v`$ meet each. Since $`v`$ is not universal, the several-clique argument applies.
+
+## What a missing score forces
+
+Every pair of vertices is in general position. The [comparability suffix theorem](COMPARABILITY.md) gives all scores through the smaller of four and the order $`n`$. The maximum occurs, so suppose a target $`5\le t<c(G)`$ is missing.
+
+We can assume the degree-two vertex $`x`$ is internal to the Hamilton path. If it is an endpoint, read the path from there. For the order $`x,p,M,q,F`$ start with the reverse of $`M`$, then continue with $`p,x,q,F`$. This also works for empty $`M`$. Write the resulting path as $`L,x,W`$, with $`p`$ last in $`L`$ and $`q`$ first in $`W`$. Read each side from its outer endpoint towards $`x`$, with ranks starting at zero.
+
+Write $`C+a=C\cup\{a\}`$ and $`C-v=C\setminus\{v\}`$. A clique $`C`$ with two extra vertices $`y,a`$ admits a transitive orientation with $`a`$ a sink. In the [six-block construction](GPPairClique.lean), take the common neighbours in $`C`$, then $`y`$, neighbours of $`a`$ alone, $`a`$, neighbours of neither, and neighbours of $`y`$ alone. Order within each block arbitrarily and direct all edges forward. The clique vertices preceding $`y`$ see both extra vertices, and those reached directly from $`y`$ are all in the last block. The neighbours of $`a`$ in $`C`$ form an initial segment of $`C`$. Thus every directed two-step path has a forward shortcut. In particular, **each outer clique has length at most $`t-3`$**, since a clique of order $`t-2`$ at either end with the next two vertices would give $`t`$ by the suffix theorem.
+
+Take a nonempty initial segment $`A`$ of a path starting at $`p`$ that avoids $`x,q`$, and suppose $`c(V(G)\setminus A)=t`$. Write $`B=V(G)\setminus(A\cup\{x\})`$. By the [degree-two argument](#moving-a-degree-two-vertex-onto-a-geodesic), $`B`$ contains no induced three-vertex path. Thus it consists of disjoint cliques. The set $`B+x`$ is transitively orientable, since we can order each clique and make $`q`$ a sink. In particular $`|B|=t-1`$.
+
+**One further step.** Suppose the last vertex of $`A`$ sees some $`v\in B-\{q\}`$ and $`q`$ still has a neighbour $`w`$ in $`B-\{v\}`$. Append $`v`$ to the path on $`A`$. Then $`H=(B-\{v\})+x`$ is terminal, has order $`t-1`$ and contains the induced path $`x,q,w`$. Deleting $`q`$ from $`H`$ leaves disjoint cliques, each wholly adjacent or wholly nonadjacent to $`q`$. The adding-one-vertex argument gives $`t`$, a contradiction.
+
+If an entire side, say $`W`$, is complete, remove $`L`$ starting at $`p`$ in reverse order. The final capacity is at most $`|W|+1\le t-2`$. Each step lowers capacity by at most one, so stop at $`t`$. The resulting $`B`$ consists of $`W`$ and the unused initial segment of $`L`$, both cliques. Each has at least two vertices since $`|B|=t-1`$ and each outer clique has order at most $`t-3`$. We can take one further step along $`L`$ and $`q`$ retains a neighbour in $`W`$, a contradiction. Hence both sides are noncomplete.
+
+## Excluding crossing edges of small exterior capacity
+
+For $`a\in L`$ and $`b\in W`$ let $`C,D`$ be their respective strict outer prefixes. Call the edge $`ab`$ **admissible** if
 
 ```math
 c(C)+c(D)+2\le t.
 ```
 
-Remove vertices of $`P`$ successively from the start, stopping before $`q`$ if present. The final residual capacity is at most $`c(C)+c(D)+2`$, allowing for $`x,q`$. Since each step decreases capacity by at most one, some nonempty removed prefix $`A`$ leaves capacity exactly $`t`$.
+In particular an edge whose two ranks sum to at most $`t-2`$ is admissible. For any admissible edge follow the [detour](GPDegreeDetour.lean) from $`p`$ back to $`a`$, across to $`b`$ and on to $`q`$. Removing it from the start up to but excluding $`q`$ leaves capacity at most $`c(C)+c(D)+2\le t`$. Stop when the capacity first reaches $`t`$.
 
-The remaining vertices other than $`x`$ consist of $`C,D`$ and the unused suffix of $`P`$. If they contained no induced three-vertex path, each of these three sets would be a clique, since a connected noncomplete graph contains such a path. The remaining capacity including $`x`$ would then be at most $`3k+1`$. Hence the preceding argument applies.
-
-## Choosing between a crossing edge and two ends
-
-We may assume $`x`$ is internal to the Hamilton path. If it is an endpoint, read the path from that endpoint. For a path $`x,p,M,q,F`$ use the order $`M`$ reversed, then $`p,x,q,F`$. This works also when $`M`$ is empty.
-
-Write the path as $`L,x,W`$ with $`p`$ last in $`L`$ and $`q`$ first in $`W`$. The maximum score already occurs, so take $`3k+2\le t<c(G)`$. In particular $`t\le c(L)+c(W)`$. If $`W`$ is a clique, use $`L`$ in reverse for $`P`$, with $`C=\varnothing`$ and $`D=W`$. The previous bound holds since $`c(W)\le k`$. The other clique case follows by symmetry.
-
-Read each side from its outer end toward $`x`$. For $`a\in L`$ and $`b\in W`$ let $`C_a,D_b`$ be their respective strict prefixes in these orders. Suppose some edge $`ab`$ satisfies
+The resulting $`B`$ consists of $`C,D`$ and the unused suffix of the detour ending at $`q`$. Each nonempty segment is connected, hence a clique. The unused suffix has one or two vertices. With at least three we could take one further step and leave $`q`$ a neighbour. Thus $`C,D`$ are cliques of orders $`i,j`$ satisfying
 
 ```math
-c(C_a)+c(D_b)+2\le t.
+i+j=t-2\quad\text{or}\quad i+j=t-3.
 ```
-Use the path from $`p`$ back to $`a`$, then across to $`b`$ and back to $`q`$ along the other side. The two sets left over apart from $`x`$ are exactly $`C_a,D_b`$. The previous construction gives $`t`$.
 
-Otherwise let $`a_0,b_0`$ be the orders of the shortest noncomplete prefixes on the two sides. Each is a clique plus one vertex and has order at most $`k+1`$. Each admits a transitive orientation by making the extra vertex a source and ordering the clique with its non-neighbours first. Thus
+These conclusions apply to **every admissible edge in every such Hamilton order**. If any exist, minimize $`i+j`$ over all of them. There are no edges from $`C`$ to $`D+b`$ or from $`D`$ to $`a`$, since each would be admissible with a smaller rank sum.
 
-```math
-a_0+b_0\le 2k+2\le t\le c(L)+c(W).
-```
-Write $`t=i+j`$ with $`a_0\le i\le c(L)`$ and $`b_0\le j\le c(W)`$. Take the shortest prefixes reaching these respective capacities. They have capacities exactly $`i,j`$, and each contains an induced three-vertex path. Any edge $`ab`$ between them would have $`c(C_a)\le i-1`$ and $`c(D_b)\le j-1`$, contrary to the absence of the crossing edge above. The [anticomplete ends argument](ANTICOMPLETE.md#splitting-the-target-between-the-ends) now gives $`t`$.
+**Case 1.** Suppose $`i+j=t-2`$. Both orders are positive by the outer clique bound. Take $`H=(C+a)\cup(D+b)`$, of size $`t`$ with only the bridge $`ab`$ between the two pieces. It is terminal and connected. Make $`a`$ a source and $`b`$ a sink within $`H`$, ordering $`C`$ with neighbours of $`a`$ last and $`D`$ with neighbours of $`b`$ first. This is transitive. No vertex is universal. For $`c_0\in C`$ and $`d_0\in D`$ the disjoint pairs $`a,d_0`$ and $`b,c_0`$ are nonedges, so deleting one vertex cannot leave a clique. The connected terminal criterion gives $`t`$.
 
-## Scores five through seven without enumeration
+In the next two cases $`i+j=t-3`$. Write $`y`$ for the next vertex after $`a`$ towards $`x`$, possibly $`x`$ itself. Take $`H=(C+a+y)\cup(D+b)`$ of size $`t`$. The path segments and $`ab`$ make $`H`$ connected.
 
-Assume now that $`G`$ is triangle-free. The bound $`k=2`$ handles scores from eight upward. The [comparability argument](COMPARABILITY.md) handles scores up to four, so take $`5\le t\le 7`$ with $`t<c(G)`$. Continue to write the path as $`L,x,W`$ with $`|L|=i`$ and $`|W|=j`$. Write $`n=i+j+1`$. Both sides are numbered from zero, starting at their outer ends.
+**Case 2.** Suppose $`C+a`$ is noncomplete, reversing the path first if only $`D+b`$ is noncomplete. There is no edge from $`y`$ to $`D+b`$. Indeed, if $`y\in L`$ then any such edge would be admissible since $`c(C+a)\le i+1`$ and its other strict prefix has order at most $`j`$. But $`C+a`$ would then have to be a clique. If $`y=x`$, only $`q`$ could be adjacent across, and $`q\notin D+b`$ since otherwise $`a=p,b=q`$ would give $`n=i+j+3=t`$.
 
-**Short detour.** Suppose an edge joins rank $`a`$ on the left to rank $`b`$ on the right and $`a+b\le t-4`$. Take the path $`P`$ from $`p`$ to $`q`$ via that edge as above. It leaves end segments of sizes $`a,b`$. Removing a prefix of $`P`$ up to but excluding $`q`$ leaves at most $`a+b+2\le t`$ vertices. Stop when the remaining capacity first reaches $`t`$. If the vertices remaining apart from $`x`$ contain no induced three-vertex path, the unused suffix of $`P`$ is a clique of size at most two. Even including $`x`$, at most $`a+b+3<t`$ vertices remain, a contradiction. Thus the [degree-two argument](#moving-a-degree-two-vertex-onto-a-geodesic) gives $`t`$.
+Orient $`C+a+y`$ transitively with $`a`$ a source by reversing the six-block construction. Orient $`D+b`$ transitively with $`b`$ a sink. The arc $`a\to b`$ combines these transitively. No vertex is universal, since $`a`$ misses a member of $`C`$ and $`ab`$ is the only crossing. For $`j>0`$ the two disjoint nonedges from Case 1 still work. For $`j=0`$, the only neighbour of $`b`$ in $`H`$ is $`a`$, and deleting $`b`$ leaves the noncomplete $`C+a`$ inside the remainder. Again the connected terminal criterion gives $`t`$.
 
-**Six and seven.** Reverse the path if needed so $`i\ge t-3`$, possible since $`i+j=n-1\ge t`$. If $`j\le2`$, follow $`L`$ in reverse from $`p`$, leaving only $`W`$ and $`x`$ when finished. At the step of capacity $`t`$ the absence of an induced three-vertex path off $`x`$ would give at most two vertices in each of $`W`$ and the unused path suffix. This leaves at most five vertices including $`x`$, which again suffices for a contradiction.
+**Case 3.** Suppose $`C+a`$ and $`D+b`$ are complete. Both $`i,j`$ are positive by the outer clique bound. Now $`y`$ has no neighbour in $`C`$. Otherwise begin at $`a`$, traverse $`C`$ ending at that neighbour, then continue with $`y`$ and the remaining path. This preserves $`p,x,q`$, since $`y`$ cannot be $`x`$ in this case. The same edge $`ab`$ would now have smaller rank sum.
 
-Now take the first $`m=t-3`$ vertices of $`L`$ and the first three of $`W`$ in the two outer orders. Let $`H`$ be their union. Each segment is bipartite by position parity, since it has at most four vertices and a chord spanning two steps would give a triangle. Unless a short detour applies, the edges between the segments have rank sums at least $`m`$ and at most $`m+1`$. Sum $`m+1`$ occurs only at $`(m-1,2)`$. Either edge of sum $`m`$ would form a triangle with that edge and one path step. Consequently all edges between the segments have the same rank sum. Interchanging the colours on one side if necessary makes $`H`$ bipartite.
+The edges from $`y`$ to $`D+b`$ may be arbitrary. Make $`a`$ a source, $`b`$ a sink, and direct every edge from $`D`$ to $`y`$. Linearly order $`D`$ with neighbours of $`y`$ first, and $`C`$ in any linear order. This is transitive. A two-step path through $`y`$ can only go to $`b`$ from $`a`$ or $`D`$, all adjacent to $`b`$. No vertex is universal and the two disjoint nonedges still work. Thus $`t`$ occurs, excluding the last case.
 
-This suffices more generally whenever two disjoint end segments of size at least three each have bipartite union $`H`$ of size $`t`$. Orient the intervening path as a geodesic, direct boundary edges into $`H`$, and orient $`H`$ transitively using its bipartition. This gives score at least $`t`$. If $`t`$ were missing, force the Hamilton order on $`H`$ by the [missing-score argument](BRIDGE.md#using-a-missing-score). A maximum set would have at least $`t-1`$ vertices of $`H`$, since at most two lie on the intervening path. But each of the first and last triples of the Hamilton order requires an omission. Selecting all three vertices of either triple would force a directed two-edge path with no shortcut.
+## The remaining two ends
 
-**Five.** For $`c(G)=6`$ use the [score below the maximum](BRIDGE.md#one-below-the-maximum) since $`p,x,q`$ form an induced path. If $`c(G)\ge7`$ and $`n\le7`$, the entire graph is a comparability graph. We can therefore assume $`n\ge8`$ and reverse if needed to have $`i\ge4`$. Write the path as $`v_0,\ldots,v_{n-1}`$. If $`v_0v_4`$ is absent then the first five vertices are bipartite by rank parity, so apply the [comparability suffix theorem](COMPARABILITY.md) to the reversed path. Hence assume that edge exists. This gives $`i\ge5`$ since $`i=4`$ would make $`v_0`$ a third neighbour of $`x`$.
+We have proved that no admissible edge exists in any of the Hamilton orders under consideration. Let $`\ell,w`$ be the lengths of the longest outer cliques on the two sides of one such order.
 
-If $`v_{n-1}`$ misses $`v_0,v_1,v_2`$, let $`H`$ consist of those four vertices. It induces a three-vertex path and an isolated vertex. Orient the intervening path as a geodesic and the boundary into $`H`$. If $`v_1`$ has a neighbour $`z`$ on the intervening path, make $`v_1`$ a sink within $`H`$. Otherwise take any such path vertex $`z`$ and make $`v_1`$ a source within $`H`$. In both cases $`H\cup\{z\}`$ is in general position. In the first case a path from $`z`$ through another selected vertex to $`v_1`$ has a direct shortcut. In the second case $`v_1`$ is unreachable from $`z`$. If five were missing, forcing Hamilton order on $`H`$ would require all four vertices to be selected, impossible for the first triple.
+If $`\ell+w+2\le t`$, split the target between the two ends. Each side has capacity at least the order of its first noncomplete prefix, respectively $`\ell+1,w+1`$, since a clique plus one vertex admits a transitive orientation. Also $`t\le c(L)+c(W)`$ because $`c(G)\le1+c(L)+c(W)`$. Write $`t=i+j`$ with $`\ell+1\le i\le c(L)`$ and $`w+1\le j\le c(W)`$. The shortest prefixes reaching capacities $`i,j`$ are anticomplete. An edge between them would have preceding capacities summing to at most $`t-2`$. Both prefixes contain an induced three-vertex path, so the [anticomplete ends argument](ANTICOMPLETE.md#splitting-the-target-between-the-ends) gives $`t`$.
 
-An edge from $`v_{n-1}`$ to $`v_0`$ or $`v_1`$ gives a short detour. The remaining possibility is an edge to $`v_2`$. Replace the first four vertices by $`v_3,v_2,v_1,v_0`$, using the edge $`v_0v_4`$ to continue. Since $`i\ge5`$, this preserves $`p,x,q`$. Now $`v_2`$ has rank one and gives a short detour as well.
+Otherwise let $`C`$ be the initial clique of order $`\ell`$, followed by $`a,y`$ towards $`x`$. Here $`a\in L`$ since $`L`$ is noncomplete, and $`y`$ may be $`x`$. Take the outer clique $`D`$ of $`W`$ of size $`t-\ell-2`$, which lies between one and $`w`$. It excludes $`q`$ since $`W`$ is noncomplete. There is no edge between $`C+a+y`$ and $`D`$ by the rank sum bound, also when $`y=x`$ since its only neighbour in $`W`$ is $`q`$. Put $`N=N(a)\cap C`$, a nonempty proper subset of $`C`$.
+
+* If $`N=\{v\}`$, take $`H=(C+a)\cup D`$, of order $`t-1`$. The vertices $`a,v`$ and any member of $`C-v`$ induce a path. Deleting $`v`$ leaves cliques, each fully adjacent or nonadjacent to $`v`$. The adding-one-vertex argument gives $`t`$.
+* If $`y`$ has no neighbour in $`C`$, take $`H=(C+a+y)\cup D`$ of size $`t`$. Apply the several-clique result with $`v=a`$, the partially adjacent clique $`C`$ and the neighbour $`y`$ in another component of $`H-a`$.
+* Otherwise $`|N|\ge2`$. Fix $`z\in C\setminus N`$. If $`y`$ has a neighbour $`h\in C`$ distinct from $`z`$, choose $`u\in N`$ distinct from $`h`$. Begin the path with $`a,u,z`$, traverse the rest of $`C`$ ending at $`h`$, then continue with $`y`$. This preserves the two steps at $`x`$, since $`y`$ cannot be $`x`$. The initial clique now has length two and $`z`$ has a unique neighbour in it. On this new path either the capacity split works or the first bullet applies.
+* It remains that $`y`$ sees exactly $`z`$ in $`C`$. Choose distinct $`u,v\in N`$. In $`H=(C+a+y)\cup D`$ of size $`t`$, a transitive orientation exists by the six-block construction and the separate clique $`D`$. In the order $`y,a,v,z,u`$ the induced paths $`y,a,v`$ and $`y,z,u`$ and $`a,v,z`$ all point forward. Their common intersection is empty. Append all remaining vertices in any order. The two required omissions give $`t`$.
+
+This contradiction proves the theorem.
 
 ## An example outside the separating-pair positions
 
@@ -94,8 +127,15 @@ Parts one and three together with $`x`$ are independent and contain $`6r+1`$ of 
 
 The graph is triangle-free. To make it bipartite one must delete an entire part, since retaining each part leaves a five-cycle. Deleting part four suffices, with $`x`$ still adjacent only to vertices in the same bipartition class. Hence $`c(G)=10r+1`$. The maximum degree grows at least as fast as $`6r`$.
 
-## Verification
+There is also a family with triangles. In the same construction add all edges within each of parts two, four and five. The independent set and the Hamilton path survive. Deleting $`p,q`$ still isolates $`x`$, and adding edges cannot create other separating pairs. Thus the restrictions on every Hamilton path still hold. Now $`x,p,q`$ form a triangle and parts four and five together form a clique of order $`4r`$. For $`k\ge4r`$ the [shorter upper interval](DEGREE-TWO-SHORT.md) is empty, since $`3k+2>12r+1`$. Taking one vertex in each part still induces a five-cycle, so the entire graph does not admit a transitive orientation.
 
-Clear1nsight used OpenAI Codex for the proof and formalization. [GPPairOrder.lean](GPPairOrder.lean) proves the precise criterion for putting a vertex first and the unrestricted ordering lemma. [GPDegreeGate.lean](GPDegreeGate.lean) proves the step adjoining $`x`$ to a geodesic. [GPDegreePath.lean](GPDegreePath.lean) combines the [rotation](GPDegreeRotation.lean), [detour](GPDegreeDetour.lean) and [split](GPDegreeSplit.lean). The [Lean replay](INTERVAL.md#lean-verification) checks `traceable_degree_two_band` and `triangle_degree_two_band`.
+## Lean verification
 
-For the triangle-free corollary, [GPEndParity.lean](GPEndParity.lean) aligns the two colourings and [GPEndLoss.lean](GPEndLoss.lean) forces the two omissions. [GPFirstFive.lean](GPFirstFive.lean) gives the edges forced by a missing five, and [GPDegreeFive.lean](GPDegreeFive.lean) uses them to attain that score. [GPTriangleDegree.lean](GPTriangleDegree.lean) handles six and seven and combines the ranges in `traceable_triangle_degree_two_spectrum` and `traceable_triangle_degree_two_interval`. The entire interval has a Lean proof independent of the [finite small-score test](TRIANGLE-FREE.md#reproduction). The example above is a written construction.
+Clear1nsight used OpenAI Codex for the proof and formalization. The [combined replay](INTERVAL.md#lean-verification) checks both directions of `traceable_degree_two_spectrum` and the interval form `traceable_degree_two_interval` in [GPDegreeFull.lean](GPDegreeFull.lean).
+
+* [GPPairOrder.lean](GPPairOrder.lean) proves the ordering lemmas. [GPDegreeGate.lean](GPDegreeGate.lean) moves the degree-two vertex onto a geodesic.
+* [GPClusterEntry.lean](GPClusterEntry.lean) and [GPTwoCliques.lean](GPTwoCliques.lean) handle the disjoint cliques. [GPConnectedTerminal.lean](GPConnectedTerminal.lean) proves the connected terminal criterion.
+* [GPDegreeProfile.lean](GPDegreeProfile.lean) bounds the two exterior lengths. [GPCrossBase.lean](GPCrossBase.lean) and [GPCrossTerminal.lean](GPCrossTerminal.lean) exclude the minimum crossing, using [GPTransitiveJoins.lean](GPTransitiveJoins.lean).
+* [GPDegreeOuter.lean](GPDegreeOuter.lean) and [GPDegreeFar.lean](GPDegreeFar.lean) finish the remaining cases with the [prefix reorderings](GPFrontRotation.lean).
+
+The proof uses no enumeration. Both example families are written constructions.
