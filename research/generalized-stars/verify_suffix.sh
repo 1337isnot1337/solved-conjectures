@@ -45,7 +45,11 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarEqualLightPattern StarEqual StarEqualExampleData StarEqualExample
          StarEqualGroupIsoPairs StarEqualGroupIsoModel StarEqualGroupIsoLabels
          StarEqualSideIsoTen StarEqualGroupIso StarEqualSideIso StarEqualCanonical
-         StarEqualSevenData StarEqualSeven StarEqualSevenOnly)
+         StarEqualSevenData StarEqualSeven StarEqualSevenOnly
+         SuffixSmallerDefs SuffixSmallerSets SuffixSmallerAverage SuffixSmallerLoss
+         SuffixSmallerClosed SuffixSmallerStep SuffixSmallerChain SuffixSmallerRelation
+         SuffixSmallerArithmetic SuffixSmallerFamily SuffixSmallerBounds SuffixSmallerBoundsLower
+         SuffixSmallerBoundsMax SuffixSmallerBoundsLong)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -1142,6 +1146,247 @@ run_cmd do
       ``Stars.vertexMax_card, ``Stars.vertexMax_ground, ``Stars.vertexTest_spec,
       ``Stars.vertexOpt_step, ``Stars.vertexOpt_residue, ``Stars.vertexOpt_iff,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
+    let axs ← collectAxioms name
+    for ax in axs do
+      unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
+        throwError m!"Unexpected axiom {ax} in {name}"
+    logInfo m!"{name} uses {axs}"
+LEAN
+# Check the smaller-set estimates separately to limit peak memory.
+lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+import SuffixSmallerBoundsLong
+import SuffixSmallerBoundsMax
+
+open Stars Finset
+
+-- A witness is required on every g-set. The small block itself needs no
+-- singleton bound. The residual and combined estimates do need one.
+section
+variable {V : Type*} [DecidableEq V] {U : Finset V} {w : Finset V → ℝ}
+    {g : ℕ} {δ β : ℝ} (zero : w ∅ = 0)
+    (mono : ∀ ⦃S T⦄, S ⊆ T → T ⊆ U → w S ≤ w T)
+    (inc : ∀ S T P, T ⊆ P → P ⊆ U → S ⊆ U → Disjoint S P →
+      w (S ∪ T) - w T ≤ w (S ∪ P) - w P)
+    (gap : 0 < g)
+    (bad : ∀ Y ⊆ U, Y.card = g → ∃ x ∈ U, x ∉ Y ∧ β ≤ w (insert x Y) - w Y)
+include zero mono inc gap bad
+
+example (size : 2*g+2 ≤ U.card) :
+    ∃ S ⊆ U, S.card = 2*g+2 ∧ ((g : ℝ)+1)*β ≤ w S :=
+  Smaller.closed_block ⟨zero, mono, inc⟩ gap size bad
+
+variable (single : ∀ x ∈ U, w {x} ≤ δ)
+include single
+
+example (size : g < U.card) {η : ℝ} (nonneg : 0 ≤ η)
+    (step : ((g : ℝ)+1)*η ≤ β) (reverse : (g : ℝ)*η+δ ≤ β)
+    (P : Finset V) (sub : P ⊆ U) (fit : g ≤ (U \ P).card) :
+    ((U \ P).card : ℝ)*η ≤ w U - w P :=
+  Smaller.residual ⟨zero, mono, inc⟩ gap size nonneg step reverse single bad sub fit
+
+example (size : 3*g+2 ≤ U.card) (hd : 0 ≤ δ) (hb : δ ≤ β) :
+    ((g : ℝ)+1)*β + ((U.card : ℝ)-2*g-2)*min δ ((β-δ)/g) ≤ w U :=
+  Smaller.closed_lower ⟨zero, mono, inc⟩ gap size hd hb single bad
+end
+
+-- Check both branches of the rate and the exact long-suffix threshold.
+section
+variable {m g : ℕ} {δ β : ℝ}
+
+example : Smaller.rate m g δ β =
+    if 3*g+2 ≤ m then ((g : ℝ)+1)*β + ((m : ℝ)-2*g-2)*min δ ((β-δ)/g)
+    else (↑(min (g+1) (m-g)) : ℝ)*β := rfl
+
+example (gap : 1 ≤ g) (size : g < m) (hd : 0 ≤ δ) (hb : δ ≤ β) :
+    min ((m : ℝ)*δ) (δ + ((m : ℝ)-1)*((β-δ)/g)) ≤ Smaller.rate m g δ β ∧
+      Smaller.rate m g δ β ≤ ((m-g : ℕ) : ℝ)*β :=
+  ⟨Smaller.rate_dominates gap size hd hb, Smaller.rate_le gap size hd hb⟩
+
+example (gap : 1 ≤ g) (size : 3*g+2 ≤ m) (hd : 0 ≤ δ) :
+    (m : ℝ)*δ ≤ Smaller.rate m g δ β ↔
+    (g : ℝ)*(m-(g : ℝ)-1)*δ ≤ ((m : ℝ)+(g : ℝ)^2-g-2)*(β-δ) :=
+  Smaller.rate_long_iff gap size hd
+
+example (gap : 2 ≤ g) (square : m = (g+1)^2) (hd : 0 ≤ δ)
+    (growth : (g : ℝ)^2*δ ≤ (2*g-1 : ℝ)*(β-δ)) :
+    (m : ℝ)*δ ≤ Smaller.rate m g δ β :=
+  Smaller.rate_square gap square hd growth
+end
+
+#guard_msgs in
+example : Smaller.rate 8 2 (5 : ℚ) 13 = 47 := by decide +kernel
+
+-- The earlier suffix must be safe. The later suffix fails safety at
+-- every possible choice of the g additional prefix coordinates.
+example {V : Type*} [DecidableEq V] {H : Finset V → ℝ} {N D B : ℝ}
+    {Ω U : Finset V} (h : Polymatroid H N) (sub : U ⊆ Ω)
+    (g : ℕ) (gap : 0 < g) (size : g < U.card) (hd : D ≤ N) (hb : B ≤ D)
+    (safe : ∀ x ∈ U, D < H (insert x (Ω \ U)) - H (Ω \ U))
+    (blocked : ∀ T ⊆ U, T.card = U.card-g → ¬ ∀ x ∈ T, B < H (insert x (Ω \ T)) - H (Ω \ T)) :
+    Smaller.rate U.card g (N-D) (N-B) ≤ (Ω.card : ℝ)*N - H Ω :=
+  Smaller.suffix_bound h sub g gap size hd hb safe blocked
+
+-- Any common lower bound on the first and adjacent losses suffices.
+-- Use the full suffix products in the logarithms.
+section
+variable {r n a : ℕ} {d : ℕ → ℕ} (tail : List ℕ) (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (sorted : (a :: tail).Pairwise (· < ·))
+    (active : ∀ k, k ∈ a :: tail ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+    (small : (∏ k ∈ Ico a r, d k) ≤ n)
+include pos sorted active small
+
+example {V A : Type*} [DecidableEq V] [Fintype V] [DecidableEq A] [Fintype A]
+    (R : Finset (V → A)) (ne : R.Nonempty) (hr : Fintype.card V = r)
+    (size : Fintype.card A ≤ n) (obs : Obstructing R d) (L : ℝ)
+    (first : L ≤ ↑(min (a+1) (r-a)) * (Real.log n - Real.log ↑(∏ k ∈ Ico a r, d k)))
+    (steps : ∀ i j, List.IsInfix [i,j] (a :: tail) →
+      L ≤ Smaller.rate (r-i) (j-i)
+        (Real.log n - Real.log ↑(∏ k ∈ Ico i r, d k))
+        (Real.log n - Real.log ↑(∏ k ∈ Ico j r, d k))) :
+    L ≤ r * Real.log n - Real.log R.card :=
+  Smaller.obstruction_loss R ne r n d a tail hr size pos sorted active small L first steps obs
+
+example (L : ℝ)
+    (first : L ≤ ↑(min (a+1) (r-a)) * (Real.log n - Real.log ↑(∏ k ∈ Ico a r, d k)))
+    (steps : ∀ i j, List.IsInfix [i,j] (a :: tail) →
+      L ≤ Smaller.rate (r-i) (j-i)
+        (Real.log n - Real.log ↑(∏ k ∈ Ico i r, d k))
+        (Real.log n - Real.log ↑(∏ k ∈ Ico j r, d k))) :
+    (relationMaximum r n d : ℝ) ≤ (n : ℝ)^r * Real.exp (-L) :=
+  Smaller.relation_upper tail pos sorted active small L first steps
+
+example (late : r-a ≤ a+1)
+    (steps : ∀ i j, List.IsInfix [i,j] (a :: tail) →
+      let δ := Real.log n - Real.log ↑(∏ k ∈ Ico i r, d k)
+      let β := Real.log n - Real.log ↑(∏ k ∈ Ico j r, d k)
+      ↑(r-i) * δ ≤ Smaller.rate (r-i) (j-i) δ β) :
+    relationMaximum r n d ≤ n^a * (∏ k ∈ Ico a r, d k)^(r-a) :=
+  Smaller.first_upper tail pos sorted active small late steps
+end
+
+-- With exactly two splits the minimum can be written explicitly.
+section
+variable {r n a b : ℕ} {d : ℕ → ℕ} (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (ab : a < b) (active : ∀ k, k ∈ [a,b] ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+    (small : (∏ k ∈ Ico a r, d k) ≤ n)
+include pos ab active small
+
+example :
+    let δ := Real.log n - Real.log ↑(∏ k ∈ Ico a r, d k)
+    let β := Real.log n - Real.log ↑(∏ k ∈ Ico b r, d k)
+    (relationMaximum r n d : ℝ) ≤ (n : ℝ)^r * Real.exp
+      (-min (↑(min (a+1) (r-a)) * δ) (Smaller.rate (r-a) (b-a) δ β)) :=
+  Smaller.two_upper pos ab active small
+
+example (late : r-a ≤ a+1)
+    (steps : let δ := Real.log n - Real.log ↑(∏ k ∈ Ico a r, d k)
+             let β := Real.log n - Real.log ↑(∏ k ∈ Ico b r, d k)
+             min (↑(r-a) * δ) (↑(r-b) * β) ≤ Smaller.rate (r-a) (b-a) δ β) :
+    relationMaximum r n d ≤ max (n^a * (∏ k ∈ Ico a r, d k)^(r-a))
+      (n^b * (∏ k ∈ Ico b r, d k)^(r-b)) :=
+  Smaller.two_volumes pos ab active small late steps
+end
+
+-- Direct power comparisons, without assumptions on logarithms or on
+-- the intermediate rate. Spell out both transfer factors for the stars.
+section
+variable {r n a b : ℕ} {d : ℕ → ℕ} (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (ab : a < b) (active : ∀ k, k ∈ [a,b] ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+    (late : r-a ≤ a+1)
+include pos ab active late
+
+section
+variable (long : 3*(b-a)+2 ≤ r-a)
+    (growth : n^((b-a)*(r-a-(b-a)-1)) ≤
+      d a^(r-a+(b-a)^2-(b-a)-2) * (∏ k ∈ Ico a r, d k)^((b-a)*(r-a-(b-a)-1)))
+include long growth
+
+example (small : (∏ k ∈ Ico a r, d k) ≤ n) :
+    relationMaximum r n d ≤ n^a * (∏ k ∈ Ico a r, d k)^(r-a) :=
+  Smaller.long_upper pos ab active small late long growth
+
+example (K : Type*) [Field K] [Fintype K] (enough : r ≤ Fintype.card K)
+    (eq : n = Fintype.card K * ∏ k ∈ Ico a r, d k) :
+    relationMaximum r n d = n^a * (∏ k ∈ Ico a r, d k)^(r-a) :=
+  Smaller.long_exact pos ab active late long growth K enough eq
+
+example (small : (∏ k ∈ Ico a r, d k) ≤ n) :
+    n^a * (∏ k ∈ Ico a r, d k)^(r-a) ≤ (2*r)^a * relationMaximum r n d ∧
+      relationMaximum r n d ≤ n^a * (∏ k ∈ Ico a r, d k)^(r-a) :=
+  Smaller.long_bounds pos ab active small late long growth
+
+example (small : (∏ k ∈ Ico a r, d k) ≤ n) (room : r ≤ n) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    let volume := n^a * (∏ k ∈ Ico a r, d k)^(r-a)
+    volume ≤ (2*r)^a * (v * starMaximum r n d) ∧ starMaximum r n d ≤ u * volume :=
+  Smaller.long_stars pos ab active small late long growth room
+end
+
+section
+variable (gap : 2 ≤ b-a) (square : r-a = (b-a+1)^2)
+    (growth : n^((b-a)^2) ≤ d a^(2*(b-a)-1) * (∏ k ∈ Ico a r, d k)^((b-a)^2))
+include gap square growth
+
+example (small : (∏ k ∈ Ico a r, d k) ≤ n) :
+    relationMaximum r n d ≤ n^a * (∏ k ∈ Ico a r, d k)^(r-a) :=
+  Smaller.family_upper pos ab active small late gap square growth
+
+example (K : Type*) [Field K] [Fintype K] (enough : r ≤ Fintype.card K)
+    (eq : n = Fintype.card K * ∏ k ∈ Ico a r, d k) :
+    relationMaximum r n d = n^a * (∏ k ∈ Ico a r, d k)^(r-a) :=
+  Smaller.family_exact pos ab active late gap square growth K enough eq
+
+example (small : (∏ k ∈ Ico a r, d k) ≤ n) :
+    n^a * (∏ k ∈ Ico a r, d k)^(r-a) ≤ (2*r)^a * relationMaximum r n d ∧
+      relationMaximum r n d ≤ n^a * (∏ k ∈ Ico a r, d k)^(r-a) :=
+  Smaller.family_bounds pos ab active small late gap square growth
+
+example (small : (∏ k ∈ Ico a r, d k) ≤ n) (room : r ≤ n) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    let volume := n^a * (∏ k ∈ Ico a r, d k)^(r-a)
+    volume ≤ (2*r)^a * (v * starMaximum r n d) ∧ starMaximum r n d ≤ u * volume :=
+  Smaller.family_stars pos ab active small late gap square growth room
+end
+end
+
+-- At gap two the square criterion already works with A=44, B=2 and
+-- n/D=17. The earlier test would require A ≥ 17².
+def squareDegrees (k : ℕ) : ℕ := if k = 8 then 44 else if k = 10 then 2 else 1
+
+#guard_msgs in
+example : relationMaximum 17 1496 squareDegrees = 1496^8 * 88^9 := by
+  have prod : blockProduct squareDegrees 8 17 = 88 := by decide +kernel
+  have pos (k : ℕ) (_ : k ∈ Ico 1 17) : 0 < squareDegrees k := by
+    unfold squareDegrees
+    split_ifs <;> decide
+  have active (k : ℕ) : k ∈ [8,10] ↔ 1 ≤ k ∧ k < 17 ∧ 1 < squareDegrees k := by
+    simp only [List.mem_cons, List.not_mem_nil, or_false, squareDegrees]
+    split_ifs <;> omega
+  let _ : Fact (Nat.Prime 17) := ⟨by decide⟩
+  have h := Smaller.family_exact (n := 1496) pos (by decide) active (by decide)
+    (by decide) (by decide) (by rw [prod]; decide) (ZMod 17) (by rw [ZMod.card])
+    (by rw [ZMod.card, prod])
+  rw [prod] at h
+  exact h
+
+open Lean
+run_cmd do
+  for name in [
+      ``Stars.Smaller.Loss.nonneg, ``Stars.Smaller.Loss.cond, ``Stars.Smaller.Loss.grow,
+      ``Stars.Smaller.cond_witness, ``Stars.Smaller.Loss.average, ``Stars.Smaller.residual,
+      ``Stars.Smaller.closed_cost, ``Stars.Smaller.closed_block, ``Stars.Smaller.closed_lower,
+      ``Stars.Smaller.suffix_bound, ``Stars.Smaller.suffix_step, ``Stars.Smaller.suffix_chain,
+      ``Stars.Smaller.product_mono, ``Stars.Smaller.obstruction_loss,
+      ``Stars.Smaller.relation_upper, ``Stars.Smaller.two_upper, ``Stars.Smaller.rate_dominates,
+      ``Stars.Smaller.rate_le, ``Stars.Smaller.rate_long_iff, ``Stars.Smaller.rate_long,
+      ``Stars.Smaller.rate_square, ``Stars.Smaller.first_upper, ``Stars.Smaller.two_volumes,
+      ``Stars.Smaller.long_upper, ``Stars.Smaller.family_upper,
+      ``Stars.Smaller.suffix_maximum_lower, ``Stars.Smaller.suffix_field_lower,
+      ``Stars.Smaller.suffix_stars_of_upper, ``Stars.Smaller.family_exact,
+      ``Stars.Smaller.family_bounds, ``Stars.Smaller.family_stars, ``Stars.Smaller.long_exact,
+      ``Stars.Smaller.long_bounds, ``Stars.Smaller.long_stars] do
     let axs ← collectAxioms name
     for ax in axs do
       unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do

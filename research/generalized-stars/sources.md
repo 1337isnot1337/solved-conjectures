@@ -70,7 +70,9 @@ The [greedy interval bound](intervals.md) uses the conditional support reduction
 
 The [arbitrary first degree theorem](first.md) starts the [greedy order](intervals.md) separately at each coordinate and combines the resulting support bounds using a minimal closed set. Its marked terms specialize [formula (1)](small.md#the-formula) from [PR 1920](https://github.com/1337isnot1337/solved-conjectures/pull/1920). A [common index](StarFirstLower.lean) realizes those counts exactly, with the same private alphabet at each marked coordinate. See also the [construction with unequal alphabets](common-index.md). Clear1nsight used OpenAI Codex for the argument, Lean proofs and checks. Human review is pending.
 
-The [verifier](verify_suffix.sh) compiles 186 modules on Lean 4.35.0 with warnings treated as errors, checks 98 statements, audits 498 theorems and replays the modules with `leanchecker`. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`.
+The [bound on loss inside a smaller set](two.md) uses the [successive suffix argument](suffix-entropy.md) together with the [Frankl–Katona selection step](large.md#a-set-selection-fact) and [polynomial construction](small.md#proof-of-every-lower-bound) from [PR 1920](https://github.com/1337isnot1337/solved-conjectures/pull/1920). For a gap $`g`$, the [closed-set argument](SuffixSmallerClosed.lean) finds $`g+1`$ witness losses within $`2g+2`$ points. The [conditional loss lemma](SuffixSmallerLoss.lean) then bounds the loss on the remaining points when at least $`g`$ remain. Clear1nsight used OpenAI Codex for the argument, [Lean proofs](two.md#lean-verification) and [finite checks](two_check.py). Human review is pending.
+
+The [verifier](verify_suffix.sh) is configured to compile 200 modules on Lean 4.35.0 with warnings treated as errors, check 121 statements, audit 532 public theorems and replay the modules with `leanchecker`. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Trailing levels of degree one
 
