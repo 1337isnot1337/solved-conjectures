@@ -1,6 +1,6 @@
 """Build the block system of PROOF.md for given r, lambda and write it as text.
 
-usage: build.py r lam k J seed out
+usage: build.py r lam k J seed out [n]     (n points, default all N = (r^4-1)/lam)
 Every lemma used by the proof is asserted on the way. Standard library only.
 """
 import random, sys, itertools
@@ -8,6 +8,7 @@ from collections import defaultdict
 
 r, lam, k, J, seed = map(int, sys.argv[1:6]); out = sys.argv[6]
 rng = random.Random(seed)
+want = int(sys.argv[7]) if len(sys.argv) > 7 else None
 assert all(r % p for p in range(2, r)) and (r - 1) % lam == 0 and r > 2
 q = r * r
 # F_q = F_r[w]/(w^2 - n) with n a non-square; the element a + b w is a*r + b
@@ -151,10 +152,22 @@ for ps in meet.values():
         for ab in ps: bad.update(ab)
 type3 = [frozenset().union(*(traces[t] for t in ts if t not in bad)) for ts in Z.values()]
 type3 = [z for z in type3 if z] + [traces[t] for t in bad]
+# general n: delete e whole q-classes and one point from each of f others, drop blocks with at most one point
+gone = set()
+if want is not None:
+    e, f_ = divmod(N - want, (q - 1) // lam)
+    assert 0 <= N - want and e + f_ <= q + 1
+    by = defaultdict(list)
+    for i in range(N): by[qcls[i]].append(i)
+    for c in range(e): gone.update(by[c])
+    for c in range(e, e + f_): gone.add(rng.choice(by[c]))
+    assert len(gone) == N - want
+    type1, type2, type3 = ([y for y in (x - gone for x in fam) if len(y) > 1] for fam in (type1, type2, type3))
+    assert min(map(len, type1 + type2)) > lam
 # repeated blocks: add a new point to all copies but one
 count = defaultdict(list)
 for i, b in enumerate(type3): count[b].append(i)
-fresh = set(range(N)); rep_blocks = 0
+fresh = set(range(N)) - gone; rep_blocks = 0
 for b, idx in count.items():
     if len(idx) == 1: continue
     assert len(b) == 2 and len({rcls[p] for p in b}) == 1
@@ -163,7 +176,8 @@ for b, idx in count.items():
         z = next(z for z in fresh if rcls[z] != rcls[min(b)] and z not in near)
         fresh.remove(z); type3[i] = b | {z}; rep_blocks += 1
 with open(out, 'w') as f:
-    print(N, lam, file=f)
-    for b in type1 + type2 + type3: print(*sorted(b), file=f)
-print(f'r={r} lambda={lam} N={N} types={len(type1)},{len(type2)},{len(type3)} conflicts={conf} splits={extra} '
+    name = {p: i for i, p in enumerate(p for p in range(N) if p not in gone)}
+    print(len(name), lam, file=f)
+    for b in type1 + type2 + type3: print(*sorted(name[p] for p in b), file=f)
+print(f'r={r} lambda={lam} N={N} n={N - len(gone)} types={len(type1)},{len(type2)},{len(type3)} conflicts={conf} splits={extra} '
       f'traces={len(traces)} bad={len(bad)} events={ev} repeated={rep_blocks}')

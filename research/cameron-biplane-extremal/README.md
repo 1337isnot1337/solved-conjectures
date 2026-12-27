@@ -14,16 +14,21 @@
 - [Sources and prior work](SOURCES.md)
 - [build.py](build.py) builds the complete system of the proof for small $`r`$, and [check.py](check.py) tests the two conditions from the list of blocks alone. For small $`r`$ the number of extra blocks is still larger than $`n`$, so the runs test that the construction is valid, not its asymptotic size.
 
-| $`r`$ | $`\lambda`$ | points | blocks | arguments of `build.py` | check |
-|---|---|---|---|---|---|
-| 3 | 2 | 40 | 67 | `3 2 2 20 1` | passes |
-| 5 | 2 | 312 | 789 | `5 2 2 60 1` | passes |
-| 5 | 4 | 156 | 246 | `5 4 2 5 1` | passes |
-| 7 | 3 | 800 | 2,526 | `7 3 3 150 1` | passes |
-| 7 | 2 | 1,200 | 3,706 | `7 2 2 1500 1` | passes |
-| 7 | 2 | 1,200 | 3,738 | `7 2 3 4000 2` | passes |
-| 11 | 2 | 7,320 | 31,230 | `11 2 2 20000 1` | passes |
+| $`r`$ | $`\lambda`$ | points | blocks | arguments of `build.py` |
+|---|---|---|---|---|
+| 3 | 2 | 40 | 67 | `3 2 2 20 1 OUT` |
+| 5 | 2 | 312 | 789 | `5 2 2 60 1 OUT` |
+| 5 | 2 | 290 | 747 | `5 2 2 60 1 OUT 290` |
+| 5 | 4 | 156 | 246 | `5 4 2 5 1 OUT` |
+| 7 | 3 | 800 | 2,526 | `7 3 3 150 1 OUT` |
+| 7 | 3 | 790 | 2,276 | `7 3 3 1500 4 OUT 790` |
+| 7 | 2 | 1,200 | 3,706 | `7 2 2 1500 1 OUT` |
+| 7 | 2 | 1,200 | 3,738 | `7 2 3 4000 2 OUT` |
+| 7 | 2 | 1,150 | 3,597 | `7 2 2 1500 1 OUT 1150` |
+| 7 | 2 | 1,111 | 3,556 | `7 2 3 4000 2 OUT 1111` |
+| 11 | 2 | 7,320 | 31,230 | `11 2 2 20000 1 OUT` |
+| 11 | 2 | 7,000 | 30,484 | `11 2 2 20000 1 OUT 7000` |
 
-The arguments are $`r`$, $`\lambda`$, the part size $`k`$, the number of labels $`J`$ and the random seed, followed by the output file. Deleting one block or adding one point to a block of the 1,200-point system makes the check fail, as it should.
+All twelve systems pass the check. The arguments are $`r`$, $`\lambda`$, the part size $`k`$, the number of labels $`J`$, the random seed, the output file and, for fewer than $`(r^4-1)/\lambda`$ points, the number of points $`n`$. Deleting one block or adding one point to a block of the 1,200-point system makes the check fail, as it should.
 
 **Status.** Written proof, author-checked. Independent review is pending. Not formalized in Lean. Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3256

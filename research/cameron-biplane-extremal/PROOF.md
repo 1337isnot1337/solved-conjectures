@@ -11,11 +11,13 @@ Let $`\lambda\ge2`$ be fixed. Let $`m_\lambda(n)`$ be the least $`m`$ for which 
 
 **Theorem.** $`m_\lambda(n)=(1+o(1))\,n`$ as $`n\to\infty`$, for every fixed $`\lambda\ge2`$.
 
+The blocks are distinct subsets. The theorem also holds if repeated blocks are allowed, because the lower bound below does not use distinctness.
+
 For $`\lambda=2`$ this is the extremal problem of Cameron (Australas. J. Combin. 20 (1999), 97–100), raised by Gutin (Problem BCC17.4, DM346). Cameron proved $`n\le m_2(n)\le(2+o(1))n`$, with $`m_2(n)=n`$ exactly when a biplane on $`n`$ points exists.
 
 **Lower bound (Cameron).** Count pairs (pair of points, pair of blocks) that are incident. By (b) each pair of points lies in at least $`\binom\lambda2`$ pairs of blocks, by (a) each pair of blocks contains at most $`\binom\lambda2`$ pairs of points. So $`\binom\lambda2\binom n2\le\binom\lambda2\binom m2`$ and $`m\ge n`$.
 
-**Monotonicity.** Deleting a point keeps (a) and (b), so $`m_\lambda(n)`$ is nondecreasing in $`n`$. It is enough to build, for primes $`r\equiv1\pmod\lambda`$, a system on $`N=(r^4-1)/\lambda`$ points with $`(1+o(1))N`$ blocks. Consecutive primes in this progression have ratio tending to 1, by the prime number theorem for arithmetic progressions, so every $`n`$ is then covered.
+**Plan.** Lemmas 1–7 give, for every large prime $`r\equiv1\pmod\lambda`$, a system on $`N=(r^4-1)/\lambda`$ points with $`(1+o(1))N`$ blocks, in which equal blocks may occur. For general $`n`$ we take the least such $`r`$ with $`N\ge n`$, delete $`N-n`$ points and then make the blocks distinct (Lemma 8). Consecutive primes in this progression have ratio tending to 1, by the prime number theorem for arithmetic progressions. So $`N/n\to1`$ as $`n\to\infty`$.
 
 ## Setting
 
@@ -97,19 +99,24 @@ Fix labels for which the total number of events is $`O(r^{3.7})`$. Every event i
 
 ## Conclusion
 
-If equal blocks are counted separately, every pair of points is of one type and lies in at least $`\lambda`$ blocks of that type, by Lemmas 1, 6 and 7. Two blocks meet in at most $`\lambda`$ points, by the same lemmas. The number of blocks is $`N+O(r^{3.75})+O(r^{3.9})=N\,(1+O(N^{-1/40}))`$. It remains to make the blocks distinct as sets.
+Count equal blocks separately for the moment. Every pair of points is of one type and lies in at least $`\lambda`$ blocks of that type, by Lemmas 1, 6 and 7. Two blocks meet in at most $`\lambda`$ points, by the same lemmas. The number of blocks is $`N+O(r^{3.75})+O(r^{3.9})=N\,(1+O(N^{-1/40}))`$.
 
-**Lemma 8.** For large $`r`$ the blocks can be made pairwise distinct, without changing their number, by adding one point to some of them. Conditions (a) and (b) stay true.
+**Deleting points.** Let $`n`$ be large and let $`r`$ be the least prime with $`r\equiv1\pmod\lambda`$ and $`N\ge n`$. There are $`q+1`$ $`q`$-classes, each with $`(q-1)/\lambda`$ points. Write $`N-n=e(q-1)/\lambda+f`$ with integers $`e\ge0`$ and $`0\le f\lt(q-1)/\lambda`$. As $`N-n=o(N)`$, we have $`e=o(q)`$. Delete all points of $`e`$ $`q`$-classes and one point from each of $`f`$ other $`q`$-classes. This is possible since $`e+f\le q+1`$ for large $`n`$. Now $`n`$ points remain. Replace every block by the set of its remaining points, and drop the blocks with at most one remaining point. Conditions (a) and (b) still hold, with equal blocks counted separately.
 
-*Proof.* Equal blocks have at most $`\lambda`$ points by (a). Blocks of type 1 and 2 have at least $`r>\lambda`$ points, so all equal blocks are of type 3. Let $`\beta`$ be a set that occurs more than once. A single trace lies in one $`q`$-class, and two grouped blocks do not meet in two different $`q`$-classes (E4). So $`\beta`$ lies in one $`q`$-class, and each copy of $`\beta`$ is a single trace (E1). Two traces of an $`r`$-class share at most 2 points and every trace has at least 2, so $`\beta`$ is a pair of type 3. By Lemmas 1, 2(ii) and 7(i) exactly $`\lambda`$ blocks contain $`\beta`$.
+- A block of type 1 has $`q`$ points, at most one in each $`q`$-class. It keeps at least $`q-e-f\ge q/2-o(q)`$ points, which is more than $`\lambda`$.
+- A block of type 2 is a union of sets $`\Phi(w)`$ from different $`q`$-classes. If all these $`q`$-classes were deleted, the block is dropped. Otherwise it keeps at least $`r-1\gt\lambda`$ points.
 
-For each repeated $`\beta`$ keep one copy, and replace every other copy by $`\beta\cup\{z\}`$. Choose all these points $`z`$ different from each other, each outside the $`r`$-class of its $`\beta`$ and such that $`\beta\cup\{z\}`$ is not one of the original blocks. This is possible: at most $`O(r^{3.9})`$ points are needed in total, and each choice excludes at most $`r+\lambda`$ further points, while $`N`$ has order $`r^4`$.
+**Lemma 8.** For large $`n`$ the remaining blocks can be made pairwise distinct, without changing their number, by adding one point to some of them. Conditions (a) and (b) stay true.
 
-*Distinctness.* A new block has two points in the $`r`$-class of its $`\beta`$ and one point elsewhere, so it determines $`\beta`$ and $`z`$. It differs from the original blocks by the choice of $`z`$.
+*Proof.* Equal blocks have at most $`\lambda`$ points by (a), so they are all of type 3. Let $`\beta`$ be a set that occurs more than once. A single trace lies in one $`q`$-class, and two grouped blocks do not meet in two different $`q`$-classes (E4). So $`\beta`$ lies in one $`q`$-class. A grouped block has at most one trace in each $`q`$-class (E1), so each copy of $`\beta`$ is the remaining part of one trace. Different traces share at most 2 points and $`|\beta|\ge2`$, so $`\beta`$ is a pair of type 3. By Lemmas 1, 6(i) and 7(i) exactly $`\lambda`$ blocks contain $`\beta`$.
 
-*Condition (a).* If $`\lambda\ge3`$, a new block has $`3\le\lambda`$ points and there is nothing to show. Let $`\lambda=2`$. Then the two copies of $`\beta`$ are the only blocks that contain $`\beta`$, and one of them is kept. So $`\beta\cup\{z\}`$ meets every other original block in at most $`1+1`$ points and the kept copy in two points. Let $`\beta_1\cup\{z_1\}`$ be another new block. Then $`\beta_1\ne\beta`$ and $`z_1\ne z`$. If $`\beta,\beta_1`$ lie in the same $`r`$-class, then $`z,z_1`$ are outside it, and the two blocks share at most one point. If not, then $`\beta\cap\beta_1=\emptyset`$, and the only possible common points are $`z\in\beta_1`$ and $`z_1\in\beta`$. Condition (b) is not affected by adding points. ∎
+For each repeated $`\beta`$ keep one copy, and replace every other copy by $`\beta\cup\{z\}`$. Choose all these points $`z`$ different from each other, each outside the $`r`$-class of its $`\beta`$ and such that $`\beta\cup\{z\}`$ is not one of the blocks before the replacement. This is possible: at most $`O(r^{3.9})`$ points are needed in total, and each choice excludes at most $`r+\lambda`$ further points, while $`n`$ has order $`r^4`$.
 
-So $`N\le m_\lambda(N)\le N+O(N^{39/40})`$ for $`N=(r^4-1)/\lambda`$. With monotonicity, $`m_\lambda(n)=(1+o(1))n`$. ∎
+*Distinctness.* A new block has two points in the $`r`$-class of its $`\beta`$ and one point elsewhere, so it determines $`\beta`$ and $`z`$. It differs from the old blocks by the choice of $`z`$.
+
+*Condition (a).* If $`\lambda\ge3`$, a new block has $`3\le\lambda`$ points and there is nothing to show. Let $`\lambda=2`$. Then the two copies of $`\beta`$ are the only blocks that contain $`\beta`$, and one of them is kept. So $`\beta\cup\{z\}`$ meets every other old block in at most $`1+1`$ points and the kept copy in two points. Let $`\beta_1\cup\{z_1\}`$ be another new block. Then $`\beta_1\ne\beta`$ and $`z_1\ne z`$. If $`\beta,\beta_1`$ lie in the same $`r`$-class, then $`z,z_1`$ are outside it, and the two blocks share at most one point. If not, then $`\beta\cap\beta_1=\emptyset`$, and the only possible common points are $`z\in\beta_1`$ and $`z_1\in\beta`$. Condition (b) is not affected by adding points. ∎
+
+So $`n\le m_\lambda(n)\le N\,(1+O(N^{-1/40}))=(1+o(1))\,n`$. ∎ For $`n=N`$ no points are deleted, and $`N\le m_\lambda(N)\le N+O(N^{39/40})`$.
 
 ## Remarks
 
