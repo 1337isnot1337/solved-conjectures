@@ -28,3 +28,11 @@ I searched again with the problem label and authors, order seven, girth, long cy
 ## Internal proof checks
 
 A second reader checked the simple-path and disjoint-cycle identities, the degree bound, pole cancellations, threshold and lower examples. The same reader separately checked the comparison for cycles omitting two vertices, including the sign and degree in (3), the charge against full cycles for singleton paths, the parity cases of (5) and the averaging inequality. Another reader checked the walk argument, including the case of two Hamiltonian paths and the first-return probabilities in the counting step. These were internal readings. There has been no external refereeing or Lean verification here. The full question remains open in this work.
+
+## Small exact checks
+
+The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/check_walks.py) uses Python 3 with the standard library. An independent reader checked the odd-order example at the end of the overview and the first-return assignment in the code. The proof does not require the examples or the program.
+
+Run `python3 -I -B research/gdn-powers/check_walks.py` from a checkout of the research branch. The 27 December run checked the disjoint-cycle identity for every vertex subset of 176 matrices of orders three and four. It checked the shifted inequality exactly at $u=1,3,11$ on these matrices and on a family with cycles of lengths $n-1$ and $n$ in orders three through eight. The tests do not exhaust the class of matrices with cycles omitting two vertices.
+
+On the complete directed graph without loops, the checker takes every word of length $m+1$ through $m+4$ in arrows, where $m=2n-3$. It verifies reconstruction, the exponent budget and disjoint prefixes outside the groups with retained length $m$. In order three there were 568 assignments, including 28 coming from two Hamiltonian paths. In order four there were 110,520 assignments, including 720 from two Hamiltonian paths.
