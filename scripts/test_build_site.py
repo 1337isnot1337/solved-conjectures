@@ -465,6 +465,32 @@ class SourceDates(unittest.TestCase):
 
 
 class MathRendering(unittest.TestCase):
+    def test_sidebar_keeps_math_but_does_not_nest_heading_links(self):
+        with TemporaryDirectory() as directory:
+            b = Builder(Path(directory), 'https://example.test/', 1)
+            source = 'results/example/PROOF.md'
+            ast = read_markdown([], text=(
+                '# Title\n\n'
+                '## [Case $`d\\ge 3`$](https://example.test/case) & `<tag>` {#case}\n\n'
+                '### *Plain* & `<tag>` {#plain}\n\n'
+                '### *Bound $`x < y`$* {#bound}\n'
+            ))
+            page = Document(source, b.route_for(source), ast, 'Title', '')
+            b.documents[source] = page
+            body, toc = b.render_blocks(ast['blocks'], source, strip_title=True)
+            sidebar = b.sidebar(page, None, toc)
+            self.assertIn('href="https://example.test/case"', body)
+            self.assertNotIn('https://example.test/case', sidebar)
+            self.assertEqual(sidebar.count('<a '), 3)
+            self.assertIn('href="#case">Case <math', sidebar)
+            self.assertIn('href="#plain">Plain &amp; &lt;tag&gt;</a>', sidebar)
+            self.assertIn('href="#bound">Bound <math', sidebar)
+            self.assertEqual(sidebar.count('&amp; &lt;tag&gt;'), 2)
+            for markup in (body, sidebar):
+                self.assertEqual(markup.count('<math'), 2)
+                self.assertIn(r'<annotation encoding="application/x-tex">d\ge 3</annotation>', markup)
+                self.assertIn('<annotation encoding="application/x-tex">x &lt; y</annotation>', markup)
+
     def test_article_heading_renders_math_and_respects_catalogue_title(self):
         with TemporaryDirectory() as directory:
             b = Builder(Path(directory), 'https://example.test/', 1)
