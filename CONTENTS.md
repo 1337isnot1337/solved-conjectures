@@ -1357,6 +1357,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | Fair integer dice realize every finite sequence of pairwise majorities, including prescribed ties. For bounded integer-valued dice, a pair that ties infinitely often always ties. This answers Jeffries’s question and both readings of Buhler, Graham and Hales’s question. In Lean, the passage from two dice to their difference law and the eventual sign on each residue class are not formalized. | Complete | [Finite construction](results/jeffries-dice-tournaments/proof.md) · [Recurrence proof](results/jeffries-dice-tournaments/ties.md) · [Sources](results/jeffries-dice-tournaments/prior-art.md) · [Checks](results/jeffries-dice-tournaments/review.md) · [Lean scope](results/jeffries-dice-tournaments/FORMALIZATION.md) |
 
+## Cyclic triangles in tournaments
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | [Problem 24 of the 2024 Barbados workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6) has a positive answer. Every tournament of chromatic number at least four has a vertex with a cyclic triangle among its out-neighbors and another among its in-neighbors. This was known from chromatic number five on and fails at three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/check.py) |
+
 ## Hypertournaments
 
 | Result | Scope | Lean status | Evidence |

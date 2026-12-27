@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Cyclic triangles on both sides of a vertex
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) that every tournament of chromatic number four has a vertex whose out-neighbors include a cyclic triangle and whose in-neighbors include a cyclic triangle. This answers [Problem 24 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6), posed by Nguyen, Scott and Seymour, who knew the answer for every other chromatic number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) splits any tournament without such a vertex into three transitive parts.
+
 ## 27 December 2026 — Automorphisms of free pro-p groups
 
 Claude and Cinna Davis answer both parts of [Question 7 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54) in the negative. For a free pro-$`p`$ group of finite rank at least two, the group of automorphisms of determinant 1 is [not perfect](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md), either as an abstract or as a topological group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md) finds an infinite abelian quotient from the determinant on the Frattini subgroup. It also shows that the commensurator is not simple for $`p\ge5`$, or for $`p=3`$ in odd rank.
