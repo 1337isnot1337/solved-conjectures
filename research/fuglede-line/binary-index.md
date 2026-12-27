@@ -2,6 +2,8 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · <https://github.com/1337isnot1337/solved-conjectures/issues/3037>
 
+**Attribution update, 27 December 2026.** The complementary cuts and the method of erasing a splitting position while retaining both rows of a potential collision have precedents in [Ali Uyar, Lemmas 2 and 6 and Proposition 7](https://zenodo.org/records/25109611/files/fuglede-cyclic-groups-pnm-lean4.pdf). His condition (5) requires an odd prime and $`h\lt ps`$ in our notation. The binary argument below uses parity to find a position that can be erased. The [consolidated proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fuglede-line/complement.md) includes the subsequent simplification.
+
 **Theorem.** Let $`B\subseteq\mathbb Z_N`$ have a spectral partner. If $`N/|B|=3\cdot 2^a`$ for an integer $`a\ge0`$, there is one set $`T`$ such that $`A\oplus T=\mathbb Z_N`$ for every spectral partner $`A`$ of $`B`$.
 
 Here a spectral pair of size $`m`$ means two sets of size $`m`$ with character matrix $`M`$ satisfying $`MM^*=mI`$. The direct sum requires unique representations. The theorem includes the boundary $`N/m=12`$ of the [density argument](https://github.com/1337isnot1337/solved-conjectures/blob/c48ba57be33dc59ce500891b562a7714f17cbb9c/research/fuglede-line/dense-cyclic.md). It is a partial result toward the one-dimensional question. The proof uses the binary endpoint in the [frame theorem](https://github.com/1337isnot1337/solved-conjectures/blob/093e361051fc38ad2d11c5cb19ffb64eae0587b9/research/fuglede-line/frames.md).
