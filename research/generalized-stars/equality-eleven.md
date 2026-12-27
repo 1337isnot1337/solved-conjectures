@@ -146,14 +146,25 @@ Every permutation preserves this quantity.
 | 3 | Different matching, distinct outside pairs | 1098 |
 | 4 | Swapped middle pairs | 1108 |
 | 5 | Mixed middle pairs | 1116 |
+| 6 | Ordinary complete blocks of size six and four | 1696 |
 
 In [`Stars.Eleven.Examples`](StarEqualExample.lean), `extremal` proves
 that each displayed shadow has thirty-six triples, respects the cap,
 and gives the prescribed sixteen cliques and intersection sum.
 The theorem `nonisomorphic` distinguishes the six hosts by those sums.
-The reduction of every permitted ten-point pattern to one of these
-labelled representatives is the written relabelling argument in the
-two case proofs. Both scripts also check the intersection sums.
+The [relabelling for intersecting five-sets](StarEqualGroupIso.lean)
+and the [relabelling for two centres](StarEqualSideIso.lean) give
+the explicit list. The [all-orders equivalence](StarEqualCanonical.lean)
+`Stars.triple_eleven_six_examples_iff` uses an embedding of the ten
+labels into the host. Both scripts check the six exceptional sums.
+
+At order ten, [`seven_extremal` and `seven_nonisomorphic`](StarEqualSeven.lean)
+give attainment and separation of all seven four-clique families,
+including the ordinary construction. The [exhaustion theorem](StarEqualSevenOnly.lean)
+`seven_only` proves that every optimizer has a unique index from zero
+through six, allowing arbitrary permutations of the ten labels. For
+larger orders, the count of isomorphism classes follows by the
+block recovery argument above.
 
 Run the following from this directory with Python 3. Both scripts
 use only the standard library. The proof above and its two case

@@ -197,15 +197,21 @@ The [degree range](StarEleven.lean) is `triple_six_degree_range`.
 The [verifier](verify_suffix.sh) checks its statement with the maximum
 expanded as a function of $`n`$, the maximum of sixteen at order ten
 and the witness at cap twelve. It audits the axioms and replays
-the proof modules. The [degree-ten result](ten.md) includes all
-optimizers. At eleven the conclusion here is the maximum.
+the proof modules. See [degree ten](ten.md) and
+[degree eleven](equality-eleven.md) for the equality cases.
 
 The [induction](StarElevenDelete.lean) applies to an arbitrary family
 of four-sets whose triples satisfy the degree cap. After each deletion
 it keeps exactly the triples of the remaining family.
 For $`h\le3`$ the [deletion lemma](StarElevenRemoval.lean) uses the
-weaker estimate $`\binom{1+h_v}2\le2h_v`$, hence at most $`2h`$
-crossing members. This suffices because $`\binom h2\le h`$.
+estimate $`\binom{1+h_v}2\le2h_v`$, hence at most $`2h`$ crossing
+members. If any triple is missing, some point belongs to exactly
+one or two missing triples. For two or three missing triples, take
+a point distinguishing two of them. The estimate at this point is
+strict. Together with $`\binom h2\le h`$ this proves strict loss for a
+nonempty set of at most three holes. For four holes through a pair,
+the [equality argument](equality-eleven.md#removing-complete-six-sets)
+rules out six crossing members.
 
 The [link proof](StarElevenDense.lean) takes a different route to
 the same structural statement. It finds a point $`y`$ on

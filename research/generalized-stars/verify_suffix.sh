@@ -42,7 +42,10 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarEqualNonadjCount StarEqualNonadj StarEqualSpace StarEqualOverlapDefs
          StarEqualOverlapInc StarEqualOverlapLocal StarEqualOverlap StarEqualCentreDefs
          StarEqualCentreDegree StarEqualCentreLink StarEqualCentre StarEqualPaired
-         StarEqualLightPattern StarEqual StarEqualExampleData StarEqualExample)
+         StarEqualLightPattern StarEqual StarEqualExampleData StarEqualExample
+         StarEqualGroupIsoPairs StarEqualGroupIsoModel StarEqualGroupIsoLabels
+         StarEqualSideIsoTen StarEqualGroupIso StarEqualSideIso StarEqualCanonical
+         StarEqualSevenData StarEqualSeven StarEqualSevenOnly)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -72,6 +75,7 @@ import StarVertexTest
 import StarTen
 import StarEqual
 import StarEqualExample
+import StarEqualSevenOnly
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -873,6 +877,33 @@ example {i j : Fin 6} (ne : i ≠ j) (p : Equiv.Perm (Fin 10)) :
       Eleven.Examples.host j :=
   Eleven.Examples.nonisomorphic ne p
 
+-- Expand the six choices and check uniqueness of the index at order ten.
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 11) :
+    (cliques H 2 4).card = Fintype.card A / 6 * 15 + (Fintype.card A % 6).choose 4 ↔
+      ∃ (B : Finset (Finset A)) (W : Finset A) (F : Finset (Finset A)),
+        (∀ C ∈ B, C ⊆ univ ∧ C.card = 6) ∧
+        (B : Set (Finset A)).Pairwise Disjoint ∧
+        W = univ \ B.biUnion id ∧ cliques H 2 4 = B.biUnion (powersetCard 4) ∪ F ∧
+        ((W.card < 6 ∧ F = powersetCard 4 W) ∨
+          ∃ (i : Fin 6) (f : Fin 10 ↪ A), univ.map f = W ∧
+            (Eleven.Examples.family i).map (mapEmbedding f).toEmbedding = F) :=
+  triple_eleven_six_examples_iff degree
+
+open Eleven.Examples in
+example (i : Fin 7) :
+    Uniform (sevenHost i) 3 ∧
+      (∀ P : Finset (Fin 10), P.card = 1 → linkDegree (sevenHost i) P ≤ 11) ∧
+      cliques (sevenHost i) 2 4 = seven i ∧ (seven i).card = 16 := seven_extremal i
+
+open Eleven.Examples in
+example {H : Finset (Finset (Fin 10))}
+    (degree : ∀ P : Finset (Fin 10), P.card = 1 → linkDegree H P ≤ 11) :
+    (cliques H 2 4).card = 16 ↔
+      ∃! i : Fin 7, ∃ p : Equiv.Perm (Fin 10),
+        (seven i).map (mapEmbedding p.toEmbedding).toEmbedding = cliques H 2 4 :=
+  seven_only degree
+
 -- Exactly the degree caps ten and eleven give the six-vertex formula at every order.
 example {D : ℕ} :
     (∀ n : ℕ, IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin n)), Uniform H 3 ∧
@@ -1077,6 +1108,16 @@ run_cmd do
       ``Stars.Eleven.Setup.equality, ``Stars.triple_eleven_equality, ``Stars.triple_eleven_contains,
       ``Stars.Eleven.Examples.distinct, ``Stars.Eleven.Examples.data, ``Stars.Eleven.Examples.extremal,
       ``Stars.Eleven.Examples.nonisomorphic,
+      ``Stars.Eleven.Examples.pair_partitions, ``Stars.Eleven.Examples.GroupIso.first,
+      ``Stars.Eleven.Examples.GroupIso.model, ``Stars.Eleven.Examples.GroupIso.map_attachment,
+      ``Stars.Eleven.Examples.GroupIso.map_group, ``Stars.Eleven.Examples.GroupIso.labels,
+      ``Stars.Eleven.Examples.ten_embedding, ``Stars.Eleven.Examples.group_iso,
+      ``Stars.Eleven.Examples.paired_iso, ``Stars.Eleven.Pattern.named,
+      ``Stars.Eleven.NamedRemainder.data, ``Stars.Eleven.NamedPattern.count,
+      ``Stars.triple_eleven_six_examples_iff, ``Stars.Eleven.Examples.seven_eq,
+      ``Stars.Eleven.Examples.ordinary_eq, ``Stars.Eleven.Examples.seven_data,
+      ``Stars.Eleven.Examples.seven_distinct, ``Stars.Eleven.Examples.seven_extremal,
+      ``Stars.Eleven.Examples.seven_nonisomorphic, ``Stars.Eleven.Examples.seven_only,
       ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
       ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
       ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,
