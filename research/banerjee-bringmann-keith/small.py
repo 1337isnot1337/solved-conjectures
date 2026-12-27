@@ -1,4 +1,6 @@
 # independent small checks in exact Python integers
+import sys
+if not __debug__: sys.exit('run without -O, the assertions are part of the check')
 from math import gcd,prod
 from fractions import Fraction
 def ser(a,b,N):
@@ -27,6 +29,7 @@ for a in range(2,6):
             c=Fraction(prod(2*b+1+2*j for j in range(1,a)),prod(2*j+1 for j in range(1,a+1)))
             assert Fraction(sum(p[D+1:D+1+L]),L)==c
 print("negative cases a<=5:",neg)
+assert [x[:2] for x in neg]==[(2,2)]
 # lower-half statement and Phi for 6<=a<=9 against exact residue-free bound
 for a in range(6,10):
     for b in range(a,a*a+3*a+1,7):

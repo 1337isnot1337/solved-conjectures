@@ -11,6 +11,8 @@ import sys
 from fractions import Fraction as F
 from mpmath import iv
 
+if not __debug__:
+    sys.exit('run without -O, the assertions are part of the check')
 iv.dps = 40
 SCALE = 1 << 80
 

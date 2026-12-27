@@ -1,6 +1,6 @@
 # Conjecture 5.2 of Banerjee, Bringmann and Keith
 
-**Status (27 December 2026): complete written proof, computer-assisted. Sections 1 to 3 and 8 have passed one independent reading. The re-reading of Sections 4 to 7 after corrections and one finite computation (a from 51 to 80) are pending. Do not cite this as a finished result yet.**
+**Status (27 December 2026): complete written proof, computer-assisted. All sections have passed an independent reading, Sections 1 to 3 and 8 by one session and Sections 4 to 7 by another. An independent reading of the C++ programs and one finite computation (a from 51 to 80) are pending. Do not cite this as a finished result yet.**
 
 Source: K. Banerjee, K. Bringmann, W. J. Keith, *On a conjecture of Andrews and Bachraoui*, [arXiv:2601.04014v1](https://arxiv.org/abs/2601.04014v1), Section 5. Tracking issue: [#189](https://github.com/1337isnot1337/solved-conjectures/issues/189).
 
