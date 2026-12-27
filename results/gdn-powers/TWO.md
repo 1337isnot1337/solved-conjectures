@@ -26,9 +26,9 @@ Since $2g>n$, there are no disjoint cycles. Thus
 where a cycle in a set operation stands for its vertex set. In particular $a$ is the sum of the weights of the $g$-cycles. Write $w$ for the sum for the $n$-cycles. Comparing coefficients gives
 ```math
  \begin{aligned}
-  D(z)-E(z)&=(-z)^g(a+bz+cz^2), & e_j(d)&=e_j(\lambda)\quad (j\lt g),\\
-  b&\le a e_1(d), & c&\le a e_2(d)+w.                       \tag{1}
- \end{aligned}
+  D(z)-E(z)&=(-z)^g(a+bz+cz^2), & e_j(d)&=e_j(\lambda)\quad (j\lt g),
+  \\ b&\le a e_1(d), & c&\le a e_2(d)+w.
+ \end{aligned} \tag{1}
 ```
 Indeed, cycles of length $n-1$ contribute nonpositively to both $b$ and $c$.
 
@@ -39,11 +39,11 @@ Set $m=2n-3$, $z=1/u$. For a rational function $R$ with poles among the eigenval
 enclosing these nodes and excluding $-1/z$. We check the path formula one path at a time, with vertex set $S$ and $s=|S|$. This normalization multiplies the integral in the cycle test by $u>0$. If $s\ge n-1$, the complement has size at most one and the test applies. Otherwise,
 ```math
  \begin{aligned}
-  G_S &= b_S p_{V\setminus S}-p=\sum_{C\cap S\ne\varnothing} w(C)b_{V\setminus C},\\
-  J(p_{V\setminus S}/p)
+  G_S &= b_S p_{V\setminus S}-p=\sum_{C\cap S\ne\varnothing} w(C)b_{V\setminus C},
+  \\ J(p_{V\setminus S}/p)
    &=J(1/b_S)+\sum_{C\cap S\ne\varnothing}w(C) J_C,\qquad
-  J_C=J\left(\frac{b_{V\setminus C}}{p b_S}\right).           \tag{2}
- \end{aligned}
+  J_C=J\left(\frac{b_{V\setminus C}}{p b_S}\right).
+ \end{aligned} \tag{2}
 ```
 The first term is nonnegative by divided differences. So are the $J_C$ for cycles of length at least $n-1$, since the numerator is $1$ or $x-d_i$ and $n+s\le m+1$.
 
@@ -67,11 +67,11 @@ Then
 ```math
  J_C=\frac{Q_k(W;z)}{E_W(z)}
        +\begin{cases}
-          (-z)^{g-k}T(z), & k\le g,\\
-          (a-T(z))/z, & k=g+1.
+          (-z)^{g-k}T(z), & k\le g,
+          \\ (a-T(z))/z, & k=g+1.
          \end{cases}                                         \tag{3}
 ```
-To see this, expand $(1+zx)^{-1}$ on the contour for small $z$. In the $j$th term the integral against $x^{m+j}$ extracts the coefficient of $x^{-1}$ at infinity. As $b_{V\setminus C}$ has degree two, the resulting series is $\sum_{j\ge0}(-z)^j r_{k+j}$, where
+To see this, expand $(1+zx)^{-1}$ on the contour for small $z$. In the term of index $j$ the integral against $x^{m+j}$ extracts the coefficient of $x^{-1}$ at infinity. As $b_{V\setminus C}$ has degree two, the resulting series is $\sum_{j\ge0}(-z)^j r_{k+j}$, where
 ```math
      \sum_{i\ge0}(-z)^i r_i
        =\frac{E_{d_{V\setminus C}}(z)}{E(z) E_{d_S}(z)}
