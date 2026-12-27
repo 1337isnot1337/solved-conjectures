@@ -24,6 +24,24 @@ Section 6 proves the comparison with the ball if the odd part of the
 support function satisfies a small curvature bound. The even part may
 be nonsmooth. The sign in the remaining cases is open.
 
+## What a counterexample would require
+
+The argument at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/ROUGHNESS.md>
+bounds the angular scale of the remaining obstruction. Normalize the
+centroid, volume and second moments as in the radial estimate. Write $L$
+for the mean absolute radial error from the unit ball and $F$ for its
+odd part. Assume $L>0$.
+
+If no double-lattice packing beats the sphere density by a fixed small
+multiple of $L$, then $F$ must have integral norm at least $cL$ in the
+band of spherical harmonics of degrees between $b/\sqrt L$ and
+$A/\sqrt L$, for absolute positive constants $b,c,A$. At every fixed
+separation between $\sqrt L$ and $\pi$, a positive fraction of direction
+pairs must see differences of order at least $L$ in $F$. This gives the
+desired density gain, for example, when a sequence of odd parts can be
+approximated in integral norm to error $o(L)$ by polynomials of degree
+$o(1/\sqrt L)$. This argument does not exclude the required oscillations.
+
 ## A uniform result for rounded bodies
 
 The proof at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/UNIFORM.md
@@ -86,3 +104,10 @@ The same reviewer separately checked the radial-contact draft with SHA-256
 The review covered the convex hull bound, harmonic projections, displacements,
 orientation average and mixed-volume criterion. It found no mathematical
 blocker. Section 6 now explicitly repeats the near-ball hypothesis.
+
+A different OpenAI Codex session checked the frequency argument at SHA-256
+`2159f09a4c453f0cc3abcf18b0b72c6c8bacb628958e5c579260ac26a32dd4e6`.
+It used the two earlier estimates, checked the negative tail, truncated
+convex hull, supporting-plane estimates, propagation through all angles
+and both spectral bounds, and reported no gap. This was an internal
+mathematical review, without a formal check or assessment of priority.
