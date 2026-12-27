@@ -4,6 +4,8 @@
 
 **Global comparison for smaller radii.** The rescaled sine projection gives sharp minimality for spherical disks up to the radius $`R`$ determined by $`R\tan R=\pi/3`$ in $`(0,\pi/2)`$. There is no closeness or topology assumption on the competitor. It also gives the sharp mass bound for real rectifiable currents in this range. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SCALED.md>. The original sine projection, including its global estimates for the full profile space, is at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SINE.md>.
 
+**One-sided systoles.** The conformal extremum theorem at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/FLOW.md> gives a different constraint on possible counterexamples. The squared shortest length of an orientation-reversing loop divided by area has no smooth conformal local maximum outside the projective plane. This still allows singular or degenerating limits.
+
 The related proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/PROJECTION.md> extends the projection to the whole circle hull. It gives a quadratic mass error for real rectifiable currents that agree with the hemisphere on a fixed rim collar.
 
 For the specific two-form in Züst’s Theorem 1.1 the quadratic comass estimate fails in both directions. The sharp logarithmic corrections are proved at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/COMASS.md>.

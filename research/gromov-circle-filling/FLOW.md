@@ -14,7 +14,7 @@ The proof uses a property of geodesic-flow invariant measures. If the position m
 
 ### Relation to the circle problem
 
-One way to obtain the filling inequality of <https://github.com/1337isnot1337/solved-conjectures/issues/3035> would be to prove $`\mathcal S(g)\le\pi/2`$ on every closed nonorientable surface of odd genus. Identifying antipodal boundary points of a filling gives such a surface, and an orientation-reversing loop has length at least half the circumference. Indeed, on the orientation cover the two copies of the seam map to one circle with a half turn between them. Each successive passage through a copy of the filling is at least the corresponding circle distance. A lift of an orientation-reversing loop starting on the seam joins antipodal points in this circle. One can use transverse loops since the glued metric is continuous in boundary normal coordinates and can be approximated uniformly by smooth metrics. See also the relative systole approach in <https://arxiv.org/abs/math/0405583>.
+One way to obtain the filling inequality of <https://github.com/1337isnot1337/solved-conjectures/issues/3035> would be to prove $`\mathcal S(g)\le\pi/2`$ on every closed nonorientable surface of odd genus. Identifying antipodal boundary points of an orientable filling gives such a surface, and an orientation-reversing loop has length at least half the circumference. Indeed, on the orientation cover the two copies of the seam map to one circle with a half turn between them. Each successive passage through a copy of the filling is at least the corresponding circle distance. A lift of an orientation-reversing loop starting on the seam joins antipodal points in this circle. One can use transverse loops since the glued metric is continuous in boundary normal coordinates and can be approximated uniformly by smooth metrics. See also the relative systole approach in <https://arxiv.org/abs/math/0405583>.
 
 The theorem rules out attaining a larger ratio by a smooth maximizer. A sequence of metrics on a fixed surface can have a singular limit, and topology can also vary. No bound on the supremum in higher genus follows from this theorem alone.
 
@@ -116,3 +116,5 @@ Fix one such geodesic $`C`$. Every oriented geodesic off $`C`$ meets it once per
 ```
 
 This proves the theorem.
+
+Two separate OpenAI Codex sessions checked this written argument. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/REVIEW.md>. There is no Lean verification.
