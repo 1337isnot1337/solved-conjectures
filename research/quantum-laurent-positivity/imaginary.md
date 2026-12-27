@@ -44,7 +44,7 @@ Put $p=c/s$ and $q=b/r$. Take a seed $V$ with principal coefficients, principal 
  B_V=\begin{pmatrix}
  0&0&-r\\0&0&s\\p&-q&0
  \end{pmatrix},
- \qquad D=\operatorname{diag}(c,b,rs).
+ \qquad D=\mathop{\mathrm{diag}}(c,b,rs).
 ```
 The displayed diagonal symmetrizes the matrix. The standard principal extension gives an integral compatible pair. Denote the full columns by $A,B,U$, respectively, and set $u=[U]_+$ and $w=[-U]_+$. Put $J=V(0,1)$, $W=V(2)$ and let $x$ be the new variable obtained at direction 2 from $J$. The seed $V$ is acyclic, so Tang's theorem gives positivity of $x$ at every seed of the chain through $W$. Our task is to identify one whole coset of this expansion.
 

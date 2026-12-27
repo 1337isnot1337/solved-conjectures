@@ -2,9 +2,9 @@
 
 This is a restricted case of [quantum Laurent positivity](https://github.com/1337isnot1337/solved-conjectures/issues/3042). The implication below combines two results in the same December 2026 source. It depends on the prime-power positivity theorem in that manuscript. No priority or independent verification of that theorem is claimed.
 
-Assume an integral quantum seed with principal matrix $B$ and compatibility diagonal $D=\operatorname{diag}(d_i)$. Thus the full exchange matrix satisfies $\widetilde B^T\Lambda=(D\mid 0)$. Use the convention of [Berenstein and Zelevinsky](https://doi.org/10.1016/j.aim.2004.08.003). Define
+Assume an integral quantum seed with principal matrix $B$ and compatibility diagonal $D=\mathop{\mathrm{diag}}(d_i)$. Thus the full exchange matrix satisfies $\widetilde B^T\Lambda=(D\mid 0)$. Use the convention of [Berenstein and Zelevinsky](https://doi.org/10.1016/j.aim.2004.08.003). Define
 ```math
- L=\operatorname{lcm}_i d_i,\qquad
+ L=\mathop{\mathrm{lcm}}_i d_i,\qquad
  G=\gcd\bigl(L,\ (d_i b_{ij})_{i,j}\bigr).
 ```
 The gcd includes $L$, so it is positive even for the zero matrix.
@@ -21,7 +21,7 @@ The two inputs are the following.
 Choose
 ```math
  r_i=G/\gcd(G,d_i),\qquad
- d_i^\sharp=r_i d_i=\operatorname{lcm}(G,d_i).
+ d_i^\sharp=r_i d_i=\mathop{\mathrm{lcm}}(G,d_i).
 ```
 Both $G$ and $d_i$ divide $d_i b_{ij}$, so $r_i$ divides every $b_{ij}$. Split direction $i$ into $r_i$ copies. The lifted principal entries are
 ```math
@@ -39,9 +39,7 @@ Here are details of the folding step to specify precisely what is needed from th
 ```math
  \Lambda^\sharp=
  \begin{pmatrix}
- 0&0&-D^\sharp\\
- 0&0&0\\
- D^\sharp&0&(B^\sharp)^T D^\sharp
+ 0&0&-D^\sharp\\  0&0&0\\  D^\sharp&0&(B^\sharp)^T D^\sharp
  \end{pmatrix}.
 ```
 Here $D^\sharp$ repeats $d_i^\sharp$ on all copies. Skew-symmetry and compatibility follow by multiplication. Replace each mutation by all mutations of its block. They commute since the block has zero internal entries. In the principal update the sum over the active copies cancels the divisor in the active row. This preserves the displayed form of the principal entries and the copying rule for the old frozen entries.
@@ -57,8 +55,7 @@ For an ordinary block of size $r$ and original width $d$, assign the shifts $d(2
 Project a normalized monomial of exponent $h$ linearly to $v^{wh}M(\pi h)$. The projection commutes with the reverse expansion on the exponents above, by the identities
 ```math
 \begin{aligned}
- F_{rx}^d(z)&=\prod_{j=0}^{r-1} F_x^{rd}(v^{d(2j+1-r)}z),\\
- F_{rx+\delta}^d(z)&=F_{x+\delta}^{rd}(z)
+ F_{rx}^d(z)&=\prod_{j=0}^{r-1} F_x^{rd}(v^{d(2j+1-r)}z),\\  F_{rx+\delta}^d(z)&=F_{x+\delta}^{rd}(z)
        \prod_{j=1}^{r-1}F_x^{rd}(v^{d(2j-r)}z).
 \end{aligned}
 ```
@@ -66,6 +63,6 @@ For $x>0$ these follow by sorting the factors by index modulo $r$. For $x=0$ the
 
 ## Example and limitation
 
-Suppose all $d_i$ belong to two distinct primes $p,q$. If $p$ divides the entries $b_{ij}$ between every pair of directions of width $q$, then $p$ divides every entry of $DB$, including the cross terms by skew-symmetry. The criterion proves positivity in **both** types of direction with this one assumption. It also applies with $p,q$ interchanged. For $D=\operatorname{diag}(2,2,3,3)$ it suffices that $b_{34}$ be even or that $b_{12}$ be divisible by three. The corresponding two-prime corollary in the manuscript gives one type of variable under each individual assumption.
+Suppose all $d_i$ belong to two distinct primes $p,q$. If $p$ divides the entries $b_{ij}$ between every pair of directions of width $q$, then $p$ divides every entry of $DB$, including the cross terms by skew-symmetry. The criterion proves positivity in **both** types of direction with this one assumption. It also applies with $p,q$ interchanged. For $D=\mathop{\mathrm{diag}}(2,2,3,3)$ it suffices that $b_{34}$ be even or that $b_{12}$ be divisible by three. The corresponding two-prime corollary in the manuscript gives one type of variable under each individual assumption.
 
 If both divisibilities fail in this example, then $L/G=6$. The uniform lift above no longer reduces the problem to a single prime. The general case remains open.

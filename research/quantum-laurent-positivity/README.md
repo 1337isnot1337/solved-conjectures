@@ -15,7 +15,7 @@ In a shortest failure ending in two noncommuting directions $i,k$, the starting 
 
 ## An arithmetic case for all words
 
-The [criterion on the compatibility integers](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/widths.md) combines the prime-power theorem in Mıhcı's December manuscript with the accompanying folding argument. It applies when the least common multiple of the compatibility integers, divided by its gcd with all entries of $DB$, is one or a prime power. For example, when $D=\operatorname{diag}(2,2,3,3)$, it suffices that $b_{34}$ be even or $b_{12}$ be divisible by three. This implication depends on the external prime-power theorem, which has not been independently verified here.
+The [criterion on the compatibility integers](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/widths.md) combines the prime-power theorem in Mıhcı's December manuscript with the accompanying folding argument. It applies when the least common multiple of the compatibility integers, divided by its gcd with all entries of $DB$, is one or a prime power. For example, when $D=\mathop{\mathrm{diag}}(2,2,3,3)$, it suffices that $b_{34}$ be even or $b_{12}$ be divisible by three. This implication depends on the external prime-power theorem, which has not been independently verified here.
 
 ## A rank-two remainder
 
@@ -40,5 +40,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | First frozen degree | Promoted matrix and opposite support, row signs, insertion and removal, exact division and classical specialization. Assumes the cited separation, sign and duality results | `15a781a4319e3c53a9c6f1e104d6f0f4f08d606feb0683967f931f804539cdd6` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
+
+The arithmetic, imaginary-component and first-degree notes received typesetting changes to named operators after review. Two displays in the arithmetic note also had their line breaks moved for GitHub.
 
 The [initial literature screen](https://github.com/1337isnot1337/solved-conjectures/issues/3042) distinguishes positive Laurent coefficients of cluster monomials from structure constants and general wall factors. For instance [Nakanishi's negative wall exponents](https://arxiv.org/abs/2202.01588) do not supply a counterexample to this target.

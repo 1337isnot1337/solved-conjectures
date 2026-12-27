@@ -2,7 +2,7 @@
 
 This note treats one layer in [quantum Laurent positivity](https://github.com/1337isnot1337/solved-conjectures/issues/3042). It concerns paths of arbitrary length. The argument uses classical positivity but does not assume quantum positivity in any rank.
 
-Start with principal coefficients at a seed $S$ with principal matrix $B$, symmetrizer $D=\operatorname{diag}(d_i)$, and the standard integral compatible form. Fix $x=X_{j;S}$. At a seed $T$ along a path from $S$ write $B_T$ for its principal matrix and $C$ for its frozen rows. At the next mutation $k$ let $c=C e_k$ be the active column, taken **before** the mutation. We use $v=q^{1/2}$.
+Start with principal coefficients at a seed $S$ with principal matrix $B$, symmetrizer $D=\mathop{\mathrm{diag}}(d_i)$, and the standard integral compatible form. Fix $x=X_{j;S}$. At a seed $T$ along a path from $S$ write $B_T$ for its principal matrix and $C$ for its frozen rows. At the next mutation $k$ let $c=C e_k$ be the active column, taken **before** the mutation. We use $v=q^{1/2}$.
 
 **Theorem.** Suppose that all active columns on the path with $c_j=0$ lie on one line. Then at every step the coefficients of $x$ at all frozen exponents $r$ with $r_j=1$ belong to $\mathbb N[v^{\pm1}]$.
 
@@ -35,20 +35,20 @@ where $e=d_k$ and $m=h_k$. This is the normalized quantum binomial formula. The 
 To see the other inequality promote the frozen variables to mutable variables, without ever mutating them. The full starting principal matrix, symmetrizer and compatible form can be taken as
 ```math
  \bar B=\begin{pmatrix}B&-I\\ I&0\end{pmatrix},
- \quad \bar D=\operatorname{diag}(D,D),
+ \quad \bar D=\mathop{\mathrm{diag}}(D,D),
  \quad \bar\Lambda=\begin{pmatrix}0&-D\\D&B^T D\end{pmatrix}.
 ```
 The variables on our path are unchanged. In this larger pattern
 ```math
  \bar B_T=\begin{pmatrix}B_T&-D^{-1}C^T D\\ C&0\end{pmatrix},
- \qquad \bar C_T=\operatorname{diag}(C,I),
+ \qquad \bar C_T=\mathop{\mathrm{diag}}(C,I),
 ```
 where $\bar C_T$ denotes the principal-coefficient $c$-matrix for the larger principal part. Indeed the bottom-right block stays zero because the two entries in each possible mutation correction there have opposite weak signs. The active row toward the added labels has signs opposite to $c$, so no correction enters the added columns of $\bar C_T$.
 
 Now start at $T$ with the opposite matrix and form, replacing $v$ by $v^{-1}$. This preserves supports, since the exchange branches are interchanged. By [Tran's quantum separation formula, Theorems 5.3 and 6.1](https://arxiv.org/pdf/0904.3291) the support lies in
 ```math
  G_S^{-\bar B_T;T} e_j-\bar B_T\mathbb N^{2n},
- \qquad n=\operatorname{rank}(D).
+ \qquad n=\mathop{\mathrm{rank}}(D).
 ```
 The classical constant-term hypothesis in Theorem 6.1 follows from sign coherence. By the two tropical dualities above, $G_S^{-\bar B_T;T}=\bar D^{-1}\bar C_T^T\bar D$. The last $n$ entries of its $j$-th column vanish. Thus $r=-C q$ with $q\ge0$, as required. This also works when $B$ is singular.
 
