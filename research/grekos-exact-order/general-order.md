@@ -1279,9 +1279,15 @@ The [limit construction](GrekosExactLimit.lean),
 [least-order argument](GrekosExactLeast.lean) and
 [endpoint comparison](GrekosExactOrder.lean) require
 `GrekosExact.GapExtension h`. The construction of an extension at every
-stage, including the two validators, remains outside Lean.
+stage, including the realization of the two validators, remains a written
+argument. See the [local certificates](local-certificates.md) for formal
+checks of the schedules, signed digit tests, joint decoding, pinning and
+paired height coverage. In particular, [`GrekosCompose.pinning`](GrekosComposePins.lean)
+bounds the number of corrected target digits needed to keep one candidate
+absent, and [`GrekosHeight.guarded_cover`](GrekosHeightCover.lean) constructs
+both rows once the numerical and incidence hypotheses hold.
 
-Two parts of that construction have separate formal checks.
+Two other parts of the construction have separate formal checks.
 
 * [Binary words](GrekosBinary.lean). The reading on a set of coordinates
   counts the words that are one throughout it. The theorem `unique` recovers
@@ -1321,8 +1327,8 @@ python3 -I -B research/grekos-exact-order/check_general.py
 ```
 
 The [verifier](verify_orders.sh) rebuilds nine prior modules and
-eighteen research modules, checks 82 theorem signatures and 21 further
-statements, audits 82 results for axioms and runs `leanchecker`. With
+42 research modules, checks 158 theorem signatures and 32 further
+statements, audits 158 results for axioms and runs `leanchecker`. With
 Lean 4.35.0 the axiom reports used only `propext`, `Classical.choice`
 and `Quot.sound`. The [Python check](check_general.py) tests endpoint
 splits, clipping, capacities and guard inequalities for synthetic profiles
