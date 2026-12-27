@@ -11,7 +11,7 @@ Let $`\mu`$ be a non-atomic self-similar probability for a finite system on the 
  \mu=\sum_{i=1}^r w_i (F_i)_*\mu,\qquad F_i(x)=s_i x+t_i,\qquad
  0\lt |s_i|\lt 1,\quad w_i>0,\quad \sum_i w_i=1.
 ```
-Let $`X`$ denote the compact support. Write $`e(u)=\exp(2\pi i u)`$, $`\widehat\mu(t)=\int e(tx)\,d\mu(x)`$ and $`\|u\|=\operatorname{dist}(u,\mathbb Z)`$. Fix $`0\lt\sigma\le1`$ such that
+Let $`X`$ denote the compact support. Write $`e(u)=\exp(2\pi i u)`$, $`\widehat\mu(t)=\int e(tx)\,d\mu(x)`$ and $`\|u\|=\mathop{\mathrm{dist}}(u,\mathbb Z)`$. Fix $`0\lt\sigma\le1`$ such that
 ```math
  \mu(I)\le C |I|^\sigma\qquad\text{for every interval }I .
  \tag{1}

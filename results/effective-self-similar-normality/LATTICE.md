@@ -4,7 +4,7 @@ OpenAI Codex and Cinna Davis · 27 December 2026 · [Research record](https://gi
 
 This is the near-rational case of the proposed discrepancy argument. The steps for other parameters and the almost sure conclusion are separate.
 
-Let $`B\ge2`$ be an integer which is not a perfect power. Write $`e(u)=\exp(2\pi i u)`$ and $`\|u\|=\operatorname{dist}(u,\mathbb Z)`$. Consider an invariant probability
+Let $`B\ge2`$ be an integer which is not a perfect power. Write $`e(u)=\exp(2\pi i u)`$ and $`\|u\|=\mathop{\mathrm{dist}}(u,\mathbb Z)`$. Consider an invariant probability
 ```math
  \mu=\sum_{i=1}^r w_i (F_i)_*\mu,\qquad F_i(x)=s_i x+t_i,\quad
  w_i>0,\quad\sum_i w_i=1,\quad 0\lt |s_i|\lt 1 .
@@ -27,7 +27,7 @@ This suffices for a power of a logarithm when $`q`$ is bounded, and gives faster
 
 ## 1. Freezing the maps
 
-Replace $`s_i`$ by $`s_i'=\operatorname{sgn}(s_i)B^{-p_i/q}`$, leaving all translations and probabilities unchanged. Denote the maps, measure and Fourier modulus by $`F_i',\nu,U=|\widehat\nu|`$. Both families contract by at most some fixed $`\rho\lt1`$ and preserve a common bounded interval. Their coded limits for the same sequence differ by at most
+Replace $`s_i`$ by $`s_i'=\mathop{\mathrm{sgn}}(s_i)B^{-p_i/q}`$, leaving all translations and probabilities unchanged. Denote the maps, measure and Fourier modulus by $`F_i',\nu,U=|\widehat\nu|`$. Both families contract by at most some fixed $`\rho\lt1`$ and preserve a common bounded interval. Their coded limits for the same sequence differ by at most
 ```math
  C B^{-4H}\sum_{j\ge0}\rho^j .
 ```
