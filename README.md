@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 277 verified · 🟡🟢 71 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -125,7 +125,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **131.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **379.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ |
 | **132.** [Huynh and coauthors on a least graph containing every planar graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) | ⬜ | **380.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ✅ |
 | **133.** [Huynh and coauthors on universal graphs for list colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) | ⬜ | **381.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | 🟡 |
-| **134.** [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | ⬜ | **382.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ✅ |
+| **134.** [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | ✅ | **382.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ✅ |
 | **135.** [Liu–Norin–Wood on tree-decompositions of 3-dimensional grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/README.md) | ⬜ | **383.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | 🟡 |
 | **136.** [Dvořák and coauthors on nearest-neighbour graphs in products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) | ⬜ | **384.** [Revised Tan–Zhou conjecture](results/revised-tan-zhou-luroth/) | ✅ |
 | **137.** [Huynh and coauthors on acyclic colouring and universal graphs for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) | ⬜ | **385.** [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | 🟡 |

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof on universal graphs for classes with few balls
+
+New Lean modules prove [both theorems and the corollary](results/small-class-universal/FORMALIZATION.md) on Lehner’s problem, with an explicit matrix-group construction in place of the counting lemma for matchings.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.

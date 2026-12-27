@@ -5039,6 +5039,10 @@ The Lean module [`ErdosFaudreeSubdividedStars.lean`](https://github.com/1337isno
 
 The Lean module [`ErdosGalvinHajnalStrongValency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) proves the ZFC theorems and implications of the written account and is part of the `scripts/verify_lean.sh` package gate. It proves no consistency statement. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md).
 
+## Lehner’s problem on universal graphs for classes with few balls
+
+The Lean module [`SmallClassUniversal.lean`](../lean/Conjectures/SmallClassUniversal.lean) proves both written theorems, the corollary and the answer to Problem 35.3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/small-class-universal/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
