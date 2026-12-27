@@ -37,3 +37,9 @@ A [two-vertex color-class exclusion](two-vertices.md) raises the minimum order o
 ## Reconfiguration with one type removed
 
 [The extension lemmas](reconfiguration.md) give a proper coloring if one type becomes pairwise intersecting after deleting at most $`\lfloor(k-2)/2\rfloor`$ of its edges. The other types can be arbitrary. More generally it suffices to give the other types a proper partial coloring with at most $k-2$ colors in which at least one edge of each disjoint pair in the first type sees two different colors. [Small-board checks](check_reconfiguration.py). This leaves the unrestricted even case open.
+
+## Balanced colorings and local obstructions
+
+For even $k$ and at most $3k$ vertices, a hypergraph covered by $k$ types has a proper $k$-coloring with at most three vertices of each color. The [short proof](few-vertices.md) replaces the pairs and triples of each type by a matching and applies an equitable coloring theorem of Kierstead and Kostochka. The implied order bound for a counterexample was already known from the [two-vertex argument](two-vertices.md). [Check](check_few.py).
+
+A counterexample contains, for every $j$ with $1\le j\lt k$, a vertex set that is not $j$-colorable and in which each vertex sees at most $j$ types. For $j=2$ such sets need not come from odd cycles of pairs. The [note on local types](local-types.md) proves this with an eight-vertex example built from the $2$-$(6,3,2)$ design. [Check](check_local.py). Both notes are partial, and the general even case stays open.
