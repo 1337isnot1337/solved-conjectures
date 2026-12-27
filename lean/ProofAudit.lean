@@ -18219,7 +18219,12 @@ run_cmd do
     `GyarfasSarkozyEqualMatchings.max_colors_C,
     `ErdosLoxtonChainSums.primorial_power_lower_bound,
     `ErdosNathansonSquarefreePartitions.theorem1,
-    `ErdosNathansonSquarefreePartitions.theorem2]
+    `ErdosNathansonSquarefreePartitions.theorem2,
+    `ErdosVertexCriticalOrientations.extremal_deletion,
+    `ErdosVertexCriticalOrientations.retained_edges_lower,
+    `ErdosVertexCriticalOrientations.exists_sharp_deletion,
+    `ErdosVertexCriticalOrientations.deletion_two,
+    `ErdosVertexCriticalOrientations.vertexCritical_one_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
