@@ -35,6 +35,8 @@ Suppose $q$ is a pure deletion with $12\mid q$. Put $u=2q/3$. Require that $u,2u
 
 All four fresh speeds are multiples of four. The old witnesses remain, including those for $q$. For $2q$ and $4q$ use the half speed, with $m=2$ and $b=2$. For $u$ and $2u$ use respectively $q$ and $2q$ with $m=6$ and $b=2$ on $[-1,1/3]$. Then $2u$ itself as a witness has $m=8$ or $4$ and $b=-4$, covering $[0,1]$. The net gain is one. The new deletion $4q$ can play the same role again. This is the [deleted-speed extension](https://github.com/1337isnot1337/solved-conjectures/blob/ce859026f10f21fb67780ef232aaf8ce3bb35c43/research/shifted-lonely-runner/EXTENSION.md).
 
+This step abstracts a pattern already present in [Daria Poliakova’s Section 3](https://arxiv.org/pdf/2609.23952#page=4). Start by deleting 12 and installing 3 and 9 each at phase $1/4$. For the lost seed these have $m=1,3$, respectively, and cover opposite odd residues. Applying the step at 12 and then 48 gives exactly her Section 3 rule. Our use of the pattern is to iterate it inside other templates.
+
 ## Ordinary budget
 
 The label of a speed is its part coprime to 210, obtained by removing all factors of 2, 3, 5 and 7. Start with the 109 single ordinary rules and 242 listed combinations, all of label 1. A combination scales its constituents by their listed odd factors. The checker verifies the budget, common phase-zero overlaps, label, net saving and span. A move $(t,g,s)$ at budget $x\ge t$ saves $g$ using only speeds with exponent of 7 strictly below $s$. Each patch preserves the label and exponent of 7.
@@ -65,7 +67,7 @@ This replaces the entire ordinary solutions on the labels $cH$. The helper is in
 
 For a finite set of auxiliary primes $P$ use only helpers whose labels are $P$-smooth, meaning all prime factors belong to $P$. Write a scale as $c=rm$ where $m$ is $P$-smooth and $r$ is coprime to $210\prod_{p\in P}p$. This is unique, and placements at different roots $r$ have disjoint labels. Fix a cutoff $M$ and $Y=624(M+1)$. At root budget $X=N/r<Y$, a positive helper has $m\le M$. Its contribution is available on $[am,bm)$ and reserves the set $mH$ within this root.
 
-Let $D_P(X)$ be the maximum total extra weight of disjoint choices at this root for $X<Y$ and zero above or at $Y$. The checker sweeps all endpoints, counting a window at the left endpoint only. A change can affect only components incident to a changed label, before or after the change. Components on disjoint labels add. Among equal label sets take the largest weight. Within each component branch on omitting an option or taking it and removing its entire closed conflict neighborhood. An isolated positive option is always taken. This gives the exact value by induction on the number of options. For jumps $(v,d)$ of $D_P$, including its return to zero at $Y$, put
+Let $D_P(X)$ be the maximum total extra weight of disjoint choices at this root for $X<Y$ and zero above or at $Y$. The checker sweeps all endpoints, counting a window at the left endpoint only. A change can affect only components incident to a changed label, before or after the change. Components on disjoint labels add. Among equal label sets take the largest weight. Within each component branch on omitting an option or taking it and removing its entire closed conflict neighborhood. An isolated positive option is always taken. Split disconnected subproblems again after branching. If the current closed neighborhood of option $i$ is contained in that of a distinct option $j$ and $i$ has at least as much weight, discard $j$. Any feasible set using $j$ can substitute $i$ without losing weight or meeting a new conflict. This gives the exact value by induction on the number of options. For jumps $(v,d)$ of $D_P$, including its return to zero at $Y$, put
 $$
  I_P=\sum_{v}\frac{d}{v}.
 $$
@@ -73,7 +75,7 @@ This integral of $D_P(X)/X^2$ is also the contribution per unit seed budget befo
 
 ## Three nested sweeps
 
-Let $P$ range over the prime divisors of the helper labels up to 23, then 53, then 151. Their respective cutoffs $M$ are $10^9$, $5\cdot10^6$ and $10^6$. At each step replace the previous packing only inside new roots with $X<Y$. Outside those roots keep every earlier choice.
+Let $P$ range over the prime divisors of the helper labels up to 23, then 53, then 151. Their respective cutoffs $M$ are $25\cdot10^6$, $2.5\cdot10^6$ and $10^6$. At each step replace the previous packing only inside new roots with $X<Y$. Outside those roots keep every earlier choice.
 
 To see exactly what is displaced, let $Q$ be the preceding prime set. Every $Q$-root inside a $P$-root $r$ has the form $ru$ for a unique $(P\setminus Q)$-smooth integer $u$. No $Q$-root straddles two $P$-roots. Its old budget $X/u$ is below the previous cutoff boundary because $X<Y$ and boundaries decrease. Thus the previous tier used exactly $D_Q(X/u)$ there, regardless of anything retained outside the previous cutoff. Only $u\le M$ can contribute. Integrating up to $Y$, the displaced sum is
 $$

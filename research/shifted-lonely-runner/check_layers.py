@@ -32,7 +32,7 @@ DIGEST = {
     "rules": "6afb0ab213be6f7292d02f4361a121d6f9cc1240cff16428f65e5031f7488cc8",
 }
 CAP = 100_000_000_000
-TIERS = ((23, 1_000_000_000), (53, 5_000_000), (151, 1_000_000))
+TIERS = ((23, 25_000_000), (53, 2_500_000), (151, 1_000_000))
 BASE = Q(8, 35)
 
 
@@ -48,6 +48,10 @@ def controls():
     check(all(covered(v, patch) for v in (8, 16, 24, 48)), "patch")
     check(not covered(48, {12: (2, 2)}), "erased witness passed")
     check(not list(extensions(6, {12: None, 16: (0, 0)})), "collision")
+    for w in range(1, 5):
+        # A four-cycle and a tail, checked against explicit legal pairs.
+        sample = (((1, 2), 2), ((2, 3), 1), ((3, 4), w), ((4, 1), 1), ((4, 5), 2))
+        check(pack(sample) == max(4, 2 + w), "joint conflicts")
     check(pack((((1, 2), 2), ((1, 3), 2), ((2, 4), 1))) == 3, "packing")
     check(pack((((1, 2), 3), ((1, 3), 1), ((2, 4), 1))) == 3, "weight")
 
@@ -184,14 +188,17 @@ def jumps(moves, top):
 def layers(root):
     old, new = {}, {}
     count = 0
+    example = False
     for t, g, s, rule in ordinary(root):
         count += 1
         check(s > 0 and all(label(v) == 1 and v % 7**s for v in rule), "span")
         old[t, s] = max(old.get((t, s), 0), g)
         new[t, s] = max(new.get((t, s), 0), g)
-        for k, (x, _) in enumerate(extensions(t, rule), 1):
+        for k, (x, q) in enumerate(extensions(t, rule), 1):
+            if (count, t, g, s, k, x, q) == (197, 150000, 65, 2, 1, 155520, 77760):
+                example = True
             new[x, s] = max(new.get((x, s), 0), g + k)
-    check(count == 351, "menu")
+    check(count == 351 and example, "menu and worked example")
     a, b = jumps(old, CAP), jumps(new, CAP)
     check(bisect_right(a, 51_018_336) == 341, "old jumps")
     check(a[:84] == b[:84] and a[84:86] == [158760, 172032], "reference")
@@ -200,14 +207,16 @@ def layers(root):
     delta = BASE * (sum(Q(1,x) for x in b) - sum(Q(1,x) for x in a)
                     - Q(len(b)-len(a), CAP))
     check(delta > Q(1224, 10**9), "density increment")
-    print("ordinary", len(a), len(b), "increment x 10^15", int(delta * 10**15))
+    print("ordinary", len(a), len(b), "increment x 10^15", int(delta * 10**15), flush=True)
     return b
 
 
 def windows(root, steps):
     records, primes = [], set()
-    for t, g, _, rule in parse(table(root, "bonus", "boost", "sharing",
-                                    "rational", "late", "rules")):
+    helper_rows = list(parse(table(root, "bonus", "boost", "sharing",
+                                   "rational", "late", "rules")))
+    check(len(helper_rows) == 68, "helper count")
+    for t, g, _, rule in helper_rows:
         H = tuple(sorted({label(v) for v in rule}))
         for h in H:
             d, p = h, 2
@@ -231,27 +240,42 @@ def windows(root, steps):
     return records, sorted(primes)
 
 
-@lru_cache(maxsize=65536)
+@lru_cache(maxsize=32768)
 def independent(weights, conflicts):
-    # Each bit represents one active helper. Closed neighborhoods include self.
+    # Weighted independent sets of the conflict graph. Each closed
+    # neighborhood includes the vertex itself.
     @lru_cache(None)
     def best(mask):
         if not mask:
             return 0
-        todo = mask
+        part, fringe = 0, mask & -mask
         width = 0
-        while todo:
-            bit = todo & -todo
-            todo -= bit
+        while fringe:
+            bit = fringe & -fringe
             i = bit.bit_length() - 1
+            part |= bit
             close = conflicts[i] & mask
             if close == bit:
                 return weights[i] + best(mask ^ bit)
+            candidates = close ^ bit
+            while candidates:
+                other = candidates & -candidates
+                candidates ^= other
+                j = other.bit_length() - 1
+                # Replace j by i without blocking a previously allowed choice.
+                if weights[i] >= weights[j] and close & ~conflicts[j] == 0:
+                    return best(mask ^ other)
+            fringe = (fringe | close) & ~part
             if close.bit_count() > width:
                 width, pivot = close.bit_count(), i
+        if part != mask:
+            return best(part) + best(mask ^ part)
         return max(best(mask ^ (1 << pivot)),
                    weights[pivot] + best(mask & ~conflicts[pivot]))
-    return best((1 << len(weights)) - 1)
+
+    result = best((1 << len(weights)) - 1)
+    best.cache_clear()
+    return result
 
 
 def pack(options):
@@ -330,6 +354,7 @@ def sweep(primes, limit, records):
 
     jumps_here = []
     current = 0
+    print("start tier", max(primes), "changes", len(events), flush=True)
     for x, changes in sorted(events.items()):
         touched = {z for _, item in changes for z in item[0]}
         before = affected(touched)
@@ -372,6 +397,7 @@ def main(root):
     controls()
     steps = layers(root)
     records, primes = windows(root, steps)
+    print("verified windows", len(records), flush=True)
     density = BASE * sum(Q(1, x) for x in steps)
     old_primes, previous, cap = set(), [], None
     for last, limit in TIERS:
