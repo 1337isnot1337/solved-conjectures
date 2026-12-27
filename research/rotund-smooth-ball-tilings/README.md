@@ -2,11 +2,13 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
-**There is a normed space that is both strictly convex and Gâteaux smooth and is tiled by pairwise disjoint closed balls of radius 1. This answers [Problem 6.5](https://arxiv.org/pdf/2505.04267v1.pdf#page=24) of De Bernardi, Russo and Somaglia as printed. The space is not complete, and the same question for Banach spaces stays open.**
+**There is an infinite-dimensional, nonseparable normed space that is both strictly convex and Gâteaux smooth and is tiled by pairwise disjoint closed balls of radius 1. This answers [Problem 6.5](https://arxiv.org/pdf/2505.04267v1.pdf#page=24) of De Bernardi, Russo and Somaglia as printed. The space is not complete, and the same question for Banach spaces stays open.**
 
-The problem asks: "Does there exist a rotund and/or smooth normed space $`X`$ that admits a tiling by balls?" A tiling is a cover by closed balls whose interiors do not overlap. Rotund means strictly convex, so the unit sphere contains no segment.
+The problem asks: "Does there exist a rotund and/or smooth normed space $`X`$ that admits a tiling by balls?" A tiling is a cover by closed balls whose interiors do not overlap. Rotund means strictly convex, so the unit sphere contains no segment. The source considers only infinite-dimensional spaces, because the real line is a trivial example.
 
 Several theorems pointed towards a negative answer. A separable normed space has no tiling by strictly convex bodies. Locally uniformly rotund and Fréchet smooth Banach spaces have no tiling by balls. The known infinite-dimensional examples of ball tilings come from $`c_0`$, from $`\ell_1(\Gamma)`$ and from renormings of Hilbert spaces, and none of their unit balls is strictly convex.
+
+Strict convexity and Gâteaux smoothness cannot be strengthened much here. De Bernardi and Veselý [proved](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9DC9A48FE5047D546E3455666D237B0B/S0008414X00007689a.pdf/tilings-of-normed-spaces.pdf) that a locally uniformly rotund normed space has no disjoint tiling by balls and that a disjoint tiling of a normed space never consists of Fréchet smooth bodies. Neither statement needs completeness.
 
 ## Results
 
