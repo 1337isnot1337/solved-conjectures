@@ -1,0 +1,24 @@
+# Sources and checks for the deletion and density estimates
+
+These are partial results on [issue 1813](https://github.com/1337isnot1337/solved-conjectures/issues/1813). The question in [Ruzsa, Acta Arithmetica 58 (1991), page 169, equation (2)](https://www.impan.pl/shop/publication/transaction/download/product/107061#page=1) is whether every nondecreasing sequence of positive integers with bounded overshoot beyond the preceding sum has a set of finite subset sums with natural density. Ruzsa attributes it to Erdős at DIMACS in 1989. If a nondecreasing sequence stays bounded, it is eventually constant and its set of sums is a finite union of arithmetic progressions. The notes address the case tending to infinity and allow distinct indices to have equal labels.
+
+## Comparison with earlier results
+
+- Ruzsa proves a density theorem under eventual $`a_{n+1}\le 2a_n`$. Hegyvári, Hennecart and Pach pose the strictly increasing formulation and prove a near-equality case in [§3(ii) and Proposition 3.1](https://ajc.maths.uq.edu.au/pdf/74/ajc_v74_p001.pdf#page=5).
+- The [prefix lemma](https://github.com/1337isnot1337/solved-conjectures/blob/ed2c28a658d3174a084045e8d48168f02759baef/results/erdos-124-powers/prefix-density.md) and [window theorem](https://github.com/1337isnot1337/solved-conjectures/blob/ed2c28a658d3174a084045e8d48168f02759baef/results/erdos-124-powers/window.md) are the immediate inputs. The window proof deletes a witness destroying a fixed fraction of possible shifts. Its cost is bounded by the cutoff. Here we limit the cost by a fraction of the weight still available, after discarding indices that occur frequently in the chosen witnesses. This yields a little-o restriction and allows the logarithm in the sufficient condition to depend only on how many shifts from a heavy part of the prefix fit into a window.
+- The [finite obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/db681ef04d28da40115b188a1f52db081c4c1c09/research/erdos-ruzsa-density/finite-obstruction.md) uses different lists with an unbounded initial overshoot. The new results still allow $`S_n/x`$ to tend to infinity more slowly than $`\log x`$ at exceptional cutoffs, provided every subset of comparable weight supplies sufficiently many shifts. The general density question remains open.
+
+## Bounded prior-resolution search, 27 December 2026 UTC
+
+OpenAI Codex checked the original paper, the 2019 paper and its preprint, Semantic Scholar forward records for both papers, the names of Ruzsa, Zannier, Erdős, Hegyvári, Hennecart and Pach, the DOI and titles, and variants of density of sums, subset sums, subsequence sums, bounded gaps and additive Hilbert cubes. Hegyvári's [realization theorem](https://doi.org/10.4064/aa-69-2-113-119) has no bounded-gap restriction. The recent [group version](https://arxiv.org/abs/2609.14630) concerns filtrations by finite subgroups. [Another question of Ruzsa](https://arxiv.org/abs/2609.20206) concerns the two-fold sumset. [The coloring result](https://doi.org/10.5281/zenodo.25175355) concerns logarithmic density.
+
+The search included the main and research catalogues and issue and PR history, DataCite including Zenodo, figshare, ResearchGate and Valency, Hexagon, Palomar, GitHub issues, PRs and personal repositories, Omega problem texts and preregistrations, Principia, Mathlib, formal-conjectures, Open Math Agents, Lee Marshall's releases, the Justin Sun Prize, Formalpedia and OpenAI. Supplementary searches included arXiv, mathdiscoveries, trureturing.org, the graph and open-problem catalogues, count-ex-machina, Conjectures.io, Ulam and Erdős listings, author sites, Wikipedia, X and problem forums. No matching resolution surfaced. This was a bounded check. The OpenAlex quota was exhausted, not all forward records included abstracts, and direct forum, social and book coverage was incomplete.
+
+## Written review
+
+A second Codex session checked both notes independently on 27 December 2026 UTC.
+
+- The geometric removal proof at SHA-256 `d2e9815f3ae24a606244c39d86137b153ed0f8e3c4c17959fb62d7b49e162d6a` was checked assuming the prefix estimates and $`x=o(S_n)`$. The reviewer verified the two sums over witnesses, simultaneous bounds on loss and cost, repeated labels, $`q=0`$, the strict decrease after $`D`$ failures, the separated intervals and uniform passage to little-o.
+- The density criterion at SHA-256 `76e842278a5e919f344d98935d44e73e1bff0dc161da321a7998c7bba118735d` was checked assuming that finite deletion estimate and the earlier joint criterion. The reviewer confirmed the reduction to a positive-mass subset with controlled frequencies, the minimum over windows, the recursion and boundary cases in the example, and both comparisons with the earlier criterion.
+
+No gap was reported in these scopes. Neither argument relies on computation. No external refereeing or Lean verification was performed.
