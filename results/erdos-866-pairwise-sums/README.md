@@ -1,12 +1,18 @@
-# Seven summands reduce to five in Erdős #866
+# Pairwise sums of seven or more integers in Erdős #866
 
 **Partial result on an open problem.** [Issue #1364](https://github.com/1337isnot1337/solved-conjectures/issues/1364) · [Problem statement](https://www.erdosproblems.com/866) · [Sources and scope](sources.md)
+
+At seven summands the surplus over $N$ needed in $`[1,2N]`$ is
+```math
+ O\!\left(N^{7/8}/(\log N)^{1/400}\right).
+```
+The [logarithmic saving](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral.md) holds even for positive summands with all sums different. For each fixed $`k\ge7`$, put $`d=2^{k-7}`$. The corresponding bound is $`O_k(N^{1-1/(8d)}(\log N)^{-1/(400d)})`$. It follows by counting triples and squares and estimating the Fourier coefficients at two different scales. [Comparison with prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral-sources.md) · [Independent review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral-review.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/verify-spectral.py).
 
 For seven distinct integer summands, all sufficiently large extremal sets contain even numbers from only one class modulo four. This still holds within $N^\theta$ elements of maximum size for any fixed $0\lt\theta\lt1/48$. At the maximum, only a bounded number of odd numbers can be absent. The proof reduces the problem to five pairwise averages. The sharp growth order is unknown.
 
 [Integer stability proof](rigidity.md) · [Verification and scope](REVIEW.md) · [Finite checks](verify.py). Written proof.
 
-**Lean status:** partial. [`Erdos866PairwiseSums.lean`](../../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction for both summand conventions from the published lower bound for seven summands, an explicit hypothesis, and the general comparisons with no hypotheses. It uses only the standard axioms. The rigidity results are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`Erdos866PairwiseSums.lean`](../../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction for both summand conventions from the published lower bound for seven summands, an explicit hypothesis, and the general comparisons with no hypotheses. It uses only the standard axioms. The rigidity and logarithmic estimates are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Definitions and results
 

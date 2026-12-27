@@ -9,7 +9,7 @@
 - [Exact graph checker](verify.py), run with the Python standard library using `python3 verify.py`
 - [Discovery issue #854](https://github.com/1337isnot1337/solved-conjectures/issues/854)
 
-This is Conjecture 3 of the journal article and Conjecture 2.10 of the preprint. The separate conjecture that every graph has a terminal set is not resolved. The proof does not depend on the checker or on Lean; no external review is claimed.
+This is Conjecture 3 of the journal article and Conjecture 2.10 of the preprint. A [connected graph of diameter four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/GRAPH.md) disproves the separate conjecture that every graph has a terminal set. The proof does not depend on the checker or on Lean; no external review is claimed.
 
 ## Prove2Me submissions
 

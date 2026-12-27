@@ -1,10 +1,10 @@
 # Blázsik–Lemons one-intersection conjecture
 
-**Lean status:** partial. The single-type rainbow-block theorem covers every common block size at least two. The other sufficient conditions for multiple types remain written. [Lean source](../../lean/Conjectures/RainbowBlocks.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#rainbowblocks)
+**Lean status:** partial. The single-type rainbow-block theorem covers every common block size at least two. The [linear rank theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-RANK.md) and the other sufficient conditions for multiple types have written proofs. [Lean source](../../lean/Conjectures/RainbowBlocks.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#rainbowblocks)
 
 Let $k$ be even and positive. Cover the edges of a finite hypergraph by $k$ types, each with no one-point intersections between its edges. All edges have size at least two. A proper weak $k$-coloring exists in each of the following cases.
 
-- The number $k$ is sufficiently large and the maximum edge size $r$ satisfies $`r^{200r}\le k`$. In particular, this covers each fixed rank for all sufficiently large even $k$.
+- The number $`k`$ is sufficiently large and the maximum edge size is at most $`\gamma k`$ for an absolute constant $`\gamma>0`$. This includes every fixed sublinear power of $`k`$ for all sufficiently large even $`k`$.
 - In at least one type, deleting at most $`(k-2)/2`$ edges makes the remaining family pairwise intersecting. The other types may be arbitrary.
 - In each type, the minimal edges constitute the circuit family of a matroid.
 - In at least $k-s$ of the types, a matching can be chosen so that every edge contains a matched pair. The remaining $s$ types are unrestricted. This suffices for $s\le 2$, and more generally for $2^s\le k$.
@@ -17,7 +17,8 @@ The separate [counterexample to Problem 3.3](../gyarfas-one-intersection/) has m
 
 ## Proofs
 
-- [Rank growing with the number of colors](bounded-rank.md) and [the clique reduction](dense-blocks.md)
+- [Linear rank](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-RANK.md), [weighted estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/COLOR-COST.md) and [source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/LINEAR-REVIEW.md)
+- [Earlier rank bound](bounded-rank.md) and [the clique reduction](dense-blocks.md)
 - [Recoloring one vertex or swapping two colors](reconfiguration.md) and [small-board checks](check_reconfiguration.py)
 - [The matroid case and a common independent set lemma](balance.md)
 - [Strong colorings with a growing number of unrestricted types](strong-blocks.md)
@@ -25,7 +26,7 @@ The separate [counterexample to Problem 3.3](../gyarfas-one-intersection/) has m
 - [Minimum order of a counterexample](two-vertices.md) and [the common partner lemma](hole.md)
 - [Partition into independent transversals and the Fano obstruction](PROOF.md)
 
-**Review record.** See the [scope, sources and checks](AUDIT.md). Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/842) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/58f2edc4bc4de5ecdf851efa271505b41d2c10c2/research/blazsik-lemons-one-intersection).
+**Review record.** See the [scope, sources and checks](AUDIT.md). The [linear rank supplement](https://github.com/1337isnot1337/solved-conjectures/commit/733408472fe9629d6d1b112ffebe83cba8ba71b7) has independent written checks within the project. See the [issue receipt](https://github.com/1337isnot1337/solved-conjectures/issues/842#issuecomment-8113971695) for their scope. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/842) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/58f2edc4bc4de5ecdf851efa271505b41d2c10c2/research/blazsik-lemons-one-intersection).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and the [specific proof you use](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/blazsik-lemons-one-intersection/). When author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
 

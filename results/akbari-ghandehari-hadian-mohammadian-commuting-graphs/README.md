@@ -13,3 +13,5 @@ If you use this proof, please cite Cinna Davis’s project and this result recor
 ## External Lean proof of the mission goal
 
 [Recognizing matrix rings by their commuting graphs](../../integrations/prove2me/missions/akbari-ghandehari-hadian-mohammadian-commuting-graphs/goal.lean) · [Lean proof](../../integrations/mission-proofs/recognition.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers the full conjecture, for every finite field and every $`m\ge2`$. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+Prove2Me verified [@garyholm’s submission](https://prove2.me/submissions/0dc77c41-776c-4443-b5b5-475d972813c6) on 27 December 2026. The submitter added `universe u` after line 13 and renamed the last theorem to `solution`.
