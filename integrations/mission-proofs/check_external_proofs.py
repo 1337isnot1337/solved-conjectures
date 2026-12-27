@@ -93,6 +93,7 @@ MISSIONS = [
     "pantone-bona-third-largest-terminal/goal",
     "pantone-bona-second-smallest-terminal/goal",
     "pantone-bona-second-largest-terminal/all-pattern-lengths",
+    "pantone-bona-second-largest-terminal/goal",
 ]
 
 

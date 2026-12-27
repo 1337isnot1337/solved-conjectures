@@ -4,7 +4,7 @@ The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/bl
 
 The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) records which claims have Lean proofs on Prove2Me and which still need a proof or a missing step.
 
-[Recent Lean proofs and their scope](../HISTORY.md).
+[Recent Lean proofs and their scope](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a shared Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
 
 ## Order-three symmetry in quadratic 3-to-1 functions
 
@@ -220,7 +220,7 @@ Lean proves the root comparison for indices 6–50 at every real parameter at le
 
 ## Pantone–Bóna’s second-largest-terminal asymptotic conjecture
 
-Lean verifies the literal four-pattern class, its canonical split by a unique marker gap, the binomial interleaving count, and the block-deletion lemma for tableau walks. The exact leading amplitude follows in Lean from explicit counting and gap estimates. [Lean scope](../results/pantone-bona-second-largest-terminal/FORMALIZATION.md)
+The [Lean corollary](https://github.com/1337isnot1337/solved-conjectures/pull/3139) proves Conjecture 6.3 by multiplying the fixed-length comparison by Regev’s limit. It uses two of [Jaaaayden’s proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3077), which also give the leading terms in Conjectures 6.1 and 6.2. The [shared-package argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pantone-bona-second-largest-terminal/FORMALIZATION.md) remains partial.
 
 ## Rossi’s permutohedron characteristic-polynomial conjecture
 
