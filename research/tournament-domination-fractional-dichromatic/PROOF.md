@@ -50,7 +50,7 @@ This tends to 0 as $`N\to\infty`$. Hence for large $`N`$ some outcome has $`\gam
 
 Let $`X\subseteq V(D)`$ have fewer than $`\sum_i\gamma^+(A_i)`$ vertices. Then $`|X\cap V(A_i)|\lt\gamma^+(A_i)`$ for some $`i`$. So $`A_i`$ has a vertex $`u`$ outside $`X`$ that beats all vertices of $`X\cap V(A_i)`$. It also has arcs to all vertices of the other parts. Hence $`\gamma^\star(D)\ge\sum_i\gamma^+(A_i)`$. Conversely let $`X`$ be the union of minimum dominating sets of the $`A_i`$. If a vertex $`u`$ of $`A_i`$ had arcs to all of $`X`$, then $`u\notin X`$ and no vertex of $`X\cap V(A_i)`$ would beat $`u`$, a contradiction. So $`\gamma^\star(D)=\sum_i\gamma^+(A_i)`$. Now apply Lemma 2. ∎
 
-The digraph $`D`$ in this proof is the operation $`\leftrightarrows`$ of Colinot and Newman (their Lemma 8). They used it for digraphs. Lemma 2 is what carries it over to tournaments.
+The digraph $`D`$ in this proof is the operation $`\leftrightarrows`$ of Colinot and Newman (their Lemma 8). They used it for digraphs. Lemma 2 is what carries it over to tournaments. Random arcs between large transitive parts were used in the same way by Kim and Oum ([arXiv 2610.29043](https://arxiv.org/abs/2610.29043), Proposition 4.4). Their tournaments have $`\gamma^+(T)=k`$ and $`\vec\chi_f(T)\le k`$. This is the case of Lemma 3 in which every $`A_i`$ is a single vertex, and it does not contradict the conjectures.
 
 ## 2. Proof of Theorem 1
 
@@ -79,10 +79,11 @@ The program [`check.py`](check.py) verifies both cases of $`(\ast)`$. It also bu
 
 ## 4. What stays open
 
-- The best constant $`a`$ in a bound $`\gamma^+(T)\le a\,\vec\chi_f(T)+b`$ for tournaments. Theorem 1 gives $`a\ge\frac32`$, and Colinot and Newman prove a bound with $`a=4.9109`$ and $`b=1`$.
+- The best constant $`a`$ in a bound $`\gamma^+(T)\le a\,\vec\chi_f(T)+b`$ for tournaments. Theorem 1 gives $`a\ge\frac32`$. Colinot and Newman prove a bound with $`a=4.9109`$ and $`b=1`$, and Kim and Oum prove $`\gamma^+(T)\le5\,\vec\chi_f(T)-1`$.
 - Whether Conjecture 4 or 5 holds for small values. Our upper bounds for $`\vec\chi_f`$ in counterexamples are 3 or more. We do not know a tournament with $`\vec\chi_f(T)\lt3`$ and $`\gamma^+(T)\ge4`$, or one with $`\vec\chi_f(T)=2`$ and $`\gamma^+(T)=3`$.
 - Conjecture 3 of the same paper, $`\gamma^\star(D)\le\lfloor2\vec\chi_f(D)\rfloor`$ for all digraphs, is not affected.
 
 ## References
 
 - P. Colinot, A. Newman, *Elections, fractional dichromatic number and domination in tournaments and digraphs*, [arXiv 2609.35186v2](https://arxiv.org/abs/2609.35186v2), 16 November 2026.
+- S. Kim, S. Oum, *Every tournament of dichromatic number $`10k^2`$ has a vertex whose out-neighborhood has dichromatic number more than $`k`$*, [arXiv 2610.29043](https://arxiv.org/abs/2610.29043), 21 October 2026.
