@@ -1,0 +1,43 @@
+{
+  "name": "Eventual coverage by the longest excursions of a simple random walk",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCsakiErdosReveszExcursionCoverage.excursion_coverage",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCsakiErdosReveszExcursionCoverage",
+      "title": "Ranked excursion lengths, cells and weights",
+      "file": "Definitions/Def_Prove2MeCsakiErdosReveszExcursionCoverage.lean",
+      "natural_language_statement": "For the fair simple random walk from zero, let C(n) be the length covered by the f(n) longest excursions through time n, including the unfinished final piece. Ties count with multiplicity. For k≥1, the occupied cells are the distinct pairs (k,⌊k log n⌋) with n≥1 and f(n)=k. Put mⱼ=min{f(n) : n≥1, ⌊log n⌋=j}. Define L(t)=∫₀¹exp(−t/u²) du, U(s)=∫₁^∞(exp(s/v²)−1) dv and ρ(x)=inf L(sx/(1−x))/(1−U(s)) over s>0 with U(s)<1.\n\nE. Csáki, P. Erdős and P. Révész, Questions 1 and 2, p. 367, <https://users.renyi.hu/~p_erdos/1985-19.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Eventual coverage by the longest excursions of a simple random walk, https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/PROOF.md (problem source, E. Csáki, P. Erdős and P. Révész, Questions 1 and 2, p. 367, https://users.renyi.hu/~p_erdos/1985-19.pdf#page=3)",
+      "tags": [
+        "probability",
+        "random-walk",
+        "excursions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f7250c5bbf70a9dfc516c37b1669ac87b7347c02165eb6a26e6983ce2fb14671"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCsakiErdosReveszExcursionCoverage.excursion_coverage",
+      "title": "Eventual coverage by the longest excursions of a simple random walk",
+      "file": "missions/csaki-erdos-revesz-excursion-coverage/goal.lean",
+      "natural_language_statement": "For each deterministic f from natural numbers to natural numbers and each x>0, almost surely C(n)≥(1−x)n eventually if and only if either x≥1 or both f is eventually positive and the sum of ρ(x)^k/√k over occupied cells converges. On the same probability-one event, C(n)/n tends to one exactly when ∑ⱼ exp(−c mⱼ) converges for every c>0.\n\nE. Csáki, P. Erdős and P. Révész, Questions 1 and 2, p. 367, <https://users.renyi.hu/~p_erdos/1985-19.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Eventual coverage by the longest excursions of a simple random walk, https://github.com/1337isnot1337/solved-conjectures/blob/995f8276178759c99f69f8b4159e2d9f748a5aab/research/csaki-erdos-revesz-excursion-coverage/PROOF.md (problem source, E. Csáki, P. Erdős and P. Révész, Questions 1 and 2, p. 367, https://users.renyi.hu/~p_erdos/1985-19.pdf#page=3)",
+      "tags": [
+        "probability",
+        "random-walk",
+        "excursions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "71bef84469cfbf4521763ba8a5f659378c22bd26992278bb61dc817ce4271c27"
+    }
+  ]
+}

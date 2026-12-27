@@ -665,7 +665,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.LassalleComplete --out 
 
 **[Babson–Steingrímsson’s higher-degree integrality question](../../results/babson-steingrimsson-integrality/) · Partial** · [Source](../../lean/Conjectures/VincularPermutation.lean) · [Record #1268](https://github.com/1337isnot1337/solved-conjectures/pull/1268)
 
-Lean proves that an integer-valued statistic bounded by 2(n + 1)⁴ has a nonnegative half-integral expression using length-26 vincular patterns. No expression with nonnegative integer coefficients and patterns of length at most 26 gives the same statistic. The exact mean and higher-degree family remain written.
+Lean proves that an integer-valued statistic bounded by 2(n + 1)⁴ has a nonnegative half-integral expression using length-26 vincular patterns. No expression with nonnegative integer coefficients and patterns of length at most 26 gives the same statistic. The separate [Prove2Me proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/babson-steingrimsson-integrality/FORMALIZATION.md#every-mean-degree-above-three) covers the exact mean and the full higher-degree family.
 
 Port of [NSXSHINOBI’s work with Codex](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af8fd609e0eba57bddfec4482f4bd5/research/babson-steingrimsson-integrality). Six comparisons determine all four offsets. The twenty decreasing entries constrain the possible fillers without enumerating every sublist. The finite checks use kernel reduction.
 

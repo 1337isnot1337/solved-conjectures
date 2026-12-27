@@ -1,0 +1,43 @@
+{
+  "name": "Rational approximation of reciprocals of monotone entire functions",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosReddyMonotoneRationalApproximation.sharp_monotone_obstruction",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosReddyMonotoneRationalApproximation",
+      "title": "Best rational errors, entire growth and decay",
+      "file": "Definitions/Def_Prove2MeErdosReddyMonotoneRationalApproximation.lean",
+      "natural_language_statement": "For a bounded real target on the closed positive ray let Rₙ be the infimum of uniform errors of quotients of complex polynomials of degrees at most n with denominator nonzero on the ray. For an entire extension F of the real function f, order ρ and positive finite type τ mean limsup log M(R)/R^ρ=τ for the maximum modulus M. A sharp rate p means two-sided positive constant bounds times n^(−p) at every sufficiently large degree.\n\nP. Erdős and A. R. Reddy, Problem 9, p. 34, and the second 1976 printing, p. 106, <https://static.renyi.hu/~p_erdos/1976-37.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/REVIEW.md>\n\nSecond printing of Problem 9, <https://static.renyi.hu/~p_erdos/1976-41.pdf#page=29>.",
+      "source": "OpenAI Codex and Cinna Davis, Rational approximation of reciprocals of monotone entire functions, https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/PROOF.md (problem source, P. Erdős and A. R. Reddy, Problem 9, p. 34, and the second 1976 printing, p. 106, https://static.renyi.hu/~p_erdos/1976-37.pdf#page=8)",
+      "tags": [
+        "analysis",
+        "approximation-theory",
+        "entire-functions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "13f60c0d2d0685a576346876e293f7b67a5e2ce14891dadc1e2c0b65332dfe82"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosReddyMonotoneRationalApproximation.sharp_monotone_obstruction",
+      "title": "Rational approximation of reciprocals of monotone entire functions",
+      "file": "missions/erdos-reddy-monotone-rational-approximation/goal.lean",
+      "natural_language_statement": "Given τ>0 and a positive sequence η tending to zero, there is an entire f of order 1/2 and type τ increasing from 1 to limit 2 with f′>0 on the ray. The errors for f, 3−f and both reciprocals tend to zero and are all at least ηₙ eventually. An entire function bounded on this ray with log⁺ M(R)=o(√R) is constant. For ρ≥1/2, α>0 and integer k≥0 put p=k+α/ρ. Growth log⁺ M(R)=O(1+R^ρ), decay f−L=O(x^(−α)) and one eventual weak sign of the kth derivative when k>0 imply Rₙ(f)=O(n^(−p)), also for 1/f when f is bounded away from zero. At each prescribed positive type there are matching examples in [1,2] for both errors. For k=0 the distance above 1 is comparable to x^(−α). For k>0 the example starts at 1, has 2−f asymptotic to a positive multiple of x^(−α), strictly alternating derivative signs through k starting with f′ positive, and matching rates also for 3−f and its reciprocal.\n\nP. Erdős and A. R. Reddy, Problem 9, p. 34, and the second 1976 printing, p. 106, <https://static.renyi.hu/~p_erdos/1976-37.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/REVIEW.md>\n\nSecond printing of Problem 9, <https://static.renyi.hu/~p_erdos/1976-41.pdf#page=29>.",
+      "source": "OpenAI Codex and Cinna Davis, Rational approximation of reciprocals of monotone entire functions, https://github.com/1337isnot1337/solved-conjectures/blob/8b44a99d25f0e2f55cff1576ef761efdbdef1f91/research/erdos-reddy-monotone-rational-approximation/PROOF.md (problem source, P. Erdős and A. R. Reddy, Problem 9, p. 34, and the second 1976 printing, p. 106, https://static.renyi.hu/~p_erdos/1976-37.pdf#page=8)",
+      "tags": [
+        "analysis",
+        "approximation-theory",
+        "entire-functions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2ddbe82d842ee6831074142a249f63d218a1ef35abb9fe972470cf58b81b1736"
+    }
+  ]
+}

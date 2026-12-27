@@ -1,0 +1,44 @@
+{
+  "name": "The countable Erdős–Hajnal clique assertion and its sharp monochromatic cutoff",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "logic",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosHajnalCountableCliques.ch_universality_and_sharp_cutoff",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosHajnalCountableCliques",
+      "title": "Marked pairs and induced copies in an ordered graph",
+      "file": "Definitions/Def_Prove2MeErdosHajnalCountableCliques.lean",
+      "natural_language_statement": "For an ordinal α, each pair of elements below α in increasing order receives either no edge or one of finitely many colours. An induced copy preserves order and all these marks, including missing edges. A clique of type β is an increasing copy of β in which all pairs meet the specified condition.\n\nP. Komjáth, The Erdős–Hajnal problem list (2025), Problem IV, <https://doi.org/10.1017/bsl.2025.1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The countable Erdős–Hajnal clique assertion and its sharp monochromatic cutoff, https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/PROOF.md (problem source, P. Komjáth, The Erdős–Hajnal problem list (2025), Problem IV, https://doi.org/10.1017/bsl.2025.1)",
+      "tags": [
+        "infinite-graphs",
+        "set-theory",
+        "partition-relations"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "924dc88ef6aea4e0a883b90ccddd448068970abca2b483f169136331fd9e2af3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHajnalCountableCliques.ch_universality_and_sharp_cutoff",
+      "title": "The countable Erdős–Hajnal clique assertion and its sharp monochromatic cutoff",
+      "file": "missions/erdos-hajnal-countable-cliques/goal.lean",
+      "natural_language_statement": "Assume the continuum hypothesis. There is a two-coloured graph on ω₁ with no monochromatic clique of type ω + 2 such that every uncountable subset contains cliques of every countable type and induced copies of all countable two-coloured ordinal graphs with that exclusion. In ZFC, if every uncountable set in a finitely coloured graph on ω₁ contains an edge, some colour has a clique of type ω + 1.\n\nP. Komjáth, The Erdős–Hajnal problem list (2025), Problem IV, <https://doi.org/10.1017/bsl.2025.1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The countable Erdős–Hajnal clique assertion and its sharp monochromatic cutoff, https://github.com/1337isnot1337/solved-conjectures/blob/8d5d69b6e222fedb2d752548f876c64f8ddace9a/research/erdos-hajnal-countable-cliques/PROOF.md (problem source, P. Komjáth, The Erdős–Hajnal problem list (2025), Problem IV, https://doi.org/10.1017/bsl.2025.1)",
+      "tags": [
+        "infinite-graphs",
+        "set-theory",
+        "partition-relations"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "68ef424fe8abeb6111d899b19ac2685f5582dd6e58caa91ef65053acb9a0e749"
+    }
+  ]
+}
