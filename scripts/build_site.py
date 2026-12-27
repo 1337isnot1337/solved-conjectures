@@ -184,6 +184,8 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "quintic-squares": "Number theory, packing and partitions",
+    "symmetric-powers-fixed-degree": "Number theory, packing and partitions",
     "alon-erdos-holzman-krivelevich": "Graph theory and discrete geometry",
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "guth-level-components": "Riemannian geometry",
@@ -307,6 +309,7 @@ PARTIAL_CATEGORIES = {
     "erdos-1206-sidon-cubes": "Number theory, packing and partitions",
     "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
     "erdos-423-hofstadter": "Number theory, packing and partitions",
+    "ordered-star-cliques": "Graph theory and discrete geometry",
     "hou-wang-even-linear-stars": "Graph theory and discrete geometry",
     "hou-wang-shared-neighbors": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
@@ -376,12 +379,25 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
+    "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",
+    "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
+    "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
+    "The order of growth of Pach’s selection constant": "pach-selection-constant",
+    "Squares of totally real quintics of even discriminant": "quintic-squares",
+    "Migliore–Nagel–Zanello on unimodal pure O-sequences": "pure-o-unimodality",
+    "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
     "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
+    "Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area": "univalent-positive-area-boundary",
+    "Rubel’s question on ranges and bounded univalent perturbations": "rubel-range-univalent-perturbation",
+    "Rubel’s question on entire functions bounded on a set and bounded away from zero off it": "rubel-bounded-entire",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
+    "Ortel–Schneider on radial limits of power series with bounded coefficients": "radial-limits-small-coefficients",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Alon and coauthors on interleaving points on convex curves": "interleaving-convex-curves",
     "Lehner’s problem on universal graphs for classes with few balls": "small-class-universal",
+    "Gutev’s question on weak selections": "weak-selections-metrizable",
     "Banerjee–Bringmann–Keith’s q-product positivity conjectures": "bbk-q-product-monotonicity",
     "Distel and coauthors on treewidth-two blowups of minor-closed classes": "apex-forest-blowups",
     "Aljohani–Bamberg–Cameron on forbidden single-point intersections": "one-intersection-cocliques",
@@ -389,10 +405,16 @@ STATUS_LABEL_SLUGS = {
     "Pairs of Gorenstein Hilbert function entries over every field": "gorenstein-hilbert-minima",
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",
     "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
+    "Pilipczuk on weak diameter colorings of bounded treewidth graphs": "treewidth-weak-diameter",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
+    "Diot–Gavoille’s two-path separator question for planar graphs": "two-path-separators",
+    "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
+    "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
+    "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",
+    "Chen–Liu–Qi–Yang’s star-colored clique conjecture": "ordered-star-cliques",
     "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
     "Chen–Liu–Qi–Yang on full stars with bounded matching number": "full-star-matching",
     "Achour’s saturation conjecture": "achour-saturation",
@@ -474,6 +496,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
+    "Bugeaud’s unequal approximation exponents on the middle-third Cantor set": "cantor-mahler-koksma",
     "Bugeaud’s digit frequencies and the dimension of badly approximable sets": "bugeaud-digit-frequencies",
     "Cameron’s extremal problem related to biplanes": "cameron-biplane-extremal",
     "Recurrent continued fraction patterns in integer multiples": "continued-fraction-patterns-multiples",
@@ -484,6 +507,8 @@ STATUS_LABEL_SLUGS = {
     "Parlier on the entropy of curves with bounded self-intersection": "geodesic-intersection-entropy",
     "Balachandran and coauthors on intersecting families with distinct set sizes": "distinct-size-fractional-families",
     "Bukh’s conjecture on graph eigenvalue multiplicity": "bukh-graph-multiplicity",
+    "Bukh’s conjecture on quadratic growth for matrices with few distinct entries": "bukh-primitive-relations",
+    "Frankl–Pach’s shattered matchings in maximal intersecting families": "shattered-matchings",
     "Balachandran–Mathew–Mishra’s linear rank question": "tournament-rank",
     "Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs": "non-homotopic-multigraph-growth",
     "Baader–Jörg–Kosanović on the growth of sparse curve systems": "sparse-curve-systems",
@@ -627,6 +652,7 @@ STATUS_LABEL_SLUGS = {
     "Abelian planar difference sets": "abelian-planar-difference-sets",
     "Erdős’s problem on perfect difference sets": "erdos-1194-perfect-differences",
     "Aharoni–Berger two-pattern cycle blocks": "aharoni-berger-cycle-blocks",
+    "Erdős’s triangle threshold under a chromatic constraint": "erdos-1011",
     "Hegyvári–Hennecart–Plagne bounded-gap threshold": "hhp-restricted-sumset-gaps",
     "Erdős–Graham dyadic irrationality problem": "erdos-263-dyadic",
     "Erdős and Graham’s factorial excess": "erdos-400-factorial-excess",
@@ -846,6 +872,8 @@ STATUS_LABEL_SLUGS = {
     "Partitions of polynomial J-sets": "polynomial-j-sets",
     "Hindman–Strauss on images in dense sets and J-sets": "hindman-strauss-density-j",
     "Hindman–Strauss on matrix preimages of large sets": "hindman-strauss-largeness",
+    "Four strictly different conclusions of the central sets theorem": "central-sets-strict-hierarchy",
+    "Unavoidable polynomial equations in J-sets": "unavoidable-equations-j-sets",
     "Hindman–Leader–Strauss on finite sums and image maximality": "hindman-leader-strauss-consecutive-triples",
     "Ivan–Leader–Zamboni on monochromatic initial sums": "ivan-leader-zamboni-initial-sums",
     "Ackelsberg–Richter’s density sumset stability problem": "ackelsberg-richter-density-stability",
@@ -1882,10 +1910,19 @@ class Builder:
         parts = PurePosixPath(document.source).parts
         result = self.result_map.get(parts[1]) if parts[0] == "results" and len(parts) > 1 else None
         original_heading = next((node["c"][1][0] for node in document.ast["blocks"] if node.get("t") == "Header" and node["c"][0] == 1), "page-title")
-        body, toc = self.render_blocks(document.ast["blocks"], document.source, strip_title=True)
-        document.ast.clear()
         result_landing = result is not None and parts[2:] == ("README.md",)
         display_title = result.title if result_landing else document.title
+        heading_html = escape(display_title)
+        blocks = document.ast["blocks"]
+        # Render the original title's math before render_blocks consumes the H1.
+        # Catalogue titles and explicit source titles take precedence.
+        if (not result_landing and document.source not in SOURCE_TITLES
+                and blocks and blocks[0].get("t") == "Header" and blocks[0]["c"][0] == 1
+                and any(node.get("t") == "Math" for node in nodes(blocks[0]))):
+            heading_html, _ = self.render_blocks([{"t": "Plain", "c": blocks[0]["c"][2]}], document.source)
+            heading_html = heading_html.strip()
+        body, toc = self.render_blocks(blocks, document.source, strip_title=True)
+        document.ast.clear()
         role = ""
         if result and not result_landing:
             folders = parts[2:-1]
@@ -2025,7 +2062,7 @@ class Builder:
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><span>{escape(display_title)}</span>'
             status = scope = credit = ""
         content = f'''<nav class="breadcrumbs" aria-label="Breadcrumb">{parent}</nav>
-<header class="article-header"><h1 id="{escape(original_heading)}">{escape(display_title)}</h1>{status}{scope}{credit}</header>
+<header class="article-header"><h1 id="{escape(original_heading)}">{heading_html}</h1>{status}{scope}{credit}</header>
 <div class="article-layout">{self.sidebar(document, result, toc)}<article class="prose">{body}</article></div>'''
         rendered = self.shell(content, title=title, description=description, route=document.route, source=document.source)
         self.save_page(document.route, rendered, title, description, document.source, lastmod=document.lastmod)
