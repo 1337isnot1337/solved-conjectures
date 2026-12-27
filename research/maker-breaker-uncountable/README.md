@@ -14,7 +14,11 @@ These games were studied by N. Bowler, F. Gut, A. Joó and M. Pitz in their pape
 >
 > **Question 3.4.** Is it consistent with ZFC+$`\aleph_\omega\lt2^{\aleph_0}`$ that Maker has a winning strategy in the game $`\mathrm{MB}(K_{\omega,\omega_\omega},K_{\omega,\omega_\omega})`$?
 
-We answer all four. The answers are yes, no, yes and yes.
+Games on complete graphs were studied much earlier as *Ramsey games*. J. E. Baumgartner, F. Galvin, R. Laver and R. McKenzie introduced them in 1973 (*Game theoretic versions of partition relations*, Colloq. Math. Soc. János Bolyai 10, 131–135). In the game $`R(\kappa,2,\beta)`$ of A. Hajnal and Zs. Nagy (*Ramsey games*, [Trans. Amer. Math. Soc. 284 (1984), 815–827](https://doi.org/10.1090/S0002-9947-1984-0743746-3)) White and Black claim pairs of ordinals less than $`\kappa`$ in the same way as Maker and Breaker, and White wins if she has claimed all pairs from a set of order type $`\beta`$. So $`R(\kappa,2,\omega_1)`$ is the game $`\mathrm{MB}(K_\kappa,K_{\omega_1})`$. Their Theorem 1 says that Black wins $`R(\lambda^+,2,\lambda^+)`$ if $`2^\lambda=\lambda^+`$. For $`\lambda=\omega`$ this is the result on $`\mathrm{MB}(K_{\omega_1},K_{\omega_1})`$ under the continuum hypothesis. Then they ask:
+
+> **Problem 1** (Hajnal and Nagy). Is it a theorem of ZFC that Black wins $`R(2^{\aleph_0},2,\aleph_1)`$?
+
+We answer all five questions. The answers to Questions 1.5, 1.6, 1.7 and 3.4 are yes, no, yes and yes, and the answer to Problem 1 is no.
 
 An ultrafilter $`U`$ on an uncountable cardinal $`\kappa`$ is *normal* if it is $`\kappa`$-complete, contains no singleton, and contains the diagonal intersection $`\{\gamma\lt\kappa:\gamma\in X_\delta\text{ for all }\delta\lt\gamma\}`$ of every sequence $`(X_\delta)_{\delta\lt\kappa}`$ of its elements.
 
@@ -22,11 +26,19 @@ An ultrafilter $`U`$ on an uncountable cardinal $`\kappa`$ is *normal* if it is 
 
 Under ZF+DC+AD the closed unbounded subsets of $`\omega_1`$ generate a normal ultrafilter. This goes back to Solovay, see Theorem 28.2 and its proof in Kanamori's *The Higher Infinite* and [Proposition 4.5](https://arxiv.org/abs/1601.05454) of Dorais and Hathaway. So the strategy of Theorem 1 is a winning strategy for Maker in $`\mathrm{MB}(K_{\omega_1},K_{\mathrm{club}})`$, and **the answer to Question 1.7 is yes**.
 
+For measurable cardinals $`\kappa`$ in ZFC a stronger theorem is known. Nagy proved that White even gets all finite subsets of a set $`A\in U`$, and P. Komjáth gave a simple strategy for this (*A simple strategy for the Ramsey-game*, [Studia Sci. Math. Hungar. 19 (1984), 231–232](https://real-j.mtak.hu/5485/)). Our strategy is similar to his. In step $`\omega^{\gamma}+\omega^{\delta}`$ with $`\delta\lt\gamma`$ his White claims the pair $`\{\delta,\gamma\}`$. His proof uses closed unbounded subsets of regular uncountable cardinals $`\gamma\lt\kappa`$. There are none if $`\kappa=\omega_1`$, so the proof below is different.
+
 **Theorem 2** (ZFC). The Proper Forcing Axiom implies that Breaker has no winning strategy in $`\mathrm{MB}(K_{\omega_1},K_{\omega_1})`$.
 
 **Theorem 3.** If ZFC is consistent with the existence of an inaccessible cardinal, then it is consistent with ZFC that Breaker has no winning strategy in $`\mathrm{MB}(K_{\omega_1},K_{\omega_1})`$.
 
-So **the answer to Question 1.6 is no**. Together with the result for the continuum hypothesis, the existence of a winning strategy for Breaker is independent of ZFC.
+So **the answer to Question 1.6 is no**. Together with the result for the continuum hypothesis, the existence of a winning strategy for Breaker is independent of ZFC. A larger board does not help Breaker:
+
+**Lemma 0** (ZFC). Let $`\kappa\ge\omega_1`$. If Breaker has a winning strategy in $`\mathrm{MB}(K_\kappa,K_{\omega_1})`$, then he has one in $`\mathrm{MB}(K_{\omega_1},K_{\omega_1})`$.
+
+*Proof.* Let $`\sigma`$ be a winning strategy for Breaker on $`K_\kappa`$. In the game on $`K_{\omega_1}`$ he imagines a play on $`K_\kappa`$ in which he follows $`\sigma`$. Maker makes the same claims in both plays. If $`\sigma`$ tells him to claim an edge of $`K_{\omega_1}`$ that he does not own yet, he claims it. Otherwise he claims any free edge of $`K_{\omega_1}`$, and this claim does not take place in the imagined play. So at any time every edge of $`K_{\omega_1}`$ that is claimed in the imagined play has the same owner in the real play, and Maker can always make her claims in the imagined play. When the real play is over, the imagined play is continued in any way. Maker has no uncountable complete subgraph in the imagined play. As all her real edges are among her imagined edges, she has none in the real play. $`\square`$
+
+With $`\kappa=2^{\aleph_0}`$ we see that in the situation of Theorem 2 or Theorem 3 Black does not win $`R(2^{\aleph_0},2,\aleph_1)`$. So **the answer to Problem 1 is no**.
 
 Recall that a set $`P\subset\omega`$ is a *pseudo-intersection* of a family of subsets of $`\omega`$ if $`P\setminus X`$ is finite for all $`X`$ in the family. We write $`P\subset^*X`$ if $`P\setminus X`$ is finite. A family has the *strong finite intersection property* if all intersections of finitely many of its members are infinite. The cardinal $`\mathfrak p`$ is the least size of a family with this property which has no infinite pseudo-intersection. For a cardinal $`\kappa`$ let $`V[(r_\xi)_{\xi\lt\kappa}]`$ be the extension of $`V`$ by $`\kappa`$ random reals, that is, by the measure algebra of $`2^{\kappa\times\omega}`$.
 
@@ -252,6 +264,6 @@ Let $`A=\{a_{i_l}:l\lt\omega\}`$. This set is infinite. Let $`j\lt\omega`$ and $
 
 ## 6. Remarks
 
-- In Theorem 1 Maker only needs the first move after each limit. In ZFC the theorem applies to measurable cardinals $`\kappa`$. Then Maker gets a complete graph on a set of measure one for every normal measure on $`\kappa`$.
+- In Theorem 1 Maker only needs the first move after each limit.
 - *If the splitting number* $`\mathfrak s`$ *is greater than* $`\omega_1`$*, then Maker has a winning strategy in* $`\mathrm{MB}(K_{\omega,\omega_1},K_{\omega,\omega_1})`$. This improves the condition $`\omega_1\lt\mathfrak p`$ of the paper. Whenever Breaker claims one of the edges $`(2k)v`$ and $`(2k+1)v`$, she claims the other one if it is free. At the end she has at least one edge of each such pair. Let $`E_v=\{k:\text{Maker has claimed }(2k)v\}`$. As $`\omega_1\lt\mathfrak s`$, there is an infinite set $`A\subset\omega`$ such that for each $`v`$ one of the sets $`A\setminus E_v`$ and $`A\cap E_v`$ is finite. So there are uncountably many $`v`$ for which the same case occurs with the same finite set. This gives a copy of $`K_{\omega,\omega_1}`$ on the even or on the odd numbers.
 - We do not know whether Theorem 3 holds without the inaccessible cardinal, or whether the Proper Forcing Axiom gives a winning strategy for Maker in $`\mathrm{MB}(K_{\omega_1},K_{\omega_1})`$.
