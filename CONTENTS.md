@@ -751,6 +751,18 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Gutev’s question on weak selections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/README.md) | [Question 15](https://arxiv.org/abs/2310.19085v2) asks whether a zero-dimensional metrizable space with a continuous weak selection must be strongly zero-dimensional. The answer is no in ZFC. The counterexample is weakly orderable, and it also answers Questions 14 and 16 of the same survey in the negative. The question of Gutev and Nogura on selections for all closed sets stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) |
 
+## Large coarse structures on the natural numbers
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | Problem 6.16 of [Banakh](https://arxiv.org/abs/2002.08800v7) has a positive answer in ZFC. There are $`2^{\mathfrak c}`$ pairwise non-asymorphic large finitary coarse structures on $`\omega`$. This was known for two structures under the hypothesis $`\mathfrak b=\mathfrak d`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/REVIEW.md) |
+
+## Closeness and metrizability of coarse structures
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Banakh–Protasov on closeness and metrizability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/README.md) | [Problems 2.11 and 2.14](https://arxiv.org/pdf/2004.01979v5#page=7) of Banakh and Protasov have negative answers in ZFC. There are $`2^{\mathfrak c}`$ finitary coarse structures on $`\omega`$ that are not metrizable and have the same close pairs of sets as the usual metric structure. A non-cellular finitary structure with a countable base never has the same close pairs as a smaller cellular one. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/REVIEW.md) |
+
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 
 | Result | Scope | Lean status | Evidence |
