@@ -111,6 +111,9 @@ jobs:
           python3 -I -B results/erdos-unit-distance-moments/verify_anchors.py
           python3 -I -B results/erdos-unit-distance-moments/verify_trees.py
           python3 -I -B results/erdos-unit-distance-moments/verify_binary.py
+      - name: Check Rosen partner windows and the greedy pair count
+        if: ${{ !contains(steps.scope.outputs.skip, ',v954,') }}
+        run: python3 -I -B results/erdos-954-rosen-sequence/src/check_rosen_rows.py
       - name: Check Erdős–Turán numeral substitutions and read-once paths
         if: ${{ !contains(steps.scope.outputs.skip, ',v555,') }}
         run: python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
@@ -1000,6 +1003,7 @@ jobs:
           python3 results/erdos-general-position-pinned-distances/check_circle_concentration.py
           python3 results/erdos-general-position-pinned-distances/check_bisector_moments.py
           python3 results/erdos-general-position-pinned-distances/check_four_grids.py
+          python3 results/erdos-general-position-pinned-distances/check_axis_separation.py
           python3 results/erdos-general-position-pinned-distances/check_sparse_trapezoids.py
           python3 results/erdos-general-position-pinned-distances/check_sparse_pair_moments.py
           python3 results/erdos-general-position-pinned-distances/check_atomic_limits.py
@@ -1124,6 +1128,8 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v197,') }}
         run: |
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power_prefix.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
@@ -1224,6 +1230,9 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check the first strict degree anti-Ramsey comparison
+        if: ${{ !contains(steps.scope.outputs.skip, ',v591,') }}
+        run: python3 -I -B results/gilboa-hefetz-degree/check.py
       - name: Check the rainbow rectangle constructions for proper edge-colorings
         if: ${{ !contains(steps.scope.outputs.skip, ',v582,') }}
         run: python3 -I -B results/cho-rainbow-rectangles/check.py

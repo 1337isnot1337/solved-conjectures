@@ -504,6 +504,16 @@ dependencies and proof scope are separate from the site checks.
 
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
+## Rosen’s greedy pair count (Erdős 954)
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/PROOF.md) uses a weighted inequality at the square roots of the terms and a pair-count bound through 16,000,000. The [verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/src/check_rosen_rows.py) constructs the sequence from the greedy rule and checks both with integers. Run the following from the repository root.
+
+```sh
+python3 -I -B results/erdos-954-rosen-sequence/src/check_rosen_rows.py
+```
+
+The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/AUDIT.md) gives the output, hashes and scope of the two independent mathematical reviews.
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -1368,6 +1378,8 @@ These check reconstructions, incidence ranks, congruences, samples for all graph
 
 Read the [general proof](../results/erdos-local-transversals/GROWING.md) and [quantitative two-point proof](../results/erdos-local-transversals/PROOF.md) with the [general](../results/erdos-local-transversals/GROWING-CHECKS.md) and [two-point](../results/erdos-local-transversals/AUDIT.md) audits. Read the [partition proof](../results/erdos-local-transversals/PARTITIONS.md) with its [matching lemma](../results/erdos-local-transversals/MATCHING.md) and [audit](../results/erdos-local-transversals/CHECKS.md). The programs check finite examples of the group construction, interpolation, estimates, conditional survival probabilities and partition choices. [Lean](../results/erdos-local-transversals/FORMALIZATION.md) proves Theorems 1 and 2 of the general proof as part of the `scripts/verify_lean.sh` package gate; the other asymptotic claims rely on the written proofs.
 
+The [integral bound for seven members](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL.md) is a written proof for arbitrary families. See its [sources and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL-AUDIT.md). None of the four programs below is needed for this bound.
+
 The [fixed-seven proof](../results/erdos-local-transversals/fixed-seven/README.md) uses additive scores on blocks. The fourth program checks the slot patterns, local pricing inequalities and finite switches between tied deletion choices. [Scope and audit](../results/erdos-local-transversals/fixed-seven/audit.md)
 
 ```sh
@@ -1443,6 +1455,8 @@ Run these standard-library checks from the repository root with assertions enabl
 
 ```sh
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_power_prefix.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
@@ -1451,7 +1465,7 @@ python3 -I -B results/erdos-357-distinct-consecutive-sums/check_prime_windows.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_short.py
 ```
 
-The Lean module [`Erdos357Greedy.lean`](../lean/Conjectures/Erdos357Greedy.lean) proves the greedy-sequence theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-357-distinct-consecutive-sums/FORMALIZATION.md). The scripts test conflict lists, block congruences, perturbation slopes, exact floors of perturbed cubic marks, 2-adic rounding, greedy rejections, prime-power congruences and exponential floors. See the [local proof audit](../results/erdos-357-distinct-consecutive-sums/local-review.md) for the two short-sum checks. The asymptotic results use written arguments. See the [finite audit](../results/erdos-357-distinct-consecutive-sums/lower-review.md), [block audit](../results/erdos-357-distinct-consecutive-sums/block-review.md) and [sequence audit](../results/erdos-357-distinct-consecutive-sums/sequence-review.md).
+The Lean module [`Erdos357Greedy.lean`](../lean/Conjectures/Erdos357Greedy.lean) proves the greedy-sequence theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-357-distinct-consecutive-sums/FORMALIZATION.md). The [power bound checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-review.md) compare sorted positive differences, test the cuts between rows and exclude collisions with an old mark in a fixed interval. The other scripts test conflict lists, block congruences, perturbation slopes, exact floors of perturbed cubic marks, 2-adic rounding, greedy rejections, prime-power congruences and exponential floors. See the [local proof audit](../results/erdos-357-distinct-consecutive-sums/local-review.md) for the two short-sum checks. The asymptotic results use written arguments. See the [finite audit](../results/erdos-357-distinct-consecutive-sums/lower-review.md), [block audit](../results/erdos-357-distinct-consecutive-sums/block-review.md) and [sequence audit](../results/erdos-357-distinct-consecutive-sums/sequence-review.md).
 
 ## Erdős essential-component conjecture
 
@@ -1570,6 +1584,16 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Xie–Xu for two successive matroid quotients
 
 The Lean module [`XieXuMatroidQuotients.lean`](../lean/Conjectures/XieXuMatroidQuotients.lean) proves the unconstrained case from two Lorentzian-polynomial facts, explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/xie-xu-matroid-quotients/FORMALIZATION.md). Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
+## Degree and balanced bipartite rainbow thresholds
+
+The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) uses no computation. The [example checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) tests the ternary sum table of order nine and searches for a proper coloring of the complete graph of order ten avoiding a rainbow two-by-four rectangle. Run it from the repository root with Python 3.10 or later.
+
+```sh
+python3 -I -B results/gilboa-hefetz-degree/check.py
+```
+
+The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md) describes the three initial row types, the search and the expected output.
 
 ## Rainbow rectangles in proper edge-colorings
 
@@ -2525,6 +2549,8 @@ Run `python3 results/erdos-general-position-pinned-distances/check_atomic_childr
 Run `python3 results/erdos-general-position-pinned-distances/check_radial_profiles.py` to reproduce the 1,800 exact annular rank comparisons, 1,300 dyadic-bin checks and 31,250 hull subsamples. [Recursive proof](../results/erdos-general-position-pinned-distances/RADIAL-SCALE-TREE.md) · [Independent review](../results/erdos-general-position-pinned-distances/RADIAL-PROFILES-REVIEW.md)
 
 Run `python3 results/erdos-general-position-pinned-distances/check_cone_expansion.py` for the [active bisector theorem](../results/erdos-general-position-pinned-distances/CONE-EXPANSION.md). The [author audit](../results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md) identifies which steps are tested by the 6,600 carrier comparisons, 5,040 permutations, nested squares, ball covers and rational exponent checks. The mean gaps are conditional. The logarithmic hull estimate takes the site limit before growing the sample.
+
+Run `python3 results/erdos-general-position-pinned-distances/check_axis_separation.py` to check the [rotated copies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/AXIS-SEPARATION.md) with one, two and three copies of the four grids. The checker enumerates every pin and radius, tests the two local exemptions and minimizes the residual for each allowed number of global directions. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/LOCAL-AXES-REVIEW.md) distinguishes these checks from the proof of the conditional mean gap.
 
 Run `python3 results/erdos-general-position-pinned-distances/check_four_grids.py` to enumerate circles and active pairs on rational four-grid examples with 23, 58 and 109 sites. Each example attains the site-centered cap of three and the global cap of four. The [independent review](../results/erdos-general-position-pinned-distances/FOUR-GRIDS-REVIEW.md) checks the general construction.
 

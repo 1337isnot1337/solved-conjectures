@@ -24,6 +24,10 @@ The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
 
+## 27 December 2026 — Degree and balanced bipartite thresholds
+
+The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) is strict for infinitely many bicliques. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) counts alternating cycles to force a rainbow $`K_{2,t}`$ in $`K_{3t-2}`$ for every $`t\ge3`$. The local threshold is exact when $`t-1`$ is a positive power of three. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/SOURCES.md), [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md) and [issue 3104](https://github.com/1337isnot1337/solved-conjectures/issues/3104).
+
 ## 27 December 2026 — Rainbow rectangles in proper edge-colorings
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) answers the [question opening Section 3 of Cho, Cummings, Defant and Sonneborn](https://arxiv.org/pdf/1412.3066v3#page=6). The positive cases end at three. For each larger width the proof constructs an array with a minimum palette in which every two columns intersect and no pair of rows admits a rainbow rectangle of the required width.
@@ -54,9 +58,17 @@ A new Lean module proves the [common-radius dimension bound](results/ackelsberg-
 
 A new Lean module proves the [odd-$`k`$, $`k=2`$ and universal-bound rows](results/ruzsa-periodic-attainment/FORMALIZATION.md) of the explicit table for $`x+y=kz`$, and the value $`r_4(5)=2`$. The entry’s Lean status becomes partial. The general criterion and the remaining rows are not formalized.
 
+## 27 December 2026 — A power lower bound for Erdős–Harzheim
+
+A [construction with distinct consecutive sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-bound.md) gives strictly increasing lists of length at least $`cN^{2/3}`$ in $`[1,N]`$, improving the earlier $`c\sqrt{N\log N}`$ bound. Any fixed valid beginning can be [prescribed](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-prefix.md) for all sufficiently large $`N`$. Whether the maximum length is $`o(N)`$ remains open.
+
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Rosen’s greedy pair count (Erdős 954)
+
+The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
 
 ## 27 December 2026 — Pythagorean averages under prime approximation
 
@@ -77,6 +89,10 @@ OpenAI Codex and Cinna Davis disprove [Klee and Nugent’s Conjecture 10](https:
 ## 27 December 2026 — Shifted sums of pure O-sequences
 
 OpenAI Codex and Cinna Davis disprove [Hà, Stokes and Zanello’s Conjecture 3.1](https://arxiv.org/pdf/1006.0325v2#page=5). A squarefree quintic and the monomial $`x^2y^2`$ supply the first pair of inputs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) extends to every degree at least five and gives the degree-four case for a principal second input. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) distinguishes this question from an earlier counterexample to a survey assumption.
+
+## 27 December 2026 — A transversal bound for seven members
+
+The [integral upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL.md) for Erdős 644(i) has leading coefficient $`29/34`$ without restrictions on the family of $`k`$-sets beyond the local condition. The proposed $`3/4`$ remains open. The [source comparison and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL-AUDIT.md) cover the written proof.
 
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
@@ -129,6 +145,10 @@ A new Lean module proves that [positive entropy forces summability of the recipr
 ## 27 December 2026 — Smooth isosystolic surfaces
 
 [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) has an affirmative existence answer. Shortest noncontractible loops pass through every point in smooth examples of genus two and of [every genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md). The [variation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) rules out smooth local maximizers of the systolic ratio in any conformal class on a closed surface of negative Euler characteristic. The results appear together with [independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md).
+
+## 27 December 2026 — Exceptional bisectors at individual pins
+
+The [new criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/LOCAL-AXES.md) of OpenAI Codex and Cinna Davis allows different exceptional lines at each pin, with a bound on the average list size. This confines the [necessary contribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/TIGHT-LISTS.md) to lines carrying intermediate numbers of pins and reflected pairs. [Rotated copies of four grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/AXIS-SEPARATION.md) distinguish the local lists from any fixed number of global directions. The [site-centered question](https://github.com/1337isnot1337/solved-conjectures/issues/969) remains open.
 
 ## 27 December 2026 — Inscribed squares on arms and spirals
 
