@@ -4,6 +4,10 @@
 
 [Hughes](https://doi.org/10.5281/zenodo.25618738) left open whether the graphs $`u+s=xy`$, $`v+t=xy^2`$, $`z+r=g(x,y)`$ over proper odd extension fields can avoid eight-cycles. The [new proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md) shows that they never do, for any function $`g`$. The prime fields were done by Hughes. Erdős problem 572 remains open and the ranked list is unchanged.
 
+## 27 December 2026 — Hilbert functions of level algebras
+
+[Zanello’s 2009 Interval Conjecture](https://arxiv.org/pdf/0705.0806#page=3) for level algebras is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/PROOF.md). With the other entries $`1,15,12,2`$ fixed, the middle entry can be 16 or 18 but not 17. The conjecture fails in [every socle degree from four on](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/SOCLE.md) and, in characteristic zero, [holds up to socle degree three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/CUBIC.md). The [Gorenstein version](https://arxiv.org/pdf/0705.0806#page=3) is a separate question.
+
 ## 27 December 2026 — Expanded trees with shared minimum-degree neighbors
 
 OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://arxiv.org/pdf/2610.15447v1#page=26) for every fixed uniformity at least four. The [exact classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/README.md) compares the one-core and two-clique families across the excluded-pair threshold $`c=\lceil q(q-b)/2\rceil`$ against $`l=(k-1)/2`$ and resolves the tie at $`c=l`$ in favor of the first family. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) uses a [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) adapted from the even-case argument, tree stability and triangle minimization.
