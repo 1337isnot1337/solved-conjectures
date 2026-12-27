@@ -45,7 +45,7 @@ In the variable case only countably many parameters have rational log ratio, sin
 
 ## 2. Derivatives and cuts
 
-Work first on a compact subinterval of $`I`$ with $`1\lt A\le b(t)\le B`$ and with the absolute value of the nonzero derivative in the hypotheses bounded away from zero. A countable family of such intervals covers $`I`$. A *cut of order $`n`$* is an interior parameter where $`x_j(t)=0`$ for some $`1\le j\le n`$. The open intervals between consecutive cuts, also using the endpoints, are the branches. The cuts are nested as $`n`$ increases.
+Work first on a compact subinterval of $`I`$ with $`1\lt A\le b(t)\le B`$ and with the absolute value of the nonzero derivative in the hypotheses bounded away from zero. A countable family of such intervals covers $`I`$. A *cut* of order $`n`$ is an interior parameter where $`x_j(t)=0`$ for some $`1\le j\le n`$. The open intervals between consecutive cuts, also using the endpoints, are the branches. The cuts are nested as $`n`$ increases.
 
 In the variable case write the iterates temporarily as functions of $`b`$. On a branch their digits are fixed, and differentiation gives
 

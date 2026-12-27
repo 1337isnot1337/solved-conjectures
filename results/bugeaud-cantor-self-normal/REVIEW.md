@@ -15,7 +15,7 @@ OpenAI Codex developed the arguments and wrote both proofs. A Codex reader and a
 
 Both fixed-base readers read the original and checked the revised text against it. The only addition explicitly takes $`m`$ large enough that $`b^{-m}\lt r`$. This orders the two contraction ratios as in [Shmerkin, Theorem 7.2](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p01-s.pdf#page=58). The other restrictions on $`m`$ already hold for every sufficiently large $`m`$.
 
-The first parameter reader read the original and confirmed the revision. The link to the preceding theorem was updated and Section 6 now omits the finitely many initial orders before estimate (7) holds. The normalization remains $`1/N`$. The second reader checked the revised parameter proof directly. For publication the link from the parameter argument to the fixed-base theorem points to its publication copy. Replacing this link by the research link recovers the reviewed text.
+The first parameter reader read the original and confirmed the revision. The link to the preceding theorem was updated and Section 6 now omits the finitely many initial orders before estimate (7) holds. The normalization remains $`1/N`$. The second reader checked the revised parameter proof directly. For publication the link from the parameter argument to the fixed-base theorem points to its publication copy. At the definition of a cut of order $`n`$, the publication emphasizes only the word “cut” because GitHub dropped the variable at the end of the italic phrase. Reversing this typography change and the link update recovers the reviewed proof byte for byte.
 
 ## What the fixed-base readers checked
 
