@@ -824,6 +824,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | [Question 1.1](https://arxiv.org/abs/2609.27192v1) asks whether a convex body in $`\mathbb R^n`$ is a ball if each of its projections of a fixed dimension $`j`$ is completely symmetric up to translation, where $`2\le j\le n-1`$ and the symmetry group may vary. The answer is yes for every $`j\ge3`$. The authors proved it for bodies with a centre of symmetry and gave counterexamples for $`j=2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/check.py) |
 
+## Completions of metric spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Kulesza’s question on metric completions and dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) | [Question 2](https://doi.org/10.1016/B978-044452208-5/50067-3) of Kulesza’s problems in *Open Problems in Topology II* asks for a metric space, without extra set-theoretic assumptions, that has no completion preserving its small inductive dimension ind. For every $`n`$ there is a metrizable space with ind = 0 such that every completion contains a copy of $`[0,1]^n`$. Mrówka had an example with an interval under a large cardinal hypothesis. The construction is a variant of one by Wiman and Codex, who answered Question 1. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) |
+
 ## Moving bodies inside convex sets
 
 | Result | Scope | Lean status | Evidence |

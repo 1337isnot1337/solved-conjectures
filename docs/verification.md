@@ -1,5 +1,9 @@
 # Verification
 
+## Kulesza’s question on metric completions and dimension
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
 ## Myroshnychenko–Ryabogin–Saroglou on symmetric projections
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) is written and uses no computation. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/check.py) tests the main formulas on the known planar example and the linear equations for the simplex with nine groups. Run it with `python3 results/symmetric-projections/check.py`. It needs numpy and takes about a second. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
