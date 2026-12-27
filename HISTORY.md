@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the coloring moment result
+
+A new Lean module proves the [exact moment matching theorem for colorable graphs](results/kvwx-colorability/FORMALIZATION.md).
+
 ## 27 December 2026 — Sharp graph packing bounds
 
 [Żak’s size and maximum-degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) holds for all sufficiently large orders, with a unique obstruction at the next integer. A companion theorem identifies all equality cases for a size bound attained at square degree deficits. The known small counterexample still excludes the all-orders statement.
