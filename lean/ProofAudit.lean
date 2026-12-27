@@ -18303,7 +18303,14 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `FractionalErdosHajnal.exists_graph_kst_free_colorable,
+    `FractionalErdosHajnal.exists_graph_c4_free_colorable,
+    `FractionalErdosHajnal.not_moharWuConjecture,
+    `FractionalErdosHajnal.moharWuConjecture_three,
+    `FractionalErdosHajnal.not_isBipartite_of_keepsFracChromatic,
+    `FractionalErdosHajnal.keepsFracChromatic_iff_not_isBipartite,
+    `FractionalErdosHajnal.not_moharWu_at]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

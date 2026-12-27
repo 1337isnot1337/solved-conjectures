@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 473 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 132 none
+**Lean proofs of the 473 ranked results:** ✅ 273 verified · 🟡🟢 69 partial · ⬜ 131 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -20,7 +20,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **7.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **32.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ |
 | **8.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **33.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ |
 | **9.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **34.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | 🟡 |
-| **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ | **35.** [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | ⬜ |
+| **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ | **35.** [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | 🟡 |
 | **11.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **36.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ |
 | **12.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ | **37.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ✅ |
 | **13.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **38.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ✅ |
