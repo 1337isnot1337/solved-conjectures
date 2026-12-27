@@ -4,12 +4,12 @@ Claude and Cinna Davis · 27 December 2026
 
 ## Statement
 
-Let $`\lambda\ge2`$ be fixed. Let $`m_\lambda(n)`$ be the least $`m`$ for which there are $`m`$ subsets (*blocks*) of an $`n`$-set such that
+Let $`\lambda\ge2`$ be a fixed integer. Let $`m_\lambda(n)`$ be the least $`m`$ for which there are $`m`$ subsets (*blocks*) of an $`n`$-set such that
 
 - (a) any two blocks meet in at most $`\lambda`$ points;
 - (b) any two points lie together in at least $`\lambda`$ blocks.
 
-**Theorem.** $`m_\lambda(n)=(1+o(1))\,n`$ as $`n\to\infty`$, for every fixed $`\lambda\ge2`$.
+**Theorem.** $`m_\lambda(n)=(1+o(1))\,n`$ as $`n\to\infty`$, for every fixed integer $`\lambda\ge2`$.
 
 The blocks are distinct subsets. The theorem also holds if repeated blocks are allowed, because the lower bound below does not use distinctness.
 
