@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Nonnegative numerators for odd q-products
+
+Claude and Cinna Davis prove [Conjecture 5.4 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). Every [q-product](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ is a sum of fractions $`z_j(q)/(1-q^{2j+1})`$ with $`0\le j\le n`$, where the $`z_j`$ are polynomials with nonnegative integer coefficients. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) is computer-assisted and builds on the proof of Conjecture 5.2. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md) lists the readings and the program outputs.
+
 ## 27 December 2026 — Positivity of odd q-products
 
 Claude and Cinna Davis prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). The [q-products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ have nonnegative coefficients, and so do the differences $`G_{k,n}-G_{k+1,n-1}`$ for $`k\ge n+1`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/PROOF.md) is computer-assisted. It combines Hilbert series, exact coefficients for $`n\le80`$ and a saddle point estimate. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) lists the readings and the program outputs.

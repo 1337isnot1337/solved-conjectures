@@ -1,5 +1,9 @@
 # Verification
 
+## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
+
 ## Banerjee–Bringmann–Keith’s q-product positivity conjectures
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/PROOF.md) depends on five programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md#verification). Two C++ programs compute coefficients in integers, and `small.py` does so for the smallest cases. `phi.py` and `cert.py` bound the smaller residues and the constants of the saddle point estimate with exact fractions and outward rounding. These two need `mpmath`. The hosted workflow runs all five over the complete ranges, which takes about ten minutes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
