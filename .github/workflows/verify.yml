@@ -852,6 +852,9 @@ jobs:
           "$RUNNER_TEMP/five-variables" 1 1 4 | tee "$RUNNER_TEMP/five-variables.txt"
           grep -q "impossible, 88792 classes, 26252151 joins" "$RUNNER_TEMP/five-variables.txt"
           "$RUNNER_TEMP/five-variables" 1 0 4 | grep "possible, for example"
+      - name: Check the Eulerian lattice counterexample
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3342,') }}
+        run: python3 -I -B results/eulerian-lattice-upper-bound/check_lattice.py
       - name: Check the examples of non-unimodal level algebras
         if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
         run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
