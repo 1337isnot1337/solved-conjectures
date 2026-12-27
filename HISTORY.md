@@ -8,6 +8,10 @@ A new Lean module proves the [even and simultaneous induced path irregular hosts
 
 A new Lean module proves the [lower bound for weak Δ-free families and the matching tree upper bound](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md).
 
+## 27 December 2026 — Lean proof of the polynomial sampling results
+
+A new Lean module proves the [results on sampling at the vertices of a regular polygon](results/erdos-polynomial-sampling/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the flexible frameworks
 
 A new Lean module proves the [counterexample to the rigidity conjecture](results/pach-raz-solymosi-rigidity/FORMALIZATION.md).

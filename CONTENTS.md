@@ -615,7 +615,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős on sampling at the vertices of a regular polygon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) | Choose $`N=n+1`$ points on the unit circle, then minimize the largest sampled modulus over monic degree-$`n`$ polynomials with all roots on the circle. The regular $`N`$-gon uniquely maximizes this minimum, up to rotation and ordering, with value $`N\sin(\pi/(2N))`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/REVIEW.md) |
+| [Erdős on sampling at the vertices of a regular polygon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) | Choose $`N=n+1`$ points on the unit circle, then minimize the largest sampled modulus over monic degree-$`n`$ polynomials with all roots on the circle. The regular $`N`$-gon uniquely maximizes this minimum, up to rotation and ordering, with value $`N\sin(\pi/(2N))`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/REVIEW.md) · [Lean scope](results/erdos-polynomial-sampling/FORMALIZATION.md) |
 
 ## When does the origin change colour infinitely often?
 

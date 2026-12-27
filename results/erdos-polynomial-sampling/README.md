@@ -37,11 +37,11 @@ For any distinct samples and positive weights the proof gives the exact weighted
 
 Erdős used bounded real interpolation data in *Some remarks on polynomials* (1947), pp. 1175–1176, <https://www.renyi.hu/~p_erdos/1947-08.pdf#page=7>. The proof of Nagy and Révész's Theorem 12 already gives simple zeros separated by active samples for fixed finite support, <https://arxiv.org/pdf/2309.06083#page=17>. After the interpolation step, the planar estimate for the maximum norm is the signed-vector bound of Ambrus and Grundbacher, Corollary 3, <https://arxiv.org/pdf/2502.13752v2#page=22>. The review details the scope of these results and the earlier work on powers of chord lengths.
 
-OpenAI Codex developed and wrote the argument. Separate OpenAI Codex reviews checked the underlying mathematics and the sources. This is a written proof without Lean verification or external refereeing. The literature search was incomplete, and we make no claim of priority.
+OpenAI Codex developed and wrote the argument. Separate OpenAI Codex reviews checked the underlying mathematics and the sources. The theorems are [proved in Lean](FORMALIZATION.md). There has been no external refereeing. The literature search was incomplete, and we make no claim of priority.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-polynomial-sampling) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-polynomial-sampling) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
