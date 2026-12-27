@@ -16,7 +16,7 @@ The proof follows our [proof for minor-closed classes](https://github.com/1337is
 
 ## 1. The property that is used
 
-Let $`p\ge2`$ be a real number. A class $`\mathcal G`$ of graphs *has cuts of exponent $`p`$* if it is closed under taking induced subgraphs, there is $`e_0\ge1`$ such that every graph in $`\mathcal G`$ with $`\mu`$ vertices has at most $`e_0\mu/2`$ edges, and there are constants $`A,A_0\ge1`$ and $`0\lt\sigma\le\frac12`$ with the following property.
+Let $`p\ge2`$ be a real number. A class $`\mathcal G`$ of graphs has *cuts of exponent* $`p`$ if it is closed under taking induced subgraphs, there is $`e_0\ge1`$ such that every graph in $`\mathcal G`$ with $`\mu`$ vertices has at most $`e_0\mu/2`$ edges, and there are constants $`A,A_0\ge1`$ and $`0\lt\sigma\le\frac12`$ with the following property.
 
 > **(P)** Let $`F\in\mathcal G`$ be nonempty and let $`\nu`$ be a measure on $`V(F)`$ with $`\nu(v)\lt\nu(V(F))/A_0`$ for every vertex $`v`$. Then there are closed intervals $`I_v\subseteq[0,1]`$ for $`v\in V(F)`$, possibly single points, such that
 >
