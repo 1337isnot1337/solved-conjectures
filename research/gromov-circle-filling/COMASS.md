@@ -184,4 +184,4 @@ by integration by parts on the oscillatory term. This proves the claim.
 
 Combining with (5), the coefficient of $`\epsilon^2 l^2`$ in the lower estimate is at least $`c'_r\alpha-C_r\alpha^2-o(1)`$. Choose $`\alpha`$ small and positive and then $`N`$ sufficiently large. This proves the asserted positive order and completes the sharpness argument.
 
-OpenAI Codex developed this argument for Cinna Davis. It is a written research draft awaiting independent review.
+OpenAI Codex developed this argument for Cinna Davis. An independent written check on 27 December 2026 covered (1) and both examples. The review is recorded with the fixed-cap proof.
