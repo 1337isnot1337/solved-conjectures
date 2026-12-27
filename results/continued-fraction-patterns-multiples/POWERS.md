@@ -101,8 +101,7 @@ Use the notation $`a_j,b_j,c_j,d_j,r_j,s_j,u_j,v_j,h_j`$ of Section 6 there. The
 
 ```math
  \delta=2^{-k-2},\qquad
- e_j=\min\left(k\lfloor h_j/k\rfloor,\
-   \min\{e\in k\mathbb Z_{\ge0}:2^e |b_j|\ge\delta\}\right),
+ e_j=\min\left(k\lfloor h_j/k\rfloor,\ \min\{e\in k\mathbb Z_{\ge0}:2^e |b_j|\ge\delta\}\right),
 ```
 
 taking the first term in the minimum to be infinite when $`u_j=0`$. Then $`e_j\to\infty`$ and $`e_j\le h_j`$. Use $`A=2^{e_j}`$ and $`B=1`$ on the individual pair in $`P(n_j)`$. As in (10) of the recurrence proof we obtain

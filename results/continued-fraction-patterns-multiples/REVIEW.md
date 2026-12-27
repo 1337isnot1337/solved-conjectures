@@ -54,4 +54,4 @@ At each fixed $`j`$ the multiplier is constant on a subsequence. The two bounds 
 
 The positive upper frequency and zero lower frequency refer to digit positions in an expansion. There is no conclusion here about the density of the multipliers, powers of one prescribed prime, or escape of mass in [Question 5.6](https://people.math.ethz.ch/~einsiedl/EFS6.pdf#page=17).
 
-For publication the proof is labeled as a theorem. The internal source link leads to the published version. The argument is unchanged.
+For publication the proof is labeled as a theorem. The internal source link leads to the published version. Two lines in the displayed minimum in the perfect-power proof are joined to preserve the intended TeX spacing on GitHub. The argument is unchanged.
