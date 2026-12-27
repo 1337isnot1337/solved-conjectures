@@ -31,40 +31,34 @@ theorem shrink {α : Type*} (hm : 2 ≤ m) (hyp : Hyp T A m pool)
   obtain ⟨z,hz⟩ := shrink_many (by omega : 1 ≤ m) hyp hc U f all
   exact ⟨z,fun a ha v hv => hz a ha v (by simpa [← nsmul_eq_sums] using hv)⟩
 
-/-- A common reflection preserves at least half the entries, and puts
-every retained value outside the finite set of m-term pool sums. -/
-theorem reflect {α : Type*} (hm : 2 ≤ m) (hyp : Hyp T A m pool)
-    (size : 2*m ≤ pool.card) (U : Finset α) (f : α → H)
-    (hf : ∀ t ∈ U, f t ∈ Sums A m) :
-    ∃ (z : H) (V : Finset α), V ⊆ U ∧ U.card ≤ 2*V.card ∧
-      ∀ t ∈ V, z - f t ∈ Sums A m ∧ z - f t ∉ Sums (↑pool : Set H) m := by
-  choose! ρ hρ using hf
-  let used (t : α) := (ρ t).toFinset
-  have many : ∃ c ∈ pool, U.card ≤ 2 * (U.filter fun t => c ∉ used t).card := by
-    apply exists_le_of_sum_le (f := fun _ => U.card)
-      (g := fun c => 2 * (U.filter fun t => c ∉ used t).card) (card_pos.mp (by omega))
-    calc
-      _ = ∑ _ ∈ U, pool.card := by simp [mul_comm]
-      _ ≤ ∑ t ∈ U, 2 * (pool \ used t).card := by
-        refine sum_le_sum fun t ht => ?_
-        have few : (used t).card ≤ m :=
-          (Multiset.toFinset_card_le _).trans (hρ t ht).1.le
-        have := le_card_sdiff (used t) pool
-        omega
-      _ = _ := by
-        simp only [sdiff_eq_filter, card_filter, ← mul_sum]
-        rw [sum_comm]
-  obtain ⟨c, hc, count⟩ := many
+omit [AddCommGroup H] in
+/-- Some mark avoids at least half of the forbidden sets. -/
+theorem many_free {α : Type*} (pos : 0 < pool.card) (size : 2*m ≤ pool.card)
+    (U : Finset α) (used : α → Finset H) (few : ∀ t ∈ U, (used t).card ≤ m) :
+    ∃ c ∈ pool, U.card ≤ 2 * (U.filter fun t => c ∉ used t).card := by
+  apply exists_le_of_sum_le (f := fun _ => U.card)
+    (g := fun c => 2 * (U.filter fun t => c ∉ used t).card) (card_pos.mp pos)
+  calc
+    _ = ∑ _ ∈ U, pool.card := by simp [mul_comm]
+    _ ≤ ∑ t ∈ U, 2 * (pool \ used t).card := by
+      refine sum_le_sum fun t ht => ?_
+      have := few t ht
+      have := le_card_sdiff (used t) pool
+      omega
+    _ = _ := by
+      simp only [sdiff_eq_filter, card_filter, ← mul_sum]
+      rw [sum_comm]
+
+/-- A single reflection works for all entries represented without c. -/
+theorem reflect_away {α : Type*} (hyp : Hyp T A m pool) {c : H} (hc : c ∈ pool)
+    (U : Finset α) (f : α → H) :
+    ∃ z, ∀ t ∈ U, f t ∈ Sums (A \ {c}) m →
+      z - f t ∈ Sums A m ∧ z - f t ∉ Sums (↑pool : Set H) m := by
   obtain ⟨X, hX, base⟩ := hyp.base_avoid U f
   obtain ⟨Y, hY, exc⟩ := avoid_offsets (sums_finite pool m) (U.image fun t => -c - f t)
   obtain ⟨n, hn, outside, miss⟩ := (hyp.bad c hc).omit (hX.union hY)
-  refine ⟨n - c, _, filter_subset _ _, count, ?_⟩
-  intro t ht
-  obtain ⟨ht, free⟩ := mem_filter.mp ht
-  obtain ⟨len, inside, sum⟩ := hρ t ht
-  have avoid : f t ∈ Sums (A \ {c}) m := by
-    rw [← sum]
-    exact mem_sums_diff len inside fun _ hx eq => free (Multiset.mem_toFinset.mpr (eq ▸ hx))
+  refine ⟨n - c, ?_⟩
+  intro t ht avoid
   constructor
   · rw [show n - c - f t = n - (f t + c) by abel]
     have zero : Joined A m 0 (f t) c := by
@@ -74,5 +68,25 @@ theorem reflect {α : Type*} (hm : 2 ≤ m) (hyp : Hyp T A m pool)
       (base n hn (fun h => outside (.inl h)) t ht) miss 1 le_rfl
   rw [show n - c - f t = n + (-c - f t) by abel]
   exact exc n (fun h => outside (.inr h)) _ (mem_image_of_mem (fun t => -c - f t) ht)
+
+/-- A common reflection preserves at least half the entries, and puts
+every retained value outside the finite set of m-term pool sums. -/
+theorem reflect {α : Type*} (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+    (size : 2*m ≤ pool.card) (U : Finset α) (f : α → H)
+    (hf : ∀ t ∈ U, f t ∈ Sums A m) :
+    ∃ (z : H) (V : Finset α), V ⊆ U ∧ U.card ≤ 2*V.card ∧
+      ∀ t ∈ V, z - f t ∈ Sums A m ∧ z - f t ∉ Sums (↑pool : Set H) m := by
+  choose! ρ hρ using hf
+  let used (t : α) := (ρ t).toFinset
+  obtain ⟨c, hc, count⟩ := many_free (by omega : 0 < pool.card) size U used
+    (fun t ht => (Multiset.toFinset_card_le _).trans (hρ t ht).1.le)
+  obtain ⟨z, hz⟩ := reflect_away hyp hc U f
+  refine ⟨z, _, filter_subset _ _, count, ?_⟩
+  intro t ht
+  obtain ⟨ht, free⟩ := mem_filter.mp ht
+  obtain ⟨len, inside, sum⟩ := hρ t ht
+  apply hz t ht
+  rw [← sum]
+  exact mem_sums_diff len inside fun _ hx eq => free (Multiset.mem_toFinset.mpr (eq ▸ hx))
 
 end GrekosScalar

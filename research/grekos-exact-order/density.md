@@ -14,7 +14,7 @@ h+\log_2\!\left(4+2\log_2(h-1)+2^{-h}\right)
 =h+O(\log\log h).
 ```
 
-The [refinement using short representations](short-representations.md) lowers the additive term to $`O(\log\log\log h)`$ by inserting several terms at once. Both arguments use the same finite box and the same comparison of densities.
+The [refinement using short representations](short-representations.md) lowers the additive term to $`O(\log\log\log h)`$ by inserting several terms at once. The [segment proof](segments.md) lowers the coefficient of $`h`$ to $`(\log_2 3)/3`$ with an additive $`O(\log\log h)`$ term. All three proofs use the same finite box and comparison of densities.
 
 Sums use exactly the stated number of terms with repetitions allowed. This includes translatable semigroups as in the [uniform extension](extension.md). We count both deletions that destroy the basis and those that raise the order past $`2h-1`$.
 
@@ -164,6 +164,6 @@ cd lean
 lake env bash ../research/grekos-exact-order/verify_density.sh
 ```
 
-The [script](verify_density.sh) compiles three existing modules and the 22 modules for these two bounds from source with warnings treated as errors. Its 20 statement checks cover thirteen deletion estimates, five parameter estimates and two arbitrary-table bounds. It audits 53 public theorems for axioms and replays all 25 modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`. The asymptotic descriptions interpret the verified integer formulas. The [logarithmic refinement](GrekosShortLog.lean) also verifies the iterated ceiling-logarithm inequality directly.
+The [script](verify_density.sh) compiles three existing modules and the 32 modules for these three bounds from source with warnings treated as errors. Its 31 statement checks cover nineteen deletion estimates, nine parameter estimates and three arbitrary-table bounds. It audits 84 public theorems for axioms and replays all 35 modules with `leanchecker`. The run on Lean 4.35.0 reported only subsets of `propext`, `Classical.choice` and `Quot.sound`. The asymptotic descriptions interpret the verified integer formulas. The [short-representation proof](GrekosShortLog.lean) and the [segment proof](GrekosSegmentBound.lean) also verify their iterated ceiling-logarithm inequalities directly.
 
 OpenAI Codex developed this refinement for Clear1nsight. Earlier Codex reviews checked the fifth-power estimate, the first cubic argument and the stated thresholds in the primary sources. The general exact-order question remains open.

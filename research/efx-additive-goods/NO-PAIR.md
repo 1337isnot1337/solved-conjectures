@@ -56,7 +56,7 @@ No such redistribution improves even one participant strictly. In particular thi
 
 ## Three agents suffice
 
-Give A goods 7 and 3, B goods 0 and 10, and C goods 2 and 1. Leave D unchanged. The first three bundles are minimal envied sets with the indicated champions. Their gains are 15, 46 and 110. Thus at least three recipients are necessary for a Pareto improvement in this instance and three suffice.
+Give A goods 7 and 3, B goods 0 and 10, and C goods 2 and 1. Leave D unchanged. The first three bundles are minimal envied sets with the indicated champions. Their gains are 15, 46 and 110. Thus a Pareto improvement that preserves EFX must change at least three agents' bundles, and three changes suffice.
 
 There is even a complete EFX allocation that strictly improves everyone. In order, the bundles are (0,1,3), (7,4,5), (2,8) and (9,6,10). Their owners gain 615, 240, 410 and 565 respectively.
 

@@ -4,7 +4,7 @@
 
 **Corollary.** Every Hamiltonian graph with a separating pair has this spectrum. Break a Hamilton cycle at an edge incident to one member $`q`$ of the pair, making $`q`$ an endpoint of a Hamilton path. The other member becomes a cut vertex on deleting $`q`$.
 
-In particular this applies to every Hamiltonian graph with a vertex of degree two. At order at least four, deleting its two neighbours leaves that vertex isolated and at least one other vertex. A triangle is covered by the [comparability theorem](COMPARABILITY.md).
+In particular this applies to every Hamiltonian graph with a vertex of degree two. At order at least four, deleting its two neighbours leaves that vertex isolated and at least one other vertex. A triangle is covered by the [comparability theorem](COMPARABILITY.md). A [separate argument](DEGREE-TWO.md) proves the same conclusion for a vertex of degree two with a Hamilton path alone.
 
 This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878). As in [Chandran et al., Theorem 4.4 and Lemma 4.9](https://arxiv.org/html/2604.15909v1#S4), a Hamilton path gives score two and the maximum score is the maximum induced comparability order $`c(G)`$. Write $`c(S)=c(G[S])`$. We use the [transfer lemma](CONSECUTIVE-PAIR.md#a-transfer-from-one-side) and its notation for general position sets, scores and extensions.
 

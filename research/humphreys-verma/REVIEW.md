@@ -11,3 +11,21 @@ The reviewer checked the factorization of Frobenius, the orders of the two kerne
 The reviewer independently derived the projection formula on the primitive tensor space and the vanishing of the bracket composed with its transpose. They checked the nonzero pairing on the socle, cancellation in the Gram pairing and splitting of the two short exact sequences over the kernel.
 
 The review used the cited facts on highest weights, height-one group schemes and finite Hopf algebras. It did not include execution of the optional script or an assessment of priority. The general lifting conjecture remains open. See <https://github.com/1337isnot1337/solved-conjectures/issues/3038>.
+
+## Short-root kernel of type F₄
+
+The same independent reader checked the separate quotients in the draft of 27 December 2026 at 01:37 UTC. The reviewed SHA-256 digests were `8a12ef7b7c3b53215689c20fdffcce276e0a58a7bdfd14d7a071db3c09e017a3` for the proof and `fd289e8ae899a4d901f1fa74cbf7a2a20b474febc80c444856ff6c0c6f5d258e` for the accompanying script.
+
+The reader checked the central quotient, the list of restricted weights, the multiplicities and the Weyl character calculation for the tensor square of $X$. The review covered the highest and lowest weight line test, its inverse using the two ordered products of root vectors, the formula for restriction to each socle, the same-type pairings, the rational complements and the two separate quotients. Inspection of the script covered the dual pairs in the exterior quotient, the projection, both products of root vectors, the socle operators and the two toral entries.
+
+No blocking error was found in this scope, subject to the cited results, the weight tables and the stated finite calculations. The reader did not execute the script, independently audit the source tables, assess priority or check a combined quotient.
+
+After review the type $F_4$ draft changed only in inline formula delimiters and display line breaks.
+
+## Vector central character of type D₄
+
+At 01:55 UTC on 27 December 2026 the same reader reviewed the vector-sector proof with SHA-256 digest `76cdaf98d0dc4d4d41f6d19b7d35b4a7232e79807fb2eca945e82293b5fe8d7d` and inspected the script with digest `95e4fd81fce9ee6d34babbae589067569b1b1cae60f66834c35950c4e110f49a`.
+
+The reader checked the exclusion of other Steinberg weights, the socle coefficients, the two alternating operators and the cancellation over different slots in the third exterior power. They checked why the correction from the two extra diagonal bivectors occurs twice per slot, how the inverse determinant tensor acts, and why the contractions vanish on exterior multiplication. They verified the projective dimensions in units of 4096 and the counts from triality and the two special kernels.
+
+The reader found no blocking error subject to the representation tables, identifications of kernels and standard representation theory used in the draft. The review did not assess priority, execute the script or verify any formalization. Only math formatting changed after review.

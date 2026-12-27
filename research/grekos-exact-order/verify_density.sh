@@ -26,7 +26,10 @@ modules=(GrekosScalarDefs GrekosScalarParams GrekosScalarAxes GrekosShortDefs
          GrekosShortBlocks GrekosScalarPairs GrekosScalarReflect GrekosShortRestart
          GrekosShortStep GrekosScalarSeed GrekosScalarRepair GrekosScalarRun
          GrekosScalarBox GrekosShortAssembly GrekosScalarBound GrekosScalarNat
-         GrekosShortBound GrekosShortLog)
+         GrekosShortBound GrekosShortLog
+         GrekosSegmentDefs GrekosSegmentReflect GrekosSegmentPairs GrekosSegmentInsert
+         GrekosSegmentStart GrekosSegmentEnd GrekosSegmentLoop GrekosSegmentBudget
+         GrekosSegmentAssembly GrekosSegmentBound)
 for name in "${modules[@]}"; do
     echo "Checking $name"
     cp "$here/$name.lean" .
@@ -35,6 +38,7 @@ done
 
 cat > Audit.lean <<'LEAN'
 import GrekosShortLog
+import GrekosSegmentBound
 open Pointwise GrekosScalar
 open scoped symmDiff
 variable {H : Type*} [AddCommGroup H] {h : ℕ}
@@ -169,14 +173,91 @@ example {h : ℕ} (hh : 1025 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).F
   have fit := sz.trans_lt (short_size_log large)
   rw [Nat.sub_add_cancel (by omega : 1 ≤ h)] at fit
   exact ⟨fin, fit⟩
+
+example {Λ : Type*} [Fintype Λ] [DecidableEq Λ] [DecidableEq H]
+    {m : ℕ} {T A : Set H} {pool : Finset H} (hm : 2 ≤ m)
+    (hyp : GrekosOrderGrowth.Uniform.Hyp T A m pool)
+    (size : m * 2^(16*(Nat.clog 2 (8*m)+3)*3^((m+4)/3)) ≤ pool.card) (u : Λ → H) :
+    ∃ (z : H) (W : Finset Λ), Fintype.card Λ ≤ 2^(16*(Nat.clog 2 (8*m)+3)*3^((m+4)/3))*W.card ∧
+      ∀ w ∈ W, z + u w ∈ m • A := by
+  simpa only [segmentN, segmentL, segmentA, GrekosGroupOrders.nsmul_eq_sums]
+    using segment_seed hm hyp size u
+
+example {m : ℕ} (hm : 2 ≤ m) :
+    Nat.clog 2 (6*m^2*2^(16*(Nat.clog 2 (8*m)+3)*3^((m+4)/3))) =
+      16*(Nat.clog 2 (8*m)+3)*3^((m+4)/3) + Nat.clog 2 (6*m^2) :=
+  segment_size_log hm
+
+example {m n : ℕ} (hm : 2 ≤ m) (hn : n ≤ 6*m^2*2^(16*(Nat.clog 2 (8*m)+3)*3^((m+4)/3))) :
+    Nat.clog 2 (Nat.clog 2 n) ≤
+      Nat.clog 2 (16*(Nat.clog 2 (8*m)+3)*3^((m+4)/3) + Nat.clog 2 (6*m^2)) :=
+  segment_clog_exact hm hn
+
+example {m n : ℕ} (hm : 2 ≤ m) (hn : n ≤ 6*m^2*2^(16*(Nat.clog 2 (8*m)+3)*3^((m+4)/3))) :
+    Nat.clog 2 (Nat.clog 2 n) ≤
+      Nat.clog 2 (3^((m+4)/3)) + Nat.clog 2 (Nat.clog 2 (8*m)+1) + 5 :=
+  segment_clog_rate hm hn
+
+example {n : ℕ} (hh : 3 ≤ h) (scalar : n < 2*(16*(h-1)^2)^(2^h))
+    (seg : n ≤ 6*(h-1)^2*2^(16*(Nat.clog 2 (8*(h-1))+3)*3^((h+3)/3))) :
+    Nat.clog 2 (Nat.clog 2 n) ≤ h+4 := by
+  apply segment_four hh scalar
+  simpa only [segmentN, segmentL, segmentA, show h-1+4 = h+3 by omega] using seg
+
+example (hh : 3 ≤ h) (T A : Set H)
+    (shift : ∀ g, {n | n ∈ T ∧ n - g ∉ T}.Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard ≤ 6*(h-1)^2*2^(16*(Nat.clog 2 (8*(h-1))+3)*3^((h+3)/3)) ∧
+      Nat.clog 2 (Nat.clog 2 E.ncard) ≤
+        Nat.clog 2 (3^((h+3)/3)) + Nat.clog 2 (Nat.clog 2 (8*(h-1))+1) + 5 := by
+  simpa only [segmentN, segmentL, segmentA, show h-1+4 = h+3 by omega] using
+    segment_relative_bound hh T A shift base
+
+example (hh : 3 ≤ h) (T A : Set H)
+    (diff : ∀ g : H, ((T + {g}) ∆ T).Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard ≤ 6*(h-1)^2*2^(16*(Nat.clog 2 (8*(h-1))+3)*3^((h+3)/3)) ∧
+      Nat.clog 2 (Nat.clog 2 E.ncard) ≤
+        Nat.clog 2 (3^((h+3)/3)) + Nat.clog 2 (Nat.clog 2 (8*(h-1))+1) + 5 := by
+  simpa only [segmentN, segmentL, segmentA, show h-1+4 = h+3 by omega] using
+    segment_uniform_rate hh T A diff base
+
+example (hh : 3 ≤ h) (T A : Set H)
+    (closed : ∀ a ∈ T, ∀ b ∈ T, a+b ∈ T) (diff : T - T = Set.univ)
+    (shift : ∀ a ∈ T, (T \ (T + {a})).Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard ≤ 6*(h-1)^2*2^(16*(Nat.clog 2 (8*(h-1))+3)*3^((h+3)/3)) ∧
+      Nat.clog 2 (Nat.clog 2 E.ncard) ≤
+        Nat.clog 2 (3^((h+3)/3)) + Nat.clog 2 (Nat.clog 2 (8*(h-1))+1) + 5 := by
+  simpa only [segmentN, segmentL, segmentA, show h-1+4 = h+3 by omega] using
+    segment_semigroup_rate hh T A closed diff shift base
+
+example (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ E.ncard ≤ 6*(h-1)^2*2^(16*(Nat.clog 2 (8*(h-1))+3)*3^((h+3)/3)) ∧
+      Nat.clog 2 (Nat.clog 2 E.ncard) ≤
+        Nat.clog 2 (3^((h+3)/3)) + Nat.clog 2 (Nat.clog 2 (8*(h-1))+1) + 5 := by
+  simpa only [segmentN, segmentL, segmentA, show h-1+4 = h+3 by omega] using
+    segment_nat_rate hh A base
+
+example (hh : 3 ≤ h) (T A : Set H)
+    (shift : ∀ g, {n | n ∈ T ∧ n - g ∉ T}.Finite) (base : (T \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (T \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ Nat.clog 2 (Nat.clog 2 E.ncard) ≤ h+4 :=
+  segment_relative_four hh T A shift base
+
+example (hh : 3 ≤ h) (A : Set ℕ) (base : (Set.univ \ h • A).Finite) :
+    let E := {a | a ∈ A ∧ (Set.univ \ (2*h-1) • (A \ {a})).Infinite}
+    E.Finite ∧ Nat.clog 2 (Nat.clog 2 E.ncard) ≤ h+4 :=
+  segment_nat_four hh A base
 LEAN
 
 for name in "${modules[@]}"; do
     awk '/^theorem / { print "#print axioms GrekosScalar." $2 }' "$name.lean" >> Audit.lean
 done
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 53
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 84
 "${check[@]}" Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 53
-echo 'Checked thirteen deletion bounds, five parameter estimates, two table estimates and 53 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 84
+echo 'Checked nineteen deletion bounds, nine parameter estimates, three table estimates and 84 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"
