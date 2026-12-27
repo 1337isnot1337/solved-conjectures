@@ -23,6 +23,18 @@ Both readings found the argument valid assuming its cited inputs. They did not a
 
 The second reader also checked the [two-row application](TWO-ROWS.md) at SHA-256 `b22d4394a8e43938cd5dde4d47ade2da4b16dcdf3158990f15de5ec1f1cc5682`. The small-ratio calculation uses the finite path estimate cited there. The reader checked the lower-set input, the identity $`(\eta n)^{1+p}=\ell^p\beta n`$, both ranges of $`p`$ in (6), and the factor of two in the narrow-width bound. The reader also confirmed the row sizes and coverage in the example, the strict comparison with the earlier criterion and the direction of the mixed edge in the budget calculation. No gap was reported.
 
+A third reader checked the application at the same digest, taking the endpoint count inequality as input. This reader also checked [the finite path-cut calculation](https://github.com/1337isnot1337/solved-conjectures/blob/7eaf5bd35e83475dad33c34bd60a7e4a5e2ad76d/research/bulinski-rectangular-density/LAYERS.md#1-an-inequality-for-the-points-added) against [Petridis, Lemma 3.3](https://arxiv.org/pdf/1101.2532v3#page=6). The channel is preserved by swapping neighboring increments. The last time in each residue is within $`r`$ steps of $`k`$, and the periodic weights wrap only at residue zero. The geometric sum gives $`1/f`$ as required. This reader found no gap in the strip argument, either estimate (5) or (6), or the example and its edge weights.
+
+## Reproducible finite checks
+
+Run `python3 -I -B check_endpoints.py` with Python 3.10 or later in the directory of [the checker](check_endpoints.py). It uses only the standard library. No choice of minimizing set from the proof enters the test.
+
+* In the cyclic groups of orders 1 through 7 it takes all nonempty $`P,B`$, every $`1\le r\lt k\le5`$, and every forbidden set when the group order is at most 5. At group orders 6 and 7 it takes only the empty forbidden set. Separately it compares equality in (1) with all three parts of the coset criterion.
+* In two-row boxes of widths 1 through 4 it uses all nonempty $`P`$ and all increments $`B`$ containing the origin. It tests (2) through $`k=4`$ with the actual ends in the box. It does not test the unrestricted geometric-mean conjecture.
+* The integral of $`N^p`$ is a finite sum on sorting the individual counts. After multiplication by $`r`$, the checker collects like radicals, then bounds positive terms down and negative ones up in absolute value, in units of $`2^{-56}`$. An inconclusive lower bound raises an error. All comparisons use integers.
+
+These checks are supplementary. The proof and its classification do not depend on a computation.
+
 ## Sources and bounded priority check
 
 The removal step uses the minimum-growth method of [Petridis](https://arxiv.org/abs/1101.3507) and the truncated Plünnecke inequality recorded in [Bulinski, Theorem 2.1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i3p34/pdf/#page=10). The usual estimate for $`|2B|`$ is stated explicitly in [Gyarmati, Hennecart and Ruzsa, p. 2](https://gyarmatikati.web.elte.hu/publ/sumdiffv.pdf#page=2). The [earlier cut integral](PROOF.md#2-a-truncated-sumset-estimate-from-all-cuts) optimizes over sets of starts at each price. In (2) the integrand counts the starts individually by their number of attainable ends, raised to a power.
