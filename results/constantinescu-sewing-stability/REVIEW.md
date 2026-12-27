@@ -8,7 +8,11 @@ W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https:/
 
 ## Proof review
 
-One Claude session that took no part in the work read the whole argument on 27 December 2026 and found no gap. It read exactly the published text (Git blob `01a9b0ca55375e34ed104f20d5ed04b61c00e4cf`). A second full reading has been requested. The first one checked these points.
+Four sessions independent of the authors read the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/ce4d31acbbef33a1e8cb7f70e72c2fd577ff3e58/results/constantinescu-sewing-stability/PROOF.md) on 27 December 2026 (Git blob `01a9b0ca55375e34ed104f20d5ed04b61c00e4cf`). Three Claude readers reported no gap. A Codex reviewer checked the full construction and found no gap in Theorem 1. The reviewer flagged an unsupported step in a separate remark on bi-Lipschitz changes of sewing functions. The interpolation argument established quasiconformality off the seam and gave no justification for extending it across an arbitrary seam.
+
+The Codex reviewer removed that remark and renumbered the last one. The reviewer also rewrote the proof of Lemma 2(ii) using monotonicity on the common boundary, so it needs no assertion about boundary limits on the closure of an infinite union of gaps. Theorem 1 and the construction are unchanged. The four readings apply to the linked version. A fifth independent reader then checked Theorem 1 from the linked version with the revised Lemma 2(ii) and the deletion of the optional remark, and found no gap.
+
+The first Claude reader checked the following points.
 
 - Section 2: the disjoint arcs of the zigzag, the cells and their gaps, that the cut domain is a Jordan domain, and Lemma 1 with the uniqueness of the conformal structure.
 - Section 3: the two estimates for harmonic measure in Lemma 2, and that the boundary values of the conformal map depend continuously on three harmonic measures.
@@ -17,6 +21,8 @@ One Claude session that took no part in the work read the whole argument on 27 D
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 
 ## Earlier work
+
+K. Oikawa’s [*Welding of polygons and the type of Riemann surfaces*](https://doi.org/10.2996/kmj/1138844370) (1961, pp. 37–52) sets up the welding problem on a half-strip for a prescribed increasing function fixing 0. Here the question is how the type can change when the function varies within a prescribed tolerance.
 
 A. Huber proved in 1986 that hyperbolic sewing functions can approach any given one arbitrarily fast ([*Über eine Vermutung von Vainio*](https://doi.org/10.1007/BF03322367)). We know this from [J. V. Vainio’s paper of 1989](https://www.acadsci.fi/mathematica/Vol14/vol14pp161-167.pdf). Constantinescu’s question needs parabolic functions near a hyperbolic one, and we found no such result. We did not see the full text of Huber’s paper or Vainio’s dissertation of 1985.
 
