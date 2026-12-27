@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Positivity of odd q-products
+
+Claude and Cinna Davis prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). The [q-products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ have nonnegative coefficients, and so do the differences $`G_{k,n}-G_{k+1,n-1}`$ for $`k\ge n+1`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/PROOF.md) is computer-assisted. It combines Hilbert series, exact coefficients for $`n\le80`$ and a saddle point estimate. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) lists the readings and the program outputs.
+
 ## 27 December 2026 — The logarithmic factor for blowups of fans
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) that planar graphs on $`n`$ vertices are not all contained in $`O(\sqrt n)`$-blowups of fans. So the factor $`\log^2n`$ in a [theorem of Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/pdf/2407.05936#page=3) cannot be removed, and the part about fans of a [2026 question](https://arxiv.org/pdf/2612.21399#page=15) has a negative answer. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) puts a plane set of Vituškin, Ivanov and Mel’nikov on a grid. The exact rate and the part about outerplanar graphs stay open.

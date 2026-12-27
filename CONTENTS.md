@@ -980,6 +980,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | :--- | :--- | :---: | :--- |
 | [Searles’ Fibonacci conjecture](results/searles-counterexample/) | An eight-atom order has 35 flippable pairs and 35 chamber facets, exceeding the predicted 34 for both maxima. [@farilyaz](https://github.com/farilyaz) supplied the proof and integer certificate. | Complete | [Proof](results/searles-counterexample/PROOF.md) · [Review](results/searles-counterexample/PUBLICATION-REVIEW.md) · [Flip check](results/searles-counterexample/verify.py) · [Wall check](results/searles-counterexample/check_walls.py) · [Certificate record](docs/verification/shared-lean-20261218.md#searlescertificate) · [Lean scope](results/searles-counterexample/FORMALIZATION.md) |
 
+## Positivity of quotients of q-products
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Banerjee–Bringmann–Keith’s q-product positivity conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) | Proves [Conjectures 5.1 and 5.2](https://arxiv.org/pdf/2601.04014v1#page=16). With $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$, all coefficients of $`G_{k,n}-G_{k+1,n-1}`$ are nonnegative for $`n\ge1`$ and $`k\ge n+1`$, and all coefficients of every $`G_{k,n}`$ are nonnegative. The proof uses exact computation for $`n\le80`$ and certified constants in a saddle point estimate for larger $`n`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/PROOF.md) · [Review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |
