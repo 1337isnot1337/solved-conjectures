@@ -876,6 +876,7 @@ STATUS_LABEL_SLUGS = {
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
     "Partitions of polynomial J-sets": "polynomial-j-sets",
     "Hindman–Strauss on images in dense sets and J-sets": "hindman-strauss-density-j",
+    "Matrices preserving essential combinatorial richness": "essential-cr-matrix-preimages",
     "Hindman–Strauss on matrix preimages of large sets": "hindman-strauss-largeness",
     "Four strictly different conclusions of the central sets theorem": "central-sets-strict-hierarchy",
     "Unavoidable polynomial equations in J-sets": "unavoidable-equations-j-sets",
