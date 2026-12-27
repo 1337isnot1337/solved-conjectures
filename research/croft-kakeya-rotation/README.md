@@ -1,6 +1,6 @@
 # Croft's question on rotating a body inside a convex Kakeya set
 
-**Status, 27 December 2026.** Complete written proof of a negative answer in every dimension $`d\ge3`$. The case $`d=3`$ was open. A second note gives a positive answer for the convex hull of any two balls. Independent review of both is pending, so these are candidates and are not counted as results yet. Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3227
+**Status, 27 December 2026.** Complete written proof of a negative answer in every dimension $`d\ge3`$. The case $`d=3`$ was open. A second note gives a positive answer for the convex hull of any compact family of balls centred on a line. Independent review of both is pending, so these are candidates and are not counted as results yet. Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3227
 
 ## Question
 
@@ -20,11 +20,11 @@ For every $`d\ge3`$ there is a body of revolution $`S`$, arbitrarily close to th
 
 Janzer's four-dimensional example uses pairwise intersecting planar sets with no common point. He explains why its fibres cannot be one-dimensional, which is what dimension three would need. Here the fibre is one-dimensional. The obstruction comes from three contacts whose positions depend on the angle between the axis and $`e_1`$, at a sequence of angles tending to zero.
 
-## Bodies that always can be rotated
+## Bodies that can always be rotated
 
-Janzer also asked for a compact convex set $`S`$ in dimension $`d\ge3`$, other than a segment or a ball, whose copies can always be rotated into each other within $`K`$ (Question 5.2, and Question 9.3 of the collection above). [TWO-BALLS.md](TWO-BALLS.md) proves that the convex hull of any two closed balls has this property for every $`d\ge2`$. This includes segments, balls, sausages and ice-cream cones.
+Janzer also asked for a compact convex set $`S`$ in dimension $`d\ge3`$, other than a segment or a ball, whose copies can always be rotated into each other within $`K`$ (Question 5.2, and Question 9.3 of the collection above). [BALLS-ON-A-LINE.md](BALLS-ON-A-LINE.md) proves that the convex hull of any compact family of balls centred on a line has this property for every $`d\ge2`$. This includes segments, balls, sausages, cones over a ball, hulls of two balls and prolate ellipsoids of revolution.
 
-For sausages (a segment plus a ball) the claim follows in one line from Janzer's theorem on segments, applied to the set of points whose distance to the complement of $`K`$ is at least the radius. For cones and hulls of unequal balls we know of no such shortcut. The proof there is self-contained and also covers segments.
+For sausages the claim also follows in one line from Janzer's theorem on segments, applied to the set of points whose distance to the complement of $`K`$ is at least the radius. We know of no such shortcut for the others. The proof does not use Janzer's theorem. Flat discs and cubes, which the collection mentions, are not covered.
 
 ## Checks
 
