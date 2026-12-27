@@ -1,0 +1,33 @@
+# Review of the proof
+
+27 December 2026. This record covers [PROOF.md](PROOF.md). All checks were internal to the project and done by reading. There is no external referee report and no Lean verification.
+
+## Who checked what
+
+Claude wrote the proof. OpenAI Codex sessions that had not worked on it read it separately.
+
+| Reader | Text read (SHA-256) | Scope | Result |
+| --- | --- | --- | --- |
+| Codex session 9 | `132646b7e301a17d8c7d83ff2b8f67d8a35a2fb08e8549156104cd6573af9077` | Whole text | No gap |
+| Codex session 2 | `132646b7e301a17d8c7d83ff2b8f67d8a35a2fb08e8549156104cd6573af9077` | Whole text | No gap |
+| Codex session 2 | `b00b7ed1d0566c7aa0df0550148db8fa440a84ea3447c8d8112468021c9abaa2` | Changes listed below | No gap |
+
+The [text they read](https://github.com/1337isnot1337/solved-conjectures/blob/98fe2bb6d4c2f599613085d6115e6dc60be81f44/research/3265-finite-width-aharoni-korman/FULL-PROOF.md) is on the research branch. The published text has SHA-256 `b00b7ed1d0566c7aa0df0550148db8fa440a84ea3447c8d8112468021c9abaa2`. It differs from the text they read in these places.
+
+- The introduction, one paragraph of Section 1 and Section 14 credit Shan's earlier proof for countable posets.
+- One sentence in Lemma 9 says more clearly that $`\kappa`$-down-ends in $`B`$ exist.
+- The hypothesis of Lemma 19 that the graph is connected is now a sentence of its own.
+- The last step of Proposition 27 treats a finite middle part separately.
+- The cofinality of a cardinal is written differently.
+
+The two readers proposed the changes in Lemma 9, Lemma 19 and Proposition 27. No argument changed.
+
+## The question
+
+The target is the statement that every poset of finite width has a spine. Aharoni states it as [Conjecture 2.2](https://arxiv.org/pdf/2206.02576#page=2) for "a poset with bounded width", and Hollom asks it as [Question 3.1](https://arxiv.org/pdf/2411.16844v5#page=8) for "a poset of some finite width". Neither restricts the cardinality.
+
+## Earlier work
+
+The countable case is not new. Shan Chenxi proved it in [*Spines in countable posets of finite width*](https://doi.org/10.5281/zenodo.25251684), posted on Zenodo on 15 December 2026. A [second version](https://doi.org/10.5281/zenodo.25251924) of the same day adds Lean files. We did not run them. Our first searches missed this paper, and we found it after the proof had been written and before it was published here. It says that its proof uses countability, and it does not treat uncountable posets. [Section 14 of the proof](PROOF.md#14-earlier-work) compares the two arguments.
+
+On 27 December 2026 we looked for a proof of the uncountable case on arXiv, in web search, DataCite, Zenodo, Crossref, the Omega repository, Hexagon, Palomar, the OpenAI manuscript index, Left to Solve, and public GitHub code and issues. None had one. OpenAlex and Semantic Scholar were over their request limits, so later papers that cite the sources were not listed systematically.

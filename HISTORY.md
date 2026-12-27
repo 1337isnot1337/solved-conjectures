@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — The fish bone conjecture for bounded width
+
+Claude and Cinna Davis prove the [fish bone conjecture of Aharoni and Korman](https://arxiv.org/pdf/2206.02576#page=2) for posets of bounded width. Every poset of finite width, of any cardinality, has a chain and a partition into antichains that all meet the chain. [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684) had proved this for countable posets on 15 December 2026. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md) for uncountable posets is new. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) lists who checked it. It has no Lean verification here.
+
 ## 27 December 2026 — Unimodality of pure O-sequences
 
 Claude and Cinna Davis answer [Problems 3 and 4](https://arxiv.org/pdf/1204.5247#page=16) in the survey of pure O-sequences by Migliore, Nagel and Zanello. A nonunimodal pure O-sequence of socle degree four [exists in codimension r exactly when r is at least 13](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/PROOF.md). The survey had an example in codimension 49, later improved to [19](https://github.com/Okidoki9903/unsolved-science/pull/483), and a [computer proof](https://doi.org/10.5281/zenodo.24052129) had excluded codimension five. The [second note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/CODIMENSION.md) finds the largest socle degree that forces unimodality in every codimension from five on. Codimensions three and four were settled before by others.

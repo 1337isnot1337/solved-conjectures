@@ -685,6 +685,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | Under CH a two-coloured graph contains all countable clique types inside every uncountable subset of $`\omega_1`$, yet neither colour contains a clique of type $`\omega+2`$. The countable assertion is independent of ZFC, assuming consistency. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md) |
 
+## Can one chain meet every antichain of a partition?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | Every poset of finite width, of any cardinality, has a chain $`C`$ and a partition into antichains that all meet $`C`$. The case of countable posets is due to [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684). New is the case of uncountable posets of width at least 3. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) |
+
 ## Can the graphs with a fixed minor fail the κ-Erdős–Pósa property?
 
 | Result | Scope | Lean status | Evidence |
