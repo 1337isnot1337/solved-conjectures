@@ -19,13 +19,12 @@ def Prepared (A : Set H) (pool : Finset H) (Λ : Type*) [Fintype Λ] (m n j K : 
       Filled A pool x v K
 
 omit [DecidableEq Λ] in
-/-- Two reflections give the initial denominator four. -/
-theorem start_rows (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+/-- Construct all option lists disjointly, then use two common reflections. -/
+theorem start_grid (hm : 2 ≤ m) (hyp : Hyp T A m pool)
     (large : 2*m ≤ pool.card) (size : m*n ≤ pool.card) :
-    Prepared A pool Λ m n 0 4 := by
-  intro v hv
-  have eq : v = fun _ => 0 := by funext w; simpa using hv w
-  rw [eq]
+    ∃ x : Fin m → Fin n → H, (∀ i a, x i a ∈ pool) ∧
+      (∀ i a j b, x i a = x j b → i = j ∧ a = b) ∧
+      Filled A pool x (fun _ : Λ => 0) 4 := by
   obtain ⟨e⟩ := Function.Embedding.nonempty_of_card_le
     (show Fintype.card (Fin m × Fin n) ≤ Fintype.card pool by
       rw [Fintype.card_prod,Fintype.card_fin,Fintype.card_fin,Fintype.card_coe]
@@ -34,7 +33,7 @@ theorem start_rows (hm : 2 ≤ m) (hyp : Hyp T A m pool)
   have mem : ∀ i b, x i b ∈ pool := fun i b => (e (i,b)).property
   have inj : ∀ i b j c, x i b = x j c → i = j ∧ b = c :=
     fun _ _ _ _ eq => Prod.mk.inj (e.injective (Subtype.ext eq))
-  refine ⟨x, mem, fun i _ _ h => (inj i _ i _ h).2, ?_⟩
+  refine ⟨x, mem, inj, ?_⟩
   let f (t : Row Λ m n) := total x t.2
   have good (t : Row Λ m n) (_ : t ∈ univ) : f t ∈ Sums A m := by
     refine ⟨(univ : Finset (Fin m)).val.map (fun i => x i (t.2 i)), by simp, ?_, rfl⟩
@@ -51,6 +50,17 @@ theorem start_rows (hm : 2 ≤ m) (hyp : Hyp T A m pool)
   refine ⟨fun i j h => (inj i _ j _ h).1, ?_⟩
   simp only [sub_zero, show z - w + total x t.2 = z - (w - f t) by unfold f; abel]
   exact hz t ht
+
+omit [DecidableEq Λ] in
+/-- Two reflections give the initial denominator four. -/
+theorem start_rows (hm : 2 ≤ m) (hyp : Hyp T A m pool)
+    (large : 2*m ≤ pool.card) (size : m*n ≤ pool.card) :
+    Prepared A pool Λ m n 0 4 := by
+  intro v hv
+  have eq : v = fun _ => 0 := by funext w; simpa using hv w
+  rw [eq]
+  obtain ⟨x,mem,inj,act⟩ := start_grid (Λ := Λ) hm hyp large size
+  exact ⟨x, mem, fun i _ _ h => (inj i _ i _ h).2, act⟩
 
 private theorem slice {β : Type*} [Fintype β] [DecidableEq β] [Nonempty β] {k : ℕ}
     (U : Finset (Λ × β)) (bound : Fintype.card (Λ × β) ≤ k*U.card) :

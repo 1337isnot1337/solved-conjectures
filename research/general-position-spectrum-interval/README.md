@@ -20,9 +20,9 @@ The spectrum over all orientations is $`[2,c(G)]`$ in each of the following case
 - Deleting [two consecutive vertices of a Hamilton path](CONSECUTIVE-PAIR.md) disconnects the graph. This extends the [triangle-free case](ANTICOMPLETE.md).
 - Deleting [an endpoint of a Hamilton path](ENDPOINT-CUT.md) leaves a graph with a cut vertex. The two deleted vertices need not be adjacent.
 - The graph has a Hamilton cycle and a separating pair. Start a Hamilton path at one of the two vertices to apply the preceding case.
-- The graph has a Hamilton cycle and a vertex of degree two. In graphs of order at least four, the two neighbours form a separating pair. The triangle follows from the comparability theorem.
+- The graph has a Hamilton path and [a vertex of degree two](DEGREE-TWO.md). The [Lean proof](GPDegreeFull.lean) allows triangles even through that vertex. [Shorter proofs](DEGREE-TWO-SHORT.md) give the triangle-free case and an upper interval in terms of clique number.
 
-The [Lean verification](INTERVAL.md#lean-verification) checks the exact spectra, including both endpoints. In a graph with a Hamilton path, the two separating vertices in these arguments must be consecutive on some Hamilton path or include an endpoint of one. Whether an arbitrary separating pair suffices in every traceable graph remains outside this proof.
+The [Lean verification](INTERVAL.md#lean-verification) checks the exact spectra, including both endpoints. The degree-two theorem includes [examples](DEGREE-TWO.md#an-example-outside-the-separating-pair-positions) in which the only separating pair consists of nonconsecutive internal vertices of every Hamilton path. Whether an arbitrary separating pair suffices in every traceable graph remains outside these proofs.
 
 Every nonempty finite simple graph attains [one below its maximum](BRIDGE.md#one-below-the-maximum) if and only if some vertex has two distinct neighbours. A [Hamilton path and a bridge](BRIDGE.md) guarantee the full interval. Both conclusions have Lean proofs. A [two-path extension](SEPARATED.md) gives every score from $`3\Delta^3-4\Delta^2+4`$ through the maximum in a traceable graph of maximum degree $`\Delta\ge2`$. It also has a Lean proof.
 

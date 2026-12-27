@@ -9,8 +9,9 @@ For any integral compatible quantum seed, expand a cluster monomial in the norma
 - [Repeated mutations](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/returns.md). Positivity for an inside word in the smaller rank implies positivity after surrounding it by two mutations at the same unused label. Together with disjoint concatenation this proves positivity for any number of nested pairs without interlacing.
 - [Coefficients near an extreme exponent](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/slices.md). A monomial substitution identifies a specified number of entire coefficient layers. The number is the absolute exchange entry between two directions. This also handles interlacing words $i k U i k$ when the final coupling vanishes or is at least the starting coupling and the intervening path is positive with the two labels frozen.
 - [One step past a return](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/peeling.md). The word $i U i k$ with $U$ avoiding $i$ and $k\ne i$ is positive provided $U$ and $Uk$ are positive after the first mutation with $i$ frozen. This removes the exchange-entry comparison in the previous example. The proof separates two positive sums on a chain of five seeds before transferring the extreme layers.
+- [Two simultaneous pole conditions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/two-poles.md). Starting at a middle seed, assume positivity at both single mutations. A pole bound in either direction then gives positivity in both orders of the two mutations. The argument passes from degree zero to all positive degrees by induction on the largest possible exponent.
 
-For example, in a shortest failure ending in two noncommuting directions $l,k$, the starting variable exhibiting a negative coefficient must already have a pole in the variable at $k$ before those last two steps. Its order must exceed $|b_{kl}|$ at that point. The proof does not yet exclude smaller positive exponents after a large pole.
+In a shortest failure ending in two noncommuting directions $i,k$, the starting variable exhibiting a negative coefficient must already have poles at both labels before those last two steps. Their orders must strictly exceed $|b_{ik}|$ at $i$ and $|b_{ki}|$ at $k$. The proofs leave open the case of two larger poles.
 
 ## Scope of the checks
 
@@ -21,7 +22,8 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Three independe
 | Repeated mutations | Signed matrix mutation, injectivity of the leading substitution, order of the quantum factors and disjoint concatenation | `f4bfa762600df2333b22aad57b0f0e530bdf92f476b9b469d28be7cf704c547f` |
 | Coefficient layers | Strict cutoff, negative powers, monomial isomorphism after exchange and interlacing corollary | `3a6e7dc338ec856f57863fd315cb02beba41c00b7e48a54403a1b69a261564fc` |
 | One further step | Degree reversal, removal of positive sums, the resulting bound and shorter frozen paths, taking the two preceding notes as inputs | `c84165ceade3c8e382495d16c82592e2dc03205c5971a94634358f313dc25fd7` |
+| Two pole conditions | Degree-zero comparison including the equality case, induction with negative powers, homogeneous split and minimality | `4758ea4573c4cbaeb7d7291c31adcb9cc5e392138f20ce4b7fc9e82203dcd90a` |
 
-The last note received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
+The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
 The [initial literature screen](https://github.com/1337isnot1337/solved-conjectures/issues/3042) distinguishes positive Laurent coefficients of cluster monomials from structure constants and general wall factors. For instance [Nakanishi's negative wall exponents](https://arxiv.org/abs/2202.01588) do not supply a counterexample to this target.
