@@ -2,7 +2,7 @@
 
 from fractions import Fraction
 from itertools import combinations, permutations, product
-from math import prod
+from math import comb, prod
 
 
 def dot(u, v, p):
@@ -104,21 +104,74 @@ def check_pencils(p):
     print(f"q={p}: {len(tests)**2} ordered pairs of quadratic tests")
 
 
+def check_polar_pairs():
+    """All partial ovoids through a fixed point in W(3,3)."""
+    q = 3
+    affine = [(1, *xyz) for xyz in product(range(q), repeat=3)]
+    points = affine + [(0, *xyz) for xyz in plane(q)]
+
+    def pairing(x, y):
+        a, b, c, d = x
+        e, f, g, h = y
+        return (a*h - d*e + b*g - c*f) % q
+
+    def polar(x, y):
+        return frozenset(z for z in points if not pairing(x, z)
+                         and not pairing(y, z))
+
+    pairs = set()
+    for x, y in combinations(points, 2):
+        if pairing(x, y):
+            line = polar(x, y)
+            a, b = tuple(line)[:2]
+            opposite = polar(a, b)
+            assert len(line) == len(opposite) == q+1
+            assert not (line & opposite) and x in opposite and y in opposite
+            pairs.add(frozenset((line, opposite)))
+    assert len(pairs) == q*q*(q*q+1)//2
+
+    def visit(chosen, candidates):
+        empty = weight = 0
+        for line, opposite in pairs:
+            m = len(line & chosen)
+            n = len(opposite & chosen)
+            assert not m or not n
+            if m+n:
+                weight += comb(m+n-1, 2)
+            else:
+                empty += 1
+        assert empty + weight == comb(q*q+1-len(chosen), 2)
+        count = 1
+        for i, x in enumerate(candidates):
+            remaining = [y for y in candidates[i+1:] if pairing(x, y)]
+            count += visit(chosen | {x}, remaining)
+        return count
+
+    total = visit({(0, 0, 0, 1)}, affine)
+    print(f"q={q}: {len(pairs)} polar pairs, {total} sets through a fixed point")
+
+
 def check_constants():
-    # Divide by the leading power of q and take r = 1/sqrt(q) at its maximum.
+    # Divide by the leading power of q and use the largest 1/sqrt(q).
     r = Fraction(1, 1000)
-    assert Fraction(15, 16) - Fraction(1, 144) > (1 + r**2) / 2 + Fraction(1, 3)
-    assert (1 + r**2) * (2 * r / 1000 + r**2) <= 4 * r**2
-    assert 55 / (1 - 16 * r / 1000) < 56
-    assert (144 + 64 * 56) * 4 * r**2 < Fraction(1, 50)
-    assert 1 - r / 12 - Fraction(3, 64) >= Fraction(15, 16)
-    assert (1 - 2 * r**2 - 6 * r) / 4 - 4 * r**2 > 2 * (r**2 + Fraction(1, 16))
+    assert (1+r**2)/2 + 8*r <= Fraction(51, 100)
+    assert 16*r*(1+r**2) + Fraction(1, 4) <= Fraction(51, 100)
+    assert 16*r*(1+r**2) <= Fraction(17, 1000)
+    assert Fraction(17, 1000) + Fraction(1, 2) < Fraction(13, 25)
+    assert Fraction(13, 25) > (1+3*r**2)/2
+    cost = (1+r**2)*(Fraction(38, 81) + 2*(17+r**2)*r/9)
+    assert cost < Fraction(237, 500)
+    assert Fraction(237, 500) / Fraction(12, 25) < Fraction(99, 100)
+    assert Fraction(12, 25)/8 <= Fraction(1, 16)
+    assert (1-r/4)/100 > r**2*(1+r**4)*(1+r**2)
+    assert (1-2*r**2-6*r)/4 - 4*r**2 > r/2
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     check_constants()
+    check_polar_pairs()
     for p in (3, 5, 7):
         counts = check_signs(p)
         if p == 7:
