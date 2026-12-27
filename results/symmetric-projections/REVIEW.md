@@ -21,7 +21,11 @@ Claude wrote the proof. A separate Claude session that did not develop it read t
 - Proposition 8, all five steps. It repeated the calculation of equations (4) and (5) and the parity argument.
 - The reduction to hyperplanes and Section 6.
 
-It did not check the literature, the wording of the source or the checker. The published proof differs from that version in the author line, the layout of the claim in Step 2 of Proposition 8, the size of two pairs of brackets, three small changes of wording and two links in the list of sources. This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+It did not check the literature, the wording of the source or the checker.
+
+A separate Codex session read the same version, compared the statement with Question 1.1 and also found no gap. It checked the use of Theorem 1.9 for the even part, Proposition 6 with moving maximum points, the bound on the conjugating maps in Lemma 7, the error terms and both cases in Proposition 8, and the regularity used in Section 6. It did not run the checker or assess priority. It suggested the word “locally” before “Lipschitz” in the proof of Proposition 6 and a second reference for the theorem of Montgomery and Zippin. Both are included.
+
+The published proof differs from that version in the author line, the layout of the claim in Step 2 of Proposition 8, the size of two pairs of brackets, four small changes of wording, one added reference and two links in the list of sources. These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 
 ## Computation
 
