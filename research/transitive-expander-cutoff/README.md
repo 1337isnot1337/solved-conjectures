@@ -22,6 +22,16 @@ curve from a chosen vertex of a regular expander, without transitivity.
 gives cutoff if an abelian group of automorphisms has $`N^{o(1)}`$
 orbits on the $`N`$ vertices. It also gives a window bound for
 nonabelian actions in terms of orbit entropy and conjugacy class size.
+A [second example](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/transitive-expander-cutoff/abelian-obstruction.md)
+has conjugacy classes of size at most two in the chosen action,
+yet every abelian automorphism group needs at least the square root
+of the graph order up to a subpolynomial factor in its orbit count.
+
+The [companion estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/transitive-expander-cutoff/orbit-entropy.md)
+shows that abelian actions need at least logarithmically many orbits
+and gives expanding families attaining that order. The
+[comparison with earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/8332ee6f541b55334bfac18212f03f011cedc19d/research/transitive-expander-cutoff/orbit-screen.md)
+explains the scope of the cutoff result.
 The current [ProofAtlas rank is 417](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-cutoff-for-vertex-transitive-expander-graphs).
 
 ## Question and notation

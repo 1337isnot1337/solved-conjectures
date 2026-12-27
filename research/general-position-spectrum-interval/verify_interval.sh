@@ -18,7 +18,9 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPDegreeRotation GPDegreeDetour GPDegreeGate GPDegreeSplit GPDegreePath
          GPEndLoss GPEndParity GPFirstFive GPDegreeFive GPTriangleDegree
          GPDegreeDefs GPClusterEntry GPConnectedTerminal GPFrontRotation GPTransitiveJoins
-         GPDegreeProfile GPCrossBase GPCrossTerminal GPDegreeOuter GPDegreeFar GPDegreeFull)
+         GPDegreeProfile GPCrossBase GPCrossTerminal GPDegreeOuter GPDegreeFar GPDegreeFull
+         GPTwinDefs GPTwinUpperCore GPTwinUpper GPTwinPath GPTwinRotation GPTwinForce GPTwinTransfer GPTwinGate
+         GPTwinDetour GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -38,6 +40,7 @@ import GPHamiltonianCut
 import GPDegreePath
 import GPTriangleDegree
 import GPDegreeFull
+import GPTwinSmall
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -382,6 +385,46 @@ omit adj in
 example (path : HasPath U univ) (degree : ∃ x, (univ.filter (U x)).card = 2) :
     Interval U :=
   traceable_degree_two_interval U sym loopless path degree
+
+omit adj in
+example (cl : Pair.Clique U X) (hom : ∀ a ∈ X, ∀ b ∈ X, ∀ y, y ∉ X → (U a y ↔ U b y))
+    (big : 2 ≤ X.card) (p3 : ContainsP3 U (univ \ X)) (t : ℕ)
+    (lo : cap U (univ \ X) < t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.twin_upper sym loopless cl hom big p3 t lo hi
+
+omit adj in
+example (p q x y : V) (ear : Pair.Ear U X p q) (hx : x ∈ X) (hy : y ∈ X) (xy : x ≠ y)
+    (P : Finset V) (s : V → ℕ) (ord : PathOrder U P s) (dis : Disjoint X P)
+    (hp : p ∈ P) (first : s p = 0) (later : q ∈ P → 0 < s q)
+    (p3 : ContainsP3 U ((univ \ X) \ P)) :
+    ∃ D, Orients U D ∧ score D = cap U (insert x (insert y ((univ \ X) \ P))) :=
+  Pair.twin_gate sym loopless ear hx hy xy ord dis hp first later p3
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (ne : X.Nonempty)
+    (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (links : ∀ z ∈ X, ∀ v, U z v ↔ (v ∈ X ∧ v ≠ z) ∨ v = p ∨ v = q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_ear_spectrum U sym loopless path X p q ne ⟨links, px, qx, pq⟩ t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (ne : X.Nonempty)
+    (ear : Pair.Ear U X p q) : Interval U :=
+  traceable_ear_interval U sym loopless path X p q ne ear
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 2)
+    (cut : ∀ x ∈ X, ∀ y, U x y → y ∈ X ∨ y = p ∨ y = q) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_small_cut_spectrum U sym loopless path X p q pq px qx ne small cut t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (small : X.card ≤ 2)
+    (cut : ∀ x ∈ X, ∀ y, U x y → y ∈ X ∨ y = p ∨ y = q) : Interval U :=
+  traceable_small_cut_interval U sym loopless path X p q pq px qx ne small cut
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -393,11 +436,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 74
-test "$(grep -c '^example ' Audit.lean)" -eq 50
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 305
+test "${#modules[@]}" -eq 90
+test "$(grep -c '^example ' Audit.lean)" -eq 56
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 351
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 305
-echo 'Checked 50 conclusions and 305 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 351
+echo 'Checked 56 conclusions and 351 axiom reports.'
 leanchecker -v "${modules[@]}"
