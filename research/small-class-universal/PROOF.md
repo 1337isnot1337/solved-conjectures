@@ -14,7 +14,7 @@ So the answer is **no**. An exponential bound is also the best possible conditio
 
 **Corollary.** Let $`f`$ be nondecreasing with $`f(r)\ge2^r`$. Every class of graphs of maximum degree at most 3 with $`\beta(r)\le f(r)`$ for all large $`r`$ has a host of finite maximum degree if and only if $`f(r)\le C^r`$ for some $`C`$ and all $`r\ge1`$.
 
-*Two conventions.* Counting balls without their roots changes nothing. A ball of radius $`r`$ in a graph of maximum degree 3 has at most $`3\cdot2^r`$ vertices, so the two counts differ by at most this factor, and the unrooted count is the smaller one. If "exponential" were meant in terms of the number of vertices of a ball, the bound would be $`\exp(O(2^r))`$. Theorem 2 shows that the answer to that version is yes.
+*Two conventions.* Counting balls without their roots changes nothing. A ball of radius $`r`$ in a graph of maximum degree 3 has at most $`3\cdot2^r`$ vertices, so the two counts differ by at most this factor, and the unrooted count is the smaller one. If one asked instead for a bound of the form $`\exp(O(2^r))`$, which is exponential in the largest possible size of a ball, the answer would be yes by Theorem 2.
 
 ## 1. Exponentially many balls: proof of Theorem 1
 
@@ -87,7 +87,7 @@ Choose $`a,b,x,y`$ by a fixed rule. The matching $`F`$ can be recovered from $`F
 
 for large $`h`$. ∎
 
-**Lemma 4.** Let $`D\ge1`$. For all large $`h`$, with $`M=(D+1)^{2h}`$, there are $`F_1,\dots,F_M\in\mathcal F_h`$ such that no graph with at most $`M`$ vertices and maximum degree at most $`D`$ contains all the graphs $`T_h+F_1,\dots,T_h+F_M`$.
+**Lemma 4.** Let $`D\ge1`$ be an integer. For all large $`h`$, with $`M=(D+1)^{2h}`$, there are $`F_1,\dots,F_M\in\mathcal F_h`$ such that no graph with at most $`M`$ vertices and maximum degree at most $`D`$ contains all the graphs $`T_h+F_1,\dots,T_h+F_M`$.
 
 *Proof.* Let $`Q`$ be a graph on $`\{1,\dots,M\}`$ of maximum degree at most $`D`$. We bound the number of $`F\in\mathcal F_h`$ for which $`Q`$ contains $`T_h+F`$. An embedding of $`T_h`$ in $`Q`$ is determined by the image of the root and, for every other vertex, a neighbour of the image of its parent. So there are at most $`MD^{2n-2}`$ of them. Given the embedding of $`T_h`$, the partner of a leaf $`\ell`$ is mapped to a neighbour of the image of $`\ell`$, and it is determined by this neighbour. So at most $`D^n`$ matchings $`F`$ fit. In total at most $`MD^{3n}`$ matchings are possible.
 
