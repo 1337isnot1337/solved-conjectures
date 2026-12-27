@@ -47,9 +47,9 @@ Set $`\epsilon=10^{-4}`$, write $`r_+=\max(r,0)`$, and take the two triangular f
 The second is supported on $`J=[9/4,5/2]`$. Define
 ```math
  \begin{aligned}
- L_y(x)&=(y+1)(x-2(y-1)),\\
- H(x)&=\max\left\{f(x),\ \max_{y\in J}\big(L_y(x)+(y+1)\epsilon D(y)\big)\right\},\\
- g(x)&=H(x)+B(x)-\epsilon D(x).
+ L_y(x)&=(y+1)(x-2(y-1)),
+ \\ H(x)&=\max\left\{f(x),\ \max_{y\in J}\big(L_y(x)+(y+1)\epsilon D(y)\big)\right\},
+ \\ g(x)&=H(x)+B(x)-\epsilon D(x).
  \end{aligned}
  \tag{3}
 ```
@@ -72,16 +72,15 @@ The last estimate uses $`x\ge y`$ for $`x\in K`$, $`y\in J`$. Also $`f(x)\ge L_{
 ```math
  \begin{aligned}
  f(x)-(y+1)(x-g(y))
- &\ge(3-x)s+s^2+(2+s)B(y)\\
- &\ge s/2+2(\epsilon-s/4)_+\ge2\epsilon.
+ &\ge(3-x)s+s^2+(2+s)B(y)
+ \\ &\ge s/2+2(\epsilon-s/4)_+\ge2\epsilon.
  \end{aligned}
 ```
 We may thus subtract $`\epsilon D(x)`$ at $`x`$ and still satisfy (1). At every $`x\ge2`$ outside $`J`$, we have $`g(x)\ge H(x)\ge f(x)`$. For $`y\notin J`$ use $`g(y)\ge f(y)`$ in (1). For $`y\in J`$ the inner maximum in (3) includes exactly $`(y+1)(x-g(y))`$. This verifies all constraints, including the diagonal.
 
 **Gain.** The three affected intervals are disjoint. On $`J`$, we have $`0\lt g\le f\le3`$ and $`\int_J D=1/8`$. The increase in the integral there is at least $`\epsilon/72`$, by $`1/g-1/f=(f-g)/(fg)`$. Near 1 we lose at most $`\int_1^\infty B=2\epsilon^2`$, since $`g\ge f\ge1`$ there. On $`K`$, (5) and $`g\ge f>20`$ bound the loss by $`|K|(7/2)\epsilon/400=49\epsilon/4000`$. Consequently
 ```math
- I(g)-I(f)\ \ge\
- \epsilon\left(\frac1{72}-\frac{49}{4000}-2\epsilon\right)
+ I(g)-I(f)\ \ge\ \epsilon\left(\frac1{72}-\frac{49}{4000}-2\epsilon\right)
  >\frac{\epsilon}{1000}=10^{-7}.
 ```
 
