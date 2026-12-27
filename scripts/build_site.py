@@ -510,6 +510,7 @@ STATUS_LABEL_SLUGS = {
     "Mendès France on uniform distribution in Pisot Cantor sets": "mendes-france-pisot-cantor",
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
     "Aougab–Souto’s conjecture on the number of curve types": "curve-type-growth",
+    "Bin–Fuladi–de Mesmay–Tinarrage on universal families for pants decompositions": "universal-pants-families",
     "Parlier on the entropy of curves with bounded self-intersection": "geodesic-intersection-entropy",
     "Balachandran and coauthors on intersecting families with distinct set sizes": "distinct-size-fractional-families",
     "Bukh’s conjecture on graph eigenvalue multiplicity": "bukh-graph-multiplicity",

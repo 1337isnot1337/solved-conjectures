@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Universal families for pants decompositions
+
+Claude and Cinna Davis answer [Question 4 of Bin, Fuladi, de Mesmay and Tinarrage](https://arxiv.org/pdf/2612.16880v1#page=3). A set of curves that realizes every type of pants decomposition of the surface of genus $`g`$ [has at least](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/README.md) $`\exp(c(\log g)^2)`$ members, which is more than any polynomial in $`g`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/PROOF.md) uses random sampling of curves and folding of graphs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/REVIEW.md) lists the internal checks.
+
 ## 27 December 2026 — No least graph containing every planar graph
 
 Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [There is no graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) that contains every planar graph and is a subgraph of every graph that contains every planar graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) constructs two such graphs that have no common subgraph of this kind.
