@@ -42,6 +42,12 @@ Four more steps give a bound of **46** for total degree when only 1 and 6 occur.
 * [Two sinks at width three](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/two-sinks.md) uses hard Lefschetz and changes one exponent in a monomial orbit. Together the coprime results give the bound 44.
 * [Two sinks at equal slopes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/equal-slopes.md) removes the coprimality restriction for that side. The proof constructs a polynomial quotient with the intersection cohomology character. It assumes the semistable stack decomposition of Section 5 of Mıhcı's manuscript, including the action interchanging equal blocks. This gives the bound 46.
 
+## A quotient for arbitrary vertex counts
+
+The [cyclic resolution](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/cyclic-quotient.md) constructs a graded polynomial quotient for all positive source and sink counts. It uses a primitive root of unity of order their greatest common divisor. The sign in the cyclic relation cancels the sign for interchanging equal blocks in the stack character. With that character formula as input this gives the intersection cohomology character, extending the type-zero argument above to all multiplicities.
+
+For three sinks there is also a [direct calculation of the relations](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/three-blocks.md). The [calculation on monomial orbits](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/three-buckets.md) covers both sign twists even at equal slopes. Together these arguments leave a specific obstacle to the local rule at widths two and three. Both inputs have type one, with at least four copies of the alphabet of length two and at least six copies of the alphabet of length three.
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -67,11 +73,14 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Diagonal | Two readers checked the projective bundle calculation, saturation, dual injection and use of distinct neighboring degrees | `c27c8d9be2d57d6a8d610da781ea5835d5de7bd5c998cfe6287c98977053c7b6` |
 | Two sinks | Two readers checked the lower half by hard Lefschetz, both changes of occupancy, the two shifts and the bound 44 | `bd98bab2b5c0395e1feff00c83877ed497aaa340f5035daf21577a9e923e0ffd` |
 | Equal slopes | Two readers checked the ideal and localization, block sign, multiset interchanges and the bounds, assuming the stack decomposition and preceding inputs | `d3b0af8509c309a7d22405e70753a902eb50467de48be37ec4cf29625075291d` |
+| Three equal blocks | Two readers checked the tensor restrictions, two relations on the generators, localization, nilpotent lifting, degree shifts and the action on the kernel | `5b682d4de1ecde594b8c8831dc3fc89756e9d0597ff20a72242c1f09fa44da1b` |
+| Occupancies for three sinks | Two readers checked the cyclic relation on exponents, the stabilizer eigenspaces, the three changes of occupancy and the preimage counts | `73b9a077f0ea5d8099b447c7d44dd5409c32737c1d67882c421801f52d62ba87` |
+| Cyclic quotient | Two readers checked the chain identities and contraction, the change of basis after localization, depth and the signs in the equivariant Euler characteristic. Assumes the stated stack, cycle and Eilenberg–Zilber inputs | `3e7c01d62b464ca7694024c553b9136c1054a6fc36b4ae4879d5f65ad872668a` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
 The arithmetic, imaginary-component and first-degree notes received typesetting changes to named operators after review. Two displays in the arithmetic note also had their line breaks moved for GitHub.
 
-The arithmetic, imaginary-component, first-degree, divisors-of-six, ordered-projection, current algebra, diagonal, two-sink and equal-slope notes also received inline math delimiters for GitHub rendering after review. The current algebra note explicitly states that the group action respects the grading, as suggested in review.
+The arithmetic, imaginary-component, first-degree, divisors-of-six, ordered-projection, current algebra, diagonal, two-sink, equal-slope, three-block, occupancy and cyclic quotient notes also received inline math delimiters for GitHub rendering after review. The current algebra note explicitly states that the group action respects the grading, as suggested in review.
 
 The [initial literature screen](https://github.com/1337isnot1337/solved-conjectures/issues/3042) distinguishes positive Laurent coefficients of cluster monomials from structure constants and general wall factors. For instance [Nakanishi's negative wall exponents](https://arxiv.org/abs/2202.01588) do not supply a counterexample to this target.
