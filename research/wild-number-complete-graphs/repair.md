@@ -44,8 +44,8 @@ For a component on $`i`$ triples with $`h`$ loops write $`r_i=1+\lfloor i/2\rflo
 ```math
 U(i,h)=
 \begin{cases}
-2(r_i+h-1)-1 & i\ \text{odd},\\
-2\max(0,r_i+h-3) & i\ \text{even}.
+2(r_i+h-1)-1 & i\ \text{odd},
+\\ 2\max(0,r_i+h-3) & i\ \text{even}.
 \end{cases}
 ```
 
@@ -162,7 +162,10 @@ With the choice of the $`k`$ marked triples included, the number of such matchin
 
 ```math
 N_{k,z,g}=\binom{11}k
-\begin{cases}3k & z=1\\33-3k & z=0\end{cases}
+\begin{cases}
+3k & z=1
+\\ 33-3k & z=0
+\end{cases}
 \binom{x}{2g}(2g-1)!!\,(y)_u\,(y-u-1)!! ,
 ```
 

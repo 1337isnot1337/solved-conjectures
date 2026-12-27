@@ -44,8 +44,8 @@ Also $`y\le\binom q2`$, since each label uses three pairs and each pair has only
 
 ```math
 \begin{aligned}
-h&\ge\max\left(0,\frac{C-\binom p2}{3},C-a-\min\left(\binom p2,\binom p3\right)\right),\\
-h&\le\min\left(m-\frac{528-C}3,\binom q2,\binom q3,C,\frac{C+b}3\right).
+h&\ge\max\left(0,\frac{C-\binom p2}{3},C-a-\min\left(\binom p2,\binom p3\right)\right),
+\\ h&\le\min\left(m-\frac{528-C}3,\binom q2,\binom q3,C,\frac{C+b}3\right).
 \end{aligned}
 ```
 
