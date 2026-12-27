@@ -15,8 +15,8 @@ Consequently, for any failure the Sperner number $`h_m`$ satisfies
 ```math
   h_m\ \ge\
   \begin{cases}
-      4m-2 & (e=2m+1),\\
-      5m-8 & (e=2m).
+      4m-2 & (e=2m+1),
+      \\ 5m-8 & (e=2m).
   \end{cases}                                                      \tag{1}
 ```
 
@@ -61,8 +61,8 @@ Taking the first derivative at $`1`$ of the Hilbert numerator with denominator $
 Here degree means the first Chern number on a line. Also the sum of the numerator coefficients through degree $`D`$ is $`h_D-2h_{D-1}+h_{D-2}`$. It is $`1-p`$ plus the number of generators of degree at least $`e+3-D`$, by the complementary shifts. Substituting gives
 ```math
                r=\begin{cases}
-                    g_m-\nu_{m+2} & (e=2m+1),\\
-                    2g_m & (e=2m).
+                    g_m-\nu_{m+2} & (e=2m+1),
+                    \\ 2g_m & (e=2m).
                   \end{cases}                                      \tag{4}
 ```
 
@@ -93,7 +93,7 @@ Let $`K`$ and $`F`$ be defined by
                        \longrightarrow0,
          \qquad F=\ker(K^\vee\to T^\vee),
 ```
-with the last map dual to $`R:T\to K`$. Both kernels are locally free. Over a regular local ring of dimension two the kernel of a map from a free module to a torsion-free module is free, by the depth lemma and Auslander–Buchsbaum. We have $`\operatorname{rank}F=r`$ and $`\deg F=-\epsilon r/2`$ by (3) on a line avoiding $`Z`$.
+with the last map dual to $`R:T\to K`$. Both kernels are locally free. Over a regular local ring of dimension two the kernel of a map from a free module to a torsion-free module is free, by the depth lemma and Auslander–Buchsbaum. We have $`\mathop{\mathrm{rank}}F=r`$ and $`\deg F=-\epsilon r/2`$ by (3) on a line avoiding $`Z`$.
 
 Twist the first sequence by $`-2-\epsilon`$. The degrees $`a_i-2-\epsilon`$ are at least $`-2`$, so (5) gives $`H^2(K(-2-\epsilon))=0`$. By Serre duality this means $`H^0(K^\vee(\epsilon-1))=0`$, hence
 ```math

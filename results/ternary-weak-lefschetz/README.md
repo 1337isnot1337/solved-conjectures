@@ -19,4 +19,4 @@ By [Boij, Migliore, Miró-Roig, Nagel and Zanello, Lemma 2.4 and Corollary 2.5](
 
 For every such compressed algebra, even with fewer relations, the system $`I_d`$ [embeds a general line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md). It separates any two distinct points and every tangent direction there. In particular no nonzero binary functional witnessing failure can have a quadratic annihilator. Weak Lefschetz asks whether these restrictions span **all** degree-$`d`$ forms on the line. The two results leave open, for instance, the compressed case in socle degree nine with one linear relation.
 
-[Sources and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) · Written proofs, without formal verification.
+[Sources and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) · Written proofs with no Lean formalization.
