@@ -629,10 +629,10 @@ S_1 := \bigl\{(\pi_j(1), j) : j \in [r]\bigr\} \cup \{t \in \mathbb{N} : t > kr\
 Summing over $`a = 1, \dots, k`$ and using absolute convergence of $`\sum_{t=1}^\infty o_t = 0`$ gives $`\sum_{a=1}^k \phi_{S_a}(o) = \sum_{t=1}^\infty o_t = 0`$, whence
 
 ```math
-\frac{1}{2}\sum_{a=1}^k \|p_a - o\|_1 \ge k \cdot \frac{k - 1}{k} = k - 1 \implies \max_{a \in [k]} \|p_a - o\|_1 \ge 2\cdot\frac{k - 1}{k} = \frac{k - 1}{k} D = \frac{k - 1}{k} D'.
+\frac{1}{2}\sum_{a=1}^k \|p_a - o\|_1 \ge k \cdot \frac{k - 1}{k} = k - 1 \implies \max_{a \in [k]} \|p_a - o\|_1 \ge 2\cdot\frac{k - 1}{k} = \frac{k - 1}{k} D,
 ```
 
-Combined with Corollary 2.2, this proves (1) and the $`\ell_1^0`$ case of (2). Finally, the dyadic-interval map $`T : \ell_1 \to L_1([0,1])`$ and conditional expectation $`P : L_1([0,1]) \to T(\ell_1)`$ from Remark 4.2 preserve total mass ($`\int_0^1 T(x) = \sum_{n=1}^\infty x_n`$ and $`\int_0^1 P(f) = \int_0^1 f`$), so $`T`$ embeds $`\ell_1^0`$ isometrically and $`1`$-complementedly into $`L_1^0([0,1])`$. Proposition 5.4 and Corollary 2.2 yield $`R_c(L_1^0([0,1]), k, r) = R_c'(L_1^0([0,1]), k, r) = \frac{k - 1}{k}`$. $`\square`$
+with the right-hand side also equal to $`\frac{k - 1}{k} D'`$ whenever $`r \ge 2`$. Combined with Corollary 2.2, this proves (1) and the $`\ell_1^0`$ case of (2). Finally, the dyadic-interval map $`T : \ell_1 \to L_1([0,1])`$ and conditional expectation $`P : L_1([0,1]) \to T(\ell_1)`$ from Remark 4.2 preserve total mass ($`\int_0^1 T(x) = \sum_{n=1}^\infty x_n`$ and $`\int_0^1 P(f) = \int_0^1 f`$), so $`T`$ embeds $`\ell_1^0`$ isometrically and $`1`$-complementedly into $`L_1^0([0,1])`$. Proposition 5.4 and Corollary 2.2 yield $`R_c(L_1^0([0,1]), k, r) = \frac{k - 1}{k}`$ for all $`k \ge 2, r \ge 1`$ and $`R_c'(L_1^0([0,1]), k, r) = \frac{k - 1}{k}`$ for all $`k \ge 2, r \ge 2`$. $`\square`$
 
 **Theorem 5.6 (Non-uniqueness and general permanence of universal maximizers).** *Define the separable Banach space*
 

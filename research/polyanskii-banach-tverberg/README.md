@@ -26,7 +26,7 @@ Given pairwise disjoint $`k`$-point sets $`Q_1, \dots, Q_r`$ in a real Banach sp
      ```math
      R_c'(\ell_1, k, r) \ge \frac{1}{2\left(1 - \dfrac{(s - 1)m}{(r - 1)k}\right)} > \frac{1}{2}.
      ```
-   Thus both $`R_c(\ell_1, k, r) = \frac{1}{2}`$ and $`R_c'(\ell_1, k, r) = \frac{1}{2}`$ hold if and only if $`k \in \{2, 3\}`$. The same values hold in $`L_1([0,1])`$. Since $`\ell_1`$ embeds isometrically into $`\ell_\infty`$, the ratio $`R_c(\ell_1, k, r) / R_c(\ell_\infty, k, r) = 2(k - 1)/k \to 2`$ also shows that the constant $`2`$ in Polyanskii's [Lemma 22](https://arxiv.org/pdf/2506.13451v1.pdf#page=11) is sharp for every $`r \ge 1`$.
+   Thus both $`R_c(\ell_1, k, r) = \frac{1}{2}`$ and $`R_c'(\ell_1, k, r) = \frac{1}{2}`$ hold if and only if $`k \in \{2, 3\}`$. The same values hold in $`L_1([0,1])`$. Since $`\ell_1`$ embeds isometrically into $`\ell_\infty`$, the ratio $`R_c(\ell_1, k, r) / R_c(\ell_\infty, k, r) = 2(k - 1)/k \to 2`$ along even $`k \to \infty`$ also shows that the constant $`2`$ in Polyanskii's [Lemma 22](https://arxiv.org/pdf/2506.13451v1.pdf#page=11) is sharp for every $`r \ge 1`$.
 
 3. **Universal maximizing Banach spaces (Open Problem 29).** Every Banach space satisfies $`R_c(X, k, r) \le \frac{k - 1}{k}`$ and $`R_c'(X, k, r) \le \frac{k - 1}{k}`$. This ceiling is attained simultaneously for all valid $`(k, r)`$ in both normalizations by the codimension-$`1`$ hyperplanes
    ```math
