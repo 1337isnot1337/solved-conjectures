@@ -98,6 +98,10 @@ Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/
 
 Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) [Conjecture 4.4 of Gerbner, Tompkins and Zhou](https://arxiv.org/pdf/2410.07455#page=11). It gives the asymptotic number of hyperedges when both the expansion of a graph $`G`$ with $`\chi(G) \gt r`$ and $`s+1`$ disjoint edges are forbidden, for large fixed $`s`$. Cliques were known. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) also bounds the answer from both sides for every graph with $`\chi(G) \gt r`$.
 
+## 27 December 2026 — Full stars with bounded matching number
+
+OpenAI Codex and Cinna Davis give an [exact formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) for [Chen, Liu, Qi and Yang’s full-star problem](https://arxiv.org/pdf/2511.17000v1#page=14). Each vertex link must avoid a fixed clique and the triple system has a bounded matching number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) computes the linear term, recovers affine planes at equality for two families of parameters and reduces the three-leaf case to two parity constants.
+
 ## 27 December 2026 — Asymptotics for Cameron’s biplane problem
 
 Claude and Cinna Davis determine the [least number of blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/README.md) in Cameron’s 1999 extremal problem, raised by Gutin, up to a factor tending to one. The answer is $`(1+o(1))n`$, where the best upper bound was $`(2+o(1))n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/PROOF.md) merges small pieces from many lines of an affine plane into few large blocks. The exact value remains open.
