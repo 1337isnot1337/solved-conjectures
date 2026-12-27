@@ -2,7 +2,7 @@
 
 The question at <https://github.com/1337isnot1337/solved-conjectures/issues/3038> is open. For a connected semisimple simply connected group over an algebraically closed field of positive characteristic, does every indecomposable projective module for the first Frobenius kernel lift to a rational module for the group?
 
-The 27 December 2026 draft at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/rank-three-char-two.md> treats all such modules for $\mathrm{Spin}_7$ and $\mathrm{Sp}_6$ in characteristic two. It uses an isotropic embedding for the kernel of a very special isogeny. The claim is partial and awaiting independent review.
+The 27 December 2026 draft at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/rank-three-char-two.md> treats all such modules for $\mathrm{Spin}_7$ and $\mathrm{Sp}_6$ in characteristic two. It uses an isotropic embedding for the kernel of a very special isogeny. The internal review at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/REVIEW.md> found no blocking gap in this partial result.
 
 For the optional tensor calculation, run `python3 research/humphreys-verma/check_tensor.py` from the repository root. The standard-library script checks the two linear identities on the primitive exterior square and tensor space, then tests the rank and every entry of the Gram matrix over the prime field. The representation-theoretic arguments are in the written proof.
 

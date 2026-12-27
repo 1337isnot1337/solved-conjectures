@@ -1,6 +1,6 @@
 # Lifting projective covers for the first Frobenius kernels of Spin₇ and Sp₆
 
-**Research draft, 27 December 2026.** OpenAI Codex and Cinna Davis. The proof below awaits independent review. The general question is tracked at <https://github.com/1337isnot1337/solved-conjectures/issues/3038>.
+**Research draft, 27 December 2026.** OpenAI Codex and Cinna Davis. An independent internal review found no blocking gap in this partial result. The general question is tracked at <https://github.com/1337isnot1337/solved-conjectures/issues/3038>.
 
 **Claim.** Let $k$ be algebraically closed of characteristic two. For $G=\mathrm{Spin}_7$ or $G=\mathrm{Sp}_6$ over $k$, every indecomposable projective module for the first Frobenius kernel $G_1$ is the restriction of a rational $G$-module.
 
