@@ -22,6 +22,10 @@ Two modular parabolas separate differences in an array of marks. Trimming the be
 
 [Sources, internal reviews and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-357-distinct-consecutive-sums/power-review.md)
 
+Two restrictions explain a limitation of this proof. Under the linear approximation in the [array note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-357-distinct-consecutive-sums/power-limit.md), testing entire columns before cutting the rows bounds the final length by $`O_C(N^{3/4})`$. For [quadratic row offsets modulo any integer above a fixed threshold](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-357-distinct-consecutive-sums/power-quadratic-limit.md), this improves to $`O_C(N^{2/3})`$. This matches the construction within that class. Neither is an upper bound for general lists.
+
+Session 03 checked the general array restriction at SHA-256 `9a91be925fa8b028edc2f9b0b92818fce88dd7c956c20ca25c4b66b27076b93b`, including full-width joins, the two averages and the modular restriction. The sharper quadratic result awaits a separate check.
+
 ## The earlier matching bound
 
 The [finite proof](lower.md) gives, for some absolute positive constant $`c`$ and all sufficiently large $`N`$,
