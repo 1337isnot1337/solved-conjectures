@@ -17,9 +17,9 @@ As usual $`w(A)=\sum_{x\in A}1/x`$. The asymptotics below concern any sequence o
 and the bound is attained to the indicated precision. The three coefficients are
 ```math
  \begin{aligned}
- b_0&=\sum_{j=1}^k\frac{1/2+(j-1)/q}{j(j+1)}+\frac1{k+1},\\
- b_1&=\frac k2+\frac{k}{2(k+1)}+\frac{D}{q(k+1)},\\
- b_2&=\frac56\qquad (d=2).
+ b_0&=\sum_{j=1}^k\frac{1/2+(j-1)/q}{j(j+1)}+\frac1{k+1},
+ \\ b_1&=\frac k2+\frac{k}{2(k+1)}+\frac{D}{q(k+1)},
+ \\ b_2&=\frac56\qquad (d=2).
  \end{aligned}
  \tag{1}
 ```
@@ -100,8 +100,8 @@ The $`l_0`$ terms exclude distinct positions $`3M+1+3u`$ with $`u\le0`$. Those w
 In both cases take the triples with $`i=3u,3u+1,3u+2`$ for $`1\le u\le R`$ near $`2M`$. Allow one reference term per triple, at $`Y_{3u}`$. Let $`b`$ be the number of double triples and $`j`$ the number of empty triples. We have $`b\le h`$. Count also as extra the positions
 ```math
  Z_u=\begin{cases}
- 3M-1+3u & (r=0),\\
- 3M+3u & (r=2)
+ 3M-1+3u & (r=0),
+ \\ 3M+3u & (r=2)
  \end{cases}
  \qquad (u\ge1).
 ```
