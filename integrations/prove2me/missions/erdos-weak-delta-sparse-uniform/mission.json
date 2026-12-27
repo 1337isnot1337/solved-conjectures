@@ -1,0 +1,59 @@
+{
+  "name": "Uniform families without weak Δ-systems of three sets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosWeakDelta.sparse_uniform_lower_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosWeakDelta",
+      "title": "Uniform families and weak Δ-systems",
+      "file": "Definitions/Def_Prove2MeErdosWeakDelta.lean",
+      "natural_language_statement": "A family is a collection of distinct subsets of an n-element set. A k-uniform family has k elements in each member. Three distinct members form a weak Δ-system when all three pairwise intersections have equal cardinality, including when all three are empty. The intersections need not be the same set.\n\nP. Erdős and E. Szemerédi, Combinatorial properties of systems of sets (1978), p. 312, and P. Erdős, Problems and results on finite and infinite combinatorial analysis II (1981), p. 172, <https://users.renyi.hu/~p_erdos/1978-08.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/REVIEW.md>\n\nThe restatement with integer rounding appears at <https://users.renyi.hu/~p_erdos/1981-22.pdf#page=10>.",
+      "source": "OpenAI Codex and Cinna Davis, Uniform families without weak Δ-systems of three sets, https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/PROOF.md (problem source, P. Erdős and E. Szemerédi, Combinatorial properties of systems of sets (1978), p. 312, and P. Erdős, Problems and results on finite and infinite combinatorial analysis II (1981), p. 172, https://users.renyi.hu/~p_erdos/1978-08.pdf#page=5)",
+      "tags": [
+        "combinatorics",
+        "extremal-set-theory",
+        "weak-delta-systems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "236c6cc6c1d7701fb057699f3db20f420e8187022d1ece83bd7b7476f89b8f18"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosWeakDelta.sparse_uniform_lower_bound",
+      "title": "Uniform families without weak Δ-systems of three sets",
+      "file": "missions/erdos-weak-delta-sparse-uniform/goal.lean",
+      "natural_language_statement": "For any sequence of natural numbers k(n) with k(n)/log₂ n tending to infinity and log₂ k(n)/log₂ n tending to zero, and each ε > 0, every sufficiently large n admits a nonempty k(n)-uniform family F on n points without a weak Δ-system of three sets such that log₂ |F| ≥ (√2 − ε)√(k(n) log₂ n).\n\nP. Erdős and E. Szemerédi, Combinatorial properties of systems of sets (1978), p. 312, and P. Erdős, Problems and results on finite and infinite combinatorial analysis II (1981), p. 172, <https://users.renyi.hu/~p_erdos/1978-08.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/REVIEW.md>\n\nThe restatement with integer rounding appears at <https://users.renyi.hu/~p_erdos/1981-22.pdf#page=10>.",
+      "source": "OpenAI Codex and Cinna Davis, Uniform families without weak Δ-systems of three sets, https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/PROOF.md (problem source, P. Erdős and E. Szemerédi, Combinatorial properties of systems of sets (1978), p. 312, and P. Erdős, Problems and results on finite and infinite combinatorial analysis II (1981), p. 172, https://users.renyi.hu/~p_erdos/1978-08.pdf#page=5)",
+      "tags": [
+        "combinatorics",
+        "extremal-set-theory",
+        "weak-delta-systems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a6bc7b2de4c3c5ff758bfaffaa2bff737a932892903aa46cbf4fe8e080a07b29"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosWeakDelta.square_log_power_gain",
+      "title": "The square-logarithm question of Erdős and Szemerédi",
+      "file": "missions/erdos-weak-delta-sparse-uniform/erdos-weak-delta-square-log.lean",
+      "natural_language_statement": "For every real b > 1 there is a constant c > 0 such that for every sufficiently large integer n there exists a family of more than n^(2+c) distinct sets of size ⌊(log_b n)²⌋ on n points containing no weak Δ-system of three sets.\n\nP. Erdős and E. Szemerédi, Combinatorial properties of systems of sets (1978), p. 312, and P. Erdős, Problems and results on finite and infinite combinatorial analysis II (1981), p. 172, <https://users.renyi.hu/~p_erdos/1978-08.pdf#page=5>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/REVIEW.md>\n\nThe restatement with integer rounding appears at <https://users.renyi.hu/~p_erdos/1981-22.pdf#page=10>.",
+      "source": "OpenAI Codex and Cinna Davis, Uniform families without weak Δ-systems of three sets, https://github.com/1337isnot1337/solved-conjectures/blob/8582e40aab0f03a3da99c42d154551d35d550d0c/research/erdos-szemeredi-weak-delta-systems/PROOF.md (problem source, P. Erdős and E. Szemerédi, Combinatorial properties of systems of sets (1978), p. 312, and P. Erdős, Problems and results on finite and infinite combinatorial analysis II (1981), p. 172, https://users.renyi.hu/~p_erdos/1978-08.pdf#page=5)",
+      "tags": [
+        "combinatorics",
+        "extremal-set-theory",
+        "weak-delta-systems"
+      ],
+      "readback": "erdos-weak-delta-square-log-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "feb77b811b3f2edd94fe7989c9f1f0a636b7636629fa7c7863b35b66bc893484"
+    }
+  ]
+}
