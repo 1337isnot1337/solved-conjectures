@@ -16,7 +16,9 @@ An Eulerian lattice is a finite graded lattice in which every interval with more
 
 ## Mathematical readings
 
-An independent reading of the proof and of the program has been requested. None is recorded yet.
+A Claude session that did not develop the proof read all of it on 27 December 2026 UTC, at [research commit 0f71c156](https://github.com/1337isnot1337/solved-conjectures/blob/0f71c1560cf8c851b2d1a169d41b808502d0b41b/research/eulerian-lattice-upper-bound/PROOF.md), SHA-256 `3551a38d27871b661e296c2922751585bc4f6bb3f9e48273c31e664596f84596`. It reported no gap. It checked the wording in Hinman's paper, every lemma, and Proposition 3 for each dimension up to four.
+
+The same session wrote its own program and did not run ours. That program confirms the 16-vertex complex, its Euler characteristic 24 and the condition on all of its links. It builds the lattice of rank 6 and confirms its face numbers, the intersections of facets and the balance of the intervals above every nonempty cell. The session did not search for earlier work.
 
 ## Calculations
 
