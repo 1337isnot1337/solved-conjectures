@@ -2,7 +2,7 @@
 
 ## 27 December 2026 — The number of topological curve types
 
-[Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) is true. Count primitive curves up to the mapping class group with self-intersection ι(γ,γ) at most K, where each self-crossing contributes two. The logarithm of the count divided by √K tends to π√|χ|. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/PROOF.md) removes the length bound from the preceding entropy theorem and uses its counting lemma. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/REVIEW.md) lists the internal checks.
+[Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) is true. Count primitive curves up to the mapping class group with self-intersection ι(γ,γ) at most K, where each self-crossing contributes two. The logarithm of the count divided by √K tends to π√(−χ). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/PROOF.md) removes the length bound from the preceding entropy theorem and uses its counting lemma. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/REVIEW.md) lists the internal checks.
 
 ## 27 December 2026 — Entropy of curves with bounded self-intersection
 
