@@ -183,7 +183,9 @@ Thus $`v`$ has no edge to the remaining selected part of $`R`$. Keep that part i
 
 ## Lean verification
 
-The exact statement is [`GPInterval.Rank.traceable_spectrum`](GPHamilton.lean). Its inputs are a finite vertex type, a symmetric loopless adjacency relation, a [Hamilton path](GPPaths.lean), an order of at least two and a natural number $`t`$. It proves both directions of
+The exact statement is [`GPInterval.Rank.traceable_spectrum`](GPHamilton.lean). Its inputs are a finite vertex type, a symmetric loopless adjacency relation, a [Hamilton path](GPPaths.lean), an order of at least two and a natural number $`t`$. The conclusion is an equivalence.
+
+**Lean excerpt**
 
 ```lean
 (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ
