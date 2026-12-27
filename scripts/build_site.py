@@ -375,6 +375,8 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Rubel’s question on ranges and bounded univalent perturbations": "rubel-range-univalent-perturbation",
+    "Rubel’s question on entire functions bounded on a set and bounded away from zero off it": "rubel-bounded-entire",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",

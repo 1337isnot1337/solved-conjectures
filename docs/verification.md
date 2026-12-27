@@ -1,5 +1,13 @@
 # Verification
 
+## Rubel’s question on ranges and bounded univalent perturbations
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## White’s question on Volterra values of holomorphic operator functions
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/REVIEW.md) gives the reviewed versions, the points checked, the standard theorems that are cited and the search for earlier work.
