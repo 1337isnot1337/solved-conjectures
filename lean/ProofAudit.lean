@@ -18303,7 +18303,13 @@ run_cmd do
     `AharoniBergerCyclePacking.local_packing,
     `AharoniBergerCyclePacking.rainbow_matching,
     `AharoniBergerCyclePacking.rainbow_matching_of_card,
-    `AharoniBergerCyclePacking.matching_apart]
+    `AharoniBergerCyclePacking.matching_apart,
+    `AchourSaturation.achour_conjecture_false,
+    `AchourSaturation.theorem_one,
+    `AchourSaturation.theorem_two,
+    `AchourSaturation.theorem_three,
+    `AchourSaturation.achour_dichotomy,
+    `AchourSaturation.cDelta_bounds]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

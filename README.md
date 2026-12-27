@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 482 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 141 none
+**Lean proofs of the 482 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 140 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -232,7 +232,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **238.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 | **454.** [Zhu's generalized Jacobi–Stirling conjecture](results/zhu-jacobi-stirling/) | ✅ |
 | **239.** [Erdős–Nathanson on squarefree partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) | ✅ | **455.** [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | ✅ |
 | **240.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | 🟡 | **456.** [Johnson–Kaya–Matzke conjecture on Babai spectra of paths](results/babai-spectrum-paths/) | ✅ |
-| **241.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 | **457.** [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | ⬜ |
+| **241.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 | **457.** [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | ✅ |
 | **242.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ | **458.** [Graffiti.pc Conjecture 318](results/graffiti-pc-318/) | ✅ |
 | **243.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 | **459.** [Logarithmic asymptotic for growing rectangles](results/rectangle-partition-asymptotics/) | ✅ |
 | **244.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | 🟡 | **460.** [Baricz–Pogány's asymptotic-coefficient positivity conjecture](results/baricz-pogany-coefficients/) | ✅ |
