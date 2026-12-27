@@ -6,7 +6,7 @@
 2h-2\ \le\ S(h)\ \le\ 2h-1\qquad(h\ge3).
 ```
 
-The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7) by one. The lower bound is the [prescribed-orders construction](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At $`h=3`$ the [separate order-three construction](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order) gives the upper endpoint. The [order-four](order-four.md) and [order-five](order-five.md) constructions below give the same endpoint in those two cases, $`S(4)=7`$ and $`S(5)=9`$, by written arguments. The choice of endpoint for $`h\ge6`$ remains open here.
+The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7) by one. The lower bound is the [prescribed-orders construction](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At $`h=3`$ the [separate order-three construction](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order) gives the upper endpoint. The written constructions at [order four](order-four.md), [order five](order-five.md) and [order six](order-six.md) give $`S(4)=7`$, $`S(5)=9`$ and $`S(6)=11`$. The choice of endpoint for $`h\ge7`$ remains open here.
 
 The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It also applies to translatable semigroups, including all infinite abelian groups. For $`h\ge3`$ write $`E`$ for the set of elements whose deletion leaves infinitely many omissions at order $`2h-1`$. Let $`L(x)=\lceil\log_2 x\rceil`$ for positive integers and $`L(0)=0`$.
 
@@ -27,11 +27,13 @@ The leading coefficient in this upper bound is about 0.5283. The [earlier count]
 
 Combining the first of these with the segment estimate gives $`L(L(|E|))\le h+4`$ at every $`h\ge3`$. At order three the earlier result already gives the stronger bound of two.
 
-## The endpoint at orders four and five
+## The endpoint at orders four through six
 
 The [single-mark](finite-extension.md) and [several-mark](several-marks.md) cyclic extensions at order four protect multiplicities but leave open how to preserve the earlier integers at each stage. The [integer argument](order-four.md) uses twelve redundant periods to accommodate the old prefix. It constructs a basis of least order four with infinitely many different elements whose separate deletions each leave infinitely many gaps in the sixfold sum. The [order-five argument](order-five.md) gives the analogous statement with eightfold sums. It uses the asymmetry between two complementary triples and a test for incomplete quadruples.
 
-Both results are **written proofs for review**. The [Lean reduction](GrekosExactOrder.lean) applies to every $`h\ge3`$. It proves $`S(h)=2h-1`$ assuming [one gap extension](GrekosExactDefs.lean) at that order. The [mark extension](GrekosExactMark.lean) is unconditional. The [limit proof](GrekosExactLimit.lean) turns the two extension steps into infinitely many marked deletions, each with infinitely many gaps. At order four there are also Lean proofs of the carry bounds, pair decoding and reset tests. The gap constructions themselves, including the local validators, still require written arguments. See [verification and reproduction](order-four.md#verification-and-scope).
+The [order-six construction](order-six.md) protects the marks while creating infinitely many gaps in tenfold sums after each marked deletion. At this order, two complementary quadruples can each contain a term whose value has yet to be fixed. Recording allowable intervals in the low residues lets the argument test collisions before choosing the final coefficients.
+
+All three constructions are **written proofs for review**. The [Lean reduction](GrekosExactOrder.lean) applies to every $`h\ge3`$. It proves $`S(h)=2h-1`$ assuming [one gap extension](GrekosExactDefs.lean) at that order. The [mark extension](GrekosExactMark.lean) is unconditional. The [limit proof](GrekosExactLimit.lean) turns the two extension steps into infinitely many marked deletions, each with infinitely many gaps. At order four there are also Lean proofs of the carry bounds, pair decoding and reset tests. At six, Lean checks [interval filling](GrekosSixLift.lean), [the schedule of slots](GrekosSixSample.lean) and [the exclusion for incomplete rows](GrekosSixGuard.lean). The gap constructions themselves, including the local validators, still require written arguments. See the verification notes for [order four](order-four.md#verification-and-scope) and [order six](order-six.md#limit-and-scope).
 
 ## Target
 

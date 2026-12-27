@@ -883,13 +883,14 @@ built, run
 (cd lean && lake env bash ../research/grekos-exact-order/verify_orders.sh)
 ```
 
-[The script](verify_orders.sh) rebuilds nine existing modules and the
-ten new ones from source, checks the types of 31 results, expands
-the gap hypothesis independently over sets, cutoffs and finite sets
-of marks, performs nine other statement checks, audits all 31 results
-for axioms and runs `leanchecker`.
-The replay used Lean 4.35.0 with only `propext`, `Classical.choice` and
-`Quot.sound` in the axiom reports.
+The [order-four and order-five verification](https://github.com/1337isnot1337/solved-conjectures/blob/3eb2b56757521430e34a25329964e6349d61e387/research/grekos-exact-order/verify_orders.sh)
+rebuilt nine existing modules and ten research modules from source.
+It checked 31 theorem statements and their axiom reports, plus ten
+additional statements. These expand the gap hypothesis over sets,
+cutoffs and finite sets of marks and check special cases. The Lean 4.35.0
+kernel replay passed with only `propext`, `Classical.choice` and
+`Quot.sound` in the axiom reports. The [current script](verify_orders.sh)
+also includes the [order-six checks](order-six.md#limit-and-scope).
 
 As a separate arithmetic check, run
 
