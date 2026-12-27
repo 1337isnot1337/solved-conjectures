@@ -6,6 +6,8 @@
 
 **One-sided systoles.** The conformal extremum theorem at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/FLOW.md> gives a different constraint on possible counterexamples. The squared shortest length of an orientation-reversing loop divided by area has no smooth conformal local maximum outside the projective plane. This still allows singular or degenerating limits.
 
+In a fixed conformal class, the minimizing density in the relaxed problem has a square-integrable weak derivative. One can represent the density by the mean arclength of a probability distribution of simple loops. A weak geodesic equation holds along almost every loop in the distribution. See <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SOBOLEV.md>.
+
 The related proof at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/PROJECTION.md> extends the projection to the whole circle hull. It gives a quadratic mass error for real rectifiable currents that agree with the hemisphere on a fixed rim collar.
 
 For the specific two-form in Züst’s Theorem 1.1 the quadratic comass estimate fails in both directions. The sharp logarithmic corrections are proved at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/COMASS.md>.
