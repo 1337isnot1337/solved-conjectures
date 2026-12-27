@@ -8,7 +8,9 @@ A compact operator is called a Volterra operator if its spectrum is $`\{0\}`$. M
 
 This is the last question of [*Analytic multivalued functions and spectral trace*](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0304/LOG_0053.pdf), Mathematische Annalen 304 (1996), p. 682. [Baribeau and Ransford](https://drna.padovauniversitypress.it/system/files/papers/Ransford_DRNA2018.pdf) ask the following as Problem F. Let $`K_1`$ and $`K_2`$ be analytic multifunctions on a plane domain whose values are sequences tending to zero. If $`K_1=K_2`$ on a set with a limit point in the domain, must $`K_1\equiv K_2`$?
 
-The third question concerns entire functions that depend on a parameter. Julia, Lelong and Tsuji studied the set $`P`$ of parameters $`w`$ for which $`f(\cdot,w)`$ has no zeros. [Eremenko](https://arxiv.org/pdf/math/0503750) proved that every compact set of zero capacity in the unit disc is such a set. He wrote: “It is not clear whether a similar result holds with multidimensional parameter space $`D`$ and arbitrary closed pluripolar set $`P\subset D`$.”
+Problem G of the same paper concerns Picard’s theorem. Let $`K`$ be a non-constant analytic multifunction on $`\mathbb C`$, and let $`\hat K(\mathbb C)`$ be the union of the polynomial hulls of its values. How large can $`\mathbb C\setminus\hat K(\mathbb C)`$ be? By a theorem of Aupetit and Zraïbi this set is polar if the hulls are not constant. The authors know examples where it is infinite, “however, we know of no example where $`\mathbb C\setminus\hat K(\mathbb C)`$ is uncountable.”
+
+The last question concerns entire functions that depend on a parameter. Julia, Lelong and Tsuji studied the set $`P`$ of parameters $`w`$ for which $`f(\cdot,w)`$ has no zeros. [Eremenko](https://arxiv.org/pdf/math/0503750) proved that every compact set of zero capacity in the unit disc is such a set. He wrote: “It is not clear whether a similar result holds with multidimensional parameter space $`D`$ and arbitrary closed pluripolar set $`P\subset D`$.”
 
 ## Results
 
@@ -27,6 +29,10 @@ In (a) we can choose $`F`$ so that $`F(z,\cdot)`$ has infinitely many zeros for 
 So the answer to White’s question is no, for example with $`P=\{0\}\cup\{1/n:n\ge1\}`$. The set of Volterra values can also be uncountable. For the function $`T`$ of Corollary 2 let $`K_1(z)`$ be the spectrum of $`T(z)`$ and let $`K_2(z)=\{0\}`$. These are analytic multifunctions, and their values are finite sets or null sequences together with 0. They agree exactly on $`P`$. So the answer to Problem F is also no.
 
 **Corollary 3.** Let $`D`$ and $`P\ne D`$ be as in Theorem 1. If (c) holds, there is a holomorphic $`f:\mathbb C\times D\to\mathbb C`$ such that $`f(\cdot,w)`$ has no zeros for $`w\in P`$ and has infinitely many isolated zeros for $`w\in D\setminus P`$. For some closed pluripolar sets there is no such function. An example is $`P=\{0\}\times\{|w_2|\le\frac12\}`$ in the unit bidisc.
+
+**Corollary 4.** Let $`Q\subset\mathbb C`$ be a closed polar set. There is a non-constant analytic multifunction $`K`$ on $`\mathbb C`$ with $`\mathbb C\setminus K(\mathbb C)=Q`$ such that every $`K(z)`$ is a finite set or a convergent sequence together with its limit.
+
+Such values are polynomially convex, so $`\hat K=K`$. There are uncountable compact polar sets, for example thin Cantor sets. So the set in Problem G can be uncountable, and it can be any closed set that the theorem of Aupetit and Zraïbi allows.
 
 Eremenko’s theorem and Section 2 already answer White’s question for the unit disc, since the function in his proof has no zeros with first variable 0. His proof uses the universal covering of $`D\setminus P`$. The proof of Theorem 1 is different. Section 6 gives a short elementary proof for one sequence.
 
@@ -148,6 +154,14 @@ For Problem F we also need that $`z\mapsto\sigma(T(z))`$ is an analytic multifun
 
 *Proof of Corollary 3.* The first part is Theorem 1 with $`f(u,z)=F(z,u)`$. Let $`P`$ be the set in the bidisc and suppose that $`f`$ exists. Then $`f(\cdot,(0,\zeta))`$, $`|\zeta|<1`$, is a holomorphic family of entire functions, none of them identically 0. By the theorem of Lelong and Tsuji (Proposition 2 of Eremenko) the set of all $`\zeta`$ for which there are no zeros is polar or the whole disc. But it is $`\{|\zeta|\le\frac12\}`$. ∎
 
+*Proof of Corollary 4.* The set $`Q`$ is polar, so there is a point $`a\notin Q`$. Let $`P=\{0\}\cup\{1/(w-a):w\in Q\}`$. This set is bounded because $`Q`$ is closed and $`a\notin Q`$. It is closed because $`Q`$ is closed and $`0\in P`$. It is polar, since it is the union of a point and the image of a polar set under a Möbius map. By the proof of Corollary 2 it satisfies (c) for $`D=\mathbb C`$. Theorem 1 gives an entire function $`F(u,z)`$ of two variables, in which $`u`$ is now the parameter, such that $`F(u,0)=1`$ for all $`u`$, and $`F(u,\cdot)`$ has no zeros if and only if $`u\in P`$. Put
+
+```math
+K(z)=\{a\}\cup\{a+1/u:F(u,z)=0\}\qquad(z\in\mathbb C).
+```
+
+Since $`0\in P`$, we have $`F(0,z)\ne0`$ for all $`z`$. So the zeros of the entire function $`F(\cdot,z)`$ are different from 0 and have no limit point in $`\mathbb C`$, and $`K(z)`$ is a finite set or a sequence converging to $`a`$ together with $`a`$. For $`z`$ near $`z_0`$ and $`|u|`$ small we have $`F(u,z)\ne0`$, so $`K`$ is locally bounded. The complement of its graph is $`\{(z,w):w\ne a,F(1/(w-a),z)\ne0\}`$. This set is open and pseudoconvex, being the complement of the zero set of a holomorphic function in $`\mathbb C\times(\mathbb C\setminus\{a\})`$. So $`K`$ is an analytic multifunction. Let $`w\ne a`$ and $`u=1/(w-a)`$. Then $`w\in K(\mathbb C)`$ if and only if $`F(u,\cdot)`$ has a zero, that is, $`u\notin P`$, that is, $`w\notin Q`$. So $`\mathbb C\setminus K(\mathbb C)=Q`$. We have $`K(0)=\{a\}`$, and $`K(z)`$ is different for some $`z`$ because $`Q\ne\mathbb C\setminus\{a\}`$. ∎
+
 ## 6. One sequence, by elementary means
 
 For White’s question it is enough to have an entire function $`F(z,u)`$ and distinct $`z_n\ne0`$ with $`z_n\to0`$ such that $`F(z,0)=1`$, $`F(1,u)=1-u`$, and $`F(z_n,\cdot)`$ has no zeros. Here is a direct construction.
@@ -170,6 +184,6 @@ The added term vanishes for $`u=0`$ and for $`z\in\{0,1,z_1,\dots,z_{n-1}\}`$, a
 ## Sources
 
 - M. C. White, *Analytic multivalued functions and spectral trace*, Mathematische Annalen 304 (1996), 669–683.
-- L. Baribeau and T. Ransford, *Some open problems in the theory of analytic multifunctions*, Dolomites Research Notes on Approximation 11 (2018), 116–121. Problem F.
+- L. Baribeau and T. Ransford, *Some open problems in the theory of analytic multifunctions*, Dolomites Research Notes on Approximation 11 (2018), 116–121. Problems F and G, and Theorem 5.2 (Aupetit and Zraïbi, Studia Mathematica 79 (1984), 217–226).
 - A. Eremenko, *Exceptional values in holomorphic families of entire functions*, Michigan Mathematical Journal 54 (2006), 687–696, [arXiv:math/0503750](https://arxiv.org/abs/math/0503750). Proposition 2 and Theorem 1. It cites G. Julia (1926), P. Lelong and M. Tsuji.
 - Z. Słodkowski, *Analytic set-valued functions and spectra*, Mathematische Annalen 256 (1981), 363–386.
