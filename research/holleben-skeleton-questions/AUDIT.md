@@ -26,7 +26,7 @@ The proofs use the description of symbolic powers of squarefree monomial ideals 
 
 ## Mathematical readings
 
-Two independent readings have been requested.
+An OpenAI Codex session that took no part in the work read all three [proofs](PROOF.md), compared the definitions with the paper, and found no gap. The explicit count for the third coefficient in Section 4 follows its suggestion. A second independent reading has been requested.
 
 ## Computer check
 
