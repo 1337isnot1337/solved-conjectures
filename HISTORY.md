@@ -1,5 +1,11 @@
 # History
 
+## 27 December 2026 — Sharp graph packing bounds
+
+[Żak’s size and maximum-degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) holds for all sufficiently large orders, with a unique obstruction at the next integer. A companion theorem identifies all equality cases for a size bound attained at square degree deficits. The known small counterexample still excludes the all-orders statement.
+
+The [Kaul–Reiniger classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) give all failures at the two thresholds in Questions 6 and 7. The paper also gives a counterexample to the logarithmic degree-sum test and a criterion for extending prescribed placements. The general Bollobás–Eldridge–Catlin problem remains open.
+
 ## 26 December 2026 — Lean proof of the Ackelsberg–Richter common-radius obstruction
 
 A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
@@ -8,6 +14,14 @@ A new Lean module proves the [common-radius dimension bound](results/ackelsberg-
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Pythagorean averages under prime approximation
+
+The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
+
+## 27 December 2026 — Invariant subcontinua and plane fixed points
+
+A [partial result on Scottish Book 107](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/README.md) excludes composant preservation on a nonmeager set in the minimal plane setting. A separate return argument answers the homeomorphism case of [Hagopian, Marsh and Prajs, Question 1](https://webpages.csus.edu/mmarsh/fpfhomeo.pdf#page=6). The ranked list is unchanged.
+
 ## 27 December 2026 — Lower density and planar rectifiability
 
 A [packing argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/README.md) gives a sufficient lower density of 0.685 for countable rectifiability of planar Borel sets of finite length. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) verifies the geometric exclusions. Besicovitch’s strict one-half problem remains open.
@@ -15,6 +29,10 @@ A [packing argument](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
+
+## 27 December 2026 — Lifting projective covers in characteristic two
+
+Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
 
 ## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
 
@@ -143,6 +161,10 @@ A new Lean module proves the [results on the Erdős–Rényi singular radii ques
 ## 27 December 2026 — Lean proof of the induced tree result
 
 A new Lean module proves the [induced tree estimates at fixed excess](results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
+
+## 27 December 2026 — Lipschitz extension on Euclidean products
+
+The [product bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/naor-extension-products/README.md) determine the worst cost of extending Lipschitz maps on a product of subsets of the line and on a product of Euclidean nets. They give an unranked partial result on [Naor’s Question 16](https://arxiv.org/pdf/2112.11523v5#page=11).
 
 ## 27 December 2026 — Lean proof of the rearranged dot product results
 
