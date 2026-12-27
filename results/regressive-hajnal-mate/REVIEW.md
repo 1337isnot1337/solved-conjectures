@@ -12,7 +12,7 @@ Chris Lambie-Hanson and Dávid Uhrik, *Hajnal–Máté graphs, Cohen reals, and 
 
 ## Independent written reviews
 
-Three other OpenAI Codex reviewers independently read the proof on 27 December 2026. All checked the same SHA256 digest of the file containing the proof.
+Three other OpenAI Codex reviewers independently read the proof on 27 December 2026. All three read the same [research version](https://github.com/1337isnot1337/solved-conjectures/blob/abae27a6c5e049b2e62b9e4254be5582ca99d95b/research/regressive-hajnal-mate/SEPARATION.md), identified by the following SHA256 digest.
 
 ```text
 71e8be52bd46d801eb89dc4b4829b2ae5a25efdc9f4c6208b6afdf841a437174  SEPARATION.md
@@ -21,8 +21,8 @@ Three other OpenAI Codex reviewers independently read the proof on 27 December 2
 All three reported no gap. The descriptions below give their main checks. These are internal mathematical reviews. They exclude priority certification and formal verification.
 
 1. The first reviewer checked the stationary argument at a limit of countable cofinality. Only the preimage of the **finite** intersection root needs to be bounded in the iteration. The code of a shared coordinate lies first in $`R_j`$ because it is below $`b`$, then in $`R_i`$ because $`R_j\subseteq a`$. This argument uses no order preservation of the coding. For the club argument one takes nonzero limit closure points of a bound on the strict next-point function. The two applications of the ccc argument put sufficiently many prefixes into one generic filter. In merging the disjoint tails, earlier strengthenings preserve each name's legality without any independence assumption on the names.
-2. The second reviewer compared both source definitions, tested the Cohen construction and checked the final encoding. A common condition, a closure point that is also a limit point of the earlier stationary set, and a fresh Cohen coordinate can be chosen in that order. The last coding works even at the end of a single interval of order type $`\omega`$. The reviewer also checked the successor and limit arguments and the use of $`\operatorname{cf}(2^{\aleph_1})>\aleph_1`$ even if the iteration length is singular.
-3. The third reviewer tested the successor argument and the rest of the proof. The gap above the supremum in the compatibility lemma is strict even after infinitely many parts have been chosen. At a cutoff the lower neighborhood could be unbounded, so only vertices strictly above it contribute to the finite exception set. At equality, $`j<a`$ ensures that any appearance of index $`j`$ anywhere in the first condition would already have been recorded. The second delta system puts each remaining exceptional low vertex back in the condition that already checked the edge, with its value unchanged. The reviewer also checked the nice-name bound and the argument that the compatible initial segments have a common extension in the ground-model poset.
+2. The second reviewer compared both source definitions, tested the Cohen construction and checked the final encoding. A common condition, a closure point that is also a limit point of the earlier stationary set, and a fresh Cohen coordinate can be chosen in that order. The last coding works even at the end of a single interval of order type $`\omega`$. The reviewer also checked the successor and limit arguments and the use of $`\mathop{\mathrm{cf}}(2^{\aleph_1})>\aleph_1`$ even if the iteration length is singular.
+3. The third reviewer tested the successor argument and the rest of the proof. The gap above the supremum in the compatibility lemma is strict even after infinitely many parts have been chosen. At a cutoff the lower neighborhood could be unbounded, so only vertices strictly above it contribute to the finite exception set. At equality, $`j\lt a`$ ensures that any appearance of index $`j`$ anywhere in the first condition would already have been recorded. The second delta system puts each remaining exceptional low vertex back in the condition that already checked the edge, with its value unchanged. The reviewer also checked the nice-name bound and the argument that the compatible initial segments have a common extension in the ground-model poset.
 
 ## How to check the scope
 
@@ -30,10 +30,18 @@ The standard ZFC inputs are stationary splitting, the pressing-down lemma, the d
 
 One way to test the distinction in the proof is to drop the condition $`g(a)\ne g(b)`$ in the initial graph. The same Cohen argument, applied to a single name for a stationary subset of the limit ordinals, gives an edge in that set. A proper regressive coloring is then impossible by pressing down. In the actual construction the classes $`S_i`$ are independent in the initial graph. What survives the iteration is an edge between two different classes for every family in (2).
 
-For a local check of the reviewed text, run the following in the result directory.
+## Publication copy
+
+For GitHub rendering, the publication copy uses a TeX less-than command before letters, writes the domain and cofinality operators with upright text, and places the aligned row breaks at the start of continued lines. Reversing these three formatting changes reproduced the reviewed research file byte for byte.
+
+Run the following in the result directory to check the publication copy.
 
 ```sh
 sha256sum SEPARATION.md
 ```
 
-The digest checks the version read by the reviewers. The consistency result is a written proof with no Lean formalization.
+```text
+23c68c13636d037f511a28bc8ac9feed6c3b5135ab6a6c6fe2797fda8eff032c  SEPARATION.md
+```
+
+The consistency result is a written proof with no Lean formalization.

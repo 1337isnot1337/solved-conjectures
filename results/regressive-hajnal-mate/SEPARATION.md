@@ -7,11 +7,11 @@ Chris Lambie-Hanson and Dávid Uhrik ask in Question 6.3 of https://arxiv.org/pd
 Write $`D`$ for the set of nonzero limit ordinals below $`\omega_1`$. Call a graph on $`\omega_1`$, or on a subset of it, **sparse** here if
 
 ```math
-|N_H(x)\cap(\gamma+1)|<\aleph_0\qquad(\gamma<x).
+|N_H(x)\cap(\gamma+1)|<\aleph_0\qquad(\gamma\lt x).
 \tag{1}
 ```
 
-Equivalently, the neighbors of $`x`$ below $`x`$ form a finite set or a cofinal sequence of order type $`\omega`$. An HM graph is sparse and has uncountable chromatic number. A regressive HM graph admits no proper coloring $`c:\omega_1\to\omega_1`$ with $`c(a)<a`$ for all $`a\in D`$.
+Equivalently, the neighbors of $`x`$ below $`x`$ form a finite set or a cofinal sequence of order type $`\omega`$. An HM graph is sparse and has uncountable chromatic number. A regressive HM graph admits no proper coloring $`c:\omega_1\to\omega_1`$ with $`c(a)\lt a`$ for all $`a\in D`$.
 
 **Theorem.** There is a ccc forcing extension in which an HM graph exists and every sparse graph on $`\omega_1`$ admits a proper coloring regressive on $`D`$. Thus if ZFC is consistent, the implication in Question 6.3 is not provable in ZFC.
 
@@ -19,10 +19,10 @@ Equivalently, the neighbors of $`x`$ below $`x`$ form a finite set or a cofinal 
 
 Fix a partition $`(S_i:i<\omega_1)`$ of $`D`$ into stationary sets such that every member of $`S_i`$ exceeds $`i`$. This follows from the stationary splitting theorem, discarding the bounded initial segments and putting the leftovers in $`S_0`$. Write $`g(a)=i`$ for $`a\in S_i`$.
 
-For a graph $`G`$ on $`D`$ let $`\Phi(G)`$ be the following property. Whenever $`I\subseteq\omega_1`$ is uncountable, $`A_i\subseteq S_i`$ is stationary for every $`i\in I`$, and $`F:\omega_1\to\omega_1`$, there are $`i<j`$ in $`I`$ and vertices $`a\in A_i`$, $`b\in A_j`$ such that
+For a graph $`G`$ on $`D`$ let $`\Phi(G)`$ be the following property. Whenever $`I\subseteq\omega_1`$ is uncountable, $`A_i\subseteq S_i`$ is stationary for every $`i\in I`$, and $`F:\omega_1\to\omega_1`$, there are $`i\lt j`$ in $`I`$ and vertices $`a\in A_i`$, $`b\in A_j`$ such that
 
 ```math
- j<a<b,\qquad F(j)<a,\qquad F(a)<b,\qquad \{a,b\}\in E(G).
+ j\lt a\lt b,\qquad F(j)\lt a,\qquad F(a)\lt b,\qquad \{a,b\}\in E(G).
 \tag{2}
 ```
 
@@ -32,7 +32,7 @@ The point of using many stationary sets is that we can add countable colorings *
 
 ## Starting with one Cohen real
 
-For each $`b\in D`$ fix a bijection $`e_b:\omega\to b`$ and an increasing sequence $`\ell_b:\omega\to b`$ cofinal in $`b`$. Add a Cohen real $`r:\omega\to\omega`$ by finite partial functions. For $`a<b`$ in $`D`$ put an edge in $`G`$ precisely if $`g(a)\ne g(b)`$ and for some $`n<\omega`$,
+For each $`b\in D`$ fix a bijection $`e_b:\omega\to b`$ and an increasing sequence $`\ell_b:\omega\to b`$ cofinal in $`b`$. Add a Cohen real $`r:\omega\to\omega`$ by finite partial functions. For $`a\lt b`$ in $`D`$ put an edge in $`G`$ precisely if $`g(a)\ne g(b)`$ and for some $`n<\omega`$,
 
 ```math
 a=e_b(r(n))\quad\text{and}\quad \ell_b(n)\le a .
@@ -44,14 +44,14 @@ We use two elementary ccc facts throughout. Below a condition forcing a set to b
 
 Suppose a condition forces a counterexample to $`\Phi(G)`$. Use the first fact twice to obtain uncountably many possible $`i`$ and, for each, a stationary set of possible $`a\in S_i`$, with conditions forcing both memberships. Since the Cohen poset is countable, for each $`i`$ we can use one condition on a stationary subset. On an uncountable set of indices we can use the same condition $`q`$. Denote the resulting ground-model stationary sets by $`X_i`$. Let $`f`$ in the ground model bound the proposed $`F`$.
 
-Choose two of these indices $`i<j`$. Choose $`b\in X_j`$ above $`j`$ and $`f(j)`$, a limit point of $`X_i`$ closed under $`f`$, meaning $`f[b]\subseteq b`$. The last two requirements are club conditions. Choose $`n`$ outside the domain of $`q`$ and $`a\in X_i\cap b`$ above $`j`$, $`f(j)`$ and $`\ell_b(n)`$. Extend $`q`$ by assigning $`r(n)=e_b^{-1}(a)`$. This condition forces (2), a contradiction.
+Choose two of these indices $`i\lt j`$. Choose $`b\in X_j`$ above $`j`$ and $`f(j)`$, a limit point of $`X_i`$ closed under $`f`$, meaning $`f[b]\subseteq b`$. The last two requirements are club conditions. Choose $`n`$ outside the domain of $`q`$ and $`a\in X_i\cap b`$ above $`j`$, $`f(j)`$ and $`\ell_b(n)`$. Extend $`q`$ by assigning $`r(n)=e_b^{-1}(a)`$. This condition forces (2), a contradiction.
 
 ## One coloring forcing
 
 Work now in any model with $`\Phi(G)`$ and the fixed partition. Given any sparse graph $`H`$ on $`D`$, let $`Q(H)`$ consist of finite partial functions $`p:D\rightharpoonup\omega`$ such that
 
 ```math
-x,y\in\operatorname{dom}(p),\quad g(x)=g(y),\quad\{x,y\}\in E(H)
+x,y\in\mathop{\mathrm{dom}}(p),\quad g(x)=g(y),\quad\{x,y\}\in E(H)
 \quad\Longrightarrow\quad p(x)\ne p(y).
 \tag{3}
 ```
@@ -70,26 +70,26 @@ Thin each $`X_i`$ to a stationary subset on which the following three finite obj
 
 ```math
 \begin{aligned}
-r_i &= p_a\mathbin{\upharpoonright}a,\\
-E_i &= \bigcup\{N_H(x)\cap a:x\in\operatorname{dom}(p_a),\ x>a\},\\
-T_i &= \{i\}\cup\{g(x):x\in\operatorname{dom}(p_a),\ g(x)<a\}.
+r_i &= p_a\mathbin{\upharpoonright}a,
+\\ E_i &= \bigcup\{N_H(x)\cap a:x\in\mathop{\mathrm{dom}}(p_a),\ x>a\},
+\\ T_i &= \{i\}\cup\{g(x):x\in\mathop{\mathrm{dom}}(p_a),\ g(x)\lt a\}.
 \end{aligned}
 \tag{4}
 ```
 
 The strict inequality $`x>a`$ makes $`E_i`$ finite by (1). All ordinal entries in (4) are below $`a`$. Press down a common bound on these finite entries, and use countable completeness of the nonstationary ideal to fix the resulting data, including the finitely many integer assignments.
 
-Put $`B_i=\operatorname{dom}(r_i)\cup E_i`$. Thin the index set, keeping it uncountable, as follows.
+Put $`B_i=\mathop{\mathrm{dom}}(r_i)\cup E_i`$. Thin the index set, keeping it uncountable, as follows.
 
 * The $`T_i`$ form a delta system. Discard indices in its finite root, so $`i\notin T_j`$ and $`j\notin T_i`$ for distinct retained indices.
-* The $`B_i`$ form a delta system with root $`B`$. Make $`B\cap\operatorname{dom}(r_i)`$ constant. Hence a vertex in both $`B_j`$ and $`\operatorname{dom}(r_i)`$ also belongs to $`\operatorname{dom}(r_j)`$ for $`i\ne j`$.
+* The $`B_i`$ form a delta system with root $`B`$. Make $`B\cap\mathop{\mathrm{dom}}(r_i)`$ constant. Hence a vertex in both $`B_j`$ and $`\mathop{\mathrm{dom}}(r_i)`$ also belongs to $`\mathop{\mathrm{dom}}(r_j)`$ for $`i\ne j`$.
 * The $`r_i`$ are pairwise compatible, by the compatibility lemma.
 
-Choose a function $`F^*:\omega_1\to\omega_1`$ at least $`f`$ and at least the identity, such that $`F^*(i)`$ bounds $`B_i`$ for each retained index, and $`F^*(a)`$ bounds $`\operatorname{dom}(p_a)`$ for each retained vertex. These are at most two finite demands at each argument. Apply $`\Phi(G)`$ to $`F^*`$ and the thinned sets. The resulting $`i,j,a,b`$ satisfy
+Choose a function $`F^*:\omega_1\to\omega_1`$ at least $`f`$ and at least the identity, such that $`F^*(i)`$ bounds $`B_i`$ for each retained index, and $`F^*(a)`$ bounds $`\mathop{\mathrm{dom}}(p_a)`$ for each retained vertex. These are at most two finite demands at each argument. Apply $`\Phi(G)`$ to $`F^*`$ and the thinned sets. The resulting $`i,j,a,b`$ satisfy
 
 ```math
 B_i\cup B_j\subseteq a,\qquad
-\operatorname{dom}(p_a)\subseteq b,\qquad i<j<a<b .
+\mathop{\mathrm{dom}}(p_a)\subseteq b,\qquad i\lt j\lt a\lt b .
 \tag{5}
 ```
 
@@ -97,8 +97,8 @@ Here the inclusion for $`B_i`$ follows directly from (4) at $`a`$.
 
 We check that $`p_a\cup p_b`$ is a condition. Below $`a`$ we have just $`r_i\cup r_j`$, which is compatible. The remaining parts of the two domains lie respectively in $`[a,b)`$ and $`[b,\omega_1)`$, so the union is a function. Only the following possible new conflicts remain.
 
-1. A vertex $`x\ge a`$ from $`p_a`$ against $`y\in\operatorname{dom}(r_j)`$. If $`x=a`$, its index $`i`$ is absent from $`T_j`$, so the two indices differ. If $`x>a`$ and $`xy`$ is an edge of $`H`$, then $`y\in E_i\cap\operatorname{dom}(r_j)`$, hence $`y\in\operatorname{dom}(r_i)`$. This edge was already checked in $`p_a`$.
-2. A vertex $`x\ge b`$ from $`p_b`$ against any $`y\in\operatorname{dom}(p_a)`$. If $`x=b`$, its index $`j`$ is absent from $`T_i`$. Since $`j<a`$, no such $`y`$ has index $`j`$. If $`x>b`$ and $`xy`$ is an edge of $`H`$, then $`y\in E_j\subseteq a`$ by (5). Consequently $`y\in\operatorname{dom}(r_i)\cap B_j`$, hence $`y\in\operatorname{dom}(r_j)`$. This edge was already checked in $`p_b`$.
+1. A vertex $`x\ge a`$ from $`p_a`$ against $`y\in\mathop{\mathrm{dom}}(r_j)`$. If $`x=a`$, its index $`i`$ is absent from $`T_j`$, so the two indices differ. If $`x>a`$ and $`xy`$ is an edge of $`H`$, then $`y\in E_i\cap\mathop{\mathrm{dom}}(r_j)`$, hence $`y\in\mathop{\mathrm{dom}}(r_i)`$. This edge was already checked in $`p_a`$.
+2. A vertex $`x\ge b`$ from $`p_b`$ against any $`y\in\mathop{\mathrm{dom}}(p_a)`$. If $`x=b`$, its index $`j`$ is absent from $`T_i`$. Since $`j\lt a`$, no such $`y`$ has index $`j`$. If $`x>b`$ and $`xy`$ is an edge of $`H`$, then $`y\in E_j\subseteq a`$ by (5). Consequently $`y\in\mathop{\mathrm{dom}}(r_i)\cap B_j`$, hence $`y\in\mathop{\mathrm{dom}}(r_j)`$. This edge was already checked in $`p_b`$.
 
 All assignments in the small common domains agree by compatibility of $`r_i,r_j`$. Thus the union forces the two required memberships and the ground-model edge satisfying (2) for the proposed function. This contradiction proves preservation.
 
@@ -127,7 +127,7 @@ Apply $`\Phi(G)`$ in that extension to the stationary $`X'_i`$ and $`F^*`$. This
 
 ## Bookkeeping and the final coloring
 
-Work after the Cohen real and let $`\Lambda=2^{\aleph_1}`$ in that model. Then $`\Lambda^{\aleph_1}=\Lambda`$ and $`\operatorname{cf}(\Lambda)>\aleph_1`$. Iterate the posets $`Q(H)`$ for $`\Lambda`$ stages, allowing the trivial forcing at unused stages.
+Work after the Cohen real and let $`\Lambda=2^{\aleph_1}`$ in that model. Then $`\Lambda^{\aleph_1}=\Lambda`$ and $`\mathop{\mathrm{cf}}(\Lambda)>\aleph_1`$. Iterate the posets $`Q(H)`$ for $`\Lambda`$ stages, allowing the trivial forcing at unused stages.
 
 At each stage $`\xi<\Lambda`$ there is a dense subset of $`P_\xi`$ of size at most $`\Lambda`$. Indeed conditions whose coordinates are decided finite functions are dense by induction, deciding the last entry by strengthening its prefix and taking a decided condition below that prefix. At limit stages each finite support is bounded. The finite functions themselves are ground-model objects. Nice names over these dense subsets for graphs on $`D`$ therefore number at most $`\Lambda`$, by the ccc and $`\Lambda^{\aleph_1}=\Lambda`$. Schedule every such name at a later stage. For instance, assign each pair $`(\xi,\zeta)\in\Lambda\times\Lambda`$ a distinct stage strictly above $`\xi`$ by recursion of length $`\Lambda`$, with $`\zeta`$ indexing the list at stage $`\xi`$. Use the named graph if it satisfies (1), and the empty graph otherwise.
 
@@ -139,6 +139,6 @@ For a sparse graph on $`\omega_1`$ apply this to its restriction to $`D`$. Write
 c(a)=\omega\cdot\xi+2\langle k,u(a)\rangle ,
 ```
 
-where the last term is twice a fixed natural-number pairing function. The whole interval $`[\omega\cdot\xi,\omega\cdot(\xi+1))`$ lies below the limit $`a`$ since $`g(a)<a`$. The code is injective in the pair $`(g(a),u(a))`$. Use distinct ordinals with odd finite offsets for the vertices outside $`D`$. This gives the required proper regressive coloring.
+where the last term is twice a fixed natural-number pairing function. The whole interval $`[\omega\cdot\xi,\omega\cdot(\xi+1))`$ lies below the limit $`a`$ since $`g(a)\lt a`$. The code is injective in the pair $`(g(a),u(a))`$. Use distinct ordinals with odd finite offsets for the vertices outside $`D`$. This gives the required proper regressive coloring.
 
 Meanwhile $`G`$, extended by isolated vertices outside $`D`$, remains sparse, and (2) still rules out every countable coloring. This completes the separation.
