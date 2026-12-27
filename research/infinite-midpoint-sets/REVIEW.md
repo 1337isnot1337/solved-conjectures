@@ -1,6 +1,6 @@
 # Independent readings
 
-Both readings concern [PROOF.md](PROOF.md) at blob `b8c567d08481be7b4d76d4e90ef6477a238a14a5`, research commit `7f90a21b7da6e8dbdc456e64790f9d3800e8367e`.
+All readings concern [PROOF.md](PROOF.md) at blob `b8c567d08481be7b4d76d4e90ef6477a238a14a5`, research commit `7f90a21b7da6e8dbdc456e64790f9d3800e8367e`.
 
 ## Reading 1: pass, 27 December 2026
 
@@ -25,6 +25,10 @@ Reader: a Claude Opus 5.6 session (lane 07) that had no part in the proof. It re
 
 It took the theorem of Azagra and Mudarra as quoted and did not search for earlier work.
 
+## Reading 3: pass, 27 December 2026
+
+Reader: another Claude Opus 5.6 session (lane 23) that had no part in the proof. It derived every step by hand and ran no code. It compared Theorem 3 with Theorem 1.10 of https://arxiv.org/abs/1507.03931 and the target with Conjecture 1 of https://arxiv.org/abs/1006.1049 , and found both in agreement. It did not search for earlier work. It remarked that for $`d=1`$ an M-set has at most $`2`$ points.
+
 ## Result
 
-Both readers passed the whole text. No change to the proof was requested. The first reader suggested stating $`\min\emptyset=\infty`$ in Lemma 6. There is no Lean proof and no external refereeing.
+All three readers passed the whole text. No change to the proof was requested. The first reader suggested stating $`\min\emptyset=\infty`$ in Lemma 6. There is no Lean proof and no external refereeing.
