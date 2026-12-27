@@ -1,5 +1,29 @@
 # Verification
 
+## Pommerenke’s questions on the discriminants of compact plane sets
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
+
+## Lewis’s question on level sets of Green’s function in linearly accessible domains
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linearly-accessible-green-levels/PROOF.md) gives a counterexample in every dimension from 3 on and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linearly-accessible-green-levels/REVIEW.md) gives the reviewed version, a finite difference check in dimension 3 and the search for earlier work.
+
+## Shapiro’s question on the disc algebra and homeomorphisms of the circle
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) covers both parts of the problem as printed and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## An unbranched level curve of infinite length for a bounded analytic function
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/PROOF.md) constructs the function and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/REVIEW.md) gives the reviewed version, a small numerical check of the constants and the search for earlier work.
+
+## Walker’s covering problem for centred intervals and convex bodies
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/PROOF.md) covers all compact sets and all choices of intervals or dilates. It uses Melas’s theorem on the centred maximal function and no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
+
+## Absolutely convergent Taylor series and the choice of the centre
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) covers both parts and uses no computation. Its second part uses the [univalent function whose boundary curve has positive area](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) gives the reviewed version, small numerical checks and the search for earlier work.
+
 ## Murai’s question on deficient values of Hadamard gap series
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) covers every Hadamard gap series in the disc with unbounded characteristic and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) gives the reviewed version, a small numerical check of the main inequality and the search for earlier work.
