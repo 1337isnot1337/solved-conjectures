@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Vertex-transitive Seymour orientations
+
+The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
+
 ## 27 December 2026 — Three partial results on Stanley’s pure O-sequence conjecture
 
 OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loopless matroids of each fixed rank with series classes of size at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/short-series.md). They also give a [construction for simultaneous pointed 2-sums on hosts of rank at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-rank-three.md), including [arbitrary series lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three.md), and a [finite reduction for each bound on the last nonzero h-number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/dual-boxes.md). The general question remains open.
@@ -55,6 +59,10 @@ A new Lean module proves the [oscillating partition of the squarefree integers](
 ## 27 December 2026 — Lean proof of the threshold subgraph bound
 
 A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).
+
+## 27 December 2026 — Testing the max-flow min-cut property of ideal clutters
+
+The [half-rank theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/README.md) answers Abdi and Schwarcz’s constant-factor question. It reduces the cover value needed to detect a failure to at most half the ground-set size. The Conforti–Cornuéjols conjecture remains open.
 
 ## 27 December 2026 — Lean proof of the laced cups conjecture
 

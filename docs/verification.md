@@ -6,6 +6,10 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Vertex-transitive Seymour orientations
+
+The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
+
 ## Shared Lean proofs of 18 December 2026
 
 Start with the [proofs and reproduction commands](verification/shared-lean-20261218.md).
@@ -14,6 +18,10 @@ replays the compiled declarations. The [repository check](../scripts/verify_lean
 also tests the combined imports and required declarations.
 
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
+
+## Abdi–Schwarcz test for ideal clutters
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/PROOF.md) reduces a least failure of the max-flow min-cut property to a missing integer sum in a cone. The [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/AUDIT.md) checked the large-multiple argument, halving by minimal even sublists, the rank bound and the transfer to ideal clutters. No computer calculation or Lean proof is required to read the argument.
 
 ## Erdős’s planar unit-distance problem
 

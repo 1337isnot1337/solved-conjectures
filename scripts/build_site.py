@@ -196,6 +196,7 @@ PARTIAL_CATEGORIES = {
     "erdos-purdy-triangle-shapes": "Graph theory and discrete geometry",
     "erdos-faudree-subdivided-stars": "Graph theory and discrete geometry",
     "conforti-cornuejols-rank-three": "Combinatorics",
+    "abdi-schwarcz-mfmc-test": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
     "erdos-nesetril": "Graph theory and discrete geometry",
     "edge-reconstruction": "Graph theory and discrete geometry",
@@ -349,6 +350,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
     "Erdős–Lovász–Simmons–Straus on line crossings": "erdos-lovasz-simmons-straus-line-crossings",
@@ -437,6 +439,7 @@ STATUS_LABEL_SLUGS = {
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Conforti–Cornuéjols replication conjecture (partial)": "conforti-cornuejols-rank-three",
     "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
+    "Abdi–Schwarcz test for ideal clutters": "abdi-schwarcz-mfmc-test",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Erdős–Nešetřil conjecture (partial)": "erdos-nesetril",
     "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
