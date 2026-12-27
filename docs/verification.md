@@ -4184,6 +4184,10 @@ The Lean module [`ErdosIrregularPathHosts.lean`](../lean/Conjectures/ErdosIrregu
 
 The Lean module [`ErdosPolynomialSampling.lean`](../lean/Conjectures/ErdosPolynomialSampling.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-polynomial-sampling/FORMALIZATION.md).
 
+## Gyárfás–Sárközy on equal matchings under condition A
+
+The Lean module [`GyarfasSarkozyEqualMatchings.lean`](../lean/Conjectures/GyarfasSarkozyEqualMatchings.lean) proves the exact threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -705,7 +705,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Gyárfás–Sárközy on equal matchings under condition A](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) | The largest equal matching fraction allowing arbitrarily many colors is $`2/3`$ under A and under C. The paper determines the maximum for every number of colors and attains it without four-cycles. | Not formalized | [Proof and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) |
+| [Gyárfás–Sárközy on equal matchings under condition A](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) | The largest equal matching fraction allowing arbitrarily many colors is $`2/3`$ under A and under C. The paper determines the maximum for every number of colors and attains it without four-cycles. | ✅ Complete | [Proof and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) · [Lean scope](results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md) |
 
 ## How much can a graph’s coloring number exceed the bound on its smaller subgraphs?
 

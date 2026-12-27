@@ -114,9 +114,9 @@ On 26 December 2026 we compared the statement with [Gyárfás and Sárközy, Sec
 
 We also checked recent preprints, DataCite deposits, the 18 citing titles returned by Semantic Scholar, public proof registries, repository indexes and issue searches. We found no earlier construction giving the jump for A. The search was incomplete. OpenAlex rate-limited the citing-work list, Conjectures.io timed out, and some papers were available only through titles or abstracts.
 
-A separate OpenAI Codex session checked the proof on 26 December 2026. It obtained the same integer bound by counting two-color paths, checked transport in both directions over every base edge, and verified the three residue classes, the four-cycle exclusion and the quantifiers in the limiting statement. The proof needs no computational assumption. There is no Lean verification or external peer review.
+A separate OpenAI Codex session checked the proof on 26 December 2026. It obtained the same integer bound by counting two-color paths, checked transport in both directions over every base edge, and verified the three residue classes, the four-cycle exclusion and the quantifiers in the limiting statement. The proof needs no computational assumption. The threshold is [proved in Lean](FORMALIZATION.md). There has been no external peer review.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/star-edge-matching-threshold) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The threshold is [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/star-edge-matching-threshold) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

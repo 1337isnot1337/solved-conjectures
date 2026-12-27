@@ -18192,7 +18192,12 @@ run_cmd do
     `ErdosPolynomialSampling.theorem_four,
     `ErdosPolynomialSampling.sharp_l1_all,
     `ErdosPolynomialSampling.sharp_l2_all,
-    `ErdosPolynomialSampling.minimizers_ncard]
+    `ErdosPolynomialSampling.minimizers_ncard,
+    `GyarfasSarkozyEqualMatchings.exact_threshold,
+    `GyarfasSarkozyEqualMatchings.graph_exact_threshold,
+    `GyarfasSarkozyEqualMatchings.tournament_cover_isCover,
+    `GyarfasSarkozyEqualMatchings.max_colors_A,
+    `GyarfasSarkozyEqualMatchings.max_colors_C]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
