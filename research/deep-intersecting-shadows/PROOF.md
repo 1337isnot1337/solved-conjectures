@@ -243,4 +243,122 @@ For fixed $`Z`$ this orientation is constant in $`Y`$. Two adjacent $`h`$-sets, 
 
 Finally let the complements of $`Z,Z'`$ in $`B\setminus\{p\}`$ be disjoint $`I`$-sets. Then $`|Z\cap Z'|=t-1`$. Opposite orientations, with complementary choices for $`Y`$, violate $`t`$-intersection. For $`I\gt0`$ the graph of disjointness on $`I`$-sets of $`t+2I-1\ge2I+1`$ points is connected, since any two sets differing by one exchange have a common disjoint set. For $`I=0`$ there is only one $`Z`$. Hence all orientations agree. The input differs at most by exchanging $`p,q`$ in $`B`$. Reversing all shifts proves the equality assertion of Theorem 3. ∎
 
-This establishes the exact eventual answer for each fixed pair and the star range of Theorem 1. It still leaves orders that can depend on both parameters.
+## 9. Passing a loss to the next pair of levels
+
+We give a finite answer for a further range, including all orders when $`t=k=2`$. As before $`2\le k\lt r`$ and $`t\ge2`$.
+
+**Theorem 4.** If $`k=2`$ and $`r\ge4(t-1)`$, then
+```math
+ g=\max_{0\le i\le r} c_i.
+ \tag{13}
+```
+In particular when $`t=k=2`$, the full star is optimal for $`r=3,4`$ and the clique on $`2r+1`$ points is optimal for every $`r\ge5`$.
+
+We need more than nonnegative gains on the off-middle classes. At a stage where the middle edit costs score, the next middle class must be large enough to carry that loss.
+
+First note that eliminating whole off-middle classes by (9) or by the rule for $`j\le0`$ preserves shiftedness. For shifts within $`[m-1]`$, the new members at a given size come from an entire class of $`D`$, and an earlier mate is already present or is added too. For a dropped member, a later mate containing $`m`$ must also be absent afterwards, since if it had been present without $`m`$ so would the dropped trace. A shift replacing $`m`$ by an earlier point remains valid, as only sets without $`m`$ were added and only sets with $`m`$ were dropped. In particular we can remove all other classes while retaining the middle. The central edit using $`p=m-1`$ preserves shiftedness too, since it makes the traces missing the last available point present and drops those containing it.
+
+At stage $`i\ge1`$ put
+```math
+ T=t-1,\quad m=t+2i,\quad M=m-1=2i+T,\quad
+ P_i=\binom{M}{i},\quad\delta_i=c_i-c_{i-1}.
+```
+Write $`D_i`$ for the middle part of $`D`$ at coordinate $`m`$. For $`z\ge0`$ let $`Q_i(z)`$ be the maximum of
+```math
+ W(\mathcal F)+z|D_i|
+```
+over shifted admissible families depending on $`[m]`$. We have $`g=Q_r(0)`$ by eliminating coordinate $`n`$, which has no middle class. Set $`Q_0(0)=c_0`$. The off-middle edits just described show that a maximizer for $`Q_i(z)`$ can always be taken with $`D=D_i`$. Put
+```math
+ U=u+z,\qquad V=v-z,\qquad
+ \sigma=\delta_i+P_i z
+ =\frac{P_i}{M}\left((i+T)U-iV\right).
+```
+These are the cost of dropping a trace, the gain from making it present, and the loss on the full middle layer. The ordinary average-point edit in (7) followed by shifting and elimination of the next odd step gives
+```math
+ Q_i(z)\le Q_{i-1}(0)+\max(0,\sigma).
+ \tag{14}
+```
+
+**Transfer lemma.** If $`i\ge2`$, $`\sigma\ge0`$ and $`V\ge U`$, then
+```math
+ Q_i(z)\le Q_{i-1}(\sigma/P_{i-1}).
+ \tag{15}
+```
+
+**Proof.** Choose a maximizer with $`D=D_i`$. Let $`\mathcal D`$ consist of the complements in $`[M]`$ of these traces. They are $`i`$-sets, and two conflict precisely when disjoint. For every intersecting subfamily $`\mathcal U\subseteq\mathcal D`$, its neighbourhood in the disjointness graph has size at least $`|\mathcal U|`$. Otherwise making the traces from $`\mathcal U`$ present and dropping those from the neighbourhood would improve the score including the extra term, as $`V\ge U>0`$.
+
+For this last assertion it matters that we can shift back without changing the extra term. Immediately after the edit all shifts replacing $`m`$ by earlier points remain valid. This property persists under any shift internal to $`[M]`$. Indeed the one-step upper shadow within $`[M]`$ of the section requiring $`m`$ is contained in the section with $`m`$ absent, where the first section here is all $`X`$ with $`X\cup\{m\}`$ present. Simultaneous shifting preserves this containment, since the upper shadow of a shifted family is contained in the corresponding shift of its upper shadow. To see this last inclusion, in the two sections containing exactly one of the exchanged points the shift takes union and intersection. Forming the shadow commutes with union and sends an intersection into the intersection of the shadows. The section containing both points uses the union of the two old sections. Internal shifts also preserve both section sizes at every rank, whose difference at the middle rank counts $`|D_i|`$.
+
+There is an order constraint. Call replacing an element by a larger unused element in an $`i`$-set a right shift. If a right shift from $`\mathcal D`$ gives a set outside $`\mathcal D`$, the new complement trace is present without $`m`$, by shiftedness. Thus the new $`i`$-set intersects every member of $`\mathcal D`$. Otherwise the corresponding two traces would have intersection size $`T`$.
+
+Put $`p=M`$, $`q=M-1`$, $`R=[M-2]`$. Partition $`\mathcal D`$ into members containing both $`p,q`$, only $`p`$, only $`q`$, or neither. Call their counts $`A,B,C,E`$. Then $`B\ge C`$. Indeed, consider the sets in the third class whose replacements of $`q`$ by $`p`$ are absent from the second class. All their neighbours must contain $`p`$ by the order constraint. Moreover, replacing $`p`$ by $`q`$ in a neighbour cannot give a member of the third class, since it would be disjoint from the original right-shifted set. The neighbourhood bound, applied to these sets containing $`q`$, proves the comparison after cancelling the matched pairs.
+
+For every $`I\in\mathcal D`$ missing $`p`$, let $`e(I)`$ count elements $`x\in I\cap R`$ such that replacing $`x`$ by $`p`$ gives a set outside $`\mathcal D`$. For $`J\in\mathcal D`$ containing $`p`$, let $`f(J)`$ count elements $`x\in R\setminus J`$ such that replacing $`p`$ by $`x`$ gives a set outside $`\mathcal D`$.
+
+All $`I`$ with $`e(I)>0`$ have every neighbour containing $`p`$ by the order constraint. They form an intersecting family. Hall's theorem and the neighbourhood bound give a matching of them to distinct disjoint $`J`$. For such a pair, each point counted by $`e(I)`$ is counted by $`f(J)`$, since the two sets after exchanging $`x,p`$ would be disjoint. The same applies to every $`x\in R`$ outside both sets, since the new set at $`J`$ would be disjoint from $`I`$ and miss $`p`$. So $`f(J)\ge e(I)`$, with at least $`T`$ extra whenever $`J`$ contains $`q`$.
+
+Write subscripts on sums for the four classes. We obtain
+```math
+ \frac{U\sum_E e}{i}+\frac{V\sum_C e}{i+T}
+ \le\frac{U\sum_B f}{i}+\frac{V\sum_A f}{i+T}.
+```
+Indeed $`V/(i+T)\le U/i`$ by the sign of $`\sigma`$. For a match from class $`E`$ to class $`A`$ we use $`(e+T)/(i+T)\ge e/i`$ and $`V\ge U`$. Counting exchanges in both directions gives
+```math
+ \begin{aligned}
+ \sum_E e-\sum_B f &=iE-(i+T-1)B,
+ \\ \sum_C e-\sum_A f &=(i-1)C-(i+T)A .
+ \end{aligned}
+```
+Perform the central edit at $`p`$. By substitution and $`C\le B`$ its loss, including the extra term, satisfies
+```math
+ \begin{aligned}
+ U(E+C)-V(A+B)
+ &\le\left(U\frac{i+T-1}{i}-V\right)B+
+        \left(U-V\frac{i-1}{i+T}\right)C
+ \\ &\le \frac{\sigma}{P_{i-1}}B .
+ \end{aligned}
+ \tag{16}
+```
+The coefficient of $`C`$ on the first line is nonnegative. The sum of the two coefficients is $`\sigma/P_{i-1}`$ since $`P_i/P_{i-1}=M(M-1)/(i(i+T))`$.
+
+Eliminate the next coordinate $`p`$, which has no central class. This does not decrease the ordinary score. At least $`B`$ middle traces are now pivotal at $`q`$. In fact every member of the second class corresponds to an original trace $`Z\cup\{q\}`$ with $`Z\subseteq R`$ of size $`t+i-2`$. The central edit at $`p`$ made this trace present. On the other hand, $`Z\cup\{p\}`$ was absent before the edit by shiftedness, and it could not be made present by the edit. Consequently $`Z`$ cannot become present when $`p`$ is eliminated, while $`Z\cup\{q\}`$ cannot be dropped. This supplies the $`B`$ distinct traces. Their contribution to the extra term in $`Q_{i-1}(\sigma/P_{i-1})`$ pays for (16), proving (15). ∎
+
+## 10. The calculation for two steps in the shadow
+
+Suppose $`k=2`$. The first three stages, with $`h=r-i=0,1,2`$, have $`(u,v)=(1,1),(2,3),(5,9)`$ respectively. In general Section 4 gives $`(v-u)/u=2h/(h+3)`$. Thus $`\delta_i\lt0`$ precisely when
+```math
+ 2i(r-i)>T(r-i+3).
+ \tag{17}
+```
+These indices form an interval by concavity.
+
+For $`r\ge4T`$ apply (15) first at $`r`$, then use (15) or (14) at $`r-1`$ according as $`\sigma`$ is positive or nonpositive. The extra weights passed to $`r-1,r-2`$ are
+```math
+ \begin{aligned}
+ z_1&=\frac{T(2r+T-1)}{r(r+T)},
+ \\ H&=2T-r+1+(2r+T-2)z_1,
+ \\ z_2&=\frac{2r+T-3}{(r-1)(r+T-1)}\max(0,H).
+ \end{aligned}
+```
+Here $`z_1\le (T/r)(2+T/r)/(1+T/r)\le9/20`$, so $`2z_1\le v-u=1`$ at the second stage as required. Also
+```math
+ H\le (41T+2)/20,\qquad
+ z_2\le \frac{41T+2}{10(r-1)}\le\frac{43}{30}\lt2 .
+```
+
+The sign of $`\sigma`$ for $`Q_{r-2}(z_2)`$ is the sign of
+```math
+ J=5T-4r+8+(2r+T-4)z_2 .
+```
+Except for $`T=1,r=4`$, we have $`J\lt0`$. Indeed,
+```math
+ \frac{(2r+T-4)(2r+T-3)}{(r-1)(r+T-1)}
+ \le 4+\frac{T^2}{(r-1)(r+T-1)}\le\frac{49}{12},
+```
+so $`240J\le3209T+2018-960r`$. This is negative for $`T\ge4`$ or $`r\ge4T+2`$, and also for $`r=4T+1`$ when $`T\ge2`$. In the remaining cases $`(T,r)=(1,5),(2,8),(3,12)`$, direct substitution gives respectively $`J=-21/5,-4/3,-45/11`$.
+
+Thus, apart from $`(1,4)`$, (14) gives $`g\le Q_{r-3}(0)`$ and $`\delta_{r-2}\lt0`$. By (17) the sequence through $`r-3`$ is weakly unimodal. Applying (14) at the remaining stages now gives $`g\le\max_{0\le i\le r-3}c_i`$, proving (13) by the constructions. If $`T=1`$, $`r\ge5`$, then $`\delta_1\lt0`$ as well, so $`c_0`$ is optimal.
+
+For $`T=1,r=4`$ we have $`z_1=2/5`$, $`z_2=9/10`$ and $`J=3/2`$. Use (15) again at $`i=2`$, since $`2z_2\le4`$. This gives $`g\le Q_1(1)\le c_0+3=c_4`$ by (14), since $`\delta_1=0`$ and $`P_1=3`$. Finally $`T=1,r=3`$ has no negative increment by (17), so Theorem 2 gives the full star. This proves Theorem 4. ∎
+
+The general finite range of the question of Li and Wu remains open here.
