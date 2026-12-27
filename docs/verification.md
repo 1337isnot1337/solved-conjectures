@@ -4188,6 +4188,14 @@ The Lean module [`ErdosPolynomialSampling.lean`](../lean/Conjectures/ErdosPolyno
 
 The Lean module [`BaekLacedCups.lean`](../lean/Conjectures/BaekLacedCups.lean) proves the general theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/baek-laced-cups/FORMALIZATION.md).
 
+## Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs
+
+The Lean module [`ErdosThresholdSubgraphs.lean`](../lean/Conjectures/ErdosThresholdSubgraphs.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-threshold-subgraphs/FORMALIZATION.md).
+
+## Caccetta–Erdős–Vijayan’s triangle degree triples
+
+The Lean module [`ErdosTriangleDegreeTriples.lean`](../lean/Conjectures/ErdosTriangleDegreeTriples.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-triangle-degree-triples/FORMALIZATION.md).
+
 ## Gyárfás–Sárközy on equal matchings under condition A
 
 The Lean module [`GyarfasSarkozyEqualMatchings.lean`](../lean/Conjectures/GyarfasSarkozyEqualMatchings.lean) proves the exact threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md).
