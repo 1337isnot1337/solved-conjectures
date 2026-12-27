@@ -4,6 +4,10 @@
 
 OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
 
+## 27 December 2026 — Equal-volume simplices through dimension eleven
+
+OpenAI Codex and Cinna Davis extend the [Erdős–Purdy leading term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/README.md) from simplex dimension seven to eleven when no vertex is prescribed. In the last case the maximum number of eleven-simplices of any one positive volume among $`n`$ points in $`\mathbb R^{24}`$ is $`(1+o(1))(n/12)^{12}`$. A [halfspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/SHARP.md) bounds the exponential decay rate in every order for both versions. The prescribed-vertex leading term is still known here only through seven.
+
 ## 27 December 2026 — A stronger Moore bound at diameter three
 
 The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES.md) raises the exponent in the lower bound for the defect from $`4/5`$ to $`6/7`$. It counts sequences of three repeated pairs whose ends are adjacent. The [earlier Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MooreNormResult.lean) covers $`4/5`$. [Garbe’s linear question](https://arxiv.org/pdf/2611.26037v1#page=21) remains open. [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES-AUDIT.md)
@@ -27,6 +31,10 @@ The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/
 ## 27 December 2026 — Strictness in Tallini’s bound
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
+
+## 27 December 2026 — Isolated edges in proper rainbow saturation
+
+The [counterexamples to Lane and Morrison's Question 5.7](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) have a clique and an isolated edge. For every sufficiently large clique the two targets, with and without the edge, have exactly the same forcing hosts. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/PROOF.md) also allows any added graph of bounded component size, up to a sharp order of total size. See the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/SOURCES.md), [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/REVIEW.md) and [issue 3118](https://github.com/1337isnot1337/solved-conjectures/issues/3118).
 
 ## 27 December 2026 — Degree and balanced bipartite thresholds
 
@@ -74,6 +82,10 @@ A new Lean module proves the [residue-length lemma](results/shallit-divisibility
 
 The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
 
+## 27 December 2026 — Two notions of Hajnal–Máté graph
+
+The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md) answers [Question 6.3 of Lambie-Hanson and Uhrik](https://arxiv.org/pdf/2312.01828v1#page=15) negatively relative to the consistency of ZFC. A fixed partition into stationary sets lets one color every sparse graph within each class while preserving an obstruction to countable coloring across classes. The [source notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SOURCES.md) distinguish this question from disjoint-type guessing. Three independent reviewers [checked the written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md).
+
 ## 27 December 2026 — Pythagorean averages under prime approximation
 
 The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
@@ -105,6 +117,10 @@ The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 ## 27 December 2026 — Lifting projective covers in characteristic two
 
 Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
+
+## 27 December 2026 — A power gain in counting cycle sets
+
+For arbitrary graphs the [bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) now gives $`f(n)\le 2^{n-n^{0.5969}}`$ for all sufficiently large $`n`$. The proof retains certain isolated cycle lengths in a sparse subgraph and uses a projection theorem of Katz and Tao to count the exceptions. The lower-limit question remains open.
 
 ## 27 December 2026 — A square-root saving for cycle sets
 
