@@ -25,6 +25,10 @@ In particular, the double $D(H)$, made with two copies of $H$ and a single edge 
 ```
 Hence every bridge in a connected counterexample has a side whose double is also a counterexample. This does not rule out bridgeless counterexamples or prove the rooted inequality.
 
+## Reducing the bridge case to bridgeless pieces
+
+The [marked test](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/henning-joos-lowenstein-sasse-induced-cycles/BRIDGELESS.md) is equivalent to the half-order conjecture for connected cubic graphs with a bridge. In each connected bridgeless graph with all degrees two or three, mark any one degree-two vertex. With $b$ vertices of degree three, the test asks for an induced union of cycles covering at least $b/2+1$ vertices among those $b$ and the mark. The proof derives the needed avoidance bound by deleting the chain containing the mark and treating the remaining pieces in order. The test itself remains open.
+
 ## Exact test of the original extremal mechanism
 
 Consider a ring of $k\ge3$ square blocks. Block $i$ has two left ports and two right ports, and all four left-to-right internal edges. Join the right ports of $i$ to the left ports of $i+1$ by any perfect matching, cyclically. This is a cubic graph on $4k$ vertices. For $k=3$ this is Figure 6 of the original paper: the figure's two hexagons and the six joining edges give three such blocks. Its optimum has the following exact extension to the entire family:
