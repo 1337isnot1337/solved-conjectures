@@ -92,6 +92,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AbdiSchwarczMfmcTest.lean) proves the half-rank bound, the finite test and the sharpness of the integer-sum lemma. Run `scripts/verify_lean.sh` to check the package. The [formalization notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) give the exact statements and the six-element example.
 
+## The growth of topological curve types
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/PROOF.md) normalizes Dehn twists by a median winding, passes to finitely many fixed surfaces and applies the counting lemma of the entropy result below. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/REVIEW.md) record the digests that were read. The proof uses no numerical certificate. It has no Lean verification.
+
 ## Entropy of curves with bounded self-intersection
 
 The [counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/PIECES.md) gives random directions and sheets to short pieces of geodesics and counts binary words by their inversions. [Long windings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/WINDING.md) extends it to cusps, and the [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/LOWER.md) projects typical geodesics from finite covers. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) cover every file and record the digests that were read. The proof uses no numerical certificate. It has no Lean verification.
