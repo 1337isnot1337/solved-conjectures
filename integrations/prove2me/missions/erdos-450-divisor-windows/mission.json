@@ -1,0 +1,45 @@
+{
+  "name": "Uniform density in translated divisor windows",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdos450DivisorWindows.uniform_density_and_log_threshold",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdos450DivisorWindows",
+      "title": "Translated interval densities and the eventual threshold",
+      "file": "Definitions/Def_Prove2MeErdos450DivisorWindows.lean",
+      "natural_language_statement": "A positive integer is marked if it has an integer divisor strictly between n and 2n. Count marked integers strictly between x and x+y and divide by y. Let Dₙ(y) be the supremum over all nonnegative integer starts x, and Y(n,ε) the least positive integral length from which Dₙ(y) stays at most ε at every integer length. Put H=min(n,y/n), δ=1−(1+log log 2)/log 2, F(H)=(log H)^(−δ)(log log H)^(−3/2) and U(ε)=ε^(−1/δ)(log(1/ε))^(−3/(2δ)).\n\nErdős and Graham, Old and New Problems and Results in Combinatorial Number Theory, p. 89, Erdős 450, <https://www.erdosproblems.com/450>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/UNIFORM-WINDOW-ORDER.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Uniform density in translated divisor windows, https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/UNIFORM-WINDOW-ORDER.md (problem source, Erdős and Graham, Old and New Problems and Results in Combinatorial Number Theory, p. 89, Erdős 450, https://www.erdosproblems.com/450)",
+      "tags": [
+        "number-theory",
+        "divisors",
+        "multiplication-table",
+        "erdos-450"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5c32a814218b9bea9ead37b6bd91386d3572c2591faef7d594de732d134842c2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdos450DivisorWindows.uniform_density_and_log_threshold",
+      "title": "Uniform density in translated divisor windows",
+      "file": "missions/erdos-450-divisor-windows/goal.lean",
+      "natural_language_statement": "For positive integers n,y and all sufficiently large H, the open density at zero is at least cF(H) and Dₙ(y) is at most CF(H). The same upper bound holds in (x,x+y] for every nonnegative real x. There are absolute positive a,b such that for every sufficiently small ε>0 and all sufficiently large n depending on ε, the threshold Y(n,ε) exists and aU(ε) ≤ log(Y(n,ε)/n) ≤ bU(ε).\n\nErdős and Graham, Old and New Problems and Results in Combinatorial Number Theory, p. 89, Erdős 450, <https://www.erdosproblems.com/450>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/UNIFORM-WINDOW-ORDER.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Uniform density in translated divisor windows, https://github.com/1337isnot1337/solved-conjectures/blob/945de8abb26e69a569b2fad8361c7657ef2333f2/research/erdos-450/UNIFORM-WINDOW-ORDER.md (problem source, Erdős and Graham, Old and New Problems and Results in Combinatorial Number Theory, p. 89, Erdős 450, https://www.erdosproblems.com/450)",
+      "tags": [
+        "number-theory",
+        "divisors",
+        "multiplication-table",
+        "erdos-450"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "04b4cedebab1673b98d13db7fe2ef3e2771bd8405729d346da2f55c92931d436"
+    }
+  ]
+}

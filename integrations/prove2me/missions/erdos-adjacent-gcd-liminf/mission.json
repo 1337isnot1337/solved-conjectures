@@ -1,0 +1,27 @@
+{
+  "name": "An adjacent gcd liminf above one half",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosAdjacentGcd.exact_liminf",
+  "items": [
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosAdjacentGcd.exact_liminf",
+      "title": "An adjacent gcd liminf above one half",
+      "file": "missions/erdos-adjacent-gcd-liminf/goal.lean",
+      "natural_language_statement": "There is a permutation a of all positive integers such that the limit inferior, as i tends to infinity through positive integers, of gcd(a(i),a(i+1))/i equals 125/248.\n\nP. Erdős, R. Freud and N. Hegyvári, Arithmetical properties of permutations of integers (1983), p. 170, prediction following Theorem 5, <https://users.renyi.hu/~p_erdos/1983-02.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/8f1184a374e681823547cb01e4aeb3cf825340f2/research/erdos-adjacent-gcd-permutations/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/8f1184a374e681823547cb01e4aeb3cf825340f2/research/erdos-adjacent-gcd-permutations/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, An adjacent gcd liminf above one half, https://github.com/1337isnot1337/solved-conjectures/blob/8f1184a374e681823547cb01e4aeb3cf825340f2/research/erdos-adjacent-gcd-permutations/PROOF.md (problem source, P. Erdős, R. Freud and N. Hegyvári, Arithmetical properties of permutations of integers (1983), p. 170, prediction following Theorem 5, https://users.renyi.hu/~p_erdos/1983-02.pdf#page=2)",
+      "tags": [
+        "number-theory",
+        "permutations",
+        "greatest-common-divisor"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ec525db582d4af45635a09b5a2c5218b4d43edd4f7618fdea5315faa333ae7de"
+    }
+  ]
+}
