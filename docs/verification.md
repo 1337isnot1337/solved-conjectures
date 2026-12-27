@@ -12,6 +12,10 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
 
+## Partial ovoids in symplectic three-space
+
+The [projection check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_tallini.py) covers two transversal counts, examples of sizes 7 and 18 and the arithmetic of the linear estimates. The [weighted count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_global_gap.py) checks the polar moments and all ordinary secants in four examples. The [digit check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_ovoid_digits.py) checks the integer and polynomial recursions. Run all three with Python 3 and assertions enabled. The general bounds follow from written proofs. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
+
 ## Vertex-transitive Seymour orientations
 
 The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
@@ -1519,6 +1523,16 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Xie–Xu for two successive matroid quotients
 
 The Lean module [`XieXuMatroidQuotients.lean`](../lean/Conjectures/XieXuMatroidQuotients.lean) proves the unconstrained case from two Lorentzian-polynomial facts, explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/xie-xu-matroid-quotients/FORMALIZATION.md). Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
+## Small covers of even Latin squares
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-PARITY.md) applies in every positive even order. To reproduce the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md), run this command at the repository root with Python 3.11 or later and assertions enabled.
+
+```sh
+python3 -I -B results/best-marbach-stones-wanless/check_cover.py
+```
+
+The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/check_cover.py) counts transversals, all covers of size one more than the order and the minimal covers among them. It checks nine squares through order eight, the 289 three-class arrays of order two with common line parity and multiplicity at most two, and 36 more box tests in three through five classes. These examples cross-check the proof. They are not used in its deduction.
 
 ## Ryser–Brualdi–Stein near-transversals
 

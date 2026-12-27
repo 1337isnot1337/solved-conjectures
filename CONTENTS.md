@@ -835,6 +835,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | A connected graph is finite if every vertex has a finite, connected, noncomplete strongly regular link with the same parameters. The proof treats local nonadjacent pairs with exactly one common neighbor, completing the earlier results of Weetman and Chen. | Partial | [Proof](results/weetman-locally-strongly-regular/PROOF.md) · [Sources and self-audit](results/weetman-locally-strongly-regular/REVIEW.md) · [Exact algebra check](results/weetman-locally-strongly-regular/check.py) · [Lean scope](results/weetman-locally-strongly-regular/FORMALIZATION.md) |
 
+## Partial ovoids in symplectic three-space
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) | For odd prime powers $`q\ge5`$ a partial ovoid of $`W(3,q)`$ has size at most $`q^2-q`$, settling Conjectures 10.4 and 10.5. For sufficiently large odd orders the gap from $`q^2+1`$ is at least $`cq^{5/4}`$ for some absolute $`c\gt0`$. A construction gives at least $`q^{1+1/28}`$ points for every field order. | Not formalized | [Strictness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/tallini-strict.md) · [Larger gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/linear-gap.md) · [Superlinear deficiency](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/global-gap.md) · [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/ovoid-digits.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md) |
+
 ## Vertex-transitive Seymour orientations
 
 | Result | Scope | Lean status | Evidence |
@@ -1322,6 +1328,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
 | [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | Complete refutation of Conjecture 21 in the author preprint. An integral dimension-ten lattice has 2-designs on its first two nonempty shells but not its third. Even orthogonally indecomposable lattices can exhibit arbitrarily long initial runs of 2-design shells before a failure. | Complete Lean for Conjecture 21 and the elementary arbitrary-delay family | [Proof](results/coulangeon-lazzarini-two-shells/PROOF.md) · [Lean](lean/Conjectures/CoulangeonLazzariniRealLattice.lean) · [Independent audit](results/coulangeon-lazzarini-two-shells/AUDIT.md) · [Exact enumeration](results/coulangeon-lazzarini-two-shells/verify.py) · [Issue #365](https://github.com/1337isnot1337/solved-conjectures/issues/365) |
+
+## Small covers of Latin squares
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | For every positive even order $n$, the number of transversals is congruent modulo four to twice the number of covers of size $n+1$. The same holds for minimal covers. The proof extends to arrays with constant line parity. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-PARITY.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-SOURCES.md) · [Checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/check_cover.py) |
 
 ## Major index on standard Young tableaux
 
