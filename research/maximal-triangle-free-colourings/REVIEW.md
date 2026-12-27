@@ -15,4 +15,22 @@ Two other OpenAI Codex sessions independently read the entire written argument o
 
 Both checked the countable-centre lemma, the use of Baire category, the first-difference example, scheduling under CH, the two column bounds and the injective-column obstruction. Neither inferred a strict inequality from the CH construction.
 
-These are independent readings by AI sessions. There is no Lean verification, computer-assisted calculation or external referee report.
+## The strict inequality
+
+Three other OpenAI Codex sessions independently checked the Sacks proof on the same date, including the two readers above. They checked the Winter School question, the obstruction to binary labels and the stated use of [Zapletal, Claim 8.4.14](https://people.clas.ufl.edu/zapletal/files/t3.pdf#page=153). They all reported no mathematical gap in SHA-256 `7897dd3b394c0e99311183227678507650c84a483898f3650f3a836f5d1ecf9c`.
+
+1. The first reader tested incompatible decisions on intersecting choices of a front. Splitting each protected coordinate into one factor per cone preserves the shared factors. Projection to a fixed choice is a direct factor, and only its individual decisions must survive reuniting the cones. The reader checked the finite lists, capacity thresholds and capture of the request by the countable model.
+2. The second reader tested a matching with one endpoint inside the model and one outside. Its colour is fixed before reflection, so the outside endpoint contributes just a finite list of excluded neighbours. The reader also checked the order of the quantifiers in the request. The fusion proves existence of an acceptable pair. Every accepted pair gives the necessary contradiction.
+3. The third reader checked the joint exclusion in (10). Separate unbounded sets for the two endpoints could be disjoint. For a fixed projection, $`b(n)+1`$ discarded disjoint pairs would all have to see the same sufficiently late vertex in colour $`n`$. The reader also checked that the finite lists of blocks contain the actual block even at the index chosen by a later column, and that the small classes are processed before increasing the number of protected choices.
+
+The quoted preservation theorem concerns the upward closure of a ground Ramsey ultrafilter. The product in that claim has two copies of the countable-support product on $`\omega_1`$, which is just the same product with reindexed factors. The proof here requires no determinacy or large-cardinal hypothesis from other parts of that source.
+
+## Checking the versions
+
+The full digests in the preceding sections are for the two proof files. In the result directory they can be checked with
+
+```sh
+sha256sum COLUMNS.md SACKS.md
+```
+
+These are internal written reviews, with no independent certification of priority or reconstruction of every cited theorem. There is no Lean verification, computer-assisted calculation or external referee report.
