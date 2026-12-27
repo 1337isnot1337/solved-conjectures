@@ -2463,3 +2463,9 @@ jobs:
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/check_G3_return.py
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_ABC_full_iv.py
           python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/certify_G3_D_full_iv.py --part all --workers 2
+      - name: Check symplectic partial ovoid projections and digit constructions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v578,') }}
+        run: |
+          python3 -I -B results/tallini-partial-ovoids/check_tallini.py
+          python3 -I -B results/tallini-partial-ovoids/check_global_gap.py
+          python3 -I -B results/tallini-partial-ovoids/check_ovoid_digits.py

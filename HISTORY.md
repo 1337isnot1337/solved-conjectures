@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Strictness in Tallini’s bound
+
+The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
+
 ## 27 December 2026 — Sharp graph packing bounds
 
 [Żak’s size and maximum-degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) holds for all sufficiently large orders, with a unique obstruction at the next integer. A companion theorem identifies all equality cases for a size bound attained at square degree deficits. The known small counterexample still excludes the all-orders statement.

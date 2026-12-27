@@ -826,6 +826,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | A connected graph is finite if every vertex has a finite, connected, noncomplete strongly regular link with the same parameters. The proof treats local nonadjacent pairs with exactly one common neighbor, completing the earlier results of Weetman and Chen. | Partial | [Proof](results/weetman-locally-strongly-regular/PROOF.md) · [Sources and self-audit](results/weetman-locally-strongly-regular/REVIEW.md) · [Exact algebra check](results/weetman-locally-strongly-regular/check.py) · [Lean scope](results/weetman-locally-strongly-regular/FORMALIZATION.md) |
 
+## Partial ovoids in symplectic three-space
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) | For odd prime powers $`q\ge5`$ a partial ovoid of $`W(3,q)`$ has size at most $`q^2-q`$, settling Conjectures 10.4 and 10.5. For sufficiently large odd orders the gap from $`q^2+1`$ is at least $`cq^{5/4}`$ for some absolute $`c\gt0`$. A construction gives at least $`q^{1+1/28}`$ points for every field order. | Not formalized | [Strictness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/tallini-strict.md) · [Larger gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/linear-gap.md) · [Superlinear deficiency](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/global-gap.md) · [Construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/ovoid-digits.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md) |
+
 ## Vertex-transitive Seymour orientations
 
 | Result | Scope | Lean status | Evidence |
