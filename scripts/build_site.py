@@ -383,6 +383,8 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Cameron–Gewurz–Merola on the cycle index of generalised wreath products": "wreath-cycle-index",
+    "Cameron’s question on Parker vectors of generalised wreath products": "parker-vectors-wreath",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",

@@ -1,5 +1,13 @@
 # Verification
 
+## Cameron–Gewurz–Merola on the cycle index of generalised wreath products
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/wreath-cycle-index/check_exact.py`. It needs only the standard library and takes less than a minute. It compares the formulas with a list of all group elements for small finite factors. It does not test the oligomorphic case.
+
+## Cameron’s question on Parker vectors of generalised wreath products
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/REVIEW.md) gives the reviewed version, the earlier work on two factors and the search for earlier answers. As a cross-check, run `python3 -I -B results/parker-vectors-wreath/check_exact.py`. It needs only the standard library and takes about 15 seconds. It compares the formula with a list of all group elements for small factors over partial orders on two to four points.
+
 ## Pommerenke’s questions on the discriminants of compact plane sets
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
