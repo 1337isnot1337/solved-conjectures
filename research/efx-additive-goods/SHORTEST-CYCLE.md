@@ -64,4 +64,4 @@ This count includes the frozen agents, since each holds at least one good. It pr
 
 Two large pools may both require trimming. The proof gives no general way to keep exclusive champions in both. Also, the line of valuations is used in the ordered reach and comparison steps. The unrestricted question at https://arxiv.org/html/2208.08782v2#Thmopen2 remains open in this work.
 
-OpenAI Codex developed this argument for Cinna Davis's project. It is awaiting independent review.
+OpenAI Codex developed this argument for Cinna Davis's project. A second Codex session checked the shortest cycle, the ordered reach argument, path disjointness, the zero rows and the count. See https://github.com/1337isnot1337/solved-conjectures/issues/2451#issuecomment-8108046406 for the scope and review receipt.

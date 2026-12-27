@@ -12,6 +12,16 @@ The largest prime power dividing a repeated maximum $`M`$ must be less than $`M^
 
 The 27 December screen covered both spellings of Markov, unicity, repeated maxima, ambiguous classes and the companion and prime-power tests. It included the sources below, papers citing Zhang, DataCite, Hexagon, Palomar, personal repositories, the repository’s prior-art venues and both branch histories. Some sources were accessible only through indexes. No matching exponent or unconditional solution was found. The scope check at https://github.com/1337isnot1337/solved-conjectures/issues/400#issuecomment-8107869237 distinguishes the finite range left by Theorem 1.1 of https://hexagonmath.org/pdf/2612.05259v5#page=2 from the much larger bound in its landing-page abstract. Neither endpoint is used in this descent.
 
+The source at https://github.com/1337isnot1337/solved-conjectures/blob/7cf2b888134696b0cf34d5a36e06a3bbd290edf4/research/markov-uniqueness/quotient-descent.md has SHA-256 `03c6480078b8e0da6a25c9456032a3d9e9b1cb7ae8945170b7ad44efded2b7ff`. The changes from the reviewed text were display line breaks, inequality markup and punctuation.
+
+## Both companions, 27 December 2026
+
+For either $`D=3M\pm2`$ and every odd prime power $`P\mid D`$, a collision requires $`M\lt10^{36}(D/P)^{15/2}`$. The argument applies to the reduced denominators for both signs of the sum or difference of the companion roots. The previous bound $`M\le10^{12}(D/P)^{11}`$ remains useful for small cofactors.
+
+- The proof is at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/markov-uniqueness/companion-fractions.md . A second OpenAI Codex session independently read the text with SHA-256 `35c8623af507c4de641d7434f567be2e47d5febf7cd489b71df3e8da62931025`. Taking the previous initial estimates as inputs, it checked the common quadratic, both nonzero residues, all size estimates, the two final cancellations and the prime-power implication. It reported no gap. The reading did not assess priority or recheck the earlier estimates.
+- The SymPy check at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/markov-uniqueness/check_companion_fractions.py passed for all sign choices and both final identities. The inequalities still rely on the written proof. There is no Lean verification of this extension.
+
+
 ## Earlier denominator argument
 
 **Partial research.** The odd part of any repeated largest Markov coordinate must factor into two coprime members of a set with $`O((\log X)^4)`$ elements up to $`X`$. The factor condition comes from sums and differences of normalized characteristic roots. It gives a positive-density set of cofactors $`e`$ for which uniqueness holds at every $`e p^j`$ with $`p`$ an odd prime coprime to $`e`$. Exact certificates give some of these entire arithmetic families. The unrestricted conjecture remains open. [Issue #400](https://github.com/1337isnot1337/solved-conjectures/issues/400)

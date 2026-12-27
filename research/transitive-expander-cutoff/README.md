@@ -18,6 +18,12 @@ curves in square-root windows and transfers them through growing covers.
 The [converse construction](profile-realization.md) realizes every such
 curve from a chosen vertex of a regular expander, without transitivity.
 
+[Orbit coupling, 27 December 2026](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/transitive-expander-cutoff/orbit-coupling.md)
+gives cutoff if an abelian group of automorphisms has $`N^{o(1)}`$
+orbits on the $`N`$ vertices. It also gives a window bound for
+nonabelian actions in terms of orbit entropy and conjugacy class size.
+The current [ProofAtlas rank is 417](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-cutoff-for-vertex-transitive-expander-graphs).
+
 ## Question and notation
 
 Consider finite connected undirected vertex-transitive graphs of order
