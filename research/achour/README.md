@@ -1,6 +1,8 @@
 # Achour's conjecture
 
-Status: an independently reviewed reduction, not a resolution. Target tracking: [issue 185](https://github.com/1337isnot1337/solved-conjectures/issues/185).
+Status, 27 December 2026: a candidate disproof for every maximum degree at least three is in [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/achour/PROOF.md), with an [exact check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/achour/verify.py). Independent review is in progress. The smallest example has 28 vertices. Target tracking: [issue 185](https://github.com/1337isnot1337/solved-conjectures/issues/185).
+
+The reduction below is from November and was independently reviewed. The new graphs belong to its reduced class.
 
 ## Exact target
 
