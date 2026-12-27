@@ -189,4 +189,4 @@ and $`2\cdot1.019\cdot1.051<2.2`$. ∎
 
 - $`\mathop{\mathrm{coin}}(H)=12`$ exactly, by Bezdek and Khan. Only the upper bound is used here.
 - Part 2 of Theorem 1 uses two summands. Since $`K_2=-K_1`$, it also shows that a non-symmetric body can have a larger covering index than its difference body. So the reduction of the supremum of $`\mathop{\mathrm{coin}}`$ to symmetric bodies that Bezdek and Khan proposed cannot be obtained in this way.
-- Problem 3 was motivated by the illumination number, because an affirmative answer would have given a bound $`2^{d+o(d)}`$. Theorem 2 closes this route. It says nothing against the illumination conjecture. A bound $`2^{d+o(d)}`$ for all convex bodies was proved by other means in arXiv:2609.23913.
+- Problem 3 was motivated by the illumination number, because an affirmative answer would have given a bound $`2^{d+o(d)}`$. Theorem 2 closes this route. It says nothing against the illumination conjecture. A bound $`2^{d+o(d)}`$ for the illumination number of all convex bodies was proved by other means in arXiv:2609.23913.

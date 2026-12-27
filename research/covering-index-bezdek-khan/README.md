@@ -16,4 +16,4 @@ The first two answers come from one family of hexagons: sections of a cube paral
 
 What stays open: whether the ball maximizes $`\mathop{\mathrm{coin}}`$ in dimensions $`3`$ to $`25`$. In the plane it does, by Bezdek and Khan.
 
-Status: written proof, independent reading requested. No Lean proof.
+Status: written proof, passed by two independent readers, see [REVIEW.md](REVIEW.md). No Lean proof.

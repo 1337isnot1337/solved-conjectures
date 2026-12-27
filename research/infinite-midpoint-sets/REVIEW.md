@@ -1,6 +1,6 @@
 # Independent readings
 
-All readings concern [PROOF.md](PROOF.md) at blob `b8c567d08481be7b4d76d4e90ef6477a238a14a5`, research commit `7f90a21b7da6e8dbdc456e64790f9d3800e8367e`.
+All readings concern [PROOF.md](PROOF.md) at blob `b8c567d08481be7b4d76d4e90ef6477a238a14a5`, research commit `7f90a21b7da6e8dbdc456e64790f9d3800e8367e`. A later commit changed the notation in two places, `<` to `\lt` in one display and the typesetting of one title, so that GitHub shows them. The text is otherwise the same.
 
 ## Reading 1: pass, 27 December 2026
 
