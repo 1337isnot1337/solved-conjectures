@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3465)
 
-For $`b>1`$, write $`T_b x=bx-\lfloor bx\rfloor`$. A point is $`b`$-normal if its orbit is generic for the Rényi–Parry probability $`P_b`$. We use two facts from the [product criterion](https://github.com/1337isnot1337/solved-conjectures/blob/1106abeb6130a45fd203eadfe7ba8ca6a05ccc4e/research/pisot-rajchman-normality/JOINT.md). When $`b`$ is Pisot, $`b`$-normality implies uniform distribution of $`b^n x`$ modulo one. For every $`b>1`$ the probability $`P_b`$ is mixing and equivalent to Lebesgue measure on $`[0,1]`$.
+For $`b>1`$, write $`T_b x=bx-\lfloor bx\rfloor`$. A point is $`b`$-normal if its orbit is generic for the Rényi–Parry probability $`P_b`$. We use two facts from the [product criterion](https://github.com/1337isnot1337/solved-conjectures/blob/af2b83b4ad3c6ae1f9266e08e721a720574de2a8/research/pisot-rajchman-normality/JOINT.md). When $`b`$ is Pisot, $`b`$-normality implies uniform distribution of $`b^n x`$ modulo one. For every $`b>1`$ the probability $`P_b`$ is mixing and equivalent to Lebesgue measure on $`[0,1]`$.
 
 ## 1. A necessary condition for normality of all affine images
 
