@@ -18184,7 +18184,9 @@ run_cmd do
     `ErdosIrregularPathHosts.guaranteed_lengths,
     `ErdosIrregularPathHosts.order_bound_le_pow,
     `ErdosIrregularPathHosts.clique_not_endsDiffer,
-    `ErdosIrregularPathHosts.even_induced_host_nonvacuous]
+    `ErdosIrregularPathHosts.even_induced_host_nonvacuous,
+    `BaekLacedCups.interweaving,
+    `BaekLacedCups.interweaving_sharp]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

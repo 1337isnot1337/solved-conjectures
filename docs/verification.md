@@ -4180,6 +4180,10 @@ The Lean module [`ErdosWeakDeltaSystems.lean`](../lean/Conjectures/ErdosWeakDelt
 
 The Lean module [`ErdosIrregularPathHosts.lean`](../lean/Conjectures/ErdosIrregularPathHosts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-irregular-path-hosts/FORMALIZATION.md).
 
+## Baek’s interweaving conjecture for laced cups
+
+The Lean module [`BaekLacedCups.lean`](../lean/Conjectures/BaekLacedCups.lean) proves the general theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/baek-laced-cups/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

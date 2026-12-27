@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the laced cups conjecture
+
+A new Lean module proves [Baek's interweaving conjecture](results/baek-laced-cups/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the path irregular host theorems
 
 A new Lean module proves the [even and simultaneous induced path irregular hosts](results/erdos-irregular-path-hosts/FORMALIZATION.md).
