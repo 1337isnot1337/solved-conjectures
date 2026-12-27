@@ -18,20 +18,37 @@ This settles Conjecture 10.4 of C. P. Anil Kumar and S. K. Prajapati, https://ar
 
 For example, the upper bounds at orders 7, 9 and 11 drop from 43, 73 and 111 to 40, 69 and 106.
 
-**The deficiency grows faster than linearly.** For some absolute $`c\gt0`$ and all sufficiently large odd prime powers we prove
+**How large is the gap at large odd orders?** For odd prime powers $`q\ge10^6`$ we prove
 
 ```math
- \mu(q)\le q^2+1-cq^{5/4}.
+ \mu(q)\le q^2+1-\frac29 q^{3/2}.
 ```
 
-The three inequalities use the same projection count. A line containing two or more chosen points splits the other points into rows and columns. A projection of one row and a projection of one column must avoid each other. This forces many repeated values. The geometry of the plane sections limits how many repetitions the two families can supply together.
+The original strictness and linear gap use a projection count. A line containing two or more chosen points splits the other points into rows and columns. A projection of one row and a projection of one column must avoid each other. This forces many repeated values. The geometry of the plane sections limits how many repetitions the two families can supply together.
 
 - [Strictness and the non-commuting consequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/tallini-strict.md) use only elementary counting and linear algebra.
 - [The larger gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/linear-gap.md) uses the planar Kakeya bound and Segre’s theorem on ovals. It includes the case in which no three points are collinear.
 - [The superlinear deficiency](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/global-gap.md) sums the projection inequality over all lines meeting the set in exactly two points. If the deficiency were too small, two plane sections would contain large arcs on conics. Matching their secants would produce two perpendicular points of the set.
-- [A construction by digits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/ovoid-digits.md) gives $`\mu(p)\ge p^{3/2}/64`$ for prime fields and $`\mu(q)\ge q^{1+1/28}`$ for all prime powers. This gives partial progress on Question 10.3. Neither a positive quadratic density for every odd order nor the limiting density follows.
+- [The sharper deficiency](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/density.md) counts pairs of polar lines and uses a [plane theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/simple-points.md) that allows collinear triples at the outset. The number of tangents is determined by the full section, while the interpolation only needs points on no trisecant.
+- [A construction by digits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/ovoid-digits.md) gives $`\mu(p)\ge p^{3/2}/64`$ for prime fields and $`\mu(q)\ge q^{1+1/28}`$ for all prime powers. The prime-field bound enters the next construction.
 - [Sources, priority search, independent review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md) explain what was verified. The proofs are written and have no Lean formalization.
+
+## Constructions and the density question
+
+At all prime powers, including those of odd characteristic, we obtain
+
+```math
+ \mu(q)\ge1+\frac{q^{4/3}}{64},\qquad
+ \mu(s^3)\ge 1+s^5,\qquad
+ \mu(s^2)\ge 1+s^2+s^3
+```
+
+where $`s`$ is any prime power. A [cubic norm and trace fibres](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/cubic-lift.md) give the last two estimates. To obtain the first, use polynomial representatives in place of a subfield and [one further coordinate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/extra-coordinate.md). The [range of the transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/transfer-range.md) explains exactly when three additive maps preserve every product pairing required by this method.
+
+These are partial results on [Question 10.3](https://github.com/1337isnot1337/solved-conjectures/issues/3100). It remains open here whether $`\mu(q)/q^2`$ tends to one, has a limit or even stays bounded away from zero through odd prime powers. The [supplementary review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/density-audit.md) covers both new bounds and two further finite checks.
+
+## The exceptional order
 
 To see equality at order three, use representatives $`(1,x,y,z)`$ and pairing $`z'-z+xy'-yx'`$. The affine triples $`(0,t,-t)`$ and $`(1,t,1)`$ for $`t\in\mathbb F_3`$ give six points. Within each family the pairing is a signed difference of parameters, and between the families it is 1 in the indicated order. The point $`(0,0,0,1)`$ pairs nontrivially with all six. Tallini’s bound gives the matching upper bound.
 
-OpenAI Codex and Cinna Davis. OpenAI Codex developed the arguments and wrote the checks. The tracking issue is https://github.com/1337isnot1337/solved-conjectures/issues/3073 .
+OpenAI Codex and Cinna Davis. OpenAI Codex developed the arguments and wrote the checks. The original strictness result is tracked in https://github.com/1337isnot1337/solved-conjectures/issues/3073 . The asymptotic supplement is tracked in https://github.com/1337isnot1337/solved-conjectures/issues/3100 .

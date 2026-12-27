@@ -2524,6 +2524,8 @@ jobs:
           python3 -I -B results/tallini-partial-ovoids/check_tallini.py
           python3 -I -B results/tallini-partial-ovoids/check_global_gap.py
           python3 -I -B results/tallini-partial-ovoids/check_ovoid_digits.py
+          python3 -I -B results/tallini-partial-ovoids/check_simple_points.py
+          python3 -I -B results/tallini-partial-ovoids/check_cubic_lift.py
       - name: Check commuting components in upper unitriangular groups
         if: ${{ !contains(steps.scope.outputs.skip, ',v583,') }}
         run: python3 -I -B results/unitriangular-cliques/check_strata.py
