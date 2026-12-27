@@ -125,3 +125,10 @@ u=\sum_{k/3\lt j\lt k/2}u_jt^j ,
 with $`\beta=0`$ for odd $`k`$. The terms added to the identity multiply pairwise to zero in $`R_r`$, and these matrices have determinant one there. They form a group of size $`q^{r-c}`$, giving index $`q^{2r+c}`$.
 
 For any lift $`h\in K_k`$ of such a matrix, $`\det(h-(1+u)I)=0`$ through degree $`k`$ by the orders of the entries. Hence $`(1+u)\operatorname{tr}h=u^2`$, which equals $`(1+u)u^2`$ since $`u^3=0`$ through degree $`k`$. Therefore $`[t^k]\operatorname{tr}h=0`$ as claimed. In this example each orbit has size $`q`$ because a nonzero step has a nonzero coefficient of degree one, unchanged by conjugation in $`K_k`$, whereas all elements of the stabilizer are the identity through degree one. The construction attains the stated graph exponent. For $`k=4`$, for example, that exponent is $`1+1/5`$ and the conjecture asks for $`1+1/4`$.
+
+## Further arguments
+
+- [Five full directions generate the group](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/generation.md).
+- [Stabilizers and equality cases at precision two](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/eight.md), using the earlier [matrix-orbits theorem](https://github.com/1337isnot1337/solved-conjectures/blob/2127aa4170c129ac28074568654dd8f446c18158/research/erdos-572-matrix-orbits/ORBITS.md).
+- [Changing the direction subgroups by arbitrary additive functions](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/lifts.md).
+- [Sources, prior work, written reviews and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/SOURCES.md).
