@@ -5039,6 +5039,10 @@ The Lean module [`ErdosFaudreeSubdividedStars.lean`](https://github.com/1337isno
 
 The Lean module [`ErdosGalvinHajnalStrongValency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) proves the ZFC theorems and implications of the written account and is part of the `scripts/verify_lean.sh` package gate. It proves no consistency statement. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md).
 
+## Huang–Kitaev–Pyatkin’s de Bruijn graph question
+
+The Lean module [`SimplifiedDeBruijn.lean`](../lean/Conjectures/SimplifiedDeBruijn.lean) proves both written theorems and is part of the `scripts/verify_lean.sh` package gate. The finite refutation is generated data in two files of about 0.9 MB each, checked by the kernel in about five minutes. See the [formalization scope](../results/simplified-de-bruijn/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
