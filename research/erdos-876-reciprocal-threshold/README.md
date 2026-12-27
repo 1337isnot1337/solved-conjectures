@@ -63,6 +63,8 @@ The [proof and approximation procedure](https://github.com/1337isnot1337/solved-
 
 Every fixed positive pattern can be beaten by a legal continuation consisting of a discretization and several translated copies. Hence if no admissible set attains the full supremum in [Levine and O’Sullivan’s question](https://matwbn.icm.edu.pl/ksiazki/aa/aa34/aa3412.pdf#page=9), a maximizing sequence has a subsequence converging on each finite interval to a finite prefix $`P`$ for which approaching $`H_B`$ requires unbounded periods or unbounded numbers of intervals.
 
+The [extension to measurable probabilities](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/REGULAR.md) gives another necessary condition in this case. For any maximizing description in terms of residues and a finite-dimensional torus, the probabilities of the local binary words must vary by at least a constant times $`t\log(1/t)`$ in integrated absolute difference under some translations of size at most $`t`$, for every sufficiently small $`t`$. This rules out probabilities with an integrated translation bound of order $`t`$. It does not guarantee the existence of a maximizing description with that bound.
+
 ## When only the first term is prescribed
 
 Let $`R(n)`$ denote the supremum when the least term is $`n`$ and there is no prescribed earlier block. A [separate argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/THIRD.md) gives the constant term at scale $`1/n`$,
@@ -91,4 +93,4 @@ The [source and review record](https://github.com/1337isnot1337/solved-conjectur
 
 **Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform approximation has no explicit error for small $`d`$. The arbitrary-prefix results concern a limit or give a conditional obstruction to loss of weight. These results leave the numerical bound open for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
 
-**Lean status.** Not formalized. Independent internal readers checked all eighteen arguments. The audit records the scope of each reading.
+**Lean status.** Not formalized. Independent internal readers checked all nineteen arguments. The audit records the scope of each reading.
