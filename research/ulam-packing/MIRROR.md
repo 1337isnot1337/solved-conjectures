@@ -50,8 +50,8 @@ contact types.
 \begin{aligned}
 r_{12}&=\rho_J(u_{12}),&
 r_{13}&=\rho_J(u_{13}),&
-r_{23}&=\rho_D(u_{23}),\\
-m_1&=\tfrac12\left(\rho_K(x_1^+)+\rho_K(x_1^-)\right),&
+r_{23}&=\rho_D(u_{23}),
+\\ m_1&=\tfrac12\left(\rho_K(x_1^+)+\rho_K(x_1^-)\right),&
 m_2&=\rho_T(x_2^+),&
 m_3&=\rho_T(x_3^+).
 \end{aligned}
@@ -89,7 +89,7 @@ Write $`\epsilon=C\sqrt\tau L`$. Choose the symmetric horizontal
 linear map $`F`$ with
 
 ```math
-u_{ij}\cdot F u_{ij}=r_{ij}+\epsilon\quad(i<j).
+u_{ij}\cdot F u_{ij}=r_{ij}+\epsilon\quad(i\lt j).
 ```
 
 There is a unique such map since a binary quadratic form vanishing
@@ -116,8 +116,8 @@ to return to physical space.
 ```math
 \begin{array}{c|c}
 \text{oriented copy}&\text{half center}\\ \hline
-M^s K & Fp+(2kH+\eta_s)n\\
--M^s K & F(p+y_1)+w+((2k+1)H-\eta_s)n
+M^s K & Fp+(2kH+\eta_s)n
+\\ -M^s K & F(p+y_1)+w+((2k+1)H-\eta_s)n
 \end{array}
 \tag{3}
 ```

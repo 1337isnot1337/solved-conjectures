@@ -53,8 +53,8 @@ gives
 
 ```math
 \begin{aligned}
-|P\iota_i(sm_i+t l_i)|^2&=s^2/5+3t^2/10,\\
-|Q\iota_i(sm_i+t l_i)|^2&=s^2/6.
+|P\iota_i(sm_i+t l_i)|^2&=s^2/5+3t^2/10,
+\\ |Q\iota_i(sm_i+t l_i)|^2&=s^2/6.
 \end{aligned}
 \tag{1}
 ```
@@ -74,10 +74,10 @@ shift estimates. Define
 
 ```math
 \begin{aligned}
-X&=\tfrac12\sum_{i,\pm}\mathbb E[(m_i\cdot p_i^\pm)^2],\\
-Y&=\tfrac12\sum_{i,\pm}\mathbb E[(m_i\cdot d_i^\pm)^2],\qquad
-Z=\tfrac12\sum_{i,\pm}\mathbb E[(l_i\cdot d_i^\pm)^2],\\
-d_i^\pm&=p_i^\pm-\mathbb E[p_i^\pm\mid\mathcal Z_i].
+X&=\tfrac12\sum_{i,\pm}\mathbb E[(m_i\cdot p_i^\pm)^2],
+\\ Y&=\tfrac12\sum_{i,\pm}\mathbb E[(m_i\cdot d_i^\pm)^2],\qquad
+Z=\tfrac12\sum_{i,\pm}\mathbb E[(l_i\cdot d_i^\pm)^2],
+\\ d_i^\pm&=p_i^\pm-\mathbb E[p_i^\pm\mid\mathcal Z_i].
 \end{aligned}
 ```
 
@@ -93,8 +93,8 @@ $`2/3`$. Formula (1) gives
 
 ```math
 \begin{aligned}
-12&\ge \tfrac{11}{12} E+X/18-Y/9,\\
-12&\ge \tfrac56 E+2Y/15+Z/5 .
+12&\ge \tfrac{11}{12} E+X/18-Y/9,
+\\ 12&\ge \tfrac56 E+2Y/15+Z/5 .
 \end{aligned}
 \tag{2}
 ```

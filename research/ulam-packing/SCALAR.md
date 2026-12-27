@@ -159,7 +159,7 @@ $`h_j|p_j|^2`$ for the other diagonal terms and drop the nonnegative
 term at $`i`$. Taking the essential supremum in field $`i`$ gives
 
 ```math
-\operatorname{ess\,sup} U_i^\pm(0)
+\mathop{\mathrm{ess\,sup}} U_i^\pm(0)
 +\sum_{j\ne i}\left(\mathbb E U_j^\pm(0)
 +h_j\mathbb E|\nabla U_j^\pm(0)|^2\right)\le12 .
 ```
@@ -246,8 +246,8 @@ test, pass that polynomial to the four children with ray triples
 
 ```math
 \begin{gathered}
-(2a,a+b',a+c),\qquad(a+b',2b',b'+c),\\
-(a+c,b'+c,2c),\qquad(a+b',a+c,b'+c).
+(2a,a+b',a+c),\qquad(a+b',2b',b'+c),
+\\ (a+c,b'+c,2c),\qquad(a+b',a+c,b'+c).
 \end{gathered}
 ```
 

@@ -19,8 +19,8 @@ $`i`$-th summand. There are two subspaces of interest.
 
 ```math
 \begin{aligned}
-D_0&=\{(h\times u_i)_i:h\in\mathbb R^3\},\\
-D&=\{v\in V:\text{there is a real matrix }A\text{ with }
+D_0&=\{(h\times u_i)_i:h\in\mathbb R^3\},
+\\ D&=\{v\in V:\text{there is a real matrix }A\text{ with }
 w\cdot v_i=w\cdot A x_i\ \text{for all }i,\ w\in W_i\}.
 \end{aligned}
 ```
@@ -101,9 +101,9 @@ $`L`$ on $`V`$ set
 ```math
 \begin{aligned}
 a_i&=\mathbb E|\nabla\phi_i(0)|^2
-=\tfrac12\sum_\pm\mathbb E|p_i^\pm|^2,\qquad E=\sum_i a_i,\\
-b_i(L)&=\tfrac12\sum_\pm\mathbb E|L\iota_i p_i^\pm|^2,\\
-r_i(L)&=\tfrac12\sum_\pm\mathbb E
+=\tfrac12\sum_\pm\mathbb E|p_i^\pm|^2,\qquad E=\sum_i a_i,
+\\ b_i(L)&=\tfrac12\sum_\pm\mathbb E|L\iota_i p_i^\pm|^2,
+\\ r_i(L)&=\tfrac12\sum_\pm\mathbb E
 |L\iota_i(p_i^\pm-\mathbb E[p_i^\pm\mid\mathcal Z_i])|^2 .
 \end{aligned}
 ```
@@ -114,8 +114,8 @@ ordered pair of distinct contacts $`i,k`$ one has
 ```math
 \begin{aligned}
 12-E/2&\ge a_i+b_k(P+Q)
- +\sum_{j\ne i,k}\left(b_j(P+Q)-r_j(Q)\right),\\
-12-E/2&\ge a_i+a_k+\sum_{j\ne i,k}r_j(P).
+ +\sum_{j\ne i,k}\left(b_j(P+Q)-r_j(Q)\right),
+\\ 12-E/2&\ge a_i+a_k+\sum_{j\ne i,k}r_j(P).
 \end{aligned}
 \tag{3}
 ```
@@ -195,8 +195,8 @@ gradient is along its corresponding $`e_i`$, (3) becomes
 ```math
 \begin{aligned}
 12-E/2&\ge a_i+h_k a_k+
-\sum_{j\ne i,k}\left(h_j a_j-(h_j-g_j)t_j\right),\\
-12-E/2&\ge a_i+a_k+\sum_{j\ne i,k}g_j t_j .
+\sum_{j\ne i,k}\left(h_j a_j-(h_j-g_j)t_j\right),
+\\ 12-E/2&\ge a_i+a_k+\sum_{j\ne i,k}g_j t_j .
 \end{aligned}
 \tag{4}
 ```

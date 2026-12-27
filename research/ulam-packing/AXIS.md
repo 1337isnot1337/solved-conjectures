@@ -121,8 +121,8 @@ are
 ```math
 \begin{aligned}
 12&\ge E/2+a_0+h_k a_k+
- \sum_{j\ne0,k}(h_j A_{j,0}+g_j A_{j,1}),\\
-12&\ge E/2+a_0+a_k+\sum_{j\ne0,k} g_j A_{j,1}.
+ \sum_{j\ne0,k}(h_j A_{j,0}+g_j A_{j,1}),
+\\ 12&\ge E/2+a_0+a_k+\sum_{j\ne0,k} g_j A_{j,1}.
 \end{aligned}
 \tag{2}
 ```
@@ -219,8 +219,8 @@ to $`1-s_j^2`$ on the unit sphere. For unordered triples and pairs put
 ```math
 \begin{aligned}
 H_{ijk}&=\det(r_i,r_j,r_k)^2
- \prod_{\ell\notin\{i,j,k\}}\lambda_\ell,\\
-G_{ij}&=\det(x_i,x_j,n)^2
+ \prod_{\ell\notin\{i,j,k\}}\lambda_\ell,
+\\ G_{ij}&=\det(x_i,x_j,n)^2
  \prod_{\ell\notin\{i,j\}}\lambda_\ell.
 \end{aligned}
 ```
@@ -352,8 +352,8 @@ and their nineteen coefficients each.
 b=0:\quad&
 \frac{66467640422213906703102213668406547987810038662008083761143775}
 {65673758313178043652209274263331290988780857455757273767870464},
-\\
-b=1:\quad&
+
+\\ b=1:\quad&
 \frac{417831527965813135591252466411538155435885095147830535}
 {412853312319099711861845665869755869893609348522835968}.
 \end{aligned}

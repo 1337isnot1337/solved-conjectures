@@ -37,9 +37,9 @@ when only one is in use. Define the following marginal quantities.
 
 ```math
 \begin{aligned}
-M_i&=\operatorname{ess\,sup} U_i(0),\quad
-G_i=M_i-U_i(0),\quad p_i=\nabla U_i(0),\\
-A_i&=\mathbb E G_i,\quad
+M_i&=\mathop{\mathrm{ess\,sup}} U_i(0),\quad
+G_i=M_i-U_i(0),\quad p_i=\nabla U_i(0),
+\\ A_i&=\mathbb E G_i,\quad
 s_i=\mathbb E(G_i-|p_i|^2),\quad
 D=\sum_i M_i-12 .
 \end{aligned}
@@ -114,9 +114,9 @@ Since $`x\perp u_j`$,
 ```math
 \begin{aligned}
 |x|/\sqrt2
-&\le \left|(x\cdot u_k,x\cdot u_l)\right|\\
-&=\left|((r+z)\cdot u_k,(r-z)\cdot u_l)\right|\\
-&\le\sqrt{3/2}(|r|+|z|).
+&\le \left|(x\cdot u_k,x\cdot u_l)\right|
+\\ &=\left|((r+z)\cdot u_k,(r-z)\cdot u_l)\right|
+\\ &\le\sqrt{3/2}(|r|+|z|).
 \end{aligned}
 ```
 
@@ -152,7 +152,7 @@ and so $`G_j\le37 H_j`$.
 For the unchanged marginal law we also have
 
 ```math
-\mathbb E[|p_j|^2 1_{\{G_j<b\}}]
+\mathbb E[|p_j|^2 1_{\{G_j\lt b\}}]
 \le\mathbb E\max(b-G_j,0).
 \tag{5}
 ```
