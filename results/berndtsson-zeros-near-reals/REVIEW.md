@@ -8,7 +8,7 @@ B. Berndtsson, [Zeros of analytic functions of several variables](https://doi.or
 
 > However, it is a natural conjecture that further restrictions on $`t(r)`$ (e.g. $`t\equiv1`$ or even $`\int^\infty t(r)r^{-2}dr\lt\infty`$) would give an analogue to the stronger condition (iii). I have not been able to prove any results in this direction.
 
-Condition (iii) is the convergence condition in one variable. The paper does not write out the analogue as a formula. The proof states the natural reading: the sum over dyadic shells of the densities in Theorem 3.3 is finite. For $`n=1`$ this is condition (iii). The counterexample covers $`t\equiv1`$, and it even has its zeros at real points with distances at least $`1`$, so it does not depend on fine points of the reading.
+Condition (iii) is the convergence condition in one variable. The paper does not write out the analogue as a formula. We use the normalisation of Theorem 3.3 to formulate it: the sum over dyadic shells of the densities in that theorem is finite. For $`n=1`$ this is condition (iii). The counterexample covers $`t\equiv1`$, where the factor $`t^{-(n-1)}`$ plays no role. A different power of $`|x|`$ would give a different statement. For example, with $`|x|^{-(2n-1)}`$ in place of $`|x|^{-n}`$ and $`t\equiv1`$ the convergence already follows from Theorem 3.3.
 
 In 2022 Berndtsson wrote in [arXiv:2210.00530](https://arxiv.org/abs/2210.00530) that for the related uniqueness problem “the optimal condition that we were looking for is still not known”.
 
@@ -16,7 +16,9 @@ In 2022 Berndtsson wrote in [arXiv:2210.00530](https://arxiv.org/abs/2210.00530)
 
 ## Proof review
 
-Two Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read exactly the published text (Git blob `884e5e123704d327e8d067bd69969c5221b19f41`). One of them also rederived the two local theorems that the proof quotes from Berndtsson’s paper. Both worked from our quotation of the conjecture. The author session compared the quotation and the normalisation of Theorem 3.3 with the paper. The readers checked these points.
+Two Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. They read the version with Git blob `884e5e123704d327e8d067bd69969c5221b19f41`. The published version (blob `7f9ee2bcd46bb1e1e3100e07ddcdb485b6f50300`) differs from it only in the sentence before (1). It now says that the paper does not write the analogue as a formula and that we use the normalisation of Theorem 3.3. No formula and no step of the argument changed.
+
+One of the readers also rederived the two local theorems that the proof quotes from Berndtsson’s paper. Both worked from our quotation of the conjecture. The author session compared the quotation and the normalisation of Theorem 3.3 with the paper. The readers checked these points.
 
 - The Gaussian integral, the error terms from the other shells, the count of sign changes, and the separation of the points of $`E`$.
 - The step from points of $`E`$ to the area of the zero set near them.

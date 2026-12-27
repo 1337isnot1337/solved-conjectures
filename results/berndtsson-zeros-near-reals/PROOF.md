@@ -10,7 +10,7 @@ For $`n=1`$ and $`K=(0,\infty)`$ the classical condition is $`\int_{|z|>1}x|z|^{
 \lim_{r\to\infty}r^{-n}\,t(r)^{-(n-1)}\mu\{x\in K',\ 1\le|x|\le r,\ |y|\lt t(|x|)\}=0 .
 ```
 
-He wrote that “it is a natural conjecture that further restrictions on $`t(r)`$ (e.g. $`t\equiv1`$ or even $`\int^\infty t(r)r^{-2}dr\lt\infty`$) would give an analogue to the stronger condition (iii)” [B, p. 258]. With the normalisation of his theorem the conjecture says that
+He wrote that “it is a natural conjecture that further restrictions on $`t(r)`$ (e.g. $`t\equiv1`$ or even $`\int^\infty t(r)r^{-2}dr\lt\infty`$) would give an analogue to the stronger condition (iii)” [B, p. 258]. He did not write this analogue as a formula. We use the normalisation of his Theorem 3.3 to formulate the conjecture as follows:
 
 ```math
 \int_{\{x\in K',\ |x|\ge1,\ |y|\lt t(|x|)\}}\frac{d\mu(z)}{|x|^{n}\,t(|x|)^{n-1}}\lt\infty . \tag{1}
