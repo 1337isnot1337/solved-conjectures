@@ -109,7 +109,7 @@ Finally, for every length $`l`$ we have
 
 by (1), $`K(W)\ge\prod a`$ and $`\sum a^{-3/2}\le3`$. Cylinders of words with $`K(W)\ge S`$ and $`|W|\le(\log_2 H)/32`$ therefore have total length $`O(S^{-1/2}5^{(\log_2 H)/32})=o(1)`$. Restricting to $`K(W)\le T`$ again costs $`O(T^2)`$ in the grid count. The upper length bound in (3) follows from (1).
 
-**Using both ends.** Fix an integer $`q\ge2`$. Let a finite word $`W`$ have $`H\le K(W)\le q^2 H`$, and suppose the grid conclusions hold at both $`[0;W]`$ and $`[0;\operatorname{rev}W]`$ for the indicated expansions. Write $`U`$ for the prefix from (3) and $`V`$ for the suffix supplied by reversing the other prefix. They are disjoint. Otherwise a prefix and a suffix covering $`W`$ give $`K(W)\le2T^2\lt H`$ by (1) and monotonicity of continuants under adding letters. Thus $`W=UMV`$ and
+**Using both ends.** Fix an integer $`q\ge2`$. Let a finite word $`W`$ have $`H\le K(W)\le q^2 H`$, and suppose the grid conclusions hold at both $`[0;W]`$ and $`[0;\mathop{\mathrm{rev}}W]`$ for the indicated expansions. Write $`U`$ for the prefix from (3) and $`V`$ for the suffix supplied by reversing the other prefix. They are disjoint. Otherwise a prefix and a suffix covering $`W`$ give $`K(W)\le2T^2\lt H`$ by (1) and monotonicity of continuants under adding letters. Thus $`W=UMV`$ and
 
 ```math
  K(M)\le q^2 H/S^2=q^2H^{4\delta},\qquad
@@ -209,7 +209,7 @@ Here $`a'=\lfloor z'\rfloor`$ is positive for large $`d`$, since $`r+s\ge4`$. Th
  \tag{9}
 ```
 
-**Four grids.** Each of $`U_1,\operatorname{rev}U_1,U_2,\operatorname{rev}U_2`$ gives a family of $`\varphi(H)`$ different fractions in a translate of the grid of spacing $`1/H`$. To see this, a reduced fraction $`h/D`$ with even word has reversed fraction $`l/D`$ where $`hl\equiv-1\bmod D`$. Thus the reversal is injective on the numerators. The numerators $`h`$ are distinct and fixed modulo $`q`$, so the same is true for $`l`$. Consequently $`h'`$ is fixed modulo $`q^2`$ and distinct modulo $`q^2 H`$, since $`l`$ is distinct modulo $`qH`$. The inversion formula gives the same properties for the reverse of $`U_2`$.
+**Four grids.** Each of $`U_1,\mathop{\mathrm{rev}}U_1,U_2,\mathop{\mathrm{rev}}U_2`$ gives a family of $`\varphi(H)`$ different fractions in a translate of the grid of spacing $`1/H`$. To see this, a reduced fraction $`h/D`$ with even word has reversed fraction $`l/D`$ where $`hl\equiv-1\bmod D`$. Thus the reversal is injective on the numerators. The numerators $`h`$ are distinct and fixed modulo $`q`$, so the same is true for $`l`$. Consequently $`h'`$ is fixed modulo $`q^2`$ and distinct modulo $`q^2 H`$, since $`l`$ is distinct modulo $`qH`$. The inversion formula gives the same properties for the reverse of $`U_2`$.
 
 For fixed $`q,\mathcal F,\epsilon,r,s`$ and sufficiently large $`d`$, at least $`H/2`$ choices of $`v`$ therefore give (4) for both words, by (6) and the four grid estimates. Each word has length at least $`(\log_2 H)/32`$. The two single letters in (9) cost at most two in absolute discrepancy, regardless of their sizes. Define
 
