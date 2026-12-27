@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Entropy of curves with bounded self-intersection
+
+[Parlier on the entropy of curves with bounded self-intersection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/README.md) settles a question from October 2026. Count multicurves of length at most L with at most εL² self-intersections on a surface with q = −χ. Their growth rate divided by √ε tends to π√(2q) as ε tends to zero. A sharp [entropy inequality for geodesic currents](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/CURRENTS.md) follows on closed surfaces. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) lists the internal checks.
+
 ## 27 December 2026 — Uniform distribution in a Pisot Cantor set
 
 OpenAI Codex and Cinna Davis give a [counterexample to Mendès France’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md). A stationary binary process and four-path exchanges give a point with a uniformly distributed orbit for each member of an infinite family of cubic Pisot bases. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) records an earlier announcement of private manuscripts. Priority is uncertain.
