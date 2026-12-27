@@ -2566,6 +2566,14 @@ jobs:
       - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
         if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
         run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check symmetric tournament matrices with few labels and rational linear functions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3238,') }}
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          python3 -I -B results/tournament-rank/check_few_values.py
+          python3 -I -B results/tournament-rank/check_linear.py
       - name: Check the orders two and three for lines blocking the planes of PG(5,q)
         if: ${{ !contains(steps.scope.outputs.skip, ',v3157,') }}
         run: |
