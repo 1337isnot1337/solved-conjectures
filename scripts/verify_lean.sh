@@ -10254,6 +10254,7 @@ modules=(
   Conjectures.ErdosPolynomialSampling
   Conjectures.BaekLacedCups
   Conjectures.ErdosThresholdSubgraphs
+  Conjectures.ErdosTriangleDegreeTriples
   Conjectures.ErdosNathansonSquarefreePartitions
 )
 # Build proof modules one at a time so independent certificate reductions do

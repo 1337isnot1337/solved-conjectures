@@ -4192,6 +4192,10 @@ The Lean module [`BaekLacedCups.lean`](../lean/Conjectures/BaekLacedCups.lean) p
 
 The Lean module [`ErdosThresholdSubgraphs.lean`](../lean/Conjectures/ErdosThresholdSubgraphs.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-threshold-subgraphs/FORMALIZATION.md).
 
+## Caccetta–Erdős–Vijayan’s triangle degree triples
+
+The Lean module [`ErdosTriangleDegreeTriples.lean`](../lean/Conjectures/ErdosTriangleDegreeTriples.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-triangle-degree-triples/FORMALIZATION.md).
+
 ## Erdős–Nathanson on squarefree partitions
 
 The Lean module [`ErdosNathansonSquarefreePartitions.lean`](../lean/Conjectures/ErdosNathansonSquarefreePartitions.lean) proves both theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-squarefree-partitions/FORMALIZATION.md).

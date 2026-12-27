@@ -18206,6 +18206,12 @@ run_cmd do
     `ErdosThresholdSubgraphs.prism_exact,
     `ErdosThresholdSubgraphs.book_lower_three,
     `ErdosThresholdSubgraphs.arrayGraph_colorable,
+    `ErdosTriangleDegreeTriples.sharp_triangle_degrees,
+    `ErdosTriangleDegreeTriples.feasible_triples_iff,
+    `ErdosTriangleDegreeTriples.feasible_triples_eventually_iff,
+    `ErdosTriangleDegreeTriples.fixed_order_iff,
+    `ErdosTriangleDegreeTriples.max_edges,
+    `ErdosTriangleDegreeTriples.admissible_iff,
     `ErdosNathansonSquarefreePartitions.theorem1,
     `ErdosNathansonSquarefreePartitions.theorem2]
   for name in required do

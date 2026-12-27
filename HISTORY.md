@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the triangle degree triples theorem
+
+A new Lean module proves the [strict thresholds, sharp integer bounds and feasibility classification](results/erdos-triangle-degree-triples/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the squarefree partition
 
 A new Lean module proves the [oscillating partition of the squarefree integers](results/erdos-nathanson-squarefree-partitions/FORMALIZATION.md).
