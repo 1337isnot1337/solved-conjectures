@@ -397,6 +397,8 @@ written mathematical checks assuming the stated earlier results.
   The exact tests already passed on the four original cones. I
   then removed the unused subdivision code and strengthened the
   numerical comparison from 100 to 97 in the displayed units.
+  The same reader checked the revised loop and the final geometric
+  argument at `795fa718fbfd4226954b3a3c13da006f1a9a2011053a625845b198aeb8f057ff`.
 * The reduction from different lines to the scalar estimate at
   `a44b930f55bdedcc2b8cfdd8576df766b679315bc95c6d24b2a1ec5b8acc2c31`
   was checked for ergodicity, label alignment, balanced cuts and
