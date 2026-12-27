@@ -1,8 +1,8 @@
 # History
 
-## 27 December 2026 — Log-concavity for two classes of alternating diagrams
+## 27 December 2026 — Common tiling complements in cyclic groups
 
-The [Alexander coefficient bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) give Stoimenow’s inequalities for split vertices and for trees of directed cycles coupled at two marks. A separate [power-concavity estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/QUOTAS.md) applies to the first layer of Boninger’s polynomial in all connected alternating diagrams. [Fox’s question](https://github.com/1337isnot1337/solved-conjectures/issues/3039) remains open in general.
+The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/README.md) extends [Liang’s density range](https://doi.org/10.5281/zenodo.24092725) from above $`1/6`$ to above $`1/30`$. The proof uses [Uyar’s Proposition 7](https://doi.org/10.5281/zenodo.25109611) and handles binary and ternary digits separately. The conjecture on the real line remains open.
 
 ## 27 December 2026 — Strictness in Tallini’s bound
 
@@ -11,6 +11,10 @@ The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound]
 ## 27 December 2026 — Small covers of even Latin squares
 
 The [cover congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) answers Conjecture 1 of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26). The number of transversals modulo four determines the parity of the number of covers of size one more than the order, both with and without the minimality condition. Two independent readers [checked the proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md). The existence of [near-transversals](https://github.com/1337isnot1337/solved-conjectures/issues/2443) in all orders remains open.
+
+## 27 December 2026 — Log-concavity for two classes of alternating diagrams
+
+The [Alexander coefficient bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) give Stoimenow’s inequalities for split vertices and for trees of directed cycles coupled at two marks. A separate [power-concavity estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/QUOTAS.md) applies to the first layer of Boninger’s polynomial in all connected alternating diagrams. [Fox’s question](https://github.com/1337isnot1337/solved-conjectures/issues/3039) remains open in general.
 
 ## 27 December 2026 — Lean proof of the coloring moment result
 
