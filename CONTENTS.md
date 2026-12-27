@@ -1398,6 +1398,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | Proves the 2015 conjecture in full: for $`m\ge n\ge1`$, $`(1+q^n){m \brack n-1}_q`$ is unimodal when $`n`$ is odd, and $`(1+q^n)[j]_q{m \brack n-1}_q`$ is unimodal for every even $`j\ge2`$ when $`n`$ is even. The conjecture reduces to inequalities between multiplicities of centred intervals of the partitions-in-a-box polynomial $`G(a,b)`$. Small heights use explicit formulas, heights five to ten a quasi-polynomial kernel and the concavity of a B-spline, larger heights Fourier inversion, and a finite range of 14 888 rectangles an exact computation. Contributed by [@Krabs-dev](https://github.com/Krabs-dev). | Complete: the full conjecture, both parts, for all $`m`$, $`n`$ and $`j`$; the finite computations are checked by the kernel without `native_decide` | [Lean scope](results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/jin-nebel-unimodality/verification/receipt.json) · [Proof](results/jin-nebel-unimodality/PROOF.md) · [Paper](https://doi.org/10.5281/zenodo.24805344) · [Issue #82](https://github.com/1337isnot1337/solved-conjectures/issues/82) |
 
+## Shifted sums of pure O-sequences
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Hà–Stokes–Zanello’s shifted-sum conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) | [Conjecture 3.1](https://arxiv.org/pdf/1006.0325v2#page=5) fails in every degree from five on, even for two principal inputs. In degree four the conclusion holds for a principal second input. Stanley’s conjecture remains open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/check_shifted_sum.py) |
+
 ## Tournamented word statistics
 
 | Problem | Result | Formalization | Evidence |
