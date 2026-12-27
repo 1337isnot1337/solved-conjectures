@@ -1,70 +1,45 @@
-# A three-quarter threshold for three large parts
+# Three parts with unequal degree thresholds
 
-**Theorem.** Fix $`\varepsilon,\alpha>0`$. Let $`G`$ run through a sequence of six-chromatic graphs of order $`n\to\infty`$ for which every edge deletion lowers the chromatic number. In each graph take three disjoint parts $`A,B,C`$, each of size at least $`\alpha n`$, leaving a set $`S`$ of $`o(n)`$ other vertices. Then, for all sufficiently large $`n`$, there are two different parts $`I,J`$ and a vertex of $`I`$ with at most $`(3/4+\varepsilon)|J|`$ neighbors in $`J`$.
+**Theorem.** Let $`A,B,C`$ be three disjoint linear-sized sets in a sequence of six-critical graphs of order $`n\to\infty`$, with $`S`$ of size $`o(n)`$ left over. Six-critical means that the chromatic number is six and every edge deletion lowers it. For any fixed $`\varepsilon>0`$, the following conditions cannot all hold for arbitrarily large $`n`$.
 
-There is no condition on edges within the parts. Equivalently, one of the three pairs has a positive proportion of vertices on one side missing at least $`1/4-\varepsilon`$ of the opposite side, for all sufficiently large orders. For this stronger-looking version, if the proportion could tend to zero on all six ordered pairs, remove those vertices to $`S`$ and apply the theorem with $`\varepsilon/2`$ and $`\alpha/2`$.
+- Every vertex of $`B\cup C`$ sees at least a $`3/4+\varepsilon`$ fraction of $`A`$.
+- Every vertex of $`A\cup C`$ sees at least a $`2/3+\varepsilon`$ fraction of $`B`$.
+- Every vertex of $`A\cup B`$ sees at least a $`2/3+\varepsilon`$ fraction of $`C`$.
 
-This improves the earlier [linear defect bound](https://github.com/1337isnot1337/solved-conjectures/blob/b9062ae9a23d395e75abdb43e6ad4f248eabaf74/research/erdos-917-six-critical/PROOF.md), which gives a missing fraction of at least $`1/6-o(1)`$ for equal parts. The density in a balanced three-partite graph with each pair of density $`3/4`$ is $`n^2/4`$ in the normalization of [Erdős 917(ii)](https://www.erdosproblems.com/917). The theorem concerns vertex degrees into the other parts. It does not bound the total number of edges in the unrestricted problem.
+No condition is imposed on internal edges. This allows the last two thresholds in the [three-quarter theorem](https://github.com/1337isnot1337/solved-conjectures/blob/938688d149842d79eddec74c06e0d082ba853701/research/erdos-917-six-critical/THREE-QUARTERS.md) to drop to two thirds. The argument below uses a bounded decision tree in place of cyclic sampling. It remains conditional progress on [Erdős 917(ii)](https://www.erdosproblems.com/917).
 
-## Colorings without private colors
+## A bounded number of restrictions
 
-Suppose instead every vertex in each of the three parts misses at most $`d|J|`$ vertices of either other part $`J`$, where $`d=1/4-\varepsilon`$ and $`0<\varepsilon<1/4`$. For every edge between parts choose one proper five-coloring after deleting that edge. Use the same five names throughout. There is exactly one monochromatic edge of $`G`$ in each coloring, so these colorings are distinct.
+For each deleted cross edge choose a five-coloring of the remaining graph. In each coloring the deleted edge is the unique monochromatic edge of the original graph.
 
-A color in one of the three parts is *private* to it if it occurs in neither other part. Colors on $`S`$ do not enter this definition. A color used more than $`d|I|+1`$ times in $`I`$ must be private to it. If some part has no private color, it therefore uses all five colors once $`n`$ is large. Every color in that part also occurs elsewhere, and every color elsewhere occurs in that part. Consequently each color occurs at most $`d|I|+1`$ times in **each** part $`I`$.
+Let $`I,J`$ be disjoint vertex sets and consider any family of these colorings. Suppose there is a fixed $`\eta>0`$ such that whenever $`v\in J`$ has color $`i`$ in one member and a different color in another, it has at least $`\eta|I|`$ neighbors of color $`i`$ in the latter. If $`|I|\ge2/\eta`$, the number of distinct restrictions to $`J`$ is bounded in terms of $`\eta`$ alone.
 
-**Claim.** Only $`O_\varepsilon(1)`$ deleted edges have a chosen coloring of this kind.
+Indeed, as long as some vertex of $`J`$ has different colors among the remaining members, branch on its color. Along a branch keep for each color $`i`$ the union of the neighborhoods in $`I`$ of all vertices assigned that color so far. When placing $`v`$ in branch $`i`$, use a coloring from a different branch at that node. At least $`\eta|I|`$ neighbors of $`v`$ in $`I`$ have color $`i`$ in this other coloring. At most one of these is in the previous union for $`i`$, since the earlier assignments hold there too and only one edge is monochromatic. The union for $`i`$ therefore gains at least $`\eta|I|/2`$ elements. The five sizes sum to at most $`5|I|`$. Depth at most $`10/\eta`$ and branching at most five prove the assertion.
 
-Take one such coloring. For a vertex $`v`$ in a different part from $`I`$, let $`i`$ be its color. It has at most one neighbor in $`I`$ of color $`i`$. For any $`j\ne i`$, at most $`3(d|I|+1)`$ vertices of $`I`$ lie outside colors $`i,j`$. Hence $`v`$ has at least
+## Counting exceptional deletions
 
-```math
- (1-4d)|I|-4=4\varepsilon|I|-4
-```
+Assume the three degree conditions. A color is private to a part if it is used there and in neither other part. Its use on $`S`$ is immaterial. Write $`d_A=1/4-\varepsilon`$ and $`d_B=d_C=1/3-\varepsilon`$, taking $`0<\varepsilon<1/4`$. A nonprivate color occurs at most $`d_I |I|+1`$ times in any part $`I`$, by considering a vertex of that color in another part.
 
-neighbors in $`I`$ of color $`j`$. Thus if two such colorings differ at $`v`$, they differ on at least $`4\varepsilon|I|-5`$ vertices of $`I`$.
+Classify colorings by which parts lack a private color. Let $`m`$ be their number, and suppose $`m>0`$. Each of these parts uses at most $`m+2`$ colors, since every other part has a private color. The case $`m=1`$ is impossible for large orders since three nonprivate classes cannot fill any part.
 
-Sample $`k`$ vertices independently with replacement from each part, for a fixed $`k`$ to be chosen. Predict the color of each vertex of $`A`$ from the sample in $`B`$, cyclically using the sample in $`C`$ for $`B`$ and that in $`A`$ for $`C`$. Predict the unique color absent on its neighbors in the sample, choosing any fixed answer if there is no unique choice. With sample part $`I`$ the error probability at a vertex is at most
+If $`m=2`$, let $`I,J`$ be the two parts lacking private colors. Each uses all four colors other than the third part's private color, since three classes do not suffice. For $`v\in J`$ of color $`j`$ and another color $`i`$ from these four, its neighbors in $`I`$ include at most one of color $`j`$ and at most $`2(d_I |I|+1)`$ outside colors $`i,j`$. Thus at least $`(1-3d_I)|I|-3`$ of its neighbors in $`I`$ have color $`i`$. Fix the name of the private color by subdividing into at most five families. The restriction argument in both directions bounds the number of possible assignments on $`I\cup J`$ by a constant.
 
-```math
- k/|I|+4(1-2\varepsilon)^k .
-```
+If $`m=3`$, take $`I=A`$ and $`J=B\cup C`$. A vertex of $`J`$ has at least $`(1-4d_A)|A|-4`$ neighbors in $`A`$ of each color other than its own, counting the other three classes as before. Thus there are only boundedly many restrictions to $`B\cup C`$.
 
-Indeed the sample might see its one possible same-color neighbor or miss one of the other four colors. Choose $`k`$ and then $`n`$ large enough that this probability is less than $`\varepsilon/6`$. By Markov's inequality and a union bound, with probability at least $`1/2`$ the prediction errs on at most an $`\varepsilon`$ fraction in each part. Some fixed sample has this property for at least half of the colorings under consideration.
+In either case the colors are fixed on two whole parts in each of boundedly many subfamilies. For one such assignment, there is at most one possible deleted edge between the fixed parts. For any vertex in the third part, at most five edges to the fixed pair can be deleted. The opposite endpoint must be the only neighbor in those two parts with the vertex's chosen color. Thus in total only $`O_\varepsilon(n)`$ cross deletions fail to have a private color for each part.
 
-Two such successful colorings agreeing on this sample must agree on all three parts. Otherwise they would differ on at least $`4\varepsilon|I|-5>2\varepsilon|I|`$ vertices of another part, although the predictions coincide. Agreement on all three parts determines the monochromatic edge, since we considered only deletions between these parts. This proves the claim with bound $`2\cdot5^{3k}`$.
+## The contradiction
 
-## Excluding internal edges
+Call all remaining cross deletions ordinary. We show $`B,C`$ are independent. Suppose $`uv`$ is an edge within $`B`$. Set $`X=A\cap N(u)\cap N(v)`$, so $`|X|\ge(1-2d_A)|A|`$. For an ordinary deletion $`xy`$ with $`x\in X`$ and $`y\in C`$, choose a private color in each of the three parts. Call the common endpoint color $`0`$ and the fifth color $`1`$. The adjacent vertices $`u,v`$ see $`x`$ so cannot use $`0`$. Thus one uses $`1`$. Every vertex of $`X`$ avoids $`1`$, and every vertex in $`X\cap N(y)`$ except $`x`$ has the private color of $`A`$.
 
-Call the other chosen colorings ordinary. For each one choose a private color for each part. In addition there are just two colors left, denoted by $`0`$ for the common endpoint color and $`1`$ for the other. Each part uses only its chosen private color and possibly $`0,1`$.
+If $`X`$ contains an edge, its ends have at least $`(1-2d_C)|C|`$ common neighbors $`y`$ in $`C`$. For each there are at least $`(1-3d_A)|A|-2`$ choices of $`x\in X\cap N(y)`$ other than the two ends. These give quadratically many distinct pairs, so one deletion is ordinary. Both ends would then have the same color, which proves $`X`$ independent.
 
-Suppose $`uv`$ is an edge in $`B`$, and put
+As in the three-quarter proof, $`x`$ needs a neighbor $`w`$ of the private color of $`A`$, to prevent recoloring $`x`$. Then $`w\in W=(A\setminus X)\cup S`$ and $`N(w)\cap X\cap N(y)=\{x\}`$. Write $`W_1,W_2`$ for the vertices of $`W`$ with exactly one and at least two neighbors in $`X`$, respectively, and let $`X'=X\setminus N(W_1)`$. Here $`N(W_1)`$ denotes the union of the neighborhoods. Every ordinary edge from $`X'`$ to $`C`$ has a witness in $`W_2`$. The vertex $`y`$ must miss at least one of two fixed neighbors in $`X`$ of this witness and then determines $`x`$ uniquely. Hence
 
 ```math
- X=N(u)\cap N(v)\cap A,\qquad |X|\ge(1-2d)|A|.
+ (1-d_C)|C|\,|X'|-O_\varepsilon(n)\le 2d_C|C|\,|W_2|.
 ```
 
-Consider an ordinary deletion $`xy`$ with $`x\in X`$ and $`y\in C`$. The vertices $`u,v`$ see $`x`$, so neither has color $`0`$. They must have the private color of $`B`$ and color $`1`$ in some order. Thus every vertex of $`X`$ avoids $`1`$, and every member of $`X\cap N(y)`$ except $`x`$ has the private color of $`A`$.
+Since $`1-d_C>2d_C`$, this gives $`|X|\le |W_1|+|W_2|+O(1)`$. But $`|W|=|A|-|X|+o(n)`$ and $`|X|\ge(1/2+2\varepsilon)|A|`$, a contradiction. This excludes internal edges of $`B`$, and interchanging $`B,C`$ excludes those of $`C`$.
 
-It follows that $`X`$ is independent. Indeed, if two vertices in $`X`$ are adjacent, choose a common neighbor $`y`$ of theirs in $`C`$. Such vertices exist since $`2d<1`$. There are at least $`(1-3d)|A|`$ vertices in $`X\cap N(y)`$. Choose a third vertex $`x`$ there for which $`xy`$ is an ordinary deletion, using the claim. This forces both ends of the internal edge to have the same color.
-
-For every ordinary deletion $`xy`$ as above, $`x`$ needs a neighbor $`w`$ of the private color of $`A`$. Otherwise recolor $`x`$ with that color to restore the edge. Necessarily
-
-```math
- w\in W=(A\setminus X)\cup S,\qquad
- N(w)\cap X\cap N(y)=\{x\}.
-```
-
-The singleton equality holds because all other vertices of $`X\cap N(y)`$ have the color of $`w`$.
-
-Write $`W_1,W_2`$ for the vertices of $`W`$ with exactly one, respectively at least two, neighbors in $`X`$. Let $`X'`$ consist of the vertices of $`X`$ having no neighbor in $`W_1`$. Every ordinary edge from $`X'`$ to $`C`$ needs a witness in $`W_2`$. For each $`w\in W_2`$ fix two of its neighbors in $`X`$. A vertex $`y`$ allowing $`w`$ as a witness must miss at least one of these two. There are at most $`2d|C|`$ such $`y`$, and each determines at most one $`x`$ by the singleton equality. Hence
-
-```math
- (1-d)|C|\,|X'|-O_\varepsilon(1)\le 2d|C|\,|W_2|.
-```
-
-As $`2d<1-d`$, we have $`|X|\le |W_1|+|X'|\le |W|+o(1)`$. But $`|X|\ge(1/2+2\varepsilon)|A|`$ and $`|W|=|A|-|X|+o(n)`$, a contradiction. The three parts are therefore independent for all sufficiently large orders.
-
-## The remaining cross edges
-
-Use the [counting lemma for witness rectangles](https://github.com/1337isnot1337/solved-conjectures/blob/b9062ae9a23d395e75abdb43e6ad4f248eabaf74/research/erdos-917-six-critical/PROOF.md#counting-lemma) for the bipartite graph between $`A,B`$. Use on each side the family of neighborhoods of vertices in $`S`$, restricted to that side.
-
-In every ordinary deletion $`xy`$ between these parts, each endpoint needs a neighbor of its own part's private color. Both witnesses are in $`S`$, since the parts are independent. Their respective neighborhoods on the two sides use only colors $`0,1`$. In the rectangle they determine, $`xy`$ is a bridge. Any other path between its ends has odd length and would force different colors there. Both neighborhood ranks are at most $`|S|`$, so the lemma bounds the number of ordinary edges by $`|S|(|A|+|B|)=o(n^2)`$. Even after adding the bounded number of other edges, this contradicts $`e(A,B)\ge(1-d)|A||B|`$.
+Apply the [rectangle counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/b9062ae9a23d395e75abdb43e6ad4f248eabaf74/research/erdos-917-six-critical/PROOF.md#counting-lemma) between $`B,C`$. Each ordinary deletion there needs two private-color witnesses, both in $`S`$. Their neighborhoods in the respective parts use only colors $`0,1`$, so the deleted edge is a bridge in that rectangle. Another path would be odd and would alternate colors, although its ends agree. Each neighborhood family has rank at most $`|S|`$, so there are at most $`|S|(|B|+|C|)`$ ordinary edges. Adding $`O_\varepsilon(n)`$ exceptional ones still contradicts the stipulated degrees.

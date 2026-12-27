@@ -12,13 +12,15 @@ Consequently, with three parts of linear size and $`s=o(n)`$, the maximum defect
 
 [Proof, including the higher-color extension](PROOF.md) · [Finite check of the counting lemma](check_rank.py)
 
-## A three-quarter degree threshold
+## Three parts with unequal degree thresholds
 
-[The new three-part theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/THREE-QUARTERS.md) concerns any three linear-sized sets covering all but $`o(n)`$ vertices. For each $`\varepsilon>0`$, a positive proportion of the vertices of some part must miss at least a $`1/4-\varepsilon`$ fraction of one of the other parts. This strengthens the $`1/6-o(1)`$ bound on the maximum missing fraction for equal parts above.
+Take three linear-sized parts covering all but $`o(n)`$ vertices. Fix $`\varepsilon>0`$. The [stronger degree theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/THREE-QUARTERS.md) rules out the following combination for large orders. Every vertex in either other part sees a fraction at least $`3/4+\varepsilon`$ of the first part, and the corresponding fractions into the second and third parts are both at least $`2/3+\varepsilon`$.
 
-In a coloring after a cross edge is deleted, call a color private to a part if it occurs there and in neither other part. When all cross degrees have a fixed margin above three quarters of the opposite side, sampling bounds how many selected colorings can fail to provide private colors. In the remaining colorings an internal edge forces a large independent set in another part. Counting its witnesses leads to a contradiction.
+In a coloring after a cross edge is deleted, a private color occurs in just one of the three parts. A decision tree counts restrictions of the colorings without the requisite private colors. Each branch accounts for many new neighbors in a fixed part. Only linearly many deleted edges can be exceptional. An internal edge in the second or third part would then force a large independent set with too few witnesses in the first part and the exceptional set.
 
-A second reader checked the sampling estimate, the private-color and witness arguments, and the final application of the earlier counting lemma. A December 27 search for related bounds, including the sources cited below, found no prior result of this form. The exponent $`3/4`$ in Yu's work concerns the order of the defect, a different quantity.
+The [earlier sampling proof](https://github.com/1337isnot1337/solved-conjectures/blob/938688d149842d79eddec74c06e0d082ba853701/research/erdos-917-six-critical/THREE-QUARTERS.md) used a three-quarter threshold for all three parts. It already implies that for every $`\varepsilon>0`$ a positive proportion of the vertices of some part miss at least a $`1/4-\varepsilon`$ fraction of another. For equal parts this improves the $`1/6-o(1)`$ maximum-defect fraction above.
+
+Separate readers checked the sampling and decision tree proofs, including the exceptional cases and the final counting argument. A December 27 search for related bounds, including the sources cited below, found no prior result of this form. The exponent $`3/4`$ in Yu's work concerns the order of the defect, a different quantity.
 
 ## At the balanced threshold
 
@@ -28,7 +30,7 @@ The [second argument](THRESHOLD.md) applies to three disjoint sets of size $`t`$
 
 Suppose a cut into two parts $`A,B`$ misses $`M`$ cross edges. Put $`d=\lfloor\sqrt M\rfloor+1`$. If the smaller part has at least $`10d`$ vertices, then the number of internal edges on either side is at most $`9d`$ times its order. In particular for two linear parts and $`M=o(n^2)`$ we obtain $`e(G)=|A||B|+o(n^2)`$. No hypothesis on either induced graph is needed.
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/HARMONIC.md) propagates a proposed color change through a fixed bipartite subgraph. It uses a linear system on this subgraph to track an obstruction at any of the exceptional vertices. A second set of linear conditions deals with a light color that can vary from one deletion to another. The [finite check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/check_harmonic.py) uses rational row reduction.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/HARMONIC.md) propagates a proposed color change through a fixed bipartite subgraph. It uses a linear system on this subgraph to track an obstruction at any of the exceptional vertices. A second set of linear conditions deals with a light color that can vary from one deletion to another. The [finite check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/check_harmonic.py) uses rational row reduction. It passed on 256 bipartite graphs, 22,936 proper assignments, 80,533 possible conflicts with exceptional vertices and 63 two-color column splits.
 
 A second reader independently checked the proof, including the signs in the propagation, the choice of the bipartite subgraph, the witness counts and the dimension calculation. This check covered the written argument only. The result concerns one class of cuts and leaves the general edge asymptotic open.
 
