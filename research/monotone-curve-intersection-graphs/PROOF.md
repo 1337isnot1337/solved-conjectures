@@ -111,7 +111,7 @@ For the root everything is empty. Let $`v`$ be a child of $`u`$, and let $`\Pi_u
 
 Let $`\alpha\in P_A(v)`$. If $`H_v(\alpha)\cap N_v(\alpha)=\emptyset`$, let $`G_v(\alpha)=\emptyset`$. Otherwise let $`\beta^*`$ be the largest element of $`H_v(\alpha)\cap N_v(\alpha)`$, and let $`G_v(\alpha)`$ be the union of all blocks of $`\Pi'_v`$ up to and including the block $`Q`$ of $`\beta^*`$. We check (2.4) for $`v`$. The inclusion $`\supset`$ is clear. Let $`\beta\in G_v(\alpha)\cap N_v(\alpha)`$. If $`\beta\preceq\beta^*`$, then $`\beta\in H_v(\alpha)`$, a down-set. If $`\beta\succ\beta^*`$, then $`\beta\in Q`$, so $`Q`$ is not a single element and lies in a block $`Q'`$ of $`\Pi_u`$. Now $`\beta,\beta^*\in N_v(\alpha)\setminus C_B(v)`$. So $`e_u(\alpha)=v`$ and $`\beta,\beta^*\in N_u(\alpha)`$. By (2.2), $`H_u(\alpha)`$ and $`H_v(\alpha)`$ agree on $`S_B(u)`$. By (2.4) for $`u`$ we get $`\beta^*\in G_u(\alpha)`$, hence $`Q'\subset G_u(\alpha)`$ and $`\beta\in G_u(\alpha)\cap N_u(\alpha)\subset H_u(\alpha)\subset H_v(\alpha)`$.
 
-Let $`\Pi_v`$ arise from $`\Pi'_v`$ by joining neighbouring blocks that are not separated by any of the sets $`G_v(\alpha)`$, $`\alpha\in P_A(v)`$. It has at most $`|P_A(v)|+1`$ blocks. Given $`\Pi_u`$, it costs one bit for each block of $`\Pi'_v`$, at most $`|\Pi_u|+2|C_B(v)|\le2|u|+1`$ bits.
+Let $`\Pi_v`$ arise from $`\Pi'_v`$ by joining blocks that are neighbours in the chain $`S_B(v)`$ and are not separated by any of the sets $`G_v(\alpha)`$, $`\alpha\in P_A(v)`$. It has at most $`|P_A(v)|+1`$ blocks. Given $`\Pi_u`$, it costs one bit for each block of $`\Pi'_v`$, at most $`|\Pi_u|+2|C_B(v)|\le2|u|+1`$ bits.
 
 **(d) The sets (2.3).** Let $`w`$ be a leaf and $`\alpha\in P_A(w)`$. There is at most one such $`\alpha`$, and $`\Pi_w`$ has at most two blocks. So $`G_w(\alpha)`$ costs two bits, and (2.4) gives $`H_w(\alpha)\cap N_w(\alpha)`$.
 
@@ -157,7 +157,7 @@ For $`1\le i\le2n`$ let $`z_i`$ be the end point with number $`i`$ and $`y_i`$ i
 
 For the root all is empty. Let $`v`$ be a child of $`u`$.
 
-*Reduction.* Let $`\delta_1\lt_u\delta_2\lt_u\cdots`$ be one of the chains of $`T_u`$. For $`i\in v`$ the elements below $`z_i`$ form an initial segment. Cut the chain between $`\delta_a`$ and $`\delta_{a+1}`$ if for some $`i\in v`$ the first is below $`z_i`$ and the second is not. Keep the first element of each of the resulting pieces and drop the others. The cuts cost one bit for each element of $`T_u`$. At most $`|v|+1`$ elements of each chain are kept.
+*Reduction.* Let $`\delta_1\lt_u\delta_2\lt_u\cdots`$ be one of the chains of $`T_u`$. For $`i\in v`$ with $`i\le2n`$ the elements below $`z_i`$ form an initial segment. Cut the chain between $`\delta_a`$ and $`\delta_{a+1}`$ if for some $`i\in v`$ with $`i\le2n`$ the first is below $`z_i`$ and the second is not. Keep the first element of each of the resulting pieces and drop the others. The cuts cost one bit for each element of $`T_u`$. At most $`|v|+1`$ elements of each chain are kept.
 
 *New curves.* Let $`T_v`$ consist of the kept elements and of $`C(v)`$. Its chains are the remainders of the chains of $`T_u`$ and the chains of $`C(v)`$ from Lemma 2. The map $`\rho_v`$ is the identity on $`C(v)`$. For $`\delta\in S(u)`$ let $`\rho_v(\delta)`$ be the kept element of the piece containing $`\rho_u(\delta)`$. Then (3.1) holds for $`v`$.
 

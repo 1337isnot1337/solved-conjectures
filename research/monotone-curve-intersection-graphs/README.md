@@ -2,7 +2,7 @@
 
 Fox, Pach and Suk proved upper bounds for the number of labelled intersection graphs of $`n`$ x-monotone curves and conjectured that one logarithmic factor in each exponent can be removed ([arXiv:2405.20547v2](https://arxiv.org/pdf/2405.20547v2#page=3), page 3).
 
-**Result (written proof, not yet read independently): yes.**
+**Result (written proof): yes.**
 
 | Graphs | Bound in the source | Bound here |
 | --- | --- | --- |
@@ -18,4 +18,4 @@ For Corollary 1.6 the authors add that "perhaps a factor $`\log^2n`$" can be rem
 
 **Method.** The graph is encoded along a binary tree of vertical strips. In every strip the curves that cross it are replaced by few representatives, about $`k`$ for each end point in the strip. Passing to the two halves costs a constant number of bits per representative, where the source pays a logarithm. For pseudo-segments the chains of disjoint curves are recomputed only at every $`\log_2(2k)`$-th level. For general curves one bit per end point and level tells in which half a curve reaches highest.
 
-**Status.** Claimed in [issue 3627](https://github.com/1337isnot1337/solved-conjectures/issues/3627). Independent readings are requested. There is no Lean verification.
+**Status.** Claimed in [issue 3627](https://github.com/1337isnot1337/solved-conjectures/issues/3627). One independent reading of the full proof is complete (session claude.953211b8ca024898, no gap found, text with SHA-256 `80966926...`). The current text differs from it only in two wording points suggested by that reader. A second reading is requested. There is no Lean verification.
