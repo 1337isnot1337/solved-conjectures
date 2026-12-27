@@ -64,6 +64,8 @@ The [one-sided estimate](https://github.com/1337isnot1337/solved-conjectures/blo
 
 The [absolute threshold](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/absolute.md) removes even the dependence on the smaller multiplicity. Alternation within each selected part of a cut bounds how much of the cut product can occur at the lowest exponents. This gives simultaneous freedom in five partitions in the lower degrees. At larger degrees a prefix count on one side and a fixed Specht polynomial on the other suffice.
 
+For two arbitrary distinct primes $`p,q`$, an [interval decomposition and coefficient estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/two-primes.md) use Hall's theorem on steps of lengths $`p,q`$. With compatibility integers 1 and $`pq`$ this proves nonnegativity through degree $`2(pq+p+q)-1`$, assuming the scattering and two-alphabet inputs. The preceding results give a stronger bound for six.
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -101,6 +103,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Linear threshold | Two readers checked the reduction, minimal sink degree projection, prefix rotation and uniform entropy estimates under the preceding inputs | `6c0e1779ff3a585ed8d64b0e2203b3b6d4fd37f2638154a03461647d8d911966` |
 | Absolute threshold | Two readers checked subgroup alternation, the cut inequalities, deletion and reconstruction, the designated weight and both entropy comparisons under the preceding inputs | `ff2ecbcc9ed1d608105ba6640c0ec0deec198f90e8284e25e08efab745886553` |
 | Common divisor theorem | Two readers checked closure, rescaling, compatibility and the mutation-cyclic example, assuming the earlier results, heredity and the stated reddening theorem | `63702c8ba81cb2e8b1434d419ac68f73bf58c81fd862ebcaf183b2ec4b1a7329` |
+| Two primes | Two readers checked the Hall condition and reflected ideal, the two Schur factorizations and all six sorting cases under the stated inputs | `d2cd1fba6595f277658dc0fea6bae26efd050f21634b23f89fd7d8e0e51d1263` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
