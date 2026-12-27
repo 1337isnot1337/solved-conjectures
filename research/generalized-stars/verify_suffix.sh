@@ -23,16 +23,19 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarFourLocal StarFour StarSevenOverlap StarSevenTight StarSevenBlock
          StarSevenDefs StarSevenGrouping StarSevenIncidence StarSevenNine StarSevenPattern
          StarSevenCubic StarSevenBound StarShadowTransfer StarSeven StarSevenExample
-         StarExceptionalPairs StarGoodBlocks)
+         StarExceptionalPairs StarGoodBlocks
+         StarStrictLYM StarKKShadow StarKKEquality StarKKNext StarVertexDegree
+         StarVertexMaximum StarVertexExtend StarVertexPeel StarVertexRecurrence
+         StarVertexGround StarVertexTest)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
-    lean -j1 -M2200 -DwarningAsError=true -o "$module.olean" "$module.lean"
+    lean -j1 -M2500 -DwarningAsError=true -o "$module.olean" "$module.lean"
 done
-lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M2950 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
 import StarMaxima
@@ -47,6 +50,7 @@ import StarHostRankSharp
 import StarHostRankWidth
 import StarGoodBlocks
 import StarShadowTransfer
+import StarVertexTest
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -703,6 +707,41 @@ example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
       ∃ E, SevenPattern univ E ∧ E.biUnion (powersetCard 3) ⊆ H :=
   triple_four_seven_iff degree
 
+example {A : Type*} [DecidableEq A] {F : Finset (Finset A)} {m t u : ℕ}
+    (pos : 1 ≤ u) (gap : u < m) (fit : m ≤ t) :
+    (Uniform F m ∧ (F.biUnion (powersetCard u)).card = t.choose u ∧ F.card = t.choose m) ↔
+      ∃ X : Finset A, X.card = t ∧ F = powersetCard m X :=
+  kk_iff pos gap fit
+
+example {A : Type*} [DecidableEq A] {F : Finset (Finset A)} {m t u : ℕ}
+    (pos : 1 ≤ u) (gap : u < m) (fit : m ≤ t) (unif : Uniform F m)
+    (large : t.choose m < F.card) :
+    t.choose u + (m-1).choose (u-1) ≤ (F.biUnion (powersetCard u)).card :=
+  kk_next pos gap fit unif large
+
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)} {V : Finset A}
+    {j r t : ℕ} (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ t.choose j)
+    (low : 1 ≤ j) (high : j+1 < r) (fit : r ≤ t+1) (inside : ∀ T ∈ H, T ⊆ V)
+    (many : V.card * t.choose (r-1) < (cliques H j r).card * r + V.card) :
+    ∃ X ⊆ V, X.card = t+1 ∧ X.powersetCard (j+1) ⊆ H ∧
+      (∀ T ∈ H, ¬Disjoint T X → T ⊆ X) ∧
+      ∀ F ∈ cliques H j r, ¬Disjoint F X → F ⊆ X :=
+  vertex_forced_block degree low high fit inside many
+
+example {j t r : ℕ} {n : ℕ} (low : 1 ≤ j) (high : j+1 < r) (fit : r ≤ t+1)
+    (big : vertexCutoff t r (n % (t+1)) < n + (t+1)) :
+    vertexOpt (n+(t+1)) j r (t.choose j) =
+      vertexOpt n j r (t.choose j) + (t+1).choose r :=
+  vertexOpt_step low high fit big
+
+example {j t r : ℕ} (low : 1 ≤ j) (high : j+1 < r) (fit : r ≤ t+1) :
+    (∀ n, vertexOpt n j r (t.choose j) = rounded n (t+1) r) ↔
+    (∀ b < t+1, vertexOpt (vertexTest t r b) j r (t.choose j) =
+      rounded (vertexTest t r b) (t+1) r) :=
+  vertexOpt_iff low high fit
+
+example : (List.range 6).map (vertexTest 5 4) = [0, 1, 14, 21, 28, 23] := by decide
+
 open Lean
 run_cmd do
   for name in [
@@ -815,6 +854,18 @@ run_cmd do
       ``Stars.cliques_short_of_range, ``Stars.shortLinks_iff_clique_subfamily,
       ``Stars.clique_threshold_iff, ``Stars.clique_linkMaximum_isGreatest,
       ``Stars.cliques_eq_of_optimal_shadow, ``Stars.clique_linkMaximum_iff,
+      ``Stars.strict_lym, ``Stars.KK.complete_shadow, ``Stars.KK.split_card,
+      ``Stars.KK.split_shadow, ``Stars.KK.link_uniform, ``Stars.KK.on_layer,
+      ``Stars.KK.over_layer, ``Stars.kk_eq, ``Stars.KK.relabel,
+      ``Stars.kk_eq_on, ``Stars.kk_bound, ``Stars.kk_iff,
+      ``Stars.kk_next, ``Stars.kk_bound_of_lt_next, ``Stars.clique_codegree,
+      ``Stars.clique_codegree_next, ``Stars.clique_link_complete, ``Stars.clique_codegree_block,
+      ``Stars.clique_vertex_degree, ``Stars.clique_vertex_degree_next, ``Stars.clique_vertex_block,
+      ``Stars.vertexMax_spec, ``Stars.vertexMax_congr, ``Stars.vertexMax_extend,
+      ``Stars.vertexMax_rounded, ``Stars.vertex_forced_block, ``Stars.vertexMax_peel,
+      ``Stars.vertexMax_recurrence, ``Stars.vertexMax_residue_iff, ``Stars.vertexMax_residue_single,
+      ``Stars.vertexMax_card, ``Stars.vertexMax_ground, ``Stars.vertexTest_spec,
+      ``Stars.vertexOpt_step, ``Stars.vertexOpt_residue, ``Stars.vertexOpt_iff,
       ``Stars.direct_upper, ``Stars.direct_bounds, ``Stars.direct_any] do
     let axs ← collectAxioms name
     for ax in axs do
