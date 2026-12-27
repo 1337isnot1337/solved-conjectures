@@ -92,3 +92,42 @@ citation lookups. Some DataCite queries timed out, and the Hexagon and
 Palomar APIs denied direct access, so coverage there depended on web
 indexing. No equivalent theorem surfaced. The search cannot establish
 priority.
+
+## The companion estimates, 27 December 2026
+
+The [reachability argument](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md)
+bounds the number of possible images under conjugation separately at
+each vertex. Its [review](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md#review)
+checks how randomizing the starts and transporting the walks back
+preserves the conditional laws. The reduction to commuting probability
+then yields the class-count bound. Both use the information-to-mixing
+step in the orbit argument.
+
+The [orbit entropy calculation](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/orbit-entropy.md)
+limits abelian symmetry. Its [review](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/orbit-entropy.md#internal-review-and-limits)
+covers nonfree actions and the matching construction.
+The [separation example](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/abelian-obstruction.md)
+compares the nonabelian criterion with every abelian automorphism
+group on the same graphs. A [separate review](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/abelian-obstruction.md#review)
+checked the expansion proof and the graph-theoretic identification of
+the fibers, which the full automorphism group must permute.
+
+The comparison above was extended to searches for commuting probability,
+numbers of conjugacy classes, varentropy, Cayley expanders, extraspecial
+groups and abelian automorphism orbits.
+[Detomi and Shumyatsky](https://arxiv.org/abs/2102.06983) derive
+structural consequences of a fixed positive lower bound on commuting
+probability. Our cutoff application allows that probability to tend to
+zero at a subpolynomial rate. [Concentration of information on discrete groups](https://arxiv.org/abs/2409.16869)
+requires a conjugacy-invariant jump measure for its tensorization
+theorem. [Cutoff for random Cayley graphs of nilpotent groups](https://arxiv.org/abs/2403.12355)
+studies random generating sets of growing size and groups of bounded
+rank and nilpotency class.
+
+Using semidirect products to construct expanding Cayley graphs goes
+back at least to [Alon, Lubotzky and Wigderson](https://www.math.tau.ac.il/~nogaa/PDFS/alwproc1.pdf#page=1).
+The question addressed by the separation example is how small the
+orbit entropy can be for any abelian subgroup of the full automorphism
+group. The search found no matching cutoff or separation statement.
+These were bounded comparisons and internal reviews. There is no
+priority claim, external refereeing or Lean proof.

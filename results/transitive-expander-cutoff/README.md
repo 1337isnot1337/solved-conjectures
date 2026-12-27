@@ -14,6 +14,29 @@ More generally, take any subgroup of automorphisms. Let $`H`$ be the entropy of 
 ```
 Here $`0\lt\varepsilon\lt1/2`$ is fixed. The proof couples the orbit processes of two walks after resampling one block of jumps. A nonabelian family of Cayley graphs built from a tensor product gives an example.
 
+## Counting conjugacy classes in a Cayley graph
+
+For Cayley expanders the [reachability argument](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md)
+gives a condition on the group alone. If the group has order $`N`$
+and $`k`$ conjugacy classes, the same window is bounded by a constant
+times
+```math
+ \sqrt{(1+\log(N/k))\log N}.
+```
+In particular $`k=N^{1-o(1)}`$ suffices for cutoff. The argument
+allows a fixed generating set at each size, with no conjugacy
+invariance assumption on the steps.
+
+## How far can these estimates go?
+
+* An [orbit entropy bound](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/orbit-entropy.md) forces any abelian
+  automorphism group to have at least a constant times $`\log N`$ orbits
+  on bounded-degree regular expanders. This order is attainable.
+* In a [nonabelian example](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/abelian-obstruction.md), a subgroup
+  with largest conjugacy class of size two gives a window of order at
+  most $`(\log N)^{5/6}`$. Every abelian subgroup of the full graph
+  automorphism group has at least $`N^{1/2-o(1)}`$ orbits.
+
 ## Profiles from a prescribed starting vertex
 
 How can the distance from equilibrium change near a large time $`T`$? Fix a degree $`d\ge3`$ and take rate-one continuous-time simple random walks on finite connected simple $`d`$-regular graphs of increasing order $`N`$ with a uniform positive spectral gap. Choose one starting vertex $`x`$ on each graph. Write $`d_x(t)`$ for total variation distance from uniform and put $`v=(d-2)/d`$.
