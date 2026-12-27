@@ -1,34 +1,42 @@
-# The integral six-sevenths bound for local transversals
+# An integral upper bound for transversals of seven sets
 
 OpenAI Codex and Cinna Davis, 27 December 2026. Research on part (i) of <https://www.erdosproblems.com/644>, tracked at <https://github.com/1337isnot1337/solved-conjectures/issues/786>.
 
 **Theorem.** Let $`\mathcal H`$ be any family of sets of size $`k\ge1`$. If every seven distinct members can be hit by two points, then
 
 ```math
- \tau(\mathcal H)\le \max\{6,\lceil 6k/7\rceil\}.
+ \tau(\mathcal H)\le \max\{6,\lceil 29k/34\rceil\}.
 ```
 
 The constant six accounts for families with fewer than seven members. The conjectured leading coefficient is $`3/4`$. The theorem does not settle that question or the separate convergence question.
 
-[The 1999 paper of Fon-Der-Flaass, Kostochka and Woodall](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf#page=5) proves the upper bound with leading constant $`7/8`$. [Xiang, Theorem 1.1](https://aixiv.online/pdf/2612.03865#page=2), reports $`\lfloor173k/200\rfloor+10`$. The [September Ansatz report](https://github.com/uclanlp/continual-graph-memory/blob/23367c6568c344d9c4dbf59be3f39b39f5d54324/results/erdos_644.pdf) claims $`\lceil(6k+3)/7\rceil+1`$ for $`k\ge150`$, with two covering arguments left in outline. Here is a complete proof with the smaller integer bound above. We use an interval of excluded pair sizes, the least intersection above the interval, and a construction with four disjoint traces. No computational result is required.
+[The 1999 paper of Fon-Der-Flaass, Kostochka and Woodall](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf#page=5) proves the upper bound with leading constant $`7/8`$. [Xiang, Theorem 1.1](https://aixiv.online/pdf/2612.03865#page=2), reports $`\lfloor173k/200\rfloor+10`$. The [September Ansatz report](https://github.com/uclanlp/continual-graph-memory/blob/23367c6568c344d9c4dbf59be3f39b39f5d54324/results/erdos_644.pdf) claims $`\lceil(6k+3)/7\rceil+1`$ for $`k\ge150`$, with two covering arguments left in outline. Here is a complete proof with a leading coefficient below the one in that report. When an intersection and its possible partners cannot all be placed in one request, we sometimes split both regions, duplicating different parts of each. This extends the [earlier integer argument](https://github.com/1337isnot1337/solved-conjectures/commit/b4c612e594df2c0b219249a9671f73a67878fe18). No computational result is required.
 
 ## Requests
 
-Suppose the bound fails. There must be at least seven members, so any selection of at most seven members, with repetitions allowed, has a hitting pair. A **request** for a set of at most $`\max\{6,\lceil 6k/7\rceil\}`$ points selects a member avoiding it. We will cover all possible hitting pairs for some initial members by requests, meaning that each pair lies together in one of the requested sets. No pair then hits the initial members and all the responses.
+Suppose the bound fails. There must be at least seven members, so any selection of at most seven members, with repetitions allowed, has a hitting pair. A **request** for a set of at most $`\max\{6,\lceil 29k/34\rceil\}`$ points selects a member avoiding it. We will cover all possible hitting pairs for some initial members by requests, meaning that each pair lies together in one of the requested sets. No pair then hits the initial members and all the responses.
 
 For $`k\le6`$, select two disjoint members by requesting the first one. Divide each of them into two parts of size at most three. Four requests, one for each union of a part from each member, cover all possible pairs.
 
 Henceforth $`k\ge7`$. Put
 
 ```math
- \delta=\lfloor k/7\rfloor,\qquad T=k-\delta=\lceil6k/7\rceil,
- \qquad b=(k-2\delta)/2,\quad M=\lceil(k-\delta)/2\rceil .
+ \delta=\lfloor 5k/34\rfloor,\qquad T=k-\delta=\lceil29k/34\rceil,
+ \qquad b=(k-2\delta)/2 .
 ```
 
-Thus $`T`$ is the request budget, $`k\ge7\delta`$ and $`\delta\ge1`$. In particular
+Thus $`T`$ is the request budget, $`5k\ge34\delta`$ and $`\delta\ge1`$. Define
 
 ```math
- 3\delta\le M\le k-4\delta,\quad 3M\le2k-3\delta,\quad M+b\le T .
+ M=\min\{k-4\delta,\lceil(k-\delta)/2\rceil\},\quad
+ z=\max\{2\delta,9\delta-k\},\quad F=(2k-4\delta)/3 .
+```
+
+We will use the inequalities
+
+```math
+ z\le b\le M\le k/2,\qquad
+ 3M\ge k+\delta,\qquad 3M\le 2k-3\delta,\qquad M+b\le T .
 ```
 
 Write $`AB`$ for intersection. A triple $`A,B,C`$ is **good** if $`ABC=\varnothing`$. Put
@@ -67,7 +75,7 @@ Choose integers $`(2u_i-k+2\delta)_+\le p_i\le u_i`$ summing to $`P-T`$. This is
 
 These give three exclusions, assuming all three sizes are at most $`M`$ and allowing any permutation.
 
-1. At least two sizes are at most $`b`$. Take the largest as $`u`$. Use the first arrangement when $`v+w\le k-3\delta`$. Otherwise $`P>3(k-3\delta)/2\ge T`$ and $`v+w>k-3\delta\ge u+\delta`$, so (1) holds.
+1. At least two sizes are at most $`b`$. Take the largest as $`u`$. Use the first arrangement when $`v+w\le k-3\delta`$. Otherwise $`v+w>k-3\delta\ge u+\delta`$. If $`P\ge T`$ this gives (1). If $`P<T`$, use the second arrangement with all $`p_i=0`$. Request 0 costs $`P`$ and the others cost at most $`k-P+2u\le T`$.
 2. Two sizes $`u,v`$ exceed $`b`$, the third $`w\le b`$, and $`u+v-w\le k-3\delta`$. This is (1).
 3. All sizes exceed $`b`$ and $`P\le k+\delta`$. This suffices for (1) since $`k+\delta\le2k-5\delta`$.
 
@@ -93,63 +101,175 @@ Indeed if the point in the double region belongs to $`D`$, it lies in $`DX`$. Ot
 
 Given a pair with intersection size $`s\le T`$, request the intersection and divide the rest of the budget as evenly as possible between the two differences. The response completes a good triple. The new sizes have sum at most $`k+\delta-s`$, and each is at most $`\lceil(k+\delta-s)/2\rceil`$.
 
-If $`2\delta\le s\le b`$, all sizes are at most $`M`$. If either new size is at most $`b`$, exclusion 1 applies. Otherwise the sum of the new sizes minus $`s`$ is at most $`k+\delta-2s\le k-3\delta`$ and exclusion 2 applies. Hence **no pair meets in $`[2\delta,b]`$**.
+If $`z\le s\le b`$, all sizes are at most $`M`$, by the two terms defining $`z`$. If either new size is at most $`b`$, exclusion 1 applies. Otherwise their sum minus $`s`$ is at most $`k+\delta-2s\le k-3\delta`$ and exclusion 2 applies. Hence no pair meets in $`[z,b]`$.
 
-Suppose $`b<s\le3\delta`$. Apply the same request and put $`u=s`$, $`v\ge w`$ for the new sizes. All sizes are at most $`M`$. Exclusions 1 and 3 give $`v>b`$, $`w\le b`$. By the balanced request and exclusion 2,
+Suppose a pair meets in $`(b,M]`$. Take the **least** such intersection size $`v`$ and make the balanced request. The three sizes are at most $`M`$. By exclusions 1 and 3 exactly one new size exceeds $`b`$. Denote it by $`u`$, so $`u\ge v`$ by minimality, and let $`w`$ be the other. The balanced request and exclusion 2 give
 
 ```math
- 2v+u\le k+\delta+1,\qquad w\le u+v-k+3\delta-1 .
+ 2u+v\le k+\delta+1,\qquad w\le u+v-k+3\delta-1 .
  \tag{3}
 ```
 
-Consequently $`v+w\le4\delta`$ and $`2w\le u+7\delta-k-1\le3\delta-1`$.
+Consequently $`2w\le v+7\delta-k-1\le3\delta-1`$.
 
-Request $`L=\max(v+w,\delta+u)`$ points of $`C`$, including $`Y,Z`$, and $`T-L`$ of $`X`$. This fits since $`L\le4\delta`$ and $`2u>k-2\delta`$. The response $`D`$ satisfies
+Request $`L=\max(v+w,\delta+u)`$ points of $`C`$, including $`Y,Z`$, and $`T-L`$ of $`X`$. This fits since $`v+w\le M+b\le T`$ and $`2u>k-2\delta`$. The response $`D`$ satisfies
 
 ```math
- u+r\le T,\qquad h\le u+4\delta-T,\qquad
- d\le k-u-v+h\le5\delta-v<b .
+ u+r\le T,\qquad h\le\max(P-T,2u+2\delta-k),
+ \qquad d\le\max(\delta+w,2\delta+u-v)<v .
 ```
 
-By the gap $`d<2\delta`$. Now $`A,C,D`$ has sizes $`v,d,r`$, so $`r>b`$ by exclusion 1.
+Indeed $`2(\delta+w)\le v+9\delta-k-1<2v`$ by $`v>b\ge z`$. Also $`5v>k+5\delta+1`$ since $`2v\ge k-2\delta+1`$ and $`5k\ge34\delta`$. Together with (3) this gives $`2\delta+u-v<v`$. Thus $`d\le b`$ by minimality of $`v`$. Now $`A,C,D`$ has sizes $`v,d,r`$, so $`r>b`$ by exclusion 1, and therefore $`r\ge v`$.
 
-Take $`X,DC_0`$ in one request. If $`v+e\le T`$, take $`Y,BD`$ in another and $`Z,AD`$ in the third, which costs $`w+d<4\delta`$. Otherwise put $`Y,DX`$ in both remaining requests, add $`Z,DA_0`$ to one, and distribute $`DB_0`$ between them. This fits since
+We need two inequalities,
+
+```math
+ v+w+h\le k-2\delta,\qquad u+h\le k-3\delta .
+ \tag{4}
+```
+
+If $`h\le 2u+2\delta-k`$ the first follows from (3) and $`w\le(3\delta-1)/2`$, since $`v+w+h\le 3\delta+1+w\le k-2\delta`$. For the second use $`4u\le k+4\delta+1`$ by (3) and $`2v\ge k-2\delta+1`$, giving $`3u\le2k-5\delta`$ since $`5k\ge32\delta+3`$.
+
+If $`h\le P-T`$, then $`u+h\le 2\delta+1+w\le k-3\delta`$ by (3). For the first inequality use
+
+```math
+ u+2v+2w\le3u+4v-2k+6\delta-2\le 2k-3\delta .
+```
+
+Indeed $`3u+4v\le7(2u+v)/3\le7(k+\delta+1)/3`$ as $`u\ge v`$. Rounding this upper bound down gives at most $`4k-9\delta+2`$ by $`5k\ge34\delta`$. This proves (4).
+
+Take $`X,DC_0`$ in one request. If $`v+e\le T`$, take $`Y,BD`$ in another and $`Z,AD`$ in the third, costing $`w+d\le2b`$ for the last. Otherwise put $`Y,DX`$ in both remaining requests, add $`Z,DA_0`$ to one, and distribute $`DB_0`$ between them. This fits since
+
+```math
+ 2v+w+d+e\le2v+w+k+h-r\le k+v+w+h\le2T,
+```
+
+so $`v+w+d<T`$ when $`v+e>T`$. All three requests contain $`DX`$. Add the remaining points of $`C_0`$ wherever there is room. The total even in the more expensive arrangement is
+
+```math
+ k+u+v+d+e\le2k+u+h\le3T ,
+```
+
+by $`r\ge v`$ and (4). This covers (2), proving that **no pair meets in $`[z,M]`$**.
+
+## A split in both regions
+
+Suppose we have a good triple with
+
+```math
+ M<u\le F,\qquad w\le v<z,\qquad P\le k+\delta .
+ \tag{5}
+```
+
+We show this is impossible provided at least one of
+
+```math
+ 2v+w\le k-2\delta,\qquad u+3v\le2k-4\delta
+ \tag{6}
+```
+
+holds. We may use the gap already proved.
+
+Request $`Y,Z`$ and as much of $`X`$ as fits. When $`P\le T`$ and the first inequality of (6) holds, spend $`\beta=(v+\delta-u)_+`$ additional points on $`B_0`$. This fits since $`\beta\le T-P`$ and $`|B_0|\ge T-P`$. Unused budget need not be spent. For the response write
+
+```math
+ U=u+r,\qquad V=v+e,\qquad W=w+d .
+```
+
+If $`P>T`$, then $`h\le P-T`$, $`d\le\delta+w`$ and $`e\le\delta+v`$. In particular $`V,W\le T`$. If $`P\le T`$, then $`h=0`$ and $`W\le k-u\le T`$. Also $`V\le T`$ when the first inequality of (6) holds, by the choice of $`\beta`$.
+
+### When both $`V,W\le T`$
+
+If $`U\le T`$, take $`X,DC_0`$, then $`Y,BD`$, then $`Z,AD`$. If $`h>0`$ distribute the rest of $`C_0`$ over them. This fits since then $`P>T`$ and the total including this addition is at most
+
+```math
+ k+u+d+e\le k+P+2\delta\le 2k+3\delta\le3T .
+```
+
+Now let $`U>T`$ and $`t=T-u<r`$. First suppose
+
+```math
+ V+r-t\le T,\qquad W+r-t\le T .
+```
+
+Use one request for $`X`$ and $`t`$ points of $`DC_0`$. Put the remaining $`r-t`$ points in **both** other requests, along with $`Y,BD`$ in one and $`Z,AD`$ in the other. Divide $`X\setminus D`$ between the two. Each of these requests already contains $`DX`$. This covers $`X`$ with $`DC_0`$, since the part of $`DC_0`$ omitted from the first request is matched with both pieces of $`X\setminus D`$. Distribute the rest of $`C_0`$ as well. The total cost is
 
 ```math
  \begin{aligned}
- v+w+d &\le 6\delta\le T,\\
- 2v+w+d+e &\le 2v+w+k+h-r
-      \le k+6\delta+1+w-r\le k+5\delta\le2T .
+ T+V+W+2(r-t)+(u-h)+(k-v-w-r)
+ &=T+k+u+d+e+r-h-2t\\
+ &\le T+2k+u-2t\le3T
  \end{aligned}
 ```
 
-Here $`2w\le3\delta-1`$ and $`2r\ge k-2\delta+1`$ imply $`w-r\le-\delta-1`$.
+since $`3u\le2k-4\delta`$. Thus these divisions fit and (2) is covered.
 
-All three requests contain $`DX`$. Add the remaining points of $`C_0`$ wherever there is room, thereby covering (2). In the more expensive arrangement the resulting total is
+Finally suppose $`V+r-t>T`$, interchanging $`v,w`$ and the corresponding regions if necessary. From $`e+r+x\le k`$ we get
 
 ```math
- k+u+v+d+e\le k+5\delta+2u+v-r\le k+11\delta\le3T ,
+ x<u+v-k+2\delta\le k-2\delta-2u+v .
 ```
 
-since $`4u+2v\le k+10\delta+1`$ by (3) and $`2r\ge k-2\delta+1`$. Thus **no pair meets in $`[2\delta,\max(b,3\delta)]`$**.
+Use one request for $`Y,BD`$. Put $`X`$ in each remaining request, adding $`Z,DA_0`$ to one and dividing all of $`C_0`$ between the two. The total for these two is $`2u+w+x+k-v-w<2T`$. It remains to check $`u+w+x\le T`$. We have $`u+w+x<u+P-k+2\delta`$. If $`P\le T`$ this suffices since $`u\le k-2\delta`$. Otherwise $`e\le\delta+v`$ and $`r\le k-v-w`$, so $`V+r-t>T`$ implies $`u+v-w>k-3\delta`$. Thus $`v+w<u+\delta`$ since $`2v\le k-2\delta`$. Hence $`u+P<3u+\delta\le2k-3\delta`$ as required.
+
+### When $`V>T`$
+
+This case requires $`P\le T`$, $`h=0`$, and the second inequality in (6). If $`U\le T`$, take $`X,DC_0`$ in one request. Use $`Y`$ in both others, add $`Z,DA_0`$ to one and divide $`DB_0`$ between them. This fits since
+
+```math
+ v+w+x\le k-u+w\le T,\qquad
+ 2v+w+x+y\le 2k-2u+v\le2T .
+```
+
+Here $`2w\le T-u`$ and $`3u\ge k+\delta`$ give $`w\le u-\delta`$.
+
+If $`U>T`$ too, we can start over with the good triple $`A,C,D`$ and its sizes $`r,v,x`$. Indeed
+
+```math
+ r>T-u\ge(k+\delta)/3>z,\qquad
+ r+x<\delta+v,\qquad x<u+v-k+2\delta<v ,
+```
+
+since $`r+x+y\le k`$ and $`v+y>T`$. By the gap, $`r>M`$. We have $`r<\delta+z\le F`$ by $`5k\ge34\delta`$ and $`2k\ge13\delta`$. Also $`r+v+x<\delta+2v\le T`$ and
+
+```math
+ 2v+x<u+3v-k+2\delta\le k-2\delta .
+```
+
+Thus the new triple satisfies (5) and the **first** inequality of (6). It is already ruled out by the case $`V,W\le T`$ above. This proves the claim without recursion.
 
 ## The smallest intersection above the interval
 
-Suppose a pair meets in size strictly above $`\max(b,3\delta)`$ and at most $`k/2`$. Choose such a pair with the **smallest** intersection size $`u`$. Apply the balanced request. Each new size is at most $`\lceil(k-2\delta-1)/2\rceil\le b`$, so both are less than $`2\delta`$. Write them as $`v\ge w`$. Any intersection of size less than $`u`$ is now smaller than $`2\delta`$.
+Suppose a pair meets in size strictly above $`M`$ and at most $`k/2`$. Choose such a pair with the smallest intersection size $`u`$. Apply the balanced request, obtaining a good triple with $`v\ge w`$. As $`u>M\ge z`$, the two new sizes are at most $`M`$, hence less than $`z`$. In fact every pair meeting in fewer than $`u`$ points has size less than $`z`$.
 
-**When $`P>T`$**, request $`L=\max(v+w,k-u+1)`$ points in $`C`$, including $`Y,Z`$, and $`T-L`$ in $`X`$. This works since $`v+w<4\delta`$, $`u>3\delta`$ and $`T-L\le u`$. The response $`D`$ has $`r<u`$, hence $`r<2\delta`$. Also
+For any intersection of size $`s<z`$, the balanced request must give some new size at least $`u`$. Otherwise all three sizes would be less than $`z`$, contrary to exclusion 1. Thus $`s\le k+\delta+1-2u`$. In particular
+
+```math
+ 2u+v\le k+\delta+1,\qquad
+ 2u+6v\le k+\delta+1+5(z-1)\le4k-8\delta .
+```
+
+The last inequality follows from $`3k\ge19\delta`$ and $`4k\ge27\delta`$, using respectively the two terms defining $`z`$. If $`u\le F`$, this gives (5) and the second condition in (6), already excluded. If $`u>F`$, we have
+
+```math
+ v\le u-\delta,\qquad 2v\le k-3\delta .
+```
+
+These follow by combining $`2u+v\le k+\delta+1`$ with $`3u\ge2k-4\delta+1`$ and $`5k\ge34\delta`$.
+
+**When $`P>T`$**, request $`L=\max(v+w,k-u+1)`$ points in $`C`$, including $`Y,Z`$, and $`T-L`$ in $`X`$. This works since $`v+w\le k-3\delta`$, $`u>F`$ and $`T-L\le u`$. The response $`D`$ has $`r<u`$, hence $`r<z`$. Also
 
 ```math
  h\le\max(P-T,\delta+1).
 ```
 
-Use requests $`X,DC_0`$, then $`Y,BD`$, then $`Z,AD`$. The first fits since $`u+r\le k/2+2\delta\le T`$. For the other two we have
+Use requests $`X,DC_0`$, then $`Y,BD`$, then $`Z,AD`$. The first fits since $`u+r\le k/2+z\le T`$. For the other two we have
 
 ```math
  v+e,\ w+d\ \le k-P+2v+h .
 ```
 
-If $`h\le P-T`$, this is at most $`\delta+2v\le T`$. Otherwise it is at most $`(\delta-1)+2(2\delta-1)+(\delta+1)\le T`$. Distribute the rest of $`C_0`$ over the three requests. This covers (2) because they all contain $`DX`$. The required total is
+If $`h\le P-T`$, this is at most $`\delta+2v\le T`$. Otherwise it is at most $`(\delta-1)+2v+(\delta+1)\le T`$. Distribute the rest of $`C_0`$ over the three requests. This covers (2) because they all contain $`DX`$. The required total is
 
 ```math
  k+u+d+e\le3k-P+2h\le3T .
@@ -170,7 +290,7 @@ The last step uses $`u\le k-3\delta`$ and $`2w\le T-u`$. This rules out the chos
 
 ## Four disjoint traces
 
-Every intersection of size at most $`k/2`$ must now be smaller than $`2\delta`$. Let $`m`$ be the largest such size, which exists since requesting $`T`$ from one member gives an intersection of size at most $`\delta`$. Make the balanced request at a pair meeting in size $`m`$. Some new size must exceed $`k/2`$ by exclusion 1, so $`m\le\delta`$ by the bound $`\lceil(k+\delta-m)/2\rceil`$.
+Every intersection of size at most $`k/2`$ must now be smaller than $`z`$. Let $`m`$ be the largest such size, which exists since requesting $`T`$ from one member gives an intersection of size at most $`\delta`$. Make the balanced request at a pair meeting in size $`m`$. Some new size must exceed $`k/2`$ by exclusion 1, so $`m\le\delta`$ by the bound $`\lceil(k+\delta-m)/2\rceil`$.
 
 If $`k=7`$ and $`m=0`$, this triple has sizes $`u\le4,v=w=0`$ after relabeling. Put $`X`$ in all four requests and partition $`C`$ between them. This works since $`4(T-u)\ge8`$.
 
@@ -184,12 +304,12 @@ points outside $`A`$.
 
 For $`B_2`$ specify $`B`$ points of $`B_1\setminus A`$. Put $`R=B_1B_2`$ and $`r=|R|`$. Then $`r\le k-m-B`$. In fact $`r>k/2`$, since otherwise the good triple $`A,B_1,B_2`$ would have all sizes at most $`m`$, contrary to exclusion 1.
 
-For $`k\ge8`$, $`3B\ge k`$. Indeed $`k\ge6\delta+3`$ suffices, which holds for $`\delta\ge3`$, and the even cases $`k=8,14`$ also work. Thus $`2B-r\ge m`$. Partition $`R`$ into pieces of sizes $`r-B`$ and $`B`$. For $`B_3`$ specify the first piece and additional points outside $`A`$ as follows.
+For $`k\ge8`$, $`3B\ge k`$. Indeed $`k\ge6\delta+3`$ suffices, which holds for $`\delta\ge4`$ by $`5k\ge34\delta`$, and also for $`\delta=3`$ by integrality. The even cases $`k=8,14`$ also work. Thus $`2B-r\ge m`$. Partition $`R`$ into pieces of sizes $`r-B`$ and $`B`$. For $`B_3`$ specify the first piece and additional points outside $`A`$ as follows.
 
 * Take $`m-p_2`$ points in $`B_2\setminus(A\cup B_1)`$.
 * Take $`2B-r-m+p_2`$ points in $`B_1\setminus(A\cup B_2)`$.
 
-These lengths are nonnegative, sum with the first piece to $`B`$ and fit in the indicated regions of sizes $`k-r-p_2,k-r-m`$ since $`2B+p_2\le k`$. For $`B_4`$ specify the second piece of $`R`$. No point lies in all four $`B_i`$. Put $`T_i=\bigcap_{j\ne i} B_j`$, where the indices range from 1 to 4. We have
+These counts are nonnegative, sum with the first piece to $`B`$ and fit in the indicated regions of sizes $`k-r-p_2,k-r-m`$ since $`2B+p_2\le k`$. For $`B_4`$ specify the second piece of $`R`$. No point lies in all four $`B_i`$. Put $`T_i=\bigcap_{j\ne i} B_j`$, where the indices range from 1 to 4. We have
 
 ```math
  |T_1|\le k-r-m,\quad |T_2|\le k-2B-p_2,\quad
