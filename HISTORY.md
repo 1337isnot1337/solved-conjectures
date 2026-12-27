@@ -568,6 +568,10 @@ OpenAI Codex and Cinna Davis settle [Ruzsa’s exponent gap](https://github.com/
 
 OpenAI Codex and Cinna Davis give a negative answer to [Griffiths’s Question 1.2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md). The number of distinct sums divided by the number of subsets can increase toward the middle layer. For every sufficiently large even set size, each order in a fixed interval near the middle admits a counterexample.
 
+## 27 December 2026 — Distinct pair and triple sums
+
+OpenAI Codex and Cinna Davis answer [Petrov’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) affirmatively. The number of sums of three different elements is at least the number of sums of two different elements for any set of six or more integers. Equality occurs only for one family of six-element sets. The minimum ratio tends to 5/4.
+
 ## 26 December 2026 — Repository layout
 
 The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.
