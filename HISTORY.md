@@ -86,6 +86,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Lean proof of the second-largest-terminal constant
+
+The [Lean corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term.lean) combines two results contributed by Jaaaayden in [PR 3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077) to obtain the leading term of Pantone–Bóna’s Conjecture 6.3. The differential-equation question is separate.
+
 ## 27 December 2026 — Pantone–Bóna asymptotics at length five
 
 In [PR 3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077), Jaaaayden contributed Lean proofs of the exact leading terms in Conjectures 6.1 and 6.2. A third proof compares the second-largest-terminal counts with increasing-pattern avoidance at every fixed length. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) gives the scope and credits.
