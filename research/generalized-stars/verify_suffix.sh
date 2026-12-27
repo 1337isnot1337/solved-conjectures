@@ -29,7 +29,9 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarExceptionalPairs StarGoodBlocks
          StarStrictLYM StarKKShadow StarKKEquality StarKKNext StarVertexDegree
          StarVertexMaximum StarVertexExtend StarVertexPeel StarVertexRecurrence
-         StarVertexGround StarVertexTest)
+         StarVertexGround StarVertexTest
+         StarTenDefs StarTenTriangles StarTenDense StarTenInternal
+         StarTenCrossing StarTenPairs StarTenPeel StarTen)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -56,6 +58,7 @@ import StarHostRankWidth
 import StarGoodBlocks
 import StarShadowTransfer
 import StarVertexTest
+import StarTen
 import StarCliqueDefect
 import StarTriple
 import StarCliquePacking
@@ -806,6 +809,24 @@ example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
       ∃ E, SevenPattern univ E ∧ E.biUnion (powersetCard 3) ⊆ H :=
   triple_four_seven_iff degree
 
+-- Six-vertex blocks at degree ten, for every order and every optimizer.
+example {a b : ℕ} (small : b < 6) :
+    IsGreatest {m : ℕ | ∃ H : Finset (Finset (Fin (6*a+b))), Uniform H 3 ∧
+      (∀ P : Finset (Fin (6*a+b)), P.card = 1 → linkDegree H P ≤ 10) ∧
+      (cliques H 2 4).card = m} (15*a + b.choose 4) := by
+  have h := triple_ten_isGreatest (Fin (6*a+b))
+  rw [Fintype.card_fin, show rounded (6*a+b) 6 4 = 15*a + b.choose 4 by
+    rw [Nat.mul_comm 6 a, rounded_eval small, show Nat.choose 6 4 = 15 by decide,
+      Nat.mul_comm a]] at h
+  exact h
+
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)} (u : Uniform H 3) :
+    ((∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 10) ∧
+      (cliques H 2 4).card = rounded (Fintype.card A) 6 4) ↔
+    ∃ B, RoundedBlocks univ B 0 5 4 ∧ B.biUnion (powersetCard 3) ⊆ H ∧
+       ∀ T ∈ H, T ∉ B.biUnion (powersetCard 3) → powersetCard 1 T ⊆ B :=
+  triple_ten_iff u
+
 example {A : Type*} [DecidableEq A] {F : Finset (Finset A)} {m t u : ℕ}
     (pos : 1 ≤ u) (gap : u < m) (fit : m ≤ t) :
     (Uniform F m ∧ (F.biUnion (powersetCard u)).card = t.choose u ∧ F.card = t.choose m) ↔
@@ -952,6 +973,10 @@ run_cmd do
       ``Stars.seven_not_cubic, ``Stars.seven_bound_on, ``Stars.triple_four_seven_bound,
       ``Stars.triple_four_degree_isGreatest, ``Stars.triple_four_degree_range,
       ``Stars.triple_four_seven_example,
+      ``Stars.Ten.triangle_support, ``Stars.Ten.dense_six, ``Stars.Ten.inside_bound,
+      ``Stars.Ten.crossing_bound, ``Stars.Ten.outside_at, ``Stars.Ten.outside_bound,
+      ``Stars.Ten.count_bound, ``Stars.Ten.peel, ``Stars.triple_ten_strict_or_short,
+      ``Stars.triple_ten_bound, ``Stars.triple_ten_iff, ``Stars.triple_ten_isGreatest,
       ``Stars.ShortLinks.point_deficit_sum, ``Stars.ShortLinks.bad_points_le,
       ``Stars.ShortLinks.point_degree_eq, ``Stars.ShortLinks.deficient_pairs_count,
       ``Stars.ShortLinks.deficient_neighbors_le, ``Stars.ShortLinks.exceptional_points_le,
