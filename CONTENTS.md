@@ -1429,6 +1429,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | [Problem 24 of the 2024 Barbados workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6) has a positive answer. Every tournament of chromatic number at least four has a vertex with a cyclic triangle among its out-neighbors and another among its in-neighbors. This was known from chromatic number five on and fails at three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/check.py) |
 
+## Separating planar graphs by shortest paths
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Diot–Gavoille’s two-path separator question for planar graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) | Two shortest paths do not always separate a planar graph into components with at most half of the vertices, even if the second path need only be shortest after the first is removed. A component with more than $`(\frac12+c)n`$ vertices can remain, for a constant $`c>0`$. This disproves Conjecture 1 of [Diot’s thesis](https://theses.fr/api/v1/document/2011BOR14425) and answers [Diot and Gavoille](https://dept-info.labri.fr/~gavoille/article/DG10.pdf) and [Problem 31 of the 2026 Barbados workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). Three paths suffice by a theorem of Thorup. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/REVIEW.md) |
+
 ## Hypertournaments
 
 | Result | Scope | Lean status | Evidence |
