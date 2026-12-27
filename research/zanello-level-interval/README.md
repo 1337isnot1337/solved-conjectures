@@ -1,4 +1,4 @@
-# Zanello’s Interval Conjecture for level Hilbert functions
+# Zanello’s Interval Conjecture for level algebras
 
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
