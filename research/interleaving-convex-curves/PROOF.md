@@ -1,5 +1,7 @@
 # Interleaving sets on convex curves: linearly many points are enough
 
+**Prior work (noted 27 December 2026).** The repository [xiaoti-kuangzuo](https://github.com/Infinilux/xiaoti-kuangzuo) of Infinilux proved Corollary 5 first, with the constant [257](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) and then [24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md), on 26 December 2026. Its second version proves the statement of Theorem 3 for order-type homogeneous sequences with $`24d`$ blocks, by the same method of Cauchy coefficients. The linear bound in Theorem 1 follows from it with $`j=24d+1`$. The [correction](https://github.com/1337isnot1337/solved-conjectures/issues/3267#issuecomment-8126937954) shows how. The constant 13 and Theorem 2 are not in that text.
+
 ## Result
 
 A *convex curve* here is a continuous injective curve $`\gamma:T\to\mathbb R^d`$ on an interval $`T\subseteq\mathbb R`$ such that every hyperplane contains at most $`d`$ points of it. The moment curve $`(t,t^2,\dots,t^d)`$ is the standard example. Points of the curve are ordered by their parameters. Two finite sets $`A,B`$ on the curve are *interleaving* if there is a point of $`B`$ strictly between any two points of $`A`$ and a point of $`A`$ strictly between any two points of $`B`$.
