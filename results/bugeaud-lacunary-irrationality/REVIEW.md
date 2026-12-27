@@ -51,4 +51,4 @@ A phase comparison screens possible coincidences. The test for an actual constan
 
 The coefficient patterns are determined by rational linear equalities and disequalities. Compact semialgebraic optimization produces a real algebraic value for each fixed positive margin. Once that value exceeds two by more than the margin it equals the true exponent. Bounded mark counts in the morphic application give eventual periodicity of the ordered digit lists. The position vectors then evolve by fixed matrices over a period, and in the uniform case the normalized positions have rational limits within a run.
 
-In the published version the main result is labeled as a theorem. The three supplements link to its published proof. The reviewed arguments are unchanged.
+In the published version the main result is labeled as a theorem. The three supplements link to its published proof. For GitHub display, 19 named operators use equivalent TeX syntax and two line breaks in (3) and (9) of the recurrence proof are adjusted. The reviewed arguments are unchanged.

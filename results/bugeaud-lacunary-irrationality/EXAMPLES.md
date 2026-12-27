@@ -60,7 +60,7 @@ Introduce independent indeterminates $`Y_i`$. For an auxiliary integer $`L\to\in
 and work over the field $`\mathbb Q(Y_1,\ldots,Y_d)`$. A fixed monomial of weight $`w`$ now has degree $`Lw+O(1)`$ in $`T`$, and the independent variables keep distinct monomials distinct. Write $`F(T)`$ for the image of $`S`$. For large $`L`$ it is an ordinary polynomial with zero constant term. Multiplying both images of $`P,Q`$ by the same bounded nonnegative power of $`T`$ if needed, we obtain ordinary polynomials $`P_L,Q_L`$ of degrees at most $`m=\lfloor h L\rfloor+O(1)`$, with $`Q_L\ne0`$, for which
 
 ```math
- \operatorname{ord}_0(Q_LF-P_L)\ge tL-O(1).
+ \mathop{\mathrm{ord}}_0(Q_LF-P_L)\ge tL-O(1).
  \tag{5}
 ```
 

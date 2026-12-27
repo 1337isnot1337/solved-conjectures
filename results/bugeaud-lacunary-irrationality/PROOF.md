@@ -109,10 +109,10 @@ Use the points $`X_N=(2^{-v_{1,N}},\ldots,2^{-v_{d,N}})`$ and the weight $`w(a)=
 
 Indeed, the finitely many actual exponents $`a\cdot v_N`$ separate by distances tending to infinity. At the real place the least exponent dominates and at two the greatest dominates. This also gives eventual nonvanishing, including when limiting weights tie.
 
-**Height lemma.** Let $`P,Q`$ be relatively prime rational Laurent polynomials, $`Q\ne0`$. Write $`w_-,w_+`$ for the extreme weights of the union of their supports. With $`\operatorname{ht}(p/q)=\max(|p|,|q|)`$ in lowest terms, we have
+**Height lemma.** Let $`P,Q`$ be relatively prime rational Laurent polynomials, $`Q\ne0`$. Write $`w_-,w_+`$ for the extreme weights of the union of their supports. With $`\mathop{\mathrm{ht}}(p/q)=\max(|p|,|q|)`$ in lowest terms, we have
 
 ```math
- \lim_{N\to\infty}\frac{\log_2\operatorname{ht}(P(X_N)/Q(X_N))}{N}
+ \lim_{N\to\infty}\frac{\log_2\mathop{\mathrm{ht}}(P(X_N)/Q(X_N))}{N}
  =w_+-w_- .
  \tag{7}
 ```
@@ -122,7 +122,7 @@ The needed common-divisor estimate is a special case of the theorem of Corvajaâ€
 Multiply both polynomials by the same rational constant and Laurent monomial so they become relatively prime ordinary integer polynomials over $`\mathbb Q`$, with no common variable factor. This translates all weights equally. If one polynomial is zero, the other is now constant and (7) holds. Otherwise let $`G_N`$ be the positive odd part of the gcd of the two values after clearing powers of two. This does not depend on which common power of two is used. For nonzero dyadic values the elementary height identity is
 
 ```math
- \operatorname{ht}(P(X_N)/Q(X_N))
+ \mathop{\mathrm{ht}}(P(X_N)/Q(X_N))
  =\frac{\max(|P(X_N)|_\infty,|Q(X_N)|_\infty)
           \max(|P(X_N)|_2,|Q(X_N)|_2)}{G_N}.
 ```

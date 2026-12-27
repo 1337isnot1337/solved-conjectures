@@ -1,5 +1,9 @@
 # Verification
 
+## Growth of non-homotopic multigraphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) has two independent parts, the exact monotone maximum and the growth rate for general drawings. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) record the digests that were read, an exhaustive check of the monotone formulas for at most five vertices and a random test of the main lemma. Neither computation is a step of the proof. It has no Lean verification.
+
 ## Distel and coauthors on blowups of graphs of bounded pathwidth
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -85,6 +89,10 @@ The [finite search](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 The [projection check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_tallini.py) covers two transversal counts, examples of sizes 7 and 18 and the arithmetic of the linear estimates. The [weighted count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_global_gap.py) checks the polar moments and all ordinary secants in four examples. The [digit check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_ovoid_digits.py) checks the integer and polynomial recursions. [Review of the original proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
 
 The [plane check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_simple_points.py) tests the polar-pair identity at order three, tangent signs, interpolation and the common secant count. The [cubic check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/check_cubic_lift.py) verifies the norm identity at orders 27 and 125 and the transfer on a pair of bases when the smaller field has order nine and the larger one has order $`3^9`$. Run the five scripts with Python 3.10 or later and assertions enabled. The general bounds follow from the written proofs. [Supplementary review and output hashes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/density-audit.md).
+
+## Barnea and coauthors on perfect automorphism groups of free pro-p groups
+
+Run `python3 -I -B results/free-pro-p-perfect-automorphisms/check_determinants.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/check_determinants.py) computes exact determinants on finite-index subgroups for small primes and ranks and compares them with the formulas in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md). The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/AUDIT.md) lists the independent readings.
 
 ## Zanello’s question on unimodal level Hilbert functions
 
@@ -906,6 +914,10 @@ Run `python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verif
 ## APN distance from the binary inverse
 
 The Lean module [`APNInverseDistance.lean`](../lean/Conjectures/APNInverseDistance.lean) proves the bounds from two special cases of Weil’s bound as explicit hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/apn-inverse-distance/FORMALIZATION.md). Run `python3 -I -B results/apn-inverse-distance/check.py` from the repository root. The [verifier](../results/apn-inverse-distance/check.py) checks the Kloosterman maxima, triple counts and forced pairs for the finite part of the [proof](../results/apn-inverse-distance/PROOF.md). It requires only the Python standard library. The character-sum and counting arguments are written. See [scope and sources](../results/apn-inverse-distance/REVIEW.md).
+
+## Matrix preimages of large sets
+
+The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) uses a uniform density bound in (6) and a fixed compact minimal left ideal in (8). Check how the diagonal rows and the extra grid transfer both conclusions to the input variables. In the [strong centrality proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), the interval selector is constant on each minimal left ideal, and the obstruction uses every nonzero relation among distinct rows. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) distinguishes the rank question from Question 4.11. Both proofs are written, with no computational certificate or Lean verification.
 
 ## Finite sums and image maximality
 

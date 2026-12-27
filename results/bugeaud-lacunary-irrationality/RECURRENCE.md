@@ -20,7 +20,7 @@ The key is to retain one *exact* quotient from the Subspace Theorem while lettin
 
 ## 1. Limits of shifted positions
 
-We use the rational height $`\operatorname{ht}(p/q)=\max(|p|,|q|)`$ for reduced fractions. Changing a finite initial segment of the series adds a rational, which preserves the irrationality exponent by clearing the fixed denominator in both directions. We can clear the common denominator of the $`d_j`$ for the same reason and assume that they are nonzero integers. After the first $`j`$ terms the tail is nonzero for large $`j`$, by dominance of its first term, and is $`o(b^{-n_j})`$. For rational $`\xi`$ of denominator $`q`$, that tail would have magnitude at least $`1/(qb^{n_j})`$. This proves irrationality.
+We use the rational height $`\mathop{\mathrm{ht}}(p/q)=\max(|p|,|q|)`$ for reduced fractions. Changing a finite initial segment of the series adds a rational, which preserves the irrationality exponent by clearing the fixed denominator in both directions. We can clear the common denominator of the $`d_j`$ for the same reason and assume that they are nonzero integers. After the first $`j`$ terms the tail is nonzero for large $`j`$, by dominance of its first term, and is $`o(b^{-n_j})`$. For rational $`\xi`$ of denominator $`q`$, that tail would have magnitude at least $`1/(qb^{n_j})`$. This proves irrationality.
 
 Write the eventual recurrence solution as a sum of polynomials in $`j`$ times powers of distinct nonzero algebraic roots, dropping zero summands. This follows by partial fractions of its rational generating function and is effective. For the largest root modulus $`\rho`$ and, at that modulus, largest polynomial degree $`s`$, we have
 
@@ -46,8 +46,7 @@ Take strict outer bounds on the range of $`\rho F(\alpha z)/F(z)`$ on $`G`$. In 
 Choose a positive integer $`p`$ divisible by a period of the coefficients and by the orders of all roots of unity occurring as ratios among the characteristic roots and $`1`$. The roots of unity among finitely many algebraic numbers and their orders are computable, for instance using the degrees of cyclotomic polynomials. Work on one residue class $`j\equiv r\pmod p`$ at a time. Write $`G_r=\alpha^r\overline{\{(\alpha^p)^l:l\ge0\}}`$. These sets are effectively described as above. For $`i\in\mathbb Z`$ let $`u_i`$ denote the integer sequence $`j\mapsto n_{j+i}`$ for sufficiently large $`j`$ in this class. Use $`d(i)`$ for the eventual value of $`d_{j+i}`$. If $`\alpha^j\to z\in G_r`$ then
 
 ```math
- \frac{n_{j+i}}{n_j}\ \longrightarrow\
- w_i(z)=\rho^i\frac{F(\alpha^i z)}{F(z)} .
+ \frac{n_{j+i}}{n_j}\ \longrightarrow w_i(z)=\rho^i\frac{F(\alpha^i z)}{F(z)} .
  \tag{3}
 ```
 
@@ -64,13 +63,13 @@ For an exponent sequence $`f`$ as above write $`[f]`$ for the symbol evaluated a
 We record how the height and quotient lemmas in [Sections 3 and 4 of the general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) apply. For a subsequence with $`\alpha^j\to z`$ use the scale $`n_j`$. For any nonzero finite sum $`P`$ the real limit of $`\log_b|P(j)|/n_j`$ is $`-w_-(P)`$. For coprime Laurent polynomials $`P,Q`$ with $`Q\ne0`$ one has
 
 ```math
- \lim\frac{\log_b\operatorname{ht}(P(j)/Q(j))}{n_j}
- =\max w(\operatorname{supp}P\cup\operatorname{supp}Q)
-  -\min w(\operatorname{supp}P\cup\operatorname{supp}Q).
+ \lim\frac{\log_b\mathop{\mathrm{ht}}(P(j)/Q(j))}{n_j}
+ =\max w(\mathop{\mathrm{supp}}P\cup\mathop{\mathrm{supp}}Q)
+  -\min w(\mathop{\mathrm{supp}}P\cup\mathop{\mathrm{supp}}Q).
  \tag{4}
 ```
 
-The same lemmas work in base $`b`$. In the [rational Subspace Theorem](https://arxiv.org/pdf/math/0401362#page=3) take the places at infinity and at all primes $`\ell\mid b`$. At each such prime use the descending echelon order for the height argument, or coordinate forms for the quotient argument. In log base $`b`$ the finite-place weight contribution is $`w_+(P)\log_b(\ell^{\operatorname{ord}_\ell b})`$, by dominance of the largest actual exponent. The multipliers sum to one. Thus the height calculation has the same two dimension bounds, now dividing out the part of the gcd prime to $`b`$. Powers of $`b`$ still cancel from the product of the forms. Fixed rational coefficient denominators can be cleared at the start. The proofs use only convergence of the exponent vectors divided by the scale and separation of actual exponents.
+The same lemmas work in base $`b`$. In the [rational Subspace Theorem](https://arxiv.org/pdf/math/0401362#page=3) take the places at infinity and at all primes $`\ell\mid b`$. At each such prime use the descending echelon order for the height argument, or coordinate forms for the quotient argument. In log base $`b`$ the finite-place weight contribution is $`w_+(P)\log_b(\ell^{\mathop{\mathrm{ord}}_\ell b})`$, by dominance of the largest actual exponent. The multipliers sum to one. Thus the height calculation has the same two dimension bounds, now dividing out the part of the gcd prime to $`b`$. Powers of $`b`$ still cancel from the product of the forms. Fixed rational coefficient denominators can be cleared at the start. The proofs use only convergence of the exponent vectors divided by the scale and separation of actual exponents.
 
 Coprimality in (4) persists when finitely many more shifts are adjoined. In fact the larger Laurent ring is a free module over the smaller one, with a monomial for each coset of the old exponent group in the new one as a module basis. The rational factors in the symbol convention are units. The identity $`(P)\cap(Q)=(PQ)`$ for coprime elements therefore holds coordinate by coordinate also in the larger ring, proving coprimality there.
 
@@ -115,8 +114,8 @@ Each list is a collection of formal terms to be grouped using the constant relat
 
 ```math
  \begin{aligned}
- H(z)&=\max w(\operatorname{supp}\mathcal A\cup\operatorname{supp}Q)-w_-(Q),\\
- E(z)&=\min w(\operatorname{supp}\mathcal B)-w_-(Q).
+ H(z)&=\max w(\mathop{\mathrm{supp}}\mathcal A\cup\mathop{\mathrm{supp}}Q)-w_-(Q),
+ \\ E(z)&=\min w(\mathop{\mathrm{supp}}\mathcal B)-w_-(Q).
  \end{aligned}
  \tag{9}
 ```
@@ -155,7 +154,7 @@ This follows from the bounded coefficients and the geometric sum over all intege
 If $`E(z)>0`$, we also have
 
 ```math
- \limsup\frac{\log_b\operatorname{ht}(x_j)}{n_j}\le H(z),
+ \limsup\frac{\log_b\mathop{\mathrm{ht}}(x_j)}{n_j}\le H(z),
  \quad\text{with a limit equal to }H(z)\text{ if }P,Q\text{ are coprime}.
  \tag{11}
 ```
@@ -168,7 +167,7 @@ To see this, every term of $`P`$ must have weight strictly greater than $`w_-(Q)
 
 For all sufficiently large fixed $`L`$ the highest weight of $`A_L,Q`$ is the maximum in (9), and their lowest weight is $`w_-(Q)`$. Indeed all collisions have been accounted for and the omitted products are earlier than the largest surviving index of their respective terms. If $`P,Q`$ are coprime, so are $`A_L,Q`$ in the enlarged ring by Section 2. Equation (4) gives the limiting height exponent $`H(z)`$ for $`A_L(j)/Q(j)`$. Without coprimality we still get the upper bound by clearing fixed coefficient denominators and multiplying both evaluated sums by the base raised to the largest actual exponent. The resulting integers have magnitude at most $`b^{H(z)n_j+o(n_j)}`$.
 
-The difference between $`x_j`$ and $`A_L(j)/Q(j)`$ is a rational prefix of bounded absolute value with denominator dividing $`b^{n_{j-L-1}}`$. By the elementary inequality $`\operatorname{ht}(u+v)\le 2\operatorname{ht}(u)\operatorname{ht}(v)`$, applied in both directions, this changes the normalized log height by at most $`w_{-L-1}+o(1)`$. Let $`L\to\infty`$. This proves (11), without any interchange of the two limits.
+The difference between $`x_j`$ and $`A_L(j)/Q(j)`$ is a rational prefix of bounded absolute value with denominator dividing $`b^{n_{j-L-1}}`$. By the elementary inequality $`\mathop{\mathrm{ht}}(u+v)\le 2\mathop{\mathrm{ht}}(u)\mathop{\mathrm{ht}}(v)`$, applied in both directions, this changes the normalized log height by at most $`w_{-L-1}+o(1)`$. Let $`L\to\infty`$. This proves (11), without any interchange of the two limits.
 
 ## 4. A finite maximization for each margin
 
@@ -194,7 +193,7 @@ We claim that
 
 For the first assertion take a ratio in (12) greater than two. There are arbitrarily large $`j`$ with phases approaching the chosen $`z`$ on its residue class. Equations (10) and (11) give rational approximations with every exponent strictly below this ratio and above two. Since $`\xi`$ is irrational, the reduced denominators tend to infinity. The baseline follows by Dirichlet's theorem.
 
-For the second assertion choose reduced fractions with logarithmic approximation exponents tending to $`\mu`$, allowing a priori divergence to infinity. Pass to the subsequence in Section 2 giving (7). On this subsequence (10) shows that $`E(z)`$ is positive and finite, since $`N/n_j\to h\ge1`$ and the error was at most $`b^{-tN}`$. This already excludes $`\mu=\infty`$. The fractions are bounded, so $`\log_b\operatorname{ht}(l/q)=N+O(1)`$. Coprimality and (11) give $`H(z)=h`$. Hence (10) gives $`E(z)/H(z)=\mu`$, as asserted.
+For the second assertion choose reduced fractions with logarithmic approximation exponents tending to $`\mu`$, allowing a priori divergence to infinity. Pass to the subsequence in Section 2 giving (7). On this subsequence (10) shows that $`E(z)`$ is positive and finite, since $`N/n_j\to h\ge1`$ and the error was at most $`b^{-tN}`$. This already excludes $`\mu=\infty`$. The fractions are bounded, so $`\log_b\mathop{\mathrm{ht}}(l/q)=N+O(1)`$. Coprimality and (11) give $`H(z)=h`$. Hence (10) gives $`E(z)/H(z)=\mu`$, as asserted.
 
 If $`\mu=2`$ it is algebraic. Otherwise it equals $`V_\eta`$ for some positive rational $`\eta`$ and is again algebraic. For a given tolerance $`\eta`$, if $`V_\eta>2+\eta`$ we have the exact value. Otherwise $`2\le\mu\le2+\eta`$. Repeating with $`\eta`$ decreasing to zero gives the asserted procedure for exact determination above two. ∎
 
