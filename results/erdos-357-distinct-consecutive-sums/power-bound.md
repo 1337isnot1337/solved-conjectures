@@ -15,10 +15,10 @@ It suffices to find increasing integer marks with distinct positive differences 
 Let $`d`$ be an odd prime and take a prime $`1000d\lt p\lt 2000d`$. In row $`0\le k\lt d`$ and column $`0\le j\lt p`$ put
 ```math
  \begin{aligned}
- z_k&=k^2\bmod d,\qquad 0\le z_k\lt d,\\
- A_k&=16p(6dk+z_k),\qquad B_k=16(16d+k),\\
- M&=2p^2,\qquad R_j=2p j^2+j,\\
- X_{k,j}&=M(A_k+B_k j)+R_j .
+ z_k&=k^2\bmod d,\qquad 0\le z_k\lt d,
+ \\ A_k&=16p(6dk+z_k),\qquad B_k=16(16d+k),
+ \\ M&=2p^2,\qquad R_j=2p j^2+j,
+ \\ X_{k,j}&=M(A_k+B_k j)+R_j .
  \end{aligned}
 ```
 Each row increases with the column, and each column increases with the row. We first prove that all positive differences between marks in the full array are distinct. The rows need not yet be separated from one another.
