@@ -26,10 +26,10 @@ If $`d=2^r`$ then the subset sums of $`\{2^i:0\le i\lt r\}`$ fill $`[0,d-1]`$. C
 At $`d=1`$ formula (1) is the classical limit $`\log 2`$ of [Levine (1980)](https://doi.org/10.1016/0022-314X(80)90061-X). The argument for $`d\gt1`$ comes from using the prefix on both sides of a family of translates.
 
 In particular the limiting whole sum is strictly below $`2.01`$ for every power of two $`d`$. For $`d=1`$ this is immediate. For $`d\ge2`$, put $`b=2/d+1/100`$. The maximum of $`\log x-b(d+x-2)`$ over $`x\gt0`$ is
-$
+```math
  \log(1/b)-1-b(d-2)
  \le \log(d/2)-d/100-2.98+4/d.
-$
+```
 The last expression is negative at $`d=2,4,8,16,32`$. For $`d\ge64`$, use $`\log(d/2)-d/100\le\log 50-1\lt2.913`$ and $`4/d\le1/16`$. Apply this with $`x=k+1`$.
 
 **Lower bound.** Fix $`k`$, put $`q=d-1+k`$, and take all integers congruent to 1 modulo $`q`$ in $`[N,(k+1)N)`$. For $`N\gt d`$, at least two summands would be needed to give a forbidden representation, since the spacing is $`q\ge d`$. At most $`k`$ could be used. The number of summands plus the remainder would lie between 2 and $`q`$, so cannot be congruent to 1 modulo $`q`$. The sum tends to $`\log(k+1)/q`$ by Riemann summation.
@@ -156,9 +156,9 @@ For $`m\le j\lt n`$ write $`\Delta_j=w_{j+1}-w_j`$. These differences increase w
  \sum_{i=1}^j\frac{(j+1+t)^2}{(i+t)^2}\ge D+j.
 ```
 The left side decreases in $`t`$. Its value at 1 is at least $`\sum_{i=1}^j(j+1)/i=A_{j+1}(0)+j\gt D+j`$, since $`j\ge m`$ and
-$
+```math
  i(j+2)^2-(j+1)(i+1)^2=(j+1-i)((j+1)i-1)\ge0 .
-$
+```
 
 We have $`W=w_m+\sum_{m\le j\lt n}(\Delta_j)_+`$ on $`[0,1]`$. For any increasing function $`h`$ on this interval, the difference between the integral of its positive part and the positive part of its integral is at most $`(h(1)-h(0))/4`$. Indeed the chord of $`u\mapsto u_+`$ between $`h(0)`$ and $`h(1)`$ exceeds this function by at most a quarter of the interval length, and one can average the chord exactly. The integrals $`\int_0^1w_j=\log(j+1)/(D+j)`$ also form a unimodal sequence. They add decreasing successive weights $`L_j`$ in the numerator and 1 in the denominator, so once an addition decreases the ratio, all remaining ones do. A maximum lies in $`[m,n]`$ by the pointwise tests. Subtracting the sum of the positive integrated differences from the sum of the integrated positive parts therefore gives
 ```math

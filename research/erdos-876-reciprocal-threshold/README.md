@@ -14,4 +14,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/re
 
 The case with no prefix recovers [Levine’s limit](https://doi.org/10.1016/0022-314X(80)90061-X). A [recent manuscript on correction terms](https://github.com/TenLights-Nanxiao/sum-free-reciprocals/blob/main/paper.typ) studies that case more precisely. [Puniru’s report](https://github.com/Puniru01/erdos-876-note/blob/d1e7198a05528409fdef8ccdedf8c413380ba39c/REPORT.md) gives bounds on the unrestricted problem and studies fixed initial terms. Our proof uses ideas from both, with the dependencies specified in the text. We have not independently verified the report’s full numerical certificate.
 
-**Scope.** This is a research draft under review. The bound is asymptotic for each fixed $`d`$. It supplies no numerical cutoff for $`N`$ and leaves Yang’s threshold and the maximum open.
+**Scope.** The bound is asymptotic for each fixed $`d`$. It supplies no numerical cutoff for $`N`$ and leaves Yang’s threshold and the maximum open.
+
+## Checks
+
+Two independent internal readers checked the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/865057ce91d38e707fb280ead30934b6a521c078/research/erdos-876-reciprocal-threshold/PROOF.md) on 27 December 2026. Both checked the normalization, the choice of distinct approximating terms, the offset differences, the coupling and the envelope argument. One also reproduced all fifteen rows of the finite table by exact rational arithmetic. The other checked the tight row at $`D=4`$. Both flagged the same typesetting problem, since corrected by restoring the math fences on two displays. These are internal written checks. There is no formalization or external referee report, and priority is unverified.
