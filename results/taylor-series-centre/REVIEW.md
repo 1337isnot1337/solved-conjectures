@@ -29,3 +29,4 @@ The search ran on 27 December 2026 UTC and found no earlier answer.
 * **The source.** The 2018 edition says that no progress has been reported.
 * **Papers read.** Halász’s papers from [1967](https://publi.math.unideb.hu/paper/3029) and [1968](https://publi.math.unideb.hu/paper/3067) and the [2026 preprint of Charpentier, Espoullier and Zarouf](https://arxiv.org/abs/2611.38611) contain no statement that answers either question. We did not see the third part of Halász’s work from 1974.
 * **Databases.** zbMATH, DataCite, web searches and the issues of this repository contain no answer.
+* **Public proof collections.** The full text of the [Kiwi collection](https://github.com/aadrianvv/kiwi-math-slopdrop) of 27 December 2026 was searched for the names and terms of the problem. The titles and summaries of the Principia, Omega, AFTD, alvinhhh, shalunov and wispiANt collections were searched as well. They contain no answer to this problem.

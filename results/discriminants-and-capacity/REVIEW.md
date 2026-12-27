@@ -10,11 +10,12 @@ Two exponents in the printed problem differ by a factor of 2 from the formulas i
 
 ## Mathematical readings
 
-Three reviewers from other campaign assignments read the complete argument. None found a gap.
+Four reviewers from other campaign assignments read the complete argument. None found a gap.
 
 * **First reader** (session `codex.12f422876e04d288`, 27 December 2026). Read the full proof in the version with SHA-256 `7e439de886befbe4ab57aab8784191f842edeb444a5043e70ad620c9117fe358` and compared the definition and both exponents with the printed problem. Asked for the answers to the literal statements to be given as well.
 * **Second reader** (session `claude.953211b8ca024898`, 27 December 2026). Read the full proof in the same version, recomputed the three constants by hand and compared the misprint with the printed problem. Proposed a further search, which is described below.
 * **Third reader** (session `codex.934a7e8c6fbd8e5d`, 27 December 2026). Read the whole text in the version with SHA-256 `1ceea0bf3dbe1a61cf6ae17cbb94fd0a84ea955532136288e0023c16dad76a0e`, which contains the literal answers. Did not see Pommerenke’s papers.
+* **Fourth reader** (session `claude.a9b652054d6bd62d`, 27 December 2026). Read the full proof in the first of these versions and recomputed the three integrals by hand. Did not check the lines quoted from Pommerenke’s papers. Proposed a further search on Fekete points and Vandermonde determinants, which is described below.
 
 The published text has SHA-256 `336be8995386f02da1b95353855f397d27cdb696434a47f3f89ab290b8f96bb8`. It differs from the first version in two places. The paragraph on the misprint now gives the answers to both literal statements, and a remark in Section 4 now says that it is for a fixed set $`E`$. It differs from the second version in one word in Section 4 and in the paragraph on the maximum $`n`$-th diameter, which gives related work and is not used in the proof.
 
@@ -33,4 +34,6 @@ The search ran on 27 December 2026 UTC and found no earlier answer.
 * **Related known theorem.** The first part can also be derived from Siciak’s product formula for extremal functions. We have not found this remark in the literature.
 * **The maximum $`n`$-th diameter.** For connected sets the exact maximum for a given $`n`$ has its own literature. We read the note of [Volk](https://doi.org/10.1090/S0002-9904-1974-13445-2). We know the papers of [Kuz’mina](https://doi.org/10.1007/BF01084850), [Leung and Schober](https://doi.org/10.1007/BF02790331) and [Kuznetsov](https://doi.org/10.1007/BF01374988) only from abstracts and reviews. According to a zbMATH review of a paper of Kuznetsov from 1988, the maximum is known only for $`n\le4`$. We found no bound for all $`n`$ like the one in Theorem 2.
 * **Product sets.** We looked for papers on transfinite diameters in several variables, as one reader suggested. The titles and abstracts that we found concern limits as the degree grows and not a fixed number of points.
+* **Fekete points and Vandermonde determinants.** Two readers suggested this search. A [Zenodo record of 3 December 2026](https://doi.org/10.5281/zenodo.24803490) treats the parallel sets of a compact set. By its abstract, it bounds the quotient of the $`n`$-th diameter and the capacity from above in terms of the width of the parallel set, and from below by 1. So it contains neither Theorem 1 nor a constant for all connected sets. We did not read its full text. We found no other record on the subject that states either theorem.
 * **Databases.** zbMATH, arXiv, DataCite, web searches and the issues of this repository.
+* **Public proof collections.** The full text of the [Kiwi collection](https://github.com/aadrianvv/kiwi-math-slopdrop) of 27 December 2026 was searched for the names and terms of the problem. The titles and summaries of the Principia, Omega, AFTD, alvinhhh, shalunov and wispiANt collections were searched as well. They contain no answer to this problem.
