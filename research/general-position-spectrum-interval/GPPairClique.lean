@@ -15,9 +15,10 @@ variable {V : Type*} [Fintype V] [DecidableEq V] {U : Arcs V} {W : Finset V}
 
 /-- In decreasing key order the six blocks are common neighbours,
 y, neighbours of z alone, z, neighbours of neither, neighbours of y alone. -/
-theorem clique_two (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+theorem clique_two_sink (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (cl : Clique U W) (y z : V) (hy : y ∉ W) (hz : z ∉ W) (ne : y ≠ z) :
-    ∃ D, Orients U D ∧ TransitiveOn D (insert y (insert z W)) := by
+    ∃ D, Orients U D ∧ TransitiveOn D (insert y (insert z W)) ∧
+      ∀ x ∈ insert y (insert z W), ¬ D z x := by
   classical
   let f (x : V) := if x = y then 4 else if x = z then 2 else
     if U x z then (if U x y then 5 else 3) else (if U x y then 0 else 1)
@@ -40,7 +41,7 @@ theorem clique_two (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     have := before x hx ((sym z x).mp ((o z x).1 zx))
     have := key z x zx
     omega
-  refine ⟨D, o, ?_⟩
+  refine ⟨D, o, ?_, sink⟩
   intro a ha b hb c hc ab bc
   obtain ⟨ac, forward⟩ := step a b c ab bc
   have lab := key a b ab
@@ -69,6 +70,12 @@ theorem clique_two (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
   · have := before b hb ((o _ _).1 bc)
     exact (tag a aw).2.1.mpr (by omega)
   exact cl a aw c cw ac
+
+theorem clique_two (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (cl : Clique U W) (y z : V) (hy : y ∉ W) (hz : z ∉ W) (ne : y ≠ z) :
+    ∃ D, Orients U D ∧ TransitiveOn D (insert y (insert z W)) := by
+  obtain ⟨D, o, tr, _⟩ := clique_two_sink sym loopless cl y z hy hz ne
+  exact ⟨D, o, tr⟩
 
 omit [Fintype V] [DecidableEq V] in
 private theorem transitive_general {D : Arcs V}

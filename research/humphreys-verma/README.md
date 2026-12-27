@@ -6,6 +6,10 @@ The 27 December 2026 draft at <https://github.com/1337isnot1337/solved-conjectur
 
 For the optional tensor calculation, run `python3 research/humphreys-verma/check_tensor.py` from the repository root. The standard-library script checks the two linear identities on the primitive exterior square and tensor space, then tests the rank and every entry of the Gram matrix over the prime field. The representation-theoretic arguments are in the written proof.
 
+The additional draft at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/humphreys-verma/short-kernel.md> reduces the characteristic-two case of $F_4$ to one projective cover for the short-root kernel. It gives two different quotients of the square of the 4096-dimensional Steinberg module. Each quotient removes a different family of summands. The remaining mixed pairing prevents an immediate combination. The independent review covered the separate quotients.
+
+Run `python3 research/humphreys-verma/check_short.py` from the repository root with Python 3.10 or later and assertions enabled. This calculation is part of the argument. It constructs the 246-dimensional simple module from an exterior square, checks the idempotent of rank 4096, and computes the two restrictions to the socles and the same-type pairings.
+
 ## Sources and scope
 
 - The December 23 ProofAtlas edition ranks the question 497. See <https://www.proofatlas.ai/open-problems/#problem-top500-omission-w050054-humphreys-verma-conjecture-on-lifting-projective-indecomposable-g-1-modules>.
