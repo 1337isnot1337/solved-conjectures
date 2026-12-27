@@ -1,6 +1,6 @@
 # Local filling minimality of a round cap with no genus bound
 
-**Research draft, 27 December 2026.** This is a candidate partial result for [Gromov's circle problem](https://github.com/1337isnot1337/solved-conjectures/issues/3035) ([ProofAtlas 254](https://www.proofatlas.ai/open-problems/#problem-gromovs-filling-area-conjecture)). Independent review is pending. The neighborhood below depends on the cap. The full hemisphere and arbitrary distant competitors remain open.
+**Partial result, 27 December 2026.** This is a local theorem for Gromov's circle problem, ProofAtlas rank 254. See <https://www.proofatlas.ai/open-problems/#problem-gromovs-filling-area-conjecture> and <https://github.com/1337isnot1337/solved-conjectures/issues/3035>. An independent mathematical check is recorded in the accompanying review. The neighborhood below depends on the cap. The full hemisphere and arbitrary distant competitors remain open.
 
 ## Statement
 
@@ -137,7 +137,7 @@ For the second estimate use $`|Q-JI|\le c_5\sqrt{D_0}`$ and boundedness of $`J`$
 
 ## 3. Keeping the single sheet
 
-Use a smooth plane chart for $`H`$, with all metric constants uniformly bounded on $`K`$. For almost every target point the preimages are finite and have nonzero Jacobian, by the area formula and preservation of null sets by Lipschitz maps of equal dimensions. Let $`G\subset D^\circ`$ consist of the points with exactly one preimage and with $`J>1/2`$ there, discarding null exceptional target sets. Put $`M_g=p^{-1}(G)`$. We have
+Use a positively oriented smooth plane chart for $`H`$, with all metric constants uniformly bounded on $`K`$. For almost every target point the preimages are finite and have nonzero Jacobian, by the area formula and preservation of null sets by Lipschitz maps of equal dimensions. Let $`G\subset D^\circ`$ consist of the points with exactly one preimage and with $`J>1/2`$ there, discarding null exceptional target sets. Put $`M_g=p^{-1}(G)`$. We have
 
 ```math
  |M\setminus M_g|=O(\delta^2). \qquad (7)
@@ -247,14 +247,14 @@ where the last matrix is the covariant coordinate matrix of the tensor. Both sid
  \widehat W(\xi,\cdot)\in L .
 ```
 
-Here the Fourier-transformed space is complexified. The quadratic polynomial on the right must vanish at both unit vectors perpendicular to $`\xi`$. Otherwise the quotient would have a non-square-integrable pole in the angle. In coordinates with $`\xi`$ horizontal its $`n_2^2`$ coefficient is therefore zero. Dividing by $`\xi\cdot n`$ leaves a linear function of $`n`$. By Plancherel, $`W(y,n)=a(y)\cdot n`$ for a planar vector field $`a`$.
+Here the Fourier-transformed space is complexified. The quadratic polynomial on the right must vanish at both unit vectors perpendicular to $`\xi`$. Otherwise the quotient would have a non-square-integrable pole in the angle. In coordinates with $`\xi`$ horizontal its $`n_2^2`$ coefficient is therefore zero. Dividing by $`\xi\cdot n`$ leaves a linear function of $`n`$. Orthogonal projection off the span of the two coordinate functions of $`n`$ commutes with the Fourier transform in $`y`$. By Plancherel, $`W(y,n)=a(y)\cdot n`$ for a planar vector field $`a`$.
 
-It follows from the formula for the chart components of $`v_n`$ that $`(U_0)_n`$ is a covector applied to $`v_n`$, with that covector independent of $`n`$. Its moment in (2) vanishes. The middle identity in (1) now forces this covector to vanish almost everywhere. This contradicts the nonzero limiting moment in Section 3, proving (5) and the theorem.
+It follows from the formula for the chart components of $`v_n`$ that $`(U_0)_n`$ is a covector applied to $`v_n`$, with covector components $`a(y)/(1+|y|^2)`$ independent of $`n`$. Its moment in (2) vanishes. The middle identity in (1) now forces this covector to vanish almost everywhere. This contradicts the nonzero limiting moment in Section 3, proving (5) and the theorem.
 
 ## Scope and sources
 
-The main distinction from real-chain comparisons occurs in (7). [Peng and Wu](https://doi.org/10.5281/zenodo.25223104) use fractional sheets to beat the hemisphere with the outer collar fixed. They answer a stronger question about real currents posed by [Züst](https://arxiv.org/abs/2104.04498). The theorem here uses a degree-one projection of an oriented surface and imposes a neighborhood condition. It gives no positive lower bound on the size of that neighborhood as $`h\to0`$.
+The main distinction from real-chain comparisons occurs in (7). Peng and Wu (<https://doi.org/10.5281/zenodo.25223104>) use fractional sheets to beat the hemisphere with the outer collar fixed. They answer a stronger question about real currents posed by Züst (<https://arxiv.org/abs/2104.04498>). The theorem here uses a degree-one projection of an oriented surface and imposes a neighborhood condition. It gives no positive lower bound on the size of that neighborhood as $`h\to0`$.
 
-[Gromov's conjecture](https://www.ihes.fr/~gromov/wp/site/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=13) asks for the sharp lower bound without such a neighborhood or collar. The disk case follows from Pu's inequality and the genus-one case is due to [Bangert, Croke, Ivanov and Katz](https://arxiv.org/abs/math/0405583). [Burago and Ivanov](https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n2-p10-p.pdf) prove minimality for metrics close to a flat one. Here the fixed cap can have any radius strictly below a hemisphere, while the competitor is restricted by its distance profiles.
+Gromov's conjecture (<https://www.ihes.fr/~gromov/wp/site/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=13>) asks for the sharp lower bound without such a neighborhood or collar. The disk case follows from Pu's inequality and the genus-one case is due to Bangert, Croke, Ivanov and Katz (<https://arxiv.org/abs/math/0405583>). Burago and Ivanov (<https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n2-p10-p.pdf>) prove minimality for metrics close to a flat one. Here the fixed cap can have any radius strictly below a hemisphere, while the competitor is restricted by its distance profiles.
 
-OpenAI Codex developed this argument for Cinna Davis. It is a written research draft. No formal verification is claimed.
+OpenAI Codex developed this argument for Cinna Davis. The verification is a written mathematical review. No formal proof is claimed.
