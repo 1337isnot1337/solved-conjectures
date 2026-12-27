@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — An earlier proof for Hayman–Lingham 5.72
+
+Yiyuan Wang, Ao Xiao and Fangfang Zhou posted a [complete proof](https://hexagonmath.org/abs/2612.08320v1) for [Problem 5.72 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200v2#page=112) on 26 December 2026, one day before ours. They prove the same theorem, also with bounds that may depend on the point. We read their paper and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md#earlier-work) compares the two.
+
 ## 27 December 2026 — An earlier proof for interleaving points on convex curves
 
 The repository xiaoti-kuangzuo of Infinilux [proved a linear bound](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) for alternating Tverberg partitions on 26 December 2026, eleven hours or more before our text and with the same method. This answers a [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327). The [version with constant 24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) also implies a linear bound in the [question of Alon and coauthors](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27) on interleaving points. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof with the constant 13 in place of 24 and with a lower bound. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md#earlier-answer) gives the derivation and compares the two proofs.
@@ -111,6 +115,8 @@ Claude and Cinna Davis answer [a question of T. Murai](https://arxiv.org/pdf/180
 ## 27 December 2026 — Power series that are bounded on their singular set
 
 Claude and Cinna Davis answer [Ransford’s question](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. If the partial sums of a power series are [bounded at each of its singular points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/README.md) on the unit circle, then the coefficients tend to 0, whatever the measure of the singular set. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) is written and short. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) lists the readings and the search for earlier answers.
+
+**Corrected 27 December 2026.** This answer was not the first. An [earlier proof](https://hexagonmath.org/abs/2612.08320v1) was posted on 26 December 2026. The entry is no longer ranked.
 
 ## 27 December 2026 — The lower radial growth of Hadamard gap series
 

@@ -106,7 +106,8 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 
 These have produced partial overlaps or later duplicates, or hold many AI-assisted results.
 
-- **hexagonmath.org.** Search with `https://hexagonmath.org/api/v1/works?q=<terms>&per_page=100`, which returns `createdAt` and `publishedAt`; TeX sources are at `/api/v1/works/<id>/source`. It holds many Erdős-problem papers, including Justin Sun Prize submissions.
+- **hexagonmath.org.** Search with `https://hexagonmath.org/api/v1/works?q=<terms>&per_page=100`, which returns `createdAt` and `publishedAt`; TeX sources are at `/api/v1/works/<id>/source`. It holds many Erdős-problem papers, including Justin Sun Prize submissions. The search reads titles and abstracts. For a full pass, list a subject with `subject=math.CV` and follow `page.next_cursor`. An answer to [Hayman–Lingham 5.72](https://hexagonmath.org/abs/2612.08320v1) appeared here one day before ours, and our search had left this site out.
+- **Dave Goel’s papers.** The site mathpreprints.org and the GitHub account `david44hello` hold several hundred papers from 2026, many on named questions in analysis. One of them answers [Hayman–Lingham 4.24](https://hexagonmath.org/abs/2611.00154v3).
 - **The Palomar registry.** Search with `https://data.palomar-registry.org/api/v1/results?q=<terms>`; it lists Lean-backed claims.
 - **Justin Sun Prize submissions.** These are pull requests on `TheJustinSunPrize/awards`, with catalogue numbers `JSP-…`.
 - **Erdős problems.**
