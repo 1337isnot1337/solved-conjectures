@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Topologically simple elementary groups of large rank
+
+Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). Topologically simple elementary groups [need not have rank 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md), and every elementary group is a quotient of a closed subgroup of one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) takes a limit of wreath powers along the dyadic rationals.
+
 ## 27 December 2026 — Two shortest paths do not halve every planar graph
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) that some planar graphs have no balanced separator made of two shortest paths. Diot and Gavoille [asked this in 2010](https://dept-info.labri.fr/~gavoille/article/DG10.pdf), Conjecture 1 of [Diot’s thesis](https://theses.fr/api/v1/document/2011BOR14425) from 2011 stated the opposite, and Codsi posed it again as [Problem 31 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/PROOF.md) uses fine triangulations of a sphere with a slightly perturbed metric. Three shortest paths always suffice, as Thorup showed.
