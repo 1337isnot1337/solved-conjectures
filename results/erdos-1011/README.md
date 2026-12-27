@@ -28,7 +28,7 @@ The [vertex-cover reduction](COVERS.md) computes that correction in time $`2^{O(
 
 The [small checks](verify.py) test the deletion inequalities on all labeled triangle-free graphs through order six and check balancing and construction identities. They are separate from the finite proof of the six-color upper bound. The [classification](classify.py), [construction](construction.py) and [upper-bound verifier](upper.cpp) are proof components. See [replay instructions](CONSTANT.md#6-replay).
 
-**Lean status:** none. This written and computational result has no independent mathematical review. See [tracking issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).
+**Lean status:** partial. The [one-vertex interval](FORMALIZATION.md) for the linear coefficient is proved in Lean with the standard axioms; the threshold theorems are not. This written and computational result has no independent mathematical review. See [tracking issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).
 
 The [seven-color verifier](seven.py) checks [80 certificates](seven-colors.txt) against the published order-22 census. See [reproduction](SEVEN.md#reproduction) for the pinned download and the scope of this dependency. The [construction check](SMALL-LIFT.md#reproduction-and-credit) requires only a C++20 compiler. The [order-23 replay](DELETIONS.md#3-reproduction) uses the published census and [88 more certificates](exceptions23.txt).
 
