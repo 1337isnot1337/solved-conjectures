@@ -6,7 +6,7 @@ Let $`G`$ be an infinite connected locally finite graph. Give the edges independ
 
 For $`p\in[0,1]`$ let $`G[p]`$ be the graph of the edges with label at most $`p`$, let $`K_p(x)`$ be the vertex set of the component of $`x`$ in $`G[p]`$, and let $`p_c=p_c(G)`$ be the critical value for infinite components.
 
-Question 11.13 in the book of Lyons and Peres (Question 6.5 in Lyons, Peres and Schramm 2006) asks:
+Question 11.13 in the book of Lyons and Peres asks the following. The first part is Question 6.5 in Lyons, Peres and Schramm (2006).
 
 > Let $`G`$ be a transitive graph whose automorphism group is not unimodular. Does every tree of the WMSF on $`G`$ have one end a.s.? Are there reasonably general conditions to guarantee one-ended trees in the WMSF without any homogeneity of the graph?
 
@@ -93,7 +93,7 @@ So the edges $`e`$ of $`\gamma`$ with $`U(e)\gt M-\delta`$ are infinitely many f
 
 1. The known proof for unimodular graphs uses the mass transport principle and only assumption (A). It also covers amenable graphs that satisfy (A). The proof above does not use mass transport and needs (B) instead.
 2. Theorem 2 answers the second part of the question with one set of conditions. (B) is used only through the sums (1). It would be enough that $`(p_c,1]`$ is covered by countably many intervals $`(q,q']`$ that satisfy (1).
-3. By a theorem of Lyons, Peres and Schramm, and since $`G[p_c]`$ has no infinite component, each invasion tree has one end, and invasion trees of vertices in the same tree of the WMSF differ in finitely many edges. So in Theorems 1 and 2 almost surely every vertex $`x`$ has finitely many vertices behind it, that is, vertices whose path to infinity in the WMSF goes through $`x`$.
+3. Each invasion tree is an infinite subtree of a tree of the WMSF (Lyons, Peres and Schramm 2006, Propositions 3.3 and 3.4). So in Theorems 1 and 2 almost surely every vertex $`x`$ has finitely many vertices behind it, that is, vertices whose path to infinity in the WMSF goes through $`x`$.
 
 ## References
 
