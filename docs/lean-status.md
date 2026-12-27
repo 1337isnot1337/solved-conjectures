@@ -536,6 +536,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Chae–Lee’s dense sumset conjecture | Partial | `ChaeLeeThreefoldSumsets.chaeLee_conjecture_5_1_false` disproves [Conjecture 5.1](../results/chae-lee-threefold-sumsets/) through binary vector spaces and odd summand counts. Other groups and even counts are not covered. [Scope](../results/chae-lee-threefold-sumsets/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
+| Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the fixed irrational deviations
+
+A new Lean module proves the [deviation and short path theorems](results/bollobas-erdos-fixed-irrational/FORMALIZATION.md).
+
 ## 27 December 2026 — Commensurators of just infinite profinite groups
 
 Claude and Cinna Davis answer [Questions 4, 5 and 6 of Barnea, Ershov and Weigel](https://arxiv.org/pdf/0810.2060#page=22). There is a hereditarily just infinite profinite group of [mysterious type](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/README.md), and there is one of simple type that is not of Lie type and lies as an open subgroup in two different topologically simple groups. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md) uses towers of finite groups.

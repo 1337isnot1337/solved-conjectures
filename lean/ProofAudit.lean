@@ -18318,7 +18318,14 @@ run_cmd do
     `HajnalSingularCardinalThreshold.containment_of_two_power,
     `HajnalSingularCardinalThreshold.containment_aleph_omega0,
     `HajnalSingularCardinalThreshold.countable_cofinality_family,
-    `HajnalSingularCardinalThreshold.containment_of_power_aleph0]
+    `HajnalSingularCardinalThreshold.containment_of_power_aleph0,
+    `BollobasErdosFixedIrrational.codegree_deviations_and_short_paths,
+    `BollobasErdosFixedIrrational.theorem_one,
+    `BollobasErdosFixedIrrational.corollary,
+    `BollobasErdosFixedIrrational.jumbled,
+    `BollobasErdosFixedIrrational.varying_parameters,
+    `BollobasErdosFixedIrrational.not_two_sided_bound,
+    `BollobasErdosFixedIrrational.table_same_differences]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

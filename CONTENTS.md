@@ -828,7 +828,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | For every fixed irrational parameter and interior density there are linear deviations in both directions from the predicted common-neighbor count infinitely often. The proposed short-path guarantee fails at every sufficiently small positive slack. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/REVIEW.md) |
+| [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | For every fixed irrational parameter and interior density there are linear deviations in both directions from the predicted common-neighbor count infinitely often. The proposed short-path guarantee fails at every sufficiently small positive slack. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/REVIEW.md) · [Lean scope](results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
 
 ## How long must a test set be to contain a whole member?
 
