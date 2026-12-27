@@ -4,7 +4,7 @@ OpenAI Codex and Cinna Davis, 27 December 2026.
 
 An entry of a Latin square meets three labels, one row, one column and one symbol. A cover is a set of entries meeting every label. It is minimal under inclusion if each selected entry has a private label, meaning a label met by no other selected entry.
 
-Let $\Gamma(L)$ denote the largest size of a minimal cover of $L$. Put $\Gamma(n)=\min_L\Gamma(L)$ over all Latin squares of order $n$. We determine the first term of the deficit from $3n$ in the worst square. This is the minimum over the squares of their individual maxima. The maximum over the squares is a different extremum, studied in [Best, Marbach, Stones and Wanless, Section 3](https://d-nb.info/1165856212/34#page=14).
+Let $\Gamma(L)$ denote the largest size of a minimal cover of $L$. Put $`\Gamma(n)=\min_L\Gamma(L)`$ over all Latin squares of order $n$. We determine the first term of the deficit from $3n$ in the worst square. This is the minimum over the squares of their individual maxima. The maximum over the squares is a different extremum, studied in [Best, Marbach, Stones and Wanless, Section 3](https://d-nb.info/1165856212/34#page=14).
 
 **Theorem.** With natural logarithms,
 

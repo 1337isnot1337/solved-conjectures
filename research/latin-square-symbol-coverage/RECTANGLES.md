@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
-In a Latin square $L$ of order $n$, let $s(L)$ be the least $s$ for which some $s\times s$ submatrix contains all $n$ symbols. Rows and columns may be chosen arbitrarily. Write $s(n)=\max_L s(L)$ and use natural logarithms.
+In a Latin square $L$ of order $n$, let $s(L)$ be the least $s$ for which some $s\times s$ submatrix contains all $n$ symbols. Rows and columns may be chosen arbitrarily. Write $`s(n)=\max_L s(L)`$ and use natural logarithms.
 
 **Theorem.** For all sufficiently large $n$,
 
@@ -26,9 +26,9 @@ For some choice we miss at most this many. Add at most one column for each missi
 
 ## A square with many missing labels
 
-We use triples with label classes $V_1,V_2,V_3$, each of size $n$. A Latin square is a collection of these triples with every pair of labels from different classes in exactly one triple. A rectangle means sets $X,Y$ in two of the classes. It misses a label $z$ of the third class if no triple contains $z$ and a pair from $X\times Y$. This definition allows any of the three classes as the target.
+We use triples with label classes $`V_1,V_2,V_3`$, each of size $n$. A Latin square is a collection of these triples with every pair of labels from different classes in exactly one triple. A rectangle means sets $X,Y$ in two of the classes. It misses a label $z$ of the third class if no triple contains $z$ and a pair from $X\times Y$. This definition allows any of the three classes as the target.
 
-**Lemma.** Put $m=\lfloor n/\log n\rfloor$. For each sufficiently large $n$ one can choose a random Latin square, with a distribution specified below, such that the following holds for each fixed rectangle in any orientation. Write $a=|X|$, $b=|Y|$ and assume $a,b\le m$ and $ab\le n\log n$. Put
+**Lemma.** Put $m=\lfloor n/\log n\rfloor$. For each sufficiently large $n$ one can choose a random Latin square, with a distribution specified below, such that the following holds for each fixed rectangle in any orientation. Write $`a=|X|`$, $`b=|Y|`$ and assume $a,b\le m$ and $ab\le n\log n$. Put
 
 ```math
 B=m\exp\left(-\frac{ab+n}{n-11m}\right).
@@ -46,7 +46,7 @@ Remove the isolated marked labels when all turns are complete. The three remaini
 
 ### The cost of exposing an edge
 
-In a bipartite graph with $N$ vertices on each side and at most $c$ missing neighbors at each vertex, a uniform perfect matching contains a specified edge with probability at most $1/(N-2c)$ when $N>2c$. In a matching containing the specified edge one can switch it with at least $N-1-2c$ other edges, replacing the pair by the two crossed edges. Each matching without the edge has at most one inverse switch, since the partners of its endpoints determine the inverse. Double counting gives the bound.
+In a bipartite graph with $N$ vertices on each side and at most $c$ missing neighbors at each vertex, a uniform perfect matching contains a specified edge with probability at most $1/(N-2c)$ when $`N>2c`$. In a matching containing the specified edge one can switch it with at least $N-1-2c$ other edges, replacing the pair by the two crossed edges. Each matching without the edge has at most one inverse switch, since the partners of its endpoints determine the inverse. Double counting gives the bound.
 
 Conditional on revealed pairs the rest of a uniform perfect matching is uniform on the remaining graph. During one turn, reveal at most $m$ pairs first, choosing the vertices to expose in advance given the graph at that turn. On this smaller graph each vertex still lacks at most $3m$ neighbors. Throughout these exposures the probability that a given vertex is paired with a specified partner is at most $1/D$, where
 
@@ -80,7 +80,7 @@ Condition on the earlier choices. Each still missing marked target has its own t
 p=(1-v/D)^u\ge \exp(-uv/(D-v)).
 ```
 
-This uses $\log(1-x)\ge -x/(1-x)$ for $0\le x<1$. The bound holds after any earlier turns, even if some of the pairs are now unavailable.
+This uses $\log(1-x)\ge -x/(1-x)$ for $`0\le x<1`$. The bound holds after any earlier turns, even if some of the pairs are now unavailable.
 
 If $j\ge\mu/2$ marked targets were missing before this class began, the final missing count dominates a binomial variable with $j$ trials and probability $p$, by successive conditional coupling. Since
 
@@ -92,9 +92,9 @@ the chance of fewer than $B/4$ misses is at most $\exp(-B/16)$ in this case. Add
 
 ## Simultaneous lower bounds
 
-For $ab\le n\log n$ the lemma gives $B\ge c(n/\log n)\exp(-ab/n)$ with an absolute $c>0$. Indeed, replacing $n$ in the denominator by $n-11m$ increases the exponent in absolute value by a bounded amount in this range.
+For $ab\le n\log n$ the lemma gives $B\ge c(n/\log n)\exp(-ab/n)$ with an absolute $`c>0`$. Indeed, replacing $n$ in the denominator by $n-11m$ increases the exponent in absolute value by a bounded amount in this range.
 
-Fix any constant $K>0$. For all sufficiently large $n$ there exists a single Latin square in which every rectangle in all three orientations with
+Fix any constant $`K>0`$. For all sufficiently large $n$ there exists a single Latin square in which every rectangle in all three orientations with
 
 ```math
 a,b\le K\sqrt{n\log n},
@@ -102,6 +102,6 @@ a,b\le K\sqrt{n\log n},
 ab\le n\left(\frac12\log n-3\log\log n\right)
 ```
 
-misses at least $c'\sqrt n(\log n)^2$ labels, with $c'>0$ absolute. In fact $B$ is at least a constant times this quantity, and there are at most $\exp(O_K(\sqrt n(\log n)^{3/2}))$ choices of the rectangle and orientation. The union bound applies.
+misses at least $c'\sqrt n(\log n)^2$ labels, with $`c'>0`$ absolute. In fact $B$ is at least a constant times this quantity, and there are at most $`\exp(O_K(\sqrt n(\log n)^{3/2}))`$ choices of the rectangle and orientation. The union bound applies.
 
 Take $K=1$ and $a=b$ to obtain the lower bound in the theorem. The simultaneous conclusion will also be used for the size of a largest minimal cover.
