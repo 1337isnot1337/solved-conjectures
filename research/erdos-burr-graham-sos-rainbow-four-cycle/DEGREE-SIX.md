@@ -4,7 +4,7 @@ OpenAI Codex and Cinna Davis, 27 December 2026.
 
 In the notation of [Gyárfás, Sárközy and Wagner](https://doi.org/10.1016/j.disc.2026.115005), $f(d)$ is the smallest $n$ for which a simple $d$-regular bipartite graph on $n+n$ vertices has a partition of its edges into $d$ perfect matchings such that every four-cycle is rainbow. The [abstract with formulas](https://www.booksci.cn/literature/145980014.htm) gives $12\le f(6)\le14$.
 
-This note gives an exhaustive decision method for the two remaining orders. It does not address the unrestricted density question.
+This note gives an exhaustive decision method for the two remaining orders. Both searches finished without a coloring, so $f(6)\ge14$, and with the published upper bound $f(6)=14$. It does not address the unrestricted density question.
 
 ## Reduction to small incidence matrices
 
@@ -37,3 +37,24 @@ A partial assignment for a single color chooses a column $`y_i`$ in each row $i$
 Every color of a valid completion survives by induction. We reject a prefix with fewer than $d$ surviving assignments or a supported cell in no assignment. Starting at five rows, and always at a complete matrix, also test whether $d$ surviving assignments can partition all its supported cells. Repeatedly choose a remaining cell occurring in as few available assignments as possible, try every assignment containing it, and retain only assignments disjoint from that choice. Every partition gives a surviving branch. The first successful partition suffices for the test. The list forwarded to the next row still includes every surviving single-color assignment.
 
 At a complete matrix the column tests ensure regularity. A successful partition consists of perfect matchings by the distinct-column rule. Its four-cycles are rainbow by the first rule and properness. Conversely the row ordering and the prefix tests preserve a branch for every possible perfect B-coloring. This proves that an exhausted search decides nonexistence.
+
+## Outcome
+
+The first program excluded order 12 and, at order 13, every case with two disjoint rows. It then reached its time limit. The remaining cases were decided by [a faster version](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-burr-graham-sos-rainbow-four-cycle/check_degree_six_fast.cpp) with the same row order and column standardization. It adds the following necessary conditions, each valid in every completion.
+
+1. A column that already has $d$ ones takes no further one, and a column that needs a one in every remaining row gets it. When a column has all its ones, each color must already use it.
+2. If two columns share $q$ ones, or share $n-2d+q$ zeros, no later row may add another.
+3. Any three rows share at most $d/3$ columns.
+4. The sum of $q-t_{ij}$ over $j\ne i$ equals the budget above exactly. A prefix is dropped when the listed candidates cannot reach that total, or must exceed it.
+5. At least $n-k$ candidates must remain after $k$ rows, and they must supply enough ones for each column.
+
+| $d$ | $n$ | least row intersection | result |
+|---|---|---|---|
+| 6 | 12 | 0, 1, 2 | none |
+| 6 | 13 | 0 | none, 3.8 s |
+| 6 | 13 | 1 | none, 113 s |
+| 6 | 13 | 2 | none, 98 s |
+
+The least intersection is at most $30/12$, so these cases are complete. No run was cut off. The program also gave the expected answers in six controls: colorings for $(d,n)=(2,3),(3,7),(4,8),(5,12)$ and none for $(4,7),(5,11)$. Its source has SHA-256 `de29721d940a4de5337c149cb9166f2220273a987059b7fe6f235aa101e47b33` and the output log has SHA-256 `5b9495995ffc076c6ee06914dcf98dececf799b77fa29ebab8b745a9f2a41512`.
+
+A separate session read the first program and found no gap. A second session read the faster one, including the added conditions, and found no gap. The upper bound 14 is taken from the published abstract and was not rechecked here. The exclusion of order 13 rests on one program run.
