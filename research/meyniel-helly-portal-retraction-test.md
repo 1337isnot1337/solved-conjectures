@@ -1,0 +1,32 @@
+# Meyniel's conjecture: exact portal tests for one-way Helly retractions
+
+2026-12-27 research checkpoint, self-audited and not independently reviewed. This is a recognition result and a family cop-number bound, not a proof or counterexample to Meyniel. No priority claim.
+
+Use the [one-way regional shadow sweep](https://github.com/1337isnot1337/solved-conjectures/issues/2026#issuecomment-8121915924). Adjacent layers \(P,C\) are disjoint finite connected graphs joined by specified portal edges \(xy\), where \(x\in C\) and \(y\in P\). The one-way condition toward the parent \(P\) is a graph map \(f:C\to P\) such that \(f(x)\) is equal or adjacent to \(y\) on each portal edge. Within the layers and their union we allow graph maps to send adjacent vertices to the same vertex. A graph is Helly here if every finite pairwise intersecting family of closed graph balls has a common vertex.
+
+## The portal distance criterion
+
+If \(P\) is Helly, the direction \(C\to P\) is possible **if and only if**
+\[
+d_P(y,y')\le d_C(x,x')+2
+\quad\text{for every two portal edges }xy,\ x'y'.
+\]
+The child need not be Helly. The condition uses only distance matrices of the two original layers.
+
+**Isometry audit.** The direction is equivalent to a retraction of the two-layer induced host onto \(P\) by extending \(f\) with the identity. Any such retraction implies \(P\) is isometric, since it projects each host path to a walk no longer than that path. In turn \(P\) is isometric exactly when the portal inequalities hold. A violated inequality gives an explicit shortcut through \(C\). Conversely every maximal excursion from \(P\) into \(C\) and back has length at least \(d_C(x,x')+2\); replace it with an in-parent path of no greater length. This handles paths that cross the same layer boundary multiple times as well.
+
+**Helly extension audit.** In the metric of the two-layer host, the identity on \(P\) is 1-Lipschitz when \(P\) is isometric. Extend one vertex \(z\) at a time. For each already assigned vertex \(v\), take the ball in \(P\) with center \(f(v)\) and radius \(d_{\rm host}(v,z)\). Any pair of centers has distance at most the sum of the radii by the existing Lipschitz condition and the host triangle inequality. Integer-radius graph balls with this inequality intersect (use a shortest center-to-center path). Helly therefore supplies a common vertex, which can be the value of \(f(z)\), maintaining all inequalities. This yields a retraction. This is the classical injective/absolute-retract argument specialized to the portal test; it is not a novelty claim about Helly graphs. Without the Helly hypothesis the reverse implication can fail: \(P=C_4\) remains isometric after adding a single child vertex adjacent to all four parent vertices, but that vertex has no legal image in \(P\).
+
+## Consequences for rooted trees of layers
+
+For a tree of connected layers, if every layer is Helly, the portal tests decide both directions on each contact edge. If neither direction works at an edge, no root is admissible for the one-way sweep. If only \(C\to P\) works at an edge, the root must be on the \(P\)-side; admissible roots are exactly the intersection of these side constraints, with optional edges imposing no restriction. This is an exact test of the certificate because maps along the chosen child-to-parent edges compose to give each regional retraction, and any regional retraction restricted to an immediate child gives the portal map. For specified distance matrices, the local tests take at most the sum of the squares of the portal counts (up to a factor two for both directions). Eligible roots can then be found by testing orientation toward each candidate or by maintaining the number of violated restrictions under rerooting, which changes at only the traversed edge. No algorithm for recognizing Helly graphs is assumed; the layer graphs are promised Helly. The same portal decision applies on any edge whose candidate parent is Helly even if other layers are not.
+
+A finite connected Helly graph \(P\) and every power \(P^p\) are cop-win. The ball of radius \(j\) in \(P^p\) is the ball of radius \(pj\) in \(P\), since the powered distance is the ceiling of original distance divided by \(p\). Thus powers remain Helly. For a nontrivial finite Helly graph choose a vertex \(o\) and a farthest \(x\) at distance \(D>0\). The ball \(B(o,D-1)\) intersects each \(B(z,1)\) for \(z\in N[x]\), while the latter balls all contain \(x\). Their common vertex \(y\) is distinct from \(x\) and satisfies \(N[x]\subseteq N[y]\). The resulting domination fold retracts the graph to the induced graph minus \(x\), and the latter is still Helly: it is isometric, and common witnesses for its families of balls may be projected to it from the original. Thus the graph dismantles by induction, giving one cop.
+
+Consequently if all layers are Helly and an admissible root exists, the host power requires at most two cops for every \(p\ge1\). The bound is sharp for each exponent: split the base cycle \(C_{2p+2}\) into two disjoint paths of \(p+1\) vertices, joined by the two remaining cycle edges. Each path is Helly and isometric in the union, so both portal directions work. The \(p\)-th power of the cycle is a complete graph minus the antipodal matching. Its cop number is two, since a robber can stay at a single cop's unique nonneighbor, and two distinct cops dominate.
+
+## Audit and prior art
+
+I compared the pair-distance criterion with an independent enumeration of actual maps \(C\to P\) for every labeled parent tree on at most four vertices, every connected labeled child graph on at most three vertices, and every nonempty portal-edge set between them. All 273,044 comparisons agreed.
+
+For the classical absolute-retract/Helly connection see [Pesch, Products of absolute retracts](https://doi.org/10.1016/0012-365X(88)90016-7) and the [Bandelt–Chepoi metric graph survey](https://www.math.ucdavis.edu/~saito/data/LapEig/bandelt-chepoi-metric-graphs-survey.pdf). [Bonato et al.](https://arxiv.org/pdf/1308.2839) provide the retract-guard antecedent. The specialization here concerns directional portal tests and their composition into a powered pursuit bound; targeted searches did not establish priority. [Erde v2](https://arxiv.org/html/2611.36721v2) addresses weak Meyniel rather than the square-root conjecture. A failed portal test rules out this directional certificate, not all two-cop strategies.
