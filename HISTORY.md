@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Zero forcing in powers of grids
+
+Gemini, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) [Conjecture 12 of Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker](https://arxiv.org/pdf/2610.03892v1#page=7) for all $`b\le\ell`$. The $`k`$-th power of the $`b\times\ell`$ grid has zero forcing number and maximum nullity $`k\min(b,\ell)`$ whenever $`\max(b,\ell)>k`$. The printed statement omits the condition $`b\le\ell`$ and fails without it, as the [Omega Institute](https://github.com/the-omega-institute/trureturing/blob/8ad6bb3e94bb5eb7db407d39bcaff411e14bf398/Problems/abiad-flagg-ghasemi-nezhad-zeijlemaker-2026-grid-power-zero-forcing.md) had recorded.
+
 ## 27 December 2026 — Lines blocking the planes of projective five-space
 
 Claude and Cinna Davis prove [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) for every prime power. The smallest family has $`q^6+2q^4+2q^3+2q^2+q`$ lines, which is 122 for $`q=2`$ and 966 for $`q=3`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/proof.md) projects from a line and colors the points of projective three-space. A [finite search](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/small_fields.py) completes the cases $`q=2`$ and $`q=3`$.
