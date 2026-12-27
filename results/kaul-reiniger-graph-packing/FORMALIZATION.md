@@ -62,10 +62,12 @@ Sources: [`Truncation.lean`](../../lean/Conjectures/KaulReinigerGraphPacking/Tru
 
 Source: [`Instances.lean`](../../lean/Conjectures/KaulReinigerGraphPacking/Instances.lean).
 
-- `exists_starException`: for all $`b\ge1`$ and $`k\ge2`$ there is a star exception with $`G=kK_{b+1}`$.
-- `exists_matchingException_clique`, `exists_matchingException_bipartite`: both alternatives of the matching exception occur.
-- `join_matchingSide`: a $`d`$-clique joined to $`n-2d+1`$ independent vertices, with $`d-1`$ isolated vertices, attains equality against a perfect matching.
-- `exists_matchingSide_bipartite`: the complete bipartite alternative occurs for every odd $`d`$.
+The following examples are the witnesses used in the proofs. The theorem statements give existence and the indicated properties.
+
+- `exists_starException` proves that for every $`b\ge1`$ and $`k\ge2`$ there is a non-packing star exception of order $`k(b+1)`$ with equality in the forest bound. The proof takes $`G=kK_{b+1}`$. The statement does not prescribe the maximum degree of $`G`$.
+- `exists_matchingException_clique` proves existence of a non-packing matching exception at order $`2b`$ for each $`b\ge1`$. The proof uses the clique alternative. For odd $`b`$, `exists_matchingException_bipartite` explicitly requires a balanced bipartite graph.
+- `join_matchingSide` gives a non-packing matching-side exception of order $`2m`$ for $`1\le d\le m`$, with degeneracy $`d`$, maximum degree $`2m-d`$ on the degeneracy side and equality in the degree-sum bound. The proof joins a $`d`$-clique to $`2m-2d+1`$ independent vertices and adds $`d-1`$ isolated vertices.
+- For odd $`d\le m`$, `exists_matchingSide_bipartite` gives a non-packing matching-side exception of order $`2m`$ with a $`d`$-degenerate graph. The proof uses the complete bipartite alternative. The conclusion leaves the choice of alternative open.
 
 ## Not covered
 
