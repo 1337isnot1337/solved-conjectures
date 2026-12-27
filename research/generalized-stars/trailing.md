@@ -18,9 +18,9 @@ with $`\binom{e+2}{2}\ge b`$ and set
 ```math
  s=
  \begin{cases}
- 5 & b=2,\\
- \lceil(5b+e)/2\rceil & b\le78,\quad b\ne2,\\
- \lceil(94b+86)/37\rceil & b\ge79.
+ 5 & b=2,
+ \\ \lceil(5b+e)/2\rceil & b\le78,\quad b\ne2,
+ \\ \lceil(94b+86)/37\rceil & b\ge79.
  \end{cases}
 ```
 For every $`r\ge s`$,
@@ -365,7 +365,7 @@ indices, a contradiction. Consequently the $`T`$ chosen sets cover at
 least
 ```math
  \sum_{j=1}^{T}(1+\lfloor j/q\rfloor)
- \ \ge\
+ \ge
  \sum_{j=1}^{d+q-1}(1+\lfloor j/q\rfloor)
  =q+2d-1+\sum_{j=1}^{d-1}\lfloor j/q\rfloor
 ```

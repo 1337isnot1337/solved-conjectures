@@ -111,7 +111,7 @@ See [StarBeyondSize.lean](StarBeyondSize.lean).
 
 Consider a component on exactly $`N`$ points. For every point $`x`$ in
 it, some $`s`$-subset of the component missing from the host
-[avoids $`x`$](StarBeyondMissing.lean). Otherwise the other $`k`$ points
+[avoids](StarBeyondMissing.lean) $`x`$. Otherwise the other $`k`$ points
 would form a complete host. Choose an $`r`$-clique through $`x`$ and
 another vertex $`y`$ in that clique. At $`y`$ we would count
 $`\binom{k-1}{s-1}`$ edges avoiding $`x`$ and at least
