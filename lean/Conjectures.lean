@@ -2701,4 +2701,6 @@ import Conjectures.ErdosLoxtonChainSums
 import Conjectures.ErdosNathansonSquarefreePartitions
 import Conjectures.ErdosVertexCriticalOrientations
 import Conjectures.ErdosPrescribedCriticalPoints
+import Conjectures.ErdosAggregatePowerSums
+import Conjectures.Erdos177EntropyNecessity
 import Conjectures.ErdosHananiSignedCesaro

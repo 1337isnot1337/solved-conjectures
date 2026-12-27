@@ -141,7 +141,7 @@ lemma gridD_mul {j : ℕ} (hj : j ≤ M) : gridD M w c (w * j) = 2 * c j := by
   · exact fun h => absurd (mem_range.mpr (by omega)) h
 
 omit hw in
-lemma gridD_last : gridD M w c (M * w + 1) = 2 * c (M + 1) + 
+lemma gridD_last : gridD M w c (M * w + 1) = 2 * c (M + 1) +
     ∑ j ∈ range (M + 1), if M * w + 1 = w * j then 2 * c j else 0 := by
   unfold gridD
   rw [ite_eq_left rfl, add_comm]

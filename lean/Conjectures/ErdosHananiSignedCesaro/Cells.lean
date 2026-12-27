@@ -120,7 +120,7 @@ lemma hasSum_tri {s : ℝ} (hs : 0 < s) (hs2 : s ≤ 1 / 2) (x : ℝ) :
   have h' := h.mul_left (1 / (2 * s * π ^ 2))
   have e : (fun n : ℕ => 1 / (2 * s * π ^ 2) * (2 * (1 / (n : ℝ) ^ 2 * cos (2 * π * n * x))
       - (1 / (n : ℝ) ^ 2 * cos (2 * π * n * (x + s))
-        + 1 / (n : ℝ) ^ 2 * cos (2 * π * n * (x - s))))) 
+        + 1 / (n : ℝ) ^ 2 * cos (2 * π * n * (x - s)))))
       = fun n : ℕ => coef s n * cos (2 * π * n * x) := by
     funext n
     have h1 : cos (2 * π * n * (x + s)) + cos (2 * π * n * (x - s))

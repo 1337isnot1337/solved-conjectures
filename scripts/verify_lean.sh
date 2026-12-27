@@ -10260,6 +10260,8 @@ modules=(
   Conjectures.ErdosNathansonSquarefreePartitions
   Conjectures.ErdosVertexCriticalOrientations
   Conjectures.ErdosPrescribedCriticalPoints
+  Conjectures.ErdosAggregatePowerSums
+  Conjectures.Erdos177EntropyNecessity
   Conjectures.ErdosHananiSignedCesaro.Framework
   Conjectures.ErdosHananiSignedCesaro.Example
   Conjectures.ErdosHananiSignedCesaro.BlockNumbers
