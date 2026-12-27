@@ -1526,6 +1526,10 @@ python3 results/green-ruzsa-prime-sumsets/verify.py
 python3 results/green-ruzsa-prime-sumsets/check_differences.py
 ```
 
+## Kalai’s generalized upper bound conjecture for Eulerian lattices
+
+Run `python3 -I -B results/eulerian-lattice-upper-bound/check_lattice.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/check_lattice.py) checks the 16-vertex complex used in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/PROOF.md). It then builds the Eulerian lattice of rank 6 with 784 atoms and verifies its intersections, grading and intervals from the definition. It also recomputes the counts for the higher ranks. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/AUDIT.md) lists the independent reading.
+
 ## Malen’s five-colour sphere question
 
 Run `python3 -I -O -B results/malen-five-sphere/verify.py` for exact rational checks on 68 angular samples, 2,258 transverse pairs and 88 boundary chords. The [proof](../results/malen-five-sphere/proof.md) uses measure, topology and compactness to exclude four measurable colours. Lean [proves the theorem](../lean/Conjectures/SphereFiveMain.lean). The program only checks selected identities and the endpoint colouring convention. See the [audit](../results/malen-five-sphere/audit.md) for sources and limits.
