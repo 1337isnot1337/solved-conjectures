@@ -1,6 +1,12 @@
 # The general position spectrum interval conjecture
 
-**Partial result for Conjecture 4.30:** the complete orientation spectrum is an interval for every pseudoforest. This page proves it for forests, and [UNICYCLIC.md](UNICYCLIC.md) adds the unicyclic components. More generally, the spectrum restricted to acyclic orientations is an interval for every distance-hereditary graph, and its upper endpoint agrees with the unrestricted upper endpoint. The lower endpoint can differ for cyclic graphs. We also give an exact formula and linear-time recurrence for the general position number of any oriented tree, as requested in the tree clause of Problem 5.2 of the [same paper](https://arxiv.org/html/2604.15909v1). The full interval conjecture for arbitrary graphs is not claimed.
+**Every finite simple graph with a Hamilton path has an interval spectrum.** For order at least two the spectrum consists of every integer from $`2`$ through $`c(G)`$, the largest order of an induced comparability subgraph. See the [proof](HAMILTON.md), [Lean theorems](GPHamilton.lean) and [verification instructions](INTERVAL.md#lean-verification). This settles the traceable case of [Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25). The conjecture for arbitrary graphs remains open.
+
+The [source and sink theorems](SOURCE-FORCE.md) also apply to graphs without a Hamilton path. They describe how to prescribe a source while fixing the exterior, and when a terminal set must attain its capacity.
+
+## Related results and earlier cases
+
+The complete orientation spectrum is an interval for every pseudoforest. This page proves it for forests, and [UNICYCLIC.md](UNICYCLIC.md) adds the unicyclic components. More generally, the spectrum restricted to acyclic orientations is an interval for every distance-hereditary graph, and its upper endpoint agrees with the unrestricted upper endpoint. The lower endpoint can differ for cyclic graphs. We also give an exact formula and linear-time recurrence for the general position number of any oriented tree, as requested in the tree clause of Problem 5.2 of the [same paper](https://arxiv.org/html/2604.15909v1).
 
 The [unicyclic case](UNICYCLIC.md) extends the unrestricted interval result to every pseudoforest by taking sums over components.
 
@@ -14,7 +20,7 @@ For [triangle-free graphs with a Hamilton path](TRIANGLE-FREE.md), let $`k`$ be 
 
 The [full interval for maximum degree at most three](SUBCUBIC.md) holds for every triangle-free graph with a Hamilton path. More generally, a triangle-free terminal segment of maximum degree at most three gives all scores through its own maximum in any graph with a Hamilton path. The finite proof examines suffixes through order twenty.
 
-For a traceable graph $`G`$ of order at least two, write $`c(G)`$ for the largest order of an induced comparability subgraph. The [cut-vertex theorem](CUT-VERTEX.md) and [separating-pair theorem](TWO-CUT.md) give the full interval $`[2,c(G)]`$ whenever deleting one or two vertices disconnects $`G`$. In particular any counterexample among traceable graphs of order at least four would have to be 3-connected.
+For a traceable graph $`G`$ of order at least two, write $`c(G)`$ for the largest order of an induced comparability subgraph. The [cut-vertex theorem](CUT-VERTEX.md) and [separating-pair theorem](TWO-CUT.md) give the full interval $`[2,c(G)]`$ whenever deleting one or two vertices disconnects $`G`$.
 
 The [Lean proof](GPTwoCut.lean) permits the two vertices anywhere on a Hamilton path. Its main reductions use the [consecutive case](CONSECUTIVE-PAIR.md), extending the [triangle-free argument](ANTICOMPLETE.md), and the [endpoint case](ENDPOINT-CUT.md), which already gives the result on a Hamilton cycle. A [separated segment](HIGH.md) of the path handles a further case. A [twelve-vertex example](TWO-CUT.md#why-a-separate-argument-is-necessary) rules out all three placements in every Hamilton order.
 

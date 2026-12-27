@@ -120,6 +120,8 @@ The formal statement in [GPJoins.lean](GPJoins.lean) uses a finite vertex type a
 - [GPLongEnds.lean](GPLongEnds.lean) proves the [distant endpoint theorem](LONG-ENDS.md#distant-endpoints) using the lower range for separated ends and [a pair of induced paths](SEPARATED.md).
 - [GPThreeCut.lean](GPThreeCut.lean) gives the [full interval when three vertices separate two noncomplete ends](THREE-CUT.md) of a Hamilton path. It uses the [connector argument](GPThreeConnector.lean), [two forced shortcuts](GPThreeForce.lean) and a [prefix rotation](GPThreeReroute.lean).
 - [GPGeoTerminal.lean](GPGeoTerminal.lean) proves that a connected [terminal set with a cut vertex](TERMINAL-CUT.md) attains its capacity in the full graph when the set admits no transitive orientation. [GPGeoSuffix.lean](GPGeoSuffix.lean) covers every Hamilton suffix with a cut vertex, using the [shortest-path argument](GPGeoPotential.lean) and [a single-edge reversal](GPGeoReversal.lean).
+- [GPSourceForce.lean](GPSourceForce.lean) and [GPSourceAnchor.lean](GPSourceAnchor.lean) prove the [source and sink theorems](SOURCE-FORCE.md).
+- [GPHamilton.lean](GPHamilton.lean) gives the [full spectrum for every graph with a Hamilton path](HAMILTON.md), using [successive splits by neighbourhood](GPPivotOrder.lean), [restoration](GPPivotRestore.lean) and [a forced crossing](GPHamCross.lean).
 - [GPDegreePath.lean](GPDegreePath.lean) gives a [shorter degree-two bound](DEGREE-TWO-SHORT.md) in terms of the clique number. [GPTriangleDegree.lean](GPTriangleDegree.lean) completes the triangle-free case with a [direct proof of scores five through seven](DEGREE-TWO-SHORT.md#scores-five-through-seven-without-enumeration).
 - [GPTriangleBand.lean](GPTriangleBand.lean) proves the [upper interval for triangle-free traceable graphs](TRIANGLE-FREE.md#reduction-to-the-terminal-vertices). The small-score part uses a separate C++ search.
 
@@ -130,7 +132,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-Clear1nsight used OpenAI Codex for the separating-pair, degree-two, clique extension, terminal cut and three-vertex separation proofs and their formalization. The script compiles 163 modules with warnings treated as errors on Lean 4.35.0. It checks 79 conclusions, audits 533 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+Clear1nsight used OpenAI Codex for the separating-pair, degree-two, clique extension, terminal cut, three-vertex separation and Hamilton path proofs and their formalization. The script compiles 189 modules with warnings treated as errors on Lean 4.35.0. It checks 89 conclusions, audits 599 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 
