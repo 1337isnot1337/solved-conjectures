@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
+
+A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
+
 ## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
 
 A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/FORMALIZATION.md): the gap dichotomy for a Pisot spectrum plus a scaled copy. The corollary for square roots uses Feng’s theorem as an explicit hypothesis in one direction. The entry’s Lean status becomes partial, and the conjecture remains open.
