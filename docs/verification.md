@@ -1,5 +1,9 @@
 # Verification
 
+## Banakh–Protasov on cellular coarse structures
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/PROOF.md) is written. It quotes Blass on interval partitions, Miller on rapid ultrafilters in Laver’s model and a lower bound of Banakh. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/REVIEW.md) gives the reviewed version, the points checked, the comparison with these sources and the search for earlier work.
+
 ## Hendrey–Wood on optimal tree-decompositions for maximum degree four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
