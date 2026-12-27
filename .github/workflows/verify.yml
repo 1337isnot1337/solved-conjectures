@@ -843,6 +843,15 @@ jobs:
       - name: Check determinants on subgroups of free groups
         if: ${{ !contains(steps.scope.outputs.skip, ',v3208,') }}
         run: python3 -I -B results/free-pro-p-perfect-automorphisms/check_determinants.py
+      - name: Check unimodality of pure O-sequences by codimension
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3279,') }}
+        working-directory: results/pure-o-unimodality
+        run: |
+          python3 -I -B -O check_codim13.py
+          g++ -std=c++17 -O3 -march=native -fopenmp -Wall five_variables.cpp -o "$RUNNER_TEMP/five-variables"
+          "$RUNNER_TEMP/five-variables" 1 1 4 | tee "$RUNNER_TEMP/five-variables.txt"
+          grep -q "impossible, 88792 classes, 26252151 joins" "$RUNNER_TEMP/five-variables.txt"
+          "$RUNNER_TEMP/five-variables" 1 0 4 | grep "possible, for example"
       - name: Check the examples of non-unimodal level algebras
         if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
         run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
@@ -2086,6 +2095,22 @@ jobs:
           cat "$RUNNER_TEMP"/bbk-rect-*.txt
           test "$failed" = 0
           test "$(grep -c '^a=[0-9]* .* ok ' <(cat "$RUNNER_TEMP"/bbk-rect-*.txt))" = 75
+      - name: Check the numerators for the odd q-products
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3278,') }}
+        working-directory: results/bbk-nonnegative-numerators
+        run: |
+          g++ -std=c++17 -O3 -march=native steps.cpp -o "$RUNNER_TEMP/bbk-steps"
+          pids=()
+          for range in "9 67" "68 73" "74 77" "78 80"; do
+            "$RUNNER_TEMP/bbk-steps" $range > "$RUNNER_TEMP/bbk-steps-${range% *}.txt" &
+            pids+=("$!")
+          done
+          failed=0
+          for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
+          cat "$RUNNER_TEMP"/bbk-steps-*.txt
+          test "$failed" = 0
+          test "$(grep -c '^a=[0-9]* .* ok ' <(cat "$RUNNER_TEMP"/bbk-steps-*.txt))" = 72
+          python3 -I -B tails.py
       - name: Check Erdős–Gyárfás exterior matching and acyclic cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v384,') }}
         run: |
@@ -2586,6 +2611,9 @@ jobs:
       - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
         if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
         run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check intersecting families with distinct set sizes
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
+        run: python3 -I -B results/distinct-size-fractional-families/check_construction.py
       - name: Check symmetric tournament matrices with few labels and rational linear functions
         if: ${{ !contains(steps.scope.outputs.skip, ',v3238,') }}
         env:
@@ -2600,6 +2628,9 @@ jobs:
           python3 -I -B results/metsch-plane-blockers/small_fields.py colorings3
           python3 -I -B results/metsch-plane-blockers/small_fields.py colorings2
           python3 -I -B results/metsch-plane-blockers/small_fields.py lines2
+      - name: Check the half-conics for square-complementary graphs with large chromatic number
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3259,') }}
+        run: python3 -I -B results/squco-chromatic-number/check.py
       - name: Check exact rational Banach-space Tverberg constructions for Polyanskii Open Problems 27 and 29
         if: ${{ !contains(steps.scope.outputs.skip, ',v3179,') }}
         run: python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py
