@@ -23,7 +23,7 @@ The source is [Favacchio and Migliore, *On the weak Lefschetz property for certa
 
 ## Mathematical readings
 
-Two independent readings have been requested.
+An OpenAI Codex session that took no part in the work read the [proof](PROOF.md) completely and found no gap. It noticed the misprint in Lemma 4.1(a) of the paper, and the proof now derives the formula directly. A second independent reading has been requested.
 
 ## Computer check
 
