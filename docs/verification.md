@@ -18,6 +18,10 @@ Run `python3 -I -B results/simplified-de-bruijn/verify.py` with Python 3 and its
 
 For words of length three, `verify.py cnf s135.cnf` writes the finite system. Refute it with a SAT solver that writes DRUP proofs, such as Glucose 4 through python-sat. Compile the [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) with `g++ -O2 -std=c++17 -o rup rup.cpp` and run `python3 test_rup.py ./rup s135.cnf s135.drup`. This checks the refutation and confirms that damaged versions of it are refused. The hosted checks run the [controls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/test_rup.py) of the checker but do not repeat this refutation.
 
+## Alon and coauthors on interleaving points on convex curves
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
 ## Croft’s question on rotating a body inside a convex set
 
 The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) and the [theorem on hulls of balls centred on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) have written proofs that use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md) gives the reviewed versions, the points checked, a numerical cross-check of the counterexample and the search for earlier work.

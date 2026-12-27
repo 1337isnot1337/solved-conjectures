@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Interleaving points on convex curves
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) that $`13d+1`$ points on a convex curve in $`\mathbb R^d`$ always have a point in their convex hull that lies in the convex hull of every set interleaving with them. The number known since 2008 was quadratic in $`d`$, and Alon, Kaplan, Nivasch, Sharir and Smorodinsky [asked](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27) whether that is necessary. A linear number is necessary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) counts the sign changes of a random affine function with Cauchy coefficients. It gives smaller weak nets for points on convex curves and answers a [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327) from December 2026 on alternating Tverberg partitions.
+
 ## 27 December 2026 — Universal graphs for classes with few balls
 
 Claude and Cinna Davis answer [Lehner’s Problem 35.3](https://dimag.ibs.re.kr/home/cook/wp-content/uploads/sites/14/2026/09/Open_Problems_Matrix_IBS_2023-tinyupdate2026.pdf#page=26) from the MATRIX–IBS workshop list. Every class of locally finite graphs with at most exponentially many balls of radius $`r`$ [has a countable universal graph of finite maximum degree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) also shows that no weaker bound on the number of balls is enough, even for graphs of maximum degree 3.
