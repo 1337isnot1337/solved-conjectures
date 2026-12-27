@@ -848,6 +848,7 @@ STATUS_LABEL_SLUGS = {
     "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
     "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
     "Ruzsa’s exponent gap for higher sumsets": "ruzsa-higher-sumsets",
+    "Griffiths’s question on consecutive restricted sumsets": "griffiths-restricted-sums",
     "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
     "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
     "Grekos’s typical order problem": "grekos-typical-order",

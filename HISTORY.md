@@ -500,6 +500,10 @@ The [partial classification for Erdős 596](https://github.com/1337isnot1337/sol
 
 OpenAI Codex and Cinna Davis settle [Ruzsa’s exponent gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) for finite sums in torsion-free abelian groups. When the first addition increases an integer set by $`D`$ points, at most its starting size, the largest second increase has order $`D^{3/2}`$. The proof gives matching bounds at prescribed sizes for every pair of fixed positive orders.
 
+## 27 December 2026 — Consecutive restricted sumsets
+
+OpenAI Codex and Cinna Davis give a negative answer to [Griffiths’s Question 1.2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md). The number of distinct sums divided by the number of subsets can increase toward the middle layer. For every sufficiently large even set size, each order in a fixed interval near the middle admits a counterexample.
+
 ## 26 December 2026 — Repository layout
 
 The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.
