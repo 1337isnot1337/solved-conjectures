@@ -66,9 +66,9 @@ Suppose first that
 ```
 Every $`t\in L`$ then has $`\rho(t)\gt m/2`$, so $`L`$ is a subgroup $`H`$. Counting nonzero ordered differences gives
 ```math
- |H|\le 1+\frac{m(m-1)}{\lfloor m/2\rfloor+1}\le 2m-3 .
+ |H|\le \left\lfloor 1+\frac{m(m-1)}{\lfloor m/2\rfloor+1}\right\rfloor\le 2m-3 .
 ```
-Here the last inequality follows directly for even $`m\ge4`$ and odd $`m\ge5`$. Choose $`b\in B`$. Then $`B\subset b+H`$ and for each $`v\in 2b+H`$ we have $`|B\cap(v-B)|\ge2m-|H|\ge3`$. At most two members of the cyclic group solve $`2x=v`$, so $`v`$ is represented by two different elements. We have proved
+The outer floor uses the integrality of $`|H|`$. Before rounding, the expression is $`2m-5+12/(m+2)`$ for even $`m\ge4`$ and $`2m-3+4/(m+1)`$ for odd $`m\ge5`$. Choose $`b\in B`$. Then $`B\subset b+H`$ and for each $`v\in 2b+H`$ we have $`|B\cap(v-B)|\ge2m-|H|\ge3`$. At most two members of the cyclic group solve $`2x=v`$, so $`v`$ is represented by two different elements. We have proved
 ```math
  R=2b+H,\qquad r=|H|\ge m .
  \tag{6}
