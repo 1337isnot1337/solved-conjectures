@@ -6,11 +6,15 @@ We also obtain a quantitative bound under a different hypothesis. If every gener
 
 Run `python3 tree_messages.py` and `python3 message_audit.py` for the frequency bound. Run `python3 span_four.py` here with NumPy, SciPy and a C++20 compiler. It constructs the overlap graph and checks every claimed weight vector by explicitly enumerating the compatible unions. No priority is claimed.
 
-**Lean status:** Partial. Both frequency bounds are fully formalized: `518208/1000000` under incidence girth at least sixteen for every `k ≥ 3`, and `657/1000` under linearity for `k ≥ 15`. The full cyclic span-four formalization remains incomplete. The [high-girth receipt](../../docs/verification/frankl-components-44516856625/high-girth-theorem.json) records its exact 64-module strict-source, all-owned-axiom, and stock-kernel checks. See the [authoritative scope and remaining gaps](../../docs/lean-checkpoints-2.md#complete-frankl-high-girth-frequency-theorem).
+**Lean status:** Complete for both classes of generators. [@Nickrobbins95](https://prove2.me/submissions/4262f401-976f-477c-a34f-409083b5582d) proved the [half-frequency bound](https://prove2.me/theorems/df483039-f1b6-582d-93e7-65d8b3ba98e3?view=graph) for cyclic windows of four positions at every cycle length. The proof counts each distinct union once, including the empty union, and requires a nonempty generator. Prove2Me checked the proof and its [four supporting proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#cyclic-generators).
+
+The shared Lean package proves both all-point frequency bounds. The [64-module verification](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/frankl-components-44516856625/high-girth-theorem.json) covers the high-girth proof. The [earlier report](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-checkpoints-2.md#complete-frankl-high-girth-frequency-theorem) describes the separate effort to formalize the written certificate argument.
+
+### Earlier certificate checks
 
 The integer local checker and its maximal-cover equivalent have passed strict Lean source checks, the axiom audit, and independent kernel replay. These theorems establish checker semantics and soundness. The finite window weight tables remain a separate obligation. [Checker scope and reproduction](../../docs/frankl-fc-formalization.md#local-maximal-cover-checker)
 
-The full Vaughan shortcut and all cyclic span-four families on at most six sites are now checked in Lean. The period-seven-through-ten residual results retain an explicit graph-membership hypothesis. The remaining window and graph data are required for the complete span-four theorem. [Exact checked packet](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-fc-packet-6544adcc.json)
+The full Vaughan shortcut and all cyclic span-four families on at most six sites are now checked in Lean. The period-seven-through-ten residual results retain an explicit graph-membership hypothesis. That approach still needs the remaining window and graph data. The accepted Prove2Me proof covers these lengths directly. [Exact checked packet](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-fc-packet-6544adcc.json)
 
 The exact mask checker and finite-domain constructor are also checked and registered. They support literal short-cycle generator masks. Their [hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-mask-domains-a632fc82.json) records the ten-module gate. The [reproduced candidate rows](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/frankl-generator-families/width_four_weight_candidates.json) and [independent literal replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/frankl-generator-families/replay_small_cyclic_weight_candidates.py) remain candidate-data evidence until their full Lean batches pass.
 
@@ -23,6 +27,10 @@ generic theorems from candidate data; the
 records all five hosted receipts.
 
 ## Prove2Me submissions
+
+**Cyclic span four**
+
+[Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/frankl-generator-families/goal.lean) · [@Nickrobbins95](https://prove2.me/submissions/4262f401-976f-477c-a34f-409083b5582d) · 27 December 2026 · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/frankl-generator-families.lean) · [Dependencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#cyclic-generators)
 
 **Supporting statements**
 
