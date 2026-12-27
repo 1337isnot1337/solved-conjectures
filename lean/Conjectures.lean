@@ -2713,3 +2713,4 @@ import Conjectures.ShallitResidueLength
 import Conjectures.AckelsbergRichterBohr
 import Conjectures.RuzsaPeriodicAttainment
 import Conjectures.KVWXColorability
+import Conjectures.AbdiSchwarczMfmcTest

@@ -829,6 +829,11 @@ jobs:
       - name: Check the shifted-sum counterexamples for pure O-sequences
         if: ${{ !contains(steps.scope.outputs.skip, ',v580,') }}
         run: python3 -I -B -O results/hsz-shifted-sums/check_shifted_sum.py
+      - name: Check the PS ear counterexample and two-ball thresholds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v600,') }}
+        run: |
+          python3 -I -B -O results/ps-ear-purity/check_ps_five.py
+          python3 -I -B -O results/ps-ear-purity/check_ps_thresholds.py
       - name: Check Stanley purity results on density, series expansions and bounded type
         if: ${{ !contains(steps.scope.outputs.skip, ',v521,') }}
         run: |
@@ -998,6 +1003,7 @@ jobs:
           python3 results/erdos-general-position-pinned-distances/check_circle_concentration.py
           python3 results/erdos-general-position-pinned-distances/check_bisector_moments.py
           python3 results/erdos-general-position-pinned-distances/check_four_grids.py
+          python3 results/erdos-general-position-pinned-distances/check_axis_separation.py
           python3 results/erdos-general-position-pinned-distances/check_sparse_trapezoids.py
           python3 results/erdos-general-position-pinned-distances/check_sparse_pair_moments.py
           python3 results/erdos-general-position-pinned-distances/check_atomic_limits.py

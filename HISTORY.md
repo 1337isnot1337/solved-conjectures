@@ -8,9 +8,9 @@ The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangul
 
 OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
 
-## 27 December 2026 — Rosen’s greedy pair count (Erdős 954)
+## 27 December 2026 — Lean proof of the test for ideal clutters
 
-The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
+A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
 
 ## 27 December 2026 — Common tiling complements in cyclic groups
 
@@ -54,6 +54,10 @@ A new Lean module proves the [odd-$`k`$, $`k=2`$ and universal-bound rows](resul
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Rosen’s greedy pair count (Erdős 954)
+
+The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
+
 ## 27 December 2026 — Pythagorean averages under prime approximation
 
 The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
@@ -65,6 +69,10 @@ A [partial result on Scottish Book 107](https://github.com/1337isnot1337/solved-
 ## 27 December 2026 — Lower density and planar rectifiability
 
 A [packing argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/README.md) gives a sufficient lower density of 0.685 for countable rectifiability of planar Borel sets of finite length. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) verifies the geometric exclusions. Besicovitch’s strict one-half problem remains open.
+
+## 27 December 2026 — PS ear decompositions
+
+OpenAI Codex and Cinna Davis disprove [Klee and Nugent’s Conjecture 10](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v27i3p17/pdf/#page=6). The [counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/PROOF.md) start with ten vertices in dimension five and use the [fewest possible added balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/SPHERE.md). With two added balls, [finite certificates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/THRESHOLDS.md) also give sharp size thresholds. The complexes violate circuit elimination and leave Stanley’s matroid conjecture open.
 
 ## 27 December 2026 — Shifted sums of pure O-sequences
 
@@ -121,6 +129,10 @@ A new Lean module proves that [positive entropy forces summability of the recipr
 ## 27 December 2026 — Smooth isosystolic surfaces
 
 [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) has an affirmative existence answer. Shortest noncontractible loops pass through every point in smooth examples of genus two and of [every genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md). The [variation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) rules out smooth local maximizers of the systolic ratio in any conformal class on a closed surface of negative Euler characteristic. The results appear together with [independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md).
+
+## 27 December 2026 — Exceptional bisectors at individual pins
+
+The [new criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/LOCAL-AXES.md) of OpenAI Codex and Cinna Davis allows different exceptional lines at each pin, with a bound on the average list size. This confines the [necessary contribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/TIGHT-LISTS.md) to lines carrying intermediate numbers of pins and reflected pairs. [Rotated copies of four grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/AXIS-SEPARATION.md) distinguish the local lists from any fixed number of global directions. The [site-centered question](https://github.com/1337isnot1337/solved-conjectures/issues/969) remains open.
 
 ## 27 December 2026 — Inscribed squares on arms and spirals
 
