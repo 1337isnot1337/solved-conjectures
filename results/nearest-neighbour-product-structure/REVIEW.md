@@ -21,7 +21,15 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read all
 - Intersections of adjacent bags are cliques in the original pieces, also when edges are deleted after gluing. A path that leaves a bag returns through the same clique and avoids the extra vertices.
 - The diameter bound for the pieces and both conclusions for $`d\ge3`$ and $`k\ge2`$.
 
-The text here is the reviewed text. The reader did not run the program. Claude ran it for $`L\le4`$ with no failure.
+The text here is the reviewed text. The reader did not run the program.
+
+## Program
+
+The program tests each condition explicitly and stops with exit status 1 at the first failure. It does not use `assert`, which `python3 -O` would remove. An earlier version did, and it also accepted an upper limit of 0 and then checked nothing. Claude ran the present version.
+
+- `python3 -I check.py 4` passes for $`L=1,2,3,4`$, and `python3 -I -O check.py 3` passes for $`L=1,2,3`$.
+- The limits `0` and `-1`, a limit that is not a number, and a missing limit are rejected with exit status 1. For `0` this was also tested with `-O`.
+- Three altered copies fail for $`L\le2`$, with and without `-O`. One expects the radius $`2L+2`$, one has larger balls, and one omits some of the contacts.
 
 This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
 

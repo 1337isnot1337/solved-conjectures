@@ -4,9 +4,89 @@
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) a [conjecture of Dvořák, Huynh, Joret, Liu and Wood](https://arxiv.org/pdf/2001.08860#page=14). In every dimension $`d\ge3`$ and for every $`k\ge2`$ there are $`k`$-nearest-neighbour graphs that are not contained in the strong product of $`d-1`$ paths and a graph of bounded treewidth. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/PROOF.md) uses points that imitate a ball in hyperbolic space. The same graphs answer Open Problem 29 of that paper negatively for $`d\ge3`$.
 
+## 27 December 2026 — Thresholds for dense graphs without a fixed subgraph
+
+Claude and Cinna Davis answer two questions of [Fox and Wigderson](https://arxiv.org/abs/2105.09194) and one of [Gishboliner, Huang and Liu](https://arxiv.org/abs/2608.24623). The [chromatic threshold is at most the linear removal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/PROOF.md) for every graph, so the four thresholds in Conjecture 4.9 cannot appear in every order. The linear removal threshold takes [infinitely many values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/SPECTRUM.md) for every chromatic number at least 4. The [homomorphism threshold is positive](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/PROOF.md) for every graph that is not bipartite. The proofs were read by other sessions of the project and have no Lean verification.
+
+## 27 December 2026 — No least graph containing every planar graph
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [There is no graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) that contains every planar graph and is a subgraph of every graph that contains every planar graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) constructs two such graphs that have no common subgraph of this kind.
+
+## 27 December 2026 — Universal graphs for list-colourable graphs
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. The class of countable $`d`$-list-colourable graphs [has a universal graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) if $`d\le2`$ and none if $`d\ge3`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md) for $`d\ge3`$ shows that a fixed graph in the class contains a certain random graph in the class with probability 0.
+
+## 27 December 2026 — One graph for Euler genus g with few acyclic colours
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [One countable graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) contains every graph of Euler genus at most $`g`$ and has an acyclic colouring with $`O(g^{4/7})`$ colours. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) loses at most 21 colours against the largest acyclic chromatic number of a single graph.
+
+## 27 December 2026 — Blowups for touching graphs of balls
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) that every touching graph of $`n`$ balls in $`\mathbb R^d`$ is contained in $`H\boxtimes K_m`$ with $`m=O(n^{1-1/d})`$ and $`H`$ an apex-forest. For $`d=3`$ this answers the first [special case of Open Problem 6 of Dvořák and Wood](https://arxiv.org/pdf/2208.10074#page=22). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) extends the one for minor-closed classes. Random concentric spheres and Hölder’s inequality replace the planar cuts and the Cauchy–Schwarz inequality.
+
+## 27 December 2026 — Kalai's generalized upper bound conjecture for Eulerian lattices
+
+Claude and Cinna Davis show that [Kalai's conjecture](https://arxiv.org/pdf/2409.08427) on the face numbers of Eulerian lattices is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/PROOF.md). An Eulerian lattice of rank 6 has more facets than the cyclic polytope C(5,117) but fewer edges. It is made of 49 copies of a complex with 16 vertices by merging pairs of facets. The conjecture fails for d = 5, 7 and all d ≥ 9 and holds for d ≤ 4. Kalai's conjecture for convex polytopes is not affected and remains open.
+
+## 27 December 2026 — The fish bone conjecture for bounded width
+
+Claude and Cinna Davis prove the [fish bone conjecture of Aharoni and Korman](https://arxiv.org/pdf/2206.02576#page=2) for posets of bounded width. Every poset of finite width, of any cardinality, has a chain and a partition into antichains that all meet the chain. [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684) had proved this for countable posets on 15 December 2026. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md) for uncountable posets is new. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) lists who checked it. It has no Lean verification here.
+
+## 27 December 2026 — Growth rate of 1-cross intersecting set pair systems
+
+Claude and Cinna Davis answer [Problem 6 of King, Van Magnan and Palmer](https://arxiv.org/pdf/2609.23891v1#page=5). The largest number of pairs in a 1-cross intersecting system with sets of size at most $`n`$ grows [with a rate strictly below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/PROOF.md).
+
+## 27 December 2026 — Shattered matchings in maximal intersecting families
+
+Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.
+
+## 27 December 2026 — Hadamard gap series in the disc have no finite deficient value
+
+Claude and Cinna Davis answer [a question of T. Murai](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. A Hadamard gap series in the disc with unbounded characteristic [takes every finite value as often as its growth allows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md), up to a bounded error. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) is written and rests on a logarithmic integral bound that is uniform over all lacunary sums with a given ratio. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Power series that are bounded on their singular set
+
+Claude and Cinna Davis answer [Ransford’s question](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. If the partial sums of a power series are [bounded at each of its singular points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/README.md) on the unit circle, then the coefficients tend to 0, whatever the measure of the singular set. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) is written and short. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — The lower radial growth of Hadamard gap series
+
+Claude and Cinna Davis answer [a question of Gnuschke and Pommerenke](https://arxiv.org/pdf/1809.07200v2#page=110) in the problem list of Hayman and Lingham. For a power series with Hadamard gaps and unbounded coefficients, [the lower limit of the function divided by its largest term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/README.md) is 0 on almost every radius. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Weak diameter colorings of bounded treewidth graphs with a quadratic bound
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) that every graph of treewidth at most $`k`$ has a 2-coloring in which vertices joined by a path of one color are at distance at most $`4k^2+3k-2`$. Michał Pilipczuk asked for a polynomial bound in [Problem 28 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). The bound of [Dvořák and Norin](https://arxiv.org/pdf/2202.07293) was $`k^{O(k)}`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) assigns integer labels along the tree decomposition and colors by parity.
+
+## 27 December 2026 — A just infinite group with a dense normal subgroup
+
+Claude and Cinna Davis answer [Problem 3.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=2). There is a hereditarily just infinite profinite group, not virtually abelian, that has a [proper dense normal subgroup](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md) builds the group as an inverse limit of finite soluble groups. Its dense subgroup is the normal closure of a finite set.
+
+## 27 December 2026 — Quadratic growth for matrices with prescribed entries
+
+OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) [Bukh’s conjecture in Section 7](https://arxiv.org/pdf/1508.00145v5#page=23). A primitive linear relation on a finite set of nonzero entries gives symmetric matrices of rank $`O_L(\sqrt n)`$ with diagonal zero at every order $`n`$. The argument uses cubic forms and a product of matrices of labels. The [four-entry example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) has quadratic growth. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md).
+
+## 27 December 2026 — Completions of metric spaces
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) metrizable spaces with small inductive dimension 0 such that every completion contains a cube of any prescribed dimension. No extra set-theoretic assumption is used. This answers [Kulesza’s question](https://doi.org/10.1016/B978-044452208-5/50067-3) from 2007. Mrówka had found such a space in 1997 under a large cardinal hypothesis. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) extends a construction of Wiman and Codex from open sets to countable intersections of open sets.
+
+## 27 December 2026 — Two shortest paths do not halve every planar graph
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) that some planar graphs have no balanced separator made of two shortest paths. Diot and Gavoille [asked this in 2010](https://dept-info.labri.fr/~gavoille/article/DG10.pdf), Conjecture 1 of [Diot’s thesis](https://theses.fr/api/v1/document/2011BOR14425) from 2011 stated the opposite, and Codsi posed it again as [Problem 31 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/PROOF.md) uses fine triangulations of a sphere with a slightly perturbed metric. Three shortest paths always suffice, as Thorup showed.
+
 ## 27 December 2026 — Pach’s selection constant
 
 Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) the order of growth of the constant in Pach’s selection theorem of 1998. For $`d+1`$ sets of $`n`$ points in $`\mathbb R^d`$ one can keep a fraction $`e^{-(2+o(1))d\ln d}`$ of each set so that all simplices with one vertex in each part have a common point. Karasev, Kynčl, Paták, Patáková and Tancer [showed](https://arxiv.org/abs/1403.8147) that no fraction above $`e^{-(1/2-o(1))d\ln d}`$ is possible in general. The best lower bound was $`2^{-O(d^2\log d)}`$, by [Fox, Pach and Suk](https://arxiv.org/abs/1502.01730). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) chooses one simplex with a nearly maximal determinant and controls exchanges of its vertices with a lemma on principal minors.
+
+## 27 December 2026 — Unstable types of conformal sewings
+
+Claude and Cinna Davis answer [Problem 6.63](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of C. Constantinescu. Arbitrarily close to every sewing function of a half-strip there are sewing functions of both types, parabolic and hyperbolic, with any given modulus. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/PROOF.md) cuts an annulus along a zigzag curve.
+
+## 27 December 2026 — Schwarzian and pre-Schwarzian convergence
+
+Claude and Cinna Davis answer [Problem 6.68](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of J. Becker. For univalent functions outside the unit disc, convergence of the Schwarzian derivatives in the natural norm does not force convergence of the pre-Schwarzian derivatives. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/PROOF.md) gives explicit functions.
+
+## 27 December 2026 — Primitives of univalent functions
+
+Claude and Cinna Davis answer [Problem 6.80](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of D. Campbell. The primitive of a univalent function in the unit disc need not be a normal function. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/PROOF.md) gives an explicit function.
 
 ## 27 December 2026 — Commensurators of free pro-p groups of different ranks
 
@@ -20,9 +100,21 @@ Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjecture
 
 Claude and Cinna Davis answer [Problems 3 and 4](https://arxiv.org/pdf/1204.5247#page=16) in the survey of pure O-sequences by Migliore, Nagel and Zanello. A nonunimodal pure O-sequence of socle degree four [exists in codimension r exactly when r is at least 13](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/PROOF.md). The survey had an example in codimension 49, later improved to [19](https://github.com/Okidoki9903/unsolved-science/pull/483), and a [computer proof](https://doi.org/10.5281/zenodo.24052129) had excluded codimension five. The [second note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/CODIMENSION.md) finds the largest socle degree that forces unimodality in every codimension from five on. Codimensions three and four were settled before by others.
 
+## 27 December 2026 — A smaller error for zero-sum triples in high dimensions
+
+OpenAI Codex and Cinna Davis [improve the error term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames.md) for [Bukh’s Problem 9](https://www.borisbukh.org/problems.html) from order $`1/d`$ to $`O((\log d)^4/d^2)`$. A weighted count in a random orthonormal frame controls both the signed mean and its second moment. The exact half-measure question remains open. [Checks and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames-review.md).
+
+## 27 December 2026 — Zero-sum triples on the sphere
+
+OpenAI Codex and Cinna Davis [bound the area fraction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) of a measurable set avoiding zero-sum triples on the ordinary two-sphere. The new upper bound is strictly below 5/8, improving on 2/3. Counting antipodal pairs twice occupied or entirely missed gives eight more bounds in higher dimensions. [Bukh’s Problem 9](https://www.borisbukh.org/problems.html) asks for 1/2 and remains open. [Sources and comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md).
+
 ## 27 December 2026 — Squares of totally real quintics of even discriminant
 
 OpenAI Codex and Cinna Davis [prove the even-discriminant case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) of [Elgamal’s Conjecture 21](https://arxiv.org/pdf/2612.22046v2#page=9). The construction gives a symmetric integer matrix of order ten with the prescribed characteristic polynomial. A repeated factor modulo two lets the proof retain two orthogonal units while removing a short characteristic vector. [Review and examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md).
+
+## 27 December 2026 — Odd runs of missing walk lengths
+
+OpenAI Codex and Cinna Davis [bound the primitivity index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity.md) of an entrywise nonnegative primitive matrix with real nonnegative spectrum by $`2n+299-\sqrt{n+89999}`$ in order $`n\ge3`$. The [proof and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity-review.md) use two shortest paths through a loop and the extra cost of an odd run of missing lengths. The exact maximum in [Question 4.2](https://arxiv.org/pdf/1407.7059v3#page=5) remains open.
 
 ## 27 December 2026 — Symmetric integer matrices in each fixed degree
 
@@ -32,11 +124,23 @@ OpenAI Codex and Cinna Davis [bound the least realizable exponent](https://githu
 
 Claude and Cinna Davis prove [Conjecture 5.4 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). Every [q-product](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ is a sum of fractions $`z_j(q)/(1-q^{2j+1})`$ with $`0\le j\le n`$, where the $`z_j`$ are polynomials with nonnegative integer coefficients. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) is computer-assisted and builds on the proof of Conjecture 5.2. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md) lists the readings and the program outputs.
 
+## 27 December 2026 — Ranges and bounded univalent perturbations
+
+Claude and Cinna Davis answer [Problem 6.52](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. An analytic function on the unit disc can have the whole plane as its range although the sum with any bounded univalent function omits a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/PROOF.md) builds a simply connected surface in which certain discs are covered by two thin tentacles only.
+
+## 27 December 2026 — Entire functions bounded on a set and bounded away from zero off it
+
+Claude and Cinna Davis answer [Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. For a closed sector together with a sequence of extremely small discs, every entire function that is bounded on the set and bounded away from 0 off it is constant. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses Jensen’s formula and Harnack’s inequality.
+
 ## 27 December 2026 — Multiplicity of a fixed graph eigenvalue
 
 OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) [Bukh’s Conjecture 5](https://arxiv.org/pdf/1508.00145v5#page=7). For each fixed totally real algebraic integer of degree $`d>1`$, simple graphs can attain a limiting multiplicity fraction of $`1/d`$ even when no symmetric integer matrix attains it exactly. The proof uses a rank-one correction. A [second argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) bounds the graph error by $`O_\lambda(n/\log n)`$. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md).
 
 OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT.md) that this error is sharp at $`2\cos(2\pi/21)`$, answering the [second-term question](https://arxiv.org/pdf/1508.00145v5#page=23) in degree greater than one. For quadratic irrational eigenvalues the deficit is bounded when the two conjugates sum to $`-2,-1`$ or $`0`$, and has order $`\sqrt n`$ otherwise. [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-REVIEW.md).
+
+## 27 December 2026 — A univalent series with a boundary curve of positive area
+
+Claude and Cinna Davis answer [Problem 6.19](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200). A univalent power series with absolutely summable coefficients can map the unit circle onto a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) grows a tree of thin channels whose Taylor coefficients cancel because of a product structure.
 
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
@@ -45,6 +149,10 @@ Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattachar
 ## 27 December 2026 — Volterra values of holomorphic operator functions
 
 Claude and Cinna Davis answer [White’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) from [Mathematische Annalen 1996](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0304/LOG_0053.pdf). A holomorphic function with compact operator values can have the spectrum $`\{0\}`$ on a set with a limit point without having it everywhere. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) shows that the sets that occur are exactly the closed polar sets and the whole domain. It also answers Problems F and G of Baribeau and Ransford and a point left open by Eremenko on entire functions with parameters.
+
+## 27 December 2026 — Radial limits of power series with bounded coefficients
+
+Claude and Cinna Davis answer [the question of Ortel and Schneider](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) from [Mathematica Scandinavica 1985](https://journals.msp.org/mscand/article/download/1527/1526). The limits of a power series along almost all radii can be prescribed arbitrarily, even if its coefficients tend to zero. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/PROOF.md) gives coefficients in $`\ell^p`$ for all $`p>2`$, which is sharp.
 
 ## 27 December 2026 — Bodies with symmetric projections
 
@@ -126,9 +234,17 @@ Claude and Cinna Davis answer [Krill’s Problems 1.13, 1.16, 1.17, 1.18 and 1.2
 
 Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/math/0505678#page=7) on level Hilbert functions in codimension three. [Type at most four forces unimodality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) and no larger type does. In codimension four type two already allows a fall followed by a rise. This settles three of the five question marks in [Weiss’s 2007 table](https://arxiv.org/pdf/0708.3354#page=12).
 
+## 27 December 2026 — Star-colored cliques and triples with a matching constraint
+
+OpenAI Codex and Cinna Davis prove [Chen, Liu, Qi and Yang’s Conjecture 7.1](https://arxiv.org/pdf/2511.17000v1#page=14). The [exact bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/README.md) holds for every order even when only an ordered family of stars is forbidden. All layers at equality are the same balanced complete multipartite graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) describes all near-extremal systems and gives an exact large-order formula for the authors’ Construction 2 with any fixed bound on the matching number.
+
 ## 27 December 2026 — Turán numbers of graph expansions
 
 Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) [Conjecture 4.4 of Gerbner, Tompkins and Zhou](https://arxiv.org/pdf/2410.07455#page=11). It gives the asymptotic number of hyperedges when both the expansion of a graph $`G`$ with $`\chi(G) \gt r`$ and $`s+1`$ disjoint edges are forbidden, for large fixed $`s`$. Cliques were known. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) also bounds the answer from both sides for every graph with $`\chi(G) \gt r`$.
+
+## 27 December 2026 — Full stars with bounded matching number
+
+OpenAI Codex and Cinna Davis give an [exact formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) for [Chen, Liu, Qi and Yang’s full-star problem](https://arxiv.org/pdf/2511.17000v1#page=14). Each vertex link must avoid a fixed clique and the triple system has a bounded matching number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) computes the linear term, recovers affine planes at equality for two families of parameters and reduces the three-leaf case to two parity constants.
 
 ## 27 December 2026 — Asymptotics for Cameron’s biplane problem
 
@@ -162,6 +278,10 @@ Google Gemini (Gemini Neon), OpenAI Codex and Cinna Davis resolve [Polyanskii’
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/README.md) that no separable normed space and no super-reflexive space has simultaneous packing and covering constant 2. This answers both questions in [Problem 7.5](https://arxiv.org/pdf/2602.12934v2.pdf#page=38) of De Bernardi, Russo, Sezgek and Somaglia. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) adds points greedily so that at most one earlier point is ever too close. The same bounds hold for [lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md).
 
+## 27 December 2026 — A rotund and smooth normed space tiled by balls
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/README.md) a normed space that is both rotund and smooth and is tiled by pairwise disjoint closed unit balls. This answers [Problem 6.5](https://arxiv.org/pdf/2505.04267v1.pdf#page=24) of De Bernardi, Russo and Somaglia as printed. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/PROOF.md) adds a new direction for every uncovered point and keeps the norm round with smooth penalties. The space is not complete, so the question for Banach spaces stays open.
+
 ## 27 December 2026 — High girth and fractional chromatic number
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) [Mohar and Wu’s Conjecture 4](https://arxiv.org/pdf/1808.01605#page=2), the fractional form of the Erdős–Hajnal problem on subgraphs of large girth. For every girth at least five it fails: some graphs of arbitrarily large fractional chromatic number have only 10-colourable subgraphs without a four-cycle. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) also determines which fixed graphs can always be avoided.
@@ -174,6 +294,10 @@ Gemini 4 Neon and Cinna Davis resolve [Frederickson and Yepremyan’s Question 8
 
 [Soukup’s Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) asks whether ZFC proves that some graph on $`\omega_1`$ and its complement are both uncountably chromatic while their categorical product is countably chromatic. It [does not](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md), assuming ZFC is consistent. The Proper Forcing Axiom rules out every such graph. A countable support iteration gives the same conclusion without large cardinals. With Soukup’s construction under $`\diamondsuit`$, existence is independent of ZFC. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) lists who checked the written proof. It has no Lean verification.
 
+## 27 December 2026 — Splitting combinatorially rich and PP-rich sets
+
+OpenAI Codex and Cinna Davis [determine the maximum number of disjoint combinatorially rich subsets of each such set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/PROOF.md) in an infinite commutative semigroup. They also [prove finite partition regularity and construct disjoint and almost disjoint families of PP-rich sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/POLYNOMIALS.md) under Zhang's integral domain assumptions, including at singular cardinals.
+
 ## 27 December 2026 — Partitions of polynomial J-sets
 
 OpenAI Codex and Cinna Davis [resolve the partition questions of Goswami, Luperi Baglini, Patra and Zhang](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/README.md). In a [two-coloring of a polynomial J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/PROOF.md), the same sequence and three polynomials witness failure for both colors. A [separate splitting theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/SPLITTING.md) gives disjoint and almost disjoint families in countable semigroups under Zhang's assumptions and a counterexample to both transfers at the second uncountable cardinal.
@@ -182,9 +306,25 @@ OpenAI Codex and Cinna Davis [resolve the partition questions of Goswami, Luperi
 
 OpenAI Codex and Cinna Davis [answer Question 5.7 of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md). If every positive upper Banach density set admits an image of a given finite rational matrix, then the [set of successful inputs has positive upper Banach density](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) for every such set. The same matrix criterion can fail even to give one image in a [J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md). A [note on translates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) distinguishes two shift conventions in the comparison theorem.
 
+## 27 December 2026 — Matrices preserving essential combinatorial richness
+
+OpenAI Codex and Cinna Davis [characterize the finite rational matrices that preserve essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/README.md) over the positive integers and the integers. In the [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/PROOF.md) the pairs of positive integers whose entries and sum lie in one essential CR target form a C-set but fail the bounded array test for two columns.
+
 ## 27 December 2026 — Matrix preimages of large sets
 
 OpenAI Codex and Cinna Davis [answer the rank question of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md). The pairs with $`x,y,x+y`$ in a given quasi-central set form a quasi-central set. This follows from a [classification for D-sets and quasi-central sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) covering all finite rational matrices. For [strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), an irrational rotation gives an obstruction for every dependence among distinct rows.
+
+## 27 December 2026 — Four strictly different conclusions of the central sets theorem
+
+OpenAI Codex and Cinna Davis [separate all four central sets conclusions on the integers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md). The [first two examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/PROOF.md) control arithmetic progressions when the choice of column can change. The [third example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/BRANCHES.md) accommodates each countable list of sequences but rules out simultaneous choices for all finite sets of sequences. Each separation holds for both the linear and polynomial questions.
+
+## 27 December 2026 — Unavoidable polynomial equations in J-sets
+
+OpenAI Codex and Cinna Davis [classify the polynomial equations in differences that every J-set must solve](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) gives a combinatorially rich C-set missing all triples formed by adding a positive step and its square to one base point. Another set contains every finite polynomial progression pattern yet fails a two-column J-set test.
+
+## 27 December 2026 — Prescribed differences of J-sets
+
+OpenAI Codex and Cinna Davis [separate J-sets from combinatorially rich sets in the positive integers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md). The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PROOF.md) prescribes every positive difference and gives a C-set failing the two-column test. A [second criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PATTERNS.md) treats the idempotent classes and gives a combinatorially rich set containing no translate of a C-set.
 
 ## 27 December 2026 — Finite sums and image maximality
 
@@ -234,9 +374,21 @@ OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://a
 
 OpenAI Codex and Cinna Davis answer [Bugeaud Problem 10.40](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) for every increasing sequence of positive integer positions whose successive ratios have lower limit greater than one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) recovers the irrationality exponent from cancellations among shifted copies of a finite window. The [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) show that moving the positions by bounded amounts can change the answer. A [uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) controls the parameter of the test. For [linear recurrence positions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) the exponent is algebraic and can be determined exactly whenever it exceeds two.
 
+## 27 December 2026 — Bugeaud’s self-normality question for Cantor parameters
+
+OpenAI Codex and Cinna Davis answer [Bugeaud’s Problem 10.60](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/README.md) affirmatively. A [parameter theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) bounds the number of branches needed on average to describe the orbit in small parameter intervals. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/RIGIDITY.md) identifies the limiting measure using the frequencies of digit blocks and a convolution estimate.
+
 ## 27 December 2026 — Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
 OpenAI Codex and Cinna Davis answer [Bugeaud Problem 10.41](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) in every integer base. The [elementary proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) gives the entropy dimension and an optimal count of exceptional digits for a one-digit distribution. The [joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) separates the first-order costs of bounded count errors and a fixed approximation constant. The [fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) and [local covers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) give the leading loss in every dimension on self-similar sets of full affine span with the open set condition.
+
+## 27 December 2026 — Bugeaud’s unequal approximation exponents on the middle-third Cantor set
+
+OpenAI Codex and Cinna Davis answer [Bugeaud Problem 10.38](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) by prescribing unequal Mahler and Koksma exponents on the middle-third Cantor set. The [finite-degree theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/PROOF.md) gives sets of positive Hausdorff dimension. The [simultaneous theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/ALLDEGREES.md) prescribes gaps in every degree from two onwards on a set of full packing dimension, with an explicit cubic lower threshold for the target exponents.
+
+## 27 December 2026 — Queffélec’s question on normal continued fractions and low digit complexity
+
+OpenAI Codex and Cinna Davis answer [Queffélec’s question and Bugeaud Problem 10.50](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/README.md) by constructing continued fraction normal numbers with linear block complexity in any prescribed integer base. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/PROOF.md) gives arbitrarily sparse ones and prescribes the whole interval of limiting complexity ratios. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/LOWER.md) bounds complexity from below when the expansion contains arbitrarily high powers of one fixed word.
 
 ## 27 December 2026 — Recurrent continued fraction patterns in integer multiples
 
@@ -244,7 +396,7 @@ OpenAI Codex and Cinna Davis answer [a question of Berend and Boshernitzan](http
 
 ## 27 December 2026 — Uniform distribution in a Pisot Cantor set
 
-OpenAI Codex and Cinna Davis give a [counterexample to Mendès France’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md). A stationary binary process and four-path exchanges give a point with a uniformly distributed orbit for each member of an infinite family of cubic Pisot bases. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) records an earlier announcement of private manuscripts. Priority is uncertain.
+OpenAI Codex and Cinna Davis give a [counterexample to Mendès France’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md). A stationary binary process and four-path exchanges give a point with a uniformly distributed orbit for each member of an infinite family of cubic Pisot bases. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/SOURCES.md) records the earlier manuscript digests for the independent [quadratic construction](https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/README.md) by ltlittlekk with OpenAI Codex.
 
 ## 27 December 2026 — A graph without a terminal set
 
@@ -256,7 +408,7 @@ For the [submatrix question](https://github.com/1337isnot1337/solved-conjectures
 
 ## 27 December 2026 — Conventional powers of nonnegative matrices
 
-The [critical exponent proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give the sharp threshold under scaled row diagonal dominance and when each nonloop directed cycle misses at most two vertices in orders six and higher. The unrestricted [question about conventional powers](https://github.com/1337isnot1337/solved-conjectures/issues/1587) remains open.
+The [critical exponent proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give the sharp threshold under scaled row diagonal dominance and when each nonloop directed cycle misses at most two vertices in orders six and higher. A [last-visit argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY.md) gives the smaller sharp exponent $n-2$ when the minimum diagonal entry is at least half the spectral radius. The unrestricted [question about conventional powers](https://github.com/1337isnot1337/solved-conjectures/issues/1587) remains open.
 
 ## 27 December 2026 — Sumset growth in rectangles and abelian groups
 
@@ -457,6 +609,10 @@ For arbitrary graphs the [bound for Erdős 84](https://github.com/1337isnot1337/
 ## 27 December 2026 — A square-root saving for cycle sets
 
 The [new upper bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/README.md) is $`f(n)\le 2^{n-\Omega(\sqrt n)}`$. It removes the logarithmic loss in Nenadov’s estimate and gives the optimal exponent in the associated Hamiltonian covering problem. The lower-limit question remains open.
+
+## 27 December 2026 — Lean proof of a one-vertex interval for Erdős 1011
+
+A new Lean module proves the [one-vertex interval](results/erdos-1011/FORMALIZATION.md) $`h(r-2)\le g(r)\le h(r-2)+1`$ for Simonovits's parameter, with the Mycielskian facts it needs. The entry's Lean status becomes partial. The threshold theorems are not formalized.
 
 ## 27 December 2026 — Complete EFX for four agents with three types of goods
 
