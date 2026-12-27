@@ -2569,3 +2569,6 @@ jobs:
       - name: Check exact rational Banach-space Tverberg constructions for Polyanskii Open Problems 27 and 29
         if: ${{ !contains(steps.scope.outputs.skip, ',v3179,') }}
         run: python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py
+      - name: Check the counterexamples to Achour's saturation conjecture
+        if: ${{ !contains(steps.scope.outputs.skip, ',v584,') }}
+        run: python3 -I -B results/achour-saturation/verify.py

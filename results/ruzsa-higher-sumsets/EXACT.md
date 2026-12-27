@@ -17,8 +17,8 @@ Let $`M_{r,h}(m,D)`$ be the maximum of $`|A+hB|-|A+rB|`$ over such pairs of sets
  M_{r,h}(m,D)
  \asymp_{r,h}
  \begin{cases}
-   D^{2-r/h},& D\le m,\\
-   m^{2-r/h}(D/m)^{h/r},& D\ge m .
+   D^{2-r/h},& D\le m,
+   \\ m^{2-r/h}(D/m)^{h/r},& D\ge m .
  \end{cases}
  \tag{1}
 ```

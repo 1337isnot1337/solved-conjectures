@@ -372,6 +372,9 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Achour’s saturation conjecture": "achour-saturation",
+    "The Stanley–Iarrobino property in codimension four": "gorenstein-four-si",
+    "Zero forcing in powers of grids": "grid-power-zero-forcing",
     "Metsch’s conjecture on lines blocking the planes of PG(5,q)": "metsch-plane-blockers",
     "Polyanskii’s Banach-space no-dimensional Tverberg problems": "polyanskii-banach-tverberg",
     "Mohar–Wu’s fractional Erdős–Hajnal conjecture": "fractional-erdos-hajnal",

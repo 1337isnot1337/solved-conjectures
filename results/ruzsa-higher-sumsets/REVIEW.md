@@ -7,6 +7,8 @@
 * [Theorem 1 and the general upper estimate](https://github.com/1337isnot1337/solved-conjectures/blob/057e0c2857e38963c4a296a5c1c7a24e29ac9d40/research/ruzsa-higher-sumsets/PROOF.md), SHA-256 `28c784306313d6ac2c05a4e4bb2af50d1a98b57925f9a215d59201dceb9a5530`.
 * [Theorem 2 at exact input sizes](https://github.com/1337isnot1337/solved-conjectures/blob/057e0c2857e38963c4a296a5c1c7a24e29ac9d40/research/ruzsa-higher-sumsets/EXACT.md), SHA-256 `fd9585bba6fa695f61d1e4e8d71c70230cc56d7ca4cdc2e6ae4f6b523ae5e0fa`.
 
+For GitHub rendering we moved the TeX row break in (1) to the start of the next line. The [publication copy of Theorem 2](EXACT.md) has SHA-256 `48b28f088ef5e277453fde762438a3bfb632da04dec3d8ab0bee7468177aa8c0`. Comparison with the reviewed proof gives identical text after whitespace is removed. The landing page has the same display adjustment.
+
 Two other Codex sessions independently checked both proofs, taking Plünnecke’s inequality as given. Neither reported a gap.
 
 * One reader checked the minimum ratios, the integer order that guarantees a new point in every translate, and both reasons the projections have size at most $`d_a`$. In particular the first changed position of a projected tuple remains the first changed position in its parent even for nonconsecutive indices. The reader checked the entropy calculation for orders with $`r\nmid h`$, both bounds at the crossing of the triangular number and $`H`$, and the small-excess constructions, including $`k=3`$ and $`m=D=r=1`$.
