@@ -19,7 +19,8 @@ The [finite reduction](vertex.md) leaves four test orders
 $`14,21,28,23`$, with maxima $`30,45,61,50`$ respectively.
 As in the [five-vertex case](four.md), we look for a small set to
 delete. Here a clique can cross the set. We bound the cost of such
-cliques by counting pairs of triples.
+cliques by counting pairs of triples. The same count of four-cliques
+also holds with [one more triple per vertex](eleven.md).
 
 ## Finding six vertices
 

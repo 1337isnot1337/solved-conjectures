@@ -37,7 +37,9 @@ component on thirteen points cannot be optimal in this range.
 At $`s=3,r=4,k=5`$ the conditions (1) fail. A [separate intersection
 argument](four.md) still gives the exact interval (2), here $`D=6`$ or
 $`D=7`$. At seven a [second construction](four.md#equality-at-cap-seven)
-can also attain the rounded count.
+can also attain the rounded count. At $`s=3,r=4,k=6`$ a
+[six-vertex deletion argument](eleven.md) gives the exact interval
+$`D=10`$ or $`D=11`$, including [all optimizers at ten](ten.md).
 
 The second summand of $`D_*`$ is the extra cost of a new member after
 all $`(r-1)`$-sets on $`k-1`$ points in the colex shadow count. Compare
