@@ -27,6 +27,12 @@ has conjugacy classes of size at most two in the chosen action,
 yet every abelian automorphism group needs at least the square root
 of the graph order up to a subpolynomial factor in its orbit count.
 
+A [reachability estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/transitive-expander-cutoff/reach.md)
+also allows a large set of symmetries with small conjugacy classes
+that need not form a subgroup. In particular it gives cutoff for
+bounded-degree Cayley expanders on groups of order $`N`$ with
+$`N^{1-o(1)}`$ conjugacy classes.
+
 The [companion estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/transitive-expander-cutoff/orbit-entropy.md)
 shows that abelian actions need at least logarithmically many orbits
 and gives expanding families attaining that order. The
