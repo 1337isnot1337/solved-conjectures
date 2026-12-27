@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Earlier proof of the growth criteria for weak Lefschetz
+
+The growth criteria in our page on [weak Lefschetz in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) were not new. aadrianvv’s collection has them in [SMALL-RISE](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md), [EVEN-CENTER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/EVEN-CENTER.md) and [SPERNER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SPERNER.md), committed on 14 December 2026. Our search missed these files. The pages now credit them, and our proof stays as an independent later one. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) is not affected. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) compares the statements.
+
 ## 27 December 2026 — Zeros of bounded analytic functions close to the reals
 
 Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$, formulated with the normalisation of his density theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.
