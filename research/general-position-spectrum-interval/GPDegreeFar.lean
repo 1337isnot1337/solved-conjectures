@@ -46,7 +46,7 @@ private theorem isolated_cluster (sym : ∀ u v, U u v ↔ U v u)
   · intro b hb
     exact (mem_singleton.mp hb).symm ▸ iso
 
-private theorem next_front (ord : PathOrder U univ r) (ra : r a = i) :
+theorem next_front (ord : PathOrder U univ r) (ra : r a = i) :
     front r (i+1) = insert a (front r i) := by
   ext b
   simp only [mem_insert, mem_front]
@@ -58,10 +58,10 @@ private theorem next_front (ord : PathOrder U univ r) (ra : r a = i) :
 
 /-- The first vertex outside the initial clique has a unique contact v.
 Removing v isolates that vertex, leaving the two cliques apart. -/
-private theorem single_contact (m : MissingDegree U t) (ord : PathOrder U univ r)
+theorem long_single_contact (m : MissingDegree U t) (ord : PathOrder U univ r)
     (ra : r a = i) (fit : i + 3 ≤ t)
     (cl : Clique U (front r i)) (dl : Clique U (front (reverseRank r) (t-i-2)))
-    (sep : ∀ b ∈ front r (i+2), ∀ c ∈ front (reverseRank r) (t-i-2), ¬ U b c)
+    (sep : ∀ b ∈ front r (i+1), ∀ c ∈ front (reverseRank r) (t-i-2), ¬ U b c)
     (hv : v ∈ front r i) (av : U a v) (hz : z ∈ front r i) (az : ¬ U a z)
     (only : ∀ b ∈ front r i, U a b → b = v) : False := by
   let C := front r i
@@ -75,16 +75,12 @@ private theorem single_contact (m : MissingDegree U t) (ord : PathOrder U univ r
     rw [card_union_of_disjoint split, card_front ord _ (by omega),
       show D.card = t-i-2 from card_front (reverse_order m.sym ord) _ (by omega)]
     omega
-  rw [next_front ord ra] at split path count
+  rw [next_front ord ra] at split path count sep
   have out : H ≠ univ := by
     intro eq
     change H.card + 1 = t at count
     rw [eq, card_univ] at count
     omega
-  have sep' : ∀ b ∈ insert a C, ∀ c ∈ D, ¬ U b c := by
-    intro b hb
-    rw [← next_front ord ra] at hb
-    exact sep b (mem_front.mpr (lt_trans (mem_front.mp hb) (Nat.lt_succ_self _)))
   have vc : v ∈ insert a C := mem_insert_of_mem hv
   have av' : a ≠ v := fun e => m.loopless v (e ▸ av)
   have vz : v ≠ z := fun e => az (e ▸ av)
@@ -100,11 +96,11 @@ private theorem single_contact (m : MissingDegree U t) (ord : PathOrder U univ r
     · exact fun b hb c hc => cl b (mem_of_mem_erase hb) c (mem_of_mem_erase hc)
     · exact fun b hb ab => ne_of_mem_erase hb (only b (mem_of_mem_erase hb) ab)
     · intro b hb
-      exact sep' b (insert_subset_insert a (erase_subset v C) hb)
+      exact sep b (insert_subset_insert a (erase_subset v C) hb)
   have uniform : ∀ b ∈ H.erase v, ∀ c ∈ H.erase v, U b c → U v b → U v c := by
     intro b hb c hc bc vb
-    have left := (mem_union.mp (mem_of_mem_erase hb)).resolve_right fun h => sep' v vc b h vb
-    have right := (mem_union.mp (mem_of_mem_erase hc)).resolve_right fun h => sep' b left c h bc
+    have left := (mem_union.mp (mem_of_mem_erase hb)).resolve_right fun h => sep v vc b h vb
+    have right := (mem_union.mp (mem_of_mem_erase hc)).resolve_right fun h => sep b left c h bc
     rcases mem_insert.mp right with rfl | hc'
     · exact (m.sym _ _).mp av
     · exact cl v hv c hc' (ne_of_mem_erase hc).symm
@@ -206,10 +202,10 @@ private theorem exceptional_contact (m : MissingDegree U t)
 
 /-- After reordering, the first three vertices induce a path. The
 outer-ends reduction now necessarily leaves a clique of size two. -/
-theorem early_gap (m : MissingDegree U t) (ord : PathOrder U univ r)
+theorem long_early_gap (m : MissingDegree U t) (ord : PathOrder U univ r)
     (lo : 2 ≤ i) (fit : i + 3 ≤ t)
     (cl : Clique U (front r i)) (dl : Clique U (front (reverseRank r) (t-i-2)))
-    (sep : ∀ b ∈ front r (i+2), ∀ c ∈ front (reverseRank r) (t-i-2), ¬ U b c)
+    (sep : ∀ b ∈ front r (i+1), ∀ c ∈ front (reverseRank r) (t-i-2), ¬ U b c)
     (ra : r a = 0) (ru : r u = 1) (rz : r z = 2) (az : ¬ U a z) : False := by
   have ha : a ∈ front r i := mem_front.mpr (by omega)
   have hu : u ∈ front r i := mem_front.mpr (by omega)
@@ -218,7 +214,7 @@ theorem early_gap (m : MissingDegree U t) (ord : PathOrder U univ r)
     exact az (cl a ha z (mem_front.mpr (by omega)) (fun e => by have := congrArg r e; omega))
   have za : ¬ U z a := fun e => az ((m.sym _ _).mp e)
   have zu := (m.sym u z).mp (ord.next u (mem_univ _) z (mem_univ _) (by omega))
-  refine single_contact m ord (show r z = i by omega) fit cl dl sep hu zu ha za ?_
+  refine long_single_contact m ord (show r z = i by omega) fit cl dl sep hu zu ha za ?_
   intro b hb zb
   have := mem_front.mp hb
   have nz : r b ≠ 0 := by
@@ -226,6 +222,15 @@ theorem early_gap (m : MissingDegree U t) (ord : PathOrder U univ r)
     have eq := ord.inj b (mem_univ _) a (mem_univ _) (e.trans ra.symm)
     exact za (eq ▸ zb)
   exact ord.inj b (mem_univ _) u (mem_univ _) (by omega)
+
+/-- Specialization when one further vertex is also separated. -/
+theorem early_gap (m : MissingDegree U t) (ord : PathOrder U univ r)
+    (lo : 2 ≤ i) (fit : i + 3 ≤ t)
+    (cl : Clique U (front r i)) (dl : Clique U (front (reverseRank r) (t-i-2)))
+    (sep : ∀ b ∈ front r (i+2), ∀ c ∈ front (reverseRank r) (t-i-2), ¬ U b c)
+    (ra : r a = 0) (ru : r u = 1) (rz : r z = 2) (az : ¬ U a z) : False :=
+  long_early_gap m ord lo fit cl dl
+    (fun b hb => sep b (mem_front.mpr (Nat.lt_succ_of_lt (mem_front.mp hb)))) ra ru rz az
 
 /-- The terminal cases only require the outer cliques and the exclusion
 of a reordering that puts an induced path in the first three positions. -/
@@ -257,7 +262,8 @@ theorem terminal_contacts (m : MissingDegree U t) (ord : PathOrder U univ r)
     · exact (m.sym _ _).mp (all b hb')
     · exact cl b hb' c hc' ne
   by_cases only : ∀ b ∈ front r i, U a b → b = v
-  · exact single_contact m ord ra fit cl dl sep vc av zc az only
+  · exact long_single_contact m ord ra fit cl dl
+      (fun b hb => sep b (mem_front.mpr (Nat.lt_succ_of_lt (mem_front.mp hb)))) vc av zc az only
   push Not at only
   obtain ⟨u, uc, au, uv⟩ := only
   have span : i + 2 + (t-i-2) ≤ Fintype.card V := by omega

@@ -1,9 +1,9 @@
 import GPTwinDefs
 
 /-!
-# Hamilton orders with a clique between two attachment vertices
+# Hamilton orders with a separated block between two attachment vertices
 
-The ranks of p and q delimit the clique. Admissible edges join the
+The ranks of p and q delimit the block. Admissible edges join the
 two outside parts, including their attachment vertices. We minimize the
 sum of the strict exterior lengths over all such paths and crossings.
 -/
@@ -14,9 +14,55 @@ open Finset
 variable {V : Type*} [Fintype V] [DecidableEq V] {U : Arcs V} {r : V → ℕ}
     {X : Finset V} {p q a b : V} {t : ℕ}
 
+/-- Between p and q the block may have arbitrary internal edges.
+Its only possible external neighbours are p and q. -/
+structure Boundary (U : Arcs V) (X : Finset V) (p q : V) : Prop where
+  adj : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q
+  px : p ∉ X
+  qx : q ∉ X
+  pq : p ≠ q
+
+omit [Fintype V] [DecidableEq V] in
+theorem Boundary.rev (h : Boundary U X p q) : Boundary U X q p :=
+  ⟨fun x hx y edge => (h.adj x hx y edge).imp_right Or.symm, h.qx, h.px, h.pq.symm⟩
+
+omit [Fintype V] [DecidableEq V] in
+theorem Boundary.of_ear (h : Ear U X p q) : Boundary U X p q :=
+  ⟨fun x hx y edge => ((h.adj x hx y).mp edge).imp_left And.left, h.px, h.qx, h.pq⟩
+
+theorem Boundary.cut (sym : ∀ u v, U u v ↔ U v u) (ear : Boundary U X p q)
+    (ne : X.Nonempty) (out : 3 ≤ (univ \ X).card) :
+    DisconnectedOn U ((univ.erase p).erase q) := by
+  obtain ⟨x, hx⟩ := ne
+  obtain ⟨z, hz, zp, zq⟩ : ∃ z, z ∉ X ∧ z ≠ p ∧ z ≠ q := by
+    by_contra! h
+    have sub : univ \ X ⊆ ({p,q} : Finset V) := by
+      intro z hz
+      by_cases zp : z = p
+      · simp [zp]
+      exact mem_insert_of_mem (mem_singleton.mpr (h z (mem_sdiff.mp hz).2 zp))
+    have := (card_le_card sub).trans_eq (card_pair ear.pq)
+    omega
+  have xp : x ≠ p := fun eq => ear.px (eq ▸ hx)
+  have xq : x ≠ q := fun eq => ear.qx (eq ▸ hx)
+  refine ⟨↑X, x, by simp [xp, xq], z, by simp [zp, zq], hx, hz, ?_⟩
+  have stay (a b : V) (ha : a ∈ X) (hb : b ∈ (univ.erase p).erase q) (e : U a b) :
+      b ∈ X := by
+    simp only [mem_erase] at hb
+    exact (ear.adj _ ha _ e).elim id (fun h => (h.elim hb.2.1 hb.1).elim)
+  exact fun a ha b hb e => ⟨fun h => stay _ _ h hb e, fun h => stay _ _ h ha ((sym a b).mp e)⟩
+
+theorem Boundary.not_first (m : MissingDegree U t) (ear : Boundary U X p q) (ne : X.Nonempty)
+    (high : t ≤ cap U (univ \ X)) (ord : PathOrder U univ r) : r p ≠ 0 := by
+  have := high.trans (capacity_le_card U _)
+  have := m.low
+  intro zero
+  exact m.miss ((endpoint_cut_spectrum U m.sym m.loopless ord q p zero
+    (Boundary.cut m.sym ear ne (by omega)) t).mpr ⟨by omega, m.high.le⟩)
+
 structure GapPath (U : Arcs V) (t : ℕ) (r : V → ℕ) (X : Finset V) (p q : V) : Prop where
   ord : PathOrder U univ r
-  ear : Ear U X p q
+  ear : Boundary U X p q
   pq : r p + 1 < r q
   inside : ∀ z, z ∈ X ↔ r p < r z ∧ r z < r q
   sides : 2 ≤ X.card → 1 ≤ r p ∧ 1 ≤ reverseRank r q
@@ -117,7 +163,7 @@ theorem GapPath.cap (path : GapPath U t r X p q) :
   rw [split]
   exact cap_union U _ _
 
-/-- The open interval between the attachments has exactly the clique size. -/
+/-- The open interval between the attachments has exactly the block size. -/
 theorem GapPath.card (path : GapPath U t r X p q) : X.card + r p + 1 = r q := by
   have := path.pq
   have eq : X = front r (r q) \ front r (r p+1) := by

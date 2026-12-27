@@ -17,7 +17,7 @@ variable {V : Type*} [Fintype V] [DecidableEq V] {A B H K S : Finset V}
 /-- Sink moves in H preserve all arcs into a disjoint set K when no
 arc from outside K enters K. Keep the full selected set, and force the
 order on every arc within H whose tail is selected. -/
-private theorem force_off (sym : ∀ u v, U u v ↔ U v u) (miss : Bip.Missing U t)
+theorem force_off (sym : ∀ u v, U u v ↔ U v u) (miss : Bip.Missing U t)
     (o : Orients U D) (hi : t ≤ score D)
     (closed : ∀ u v, v ∈ K → D u v → u ∈ K) (dis : Disjoint H K)
     (r : V → ℕ) (inj : ∀ u ∈ H, ∀ v ∈ H, r u = r v → u = v) :

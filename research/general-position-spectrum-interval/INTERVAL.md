@@ -112,6 +112,12 @@ The formal statement in [GPJoins.lean](GPJoins.lean) uses a finite vertex type a
 - [GPEndpointCut.lean](GPEndpointCut.lean) treats a [cut vertex after deleting a Hamilton path endpoint](ENDPOINT-CUT.md). [GPHamiltonianCut.lean](GPHamiltonianCut.lean) rotates a Hamilton cycle to cover any separating pair and proves the degree-two corollary.
 - [GPDegreeFull.lean](GPDegreeFull.lean) gives the [exact spectrum for every traceable graph with a vertex of degree two](DEGREE-TWO.md). [GPCrossTerminal.lean](GPCrossTerminal.lean) and [GPDegreeFar.lean](GPDegreeFar.lean) handle the cases with and without a crossing edge of small exterior capacity.
 - [GPTwinFull.lean](GPTwinFull.lean) covers a [clique with two common outside neighbours](CLIQUE-EAR.md). It uses [orientations within the clique](GPTwinUpper.lean) for high scores and [moving a vertex onto a geodesic](GPTwinGate.lean) for lower scores. [GPTwinSmall.lean](GPTwinSmall.lean) gives the corollary for a component of order at most two after deleting two vertices.
+- [GPMiddle.lean](GPMiddle.lean) proves the [inclusive interval through the outside capacity](SEPARATED-MIDDLE.md) for a segment with arbitrary chords. [GPMiddleReposition.lean](GPMiddleReposition.lean) places a prescribed traversal in a Hamilton order.
+- [GPPathComponent.lean](GPPathComponent.lean) proves the [full interval for a path component](PATH-COMPONENT.md) with [a capacity step](GPPathComponentUpper.lean) above the exterior bound.
+- [GPComponentClique.lean](GPComponentClique.lean) proves the [clique component theorem](CLIQUE-COMPONENT.md) via [a tournament construction](GPComponentTournament.lean) and [the three-clique case](GPComponentTriple.lean). [GPComponentSmall.lean](GPComponentSmall.lean) gives the [corollary for at most three vertices](CLIQUE-COMPONENT.md#three-vertices).
+- [GPDualMiddle.lean](GPDualMiddle.lean) gives the [full interval](HIGH.md) when a vertex remains outside the segment and its two attachments. It combines the preceding proofs with [two exclusion orders sharing a vertex](DUAL.md) and [forcing outside the segment](GPDualForce.lean).
+- [GPTwoCut.lean](GPTwoCut.lean) gives the [full interval for every traceable graph with a separating pair](TWO-CUT.md). It uses the [lower range for two anticomplete noncomplete ends](LONG-ENDS.md), [transfer](GPScatteredTransfer.lean) from a fixed orientation and [growth of a suffix](GPScatteredGrowth.lean).
+- [GPLongEnds.lean](GPLongEnds.lean) proves the [distant endpoint theorem](LONG-ENDS.md#distant-endpoints) using the lower range for separated ends and [a pair of induced paths](SEPARATED.md).
 - [GPDegreePath.lean](GPDegreePath.lean) gives a [shorter degree-two bound](DEGREE-TWO-SHORT.md) in terms of the clique number. [GPTriangleDegree.lean](GPTriangleDegree.lean) completes the triangle-free case with a [direct proof of scores five through seven](DEGREE-TWO-SHORT.md#scores-five-through-seven-without-enumeration).
 - [GPTriangleBand.lean](GPTriangleBand.lean) proves the [upper interval for triangle-free traceable graphs](TRIANGLE-FREE.md#reduction-to-the-terminal-vertices). The small-score part uses a separate C++ search.
 
@@ -122,7 +128,7 @@ cd lean
 lake env bash ../research/general-position-spectrum-interval/verify_interval.sh
 ```
 
-Clear1nsight used OpenAI Codex for the separating-pair, degree-two and clique extension proofs and their formalization. The script compiles 90 modules with warnings treated as errors on Lean 4.35.0. It checks 56 conclusions, audits 351 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
+Clear1nsight used OpenAI Codex for the separating-pair, degree-two and clique extension proofs and their formalization. The script compiles 135 modules with warnings treated as errors on Lean 4.35.0. It checks 72 conclusions, audits 465 public theorems for axioms and replays all modules with `leanchecker`. Only subsets of `propext`, `Classical.choice` and `Quot.sound` were used.
 
 ## Finite checks
 

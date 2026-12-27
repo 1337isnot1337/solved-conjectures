@@ -2,10 +2,10 @@ import GPCrossTerminal
 import GPTwinCrossBase
 
 /-!
-# Terminal sets for a crossing around a clique
+# Terminal sets for a crossing around a separated block
 
 The shared terminal-set argument uses the two opposite outer cliques.
-All allowed changes of Hamilton order keep the intervening clique
+All allowed changes of Hamilton order keep the intervening block
 between its two attachment vertices.
 -/
 

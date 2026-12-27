@@ -126,7 +126,7 @@ private theorem twin_order (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, �
 omit [Fintype V] in
 /-- Change only the arcs incident with x. Among vertices of A keep
 just the first one as an out-neighbour of x. -/
-private theorem extend_rank (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+theorem extend_rank (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (o : Orients U D) (xa : x ∉ A) (rank : Ranked (restricted D A) A s A.card)
     (entry : ∀ u v, v ∈ A → D u v → u = x ∨ u ∈ A)
     {r : V → ℕ} (ord : PathOrder U (insert x A) r) (first : r x = 0)
