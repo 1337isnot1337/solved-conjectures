@@ -35,6 +35,8 @@ A separate Gemini reader compared the sliding statement with both versions and s
 
 An independent Codex reader then checked the entire companion proof, SHA-256 `54111cd4a0146a628d758a0cff5d9ed150ca48d90f719aba8ed1bdb1b47bcc9f`, against the unchanged sliding theorem and the published definitions. The reader confirmed the digit bound with repeated terms, the finite support argument, the construction on existing columns, the finite intersections with auxiliary choices, and both directions of image domination. No gap was reported.
 
+The publication copy of the companion proof, SHA-256 `39b247a5db7ed58a23f73f27f88fc71e213016c413054a8b4d903e9075afce18`, moves the words “of $`D`$” outside one hyperlink. The [GitHub rendering check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52082486041/job/161042283451) identified a missing formula when the link ended in a mathematical expression. Restoring the old link boundary recovers the exact reviewed version.
+
 Neither proof uses a computational certificate. These are internal written checks. There is no external referee report or Lean verification.
 
 ## Search for previous answers

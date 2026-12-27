@@ -13,7 +13,7 @@ All inputs have positive integer coordinates. Write $`\mathrm{Im}(Ax)`$ for the 
 
 By [Definition 1.7 and the paragraph following it](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=5), $`A`$ image dominates $`B`$ if for every input $`x`$ there is an input $`y`$ with $`\mathrm{Im}(By)\subseteq\mathrm{Im}(Ax)`$. Image maximality of $`A`$ requires this for every IPR extension $`B`$ by rows, with no new columns.
 
-In the [construction of $`D`$](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=4), put an enumeration $`(B_j)_{j\ge0}`$ of all finite rational IPR matrices on disjoint successive blocks of columns. Write $`x^{(j)}`$ for the part of $`x`$ in block $`j`$. An entry of $`Dx`$ is a sum over a nonempty finite set of blocks, choosing one member of $`\mathrm{Im}(B_jx^{(j)})`$ from each block in the set. Every such choice occurs. This is the image formula immediately after Definition 1.6.
+In the [construction](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=4) of $`D`$, put an enumeration $`(B_j)_{j\ge0}`$ of all finite rational IPR matrices on disjoint successive blocks of columns. Write $`x^{(j)}`$ for the part of $`x`$ in block $`j`$. An entry of $`Dx`$ is a sum over a nonempty finite set of blocks, choosing one member of $`\mathrm{Im}(B_jx^{(j)})`$ from each block in the set. Every such choice occurs. This is the image formula immediately after Definition 1.6.
 
 ## A bounded matrix missing from one image
 
