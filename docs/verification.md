@@ -6,6 +6,10 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Vertex-transitive Seymour orientations
+
+The [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) checks the first two spheres in both directions, the divisibility of minimum-boundary sets, complete adjacency between adjacent blocks, and the case when the degree equals the minimum boundary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) allows directed triangles and disconnected orientations. No computation is necessary.
+
 ## Shared Lean proofs of 18 December 2026
 
 Start with the [proofs and reproduction commands](verification/shared-lean-20261218.md).
@@ -14,6 +18,10 @@ replays the compiled declarations. The [repository check](../scripts/verify_lean
 also tests the combined imports and required declarations.
 
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
+
+## Abdi–Schwarcz test for ideal clutters
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/PROOF.md) reduces a least failure of the max-flow min-cut property to a missing integer sum in a cone. The [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/AUDIT.md) checked the large-multiple argument, halving by minimal even sublists, the rank bound and the transfer to ideal clutters. No computer calculation or Lean proof is required to read the argument.
 
 ## Erdős’s planar unit-distance problem
 
@@ -65,7 +73,7 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 ## Conforti–Cornuéjols replication in rank three
 
-The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
+The Lean module [`ConfortiCornuejolsRankThree.lean`](../lean/Conjectures/ConfortiCornuejolsRankThree.lean) proves the reduction and sufficient conditions, conditional on the cited idealness theorem, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/conforti-cornuejols-rank-three/FORMALIZATION.md). The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
 
 ## Tuza’s conjecture: single-spine triangles
 
@@ -1242,7 +1250,7 @@ The Lean module [`ShiuHarmonicDenominators.lean`](../lean/Conjectures/ShiuHarmon
 
 ## Erdős’s common-difference discrepancy problem
 
-Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-fraction intersections, stopped continued-fraction partitions and automatic block correlations. The general conclusions rest on [written proofs](../results/erdos-177-discrepancy/). [Author checks and scope](../results/erdos-177-discrepancy/CHECKS.md)
+The Lean module [`Erdos177EntropyNecessity.lean`](../lean/Conjectures/Erdos177EntropyNecessity.lean) proves the necessity half of the entropy threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-177-discrepancy/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-fraction intersections, stopped continued-fraction partitions and automatic block correlations. The general conclusions rest on [written proofs](../results/erdos-177-discrepancy/). [Author checks and scope](../results/erdos-177-discrepancy/CHECKS.md)
 
 ## Klotz’s logarithmic densities
 
@@ -1568,7 +1576,7 @@ The Lean module [`SylverCoinageGrundyFour.lean`](../lean/Conjectures/SylverCoina
 
 ## Erdős–Herzog–Piranian disk-covering conjecture
 
-Run `python3 -I -B results/erdos-509-disk-covering/check_power_maps.py`. The [finite checks](../results/erdos-509-disk-covering/check_power_maps.py) compare the disk recurrence with exhaustive cutoff minimization, test examples on rays and check Chebyshev doublings. The [proofs](../results/erdos-509-disk-covering/) establish the analytic inequalities and the sharp limits. The unrestricted covering conjecture remains open. The [two-interval comparison](../results/erdos-509-disk-covering/TWO-CONTINUA.md) is a written proof using logarithmic capacity. Its [audit](../results/erdos-509-disk-covering/POWER-AUDIT.md) explains the positive mixture and the gap limit.
+The Lean module [`Erdos509QuadraticPowerMaps.lean`](../lean/Conjectures/Erdos509QuadraticPowerMaps.lean) proves the inverse-image bound and the quadratic composition bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-509-disk-covering/FORMALIZATION.md). Run `python3 -I -B results/erdos-509-disk-covering/check_power_maps.py`. The [finite checks](../results/erdos-509-disk-covering/check_power_maps.py) compare the disk recurrence with exhaustive cutoff minimization, test examples on rays and check Chebyshev doublings. The [proofs](../results/erdos-509-disk-covering/) establish the analytic inequalities and the sharp limits. The unrestricted covering conjecture remains open. The [two-interval comparison](../results/erdos-509-disk-covering/TWO-CONTINUA.md) is a written proof using logarithmic capacity. Its [audit](../results/erdos-509-disk-covering/POWER-AUDIT.md) explains the positive mixture and the gap limit.
 
 ## Green’s Problem 12 on the Möbius ladder
 
@@ -1799,6 +1807,8 @@ python3 -I -B results/komornik-upper-gaps/check-universal.py
 python3 -I -B -O results/komornik-upper-gaps/check-expanding.py
 ```
 
+The Lean module [`KomornikSquarePisot.lean`](../lean/Conjectures/KomornikSquarePisot.lean) proves the square-Pisot theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/komornik-upper-gaps/FORMALIZATION.md).
+
 The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The fourth checks two entire intervals of starting values and 15,345 finite sumsets for the [universal expansion theorem](../results/komornik-upper-gaps/universal-expansions.md). The fifth compares 2,331 window counts with two explicit densities and tests cubic bases on both sides of the threshold for [expanding bases](../results/komornik-upper-gaps/expanding-checks.md). The linked written proofs establish the infinite claims.
 
 ## Audenaert’s two-row norm-compression conjecture
@@ -1825,6 +1835,8 @@ Run `python3 results/erdos-295-unit-fraction-length/check_short_intervals.py` wi
 The Lean module [`Erdos711DistinctMultiples.lean`](../lean/Conjectures/Erdos711DistinctMultiples.lean) proves both bounds and the equivalence without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-711-distinct-multiples/FORMALIZATION.md). Run `python3 -I -B results/erdos-711-distinct-multiples/check_transfer.py` to check translated unions, fractional rotations, rounding and the ends of CRT intervals. The [comparison](../results/erdos-711-distinct-multiples/transfer.md) is a written partial theorem. [Audit and limits](../results/erdos-711-distinct-multiples/REVIEW.md)
 
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
+
+The [ordered-crown proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#triangle-free-bipartization) cover the general weighted estimate and its sparse improvement. The [Prove2Me record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns) gives the two accepted lemmas used to prove the general estimate.
 
 For the [three-colour proof](../results/erdos-23-vega/THREE-COLOURS.md), read the [switching estimates](../results/erdos-23-vega/THREE-COLOUR-IMBALANCE-MOMENTS.md) and run `python3 results/erdos-23-vega/check_three_colours.py` without optimization. The exact checker verifies strict negativity on 307 orbits of 622,995 coloured samples. The [audit](../results/erdos-23-vega/THREE-COLOUR-AUDIT.md) records the author checks and absence of independent review.
 
@@ -2515,7 +2527,7 @@ The [five-vertex proof](../results/gyarfas-nearly-bipartite/PROOF.md) uses the f
 
 ## Written results from the November 26 group
 
-The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) links the statements, proofs, primary sources and open cases. The [independence-ratio package](../results/erdos-hajnal-szemeredi-independence/) now includes the [CH example](../results/erdos-hajnal-szemeredi-independence/continuum-tree.md), [forcing proof](../results/erdos-hajnal-szemeredi-independence/iteration.md) and [audit](../results/erdos-hajnal-szemeredi-independence/coloring-audit.md). The original grid certificate now appears with [the full five-vertex proof](../results/gyarfas-nearly-bipartite/). The checks below reproduce finite parts of the other arguments, including the 45-color sail constructions and matching bounds. The forcing and consistency arguments are checked in writing. Their conclusions and scope are described on the individual result pages.
+The Lean module [`ErdosHajnalSzemerediContinuumTree.lean`](../lean/Conjectures/ErdosHajnalSzemerediContinuumTree.lean) proves the continuum tree graph and its consequence under CH and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md). The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) links the statements, proofs, primary sources and open cases. The [independence-ratio package](../results/erdos-hajnal-szemeredi-independence/) now includes the [CH example](../results/erdos-hajnal-szemeredi-independence/continuum-tree.md), [forcing proof](../results/erdos-hajnal-szemeredi-independence/iteration.md) and [audit](../results/erdos-hajnal-szemeredi-independence/coloring-audit.md). The original grid certificate now appears with [the full five-vertex proof](../results/gyarfas-nearly-bipartite/). The checks below reproduce finite parts of the other arguments, including the 45-color sail constructions and matching bounds. The forcing and consistency arguments are checked in writing. Their conclusions and scope are described on the individual result pages.
 
 | Problem | Run from the repository root | Exact checks |
 | --- | --- | --- |
@@ -4129,6 +4141,102 @@ The [scoped verification receipt](verification/first-short-proof-lean-batch.md) 
 `WaringGapSymmetryCore.source_symmetry_counterexample` proves the counterexample at each of exponents 64 and 128 with the paper’s uniform cutoff. The [source-matched receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records the exact strict build, all-owned axiom audit and stock-kernel replay. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetryUniform --require WaringGapSymmetryCore.source_symmetry_counterexample --out .candidate-artifacts/waring-gap-symmetry`.
 
 The seven-module source closure of `Conjectures.WaringGapSymmetry` passed strict compilation, all-owned axiom audit (335 declarations, 248 theorems, 108 private declarations, 14 required endpoints), and stock-kernel replay at `1229c35ae49d53008b91239b105c2dd15fdde6af`. The [result-level receipt](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) records the source hashes and exact conjecture scope. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetry --require WaringGapSymmetryCore.not_conjecture10_1 --require WaringGapSymmetryCore.not_reflection_conjecture --out .candidate-artifacts/waring-gap-symmetry`. Package-wide verification is separate.
+
+## Erdős–Weiss’s rearranged dot products
+
+The Lean module [`ErdosWeissDotProducts.lean`](../lean/Conjectures/ErdosWeissDotProducts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
+
+## Erdős–Rényi’s singular radii question
+
+The Lean module [`ErdosRenyiSingularRadii.lean`](../lean/Conjectures/ErdosRenyiSingularRadii.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-renyi-singular-radii/FORMALIZATION.md).
+
+## Conway–Croft–Erdős–Guy’s angle distribution problem
+
+The Lean module [`ConwayCroftAngles.lean`](../lean/Conjectures/ConwayCroftAngles.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/conway-croft-erdos-guy-angle-distribution/FORMALIZATION.md).
+
+## Erdős’s symmetric root count question
+
+The Lean module [`ErdosSymmetricRootCounts.lean`](../lean/Conjectures/ErdosSymmetricRootCounts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-symmetric-root-counts/FORMALIZATION.md).
+
+## Erdős–Saks–Sós on induced trees at fixed excess
+
+The Lean module [`ErdosSaksSosInducedTrees.lean`](../lean/Conjectures/ErdosSaksSosInducedTrees.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
+
+## Erdős–Harary–Klawe on connected residual graphs
+
+The Lean module [`HararyKlaweResidualGraphs.lean`](../lean/Conjectures/HararyKlaweResidualGraphs.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-harary-klawe-residual-graphs/FORMALIZATION.md).
+
+## Erdős–Fowler–Sós–Wilson on finite linear spaces
+
+The Lean module [`ErdosFowlerSosWilsonLines.lean`](../lean/Conjectures/ErdosFowlerSosWilsonLines.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-fowler-sos-wilson-lines/FORMALIZATION.md).
+
+## Burr–Erdős’s perturbation questions
+
+The Lean module [`BurrErdosPerturbedSequences.lean`](../lean/Conjectures/BurrErdosPerturbedSequences.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/burr-erdos-perturbed-sequences/FORMALIZATION.md).
+
+## Alladi–Erdős–Hoggatt on unique partitions
+
+The Lean module [`AlladiErdosHoggattPartitions.lean`](../lean/Conjectures/AlladiErdosHoggattPartitions.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alladi-erdos-hoggatt-additive-partitions/FORMALIZATION.md).
+
+## Pach–Raz–Solymosi’s rigidity conjecture
+
+The Lean module [`PachRazSolymosiRigidity.lean`](../lean/Conjectures/PachRazSolymosiRigidity.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pach-raz-solymosi-rigidity/FORMALIZATION.md).
+
+## Erdős–Szemerédi’s weak Δ-system question
+
+The Lean module [`ErdosWeakDeltaSystems.lean`](../lean/Conjectures/ErdosWeakDeltaSystems.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md).
+
+## Alavi and coauthors on path irregular hosts
+
+The Lean module [`ErdosIrregularPathHosts.lean`](../lean/Conjectures/ErdosIrregularPathHosts.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-irregular-path-hosts/FORMALIZATION.md).
+
+## Erdős on sampling at the vertices of a regular polygon
+
+The Lean module [`ErdosPolynomialSampling.lean`](../lean/Conjectures/ErdosPolynomialSampling.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-polynomial-sampling/FORMALIZATION.md).
+
+## Baek’s interweaving conjecture for laced cups
+
+The Lean module [`BaekLacedCups.lean`](../lean/Conjectures/BaekLacedCups.lean) proves the general theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/baek-laced-cups/FORMALIZATION.md).
+
+## Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs
+
+The Lean module [`ErdosThresholdSubgraphs.lean`](../lean/Conjectures/ErdosThresholdSubgraphs.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-threshold-subgraphs/FORMALIZATION.md).
+
+## Caccetta–Erdős–Vijayan’s triangle degree triples
+
+The Lean module [`ErdosTriangleDegreeTriples.lean`](../lean/Conjectures/ErdosTriangleDegreeTriples.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-triangle-degree-triples/FORMALIZATION.md).
+
+## Gyárfás–Sárközy on equal matchings under condition A
+
+The Lean module [`GyarfasSarkozyEqualMatchings.lean`](../lean/Conjectures/GyarfasSarkozyEqualMatchings.lean) proves the exact threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md).
+
+## Erdős–Loxton’s primorial chain sums
+
+The Lean module [`ErdosLoxtonChainSums.lean`](../lean/Conjectures/ErdosLoxtonChainSums.lean) proves the power lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-loxton-chain-sums/FORMALIZATION.md).
+
+## Erdős–Nathanson on squarefree partitions
+
+The Lean module [`ErdosNathansonSquarefreePartitions.lean`](../lean/Conjectures/ErdosNathansonSquarefreePartitions.lean) proves both theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-squarefree-partitions/FORMALIZATION.md).
+
+## Erdős’s edge-deletion question at fixed dichromatic number
+
+The Lean module [`ErdosVertexCriticalOrientations.lean`](../lean/Conjectures/ErdosVertexCriticalOrientations.lean) proves the fixed-parameter theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-vertex-critical-orientations/FORMALIZATION.md).
+
+## Erdős’s prescribed critical point problem
+
+The Lean module [`ErdosPrescribedCriticalPoints.lean`](../lean/Conjectures/ErdosPrescribedCriticalPoints.lean) proves the sharp radius theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-prescribed-critical-points/FORMALIZATION.md).
+
+## Erdős’s aggregate power-sum question
+
+The Lean module [`ErdosAggregatePowerSums.lean`](../lean/Conjectures/ErdosAggregatePowerSums.lean) proves the finite prefix bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-aggregate-power-sums/FORMALIZATION.md).
+
+## Erdős–Hanani’s signed Cesàro sum problem
+
+The Lean module [`ErdosHananiSignedCesaro.lean`](../lean/Conjectures/ErdosHananiSignedCesaro.lean) proves the results of the paper and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-hanani-signed-cesaro/FORMALIZATION.md).
+
+## Nguyen’s splitting question for induced paths
+
+The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lean) proves the theorems of the written pages and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/nguyen-splitting/FORMALIZATION.md).
 
 ## The separable derangement limit
 

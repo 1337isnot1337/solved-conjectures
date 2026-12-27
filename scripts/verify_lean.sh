@@ -10218,6 +10218,65 @@ modules=(
   Conjectures.GaussLegendre.Main
   Conjectures.GaussLegendre.Minkowski
   Conjectures.GaussLegendre.Unimodular
+  Conjectures.ErdosWeissDotProducts
+  Conjectures.ErdosRenyiSingularRadii
+  Conjectures.ConwayCroftAngles.Basic
+  Conjectures.ConwayCroftAngles.Covering
+  Conjectures.ConwayCroftAngles.LargeAngles
+  Conjectures.ConwayCroftAngles.SmallAngles
+  Conjectures.ConwayCroftAngles
+  Conjectures.ErdosSymmetricRootCounts.Basic
+  Conjectures.ErdosSymmetricRootCounts.Upper
+  Conjectures.ErdosSymmetricRootCounts.Construct
+  Conjectures.ErdosSymmetricRootCounts.Below
+  Conjectures.ErdosSymmetricRootCounts.Critical
+  Conjectures.ErdosSymmetricRootCounts.Potential
+  Conjectures.ErdosSymmetricRootCounts.Balayage
+  Conjectures.ErdosSymmetricRootCounts.Cells
+  Conjectures.ErdosSymmetricRootCounts.Inner
+  Conjectures.ErdosSymmetricRootCounts.Measure
+  Conjectures.ErdosSymmetricRootCounts.Super
+  Conjectures.ErdosSymmetricRootCounts
+  Conjectures.ErdosSaksSosInducedTrees
+  Conjectures.HararyKlaweResidualGraphs
+  Conjectures.ErdosFowlerSosWilsonLines.Core
+  Conjectures.ErdosFowlerSosWilsonLines
+  Conjectures.BurrErdosPerturbedSequences
+  Conjectures.AlladiErdosHoggattPartitions
+  Conjectures.PachRazSolymosiRigidity
+  Conjectures.ErdosWeakDeltaSystems
+  Conjectures.ErdosIrregularPathHosts
+  Conjectures.ErdosPolynomialSampling.Basic
+  Conjectures.ErdosPolynomialSampling.Design
+  Conjectures.ErdosPolynomialSampling.Norm
+  Conjectures.ErdosPolynomialSampling.Power
+  Conjectures.ErdosPolynomialSampling.Written
+  Conjectures.ErdosPolynomialSampling
+  Conjectures.BaekLacedCups
+  Conjectures.ErdosThresholdSubgraphs
+  Conjectures.ErdosTriangleDegreeTriples
+  Conjectures.GyarfasSarkozyEqualMatchings
+  Conjectures.ErdosLoxtonChainSums
+  Conjectures.ErdosNathansonSquarefreePartitions
+  Conjectures.ErdosVertexCriticalOrientations
+  Conjectures.ErdosPrescribedCriticalPoints
+  Conjectures.ErdosAggregatePowerSums
+  Conjectures.Erdos177EntropyNecessity
+  Conjectures.ErdosHananiSignedCesaro.Framework
+  Conjectures.ErdosHananiSignedCesaro.Example
+  Conjectures.ErdosHananiSignedCesaro.BlockNumbers
+  Conjectures.ErdosHananiSignedCesaro.Block
+  Conjectures.ErdosHananiSignedCesaro.FullRange
+  Conjectures.ErdosHananiSignedCesaro.Consequences
+  Conjectures.ErdosHananiSignedCesaro.Cells
+  Conjectures.ErdosHananiSignedCesaro.PowerSaving
+  Conjectures.ErdosHananiSignedCesaro.Written
+  Conjectures.ErdosHananiSignedCesaro
+  Conjectures.KomornikSquarePisot
+  Conjectures.Erdos509QuadraticPowerMaps
+  Conjectures.ConfortiCornuejolsRankThree
+  Conjectures.ErdosHajnalSzemerediContinuumTree
+  Conjectures.NguyenSplitting
   Conjectures.ShallitResidueLength
 )
 # Build proof modules one at a time so independent certificate reductions do

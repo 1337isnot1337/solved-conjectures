@@ -1,0 +1,44 @@
+{
+  "name": "The sharp guaranteed size of an undirected bilevel subgraph",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosMoserBilevelSubgraphs.sharp_bilevel_bounds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosMoserBilevelSubgraphs",
+      "title": "Exact subgraph sizes and the two asymptotic scales",
+      "file": "Definitions/Def_Prove2MeErdosMoserBilevelSubgraphs.lean",
+      "natural_language_statement": "A finite simple undirected graph admits size k if it contains a subgraph of exactly k edges whose nontrivial components are complete bipartite. The components are vertex-disjoint and other host edges may be discarded. With natural logarithms write L(m) = e√m log m/(2√2) and B(m) = √m log log m.\n\nP. Erdős and L. Moser, On the representation of directed graphs as unions of orderings, pp. 127 and 132, <https://users.renyi.hu/~p_erdos/1964-22.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp guaranteed size of an undirected bilevel subgraph, https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/PROOF.md (problem source, P. Erdős and L. Moser, On the representation of directed graphs as unions of orderings, pp. 127 and 132, https://users.renyi.hu/~p_erdos/1964-22.pdf#page=8)",
+      "tags": [
+        "extremal-graph-theory",
+        "packing",
+        "complete-bipartite-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c6da5b43383a5299b9ff6e41ae7ece4392a581e020eb7ff97c42da1157d87567"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosMoserBilevelSubgraphs.sharp_bilevel_bounds",
+      "title": "The sharp guaranteed size of an undirected bilevel subgraph",
+      "file": "missions/erdos-moser-bilevel-subgraphs/goal.lean",
+      "natural_language_statement": "There are absolute constants 0 < c ≤ C such that for every sufficiently large integer m there is an integer t ≥ L(m) − C B(m) for which every m-edge host admits all integer sizes 0 ≤ k ≤ t. For each such m some finite m-edge host has no admissible size above L(m) − c B(m).\n\nP. Erdős and L. Moser, On the representation of directed graphs as unions of orderings, pp. 127 and 132, <https://users.renyi.hu/~p_erdos/1964-22.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, The sharp guaranteed size of an undirected bilevel subgraph, https://github.com/1337isnot1337/solved-conjectures/blob/030cb0a505a98e5eebdeb2ef70fa3c87491f86e5/research/erdos-moser-bilevel-subgraphs/PROOF.md (problem source, P. Erdős and L. Moser, On the representation of directed graphs as unions of orderings, pp. 127 and 132, https://users.renyi.hu/~p_erdos/1964-22.pdf#page=8)",
+      "tags": [
+        "extremal-graph-theory",
+        "packing",
+        "complete-bipartite-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2c5ebbc838062033ea193f447d5e0e4d1e565afe9e1bdc8c4afeee717c858097"
+    }
+  ]
+}

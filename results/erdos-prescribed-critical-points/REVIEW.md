@@ -16,7 +16,7 @@ For a universal closed-disk bound, even the distinct-input statement implies the
 
 ## What was checked
 
-OpenAI Codex developed the argument and carried out two separate mathematical reviews of the proof of the uniform bound and sharpness. Both checked the original page image. One review derived the common-center and chord estimates independently. The other checked the radial estimate and the root count by alternative arguments. A further independent review checked Sections 1–5 of the assembled proof at SHA-256 `377679366c01424f3c0dbebbee159a5eed147aadd43e1d035c0b3311c009d5ec` against the original scan, including repeated inputs, simultaneous choice of the constant, exterior nonvanishing and the sharp cubic example. The proof has no formal verification.
+OpenAI Codex developed the argument and carried out two separate mathematical reviews of the proof of the uniform bound and sharpness. Both checked the original page image. One review derived the common-center and chord estimates independently. The other checked the radial estimate and the root count by alternative arguments. A further independent review checked Sections 1–5 of the assembled proof at SHA-256 `377679366c01424f3c0dbebbee159a5eed147aadd43e1d035c0b3311c009d5ec` against the original scan, including repeated inputs, simultaneous choice of the constant, exterior nonvanishing and the sharp cubic example. This review predates the [Lean formalization](FORMALIZATION.md) of Sections 1–5; the appendix remains unformalized.
 
 ### One constant for all directions
 
