@@ -18,6 +18,10 @@ A new Lean module proves the [residue-length lemma](results/shallit-divisibility
 
 The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
 
+## 27 December 2026 — Invariant subcontinua and plane fixed points
+
+A [partial result on Scottish Book 107](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/README.md) excludes composant preservation on a nonmeager set in the minimal plane setting. A separate return argument answers the homeomorphism case of [Hagopian, Marsh and Prajs, Question 1](https://webpages.csus.edu/mmarsh/fpfhomeo.pdf#page=6). The ranked list is unchanged.
+
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
