@@ -18193,6 +18193,8 @@ run_cmd do
     `ErdosPolynomialSampling.sharp_l1_all,
     `ErdosPolynomialSampling.sharp_l2_all,
     `ErdosPolynomialSampling.minimizers_ncard,
+    `BaekLacedCups.interweaving,
+    `BaekLacedCups.interweaving_sharp,
     `GyarfasSarkozyEqualMatchings.exact_threshold,
     `GyarfasSarkozyEqualMatchings.graph_exact_threshold,
     `GyarfasSarkozyEqualMatchings.tournament_cover_isCover,

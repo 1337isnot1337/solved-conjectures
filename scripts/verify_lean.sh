@@ -10252,6 +10252,7 @@ modules=(
   Conjectures.ErdosPolynomialSampling.Power
   Conjectures.ErdosPolynomialSampling.Written
   Conjectures.ErdosPolynomialSampling
+  Conjectures.BaekLacedCups
   Conjectures.GyarfasSarkozyEqualMatchings
 )
 # Build proof modules one at a time so independent certificate reductions do

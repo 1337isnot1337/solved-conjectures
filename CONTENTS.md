@@ -669,7 +669,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Baek’s interweaving conjecture for laced cups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) | In any ordered triple coloring on at least $`\binom{n-1}{2}+k`$ vertices with no four-vertex cap and no $`n`$-vertex cup, there are $`k`$ laced cups on $`n-1`$ vertices. Both endpoint sequences increase and every start is at most every end. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/REVIEW.md) |
+| [Baek’s interweaving conjecture for laced cups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) | In any ordered triple coloring on at least $`\binom{n-1}{2}+k`$ vertices with no four-vertex cap and no $`n`$-vertex cup, there are $`k`$ laced cups on $`n-1`$ vertices. Both endpoint sequences increase and every start is at most every end. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/REVIEW.md) · [Lean scope](results/baek-laced-cups/FORMALIZATION.md) |
 
 ## Splitting and pure pairs of vertex sets
 
