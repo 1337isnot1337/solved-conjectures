@@ -36,7 +36,7 @@ Two independent internal Codex readers checked each stage on 27 December 2026. B
 * **Packing.** They checked the consecutive cardinalities for a fixed index sum, the disjoint representations needed for sampling, reflection through the middle of the subset sums and the row count giving the coefficient $`k/q`$.
 * **Harmonic estimate.** They checked the retained minima, the two pair estimates, the accumulated shift and the cost of disjoint pairs. Both checked the removal of the diagonal in reflection, the two density alternatives and the optimization.
 * **Assembly.** They checked repeated projected summands, the absence of carries, the coefficient of both corrections, absorption of the error proportional to the number of discrepancies and the two stability scales.
-* **Growing prefix.** Both checked the costs in the dyadic lemma, the accumulation of shifts, the choice between two cutoffs, the disjointness in reflection and the uniform estimates for arbitrarily large $`N`$. They also checked the progression and both logarithms in the two bounds.
+* **Growing prefix.** Both checked the costs in the dyadic lemma, the accumulation of shifts, the choice between two cutoffs, the disjointness in reflection and the uniform estimates for arbitrarily large $`N`$. They also checked the progression and both logarithms in the two bounds. The [version read](https://github.com/1337isnot1337/solved-conjectures/blob/72015b0621a9196b02546e513dfc3a44b346f047/research/erdos-876-reciprocal-threshold/GROWING.md) has SHA-256 `9e7eb855709f2658514b5e8d18ba23b91d6eba0ffbd0122617dbb515e69950ac`. The only subsequent edit to that proof on the research branch rewords a link to keep GitHub from dropping the formula at its end.
 
 The SHA-256 digests of the written proofs, including the fence correction, are
 
@@ -46,6 +46,6 @@ The SHA-256 digests of the written proofs, including the fence correction, are
 * [PACKING.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/PACKING.md) — `d7b0d1b2072fac4b4ac263073db5a4377ec80e37a078f87b29ed3be3c7007f44`
 * [HARMONIC.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/HARMONIC.md) — `64fa481a54714821d6c99f02c3a4aa17e26bc8366c7241e44961cc650125f903`
 * [CORRECTIONS.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/CORRECTIONS.md) — `586dddc79827cd1c0f67ab6ad7dd049c0af172501983be97bfbcbf0833964556`
-* [GROWING.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/GROWING.md) — `9e7eb855709f2658514b5e8d18ba23b91d6eba0ffbd0122617dbb515e69950ac`
+* [GROWING.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/GROWING.md) — `8e68670967c899142a55550945bb6a64c402374e055a5a7c8104c117a8565284`
 
 These are internal written readings. There is no external referee report or formal verification of these two asymptotic results.

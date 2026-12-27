@@ -43,3 +43,5 @@ Start with [the main theorem and construction](https://github.com/1337isnot1337/
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/AUDIT.md) explains which arguments build on existing work for sequences without a prescribed prefix. [The research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3476) tracks the unrestricted question.
 
 **Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform estimate has an unspecified absolute constant. Neither yields the numerical bound needed for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
+
+**Lean status.** Not formalized. Two independent internal readers checked each of the seven written arguments.
