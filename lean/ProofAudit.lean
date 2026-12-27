@@ -18256,7 +18256,16 @@ run_cmd do
     `KomornikSquarePisot.consecutive_gaps_tendsto_zero,
     `KomornikSquarePisot.gaps_tendsto_zero_of_sq_pisot,
     `KomornikSquarePisot.not_gaps_tendsto_zero_of_pisot,
-    `KomornikSquarePisot.gaps_tendsto_zero_iff_of_feng]
+    `KomornikSquarePisot.gaps_tendsto_zero_iff_of_feng,
+    `NguyenSplitting.theorem_one,
+    `NguyenSplitting.four_vertex_counterexamples,
+    `NguyenSplitting.nguyen_lemma,
+    `NguyenSplitting.rooted_alternative,
+    `NguyenSplitting.rooted_counterexamples,
+    `NguyenSplitting.rooted_classification,
+    `NguyenSplitting.semidense_alternative,
+    `NguyenSplitting.theorem_one_terminal,
+    `NguyenSplitting.thinRoot_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
