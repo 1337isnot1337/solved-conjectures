@@ -4,6 +4,10 @@
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md) is a written argument and uses no computation. It cites published facts about word-representable graphs, the Hasse diagrams of Suk and Tomon, and the upper bounds in the source paper. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/REVIEW.md) lists the source, the versions that were read and the limits of the result.
 
+## Lehner’s problem on universal graphs for classes with few balls
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
 ## Banerjee–Bringmann–Keith’s q-product positivity conjectures
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/PROOF.md) depends on five programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md#verification). Two C++ programs compute coefficients in integers, and `small.py` does so for the smallest cases. `phi.py` and `cert.py` bound the smaller residues and the constants of the saddle point estimate with exact fractions and outward rounding. These two need `mpmath`. The hosted workflow runs all five over the complete ranges, which takes about ten minutes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
@@ -17,6 +21,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 Run `python3 -I -B results/simplified-de-bruijn/verify.py` with Python 3 and its standard library. It takes less than a second. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/verify.py) checks the orientation used for words of length at least four on 16 small graphs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) covers all lengths and alphabets and does not depend on this check.
 
 For words of length three, `verify.py cnf s135.cnf` writes the finite system. Refute it with a SAT solver that writes DRUP proofs, such as Glucose 4 through python-sat. Compile the [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) with `g++ -O2 -std=c++17 -o rup rup.cpp` and run `python3 test_rup.py ./rup s135.cnf s135.drup`. This checks the refutation and confirms that damaged versions of it are refused. The hosted checks run the [controls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/test_rup.py) of the checker but do not repeat this refutation.
+
+## Alon and coauthors on interleaving points on convex curves
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
 ## Croft’s question on rotating a body inside a convex set
 

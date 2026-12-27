@@ -812,6 +812,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | Proves Conjecture 15 of Cambie, Cames van Batenburg, Davies and Kang. For each fixed $r\ge3$, a $K_r$-free correspondence cover of maximum degree at most $d$ has a full packing at $k=\lceil C_r d/\log d\rceil$ for sufficiently large $d$. | Complete | [Lean proof](lean/Conjectures/CliqueFreePackingGeneral.lean) · [Scope](results/clique-free-correspondence-packing/README.md#lean-verification) · [Proof](results/clique-free-correspondence-packing/PROOF.md) · [Sources and author audit](results/clique-free-correspondence-packing/REVIEW.md) · [Finite checks](results/clique-free-correspondence-packing/check.py) |
 
+## Interleaving points and weak nets on convex curves
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Alon and coauthors on interleaving points on convex curves](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) | For every set $`A`$ of $`13d+1`$ points on a curve that meets each hyperplane of $`\mathbb R^d`$ in at most $`d`$ points, some point of $`\mathop{\mathrm{conv}}A`$ lies in the convex hull of every set interleaving with $`A`$. On the moment curve $`\lfloor3d/2\rfloor-1`$ points are not enough. So the quadratic number in [Lemma 2.2](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=8) of Alon, Kaplan, Nivasch, Sharir and Smorodinsky can be replaced by a linear one, which answers their [question](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27). Weak nets on convex curves become smaller. A [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327) on alternating Tverberg partitions has a positive answer. The best constant is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) |
+
 ## Moving bodies inside convex sets
 
 | Result | Scope | Lean status | Evidence |
@@ -1102,6 +1108,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs. | Complete | [Proof](results/linear-chord-fraction/PROOF.md) · [Sources and author audit](results/linear-chord-fraction/REVIEW.md) · [Finite checks](results/linear-chord-fraction/checks.py) · [Lean scope](results/linear-chord-fraction/FORMALIZATION.md) |
+
+## Bounded-degree universal graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | [Problem 35.3](https://dimag.ibs.re.kr/home/cook/wp-content/uploads/sites/14/2026/09/Open_Problems_Matrix_IBS_2023-tinyupdate2026.pdf#page=26) has a negative answer. A class of locally finite graphs with at most exponentially many balls of radius $`r`$ always has a countable universal graph of finite maximum degree, even for induced subgraphs. If a growth function exceeds every exponential infinitely often, some class of graphs of maximum degree 3 within that bound has none. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) |
 
 ## Subgraphs of large girth and large fractional chromatic number
 

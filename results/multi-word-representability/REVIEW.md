@@ -14,6 +14,7 @@ The source writes $`\mathrm{cov}_{\mathrm{comp}}(G)`$ for the number called $`c(
 ## What was already known
 
 - Question 2 follows from published results. Hefty, Horn, Muir and Owens, [Electron. J. Combin. 31(4) (2024), P4.2](https://doi.org/10.37236/12806), Theorem 6, gives graphs of every girth that are not word-representable. A minimal non-word-representable induced subgraph then has large chromatic number and no triangle. The source does not mention this, and we found no text that draws the conclusion.
+- It was known that $`\mu`$ is unbounded. The source cites a lower bound of order $`\log\log n`$ for some graphs on $`n`$ vertices, from Hefty, Horn, Muir and Owens, J. Combin. Theory Ser. A 223 (2026), 106215.
 - The bounds for $`\mu(G_1\circ G_2)`$ and $`\mu(G_1\odot G_2)`$ are Theorems 14, 15 and 21 of the source.
 - The Hasse diagrams with small independence number are due to Suk and Tomon, [Bull. Lond. Math. Soc. 53 (2021), 747–758](https://doi.org/10.1112/blms.12457).
 - The comparability of neighbourhoods is due to Kitaev and Pyatkin. The equivalence with semi-transitive orientations is due to Halldórsson, Kitaev and Pyatkin.
