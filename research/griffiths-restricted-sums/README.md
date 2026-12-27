@@ -14,10 +14,10 @@ Equivalently, must $`P_{k+1}\le P_k`$ up to the middle layer?
 ```
 for an absolute $`c\gt0`$. This gives $`n=2k+2`$, the first case after equality by complementation.
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/griffiths-restricted-sums/PROOF.md) separates the integers into pairs. The number of pairs supplying a single element has different parities in adjacent layers. Random integer offsets within the pairs make the proportion of distinct sums drop rapidly as this number increases. A nonzero Fourier coefficient shows that the drop can favor the middle layer.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/PROOF.md) separates the integers into pairs. The number of pairs supplying a single element has different parities in adjacent layers. Random integer offsets within the pairs make the proportion of distinct sums drop rapidly as this number increases. A nonzero Fourier coefficient shows that the drop can favor the middle layer.
 
-The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/griffiths-restricted-sums/RANGE.md) gives counterexamples for every sufficiently large even $`n`$ and every integer $`k+1`$ between $`(1/2-\delta)n`$ and $`n/2`$, for an absolute $`\delta\gt0`$. Each order can use a different set. The argument proves existence and gives no smallest counterexample, explicit starting size or optimal range. Griffiths’s theorem for $`n\ge(k^2+7k)/2`$ is unaffected.
+The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/RANGE.md) gives counterexamples for every sufficiently large even $`n`$ and every integer $`k+1`$ between $`(1/2-\delta)n`$ and $`n/2`$, for an absolute $`\delta\gt0`$. Each order can use a different set. The argument proves existence and gives no smallest counterexample, explicit starting size or optimal range. Griffiths’s theorem for $`n\ge(k^2+7k)/2`$ is unaffected.
 
-[Earlier results](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/griffiths-restricted-sums/SCREEN.md) · [Issue 3230](https://github.com/1337isnot1337/solved-conjectures/issues/3230)
+[Earlier results](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/SCREEN.md) · [Independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/griffiths-restricted-sums/REVIEW.md) · [Issue 3230](https://github.com/1337isnot1337/solved-conjectures/issues/3230)
 
 **Lean status.** Not formalized.
