@@ -1,5 +1,11 @@
 # Conway’s thrackle conjecture
 
+**27 December 2026.** The [finite route test](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-thrackle/route-test)
+gives necessary conditions for closing one or both paths of a figure
+eight with no upper bound on their lengths. The first experiments show
+why restrictions on consecutive edges alone leave false positives.
+Conway's conjecture remains open.
+
 **Status (2026-11-24).** The conjecture remains open in this investigation.
 This checkpoint proves a sufficient condition for shortening both even
 cycles of a putative figure-eight counterexample when the one-path
