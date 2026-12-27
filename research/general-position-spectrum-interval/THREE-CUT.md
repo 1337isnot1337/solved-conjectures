@@ -97,8 +97,8 @@ A Hamilton order is
 
 ```math
 \begin{aligned}
-&A_r^0,A_r^1,a_1,A_p^0,\ p,\ A_p^1,a_2,\ldots,a_m,A_q^0,A_q^1,\ q,\\
-&B_q^0,B_q^1,b_2,\ldots,b_m,B_r^0,\ r,\ B_r^1,b_1,B_p^0,B_p^1 .
+&A_r^0,A_r^1,a_1,A_p^0,\ p,\ A_p^1,a_2,\ldots,a_m,A_q^0,A_q^1,\ q,
+\\ &B_q^0,B_q^1,b_2,\ldots,b_m,B_r^0,\ r,\ B_r^1,b_1,B_p^0,B_p^1 .
 \end{aligned}
 ```
 
