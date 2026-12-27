@@ -1329,6 +1329,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | Complete refutation of Conjecture 21 in the author preprint. An integral dimension-ten lattice has 2-designs on its first two nonempty shells but not its third. Even orthogonally indecomposable lattices can exhibit arbitrarily long initial runs of 2-design shells before a failure. | Complete Lean for Conjecture 21 and the elementary arbitrary-delay family | [Proof](results/coulangeon-lazzarini-two-shells/PROOF.md) · [Lean](lean/Conjectures/CoulangeonLazzariniRealLattice.lean) · [Independent audit](results/coulangeon-lazzarini-two-shells/AUDIT.md) · [Exact enumeration](results/coulangeon-lazzarini-two-shells/verify.py) · [Issue #365](https://github.com/1337isnot1337/solved-conjectures/issues/365) |
 
+## Small covers of Latin squares
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | For every positive even order $n$, the number of transversals is congruent modulo four to twice the number of covers of size $n+1$. The same holds for minimal covers. The proof extends to arrays with constant line parity. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-PARITY.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-SOURCES.md) · [Checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/check_cover.py) |
+
 ## Major index on standard Young tableaux
 
 | Problem | Result | Formalization | Evidence |

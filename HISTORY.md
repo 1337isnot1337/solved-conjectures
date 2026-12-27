@@ -4,6 +4,10 @@
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
 
+## 27 December 2026 — Small covers of even Latin squares
+
+The [cover congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) answers Conjecture 1 of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26). The number of transversals modulo four determines the parity of the number of covers of size one more than the order, both with and without the minimality condition. Two independent readers [checked the proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md). The existence of [near-transversals](https://github.com/1337isnot1337/solved-conjectures/issues/2443) in all orders remains open.
+
 ## 27 December 2026 — Sharp graph packing bounds
 
 [Żak’s size and maximum-degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) holds for all sufficiently large orders, with a unique obstruction at the next integer. A companion theorem identifies all equality cases for a size bound attained at square degree deficits. The known small counterexample still excludes the all-orders statement.
