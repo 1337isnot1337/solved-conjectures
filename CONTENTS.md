@@ -1023,6 +1023,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs. | Complete | [Proof](results/linear-chord-fraction/PROOF.md) · [Sources and author audit](results/linear-chord-fraction/REVIEW.md) · [Finite checks](results/linear-chord-fraction/checks.py) · [Lean scope](results/linear-chord-fraction/FORMALIZATION.md) |
 
+## Subgraphs of large girth and large fractional chromatic number
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | [Conjecture 4](https://arxiv.org/pdf/1808.01605#page=2) is false for every girth at least five. Some graphs have arbitrarily large fractional chromatic number while all their subgraphs without a four-cycle are 10-colourable. A fixed graph can always be avoided while keeping large fractional chromatic number exactly when it is not bipartite. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) |
+
 ## Random induced subgraphs
 
 | Result | Scope | Lean status | Evidence |

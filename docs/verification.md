@@ -1,5 +1,9 @@
 # Verification
 
+## Mohar–Wu’s fractional Erdős–Hajnal conjecture
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
 ## Odd-length affine-type linear equations over finite fields
 
 Run `python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/verify_question_8_2.py) exhaustively checks all $`5,264`$ size-3 and size-5 binary-slice subsets in dimensions $`n \in \{4, 5\}`$ plus $`603`$ dimension-6 size-7 subsets over $`\mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{16}`$ for rank invariance and absence of odd circuits; verifies all $`529`$ $`\ell \ge 3`$ templates through $`k = 50`$ and $`800`$ concrete affine-slice realizations ($`100`$ pairs $`(k, \ell)`$ through $`k = 24`$) plus $`700`$ exhaustive affine $`4`$-tuples and $`432`$ concrete $`\ell = 2`$ realizations ($`3 \le k \le 20`$) over $`\mathbb{F}_3, \mathbb{F}_5, \mathbb{F}_7, \mathbb{F}_9`$; and checks sampled exact rational and integer parameter inequalities (Lemmas 3.1, 3.2, 4.1, 4.3, 6.1–6.3, Proposition 1.3, and $`17`$ Section 7 constant assemblies for $`s \in \{2, 3\}`$). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/PROOF.md) uses no computation; the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/AUDIT.md) records exact check ranges and two independent internal reviews.
