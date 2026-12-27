@@ -10294,6 +10294,7 @@ modules=(
   Conjectures.KVWXColorability
   Conjectures.AbdiSchwarczMfmcTest
   Conjectures.AharoniBergerCyclePacking
+  Conjectures.Erdos1011Mycielskian
   Conjectures.SqucoChromaticNumber.Tables
   Conjectures.SqucoChromaticNumber
 )

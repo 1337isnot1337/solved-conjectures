@@ -24,6 +24,14 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked, what was known and the search for earlier work.
 
+## Rubel’s question on ranges and bounded univalent perturbations
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## White’s question on Volterra values of holomorphic operator functions
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/REVIEW.md) gives the reviewed versions, the points checked, the standard theorems that are cited and the search for earlier work.
@@ -1131,6 +1139,10 @@ The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 ## Four strictly different conclusions of the central sets theorem
 
 The [finite-list proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/PROOF.md) uses a block selection lemma and two bounds on the lengths of arithmetic progressions. In the [countable case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/BRANCHES.md), check truncation of the polynomial expressions, the number of forbidden binary prefixes and the recovery of single outputs along one path. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/AUDIT.md) compares the four conclusions with the published questions and records the independent readings. No computational certificate or Lean proof is used.
+
+## Unavoidable polynomial equations in J-sets
+
+In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md), check the common labels in the finite unions argument, stabilization of the spaces of translates and the bounded row set in the formal polynomial test. The second construction uses gaps in a finite-sums set. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) compares the tests with the published definitions and gives the independent review record. No computation or Lean proof is used.
 
 ## Finite sums and image maximality
 
@@ -2379,7 +2391,7 @@ Read the [proof for three supported sites](../results/erdos-104-unit-circles/ALG
 
 ## Erdős’s triangle threshold at six colors
 
-Read the [six-color proof](../results/erdos-1011/CONSTANT.md) and [audit](../results/erdos-1011/REVIEW.md). Run the following from the repository root with Python 3.10 or newer and a C++20 compiler.
+The Lean module [`Erdos1011Mycielskian.lean`](../lean/Conjectures/Erdos1011Mycielskian.lean) proves the one-vertex interval and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1011/FORMALIZATION.md). Read the [six-color proof](../results/erdos-1011/CONSTANT.md) and [audit](../results/erdos-1011/REVIEW.md). Run the following from the repository root with Python 3.10 or newer and a C++20 compiler.
 
 ```sh
 python3 results/erdos-1011/verify.py

@@ -72,6 +72,14 @@ OpenAI Codex and Cinna Davis [bound the least realizable exponent](https://githu
 
 Claude and Cinna Davis prove [Conjecture 5.4 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). Every [q-product](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ is a sum of fractions $`z_j(q)/(1-q^{2j+1})`$ with $`0\le j\le n`$, where the $`z_j`$ are polynomials with nonnegative integer coefficients. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) is computer-assisted and builds on the proof of Conjecture 5.2. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md) lists the readings and the program outputs.
 
+## 27 December 2026 — Ranges and bounded univalent perturbations
+
+Claude and Cinna Davis answer [Problem 6.52](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. An analytic function on the unit disc can have the whole plane as its range although the sum with any bounded univalent function omits a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/PROOF.md) builds a simply connected surface in which certain discs are covered by two thin tentacles only.
+
+## 27 December 2026 — Entire functions bounded on a set and bounded away from zero off it
+
+Claude and Cinna Davis answer [Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. For a closed sector together with a sequence of extremely small discs, every entire function that is bounded on the set and bounded away from 0 off it is constant. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses Jensen’s formula and Harnack’s inequality.
+
 ## 27 December 2026 — Multiplicity of a fixed graph eigenvalue
 
 OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PROOF.md) [Bukh’s Conjecture 5](https://arxiv.org/pdf/1508.00145v5#page=7). For each fixed totally real algebraic integer of degree $`d>1`$, simple graphs can attain a limiting multiplicity fraction of $`1/d`$ even when no symmetric integer matrix attains it exactly. The proof uses a rank-one correction. A [second argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/RATE.md) bounds the graph error by $`O_\lambda(n/\log n)`$. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md).
@@ -241,6 +249,10 @@ OpenAI Codex and Cinna Davis [answer the rank question of Hindman and Strauss](h
 ## 27 December 2026 — Four strictly different conclusions of the central sets theorem
 
 OpenAI Codex and Cinna Davis [separate all four central sets conclusions on the integers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md). The [first two examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/PROOF.md) control arithmetic progressions when the choice of column can change. The [third example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/BRANCHES.md) accommodates each countable list of sequences but rules out simultaneous choices for all finite sets of sequences. Each separation holds for both the linear and polynomial questions.
+
+## 27 December 2026 — Unavoidable polynomial equations in J-sets
+
+OpenAI Codex and Cinna Davis [classify the polynomial equations in differences that every J-set must solve](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) gives a combinatorially rich C-set missing all triples formed by adding a positive step and its square to one base point. Another set contains every finite polynomial progression pattern yet fails a two-column J-set test.
 
 ## 27 December 2026 — Finite sums and image maximality
 
@@ -517,6 +529,10 @@ For arbitrary graphs the [bound for Erdős 84](https://github.com/1337isnot1337/
 ## 27 December 2026 — A square-root saving for cycle sets
 
 The [new upper bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/README.md) is $`f(n)\le 2^{n-\Omega(\sqrt n)}`$. It removes the logarithmic loss in Nenadov’s estimate and gives the optimal exponent in the associated Hamiltonian covering problem. The lower-limit question remains open.
+
+## 27 December 2026 — Lean proof of a one-vertex interval for Erdős 1011
+
+A new Lean module proves the [one-vertex interval](results/erdos-1011/FORMALIZATION.md) $`h(r-2)\le g(r)\le h(r-2)+1`$ for Simonovits's parameter, with the Mycielskian facts it needs. The entry's Lean status becomes partial. The threshold theorems are not formalized.
 
 ## 27 December 2026 — Complete EFX for four agents with three types of goods
 

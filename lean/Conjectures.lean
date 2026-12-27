@@ -2715,4 +2715,5 @@ import Conjectures.RuzsaPeriodicAttainment
 import Conjectures.KVWXColorability
 import Conjectures.AbdiSchwarczMfmcTest
 import Conjectures.AharoniBergerCyclePacking
+import Conjectures.Erdos1011Mycielskian
 import Conjectures.SqucoChromaticNumber
