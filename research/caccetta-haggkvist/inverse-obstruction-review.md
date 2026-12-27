@@ -1,0 +1,9 @@
+# Scope and review of the inverse matrix reduction
+
+An independent Codex reader in session 10 read the complete proof in Git blob `ed2f0e8e668d75bf13b0c72360ae6a130f5b9a80` on 27 December 2026 UTC. The reader checked projection of short walks in the blow-up, the exact degree calculation, both uses of a first zero coordinate, positivity of the two inverse sums, and the use of the same minimum order for the reversed digraph. The reader also checked the contracted vertex's incoming and outgoing arcs, the perturbation giving the factor $`k-1`$ in the expansion inequality, and the first-entry argument excluding one-sided modules. No gap was identified.
+
+The argument uses minimum order for strict weighted violations at one fixed value of $`k`$. An ordinary violation supplies a weighted one, but the smallest weighted digraph need not be the given ordinary digraph. The structural consequences are stated only at this weighted minimum. All statements here are written mathematics.
+
+For the earlier use of weighted load and expansion see <https://hexagonmath.org/pdf/2612.04042v1> at Definition 1.4 and Section 2. In particular minimality already gives a lower bound on the mass of a **first** external boundary by examining the graph on the starting set. The contraction here gives a lower bound on the entire closed ball of radius $`k-1`$ in terms of the starting mass if at least two vertices are missed. The two bounds have different hypotheses and give different information. A bounded search for inverse positivity, weighted counterexamples, contraction, directed diameter and Caccetta–Häggkvist found no prior use of this precise combination of implications. It does not establish priority.
+
+The full problem at <https://github.com/1337isnot1337/solved-conjectures/issues/302> remains open.
