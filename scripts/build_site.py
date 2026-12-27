@@ -184,6 +184,8 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "quintic-squares": "Number theory, packing and partitions",
+    "symmetric-powers-fixed-degree": "Number theory, packing and partitions",
     "alon-erdos-holzman-krivelevich": "Graph theory and discrete geometry",
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "guth-level-components": "Riemannian geometry",
@@ -210,6 +212,7 @@ PARTIAL_CATEGORIES = {
     "abdi-schwarcz-mfmc-test": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
     "erdos-nesetril": "Graph theory and discrete geometry",
+    "ramani-port-cost": "Graph theory and discrete geometry",
     "ramani-crown-blocks": "Graph theory and discrete geometry",
     "edge-critical-tree-triples": "Graph theory and discrete geometry",
     "edge-reconstruction": "Graph theory and discrete geometry",
@@ -305,6 +308,7 @@ PARTIAL_CATEGORIES = {
     "erdos-1206-sidon-cubes": "Number theory, packing and partitions",
     "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
     "erdos-423-hofstadter": "Number theory, packing and partitions",
+    "ordered-star-cliques": "Graph theory and discrete geometry",
     "hou-wang-even-linear-stars": "Graph theory and discrete geometry",
     "hou-wang-shared-neighbors": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
@@ -374,20 +378,33 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
+    "The order of growth of Pach’s selection constant": "pach-selection-constant",
+    "Squares of totally real quintics of even discriminant": "quintic-squares",
+    "Migliore–Nagel–Zanello on unimodal pure O-sequences": "pure-o-unimodality",
+    "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
+    "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
+    "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Alon and coauthors on interleaving points on convex curves": "interleaving-convex-curves",
     "Lehner’s problem on universal graphs for classes with few balls": "small-class-universal",
+    "Gutev’s question on weak selections": "weak-selections-metrizable",
     "Banerjee–Bringmann–Keith’s q-product positivity conjectures": "bbk-q-product-monotonicity",
+    "Distel and coauthors on treewidth-two blowups of minor-closed classes": "apex-forest-blowups",
     "Aljohani–Bamberg–Cameron on forbidden single-point intersections": "one-intersection-cocliques",
     "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
     "Pairs of Gorenstein Hilbert function entries over every field": "gorenstein-hilbert-minima",
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",
     "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
+    "Diot–Gavoille’s two-path separator question for planar graphs": "two-path-separators",
+    "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
+    "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",
+    "Chen–Liu–Qi–Yang’s star-colored clique conjecture": "ordered-star-cliques",
     "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
     "Achour’s saturation conjecture": "achour-saturation",
     "The Stanley–Iarrobino property in codimension four": "gorenstein-four-si",
@@ -476,6 +493,9 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
     "Aougab–Souto’s conjecture on the number of curve types": "curve-type-growth",
     "Parlier on the entropy of curves with bounded self-intersection": "geodesic-intersection-entropy",
+    "Balachandran and coauthors on intersecting families with distinct set sizes": "distinct-size-fractional-families",
+    "Bukh’s conjecture on graph eigenvalue multiplicity": "bukh-graph-multiplicity",
+    "Bukh’s conjecture on quadratic growth for matrices with few distinct entries": "bukh-primitive-relations",
     "Balachandran–Mathew–Mishra’s linear rank question": "tournament-rank",
     "Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs": "non-homotopic-multigraph-growth",
     "Baader–Jörg–Kosanović on the growth of sparse curve systems": "sparse-curve-systems",
@@ -549,6 +569,7 @@ STATUS_LABEL_SLUGS = {
     "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
     "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
     "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
+    "Ramani’s optimal cost problem for graph-constrained port arrays": "ramani-port-cost",
     "Ramani’s truncated-plane question for generalized crowns": "ramani-crown-blocks",
     "Liu–Song–Yuan on triple expansions of edge-critical trees": "edge-critical-tree-triples",
     "Hou–Wang’s even linear stars and expanded trees": "hou-wang-even-linear-stars",
@@ -867,6 +888,7 @@ STATUS_LABEL_SLUGS = {
     "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
     "Ruzsa’s exponent gap for higher sumsets": "ruzsa-higher-sumsets",
     "Griffiths’s question on consecutive restricted sumsets": "griffiths-restricted-sums",
+    "Petrov’s question on distinct pair and triple sums": "petrov-pair-triple-sums",
     "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
     "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
     "Grekos’s typical order problem": "grekos-typical-order",
@@ -1873,10 +1895,19 @@ class Builder:
         parts = PurePosixPath(document.source).parts
         result = self.result_map.get(parts[1]) if parts[0] == "results" and len(parts) > 1 else None
         original_heading = next((node["c"][1][0] for node in document.ast["blocks"] if node.get("t") == "Header" and node["c"][0] == 1), "page-title")
-        body, toc = self.render_blocks(document.ast["blocks"], document.source, strip_title=True)
-        document.ast.clear()
         result_landing = result is not None and parts[2:] == ("README.md",)
         display_title = result.title if result_landing else document.title
+        heading_html = escape(display_title)
+        blocks = document.ast["blocks"]
+        # Render the original title's math before render_blocks consumes the H1.
+        # Catalogue titles and explicit source titles take precedence.
+        if (not result_landing and document.source not in SOURCE_TITLES
+                and blocks and blocks[0].get("t") == "Header" and blocks[0]["c"][0] == 1
+                and any(node.get("t") == "Math" for node in nodes(blocks[0]))):
+            heading_html, _ = self.render_blocks([{"t": "Plain", "c": blocks[0]["c"][2]}], document.source)
+            heading_html = heading_html.strip()
+        body, toc = self.render_blocks(blocks, document.source, strip_title=True)
+        document.ast.clear()
         role = ""
         if result and not result_landing:
             folders = parts[2:-1]
@@ -2016,7 +2047,7 @@ class Builder:
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><span>{escape(display_title)}</span>'
             status = scope = credit = ""
         content = f'''<nav class="breadcrumbs" aria-label="Breadcrumb">{parent}</nav>
-<header class="article-header"><h1 id="{escape(original_heading)}">{escape(display_title)}</h1>{status}{scope}{credit}</header>
+<header class="article-header"><h1 id="{escape(original_heading)}">{heading_html}</h1>{status}{scope}{credit}</header>
 <div class="article-layout">{self.sidebar(document, result, toc)}<article class="prose">{body}</article></div>'''
         rendered = self.shell(content, title=title, description=description, route=document.route, source=document.source)
         self.save_page(document.route, rendered, title, description, document.source, lastmod=document.lastmod)
