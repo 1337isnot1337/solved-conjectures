@@ -147,7 +147,7 @@ means. In particular,
 ```
 
 Indeed, $D$ is contained in $H=\mathrm{conv}(K\cup(-K))$. Hence
-$\bar q\le\int(\rho_H-\rho_K)\,d\sigma$. The right-hand side is
+$`\bar q\le\int(\rho_H-\rho_K)\,d\sigma`$. The right-hand side is
 bounded by a constant times $|H|-|K|$, by radial integration and the
 bounds on the radii. Apply (3) with $P=K,Q=-K$ and $b\le2$, and
 use $|K\mathbin{\triangle}(-K)|\le C\lVert f_{\rm od}\rVert_1$ by the
@@ -157,7 +157,7 @@ The moments of $f$ of orders zero, one and two are $O(\tau L)$. In fact
 the constant moment of $(1+f)^3-1$ vanishes, the degree-one moments of
 $(1+f)^4$ vanish, and the degree-two moments of $(1+f)^5$ vanish by
 the three normalizations. Expanding the powers proves the assertion.
-Since $G=G(K)=\int (1+g)^3\,d\sigma-1$, (4) also gives
+Since $`G=G(K)=\int (1+g)^3\,d\sigma-1`$, (4) also gives
 
 ```math
 \bar f=O(\tau L),\qquad
@@ -297,7 +297,7 @@ ball of at least
 1-G/2+3\beta L/8.
 ```
 
-By (5) we can use half of the positive term to dominate $c\,d(K)$ and
+By (5) we can use half of the positive term to dominate $`c\,d(K)`$ and
 the other half to dominate $\kappa G$, for absolute positive $c,\kappa$
 with $\kappa<1/2$. This proves (1).
 
@@ -327,7 +327,7 @@ $\eta_0$, because $o$ is odd. We use (8) directly.
 Write $V$ for mixed volume divided by $|B|$, extended by multilinearity
 to differences of support functions. We identify bodies with their
 support functions in its arguments. The standard facts used here are
-symmetry, monotonicity and $V(w,B,B)=\int w\,d\sigma$. See Section 4 of
+symmetry, monotonicity and $`V(w,B,B)=\int w\,d\sigma`$. See Section 4 of
 https://web.math.princeton.edu/~rvan/yairm210408.pdf#page=13.
 If $w=h_P-h_Q$, its absolute value is also a difference of supports,
 since $|w|=2h_{\mathrm{conv}(P\cup Q)}-h_P-h_Q$. For bodies $Y,Z$,
