@@ -9,7 +9,7 @@ This is Conjecture 6.1, the $A_{5,2}$ case. A shared interval of admissible valu
 - [Finite exact checks](verify.py)
 - [Discovery and review, issue #383](https://github.com/1337isnot1337/solved-conjectures/issues/383)
 
-No Lean formalization, external refereeing, or exclusive priority claim. This refers to the written proof and the shared Lean package. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the asymptotic with this constant is recorded separately.
+**Lean status:** complete. The [external proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pantone-bona-second-smallest-terminal/README.md#external-lean-proof-of-the-mission-goal) verifies the exact leading term in Conjecture 6.1 for the four length-five patterns above. The written argument has had internal review. We make no claim of external refereeing or exclusive priority.
 
 ## External Lean proof of the mission goal
 

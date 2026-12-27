@@ -10277,6 +10277,22 @@ modules=(
   Conjectures.ConfortiCornuejolsRankThree
   Conjectures.ErdosHajnalSzemerediContinuumTree
   Conjectures.NguyenSplitting
+  Conjectures.ShallitResidueLength
+  Conjectures.AckelsbergRichterBohr
+  Conjectures.RuzsaPeriodicAttainment
+  Conjectures.KVWXColorability.Basic
+  Conjectures.KVWXColorability.Correction
+  Conjectures.KVWXColorability.Moments
+  Conjectures.KVWXColorability.Blocks
+  Conjectures.KVWXColorability.Cube
+  Conjectures.KVWXColorability.Rows
+  Conjectures.KVWXColorability.Expansion
+  Conjectures.KVWXColorability.Trees
+  Conjectures.KVWXColorability.Glue
+  Conjectures.KVWXColorability.Bound
+  Conjectures.KVWXColorability.Count
+  Conjectures.KVWXColorability
+  Conjectures.AbdiSchwarczMfmcTest
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

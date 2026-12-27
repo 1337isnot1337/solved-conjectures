@@ -4,6 +4,20 @@
 
 ## Finite lists
 
+For some absolute $`c>0`$ and every sufficiently large $`N`$,
+
+```math
+ f(N)\ge cN^{2/3}.
+```
+
+The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-bound.md) arranges the partial sums in rows. Two parabolas modulo primes distinguish differences of marks. Sliding the ends of neighboring rows together lets us join them while keeping the gaps strictly increasing.
+
+We can [append this many terms](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-prefix.md) to any fixed valid beginning once $`N`$ is sufficiently large for that beginning. Iterating gives an infinite sequence with $`a_n=O(n^{3/2})`$ at infinitely many indices. The uniform assertion below has a different bound.
+
+[Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-review.md) · [Array and join checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/check_power.py) · [Prefix check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/check_power_prefix.py)
+
+### Earlier matching argument
+
 For some absolute $`c>0`$ and all sufficiently large $`N`$,
 
 ```math
@@ -36,8 +50,8 @@ There is a limit to what short sums alone can prove. [Rounded exponential marks]
 
 ## Verification and credit
 
-**Lean status:** partial. [`Erdos357Greedy.lean`](../../lean/Conjectures/Erdos357Greedy.lean) proves every result in the [greedy note](greedy.md) with only the standard axioms and no assumed theorem. The finite lower bound and the other notes are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`Erdos357Greedy.lean`](../../lean/Conjectures/Erdos357Greedy.lean) proves every result in the [greedy note](greedy.md) with only the standard axioms and no assumed theorem. The power bound, prefix extension and other results outside the greedy note have no Lean proofs here. See the [formalization scope](FORMALIZATION.md).
 
-Written arguments with finite Python cross-checks. No independent mathematical review or refereeing. The scripts do not prove the asymptotic statements. See [issue 1349](https://github.com/1337isnot1337/solved-conjectures/issues/1349) for the research history.
+Two other project sessions independently checked the written power bound, and one of them also checked the prefix extension. The earlier notes report their own checks. The scripts test finite examples. The asymptotic conclusions use the written proofs. See [issue 1349](https://github.com/1337isnot1337/solved-conjectures/issues/1349) for the research history.
 
 If you use these results, please credit these notes by Cinna Davis with Codex, cite [Cinna Davis's project site](https://itsdavis.com/) and link to [this package](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-357-distinct-consecutive-sums) or the specific proof you use. Please also cite the original problems and results used. Cinna's [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles give additional author context.

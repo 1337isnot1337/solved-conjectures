@@ -1,8 +1,138 @@
 # History
 
+## 27 December 2026 — Clique saturation under a maximum degree bound
+
+OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
+
+## 27 December 2026 — Equal-volume simplices through dimension eleven
+
+OpenAI Codex and Cinna Davis extend the [Erdős–Purdy leading term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/README.md) from simplex dimension seven to eleven when no vertex is prescribed. In the last case the maximum number of eleven-simplices of any one positive volume among $`n`$ points in $`\mathbb R^{24}`$ is $`(1+o(1))(n/12)^{12}`$. A [halfspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/SHARP.md) bounds the exponential decay rate in every order for both versions. The prescribed-vertex leading term is still known here only through seven.
+
+## 27 December 2026 — A stronger Moore bound at diameter three
+
+The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES.md) raises the exponent in the lower bound for the defect from $`4/5`$ to $`6/7`$. It counts sequences of three repeated pairs whose ends are adjacent. The [earlier Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MooreNormResult.lean) covers $`4/5`$. [Garbe’s linear question](https://arxiv.org/pdf/2611.26037v1#page=21) remains open. [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES-AUDIT.md)
+
+## 27 December 2026 — Noncommuting sets in unitriangular groups
+
+The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+
+## 27 December 2026 — The optimal power for harmonic overshoots
+
+OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
+
+## 27 December 2026 — Lean proof of the test for ideal clutters
+
+A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
+
+## 27 December 2026 — Common tiling complements in cyclic groups
+
+The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/README.md) extends [Liang’s density range](https://doi.org/10.5281/zenodo.24092725) from above $`1/6`$ to above $`1/30`$. The proof uses [Uyar’s Proposition 7](https://doi.org/10.5281/zenodo.25109611) and handles binary and ternary digits separately. The conjecture on the real line remains open.
+
+## 27 December 2026 — Strictness in Tallini’s bound
+
+The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
+
+## 27 December 2026 — Isolated edges in proper rainbow saturation
+
+The [counterexamples to Lane and Morrison's Question 5.7](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) have a clique and an isolated edge. For every sufficiently large clique the two targets, with and without the edge, have exactly the same forcing hosts. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/PROOF.md) also allows any added graph of bounded component size, up to a sharp order of total size. See the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/SOURCES.md), [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/REVIEW.md) and [issue 3118](https://github.com/1337isnot1337/solved-conjectures/issues/3118).
+
+## 27 December 2026 — Degree and balanced bipartite thresholds
+
+The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) is strict for infinitely many bicliques. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) counts alternating cycles to force a rainbow $`K_{2,t}`$ in $`K_{3t-2}`$ for every $`t\ge3`$. The local threshold is exact when $`t-1`$ is a positive power of three. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/SOURCES.md), [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md) and [issue 3104](https://github.com/1337isnot1337/solved-conjectures/issues/3104).
+
+## 27 December 2026 — Rainbow rectangles in proper edge-colorings
+
+The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) answers the [question opening Section 3 of Cho, Cummings, Defant and Sonneborn](https://arxiv.org/pdf/1412.3066v3#page=6). The positive cases end at three. For each larger width the proof constructs an array with a minimum palette in which every two columns intersect and no pair of rows admits a rainbow rectangle of the required width.
+
+## 27 December 2026 — Small covers of even Latin squares
+
+The [cover congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) answers Conjecture 1 of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26). The number of transversals modulo four determines the parity of the number of covers of size one more than the order, both with and without the minimality condition. Two independent readers [checked the proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md). The existence of [near-transversals](https://github.com/1337isnot1337/solved-conjectures/issues/2443) in all orders remains open.
+
+## 27 December 2026 — Log-concavity for two classes of alternating diagrams
+
+The [Alexander coefficient bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) give Stoimenow’s inequalities for split vertices and for trees of directed cycles coupled at two marks. A separate [power-concavity estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/QUOTAS.md) applies to the first layer of Boninger’s polynomial in all connected alternating diagrams. [Fox’s question](https://github.com/1337isnot1337/solved-conjectures/issues/3039) remains open in general.
+
+## 27 December 2026 — Lean proof of the coloring moment result
+
+A new Lean module proves the [exact moment matching theorem for colorable graphs](results/kvwx-colorability/FORMALIZATION.md).
+
+## 27 December 2026 — Sharp graph packing bounds
+
+[Żak’s size and maximum-degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) holds for all sufficiently large orders, with a unique obstruction at the next integer. A companion theorem identifies all equality cases for a size bound attained at square degree deficits. The known small counterexample still excludes the all-orders statement.
+
+The [Kaul–Reiniger classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) give all failures at the two thresholds in Questions 6 and 7. The paper also gives a counterexample to the logarithmic degree-sum test and a criterion for extending prescribed placements. The general Bollobás–Eldridge–Catlin problem remains open.
+
+## 26 December 2026 — Lean proof of the Ackelsberg–Richter common-radius obstruction
+
+A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
+
+## 27 December 2026 — Lean proofs of rows of Ruzsa’s explicit table
+
+A new Lean module proves the [odd-$`k`$, $`k=2`$ and universal-bound rows](results/ruzsa-periodic-attainment/FORMALIZATION.md) of the explicit table for $`x+y=kz`$, and the value $`r_4(5)=2`$. The entry’s Lean status becomes partial. The general criterion and the remaining rows are not formalized.
+
+## 27 December 2026 — A power lower bound for Erdős–Harzheim
+
+A [construction with distinct consecutive sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-bound.md) gives strictly increasing lists of length at least $`cN^{2/3}`$ in $`[1,N]`$, improving the earlier $`c\sqrt{N\log N}`$ bound. Any fixed valid beginning can be [prescribed](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-357-distinct-consecutive-sums/power-prefix.md) for all sufficiently large $`N`$. Whether the maximum length is $`o(N)`$ remains open.
+
+## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
+
+A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Pantone–Bóna asymptotics at length five
+
+In [PR 3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077), Jaaaayden contributed Lean proofs of the exact leading terms in Conjectures 6.1 and 6.2. A third proof compares the second-largest-terminal counts with increasing-pattern avoidance at every fixed length. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) gives the scope and credits.
+
+## 27 December 2026 — Rosen’s greedy pair count (Erdős 954)
+
+The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
+
+## 27 December 2026 — Two notions of Hajnal–Máté graph
+
+The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md) answers [Question 6.3 of Lambie-Hanson and Uhrik](https://arxiv.org/pdf/2312.01828v1#page=15) negatively relative to the consistency of ZFC. A fixed partition into stationary sets lets one color every sparse graph within each class while preserving an obstruction to countable coloring across classes. The [source notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SOURCES.md) distinguish this question from disjoint-type guessing. Three independent reviewers [checked the written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md).
+
+## 27 December 2026 — Pythagorean averages under prime approximation
+
+The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
+
+## 27 December 2026 — Invariant subcontinua and plane fixed points
+
+A [partial result on Scottish Book 107](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/README.md) excludes composant preservation on a nonmeager set in the minimal plane setting. A separate return argument answers the homeomorphism case of [Hagopian, Marsh and Prajs, Question 1](https://webpages.csus.edu/mmarsh/fpfhomeo.pdf#page=6). The ranked list is unchanged.
+
+## 27 December 2026 — Lower density and planar rectifiability
+
+A [packing argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/README.md) gives a sufficient lower density of 0.685 for countable rectifiability of planar Borel sets of finite length. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) verifies the geometric exclusions. Besicovitch’s strict one-half problem remains open.
+
+## 27 December 2026 — PS ear decompositions
+
+OpenAI Codex and Cinna Davis disprove [Klee and Nugent’s Conjecture 10](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v27i3p17/pdf/#page=6). The [counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/PROOF.md) start with ten vertices in dimension five and use the [fewest possible added balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/SPHERE.md). With two added balls, [finite certificates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/THRESHOLDS.md) also give sharp size thresholds. The complexes violate circuit elimination and leave Stanley’s matroid conjecture open.
+
+## 27 December 2026 — Shifted sums of pure O-sequences
+
+OpenAI Codex and Cinna Davis disprove [Hà, Stokes and Zanello’s Conjecture 3.1](https://arxiv.org/pdf/1006.0325v2#page=5). A squarefree quintic and the monomial $`x^2y^2`$ supply the first pair of inputs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) extends to every degree at least five and gives the degree-four case for a principal second input. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) distinguishes this question from an earlier counterexample to a survey assumption.
+
+## 27 December 2026 — A transversal bound for seven members
+
+The [integral upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL.md) for Erdős 644(i) has leading coefficient $`29/34`$ without restrictions on the family of $`k`$-sets beyond the local condition. The proposed $`3/4`$ remains open. The [source comparison and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL-AUDIT.md) cover the written proof.
+
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
+
+## 27 December 2026 — Lifting projective covers in characteristic two
+
+Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
+
+## 27 December 2026 — A power gain in counting cycle sets
+
+For arbitrary graphs the [bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) now gives $`f(n)\le 2^{n-n^{0.5969}}`$ for all sufficiently large $`n`$. The proof retains certain isolated cycle lengths in a sparse subgraph and uses a projection theorem of Katz and Tao to count the exceptions. The lower-limit question remains open.
+
+## 27 December 2026 — A square-root saving for cycle sets
+
+The [new upper bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/README.md) is $`f(n)\le 2^{n-\Omega(\sqrt n)}`$. It removes the logarithmic loss in Nenadov’s estimate and gives the optimal exponent in the associated Hamiltonian covering problem. The lower-limit question remains open.
+
+## 27 December 2026 — Complete EFX for four agents with three types of goods
+
+[Four agents can divide any number of copies of three types of goods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/README.md#complete-allocations-for-four-agents) with envy eliminated by deleting any one good from the observed bundle. A second argument gives sufficient conditions on the preferences of three agents when the fourth is monotone.
 
 ## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
 
@@ -12,9 +142,17 @@ A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemere
 
 A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
 
+## 27 December 2026 — Three partial results on Stanley’s pure O-sequence conjecture
+
+OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loopless matroids of each fixed rank with series classes of size at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/short-series.md). They also give a [construction for simultaneous pointed 2-sums on hosts of rank at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-rank-three.md), including [arbitrary series lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three.md), and a [finite reduction for each bound on the last nonzero h-number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/dual-boxes.md). The general question remains open.
+
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
+
+## 27 December 2026 — Small counterexamples to self-embedding
+
+[Żak’s self-embedding bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) fails for two four-cliques with three isolates and three four-cliques with two isolates. These are the only exceptions among unions of cliques. The [finite check and reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) show that they also exhaust all orders through fourteen and all graphs of maximum degree at most three. The large-order theorem still holds.
 
 ## 27 December 2026 — Lean proof of the induced path splitting results
 
@@ -27,6 +165,18 @@ A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/
 ## 27 December 2026 — Lean proof of the necessity half of the Erdős 177 entropy threshold
 
 A new Lean module proves that [positive entropy forces summability of the reciprocal squares](results/erdos-177-discrepancy/FORMALIZATION.md) of the envelope, and singularity of spectral measures otherwise. The converse is not formalized, and the entry’s Lean status becomes partial.
+
+## 27 December 2026 — Smooth isosystolic surfaces
+
+[Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) has an affirmative existence answer. Shortest noncontractible loops pass through every point in smooth examples of genus two and of [every genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md). The [variation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/EXTREMA.md) rules out smooth local maximizers of the systolic ratio in any conformal class on a closed surface of negative Euler characteristic. The results appear together with [independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md).
+
+## 27 December 2026 — Exceptional bisectors at individual pins
+
+The [new criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/LOCAL-AXES.md) of OpenAI Codex and Cinna Davis allows different exceptional lines at each pin, with a bound on the average list size. This confines the [necessary contribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/TIGHT-LISTS.md) to lines carrying intermediate numbers of pins and reflected pairs. [Rotated copies of four grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/AXIS-SEPARATION.md) distinguish the local lists from any fixed number of global directions. The [site-centered question](https://github.com/1337isnot1337/solved-conjectures/issues/969) remains open.
+
+## 27 December 2026 — Inscribed squares on arms and spirals
+
+Added [partial results on the square peg problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/README.md) by OpenAI Codex and Cinna Davis. The new criterion permits almost-everywhere circle counts growing with any pointwise exponent below two. The package also gives strict limiting spectral bounds, a uniform boundary estimate for low-energy strips, and results on winding, spiral pitches, actions, pole positions and coils. The [general question](https://github.com/1337isnot1337/solved-conjectures/issues/3045) remains open. The written proofs have internal mathematical reviews.
 
 ## 27 December 2026 — Lean proof of the aggregate power-sum bound
 
@@ -76,6 +226,10 @@ A new Lean module proves the [exact threshold for equal matchings](results/gyarf
 
 A new Lean module proves the [even and simultaneous induced path irregular hosts](results/erdos-irregular-path-hosts/FORMALIZATION.md).
 
+## 27 December 2026 — A cutoff criterion for transitive expanders
+
+The [orbit variance bound](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) gives cutoff when an abelian group of automorphisms has a subpolynomial number of orbits. A [Cayley graph criterion](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md) uses the number of conjugacy classes. Two examples show the range and limits of the symmetry assumptions. Peres’s question remains open for general bounded-degree vertex-transitive expanders.
+
 ## 27 December 2026 — Lean proof of the weak Δ-system bounds
 
 A new Lean module proves the [lower bound for weak Δ-free families and the matching tree upper bound](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md).
@@ -123,6 +277,10 @@ A new Lean module proves the [results on the Erdős–Rényi singular radii ques
 ## 27 December 2026 — Lean proof of the induced tree result
 
 A new Lean module proves the [induced tree estimates at fixed excess](results/erdos-saks-sos-induced-trees/FORMALIZATION.md).
+
+## 27 December 2026 — Lipschitz extension on Euclidean products
+
+The [product bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/naor-extension-products/README.md) determine the worst cost of extending Lipschitz maps on a product of subsets of the line and on a product of Euclidean nets. They give an unranked partial result on [Naor’s Question 16](https://arxiv.org/pdf/2112.11523v5#page=11).
 
 ## 27 December 2026 — Lean proof of the rearranged dot product results
 
