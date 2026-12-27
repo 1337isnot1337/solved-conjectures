@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 259 verified · 🟡🟢 63 partial · ⬜ 84 none
+**Lean proofs of the 406 ranked results:** ✅ 260 verified · 🟡🟢 63 partial · ⬜ 83 none
 
 ## Results
 
@@ -81,7 +81,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **86.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **264.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
 | **87.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **265.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
 | **88.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ✅ | **266.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
-| **89.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ⬜ | **267.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
+| **89.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ✅ | **267.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
 | **90.** [Erdős–Hajnal on finite coloring numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) | ⬜ | **268.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
 | **91.** [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | ⬜ | **269.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **92.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **270.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
