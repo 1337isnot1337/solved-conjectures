@@ -69,6 +69,7 @@ It holds for both conventions, under the hypothesis `hlower`. The hypothesis sta
 * In the first alternative of (2) the formal statement is $|E|\ll\sqrt N\log(2N)$, not $|E|\ll\sqrt N$. The formal quartet step uses the crude bound $\lvert J\rvert\le N$ for each interval instead of $\sum_J\sqrt{\lvert J\rvert}\ll\sqrt N$. The final theorem is unaffected, since $N^{2/3}$ still dominates $\sqrt N\log(2N)$.
 * The published lower bound $T_7(N)\gg N^{2/3}$ is a hypothesis of `T7_le_F5_add_log_of_lower` and `erdos866_seven_reduction`. It is not proved in Lean. Without it, `seven_dichotomy` is the strongest formal statement.
 * **Not formalized:** the rigidity theorem of [rigidity.md](rigidity.md), that is $g_7(N)=F_5(\lceil N/2\rceil)+O(1)$, the single residue class modulo four for extremal and near-extremal sets, and the bounded number of missing odd numbers. The consequence that an extremal set misses only $O(\log 2N)$ odd numbers is also not formalized.
+* The [logarithmic upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral.md) for seven or more summands has a written proof only.
 * The constants are existential and are not computed.
 
 ## Checking
