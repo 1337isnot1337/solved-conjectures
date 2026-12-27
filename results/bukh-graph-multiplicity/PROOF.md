@@ -108,8 +108,8 @@ Replace each entry $`a`$ of $`H`$ by the block
 ```math
  C_a=
  \begin{cases}
- aI+\sum_{i=1}^{-a}L_i,&a\lt0,\\
- aI+J-\sum_{i=1}^{a+1}L_i,&a\ge0,
+ aI+\sum_{i=1}^{-a}L_i,&a\lt0,
+ \\ aI+J-\sum_{i=1}^{a+1}L_i,&a\ge0,
  \end{cases}
 ```
 where $`J`$ is all ones and the directions have a fixed ordering. Each block is symmetric with zero diagonal and entries in $`\{0,1\}`$, so the full matrix is a simple graph adjacency matrix. Each $`C_a-aI`$ has rank at most $`1+(|a|+1)q`$. Summing the block ranks bounds the rank of the difference from $`H\otimes I_{q^2}`$ by $`O_H(q)`$. Thus the graph has $`Nq^2`$ vertices and multiplicity at least $`sq^2-O_H(q)`$.
