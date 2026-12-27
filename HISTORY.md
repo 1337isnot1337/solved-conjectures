@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Quadratic growth for matrices with prescribed entries
+
+OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) [Bukh’s conjecture in Section 7](https://arxiv.org/pdf/1508.00145v5#page=23). A primitive linear relation on a finite set of nonzero entries gives symmetric matrices of rank $`O_L(\sqrt n)`$ with diagonal zero at every order $`n`$. The argument uses cubic forms and a product of matrices of labels. The [four-entry example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) has quadratic growth. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md).
+
 ## 27 December 2026 — Bodies with symmetric projections
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) that a convex body is a ball if all its projections to subspaces of a fixed dimension $`j\ge3`$ are completely symmetric up to translation. This answers [Question 1.1 of Myroshnychenko, Ryabogin and Saroglou](https://arxiv.org/abs/2609.27192v1), who gave counterexamples for $`j=2`$, and [their question from 2016](https://arxiv.org/abs/1611.09443). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) follows the maximum points of the support function on each equator. They would have to form a moving regular simplex, which is possible only for a triangle.
