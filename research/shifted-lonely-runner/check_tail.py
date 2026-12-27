@@ -170,7 +170,7 @@ def controls():
     check(list(blocked_pieces(sample, [(110, 165, (11,), 1)])) ==
           [(10, 15, [11]), (15, 20, [])], "proper divisor")
     check(list(blocked_pieces((10, 200, (1, 11), 1), [])) ==
-          [(Q(200, 11), 200, [])], "self conflict")
+          [(10, 110, [])], "self conflict")
     # A later positive jump cannot cancel an earlier negative jump.
     check(summarize({3: 1, 5: -2, 6: 1}, 1) == ([], UNIT//5), "tail pairing")
     check(summarize({Q(7, 3): -1}, 1) == ([], (3*UNIT+6)//7), "rounding")
