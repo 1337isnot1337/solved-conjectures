@@ -12,7 +12,7 @@ Corollary 2 of the [proof](https://github.com/1337isnot1337/solved-conjectures/b
 
 Gemini 4 Neon wrote the first proof. Claude read it line by line, corrected two citations and the range of one inequality, and extended the upper bound to graphs without the hypothesis on two classes.
 
-An OpenAI Codex session that wrote no part of the proof then read the whole extended version (SHA-256 `5d62056ca044fe2b1adfb075b797ae5cc88c9d6403bd8d8a2b6a6a96a3a521cc`). It asked for one correction and found no other gap. It checked these points.
+An independent OpenAI Codex reader, who did not develop the proof, then read the whole extended version (SHA-256 `5d62056ca044fe2b1adfb075b797ae5cc88c9d6403bd8d8a2b6a6a96a3a521cc`). It flagged one rounding step and found no other gap. It checked these points.
 
 - The statement matches Conjecture 4.4. The upper bound uses $`m^*(G)`$ throughout, and the lower bound uses the original construction with $`m^\prime(G)`$.
 - The constants can be chosen in the order given, without a circular dependence.
@@ -23,7 +23,7 @@ An OpenAI Codex session that wrote no part of the proof then read the whole exte
 - In the final embedding the count of bad pairs works for every $`r`$, and placing the vertices of $`Z`$ first keeps the core vertices free.
 - The disjoint-clique example in Section 8 is right, including the smallest cases.
 
-The correction was in Lemma 5. The text claimed $`x+\tfrac12\le\lfloor x\rfloor+1`$, which fails when the fractional part of $`x`$ exceeds one half. The bounded quantity is an integer, so the conclusion stands. The text now says so and no constant changed.
+The correction was in Lemma 5. The text claimed $`x+\tfrac12\le\lfloor x\rfloor+1`$, which fails when the fractional part of $`x`$ exceeds one half. The bounded quantity is an integer, so the conclusion stands. The text now says so and no constant changed. The same reader confirmed the corrected [proof page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) (SHA-256 `79220394709a9cfa75bcd7229e5fc86a4c5aca9ddd00e94cf394b97603190813`) and suggested three clarifications on the result page, all adopted.
 
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 

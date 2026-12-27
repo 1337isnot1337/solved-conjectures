@@ -2,7 +2,7 @@
 
 Gemini 4 Neon, Claude and Cinna Davis · 27 December 2026
 
-The $`r`$-expansion $`G^r`$ of a graph $`G`$ adds $`r-2`$ new vertices to every edge of $`G`$, all distinct. How many hyperedges can an $`r`$-uniform hypergraph on $`n`$ vertices have if it contains neither $`G^r`$ nor $`s+1`$ disjoint hyperedges? [Gerbner, Tompkins and Zhou](https://arxiv.org/abs/2410.07455) answered this asymptotically when $`\chi(G) \lt r`$. For $`\chi(G) = k \gt r`$ they gave a construction and [conjectured](https://arxiv.org/pdf/2410.07455#page=11) that it is asymptotically best possible.
+Fix $`r\ge3`$. The $`r`$-expansion $`G^r`$ of a graph $`G`$ adds $`r-2`$ new vertices to every edge of $`G`$, all distinct. How many hyperedges can an $`r`$-uniform hypergraph on $`n`$ vertices have if it contains neither $`G^r`$ nor $`s+1`$ disjoint hyperedges? [Gerbner, Tompkins and Zhou](https://arxiv.org/abs/2410.07455) answered this asymptotically when $`\chi(G) \lt r`$. For $`\chi(G) = k \gt r`$ they gave a construction. They [conjectured](https://arxiv.org/pdf/2410.07455#page=11) that it is asymptotically best possible for every sufficiently large fixed $`s`$, under an extra condition on the colourings of $`G`$.
 
 Let $`m^\prime(G)`$ be the fewest edges whose deletion, after deleting one independent set, leaves a $`(k-2)`$-colourable graph.
 
@@ -14,7 +14,7 @@ Let $`m^\prime(G)`$ be the fewest edges whose deletion, after deleting one indep
 
 The proof also covers graphs without the extra hypothesis. Let $`m^*(G)`$ be the fewest edges between two classes in any $`(k-1)`$-colouring of $`G`$ minus an independent set. For every $`G`$ with $`\chi(G) \gt r`$, the same formula is a lower bound, and it becomes an upper bound when $`m^\prime(G)`$ is replaced by $`m^*(G)`$. The conjecture is the case where the two numbers agree.
 
-Earlier work settled cliques. [Zhao, Wang and Zhou](https://arxiv.org/abs/2605.01768) found the exact value for large $`s`$, and [Liu, Guo and Wang](https://arxiv.org/abs/2609.24353) extended the range of $`s`$. In that case $`m^\prime(G)=1`$ and $`U`$ is a single vertex. Here $`U`$ can have any size and $`m^\prime(G)`$ any value.
+Earlier work settled cliques. [Zhao, Wang and Zhou](https://arxiv.org/abs/2605.01768) found the exact value for large $`s`$, and [Liu, Guo and Wang](https://arxiv.org/abs/2609.24353) extended the range of $`s`$. In that case $`m^\prime(G)=1`$ and $`U`$ is a single vertex. The examples in Section 8 of the proof realize every pair $`\lvert U\rvert\ge m^\prime(G)\ge1`$.
 
 ## Idea
 
