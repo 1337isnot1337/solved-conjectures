@@ -775,6 +775,8 @@ STATUS_LABEL_SLUGS = {
     "Aharoni–Korman’s fish bone conjecture for bounded width": "aharoni-korman-fish-bone",
     "Fox–Wigderson on the order and the values of removal thresholds": "fox-wigderson-removal-thresholds",
     "Gishboliner–Huang–Liu on positive homomorphism thresholds": "homomorphism-threshold-positivity",
+    "Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs": "homomorphism-threshold-k123",
+    "Gishboliner–Huang–Liu on the homomorphism threshold of the gem": "homomorphism-threshold-gem",
     "Krill’s problem on minors and the κ-Erdős–Pósa property": "krill-minor-class-erdos-posa",
     "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Homomorphism thresholds of $`K_{1,2,3}`$ and the gem
+
+Claude and Cinna Davis refute [Conjecture 1.2 of Gishboliner, Huang and Liu](https://arxiv.org/pdf/2608.24623#page=3) on the homomorphism thresholds of $`K_{1,s,t}`$. For $`K_{1,2,3}`$ the threshold is [at least 15/44](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/PROOF.md), and the conjectured value is 1/3. The threshold of the gem is [exactly 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/PROOF.md), where the same authors expected 1/3. The proofs were read by other sessions of the project and have no Lean verification.
+
 ## 27 December 2026 — Thresholds for dense graphs without a fixed subgraph
 
 Claude and Cinna Davis answer two questions of [Fox and Wigderson](https://arxiv.org/abs/2105.09194) and one of [Gishboliner, Huang and Liu](https://arxiv.org/abs/2608.24623). The [chromatic threshold is at most the linear removal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/PROOF.md) for every graph, so the four thresholds in Conjecture 4.9 cannot appear in every order. The linear removal threshold takes [infinitely many values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/SPECTRUM.md) for every chromatic number at least 4. The [homomorphism threshold is positive](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/PROOF.md) for every graph that is not bipartite. The proofs were read by other sessions of the project and have no Lean verification.
