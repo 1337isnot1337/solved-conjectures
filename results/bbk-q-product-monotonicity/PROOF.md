@@ -242,8 +242,8 @@ Since $`h`$ and $`g_3`$ are decreasing, $`\sum_xh(x\sigma)\le\mathcal H/(2\sigma
 
 ```math
 \begin{aligned}
-D&\ge\frac{\eta^2}{4\sigma}\mathcal D_1,&\mathcal D_1&=\int_0^6(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/4)(-h'(\beta))\,d\beta-0.002\cdot\mathbf 1_{(1+3/160)p\gt6}&&(0\le\eta\le\tfrac12),\\
-D&\ge\frac{\eta^2}{4\sigma}\mathcal D_2,&\mathcal D_2&=\int_0^{3.5}(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/2)(-h'(\beta))\,d\beta-0.07\cdot\mathbf 1_{(1+3/160)p\gt3.5}&&(\tfrac12\le\eta\le1).
+D&\ge\frac{\eta^2}{4\sigma}\mathcal D_1,&\mathcal D_1&=\int_0^6(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/4)(-h'(\beta))\,d\beta-0.002\cdot\mathbf 1_{(1+3/160)p\gt6}&&(0\le\eta\le\tfrac12),
+\\ D&\ge\frac{\eta^2}{4\sigma}\mathcal D_2,&\mathcal D_2&=\int_0^{3.5}(\Omega_p(\beta)-5\sigma)\,\mathrm{sinc}^2(\beta/2)(-h'(\beta))\,d\beta-0.07\cdot\mathbf 1_{(1+3/160)p\gt3.5}&&(\tfrac12\le\eta\le1).
 \end{aligned}
 ```
 
@@ -386,9 +386,9 @@ For $`\nu\ge3.13`$ we are in Case II and $`\theta\ge\sigma=s`$. For $`\delta\ge 
 
 ```math
 \begin{aligned}
-\text{1a:}\quad&\mathcal L\ge\tfrac1{2s}\Bigl[\sum_{k\le4}\tfrac1{k^2}\bigl(0.9995a_k(1-e^{-k\nu})-0.501(1+2e^{-k\nu})\bigr)-\tfrac{0.003}5\Bigr]-2,\\
-\text{1b:}\quad&\mathcal L\ge\tfrac1{2s}\Bigl[\sum_{k\le4}\tfrac1{k^2}0.9995a_k(1-e^{-k\nu})-\tfrac{0.003}5\Bigr]-12.44,\\
-\text{2, 3a, 3b:}\quad&\mathcal L\ge\tfrac1{2s}\Bigl[0.9995a_1(1-e^{-\nu})-0.2231\,\nu e^{-\nu}-\tfrac29(1-a_3)-\tfrac{0.003}5\Bigr]-7.8 .
+\text{1a:}\quad&\mathcal L\ge\tfrac1{2s}\Bigl[\sum_{k\le4}\tfrac1{k^2}\bigl(0.9995a_k(1-e^{-k\nu})-0.501(1+2e^{-k\nu})\bigr)-\tfrac{0.003}5\Bigr]-2,
+\\ \text{1b:}\quad&\mathcal L\ge\tfrac1{2s}\Bigl[\sum_{k\le4}\tfrac1{k^2}0.9995a_k(1-e^{-k\nu})-\tfrac{0.003}5\Bigr]-12.44,
+\\ \text{2, 3a, 3b:}\quad&\mathcal L\ge\tfrac1{2s}\Bigl[0.9995a_1(1-e^{-\nu})-0.2231\,\nu e^{-\nu}-\tfrac29(1-a_3)-\tfrac{0.003}5\Bigr]-7.8 .
 \end{aligned}
 ```
 
@@ -459,9 +459,9 @@ At $`a=81`$ Lemma 8.1 gives $`\Phi\le2\cdot10^{-11}c`$, while (8.1) is more than
 
 ```math
 \begin{aligned}
-p_{AB-2}&=s_{AB-1}-p_{AB-1}\le c+\Phi-y(AB-1),\\
-p_{AB-3}&=s_{AB}-p_{AB}\le c+\Phi-y(AB),\\
-p_{AB-4}&\le p_{AB-1}=s_{AB-1}-p_{AB-2}\le c+\Phi-y(AB-2).
+p_{AB-2}&=s_{AB-1}-p_{AB-1}\le c+\Phi-y(AB-1),
+\\ p_{AB-3}&=s_{AB}-p_{AB}\le c+\Phi-y(AB),
+\\ p_{AB-4}&\le p_{AB-1}=s_{AB-1}-p_{AB-2}\le c+\Phi-y(AB-2).
 \end{aligned}
 ```
 
