@@ -10318,6 +10318,18 @@ modules=(
   Conjectures.ErdosKleitmanMaximalUnions.Upper
   Conjectures.ErdosKleitmanMaximalUnions.Lower
   Conjectures.ErdosKleitmanMaximalUnions
+  Conjectures.ErdosMoserBilevelSubgraphs.Basic
+  Conjectures.ErdosMoserBilevelSubgraphs.Descent
+  Conjectures.ErdosMoserBilevelSubgraphs.Numerics
+  Conjectures.ErdosMoserBilevelSubgraphs.Lower
+  Conjectures.ErdosMoserBilevelSubgraphs.Sharp
+  Conjectures.ErdosMoserBilevelSubgraphs.Upper
+  Conjectures.ErdosMoserBilevelSubgraphs.Main
+  Conjectures.ErdosMoserBilevelSubgraphs.Density
+  Conjectures.ErdosMoserBilevelSubgraphs.Structure
+  Conjectures.ErdosMoserBilevelSubgraphs.Algorithm
+  Conjectures.ErdosMoserBilevelSubgraphs.Guarantee
+  Conjectures.ErdosMoserBilevelSubgraphs
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

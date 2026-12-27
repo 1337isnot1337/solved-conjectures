@@ -2721,3 +2721,4 @@ import Conjectures.HajnalSingularCardinalThreshold
 import Conjectures.BollobasErdosFixedIrrational
 import Conjectures.KaulReinigerGraphPacking
 import Conjectures.ErdosKleitmanMaximalUnions
+import Conjectures.ErdosMoserBilevelSubgraphs

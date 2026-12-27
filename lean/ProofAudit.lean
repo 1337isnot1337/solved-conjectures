@@ -18354,7 +18354,20 @@ run_cmd do
     `ErdosKleitmanMaximalUnions.container,
     `ErdosKleitmanMaximalUnions.lemma_three,
     `ErdosKleitmanMaximalUnions.lemma_four,
-    `ErdosKleitmanMaximalUnions.liminf_logb_Cmax]
+    `ErdosKleitmanMaximalUnions.liminf_logb_Cmax,
+    `ErdosMoserBilevelSubgraphs.theorem_one,
+    `ErdosMoserBilevelSubgraphs.lower_bound,
+    `ErdosMoserBilevelSubgraphs.upper_bound,
+    `ErdosMoserBilevelSubgraphs.sharp_bilevel_bounds,
+    `ErdosMoserBilevelSubgraphs.deficit_extremal,
+    `ErdosMoserBilevelSubgraphs.four_cycle_sizes,
+    `ErdosMoserBilevelSubgraphs.theorem_two,
+    `ErdosMoserBilevelSubgraphs.theorem_two_maxSize,
+    `ErdosMoserBilevelSubgraphs.theorem_three,
+    `ErdosMoserBilevelSubgraphs.finalBlocks_spec,
+    `ErdosMoserBilevelSubgraphs.finalBlocks_updates,
+    `ErdosMoserBilevelSubgraphs.sparse_guarantee,
+    `ErdosMoserBilevelSubgraphs.dense_guarantee]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
