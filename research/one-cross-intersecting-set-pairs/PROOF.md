@@ -12,6 +12,8 @@ King, Van Magnan and Palmer proved $`m(a,b,1)\le e^{\sqrt{ab}}`$. They asked in 
 \lim_{n\to\infty}m(n,n,1)^{1/n}\le e^{1-\varepsilon}\lt e .
 ```
 
+The constant $`C`$ can be removed. We show in Section 5 that $`m(a,b,1)\le e^{(1-\varepsilon)\sqrt{ab}}`$ for all $`a,b\ge1`$.
+
 *Idea.* The proof of King, Van Magnan and Palmer uses matrices $`C_0\ge C_1\ge\dots`$ with entries 0 and 1. Their bound is sharp only if $`C_{r-1}`$ is close to a block diagonal matrix with $`r`$ equal blocks of ones, for most $`r`$ on a logarithmic scale. This is impossible for $`r`$ and $`4r/3`$ at the same time. A block of size $`m/r`$ would have to split into blocks of size $`\frac34m/r`$. So the bound improves by a constant factor on every scale.
 
 ## 2. The matrices
@@ -215,6 +217,18 @@ By (4.2) both are positive. So $`g`$ is decreasing and convex. Let $`h`$ be the 
 ```
 
 Therefore $`\log m\le(1-\varepsilon)(\sqrt{ab}+\gamma)`$ with $`1-\varepsilon=\left(1+\frac\gamma{\log4}\right)^{-1}`$. This proves the theorem for $`m\ge2`$ with $`C=e^\gamma`$, and it is trivial for $`m=1`$. ∎
+
+## 5. Removing the constant
+
+**Corollary 5.** With the $`\varepsilon`$ of Theorem 1, $`m(a,b,1)\le e^{(1-\varepsilon)\sqrt{ab}}`$ for all $`a,b\ge1`$.
+
+*Proof.* We use the product construction of Füredi, Gyárfás and Király. Let $`(A_i,B_i)_{i\le m}`$ and $`(A'_j,B'_j)_{j\le m'}`$ be 1-cross intersecting systems. For every $`i`$ take a new copy of the ground set of the second system, and let $`A'_{i,j}`$ and $`B'_{i,j}`$ be the copies of $`A'_j`$ and $`B'_j`$ in it. The $`mm'`$ pairs $`(A_i\cup A'_{i,j},\,B_i\cup B'_{i,j})`$ are 1-cross intersecting. Indeed, for indices $`(i,j)`$ and $`(k,l)`$ with $`i\ne k`$ the intersection has $`1+0`$ points, and for $`i=k`$ it has $`0+|A'_j\cap B'_l|`$ points. So $`m(a+a',b+b',1)\ge m(a,b,1)\,m(a',b',1)`$. By induction and Theorem 1,
+
+```math
+m(a,b,1)^k\le m(ka,kb,1)\le Ce^{(1-\varepsilon)k\sqrt{ab}}\qquad(k\ge1).
+```
+
+Take $`k`$-th roots and let $`k\to\infty`$. ∎
 
 ## References
 
