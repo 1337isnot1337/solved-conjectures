@@ -24,7 +24,7 @@ Separate OpenAI Codex reviews checked the following written arguments on 26 Dece
 
 **The path alternative.** The size count includes all ceilings in the retained sets. Each later $`S_j`$ avoids every earlier $`X_i`$ even though the $`X_i`$ can overlap. A retained common neighbor $`p`$ remains available at step $`j`$. It sees a vertex of $`S_j`$ and misses at least a $`1/(4k)`$ fraction there. This forces $`p\in X_j\setminus S_j`$. The triple argument needs only a prefix of a path supplied by the cut of $`S_j`$ at $`p`$. It imposes no specific first vertex for that prefix. At the end, marking vertices at equality as well as above the threshold gives strict missing-degree bounds after simultaneous deletion. Truncating at $`\lfloor 1/x\rfloor`$ is legitimate because $`\ell\le\lfloor 1/x\rfloor^{20}`$ in that case.
 
-The proofs are mathematical. They use no computational search or Lean verification.
+The proofs are mathematical. They use no computational search. The theorems were later [proved in Lean](FORMALIZATION.md).
 
 ## Comparison with other work
 

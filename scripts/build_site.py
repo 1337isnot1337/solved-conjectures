@@ -186,6 +186,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 PARTIAL_CATEGORIES = {
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "erdos-628-antiprismatic": "Graph theory and discrete geometry",
+    "pythagorean-averages": "Number theory, packing and partitions",
     "erdos-lovasz-simmons-straus-line-crossings": "Graph theory and discrete geometry",
     "erdos-faudree-rousseau-schelp-tree-splits": "Graph theory and discrete geometry",
     "erdos-kleitman-maximal-unions": "Combinatorics",
@@ -211,6 +212,7 @@ PARTIAL_CATEGORIES = {
     "erdos-404-factorial-sums": "Number theory, packing and partitions",
     "tyomkyn-uzzell-tradeoff": "Graph theory and discrete geometry",
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
+    "humphreys-verma-char-two": "Representation theory",
     "koiran-real-tau": "Algebraic complexity",
     "holroyd-talbot": "Graph theory and discrete geometry",
     "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
@@ -350,9 +352,12 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
+    "Kaul–Reiniger graph packing questions": "kaul-reiniger-graph-packing",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
+    "Pythagorean recurrence in multiplicative actions": "pythagorean-averages",
     "Erdős–Lovász–Simmons–Straus on line crossings": "erdos-lovasz-simmons-straus-line-crossings",
     "Erdős–Hajnal on finite coloring numbers": "erdos-hajnal-finite-coloring-number",
     "Erdős–Révész on ties among the longest head runs": "erdos-revesz-longest-head-runs",
@@ -449,6 +454,7 @@ STATUS_LABEL_SLUGS = {
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
+    "Humphreys–Verma lifting in characteristic two through rank four": "humphreys-verma-char-two",
     "Koiran’s real τ-conjecture for two products": "koiran-real-tau",
     "The arithmetic Kakeya conjecture": "arithmetic-kakeya",
     "Local stability of the Gaussian tetrahedron": "standard-simplex",
@@ -576,7 +582,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s spanning hypercube problem": "erdos-1035-spanning-hypercube",
     "Ruzsa’s question on progressions in uniform sets": "ruzsa-uniform-progressions",
     "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
-    "Mixing profiles from a prescribed vertex of a regular expander": "transitive-expander-cutoff",
+    "Cutoff and mixing profiles on expanders": "transitive-expander-cutoff",
     "Ramsey growth, balanced colourings and stability": "erdos-77-ramsey-limit",
     "Shannon capacity and the limits of finite product tests": "shannon-capacity",
     "Relay channels, initial slope and exponential converse": "relay-initial-slope",
@@ -591,6 +597,7 @@ STATUS_LABEL_SLUGS = {
     "Kohonen’s symmetry question for extremal two-stamp bases": "kohonen-extremal-symmetry",
     "Erdős–Freud sumsets and quasi-Sidon sets": "erdos-819-quasi-sidon",
     "Ulam decompositions of triple systems": "ulam-triple-decompositions",
+    "Inscribed squares on arms and spirals": "square-peg-arms",
     "Erdős–Szekeres convex polygon conjecture (partial)": "erdos-szekeres-ordered-cluster-profiles",
     "Erdős’s jump problem for triples": "erdos-1075-triples",
     "Erdős’s jump conjecture for 4-graphs": "erdos-1075-uniformity-four",
