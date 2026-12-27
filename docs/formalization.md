@@ -1051,18 +1051,7 @@ are complete. Their actual matrix, signed-group, field, integer, and ideal
 definitions are connected internally; the final statements retain no
 unproved structural or number-theoretic hypotheses.
 
-The registered source, standard-axiom, and unchanged pinned-kernel receipts are:
-
-| Component | Snapshot | Modules replayed | Project theorems audited | Receipt |
-| --- | --- | ---: | ---: | --- |
-| Arithmetic and integral-basis coefficients | `56cb125e` | 5 | 38 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-arithmetic-56cb125e.json) |
-| Literal Fourier matrix and determinant quotient | `ee1be6e0` | 6 | 32 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-fourier-ee1be6e0.json) |
-| Signed normalization and cycle coordinates | `e9a9bb45` | 7 | 100 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-permutation-e9a9bb45.json) |
-| Quadratic field and constructed-prime class order | `ae7871fc` | 9 | 111 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-class-order-ae7871fc.json) |
-| Cyclotomic unit descent and norm exclusion | `7098a0e8` | 12 | 128 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json) |
-| Complete matrix and signed-group assembly | `fb6b6e06` | 28 | 297 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-assembly-fb6b6e06.json) |
-| Independent relative-ideal-norm proof | `fb6b6e06` | 15 | 164 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json) |
-| Quadratic-field uniqueness and integer-coordinate iff | `0a1deef7` | 16 | 157 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json) |
+The [eight verification records](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#hadamard) list each source revision, the modules checked by kernel replay and the theorem counts for the axiom audit.
 
 The closures overlap; these counts are not additive. Their union has 37 proof
 source modules, excluding import-only candidate wrappers. All are registered
