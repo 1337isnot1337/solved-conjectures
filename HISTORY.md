@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the flexible frameworks
+
+A new Lean module proves the [counterexample to the rigidity conjecture](results/pach-raz-solymosi-rigidity/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the unique partition criterion
 
 A new Lean module proves the [criterion for a unique additive partition and the component description](results/alladi-erdos-hoggatt-additive-partitions/FORMALIZATION.md).

@@ -663,7 +663,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | Two copies of a flexible bipartite framework joined by a matching have $`n^2/8+n/2`$ bars on $`n=4m`$ vertices for every $`m\ge2`$. Each neighborhood spans the plane, yet every part on at least three vertices is flexible. The bars may have different lengths. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md) |
+| [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | Two copies of a flexible bipartite framework joined by a matching have $`n^2/8+n/2`$ bars on $`n=4m`$ vertices for every $`m\ge2`$. Each neighborhood spans the plane, yet every part on at least three vertices is flexible. The bars may have different lengths. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/PROOF.md) · [Source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/SOURCES.md) · [Lean scope](results/pach-raz-solymosi-rigidity/FORMALIZATION.md) |
 
 ## Laced cups in ordered triple colorings
 

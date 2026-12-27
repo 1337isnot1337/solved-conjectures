@@ -4168,6 +4168,10 @@ The Lean module [`BurrErdosPerturbedSequences.lean`](../lean/Conjectures/BurrErd
 
 The Lean module [`AlladiErdosHoggattPartitions.lean`](../lean/Conjectures/AlladiErdosHoggattPartitions.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alladi-erdos-hoggatt-additive-partitions/FORMALIZATION.md).
 
+## Pach–Raz–Solymosi’s rigidity conjecture
+
+The Lean module [`PachRazSolymosiRigidity.lean`](../lean/Conjectures/PachRazSolymosiRigidity.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pach-raz-solymosi-rigidity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -18159,7 +18159,12 @@ run_cmd do
     `AlladiErdosHoggattPartitions.saturated_iff_maximal,
     `AlladiErdosHoggattPartitions.Conflict.finite_support,
     `AlladiErdosHoggattPartitions.len_le_of_bound,
-    `AlladiErdosHoggattPartitions.unique_iff_enumeration_gaps_of_infinite]
+    `AlladiErdosHoggattPartitions.unique_iff_enumeration_gaps_of_infinite,
+    `PachRazSolymosiRigidity.dense_flexible_frameworks,
+    `PachRazSolymosiRigidity.not_conjecture7,
+    `PachRazSolymosiRigidity.not_theorem5,
+    `PachRazSolymosiRigidity.product_frameworks,
+    `PachRazSolymosiRigidity.product_six]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
