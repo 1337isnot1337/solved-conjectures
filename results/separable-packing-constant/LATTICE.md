@@ -44,7 +44,7 @@ Use the notation of Section 3 of PROOF.md: $`h`$, $`L`$, $`Y_*`$, $`\delta=\eta=
 
 (ii) Let $`w\in D_{\lt\alpha}\setminus\{0\}`$. Write $`w`$ as an integer combination of the generators and let $`d_\beta=y_\beta+s_\beta u_\beta`$ be the last one with a nonzero coefficient $`k`$. All earlier generators and $`y_\beta`$ lie in $`Y_\beta`$, so $`w=q+ks_\beta u_\beta`$ with $`q\in Y_\beta`$. Lemma 3.1 says that $`\|q'+\frac12\varsigma u_\beta+u_\alpha\|\gt1+\delta`$ for all $`q'\in Y_\beta`$. Apply Lemma 2 with $`\tau(p)=\|p+u_\alpha\|`$ and $`W=Y_\beta`$. As $`|ks_\beta|/(2t)\ge\frac12`$, we get $`\|w/(2t)+u_\alpha\|\ge1+\delta=1+2\varepsilon`$. Hence $`\|w+2tu_\alpha\|\ge(4-4\varepsilon)(1+2\varepsilon)\ge4+3\varepsilon`$, by the identity at the end of Lemma 2.2.
 
-Lemma 1 gives $`d_\alpha`$, and we put $`D_\alpha=D_{\lt\alpha}+\mathbb Zd_\alpha`$. The union of the $`D_\alpha`$ is a 2-separated subgroup within distance $`R`$ of every $`x_\alpha`$. So $`\gamma^*(X)\le R=2-\Delta_0/20`$. ∎
+Lemma 1 gives $`d_\alpha`$, and we put $`D_\alpha=D_{\lt\alpha}+\mathbb Zd_\alpha`$. The union of the $`D_\alpha`$ is a 2-separated subgroup at distance at most $`R`$ from every $`x_\alpha`$, so it is $`R'`$-dense for every $`R'\gt R`$. Hence $`\gamma^*(X)\le R=2-\Delta_0/20`$. ∎
 
 ## 3. Separable spaces without $`c_0`$
 
@@ -66,7 +66,7 @@ Fix this sequence and put $`\varepsilon=\delta_1/8`$. Let $`(x_n)_{n\ge1}`$ be d
 - (ii) $`\|w+2tv_j\|\ge4+2\varepsilon`$ for all $`w\in D\setminus\{0\}`$. This is clear if $`\|w\|\ge9`$, as $`2t\lt4`$ and $`2\varepsilon\lt1`$. Only finitely many $`w\in D`$ have $`\|w\|\lt9`$, since $`D`$ is 2-separated in a finite-dimensional space. For such a $`w`$ let $`d_m=y_m+s_mv_{j_m}`$ be the last generator with nonzero coefficient $`k`$. Then $`w=q+ks_mv_{j_m}`$ with $`q\in Z_m`$ and $`|ks_m|\ge t`$. By (iii) at stage $`m`$ and Lemma 2 with $`\tau=\lambda`$ and $`W=Z_m`$, $`\lambda(w/(2t))\ge1+\delta_1/2`$. Since $`(4+2\varepsilon)/(2t)\le1+2\varepsilon=1+\delta_1/4`$, the inequality holds for all large $`j`$.
 - (iii) $`\lambda(q+\frac12\varsigma v_j)\ge1+\delta_1/2`$ for all $`q\in Z_n`$ and $`\varsigma=\pm1`$. If $`\|q\|\ge3`$, the left side is at least $`3-\frac12-1=\frac32`$. On $`\{q\in Z_n:\|q\|\le3\}`$ use Lemma 3 and a finite $`\delta_1/8`$-net. Both $`\lambda`$ and the norm are 1-Lipschitz.
 
-Lemma 1 with $`Z=Z_n`$ and $`u=v_j`$ gives $`d_n=y_n+s_nv_{j_n}`$, and we put $`D_n=D+\mathbb Zd_n`$. The union of the $`D_n`$ shows that $`\gamma^*(X)\le2-\varepsilon`$. ∎
+Lemma 1 with $`Z=Z_n`$ and $`u=v_j`$ gives $`d_n=y_n+s_nv_{j_n}`$, and we put $`D_n=D+\mathbb Zd_n`$. The union of the $`D_n`$ is a 2-separated subgroup that is $`R'`$-dense for every $`R'\gt R`$. Hence $`\gamma^*(X)\le2-\varepsilon`$. ∎
 
 ## 4. Separable spaces containing $`c_0`$
 
@@ -114,4 +114,4 @@ In both cases $`\|w\|\ge|k|`$, because $`(t-c)/\Lambda\ge1`$. For $`|k|\ge2`$ th
 
 If $`\|w\|\lt8`$, then $`\|p\|\le11`$, and (1) holds for at least $`K_b`$ indices. As $`t-c\ge2\theta`$ by (5.1), this is (B). Also $`1\le|k|\le7`$. For fixed $`k`$ any two elements $`g`$ with $`\|g+kd_b\|\lt8`$ differ by an element of $`D_{b-1}`$ of norm less than 16. So there are at most $`M_{b-1}`$ of them, and (C) follows.
 
-The union of the groups $`D_b`$ is a 2-separated subgroup within distance $`R`$ of every $`x_n`$. Hence $`\gamma^*(X)\le2-\varepsilon`$ for every $`\varepsilon\lt2/9`$. ∎
+The union of the groups $`D_b`$ is a 2-separated subgroup at distance at most $`R`$ from every $`x_n`$, so it is $`R'`$-dense for every $`R'\gt R`$. Hence $`\gamma^*(X)\le2-\varepsilon`$ for every $`\varepsilon\lt2/9`$. ∎
