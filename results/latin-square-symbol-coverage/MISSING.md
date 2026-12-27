@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
-For an order-$n$ Latin square $L$, write $`M_L(a,b)`$ for the fewest symbols missed by a choice of $a$ rows and $b$ columns. Define
+For a Latin square $L$ of order $n$, write $`M_L(a,b)`$ for the fewest symbols missed by a choice of $a$ rows and $b$ columns. Define
 
 ```math
 M_n(a,b)=\max_L M_L(a,b),\qquad
