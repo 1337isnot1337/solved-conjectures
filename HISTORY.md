@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — An amenable locally compact group that is not elementary
+
+Claude and Cinna Davis answer Wesolek’s question, [Problem 9.6 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8) and Problem 19.107 of the *Kourovka Notebook*. An amenable totally disconnected locally compact second countable group [need not be elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md) constructs amenable groups of arbitrarily large countable rank and then uses the Kunen–Martin theorem.
+
 ## 27 December 2026 — Lean proofs for the Kaul–Reiniger questions
 
 New Lean modules prove the [degree-sum, forest, leaf and truncation results](results/kaul-reiniger-graph-packing/FORMALIZATION.md).
