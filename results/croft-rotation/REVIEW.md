@@ -28,7 +28,14 @@ One of them compared the statement with Question 5.1 and Janzer’s definitions.
 
 ## Proof review of the second theorem
 
-The independent reading of the [research version](https://github.com/1337isnot1337/solved-conjectures/blob/6157661170f1e9a9a23594ca53d96540d14ecdb0/research/croft-kakeya-rotation/BALLS-ON-A-LINE.md) (Git blob `59f1591df0869a9ace29a17e07febbfeb9c9a224`) is in progress. This page will be updated before publication.
+A Claude session that took no part in the work read the whole [research version](https://github.com/1337isnot1337/solved-conjectures/blob/6157661170f1e9a9a23594ca53d96540d14ecdb0/research/croft-kakeya-rotation/BALLS-ON-A-LINE.md) (Git blob `59f1591df0869a9ace29a17e07febbfeb9c9a224`) and found no gap. It checked these points.
+
+- The derivation of (3) and (5), the sign that makes the subgradient a positive multiple of the axis, and the size of the cap in (6).
+- The continuity of the path in Lemma 1 at every parameter, including those where infinitely many arcs accumulate.
+- The constants, the compactness and the packing count in Lemma 2, also for $`d=3`$.
+- The case $`d=2`$, equal start and end axes, the lift to $`SO(d)`$ and the closing remark.
+
+It did not compare the statement with Janzer’s wording. The published text differs from the reviewed version only in link targets and in the typesetting of the interior operator.
 
 These are internal mathematical reviews by AI systems. The proofs have not been refereed or formalized.
 
