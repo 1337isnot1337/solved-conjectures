@@ -843,6 +843,15 @@ jobs:
       - name: Check determinants on subgroups of free groups
         if: ${{ !contains(steps.scope.outputs.skip, ',v3208,') }}
         run: python3 -I -B results/free-pro-p-perfect-automorphisms/check_determinants.py
+      - name: Check unimodality of pure O-sequences by codimension
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3245,') }}
+        working-directory: results/pure-o-unimodality
+        run: |
+          python3 -I -B -O check_codim13.py
+          g++ -std=c++17 -O3 -march=native -fopenmp -Wall five_variables.cpp -o "$RUNNER_TEMP/five-variables"
+          "$RUNNER_TEMP/five-variables" 1 1 4 | tee "$RUNNER_TEMP/five-variables.txt"
+          grep -q "impossible, 88792 classes, 26252151 joins" "$RUNNER_TEMP/five-variables.txt"
+          "$RUNNER_TEMP/five-variables" 1 0 4 | grep "possible, for example"
       - name: Check the examples of non-unimodal level algebras
         if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
         run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
