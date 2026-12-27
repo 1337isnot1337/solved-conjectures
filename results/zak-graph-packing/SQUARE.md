@@ -119,7 +119,7 @@ Consequently all edges of $`D`$ lie in $`S`$, and all edges of $`B`$ lie in $`T`
 
 ## Packing a graph with itself
 
-[Conjecture 3 in Żak's paper on embedding in the complement](https://home.agh.edu.pl/~zakandrz/Publikacje/size_maxdegree.pdf#page=4) asks whether $`e(F)+\Delta(F)\le2n-7`$ suffices for an $`n`$-vertex graph $`F`$ to pack with itself. Here we obtain the large-order assertion and its first equality case.
+[Conjecture 3 in Żak's paper on embedding in the complement](https://home.agh.edu.pl/~zakandrz/Publikacje/size_maxdegree.pdf#page=4) asks whether $`e(F)+\Delta(F)\le2n-7`$ suffices for an $`n`$-vertex graph $`F`$ to pack with itself. Here we obtain the large-order assertion and its first equality case. The [unrestricted assertion fails at orders eleven and fourteen](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md).
 
 **Corollary.** For all sufficiently large $`n`$, if $`e(F)+\Delta(F)\le2n-6`$, then $`F`$ packs with itself unless it is the disjoint union of two copies of $`K_4`$ and a star on $`n-8`$ vertices.
 
