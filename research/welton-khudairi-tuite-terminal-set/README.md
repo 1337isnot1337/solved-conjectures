@@ -1,6 +1,10 @@
 # Welton–Khudairi–Tuite terminal-set conjecture
 
-**Status: partial.** Terminal sets lift through gated subgraphs. For an arbitrary substitution into a connected quotient, terminal sets are characterized exactly by their quotient and module choices. In particular a smallest counterexample is prime for modular decomposition and has no proper gated subgraph with at least two vertices. The general case remains open.
+**Disproved.** OpenAI Codex and Cinna Davis constructed a [finite metric without a terminal set](https://github.com/1337isnot1337/solved-conjectures/blob/1e1b67f40c01a78743fbddb031d38b8e5a240acb/research/welton-khudairi-tuite-terminal-set/METRICS.md) and [transferred the obstruction to a finite graph of diameter four](https://github.com/1337isnot1337/solved-conjectures/blob/bdd4ac9df994095afd10bc3cce94ecb5c9fd437e/research/welton-khudairi-tuite-terminal-set/GRAPH.md). The [quantitative consequence](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/welton-khudairi-tuite-terminal-set/ROBUST.md) holds at every sufficiently large order. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/welton-khudairi-tuite-terminal-set/AUDIT.md) records the internal mathematical reviews and scope. No Lean verification or external refereeing is claimed.
+
+## Earlier positive results
+
+Terminal sets lift through gated subgraphs. For an arbitrary substitution into a connected quotient, terminal sets are characterized exactly by their quotient and module choices. In particular a smallest counterexample is prime for modular decomposition and has no proper gated subgraph with at least two vertices.
 
 The target is [Conjecture 6 in the journal version](https://oro.open.ac.uk/98050/9/98050final.pdf) of *Lower General Position in Cartesian Products* (Conjecture 3.3 in the [arXiv version](https://arxiv.org/html/2404.19451#S3)). A set $S$ is general position if no three of its vertices satisfy a geodesic betweenness equality. It is terminal if, for every $x\notin S$, two distinct $a,b\in S$ satisfy $d(x,b)=d(x,a)+d(a,b)$. This endpoint property already implies maximality. We treat finite connected graphs; for a disconnected graph one can take the union of terminal sets of its components.
 
