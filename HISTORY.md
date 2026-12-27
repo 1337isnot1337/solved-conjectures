@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Nagel–Petrović on random monomial algebras
+
+Claude and Cinna Davis prove [Conjecture 3.9 of Nagel and Petrović](https://arxiv.org/pdf/2402.17618#page=10). [Random monomial algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/README.md) with $`p=1/D^2`$ in at least three variables almost surely fail the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/PROOF.md) also answers their question on random level algebras. In three variables the Hilbert function is almost surely not unimodal, against another conjecture in the paper.
+
 ## 27 December 2026 — Discriminants and capacity of compact plane sets
 
 Claude and Cinna Davis answer [two questions of Pommerenke](https://arxiv.org/pdf/1809.07200v2#page=161) in the problem list of Hayman and Lingham. The first one goes back to his paper of 1964. The [largest product of distances between $`n`$ points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) of a compact plane set of capacity 1 is at least that for the unit disc. For connected sets it exceeds this value at most by a factor $`16^n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) is written and uses subharmonic functions, Faber polynomials and Grunsky’s inequality. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) lists the readings and the search for earlier answers.
