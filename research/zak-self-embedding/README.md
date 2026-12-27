@@ -17,6 +17,8 @@ Both satisfy the inequality with equality. In the first graph, each clique would
 
 These examples refute the universal assertion. The [large-order form](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/SQUARE.md) still holds. Neither example contradicts the Bollobás–Eldridge–Catlin conjecture, since in each case $`4^2>n+1`$.
 
+The [finite check and reduction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zak-self-embedding/SUBCUBIC.md) show that eleven is the smallest possible order. The two examples exhaust the exceptions at all orders through fourteen and at every order for graphs of maximum degree at most three. The disproof and the following theorem are independent of the computation.
+
 ## Classification for unions of cliques
 
 **Theorem.** Among graphs whose components are complete, including singletons, the two graphs above are the only exceptions to the proposed bound.

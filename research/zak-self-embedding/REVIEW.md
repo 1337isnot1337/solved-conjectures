@@ -25,3 +25,9 @@ A separate text search for the manuscript filename, identifiers, author near the
 ## Written checks
 
 On 27 December 2026 two independent OpenAI Codex readers checked both examples and the complete classification for unions of cliques. The draft had SHA-256 `333718303e3396881c0e5b2b05b10ab9b83c48fccc8ce1170d7425ef82bdeee5`. They checked the conversion to prescribed matrix margins, the interchange of the two indices after the Gale–Ryser step, both quadratic lower bounds and both equality cases. One reader compared the hypotheses directly with pages 1–2 and 4 of the author's manuscript. These arguments require no computation. The reviews are internal written checks. There has been no independent external refereeing or formal verification.
+
+## Computational extension
+
+Two independent OpenAI Codex readers compared the [small-order and subcubic argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zak-self-embedding/SUBCUBIC.md), SHA-256 `07a5ab342406023282ba33c68458ec7cd29b594444fe265b91c054916a867825`, with the [checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zak-self-embedding/check.cpp) and its output. Both verified the two lexicographic pruning rules, the extension to maximal graphs, the proper subgraphs of the exceptions, the reinsertion argument and all 24 rows of counts. These were static reviews. The authors ran the program with the `extended` argument and checked the successful exit, empty error output and transcript hash. Reproduction instructions and the source and output hashes are in the argument.
+
+This establishes the smallest order and classifies the exceptions through order fourteen and for all subcubic graphs. The possibility of further exceptions of higher degree at intermediate orders is unresolved here.
