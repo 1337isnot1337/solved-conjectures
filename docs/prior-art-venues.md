@@ -43,6 +43,12 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - Date by GitHub's push records, `gh api repos/PrincipiaMathOrg/math-solutions/activity`. Commit dates can be set by the author.
 - Earlier resolutions found here: Juhnke (problem 405093), Wagner, Kovalev, Rowland–Sistos Barrón, and two Athanasiadis–Chapoton conjectures.
 
+**Kiwi** (`aadrianvv/kiwi-math-slopdrop`).
+
+- Clone the repository and search the full text for the source's arXiv number, the problem number and the proposers' surnames. The file `catalog.tsv` lists titles, sources and scopes. GitHub code search returns only part of its files.
+- Date by GitHub's push records, `gh api repos/aadrianvv/kiwi-math-slopdrop/activity`. An entry can have an earlier draft under another number.
+- Earlier resolutions found here: Problems 7.48, 7.53 and 8.19 of Hayman and Lingham (R429, S0156 and R264).
+
 **Lee Marshall's `ai-math-results`.**
 
 - Check the releases and the `results/` folders.

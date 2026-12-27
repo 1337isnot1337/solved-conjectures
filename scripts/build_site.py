@@ -384,6 +384,8 @@ STATUS_LABEL_SLUGS = {
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
     "Absolutely convergent Taylor series and the choice of the centre": "taylor-series-centre",
+    "Berndtsson’s conjecture on zeros close to the reals": "berndtsson-zeros-near-reals",
+    "Dvořák and coauthors on nearest-neighbour graphs in products": "nearest-neighbour-product-structure",
     "Huynh and coauthors on a least graph containing every planar graph": "least-planar-universal",
     "Huynh and coauthors on universal graphs for list colouring": "list-colour-universal",
     "Huynh and coauthors on acyclic colouring and universal graphs for surfaces": "acyclic-genus-universal",
@@ -1732,6 +1734,24 @@ class Builder:
         kind = "tree" if target_path.is_dir() else "blob"
         return f"{REPOSITORY}/{kind}/main/{quote(target)}" + suffix
 
+    def toc_label_html(self, header: dict, source: str) -> str:
+        """Keep formulas in the sidebar without nesting links or copying heading IDs."""
+        if not any(node.get("t") == "Math" for node in nodes(header)):
+            return escape(clean_text(plain(header)))
+
+        # Only text and math can go inside the existing navigation link.
+        inlines = []
+        for node in nodes(header["c"][2]):
+            kind = node.get("t")
+            if kind in {"Str", "Space", "Math"}:
+                inlines.append(node)
+            elif kind == "Code":
+                inlines.append({"t": "Str", "c": plain(node)})
+            elif kind in {"SoftBreak", "LineBreak"}:
+                inlines.append({"t": "Space"})
+        label, _ = self.render_blocks([{"t": "Plain", "c": inlines}], source)
+        return label.strip()
+
     def render_blocks(self, blocks: list, source: str, *, strip_title=False) -> tuple[str, list]:
         # A summary shares its blocks with the catalogue table. Copy just that
         # row's text, never the whole catalogue. Article trees are consumed once.
@@ -1746,7 +1766,7 @@ class Builder:
             elif node.get("t") == "Header":
                 node["c"][0] = max(2, node["c"][0])
                 if node["c"][0] <= 3:
-                    toc.append((node["c"][0], node["c"][1][0], clean_text(plain(node))))
+                    toc.append((node["c"][0], node["c"][1][0], self.toc_label_html(node, source)))
             elif node.get("t") == "Math":
                 node["c"][1] = prepare_math(node["c"][1])
         data = json.dumps(ast, ensure_ascii=False, separators=(",", ":"))
@@ -1912,7 +1932,7 @@ class Builder:
                 items = ''.join(f'<li><a href="{self.url(doc.route)}"{chr(32) + "aria-current=\"page\"" if doc.source == document.source else ""}>{escape(doc.title)}</a></li>' for doc in other)
                 sections.append('<nav class="article-nav" aria-label="Supporting notes"><h2>Supporting notes</h2><ul>' + items + '</ul></nav>')
         if toc:
-            items = ''.join(f'<li class="toc-level-{level}"><a href="#{escape(anchor)}">{escape(title)}</a></li>' for level, anchor, title in toc)
+            items = ''.join(f'<li class="toc-level-{level}"><a href="#{escape(anchor)}">{label_html}</a></li>' for level, anchor, label_html in toc)
             sections.append('<nav class="page-toc" aria-label="On this page"><h2>On this page</h2><ul>' + items + '</ul></nav>')
         return '<aside class="article-sidebar">' + ''.join(sections) + '</aside>'
 
