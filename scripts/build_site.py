@@ -368,6 +368,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Zanello’s Interval Conjecture for level algebras": "zanello-level-interval",
     "Klee–Nugent’s conjecture on PS ear decompositions": "ps-ear-purity",
     "Anil Kumar–Prajapati on noncommuting sets in unitriangular groups": "unitriangular-cliques",
     "Hà–Stokes–Zanello’s shifted-sum conjecture": "hsz-shifted-sums",
