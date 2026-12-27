@@ -16,7 +16,7 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/PROOF.md) constructs the function and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/REVIEW.md) gives the reviewed version, a small numerical check of the constants and the search for earlier work.
 
-## Walker’s covering problem for centred intervals and convex bodies
+## Walker’s sharp constant on the line and bounds for convex bodies
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/PROOF.md) covers all compact sets and all choices of intervals or dilates. It uses Melas’s theorem on the centred maximal function and no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
 

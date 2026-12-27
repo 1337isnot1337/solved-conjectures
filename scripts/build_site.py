@@ -382,7 +382,7 @@ STATUS_LABEL_SLUGS = {
     "Lewis’s question on level sets of Green’s function in linearly accessible domains": "linearly-accessible-green-levels",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
-    "Walker’s covering problem for centred intervals and convex bodies": "walker-centred-covering",
+    "Walker’s sharp constant on the line and bounds for convex bodies": "walker-centred-covering",
     "Absolutely convergent Taylor series and the choice of the centre": "taylor-series-centre",
     "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
     "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",

@@ -1,4 +1,4 @@
-# Walker's covering problem for centred intervals and convex bodies
+# Walker's covering problem: the sharp constant on the line and bounds for convex bodies
 
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
@@ -33,4 +33,4 @@ The exact value of $`c(K)`$ for $`n\ge2`$ is not determined. For cubes the right
 
 ## Verification
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/PROOF.md) is complete, given Melas's theorem. There is no Lean formalization. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3389).
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/PROOF.md) is complete, given Melas's theorem. There is no Lean formalization. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/walker-centred-covering/REVIEW.md) describes the independent readings and the search for earlier answers. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3389) stays open for the second question.
