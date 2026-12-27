@@ -59,6 +59,31 @@ include both. It checked 91 four-route lists covering the 728
 nonalternating maps. These are computational checks, with no separate
 formal verification of the enumeration or code.
 
+## Keeping more of the drawing
+
+The [common-order test](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/common-orders.md)
+requires a single order of **all** the contacts along every retained
+segment. We can still satisfy every pair test at every even length
+of the second cycle from six onwards in all 728 nonalternating maps.
+Of the 182 complete crossing patterns assembled for the initial
+four edges, every one failed at least one triple test. We did not
+test every possible choice of orders or routes.
+
+The [simultaneous drawing test](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/order-test.md)
+requires one drawing of all the previous edges at each extension,
+opening older joints into proper crossings according to a fixed
+block rule. A subsequence argument proves termination when the
+order of selected crossings on one retained edge is remembered.
+This is a necessary test without a practical complexity bound.
+
+The [disk criterion](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/locality.md)
+concerns a different question. Assume a complete proposed pattern,
+including all crossing orders and signs. Three-edge checks relative
+to the retained drawing suffice in each face containing at most one
+new vertex. For the remaining faces one can restrict the four-edge
+checks to choices involving tails at different vertices there.
+The criterion does not pick a pattern.
+
 ## Independent review
 
 On 27 December 2026 a second Codex session reviewed the manuscript with
@@ -85,6 +110,33 @@ covered the nested disk arcs, crossing counts, consistency of the
 windows, old and new crossing tests and the arithmetic of possible
 lengths. Neither reviewer found a mathematical gap. They did not
 review the software or establish priority.
+
+The simultaneous drawing test, SHA-256
+`c5a27224c1e1b26e38a87ee4d9929e4f5d42ca6f081a2b7ec25e41ef47c6ada2`,
+was independently checked on 27 December under the same labeled
+drawing convention. The review covered opening the older joints,
+the one-word order, deletion of whole untagged blocks, the update
+when part of the recent drawing is transferred, and termination
+using a minimal bad sequence and finite branching.
+
+An independent check of the disk criterion, draft SHA-256
+`b4d93a994953f4e60ec51437721bbb4848b8b5c649b8eef6998606a9466a9a34`,
+covered the unique chamber side vectors, the first encounter of
+two tails, the cycle basis and the four-label case split. The
+reviewer found no gap and suggested spelling out that every choice
+of distinct incident edges is tested. The posted version makes that
+quantifier explicit and identifies Jandhyala's general four-edge
+test as Corollary 6.1. Neither review assessed any software or
+claimed a new exclusion for the conjecture.
+
+A third internal review checked the common-order argument, SHA-256
+`9a76e9bb07df52858f6ed6a5f5593b2e2571f8e35a88a969a6c101ce2acbab6a`.
+It verified the order extension in each gap, the degree-two rotations,
+the placement of the three marks at each old crossing, and trimming
+the two unused ends to undo the insertion on the same oriented
+surface. No mathematical gap was found. These are written reviews
+by other Codex sessions, without independent review of the code,
+counts or priority.
 
 ## Exploratory checks
 
