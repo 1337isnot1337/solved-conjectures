@@ -4,9 +4,17 @@
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) gives the estimate and examples that show that its exponent is best possible. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
 
-## Stephenson’s question on discrete and continuous singular inner functions
+## Huynh and coauthors on a least graph containing every planar graph
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discrete-singular-inner-limits/PROOF.md) gives the approximation near every discrete measure and the distance 2 in the isolated case. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discrete-singular-inner-limits/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+## Huynh and coauthors on universal graphs for list colouring
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+## Huynh and coauthors on acyclic colouring and universal graphs for surfaces
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
 ## Dvořák–Wood on blowups for touching graphs of balls
 
@@ -27,6 +35,18 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 ## Kulesza’s question on metric completions and dimension
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+## Constantinescu’s question on the stability of hyperbolic sewings
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Becker’s question on Schwarzian and pre-Schwarzian convergence
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Campbell’s question on primitives of univalent functions
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
 ## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
 
@@ -115,6 +135,10 @@ python3 -I -B results/distinct-size-fractional-families/check_construction.py
 ```
 
 It builds the construction for small parameters, checks every pair and triple of sets, and checks the lemmas of the upper bound on these families. The proof does not use it.
+
+## Zero-sum triples on the sphere
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) bounds a spherical averaging operator on even functions. The table gives rational checks for the first few modes and one inequality for the entire tail in each dimension. The [independent reading and two sample calculations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md) cover the strict thresholds. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) for which dimensions improve. The [asymptotic proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames.md) compares two latitude averages. See the [independent reading](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames-review.md) for the spectral and small-denominator estimates.
 
 ## Squares of totally real quintics
 
@@ -213,6 +237,10 @@ Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_t
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) and its [lattice version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md) are written and use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/REVIEW.md) gives the reviewed versions and the points checked. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/SOURCES.md) lists the published theorems used and the search for earlier work.
 
+## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/PROOF.md) is written and self-contained apart from the Hahn–Banach theorem and standard convex analysis. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/REVIEW.md) gives the reviewed version and the points checked. A small [numerical check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/check.py) of the construction in dimension 17 is a sanity test and not part of the proof. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/SOURCES.md) lists the known results and the search for earlier work.
+
 ## Mohar–Wu’s fractional Erdős–Hajnal conjecture
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
@@ -234,6 +262,10 @@ python3 check.py system.txt
 ## Bugeaud’s irrationality exponent problem for lacunary binary sums
 
 The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) uses the rational Subspace Theorem to recover a Laurent quotient for exceptional rational approximations. The [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) use Hankel determinants to show how bounded perturbations can change the exponent. The [uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) controls the size of the finite test at a prescribed accuracy after capping the exponent. The [recurrence theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) treats cancellation on both sides of a moving cutoff and reduces the remaining optimization to algebraic data. See the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/REVIEW.md) and [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/SOURCES.md) for the internal checks and the scope of earlier results. These are written arguments with no numerical dependency or Lean verification.
+
+## Bugeaud’s self-normality question for Cantor parameters
+
+The [parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) stops each coding at the orbit scale and bounds the number of branches by a conditional second-moment estimate. It shows that every limiting orbit distribution is invariant and dominated by a mixture of affine images. The [fixed-base proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/RIGIDITY.md) uses full digit cylinders and Shmerkin’s convolution theorem to identify the limit. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/REVIEW.md) gives the exact versions and the scope of the independent internal readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/SOURCES.md) explains the singular parameter question. These written proofs have no Lean verification.
 
 ## Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
@@ -1153,6 +1185,10 @@ Run `python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verif
 ## APN distance from the binary inverse
 
 The Lean module [`APNInverseDistance.lean`](../lean/Conjectures/APNInverseDistance.lean) proves the bounds from two special cases of Weil’s bound as explicit hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/apn-inverse-distance/FORMALIZATION.md). Run `python3 -I -B results/apn-inverse-distance/check.py` from the repository root. The [verifier](../results/apn-inverse-distance/check.py) checks the Kloosterman maxima, triple counts and forced pairs for the finite part of the [proof](../results/apn-inverse-distance/PROOF.md). It requires only the Python standard library. The character-sum and counting arguments are written. See [scope and sources](../results/apn-inverse-distance/REVIEW.md).
+
+## Splitting combinatorially rich and PP-rich sets
+
+In the [splitting proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/PROOF.md), check the two copies of the test array without cancelling any terms. At countable cofinality check how many witnesses the previous stages have used. In the [PP proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/POLYNOMIALS.md), the finitely generated group of formal polynomials is countable even for uncountable coefficients. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/AUDIT.md) records the hypotheses and independent internal readings. Neither proof uses computation or Lean.
 
 ## Partitions of polynomial J-sets
 
@@ -2579,6 +2615,14 @@ Run `python3 results/off-diagonal-ramsey-order/check_smoothing.py`, `python3 res
 ## Aharoni–Korman’s fish bone conjecture for bounded width
 
 Compare [Conjecture 2.2](https://arxiv.org/pdf/2206.02576#page=2) and [Question 3.1](https://arxiv.org/pdf/2411.16844v5#page=8) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md). In Part I, check Lemma 13, where finitely many ends cover a whole band. In Part II, check that Lemma 16 never runs out of classes, also at singular cardinals, and that the gluing in Lemma 24 keeps earlier classes unchanged. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
+
+## Fox–Wigderson on the order and the values of removal thresholds
+
+Compare [Conjecture 4.9 and Question 4.10](https://arxiv.org/pdf/2105.09194#page=15) with the proofs on the [order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/PROOF.md) and the [values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/SPECTRUM.md). In the first proof, check in Proposition 3 that a copy of $`H`$ with at most two vertices in the small part makes $`H`$ near-acyclic. In the second, check that the graph in Section 2 remembers the Vega graph, and check the upper bound in Section 4. With Python 3.12 and networkx run `python3 results/fox-wigderson-removal-thresholds/check_small.py 3`, and also with the arguments `4` and `b`. With python-sat run `python3 results/fox-wigderson-removal-thresholds/check_vega.py`. The scripts test finite steps. The proofs do not depend on them. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/REVIEW.md) gives the digests that were read.
+
+## Gishboliner–Huang–Liu on positive homomorphism thresholds
+
+Compare [Problem 8.1](https://arxiv.org/pdf/2608.24623#page=28) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/PROOF.md). In Lemma 4, check that every colouring of the hypergraph has an edge with all colours equal or all different, and that the template has no short odd cycle. With Python 3.12 and numpy, `python3 results/homomorphism-threshold-positivity/check_host.py` computes the shortest odd cycle of the dense graphs in three small cases. The proof does not depend on it. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/REVIEW.md) gives the digest that was read.
 
 ## Krill’s problem on minors and the κ-Erdős–Pósa property
 
