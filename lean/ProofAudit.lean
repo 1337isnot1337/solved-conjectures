@@ -18185,6 +18185,14 @@ run_cmd do
     `ErdosIrregularPathHosts.order_bound_le_pow,
     `ErdosIrregularPathHosts.clique_not_endsDiffer,
     `ErdosIrregularPathHosts.even_induced_host_nonvacuous,
+    `ErdosPolynomialSampling.sharp_sampling_bound,
+    `ErdosPolynomialSampling.theorem_two,
+    `ErdosPolynomialSampling.theorem_three,
+    `ErdosPolynomialSampling.concaveOn_log_B,
+    `ErdosPolynomialSampling.theorem_four,
+    `ErdosPolynomialSampling.sharp_l1_all,
+    `ErdosPolynomialSampling.sharp_l2_all,
+    `ErdosPolynomialSampling.minimizers_ncard,
     `BaekLacedCups.interweaving,
     `BaekLacedCups.interweaving_sharp]
   for name in required do
