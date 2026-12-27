@@ -32,7 +32,7 @@ Part 3 of our Corollary 5 is about thresholds in the literal sense $`p\gg g`$. I
 
 ## Mathematical readings
 
-Two sessions that took no part in the work, one of Claude and one of OpenAI Codex, read the whole proof on 27 December 2026 and found no gap. The Codex session noted that the question on thresholds does not fix the characteristic, and suggested an argument for positive characteristic. Part 2 of Corollary 5 is a shorter form of that argument. It was added after both readings and is now being read as well.
+Two sessions that took no part in the work, one of Claude and one of OpenAI Codex, read the whole proof on 27 December 2026 and found no gap. The Codex session noted that the question on thresholds does not fix the characteristic, and suggested an argument for positive characteristic. Part 2 of Corollary 5 is a shorter form of that argument. It was added after the full readings. Both sessions then read it in the final version and found no gap.
 
 ## Computer check
 
