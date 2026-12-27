@@ -828,6 +828,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | The minimum monochromatic proportion converges. For any fixed palette and finite list of homogeneous integer systems, all attainable color-pattern distributions converge as sets to the closure of the distributions from finite residue tables on subintervals. | Complete | [Lean proof](lean/Conjectures/CostelloMain.lean) · [Checks](docs/verification/shared-lean-20261218.md#costellomain) · [Proof](results/costello-elvin-interval-limit/PROOF.md) · [Transfer](results/costello-elvin-interval-limit/TRANSFER.md) · [Orbit lemma](results/costello-elvin-interval-limit/ORBITS.md) · [Author audit](results/costello-elvin-interval-limit/AUDIT.md) · [Exact checks](results/costello-elvin-interval-limit/check_templates.py) |
 
+## Odd-length affine-type linear equations over finite fields
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Frederickson–Yepremyan’s odd-length affine equation question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/README.md) | Complete dichotomy for [Question 8.2](https://arxiv.org/pdf/2610.02177v1#page=31) over every prime power $`q \ge 3`$: negative for all even $`q = 2^a`$ ($`a \ge 2`$) via $`A_n = \{1\} \times \mathbb{F}_2^{n-1}`$ of size $`\frac{1}{2} N^{1/\log_2 q}`$ avoiding all odd circuits; affirmative for all odd $`q = p^a`$ ($`p \ge 3`$) with $`\lvert A \rvert \lt C_{q,k} N^{1/\max(2,\lfloor k/2\rfloor)}`$ for all $`k \ge 3`$, matching greedy $`(2k+1)`$-general sets up to an asymptotic factor of 4 in the exponent. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/PROOF.md) · [Audit and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/AUDIT.md) · [Finite-field checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/verify_question_8_2.py) |
+
 ## Uncommon linear equations on intervals
 
 | Result | Scope | Lean status | Evidence |

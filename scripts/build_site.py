@@ -371,6 +371,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Frederickson–Yepremyan’s odd-length affine equation question": "frederickson-yepremyan-odd-affine",
     "Zanello’s Gorenstein Interval Conjecture": "zanello-gorenstein-interval",
     "Zanello’s Interval Conjecture for level algebras": "zanello-level-interval",
     "Klee–Nugent’s conjecture on PS ear decompositions": "ps-ear-purity",

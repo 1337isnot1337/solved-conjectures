@@ -2556,3 +2556,6 @@ jobs:
       - name: Check commuting components in upper unitriangular groups
         if: ${{ !contains(steps.scope.outputs.skip, ',v583,') }}
         run: python3 -I -B results/unitriangular-cliques/check_strata.py
+      - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
+        run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
