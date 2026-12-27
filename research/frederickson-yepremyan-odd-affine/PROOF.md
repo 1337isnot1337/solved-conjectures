@@ -75,11 +75,11 @@ For a nonempty finite subset $`B \subseteq \mathbb{F}_q^n`$, an integer $`\ell \
 ```math
 w_{\bar{\lambda}}(z) := \left\lvert \left\{ (x_1, \dots, x_\ell) \in B^\ell : \sum_{i=1}^\ell \lambda_i x_i = z \right\} \right\rvert, \qquad w_{\bar{\lambda}}(Z) := \sum_{z \in Z} w_{\bar{\lambda}}(z).
 ```
-For $`\delta \in (0, 1]`$, say that $`z \in \mathbb{F}_q^n`$ is **$`(\delta, \bar{\lambda})`$-robust** with respect to $`B`$ if for every $`y \in \mathbb{F}_q^n`$ and every nonzero $`\bar{\mu} = (\mu_1, \dots, \mu_\ell) \in \mathbb{F}_q^\ell \setminus \mathbb{F}_q \cdot \bar{\lambda}`$,
+For $`\ell \ge 2`$ and $`\delta \in (0, 1]`$, say that $`z \in \mathbb{F}_q^n`$ is **$`(\delta, \bar{\lambda})`$-robust** with respect to $`B`$ if for every $`y \in \mathbb{F}_q^n`$ and every nonzero $`\bar{\mu} = (\mu_1, \dots, \mu_\ell) \in \mathbb{F}_q^\ell \setminus \mathbb{F}_q \cdot \bar{\lambda}`$,
 ```math
 \left\lvert \left\{ (x_1, \dots, x_\ell) \in B^\ell : \sum_{i=1}^\ell \lambda_i x_i = z \text{ and } \sum_{i=1}^\ell \mu_i x_i = y \right\} \right\rvert \lt \delta \, w_{\bar{\lambda}}(z).
 ```
-Note that strict inequality against a nonnegative count automatically implies $`w_{\bar{\lambda}}(z) \gt 0`$ for every $`(\delta, \bar{\lambda})`$-robust vector $`z`$.
+Because $`\ell \ge 2`$, there exists at least one nonzero test vector $`\bar{\mu} \in \mathbb{F}_q^\ell \setminus \mathbb{F}_q \cdot \bar{\lambda}`$; strict inequality against a nonnegative count therefore forces $`w_{\bar{\lambda}}(z) \gt 0`$ for every $`(\delta, \bar{\lambda})`$-robust vector $`z`$.
 
 **Lemma 3.1 (Minimal-length robustness).** Fix a prime power $`q \ge 2`$, an integer $`s \ge 2`$, and $`\delta \in (0, 1]`$. Set
 ```math
@@ -176,7 +176,7 @@ such that $`(u_{1, i_1}, \dots, u_{\ell, i_\ell}) \in \mathcal{E}`$ for all $`(i
 ```
 then at least one such tuple has all $`\ell m`$ vectors $`u_{i, j}`$ linearly independent over $`\mathbb{F}_q`$.
 
-*Proof.* We prove the count by induction on $`\ell \ge 1`$. For $`\ell = 1`$, $`\lvert \mathcal{E}^m \rvert = \lvert \mathcal{E} \rvert^m \ge \beta^m \lvert B \rvert^m = c_{1, m}(\beta) \lvert B \rvert^m`$. For $`\ell \ge 2`$, let $`d(x) := \lvert \{b \in B : (x, b) \in \mathcal{E}\} \rvert`$ for each $`x \in B^{\ell - 1}`$. Then $`\sum_{x \in B^{\ell - 1}} d(x) = \lvert \mathcal{E} \rvert \ge \beta \lvert B \rvert^\ell`$. By Jensen's inequality applied to the convex function $`t \mapsto t^m`$,
+*Proof.* If $`B = \varnothing`$, the count $`0 \ge 0`$ holds trivially. Assume $`B`$ is nonempty, and proceed by induction on $`\ell \ge 1`$. For $`\ell = 1`$, $`\lvert \mathcal{E}^m \rvert = \lvert \mathcal{E} \rvert^m \ge \beta^m \lvert B \rvert^m = c_{1, m}(\beta) \lvert B \rvert^m`$. For $`\ell \ge 2`$, let $`d(x) := \lvert \{b \in B : (x, b) \in \mathcal{E}\} \rvert`$ for each $`x \in B^{\ell - 1}`$. Then $`\sum_{x \in B^{\ell - 1}} d(x) = \lvert \mathcal{E} \rvert \ge \beta \lvert B \rvert^\ell`$. By Jensen's inequality applied to the convex function $`t \mapsto t^m`$,
 ```math
 \sum_{\bar{b} \in B^m} \lvert \mathcal{E}_{\bar{b}} \rvert = \sum_{x \in B^{\ell - 1}} d(x)^m \ge \lvert B \rvert^{\ell - 1} \left(\frac{\lvert \mathcal{E} \rvert}{\lvert B \rvert^{\ell - 1}}\right)^m \ge \beta^m \lvert B \rvert^{\ell - 1 + m},
 ```
@@ -209,7 +209,7 @@ Then:
 ```
 so $`\alpha^{(0)} := (\alpha_t + \sum_{j=1}^r c_j \theta_{j, t})_{t=1}^v \in K_0`$. Uniqueness is immediate: if $`(\alpha^{(0)}, 0) + \sum_{j=1}^r c_j R_j = 0`$, then comparing the $`y_{j,1}`$-coordinate gives $`c_j \lambda_1 = 0 \implies c_j = 0`$ for every $`j`$, and hence $`\alpha^{(0)} = 0`$.
 
-**(c)** Let $`S^* \subseteq S`$ be the set of vectors indexed by $`\mathop{\mathrm{supp}}(R^*)`$. By definition $`R^*`$ vanishes on every index outside $`\mathop{\mathrm{supp}}(R^*)`$, and in particular on $`U_{\mathrm{elim}}`$. Any linear relation among the vectors of $`S^*`$, padded by zeros outside $`\mathop{\mathrm{supp}}(R^*)`$, lies in $`\mathop{\mathrm{ker}}(S)`$ and vanishes on $`U_{\mathrm{elim}}`$, so it is an $`\mathbb{F}_q`$-scalar multiple of $`R^*`$. By Proposition 1.1, $`S^*`$ is an $`\mathbb{F}_q`$-circuit of size $`\lvert \mathop{\mathrm{supp}}(R^*) \rvert`$. $`\square`$
+**(c)** Let $`S^* \subseteq S`$ be the set of vectors indexed by $`\mathop{\mathrm{supp}}(R^*)`$; its entries are pairwise distinct by part (a). By definition $`R^*`$ vanishes on every index outside $`\mathop{\mathrm{supp}}(R^*)`$, and in particular on $`U_{\mathrm{elim}}`$. Any linear relation among the vectors of $`S^*`$, padded by zeros outside $`\mathop{\mathrm{supp}}(R^*)`$, lies in $`\mathop{\mathrm{ker}}(S)`$ and vanishes on $`U_{\mathrm{elim}}`$, so it is an $`\mathbb{F}_q`$-scalar multiple of $`R^*`$. In particular, no proper subset of $`S^*`$ is linearly dependent (since every coordinate of $`R^*`$ on $`\mathop{\mathrm{supp}}(R^*)`$ is nonzero), so $`S^*`$ is an $`\mathbb{F}_q`$-circuit of size $`\lvert \mathop{\mathrm{supp}}(R^*) \rvert`$. $`\square`$
 
 **Remark 4.3 (Existence of sequential robust realizations).** Whenever $`z_1, \dots, z_r \in \hat{R}`$ are $`(\delta, \bar{\lambda})`$-robust with respect to $`B`$, and $`\mathop{\mathrm{dim}} W_0 + (r - 1)\ell \le D`$ with $`\delta \le q^{-(\ell + D + 1)}`$, the tuples $`Y_1, \dots, Y_r \in B^\ell`$ required by Lemma 4.2 always exist sequentially. Indeed, at step $`j`$, $`\mathop{\mathrm{dim}} W_{j-1} \le D`$ so $`\lvert W_{j-1} \rvert \le q^D`$. By $`(\delta, \bar{\lambda})`$-robustness and a union bound over all fewer than $`q^\ell`$ vectors $`\bar{\mu} \in \mathbb{F}_q^\ell \setminus \mathbb{F}_q \cdot \bar{\lambda}`$ and all $`y \in W_{j-1}`$, the number of tuples $`Y_j \in B^\ell`$ with $`\sum \lambda_i y_{j,i} = z_j`$ violating condition (2) is strictly less than
 ```math
@@ -317,7 +317,11 @@ Hence $`\mathop{\mathrm{E}}[\lvert X_0 \rvert - B_{\mathrm{bad}}] \gt \frac{\bet
 
 *Proof.* For $`P = 0`$, $`C`$ itself has size $`2k + 1`$. Assume $`P \ge 1`$, and let $`R_0 : \sum_{i=1}^M \gamma_i v_i = 0`$ ($`\gamma_i \in \mathbb{F}_q^*`$) be the unique linear dependence on $`C`$ up to scalar. Put $`m' := \lceil P/2 \rceil \le k - 1`$.
 
-First choose $`u_1, \dots, u_{m'} \in X`$ sequentially so that $`u_j \notin \mathop{\mathrm{span}}_{\mathbb{F}_q}(C \cup \{u_1, \dots, u_{j-1}\})`$ for each $`1 \le j \le m'`$; this is possible because the forbidden subspace has dimension at most $`(M - 1) + (m' - 1) \le 6 + (k - 2) \lt 2k`$ (for $`M = 3`$, $`2 + (k - 2) = k \lt 2k`$; for $`M = 7`$, $`P = k - 3`$, so $`6 + (\lceil (k-3)/2 \rceil - 1) \lt 2k`$) and $`\lvert X \rvert \gt q^{2k}`$.
+First choose $`u_1, \dots, u_{m'} \in X`$ sequentially so that $`u_j \notin \mathop{\mathrm{span}}_{\mathbb{F}_q}(C \cup \{u_1, \dots, u_{j-1}\})`$ for each $`1 \le j \le m'`$. Because $`P \ge 1`$ gives $`m' = \lceil P/2 \rceil \le P`$ and $`M + 2P = 2k + 1`$, the forbidden subspace has dimension at most
+```math
+(M - 1) + (m' - 1) \le M + P - 2 = 2k - P - 1 \lt 2k,
+```
+so $`\lvert X \rvert \gt q^{2k}`$ ensures such a $`u_j`$ exists at every step.
 
 Next, for $`j = 1, \dots, m'`$ sequentially, choose a common neighbor
 ```math
@@ -410,6 +414,6 @@ Since $`N^{1/s} \ge 1`$, we have $`\lvert A' \rvert \ge \varepsilon_s^{-1/s} N^{
   - **Subcase 2b:** $`X`$ contains a $`4`$-circuit. Lemma 6.3 produces a $`7`$-circuit $`C_7 \subseteq A'`$ containing a vertex of $`X`$. Applying Lemma 6.2 with $`M = 7`$ and $`P = k - 3 \ge 0`$ gives an $`\mathbb{F}_q`$-circuit of size $`2k + 1`$ in $`A'`$.
   - **Subcase 2c:** $`X`$ contains neither a $`3`$-circuit nor a $`4`$-circuit. Since $`\lvert X \rvert \ge \varepsilon_s^{-1/s} N^{1/s}`$ and $`\lvert X \rvert \gt M_1 \ge 2 / \gamma_2`$, applying Lemma 3.1 and Corollary 3.2 to $`B = X`$ rules out $`s = 2`$ (so $`s \ge 3`$, hence $`k \ge 6`$) and returns minimal length $`3 \le \ell' \le s`$, $`\bar{\lambda}' \in (\mathbb{F}_q^*)^{\ell'}`$, and a set $`\hat{R}'`$ of $`(\delta, \bar{\lambda}')`$-robust vectors with respect to $`X`$ satisfying $`w_{\bar{\lambda}'}(\hat{R}') \ge \beta_0 \lvert X \rvert^{\ell'}`$. Because $`\lvert X \rvert \gt M_1 \ge q^{\ell' k} / c_{\ell', k}(\beta_0)`$, Proposition 5.1 applied to $`B = X`$ produces an $`\mathbb{F}_q`$-circuit of size $`2k + 1`$ in $`X \subseteq A'`$.
 
-In every case, $`A' \subseteq A \cap \{\phi = 1\}`$ contains an $`\mathbb{F}_q`$-circuit of size $`2k + 1`$. By Lemma 1.2, this circuit is an $`\mathbb{F}_q`$-linearly generic solution in $`A`$ to an affine-type $`\mathbb{F}_q`$-linear equation in $`2k + 1`$ variables with nonzero coefficients.
+In every case, $`A' \subseteq A \cap \{\phi = 1\}`$ contains an $`\mathbb{F}_q`$-circuit of size $`2k + 1`$. By Lemma 1.2 (and Proposition 1.1), this circuit yields an $`\mathbb{F}_q`$-linearly generic solution in $`A`$ to some affine-type $`\mathbb{F}_q`$-linear equation in $`2k + 1`$ variables with nonzero coefficients (where the coefficient vector may depend on $`A`$; no claim is made for a fixed coefficient vector).
 
-Finally, setting $`\delta_q(k) := 1 - 1 / \max(2, \lfloor k/2 \rfloor)`$ for $`k \ge 3`$ (and taking $`\delta_q(1), \delta_q(2) \gt 0`$ from [Ellenberg and Gijswijt](https://doi.org/10.4007/annals.2017.185.1.8) and [Sauermann](https://arxiv.org/abs/1905.13031), as cited in [Frederickson and Yepremyan, p. 31](https://arxiv.org/pdf/2610.02177v1#page=31)) gives $`\delta_q(k) \to 1`$ as $`k \to \infty`$ with $`1 - \delta_q(k) = \Theta(1/k)`$, matching Proposition 1.3 up to a factor of $`4`$ in the exponent. $`\square`$
+Finally, defining $`\delta_q(k) := 0`$ for $`k \in \{1, 2\}`$ (where $`\lvert A \rvert \le N = N^{1 - 0}`$ holds trivially; positive savings for $`k \in \{1, 2\}`$ are also noted in [Frederickson and Yepremyan, p. 31](https://arxiv.org/pdf/2610.02177v1#page=31) via Sauermann, *Math. Ann.* 386, 2023) and $`\delta_q(k) := 1 - 1 / \max(2, \lfloor k/2 \rfloor)`$ for $`k \ge 3`$ gives $`\delta_q(k) \to 1`$ as $`k \to \infty`$ with $`1 - \delta_q(k) = \Theta(1/k)`$, matching Proposition 1.3 up to an asymptotic factor of $`4`$ in the exponent as $`k \to \infty`$. $`\square`$

@@ -30,11 +30,11 @@ Let $`q \ge 3`$ be a prime power and write $`N := q^n`$.
    ```math
    \lvert A \rvert \lt C_{q,k} N^{1/\max(2, \lfloor k/2 \rfloor)}.
    ```
-   In particular, Question 8.2 holds affirmatively for every odd prime power $`q \ge 3`$, with
+   (Equivalently, every subset $`A \subseteq \mathbb{F}_q^n`$ of size at least $`C_{q,k} N^{1/\max(2, \lfloor k/2 \rfloor)}`$ contains an $`\mathbb{F}_q`$-linearly generic solution to *some* affine-type equation in $`2k+1`$ variables with nonzero coefficients, which may depend on $`A`$; no claim is made for a prescribed coefficient vector.) In particular, Question 8.2 holds affirmatively for every odd prime power $`q \ge 3`$, with
    ```math
-   \delta_q(k) = 1 - \frac{1}{\max(2, \lfloor k/2 \rfloor)} \to 1 \quad (k \to \infty)
+   \delta_q(k) := \begin{cases} 0 & \text{if } k \in \{1, 2\}, \\ 1 - \dfrac{1}{\max(2, \lfloor k/2 \rfloor)} & \text{if } k \ge 3, \end{cases}
    ```
-   for $`k \ge 3`$ (and $`\delta_q(1), \delta_q(2) \gt 0`$ by [Ellenberg and Gijswijt](https://doi.org/10.4007/annals.2017.185.1.8) and [Sauermann](https://arxiv.org/abs/1905.13031)). Up to an absolute constant factor in the exponent, the decay $`1 - \delta_q(k) = \Theta(1/k)`$ is best possible: a greedy $`(2k+1)`$-general subset of $`\mathbb{F}_q^n`$ avoids all $`(2k+1)`$-circuits and has size at least $`q^{-1} N^{1/(2k)}`$.
+   satisfying $`\delta_q(k) \to 1`$ as $`k \to \infty`$ (positive temperateness savings at $`k \in \{1, 2\}`$ are also noted on [p. 31 of the source paper](https://arxiv.org/pdf/2610.02177v1#page=31) via Sauermann, *Math. Ann.* 386, 2023). Up to an asymptotic factor of $`4`$ in the exponent as $`k \to \infty`$, the decay $`1 - \delta_q(k) = \Theta(1/k)`$ is best possible: a greedy $`(2k+1)`$-general subset of $`\mathbb{F}_q^n`$ avoids all $`(2k+1)`$-circuits and has size at least $`q^{-1} N^{1/(2k)}`$.
 
 ## Files
 
