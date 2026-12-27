@@ -157,6 +157,7 @@ UNRANKED_SUPPLEMENTS = {
     "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",
     "tight-six-speeds",
+    "univalent-positive-area-boundary",
     "wang-yang",
     "welton-khudairi-tuite-lower-gp-product",
     "zhang-deletion-values",
