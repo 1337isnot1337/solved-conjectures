@@ -76,3 +76,14 @@ Offline checks included the 3,226 [Omega problem records](https://github.com/the
 I also searched for the example number, diagonal squares, fractal patterns and sums with an additive basis. The results I identified gave the tableau version for the example, or treated other patterns with matching rectangular and tableau density.
 
 For the measure extension I checked [Björklund and Fish](https://arxiv.org/abs/1311.5372), [Bulinski and Fish](https://arxiv.org/abs/1407.4174), and indexed articles and preprints under Banach density, measure graphs, magnification ratios, probability actions, repeated summands and sharp Plünnecke inequalities. The comparison in the action note is specifically with Theorem 1.3 of the latter paper. I did not locate the improved expressions or pointwise profile bound in these searches.
+
+## Midpoints and two-row estimates, 27 December 2026
+
+The additions concern the [two-row part of Question 7.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i3p34/pdf/#page=29). The proof pages below give separate sufficient hypotheses or an auxiliary sumset inequality. The general finite question remains open here.
+
+* [Growth under a density ratio](TENTS.md) · [Sources and reviews](TENTS-REVIEW.md)
+* [Bottom gaps at all orders](GAPS.md) · [Sources and reviews](GAPS-REVIEW.md)
+* [Directed midpoints and sums at a prescribed total](MIDPOINTS.md) · [Sources and reviews](MIDPOINTS-REVIEW.md)
+* [Shifted starting rows at the midpoint order](SHIFTS.md) · [Example, sources and reviews](SHIFTS-REVIEW.md)
+
+The review digests identify the [research texts](https://github.com/1337isnot1337/solved-conjectures/tree/bef289244efc7a2cc443c2aa503d7c76398fab1f/research/bulinski-rectangular-density). The publication copies change only comparison signs in TeX and links to earlier research arguments. The [finite checks](PAIR-CHECKS.md) reproduce counts for the last two proofs using [the program](check_shifts.py) from [this revision](https://github.com/1337isnot1337/solved-conjectures/commit/c0ff87b27646678b72f49bb14692b96dfe80b2af). None of these written arguments relies on the computation. The independent readings are internal. There is no Lean verification of these additions.
