@@ -544,6 +544,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | A logarithmic energy condition admits an explicit larger coefficient sequence for which the randomly signed series almost surely takes every prescribed value on a set of Hausdorff dimension one in every arc. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md) |
 
+## Recurrent continued fraction patterns in integer multiples
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Recurrent continued fraction patterns in integer multiples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/README.md) | For every badly approximable $`\alpha`$ and every finite word of positive integers, arbitrarily large positive integers $`n`$ make that word recur infinitely often in the continued fraction of $`n\alpha`$. This answers Einsiedler–Fishman–Shapira Question 5.7 and Bugeaud Problem 10.55. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/PROOF.md) · [Uniform theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/UNIFORM.md) · [Perfect powers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/POWERS.md) · [Lower-frequency example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/SHARPNESS.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/SOURCES.md) |
+
 ## Uniform distribution in a Pisot Cantor set
 
 | Result | Scope | Lean status | Evidence |
