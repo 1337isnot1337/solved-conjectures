@@ -10314,6 +10314,10 @@ modules=(
   Conjectures.KaulReinigerGraphPacking.LeafMain
   Conjectures.KaulReinigerGraphPacking.Instances
   Conjectures.KaulReinigerGraphPacking
+  Conjectures.ErdosKleitmanMaximalUnions.Basic
+  Conjectures.ErdosKleitmanMaximalUnions.Upper
+  Conjectures.ErdosKleitmanMaximalUnions.Lower
+  Conjectures.ErdosKleitmanMaximalUnions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

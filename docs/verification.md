@@ -4999,6 +4999,10 @@ The Lean module [`BollobasErdosFixedIrrational.lean`](../lean/Conjectures/Bollob
 
 The Lean modules under [`KaulReinigerGraphPacking.lean`](../lean/Conjectures/KaulReinigerGraphPacking.lean) prove the written results and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kaul-reiniger-graph-packing/FORMALIZATION.md).
 
+## Erdős–Kleitman on maximal unions of intersecting families
+
+The Lean modules under [`ErdosKleitmanMaximalUnions.lean`](../lean/Conjectures/ErdosKleitmanMaximalUnions.lean) prove the two-colour logarithmic limit, the lower bound for three or more colours and the exact counting formula. They are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-kleitman-maximal-unions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

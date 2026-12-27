@@ -538,6 +538,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
 | Kaul–Reiniger graph packing questions | Complete | [Scope](../results/kaul-reiniger-graph-packing/FORMALIZATION.md) |
+| Erdős–Kleitman on maximal unions of intersecting families | Complete | [Scope](../results/erdos-kleitman-maximal-unions/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |
