@@ -27,6 +27,8 @@ The calculation of the leading term and the two largest indices is self-containe
 
 The [matrix check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/unitriangular-cliques/check_strata.py) uses Python 3 and the standard library. It classifies all strictly upper triangular matrices of dimension five over the fields of orders two and three by direct multiplication. Over the two-element field it builds the entire commuting graph on the two highest indices, compares its interior components with the graph on affine triples, and tests the intersections of the constructed families at smaller indices. These tests do not determine the full maximum on the group and are not needed to infer the theorem.
 
+The check passed on 1,024 binary and 59,049 ternary matrices. In the binary graph at the top two indices it found eight regular components, sixteen boundary components and five interior components. Their combined independence number is 44. The intersections passed for all 671 nonzero matrices of smaller index. The SHA-256 of the script is `f88922659517bf2d9899df4abdb90cf8689edc60c4bf4b92992a151eb402ecab`.
+
 ## Independent review
 
 Two other OpenAI Codex sessions read the entire [proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/unitriangular-cliques/proof.md) on 27 December 2026 UTC. Both checked SHA-256 `9406fbe99ba20e72be72b7313760af38fc3f4acf06524739df065b66092c590c` against Question 10.9(2) in the revision and part (1) following Question 53 in the original preprint. Both found the written argument sound for every fixed $`n\ge5`$.
@@ -35,3 +37,5 @@ Two other OpenAI Codex sessions read the entire [proof](https://github.com/1337i
 - Session 04 independently checked the boundary and interior centralizers, the first dimension $`n=5`$, the image and kernel recovered in each smaller-index case, the inverse series and the exponent of the error. The reader checked that a single polynomial is impossible with the stated deficiency input.
 
 Both readers used the earlier deficiency theorem as an input. Their checks concern the proof and source statements. The literature search and the matrix computations are separate. This is a written result without a Lean formalization.
+
+The proof as displayed here has SHA-256 `9a35ae6387b93fcb467a466999437ee8b0a13964a03689b760e097ed1010c87b`. The only changes since review were the TeX spelling of fifteen named operators and the position of one array row break for GitHub rendering. Reversing these edits reproduces the reviewed file byte for byte.
