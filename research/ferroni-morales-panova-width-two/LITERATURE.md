@@ -1,5 +1,17 @@
 # Ferroni–Morales–Panova conjecture: literature screening
 
+**Update, 27 December 2026: Conjecture 7.1 is false and was disproved elsewhere.** Dates are server-side push or deposit times.
+
+- 23 November 2026, Brandon Li, [brandonlign/width-two](https://github.com/brandonlign/width-two/tree/bb19a372ea5697dd5ce764eac1cde1cbbcb1b144). A 61-element counterexample and an infinite family. The later deposit with Rayan A. Rahmani, [Zenodo 25079334](https://zenodo.org/records/25079334) of 11 December, adds a 43-element example.
+- 29 November 2026, Ian Mogensen, [Zenodo 24663472](https://zenodo.org/records/24663472). 56 elements.
+- 4 December 2026, Elias Badalov, [Figshare 35214394](https://figshare.com/articles/preprint/Negative_linear_coefficients_in_order_polynomials_of_width-two_posets/35214394). 61 elements.
+- 5 December 2026, Akihiro Koide, [Figshare 35232985](https://figshare.com/articles/preprint/Zeros_and_Coefficient_Signs_of_Order_Polynomials/35232985). 43 elements.
+- 17 December 2026, Tomás Correia, [Zenodo 25343714](https://zenodo.org/records/25343714). A different 43-element example and an infinite family.
+
+One example was recomputed here with separate exact code. Chains of 21 and 22 elements with the extra relations b1 < a16 and b15 < a17 have linear coefficient -3005753/608359048206. Details are in [issue #105](https://github.com/1337isnot1337/solved-conjectures/issues/105#issuecomment-8116055129).
+
+The rest of this file is the screening of 20 November 2026, kept as written.
+
 **Checked 20 November 2026.** Bounded searches in two web engines, current primary published text, arXiv records, author-indexed and specialist pages. **No earlier full proof or counterexample to the width-two statement was found in checked materials; this does not guarantee novelty or exclusive priority.**
 
 - **Primary:** Luis Ferroni, Alejandro H. Morales, Greta Panova, *Skew shapes, Ehrhart positivity, and beyond*, *Proceedings of the London Mathematical Society* **133** (2026), e70204. Published 20 August 2026; funding-statement correction dated 25 August. [Full text](https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.70204), [arXiv:2503.16403](https://arxiv.org/abs/2503.16403), [DOI](https://doi.org/10.1112/plms.70204). **Conjecture 7.1 / Conjecture 1.5(i)** quantifies over every width-two poset. Theorem 3.4 reduces it to linear-coefficient nonnegativity. Theorem 1.1 proves the different case of skew-shape *cell posets*; Remark 7.2 records the overlap. Remark 7.3's complement-zigzag tests up to 200 vertices do not prove the full conjecture.

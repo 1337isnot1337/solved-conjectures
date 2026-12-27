@@ -1,6 +1,8 @@
 # Ferroni–Morales–Panova conjecture
 
-**Status, 20 November 2026: OPEN.** The full named conjecture is not proved or disproved. This note supplies an exact all-width-two reduction, a reproducible transfer algorithm, and a rigorous obstruction to strengthening the conjecture to real-rootedness. It is research, not an accepted result. Issue: https://github.com/1337isnot1337/solved-conjectures/issues/105. No Lean work.
+**Status, 27 December 2026: DISPROVED ELSEWHERE.** Conjecture 7.1 is false. The earliest public disproof found is by Brandon Li, in the [first push of 23 November 2026](https://github.com/brandonlign/width-two/tree/bb19a372ea5697dd5ce764eac1cde1cbbcb1b144). Others followed, and [LITERATURE.md](LITERATURE.md) lists them. This is not a result of this repository. The text below is the note of 20 November 2026, when no resolution was known, and it is kept as written apart from its status label. Its identities and finite computations are unaffected, but its statements that the conjecture is open are superseded.
+
+**Original status, 20 November 2026.** The full named conjecture is not proved or disproved. This note supplies an exact all-width-two reduction, a reproducible transfer algorithm, and a rigorous obstruction to strengthening the conjecture to real-rootedness. It is research, not an accepted result. Issue: https://github.com/1337isnot1337/solved-conjectures/issues/105. No Lean work.
 
 ## Statement and attribution
 
