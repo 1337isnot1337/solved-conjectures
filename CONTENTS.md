@@ -1329,6 +1329,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | Complete refutation of Conjecture 21 in the author preprint. An integral dimension-ten lattice has 2-designs on its first two nonempty shells but not its third. Even orthogonally indecomposable lattices can exhibit arbitrarily long initial runs of 2-design shells before a failure. | Complete Lean for Conjecture 21 and the elementary arbitrary-delay family | [Proof](results/coulangeon-lazzarini-two-shells/PROOF.md) · [Lean](lean/Conjectures/CoulangeonLazzariniRealLattice.lean) · [Independent audit](results/coulangeon-lazzarini-two-shells/AUDIT.md) · [Exact enumeration](results/coulangeon-lazzarini-two-shells/verify.py) · [Issue #365](https://github.com/1337isnot1337/solved-conjectures/issues/365) |
 
+## Rainbow rectangles in proper edge-colorings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Cho–Cummings–Defant–Sonneborn on rainbow rectangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) | Every proper edge-coloring of $`K_{m,2m}`$ contains a rainbow $`K_{2,m}`$ exactly for $m=1,2,3$. For every larger width a coloring with the minimum $2m$ colors avoids both orientations. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md) · [Checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/check.py) |
+
 ## Small covers of Latin squares
 
 | Result | Scope | Lean status | Evidence |

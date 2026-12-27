@@ -1210,6 +1210,9 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check the rainbow rectangle constructions for proper edge-colorings
+        if: ${{ !contains(steps.scope.outputs.skip, ',v582,') }}
+        run: python3 -I -B results/cho-rainbow-rectangles/check.py
       - name: Check the congruence for small covers of even Latin squares
         if: ${{ !contains(steps.scope.outputs.skip, ',v579,') }}
         run: python3 -I -B results/best-marbach-stones-wanless/check_cover.py
