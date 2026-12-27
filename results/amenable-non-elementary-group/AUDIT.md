@@ -18,9 +18,9 @@ Wesolek and Williams used [descriptive set theory](https://arxiv.org/abs/1410.09
 
 ## Mathematical readings
 
-A Codex session and a Claude session that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md) by hand. Neither found a gap. The Codex session also compared the two questions and the quoted facts on elementary groups with the sources.
+A Codex session and two Claude sessions that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md) by hand. None of them found a gap. The Codex session also compared the two questions and the quoted facts on elementary groups with the sources.
 
-Both read [the version](https://github.com/1337isnot1337/solved-conjectures/blob/c2951943fb3043769d91f4353c3ea39d57d1477e/research/amenable-non-elementary-group/PROOF.md) with SHA-256 `a0b267f98cb3c9487870f27cd71c2d974043c9aed93b85cba71fd41c1e164011`. The published text differs from it in four sentences that say more about steps the readers had checked: the generating set in the construction of the group $`C`$, discrete groups and directed unions in the proof of Proposition 2, and the orbit count in the last section.
+They read [the version](https://github.com/1337isnot1337/solved-conjectures/blob/c2951943fb3043769d91f4353c3ea39d57d1477e/research/amenable-non-elementary-group/PROOF.md) with SHA-256 `a0b267f98cb3c9487870f27cd71c2d974043c9aed93b85cba71fd41c1e164011`. The published text differs from it in five places, where it says more about steps that the readers had checked: the generating set in the construction of the group $`C`$, discrete groups, quotients and directed unions in the proof of Proposition 2, and the orbit count in the last section. Inverse limits are also written as $`\lim_{\leftarrow}`$, which the site can display.
 
 These are internal readings of the mathematics. They do not judge priority. The proof uses no computation.
 
