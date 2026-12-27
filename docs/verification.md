@@ -1,5 +1,9 @@
 # Verification
 
+## Fremlin’s question on invariant measures of homogeneous compact spaces
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
 ## Fremlin’s question on permutation-invariant lower densities
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
@@ -31,6 +35,14 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked, what was known and the search for earlier work.
+
+## Rubel’s question on ranges and bounded univalent perturbations
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
 ## White’s question on Volterra values of holomorphic operator functions
 
@@ -122,6 +134,16 @@ For [Bukh’s second-term question](https://github.com/1337isnot1337/solved-conj
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) constructs the required matrices over every field. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) checks the root counts, diagonal and rank, both axes of the eight-by-eight table, and the first case of the induction. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PRIOR-ART.md) for the earlier exponents and special cases. No computation is needed.
 
+## Frankl–Pach’s shattered matchings in maximal intersecting families
+
+The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md) and the [proof for sets of size n/2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/SLICE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/REVIEW.md) records who read them. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/shattered-matchings/check_small.py
+```
+
+It tests the shattering criterion and the lower bound on every maximal intersecting family for $`n=2`$ through $`6`$ points. It does not test the upper bounds.
+
 ## Rank of symmetric tournament matrices
 
 The [distinct-label proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) and its two extensions are written. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) for a hand check of the cancellation and a parameter choice giving rank below $`0.42n`$. The following examples use Python 3 with NumPy 2.2.6 for the first script. Run them from the repository root.
@@ -160,6 +182,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+## Chen–Liu–Qi–Yang on full stars with bounded matching number
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) computes a list of quadratics with admissible ranges and congruences for the exact extremal number. The arguments give bounds on missing pairs in the links and a construction for each list entry. The computation may take singly exponential time in a polynomial of the two parameters. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/REVIEW.md) records independent readings of all five sections and the comparison with earlier special cases. No numerical certificate is required.
 
 ## Achour’s saturation conjecture
 
@@ -1129,6 +1155,10 @@ The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 ## Four strictly different conclusions of the central sets theorem
 
 The [finite-list proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/PROOF.md) uses a block selection lemma and two bounds on the lengths of arithmetic progressions. In the [countable case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/BRANCHES.md), check truncation of the polynomial expressions, the number of forbidden binary prefixes and the recovery of single outputs along one path. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/AUDIT.md) compares the four conclusions with the published questions and records the independent readings. No computational certificate or Lean proof is used.
+
+## Unavoidable polynomial equations in J-sets
+
+In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md), check the common labels in the finite unions argument, stabilization of the spaces of translates and the bounded row set in the formal polynomial test. The second construction uses gaps in a finite-sums set. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) compares the tests with the published definitions and gives the independent review record. No computation or Lean proof is used.
 
 ## Finite sums and image maximality
 
@@ -2377,7 +2407,7 @@ Read the [proof for three supported sites](../results/erdos-104-unit-circles/ALG
 
 ## Erdős’s triangle threshold at six colors
 
-Read the [six-color proof](../results/erdos-1011/CONSTANT.md) and [audit](../results/erdos-1011/REVIEW.md). Run the following from the repository root with Python 3.10 or newer and a C++20 compiler.
+The Lean module [`Erdos1011Mycielskian.lean`](../lean/Conjectures/Erdos1011Mycielskian.lean) proves the one-vertex interval and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1011/FORMALIZATION.md). Read the [six-color proof](../results/erdos-1011/CONSTANT.md) and [audit](../results/erdos-1011/REVIEW.md). Run the following from the repository root with Python 3.10 or newer and a C++20 compiler.
 
 ```sh
 python3 results/erdos-1011/verify.py
@@ -2488,7 +2518,7 @@ The script checks polynomial identities, both signs in the division argument and
 
 ## Primitivity of generalized doubly nonnegative matrices
 
-The Lean module [`GdnPrimitivityWalks.lean`](../lean/Conjectures/GdnPrimitivityWalks.lean) proves the walk theorem and the support-class bound, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gdn-primitivity/FORMALIZATION.md). The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
+The Lean module [`GdnPrimitivityWalks.lean`](../lean/Conjectures/GdnPrimitivityWalks.lean) proves the walk theorem and the support-class bound, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gdn-primitivity/FORMALIZATION.md). The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. The [odd-run bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity.md) has [independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity-review.md) and requires no computation. For the earlier checks, from the repository root use Python 3.12 and a C++17 compiler available as `g++`.
 
 ```sh
 python3 -I -B results/gdn-primitivity/check_walks.py

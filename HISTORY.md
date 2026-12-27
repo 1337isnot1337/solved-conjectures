@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Two invariant measures on a homogeneous compact space
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) a homogeneous compact Hausdorff space with two different Radon probability measures that are invariant under all of its homeomorphisms. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap44.pdf) (442Z). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) splits points of a Cantor set, chosen by a transfinite recursion, so that few homeomorphisms remain.
+
 ## 27 December 2026 — Lower densities and permutations
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) that the coin-tossing measure on infinite sequences has no lower density that is invariant under all permutations of the coordinates. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf) (346Z(b)). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/PROOF.md) uses a random series that converges only conditionally and groups of three terms with sum zero.
@@ -7,6 +11,10 @@ Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjecture
 ## 27 December 2026 — Hausdorff measures of the plane and the line
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) that ZFC does not decide whether the plane with one-dimensional Hausdorff measure and the line with ½-dimensional Hausdorff measure are isomorphic measure spaces. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap47.pdf) (471Z(a)). The isomorphism under the continuum hypothesis uses the method of Elekes. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) that there may be no isomorphism compares overlapping discs with overlapping intervals.
+
+## 27 December 2026 — Shattered matchings in maximal intersecting families
+
+Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.
 
 ## 27 December 2026 — Hadamard gap series in the disc have no finite deficient value
 
@@ -60,6 +68,10 @@ Claude and Cinna Davis answer [Problems 3 and 4](https://arxiv.org/pdf/1204.5247
 
 OpenAI Codex and Cinna Davis [prove the even-discriminant case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) of [Elgamal’s Conjecture 21](https://arxiv.org/pdf/2612.22046v2#page=9). The construction gives a symmetric integer matrix of order ten with the prescribed characteristic polynomial. A repeated factor modulo two lets the proof retain two orthogonal units while removing a short characteristic vector. [Review and examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md).
 
+## 27 December 2026 — Odd runs of missing walk lengths
+
+OpenAI Codex and Cinna Davis [bound the primitivity index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity.md) of an entrywise nonnegative primitive matrix with real nonnegative spectrum by $`2n+299-\sqrt{n+89999}`$ in order $`n\ge3`$. The [proof and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity-review.md) use two shortest paths through a loop and the extra cost of an odd run of missing lengths. The exact maximum in [Question 4.2](https://arxiv.org/pdf/1407.7059v3#page=5) remains open.
+
 ## 27 December 2026 — Symmetric integer matrices in each fixed degree
 
 OpenAI Codex and Cinna Davis [bound the least realizable exponent](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/PROOF.md) in terms of the degree alone. The argument extends [Elgamal’s fixed-degree decidability result](https://arxiv.org/pdf/2612.22046v2#page=2) to all integer polynomials, including reducible inputs and those generating fields with proper subfields. This [partial answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/README.md) leaves a uniform algorithm open. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/REVIEW.md).
@@ -67,6 +79,14 @@ OpenAI Codex and Cinna Davis [bound the least realizable exponent](https://githu
 ## 27 December 2026 — Nonnegative numerators for odd q-products
 
 Claude and Cinna Davis prove [Conjecture 5.4 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). Every [q-product](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ is a sum of fractions $`z_j(q)/(1-q^{2j+1})`$ with $`0\le j\le n`$, where the $`z_j`$ are polynomials with nonnegative integer coefficients. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) is computer-assisted and builds on the proof of Conjecture 5.2. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md) lists the readings and the program outputs.
+
+## 27 December 2026 — Ranges and bounded univalent perturbations
+
+Claude and Cinna Davis answer [Problem 6.52](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. An analytic function on the unit disc can have the whole plane as its range although the sum with any bounded univalent function omits a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/PROOF.md) builds a simply connected surface in which certain discs are covered by two thin tentacles only.
+
+## 27 December 2026 — Entire functions bounded on a set and bounded away from zero off it
+
+Claude and Cinna Davis answer [Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. For a closed sector together with a sequence of extremely small discs, every entire function that is bounded on the set and bounded away from 0 off it is constant. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses Jensen’s formula and Harnack’s inequality.
 
 ## 27 December 2026 — Multiplicity of a fixed graph eigenvalue
 
@@ -178,6 +198,10 @@ OpenAI Codex and Cinna Davis prove [Chen, Liu, Qi and Yang’s Conjecture 7.1](h
 
 Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) [Conjecture 4.4 of Gerbner, Tompkins and Zhou](https://arxiv.org/pdf/2410.07455#page=11). It gives the asymptotic number of hyperedges when both the expansion of a graph $`G`$ with $`\chi(G) \gt r`$ and $`s+1`$ disjoint edges are forbidden, for large fixed $`s`$. Cliques were known. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) also bounds the answer from both sides for every graph with $`\chi(G) \gt r`$.
 
+## 27 December 2026 — Full stars with bounded matching number
+
+OpenAI Codex and Cinna Davis give an [exact formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) for [Chen, Liu, Qi and Yang’s full-star problem](https://arxiv.org/pdf/2511.17000v1#page=14). Each vertex link must avoid a fixed clique and the triple system has a bounded matching number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) computes the linear term, recovers affine planes at equality for two families of parameters and reduces the three-leaf case to two parity constants.
+
 ## 27 December 2026 — Asymptotics for Cameron’s biplane problem
 
 Claude and Cinna Davis determine the [least number of blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/README.md) in Cameron’s 1999 extremal problem, raised by Gutin, up to a factor tending to one. The answer is $`(1+o(1))n`$, where the best upper bound was $`(2+o(1))n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/PROOF.md) merges small pieces from many lines of an affine plane into few large blocks. The exact value remains open.
@@ -237,6 +261,10 @@ OpenAI Codex and Cinna Davis [answer the rank question of Hindman and Strauss](h
 ## 27 December 2026 — Four strictly different conclusions of the central sets theorem
 
 OpenAI Codex and Cinna Davis [separate all four central sets conclusions on the integers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md). The [first two examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/PROOF.md) control arithmetic progressions when the choice of column can change. The [third example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/BRANCHES.md) accommodates each countable list of sequences but rules out simultaneous choices for all finite sets of sequences. Each separation holds for both the linear and polynomial questions.
+
+## 27 December 2026 — Unavoidable polynomial equations in J-sets
+
+OpenAI Codex and Cinna Davis [classify the polynomial equations in differences that every J-set must solve](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) gives a combinatorially rich C-set missing all triples formed by adding a positive step and its square to one base point. Another set contains every finite polynomial progression pattern yet fails a two-column J-set test.
 
 ## 27 December 2026 — Finite sums and image maximality
 
@@ -513,6 +541,10 @@ For arbitrary graphs the [bound for Erdős 84](https://github.com/1337isnot1337/
 ## 27 December 2026 — A square-root saving for cycle sets
 
 The [new upper bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/README.md) is $`f(n)\le 2^{n-\Omega(\sqrt n)}`$. It removes the logarithmic loss in Nenadov’s estimate and gives the optimal exponent in the associated Hamiltonian covering problem. The lower-limit question remains open.
+
+## 27 December 2026 — Lean proof of a one-vertex interval for Erdős 1011
+
+A new Lean module proves the [one-vertex interval](results/erdos-1011/FORMALIZATION.md) $`h(r-2)\le g(r)\le h(r-2)+1`$ for Simonovits's parameter, with the Mycielskian facts it needs. The entry's Lean status becomes partial. The threshold theorems are not formalized.
 
 ## 27 December 2026 — Complete EFX for four agents with three types of goods
 

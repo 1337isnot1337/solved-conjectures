@@ -10,14 +10,14 @@ Problem 346Z(a), on liftings that respect coordinates, is a different question a
 
 ## Proof review
 
-Claude wrote the proof. A separate Claude session that did not develop it read the complete argument in the version with SHA-256 `1f5c9e8d8d0b45d73d9e096bdcee172f34f2ce76110b55bfb0caf8ba9243cc47` and found no gap. The published proof is this version without changes. The reader checked these points.
+Claude wrote the proof. Three separate Claude sessions that did not develop it each read the complete argument in the version with SHA-256 `1f5c9e8d8d0b45d73d9e096bdcee172f34f2ce76110b55bfb0caf8ba9243cc47` and found no gap. The published proof is this version without changes. The readers checked these points.
 
 - The two estimates in Lemma 1 and the exchange of coordinates that changes the sign of $`W`$.
 - The counting in Lemma 2, which leaves enough partners for every group of three, and the properties of the permutation $`g`$.
 - The rearrangement of the series in Lemma 3 by convergence in $`L^2`$.
 - The conclusion for $`\{0,1\}`$, and the general case with the conditional distribution of the coordinates and the measurability of the permutation.
 
-The reader did not check the wording of the question, the cited exercises or earlier work. A small program of the author tested the grouping of Lemma 2 on finitely many levels. It is not part of the proof.
+The readers did not check the wording of the question, the cited exercises or earlier work. A small program of the author tested the grouping of Lemma 2 on finitely many levels. It is not part of the proof.
 
 This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
 
