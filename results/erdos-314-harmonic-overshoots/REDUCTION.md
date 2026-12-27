@@ -23,7 +23,8 @@ This proves the optimal-exponent assertion of
 proved $`\liminf n^2\epsilon_n=0`$. Thus the exponent two is sharp.
 The optimal logarithmic factor is left open.
 
-We use the box theorem in
+Our input is [Sayed Barez’s box theorem, Lemma 6](https://hexagonmath.org/pdf/2612.05926v1#page=7).
+A self-contained verification of the case we use is at
 <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md>.
 The continued-fraction approach follows the
 [12 December outline](https://github.com/1337isnot1337/solved-conjectures/issues/1837#issuecomment-7651152451).

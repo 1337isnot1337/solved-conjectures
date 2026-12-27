@@ -42,9 +42,11 @@ logarithmic bound, the two tails of Euler's continued fraction for $`e`$
 give a new approximation on a much smaller scale. The same four forms,
 now with $`w`$ in place of $`e`$, rule it out.
 
-[The subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md)
+[The verification of Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md)
 explains why smallness imposes a fixed rational relation even though
-the coefficients belong to $`\mathbb Q(e)`$. The key is to count independent
+the coefficients belong to $`\mathbb Q(e)`$. The needed estimate is
+[Lemma 6 of Sayed Barez](https://hexagonmath.org/pdf/2612.05926v1#page=7).
+The key is to count independent
 Taylor conditions beginning with those that require the highest orders of
 vanishing. This count also bounds the multiplicity of the Wronskian,
 so enough independent derivatives survive at the point of evaluation.

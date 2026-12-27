@@ -2,7 +2,7 @@
 
 ## 27 December 2026 — The optimal power for harmonic overshoots
 
-OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. A [subspace estimate over $`\mathbb Q(e)`$](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
+OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
 
 ## 27 December 2026 — Common tiling complements in cyclic groups
 
@@ -81,6 +81,10 @@ OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loople
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
+
+## 27 December 2026 — Small counterexamples to self-embedding
+
+[Żak’s self-embedding bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) fails for two four-cliques with three isolates and three four-cliques with two isolates. These are the only exceptions among unions of cliques. The [finite check and reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) show that they also exhaust all orders through fourteen and all graphs of maximum degree at most three. The large-order theorem still holds.
 
 ## 27 December 2026 — Lean proof of the induced path splitting results
 
