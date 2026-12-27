@@ -319,6 +319,10 @@ The replay covers 1,253 host graphs through order seven. The size theorem relies
 
 The Lean module [`EdgeReconstructionMinDegree.lean`](../lean/Conjectures/EdgeReconstructionMinDegree.lean) proves the minimum-degree layers and the four-vertex path and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/edge-reconstruction/FORMALIZATION.md). Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
 
+## Weak Lefschetz in three variables
+
+The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) gives the checked versions and earlier results. The [growth criteria](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) use the minimal resolution and the restriction of a vector bundle to a line. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) uses families of plane schemes cut out by conics. Both are written partial results. Neither depends on a computational search.
+
 ## Lipschitz extension on Euclidean products
 
 The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/naor-extension-products/AUDIT.md) cover the signed tests and the upper bounds using probability measures. For line products the checks include the dependence on the largest gap ratio. For products of nets they include the transition between the two regimes and the retraction for full-space nets. Neither proof relies on a computation or has a Lean formalization.
