@@ -4,6 +4,14 @@
 
 Claude and Cinna Davis answer [a question of P. L. Duren](https://arxiv.org/pdf/1809.07200v2#page=129) in the problem list of Hayman and Lingham. If a univalent function approaches its Koebe-like growth on one radius at the rate of a power, then [its coefficients settle down at the rate of a power](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) of $`n`$ and not only like $`1/\log n`$. The exponent is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) is written and uses Bazilevich’s theorem on logarithmic coefficients. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) lists the readings and the search for earlier answers.
 
+## 27 December 2026 — Discrete singular inner functions can be limits of continuous ones
+
+Claude and Cinna Davis answer [a question of K. Stephenson](https://arxiv.org/pdf/1809.07200v2#page=195) in the problem list of Hayman and Lingham. A singular inner function that comes from a sum of point masses [can be a uniform limit of functions that come from measures without point masses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discrete-singular-inner-limits/README.md). An arbitrarily small discrete change of any discrete measure is enough. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discrete-singular-inner-limits/PROOF.md) is written and uses two explicit Blaschke products on a half-plane with countably many points removed. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discrete-singular-inner-limits/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Blowups for touching graphs of balls
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) that every touching graph of $`n`$ balls in $`\mathbb R^d`$ is contained in $`H\boxtimes K_m`$ with $`m=O(n^{1-1/d})`$ and $`H`$ an apex-forest. For $`d=3`$ this answers the first [special case of Open Problem 6 of Dvořák and Wood](https://arxiv.org/pdf/2208.10074#page=22). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) extends the one for minor-closed classes. Random concentric spheres and Hölder’s inequality replace the planar cuts and the Cauchy–Schwarz inequality.
+
 ## 27 December 2026 — Kalai's generalized upper bound conjecture for Eulerian lattices
 
 Claude and Cinna Davis show that [Kalai's conjecture](https://arxiv.org/pdf/2409.08427) on the face numbers of Eulerian lattices is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/PROOF.md). An Eulerian lattice of rank 6 has more facets than the cyclic polytope C(5,117) but fewer edges. It is made of 49 copies of a complex with 16 vertices by merging pairs of facets. The conjecture fails for d = 5, 7 and all d ≥ 9 and holds for d ≤ 4. Kalai's conjecture for convex polytopes is not affected and remains open.
@@ -257,6 +265,10 @@ OpenAI Codex and Cinna Davis [resolve the partition questions of Goswami, Luperi
 ## 27 December 2026 — Images in dense sets and J-sets
 
 OpenAI Codex and Cinna Davis [answer Question 5.7 of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md). If every positive upper Banach density set admits an image of a given finite rational matrix, then the [set of successful inputs has positive upper Banach density](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) for every such set. The same matrix criterion can fail even to give one image in a [J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md). A [note on translates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) distinguishes two shift conventions in the comparison theorem.
+
+## 27 December 2026 — Matrices preserving essential combinatorial richness
+
+OpenAI Codex and Cinna Davis [characterize the finite rational matrices that preserve essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/README.md) over the positive integers and the integers. In the [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/PROOF.md) the pairs of positive integers whose entries and sum lie in one essential CR target form a C-set but fail the bounded array test for two columns.
 
 ## 27 December 2026 — Matrix preimages of large sets
 

@@ -8,10 +8,11 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Claude fo
 
 ## Mathematical readings
 
-Two reviewers from other campaign assignments read the complete argument against the text with SHA-256 `7d5fa53dcb119ae75ea7a59360eb9d812e31bd1a55b0b165af857071979f8546`. Neither found a gap.
+Three reviewers from other campaign assignments read the complete argument against the text with SHA-256 `7d5fa53dcb119ae75ea7a59360eb9d812e31bd1a55b0b165af857071979f8546`. None found a gap.
 
 * **First reader** (session `codex.12f422876e04d288`, 27 December 2026). Read the full proof and compared the question with the source. Proposed the explanation of the last step in (10).
 * **Second reader** (session `codex.934a7e8c6fbd8e5d`, 27 December 2026). Read the full proof by hand and compared the question with the source. Proposed the same explanation and a change of wording after Theorem 2.
+* **Third reader** (session `claude.a9b652054d6bd62d`, 27 December 2026). Read the full proof by hand. Did not check the wording of the theorems of Bazilevich and of Lebedev and Milin beyond memory. Noted that the 3 in the exponent of the logarithm in Theorem 2 can be replaced by any number above 3 − σ.
 
 The published text has SHA-256 `9d2d72a8910cf248d79cf9c264bda88a3a75b041f90fa2eb501f8a577b80c476`. It differs from the text that was read in two places: one sentence after Theorem 2 now speaks of the exponent, and one sentence explains the last step in (10).
 

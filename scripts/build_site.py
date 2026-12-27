@@ -380,6 +380,8 @@ LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Duren’s Tauberian estimate for coefficients of univalent functions": "duren-tauberian-coefficients",
+    "Stephenson’s question on discrete and continuous singular inner functions": "discrete-singular-inner-limits",
+    "Dvořák–Wood on blowups for touching graphs of balls": "ball-touching-graph-blowups",
     "Kalai’s generalized upper bound conjecture for Eulerian lattices": "eulerian-lattice-upper-bound",
     "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
     "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",
@@ -876,6 +878,7 @@ STATUS_LABEL_SLUGS = {
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
     "Partitions of polynomial J-sets": "polynomial-j-sets",
     "Hindman–Strauss on images in dense sets and J-sets": "hindman-strauss-density-j",
+    "Matrices preserving essential combinatorial richness": "essential-cr-matrix-preimages",
     "Hindman–Strauss on matrix preimages of large sets": "hindman-strauss-largeness",
     "Four strictly different conclusions of the central sets theorem": "central-sets-strict-hierarchy",
     "Unavoidable polynomial equations in J-sets": "unavoidable-equations-j-sets",

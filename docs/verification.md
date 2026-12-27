@@ -4,6 +4,14 @@
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) gives the estimate and examples that show that its exponent is best possible. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
 
+## Stephenson’s question on discrete and continuous singular inner functions
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discrete-singular-inner-limits/PROOF.md) gives the approximation near every discrete measure and the distance 2 in the isolated case. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discrete-singular-inner-limits/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
+
+## Dvořák–Wood on blowups for touching graphs of balls
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Murai’s question on deficient values of Hadamard gap series
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) covers every Hadamard gap series in the disc with unbounded characteristic and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) gives the reviewed version, a small numerical check of the main inequality and the search for earlier work.
@@ -1153,6 +1161,10 @@ The [coloring proof](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 ## Images in dense sets and J-sets
 
 The [density proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) fixes the thresholds before the induction and takes the final shift after obtaining positive density. In the [J-set construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) check the two finite unions arguments, the earlier blocks used in each test and the common step of the four progressions. The [sign note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) concerns the posted manuscript. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) records independent written checks of all three files. No computational certificate or Lean formalization is used.
+
+## Matrices preserving essential combinatorial richness
+
+Check in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/PROOF.md) that the positive correction uses the original row selection. In the converse, the fixed ordered pair of columns gives one modulus on all disjoint unions. The residues of both endpoints stay in one short arc, even for differences inherited from earlier blocks. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/AUDIT.md) records the source wording and the two independent internal readings. There is no Lean proof or computational dependency.
 
 ## Matrix preimages of large sets
 
