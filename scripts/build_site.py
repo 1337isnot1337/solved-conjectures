@@ -374,6 +374,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Banerjee–Bringmann–Keith’s q-product positivity conjectures": "bbk-q-product-monotonicity",
     "Aljohani–Bamberg–Cameron on forbidden single-point intersections": "one-intersection-cocliques",
     "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
