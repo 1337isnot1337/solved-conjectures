@@ -49,7 +49,14 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          SuffixSmallerDefs SuffixSmallerSets SuffixSmallerAverage SuffixSmallerLoss
          SuffixSmallerClosed SuffixSmallerStep SuffixSmallerChain SuffixSmallerRelation
          SuffixSmallerArithmetic SuffixSmallerFamily SuffixSmallerBounds SuffixSmallerBoundsLower
-         SuffixSmallerBoundsMax SuffixSmallerBoundsLong)
+         SuffixSmallerBoundsMax SuffixSmallerBoundsLong
+         StarFourTailDefs StarFourTailBlocks StarFourTailSingle
+         StarFourTailZero StarFourTailFirst StarFourTailSecond
+         StarFourTailStructure StarFourSystemCount StarFourSystem
+         GSFourLowerSums GSFourLowerOrder GSFourLower
+         StarFourTransferCosts StarFourTransferUpper StarFourTransfer
+         StarNestedSelection StarNestedCost StarNested
+         StarNestedLower)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -1387,6 +1394,200 @@ run_cmd do
       ``Stars.Smaller.suffix_stars_of_upper, ``Stars.Smaller.family_exact,
       ``Stars.Smaller.family_bounds, ``Stars.Smaller.family_stars, ``Stars.Smaller.long_exact,
       ``Stars.Smaller.long_bounds, ``Stars.Smaller.long_stars] do
+    let axs ← collectAxioms name
+    for ax in axs do
+      unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
+        throwError m!"Unexpected axiom {ax} in {name}"
+    logInfo m!"{name} uses {axs}"
+LEAN
+
+lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+import StarFourTransfer
+open Stars Finset
+
+-- The combinatorial conclusion is independent of the ambient alphabet.
+example {V : Type*} [Fintype V] [DecidableEq V] {F G : Finset V → Prop}
+    (h : FourTail.System F G) (large : 8 ≤ Fintype.card V) :
+    Fintype.card V ≤ 9 ∧ (∀ x, ¬ F {x}) ∧ ∃ x y z, FourTail.Transversal F G x y z :=
+  FourTail.structure_theorem h large
+
+example {r n a : ℕ} {d : ℕ → ℕ} {R : Finset (Fin r → Fin n)}
+    (tail : a+4 = r) (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (active : ∀ k, k ∈ [a,a+1] ↔ 1 ≤ k ∧ k < r ∧ 1 < d k) (obs : Obstructing R d)
+    (big : max (n^a * (d a * d (a+1))^4) (n^(a+1) * d (a+1)^3) < R.card) :
+    FourTail.System (FourTail.Rich R (d a * d (a+1))) (FourTail.Rich R (d (a+1))) :=
+  FourTail.rich_system tail pos active obs big
+
+example {r n : ℕ} (d : ℕ → ℕ) (lo : 8 ≤ r) (hi : r ≤ 9)
+    (pos : ∀ i ∈ Ico 1 r, 0 < d i)
+    (fst : 1 < d (r-4)) (snd : 1 < d (r-3))
+    (fit : d (r-4) * d (r-3) ≤ n) :
+    ∃ R : Finset (Fin r → Fin n), Obstructing R d ∧
+      R.card = n^(r-3) * (d (r-4) * d (r-3)) * (min (d (r-4)) (d (r-3)))^2 :=
+  FourLower.grouped_relation d lo hi pos fst snd fit
+
+section
+variable (r n a b : ℕ) (d : ℕ → ℕ)
+    (large : 8 ≤ r) (tail : a+4 = r) (pos : ∀ i ∈ Ico 1 r, 0 < d i)
+include large tail pos
+
+example (ab : a < b) (active : ∀ i, i ∈ [a,b] ↔ 1 ≤ i ∧ i < r ∧ 1 < d i)
+    (fit : d a * d b ≤ n) :
+    let K := max (n^a * (d a * d b)^4) (n^b * d b^(r-b))
+    let extra := n^(r-3) * (d a * d b) * (min (d a) (d b))^2
+    let M := if b = a+1 ∧ r ≤ 9 then max K extra else K
+    M ≤ (2*r)^b * relationMaximum r n d ∧ relationMaximum r n d ≤ M :=
+  FourTail.formula_bounds large tail pos ab active fit
+
+example (ab : a < b) (active : ∀ i, i ∈ [a,b] ↔ 1 ≤ i ∧ i < r ∧ 1 < d i)
+    (fit : d a * d b ≤ n) (room : r ≤ n) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    let K := max (n^a * (d a * d b)^4) (n^b * d b^(r-b))
+    let extra := n^(r-3) * (d a * d b) * (min (d a) (d b))^2
+    let M := if b = a+1 ∧ r ≤ 9 then max K extra else K
+    M ≤ (2*r)^b * (v * starMaximum r n d) ∧ starMaximum r n d ≤ u * M :=
+  FourTail.formula_stars large tail pos ab active fit room
+
+example (small : r ≤ 9)
+    (active : ∀ i, i ∈ [a,a+1] ↔ 1 ≤ i ∧ i < r ∧ 1 < d i)
+    (fit : d a * d (a+1) ≤ n)
+    (wins : max (n^a * (d a * d (a+1))^4) (n^(a+1) * d (a+1)^(r-(a+1))) ≤
+      n^(r-3) * (d a * d (a+1)) * (min (d a) (d (a+1)))^2) :
+    relationMaximum r n d = n^(r-3) * (d a * d (a+1)) * (min (d a) (d (a+1)))^2 :=
+  FourTail.grouped_exact large small tail pos active fit wins
+end
+
+-- At both ranks the extra term doubles the larger suffix bound.
+def fourDegrees (a i : ℕ) : ℕ := if i = a ∨ i = a+1 then 2 else 1
+
+private theorem fourPos (r a : ℕ) (i : ℕ) (_ : i ∈ Ico 1 r) : 0 < fourDegrees a i := by
+  unfold fourDegrees
+  split <;> decide
+
+private theorem fourActive {r a : ℕ} (lo : 1 ≤ a) (hi : a+1 < r) (i : ℕ) :
+    i ∈ [a,a+1] ↔ 1 ≤ i ∧ i < r ∧ 1 < fourDegrees a i := by
+  simp only [List.mem_cons, List.not_mem_nil, or_false, fourDegrees]
+  split <;> omega
+
+example : relationMaximum 8 64 (fourDegrees 4) = 2^34 := by
+  have h := FourTail.grouped_exact (n := 64) (by decide) (by decide) (by decide)
+    (fourPos 8 4) (fourActive (by decide) (by decide)) (by decide) (by decide)
+  exact h.trans (by decide)
+
+example : relationMaximum 9 64 (fourDegrees 5) = 2^40 := by
+  have h := FourTail.grouped_exact (n := 64) (by decide) (by decide) (by decide)
+    (fourPos 9 5) (fourActive (by decide) (by decide)) (by decide) (by decide)
+  exact h.trans (by decide)
+
+open Lean
+run_cmd do
+  for name in [
+      ``Stars.FourTail.System.linear, ``Stars.FourTail.System.triple_closed, ``Stars.FourTail.System.block,
+      ``Stars.FourTail.Block.inside, ``Stars.FourTail.Block.apart, ``Stars.FourTail.Block.no_single,
+      ``Stars.FourTail.Block.no_pair, ``Stars.FourTail.Block.no_triple, ``Stars.FourTail.no_singleton,
+      ``Stars.FourTail.two_blocks, ``Stars.FourTail.case_one, ``Stars.FourTail.case_two,
+      ``Stars.FourTail.structure_theorem, ``Stars.FourTail.Rich.union, ``Stars.FourTail.prefix_count,
+      ``Stars.FourTail.rich_piece, ``Stars.FourTail.rich_cost, ``Stars.FourTail.rich_system,
+      ``Stars.FourLower.linked_relation, ``Stars.FourLower.Linked.single, ``Stars.FourLower.Linked.complete,
+      ``Stars.FourLower.Linked.obstructing, ``Stars.FourLower.grouped_relation, ``Stars.FourLower.grouped_lower,
+      ``Stars.FourTail.Charge.mono, ``Stars.FourTail.Charge.count, ``Stars.FourTail.Charge.step,
+      ``Stars.FourTail.charge_one, ``Stars.FourTail.charge_pair, ``Stars.FourTail.charge_triple,
+      ``Stars.FourTail.Transversal.charge, ``Stars.FourTail.Transversal.count,
+      ``Stars.FourTail.two_products, ``Stars.FourTail.classification,
+      ``Stars.FourTail.adjacent_of_classification,
+      ``Stars.FourTail.adjacent_upper, ``Stars.FourTail.gap_upper, ``Stars.FourTail.formula_upper,
+      ``Stars.FourTail.suffixes_lower, ``Stars.FourTail.grouped_lower, ``Stars.FourTail.formula_lower,
+      ``Stars.FourTail.grouped_exact, ``Stars.FourTail.formula_bounds, ``Stars.FourTail.formula_stars] do
+    let axs ← collectAxioms name
+    for ax in axs do
+      unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
+        throwError m!"Unexpected axiom {ax} in {name}"
+    logInfo m!"{name} uses {axs}"
+LEAN
+
+lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+import StarNestedLower
+
+open Finset
+namespace Stars
+
+section
+variable {V ι : Type*} [DecidableEq V] [DecidableEq ι]
+
+-- Rows are complements in I. Require the extra index to be outside Y.
+example (I : Finset V) (X : Finset ι) (C : ι → Finset V) (d : ℕ)
+    (shift : 2 ≤ d) (many : I.card + d ≤ X.card)
+    (fail : ¬ ∃ Y ⊆ X, Y.Nonempty ∧ (I \ Y.biUnion C).card + d = Y.card ∧
+      ∃ e ∈ X \ Y, Disjoint (I \ Y.biUnion C) (C e)) :
+    X.card = I.card + d ∧ ∀ i ∈ X, Disjoint I (C i) :=
+  extra_row_rigidity shift many fail
+
+example (Ω : Finset V) (b c : ℕ) (size : Ω.card = b + c) (lt : b < c)
+    (Good : Finset V → Prop) (empty : Good ∅)
+    (join : ∀ {S T}, Good S → Good T → Good (S ∪ T))
+    (pieces : ∀ P ⊆ Ω, P.card = b → ∃ T ⊆ P, T.Nonempty ∧ Good T) :
+    ∃ S ⊆ Ω, S.card = c ∧ Good S ∧ ∃ y ∈ Ω \ S, Good (insert y S) :=
+  select_nested Ω b c size lt Good empty join pieces
+end
+
+section
+variable {r n a b : ℕ} {d : ℕ → ℕ}
+  (pos : ∀ k ∈ Ico 1 r, 0 < d k) (ab : b = a+1)
+  (active : ∀ k, k ∈ [a,b] ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+  (rank : 2*b < r)
+include pos ab active rank
+
+example (R : Finset (Fin r → Fin n)) (obs : Obstructing R d) :
+    R.card ≤ max (n^(r-b-1) * (d a * d b)^(b+1))
+      (n^(r-b) * (d a * d b)^(b-1) * d a) :=
+  Nested.obstruction_bound pos ab active rank obs
+
+example : relationMaximum r n d ≤ max (n^(r-b-1) * (d a * d b)^(b+1))
+    (n^(r-b) * (d a * d b)^(b-1) * d a) :=
+  Nested.relation_upper n pos ab active rank
+
+example (fit : d a * d b ≤ n) :
+    relationMaximum r n d = max (n^(r-b-1) * (d a * d b)^(b+1))
+      (n^(r-b) * (d a * d b)^(b-1) * d a) :=
+  Nested.relation_exact pos ab active rank fit
+
+example (fit : d a * d b ≤ n) (room : r ≤ n) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    let M := max (n^(r-b-1) * (d a * d b)^(b+1)) (n^(r-b) * (d a * d b)^(b-1) * d a)
+    starMaximum r n d ≤ u * M ∧ M ≤ v * starMaximum r n d :=
+  Nested.star_bounds room pos ab active rank fit
+end
+
+-- Test the new endpoint 2b + 1 with different winners and a tie.
+def nestedDegrees (k : ℕ) : ℕ := if k = 4 then 2 else if k = 5 then 3 else 1
+
+example : relationMaximum 11 12 nestedDegrees = 11609505792 ∧
+    relationMaximum 11 18 nestedDegrees = 88159684608 ∧
+    relationMaximum 11 30 nestedDegrees = 1889568000000 := by
+  have pos (k : ℕ) (_ : k ∈ Ico 1 11) : 0 < nestedDegrees k := by
+    unfold nestedDegrees
+    split_ifs <;> decide
+  have active (k : ℕ) : k ∈ [4,5] ↔ 1 ≤ k ∧ k < 11 ∧ 1 < nestedDegrees k := by
+    simp only [List.mem_cons, List.not_mem_nil, or_false, nestedDegrees]
+    split_ifs <;> omega
+  have eq (n : ℕ) (fit : 6 ≤ n) : relationMaximum 11 n nestedDegrees =
+      max (n^5 * 6^6) (n^6 * 6^4 * 2) :=
+    Nested.relation_exact pos (by decide) active (by decide) fit
+  rw [eq 12 (by decide), eq 18 (by decide), eq 30 (by decide)]
+  decide +kernel
+
+end Stars
+
+open Lean
+run_cmd do
+  for name in [
+      ``Stars.extra_row_shift_one, ``Stars.extra_row_rigidity, ``Stars.extra_row,
+      ``Stars.select_nested, ``Stars.Nested.safe_union, ``Stars.Nested.safe_piece,
+      ``Stars.Nested.replacement, ``Stars.Nested.obstruction_bound,
+      ``Stars.Nested.relation_upper, ``Stars.Nested.star_upper,
+      ``Stars.Nested.relation_exact, ``Stars.Nested.star_bounds] do
     let axs ← collectAxioms name
     for ax in axs do
       unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
