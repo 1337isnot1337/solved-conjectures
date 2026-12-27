@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Exact checks for PROOF.md (rigidity expanders of degree 2d). Standard library only.
 
-1. The two base configurations of Section 6 (d = 2 and d = 3) satisfy conditions (C1)-(C3).
-2. The product of the planar example with itself satisfies (C1)-(C3) in dimension 4 (Lemma 2).
-3. The construction in Lemma 5 gives covers in which every G_ij is one cycle, for both examples;
+1. The two base configurations of Section 4 (d = 2 and d = 3) satisfy conditions (C1)-(C3).
+2. The product of the planar example with itself satisfies (C1)-(C3) in dimension 4 (Lemma 1).
+3. The construction in Lemma 6 gives covers in which every G_ij is one cycle, for both examples;
    the cover of the planar example has generic rank 2n - 3 (rank modulo a prime).
 4. The numbers of Section 8 prove the constant 1/2400 for the planar example with moved points.
 Every check raises an exception when it fails.
@@ -133,7 +133,7 @@ def cycle_ids(verts, nbrs):
 
 
 def rigid_cover(arcs, n, d, seed):
-    """The construction in the proof of Lemma 5. Returns vertices, classes and the neighbour maps."""
+    """The construction in the proof of Lemma 6. Returns vertices, classes and the neighbour maps."""
     rng = random.Random(seed)
     at = [[e for e, z in enumerate(arcs) if v in z] for v in range(n)]
     words = sorted(set(itertools.permutations([c for c in range(d) for _ in range(2)])))

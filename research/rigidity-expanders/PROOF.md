@@ -162,7 +162,7 @@ A framework $`(G,p)`$ in $`\mathbb R^d`$ is *infinitesimally rigid* if $`p(V)`$ 
 
 For disjoint sets $`A,A'\subseteq V`$ let $`G[A]`$ be the induced subgraph and let $`G(A,A')`$ be the bipartite graph on $`A\cup A'`$ with all edges of $`G`$ between $`A`$ and $`A'`$.
 
-**Lemma 5** (Lew, Nevo, Peled and Raz, *Rigidity expander graphs*, Theorem 1.3). Let $`V=A_1\cup\dots\cup A_d`$ be a partition into nonempty sets such that all graphs $`G[A_i]`$ and all graphs $`G(A_i,A_j)`$, $`i\lt j`$, are connected. Then $`G`$ is $`d`$-rigid.
+**Lemma 5** (Lew, Nevo, Peled and Raz, *Rigidity expander graphs*, Theorem 1.3). Let $`|V|\ge d+1`$ and let $`V=A_1\cup\dots\cup A_d`$ be a partition into nonempty sets such that all graphs $`G[A_i]`$ and all graphs $`G(A_i,A_j)`$, $`i\lt j`$, are connected. Then $`G`$ is $`d`$-rigid.
 
 *Proof.* We include a short argument. Let $`e_1,\dots,e_d`$ be the standard basis. Choose distinct numbers $`s_v`$, $`v\in V`$, and put $`p_t(v)=(1+ts_v)e_i`$ for $`v\in A_i`$. As $`t\to0`$, the unit vectors of the edges inside $`A_i`$ are $`\pm e_i`$, and those of the edges between $`A_i`$ and $`A_j`$ converge to $`\pm(e_i-e_j)/\sqrt2`$. Let $`L_0`$ be the limit of $`L(G,p_t)`$ and let $`f`$ be in the kernel of $`L_0`$. Write $`f_i`$ for the coordinates of $`f`$. The edges inside $`A_i`$ show that $`f_i`$ is a constant $`\alpha_i`$ on $`A_i`$. For an edge $`uw`$ with $`u\in A_i`$ and $`w\in A_j`$ we get $`f_i(u)-f_j(u)=f_i(w)-f_j(w)`$, so $`f_j(u)+f_i(w)=\alpha_i+\alpha_j`$. As $`G(A_i,A_j)`$ is connected, $`f_j`$ is a constant $`\beta`$ on $`A_i`$ and $`f_i`$ is the constant $`\alpha_i+\alpha_j-\beta`$ on $`A_j`$. So the kernel of $`L_0`$ has dimension at most $`d+\binom d2=D`$. The dimension of the kernel is upper semicontinuous, so it is at most $`D`$ for $`L(G,p_t)`$ with small $`t`$, and also for $`L(G,p)`$ with $`p`$ close to $`p_t`$. Choose such a $`p`$ whose points do not lie on a hyperplane. ∎
 
@@ -265,6 +265,8 @@ A graph is *minimally $`d`$-rigid* if it is $`d`$-rigid and loses this property 
 - The conjecture that $`a_d(T_n)\to0`$ for minimally $`d`$-rigid graphs of bounded degree is not decided here.
 - The best constants are not known. For $`k\ge2d`$ let $`c_d(k)`$ be the supremum of $`\liminf a_d(G_n)`$ over all families of $`k`$-regular graphs $`G_n`$ of increasing size. For $`k\ge2d+1`$ Lew, Nevo, Peled and Raz ask for its value. Theorem 1 shows only that $`c_d(2d)\gt0`$ for $`d\ge2`$.
 - Theorem 1 gives infinitely many sizes $`n`$, all of them multiples of one number that depends on $`d`$. It says nothing about the other sizes.
+
+Two other conjectures from the same papers were refuted elsewhere in December 2026. The value $`a_d(K_n)=\frac n{2d}`$ [fails for](https://lefttosolve.com/p/arxiv-2304.01306) $`d=3`$ and $`n=9`$, and $`a_d(G)`$ can [increase](https://hexagonmath.org/abs/2612.04430v1) with $`d`$ (Fan and Lu). Neither result is used here, and neither concerns $`2d`$-regular graphs of growing size.
 
 ## References
 
