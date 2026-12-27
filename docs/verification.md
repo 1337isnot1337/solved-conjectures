@@ -1263,6 +1263,10 @@ Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stati
 
 Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. It has had self-review only and has no Lean formalization.
 
+## Ruzsa’s exponent gap for higher sumsets
+
+Check the [upper bound and interval construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/PROOF.md) first. The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/EXACT.md) adjusts the smaller sumset by exact overlaps of translates. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/REVIEW.md) gives the proof digests and two calculations by hand, including a three-point starting set. No computation is needed for the proof.
+
 ## Ruzsa’s two-sided stability question at the proposed sublogarithmic rate
 
 Run `python3 -I -O -B results/ruzsa-slow-bases/check.py` to check the finite-field counts, digit carries, quotient transfer, graph reconstruction, shifted prime powers and frequency classes. The [audit](../results/ruzsa-slow-bases/audit.md) describes the tests and the [proof](../results/ruzsa-slow-bases/) treats the infinite set.
