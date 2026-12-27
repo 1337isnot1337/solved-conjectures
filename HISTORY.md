@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Clique saturation under a maximum degree bound
+
+OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
+
 ## 27 December 2026 — A stronger Moore bound at diameter three
 
 The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES.md) raises the exponent in the lower bound for the defect from $`4/5`$ to $`6/7`$. It counts sequences of three repeated pairs whose ends are adjacent. The [earlier Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MooreNormResult.lean) covers $`4/5`$. [Garbe’s linear question](https://arxiv.org/pdf/2611.26037v1#page=21) remains open. [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES-AUDIT.md)

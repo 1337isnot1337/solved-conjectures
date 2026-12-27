@@ -184,6 +184,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "alon-erdos-holzman-krivelevich": "Graph theory and discrete geometry",
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "erdos-628-antiprismatic": "Graph theory and discrete geometry",
     "fox-trapezoidal": "Knot theory",
@@ -633,6 +634,7 @@ STATUS_LABEL_SLUGS = {
     "Pikhurko–Yang–Zhu’s augmented pentagon problem": "turan-augmented-pentagon",
     "Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions": "rosa-skolem-pivots",
     "Yan–Peng’s sparse hypergraph conjecture": "yan-peng-sparse-perfection",
+    "Alon–Erdős–Holzman–Krivelevich clique saturation conjecture": "alon-erdos-holzman-krivelevich",
     "Hall–Tenenbaum’s mean minimum conjecture": "hall-tenenbaum-minimum",
     "Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question": "gyarfas-one-intersection",
     "Unrestricted fast Johnson–Lindenstrauss embeddings": "fast-johnson-lindenstrauss",
