@@ -17,6 +17,7 @@ be the largest number of edges in a simple r-graph on n vertices avoiding this s
 ```
   See the [complete rule allowing ones](small.md) and [integer evaluator](examples.py). These bounds use a computer-assisted ordering lemma in exact real arithmetic.
 * For **uniformity six** the [sharp formula](six.md) for every branching list adds three terms to the four- and five-uniform rule. Each can improve its order by a polynomial factor. The [finite verification](six_order.py) checks the upper bound by counting projections. [Lean](SupportCount.lean) proves the general counting steps. The [integer evaluator](six_examples.py) includes examples where the new terms are needed.
+* For **uniformity seven** the [product formula](seven.md) gives the constant-factor order for every degree list with at least one entry equal to one. Its proof uses [sums on groups](grouped-sums.md), [shared indices](seven-indices.md) and a computer-assisted projection count.
 * In **every uniformity**, with at least two genuine splits, write D for the product of all degrees and B for the larger of the two products obtained by removing the first or last split. For $`D\lt n`$ we give an [explicit maximum of monomials G](large.md) with
 ```math
  G\ll_r E_r(n,d)\ll_r\max\{G,n^{r-2}B^2\}.
