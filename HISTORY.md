@@ -8,9 +8,17 @@ A new Lean module proves the [deviation and short path theorems](results/bolloba
 
 For the [submatrix question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26), the worst minimum square side is asymptotic to $\sqrt{n\log n/2}$. A [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/MISSING.md) gives the asymptotic number of distinct symbols guaranteed for every pair of sublinear side lengths. The [cover consequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/COVER-SIZE.md) determines the leading term of the worst deficit of a largest minimal cover from $3n$.
 
+## 27 December 2026 — Conventional powers of nonnegative matrices
+
+The [critical exponent proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give the sharp threshold under scaled row diagonal dominance and when each nonloop directed cycle misses at most two vertices in orders six and higher. The unrestricted [question about conventional powers](https://github.com/1337isnot1337/solved-conjectures/issues/1587) remains open.
+
 ## 27 December 2026 — Clique saturation under a maximum degree bound
 
 OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
+
+## 27 December 2026 — Maximal triangle-free colourings below the continuum
+
+OpenAI Codex and Cinna Davis answer [Lambie-Hanson and Soukup’s Problems 5.3–5.5](https://arxiv.org/pdf/2002.02480v2#page=15) and the [strict-inequality question from the 2022 Winter School](https://www.winterschool.eu/files/1311-Problem_Session.pdf#page=2). Every [sufficiently small colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md) extends. In a [Sacks extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md), a maximal example on the first uncountable cardinal has fewer vertices than there are reals. Every uncountable subset contains a monochromatic odd cycle. Both written proofs have [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md).
 
 ## 27 December 2026 — Equal-volume simplices through dimension eleven
 
@@ -23,6 +31,10 @@ The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob
 ## 27 December 2026 — Noncommuting sets in unitriangular groups
 
 The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+
+## 27 December 2026 — The growth constant for sparse curve systems
+
+[Baader–Jörg–Kosanović on the growth of sparse curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/README.md) gives the limit π√2 for the natural logarithm of the largest size divided by the square root of genus, under an average intersection bound of one. The [upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/UPPER.md) and [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/LOWER.md) also give matching constants for a range of growing and shrinking averages. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/REVIEW.md) covers the two arguments separately.
 
 ## 27 December 2026 — Morse levels and total pants length
 
@@ -100,9 +112,17 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Four Prove2Me goal proofs
+
+[@Nickrobbins95](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) formalized the upper-tail theorem for restricted two-stamp bases with three supporting lemmas. The [four goal records](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) also identify three proofs by Jaaaayden that @garyholm submitted under the platform theorem name. Verification levels are unchanged.
+
 ## 27 December 2026 — Lean proof of the second-largest-terminal constant
 
 The [Lean corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term.lean) combines two results contributed by Jaaaayden in [PR 3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077) to obtain the leading term of Pantone–Bóna’s Conjecture 6.3. The differential-equation question is separate.
+
+## 27 December 2026 — Alternating records for multicolour triangles
+
+The [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating.md) for Erdős 554 raises the triangle lower bound to $`(c\sqrt{k/\log k})^k`$ for all sufficiently large $`k`$. Its [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating-audit.md) records the prior bound and the external guessing theorem used for large palette differences. The five-cycle ratio remains open. The earlier Lean theorems are unchanged.
 
 ## 27 December 2026 — Pantone–Bóna asymptotics at length five
 
@@ -311,6 +331,10 @@ The [product bounds](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 ## 27 December 2026 — Lean proof of the rearranged dot product results
 
 A new Lean module proves the [full-ray constructions for rearranged dot products](results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
+
+## 27 December 2026 — Finite and countable edge colors
+
+The [partial classification for Erdős 596](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) covers all finite clique pairs with a target of size at least two. It also decides the triangle case when every nonempty link of the forbidden graph is connected. The ranked list is unchanged.
 
 ## 26 December 2026 — Repository layout
 

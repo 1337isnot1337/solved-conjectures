@@ -1290,6 +1290,9 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check ordinary matrix powers, cycles and walk assignments
+        if: ${{ !contains(steps.scope.outputs.skip, ',v1587,') }}
+        run: python3 -I -B results/gdn-powers/check_walks.py
       - name: Check Alexander coefficient bounds for alternating links
         if: ${{ !contains(steps.scope.outputs.skip, ',v590,') }}
         run: |
