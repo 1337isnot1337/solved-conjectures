@@ -27,8 +27,8 @@ modules=(GrekosExactDefs GrekosExactBands GrekosExactCover GrekosExactIsolation
          GrekosExactMark GrekosExactLimit GrekosExactOrder GrekosExactLeast
          GrekosExactTail GrekosExactTailIff GrekosExactCertificate
          GrekosFourMoments GrekosFourCarries GrekosFourResets
-         GrekosSixLift GrekosSixSample GrekosSixGuard)
-test "${#modules[@]}" -eq 17
+         GrekosSixLift GrekosSixSample GrekosSixGuard GrekosBinary)
+test "${#modules[@]}" -eq 18
 for name in "${modules[@]}"; do
     echo "Checking $name"
     cp "$here/$name.lean" .
@@ -44,6 +44,7 @@ import GrekosFourResets
 import GrekosSixLift
 import GrekosSixSample
 import GrekosSixGuard
+import GrekosBinary
 open GrekosFour GrekosOrderGrowth GrekosOrderGrowth.Block
 open scoped Pointwise
 
@@ -737,6 +738,48 @@ example : ¬ Protected 3 (restore {0,1,3} {0,7} 11 4) 3 := by
   decide
 
 end TailChecks
+
+section BinaryChecks
+open GrekosBinary
+variable {ι : Type*} {U V : Multiset (ι → Bool)} {S : Finset ι}
+    {f : Finset ι → ℕ} {k n : ℕ}
+
+-- The measurements and restrictions retain repeated words. The local
+-- premise queries degree at most k, including on a larger window.
+example : reading U S = (U.filter fun w => ∀ i ∈ S, w i = true).card := rfl
+
+example : project U S = U.map (fun w (i : S) => w i) := rfl
+
+example : Fits f k S U ↔
+    ∀ T ⊆ S, T.card ≤ k → (U.filter fun w => ∀ i ∈ T, w i = true).card = f T :=
+  Iff.rfl
+
+example : reading U ∅ = U.card := reading_empty U
+
+example (size : U.card ≤ k)
+    (agree : ∀ T : Finset ι, T.card ≤ k → reading U T = reading V T) :
+    U = V :=
+  GrekosBinary.unique size agree
+
+example (size : U.card ≤ k)
+    (agree : ∀ T ⊆ S, T.card ≤ k → reading U T = reading V T) :
+    project U S = project V S :=
+  project_unique size agree
+
+example (size : f ∅ ≤ k)
+    (loc : ∀ S : Finset ι, S.card ≤ (if k ≤ 1 then k else k+1) →
+      ∃ U, Fits f k S U) :
+    ∃ W, ∀ T : Finset ι, T.card ≤ k → reading W T = f T :=
+  glue_small size loc
+
+example (kn : k ≤ n) (size : f ∅ ≤ k)
+    (loc : ∀ S : Finset ι, S.card ≤ n+k-1 → ∃ U, Fits f k S U) :
+    ∃ W, W.card = f ∅ ∧
+      (∀ T : Finset ι, T.card ≤ k → reading W T = f T) ∧
+      ∀ S : Finset ι, ∀ U, Fits f k S U → project W S = project U S :=
+  glue kn size loc
+
+end BinaryChecks
 LEAN
 
 for name in "${modules[@]}"; do
@@ -745,12 +788,13 @@ for name in "${modules[@]}"; do
     if [[ "$name" == GrekosFourMoments ]]; then ns=GrekosFour.Moments; fi
     if [[ "$name" == GrekosSixSample ]]; then ns=GrekosSix; fi
     if [[ "$name" == GrekosSixGuard ]]; then ns=GrekosSix.Guard; fi
+    if [[ "$name" == GrekosBinary ]]; then ns=GrekosBinary; fi
     awk -v ns="$ns" '/^theorem / { print "#print axioms " ns "." $2 }' "$name.lean" >>Audit.lean
 done
-test "$(grep -c '^example ' Audit.lean)" -eq 95
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 77
+test "$(grep -c '^example ' Audit.lean)" -eq 103
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 82
 "${check[@]}" Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical.choice, )?Quot.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 77
-echo 'Checked 17 local modules, 77 theorem signatures, 18 additional statements and 77 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 82
+echo 'Checked 18 local modules, 82 theorem signatures, 21 additional statements and 82 axiom reports.'
 leanchecker -v "${prior[@]/#/Conjectures.}" "${modules[@]}"
