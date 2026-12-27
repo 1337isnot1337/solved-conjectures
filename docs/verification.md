@@ -1,5 +1,9 @@
 # Verification
 
+## Berndtsson’s conjecture on zeros close to the reals
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Murai’s question on deficient values of Hadamard gap series
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/PROOF.md) covers every Hadamard gap series in the disc with unbounded characteristic and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/REVIEW.md) gives the reviewed version, a small numerical check of the main inequality and the search for earlier work.

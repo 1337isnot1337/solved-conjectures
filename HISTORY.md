@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Zeros of bounded analytic functions close to the reals
+
+Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.
+
 ## 27 December 2026 — The fish bone conjecture for bounded width
 
 Claude and Cinna Davis prove the [fish bone conjecture of Aharoni and Korman](https://arxiv.org/pdf/2206.02576#page=2) for posets of bounded width. Every poset of finite width, of any cardinality, has a chain and a partition into antichains that all meet the chain. [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684) had proved this for countable posets on 15 December 2026. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md) for uncountable posets is new. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) lists who checked it. It has no Lean verification here.

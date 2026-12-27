@@ -1,0 +1,33 @@
+# Review and sources for Berndtsson’s conjecture on zeros close to the reals
+
+Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3462)
+
+## Exact target
+
+B. Berndtsson, [Zeros of analytic functions of several variables](https://doi.org/10.1007/BF02385999), Ark. Mat. 16 (1978), 251–262. Theorem 3.3 is a density result for the zeros $`x+iy`$ with $`|y|\lt t(|x|)`$ of functions that are bounded in a tube over a cone. After it, on page 258, he writes:
+
+> However, it is a natural conjecture that further restrictions on $`t(r)`$ (e.g. $`t\equiv1`$ or even $`\int^\infty t(r)r^{-2}dr\lt\infty`$) would give an analogue to the stronger condition (iii). I have not been able to prove any results in this direction.
+
+Condition (iii) is the convergence condition in one variable. The paper does not write out the analogue as a formula. The proof states the natural reading: the sum over dyadic shells of the densities in Theorem 3.3 is finite. For $`n=1`$ this is condition (iii). The counterexample covers $`t\equiv1`$, and it even has its zeros at real points with distances at least $`1`$, so it does not depend on fine points of the reading.
+
+In 2022 Berndtsson wrote in [arXiv:2210.00530](https://arxiv.org/abs/2210.00530) that for the related uniqueness problem “the optimal condition that we were looking for is still not known”.
+
+**Not decided here.** Korevaar’s conjecture on the Müntz–Szász problem in two variables is about points with two integer coordinates. In our example one coordinate is not an integer.
+
+## Proof review
+
+One Claude session that took no part in the work read the whole argument on 27 December 2026 and found no gap. It read exactly the published text (Git blob `884e5e123704d327e8d067bd69969c5221b19f41`). A second full reading has been requested. The first one checked these points.
+
+- The Gaussian integral, the error terms from the other shells, the count of sign changes, and the separation of the points of $`E`$.
+- The step from points of $`E`$ to the area of the zero set near them.
+- The formulas for harmonic measure in the half-disc and Lemmas 1 to 3.
+- The comparison of two scales with the factor $`\Lambda`$, and that its choice is not circular.
+- The final summation, the passage to smooth functions, and Corollaries 1 to 3.
+
+The author session also checked the formulas for harmonic measure and a version of the example with two shells numerically. This is not part of the proof.
+
+These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+
+## Earlier work
+
+Searches on 27 December 2026 covered the papers that cite Berndtsson’s paper in OpenAlex, arXiv, Crossref, DataCite and Zenodo, GitHub, public collections of problems solved with AI, the web and this collection. None gave an answer to the conjecture. We did not see the full texts of papers by T. Bloom (1990) and A. Vidras (1999) on related Müntz–Szász problems. This is a bounded search and does not rule out unindexed work.
