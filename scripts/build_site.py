@@ -383,6 +383,10 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
+    "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
+    "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
+    "Absolutely convergent Taylor series and the choice of the centre": "taylor-series-centre",
     "Hendrey–Wood on optimal tree-decompositions for maximum degree four": "optimal-tree-decompositions-degree-four",
     "Liu–Norin–Wood on tree-decompositions of 3-dimensional grids": "tree-treewidth-3d-grids",
     "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",

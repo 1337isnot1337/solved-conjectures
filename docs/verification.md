@@ -1,5 +1,21 @@
 # Verification
 
+## Pommerenke’s questions on the discriminants of compact plane sets
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
+
+## Shapiro’s question on the disc algebra and homeomorphisms of the circle
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) covers both parts of the problem as printed and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## An unbranched level curve of infinite length for a bounded analytic function
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/PROOF.md) constructs the function and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/REVIEW.md) gives the reviewed version, a small numerical check of the constants and the search for earlier work.
+
+## Absolutely convergent Taylor series and the choice of the centre
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) covers both parts and uses no computation. Its second part uses the [univalent function whose boundary curve has positive area](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) gives the reviewed version, small numerical checks and the search for earlier work.
+
 ## Hendrey–Wood on optimal tree-decompositions for maximum degree four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

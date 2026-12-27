@@ -1,5 +1,21 @@
 # History
 
+## 27 December 2026 — Discriminants and capacity of compact plane sets
+
+Claude and Cinna Davis answer [two questions of Pommerenke](https://arxiv.org/pdf/1809.07200v2#page=161) in the problem list of Hayman and Lingham. The first one goes back to his paper of 1964. The [largest product of distances between $`n`$ points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) of a compact plane set of capacity 1 is at least that for the unit disc. For connected sets it exceeds this value at most by a factor $`16^n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) is written and uses subharmonic functions, Faber polynomials and Grunsky’s inequality. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — The disc algebra up to homeomorphisms of the circle
+
+Claude and Cinna Davis answer [a question of H. S. Shapiro](https://arxiv.org/pdf/1809.07200v2#page=193) in the problem list of Hayman and Lingham. After a sense-preserving change of variable on the circle, [functions in the disc algebra can agree with any given continuous function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/README.md) outside a set of arbitrarily small measure. This disproves his conjecture. All functions obtained in this way are characterised by open light extensions to the disc. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) is written and short. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — A bounded analytic function with a long unbranched level curve
+
+Claude and Cinna Davis answer [a question of Barth and Clunie](https://arxiv.org/pdf/1809.07200v2#page=112) in the problem list of Hayman and Lingham. A bounded analytic function in the disc can have [a level set component of infinite length that is a simple curve](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/README.md) without branch points. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/PROOF.md) is written and uses boundary values that oscillate on many scales. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Absolute convergence of Taylor series depends on the centre
+
+Claude and Cinna Davis answer [two questions in the problem list of Hayman and Lingham](https://arxiv.org/pdf/1809.07200v2#page=93) about absolutely convergent Taylor series. After a Möbius change of the centre, [absolute convergence can fail at a single point of the disc](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/README.md). For a univalent function it can hold at 0 and fail at almost every other centre. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) is written and uses wave packets and a compression of Besicovitch type. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) lists the readings and the search for earlier answers.
+
 ## 27 December 2026 — Optimal tree-decompositions for maximum degree four
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) a [question of Hendrey and Wood](https://arxiv.org/pdf/2511.22196#page=23). Every graph of maximum degree at most $`4`$ has an optimal tree-decomposition in which all bags have treewidth at most $`4`$, and this is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) uses a local exchange around a vertex with three neighbours in a bag.
