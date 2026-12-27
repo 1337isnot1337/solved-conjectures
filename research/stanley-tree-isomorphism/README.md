@@ -1,5 +1,15 @@
 # Stanley’s tree-isomorphism conjecture
 
+## Arranging the components of a cut
+
+When every degree is congruent to one modulo the same integer greater than one, the ordinary chromatic symmetric function gives all arrangements of the parts of a three-edge cut with their multiplicities. This includes all trees in which every degree is odd. The proof distinguishes the center in a star quotient and recovers the order of the parts up to reversal in a path quotient.
+
+The resulting moments reconstruct whole trees under a linear condition relating ancestor orders to descendant counts, with a separate alternative for repeated siblings. Arbitrary branching and unbounded diameter are permitted. The unrestricted problem remains open.
+
+- Three-edge proof <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/ARRANGED-CUTS.md>
+- Reconstruction criterion <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/BRANCH-ADDRESSES.md>
+- Exact rational and tree checks <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_arranged_cuts.py>
+
 ## A path through all branch vertices
 
 **Restricted theorem.** The ordinary chromatic symmetric function determines every tree of maximum degree at most three whose branch vertices lie on a single path, among all finite trees. All positive lengths of the pendant paths and of the segments between branch vertices are allowed. The unrestricted problem remains open.
