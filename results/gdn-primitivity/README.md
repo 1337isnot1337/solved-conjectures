@@ -19,6 +19,16 @@ For $`n\ge3`$ the [arbitrary-order bound](general.md) is
 This improves the upper bound of $`2n-3`$ by a term of
 order $`\sqrt n`$. The proof works without diagonalizability.
 
+## Counting odd runs of missing walk lengths
+
+An [odd-run bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity.md) gives a larger saving for large orders. For $`N=n-1`$ and any primitivity index $`\gamma`$ in this class,
+```math
+                  \gamma\le 2N+301-\sqrt{N+90000}.
+```
+While only two cycle lengths are available, divide the lengths into intervals as wide as the shorter cycle. The number of attainable lengths increases by at most one from one interval to the next. Many intervals then contain an odd run of missing lengths. Each such run uses one more unit of the allowance from the real spectrum. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-primitivity/parity-review.md) compares the three estimates and states which earlier results the argument uses. This bound also holds without diagonalizability.
+
+## Exact maxima and support conditions
+
 The [computer-assisted proof](finite.md) gives the exact maximum
 $`\lfloor3(n-1)/2\rfloor`$ in orders 10 through 15. In increasing
 order the values are **13, 15, 16, 18, 19 and 21**. The lower bound
