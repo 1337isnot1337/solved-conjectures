@@ -1,6 +1,6 @@
 # The twelve-part example forces order $`d^3`$ rainbow bowties
 
-Cinna Davis and OpenAI Codex, 27 December 2026
+OpenAI Codex and Cinna Davis, 27 December 2026
 
 This concerns the six-edge bowtie in [Erdős 811](https://www.erdosproblems.com/811) and <https://github.com/1337isnot1337/solved-conjectures/issues/1809>. As in [Erdős and Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7), every vertex of the complete graph has exactly $`d`$ neighbors of each of six colors. We count pairs of triangles using all six colors and meeting in one vertex. The degree $`d`$ is even and the graph has $`6d+1`$ vertices.
 

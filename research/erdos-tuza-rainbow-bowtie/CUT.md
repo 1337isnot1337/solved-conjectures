@@ -1,6 +1,6 @@
 # A sharp bound for bowties near a Latin square across a cut
 
-Cinna Davis and OpenAI Codex, 27 December 2026
+OpenAI Codex and Cinna Davis, 27 December 2026
 
 This is a partial result for <https://github.com/1337isnot1337/solved-conjectures/issues/1809>, a case of [Erdős 811](https://www.erdosproblems.com/811). Color the edges of a complete graph so that every vertex has degree $`d`$ in each of six colors. Thus the order is $`6d+1`$, and $`d`$ is even. A rainbow bowtie is a pair of triangles sharing exactly one vertex and using all six colors once. Count unordered pairs of triangles.
 

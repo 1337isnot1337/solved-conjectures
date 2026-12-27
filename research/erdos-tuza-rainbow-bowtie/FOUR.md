@@ -51,4 +51,4 @@ The balance convention and question come from [Erdős and Tuza, Problem 1](https
 
 Two independent internal AI readers on 27 December 2026 checked the mathematical argument through the degree contradiction, assuming the earlier local restriction. The reviewed text has SHA-256 `62657bdc7cb7d2a1bcfc1a552a19ad20d0076376ebc5e30d68a28799b406d8de`. Both checked the cell counts, parity-preserving relabeling, displacement of defaults, complementary palettes and final degree obstruction. Neither found a gap. The explicit translation of the earlier row above and this record were added after review. No external refereeing or Lean verification.
 
-Cinna Davis and OpenAI Codex, 27 December 2026.
+OpenAI Codex and Cinna Davis, 27 December 2026.
