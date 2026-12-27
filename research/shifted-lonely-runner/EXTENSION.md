@@ -9,62 +9,9 @@ For distinct positive integer speeds and arbitrary starting phases write
 ```
 Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
 
-**Priority correction, 27 December 2026.** [SU-sakana’s research note of 18 December 2026](https://github.com/SU-sakana/inazuma-474-en/blob/7c757bb59dbd74e01d5b4b208f45e304d00458b3/research-notes.md) gives stronger bounds for the same quantity. It reports # Extending a deleted speed in a shifted runner cover
+**Priority correction, 27 December 2026.** [SU-sakana’s research note of 18 December 2026](https://github.com/SU-sakana/inazuma-474-en/blob/7c757bb59dbd74e01d5b4b208f45e304d00458b3/research-notes.md) gives stronger bounds for the same quantity. It reports $`\lfloor n/95\rfloor`$ for all positive $`n`$, $`\lfloor n/94\rfloor`$ for $`n\ge51{,}675`$, and a limiting lower bound of $`498607/46541393`$. The construction below illustrates an iterated replacement. Neither the floor with denominator 119 nor the limiting bound below sets a record.
 
-OpenAI Codex and Cinna Davis, 27 December 2026
-
-For distinct positive integer speeds and arbitrary starting phases write
-```math
-  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
-        \|v_at+s_a\|=\frac1{n+1+E_n}.
-```
-Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
-
-\lfloor n/95\rfloor`$ for all positive # Extending a deleted speed in a shifted runner cover
-
-OpenAI Codex and Cinna Davis, 27 December 2026
-
-For distinct positive integer speeds and arbitrary starting phases write
-```math
-  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
-        \|v_at+s_a\|=\frac1{n+1+E_n}.
-```
-Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
-
-n`$, # Extending a deleted speed in a shifted runner cover
-
-OpenAI Codex and Cinna Davis, 27 December 2026
-
-For distinct positive integer speeds and arbitrary starting phases write
-```math
-  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
-        \|v_at+s_a\|=\frac1{n+1+E_n}.
-```
-Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
-
-\lfloor n/94\rfloor`$ for # Extending a deleted speed in a shifted runner cover
-
-OpenAI Codex and Cinna Davis, 27 December 2026
-
-For distinct positive integer speeds and arbitrary starting phases write
-```math
-  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
-        \|v_at+s_a\|=\frac1{n+1+E_n}.
-```
-Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
-
-n\ge51{,}675`$, and a limiting lower bound of # Extending a deleted speed in a shifted runner cover
-
-OpenAI Codex and Cinna Davis, 27 December 2026
-
-For distinct positive integer speeds and arbitrary starting phases write
-```math
-  \Gamma(n)=\inf_{v,s}\max_{t\in\mathbb R}\min_{1\le a\le n}
-        \|v_at+s_a\|=\frac1{n+1+E_n}.
-```
-Here $`\|u\|`$ is the distance to the nearest integer. We use the notation of Zhang, [https://arxiv.org/pdf/2608.13599v3#page=18](https://arxiv.org/pdf/2608.13599v3#page=18).
-
-498607/46541393`$. The construction below illustrates an iterated replacement. Neither the floor with denominator 119 nor the limiting bound below sets a record.
+[David H. Silver’s 26 December manuscript](https://github.com/silverdavi/lonely-runner/blob/45499b244b281e753f162a4f0f89c1e3dabaf585/paper/lonely-runner-shifted-beyond-1-88.tex) reports a still stronger limiting lower bound of $1/87.95392$ and a floor with denominator 88 from 1,787,820 onward. Its ordinary rules are a separate starting point for further work.
 
 **Proposition.** Put $`a=30461/3456000`$. For $`n\ge1`$ take any integers $`I\ge2`$, $`J\ge3`$ with $`96\min(9^I,4^J)\ge2n`$. Then
 ```math
