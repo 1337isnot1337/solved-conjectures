@@ -1589,6 +1589,10 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 
 The Lean module [`XieXuMatroidQuotients.lean`](../lean/Conjectures/XieXuMatroidQuotients.lean) proves the unconstrained case from two Lorentzian-polynomial facts, explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/xie-xu-matroid-quotients/FORMALIZATION.md). Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
 
+## Isolated edges in proper rainbow saturation
+
+The [short proof and its extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/PROOF.md) are entirely written. The first argument uses Alon's maximum-degree bound. The extension adapts his random coloring to connected induced subgraphs spanning many edges. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/SOURCES.md) distinguishes the two versions of rainbow saturation, and the [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/REVIEW.md) covers the probability bounds and the passage from forcing hosts to saturation. There is no computational assumption.
+
 ## Degree and balanced bipartite rainbow thresholds
 
 The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) uses no computation. The [example checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) tests the ternary sum table of order nine and searches for a proper coloring of the complete graph of order ten avoiding a rainbow two-by-four rectangle. Run it from the repository root with Python 3.10 or later.
@@ -1735,9 +1739,16 @@ Run `python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning
 
 ## Erdős–Purdy equal-volume simplices
 
-Run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the repository root. The [exact checks](../results/erdos-purdy-simplex-volumes/REVIEW.md) cover two conic products and the endpoint inequalities in the induction. The geometric classification and counting arguments are [written proofs](../results/erdos-purdy-simplex-volumes/) with no Lean formalization or independent review.
+For the original [geometric and endpoint checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/REVIEW.md) run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the repository root. Run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` for the two-edge examples.
 
-Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` for the two-edge examples.
+For the unpinned extension run the two rational certificates with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-purdy-simplex-volumes/check_weights.py
+python3 -I -B results/erdos-purdy-simplex-volumes/check_eleven.py
+```
+
+The [first calculation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/WEIGHTS-REVIEW.md) checks the six parameter rows for simplex dimensions nine and ten. The [second](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/ELEVEN-REVIEW.md) checks nine rows for dimension eleven. Both also check the final rational comparisons. The geometry and entropy arguments are [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/README.md). Independent model reviews cover the later proofs within the scopes of the review notes. There is no Lean verification.
 
 ## Erdős’s seven-summand problem
 
