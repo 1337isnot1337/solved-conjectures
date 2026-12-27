@@ -10292,6 +10292,7 @@ modules=(
   Conjectures.KVWXColorability.Bound
   Conjectures.KVWXColorability.Count
   Conjectures.KVWXColorability
+  Conjectures.AbdiSchwarczMfmcTest
   Conjectures.AharoniBergerCyclePacking
 )
 # Build proof modules one at a time so independent certificate reductions do

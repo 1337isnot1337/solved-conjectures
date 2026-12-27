@@ -1,12 +1,36 @@
 # History
 
+## 27 December 2026 — Noncommuting sets in unitriangular groups
+
+The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) gives the leading term in every fixed dimension at least five. An exact count for the two largest nilpotency indices connects the next term with symplectic partial ovoids and rules out a single eventual polynomial. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+
+## 27 December 2026 — The optimal power for harmonic overshoots
+
+OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
+
+## 27 December 2026 — Lean proof of the test for ideal clutters
+
+A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
+
+## 27 December 2026 — Common tiling complements in cyclic groups
+
+The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/README.md) extends [Liang’s density range](https://doi.org/10.5281/zenodo.24092725) from above $`1/6`$ to above $`1/30`$. The proof uses [Uyar’s Proposition 7](https://doi.org/10.5281/zenodo.25109611) and handles binary and ternary digits separately. The conjecture on the real line remains open.
+
 ## 27 December 2026 — Strictness in Tallini’s bound
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).
 
+## 27 December 2026 — Rainbow rectangles in proper edge-colorings
+
+The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) answers the [question opening Section 3 of Cho, Cummings, Defant and Sonneborn](https://arxiv.org/pdf/1412.3066v3#page=6). The positive cases end at three. For each larger width the proof constructs an array with a minimum palette in which every two columns intersect and no pair of rows admits a rainbow rectangle of the required width.
+
 ## 27 December 2026 — Small covers of even Latin squares
 
 The [cover congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) answers Conjecture 1 of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26). The number of transversals modulo four determines the parity of the number of covers of size one more than the order, both with and without the minimality condition. Two independent readers [checked the proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md). The existence of [near-transversals](https://github.com/1337isnot1337/solved-conjectures/issues/2443) in all orders remains open.
+
+## 27 December 2026 — Log-concavity for two classes of alternating diagrams
+
+The [Alexander coefficient bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) give Stoimenow’s inequalities for split vertices and for trees of directed cycles coupled at two marks. A separate [power-concavity estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/QUOTAS.md) applies to the first layer of Boninger’s polynomial in all connected alternating diagrams. [Fox’s question](https://github.com/1337isnot1337/solved-conjectures/issues/3039) remains open in general.
 
 ## 27 December 2026 — Lean proof of the coloring moment result
 
@@ -58,6 +82,10 @@ A new Lean module proves the [case of disjoint even cycles](results/aharoni-berg
 
 Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
 
+## 27 December 2026 — A square-root saving for cycle sets
+
+The [new upper bound for Erdős 84](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/README.md) is $`f(n)\le 2^{n-\Omega(\sqrt n)}`$. It removes the logarithmic loss in Nenadov’s estimate and gives the optimal exponent in the associated Hamiltonian covering problem. The lower-limit question remains open.
+
 ## 27 December 2026 — Complete EFX for four agents with three types of goods
 
 [Four agents can divide any number of copies of three types of goods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/README.md#complete-allocations-for-four-agents) with envy eliminated by deleting any one good from the observed bundle. A second argument gives sufficient conditions on the preferences of three agents when the fourth is monotone.
@@ -77,6 +105,10 @@ OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loople
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
+
+## 27 December 2026 — Small counterexamples to self-embedding
+
+[Żak’s self-embedding bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) fails for two four-cliques with three isolates and three four-cliques with two isolates. These are the only exceptions among unions of cliques. The [finite check and reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) show that they also exhaust all orders through fourteen and all graphs of maximum degree at most three. The large-order theorem still holds.
 
 ## 27 December 2026 — Lean proof of the induced path splitting results
 
