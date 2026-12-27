@@ -29,6 +29,10 @@ With principal coefficients at the starting seed, expand its variable at label $
 
 With principal coefficients at the starting seed, [a tree calculation](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/squarefree.md) gives positivity of every squarefree coefficient of every cluster monomial when the compatibility integers form a chain under divisibility. For example, $1,2,6,30$ may all occur together. A local condition on the support and a finite matching test also cover some incomparable integers. The proof uses the classical cluster chambers and identifies their squarefree changes with quantum mutation directly.
 
+## Repeated exponents for divisors of six
+
+With principal coefficients at the expansion seed, [a different argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/six.md) keeps certain alphabets together when two walls cross. It gives four explicit lower bounds, one of which any negative coefficient would have to meet, if the compatibility integers divide six. For entries 1 and 6 alone this gives positivity through total degree 21 and in two unbounded regions. This result assumes the two-alphabet theorem and the scattering and transport results specified in the note.
+
 ## Scope of the checks
 
 OpenAI Codex derived these reductions for Cinna Davis's project. Independent Codex sessions checked the written arguments on 27 December 2026. None found a blocking error. These checks concern the implications in the notes. They do not certify novelty or settle general positivity. No Lean verification is claimed.
@@ -43,6 +47,7 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Imaginary component | Coset transfer, acyclic realization, full column signs, greedy recurrence and exclusion from the span. Assumes Tang's theorem for positivity and the quantum greedy basis theorem for the span | `c420e654a89486848467e5d21e03c8f77ad827147c34da16e1573f5195a87009` |
 | First frozen degree | Promoted matrix and opposite support, row signs, insertion and removal, exact division and classical specialization. Assumes the cited separation, sign and duality results | `15a781a4319e3c53a9c6f1e104d6f0f4f08d606feb0683967f931f804539cdd6` |
 | Squarefree frozen degrees | Arrangement, signs at joints, identification with classical walls, principal grading, matching and quantum recurrence. Two readings, followed by a check of the clarifications on disjoint inputs and the principal map | `f6bb8510cbd9b192262dc5bf33ab5a985136730c3e2faccedd0785c0d2719dce` |
+| Divisors of six | Two readers checked the positive quotients, regrouping, all six sorting cases, charge bounds, truncated induction and final action. The stated external inputs are assumed | `6e2f2e01a0d4e2d6c4b2592074df26e35af5f55f216a0e20609b13e486f98c7e` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
