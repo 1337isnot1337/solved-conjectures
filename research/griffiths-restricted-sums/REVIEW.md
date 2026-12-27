@@ -1,6 +1,6 @@
 # Checks on the counterexample for consecutive restricted sumsets
 
-27 December 2026 UTC. The [main argument](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/PROOF.md) and [extension](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/RANGE.md) are written proofs. They use no search or numerical assumptions. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/SCREEN.md) describes the scope of the prior-resolution search.
+27 December 2026 UTC. The [main argument](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/PROOF.md) and [extension](https://github.com/1337isnot1337/solved-conjectures/blob/3d70d0629aa9c0f6f22c94faba9851d2b7caa084/research/griffiths-restricted-sums/RANGE.md) are written proofs. They use no search or numerical assumptions. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/griffiths-restricted-sums/SCREEN.md) describes the scope of the prior-resolution search.
 
 ## Independent readings
 
