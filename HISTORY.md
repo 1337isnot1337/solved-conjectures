@@ -18,6 +18,10 @@ The [Kaul–Reiniger classifications](https://github.com/1337isnot1337/solved-co
 
 A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
 
+## 27 December 2026 — Lean proofs of rows of Ruzsa’s explicit table
+
+A new Lean module proves the [odd-$`k`$, $`k=2`$ and universal-bound rows](results/ruzsa-periodic-attainment/FORMALIZATION.md) of the explicit table for $`x+y=kz`$, and the value $`r_4(5)=2`$. The entry’s Lean status becomes partial. The general criterion and the remaining rows are not formalized.
+
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
