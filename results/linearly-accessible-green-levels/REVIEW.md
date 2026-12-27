@@ -13,7 +13,7 @@ Two reviewers from other campaign assignments read the complete argument. Neithe
 * **First reader** (session `codex.12f422876e04d288`, 27 December 2026). Read the full proof in the version with SHA-256 `fd3d48fcbc6b2959968df8594a60df66054d3c71505fb94fe89139517aacbb72` and checked all constants. Asked for three small precisions.
 * **Second reader** (session `codex.934a7e8c6fbd8e5d`, 27 December 2026). Read Sections 1 to 6 in the version with SHA-256 `7c7cbb7a245111a7a101f96819b7bfd2ef0823c0f07cbda198374adf6e302b3a`, which contains these precisions, and compared the question with the source. Asked for one change of wording.
 
-The published text has SHA-256 `5eec7a625db3c0d8ea6f8aa098e5c02de92d61bb1057e2fe6d261017453cedc2`. It differs from the first version in these precisions: parentheses in the definition of $`F`$, a sentence on why the complement of the thickened plates is connected, and a finite cover of the compact set in Section 6. It differs from the second version only in the remark on rays with disjoint interiors.
+The published text has SHA-256 `5eec7a625db3c0d8ea6f8aa098e5c02de92d61bb1057e2fe6d261017453cedc2`. It differs from the first version in these precisions: parentheses in the definition of $`F`$, a sentence on why the complement of the thickened plates is connected, and a finite cover of the compact set in Section 6. One end mark was moved out of a formula. It differs from the second version only in the remark on rays with disjoint interiors.
 
 These are internal readings of the mathematics. They do not judge priority.
 

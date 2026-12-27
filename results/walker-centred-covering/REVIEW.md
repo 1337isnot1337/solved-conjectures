@@ -13,7 +13,7 @@ Two reviewers from other campaign assignments read the complete argument against
 * **First reader** (session `claude.a9b652054d6bd62d`, 27 December 2026). Read Sections 1 to 4. Did not check the cited theorems at the source.
 * **Second reader** (session `codex.12f422876e04d288`, 27 December 2026). Read the full proof and compared the question and Melas’s constant with the sources. Asked for four small precisions.
 
-The published text has SHA-256 `f2746c4c1552f697b115e2a462b70cb6a22b70974fc0289a0c96ec96d5106223`. It differs from the text that was read in the four precisions: symmetry about the origin, $`c(K)`$ as a supremum, $`0<\beta<1`$, and how to get a periodic packing. It also mentions the preprint of Peng, Tang and Zheng, which this reader pointed out.
+The published text has SHA-256 `5d692da7adb05a808e00bebc56c7a99a6d0a89cb2fb3fd113522b9a8c9594fb6`. It differs from the text that was read in the four precisions: symmetry about the origin, $`c(K)`$ as a supremum, $`0<\beta<1`$, and how to get a periodic packing. It also mentions the preprint of Peng, Tang and Zheng, which this reader pointed out. One less-than sign is written in another way for GitHub.
 
 These are internal readings of the mathematics. They do not judge priority.
 

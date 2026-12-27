@@ -81,7 +81,7 @@ So Lemma 2 applies with $`r_x=\delta_x`$ and gives $`|E|<CS`$. By the definition
 **No larger value is possible.** Let $`c>1/C`$. Since $`1/c<C`$ is not an admissible constant in the maximal inequality, there are $`f\ge0`$ in $`L^1(\mathbb R)`$ and $`\lambda>0`$ with $`|\{Mf>\lambda\}|>\|f\|_1/(c\lambda)`$. Choose a compact subset $`E`$ of this set with $`|E|>\|f\|_1/(c\lambda)`$, and for $`x\in E`$ choose $`\delta_x`$ with $`\int_{I_x}f>\lambda|I_x|`$. For every disjoint collection, finite or infinite,
 
 ```math
-\sum_j|I_{x_j}|\le\frac1\lambda\sum_j\int_{I_{x_j}}f\le\frac{\|f\|_1}\lambda<c|E| .
+\sum_j|I_{x_j}|\le\frac1\lambda\sum_j\int_{I_{x_j}}f\le\frac{\|f\|_1}\lambda\lt c|E| .
 ```
 
 This proves Theorem 1. ∎

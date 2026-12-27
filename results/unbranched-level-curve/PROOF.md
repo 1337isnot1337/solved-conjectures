@@ -80,7 +80,7 @@ W_\theta=-\frac2{1-\theta}+\left(\frac1\theta+\frac2{1-\theta}\right)\theta A=\f
 **Lemma 4.** Let $`J^\circ`$ be a compact interval in the interior of $`I`$. For each sufficiently small $`y_0>0`$ the following holds in Operation 1 for all sufficiently large $`M`$:
 
 ```math
-\left|u'(z)-sW_\theta\left(\frac{z-x_1}\delta\right)\right|\le\frac s8\qquad\text{if }\mathop{\mathrm{Re}}z\in J^\circ\text{ and }0<y\le y_0 .
+\left|u'(z)-sW_\theta\left(\frac{z-x_1}\delta\right)\right|\le\frac s8\qquad\text{if }\mathop{\mathrm{Re}}z\in J^\circ\text{ and }0\lt y\le y_0 .
 ```
 
 *Proof.* As $`u`$ extends continuously to the interior of $`I`$ with the value $`-s`$, we have $`|u+s|\le s/16`$ in the region of the lemma if $`y_0`$ is small. Let $`\psi`$ be the change of $`w`$ on $`I`$, and let $`\psi^\sharp`$ be its continuation to $`\mathbb R`$ with period $`\delta`$. Then $`P[\psi^\sharp]=s+sW_\theta((z-x_1)/\delta)`$. Hence
@@ -159,7 +159,7 @@ for large $`M`$. This proves (a). The bound for $`s`$ in (a) follows from $`s_n3
 *New paths.* On the part of $`\pi_I`$ from $`z_*`$ to $`m_I+iy_0`$, which is compact in $`\mathbb H`$, we have $`u'<0`$ for large $`M`$ by Lemma 2. By Lemmas 3 and 4,
 
 ```math
-u'\le-\tfrac s2+\tfrac s8<0\quad\text{if }\mathop{\mathrm{Re}}z\in J^\circ,\ \tfrac\delta2\le y\le y_0,\text{ or if }|x-m'|\le\tfrac\delta4,\ 0<y\le y_0 . \tag{2}
+u'\le-\tfrac s2+\tfrac s8<0\quad\text{if }\mathop{\mathrm{Re}}z\in J^\circ,\ \tfrac\delta2\le y\le y_0,\text{ or if }|x-m'|\le\tfrac\delta4,\ 0\lt y\le y_0 . \tag{2}
 ```
 
 So we can take for $`\pi_{I'}`$ the path that follows $`\pi_I`$ to $`m_I+iy_0`$, then goes horizontally to $`m'+iy_0`$ and vertically to $`m'`$. The operations on the other intervals of $`\mathcal I_k`$ do not disturb this. The paths of these intervals, and the new paths already found, are compact sets with positive distance from the interval on which we operate, and $`u`$ has a negative upper bound on each of them. By Lemma 2 this remains true if $`M`$ is large.

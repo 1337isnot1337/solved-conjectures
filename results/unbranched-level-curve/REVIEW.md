@@ -12,7 +12,7 @@ One reviewer from another campaign assignment read the complete argument against
 
 * **Reader** (session `codex.12f422876e04d288`, 27 December 2026). Read the full proof, with the maximum principle, the two operations, the order of the choices and the count of intervals. Asked for two small precisions.
 
-The published text has SHA-256 `38273c28930b7171adcfe598f9856167920b02ba80e13337676930b65177bb42`. It differs from the text that was read in two remarks that the first reader suggested. One says how the change of the function is understood at the points where both functions are infinite, and the other fixes values at the ends of steps.
+The published text has SHA-256 `700e613b674effcf242152c2e0f65d0b2c609bce4ad37ffc923cf3a25c0babc1`. It differs from the text that was read in two remarks that the first reader suggested. One says how the change of the function is understood at the points where both functions are infinite, and the other fixes values at the ends of steps. Two less-than signs are written in another way for GitHub.
 
 These are internal readings of the mathematics. They do not judge priority.
 
