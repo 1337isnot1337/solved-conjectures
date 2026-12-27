@@ -10,6 +10,8 @@ For a finite simple graph $`G`$ let $`n^+(G)`$ and $`n^-(G)`$ count the positive
 n^+(G)\ \le\ \exp\!\big(C\sqrt{k}\,\ln^2(k+2)\big).
 ```
 
+A [second proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/torgasev-inertia-growth/UPPER_BOUND.md) removes the logarithm and gives $`n^+(G)\le e^{C\sqrt k}`$. It is longer. This page keeps the short proof of the weaker bound.
+
 The earlier upper bounds we found are Ramsey numbers, hence exponential in $`k`$: [Charles, Farber, Johnson and Kennedy-Shaffer, Theorem 3.1](https://arxiv.org/abs/1108.4810) and [Akbari, Elphick, Kumar, Pragada and Tang, Theorem 3.1](https://arxiv.org/pdf/2508.01163v3#page=5). From below, exponent $`7/3`$ is proved in the first paper above, which also states $`8/3`$ without giving the construction. A [separate page](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/torgasev-inertia-growth/COMPOSITION.md) iterates the printed construction and reaches every exponent below $`1+\sqrt2`$. That is weaker than the stated $`8/3`$. [Another page](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/torgasev-inertia-growth/LIMITS.md) shows how far such polynomial constructions can go in each degree.
 
 The proof combines two known methods. The random hyperplanes follow [Rothvoß's proof](https://arxiv.org/abs/1409.6366) of [Lovett's bound](https://arxiv.org/abs/1306.1877) for the log-rank conjecture. The passage from sparse pairs to a clique follows [Fox and Sudakov](https://arxiv.org/abs/0706.4112).
@@ -98,4 +100,4 @@ As $`h\le1+\log_2(k+1)`$, the exponent $`h(2T+3)`$ is $`O(\sqrt k\,\ln^2(k+2))`$
 
 ## 4. What is not proved
 
-The bound is not polynomial, and the gap to the lower bounds is large. The factor $`\sqrt k`$ comes from (1), which we do not know how to improve in general. This is a written proof. Two separate AI reviewers in the same project read it line by line and found no gap. There is no Lean version and no outside referee. A search on 27 December 2026 found no earlier subexponential bound.
+Neither bound is polynomial, and the gap to the lower bounds is large. The factor $`\sqrt k`$ comes from (1), which we do not know how to improve in general. This is a written proof. Two separate AI reviewers in the same project read it line by line and found no gap. There is no Lean version and no outside referee. A search on 27 December 2026 found no earlier subexponential bound.
