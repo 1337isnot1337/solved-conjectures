@@ -1,8 +1,8 @@
 # The lattice constant is also below 2
 
-Claude Opus 5.6 and Cinna Davis, 27 December 2026
+Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
-[PROOF.md](PROOF.md) shows $`\gamma(X)\lt2`$ for separable and for super-reflexive spaces. Here the 2-separated set is chosen to be a subgroup. Notation, lemma numbers and equation numbers without further comment refer to PROOF.md.
+[PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) shows $`\gamma(X)\lt2`$ for separable and for super-reflexive spaces. Here the 2-separated set is chosen to be a subgroup. Notation, lemma numbers and equation numbers without further comment refer to PROOF.md.
 
 **Theorem 3.** Let $`X`$ be an infinite-dimensional Banach space.
 
@@ -27,7 +27,7 @@ Then there is $`d=y+su`$ with $`y\in Z`$ and $`t\le|s|\le t+\varepsilon`$ such t
 Let $`g\in D`$ and $`k\in\mathbb Z\setminus\{0\}`$. If $`k=\pm1`$, then $`\|g+kd\|\ge2`$ by the above. If $`|k|\ge2`$, then (i) gives
 
 ```math
-\|g+kd\|=|ks|\,\Bigl\|\frac{g+ky}{ks}+u\Bigr\|\ge2t\cdot\tfrac34=3-3\varepsilon\gt2 .
+\|g+kd\|=|ks|\,\left\|\frac{g+ky}{ks}+u\right\|\ge2t\cdot\tfrac34=3-3\varepsilon\gt2 .
 ```
 
 So every nonzero element of $`D+\mathbb Zd`$ has norm at least 2. ∎
@@ -44,7 +44,7 @@ Use the notation of Section 3 of PROOF.md: $`h`$, $`L`$, $`Y_*`$, $`\delta=\eta=
 
 (ii) Let $`w\in D_{\lt\alpha}\setminus\{0\}`$. Write $`w`$ as an integer combination of the generators and let $`d_\beta=y_\beta+s_\beta u_\beta`$ be the last one with a nonzero coefficient $`k`$. All earlier generators and $`y_\beta`$ lie in $`Y_\beta`$, so $`w=q+ks_\beta u_\beta`$ with $`q\in Y_\beta`$. Lemma 3.1 says that $`\|q'+\frac12\varsigma u_\beta+u_\alpha\|\gt1+\delta`$ for all $`q'\in Y_\beta`$. Apply Lemma 2 with $`\tau(p)=\|p+u_\alpha\|`$ and $`W=Y_\beta`$. As $`|ks_\beta|/(2t)\ge\frac12`$, we get $`\|w/(2t)+u_\alpha\|\ge1+\delta=1+2\varepsilon`$. Hence $`\|w+2tu_\alpha\|\ge(4-4\varepsilon)(1+2\varepsilon)\ge4+3\varepsilon`$, by the identity at the end of Lemma 2.2.
 
-Lemma 1 gives $`d_\alpha`$, and we put $`D_\alpha=D_{\lt\alpha}+\mathbb Zd_\alpha`$. The union of the $`D_\alpha`$ is a 2-separated subgroup within distance $`R`$ of every $`x_\alpha`$. So $`\gamma^*(X)\le R=2-\Delta_0/20`$. ∎
+Lemma 1 gives $`d_\alpha`$, and we put $`D_\alpha=D_{\lt\alpha}+\mathbb Zd_\alpha`$. The union of the $`D_\alpha`$ is a 2-separated subgroup at distance at most $`R`$ from every $`x_\alpha`$, so it is $`R'`$-dense for every $`R'\gt R`$. Hence $`\gamma^*(X)\le R=2-\Delta_0/20`$. ∎
 
 ## 3. Separable spaces without $`c_0`$
 
@@ -66,7 +66,7 @@ Fix this sequence and put $`\varepsilon=\delta_1/8`$. Let $`(x_n)_{n\ge1}`$ be d
 - (ii) $`\|w+2tv_j\|\ge4+2\varepsilon`$ for all $`w\in D\setminus\{0\}`$. This is clear if $`\|w\|\ge9`$, as $`2t\lt4`$ and $`2\varepsilon\lt1`$. Only finitely many $`w\in D`$ have $`\|w\|\lt9`$, since $`D`$ is 2-separated in a finite-dimensional space. For such a $`w`$ let $`d_m=y_m+s_mv_{j_m}`$ be the last generator with nonzero coefficient $`k`$. Then $`w=q+ks_mv_{j_m}`$ with $`q\in Z_m`$ and $`|ks_m|\ge t`$. By (iii) at stage $`m`$ and Lemma 2 with $`\tau=\lambda`$ and $`W=Z_m`$, $`\lambda(w/(2t))\ge1+\delta_1/2`$. Since $`(4+2\varepsilon)/(2t)\le1+2\varepsilon=1+\delta_1/4`$, the inequality holds for all large $`j`$.
 - (iii) $`\lambda(q+\frac12\varsigma v_j)\ge1+\delta_1/2`$ for all $`q\in Z_n`$ and $`\varsigma=\pm1`$. If $`\|q\|\ge3`$, the left side is at least $`3-\frac12-1=\frac32`$. On $`\{q\in Z_n:\|q\|\le3\}`$ use Lemma 3 and a finite $`\delta_1/8`$-net. Both $`\lambda`$ and the norm are 1-Lipschitz.
 
-Lemma 1 with $`Z=Z_n`$ and $`u=v_j`$ gives $`d_n=y_n+s_nv_{j_n}`$, and we put $`D_n=D+\mathbb Zd_n`$. The union of the $`D_n`$ shows that $`\gamma^*(X)\le2-\varepsilon`$. ∎
+Lemma 1 with $`Z=Z_n`$ and $`u=v_j`$ gives $`d_n=y_n+s_nv_{j_n}`$, and we put $`D_n=D+\mathbb Zd_n`$. The union of the $`D_n`$ is a 2-separated subgroup that is $`R'`$-dense for every $`R'\gt R`$. Hence $`\gamma^*(X)\le2-\varepsilon`$. ∎
 
 ## 4. Separable spaces containing $`c_0`$
 
@@ -95,10 +95,10 @@ Choose signs $`(s_i)_{i\in I_b}`$ uniformly at random and let $`v=\sum_{i\in I_b
 *Blocking elements.* Let $`G=\{g\in D:\|x+g\|\lt4\}`$, a finite set. For $`g\in G`$ let $`N_g=\#\{i\in I_b:|\varphi_i(x+g)|\ge\theta\}`$. As in Section 5 of PROOF.md, $`\|x+g+tv\|\lt2+\varepsilon`$ has probability at most $`2^{-N_g}`$. If $`G\ne\varnothing`$, let $`e\in G`$ minimise $`N_g`$. For $`g\in G\setminus\{e\}`$ let $`a\le b-1`$ be the least index with $`g-e\in D_a`$. Then $`\|g-e\|\lt8`$, and by (B) at least $`K_a`$ indices $`i\in I_a`$ satisfy $`|\varphi_i(g-e)|\ge2\theta`$. Each of them is counted in $`N_g`$ or in $`N_e`$. So $`2N_g\ge N_g+N_e\ge K_a`$. By (C) at most $`14M_{a-1}`$ elements $`g`$ have a given $`a`$. Therefore
 
 ```math
-\sum_{g\in G\setminus\{e\}}2^{-N_g}\le\sum_{a\ge1}14M_{a-1}2^{-K_a/2}\le\sum_{a\ge1}2^{-(a+3)}=\tfrac18 .
+\sum_{g\in G\setminus\{e\}}2^{-N_g}\le\sum_{1\le a\lt b}14M_{a-1}2^{-K_a/2}\le\sum_{a\ge1}2^{-(a+3)}=\tfrac18 .
 ```
 
-*Choice of signs.* With probability at least $`\frac78`$ we have $`\|x+g+tv\|\ge2+\varepsilon`$ for all $`g\in G\setminus\{e\}`$. With probability at least $`\frac12`$ we have $`\|x+e+tv\|\ge\|x+e\|\gt R`$, by symmetry. If $`J`$ is large, then with probability at least $`\frac78`$ each of the two signs occurs at least $`K_b`$ times among $`(s_i)_{i\in J}`$. Fix signs with all three properties.
+*Choice of signs.* With probability at least $`\frac78`$ we have $`\|x+g+tv\|\ge2+\varepsilon`$ for all $`g\in G\setminus\{e\}`$. With probability at least $`\frac12`$ we have $`\|x+e+tv\|\ge\|x+e\|\gt R`$, by symmetry. If $`J`$ is large, then with probability at least $`\frac78`$ each of the two signs occurs at least $`K_b`$ times among $`(s_i)_{i\in J}`$. Fix signs with all three properties. If $`G=\varnothing`$, there is no $`e`$, and only the last property is needed.
 
 If $`G\ne\varnothing`$, let $`z=x+e+tv`$ and $`d_b=x+tv+\varepsilon z/\|z\|`$. Otherwise let $`d_b=x+tv`$. Then $`\|d_b-x\|\le R`$, and $`d_b=y+sv`$ with $`y\in Y`$ and $`t\le s\le t+\varepsilon`$, because $`\|z\|\gt R\gt t`$.
 
@@ -114,4 +114,4 @@ In both cases $`\|w\|\ge|k|`$, because $`(t-c)/\Lambda\ge1`$. For $`|k|\ge2`$ th
 
 If $`\|w\|\lt8`$, then $`\|p\|\le11`$, and (1) holds for at least $`K_b`$ indices. As $`t-c\ge2\theta`$ by (5.1), this is (B). Also $`1\le|k|\le7`$. For fixed $`k`$ any two elements $`g`$ with $`\|g+kd_b\|\lt8`$ differ by an element of $`D_{b-1}`$ of norm less than 16. So there are at most $`M_{b-1}`$ of them, and (C) follows.
 
-The union of the groups $`D_b`$ is a 2-separated subgroup within distance $`R`$ of every $`x_n`$. Hence $`\gamma^*(X)\le2-\varepsilon`$ for every $`\varepsilon\lt2/9`$. ∎
+The union of the groups $`D_b`$ is a 2-separated subgroup at distance at most $`R`$ from every $`x_n`$, so it is $`R'`$-dense for every $`R'\gt R`$. Hence $`\gamma^*(X)\le2-\varepsilon`$ for every $`\varepsilon\lt2/9`$. ∎

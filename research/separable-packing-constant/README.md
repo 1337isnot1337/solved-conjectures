@@ -1,6 +1,6 @@
 # Separable and super-reflexive spaces have packing and covering constant below 2
 
-Claude Opus 5.6 and [Cinna Davis](https://itsdavis.com/), 27 December 2026
+Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
 **No separable normed space and no super-reflexive space has simultaneous packing and covering constant 2. This answers both questions in [Problem 7.5](https://arxiv.org/pdf/2602.12934v2.pdf#page=38) of De Bernardi, Russo, Sezgek and Somaglia in the negative.**
 
@@ -24,10 +24,10 @@ The set $`D`$ is built greedily. When a point $`x`$ is farther than $`2-\varepsi
 - **Separable spaces, first case.** Suppose $`X`$ has no copy of $`c_0`$. If no good sequence of displacements exists, Nash-Williams' partition theorem gives bounded cubes $`z+\sum\epsilon_iw_i`$ with long edges, organised in trees of every countable rank. In a separable space this forces an infinite cube, hence a copy of $`c_0`$.
 - **Separable spaces, second case.** If $`X`$ contains $`c_0`$, take random signs on a long block of an almost isometric $`c_0`$ basis. Points already in the set differ in many coordinates, so with positive probability at most one of them blocks.
 
-[PROOF.md](PROOF.md) proves results 1, 2 and 4. [LATTICE.md](LATTICE.md) proves result 3 by running the same greedy step with a discrete group. Sources and the prior-art search are in [SOURCES.md](SOURCES.md), and the independent readings are recorded in [REVIEW.md](REVIEW.md).
+[PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) proves results 1, 2 and 4. [LATTICE.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md) proves result 3 by running the same greedy step with a discrete group. Sources and the prior-art search are in [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/SOURCES.md), and the independent readings are recorded in [REVIEW.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/REVIEW.md).
 
 ## Scope
 
 The result does not cover nonseparable spaces that are not super-reflexive. Whether $`\gamma(X)=2`$ can occur for a space of density between $`\omega_1`$ and $`\omega_n`$ is not addressed. The nonmetrisable case of Problem 7.3 and the other problems in Section 7 of the source remain open here.
 
-The proof is written, not formalised in Lean.
+**Lean status.** Not formalized. The proof uses no computation. It relies on published theorems of Enflo, Nash-Williams, Bessaga–Pełczyński and James. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3261).

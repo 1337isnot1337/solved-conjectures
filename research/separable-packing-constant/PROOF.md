@@ -1,6 +1,6 @@
 # Separable and super-reflexive spaces have packing and covering constant below 2
 
-Claude Opus 5.6 and Cinna Davis, 27 December 2026
+Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
 This file answers [Problem 7.5](https://arxiv.org/pdf/2602.12934v2.pdf#page=38) of De Bernardi, Russo, Sezgek and Somaglia in the negative. Section 6 settles the metrisable case of their Problem 7.3.
 
@@ -45,7 +45,7 @@ Then there are a sign $`\sigma`$ and a vector $`a`$ with $`\|a\|\le\varepsilon`$
 **Lemma 2.2.** Suppose (2.1) holds for distinct $`f,g`$. Let one of them be $`h=z+\sigma' tv+a`$ with $`\sigma'=\pm1`$ and $`\|a\|\le\varepsilon`$, and let $`e`$ be the other. Then there are signs $`\tau,\varsigma`$ such that, with $`q=\tau(z-e)/(2t)`$,
 
 ```math
-\bigl\|q+\tfrac12\varsigma v+u\bigr\|\lt 1+2\varepsilon .
+\left\|q+\tfrac12\varsigma v+u\right\|\lt 1+2\varepsilon .
 ```
 
 *Proof.* Subtracting the two vectors in (2.1) gives $`\|(g-f)+2tu\|\lt 4+2\varepsilon`$. Here $`g-f=\tau(h-e)=\tau(z-e)+\tau\sigma' tv+\tau a`$ for a sign $`\tau`$. Drop $`\tau a`$ at a cost of $`\varepsilon`$ and divide by $`2t`$. The result holds with $`\varsigma=\tau\sigma'`$ and bound $`(4+3\varepsilon)/(4-4\varepsilon)`$. This is at most $`1+2\varepsilon`$ because $`(1+2\varepsilon)(4-4\varepsilon)-(4+3\varepsilon)=\varepsilon(1-8\varepsilon)\ge 0`$. ∎
@@ -55,7 +55,7 @@ Then there are a sign $`\sigma`$ and a vector $`a`$ with $`\|a\|\le\varepsilon`$
 *Proof of Theorem 2.* Let $`X`$ be infinite-dimensional, complete and super-reflexive, with density $`\kappa\ge\omega`$. By Enflo's theorem $`X`$ has an equivalent uniformly convex norm $`|\cdot|`$. Scale it so that $`\|x\|\le|x|\le C\|x\|`$. Let
 
 ```math
-\Delta(s)=\inf\Bigl\{1-\tfrac12|x+y|:\ |x|\le1,\ |y|\le1,\ |x-y|\ge s\Bigr\},\qquad \Delta_0=\Delta(1/3)\in(0,1).
+\Delta(s)=\inf\left\{1-\tfrac12|x+y|:\ |x|\le1,\ |y|\le1,\ |x-y|\ge s\right\},\qquad \Delta_0=\Delta(1/3)\in(0,1).
 ```
 
 Let $`\mathcal Y`$ be the family of finite-dimensional subspaces if $`\kappa=\omega`$, and of closed subspaces of density less than $`\kappa`$ if $`\kappa\gt\omega`$. For $`Y\in\mathcal Y`$ write $`d(u,Y)=\inf_{y\in Y}|u-y|`$ and
@@ -75,7 +75,7 @@ and choose $`Y_*\in\mathcal Y`$ with $`h(Y_*)\le L+\eta`$. Then $`L\le h(Y)\le L
 **Lemma 3.1.** Let $`Y_*\subseteq Y\subseteq Y'`$ be in $`\mathcal Y`$. Let $`v\in B_X\cap Y'`$ with $`d(v,Y)\ge L-\eta`$, and let $`u\in B_X`$ with $`d(u,Y')\ge L-\eta`$. Then for all $`q\in Y`$ and $`\varsigma=\pm1`$,
 
 ```math
-\bigl\|q+\tfrac12\varsigma v+u\bigr\|\gt 1+\delta .
+\left\|q+\tfrac12\varsigma v+u\right\|\gt 1+\delta .
 ```
 
 *Proof.* Let $`z=q+\frac12\varsigma v+u`$ and suppose $`\|z\|\le1+\delta`$. Put $`M=(1+\delta)(L+2\eta)`$. Since $`d(z,Y)\le\|z\|h(Y)\le(1+\delta)(L+\eta)`$ and $`d(u,Y)\le L+\eta`$, there are $`y_1,y_2\in Y`$ with $`|u-y_1|\le M`$ and $`|z-y_2|\le M`$. The difference of these two vectors is
@@ -108,7 +108,7 @@ Let $`X`$ be a separable infinite-dimensional Banach space. Consider the followi
 > **(S)** There are $`\delta\in(0,1/2]`$ and a sequence $`(v_j)`$ in $`B_X`$ such that for all $`q\in X`$ and $`\varsigma=\pm1`$,
 >
 > ```math
-> \liminf_{k\to\infty}\ \liminf_{j\to\infty}\ \bigl\|q+\tfrac12\varsigma v_k+v_j\bigr\|\ge1+\delta .
+> \liminf_{k\to\infty}\ \liminf_{j\to\infty}\ \left\|q+\tfrac12\varsigma v_k+v_j\right\|\ge1+\delta .
 > ```
 
 **Proposition 4.1.** If (S) holds, then $`\gamma(X)\le2-\delta/4`$.
@@ -116,7 +116,7 @@ Let $`X`$ be a separable infinite-dimensional Banach space. Consider the followi
 *Proof.* Put $`\varepsilon=\delta/4\le1/8`$ and let $`(x_n)_{n\ge1}`$ be dense in $`X`$. Start with $`F_0=\varnothing`$. At stage $`n`$ do nothing if $`x_n`$ has distance at most $`R`$ from the finite set $`F=F_{n-1}`$. Otherwise we claim that for all large $`j`$ the hypothesis of Lemma 2.1 holds with $`x=x_n`$ and $`u=v_j`$. If not, some fixed pair $`f\ne g`$ in $`F`$ satisfies (2.1) with $`u=v_j`$ for infinitely many $`j`$. Let $`h=x_m+\sigma'tv_k+a`$ be the one added later, at stage $`m\lt n`$, and $`e\in F_{m-1}`$ the other. By Lemma 2.2 there are signs $`\tau,\varsigma`$ with
 
 ```math
-\liminf_{j\to\infty}\Bigl\|\frac{\tau(x_m-e)}{2t}+\tfrac12\varsigma v_k+v_j\Bigr\|\le1+2\varepsilon=1+\delta/2. \tag{4.1}
+\liminf_{j\to\infty}\left\|\frac{\tau(x_m-e)}{2t}+\tfrac12\varsigma v_k+v_j\right\|\le1+2\varepsilon=1+\delta/2. \tag{4.1}
 ```
 
 At stage $`m`$ we choose the index $`k`$ so large that (4.1) fails for all $`e\in F_{m-1}`$ and all signs $`\tau,\varsigma`$. By (S) this is possible, as only finitely many vectors $`q`$ are involved. This proves the claim. Now choose $`j`$ large enough for the claim and also large enough to make (4.1) fail at the present stage, that is with $`(x_n,F_{n-1},j)`$ in place of $`(x_m,F_{m-1},k)`$. Add the point $`d`$ from Lemma 2.1. As in Section 3, the union of the $`F_n`$ is 2-separated and $`R'`$-dense for all $`R'\gt R`$. ∎
@@ -128,7 +128,7 @@ The proof uses fronts. Let $`N\subseteq\mathbb N`$ be infinite. A *front* on $`N
 **Lemma 4.3.** Suppose (S) fails. Let $`\mathcal F`$ be a front on $`N`$, let $`0\lt b\lt b'`$ and let $`y:\mathcal F\to bB_X`$. Then there are $`q\in X`$, a sign $`\varsigma`$ and an infinite $`N'\subseteq N`$ with
 
 ```math
-\bigl\|q+\tfrac12\varsigma y(s)+y(t)\bigr\|\le b'\qquad\text{for all }s\lt t\text{ in }\mathcal F|N'.
+\left\|q+\tfrac12\varsigma y(s)+y(t)\right\|\le b'\qquad\text{for all }s\lt t\text{ in }\mathcal F|N'.
 ```
 
 *Proof.* List the pairs $`(q_i,\varsigma_i)_{i\ge1}`$ with $`q_i`$ in a countable dense subset of $`X`$ and $`\varsigma_i=\pm1`$. Colour $`s\cup t\in\mathcal F^+`$ by whether the inequality holds for $`(q_i,\varsigma_i)`$. Nash-Williams' theorem, applied successively, gives $`N\supseteq N_1\supseteq N_2\supseteq\cdots`$ such that the $`i`$-th colour is constant on $`\mathcal F^+|N_i`$. If for some $`i`$ the inequality holds throughout, we are done. Otherwise, for every $`i`$, the norm exceeds $`b'`$ for all $`s\lt t`$ in $`\mathcal F|N_i`$. Pick $`n_1\lt n_2\lt\cdots`$ with $`n_i\in N_i`$ and pick $`s_1\lt s_2\lt\cdots`$ in $`\mathcal F|\{n_i:i\ge1\}`$. Put $`v_j=y(s_j)/b\in B_X`$. For each $`i`$ all but finitely many $`s_j`$ lie in $`N_i`$, so $`\|q_i/b+\frac12\varsigma_iv_k+v_j\|\gt b'/b`$ for all large $`k\lt j`$. The vectors $`q_i/b`$ are dense and the norm is 1-Lipschitz, so (S) holds with $`\delta=\min(b'/b-1,1/2)`$. This is a contradiction. ∎
@@ -167,7 +167,7 @@ has the form $`q+\frac12\varsigma y(s^*)+y(t)`$ with $`s^*\in\{s,s'\}`$ and $`t\
 *Case of a limit $`\lambda`$.* Let $`\alpha_1\lt\alpha_2\lt\cdots`$ converge to $`\lambda`$. By induction there are $`N\supseteq N_1\supseteq N_2\supseteq\cdots`$, fronts $`\mathcal F_i`$ on $`N_i`$ and maps $`y_i:\mathcal F_i\to bB_X`$ as in the lemma for $`\alpha_i`$. Pick $`n_1\lt n_2\lt\cdots`$ with $`n_i\in N_i`$, let $`N'=\{n_i:i\ge1\}`$, and define
 
 ```math
-\mathcal F=\bigl\{\{n_i\}\cup s:\ i\ge1,\ s\in\mathcal F_i,\ s\subseteq\{n_{i+1},n_{i+2},\dots\}\bigr\},\qquad y(\{n_i\}\cup s)=y_i(s).
+\mathcal F=\left\{\{n_i\}\cup s:\ i\ge1,\ s\in\mathcal F_i,\ s\subseteq\{n_{i+1},n_{i+2},\dots\}\right\},\qquad y(\{n_i\}\cup s)=y_i(s).
 ```
 
 This is a front on $`N'`$. If $`N''\subseteq N'`$ is infinite and $`n_i\in N''`$, then $`y(\mathcal F|N'')`$ contains $`y_i(\mathcal F_i|\{n\in N'':n\gt n_i\})`$. So the rank in (a) is at least $`\alpha_i`$ for infinitely many $`i`$, hence at least $`\lambda`$. Property (b) follows in the same way. ∎
@@ -175,7 +175,7 @@ This is a front on $`N'`$. If $`N''\subseteq N'`$ is infinite and $`n_i\in N''`$
 *Proof of Proposition 4.2.* Apply Lemma 4.4 with $`b=3/2`$. If $`(w_1,\dots,w_n)\in\mathcal T(\frac32B_X)`$, then $`\|\sum_{i\in I}w_i\|\le3`$ for all $`I\subseteq\{1,\dots,n\}`$, as this is a difference of two points of $`\frac32B_X`$. So the tree
 
 ```math
-T=\Bigl\{(w_1,\dots,w_n):\ \|w_i\|\ge\tfrac12\text{ for all }i,\ \Bigl\|\sum_{i\in I}w_i\Bigr\|\le3\text{ for all }I\Bigr\}
+T=\left\{(w_1,\dots,w_n):\ \|w_i\|\ge\tfrac12\text{ for all }i,\ \left\|\sum_{i\in I}w_i\right\|\le3\text{ for all }I\right\}
 ```
 
 has rank at least $`\alpha`$ for every $`\alpha\lt\omega_1`$. Let $`Q`$ be a countable dense subset of $`X`$ and choose maps $`\pi_i:X\to Q`$ with $`\|\pi_i(w)-w\|\le2^{-i-1}`$ for $`i\ge1`$. The map $`(w_1,\dots,w_n)\mapsto(\pi_1(w_1),\dots,\pi_n(w_n))`$ preserves length and initial segments. It sends $`T`$ into the countable tree $`T'`$ of sequences in $`Q`$ with $`\|w_i\|\ge\frac14`$ and all partial subset sums of norm at most $`4`$. Hence $`T'`$ also has rank at least $`\alpha`$ for every $`\alpha\lt\omega_1`$. A countable tree without infinite branches has countable rank, so $`T'`$ has an infinite branch $`(w_i)_{i\ge1}`$. All its finite subset sums have norm at most $`4`$, so $`\sum_i|x^*(w_i)|\le8\|x^*\|`$ for each $`x^*\in X^*`$. Thus $`\sum w_i`$ is weakly unconditionally Cauchy, and it diverges as $`\|w_i\|\ge\frac14`$. By the Bessaga–Pełczyński theorem $`X`$ contains $`c_0`$. ∎
