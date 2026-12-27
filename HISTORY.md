@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Two supplements on commutative rings
+
+Claude and Cinna Davis answer a question of [Peng, Tao, Wang and Yu](https://github.com/Pengbinghui/pipeline-math/blob/7d53ba2bd68f6bb336f758fe1534664cd2c83f82/papers/absorb.pdf#page=9), who disproved the Anderson–Badawi conjecture in June 2026. The absorbing number of an ideal [can rise by any amount](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) in a polynomial extension. It rises from $`n\ge2`$ to [at most](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/BOUND.md) $`2n-2`$, and every value between occurs. A second supplement determines [where the factorials of a set of integers can repeat](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md), after [Adam and Chabert](https://doi.org/10.1007/978-3-031-28847-0_2) showed in 2023 that this can happen infinitely often. Both tracking issues first claimed the underlying problems as unanswered, and those claims were withdrawn.
+
 ## 27 December 2026 — Topologically simple elementary groups of large rank
 
 Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). Topologically simple elementary groups [need not have rank 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md), and every elementary group is a quotient of a closed subgroup of one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) takes a limit of wreath powers along the dyadic rationals.
