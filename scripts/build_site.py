@@ -518,6 +518,7 @@ STATUS_LABEL_SLUGS = {
     "Alladi–Erdős–Hoggatt on unique partitions": "alladi-erdos-hoggatt-additive-partitions",
     "Guth’s question on level lengths and pants decompositions": "guth-level-components",
     "Gromov’s question on smooth isosystolic surfaces": "smooth-isosystolic",
+    "Pointwise normality in arbitrary real bases": "normality-beyond-pisot",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
