@@ -2,6 +2,16 @@
 
 [Issue 1387](https://github.com/1337isnot1337/solved-conjectures/issues/1387) concerns [Erdős 917(ii)](https://www.erdosproblems.com/917). Is every six-chromatic graph on $`n`$ vertices in which deleting any edge lowers the chromatic number bounded above by $`(1/4+o(1))n^2`$ edges? See [Erdős 1969, p. 28](https://users.renyi.hu/~p_erdos/1969-13.pdf#page=2). The lower coefficient follows from Dirac's join of two odd cycles.
 
+## Sparse cross pairs for every fixed $k\ge6$
+
+[The new partition theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/NO-TRIPLE.md) concerns graphs of chromatic number $k$ in which every edge deletion lowers that number. Fix $\alpha,p>0$. For some $c>0$ and all sufficiently large orders, whenever $k-3$ disjoint parts of size at least $\alpha n$ each leave at most $cn$ vertices outside, two different parts contain subsets of size at least $cn$ each with edge density below $p$ between them. Internal edges are unrestricted.
+
+In particular three large parts in the six-color question cannot have positive density bounded away from zero on all large subpairs, even when the bound depends on the scale. First a sampled set of vertices and neighborhood equations rule out two parts with sublinear matching number. For six colors the remaining two large matchings force most pairs of outside vertices to avoid sharing their colors. A linear system propagates a change from one endpoint of the deleted edge through a bipartite subgraph. The resulting recoloring contradicts criticality.
+
+A separate reader checked the full argument, including the exceptional pairs, the source in the linear system and the boundary after recoloring. The December 27 literature check included the works listed below and specific searches for positive cross densities, lower regular pairs and multipartite obstructions. I found no prior exclusion of this form in the material inspected. This leaves the unrestricted edge bound open.
+
+## The original cross-defect bound
+
 **Partial theorem.** Partition any such graph into three sets and an exceptional set of size $`s`$. Let $`a`$ be the smallest ordinary part size. Let $`d`$ be the largest number of nonneighbors any vertex of an ordinary part has in a single other ordinary part. Then
 
 ```math
