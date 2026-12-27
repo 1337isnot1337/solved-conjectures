@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Cutting all nontrivial cycles of a torus needs a logarithmic factor
+
+Claude and Cinna Davis [answer a question of Noga Alon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) from 2009. He proved that some set of $`O(\log d)\,m^{d-1}`$ vertices meets every noncontractible cycle of the $`d`$-dimensional discrete torus of side $`m`$, and asked whether a bounded multiple of $`m^{d-1}`$ is enough. It is not, and the factor $`\log d`$ has the right order whenever $`m`$ is at least a fixed power of $`d`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/PROOF.md) combines Plünnecke’s inequality with a smoothing argument.
+
 ## 27 December 2026 — Shattered matchings in maximal intersecting families
 
 Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.

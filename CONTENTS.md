@@ -1534,6 +1534,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | Every graph of treewidth at most $`k\ge1`$ has a 2-coloring in which vertices joined by a path of one color are at distance at most $`4k^2+3k-2`$. This answers [Problem 28 of the 2026 Barbados workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf), which asked for a bound polynomial in $`k`$ in place of the $`k^{O(k)}`$ of [Dvořák and Norin](https://arxiv.org/pdf/2202.07293). A weighted version gives Assouad–Nagata dimension at most 1 with a quadratic constant. Whether a linear bound holds is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/REVIEW.md) |
 
+## Cutting all nontrivial cycles of a discrete torus
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | A set of vertices that meets every noncontractible cycle of the graph on $`\mathbb Z_m^d`$ with steps $`\pm e_i`$ has at least $`\frac15\log(2d+1)\,m^{d-1}`$ elements when $`m\ge(10d+2)\log(2d+1)`$. So no constant multiple of $`m^{d-1}`$ is enough for all $`d`$, which answers a question of [Alon (2009)](https://web.math.princeton.edu/~nalon/PDFS/torusone1.pdf). His construction shows that the order $`(\log d)\,m^{d-1}`$ is correct whenever $`m\ge d^\varepsilon`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/REVIEW.md) |
+
 ## Hypertournaments
 
 | Result | Scope | Lean status | Evidence |
