@@ -1,7 +1,5 @@
 # Pairwise noncommuting elements of upper unitriangular groups
 
-**Research candidate.** Independent review and the finite checks are pending.
-
 Fix $`n\ge5`$ and let $`q`$ run through prime powers. Write $`\omega_n(q)`$ for the largest number of pairwise noncommuting elements of $`U_n(q)`$, the group of upper triangular matrices over $`\mathbb F_q`$ with ones on the diagonal. Put $`M=\binom{n-1}2`$.
 
 **The asymptotic answer is $`q^M`$ in every fixed dimension. No single polynomial gives the exact answer for all sufficiently large prime powers.** These are the two questions after Question 53 in C. P. Anil Kumar and S. K. Prajapati’s [2016 preprint](https://arxiv.org/pdf/1601.04133v1#page=24). The leading-term question appears as Question 10.9(2) in their [2026 revision](https://arxiv.org/pdf/1601.04133v3#page=28).
