@@ -34,7 +34,7 @@ The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/resu
 | 2 | 4 | 49 | 390625 |
 | 3 | 2 | 10 | 50653 |
 
-It also confirms the two determinants modulo $`p`$ in Lemma 1 for subgroups of index 3, 5 and 7. The proofs do not depend on these runs.
+It also confirms the two determinants modulo $`p`$ in Lemma 1 for subgroups of index 3, 5 and 7. It stops with an error if any value differs from the prediction. The proofs do not depend on these runs.
 
 ## Search for earlier answers
 

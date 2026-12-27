@@ -61,8 +61,8 @@ if __name__=='__main__':
         a=[red((1,)+pw((2,-1,-2,1),p))]+[(i,) for i in range(2,d+1)]
         S=frat(d,p); D=S.det(a); e=((1+p)**p-p**p)**(p**(d-1))
         print(' p',p,'d',d,'rank',len(S.basis),'det',D,'expected',e,D==e)
+        if D!=e: raise SystemExit(f'FAILED: p={p} d={d} determinant {D}, expected {e}')
     print('transfer: x_i -> x_i^a on U of rank m, V=ker(x1) of index p; det_V mod p vs a and a*(a/p)^(m-1)')
-    ok=True
     for p in (3,5,7):
         for m in (2,3,4):
             if p**1*(m-1)+1>22: continue
@@ -71,5 +71,5 @@ if __name__=='__main__':
                 leg=1 if pow(a,(p-1)//2,p)==1 else -1
                 f1=[pw((1,),a)]+[(i,) for i in range(2,m+1)]; f2=[(1,),pw((2,),a)]+[(i,) for i in range(3,m+1)]
                 r1,r2=S.det(f1)%p,S.det(f2)%p
-                ok&= r1==a*leg**(m-1)%p and r2==a
-    print(' all as predicted:',ok)
+                if r1!=a*leg**(m-1)%p or r2!=a: raise SystemExit(f'FAILED: p={p} m={m} a={a} residues {r1}, {r2}')
+    print(' all as predicted')
