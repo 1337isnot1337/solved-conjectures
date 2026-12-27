@@ -6,4 +6,4 @@ Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3425
 
 The proof reduces the statement to their theorem for graphs with countably many edges, which is a preprint of November 2026 and was not checked here.
 
-Status: candidate proof, independent readings requested on 27 December 2026. No computation and no Lean formalization.
+Status: two independent internal readings found no gap in the reduction (27 December 2026). They took the countable theorem and Laviolette's decomposition theorem as given, as the proof does. It is kept on this branch as a modest extension of the countable theorem and has no catalogue entry. No computation and no Lean formalization.
