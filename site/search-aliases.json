@@ -1,4 +1,5 @@
 {
+  "permutation-invariant-lower-density": ["Fremlin", "Problem EV", "346Z", "Measure Theory", "lower density", "lifting", "lifting theorem", "invariant lifting", "permutations of coordinates", "product measure", "coin tossing", "infinite symmetric group", "Maharam"],
   "hausdorff-measures-plane-line": ["Fremlin", "Problem GU", "471Z", "Measure Theory", "Hausdorff measure", "isomorphic measure spaces", "measure space isomorphism", "Elekes", "Máthé", "Mathe", "continuum hypothesis", "independent of ZFC", "random reals", "non(N)", "cov(N)"],
   "hadamard-gap-deficiency": ["Takafumi Murai", "Narufumi Tsuboi", "Walter Hayman", "Eleanor Lingham", "Hayman's list", "Problem 5.71", "Research Problems in Function Theory", "Nevanlinna theory", "deficiency", "deficient values", "lacunary series", "Hadamard gaps", "logarithmic integral", "1809.07200"],
   "ransford-singular-set": ["Thomas Ransford", "Graham Allan", "Anthony O'Farrell", "Walter Hayman", "Eleanor Lingham", "Hayman's list", "Problem 5.72", "Research Problems in Function Theory", "Tauberian theorem", "Katznelson-Tzafriri theorem", "power series", "bounded partial sums", "pseudofunction", "1809.07200"],

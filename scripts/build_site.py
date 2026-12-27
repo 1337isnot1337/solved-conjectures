@@ -378,6 +378,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Fremlin’s question on permutation-invariant lower densities": "permutation-invariant-lower-density",
     "Fremlin’s question on Hausdorff measures of the plane and the line": "hausdorff-measures-plane-line",
     "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
     "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",

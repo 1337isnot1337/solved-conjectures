@@ -865,6 +865,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Fremlin’s question on Hausdorff measures of the plane and the line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) | [Problem 471Z(a)](https://www1.essex.ac.uk/maths/people/fremlin/chap47.pdf) of *Measure Theory*, Volume 4, asks whether the plane with one-dimensional Hausdorff measure and the line with ½-dimensional Hausdorff measure are isomorphic measure spaces. ZFC does not decide this. They are isomorphic under the continuum hypothesis, by the method of Elekes. They are not isomorphic if non(N) < cov(N) for the Lebesgue null ideal N, for example after adding many random reals. In ZFC no isomorphism is a Borel map. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) |
 
+## Liftings and lower densities
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Fremlin’s question on permutation-invariant lower densities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) | [Problem 346Z(b)](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf) of *Measure Theory*, Volume 3, asks whether the usual measure on $`\{0,1\}^{\mathbb N}`$ has a lower density that is invariant under all permutations of the coordinates. There is none, and the same holds for infinite products of copies of any probability space that has an event of probability strictly between 0 and 1. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/REVIEW.md) |
+
 ## Completions of metric spaces
 
 | Result | Scope | Lean status | Evidence |
