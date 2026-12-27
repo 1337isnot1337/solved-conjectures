@@ -526,6 +526,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Zhu’s vertex coloring game questions | Complete | Palette reversal on connected graphs for all 6 ≤ k < L. The vertex count and optional searches lie outside the statement. [Details](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-receipts-20261226.md#receipt-38) |
 | Chae–Lee’s dense sumset conjecture | Partial | `ChaeLeeThreefoldSumsets.chaeLee_conjecture_5_1_false` disproves [Conjecture 5.1](../results/chae-lee-threefold-sumsets/) through binary vector spaces and odd summand counts. Other groups and even counts are not covered. [Scope](../results/chae-lee-threefold-sumsets/FORMALIZATION.md) |
 | Gyárfás–Sárközy on equal matchings under condition A | Complete | [Scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md) |
+| Erdős–Nathanson on squarefree partitions | Complete | [Scope](../results/erdos-nathanson-squarefree-partitions/FORMALIZATION.md) |
 | Erdős on sampling at the vertices of a regular polygon | Complete | [Scope](../results/erdos-polynomial-sampling/FORMALIZATION.md) |
 | Baek’s interweaving conjecture for laced cups | Complete | [Scope](../results/baek-laced-cups/FORMALIZATION.md) |
 | Pach–Raz–Solymosi’s rigidity conjecture | Complete | [Scope](../results/pach-raz-solymosi-rigidity/FORMALIZATION.md) |

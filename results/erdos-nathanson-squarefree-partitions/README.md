@@ -33,11 +33,11 @@ At all other sums, both parts must keep representing every sufficiently large in
 
 Theorem 2 gives a criterion for more general sets of summands $`X`$ and infinite target sets $`U`$. Let $`r(n)`$ count pairs $`x<y`$ in $`X`$ with $`x+y=n`$. Under $`\sum_{n\in U}(3/4)^{r(n)}<\infty`$, the partition exists exactly when every finite $`H\subseteq X`$ admits arbitrarily large $`w\in U`$ with $`w-H\subseteq X`$. The same condition characterizes existence of the basis alone.
 
-OpenAI Codex developed the simultaneous construction and wrote the proof. Separate OpenAI Codex reviews examined the underlying partition argument and its sources. This is a written existence proof without formal verification or external refereeing.
+OpenAI Codex developed the simultaneous construction and wrote the proof. Separate OpenAI Codex reviews examined the underlying partition argument and its sources. The existence theorem is [proved in Lean](FORMALIZATION.md). There has been no external refereeing.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/PROOF.md>
 - Mathematical review and the shorter argument for the basis alone · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-nathanson-squarefree-partitions) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-nathanson-squarefree-partitions) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

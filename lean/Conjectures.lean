@@ -2698,3 +2698,4 @@ import Conjectures.ErdosThresholdSubgraphs
 import Conjectures.ErdosTriangleDegreeTriples
 import Conjectures.GyarfasSarkozyEqualMatchings
 import Conjectures.ErdosLoxtonChainSums
+import Conjectures.ErdosNathansonSquarefreePartitions
