@@ -5,7 +5,7 @@
 For a convex body $`K\subset\mathbb R^d`$ (compact, convex, with interior points) and $`0<\lambda\le1`$ let $`N_\lambda(K)`$ be the least number of translates of $`\lambda K`$ whose union contains $`K`$. The *covering index* of Bezdek and Khan is
 
 ```math
-\operatorname{coin}(K)=\inf_{0<\lambda\le1/2}\frac{N_\lambda(K)}{1-\lambda}.
+\mathop{\mathrm{coin}}(K)=\inf_{0<\lambda\le1/2}\frac{N_\lambda(K)}{1-\lambda}.
 ```
 
 It is invariant under invertible affine maps. A translate of $`\lambda K`$ lies in a translate of $`\lambda'K`$ if $`\lambda\le\lambda'`$, so $`N_\lambda(K)`$ does not increase with $`\lambda`$. Write $`B^d`$ for the Euclidean unit ball, $`D=B^2`$, and $`Q^m=[-1,1]^m`$, where $`Q^0`$ is a point. For $`0<s<1/21`$ put
@@ -17,14 +17,14 @@ K_s=\{x\in\mathbb R^3:\ x_1+x_2+x_3=0,\ -1-s\le x_i\le1-s\}.
 
 These are planar convex bodies in the plane $`E=\{x_1+x_2+x_3=0\}`$. $`H`$ is an affine regular hexagon, the central section of the cube $`Q^3`$, and $`K_s`$ is a translate of the parallel section $`Q^3\cap\{x_1+x_2+x_3=3s\}`$.
 
-**Theorem 1.** Let $`d\ge2`$, $`m=d-2`$ and $`0<s<1/21`$. Then $`\operatorname{coin}(H\times Q^m)\le12\cdot2^m`$, but $`\operatorname{coin}(K_s\times Q^m)\ge\frac{49}4\cdot2^m`$. Consequently:
+**Theorem 1.** Let $`d\ge2`$, $`m=d-2`$ and $`0<s<1/21`$. Then $`\mathop{\mathrm{coin}}(H\times Q^m)\le12\cdot2^m`$, but $`\mathop{\mathrm{coin}}(K_s\times Q^m)\ge\frac{49}4\cdot2^m`$. Consequently:
 
-1. $`\operatorname{coin}`$ is not upper semicontinuous on the space of $`d`$-dimensional convex bodies, for every $`d\ge2`$.
-2. For every $`d\ge2`$ there are $`d`$-dimensional convex bodies $`K_1,K_2`$ with $`\operatorname{coin}(K_1+K_2)<\min\{\operatorname{coin}(K_1),\operatorname{coin}(K_2)\}`$. One can take $`K_2=-K_1`$, so $`\operatorname{coin}(K)\le\operatorname{coin}(K-K)`$ is false in general as well. The same holds for every number $`n\ge2`$ of summands.
+1. $`\mathop{\mathrm{coin}}`$ is not upper semicontinuous on the space of $`d`$-dimensional convex bodies, for every $`d\ge2`$.
+2. For every $`d\ge2`$ there are $`d`$-dimensional convex bodies $`K_1,K_2`$ with $`\mathop{\mathrm{coin}}(K_1+K_2)<\min\{\mathop{\mathrm{coin}}(K_1),\mathop{\mathrm{coin}}(K_2)\}`$. One can take $`K_2=-K_1`$, so $`\mathop{\mathrm{coin}}(K)\le\mathop{\mathrm{coin}}(K-K)`$ is false in general as well. The same holds for every number $`n\ge2`$ of summands.
 
-**Theorem 2.** For $`k\ge2`$ we have $`\operatorname{coin}(D^k)=2\cdot7^k`$ and $`\operatorname{coin}(D^k\times[-1,1])=4\cdot7^k`$. For every $`d\ge26`$ the ball does not maximize the covering index: $`\operatorname{coin}(B^d)<\operatorname{coin}(D^{d/2})`$ for even $`d`$ and $`\operatorname{coin}(B^d)<\operatorname{coin}(D^{(d-1)/2}\times[-1,1])`$ for odd $`d`$. The quotient of the two sides grows at least like $`(\sqrt7/2-o(1))^d`$.
+**Theorem 2.** For $`k\ge2`$ we have $`\mathop{\mathrm{coin}}(D^k)=2\cdot7^k`$ and $`\mathop{\mathrm{coin}}(D^k\times[-1,1])=4\cdot7^k`$. For every $`d\ge26`$ the ball does not maximize the covering index: $`\mathop{\mathrm{coin}}(B^d)<\mathop{\mathrm{coin}}(D^{d/2})`$ for even $`d`$ and $`\mathop{\mathrm{coin}}(B^d)<\mathop{\mathrm{coin}}(D^{(d-1)/2}\times[-1,1])`$ for odd $`d`$. The quotient of the two sides grows at least like $`(\sqrt7/2-o(1))^d`$.
 
-Part 1 of Theorem 1 answers Problem 1 of Bezdek and Khan. Part 2 refutes both inequalities in their Problem 2, the one with the maximum and the weaker one with the minimum. Theorem 2 refutes the inequality $`\operatorname{coin}(K)\le\operatorname{coin}(B^d)`$ of their Problem 3. It holds for $`d=2`$ by their work. For $`3\le d\le25`$ this text decides nothing.
+Part 1 of Theorem 1 answers Problem 1 of Bezdek and Khan. Part 2 refutes both inequalities in their Problem 2, the one with the maximum and the weaker one with the minimum. Theorem 2 refutes the inequality $`\mathop{\mathrm{coin}}(K)\le\mathop{\mathrm{coin}}(B^d)`$ of their Problem 3. It holds for $`d=2`$ by their work. For $`3\le d\le25`$ this text decides nothing.
 
 ## 2. The hexagons
 
@@ -45,7 +45,7 @@ c_i-\lambda(1+s)\le x_i\le c_i+\lambda(1-s)\qquad(i=1,2,3).\tag{1}
 
 In particular **two points of one translate of $`\lambda K_s`$ differ by at most $`2\lambda`$ in every coordinate.**
 
-**Lemma 1.** $`N_{1/2}(H)\le6`$, so $`\operatorname{coin}(H)\le12`$.
+**Lemma 1.** $`N_{1/2}(H)\le6`$, so $`\mathop{\mathrm{coin}}(H)\le12`$.
 
 *Proof.* Let $`v`$ be one of the six vertices of $`H`$, the permutations of $`(1,-1,0)`$. The copy $`\frac12v+\frac12H`$ contains the centre $`0=\frac12v+\frac12(-v)`$ and, for each of the two neighbouring vertices $`w`$, the half edge from $`v=\frac12v+\frac12v`$ to $`\frac12v+\frac12w`$. So the six copies contain the whole boundary of $`H`$. Each is convex and contains $`0`$, so their union contains every segment from $`0`$ to the boundary, that is, $`H`$. ∎
 
@@ -88,7 +88,7 @@ Since $`0\in T`$, (1) gives $`c_1\le\frac12(1+s)`$. So $`1-3s\le\frac12+\frac52s
 
 $`T`$ cannot meet two edges that do not share a vertex: for $`A_i,A_j`$ and for $`A_i,B_i`$ coordinate $`i`$ differs by at least $`1+3s`$, and for $`B_i,B_j`$ it differs by at least $`(1-s)-2s=1-3s`$. Three edges are never pairwise adjacent, so $`T`$ meets one edge or two adjacent edges. If it meets one edge, it covers at most $`2\lambda`$ of it. Suppose it meets $`A_i`$ and $`B_j`$ and let $`l`$ be the third index. The common vertex has $`x_l=2s`$. On $`A_i`$ we have $`x_l\ge2s`$ and on $`B_j`$ we have $`x_l\le2s`$. So a point of $`A_i`$ at distance $`p`$ from the vertex has $`x_l=2s+p`$, and a point of $`B_j`$ at distance $`q`$ from it has $`x_l=2s-q`$. So $`p+q\le2\lambda`$ for all points of $`T`$ on these edges, and the covered length is at most $`2\lambda`$. ∎
 
-**Proposition 4.** $`\operatorname{coin}(K_s)\ge\frac{49}4`$ for $`0<s<1/21`$. More generally $`N_\lambda(K_s)\ge\frac{49}4(1-\lambda)`$ for all $`0<\lambda\le\frac12`$.
+**Proposition 4.** $`\mathop{\mathrm{coin}}(K_s)\ge\frac{49}4`$ for $`0<s<1/21`$. More generally $`N_\lambda(K_s)\ge\frac{49}4(1-\lambda)`$ for all $`0<\lambda\le\frac12`$.
 
 *Proof.* For $`\frac37\le\lambda\le\frac12`$ Lemma 2 and monotonicity give $`N_\lambda(K_s)\ge7=\frac{49}4\cdot\frac47\ge\frac{49}4(1-\lambda)`$. For $`\lambda\le\frac37`$ Lemma 3 gives $`N_\lambda(K_s)/(1-\lambda)\ge3/(\lambda(1-\lambda))\ge3/(\frac37\cdot\frac47)=\frac{49}4`$, because $`\lambda(1-\lambda)`$ increases on $`[0,\frac12]`$. ∎
 
@@ -96,11 +96,11 @@ $`T`$ cannot meet two edges that do not share a vertex: for $`A_i,A_j`$ and for 
 
 *Proof.* A translate of $`\lambda(K\times Q^m)`$ is a product $`T\times T'`$ with a translate $`T`$ of $`\lambda K`$ and a cube $`T'`$ of side $`2\lambda<2`$. So it meets $`K\times\{v\}`$ for at most one of the $`2^m`$ vertices $`v`$ of $`Q^m`$. Covering one set $`K\times\{v\}`$ takes at least $`N_\lambda(K)`$ translates. The second inequality follows by taking products of the translates in a covering of $`K`$ with the $`2^m`$ half-size cubes that tile $`Q^m`$. ∎
 
-**Proof of Theorem 1.** By Lemmas 1 and 5, $`\operatorname{coin}(H\times Q^m)\le2\cdot2^m\cdot6`$. By Proposition 4 and Lemma 5, $`\operatorname{coin}(K_s\times Q^m)\ge2^m\cdot\frac{49}4`$.
+**Proof of Theorem 1.** By Lemmas 1 and 5, $`\mathop{\mathrm{coin}}(H\times Q^m)\le2\cdot2^m\cdot6`$. By Proposition 4 and Lemma 5, $`\mathop{\mathrm{coin}}(K_s\times Q^m)\ge2^m\cdot\frac{49}4`$.
 
-For part 1 let $`s\to0`$. Then $`K_s\times Q^m\to H\times Q^m`$ in the Banach–Mazur distance, because $`(1-s)(H\times Q^m)\subset K_s\times Q^m\subset(1+s)(H\times Q^m)`$. But $`\limsup\operatorname{coin}(K_s\times Q^m)\ge\frac{49}4\cdot2^m>12\cdot2^m\ge\operatorname{coin}(H\times Q^m)`$.
+For part 1 let $`s\to0`$. Then $`K_s\times Q^m\to H\times Q^m`$ in the Banach–Mazur distance, because $`(1-s)(H\times Q^m)\subset K_s\times Q^m\subset(1+s)(H\times Q^m)`$. But $`\limsup\mathop{\mathrm{coin}}(K_s\times Q^m)\ge\frac{49}4\cdot2^m>12\cdot2^m\ge\mathop{\mathrm{coin}}(H\times Q^m)`$.
 
-For part 2 let $`K_1=K_s\times Q^m`$ and $`K_2=-K_1=(-K_s)\times Q^m`$. The index is affine invariant, so both have covering index at least $`\frac{49}4\cdot2^m`$. The hexagon $`K_s`$ has the six outer normals of $`H`$, and in the directions $`x_i`$ and $`-x_i`$ its support numbers are $`1-s`$ and $`1+s`$. The Minkowski sum of two polygons with these outer normals has the same outer normals, and support numbers add, so $`K_s+(-K_s)=2H`$. So $`K_1+K_2=2(H\times Q^m)`$ and $`\operatorname{coin}(K_1+K_2)\le12\cdot2^m`$. For $`n>2`$ summands replace $`K_1`$ by $`n-1`$ copies of $`\frac1{n-1}K_1`$. ∎
+For part 2 let $`K_1=K_s\times Q^m`$ and $`K_2=-K_1=(-K_s)\times Q^m`$. The index is affine invariant, so both have covering index at least $`\frac{49}4\cdot2^m`$. The hexagon $`K_s`$ has the six outer normals of $`H`$, and in the directions $`x_i`$ and $`-x_i`$ its support numbers are $`1-s`$ and $`1+s`$. The Minkowski sum of two polygons with these outer normals has the same outer normals, and support numbers add, so $`K_s+(-K_s)=2H`$. So $`K_1+K_2=2(H\times Q^m)`$ and $`\mathop{\mathrm{coin}}(K_1+K_2)\le12\cdot2^m`$. For $`n>2`$ summands replace $`K_1`$ by $`n-1`$ copies of $`\frac1{n-1}K_1`$. ∎
 
 ## 3. Powers of the disc
 
@@ -114,7 +114,7 @@ N_\lambda(D^k\times[-1,1]^r)\ge2^r\Bigl(1+\frac{\pi}{\arcsin\lambda}\Bigr)^k .
 
 Let $`\nu`$ be the measure with mass $`1`$ at each of $`\pm1`$. An interval of length $`2\lambda<2`$ has $`\nu`$-measure at most $`1`$. A translate of $`\lambda(D^k\times[-1,1]^r)`$ is a product of discs of radius $`\lambda`$ and at most one such interval. So its measure under the product of $`k`$ copies of $`\mu`$ and $`r`$ copies of $`\nu`$ is at most $`1`$, while the measure of the whole body is the right-hand side. ∎
 
-**Proposition 7.** For $`k\ge2`$ and $`r\in\{0,1\}`$, $`\operatorname{coin}(D^k\times[-1,1]^r)=2^{r+1}\cdot7^k`$.
+**Proposition 7.** For $`k\ge2`$ and $`r\in\{0,1\}`$, $`\mathop{\mathrm{coin}}(D^k\times[-1,1]^r)=2^{r+1}\cdot7^k`$.
 
 *Proof.* The disc is covered by seven discs of radius $`\frac12`$: one at the centre and six with centres $`\frac{\sqrt3}2e^{ij\pi/3}`$. (This is also Lemma 8 below for $`d=2`$.) With products and with two half-size intervals, $`N_{1/2}\le2^r7^k`$, which gives "$`\le`$".
 
@@ -158,13 +158,13 @@ C\le1+\frac1{\Omega(\varphi)}\Bigl(1+\ln\frac{\Omega(\varphi)}{\Omega(\eta)}\Big
 **Proposition 11.** For $`d\ge26`$,
 
 ```math
-\operatorname{coin}(B^d)\le U(d):=4+1.576\cdot2^d\sqrt{2\pi(d+1)}\,\bigl(1+(d-1)\ln(2d-1)\bigr)<4\cdot7^{(d-1)/2}.
+\mathop{\mathrm{coin}}(B^d)\le U(d):=4+1.576\cdot2^d\sqrt{2\pi(d+1)}\,\bigl(1+(d-1)\ln(2d-1)\bigr)<4\cdot7^{(d-1)/2}.
 ```
 
 *Proof.* Take $`\eta=\frac\pi{12d}`$ in Lemma 9, so $`\varphi=(2d-1)\eta`$. By Lemmas 8, 9 and 10,
 
 ```math
-\operatorname{coin}(B^d)\le2N_{1/2}(B^d)\le4+2\,\frac{\sqrt{2\pi(d+1)}}{\sin^{d-1}\varphi}\bigl(1+(d-1)\ln(2d-1)\bigr).
+\mathop{\mathrm{coin}}(B^d)\le2N_{1/2}(B^d)\le4+2\,\frac{\sqrt{2\pi(d+1)}}{\sin^{d-1}\varphi}\bigl(1+(d-1)\ln(2d-1)\bigr).
 ```
 
 Here $`2\sin\varphi=\cos\eta-\sqrt3\sin\eta\ge1-y`$ with $`y=\sqrt3\eta+\frac12\eta^2`$. Now $`\sqrt3\,\pi/12<0.45346`$ and $`\frac12(\pi/12)^2/26<0.00133`$, so $`y<0.4548/d`$ for $`d\ge26`$. From $`-\ln(1-y)\le y/(1-y)`$,
@@ -183,10 +183,10 @@ For the second inequality at $`d=26`$: $`1.576\cdot2^{26}<1.0577\cdot10^8`$, $`\
 
 and $`2\cdot1.019\cdot1.051<2.2`$. ∎
 
-**Proof of Theorem 2.** The values are Proposition 7. For even $`d\ge26`$, $`\operatorname{coin}(D^{d/2})=2\cdot7^{d/2}=2\sqrt7\cdot7^{(d-1)/2}>4\cdot7^{(d-1)/2}`$. For odd $`d`$, $`\operatorname{coin}(D^{(d-1)/2}\times[-1,1])=4\cdot7^{(d-1)/2}`$. Both exceed $`\operatorname{coin}(B^d)`$ by Proposition 11, and $`U(d)=2^{d+o(d)}`$. ∎
+**Proof of Theorem 2.** The values are Proposition 7. For even $`d\ge26`$, $`\mathop{\mathrm{coin}}(D^{d/2})=2\cdot7^{d/2}=2\sqrt7\cdot7^{(d-1)/2}>4\cdot7^{(d-1)/2}`$. For odd $`d`$, $`\mathop{\mathrm{coin}}(D^{(d-1)/2}\times[-1,1])=4\cdot7^{(d-1)/2}`$. Both exceed $`\mathop{\mathrm{coin}}(B^d)`$ by Proposition 11, and $`U(d)=2^{d+o(d)}`$. ∎
 
 ## 5. Remarks
 
-- $`\operatorname{coin}(H)=12`$ exactly, by Bezdek and Khan. Only the upper bound is used here.
-- Part 2 of Theorem 1 uses two summands. Since $`K_2=-K_1`$, it also shows that a non-symmetric body can have a larger covering index than its difference body. So the reduction of the supremum of $`\operatorname{coin}`$ to symmetric bodies that Bezdek and Khan proposed cannot be obtained in this way.
+- $`\mathop{\mathrm{coin}}(H)=12`$ exactly, by Bezdek and Khan. Only the upper bound is used here.
+- Part 2 of Theorem 1 uses two summands. Since $`K_2=-K_1`$, it also shows that a non-symmetric body can have a larger covering index than its difference body. So the reduction of the supremum of $`\mathop{\mathrm{coin}}`$ to symmetric bodies that Bezdek and Khan proposed cannot be obtained in this way.
 - Problem 3 was motivated by the illumination number, because an affirmative answer would have given a bound $`2^{d+o(d)}`$. Theorem 2 closes this route. It says nothing against the illumination conjecture. A bound $`2^{d+o(d)}`$ for all convex bodies was proved by other means in arXiv:2609.23913.
