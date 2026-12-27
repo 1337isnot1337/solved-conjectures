@@ -846,6 +846,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | For every infinite abelian group $`G`$ and $`h\ge2`$, the typical order after one deletion is $`S_G(h)=2h-1`$. For every translatable semigroup $`T`$, $`2h-2\le S_T(h)\le2h-1`$ with the upper value attained at two and three. This answers the [asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9) uniformly. For finite deletions we compare typical and maximal orders, determine growth in both parameters separately and disprove universal strict inequality. We characterize regular deletions in monoids finitely generated modulo their units and detect translatability by comparing the growth rates in unbounded exponent. | Partial | [Reduction and lifts](results/grekos-group-orders/uniform.md) · [Prime-field construction](results/grekos-group-orders/sharp.md) · [Symmetric bases](results/grekos-group-orders/proof.md) · [Finite deletions](results/grekos-group-orders/sets.md) · [Bounded exponent](results/grekos-group-orders/bounded.md) · [Faces](results/grekos-group-orders/faces.md) · [Boundary construction](results/grekos-group-orders/boundary.md) · [Review](results/grekos-group-orders/REVIEW.md) · [Lean scope](results/grekos-group-orders/FORMALIZATION.md) |
 
+## Monochromatic initial sums
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Ivan–Leader–Zamboni on monochromatic initial sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/README.md) | [Question 5](https://arxiv.org/pdf/2010.09081v2#page=17) holds. For every fixed $`q\ge2`$, each set of positive upper Banach density contains every initial sum of one strictly increasing sequence with endpoint coefficients one and interior coefficients chosen independently from $`\{1,q\}`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/AUDIT.md) |
+
 ## Stability for sumsets of positive density
 
 | Result | Scope | Lean status | Evidence |
