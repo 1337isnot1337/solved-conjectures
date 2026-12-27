@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Triangles stabbed by a flat of codimension two
+
+Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) the largest share of triangles that a $`(d-2)`$-flat can always meet. For every set of $`n`$ points in $`\mathbb R^d`$ some $`(d-2)`$-flat meets at least $`\frac1{24}\bigl(1-(2d-1)^{-2}\bigr)n^3-O(n^2)`$ of the triangles, by a [theorem](https://arxiv.org/abs/0804.4464) of Bukh, Matoušek and Nivasch from 2010. They suspected that this is sharp. It was known for the plane and, with the help of [analytical software](https://arxiv.org/abs/2001.00782), for lines in space. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/PROOF.md) shows it in every dimension. For points whose coordinates grow extremely fast, a flat can distinguish only $`2d-1`$ groups of points.
+
 ## 27 December 2026 — Lean proof of the Hindman–Leader–Strauss answers
 
 A new Lean module proves [the sliding theorem and the two counterexamples](results/hindman-leader-strauss-consecutive-triples/FORMALIZATION.md).
