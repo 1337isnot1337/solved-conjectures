@@ -18313,7 +18313,12 @@ run_cmd do
     `TransitiveSpheres.girth_equality,
     `TransitiveSpheres.moser_bound,
     `TransitiveSpheres.product_decomp,
-    `TransitiveSpheres.cycle_power_case]
+    `TransitiveSpheres.cycle_power_case,
+    `HajnalSingularCardinalThreshold.sharp_ordinal_threshold,
+    `HajnalSingularCardinalThreshold.containment_of_two_power,
+    `HajnalSingularCardinalThreshold.containment_aleph_omega0,
+    `HajnalSingularCardinalThreshold.countable_cofinality_family,
+    `HajnalSingularCardinalThreshold.containment_of_power_aleph0]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

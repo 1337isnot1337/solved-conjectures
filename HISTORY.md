@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Partial Lean proof of the singular ordinal threshold
+
+A new Lean module proves [Theorems 1 and 2](results/hajnal-singular-cardinal-threshold/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the Seymour orientation classification
 
 A new Lean module proves the [classification of vertex-transitive Seymour orientations](results/transitive-spheres/FORMALIZATION.md).

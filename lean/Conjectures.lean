@@ -2717,3 +2717,4 @@ import Conjectures.AbdiSchwarczMfmcTest
 import Conjectures.AharoniBergerCyclePacking
 import Conjectures.Erdos1011Mycielskian
 import Conjectures.TransitiveSpheres
+import Conjectures.HajnalSingularCardinalThreshold
