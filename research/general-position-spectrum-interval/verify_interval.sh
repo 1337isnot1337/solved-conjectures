@@ -744,13 +744,18 @@ for module in "${modules[@]}"; do
         GPShortJoins|GPLongJoins|GPValueTwo) prefix=GPInterval.Two ;;
         *) prefix=GPInterval ;;
     esac
-    awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
+    awk -v ns="$prefix" '
+        /^namespace GPInterval\./ {ns=$2}
+        {sub(/^@\[simp\][[:space:]]+/, "")}
+        /^theorem / {print "#print axioms " ns "." $2}
+    ' "$module.lean" >> Audit.lean
 done
 test "${#modules[@]}" -eq 189
+grep -Fxq '#print axioms GPInterval.Rank.Pair.Top.mem_remaining' Audit.lean
 test "$(grep -c '^example ' Audit.lean)" -eq 89
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 599
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 600
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 599
-echo 'Checked 89 conclusions and 599 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 600
+echo 'Checked 89 conclusions and 600 axiom reports.'
 leanchecker -v "${modules[@]}"
