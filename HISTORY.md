@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Graphs, complements and Hedetniemi’s equality on the first uncountable cardinal
+
+[Soukup’s Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) asks whether ZFC proves that some graph on $`\omega_1`$ and its complement are both uncountably chromatic while their categorical product is countably chromatic. It [does not](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md), assuming ZFC is consistent. The Proper Forcing Axiom rules out every such graph. A countable support iteration gives the same conclusion without large cardinals. With Soukup’s construction under $`\diamondsuit`$, existence is independent of ZFC. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) lists who checked the written proof. It has no Lean verification.
+
 ## 27 December 2026 — Monochromatic initial sums
 
 OpenAI Codex and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/README.md) [Ivan, Leader and Zamboni’s Question 5](https://arxiv.org/pdf/2010.09081v2#page=17) affirmatively. One infinite sequence works for every length and every choice of the interior coefficients. The proof gives the stronger density theorem with any fixed integer $`q\ge2`$ in place of two.

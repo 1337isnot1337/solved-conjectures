@@ -2230,6 +2230,8 @@ Run `python3 results/off-diagonal-ramsey-order/check_smoothing.py`, `python3 res
 
 ## Soukup’s complementary graph products
 
+Compare [Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) with the [independence proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md). In Lemma 4, check separately the cuts inherited from the condition in the model and the new cuts, for low and for high pairs. In Lemma 8, check that mixed paths never repeat a vertex. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) gives the digests that were read. This proof uses no computation or Lean formalization. The commands below check the earlier partial results.
+
 Run `python3 results/soukup-complementary-graph-product/verify_components.py` to check the component description on all 65,536 labelled four-by-four bipartite relations. The [review](../results/soukup-complementary-graph-product/REVIEW.md) records the separate mathematical checks for the forcing and order arguments.
 
 Run `python3 results/soukup-complementary-graph-product/verify_boolean_orders.py` to exhaust the 16 symmetric Boolean truth tables obtained from three orders. The [independent review](../results/soukup-complementary-graph-product/BOOLEAN-ORDERS-REVIEW.md) covers the uncountable restriction and the sharp four-color bound.
