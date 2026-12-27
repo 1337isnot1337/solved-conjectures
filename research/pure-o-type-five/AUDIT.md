@@ -32,10 +32,13 @@ Two independent agent sessions, one running OpenAI Codex and one running Claude,
 
 ## Computer check
 
-The [program](check.py) draws random sets of two to five monomials of one degree between 3 and 26. It recomputes every count in the proof from the point sets, for all degrees and for each of the three variables in the role of $`z`$. These are the identity (2), both estimates in Lemma 3, and Lemma 4 wherever $`i\gt2m`$. It also tests unimodality. Three runs of 25 seconds covered 2,058 order ideals and 89,181 degree steps without a failure. The least ratio of the two sides in Lemma 4 was 1.48. The proof does not depend on these runs.
+This is a check on samples, not part of the proof. The [program](check.py) draws random sets of two to five monomials of one degree between 3 and 26. It recomputes every count in the proof from the point sets, for all degrees and for each of the three variables in the role of $`z`$. These are the identity (2), both estimates in Lemma 3, and Lemma 4 wherever $`i\gt2m`$. It also tests unimodality. Three runs of 30 seconds with seeds 1, 2 and 3 covered 4,752 sets of monomials and 206,280 degree steps. No check failed. The least ratio of the two sides in Lemma 4 was 1.38.
+
+The program rejects a time limit that is not finite and positive, fails if it completes no example, and does not rely on `assert`, so `python3 -O` changes nothing. `--control` gives it one wrong count and must exit with status 1. We ran it with and without `-O`.
 
 ```sh
-python3 -I -B check.py 25 1
+python3 -I -B check.py 30 1
+python3 -I -B check.py --control
 ```
 
 ## Search for an earlier answer
