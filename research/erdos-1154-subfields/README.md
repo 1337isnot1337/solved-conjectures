@@ -1,0 +1,15 @@
+# Erdős 1154 and small generating sets
+
+[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3108) · Research notes, 27 December 2026 · OpenAI Codex and Cinna Davis
+
+**Priority correction.** The [problem page](https://www.erdosproblems.com/1154) links a manuscript by Javi Lopez claiming a forcing model in which every subring of the reals has Hausdorff dimension zero or one. The [revised argument](https://github.com/Javilop/erdos-1154-hausdorff-dimension/blob/c9394da51188b0cb56bebd542ae438b6a211f92c/paper.tex) predates these notes. Together with [Mauldin under CH](https://doi.org/10.1017/S0305004116000207), it would imply independence for both the subring and subfield questions. See the [correction on the issue](https://github.com/1337isnot1337/solved-conjectures/issues/3108#issuecomment-8113035688). These notes do not verify the forcing argument or claim a resolution of either question.
+
+## What the three notes prove
+
+* [Transfer from a prescribed set](https://github.com/1337isnot1337/solved-conjectures/blob/b7b5b76c0034271bcd692814c9b3cf0e3774e5f2/research/erdos-1154-subfields/field.md) works in ZFC. For an infinite subset of the unit interval of size at most $`\operatorname{cov}(\mathcal M)`$ and dimension below one, there is a generating set mapping bijectively and Lipschitzly onto it. The field and the original set have equal cardinalities and dimensions.
+* [Predicting coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/53ef174e17aa7ba7a44de1a879724862d9422326/research/erdos-1154-subfields/gauge.md) uses a fixed gauge $`g(2^{-m})=1/\log_2(m+2)`$. Let $`\lambda`$ be the least size of a subset of Cantor space of positive Hausdorff $`g`$-measure. Assume there is a set of size $`\lambda`$ and Hausdorff dimension one. This gives subfields of all dimensions. The assumption follows from $`\operatorname{cov}(\mathcal M)=\mathfrak c`$ and also applies when the continuum is larger than the size of the witnessing set.
+* [Elementary chains](https://github.com/1337isnot1337/solved-conjectures/blob/6d5c4a92eca8d627d198c22b77bf0b18279bf45d/research/erdos-1154-subfields/chain.md) uses the same gauge hypothesis. For any fixed countable-language o-minimal expansion of the ordered real field the positive levels can be taken to be elementary substructures of size $`\lambda`$ forming a strictly increasing left-continuous chain. The construction follows [Yu's use of definable closure and reserves](https://doi.org/10.5281/zenodo.24730994).
+
+In particular, if the Lopez model has the asserted properties, then in that model the least size for positive Hausdorff $`g`$-measure is strictly below the least size of a positive-dimensional set, by the second note and [Goto, Section 2](https://arxiv.org/abs/2611.29506v1). Since the reported continuum there is $`\aleph_2`$, the two cardinals would be $`\aleph_1`$ and $`\aleph_2`$ respectively. This is a conditional implication only.
+
+The standalone statements and internal proof reviews are preserved here for work on the sufficient conditions. The catalogue and full-solution count are unchanged.
