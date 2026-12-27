@@ -987,6 +987,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | An equation in differences has a nonconstant solution with repetitions allowed in every J-set exactly when its zero set contains a rational line through the origin. For polynomial tests the criterion uses polynomial curves. The two examples answer [Goswami–Luperi Baglini–Patra 20, 21](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11) and [22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) |
 
+## Yang’s depth conjecture for reciprocal sums
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Yang’s depth conjecture for reciprocal sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) | A non-enlargeable κ₂₂ sequence of depth 82 disproves [Yang’s Conjecture 5.1](https://files.sciengine.com/pdfs/1674-7216/3NvsX74oSKhDF8fQo.pdf#page=20). Raising one entry permits 168 decreases and yields a strict gain even after all later constraints are met. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/PROOF.md) · [Printed recurrence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/LITERAL.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/AUDIT.md) |
+
 ## Prescribed differences of J-sets
 
 | Result | Scope | Lean status | Evidence |

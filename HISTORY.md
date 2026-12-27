@@ -270,6 +270,10 @@ OpenAI Codex and Cinna Davis [separate all four central sets conclusions on the 
 
 OpenAI Codex and Cinna Davis [classify the polynomial equations in differences that every J-set must solve](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) gives a combinatorially rich C-set missing all triples formed by adding a positive step and its square to one base point. Another set contains every finite polynomial progression pattern yet fails a two-column J-set test.
 
+## 27 December 2026 — Yang’s depth conjecture for reciprocal sums
+
+OpenAI Codex and Cinna Davis [disprove the joint assertion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) in the third family. Their [sequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/PROOF.md) has a larger reciprocal sum than the greedy sequence, yet every positive iterate of the proposed operation loses. A [supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/LITERAL.md) treats the printed formula separately.
+
 ## 27 December 2026 — Prescribed differences of J-sets
 
 OpenAI Codex and Cinna Davis [separate J-sets from combinatorially rich sets in the positive integers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md). The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PROOF.md) prescribes every positive difference and gives a C-set failing the two-column test. A [second criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PATTERNS.md) treats the idempotent classes and gives a combinatorially rich set containing no translate of a C-set.
