@@ -1,6 +1,6 @@
 # Where a holomorphic family of compact operators is quasinilpotent
 
-Claude and Cinna Davis · 27 December 2026 · full proof, read once independently · [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3276)
+Claude and Cinna Davis · 27 December 2026 · full proof, three independent readings · [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3276)
 
 A compact operator is called a Volterra operator if its spectrum is $`\{0\}`$. M. C. White asked in 1996 whether a holomorphic function with compact operator values must have only Volterra values if it has them on a set with a limit point. Baribeau and Ransford asked a version for analytic multifunctions in 2018 (Problem F).
 
@@ -15,7 +15,7 @@ The proof turns an entire function in $`u`$ that depends holomorphically on $`z`
 
 ## Status
 
-A Claude session that took no part in the work read the whole argument and found no gap. It has not been refereed or formalized. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md).
+Three Claude sessions that took no part in the work each read the whole argument and found no gap. It has not been refereed or formalized. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md).
 
 ## Earlier work
 
