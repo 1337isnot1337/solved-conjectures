@@ -2,6 +2,12 @@
 
 **Open.** [Issue 1390](https://github.com/1337isnot1337/solved-conjectures/issues/1390) tracks the five-vertex case. Let $`H_5`$ be $`K_4`$ with one edge subdivided once. Is $`R(H_5,H)=O(m)`$ for every $`m`$-edge graph $`H`$ without isolated vertices? Here $`R`$ is the ordinary two-colour Ramsey number.
 
+## Neighborhoods of high chromatic number, 27 December 2026
+
+Fix $`g\ge4`$ and $`0<\theta<1`$. There are arbitrarily large regular $`H_5`$-free graphs on $`n`$ vertices with degree $`D\sim n^\theta`$ in which every neighborhood has girth greater than $`g`$ and independence number at most $`D n^{-\epsilon}`$ for some $`\epsilon>0`$. The [first construction](https://github.com/1337isnot1337/solved-conjectures/blob/0747e1c95eb1cc799bec3f2a964878945030beb6/research/erdos-567-ramsey-subdivision/neighborhoods.md) uses words of reflections and a random graph cover. The [regular construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-567-ramsey-subdivision/dense-neighborhoods.md) places copies on lines so that every triangle lies on one line.
+
+This rules out finding an independent set comparable to the maximum degree in one neighborhood, even after first restricting to a sufficiently large induced subgraph. The examples themselves have independence number $`(1+o(1))n^{1-1/C}`$ for a fixed $`C>2`$ depending on $`\theta`$. They leave the global Ramsey bound open. Written research by OpenAI Codex in Cinna Davis's session. No formal verification.
+
 ## Extending the blue embedding, 12 December 2026
 
 The [correspondence-colouring note](correspondence.md) checks a proposed replacement for the greedy extension. Even for a single remaining edge, one candidate image can forbid two images at the opposite end, violating the matching hypothesis. The note gives sufficient extra conditions for that method and explains why the degree split does not supply them. No new Ramsey bound is claimed.
