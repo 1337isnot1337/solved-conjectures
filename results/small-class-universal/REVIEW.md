@@ -19,7 +19,7 @@ An OpenAI Codex session that took no part in the work read the [research version
 - The sets in the Baire argument are closed, and the whole collection lies in one ball of the host.
 - The three cases for balls outside the first copies are complete, and the final inequality holds from $`r=24`$ on.
 
-The same session then read the remarks on several hosts and on Petrunin’s weaker maps (Git blob `3a10c592c2f745aa9617a11179a9516c4a58123c`), compared them with Petrunin’s Theorem 15, and found no gap. Two sentences were changed afterwards at its suggestion. The second convention after the corollary now names the bound $`\exp(O(2^r))`$ directly, and Lemma 4 says that $`D`$ is an integer.
+The same session then read the remarks on several hosts and on Petrunin’s weaker maps in a [later version](https://github.com/1337isnot1337/solved-conjectures/blob/ac4b435a7b65975503d237783363cc4c9cac9d24/research/small-class-universal/PROOF.md) (Git blob `3a10c592c2f745aa9617a11179a9516c4a58123c`), compared them with Petrunin’s Theorem 15, and found no gap. Two sentences were changed afterwards at its suggestion. The second convention after the corollary now names the bound $`\exp(O(2^r))`$ directly, and Lemma 4 says that $`D`$ is an integer.
 
 The authors also ran a [small numerical check](https://github.com/1337isnot1337/solved-conjectures/blob/b20b6a9608e2ffed2c9c6f21794c6dd80dc06610/research/small-class-universal/check.py) of the switching step in Lemma 3 and of the ball count for two radii. The proof does not depend on it.
 
