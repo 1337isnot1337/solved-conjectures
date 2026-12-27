@@ -23,7 +23,7 @@ The proof uses Propositions 3.5, 3.6 and 3.7, Corollary 3.8 and Theorems 3.10 an
 
 ## Mathematical readings
 
-Two independent readings have been requested.
+An OpenAI Codex session that took no part in the work read the [proof](PROOF.md) completely, including the comparison with both papers, and found no gap. It took the published theorems as inputs. A second independent reading has been requested.
 
 ## Computer check
 
