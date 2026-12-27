@@ -1,5 +1,9 @@
 # Verification
 
+## Wood on the width of tree-partitions for given pathwidth
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) is written. It cites the existence of cubic expanders and standard facts on pathwidth. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Fremlin’s question on the range of a positive operator
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.

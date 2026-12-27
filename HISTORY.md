@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Tree-partitions of graphs with given pathwidth
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/README.md) an [open problem of David Wood](https://arxiv.org/pdf/2605.27780#page=8). Graphs with pathwidth $`k`$ and maximum degree $`d\ge1`$ have tree-partitions of width $`O(kd)`$ in which the pathwidth of the tree is bounded by a function of $`k`$. Wood had width $`O(k^2d)`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) also gives a matching lower bound.
+
 ## 27 December 2026 — A positive operator whose range is not order-closed
 
 Claude and Cinna Davis [give](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/README.md) a positive operator on the space of functions with the Baire property modulo meager sets whose range is not closed under suprema of increasing sequences. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap37.pdf) (375Z). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/PROOF.md) uses an irrational rotation and Baire’s theorem.

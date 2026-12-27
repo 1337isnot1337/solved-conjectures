@@ -386,6 +386,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Wood on the width of tree-partitions for given pathwidth": "tree-partitions-pathwidth",
     "Fremlin’s question on the range of a positive operator": "positive-operator-range-not-order-closed",
     "Fremlin’s question on Rothberger’s property and the Sorgenfrey line": "rothberger-property-sorgenfrey",
     "Fremlin’s question on liftings that respect coordinates": "liftings-respect-coordinates",

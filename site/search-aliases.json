@@ -1,4 +1,5 @@
 {
+  "tree-partitions-pathwidth": ["David Wood", "Tree-partitions of graphs with given pathwidth", "tree-partition", "tree-partition-width", "pathwidth", "maximum degree", "path-decomposition", "Ding Oporowski", "quotient tree", "2605.27780"],
   "positive-operator-range-not-order-closed": ["Fremlin", "375Z", "Measure Theory", "positive operator", "order-closed", "order-closed range", "regular open algebra", "Baire property", "Baire category", "irrational rotation", "coboundary", "L0"],
   "rothberger-property-sorgenfrey": ["Fremlin", "534Z", "Measure Theory", "Rothberger", "Rothberger property", "strong measure zero", "Sorgenfrey line", "right half-open topology", "Borel conjecture", "irrational numbers", "continued fractions", "Martin's axiom"],
   "liftings-respect-coordinates": ["Fremlin", "Problem EU", "346Z", "Measure Theory", "lifting", "lifting theorem", "lower density", "respects coordinates", "product measure", "consistent lifting", "Maharam", "ultrafilter", "biased coin"],
