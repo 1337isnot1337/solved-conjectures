@@ -1,6 +1,6 @@
 # Berge's strong path partition conjecture
 
-**Partial research.** An acyclic comparison proves the conjecture for compositions of traceable digraphs whose quotient has symmetric strongly connected components. It also gives a criterion for a specified optimal partition in a more general composition. The unrestricted conjecture remains open. [Issue #344](https://github.com/1337isnot1337/solved-conjectures/issues/344)
+**Partial research.** An acyclic comparison proves the conjecture for compositions of traceable digraphs whose quotient has symmetric strongly connected components. It also gives a criterion for a specified optimal partition in a more general composition. A [second partial theorem](NO-SHORT-LINKS.md) (27 December 2026) proves it for every optimal partition without a directed path that leaves the long paths, runs through short paths and returns to a long path. The unrestricted conjecture remains open. [Issue #344](https://github.com/1337isnot1337/solved-conjectures/issues/344)
 
 ## Statement and source check
 
