@@ -157,6 +157,9 @@ class StatusChecks(unittest.TestCase):
                 ('erdos-357-distinct-consecutive-sums', 'partial', 'power-prefix.md'),
                 ('erdos-general-position-pinned-distances', 'full', 'LOCAL-AXES.md'),
                 ('erdos-local-transversals', 'partial', 'fixed-seven/INTEGRAL.md'),
+                ('green-12-abelian-mobius-ladder', 'partial', 'ORDERINGS.md'),
+                ('green-12-abelian-mobius-ladder', 'partial', 'DISTINCT.md'),
+                ('green-12-abelian-mobius-ladder', 'partial', 'MOMENT.md'),
                 ('moore-fixed-radius', 'full', 'diameter-three/SEQUENCES-AUDIT.md'),
             ):
                 b.result_map[slug] = Result(slug, 'Example', 'Math', parent, 'Summary')
