@@ -436,6 +436,7 @@ STATUS_LABEL_SLUGS = {
     "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
+    "Barnea, Ershov and Weigel on commensurators of just infinite groups": "just-infinite-commensurator-types",
     "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",
     "Caprace and Monod on topologically simple elementary groups": "simple-elementary-groups-rank",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",

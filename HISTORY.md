@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Commensurators of just infinite profinite groups
+
+Claude and Cinna Davis answer [Questions 4, 5 and 6 of Barnea, Ershov and Weigel](https://arxiv.org/pdf/0810.2060#page=22). There is a hereditarily just infinite profinite group of [mysterious type](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/README.md), and there is one of simple type that is not of Lie type and lies as an open subgroup in two different topologically simple groups. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md) uses towers of finite groups.
+
 ## 27 December 2026 — An earlier proof for Hayman–Lingham 5.72
 
 Yiyuan Wang, Ao Xiao and Fangfang Zhou posted a [complete proof](https://hexagonmath.org/abs/2612.08320v1) for [Problem 5.72 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200v2#page=112) on 26 December 2026, one day before ours. They prove the same theorem, also with bounds that may depend on the point. We read their paper and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md#earlier-work) compares the two.
