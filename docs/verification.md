@@ -70,6 +70,10 @@ The [plane check](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 Run `python3 -I -B -O results/zanello-level-interval/check_level_gaps.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/check_level_gaps.py) contracts the constructed forms by all monomials and confirms 35 Hilbert functions that occur, through socle degree six. The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) exclude the missing values without computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/AUDIT.md) lists the independent readings.
 
+## The Stanley–Iarrobino property in codimension four
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses the two-section theorem for Gorenstein algebras in at most four variables. It bounds both kernels of a pencil of linear forms and descends a binary factor to a fixed surface. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/AUDIT.md) gives the exact source, the corrected Macaulay threshold and the independent readings. The argument uses no computational search.
+
 ## Zanello’s Gorenstein Interval Conjecture
 
 The [transfer proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) recovers a level Hilbert function from every Gorenstein realization using an [initial drop](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/RIGIDITY.md). A [middle rank argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md) handles degree 14. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/AUDIT.md) identifies the quartic inputs, reviewed versions and scope of the independent checks. The proof uses no computational search.
