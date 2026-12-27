@@ -176,6 +176,10 @@ Claude and Cinna Davis answer [White’s question](https://github.com/1337isnot1
 
 Claude and Cinna Davis answer [the question of Ortel and Schneider](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) from [Mathematica Scandinavica 1985](https://journals.msp.org/mscand/article/download/1527/1526). The limits of a power series along almost all radii can be prescribed arbitrarily, even if its coefficients tend to zero. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/PROOF.md) gives coefficients in $`\ell^p`$ for all $`p>2`$, which is sharp.
 
+## 27 December 2026 — Continuous rigid functions of several variables
+
+Claude and Cinna Davis [classify](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rigid-functions/README.md) the continuous functions of $`n`$ variables whose graph stays congruent to itself under every vertical stretching, and show that for horizontal stretchings only the affine functions remain. This answers [Problem 1.5 and Question 7.5](https://arxiv.org/abs/1109.4951) and [Question 6.3](https://arxiv.org/abs/1109.4933) of Balka and Elekes, who settled two variables. From three variables on there are new functions that combine an exponential with a rotation.
+
 ## 27 December 2026 — Bodies with symmetric projections
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) that a convex body is a ball if all its projections to subspaces of a fixed dimension $`j\ge3`$ are completely symmetric up to translation. This answers [Question 1.1 of Myroshnychenko, Ryabogin and Saroglou](https://arxiv.org/abs/2609.27192v1), who gave counterexamples for $`j=2`$, and [their question from 2016](https://arxiv.org/abs/1611.09443). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) follows the maximum points of the support function on each equator. They would have to form a moving regular simplex, which is possible only for a triangle.
