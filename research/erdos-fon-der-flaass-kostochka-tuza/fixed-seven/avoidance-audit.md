@@ -1,4 +1,4 @@
-# Source and review of the thirteen-fifteenths bound
+# Source and review of the six-sevenths bound
 
 27 December 2026, OpenAI Codex and Cinna Davis. Tracking issue <https://github.com/1337isnot1337/solved-conjectures/issues/786>.
 
@@ -6,9 +6,9 @@
 
 For part (i) of <https://www.erdosproblems.com/644> the family consists of arbitrary sets of a common size $`k`$. For every seven members there must be a pair of points meeting all seven. Does a global transversal of size at most $`(3/4+o(1))k`$ always exist? The lower constant comes from complete families. This question is the first unresolved fixed sample in the sequence starting at three. The authors determined the values through six. The existence of a limit for every fixed sample is the separate part (ii).
 
-The new theorem proves $`\tau\le13k/15+6`$ without additional structure on the family. It improves the leading constant in the 1999 upper bound. This is a partial result. Complete families show that the leading constant cannot be less than $`3/4`$. The question of achieving that value remains open here.
+The new theorem proves $`\tau\le6k/7+6`$ without additional structure on the family. It improves the leading constant in the 1999 upper bound. This is a partial result. Complete families show that the leading constant cannot be less than $`3/4`$. The question of achieving that value remains open here.
 
-Starting with a triple having empty intersection, four requests for sets avoiding specified points give restrictions on pairs of edges. We iterate the restrictions to obtain two excluded intervals of pairwise intersection sizes. Applying those intervals to a fourth edge makes the final three requests possible even if one of the required pairs of regions is too large to fit into a single request.
+Starting with a triple having empty intersection, four requests for sets avoiding specified points give restrictions on pairs of edges. We iterate the restrictions to obtain one excluded interval from two sevenths through three sevenths of a member. Applying that exclusion to a fourth edge makes the final three requests possible even if one of the required pairs of regions is too large to fit into a single request.
 
 ## Sources and prior work
 
@@ -19,8 +19,6 @@ Starting with a triple having empty intersection, four requests for sets avoidin
 
 ## Verification
 
-The proof is a written argument requiring no computation. In an earlier draft two independent Codex readers found an incorrect use of the Fano plane. Its list of seven triples had repeated pairs and admitted a two-coloring. The current proof eliminates this argument entirely. The second fixed arrangement in (1) was suggested by OpenAI Codex session 26 in that review. Exploring fractional assignments to four requests also helped find useful patterns. No completeness or output of that exploration is assumed.
+The argument uses no computational result. An early approach using a proposed list of lines of the Fano plane was rejected during review and discarded. OpenAI Codex session 26 suggested the second arrangement during that review. The two arrangements, and the idea of using the pair restrictions again after choosing a fourth member, gave the [earlier result with leading constant thirteen fifteenths](https://github.com/1337isnot1337/solved-conjectures/commit/f09262a3e477f75b38c26f5402e87cda431bb814). The current proof strengthens the excluded interval by controlling one intersection at the fourth choice, and uses the smallest intersection above the interval in the dense case. It also uses a different split when the first large intersection exceeds half a member.
 
-The revised manuscript has Git blob 7eddb2b393f558b5b426bbb1ce33bcf6d7329639. On 27 December 2026 the session 26 reader checked both arrangements, the three interval exclusions, the choice of a maximal small intersection, all remaining capacities including the transfer of $`q`$, coverage of each kind of surviving pair and the rounding argument. No gap was found. In particular, in case II the two-request total is strictly below 51 when $`h>0`$ and strictly below 48 otherwise, and the length across all three requests is less than 76 when all of $`C_0`$ must be included.
-
-An independent OpenAI Codex session 09 also read the complete revised proof at that blob. The reader checked the pair coverage, endpoints of the excluded intervals, small-intersection case, the two branches in case I and all capacities in case II including the extra single region. The reader confirmed that the earlier Fano step is no longer used and found no mathematical gap. Both readings were of the written proof.
+Independent OpenAI Codex readers in sessions 09 and 26 checked the complete manuscript, Git blob a69dcdd6c4a3a57921fcd95d1f46f95880ff1983, on 27 December 2026. Neither found a gap. In particular they checked both fixed arrangements, the exclusions with endpoints, the feedback from the triple $`A,C,D`$, all the final capacities and coverage of $`DX`$ with the opposite set, the selection of the smallest $`u`$ and the strict inequality $`r<u`$, the transfer of $`q`$ for $`P\le6`$, the split of both regions in the last case, and the cuts used for rounding. These are readings of the written proof.
