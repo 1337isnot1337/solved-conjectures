@@ -128,7 +128,7 @@ For $`v\in H`$ there are always at least $`ak`$ colors available after checking 
 
 Suppose $`v\in U`$. By (3) at least $`\sigma k`$ colors remain after checking its pairs with fixed positions and with $`U`$. We must account for its neighbors in $`R\cap H`$, in the presence of all larger-edge constraints. Write $`Q=R\setminus\{v\}`$. For each $`w\in Q\cap H`$ let $`q_w`$ be the number of possible colors there with the rest of $`Q`$ held fixed. Under the uniform proper assignment on $`Q`$,
 ```math
- \Pr(q_w<ak/2)\le \lambda/\rho .
+ \Pr(q_w\lt ak/2)\le \lambda/\rho .
  \tag{5}
 ```
 To see this, first sample uniformly on $`Q\setminus\{w\}`$. For $`q_w\lt ak/2`$ at least $`ak/2`$ colors must be forbidden by larger edges. The expectation bound just proved applies here too, so the fraction of these assignments is at most $`2\lambda/a`$. Each contributes fewer than $`ak/2`$ extensions, whereas the average is at least $`\rho k`$ by induction. This proves (5).
