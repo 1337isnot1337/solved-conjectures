@@ -224,6 +224,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Two Prove2Me ports of Lean proofs by Jaaaayden
+
+Prove2Me verified [two submissions by @garyholm](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) for matrix-ring recognition and the exact leading term in the Bóna–Pantone length-five conjecture. Both reuse Lean proofs by Jaaaayden. The verification levels stay the same.
+
 ## 27 December 2026 — Four Prove2Me goal proofs
 
 [@Nickrobbins95](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) formalized the upper-tail theorem for restricted two-stamp bases with three supporting lemmas. The [four goal records](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) also identify three proofs by Jaaaayden that @garyholm submitted under the platform theorem name. Verification levels are unchanged.
