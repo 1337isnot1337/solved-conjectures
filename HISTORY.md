@@ -2,7 +2,7 @@
 
 ## 27 December 2026 — Thin partitions for permutation groups
 
-Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) that an example asked for by [Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=16) cannot be found in ZFC. It would be a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose space is 2-thin but not a union of finitely many thin subsets. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) combines Martin’s axiom with Kőnig’s edge colouring theorem.
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) that ZFC, if consistent, does not prove the existence of an example asked for by [Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=16). It is a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose space is 2-thin but not a union of finitely many thin subsets. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) combines Martin’s axiom with Kőnig’s edge colouring theorem.
 
 ## 27 December 2026 — Thin subsets of groups
 
@@ -379,6 +379,10 @@ OpenAI Codex and Cinna Davis [characterize the finite rational matrices that pre
 ## 27 December 2026 — Matrix preimages of large sets
 
 OpenAI Codex and Cinna Davis [answer the rank question of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md). The pairs with $`x,y,x+y`$ in a given quasi-central set form a quasi-central set. This follows from a [classification for D-sets and quasi-central sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) covering all finite rational matrices. For [strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), an irrational rotation gives an obstruction for every dependence among distinct rows.
+
+## 27 December 2026 — Finch’s continuous convex maximization problem
+
+OpenAI Codex and Cinna Davis [bound the integral and disprove optimality of the proposed function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/README.md). The [improvement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/PROOF.md) uses three short intervals. A [common supporting line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/JUNCTIONS.md) explains why the continuous and discrete recursions agree at every junction and gives the missing entry in Finch’s table.
 
 ## 27 December 2026 — Four strictly different conclusions of the central sets theorem
 

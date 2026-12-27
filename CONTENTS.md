@@ -511,6 +511,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Hanani’s signed Cesàro sum problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/README.md) | Both alternatives fail at every interior exponent. In the full-support example positive integers $`a_n=o(n)`$ have exactly $`2\mathbb Z`$ as their attainable signed Cesàro sums, disproving the general 1961 conjecture as well. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hanani-signed-cesaro/REVIEW.md) · [Lean scope](results/erdos-hanani-signed-cesaro/FORMALIZATION.md) |
 
+## Finch’s continuous convex maximization problem
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Finch’s continuous convex maximization problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/README.md) | In [Finch’s continuous problem](https://arxiv.org/pdf/math/9912036#page=1) the integral is at most 4, and an explicit feasible change improves his proposed maximizer. The continuous and discrete functions agree at every point of nonanalyticity, giving the [conjectured infinitely many integer coincidences](https://arxiv.org/pdf/math/9912036#page=5). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/PROOF.md) · [Junctions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/JUNCTIONS.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/AUDIT.md) |
+
 ## Prescribing a dot product by a permutation
 
 | Result | Scope | Lean status | Evidence |
@@ -755,7 +761,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Banakh–Protasov on thin partitions for permutation groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) | [Problem 6.7](https://arxiv.org/pdf/2004.01979v5#page=16) of Banakh and Protasov has a negative answer. ZFC does not prove that there is a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose coarse space is 2-thin but not a union of finitely many thin subsets. Under Martin’s axiom for σ-linked posets, $`m`$ thin subsets suffice for every $`m`$-thin set. Such groups were known to exist under the continuum hypothesis. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/REVIEW.md) |
+| [Banakh–Protasov on thin partitions for permutation groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) | [Problem 6.7](https://arxiv.org/pdf/2004.01979v5#page=16) of Banakh and Protasov has a negative answer. If ZFC is consistent, it does not prove that there is a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose coarse space is 2-thin but not a union of finitely many thin subsets. Under Martin’s axiom for σ-linked posets and $`\kappa`$ dense sets, $`m`$ thin subsets suffice for every $`m`$-thin set of a permutation group of size at most $`\kappa`$. Such groups were known to exist under the continuum hypothesis. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/REVIEW.md) |
 
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 

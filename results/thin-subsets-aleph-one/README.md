@@ -10,7 +10,7 @@ A subset $`T`$ of a group is *$`n`$-thin* if for every finite set $`F`$ of group
 
 **What was known.**
 
-- The answer is yes for [countable groups](https://arxiv.org/abs/1308.1497) and for [abelian groups of cardinality $`\aleph_1`$](https://doi.org/10.4995/agt.2015.3584), both in papers of I. Protasov and S. Slobodianiuk.
+- The answer is yes for [countable groups](https://arxiv.org/abs/1308.1497) and for abelian groups of cardinality $`\aleph_1`$ ([Theorem 4.4](https://doi.org/10.4995/agt.2015.3584)), both in papers of I. Protasov and S. Slobodianiuk.
 - In every group of cardinality $`\aleph_1`$, $`n^2`$ thin sets are enough.
 - G. Bergman found a group of cardinality $`\aleph_2`$ with a 2-thin subset that is not a union of two thin sets.
 

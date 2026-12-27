@@ -4,7 +4,7 @@
 
 ## Who checked what
 
-Claude wrote the proof. Another Claude session, which had not worked on it, read the whole text with SHA-256 `74b0f4542692b918acb1d454a543ee36f1f58d29daad4d9fdffe52970273a78f` ([research copy](https://github.com/1337isnot1337/solved-conjectures/blob/8d8ac314b716f5e9bcda6618141393294575a01d/research/thin-subsets-aleph-one/PROOF.md)) and found no gap. The text published here is the text it read. It checked these points line by line.
+Claude wrote the proof. Another Claude session, which had not worked on it, read the whole text with SHA-256 `74b0f4542692b918acb1d454a543ee36f1f58d29daad4d9fdffe52970273a78f` ([research copy](https://github.com/1337isnot1337/solved-conjectures/blob/8d8ac314b716f5e9bcda6618141393294575a01d/research/thin-subsets-aleph-one/PROOF.md)) and found no gap. The published text differs only in the line breaks of one displayed formula. It checked these points line by line.
 
 - The recursion in Lemma 2.1 and the free generators of the groups $`A_\eta`$ and $`B_\eta`$.
 - Both consequences of Britton's lemma, including the case of equal stable letters.

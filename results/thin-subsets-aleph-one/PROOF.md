@@ -62,10 +62,10 @@ The elements $`\pi_\xi(i)`$ are pairwise different. By (2.2) the sets $`\Pi`$ an
 **Proposition 3.2.** Let $`t\in G\setminus\{1\}`$. If $`t`$ is not one of the elements $`a_\xi^{\pm1},h_k^{\pm1},s_k^{\pm1},b_\eta^{\pm1}`$, then $`E_t`$ is finite. For these elements we have, up to finitely many points,
 ```math
 \begin{aligned}
-E_{a_\xi}&=\{\pi_\xi(2k):k\lt\omega\},& E_{a_\xi^{-1}}&=\{\pi_\xi(2k+1):k\lt\omega\},\\
-E_{h_k}&=\{\pi_\xi(2k+1):\xi\lt\omega_1\},& E_{h_k^{-1}}&=\{\pi_\xi(2k+2):\xi\lt\omega_1\},\\
-E_{s_k}&=\{y_{\xi\eta}:\varphi_\eta(\xi)=k\},& E_{s_k^{-1}}&=\{z_{\xi\eta}:\varphi_\eta(\xi)=k\},\\
-E_{b_\eta}&=\{u_{\xi\eta},v_{\xi\eta}:\xi\lt\eta\},& E_{b_\eta^{-1}}&=\{y_{\xi\eta},z_{\xi\eta}:\xi\lt\eta\}.
+E_{a_\xi}&=\{\pi_\xi(2k):k\lt\omega\},& E_{a_\xi^{-1}}&=\{\pi_\xi(2k+1):k\lt\omega\},
+\\ E_{h_k}&=\{\pi_\xi(2k+1):\xi\lt\omega_1\},& E_{h_k^{-1}}&=\{\pi_\xi(2k+2):\xi\lt\omega_1\},
+\\ E_{s_k}&=\{y_{\xi\eta}:\varphi_\eta(\xi)=k\},& E_{s_k^{-1}}&=\{z_{\xi\eta}:\varphi_\eta(\xi)=k\},
+\\ E_{b_\eta}&=\{u_{\xi\eta},v_{\xi\eta}:\xi\lt\eta\},& E_{b_\eta^{-1}}&=\{y_{\xi\eta},z_{\xi\eta}:\xi\lt\eta\}.
 \end{aligned}
 ```
 

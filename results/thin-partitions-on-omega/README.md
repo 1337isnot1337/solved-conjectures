@@ -6,7 +6,7 @@ A permutation group $`G`$ on $`\omega`$ makes $`\omega`$ a coarse space, in whic
 
 [Problem 6.7](https://arxiv.org/pdf/2004.01979v5#page=16) of T. Banakh and I. Protasov asks for an example in ZFC of a permutation group of cardinality $`\omega_1`$ whose space is 2-thin but not a union of finitely many thin subsets.
 
-**Answer.** There is no such example in ZFC. Assume Martin's axiom for σ-linked posets and $`\kappa`$ dense sets. Then every $`m`$-thin set for a permutation group of size at most $`\kappa`$ is a union of $`m`$ thin sets. This holds for $`\kappa=\omega_1`$ in some models of ZFC. So the existence of such a group is independent of ZFC.
+**Answer.** No. If ZFC is consistent, it does not prove that such a group exists. Assume Martin's axiom for σ-linked posets and $`\kappa`$ dense sets. Then every $`m`$-thin set for a permutation group of size at most $`\kappa`$ is a union of $`m`$ thin sets. This holds for $`\kappa=\omega_1`$ in some models of ZFC. In these models there is no such group. In others, such as models of the continuum hypothesis, there is one. So its existence is independent of ZFC.
 
 **What was known.** Theorem 6.3 of the source gives such a group of cardinality $`\mathfrak r`$, hence of cardinality $`\omega_1`$ if $`\mathfrak r=\omega_1`$. Under the continuum hypothesis there is also a [Lean proof by Deklan Webster](https://github.com/DRMacIver/topology-by-example/blob/cd2633004e8f/lean/TopologyByExample/OpenProblems/Resolved/TwoThinMatchingGroup.lean) from 20 December 2026. New here is that such a group need not exist.
 
