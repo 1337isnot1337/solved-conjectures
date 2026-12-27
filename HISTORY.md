@@ -20,6 +20,10 @@ A new Lean module proves the [oscillating partition of the squarefree integers](
 
 A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).
 
+## 27 December 2026 — Testing the max-flow min-cut property of ideal clutters
+
+The [half-rank theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/README.md) answers Abdi and Schwarcz’s constant-factor question. It reduces the cover value needed to detect a failure to at most half the ground-set size. The Conforti–Cornuéjols conjecture remains open.
+
 ## 27 December 2026 — Lean proof of the laced cups conjecture
 
 A new Lean module proves [Baek's interweaving conjecture](results/baek-laced-cups/FORMALIZATION.md).
