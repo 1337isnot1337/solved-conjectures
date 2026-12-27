@@ -35,3 +35,7 @@ A sharper continuous construction samples its two chords independently given the
 ## Concentration at prescribed scales
 
 [The expansion argument](CONE-EXPANSION.md) forces large active bisector counts in a range of positive-density subsets specified in advance. It gives a mean gap with a slowly growing coefficient in the hereditary quadratic trapezoid bound, or with a weak three-halves tail in the residual-weight criterion. A global quadratic bound on its own gives a logarithmic rate of decay for the expected sampled hull fraction in the iterated limit. The [checker](check_cone_expansion.py) covers finite steps. An arbitrary fixed global quadratic bound alone, and the unrestricted question, remain open.
+
+## Unrestricted bisectors in finitely many directions
+
+A [candidate proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-site-centered-pinned-distances/EXEMPT-DIRECTIONS.md) allows a fixed number of directions to be omitted from the two-sided test. In each such direction any number of parallel bisectors can carry arbitrarily many pins and pairs. The directions may approach one another as the configuration grows. A common ordering of reflected pairs gives the contradiction on a limiting graph. Independent review is pending. The case of unrestricted directions remains open.
