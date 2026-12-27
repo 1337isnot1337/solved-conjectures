@@ -3,51 +3,70 @@
 **Theorem.** For every odd prime power $`q\ge10^6`$, a set of pairwise nonorthogonal points of $`W(3,q)`$ has size at most
 
 ```math
- q^2+1-\frac{q^{3/2}}{1000}.
+ q^2+1-\frac29 q^{3/2}.
 ```
 
 This is a partial result on [Anil Kumar and Prajapati, Question 10.3](https://arxiv.org/pdf/1601.04133v3#page=27), tracked in [issue 3100](https://github.com/1337isnot1337/solved-conjectures/issues/3100). The estimate allows the limiting density to be one. It also gives the same upper bound for partial spreads of the dual parabolic quadric $`Q(4,q)`$.
 
-We use the projection estimates and the matching of two pencils from the [earlier proof of a gap of order at least $`q^{5/4}`$](https://github.com/1337isnot1337/solved-conjectures/blob/555fcde9793f54d4903abe708f7f5a0ebd2a428a/results/tallini-partial-ovoids/global-gap.md). The new ingredient is the [conic theorem for simple points](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/tallini-partial-ovoids/simple-points.md). It tolerates a linear number of nonsimple points in a plane section while keeping the tangent degree small.
+The [earlier bound](https://github.com/1337isnot1337/solved-conjectures/blob/555fcde9793f54d4903abe708f7f5a0ebd2a428a/results/tallini-partial-ovoids/global-gap.md) uses the deficit moments, a projection argument and two matched pencils. Here an exact count of unordered pairs of polar lines replaces the projection argument. The [conic theorem for simple points](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/tallini-partial-ovoids/simple-points.md) allows collinear triples in a plane section.
+
+## Pairs of polar lines
+
+Let $`O`$ be the set of $`n=q^2+1-b`$ chosen points. Each lies on $`q+1`$ totally isotropic lines, none shared by two chosen points. There are $`(q^2+1)(q+1)`$ such lines by counting incidences with all $`(q^2+1)(q+1)`$ points of projective three-space, so $`b\ge0`$.
+
+There are $`q^2`$ nonisotropic lines through each point. They come in disjoint pairs $`\{L,L^\perp\}`$ under polarity on the set of all nonisotropic lines. Indeed the alternating form restricts nondegenerately to such a line, and its perpendicular is another nonisotropic line, skew to it. At most one of the two lines meets $`O`$.
+
+Write $`k_L=|L\cap O|`$. Give a line of multiplicity $`k\ge3`$ weight $`w(k)=\binom{k-1}{2}`$ and put $`w(0)=w(1)=w(2)=0`$. If $`E`$ counts the polar pairs missing $`O`$ on both lines, then
+
+```math
+ E+\sum_L w(k_L)=\binom b2 .
+```
+
+In fact, for a pair with $`k`$ chosen points in total, $`1-k+\binom k2`$ is one if $`k=0`$ and the weight otherwise. The number of pairs is $`q^2(q^2+1)/2`$, by point-line incidence counting. The sum of $`k`$ over pairs is $`nq^2`$, while the sum of $`\binom k2`$ is $`\binom n2`$, since any two chosen points span exactly one nonisotropic line. Substitution proves the identity.
 
 ## Polar sections
 
-Let $`O`$ be the chosen set of size $`n=q^2+1-b`$. Counting the totally isotropic lines through its points gives $`b\ge0`$, since every point is on $`q+1`$ such lines and the total number of such lines is $`(q^2+1)(q+1)`$. Suppose $`b<q^{3/2}/1000`$. For every point $`z`$ outside $`O`$ let
+Suppose $`b\lt 2q^{3/2}/9`$. For each point $`z`$ outside $`O`$ put
 
 ```math
  S_z=(O\cap z^\perp)\cup\{z\},\qquad
- D_z=q+2-|S_z|,\qquad
- h_z=\sum_{\substack{L\subset z^\perp\\ k_L\ge3}}\binom{k_L-1}{2},
- \qquad k_L=|L\cap O|.
+ m_z=|S_z|-1,\qquad
+ D_z=q+1-m_z,\qquad
+ h_z=\sum_{L\subset z^\perp}w(k_L).
 ```
 
-Here all projective lines in the plane enter the sum. Each of the $`q+1`$ lines in that plane through $`z`$ is totally isotropic, so $`D_z\ge0`$ and $`z`$ is a simple point of $`S_z`$. The number of nonsimple points is at most $`3h_z`$, since $`k\le3\binom{k-1}{2}`$ for $`k\ge3`$.
-
-Write $`S=\sum_{z\notin O}D_z^2`$ and $`H=\sum_{z\notin O}h_z`$. The deficit count and the last inequality in “Sections with many collinear points” in the earlier proof give
+All lines of this plane through $`z`$ are totally isotropic, so $`D_z\ge0`$ and $`z`$ is simple in $`S_z`$. At most $`3h_z`$ points are nonsimple since $`k\le3w(k)`$ for $`k\ge3`$. A line of positive weight is contained in the polar planes of precisely the $`q+1`$ points of its polar line, all outside $`O`$. Thus
 
 ```math
- S=(q+1)b(2q+b),\qquad
- (1-16b/q^2)H\le55S .
+ \sum_z h_z\le(q+1)\binom b2 .
 ```
 
-Both inequalities precede the use of the asymptotic hypothesis there. In particular the second follows from $`H\ge2(H-27S)-16bH/q^2-S`$ by rearranging. For our range,
+As in the earlier bound, $`\sum_z m_z=nq(q+1)`$ and $`\sum_z m_z(m_z-1)=n(n-1)(q+1)`$. For the first identity count the other points in the polar plane of each chosen point. For the second use the polar line of the span of each ordered pair of distinct chosen points. Expanding over the $`q(q^2+1)+b`$ outside points gives
 
 ```math
- S\le (1+1/q)\left(\frac{2}{1000\sqrt q}+\frac{1}{10^6}\right)q^4
-     \le4\cdot10^{-6}q^4,\qquad H\le56 S .
+ \sum_z D_z=(q+1)^2 b,\qquad
+ \sum_z D_z^2=(q+1)b(2q+b).
 ```
 
-Call $`z`$ good if $`D_z\le\sqrt q/12`$ and $`h_z\le q/64`$. The number of outside points failing either test is at most
+Call $`z`$ good if $`3h_z+8D_z^2+D_z\le12q/25`$. The sum of the left sides over all outside points is at most
 
 ```math
- 144S/q+64H/q < q^3/50 .
+ (q+1)\left(\frac{19}2 b^2+(17q+1)b\right)
+ \le q^4(1+1/q)\left(\frac{38}{81}+\frac{2(17+1/q)}{9\sqrt q}\right)
+ \lt\frac{237}{500}q^4.
 ```
 
-There are at least $`q^3`$ outside points. For every good $`z`$ there are at least $`q+2-\sqrt q/12-3q/64\ge15q/16`$ simple points of $`S_z`$. By the plane theorem, they all lie on a nonsingular conic $`C_z`$ in $`z^\perp`$. Retain just those simple points, including $`z`$. At most $`1+q/16`$ points of $`C_z`$ are omitted.
+Since there are at least $`q^3`$ outside points, more than $`q^3/100`$ are good. For each of them $`D_z\le\sqrt q/4`$ and the number of simple points in $`S_z`$ is at least
+
+```math
+ q+2-D_z-3h_z\ge 13q/25+8D_z^2 .
+```
+
+The plane theorem puts $`S_z`$ on a nonsingular conic $`C_z`$ of its polar plane. At most $`\sqrt q/4`$ of the conic points are omitted.
 
 ## Two pencils
 
-For each good $`z`$ and retained $`p\ne z`$ record the totally isotropic line $`zp`$. The number of records is at least $`(49q^3/50)(15q/16-1)`$, greater than $`n(q+1)`$, the number of such lines meeting $`O`$. Two records use the same line $`\ell`$. They have distinct centres $`z,w`$ and the same point $`p\in O`$. This line cuts the two conics in $`\{z,p\}`$ and $`\{w,p\}`$, respectively.
+For each good $`z`$ and each $`p\in S_z\setminus\{z\}`$ record the totally isotropic line $`zp`$. The number of records is greater than $`(q^3/100)(q+1-\sqrt q/4)`$, greater than $`n(q+1)`$, the number of such lines meeting $`O`$. Two records use the same line $`\ell`$. They have distinct centres $`z,w`$ and the same point $`p\in O`$. This line cuts the two conics in $`\{z,p\}`$ and $`\{w,p\}`$, respectively.
 
 As in the earlier proof, the alternating form gives a perfect pairing between $`z^\perp/\langle w\rangle`$ and $`w^\perp/\langle z\rangle`$. Perpendicularity matches the pencil at $`w`$ in $`z^\perp`$ projectively to the pencil at $`z`$ in $`w^\perp`$, fixing $`\ell`$. Points on matched lines are perpendicular across the two lines. Use a common pencil coordinate with $`\ell`$ at infinity. Each centre of projection is outside the conic being projected. In coordinates with that centre at $`(1,0,0)`$, a conic has equation
 
@@ -62,7 +81,7 @@ For clarity we make the common-secant estimate explicit. With $`\chi`$ the quadr
 Expand $`(1+\chi(f))(1+\chi(g))/4`$, sum and discard at most four roots. At least
 
 ```math
- \frac{q-2-6\sqrt q}{4}-4 > 2(1+q/16)
+ \frac{q-2-6\sqrt q}{4}-4 > \sqrt q/2
 ```
 
-finite parameters pass both tests. Each omitted conic point spoils at most one parameter. Hence some matched pair contains retained points on both lines. Neither retained point is a section centre, since the parameter is finite. The lines meet the common line of the two planes at different points, so these are distinct members of $`O`$. They are perpendicular, a contradiction.
+finite parameters pass both tests. Each omitted conic point spoils at most one parameter. Hence some matched pair contains points of the two sections on the respective lines. Neither point is a section centre, since the parameter is finite. The lines meet the common line of the two planes at different points, so these are distinct members of $`O`$. They are perpendicular, a contradiction.
