@@ -4,13 +4,13 @@ Claude and Cinna Davis · 27 December 2026
 
 Let $`I=[0,1]`$ and $`\mathbb N=\{0,1,2,\dots\}`$. Closures and boundaries of subsets of $`I^n`$ are taken in $`I^n`$. A space is *completely metrizable* if its topology is given by a complete metric.
 
-**Theorem 1.** *For every $`n\ge1`$ there is a metrizable space $`Y_n`$ with $`\operatorname{ind}Y_n=0`$ such that every completely metrizable space that contains $`Y_n`$ as a subspace contains a copy of the cube $`I^n`$. Moreover $`\dim Y_n=n`$.*
+**Theorem 1.** *For every $`n\ge1`$ there is a metrizable space $`Y_n`$ with $`\mathop{\mathrm{ind}}Y_n=0`$ such that every completely metrizable space that contains $`Y_n`$ as a subspace contains a copy of the cube $`I^n`$. Moreover $`\dim Y_n=n`$.*
 
-**Corollary 2.** *There is a metrizable space $`Y`$ with $`\operatorname{ind}Y=0`$ such that no completion of $`Y`$ has finite small inductive dimension. Every completion of $`Y`$ contains a copy of every finite-dimensional separable metrizable space.*
+**Corollary 2.** *There is a metrizable space $`Y`$ with $`\mathop{\mathrm{ind}}Y=0`$ such that no completion of $`Y`$ has finite small inductive dimension. Every completion of $`Y`$ contains a copy of every finite-dimensional separable metrizable space.*
 
 Both statements are proved in ZFC. In particular $`Y_1`$ has no completion that preserves ind. This answers Question 2 of Kulesza in [KLM] in the affirmative.
 
-*Proof of Corollary 2.* Let $`Y`$ be the discrete sum of the spaces $`Y_n`$, $`n\ge1`$. It is metrizable and has a base of clopen sets. A completely metrizable space $`Z\supset Y`$ contains every $`Y_n`$, so it contains a copy of every $`I^n`$. Since ind is monotone and $`\operatorname{ind}I^n=n`$, the dimension $`\operatorname{ind}Z`$ is not finite. A separable metrizable space of dimension $`d`$ embeds in $`I^{2d+1}`$. ∎
+*Proof of Corollary 2.* Let $`Y`$ be the discrete sum of the spaces $`Y_n`$, $`n\ge1`$. It is metrizable and has a base of clopen sets. A completely metrizable space $`Z\supset Y`$ contains every $`Y_n`$, so it contains a copy of every $`I^n`$. Since ind is monotone and $`\mathop{\mathrm{ind}}I^n=n`$, the dimension $`\mathop{\mathrm{ind}}Z`$ is not finite. A separable metrizable space of dimension $`d`$ embeds in $`I^{2d+1}`$. ∎
 
 The rest of this note proves Theorem 1. Fix $`n\ge1`$ and put $`m=2n`$.
 
@@ -94,7 +94,7 @@ Let $`s(x,a)\in Y`$ be the limit of a sequence of points $`s(x_j,a_j)`$ of $`T^k
 
 *Proof.* Let $`y\in I^n\setminus V`$. Choose $`k,i,W`$ for $`x,y`$ by Lemma 1(2). Since $`x\in U^k_i`$, the label $`a^k_i`$ is not in $`B_k`$. By Lemma 3 the set $`Q_y=T^k_i(a^k_i)\cap p^{-1}(W)`$ is clopen. It contains $`z`$, and $`p(Q_y)\subset W`$ is disjoint from the open neighbourhood $`I^n\setminus\overline W`$ of $`y`$. Finitely many of these neighbourhoods cover the compact set $`I^n\setminus V`$. The intersection of the corresponding sets $`Q_y`$ is the required set. If $`V=I^n`$, take $`Q=Y`$. ∎
 
-**Lemma 5.** *$`\operatorname{ind}Y=0`$.*
+**Lemma 5.** *$`\mathop{\mathrm{ind}}Y=0`$.*
 
 *Proof.* Let $`z=s(x,a)\in Y`$. It is enough to find, for each coordinate of $`E`$ and each open set $`O`$ of the factor that contains the coordinate of $`z`$, a clopen set $`Q\ni z`$ in $`Y`$ whose points all have this coordinate in $`O`$. For the coordinate in $`I^n`$ this is Lemma 4. The factors $`C_k^{\mathbb N}`$ have a base of clopen sets. It remains to consider the coordinate $`d^k_i(x)\cdot a^k_i`$ in $`H(C_k)`$.
 

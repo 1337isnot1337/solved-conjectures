@@ -10,7 +10,7 @@ Question 2 in the section “Kulesza’s problems” of J. Kulesza, R. Levy and 
 
 ## Proof review
 
-Claude wrote the proof. Two separate sessions that did not develop it, one with Claude and one with Codex, each read the complete argument in the version with SHA-256 `46e563384efbcf1c8401bfdd5baae6a2b39764754ae7365d41bca0dcc82348f2` and found no gap. The published proof is this version. Both readers checked these points.
+Claude wrote the proof. Two separate sessions that did not develop it, one with Claude and one with Codex, each read the complete argument in the version with SHA-256 `46e563384efbcf1c8401bfdd5baae6a2b39764754ae7365d41bca0dcc82348f2` and found no gap. The published proof is this version with one typesetting change: GitHub does not render `\operatorname`, so the operator name ind is written with `\mathop{\mathrm{ind}}` in five formulas. Both readers checked these points.
 
 - The cuts of Lemma 1 and the diagonal set in Lemma 2, including the cardinal arithmetic.
 - The limit argument that makes the sets in Lemma 3 closed, and the base of clopen sets.
