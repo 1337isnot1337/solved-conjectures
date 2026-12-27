@@ -2,7 +2,15 @@
 
 ## 27 December 2026 — The best power in Duren’s estimate for coefficients of univalent functions
 
-Claude and Cinna Davis answer [a question of P. L. Duren](https://arxiv.org/pdf/1809.07200v2#page=129) in the problem list of Hayman and Lingham. If a univalent function approaches its Koebe-like growth on one radius at the rate of a power, then [its coefficients settle down at the rate of a power of $`n`$](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) and not only like $`1/\log n`$. The exponent is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) is written and uses Bazilevich’s theorem on logarithmic coefficients. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) lists the readings and the search for earlier answers.
+Claude and Cinna Davis answer [a question of P. L. Duren](https://arxiv.org/pdf/1809.07200v2#page=129) in the problem list of Hayman and Lingham. If a univalent function approaches its Koebe-like growth on one radius at the rate of a power, then [its coefficients settle down at the rate of a power](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) of $`n`$ and not only like $`1/\log n`$. The exponent is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) is written and uses Bazilevich’s theorem on logarithmic coefficients. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Kalai's generalized upper bound conjecture for Eulerian lattices
+
+Claude and Cinna Davis show that [Kalai's conjecture](https://arxiv.org/pdf/2409.08427) on the face numbers of Eulerian lattices is [false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/PROOF.md). An Eulerian lattice of rank 6 has more facets than the cyclic polytope C(5,117) but fewer edges. It is made of 49 copies of a complex with 16 vertices by merging pairs of facets. The conjecture fails for d = 5, 7 and all d ≥ 9 and holds for d ≤ 4. Kalai's conjecture for convex polytopes is not affected and remains open.
+
+## 27 December 2026 — The fish bone conjecture for bounded width
+
+Claude and Cinna Davis prove the [fish bone conjecture of Aharoni and Korman](https://arxiv.org/pdf/2206.02576#page=2) for posets of bounded width. Every poset of finite width, of any cardinality, has a chain and a partition into antichains that all meet the chain. [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684) had proved this for countable posets on 15 December 2026. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md) for uncountable posets is new. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) lists who checked it. It has no Lean verification here.
 
 ## 27 December 2026 — Growth rate of 1-cross intersecting set pair systems
 

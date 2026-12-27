@@ -1530,6 +1530,10 @@ python3 results/green-ruzsa-prime-sumsets/verify.py
 python3 results/green-ruzsa-prime-sumsets/check_differences.py
 ```
 
+## Kalai’s generalized upper bound conjecture for Eulerian lattices
+
+Run `python3 -I -B results/eulerian-lattice-upper-bound/check_lattice.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/check_lattice.py) checks the 16-vertex complex used in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/PROOF.md). It then builds the Eulerian lattice of rank 6 with 784 atoms and verifies its intersections, grading and intervals from the definition. It also recomputes the counts for the higher ranks. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/AUDIT.md) lists the independent reading.
+
 ## Malen’s five-colour sphere question
 
 Run `python3 -I -O -B results/malen-five-sphere/verify.py` for exact rational checks on 68 angular samples, 2,258 transverse pairs and 88 boundary chords. The [proof](../results/malen-five-sphere/proof.md) uses measure, topology and compactness to exclude four measurable colours. Lean [proves the theorem](../lean/Conjectures/SphereFiveMain.lean). The program only checks selected identities and the endpoint colouring convention. See the [audit](../results/malen-five-sphere/audit.md) for sources and limits.
@@ -2559,6 +2563,10 @@ The first three scripts check the earlier constructions, including every five-ve
 ## Fixed off-diagonal Ramsey numbers
 
 Run `python3 results/off-diagonal-ramsey-order/check_smoothing.py`, `python3 results/off-diagonal-ramsey-order/check_projection.py` and `python3 -B results/off-diagonal-ramsey-order/check_flags.py` with Python 3.12 and assertions enabled. They check Poisson identities numerically, finite covariance and ordering examples, projective cuts, incidences, subspace intersections, weighted variance, group thinning, restrictions to earlier neighborhoods and the label separation argument on small examples. See the [written proof](../results/off-diagonal-ramsey-order/proof.md) and the [scope of the tests](../results/off-diagonal-ramsey-order/review.md).
+
+## Aharoni–Korman’s fish bone conjecture for bounded width
+
+Compare [Conjecture 2.2](https://arxiv.org/pdf/2206.02576#page=2) and [Question 3.1](https://arxiv.org/pdf/2411.16844v5#page=8) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md). In Part I, check Lemma 13, where finitely many ends cover a whole band. In Part II, check that Lemma 16 never runs out of classes, also at singular cardinals, and that the gluing in Lemma 24 keeps earlier classes unchanged. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
 
 ## Krill’s problem on minors and the κ-Erdős–Pósa property
 

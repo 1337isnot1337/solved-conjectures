@@ -380,6 +380,7 @@ LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Duren’s Tauberian estimate for coefficients of univalent functions": "duren-tauberian-coefficients",
+    "Kalai’s generalized upper bound conjecture for Eulerian lattices": "eulerian-lattice-upper-bound",
     "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
     "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",
     "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
@@ -765,6 +766,7 @@ STATUS_LABEL_SLUGS = {
     "Xie–Xu for two successive matroid quotients": "xie-xu-matroid-quotients",
     "Erdős–Lovász Property B problem": "erdos-901-property-b",
     "Fixed off-diagonal Ramsey numbers": "off-diagonal-ramsey-order",
+    "Aharoni–Korman’s fish bone conjecture for bounded width": "aharoni-korman-fish-bone",
     "Krill’s problem on minors and the κ-Erdős–Pósa property": "krill-minor-class-erdos-posa",
     "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
