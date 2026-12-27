@@ -4212,6 +4212,10 @@ The Lean module [`ErdosNathansonSquarefreePartitions.lean`](../lean/Conjectures/
 
 The Lean module [`ErdosVertexCriticalOrientations.lean`](../lean/Conjectures/ErdosVertexCriticalOrientations.lean) proves the fixed-parameter theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-vertex-critical-orientations/FORMALIZATION.md).
 
+## Erdős’s prescribed critical point problem
+
+The Lean module [`ErdosPrescribedCriticalPoints.lean`](../lean/Conjectures/ErdosPrescribedCriticalPoints.lean) proves the sharp radius theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-prescribed-critical-points/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

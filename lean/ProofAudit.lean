@@ -18224,7 +18224,11 @@ run_cmd do
     `ErdosVertexCriticalOrientations.retained_edges_lower,
     `ErdosVertexCriticalOrientations.exists_sharp_deletion,
     `ErdosVertexCriticalOrientations.deletion_two,
-    `ErdosVertexCriticalOrientations.vertexCritical_one_iff]
+    `ErdosVertexCriticalOrientations.vertexCritical_one_iff,
+    `ErdosPrescribedCriticalPoints.exists_polynomial_roots_le_sqrt_three,
+    `ErdosPrescribedCriticalPoints.exists_root_norm_ge_sqrt_three,
+    `ErdosPrescribedCriticalPoints.exists_strict_iff,
+    `ErdosPrescribedCriticalPoints.sharp_uniform_radius]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
