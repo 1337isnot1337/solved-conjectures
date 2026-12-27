@@ -73,8 +73,7 @@ We give details of two features of the projection. It must retain all the exclus
 
 Some projection onto the first $`d+1`$ coordinates preserves the exclusions on $`A_0`$ for all $`h,b`$ in (3). Otherwise, for one fixed $`h,b`$ there are tuples in $`A_0^{h+1}`$ satisfying the relation on arbitrarily many initial coordinates. A convergent subsequence gives an excluded tuple. Write $`K'`$ for the projected subgroup, $`g'`$ for the projected step and $`\pi:K'\to\mathbb T`$ for coordinate zero. Choose an open set $`U`$ around the projected compact set with closure in $`1/D\lt\pi\lt C/D`$ such that
 ```math
- z_1,\dots,z_h\in\overline U\ \Longrightarrow\
- z_1+\cdots+z_h+b g'\notin\overline U
+ z_1,\dots,z_h\in\overline U\ \Longrightarrow\ z_1+\cdots+z_h+b g'\notin\overline U
  \quad(2\le h\le C,\ b\in B).
  \tag{4}
 ```
