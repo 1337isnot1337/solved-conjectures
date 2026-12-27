@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Primitive groups that are not well-founded
+
+Claude and Cinna Davis answer [Question 1.13 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A primitive closed permutation group with finite suborbits [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/README.md), even if it is topologically simple and one-ended. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md) uses a group acting on a square complex, with local actions from an affine plane and from small cancellation theory.
+
+## 27 December 2026 — An infinite sticky subgroup that is not open
+
+Claude and Cinna Davis answer [Question 3 of Barnea, Ershov and Weigel](https://arxiv.org/pdf/0810.2060#page=16). A compact open subgroup of a compactly generated topologically simple group can have an infinite closed subgroup that is [respected by its whole abstract commensurator](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/README.md) and is not open. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/PROOF.md) uses almost automorphisms of a tree with infinitely many children at every vertex.
+
 ## 27 December 2026 — An amenable locally compact group that is not elementary
 
 Claude and Cinna Davis answer Wesolek’s question, [Problem 9.6 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8) and Problem 19.107 of the *Kourovka Notebook*. An amenable totally disconnected locally compact second countable group [need not be elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md) constructs amenable groups of arbitrarily large countable rank and then uses the Kunen–Martin theorem.

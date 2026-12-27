@@ -397,6 +397,14 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Barnea, Ershov and Weigel on infinite sticky subgroups
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Reid on primitive groups with finite suborbits
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
 ## Caprace and Monod on dense normal subgroups of just infinite groups
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) lists the results it takes from the literature and the independent readings.

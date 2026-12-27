@@ -438,6 +438,8 @@ STATUS_LABEL_SLUGS = {
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
     "Barnea, Ershov and Weigel on commensurators of just infinite groups": "just-infinite-commensurator-types",
     "Wesolek on amenable groups that are not elementary": "amenable-non-elementary-group",
+    "Barnea, Ershov and Weigel on infinite sticky subgroups": "sticky-subgroups-not-open",
+    "Reid on primitive groups with finite suborbits": "primitive-group-not-well-founded",
     "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",
     "Caprace and Monod on topologically simple elementary groups": "simple-elementary-groups-rank",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
