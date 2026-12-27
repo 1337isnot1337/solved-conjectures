@@ -28,9 +28,9 @@ With $`p_1`$ denoting the first power sum, we prove
 The product orders slopes from smallest to largest left to right. For $`\epsilon=\epsilon'=0`$, let $`H^0_{a,b}`$ be the quotient (2) of the cyclic resolution with the common translation variable removed. Put
 ```math
  F_{a,b}=\sum_{r\ge0} t^{2r-(kab-a-b+1)}
-          \operatorname{ch}(H^0_{a,b})_r .                     \tag{2}
+          \mathop{\mathrm{ch}}(H^0_{a,b})_r .                     \tag{2}
 ```
-Here and below $`\operatorname{ch}`$ denotes Frobenius characteristic in the two alphabets, with each irreducible contributing the corresponding pair of Schur functions. For other types twist each side by the sign representation if its type is one. The resolution proves that the quotient after normalization is supported at the origin as a module over the polynomial ring on the differences. Thus it is finite-dimensional. In particular (2) is a Laurent polynomial with nonnegative integral Schur coefficients.
+Here and below $`\mathop{\mathrm{ch}}`$ denotes Frobenius characteristic in the two alphabets, with each irreducible contributing the corresponding pair of Schur functions. For other types twist each side by the sign representation if its type is one. The resolution proves that the quotient after normalization is supported at the origin as a module over the polynomial ring on the differences. Thus it is finite-dimensional. In particular (2) is a Laurent polynomial with nonnegative integral Schur coefficients.
 
 ## The equal-slope expansion from the resolution
 
@@ -55,11 +55,11 @@ Use $`R_V`$ for the full polynomial ring on the vertex variables. The slope of a
 ```math
  R_V=\bigoplus_{(U_1,\ldots,U_s)}
  \left(\bigotimes_{i=1}^s S_{U_i}\right)
- \left[k\sum_{i<j} a_i b_j\right]                           \tag{4}
+ \left[k\sum_{i\lt j} a_i b_j\right]                           \tag{4}
 ```
 of graded characters of the product of symmetric groups, over ordered partitions with strictly decreasing slopes. We give the filtration argument.
 
-For a partition $`\pi`$ as in (4), take the product $`D_\pi=\prod_{i<j}P_{U_i U_j}`$ of the arrow products defined in the cyclic resolution. Order the numerical types lexicographically by the consecutive pairs (slope, number of vertices), larger first. Filter by the ideals generated cumulatively by all $`D_\pi`$ in that order, adjoining a full numerical type in each step. The last product, for the single block, is one.
+For a partition $`\pi`$ as in (4), take the product $`D_\pi=\prod_{i\lt j}P_{U_i U_j}`$ of the arrow products defined in the cyclic resolution. Order the numerical types lexicographically by the consecutive pairs (slope, number of vertices), larger first. Filter by the ideals generated cumulatively by all $`D_\pi`$ in that order, adjoining a full numerical type in each step. The last product, for the single block, is one.
 
 In each new summand, multiplication of $`D_\pi`$ by an internal forbidden product of a block lands in the earlier ideal. Indeed split the block into the forbidden subset followed by its complement. Their slopes are respectively larger and smaller than the original one. The new product is exactly the old product times the forbidden product. Combine consecutive blocks of nondecreasing slopes until slopes strictly decrease. Every combination removes factors, so the resulting product divides the new product. For the order comparison, one may merge the higher piece backwards into earlier blocks while needed, and the lower piece forwards into later blocks. All blocks to the left of the split have slope above the original slope and all those to its right have slope below it. If a merge is needed on the left, the earliest affected block gains slope or keeps its slope and grows. Otherwise the first split piece already has higher slope. Thus the resulting type is earlier. This proves that the new graded piece is a quotient of the indicated sum in (4).
 
@@ -71,11 +71,11 @@ The product $`D_\pi`$ itself is a non-zero-divisor after this reduction. Each bl
 
 For a graded module $`M`$ on counts $`a,b`$ use the series
 ```math
- N(M)=t^{a+b-kab}\sum_r t^{2r}\operatorname{ch} M_r .
+ N(M)=t^{a+b-kab}\sum_r t^{2r}\mathop{\mathrm{ch}} M_r .
 ```
 The series $`1+\sum N(R_V)Z_{a,b}`$, taking one labeled set for each nonzero count pair, equals the left hand side of (1) for both types zero. Indeed the graded trace on the polynomial ring for a permutation cycle of length $`l`$ is $`1/(1-t^{2l})`$, and $`t^l/(1-t^{2l})=1/(v^l-v^{-l})`$. The power-sum formula for Frobenius characteristic gives the two exponentials, and the cross factor $`t^{-kab}`$ comes from multiplying the two rays.
 
-Equation (4) changes this expression into the product of the semistable series $`1+\sum N(S_V)Z_{a,b}`$ for each slope separately, taken in increasing slope. Indeed the induction of representations from label choices is multiplication of characteristics. For decreasing indices in (4), the extra power of $`t`$ after normalization is $`k\sum_{i<j}(a_i b_j-a_j b_i)`$, precisely the exponent contributed by multiplying the torus monomials in reverse order.
+Equation (4) changes this expression into the product of the semistable series $`1+\sum N(S_V)Z_{a,b}`$ for each slope separately, taken in increasing slope. Indeed the induction of representations from label choices is multiplication of characteristics. For decreasing indices in (4), the extra power of $`t`$ after normalization is $`k\sum_{i\lt j}(a_i b_j-a_j b_i)`$, precisely the exponent contributed by multiplying the torus monomials in reverse order.
 
 On one slope the torus monomials commute. Formula (3) gives the product of the $`E_{kab}(F_{a,b};a,b)`$ on that slope. For detail, the grading shift cancels all cross terms in $`a+b-kab`$, leaving the individual normalizations. A cycle of $`l`$ blocks of the same counts $`a,b`$ contributes the block sign $`(-1)^{kab(l-1)}`$. Its trace on the tensor factors is that of the return permutation on one block with grading parameter raised to the $`l`$-th power. Each cycle of that return permutation also has its length multiplied by $`l`$ on the full label set, giving the Adams operation on the power sums. The common polynomial variable in each block contributes $`1/(1-t^{2l})`$. Together with the normalization this gives
 ```math

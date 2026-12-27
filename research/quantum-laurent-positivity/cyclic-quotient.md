@@ -66,7 +66,7 @@ Let $`R`$ now be the polynomial ring on all the vertex variables, and for balanc
 
 Use the twist $`\tau(U)=\xi^{-d(U)}`$. On the positive cyclic complex in total degree $`V`$, a term on $`r=n+1`$ blocks is the tensor product over $`\mathbb C`$ of the $`S_{U_i}`$, with the cyclic relation above. Indeed over $`R`$ the internal ideals on the disjoint components are added. Shift the degree up by
 ```math
- \sum_{i<j}c\,d(U_i)d(U_j).
+ \sum_{i\lt j}c\,d(U_i)d(U_j).
 ```
 The differential is then homogeneous of degree zero. In degree one its two terms are multiplication by $`P_{U,U^c}`$ and by $`-\xi^{d(U)}P_{U^c,U}`$. Its degree-zero homology is (2). We show exactness in positive degrees without using the stack character formula.
 
@@ -76,7 +76,7 @@ Localize at a closed point other than the origin. Group the vertices according t
 
 Write $`P^*_{UW}`$ for the product restricted to pairs in different classes, a unit here. Change coordinates on ordered tensors by multiplying by
 ```math
- \prod_{i<j}P^*_{U_i U_j}.
+ \prod_{i\lt j}P^*_{U_i U_j}.
 ```
 This turns internal mergers into multiplication using only the factors within each class. Rotating the last slot $`U`$ to the front changes its twist to
 ```math
@@ -84,7 +84,7 @@ This turns internal mergers into multiplication using only the factors within ea
 ```
 Indeed the ratio of the new coordinate factors is the displayed ratio of products. The same change works for the last merger. The twist (3) is multiplicative on disjoint sets, since the two mutual products cancel. Thus the new complex comes from the tensor product, over the localized base, of the algebras for the different classes, each extended by the unused variables and with the indicated twist.
 
-For a full class $`E`$ put $`e=d(E)`$. At the chosen point the ratio in (3) is $`(-1)^{ce(g-e)}`$: for each other class the same number of arrows occurs in the two directions of comparison and the differences are opposite. Hence $`\tau'(E)`$ has value $`\zeta^{-e}`$, since $`ce(g-e)\equiv c(g-1)e`$ modulo two. As $`0<e<g`$, this is different from one. Apply the cyclic chain lemma with that class as first factor and the others grouped together. Exactness at the chosen point follows.
+For a full class $`E`$ put $`e=d(E)`$. At the chosen point the ratio in (3) is $`(-1)^{ce(g-e)}`$: for each other class the same number of arrows occurs in the two directions of comparison and the differences are opposite. Hence $`\tau'(E)`$ has value $`\zeta^{-e}`$, since $`ce(g-e)\equiv c(g-1)e`$ modulo two. As $`0\lt e\lt g`$, this is different from one. Apply the cyclic chain lemma with that class as first factor and the others grouped together. Exactness at the chosen point follows.
 
 Finally, at the origin the module of chains in degree $`n`$ has depth at least $`n`$ when nonzero. Each ordered partition with $`n+1`$ blocks has $`n+1`$ free translation variables before normalization, leaving $`n`$ independent free variables afterwards. The cyclic action on ordered partitions is free, so we may select one order per orbit when considering modules over the base. The complex is finite since $`n+1\le g`$. Each homology module is finitely generated and supported at the origin, hence has finite length there. Starting at the top positive degree, a module of positive depth has no nonzero submodule of finite length. Thus the top differential is injective. By the depth lemma its cokernel in the next module has depth at least the next degree. Continuing down to degree one kills every positive homology module. Reinstating the common translation variable gives the claimed resolution.
 
