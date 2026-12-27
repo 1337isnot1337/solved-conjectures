@@ -10,7 +10,8 @@ For a normed space $`X`$, the constant $`\gamma(X)`$ is the infimum of the $`r`$
 
 - $`\gamma(\ell_1)=\gamma^*(\ell_1)=1`$, the best possible value.
 - The source paper shows $`\gamma\gt1`$ for $`\ell_1\oplus_2\mathbb R`$ and $`\ell_1\oplus_2\ell_2`$. This made $`\ell_1\oplus_2\mathbb R`$ a counterexample to a question of Swanepoel, but the exact value stayed open.
-- For all three spaces $`\gamma^*\le\sqrt2`$. For $`\ell_1\oplus_2\ell_1`$ nothing more was known. The authors asked whether $`\gamma^*(\ell_1\oplus_p\ell_1)`$ is largest at $`p=2`$.
+- For all three spaces $`\gamma^*\le\sqrt2`$. For $`\ell_1\oplus_2\ell_1`$ nothing more was known.
+- For $`\ell_1\oplus_p\ell_1`$ the authors note that $`\gamma^*=1`$ at the two ends $`p=1`$ and $`p=\infty`$. They asked how $`\gamma^*`$ depends on $`p`$ and whether it is largest at $`p=2`$. The values for $`1\lt p\lt\infty`$ are new.
 
 ## The theorems
 
@@ -28,12 +29,10 @@ The value $`2/\sqrt3`$ is also the constant of the Euclidean plane, where the he
 
 **Upper bound for $`\ell_1\oplus_p\ell_1`$.** Here both parts have unused coordinates. The step is described by a unit vector in a quadrant of the plane. If no unit vector worked, one of them would fail for an old point on each side, and then these two old points would be closer than 2 to each other.
 
-## Files
+[PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/PROOF.md) contains the full proof. The script [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/check.py) checks the identities in the proof exactly and tests the constructions on random examples. The proof does not depend on it. Sources and the prior-art search are in [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/SOURCES.md), and the independent readings are recorded in [REVIEW.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/REVIEW.md).
 
-- [PROOF.md](PROOF.md): the complete proof.
-- [SOURCES.md](SOURCES.md): the source of the question and the search for earlier answers.
-- [check.py](check.py): exact checks of the identities in the proof, and random tests of the constructions. The proof does not depend on it.
+## Scope
 
-## Status
+The upper bound for $`Y\oplus_2H`$ is proved for $`Y=\ell_1(\kappa)`$ only, and the density of $`H`$ must not exceed $`\kappa`$. For other spaces $`Y`$ the constant can be larger than $`2/\sqrt3`$.
 
-This is a draft. An independent proof review and a separate novelty review are not finished. There is no Lean formalization.
+**Lean status.** Not formalized. The theorems have a written, self-contained proof. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3456).

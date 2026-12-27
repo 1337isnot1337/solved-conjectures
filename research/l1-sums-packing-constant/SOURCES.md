@@ -10,6 +10,7 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
   - Definition 2.4: the two constants. We use the same definitions.
   - Example 3.6: $`\gamma(\ell_1\oplus_2\mathbb R)\gt1`$, by a point of local uniform rotundity.
   - The comments after the two problems give $`\gamma^*\le\sqrt2`$ for the three spaces.
+  - Comment after Problem 7.2: $`\gamma^*=1`$ for $`\ell_1\oplus_p\ell_1`$ if $`p=1`$ or $`p=\infty`$.
   - Theorem 4.2: $`\gamma^*=1`$ for octahedral spaces of suitable density. The step along an unused coordinate of $`\ell_1`$ in our proof is the idea of that proof.
 
 The proof uses no other results. The remark on the hexagonal lattice is classical.
