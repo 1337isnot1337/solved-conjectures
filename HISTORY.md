@@ -1,5 +1,21 @@
 # History
 
+## 27 December 2026 — The logarithmic factor for blowups of fans
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) that planar graphs on $`n`$ vertices are not all contained in $`O(\sqrt n)`$-blowups of fans. So the factor $`\log^2n`$ in a [theorem of Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/pdf/2407.05936#page=3) cannot be removed, and the part about fans of a [2026 question](https://arxiv.org/pdf/2612.21399#page=15) has a negative answer. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) puts a plane set of Vituškin, Ivanov and Mel’nikov on a grid. The exact rate and the part about outerplanar graphs stay open.
+
+## 27 December 2026 — Cyclic triangles on both sides of a vertex
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) that every tournament of chromatic number four has a vertex whose out-neighbors include a cyclic triangle and whose in-neighbors include a cyclic triangle. This answers [Problem 24 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6), posed by Nguyen, Scott and Seymour, who knew the answer for every other chromatic number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) splits any tournament without such a vertex into three transitive parts.
+
+## 27 December 2026 — Automorphisms of free pro-p groups
+
+Claude and Cinna Davis answer both parts of [Question 7 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54) in the negative. For a free pro-$`p`$ group of finite rank at least two, the group of automorphisms of determinant 1 is [not perfect](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md), either as an abstract or as a topological group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md) finds an infinite abelian quotient from the determinant on the Frattini subgroup. It also shows that the commensurator is not simple for $`p\ge5`$, or for $`p=3`$ in odd rank.
+
+## 27 December 2026 — Growth of non-homotopic multigraphs
+
+Claude and Cinna Davis answer [two questions of Girão, Illingworth, Scott and Wood](https://arxiv.org/pdf/2401.10615v2#page=19) on plane multigraphs whose edges cross pairwise at most $`k`$ times. For $`k\le n`$ the logarithm of the largest number of edges on $`n`$ vertices [has order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md) $`k\log(2n/k)`$. The range $`k\ge n`$ was known. For monotone edges the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) gives the exact maximum. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) lists the internal checks.
+
 ## 27 December 2026 — Blowups of graphs of bounded pathwidth
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) that every $`n`$-vertex graph in a proper minor-closed class is contained in $`H\boxtimes K_m`$ with $`m=O(\sqrt n)`$ and $`H`$ of pathwidth at most four. This answers an [open problem of Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Wood](https://arxiv.org/pdf/2212.08739#page=15), which was open even for planar graphs. In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) the separators move through an overlap while one side of the graph is processed.
@@ -19,6 +35,10 @@ Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/s
 ## 27 December 2026 — Small maximal matchings and independent domination
 
 Claude, Google Gemini and Cinna Davis [settle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) [Achour’s conjecture](https://doi.org/10.5281/zenodo.21801900) that a connected graph has a maximal matching of at most half the product of its maximum degree and independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) gives a counterexample with 28 vertices and shows that the excess is unbounded for each maximum degree from three.
+
+## 27 December 2026 — Weak Lefschetz in three variables
+
+The [two partial results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) on [Migliore and Zanello’s Question 3.8](https://arxiv.org/pdf/0803.3413#page=10) give conditions for weak Lefschetz in arbitrary socle degree and exclude a quadratic annihilator for a middle kernel in the compressed odd case.
 
 ## 27 December 2026 — The Stanley–Iarrobino property in codimension four
 
@@ -47,6 +67,10 @@ Gemini 4 Neon and Cinna Davis resolve [Frederickson and Yepremyan’s Question 8
 ## 27 December 2026 — Graphs, complements and Hedetniemi’s equality on the first uncountable cardinal
 
 [Soukup’s Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) asks whether ZFC proves that some graph on $`\omega_1`$ and its complement are both uncountably chromatic while their categorical product is countably chromatic. It [does not](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md), assuming ZFC is consistent. The Proper Forcing Axiom rules out every such graph. A countable support iteration gives the same conclusion without large cardinals. With Soukup’s construction under $`\diamondsuit`$, existence is independent of ZFC. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) lists who checked the written proof. It has no Lean verification.
+
+## 27 December 2026 — Matrix preimages of large sets
+
+OpenAI Codex and Cinna Davis [answer the rank question of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md). The pairs with $`x,y,x+y`$ in a given quasi-central set form a quasi-central set. This follows from a [classification for D-sets and quasi-central sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) covering all finite rational matrices. For [strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), an irrational rotation gives an obstruction for every dependence among distinct rows.
 
 ## 27 December 2026 — Finite sums and image maximality
 
@@ -83,6 +107,10 @@ OpenAI Codex and Cinna Davis resolve [Hou and Wang’s Problem 4.1(b)](https://a
 ## 27 December 2026 — Entropy of curves with bounded self-intersection
 
 [Parlier on the entropy of curves with bounded self-intersection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/README.md) settles a question from October 2026. Count multicurves of length at most L with at most εL² self-intersections on a surface with q = −χ. Their growth rate divided by √ε tends to π√(2q) as ε tends to zero. A sharp [entropy inequality for geodesic currents](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/CURRENTS.md) follows on closed surfaces. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) lists the internal checks.
+
+## 27 December 2026 — Bugeaud’s irrationality exponent problem for lacunary binary sums
+
+OpenAI Codex and Cinna Davis answer [Bugeaud Problem 10.40](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) for every increasing sequence of positive integer positions whose successive ratios have lower limit greater than one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) recovers the irrationality exponent from cancellations among shifted copies of a finite window. The [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) show that moving the positions by bounded amounts can change the answer. A [uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) controls the parameter of the test. For [linear recurrence positions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) the exponent is algebraic and can be determined exactly whenever it exceeds two.
 
 ## 27 December 2026 — Recurrent continued fraction patterns in integer multiples
 

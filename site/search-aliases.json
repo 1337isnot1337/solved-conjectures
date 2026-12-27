@@ -1,4 +1,6 @@
 {
+  "planar-fan-blowups": ["Marc Distel", "Vida Dujmović", "Dujmovic", "Gwenaël Joret", "Piotr Micek", "Pat Morin", "David Wood", "fan", "blowups of fans", "bandwidth", "local density", "Vituškin", "Vitushkin", "Ivanov", "Mel'nikov", "Melnikov", "Lipschitz maps", "K5-minor-free", "Question 6.1", "planar graphs", "graph product structure theory", "2407.05936", "2612.21399", "2409.13248"],
+  "tournament-triangles-both-sides": ["Tung Nguyen", "Alex Scott", "Paul Seymour", "Barbados 2024 Problem 24", "Bellairs workshop", "tournament", "chromatic number of tournaments", "dichromatic number", "cyclic triangle", "transitive subtournament", "in-neighborhood", "out-neighborhood", "locally transitive tournament", "2306.02364"],
   "pathwidth-four-blowups": ["Marc Distel", "Vida Dujmović", "Dujmovic", "David Eppstein", "Robert Hickingbotham", "Gwenaël Joret", "Piotr Micek", "Pat Morin", "Michał Seweryn", "David Wood", "Alon–Seymour–Thomas", "graph product structure theory", "strong product", "blowup", "bounded pathwidth", "planar graphs", "minor-closed class", "2212.08739", "2407.05936"],
   "gtz-expansion-matching": ["Dániel Gerbner", "Daniel Gerbner", "Casey Tompkins", "Junpeng Zhou", "Conjecture 4.4", "graph expansions", "expanded graphs", "bounded matching number", "hypergraph Turán problem", "Turan numbers", "Alon Frankl", "matching number", "2410.07455", "10.1016/j.ejc.2025.104155"],
   "achour-saturation": ["Achour", "Hassine Achour", "saturation number", "minimum maximal matching", "smallest maximal matching", "edge domination", "independent domination number", "maximum degree", "10.5281/zenodo.21801900", "10.5281/zenodo.21801899"],
@@ -67,6 +69,7 @@
   "alladi-erdos-hoggatt-additive-partitions": ["Erdős", "Erdos", "Alladi", "Hoggatt", "Evans", "unique additive partitions", "saturated sets", "1978"],
   "erdos-revesz-waiting-times": ["Erdős", "Erdos", "Révész", "Revesz", "random walk", "new site", "discovery gap", "starving walk", "1987", "Question 20"],
   "erdos-random-series-convergence": ["Erdős", "Erdos", "Dvoretzky", "Dvoretzky–Erdős", "random Fourier series", "random signs", "Hausdorff dimension", "logarithmic sharpness", "1959", "1964"],
+  "bugeaud-lacunary-irrationality": ["Bugeaud", "Problem 10.40", "irrationality exponent", "lacunary sequence", "binary expansion", "sparse digits", "Diophantine approximation", "shifted sums", "Subspace Theorem", "Hankel determinants", "linear recurrence", "morphic numbers", "automatic numbers", "10.1017/CBO9781139017732", "10.4064/aa149-2-7", "0808.2544", "2605.30606"],
   "continued-fraction-patterns-multiples": ["Berend", "Boshernitzan", "Einsiedler", "Fishman", "Shapira", "Bugeaud", "Question 5.7", "Problem 10.55", "badly approximable numbers", "continued fractions", "recurrent words", "partial quotients", "integer multiples", "Hecke neighbours", "0908.2350", "2611.15558", "10.1007/BF01874357", "perfect powers", "2307.04163"],
   "erdos-stretched-exponential-frequencies": ["Erdős", "Erdos", "lacunary series", "trigonometric sums", "stretched exponential", "central limit theorem", "Murai", "1962", "1964"],
   "mendes-france-pisot-cantor": ["Mendès France", "Mendes France", "Michel Mendès France", "Bugeaud", "Problem 10.61", "1967", "Pisot number", "Cantor set", "equidistribution", "uniform distribution modulo one", "stationary measures", "Stephan", "10.1007/BF02786669"],
@@ -1014,6 +1017,7 @@
   ],
   "curve-type-growth": ["Tarik Aougab", "Juan Souto", "Counting curve types", "Aougab–Souto conjecture", "mapping class group orbits", "closed curves on surfaces", "self-intersection number", "curve types", "hyperbolic surfaces", "1606.06067"],
   "geodesic-intersection-entropy": ["Hugo Parlier", "Counting curves with bounded intersection", "Tina Torkaman", "geodesic currents", "closed geodesics", "self-intersection number", "multicurves", "hyperbolic surfaces", "Liouville current", "2610.32723", "2604.05174"],
+  "non-homotopic-multigraph-growth": ["António Girão", "Freddie Illingworth", "Alex Scott", "David Wood", "Non-Homotopic Drawings of Multigraphs", "Géza Tóth", "crossing lemma", "k-crossing multigraph", "monotone drawing", "systems of arcs", "punctured sphere", "2401.10615", "2509.14074"],
   "sparse-curve-systems": ["Sebastian Baader", "Jasmin Jörg", "Danica Kosanović", "Sparse curve systems have intermediate growth type", "sysp", "simple closed curves", "average geometric intersection", "crossing number", "hyperbolic surfaces", "finite covers", "2510.14429"],
   "spivey-multiplayer-war": [
     "Spivey Question 5",
