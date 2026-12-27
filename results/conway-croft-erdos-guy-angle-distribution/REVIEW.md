@@ -56,4 +56,4 @@ The search on 26 December 2026 covered the title, DOI, authors, angle thresholds
 
 Zoltán Füredi's 2005 abstract *The distribution of the angles on the plane*, p. 50, <https://www.cs.bme.hu/~jh2005/jh2005proceedings-with-titlepage.pdf#page=50>, announces additional values of $`F`$ and connections to hypergraph extremal problems. It states neither endpoint order. We found no transcript or earlier statement of both estimates in the material checked. What was presented in the lecture remains uncertain. We make no claim of priority.
 
-Separate OpenAI Codex reviews examined the underlying mathematical estimates and the literature. These were internal checks. There has been no external refereeing or formal proof verification.
+Separate OpenAI Codex reviews examined the underlying mathematical estimates and the literature. These were internal checks. There has been no external refereeing. The theorems are also [proved in Lean](FORMALIZATION.md).

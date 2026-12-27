@@ -18,11 +18,11 @@ In fact the partition is given by repeating $`000111`$ from position 1. For a su
 
 Chow and Long already counted the partitions from the number of connected components of the additive graph, <https://timothychow.net/add.pdf#page=14>. The proof here finds the least vertex of every component directly from the gaps. It applies Fischler's overlap lemma to component labels and shows that every free choice in the closed list extends indefinitely. A separate rule tracks color differences to characterize avoidability and saturation. The review also derives the gap formula from earlier work on words with prescribed periods.
 
-OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex reviews examined the mathematics and prior work. The proof has no external refereeing or formal verification.
+OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex reviews examined the mathematics and prior work. The theorems were later [verified in Lean](FORMALIZATION.md). The proof has no external refereeing.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/PROOF.md>
 - Mathematical review and prior work · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/alladi-erdos-hoggatt-additive-partitions) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/alladi-erdos-hoggatt-additive-partitions) states the main one with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

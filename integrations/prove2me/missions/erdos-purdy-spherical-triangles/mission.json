@@ -1,0 +1,44 @@
+{
+  "name": "Similar triangles of one shape on a sphere",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosPurdySphericalTriangles.uniform_triangle_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosPurdySphericalTriangles",
+      "title": "Counting unordered triples by Euclidean side ratios",
+      "file": "Definitions/Def_Prove2MeErdosPurdySphericalTriangles.lean",
+      "natural_language_statement": "For a finite set P in three-dimensional Euclidean space and positive numbers a≤b≤c<a+b, count the three-element subsets admitting some labeling and one positive scale t with Euclidean distances ta,tb,tc around the triangle. Each subset counts once regardless of symmetries or scale.\n\nP. Erdős and G. Purdy, 1971, question on similar triangles, spherical restriction, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Similar triangles of one shape on a sphere, https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/PROOF.md (problem source, P. Erdős and G. Purdy, 1971, question on similar triangles, spherical restriction, https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6)",
+      "tags": [
+        "discrete-geometry",
+        "incidences",
+        "triangles"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "77a7a8768da54da69ca3f4aded6fc4d10af0d96843d0cb8a720c6a56d522f407"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosPurdySphericalTriangles.uniform_triangle_bound",
+      "title": "Similar triangles of one shape on a sphere",
+      "file": "missions/erdos-purdy-spherical-triangles/goal.lean",
+      "natural_language_statement": "For every ε>0 there is C>0 such that for every center and every positive radius, every finite point set P on that two-sphere and every admissible shape, the count is at most C times the cardinality of P raised to 12/7+ε.\n\nP. Erdős and G. Purdy, 1971, question on similar triangles, spherical restriction, <https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Similar triangles of one shape on a sphere, https://github.com/1337isnot1337/solved-conjectures/blob/437792081cfbf7fb6f5c03ebab2cdc53ecb17edf/research/erdos-purdy-spherical-triangles/PROOF.md (problem source, P. Erdős and G. Purdy, 1971, question on similar triangles, spherical restriction, https://users.renyi.hu/~p_erdos/1971-20.pdf#page=6)",
+      "tags": [
+        "discrete-geometry",
+        "incidences",
+        "triangles"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "26be30adbab959f7472e8f2f1a2cbc22674135d2029c0bdb4c1d080cbe1943d1"
+    }
+  ]
+}

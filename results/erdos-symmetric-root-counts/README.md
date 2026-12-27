@@ -50,8 +50,8 @@ The upper bounds apply at every degree. The examples have center zero and exact 
 **Sources, prior work and review**
 
 
-OpenAI Codex developed and checked the arguments and wrote this research note. The proofs are written mathematics. There is no Lean verification or claim of historical priority.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+OpenAI Codex developed and checked the arguments and wrote this research note. The main theorems are [proved in Lean](FORMALIZATION.md). There is no claim of historical priority.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The separate formalization goals are statements with proof placeholders.
 
 [erdos-combined-root-count](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-combined-root-count) · [erdos-polynomial-peak-order](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-polynomial-peak-order)
 
