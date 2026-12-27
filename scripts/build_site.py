@@ -374,6 +374,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Aljohani–Bamberg–Cameron on forbidden single-point intersections": "one-intersection-cocliques",
     "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",

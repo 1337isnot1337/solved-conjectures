@@ -1,0 +1,36 @@
+# Review and sources for White’s question on Volterra values
+
+Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3276)
+
+## Exact targets
+
+- **White’s question.** M. C. White, *Analytic multivalued functions and spectral trace*, Mathematische Annalen 304 (1996), 669–683. The [last question of the paper](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0304/LOG_0053.pdf), on page 682, asks whether a holomorphic function with compact operator values must have only Volterra values if it has them on a set that accumulates in the domain. His Theorem 5.1 gives this under a local $`\ell^p`$ bound on the eigenvalue sequences. The answer is no without the bound.
+- **Problem F.** L. Baribeau and T. Ransford, [*Some open problems in the theory of analytic multifunctions*](https://drna.padovauniversitypress.it/system/files/papers/Ransford_DRNA2018.pdf), Dolomites Research Notes on Approximation 11 (2018), 116–121. It asks for an identity principle for analytic multifunctions whose values are sequences tending to zero. The answer is no.
+- **Problem G.** The same paper asks how large the omitted set of a non-constant analytic multifunction on the plane can be, and says that no uncountable example is known. Corollary 4 gives every closed polar set.
+- **Several parameters.** A. Eremenko, [*Exceptional values in holomorphic families of entire functions*](https://arxiv.org/pdf/math/0503750), Michigan Mathematical Journal 54 (2006), 687–696. He says it is not clear whether his theorem extends to several parameters and arbitrary closed pluripolar sets. Theorem 1 describes the sets for functions with $`F(z,0)=1`$, and Corollary 3 shows that some closed pluripolar sets do not occur.
+
+Two limits. For Problem G the result covers all closed sets that the theorem of Aupetit and Zraïbi allows. Whether an omitted set must be closed is not discussed. For entire functions without the normalization, condition (c) of Theorem 1 is only shown to be necessary locally.
+
+## What was known
+
+Eremenko’s Theorem 1 gives, for every compact set $`P`$ of zero capacity in the unit disc, a holomorphic family of entire functions whose zero-free parameters are exactly $`P`$. Together with the operator in Section 2 of the proof this already answers White’s question for the disc. His paper does not mention operators or analytic multifunctions, and we found no text that makes this connection. The proof here does not use his theorem. It is by approximation on convex compact sets, and covers closed sets, all plane domains and pseudoconvex domains in several variables.
+
+## Proof review
+
+A Claude session that took no part in the work read the whole [first version](https://github.com/1337isnot1337/solved-conjectures/blob/39a9468bbda8bd03391e469596ca5a51444db52a/research/volterra-values/PROOF.md) (Git blob `29f1d9c483880d5ea1e71958f86613ac3a725ce2`) and found no gap. It then read Corollary 4, which was added in the [second version](https://github.com/1337isnot1337/solved-conjectures/blob/b540ebec4d31008fca505e8cd7127a24cd09a7cb/research/volterra-values/PROOF.md) (Git blob `980c19463e8cd6c3bea7395acab05811eb106c93`), and found no gap. It checked these points.
+
+- Section 2: the decay of $`\gamma_l`$, the bound for $`\pi_l`$, the recursion and the sign in the eigenvalue equation, and the step from (b) to (c) by the logarithm of the spectral radius.
+- Section 3: the psh separations for $`E`$ and for $`X\cap Y`$, the covering, the additive splitting with bounds from the open mapping theorem, the multiplicative gluing, the normalization at $`u=0`$, and the limit with the theorems of Hurwitz and Rouché.
+- Section 4: the scaling factors and the infinitely many zeros.
+- Section 5: the Evans potentials, the bidisc example, and in Corollary 4 the case of empty $`Q`$, the local boundedness, the pseudoconvexity and the omitted values.
+- Section 6: the elementary construction.
+
+The published text differs from the second version only in the citation for Fact 1, which now names the theorem in Hörmander’s book. The reader had suggested this. The reader did not check priority and did not open the papers of White and Eremenko. The author session compared the statements with those papers.
+
+The proof cites these results without proof: the theorems of Oka, Cartan and Hörmander listed in Section 1, Evans’s theorem on potentials, the theorem of Lelong and Tsuji for the bidisc example, and the theorem of Aupetit and Zraïbi for the remark that polar sets are the largest possible.
+
+This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+
+## Earlier work
+
+Searches on 27 December 2026 covered arXiv, the papers citing White and Eremenko in Semantic Scholar, Hexagon, GitHub, public collections of problems solved with AI, the web and this collection. None gave an answer to White’s question or to Problem F or G, or a description of the zero-free sets for several parameters. We could not open the full text of two related papers: L. Baribeau and S. Harbottle, *Two new open mapping theorems for analytic multivalued functions* (Proceedings of the American Mathematical Society 115 (1992)), which Baribeau and Ransford cite, and R. Brits, M. Hassen and F. Schulz (Acta Scientiarum Mathematicarum 91 (2025), 421–427). This is a bounded search and does not rule out unindexed work.
