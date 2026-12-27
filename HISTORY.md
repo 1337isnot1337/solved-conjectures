@@ -2,7 +2,7 @@
 
 ## 27 December 2026 — Lean proofs for stars with a subdivided edge
 
-A new Lean module proves [the size Ramsey equality](results/erdos-faudree-subdivided-stars/FORMALIZATION.md) for $`d\ge5`$, and for $`d=3,4`$ under the published domination theorem.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized [the size Ramsey equality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) with Claude Sonnet 5.6 for $`d\ge5`$, and for $`d=3,4`$ under the published domination theorem.
 
 ## 27 December 2026 — Interleaving points on convex curves
 

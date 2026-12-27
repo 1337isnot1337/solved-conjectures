@@ -4639,7 +4639,7 @@ The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.l
 
 ## Matching size Ramsey numbers for stars with a subdivided edge
 
-The Lean module [`ErdosFaudreeSubdividedStars.lean`](../lean/Conjectures/ErdosFaudreeSubdividedStars.lean) proves the equality for $`d\ge5`$ and, assuming the domination theorem of Shan, Sohn, Yuan and Henning, for every $`d\ge3`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-faudree-subdivided-stars/FORMALIZATION.md).
+The Lean module [`ErdosFaudreeSubdividedStars.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosFaudreeSubdividedStars.lean) proves the equality for $`d\ge5`$ and, assuming the domination theorem of Shan, Sohn, Yuan and Henning, for every $`d\ge3`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md).
 
 ## The separable derangement limit
 

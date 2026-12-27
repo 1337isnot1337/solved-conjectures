@@ -1,6 +1,8 @@
 # Lean formalization
 
-Source: [ErdosFaudreeSubdividedStars.lean](../../lean/Conjectures/ErdosFaudreeSubdividedStars.lean), namespace `ErdosFaudreeSubdividedStars`. Written proof: [PROOF.md](PROOF.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3309) with Claude Sonnet 5.6.
+
+The [source file](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosFaudreeSubdividedStars.lean) uses the namespace `ErdosFaudreeSubdividedStars`. See the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/PROOF.md).
 
 ## What is proved
 
@@ -9,9 +11,9 @@ Source: [ErdosFaudreeSubdividedStars.lean](../../lean/Conjectures/ErdosFaudreeSu
 | $`d\ge5`$ | proved in Lean with no published theorem assumed |
 | $`d=3,4`$ | proved in Lean assuming the domination theorem of Shan, Sohn, Yuan and Henning |
 
-The written proof applies that domination theorem for every $`d\ge3`$. The theorem is not in Mathlib and is not proved here. It enters as the explicit hypothesis `ShanDominationBound`: every graph on $`n`$ vertices of minimum degree at least two, with $`n_2`$ vertices of degree two, has a dominating set $`D`$ with $`8\lvert D\rvert\le 3n+n_2`$.
+The written proof applies that domination theorem for every $`d\ge3`$. The theorem is not in Mathlib and is not proved here. It enters as the explicit hypothesis `ShanDominationBound`. Its statement matches the [published bound](https://link.springer.com/article/10.1007/s10114-009-7617-6). Every graph on $`n`$ vertices of minimum degree at least two, with $`n_2`$ vertices of degree two, has a dominating set $`D`$ with $`8\lvert D\rvert\le 3n+n_2`$.
 
-For $`d\ge5`$ the argument needs less than that theorem. The module proves what it needs (`domOK_of_five_le`) by choosing vertices greedily and tracking a potential on the undominated vertices and on closed neighbourhoods. The same table of weights works for all $`d\ge5`$. PROOF.md uses the published theorem here; [REVIEW.md](REVIEW.md) gives an elementary probabilistic argument for $`d\ge5`$, and the module instead uses a deterministic greedy argument.
+For $`d\ge5`$ the argument needs less than that theorem. The module proves what it needs (`domOK_of_five_le`) by choosing vertices greedily and tracking a potential on the undominated vertices and on closed neighbourhoods. The same table of weights works for all $`d\ge5`$. The written proof uses the published theorem for this range. By comparison, [the review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/REVIEW.md) gives an elementary probabilistic argument for $`d\ge5`$, and the module instead uses a deterministic greedy argument.
 
 ## Statements
 
@@ -53,10 +55,10 @@ theorem size_ramsey_minimum (hShan : ShanDominationBound) (d t : â„•) (hd : 3 â‰
 | `universal_vertex_of_small` | A connected graph on two or three vertices has a universal vertex | none |
 | `five_cycle_arrows_path`, `path4_ratio_le` | $`C_5\to(2K_2,P_4)`$, and the limit ratio of $`P_4`$ is at most $`5/6`$ | none |
 | `sizeRamsey_path3` | $`\hat r(tK_2,P_3)=2t`$ | none |
-| `sizeRamsey_le_of_components`, `connected_of_ratio_one` | For a target without isolated vertices with $`k`$ components, $`\hat r(tK_2,H)\le(t+k-1)(e-k+1)`$; so ratio one forces connectivity | none |
+| `sizeRamsey_le_of_components`, `connected_of_ratio_one` | For a nonempty target without isolated vertices and with $`k`$ components, $`\hat r(tK_2,H)\le(t+k-1)(e-k+1)`$. Ratio one therefore forces connectivity | none |
 
 ## Not covered
 
 * The cases $`d=3,4`$ of the theorem, and the orders $`n=5,6`$ of the corollary, without the domination theorem.
 * The exact value $`\hat r(tK_2,P_4)=\lceil5t/2\rceil`$, the invariance under adding isolated vertices to the target, the small illustrative examples of the review page and the literature comparisons.
-* The [mission goal](../../integrations/prove2me/missions/erdos-faudree-subdivided-stars/goal.lean) asks for every $`d\ge3`$ with no hypothesis, so it is proved only for $`d\ge5`$.
+* The [mission goal](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-faudree-subdivided-stars/goal.lean) asks for every $`d\ge3`$ with no hypothesis, so it is proved only for $`d\ge5`$.

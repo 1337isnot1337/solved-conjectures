@@ -34,11 +34,11 @@ Yaping Mao answered this question with a single edge and isolated vertices. Mao 
 
 We obtain equality at **each fixed order**. Take $`C_4`$ at order four, the classical case of Erdős and Faudree, and $`T_{n-2}`$ at every order $`n\ge5`$. Each graph is connected and bipartite, has maximum degree $`n-2`$, and already gives ratio one for every matching size before taking the limit. No smaller connected graph with an edge lacks a universal vertex.
 
-OpenAI Codex developed the uniform deletion argument and wrote the proof. Separate OpenAI Codex reviews checked the argument and its sources. The theorem is [proved in Lean](FORMALIZATION.md) for $`d\ge5`$; for $`d=3,4`$ the Lean proof assumes the published domination theorem. There is no external refereeing.
+OpenAI Codex developed the uniform deletion argument and wrote the proof. Separate OpenAI Codex reviews checked the argument and its sources. There is no external refereeing.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/PROOF.md>
 - Mathematical review and earlier results · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/REVIEW.md>
-**Lean status:** partial. The equality is [proved in Lean](FORMALIZATION.md) for $`d\ge5`$, and for $`d=3,4`$ assuming the domination theorem of Shan, Sohn, Yuan and Henning. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-faudree-subdivided-stars) is a statement with a proof placeholder.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3309) with Claude Sonnet 5.6. The [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) is unconditional for $`d\ge5`$. For $`d=3,4`$ it assumes the domination theorem of Shan, Sohn, Yuan and Henning. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-faudree-subdivided-stars) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
