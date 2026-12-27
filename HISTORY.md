@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Thin partitions for permutation groups
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) that an example asked for by [Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=16) cannot be found in ZFC. It would be a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose space is 2-thin but not a union of finitely many thin subsets. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) combines Martin’s axiom with Kőnig’s edge colouring theorem.
+
+## 27 December 2026 — Thin subsets of groups
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/README.md) a [question of Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=17). For every $`n\ge2`$ some group of cardinality $`\aleph_1`$ has an $`n`$-thin subset that cannot be partitioned into $`n`$ thin subsets. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/PROOF.md) uses an HNN extension with $`\aleph_1`$ stable letters.
+
 ## 27 December 2026 — Discriminants and capacity of compact plane sets
 
 Claude and Cinna Davis answer [two questions of Pommerenke](https://arxiv.org/pdf/1809.07200v2#page=161) in the problem list of Hayman and Lingham. The first one goes back to his paper of 1964. The [largest product of distances between $`n`$ points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) of a compact plane set of capacity 1 is at least that for the unit disc. For connected sets it exceeds this value at most by a factor $`16^n`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) is written and uses subharmonic functions, Faber polynomials and Grunsky’s inequality. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) lists the readings and the search for earlier answers.

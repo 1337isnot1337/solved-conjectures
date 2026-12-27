@@ -745,6 +745,18 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Gutev’s question on weak selections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/README.md) | [Question 15](https://arxiv.org/abs/2310.19085v2) asks whether a zero-dimensional metrizable space with a continuous weak selection must be strongly zero-dimensional. The answer is no in ZFC. The counterexample is weakly orderable, and it also answers Questions 14 and 16 of the same survey in the negative. The question of Gutev and Nogura on selections for all closed sets stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) |
 
+## Thin subsets of groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Banakh–Protasov on thin subsets of groups of cardinality ℵ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/README.md) | [Problem 6.10](https://arxiv.org/pdf/2004.01979v5#page=17) of Banakh and Protasov has a negative answer in ZFC. For every $`n\ge2`$ there is a group of cardinality $`\aleph_1`$ with an $`n`$-thin subset that is not a union of $`n`$ thin subsets. The answer was known to be positive for countable groups and for abelian groups of cardinality $`\aleph_1`$. The least number of thin subsets that always suffices is not determined. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/REVIEW.md) |
+
+## Thin partitions for permutation groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Banakh–Protasov on thin partitions for permutation groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) | [Problem 6.7](https://arxiv.org/pdf/2004.01979v5#page=16) of Banakh and Protasov has a negative answer. ZFC does not prove that there is a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose coarse space is 2-thin but not a union of finitely many thin subsets. Under Martin’s axiom for σ-linked posets, $`m`$ thin subsets suffice for every $`m`$-thin set. Such groups were known to exist under the continuum hypothesis. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/REVIEW.md) |
+
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 
 | Result | Scope | Lean status | Evidence |
