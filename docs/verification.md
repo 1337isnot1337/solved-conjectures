@@ -5035,6 +5035,10 @@ The [Lean modules](https://github.com/1337isnot1337/solved-conjectures/blob/main
 
 The Lean module [`ErdosFaudreeSubdividedStars.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosFaudreeSubdividedStars.lean) proves the equality for $`d\ge5`$ and, assuming the domination theorem of Shan, Sohn, Yuan and Henning, for every $`d\ge3`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md).
 
+## Erdős–Galvin–Hajnal’s strong-valency problem
+
+The Lean module [`ErdosGalvinHajnalStrongValency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) proves the ZFC theorems and implications of the written account and is part of the `scripts/verify_lean.sh` package gate. It proves no consistency statement. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

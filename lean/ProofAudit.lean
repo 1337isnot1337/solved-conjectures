@@ -18380,7 +18380,14 @@ run_cmd do
     `ErdosFaudreeSubdividedStars.five_cycle_arrows_path,
     `ErdosFaudreeSubdividedStars.path4_ratio_le,
     `ErdosFaudreeSubdividedStars.sizeRamsey_path3,
-    `ErdosFaudreeSubdividedStars.connected_of_ratio_one]
+    `ErdosFaudreeSubdividedStars.connected_of_ratio_one,
+    `ErdosGalvinHajnalStrongValency.strongValencyAssertion_of_transversal,
+    `ErdosGalvinHajnalStrongValency.strongValencyAssertion_of_hasKurepaTree,
+    `ErdosGalvinHajnalStrongValency.mate_counterexample,
+    `ErdosGalvinHajnalStrongValency.not_strongValencyAssertion_of_nonstationary_dense,
+    `ErdosGalvinHajnalStrongValency.countably_colorable_of_transversal,
+    `ErdosGalvinHajnalStrongValency.exists_coloring_of_noUncountableDisjoint,
+    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

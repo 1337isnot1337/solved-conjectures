@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proofs for the strong-valency problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.
+
 ## 27 December 2026 — Lean proofs for stars with a subdivided edge
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized [the size Ramsey equality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) with Claude Sonnet 5.6 for $`d\ge5`$, and for $`d=3,4`$ under the published domination theorem.

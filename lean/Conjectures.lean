@@ -2723,3 +2723,4 @@ import Conjectures.KaulReinigerGraphPacking
 import Conjectures.ErdosKleitmanMaximalUnions
 import Conjectures.ErdosMoserBilevelSubgraphs
 import Conjectures.ErdosFaudreeSubdividedStars
+import Conjectures.ErdosGalvinHajnalStrongValency
