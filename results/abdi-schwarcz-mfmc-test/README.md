@@ -10,7 +10,9 @@ The [question after Conjecture 3](https://arxiv.org/pdf/2606.16543v2#page=28) as
 
 [Independent written review and source checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/AUDIT.md) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/2448#issuecomment-8108118775)
 
-The proof uses linear programming duality and finite-dimensional linear algebra. There is no Lean formalization or computational step. OpenAI Codex developed the argument and a second Codex session checked the written proof.
+The proof uses linear programming duality and finite-dimensional linear algebra. It requires no computer calculation. OpenAI Codex developed the argument and a second Codex session checked the written proof.
+
+**Lean status:** full. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) [formalized the written results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) with Claude Sonnet 5.6, including the half-rank bound, the resulting test and the sharpness example for the integer-sum lemma.
 
 <details>
 <summary>Citation</summary>
