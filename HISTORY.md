@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the triangle degree triples theorem
+
+A new Lean module proves the [strict thresholds, sharp integer bounds and feasibility classification](results/erdos-triangle-degree-triples/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the threshold subgraph bound
 
 A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).

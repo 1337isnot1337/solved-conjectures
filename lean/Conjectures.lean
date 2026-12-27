@@ -2695,3 +2695,4 @@ import Conjectures.ErdosIrregularPathHosts
 import Conjectures.ErdosPolynomialSampling
 import Conjectures.BaekLacedCups
 import Conjectures.ErdosThresholdSubgraphs
+import Conjectures.ErdosTriangleDegreeTriples

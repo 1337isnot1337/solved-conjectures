@@ -18205,7 +18205,13 @@ run_cmd do
     `ErdosThresholdSubgraphs.degree_book,
     `ErdosThresholdSubgraphs.prism_exact,
     `ErdosThresholdSubgraphs.book_lower_three,
-    `ErdosThresholdSubgraphs.arrayGraph_colorable]
+    `ErdosThresholdSubgraphs.arrayGraph_colorable,
+    `ErdosTriangleDegreeTriples.sharp_triangle_degrees,
+    `ErdosTriangleDegreeTriples.feasible_triples_iff,
+    `ErdosTriangleDegreeTriples.feasible_triples_eventually_iff,
+    `ErdosTriangleDegreeTriples.fixed_order_iff,
+    `ErdosTriangleDegreeTriples.max_edges,
+    `ErdosTriangleDegreeTriples.admissible_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
