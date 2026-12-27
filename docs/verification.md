@@ -1,5 +1,9 @@
 # Verification
 
+## Gerbner–Tompkins–Zhou on expansions with bounded matching number
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
 ## Mohar–Wu’s fractional Erdős–Hajnal conjecture
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.

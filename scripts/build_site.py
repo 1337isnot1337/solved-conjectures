@@ -372,6 +372,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
     "Metsch’s conjecture on lines blocking the planes of PG(5,q)": "metsch-plane-blockers",
     "Mohar–Wu’s fractional Erdős–Hajnal conjecture": "fractional-erdos-hajnal",
     "Frederickson–Yepremyan’s odd-length affine equation question": "frederickson-yepremyan-odd-affine",
