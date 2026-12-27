@@ -1575,6 +1575,16 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 
 The Lean module [`XieXuMatroidQuotients.lean`](../lean/Conjectures/XieXuMatroidQuotients.lean) proves the unconstrained case from two Lorentzian-polynomial facts, explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/xie-xu-matroid-quotients/FORMALIZATION.md). Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
 
+## Degree and balanced bipartite rainbow thresholds
+
+The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) uses no computation. The [example checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) tests the ternary sum table of order nine and searches for a proper coloring of the complete graph of order ten avoiding a rainbow two-by-four rectangle. Run it from the repository root with Python 3.10 or later.
+
+```sh
+python3 -I -B results/gilboa-hefetz-degree/check.py
+```
+
+The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md) describes the three initial row types, the search and the expected output.
+
 ## Rainbow rectangles in proper edge-colorings
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/PROOF.md) works for every positive width without computation. To reproduce the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md), run the following command at the repository root with Python 3.
