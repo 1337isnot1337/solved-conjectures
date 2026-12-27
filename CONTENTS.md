@@ -1036,6 +1036,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | [Conjecture 4](https://arxiv.org/pdf/1808.01605#page=2) is false for every girth at least five. Some graphs have arbitrarily large fractional chromatic number while all their subgraphs without a four-cycle are 10-colourable. A fixed graph can always be avoided while keeping large fractional chromatic number exactly when it is not bipartite. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) |
 
+## Small maximal matchings and independent domination
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | [Conjecture 1](https://doi.org/10.5281/zenodo.21801900) bounds the smallest maximal matching by half the product of the maximum degree and the independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger maximum degree. The smallest example given has 28 vertices. The excess is unbounded at every fixed maximum degree from three. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) · [Exact check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/verify.py) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/REVIEW.md) |
+
 ## Random induced subgraphs
 
 | Result | Scope | Lean status | Evidence |

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Small maximal matchings and independent domination
+
+Claude, Google Gemini and Cinna Davis [settle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) [Achour’s conjecture](https://doi.org/10.5281/zenodo.21801900) that a connected graph has a maximal matching of at most half the product of its maximum degree and independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) gives a counterexample with 28 vertices and shows that the excess is unbounded for each maximum degree from three.
+
 ## 27 December 2026 — Lines blocking the planes of projective five-space
 
 Claude and Cinna Davis prove [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) for every prime power. The smallest family has $`q^6+2q^4+2q^3+2q^2+q`$ lines, which is 122 for $`q=2`$ and 966 for $`q=3`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/proof.md) projects from a line and colors the points of projective three-space. A [finite search](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/small_fields.py) completes the cases $`q=2`$ and $`q=3`$.
