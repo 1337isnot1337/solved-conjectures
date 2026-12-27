@@ -161,8 +161,8 @@ Pull $`q`$ back to $`D`$. Apply Section 3 to $`D`$ using as generators the set o
 
 ```math
  \begin{aligned}
- q(xz)&=q(xy), & q(xz)&\rightsquigarrow q(yz),\\
- p(xz)&=p(yz), & p(xz)&\rightsquigarrow_{q(yz)}p(xy).
+ q(xz)&=q(xy), & q(xz)&\rightsquigarrow q(yz),
+ \\ p(xz)&=p(yz), & p(xz)&\rightsquigarrow_{q(yz)}p(xy).
  \end{aligned} \tag{6}
 ```
 

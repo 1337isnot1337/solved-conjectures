@@ -62,13 +62,16 @@ There are at most $`\sigma^{|\alpha|}\le 2^\sigma`$ possible histories, since $`
 
 At the visit for $`h`$ let $`B`$ be the current cylinder. Extend its defining segment up to a fresh coordinate bearing $`a_\alpha`$, filling intervening bits arbitrarily. Let $`B^0`$ and $`B^1`$ be the two subcylinders given by the next bit at that coordinate.
 
-* If $`B^1`$ has no point of history $`h`$, continue in $`B^1`$. No point of history $`h`$ will survive this visit.
-* Otherwise choose $`q_{\alpha,h}\in B^1`$ of that history, and continue in $`B^0`$. For all $`p\in B^0`$ of history $`h`$, record the map
-  ```math
-  i\longmapsto c\big(\{(z_{a_\alpha},q_{\alpha,h}),(i,p)\}\big)
-       \qquad(i\in S_{a_\alpha}).
-  ```
-  These edges exist by (2).
+If $`B^1`$ has no point of history $`h`$, continue in $`B^1`$. No point of history $`h`$ will survive this visit.
+
+Otherwise choose $`q_{\alpha,h}\in B^1`$ of that history, and continue in $`B^0`$. For all $`p\in B^0`$ of history $`h`$, record the map
+
+```math
+i\longmapsto c\big(\{(z_{a_\alpha},q_{\alpha,h}),(i,p)\}\big)
+     \qquad(i\in S_{a_\alpha}).
+```
+
+These edges exist by (2).
 
 At the end of the round the current cylinder is $`B_{\alpha+1}`$. Every point of it survived the visit for its own history, necessarily in the second case. Define $`f_\alpha`$ at that point by the map recorded on that visit. The total number of visits over all rounds is at most $`\delta\cdot 2^\sigma=2^\sigma<\kappa`$ in cardinality. Thus all the limit steps, including the final intersection, are justified.
 
