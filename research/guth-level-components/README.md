@@ -16,3 +16,7 @@ Take a triangulation with $`n`$ faces. Divide each face into $`m^2`$ similar tri
 The equivalent discrete question asks for a uniform bound on $`B(T_m)/(m\sqrt n)`$ along arbitrarily fine subdivisions of each triangulation. The argument from the discrete bound spaces the saddle heights so that previously glued sides contribute little length. Conversely, ordering edges by their midpoint heights and taking a connected limit charges a long circuit to just one level component, including at singular heights.
 
 The remaining problem is the uniform bound itself. A two-contact exchange can move a long interval from a shorter circuit to a longer one. The resulting increase prevents a direct induction on the maximum perimeter. The sum of all free perimeters decreases by two at every step but by itself only gives a linear bound in the number of triangles.
+
+## A shorter cut system
+
+[The total-length bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/guth-level-components/CUT.md) uses a metric refinement of Parlier’s chord selection. On a complete orientable hyperbolic surface of genus $`g`$ with $`s`$ cusps, no boundary and $`N=2g-2+s>0`$, it gives a cut system of total length at most $`C N\sqrt g`$ and a pants decomposition of total length at most $`C N\sqrt{g+1}\log(2+N)`$. For closed surfaces both orders improve the previous estimates by a factor of $`\sqrt{\log g}`$. This is a partial result for the present question because a bound on the sum allows a few very long curves.
