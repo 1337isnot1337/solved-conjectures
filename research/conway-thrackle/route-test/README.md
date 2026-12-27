@@ -7,6 +7,58 @@ The [problem and source check](https://github.com/1337isnot1337/solved-conjectur
 records the reduction and the open step. No drawing is inferred from
 survival in a relaxation.
 
+## What the pairwise test misses
+
+For a six-cycle with two pendant edges there are 728 labeled oriented
+maps with nonalternating ends at the common root. **In each of them,
+the pairwise test admits the other cycle at every even length from six
+onwards.** This is a computer-assisted statement about the relaxation,
+not about thrackleability. The actual pair of six-cycles is impossible.
+
+The [insertion proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/insertion.md)
+shows that once a list of at least three edges passes, two more edges
+can be inserted without failing the test. Hence it suffices to check
+one list of four routes in each map. In the application two of the
+cycle edges are already present, so four path edges give a six-cycle.
+A separate [doubling argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/doubling.md)
+uses a different local construction to prove survival at sufficiently
+large lengths for the fixed-window test.
+
+Run the following commands with Python assertions enabled from
+[the program directory](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-thrackle/route-test).
+
+```sh
+g++ -std=c++17 -O3 short.cpp -o short
+python3 check_short.py
+```
+
+For each of the 91 representatives described below, the
+[search](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/short.cpp)
+provides one list of four oriented routes. It draws each of the two
+end edges separately, and considers whether they can cross once.
+It tries each possible second route that can follow the first and
+cross the last. It then looks for a third route that can follow the
+second, precede the last and cross the first. A positive answer here
+needs only one witness, so the search can stop at the first list
+found for each representative.
+
+The [Python checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/check_short.py)
+reads just the proposed list, validates the required crossings of
+the retained drawing for each route, and constructs a **separate**
+drawing for each of the six pairs. It inserts the first member, then
+lifts the requested sides of the second to their subdivisions. For
+neighbors it joins at the new tip and for nonneighbors it tries one
+crossing with the first member. Each reconstructed planarization is
+audited. The checker also requires the union of symmetry orbits of
+the checked representatives to equal the enumerated set of labeled
+nonalternating maps, without overlapping orbits.
+
+The check on 27 December 2026 found 16 labeled oriented six-cycles,
+136 ways to add the first arm over those cycles and 1,432 ways to
+include both. It checked 91 four-route lists covering the 728
+nonalternating maps. These are computational checks, with no separate
+formal verification of the enumeration or code.
+
 ## Independent review
 
 On 27 December 2026 a second Codex session reviewed the manuscript with
@@ -20,6 +72,19 @@ two free tips leaves the **planarization** connected because there is
 at least one crossing. That is the connectivity used for the next
 insertion. The review found no remaining mathematical gap in the
 necessary conditions. It did not check the code, outputs or priority.
+
+A different Codex session checked the insertion proof with SHA-256
+`64d62503ac5c148de040fb4a559c7ddc43e531fdec16f02e000d5127d5071176`.
+The review covered the strip order, the exchange before all old
+crossings and compatibility with deleting a neighbor, erasing an
+arbitrary part of the new triple or erasing all of it. It also checked
+the transfer of witnesses on disconnected index sets. An
+independent check of the doubling proof, SHA-256
+`34111b49e501adfcf9fd330de2ab4306fbe5b114d285482890f2e85b9f64fec6`,
+covered the nested disk arcs, crossing counts, consistency of the
+windows, old and new crossing tests and the arithmetic of possible
+lengths. Neither reviewer found a mathematical gap. They did not
+review the software or establish priority.
 
 ## Exploratory checks
 
@@ -73,7 +138,7 @@ checks only that consecutive routes can be drawn together. The four
 output fields are the map index, the length of a surviving second
 cycle or zero if none, the number of route states expanded and the
 number of generated continuations before removing duplicates.
-All 91 representatives admitted a continuation in this relaxation.
+All 91 representatives admitted a six-cycle in this relaxation.
 
 The [pair search](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/pairs.py)
 also requires nonneighbors to be able to cross, and the

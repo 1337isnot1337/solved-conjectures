@@ -2,8 +2,11 @@
 
 **27 December 2026.** The [finite route test](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-thrackle/route-test)
 gives necessary conditions for closing one or both paths of a figure
-eight with no upper bound on their lengths. The first experiments show
-why restrictions on consecutive edges alone leave false positives.
+eight with no upper bound on their lengths. For a retained six-cycle with two pendant edges,
+all 728 labeled maps with nonalternating ends pass the pairwise tests
+at every even length of the second cycle from six onwards. This is a
+limitation of the tests, proved by checking four-route lists and
+[lengthening them](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-thrackle/route-test/insertion.md).
 Conway's conjecture remains open.
 
 **Status (2026-11-24).** The conjecture remains open in this investigation.
