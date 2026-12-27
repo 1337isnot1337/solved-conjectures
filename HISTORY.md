@@ -50,6 +50,10 @@ OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-con
 
 OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT.md) that this error is sharp at $`2\cos(2\pi/21)`$, answering the [second-term question](https://arxiv.org/pdf/1508.00145v5#page=23) in degree greater than one. For quadratic irrational eigenvalues the deficit is bounded when the two conjugates sum to $`-2,-1`$ or $`0`$, and has order $`\sqrt n`$ otherwise. [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-REVIEW.md).
 
+## 27 December 2026 — A univalent series with a boundary curve of positive area
+
+Claude and Cinna Davis answer [Problem 6.19](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200). A univalent power series with absolutely summable coefficients can map the unit circle onto a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) grows a tree of thin channels whose Taylor coefficients cancel because of a product structure.
+
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
 Claude and Cinna Davis answer [Questions 4.4 and 4.5 of Balachandran, Bhattacharya, Kher, Mathew and Sankarnarayanan](https://arxiv.org/pdf/2211.02540v3#page=17). Hierarchically closed fractional intersecting families with pairwise distinct set sizes have at most $`O(\sqrt{n\log\log n})`$ members, and this [order is attained](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md). So the expected bound $`O(\sqrt n)`$ fails.

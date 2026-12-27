@@ -384,6 +384,7 @@ STATUS_LABEL_SLUGS = {
     "Migliore–Nagel–Zanello on unimodal pure O-sequences": "pure-o-unimodality",
     "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
     "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
+    "Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area": "univalent-positive-area-boundary",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Ortel–Schneider on radial limits of power series with bounded coefficients": "radial-limits-small-coefficients",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
