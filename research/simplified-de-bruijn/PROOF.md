@@ -1,22 +1,20 @@
-# Simplified de Bruijn graphs are word-representable from word length four on
+# Which distance-restricted de Bruijn graphs are word-representable
 
 ## Statements
 
 Let $`n\ge1`$ and $`k\ge1`$. The simplified de Bruijn graph $`S(n,k)`$ has as vertices the words of length $`n`$ over $`\{0,\dots,k-1\}`$. Two distinct words are adjacent when one of them is a *shift* of the other, where the shifts of $`x_1x_2\cdots x_n`$ are the words $`x_2\cdots x_nc`$. For $`m\ge0`$, $`S_m(n,k)`$ is the subgraph induced by the words with $`|x_i-x_{i+1}|\ge m`$ for all $`i`$, so $`S_0(n,k)=S(n,k)`$.
 
-Petyuk proved that $`S(n,2)`$ is word-representable for all $`n`$, that $`S(2,k)`$ and $`S(3,k)`$ are not for $`k\ge3`$, and conjectured that $`S(n,k)`$ is not word-representable for all $`n\ge4`$ and $`k\ge3`$ ([arXiv:2210.14762v2](https://arxiv.org/abs/2210.14762v2), Conjecture 1).
+Huang, Kitaev and Pyatkin proved for $`m\ge1`$ that $`S_m(2,k)`$ is word-representable if and only if $`k\le3m`$. They also proved that $`S_m(n,k)`$ is word-representable if $`k\le4m`$ for $`n=3`$, if $`k\le5m`$ for $`n=4`$, and if $`k\le2mn`$ for $`n\ge5`$. They left open whether "if" can be replaced by "if and only if" in the last three statements ([arXiv:2312.10377v1](https://arxiv.org/abs/2312.10377v1), Section 5). The answer is yes for $`n=3`$ and no for every $`n\ge4`$.
 
-**Theorem 1.** For all $`n\ge4`$ and $`k\ge1`$ the graph $`S(n,k)`$ is word-representable. So the conjecture is false for every pair $`(n,k)`$ it covers.
+**Theorem 1.** For all $`n\ge4`$ and $`k\ge1`$ the graph $`S(n,k)`$ is word-representable. Hence $`S_m(n,k)`$ is word-representable for all $`n\ge4`$, $`m\ge0`$ and $`k\ge1`$.
 
-**Corollary.** $`S(n,k)`$ is word-representable if and only if $`k\le2`$ or $`n\notin\{2,3\}`$.
+**Theorem 2.** For $`m\ge1`$ the graph $`S_m(3,k)`$ is word-representable if and only if $`k\le4m`$.
 
-The corollary combines Theorem 1 with Petyuk's theorems. For $`n=1`$ the graph is complete.
+Theorem 1 is proved by hand. Theorem 2 uses a computer-checked refutation of one finite system.
 
-Huang, Kitaev and Pyatkin proved that $`S_m(2,k)`$ is word-representable if and only if $`k\le3m`$, and that $`S_m(n,k)`$ is word-representable if $`k\le4m`$ for $`n=3`$, if $`k\le5m`$ for $`n=4`$, and if $`k\le2mn`$ for $`n\ge5`$. They left open whether "if" can be replaced by "if and only if" in the last three statements ([arXiv:2312.10377v1](https://arxiv.org/abs/2312.10377v1), Section 5).
+For $`m=0`$, Petyuk proved that $`S(n,2)`$ is always word-representable and that $`S(2,k)`$ and $`S(3,k)`$ are not for $`k\ge3`$ ([arXiv:2210.14762v2](https://arxiv.org/abs/2210.14762v2)). With Theorem 1 this gives the full list: $`S(n,k)`$ is word-representable if and only if $`k\le2`$ or $`n\notin\{2,3\}`$. For $`n=1`$ the graph is complete.
 
-**Theorem 2.** Let $`m\ge1`$. The answer is yes for $`n=3`$ and no for every $`n\ge4`$. Precisely, $`S_m(3,k)`$ is word-representable if and only if $`k\le4m`$, and $`S_m(n,k)`$ is word-representable for all $`n\ge4`$ and all $`k`$.
-
-Theorem 1 is proved by hand. The case $`n=3`$ of Theorem 2 uses a computer-checked refutation of one finite system.
+**Earlier work on Petyuk's conjecture.** Petyuk conjectured that $`S(n,k)`$ is not word-representable for all $`n\ge4`$ and $`k\ge3`$. This was already refuted before the present proof. A 3-colouring of $`S(4,3)`$, which makes it word-representable, was published on 27 November 2026 in [open-math-results](https://github.com/kolinhuang0427/open-math-results/blob/main/targets/petyuk-2210.14762-conj1/COUNTEREXAMPLE.md) and then in Lean in [open-math-agents](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/arxiv-2210.14762.lean). The first record credits Knisley, Nigussie and Pór ([JCMCC 73, 2010](https://dc.etsu.edu/etsu-works/16830)) with the 3-colourability of $`S(n,3)`$ for all $`n\ge4`$ under another name. We have seen only the abstract of that paper. Theorem 1 shows that the conjecture fails for every pair it covers, including the pairs with $`k\ge4`$, which the first record lists as open. The graph $`S(4,4)`$ is not 3-colourable, so 3-colourability cannot settle them all.
 
 ## Semi-transitive orientations
 
@@ -104,13 +102,11 @@ x_r=y_{r+1}\qquad(1\le r\le n-1).\tag{3}
 
 **Case $`j=0`$, $`i\ge3`$.** By Lemma 1, $`x_1\ge\cdots\ge x_{i+3}`$. By (1) and (3), $`x_r=y_{r+1}=x_{i+r+1}`$ for $`1\le r\le n-1`$. For $`r=1`$ this gives $`x_1=\cdots=x_{i+2}`$. The sequence $`x_1\cdots x_{i+n}`$ has period $`i+1`$, so it is constant and $`w_0=w_1`$, a contradiction.
 
-All cases with $`i+j\ge3`$ are covered, so the orientation is semi-transitive. This proves Theorem 1. ∎
+All cases with $`i+j\ge3`$ are covered, so the orientation is semi-transitive. So $`S(n,k)`$ is word-representable. The graph $`S_m(n,k)`$ is an induced subgraph of $`S(n,k)`$, and word-representability passes to induced subgraphs. This proves Theorem 1. ∎
 
-## The graphs $`S_m(n,k)`$
+## Proof of Theorem 2
 
-For $`n\ge4`$, $`S_m(n,k)`$ is an induced subgraph of $`S(n,k)`$. Word-representability passes to induced subgraphs, so $`S_m(n,k)`$ is word-representable for all $`m`$ and $`k`$.
-
-Let $`n=3`$ and $`m\ge1`$. Huang, Kitaev and Pyatkin proved that $`S_m(3,k)`$ is word-representable for $`k\le4m`$. Let $`k\ge4m+1`$. The words of $`S_m(3,k)`$ over the letters $`0,m,2m,3m,4m`$ induce a copy of $`S_1(3,5)`$, because two of these letters differ by at least $`m`$ exactly when they are distinct. So Theorem 2 follows from the next proposition.
+Let $`m\ge1`$. Huang, Kitaev and Pyatkin proved that $`S_m(3,k)`$ is word-representable for $`k\le4m`$. Let $`k\ge4m+1`$. The words of $`S_m(3,k)`$ over the letters $`0,m,2m,3m,4m`$ induce a copy of $`S_1(3,5)`$, because two of these letters differ by at least $`m`$ exactly when they are distinct. So Theorem 2 follows from the next proposition.
 
 **Proposition 3** (computer-checked). $`S_1(3,5)`$ has no semi-transitive orientation.
 
@@ -125,9 +121,8 @@ With one Boolean variable per edge these conditions give 6,288 clauses. They are
 ## Remarks
 
 - The orientation depends on three comparisons only, so the same proof works over any totally ordered alphabet.
-- Theorem 1 does not reduce to the fact that 3-colourable graphs are word-representable. An exact computation shows that $`S(4,k)`$ is not 3-colourable for $`k=4,5,6`$. It also gives 3-colourings of $`S(4,3)`$, $`S(5,3)`$, $`S(5,4)`$ and $`S(5,5)`$, so the first case $`S(4,3)`$ of the conjecture already fails by that fact alone.
+- An exact computation shows that $`S(4,k)`$ is not 3-colourable for $`k=4,5,6`$. It also gives 3-colourings of $`S(4,3)`$, $`S(5,3)`$, $`S(5,4)`$ and $`S(5,5)`$.
 - Word length four is needed. Petyuk's theorem on $`S(3,k)`$ shows that no orientation works for $`n=3`$ and $`k\ge3`$.
-- Knisley, Nigussie and Pór ([JCMCC 73, 2010](https://dc.etsu.edu/etsu-works/16830)) state that overlap graphs, a family containing the de Bruijn graphs, are 3-colourable when the word length is large enough for the given alphabet. We have only seen the abstract. If their convention for loops matches, this already refutes the conjecture for long words over each fixed alphabet. It does not give Theorem 1.
 
 ## Verification
 
@@ -136,6 +131,6 @@ With one Boolean variable per edge these conditions give 6,288 clauses. They are
 - `python3 verify.py` builds the orientation of Theorem 1 on 16 graphs, up to $`S(4,6)`$, $`S(5,4)`$, $`S(7,3)`$ and $`S(8,2)`$. It checks that the orientation is acyclic and that no directed path with three or more arcs joins adjacent vertices. This is a check of the statement on small cases, not part of the proof.
 - `python3 verify.py cnf s135.cnf` writes the system for Proposition 3. Its SHA-256 is `4fb6c781199cd1ce76981d0fa5608d6729ecd3f07e37c0637ea05c94d42fe977`.
 - [rup.cpp](rup.cpp) checks a clausal refutation by unit propagation. Glucose 4, called through python-sat 1.9, produced a refutation, and the checker accepted it after 63,970 steps. It rejects a truncated refutation and a false step. CaDiCaL 1.5.3 also reports the system unsatisfiable.
-- A second encoding, written separately from the word patterns instead of the graph, is also unsatisfiable, with and without the source condition.
+- `python3 verify.py cnf2 second.cnf` writes a second encoding, built from words instead of the graph and without assuming a source. CaDiCaL 1.5.3 reports it unsatisfiable too. This run has no checked refutation, but it indicates that Proposition 3 does not depend on condition 3.
 
 The proof has not been formalized in Lean and has not been refereed.

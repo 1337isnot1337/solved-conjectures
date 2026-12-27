@@ -3,6 +3,8 @@
 
 verify.py            brute-force check of the orientation in Theorem 1 on S(n,k) for small n, k
 verify.py cnf FILE   write the CNF used for Theorem 2 (S_1(3,5) has no semi-transitive orientation)
+verify.py cnf2 FILE  write a second encoding of the same conditions, built from words instead of the graph,
+                     without assuming a source
 """
 import itertools, sys
 
@@ -89,10 +91,43 @@ def s135_cnf(path):
         f.write(f"p cnf {n} {len(clauses)}\n" + "".join(" ".join(map(str, c)) + " 0\n" for c in clauses))
     return len(words), n, count, len(clauses)
 
+def s135_cnf2(path):
+    """Second encoding.  The edge apqc (a != p != q != c) joins apq and pqc; variable e(apqc): directed apq -> pqc.
+
+    The edges with middle letters pq form a K_{4,4}.  An acyclic orientation of it without a directed path of three
+    arcs has e(apqc) depending only on apq or only on pqc; t(pq) says which.  No source is assumed.
+    """
+    var, clauses = {}, []
+    def v(*key):
+        return var.setdefault(key, len(var) + 1)
+    for w in itertools.product(range(5), repeat=4):
+        a, p, q, c = w
+        if a != p != q != c:
+            e, t, g, h = v("e", w), v("t", p, q), v("g", (a, p, q)), v("h", (p, q, c))
+            clauses += [[-t, -g, e], [-t, g, -e], [t, -h, e], [t, h, -e]]
+    for w in itertools.product(range(5), repeat=4):
+        rot = [w[i:] + w[:i] for i in range(4)]
+        if w == min(rot) and all(w[i] != w[i - 1] for i in range(4)):
+            e = [v("e", x) for x in rot]
+            if w[:2] == w[2:]:                            # abab and baba are the same edge read in both directions
+                clauses += [e[:2], [-x for x in e[:2]]]
+            else:                                         # 4-cycle of rotations
+                for t in itertools.combinations(e, 3):
+                    clauses += [list(t), [-x for x in t]]
+    for a, b, c in itertools.permutations(range(5), 3):
+        if a < b and a < c:                               # triangle abc, bca, cab
+            e = [v("e", (a, b, c, a)), v("e", (b, c, a, b)), v("e", (c, a, b, c))]
+            clauses += [e, [-x for x in e]]
+    with open(path, "w") as f:
+        f.write(f"p cnf {len(var)} {len(clauses)}\n" + "".join(" ".join(map(str, c)) + " 0\n" for c in clauses))
+    return len(var), len(clauses)
+
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "cnf":
         v, e, cyc, m = s135_cnf(sys.argv[2])
         print(f"S_1(3,5): {v} vertices, {e} edges, {cyc[3]} triangles, {cyc[4]} 4-cycles, {m} clauses -> {sys.argv[2]}")
+    elif len(sys.argv) == 3 and sys.argv[1] == "cnf2":
+        print("second encoding: %d variables, %d clauses" % s135_cnf2(sys.argv[2]))
     else:
         for n, k in [(4, k) for k in range(1, 7)] + [(5, k) for k in range(1, 5)] + [(6, 1), (6, 2), (6, 3), (7, 2), (7, 3), (8, 2)]:
             print(f"S({n},{k}): {check_rule(n, k)} vertices, orientation is semi-transitive", flush=True)

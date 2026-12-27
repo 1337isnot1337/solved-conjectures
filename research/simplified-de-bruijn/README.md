@@ -1,9 +1,9 @@
-# Word-representability of simplified de Bruijn graphs
+# Word-representability of de Bruijn-type graphs
 
 Tracking issue: https://github.com/1337isnot1337/solved-conjectures/issues/3246
 
-**Status.** Written candidate proof, awaiting independent review.
+**Status.** Reviewed. Publication in https://github.com/1337isnot1337/solved-conjectures/pull/3254 .
 
-- Conjecture 1 of Petyuk, https://arxiv.org/abs/2210.14762v2 , says that $`S(n,k)`$ is not word-representable for $`n\ge4`$ and $`k\ge3`$. [PROOF.md](PROOF.md) shows that $`S(n,k)`$ is word-representable for all $`n\ge4`$ and all $`k`$.
-- The open problem in Section 5 of Huang, Kitaev and Pyatkin, https://arxiv.org/abs/2312.10377v1 , is answered for $`n=3`$ (yes, with a computer-checked step) and for $`n\ge4`$ (no).
-- [verify.py](verify.py) and [rup.cpp](rup.cpp) are the checks.
+The target is the open problem in Section 5 of Huang, Kitaev and Pyatkin, https://arxiv.org/abs/2312.10377v1 . [PROOF.md](PROOF.md) answers it: yes for word length 3 (with a computer-checked step) and no for every longer length.
+
+Petyuk's Conjecture 1, https://arxiv.org/abs/2210.14762v2 , was refuted earlier by others. See the credits in the proof file. An earlier version of this folder presented the result as a new refutation of that conjecture. That was wrong.
