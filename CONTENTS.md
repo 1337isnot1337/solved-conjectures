@@ -815,6 +815,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | A connected graph is finite if every vertex has a finite, connected, noncomplete strongly regular link with the same parameters. The proof treats local nonadjacent pairs with exactly one common neighbor, completing the earlier results of Weetman and Chen. | Partial | [Proof](results/weetman-locally-strongly-regular/PROOF.md) · [Sources and self-audit](results/weetman-locally-strongly-regular/REVIEW.md) · [Exact algebra check](results/weetman-locally-strongly-regular/check.py) · [Lean scope](results/weetman-locally-strongly-regular/FORMALIZATION.md) |
 
+## Vertex-transitive Seymour orientations
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | A finite vertex-transitive orientation has second out-spheres no larger than its first precisely when it is an iterated lexicographic product of edgeless graphs, directed cycle powers and vertex-transitive regular tournaments. This includes all Cayley orientations satisfying the inequality. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) |
+
 ## Small Davenport constants of extraspecial groups
 
 | Result | Scope | Lean status | Evidence |

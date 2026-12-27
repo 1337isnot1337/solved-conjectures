@@ -4,6 +4,7 @@ These results have no checked Lean proof of the stated claim or of a step in its
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Not formalized | [Written classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md). Both directions and the Cayley consequence have written proofs. The general directed girth conjecture remains open. |
 | Erdős’s ordinal pentagon question | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/PENTAGON.md). The construction gives relative consistency of failure. The truth of the pentagon relation in ZFC remains open. |
 | Erdős–Lovász Tihany for claw-free graphs (Erdős 628) | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/SIZES.md). The general problem remains open. Two earlier double-critical announcements would imply the claw-free conclusions. The review records the limits of the comparison. |
 | Erdős–Lovász–Simmons–Straus on line crossings | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/PROOF.md). The unrestricted conjecture and general inverse threshold remain open. |
