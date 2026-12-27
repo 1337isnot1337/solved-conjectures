@@ -950,6 +950,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | [Rank problem and Question 4.11](https://nyjm.albany.edu/j/2020/26-12p.pdf#page=26). A finite rational matrix preserves D-sets and quasi-central sets exactly when it is image partition regular. It preserves strong centrality exactly when all entries are nonnegative and the distinct rows are independent. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) · [Strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) |
 
+## Four strictly different conclusions of the central sets theorem
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | The fixed, mixed finite, mixed countable and simultaneous versions are strictly increasing in strength on the positive integers and integers. Each weaker condition with signed polynomials can hold while the next fails even for the identity. This answers [De–Hindman–Strauss 2.9](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=11) and [4.5](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=20) and [Goswami–Luperi Baglini–Patra 23](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/PROOF.md) · [Countable case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/BRANCHES.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/AUDIT.md) |
+
 ## Finite sums and image maximality
 
 | Result | Scope | Lean status | Evidence |
