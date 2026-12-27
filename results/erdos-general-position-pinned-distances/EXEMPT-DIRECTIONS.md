@@ -51,7 +51,7 @@ Here is how the existing compactness argument applies. This also identifies prec
 - By [farthest-site sampling and the chain argument](https://github.com/1337isnot1337/solved-conjectures/blob/7577f8ae8818269aed9b1ad66822e21dab9b71f2/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md#farthest-site-sampling-forces-many-convex-hull-vertices), some weak limit of the two normalized scalar ranks defining an acute sector has a closed coordinatewise chain of positive mass. In that proof the sampled sites need no three collinear and no four cocircular, which holds with probability $`1-o(1)`$ for each fixed sample size by the two concentration bounds. At ambient pins only the local cap is used. More explicitly, apply (1) to the pins of each farthest piece and its conflict set. The half-sample estimate there gives, for fixed large $`m`$ and $`h_m`$ the number of hull vertices of a uniform $`m`$-sample,
 
 ```math
- 1/(16m) \ \ll_{K,B}\
+ 1/(16m) \ll_{K,B}
  m^{-4/3}(\mathbb E h_m)^{1/3}+m^{-2}\mathbb E h_m+o_n(1).
 ```
 
@@ -109,7 +109,7 @@ by (3) and the support of $`\psi`$. It is arbitrarily small for large $`T`$.
 We need a rank separation uniform as the localization shrinks. For each $`i`$, disintegrate its one-site rank on $`H`$ over position $`t`$, writing $`\nu_{i,t}`$ for the conditional probability on $`[0,1]`$. For each $`J`$ consider the intervals
 
 ```math
- I_b=[b/J,(b+2)/J]\cap[0,1],\qquad 0\le b<J.
+ I_b=[b/J,(b+2)/J]\cap[0,1],\qquad 0\le b\lt J.
 ```
 
 For each $`i,I`$ write $`p_{i,I}(t)=\nu_{i,t}(I)`$ and choose a largest atom of this measure in $`I`$ whenever there is one. Write $`e_{i,I}(t)`$ for the mass in $`I`$ remaining after that atom is removed, or the whole mass when there is no atom. This is measurable. For instance enumerate the quantiles at rational cumulative levels, evaluate their singleton masses, and take the first maximizer of positive mass in $`I`$. Every atom appears among those quantiles. Use zero for $`p,e`$ outside $`H`$. Require $`a`$ to be a differentiation point for all these countably many bounded functions as well as $`\mathbf1_H`$.
@@ -147,7 +147,7 @@ Use one reference normal $`v`$ from the subset and reverse other normals if nece
 Put $`\eta=1/(1000k)`$ and take $`M=1000k`$ widths
 
 ```math
- W_j=(4/\eta)(10/\eta)^j\Delta R,\qquad 0\le j<M.
+ W_j=(4/\eta)(10/\eta)^j\Delta R,\qquad 0\le j\lt M.
 ```
 
 The intervals $`(\eta W_j,8W_j)`$ are pairwise disjoint. Choose a width $`W`$ for which at most $`1/M`$ of this block's weight has $`t`$ in that interval and discard that part. Split the block into strips of width $`W`$ in height $`h`$, using a shift uniform modulo $`W`$.
@@ -158,8 +158,8 @@ The intervals $`(\eta W_j,8W_j)`$ are pairwise disjoint. Choose a width $`W`$ fo
 All remaining small triples in any one strip use directions in just one connected component. Otherwise take two with pins $`x,x'`$ and directions $`i,j`$ in different components. The associated quantile lines $`L_i,L_j`$ satisfy
 
 ```math
- \operatorname{dist}(x,L_i)\le\eta W,\qquad
- \operatorname{dist}(x,L_j)\le \eta W+W+4T\Delta R .
+ \mathop{\mathrm{dist}}(x,L_i)\le\eta W,\qquad
+ \mathop{\mathrm{dist}}(x,L_j)\le \eta W+W+4T\Delta R .
 ```
 
 The second bound follows by comparing the reference and $`j`$-th projections of $`x-x'`$. Since the sine between the lines is at least $`\Delta/(2k)`$, the intersection is within $`C(k,T)R`$ of $`a`$. Indeed its distance to $`x`$ is at most the sum of the two bounds divided by the sine, and $`W/(\Delta R)`$ is bounded solely in terms of $`k`$. There are only finitely many intersections at the fixed quantile resolution $`J`$, and all their limits were excluded in the choice of $`a`$. This is impossible for all sufficiently small $`R`$ and all sufficiently large $`n`$, regardless of how small $`\Delta`$ is.

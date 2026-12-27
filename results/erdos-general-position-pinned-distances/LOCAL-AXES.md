@@ -81,7 +81,7 @@ In particular those two ranks are distinct.
 The gap in (3) between the two endpoint ranks stays bounded below after a small exceptional mass is discarded. Let $`\nu_t`$ denote the conditional distribution of the one-site rank $`r`$ at position $`t\in H`$. For each integer $`J\ge1`$ use the intervals
 
 ```math
- I_b=[b/J,(b+2)/J]\cap[0,1],\qquad 0\le b<J .
+ I_b=[b/J,(b+2)/J]\cap[0,1],\qquad 0\le b\lt J .
 ```
 
 For each $`t`$ in $`H`$ and each interval remove one largest atom of $`\nu_t`$ in the interval, if any, and let $`g_J(t)`$ be the maximum remaining interval mass. Set it to zero off $`H`$. The atom can be selected measurably by testing quantiles at rational levels, as in [the earlier rank argument](https://github.com/1337isnot1337/solved-conjectures/blob/335ba7b055c2b421e3ed017540bcd92186438975/research/erdos-site-centered-pinned-distances/EXEMPT-DIRECTIONS.md#2-a-localization-with-separated-normal-ranks). For each fixed conditional measure, $`g_J(t)\to0`$. Otherwise by compactness some shrinking intervals have mass bounded away from zero even after removal, contrary to the vanishing mass of punctured neighborhoods of their limiting point.
@@ -101,7 +101,7 @@ Take these lists before choosing the point $`a`$. They can be padded by repetiti
 For a representative $`W`$ and slot $`i`$ put
 
 ```math
- D_n(q)=\operatorname{dist}(q,W),\qquad
+ D_n(q)=\mathop{\mathrm{dist}}(q,W),\qquad
  S_n(x)=|\sin\angle(L_i(x),W)|.
 ```
 
@@ -109,7 +109,7 @@ For each of $`q=x,y_1,y_2,y_3`$ include the ratio $`D_n(q)/S_n(x)`$ as an extra 
 
 ```math
  \lim_{\epsilon\downarrow0}\limsup_{R\downarrow0}
- \Pr_{w_R}\big(0<Q\le\epsilon,\ \text{window}\big)=0 .
+ \Pr_{w_R}\big(0\lt Q\le\epsilon,\ \text{window}\big)=0 .
  \tag{4}
 ```
 

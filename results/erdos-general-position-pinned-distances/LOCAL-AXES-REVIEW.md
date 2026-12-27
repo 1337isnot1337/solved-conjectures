@@ -1,5 +1,7 @@
 # Checking the pin-dependent bisector theorem
 
+The proof hashes refer to the [reviewed research versions](https://github.com/1337isnot1337/solved-conjectures/tree/2fc915666c04cab84e785274745507487bfc4cc7/research/erdos-site-centered-pinned-distances). The published versions change only the typesetting of inequalities, the distance operator and spacing in a display for GitHub rendering.
+
 ## Independent mathematical readings
 
 The proof of the local-axis theorem has SHA-256 `9e792d2303ff3400c670e8de0ec5594834a5d00591eff1ce38e0e2aa1ec61880`. It uses the [exceptional-direction theorem and its proof](https://github.com/1337isnot1337/solved-conjectures/blob/335ba7b055c2b421e3ed017540bcd92186438975/research/erdos-site-centered-pinned-distances/EXEMPT-DIRECTIONS.md). The earlier paper treats parallel families and gives the common reductions to a graph and the ordering argument. The following readings took those inputs as given after their [separate checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-general-position-pinned-distances/EXEMPT-DIRECTIONS-REVIEW.md).

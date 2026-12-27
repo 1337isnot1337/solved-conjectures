@@ -7,8 +7,8 @@ Let $`P`$ be a planar set of $`n`$ points with at most three sites on any positi
 **Theorem.** Fix $`0<\varepsilon<1`$ and nonnegative integers $`K,B`$. There are $`c,\delta,\kappa>0`$ and $`n_0`$ depending only on these parameters such that the following holds for $`n\ge n_0`$. Suppose the mean number of distinct positive distances at a site is at most $`(1/3+c)n`$. Call an axis intermediate if
 
 ```math
- K<r_L<\varepsilon\sqrt n,\qquad
- B<u_L<\varepsilon n,\qquad
+ K\lt r_L<\varepsilon\sqrt n,\qquad
+ B\lt u_L<\varepsilon n,\qquad
  u_L>\frac{\kappa r_L^2}{(1+\log r_L)^2}.
 ```
 
