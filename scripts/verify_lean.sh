@@ -10244,6 +10244,7 @@ modules=(
   Conjectures.BurrErdosPerturbedSequences
   Conjectures.AlladiErdosHoggattPartitions
   Conjectures.PachRazSolymosiRigidity
+  Conjectures.ErdosWeakDeltaSystems
   Conjectures.ErdosPolynomialSampling.Basic
   Conjectures.ErdosPolynomialSampling.Design
   Conjectures.ErdosPolynomialSampling.Norm

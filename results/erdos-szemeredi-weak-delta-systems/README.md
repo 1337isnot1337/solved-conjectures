@@ -28,8 +28,8 @@ The constant $`\sqrt 2`$ is sharp **within the binary tree model of §1 of the p
 * The proof gives the finite construction, the asymptotic estimate and the entropy bound for binary trees with nested cores. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/PROOF.md>
 * The review checks the original question and the proof, compares earlier constructions and gives a short argument for the power gain alone. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/REVIEW.md>
 
-OpenAI Codex developed the argument and checked it in separate review passes. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-weak-delta-sparse-uniform) groups the statements from this paper. Each theorem awaits a proof.
+OpenAI Codex developed the argument and checked it in separate review passes. The theorems were later [verified in Lean](FORMALIZATION.md). There is no external refereeing.
+**Lean status:** complete. The written theorems are [proved in Lean](FORMALIZATION.md). The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-weak-delta-sparse-uniform) states them with proof placeholders.
 
 <details>
 <summary>Citation</summary>

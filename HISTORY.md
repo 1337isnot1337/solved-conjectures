@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the weak Δ-system bounds
+
+A new Lean module proves the [lower bound for weak Δ-free families and the matching tree upper bound](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the polynomial sampling results
 
 A new Lean module proves the [results on sampling at the vertices of a regular polygon](results/erdos-polynomial-sampling/FORMALIZATION.md).
