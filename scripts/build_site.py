@@ -203,6 +203,7 @@ PARTIAL_CATEGORIES = {
     "erdos-450-divisor-windows": "Number theory, packing and partitions",
     "fischler-rivoal-e-values": "Number theory, packing and partitions",
     "erdos-purdy-triangle-shapes": "Graph theory and discrete geometry",
+    "ternary-weak-lefschetz": "Commutative algebra",
     "naor-extension-products": "Analysis and geometry",
     "erdos-faudree-subdivided-stars": "Graph theory and discrete geometry",
     "conforti-cornuejols-rank-three": "Combinatorics",
@@ -373,7 +374,10 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Croft’s question on rotating a body inside a convex set": "croft-rotation",
+    "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
+    "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",
     "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
@@ -510,6 +514,7 @@ STATUS_LABEL_SLUGS = {
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Erdős–Nešetřil conjecture (partial)": "erdos-nesetril",
     "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
+    "Weak Lefschetz in three variables": "ternary-weak-lefschetz",
     "Lipschitz extension on Euclidean products": "naor-extension-products",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
     "Caccetta–Häggkvist conjecture (partial)": "caccetta-haggkvist",
@@ -816,6 +821,7 @@ STATUS_LABEL_SLUGS = {
     "Jeffries’s hypertournament conjecture": "jeffries-hypertournaments",
     "Mauldin’s matrix-ring dimension problem": "mauldin-matrix-subrings",
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+    "Hindman–Strauss on images in dense sets and J-sets": "hindman-strauss-density-j",
     "Hindman–Strauss on matrix preimages of large sets": "hindman-strauss-largeness",
     "Hindman–Leader–Strauss on finite sums and image maximality": "hindman-leader-strauss-consecutive-triples",
     "Ivan–Leader–Zamboni on monochromatic initial sums": "ivan-leader-zamboni-initial-sums",
@@ -845,6 +851,7 @@ STATUS_LABEL_SLUGS = {
     "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
     "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
     "Ruzsa’s exponent gap for higher sumsets": "ruzsa-higher-sumsets",
+    "Griffiths’s question on consecutive restricted sumsets": "griffiths-restricted-sums",
     "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
     "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
     "Grekos’s typical order problem": "grekos-typical-order",

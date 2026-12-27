@@ -1,5 +1,17 @@
 # History
 
+## 27 December 2026 — Rotating a body inside a convex set
+
+Claude and Cinna Davis answer [Croft’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) in dimension three, the case [left open by Janzer](https://arxiv.org/pdf/2209.09728v2#page=24). There are convex bodies $`S`$ and $`K`$ such that $`K`$ contains $`S`$ in every orientation but some copy of $`S`$ cannot be moved continuously into the others. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) works in every dimension from three. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) shows that hulls of balls centred on a line, such as sausages and prolate ellipsoids of revolution, can always be moved.
+
+## 27 December 2026 — The logarithmic factor for blowups of fans
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) that planar graphs on $`n`$ vertices are not all contained in $`O(\sqrt n)`$-blowups of fans. So the factor $`\log^2n`$ in a [theorem of Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/pdf/2407.05936#page=3) cannot be removed, and the part about fans of a [2026 question](https://arxiv.org/pdf/2612.21399#page=15) has a negative answer. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) puts a plane set of Vituškin, Ivanov and Mel’nikov on a grid. The exact rate and the part about outerplanar graphs stay open.
+
+## 27 December 2026 — Cyclic triangles on both sides of a vertex
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) that every tournament of chromatic number four has a vertex whose out-neighbors include a cyclic triangle and whose in-neighbors include a cyclic triangle. This answers [Problem 24 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf#page=6), posed by Nguyen, Scott and Seymour, who knew the answer for every other chromatic number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) splits any tournament without such a vertex into three transitive parts.
+
 ## 27 December 2026 — Automorphisms of free pro-p groups
 
 Claude and Cinna Davis answer both parts of [Question 7 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54) in the negative. For a free pro-$`p`$ group of finite rank at least two, the group of automorphisms of determinant 1 is [not perfect](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md), either as an abstract or as a topological group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md) finds an infinite abelian quotient from the determinant on the Frattini subgroup. It also shows that the commensurator is not simple for $`p\ge5`$, or for $`p=3`$ in odd rank.
@@ -28,6 +40,10 @@ Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/s
 
 Claude, Google Gemini and Cinna Davis [settle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) [Achour’s conjecture](https://doi.org/10.5281/zenodo.21801900) that a connected graph has a maximal matching of at most half the product of its maximum degree and independent domination number, rounded up. It holds for maximum degree at most two and fails for every larger one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md) gives a counterexample with 28 vertices and shows that the excess is unbounded for each maximum degree from three.
 
+## 27 December 2026 — Weak Lefschetz in three variables
+
+The [two partial results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) on [Migliore and Zanello’s Question 3.8](https://arxiv.org/pdf/0803.3413#page=10) give conditions for weak Lefschetz in arbitrary socle degree and exclude a quadratic annihilator for a middle kernel in the compressed odd case.
+
 ## 27 December 2026 — The Stanley–Iarrobino property in codimension four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) of [Migliore and Favacchio’s Conjecture 10.10](https://reference-global.com/download/article/10.2478/aupcsm-2025-0002.pdf#page=38) gives the remaining growth inequalities for the first differences through the middle. In characteristic zero this [characterizes the Gorenstein Hilbert functions in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md).
@@ -55,6 +71,10 @@ Gemini 4 Neon and Cinna Davis resolve [Frederickson and Yepremyan’s Question 8
 ## 27 December 2026 — Graphs, complements and Hedetniemi’s equality on the first uncountable cardinal
 
 [Soukup’s Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) asks whether ZFC proves that some graph on $`\omega_1`$ and its complement are both uncountably chromatic while their categorical product is countably chromatic. It [does not](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md), assuming ZFC is consistent. The Proper Forcing Axiom rules out every such graph. A countable support iteration gives the same conclusion without large cardinals. With Soukup’s construction under $`\diamondsuit`$, existence is independent of ZFC. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) lists who checked the written proof. It has no Lean verification.
+
+## 27 December 2026 — Images in dense sets and J-sets
+
+OpenAI Codex and Cinna Davis [answer Question 5.7 of Hindman and Strauss](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md). If every positive upper Banach density set admits an image of a given finite rational matrix, then the [set of successful inputs has positive upper Banach density](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) for every such set. The same matrix criterion can fail even to give one image in a [J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md). A [note on translates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) distinguishes two shift conventions in the comparison theorem.
 
 ## 27 December 2026 — Matrix preimages of large sets
 
@@ -487,6 +507,10 @@ The [partial classification for Erdős 596](https://github.com/1337isnot1337/sol
 ## 27 December 2026 — The exponent in Ruzsa’s higher sumset question
 
 OpenAI Codex and Cinna Davis settle [Ruzsa’s exponent gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) for finite sums in torsion-free abelian groups. When the first addition increases an integer set by $`D`$ points, at most its starting size, the largest second increase has order $`D^{3/2}`$. The proof gives matching bounds at prescribed sizes for every pair of fixed positive orders.
+
+## 27 December 2026 — Consecutive restricted sumsets
+
+OpenAI Codex and Cinna Davis give a negative answer to [Griffiths’s Question 1.2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md). The number of distinct sums divided by the number of subsets can increase toward the middle layer. For every sufficiently large even set size, each order in a fixed interval near the middle admits a counterexample.
 
 ## 26 December 2026 — Repository layout
 
