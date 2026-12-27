@@ -11,6 +11,8 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
          StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
          StarBlocks StarMaxima StarGreedy StarGreedySuffix
+         StarFirstDefs StarFirstCost StarFirstGreedy StarFirstExposure
+         StarFirstClosure StarFirstLower StarFirst
          StarLocal StarWalk StarSteiner StarStability
          StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple
          StarConvex StarPointwise StarNeighborhood StarRounding StarResidual StarResidue
@@ -41,6 +43,7 @@ import SuffixBounds
 import StarUpper
 import StarMaxima
 import StarGreedySuffix
+import StarFirst
 import StarRigidity
 import StarFortyEight
 import StarRoundedExamples
@@ -273,6 +276,49 @@ example : (∏ k ∈ Ico 5 7, greedyDegrees k) < (∏ k ∈ Ico 1 3, greedyDegre
     (by decide) (by decide +kernel) (by decide +kernel)
     (by unfold LastDegreeMaximal; decide +kernel)
   exact ⟨by decide +kernel, h.2.1.trans (by unfold suffixMaximum; decide +kernel)⟩
+
+-- The first degree is arbitrary. Only the degrees from level two
+-- onward must be at most the final one.
+example (r n : ℕ) (d : ℕ → ℕ) (hr : 3 ≤ r) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (last : ∀ k ∈ Ico 2 r, d k ≤ d (r-1)) (fit : (∏ k ∈ Ico 1 r, d k) ≤ n) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    let s := ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      n^i * (∏ k ∈ Ico i r, d k)^(r-i)
+    let m := (Ico 2 r).sup fun i =>
+      n^(r-i) * (∏ k ∈ Ico 1 i, d k)^(i-1) * ∏ k ∈ Ico 1 (i+1), d k
+    starMaximum r n d ≤ u * relationMaximum r n d ∧
+      relationMaximum r n d ≤ max s m ∧
+      max s m ≤ max ((4*r)^r) v * starMaximum r n d := by
+  have h := greedy_first_bounds hr room pos split last
+  change blockProduct d 1 r ≤ n at fit
+  rw [firstMaximum, ite_eq_left fit, suffixMaximum_of_fits pos fit] at h
+  exact h
+
+example (r n : ℕ) (d : ℕ → ℕ) (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (split : ∃ i ∈ Ico 1 r, 1 < d i) (full : n ≤ ∏ k ∈ Ico 1 r, d k) :
+    relationMaximum r n d = n^r :=
+  first_full_relation pos split full
+
+example (r n i : ℕ) (d : ℕ → ℕ) (lo : 2 ≤ i) (hi : i < r) (split : 1 < d 1)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (fit : (∏ k ∈ Ico 1 r, d k) ≤ n) :
+    ∃ R : Finset (Fin r → Fin n), Obstructing R d ∧
+      R.card = n^(r-i) * (∏ k ∈ Ico 1 i, d k)^(i-1) * ∏ k ∈ Ico 1 (i+1), d k :=
+  first_marked_lower lo hi split pos fit
+
+-- The marked pair gives a strictly larger term than every suffix.
+def firstDegrees (i : ℕ) : ℕ := if i = 1 then 6 else if i = 6 then 2 else 1
+
+example : suffixMaximum 7 17 firstDegrees = 50761728 ∧
+    relationMaximum 7 17 firstDegrees = 51114852 := by
+  have suffix : suffixMaximum 7 17 firstDegrees = 50761728 := by decide +kernel
+  have marked : firstMaximum 7 17 firstDegrees = 51114852 := by decide +kernel
+  have strict : suffixMaximum 7 17 firstDegrees < firstMaximum 7 17 firstDegrees := by
+    rw [suffix, marked]
+    decide
+  exact ⟨suffix, (first_relation_exact (by decide) (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) strict).trans marked⟩
 
 -- Equation (2) on the finite maxima, with the factors expanded.
 example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
@@ -836,6 +882,12 @@ run_cmd do
       ``Stars.lastDegreeMaximal_of_monotone, ``Stars.greedy_interval_le_suffix,
       ``Stars.greedy_suffix_relation, ``Stars.suffix_maximum_lower, ``Stars.greedy_suffix_bounds,
       ``Stars.suffixMaximum_of_fits,
+      ``Stars.peak_mono, ``Stars.greedy_order, ``Stars.words_step,
+      ``Stars.words_interval, ``Stars.greedy_test_bound, ``Stars.greedy_interval_le_suffix_from,
+      ``Stars.first_prefix_mono, ``Stars.first_cost_bound, ``Stars.first_marked_inactive,
+      ``Stars.first_assignments, ``Stars.first_exposure, ``Stars.first_closure,
+      ``Stars.first_marked_lower, ``Stars.first_full_relation, ``Stars.first_relation_bound,
+      ``Stars.first_construction_bound, ``Stars.first_relation_exact, ``Stars.greedy_first_bounds,
       ``Stars.linkMaximum_isGreatest, ``Stars.linkMaximum_bound, ``Stars.linkMaximum_le,
       ``Stars.polynomial_maximum_lower, ``Stars.plane_maximum,
       ``Stars.subset_linkBlock, ``Stars.subset_linkBlock_of_edge, ``Stars.ShortLinks.block_card_le,

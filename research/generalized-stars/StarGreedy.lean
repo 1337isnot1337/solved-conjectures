@@ -16,10 +16,10 @@ open Finset
 variable {V A : Type*} [DecidableEq A]
 
 /-- Maximum support over the prefixes that actually occur. -/
-private def peak (R : Finset (V → A)) (S : Finset V) (y : V) : ℕ :=
+def peak (R : Finset (V → A)) (S : Finset V) (y : V) : ℕ :=
   R.sup fun x => ((fiber R S x).image fun z => z y).card
 
-private theorem peak_mono (R : Finset (V → A)) {S T : Finset V} (sub : S ⊆ T) (y : V) :
+theorem peak_mono (R : Finset (V → A)) {S T : Finset V} (sub : S ⊆ T) (y : V) :
     peak R T y ≤ peak R S y := by
   refine Finset.sup_le fun x hx => le_trans ?_ (Finset.le_sup hx)
   apply card_le_card
@@ -31,7 +31,7 @@ private theorem peak_mono (R : Finset (V → A)) {S T : Finset V} (sub : S ⊆ T
 variable [DecidableEq V]
 
 /-- Enumerate the remaining coordinates T, starting with S already known. -/
-private theorem greedy_order (R : Finset (V → A)) (S T : Finset V) :
+theorem greedy_order (R : Finset (V → A)) (S T : Finset V) :
     ∃ l : List V, l.Nodup ∧ l.toFinset = T ∧
       ∀ k z, l[k]? = some z → ∀ y ∈ l.drop k,
         peak R (S ∪ (l.take k).toFinset) z ≤ peak R (S ∪ (l.take k).toFinset) y := by
@@ -55,11 +55,11 @@ private theorem greedy_order (R : Finset (V → A)) (S T : Finset V) :
       rw [List.take_succ_cons, List.toFinset_cons, Finset.union_insert, ← Finset.insert_union]
       exact good k z hz y hy
 
-private def words (R : Finset (V → A)) (l : List V) : Finset (List A) :=
+def words (R : Finset (V → A)) (l : List V) : Finset (List A) :=
   R.image fun x => l.map x
 
 /-- Each realized prefix has at most b extensions. -/
-private theorem words_step (R : Finset (V → A)) (l : List V) (y : V)
+theorem words_step (R : Finset (V → A)) (l : List V) (y : V)
     {b : ℕ} (cost : peak R l.toFinset y ≤ b) :
     (words R (l ++ [y])).card ≤ (words R l).card * b := by
   let ext (p : List A) := (R.filter fun x => l.map x = p).image fun z => z y
@@ -80,7 +80,7 @@ private theorem words_step (R : Finset (V → A)) (l : List V) (y : V)
     ((Finset.sup_le_iff.mp cost) x hx))
 
 /-- Multiply the step bound only across the specified interval. -/
-private theorem words_interval (R : Finset (V → A)) (l : List V) {i j b : ℕ}
+theorem words_interval (R : Finset (V → A)) (l : List V) {i j b : ℕ}
     (ij : i ≤ j) (len : j ≤ l.length)
     (cost : ∀ k, i ≤ k → k < j → ∀ z, l[k]? = some z → peak R (l.take k).toFinset z ≤ b) :
     (words R (l.take j)).card ≤ (words R (l.take i)).card * b^(j-i) := by
@@ -96,28 +96,28 @@ private theorem words_interval (R : Finset (V → A)) (l : List V) {i j b : ℕ}
 
 variable [Fintype A]
 
-/-- For some active interval the branching product bounds the number of
-choices at every step after the prefix through the target position. -/
-theorem greedy_obstruction_bound [Fintype V] (R : Finset (V → A)) (r n : ℕ)
+/-- Greedy choice after any prescribed first coordinate is enough.
+The same product bounds every intervening step in the chosen order. -/
+theorem greedy_test_bound [Fintype V] (R : Finset (V → A)) (r n : ℕ)
     (d : ℕ → ℕ) (hr : Fintype.card V = r) (size : Fintype.card A ≤ n)
-    (obs : Obstructing R d) :
+    (obs : Obstructing R d) (l : List V) (nd : l.Nodup) (enum : l.toFinset = univ)
+    (greedy : ∀ k, 1 ≤ k → ∀ z, l[k]? = some z → ∀ y ∈ l.drop k,
+      peak R (l.take k).toFinset z ≤ peak R (l.take k).toFinset y) :
     ∃ i j : ℕ, 1 ≤ i ∧ i < j ∧ j ≤ r ∧ 1 < d i ∧
-      R.card ≤ n^(r-(j-i)) * (min n (blockProduct d i j))^(j-i) := by
-  obtain ⟨l, nd, enum, greedy⟩ := greedy_order R ∅ univ
-  simp only [Finset.empty_union] at greedy
+      R.card ≤ n^(r-(j-i)) * (min n (blockProduct d i j))^(j-i) ∧
+      ∀ k, i ≤ k → k < j → ∀ z, l[k]? = some z →
+        peak R (l.take k).toFinset z ≤ blockProduct d i j := by
   have len : l.length = r := by
     rw [← List.toFinset_card_of_nodup nd, enum, card_univ, hr]
   obtain ⟨i, j, lo, ij, jr, split, y, atY, limit⟩ := obs l nd enum
   rw [hr] at jr
-  refine ⟨i, j, lo, ij, jr, split, ?_⟩
   have cheap : peak R (l.take i).toFinset y ≤ blockProduct d i j :=
     Finset.sup_le limit
   have alphabet (S : Finset V) (z : V) : peak R S z ≤ n :=
     Finset.sup_le fun _ _ => (card_le_univ _).trans size
   let b := min n (blockProduct d i j)
-  have middle : (words R (l.take j)).card ≤ (words R (l.take i)).card * b^(j-i) := by
-    apply words_interval R l ij.le (by omega)
-    intro k ik kj z atZ
+  have costs (k : ℕ) (ik : i ≤ k) (kj : k < j) (z : V) (atZ : l[k]? = some z) :
+      peak R (l.take k).toFinset z ≤ blockProduct d i j := by
     have remains : y ∈ l.drop k := by
       apply List.mem_of_getElem? (i := j-1-k)
       rw [List.getElem?_drop, show k+(j-1-k) = j-1 by omega, atY]
@@ -125,7 +125,11 @@ theorem greedy_obstruction_bound [Fintype V] (R : Finset (V → A)) (r n : ℕ)
       intro v hv
       exact List.mem_toFinset.mpr
         ((List.take_sublist_take_left ik).subset (List.mem_toFinset.mp hv))
-    exact le_min (alphabet _ _) ((greedy k z atZ y remains).trans ((peak_mono R sub y).trans cheap))
+    exact (greedy k (lo.trans ik) z atZ y remains).trans ((peak_mono R sub y).trans cheap)
+  refine ⟨i, j, lo, ij, jr, split, ?_, costs⟩
+  have middle : (words R (l.take j)).card ≤ (words R (l.take i)).card * b^(j-i) := by
+    apply words_interval R l ij.le (by omega)
+    exact fun k ik kj z atZ => le_min (alphabet _ _) (costs k ik kj z atZ)
   have start : (words R (l.take 0)).card ≤ 1 := by
     apply card_le_one.mpr
     intro p hp q hq
@@ -147,6 +151,19 @@ theorem greedy_obstruction_bound [Fintype V] (R : Finset (V → A)) (r n : ℕ)
   refine last.trans ((Nat.mul_le_mul_right _
     (middle.trans (Nat.mul_le_mul_right _ first))).trans_eq ?_)
   rw [Nat.mul_right_comm, ← Nat.pow_add, show i + (r-j) = r-(j-i) by omega]
+
+/-- For some active interval the branching product bounds the number of
+choices at every step after the prefix through the target position. -/
+theorem greedy_obstruction_bound [Fintype V] (R : Finset (V → A)) (r n : ℕ)
+    (d : ℕ → ℕ) (hr : Fintype.card V = r) (size : Fintype.card A ≤ n)
+    (obs : Obstructing R d) :
+    ∃ i j : ℕ, 1 ≤ i ∧ i < j ∧ j ≤ r ∧ 1 < d i ∧
+      R.card ≤ n^(r-(j-i)) * (min n (blockProduct d i j))^(j-i) := by
+  obtain ⟨l, nd, enum, greedy⟩ := greedy_order R ∅ univ
+  simp only [Finset.empty_union] at greedy
+  obtain ⟨i, j, lo, ij, hi, split, bound, _⟩ :=
+    greedy_test_bound R r n d hr size obs l nd enum (fun k _ => greedy k)
+  exact ⟨i, j, lo, ij, hi, split, bound⟩
 
 /-- The same interval bound for a star-free uniform family, up to the
 rank-dependent factor from the conditional support reduction. -/

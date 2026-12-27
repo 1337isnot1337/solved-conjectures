@@ -49,9 +49,9 @@ private theorem interior_power {m U b : ℕ} (pos : 0 < m) (small : U ≤ b^m)
     _ = (U*b)^(m-1)*b := by rw [mul_pow, mul_assoc, ← pow_succ, Nat.sub_add_cancel pos]
     _ ≤ _ := Nat.mul_le_mul_right _ (Nat.pow_le_pow_left fit _)
 
-/-- Every active interval is bounded by an active suffix when the final degree is maximal. -/
-theorem greedy_interval_le_suffix (pos : ∀ k ∈ Ico 1 r, 0 < d k)
-    (last : LastDegreeMaximal r d) (lo : 1 ≤ i) (ij : i < j) (hi : j ≤ r)
+/-- Only the degrees from the start of the interval onward need to be compared. -/
+theorem greedy_interval_le_suffix_from (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (last : ∀ k ∈ Ico i r, d k ≤ d (r-1)) (lo : 1 ≤ i) (ij : i < j) (hi : j ≤ r)
     (split : 1 < d i) :
     n^(r-(j-i)) * (min n (blockProduct d i j))^(j-i) ≤ suffixMaximum r n d := by
   have at_i : n^i * (min n (blockProduct d i r))^(r-i) ≤ suffixMaximum r n d :=
@@ -66,7 +66,7 @@ theorem greedy_interval_le_suffix (pos : ∀ k ∈ Ico 1 r, 0 < d k)
   have small : blockProduct d i j ≤ d (r-1)^(j-i) := by
     have le (k) (hk : k ∈ Ico i j) : d k ≤ d (r-1) := by
       obtain ⟨ik, kj⟩ := mem_Ico.mp hk
-      exact last k (mem_Ico.mpr ⟨lo.trans ik, kj.trans jr⟩)
+      exact last k (mem_Ico.mpr ⟨ik, kj.trans jr⟩)
     simpa [blockProduct] using prod_le_prod le
   have tail : d (r-1) ≤ blockProduct d j r := by
     apply single_le_prod _ (mem_Ico.mpr (by omega))
@@ -77,7 +77,7 @@ theorem greedy_interval_le_suffix (pos : ∀ k ∈ Ico 1 r, 0 < d k)
     (Nat.mul_le_mul_left _ tail).trans ((prod_Ico_consecutive d ij.le jr.le).le.trans fit)
   have cap : d (r-1) ≤ n :=
     (Nat.le_mul_of_pos_left _ (blockProduct_pos pos lo jr.le)).trans budget
-  have active := split.trans_le (last i (mem_Ico.mpr ⟨lo, ij.trans jr⟩))
+  have active := split.trans_le (last i (mem_Ico.mpr ⟨le_rfl, ij.trans jr⟩))
   refine Finset.le_sup_of_le (b := r-1)
     (mem_filter.mpr ⟨mem_Ico.mpr (by omega), active⟩) ?_
   have single : blockProduct d (r-1) r = d (r-1) := by
@@ -90,6 +90,16 @@ theorem greedy_interval_le_suffix (pos : ∀ k ∈ Ico 1 r, 0 < d k)
     _ ≤ n^(r-(j-i)) * (n^(j-i-1) * d (r-1)) := Nat.mul_le_mul_left _
       ((Nat.pow_le_pow_left (min_le_right _ _) _).trans (interior_power (by omega) small budget))
     _ = _ := by rw [← mul_assoc, ← pow_add, show r-(j-i)+(j-i-1) = r-1 by omega]
+
+/-- Every active interval is bounded by an active suffix when the final degree is maximal. -/
+theorem greedy_interval_le_suffix (pos : ∀ k ∈ Ico 1 r, 0 < d k)
+    (last : LastDegreeMaximal r d) (lo : 1 ≤ i) (ij : i < j) (hi : j ≤ r)
+    (split : 1 < d i) :
+    n^(r-(j-i)) * (min n (blockProduct d i j))^(j-i) ≤ suffixMaximum r n d := by
+  refine greedy_interval_le_suffix_from pos ?_ lo ij hi split
+  intro k hk
+  obtain ⟨ik, kr⟩ := mem_Ico.mp hk
+  exact last k (mem_Ico.mpr ⟨lo.trans ik, kr⟩)
 
 /-- The largest active suffix term bounds every obstructing relation. -/
 theorem greedy_suffix_relation {V A : Type*} [DecidableEq V] [Fintype V] [DecidableEq A]

@@ -1,6 +1,6 @@
 # A greedy interval bound for generalized stars
 
-**Partial result for [#1893](https://github.com/1337isnot1337/solved-conjectures/issues/1893).** For [Question 6.4 of Bucić, Draganić, Sudakov and Tran](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28), we determine the order of the Turán number in every uniformity when the final degree is maximal. Ties are allowed, and the earlier degrees may occur in any order.
+**Partial result for [#1893](https://github.com/1337isnot1337/solved-conjectures/issues/1893).** For [Question 6.4 of Bucić, Draganić, Sudakov and Tran](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28), we determine the order of the Turán number in every uniformity when the final degree is maximal. Ties are allowed, and the earlier degrees may occur in any order. A [further result](first.md) allows the first degree to exceed the final one and gives the additional terms needed in that case.
 
 Use the [rooted star convention](README.md) and take $`n\ge r\ge2`$ with positive integer degrees $`d_1,\ldots,d_{r-1}`$. Call $`i`$ a split if $`d_i>1`$, and assume at least one split. Write
 ```math
