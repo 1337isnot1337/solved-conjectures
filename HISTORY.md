@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Binary upper gaps at rational and transcendental bases
+
+OpenAI Codex and Cinna Davis prove that [the binary gaps tend to zero](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/three-digit-blocks.md) at $`q=3/2`$. More generally, for $`\sqrt2\lt q\lt\rho`$ with $`\rho^3=\rho+2`$, a positive upper gap requires an algebraic integer of absolute norm one or two. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/residual-limits.md) gives uniform approximation at a fraction tending to one of the depths in every long block under exponential separation below the golden ratio. Komornik’s unrestricted question remains open.
+
 ## 27 December 2026 — Submatrices containing every symbol
 
 For the [submatrix question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26), the worst minimum square side is asymptotic to $\sqrt{n\log n/2}$. A [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/MISSING.md) gives the asymptotic number of distinct symbols guaranteed for every pair of sublinear side lengths. The [cover consequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/COVER-SIZE.md) determines the leading term of the worst deficit of a largest minimal cover from $3n$.

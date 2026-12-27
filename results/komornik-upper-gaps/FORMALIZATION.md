@@ -2,7 +2,7 @@
 
 Source: [KomornikSquarePisot.lean](../../lean/Conjectures/KomornikSquarePisot.lean). It formalizes the [written proof for square roots of Pisot numbers](square-pisot.md).
 
-**Coverage.** The theorem on $`X_m(\beta)+\lambda X_m(\beta)`$ is formalized completely. The corollary on $`L_m(q)`$ is **conditional**: it takes a published theorem of Feng as an explicit hypothesis. This is partial work toward Komornik's conjecture, which stays open. The other files in this folder ([sparse remainders](sparse-remainders.md), [universal expansions](universal-expansions.md), [expanding bases](expanding-bases.md)) are not covered.
+**Coverage.** The theorem on $`X_m(\beta)+\lambda X_m(\beta)`$ is formalized completely. The corollary on $`L_m(q)`$ is **conditional**: it takes a published theorem of Feng as an explicit hypothesis. This is partial work toward Komornik's conjecture, which stays open. The other files in this folder ([sparse remainders](sparse-remainders.md), [universal expansions](universal-expansions.md), [expanding bases](expanding-bases.md), [three-digit blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/three-digit-blocks.md), [conjugate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/three-digit-conjugates.md) and [density of good depths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/residual-limits.md)) are not covered.
 
 ## Definitions
 
