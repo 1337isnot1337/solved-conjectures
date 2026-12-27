@@ -212,6 +212,18 @@ Claude and Cinna Davis answer [White’s question](https://github.com/1337isnot1
 
 Claude and Cinna Davis answer [the question of Ortel and Schneider](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) from [Mathematica Scandinavica 1985](https://journals.msp.org/mscand/article/download/1527/1526). The limits of a power series along almost all radii can be prescribed arbitrarily, even if its coefficients tend to zero. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/PROOF.md) gives coefficients in $`\ell^p`$ for all $`p>2`$, which is sharp.
 
+## 27 December 2026 — Threefold mixing in minimal systems with uniformly positive entropy
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/README.md) minimal systems with uniformly positive entropy that are not mixing for three sets. This answers [Problem 7.4](https://arxiv.org/abs/2611.24665) of Zhang and Zhou, who had shown that such systems are mixing for two sets. The construction works for every order $`k`$ and also gives minimal systems with uniformly positive entropy of order $`k`$ and not of order $`k+1`$.
+
+## 27 December 2026 — Minimal actions with uniformly positive mean dimension
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/README.md) a minimal action with uniformly positive mean dimension for every countably infinite amenable group. This answers [Question 4.48](https://arxiv.org/abs/2401.10012) in the survey of García-Ramos and Li. Minimal systems with the weaker property that every non-trivial factor has positive mean dimension were known.
+
+## 27 December 2026 — Independent pairs in minimal systems
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/README.md) minimal systems with points that are independent in pairs and not independent together. This answers [Question 4.38](https://arxiv.org/abs/2401.10012) in the survey of García-Ramos and Li for IT-tuples, IE-tuples and IN-tuples.
+
 ## 27 December 2026 — Bodies with symmetric projections
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) that a convex body is a ball if all its projections to subspaces of a fixed dimension $`j\ge3`$ are completely symmetric up to translation. This answers [Question 1.1 of Myroshnychenko, Ryabogin and Saroglou](https://arxiv.org/abs/2609.27192v1), who gave counterexamples for $`j=2`$, and [their question from 2016](https://arxiv.org/abs/1611.09443). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) follows the maximum points of the support function on each equator. They would have to form a moving regular simplex, which is possible only for a triangle.

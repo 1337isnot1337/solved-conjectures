@@ -904,6 +904,24 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Alon and coauthors on interleaving points on convex curves](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) | For every set $`A`$ of $`13d+1`$ points on a curve that meets each hyperplane of $`\mathbb R^d`$ in at most $`d`$ points, some point of $`\mathop{\mathrm{conv}}A`$ lies in the convex hull of every set interleaving with $`A`$. On the moment curve $`\lfloor3d/2\rfloor-1`$ points are not enough. So the quadratic number in [Lemma 2.2](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=8) of Alon, Kaplan, Nivasch, Sharir and Smorodinsky can be replaced by a linear one, which answers their [question](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27). Weak nets on convex curves become smaller. A [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327) on alternating Tverberg partitions has a positive answer. The best constant is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) |
 
+## Threefold mixing in minimal systems with uniformly positive entropy
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Zhang–Zhou on uniformly positive entropy and threefold mixing](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/README.md) | A minimal system with uniformly positive entropy is mixing. [Problem 7.4](https://arxiv.org/abs/2611.24665) asks whether $`U_0\cap T^{-a}U_1\cap T^{-(a+b)}U_2\ne\emptyset`$ also holds for all nonempty open sets and all large $`a,b`$. It does not, already with $`a=b`$. For every $`k\ge2`$ there is a minimal subshift with uniformly positive entropy of order $`k`$ in which the letters $`0,\dots,k`$ never stand at places $`p,p+a,\dots,p+ka`$ for infinitely many $`a`$. It does not have uniformly positive entropy of order $`k+1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/SOURCES.md) |
+
+## Minimal actions with uniformly positive mean dimension
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [García-Ramos–Li on minimal actions with uniformly positive mean dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/README.md) | [Question 4.48](https://arxiv.org/abs/2401.10012) asks whether an amenable group has a non-trivial minimal action in which every open cover by two non-dense sets has positive mean dimension. Every countably infinite amenable group has one, inside the shift on $`[0,1]^\Gamma`$. For every countably infinite group, amenable or not, there is a minimal subsystem of $`[0,1]^\Gamma`$ with the same independence property in terms of continuous cubes. For any two points it has cubes of dimension at least $`q\lvert F\rvert`$ over every finite set $`F`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/SOURCES.md) |
+
+## Independent pairs in minimal systems
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [García-Ramos–Li on independent pairs in minimal systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/README.md) | [Question 4.38](https://arxiv.org/abs/2401.10012) asks whether points of a minimal system form an IT-tuple if all pairs among them are IT-pairs. They need not. For every $`k\ge3`$ there is a minimal subshift with $`k`$ points such that any $`k-1`$ of them form an IT-tuple and an IE-tuple, while all $`k`$ do not even form an IN-tuple. So the answer is no for all three notions of independence. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/SOURCES.md) |
+
 ## Bodies with symmetric projections
 
 | Result | Scope | Lean status | Evidence |
