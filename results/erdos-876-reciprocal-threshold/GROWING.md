@@ -18,7 +18,7 @@ For [Erdős problem 876](https://www.erdosproblems.com/876), suppose the first o
  =2+\frac{2\log d-2\log\log d+O(1)}d.
  \tag{2}
 ```
-The extra logarithm in (1) disappears into the bounded error for $`N\ge d^2/\log d`$. The [expansion at fixed $`d`$](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/CORRECTIONS.md) has a different error estimate and does not imply (1).
+The extra logarithm in (1) disappears into the bounded error for $`N\ge d^2/\log d`$. The [expansion for a fixed block](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/CORRECTIONS.md) has a different error estimate and does not imply (1).
 
 We use the sparse estimate and the ideas of interval enlargement, reflection and optimization from [*Two correction terms for the reciprocal sum of a sum-free sequence*](https://github.com/TenLights-Nanxiao/sum-free-reciprocals/blob/4aa3f490c6a16ff2c79a44d4499ffa2f68de6e4b/paper.typ). Here the initial interval of remainders has length $`d`$, and two distinct terms can never be closer than $`d`$. To enlarge that interval, we first find two **subset sums** at distance less than $`d`$ with controlled cost. We then choose between two starting scales to retain both logarithmic savings in (2).
 
