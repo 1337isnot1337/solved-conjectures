@@ -1,0 +1,39 @@
+# Exact finiteness threshold for powers near a bounded-depth tree backbone
+
+Meyniel research, 27 December 2026 UTC. Let \(r\ge1\) and \(h\ge0\) be integers. Consider a finite connected graph \(G\) with an isometric tree \(T\) that \(r\)-dominates \(G\), together with a path \(P\subseteq T\) such that all vertices of \(T\) are within tree distance \(h\) of \(P\). Write \(M(r,h,p)\) for the supremum of ordinary cop numbers of \(G^p\) over this class, where \(p\ge1\) is an integer. Then
+\[
+ M(r,h,p)<\infty \quad\Longleftrightarrow\quad p\ge\min(r+h,4r-1).
+\]
+Moreover if \(0\le h\le r\), throughout the finite regime,
+\[
+ M(r,h,p)=\Theta\!\left(1+\frac{r+h}{p-r-h+1}\right)
+\]
+with absolute constants. This addresses the whole bounded-depth class, not a fixed graph order. It is not a resolution of Meyniel's conjecture.
+
+## Upper bounds
+
+Put \(R=r+h\). The spine \(P\) is isometric in \(G\) and \(R\)-dominates \(G\) by the triangle inequality. The [path roster lemma](https://github.com/1337isnot1337/solved-conjectures/blob/8147bafda6ae75115c55fe2c18bbe364381a6c5d/research/meyniel-powers-dominating-geodesic-roster.md) applies for \(p\ge R\), giving at most \(\lceil(p+2R+1)/(2(p-R)+1)\rceil\) cops. Indeed, posts spaced by \(2(p-R)+1\) cover a consecutive interval of projected coordinates. Moving all posts one step toward the end of the spine makes any attempted crossing between safe positions require projected displacement greater than \(p+2R\), which a single robber move cannot achieve. Clipping at the right endpoint preserves the covered interval intersected with the spine.
+
+Alternatively the [tree handoff lemma](https://github.com/1337isnot1337/solved-conjectures/blob/6d123988493860099f60ec1a5cc739ad75ba0b52/research/meyniel-tree-backbone-finiteness-threshold.md) gives at most two cops for \(p\ge4r-1\) independent of \(h\). In that proof a cop at a tree vertex covers all anchors within radius \(w=p-r\); holding the old front while occupying its child forces an escaping safe jump to have tree-anchor displacement at least \(2w+2\), greater than \(p+2r\). This proves finiteness from the smaller of the two thresholds.
+
+## Unboundedness below the threshold
+
+Suppose \(p<r+h\) and \(p<4r-1\).
+
+* If \(p<r\), take the one-vertex backbone example of the path roster lemma: uniformly subdivide a standard biaffine incidence graph into length-\(p\) corridors and attach each core vertex to one hub by a private length-\(r\) spoke. The hub cannot threaten any original vertex. The tree consists just of the hub.
+* If \(r\le p<2r\), put \(H_0=p-r+1\le\min(h,r)\). Repeat the hub construction with spoke length \(r+H_0=p+1\) and include the first \(H_0\) edges of every spoke from the hub in \(T\). This is a tree of radius \(H_0\) around a one-vertex spine. Excursions outside it between distinct tips take at least \(2r\), at least their tree distance \(2H_0\); excursions at the same tip can be discarded. This proves isometry. Every vertex is within \(r\) of \(T\). Without visiting the hub a cop can only access the core through its current spoke (if any); visiting the hub and then reaching an original vertex would take more than \(p\). The robber plays on original vertices of the \(q\)-regular biaffine graph and jumps on its edges. For any cop position other than the current robber \(x\), a short route not visiting the hub can threaten at most one member of \(N(x)\) in that incidence graph: an original cop's original \(p\)-ball consists of itself and its neighbors, giving the count by no triangles or 4-cycles; a corridor-interior cop can reach at most its two opposite-shore original endpoints, and spoke offsets only reduce these budgets. No cop may land on \(x\) after a safe robber position. For fewer than \(q\) cops the robber always chooses a safe original neighbor; for the initial choice start with an unoccupied original as the reference for finding a safe neighbor. The argument also applies in the first bullet. Arbitrary prime powers \(q\) give unboundedness.
+* If \(2r\le p\le4r-2\), reuse the isometric tree construction of the tree handoff note, including its unrestricted-cop evasion proof. Its main-arm tips have depth \(p-r+1\). Every twig tip for a corridor position assigned distance \(i\) has depth \(p-r+1-i\); all other tree vertices lie on root paths to such tips. Thus the tree has radius at most \(p-r+1\le h\) about the root. The previously proved lower bound \(\lceil q/6\rceil\) applies without changing any edges, distances, or cop positions.
+
+Here a path is permitted to have length zero. If one insists on a positive-length path in the hub examples, append one pendant edge at the root, include that edge in the tree and use it as the spine; it provides no new short route to the core. The case \(h=0\) is covered directly by the path roster lemma.
+
+## Matching order when \(h\le r\)
+
+Then \(R=r+h\le 4r-1\). For \(R\le p<2R\), use the lower example in the path roster note with radius parameter \(R\). Explicitly, take the length-\(p\) subdivision \(S\) of the biaffine incidence graph. On a separate path of length \((q-1)g\), where \(g=2(p-R)+1\) and \((q-1)g\le p\), assign the original vertices path coordinates at their label positions. Extend this to a 1-Lipschitz integer coordinate map \(F\) along each corridor and give each core vertex a private spoke of length \(R\) to its coordinate. Use exactly this graph, but enlarge the spine to a tree by adding the first \(h\) edges of each spoke from the spine. These spoke prefixes do not meet outside the spine. All tree vertices have distance at most \(h\) from the spine, and the remaining spoke length is \(r\), so \(T\) \(r\)-dominates \(G\).
+
+For tree isometry it is enough to consider an excursion entering the core at \(u\) and leaving at \(v\), with two residual spokes of length \(r\). For distinct spoke tips, the distance between them in the tree is at most \(2h+|F(u)-F(v)|\le2r+d_S(u,v)\), at most the excursion's length. Returning to the same tip cannot improve a route. Replacing each excursion proves isometry, including when \(h=0\). The graph is otherwise unchanged, so the previously proved lower bound \(q\) against arbitrary cop positions applies. Choose the largest power of two not exceeding \(\lfloor p/g\rfloor+1\) when this is at least two; otherwise use the trivial bound one. This yields order \(1+R/(p-R+1)\) in the indicated range. For \(p\ge2R\) the expression is bounded, and one is enough for the lower estimate. The upper estimate comes from the path roster lemma.
+
+## Audit and attribution
+
+The three unboundedness ranges cover every integer below the smaller threshold, without requiring the cop to stay on the backbone. In the matching-order construction only the designated backbone changes, not the game graph. The finiteness and one-cop thresholds differ: compare the [one-cop interpolation note](https://github.com/1337isnot1337/solved-conjectures/blob/859258c78a3c782d0b71d3bf91d2271e93b684c4/research/meyniel-bounded-depth-backbone-sharp-threshold.md). Neither threshold controls the case of a general connected graph with no such small-radius backbone.
+
+The lower proof uses standard [biaffine incidence](https://www.sciencedirect.com/science/article/pii/S0012365X17301000) and Aigner–Fromme local evasion as credited by [Frankl (1987)](https://www.renyi.hu/~pfrankl/1987-2.pdf). Targeted searches revisited [Chiniforooshan's cop bound](https://doi.org/10.1002/jgt.20291), [Chalopin–Chepoi–Papasoglu–Pecatte](https://arxiv.org/abs/1308.3987) (different pursuits on hyperbolic graphs), and [Erde v2](https://arxiv.org/html/2611.36721v2) (weak Meyniel, not the universal square-root bound). No earlier exact statement was identified in this bounded check; priority is not established. Self-audited directly in Dot. No independent mathematical review, formal verification, or hosted publication PR.
