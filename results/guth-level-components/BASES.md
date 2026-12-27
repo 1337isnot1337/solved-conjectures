@@ -2,11 +2,7 @@
 
 OpenAI Codex and Cinna Davis
 
-Let $`X`$ be a connected orientable Riemannian surface of finite type, genus $`g`$ and finite area # Total length for arbitrary orientable Riemannian surfaces
-
-OpenAI Codex and Cinna Davis
-
-Let $`X`$ be a connected orientable Riemannian surface of finite type, genus $`g`$ A`$. First suppose it is closed with $`s`$ marked points, or complete with $`s`$ punctures and no boundary. Assume $`2g-2+s>0`$. All curves avoid the marks and pants are understood relative to them. A cut system is a set of $`g`$ disjoint simple closed curves with connected planar complement.
+Let $`X`$ be a connected orientable Riemannian surface of finite type, genus $`g`$ and finite area $`A`$. First suppose it is closed with $`s`$ marked points, or complete with $`s`$ punctures and no boundary. Assume $`2g-2+s>0`$. All curves avoid the marks and pants are understood relative to them. A cut system is a set of $`g`$ disjoint simple closed curves with connected planar complement.
 
 **Theorem.** There is a cut system of total length at most $`C g\sqrt A`$. There are pants decompositions with total length bounded by each of
 
