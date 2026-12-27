@@ -236,6 +236,10 @@ The [integral upper bound](https://github.com/1337isnot1337/solved-conjectures/b
 
 The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) answers Open Problem 7.4 of Guo, Kang and Zwaneveld and gives their Cayley conjecture as a consequence. A [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) records the checks on the written proof.
 
+## 27 December 2026 — Lean proof of a case of the Aharoni–Berger cycle-block theorem
+
+A new Lean module proves the [case of disjoint even cycles](results/aharoni-berger-cycle-blocks/FORMALIZATION.md) of the two-pattern cycle-block theorem. The entry's Lean status becomes partial. Forest parts are not formalized, and the conjecture remains open.
+
 ## 27 December 2026 — Lifting projective covers in characteristic two
 
 Two mutually orthogonal images give rational lifts in several cases where the tilting prescription fails. The [written result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/humphreys-verma-char-two/README.md) covers every Frobenius kernel when all simple factors have rank at most four. OpenAI Codex and Cinna Davis.
