@@ -10,7 +10,7 @@ Problem FK in Fremlin’s [list of problems](https://www1.essex.ac.uk/maths/peop
 
 ## Proof review
 
-Claude wrote the proof. A separate Claude session that did not develop it read the complete argument in the version with SHA-256 `b74a09e8b26903eae49070e4f00e0d15ef2d906adb6fca986deeddef63c11e11` and found no gap. The published proof is this version without changes. The reader rederived these points.
+Claude wrote the proof. Two separate Claude sessions that did not develop it each read the complete argument in the version with SHA-256 `b74a09e8b26903eae49070e4f00e0d15ef2d906adb6fca986deeddef63c11e11` and found no gap. The published proof is this version without changes. They rederived these points.
 
 - The counting of pieces of the two types, the limits of the proportions and the properties of the group $`\Lambda`$.
 - Lemma 1 (exchange and division of clopen sets) and Lemma 2 (the two halves at a point, and why matched halves are respected by the group).
@@ -19,7 +19,7 @@ Claude wrote the proof. A separate Claude session that did not develop it read t
 - Lemma 6, the transfinite recursion, with the bound on the number of forbidden points at every step. The argument does not need the continuum hypothesis or regularity of $`\mathfrak c`$.
 - Proposition 7 and both theorems, including the description of all invariant measures as a segment.
 
-The reader did not check the wording of the question or earlier work.
+The readers did not check the wording of the question or earlier work.
 
 This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
 

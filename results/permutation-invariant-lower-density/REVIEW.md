@@ -6,7 +6,7 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 
 Problem 346Z(b) in D. H. Fremlin, *Measure Theory*, Volume 3, [Chapter 34](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf), and Problem EV in his [list of problems](https://www1.essex.ac.uk/maths/people/fremlin/problems.pdf), version of 8 August 2025. The [landing page](README.md) quotes the question. The definition of a lower density is 341C in the same chapter. The [theorem](PROOF.md) gives a negative answer for the measure in the question and for all products of copies of a probability space over an infinite index set, except for the trivial case in which all events have probability 0 or 1. Only permutations $`g`$ with $`g^3=1`$ are used.
 
-Problem 346Z(a), on liftings that respect coordinates, is a different question and is not treated.
+Problem 346Z(a), on liftings that respect coordinates, is a different question. It has a [positive answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md).
 
 ## Proof review
 

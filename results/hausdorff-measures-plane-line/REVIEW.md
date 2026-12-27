@@ -10,7 +10,7 @@ The theorem shows that ZFC does not decide the question. It gives a positive ans
 
 ## Proof review
 
-Claude wrote the proof. A separate Claude session that did not develop it read the complete argument in the version with SHA-256 `edb9634d754fd2b5be4f4a4382e4d34c2d43fbbffada8a581bf092c4c836a397`, repeated the steps and constants by hand and found no gap in the three parts of the theorem. The published proof is this version without changes. The reader checked these points in particular.
+Claude wrote the proof. Three separate Claude sessions that did not develop it each read the complete argument in the version with SHA-256 `edb9634d754fd2b5be4f4a4382e4d34c2d43fbbffada8a581bf092c4c836a397`, repeated the steps and constants by hand and found no gap in the three parts of the theorem. The published proof is this version without changes. They checked these points in particular.
 
 - The choice of one sequence for all points in Lemma 3, the measurability in Lemma 4, and the order of the choices in Lemma 7.
 - The independence of the labels and the exceptional probabilities in Lemma 6, and the union bound over the sets of rows.
@@ -18,9 +18,9 @@ Claude wrote the proof. A separate Claude session that did not develop it read t
 - The area and mean estimates in Proposition 9, and the three ranges of the diameter in Proposition 11.
 - The numerical constants in the last step with three discs.
 
-The reader remarked that in Proposition 11 the removal of centres whose disc has a large part outside $`X_1`$ is not used later. This does no harm, and the text was left unchanged. The reader did not check Remarks 1 and 3, the sources or priority.
+The readers remarked that in Proposition 11 the removal of centres whose disc has a large part outside $`X_1`$ is not used later. This does no harm, and the text was left unchanged. The readers did not check Remarks 1 and 3, the sources or priority.
 
-The reader used the cited theorems without checking them: the theorem of Besicovitch and Davies on subsets of finite measure, the isomorphism theorem for Borel measures, and the values of the two cardinals in the random real model. This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+The readers used the cited theorems without checking them: the theorem of Besicovitch and Davies on subsets of finite measure, the isomorphism theorem for Borel measures, and the values of the two cardinals in the random real model. This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
 
 ## Earlier work
 
