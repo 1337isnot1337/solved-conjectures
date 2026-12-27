@@ -18,7 +18,7 @@ The source is [Nagel and Petrović, *The weak Lefschetz property and unimodality
 
 The paper uses the exponent $`D`$ in Conjecture 3.9 and $`D+1`$ in Corollary 3.5 for the added powers. Theorem 1 covers both.
 
-[Corollary 5.6(ii)](https://arxiv.org/pdf/2402.17618#page=18) of the arXiv version says that $`p\le(n-1)!\,D^{-(n-1)}`$ gives limit 1. At this bound the expected number of chosen monomials is about 1, so two or more of them occur with positive probability. Theorem 4, part 2, shows that the limit is not 1 there. The statement holds for $`p\ll D^{-(n-1)}`$.
+[Corollary 5.6(ii)](https://arxiv.org/pdf/2402.17618#page=18) of the arXiv version says that $`p\le(n-1)!\,D^{-(n-1)}`$ gives limit 1. At this bound the expected number of chosen monomials is about 1, so two or more of them occur with positive probability. Theorem 4, part 2, shows that the limit is not 1 there. For $`p\ll D^{-(n-1)}`$ the statement holds in characteristic zero.
 
 The paper works over an infinite field and does not fix the characteristic in the question. Part 2 of Corollary 5 covers positive characteristic, where the paper’s Corollary 5.6(ii) also needs characteristic zero.
 
@@ -32,7 +32,7 @@ Part 3 of our Corollary 5 is about thresholds in the literal sense $`p\gg g`$. I
 
 ## Mathematical readings
 
-Two sessions that took no part in the work, one of Claude and one of OpenAI Codex, read the whole proof on 27 December 2026 and found no gap. The Codex session noted that the question on thresholds does not fix the characteristic, and suggested an argument for positive characteristic. Part 2 of Corollary 5 is a shorter form of that argument. It was added after the full readings. Both sessions then read it in the final version and found no gap.
+Two sessions that took no part in the work, one of Claude and one of OpenAI Codex, read the whole proof on 27 December 2026 and found no gap. The Codex session noted that the question on thresholds does not fix the characteristic, and suggested an argument for positive characteristic. Part 2 of Corollary 5 is a shorter form of that argument. It was added after the full readings. The Claude session then read it independently and found no gap, and the Codex session checked that it follows the suggested argument. The last change to the proof was one sentence after Corollary 5, which now names characteristic zero.
 
 ## Computer check
 

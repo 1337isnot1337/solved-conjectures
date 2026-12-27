@@ -40,7 +40,7 @@ For part 2 let $`k`$ have characteristic $`r\gt0`$ and put $`p(D)=\min(f(D),D^{-
 
 For part 3, if $`p\gg g`$ for some $`p\le1`$, then $`g\to0`$. So the constant $`p=1/2`$ also satisfies $`p\gg g`$, and the limit is not 1 by Theorem 4, part 1. ∎
 
-Part 2 of Theorem 4 with $`\lambda=(n-1)!`$ shows that [Corollary 5.6(ii)](https://arxiv.org/pdf/2402.17618#page=18) of the paper needs $`p\ll D^{-(n-1)}`$ in place of $`p\le(n-1)!\,D^{-(n-1)}`$.
+Part 2 of Theorem 4 with $`\lambda=(n-1)!`$ shows that [Corollary 5.6(ii)](https://arxiv.org/pdf/2402.17618#page=18) of the paper needs $`p\ll D^{-(n-1)}`$ in place of $`p\le(n-1)!\,D^{-(n-1)}`$. With this change it holds in characteristic zero, by part 3.
 
 We use one simple test throughout. We identify monomials with their exponent vectors.
 
