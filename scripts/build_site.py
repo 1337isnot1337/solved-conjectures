@@ -374,6 +374,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Aljohani–Bamberg–Cameron on forbidden single-point intersections": "one-intersection-cocliques",
     "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",
     "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
@@ -460,6 +461,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
+    "Cameron’s extremal problem related to biplanes": "cameron-biplane-extremal",
     "Recurrent continued fraction patterns in integer multiples": "continued-fraction-patterns-multiples",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",
     "Mendès France on uniform distribution in Pisot Cantor sets": "mendes-france-pisot-cantor",

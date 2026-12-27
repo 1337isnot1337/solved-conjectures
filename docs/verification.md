@@ -1,5 +1,9 @@
 # Verification
 
+## Aljohani–Bamberg–Cameron on forbidden single-point intersections
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/one-intersection-cocliques/check_exact.py`. It needs only the standard library and takes under a second. It checks the eigenvalues for $`4\le k\le80`$, the quadratic averages with random weights, and the excluded case $`k=3`$ by exhaustion.
+
 ## Huang–Kitaev–Pyatkin’s de Bruijn graph question
 
 Run `python3 -I -B results/simplified-de-bruijn/verify.py` with Python 3 and its standard library. It takes less than a second. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/verify.py) checks the orientation used for words of length at least four on 16 small graphs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) covers all lengths and alphabets and does not depend on this check.
@@ -60,6 +64,16 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Odd-length affine-type linear equations over finite fields
 
 Run `python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/verify_question_8_2.py) exhaustively checks all $`5,264`$ size-3 and size-5 binary-slice subsets in dimensions $`n \in \{4, 5\}`$ plus $`603`$ dimension-6 size-7 subsets over $`\mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{16}`$ for rank invariance and absence of odd circuits; verifies all $`529`$ $`\ell \ge 3`$ templates through $`k = 50`$ and $`800`$ concrete affine-slice realizations ($`100`$ pairs $`(k, \ell)`$ through $`k = 24`$) plus $`700`$ exhaustive affine $`4`$-tuples and $`432`$ concrete $`\ell = 2`$ realizations ($`3 \le k \le 20`$) over $`\mathbb{F}_3, \mathbb{F}_5, \mathbb{F}_7, \mathbb{F}_9`$; and checks sampled exact rational and integer parameter inequalities (Lemmas 3.1, 3.2, 4.1, 4.3, 6.1–6.3, Proposition 1.3, and $`17`$ Section 7 constant assemblies for $`s \in \{2, 3\}`$). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/PROOF.md) uses no computation; the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/AUDIT.md) records exact check ranges and two independent internal reviews.
+
+## Cameron’s extremal problem related to biplanes
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/PROOF.md) is a written argument with an [independent review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cameron-biplane-extremal/REVIEW.md). For small primes one script builds the complete block system and a second one checks it from the list of blocks alone. The scripts use only the Python standard library.
+
+```sh
+cd results/cameron-biplane-extremal
+python3 build.py 5 2 2 60 1 system.txt 290
+python3 check.py system.txt
+```
 
 ## Bugeaud’s irrationality exponent problem for lacunary binary sums
 
