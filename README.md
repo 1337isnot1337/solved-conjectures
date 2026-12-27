@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 479 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 138 none
+**Lean proofs of the 479 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 137 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -135,7 +135,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **141.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **356.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ✅ |
 | **142.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | 🟡 | **357.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **143.** [Zanello’s question on unimodal level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/README.md) | ⬜ | **358.** [Welton–Khudairi–Tuite terminal-set conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/README.md) | ⬜ |
-| **144.** [Zanello’s Interval Conjecture for level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) | ⬜ | **359.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ⬜ |
+| **144.** [Zanello’s Interval Conjecture for level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) | ⬜ | **359.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ✅ |
 | **145.** [Zanello’s Gorenstein Interval Conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md) | ⬜ | **360.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ✅ |
 | **146.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ⬜ | **361.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **147.** [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) | ⬜ | **362.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |

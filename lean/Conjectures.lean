@@ -2715,3 +2715,4 @@ import Conjectures.RuzsaPeriodicAttainment
 import Conjectures.KVWXColorability
 import Conjectures.AbdiSchwarczMfmcTest
 import Conjectures.AharoniBergerCyclePacking
+import Conjectures.GridPowerZeroForcing
