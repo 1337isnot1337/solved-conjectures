@@ -75,7 +75,7 @@ Equivalently, compare two arbitrary same-deck realizations aligned by their uniq
 
 **Three-core reconstruction criterion.** If every wedge-level graph for every ordered color pair has empty 3-core, all off-diagonal E entries are uniquely determined. The diagonal entries were already known. The adjacency follows from the common-diagonal coefficient z^(-2) of E. Together with persistent anchor incidences in the ordinary application, this reconstructs the decorated graph. This does not assume the common invisible space is color-invariant or has any bound on dimension; it uses only the complete clean hidden subdeck and the distinct complete fingerprints hypothesis. An existing nonempty 3-core is a necessary location for further ambiguity, not a sufficient condition for a second reconstruction.
 
-In particular, a useful stronger-than-rank-zero certificate is: in each color, no three distinct full response points are collinear over the function field. Then every deletion projection group has at most two sites, so all edges are directly determined. This condition permits arbitrarily many vertices and no walk rank assumption. It is sufficient, not claimed necessary.
+In particular, an especially simple sufficient certificate is: in each color, the full response columns are pairwise distinct and no three of them are collinear over the function field. Then every deletion projection group has at most two sites, so all edges are directly determined. This condition permits arbitrarily many vertices and no walk rank assumption. It is sufficient, not claimed necessary.
 
 ## 4. Nonzero wedge levels and small obstructions
 
