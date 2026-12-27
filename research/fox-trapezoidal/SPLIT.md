@@ -22,8 +22,8 @@ We use the block determinant in Section 2 of the cited draft and Section 3 of [C
 ```math
  P_K(x,y,z,w)=
  \det\begin{pmatrix}
- L_A(x^{-1},y^{-1})& C\\
- -C^{\mathsf T}& L_B(z,w)
+ L_A(x^{-1},y^{-1})& C
+ \\ -C^{\mathsf T}& L_B(z,w)
  \end{pmatrix}.                                                     \tag{1}
 ```
 Indeed the grounded potentials in the original formula can be replaced by the independent potential differences within each one-vertex summand. This change of coordinates and its inverse are integral, by adjusting the potential of each piece at the point where it is attached. Congruence by this change has determinant factor one. The formula for $C_i$ follows by applying the change to the incidence. In particular the grounds can be chosen separately in each piece.
@@ -76,7 +76,7 @@ Here $Q$ is the incidence on the components of $B$ with one ground per component
 ```math
                          \mathrm{im}\,Q=\ker U_S^{\mathsf T}.           \tag{4}
 ```
-To see inclusion, the constants have zero differences on the edges of $B$. The relation $U^{\mathsf T}V=0$ gives zero divergence on all the positive primal edges for these dual differences. A circulation on a one-vertex sum restricts to a circulation on each summand, so the restriction to $S$ lies in the indicated kernel. Conversely, extend a circulation on $S$ by zero on all other primal edges. It is still a circulation, hence it is given by differences of dual potentials. Indeed $\mathrm{im}\,V=\ker U^{\mathsf T}$ follows from the inclusion and Euler's formula for the connected plane graph. These potentials are constant on each component of $B$. Subtracting the omitted constants has no effect on the differences within $S$. This proves (4), including the case of loops. In particular $Q$ has $m-p$ columns.
+To see inclusion, the constants have zero differences on the edges of $`B`$. The relation $`U^{\mathsf T}V=0`$ gives zero divergence on all the positive primal edges for these dual differences. A circulation on a one-vertex sum restricts to a circulation on each summand, so the restriction to $`S`$ lies in the indicated kernel. Conversely, extend a circulation on $`S`$ by zero on all other primal edges. It is still a circulation, hence it is given by differences of dual potentials. Indeed $`\mathrm{im}\,V=\ker U^{\mathsf T}`$ follows from the inclusion and Euler's formula for the connected plane graph. These potentials are constant on each component of $`B`$. Subtracting the omitted constants has no effect on the differences within $`S`$. This proves (4), including the case of loops. In particular $`Q`$ has $`m-p`$ columns.
 
 Eliminate the vertices of kind 3 first. Their updates depend only on differences within components of $B$, so they involve $v$ alone. Eliminating the subdivision vertices contributes $[2(x+y)]^m$ to the determinant and gives the quadratic form
 ```math
