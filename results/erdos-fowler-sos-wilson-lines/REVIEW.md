@@ -47,7 +47,7 @@ for $`q\ge6`$. All these points count as exceptions in Batten's theorem. The low
 
 ## Mathematical review
 
-Two separate OpenAI Codex reviews on 26 December 2026 examined the lower-bound argument and the equality argument in the source manuscript. The proof here incorporates their counting simplifications. Two additional independent OpenAI Codex reviews checked the assembled manuscript at SHA-256 `a2db21743262cc02fcab412dd0274a4741ec365cd2153ffcf43036db60048b1e`. One covered Sections 1–5 and the other the equality and disjoint-line arguments. The subsequent edits make explicit the zero-deficiency case, the count for a short group and which lines through a point are used. These are written mathematical checks. No Lean verification or external referee report is claimed.
+Two separate OpenAI Codex reviews on 26 December 2026 examined the lower-bound argument and the equality argument in the source manuscript. The proof here incorporates their counting simplifications. Two additional independent OpenAI Codex reviews checked the assembled manuscript at SHA-256 `a2db21743262cc02fcab412dd0274a4741ec365cd2153ffcf43036db60048b1e`. One covered Sections 1–5 and the other the equality and disjoint-line arguments. The subsequent edits make explicit the zero-deficiency case, the count for a short group and which lines through a point are used. These are written mathematical checks. No external referee report is claimed. The theorems are also [proved in Lean](FORMALIZATION.md).
 
 ### Lower bound
 

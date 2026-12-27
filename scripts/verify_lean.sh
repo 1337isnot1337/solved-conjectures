@@ -10218,6 +10218,42 @@ modules=(
   Conjectures.GaussLegendre.Main
   Conjectures.GaussLegendre.Minkowski
   Conjectures.GaussLegendre.Unimodular
+  Conjectures.ErdosWeissDotProducts
+  Conjectures.ErdosRenyiSingularRadii
+  Conjectures.ConwayCroftAngles.Basic
+  Conjectures.ConwayCroftAngles.Covering
+  Conjectures.ConwayCroftAngles.LargeAngles
+  Conjectures.ConwayCroftAngles.SmallAngles
+  Conjectures.ConwayCroftAngles
+  Conjectures.ErdosSymmetricRootCounts.Basic
+  Conjectures.ErdosSymmetricRootCounts.Upper
+  Conjectures.ErdosSymmetricRootCounts.Construct
+  Conjectures.ErdosSymmetricRootCounts.Below
+  Conjectures.ErdosSymmetricRootCounts.Critical
+  Conjectures.ErdosSymmetricRootCounts.Potential
+  Conjectures.ErdosSymmetricRootCounts.Balayage
+  Conjectures.ErdosSymmetricRootCounts.Cells
+  Conjectures.ErdosSymmetricRootCounts.Inner
+  Conjectures.ErdosSymmetricRootCounts.Measure
+  Conjectures.ErdosSymmetricRootCounts.Super
+  Conjectures.ErdosSymmetricRootCounts
+  Conjectures.ErdosSaksSosInducedTrees
+  Conjectures.HararyKlaweResidualGraphs
+  Conjectures.ErdosFowlerSosWilsonLines.Core
+  Conjectures.ErdosFowlerSosWilsonLines
+  Conjectures.BurrErdosPerturbedSequences
+  Conjectures.AlladiErdosHoggattPartitions
+  Conjectures.PachRazSolymosiRigidity
+  Conjectures.ErdosWeakDeltaSystems
+  Conjectures.ErdosIrregularPathHosts
+  Conjectures.ErdosPolynomialSampling.Basic
+  Conjectures.ErdosPolynomialSampling.Design
+  Conjectures.ErdosPolynomialSampling.Norm
+  Conjectures.ErdosPolynomialSampling.Power
+  Conjectures.ErdosPolynomialSampling.Written
+  Conjectures.ErdosPolynomialSampling
+  Conjectures.BaekLacedCups
+  Conjectures.ErdosThresholdSubgraphs
   Conjectures.ErdosTriangleDegreeTriples
 )
 # Build proof modules one at a time so independent certificate reductions do

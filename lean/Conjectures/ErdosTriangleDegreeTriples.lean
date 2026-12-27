@@ -1778,4 +1778,3 @@ theorem exact_density_low (t : ℝ) (ht : t ≤ 1 / 2) (n m : ℕ)
   exact_mod_cast this
 
 end ErdosTriangleDegreeTriples
-

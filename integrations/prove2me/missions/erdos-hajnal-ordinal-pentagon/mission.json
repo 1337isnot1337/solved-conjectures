@@ -1,0 +1,44 @@
+{
+  "name": "Full independent sets from finite colorings of radius-three balls",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "logic",
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosHajnalOrdinalPentagon.radius_three_and_odd_cycles",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosHajnalOrdinalPentagon",
+      "title": "Full independent sets, ordinary cycles and balls of radius three",
+      "file": "Definitions/Def_Prove2MeErdosHajnalOrdinalPentagon.lean",
+      "natural_language_statement": "Let α be the ordinal ω₁^(ω+1), and take a simple graph on the ordinals below α. An independent set has full type if it is the image of a strictly increasing map from α into itself. A radius-three ball consists of the vertices reachable from its center in at most three edges. A cycle uses distinct vertices, and chords are allowed.\n\nP. Erdős, Problems and Results on Finite and Infinite Graphs, Section I, p. 183, <https://users.renyi.hu/~p_erdos/1975-33.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/PENTAGON.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Full independent sets from finite colorings of radius-three balls, https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/PENTAGON.md (problem source, P. Erdős, Problems and Results on Finite and Infinite Graphs, Section I, p. 183, https://users.renyi.hu/~p_erdos/1975-33.pdf#page=1)",
+      "tags": [
+        "ordinal-ramsey-theory",
+        "graph-coloring",
+        "odd-cycles"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "12da343fd71508525afda2a9ab948714aa310e134322bab20d44fa59398ab481"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHajnalOrdinalPentagon.radius_three_and_odd_cycles",
+      "title": "Full independent sets from finite colorings of radius-three balls",
+      "file": "missions/erdos-hajnal-ordinal-pentagon/goal.lean",
+      "natural_language_statement": "Every such graph with a finite coloring of each induced radius-three ball has a full independent set. The number of colors can depend on the center. Also, for every such graph and every odd m≥7, either it has a full independent set or it contains an ordinary cycle of length m.\n\nP. Erdős, Problems and Results on Finite and Infinite Graphs, Section I, p. 183, <https://users.renyi.hu/~p_erdos/1975-33.pdf#page=1>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/PENTAGON.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Full independent sets from finite colorings of radius-three balls, https://github.com/1337isnot1337/solved-conjectures/blob/64c3cbdd5125cd2299784eb0e55915ba1b6279e3/research/erdos-hajnal-ordinal-pentagon/PENTAGON.md (problem source, P. Erdős, Problems and Results on Finite and Infinite Graphs, Section I, p. 183, https://users.renyi.hu/~p_erdos/1975-33.pdf#page=1)",
+      "tags": [
+        "ordinal-ramsey-theory",
+        "graph-coloring",
+        "odd-cycles"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "431398672ee1df89e73b8c54a1e82a8d7ce3deafd14c8b9d4e65e165c2c50d0b"
+    }
+  ]
+}
