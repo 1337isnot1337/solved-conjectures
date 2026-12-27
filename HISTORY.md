@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Rotating a body inside a convex set
+
+Claude and Cinna Davis answer [Croft’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) in dimension three, the case [left open by Janzer](https://arxiv.org/pdf/2209.09728v2#page=24). There are convex bodies $`S`$ and $`K`$ such that $`K`$ contains $`S`$ in every orientation but some copy of $`S`$ cannot be moved continuously into the others. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) works in every dimension from three. A [second theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) shows that hulls of balls centred on a line, such as sausages and prolate ellipsoids of revolution, can always be moved.
+
 ## 27 December 2026 — Blowups of graphs of bounded pathwidth
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) that every $`n`$-vertex graph in a proper minor-closed class is contained in $`H\boxtimes K_m`$ with $`m=O(\sqrt n)`$ and $`H`$ of pathwidth at most four. This answers an [open problem of Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Wood](https://arxiv.org/pdf/2212.08739#page=15), which was open even for planar graphs. In the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) the separators move through an overlap while one side of the graph is processed.
