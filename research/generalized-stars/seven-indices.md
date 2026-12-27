@@ -74,11 +74,21 @@ common-index and grouped-sum terms for rank seven.
 | Five | 52 | $`(0,4,13,18,1,0)`$ | 284 | 285 |
 | Five | 53 | $`(1,3,28,8,1,0)`$ | 307 | 308 |
 
-In the final example the four-special term is also below $`x^{308}`$.
+In the third example the four-special term is also below $`x^{308}`$.
 Using $`A=d_2M`$ in place of the displayed minimum would yield only
-$`x^{307}`$. Every term evaluates to a power of $`x`$, so comparison at base two suffices
+$`x^{307}`$.
+
+Each construction can also be strictly necessary with **all six degrees growing**.
+The next table compares both terms against the same earlier formulas.
+
+| $`h`$ | $`(e_1,e_2,e_3,e_4,e_5,e_6)`$ | Comparison maximum | Four special | Five special |
+| ---: | --- | ---: | ---: | ---: |
+| 198 | $`(6,10,133,1,14,1)`$ | 1191 | **1192** | 1160 |
+| 245 | $`(7,7,148,34,1,1)`$ | 1471 | 1404 | **1472** |
+
+Every term evaluates to a power of $`x`$, so comparison at base two suffices
 for all these examples. Run `python3 seven_indices.py` in this directory.
-The [checker](seven_indices.py) evaluates all three examples and two fallback
+The [checker](seven_indices.py) evaluates all five examples and two fallback
 cases. It also checks conditional supports directly from the shared and
-private symbols for all $`7!`$ orders in twelve instances, including every
+private symbols for all $`7!`$ orders in sixteen instances, including every
 choice of additional split levels for each construction.

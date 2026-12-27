@@ -97,7 +97,20 @@ def main():
     orders += other_count
     assert n**3 * d[1] * (d[2] * d[3])**4 * d[4] == 2**307
     orders += count
-    print("Verified", orders, "coordinate orders, two fallback cases and three strict gains")
+
+    # Both shared-index constructions can win when all six degrees grow.
+    for h, e, prior, four_exp, five_exp in [
+        (198, (6, 10, 133, 1, 14, 1), 1191, 1192, 1160),
+        (245, (7, 7, 148, 34, 1, 1), 1471, 1404, 1472),
+    ]:
+        n, d = 2**h, [2**u for u in e]
+        assert min(d) > 1 and previous(n, d) == 2**prior
+        for design, exponent in ((four, four_exp), (five, five_exp)):
+            count, size = design(n, d)
+            assert count and size == 2**exponent
+            orders += count
+        assert max(four_exp, five_exp) > prior and four_exp != five_exp
+    print("Verified", orders, "coordinate orders, two fallback cases and five strict gains")
 
 
 if __name__ == "__main__":
