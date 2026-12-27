@@ -18,8 +18,8 @@ The [proof](PROOF.md) uses a set $`B`$ that supplies one digit at a time in a tw
 The [general theorem](EXACT.md) treats growth from $`A+rB`$ to $`A+hB`$ for any fixed positive orders $`r\lt h`$. With $`|A+rB|=m+D`$, the largest excess has order
 ```math
  \begin{cases}
- D^{2-r/h},&0\lt D\le m,\\
- m^{2-r/h}(D/m)^{h/r},&D\ge m.
+ D^{2-r/h},&0\lt D\le m,
+ \\ m^{2-r/h}(D/m)^{h/r},&D\ge m.
  \end{cases}
 ```
 This holds at every attainable pair of sizes. Constants may depend on $`r,h`$. No optimal leading constant or uniform dependence on growing orders is claimed.
