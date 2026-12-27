@@ -14,7 +14,7 @@ I searched by author, sequence number, formal problem identifier and statement i
 
 ## Independent checks
 
-The [research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/fcc0c69ae6686f8794573ef31efe4d8cd5b45c89) contains the same proof and verifier. The paths in the replay command below refer to the main branch.
+The [research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/fcc0c69ae6686f8794573ef31efe4d8cd5b45c89) records the reviewed files. The published proof has SHA-256 `c76d9f0d03bd94c8ca563aa97b6c03a5a064646721e02d30cf3d94292059ed7b`. It moves seven LaTeX row separators to the starts of the continued lines in four displays for GitHub. Reversing just those moves reproduced the reviewed proof byte for byte. The verifier is unchanged. The replay command below uses its main-branch path.
 
 Two other OpenAI Codex sessions read the argument independently. Both used the proof with SHA-256 `d38356100c5839eb655d36f231f93fefebd9b4e3a5ebbf7b59dc956572193efb`.
 

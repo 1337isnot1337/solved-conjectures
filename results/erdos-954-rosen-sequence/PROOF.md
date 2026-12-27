@@ -67,9 +67,9 @@ Let $`U(t)=\max\{\sqrt2,A(t)/\sqrt t\}`$ for $`t>0`$. Then $`\sqrt2\le U\le2`$. 
 ```math
  \begin{aligned}
  \int_0^s U(t)U(s-t)\sqrt{t(s-t)}\,dt
- &\ge\int_0^s A(t)A(s-t)\,dt\\
- &=\int_0^s \big(2R(\lfloor u\rfloor)-2A(u)-A(u/2)\big)\,du\\
- &\ge s^2-2s-\frac{2(4+\sqrt2)}{3}s^{3/2}.
+ &\ge\int_0^s A(t)A(s-t)\,dt
+ \\ &=\int_0^s \big(2R(\lfloor u\rfloor)-2A(u)-A(u/2)\big)\,du
+ \\ &\ge s^2-2s-\frac{2(4+\sqrt2)}{3}s^{3/2}.
  \end{aligned}
 ```
 
@@ -125,9 +125,9 @@ Take $`y=a_k`$ with $`k\ge2`$ and let $`m=\lfloor k/2\rfloor`$. By superadditivi
 
 ```math
  \begin{aligned}
- 2y&\ge 2k+m+2mk-m^2-2L\sum_{i=1}^m\sqrt{a_i}\\
- &\ge 2k+m+2mk-m^2-\tfrac12 L^2(m+1)^2\\
- &\ge (3/4-L^2/8)k^2 .
+ 2y&\ge 2k+m+2mk-m^2-2L\sum_{i=1}^m\sqrt{a_i}
+ \\ &\ge 2k+m+2mk-m^2-\tfrac12 L^2(m+1)^2
+ \\ &\ge (3/4-L^2/8)k^2 .
  \end{aligned}
 ```
 
@@ -145,9 +145,9 @@ Suppose $`1\le s\le y/2`$. For a positive term $`t\le y`$ let $`w(t)`$ count its
 
 ```math
  \begin{aligned}
- w(t)&=A(u+s)-A(u)\le B\sqrt{s+u}-\sqrt{2u}+3/2\\
- &=L\sqrt s+3/2+\sqrt s\,f(\sqrt{u/s}),\\
- f(v)&=B\sqrt{1+v^2}-\sqrt2\,v-L .
+ w(t)&=A(u+s)-A(u)\le B\sqrt{s+u}-\sqrt{2u}+3/2
+ \\ &=L\sqrt s+3/2+\sqrt s\,f(\sqrt{u/s}),
+ \\ f(v)&=B\sqrt{1+v^2}-\sqrt2\,v-L .
  \end{aligned}
 ```
 
@@ -166,8 +166,8 @@ At most $`L\sqrt s`$ terms are in the last range. The new diagonal pairs also nu
  \begin{aligned}
  2(R(n)-y)
  &\le kL\sqrt s-LJ(s)+\tfrac52 L\sqrt s
-       +Ls\int_0^1 f(v)\,dv+Lf(0)\sqrt s\\
- &\le 2.51\sqrt{ys}-0.7s+6\sqrt s .
+       +Ls\int_0^1 f(v)\,dv+Lf(0)\sqrt s
+ \\ &\le 2.51\sqrt{ys}-0.7s+6\sqrt s .
  \end{aligned}
 ```
 
