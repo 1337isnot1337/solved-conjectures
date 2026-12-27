@@ -7,6 +7,6 @@ A *universal family for pants decompositions* of the closed orientable surface o
 * [PROOF.md](PROOF.md) contains the complete proof.
 * [checks/reconstruct.py](checks/reconstruct.py) tests the counting of arc classes and the reconstruction of the dual graph on explicit triangulated surfaces. It is a check of the lemmas on examples and not a part of the proof. Run `python3 checks/reconstruct.py 4 10 25` for four examples of genus 6 with about 59,000 crossings each, or `python3 checks/reconstruct.py 1 100 4` for one of genus 51.
 
-**Status.** Written proof, not yet read independently. Tracking issue: [#3473](https://github.com/1337isnot1337/solved-conjectures/issues/3473).
+**Status.** Two sessions that did not write the proof read it in full on 27 December 2026 and found no gap. Publication is tracked in [#3473](https://github.com/1337isnot1337/solved-conjectures/issues/3473).
 
 **Prior work.** On 27 December 2026 the search covered arXiv, web search, Zenodo and DataCite, GitHub code search, HAL, the forward citations of [arXiv:2302.06336](https://arxiv.org/abs/2302.06336), hexagonmath.org, the Palomar registry, OpenAI's manuscript collection and the registries on the project's venue list. It found no answer to Question 4. OpenAlex refused further queries that day.

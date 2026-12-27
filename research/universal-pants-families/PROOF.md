@@ -2,7 +2,7 @@
 
 ## 1. Statements
 
-Let $`S`$ be the closed orientable surface of genus $`g\ge2`$. Curves are simple, closed and essential, and they are considered up to isotopy. A *pants decomposition* is a set of $`3g-3`$ pairwise disjoint, pairwise non-isotopic curves. It cuts $`S`$ into $`2g-2`$ pairs of pants. Its *type* is its class under homeomorphisms of $`S`$. A finite set $`\Gamma`$ of curves is a *universal family for pants decompositions* if every type is the type of some pants decomposition $`P\subseteq\Gamma`$. All logarithms are natural.
+Let $`S`$ be the closed orientable surface of genus $`g\ge2`$. Curves are simple, closed and essential, and they are considered up to isotopy. A *pants decomposition* is a set of $`3g-3`$ pairwise disjoint, pairwise non-isotopic curves. It cuts $`S`$ into $`2g-2`$ pairs of pants. Its *type* is its class under homeomorphisms of $`S`$. A finite set $`\Gamma`$ of curves is a *universal family for pants decompositions* if every type is the type of some pants decomposition $`P\subseteq\Gamma`$. If other closed curves are admitted in $`\Gamma`$, they can be discarded, because a pants decomposition contains none. All logarithms are natural.
 
 **Theorem 1.** There is an absolute constant $`c>0`$ such that for every $`g\ge2`$ every universal family $`\Gamma`$ for pants decompositions of the closed orientable surface of genus $`g`$ satisfies
 
@@ -90,7 +90,7 @@ By (2), $`\sum_cq^{|\partial c|}(1-q)^{k(c)}\le6g-3`$ for every $`q`$. We use th
 
 Multiply by $`f(k(c))`$ and sum over $`c`$. $`\square`$
 
-With $`f(k)=k`$ the supremum is $`2/(e\varepsilon)`$, so
+With $`f(k)=k`$ the supremum is at most $`2/(e\varepsilon)`$, so
 
 ```math
 \mathbb E\sum_{c\in\mathcal C(U)}k(c)\le\frac{18g}{\varepsilon}.
@@ -158,7 +158,7 @@ Put $`A=2\log B`$. For cycle rank $`\varrho=s-r+1>4+Ar/\log n`$ we have $`n^{-(s
 
 **Lemma 6.** There is an absolute constant $`A_1`$ such that for all sufficiently large $`n`$, every $`k\le\sqrt n-1`$ and all graphs $`G`$ with property (∗), at most $`A_1^{k+1}`$ different records with $`k`$ edges occur.
 
-*Proof.* Let $`D`$ be the graph of such a record, $`r\le k+1`$ its number of vertices and $`\varrho`$ its cycle rank. Search $`D`$ depth first from $`s_c`$ and visit half-edges in the order of their labels. The spanning tree that is found, with its labels, is described by a sequence of $`2(r-1)`$ steps. Each step returns to the parent or moves to a new vertex along half-edges with given labels, so there are at most $`10`$ choices per step. The remaining $`\varrho`$ edges are pairs of half-edges at the $`r`$ vertices, which gives at most $`(3k+3)^{2\varrho}`$ choices. There are at most $`k+1`$ choices for $`t_c`$. Altogether there are at most $`2\cdot100^k(3k+3)^{2\varrho+1}`$ records. By (∗), $`2\varrho+1\le9+2A(k+1)/\log n`$, and $`3k+3\le3\sqrt n\le n`$ for $`n\ge9`$. So $`(3k+3)^{2\varrho+1}\le(3k+3)^9e^{2A(k+1)}`$. $`\square`$
+*Proof.* Let $`D`$ be the graph of such a record, $`r\le k+1`$ its number of vertices and $`\varrho`$ its cycle rank. Search $`D`$ depth first from $`s_c`$ and visit half-edges in the order of their labels. The spanning tree that is found, with its labels, is described by a sequence of $`2(r-1)`$ steps. Each step returns to the parent or moves to a new vertex along half-edges with given labels, so there are at most $`10`$ choices per step. The remaining $`\varrho`$ edges are pairs of half-edges at the $`r`$ vertices, which gives at most $`(3k+3)^{2\varrho}`$ choices. There are at most $`k+1`$ choices for $`t_c`$. By (∗), $`\varrho\le4+A(k+1)/\log n=:\varrho_0`$. Summing over $`r\le k+1`$ we get at most $`2\cdot100^k(3k+3)^{2\varrho_0+1}`$ records. Here $`2\varrho_0+1=9+2A(k+1)/\log n`$, and $`3k+3\le3\sqrt n\le n`$ for $`n\ge9`$. So $`(3k+3)^{2\varrho_0+1}\le(3k+3)^9e^{2A(k+1)}`$, and the claim follows. $`\square`$
 
 ## 6. Proof of Theorem 1
 
