@@ -12,6 +12,10 @@ entrywise. For diagonalizable $A$ this gives $A^t\ge 0$ for all real $t\ge 2n-4$
 
 The general [question of Han, Johnson and Paparella](https://arxiv.org/pdf/1407.7059v3#page=7) is open here. The test below also applies to much shorter cycles under a hypothesis on their complements. See [sources and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/SOURCES.md).
 
+## A separate class with short cycles
+
+The [diagonal dominance theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gdn-powers/DOMINANCE.md) proves the same resolvent inequality for all nonnegative matrices that are row diagonally dominant after positive diagonal similarity, including limits. It uses first returns of walks and has no spectral hypothesis. For the diagonalizable members with real nonnegative spectrum the power threshold is again sharp in every order.
+
 ## A polynomial for each set
 
 Write $V=\{1,\ldots,n\}$, $d_i=a_{ii}$, and use
