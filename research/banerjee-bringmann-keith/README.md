@@ -1,6 +1,6 @@
 # Conjecture 5.2 of Banerjee, Bringmann and Keith
 
-**Status (27 December 2026): complete written proof, computer-assisted. All sections have passed an independent reading, Sections 1 to 3 and 8 by one session and Sections 4 to 7 by another. An independent reading of the C++ programs and one finite computation (a from 51 to 80) are pending. Do not cite this as a finished result yet.**
+**Status (27 December 2026): complete written proof, computer-assisted. All sections have passed an independent reading, Sections 1 to 3 and 8 by one session and Sections 4 to 7 by another. A third session read the C++ programs. After its comments the thresholds became exact and `phi.py` was added. The run of the revised `rect.cpp` and a short re-reading are pending. Do not cite this as a finished result yet.**
 
 Source: K. Banerjee, K. Bringmann, W. J. Keith, *On a conjecture of Andrews and Bachraoui*, [arXiv:2601.04014v1](https://arxiv.org/abs/2601.04014v1), Section 5. Tracking issue: [#189](https://github.com/1337isnot1337/solved-conjectures/issues/189).
 
@@ -8,6 +8,7 @@ With $G_{k,n}(q)=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}$, the conjecture says that all c
 
 - [proof.md](proof.md): the proof.
 - [small.py](small.py), [rect.cpp](rect.cpp), [low.cpp](low.cpp): the exact finite checks.
+- [phi.py](phi.py): the bound for the sum of the smaller residues for a at most 24.
 - [cert.py](cert.py): the constants in the estimates, with exact fractions and outward rounded interval values.
 
 ## How the proof goes
@@ -23,6 +24,7 @@ With $G_{k,n}(q)=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}$, the conjecture says that all c
 python3 small.py                       # needs a few seconds
 g++ -O3 -march=native -std=c++17 -o rect rect.cpp && ./rect 6 80
 g++ -O3 -march=native -std=c++17 -o low low.cpp && ./low 81 2631 5264
+python3 phi.py                         # a few seconds, needs mpmath
 python3 cert.py                        # needs mpmath, about 10 seconds
 ```
 
@@ -33,5 +35,5 @@ The C++ programs need an x86-64 compiler with `_addcarry_u64`. Each program ends
 | `small.py` | only $(2,2)$ is negative for $a\le5$ | done |
 | `low 81 2631 5264` | 3,255,076 pairs, `ALL OK` | done, in four parts |
 | `cert.py` | all five parts `ALL OK` | done |
-| `rect 6 50` | `ALL OK` | done |
-| `rect 51 80` | | pending |
+| `phi.py` | `ALL OK`, largest value 0.3712 at a=6 | done |
+| `rect 6 80` | first version `ALL OK` for a up to 50 | revised version pending |

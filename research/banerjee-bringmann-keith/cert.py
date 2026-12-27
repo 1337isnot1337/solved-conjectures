@@ -1,4 +1,4 @@
-"""Certified numerical constants for Sections 5 to 8 of proof.md (A >= 80).
+"""Certified numerical constants for Sections 3 and 5 to 8 of the proof.
 
 Usage: python3 cert.py PART      with PART one of I, II, Delta, outerB, Phi, or no argument for all parts.
 
@@ -352,10 +352,15 @@ def part_Phi():
     less('4 sqrt2 e^{0.4847}/(1-e^{-0.9694}) <= 14.9', 4 * sqrt(2) * exp(e) / (1 - exp(-2 * e)), F('14.9'))
     less('6 vartheta + 2a/3 and 2 vartheta a + 2 are at most 2a/3 + 2 (first)', 6 * th, F(2))
     less('6 vartheta + 2a/3 and 2 vartheta a + 2 are at most 2a/3 + 2 (second)', 2 * th, F(2, 3))
-    less('0.7 <= sqrt(a/(2a+1/2)) at a = 81', F('0.7'), sqrt(F(81) / (162 + F(1, 2))))
-    a = 81
-    val = hi(X(F((2 * a + 1) ** 2) / (F('0.7') * 4 ** a))
-             * (X(F(2 * a, 3)) * exp(F(2 * a, 3) + 2) + X(F('14.9') / a) * exp(F('0.9694') * a)))
+    less('0.7 <= sqrt(a/(2a+1/2)) for a >= 13', F('0.7'), sqrt(F(13) / (26 + F(1, 2))))
+
+    def bound(a):  # right side of Lemma 8.1
+        return hi(X(F((2 * a + 1) ** 2) / (F('0.7') * 4 ** a))
+                  * (X(F(2 * a, 3)) * exp(F(2 * a, 3) + 2) + X(F('14.9') / a) * exp(F('0.9694') * a)))
+
+    less('Phi/c <= 0.39 at a = 25', bound(25), F('0.39'))
+    less('the bound decreases for a >= 25', exp(F('0.9694')) / 4 * X(F(53, 51) ** 2 * F(26, 25)), F(1))
+    a, val = 81, bound(81)
     less('Phi/c <= 2e-11 at a = 81', val, F(2, 10 ** 11))
     need = lo(X(F('0.65') / (a * a + 4 * a)) / sqrt(a))
     less('(8.1) is at least 1e-5 c at a = 81', F(1, 10 ** 5), need)

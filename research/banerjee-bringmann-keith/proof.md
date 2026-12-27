@@ -80,7 +80,7 @@ The case $|I|=1$ is empty. Let $|I|=k\ge2$ and $e=\gcd(I)$.
 The following statements are verified in exact integer arithmetic (Section 9 describes the programs).
 
 * For $2\le a\le5$ and $a\le b\le2a^2+2$, all coefficients of $P_{a,b}$ up to $D$ plus two full periods are nonnegative, except for $(a,b)=(2,2)$. With Proposition 2.2 this proves Theorem 2 for $a\le5$.
-* For $6\le a\le80$ and $a\le b\le a^2+3a$ we have $0\le p_m\le0.6\,c$ for $0\le m\le(a-1)(b-1)-2=\lfloor D/2\rfloor$, and $\Phi\le0.39\,c$.
+* For $6\le a\le80$ and $a\le b\le a^2+3a$ we have $0\le p_m\le0.6\,c$ for $0\le m\le(a-1)(b-1)-2=\lfloor D/2\rfloor$, and $\Phi\le0.39\,c$. The bounds for $p_m$ come from the program. For $6\le a\le24$ the bound for $\Phi$ is certified for all $b\ge a$ by `phi.py`. For $a\ge25$ it follows from Lemma 8.1, whose proof does not use Sections 4 to 7: the right side there is less than $0.39$ at $a=25$ and decreases (certificate `Phi`).
 
 In the second case (1.1) gives $p_m=s_m\ge c-\Phi\gt0$ for $m\gt D$, and $p_m=s_m-p_{D-m}\ge c-0.39c-0.6c\gt0$ for $D/2\lt m\le D$. With Proposition 2.2 this proves Theorem 2 for $6\le a\le80$.
 
@@ -414,7 +414,7 @@ This proves (4.2).
 y(AB-t)\ge\frac{0.65\,c}{(a^2+4a)\sqrt a}\qquad(t=0,1,2). \tag{8.1}
 ```
 
-**Lemma 8.1.** For $a\ge81$ and $b\ge a$,
+**Lemma 8.1.** For $a\ge13$ and $b\ge a$,
 
 ```math
 \frac\Phi c\le\frac{(2a+1)^2}{0.7\cdot4^a}\Bigl(\frac{2a}3e^{2a/3+2}+\frac{14.9}ae^{0.9694a}\Bigr).
@@ -445,7 +445,7 @@ If $d\gt a$, then $\kappa=0$ and $\mathcal D$ runs over $\{3,5,\dots,d-2\}\cup\{
 c_0=\frac{(4a-1)!!}{((2a+1)!!)^2}=\frac1{(2a+1)^2}\binom{4a}{2a}\Big/\binom{2a}a\ge\frac{4^a}{(2a+1)^2}\sqrt{\frac a{2a+1/2}}\ge\frac{0.7\cdot4^a}{(2a+1)^2},
 ```
 
-by $4^n/\sqrt{\pi(n+\frac12)}\le\binom{2n}n\le4^n/\sqrt{\pi n}$.
+by $4^n/\sqrt{\pi(n+\frac12)}\le\binom{2n}n\le4^n/\sqrt{\pi n}$ and $a\ge13$.
 
 *Sum.* There are at most $d$ values of $\zeta$ for each $d$. For $d\le a$ the exponent $2\vartheta d+2a/d$ is convex in $d$, so it is at most $\max(6\vartheta+\frac{2a}3,2\vartheta a+2)\le\frac{2a}3+2$. The odd $d\in[3,a]$ contribute at most $\frac a2\cdot\frac43e^{2a/3+2}/c_0$. The odd $d\in(a,2a+1]$ contribute at most $\frac{4\sqrt2}{a\,c_0}\sum_de^{0.4847d}\le\frac{14.9}{a\,c_0}e^{0.9694a}$. $\square$
 
@@ -472,9 +472,10 @@ So $p_m=s_m-p_{m'}\ge(c-\Phi)-(c+\Phi)+\min_{t\le2}y(AB-t)\gt0$ by (8.2). This f
 | File | Statement | Method |
 |---|---|---|
 | `small.py` | $a\le5$ in Section 3 | Python integers, all coefficients up to $D$ plus two periods, and a check of (1.1) |
-| `rect.cpp` | $6\le a\le80$, $a\le b\le a^2+3a$ in Section 3 | for fixed $a$, iterates $P_{a,b}=P_{a,b-1}\frac{1-q^{2a+2b-1}}{1-q^{2b+1}}$ in integer arithmetic modulo $2^{64K}$ |
+| `rect.cpp` | $0\le p_m\le0.6\,c$ for $6\le a\le80$, $a\le b\le a^2+3a$ in Section 3 | for fixed $a$, iterates $P_{a,b}=P_{a,b-1}\frac{1-q^{2a+2b-1}}{1-q^{2b+1}}$ in integer arithmetic modulo $2^{64K}$ and compares with $\lfloor0.6\,c\rfloor$ |
+| `phi.py` | $\Phi\le0.39\,c$ for $6\le a\le24$ and all $b\ge a$ in Section 3 | exact fractions and integer tables of logarithms rounded outward (`mpmath.iv`) |
 | `low.cpp` | $81\le a\le b\le2631$, $m\le5264$ in Section 3 | the same recurrence in $b$, and $P_{a+1,b}=P_{a,b}\frac{1-q^{2a+2b+1}}{1-q^{2a+3}}$ |
-| `cert.py` | the numerical constants in Sections 5 to 8 | exact fractions, with outward rounded interval values (`mpmath.iv`) of the transcendental functions |
+| `cert.py` | the numerical constants in Sections 3 and 5 to 8 | exact fractions, with outward rounded interval values (`mpmath.iv`) of the transcendental functions |
 
 *Why arithmetic modulo $2^{64K}$ is exact.* The true coefficients satisfy an a priori bound below $2^{64K-1}$, so residues determine them. For `rect.cpp` the bound is
 
@@ -484,4 +485,6 @@ So $p_m=s_m-p_{m'}\ge(c-\Phi)-(c+\Phi)+\min_{t\le2}y(AB-t)\gt0$ by (8.2). This f
 
 since each of the $2^{a-1}$ terms of the numerator contributes at most the number of solutions of $\sum_{j\ge2}x_jn_j\le m$, which is at most the volume of a simplex. For `low.cpp` the bound is $|p_m|\le e^{ms+\pi^2/(8s)}$ for every $s>0$, because $\sum_{x\ge3\text{ odd}}\log\frac{1+e^{-xs}}{1-e^{-xs}}\le\frac{\pi^2}{8s}$. The minimum over $s$ is $e^{\pi\sqrt{m/2}}\lt2^{234}$ for $m\le5264$, and the program uses 320 bits.
 
-*Condition $\Phi\le0.39c$ in `rect.cpp`.* This is evaluated in double precision from the product formula for $|R_\zeta|$ in Lemma 8.1. The largest value of $\Phi/c$ is $0.3712$, at $a=b=6$. Each logarithm of a residue is a sum of fewer than $10^4$ double precision terms of size at most $10$, so its error is far below $10^{-6}$, and the margin to $0.39$ is $5\%$.
+The number $K$ is chosen from this bound and the threshold $\lfloor0.6\,c\rfloor$ is computed by repeated floor division, both with integers of arbitrary length. So `rect.cpp` and `low.cpp` use no floating-point arithmetic for the coefficients.
+
+*The bound for $\Phi$ in `phi.py`.* Fix $a$ and an odd order $d$, and let $\Phi_d$ be the sum of $|R_\zeta|$ over the primitive $d$-th roots of unity $\zeta$ that are poles. If $b$ is replaced by $b+d$, every $M_j$ grows by $2d$. The product formula for $|R_\zeta|/c$ in the proof of Lemma 8.1 then shows that $\Phi_d/c$ decreases, because the first factor and the set of $j$ with $d\nmid M_j$ do not change. So $\Phi/c\le\sum_d\max_{a\le b\lt a+d}\Phi_d/c$ for all $b\ge a$. This is less than $0.39$ for $7\le a\le24$. For $a=6$ the program treats $b\le18$ one by one and applies the same estimate, moved by one step, to $b\ge19$. The largest value is $0.3712$, at $a=b=6$.
