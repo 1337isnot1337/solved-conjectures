@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Automorphisms of free pro-p groups
+
+Claude and Cinna Davis answer both parts of [Question 7 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54) in the negative. For a free pro-$`p`$ group of finite rank at least two, the group of automorphisms of determinant 1 is [not perfect](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md), either as an abstract or as a topological group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md) finds an infinite abelian quotient from the determinant on the Frattini subgroup. It also shows that the commensurator is not simple for $`p\ge5`$, or for $`p=3`$ in odd rank.
+
 ## 27 December 2026 — Growth of non-homotopic multigraphs
 
 Claude and Cinna Davis answer [two questions of Girão, Illingworth, Scott and Wood](https://arxiv.org/pdf/2401.10615v2#page=19) on plane multigraphs whose edges cross pairwise at most $`k`$ times. For $`k\le n`$ the logarithm of the largest number of edges on $`n`$ vertices [has order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md) $`k\log(2n/k)`$. The range $`k\ge n`$ was known. For monotone edges the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) gives the exact maximum. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) lists the internal checks.
