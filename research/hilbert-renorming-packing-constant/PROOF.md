@@ -46,7 +46,7 @@ Let $`Y`$ be finite-dimensional with $`\gamma(Y)\gt\sqrt2`$. Fix $`R_0`$ with $`
 
 Fix such a $`\rho`$, and let $`M`$ be the largest number of points of a 2-separated subset of $`B_Y(\rho+R_0)`$.
 
-Let $`H`$ be an infinite-dimensional Hilbert space. For $`E\subset Y\times H`$ and $`z\in H`$ write $`\operatorname{dist}(z,E)=\inf\{|z-b|:(a,b)\in E\}`$, with value $`\infty`$ if $`E=\emptyset`$. If $`D\subset Y\oplus_\infty H`$ is 2-separated, then
+Let $`H`$ be an infinite-dimensional Hilbert space. For $`E\subset Y\times H`$ and $`z\in H`$ write $`\mathrm{dist}(z,E)=\inf\{|z-b|:(a,b)\in E\}`$, with value $`\infty`$ if $`E=\emptyset`$. If $`D\subset Y\oplus_\infty H`$ is 2-separated, then
 
 > (1) distinct $`(a,b),(a',b')\in D`$ with $`|b-b'|\lt2`$ satisfy $`|a-a'|\ge2`$, and those with $`|a-a'|\lt2`$ satisfy $`|b-b'|\ge2`$.
 
@@ -63,22 +63,22 @@ so $`1-1/m\le s^2/2\lt1`$, which bounds $`m`$. ∎
 **Lemma 5 (climbing).** Let $`E`$ be as in Lemma 4, let $`y\in H`$, let $`V\subset H`$ be a finite-dimensional subspace and $`0\lt\varepsilon\lt1`$. There is $`z\in H`$ with $`z-y\perp V`$,
 
 ```math
-\operatorname{dist}(z,E)^2\ge2-\varepsilon\qquad\text{and}\qquad|z-y|^2\le\max\bigl(0,\,2-\operatorname{dist}(y,E)^2\bigr).
+\mathrm{dist}(z,E)^2\ge2-\varepsilon\qquad\text{and}\qquad|z-y|^2\le\max\bigl(0,\,2-\mathrm{dist}(y,E)^2\bigr).
 ```
 
-*Proof.* Choose $`\delta\gt0`$ with $`\delta^2\le\varepsilon`$ and $`(\sqrt{2-\varepsilon/2}-\delta)^2\ge2-\varepsilon`$. Let $`y_0=y`$. If $`\operatorname{dist}(y_i,E)^2\ge2-\varepsilon`$, stop with $`z=y_i`$. Otherwise let $`F_i`$ be the set of all $`(a,b)\in E`$ with $`|b-y_i|^2\le2-\varepsilon/2`$. It is finite by Lemma 4. Choose a unit vector $`u_i`$ orthogonal to $`V`$, to $`u_0,\dots,u_{i-1}`$ and to $`b-y_i`$ for all $`(a,b)\in F_i`$, and put $`y_{i+1}=y_i+\delta u_i`$. For $`(a,b)\in F_i`$ we have $`|b-y_{i+1}|^2=|b-y_i|^2+\delta^2`$. For the other $`(a,b)\in E`$ we have $`|b-y_{i+1}|\ge\sqrt{2-\varepsilon/2}-\delta`$. So
+*Proof.* Choose $`\delta\gt0`$ with $`\delta^2\le\varepsilon`$ and $`(\sqrt{2-\varepsilon/2}-\delta)^2\ge2-\varepsilon`$. Let $`y_0=y`$. If $`\mathrm{dist}(y_i,E)^2\ge2-\varepsilon`$, stop with $`z=y_i`$. Otherwise let $`F_i`$ be the set of all $`(a,b)\in E`$ with $`|b-y_i|^2\le2-\varepsilon/2`$. It is finite by Lemma 4. Choose a unit vector $`u_i`$ orthogonal to $`V`$, to $`u_0,\dots,u_{i-1}`$ and to $`b-y_i`$ for all $`(a,b)\in F_i`$, and put $`y_{i+1}=y_i+\delta u_i`$. For $`(a,b)\in F_i`$ we have $`|b-y_{i+1}|^2=|b-y_i|^2+\delta^2`$. For the other $`(a,b)\in E`$ we have $`|b-y_{i+1}|\ge\sqrt{2-\varepsilon/2}-\delta`$. So
 
 ```math
-\operatorname{dist}(y_{i+1},E)^2\ge\min\bigl(\operatorname{dist}(y_i,E)^2+\delta^2,\;2-\varepsilon\bigr).
+\mathrm{dist}(y_{i+1},E)^2\ge\min\bigl(\mathrm{dist}(y_i,E)^2+\delta^2,\;2-\varepsilon\bigr).
 ```
 
-If the process does not stop at the steps $`0,\dots,i-1`$, it follows that $`\operatorname{dist}(y_i,E)^2\ge\min(\operatorname{dist}(y,E)^2+i\delta^2,2-\varepsilon)`$. Hence it stops at some step $`i`$. If $`i\ge1`$, then it did not stop at step $`i-1`$, so $`\operatorname{dist}(y,E)^2+(i-1)\delta^2\lt2-\varepsilon`$, and
+If the process does not stop at the steps $`0,\dots,i-1`$, it follows that $`\mathrm{dist}(y_i,E)^2\ge\min(\mathrm{dist}(y,E)^2+i\delta^2,2-\varepsilon)`$. Hence it stops at some step $`i`$. If $`i\ge1`$, then it did not stop at step $`i-1`$, so $`\mathrm{dist}(y,E)^2+(i-1)\delta^2\lt2-\varepsilon`$, and
 
 ```math
-|z-y|^2=i\delta^2\lt2-\varepsilon-\operatorname{dist}(y,E)^2+\delta^2\le2-\operatorname{dist}(y,E)^2.\qquad ∎
+|z-y|^2=i\delta^2\lt2-\varepsilon-\mathrm{dist}(y,E)^2+\delta^2\le2-\mathrm{dist}(y,E)^2.\qquad ∎
 ```
 
-*The bound $`\gamma(Y\oplus_\infty H)\ge\sqrt2`$ for every finite-dimensional $`Y`$.* Let $`D`$ be 2-separated and $`r`$-dense with $`r\le2`$, and let $`E=\{(a,b)\in D:|a|\le2\}`$. By Lemma 5 with $`y=0`$ and $`V=\{0\}`$ there is for every $`\varepsilon`$ a $`z`$ with $`\operatorname{dist}(z,E)^2\ge2-\varepsilon`$. The element of $`D`$ within $`r`$ of $`(0,z)`$ belongs to $`E`$. So $`r^2\ge2-\varepsilon`$. Lemmas 4 and 5 do not use $`\gamma(Y)\gt\sqrt2`$. ∎
+*The bound $`\gamma(Y\oplus_\infty H)\ge\sqrt2`$ for every finite-dimensional $`Y`$.* Let $`D`$ be 2-separated and $`r`$-dense with $`r\le2`$, and let $`E=\{(a,b)\in D:|a|\le2\}`$. By Lemma 5 with $`y=0`$ and $`V=\{0\}`$ there is for every $`\varepsilon`$ a $`z`$ with $`\mathrm{dist}(z,E)^2\ge2-\varepsilon`$. The element of $`D`$ within $`r`$ of $`(0,z)`$ belongs to $`E`$. So $`r^2\ge2-\varepsilon`$. Lemmas 4 and 5 do not use $`\gamma(Y)\gt\sqrt2`$. ∎
 
 ## 4. Proof of Theorem 1
 
@@ -96,7 +96,7 @@ For an integer $`m\ge0`$ consider the following statement.
 >
 > - (2) $`|b-z_k|^2\le2-\lambda`$ for $`(a,b)\in L_k`$,
 > - (3) $`|b-b'|\lt2`$ for $`(a,b),(a',b')\in L_k`$,
-> - (4) $`\operatorname{dist}(z_k,E_k\setminus L_k)^2\ge2-o(1)`$.
+> - (4) $`\mathrm{dist}(z_k,E_k\setminus L_k)^2\ge2-o(1)`$.
 
 By (3) and (1), the first components of the elements of $`L_k`$ are distinct and form a 2-separated subset of $`B_Y(\rho+R_0)`$. So
 
@@ -112,7 +112,7 @@ Let $`\lambda`$, $`z_k`$, $`L_k`$ be as in (S$`_m`$).
 |h_k|^2=2+o(1)\qquad\text{and}\qquad\langle h_k,b-z_k\rangle=o(1)\quad\text{for }(a,b)\in L_k. \tag{6}
 ```
 
-By (4) we can choose $`\varepsilon_k\gt0`$ with $`\varepsilon_k\to0`$, $`\operatorname{dist}(z_k,E_k\setminus L_k)^2\gt2-\varepsilon_k`$ and $`R_k^2\le2+\varepsilon_k`$. Let $`\delta_k=\sqrt{2\varepsilon_k}`$. By (5) and Lemma 3 there is $`x_k\in B_Y(\rho)`$ with
+By (4) we can choose $`\varepsilon_k\gt0`$ with $`\varepsilon_k\to0`$, $`\mathrm{dist}(z_k,E_k\setminus L_k)^2\gt2-\varepsilon_k`$ and $`R_k^2\le2+\varepsilon_k`$. Let $`\delta_k=\sqrt{2\varepsilon_k}`$. By (5) and Lemma 3 there is $`x_k\in B_Y(\rho)`$ with
 
 ```math
 |x_k-a|\gt R_0\qquad\text{for all }(a,b)\in L_k. \tag{7}
@@ -170,10 +170,10 @@ Let $`(a,b)\in E_k\setminus L_k'`$ and $`g=b-z_k`$. Then $`|g|^2\ge2-o(1)`$ by (
 Hence
 
 ```math
-\operatorname{dist}(y_k,E_k\setminus L_k')^2\ge2(1-t)^2+t\eta'^2-o(1). \tag{13}
+\mathrm{dist}(y_k,E_k\setminus L_k')^2\ge2(1-t)^2+t\eta'^2-o(1). \tag{13}
 ```
 
-**Step 4. Climbing.** Apply Lemma 5 with $`E=E_k\setminus L_k'`$, $`y=y_k`$, $`\varepsilon=1/(k+1)`$ and $`V`$ the span of all $`b-y_k`$ with $`(a,b)\in L_k'`$. We obtain $`z_k'\in H`$ with $`\operatorname{dist}(z_k',E_k\setminus L_k')^2\ge2-1/(k+1)`$. This is (4) for $`z_k'`$ and $`L_k'`$. By (13),
+**Step 4. Climbing.** Apply Lemma 5 with $`E=E_k\setminus L_k'`$, $`y=y_k`$, $`\varepsilon=1/(k+1)`$ and $`V`$ the span of all $`b-y_k`$ with $`(a,b)\in L_k'`$. We obtain $`z_k'\in H`$ with $`\mathrm{dist}(z_k',E_k\setminus L_k')^2\ge2-1/(k+1)`$. This is (4) for $`z_k'`$ and $`L_k'`$. By (13),
 
 ```math
 |z_k'-y_k|^2\le2-2(1-t)^2-t\eta'^2+o(1)=4t-2t^2-t\eta'^2+o(1).

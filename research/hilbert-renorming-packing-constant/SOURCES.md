@@ -9,6 +9,7 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
   - Page 2: $`(\gamma_n)^n\delta_n\ge1`$ and therefore $`\liminf\gamma_n\gt\sqrt2`$ for the Euclidean spaces $`\mathbb R^n`$. Our Section 2 repeats this argument and adds an explicit dimension.
   - Fact 2.5: $`\gamma(X\oplus_\infty Y)\le\max\{\gamma(X),\gamma(Y)\}`$.
   - Theorem 6.9(iii): $`\sqrt2\le\gamma(\ell_2(\kappa)\oplus_\infty Y)\le\max\{\sqrt2,\gamma^*(Y)\}`$ for spaces $`Y`$ of density less than $`\kappa`$. Our Theorem 1 shows that the lower bound is strict when $`Y`$ is finite-dimensional and $`\gamma(Y)\gt\sqrt2`$.
+  - Page 38: $`K\ge\sqrt2`$ for every equivalent norm on $`\ell_2`$. The authors credit this to C. A. Kottman, *Subsets of the unit ball that are separated by more than one*, Studia Math. 53 (1975), 15–27. Their Section 3 has other spaces with $`\gamma\gt2/K`$, so our norm is not the first example of this kind.
   - Proposition 6.8: an equivalent norm on $`\ell_2(\kappa)`$ with $`\gamma^*=1`$.
 
 ## Facts used in the proof

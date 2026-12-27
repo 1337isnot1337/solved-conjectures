@@ -27,7 +27,7 @@ Let $`Y`$ be a finite-dimensional normed space and $`H`$ an infinite-dimensional
 \gamma(Y\oplus_\infty H)\gt\sqrt2\quad\text{if and only if}\quad\gamma(Y)\gt\sqrt2 .
 ```
 
-It is known that $`\gamma(\mathbb R^n)\gt\sqrt2`$ for the Euclidean norm in high dimensions, because sphere packings there have very small density. An explicit bound of Levenshtein shows that $`n=400`$ is enough. So a high-dimensional Euclidean space has a larger constant than Hilbert space itself, and the theorem carries this over to a norm on Hilbert space.
+It is known that $`\gamma(\mathbb R^n)\gt\sqrt2`$ for the Euclidean norm in high dimensions, because sphere packings there have very small density. From an explicit bound of Levenshtein we calculated that $`n=400`$ is enough. So a high-dimensional Euclidean space has a larger constant than Hilbert space itself, and the theorem carries this over to a norm on Hilbert space.
 
 ## How the proof works
 

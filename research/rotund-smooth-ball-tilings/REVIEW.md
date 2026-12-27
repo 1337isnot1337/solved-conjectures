@@ -27,4 +27,6 @@ The first reader also checked the constants of Lemma 3 numerically. The second r
 
 PROOF.md is unchanged. The first reader suggested calling the space infinite-dimensional and nonseparable. The second reader pointed out that two theorems of De Bernardi and Veselý hold without completeness, so they limit possible improvements of this result. We checked both statements in their paper and added them to the README and to SOURCES.md.
 
+We later added a quotation from a 1991 paper of Klee, Maluta and Zanco to the README and to SOURCES.md. It shows that part of the question is older than the source paper.
+
 The optional script check.py was then rewritten with explicit failure checks and documented tolerances. It passes for seeds 1 to 3 and fails, as intended, for its three built-in controls that damage the norm.
