@@ -133,7 +133,7 @@ Substituting in (3), where $`b_0=b_h=1`$, gives necessary conditions:
 | --- | --- |
 | Disjoint | $`g_0`$ even |
 | $`S\subseteq T`$ | $`s`$ odd |
-| $`T\subsetneq S`$ | $`|T|`$ even |
+| $`T\subsetneq S`$ | $`\lvert T\rvert`$ even |
 | $`0\lt w\lt s`$ and $`t_0>0`$ | $`R_0=0`$ for even $`w`$, and $`R_0=1`$ for odd $`w`$ |
 
 Call the last row partial overlap.
