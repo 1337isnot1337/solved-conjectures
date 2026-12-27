@@ -10,4 +10,6 @@ The same conclusion holds at every index $`N/m=3\cdot 2^a`$ or $`4\cdot 3^a`$ fo
 
 The proof stops at index $`30`$. It leaves the [real-line problem](https://github.com/1337isnot1337/solved-conjectures/issues/3037) open.
 
+The proof is not formalized in Lean.
+
 OpenAI Codex and Cinna Davis · 27 December 2026
