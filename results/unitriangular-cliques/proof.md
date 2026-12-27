@@ -84,8 +84,8 @@ because $`d-1\ge3`$. Also $`Y^d=0`$. In particular commuting matrices of index $
 Suppose the $`(1,n-1)`$ entry of $`Z`$ is nonzero. Then $`\langle v_1\rangle=F_1`$ and $`\ker v_d^*\ne F_{n-1}`$. Now
 
 ```math
- \ker v_d^*=\operatorname{im}X+\ker X=\operatorname{im}X+\langle b\rangle,
- \qquad \operatorname{im}X\subseteq F_{n-1}.
+ \ker v_d^*=\mathop{\mathrm{im}}X+\ker X=\mathop{\mathrm{im}}X+\langle b\rangle,
+ \qquad \mathop{\mathrm{im}}X\subseteq F_{n-1}.
 ```
 
 It follows that $`b\notin F_{n-1}`$. The map $`P`$ is strictly upper triangular, since its image lies in $`F_1`$ and it kills $`F_1`$. The map $`Q`$ takes some vector of $`F_{n-1}`$ outside $`F_{n-1}`$, so its coefficient must vanish. Thus the strictly upper triangular centralizer is commutative and has dimension $`d`$. Reflection across the anti-diagonal, an anti-automorphism preserving commutation, gives the same conclusion for a nonzero $`(2,n)`$ entry.
@@ -140,32 +140,32 @@ It remains to bound an independent set of matrices of index $`d\le n-2`$. Write 
 
 ```math
  \begin{array}{c|c}
- r=2 & O_n(q^{N-(n-d)})\\
- r\ge3 & O_n(q^{N-(n-d)-1}).
+ r=2 & O_n(q^{N-(n-d)})
+\\ r\ge3 & O_n(q^{N-(n-d)-1}).
  \end{array}
 ```
 
 To prove this, build the matrix by adding one column at a time. If the previous leading block is $`S`$ of index $`h`$ and the new column above the diagonal is $`z`$, the new index is $`h`$ or $`h+1`$. It stays $`h`$ precisely when $`S^{h-1}z=0`$. This condition costs at least one dimension. Starting with the zero matrix of size one and index one, there are $`n-d`$ steps with no increase. The number of possible patterns is bounded in terms of $`n`$.
 
-Nullity increases exactly when $`z\in\operatorname{im} S`$, which also forces the index to stay $`h`$. To reach nullity at least three, some step must increase it from two to three. At that step membership in $`\operatorname{im}S`$ costs two dimensions in place of one. Specifying this step costs at most a factor $`n`$ in the count. This proves both bounds.
+Nullity increases exactly when $`z\in\mathop{\mathrm{im}} S`$, which also forces the index to stay $`h`$. To reach nullity at least three, some step must increase it from two to three. At that step membership in $`\mathop{\mathrm{im}}S`$ costs two dimensions in place of one. Specifying this step costs at most a factor $`n`$ in the count. This proves both bounds.
 
 ## Enlarging the commuting families
 
-The zero matrix causes no difficulty. Take $`2\le d\le n-2`$ and fix the nullity $`r`$. For each $`X`$ put $`H=\operatorname{im}X`$, $`K=\ker X`$ and $`E=F_1`$. We will associate to $`X`$ a large set of matrices of the same index and nullity. If two of these sets intersect, their original matrices commute.
+The zero matrix causes no difficulty. Take $`2\le d\le n-2`$ and fix the nullity $`r`$. For each $`X`$ put $`H=\mathop{\mathrm{im}}X`$, $`K=\ker X`$ and $`E=F_1`$. We will associate to $`X`$ a large set of matrices of the same index and nullity. If two of these sets intersect, their original matrices commute.
 
-Use $`\operatorname{Hom}(V/J,U)`$ to denote the subspace of endomorphisms killing $`J`$ with image in $`U`$. Define $`W_X`$ as follows.
+Use $`\mathop{\mathrm{Hom}}(V/J,U)`$ to denote the subspace of endomorphisms killing $`J`$ with image in $`U`$. Define $`W_X`$ as follows.
 
 **Case 1.** If $`r=2`$, the two Jordan blocks both have size at least two, because $`d\le n-2`$. Hence $`E\subseteq K\subseteq H\subseteq F_{n-1}`$. Take
 
 ```math
- W_X=\operatorname{Hom}(V/H,E)+\operatorname{Hom}(V/F_{n-1},K).
+ W_X=\mathop{\mathrm{Hom}}(V/H,E)+\mathop{\mathrm{Hom}}(V/F_{n-1},K).
 ```
 
 The two summands have dimension two and intersect in a line. Every map in the sum kills $`K`$ and has image in $`H`$.
 
-**Case 2.** If $`r\ge3`$ and $`E\subseteq H`$, take $`W_X=\operatorname{Hom}(V/H,E)`$ of dimension $`r`$.
+**Case 2.** If $`r\ge3`$ and $`E\subseteq H`$, take $`W_X=\mathop{\mathrm{Hom}}(V/H,E)`$ of dimension $`r`$.
 
-**Case 3.** If $`r\ge3`$ and $`E\not\subseteq H`$, take $`W_X=\operatorname{Hom}(V/(H+K),E)`$. Its dimension is $`\dim(H\cap K)\ge1`$, since $`X^{d-1}\ne0`$ has image in $`H\cap K`$.
+**Case 3.** If $`r\ge3`$ and $`E\not\subseteq H`$, take $`W_X=\mathop{\mathrm{Hom}}(V/(H+K),E)`$. Its dimension is $`\dim(H\cap K)\ge1`$, since $`X^{d-1}\ne0`$ has image in $`H\cap K`$.
 
 In each case these are strictly upper triangular maps, since maps into $`E`$ kill $`E`$ and maps killing $`F_{n-1}`$ have image in $`F_{n-1}`$. They annihilate $`X`$ on both sides and all their pairwise products vanish. Therefore
 
@@ -179,14 +179,14 @@ Consider the set $`\mathcal S_X`$ of values
 
 ```math
  Y=f(X)+w,\qquad f(T)=c_1T+\cdots+c_{d-1}T^{d-1},
- \qquad c_1\ne0,\quad w\in W_X,\quad \operatorname{rank}Y=n-r.
+ \qquad c_1\ne0,\quad w\in W_X,\quad \mathop{\mathrm{rank}}Y=n-r.
 ```
 
 **Size.** All choices of coefficients and $`w`$ have rank at most $`n-r`$. In cases 1 and 2 their image lies in $`H`$. In case 3 they kill $`K`$. Choose a minor of size $`n-r`$ nonzero at $`X`$. In the parameters the product of this minor with $`c_1`$ is a nonzero polynomial of degree at most $`n-r+1`$, by taking $`f(T)=T`$ and $`w=0`$. The fraction of zeros is at most $`(n-r+1)/q`$ by the polynomial root bound over a field. This bound follows by induction on the number of variables, separating the zeros of the leading coefficient in the last variable before applying the univariate root bound.
 
 The unrestricted linear map from the parameters onto $`L_X`$ has constant fiber size, so for $`q\ge 2(n+1)`$ we have $`|\mathcal S_X|\ge q^{\dim L_X}/2`$. Also $`Y^j=f(X)^j`$ for $`j\ge2`$. Thus $`Y`$ has index $`d`$ for $`d\ge3`$, and the same holds for $`d=2`$ by its positive rank and zero square.
 
-**Recovery.** For $`Y\in\mathcal S_X`$, we claim $`W_Y=W_X`$. In case 1 the image and kernel of $`Y`$ are $`H`$ and $`K`$ by containment and rank. In case 2 the image is still $`H`$, which determines the space. In case 3 the kernel remains $`K`$. The image of $`f(X)`$ is $`H`$ since $`f(X)`$ is $`X`$ times an invertible polynomial. Modulo $`E`$ the maps $`Y`$ and $`f(X)`$ agree. It follows that $`\operatorname{im}Y+E=H+E`$ has dimension $`n-r+1`$, so $`E\not\subseteq\operatorname{im}Y`$. Since $`E\subseteq K`$, also $`\operatorname{im}Y+K=H+K`$. This recovers case 3 and its space.
+**Recovery.** For $`Y\in\mathcal S_X`$, we claim $`W_Y=W_X`$. In case 1 the image and kernel of $`Y`$ are $`H`$ and $`K`$ by containment and rank. In case 2 the image is still $`H`$, which determines the space. In case 3 the kernel remains $`K`$. The image of $`f(X)`$ is $`H`$ since $`f(X)`$ is $`X`$ times an invertible polynomial. Modulo $`E`$ the maps $`Y`$ and $`f(X)`$ agree. It follows that $`\mathop{\mathrm{im}}Y+E=H+E`$ has dimension $`n-r+1`$, so $`E\not\subseteq\mathop{\mathrm{im}}Y`$. Since $`E\subseteq K`$, also $`\mathop{\mathrm{im}}Y+K=H+K`$. This recovers case 3 and its space.
 
 Finally $`L_Y=L_X`$. Indeed $`Y`$ and its powers lie in $`L_X`$. In the other direction, $`f`$ has a composition inverse $`g`$ modulo $`T^d`$ with zero constant term, obtained by solving successively for its coefficients using $`c_1\ne0`$. Thus $`g(Y)=X+g'(0)w`$, recovering $`X`$ in $`L_Y`$. This last space is closed under multiplication by the annihilation relations. Hence two original matrices whose sets contain the same $`Y`$ both lie in the commuting space $`L_Y`$.
 
