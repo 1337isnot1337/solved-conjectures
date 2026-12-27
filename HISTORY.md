@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Word-representability of de Bruijn graphs
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) a [question of Huang, Kitaev and Pyatkin](https://doi.org/10.1016/j.dam.2023.12.017) on de Bruijn graphs whose words have consecutive letters at least $`m`$ apart. Their sufficient condition for word-representability is also necessary for words of length three. It is not necessary for any longer length, because all of these graphs are then word-representable. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) for length at least four is by hand. Length three uses a computer-checked calculation. Petyuk’s related conjecture had already been refuted by others in November 2026.
+
 ## 27 December 2026 — Sublinear rank with distinct integer labels
 
 OpenAI Codex and Cinna Davis answer [Open Problem 16 of Balachandran, Mathew and Mishra](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p40/pdf/#page=10) in the negative. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) determines how large distinct integer labels must be to permit sublinear rank. Claude and Cinna Davis determine the [sharp constant for at most a fixed number of values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FEW-VALUES.md) and extend the counterexample to [rational linear functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/LINEAR.md). The question about bisection-closed families remains open. [Review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md).

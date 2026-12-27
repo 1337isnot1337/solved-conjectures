@@ -65,6 +65,8 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - `rainwangphy/aftd-platform` (AFTD Lean results, with a blog of announcements)
 - `munimtechnologies/shifted-lonely-runner` and `NOELOO6/wild-number` (later results that credit earlier ones)
 
+**Other AI result collections, through GitHub code search.** Search the source's arXiv number with `gh search code "<arXiv number>"`. This reads file contents, so it finds repositories that title and abstract searches miss. Earlier resolution found here: `kolinhuang0427/open-math-results` (Petyuk's conjecture on de Bruijn graphs, `targets/petyuk-2210.14762-conj1`). Its `targets/` folders are named by author and arXiv number and include audits with literature notes.
+
 **The conjecture authors' own sites and repositories.** Ryan Halper's proof of Alexandersson's Fuss–Catalan conjecture was first posted on Alexandersson's site, `PerAlexandersson/symmetricfunctions.com`. Problem lists maintained by the authors can also mark solutions.
 
 **Conjectures.io.** Check the [results catalogue](https://conjectures.io/results) by problem number, then read the certification date, review decision and downloadable proof. Compare the exact conclusion and conventions with the primary source. [Erdős 624](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) was certified on 19 November 2026. The 29 November audit missed it. A withdrawn submission to a different registry can still have a certified counterpart here.
