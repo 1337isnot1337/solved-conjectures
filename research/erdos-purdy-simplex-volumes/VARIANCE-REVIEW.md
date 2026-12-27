@@ -1,0 +1,25 @@
+# Review of the variance, descendant and circle bounds
+
+27 December 2026. Research toward the [Erdős–Purdy asymptotic](https://github.com/1337isnot1337/solved-conjectures/issues/1373#issuecomment-8111424468).
+
+## Scope
+
+[Erdős and Purdy, *Some extremal problems in geometry*, JCTA **10** (1971), §3, p. 248](https://users.renyi.hu/~p_erdos/1971-20.pdf#page=3), <https://doi.org/10.1016/0097-3165(71)90028-8>, ask whether the maximum number of unordered $`k`$-simplices of one positive volume among $`n`$ points in $`\mathbb R^{2k+2}`$ is $`(1+o(1))(n/(k+1))^{k+1}`$. The [written partial result](https://github.com/1337isnot1337/solved-conjectures/blob/31821b550975a3a122f77017c58a57c3ac3f4ed9/results/erdos-purdy-simplex-volumes/README.md) reaches $`k=11`$. These notes supply restrictions on a possible counterexample. They do not raise that range or resolve the [planar problem](https://www.erdosproblems.com/1086).
+
+* **Variance.** At a minimum-support maximizing law, an edge can replace at most $`5\lfloor\epsilon\rfloor+3d`$ labels of another. Here $`\epsilon`$ is the sum, over labels, of the conditional coefficient variances divided by their conditional second moments. The dimension $`d`$ is that of the affine span of the means of the edges. This uses the [halfspace estimate, §3](https://github.com/1337isnot1337/solved-conjectures/blob/31821b550975a3a122f77017c58a57c3ac3f4ed9/results/erdos-purdy-simplex-volumes/SHARP.md#3-five-outside-labels-per-dimension). The earlier [exchange theorem](https://github.com/1337isnot1337/solved-conjectures/blob/31821b550975a3a122f77017c58a57c3ac3f4ed9/results/erdos-purdy-simplex-volumes/exchange.md) bounds changes in coefficients given the size of the exchange. The new restriction bounds the size of an exchange given dispersion over the whole support.
+* **Descendants.** In the [positive-height induction](https://github.com/1337isnot1337/solved-conjectures/blob/31821b550975a3a122f77017c58a57c3ac3f4ed9/results/erdos-purdy-simplex-volumes/WEIGHTS.md#1-ellipse-systems), retaining every descendant of a label can only increase its coefficient. Equality forces agreement throughout that set of descendants.
+* **Choice.** With a unique terminal circle, deleting it must make at least one noncircular label terminal. For a given such label the possible circles on the specified incidences are mutually exclusive. Mixing the conditional laws incurs a quantitative entropy loss.
+
+The assumptions on the means and on the coefficient dispersion in the one-edge criterion are restrictions. Neither is available for a general maximum. A floating-point trial of the additional entropy loss on a sampled grid did not close positive-height order twelve. That trial gives no impossibility result. None of the proofs here relies on it.
+
+## Sources and checks
+
+The [source audit](https://github.com/1337isnot1337/solved-conjectures/blob/31821b550975a3a122f77017c58a57c3ac3f4ed9/results/erdos-purdy-simplex-volumes/REVIEW.md) and [venue search](https://github.com/1337isnot1337/solved-conjectures/blob/31821b550975a3a122f77017c58a57c3ac3f4ed9/results/erdos-purdy-simplex-volumes/SHARP-REVIEW.md#bounded-prior-resolution-search) cover the claim, including limitations on the forward citation search. Further searches for ellipse coefficients, variance bounds for weighted hypergraphs, indicator covariance, rank and Lagrangians, and higher-dimensional equal-volume counts found no earlier resolution of the general question. The application to these ellipse systems is the point of the notes. No priority is claimed for the general second-variation calculation or the elementary linear algebra.
+
+Three separate OpenAI Codex sessions read the following parts. The hashes identify the drafts read before edits to the introductory prose and TeX line breaks.
+
+* One read §§1–2 and §4 of **Variance**, SHA-256 `9d5d0ab45533acd9781e4079a2e640ccbf5775096e53104aad45b1f65a3dcc26`, assuming the setup of **Halfspace** and the second part of (5). It checked the trace and norm of the covariance, the projection onto the constraints, the recentering term, the extra range dimensions in (6), the integer rounding and the interval criterion.
+* A second read §3 of the same draft assuming the argument through (6) and §3 of **Halfspace**. It checked the index allowance after compression, the signed multipliers, the exceptional matrices and their independence before passing to the quotient, and both counts of lost dimensions.
+* A third read **Choice**, SHA-256 `64655be5dbac7e5de99d35dd38d5a18da72e85be45d166d6b1780835cadb3d41`, and **Descendants**, SHA-256 `c018e0b339f4b7c9bc134b33da12215ca553b797d0e5dea443c22ac292e9408e`, assuming the preceding repeated-deletion paper. It checked the compression argument, the blocker entropy loss, the tangent estimate, the equations for closed sets and the propagation of coefficient equality.
+
+No gap was reported within these scopes. These are written arguments with internal model reviews. They have no Lean verification or external referee report.
