@@ -152,7 +152,7 @@ proofs are documented separately in the catalogue and result package.
 
 The [Searles counterexample](../results/searles-counterexample/) uses an exact integer certificate. The [two checks](../results/searles-counterexample/PUBLICATION-REVIEW.md) are separate from the contributor's external formal work. The shared package has a [Lean proof](../results/searles-counterexample/FORMALIZATION.md) of both counts.
 
-The [Gilboa–Hefetz comparison and Latin square congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#three-written-proofs) have written proofs and finite checks. Neither has a Lean proof.
+The [three written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#three-written-proofs) noted on 27 December 2026 are the Gilboa–Hefetz comparison, rainbow rectangles and the Latin square congruence. Any later Lean proof of one has its own row in this file.
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
 
