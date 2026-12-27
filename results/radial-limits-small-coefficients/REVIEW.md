@@ -9,7 +9,7 @@ M. Ortel and W. Schneider, [*Radial limits of functions of slow growth in the un
 ## What was known
 
 - J.-P. Kahane and Y. Katznelson (1971): every measurable function on the circle is the radial limit almost everywhere of an analytic function. We know this result from the later papers and did not see the full text.
-- Ortel and Schneider (1985): the same with $`|f(z)|\le M(|z|)`$ for any given unbounded increasing $`M`$, and so with $`|a_n|\le C_n`$ for any given $`C_n\to\infty`$. They also prescribe the lower and upper limits.
+- Ortel and Schneider (1985): the same with $`|f(z)|\le M(|z|)`$ for any given nondecreasing unbounded $`M:[0,1)\to(0,\infty)`$, and so with $`|a_n|\le C_n`$ for any given $`C_n\to\infty`$. They also prescribe the lower and upper limits.
 - G. Kozma and A. Olevskiĭ, [*An “analytic” version of Menshov’s representation theorem*](https://arxiv.org/pdf/math/0512003) (2005): every measurable function is represented by a power series with coefficients in $`\ell^{2+\epsilon}`$ for all $`\epsilon>0`$, with convergence in measure. This does not give radial limits almost everywhere.
 
 - S. Charpentier, and K. Maronikolakis in [*Universal radial approximation in spaces of analytic functions*](https://arxiv.org/pdf/2106.04002) (2021), study functions whose dilates approximate all continuous functions on compact parts of the circle. The approximation is along a sequence of radii that depends on the target. So it does not prescribe the full radial limit.

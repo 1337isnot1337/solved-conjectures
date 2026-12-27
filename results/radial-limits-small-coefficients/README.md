@@ -8,8 +8,8 @@ Can the limits of an analytic function along the radii of the unit disc be presc
 
 ## More precisely
 
-- For every $`\omega`$ with $`\omega(t)\to0`$ as $`t\to0`$ we can have $`\sum|a_n|^2\omega(|a_n|)\lt\infty`$. This is sharp. If $`\sum|a_n|^2`$ is finite, then $`f`$ is in the Hardy space $`H^2`$, and its radial limit cannot vanish on a set of positive measure unless $`f=0`$.
-- At the same time $`|f(z)|\le M(|z|)`$ holds for any given unbounded increasing $`M`$.
+- Let $`\omega:(0,\infty)\to(0,\infty)`$ be nondecreasing with $`\omega(t)\to0`$ as $`t\to0`$. Then we can have $`\sum_{a_n\ne0}|a_n|^2\omega(|a_n|)\lt\infty`$. This is sharp. If $`\sum|a_n|^2`$ is finite, then $`f`$ is in the Hardy space $`H^2`$, and its radial limit cannot vanish on a set of positive measure unless $`f=0`$.
+- Let $`M:[0,1)\to(0,\infty)`$ be nondecreasing and unbounded. Then we can have $`|f(z)|\le M(|z|)`$ for all $`|z|\lt1`$ at the same time.
 - The lower and upper limits of the real part and of the imaginary part along almost every radius can also be prescribed. Ortel and Schneider had this without control of the coefficients below a growing bound.
 
 ## The idea
