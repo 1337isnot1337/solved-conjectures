@@ -10295,6 +10295,11 @@ modules=(
   Conjectures.AbdiSchwarczMfmcTest
   Conjectures.AharoniBergerCyclePacking
   Conjectures.Erdos1011Mycielskian
+  Conjectures.PetrovPairTripleSums.Main
+  Conjectures.PetrovPairTripleSums.Asymptotic
+  Conjectures.PetrovPairTripleSums.Uniform
+  Conjectures.PetrovPairTripleSums.Examples
+  Conjectures.PetrovPairTripleSums
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

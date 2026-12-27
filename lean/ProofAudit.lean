@@ -18306,7 +18306,17 @@ run_cmd do
     `AharoniBergerCyclePacking.matching_apart,
     `Erdos1011Mycielskian.mycielskian_cliqueFree_three,
     `Erdos1011Mycielskian.mycielskian_chromaticNumber,
-    `Erdos1011Mycielskian.g_mem_interval]
+    `Erdos1011Mycielskian.g_mem_interval,
+    `PetrovPairTripleSums.two_le_three,
+    `PetrovPairTripleSums.eq_iff,
+    `PetrovPairTripleSums.two_lt_three,
+    `PetrovPairTripleSums.family_counts,
+    `PetrovPairTripleSums.pair_triple_bound,
+    `PetrovPairTripleSums.tendsto_min_ratio,
+    `PetrovPairTripleSums.min_ratio_error,
+    `PetrovPairTripleSums.uniform_growth,
+    `PetrovPairTripleSums.strict_growth,
+    `PetrovPairTripleSums.limsup_min_ratio_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

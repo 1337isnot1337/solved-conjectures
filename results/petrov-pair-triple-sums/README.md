@@ -22,4 +22,4 @@ For every fixed $`k`$ there are examples of all sufficiently large sizes with ra
 
 [Source comparison and prior search](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/SCREEN.md) · [Checks and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/REVIEW.md) · [Issue 3269](https://github.com/1337isnot1337/solved-conjectures/issues/3269).
 
-These are written arguments. They require no computation. Independent readers checked all three arguments. There is no Lean formalization.
+These are written arguments. They require no computation. Independent readers checked all three arguments. **Lean status:** full. The written theorems are [proved in Lean](FORMALIZATION.md).

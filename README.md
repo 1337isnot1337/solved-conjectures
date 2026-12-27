@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 517 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 176 none
+**Lean proofs of the 517 ranked results:** ✅ 274 verified · 🟡🟢 68 partial · ⬜ 175 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -191,7 +191,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **197.** [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | ⬜ | **431.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
 | **198.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **432.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ✅ |
 | **199.** [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | ⬜ | **433.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
-| **200.** [Petrov’s question on distinct pair and triple sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) | ⬜ | **434.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
+| **200.** [Petrov’s question on distinct pair and triple sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) | ✅ | **434.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
 | **201.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **435.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ✅ |
 | **202.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | ✅ | **436.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
 | **203.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **437.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ✅ |
