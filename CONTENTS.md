@@ -664,6 +664,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | Under CH a two-coloured graph contains all countable clique types inside every uncountable subset of $`\omega_1`$, yet neither colour contains a clique of type $`\omega+2`$. The countable assertion is independent of ZFC, assuming consistency. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md) |
 
+## Is there a tree of every uncountable size that is not a proper subgraph of itself?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Krill’s problems on trees and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/README.md) | Trees without the κ-Erdős–Pósa property, trees of size $`\kappa`$ that are not proper subgraphs of themselves, and $`\kappa`$ pairwise non-embeddable trees all exist exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal. Part of this follows from a 1982 theorem of Shelah. For trees without infinite paths the second threshold is a smaller strongly inaccessible cardinal. The κ-, μ- and finite Erdős–Pósa properties of infinite graphs are not equivalent. Whether the finite property implies the $`\aleph_0`$ version stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) |
+
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 
 | Result | Scope | Lean status | Evidence |
