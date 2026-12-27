@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Log-concavity for two classes of alternating diagrams
+
+The [Alexander coefficient bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) give Stoimenow’s inequalities for split vertices and for trees of directed cycles coupled at two marks. A separate [power-concavity estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/QUOTAS.md) applies to the first layer of Boninger’s polynomial in all connected alternating diagrams. [Fox’s question](https://github.com/1337isnot1337/solved-conjectures/issues/3039) remains open in general.
+
 ## 27 December 2026 — Strictness in Tallini’s bound
 
 The written proof of [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) excludes equality at every odd order above three. Both the deficiency and the size of the largest partial ovoid grow faster than linearly in odd order. [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/audit.md).

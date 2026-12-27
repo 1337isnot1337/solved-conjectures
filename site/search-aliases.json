@@ -3,6 +3,7 @@
   "kaul-reiniger-graph-packing": ["Kaul", "Reiniger", "Sauer Spencer", "Brandt", "graph packing", "degree sums", "excess leaves", "2111.12762"],
   "erdos-hajnal-ordinal-pentagon": ["Erdős", "Erdos", "Hajnal", "ordinal partition relations", "Cohen forcing", "pentagon", "odd cycles", "independent sets"],
   "erdos-628-antiprismatic": ["Erdős", "Erdos", "628", "Lovász", "Lovasz", "Tihany", "claw-free graphs", "antiprismatic graphs", "chromatic number", "Schläfli"],
+  "fox-trapezoidal": ["Fox", "Stoimenow", "Boninger", "trapezoidal conjecture", "Alexander polynomial", "knot theory", "Eulerian digraphs", "winding levels", "mixed volumes", "2608.28484", "2612.39215"],
   "pythagorean-averages": ["Erdős", "Erdos", "Graham", "Nikos Frantzikinakis", "Andreas Mountakis", "Pythagorean triples", "partition regularity", "pretentious factor", "multiplicative systems", "2508.09778", "2503.15175"],
   "erdos-lovasz-simmons-straus-line-crossings": ["Erdős", "Erdos", "Lovász", "Lovasz", "Simmons", "Straus", "Alon", "Perles", "ELSS", "geometric graphs", "line crossings", "Conjecture 5.4"],
   "erdos-hajnal-finite-coloring-number": ["Erdős", "Erdos", "Hajnal", "Rado", "coloring number", "colouring number", "Problem 49", "incompactness", "aleph omega"],
