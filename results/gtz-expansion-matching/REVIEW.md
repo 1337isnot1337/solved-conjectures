@@ -23,7 +23,7 @@ An independent OpenAI Codex reader, who did not develop the proof, then read the
 - In the final embedding the count of bad pairs works for every $`r`$, and placing the vertices of $`Z`$ first keeps the core vertices free.
 - The disjoint-clique example in Section 8 is right, including the smallest cases.
 
-The correction was in Lemma 5. The text claimed $`x+\tfrac12\le\lfloor x\rfloor+1`$, which fails when the fractional part of $`x`$ exceeds one half. The bounded quantity is an integer, so the conclusion stands. The text now says so and no constant changed. The same reader confirmed the corrected [proof page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) (SHA-256 `79220394709a9cfa75bcd7229e5fc86a4c5aca9ddd00e94cf394b97603190813`) and suggested three clarifications on the result page, all adopted.
+The correction was in Lemma 5. The text claimed $`x+\tfrac12\le\lfloor x\rfloor+1`$, which fails when the fractional part of $`x`$ exceeds one half. The bounded quantity is an integer, so the conclusion stands. The text now says so and no constant changed. The same reader confirmed the corrected [proof page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) (SHA-256 `79220394709a9cfa75bcd7229e5fc86a4c5aca9ddd00e94cf394b97603190813`) and suggested three clarifications on the result page, all adopted. After that reading, eight displayed formulas inside lists were set in line so that GitHub renders them. Their contents did not change.
 
 These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
 

@@ -65,9 +65,7 @@ We record the standard extremal results used in the upper-bound proof. For a gra
 - **Erdős (1964)** (*On extremal problems of graphs and generalized graphs*, Israel J. Math. **2** (1964), 183–190): for every $`t \ge 2`$ and $`m \ge 1`$, $`\mathop{\mathrm{ex}}_t(N, K^{(t)}(m, \dots, m)) = o_{t, m}(N^t)`$. Applying this to the $`t`$-uniform clique hypergraph $`K_t(F)`$ of a $`K(t; m)`$-free $`N`$-vertex graph $`F`$ gives $`k_t(F) = o_{t, m}(N^t)`$, because any copy of $`K^{(t)}(m, \dots, m)`$ in $`K_t(F)`$ induces a copy of $`K(t; m)`$ in $`F`$.
 - **Graph Removal Lemma** (Erdős–Frankl–Rödl, *Graphs and Combinatorics* **2** (1986), 113–121): for every integer $`t \ge 3`$ and $`\eta_1 \gt 0`$, there exists $`\delta_{\mathrm{GRL}}(t, \eta_1) \gt 0`$ such that every $`N`$-vertex graph with fewer than $`\delta_{\mathrm{GRL}}(t, \eta_1) N^t`$ copies of $`K_t`$ can be made $`K_t`$-free by deleting at most $`\eta_1 N^2`$ edges.
 - **Fisher–Ryan Theorem** (D. C. Fisher and J. Ryan, *Bounds on the number of complete subgraphs*, Discrete Math. **103** (1992), 313–320, Theorem 1): for every $`K_{q+1}`$-free graph $`F`$ ($`q \ge 2`$) and every $`1 \le t \le q - 1`$,
-  ```math
-  \left(\frac{k_t(F)}{\binom{q}{t}}\right)^{1/t} \ge \left(\frac{k_{t+1}(F)}{\binom{q}{t+1}}\right)^{1/(t+1)}.
-  ```
+  $`\displaystyle \left(\frac{k_t(F)}{\binom{q}{t}}\right)^{1/t} \ge \left(\frac{k_{t+1}(F)}{\binom{q}{t+1}}\right)^{1/(t+1)}.`$
   Fisher and Ryan state this with $`q`$ equal to the clique number $`\omega`$ of $`F`$. The case $`\omega \lt q`$ follows. If $`\omega \le t`$, the right side is zero. If $`\omega \ge t + 1`$, use that $`\binom{x}{t}^{1/t}\binom{x}{t+1}^{-1/(t+1)}`$ decreases for real $`x \gt t`$. The derivative of $`(t + 1)\log\binom{x}{t} - t\log\binom{x}{t+1}`$ is $`\sum_{i=0}^{t-1}\frac{1}{x - i} - \frac{t}{x - t} \lt 0`$.
 - **Erdős–Simonovits Stability Theorem** (Erdős 1967, Simonovits 1968): for every $`q \ge 2`$ and $`\zeta \gt 0`$, there exist $`\xi = \xi(q, \zeta) \gt 0`$ and $`N_{\mathrm{ES}}(q, \zeta)`$ such that every $`K_{q+1}`$-free graph $`F`$ on $`N \ge N_{\mathrm{ES}}`$ vertices with $`\lvert E(F)\rvert \ge \bigl(\frac{q - 1}{2q} - \xi\bigr) N^2`$ admits a vertex partition $`V(F) = C_1 \sqcup \cdots \sqcup C_q`$ with $`\lvert E(F) \triangle E(K(C_1, \dots, C_q))\rvert \le \zeta N^2`$. Since $`\lvert E(K(C_1, \dots, C_q))\rvert = \frac{q - 1}{2q} N^2 - \frac{1}{2}\sum_{i = 1}^q \bigl(\lvert C_i\rvert - \frac{N}{q}\bigr)^2`$, this automatically implies $`\lvert\lvert C_i\rvert - \frac{N}{q}\rvert \le \sqrt{2(\xi + \zeta)}\,N`$ for every $`i \in \{1, \dots, q\}`$.
 - **Kővári–Sós–Turán Theorem** (Colloq. Math. **3** (1954), 50–57): for every integer $`m \ge 1`$, $`\mathop{\mathrm{ex}}(M, K_{m, m}) = o_m(M^2)`$.
@@ -110,16 +108,12 @@ Set the explicit auxiliary constants $`C_{k, r} := q^d\bigl(3 + 2^d\binom{q}{d}\
 5. $`\varepsilon_1 := \frac{\beta c_{\mathrm{univ}}}{12 u q}`$.
 6. $`\tau := \min\bigl\{\frac{1}{24 k^2},\ \frac{\beta \varepsilon_1}{300 (r - 1)!},\ \frac{c_{\mathrm{univ}}^2}{32 k^4 v_G^2},\ \frac{\theta_1}{20 k^2},\ \frac{\theta_1}{3 C_{k, r}},\ \frac{\alpha}{4 C^\prime_{k, r}}\bigr\}`$.
 7. Set $`\zeta := \tau^2 / 4 \lt \tau / 4`$, and let $`\xi_{\mathrm{ES}} := \min\bigl\{\xi(q, \zeta),\ \tau^2 / 4\bigr\} \gt 0`$, where $`\xi(q, \zeta)`$ is the constant from the Erdős–Simonovits Stability Theorem for $`K_{q+1}`$-free graphs with error parameter $`\zeta`$. Note that $`\sqrt{2(\xi_{\mathrm{ES}} + \zeta)} \le \tau`$. Choose $`\eta_3 \in (0, \beta / 6)`$ small enough that
-   ```math
-   1 - \left(1 - \frac{3\eta_3}{\beta}\right)^{\frac{1}{r - 1}} \le \frac{\tau}{4} \qquad\text{and}\qquad \left(1 - \left(1 - \frac{3\eta_3}{\beta}\right)^{\frac{2}{r - 1}}\right)\frac{q - 1}{2q} \le \xi_{\mathrm{ES}}.
-   ```
+   $`\displaystyle 1 - \left(1 - \frac{3\eta_3}{\beta}\right)^{\frac{1}{r - 1}} \le \frac{\tau}{4} \qquad\text{and}\qquad \left(1 - \left(1 - \frac{3\eta_3}{\beta}\right)^{\frac{2}{r - 1}}\right)\frac{q - 1}{2q} \le \xi_{\mathrm{ES}}.`$
 8. $`\eta_1 := \min\bigl\{\frac{\tau}{4},\ \frac{\eta_3}{2(r - 1)!}\bigr\}`$.
 9. $`\delta_{\mathrm{GRL}} := \delta_{\mathrm{GRL}}(k - 1, \eta_1) \gt 0`$ from the Graph Removal Lemma (valid since $`k - 1 \ge 3`$).
 10. $`B_0 := \lfloor (u - 1) / \delta_{\mathrm{GRL}}\rfloor + 1`$.
 11. Finally, fix an integer $`s_0 = s_0(G, r)`$ satisfying
-    ```math
-    s_0 \ge \max\left\{\frac{4(K + B_0)}{\eta_3},\ \frac{40 K}{\beta \varepsilon_1},\ \frac{100 K v_G}{\beta},\ \frac{3 C_{k, r} K}{\theta_1},\ \frac{4 u}{\beta},\ 4(\mu + u)\right\}.
-    ```
+    $`\displaystyle s_0 \ge \max\left\{\frac{4(K + B_0)}{\eta_3},\ \frac{40 K}{\beta \varepsilon_1},\ \frac{100 K v_G}{\beta},\ \frac{3 C_{k, r} K}{\theta_1},\ \frac{4 u}{\beta},\ 4(\mu + u)\right\}.`$
 
 Now fix an arbitrary integer $`s \ge s_0`$ and an arbitrary error tolerance $`\gamma \in (0, 1)`$. Set
 
@@ -144,9 +138,7 @@ We derive a contradiction for all $`n \ge n_0(G, r, s, \gamma)`$.
 
 1. *$`\sum_{e \in \binom{C^*}{r - 1}} d(e) \ge \bigl(\lambda + \frac{\gamma}{2}\bigr)\binom{N}{r - 1}`$, and*
 2. *for every vertex $`v \in C^*`$, the weighted degree $`w_{C^*}(v) := \sum_{e \in \binom{C^*}{r - 1},\, v \in e} d(e) = \sum_{a \in A} d_{L_a^*}(v)`$ satisfies*
-   ```math
-   w_{C^*}(v) \gt \left(\lambda + \frac{\gamma}{2}\right)\binom{N - 1}{r - 2} \gt s\beta\binom{N - 1}{r - 2}.
-   ```
+   $`\displaystyle w_{C^*}(v) \gt \left(\lambda + \frac{\gamma}{2}\right)\binom{N - 1}{r - 2} \gt s\beta\binom{N - 1}{r - 2}.`$
 
 *Proof.* Let $`A_{\mathrm{high}} := \{v \in V(H) : d_H(v) \ge \varepsilon n^{r - 1}\}`$. We claim $`\lvert A_{\mathrm{high}}\rvert \le s`$. Otherwise pick $`s + 1`$ distinct vertices $`v_1, \dots, v_{s+1} \in A_{\mathrm{high}}`$ and greedily select pairwise disjoint hyperedges $`h_1, \dots, h_{s+1} \in E(H)`$ with $`v_i \in h_i`$ and $`h_i \cap (\{v_1, \dots, v_{s+1}\} \setminus \{v_i\}) = \emptyset`$. At step $`i`$, at most $`s + r(i - 1) \le (r + 1)s`$ vertices are forbidden, so at most $`(r + 1)s\binom{n - 2}{r - 2}`$ hyperedges containing $`v_i`$ are blocked; for large $`n`$ this is strictly less than $`\varepsilon n^{r - 1}`$, producing $`M_{s+1}^r \subseteq H`$, a contradiction.
 
@@ -399,9 +391,7 @@ for large $`N`$. Thus there exist pairwise disjoint $`v_G`$-sets $`W_1 \subseteq
 
 1. *$`\lvert C_i^\#\rvert \ge \frac{N}{2k}`$ for every $`i \in \{1, \dots, q\}`$,*
 2. *for every $`i \in \{1, \dots, q\}`$, every $`v \in C_i^\#`$, and every $`j \in \{1, \dots, q\} \setminus \{i\}`$,*
-   ```math
-   \lvert N_\Gamma(v) \cap C_j^\#\rvert \ge (1 - 2\theta_1)\lvert C_j^\#\rvert,
-   ```
+   $`\displaystyle \lvert N_\Gamma(v) \cap C_j^\#\rvert \ge (1 - 2\theta_1)\lvert C_j^\#\rvert,`$
 3. *for every $`v \in C^\#`$, the set of low-degree core vertices $`T(v) := \bigl\{a \in A : d_{L_a^*}(v) \lt \frac{\beta}{2}\binom{N - 1}{r - 2}\bigr\}`$ satisfies $`\lvert T(v)\rvert \le \frac{s}{10 v_G}`$.*
 
 *Proof.* Fix any vertex $`v \in C^\#`$, and write $`x_j := x_j(v) = \lvert N_\Gamma(v) \cap C_j\rvert / \lvert C_j\rvert`$. By Lemma 2(2), edges $`e \notin E_2^*`$ incident to $`v`$ contribute at most $`(K - 1)\binom{N - 1}{d}`$ to $`w_{C^*}(v)`$, so $`d_{E_2^*}(v) \ge (\beta - K/s)\binom{N - 1}{d}`$. Since $`v \notin B_{\mathrm{shadow}}`$,
@@ -412,9 +402,7 @@ d_{E_2^\prime}(v) = d_{E_2^*}(v) - d_{E_2^* \setminus E_2^\prime}(v) \ge \left(\
 
 On the other hand, for every $`e \in E_2^\prime`$ containing $`v`$, the $`d`$-set $`T = e \setminus \{v\}`$ is a $`d`$-clique in $`\Gamma[N_\Gamma(v)]`$. Partition such $`d`$-cliques into:
 - *transversal* $`d`$-sets meeting each $`C_j`$ in at most one vertex, whose number is at most
-  ```math
-  \sum_{1 \le j_1 \lt \cdots \lt j_d \le q}\prod_{t = 1}^d \bigl(x_{j_t}\lvert C_{j_t}\rvert\bigr) \le e_d(x_1, \dots, x_q)\left(\frac{1}{q} + \tau\right)^d N^d;
-  ```
+  $`\displaystyle \sum_{1 \le j_1 \lt \cdots \lt j_d \le q}\prod_{t = 1}^d \bigl(x_{j_t}\lvert C_{j_t}\rvert\bigr) \le e_d(x_1, \dots, x_q)\left(\frac{1}{q} + \tau\right)^d N^d;`$
 - *non-transversal* $`d`$-cliques containing at least two vertices in some common part $`C_t`$, which therefore contain an edge of $`E(\Gamma) \setminus E(T(\mathcal{P}))`$. When $`r = 3`$ ($`d = 1`$) there are none; when $`r \ge 4`$ ($`d \ge 2`$) their number is at most $`\lvert E(\Gamma) \setminus E(T(\mathcal{P}))\rvert \binom{N}{d - 2} \le \tau N^2 \cdot N^{d - 2} = \tau N^d`$ by Lemma 5(2).
 
 Using $`\tau \le 1/q`$, we have $`(1/q + \tau)^d - 1/q^d = \sum_{m = 1}^d \binom{d}{m} \tau^m / q^{d - m} \le 2^d \tau`$, and $`\beta\binom{N - 1}{d} = \binom{q - 1}{d}(N/q)^d - O(N^{d - 1})`$. Comparing the upper and lower bounds on $`d_{E_2^\prime}(v)`$ and multiplying by $`q^d / N^d`$ gives, for large $`N`$,
@@ -432,14 +420,10 @@ e_d(x_1, \dots, x_q) = e_d^{(-i^*)}(x) + x_{i^*} e_{d - 1}^{(-i^*)}(x) \le e_d^{
 Two consequences follow immediately:
 
 - **Degree upper bound:** Since $`e_d^{(-i^*)}(x) \le \binom{q - 1}{d}`$ and $`\frac{d!}{q^d}\binom{q - 1}{d - 1} = \beta\frac{d}{q - d} \le d \le k`$ (as $`q - d = k - r \ge 1`$), for large $`N`$ we obtain
-  ```math
-  d_{E_2^*}(v) = d_{E_2^\prime}(v) + d_{E_2^* \setminus E_2^\prime}(v) \le \left(\beta + k c_3 + C^\prime_{k, r}\tau\right)\binom{N - 1}{d} \le (\beta + \alpha)\binom{N - 1}{d}
-  ```
+  $`\displaystyle d_{E_2^*}(v) = d_{E_2^\prime}(v) + d_{E_2^* \setminus E_2^\prime}(v) \le \left(\beta + k c_3 + C^\prime_{k, r}\tau\right)\binom{N - 1}{d} \le (\beta + \alpha)\binom{N - 1}{d}`$
   by our choices $`c_3 \le \alpha / (4k)`$ and $`\tau \le \alpha / (4 C^\prime_{k, r})`$.
 - **Cleanliness:** Fix any $`j \neq i^*(v)`$. Exactly $`\binom{q - 2}{d - 1}`$ of the $`d`$-subsets of $`\{1, \dots, q\} \setminus \{i^*(v)\}`$ contain $`j`$, and $`\binom{q - 2}{d - 1} \ge 1`$ since $`q - 2 = k - 4 \ge r - 3 = d - 1 \ge 0`$. Bounding each term containing $`x_j`$ by $`x_j`$ and each remaining term by $`1`$ yields $`e_d^{(-i^*)}(x) \le \binom{q - 1}{d} - \binom{q - 2}{d - 1}(1 - x_j)`$. Combining with the lower bound on $`e_d(x)`$ and using $`\binom{q - 1}{d - 1} / \binom{q - 2}{d - 1} = \frac{q - 1}{q - d} \le q - 1 \lt k`$ gives
-  ```math
-  1 - x_j \le \frac{c_3\binom{q - 1}{d - 1} + C_{k, r}(K/s + \tau)}{\binom{q - 2}{d - 1}} \le k c_3 + C_{k, r}\left(\frac{K}{s} + \tau\right) \le \theta_1,
-  ```
+  $`\displaystyle 1 - x_j \le \frac{c_3\binom{q - 1}{d - 1} + C_{k, r}(K/s + \tau)}{\binom{q - 2}{d - 1}} \le k c_3 + C_{k, r}\left(\frac{K}{s} + \tau\right) \le \theta_1,`$
   by our choices $`c_3 \le \theta_1 / (3k)`$, $`\tau \le \theta_1 / (3 C_{k, r})`$, and $`s \ge s_0 \ge 3 C_{k, r} K / \theta_1`$.
 
 Since $`1 - \theta_1 \gt 3/4 \gt c_3`$, the index $`i^*(v)`$ is uniquely determined for every $`v \in C^\#`$. Define the refined partition $`C_i^\# := \{v \in C^\# : i^*(v) = i\}`$ for $`i = 1, \dots, q`$.
