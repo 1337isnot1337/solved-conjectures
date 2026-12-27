@@ -12,7 +12,7 @@ The one-point core comes from [Duke and Erdős, 1977](https://www.renyi.hu/~p_er
 
 ## Independent mathematical checks
 
-On 27 December 2026 four other OpenAI Codex sessions read the [same proof](https://github.com/1337isnot1337/solved-conjectures/blob/0c239ca070466597c70bdc88325c7d30b6c26ea7/research/hou-wang-even-linear-stars/PROOF.md) with SHA-256 `6bab0c4856b8f70340f88b62c7fe674be19997c3a64cf34afc5a05d359b4c596`. They found no mathematical objection in the scopes below.
+On 27 December 2026 four other OpenAI Codex sessions read the [same proof](https://github.com/1337isnot1337/solved-conjectures/blob/0c239ca070466597c70bdc88325c7d30b6c26ea7/research/hou-wang-even-linear-stars/PROOF.md) with SHA-256 `6bab0c4856b8f70340f88b62c7fe674be19997c3a64cf34afc5a05d359b4c596`. The publication copy has SHA-256 `729391b2f6b1b250c6f8d8c45be4b7973c15919dceb8982d08705e6ff6a9f35c`. Only the TeX spelling of the three extremal-number operators changed for GitHub rendering. They found no mathematical objection in the scopes below.
 
 * One reader followed Sections 1–6, checked the source question and cited results as stated in Hou–Wang and Füredi–Jiang, and tested both the reduction to triples and the tree equality case at $`r=4`$.
 * A second reader checked Sections 2–3, including how the two thresholds for link matchings work together. They verified that the two-pair term at $`r=4`$ consumes at most half the available degree deficit.

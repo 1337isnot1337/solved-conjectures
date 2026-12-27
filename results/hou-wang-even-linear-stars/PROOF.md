@@ -39,8 +39,8 @@ for its size, with the binomial coefficient zero outside the usual range. For in
 **Theorem.** Fix $`r\ge4`$. For all sufficiently large $`n`$,
 
 ```math
-\operatorname{ex}_r(n,\mathcal L_k^r)
-=\operatorname{ex}_r(n,\{\mathcal L_k^r,2\mathcal L_{k-1}^r\})
+\mathop{\mathrm{ex}}_r(n,\mathcal L_k^r)
+=\mathop{\mathrm{ex}}_r(n,\{\mathcal L_k^r,2\mathcal L_{k-1}^r\})
 =c_r(n),
 ```
 
@@ -49,7 +49,7 @@ where $`2\mathcal L_{k-1}^r`$ denotes two vertex-disjoint copies. In each proble
 If a fixed tree $`T`$ has color classes $`A,B`$ with $`a=|A|\le |B|`$ and $`\min_{v\in A}\deg_T(v)=k`$, then for all sufficiently large $`n`$,
 
 ```math
-\operatorname{ex}_r(n,T^{(r)})
+\mathop{\mathrm{ex}}_r(n,T^{(r)})
 =\binom nr-\binom{n-a+1}r+c_r(n-a+1).
 ```
 
