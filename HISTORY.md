@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Bodies with symmetric projections
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) that a convex body is a ball if all its projections to subspaces of a fixed dimension $`j\ge3`$ are completely symmetric up to translation. This answers [Question 1.1 of Myroshnychenko, Ryabogin and Saroglou](https://arxiv.org/abs/2609.27192v1), who gave counterexamples for $`j=2`$, and [their question from 2016](https://arxiv.org/abs/1611.09443). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) follows the maximum points of the support function on each equator. They would have to form a moving regular simplex, which is possible only for a triangle.
+
 ## 27 December 2026 — Covering graphs by word-representable graphs
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) four [questions of Kenkireth, Sajith and Sasidharan](https://arxiv.org/abs/2603.29629v6) on the least number $`\mu(G)`$ of word-representable graphs needed to cover a graph $`G`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md) shows that $`\mu`$ can add up under lexicographic products for every pair of values, that a minimal non-word-representable graph can need any number of comparability graphs, and that an optimal covering need not contain a comparability graph. The exact value for a general product stays open.

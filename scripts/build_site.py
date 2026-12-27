@@ -374,6 +374,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Alon and coauthors on interleaving points on convex curves": "interleaving-convex-curves",
     "Lehner’s problem on universal graphs for classes with few balls": "small-class-universal",

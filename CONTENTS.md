@@ -818,6 +818,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Alon and coauthors on interleaving points on convex curves](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) | For every set $`A`$ of $`13d+1`$ points on a curve that meets each hyperplane of $`\mathbb R^d`$ in at most $`d`$ points, some point of $`\mathop{\mathrm{conv}}A`$ lies in the convex hull of every set interleaving with $`A`$. On the moment curve $`\lfloor3d/2\rfloor-1`$ points are not enough. So the quadratic number in [Lemma 2.2](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=8) of Alon, Kaplan, Nivasch, Sharir and Smorodinsky can be replaced by a linear one, which answers their [question](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27). Weak nets on convex curves become smaller. A [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327) on alternating Tverberg partitions has a positive answer. The best constant is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) |
 
+## Bodies with symmetric projections
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | [Question 1.1](https://arxiv.org/abs/2609.27192v1) asks whether a convex body in $`\mathbb R^n`$ is a ball if each of its projections of a fixed dimension $`j`$ is completely symmetric up to translation, where $`2\le j\le n-1`$ and the symmetry group may vary. The answer is yes for every $`j\ge3`$. The authors proved it for bodies with a centre of symmetry and gave counterexamples for $`j=2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/check.py) |
+
 ## Moving bodies inside convex sets
 
 | Result | Scope | Lean status | Evidence |
