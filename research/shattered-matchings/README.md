@@ -6,4 +6,5 @@ Target: Problem 15 of P. Frankl and J. Pach, *Shattered matchings in intersectin
 
 - `PROOF.md`: the largest size guaranteed in every maximal intersecting family of subsets of an $`n`$-element set is $`(1/(2r-1)+o(1))n`$ for systems of disjoint $`r`$-element sets. For matchings this is $`(1/3+o(1))n`$.
 - `SLICE.md`: a partial result for families of $`n/2`$-element sets. The upper bound for matchings becomes $`(2/7+o(1))n`$. The known lower bound is $`n/4`$, and the gap stays open.
-- `check_small.py`: tests the shattering criterion and the lower bound on every maximal intersecting family with $`n\le6`$. It does not test the upper bounds.
+- `SEPARABLE.md`: the exact value of $`s(n,t)`$, which closes the gap in Theorem 6 of the paper, and a note that Problem 17 follows from a theorem of Füredi and Quinn (1983).
+- `check_small.py`: tests the shattering criterion and the lower bound on every maximal intersecting family with $`n\le6`$, and both formulas of `SEPARABLE.md` on all families with $`n\le4`$. It does not test the asymptotic upper bounds.

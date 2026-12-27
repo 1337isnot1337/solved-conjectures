@@ -2,9 +2,10 @@
 
 Enumerates every maximal intersecting family on [n] (n <= 6), and for each one
 finds the largest shattered system of disjoint r-sets straight from the
-definition. Compares with the criterion of Lemma 1 and the bound of Theorem 1.
+definition. Compares with the criterion used in Section 2 of PROOF.md and with
+the lower bound of Theorem 1. It does not test the asymptotic upper bounds.
+Then it tests both formulas of SEPARABLE.md on all families with n <= 4.
 """
-import sys
 from itertools import combinations, product
 
 def families(n):
@@ -64,4 +65,25 @@ for n in range(2, 7):
             worst = min(worst, best)
         assert worst >= n // (2 * r - 1)
         print(f"n={n} r={r} families={len(fam)} guaranteed={worst} floor(n/(2r-1))={n//(2*r-1)}", flush=True)
+
+# SEPARABLE.md: every family of subsets of a set with n <= 4 elements
+from math import comb, prod
+for n in range(2, 5):
+    N = 1 << n
+    sep = {(x, y): sum(1 << a for a in range(N) if a >> x & 1 and not a >> y & 1)
+           for x in range(n) for y in range(n) if x != y}
+    for t in range(2, n + 1):
+        T_sets = list(combinations(range(n), t))
+        need_s = [[sep[p] for p in sep if p[0] in T and p[1] in T] for T in T_sets]
+        need_r = [[sum(1 << a for a in range(N) if [y for y in T if a >> y & 1] == [x])
+                   for x in T] for T in T_sets]
+        smax = rmax = 0
+        for f in range(1 << N):
+            size = bin(f).count("1")
+            if size > smax and not any(all(f & m for m in ms) for ms in need_s): smax = size
+            if size > rmax and not any(all(f & m for m in ms) for ms in need_r): rmax = size
+        s = 1 + prod((n + i) // (t - 1) + 1 for i in range(t - 1))
+        r = 1 + sum(comb(n, i) for i in range(t))
+        assert (smax + 1, rmax + 1) == (s, r), (n, t, smax + 1, s, rmax + 1, r)
+        print(f"n={n} t={t} s(n,t)={s} r(n,t)={r} confirmed on all {1 << N} families")
 print("all finite checks passed")
