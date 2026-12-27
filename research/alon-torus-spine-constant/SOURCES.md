@@ -14,10 +14,10 @@
 
 - The papers that cite the three primary sources in Semantic Scholar and OpenAlex. Those with a title close to the subject were opened: https://arxiv.org/abs/2402.07810 , https://arxiv.org/abs/2301.02862 , https://arxiv.org/abs/2211.09729 . None treats the vertex problem for this graph.
 - DataCite descriptions and titles (torus with spine, discrete torus, nontrivial cycles), GitHub code and issue search for the title and for "toric spine", `aadrianvv/kiwi-math-slopdrop`, this repository on both branches with its issues, and several web searches in different wording.
-- Not completed: Zenodo's own search refused the request, and one arXiv listing query returned nothing.
+- The 60 newest arXiv abstracts that contain "discrete torus". Zenodo's own search refused the request, so Zenodo was only searched through DataCite.
 
 No lower bound that grows with $`d`$ and no answer to the question was found.
 
 ## Used in the proof
 
-Plünnecke's inequality in the form proved by G. Petridis, https://arxiv.org/abs/1101.3507 , and standard facts on sets of finite perimeter (compactness, lower semicontinuity, the coarea formula, the relative isoperimetric inequality, De Giorgi's theorem) from L. Ambrosio, N. Fusco, D. Pallara, *Functions of Bounded Variation and Free Discontinuity Problems*, Oxford University Press, 2000.
+Plünnecke's inequality in the form proved by G. Petridis, https://arxiv.org/abs/1101.3507 . Everything else is self-contained.

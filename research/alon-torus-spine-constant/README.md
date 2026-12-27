@@ -4,17 +4,17 @@
 
 **Known before.** $`m^{d-1}\le S_1(m,d)\le c\,(\log d)\,m^{d-1}`$. The upper bound is due to Alon (2009). The lower bound stated there is about $`\frac32m^{d-1}`$.
 
-**Result.** No such constant exists. For every $`d\ge2`$,
+**Result.** No such constant exists. For all $`m\ge3`$ and $`d\ge1`$,
 
 ```math
-\liminf_{m\to\infty}\frac{S_1(m,d)}{m^{d-1}}\ \ge\ \tfrac12\log(2d+1).
+S_1(m,d)\ \ge\ \frac{\log(2d+1)}{4+(10d+2)\frac{\log(2d+1)}m}\ m^{d-1},
 ```
 
-With Alon's upper bound, the order of $`S_1(m,d)`$ is exactly $`(\log d)\,m^{d-1}`$ for each $`d\ge2`$ and all $`m\ge m_0(d)`$.
+so $`S_1(m,d)\ge\frac15\log(2d+1)\,m^{d-1}`$ once $`m\ge(10d+2)\log(2d+1)`$. Slicing extends this to $`S_1(m,d)\ge c'\log(\min(m,d))\,m^{d-1}`$ for all $`m\ge3`$ and $`d\ge2`$. With Alon's upper bound, the order is exactly $`(\log d)\,m^{d-1}`$ whenever $`m\ge d^\varepsilon`$, for each fixed $`\varepsilon>0`$.
 
-**Scope.** The proof gives no explicit $`m_0(d)`$. It does not determine $`S_1(m,d)`$ when $`m`$ is small compared with $`d`$, and it does not determine the best constant.
+**Scope.** The best constant is not determined. For $`m`$ below every fixed power of $`d`$ the order is not determined either.
 
-**Idea.** Without the spine, the torus lifts to a set $`D\subset\mathbb Z^d`$ that is disjoint from its translates by $`m\mathbb Z^d`$. If $`D`$ had few neighbours, Plünnecke's inequality would give a subset $`X`$ that stays small after adding $`m`$ steps $`\pm e_i`$. But $`m`$ equal steps move $`X`$ to $`2d`$ disjoint translates. So $`D`$ has at least $`\frac{\log(2d+1)}m|D|`$ neighbours. A vertex of the spine can be a neighbour of many lifted pieces at once. A limit argument for sets of finite perimeter shows that this saves nothing as $`m\to\infty`$.
+**Idea.** Without the spine, the torus lifts to a set $`D\subset\mathbb Z^d`$ that is disjoint from its translates by $`m\mathbb Z^d`$. If $`D`$ had few neighbours, Plünnecke's inequality would give a subset $`X`$ that stays small after adding $`m`$ steps $`\pm e_i`$. But $`m`$ equal steps move $`X`$ to $`2d`$ further disjoint translates. So $`D`$ has at least $`\frac{\log(2d+1)}m|D|`$ neighbours. A vertex of the spine can be a neighbour of many lifted pieces at once. Averaging $`D`$ with a product of geometric distributions and taking level sets above $`\frac12`$ leaves at most two pieces near each point.
 
 - [Proof](PROOF.md)
 - [Sources and prior work](SOURCES.md)
