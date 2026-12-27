@@ -24,7 +24,11 @@ the sum being over unordered pairs of different curves. If the contractible curv
 \log \mathrm{sysp}_{g^\alpha}(g)=(3(\alpha-1)+o(1))\,g\log g .
 ```
 
-**Corollary 4 (fixed genus).** For fixed $`g`$ and $`F\to\infty`$, $`M(g,F)`$ has the exact order $`F^{3g-3}`$.
+**Corollary 4 (fixed genus).** Fix $`g`$. For $`F\to\infty`$, $`M(g,F)`$ has the exact order $`F^{3g-3}`$. Equivalently, the least crossing number $`\mathrm{cr}(k;g)`$ of $`k`$ pairwise non-isotopic simple closed curves on $`S_g`$ has the exact order $`k^{2+1/(3g-3)}`$ for $`k\to\infty`$.
+
+The upper bound for $`\mathrm{cr}(k;g)`$ is due to [Jörg](https://arxiv.org/pdf/2403.05148v1#page=27), who writes that the precise order remains open. Her Question 3 asks about the system $`S(L)`$ of all simple closed geodesics of length at most $`L`$ on a closed hyperbolic surface of genus $`g`$.
+
+**Corollary 5 (answer to Jörg's Question 3).** $`\mathrm{cr}(S(L))`$ has the exact order $`(\#S(L))^{2+1/(3g-3)}`$ for $`L\to\infty`$. In particular $`\log\mathrm{cr}(S(L))/\log\#S(L)\to2+\frac1{3g-3}`$.
 
 Corollary 3 follows by letting $`\varepsilon\to0`$ slowly. For Corollary 4 take $`\varepsilon=1/(2g)`$. Section 5 shows that then the first term of Theorem 2 may be replaced by $`(3g-3)\log(F/g)`$.
 
@@ -44,11 +48,11 @@ For $`k\in\{0,\dots,K-1\}^{3g-3}`$ let $`x_k`$ be the image of $`x_0`$ under $`\
 i(x_k,x_{k'})\le\sum_j|k_j-k'_j|\,i(x_0,\alpha_j)^2=4\sum_j|k_j-k_j'| .
 ```
 
-For independent uniform $`k_j,k'_j`$ the mean of $`|k_j-k'_j|`$ is $`(K^2-1)/(3K)\le K/3`$. With $`N=K^{3g-3}\ge8`$ for $`K\ge2`$, the average over pairs of different curves is at most $`\frac{N}{N-1}\cdot4(3g-3)\frac K3\le5gK`$. Take $`K=\lfloor F/(5g)\rfloor\ge F/(10g)`$. When $`K=1`$ the bound is trivial. This proves Theorem 1.
+For independent uniform $`k_j,k'_j`$ the mean of $`|k_j-k'_j|`$ is $`(K^2-1)/(3K)\le K/3`$. With $`N=K^{3g-3}\ge8`$ for $`K\ge2`$, the average over pairs of different curves is at most $`\frac{N}{N-1}\cdot4(3g-3)\frac K3\le5gK`$. Take $`K=\lfloor F/(5g)\rfloor`$. Since $`F\ge10g`$, we have $`K\ge2`$ and $`K\ge F/(10g)`$. This proves Theorem 1.
 
 ## 2. A metric that sees the crossings
 
-Let $`\Gamma`$ be a family of $`N\ge2`$ curves as in the definition of $`M(g,F)`$, with $`F\ge g`$. Realize $`\Gamma`$ by curves in pairwise minimal position with only transverse double points, for instance by geodesics of a hyperbolic metric after a small perturbation at multiple points. The number $`I`$ of crossings satisfies $`I\le F\binom N2`$.
+Theorem 2 is trivial for a single curve. So let $`\Gamma`$ be a family of $`N\ge2`$ curves as in the definition of $`M(g,F)`$, with $`F\ge g`$. Realize $`\Gamma`$ by curves in pairwise minimal position with only transverse double points, for instance by geodesics of a hyperbolic metric after a small perturbation at multiple points. The number $`I`$ of crossings satisfies $`I\le F\binom N2`$.
 
 **Lemma 2.1.** There is a smooth Riemannian metric $`\rho_0`$ on $`S_g`$ of area at most $`I+1`$, and for each $`x\in\Gamma`$ a family $`(x_s)_{0\lt s\lt1}`$ of simple closed curves isotopic to $`x`$, such that for every piecewise smooth arc $`e`$ of $`\rho_0`$-length $`\ell(e)`$
 
@@ -262,7 +266,11 @@ The function $`D\mapsto D(C+\log(1+B/D))`$ is increasing. By concavity of the lo
 
 because $`\sqrt{gF}/D_0\le\sqrt{F/g}`$ and $`F\ge g`$. This proves Theorem 2.
 
-If $`\varepsilon=1/(2g)`$, then $`|\chi(Y)|\le2g-2\lt1/\varepsilon`$ for all $`Y`$. All pieces are small, $`\mathcal V`$ is empty and $`D\le6g-6`$. So $`\log M(g,F)\le(3g-3)\log(F/g)+C_g`$ for $`F\ge g`$, with a constant $`C_g`$ depending on $`g`$. Together with Theorem 1 this proves Corollary 4.
+If $`\varepsilon=1/(2g)`$, then $`|\chi(Y)|\le2g-2\lt1/\varepsilon`$ for all $`Y`$. All pieces are small, $`\mathcal V`$ is empty and $`D\le6g-6`$. So $`\log M(g,F)\le(3g-3)\log(F/g)+C_g`$ for $`F\ge g`$, with a constant $`C_g`$ depending on $`g`$. Together with Theorem 1 this proves the first part of Corollary 4.
+
+For the second part consider $`k`$ curves with crossing number $`F\binom k2`$. If $`k\gt M(g,g)`$, then $`F\gt g`$ and $`k\le M(g,F)\le C_gF^{3g-3}`$, so the crossing number is at least $`c_gk^{2+1/(3g-3)}`$. Conversely let $`F=10g\,k^{1/(3g-3)}`$. By Theorem 1 there is a family of at least $`k`$ curves with average at most $`F`$. The expected average of a random subfamily of $`k`$ curves is the average of the family. So some subfamily has crossing number at most $`F\binom k2`$.
+
+For Corollary 5 the lower bound is that of Corollary 4. For the upper bound we repeat Jörg's argument. On the given surface $`i(x,y)\le b\,\ell(x)\ell(y)`$ with a constant $`b`$, so $`\mathrm{cr}(S(L))\le\frac b2L^2(\#S(L))^2`$, and by [Mirzakhani](https://doi.org/10.4007/annals.2008.168.97) $`\#S(L)`$ has order $`L^{6g-6}`$.
 
 ## 6. Remarks
 
