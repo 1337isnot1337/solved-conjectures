@@ -504,6 +504,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
+    "Bugeaud’s self-normality question for Cantor parameters": "bugeaud-cantor-self-normal",
     "Queffélec’s question on normal continued fractions and low digit complexity": "queffelec-continued-fraction-normal",
     "Bugeaud’s unequal approximation exponents on the middle-third Cantor set": "cantor-mahler-koksma",
     "Bugeaud’s digit frequencies and the dimension of badly approximable sets": "bugeaud-digit-frequencies",
