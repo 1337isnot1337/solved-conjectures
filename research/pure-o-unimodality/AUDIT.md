@@ -22,9 +22,9 @@ Codimension is the number $`h_1`$ of variables that occur. For Problem 3 one can
 The SHA-256 digests identify the exact files that were read. The reader was an OpenAI Codex session that took no part in finding the proof.
 
 * **Problem 4.** The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/pure-o-unimodality/PROOF.md) · `ff432b50fd0826a9e9d34d1fa89f174216436a6ae5c4220db00e2e5e4a3b1d4d`. A full reading that rederived the steps and the tables, with Hibi’s inequalities as input. It found no gap and asked for one clearer sentence in Section 7.3. That sentence was changed, and one displayed formula was put on a single line for GitHub. The reader confirmed the resulting file by comparing the two, `7f4338802b0fd86f6c8e02dab8c3e2ac4a024b2ac3610ff9e868a9fb35646723`.
-* **Problem 3.** The [second note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/pure-o-unimodality/CODIMENSION.md) · `16094f73e4b34875e91c2917b2e6a7a8e2da74804089c5174688edf77ee566b7`, together with the [search program](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/pure-o-unimodality/five_variables.cpp) · `ad3bf36bd2e962e506c8e288135a0cc722ae920d61581ae818cd6810841f51dd`. The same reader checked the source statement, the examples, the argument that the search is complete, the symmetry classes (counted again by Burnside’s lemma), the bounds and the ranges of the integer types, by reading only. The reading passed on condition that one shared variable, which stops the search once an example is found, is written atomically. This was changed, and the program gave the same output again.
+* **Problem 3.** The [second note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/pure-o-unimodality/CODIMENSION.md) · `16094f73e4b34875e91c2917b2e6a7a8e2da74804089c5174688edf77ee566b7`, together with the [search program](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/pure-o-unimodality/five_variables.cpp) · `ad3bf36bd2e962e506c8e288135a0cc722ae920d61581ae818cd6810841f51dd`. The same reader checked the source statement, the examples, the argument that the search is complete, the symmetry classes (counted again by Burnside’s lemma), the bounds and the ranges of the integer types, by reading only. The reading passed on condition that one shared variable, which stops the search once an example is found, is written atomically. This was changed, and the program gave the same output again. The reader confirmed the changed file, `d53e5beb6fb2edaf4d54c70c240a323049ae78100544695d1960a3c23b4d97dd`.
 
-These are internal readings of the mathematics. They do not judge priority.
+These are internal readings.
 
 ## Calculations
 
@@ -36,7 +36,7 @@ Other runs looked for counterexamples to the written proof while it was being fo
 
 ## Search for earlier answers
 
-The search ran on 27 December 2026 UTC. For Problem 4 the best bounds it found are $`6\le r\le19`$. For Problem 3 it found answers for $`r=3`$ and $`r=4`$ only.
+The search ran on 27 December 2026 UTC. For Problem 4 the best bounds it found are $`6\le r\le19`$. For Problem 3, among $`r\ge3`$, it found answers for $`r=3`$ and $`r=4`$ only. The reader named above checked this section against the sources, searched separately, and found no earlier answer to Problem 4 or to Problem 3 for $`r\ge5`$.
 
 * **Problem 4, upper bound.** [Jakeybakeypants](https://github.com/Okidoki9903/unsolved-science/pull/483) gave $`(1,19,33,32,33)`$, merged on 30 November 2026. The submission does not claim that $`19`$ is smallest.
 * **Problem 4, lower bound.** [Chuang](https://doi.org/10.5281/zenodo.24052129) showed by computer that there is no example in five variables and concluded $`r\ge6`$. This is a preprint of 8 November 2026. It also settles $`e(4)=6`$, as does a second [preprint](https://doi.org/10.5281/zenodo.24088677) by the same author.
