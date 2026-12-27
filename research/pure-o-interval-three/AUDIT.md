@@ -9,7 +9,7 @@ OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Ope
 * [Boij, Migliore, Miró-Roig, Nagel and Zanello, Conjecture 4.1](https://academicweb.nd.edu/~jmiglior/BMMNZ.pdf#page=25) asks the general question. See also [the preprint](https://arxiv.org/abs/1003.3825) and [the Memoirs monograph](https://doi.org/10.1090/s0065-9266-2011-00647-7). Their [Proposition 4.5](https://academicweb.nd.edu/~jmiglior/BMMNZ.pdf#page=32) establishes the interval property for two variables. In one variable every entry is one.
 * The unrestricted conjecture was already refuted by [Constantinescu and Varbaro, Remark 1.10](https://www.matteovarbaro.com/hvectorsmatroids.pdf#page=6). Their two sequences have first entry after the constant equal to four and their nonrealizability test uses four variables. It cannot show failure for three. Their example also uses three top monomials, while ours uses five. We claim no minimum socle degree or minimum number of top monomials.
 * The method uses the one missing quadratic to describe all possible realizations in two rows or on two edges. The second differences determine a multiset of lengths which is realizable at both endpoints but violates necessary conditions in the middle. This handles unbounded socle degree without relying on a search through collections of monomials.
-* The [shifted-sum problem](https://github.com/1337isnot1337/solved-conjectures/issues/3089), [PS-ear problem](https://github.com/1337isnot1337/solved-conjectures/issues/3097) and [Stanley’s matroid problem](https://github.com/1337isnot1337/solved-conjectures/issues/336) have different hypotheses. One unrealizable vector alone would give no information here. This proof gives no obstruction to realizing the midpoint by a general level algebra. It concerns monomial level algebras.
+* The [shifted-sum problem](https://github.com/1337isnot1337/solved-conjectures/issues/3089), [PS-ear problem](https://github.com/1337isnot1337/solved-conjectures/issues/3097) and [Stanley’s matroid problem](https://github.com/1337isnot1337/solved-conjectures/issues/336) have different hypotheses. One unrealizable vector alone would give no information here. In fact each of our missing vectors can be realized by a level algebra if we drop the monomial restriction.
 
 ## Proof checks
 
@@ -33,6 +33,12 @@ The verifier splits by the number of tops containing $x$. At the largest degree 
 A separate proof gives the failure with degree vector $(1,3,6,10,15,21,a,6)$ and missing $a=17$. One of the two readers checked the argument at blob `6fe8dcd64cea8a8540a0507515bc91af36fdab92`. This included both constructions, the cyclic pairing, all possibilities with one zero and the exclusion of a double zero. This proof also stands independently of any computation.
 
 The same reader examined the degree threshold explanation at `89657d0663fe4309df4d14954dac671dc16ebbb0` and the code at `10a68747f7e083a71553b8e3fe43ecd58518d3cf`. They checked the update from the previous dictionary, agreement of mask indices across degrees, coverage of every coordinate including the top entry and the exhaustive comparisons for two additional examples. No objection was found. The minimum socle degree and the two additional examples require the finite check. Run `python3 -I -B -O check_small.py` in this directory. This research revision records the program after static review. The execution receipt is pending.
+
+## What happens without the monomial restriction
+
+The two questions have different scopes. [Zanello’s Conjecture 1.1(i)](https://arxiv.org/pdf/0705.0806#page=3) concerns all level algebras in characteristic zero. The additional constructions use inverse systems to realize every midpoint considered here in this larger class. They leave Zanello’s question open.
+
+Another independent internal reader checked the two parts of the note at blobs `d618a826fd14dabbe78a6c59211a148d82da542c` and `a243d19843ea4d761c968bb1a1eb509014f24ac5`. They verified the annihilator construction, derivatives in the symmetric example, partial sums, pairing of rows, central contribution and each additional length. They also checked independence of the extra derivative modulo the other columns and preservation of all lower entries in the two finite examples. No objection was raised. This review covered the level constructions only.
 
 ## Bounded prior-work search
 
