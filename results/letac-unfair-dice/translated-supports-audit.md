@@ -21,6 +21,8 @@ Two independent Codex readers reviewed the same proof on 27 December. Its SHA-25
 
 Neither found a gap. The reviews assume the stated external theorems. They give no independent derivation of those theorems or priority determination. The proof has no computational step.
 
+The publication copy writes the two less-than signs in display (1) as `\lt` for GitHub rendering. Its SHA-256 is `4eaf2f34f66de62616d2f82e97568e82d9ceb62d4ec95e30c03e1b66d3fd078b`. Undoing those two markup changes reproduces the reviewed hash.
+
 ## Comparison with earlier criteria
 
 The [previous gap restriction](https://github.com/1337isnot1337/solved-conjectures/blob/4c03bd577e2443926f0a7c9c4fceb6a703e9dae7/research/letac-unfair-dice/gap-excess.md) forces a set of units on the partner below the first missing multiple of the minimum gap. It detects additive relations among gap excesses. The present argument compares group sizes throughout the first die.

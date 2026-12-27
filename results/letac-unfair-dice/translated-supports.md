@@ -7,8 +7,8 @@ Suppose two independent, finitely supported integer dice give a sum uniform on i
 **Theorem.** There are $`h\ge2`$, integers $`q_i\ge2`$ and positive integer steps $`D_i`$ such that
 
 ```math
- U=\left\{\sum_{i=1}^h e_i D_i:0\le e_i<q_i,\ e_i\in\mathbb Z\right\},
- \qquad D_{i+1}>q_iD_i\quad(1\le i<h).
+ U=\left\{\sum_{i=1}^h e_i D_i:0\le e_i\lt q_i,\ e_i\in\mathbb Z\right\},
+ \qquad D_{i+1}>q_iD_i\quad(1\le i\lt h).
  \tag{1}
 ```
 
