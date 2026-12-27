@@ -2,10 +2,12 @@
 
 ## A path through all branch vertices
 
-For trees of maximum degree three, the ordinary invariant gives a signed polynomial of subsets of reduced edges. It determines which twig lengths occur together at a branch vertex, as a multiset of bags. When all branch vertices lie on a path, it also determines the sequence of interior twig lengths up to reversal, for arbitrary distances between consecutive branch vertices.
+**Restricted theorem.** The ordinary chromatic symmetric function determines every tree of maximum degree at most three whose branch vertices lie on a single path, among all finite trees. All positive lengths of the pendant paths and of the segments between branch vertices are allowed. The unrestricted problem remains open.
 
-The whole tree is determined among all finite trees if the end bags differ or if the spacings are equal. For identical end bags, this also holds if the two lengths in the bag agree or at least one of them is absent from the interior. The general question remains open.
+The edge polynomial recognizes the path condition and gives the bag of twig lengths at each branch vertex as an unordered collection of bags. The moment argument orders the interior twigs up to reversal. The endpoint convolution and the final prefix argument locate them even when the end bags agree.
 
+- Complete spacing argument and theorem <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/LEAF-EXTENSIONS.md>
+- Prefix and extension checks <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_leaf_extensions.py>
 - [Ordering interior twigs and distinguishing different end bags](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/TWIG-ORDER.md)
 - [Moment and word checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_twig_order.py)
 - [Edge polynomial and equal spacings](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/SPINE-TRANSFER.md)
