@@ -59,9 +59,9 @@ Fix $`X_*`$ and $`e`$. Fix infinite cardinals $`\mu_j\lt\kappa`$, $`j\lt\theta`$
 
 ## Successful sequences
 
-A pair $`(h,W)`$ is **admissible** if $`h`$ is a stub and $`W`$ is a nonempty set of fewer than $`\kappa`$ stubs such that $`W\cup\{h\}`$ is adequate. A sequence $`(D_j:j\lt\theta)`$ is **successful** for $`(h,W)`$ if
+A pair $`(h,W)`$ is **admissible** if $`h`$ is a stub and $`W`$ is a nonempty set of fewer than $`\kappa`$ stubs with $`h\notin W`$ such that $`W\cup\{h\}`$ is adequate. A sequence $`(D_j:j\lt\theta)`$ is **successful** for $`(h,W)`$ if
 
-1. each $`D_j`$ is an adequate $`e`$-comb of order type $`\mu_j`$, consists of stubs extending $`h`$ and has $`\Gamma=0`$ on its triples,
+1. each $`D_j`$ is an adequate $`e`$-comb of order type $`\mu_j`$ along some string extending $`h`$, consists of stubs extending $`h`$ and has $`\Gamma=0`$ on its triples,
 2. for each $`w\in W`$ the value $`v_j(w)=\Gamma(w,y,z)`$ is the same for all distinct $`y,z\in D_j`$,
 3. for all $`w,w'\in W`$, possibly equal, the set of $`j`$ with $`v_j(w)=v_j(w')=0`$ is unbounded in $`\theta`$.
 
@@ -118,19 +118,39 @@ As $`\theta`$ is regular there is a set $`I\subseteq\theta`$ of size $`\theta`$ 
 ```math
 w_i^\ell,\quad w_j^\ell,\quad w_k^\ell,\quad h_k .
 ```
-This is an adequate set, since later members extend $`h_i`$ and $`h_j`$ respectively. By restriction of the last stub to $`h_j`$ and by (1),
+This is an adequate set, since later members extend $`h_i`$ and $`h_j`$ respectively. Both $`w_k^\ell`$ and $`h_k`$ extend $`h_j`$. Restricting each of them to $`h_j`$ and using (1) gives
 ```math
-\Gamma(w_i^\ell,w_j^\ell,w_k^\ell)=\Gamma(w_i^\ell,w_j^\ell,h_k)=\Gamma(w_i^\ell,w_j^\ell,h_j)=u_j(w_i^\ell)=v,
+\Gamma(w_i^\ell,w_j^\ell,w_k^\ell)=\Gamma(w_i^\ell,w_j^\ell,h_j)=u_j(w_i^\ell)=v,\qquad
+\Gamma(w_i^\ell,w_j^\ell,h_k)=\Gamma(w_i^\ell,w_j^\ell,h_j)=v .
 ```
+Also by (1),
 ```math
 \Gamma(w_i^\ell,w_k^\ell,h_k)=u_k(w_i^\ell)=v,\qquad
 \Gamma(w_j^\ell,w_k^\ell,h_k)=u_k(w_j^\ell)=v .
 ```
 This contradicts the four-stub test. Hence (G) holds and the theorem is proved. $`\square`$
 
+## A window at the later node, on the whole cube
+
+Suppose now that $`X={}^\kappa2`$ and $`2^\kappa=\lambda`$. Fix a cardinal $`\nu\lt\kappa`$. Allow the colour of a monotone triple to depend, besides the data in the theorem, on
+```math
+w\restriction[\,|q|,|q|+\nu)
+```
+read as a sequence of length $`\nu`$. This includes the single bit of $`w`$ at the level of the later node.
+
+**Corollary.** There is still a monotone zero set of size $`\kappa`$.
+
+*Proof.* We may take $`\nu`$ infinite. List the strings of length below $`\kappa`$ first by length and then by any well-order of each length. Since $`\kappa`$ is a strong limit, there are fewer than $`\kappa`$ strings of length at most any given ordinal below $`\kappa`$. So the position $`\pi(s)`$ of each $`s`$ is an ordinal below $`\kappa`$. For $`x\in{}^\kappa2`$ let $`E(x)`$ have the value $`x(\alpha)`$ at the place $`\nu\cdot\pi(x\restriction\alpha)`$ for each $`\alpha\lt\kappa`$, and the value $`0`$ at all other places.
+
+Let $`x\ne x'`$ with $`s=x\wedge x'`$. Below the place $`\nu\cdot\pi(s)`$ the values of $`E(x)`$ and $`E(x')`$ can be nonzero only at places $`\nu\cdot\pi(t)`$ with $`t`$ a proper prefix of $`s`$, and there they agree. At $`\nu\cdot\pi(s)`$ they are $`x(|s|)`$ and $`x'(|s|)`$. So $`E`$ is injective, preserves the lexicographic order, and $`E(x)\wedge E(x')`$ has length $`\nu\cdot\pi(s)`$.
+
+Let $`w;\{y,z\}`$ be a triple from $`X'=\{E(x):x\in{}^\kappa2\}`$ with $`y=E(y_0)`$, $`z=E(z_0)`$, $`w=E(w_0)`$ and $`s=y_0\wedge z_0`$. In a monotone triple $`w`$ leaves $`y`$ strictly below $`q`$. So $`w_0`$ leaves $`y_0`$ strictly below $`s`$, and $`s`$ is not a prefix of $`w_0`$. The interval $`[\,|q|,|q|+\nu)`$ is $`[\nu\pi(s),\nu\pi(s)+\nu)`$ and contains no other place of the form $`\nu\pi(t)`$, so $`w`$ is zero on it. On $`X'`$ the extra information is therefore constant, and the theorem applies to $`X'`$, which has size $`\lambda`$. $`\square`$
+
+The argument needs a skew copy of the cube inside $`X`$. For an arbitrary $`X`$ of size $`\lambda`$ we do not know whether one bit at the later level can help.
+
 ## What is left
 
-The restriction rule carries the proof. It lets every $`y\in C_i`$ stand for the one stub $`s_{\xi(i)}`$ when $`y`$ is the single string over a pair in another group. If the colour can read the single string up to a level that depends on the later node $`q`$, the $`\mu_{j(i)}`$ members of $`C_i`$ may behave differently over each later group, and the argument stops. In particular the theorem says nothing about colourings that use the bit of $`w`$ at the level $`|q|`$.
+The restriction rule carries the proof. It lets every $`y\in C_i`$ stand for the one stub $`s_{\xi(i)}`$ when $`y`$ is the single string over a pair in another group. If the colour can read the single string up to a level that depends on the later node $`q`$, the $`\mu_{j(i)}`$ members of $`C_i`$ may behave differently over each later group, and the argument stops. In particular nothing here covers colourings that read the whole segment $`w\restriction|q|`$.
 
 A witness for Erdős 1218 on $`\kappa^+`$ binary strings must therefore defeat every $`g`$. On monotone triples it has to read some string beyond the level that $`g`$ assigns to the node where that string splits off.
 
