@@ -6,6 +6,27 @@ The global question remains open. Does every convex solid in three
 dimensions have supremal packing density at least $\pi/\sqrt{18}$ under
 all Euclidean isometries? The inequality permits equality.
 
+## A local bound from the principal radii
+
+For a body of constant width two, let $d$ be one minus its volume
+radius. Use probability area measure on the sphere of outer normals
+and write $r_1,r_2$ for the two principal radii in normal coordinates.
+The result at
+<https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/DEVELOPABLE.md>
+gives absolute constants $\epsilon,c>0$ such that for $0<d\le\epsilon$
+and
+
+```math
+\int_{S^2}|(r_1-1)(r_2-1)|\,d\sigma\le\epsilon
+```
+
+the double-lattice packing density is at least $(1+cd)\pi/\sqrt{18}$.
+In particular, the closer of the two radii may vary from point to
+point and only its mean absolute deviation needs to be sufficiently
+small. This comparison uses the pointwise scalar inequality and
+rank-one argument below, then applies developability in the limiting
+tangent planes. It imposes no rotational symmetry.
+
 ## A constant-width body with an approximate axis of revolution
 
 For a body of constant width two write $d$ for one minus its
@@ -28,10 +49,12 @@ meridian.
 The argument first reduces to six one-dimensional functions with
 two contributions to the gradient energy. The shift estimates below
 do not suffice pointwise for arbitrary assignments of those energies.
-Averaging the estimates over the axis directions gives a contradiction
+Averaging those estimates over the axis directions gives a contradiction
 for every distribution of the energies with latitude. The final
 inequalities are two polynomial tests in one variable. The proof
 includes the integer weights and a rational arithmetic checker.
+Item 14 below gives a different argument using conditional extrema
+to obtain a stronger pointwise conclusion.
 
 ## Asymmetric bodies near the ball
 
@@ -157,6 +180,20 @@ six planes tangent at the oblique contacts of hexagonal close packing.
     classification in item 7 need not automatically apply to a
     relation of five frequencies.
 
+14. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/POINT.md>
+    handles scalar fields with a common projected direction at each
+    contact. Taking a conditional supremum of a one-dimensional
+    envelope gives an additional gradient estimate. A weighted
+    combination of two contact inequalities now applies at every
+    orientation. An integer calculation on four cones checks the
+    remaining inequality in the projection entries.
+15. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/RANK-ONE.md>
+    allows a different line of variation in each tangent plane.
+    Dependence of the contact values forces agreement on the
+    projection of a common ambient direction at enough contacts
+    to apply the previous estimate. Thus with positive probability
+    at least one field must have gradients spanning its whole plane.
+
 ## A different periodic packing
 
 The construction at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/MIRROR.md>
@@ -209,7 +246,10 @@ no earlier proof of the uniform statement. Sources included the author's
 publication list, arXiv, DataCite, Semantic Scholar and OpenCitations,
 the repository's prior-art venues, Omega problem records, Principia,
 Mathlib and formalization trackers. OpenAlex rate-limited the forward
-queries. Conjectures.io timed out. These are bounded searches.
+queries. Conjectures.io timed out. Queries for local packing of bodies of constant
+width near the ball using the principal radii or the Hessian of the
+support function located no matching earlier result. These searches
+are bounded.
 
 
 ## Review
@@ -337,3 +377,40 @@ the respective drafts on 27 December 2026.
 
 Neither reader identified a blocker in that scope. The proofs are
 written arguments without formal verification.
+
+
+For the principal radii result, separate OpenAI Codex sessions
+checked the following steps on 27 December 2026. These were
+written mathematical checks assuming the stated earlier results.
+
+* The scalar estimate at SHA-256
+  `1365a06dcef934bdd5408bd2b58944feb70bee6320a100d771c61017d84a1aa8`
+  was checked for conditioning on the phase lists, regularity of
+  the conditional essential supremum, the one-dimensional change
+  of variables and the two resulting contact inequalities.
+* A second reader checked the mixture at
+  `bd97b0b7206c34465c7b6142cbfcb153da3ce0a2950c5247c7dc9a4bdabdedab`
+  and the reduction to integer polynomials at
+  `8ea99609b50f37b15b1f1cd7702884745cd2f74a4b4af88f0032e21f3a71fb1e`.
+  The checker was reviewed at
+  `876a2f4249491b76c166eb232fcfeaf854f1f244f9970af3210ba268aad93494`.
+  The exact tests already passed on the four original cones. I
+  then removed the unused subdivision code and strengthened the
+  numerical comparison from 100 to 97 in the displayed units.
+* The reduction from different lines to the scalar estimate at
+  `a44b930f55bdedcc2b8cfdd8576df766b679315bc95c6d24b2a1ec5b8acc2c31`
+  was checked for ergodicity, label alignment, balanced cuts and
+  the exceptional sixth field. A later edit explicitly separates
+  the zero energy case.
+* The geometric implication at
+  `a4e2a70f103b528fa8ef5f4fd12e7ffc9cf14c0308953b6b4c6ebeeb63ac8427`
+  was checked for the Hessian limit, the distributional determinant,
+  the use of Theorem 2 at <https://arxiv.org/pdf/1405.4765#page=3>
+  and the extension from chords to parallel lines.
+
+I ran <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/point-check.py>
+at SHA-256 `f8adccfb9537fcb1625a17b5996dcb262accf7f44c992e8c928799a3bca3e420`
+with assertions enabled. The 1,092 strict integer comparisons
+and the checks of the vanishing coefficients passed. The internal
+reviews found no blocker in the steps checked. These are written
+proofs with a small exact calculation, without formal verification.
