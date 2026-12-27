@@ -931,6 +931,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | [Rank problem and Question 4.11](https://nyjm.albany.edu/j/2020/26-12p.pdf#page=26). A finite rational matrix preserves D-sets and quasi-central sets exactly when it is image partition regular. It preserves strong centrality exactly when all entries are nonnegative and the distinct rows are independent. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) · [Strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) |
 
+## Prescribed differences of J-sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Prescribed differences of J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md) | For thick sets of positive integers, exact realization as the positive differences of a J-set is equivalent to meeting every infinite finite-sums set. Realization by a CR set requires a uniform finite length. A C-set can fail the two-column CR test. This answers [Hindman–Hosseini–Strauss–Tootkaboni 3.5](http://www.nhindman.us/research/CRsets.pdf#page=11) and [Debnath–Patra 3.4(b)](https://arxiv.org/pdf/2405.07019v3#page=4). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PROOF.md) · [Idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PATTERNS.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/AUDIT.md) |
+
 ## Finite sums and image maximality
 
 | Result | Scope | Lean status | Evidence |
