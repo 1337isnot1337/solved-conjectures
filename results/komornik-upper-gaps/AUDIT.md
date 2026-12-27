@@ -48,3 +48,7 @@ The [finite checker](check-universal.py) found a minimum of three digit paths on
 ## Expanding algebraic bases, 14 December 2026
 
 The [supplement](expanding-bases.md) proves a uniform counting estimate and a gap dichotomy for alphabets whose size equals the absolute norm. The [checks](expanding-checks.md) give the draft attribution, primary sources, scope of the search, proof audit and finite comparisons. The binary Garsia case covers one class of the unresolved bases. No independent review or Lean verification.
+
+## Pointwise gaps and prescribed depths, 27 December 2026
+
+The [pointwise theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/three-digit-review.md) includes the rational base $`3/2`$ and gives necessary conditions on all conjugates of an exceptional base in its range. The [density result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/residual-review.md) applies on a wider parameter range and allows exceptional depths. The two linked records give the reviewed versions, comparisons with the earlier work and the scope of the independent mathematical checks. In the proofs, only the spelling of mathematical operators and inequalities and the resolution of publication links changed after review. Neither result has a Lean proof.

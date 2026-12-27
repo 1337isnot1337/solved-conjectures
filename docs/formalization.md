@@ -4,7 +4,7 @@ The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/bl
 
 The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) records which claims have Lean proofs on Prove2Me and which still need a proof or a missing step.
 
-[Recent Lean proofs and their scope](../HISTORY.md).
+[Recent Lean proofs and their scope](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a shared Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
 
 ## Order-three symmetry in quadratic 3-to-1 functions
 
@@ -220,7 +220,7 @@ Lean proves the root comparison for indices 6–50 at every real parameter at le
 
 ## Pantone–Bóna’s second-largest-terminal asymptotic conjecture
 
-Lean verifies the literal four-pattern class, its canonical split by a unique marker gap, the binomial interleaving count, and the block-deletion lemma for tableau walks. The exact leading amplitude follows in Lean from explicit counting and gap estimates. [Lean scope](../results/pantone-bona-second-largest-terminal/FORMALIZATION.md)
+The [Lean corollary](https://github.com/1337isnot1337/solved-conjectures/pull/3139) proves Conjecture 6.3 by multiplying the fixed-length comparison by Regev’s limit. It uses two of [Jaaaayden’s proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3077), which also give the leading terms in Conjectures 6.1 and 6.2. The [shared-package argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pantone-bona-second-largest-terminal/FORMALIZATION.md) remains partial.
 
 ## Rossi’s permutohedron characteristic-polynomial conjecture
 
@@ -1051,18 +1051,7 @@ are complete. Their actual matrix, signed-group, field, integer, and ideal
 definitions are connected internally; the final statements retain no
 unproved structural or number-theoretic hypotheses.
 
-The registered source, standard-axiom, and unchanged pinned-kernel receipts are:
-
-| Component | Snapshot | Modules replayed | Project theorems audited | Receipt |
-| --- | --- | ---: | ---: | --- |
-| Arithmetic and integral-basis coefficients | `56cb125e` | 5 | 38 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-arithmetic-56cb125e.json) |
-| Literal Fourier matrix and determinant quotient | `ee1be6e0` | 6 | 32 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-fourier-ee1be6e0.json) |
-| Signed normalization and cycle coordinates | `e9a9bb45` | 7 | 100 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-permutation-e9a9bb45.json) |
-| Quadratic field and constructed-prime class order | `ae7871fc` | 9 | 111 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-class-order-ae7871fc.json) |
-| Cyclotomic unit descent and norm exclusion | `7098a0e8` | 12 | 128 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json) |
-| Complete matrix and signed-group assembly | `fb6b6e06` | 28 | 297 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-assembly-fb6b6e06.json) |
-| Independent relative-ideal-norm proof | `fb6b6e06` | 15 | 164 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json) |
-| Quadratic-field uniqueness and integer-coordinate iff | `0a1deef7` | 16 | 157 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json) |
+The [eight verification records](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#hadamard) list each source revision, the modules checked by kernel replay and the theorem counts for the axiom audit.
 
 The closures overlap; these counts are not additive. Their union has 37 proof
 source modules, excluding import-only candidate wrappers. All are registered

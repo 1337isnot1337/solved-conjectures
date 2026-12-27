@@ -24,7 +24,7 @@ These credits draw on [pull requests](https://github.com/1337isnot1337/solved-co
 | Chengyi Fang, MathLab ([@F1Justin](https://github.com/F1Justin)) | Directed the shifted-runner extension and weighted obstruction projects. MathLab also supplied the Erdős 66 Lean development. | [#850](https://github.com/1337isnot1337/solved-conjectures/pull/850) · [#1017](https://github.com/1337isnot1337/solved-conjectures/pull/1017) · [#1018](https://github.com/1337isnot1337/solved-conjectures/pull/1018) |
 | Ilyas (farzeenilyaszargar) ([@farilyaz](https://github.com/farilyaz)) | Found a shorter interval rank-unimodality counterexample and supplied the eight-weight Searles construction, proofs and certificates. | [#1266](https://github.com/1337isnot1337/solved-conjectures/pull/1266) · [#1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312) |
 | Farzan Ahmed Hossain ([@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain)) | Formalized catalogue results across the collection, including the Grekos upper bound, the Koiran lower bound and Cilleruelo’s infinite sequence. | [#2592](https://github.com/1337isnot1337/solved-conjectures/pull/2592) · [#2857](https://github.com/1337isnot1337/solved-conjectures/pull/2857) · [#2924](https://github.com/1337isnot1337/solved-conjectures/pull/2924) |
-| Jayden ([@Jaaaayden](https://github.com/Jaaaayden)) | Verified Liang’s slice-period counterexample and contributed mission proofs, including the rational floor-doubling case and the power estimate for separable derangements. | [#1310](https://github.com/1337isnot1337/solved-conjectures/pull/1310) · [#2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818) · [#2915](https://github.com/1337isnot1337/solved-conjectures/pull/2915) · [#2916](https://github.com/1337isnot1337/solved-conjectures/pull/2916) |
+| Jayden ([@Jaaaayden](https://github.com/Jaaaayden)) | Verified Liang’s slice-period counterexample and contributed mission proofs, including the rational floor-doubling case, the power estimate for separable derangements and three results on Pantone–Bóna pattern classes. | [#1310](https://github.com/1337isnot1337/solved-conjectures/pull/1310) · [#2818](https://github.com/1337isnot1337/solved-conjectures/pull/2818) · [#2915](https://github.com/1337isnot1337/solved-conjectures/pull/2915) · [#2916](https://github.com/1337isnot1337/solved-conjectures/pull/2916) · [#3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077) |
 | Keith Adler ([@keithadler](https://github.com/keithadler)) | Proved and formalized the exact rank threshold for the dual Chow conjecture. | [#597](https://github.com/1337isnot1337/solved-conjectures/pull/597) |
 | Yassine Smara ([@Krabs-dev](https://github.com/Krabs-dev)) | Supplied written and Lean proofs for Fu–Tang–Han–Zeng and Jin–Nebel and a counterexample to Bressoud–Goulden. | [#1260](https://github.com/1337isnot1337/solved-conjectures/pull/1260) · [#1265](https://github.com/1337isnot1337/solved-conjectures/pull/1265) · [#1261](https://github.com/1337isnot1337/solved-conjectures/pull/1261) |
 | [@leepokai](https://github.com/leepokai) | Formalized the rank-five Jack witness for Chen–Khare–Sahi on the research branch. | [#1003](https://github.com/1337isnot1337/solved-conjectures/pull/1003) |
@@ -89,9 +89,9 @@ The commit credits below preserve the public Git names. A commit name can differ
 
 ## Prove2Me
 
-The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 200 completed missions on 26 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
+The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 211 completed missions at 17:24 UTC on 27 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
 
-[First 130 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS.md) · [Next 70 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261226.md) · [Supporting statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SIDE-PROOFS.md) · [Imported lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md)
+[First 130 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS.md) · [Next 70 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261226.md) · [Eight goals added on 27 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) · [Supporting statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SIDE-PROOFS.md) · [Imported lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md)
 
 | Submitting account | Goal solutions | Supporting proofs |
 | --- | --- | --- |
@@ -100,7 +100,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@bhiaibogf](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) | 1 | 0 |
 | [@entmoot](https://prove2.me/submissions/cc408743-af2c-4ffb-b37b-f4d6a3683c05) | 2 | 0 |
 | [@frknbls](https://prove2.me/submissions/a42bd82c-7210-4b3a-bcd8-3ddf746f71c0) | 1 | 0 |
-| [@garyholm](https://prove2.me/submissions/2ef7e924-043d-45e2-9d51-1f388b10524a) | 0 | 1 |
+| [@garyholm](https://prove2.me/submissions/2ef7e924-043d-45e2-9d51-1f388b10524a) | 8 | 1 |
 | [@ichxorya](https://prove2.me/submissions/6f98a5b2-729f-424d-8962-435cc73de852) | 26 | 15 |
 | [@jianyq](https://prove2.me/submissions/14328180-5ab7-4a8a-90fa-6656541bdac5) | 0 | 2 |
 | [@kaiyue](https://prove2.me/submissions/2d67be51-abd9-4c11-ae47-f17bac9992b5) | 4 | 4 |
@@ -108,7 +108,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@Louis](https://prove2.me/submissions/a0a11583-d923-4c5f-ae13-92ac24602fd8) | 2 | 0 |
 | [@mrfancypants](https://prove2.me/submissions/12a0ff88-15b2-4c7c-844a-134ddd472695) | 13 | 0 |
 | [@N3thunt3r69](https://prove2.me/submissions/0875d80a-5ec7-417b-b76f-36a907e92647) | 14 | 0 |
-| [@Nickrobbins95](https://prove2.me/submissions/808f4326-89eb-43a4-a3ba-c586fcf360a5) | 6 | 1 |
+| [@Nickrobbins95](https://prove2.me/submissions/808f4326-89eb-43a4-a3ba-c586fcf360a5) | 9 | 1 |
 | [@queelius](https://prove2.me/submissions/c12b7c47-3216-42fa-9337-02a1afb9bacb) | 1 | 0 |
 | [@quietlantern-001](https://prove2.me/submissions/f579ce3a-a554-446a-a2b7-74af86fe5e66) | 4 | 0 |
 | [@sakusakushiitake](https://prove2.me/submissions/1fe114bb-cd30-4a81-9850-bf8a498ff9ae) | 2 | 0 |
@@ -118,9 +118,9 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@vincentmele](https://prove2.me/submissions/a54321b7-67ea-43b0-97a8-db9d439156be) | 116 | 28 |
 | [@Yasufumi Nakata](https://prove2.me/submissions/775eb8bb-5fdd-47e6-975c-717ad0645aa2) | 1 | 1 |
 | [@もち](https://prove2.me/submissions/32eaf4a3-848f-47a8-8844-98bab1f96803) | 1 | 0 |
-| **Total** | **204** | **55** |
+| **Total** | **215** | **55** |
 
-The [dependency guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md) also credits Johan Mercedes, @cm_beta, @Gabewhigham, @mccorvie and @andreaskapfer. @Nickrobbins95 also proved the [two lemmas used in the ordered-crown proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns). Peter Master (@pmaster) supplied the earlier Lassalle argument with the statement by @pyaf.
+The [dependency guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md) also credits Johan Mercedes, @cm_beta, @Gabewhigham, @mccorvie and @andreaskapfer. @Nickrobbins95 also proved the [two lemmas used in the ordered-crown proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns), the [three lemmas for restricted bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#restricted-two-stamp-bases) and the [four cyclic generator lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#cyclic-generators). Peter Master (@pmaster) supplied the earlier Lassalle argument with the statement by @pyaf.
 
 [Jaaaayden](https://github.com/Jaaaayden) and the contributors listed in the [mission proof table](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#proofs-checked-against-the-mission-definitions) also provided proofs checked directly against the definitions. The table records the provenance and tool credits of each proof.
 

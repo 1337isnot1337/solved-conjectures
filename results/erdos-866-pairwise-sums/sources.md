@@ -2,6 +2,8 @@
 
 [Research note](README.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1364)
 
+The [source comparison for the logarithmic bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-866-pairwise-sums/spectral-sources.md) includes Koch’s December refinement. The comparison below concerns the earlier seven-summand reduction.
+
 ## Exact question
 
 [Choi, Erdős and Szemerédi, Acta Arithmetica 27 (1975), 37–50](https://doi.org/10.4064/aa-27-1-37-50) ask for the order of the excess over half that forces all pairwise sums of distinct integers. See [§1, especially pp. 41–42](https://www.renyi.hu/~p_erdos/1975-39.pdf#page=5). Their six-summand argument already uses two extra summands of the opposite parity and a Sidon construction in one residue class. Their general upper bound uses an iterated intersection to obtain a cube. These are prior ideas.
