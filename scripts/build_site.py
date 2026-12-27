@@ -423,6 +423,8 @@ STATUS_LABEL_SLUGS = {
     "Metsch’s conjecture on lines blocking the planes of PG(5,q)": "metsch-plane-blockers",
     "Polyanskii’s Banach-space no-dimensional Tverberg problems": "polyanskii-banach-tverberg",
     "De Bernardi and coauthors on Banach spaces with packing and covering constant 2": "separable-packing-constant",
+    "Klee’s question on disjoint convex tilings of normed spaces": "disjoint-convex-tilings",
+    "De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces": "point-finite-hilbert-balls",
     "Mohar–Wu’s fractional Erdős–Hajnal conjecture": "fractional-erdos-hajnal",
     "Frederickson–Yepremyan’s odd-length affine equation question": "frederickson-yepremyan-odd-affine",
     "Zanello’s Gorenstein Interval Conjecture": "zanello-gorenstein-interval",
