@@ -97,6 +97,19 @@ Three independent sessions checked complementary portions of SHA-256 `31d232e2a9
 
 On 27 December 2026 a renewed search for the Hughes quadrangle lift, powers of three, odd proper extensions and Lazebnik–Wang Problem 11 again found [the prime-field result and extension question](https://aixiv.online/abs/2612.10527) and [the author's statement](https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift). I found no previous proof for the whole family in characteristic three. This is a bounded search.
 
+## Direct field checks of the ternary identities
+
+The following two scripts use the existing field arithmetic and list pairing in this directory. Run each from the same directory with ordinary Python 3.10 or later and assertions enabled. They evaluate path entries in the fields themselves. The earlier integer power tests are independent of these runs.
+
+* [Two retained digits](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/ternary_check.py), `python3 ternary_check.py`. Script SHA-256 `1886409aedde9e90f6a36a92de8b56796e2df50e26ba129e5b71bfe2799394f3`, output `030229f7fc73c4306ee275710e9915e62269267175e3f3903e1e6ebf40eb25d5`. At orders 27, 81 and 243 the first-split counts were 8, 36 and 112. Each of the two block checks applied in 0, 1 and 6 cases respectively.
+* [More than two retained digits](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/all_three_check.py), `python3 all_three_check.py`. Script SHA-256 `a5b1873839b58b9aaf9ee9e29e813af63a6a399e2de00c6c7e307b16b97820fe`, output `c5095f9147df4264bf2b59c2b617e8605d150c9abd0745af08335c89b0123fc6`. Over the fields of orders 243 and 729 the runs checked 97 initial splits, 5 disjoint and 16 partially overlapping forced point cases, 30 forced direction cases and 5 pairs of adjacent-digit choices. These are checks of the formulas, including some masks outside the degree bound for an actual graph. They are not searches through functions.
+
+## Intervening digits in higher characteristics
+
+The [final run argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/maximal.md) applies to every proper extension of characteristic at least five. In any output rotation with a large top digit, the last run in the largest point exponent has to contain a digit strictly between $`(p-1)/2`$ and $`p-1`$. This allows an arbitrary earlier part of the power and arbitrary direction coefficients. In particular the point powers cannot all be made of small or maximal digits.
+
+Three independent sessions checked complementary portions of SHA-256 `f188afd8e2c3d960a17d1a383d7573fdfff5b5997eceb60748629fbb8e48ee65`. The first checked the block and moment reductions through (7), including the two endpoint corrections and the gap formula. The second checked Sections 3 and 5 under those inputs, including singleton selections, the parity restriction and the small primes. The third checked the shifted sum of products, the new borrow matrix, the endpoint cancellation and the two-place exception with a radix of $`p^2`$ in Section 4. None reported a gap. The proof uses no finite test.
+
 None of these results settles the unrestricted lift question, the broader existence problem of Lazebnik and Wang, or the asymptotic lower bound for a single forbidden even cycle. The arguments use field operations and elementary path counts. The cyclic maximum proof uses a finite calculation on exponents. The earlier proofs are independent of their numerical checks.
 
 The arguments in this directory were developed by OpenAI Codex with Cinna Davis in the research campaign of 27 December 2026.
