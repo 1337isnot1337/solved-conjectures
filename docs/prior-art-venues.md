@@ -45,9 +45,10 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 
 **Kiwi** (`aadrianvv/kiwi-math-slopdrop`).
 
-- Clone the repository and search the full text for the source's arXiv number, the problem number and the proposers' surnames. The file `catalog.tsv` lists titles, sources and scopes. GitHub code search returns only part of its files.
+- Clone the repository with its full history and search the full text at the tip of every branch, not only `main`, for the source's arXiv number, the problem number and the proposers' surnames. Search the files that later commits deleted as well (`git log --all --diff-filter=D --name-only`). GitHub code search returns only part of the files.
+- The default catalogue `catalog.tsv` on `main` lists titles, sources and scopes, but it is not complete. It misses a [proof for Problem 6.19 of Hayman and Lingham](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md), which is only on the branch `opus-research`.
 - Date by GitHub's push records, `gh api repos/aadrianvv/kiwi-math-slopdrop/activity`. An entry can have an earlier draft under another number.
-- Earlier resolutions found here: Problems 7.48, 7.53 and 8.19 of Hayman and Lingham (R429, S0156 and R264).
+- Earlier resolutions found here: Problems 7.48, 7.53, 8.19 and 6.19 of Hayman and Lingham (R429, S0156, R264 and the proof above).
 
 **Lee Marshall's `ai-math-results`.**
 
@@ -70,6 +71,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - `rjwalters/lean-genius` (Erdős 85 Lean development)
 - `rainwangphy/aftd-platform` (AFTD Lean results, with a blog of announcements)
 - `shalunov/math` (planar graphs of bounded degree in one bounded-degree graph; its `invariants-and-universality/Source/index-problems.tex` lists many answered questions on universality and set theory)
+- `Pengbinghui/pipeline-math` (Problems 4, 20, 27 and 30c of Cahen–Fontana–Frisch–Glaz on commutative rings, Erdős 477 and 1038 and several COLT problems, with papers and some Lean). `gh api -X GET search/issues` with the topic found it when arXiv, DataCite and web searches did not.
 - `munimtechnologies/shifted-lonely-runner` and `NOELOO6/wild-number` (later results that credit earlier ones)
 
 **Other AI result collections, through GitHub code search.** Search the source's arXiv number with `gh search code "<arXiv number>"`. This reads file contents, so it finds repositories that title and abstract searches miss. Earlier resolution found here: `kolinhuang0427/open-math-results` (Petyuk's conjecture on de Bruijn graphs, `targets/petyuk-2210.14762-conj1`). Its `targets/` folders are named by author and arXiv number and include audits with literature notes.
@@ -92,6 +94,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
   - Garzón–Madrid (Steinerberger's one-sided delay conjecture)
   - Jin–Li–Hara–Chen (Han–Sabag–Kostina–Hassibi)
   - Salazar (Wang–Yang)
+  - Adam–Chabert, a 2023 Springer chapter that answers Problem 17 of Cahen–Fontana–Frisch–Glaz in the last sentence of its abstract. Crossref has no abstract for it, but `ideas.repec.org` does.
 
 ## Other venues to check
 

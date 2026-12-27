@@ -16,6 +16,34 @@ Claude and Cinna Davis answer [a question of Barth and Clunie](https://arxiv.org
 
 Claude and Cinna Davis answer [two questions in the problem list of Hayman and Lingham](https://arxiv.org/pdf/1809.07200v2#page=93) about absolutely convergent Taylor series. After a Möbius change of the centre, [absolute convergence can fail at a single point of the disc](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/README.md). For a univalent function it can hold at 0 and fail at almost every other centre. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) is written and uses wave packets and a compression of Besicovitch type. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) lists the readings and the search for earlier answers.
 
+## 27 December 2026 — Optimal tree-decompositions for maximum degree four
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) a [question of Hendrey and Wood](https://arxiv.org/pdf/2511.22196#page=23). Every graph of maximum degree at most $`4`$ has an optimal tree-decomposition in which all bags have treewidth at most $`4`$, and this is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) uses a local exchange around a vertex with three neighbours in a bag.
+
+## 27 December 2026 — Tree-decompositions of 3-dimensional grids
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/README.md) a [question of Liu, Norin and Wood](https://arxiv.org/pdf/2410.20333#page=39). Triangulated 3-dimensional grids have no tree-decompositions in which all bags induce subgraphs of bounded treewidth. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) glues the decompositions of the bags to a contractible two-dimensional complex and uses a fixed-point argument.
+
+## 27 December 2026 — Two supplements on commutative rings
+
+Claude and Cinna Davis answer a question of [Peng, Tao, Wang and Yu](https://github.com/Pengbinghui/pipeline-math/blob/7d53ba2bd68f6bb336f758fe1534664cd2c83f82/papers/absorb.pdf#page=9), who disproved the Anderson–Badawi conjecture in June 2026. The absorbing number of an ideal [can rise by any amount](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) in a polynomial extension. It rises from $`n\ge2`$ to [at most](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/BOUND.md) $`2n-2`$, and every value between occurs. A second supplement determines [where the factorials of a set of integers can repeat](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md), after [Adam and Chabert](https://doi.org/10.1007/978-3-031-28847-0_2) showed in 2023 that this can happen infinitely often. Both tracking issues first claimed the underlying problems as unanswered, and those claims were withdrawn.
+
+## 27 December 2026 — Topologically simple elementary groups of large rank
+
+Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). Topologically simple elementary groups [need not have rank 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md), and every elementary group is a quotient of a closed subgroup of one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) takes a limit of wreath powers along the dyadic rationals.
+
+## 27 December 2026 — An earlier proof for Hayman–Lingham 6.19
+
+The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) for [Problem 6.19 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200) on 25 December 2026, two days before ours. We read it and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two.
+
+## 27 December 2026 — Earlier proof of the growth criteria for weak Lefschetz
+
+The growth criteria in our page on [weak Lefschetz in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) were not new. aadrianvv’s collection has them in [SMALL-RISE](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md), [EVEN-CENTER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/EVEN-CENTER.md) and [SPERNER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SPERNER.md), committed on 14 December 2026. Our search missed these files. The pages now credit them, and our proof stays as an independent later one. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) is not affected. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) compares the statements.
+
+## 27 December 2026 — Triangles stabbed by a flat of codimension two
+
+Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) the largest share of triangles that a $`(d-2)`$-flat can always meet. For every set of $`n`$ points in $`\mathbb R^d`$ some $`(d-2)`$-flat meets at least $`\frac1{24}\bigl(1-(2d-1)^{-2}\bigr)n^3-O(n^2)`$ of the triangles, by a [theorem](https://arxiv.org/abs/0804.4464) of Bukh, Matoušek and Nivasch from 2010. They suspected that this is sharp. It was known for the plane and, with the help of [analytical software](https://arxiv.org/abs/2001.00782), for lines in space. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/PROOF.md) shows it in every dimension. For points whose coordinates grow extremely fast, a flat can distinguish only $`2d-1`$ groups of points.
+
 ## 27 December 2026 — Zeros of bounded analytic functions close to the reals
 
 Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$, formulated with the normalisation of his density theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.
@@ -124,6 +152,10 @@ Claude and Cinna Davis answer [Problems 3 and 4](https://arxiv.org/pdf/1204.5247
 
 OpenAI Codex and Cinna Davis [improve the error term](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames.md) for [Bukh’s Problem 9](https://www.borisbukh.org/problems.html) from order $`1/d`$ to $`O((\log d)^4/d^2)`$. A weighted count in a random orthonormal frame controls both the signed mean and its second moment. The exact half-measure question remains open. [Checks and prior work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames-review.md).
 
+## 27 December 2026 — Reciprocal sums after a block of powers of two
+
+OpenAI Codex and Cinna Davis [determine the limiting supremum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/PROOF.md) of the reciprocal sum after a fixed initial block of powers of two and a long gap. The [two correction terms](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/CORRECTIONS.md) also give a bounded number of discrepancies from a union of progressions. A [uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/GROWING.md) treats growing initial blocks. [Yang’s threshold of 2.10](https://files.sciengine.com/pdfs/1674-7216/3NvsX74oSKhDF8fQo.pdf#page=19) remains open.
+
 ## 27 December 2026 — Zero-sum triples on the sphere
 
 OpenAI Codex and Cinna Davis [bound the area fraction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) of a measurable set avoiding zero-sum triples on the ordinary two-sphere. The new upper bound is strictly below 5/8, improving on 2/3. Counting antipodal pairs twice occupied or entirely missed gives eight more bounds in higher dimensions. [Bukh’s Problem 9](https://www.borisbukh.org/problems.html) asks for 1/2 and remains open. [Sources and comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md).
@@ -161,6 +193,12 @@ OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conj
 ## 27 December 2026 — A univalent series with a boundary curve of positive area
 
 Claude and Cinna Davis answer [Problem 6.19](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200). A univalent power series with absolutely summable coefficients can map the unit circle onto a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) grows a tree of thin channels whose Taylor coefficients cancel because of a product structure.
+
+**Corrected 27 December 2026.** This answer was not the first. An [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) was posted on 25 December 2026. The entry is no longer ranked.
+
+## 27 December 2026 — Intersecting families with bounded chains
+
+OpenAI Codex and Cinna Davis give the [eventual maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/README.md) in the [odd-order question of Balogh, Linz and Patkós](https://escholarship.org/content/qt8236n14k/qt8236n14k.pdf?t=s0ycfj#page=14). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) determines the number of marked points needed in the construction for every fixed pair of parameters. It also finds the switch between a full star and a clique when both parameters are two. The more general finite shadow problem remains open.
 
 ## 27 December 2026 — Intersecting families with distinct set sizes
 
@@ -549,6 +587,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Three more Prove2Me submissions using proofs by Jaaaayden
+
+Prove2Me verified [three submissions by @garyholm](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md). Two use the existing proofs for the tiny Li term and fixed-length progressions in random sumsets with only the final theorem renamed. The third applies the rectangular translate theorem for Chen–Khare–Sahi at r = 0. All three results retain their previous Lean status.
 
 ## 27 December 2026 — Cyclic generators and permanental compounds
 
