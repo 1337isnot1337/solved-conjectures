@@ -10,7 +10,8 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          SuffixPowers SuffixObstruction SuffixGrowth SuffixLower SuffixCode SuffixScale SuffixBounds
          StarDefs StarAvoid StarRoutes StarRows StarCounts StarPack StarThin StarEmbed
          StarPathCount StarOrder StarTrimming StarHost StarTransfer StarConstruct StarUpper
-         StarBlocks StarMaxima StarLocal StarWalk StarSteiner StarStability
+         StarBlocks StarMaxima StarGreedy StarGreedySuffix
+         StarLocal StarWalk StarSteiner StarStability
          StarCliques StarCliquePacking StarCycle StarCliqueDefect StarTriple
          StarConvex StarPointwise StarNeighborhood StarRounding StarResidual StarResidue
          StarPuncture StarDeletion StarStrict StarRigid StarRigidLink StarVariable
@@ -39,6 +40,7 @@ lean -j1 -M2950 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
 import StarMaxima
+import StarGreedySuffix
 import StarRigidity
 import StarFortyEight
 import StarRoundedExamples
@@ -220,6 +222,57 @@ example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
       ∃ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) ∧ (¬ ∃ U, Branch E d r ∅ U) ∧
         R.card ≤ v * E.card) :=
   finite_reduction r n d room pos split
+
+-- An obstruction in the greedy order bounds every step up to its target.
+example (r n : ℕ) (d : ℕ → ℕ) (R : Finset (Fin r → Fin n)) (obs : Obstructing R d) :
+    ∃ i j : ℕ, 1 ≤ i ∧ i < j ∧ j ≤ r ∧ 1 < d i ∧
+      R.card ≤ n^(r-(j-i)) * (min n (∏ k ∈ Ico i j, d k))^(j-i) :=
+  greedy_obstruction_bound R r n d (Fintype.card_fin r) (Fintype.card_fin n).le obs
+
+example (r n : ℕ) (d : ℕ → ℕ) :
+    relationMaximum r n d ≤ ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      (Ioc i r).sup fun j => n^(r-(j-i)) * (∏ k ∈ Ico i j, d k)^(j-i) :=
+  greedy_relation_maximum r n d
+
+example {A : Type*} [DecidableEq A] [Fintype A] (E : Finset (Finset A))
+    (r n : ℕ) (d : ℕ → ℕ) (size : Fintype.card A ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (uniform : ∀ e ∈ E, e.card = r) (free : ¬ ∃ U, Branch E d r ∅ U) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    ∃ i j : ℕ, 1 ≤ i ∧ i < j ∧ j ≤ r ∧ 1 < d i ∧
+      E.card ≤ u * (n^(r-(j-i)) * (min n (∏ k ∈ Ico i j, d k))^(j-i)) :=
+  greedy_star_bound E r n d size pos split uniform free
+
+-- Only the last degree has to be maximal. All suffix products may exceed n.
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (last : ∀ k ∈ Ico 1 r, d k ≤ d (r-1)) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let f := ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      n^i * (min n (∏ k ∈ Ico i r, d k))^(r-i)
+    starMaximum r n d ≤ u * relationMaximum r n d ∧
+      relationMaximum r n d ≤ f ∧ f ≤ (4*r)^r * starMaximum r n d :=
+  greedy_suffix_bounds room pos split last
+
+example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
+    (pos : ∀ k ∈ Ico 1 r, 0 < d k) (split : ∃ i ∈ Ico 1 r, 1 < d i)
+    (mono : MonotoneOn d (Set.Ico 1 r)) (fit : (∏ k ∈ Ico 1 r, d k) ≤ n) :
+    let f := ((Ico 1 r).filter fun i => 1 < d i).sup fun i =>
+      n^i * (∏ k ∈ Ico i r, d k)^(r-i)
+    relationMaximum r n d ≤ f ∧ f ≤ (4*r)^r * starMaximum r n d := by
+  have h := (greedy_suffix_bounds room pos split (lastDegreeMaximal_of_monotone mono)).2
+  rw [suffixMaximum_of_fits pos fit] at h
+  exact h
+
+-- In (2,2,1,1,1,2) the first two degrees have greater product than the last two.
+def greedyDegrees (i : ℕ) : ℕ := if i ≤ 2 ∨ i = 6 then 2 else 1
+
+example : (∏ k ∈ Ico 5 7, greedyDegrees k) < (∏ k ∈ Ico 1 3, greedyDegrees k) ∧
+    relationMaximum 7 16 greedyDegrees ≤ 33554432 := by
+  have h := greedy_suffix_bounds (r := 7) (n := 16) (d := greedyDegrees)
+    (by decide) (by decide +kernel) (by decide +kernel)
+    (by unfold LastDegreeMaximal; decide +kernel)
+  exact ⟨by decide +kernel, h.2.1.trans (by unfold suffixMaximum; decide +kernel)⟩
 
 -- Equation (2) on the finite maxima, with the factors expanded.
 example (r n : ℕ) (d : ℕ → ℕ) (room : r ≤ n)
@@ -779,6 +832,10 @@ run_cmd do
       ``Stars.conditionalSupport_le, ``Stars.obstructing_iff,
       ``Stars.starMaximum_isGreatest, ``Stars.relationMaximum_isGreatest,
       ``Stars.maxima_reduction, ``Stars.maxima_nonempty,
+      ``Stars.greedy_obstruction_bound, ``Stars.greedy_star_bound, ``Stars.greedy_relation_maximum,
+      ``Stars.lastDegreeMaximal_of_monotone, ``Stars.greedy_interval_le_suffix,
+      ``Stars.greedy_suffix_relation, ``Stars.suffix_maximum_lower, ``Stars.greedy_suffix_bounds,
+      ``Stars.suffixMaximum_of_fits,
       ``Stars.linkMaximum_isGreatest, ``Stars.linkMaximum_bound, ``Stars.linkMaximum_le,
       ``Stars.polynomial_maximum_lower, ``Stars.plane_maximum,
       ``Stars.subset_linkBlock, ``Stars.subset_linkBlock_of_edge, ``Stars.ShortLinks.block_card_le,
