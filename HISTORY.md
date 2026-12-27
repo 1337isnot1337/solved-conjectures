@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Fractional chromatic number and polynomial χ-boundedness
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) that a χ-bounded hereditary class can have fractional chromatic number at most $`\omega(G)^3`$ without being polynomially χ-bounded. They also find a class that is not χ-bounded although its fractional chromatic number is at most 4 and its triangle-free graphs are 4-colorable. This answers both questions of Tung Nguyen in [Problem 16 of the 2026 Barbados Graph Theory Workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf) in the negative. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/PROOF.md) applies the construction of [Briański, Davies and Walczak](https://arxiv.org/abs/2201.08814) to a digraph built from Borsuk graphs.
+
 ## 27 December 2026 — Shattered matchings in maximal intersecting families
 
 Claude and Cinna Davis answer [Problem 15 of Frankl and Pach](https://arxiv.org/pdf/2005.04880v1#page=10) asymptotically. The largest matching that every maximal intersecting family on $`n`$ points must shatter has size [(1/3 + o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md). For disjoint sets of $`r`$ points the size is $`(1/(2r-1)+o(1))n`$.

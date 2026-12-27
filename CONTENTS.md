@@ -1201,6 +1201,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | [Problem 35.3](https://dimag.ibs.re.kr/home/cook/wp-content/uploads/sites/14/2026/09/Open_Problems_Matrix_IBS_2023-tinyupdate2026.pdf#page=26) has a negative answer. A class of locally finite graphs with at most exponentially many balls of radius $`r`$ always has a countable universal graph of finite maximum degree, even for induced subgraphs. If a growth function exceeds every exponential infinitely often, some class of graphs of maximum degree 3 within that bound has none. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) |
 
+## Fractional chromatic number and polynomial χ-boundedness
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Nguyen on fractional chromatic number and polynomial χ-boundedness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) | Both questions in [Problem 16 of the 2026 Barbados workshop](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf) have a negative answer. There is a χ-bounded hereditary class with fractional chromatic number at most $`\omega(G)^3`$ that is not polynomially χ-bounded. There is also a hereditary class with $`\omega\le3`$, fractional chromatic number at most 4 and 4-colorable triangle-free members whose chromatic number is unbounded. The construction builds on [Briański, Davies and Walczak](https://arxiv.org/abs/2201.08814). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/REVIEW.md) |
+
 ## Subgraphs of large girth and large fractional chromatic number
 
 | Result | Scope | Lean status | Evidence |
