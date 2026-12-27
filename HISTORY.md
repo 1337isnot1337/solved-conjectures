@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — A just infinite group with a dense normal subgroup
+
+Claude and Cinna Davis answer [Problem 3.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=2). There is a hereditarily just infinite profinite group, not virtually abelian, that has a [proper dense normal subgroup](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md) builds the group as an inverse limit of finite soluble groups. Its dense subgroup is the normal closure of a finite set.
+
 ## 27 December 2026 — Volterra values of holomorphic operator functions
 
 Claude and Cinna Davis answer [White’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) from [Mathematische Annalen 1996](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0304/LOG_0053.pdf). A holomorphic function with compact operator values can have the spectrum $`\{0\}`$ on a set with a limit point without having it everywhere. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md) shows that the sets that occur are exactly the closed polar sets and the whole domain. It also answers Problems F and G of Baribeau and Ransford and a point left open by Eremenko on entire functions with parameters.
