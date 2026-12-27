@@ -32,6 +32,18 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
 
+## Constantinescu’s question on the stability of hyperbolic sewings
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Becker’s question on Schwarzian and pre-Schwarzian convergence
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Campbell’s question on primitives of univalent functions
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
