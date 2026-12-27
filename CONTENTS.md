@@ -879,6 +879,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | For every infinite abelian group $`G`$ and $`h\ge2`$, the typical order after one deletion is $`S_G(h)=2h-1`$. For every translatable semigroup $`T`$, $`2h-2\le S_T(h)\le2h-1`$ with the upper value attained at two and three. This answers the [asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9) uniformly. For finite deletions we compare typical and maximal orders, determine growth in both parameters separately and disprove universal strict inequality. We characterize regular deletions in monoids finitely generated modulo their units and detect translatability by comparing the growth rates in unbounded exponent. | Partial | [Reduction and lifts](results/grekos-group-orders/uniform.md) · [Prime-field construction](results/grekos-group-orders/sharp.md) · [Symmetric bases](results/grekos-group-orders/proof.md) · [Finite deletions](results/grekos-group-orders/sets.md) · [Bounded exponent](results/grekos-group-orders/bounded.md) · [Faces](results/grekos-group-orders/faces.md) · [Boundary construction](results/grekos-group-orders/boundary.md) · [Review](results/grekos-group-orders/REVIEW.md) · [Lean scope](results/grekos-group-orders/FORMALIZATION.md) |
 
+## Partitions of polynomial J-sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Partitions of polynomial J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/README.md) | [Goswami, Luperi Baglini and Patra, Question 17](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=10) and [Zhang, Question 5.10](https://arxiv.org/pdf/2501.11334#page=16). A polynomial J-set splits into two ordinary J-sets that both fail the polynomial condition. Disjoint and almost disjoint families can be chosen in the countable case. Both assertions fail in general. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/PROOF.md) · [Splitting](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/SPLITTING.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/AUDIT.md) |
+
 ## Images in dense sets and J-sets
 
 | Result | Scope | Lean status | Evidence |
