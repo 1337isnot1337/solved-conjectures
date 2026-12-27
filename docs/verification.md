@@ -1,5 +1,9 @@
 # Verification
 
+## Aljohani–Bamberg–Cameron on forbidden single-point intersections
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/one-intersection-cocliques/check_exact.py`. It needs only the standard library and takes under a second. It checks the eigenvalues for $`4\le k\le80`$, the quadratic averages with random weights, and the excluded case $`k=3`$ by exhaustion.
+
 ## Huang–Kitaev–Pyatkin’s de Bruijn graph question
 
 Run `python3 -I -B results/simplified-de-bruijn/verify.py` with Python 3 and its standard library. It takes less than a second. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/verify.py) checks the orientation used for words of length at least four on 16 small graphs. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/PROOF.md) covers all lengths and alphabets and does not depend on this check.

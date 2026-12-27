@@ -473,6 +473,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | For sets of size $`\lfloor(\log n)^2\rfloor`$, a family on $`n`$ points can exceed every fixed power of $`n`$ without three distinct members having equal pairwise intersection sizes. The paper gives a quantitative bound for other set sizes as well. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/REVIEW.md) · [Lean scope](results/erdos-szemeredi-weak-delta-systems/FORMALIZATION.md) |
 
+## Families with a forbidden intersection size
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Aljohani–Bamberg–Cameron on forbidden single-point intersections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) | For $`k\ge4`$ and $`n=k^2-k+1`$, the largest families of $`k`$-subsets of an $`n`$-set with no two members meeting in exactly one element are exactly the families of all $`k`$-sets containing two fixed elements. The graph joining sets that meet in one element has chromatic number at least $`n+1`$. This proves [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://arxiv.org/pdf/1706.01365v2#page=16). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/check_exact.py) |
+
 ## Countable colorings and strong valency
 
 | Result | Scope | Lean status | Evidence |
