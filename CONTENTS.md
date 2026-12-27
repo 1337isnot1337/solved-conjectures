@@ -1256,6 +1256,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Gerbner–Tompkins–Zhou on expansions with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) | [Conjecture 4.4](https://arxiv.org/pdf/2410.07455#page=11) is true for every uniformity $`r\ge3`$. It gives the asymptotic Turán number of the expansion of a graph with chromatic number above $`r`$ together with $`s+1`$ disjoint edges, for large fixed $`s`$. The same proof gives upper and lower bounds for every such graph, without the hypothesis on two colour classes. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) |
 
+## Size thresholds for intersecting shadows
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | [Problem 7.4](https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20). Finite formulas give the least constant at each width and the least one for all widths at once. The sharp constant can be nonintegral. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/REVIEW.md) |
+
 ## Full stars with a bounded matching number
 
 | Result | Scope | Lean status | Evidence |

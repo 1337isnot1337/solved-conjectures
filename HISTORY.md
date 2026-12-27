@@ -368,6 +368,10 @@ OpenAI Codex and Cinna Davis prove [Chen, Liu, Qi and Yang’s Conjecture 7.1](h
 
 Gemini 4 Neon, Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) [Conjecture 4.4 of Gerbner, Tompkins and Zhou](https://arxiv.org/pdf/2410.07455#page=11). It gives the asymptotic number of hyperedges when both the expansion of a graph $`G`$ with $`\chi(G) \gt r`$ and $`s+1`$ disjoint edges are forbidden, for large fixed $`s`$. Cliques were known. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) also bounds the answer from both sides for every graph with $`\chi(G) \gt r`$.
 
+## 27 December 2026 — Size thresholds for intersecting shadows
+
+OpenAI Codex and Cinna Davis determine the [least constant](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) in [Frankl and Katona’s Problem 7.4](https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20). When the size bound grows with the ground set, the [formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/PROOF.md) depends only on the width, the required intersection and the depth of the shadow. In one example a single seven-set combined with 2,996 eight-sets gives the sharp coefficient $`3007+1/35`$.
+
 ## 27 December 2026 — Full stars with bounded matching number
 
 OpenAI Codex and Cinna Davis give an [exact formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) for [Chen, Liu, Qi and Yang’s full-star problem](https://arxiv.org/pdf/2511.17000v1#page=14). Each vertex link must avoid a fixed clique and the triple system has a bounded matching number. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) computes the linear term, recovers affine planes at equality for two families of parameters and reduces the three-leaf case to two parity constants.
