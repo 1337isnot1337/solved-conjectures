@@ -67,6 +67,12 @@ The [simultaneous restriction](https://github.com/1337isnot1337/solved-conjectur
 
 The [direct checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/dual_check.py) at SHA-256 `60c62ddf7dec5c24b1f8f9d882c2a3d57e3fedcb528b8f4a5dc12dbdb148a274` evaluated the path sums for 396 leading powers in 19 fields of orders 7, 9, 11, 13, 17, 19, 23, 25, 27, 29, 31, 37, 41, 43, 47, 49, 81, 121 and 169. The smallest split agreed with the binomial formula in every case. For each of the 17 powers where it vanished, a larger split supplied a nonzero moment. Six further mixed identities in characteristic three agreed with the formula in the leading digit theorem. The checker imports the field arithmetic from [the earlier point and line path check](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/odd_check.py).
 
+## Two proper extensions without degree assumptions
+
+The [argument at orders 9 and 27](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/small.md) handles arbitrary functions of the two indicated coordinates. For comparison, Beierle and Beyne, [A degree bound for planar functions](https://arxiv.org/abs/2407.04570v2), [Combinatorial Theory 5(3), 17 (2025)](https://doi.org/10.5070/C65365565), bound the increase of degree under composition. Here the short character argument supplies the particular degree bounds needed over these two fields without claiming priority for classification or degree results on planar functions.
+
+One session checked SHA-256 `db739ef77d7892f3a41adfc5a15076257868ee8a19b87a87a3d8e502538a9054` through the constancy of the residue on frequencies, including the restriction to the hyperplane and the reduced polynomial degree there. Another checked inversion, the finite differences and the deduction for alternating paths, assuming those residue properties and the leading digit theorem. Neither reported a gap.
+
 None of these results settles the unrestricted lift question, the broader existence problem of Lazebnik and Wang, or the asymptotic lower bound for a single forbidden even cycle. The arguments use field operations and elementary path counts. They do not depend on the finite examples.
 
 The arguments in this directory were developed by OpenAI Codex with Cinna Davis in the research campaign of 27 December 2026.
