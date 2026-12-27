@@ -1,5 +1,11 @@
 # History
 
+## 27 December 2026 — Three problems on uncountable graphs
+
+Claude and Cinna Davis answer three questions from [D. T. Soukup’s list of open problems on uncountable graphs](https://danieltsoukup.github.io/academic/norwich_handout.pdf) of 2015. [Problem 10.1](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=4), due to L. Soukup, asks whether for every non-bipartite graph $`H`$ without an infinite clique there are graphs of arbitrarily large girth with no homomorphism to $`H`$. There are such graphs of girth 6, but [one countable $`H`$](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/README.md) receives a homomorphism from every graph of girth at least 7. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/PROOF.md) covers graphs of every cardinality.
+
+[Problems 4.2 and 4.3](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=2) concern common subgraphs of uncountable chromatic number. [One graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) on $`\omega_1`$, made from a Countryman line, answers both in ZFC. The graph, its complement and their product have chromatic number $`\omega_1`$, but the graph and its complement have no common subgraph of uncountable chromatic number. Neither [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/PROOF.md) has a Lean verification here.
+
 ## 27 December 2026 — Topologically simple elementary groups of large rank
 
 Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). Topologically simple elementary groups [need not have rank 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md), and every elementary group is a quotient of a closed subgroup of one. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) takes a limit of wreath powers along the dyadic rationals.

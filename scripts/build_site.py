@@ -786,6 +786,8 @@ STATUS_LABEL_SLUGS = {
     "Gishboliner–Huang–Liu on positive homomorphism thresholds": "homomorphism-threshold-positivity",
     "Krill’s problem on minors and the κ-Erdős–Pósa property": "krill-minor-class-erdos-posa",
     "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
+    "Soukup’s problem on girth and homomorphisms": "girth-clique-free-targets",
+    "Soukup’s problems on common uncountably chromatic subgraphs": "common-uncountable-chromatic-subgraphs",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
     "Balan–Jiang factorization constant": "balan-jiang-factorization",
     "Sharp GTZ bound for six equal-norm rows": "gtz-real-submatrices",
