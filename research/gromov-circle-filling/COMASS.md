@@ -25,7 +25,7 @@ Indeed a complex value represents the two real row entries of a contraction from
 The hemispherical profiles are $`f_0=\arcsin x_0`$ with $`x_0(t)=a\cos(t-\beta)`$ and $`0\le a\le1`$. Let $`h`$ be the supremum-norm distance of $`f`$ to this family. For every fixed $`0\lt r\lt\pi/2`$, uniformly on $`\|f\|_\infty\le\pi/2-r`$ and for sufficiently small $`h>0`$, we have
 
 ```math
- -C_r h^2\log(1/h)\ \le\ N(f)-1\
+ -C_r h^2\log(1/h)\ \le\ N(f)-1
  \le\ C_r h^2\log^2(1/h). \qquad (1)
 ```
 

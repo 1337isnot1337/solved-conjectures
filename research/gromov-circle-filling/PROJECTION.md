@@ -16,7 +16,7 @@ Write $`H`$ for the closed upper unit hemisphere, $`\Gamma`$ for its equator, an
 Suppose $`T`$ agrees with $`S`$ on the part of $`H`$ with $`z\lt c`$, for $`0\le c\lt 1`$. Agreement means equality of the current restrictions to that Borel set. In particular $`c=0`$ requires no agreement. Then
 
 ```math
- M_{\mathrm{ir}}(T)\ \ge\
+ M_{\mathrm{ir}}(T)\ \ge
  2\pi\left[1-\int_c^1(1-z^2)
    \min\left\{\frac14,\frac{k^2h^2}{z^2}\right\}\,dz\right]. \qquad (1)
 ```
@@ -165,7 +165,7 @@ Remove the common collar by subtracting its oriented integration current from bo
 We have $`p_\# T'=S'`$. Indeed their difference is a two-cycle in a closed hemisphere, hence zero by the constancy theorem in a plane chart, or after stereographic projection of the closed hemisphere into the plane. By the area formula with absolute multiplicities, (7) implies
 
 ```math
- M_{\mathrm{ir}}(T')\ \ge\
+ M_{\mathrm{ir}}(T')\ \ge
  \int_H \omega(z)\,d\|p_\# T'\|
  =2\pi\int_c^1\omega(z)\,dz .
 ```
