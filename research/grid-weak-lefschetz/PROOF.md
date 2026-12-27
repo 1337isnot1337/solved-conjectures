@@ -32,10 +32,12 @@ B(x+1)-B(x)=x_+,\qquad B(x+1)=\sum_{l=1}^{x}l\quad(x\ge0).
 
 For $`j\lt d`$ we have $`A_j=R_j`$ and $`c_j=B(j+2)`$. The sum of these $`c_j`$ is $`\binom{d+2}3`$.
 
-Let $`j=d+\beta-1`$ with $`1\le\beta\le q`$. Let $`P`$ be the point dual to $`\ell`$ and $`\overline X`$ the projection of $`X`$ from $`P`$ to a plane. As $`P`$ is general, the images of the $`\lambda_i`$ and $`\mu_j`$ are $`a+b`$ distinct lines, and the $`ab`$ points of $`\overline X`$ are distinct. Let $`F`$ and $`G`$ be the products of the equations of the first $`a`$ and the last $`b`$ lines. Then $`\overline X`$ is the complete intersection $`F=G=0`$. By Macaulay duality [[FM, Lemma 4.1]](https://arxiv.org/pdf/2406.09571#page=5)
+Let $`j=d+\beta-1`$ with $`1\le\beta\le q`$. Let $`P`$ be the point dual to $`\ell`$ and $`\overline X`$ the projection of $`X`$ from $`P`$ to a plane. As $`P`$ is general, the images of the $`\lambda_i`$ and $`\mu_j`$ are $`a+b`$ distinct lines, and the $`ab`$ points of $`\overline X`$ are distinct. Let $`F`$ and $`G`$ be the products of the equations of the first $`a`$ and the last $`b`$ lines. Then $`\overline X`$ is the complete intersection $`F=G=0`$. The algebra $`A/\ell A`$ is the quotient of a polynomial ring in three variables by the $`d`$-th powers of the linear forms dual to the points of $`\overline X`$. By Macaulay duality its part of degree $`d+\beta-1`$ has the dimension of the space of forms of this degree that vanish to order $`(d+\beta-1)-d+1=\beta`$ at the points of $`\overline X`$. Powers of a complete intersection have no embedded primes, so these forms are the elements of $`(F,G)^\beta`$:
 ```math
 c_{d+\beta-1}=\dim[(F,G)^\beta]_{d+\beta-1}.
 ```
+This is [[FM, Lemma 4.1(a)]](https://arxiv.org/pdf/2406.09571#page=5), where the printed exponent $`t`$ should be $`t+1`$, as in its proof.
+
 The ideal $`(F,G)^\beta`$ has the generators $`F^{\beta-i}G^i`$, $`0\le i\le\beta`$. Its syzygies are free on the $`\beta`$ relations between consecutive generators, in the degrees $`a(\beta-i)+b(i+1)`$ with $`0\le i\le\beta-1`$. Put $`m=q-\beta`$. Then $`d+\beta-1=a\beta+s_m-1`$, and
 ```math
 c_{d+\beta-1}=\sum_{i=0}^{\beta}B(s_m+1-\delta i)-\sum_{i=1}^{\beta}B(s_{m-1}-\delta i),\qquad s_{-1}=r+1-a\le0 .

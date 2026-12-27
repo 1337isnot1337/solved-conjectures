@@ -15,7 +15,7 @@ The source is [Favacchio and Migliore, *On the weak Lefschetz property for certa
 | Input | Use |
 | --- | --- |
 | Macaulay duality for powers of linear forms and fat points | values of the Hilbert function |
-| [Lemma 4.1](https://arxiv.org/pdf/2406.09571#page=5) of the paper, part (a) | cokernels of the multiplication maps |
+| The same duality in three variables, as in [Lemma 4.1(a)](https://arxiv.org/pdf/2406.09571#page=5) of the paper. The exponent printed there should be $`t+1`$ | cokernels of the multiplication maps |
 | Powers of a complete intersection of height two are unmixed, and their resolution | dimensions in Sections 2 and 3 |
 | [Corollary 3.5](https://arxiv.org/pdf/2406.09571#page=5) and [Theorem 6.4](https://arxiv.org/pdf/2406.09571#page=10) of the paper | only for the cases of Corollary 2 in which the property holds |
 
