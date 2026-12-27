@@ -4,6 +4,8 @@
 
 The theorem allows triangles, including one through the degree-two vertex. The [examples below](#an-example-outside-the-separating-pair-positions) have no Hamilton cycle. In every Hamilton path their unique separating pair consists of two nonconsecutive internal vertices. The [proof in Lean](GPDegreeFull.lean) covers the entire interval.
 
+The [clique extension](CLIQUE-EAR.md) replaces the degree-two vertex by an arbitrary nonempty clique, each of whose vertices has the same two outside neighbours.
+
 This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran, Di Stefano, Erskine, Haritha, Thomas and Tuite, Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25). We use their [Theorem 4.4 and Lemma 4.9](https://arxiv.org/html/2604.15909v1#S4) for the maximum and the Hamilton path orientation. The case of an arbitrary separating pair in a traceable graph remains outside this argument.
 
 The main step is to follow a path from one neighbour of the degree-two vertex until the vertices left over have capacity equal to a prescribed score. A missing score would force a particularly simple structure on those vertices. We first establish the ordering and orientation facts used to analyze that structure. [Shorter proofs](DEGREE-TWO-SHORT.md) are available for an upper interval in terms of the clique number and for the triangle-free case.

@@ -6,6 +6,56 @@ The global question remains open. Does every convex solid in three
 dimensions have supremal packing density at least $\pi/\sqrt{18}$ under
 all Euclidean isometries? The inequality permits equality.
 
+## A local bound from the principal radii
+
+For a body of constant width two, let $d$ be one minus its volume
+radius. Use probability area measure on the sphere of outer normals
+and write $r_1,r_2$ for the two principal radii in normal coordinates.
+The result at
+<https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/DEVELOPABLE.md>
+gives absolute constants $\epsilon,c>0$ such that for $0<d\le\epsilon$
+and
+
+```math
+\int_{S^2}|(r_1-1)(r_2-1)|\,d\sigma\le\epsilon
+```
+
+the double-lattice packing density is at least $(1+cd)\pi/\sqrt{18}$.
+In particular, the closer of the two radii may vary from point to
+point and only its mean absolute deviation needs to be sufficiently
+small. This comparison uses the pointwise scalar inequality and
+rank-one argument below, then applies developability in the limiting
+tangent planes. It imposes no rotational symmetry.
+
+## A constant-width body with an approximate axis of revolution
+
+For a body of constant width two write $d$ for one minus its
+volume radius. Remove the degree-one spherical harmonic from the
+support function $1+f$ by translation. The argument at
+<https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/AXIS.md>
+gives absolute $\epsilon,c>0$ such that if $0<d\le\epsilon$ and
+
+```math
+\int_{S^2}|(w\times u)\cdot\nabla f(u)|^2\,d\sigma(u)\le\epsilon d
+```
+
+for some unit vector $w$, then double-lattice packing density is
+at least $(1+cd)\pi/\sqrt{18}$. The measure is normalized surface
+area. In particular the bound holds for every body of revolution of
+constant width two with sufficiently small positive deficit. This
+includes bodies with arbitrarily fine angular variation along a
+meridian.
+
+The argument first reduces to six one-dimensional functions with
+two contributions to the gradient energy. The shift estimates below
+do not suffice pointwise for arbitrary assignments of those energies.
+Averaging those estimates over the axis directions gives a contradiction
+for every distribution of the energies with latitude. The final
+inequalities are two polynomial tests in one variable. The proof
+includes the integer weights and a rational arithmetic checker.
+Item 14 below gives a different argument using conditional extrema
+to obtain a stronger pointwise conclusion.
+
 ## Asymmetric bodies near the ball
 
 The estimate at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/RADIAL.md
@@ -90,6 +140,69 @@ six planes tangent at the oblique contacts of hexagonal close packing.
    quadruple are conditionally independent. The last section gives
    a necessary inequality on a compact abelian group. Whether that
    inequality can hold at the required gradient energy remains open.
+8. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/TRANSFER.md>
+   derives two estimates on the gradient energy in a component.
+   To shift the contacts beyond the original rotation action, one
+   conditions on the phases and on two more fields. Every summand
+   in the resulting quadratic estimate then needs at most four
+   fields in addition to the phase lists.
+9. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/ENERGY.md>
+   applies these shifts. The sum of the six mean squared gradients
+   is at most $1224/91$ in almost every component. Averaging over
+   rotations shows that the proportion of dependent components
+   must be at least $103/133$.
+10. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/SPLIT.md>
+    gives probability greater than $1/12000$ for dependence between
+    a triple forming one layer and a field from the other layer.
+    The absolute coefficients in such a frequency relation must
+    be $1,2,2,3$. These results leave open whether a limiting law
+    meeting all the conditions exists.
+11. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/SCALAR.md>
+    treats three contacts whose two envelope values are determined by
+    frequencies from the same line in three-space. In any such component
+    outside a null set, the sum of the six mean squared gradients must
+    be strictly below twelve, even with unrestricted fields at the other
+    three contacts. The result on approximate axes above allows residual
+    variation beyond the common line phases and uses an orientation
+    average instead.
+
+12. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/NIL-DRIFT.md>
+    studies a rotation about a fifth contact acting on a quartet. A
+    Fourier estimate on two-step nilsystems prevents two nontrivial
+    vertical modes from contributing at the required common frequencies.
+    In accounting for these frequencies it is important to keep track
+    of the rational linear relations among the labels.
+13. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/NIL-FIVE.md>
+    uses this estimate and the Host–Kra structure theorem. After
+    conditioning on the translation eigenfunctions of all six fields,
+    any five fields have the product of their own conditional laws.
+    The conditioning uses **all** marginal eigenfunctions. The
+    classification in item 7 need not automatically apply to a
+    relation of five frequencies.
+
+14. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/POINT.md>
+    handles scalar fields with a common projected direction at each
+    contact. Taking a conditional supremum of a one-dimensional
+    envelope gives an additional gradient estimate. A weighted
+    combination of two contact inequalities now applies at every
+    orientation. An integer calculation on four cones checks the
+    remaining inequality in the projection entries.
+15. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/RANK-ONE.md>
+    allows a different line of variation in each tangent plane.
+    Dependence of the contact values forces agreement on the
+    projection of a common ambient direction at enough contacts
+    to apply the previous estimate. Thus with positive probability
+    at least one field must have gradients spanning its whole plane.
+
+## A different periodic packing
+
+The construction at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/MIRROR.md>
+reflects alternating rows in every layer and offsets them vertically.
+It shortens four horizontal contacts for suitable bodies of constant
+width. For the obstruction to a density gain under all Euclidean
+isometries it gives a further necessary condition. The squared
+maximum spherical gradient of the support function, after removing
+the degree-one harmonic, is at most $(24+o(1))d$.
 
 ## A uniform result for rounded bodies
 
@@ -133,7 +246,10 @@ no earlier proof of the uniform statement. Sources included the author's
 publication list, arXiv, DataCite, Semantic Scholar and OpenCitations,
 the repository's prior-art venues, Omega problem records, Principia,
 Mathlib and formalization trackers. OpenAlex rate-limited the forward
-queries. Conjectures.io timed out. These are bounded searches.
+queries. Conjectures.io timed out. Queries for local packing of bodies of constant
+width near the ball using the principal radii or the Hessian of the
+support function located no matching earlier result. These searches
+are bounded.
 
 
 ## Review
@@ -200,3 +316,103 @@ assuming the four stated inputs. This check covered the additional
 frequency terms, the testing by products of eigenfunctions including
 outside phases and the final conditional bound. It found no mathematical
 blocker. The subsequent edits to the draft are editorial.
+
+The reviewer of the frequency bound checked the shift argument
+at SHA-256
+`9a03825853f85fd66df6c8341b956171cfa6c53c3c82c86da96f603c725f1b33`,
+including the conditional translation, variance terms and scalar
+specialization. The reviewer of the incidence lemma checked the
+energy bound at SHA-256
+`757d96ec33e470087b3e2f64396f18d0f56c718bae69cb3a360a4e83af53b706`,
+including the projection constants and orientation average.
+The reviewer of the limit argument checked the layer estimate
+at SHA-256
+`bac5857b2430fc76928637303a60273f89f21d8130692fa75767d4f3f42e1df1`,
+including the clipping argument and the numerical constants.
+The reviewer of the incidence lemma also checked the reflected
+rows at SHA-256
+`08d8ba5f7540fd9079501f2abe7f0a89b3c3c0d4a42f9692ca714d7d5976ea5a`,
+including the contact types, the construction and the derivative
+estimates. All four checks took the cited earlier results as given
+and found no mathematical blocker. Subsequent edits are editorial.
+
+The reviewer of the limit argument checked the three-contact proof at
+SHA-256
+`253c2bd0e4d14cf6241762391cc6d203c1b8b8c52e376e82004625f188becb83`
+and the integer checker at
+`798aca64e1178c999d257e5d82547fb9e50ae06d395b30cc477a659f334967cb`.
+The review covered the simultaneous shifts, the projections, the
+conditional bound and the coefficient algorithm and found no blocker.
+
+Two separate sessions checked the approximate-axis argument at
+SHA-256
+`4bc14e50990a4d96ef557ea3f54b6edb26f22bd902e7eec28142167fa7520cd8`.
+The reviewer of the shift estimates checked Sections 1–3, including
+the limiting rotational derivative, common conditional functions of
+latitude and the contradiction by averaging. The reviewer of the
+incidence lemma checked Sections 4–7, the geometry, the exact moment
+formulas, the supplied output and the checker at
+`3e4b1e732d1ee93e4e24de982243dedb12d0a21b25e2b2cd325805597e835ccc`
+with weights at
+`9517d3c550e09091b67e56b261e6b0d8b6040ed94d1e5e6a78cc98b982a2fb81`.
+They took the cited earlier results as given and found no mathematical
+blocker. I ran the two exact checkers. The internal reviewers inspected
+the algorithms without rerunning them. Later edits clarify the order
+of the six rows and change typesetting and review status only.
+
+For the five-field result, two separate OpenAI Codex sessions checked
+the respective drafts on 27 December 2026.
+
+* The frequency argument was checked at SHA-256
+  `1514898e5ead4ebd881f50519aa9680ca82a261bf8557ac249b388fe96ca7b77`.
+  The review covered the commutator calculation including the
+  disconnected group case, rational subspaces and the use of generic
+  rotations. It assumed the stated nilsystem inputs.
+* The projection argument was checked at SHA-256
+  `75749f5f5861982a7dd6819e0a1829b44da0b35e5d2da0b395280aa281d7d64e`.
+  The review covered Fourier summability, the seminorm reduction,
+  vertical approximation and conditioning at the fifth contact.
+  It assumed the frequency estimate, the four-field result and the
+  cited Host–Kra facts.
+
+Neither reader identified a blocker in that scope. The proofs are
+written arguments without formal verification.
+
+
+For the principal radii result, separate OpenAI Codex sessions
+checked the following steps on 27 December 2026. These were
+written mathematical checks assuming the stated earlier results.
+
+* The scalar estimate at SHA-256
+  `1365a06dcef934bdd5408bd2b58944feb70bee6320a100d771c61017d84a1aa8`
+  was checked for conditioning on the phase lists, regularity of
+  the conditional essential supremum, the one-dimensional change
+  of variables and the two resulting contact inequalities.
+* A second reader checked the mixture at
+  `bd97b0b7206c34465c7b6142cbfcb153da3ce0a2950c5247c7dc9a4bdabdedab`
+  and the reduction to integer polynomials at
+  `8ea99609b50f37b15b1f1cd7702884745cd2f74a4b4af88f0032e21f3a71fb1e`.
+  The checker was reviewed at
+  `876a2f4249491b76c166eb232fcfeaf854f1f244f9970af3210ba268aad93494`.
+  The exact tests already passed on the four original cones. I
+  then removed the unused subdivision code and strengthened the
+  numerical comparison from 100 to 97 in the displayed units.
+  The same reader checked the revised loop and the final geometric
+  argument at `795fa718fbfd4226954b3a3c13da006f1a9a2011053a625845b198aeb8f057ff`.
+* The reduction from different lines to the scalar estimate at
+  `a44b930f55bdedcc2b8cfdd8576df766b679315bc95c6d24b2a1ec5b8acc2c31`
+  was checked for ergodicity, label alignment, balanced cuts and
+  the exceptional sixth field. A later edit explicitly separates
+  the zero energy case.
+* The geometric implication at
+  `a4e2a70f103b528fa8ef5f4fd12e7ffc9cf14c0308953b6b4c6ebeeb63ac8427`
+  was checked for the Hessian limit, the distributional determinant,
+  the use of Theorem 2 at <https://arxiv.org/pdf/1405.4765#page=3>
+  and the extension from chords to parallel lines.
+
+I ran <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/point-check.py>
+at SHA-256 `f8adccfb9537fcb1625a17b5996dcb262accf7f44c992e8c928799a3bca3e420`
+with assertions enabled. The 1,092 strict integer comparisons
+and the checks of the vanishing coefficients passed. The internal
+reviews found no blocker in the steps checked. These are written
+proofs with a small exact calculation, without formal verification.

@@ -59,9 +59,6 @@ EXTRA = {
     ),
 }
 
-POINTS = tuple(1 << i for i in range(6))
-FULL = sum(POINTS)
-
 
 def mask(indices):
     return sum(1 << i for i in indices)
@@ -173,16 +170,18 @@ def check_losses(active, words, extra, engine):
         solver.pop()
 
 
-def clauses(active, words):
+def clauses(active, words, *, rank=6, greedy=False, record=None):
     """Return clauses satisfied by any obstructing relation exceeding the bound."""
+    points = tuple(1 << i for i in range(rank))
+    full = sum(points)
     a = min(active)
     A = mask(active)
 
     def interval(i, j):
         return A & ((1 << j) - (1 << i))
 
-    products = sorted({interval(i, j) for i in active for j in range(i + 1, 7)})
-    positions = {}
+    products = sorted({interval(i, j) for i in active for j in range(i + 1, rank + 1)})
+    positions = {} if record is None else record
     cnf = []
 
     def atom(*key):
@@ -212,11 +211,11 @@ def clauses(active, words):
 
     # Obstruction supplies a test for each of these coordinate orders.
     orders = 0
-    for p in permutations(POINTS):
-        if any(p[i-1] > p[i] for i in range(1, 6) if i not in active):
+    for p in permutations(points):
+        if any(p[i-1] > p[i] for i in range(1, rank) if i not in active):
             continue
         cnf.append([test(sum(p[:i]), p[j-1], interval(i, j))
-                    for i in active for j in range(i + 1, 7)])
+                    for i in active for j in range(i + 1, rank + 1)])
         orders += 1
 
     # A subword represents a multiset of factors already used for counting.
@@ -224,16 +223,16 @@ def clauses(active, words):
                    for k in range(len(w) + 1) for v in combinations(w, k)})
     cnf.append([state(0, ())])
     for w in words:
-        cnf.append([-state(FULL, tuple(sorted(w)))])
-    for S in range(FULL + 1):
+        cnf.append([-state(full, tuple(sorted(w)))])
+    for S in range(full + 1):
         k = S.bit_count()
-        for x in POINTS:
+        for x in points:
             if S & x:
                 continue
             if k >= a:
                 for t in products:
                     c = test(S, x, t)
-                    for y in POINTS:
+                    for y in points:
                         if not (S | x) & y:
                             cnf.append([-c, test(S | y, x, t)])
                     for u in products:
@@ -256,11 +255,24 @@ def clauses(active, words):
                     cnf.append([-state(S, tuple(v)), state(S | x, w)]
                                + [-test(S, x, t) for t in q])
 
+    # Choose a first test of minimum support at level a, then always
+    # append a coordinate minimizing the support given the current prefix.
+    if greedy:
+        for k in range(a, rank):
+            S, x = (1 << k) - 1, 1 << k
+            sets = (sum(z) for z in combinations(points, k)) if k == a else (S,)
+            for T in sets:
+                for y in points:
+                    if not T & y and (T, y) != (S, x):
+                        for t in products:
+                            cnf.append([-test(T, y, t), test(S, x, t)])
+        return cnf, orders
+
     # Choose labels maximizing this fixed prefix of the support bit vector.
-    vector = [(S, x, t) for i in active for S in combinations(POINTS, i)
-              for t in dict.fromkeys(interval(i, j) for j in range(6, i, -1))
-              for x in POINTS if x not in S][:64]
-    for u, v in combinations(POINTS, 2):
+    vector = [(S, x, t) for i in active for S in combinations(points, i)
+              for t in dict.fromkeys(interval(i, j) for j in range(rank, i, -1))
+              for x in points if x not in S][:64]
+    for u, v in combinations(points, 2):
         def swap(x):
             return v if x == u else u if x == v else x
 

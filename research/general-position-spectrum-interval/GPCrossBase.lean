@@ -28,17 +28,20 @@ private theorem front_mono (U : Arcs V) (r : V → ℕ) {i j : ℕ} (le : i ≤ 
 
 variable [DecidableEq V]
 
-theorem cross_separate (path : DegreePath U r p x q) (e : Admissible U t r x a b)
-    (first : NoEarlier U t (r a + reverseRank r b)) :
+/-- Every earlier edge into the opposite prefix also satisfies the
+capacity bound. Minimality therefore excludes all such edges. -/
+theorem separate_of_first (lt : r b < Fintype.card V)
+    (close : cap U (front r (r a)) + cap U (front (reverseRank r) (reverseRank r b)) + 2 ≤ t)
+    (first : ∀ ⦃c d⦄, r c ≤ r a → r b ≤ r d → U c d →
+      cap U (front r (r c)) + cap U (front (reverseRank r) (reverseRank r d)) + 2 ≤ t →
+      r a + reverseRank r b ≤ r c + reverseRank r d) :
     (∀ c ∈ front r (r a), ∀ d ∈ insert b (front (reverseRank r) (reverseRank r b)), ¬ U c d) ∧
     (∀ d ∈ front (reverseRank r) (reverseRank r b), ¬ U a d) := by
   have least {c d : V} (lc : r c ≤ r a) (rd : reverseRank r d ≤ reverseRank r b)
       (edge : U c d) : r a + reverseRank r b ≤ r c + reverseRank r d := by
-    have := e.xb
-    have := path.lt b
-    have right : r x < r d := by unfold reverseRank at rd; omega
-    exact first path ⟨lc.trans_lt e.ax, right, edge, (Nat.add_le_add_right
-      (Nat.add_le_add (front_mono U r lc) (front_mono U (reverseRank r) rd)) _).trans e.close⟩
+    have right : r b ≤ r d := by unfold reverseRank at rd; omega
+    exact first lc right edge ((Nat.add_le_add_right
+      (Nat.add_le_add (front_mono U r lc) (front_mono U (reverseRank r) rd)) _).trans close)
   constructor
   · intro c hc d hd edge
     have h := mem_front.mp hc
@@ -52,6 +55,14 @@ theorem cross_separate (path : DegreePath U r p x q) (e : Admissible U t r x a b
   have h := mem_front.mp hd
   have := least le_rfl h.le edge
   omega
+
+theorem cross_separate (path : DegreePath U r p x q) (e : Admissible U t r x a b)
+    (first : NoEarlier U t (r a + reverseRank r b)) :
+    (∀ c ∈ front r (r a), ∀ d ∈ insert b (front (reverseRank r) (reverseRank r b)), ¬ U c d) ∧
+    (∀ d ∈ front (reverseRank r) (reverseRank r b), ¬ U a d) := by
+  apply separate_of_first (path.lt b) e.close
+  exact fun _ _ lc rd edge close =>
+    first path ⟨lc.trans_lt e.ax, e.xb.trans_le rd, edge, close⟩
 
 theorem cross_full (m : MissingDegree U t) (path : DegreePath U r p x q)
     (e : Admissible U t r x a b) (first : NoEarlier U t (r a + reverseRank r b))

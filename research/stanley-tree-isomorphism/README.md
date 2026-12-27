@@ -1,9 +1,25 @@
 # Stanley’s tree-isomorphism conjecture
 
+## Arranging the components of a cut
+
+When every degree is congruent to one modulo the same integer greater than one, the ordinary chromatic symmetric function gives all arrangements of the parts of a three-edge cut with their multiplicities. This includes all trees in which every degree is odd. The proof distinguishes the center in a star quotient and recovers the order of the parts up to reversal in a path quotient.
+
+The resulting moments reconstruct whole trees under a linear condition relating ancestor orders to descendant counts, with a separate alternative for repeated siblings. Arbitrary branching and unbounded diameter are permitted. The unrestricted problem remains open.
+
+- Three-edge proof <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/ARRANGED-CUTS.md>
+- Reconstruction criterion <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/BRANCH-ADDRESSES.md>
+- Exact rational and tree checks <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_arranged_cuts.py>
+
 ## A path through all branch vertices
 
-For trees of maximum degree three, the ordinary invariant gives a signed polynomial of subsets of reduced edges. It determines which twig lengths occur together at a branch vertex, as a multiset of bags. When all branch vertices lie on a path, the tree is determined among all finite trees if the spacings are equal. For arbitrary spacings the same conclusion holds if the two absolute differences between the end twig lengths differ, either difference is zero, or some end length never occurs on the interior. The general question remains open.
+**Restricted theorem.** The ordinary chromatic symmetric function determines every tree of maximum degree at most three whose branch vertices lie on a single path, among all finite trees. All positive lengths of the pendant paths and of the segments between branch vertices are allowed. The unrestricted problem remains open.
 
+The edge polynomial recognizes the path condition and gives the bag of twig lengths at each branch vertex as an unordered collection of bags. The moment argument orders the interior twigs up to reversal. The endpoint convolution and the final prefix argument locate them even when the end bags agree.
+
+- Complete spacing argument and theorem <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/LEAF-EXTENSIONS.md>
+- Prefix and extension checks <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_leaf_extensions.py>
+- [Ordering interior twigs and distinguishing different end bags](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/TWIG-ORDER.md)
+- [Moment and word checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_twig_order.py)
 - [Edge polynomial and equal spacings](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/SPINE-TRANSFER.md)
 - [Unequal spacings](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/ENDPOINT-POLES.md)
 - [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_spine_transfer.py)

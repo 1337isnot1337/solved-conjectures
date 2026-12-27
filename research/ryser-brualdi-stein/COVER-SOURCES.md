@@ -1,0 +1,37 @@
+# Source and scope audit for the small-cover congruence
+
+## Statement and dates
+
+Best, Marbach, Stones and Wanless posed Conjecture 1 in *Covers and partial transversals of Latin squares*. The preprint dates from 2017 and the journal article appeared in *Designs, Codes and Cryptography* 87 (2019), 1109–1136.
+
+* https://arxiv.org/pdf/1712.02460#page=2 defines covers as sets of entries and minimality by inclusion.
+* https://arxiv.org/pdf/1712.02460#page=28 gives the version with the transversal count and twice the number of minimal covers of size $n+1$.
+* https://doi.org/10.1007/s10623-018-0499-9 identifies the journal article. The published text at https://d-nb.info/1165856212/34#page=26 includes all covers of size $n+1$ as well. The authors report evidence through order eight. They already give the identity relating the counts of minimal and unrestricted covers.
+
+The question is whether $t\equiv 2q\pmod 4$ for every Latin square of even order, where $t$ counts transversals and $q$ counts all covers of size $n+1$. The proof treats all positive even orders. No condition on isotopy, group structure or line order is needed.
+
+The research was recorded under https://github.com/1337isnot1337/solved-conjectures/issues/2443#issuecomment-8109707138 on 27 December 2026 UTC. It originated from the authors' suggestion to investigate small covers in connection with partial transversals. An odd number of these covers would imply a transversal. A counterexample to the near-transversal conjecture would have no transversal, so the result gives only the necessary condition that the numbers of all and minimal small covers are even. In particular the congruence allows both counts to vanish.
+
+## Bounded search on 27 December 2026 UTC
+
+I searched for the two source identifiers, the authors' names together and separately, both versions of Conjecture 1, and combinations of Latin squares, transversals, near-transversals, covers, minimality, parity, congruences, twice the number and modulo four.
+
+* Semantic Scholar returned seven forward citations for the journal DOI. The six available abstracts concern burning, balanced arrays, domination, small arrays, lengths of maximal partial transversals and Roman domination. The remaining title concerned maximal partial transversals in a class of Latin squares. OpenCitations returned five DOIs among these seven. OpenAlex at https://openalex.org/W2775536822 indicated nine citations but rate limited the forward list. The separate Semantic Scholar query by preprint identifier was also rate limited.
+* Best and Wanless at https://arxiv.org/abs/1912.11230 and https://doi.org/10.5802/alco.103 study parity of transversals and congruences involving diagonals, signs and deletions. The four-corner result recorded at https://lefttosolve.com/p/arxiv-1912.11230 concerns near-transversals of deleted subarrays. These statements do not count arbitrary sets meeting all three classes with one extra entry. The known parity of the transversal count alone does not give its residue modulo four.
+* DataCite searches covered author names, literal phrases, title and subject searches, Zenodo, figshare, ResearchGate and Valency Hub. The search for either singular or plural Latin square with small covers or minimal cover variants returned just the source. Later deposits on pairs in superpositions, group tables, terraces, orthogonality and quantum Latin squares had different conclusions. The abstract of Best's 2018 thesis at https://doi.org/10.4225/03/5b164871dee8e mentions divisibility by four in certain orders. The thesis PDF was unavailable in this search. Some DataCite requests timed out.
+* GitHub issue, PR and code searches covered this repository, the Omega Institute, Open Math Agents, Formal Conjectures, Formalpedia, Principia Math, Mathlib, Justin Sun Prize submissions and personal repositories. Matches included uses of the source paper in physics and covering arrays, Aharoni's different problem on strongly minimal covers, a reference to Marbach for Meyniel's conjecture, and work on odd groups, symmetric squares and cyclic transversal counts. I found no exact result there. The Open Math Agents statement path for this preprint returned 404.
+* Other checks included arXiv, author bibliographies, the OpenAI manuscript list, Lee Marshall's releases, the graph theory and open-problem catalogues, Hexagon, Palomar, Conjectures.io, Prove2Me, MathOverflow, Wikipedia, MathDiscoveries, OEIS, the Erdős archive, erdosproblemaday.com, aiXiv and indexed social posts. Some were accessible only through indexed search results.
+
+I found no earlier resolution in the records checked. This search cannot establish priority. In particular it does not exhaust unpublished work, inaccessible sources or new work indexed after the search.
+
+## Overlap with work on diagonal counts
+
+A follow-up search by the identifier of the later Best–Wanless paper found two closely related proofs. GitHub records a push on 13 December 2026 at 13:47 UTC for https://github.com/burgerge/latin-square-transversal-parity/commit/5bd3ad12b255ea1fa96a784f6ffeb5d4518016de . This proves Best–Wanless Conjectures 2.13 and 4.13. The note at https://github.com/oamd-org/research/tree/a0e645649cd9f9d760ba71817481d97568e141a4/research/OAMD-2026-0059 acknowledges that earlier resolution and gives a second proof. Those conjectures about signs, diagonals and minors are already solved.
+
+There is real overlap in the method. The definitions in https://github.com/burgerge/latin-square-transversal-parity/blob/5bd3ad12b255ea1fa96a784f6ffeb5d4518016de/BestWanless/Contribution.lean and the results `sumA` and `sumB` in https://github.com/burgerge/latin-square-transversal-parity/blob/5bd3ad12b255ea1fa96a784f6ffeb5d4518016de/BestWanless/Unsigned.lean use parity conditions on rectangular counts, complement pairing and binary linear maps. In particular, their equal parity evaluations for the two types of mixed side lengths, taking `q = T` in their notation, can replace the last cancellation of mixed terms in the Latin-square case here. I do not claim those parity evaluations as new.
+
+The cover question is different. A cover with an additional entry can repeat one row, one column and one symbol on unrelated entries. The earlier theorems address diagonals and their minors. I found no discussion there of the small-cover question, the identity $2Q=P s$ for the repeated third label, or the constant-line-parity theorem with arbitrary multiplicities. The contribution here is the joint cover sieve, the resulting answer to the cover question and the more general array statement. The proof is self-contained.
+
+## Supplementary source checks
+
+On 27 December 2026 UTC I searched for the article identifier, title, combinations of authors and phrases about Latin squares and minimal covers. The search included the local problem and solution records of Principia at `a1b33719539381f690f2658716ce496d796bd7c9`, the Omega problem records at https://github.com/the-omega-institute/trureturing/tree/8ad6bb3e94bb5eb7db407d39bcaff411e14bf398/Problems , the Mathlib sources at https://github.com/leanprover-community/mathlib4/tree/4d6159699a7cdd40c1a007c7d612ed5ddd164847/Mathlib , and the Lean files and article text of this repository. I found no resolution there. The Formal Conjectures and Open Math Agents filename indices also returned Latin square records about parity of squares, general definitions, transversal problems and other subjects. A filename search alone cannot exclude a differently named solution.

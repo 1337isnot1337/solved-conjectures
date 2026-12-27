@@ -140,39 +140,101 @@ private theorem partial_gaps (sym : ∀ u v, U u v ↔ U v u)
 variable [Fintype V] {r : V → ℕ} {p x q : V} {t i j : ℕ}
 
 /-- The complement of the two end segments is the intervening path. -/
-private theorem crossing_terminal (m : MissingDegree U t) (path : DegreePath U r p x q)
+private theorem crossing_terminal (m : MissingDegree U t) (ord : PathOrder U univ r)
     (count : i + j = t) (l : A = front r i) (h : B = front (reverseRank r) j)
     (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
     (tr : ∃ E, Orients U E ∧ TransitiveOn E (A ∪ B)) (gap : Gaps U (A ∪ B)) : False := by
   subst A B
   have span : i + j ≤ Fintype.card V := count.trans_le m.size.le
-  have rev := path.rev m.sym
+  have rev := reverse_order m.sym ord
   have size : (front r i ∪ front (reverseRank r) j).card = t := by
-    rw [card_union_of_disjoint (opposite span), card_front path.ord _ (by omega),
-      card_front rev.ord _ (by omega), count]
-  have conn := joined_paths m.sym ⟨_, front_order path.ord i (by omega)⟩
-    ⟨_, front_order rev.ord j (by omega)⟩ ha hb ab
+    rw [card_union_of_disjoint (opposite span), card_front ord _ (by omega),
+      card_front rev _ (by omega), count]
+  have conn := joined_paths m.sym ⟨_, front_order ord i (by omega)⟩
+    ⟨_, front_order rev j (by omega)⟩ ha hb ab
   apply m.miss
   rw [← size]
-  exact connected_terminal m.sym m.loopless (intervening path.ord span)
+  exact connected_terminal m.sym m.loopless (intervening ord span)
     (m.low.trans_eq size.symm) conn tr gap.1 gap.2
 
-private theorem next_vertex (path : DegreePath U r p x q) (e : Admissible U t r x a b) :
-    ∃ y, r a + 1 = r y ∧ r y ≤ r x ∧
+private theorem next_vertex (ord : PathOrder U univ r)
+    (step : ∀ z, front r (r z + 1) = insert z (front r (r z))) (apart : r a + 1 < r b) :
+    ∃ y, r a + 1 = r y ∧
       y ∉ insert a (front r (r a)) ∪ insert b (front (reverseRank r) (reverseRank r b)) ∧
       insert y (insert a (front r (r a))) = front r (r a + 2) := by
-  have := e.ax
-  have := e.xb
-  have := path.lt b
-  obtain ⟨y, _, hy⟩ := path.ord.onto (r a + 1) (by rw [card_univ]; omega)
-  refine ⟨y, hy.symm, by omega, ?_, ?_⟩
+  have : r b < Fintype.card V := by simpa using ord.lt b (mem_univ _)
+  obtain ⟨y, _, hy⟩ := ord.onto (r a + 1) (by rw [card_univ]; omega)
+  refine ⟨y, hy.symm, ?_, ?_⟩
   · have ya : y ≠ a := fun h => by have := congrArg r h; omega
     have yb : y ≠ b := fun h => by have := congrArg r h; omega
     simp only [mem_union, mem_insert, mem_front, ya, yb, false_or, reverseRank]
     omega
-  have step := path.step y
-  rw [hy, path.step a] at step
-  exact step.symm
+  have add := step y
+  rw [hy, step a] at add
+  exact add.symm
+
+/-- The terminal-set construction needs only a spanning order, bounds
+on its outer cliques and the local consequences of a minimum crossing.
+The segment between the attachment vertices may have arbitrary length. -/
+theorem crossing_order (m : MissingDegree U t) (ord : PathOrder U univ r)
+    (step : ∀ z, front r (r z + 1) = insert z (front r (r z)))
+    (back : ∀ z, front (reverseRank r) (reverseRank r z + 1) =
+      insert z (front (reverseRank r) (reverseRank r z)))
+    (len : ∀ {k}, Clique U (front r k) → k + 3 ≤ t)
+    (revlen : ∀ {k}, Clique U (front (reverseRank r) k) → k + 3 ≤ t)
+    (apart : r a + 1 < r b) (edge : U a b)
+    (shape : Clique U (front r (r a)) ∧ Clique U (front (reverseRank r) (reverseRank r b)) ∧
+      r a + reverseRank r b + 2 ≤ t ∧ t ≤ r a + reverseRank r b + 3)
+    (sep : (∀ c ∈ front r (r a), ∀ d ∈ insert b (front (reverseRank r) (reverseRank r b)),
+      ¬ U c d) ∧ (∀ d ∈ front (reverseRank r) (reverseRank r b), ¬ U a d))
+    (full : ∀ {y}, r a + reverseRank r b + 3 = t →
+      Clique U (insert a (front r (r a))) → r a + 1 = r y → ∀ c ∈ front r (r a), ¬ U c y)
+    (part : ∀ {y}, r a + reverseRank r b + 3 = t →
+      ¬ Clique U (insert a (front r (r a))) → r a + 1 = r y →
+      ∀ d ∈ insert b (front (reverseRank r) (reverseRank r b)), ¬ U y d)
+    (both : Clique U (insert a (front r (r a))) →
+      Clique U (insert b (front (reverseRank r) (reverseRank r b)))) : False := by
+  obtain ⟨cl, cr, low, high⟩ := shape
+  obtain ⟨left, right⟩ := sep
+  let C := front r (r a)
+  let D := front (reverseRank r) (reverseRank r b)
+  have rev := reverse_order m.sym ord
+  have ha : a ∉ C := by simp [C, mem_front]
+  have hb : b ∉ D := by simp [D, mem_front]
+  have dis : Disjoint (insert a C) (insert b D) := by
+    unfold C D
+    rw [← step a, ← back b]
+    exact opposite (by have := m.size; omega)
+  have lc : C.card = r a := card_front ord _ (by simpa using (ord.lt a (mem_univ _)).le)
+  have rd : D.card = reverseRank r b := card_front rev _ (by simpa using (rev.lt b (mem_univ _)).le)
+  by_cases exactSize : r a + reverseRank r b + 2 = t
+  · have := len cl
+    have := revlen cr
+    have gap := bridge_gaps m.sym ha hb dis left right
+      (card_pos.mp (by omega)) (card_pos.mp (by omega))
+    exact crossing_terminal m ord (by omega) (step a).symm (back b).symm
+      (mem_insert_self _ _) (mem_insert_self _ _) edge
+      (cross_bridge m.sym m.loopless cl cr ha hb dis left right edge) gap
+  have eq : r a + reverseRank r b + 3 = t := by omega
+  obtain ⟨y, ay, hy, longer⟩ := next_vertex ord step apart
+  have done := crossing_terminal m ord (by omega) longer (back b).symm
+    (mem_insert_of_mem (mem_insert_self _ _)) (mem_insert_self _ _) edge
+  by_cases whole : Clique U (insert a C)
+  · have other := both whole
+    have miss := full eq whole ay
+    apply done (cross_full_trans m.sym m.loopless whole other ha hb dis left right edge hy miss)
+    have := len (show Clique U (front r (r a + 1)) by rwa [step])
+    have := revlen (show Clique U (front (reverseRank r) (reverseRank r b + 1))
+      by rwa [back])
+    have non : C.Nonempty := card_pos.mp (by omega)
+    have gap := bridge_gaps m.sym ha hb dis left right non (card_pos.mp (by omega))
+    obtain ⟨c, hc⟩ := non
+    rw [insert_union]
+    exact gap.extend hy (mem_union_left _ (mem_insert_of_mem hc))
+      (fun cy => miss _ hc ((m.sym _ _).mp cy))
+  have miss := part eq whole ay
+  exact done (cross_extra m.sym m.loopless cl cr ha hb dis left right edge hy miss)
+    (partial_gaps m.sym cl whole ha dis left hy (miss b (mem_insert_self _ _)))
 
 /-- Work in the direction in which a noncomplete end, if any, is
 on the left. In the shorter case append the vertex following a. -/
@@ -180,47 +242,13 @@ private theorem crossing_direction (m : MissingDegree U t) (path : DegreePath U 
     (e : Admissible U t r x a b) (first : NoEarlier U t (r a + reverseRank r b))
     (both : Clique U (insert a (front r (r a))) →
       Clique U (insert b (front (reverseRank r) (reverseRank r b)))) : False := by
-  obtain ⟨cl, cr, low, high⟩ := profile m path e
-  obtain ⟨left, right⟩ := cross_separate path e first
-  let C := front r (r a)
-  let D := front (reverseRank r) (reverseRank r b)
-  have rev := path.rev m.sym
-  have ha : a ∉ C := by simp [C, mem_front]
-  have hb : b ∉ D := by simp [D, mem_front]
-  have dis : Disjoint (insert a C) (insert b D) := by
-    unfold C D
-    rw [← path.step a, ← rev.step b]
-    exact opposite (by have := m.size; omega)
-  have lc : C.card = r a := card_front path.ord _ (path.lt _).le
-  have rd : D.card = reverseRank r b := card_front rev.ord _ (rev.lt _).le
-  by_cases exactSize : r a + reverseRank r b + 2 = t
-  · have := m.left path cl
-    have := m.right path cr
-    have gap := bridge_gaps m.sym ha hb dis left right
-      (card_pos.mp (by omega)) (card_pos.mp (by omega))
-    exact crossing_terminal m path (by omega) (path.step a).symm (rev.step b).symm
-      (mem_insert_self _ _) (mem_insert_self _ _) e.edge
-      (cross_bridge m.sym m.loopless cl cr ha hb dis left right e.edge) gap
-  have eq : r a + reverseRank r b + 3 = t := by omega
-  obtain ⟨y, ay, yx, hy, step⟩ := next_vertex path e
-  have done := crossing_terminal m path (by omega) step (rev.step b).symm
-    (mem_insert_of_mem (mem_insert_self _ _)) (mem_insert_self _ _) e.edge
-  by_cases whole : Clique U (insert a C)
-  · have other := both whole
-    have miss := cross_full m path e first eq whole ay yx
-    apply done (cross_full_trans m.sym m.loopless whole other ha hb dis left right e.edge hy miss)
-    have := m.left path (show Clique U (front r (r a + 1)) by rwa [path.step])
-    have := m.right path (show Clique U (front (reverseRank r) (reverseRank r b + 1))
-      by rwa [rev.step])
-    have non : C.Nonempty := card_pos.mp (by omega)
-    have gap := bridge_gaps m.sym ha hb dis left right non (card_pos.mp (by omega))
-    obtain ⟨c, hc⟩ := non
-    rw [insert_union]
-    exact gap.extend hy (mem_union_left _ (mem_insert_of_mem hc))
-      (fun edge => miss _ hc ((m.sym _ _).mp edge))
-  have miss := cross_partial m path e eq whole ay yx
-  exact done (cross_extra m.sym m.loopless cl cr ha hb dis left right e.edge hy miss)
-    (partial_gaps m.sym cl whole ha dis left hy (miss b (mem_insert_self _ _)))
+  have := e.ax
+  have := e.xb
+  refine crossing_order m path.ord path.step (path.rev m.sym).step
+    (fun {_} => m.left path) (fun {_} => m.right path) (by omega) e.edge
+    (profile m path e) (cross_separate path e first) ?_ ?_ both
+  · exact fun {_} eq cl ay => cross_full m path e first eq cl ay (by omega)
+  exact fun {_} eq inc ay => cross_partial m path e eq inc ay (by omega)
 
 /-- A minimum-rank admissible crossing would give the missing score,
 using one of the two directions of the Hamilton path. -/
