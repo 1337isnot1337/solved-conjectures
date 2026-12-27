@@ -14,10 +14,10 @@ Lacing means that one cup ends at $`p_i`$ and another starts at $`q_i`$, with th
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/PROOF.md) uses coordinates that record how long a cup can be on either side of an endpoint. A matching gives distinct starts and distinct ends. Exchanging pieces of paths in the coordinate diagram puts both lists in order while keeping enough length for the lacing witnesses.
 
-The [source comparison and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/REVIEW.md) separate the previously known boundary cases from the range $`3\le k\le n-2`$. Two independent OpenAI Codex reviews checked the written argument. There is no Lean proof of the general statement in this package.
+The [source comparison and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/REVIEW.md) separate the previously known boundary cases from the range $`3\le k\le n-2`$. Two independent OpenAI Codex reviews checked the written argument. The general statement is [proved in Lean](FORMALIZATION.md).
 
 This answers the lacing question. [Erdős 107](https://www.erdosproblems.com/107) asks for a sharp convex polygon threshold in the plane and remains open.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/baek-laced-cups) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The general theorem is [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/baek-laced-cups) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

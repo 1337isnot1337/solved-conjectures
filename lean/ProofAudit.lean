@@ -18192,7 +18192,9 @@ run_cmd do
     `ErdosPolynomialSampling.theorem_four,
     `ErdosPolynomialSampling.sharp_l1_all,
     `ErdosPolynomialSampling.sharp_l2_all,
-    `ErdosPolynomialSampling.minimizers_ncard]
+    `ErdosPolynomialSampling.minimizers_ncard,
+    `BaekLacedCups.interweaving,
+    `BaekLacedCups.interweaving_sharp]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

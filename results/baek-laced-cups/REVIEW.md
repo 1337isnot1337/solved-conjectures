@@ -42,4 +42,4 @@ The second review checked the preservation of the two endpoint ranks and the tra
 
 The only possible overlap between the last start and the first end is equality, allowed in Definition 4.4. When $`n=3`$ and $`k=2`$, the two successive edges on three vertices illustrate this case. Both lacing witnesses have size one.
 
-These are checks of a written argument. They do not rely on enumeration or on a formal proof.
+These are checks of a written argument. They do not rely on enumeration or on a formal proof. The general theorem was later [proved in Lean](FORMALIZATION.md).
