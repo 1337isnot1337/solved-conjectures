@@ -22,7 +22,8 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPTwinDefs GPTwinUpperCore GPTwinUpper GPTwinPath GPTwinRotation GPTwinForce GPTwinTransfer GPTwinGate
          GPTwinDetour GPMiddleStart GPMiddleReversal GPMiddleForce GPMiddleJoin GPMiddleProfileCore
          GPTwinProfile GPTwinCrossBase GPTwinCrossTerminal GPTwinOuter GPTwinFar GPTwinFull GPTwinSmall
-         GPMiddleReposition GPMiddle)
+         GPMiddleReposition GPMiddle
+         GPMiddleOutside GPPathComponentUpper GPPathComponentPair GPPathComponent)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -44,6 +45,7 @@ import GPTriangleDegree
 import GPDegreeFull
 import GPTwinSmall
 import GPMiddle
+import GPPathComponent
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -445,6 +447,21 @@ example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q 
     (t : ℕ) (lo : 2 ≤ t) (hi : t ≤ cap U (univ \ X)) :
     ∃ D, Orients U D ∧ score D = t :=
   traceable_block U sym loopless path X p q pq px qx ne cut ord left right t lo hi
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (induced : ∀ z ∈ X, ∀ v ∈ X, U z v → s z + 1 = s v ∨ s v + 1 = s z) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ :=
+  traceable_path_component_spectrum U sym loopless path X p q pq px qx ne cut ord induced t
+
+omit adj in
+example (path : HasPath U univ) (p q : V) (pq : p ≠ q) (px : p ∉ X) (qx : q ∉ X)
+    (ne : X.Nonempty) (cut : ∀ z ∈ X, ∀ v, U z v → v ∈ X ∨ v = p ∨ v = q)
+    {s : V → ℕ} (ord : PathOrder U X s)
+    (induced : ∀ z ∈ X, ∀ v ∈ X, U z v → s z + 1 = s v ∨ s v + 1 = s z) : Interval U :=
+  traceable_path_component_interval U sym loopless path X p q pq px qx ne cut ord induced
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -456,11 +473,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 97
-test "$(grep -c '^example ' Audit.lean)" -eq 58
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 376
+test "${#modules[@]}" -eq 101
+test "$(grep -c '^example ' Audit.lean)" -eq 60
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 384
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 376
-echo 'Checked 58 conclusions and 376 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 384
+echo 'Checked 60 conclusions and 384 axiom reports.'
 leanchecker -v "${modules[@]}"

@@ -22,6 +22,7 @@ The spectrum over all orientations is $`[2,c(G)]`$ in each of the following case
 - The graph has a Hamilton cycle and a separating pair. Start a Hamilton path at one of the two vertices to apply the preceding case.
 - The graph has a Hamilton path and [a vertex of degree two](DEGREE-TWO.md). The [Lean proof](GPDegreeFull.lean) allows triangles even through that vertex. [Shorter proofs](DEGREE-TWO-SHORT.md) give the triangle-free case and an upper interval in terms of clique number.
 - The graph has a Hamilton path and a [nonempty clique whose vertices have exactly two common outside neighbours](CLIQUE-EAR.md), with no other outside neighbours. This also covers [a separating pair with a component of order one or two](GPTwinSmall.lean).
+- The graph has a Hamilton path and deleting two vertices leaves a [path component of any positive order](PATH-COMPONENT.md). Edges from the path to the two deleted vertices are arbitrary.
 
 The [Lean verification](INTERVAL.md#lean-verification) checks the exact spectra, including both endpoints. The degree-two theorem includes [examples](DEGREE-TWO.md#an-example-outside-the-separating-pair-positions) in which the only separating pair consists of nonconsecutive internal vertices of every Hamilton path. Such [examples with a larger clique](CLIQUE-EAR.md#examples-with-unbounded-minimum-degree) can have arbitrarily large minimum degree. Whether an arbitrary separating pair suffices in every traceable graph remains outside these proofs.
 
