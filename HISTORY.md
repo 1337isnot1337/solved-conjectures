@@ -82,6 +82,10 @@ OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loople
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
 
+## 27 December 2026 — Small counterexamples to self-embedding
+
+[Żak’s self-embedding bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) fails for two four-cliques with three isolates and three four-cliques with two isolates. These are the only exceptions among unions of cliques. The [finite check and reduction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) show that they also exhaust all orders through fourteen and all graphs of maximum degree at most three. The large-order theorem still holds.
+
 ## 27 December 2026 — Lean proof of the induced path splitting results
 
 A new Lean module proves the [answer to Nguyen's splitting question](results/nguyen-splitting/FORMALIZATION.md).
