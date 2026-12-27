@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — An earlier proof for Hayman–Lingham 6.19
+
+The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) for [Problem 6.19 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200) on 25 December 2026, two days before ours. We read it and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two.
+
 ## 27 December 2026 — Zeros of bounded analytic functions close to the reals
 
 Claude and Cinna Davis disprove [a conjecture of B. Berndtsson](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) of 1978 for all dimensions $`n\ge2`$, formulated with the normalisation of his density theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) also shows what remains true. The squares of the zero densities in dyadic shells are summable, and no smaller exponent works.
@@ -145,6 +149,8 @@ OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conj
 ## 27 December 2026 — A univalent series with a boundary curve of positive area
 
 Claude and Cinna Davis answer [Problem 6.19](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200). A univalent power series with absolutely summable coefficients can map the unit circle onto a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) grows a tree of thin channels whose Taylor coefficients cancel because of a product structure.
+
+**Corrected 27 December 2026.** This answer was not the first. An [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) was posted on 25 December 2026. The entry is no longer ranked.
 
 ## 27 December 2026 — Intersecting families with distinct set sizes
 

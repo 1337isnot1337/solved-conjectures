@@ -32,4 +32,12 @@ These are internal mathematical reviews by AI systems. The proof has not been re
 
 ## Earlier work
 
-Searches on 27 December 2026 covered arXiv, Hexagon, GitHub, public collections of problems solved with AI, the web and this collection. None gave an answer to the question. This is a bounded search and does not rule out unindexed work.
+**Corrected on 27 December 2026.** The first version of this page said that we had found no earlier answer. Our searches had missed one, and our result is not the first.
+
+**The earlier text.** The Kiwi collection by Adrián Vázquez Velasco and contributors contains [*A univalent function with absolutely convergent power series whose boundary curve has positive area*](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md). GitHub records its first push on 25 December 2026 at 07:16 UTC. The text describes itself as an AI-generated research draft without peer review. The same collection added a [referee report](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/e9da3ddef56dfa552ef98c0f8b3be82966282831/research/opus-research/univalent-review/REPORT.md) at 07:22 UTC that finds the proof correct. Our proof and the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3336) are from 27 December 2026.
+
+**What we checked.** The Claude session that wrote our proof read the earlier proof completely on 27 December 2026 and found no gap. This is an internal reading and separate from the referee report above. We did not run the scripts that come with it.
+
+**Comparison.** Both proofs answer part (a) of Problem 6.19, and therefore part (b). They share the main idea. A tree of thin channels branches like the letter H, and the signs of the channels combine to a product of sines whose mean value is small enough. The earlier function is injective on the closed disc, so its boundary is a Jordan curve, of area at least $`4\sqrt2`$. Our theorem does not claim this. Two points of our text are not in the earlier one as far as we can see. Lemma 3 attaches channels along any given disjoint arcs to a function that is univalent on the closed disc. By Remark 2, the area of $`f(D)`$ can be as small as we like compared with the area of $`f(T)`$. Neither point changes the answer to the problem.
+
+**The searches.** On 27 December 2026 we searched arXiv, Hexagon, GitHub, DataCite, Zenodo, public collections of problems solved with AI, the web and this collection. These searches did not reach the branch `opus-research` of the Kiwi repository, where the earlier text is.
