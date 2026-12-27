@@ -6,6 +6,8 @@ For any integral compatible quantum seed, expand a cluster monomial in the norma
 
 ## What the reductions give
 
+The [common divisor theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/large-pairings.md) covers all cluster monomials in every seed when the compatibility integers, up to a common scaling, are contained in $`\{1,2,6\}`$ or $`\{1,3,6\}`$ and the normalized exchange pairings have a sufficiently large common divisor. It uses the geometric and scattering inputs specified there. The theorem includes mutation-cyclic examples of rank four with the divisor prime to six.
+
 - [Repeated mutations](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/returns.md). Positivity for an inside word in the smaller rank implies positivity after surrounding it by two mutations at the same unused label. Together with disjoint concatenation this proves positivity for any number of nested pairs without interlacing.
 - [Coefficients near an extreme exponent](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/slices.md). A monomial substitution identifies a specified number of entire coefficient layers. The number is the absolute exchange entry between two directions. This also handles interlacing words $i k U i k$ when the final coupling vanishes or is at least the starting coupling and the intervening path is positive with the two labels frozen.
 - [One step past a return](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/peeling.md). The word $i U i k$ with $U$ avoiding $i$ and $k\ne i$ is positive provided $U$ and $Uk$ are positive after the first mutation with $i$ frozen. This removes the exchange-entry comparison in the previous example. The proof separates two positive sums on a chain of five seeds before transferring the extreme layers.
@@ -60,6 +62,8 @@ The [marked vertex proof](https://github.com/1337isnot1337/solved-conjectures/bl
 
 The [one-sided estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/one-side.md) allows one multiplicity to vary without bound. With the geometric inputs, fixing either multiplicity leaves at most finitely many exceptional pairs of the other multiplicity and the number of arrows. The [linear estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/uniform.md) allows both to vary. It suffices that the number of arrows be at least an absolute constant times the smaller multiplicity. Neither proof gives a numerical constant.
 
+The [absolute threshold](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/absolute.md) removes even the dependence on the smaller multiplicity. Alternation within each selected part of a cut bounds how much of the cut product can occur at the lowest exponents. This gives simultaneous freedom in five partitions in the lower degrees. At larger degrees a prefix count on one side and a fixed Specht polynomial on the other suffice.
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -95,6 +99,8 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Marked vertex | Two readers checked the filtration, independent monomials, nonidentity traces, dimension ratio and low degrees, taking the algebraic formulas as inputs | `ad837466393e666b7fcdc0380a6fb460ddb18fe61f3abad4725a2df99cb59cd8` |
 | One fixed multiplicity | Two readers checked the residual contribution, cut losses, monomial injection, subset count and all logarithmic comparisons under the preceding inputs | `0ec344c80ed93f332cce7b9e20a447d8b0c80bf379abb032c966e29a8d549611` |
 | Linear threshold | Two readers checked the reduction, minimal sink degree projection, prefix rotation and uniform entropy estimates under the preceding inputs | `6c0e1779ff3a585ed8d64b0e2203b3b6d4fd37f2638154a03461647d8d911966` |
+| Absolute threshold | Two readers checked subgroup alternation, the cut inequalities, deletion and reconstruction, the designated weight and both entropy comparisons under the preceding inputs | `ff2ecbcc9ed1d608105ba6640c0ec0deec198f90e8284e25e08efab745886553` |
+| Common divisor theorem | Two readers checked closure, rescaling, compatibility and the mutation-cyclic example, assuming the earlier results, heredity and the stated reddening theorem | `63702c8ba81cb2e8b1434d419ac68f73bf58c81fd862ebcaf183b2ec4b1a7329` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
