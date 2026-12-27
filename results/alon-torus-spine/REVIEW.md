@@ -27,6 +27,8 @@ They asked for three changes outside the main argument.
 
 Both readers then checked the changed passages in the current version, Git blob `fbd62acebb2d2b83342abaaf3a092f3f27b4bbde`, and passed it. The Codex reader also read Steps 1–3 again.
 
+A third session, also Claude, had read the first version in full and passed it as well. Its remarks concerned the same passages, and the current version covers them.
+
 The readers took the inequality of Plünnecke and Petridis as given and did not search for earlier work. There is no Lean proof and no external refereeing.
 
 ## Numerical test
@@ -45,5 +47,6 @@ Searches on 27 December 2026 found no lower bound that grows with $`d`$ and no a
 - The papers that Semantic Scholar lists as citing Alon and Klartag, and the OpenAlex entries of the three papers above. We opened [Avvakumov and Nabutovsky](https://arxiv.org/abs/2402.07810), [Naor and Regev](https://arxiv.org/abs/2301.02862) and [Rounding via Low Dimensional Embeddings](https://arxiv.org/abs/2211.09729). None of them treats this graph.
 - DataCite with Zenodo and arXiv records, the newest arXiv abstracts on the discrete torus, and general web search.
 - The collections of Kiwi, OpenAI and Hexagon, the Palomar registry, the issues of the Omega Institute tracker and of `formal-conjectures`, GitHub code search for the title of Alon's paper, and both branches and the issues of this repository.
+- Added later the same day: the full text of the Kiwi collection with its archive and branches, the Yachi branches, and the indexed catalogue of `wispiANt/lean-proofs`.
 
 [B. Barber and J. Erde](https://arxiv.org/abs/1707.04411) use sumset estimates for vertex isoperimetry on $`\mathbb Z^d`$. They do not consider sets that are disjoint from their translates. Zenodo's own search refused our requests, and a code search inside the `shalunov/math` collection hit a rate limit. A result that uses other words for the same question could have been missed.
