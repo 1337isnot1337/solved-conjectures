@@ -82,8 +82,8 @@ The first line below is a sufficient hypothesis. The second gives the resulting 
 ```math
  \begin{aligned}
  \min_i V_i&>\max\left\{2D,\ \max_{1\le k\le D}
-       \left(k-1+\frac{D A_k}{p_k}\right)\right\},\\
- \dim_{\mathrm H} E&\ge\ \frac{\log|\mathcal A|}{\log b}
+       \left(k-1+\frac{D A_k}{p_k}\right)\right\},
+ \\ \dim_{\mathrm H} E&\ge\ \frac{\log|\mathcal A|}{\log b}
        \min_{1\le k\le D}\frac{u_k}{2R_k}.
  \end{aligned}
  \tag{4}
@@ -108,8 +108,8 @@ Take a positive multiple $`y`$ of $`\ell(\ell-1)`$ with $`y=\delta_k x+O(1)`$. P
 
 ```math
  f=\begin{cases}
- c(Z-Y)/X & (0\le d<1),\\
- c/(X-Z) & (1\le d<2).
+ c(Z-Y)/X & (0\le d<1),
+ \\ c/(X-Z) & (1\le d<2).
  \end{cases}
  \tag{6}
 ```
@@ -155,8 +155,8 @@ In the two rows of (6) the expansions are respectively
 
 ```math
  \begin{aligned}
- f&=c\sum_{l\ge1} C_{1,l}\,b^{-x+(1-kl)y},\\
- f&=c\sum_{h,l\ge0} C_{h,l}\,b^{-(h+1)x+(h-kl)y}.
+ f&=c\sum_{l\ge1} C_{1,l}\,b^{-x+(1-kl)y},
+ \\ f&=c\sum_{h,l\ge0} C_{h,l}\,b^{-(h+1)x+(h-kl)y}.
  \end{aligned}
  \tag{8}
 ```
@@ -167,8 +167,8 @@ Write a term as $`c C b^{-L(x,y)}`$, with $`L`$ an integral linear form. Its lim
 
 ```math
  \beta=\begin{cases}
- 1+(kl-1)\delta_k &\text{in the first row},\\
- 1+h(1-\delta_k)+kl\delta_k &\text{in the second row}.
+ 1+(kl-1)\delta_k &\text{in the first row},
+ \\ 1+h(1-\delta_k)+kl\delta_k &\text{in the second row}.
  \end{cases}
 ```
 
@@ -220,9 +220,9 @@ Fix a transcendental point from the construction. In a stage of degree $`k`$ we 
 
 ```math
  \begin{aligned}
- H(F_j)&\asymp X^{A_k},\\
- |\xi-\alpha_j|&=H(F_j)^{-V_k-1+o(1)},\\
- |F_j(\xi)|&=X^{A_k-R_k-(k-1)s_k+o(1)}
+ H(F_j)&\asymp X^{A_k},
+ \\ |\xi-\alpha_j|&=H(F_j)^{-V_k-1+o(1)},
+ \\ |F_j(\xi)|&=X^{A_k-R_k-(k-1)s_k+o(1)}
              =H(F_j)^{-W_k+o(1)} .
  \end{aligned}
  \tag{12}
@@ -242,7 +242,7 @@ These intervals partition all sufficiently large heights. By (9) the upper endpo
 Suppose first that $`G\ne\pm F_j`$. Let $`L_j`$ be the leading coefficient of $`F_j`$. The nonzero integer resultant satisfies
 
 ```math
- 1\le |\operatorname{Res}(F_j,G)|
+ 1\le |\mathop{\mathrm{Res}}(F_j,G)|
   =|L_j|^m \prod_{F_j(\gamma)=0} |G(\gamma)|
   \ll X^{D A_k} H^{k-1}|G(\alpha_j)|.
 ```

@@ -17,8 +17,8 @@ There is a set $`E\subset K`$ of transcendental numbers with Hausdorff dimension
 
 ```math
  \begin{aligned}
- e_k^*(\xi)&=V_k, & e_k(\xi)&=V_k+\Delta_k,\\
- w_k^*(\xi)&=\max_{i\le k}V_i, &
+ e_k^*(\xi)&=V_k, & e_k(\xi)&=V_k+\Delta_k,
+ \\ w_k^*(\xi)&=\max_{i\le k}V_i, &
  w_k(\xi)&=\max_{i\le k}(V_i+\Delta_i).
  \end{aligned}
  \tag{2}
@@ -29,6 +29,8 @@ For instance on the middle-third set we may take $`u=1/4`$, $`V_k=30000\,k^3`$ a
 There are two difficulties with passing to infinitely many degrees. When approximating in high degree, we need a bound for polynomials of lower degree that is uniform in the degree of the approximant. When approximating in low degree, the next digits must protect the point from unintended very good approximations of much higher degree. We handle these by a determinant and a count of excluded digit strings, respectively.
 
 ## 1. A bound for binomial radicals
+
+The estimate is a fixed-order form of the binomial Hermite–Padé argument. See [Long, Section 2](https://hexagonmath.org/pdf/2612.06191v1#page=2), which credits [Anand, Sections 2–3](https://doi.org/10.5281/zenodo.25315530). Here a Vandermonde calculation suffices because the order can be bounded before the degree cutoff increases.
 
 Fix positive integers $`m<k`$ and $`a`$. For $`q`$ a large integer write $`\theta=(1+a/q)^{1/k}`$. For every fixed positive integer $`N`$ and every nonzero integer vector $`v=(v_0,\ldots,v_m)`$,
 
@@ -65,8 +67,8 @@ The integer $`M_k`$ will be fixed for each degree. Put $`A_1=u`$, $`s_1=0`$ and 
 ```math
  (\delta,A_k,s_k)=
  \begin{cases}
- (1-d,k,d)& (d<1),\\
- (2-(1+u)d,k(1+u),(1+u)d)&(d\ge1).
+ (1-d,k,d)& (d<1),
+ \\ (2-(1+u)d,k(1+u),(1+u)d)&(d\ge1).
  \end{cases}
 ```
 
@@ -83,8 +85,8 @@ Use
  Y=b^y,\quad q=Y^k,\quad B=1+b^z,\quad
  Z=(Y^k+a)^{1/k}=Y\theta,\qquad
  \alpha=r+\begin{cases}
- cB(Z-Y)/X &(d<1),\\
- c/(X-BZ)&(d\ge1).
+ cB(Z-Y)/X &(d<1),
+ \\ c/(X-BZ)&(d\ge1).
  \end{cases}
  \tag{5}
 ```
@@ -153,8 +155,8 @@ The error $`O_m(H X^{-R_k+1})`$ from (6) is negligible, since $`mA_k\le R_k/4`$ 
 ```math
  (L(T),J(T))=
  \begin{cases}
- (PX+cBQY(T-1),QX)&(d<1),\\
- (P(X-BYT)+cQ,Q(X-BYT))&(d\ge1).
+ (PX+cBQY(T-1),QX)&(d<1),
+ \\ (P(X-BYT)+cQ,Q(X-BYT))&(d\ge1).
  \end{cases}
 ```
 
@@ -181,8 +183,8 @@ For each fixed $`k\ge2`$, the two expansions in Section 3 of the finite-degree p
 
 ```math
  \begin{array}{ll}
- x+(kl-1)y-i z & (l\ge1,\ i=0,1),\\
- (h+1)x+(kl-h)y-i z & (h,l\ge0,\ 0\le i\le h)
+ x+(kl-1)y-i z & (l\ge1,\ i=0,1),
+ \\ (h+1)x+(kl-h)y-i z & (h,l\ge0,\ 0\le i\le h)
  \end{array}
 ```
 
@@ -209,8 +211,8 @@ Implement the kept corrections strictly between $`t_{j-1}`$ and $`a_j`$ as befor
 
 ```math
  H_0=\begin{cases}
- X^{R_k/(4(m+1))}&\text{if (7) holds},\\
- X^{\eta_m}&\text{otherwise},
+ X^{R_k/(4(m+1))}&\text{if (7) holds},
+ \\ X^{\eta_m}&\text{otherwise},
  \end{cases}
  \qquad H_1=b^{\eta_m x'} .
 ```
