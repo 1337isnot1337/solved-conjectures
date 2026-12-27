@@ -1,7 +1,7 @@
 """Test every pair of leading exponents against the two quadratic moment identities.
 
 Usage: python3 leading_pairs_check.py 5^2 7^2 17^2 23^2:0/2 23^2:1/2
-Needs numpy. The suffix :i/n selects one of n independent parts of the point exponents.
+Without arguments it runs 5^2 7^2 11^2 13^2 5^3. Needs numpy. The suffix :i/n selects one of n independent parts of the point exponents.
 
 N runs over all exponents with top digit above d=(p-1)/2, D over L < D < q-1 with
 L=(q-1)/2. No digit theorem is used. The first filter is the second path family at
@@ -84,5 +84,5 @@ def run(p,m,part=0,parts=1):
     print(f'q={p}^{m} part {part}/{parts} pairs {alive.size} survive second family {len(surv)} left {len(left)} {left[:8]} t={time.time()-t:.1f}',flush=True)
 
 if __name__ == "__main__":
-    for a in sys.argv[1:]:
+    for a in sys.argv[1:] or ("5^2", "7^2", "11^2", "13^2", "5^3"):
         a,_,b=a.partition(':'); p,m=map(int,a.split('^')); run(p,m,*(map(int,b.split('/')) if b else ()))

@@ -12,7 +12,7 @@ u+s=xy,\qquad v+t=xy^2,\qquad z+r=g(x,y).
 
 Characteristic three is the [ternary theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/all-three.md). Characteristics five, seven, eleven and thirteen are the corollary of the [one-position reduction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-572-even-cycles/overlap.md). That reduction also brings a graph without eight-cycles in characteristic $`p\ge17`$ down to two integers satisfying one congruence. Here we take four more coefficients of the same moment identity and show that no such integers exist. We work in the notation of the reduction, and all field calculations are in $`\mathbb F_p`$.
 
-The theorem concerns a last equation in the first coordinates only. [Problem 11 of Lazebnik and Wang](https://arxiv.org/abs/2503.07915), where the last equation may use the other coordinates and the first two may change, stays open, as does [Erdős problem 572](https://www.erdosproblems.com/572).
+The theorem concerns a last equation in the first coordinates only. [Problem 11 of Lazebnik and Wang](https://www.combinatorics.org/ojs/index.php/eljc/article/download/ds28/pdf/#page=15), where the last equation may use the other coordinates and the first two may change, stays open, as does [Erdős problem 572](https://www.erdosproblems.com/572).
 
 Let $`p\ge17`$ be prime and $`d=(p-1)/2`$. The remaining parameters are positive integers $`a,b`$ with $`c=a+b\le d`$ and
 
