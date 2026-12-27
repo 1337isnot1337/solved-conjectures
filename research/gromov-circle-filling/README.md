@@ -84,8 +84,8 @@ The covariant derivative acts on the input vector. By (1), $`\mathop{\mathrm{tr}
 
 ```math
  \begin{aligned}
- A&=dp,\quad Q=AA^*,\quad J=\det A,\quad D_0=\tfrac12|A|^2-J,\\
- b_n&=\nabla_M u_n,\quad
+ A&=dp,\quad Q=AA^*,\quad J=\det A,\quad D_0=\tfrac12|A|^2-J,
+ \\ b_n&=\nabla_M u_n,\quad
  B=\int\lambda_n |b_n|^2\,dn,\quad
  a_0=\int\lambda_n(1-|\nabla_M f_n|^2)\,dn .
  \end{aligned}
@@ -103,8 +103,8 @@ where a colon between matrices denotes the Hilbert–Schmidt inner product. Sinc
 
 ```math
  \begin{aligned}
- 1-J&\ge a_0+\tfrac12 D_0+B-c_1|C|^2,\\
- |1-J|&\le c_2(a_0+D_0+B+|C|^2).
+ 1-J&\ge a_0+\tfrac12 D_0+B-c_1|C|^2,
+ \\ |1-J|&\le c_2(a_0+D_0+B+|C|^2).
  \end{aligned} \qquad (4)
 ```
 
@@ -210,8 +210,8 @@ On $`G`$ we have $`b_n=\delta A^* g_n^\sharp`$, where the sharp sign means raisi
 ```math
  \begin{aligned}
  g_n(v_n)-T(v_n,v_n)
- &=g_n((I-Q)v_n)\\
- &\quad-\frac{1-|\nabla_M f_n|^2+|b_n|^2}{2\delta}.
+ &=g_n((I-Q)v_n)
+ \\ &\quad-\frac{1-|\nabla_M f_n|^2+|b_n|^2}{2\delta}.
  \end{aligned} \qquad (9)
 ```
 
