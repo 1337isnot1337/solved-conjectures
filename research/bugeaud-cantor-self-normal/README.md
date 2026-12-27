@@ -32,7 +32,7 @@ The Cantor case uses $`r=1/3`$, translations 0 and $`2/3`$, equal probabilities,
 
 ### What we need from a fixed base
 
-The [invariant measure theorem](https://github.com/1337isnot1337/solved-conjectures/blob/f940e65cb1e601333093c5497a3c0ef3bb1ee8bd/research/bugeaud-cantor-self-normal/RIGIDITY.md) gives two facts. First, for some $`C\ge1`$ and $`\alpha>0`$,
+The [invariant measure theorem](https://github.com/1337isnot1337/solved-conjectures/blob/66c856622d1c5ac0346f50fbd1a616c74cbead02/research/bugeaud-cantor-self-normal/RIGIDITY.md) gives two facts. First, for some $`C\ge1`$ and $`\alpha>0`$,
 
 ```math
  \mu(J)\le C|J|^\alpha
@@ -172,6 +172,8 @@ have vanishing averages by the martingale argument along residue classes modulo 
 Off that event, (4) and (6) give oscillation at most $`C_1 c A^{-h}`$ for $`x_n`$ in the interior of $`I_{n+h}`$. Endpoints are null under every prefix law by (2), and there are countably many. Hence the remaining error between $`g(x_n)`$ and its finer conditional mean is at most the Lipschitz constant times this oscillation, except on $`E_{n,h}`$ where it is at most $`2\|g\|_\infty`$. Taking all integer $`h`$ on one event of probability one and letting $`h`$ tend to infinity proves (10) by (8).
 
 ## 6. Affine domination of every limit
+
+Throughout this section omit from all averages and mixtures the finitely many initial orders $`n`$ before (7) holds, retaining the normalization $`1/N`$. This does not change any limit.
 
 Fix a coding for which (8) and (10) hold and the log ratio is irrational. Write $`I_n=[a_n,a_n+l_n]`$. The conditional law $`\zeta_n`$ is the image of $`\mu`$ under
 
