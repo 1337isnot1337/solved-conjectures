@@ -10,7 +10,7 @@ The source is [Yu, *On the weak and strong Lefschetz properties for initial idea
 
 ## Inputs
 
-* The minors are a Gröbner basis for a diagonal order, and both quotients are Cohen–Macaulay. The ideal of submaximal minors has height 4.
+* The minors are a Gröbner basis for a diagonal order, and both quotients are Cohen–Macaulay, as cited on [page 2](https://arxiv.org/pdf/2506.05193#page=2) of the paper. The ideal of submaximal minors has height 4.
 * Standard facts on reverse lexicographic generic initial ideals, as in [Lemma 2.4](https://arxiv.org/pdf/2506.05193#page=5) of the paper.
 * The [lemma of Wiebe and Murai](https://arxiv.org/pdf/2506.05193#page=2) that the property passes from an initial ideal to the ideal. For $`I_t`$ with $`m=n`$ the paper also obtains the strong Lefschetz property from the theorem on simplicial spheres. The proof does not need this.
 * The strong Lefschetz property of $`K[y,z]/(y^{q+1},z^{q+1})`$ in characteristic zero.
@@ -18,7 +18,7 @@ The source is [Yu, *On the weak and strong Lefschetz properties for initial idea
 
 ## Mathematical readings
 
-Two independent readings have been requested.
+An OpenAI Codex session that took no part in the work read the whole [proof](PROOF.md), compared the statements with the paper, and found no gap. Two references in the text follow its suggestions. A second independent reading has been requested.
 
 ## Computer check
 
