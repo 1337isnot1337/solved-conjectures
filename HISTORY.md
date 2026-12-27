@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Tiles with small normal cones need not contain large flats
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/README.md) a [conjecture of Klee and Tricot from 1987](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0277/LOG_0026.pdf). It says that the tiles of a countable convex tiling contain a flat of codimension at most $`s`$ if all their cones of supporting functionals have dimension at most $`s`$. The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md) for $`s=2`$ takes a tiling of the plane by a disc and squares, multiplies it by a line and cuts only the round column into bounded pieces.
+
 ## 27 December 2026 — No least graph containing every planar graph
 
 Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [There is no graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) that contains every planar graph and is a subgraph of every graph that contains every planar graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) constructs two such graphs that have no common subgraph of this kind.

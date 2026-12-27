@@ -1777,6 +1777,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Polyanskii’s Banach-space no-dimensional Tverberg problems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/README.md) | Resolves [Open Problems 27 and 29](https://arxiv.org/pdf/2506.13451v1.pdf#page=12) and their [Section 5.3](https://arxiv.org/pdf/2506.13451v1.pdf#page=13) inter-color companions: $`R_c(X,k,r)=R_c'(X,k,r)=\frac{1}{2}`$ for $`X\in\{\ell_\infty,c_0,C([0,1])\}`$; in $`\ell_1`$ and $`L_1([0,1])`$, both equal $`\frac{1}{2}`$ iff $`k\in\{2,3\}`$, with $`R_c(\ell_1,k,r)=\frac{k-1}{k}`$ for even $`k`$, $`J_k(\ell_1)=\frac{2\lfloor k/2\rfloor-1}{2\lfloor k/2\rfloor}`$, $`\lim_{r\to\infty}R_c(\ell_1,k,r)=\frac{k-1}{k+1}`$ for odd $`k`$, and explicit $`R_c'(\ell_1,k,r)>\frac{1}{2}`$ for all $`k\ge 4,r\ge 2`$; the universal ceiling $`\frac{k-1}{k}`$ is attained simultaneously for all parameters in both normalizations by $`\ell_1^0`$, $`L_1^0([0,1])`$, and $`\mathcal{U}`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/PROOF.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/SOURCES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py) |
 
+## Flats in convex tilings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Klee–Tricot’s conjecture on flats in convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/README.md) | The [1987 conjecture](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0277/LOG_0026.pdf) (p. 324) is false for every $`s\ge2`$. A countable tiling of $`\mathbb R^3`$ by convex sets can have no corners and still contain bounded tiles. For every $`s`$ and every complete metric linear space, the result decides whether the conjecture holds. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/REVIEW.md) |
+
 ## Packing and covering constants of Banach spaces
 
 | Problem | Result | Formalization | Evidence |
