@@ -360,6 +360,7 @@ STATUS_LABEL_SLUGS = {
     "Hà–Stokes–Zanello’s shifted-sum conjecture": "hsz-shifted-sums",
     "Anil Kumar–Prajapati on Tallini’s partial ovoid bound": "tallini-partial-ovoids",
     "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
+    "Żak’s self-embedding conjecture": "zak-self-embedding",
     "Kaul–Reiniger graph packing questions": "kaul-reiniger-graph-packing",
     "Best–Marbach–Stones–Wanless on small covers of Latin squares": "best-marbach-stones-wanless",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
