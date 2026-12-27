@@ -21,8 +21,8 @@ No omissions at all are required if the length bound already holds. Endpoints ca
 
 ```math
 Q=\begin{cases}
-dq+1 & \text{if } X \text{ is closed},\\
-q & \text{otherwise}.
+dq+1 & \text{if } X \text{ is closed},
+\\ q & \text{otherwise}.
 \end{cases}
 ```
 

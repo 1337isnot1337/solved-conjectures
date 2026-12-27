@@ -18,12 +18,12 @@ The proofs assume the published theorems cited in them, namely Huber's prime geo
 
 ## From research to publication
 
-The readers used the files in the [research package](https://github.com/1337isnot1337/solved-conjectures/tree/311150472a17e060b31d7a7c2568b3fd20f5926b/research/geodesic-intersection-entropy). The published copies differ only in links to companion files, which now point to `main`.
+The readers used the files in the [research package](https://github.com/1337isnot1337/solved-conjectures/tree/311150472a17e060b31d7a7c2568b3fd20f5926b/research/geodesic-intersection-entropy). In the published copies, links to companion files point to `main`. Two formulas were also retyped for GitHub: a line break in the definition of $`Q`$ in the counting lemma, and the name of the inverse hyperbolic tangent in the winding note. No mathematics changed.
 
 | File | SHA-256 as read | SHA-256 as published | Links changed |
 | --- | --- | --- | --- |
-| [PIECES](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/PIECES.md) | `4c49b2b80a450bc15e413b3616c7ddeb9e88d6882dc1a38efb738a699888b7ce` | `4c49b2b80a450bc15e413b3616c7ddeb9e88d6882dc1a38efb738a699888b7ce` | 0 |
-| [WINDING](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/WINDING.md) | `c59b49e78c684aa3672c78f2fd7bc337a2d8d279bda32561bb6fb70ecb19b9aa` | `f05a5384eaeb5d6efbcfee6989e2375b77fde1b8227a022c07378848e5a34019` | 1 |
+| [PIECES](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/PIECES.md) | `4c49b2b80a450bc15e413b3616c7ddeb9e88d6882dc1a38efb738a699888b7ce` | `3dfa1ef65e47dd447d1cdbfb295253194993640377aee32cc2630b07c9f42808` | 0 |
+| [WINDING](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/WINDING.md) | `c59b49e78c684aa3672c78f2fd7bc337a2d8d279bda32561bb6fb70ecb19b9aa` | `d1fae3f18e27417db9ddc47e636f08dad692152c3382a10567fcdbfde948123a` | 1 |
 | [LOWER](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/LOWER.md) | `b7e9beecbcc5dfc82d1bfbae2b6188293796cc6cfd1ac404e9f32a71c2b4f249` | `b7e9beecbcc5dfc82d1bfbae2b6188293796cc6cfd1ac404e9f32a71c2b4f249` | 0 |
 | [ENTROPY](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/ENTROPY.md) | `08a4cc0acaf63f6a6150f7eb20f69b5a03e53f3cc7e36965f464f9f5d14a9efa` | `d2c27a47c4dc1d2144a661b6fda25a946bee83fd03fc630d2342302af611a69b` | 3 |
 | [CURRENTS](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/CURRENTS.md) | `bc439bcd45ed789151140b395b785b3e95e149b92d76a09711a746e0621bedfe` | `e7b9105f81727f51a599e47d25d4b462991f9f55b627e068bfd7e29e8ecf6ac9` | 1 |

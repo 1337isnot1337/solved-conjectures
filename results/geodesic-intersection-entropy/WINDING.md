@@ -29,7 +29,7 @@ The cuff line lies in a plane through the origin. Its equation gives $`f(u)=\tan
 \le\frac1{\cosh 1}.
 ```
 
-Thus two perpendicular segments of length at most $`\operatorname{arctanh}(1/\cosh 1)`$ and the intervening cuff segment give the claimed replacement. The endpoints agree upstairs, so these paths are homotopic with endpoints fixed. Convexity keeps all segments in the cover. Every component retains some length because $`\ell>0`$ and each positive marked interval has retained ends. Summing proves the lemma.
+Thus two perpendicular segments of length at most $`\mathop{\mathrm{arctanh}}(1/\cosh 1)`$ and the intervening cuff segment give the claimed replacement. The endpoints agree upstairs, so these paths are homotopic with endpoints fixed. Convexity keeps all segments in the cover. Every component retains some length because $`\ell>0`$ and each positive marked interval has retained ends. Summing proves the lemma.
 
 ## 2. Excursions
 
