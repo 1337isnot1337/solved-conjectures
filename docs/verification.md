@@ -3551,6 +3551,10 @@ The [complete closure receipt](https://github.com/1337isnot1337/solved-conjectur
 
 The `lean-johnson.yml` workflow, now retired, reproduced this target check. The target receipt does not assert the repository-wide gate for unrelated entries; hosted and aggregate results remain separate. The existing Python checker is a supplementary diagnostic, not a proof premise.
 
+## Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials
+
+Run `python3 -I -B results/augmented-chow-simplex-minimum/check_simplex.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/check_simplex.py) tests the identities of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/PROOF.md) on all short cd-words and the whole argument on 160 polytopes of dimension 3 to 6. It also computes the left augmented Chow polynomials from their definition. It supports the written proof and does not replace it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/AUDIT.md) records the independent reading.
+
 ## Caiolo–Ferroni–Hoster counterexample family
 
 Run the following from `lean/` with its pinned toolchain. The replay checks the
