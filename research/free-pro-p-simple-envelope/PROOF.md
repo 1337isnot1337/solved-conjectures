@@ -1,5 +1,8 @@
 # Free pro-p groups have compactly generated simple envelopes
 
+> [!NOTE]
+> The statements below were already established by [Barnea, Lynch, Schlage-Puchta and Vannacci](https://hexagonmath.org/abs/2612.03356v3) on 17 December 2026, or follow from their note by a short argument. This is a later, independent proof by a different method. See the [README](README.md) for the comparison.
+
 Throughout, $`p`$ is a prime, homomorphisms between profinite groups are continuous, and "generated" means topologically generated for pro-$`p`$ groups. $`d(G)`$ is the minimal number of generators of a pro-$`p`$ group $`G`$ and $`\Phi(G)`$ is its Frattini subgroup. For a free group $`\Gamma`$ of finite rank $`r`$, $`\mathrm{SAut}(\Gamma)`$ is the group of automorphisms of determinant 1 on $`\Gamma/[\Gamma,\Gamma]\cong\mathbb Z^r`$.
 
 [BELRVW] denotes Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel, *On commensurators of free groups and free pro-$`p`$ groups*, [arXiv:2507.04120v3](https://arxiv.org/abs/2507.04120v3).
@@ -116,5 +119,5 @@ Let $`d=p=2`$. Let $`\mathbf U`$ be an open subgroup of index 2 in $`\mathbf F`$
 ## Remarks
 
 1. For $`n=1`$ the condition in Theorem 1 is $`d\ge5`$ for odd $`p`$ and $`d\ge7`$ for $`p=2`$. In these ranks no non-trivial subgroup of an open subgroup $`U`$ of index $`p`$ is invariant under both $`\mathrm{Aut}(F)`$ and $`\mathrm{Aut}(U\cap F)`$, because $`\mathrm{Aut}(F)`$ permutes the subgroups of index $`p`$ transitively. This answers the question before Section 7 of [BELRVW] in these ranks. We make no claim about small $`n`$ in the other ranks.
-2. Corollary 3 also solves [BELRVW, Problem 3], since a simple group $`L_n`$ that is not compact has no non-trivial compact normal subgroup.
+2. The construction in Corollary 4, which takes place inside $`\mathrm{Comm}(\mathbf F)`$, also solves [BELRVW, Problem 3], since a simple group that is not compact has no non-trivial compact normal subgroup.
 3. Corollaries 3 and 4 rely on the cited results of [BELRVW]. Theorem 1 and Corollary 2 do not.
