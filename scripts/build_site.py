@@ -185,6 +185,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "erdos-876-reciprocal-threshold": "Number theory, packing and partitions",
     "bukh-zero-sum-sphere": "Graph theory and discrete geometry",
     "quintic-squares": "Number theory, packing and partitions",
     "symmetric-powers-fixed-degree": "Number theory, packing and partitions",
@@ -395,6 +396,7 @@ STATUS_LABEL_SLUGS = {
     "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
     "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
     "The order of growth of Pach’s selection constant": "pach-selection-constant",
+    "Reciprocal sums after a block of powers of two": "erdos-876-reciprocal-threshold",
     "Zero-sum triples on the sphere": "bukh-zero-sum-sphere",
     "Constantinescu’s question on the stability of hyperbolic sewings": "constantinescu-sewing-stability",
     "Becker’s question on Schwarzian and pre-Schwarzian convergence": "becker-schwarzian-convergence",
