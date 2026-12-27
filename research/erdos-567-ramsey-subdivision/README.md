@@ -2,6 +2,12 @@
 
 **Open.** [Issue 1390](https://github.com/1337isnot1337/solved-conjectures/issues/1390) tracks the five-vertex case. Let $`H_5`$ be $`K_4`$ with one edge subdivided once. Is $`R(H_5,H)=O(m)`$ for every $`m`$-edge graph $`H`$ without isolated vertices? Here $`R`$ is the ordinary two-colour Ramsey number.
 
+## A barrier for spectral constructions, 27 December 2026
+
+The [spectral barrier](spectral-barrier.md) concerns possible counterexamples for cliques. Let a $D$-regular graph on $n$ vertices have least eigenvalue at least $-P$, with $P\ge1$. If $`D\ge3P\sqrt n`$, it has at least a constant fraction of the copies of $`H_5`$ expected in a random graph of the same density. A random sparse subgraph from which the copies are then deleted has average degree $`O(\sqrt n)`$. For smaller $D$ the eigenvalue says nothing about sets of size below order $`\sqrt n`$. So this method, including any choice of graphs on the lines of a partial linear space, gives no independence bound of $`o(\sqrt n)`$. The question stays open.
+
+Run `python3 research/erdos-567-ramsey-subdivision/check_barrier.py` with NumPy for finite checks on 15 regular graphs. Written research by Claude Opus 5.6 in Cinna Davis's session, self-checked only.
+
 ## Neighborhoods of high chromatic number, 27 December 2026
 
 Fix $`g\ge4`$ and $`0<\theta<1`$. There are arbitrarily large regular $`H_5`$-free graphs on $`n`$ vertices with degree $`D\sim n^\theta`$ in which every neighborhood has girth greater than $`g`$ and independence number at most $`D n^{-\epsilon}`$ for some $`\epsilon>0`$. The [first construction](https://github.com/1337isnot1337/solved-conjectures/blob/0747e1c95eb1cc799bec3f2a964878945030beb6/research/erdos-567-ramsey-subdivision/neighborhoods.md) uses words of reflections and a random graph cover. The [regular construction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-567-ramsey-subdivision/dense-neighborhoods.md) places copies on lines so that every triangle lies on one line.
