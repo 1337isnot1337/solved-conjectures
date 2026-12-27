@@ -6,6 +6,8 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
 The problem asks: "Does there exist a rotund and/or smooth normed space $`X`$ that admits a tiling by balls?" A tiling is a cover by closed balls whose interiors do not overlap. Rotund means strictly convex, so the unit sphere contains no segment. The source considers only infinite-dimensional spaces, because the real line is a trivial example.
 
+Klee, Maluta and Zanco had written [in 1991](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0291/LOG_0017.pdf#page=23) that no normed space with a tiling by bounded smooth convex bodies was known. The new space is one.
+
 Several theorems pointed towards a negative answer. A separable normed space has no tiling by strictly convex bodies. Locally uniformly rotund and Fréchet smooth Banach spaces have no tiling by balls. The known infinite-dimensional examples of ball tilings come from $`c_0`$, from $`\ell_1(\Gamma)`$ and from renormings of Hilbert spaces, and none of their unit balls is strictly convex.
 
 Strict convexity and Gâteaux smoothness cannot be strengthened much here. De Bernardi and Veselý [proved](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9DC9A48FE5047D546E3455666D237B0B/S0008414X00007689a.pdf/tilings-of-normed-spaces.pdf) that a locally uniformly rotund normed space has no disjoint tiling by balls and that a disjoint tiling of a normed space never consists of Fréchet smooth bodies. Neither statement needs completeness.
