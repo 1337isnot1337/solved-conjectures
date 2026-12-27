@@ -14,6 +14,8 @@ An OpenAI Codex session that did not take part in developing the proof read it i
 
 After the review two sentences of Section 4 changed. The link to the checker points to the main branch, and the text now says what the checker tests, that every point outside the conic lies on a secant of the chosen half. The reviewer had suggested making this clear. The argument is unchanged.
 
+The checker was also changed after that reading. Failed conditions now raise explicit errors, so they are not skipped when Python runs with `-O`, and the program itself lists the prime powers that the table must contain. The tests and the table are the same. Altered copies with a bad half for $`q=43`$, with a missing row and with an extra row were all rejected, with and without `-O`.
+
 There is no Lean proof and no external refereeing.
 
 ## Computation
@@ -21,7 +23,8 @@ There is no Lean proof and no external refereeing.
 For $`q\ge191`$ the proof does not depend on computation. For the 16 primes from 43 to 179 it uses explicit sets.
 
 - The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/check.py) rebuilds each set, marks every point on every secant and confirms that the remaining points are the required linear image. It uses only the Python standard library and runs in about three seconds.
-- For $`q=43`$ it also works with the vectors themselves. Each vertex has 924 neighbors and 924 vertices at distance at least three, and the linear map exchanges the two sets of differences as required.
+- A separate program that uses the involutions of Lemma 2 agreed with the checker on 137 random halves for $`q=43,47,59,83`$, of which 78 are good and 59 are not.
+- For $`q=43`$ the checker also works with the vectors themselves. Each vertex has 924 neighbors and 924 vertices at distance at least three, and the linear map exchanges the two sets of differences as required.
 - A separate program compared the counting lemma with a full enumeration of the halves for $`q=19,23,31`$, and with a sample of points for $`q=43`$. The bound held in every case.
 - For $`q=3,7,11,19,23,31`$ an enumeration found no half of this form that works. Other squco graphs may exist for these orders.
 
