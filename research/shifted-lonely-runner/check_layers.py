@@ -8,7 +8,6 @@ from argparse import ArgumentParser
 from bisect import bisect_right
 from collections import defaultdict
 from fractions import Fraction as Q
-from functools import lru_cache
 from hashlib import sha256
 from math import prod
 from pathlib import Path
@@ -48,12 +47,16 @@ def controls():
     check(all(covered(v, patch) for v in (8, 16, 24, 48)), "patch")
     check(not covered(48, {12: (2, 2)}), "erased witness passed")
     check(not list(extensions(6, {12: None, 16: (0, 0)})), "collision")
-    for w in range(1, 5):
-        # A four-cycle and a tail, checked against explicit legal pairs.
-        sample = (((1, 2), 2), ((2, 3), 1), ((3, 4), w), ((4, 1), 1), ((4, 5), 2))
-        check(pack(sample) == max(4, 2 + w), "joint conflicts")
-    check(pack((((1, 2), 2), ((1, 3), 2), ((2, 4), 1))) == 3, "packing")
-    check(pack((((1, 2), 3), ((1, 3), 1), ((2, 4), 1))) == 3, "weight")
+    # The high-weight option blocks two others on [3, 5), giving 2 there
+    # and 1 in both tails. A disjoint fourth option adds 1 on [4, 6).
+    sample = [(1, 4, (1, 2), 1), (3, 5, (2, 3), 2), (4, 8, (3, 4), 1),
+              (4, 6, (5,), 1)]
+    check(allocate(sample, 8) == [(1, 1), (3, 1), (4, 1), (5, -1),
+                                  (6, -1), (8, -1)], "calendar conflicts")
+    check(allocate([(1, 3, (1,), 1), (3, 5, (1,), 1)], 5) ==
+          [(1, 1), (5, -1)], "abutting intervals")
+    check(integrate([(3, 1), (7, -1)], [1, 2, 3], 9) ==
+          Q(1, 3) - Q(1, 7) + Q(1, 6) - Q(1, 9), "tier boundary")
 
 
 def table(root, *names):
@@ -240,60 +243,6 @@ def windows(root, steps):
     return records, sorted(primes)
 
 
-@lru_cache(maxsize=32768)
-def independent(weights, conflicts):
-    # Weighted independent sets of the conflict graph. Each closed
-    # neighborhood includes the vertex itself.
-    @lru_cache(None)
-    def best(mask):
-        if not mask:
-            return 0
-        part, fringe = 0, mask & -mask
-        width = 0
-        while fringe:
-            bit = fringe & -fringe
-            i = bit.bit_length() - 1
-            part |= bit
-            close = conflicts[i] & mask
-            if close == bit:
-                return weights[i] + best(mask ^ bit)
-            candidates = close ^ bit
-            while candidates:
-                other = candidates & -candidates
-                candidates ^= other
-                j = other.bit_length() - 1
-                # Replace j by i without blocking a previously allowed choice.
-                if weights[i] >= weights[j] and close & ~conflicts[j] == 0:
-                    return best(mask ^ other)
-            fringe = (fringe | close) & ~part
-            if close.bit_count() > width:
-                width, pivot = close.bit_count(), i
-        if part != mask:
-            return best(part) + best(mask ^ part)
-        return max(best(mask ^ (1 << pivot)),
-                   weights[pivot] + best(mask & ~conflicts[pivot]))
-
-    result = best((1 << len(weights)) - 1)
-    best.cache_clear()
-    return result
-
-
-def pack(options):
-    if len(options) == 1:
-        return options[0][1]
-    owner = defaultdict(int)
-    for i, (labels, _) in enumerate(options):
-        for label_id in labels:
-            owner[label_id] |= 1 << i
-    edges = []
-    for labels, _ in options:
-        mask = 0
-        for label_id in labels:
-            mask |= owner[label_id]
-        edges.append(mask)
-    return independent(tuple(w for _, w in options), tuple(edges))
-
-
 def smooth(primes, limit):
     values = [1]
     for p in primes:
@@ -304,78 +253,86 @@ def smooth(primes, limit):
     return sorted(values)
 
 
+def allocate(placements, boundary):
+    # Each entry is a half-open interval, a label tuple and an extra saving.
+    # Count active competitors, including self. Partition each lifetime into
+    # pieces on which its priority stays constant.
+    by_label = defaultdict(list)
+    for j, (lo, hi, H, w) in enumerate(placements):
+        check(0 < lo < hi <= boundary and w > 0 and H and len(set(H)) == len(H),
+              "invalid placement")
+        for v in H:
+            by_label[v].append(j)
+    groups = defaultdict(list)
+    for j, (lo, hi, H, w) in enumerate(placements):
+        competitors = set()
+        for v in H:
+            competitors.update(by_label[v])
+        changes = defaultdict(int)
+        for k in competitors:
+            a, b, _, _ = placements[k]
+            if a < hi and lo < b:
+                changes[max(lo, a)] += 1
+                changes[min(hi, b)] -= 1
+        start, count = lo, 0
+        for end, d in sorted(changes.items()):
+            if d:
+                if start < end:
+                    groups[-w, count].append((H, j, start, end))
+                count += d
+                start = end
+        check(start == hi and count == 0, "conflict endpoints")
+    del by_label
+
+    # Processing a whole piece is equivalent to applying the priority order
+    # separately at each budget. Each reserved label carries its own calendar.
+    calendars = defaultdict(list)
+    jumps_here = defaultdict(int)
+    for key in sorted(groups):
+        for H, j, lo, hi in sorted(groups.pop(key)):
+            a, b, labels, w = placements[j]
+            check(a <= lo < hi <= b and labels == H and w == -key[0], "provenance")
+            blocked = sorted((l, r) for v in H for l, r in calendars[v]
+                             if l < hi and lo < r)
+            left = lo
+            for l, r in blocked + [(hi, hi)]:
+                if left < l:
+                    for v in H:
+                        calendars[v].append((left, l))
+                    jumps_here[left] += w
+                    jumps_here[l] -= w
+                left = max(left, r)
+                if left >= hi:
+                    break
+    for cal in calendars.values():
+        end = 0
+        for a, b in sorted(cal):
+            check(end <= a < b, "double booking")
+            end = b
+    return [(x, d) for x, d in sorted(jumps_here.items()) if d]
+
+
 def sweep(primes, limit, records):
     boundary = 624 * (limit + 1)
-    events = defaultdict(list)
     scales = smooth(primes, limit)
+
     def supported(h):
         for p in primes:
             while h % p == 0:
                 h //= p
         return h == 1
 
-    for i, (a, b, H, w) in enumerate(records):
+    placements = []
+    for a, b, H, w in records:
         if not all(supported(h) for h in H):
             continue
         for m in scales:
             if a*m >= boundary:
                 break
-            item = tuple(h*m for h in H), w, i
-            events[a*m].append((True, item))
-            if b*m < boundary:
-                events[b*m].append((False, item))
-
-    active = defaultdict(set)
-
-    def affected(touched):
-        # Only components meeting a label of a changed option can change.
-        seen = set()
-        total = 0
-        for start in touched:
-            if start in seen:
-                continue
-            seen.add(start)
-            queue = [start]
-            group = {}
-            while queue:
-                z = queue.pop()
-                for H, w, _ in active.get(z, ()):
-                    if H in group:
-                        group[H] = max(group[H], w)
-                        continue
-                    group[H] = w
-                    for v in H:
-                        if v not in seen:
-                            seen.add(v)
-                            queue.append(v)
-            if group:
-                total += pack(sorted(group.items()))
-        return total
-
-    jumps_here = []
-    current = 0
-    print("start tier", max(primes), "changes", len(events), flush=True)
-    for x, changes in sorted(events.items()):
-        touched = {z for _, item in changes for z in item[0]}
-        before = affected(touched)
-        # Include left endpoints and exclude right endpoints.
-        for insert, item in sorted(changes):
-            for z in item[0]:
-                if insert:
-                    check(item not in active[z], "duplicate entry")
-                    active[z].add(item)
-                else:
-                    active[z].remove(item)
-        delta = affected(touched) - before
-        if delta:
-            current += delta
-            check(current >= 0, "negative packing")
-            jumps_here.append((x, delta))
-        if x <= 25000:
-            check(current == affected(set(active)), "component update")
-    if current:
-        jumps_here.append((boundary, -current))
-    return jumps_here
+            labels = tuple(h*m for h in H)
+            placements.append((a*m, min(b*m, boundary), labels, w))
+    print("start tier", max(primes), "windows", len(placements), flush=True)
+    return allocate(placements, boundary)
 
 
 def integrate(previous, scales, boundary):
