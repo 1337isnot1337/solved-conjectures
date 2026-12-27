@@ -184,6 +184,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
+    "bukh-zero-sum-sphere": "Graph theory and discrete geometry",
     "quintic-squares": "Number theory, packing and partitions",
     "symmetric-powers-fixed-degree": "Number theory, packing and partitions",
     "alon-erdos-holzman-krivelevich": "Graph theory and discrete geometry",
@@ -386,6 +387,7 @@ STATUS_LABEL_SLUGS = {
     "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
     "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
     "The order of growth of Pach’s selection constant": "pach-selection-constant",
+    "Zero-sum triples on the sphere": "bukh-zero-sum-sphere",
     "Squares of totally real quintics of even discriminant": "quintic-squares",
     "Migliore–Nagel–Zanello on unimodal pure O-sequences": "pure-o-unimodality",
     "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",

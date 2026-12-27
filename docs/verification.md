@@ -108,6 +108,10 @@ python3 -I -B results/distinct-size-fractional-families/check_construction.py
 
 It builds the construction for small parameters, checks every pair and triple of sets, and checks the lemmas of the upper bound on these families. The proof does not use it.
 
+## Zero-sum triples on the sphere
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) bounds a spherical averaging operator on even functions. The table gives rational checks for the first few modes and one inequality for the entire tail in each dimension. The [independent reading and two sample calculations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md) cover the strict thresholds. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) for which dimensions improve.
+
 ## Squares of totally real quintics
 
 The [even-discriminant proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) uses a repeated factor modulo two and a pair of modifications of a unimodular lattice. The [independent reading and examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md) cover the ramified and even-index cases. No computational certificate is needed. See [sources and limits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PRIOR-ART.md) for the remaining odd-discriminant case of [Conjecture 21](https://arxiv.org/pdf/2612.22046v2#page=9).
