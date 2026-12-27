@@ -1,0 +1,62 @@
+{
+  "name": "A rapidly decaying weight whose contracted zeros violate the arcsine law",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosContractedZeros.decay_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosContractedZeros",
+      "title": "Orthogonality, contraction of real zeros and slow variation",
+      "file": "Definitions/Def_Prove2MeErdosContractedZeros.lean",
+      "natural_language_statement": "Use a bounded positive weight w on the real line with integrable |x|ᵐw(x) for every nonnegative integer m. Let Pₙ be its monic orthogonal polynomials of degree n. For n ≥ 2 affinely map the smallest and largest zeros to −1 and 1, respectively, and take arccos of each mapped zero. The angular law requires frequency tending to (b−a)/π on every open arc (a,b) in [0,π]. Slow variation means the ratio at arguments cs and s tends to one for every c > 0, taking the integer part of cs for sequences.\n\nP. Erdős, On the distribution of the roots of orthogonal polynomials, p. 146, conjecture following (3), <https://users.renyi.hu/~p_erdos/1972-15.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, A rapidly decaying weight whose contracted zeros violate the arcsine law, https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/PROOF.md (problem source, P. Erdős, On the distribution of the roots of orthogonal polynomials, p. 146, conjecture following (3), https://users.renyi.hu/~p_erdos/1972-15.pdf#page=2)",
+      "tags": [
+        "orthogonal-polynomials",
+        "arcsine-law",
+        "regular-variation"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "36a500aae0e0d14553309c1ca179bcee851d1dadec536c6076bcd83a532c6bea"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosContractedZeros.decay_counterexample",
+      "title": "A rapidly decaying weight whose contracted zeros violate the arcsine law",
+      "file": "missions/erdos-contracted-zeros/goal.lean",
+      "natural_language_statement": "There are such w and P and an even real function Q extending to an entire function, with Q″ ≥ 2, Q′(x)/x nondecreasing for x > 0 and w = exp(−Q). For every k > 0, w(x) = o(exp(−|x|ᵏ)) at infinity. Every Pₙ has n simple real zeros, yet the frequency on (π/3,2π/3) fails to tend to 1/3.\n\nP. Erdős, On the distribution of the roots of orthogonal polynomials, p. 146, conjecture following (3), <https://users.renyi.hu/~p_erdos/1972-15.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, A rapidly decaying weight whose contracted zeros violate the arcsine law, https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/PROOF.md (problem source, P. Erdős, On the distribution of the roots of orthogonal polynomials, p. 146, conjecture following (3), https://users.renyi.hu/~p_erdos/1972-15.pdf#page=2)",
+      "tags": [
+        "orthogonal-polynomials",
+        "arcsine-law",
+        "regular-variation"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "441be5d71324babcd64ff6395d69aae0f10517127bc0ec8eb095b7cc93b90787"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosContractedZeros.monotone_tails_criterion",
+      "title": "Characterizing the angular law by the widths of the weight levels",
+      "file": "missions/erdos-contracted-zeros/erdos-contracted-zeros-monotone.lean",
+      "natural_language_statement": "For any bounded positive weight with finite absolute moments of every order and any X > 0 with w(x) and w(−x) nonincreasing for x ≥ X, the angular law is equivalent to slow variation of the span between the extreme zeros of Pₙ. Slow variation of these spans is equivalent to slow variation in s of the sum of the two suprema of x ≥ X satisfying w(x) ≥ exp(−s) and w(−x) ≥ exp(−s), respectively.\n\nP. Erdős, On the distribution of the roots of orthogonal polynomials, p. 146, conjecture following (3), <https://users.renyi.hu/~p_erdos/1972-15.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, A rapidly decaying weight whose contracted zeros violate the arcsine law, https://github.com/1337isnot1337/solved-conjectures/blob/4e2fe92935bd6f520e55bc81abbbe729012ba59e/research/erdos-contracted-zeros/PROOF.md (problem source, P. Erdős, On the distribution of the roots of orthogonal polynomials, p. 146, conjecture following (3), https://users.renyi.hu/~p_erdos/1972-15.pdf#page=2)",
+      "tags": [
+        "orthogonal-polynomials",
+        "arcsine-law",
+        "regular-variation"
+      ],
+      "readback": "erdos-contracted-zeros-monotone-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "ba3ef2d23d947c0fdfc8f175776ac096cecf8a39bd821069d2930152f19bd926"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeErdosContractedZeros.monotone_tails_criterion"
+  ]
+}
