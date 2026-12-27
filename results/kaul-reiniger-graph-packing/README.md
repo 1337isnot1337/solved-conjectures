@@ -20,4 +20,4 @@ In the [two separate degree-sum inequalities](https://github.com/1337isnot1337/s
 
 [Sources and independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/REVIEW.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/check.py) · [Original paper](https://doi.org/10.1007/s00493-022-4932-3)
 
-The written results are [proved in Lean](FORMALIZATION.md). **Lean status:** full. They do not settle the [Bollobás–Eldridge–Catlin maximum-degree conjecture](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-bollob-s-eldridge-catlin-graph-packing-conjecture).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) [formalized the written results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/FORMALIZATION.md) with Claude Sonnet 5.6. **Lean status:** full. These results do not settle the [Bollobás–Eldridge–Catlin maximum-degree conjecture](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-bollob-s-eldridge-catlin-graph-packing-conjecture).

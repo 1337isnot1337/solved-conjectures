@@ -1,6 +1,6 @@
 # Lean formalization of the Kaul–Reiniger packing results
 
-The written results on this topic are formalized in Lean 4 with Mathlib. The entry module is [`KaulReinigerGraphPacking.lean`](../../lean/Conjectures/KaulReinigerGraphPacking.lean); its submodules are in the folder [`KaulReinigerGraphPacking`](../../lean/Conjectures/KaulReinigerGraphPacking/Basic.lean). All names below are in the namespace `KaulReinigerGraphPacking`. The theorems listed here depend only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3196) with Claude Sonnet 5.6. The entry module is [`KaulReinigerGraphPacking.lean`](../../lean/Conjectures/KaulReinigerGraphPacking.lean); its submodules are in the [KaulReinigerGraphPacking directory](https://github.com/1337isnot1337/solved-conjectures/tree/main/lean/Conjectures/KaulReinigerGraphPacking). All names below are in the namespace `KaulReinigerGraphPacking`. The theorems listed here depend only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
 
