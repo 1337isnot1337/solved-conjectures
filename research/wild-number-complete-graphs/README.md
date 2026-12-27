@@ -24,7 +24,7 @@ A start is a six-set which, together with the root, has no tripled colour and ad
 
 These improve on [one at 44](exchanges44.md), [two at 45](exchanges.md), [six at 46](extensions.md) and [nine at 46](structure-count.md). Each pair of vertices belongs to at least [eight rainbow five-sets](structure.md#eight-rainbow-five-sets-through-a-prescribed-pair). A score of at most 39 always suffices for completion.
 
-The [Lean proof of the rainbow count](WildRootCount.lean) uses only the factorization and its order. The [start count](WildRootStarts.lean) assumes the [local extension bound](rooted-five.md#consequence-for-starts) for each six-point core.
+The [rainbow count](WildRootCount.lean) and the [sixteen-start bound](WildTransfer.lean) are both proved in Lean from the one-factorization and its order. The [verification notes](rooted-five.md#checks-and-scope) explain how the finite extension checks apply to an arbitrary factorization. A [particular split at score 46](regroup46.md#a-failed-minimum-at-46) can still fail to complete.
 
 If the prescribed root lies in a [rainbow six-set](pivot42.md), a start of score at most 42 keeps the root and at least four of the other five vertices. One example has minimum 45 on every direct extension of the whole six-set. A rainbow six-set need not exist through the root.
 

@@ -182,7 +182,15 @@ There are at least $`3\cdot71=213`$ units in all and $`15\cdot14=210`$. Thus at 
 
 [WildRootCount.lean](WildRootCount.lean) proves `WildFour.Factorization.Rooted.rainbow_through` for any factorization on sixteen vertices and any prescribed point, without a search or a counting hypothesis. [WildRootMoments.lean](WildRootMoments.lean) uses the ordinary-triple calculation of the mixed count. The final Lean arithmetic combines repetitions into $`r=d+2t`$ and keeps the difference between the pair count $`\sum_Q\binom{q}{2}`$ and its lower bound $`315-6r`$. The written calculation above keeps $`d,t`$ separate.
 
-[WildRootSurplus.lean](WildRootSurplus.lean) proves the extension sum of 30 and the lower bound of three units per rainbow five-set in aggregate. [WildRootFees.lean](WildRootFees.lean) proves the fourteen-unit cap. In [WildRootStarts.lean](WildRootStarts.lean), `starts_of_transfer` deduces the bound of sixteen starts assuming the per-core transfer above. This hypothesis requires the total paid by each productive core to its qualifying extensions to cover the units it receives. The earlier extension tests supply that step in the written proof.
+[WildRootSurplus.lean](WildRootSurplus.lean) proves the extension sum of 30 and the lower bound of three units per rainbow five-set in aggregate. [WildRootFees.lean](WildRootFees.lean) proves the fourteen-unit cap. In [WildRootStarts.lean](WildRootStarts.lean), `starts_of_transfer` reduces the count to the inequality between the units paid and received by each productive core.
+
+[WildTransfer.lean](WildTransfer.lean) proves that inequality for every productive core. The proof uses the [existing mask checks](WildExtensions.lean) as follows.
+
+1. [Label the core](WildTransferOld.lean), fixing the root. With no doubles there is one case, with one double there are two cases, and with two doubles the [orbit calculation](WildTransferOrbit.lean) gives eleven cases.
+2. [Encode a valid extension](WildTransferAssign.lean) by recording at each old vertex a blank for an absent colour or the old edge whose colour is repeated. [Locate the assignment](WildTransferColumns.lean) in the finite table. The [local implication](WildTransferLocal.lean) and the [split correspondence](WildTransferSplit.lean) turn a successful table entry into a legal split of score at most 46.
+3. [Sum the charges](WildTransferBounds.lean) using the [capacity of each slot](WildTransferCapacity.lean) and the [row bounds](WildTransferRows.lean). This supplies the required payment even when some extensions fail.
+
+The resulting theorem `sixteen_splits` assumes only the one-factorization and the order of the graph. It displays the two triples, the restrictions on their colours and the score bound. No Python output is used by Lean. The proof concerns starts, leaving open whether any of them can be completed on the remaining nine vertices.
 
 Run the Lean replay from the repository root in the pinned environment.
 
@@ -190,7 +198,7 @@ Run the Lean replay from the repository root in the pinned environment.
 (cd lean && lake env bash ../research/wild-number-complete-graphs/verify_rooted.sh)
 ```
 
-The verifier builds and kernel-replays 30 modules under Lean 4.35.0. It checks five statements and audits all 48 new public theorems, which use only `propext`, `Classical.choice` and `Quot.sound`.
+The verifier builds and kernel-replays 47 modules under Lean 4.35.0. It checks eight statements and audits 97 public theorems, which use only `propext`, `Classical.choice` and `Quot.sound`.
 
 For an arithmetic check on examples and a replay of the earlier [local extension tests](extensions.md), run the following from the repository root with Python 3.10 or newer.
 
@@ -211,4 +219,4 @@ The first script checks all 15 nonfull leaf patterns and all 26 link counts sati
 
 The first three examples come from [anchor.py](anchor.py), including [Boruszewski's score-40 example](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/score40-trap.json). The fourth has an internal one-factorization on vertices 0 through 5. In the fifth we switch colours 3 and 6 around the alternating cycle $`2,4,14,12,2`$ to exercise the two-centre case. The checker verifies the matching property for every example, counts leaf pairs directly and checks the multiplicity correction. These examples do not establish sharpness.
 
-Clear1nsight used OpenAI Codex to develop this counting argument and implement the example checks. The earlier extension and endgame results are used as cited.
+Clear1nsight used OpenAI Codex to develop the proof, formalize it in Lean and implement the example checks. The earlier extension and endgame results are used as cited.
