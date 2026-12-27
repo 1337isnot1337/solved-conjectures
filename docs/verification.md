@@ -141,9 +141,15 @@ python3 -B results/stanley-pure-o-sequence/check_hyperplane.py
 python3 -B results/stanley-pure-o-sequence/check_flat.py
 python3 -B results/stanley-pure-o-sequence/check_laminar.py
 python3 -B results/stanley-pure-o-sequence/check_half.py
+python3 -B -O results/stanley-pure-o-sequence/check_dual_boxes.py
+python3 -B -O results/stanley-pure-o-sequence/check_weighted_rank_three.py
+python3 -B -O results/stanley-pure-o-sequence/check_pointed_rank_three.py
+python3 -B -O results/stanley-pure-o-sequence/check_fixed_contraction.py
 ```
 
-The first two check the algebraic dimensions, degree bounds and hyperplane construction. The next two check the graded identities, divisor closure, extension and comparison under truncation. The [half-weight check](../results/stanley-pure-o-sequence/half.md#scope-and-checks) tests quotient dimensions and exterior ranks on six examples. These are finite checks of written partial theorems.
+The first two check the algebraic dimensions, degree bounds and hyperplane construction. The next two check the graded identities, divisor closure, extension and comparison under truncation. The [half-weight check](../results/stanley-pure-o-sequence/half.md#scope-and-checks) tests quotient dimensions and exterior ranks on six examples.
+
+The [series-length checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three-audit.md) compare signed flat and box counts with direct enumeration on 1,530 weighted inputs and 6,852 box triples. They check the weighted construction on 365 local configurations and three full expansions. The [2-sum check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-audit.md) tests 445 local rule choices on length grids including zero and two assemblies of uniform pieces. The [fixed-contraction check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/asymptotic-audit.md) verifies box and binomial identities and assembles a pure order ideal on a binary example with a Fano contraction. These are finite checks of written partial theorems.
 
 ## Rota’s basis conjecture: common-reference exchange distance
 

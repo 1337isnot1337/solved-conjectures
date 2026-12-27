@@ -54,6 +54,10 @@ A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemere
 
 A new Lean module proves the [rank-three reduction and three sufficient conditions](results/conforti-cornuejols-rank-three/FORMALIZATION.md), taking the published theorem that the packing property implies idealness as an explicit hypothesis. The entry's Lean status becomes partial. The conjecture remains open.
 
+## 27 December 2026 — Three partial results on Stanley’s pure O-sequence conjecture
+
+OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loopless matroids of each fixed rank with series classes of size at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/short-series.md). They also give a [construction for simultaneous pointed 2-sums on hosts of rank at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-rank-three.md), including [arbitrary series lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three.md), and a [finite reduction for each bound on the last nonzero h-number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/dual-boxes.md). The general question remains open.
+
 ## 27 December 2026 — Lean proof of the Erdős 509 quadratic composition bound
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
