@@ -1,5 +1,29 @@
 # History
 
+## 27 December 2026 — A positive operator whose range is not order-closed
+
+Claude and Cinna Davis [give](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/README.md) a positive operator on the space of functions with the Baire property modulo meager sets whose range is not closed under suprema of increasing sequences. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap37.pdf) (375Z). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/PROOF.md) uses an irrational rotation and Baire’s theorem.
+
+## 27 December 2026 — Rothberger’s property on the Sorgenfrey line
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/README.md) that ZFC does not decide whether the usual topology and the Sorgenfrey topology of the line have the same sets with Rothberger’s property. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap53.pdf) (534Z(e)). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/PROOF.md) finds a closed copy of the irrational numbers in the Sorgenfrey line.
+
+## 27 December 2026 — Liftings that respect coordinates
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md) that every product of probability spaces has a lifting that respects coordinates. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf) (346Z(a)). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/PROOF.md) chooses ultrafilters for finitely many points on a larger product and uses compactness.
+
+## 27 December 2026 — Two invariant measures on a homogeneous compact space
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) a homogeneous compact Hausdorff space with two different Radon probability measures that are invariant under all of its homeomorphisms. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap44.pdf) (442Z). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) splits points of a Cantor set, chosen by a transfinite recursion, so that few homeomorphisms remain.
+
+## 27 December 2026 — Lower densities and permutations
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) that the coin-tossing measure on infinite sequences has no lower density that is invariant under all permutations of the coordinates. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf) (346Z(b)). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/PROOF.md) uses a random series that converges only conditionally and groups of three terms with sum zero.
+
+## 27 December 2026 — Hausdorff measures of the plane and the line
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) that ZFC does not decide whether the plane with one-dimensional Hausdorff measure and the line with ½-dimensional Hausdorff measure are isomorphic measure spaces. This answers a question in [Fremlin’s *Measure Theory*](https://www1.essex.ac.uk/maths/people/fremlin/chap47.pdf) (471Z(a)). The isomorphism under the continuum hypothesis uses the method of Elekes. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) that there may be no isomorphism compares overlapping discs with overlapping intervals.
+
 ## 27 December 2026 — An amenable locally compact group that is not elementary
 
 Claude and Cinna Davis answer Wesolek’s question, [Problem 9.6 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8) and Problem 19.107 of the *Kourovka Notebook*. An amenable totally disconnected locally compact second countable group [need not be elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md) constructs amenable groups of arbitrarily large countable rank and then uses the Kunen–Martin theorem.

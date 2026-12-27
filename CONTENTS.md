@@ -745,6 +745,18 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Krill’s problems on trees and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/README.md) | Trees without the κ-Erdős–Pósa property, trees of size $`\kappa`$ that are not proper subgraphs of themselves, and $`\kappa`$ pairwise non-embeddable trees all exist exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal. Part of this follows from a 1982 theorem of Shelah. For trees without infinite paths the second threshold is a smaller strongly inaccessible cardinal. The κ-, μ- and finite Erdős–Pósa properties of infinite graphs are not equivalent. Whether the finite property implies the $`\aleph_0`$ version stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) |
 
+## Rothberger’s property on the line
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Fremlin’s question on Rothberger’s property and the Sorgenfrey line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/README.md) | [Problem 534Z(e)](https://www1.essex.ac.uk/maths/people/fremlin/chap53.pdf) of *Measure Theory*, Volume 5, asks whether the same sets of real numbers have Rothberger’s property for the usual topology and for the Sorgenfrey topology. This is independent of ZFC. It holds exactly if every strong measure zero set of irrational numbers has Rothberger’s property in the space of irrational numbers. So it fails under Martin’s axiom and holds under the Borel conjecture. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/REVIEW.md) |
+
+## Ranges of positive operators
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Fremlin’s question on the range of a positive operator](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/README.md) | [Problem 375Z](https://www1.essex.ac.uk/maths/people/fremlin/chap37.pdf) of *Measure Theory*, Volume 3, asks whether the range of every positive linear operator on $`L^0(\mathfrak G)`$ is order-closed, where $`\mathfrak G`$ is the regular open algebra of the line. It need not be. For an irrational rotation $`\varphi`$ of the circle and $`Tf=f+f\circ\varphi`$, every nonnegative function is the supremum of an increasing sequence in the range, but the range is not the whole space. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/REVIEW.md) |
+
 ## Weak selections on metrizable spaces
 
 | Result | Scope | Lean status | Evidence |
@@ -909,6 +921,25 @@ These entries have later solutions, pending claims or earlier work that affects 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | [Question 1.1](https://arxiv.org/abs/2609.27192v1) asks whether a convex body in $`\mathbb R^n`$ is a ball if each of its projections of a fixed dimension $`j`$ is completely symmetric up to translation, where $`2\le j\le n-1`$ and the symmetry group may vary. The answer is yes for every $`j\ge3`$. The authors proved it for bodies with a centre of symmetry and gave counterexamples for $`j=2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/REVIEW.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/check.py) |
+
+## Hausdorff measures
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Fremlin’s question on Hausdorff measures of the plane and the line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) | [Problem 471Z(a)](https://www1.essex.ac.uk/maths/people/fremlin/chap47.pdf) of *Measure Theory*, Volume 4, asks whether the plane with one-dimensional Hausdorff measure and the line with ½-dimensional Hausdorff measure are isomorphic measure spaces. ZFC does not decide this. They are isomorphic under the continuum hypothesis, by the method of Elekes. They are not isomorphic if non(N) < cov(N) for the Lebesgue null ideal N, for example after adding many random reals. In ZFC no isomorphism is a Borel map. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) |
+
+## Liftings and lower densities
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Fremlin’s question on liftings that respect coordinates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md) | [Problem 346Z(a)](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf) of *Measure Theory*, Volume 3, asks whether the product of any family of probability spaces has a lifting that respects coordinates. This means that the representative of a set depends only on the coordinates on which the set depends. Such a lifting always exists. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/REVIEW.md) |
+| [Fremlin’s question on permutation-invariant lower densities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) | [Problem 346Z(b)](https://www1.essex.ac.uk/maths/people/fremlin/chap34.pdf) of *Measure Theory*, Volume 3, asks whether the usual measure on $`\{0,1\}^{\mathbb N}`$ has a lower density that is invariant under all permutations of the coordinates. There is none, and the same holds for infinite products of copies of any probability space that has an event of probability strictly between 0 and 1. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/REVIEW.md) |
+
+## Invariant measures on homogeneous spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Fremlin’s question on invariant measures of homogeneous compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) | [Problem 442Z](https://www1.essex.ac.uk/maths/people/fremlin/chap44.pdf) of *Measure Theory*, Volume 4, asks whether a compact Hausdorff space whose homeomorphisms act transitively has at most one Radon probability measure invariant under all of them. It need not. There is such a space, constructed in ZFC, whose invariant Radon probability measures form a segment with two different end points. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/REVIEW.md) |
 
 ## Completions of metric spaces
 
