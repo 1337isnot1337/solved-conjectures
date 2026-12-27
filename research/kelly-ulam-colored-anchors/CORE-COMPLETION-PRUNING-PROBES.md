@@ -55,7 +55,7 @@ C_{J+r}(z)=C_J(z)+\frac{(1+\mathbf1^T R_J(z)r)^2}{s_r(z)}.
 ```
 
 
-Thus two such extensions with the same generalized spectrum have equal s_r and equal squares of 1+1^T R_J r. These are rational functions with limit one at infinity, hence the square roots agree. In particular their mask difference annihilates every all-ones walk vector of J. This identity is classical rooted generalized cospectrality; see Wang–Wen–Guo (2025), Theorem 3 and its proof, and the [earlier repository spectral-width theorem](../../results/kelly-ulam-nonmain-spectral-width/PROOF.md) for its use on ordinary decks.
+Thus two such extensions with the same generalized spectrum have equal s_r and equal squares of 1+1^T R_J r. These are rational functions with limit one at infinity, hence the square roots agree. In particular their mask difference annihilates every all-ones walk vector of J. This identity is classical rooted generalized cospectrality; see Wang–Wen–Guo (2025), Theorem 3 and its proof, and the [earlier repository spectral-width theorem](https://github.com/1337isnot1337/solved-conjectures/blob/141bd72004f3bcd8d8233b06bf695ff0d970a46f/results/kelly-ulam-nonmain-spectral-width/PROOF.md) for its use on ordinary decks.
 
 Apply this first to the bare Q and its extensions to the common B. Next apply it to the fixed disjoint graph D union F, using the known mask on F (its branch roots) and b on Q, zero on all D-exterior vertices. This disjoint graph is the fixed base of every full completion. Let J_Q embed a vector on Q into the vertices of D by zero extension.
 
