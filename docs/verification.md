@@ -1532,7 +1532,7 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 python3 -I -B results/best-marbach-stones-wanless/check_cover.py
 ```
 
-The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/check_cover.py) counts transversals, all covers of size one more than the order and the minimal covers among them. It checks nine squares through order eight, the 289 three-class arrays of order two with common line parity and multiplicity at most two, and 36 more examples in three through five classes. These examples cross-check the proof. They are not used in its deduction.
+The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/check_cover.py) counts transversals, all covers of size one more than the order and the minimal covers among them. It checks nine squares through order eight, the 289 three-class arrays of order two with common line parity and multiplicity at most two, and 36 more box tests in three through five classes. These examples cross-check the proof. They are not used in its deduction.
 
 ## Ryser–Brualdi–Stein near-transversals
 

@@ -149,7 +149,8 @@ def run_arrays(rng):
     print("order-two tensors by (line parity, simple)", sorted(cases.items()))
 
     # A binary box changes every line count by an even amount. Start from
-    # either the empty array or the addition table, then toggle two boxes.
+    # either the empty array or the addition table. Toggle two boxes at order
+    # four and one at order two, where the box is the whole array.
     for n, d in ((4, 3), (2, 4), (2, 5)):
         for odd in (0, 1):
             for _ in range(6):
