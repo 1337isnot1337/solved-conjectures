@@ -184,9 +184,9 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
 
 
 PARTIAL_CATEGORIES = {
-    "pythagorean-averages": "Number theory, packing and partitions",
     "erdos-hajnal-ordinal-pentagon": "Graph theory and discrete geometry",
     "erdos-628-antiprismatic": "Graph theory and discrete geometry",
+    "pythagorean-averages": "Number theory, packing and partitions",
     "erdos-lovasz-simmons-straus-line-crossings": "Graph theory and discrete geometry",
     "erdos-faudree-rousseau-schelp-tree-splits": "Graph theory and discrete geometry",
     "erdos-kleitman-maximal-unions": "Combinatorics",
@@ -351,10 +351,10 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
-    "Pythagorean recurrence in multiplicative actions": "pythagorean-averages",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
+    "Pythagorean recurrence in multiplicative actions": "pythagorean-averages",
     "Erdős–Lovász–Simmons–Straus on line crossings": "erdos-lovasz-simmons-straus-line-crossings",
     "Erdős–Hajnal on finite coloring numbers": "erdos-hajnal-finite-coloring-number",
     "Erdős–Révész on ties among the longest head runs": "erdos-revesz-longest-head-runs",
@@ -578,7 +578,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s spanning hypercube problem": "erdos-1035-spanning-hypercube",
     "Ruzsa’s question on progressions in uniform sets": "ruzsa-uniform-progressions",
     "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
-    "Mixing profiles from a prescribed vertex of a regular expander": "transitive-expander-cutoff",
+    "Cutoff and mixing profiles on expanders": "transitive-expander-cutoff",
     "Ramsey growth, balanced colourings and stability": "erdos-77-ramsey-limit",
     "Shannon capacity and the limits of finite product tests": "shannon-capacity",
     "Relay channels, initial slope and exponential converse": "relay-initial-slope",

@@ -1,12 +1,16 @@
 # History
 
-## 27 December 2026 — Pythagorean averages under prime approximation
+## 26 December 2026 — Lean proof of the Ackelsberg–Richter common-radius obstruction
 
-The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
+A new Lean module proves the [common-radius dimension bound](results/ackelsberg-richter-density-freiman/FORMALIZATION.md): a Bohr set of rank $`s`$ and common radius at least $`1/(2p)`$ has density at least $`(2p+1)^{-s}`$, hence the sets $`A_Q`$ need logarithmic rank. The entry’s Lean status becomes partial. The positive direction is not formalized.
 
 ## 27 December 2026 — Lean proof of Shallit’s residue-length lemma
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
+
+## 27 December 2026 — Pythagorean averages under prime approximation
+
+The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
 
 ## 27 December 2026 — Vertex-transitive Seymour orientations
 
@@ -83,6 +87,10 @@ A new Lean module proves the [exact threshold for equal matchings](results/gyarf
 ## 27 December 2026 — Lean proof of the path irregular host theorems
 
 A new Lean module proves the [even and simultaneous induced path irregular hosts](results/erdos-irregular-path-hosts/FORMALIZATION.md).
+
+## 27 December 2026 — A cutoff criterion for transitive expanders
+
+The [orbit variance bound](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) gives cutoff when an abelian group of automorphisms has a subpolynomial number of orbits. A [Cayley graph criterion](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md) uses the number of conjugacy classes. Two examples show the range and limits of the symmetry assumptions. Peres’s question remains open for general bounded-degree vertex-transitive expanders.
 
 ## 27 December 2026 — Lean proof of the weak Δ-system bounds
 
