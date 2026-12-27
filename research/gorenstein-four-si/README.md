@@ -31,15 +31,15 @@ The first equality follows by the perfect socle pairing, the second by rank and 
 
 For $`1\le c\le i+2`$ a failure requires
 ```math
-                      t_i>T(p),\qquad p=i+2-c.                    \tag{1}
+                      t_i>T(p-1),\qquad p=i+2-c.                    \tag{1}
 ```
-Indeed $`N_i-T(p)`$ is the sum of the first $`c`$ terms $`i+1,i,\dots`$, allowing a final zero. For $`c\le i`$ these are precisely the first terms of the degree-$`i`$ Macaulay expansion at that threshold. Increasing each binomial index and its upper argument by one adds $`c`$. For $`c=i+1,i+2`$ the threshold is $`N_i`$, whose permitted increase is $`i+2`$. The permitted increase is nondecreasing with the entry, as is also seen by adding successive monomials to a colex segment and counting extensions by their smallest variable or earlier variables.
+Indeed $`N_i-T(p-1)`$ equals $`\sum_{v=p}^{i+1} v`$, the first $`c`$ terms of $`i+1,i,\ldots,1,0`$. For $`c\le i`$ these are precisely the first terms of the degree-$`i`$ Macaulay expansion at that threshold. Increasing each binomial index and its upper argument by one adds $`c`$. For $`c=i+1,i+2`$ the threshold is $`N_i`$, whose permitted increase is $`i+2`$. The permitted increase is nondecreasing with the entry, as is also seen by adding successive monomials to a colex segment and counting extensions by their smallest variable or earlier variables.
 
 For later use, a nonzero form $`P`$ of degree $`d\le i`$ gives
 ```math
      \dim (I:P)_{i-d}-\dim (I:P)_{i-d-1}\le N_{i-d}.              \tag{2}
 ```
-This follows from unimodality of $`S/(I:P)`$, Gorenstein of socle degree $`e-d`$ if $`P\notin I`$, using $`i-d\le(e-d)/2`$. When $`P\in I`$ it is equality. Thus $`I_i`$ cannot have a common factor of degree $`d\ge c`$. Otherwise all of $`I_{i-1}`$ is divisible by the factor too, and (2) gives $`t_i\le N_{i-d}\le T(p)`$.
+This follows from unimodality of $`S/(I:P)`$, Gorenstein of socle degree $`e-d`$ if $`P\notin I`$, using $`i-d\le(e-d)/2`$. When $`P\in I`$ it is equality. Thus $`I_i`$ cannot have a common factor of degree $`d\ge c`$. Otherwise all of $`I_{i-1}`$ is divisible by the factor too, and (2) gives $`t_i\le N_{i-d}\le T(p-1)`$.
 
 Let $`U`$ be the restriction of $`I_i`$ to the general projective line $`\lambda`$ cut out by $`L,M`$. It is nonzero by (1). In its binary polynomial ring $`R`$ define
 ```math
@@ -69,7 +69,7 @@ where the colon consists of degree $`i-d`$ forms in that ring whose $`M^d`$-mult
 ```
 The kernel for restriction on $`V_j`$ is $`H V_{j+1}`$. Extend any solution rationally near a general $`H`$ by solving linear equations of constant rank. Differentiation in a linear direction $`Y`$ gives $`H^{j-1}(jYv+H\dot v)\in V`$. Reduction modulo $`H`$ proves the inclusion. Applied to $`J_i`$ with $`H=M`$, the inclusion gives $`Z_j\subset U_j`$, proving (4). Since $`t_i=\dim J_i+s`$, we obtain
 ```math
-             s>T(p)-\sum_\nu T(q_\nu).                           \tag{5}
+             s>T(p-1)-\sum_\nu T(q_\nu).                           \tag{5}
 ```
 
 Put $`W=(0:_A L)_{i-1}`$ and $`W'=(0:_A L)_{e-i}`$. These are the two kernels of the pairing
@@ -115,7 +115,7 @@ Put $`n=p-2`$ and $`b=n-q_1`$. Then $`1\le b`$ and $`\sum q_\nu\le n`$. A Hilber
 ```
 If $`q_1\le n/2`$ then $`\sum q_\nu^2\le n^2/2`$ and $`\sum q_\nu^3\le n^3/4`$. Inequality (5) gives $`s>n^2/4`$, contradicting (6) and (7). In particular $`q_1>q_2`$. Concentrating the remaining sum into a single part gives
 ```math
-  s>2n+3+b(n-b),\qquad
+  s>n+1+b(n-b),\qquad
   2(n+7)s\le n^3-n-3n b(n-b).
 ```
 Hence $`n^2>5b(n-b)`$. Since $`n>2b`$, this implies $`n>3b`$. Put
@@ -161,7 +161,7 @@ Now $`W^\circ=H^\perp\subset W`$ has codimension at most $`\binom r2`$. For a ge
 
 Writing $`s_*=\dim(W\cap\bar V)`$, (5) and (8) now give
 ```math
- s_*\ge s-\binom r2>T(p)-T(q)-T(b)=qb+2p-1.                   \tag{10}
+ s_*\ge s-\binom r2>T(p-1)-T(q)-T(b)=qb+p-1.                   \tag{10}
 ```
 
 ### 4.2. A lower bound for the fixed space
@@ -287,6 +287,6 @@ The last step uses $`q>2\beta`$. By monotonicity of the ranks $`y_u`$ and (14),
 ```
 Thus $`\delta\le (2q-\beta)\beta/3+\beta^2\le q\beta`$. Substitution into (15) and use of (13) give
 ```math
-           t_i\le T(q)+T(\beta)+q\beta=T(q+\beta)\le T(p).
+           t_i\le T(q)+T(\beta)+q\beta=T(q+\beta)\le T(p-2).
 ```
 This contradicts (1), proving the theorem.
