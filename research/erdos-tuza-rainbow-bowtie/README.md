@@ -1,5 +1,7 @@
 # A local palette restriction for the six-color bowtie
 
+For [six nearly equal classes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/SIX.md) with one color per class pair and within each class up to $`o(d^2)`$ exceptions, the sharp bound is $`\Omega(d^4)`$. This covers the six-part pattern of 6l5uar as well as all other such tables.
+
 For [any prescribed color](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/ACTIVE.md), at least $`4d+2`$ vertices belong to a rainbow triangle using it. Thus if there is no rainbow bowtie, at most $`2d-1`$ vertices can realize the ten palettes omitting that color.
 
 The [uniform cut theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/NEARCUT.md) proves the sharp lower bound $`\Omega(d^3)`$ if three colors are used inside the two parts and the other three across, with $`o(d)`$ errors at each vertex uniformly. No pattern of individual colors is required.
