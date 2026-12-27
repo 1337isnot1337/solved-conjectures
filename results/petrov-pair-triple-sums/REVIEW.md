@@ -22,6 +22,8 @@ SHA-256 digests of the texts as reviewed follow.
 
 The higher-order file with that reference has SHA-256 `b03d3324c6b0483709212a3601d95a6097fa308807c258eb54d4dee3b48d20b1`.
 
+In the published finite comparison, the two row separators in the display defining the three corrections in Section 1 start the following lines so that GitHub renders the display correctly. The published SHA-256 is `d3584c9a4e5487521b05dd21bac0fb16ea4996badfdffa0b0128c12331df6d1d`. Moving both separators back to the preceding commas restores the reviewed file byte for byte.
+
 ## Small checks by hand
 
 For $`i=j=1`$ the six points are $`0,1,2,4,5,6`$. The pair sums fill $`[1,11]`$ and the triple sums fill $`[3,15]`$ except for $`4,14`$. For $`i=1,j=2`$ the points are $`0,1,3,5,7,8`$. The pairs fill $`[1,15]`$ except for $`2,14`$ and the triples fill $`[4,20]`$ except for $`5,7,17,19`$. These give the two possible common counts $`11`$ and $`13`$.

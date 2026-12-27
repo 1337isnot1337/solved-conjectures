@@ -23,9 +23,9 @@ Translate so that the endpoints of $`A`$ are $`0,D`$. Write
 In $`G=\mathbb Z/D\mathbb Z`$ let $`R`$ be the image of $`U`$, and put $`r=|R|`$. We can treat $`B`$ as a subset of $`G`$ since it consists of different elements of $`[1,D-1]`$. The sums in $`U`$ are still ordinary integers. Define
 ```math
  \begin{aligned}
- \delta&=\mathbf 1_{\{D\in U\}}=\mathbf 1_{\{0\in R\}},\\
- q&=|\{x\in B:x,x+D\in U\}|,\\
- E&=|(3\wedge B)\setminus(U\cup(U+D)\cup(B+D))|.
+ \delta&=\mathbf 1_{\{D\in U\}}=\mathbf 1_{\{0\in R\}},
+ \\ q&=|\{x\in B:x,x+D\in U\}|,
+ \\ E&=|(3\wedge B)\setminus(U\cup(U+D)\cup(B+D))|.
  \end{aligned}
 ```
 Then
