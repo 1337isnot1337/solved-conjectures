@@ -4,6 +4,10 @@
 
 For the [submatrix question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26), the worst minimum square side is asymptotic to $\sqrt{n\log n/2}$. A [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/MISSING.md) gives the asymptotic number of distinct symbols guaranteed for every pair of sublinear side lengths. The [cover consequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/COVER-SIZE.md) determines the leading term of the worst deficit of a largest minimal cover from $3n$.
 
+## 27 December 2026 — Conventional powers of nonnegative matrices
+
+The [critical exponent proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give the sharp threshold under scaled row diagonal dominance and when each nonloop directed cycle misses at most two vertices in orders six and higher. The unrestricted [question about conventional powers](https://github.com/1337isnot1337/solved-conjectures/issues/1587) remains open.
+
 ## 27 December 2026 — Sumset growth in rectangles and abelian groups
 
 OpenAI Codex and Cinna Davis prove Bulinski’s rectangular geometric mean for [diagonal patterns](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bulinski-rectangular-density/diagonal.md), including his Example 1.13, and for [limits with a bound on local concentration](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bulinski-rectangular-density/profiles.md). A [count of final sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bulinski-rectangular-density/ENDPOINT-COUNTS.md) gives the sharp bound $`|2B|\le K(K+1)|P|/2`$ for $`K=|P+B|/|P|`$, with equality examples at every positive integer ratio. It yields another [two-row case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bulinski-rectangular-density/TWO-ROWS.md). The [measure argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bulinski-rectangular-density/actions.md) strengthens both Banach-density bounds of Bulinski and Fish. The unrestricted rectangular inequality remains open.
@@ -11,6 +15,10 @@ OpenAI Codex and Cinna Davis prove Bulinski’s rectangular geometric mean for [
 ## 27 December 2026 — Clique saturation under a maximum degree bound
 
 OpenAI Codex and Cinna Davis prove [Conjecture 1 of Alon, Erdős, Holzman and Krivelevich](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md). Three neighborhoods suffice for every clique size at least four. The [separate bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) give the order of the smallest maximum degree even when the clique size grows with the graph.
+
+## 27 December 2026 — Maximal triangle-free colourings below the continuum
+
+OpenAI Codex and Cinna Davis answer [Lambie-Hanson and Soukup’s Problems 5.3–5.5](https://arxiv.org/pdf/2002.02480v2#page=15) and the [strict-inequality question from the 2022 Winter School](https://www.winterschool.eu/files/1311-Problem_Session.pdf#page=2). Every [sufficiently small colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md) extends. In a [Sacks extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md), a maximal example on the first uncountable cardinal has fewer vertices than there are reals. Every uncountable subset contains a monochromatic odd cycle. Both written proofs have [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md).
 
 ## 27 December 2026 — Equal-volume simplices through dimension eleven
 
@@ -107,6 +115,10 @@ A new Lean module proves the [residue-length lemma](results/shallit-divisibility
 ## 27 December 2026 — Lean proof of the second-largest-terminal constant
 
 The [Lean corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term.lean) combines two results contributed by Jaaaayden in [PR 3077](https://github.com/1337isnot1337/solved-conjectures/pull/3077) to obtain the leading term of Pantone–Bóna’s Conjecture 6.3. The differential-equation question is separate.
+
+## 27 December 2026 — Alternating records for multicolour triangles
+
+The [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating.md) for Erdős 554 raises the triangle lower bound to $`(c\sqrt{k/\log k})^k`$ for all sufficiently large $`k`$. Its [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-554-odd-cycle-ratios/alternating-audit.md) records the prior bound and the external guessing theorem used for large palette differences. The five-cycle ratio remains open. The earlier Lean theorems are unchanged.
 
 ## 27 December 2026 — Pantone–Bóna asymptotics at length five
 
