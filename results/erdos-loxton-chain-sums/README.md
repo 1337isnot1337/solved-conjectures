@@ -42,8 +42,8 @@ A chain starting at 1 groups primes into blocks according to the successive rati
 * Written proof, with the answer to the power question in §§1–3, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/PROOF.md>
 * Source, mathematical checks and limits of the literature search, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/REVIEW.md>
 
-OpenAI Codex developed the proofs, wrote the manuscript and checked the arguments in separate review passes. No formal verification or external refereeing is claimed.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+OpenAI Codex developed the proofs, wrote the manuscript and checked the arguments in separate review passes. The power question has a [Lean proof](FORMALIZATION.md). No external refereeing is claimed.
+**Lean status:** partial. The power lower bound is [proved in Lean](FORMALIZATION.md); the growth asymptotics are not. The mission files below state both theorems with proof placeholders.
 
 [erdos-loxton-primorial-powers](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-loxton-primorial-powers) · [erdos-loxton-primorial-root](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-loxton-primorial-root)
 

@@ -1,0 +1,65 @@
+{
+  "name": "The maximum weighted area of a polynomial lemniscate",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosLemniscate.weighted_area_maximum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosLemniscate",
+      "title": "The unit lemniscate and weighted area",
+      "file": "Definitions/Def_Prove2MeErdosLemniscate.lean",
+      "natural_language_statement": "For a complex polynomial P, the unit sublevel set consists of z with |P(z)| ≤ 1. Its weighted area W(P) is the planar Lebesgue integral of |P| over this set. The admissible class in degree n consists of monic polynomials of that degree with a nonempty connected sublevel set.\n\nP. Erdős, Extremal problems on polynomials (1976), pp. 347–355, question on the maximum integral, <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/REVIEW.md>\n\nThe 1976 discussion starts at <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=5>. For the earlier degree-two stationarity equation see Huré and Hersant, equation (31), <https://arxiv.org/pdf/astro-ph/0703603#page=3>.",
+      "source": "OpenAI Codex and Cinna Davis, The maximum weighted area of a polynomial lemniscate, https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials (1976), pp. 347–355, question on the maximum integral, https://static.renyi.hu/~p_erdos/1976-12.pdf#page=6)",
+      "tags": [
+        "analysis",
+        "polynomials",
+        "complex-analysis",
+        "lemniscates"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "d511ed9ce3b2b1ec0c2e2357910996c2390401f84eafd50d1b6aceeb0ff1b9e2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosLemniscate.weighted_area_maximum",
+      "title": "The maximum weighted area of a polynomial lemniscate",
+      "file": "missions/erdos-lemniscate-weighted-area-maximum/goal.lean",
+      "natural_language_statement": "For every n ≥ 2 there is a radius a in (0,1) at which W(Xⁿ+t) is strictly largest over real t ≥ 0. Every monic polynomial P of degree n has integrable weight and satisfies W(P) ≤ W(Xⁿ+a). Equality holds precisely for P(X) = (X−c)ⁿ+b with complex c,b and |b| = a. Every equality case has a nonempty connected sublevel set.\n\nP. Erdős, Extremal problems on polynomials (1976), pp. 347–355, question on the maximum integral, <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/REVIEW.md>\n\nThe 1976 discussion starts at <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=5>. For the earlier degree-two stationarity equation see Huré and Hersant, equation (31), <https://arxiv.org/pdf/astro-ph/0703603#page=3>.",
+      "source": "OpenAI Codex and Cinna Davis, The maximum weighted area of a polynomial lemniscate, https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials (1976), pp. 347–355, question on the maximum integral, https://static.renyi.hu/~p_erdos/1976-12.pdf#page=6)",
+      "tags": [
+        "analysis",
+        "polynomials",
+        "complex-analysis",
+        "lemniscates"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f3e51115b1a386eae84b1157fc436e256ad0a3a190f609fae6d4435a8034ca94"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosLemniscate.weighted_area_asymptotic",
+      "title": "Second term in the maximum weighted area of a connected lemniscate",
+      "file": "missions/erdos-lemniscate-weighted-area-maximum/erdos-lemniscate-weighted-area-asymptotic.lean",
+      "natural_language_statement": "For every n ≥ 2 all admissible weights are integrable and the set of attainable weighted areas is nonempty with a finite least upper bound Mₙ. As n tends to infinity, n(1−Mₙ/π)−log n tends to 3(1−log 2).\n\nP. Erdős, Extremal problems on polynomials (1976), pp. 347–355, question on the maximum integral, <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=6>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/REVIEW.md>\n\nThe 1976 discussion starts at <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=5>. For the earlier degree-two stationarity equation see Huré and Hersant, equation (31), <https://arxiv.org/pdf/astro-ph/0703603#page=3>.",
+      "source": "OpenAI Codex and Cinna Davis, The maximum weighted area of a polynomial lemniscate, https://github.com/1337isnot1337/solved-conjectures/blob/b01b2f09ac1e4bb559c3da5d7ed2cae0396c6ecd/research/erdos-lemniscate-integral-maximum/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials (1976), pp. 347–355, question on the maximum integral, https://static.renyi.hu/~p_erdos/1976-12.pdf#page=6)",
+      "tags": [
+        "analysis",
+        "polynomials",
+        "complex-analysis",
+        "lemniscates"
+      ],
+      "readback": "erdos-lemniscate-weighted-area-asymptotic-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "c21584b57e1af374c2986e0cd05c104d0d29b1f235f598e36e483ce1169540e9"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeErdosLemniscate.weighted_area_asymptotic"
+  ]
+}
