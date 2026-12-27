@@ -1516,6 +1516,16 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 
 The Lean module [`XieXuMatroidQuotients.lean`](../lean/Conjectures/XieXuMatroidQuotients.lean) proves the unconstrained case from two Lorentzian-polynomial facts, explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/xie-xu-matroid-quotients/FORMALIZATION.md). Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
 
+## Small covers of even Latin squares
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-PARITY.md) applies in every positive even order. To reproduce the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md), run this command at the repository root with Python 3.11 or later and assertions enabled.
+
+```sh
+python3 -I -B results/best-marbach-stones-wanless/check_cover.py
+```
+
+The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/check_cover.py) counts transversals, all covers of size one more than the order and the minimal covers among them. It checks nine squares through order eight, the 289 three-class arrays of order two with common line parity and multiplicity at most two, and 36 more examples in three through five classes. These examples cross-check the proof. They are not used in its deduction.
+
 ## Ryser–Brualdi–Stein near-transversals
 
 The [written proofs](../results/ryser-brualdi-stein/) give a block transfer theorem and exact lift counts. The [Hamiltonian lift](../results/ryser-brualdi-stein/CYCLES.md) uses four explicit binary cycles, each checked for bijectivity of the two sum maps. Run [the finite controls](../results/ryser-brualdi-stein/check.py) with `python3 -I -B results/ryser-brualdi-stein/check.py`. The [audit](../results/ryser-brualdi-stein/AUDIT.md) records their scope and the limitations of the argument. The Lean module [`RyserBrualdiSteinPartial.lean`](../lean/Conjectures/RyserBrualdiSteinPartial.lean) proves the last binary extension theorem and its counts and is part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/ryser-brualdi-stein/FORMALIZATION.md).

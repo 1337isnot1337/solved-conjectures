@@ -249,6 +249,7 @@ PARTIAL_CATEGORIES = {
     "erdos-349-geometric-completeness": "Number theory, packing and partitions",
     "bulinski-rectangular-density": "Number theory, packing and partitions",
     "komornik-upper-gaps": "Number theory, packing and partitions",
+    "best-marbach-stones-wanless": "Combinatorics",
     "ryser-brualdi-stein": "Combinatorics",
     "erdos-810-typical-latin": "Graph theory and discrete geometry",
     "erdos-467-two-prime-covers": "Number theory, packing and partitions",
@@ -356,6 +357,7 @@ LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Żak’s graph packing conjecture for large orders": "zak-graph-packing",
     "Kaul–Reiniger graph packing questions": "kaul-reiniger-graph-packing",
+    "Best–Marbach–Stones–Wanless on small covers of Latin squares": "best-marbach-stones-wanless",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
