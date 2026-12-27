@@ -2,7 +2,7 @@
 
 Claude and Cinna Davis · 27 December 2026
 
-**Candidate result. One independent reader has checked the whole proof and a second reading is under way.** It answers both open questions in [§6 of Girão, Illingworth, Scott and Wood](https://arxiv.org/pdf/2401.10615v2#page=19). Draw a multigraph on $`n`$ vertices in the plane so that no two parallel edges can be deformed into each other without passing a vertex, and any two edges cross at most $`k`$ times. Self-crossings are also limited to $`k`$ per edge. Let $`h(n,k)`$ be the largest possible number of edges.
+**Published in the [catalogue](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md). This answers both open questions in [§6 of Girão, Illingworth, Scott and Wood](https://arxiv.org/pdf/2401.10615v2#page=19).** Draw a multigraph on $`n`$ vertices in the plane so that no two parallel edges can be deformed into each other without passing a vertex, and any two edges cross at most $`k`$ times. Self-crossings are also limited to $`k`$ per edge. Let $`h(n,k)`$ be the largest possible number of edges.
 
 **The growth rate.** For $`n\ge3`$ and $`1\le k\le n`$ the logarithm of $`h(n,k)`$ lies between two constant multiples of
 
