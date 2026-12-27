@@ -1,0 +1,42 @@
+{
+  "name": "Exact maxima for common edge decompositions of graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeChungErdosGrahamUlamDecompositions.eventual_exact_maxima",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeChungErdosGrahamUlamDecompositions",
+      "title": "Common pieces and three extremal functions",
+      "file": "Definitions/Def_Prove2MeChungErdosGrahamUlamDecompositions.lean",
+      "natural_language_statement": "Fix a labelled set of n vertices. Each simple graph in a family has m edges. A common decomposition partitions each edge set into nonempty pieces so that pieces with the same index are isomorphic across the family. Vertex permutations may depend on the graph and the index. Minimize the number of pieces. Maximize this minimum over m and all families of size k to obtain Uₖ(n). For U(n) take the entire nonempty family of graphs with m edges and maximize over m.\n\nF. R. K. Chung, P. Erdős and R. L. Graham, Minimal decomposition of all graphs with equinumerous vertices and edges into mutually isomorphic subgraphs (1984), p. 178, <https://users.renyi.hu/~p_erdos/1984-08.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Exact maxima for common edge decompositions of graphs, https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/PROOF.md (problem source, F. R. K. Chung, P. Erdős and R. L. Graham, Minimal decomposition of all graphs with equinumerous vertices and edges into mutually isomorphic subgraphs (1984), p. 178, https://users.renyi.hu/~p_erdos/1984-08.pdf#page=8)",
+      "tags": [
+        "graph-decomposition",
+        "extremal-graph-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "774dc5f3bef667c9f427e5ec250a3ce319821e443dadd96ac5040651d096c3bd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChungErdosGrahamUlamDecompositions.eventual_exact_maxima",
+      "title": "Exact maxima for common edge decompositions of graphs",
+      "file": "missions/chung-erdos-graham-ulam-decompositions/goal.lean",
+      "natural_language_statement": "For every sufficiently large n the pair maximum U₂(n) is ⌊(2n−1)/3⌋ and U(n) is ⌊(3n−1−√(n−1))/4⌋. For every fixed k ≥ 3 and all sufficiently large n depending on k the maximum Uₖ(n) is also ⌊(3n−1−√(n−1))/4⌋.\n\nF. R. K. Chung, P. Erdős and R. L. Graham, Minimal decomposition of all graphs with equinumerous vertices and edges into mutually isomorphic subgraphs (1984), p. 178, <https://users.renyi.hu/~p_erdos/1984-08.pdf#page=8>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Exact maxima for common edge decompositions of graphs, https://github.com/1337isnot1337/solved-conjectures/blob/717dcaf47adc22e88b437a7002c1796193cfa727/research/chung-erdos-graham-ulam-decompositions/PROOF.md (problem source, F. R. K. Chung, P. Erdős and R. L. Graham, Minimal decomposition of all graphs with equinumerous vertices and edges into mutually isomorphic subgraphs (1984), p. 178, https://users.renyi.hu/~p_erdos/1984-08.pdf#page=8)",
+      "tags": [
+        "graph-decomposition",
+        "extremal-graph-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "cd464b598c7c6d871b96a7d5b333caac6d59b16b737bdbcd26a376e65e3582e2"
+    }
+  ]
+}

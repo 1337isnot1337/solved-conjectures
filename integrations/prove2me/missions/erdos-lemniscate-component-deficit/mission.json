@@ -1,0 +1,43 @@
+{
+  "name": "The loss of lemniscate components in each degree",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosLemniscateComponentDeficit.odd_degree_component_bounds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosLemniscateComponentDeficit",
+      "title": "Two ovals, transfinite diameter and closed components",
+      "file": "Definitions/Def_Prove2MeErdosLemniscateComponentDeficit.lean",
+      "natural_language_statement": "Let T be the compact locus |z²−100|=1. For m≥2 take the supremum over all m points in T, allowing repetitions, of the product of their pairwise distances raised to 2/(m(m−1)). Its limit is the transfinite diameter. For n roots in T, N counts the connected components of the closed subset of the complex plane where the modulus of their monic product is at most one.\n\nP. Erdős, Extremal problems on polynomials, Section 2, pp. 347–348, <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/REVIEW.md>\n\nArithmetic companion, <https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/ARITHMETIC.md>",
+      "source": "OpenAI Codex and Cinna Davis, The loss of lemniscate components in each degree, https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials, Section 2, pp. 347–348, https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2)",
+      "tags": [
+        "complex-analysis",
+        "lemniscates",
+        "capacity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "dd233e1cf6ae02572283f4fb913d296c15504de4eed0597f11c03eb65065804e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosLemniscateComponentDeficit.odd_degree_component_bounds",
+      "title": "The loss of lemniscate components in each degree",
+      "file": "missions/erdos-lemniscate-component-deficit/goal.lean",
+      "natural_language_statement": "T is compact of transfinite diameter one. There exists a real C>0 such that for every positive odd n, any n roots on T give finitely many components with N≤n+1−√n/100, and some n distinct roots on T give finitely many components with N≥n−C√n.\n\nP. Erdős, Extremal problems on polynomials, Section 2, pp. 347–348, <https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/REVIEW.md>\n\nArithmetic companion, <https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/ARITHMETIC.md>",
+      "source": "OpenAI Codex and Cinna Davis, The loss of lemniscate components in each degree, https://github.com/1337isnot1337/solved-conjectures/blob/0671d380bc550a06a8430c0bd7c7e9d5c76a2d58/research/erdos-lemniscate-component-deficit/PROOF.md (problem source, P. Erdős, Extremal problems on polynomials, Section 2, pp. 347–348, https://static.renyi.hu/~p_erdos/1976-12.pdf#page=2)",
+      "tags": [
+        "complex-analysis",
+        "lemniscates",
+        "capacity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "414121b74b0ea5e04a4e1222ef86e28a750775686127205fca66cb246919d1d4"
+    }
+  ]
+}

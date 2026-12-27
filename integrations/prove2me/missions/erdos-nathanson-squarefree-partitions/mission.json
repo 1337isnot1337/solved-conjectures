@@ -1,0 +1,44 @@
+{
+  "name": "Oscillating bases and nonbases in a partition of the squarefree integers",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosNathansonSquarefreePartitions.exists_oscillating_partition",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosNathansonSquarefreePartitions",
+      "title": "Order two and finite exchanges within the squarefree integers",
+      "file": "Definitions/Def_Prove2MeErdosNathansonSquarefreePartitions.lean",
+      "natural_language_statement": "Let Q be the positive squarefree integers. A set S is an asymptotic basis of order two if every sufficiently large natural number is the sum of two members of S. The two summands may agree.\n\nP. Erdős and M. B. Nathanson, Bases and nonbases of square-free integers (1979), p. 207, <https://users.renyi.hu/~p_erdos/1979-02.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Oscillating bases and nonbases in a partition of the squarefree integers, https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/PROOF.md (problem source, P. Erdős and M. B. Nathanson, Bases and nonbases of square-free integers (1979), p. 207, https://users.renyi.hu/~p_erdos/1979-02.pdf#page=11)",
+      "tags": [
+        "additive-bases",
+        "squarefree-integers",
+        "partitions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "9618f41db7e338e2529bccf9e38f767995424d05bd11b2f320f2d205986b9231"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosNathansonSquarefreePartitions.exists_oscillating_partition",
+      "title": "Oscillating bases and nonbases in a partition of the squarefree integers",
+      "file": "missions/erdos-nathanson-squarefree-partitions/goal.lean",
+      "natural_language_statement": "There is a partition Q = A ⊔ B such that for every finite F ⊆ A and G ⊆ B, the set (A ∖ F) ∪ G is a basis of order two exactly when |F| ≤ |G|, and (B ∖ G) ∪ F is a basis of order two exactly when |G| < |F|.\n\nP. Erdős and M. B. Nathanson, Bases and nonbases of square-free integers (1979), p. 207, <https://users.renyi.hu/~p_erdos/1979-02.pdf#page=11>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, Oscillating bases and nonbases in a partition of the squarefree integers, https://github.com/1337isnot1337/solved-conjectures/blob/b0153fd31f4220f251c7e4a2810ce648d6a1ba01/research/erdos-nathanson-squarefree-partitions/PROOF.md (problem source, P. Erdős and M. B. Nathanson, Bases and nonbases of square-free integers (1979), p. 207, https://users.renyi.hu/~p_erdos/1979-02.pdf#page=11)",
+      "tags": [
+        "additive-bases",
+        "squarefree-integers",
+        "partitions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "7c4f7e71364a75717adaeee7ce6a3e99b666819f181f59bbc41cabbea195a214"
+    }
+  ]
+}
