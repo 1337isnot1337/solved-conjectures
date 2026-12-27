@@ -2697,3 +2697,4 @@ import Conjectures.BaekLacedCups
 import Conjectures.ErdosThresholdSubgraphs
 import Conjectures.ErdosTriangleDegreeTriples
 import Conjectures.GyarfasSarkozyEqualMatchings
+import Conjectures.ErdosLoxtonChainSums

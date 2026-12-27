@@ -18216,7 +18216,8 @@ run_cmd do
     `GyarfasSarkozyEqualMatchings.graph_exact_threshold,
     `GyarfasSarkozyEqualMatchings.tournament_cover_isCover,
     `GyarfasSarkozyEqualMatchings.max_colors_A,
-    `GyarfasSarkozyEqualMatchings.max_colors_C]
+    `GyarfasSarkozyEqualMatchings.max_colors_C,
+    `ErdosLoxtonChainSums.primorial_power_lower_bound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

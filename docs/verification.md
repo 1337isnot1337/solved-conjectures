@@ -4200,6 +4200,10 @@ The Lean module [`ErdosTriangleDegreeTriples.lean`](../lean/Conjectures/ErdosTri
 
 The Lean module [`GyarfasSarkozyEqualMatchings.lean`](../lean/Conjectures/GyarfasSarkozyEqualMatchings.lean) proves the exact threshold and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sarkozy-equal-matchings/FORMALIZATION.md).
 
+## Erdős–Loxton’s primorial chain sums
+
+The Lean module [`ErdosLoxtonChainSums.lean`](../lean/Conjectures/ErdosLoxtonChainSums.lean) proves the power lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-loxton-chain-sums/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

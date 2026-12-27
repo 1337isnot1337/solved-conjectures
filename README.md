@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 266 verified · 🟡🟢 63 partial · ⬜ 77 none
+**Lean proofs of the 406 ranked results:** ✅ 266 verified · 🟡🟢 64 partial · ⬜ 76 none
 
 ## Results
 
@@ -219,7 +219,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **224.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **402.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
 | **225.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ | **403.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
 | **226.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ | **404.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
-| **227.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | ⬜ | **405.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
+| **227.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | 🟡 | **405.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
 | **228.** [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | ⬜ | **406.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
 
 </details>

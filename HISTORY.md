@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the primorial chain-sum power bound
+
+A new Lean module proves the [power lower bound](results/erdos-loxton-chain-sums/FORMALIZATION.md) for the primorial chain-sum count. The growth asymptotics are not formalized, so the entry’s Lean status is partial.
+
 ## 27 December 2026 — Lean proof of the triangle degree triples theorem
 
 A new Lean module proves the [strict thresholds, sharp integer bounds and feasibility classification](results/erdos-triangle-degree-triples/FORMALIZATION.md).
