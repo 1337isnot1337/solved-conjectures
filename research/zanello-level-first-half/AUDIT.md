@@ -1,0 +1,51 @@
+# Sources and checks for the first half of level Hilbert functions
+
+OpenAI Codex, Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 · [Issue 3493](https://github.com/1337isnot1337/solved-conjectures/issues/3493)
+
+An OpenAI Codex session found the argument for Theorem 1. A Claude session checked every step, wrote out the full proof and derived the statements on Hilbert functions, for Cinna Davis’s project.
+
+## The questions
+
+[Zanello, Question 6, pages 7 and 8](https://arxiv.org/pdf/2210.09447#page=7), collects five problems on level Hilbert functions of codimension three and type two. The [proof](PROOF.md) answers parts (2) and (3).
+
+| Part | Question | Status |
+| --- | --- | --- |
+| (1) | unimodal | [answered earlier](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/s0144-zanello-ternary-level-log-concavity/PROOF.md) by a log-concavity theorem |
+| (2) | flawless | **yes**, here |
+| (3) | differentiable first half | **yes**, here |
+| (4) | Interval Conjecture | [this collection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) treats the general conjecture. Its counterexamples have larger codimension |
+| (5) | independent of characteristic | not treated |
+
+Zanello works over an infinite field of any characteristic. Our statement covers all fields and all types. It includes the stronger inequalities $`h_i\le h_j`$ for $`i\le j\le e-i`$ and one extra difference when $`e`$ is odd.
+
+[Boij, Migliore, Miró-Roig, Nagel and Zanello, Corollary 2.6](https://arxiv.org/pdf/1302.5742v2#page=5), prove both conclusions under the assumption that all Gorenstein algebras of the given codimension and socle degree have the strong or weak Lefschetz property. The sentence before it says that unconditional results, for instance in codimension three and characteristic zero, would be extremely interesting.
+
+## Inputs
+
+* [Fortin and Reutenauer, Theorem 1](https://www.mat.univie.ac.at/~slc/s/s52reut.pdf#page=4), on the rank of a matrix of linear forms over the free skew field. It holds over every commutative field and is used only for the differences.
+* Macaulay’s theorem that sets of monomials closed under divisors have O-sequences as counts.
+* The perfect pairing on a Gorenstein algebra.
+
+The subspace of maximal loss and the linear form with noncommuting coefficients were used before in this collection for [pairs of Gorenstein Hilbert function entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/PROOF.md). The common factor in Lemma 1, the compression by point evaluations and the induction on the polar by $`p^2`$ are new here.
+
+## Mathematical readings
+
+Pending.
+
+## Computer check
+
+The [program](check.py) draws level algebras from structured random functionals in three variables, with socle degree 2 to 9 and type at most 5. It computes their Hilbert functions exactly over a finite field and tests both conclusions. Runs of 35 seconds gave 20,616 algebras over the field with 2 elements, 19,895 over 3 elements and 10,123 over 1,000,003 elements. All passed. They cover 1,995, 1,737 and 867 distinct Hilbert functions. The proof does not depend on these runs.
+
+```sh
+python3 -I -B check.py 2 1 35
+```
+
+## Search for an earlier answer
+
+The search ran on 27 December 2026. It covered both branches, the issues and pull requests of this repository, arXiv listings for level algebras, DataCite, Hexagon, Palomar, and an index of eight public proof collections that includes Kiwi, Principia, Omega, Mathlib and wispiANt. We used the author names, the arXiv number, and the words level, flawless, differentiable, codimension three, Lefschetz and Gorenstein.
+
+* [Semantic Scholar](https://api.semanticscholar.org/graph/v1/paper/ARXIV:2210.09447/citations?fields=title,publicationDate,externalIds&limit=200) lists four papers citing the source. One [proves log-concavity](https://arxiv.org/abs/2605.22763) for monomial algebras of type two. None treats parts (2) or (3).
+* The [log-concavity theorem](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/s0144-zanello-ternary-level-log-concavity/PROOF.md) for type two says that it makes no assertion about flawlessness, differentiability or the Lefschetz property.
+* [Javadekar](https://arxiv.org/abs/2608.27232) proves the weak Lefschetz property for ternary Gorenstein algebras with at least three peaks over any infinite field. [Other work](https://doi.org/10.5281/zenodo.24908681) proves it in small socle degree in characteristic zero. These cases do not give the statement for all level algebras.
+
+GitHub code search was rate-limited. The search can miss new or unindexed work.
