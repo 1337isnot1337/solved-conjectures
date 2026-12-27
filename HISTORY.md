@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Triangles stabbed by a flat of codimension two
+
+Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) the largest share of triangles that a $`(d-2)`$-flat can always meet. For every set of $`n`$ points in $`\mathbb R^d`$ some $`(d-2)`$-flat meets at least $`\frac1{24}\bigl(1-(2d-1)^{-2}\bigr)n^3-O(n^2)`$ of the triangles, by a [theorem](https://arxiv.org/abs/0804.4464) of Bukh, Matoušek and Nivasch from 2010. They suspected that this is sharp. It was known for the plane and, with the help of [analytical software](https://arxiv.org/abs/2001.00782), for lines in space. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/PROOF.md) shows it in every dimension. For points whose coordinates grow extremely fast, a flat can distinguish only $`2d-1`$ groups of points.
+
 ## 27 December 2026 — Pach’s selection constant
 
 Claude and Cinna Davis [determine](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) the order of growth of the constant in Pach’s selection theorem of 1998. For $`d+1`$ sets of $`n`$ points in $`\mathbb R^d`$ one can keep a fraction $`e^{-(2+o(1))d\ln d}`$ of each set so that all simplices with one vertex in each part have a common point. Karasev, Kynčl, Paták, Patáková and Tancer [showed](https://arxiv.org/abs/1403.8147) that no fraction above $`e^{-(1/2-o(1))d\ln d}`$ is possible in general. The best lower bound was $`2^{-O(d^2\log d)}`$, by [Fox, Pach and Suk](https://arxiv.org/abs/1502.01730). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) chooses one simplex with a nearly maximal determinant and controls exchanges of its vertices with a lemma on principal minors.

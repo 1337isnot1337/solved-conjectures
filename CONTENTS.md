@@ -838,6 +838,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [The order of growth of Pach’s selection constant](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) | Let $`c_d^{\sup}`$ be the largest $`c`$ such that every $`d+1`$ sets of $`n`$ points in $`\mathbb R^d`$ have subsets of at least $`cn`$ points for which all simplices with one vertex in each subset share a point. Then $`c_d^{\sup}\ge e^{-(2+o(1))d\ln d}`$. With the [upper bound](https://arxiv.org/pdf/1403.8147#page=2) $`e^{-(1/2-o(1))d\ln d}`$ of Karasev, Kynčl, Paták, Patáková and Tancer this gives $`\ln(1/c_d^{\sup})=\Theta(d\ln d)`$. The [earlier lower bound](https://arxiv.org/pdf/1502.01730#page=5) of Fox, Pach and Suk was $`2^{-O(d^2\log d)}`$. The constant in the exponent is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md) |
 
+## Triangles stabbed by a flat of codimension two
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) | Let $`c_{d,d-2}`$ be the largest constant such that for every set of $`n`$ points in general position in $`\mathbb R^d`$ some $`(d-2)`$-flat meets at least $`c_{d,d-2}n^3-o(n^3)`$ of the triangles spanned by the set. Then $`c_{d,d-2}=\frac1{24}\bigl(1-(2d-1)^{-2}\bigr)`$ for every $`d\ge2`$. The lower estimate is a [theorem](https://arxiv.org/pdf/0804.4464#page=4) of Bukh, Matoušek and Nivasch. The cases $`d=2`$ and $`d=3`$ were known. The constants for $`k`$-flats with $`1\le k\le d-3`$ stay open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/REVIEW.md) |
+
 ## Interleaving points and weak nets on convex curves
 
 | Result | Scope | Lean status | Evidence |
