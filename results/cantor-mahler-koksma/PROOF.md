@@ -233,7 +233,7 @@ Every degree recurs infinitely often, proving the lower bounds in (2).
 For the upper bounds let $`G`$ be a primitive irreducible integer polynomial of degree $`m\le D`$ and large height $`H`$. Choose the stage by
 
 ```math
- b^{p_k x_j}\le H<b^{p_{k'} x_{j+1}}.
+ b^{p_k x_j}\le H\lt b^{p_{k'} x_{j+1}}.
  \tag{13}
 ```
 

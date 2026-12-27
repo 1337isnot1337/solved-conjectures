@@ -130,7 +130,7 @@ Let $`G`$ be a primitive irreducible polynomial of degree $`m`$ and height $`H`$
 We treat the range
 
 ```math
- X^{\eta_m}\le H<X^{R_k/(4(m+1))}.
+ X^{\eta_m}\le H\lt X^{R_k/(4(m+1))}.
  \tag{8}
 ```
 
@@ -269,7 +269,7 @@ Here $`v_2(j)`$ is the exponent of two in $`j`$. At stage $`j`$ use $`k=k_j`$ an
 For each fixed test degree $`m`$ we eventually protect every height in the successive ranges
 
 ```math
- b^{\eta_m x_j}\le H<b^{\eta_m x_{j+1}} .
+ b^{\eta_m x_j}\le H\lt b^{\eta_m x_{j+1}} .
 ```
 
 Condition (9) holds throughout except possibly for the marked polynomials $`\pm F`$ when $`k=m`$. These have height comparable to $`X^{A_m}`$ and lie in (8) for large $`x`$ by (1). On these stages (6) and the conjugate distances give
