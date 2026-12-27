@@ -24,7 +24,7 @@ A [second proof](COLLAPSE.md) settles this for $`d=1`$ and all $`t`$, where the 
 
 ## What remains open
 
-The conjecture for Leray numbers is open for $`t\ge2`$, where the method only gives some finite bound. The conjecture for collapsibility is open in all cases not listed above.
+The conjecture for Leray numbers is open for $`t\ge2`$. There the note proves a weaker bound for all $`d`$-Leray complexes. For fixed $`t`$ it has the right order $`d^{t+1}`$. Kim and Lew had such a bound for $`d`$-collapsible complexes. The conjecture for collapsibility is open in all cases not listed above.
 
 ## Verification
 
