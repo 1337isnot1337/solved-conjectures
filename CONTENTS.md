@@ -684,6 +684,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Krill’s problems on trees and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/README.md) | Trees without the κ-Erdős–Pósa property, trees of size $`\kappa`$ that are not proper subgraphs of themselves, and $`\kappa`$ pairwise non-embeddable trees all exist exactly when $`\kappa`$ is below the first $`\omega`$-Erdős cardinal. Part of this follows from a 1982 theorem of Shelah. For trees without infinite paths the second threshold is a smaller strongly inaccessible cardinal. The κ-, μ- and finite Erdős–Pósa properties of infinite graphs are not equivalent. Whether the finite property implies the $`\aleph_0`$ version stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) |
 
+## Weak selections on metrizable spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Gutev’s question on weak selections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/README.md) | [Question 15](https://arxiv.org/abs/2310.19085v2) asks whether a zero-dimensional metrizable space with a continuous weak selection must be strongly zero-dimensional. The answer is no in ZFC. The counterexample is weakly orderable, and it also answers Questions 14 and 16 of the same survey in the negative. The question of Gutev and Nogura on selections for all closed sets stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) |
+
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 
 | Result | Scope | Lean status | Evidence |

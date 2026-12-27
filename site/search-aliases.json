@@ -1,4 +1,5 @@
 {
+  "weak-selections-metrizable": ["Gutev", "Nogura", "weak selection", "continuous selection", "hyperspace selection", "zero-dimensional", "strongly zero-dimensional", "weakly orderable", "suborderable", "CWS-space", "covering dimension", "metrizable space", "Roy", "Question 15", "2310.19085"],
   "bbk-q-product-monotonicity": ["Koustav Banerjee", "Kathrin Bringmann", "William J. Keith", "Bill Keith", "George Andrews", "El Bachraoui", "Conjecture 5.1", "Conjecture 5.2", "q-series", "q-binomial quotient", "two-color partitions", "nonnegative coefficients", "Hilbert series", "2601.04014"],
   "one-intersection-cocliques": ["Aljohani", "Bamberg", "Cameron", "Problem 17", "Johnson scheme", "Johnson graph", "separation", "synchronization", "coclique", "independent set", "singleton intersection", "projective plane", "2-star", "Erdős–Ko–Rado", "Cherkashin", "Conjecture 6.1", "1706.01365"],
   "simplified-de-bruijn": ["Huang", "Kitaev", "Pyatkin", "Petyuk", "de Bruijn graph", "simplified de Bruijn graph", "word-representable", "semi-transitive orientation", "2312.10377", "2210.14762", "10.1016/j.dam.2023.12.017"],

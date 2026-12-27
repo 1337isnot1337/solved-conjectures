@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Weak selections on metrizable spaces
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/README.md) a zero-dimensional metrizable space that has a continuous weak selection but is not strongly zero-dimensional. This gives a negative answer to [Question 15 of Gutev’s survey](https://arxiv.org/abs/2310.19085v2), first asked in 2015, and to Questions 14 and 16. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) starts from a space like Roy’s. A cardinal count leaves room for one point in every closed set that could separate the two given sets, and all these points together form the new space.
+
 ## 27 December 2026 — Positivity of odd q-products
 
 Claude and Cinna Davis prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](https://arxiv.org/pdf/2601.04014v1#page=16). The [q-products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) $`G_{k,n}=(q^{2k-1};q^2)_n/(q;q^2)_{n+1}`$ have nonnegative coefficients, and so do the differences $`G_{k,n}-G_{k+1,n-1}`$ for $`k\ge n+1`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/PROOF.md) is computer-assisted. It combines Hilbert series, exact coefficients for $`n\le80`$ and a saddle point estimate. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) lists the readings and the program outputs.
