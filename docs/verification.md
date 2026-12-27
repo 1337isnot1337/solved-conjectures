@@ -1,5 +1,9 @@
 # Verification
 
+## Banach-space no-dimensional Tverberg constants
+
+Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py) uses exact rational arithmetic (`fractions.Fraction`) to verify pairwise distinctness, exact diameters, dual bounds, convex decompositions, gap/spread identities, and explicit primal attainment certificates on finite parameter grids for Theorems 3.2, 3.4, 3.5, 4.1, 5.2, 5.3, and 5.5 of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/PROOF.md). The proof itself requires no computation; the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) documents two independent internal reviews and the checked digests. There is no Lean verification.
+
 ## Mohar–Wu’s fractional Erdős–Hajnal conjecture
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.

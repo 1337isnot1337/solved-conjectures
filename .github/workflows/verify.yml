@@ -2560,3 +2560,6 @@ jobs:
       - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
         if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
         run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check exact rational Banach-space Tverberg constructions for Polyanskii Open Problems 27 and 29
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3179,') }}
+        run: python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py
