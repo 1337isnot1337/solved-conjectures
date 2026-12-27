@@ -18,7 +18,7 @@ If a standard graded Artinian Gorenstein algebra $`A`$ of socle degree $`d`$ has
 ```
 then $`A_1`$ contains an $`M`$-dimensional subspace $`W`$ with $`W^2=0`$ and
 ```math
- \dim(A/\operatorname{Ann}_A W)_l=C_l\qquad(0\le l\le D).
+ \dim(A/\mathop{\mathrm{Ann}}_A W)_l=C_l\qquad(0\le l\le D).
 ```
 
 We use Macaulay’s growth theorem in its monomial form. A given number of degree-$`j`$ standard monomials allows at most the number of degree-$`j+1`$ terms all of whose degree-$`j`$ divisors lie in the colex prefix of that size. Equivalently an entry $`s`$ in degree $`D`$ forces every earlier entry in degree $`l`$ to be at least $`b_l(s)`$. Indeed the largest immediate divisor is obtained by removing a least factor, and the terms grouped by their largest immediate divisor are consecutive in colex. Thus the shadows are prefixes and the smallest possible preceding entry is the shadow size.
@@ -76,7 +76,7 @@ Writing $`u(z)=\sum_{j\ge0}u_j z^j`$ gives $`P u_0=0`$ and $`P u_j=-X u_{j-1}`$ 
 ```
 The image $`P^{d-2} Z`$ contains the $`x_1`$-dimensional space $`X^{d-2}W_P`$ from $`j=d-2`$, killed by $`P`$. From $`j=d-1`$ we get a further dimension because $`X^{d-1}W_P`$ is nonzero. In the nondegenerate quotient by the radical a totally isotropic subspace has dimension at most half the rank, so
 ```math
- \operatorname{rank} H\ge2(1+x_1).
+ \mathop{\mathrm{rank}} H\ge2(1+x_1).
  \tag{3}
 ```
 Adding (2) and (3) gives
@@ -88,9 +88,9 @@ Every inequality is an equality. Since $`b_D(s)=s`$, this gives $`s=q`$. Also $`
 
 ## 3. Varying the linear form
 
-For fixed general $`P`$ consider the standard graded algebra $`A/\operatorname{Ann}_A W_P`$. Its degree-$`l`$ dimension is $`c_l`$ by the perfect pairing. It is level of socle degree $`D`$, since a class that acts nontrivially on $`W_P`$ can be multiplied further until the product with $`W_P`$ reaches $`A_d`$. Its degree-two and degree-three entries are $`b_2,b_3`$. Green’s theorem in degree three gives injectivity of multiplication by a general $`Q`$ from degree two to three, since the shadow of the degree-three prefix has size $`b_2`$. This implies injectivity from degree one to two as well. Otherwise every linear multiple of a kernel vector in degree one would be in the zero kernel in degree two, giving a socle element in degree one.
+For fixed general $`P`$ consider the standard graded algebra $`A/\mathop{\mathrm{Ann}}_A W_P`$. Its degree-$`l`$ dimension is $`c_l`$ by the perfect pairing. It is level of socle degree $`D`$, since a class that acts nontrivially on $`W_P`$ can be multiplied further until the product with $`W_P`$ reaches $`A_d`$. Its degree-two and degree-three entries are $`b_2,b_3`$. Green’s theorem in degree three gives injectivity of multiplication by a general $`Q`$ from degree two to three, since the shadow of the degree-three prefix has size $`b_2`$. This implies injectivity from degree one to two as well. Otherwise every linear multiple of a kernel vector in degree one would be in the zero kernel in degree two, giving a socle element in degree one.
 
-Each $`v\in W_Q`$ satisfies $`Qv=0`$ already in $`A`$. This injectivity puts $`v`$ in $`\operatorname{Ann}_A W_P`$. Thus $`W_P W_Q=0`$ for general $`P,Q`$. This holds throughout the open set of the chosen constant ranks, by taking rational kernel bases on each minor chart and using density. The span $`W`$ of all such $`W_P`$ therefore satisfies $`W^2=0`$.
+Each $`v\in W_Q`$ satisfies $`Qv=0`$ already in $`A`$. This injectivity puts $`v`$ in $`\mathop{\mathrm{Ann}}_A W_P`$. Thus $`W_P W_Q=0`$ for general $`P,Q`$. This holds throughout the open set of the chosen constant ranks, by taking rational kernel bases on each minor chart and using density. The span $`W`$ of all such $`W_P`$ therefore satisfies $`W^2=0`$.
 
 In particular $`W`$ is totally isotropic for $`H`$, giving
 ```math
@@ -105,4 +105,4 @@ Finally $`WA_1`$ and $`WA_{D-2}`$ are orthogonal in complementary degrees becaus
  h_2\ge\dim WA_1+\dim WA_{D-2}
  \ge C_{D-1}+C_2=h_2.
 ```
-We get $`WA_1=XW`$, and iterating gives $`WA_j=X^jW`$ for every $`j`$. The degree-$`l`$ dimension of $`A/\operatorname{Ann}_A W`$ is $`\dim WA_{D-l}=C_l`$, as required.
+We get $`WA_1=XW`$, and iterating gives $`WA_j=X^jW`$ for every $`j`$. The degree-$`l`$ dimension of $`A/\mathop{\mathrm{Ann}}_A W`$ is $`\dim WA_{D-l}=C_l`$, as required.

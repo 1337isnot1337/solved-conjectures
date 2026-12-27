@@ -76,10 +76,10 @@ Now let $`A`$ realize (3) over the given characteristic-zero field. Its first tw
 By the [initial drop lemma](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/zanello-gorenstein-interval/RIGIDITY.md), specialized from the [equality theorem for adjacent Hilbert drops](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r401-gorenstein-hilbert-projections/supporting/stanley-r401-all-adjacent-hilbert-drop-square-zero-ideal.md), there is a subspace $`W\subset A_1`$ of dimension $`M`$ such that
 ```math
  W^2=0,\qquad
- \dim(A/\operatorname{Ann}_A W)_l=C_l\quad (0\le l\le D).
+ \dim(A/\mathop{\mathrm{Ann}}_A W)_l=C_l\quad (0\le l\le D).
  \tag{5}
 ```
-Since $`W\subseteq(\operatorname{Ann}_A W)_1`$ and the dimensions agree, choose a complement to $`W`$ in $`A_1`$ and identify its symmetric algebra with $`S`$. Then $`A/\operatorname{Ann}_A W=S/I`$ for a homogeneous ideal $`I`$. We know the Hilbert function of $`S/I`$, without assuming $`I`$ is monomial.
+Since $`W\subseteq(\mathop{\mathrm{Ann}}_A W)_1`$ and the dimensions agree, choose a complement to $`W`$ in $`A_1`$ and identify its symmetric algebra with $`S`$. Then $`A/\mathop{\mathrm{Ann}}_A W=S/I`$ for a homogeneous ideal $`I`$. We know the Hilbert function of $`S/I`$, without assuming $`I`$ is monomial.
 
 For $`3\le l\lt c`$, one has $`I_l=g S_{l-3}`$ for a nonzero cubic $`g`$. Indeed $`\dim I_3=1`$, and the multiples of its generator already have the required dimensions by (2). In degree $`c`$ exactly $`t`$ further independent relations $`p_1,\ldots,p_t`$ are needed modulo $`gS_{c-3}`$. Thereafter
 ```math
@@ -91,13 +91,13 @@ To see this, the colex segment of size $`C_l`$ allows exactly $`C_{l+1}`$ terms 
 
 ## 3. The remaining pairing
 
-Identify $`A_d`$ with $`K`$ and write $`P:S_d\to K`$ for the multiplication functional restricted to products from the chosen complement. Let $`L=AW`$ and $`J=\operatorname{Ann}_A W`$. Since $`W^2=0`$ we have $`L\subseteq J`$. The perfect socle pairing gives
+Identify $`A_d`$ with $`K`$ and write $`P:S_d\to K`$ for the multiplication functional restricted to products from the chosen complement. Let $`L=AW`$ and $`J=\mathop{\mathrm{Ann}}_A W`$. Since $`W^2=0`$ we have $`L\subseteq J`$. The perfect socle pairing gives
 ```math
  J_l=(L_{d-l})^\perp,\qquad \dim L_l=C_{d-l}.
 ```
 Indeed a nonzero product with $`W`$ can be multiplied further to reach the socle, and that additional factor can be absorbed into $`L`$. Thus $`J/L`$ has a perfect pairing in complementary degrees. The map $`I_l\to J_l/L_l`$ is onto because all products involving $`W`$ already lie in $`L`$. It follows that
 ```math
- \operatorname{rank}\bigl(I_l\times I_{d-l}\longrightarrow K,\quad
+ \mathop{\mathrm{rank}}\bigl(I_l\times I_{d-l}\longrightarrow K,\quad
         (s,t')\longmapsto P(st')\bigr)
  =\dim A_l-C_l-C_{d-l}.
  \tag{7}
@@ -115,7 +115,7 @@ by (6). Thus a single space of degree-$`e`$ functionals controls all these pairi
 ```
 Taking $`j=e`$ in (7) shows $`\dim\mathcal F=v_e=t`$, since multiplication by $`g`$ identifies $`S_e`$ with $`I_{3+e}`$. Choose a basis $`F_1,\ldots,F_t`$ of $`\mathcal F`$. At general $`j`$, an element $`gs`$ of $`g S_j`$ pairs to zero against (8) precisely when all $`F_\nu`$ vanish on $`s S_{e-j}`$. Hence
 ```math
- v_j=\operatorname{rank}\left(
+ v_j=\mathop{\mathrm{rank}}\left(
  S_j\longrightarrow \bigoplus_{\nu=1}^t (S_{e-j})^\vee,\quad
  s\longmapsto \bigl(t'\mapsto F_\nu(st')\bigr)_{\nu=1}^t
  \right).
