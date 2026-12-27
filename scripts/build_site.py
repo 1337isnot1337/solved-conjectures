@@ -468,6 +468,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
     "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
+    "Bugeaud’s unequal approximation exponents on the middle-third Cantor set": "cantor-mahler-koksma",
     "Bugeaud’s digit frequencies and the dimension of badly approximable sets": "bugeaud-digit-frequencies",
     "Cameron’s extremal problem related to biplanes": "cameron-biplane-extremal",
     "Recurrent continued fraction patterns in integer multiples": "continued-fraction-patterns-multiples",

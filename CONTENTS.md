@@ -564,6 +564,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | For every digit law the entropy dimension survives bad approximation. A specified approximation constant has a sharp first-order cost. With bounded digit-count errors a Brownian eigenvalue gives a second cost. The proof also treats self-similar sets of full affine span under the open set condition. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) · [Fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) · [Joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) · [Local covers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) |
 
+## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bugeaud’s unequal approximation exponents on the middle-third Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) | Within the middle-third Cantor set every quadratic gap in [0,1) occurs on a set of positive Hausdorff dimension. One can also prescribe unequal Mahler and Koksma exponents simultaneously in all degrees above explicit thresholds. | Not formalized | [Finite degrees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/PROOF.md) · [All degrees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/ALLDEGREES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) |
+
 ## Recurrent continued fraction patterns in integer multiples
 
 | Result | Scope | Lean status | Evidence |
