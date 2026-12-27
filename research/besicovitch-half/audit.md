@@ -23,3 +23,24 @@ The SHA-256 of the [reviewed Python version](https://github.com/1337isnot1337/so
 The reviewed Python checker exhausted both orientations in 37,114 boxes to a maximum depth of 44. It discarded 183 empty boxes and ruled out 5,959 boxes by the four-child test, 10,016 by the triangle tests and 2,400 by restricting the supported pieces.
 
 The [four-point note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/besicovitch-half/cycle.md) concerns the model problem on page 4 of the 0.7 paper. Its SHA-256 is `6003b23358e24633a77d925e6fb7a495ff0d75c8859be74d6cd6bcf5239605b6`. The independent reader separately checked both packings, the coarse bounds, the cubic, equality and the compactness argument. This covers four points or a qualifying four-cycle through the origin in a larger configuration. A proof for arbitrary one-stable sets would require more. No formal proof or external referee report is claimed.
+
+## Further geometric arguments
+
+Other Codex readers checked the following drafts on 27 December 2026. The review covered the arguments as written. It included no independent literature search or formal proof.
+
+* The reader of the triod argument checked the balancing, triangle estimate and mass comparison and suggested subtracting the last part of the arc from a prefix mass bound in the separate endpoint argument. The same reader checked the resulting endpoint proof at $`c>8/7`$.
+* A different reader checked the inversion and length estimates for arc interiors, then the component argument assuming the two cited geometric results and Alberti and Ottolini's Proposition 3.4. The conclusion about singleton components concerns their cardinality only.
+* The one-stable reviews covered the local two-packing argument near the trapezoid, the additional distinguished point and five-point reduction, the six-point geometric estimate and the infinite induced cycle argument. The last result uses a larger edge threshold than the one in the original witness condition.
+
+The reviewed files have the following SHA-256 digests.
+
+```text
+1427543fe034fe01994459c1a341e1084ac2710a77ce25a34dc63eaae0bf49af  cloud.md
+b15d2f79c58ac0f48968f0285eb524b0d5801d984e6a2ebbd446e20f38e04175  hole.md
+2bee2ca5d0ed7de5354076801ada43c7e49c3757d65d39a1d78743f65363d11b  prism.md
+efdaf60b94ce80b00d6e07ec2d72f68e86dec1e3c17baea62206fa0457ffcb2a  quad-plus.md
+46d6e4d0ee8cef01daf9705222b2b12e521d9d071076a47c10d15f4b25af58ae  components.md
+4988ba138951042d5308232d773f54f53d7723b2799c83617b538fcf93fe3a8a  line.md
+4515de705a18e831bd642f5ec319ab2c567d3b5f419e1995033d41b6f31530b3  triod.md
+27584173decc97d95ee6ab47537180eaf4304acd928715e20db0b3b8bffa8831  end8.md
+```
