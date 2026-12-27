@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the squarefree partition
+
+A new Lean module proves the [oscillating partition of the squarefree integers](results/erdos-nathanson-squarefree-partitions/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the threshold subgraph bound
 
 A new Lean module proves the [sharp threshold subgraph bound, the finite degree inequality and the extremal examples](results/erdos-threshold-subgraphs/FORMALIZATION.md).

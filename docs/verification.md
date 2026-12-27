@@ -4192,6 +4192,10 @@ The Lean module [`BaekLacedCups.lean`](../lean/Conjectures/BaekLacedCups.lean) p
 
 The Lean module [`ErdosThresholdSubgraphs.lean`](../lean/Conjectures/ErdosThresholdSubgraphs.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-threshold-subgraphs/FORMALIZATION.md).
 
+## Erdős–Nathanson on squarefree partitions
+
+The Lean module [`ErdosNathansonSquarefreePartitions.lean`](../lean/Conjectures/ErdosNathansonSquarefreePartitions.lean) proves both theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-squarefree-partitions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

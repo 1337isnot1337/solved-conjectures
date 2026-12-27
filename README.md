@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 264 verified · 🟡🟢 63 partial · ⬜ 79 none
+**Lean proofs of the 406 ranked results:** ✅ 265 verified · 🟡🟢 63 partial · ⬜ 78 none
 
 ## Results
 
@@ -176,7 +176,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **181.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **359.** [Meylender–Thalmaier’s truncated-square conjecture](results/meylender-thalmaier-truncated-square/) | 🟡 |
 | **182.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **360.** [Braun–Bruegge’s minimum facet conjecture](results/braun-bruegge-minimum-facets/) | ✅ |
 | **183.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 | **361.** [Braun–Bruegge’s bicyclic facet conjectures](results/braun-bruegge-bicyclic-facets/) | ✅ |
-| **184.** [Erdős–Nathanson on squarefree partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) | ⬜ | **362.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
+| **184.** [Erdős–Nathanson on squarefree partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) | ✅ | **362.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
 | **185.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | 🟡 | **363.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
 | **186.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 | **364.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ✅ |
 | **187.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ | **365.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | 🟡 |

@@ -18205,7 +18205,9 @@ run_cmd do
     `ErdosThresholdSubgraphs.degree_book,
     `ErdosThresholdSubgraphs.prism_exact,
     `ErdosThresholdSubgraphs.book_lower_three,
-    `ErdosThresholdSubgraphs.arrayGraph_colorable]
+    `ErdosThresholdSubgraphs.arrayGraph_colorable,
+    `ErdosNathansonSquarefreePartitions.theorem1,
+    `ErdosNathansonSquarefreePartitions.theorem2]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
