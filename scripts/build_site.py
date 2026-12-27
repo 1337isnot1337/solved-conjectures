@@ -374,6 +374,7 @@ LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Aljohani–Bamberg–Cameron on forbidden single-point intersections": "one-intersection-cocliques",
+    "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
