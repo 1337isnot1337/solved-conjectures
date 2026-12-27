@@ -930,6 +930,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | [Rank problem and Question 4.11](https://nyjm.albany.edu/j/2020/26-12p.pdf#page=26). A finite rational matrix preserves D-sets and quasi-central sets exactly when it is image partition regular. It preserves strong centrality exactly when all entries are nonnegative and the distinct rows are independent. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) · [Strong centrality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) |
 
+## Unavoidable polynomial equations in J-sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | An equation in differences has a nonconstant solution with repetitions allowed in every J-set exactly when its zero set contains a rational line through the origin. For polynomial tests the criterion uses polynomial curves. The two examples answer [Goswami–Luperi Baglini–Patra 20, 21](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11) and [22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) |
+
 ## Finite sums and image maximality
 
 | Result | Scope | Lean status | Evidence |
