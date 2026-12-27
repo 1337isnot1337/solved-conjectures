@@ -1,5 +1,17 @@
 # Verification
 
+## Huynh and coauthors on a least graph containing every planar graph
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+## Huynh and coauthors on universal graphs for list colouring
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+## Huynh and coauthors on acyclic colouring and universal graphs for surfaces
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
 ## Dvořák–Wood on blowups for touching graphs of balls
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

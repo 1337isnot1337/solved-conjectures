@@ -1,5 +1,17 @@
 # History
 
+## 27 December 2026 — No least graph containing every planar graph
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [There is no graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) that contains every planar graph and is a subgraph of every graph that contains every planar graph. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) constructs two such graphs that have no common subgraph of this kind.
+
+## 27 December 2026 — Universal graphs for list-colourable graphs
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. The class of countable $`d`$-list-colourable graphs [has a universal graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) if $`d\le2`$ and none if $`d\ge3`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md) for $`d\ge3`$ shows that a fixed graph in the class contains a certain random graph in the class with probability 0.
+
+## 27 December 2026 — One graph for Euler genus g with few acyclic colours
+
+Claude and Cinna Davis answer a [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood. [One countable graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) contains every graph of Euler genus at most $`g`$ and has an acyclic colouring with $`O(g^{4/7})`$ colours. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) loses at most 21 colours against the largest acyclic chromatic number of a single graph.
+
 ## 27 December 2026 — Blowups for touching graphs of balls
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) that every touching graph of $`n`$ balls in $`\mathbb R^d`$ is contained in $`H\boxtimes K_m`$ with $`m=O(n^{1-1/d})`$ and $`H`$ an apex-forest. For $`d=3`$ this answers the first [special case of Open Problem 6 of Dvořák and Wood](https://arxiv.org/pdf/2208.10074#page=22). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) extends the one for minor-closed classes. Random concentric spheres and Hölder’s inequality replace the planar cuts and the Cauchy–Schwarz inequality.

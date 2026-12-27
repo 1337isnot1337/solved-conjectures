@@ -1226,6 +1226,14 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs. | Complete | [Proof](results/linear-chord-fraction/PROOF.md) · [Sources and author audit](results/linear-chord-fraction/REVIEW.md) · [Finite checks](results/linear-chord-fraction/checks.py) · [Lean scope](results/linear-chord-fraction/FORMALIZATION.md) |
 
+## Countable universal graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Huynh and coauthors on a least graph containing every planar graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) | A [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood has a negative answer. Two countable graphs both contain every planar graph, and no graph that contains every planar graph is a subgraph of both. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) |
+| [Huynh and coauthors on universal graphs for list colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) | A [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood is answered for every $`d`$. The class of countable $`d`$-list-colourable graphs has a universal graph if $`d\le2`$ and none if $`d\ge3`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/REVIEW.md) |
+| [Huynh and coauthors on acyclic colouring and universal graphs for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) | A [question](https://arxiv.org/pdf/2109.00327v2#page=77) of Huynh, Mohar, Šámal, Thomassen and Wood has a positive answer. One countable graph contains every graph of Euler genus at most $`g`$ and has an acyclic colouring with $`O(g^{4/7})`$ colours. This is at most 21 colours more than necessary. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/REVIEW.md) |
+
 ## Bounded-degree universal graphs
 
 | Result | Scope | Lean status | Evidence |
