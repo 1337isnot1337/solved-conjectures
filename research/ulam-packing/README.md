@@ -6,6 +6,24 @@ The global question remains open. Does every convex solid in three
 dimensions have supremal packing density at least $\pi/\sqrt{18}$ under
 all Euclidean isometries? The inequality permits equality.
 
+## Asymmetric bodies near the ball
+
+The estimate at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/RADIAL.md
+applies to every convex body sufficiently close to the ball after an affine
+change. The lower bound for density relative to the ball is
+
+```math
+1+c\,d(K)-(1/2-\kappa)G(K),
+```
+
+for absolute positive constants $c$ and $\kappa<1/2$. Here $d(K)$ is the
+relative symmetric difference from a nearest equal-volume ellipsoid, with
+an infimum used in the definition. The quantity $G(K)$ is the relative
+volume increase on replacing the body by its half difference body.
+Section 6 proves the comparison with the ball if the odd part of the
+support function satisfies a small curvature bound. The even part may
+be nonsmooth. The sign in the remaining cases is open.
+
 ## A uniform result for rounded bodies
 
 The proof at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/UNIFORM.md
@@ -53,7 +71,7 @@ queries. Conjectures.io timed out. These are bounded searches.
 
 ## Review
 
-On 27 December 2026 a separate OpenAI Codex session checked the draft
+On 27 December 2026 a separate OpenAI Codex session checked the rounding draft
 with SHA-256 `532864a679b498a032ae556f1373f21c6c7c2e923eda586d3fcbddb337069bc1`.
 It verified the contact multiplicities and the use of Kallus's multiplier,
 the compactness argument, the layer separation and determinant, the annular
@@ -62,3 +80,9 @@ mathematical blocker. The proof now states explicitly that reflections
 are allowed. Subsequent changes to this version are editorial and
 mathematical typesetting only. There is no Lean proof or numerical
 evaluation of the threshold.
+
+The same reviewer separately checked the radial-contact draft with SHA-256
+`4194a363d3e76d81b4de33b299a54d0e45600845686bc99746fcf0cfb4f08cc0`.
+The review covered the convex hull bound, harmonic projections, displacements,
+orientation average and mixed-volume criterion. It found no mathematical
+blocker. Section 6 now explicitly repeats the near-ball hypothesis.
