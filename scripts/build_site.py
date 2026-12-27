@@ -1844,6 +1844,8 @@ class Builder:
                 "results/cameron-clow-co-diamond-path-perfect/HAMILTONIAN.md",
                 "results/cameron-clow-twok2-free-path-perfect/SELECTORS.md",
                 "results/de-berg-sadhukhan-spieksma-one-stable-domination/EXTENSIONS.md",
+                "results/erdos-554-odd-cycle-ratios/alternating.md",
+                "results/erdos-554-odd-cycle-ratios/alternating-audit.md",
                 "results/erdos-611-clique-transversals/BASE.md",
                 "results/erdos-611-clique-transversals/INDUCED-BICLIQUES.md",
                 "results/erdos-611-clique-transversals/PROOF.md",
