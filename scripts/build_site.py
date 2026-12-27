@@ -545,6 +545,8 @@ STATUS_LABEL_SLUGS = {
     "Frankl–Pach’s shattered matchings in maximal intersecting families": "shattered-matchings",
     "Balachandran–Mathew–Mishra’s linear rank question": "tournament-rank",
     "Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs": "non-homotopic-multigraph-growth",
+    "Baader–Jörg–Kosanović on dense curve systems": "dense-curve-systems",
+    "Baader–Jörg–Parlier on the crossing number of polynomial curve systems": "polynomial-curve-systems",
     "Baader–Jörg–Kosanović on the growth of sparse curve systems": "sparse-curve-systems",
     "Erdős–Révész on centres of covered cubes": "erdos-revesz-covered-cube-centres",
     "Erdős–Révész on discoveries in short planar windows": "erdos-revesz-planar-short-windows",

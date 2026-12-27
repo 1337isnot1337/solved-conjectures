@@ -1087,6 +1087,8 @@
   "curve-type-growth": ["Tarik Aougab", "Juan Souto", "Counting curve types", "Aougab–Souto conjecture", "mapping class group orbits", "closed curves on surfaces", "self-intersection number", "curve types", "hyperbolic surfaces", "1606.06067"],
   "geodesic-intersection-entropy": ["Hugo Parlier", "Counting curves with bounded intersection", "Tina Torkaman", "geodesic currents", "closed geodesics", "self-intersection number", "multicurves", "hyperbolic surfaces", "Liouville current", "2610.32723", "2604.05174"],
   "non-homotopic-multigraph-growth": ["António Girão", "Freddie Illingworth", "Alex Scott", "David Wood", "Non-Homotopic Drawings of Multigraphs", "Géza Tóth", "crossing lemma", "k-crossing multigraph", "monotone drawing", "systems of arcs", "punctured sphere", "2401.10615", "2509.14074"],
+  "dense-curve-systems": ["Sebastian Baader", "Jasmin Jörg", "Danica Kosanović", "Sparse curve systems have intermediate growth type", "Crossing number of curves on surfaces", "sysp", "simple closed geodesics", "crossing number", "2510.14429", "2403.05148"],
+  "polynomial-curve-systems": ["Sebastian Baader", "Jasmin Jörg", "Hugo Parlier", "The crossing number of polynomial curve systems", "limit constant", "Hyungryul Baik", "2601.20588", "2602.02144"],
   "sparse-curve-systems": ["Sebastian Baader", "Jasmin Jörg", "Danica Kosanović", "Sparse curve systems have intermediate growth type", "sysp", "simple closed curves", "average geometric intersection", "crossing number", "hyperbolic surfaces", "finite covers", "2510.14429"],
   "spivey-multiplayer-war": [
     "Spivey Question 5",
