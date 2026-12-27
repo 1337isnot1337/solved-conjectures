@@ -524,6 +524,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Galvin–Hajnal’s strong-valency problem": "erdos-galvin-hajnal-strong-valency",
     "Erdős–Freud–Hegyvári’s adjacent gcd prediction": "erdos-adjacent-gcd-permutations",
     "Erdős–Hanani’s signed Cesàro sum problem": "erdos-hanani-signed-cesaro",
+    "Finch’s continuous convex maximization problem": "finch-continuous-maximum",
     "Erdős–Weiss’s rearranged dot products": "erdos-weiss-dot-product-rearrangements",
     "The three-colour clique cover problem": "erdos-three-colour-clique-covers",
     "Erdős–Fowler–Sós–Wilson on finite linear spaces": "erdos-fowler-sos-wilson-lines",
