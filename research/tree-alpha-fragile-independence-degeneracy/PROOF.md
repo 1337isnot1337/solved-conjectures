@@ -14,7 +14,7 @@ Clément Dallard, Martin Milanič, Andrea Munaro and Shizhou Yang ([arXiv 2506.1
 > \frac{2k(k+1)}{2\beta-1}.
 > ```
 
-With $`r=3`$ and $`\beta=\frac23`$ this gives the conjecture.
+With $`r=3`$ and $`\beta=\frac23`$ this gives the conjecture. Section 4 answers a question from the same paper on map graphs.
 
 > **Corollary.** In a fractionally tree-α-fragile class with function $`f`$ every graph has independence degeneracy at most $`6k(k+1)`$, where $`k=\max(1,f(3))`$.
 
@@ -90,7 +90,45 @@ k^2\alpha(H')\ \ge\ (2\beta-1)d\,|I|-(k^2+2k)\,|I'|\ \ge\ \big((2\beta-1)d-k^2-2
 
 Since $`\alpha(H')\le\alpha(H)=|I|`$, we get $`(2\beta-1)d\le2k^2+2k`$. ∎
 
-## 4. Remarks
+## 4. Map graphs on surfaces
+
+This section is independent of the others. It answers Question 7.3 of the same paper. Let $`\theta(G)`$ be the least number of cliques that cover the vertices of $`G`$. The *clique cover degeneracy* is defined like the independence degeneracy, with $`\theta`$ instead of $`\alpha`$. A graph $`G`$ is a *$`g`$-map graph* if there is a bipartite graph $`A`$ of Euler genus at most $`g`$ with bipartition $`(X,Y)`$ such that $`V(G)=X`$ and two vertices of $`X`$ are adjacent in $`G`$ if and only if they have a common neighbor in $`A`$ ([arXiv 2506.12424](https://arxiv.org/abs/2506.12424), Section 3.3). Induced subgraphs of $`g`$-map graphs are $`g`$-map graphs. Dallard and coauthors showed that 0-map graphs have clique cover degeneracy at most 3 and asked whether it is bounded for $`g`$-map graphs.
+
+**Proposition 3.** Every $`g`$-map graph has clique cover degeneracy at most $`8+\sqrt{8g}`$, and some $`g`$-map graph has clique cover degeneracy at least $`2+\lfloor\sqrt{2g}\rfloor`$.
+
+*Proof.* Let $`G`$ be a $`g`$-map graph with $`n\ge1`$ vertices. For the upper bound it is enough to find a vertex whose neighborhood is the union of at most $`8+\sqrt{8g}`$ cliques. We may assume $`n\ge3`$. Let $`A`$ be as in the definition and embed it in a surface of Euler genus at most $`g`$. Delete all vertices of $`Y`$ with at most one neighbor. Replace each vertex of $`Y`$ with two or three neighbors by edges between every two of these neighbors, drawn close to the deleted edges. If several edges join the same two vertices, keep only one of them. We get a simple graph $`F`$ of Euler genus at most $`g`$ with vertex set $`X\cup Y'`$, where $`Y'`$ is the set of vertices of $`Y`$ with at least four neighbors. Two vertices of $`X`$ are adjacent in $`G`$ if and only if they are adjacent in $`F`$ or have a common neighbor in $`Y'`$. So for $`x\in X`$ the neighborhood $`N_G(x)`$ is the union of $`\deg_F(x)`$ cliques: one single vertex for each neighbor of $`x`$ in $`X`$, and $`N_F(y)\setminus\{x\}`$ for each neighbor $`y\in Y'`$.
+
+Let $`h=|Y'|`$, let $`e_1`$ be the number of edges of $`F`$ inside $`X`$ and $`e_2`$ the number of edges between $`X`$ and $`Y'`$. Then $`e_2\ge4h`$. By Euler's formula
+
+```math
+e_1+e_2\le3(n+h)-6+3g,\qquad e_2\le2(n+h)-4+2g .
+```
+
+The second bound and $`e_2\ge4h`$ give $`h\le n-2+g`$. Hence
+
+```math
+\sum_{x\in X}\deg_F(x)=2(e_1+e_2)-e_2\le6(n+h)-12+6g-4h=6n+2h-12+6g\le8n+8g-16 .
+```
+
+So some $`x\in X`$ satisfies
+
+```math
+\deg_F(x)\le8+\frac{8g}n .\qquad(3)
+```
+
+If $`n\gt\sqrt{8g}`$, this is at most $`8+\sqrt{8g}`$. If $`n\le\sqrt{8g}`$, then $`N_G(x)`$ is the union of fewer than $`\sqrt{8g}`$ single vertices.
+
+For the lower bound let $`d=2+\lfloor\sqrt{2g}\rfloor`$. The complete bipartite graph $`K_{d,d}`$ has Euler genus at most $`\lceil(d-2)^2/2\rceil\le g`$ (Ringel). Subdivide each edge once and let $`X`$ be the set of the original vertices. This shows that $`K_{d,d}`$ is a $`g`$-map graph. Every neighborhood in it is an independent set of size $`d`$. ∎
+
+A *clique-based separator* of $`G`$ is a family of disjoint cliques whose union $`S`$ is a balanced separator, which means that every component of $`G-S`$ has at most $`\frac23|V(G)|`$ vertices. Its size is the number of cliques. Dallard and coauthors noted that a positive answer would give separators of size $`O(\sqrt{gn})`$.
+
+**Corollary 4.** Every $`g`$-map graph with $`n\ge1`$ vertices has a clique-based separator of size at most $`97\sqrt{(g+1)n}`$.
+
+*Proof.* If $`n\le g+1`$, take all vertices as single cliques. Let $`n\gt g+1`$. By their Corollary 3.6 the layered tree-independence number of $`G`$ is at most $`6g+9`$. By the proof of their Proposition 5.1, $`G`$ has a balanced separator $`S`$ with $`\alpha(G[S])\le2\sqrt{(6g+9)n}\le6\sqrt{(g+1)n}`$.
+
+Every $`g`$-map graph $`G'`$ satisfies $`\theta(G')\le16\alpha(G')+g`$. To see this, take a vertex $`x`$ as in (3) and delete $`x`$ and its neighbors, as long as more than $`g`$ vertices are left. (If at most two vertices are left, any vertex will do.) Each time at most 16 cliques cover the deleted vertices, and the chosen vertices $`x`$ are pairwise non-adjacent. At the end at most $`g`$ vertices are left. For $`G'=G[S]`$ we get at most $`96\sqrt{(g+1)n}+g\le97\sqrt{(g+1)n}`$ cliques, and we can make them disjoint. ∎
+
+## 5. Remarks
 
 - The proof uses the cover only for one value of $`r`$, and any $`r\ge3`$ works.
 - For $`\beta=1`$ the best bound is $`k`$ instead of $`2k(k+1)`$: a graph with $`\mathrm{tree}\text{-}\alpha\le k`$ has a vertex whose neighborhood lies in one bag. We do not know the right order of growth in $`k`$ for $`\frac12\lt\beta\lt1`$.
@@ -100,4 +138,6 @@ Since $`\alpha(H')\le\alpha(H)=|I|`$, we get $`(2\beta-1)d\le2k^2+2k`$. ∎
 ## References
 
 - C. Dallard, M. Milanič, A. Munaro, S. Yang, “Layered tree-independence number and clique-based separators”, [arXiv 2506.12424](https://arxiv.org/abs/2506.12424), 14 June 2025.
-- A. Munaro, “Clique-dependent strongly sublinear treewidth and strongly sublinear tree-independence number”, [arXiv 2609.24684](https://arxiv.org/abs/2609.24684), 21 September 2026. It answers other questions of the first paper and does not mention this conjecture.
+- A. Munaro, “Clique-dependent strongly sublinear treewidth and strongly sublinear tree-independence number”, [arXiv 2609.24684](https://arxiv.org/abs/2609.24684), 21 September 2026. It answers Questions 1.2 and 7.2 of the first paper and does not mention Conjecture 1.4 or Question 7.3.
+- T. Bläsius, E. Dohse, D. Haun, L. Merker, “Product structure and treewidth of hyperbolic uniform disk graphs”, [arXiv 2603.18997](https://arxiv.org/abs/2603.18997), 19 March 2026. It answers Question 7.1 of the first paper.
+- G. Ringel, “Das Geschlecht des vollständigen paaren Graphen”, Abh. Math. Sem. Univ. Hamburg 28 (1965), 139–150, and “Der vollständige paare Graph auf nichtorientierbaren Flächen”, J. Reine Angew. Math. 220 (1965), 88–93.
