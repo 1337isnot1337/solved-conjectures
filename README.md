@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 414 ranked results:** ✅ 269 verified · 🟡🟢 69 partial · ⬜ 76 none
+**Lean proofs of the 414 ranked results:** ✅ 270 verified · 🟡🟢 69 partial · ⬜ 75 none
 
 ## Results
 
@@ -25,7 +25,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **11.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **36.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ |
 | **12.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ | **37.** [Erdős’s edge-deletion question at fixed dichromatic number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) | 🟡 |
 | **13.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **38.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ✅ |
-| **14.** [Kothari–Vempala–Wein–Xu’s coloring conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) | ⬜ | **39.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ |
+| **14.** [Kothari–Vempala–Wein–Xu’s coloring conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) | ✅ | **39.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ |
 | **15.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | 🟡 | **40.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |
 | **16.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ✅ | **41.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ |
 | **17.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **42.** [Unavoidable hypergraphs in the dense range](results/unavoidable-hypergraphs/) | ✅ |
