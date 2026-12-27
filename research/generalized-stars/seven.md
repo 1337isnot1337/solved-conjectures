@@ -123,6 +123,19 @@ python3 seven_order.py
 
 The first four commands use only the standard library. Across the 63 nonempty split sets, CaDiCaL 1.9.5 through PySAT found every system unsatisfiable. There are 661 retained construction words, 784 auxiliary comparisons, 47,292 coordinate orders after symmetry reduction and 5,317,478 clauses. The default integer comparison suffices throughout. The optional argument `--only 124 1235` runs the ordering checker just for those two sets of levels.
 
-The [two-split check](seven_pairs.py) enumerates the possible sums and their exact conditional supports in 100 instances and 18,480 group orders. The [index check](seven_indices.py) tests all $`7!`$ orders in sixteen instances. These finite examples supplement the written lower bounds. The [existing Lean module](SupportCount.lean) proves the support monotonicity and projection-counting lemmas for arbitrary finite coordinate sets. This is a computer-assisted written argument. The [general transfer to hypergraphs](StarTransfer.lean) has also been formalized separately. The constructions, encoding, arithmetic comparisons and unsatisfiability results here remain parts of the written proof.
+The [two-split check](seven_pairs.py) enumerates the possible sums and their exact conditional supports in 100 instances and 18,480 group orders. The [index check](seven_indices.py) tests all $`7!`$ orders in sixteen instances. These finite examples supplement the written lower bounds. The [existing Lean module](SupportCount.lean) proves the support monotonicity and projection-counting lemmas for arbitrary finite coordinate sets. This is a computer-assisted written argument. The [general transfer to hypergraphs](StarTransfer.lean) has also been formalized separately. The constructions, correspondence with the clauses and arithmetic comparisons remain parts of the computer-assisted argument.
+
+### Optional LRAT verification
+
+The [replay script](seven_lrat.py) uses Python's standard library and Lean 4.35.0 with its bundled CaDiCaL 2.1.2. To check the arithmetic and then verify the ordering refutations independently of the PySAT run, use
+
+```sh
+python3 seven_order.py --products-only
+python3 seven_lrat.py
+```
+
+For a shorter replay, `python3 seven_lrat.py --only 124 123456` selects a three-split case and the case with all six splits. The script compiles [the checker](SevenLRAT.lean) once. For each split set it regenerates the same clauses, writes them in DIMACS format and asks CaDiCaL for a binary LRAT refutation. It removes the temporary formula and proof before moving to the next case.
+
+The full run accepted all 63 refutations for the 5,317,478 clauses across 47,292 coordinate orders. The checker requires a byte-for-byte round trip through `Std.Sat.CNF.dimacs` and acceptance by `Std.Tactic.BVDecide.LRAT.check`. The standard library proves soundness of that function in `LRAT.check_sound`. This replay executes the compiled checker, relying on the compiler, runtime and file handling. The correspondence between the generated clauses and the mathematical argument remains part of the written proof.
 
 **Credits and scope.** Clear1nsight used OpenAI Codex for the constructions, proofs and checks. See [sources and checks](sources.md) for earlier work, including the one-split theorem of [Bradač, Bucić and Sudakov](https://doi.org/10.1090/proc/16160). The reduction, polynomial and common-index terms, and six-coordinate counting method are credited above. Separate Codex reviews checked the order clauses, product comparisons and constructions. The constant-factor problem in arbitrary uniformity remains open here.
