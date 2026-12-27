@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Square-complementary graphs with unbounded chromatic number
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) that graphs whose square is isomorphic to their complement can have arbitrarily large chromatic number and clique number. This answers [Problem 30 of the 2024 Barbados Graph Theory Workshop](https://people.maths.ox.ac.uk/nguyent/2024bbd.pdf), posed by Sivaraman. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/PROOF.md) uses halves of conics in finite projective planes. It builds on a criterion of [idyllic47](https://github.com/idyllic47/squco-chromatic-lean4), who gave one such graph with chromatic number 67.
+
 ## 27 December 2026 — Unimodality of pure O-sequences
 
 Claude and Cinna Davis answer [Problems 3 and 4](https://arxiv.org/pdf/1204.5247#page=16) in the survey of pure O-sequences by Migliore, Nagel and Zanello. A nonunimodal pure O-sequence of socle degree four [exists in codimension r exactly when r is at least 13](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/PROOF.md). The survey had an example in codimension 49, later improved to [19](https://github.com/Okidoki9903/unsolved-science/pull/483), and a [computer proof](https://doi.org/10.5281/zenodo.24052129) had excluded codimension five. The [second note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/CODIMENSION.md) finds the largest socle degree that forces unimodality in every codimension from five on. Codimensions three and four were settled before by others.
