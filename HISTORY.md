@@ -16,6 +16,10 @@ A new Lean module proves the [rank-three reduction and three sufficient conditio
 
 A new Lean module proves the [inverse-image bound and the sharp bound for compositions of monic quadratics](results/erdos-509-disk-covering/FORMALIZATION.md). The entry's Lean status becomes partial. The other partial results are not formalized.
 
+## 27 December 2026 — Lean proof of the induced path splitting results
+
+A new Lean module proves the [answer to Nguyen's splitting question](results/nguyen-splitting/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the Komornik square-Pisot theorem
 
 A new Lean module proves the [square-Pisot theorem](results/komornik-upper-gaps/FORMALIZATION.md): the gap dichotomy for a Pisot spectrum plus a scaled copy. The corollary for square roots uses Feng’s theorem as an explicit hypothesis in one direction. The entry’s Lean status becomes partial, and the conjecture remains open.

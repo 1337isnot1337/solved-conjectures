@@ -18,10 +18,10 @@ The proofs concern arbitrary host graphs. The general Erdős–Hajnal conjecture
 
 ## Proof and checks
 
-OpenAI Codex constructed the counterexamples, proved the classification and the path alternative, and wrote the proofs. Independent Codex reviews checked the mathematical arguments. There is no Lean formalization.
+OpenAI Codex constructed the counterexamples, proved the classification and the path alternative, and wrote the proofs. Independent Codex reviews checked the mathematical arguments. The theorems are [proved in Lean](FORMALIZATION.md).
 
 The full paper is at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/PROOF.md>. The source comparisons and review record are at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/REVIEW.md>.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/nguyen-splitting) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** complete. The theorems are [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/nguyen-splitting) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
