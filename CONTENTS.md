@@ -876,6 +876,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | Proves Conjecture 3.10 of Micheli and Papikian ([arXiv:2604.17080](https://arxiv.org/abs/2604.17080)) in full generality for all ranks $`r \ge 2`$, all primes $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and all prime powers $`q`$ (including wild $`p \mid r`$), showing that $`N(\phi,\psi) \le r`$ holds universally and is attained for every $`r \ge 2`$ and every $`\mathfrak{p}`$. | ⬜ Not formalized | [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review and prior art](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md) · [Exact verifier](results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py) |
 
+## Lines and planes in finite projective spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) | For every prime power $`q`$ the smallest set of lines of $`\mathrm{PG}(5,q)`$ such that every plane contains one of them has $`q^6+2q^4+2q^3+2q^2+q`$ lines. This is the $`q`$-Turán number $`T_q(6,3,2)`$ and the $`q`$-covering number $`C_q(6,4,3)`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/proof.md) · [finite search](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/small_fields.py) for $`q=2,3`$ · [Sources, reviews and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/audit.md) |
+
 ## Locally strongly regular graphs
 
 | Result | Scope | Lean status | Evidence |
