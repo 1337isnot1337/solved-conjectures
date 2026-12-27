@@ -95,7 +95,9 @@ private theorem shape (u : Uniform F 3) (shadow : F.biUnion (powersetCard 2) = G
   obtain ⟨T, ht, pt⟩ := mem_biUnion.mp hp
   exact (mem_filter.mp (away ht)).2 pt
 
-private theorem classify (s : Setup E H V) (stuck : ¬ Removable E V)
+private theorem classify (s : Setup E H V)
+    (sparse : ∀ W : Finset A, W.card = 5 →
+      ((linkFamily E {x}).filter (· ⊆ W)).card ≤ 6)
     (many : 7 ≤ linkDegree E {x}) :
     (linkDegree H {x} = 11 ∧ (nbr E x).card = 6) ∧
     (8 ≤ linkDegree E {x} → linkDegree E {x} = 8 ∧ ∃ L R, Group H V L R) := by
@@ -106,9 +108,7 @@ private theorem classify (s : Setup E H V) (stuck : ¬ Removable E V)
   change F.biUnion (powersetCard 2) = G at shadow
   have rich : 7 ≤ F.card := many.trans_eq (linkFamily_card E {x}).symm
   have cap : G.card ≤ 11 := (linkFamily_card H {x}).trans_le (s.degree _ (card_singleton _))
-  have sparse (W : Finset A) (five : W.card = 5) : (F.filter (· ⊆ W)).card ≤ 6 := by
-    by_contra! h
-    exact stuck (compact_remove (x := x) s five h)
+  change ∀ W : Finset A, W.card = 5 → (F.filter (· ⊆ W)).card ≤ 6 at sparse
   have size : G.card = 11 := by
     by_contra! h
     have five := (Ten.triangle_support u rich (by rw [shadow]; omega)).1
@@ -134,16 +134,37 @@ private theorem classify (s : Setup E H V) (stuck : ¬ Removable E V)
   have two := block_inter six sparse lc rc ne left right
   exact ⟨(linkFamily_card E {x}).symm.trans eq, lift_group s lc rc two left right⟩
 
+private theorem stuck_sparse (s : Setup E H V) (stuck : ¬ Removable E V)
+    (W : Finset A) (five : W.card = 5) :
+    ((linkFamily E {x}).filter (· ⊆ W)).card ≤ 6 := by
+  by_contra! h
+  exact stuck (compact_remove (x := x) s five h)
+
+/-- If every six-set costs at least fifteen to delete and none is
+complete, the same local classification holds as for a family with
+no removable six-set. -/
+theorem equal_classify (s : Setup E H V)
+    (notFull : ∀ C ⊆ V, C.card = 6 → ¬ powersetCard 3 C ⊆ H)
+    (strict : ∀ C ⊆ V, C.card = 6 → 15 ≤ (E.filter fun T => ¬ Disjoint T C).card)
+    (many : 7 ≤ linkDegree E {x}) :
+    (linkDegree H {x} = 11 ∧ (nbr E x).card = 6) ∧
+    (8 ≤ linkDegree E {x} → linkDegree E {x} = 8 ∧ ∃ L R, Group H V L R) := by
+  refine classify s ?_ many
+  intro W five
+  by_contra! crowded
+  obtain ⟨C, sub, six, _, full⟩ := compact_loss s five crowded
+  exact notFull C sub six (full (strict C sub six))
+
 /-- A high point in a family with no removable set has six neighbors
 and uses all eleven places in the host. -/
 theorem high (s : Setup E H V) (stuck : ¬ Removable E V) (many : 7 ≤ linkDegree E {x}) :
     linkDegree H {x} = 11 ∧ (nbr E x).card = 6 :=
-  (classify s stuck many).1
+  (classify s (stuck_sparse s stuck) many).1
 
 /-- Eight four-sets through a point force two complete host five-sets
 meeting in a triple. A ninth four-set through the point is impossible. -/
 theorem eight (s : Setup E H V) (stuck : ¬ Removable E V) (many : 8 ≤ linkDegree E {x}) :
     linkDegree E {x} = 8 ∧ ∃ L R, Group H V L R :=
-  (classify (x := x) s stuck (by omega)).2 many
+  (classify (x := x) s (stuck_sparse s stuck) (by omega)).2 many
 
 end Stars.Eleven

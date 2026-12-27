@@ -105,12 +105,22 @@ private theorem compact_holes (s : Setup E H V) (five : W.card = 5)
   exact mem_sdiff.mpr ⟨mem_powersetCard.mpr ⟨(subset_insert_iff_of_notMem outT).mp inc, size⟩,
     fun hy => absent (host T hy (mem_powersetCard.mpr ⟨subset_insert _ _, size⟩))⟩
 
+/-- The resulting deletion costs at most fifteen, with equality
+only on a complete six-set of the host. -/
+theorem compact_loss [Fintype A] (s : Setup E H V) (five : W.card = 5)
+    (many : 7 ≤ ((linkFamily E {x}).filter (· ⊆ W)).card) :
+    ∃ C ⊆ V, C.card = 6 ∧ (E.filter fun T => ¬ Disjoint T C).card ≤ 15 ∧
+      (15 ≤ (E.filter fun T => ¬ Disjoint T C).card → powersetCard 3 C ⊆ H) := by
+  obtain ⟨C, sub, six, holes⟩ := compact_holes s five many
+  refine ⟨C, sub, six, ?_⟩
+  rcases holes with few | ⟨P, two, common⟩
+  · exact loss_few s six few
+  · exact loss_pair s six two common
+
 /-- Seven cliques through x supported on five other points permit deletion. -/
 theorem compact_remove [Fintype A] (s : Setup E H V) (five : W.card = 5)
     (many : 7 ≤ ((linkFamily E {x}).filter (· ⊆ W)).card) : Removable E V := by
-  obtain ⟨C, sub, six, holes⟩ := compact_holes s five many
-  rcases holes with few | ⟨P, two, common⟩
-  · exact remove_few s sub six few
-  · exact remove_pair s sub six two common
+  obtain ⟨C, sub, six, loss, _⟩ := compact_loss s five many
+  exact ⟨C, sub, six, loss⟩
 
 end Stars.Eleven

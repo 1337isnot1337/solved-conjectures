@@ -67,25 +67,66 @@ private theorem choose_small {n : ℕ} (few : n ≤ 3) : n.choose 2 ≤ n := by
   have cases : n = 0 ∨ n = 1 ∨ n = 2 ∨ n = 3 := by omega
   rcases cases with rfl | rfl | rfl | rfl <;> omega
 
+/-- One to three distinct holes leave some point in one or two holes.
+For three holes, use a point distinguishing two of them. -/
+private theorem partial_point (few : (missingInside H C 3).card ≤ 3)
+    (hole : ¬ powersetCard 3 C ⊆ H) :
+    ∃ x ∈ C, let n := ((missingInside H C 3).filter fun T => x ∈ T).card
+             1 ≤ n ∧ n ≤ 2 := by
+  let M := missingInside H C 3
+  change M.card ≤ 3 at few
+  have data (T) (ht : T ∈ M) : T ⊆ C ∧ T.card = 3 :=
+    mem_powersetCard.mp (mem_sdiff.mp ht).1
+  by_cases many : 1 < M.card
+  · obtain ⟨T, ht, U, hu, ne⟩ := one_lt_card.mp many
+    have diff : ¬ T ⊆ U := fun sub =>
+      ne (eq_of_subset_of_card_le sub (by rw [(data U hu).2, (data T ht).2]))
+    obtain ⟨x, xt, xu⟩ := not_subset.mp diff
+    have lt : (M.filter fun T => x ∈ T).card < M.card :=
+      card_lt_card ⟨filter_subset .., fun h => xu (mem_filter.mp (h hu)).2⟩
+    exact ⟨x, (data T ht).1 xt, card_pos.mpr ⟨T, mem_filter.mpr ⟨ht, xt⟩⟩,
+      Nat.le_of_lt_succ (lt.trans_le few)⟩
+  obtain ⟨T, ht⟩ := (show M.Nonempty from sdiff_nonempty.mpr hole)
+  obtain ⟨x, xt⟩ := card_pos.mp (show 0 < T.card by rw [(data T ht).2]; decide)
+  exact ⟨x, (data T ht).1 xt, card_pos.mpr ⟨T, mem_filter.mpr ⟨ht, xt⟩⟩,
+    (card_filter_le _ _).trans (by change M.card ≤ 2; omega)⟩
+
 variable [Fintype A]
 
-/-- With h ≤ 3 holes, each missed triple at a vertex pays for at most
-two marked pairs there, so there are at most 2h crossing cliques. -/
-theorem remove_few (s : Setup E H V) (sub : C ⊆ V) (six : C.card = 6)
-    (few : (missingInside H C 3).card ≤ 3) : Removable E V := by
-  refine ⟨C, sub, six, (loss_le E C).trans ?_⟩
-  have cross : 3 * (crossing E C).card ≤ 2 * (3 * (missingInside H C 3).card) := by
-    refine (Ten.crossing_bound s.sub C).trans ?_
-    rw [← missing_sum, mul_sum]
-    refine sum_le_sum fun x hx =>
-      (Nat.choose_le_choose 2 (external_degree s six hx)).trans ?_
-    rw [Nat.choose_succ_succ, Nat.choose_one_right]
-    have h := choose_small ((card_filter_le _ (fun T : Finset A => x ∈ T)).trans few)
-    rw [two_mul]
-    exact Nat.add_le_add le_rfl h
-  have := Ten.inside_bound six s.sub
-  have := choose_small few
+/-- With at most three holes the deletion cost is at most fifteen.
+Equality requires every triple of the six-set. -/
+theorem loss_few (s : Setup E H V) (six : C.card = 6)
+    (few : (missingInside H C 3).card ≤ 3) :
+    (E.filter fun T => ¬ Disjoint T C).card ≤ 15 ∧
+    (15 ≤ (E.filter fun T => ¬ Disjoint T C).card → powersetCard 3 C ⊆ H) := by
+  let n (x : A) := ((missingInside H C 3).filter fun T => x ∈ T).card
+  have pay (x) (hx : x ∈ C) : (outside H C x).card.choose 2 ≤ 2 * n x := by
+    refine (Nat.choose_le_choose 2 (external_degree s six hx)).trans ?_
+    rw [Nat.choose_succ_succ, Nat.choose_one_right, two_mul]
+    exact Nat.add_le_add le_rfl
+      (choose_small ((card_filter_le _ (fun T : Finset A => x ∈ T)).trans few))
+  have total : (∑ x ∈ C, 2 * n x) = 2 * (3 * (missingInside H C 3).card) := by
+    rw [← mul_sum, ← missing_sum]
+  have cross := Ten.crossing_bound s.sub C
+  have paid := sum_le_sum pay
+  have inside := Ten.inside_bound six s.sub
+  have loss := loss_le E C
+  have small := choose_small few
+  refine ⟨by omega, fun high => ?_⟩
+  by_contra fail
+  obtain ⟨x, hx, lo, hi⟩ := partial_point few fail
+  change 1 ≤ n x at lo
+  change n x ≤ 2 at hi
+  have lt : (outside H C x).card.choose 2 < 2 * n x := by
+    apply lt_of_le_of_lt (Nat.choose_le_choose 2 (external_degree s six hx))
+    change (n x + 1).choose 2 < 2 * n x
+    rcases (show n x = 1 ∨ n x = 2 by omega) with h | h <;> rw [h] <;> decide
+  have := sum_lt_sum pay ⟨x, hx, lt⟩
   omega
+
+theorem remove_few (s : Setup E H V) (sub : C ⊆ V) (six : C.card = 6)
+    (few : (missingInside H C 3).card ≤ 3) : Removable E V :=
+  ⟨C, sub, six, (loss_few s six few).1⟩
 
 /-- At a vertex with only two available external triples, any crossing
 clique has three old vertices and uses both available triples. -/
@@ -166,35 +207,73 @@ private theorem core_two (s : Setup E H V) (two : P.card = 2)
   rw [filter_mem_eq_inter, inter_comm, ← inter_sdiff_assoc]
   omega
 
-private theorem core_bound (s : Setup E H V) (six : C.card = 6) (pc : P ⊆ C)
+/-- If all outside triples through the exceptional pair avoid the core,
+a crossing that meets the core uses three of its points. -/
+private theorem core_three (s : Setup E H V) (pc : P ⊆ C)
+    (full : ∀ x ∈ P, ∀ T ∈ outside H C x, Disjoint T (C \ P))
+    (few : ∀ x ∈ C \ P, (outside H C x).card ≤ 2)
+    (f : F ∈ crossing E C) (meet : ¬ Disjoint F (C \ P)) :
+    3 ≤ ((C \ P).filter fun x => x ∈ F).card := by
+  obtain ⟨a, af, ac⟩ := not_disjoint_iff.mp meet
+  have three := (exhausted s f af (mem_sdiff.mp ac).1 (few a ac)).1
+  obtain ⟨mem, _, out⟩ := mem_filter.mp f
+  obtain ⟨z, zf, zc⟩ := not_subset.mp out
+  rw [← three]
+  refine card_le_card fun x hx => ?_
+  obtain ⟨xf, xc⟩ := mem_inter.mp hx
+  refine mem_filter.mpr ⟨mem_sdiff.mpr ⟨xc, ?_⟩, xf⟩
+  intro xp
+  have za : z ≠ a := fun h => zc (h ▸ (mem_sdiff.mp ac).1)
+  have xz : x ≠ z := fun h => zc (h ▸ pc xp)
+  have xa : x ≠ a := fun h => (mem_sdiff.mp ac).2 (h ▸ xp)
+  have tri : ({x, z, a} : Finset A).card = 3 := by
+    rw [card_insert_of_notMem (by simp [xz, xa]), card_pair za]
+  have sub : ({x, z, a} : Finset A) ⊆ F :=
+    insert_subset xf (insert_subset zf (singleton_subset_iff.mpr af))
+  have ext : ({x, z, a} : Finset A) ∈ outside H C x := mem_filter.mpr
+    ⟨(mem_filter.mp (s.sub mem)).2 (mem_powersetCard.mpr ⟨sub, tri⟩),
+      mem_insert_self .., fun h => zc (h (by simp))⟩
+  exact disjoint_left.mp (full x xp _ ext) (by simp) ac
+
+/-- Two core crossings would force a crossing through one point
+of the exceptional pair. This prevents simultaneous equality in the two crossing counts. -/
+private theorem crossing_pair (s : Setup E H V) (six : C.card = 6) (pc : P ⊆ C)
     (two : P.card = 2) (holes : ∀ T ∈ missingInside H C 3, P ⊆ T)
-    (miss : ∀ T ∈ powersetCard 3 C, P ⊆ T → T ∉ H) :
-    ((crossing E C).filter fun F => ¬ Disjoint F (C \ P)).card ≤ 2 := by
+    (miss : ∀ T ∈ powersetCard 3 C, P ⊆ T → T ∉ H)
+    (deg : ∀ x ∈ P, (outside H C x).card ≤ 5) : (crossing E C).card ≤ 5 := by
   let D := (crossing E C).filter fun F => ¬ Disjoint F (C \ P)
   have few := fun x hx => core_degree (x := x) s six two holes hx
-  have count : 2 * D.card ≤ 4 := by
+  have count (k : ℕ) (cost : ∀ F ∈ D, k ≤ ((C \ P).filter fun x => x ∈ F).card) :
+      k * D.card ≤ 4 := by
     calc
-      _ = ∑ _ ∈ D, (2 : ℕ) := by simp [Nat.mul_comm]
-      _ ≤ ∑ F ∈ D, ((C \ P).filter fun x => x ∈ F).card := by
-        refine sum_le_sum fun F hf => ?_
-        exact core_two s two miss few (mem_filter.mp hf).1 (mem_filter.mp hf).2
+      _ = ∑ _ ∈ D, k := by simp [Nat.mul_comm]
+      _ ≤ ∑ F ∈ D, ((C \ P).filter fun x => x ∈ F).card := sum_le_sum cost
       _ = ∑ x ∈ C \ P, (D.filter fun F => x ∈ F).card := by
         simp only [card_filter]
         exact sum_comm
       _ ≤ ∑ _ ∈ C \ P, (1 : ℕ) := sum_le_sum fun x hx =>
         core_unique s (mem_sdiff.mp hx).1 (few x hx) (filter_subset ..)
       _ = _ := by simp [card_sdiff_of_subset pc, six, two]
-  change D.card ≤ 2
+  obtain ⟨avoid, full⟩ := avoid_saturation s pc two deg
+  have split := card_filter_add_card_filter_not (s := crossing E C) (fun F => Disjoint F (C \ P))
+  change ((crossing E C).filter fun F => Disjoint F (C \ P)).card + D.card = _ at split
+  have hit := count 2 fun F hf =>
+    core_two s two miss few (mem_filter.mp hf).1 (mem_filter.mp hf).2
+  by_contra! large
+  have sat := full (by omega)
+  have := count 3 fun F hf =>
+    core_three s pc sat few (mem_filter.mp hf).1 (mem_filter.mp hf).2
   omega
 
-/-- A six-set whose holes all contain a prescribed pair is removable.
-If there are four holes, at most two crossing cliques meet the other
-four vertices and at most four avoid them. -/
-theorem remove_pair (s : Setup E H V) (sub : C ⊆ V) (six : C.card = 6)
+/-- If all holes share a pair, deleting the six-set costs at most fifteen.
+In the four-hole case the cost is at most nine plus five. -/
+theorem loss_pair (s : Setup E H V) (six : C.card = 6)
     {P : Finset A} (two : P.card = 2)
-    (holes : ∀ T ∈ missingInside H C 3, P ⊆ T) : Removable E V := by
+    (holes : ∀ T ∈ missingInside H C 3, P ⊆ T) :
+    (E.filter fun T => ¬ Disjoint T C).card ≤ 15 ∧
+    (15 ≤ (E.filter fun T => ¬ Disjoint T C).card → powersetCard 3 C ⊆ H) := by
   by_cases few : (missingInside H C 3).card ≤ 3
-  · exact remove_few s sub six few
+  · exact loss_few s six few
   obtain ⟨T, ht⟩ := card_pos.mp (show 0 < (missingInside H C 3).card by omega)
   have pc := (holes T ht).trans (mem_powersetCard.mp (mem_sdiff.mp ht).1).1
   have bound : ((powersetCard 3 C).filter (P ⊆ ·)).card = 4 := by
@@ -210,11 +289,16 @@ theorem remove_pair (s : Setup E H V) (sub : C ⊆ V) (six : C.card = 6)
     have := external_degree s six (pc xp)
     have := card_filter_le (missingInside H C 3) (fun T => x ∈ T)
     omega
-  have hit := core_bound s six pc two holes miss
-  have avoid := avoid_bound s pc two deg
-  have split := card_filter_add_card_filter_not (s := crossing E C) (fun F => Disjoint F (C \ P))
+  have hit := crossing_pair s six pc two holes miss deg
   have inner := Ten.inside_bound six s.sub
   rw [four, show Nat.choose 4 2 = 6 by decide] at inner
-  exact ⟨C, sub, six, (loss_le E C).trans (by omega)⟩
+  have := loss_le E C
+  exact ⟨by omega, by omega⟩
+
+/-- A six-set whose holes all contain a prescribed pair is removable. -/
+theorem remove_pair (s : Setup E H V) (sub : C ⊆ V) (six : C.card = 6)
+    {P : Finset A} (two : P.card = 2)
+    (holes : ∀ T ∈ missingInside H C 3, P ⊆ T) : Removable E V :=
+  ⟨C, sub, six, (loss_pair s six two holes).1⟩
 
 end Stars.Eleven
