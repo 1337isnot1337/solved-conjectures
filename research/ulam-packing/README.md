@@ -90,6 +90,33 @@ six planes tangent at the oblique contacts of hexagonal close packing.
    quadruple are conditionally independent. The last section gives
    a necessary inequality on a compact abelian group. Whether that
    inequality can hold at the required gradient energy remains open.
+8. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/TRANSFER.md>
+   derives two estimates on the gradient energy in a component.
+   To shift the contacts beyond the original rotation action, one
+   conditions on the phases and on two more fields. Every summand
+   in the resulting quadratic estimate then needs at most four
+   fields in addition to the phase lists.
+9. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/ENERGY.md>
+   applies these shifts. The sum of the six mean squared gradients
+   is at most $1224/91$ in almost every component. Averaging over
+   rotations shows that the proportion of dependent components
+   must be at least $103/133$.
+10. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/SPLIT.md>
+    gives probability greater than $1/12000$ for dependence between
+    a triple forming one layer and a field from the other layer.
+    The absolute coefficients in such a frequency relation must
+    be $1,2,2,3$. These results leave open whether a limiting law
+    meeting all the conditions exists.
+
+## A different periodic packing
+
+The construction at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/MIRROR.md>
+reflects alternating rows in every layer and offsets them vertically.
+It shortens four horizontal contacts for suitable bodies of constant
+width. For the obstruction to a density gain under all Euclidean
+isometries it gives a further necessary condition. The squared
+maximum spherical gradient of the support function, after removing
+the degree-one harmonic, is at most $(24+o(1))d$.
 
 ## A uniform result for rounded bodies
 
@@ -200,3 +227,22 @@ assuming the four stated inputs. This check covered the additional
 frequency terms, the testing by products of eigenfunctions including
 outside phases and the final conditional bound. It found no mathematical
 blocker. The subsequent edits to the draft are editorial.
+
+The reviewer of the frequency bound checked the shift argument
+at SHA-256
+`9a03825853f85fd66df6c8341b956171cfa6c53c3c82c86da96f603c725f1b33`,
+including the conditional translation, variance terms and scalar
+specialization. The reviewer of the incidence lemma checked the
+energy bound at SHA-256
+`757d96ec33e470087b3e2f64396f18d0f56c718bae69cb3a360a4e83af53b706`,
+including the projection constants and orientation average.
+The reviewer of the limit argument checked the layer estimate
+at SHA-256
+`bac5857b2430fc76928637303a60273f89f21d8130692fa75767d4f3f42e1df1`,
+including the clipping argument and the numerical constants.
+The reviewer of the incidence lemma also checked the reflected
+rows at SHA-256
+`08d8ba5f7540fd9079501f2abe7f0a89b3c3c0d4a42f9692ca714d7d5976ea5a`,
+including the contact types, the construction and the derivative
+estimates. All four checks took the cited earlier results as given
+and found no mathematical blocker. Subsequent edits are editorial.
