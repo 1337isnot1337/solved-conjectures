@@ -427,6 +427,7 @@ STATUS_LABEL_SLUGS = {
     "Huang–Kitaev–Pyatkin’s de Bruijn graph question": "simplified-de-bruijn",
     "Pairs of Gorenstein Hilbert function entries over every field": "gorenstein-hilbert-minima",
     "Croft’s question on rotating a body inside a convex set": "croft-rotation",
+    "Bezdek and Khan on the covering index of convex bodies": "covering-index-convex-bodies",
     "Distel and coauthors on the logarithmic factor for blowups of fans": "planar-fan-blowups",
     "Alon’s question on eliminating cycles in the torus": "alon-torus-spine",
     "Pilipczuk on weak diameter colorings of bounded treewidth graphs": "treewidth-weak-diameter",

@@ -31,7 +31,7 @@ t_n=-2^{-n},\qquad \gamma_n=2^{-n-1},\qquad \beta_n=\tfrac14\gamma_n^3,\qquad \r
 Then $`-t_n=2\gamma_n`$, and $`|t_j-t_n|\ge\max(\gamma_j,\gamma_n)`$ for $`j\ne n`$. The letter $`I`$ always denotes a set of at most two positive integers. Put $`e_I=\sum_{j\in I}p_j`$, so $`e_\emptyset=0`$, and
 
 ```math
-f_\emptyset(t)=-t^3,\qquad f_{\{n\}}(t)=-t\,\bigl[(t-t_n)^2-\tfrac12\gamma_n^2\bigr],\qquad f_{\{n,m\}}(t)=(t_m-\tfrac12\gamma_m-t)\bigl[(t-t_n)^2-\tfrac12\gamma_n^2\bigr]\quad(n<m).
+f_\emptyset(t)=-t^3,\qquad f_{\{n\}}(t)=-t\,\bigl[(t-t_n)^2-\tfrac12\gamma_n^2\bigr],\qquad f_{\{n,m\}}(t)=(t_m-\tfrac12\gamma_m-t)\bigl[(t-t_n)^2-\tfrac12\gamma_n^2\bigr]\quad(n\lt m).
 ```
 
 **Lemma 4.** For every $`I`$ and every $`j\ge1`$:
@@ -140,4 +140,4 @@ and the continuity of $`D^2h`$ we get $`Q(u_n,u_m)\to0`$ as $`n,m\to\infty`$, $`
 ## References
 
 - K. J. Swanepoel, *Midpoint sets contained in the unit sphere of a normed space*, Studia Scientiarum Mathematicarum Hungarica 48 (2011), 180–192, https://doi.org/10.1556/sscmath.48.2011.2.1165 . Preprint: https://arxiv.org/abs/1006.1049 . Conjecture 1 and Theorems 1, 4 and 5.
-- D. Azagra, C. Mudarra, *Whitney extension theorems for convex functions of the classes $`C^1`$ and $`C^{1,\omega}`$*, Proceedings of the London Mathematical Society (3) 114 (2017), 133–158. Preprint: https://arxiv.org/abs/1507.03931 .
+- D. Azagra, C. Mudarra, *Whitney extension theorems for convex functions of the classes* $`C^1`$ *and* $`C^{1,\omega}`$, Proceedings of the London Mathematical Society (3) 114 (2017), 133–158. Preprint: https://arxiv.org/abs/1507.03931 .

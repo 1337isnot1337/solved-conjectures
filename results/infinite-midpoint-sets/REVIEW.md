@@ -8,7 +8,7 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 
 ## Proof review
 
-One Claude Opus 5.6 session wrote the proof. Three sessions that took no part in writing it read it in full on 27 December 2026, one OpenAI Codex session and two Claude Opus 5.6 sessions. All read [this version](https://github.com/1337isnot1337/solved-conjectures/blob/58817db66abd05f136d53ed012a9686dccd27aba/research/infinite-midpoint-sets/PROOF.md), Git blob `b8c567d08481be7b4d76d4e90ef6477a238a14a5`, which is the version published here. All passed the theorem and Proposition 2 and asked for no change. They checked these points.
+One Claude Opus 5.6 session wrote the proof. Three sessions that took no part in writing it read it in full on 27 December 2026, one OpenAI Codex session and two Claude Opus 5.6 sessions. All read [this version](https://github.com/1337isnot1337/solved-conjectures/blob/58817db66abd05f136d53ed012a9686dccd27aba/research/infinite-midpoint-sets/PROOF.md), Git blob `b8c567d08481be7b4d76d4e90ef6477a238a14a5`. All passed the theorem and Proposition 2 and asked for no change. The published version differs only in notation: one sign in a display and one title in the references are typed differently, so that GitHub shows them. The readers checked these points.
 
 - The signs in Lemma 4, and the terms with an index above both elements of $`I`$ in Lemma 5.
 - Compactness and continuity in Lemma 6 when one or both indices go to infinity.

@@ -922,6 +922,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Croft’s question on rotating a body inside a convex set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) | A convex body $`K`$ contains a convex body $`S`$ in every orientation. Croft asked whether any copy of $`S`$ can always be moved continuously into any other copy within $`K`$. The answer is no in every dimension $`d\ge3`$. The case $`d=3`$ is [Question 5.1 of Janzer](https://arxiv.org/pdf/2209.09728v2#page=24), who settled $`d=2`$ and $`d\ge4`$. The answer is yes in every dimension if $`S`$ is the convex hull of a compact family of balls centred on a line, which answers his Question 5.2. | Not formalized | [Counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) · [Hulls of balls on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md) |
 
+## Covering a convex body by smaller copies
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bezdek and Khan on the covering index of convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) | The covering index of a convex body $`K`$ is $`\mathop{\mathrm{coin}}(K)=\inf_{0\lt\lambda\le1/2}N_\lambda(K)/(1-\lambda)`$, where $`N_\lambda(K)`$ translates of $`\lambda K`$ are needed to cover $`K`$. Three questions of [Bezdek and Khan (2016)](https://arxiv.org/abs/1503.03111) have negative answers. The index is not upper semicontinuous in any dimension $`d\ge2`$. The index of a Minkowski sum can be smaller than the index of every summand, for each $`d\ge2`$. The ball does not have the largest index when $`d\ge26`$. The last question is open for $`3\le d\le25`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/REVIEW.md) |
+
 ## Systolic geometry
 
 | Result | Scope | Lean status | Evidence |
