@@ -14,19 +14,19 @@ The [weighted estimate](../results/trifference/) has a [written review](../resul
 
 ## Černý’s conjecture for swaps and directed three-cycles
 
-The [written proof](../results/cerny-two-positions/) uses a sharp bound for reaching two target states. The [review and finite checks](../results/cerny-two-positions/ROUTING-AUDIT.md) cover the routing argument. The [Lean formalization](../results/cerny-two-positions/FORMALIZATION.md) is complete.
+The [routing proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#routing) is complete in Lean.
 
 ## Sample compression and fractional Helly order
 
-The [written proof](../results/sample-compression-votes/PROOF.md) gives sharp bounds for intersections and for first-representative votes. [Lean covers all but the upper vote bound](../results/sample-compression-votes/FORMALIZATION.md), which assumes the ε-net theorem. The [scope audit](../results/sample-compression-votes/AUDIT.md) explains why the message-size question remains open.
+Lean covers all but the [upper vote bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#votes), which assumes the ε-net theorem. The message-size question remains open.
 
 ## Koiran’s real τ-conjecture for two products
 
-The [superlinear construction](../results/koiran-real-tau/LOWER.md) has a [Lean proof](../results/koiran-real-tau/FORMALIZATION.md). The upper bounds, including the [sharp bound for divisibility chains](../results/koiran-real-tau/PROOF.md), are written only. The [exact checks](../results/koiran-real-tau/check.py) cover examples.
+Lean verifies the [superlinear construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#products). The upper bounds remain written.
 
 ## Bencs–Csikvári’s Tutte limit for regular graphs
 
-Lean proves that the [Tutte growth rate](../results/random-cluster-regular/) exists, with bridgeless graphs required on the axis $`x=0`$. The explicit formulas have a written proof and [finite checks](../results/random-cluster-regular/AUDIT.md) only. [Scope](../results/random-cluster-regular/FORMALIZATION.md)
+Lean verifies [existence of the limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#tutte), with bridgelessness required on the axis $`x=0`$.
 
 ## Realizable limit shapes in planar first-passage percolation
 
@@ -34,11 +34,11 @@ The [geometric criterion](../results/fpp-limit-shapes/) has a complete [Lean pro
 
 ## Féray’s cycle limits for positive non-power words
 
-Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems. The [joint free-group extension](../results/feray-nonpower-words/JOINT-CYCLES.md) has a [Lean proof](../results/feray-nonpower-words/JOINT-LEAN.md) for fixed finite families of nonidentity words, including inverses, powers and shared generators.
+Lean proves the [cycle limits and joint extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#cycles) for the stated families.
 
 ## Markov uniqueness and large prime powers
 
-The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written proof and [internal review](../results/markov-uniqueness/power-audit.md). The arithmetic checks cover identities and constants. The [Lean formalization](../results/markov-uniqueness/FORMALIZATION.md) proves both power bounds. Unrestricted uniqueness remains open.
+Lean proves [both power bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#markov). General uniqueness remains open.
 
 ## Ryser–Brualdi–Stein near-transversals
 
@@ -46,15 +46,15 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 
 ## Harary’s edge reconstruction conjecture
 
-The [Lean formalization](../results/edge-reconstruction/FORMALIZATION.md) proves the minimum-degree layers and the four-vertex path conditions, including the stripping of isolated vertices. The [spectral conditions](../results/edge-reconstruction/RESOLVENT.md) have written proofs only.
+The [layer and path results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#reconstruction) have Lean proofs. The spectral conditions remain written.
 
 ## Erdős similarity for two summands
 
-The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay of one summand. The [exact checks](../results/erdos-120-similarity/check_sumsets.py) illustrate the argument. It has a [Lean proof](../results/erdos-120-similarity/FORMALIZATION.md) and no independent review. Erdős 120 remains open.
+Lean verifies the [two-summand theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#similarity). Erdős 120 remains open.
 
 ## Erdős–Turán additive basis conjecture
 
-The [numeral-language and prescribed-subset results](../results/erdos-turan-additive-basis/) have written proofs. The example checks cover grammar substitutions and read-once paths. The [Lean proof](../results/erdos-turan-additive-basis/FORMALIZATION.md) covers reflected patterns.
+Lean covers [reflected patterns](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#bases). The broader language results have written proofs.
 
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
@@ -669,7 +669,7 @@ The [cuts, conformal cycles and rail results](../results/erdos-gyarfas-abelian-c
 
 ## Holroyd–Talbot trace limits and signed lifts
 
-The [near-extremal obstruction](../results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and the [signed-lift equality theorem](../results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) for EKR bases are [proved in Lean](../results/holroyd-talbot/FORMALIZATION.md). The [recognition theorem](../results/holroyd-talbot/TRACE-RECOGNITION.md) is written only. No independent mathematical review.
+Lean verifies the [obstruction and signed-lift equality](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#traces). Recognition remains written.
 
 ## Unranked aside on self-avoiding walks
 
