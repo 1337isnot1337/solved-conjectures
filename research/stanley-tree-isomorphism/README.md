@@ -2,8 +2,12 @@
 
 ## A path through all branch vertices
 
-For trees of maximum degree three, the ordinary invariant gives a signed polynomial of subsets of reduced edges. It determines which twig lengths occur together at a branch vertex, as a multiset of bags. When all branch vertices lie on a path, the tree is determined among all finite trees if the spacings are equal. For arbitrary spacings the same conclusion holds if the two absolute differences between the end twig lengths differ, either difference is zero, or some end length never occurs on the interior. The general question remains open.
+For trees of maximum degree three, the ordinary invariant gives a signed polynomial of subsets of reduced edges. It determines which twig lengths occur together at a branch vertex, as a multiset of bags. When all branch vertices lie on a path, it also determines the sequence of interior twig lengths up to reversal, for arbitrary distances between consecutive branch vertices.
 
+The whole tree is determined among all finite trees if the end bags differ or if the spacings are equal. For identical end bags, this also holds if the two lengths in the bag agree or at least one of them is absent from the interior. The general question remains open.
+
+- [Ordering interior twigs and distinguishing different end bags](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/TWIG-ORDER.md)
+- [Moment and word checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_twig_order.py)
 - [Edge polynomial and equal spacings](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/SPINE-TRANSFER.md)
 - [Unequal spacings](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/ENDPOINT-POLES.md)
 - [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/stanley-tree-isomorphism/check_spine_transfer.py)
