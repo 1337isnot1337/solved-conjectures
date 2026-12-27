@@ -379,6 +379,7 @@ STATUS_LABEL_SLUGS = {
     "Best–Marbach–Stones–Wanless on submatrices containing every symbol": "latin-square-symbol-coverage",
     "Best–Marbach–Stones–Wanless on small covers of Latin squares": "best-marbach-stones-wanless",
     "Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations": "transitive-spheres",
+    "Lambie-Hanson and Soukup’s maximal triangle-free colourings": "maximal-triangle-free-colourings",
     "Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem": "regressive-hajnal-mate",
     "Erdős’s ordinal pentagon question": "erdos-hajnal-ordinal-pentagon",
     "Erdős–Lovász Tihany for claw-free graphs (Erdős 628)": "erdos-628-antiprismatic",
