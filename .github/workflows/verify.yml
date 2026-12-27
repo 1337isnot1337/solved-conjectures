@@ -111,6 +111,9 @@ jobs:
           python3 -I -B results/erdos-unit-distance-moments/verify_anchors.py
           python3 -I -B results/erdos-unit-distance-moments/verify_trees.py
           python3 -I -B results/erdos-unit-distance-moments/verify_binary.py
+      - name: Check Rosen partner windows and the greedy pair count
+        if: ${{ !contains(steps.scope.outputs.skip, ',v954,') }}
+        run: python3 -I -B results/erdos-954-rosen-sequence/src/check_rosen_rows.py
       - name: Check Erdős–Turán numeral substitutions and read-once paths
         if: ${{ !contains(steps.scope.outputs.skip, ',v555,') }}
         run: python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py

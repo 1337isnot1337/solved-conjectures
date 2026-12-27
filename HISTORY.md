@@ -62,6 +62,10 @@ A [construction with distinct consecutive sums](https://github.com/1337isnot1337
 
 A new Lean module proves the [residue-length lemma](results/shallit-divisibility/FORMALIZATION.md) for moduli coprime to the base: residues attained by a path in a base-$`k`$ automaton are attained by a path of length $`O(\mathrm{ord}_M(k))`$ with a constant depending only on the number of states and the base. The entry’s Lean status becomes partial. The rest of the result is not formalized.
 
+## 27 December 2026 — Rosen’s greedy pair count (Erdős 954)
+
+The [partner-window bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/README.md) reduces the uniform upper factor for Rosen’s pair count from the square root of two to five fourths. The [fourth-root question](https://www.erdosproblems.com/954) remains open.
+
 ## 27 December 2026 — Pythagorean averages under prime approximation
 
 The [proof for Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md) answers two questions about triangular averages. It gives a positive limit for intersections under finite generation and a positive upper limit under an approximation condition on the indicator. The general finite-color question remains open.
