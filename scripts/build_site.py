@@ -509,6 +509,7 @@ STATUS_LABEL_SLUGS = {
     "Balachandran and coauthors on intersecting families with distinct set sizes": "distinct-size-fractional-families",
     "Bukh’s conjecture on graph eigenvalue multiplicity": "bukh-graph-multiplicity",
     "Bukh’s conjecture on quadratic growth for matrices with few distinct entries": "bukh-primitive-relations",
+    "King–Van Magnan–Palmer on 1-cross intersecting set pair systems": "one-cross-set-pairs",
     "Frankl–Pach’s shattered matchings in maximal intersecting families": "shattered-matchings",
     "Balachandran–Mathew–Mishra’s linear rank question": "tournament-rank",
     "Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs": "non-homotopic-multigraph-growth",
