@@ -101,7 +101,7 @@ Let $`m_j`$ count all selected list and auxiliary probes for group $`j`$. Their 
 
 ```math
 m_j\le\frac{h(w_j)}{\gamma-w_j\log2}\le
-\frac{(5/d)\log(ed/5)}{(4096-5\log 2)/d}<b. \tag{6}
+\frac{(5/d)\log(ed/5)}{(4096-5\log 2)/d}\lt b. \tag{6}
 ```
 
 Here $`h(u)\le u\log(e/u)`$, with the continuous interpretation at zero.
@@ -150,7 +150,7 @@ Let $`G_j`$ be the event of being in group $`j`$, outside $`A`$, with $`q(X)\le1
 We claim
 
 ```math
-\sum_j\min(p-t_j,g_j/4)<p. \tag{9}
+\sum_j\min(p-t_j,g_j/4)\lt p. \tag{9}
 ```
 
 Otherwise choose increments $`\lambda_j\in[0,\min(p-t_j,g_j/4)]`$ summing to $`p`$. Add each row in $`G_j`$ with probability $`\lambda_j/g_j`$ to $`A'`$ starting from $`A`$, skipping groups with $`g_j=0`$. This satisfies (7). At every $`X`$ where $`q`$ increases we have $`q\le q'\le 1/2`$. Thus the first term of (8) is nonnegative. The second is at least $`(p/2)\log d>\gamma`$ by (1) and (5), a contradiction. This proves (9).
@@ -160,7 +160,7 @@ Otherwise choose increments $`\lambda_j\in[0,\min(p-t_j,g_j/4)]`$ summing to $`p
 Return to the original law. Put $`J=\{j:p-t_j<g_j/4\}`$. Then (9) gives
 
 ```math
-\sum_{j\notin J} g_j<4p,\qquad \sum_{j\in J}(p-t_j)<p.
+\sum_{j\notin J} g_j<4p,\qquad \sum_{j\in J}(p-t_j)\lt p.
 ```
 
 Let $`U`$ be any set of at most $`d^2/10`$ probes. No containment assumption on $`M`$ is needed in this case. In group $`j`$ let $`n_j`$ count its list probes in $`U`$. On $`G_j`$, the probability mass with a positive answer on any label probe of $`U`$ is at most $`p-t_j`$. Indeed we can unite all those labels with $`Y`$ in a single list of size at most $`d^3`$, and $`G_j`$ excludes $`A`$. For any one list probe in $`U`$ of group $`j`$, split its list into at most two parts of size at most $`d^3-|Y|`$, by (3). Each part united with $`Y`$ is again an allowed list. The positive mass on $`G_j`$ for that probe is therefore at most $`2(p-t_j)`$.
@@ -168,11 +168,9 @@ Let $`U`$ be any set of at most $`d^2/10`$ probes. No containment assumption on 
 On $`G_j`$ all probes for lists in other groups answer zero. Thus over $`j\in J`$ the mass in these events with some positive label or list answer on $`U`$ is at most
 
 ```math
-\begin{aligned}
 \sum_{j\in J}\min(w_j,(1+2n_j)(p-t_j))
-&\le\sqrt{\frac5d\left(d+2|U|\right)p}\\
-&\le \sqrt{\frac{1/d+1/5}{50}}<0.08
-\end{aligned}
+\le\sqrt{\frac5d\left(d+2|U|\right)p}
+\le \sqrt{\frac{1/d+1/5}{50}}<0.08
 ```
 
 for large $`d`$, by Cauchy–Schwarz and (3).
