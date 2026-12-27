@@ -37,10 +37,14 @@ Every continuation within $`o(1/N)`$ of $`R_d(N)`$ must have $`M\equiv1\pmod q`$
 ```
 The [sharper theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/UNIFORM.md) reduces the supremum to a finite comparison with error $`o(1/d)`$, uniformly for every $`N\ge d`$. One need only consider progressions of step $`d+k-1`$ for $`1\le k\le d`$ and, for each step, at most two starting indices. For one of these choices the first term can be moved up to $`N`$ while shortening the progression.
 
-In particular, if $`d`$ is the first omitted power of two, the supremum of the **whole** sum is
+The [explicit formulas](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/TRANSITION.md) describe the changes in this approximation as $`N`$ grows. For example, put $`K=d/\log d`$. If $`(N-d)/K\to 2.2`$, moving only the first term improves on **every** ordinary arithmetic progression, by at least a positive constant times $`1/d`$ for large $`d`$.
+
+If $`d`$ is the first omitted power of two, the supremum of the **whole** sum is
 ```math
  2+\frac{2\log d-2\log\log d+\gamma-\log 2-4+o(1)}d .
 ```
+[Near equality](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/RANKS.md) to within $`o(1/d)`$ forces the term of every fixed rank $`i`$ after the powers to be $`i(d+K)+o(K)`$. For every fixed $`0\lt\delta\lt1/2`$, all ranks up to $`(1/2-\delta)K^2`$ are present, with terms asymptotic to $`id`$ uniformly. The reciprocal weight beyond $`(1/2+\delta)dK^2`$ is $`o(1/d)`$.
+
 The [replacement argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-876-reciprocal-threshold/REPLACEMENTS.md) finds two subset sums separated by at least a constant times $`d/\log d`$ but less than $`d`$. To get this much separation at small cost, it replaces groups of terms by nearby single terms. Every successful replacement decreases the sum by at least one. A comparison of gaps early and late in the sequence then gives the upper bound. This part uses the sparse bound from the limiting theorem and can be read independently of the fixed-$`d`$ classification.
 
 ## When only the first term is prescribed
@@ -71,4 +75,4 @@ The [source and review record](https://github.com/1337isnot1337/solved-conjectur
 
 **Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform approximation has no explicit error for small $`d`$. Neither yields the numerical bound needed for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
 
-**Lean status.** Not formalized. Independent internal readers checked all thirteen arguments. The audit records the scope of each reading.
+**Lean status.** Not formalized. Independent internal readers checked all fifteen arguments. The audit records the scope of each reading.
