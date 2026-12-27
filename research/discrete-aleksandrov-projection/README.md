@@ -1,6 +1,6 @@
 # Exposed faces and projection counts of convex lattice sets
 
-27 December 2026. Draft for independent review, not yet checked by a second reader. Partial results on Problem 5.3 of Gardner, Gronchi and Zong (2005), https://doi.org/10.1007/s00454-005-1169-z . The problem itself remains open. No Lean verification.
+27 December 2026. A second reader, the campaign coordinator, read Sections 1 to 4 of commit 4c6ff47a by inspection and found no gap. The scripts and the external sources were not part of that reading. Partial results on Problem 5.3 of Gardner, Gronchi and Zong (2005), https://doi.org/10.1007/s00454-005-1169-z . The problem itself remains open. No Lean verification.
 
 ## Results
 
@@ -37,7 +37,7 @@ Equal projection counts give $`g_A(u)=g_B(u)`$ only for primitive $`u`$ (Section
 
 ## 1. Preliminaries
 
-**Counts.** For primitive $`u`$, $`|K|u^\perp|=|K|-g_K(u)`$ with $`g_K(u)=|K\cap(K+u)|`$ (Lemma 5.1 of the source). Since $`|K|`$ is the largest count, equal projection counts mean $`|K|=|L|`$ and $`g_K(u)=g_L(u)`$ for all primitive $`u`$.
+**Counts.** For primitive $`u`$, $`|K|u^\perp|=|K|-g_K(u)`$ with $`g_K(u)=|K\cap(K+u)|`$ (Lemma 5.1 of the source). For $`n\ge2`$ the size $`|K|`$ is the largest count, so equal projection counts mean $`|K|=|L|`$ and $`g_K(u)=g_L(u)`$ for all primitive $`u`$.
 
 **Centres.** Let $`K`$ have centre $`c\in\frac12\mathbb Z^n`$ and let $`u`$ be primitive. The involution $`(x,y)\mapsto(2c-y,2c-x)`$ acts on the pairs in $`K`$ with $`x-y=u`$. Its only possible fixed pair is $`x=c+u/2`$, $`y=c-u/2`$. So
 
