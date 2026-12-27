@@ -28,10 +28,11 @@ The files in [this revision](https://github.com/1337isnot1337/solved-conjectures
 
 The proof contains no numerical search or computer-assisted step. The readings do not certify priority. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/ef62482f7d0302f5765e923b30e276df40f977bd/research/effective-self-similar-normality/SOURCES.md) records the search and its limitations.
 
-The publication copy of the theorem changes six internal link destinations. The conditional averages proof changes four. The overview changes six such links and identifies the review record. Reversing these substitutions recovers the research files byte for byte. The two component estimates and source comparison are unchanged.
+The publication copy of the theorem changes six internal link destinations. The conditional averages proof changes four. The overview changes six such links and identifies the review record. The [initial publication checks](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52140454749) identified three operator names that needed different TeX for GitHub. In the publication files the distance operator in the conditional averages proof and the distance and sign operators in the near-lattice proof use `\mathop{\mathrm{...}}` in place of `\operatorname{...}`. These are the only formula edits. Reversing the link and notation substitutions recovers the research files byte for byte. The walk estimates and source comparison are unchanged.
 
-| Text with updated links | Publication SHA-256 |
+| Text with publication changes | Publication SHA-256 |
 | --- | --- |
 | Overview | `73378d3feccd8b7c05d37d5fcd04c001853b553ddf1281797099f67d7b900f4a` |
 | Theorem and deduction | `c95fbb7177bae168270df6ab153f12e278818544634fb34c2b9dc2c060d4fada` |
-| Conditional averages | `08cd3fd6f831da009145870bd2b9437e498d455e62df6bcc994d72c95cd3b171` |
+| Conditional averages | `b7d65c4dd8d5be62fb89f495b0fe5e5b18721b9040a576d90880b7ea3d9118f4` |
+| Near-lattice case | `4cb91a032e3bac90978fcf9436ea90a4bca37f2704a78e0b20308fe6b8aa318e` |
