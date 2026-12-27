@@ -17,7 +17,7 @@ Let $`X`$ be a domain in $`\mathbb C`$, or $`X=\mathbb C^n`$. For a function $`h
 
 **Theorem 3.** Let $`n\ge1`$. A non-constant polynomial $`\alpha`$ is an L-atom on $`\mathbb C^n`$ if and only if it is not of the form $`p\circ\beta`$ with a polynomial $`\beta`$ and a polynomial $`p`$ of degree at least 2 in one variable.
 
-So the conjecture in Problem 5.55 is true, for all plane domains. The conjecture in Problem 2.56 is false for every $`n\ge2`$. One direction of it is true: a component of an automorphism is an L-atom. By Theorem 3 almost all polynomials are L-atoms.
+So the conjecture in Problem 5.55 is true, for all plane domains. The conjecture in Problem 2.56 is false for every $`n\ge2`$. One direction of it is true: a component of an automorphism is an L-atom. By Theorem 3 almost all polynomials are L-atoms if $`n\ge2`$.
 
 **Lemma 4.** Let $`f`$ and $`\alpha`$ be analytic in $`X`$, with $`\alpha`$ not constant.
 
