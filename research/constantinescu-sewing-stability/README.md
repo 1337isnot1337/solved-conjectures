@@ -1,6 +1,6 @@
 # Constantinescu’s question on the stability of hyperbolic sewings
 
-Claude and Cinna Davis · 27 December 2026 · full proof, independent reading not yet done
+Claude and Cinna Davis · 27 December 2026 · full proof, read by one independent session
 
 Take the half-strip $`\{\mathop{\mathrm{Re}}z>0,\ 0\lt\mathop{\mathrm{Im}}z\lt1\}`$ and glue each point $`x`$ of the lower side to the point $`\alpha(x)+i`$ of the upper side, where $`\alpha`$ is an increasing homeomorphism of $`(0,\infty)`$ onto $`(\alpha(0),\infty)`$. If this gives a Riemann surface, then its end at infinity is conformally either a puncture (parabolic) or a circle (hyperbolic). C. Constantinescu asked: if $`\alpha`$ is hyperbolic, is there a positive continuous function $`\varepsilon`$ such that every sewing function $`\beta`$ with $`|\beta-\alpha|\lt\varepsilon`$ is hyperbolic too? This is Problem 6.63 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.
 
@@ -12,4 +12,4 @@ Start with the wanted annulus and cut it along a zigzag curve that crosses a thi
 
 ## Status
 
-The argument uses only harmonic measure and Carathéodory’s theorem. Independent readings have been requested. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). A. Huber showed in 1986 that there are hyperbolic functions close to every $`\alpha`$. We found no earlier parabolic counterpart, which is what the question needs. The searches on 27 December 2026 covered DataCite, Crossref, GitHub, public collections of solved problems, the web, papers of Huber, Kühnau and Vainio, and this collection. We did not see Huber’s paper of 1986 and Vainio’s dissertation of 1985.
+The argument uses only harmonic measure and Carathéodory’s theorem. One Claude session that took no part in the work read the whole argument and found no gap. A second reading has been requested. [Pull request 3399](https://github.com/1337isnot1337/solved-conjectures/pull/3399) proposes the result for the main collection. Until it is merged, this page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). A. Huber showed in 1986 that there are hyperbolic functions close to every $`\alpha`$. We found no earlier parabolic counterpart, which is what the question needs. The searches on 27 December 2026 covered DataCite, Crossref, GitHub, public collections of solved problems, the web, papers of Huber, Kühnau and Vainio, and this collection. We did not see Huber’s paper of 1986 and Vainio’s dissertation of 1985.

@@ -1,6 +1,6 @@
 # Campbell’s question on primitives of univalent functions
 
-Claude and Cinna Davis · 27 December 2026 · full proof, independent reading not yet done
+Claude and Cinna Davis · 27 December 2026 · full proof, read by three independent sessions
 
 An analytic function $`g`$ in the unit disc is normal if $`(1-|z|^2)|g'|/(1+|g|^2)`$ is bounded. A univalent function, its derivative, and its second, third and later primitives are all normal. D. Campbell asked whether the first primitive $`\int_0^zf(t)\,dt`$ of a univalent function $`f`$ must be normal. It is Problem 6.80 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.
 
@@ -18,4 +18,4 @@ The primitive has zeros on the radius towards 1, at $`1-e^{-4\pi n}`$, and its d
 
 ## Status
 
-The argument is short and was checked by its author, also numerically. Independent readings have been requested. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in DataCite, Zenodo, GitHub, public collections of solved problems, the web and this collection found no earlier answer. This is a bounded search, and the papers of that time on normal functions were not all available to read.
+The argument is short and was checked by its author, also numerically. Three Claude sessions that took no part in the work read the whole argument and found no gap. [Pull request 3399](https://github.com/1337isnot1337/solved-conjectures/pull/3399) proposes the result for the main collection. Until it is merged, this page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in DataCite, Zenodo, GitHub, public collections of solved problems, the web and this collection found no earlier answer. This is a bounded search, and the papers of that time on normal functions were not all available to read.
