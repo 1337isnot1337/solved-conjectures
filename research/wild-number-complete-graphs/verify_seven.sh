@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # From lean/ run lake env bash ../research/wild-number-complete-graphs/verify_seven.sh
-# The default checks seven deletions. --eight and --nine include all preceding reductions.
+# The default checks seven deletions. --eight, --nine and --ten include earlier reductions.
 # The finite exclusions and the earlier six-set results are explicit inputs.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
@@ -16,23 +16,30 @@ base=(WildFourDefs WildFourMass WildFourBase WildFiveCollision WildFiveAverage
 modules=(WildSevenCoreRows WildSevenCoreSplit WildSevenCore WildSevenAverage WildSevenRows
          WildSevenOne WildSevenPivots WildSevenTests WildSeven)
 nine=()
+ten=()
 expected=40
-if [[ $# == 1 && ($1 == --eight || $1 == --nine) ]]; then
+if [[ $# == 1 && ($1 == --eight || $1 == --nine || $1 == --ten) ]]; then
     modules+=(WildEightOne WildEightHeavy WildEightLight WildEightPivots WildEightCapacity WildEight)
     expected=62
-    if [[ $1 == --nine ]]; then
+    if [[ $1 == --nine || $1 == --ten ]]; then
         base+=(WildTeamsCounts WildTeamsAnchor)
         nine=(WildNineAverage WildNineCover WildNineSpokes WildNineParity WildNineSix
               WildNineBounds WildNineOneSeven WildRegularDefs WildRegularRows WildRegularGraph
               WildRegularWeight WildRegularZero WildRegularOne WildRegular WildNine)
         expected=82
+        if [[ $1 == --ten ]]; then
+            ten=(WildTenDefs WildTenOneSeven WildTenTwoSeven WildTenCounts WildTenHigh
+                 WildTenMarked WildTenRow WildTenEmpty WildTenRows WildTenForm WildTenFour
+                 WildTenDummy WildTen)
+            expected=118
+        fi
     fi
 elif [[ $# != 0 ]]; then
-    echo "Usage: $0 [--eight|--nine]" >&2
+    echo "Usage: $0 [--eight|--nine|--ten]" >&2
     exit 2
 fi
 lean --version | grep -F 'version 4.35.0,'
-for module in "${base[@]}" "${modules[@]}" "${nine[@]}"; do
+for module in "${base[@]}" "${modules[@]}" "${nine[@]}" "${ten[@]}"; do
     cp "$here/$module.lean" .
     lean -j1 -M2200 -DwarningAsError=true -o "$module.olean" "$module.lean"
 done
@@ -40,6 +47,7 @@ done
 echo "import WildSeven" > Audit.lean
 if [[ $# == 1 ]]; then echo "import WildEight" >> Audit.lean; fi
 if (( ${#nine[@]} )); then echo "import WildNine" >> Audit.lean; fi
+if (( ${#ten[@]} )); then echo "import WildTen" >> Audit.lean; fi
 cat >> Audit.lean <<'LEAN'
 open WildFour.Factorization
 open Finset
@@ -192,6 +200,79 @@ example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
 LEAN
 fi
 
+if (( ${#ten[@]} )); then
+    cat >> Audit.lean <<'LEAN'
+-- Four earlier inputs and three new searches, all explicit.
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    (rich : F.RichThree F.Winning) (rainbow : F.RainbowFour F.Winning)
+    (tests : F.SevenTests F.Winning) (six : F.SixCandidateTest 5)
+    (one : F.TenOneSevenTest) (two : F.TenTwoSevenTest) (high : F.TenHighTest)
+    {O : Finset V} (size : O.card = 7) : ∃ x ∈ O, F.Winning x :=
+  F.winner_of_seven_prescribed nv nc rich rainbow tests six one two high size
+
+example (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+    (rich : F.RichThree F.Winning) (rainbow : F.RainbowFour F.Winning)
+    (tests : F.SevenTests F.Winning) (six : F.SixCandidateTest 5)
+    (one : F.TenOneSevenTest) (two : F.TenTwoSevenTest) (high : F.TenHighTest) :
+    ∃ D : Finset V, D.card = 10 ∧ ∀ x ∈ D, F.Winning x :=
+  F.ten_winning_deletions nv nc rich rainbow tests six one two high
+
+#print OneSevenPhase
+#print OneSevenCover
+#print TenOneSevenTest
+#print TenTwoSevenStage
+#print TenTwoSevenBounds
+#print TenTwoSevenTest
+#print TenQuota
+#print TenHighTest
+
+-- These three theorems are included in the earlier axiom audit.
+#check WildFour.Factorization.one_seven
+#check WildFour.Factorization.winner_of_eight
+#check WildFour.Factorization.nine_winning_deletions
+LEAN
+    while read -r theorem; do
+        printf '#check %s\n#print axioms %s\n' "$theorem" "$theorem"
+    done >> Audit.lean <<'THEOREMS'
+WildFour.Factorization.one_seven_roles
+WildFour.Factorization.one_seven_base
+WildFour.Factorization.one_seven_cover
+WildFour.Factorization.one_seven_bounds
+WildFour.Factorization.initial_weights
+WildFour.Factorization.ten_one_seven
+WildFour.Factorization.ten_mixed_tight
+WildFour.Factorization.ten_five_sum
+WildFour.Factorization.ten_pure_six
+WildFour.Factorization.ten_start
+WildFour.Factorization.ten_average
+WildFour.Factorization.ten_full
+WildFour.Factorization.ten_triples
+WildFour.Factorization.ten_missing
+WildFour.Factorization.ten_row_empty
+WildFour.Factorization.ten_weight
+WildFour.Factorization.ten_spoke_count
+WildFour.Factorization.ten_weight_one
+WildFour.Factorization.ten_completed
+WildFour.Factorization.ten_weight_two
+WildFour.Factorization.ten_row_sum
+WildFour.Factorization.ten_empty_pair
+WildFour.Factorization.marked_sum
+WildFour.Factorization.ten_quota
+WildFour.Factorization.ten_high
+WildFour.Factorization.ten_heavy
+WildFour.Factorization.ten_row
+WildFour.Factorization.ten_row_none
+WildFour.Factorization.ten_empty_mate
+WildFour.Factorization.ten_empty_rows
+WildFour.Factorization.ten_rows
+WildFour.Factorization.regular_form
+WildFour.Factorization.LatinPairs.independent_four
+WildFour.Factorization.ten_rows_impossible
+WildFour.Factorization.winner_of_seven_prescribed
+WildFour.Factorization.ten_winning_deletions
+THEOREMS
+fi
+
 for module in "${modules[@]}"; do
     awk '
         /^namespace WildFour\./ { ns=$2; parent=$2 }
@@ -205,4 +286,4 @@ test "$(grep -c '^#print axioms ' Audit.lean)" -eq "$expected"
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
 test "$(grep -Ec "$allowed" audit.txt)" -eq "$expected"
-leanchecker -v "${base[@]}" "${modules[@]}" "${nine[@]}"
+leanchecker -v "${base[@]}" "${modules[@]}" "${nine[@]}" "${ten[@]}"

@@ -35,7 +35,7 @@ variable [DecidableEq C]
 /-- Three winners in a rich six-set or in a seven-set of weight six
 would include a proposed vertex. The earlier seven-set tests give the
 stronger bound of eight inside O. -/
-private theorem initial_weights (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
+theorem initial_weights (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
     (rich : F.RichThree F.Winning) (rainbow : F.RainbowFour F.Winning)
     (tests : F.SevenTests F.Winning) (six : F.SixCandidateTest 5)
     (losing : ∀ x ∈ O, ¬ F.Winning x) :

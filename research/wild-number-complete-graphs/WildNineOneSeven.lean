@@ -28,9 +28,9 @@ def OneSevenCredits (O : Finset V) : Prop :=
       (S ⊆ O → ∀ x ∉ S, (F.collisions (insert x S)).card = if x ∈ O then 8 else 7)
 
 omit [Fintype C] in
-private theorem one_seven_roles (nv : Fintype.card V = 16) (size : O.card = 8)
+theorem one_seven_roles (nv : Fintype.card V = 16) {n : ℕ} (size : O.card = n)
     (e : ℕ) (count : (S ∩ O).card = e) :
-    (Sᶜ ∩ O).card = 8 - e ∧ (Sᶜ \ O).card = 16 - S.card - (8 - e) := by
+    (Sᶜ ∩ O).card = n - e ∧ (Sᶜ \ O).card = 16 - S.card - (n - e) := by
   have eq : Sᶜ ∩ O = O \ S := by ext x; simp [and_comm]
   rw [eq, card_sdiff, count, size, card_sdiff, inter_comm O, eq, card_sdiff,
     count, size, card_compl, nv]
@@ -72,15 +72,19 @@ def oneSevenTight (O B : Finset V) : Finset V :=
   (B ∩ O).filter fun x => (F.collisions (B.erase x)).card = 2
 
 /-- At stage zero only bases with an ordinary six-set of weight two
-compete for the maximum. Later stages allow all bases of weight seven. -/
-structure OneSevenStage (O B : Finset V) (s : ℕ) : Prop where
+compete for the maximum. Later stages allow all bases of weight seven.
+The parameter m records the global six-set bound available at this stage. -/
+structure OneSevenPhase (O B : Finset V) (s m : ℕ) : Prop where
   shape : (s = 0 ∧ (F.collisions (B ∩ O)).card = 2) ∨
     (s = 1 ∧ (F.oneSevenTight O B).Nonempty) ∨
     (s = 2 ∧ ∀ x ∈ B, (F.collisions (B.erase x)).card = 3)
-  prior : ∀ S : Finset V, S.card = 6 → (S \ O).card < s → 3 ≤ (F.collisions S).card
+  prior : ∀ S : Finset V, S.card = 6 → (S \ O).card < m → 3 ≤ (F.collisions S).card
   best : ∀ A : Finset V, A.card = 7 → (A \ O).card = 1 → (F.collisions A).card = 7 →
     (s = 0 → (F.collisions (A ∩ O)).card = 2) →
     (F.oneSevenTight O A).card ≤ (F.oneSevenTight O B).card
+
+/-- For eight ordinary vertices the global bound strengthens at each stage. -/
+abbrev OneSevenStage (O B : Finset V) (s : ℕ) : Prop := F.OneSevenPhase O B s s
 
 /-- Of the ten extensions, the three ordinary ones cannot all
 have weight at least eight. -/
@@ -111,14 +115,17 @@ private theorem one_seven_small (nv : Fintype.card V = 16) (size : O.card = 8)
     rw [insert_sdiff_of_notMem _ h]
     exact (card_insert_le _ _).trans (by omega))) small).elim
 
-private theorem one_seven_select (nv : Fintype.card V = 16) (size : O.card = 8)
+/-- A weight-two ordinary six-set forces an exceptional extension
+of weight seven, since otherwise all ten extensions have weight at least eight.
+The first selection uses only the global bound on ordinary six-sets. -/
+theorem one_seven_base (nv : Fintype.card V = 16)
     (six : ∀ S : Finset V, S.card = 6 → (S \ O).card ≤ 2 →
       2 ≤ (F.missing S).card ∧ 2 ≤ (F.collisions S).card)
+    (ordinary : ∀ S ⊆ O, S.card = 7 → 8 ≤ (F.collisions S).card)
     (low : ∀ A : Finset V, A.card = 7 → (A \ O).card ≤ 2 → 7 ≤ (F.collisions A).card)
-    (credits : F.OneSevenCredits O) (sz : B.card = 7) (exc : (B \ O).card = 1)
-    (wt : (F.collisions B).card = 7) :
+    (sz : B.card = 7) (exc : (B \ O).card = 1) (wt : (F.collisions B).card = 7) :
     ∃ A : Finset V, A.card = 7 ∧ (A \ O).card = 1 ∧ (F.collisions A).card = 7 ∧
-      ∃ s, F.OneSevenStage O A s := by
+      ∃ s, F.OneSevenPhase O A s (min s 1) := by
   classical
   let first := ∃ S ⊆ O, S.card = 6 ∧ (F.collisions S).card = 2
   let bases := (univ.powersetCard 7).filter fun A => (A \ O).card = 1 ∧
@@ -126,16 +133,18 @@ private theorem one_seven_select (nv : Fintype.card V = 16) (size : O.card = 8)
   have seed : bases.Nonempty := by
     by_cases h : first
     · obtain ⟨S, sub, card, tight⟩ := h
-      obtain ⟨x, hx⟩ := card_pos.mp (show 0 < Oᶜ.card by rw [card_compl, nv, size]; decide)
-      have ho := mem_compl.mp hx
-      have out : x ∉ S := fun mem => ho (sub mem)
-      have eq := (credits S card (by rw [sdiff_eq_empty_iff_subset.mpr sub, card_empty]; decide)
-        tight).2 sub x out
-      rw [ite_eq_right ho] at eq
-      refine ⟨insert x S, mem_filter.mpr ⟨mem_powersetCard.mpr ⟨subset_univ _,
-        by rw [card_insert_of_notMem out, card]⟩, ?_, eq, fun _ => ?_⟩⟩
-      · rw [insert_sdiff_of_notMem _ ho, sdiff_eq_empty_iff_subset.mpr sub,
+      have lt : (∑ x ∈ Sᶜ, (F.collisions (insert x S)).card) < ∑ _x ∈ Sᶜ, 8 := by
+        rw [F.extension_six_sum nv card, tight, sum_const, nsmul_eq_mul, card_compl, nv, card]
+        decide
+      obtain ⟨x, hx, small⟩ := exists_lt_of_sum_lt lt
+      have st : (insert x S).card = 7 := by rw [card_insert_of_notMem (mem_compl.mp hx), card]
+      have ho : x ∉ O := fun h => small.not_ge (ordinary _ (insert_subset h sub) st)
+      have et : (insert x S \ O).card = 1 := by
+        rw [insert_sdiff_of_notMem _ ho, sdiff_eq_empty_iff_subset.mpr sub,
           insert_empty_eq, card_singleton]
+      have := low _ st (by omega)
+      refine ⟨insert x S, mem_filter.mpr ⟨mem_powersetCard.mpr ⟨subset_univ _, st⟩,
+        et, by omega, fun _ => ?_⟩⟩
       rw [insert_inter_of_notMem ho, inter_eq_left.mpr sub, tight]
     exact ⟨B, mem_filter.mpr ⟨mem_powersetCard.mpr ⟨subset_univ _, sz⟩, exc, wt,
       fun h' => (h h').elim⟩⟩
@@ -158,44 +167,68 @@ private theorem one_seven_select (nv : Fintype.card V = 16) (size : O.card = 8)
     exact h ⟨T, sdiff_eq_empty_iff_subset.mp (card_eq_zero.mp (by omega)), st, by omega⟩
   by_cases tight : (F.oneSevenTight O A).Nonempty
   · exact ⟨1, Or.inr (Or.inl ⟨rfl, tight⟩), prior, fun T st et w _ => allMax T st et w⟩
-  have later (T : Finset V) (st : T.card = 6) (e : (T \ O).card < 2) :
-      3 ≤ (F.collisions T).card := by
-    by_cases e0 : (T \ O).card < 1
-    · exact prior T st e0
-    have := (six _ st (by omega)).2
-    by_contra small
-    obtain ⟨D, sd, ed, wd, pos⟩ := F.one_seven_small nv size low st (by omega) (by omega)
-    exact tight (card_pos.mp (lt_of_lt_of_le (card_pos.mpr pos) (allMax D sd ed wd)))
-  refine ⟨2, Or.inr (Or.inr ⟨rfl, ?_⟩), later, fun T st et w _ => allMax T st et w⟩
+  refine ⟨2, Or.inr (Or.inr ⟨rfl, ?_⟩), prior, fun T st et w _ => allMax T st et w⟩
   have bound (x : V) (hx : x ∈ A) : 3 ≤ (F.collisions (A.erase x)).card := by
-    apply later _ (by rw [card_erase_of_mem hx, card])
-    have := card_le_card (sdiff_subset_sdiff_left O (erase_subset x A))
-    omega
+    have st : (A.erase x).card = 6 := by rw [card_erase_of_mem hx, card]
+    by_cases xo : x ∈ O
+    · have := card_le_card (sdiff_subset_sdiff_left O (erase_subset x A))
+      have := (six _ st (by omega)).2
+      by_contra small
+      exact tight ⟨x, mem_filter.mpr ⟨mem_inter.mpr ⟨hx, xo⟩, by omega⟩⟩
+    exact prior _ st (by
+      rw [erase_sdiff_comm, card_erase_of_mem (mem_sdiff.mpr ⟨hx, xo⟩), one]
+      decide)
   have sum : (∑ _x ∈ A, 3) = ∑ x ∈ A, (F.collisions (A.erase x)).card := by
     rw [sum_const, nsmul_eq_mul, card, F.erase_weight_sum, card, seven]
     decide
   exact fun x hx => ((sum_eq_sum_iff_of_le bound).mp sum x hx).symm
 
+/-- At the last stage with eight ordinary vertices, even six-sets
+outside the base with one exception must have weight at least three. -/
+private theorem one_seven_strengthen (nv : Fintype.card V = 16) (size : O.card = 8)
+    (six : ∀ S : Finset V, S.card = 6 → (S \ O).card ≤ 2 →
+      2 ≤ (F.missing S).card ∧ 2 ≤ (F.collisions S).card)
+    (low : ∀ S : Finset V, S.card = 7 → (S \ O).card ≤ 2 → 7 ≤ (F.collisions S).card)
+    {s : ℕ} (stage : F.OneSevenPhase O B s (min s 1)) : F.OneSevenStage O B s := by
+  refine ⟨stage.shape, ?_, stage.best⟩
+  intro S sz few
+  by_cases e0 : (S \ O).card < 1
+  · exact stage.prior S sz (by omega)
+  have last : s = 2 ∧ ∀ x ∈ B, (F.collisions (B.erase x)).card = 3 :=
+    (stage.shape.resolve_left (fun h => by have := h.1; omega)).resolve_left
+      (fun h => by have := h.1; omega)
+  have := last.1
+  have := (six _ sz (by omega)).2
+  by_contra small
+  obtain ⟨D, sd, ed, wd, pos⟩ := F.one_seven_small nv size low sz (by omega) (by omega)
+  obtain ⟨x, hx⟩ := card_pos.mp ((card_pos.mpr pos).trans_le
+    (stage.best D sd ed wd (fun _ => by omega)))
+  obtain ⟨mem, eq⟩ := mem_filter.mp hx
+  have := last.2 x (mem_inter.mp mem).1
+  omega
+
 /-- Low centres extend the weight-seven base to weight at most fifteen.
 For the forced colour, exclude the remaining centres of an undesired role
 and those spending a positive amount of a specified budget. Both filters
 can be switched off by using the empty set and the zero function. -/
-def OneSevenSpokes (O B : Finset V) : Prop :=
+def OneSevenCover (B : Finset V) : Prop :=
   let w (x : V) := (F.collisions (insert x B)).card
   let P := Bᶜ.filter fun x => w x ≤ 15
   let Q := Bᶜ.filter fun x => w x = 16
   let d := ∑ x ∈ P, (16 - w x)
-  (Bᶜ ∩ O).card = 2 ∧ (Bᶜ \ O).card = 7 ∧
-    4 ≤ d ∧ 13 ≤ P.card + d + Q.card ∧
+  4 ≤ d ∧ 13 ≤ P.card + d + Q.card ∧
     ∀ U ⊆ Bᶜ, P ⊆ U → ∀ i ∈ B, ∀ D : Finset C,
       (∀ c ∈ D, F.mate c i ∈ Bᶜ \ U) →
       ∀ wrong : Finset V, ∀ debit : V → ℕ, ∀ m : ℕ, (∑ x ∈ Bᶜ, debit x) ≤ m →
       d + (wrong \ U).card + (m - ∑ x ∈ U, debit x) < D.card + 4 →
       ∃ c ∈ D, F.mate c i ∈ Q ∧ F.mate c i ∉ wrong ∧ debit (F.mate c i) = 0
 
-private theorem one_seven_spokes (nv : Fintype.card V = 16) (size : O.card = 8)
-    (sz : B.card = 7) (exc : (B \ O).card = 1) (wt : (F.collisions B).card = 7) :
-    F.OneSevenSpokes O B := by
+def OneSevenSpokes (O B : Finset V) : Prop :=
+  (Bᶜ ∩ O).card = 2 ∧ (Bᶜ \ O).card = 7 ∧ F.OneSevenCover B
+
+/-- The bound on unfilled colours is independent of the number of ordinary vertices. -/
+theorem one_seven_cover (nv : Fintype.card V = 16) (sz : B.card = 7)
+    (wt : (F.collisions B).card = 7) : F.OneSevenCover B := by
   let w (x : V) := (F.collisions (insert x B)).card
   let P := Bᶜ.filter fun x => w x ≤ 15
   let Q := Bᶜ.filter fun x => w x = 16
@@ -223,12 +256,8 @@ private theorem one_seven_spokes (nv : Fintype.card V = 16) (size : O.card = 8)
   have bound := (card_le_card cover).trans (card_union_le R (P ∪ Q))
   rw [card_compl, nv, sz] at bound
   have pair := card_union_le P Q
-  obtain ⟨a, b⟩ := one_seven_roles nv size 6 (S := B) (by
-    have := card_sdiff_add_card_inter B O
-    omega)
-  rw [sz] at b
-  change _ ∧ _ ∧ 4 ≤ d ∧ 13 ≤ P.card + d + Q.card ∧ _
-  refine ⟨a, b, by omega, by omega, ?_⟩
+  change 4 ≤ d ∧ 13 ≤ P.card + d + Q.card ∧ _
+  refine ⟨by omega, by omega, ?_⟩
   intro U sub pivots i _ D slots wrong debit m count many
   let positive := (Bᶜ \ U).filter fun x => 0 < debit x
   have spent : positive.card ≤ ∑ x ∈ Bᶜ \ U, debit x := by
@@ -254,6 +283,15 @@ private theorem one_seven_spokes (nv : Fintype.card V = 16) (size : O.card = 8)
   change d + (wrong \ U).card + (m - ∑ x ∈ U, debit x) < D.card + 4 at many
   omega
 
+private theorem one_seven_spokes (nv : Fintype.card V = 16) (size : O.card = 8)
+    (sz : B.card = 7) (exc : (B \ O).card = 1) (wt : (F.collisions B).card = 7) :
+    F.OneSevenSpokes O B := by
+  obtain ⟨a, b⟩ := one_seven_roles nv size 6 (S := B) (by
+    have := card_sdiff_add_card_inter B O
+    omega)
+  rw [sz] at b
+  exact ⟨a, b, F.one_seven_cover nv sz wt⟩
+
 /-- Weight bounds used by single stars and pairs of stars. At weight
 fourteen every deletion attains seven, provided there are at most
 two exceptions. -/
@@ -270,6 +308,25 @@ structure OneSevenBounds (O : Finset V) : Prop where
     ((S \ O).card = 1 → 28 ≤ (F.collisions S).card) ∧
     ((S \ O).card = 2 → 26 ≤ (F.collisions S).card) ∧
     ((S \ O).card = 3 → 24 ≤ (F.collisions S).card)
+
+omit [Fintype V] in
+theorem one_seven_bounds (nc : Fintype.card C = 15)
+    (six : ∀ S : Finset V, S.card = 6 → (S \ O).card ≤ 2 →
+      2 ≤ (F.missing S).card ∧ 2 ≤ (F.collisions S).card)
+    (ordinary : ∀ S ⊆ O, S.card = 7 → 8 ≤ (F.collisions S).card)
+    (low : ∀ S : Finset V, S.card = 7 → (S \ O).card ≤ 2 → 7 ≤ (F.collisions S).card) :
+    F.OneSevenBounds O := by
+  obtain ⟨eight, nine⟩ := F.one_seven_rows nc ordinary low
+  refine ⟨fun T st few => (six T st few).2, ordinary, low, fun _ st => F.seven_minimum nc st,
+    eight, ?_, nine⟩
+  intro T st few eq
+  have bound (x : V) (hx : x ∈ T) : 7 ≤ (F.collisions (T.erase x)).card :=
+    low _ (by rw [card_erase_of_mem hx, st])
+      ((card_le_card (sdiff_subset_sdiff_left O (erase_subset x T))).trans few)
+  have sum : (∑ _x ∈ T, 7) = ∑ x ∈ T, (F.collisions (T.erase x)).card := by
+    rw [sum_const, nsmul_eq_mul, st, F.erase_weight_sum, st, eq]
+    decide
+  exact fun x hx => ((sum_eq_sum_iff_of_le bound).mp sum x hx).symm
 
 variable [DecidableEq C]
 
@@ -295,19 +352,9 @@ theorem one_seven (nv : Fintype.card V = 16) (nc : Fintype.card C = 15)
   have := low _ sz (by omega)
   have credits := F.one_seven_credits nv size ordinary low
   obtain ⟨B, card, one, wt, s, stage⟩ :=
-    F.one_seven_select nv size six low credits sz exc (by omega)
-  refine test O size losing ?_ credits B card one wt s stage
+    F.one_seven_base nv six ordinary low sz exc (by omega)
+  refine test O size losing ?_ credits B card one wt s (F.one_seven_strengthen nv size six low stage)
     (F.one_seven_spokes nv size card one wt) (F.nine_capacity nv card)
-  obtain ⟨eight, nine⟩ := F.one_seven_rows nc ordinary low
-  refine ⟨fun T st few => (six T st few).2, ordinary, low, fun _ st => F.seven_minimum nc st,
-    eight, ?_, nine⟩
-  intro T st few eq
-  have bound (x : V) (hx : x ∈ T) : 7 ≤ (F.collisions (T.erase x)).card :=
-    low _ (by rw [card_erase_of_mem hx, st])
-      ((card_le_card (sdiff_subset_sdiff_left O (erase_subset x T))).trans few)
-  have sum : (∑ _x ∈ T, 7) = ∑ x ∈ T, (F.collisions (T.erase x)).card := by
-    rw [sum_const, nsmul_eq_mul, st, F.erase_weight_sum, st, eq]
-    decide
-  exact fun x hx => ((sum_eq_sum_iff_of_le bound).mp sum x hx).symm
+  exact F.one_seven_bounds nc six ordinary low
 
 end WildFour.Factorization

@@ -2,6 +2,8 @@
 // Adapted from spokes.cpp. See one7.md for the assumptions and replay.
 // Compile with C++20 and assertions enabled. Stages 0, 1 and 2 are
 // successive cases. Each accepts an optional half-open index range.
+// Default to eight ordinary vertices. Compile with -DORDINARY_COUNT=7
+// for seven ordinary vertices and nine exceptions.
 #include <algorithm>
 #include <array>
 #include <bit>
@@ -19,6 +21,12 @@
 #error "This checker needs assertions."
 #endif
 
+#ifndef ORDINARY_COUNT
+#define ORDINARY_COUNT 8
+#endif
+static_assert(ORDINARY_COUNT == 8 || ORDINARY_COUNT == 7);
+constexpr bool sevenOrdinary = ORDINARY_COUNT == 7;
+constexpr int outsideO = ORDINARY_COUNT - 6, outsideE = 9 - outsideO;
 constexpr int w = 7, ordinary_min = 8, exceptional_min = 7;
 using Mask = unsigned;
 using Word = std::uint64_t;
@@ -409,7 +417,10 @@ struct Search {
             Mask x = a.used ^ bit(a.colour[q.a]) ^ bit(a.colour[q.b]);
             int value = count(q.twice | (q.used & x)) + 2*count(q.twice & x);
             int exceptional = (q.a != 6) + a.exceptional;
-            if (value < (exceptional < stage ? 3 : 2)) return false;
+            // In the seven-ordinary case a distant one-exception six-set
+            // can still have weight two at stage 2.
+            if (value < (sevenOrdinary ? (exceptional == 0 && stage > 0 ? 3 : 2)
+                                       : (exceptional < stage ? 3 : 2))) return false;
             if (value == 2 && exceptional == 1) { ++cnt[q.a]; ++cnt[q.b]; }
             a.projection[k] = x;
         }
@@ -418,9 +429,15 @@ struct Search {
             Mask x = a.used ^ bit(a.colour[t]);
             int exc = (t != 6) + a.exceptional;
             int excess = rem[t] + a.r - size[a.colour[t]] - count(a.used & at[t]) - 7;
-            if (rem[t] == 2 && t != 6) {
-                assert(excess >= 0 && excess <= 2);
-                a.credit |= Mask(excess) << (3*t);
+            if (rem[t] == 2 && (sevenOrdinary || t != 6)) {
+                if constexpr (sevenOrdinary) {
+                    int spend = excess - int(t == 6 && !a.exceptional);
+                    assert(spend >= 0 && spend <= 2 - int(t == 6));
+                    a.credit |= Mask(spend) << (3*t);
+                } else {
+                    assert(excess >= 0 && excess <= 2);
+                    a.credit |= Mask(excess) << (3*t);
+                }
             }
             // Enforce maximality only on eligible replacements.
             if (exc == 1 && excess == 0 && (stage != 0 || t == 6) &&
@@ -444,7 +461,9 @@ struct Search {
             Frame f = q.frame;
             for (int i = 0; i < 7; ++i) if (i != q.a && i != q.b)
                 f.add(a.colour[i],bit(q.a) | bit(i));
-            if (Weights(f).total < (((q.a != 6) + a.exceptional) < stage ? 3 : 2)) return false;
+            if (Weights(f).total < (sevenOrdinary ?
+                    (((q.a != 6) + a.exceptional) == 0 && stage > 0 ? 3 : 2) :
+                    (((q.a != 6) + a.exceptional) < stage ? 3 : 2))) return false;
         }
         for (int t = 0; t < 7; ++t) {
             Frame f = six[t].frame;
@@ -497,7 +516,8 @@ struct Search {
                 Mask x = 0;
                 for (int t = 0; t <= 3; ++t)
                     if ((max-t >= (!e && i == 6)) && (!(e && r == 7) || t == max) &&
-                        (rem[i] != 2 || (i == 6 ? max-t == !e : max-t <= 2))) x |= bySize[t];
+                        (rem[i] != 2 || (i == 6 ? (sevenOrdinary ? max-t <= 1 + !e : max-t == !e)
+                                               : max-t <= 2))) x |= bySize[t];
                 allowed[i] = x & m & ~at[i];
                 if (!allowed[i]) { ok = false; break; }
                 priority[i] = i;
@@ -572,17 +592,20 @@ struct Search {
         return keep;
     }
 
-    // A three-bit lane per tight six-set. The high bit after adding
-    // one detects an excess above two without carries between lanes.
+    // Three-bit lanes. Position 6 has one unit to spend only in the
+    // seven-ordinary case. The other weight-two deletions have two.
     static constexpr Mask creditOnes = ((1u << 21)-1)/7;
+    static constexpr Mask creditOffset = creditOnes + (sevenOrdinary ? (1u << 18) : 0);
 
     // Return the entire list of joining colours, for the capacity test.
     Mask compatible(const Star& a, const Star& b) {
-        if ((a.credit+b.credit+creditOnes) & (creditOnes << 2)) return 0;
+        if ((a.credit+b.credit+creditOffset) & (creditOnes << 2)) return 0;
+        if (sevenOrdinary && !a.exceptional && !b.exceptional) return 0;
         for (int i = 0; i < 7; ++i) if (a.colour[i] == b.colour[i]) return 0;
         Mask keep = all & ~(a.used | b.used);
         // Lower bounds for the weight of the full nine-set.
-        int target = a.exceptional && b.exceptional ? 24 : a.exceptional || b.exceptional ? 26 : 28;
+        int target = a.exceptional && b.exceptional ? 24 :
+                     sevenOrdinary || a.exceptional || b.exceptional ? 26 : 28;
         int fixed = w + a.r + b.r + count(a.used & b.used);
         for (Mask m = keep; m; m &= m-1)
             if (fixed + size[first(m)] < target) keep ^= m & -m;
@@ -638,7 +661,7 @@ struct Search {
         for (const Pool* pool : {&ordinary,&exceptional})
             for (const auto& a : pool->stars) take.push_back(&a);
         for (int role = -1; role <= 1; ++role) for (int t = -1; t < 7; ++t) {
-            if (t >= 0 && (t == 6 || rem[t] != 2)) continue;
+            if (t >= 0 && ((!sevenOrdinary && t == 6) || rem[t] != 2)) continue;
             Filter& f = filters.emplace_back();
             f.role = role;
             f.tightAt = t;
@@ -677,9 +700,10 @@ struct Search {
         }
         for (const Filter& f : filters) {
             int s = slots;
-            if (f.role == 1) s += 2-(k-e);
-            if (f.role == 0) s += 7-e;
-            if (f.tightAt >= 0) s += 2-int((credit >> (3*f.tightAt)) & 7);
+            if (f.role == 1) s += outsideO-(k-e);
+            if (f.role == 0) s += outsideE-e;
+            if (f.tightAt >= 0)
+                s += 2-(sevenOrdinary && f.tightAt == 6)-int((credit >> (3*f.tightAt)) & 7);
             if (s > 9-k) continue;
             for (int i = 0; i < 7; ++i) {
                 Mask want = 0;
@@ -701,8 +725,8 @@ struct Search {
         assert(pos >= 0 && use);
         for (Mask u = chosenSlots; u; u &= u-1) for (int j : use->hits[pos][first(u)]) {
             const Star& a = *take[j];
-            if (a.exceptional ? e == 7 : k-e == 2) continue;
-            if ((a.credit+credit+creditOnes) & (creditOnes << 2)) continue;
+            if (a.exceptional ? e == outsideE : k-e == outsideO) continue;
+            if ((a.credit+credit+creditOffset) & (creditOnes << 2)) continue;
             // Cache compatibility with the first chosen centre. Number
             // first centres by pivot index followed by next-value index.
             if (k >= 1) {
@@ -728,7 +752,7 @@ struct Search {
             for (int i = 0; i < k; ++i) {
                 chosenPtr[i] = &pivots.stars[chosen[i]];
                 budget += chosenPtr[i]->credit;
-                if ((budget+creditOnes) & (creditOnes << 2)) return false;
+                if ((budget+creditOffset) & (creditOnes << 2)) return false;
             }
             // At most d-4 further stars can have increment above nine.
             cacheKey = chosen[0];
@@ -736,7 +760,7 @@ struct Search {
         }
         for (int i = 0; i < int(ids.size()); ++i) {
             const Star& x = pivots.stars[ids[i]];
-            if (x.exceptional ? e == 7 : k-e == 2) continue;
+            if (x.exceptional ? e == outsideE : k-e == outsideO) continue;
             chosen[k] = ids[i];
             List next;
             for (int j = i+1; j < int(ids.size()); ++j)
