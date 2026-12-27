@@ -4375,6 +4375,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Hajnal’s singular ordinal threshold
+
+The Lean module [`HajnalSingularCardinalThreshold.lean`](../lean/Conjectures/HajnalSingularCardinalThreshold.lean) proves Theorems 1 and 2 and is part of the `scripts/verify_lean.sh` package gate. The independence argument is not formalized. See the [formalization scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

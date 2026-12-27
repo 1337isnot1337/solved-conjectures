@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Partial Lean proof of the singular ordinal threshold
+
+A new Lean module proves [Theorems 1 and 2](results/hajnal-singular-cardinal-threshold/FORMALIZATION.md).
+
 ## 27 December 2026 — A stronger Moore bound at diameter three
 
 The [new written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES.md) raises the exponent in the lower bound for the defect from $`4/5`$ to $`6/7`$. It counts sequences of three repeated pairs whose ends are adjacent. The [earlier Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MooreNormResult.lean) covers $`4/5`$. [Garbe’s linear question](https://arxiv.org/pdf/2611.26037v1#page=21) remains open. [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/moore-fixed-radius/diameter-three/SEQUENCES-AUDIT.md)

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 419 ranked results:** ✅ 270 verified · 🟡🟢 69 partial · ⬜ 80 none
+**Lean proofs of the 419 ranked results:** ✅ 270 verified · 🟡🟢 70 partial · ⬜ 79 none
 
 ## Results
 
@@ -197,7 +197,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **202.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 | **387.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | ✅ |
 | **203.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ✅ | **388.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
 | **204.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **389.** [McCrea's conjecture](results/mccrea-single-crossover/) | ✅ |
-| **205.** [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | ⬜ | **390.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
+| **205.** [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | 🟡 | **390.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
 | **206.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 | **391.** [Generalized Bulgarian solitaire limit shapes](results/l-solitaire-limit-shapes/) | ✅ |
 | **207.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | ⬜ | **392.** [Zhu's generalized Jacobi–Stirling conjecture](results/zhu-jacobi-stirling/) | ✅ |
 | **208.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 | **393.** [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | ✅ |

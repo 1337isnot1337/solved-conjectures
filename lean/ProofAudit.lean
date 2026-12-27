@@ -18299,7 +18299,12 @@ run_cmd do
     `AbdiSchwarczMfmcTest.isMFMC_iff_small_tests,
     `AbdiSchwarczMfmcTest.cycles_sharp,
     `AbdiSchwarczMfmcTest.Q6_least,
-    `AbdiSchwarczMfmcTest.Q6_not_MFMC]
+    `AbdiSchwarczMfmcTest.Q6_not_MFMC,
+    `HajnalSingularCardinalThreshold.sharp_ordinal_threshold,
+    `HajnalSingularCardinalThreshold.containment_of_two_power,
+    `HajnalSingularCardinalThreshold.containment_aleph_omega0,
+    `HajnalSingularCardinalThreshold.countable_cofinality_family,
+    `HajnalSingularCardinalThreshold.containment_of_power_aleph0]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
