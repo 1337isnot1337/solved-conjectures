@@ -14,7 +14,7 @@ Let $`m_d`$ be the supremum of the normalized surface measures of measurable $`A
 
 Each bound applies also to all larger dimensions. Indeed, on averaging over rotations, the expected relative measure of the intersection with a fixed lower-dimensional great sphere is the original measure. One may work with compact subsets by inner regularity.
 
-The estimate $`m_d\le\lfloor(d+1)^2/2\rfloor/(d(d+1))`$ appears in [Dúcz](https://arxiv.org/abs/2607.05083), [Ge and Xu](https://arxiv.org/abs/2607.05099v2) and [Ghosal and Tsarev](https://arxiv.org/abs/2607.07991). Ge and Xu also credit Tran and improve their bound in dimensions four and five to $`71/120`$. The theorem above improves these estimates at $`d=3`$ and $`5\le d\le29`$. The exact question remains open.
+[Ge and Xu, Theorem 1.1](https://arxiv.org/pdf/2607.05099v2#page=2) and [Ghosal and Tsarev, Theorem 1.4](https://arxiv.org/pdf/2607.07991#page=2) give $`m_d\le\lfloor(d+1)^2/2\rfloor/(d(d+1))`$. [Dúcz, Theorem 1.2](https://arxiv.org/pdf/2607.05083#page=1) obtains $`\lfloor d^2/2\rfloor/(d(d-1))`$ using $`d`$ vertices in the directed graph in place of $`d+1`$. Ge and Xu also credit Tran and improve their bound in dimensions four and five to $`71/120`$. The theorem above improves these estimates at $`d=3`$ and $`5\le d\le29`$. The exact question remains open.
 
 ## 1. Counting pairs twice or not at all
 
