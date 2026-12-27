@@ -57,7 +57,7 @@ Suppose $`\kappa<d`$. Choose a set $`H`$ of least size $`h`$ attaining this mini
 The translates of $`H`$ under automorphisms partition the vertices. To see this, suppose two translates $`X,Y`$ intersect. Their closed neighborhoods share at least $`d+1`$ vertices, so
 
 ```math
- |F(X\cup Y)|\le 2h+2\kappa-(d+1)<n.
+ |F(X\cup Y)|\le 2h+2\kappa-(d+1)\lt n.
 ```
 
 Both their intersection and their union qualify for the minimum. Since $`b`$ is submodular, each attains the minimum. Minimal size forces $`X=Y`$. Transitivity gives coverage. The group preserving one block acts transitively on its vertices, since any automorphism taking one member to another preserves the block.
