@@ -79,23 +79,36 @@ The [Lean proof](StarFour.lean) recovers the support bound at
 equality and applies the [all-remainder criterion](residues.md).
 
 At cap seven every remaining vertex has clique degree at most three.
-We show [the degrees cannot all be three](StarSevenCubic.lean).
-Otherwise choose a vertex $`x`$ and its three cliques $`F,G,K`$.
-Every point of their common intersection $`Y`$ has all its incident
-cliques among these three. All other cliques avoid $`Y`$. Since
-$`|Y|\ge2`$, a clique among the three meets any outside clique in at
-most two vertices.
+For a vertex of degree three in $`E`$, call its three incident cliques a
+**group**. The common intersection $`Y`$ of these cliques has size two
+or three. No outside clique can use a vertex of $`Y`$, since that vertex
+already belongs to three cliques. It follows that each outside clique
+meets each clique of the group in at most two vertices.
 
-Now take $`v\in F\setminus G`$. Its three incident cliques include $`F`$
-and either one or two cliques outside $`\{F,G,K\}`$. In either case
-at most one pair can share a triple, a contradiction.
+A vertex of clique degree three cannot belong to both a clique of
+this group and an outside clique. Among its three cliques at most one
+pair could then share a triple, contradicting the intersection lemma.
+Thus two groups [coincide or are disjoint](StarSevenCubic.lean) as
+families of cliques.
 
-Consequently $`4m\lt3n`$. For $`a\ge1`$,
+Let $`q`$ be the number of distinct groups and $`h`$ the number of
+vertices of clique degree three. Each group accounts for at most
+three such vertices, precisely those in its common intersection.
+Counting [vertex incidences](StarSevenIncidence.lean) and
+[groups](StarSevenGrouping.lean) gives
 ```math
- 3n-4R(n)=3b-5a-4\binom b4\le4.
+ 4m\le2n+h,\qquad h\le3q,\qquad 3q\le m.
 ```
-Thus $`m\lt R(n)+1`$, giving the [required bound](StarSevenBound.lean).
-The strict inequality matters at $`n=8`$, where it rules out six cliques.
+In particular $`3m\le2n`$. For $`n=5a+b`$ with $`a\ge1`$,
+```math
+ 3R(n)-2n=5a+3\binom b4-2b.
+```
+This is positive except at $`n=8,9`$, where the values are $`-1,0`$
+respectively. At $`n=8`$ the inequality $`3m\le16`$ gives $`m\le5`$.
+If $`m=5`$ then $`q\le1`$, giving $`20=4m\le16+3`$, a contradiction.
+For at least five remaining vertices this proves the
+[rounded bound](StarSevenBound.lean), with strict inequality unless
+nine remain.
 
 ## Attainment, sharpness and a different optimizer
 
@@ -124,9 +137,9 @@ the checks.
 
 ## Equality at cap seven
 
-The following classification is a written corollary. Among hosts
-satisfying the degree cap, equality holds precisely when the host
-contains all the triples of one of the following constructions.
+Among hosts satisfying the degree cap, equality holds precisely
+when the host contains all the triples of one of the following
+constructions.
 
 * Use the complete five-sets and, when $`b=4`$, the complete four-set.
 * If $`b=4`$ and $`a\ge1`$, replace one five-set and the four-set by
@@ -138,26 +151,20 @@ five-set deletions. Each deleted block must contain all five of its
 four-sets, and equality must persist in the remaining family.
 If fewer than five points remain, this gives the first construction.
 
-Suppose the remaining order is at least five. Again let $`n=5a+b`$
-and $`m=R(n)`$ refer to this remainder. Since $`4m\lt3n`$ we have
-$`5a\lt3b-4\binom b4`$, leaving only $`n=7,8,9`$. For a vertex of
-clique degree three, call its three incident cliques a group. They
-share a common set $`Y`$ of size two or three. Every vertex of $`Y`$
-has clique degree three, so every clique outside the group avoids
-$`Y`$. As before, a vertex of clique degree three cannot belong to
-both a clique of this group and an outside clique. Consequently
-any two groups coincide or are disjoint as families of cliques.
+If at least five points remain, the count above forces $`n=9`$ and
+$`m=6`$ in the remaining family. Now $`24\le18+h`$ and $`h\le3q\le6`$,
+so $`h=6`$ and $`q=2`$. Each group has a common triple. Neither group
+can use any point of the other common triple, so each must complete
+its three distinct cliques with the [same three remaining points](StarSevenNine.lean).
+This is exactly the second construction. The original order therefore
+has remainder four with at least one full block available to replace.
 
-If $`h`$ vertices have clique degree three and there are $`q`$ distinct
-groups, then counting incidences gives the first inequality below.
-Each group accounts for at most three of these vertices, and the
-groups use disjoint sets of cliques. Hence
-```math
- 4m\le2n+h,\qquad h\le3q,\qquad 3q\le m.
-```
-For $`n=7,8`$ we have $`m=5`$, so $`q\le1`$ and $`4m\le2n+3\le19`$,
-a contradiction. For $`n=9`$ we have $`m=6`$, forcing $`h=6`$ and
-$`q=2`$. Each group has a common triple, and neither group can use
-any point of the other common triple. Each must therefore complete
-its three cliques with the same three remaining points. This is
-exactly the second construction.
+The Lean definition `SevenPattern` in [StarSevenDefs.lean](StarSevenDefs.lean)
+starts from either allowed remainder and adjoins disjoint complete
+five-sets. [`SevenPattern.data`](StarSevenPattern.lean) computes the
+count. [`seven_pattern_iff`](StarSevenBound.lean) proves both directions
+on any prescribed set of vertices. In [StarSeven.lean](StarSeven.lean),
+`triple_four_seven_pattern_iff` identifies the whole clique family and
+`triple_four_seven_iff` characterizes an admissible host by containment
+of the triples of a pattern. Further triples are allowed subject to
+the same degree cap.

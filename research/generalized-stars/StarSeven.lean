@@ -1,6 +1,7 @@
 import StarSevenBound
 import StarFour
 import StarBeyondVertex
+import StarShadowTransfer
 
 /-!
 # The exact vertex degree range for four-cliques in triples
@@ -19,6 +20,30 @@ at most 5a + C(b,4) four-cliques when 0 ≤ b < 5. -/
 theorem triple_four_seven_bound (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7) :
     (cliques H 2 4).card ≤ rounded (Fintype.card A) 5 4 := by
   simpa using seven_bound_on degree Subset.rfl (V := univ) (fun _ _ => subset_univ _)
+
+/-- At equality the entire clique family is a disjoint union of
+complete five-sets and one of the two allowed remainders. -/
+theorem triple_four_seven_pattern_iff
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7) :
+    (cliques H 2 4).card = rounded (Fintype.card A) 5 4 ↔
+      SevenPattern univ (cliques H 2 4) := by
+  simpa only [card_univ] using seven_pattern_iff degree Subset.rfl (V := univ)
+    (fun _ _ => subset_univ _)
+
+/-- An admissible host is optimal precisely when it contains the triples
+of an allowed family. All further edges are subject to the same cap. -/
+theorem triple_four_seven_iff (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7) :
+    (cliques H 2 4).card = rounded (Fintype.card A) 5 4 ↔
+      ∃ E, SevenPattern univ E ∧ E.biUnion (powersetCard 3) ⊆ H := by
+  constructor
+  · intro eq
+    exact ⟨_, (triple_four_seven_pattern_iff degree).mp eq,
+      (subset_cliques_iff_shadow (cliques_uniform H 2 4)).mp Subset.rfl⟩
+  rintro ⟨E, pat, inside⟩
+  obtain ⟨u, _, count⟩ := pat.data
+  rw [card_univ] at count
+  have sub : E ⊆ cliques H 2 4 := (subset_cliques_iff_shadow u).mpr inside
+  exact le_antisymm (triple_four_seven_bound degree) (count.symm.trans_le (card_le_card sub))
 
 /-- The degree-six construction still attains the upper bound at seven. -/
 theorem triple_four_degree_isGreatest (A : Type*) [DecidableEq A] [Fintype A]

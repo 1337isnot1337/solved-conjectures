@@ -21,8 +21,9 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarBeyondDefs StarBeyondOverlap StarBeyondPrivate StarBeyondSize StarBeyondMissing
          StarBeyondHit StarBeyondUpper StarBeyondWidth StarBeyond StarBeyondVertex
          StarFourLocal StarFour StarSevenOverlap StarSevenTight StarSevenBlock
-         StarSevenCubic StarSevenBound StarSeven StarSevenExample
-         StarExceptionalPairs StarGoodBlocks StarShadowTransfer)
+         StarSevenDefs StarSevenGrouping StarSevenIncidence StarSevenNine StarSevenPattern
+         StarSevenCubic StarSevenBound StarShadowTransfer StarSeven StarSevenExample
+         StarExceptionalPairs StarGoodBlocks)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -676,6 +677,32 @@ example : ∃ H : Finset (Finset (Fin 6)), Uniform H 3 ∧
   extra_clique_witness (j := 2) (r := 4) (k := 5)
     (Fintype.card_fin 6) (by decide) (by decide) (by decide)
 
+-- In a residual family with all clique degrees at most three, equality
+-- on at least five vertices forces two triples and three common leaves.
+example {A : Type*} [DecidableEq A] [Fintype A] {H E : Finset (Finset A)} {V : Finset A}
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7)
+    (sub : E ⊆ cliques H 2 4) (onV : ∀ F ∈ E, F ⊆ V)
+    (large : 5 ≤ V.card) (light : ∀ x : A, linkDegree E {x} ≤ 3)
+    (eq : E.card = rounded V.card 5 4) :
+    ∃ P Q L : Finset A, P.card = 3 ∧ Q.card = 3 ∧ L.card = 3 ∧
+      Disjoint P Q ∧ Disjoint P L ∧ Disjoint Q L ∧ V = P ∪ Q ∪ L ∧
+        E = L.image (fun x => insert x P) ∪ L.image (fun x => insert x Q) :=
+  (seven_light_bound degree sub onV large light).2 eq
+
+-- Test the descriptions both for the entire clique family and for the
+-- host, which may contain extra triples subject to the degree cap.
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7) :
+    (cliques H 2 4).card = rounded (Fintype.card A) 5 4 ↔
+      SevenPattern univ (cliques H 2 4) :=
+  triple_four_seven_pattern_iff degree
+
+example {A : Type*} [DecidableEq A] [Fintype A] {H : Finset (Finset A)}
+    (degree : ∀ P : Finset A, P.card = 1 → linkDegree H P ≤ 7) :
+    (cliques H 2 4).card = Fintype.card A / 5 * 5 + (Fintype.card A % 5).choose 4 ↔
+      ∃ E, SevenPattern univ E ∧ E.biUnion (powersetCard 3) ⊆ H :=
+  triple_four_seven_iff degree
+
 open Lean
 run_cmd do
   for name in [
@@ -770,6 +797,10 @@ run_cmd do
       ``Stars.triple_four_block, ``Stars.triple_four_strict_or_short, ``Stars.triple_four_bound,
       ``Stars.triple_four_iff, ``Stars.triple_four_isGreatest, ``Stars.full_block_base,
       ``Stars.seven_near, ``Stars.seven_core, ``Stars.seven_tight, ``Stars.seven_block,
+      ``Stars.seven_group_data, ``Stars.seven_core_subset, ``Stars.seven_groups_disjoint,
+      ``Stars.seven_grouping, ``Stars.seven_incidence, ``Stars.seven_arithmetic,
+      ``Stars.seven_nine, ``Stars.SevenPattern.data, ``Stars.seven_light_bound,
+      ``Stars.seven_pattern_iff, ``Stars.triple_four_seven_pattern_iff, ``Stars.triple_four_seven_iff,
       ``Stars.seven_not_cubic, ``Stars.seven_bound_on, ``Stars.triple_four_seven_bound,
       ``Stars.triple_four_degree_isGreatest, ``Stars.triple_four_degree_range,
       ``Stars.triple_four_seven_example,
