@@ -47,7 +47,7 @@ By Cauchy–Schwarz the discarded contribution is at most $`2\sqrt{S_0}\exp(-t^2
 For arbitrary $`b_i\ge0`$ with $`\sum b_i\le2b`$ it follows that
 
 ```math
- \sum_{i<j}\frac{a_{ij}^2(b_i b_j)^{1/3}}{(p_i p_j)^{2/3}}
+ \sum_{i\lt j}\frac{a_{ij}^2(b_i b_j)^{1/3}}{(p_i p_j)^{2/3}}
  \le \frac12\sum_i D_i\frac{b_i^{2/3}}{p_i^{4/3}}
  \le 2^{22/3} b^{2/3}.
  \tag{4}

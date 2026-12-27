@@ -60,10 +60,10 @@ Use the chain rule as in (5) of the transport calculation, adding mass four at t
 Since $`g(0)=g'(0)=0`$ and $`0\le g''\le1/4`$ on the positive half-line, $`g(b_0)-g(b_0-r_0)\le r_0/4`$ using $`b_0\le1`$. Also $`g(x+y)-g(x)-g(y)\le xy/4`$ by integrating the second derivative. It follows that
 
 ```math
- g(b_0)-\sum_i g(q_i)\le \frac14\left(r_0+\sum_{i<j}\mu_{\{i\}}\mu_{\{j\}}\right).
+ g(b_0)-\sum_i g(q_i)\le \frac14\left(r_0+\sum_{i\lt j}\mu_{\{i\}}\mu_{\{j\}}\right).
 ```
 
-The [homogenized degree-one calculation](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/README.md#the-pairs-at-the-empty-set) gives $`4\sum_{i<j}\mu_{\{i\}}\mu_{\{j\}}\le(1+\sqrt5)^2\tau`$. Indeed its $`\|Q\|_2^2`$ includes these terms and satisfies $`\|Q\|_2\le\sqrt\tau(1+\sqrt{5(1-\tau)})`$. Using $`r_0\le\tau`$ we obtain
+The [homogenized degree-one calculation](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/fei-restriction-entropy/README.md#the-pairs-at-the-empty-set) gives $`4\sum_{i\lt j}\mu_{\{i\}}\mu_{\{j\}}\le(1+\sqrt5)^2\tau`$. Indeed its $`\|Q\|_2^2`$ includes these terms and satisfies $`\|Q\|_2\le\sqrt\tau(1+\sqrt{5(1-\tau)})`$. Using $`r_0\le\tau`$ we obtain
 
 ```math
  \sum_i D_iG-G
