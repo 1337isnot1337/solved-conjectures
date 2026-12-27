@@ -22,7 +22,7 @@ We do not treat other questions of the paper. [Question 7.1](https://arxiv.org/p
 
 ## Mathematical readings
 
-Two independent readings have been requested.
+An OpenAI Codex session that took no part in the work read the whole [proof](PROOF.md), compared the definition with the paper, and found no gap. A second independent reading has been requested.
 
 ## Computer check
 

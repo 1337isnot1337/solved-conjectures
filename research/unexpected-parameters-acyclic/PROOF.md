@@ -10,7 +10,7 @@ Let $`K`$ be any field and $`\Delta`$ a $`d`$-dimensional simplicial complex wit
 ```math
 \frac{h_\Delta(q)}{(1-q)^{d+1}}
 ```
-be the Hilbert series of $`K[\Delta]`$. We write $`f_j`$ or $`f_j(\Delta)`$ for the number of $`j`$-dimensional faces, with $`f_{-1}=1`$. Put $`L=x_1+\cdots+x_n`$ and, for an integer $`a\ge1`$, let $`A(a)=R/(I_\Delta+(x_1^a,\ldots,x_n^a))`$.
+be the Hilbert series of $`K[\Delta]`$. We write $`f_j`$ or $`f_j(\Delta)`$ for the number of $`j`$-dimensional faces, with $`f_{-1}=1`$ and $`f_{-2}=0`$. Put $`L=x_1+\cdots+x_n`$ and, for an integer $`a\ge1`$, let $`A(a)=R/(I_\Delta+(x_1^a,\ldots,x_n^a))`$.
 
 By [Definition 3.2](https://arxiv.org/pdf/2510.10884#page=9) of the paper, $`\theta_1,\ldots,\theta_{d+1}\in R`$ is an *$`a`$-unexpected system of parameters* of total degree $`t\ge\deg h_\Delta`$ if
 
