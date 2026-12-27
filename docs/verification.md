@@ -84,6 +84,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AbdiSchwarczMfmcTest.lean) proves the half-rank bound, the finite test and the sharpness of the integer-sum lemma. Run `scripts/verify_lean.sh` to check the package. The [formalization notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) give the exact statements and the six-element example.
 
+## The growth constant for sparse curve systems
+
+The [counting argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/UPPER.md) assigns inversions to crossings of oriented curves and counts partitions. The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/LOWER.md) derives the crossing constant from periodic orbit equidistribution, then uses finite covers and joins along annuli. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/REVIEW.md) cover both estimates, including the distinction between sampling with replacement and the average over distinct pairs. The proof uses no numerical certificate. It has no Lean verification.
+
 ## Smooth isosystolic surfaces
 
 The [independent written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/REVIEW.md) cover the metric at all gluing points, the distance between opposite edges, and the lift of a shortest loop through each point. The [construction in genus at least 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/LARGE-GENUS.md) also uses a four-vertex perimeter estimate and the flat strip theorem. For the variation theorem the review follows the invariant measure through the angular transform, the Jacobi equation, geodesic transitivity and the conformal variation. The arguments are written proofs. There is no numerical certificate or Lean verification step.
