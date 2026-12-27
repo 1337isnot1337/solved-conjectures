@@ -725,6 +725,7 @@ STATUS_LABEL_SLUGS = {
     "Xie–Xu for two successive matroid quotients": "xie-xu-matroid-quotients",
     "Erdős–Lovász Property B problem": "erdos-901-property-b",
     "Fixed off-diagonal Ramsey numbers": "off-diagonal-ramsey-order",
+    "Krill’s problem on minors and the κ-Erdős–Pósa property": "krill-minor-class-erdos-posa",
     "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
     "Balan–Jiang factorization constant": "balan-jiang-factorization",
