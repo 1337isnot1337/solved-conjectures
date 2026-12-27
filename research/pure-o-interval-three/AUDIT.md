@@ -20,6 +20,14 @@ Two independent internal Codex readers checked the whole written proof at Git bl
 
 Neither found a gap. These were mathematical readings, independent of any program. They did not certify priority. The result is a written proof without Lean verification or external refereeing.
 
+## Extension and direct check
+
+The extension treats every fixed type $t\ge6$ in all sufficiently large degrees. A reader of the first proof independently checked this argument at Git blob `78480facfe456abad818581bd0dec1945f03486e`, including the new internal marks, change of deficit, degree threshold and the exclusion of segments containing both extra parts and either isolated original part. No gap was found.
+
+As a separate check of the first example, run `python3 -I -B -O check.py` in this directory. The program constructs all divisors of the two examples for each $7\le r\le30$. For $r=7$ it uses the degree-43 count of 13 to exclude a missing mixed product, since five tops with at most two variables each would give at most ten immediate divisors. It then considers all $\binom{89}{5}=41{,}507{,}642$ possible five-element sets avoiding a fixed square, discarding whole classes when a cardinality bound fails. Its logic was independently checked at Git blob `f153fa45edb0b53b20e7ce1f202b5103be67acb6`.
+
+The verifier splits by the number of tops containing $x$. At the largest degree with all allowed monomials present, each divisor involving $x$ must be covered by these tops. It checks the capacity of the remaining binary tops at each degree before enumerating completions. Accepted for this research checkpoint after static review. The execution receipt is pending. Neither mathematical proof depends on this check.
+
 ## Bounded prior-work search
 
 I checked the source, later versions, the authors’ survey, indexed citing literature and [the MathDB entry](https://mathdb.com/p/319694/the-interval-conjecture-for-pure-o-sequences). The negative result for four variables already answers that broader entry. Searches used the author names, BMMNZ, ICP, Conjecture 4.1, survey and monograph identifiers, interval property, pure order ideals, codimension three, three variables, monomial level Hilbert functions and spelling variants of pure O-sequences.
