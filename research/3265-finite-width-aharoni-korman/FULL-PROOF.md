@@ -1,6 +1,6 @@
 # Every poset of finite width has a spine
 
-This note answers Question 3.1 of L. Hollom, [*The Aharoni–Korman conjecture is false*](https://arxiv.org/pdf/2411.16844v5#page=8), for posets of every cardinality.
+This note proves the fish bone conjecture of Aharoni and Korman for posets of bounded width and every cardinality. It is stated as [Conjecture 2.2 by R. Aharoni](https://arxiv.org/pdf/2206.02576#page=2) and as [Question 3.1 by L. Hollom](https://arxiv.org/pdf/2411.16844v5#page=8). The case of countable posets is due to [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684), who posted a proof on 15 December 2026.
 
 ## 1. Statement
 
@@ -8,7 +8,7 @@ A *spine* of a poset $`P`$ is a chain $`C`$ for which there is a partition of $`
 
 **Theorem 1.** Every poset of finite width has a spine.
 
-There is no restriction on the cardinality of $`P`$. Aharoni and Korman proved the theorem for width 2. According to Hollom, the case of width 3 was open even for countable posets.
+There is no restriction on the cardinality of $`P`$. Aharoni and Korman proved the theorem for width 2, and Shan proved it for countable posets. What is new here is the case of uncountable posets of width at least 3. The proof below includes the countable case.
 
 We write $`x\parallel y`$ if $`x`$ and $`y`$ are incomparable, and $`I(x)=\{y:y\parallel x\}`$, so $`x\notin I(x)`$. Let $`\kappa`$ be an infinite cardinal. For a subset $`T`$ of a poset $`P`$ let
 
@@ -463,6 +463,8 @@ Since $`|S|\le\sigma`$, $`|S'|\le\rho`$ and $`|M\setminus T'|\le\nu`$, Lemma 16 
 
 ## 14. Earlier work
 
-Question 3.1 is due to [Hollom](https://arxiv.org/pdf/2411.16844v5#page=8). It is also stated as a conjecture for all posets of finite width in [Conjecture 4.3 of a later paper](https://arxiv.org/pdf/2511.13709v1#page=11). Aharoni and Korman proved the case of width 2. For posets without infinite antichains the corresponding statement is false, by Hollom's example.
+R. Aharoni states the theorem as [Conjecture 2.2](https://arxiv.org/pdf/2206.02576#page=2), for posets of bounded width, and credits it to Aharoni and Korman, who proved the case of width 2. It is also [Question 3.1 of Hollom](https://arxiv.org/pdf/2411.16844v5#page=8) and [Conjecture 4.3 of Hollom and Randall Shaw](https://arxiv.org/pdf/2511.13709v1#page=11). For posets that only have no infinite antichain the statement is false, by Hollom's example.
 
-For $`\kappa=\aleph_0`$ the stable sets are the maximal tubes of [Hollom's paper on tubes](https://arxiv.org/abs/2607.02500v2). Its Proposition 4.3 says that a countable poset with a maximal tube has a spine, and the argument in (8.2) and Proposition 17 is of this kind. The spine of a poset in which every element is incomparable to only finitely many elements is due to [Zaguia](https://arxiv.org/pdf/2303.01689v1#page=2). An [earlier note](https://github.com/1337isnot1337/solved-conjectures/blob/c12481c70aaf085d63204716d6e603ac5fe22705/research/3265-finite-width-aharoni-korman/PROOF.md) in this repository treats countable posets. Part I is that argument with $`\aleph_0`$ replaced by $`\kappa`$.
+**Countable posets.** The theorem for countable posets of finite width was first proved by Shan Chenxi, [*Spines in countable posets of finite width*](https://doi.org/10.5281/zenodo.25251684), posted on 15 December 2026. Shan reports a [Lean formalization](https://doi.org/10.5281/zenodo.25251924), which we have not run. We found that paper only after the proof above was written. An [earlier note](https://github.com/1337isnot1337/solved-conjectures/blob/c12481c70aaf085d63204716d6e603ac5fe22705/research/3265-finite-width-aharoni-korman/PROOF.md) of 27 December 2026 in this repository proves the same theorem and has no priority for it. Shan's proof also builds maximal tubes from small pieces. The protected tubes in that paper are the admissible sets of Section 2 for $`\kappa=\aleph_0`$, and its Section 2 contains Lemma 3 for this cardinal. The constructions of the pieces are different. Shan's paper uses countability in several places and does not treat uncountable posets.
+
+**Tubes.** For $`\kappa=\aleph_0`$ the stable sets are the maximal tubes of [Hollom's paper on tubes](https://arxiv.org/abs/2607.02500v2). Its Proposition 4.3 says that a countable poset without infinite antichains has a spine if it has a maximal tube, and the argument in (8.2) and Proposition 17 is of this kind. The spine of a poset in which every element is incomparable to only finitely many elements is due to [Zaguia](https://arxiv.org/pdf/2303.01689v1#page=2).
