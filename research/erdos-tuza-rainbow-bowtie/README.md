@@ -1,5 +1,7 @@
 # A local palette restriction for the six-color bowtie
 
+For all sufficiently large $`d`$, either there are $`\Omega(d^3)`$ rainbow bowties or [every pair of colors occurs together in $`\Omega(d^3)`$ rainbow triangles](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/PAIR.md). The order of the bowtie threshold is sharp.
+
 For some absolute $`c>0`$ and all sufficiently large $`d`$, [either every vertex lies on at least $`cd^2`$ rainbow triangles using each prescribed color, or there are at least $`cd^4`$ rainbow bowties](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/SPARSE.md). The order in the second alternative is sharp. In particular a counterexample would need quadratic incidence in all colors at every vertex.
 
 The [total-error cut theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-tuza-rainbow-bowtie/TOTAL.md) gives the sharp lower bound $`\Omega(d^3)`$ for $`o(d^2)`$ errors in total when three colors are prescribed within the two sides of a cut and the other three across. Both results use a finite support check for exceptional vertices.
