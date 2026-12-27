@@ -29,7 +29,11 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPDual GPDualFloor GPDualCrossing GPDualClique GPDualJoin GPDualForce GPDualMiddle
          GPLongContact GPLongCases GPEndSegments GPScatteredDefs GPScatteredGeometry GPScatteredPlacement
          GPScatteredStart GPScatteredTransfer GPScatteredReach GPScatteredJoin GPScatteredLow GPScatteredNext
-         GPScatteredGrowth GPScatteredHigh GPTwoCut GPLongEnds)
+         GPScatteredGrowth GPScatteredHigh GPTwoCut GPLongEnds
+         GPGeoDefs GPGeoMoves GPGeoSeed GPGeoCross GPGeoPotential GPGeoReversal GPGeoWeights
+         GPGeoExtend GPGeoOrder GPGeoRank GPGeoRaise GPGeoEnd GPGeoCut GPGeoTerminal GPGeoSuffix
+         GPThreeDefs GPThreeBase GPThreeCommon GPThreeGrow GPThreePaths GPThreeForce GPThreeConnector
+         GPThreeMiddles GPThreeContacts GPThreeSplit GPThreeReroute GPThreeJoint GPThreeCut)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -56,6 +60,8 @@ import GPComponentSmall
 import GPDualMiddle
 import GPTwoCut
 import GPLongEnds
+import GPGeoSuffix
+import GPThreeCut
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -559,6 +565,84 @@ example {r : V → ℕ} (ord : PathOrder U univ r) (p q : V)
     (start : r p = 0) (finish : r q + 1 = Fintype.card V)
     (far : ∀ k ≤ 6, ¬ Walk U k p q) : Interval U :=
   distant_endpoints_interval U sym loopless ord p q start finish far
+
+omit sym loopless adj in
+example (W : Finset V) (v : V) (P : Arcs V → Prop) (has : ∃ D, P D) :
+    ∃ D, P D ∧ ∀ x ∈ W, ∀ E, P E →
+      (∀ a b, a ≠ x → b ≠ x → (D a b ↔ E a b)) → (∀ a, ¬ E x a) →
+      ∀ y ∈ W, v ≠ x → x ≠ y → v ≠ y → ¬ Between (restricted D W) v x y :=
+  Pair.geo_potential W v P has
+
+omit sym loopless adj in
+example (D : Arcs V) (S W : Finset V) (x y : V)
+    (gen : General D S) (hx : x ∈ S) (hy : y ∉ S) (mem : y ∈ W) (out : x ∉ W)
+    (exit : ∀ a ∈ W, ∀ b, D a b → b = x ∨ b ∈ W)
+    (clean : ∀ b ∈ S ∩ W, ∀ c ∈ W, y ≠ b → b ≠ c → y ≠ c →
+      ¬ Between (restricted D W) y b c) :
+    General (fun a b => (D a b ∧ (a ≠ y ∨ b ≠ x)) ∨ (a = x ∧ b = y)) (S.erase x) :=
+  Pair.geo_reversal gen hx hy mem out exit clean
+
+omit adj in
+example (H : Finset V) (e : V)
+    (path : ∃ r, PathOrder U (univ \ H) r)
+    (conn : ¬ ∃ C : Set V, ∃ a ∈ H, ∃ b ∈ H, a ∈ C ∧ b ∉ C ∧
+      ∀ x ∈ H, ∀ y ∈ H, U x y → (x ∈ C ↔ y ∈ C))
+    (bad : ¬ ∃ D, Orients U D ∧ ∀ x ∈ H, ∀ y ∈ H, ∀ z ∈ H, D x y → D y z → D x z)
+    (eh : e ∈ H)
+    (cut : ∃ C : Set V, ∃ a ∈ H.erase e, ∃ b ∈ H.erase e, a ∈ C ∧ b ∉ C ∧
+      ∀ x ∈ H.erase e, ∀ y ∈ H.erase e, U x y → (x ∈ C ↔ y ∈ C)) :
+    ∃ D, Orients U D ∧ score D = cap U H :=
+  Pair.terminal_cut sym loopless path conn bad eh cut
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (H : Finset V) (e : V)
+    (suffix : ∀ x, x ∈ H ↔ Fintype.card V - H.card ≤ r x) (eh : e ∈ H)
+    (cut : ∃ C : Set V, ∃ a ∈ H.erase e, ∃ b ∈ H.erase e, a ∈ C ∧ b ∉ C ∧
+      ∀ x ∈ H.erase e, ∀ y ∈ H.erase e, U x y → (x ∈ C ↔ y ∈ C)) :
+    ∃ D, Orients U D ∧ score D = cap U H :=
+  Pair.suffix_cut_score sym loopless ord suffix eh cut
+
+omit adj in
+example (x a b c y : V) (t : ℕ) (lo : 5 ≤ t) (hi : t < cap U univ)
+    (miss : ¬ ∃ D, Orients U D ∧ score D = t)
+    (loss : ∃ f : V → ℕ, Function.Injective f ∧
+      ∀ T ⊆ univ \ {x,a,b,c,y}, ∀ D, Orients U D → TransitiveOn D T →
+        (∀ u ∈ T, ∀ v ∈ T, D u v → f u < f v) → T.card + 2 < t)
+    (size : ({x,a,b,c,y} : Finset V).card = 5)
+    (xa : U x a) (ab : U a b) (bc : U b c) (cy : U c y)
+    (xb : ¬ U x b) (xc : ¬ U x c) (xy : ¬ U x y)
+    (ac : ¬ U a c) (ay : ¬ U a y) (by' : ¬ U b y) :
+    (∃ u, U x u ∧ U u c) ∧ (∃ v, U a v ∧ U v y) :=
+  Pair.four_force ⟨sym, loopless, lo, hi, miss⟩ loss size xa ab bc cy xb xc xy ac ay by'
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q z : V)
+    (pq : r p < r q) (qz : r q < r z) (C : Finset V)
+    (split : ∀ x ∉ ({p,q,z} : Finset V), ∀ y ∉ ({p,q,z} : Finset V),
+      U x y → (x ∈ C ↔ y ∈ C))
+    (ci : ∀ x, r x < r p → x ∈ C) (cj : ∀ x, r z < r x → x ∉ C)
+    (left : ∃ a b, r a < r p ∧ r b < r p ∧ a ≠ b ∧ ¬ U a b)
+    (right : ∃ a b, r z < r a ∧ r z < r b ∧ a ≠ b ∧ ¬ U a b) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔ 2 ≤ t ∧ t ≤ cap U univ := by
+  refine three_cut_spectrum U sym loopless ord p q z pq qz C split ci cj ?_ ?_ t
+  · obtain ⟨a,b,ha,hb,ne,gap⟩ := left
+    exact fun cl => gap (cl _ (mem_front.mpr ha) _ (mem_front.mpr hb) ne)
+  obtain ⟨a,b,ha,hb,ne,gap⟩ := right
+  have last (v : V) (hv : r z < r v) : v ∈ front (reverseRank r) (reverseRank r z) := by
+    have h : r v < Fintype.card V := by simpa using ord.lt v (mem_univ _)
+    apply mem_front.mpr
+    unfold reverseRank
+    omega
+  exact fun cl => gap (cl _ (last a ha) _ (last b hb) ne)
+
+omit adj in
+example {r : V → ℕ} (ord : PathOrder U univ r) (p q z : V)
+    (pq : r p < r q) (qz : r q < r z) (C : Finset V)
+    (split : Pair.ThreeSplit U C {p,q,z})
+    (ci : ∀ x, r x < r p → x ∈ C) (cj : ∀ x, r z < r x → x ∉ C)
+    (left : ¬ Pair.Clique U (front r (r p)))
+    (right : ¬ Pair.Clique U (front (reverseRank r) (reverseRank r z))) : Interval U :=
+  three_cut_interval U sym loopless ord p q z pq qz C split ci cj left right
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -570,11 +654,11 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '/^namespace GPInterval\./ {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 135
-test "$(grep -c '^example ' Audit.lean)" -eq 72
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 465
+test "${#modules[@]}" -eq 163
+test "$(grep -c '^example ' Audit.lean)" -eq 79
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 533
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 465
-echo 'Checked 72 conclusions and 465 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 533
+echo 'Checked 79 conclusions and 533 axiom reports.'
 leanchecker -v "${modules[@]}"

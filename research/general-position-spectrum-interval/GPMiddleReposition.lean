@@ -17,7 +17,7 @@ open Finset
 variable {V : Type*} {U : Arcs V} {X A B : Finset V} {p q : V}
   {r s : V → ℕ}
 
-private theorem turn_segment (sym : ∀ u v, U u v ↔ U v u) (a : PathOrder U A r) :
+theorem turn_segment (sym : ∀ u v, U u v ↔ U v u) (a : PathOrder U A r) :
     PathOrder U A (fun x => A.card - 1 - r x) := by
   constructor
   · intro x hx
@@ -37,7 +37,7 @@ private theorem turn_segment (sym : ∀ u v, U u v ↔ U v u) (a : PathOrder U A
 
 variable [DecidableEq V]
 
-private theorem concatenate (a : PathOrder U A r) (b : PathOrder U B s)
+theorem concatenate (a : PathOrder U A r) (b : PathOrder U B s)
     (dis : Disjoint A B)
     (link : ∀ x ∈ A, r x + 1 = A.card → ∀ y ∈ B, s y = 0 → U x y) :
     ∃ f, PathOrder U (A ∪ B) f ∧ (∀ x ∈ A, f x = r x) ∧
