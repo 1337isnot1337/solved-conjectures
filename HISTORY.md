@@ -8,6 +8,10 @@ The written proof of [Anil Kumar–Prajapati on noncommuting sets in unitriangul
 
 OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37). For consecutive reciprocals starting at $`n`$, even the [closest sum to one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/REDUCTION.md) cannot improve on $`n^{-2}`$ by a fixed power of $`n`$. [Barez’s subspace estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/EXPONENTIAL.md) over $`\mathbb Q(e)`$ rules out the two simultaneous approximations that such an improvement would require. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/AUDIT.md) distinguishes this lower bound from Lim and Steinerberger’s liminf theorem.
 
+## 27 December 2026 — Lean proof of the test for ideal clutters
+
+A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
+
 ## 27 December 2026 — Common tiling complements in cyclic groups
 
 The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/README.md) extends [Liang’s density range](https://doi.org/10.5281/zenodo.24092725) from above $`1/6`$ to above $`1/30`$. The proof uses [Uyar’s Proposition 7](https://doi.org/10.5281/zenodo.25109611) and handles binary and ternary digits separately. The conjecture on the real line remains open.
