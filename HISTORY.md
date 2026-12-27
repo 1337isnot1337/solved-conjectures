@@ -2,7 +2,15 @@
 
 ## 27 December 2026 — An earlier proof for interleaving points on convex curves
 
-The repository xiaoti-kuangzuo of Infinilux [proved a linear bound](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) for alternating Tverberg partitions on 26 December 2026, eleven hours or more before our text and with the same method. This answers a [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327). The [second version](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) of that text also implies a linear bound in the [question of Alon and coauthors](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27) on interleaving points. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof with the constant 13 in place of 24 and with a lower bound. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md#earlier-answer) gives the derivation and compares the two proofs.
+The repository xiaoti-kuangzuo of Infinilux [proved a linear bound](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) for alternating Tverberg partitions on 26 December 2026, eleven hours or more before our text and with the same method. This answers a [question of Roldán-Pensado](https://arxiv.org/abs/2612.40327). The [version with constant 24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) also implies a linear bound in the [question of Alon and coauthors](https://www.cs.tau.ac.il/~michas/interval_chains_JACM.pdf#page=27) on interleaving points. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof with the constant 13 in place of 24 and with a lower bound. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md#earlier-answer) gives the derivation and compares the two proofs.
+
+## 27 December 2026 — Partial Lean proof of the singular ordinal threshold
+
+A new Lean module proves [Theorems 1 and 2](results/hajnal-singular-cardinal-threshold/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the Seymour orientation classification
+
+A new Lean module proves the [classification of vertex-transitive Seymour orientations](results/transitive-spheres/FORMALIZATION.md).
 
 ## 27 December 2026 — Fractional chromatic number and polynomial χ-boundedness
 

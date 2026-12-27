@@ -54,7 +54,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 
 - Clone the repository and search the full text at the tip of every branch for the source's arXiv number, the proposers' surnames and the objects. The repository had no issues on 27 December 2026, so a search of issues does not find it.
 - Date by GitHub's push records, `gh api repos/Infinilux/xiaoti-kuangzuo/activity`.
-- Earlier resolution found here: Question 3 of [Roldán-Pensado](https://arxiv.org/abs/2612.40327) on alternating Tverberg partitions. The [second version](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) also implies the answer to the question of Alon and coauthors on interleaving points.
+- Earlier resolution found here: Question 3 of [Roldán-Pensado](https://arxiv.org/abs/2612.40327) on alternating Tverberg partitions. The [version with constant 24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) also implies the answer to the question of Alon and coauthors on interleaving points.
 
 **Lee Marshall's `ai-math-results`.**
 

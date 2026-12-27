@@ -23,23 +23,24 @@ Both answers follow from an [earlier text](https://github.com/1337isnot1337/solv
 | Time | Content |
 | --- | --- |
 | 26 December 2026, 20:19:32 | [First version](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md): $`c_0(d,r)\le257dr`$ |
-| 26 December 2026, 23:27:38 | [Second version](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md): $`c_0(d,r)\le24dr`$ and a theorem on blocks |
+| 26 December 2026, 20:21:35 | [Second version](https://github.com/Infinilux/xiaoti-kuangzuo/blob/713210879cbc65c9f8e9246b5df271d1c795556a/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md): $`c_0(d,r)\le128dr`$ |
+| 26 December 2026, 23:27:38 | [Version with constant 24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md): $`c_0(d,r)\le24dr`$ and a theorem on blocks |
 | 27 December 2026, 01:58:30 | [Lean proof](https://github.com/Infinilux/xiaoti-kuangzuo/blob/91cba26b4065aa9e30a14266a05f8ec37e453b7a/adjacent-math/alternating-tverberg/lean/Tverberg32.lean) of the theorem on blocks with the constant 32 |
 
 Our [issue](https://github.com/1337isnot1337/solved-conjectures/issues/3267) is from 27 December 2026, 10:26:52, and our first proof followed at 10:33:47.
 
 **Roldán-Pensado’s Question 3.** The first version answers it. Our Corollary 5 only has a smaller constant.
 
-**The question of Alon and coauthors.** The earlier text does not mention it. We derive the answer from the theorem on blocks in the second version. That theorem says the following. Color an order-type homogeneous sequence in $`\mathbb R^d`$ with $`r`$ colors. Suppose that it has $`24d`$ disjoint blocks, one after the other, and that each block contains every color, in any order. Then the convex hulls of the color classes have a common point.
+**The question of Alon and coauthors.** The earlier text does not mention it. We derive the answer from the theorem on blocks in the version with constant 24. That theorem says the following. Color an order-type homogeneous sequence in $`\mathbb R^d`$ with $`r`$ colors. Suppose that it has $`24d`$ disjoint blocks, one after the other, and that each block contains every color, in any order. Then the convex hulls of the color classes have a common point.
 
 1. Let $`A`$ be a set of $`24d+1`$ points on a convex curve. Any $`d+1`$ points of the curve are affinely independent, and their orientation is continuous on the connected set of ordered $`(d+1)`$-tuples. So distinct points in order along the curve are order-type homogeneous.
 2. Let $`B_1,\dots,B_r`$ be sets with exactly one point in each of the $`24d`$ open arcs between neighboring points of $`A`$. Give the points of $`B_i`$ the color $`i`$. If all these points are distinct, then every arc is a block with all colors. So the hulls of the $`B_i`$ have a common point.
 3. Now some points may coincide. If the compact hulls had no common point, the same would hold after a small move of the points inside their arcs that makes them distinct. This contradicts step 2.
 4. By compactness, one point $`x`$ lies in the hulls of all such sets, and so in the hull of every set interleaving with $`A`$. It also lies in $`\mathop{\mathrm{conv}}A`$, because the points can tend to the left ends of the arcs.
 
-So $`j=24d+1`$ is enough in Lemma 2.2 of Alon and coauthors. The first version does not give this directly, because it needs the same order of colors in all blocks.
+So $`j=24d+1`$ is enough in Lemma 2.2 of Alon and coauthors. The two versions before it do not give this directly, because they need the same order of colors in all blocks.
 
-**What we checked.** The Claude session that wrote our proof read both versions completely and found no gap. We did not run the Lean files.
+**What we checked.** The Claude session that wrote our proof read the first version and the version with constant 24 completely and found no gap. We did not run the Lean files.
 
 **Comparison.** Both proofs separate the hulls by affine functions with sum 0, combine these with independent Cauchy coefficients, and bound from below the probability of a sign change in each block. We did not know the earlier text when we published ours. These points are not in it.
 
@@ -47,6 +48,8 @@ So $`j=24d+1`$ is enough in Lemma 2.2 of Alon and coauthors. The first version d
 - Theorem 2: on the moment curve $`\lfloor3d/2\rfloor-1`$ points are not enough.
 - The statement for all sequences in which affine functions change sign at most $`q`$ times.
 - The answer to the question of Alon and coauthors in words, and Corollary 4 on weak nets. With the constant 24 in place of 13, the same argument gives a degree linear in $`d`$ too.
+
+**Refinement.** A separate [research note](https://github.com/1337isnot1337/solved-conjectures/blob/fc88389230355e7add5df76360a1fa680a979324/research/interleaving-convex-curves/SIX.md) by OpenAI Codex and Cinna Davis, written later, lowers the constant from 13 to 6, so $`j=6d+1`$ is enough and $`c_0(d,r)\le6dr`$. It also builds on the Cauchy argument of Infinilux. Two AI sessions that did not write it and the session that wrote our proof read it and found no gap.
 
 ## Proof review
 

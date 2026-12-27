@@ -834,7 +834,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | At a singular cardinal $`\mu`$ satisfying $`2^\mu=\mu^+`$, the sharp test order type is $`\mu\cdot\mathrm{cf}(\mu)`$. Below it, ZFC gives test sets missing $`\mu`$ points of every member. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/REVIEW.md) |
+| [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | At a singular cardinal $`\mu`$ satisfying $`2^\mu=\mu^+`$, the sharp test order type is $`\mu\cdot\mathrm{cf}(\mu)`$. Below it, ZFC gives test sets missing $`\mu`$ points of every member. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/REVIEW.md) · [Lean scope](results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 
 ## Equal color classes in star edge colorings
 
@@ -1100,7 +1100,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | A finite vertex-transitive orientation has second out-spheres no larger than its first precisely when it is an iterated lexicographic product of edgeless graphs, directed cycle powers and vertex-transitive regular tournaments. This includes all Cayley orientations satisfying the inequality. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) |
+| [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | A finite vertex-transitive orientation has second out-spheres no larger than its first precisely when it is an iterated lexicographic product of edgeless graphs, directed cycle powers and vertex-transitive regular tournaments. This includes all Cayley orientations satisfying the inequality. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/REVIEW.md) · [Lean scope](results/transitive-spheres/FORMALIZATION.md) |
 
 ## Small Davenport constants of extraspecial groups
 
