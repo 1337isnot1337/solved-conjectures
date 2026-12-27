@@ -1390,6 +1390,10 @@ Check the [upper bound and interval construction](https://github.com/1337isnot13
 
 Check the [single-element deletion formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/PROOF.md) and the parity of the two layers, then the factorial moments and the nonzero integral. The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/RANGE.md) moves the drop in the fraction of distinct sums to the typical number of singleton pairs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/REVIEW.md) includes a small hand check of the signs. No computation is needed for the proof.
 
+## Petrov’s question on distinct pair and triple sums
+
+Check the [difference formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/PROOF.md) modulo the diameter, including the possible lifts for four, five and six interior points. For the [limiting minimum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/ASYMPTOTIC.md), check the lost pairs and the separation of the three sets of triple sums. For [higher orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/UNIFORM.md), check the induction at a gap between magnitudes and the three intervals in the example. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/REVIEW.md) includes small counts by hand. No computation is needed.
+
 ## Ruzsa’s two-sided stability question at the proposed sublogarithmic rate
 
 Run `python3 -I -O -B results/ruzsa-slow-bases/check.py` to check the finite-field counts, digit carries, quotient transfer, graph reconstruction, shifted prime powers and frequency classes. The [audit](../results/ruzsa-slow-bases/audit.md) describes the tests and the [proof](../results/ruzsa-slow-bases/) treats the infinite set.
