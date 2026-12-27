@@ -86,7 +86,7 @@ Let $`q_\sigma=e^\sigma/(1+e^\sigma)`$ and $`p_\sigma(n)=(1-q_\sigma)q_\sigma^n`
 
 So the $`n`$-th Taylor coefficient of $`G[\zeta,v,s_0,w]`$ is $`w\int_{s_0}^{s_1}p_\sigma(n)\bar\zeta^nv(w(\sigma-s_0))\,d\sigma`$, and $`\|G[\zeta,v,s_0,w]\|_A\le\int_0^1|v|`$.
 
-**Lemma 4.** *Let $`j\ge1`$, let $`\lambda_1,\dots,\lambda_j`$ and $`\pi`$ be linearly independent over $`\mathbb Q`$, and let $`\zeta_\varepsilon=\exp(i\sum_{l\le j}\varepsilon_l\lambda_l)`$ for $`|\varepsilon|=j`$. Let $`v_\varepsilon(t)=u_{\varepsilon'}e^{i\varepsilon_j\varphi_j(t)}`$. There is $`s^*`$ such that for $`s_0\ge s^*`$ and all $`w>0`$*
+**Lemma 4.** *Let $`j\ge1`$, let $`\lambda_1,\dots,\lambda_j`$ and $`\pi`$ be linearly independent over $`\mathbb Q`$, and let $`\zeta_\varepsilon=\exp(i\sum_{l\le j}\varepsilon_l\lambda_l)`$ for $`|\varepsilon|=j`$. Let $`v_\varepsilon(t)=u_{\varepsilon'}e^{i\varepsilon_j\varphi_j(t)}`$. There is $`s^*`$ such that for $`s_0\ge s^*`$ and all $`w>0`$ the following bound holds.*
 
 ```math
 \left\|\sum_{|\varepsilon|=j}G[\zeta_\varepsilon,v_\varepsilon,s_0,w]\right\|_A\le2\left(\frac4\pi\right)^j .

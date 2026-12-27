@@ -56,7 +56,7 @@ Q=\{z:0.3\lt|z|\lt3.9,\ |\arg z|\lt3\pi/4,\ |z-1|\gt\tfrac14\}.
 
 It is connected, and it contains the circle $`|z-1|=\frac12`$ and the point $`i`$. The scaled discs $`x_n^{-1}D_j`$ do not meet $`Q`$. Indeed $`x_n^{-1}D_n`$ lies in $`|z-1|\le\frac14`$, for $`j\lt n`$ all points of $`x_n^{-1}D_j`$ have absolute value less than $`\frac14+\frac1{50}`$, and for $`j\gt n`$ they have absolute value more than $`4-\frac1{50}`$. So $`z\mapsto v(x_nz)`$ is a nonnegative harmonic function on $`Q`$. By Harnack’s inequality in $`Q`$ there is a constant $`K_2`$ that does not depend on $`n`$ with $`I(x_n/2)\le K_2v(ix_n)`$.
 
-The fixed domain $`\{z:\frac12\lt|z|\lt5,\ \frac\pi4\lt\arg z\lt\frac{3\pi}4\}`$ contains $`i`$ and $`4i`$ and does not meet any scaled disc $`x_n^{-1}D_j`$, since the points of $`D_j`$ have argument less than $`\frac\pi4`$ in absolute value. Harnack’s inequality in this domain gives a constant $`K_3`$ with $`v(ix_{n+1})\le K_3v(ix_n)`$ for all $`n\ge1`$. Together
+The fixed domain $`\{z:\frac12\lt|z|\lt5,\ \frac\pi4\lt\arg z\lt\frac{3\pi}4\}`$ contains $`i`$ and $`4i`$ and does not meet any scaled disc $`x_n^{-1}D_j`$, since the points of $`D_j`$ have argument less than $`\frac\pi4`$ in absolute value. Harnack’s inequality in this domain gives a constant $`K_3\ge1`$ with $`v(ix_{n+1})\le K_3v(ix_n)`$ for all $`n\ge1`$. Together
 
 ```math
 N_n\,4^{n^2}=N_nx_n^n\le K_2K_3^{n}\,v(4i)\qquad(n\ge2).
@@ -87,7 +87,7 @@ By Liouville’s theorem $`h`$ is constant. This proves the theorem. ∎
 ## Remarks
 
 1. *Why it works.* Each disc $`D_n`$ alone is harmless: a function that is bounded on $`S\cup D_n`$ can have a zero in $`D_n`$, as $`f`$ does. A function that is also bounded away from 0 outside $`E`$ would have to be very large around $`D_n`$ if it had a zero in $`D_n`$, since $`D_n`$ is so small. Harnack’s inequality excludes this for large $`n`$. Without zeros the small discs force the function to be bounded on the whole half-line.
-2. *The set $`S`$ alone.* The function $`g`$ of Section 1 is not bounded on $`S`$. But for $`S`$ in place of $`E`$ there is a single function with both properties, for example a suitable entire function of Mittag-Leffler type of order $`\frac23`$. So the small discs are needed for this sector.
+2. *The set $`S`$ alone.* The function $`g`$ of Section 1 is not bounded on $`S`$. But for $`S`$ in place of $`E`$ there is a single function with both properties. We only sketch this. The Mittag-Leffler function $`E_{3/2}`$ of order $`\frac23`$ is bounded on $`S`$, and in $`W`$ it is bounded away from 0 near infinity. Its finitely many zeros in $`W`$ can be moved into $`S`$ by a rational factor. So the small discs are needed for this sector.
 
 ## Source
 

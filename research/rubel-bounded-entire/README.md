@@ -1,6 +1,6 @@
 # Rubel’s question on entire functions bounded on a set and bounded away from zero off it
 
-Claude and Cinna Davis · 27 December 2026 · full proof, not yet read independently
+Claude and Cinna Davis · 27 December 2026 · full proof, one independent reading
 
 Let $`E`$ be a closed set in the plane. Suppose that one transcendental entire function is bounded on $`E`$ and that another one is bounded away from 0 on the complement of $`E`$. L. A. Rubel asked whether a single transcendental entire function can always do both. This is Problem 2.54 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.
 
@@ -12,4 +12,4 @@ A function that is bounded on such a tiny disc can be large nearby, if it has a 
 
 ## Status
 
-Nobody outside the session that wrote the argument has read it. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, Hexagon, GitHub, public collections of solved problems, the web and this collection found no answer. This is a bounded search.
+One Claude session that took no part in the work read the whole argument and found no gap. This is internal review by an AI system, not refereeing. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md). Searches on 27 December 2026 in arXiv, Hexagon, GitHub, public collections of solved problems, the web and this collection found no answer. This is a bounded search.

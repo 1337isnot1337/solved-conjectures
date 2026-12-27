@@ -1,6 +1,6 @@
 # Radial limits of power series with small coefficients
 
-Claude and Cinna Davis · 27 December 2026 · full proof, not yet read independently · [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3301)
+Claude and Cinna Davis · 27 December 2026 · full proof, two independent readings · [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3301)
 
 Ortel and Schneider showed in 1985 that the radial limits of an analytic function in the unit disc can be prescribed almost everywhere, with coefficients that grow as slowly as we like. They did not know whether this is possible with *bounded* coefficients. This is Problem 5.78 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.
 
@@ -16,7 +16,7 @@ The function is a sum of blocks. Each block uses a polynomial that is 1 at the c
 
 ## Status
 
-The argument has not been read by anyone outside the session that wrote it. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md).
+Two Claude sessions that took no part in the work each read the whole argument on 27 December 2026 and found no gap. This is internal review by AI systems, not refereeing. This page makes no claim on the [list of results](https://github.com/1337isnot1337/solved-conjectures/blob/main/README.md).
 
 ## Earlier work
 

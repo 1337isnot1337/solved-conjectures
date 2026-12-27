@@ -90,7 +90,7 @@ For $`n\ge1`$ the $`n`$-th coefficient of $`\varphi`$ is that of $`(\psi((1-z)/h
 |\hat\varphi(n)|\le\frac X\pi\int_0^\pi\frac{d\theta}{1+2\theta/(\pi h)}\le Xh\log\left(1+\frac2h\right),\qquad \sum_{n\ge1}|\hat\varphi(n)|^2\le\frac{X^2}\pi\int_0^\infty\frac{d\theta}{1+(2\theta/(\pi h))^2}\le X^2h . \tag{3}
 ```
 
-*Step 2. The product.* Choose $`h`$ so small that $`Xh\log(1+2/h)\le\eta`$. Let $`J=\lceil6L/h\rceil`$. Then $`Jh\le7L`$. Let $`\vartheta=1/(40J)`$. Let $`\varphi_*`$ be a partial sum of the Taylor series of $`\varphi`$ with $`|\varphi_*-\varphi|\le\vartheta`$ on the closed disc, and let $`d`$ be its degree. Then $`\varphi_*(0)=1`$. By continuity there are $`0\lt\alpha\lt\beta\lt1`$ such that
+*Step 2. The product.* Choose $`h`$ so small that $`Xh\log(1+2/h)\le\eta`$. Let $`J=\lceil6L/h\rceil`$. Then $`Jh\le7L`$. Let $`\vartheta=1/(40J)`$. Let $`\varphi_*`$ be a partial sum of the Taylor series of $`\varphi`$ with $`|\varphi_*-\varphi|\le\vartheta`$ on the closed disc, and let $`d`$ be its degree. We may take $`d\ge1`$. Then $`\varphi_*(0)=1`$. By continuity there are $`0\lt\alpha\lt\beta\lt1`$ such that
 
 ```math
 |\varphi_*(w)-1|\le\vartheta\ \ (|w|\le\alpha),\qquad|\varphi_*(\rho\zeta)-\varphi_*(\zeta)|\le\vartheta\ \ (\zeta\in T,\ \beta\le\rho\le1).
