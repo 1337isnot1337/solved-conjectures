@@ -6,6 +6,33 @@ The global question remains open. Does every convex solid in three
 dimensions have supremal packing density at least $\pi/\sqrt{18}$ under
 all Euclidean isometries? The inequality permits equality.
 
+## A constant-width body with an approximate axis of revolution
+
+For a body of constant width two write $d$ for one minus its
+volume radius. Remove the degree-one spherical harmonic from the
+support function $1+f$ by translation. The argument at
+<https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/AXIS.md>
+gives absolute $\epsilon,c>0$ such that if $0<d\le\epsilon$ and
+
+```math
+\int_{S^2}|(w\times u)\cdot\nabla f(u)|^2\,d\sigma(u)\le\epsilon d
+```
+
+for some unit vector $w$, then double-lattice packing density is
+at least $(1+cd)\pi/\sqrt{18}$. The measure is normalized surface
+area. In particular the bound holds for every body of revolution of
+constant width two with sufficiently small positive deficit. This
+includes bodies with arbitrarily fine angular variation along a
+meridian.
+
+The argument first reduces to six one-dimensional functions with
+two contributions to the gradient energy. The shift estimates below
+do not suffice pointwise for arbitrary assignments of those energies.
+Averaging the estimates over the axis directions gives a contradiction
+for every distribution of the energies with latitude. The final
+inequalities are two polynomial tests in one variable. The proof
+includes the integer weights and a rational arithmetic checker.
+
 ## Asymmetric bodies near the ball
 
 The estimate at https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/RADIAL.md
@@ -107,6 +134,14 @@ six planes tangent at the oblique contacts of hexagonal close packing.
     The absolute coefficients in such a frequency relation must
     be $1,2,2,3$. These results leave open whether a limiting law
     meeting all the conditions exists.
+11. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/SCALAR.md>
+    treats three contacts whose two envelope values are determined by
+    frequencies from the same line in three-space. In any such component
+    outside a null set, the sum of the six mean squared gradients must
+    be strictly below twelve, even with unrestricted fields at the other
+    three contacts. The result on approximate axes above allows residual
+    variation beyond the common line phases and uses an orientation
+    average instead.
 
 ## A different periodic packing
 
@@ -246,3 +281,27 @@ rows at SHA-256
 including the contact types, the construction and the derivative
 estimates. All four checks took the cited earlier results as given
 and found no mathematical blocker. Subsequent edits are editorial.
+
+The reviewer of the limit argument checked the three-contact proof at
+SHA-256
+`253c2bd0e4d14cf6241762391cc6d203c1b8b8c52e376e82004625f188becb83`
+and the integer checker at
+`798aca64e1178c999d257e5d82547fb9e50ae06d395b30cc477a659f334967cb`.
+The review covered the simultaneous shifts, the projections, the
+conditional bound and the coefficient algorithm and found no blocker.
+
+Two separate sessions checked the approximate-axis argument at
+SHA-256
+`4bc14e50990a4d96ef557ea3f54b6edb26f22bd902e7eec28142167fa7520cd8`.
+The reviewer of the shift estimates checked Sections 1–3, including
+the limiting rotational derivative, common conditional functions of
+latitude and the contradiction by averaging. The reviewer of the
+incidence lemma checked Sections 4–7, the geometry, the exact moment
+formulas, the supplied output and the checker at
+`3e4b1e732d1ee93e4e24de982243dedb12d0a21b25e2b2cd325805597e835ccc`
+with weights at
+`9517d3c550e09091b67e56b261e6b0d8b6040ed94d1e5e6a78cc98b982a2fb81`.
+They took the cited earlier results as given and found no mathematical
+blocker. I ran the two exact checkers. The internal reviewers inspected
+the algorithms without rerunning them. Later edits clarify the order
+of the six rows and change typesetting and review status only.
