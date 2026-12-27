@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 422 ranked results:** ✅ 270 verified · 🟡🟢 69 partial · ⬜ 83 none
+**Lean proofs of the 422 ranked results:** ✅ 272 verified · 🟡🟢 69 partial · ⬜ 81 none
 
 ## Results
 
@@ -188,8 +188,8 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **193.** [Erdős–Nathanson on squarefree partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) | ✅ | **379.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
 | **194.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | 🟡 | **380.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ✅ |
 | **195.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 | **381.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | 🟡 |
-| **196.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ | **382.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ⬜ |
-| **197.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 | **383.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ⬜ |
+| **196.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ | **382.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ✅ |
+| **197.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 | **383.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ✅ |
 | **198.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | 🟡 | **384.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
 | **199.** [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | ✅ | **385.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | ✅ |
 | **200.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ✅ | **386.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ✅ |

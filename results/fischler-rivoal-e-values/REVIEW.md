@@ -32,7 +32,8 @@ remains open.
   reversed copies at all but a set of lengths of logarithmic density
   zero, with the bound on the last convergent denominator stated
   there. This gives transcendence over the broad $`E`$-value field
-  for nonquadratic automatic continued fractions. There is no
+  for automatic continued fractions that are irrational and
+  nonquadratic over $`\mathbb Q`$. There is no
   restriction on the finitely many allowed partial quotients of
   the automaton. The repetition theorem itself allows unbounded
   partial quotients. It does not prove the ordinary irrationality
@@ -120,6 +121,9 @@ changes after review. The research copies are at the commits for
 the [degree proof](https://github.com/1337isnot1337/solved-conjectures/commit/2b5363493b71150f81f038a2bd11d6a0a406d8d0),
 the [product proof](https://github.com/1337isnot1337/solved-conjectures/commit/4b250b95264a4c5e5a5f7d5d57922d3f9cba9d9f)
 and [applications and comparison](https://github.com/1337isnot1337/solved-conjectures/commit/a3bd9fd9c0ed894cdadb1bc653f0a26f71e2122a).
+The automatic continued-fraction statement now spells out the
+base field $`\mathbb Q`$ for the quadratic alternative. The argument
+has always used linear independence of $`1,\xi,\xi^2`$ over this field.
 The publication changes internal links to point to this package
 and moves a row break in the degree estimate for GitHub rendering.
 The proofs use no finite search or numerical certificate. They
