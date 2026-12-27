@@ -304,6 +304,10 @@ The [product bounds](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 A new Lean module proves the [full-ray constructions for rearranged dot products](results/erdos-weiss-dot-product-rearrangements/FORMALIZATION.md).
 
+## 27 December 2026 — Finite and countable edge colors
+
+The [partial classification for Erdős 596](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) covers all finite clique pairs with a target of size at least two. It also decides the triangle case when every nonempty link of the forbidden graph is connected. The ranked list is unchanged.
+
 ## 26 December 2026 — Repository layout
 
 The contributor list and the xkcd 2529 note moved to `docs/`. The site design files now live in `site/`, and the agent evaluations run from `tests/agent_failures/`.
