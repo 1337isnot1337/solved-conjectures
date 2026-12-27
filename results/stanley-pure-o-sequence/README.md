@@ -1,6 +1,22 @@
-# Stanley’s pure O-sequence conjecture for matroids with a dense flat
+# Stanley’s pure O-sequence conjecture for matroids
 
-**Partial result.** [Stanley’s conjecture](https://math.mit.edu/~rstan/pubs/pubfiles/34.pdf#page=9) asks whether the independence $h$-vector of every finite matroid counts monomials by degree in a divisor-closed family with all maximal members of one degree. We prove sufficient conditions in arbitrary rank. The [general conjecture](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences) remains open.
+**Partial result.** [Stanley’s conjecture](https://math.mit.edu/~rstan/pubs/pubfiles/34.pdf#page=9) asks whether the independence $h$-vector of every finite matroid counts monomials by degree in a divisor-closed family with all maximal members of one degree. We prove sufficient conditions in arbitrary rank and a finite reduction for each bound on the last nonzero h-number. The [general conjecture](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences) remains open.
+
+## Sufficiently large matroids of any fixed rank
+
+For each fixed rank, all sufficiently large loopless matroids whose series classes have size at most three satisfy Stanley's conjecture. In particular this includes all sufficiently large loopless matroids of fixed rank whose duals are simple. The proof gives no practical size threshold.
+
+First the [cone theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/convex-cone.md) gives a sufficient condition for a matroid h-vector to be interior to the closed cone of pure O-sequences. Next the [fixed contraction theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/fixed-contraction.md) uses this condition for the contraction by a flat whose restriction has large cogirth. It builds one actual pure order ideal by rounding with a unimodular family of profiles. The [short series argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/short-series.md) then descends through hyperplanes. See the [scope and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/asymptotic-audit.md).
+
+## Simultaneous 2-sums, series expansions and bounded type
+
+The [simultaneous 2-sum theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-rank-three.md) allows every element of a loopless, coloopless matroid of rank at most three to be replaced by a matroid with a pointed pure realization. This means one coordinate's zero slice counts the deletion of the gluing element. The theorem includes arbitrary trees of 2-sums of loopless, coloopless matroids of rank at most three. See the [review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-audit.md).
+
+[Arbitrary series lengths on a rank-three matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three.md) proves Stanley's conjecture after replacing each element of any matroid of rank at most three by a series class of any positive size. Equivalently, the dual may be any loopless rank-$`d`$ matroid with at most $d+3$ parallel classes. This extends the [earlier bound of two extra classes](https://arxiv.org/pdf/1212.3426#page=12). The final rank and corank can both be arbitrarily large.
+
+[A finite test at bounded type](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/dual-boxes.md) gives a separate reduction. If there is a counterexample with last nonzero h-number at most $T$, some such counterexample has at most an explicit number of elements depending only on $T$. The bound is too large for direct enumeration. The proof describes the admissible weights on each fixed simplified dual by finitely generated additive monoids.
+
+See the [source comparison, review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three-audit.md) for both results.
 
 ## The theorem
 
@@ -22,8 +38,8 @@ There is no representability hypothesis on $M$. In particular, any uniform restr
 
 ## Evidence and credit
 
-**Lean status:** none. These are written proofs with finite cross-checks. A second AI worker provided an [internal review](laminar-audit.md#publication-review-15-december-2026-utc). No external refereeing. The [cogirth](cogirth-sources.md), [flat](flat-audit.md) and [laminar](laminar-audit.md) records give the source comparisons, self-checks and limitations. See the [verification guide](../../docs/verification.md#stanleys-pure-o-sequence-conjecture) for commands.
+**Lean status:** none. These are written proofs with finite cross-checks. Independent AI sessions reviewed the fixed-rank, substitution, series and bounded-type arguments. A second AI worker provided an [internal review](laminar-audit.md#publication-review-15-december-2026-utc). No external refereeing. The [cogirth](cogirth-sources.md), [flat](flat-audit.md) and [laminar](laminar-audit.md) records give the source comparisons, self-checks and limitations. See the [verification guide](../../docs/verification.md#stanleys-pure-o-sequence-conjecture) for commands.
 
-The question is due to Richard Stanley. OpenAI Codex developed these arguments for Cinna Davis's project. The work builds on Stanley's result on matroid complexes, Mason's inequality, the layer comparisons of Wu and Peng and the rank-five work of Peng and Wu, as detailed in the source records. Please credit the original authors, [Cinna Davis](https://itsdavis.com/) and the specific proof used.
+The question is due to Richard Stanley. The fixed-rank, substitution and bounded-type results are by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). OpenAI Codex developed these arguments for Cinna Davis's project. The work builds on Stanley's result on matroid complexes, Mason's inequality, the layer comparisons of Wu and Peng and the rank-five work of Peng and Wu, as detailed in the source records. Please credit the original authors, [Cinna Davis](https://itsdavis.com/) and the specific proof used.
 
 [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) tracks the open problem and the research history, including [large cogirth](https://github.com/1337isnot1337/solved-conjectures/commit/9432fc7a2), [hyperplanes](https://github.com/1337isnot1337/solved-conjectures/pull/1950), [flats](https://github.com/1337isnot1337/solved-conjectures/commit/be20d553b5f243ee358820e222eb7910742a7e90), [laminar contractions](https://github.com/1337isnot1337/solved-conjectures/commit/6bee6eb20243d82fc96fea0d3f9665e4f14a348b) and [the half-weight estimate](https://github.com/1337isnot1337/solved-conjectures/commit/4e138c5828c186aa26de570868a3d8dbf06bfd23).

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Three partial results on Stanley’s pure O-sequence conjecture
+
+OpenAI Codex and Cinna Davis prove the conjecture for [sufficiently large loopless matroids of each fixed rank with series classes of size at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/short-series.md). They also give a [construction for simultaneous pointed 2-sums on hosts of rank at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/pointed-rank-three.md), including [arbitrary series lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/weighted-rank-three.md), and a [finite reduction for each bound on the last nonzero h-number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-pure-o-sequence/dual-boxes.md). The general question remains open.
+
 ## 27 December 2026 — Lean proof of the continuum tree graph for the Erdős–Hajnal–Szemerédi problem
 
 A new Lean module proves the [continuum tree graph](results/erdos-hajnal-szemeredi-independence/FORMALIZATION.md): order continuum, chromatic number $`\aleph_1`$, and an independent set of size at least $`(n+1)/3`$ in every nonempty set of $`n`$ vertices. Under the continuum hypothesis, taken as a hypothesis, this gives a positive instance of the 1982 question. The forcing direction is not formalized, and the entry's Lean status becomes partial.
