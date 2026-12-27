@@ -3,6 +3,12 @@
 Research for <https://github.com/1337isnot1337/solved-conjectures/issues/1837>.
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
+This is an independent verification of the input used for harmonic sums.
+The box theorem is [Lemma 6 of Sayed Barez, *The digits of e and finite automata*](https://hexagonmath.org/pdf/2612.05926v1#page=7),
+with $`H=\exp T`$. His [Theorem 9](https://hexagonmath.org/pdf/2612.05926v1#page=9)
+also gives the product conclusion in greater generality. We claim no
+priority for these statements.
+
 We develop the [earlier outline](https://github.com/1337isnot1337/solved-conjectures/issues/1837#issuecomment-7651152451).
 The use of multiple exponential frequencies is related to the [two-interval argument](https://github.com/1337isnot1337/solved-conjectures/blob/555fcde9793f54d4903abe708f7f5a0ebd2a428a/results/erdos-288-harmonic-intervals/proof.md).
 For the dimension optimization see also the approach of
@@ -99,9 +105,9 @@ Write $`m=\dim W`$. Fix $`1<\sigma<\rho`$ so close to $`\rho`$ that
 
 ```math
 \begin{aligned}
- \sigma B(W')&>\dim W' \quad\text{for all such }W',\\
- \lambda&=m-\sigma B(W)>0,\\
- \sigma s_i-\lambda&>1+\gamma_i/\alpha\qquad (1\le i\le n).
+ \sigma B(W')&>\dim W' \quad\text{for all such }W',
+ \\ \lambda&=m-\sigma B(W)>0,
+ \\ \sigma s_i-\lambda&>1+\gamma_i/\alpha\qquad (1\le i\le n).
 \end{aligned}
 \tag{6}
 ```

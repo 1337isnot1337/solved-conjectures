@@ -36,6 +36,25 @@ suggested the form $`(p-eq)^2`$ during review. This gives the direct
 power bound, and using the square a second time gives the logarithmic
 improvement.
 
+**Earlier statement of the input.** [Sayed Barez, *The digits of e and finite automata*, Lemma 6](https://hexagonmath.org/pdf/2612.05926v1#page=7)
+states exactly the box theorem over $`\mathbb Q(e)`$, with $`H=\exp T`$.
+[Theorem 9](https://hexagonmath.org/pdf/2612.05926v1#page=9) states the
+box and product conclusions for a larger field.
+[The posting date](https://hexagonmath.org/api/v1/works/2612.05926v1)
+is 22 December 2026, after the outline here but before our full proof.
+We missed that manuscript initially. A reader found it after the proof
+checks, as recorded in the [priority update](https://github.com/1337isnot1337/solved-conjectures/issues/1837#issuecomment-8112577205).
+We use Lemma 6 and include our already checked argument as a self-contained
+verification. We claim no priority for the subspace theorem.
+
+Only the harmonic theorem is claimed here. Barez studies digit sequences
+and simultaneous rational approximation. His uniform exponent result
+concerns approximating a number and its square at every sufficiently large
+scale. Here we must rule out even one unbounded sequence of approximations
+with a prescribed second term. We did not find the harmonic application
+in his manuscript, in follow-up searches by name and identifier, or in
+the [later work on the digits of e](https://hexagonmath.org/pdf/2612.06750v1).
+
 The [earlier harmonic-interval proof in this collection](https://github.com/1337isnot1337/solved-conjectures/blob/555fcde9793f54d4903abe708f7f5a0ebd2a428a/results/erdos-288-harmonic-intervals/proof.md)
 uses several exponential frequencies with a common order of vanishing.
 Its separation bound has a growing exponent. Its application concerns
@@ -81,8 +100,11 @@ numerical search or computation and has no Lean verification.
   Both found no gap. Reader 15 had earlier checked a weaker logarithmic
   bound. The receipts here refer to the strengthened argument.
 
-The SHA-256 digests identify the reviewed drafts and the GitHub versions.
-The latter use GitHub inline math delimiters and equivalent TeX commands.
+The SHA-256 digests identify the reviewed drafts and the files in the
+[original research commit](https://github.com/1337isnot1337/solved-conjectures/blob/9edd4db501af8a00c836af89a6a1c1d7f34626ec/research/erdos-314-harmonic-overshoots/README.md).
+That commit uses GitHub inline math delimiters and equivalent TeX commands.
+Subsequent edits to the proofs credit Barez, adjust headings and links,
+and move two aligned-row separators for GitHub rendering.
 
 | Argument | Reviewed text | Research file |
 | --- | --- | --- |
