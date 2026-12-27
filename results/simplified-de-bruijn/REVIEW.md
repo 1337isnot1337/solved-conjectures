@@ -37,7 +37,8 @@ These are internal mathematical reviews by AI systems. The proof has not been re
 - The system for $`S_1(3,5)`$ has 310 variables and 6,288 clauses. Glucose 4 produced a refutation, and the separate checker [rup.cpp](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) accepted all 63,970 steps it needed. [DRAT-trim](https://github.com/marijnheule/drat-trim), a standard checker written by others, also verifies it. The refutation is about 6 MB and is not stored here. Its SHA-256 is `9acc6a973e20ce8bf998edc719fc1a0308f8f12a3f2264ad340e4003de495c2f`. Any solver that writes DRUP proofs can regenerate one.
 - The repository maintainers found a fault in the first version of the checker. It read a blank or non-numeric line in the formula as the empty clause and could then accept a satisfiable formula. The current version reads and validates both files in full before it checks anything. The formula used here had no such line. The corrected checker accepts the same refutation with the same number of steps.
 - [test_rup.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/test_rup.py) is the control for the checker. It runs 46 small inputs, most of them malformed, and 1,000 random formulas that are compared with truth tables. Given the real refutation, it also confirms that truncated, false and malformed versions are refused.
-- CaDiCaL 1.5.3 also reports this system and a second encoding without the source condition unsatisfiable.
+- A second encoding uses words instead of the graph and does not assume a source. It has 500 variables and 1,820 clauses. Glucose 4 refuted it too, and both the corrected checker (674,504 steps) and DRAT-trim verified that refutation. It is 84 MB, with SHA-256 `25dd3d0c8dd78b32c41b96dc1262f74d3edfe6af4a545cc32e13d4ace6265a08`.
+- CaDiCaL 1.5.3 also reports both systems unsatisfiable.
 
 ## Search for earlier resolutions
 
