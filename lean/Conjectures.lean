@@ -2715,4 +2715,9 @@ import Conjectures.RuzsaPeriodicAttainment
 import Conjectures.KVWXColorability
 import Conjectures.AbdiSchwarczMfmcTest
 import Conjectures.AharoniBergerCyclePacking
+import Conjectures.Erdos1011Mycielskian
+import Conjectures.TransitiveSpheres
+import Conjectures.HajnalSingularCardinalThreshold
+import Conjectures.BollobasErdosFixedIrrational
+import Conjectures.KaulReinigerGraphPacking
 import Conjectures.ErdosKleitmanMaximalUnions

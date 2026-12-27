@@ -10294,6 +10294,26 @@ modules=(
   Conjectures.KVWXColorability
   Conjectures.AbdiSchwarczMfmcTest
   Conjectures.AharoniBergerCyclePacking
+  Conjectures.Erdos1011Mycielskian
+  Conjectures.TransitiveSpheres
+  Conjectures.HajnalSingularCardinalThreshold
+  Conjectures.BollobasErdosFixedIrrational
+  Conjectures.KaulReinigerGraphPacking.Basic
+  Conjectures.KaulReinigerGraphPacking.Tools
+  Conjectures.KaulReinigerGraphPacking.Forest
+  Conjectures.KaulReinigerGraphPacking.ForestLeaf
+  Conjectures.KaulReinigerGraphPacking.ForestClass
+  Conjectures.KaulReinigerGraphPacking.Degree
+  Conjectures.KaulReinigerGraphPacking.Truncation
+  Conjectures.KaulReinigerGraphPacking.Criterion
+  Conjectures.KaulReinigerGraphPacking.Connected
+  Conjectures.KaulReinigerGraphPacking.LeafPack
+  Conjectures.KaulReinigerGraphPacking.LeafBipartite
+  Conjectures.KaulReinigerGraphPacking.Leaf
+  Conjectures.KaulReinigerGraphPacking.LeafClass
+  Conjectures.KaulReinigerGraphPacking.LeafMain
+  Conjectures.KaulReinigerGraphPacking.Instances
+  Conjectures.KaulReinigerGraphPacking
   Conjectures.ErdosKleitmanMaximalUnions.Basic
   Conjectures.ErdosKleitmanMaximalUnions.Upper
   Conjectures.ErdosKleitmanMaximalUnions.Lower
