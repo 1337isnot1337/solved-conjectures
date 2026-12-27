@@ -34,7 +34,7 @@ The first term dominates for $`m\le k^{2/3}`$. The second dominates for $`m\ge k
 
 ## Scope and verification
 
-Both upper bounds hold for probability-valued rounding in Wasserstein distance $`W_1`$. They give linear extensions taking values in the closed convex hull of the data. The lower bounds apply to arbitrary extensions, even those allowed to leave that hull.
+For closed products, both upper bounds hold for probability-valued rounding in Wasserstein distance $`W_1`$. If any factor is nonclosed, first extend the Banach-valued data by continuity to the closure of the product and use probability measures on that closure. In both cases the resulting linear extensions take values in the closed convex hull of the data. The lower bounds apply to arbitrary extensions, even those allowed to leave that hull.
 
 These are partial results for [Naor's Question 16](https://arxiv.org/pdf/2112.11523v5#page=11). For arbitrary subsets of $`\mathbb R^d`$ the known range is still between the fourth and square roots of $`d`$. In both proofs the separate choices in the different factors use the product structure.
 
