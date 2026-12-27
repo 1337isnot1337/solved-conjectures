@@ -12,7 +12,7 @@ Then $`\alpha>2`$ is Pisot. There is a sequence $`\varepsilon_i\in\{0,1\}`$ such
 ```
 the powers $`(\xi\alpha^n)_{n\ge1}`$ are uniformly distributed modulo one.
 
-This would disprove [Bugeaud, Problem 10.61, p. 222](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240), attributed there to [Mendès France](https://doi.org/10.1007/BF02786669). An [earlier public announcement](https://github.com/ltlittlekk/goldbach-book-10-61-evidence/tree/01baf67f97d6fab96a307727235969e17954a547) records a candidate refutation with private manuscripts. We have not seen those arguments and make no priority claim.
+This would disprove [Bugeaud, Problem 10.61, p. 222](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240), attributed there to [Mendès France](https://doi.org/10.1007/BF02786669). The [quadratic manuscripts](https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/2e2f71b229980e3a561afce926bfb8ff20dd172d/manuscripts/README.md) released after this draft match the [earlier digest announcement](https://github.com/ltlittlekk/goldbach-book-10-61-evidence/blob/01baf67f97d6fab96a307727235969e17954a547/EVIDENCE-v1.json). Our cubic argument was developed independently. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/mendes-france-pisot-cantor/SOURCES.md) records the chronology. We make no priority claim.
 
 ## The construction and its inputs
 
