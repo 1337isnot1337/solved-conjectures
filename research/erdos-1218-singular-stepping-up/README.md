@@ -62,9 +62,10 @@ Open. A literature check finds no resolution. The problem is EHR 1965 Problem 2,
 
 [`tree-colourings.md`](tree-colourings.md) contains the structural results of this package. It reduces tree-type stepping-up colourings to colourings of comparable node pairs (Lemmas 1–2). It shows that a colour-0 set of size $`\kappa`$ either has a tooth of size $`\kappa`$ or is a null comb (Lemma 4). Lemma 5 proves that bounded 0-neighbourhoods are impossible. For height-type colourings, Proposition 7 gives an exact sufficient condition for failure in terms of running 0-neighbourhoods, which can always be extended at successor stages (Lemma 6). §6 (Proposition 8) reduces the problem to a pair colouring of $`\kappa`$. It suffices to find $`g:[\kappa]^2\to\omega`$ with triangle-free non-zero colours in which every countably infinite null set has fewer than $`\kappa`$ null one-point extensions. That condition cannot hold. [Svyable's obstruction](https://github.com/Svyable/erdos-1218-palomar/blob/0e03db99fae26edbc1416eb0817199b9fd20e66f/research/ROUTE-ELIMINATION.md) rules it out, even with a larger prescribed size below $`\kappa`$. §5 relates all this to EHR's Theorem 14 and Corollary 8: #1218 amounts to reducing Theorem 14's $`\aleph_\omega`$ colours to $`\aleph_0`$, or removing Corollary 8's extra colour.
 
-Two later notes narrow the search for a colouring. Neither settles the problem.
+Three later notes narrow the search for a colouring. None settles the problem.
 
 - [`PATTERNS.md`](PATTERNS.md) shows that one set of order type $`\kappa+1`$ avoids countably many pair-transitivity and triangle-free upper-link tests at once. It also finds ordered forests that every witness must contain in one positive colour.
 - [`SPARSE.md`](SPARSE.md) shows that no witness on $`\kappa^+`$ binary strings of length $`\kappa`$ can have its values on lexicographically monotone triples determined by the two common prefixes and the direction. This covers every subset of the cube of size $`\kappa^+`$.
+- [`LOCAL.md`](LOCAL.md) extends this to values that also depend on each string up to a level fixed by the node where it splits off. The level may be any function of the node.
 
-A witness must therefore read more about the three vertices than their two common prefixes.
+A witness must therefore read some string beyond every level determined by the node where that string leaves the others. The first open case is a value that uses the single string at the level of the later common prefix, either one bit there or the whole initial segment.
