@@ -2,18 +2,18 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026
 
-**Research candidate.** The target of the finite check is
+**Theorem.** For the shifted lonely runner problem,
 $$
- \liminf_{n\to\infty} E_n/n > 1/87.95.
+ \liminf_{n\to\infty} E_n/n > 1/87.94423.
 $$
-The numerical conclusion is pending replay and independent review. This concerns distinct positive integer speeds with arbitrary starting phases. It does not settle the remaining small sizes in [Zhang’s Question 8.5](https://arxiv.org/pdf/2608.13599v3#page=18) or the ordinary lonely runner conjecture.
+We allow distinct positive integer speeds with arbitrary starting phases. The bound leaves open the remaining small sizes in [Zhang’s Question 8.5](https://arxiv.org/pdf/2608.13599v3#page=18) and the ordinary lonely runner conjecture.
 
 Write $\|z\|$ for distance to the nearest integer and put
 $$
  \inf_{v,s}\max_{t\in\mathbb R}\min_{1\le i\le n}\|v_i t+s_i\|
       = 1/(n+1+E_n).
 $$
-[David H. Silver’s manuscript of 26 December](https://github.com/silverdavi/lonely-runner/blob/45499b244b281e753f162a4f0f89c1e3dabaf585/paper/lonely-runner-shifted-beyond-1-88.tex) gives a limiting lower bound of $1/87.95392$. We use his local templates, ordinary recursion and helper weights. We change the ordinary moves by restoring deleted speeds and use three nested finite packing calculations. The restriction to the old ordinary moves in his model ceiling matters. Our calculation uses the [fourteen pinned data tables](https://github.com/silverdavi/lonely-runner/tree/45499b244b281e753f162a4f0f89c1e3dabaf585/repro/shifted_88) and no numerical density, packing output or optimality assertion from that paper.
+[David H. Silver’s manuscript of 26 December](https://github.com/silverdavi/lonely-runner/blob/45499b244b281e753f162a4f0f89c1e3dabaf585/paper/lonely-runner-shifted-beyond-1-88.tex) gives a limiting lower bound of $1/87.95392$. We use his local templates, ordinary recursion and helper weights. We change the ordinary moves by restoring deleted speeds and use three nested finite packing calculations. Silver’s upper bound on the attainable saving for his fixed ordinary schedule and 68 full-label rules gives a reciprocal of at least $87.94972512$ at his truncation $M=450{,}000$. The added ordinary moves put this construction outside that model. Our calculation uses the [fourteen pinned data tables](https://github.com/silverdavi/lonely-runner/tree/45499b244b281e753f162a4f0f89c1e3dabaf585/repro/shifted_88) and no numerical density, packing output or optimality assertion from that paper.
 
 ## A patch and its domain
 
@@ -92,8 +92,12 @@ $$
  A=A_0+\frac8{35}\sum_P
  \left(\prod_{p\in P}(1-1/p)\right)(I_P-R_P).
 $$
-Indeed the coefficient counts admissible roots by periodicity. Boundary errors are bounded independently of $N$ since the construction uses a fixed finite list of cutoffs. The explicit [rational checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/shifted-lonely-runner/check_layers.py) tests $1/A-1<87.95$.
+Indeed the coefficient counts admissible roots by periodicity. Boundary errors are bounded independently of $N$ since the construction uses a fixed finite list of cutoffs. The explicit [rational checker](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/shifted-lonely-runner/check_layers.py) gives
+$$
+ \left\lfloor10^{12}(1/A-1)\right\rfloor=87{,}944{,}227{,}809{,}130.
+$$
+Thus $1/A-1<87.944227809131<87.94423$. See the [calculation and review notes](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/shifted-lonely-runner/LAYERS-REVIEW.md).
 
 Finally, for $0<s<A/(1-A)$, set $h=\lfloor sn\rfloor$ and $N=n+h$. Since $h/N\le s/(1+s)<A$, for sufficiently large $n$ we save at least $h$ speeds. Add unused distinct positive integer speeds if needed to reach $n$. Coverage at radius $1/(N+1)$ gives $E_n\ge h$, so the limiting lower bound follows by letting $s$ approach $A/(1-A)$.
 
-The argument is a written proof with finite arithmetic to replay. No formal verification or external review is claimed.
+This is a written proof with an exact finite computation. It has had two internal readings. No formal verification or external review is claimed.

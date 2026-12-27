@@ -373,7 +373,7 @@ def main(root):
     reciprocal = 1/density - 1
     print("reciprocal x 10^12 floor", int(reciprocal * 10**12))
     print("density SHA-256", sha256(str(density).encode("ascii")).hexdigest())
-    check(reciprocal < Q("87.95"), "target")
+    check(reciprocal < Q("87.94423"), "target")
     print("PASS")
 
 
