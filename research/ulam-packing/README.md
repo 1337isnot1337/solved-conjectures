@@ -68,6 +68,28 @@ six planes tangent at the oblique contacts of hexagonal close packing.
    independence of every three fields and raises the necessary proportion
    of dependent components to five eighths. Relations involving four or
    more directions remain possible.
+4. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/FOUR.md>
+   rules out many patterns of dependence. In a positive fraction of
+   components, at least three distinct quadruples must be dependent.
+   For every split of the six labels into two triples, one of those
+   quadruples must contain an entire side of the split.
+5. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/AVERAGES.md>
+   proves weak continuity of a trilinear rotation average. It shows
+   that the frequencies entering four-term relations come from
+   countable lists depending only on the individual directions.
+6. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/RIGIDITY.md>
+   classifies these relations. A single vector from a fixed countable
+   set in three-space must give all four frequencies by orthogonal
+   projection followed by multiplication by the coefficients of the
+   primitive relation between the four directions. The proof extends
+   measurable functional equations on positive-measure sets of
+   rotations to countably many analytic solutions on the whole group.
+7. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/ulam-packing/PHASES.md>
+   separates the common frequencies from the remaining randomness.
+   Once their phases at all six contacts are fixed, the fields in any
+   quadruple are conditionally independent. The last section gives
+   a necessary inequality on a compact abelian group. Whether that
+   inequality can hold at the required gradient energy remains open.
 
 ## A uniform result for rounded bodies
 
@@ -154,3 +176,27 @@ including the conditional laws, enumeration of frequencies and atoms,
 and the stronger proportion. These reviews found no mathematical
 blocker. The incidence proof now makes truncation outside the retained
 set explicit. The reviews cover the written arguments only.
+
+The reviewer of the limit argument also checked the balanced cut
+argument at SHA-256
+`6d8b0f0e3328e9a9880b558d3c5f150e225f90b82cd7161046c7a28ff7db975d`,
+including the simultaneous contact inequalities, the equality case
+and the uniform gap by compactness. The reviewer of the frequency
+bound checked the trilinear estimate at SHA-256
+`ce76aaaeee8756d1e6cc7b9e3bc638879f2c50fabceb1ddd4e65f3561601823b`,
+including the angular estimate, scale decomposition and projection of
+frequency atoms. The reviewer of the incidence lemma checked the
+general extension and classification at SHA-256
+`ee12d0d113001486e18c32c8aeaf968fd02a25636e74ff5d0580a5983f2dcc39`,
+including stability under small losses, the representation and the
+harmonic calculation. Each of these internal mathematical reviews
+accepted preceding results where cited and reported no blocker.
+Later changes to the drafts are review status and formula formatting.
+
+The reviewer of the limit argument checked the conditional phase
+result at SHA-256
+`fb90c36bd952c0788339178a4a81bfedde6ed79ad7d36bf264db50f66b45925d`,
+assuming the four stated inputs. This check covered the additional
+frequency terms, the testing by products of eigenfunctions including
+outside phases and the final conditional bound. It found no mathematical
+blocker. The subsequent edits to the draft are editorial.

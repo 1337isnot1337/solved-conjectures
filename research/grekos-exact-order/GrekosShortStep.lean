@@ -21,7 +21,7 @@ variable {H : Type*} [AddCommGroup H] [DecidableEq H] {m n b k K : ℕ}
 omit [DecidableEq Λ] in
 /-- Choose one representation per row. It omits at least one of the
 row's own distinct marks, since the value lies outside m times the pool. -/
-private theorem table (x : Fin m → Fin n → H) (mem : ∀ i a, x i a ∈ pool)
+theorem row_table (x : Fin m → Fin n → H) (mem : ∀ i a, x i a ∈ pool)
     {v : Λ → H} (act : Filled A pool x v K) :
     ∃ (z : H) (U : Finset (Row Λ m n)) (r : Row Λ m n → Multiset H),
       Fintype.card (Row Λ m n) ≤ K * U.card ∧
@@ -49,7 +49,8 @@ private theorem table (x : Fin m → Fin n → H) (mem : ∀ i a, x i a ∈ pool
   exact mem i _
 
 omit [DecidableEq H] in
-private theorem replace_total (x : Fin m → Fin n → H) (t : Fin m → Fin n)
+/-- Compare tuple sums before and after changing a single option. -/
+theorem replace_total (x : Fin m → Fin n → H) (t : Fin m → Fin n)
     (i : Fin m) (b : Fin n) :
     total x (Function.update t i b) + x i (t i) = total x t + x i b := by
   unfold total
@@ -159,7 +160,7 @@ theorem early [Nonempty Λ] (hm : 2 ≤ m) (hb : 0 < b) (hk : 0 < K)
     (x : Fin m → Fin n → H) (mem : ∀ i a, x i a ∈ pool) (inj : ∀ i, Function.Injective (x i))
     {v : Λ → H} (act : Filled A pool x v K) (u : Λ → H) (hu : ∀ w, u w ∈ A) :
     Filled A pool x (fun w => v w + u w) (16*b^2*K^2) ∨ Short A pool m n b (shortCost m K) := by
-  obtain ⟨z,U,r,size,distinct,rep,own⟩ := table x mem act
+  obtain ⟨z,U,r,size,distinct,rep,own⟩ := row_table x mem act
   let F (t : Row Λ m n) := (r t).toFinset
   have small t (ht : t ∈ U) : (F t).card ≤ m :=
     (Multiset.toFinset_card_le _).trans (rep t ht).1.le
@@ -201,7 +202,7 @@ theorem advance (hm : 2 ≤ m) (hk : 0 < K) (hn : 2*(m+1)*m*K ≤ n)
     (x : Fin m → Fin n → H) (mem : ∀ i a, x i a ∈ pool) (inj : ∀ i, Function.Injective (x i))
     {v : Λ → H} (act : Filled A pool x v K) (u : Λ → H) (hu : ∀ w, u w ∈ A) :
     Filled A pool x (fun w => v w + u w) (4*m^2*K^2) := by
-  obtain ⟨z,U,r,size,distinct,rep,own⟩ := table x mem act
+  obtain ⟨z,U,r,size,distinct,rep,own⟩ := row_table x mem act
   let F (t : Row Λ m n) := (r t).toFinset
   have small t (ht : t ∈ U) : (F t).card ≤ m :=
     (Multiset.toFinset_card_le _).trans (rep t ht).1.le
