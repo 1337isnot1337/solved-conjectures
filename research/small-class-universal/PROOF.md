@@ -14,7 +14,7 @@ So the answer is **no**. An exponential bound is also the best possible conditio
 
 **Corollary.** Let $`f`$ be nondecreasing with $`f(r)\ge2^r`$. Every class of graphs of maximum degree at most 3 with $`\beta(r)\le f(r)`$ for all large $`r`$ has a host of finite maximum degree if and only if $`f(r)\le C^r`$ for some $`C`$ and all $`r\ge1`$.
 
-*Two conventions.* Counting balls without their roots changes nothing. A ball of radius $`r`$ in a graph of maximum degree 3 has at most $`3\cdot2^r`$ vertices, so the two counts differ by at most this factor, and the unrooted count is the smaller one. If "exponential" were meant in terms of the number of vertices of a ball, the bound would be $`\exp(O(2^r))`$. Theorem 2 shows that the answer to that version is yes.
+*Two conventions.* Counting balls without their roots changes nothing. A ball of radius $`r`$ in a graph of maximum degree 3 has at most $`3\cdot2^r`$ vertices, so the two counts differ by at most this factor, and the unrooted count is the smaller one. If one asked instead for a bound of the form $`\exp(O(2^r))`$, which is exponential in the largest possible size of a ball, the answer would be yes by Theorem 2.
 
 ## 1. Exponentially many balls: proof of Theorem 1
 
@@ -87,7 +87,7 @@ Choose $`a,b,x,y`$ by a fixed rule. The matching $`F`$ can be recovered from $`F
 
 for large $`h`$. ∎
 
-**Lemma 4.** Let $`D\ge1`$. For all large $`h`$, with $`M=(D+1)^{2h}`$, there are $`F_1,\dots,F_M\in\mathcal F_h`$ such that no graph with at most $`M`$ vertices and maximum degree at most $`D`$ contains all the graphs $`T_h+F_1,\dots,T_h+F_M`$.
+**Lemma 4.** Let $`D\ge1`$ be an integer. For all large $`h`$, with $`M=(D+1)^{2h}`$, there are $`F_1,\dots,F_M\in\mathcal F_h`$ such that no graph with at most $`M`$ vertices and maximum degree at most $`D`$ contains all the graphs $`T_h+F_1,\dots,T_h+F_M`$.
 
 *Proof.* Let $`Q`$ be a graph on $`\{1,\dots,M\}`$ of maximum degree at most $`D`$. We bound the number of $`F\in\mathcal F_h`$ for which $`Q`$ contains $`T_h+F`$. An embedding of $`T_h`$ in $`Q`$ is determined by the image of the root and, for every other vertex, a neighbour of the image of its parent. So there are at most $`MD^{2n-2}`$ of them. Given the embedding of $`T_h`$, the partner of a leaf $`\ell`$ is mapped to a neighbour of the image of $`\ell`$, and it is determined by this neighbour. So at most $`D^n`$ matchings $`F`$ fit. In total at most $`MD^{3n}`$ matchings are possible.
 
@@ -144,6 +144,10 @@ since $`5h_I=20(r_I+1)\le40r_I`$. On the other hand $`f(r)\ge2^r`$, and $`f(r)\g
 ## Remarks
 
 **Relation to earlier work.** [Lehner, Theorem 1.2](https://arxiv.org/pdf/2205.12824#page=2) proved that the class of all graphs of maximum degree 3 has no host of finite maximum degree. He counts the subgraphs of a single ball of the host. That count cannot exclude a class with at most $`c^{2^r}`$ balls. Lemma 4 takes a union bound over all possible balls of the host instead. Union bounds over all hosts also appear in the finite theory of adjacency labels, for example in [Hatami and Hatami](https://arxiv.org/abs/2111.13198). [Bonnet, Duron, Sylvester, Zamaraev and Zhukovskii](https://arxiv.org/abs/2307.11225) found for every $`s`$ a monotone class with at most $`c^n`$ graphs on $`n`$ vertices, where $`c`$ depends on $`s`$, that has no universal graphs of order $`n^s`$. Those hosts are finite and their degrees are not bounded.
+
+**Several hosts and weaker maps.** The proof of Theorem 2 gives more. If $`H_1,H_2,\dots`$ are countable graphs, each of finite maximum degree, then some $`G_x`$ is contained in none of them. To see this, cover $`X`$ by the closed sets $`S_l(v)`$ of those $`x`$ for which an embedding of $`G_x`$ in $`H_l`$ sends $`p_1`$ to $`v`$. There are again countably many sets, and the rest of the proof uses a single $`H_l`$.
+
+[Petrunin, Theorem 15](https://arxiv.org/pdf/2402.16195v2#page=8) extended Lehner's theorem to maps between vertex sets that, for some constant $`K`$, take each value at most $`K`$ times and send adjacent vertices to vertices at distance at most $`K`$. Theorem 2 also holds for these maps, even if $`K`$ may depend on the member of $`\mathcal G`$. Let $`H^{(K)}`$ be the graph on $`V(H)\times\{1,\dots,K\}`$ in which distinct vertices $`(h,a)`$ and $`(h',a')`$ are adjacent when $`h`$ and $`h'`$ are at distance at most $`K`$. If $`G`$ has such a map to $`H`$, then $`H^{(K)}`$ contains $`G`$. If $`H`$ has finite maximum degree, so does $`H^{(K)}`$. Apply the previous paragraph to $`H^{(1)},H^{(2)},\dots`$.
 
 **The bound is sufficient, not necessary.** Trees of maximum degree 3 have more than exponentially many balls of radius $`r`$, but the 3-regular tree is a host for all of them. [Shalunov](https://github.com/shalunov/math/blob/dcef74e6c6023c21e3714eb97601885e48733bd0/invariants-and-universality/Source/planar-bounded-hosts.tex) constructed hosts for planar graphs of bounded degree.
 
