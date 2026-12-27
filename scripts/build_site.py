@@ -422,6 +422,8 @@ STATUS_LABEL_SLUGS = {
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Alon and coauthors on interleaving points on convex curves": "interleaving-convex-curves",
     "Lehner’s problem on universal graphs for classes with few balls": "small-class-universal",
+    "Li–Liao–Ruan on weakly disjoint operators": "weakly-disjoint-operators",
+    "Li–Liao on mixing perturbations of the identity by weighted shifts": "mixing-shift-perturbations",
     "Gutev’s question on weak selections": "weak-selections-metrizable",
     "Banerjee–Bringmann–Keith’s q-product positivity conjectures": "bbk-q-product-monotonicity",
     "Distel and coauthors on treewidth-two blowups of minor-closed classes": "apex-forest-blowups",

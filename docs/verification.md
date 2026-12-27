@@ -116,6 +116,14 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
+## Li–Liao–Ruan on weakly disjoint operators
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/PROOF.md) is written and uses no computation. It cites Ansari’s theorem on powers of hypercyclic operators and a criterion for weak mixing. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/REVIEW.md) gives the reviewed version and the points checked, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/SOURCES.md) describe the search for earlier work.
+
+## Li–Liao on mixing perturbations of the identity by weighted shifts
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/REVIEW.md) gives the reviewed version and the points checked, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/SOURCES.md) describe the search for earlier work.
+
 ## Gutev’s question on weak selections
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
