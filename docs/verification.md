@@ -8,6 +8,10 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Alexander coefficients for alternating links
+
+The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) use directed trees and mixed volumes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/REVIEW.md) lists the inputs and prior bounds. The five Python entry points enumerate winding-level counts, complementary trees, vector bases and marked contractions, and compare the split vertex determinants with the original tree sums. The examples use exact arithmetic. No theorem depends on exhaustion.
+
 ## Pythagorean averages in multiplicative actions
 
 For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.

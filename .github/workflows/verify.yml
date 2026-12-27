@@ -1269,6 +1269,14 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check Alexander coefficient bounds for alternating links
+        if: ${{ !contains(steps.scope.outputs.skip, ',v590,') }}
+        run: |
+          python3 -I -B results/fox-trapezoidal/check_levels.py
+          python3 -I -B results/fox-trapezoidal/check_first.py
+          python3 -I -B results/fox-trapezoidal/check_quotas.py
+          python3 -I -B results/fox-trapezoidal/check_split.py
+          python3 -I -B results/fox-trapezoidal/check_pairs.py
       - name: Check self-avoiding walk gluing, grid marks and finite bridge polynomials
         if: ${{ !contains(steps.scope.outputs.skip, ',v517,') }}
         run: python3 -I -B results/square-lattice-saw/check.py

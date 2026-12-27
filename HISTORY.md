@@ -16,6 +16,10 @@ The [classification](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 The [cover congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) answers Conjecture 1 of [Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26). The number of transversals modulo four determines the parity of the number of covers of size one more than the order, both with and without the minimality condition. Two independent readers [checked the proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md). The existence of [near-transversals](https://github.com/1337isnot1337/solved-conjectures/issues/2443) in all orders remains open.
 
+## 27 December 2026 — Log-concavity for two classes of alternating diagrams
+
+The [Alexander coefficient bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/README.md) give Stoimenow’s inequalities for split vertices and for trees of directed cycles coupled at two marks. A separate [power-concavity estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-trapezoidal/QUOTAS.md) applies to the first layer of Boninger’s polynomial in all connected alternating diagrams. [Fox’s question](https://github.com/1337isnot1337/solved-conjectures/issues/3039) remains open in general.
+
 ## 27 December 2026 — Lean proof of the coloring moment result
 
 A new Lean module proves the [exact moment matching theorem for colorable graphs](results/kvwx-colorability/FORMALIZATION.md).
