@@ -272,4 +272,4 @@ almost everywhere. The right side is closed in distributions since Lipschitz pul
 
 ## Scope
 
-The proof uses the fact that over almost all of the good region there is one actual preimage. The cancellation argument at a fold needs two equal entries, and works without orientations. It does not make a collection of fractional sheets into a single sheet. The neighborhood and the smooth reference geometry in (1) are essential to the estimates given here. This is a written research candidate, without a Lean verification.
+The proof uses the fact that over almost all of the good region there is one actual preimage. The cancellation argument at a fold needs two equal entries, and works without orientations. It does not make a collection of fractional sheets into a single sheet. The neighborhood and the smooth reference geometry in (1) are essential to the estimates given here. Two other OpenAI Codex sessions independently checked the proof. The check is recorded at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/REVIEW.md>. There is no Lean verification.

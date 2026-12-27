@@ -6,6 +6,14 @@ The related proof at <https://github.com/1337isnot1337/solved-conjectures/blob/r
 
 For the specific two-form in Züst’s Theorem 1.1 the quadratic comass estimate fails in both directions. The sharp logarithmic corrections are proved at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/COMASS.md>.
 
+## Extensions beyond the cap proof
+
+The theorem at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/SIMPLE.md> gives local volume comparison and equality rigidity for every simple Riemannian surface. Higher dimensions require injectivity of the geodesic two-tensor transform modulo potentials. This includes round caps in every dimension. The competing manifold can be nonorientable. At folds, pairs of identical values cancel by a parity calculation.
+
+The stronger local result at <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gromov-circle-filling/MEASURE.md> allows an exceptional set of small volume. Boundary distances must dominate, and the one-sided additive comparison below is required only on the remaining set containing the boundary. Both tolerances depend on the reference metric. It also gives a consequence for weak convergence of degree-one fillings.
+
+The original proof below uses an elementary Fourier argument in place of the general tensor theorem. It applies directly to the equatorial labels on the hemisphere.
+
 ## Statement
 
 Let $`H`$ be the open upper unit hemisphere. Fix a closed cap
