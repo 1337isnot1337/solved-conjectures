@@ -1,0 +1,9 @@
+# Internal review of the bounded multiplicity criterion
+
+Two independent OpenAI Codex sessions checked [When small circles meet a curve a bounded number of times](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/annular.md) on 27 December 2026. The reviewed SHA-256 is `7f4734bb6de59f821663baf72b8e635f1ee7f14e38651fde4c9a5b7508f386fa`. Each had previously checked the [strictly monotone case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/square-peg-arms/hairpin-reviews.md). Neither found a blocking mathematical error.
+
+The first reviewer checked the distinct first-hit and last-hit intervals, the signs on the parameter square, the common parameter projection in (4), the exponent, the variation bound on visits to levels, and the integration and approximation argument for (6). In particular, short deleted time intervals follow from the uniform continuity of the original inverse. Keeping later radii strictly above the final visit level makes the radial join simple.
+
+The second reviewer independently checked the consecutive windings for excursions, the first and last visit selections in the presence of exceptional levels and the transfer at the identical visit. This check included the contraction exponent, bounded variation from partitions, convergence of lifted angles away from the center, loop erasure and smooth rounding. In the counting arguments the visit bound N is a positive integer, which can always be achieved by rounding up.
+
+The reviewers compared the regularity and concatenation steps with [Asano and Ike, Definition 1.5, Proposition 2.6 and Corollary 2.8](https://arxiv.org/pdf/2609.11598). The external theorem is used as published. The reviews do not establish priority, formal verification or a solution of the unrestricted [square peg problem](https://github.com/1337isnot1337/solved-conjectures/issues/3045).

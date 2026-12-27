@@ -1,0 +1,63 @@
+{
+  "name": "Sharpness of the logarithmic divergence condition for random power series",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis",
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDvoretzkyErdosSeries.explicit_majorant",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDvoretzkyErdosSeries",
+      "title": "Signed sums and sets with a prescribed sum",
+      "file": "Definitions/Def_Prove2MeDvoretzkyErdosSeries.lean",
+      "natural_language_statement": "Write E(k) for the sum of the squared moduli through index k, starting at zero. The logarithmic condition requires E(k) = o(log(1/|a(k)|)) along nonzero coefficients. Signs are independent and fair. Each level set consists of the points on the unit circle where the ordinary partial sums in the specified order converge to the given value.\n\nP. Erdős, the 1964 formulation of the question raised by A. Dvoretzky and P. Erdős in 1959, <https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/REVIEW.md>\n\nThe earlier question appears in the 1959 paper of Dvoretzky and Erdős at <https://static.renyi.hu/~p_erdos/1959-04.pdf#page=4>. The separate 1961 question is treated by Michelen and Sawhney at <https://arxiv.org/pdf/2509.02729#page=1>.",
+      "source": "OpenAI Codex and Cinna Davis, Sharpness of the logarithmic divergence condition for random power series, https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/PROOF.md (problem source, P. Erdős, the 1964 formulation of the question raised by A. Dvoretzky and P. Erdős in 1959, https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3)",
+      "tags": [
+        "random-series",
+        "harmonic-analysis",
+        "hausdorff-dimension"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e64ce3aef411c42ab6e1a55d32f5d31bda7ad216e8dcda832b06c10e0e698a69"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDvoretzkyErdosSeries.explicit_majorant",
+      "title": "Sharpness of the logarithmic divergence condition for random power series",
+      "file": "missions/dvoretzky-erdos-random-power-series/goal.lean",
+      "natural_language_statement": "Suppose c(k) is positive, nonincreasing and tends to zero, and satisfies the logarithmic condition. The sequence m(k) = √(c(k)² + 1/((k+1) log(k+2))) strictly dominates c, strictly decreases to zero and has divergent square sum. Almost surely for every complex target, in every open ball centred on the circle the level set for the signed power series with coefficients m(k) and exponents k+1 has Hausdorff dimension one. When c has divergent square sum this also holds for c with the very same signs.\n\nP. Erdős, the 1964 formulation of the question raised by A. Dvoretzky and P. Erdős in 1959, <https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/REVIEW.md>\n\nThe earlier question appears in the 1959 paper of Dvoretzky and Erdős at <https://static.renyi.hu/~p_erdos/1959-04.pdf#page=4>. The separate 1961 question is treated by Michelen and Sawhney at <https://arxiv.org/pdf/2509.02729#page=1>.",
+      "source": "OpenAI Codex and Cinna Davis, Sharpness of the logarithmic divergence condition for random power series, https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/PROOF.md (problem source, P. Erdős, the 1964 formulation of the question raised by A. Dvoretzky and P. Erdős in 1959, https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3)",
+      "tags": [
+        "random-series",
+        "harmonic-analysis",
+        "hausdorff-dimension"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2ecb97e0ac549731a95ad6279fe97134b94f320659eb5a3f252ab5e7d8a7f40d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDvoretzkyErdosSeries.distinct_integer_frequencies",
+      "title": "Prescribed sums for arbitrary ordered distinct integer frequencies",
+      "file": "missions/dvoretzky-erdos-random-power-series/random-fourier-series-full-dimensional-fibers.lean",
+      "natural_language_statement": "For every injective integer frequency sequence and every complex coefficient sequence tending to zero with divergent square sum and the logarithmic condition along nonzero terms, almost surely all complex targets have level sets of Hausdorff dimension one in every open ball centred on the unit circle. Both positive and negative frequencies are allowed, in the order given.\n\nP. Erdős, the 1964 formulation of the question raised by A. Dvoretzky and P. Erdős in 1959, <https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/PROOF.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/REVIEW.md>\n\nThe earlier question appears in the 1959 paper of Dvoretzky and Erdős at <https://static.renyi.hu/~p_erdos/1959-04.pdf#page=4>. The separate 1961 question is treated by Michelen and Sawhney at <https://arxiv.org/pdf/2509.02729#page=1>.",
+      "source": "OpenAI Codex and Cinna Davis, Sharpness of the logarithmic divergence condition for random power series, https://github.com/1337isnot1337/solved-conjectures/blob/f7919a682cac4dbf73a0066c1e7c8ee01d5f5f6c/research/erdos-random-series-convergence/PROOF.md (problem source, P. Erdős, the 1964 formulation of the question raised by A. Dvoretzky and P. Erdős in 1959, https://static.renyi.hu/~p_erdos/1964-15.pdf#page=3)",
+      "tags": [
+        "random-series",
+        "harmonic-analysis",
+        "hausdorff-dimension"
+      ],
+      "readback": "random-fourier-series-full-dimensional-fibers-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "bd0043dd91268dec602fc2689e5fc3d40823c7543eeaadfc2ba44395c5b9348f"
+    }
+  ],
+  "additional_goals": [
+    "Prove2MeDvoretzkyErdosSeries.distinct_integer_frequencies"
+  ]
+}

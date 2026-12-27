@@ -1,0 +1,43 @@
+{
+  "name": "An integral test for exact visit counts at the local time boundary",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosReveszOccupation.exact_visit_count_integral_test",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosReveszOccupation",
+      "title": "Site multiplicities, singly crossed edges and upper boundary profiles",
+      "file": "Definitions/Def_Prove2MeErdosReveszOccupation.lean",
+      "natural_language_statement": "Start a simple symmetric walk at zero on the integers. Count visits at times 0 through n. Write fₖ(n) for the number of sites with exactly k visits and b for the number of undirected edges crossed exactly once by time n. Use natural logarithms. A boundary profile g is eventually nondecreasing and bounded above and below by positive multiples of log log t for large t. Write J(g) for the tail integral of g(t)^(3/2) exp(−g(t)/2) dt/t.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/BOUNDARY.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, An integral test for exact visit counts at the local time boundary, https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/BOUNDARY.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4)",
+      "tags": [
+        "random-walk",
+        "local-time",
+        "integral-test"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "adb235bfb9feb19444e90baa2382c654e3f0ad731b6eed341dad09b0f7acc13b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosReveszOccupation.exact_visit_count_integral_test",
+      "title": "An integral test for exact visit counts at the local time boundary",
+      "file": "missions/erdos-revesz-occupation-boundary/goal.lean",
+      "natural_language_statement": "Fix a boundary profile g, a real C ≥ 0 and a prescribed positive integer sequence r. Put h = √(n g(n)) and u = C√(n/g(n)). If J(g) diverges and eventually r(n) ≤ h + u, the counts f_{r(n)}(n) are almost surely unbounded on every tail. If J(g) converges and eventually r(n) ≥ h − u, the counts are almost surely eventually zero. If both inequalities hold eventually, almost surely the count vanishes infinitely often.\n\nP. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, <https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4>\n\nResult and scope, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md>\n\nWritten proof, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/BOUNDARY.md>\n\nSource comparison and review, <https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/REVIEW.md>",
+      "source": "OpenAI Codex and Cinna Davis, An integral test for exact visit counts at the local time boundary, https://github.com/1337isnot1337/solved-conjectures/blob/d4f6069d7751e0cfc81fbf44ae1e8260a159a473/research/erdos-revesz-occupation-counts/BOUNDARY.md (problem source, P. Erdős and P. Révész, Problems and Results on Random Walks, Question 13, pp. 62–63, https://users.renyi.hu/~p_erdos/1987-26.pdf#page=4)",
+      "tags": [
+        "random-walk",
+        "local-time",
+        "integral-test"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b37e16ee194d5d5a8e06a91c674a2ad8e3d8cfaf34ad0f5abb488fce135e036c"
+    }
+  ]
+}
