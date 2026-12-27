@@ -652,7 +652,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | Every graph with $`m`$ edges contains a union of vertex-disjoint bicliques with any prescribed number of edges up to $`\frac{\mathrm e}{2\sqrt2}\sqrt m\log m-\Theta(\sqrt m\log\log m)`$. The leading constant and deficit order are sharp. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/REVIEW.md) · [Lean scope](results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md) |
+| [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | Every graph with $`m`$ edges contains a union of vertex-disjoint bicliques with any prescribed number of edges up to $`\frac{\mathrm e}{2\sqrt2}\sqrt m\log m-\Theta(\sqrt m\log\log m)`$. The leading constant and deficit order are sharp. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/REVIEW.md) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md) |
 
 ## Which side of the partition remains a basis after an exchange?
 

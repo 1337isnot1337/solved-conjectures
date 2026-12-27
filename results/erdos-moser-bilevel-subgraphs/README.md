@@ -46,11 +46,13 @@ Erdős and Moser announced a lower bound of order $`\sqrt m\log m`$ on p. 132. T
 
 The upper order also follows immediately from the graph estimates of Block, Brânzei, Maji, Mehta, Mukherjee and Nguyen in *P₄-free Partition and Cover Numbers & Applications*, ITC 2021, pp. 16:13–16:14, <https://drops.dagstuhl.de/storage/00lipics/lipics-vol199-itc2021/LIPIcs.ITC.2021.16/LIPIcs.ITC.2021.16.pdf#page=13> and <https://drops.dagstuhl.de/storage/00lipics/lipics-vol199-itc2021/LIPIcs.ITC.2021.16/LIPIcs.ITC.2021.16.pdf#page=14>. The review gives both deductions for exactly $`m`$ edges.
 
-OpenAI Codex developed the packing argument and wrote the proof. Separate OpenAI Codex reviews checked the underlying arguments. Theorems 1 to 3 and the guarantees of the construction are [proved in Lean](FORMALIZATION.md); its running time is not. There is no external refereeing.
+OpenAI Codex developed the packing argument and wrote the proof. Separate OpenAI Codex reviews checked the underlying arguments. There is no external refereeing.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/REVIEW.md>
-**Lean status:** partial. Theorems 1 to 3 are [proved in Lean](FORMALIZATION.md). For Theorem 4 the construction and its guarantees are proved, without a running-time statement. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-moser-bilevel-subgraphs) is a statement with a proof placeholder.
+**Lean status:** partial. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) [formalized Theorems 1 to 3 and part of Theorem 4](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md) with Claude Sonnet 5.6. Lean checks the two packing procedures, their update counts and their guarantees. The final choice of a packing with the requested size is an existence proof. The polynomial running time remains a written argument.
+
+The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-moser-bilevel-subgraphs) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>

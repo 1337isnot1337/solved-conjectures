@@ -4627,7 +4627,7 @@ The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.l
 
 ## Erdős–Moser on bilevel subgraphs
 
-The Lean modules under [`ErdosMoserBilevelSubgraphs.lean`](../lean/Conjectures/ErdosMoserBilevelSubgraphs.lean) prove Theorems 1 to 3 and the guarantees of the Theorem 4 construction, and are part of the `scripts/verify_lean.sh` package gate. Running time is not covered. See the [formalization scope](../results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md).
+The [Lean modules](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosMoserBilevelSubgraphs.lean) prove Theorems 1 to 3 and the update counts and packing guarantees in Theorem 4. The package check runs `scripts/verify_lean.sh`. The final choice of size is existential. The running-time guarantee remains written. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md).
 
 ## The separable derangement limit
 

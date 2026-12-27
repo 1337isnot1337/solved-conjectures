@@ -6,7 +6,7 @@ Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectur
 
 ## 27 December 2026 — Lean proofs for Erdős–Moser bilevel subgraphs
 
-New Lean modules prove [the three structural theorems and the guarantees of the construction](results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md). Its running time is not formalized.
+Farzan Ahmed Hossain, with Claude Sonnet 5.6, [formalized the extremal bounds, stability, the density limit and the main packing guarantees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md). The final choice of size is existential, and the polynomial running time remains a written result.
 
 ## 27 December 2026 — Word-representability of de Bruijn graphs
 
