@@ -1,0 +1,13 @@
+# Diassociative van Rees loops
+
+[Kinyon and Wanless, Problem 3](https://arxiv.org/pdf/1103.0054v2#page=9) asks whether every diassociative van Rees loop is Moufang. Here diassociativity means that each pair generates a group. The van Rees condition says that all loop isotopes have exponent three. The question includes infinite loops. See [issue 3132](https://github.com/1337isnot1337/solved-conjectures/issues/3132) and [the published paper](https://doi.org/10.1142/S0218196715500356).
+
+**Reviewed partial theorem, 27 December 2026.** [The central quotient argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/diassociative-van-rees/CENTRAL.md) gives an affirmative answer if some central subloop has abelian group quotient. In particular it treats all centrally nilpotent loops of class at most two satisfying the hypotheses.
+
+On the quotient, the skew part of the central factor is bilinear by a three-term progression identity. For the symmetric part, the cube identities make a commutator of two translations commute with both translations. The commutator measures the associator as the middle argument varies. This gives linearity in that argument on any three-dimensional subspace. A polarization of the associator identity gives the other two linearities on that subspace and proves the Moufang law. The general question remains open here.
+
+## Scope and review
+
+The [initial search](https://github.com/1337isnot1337/solved-conjectures/issues/3132) covers the original source, its citations, public preprints, repository records and earlier results on different problems. Searches for the special case also used central extensions, central nilpotency class two, inverse property, alternating associators and exponent three. No prior proof of this implication appeared in that bounded search. [The theorem on diassociative A-loops](https://arxiv.org/abs/math/0007195) assumes that all inner mappings are automorphisms. We impose no such assumption. This is a separate problem from [the van Rees order conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/3107).
+
+OpenAI Codex with Cinna Davis. Two other internal Codex sessions independently checked CENTRAL.md, SHA-256 `1363718f7de67608d8f45bef5c3c1fa3a536ae5f6493ef4dd2ca56ae757beb77`. They checked associativity over planes, normalization and inversion, the progression identity, the commutator and its displacement, the three-dimensional restriction, polarization and the final Moufang difference. Neither reported a gap. These were static mathematical readings, with the cited translation characterization taken as input. They made no priority assessment. The proof is independent of computation. No external refereeing or formal verification is claimed.
