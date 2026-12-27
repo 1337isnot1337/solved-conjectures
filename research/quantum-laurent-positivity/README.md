@@ -54,6 +54,10 @@ The [hook-length comparison](https://github.com/1337isnot1337/solved-conjectures
 
 The [extension of the comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/hook-extension.md) gives an explicit cutoff, a bound after the first relation enters, and two reflections that reduce some larger pairs to smaller ones. The comparison can be inconclusive at small arrow counts.
 
+For [three pairs of vertex counts](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/small-hooks.md) the comparison works for every positive number of arrows. This raises the conditional bound for 1 and 6 to **total frozen degree 58**. A negative coefficient would need at least 49 in the width-one directions and at least 10 in the width-six directions.
+
+The [marked vertex proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/regular.md) removes the geometric assumptions from the large-arrow conclusion at fixed counts. It compares traces at all permutations to the dimension in the middle degrees. Its estimate does not supply the explicit cutoff in the preceding calculation.
+
 ## Ordered copies and a quadratic shift
 
 The [ordered projection](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/quantum-laurent-positivity/ordered-copies.md) allows different entries within a block of copies. Each compatibility integer stays unchanged. A quadratic shift of the Laurent coefficients concatenates quantum binomial strings of varying lengths. This transfers positivity from sufficiently large finite lifts provided the blocks incident to each mutation pass a sign test. The last section shows why choosing all arrows to decrease the copy number can fail.
@@ -85,6 +89,8 @@ OpenAI Codex derived these reductions for Cinna Davis's project. Independent Cod
 | Algebraic two-alphabet formula | Two readers checked the induction without the stack character, the slope filtration, normalizations and signs, assuming the cyclic exactness and grouping argument | `d022b7520e3bd1c1d82e190747779db3b1d2d39a0734d6919f008754e3288c53` |
 | Hook-length comparison | Two readers checked the block Vandermondes, the inclusive cut threshold, the hooks at the smallest sizes and the use of neighboring degrees, assuming the character and Lefschetz inputs | `e09f3d40102397c94043434cfa1001438bb175c7683eeedba38f24ad8a66ab11` |
 | Extension and reflection | Two readers checked the conjugation, parity, ten-block estimate and simplex bounds, assuming the preceding estimates and two-alphabet formula | `2061174e4d0d79b6654b98bc685fd339940f598d48cc622785ffe51af04778d3` |
+| Three small pairs | Independent hand check of the cost minima, coefficients, polynomial comparisons, reflections and degree 58. A separate exact integer calculation checked the listed small coefficients | `6944d8f3a07e27e85cc81e92d6ca1f56075c9087180eca4255fe649f6c3236cb` |
+| Marked vertex | Two readers checked the filtration, independent monomials, nonidentity traces, dimension ratio and low degrees, taking the algebraic formulas as inputs | `ad837466393e666b7fcdc0380a6fb460ddb18fe61f3abad4725a2df99cb59cd8` |
 
 The note on one further step received two typesetting corrections after review. They affect the less-than sign and two inline formulas in the paragraph on negative degrees.
 
