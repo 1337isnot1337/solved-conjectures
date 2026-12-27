@@ -16,8 +16,8 @@ The original paper already credits Máté with the conditional counterexample. T
 * [Sources, comparisons and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/SOURCES.md)
 * [Earlier reduction to colorings of vertex links](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/LOCAL-COLORINGS.md)
 
-The proposed Lean statement covers the transversal implication and awaits proof. Independent mathematical reviews checked both directions of the relative consistency argument.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-galvin-hajnal-strong-valency) is a statement with a proof placeholder. The result has a written proof only.
+The ZFC theorems and implications are [proved in Lean](FORMALIZATION.md); the consistency results are not. Independent mathematical reviews checked both directions of the relative consistency argument.
+**Lean status:** partial. The ZFC theorems and implications are [proved in Lean](FORMALIZATION.md), including the statement of the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-galvin-hajnal-strong-valency). No consistency or independence statement is formalized.
 
 <details>
 <summary>Citation</summary>

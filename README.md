@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 468 ranked results:** ✅ 273 verified · 🟡🟢 68 partial · ⬜ 127 none
+**Lean proofs of the 468 ranked results:** ✅ 273 verified · 🟡🟢 69 partial · ⬜ 126 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -237,7 +237,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **243.** [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | ⬜ | **452.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | ✅ |
 | **244.** [Lambie-Hanson and Soukup’s maximal triangle-free colourings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md) | ⬜ | **453.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
 | **245.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 | **454.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | ✅ |
-| **246.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | ⬜ | **455.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
+| **246.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | 🟡 | **455.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
 | **247.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 | **456.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | 🟡 |
 | **248.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | 🟡 | **457.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
 | **249.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | 🟡 | **458.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |

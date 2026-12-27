@@ -4645,6 +4645,10 @@ The Lean module [`NguyenSplitting.lean`](../lean/Conjectures/NguyenSplitting.lea
 
 The Lean module [`KVWXColorability.lean`](../lean/Conjectures/KVWXColorability.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kvwx-colorability/FORMALIZATION.md).
 
+## Erdős–Galvin–Hajnal’s strong-valency problem
+
+The Lean module [`ErdosGalvinHajnalStrongValency.lean`](../lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) proves the ZFC theorems and implications of the written account and is part of the `scripts/verify_lean.sh` package gate. It proves no consistency statement. See the [formalization scope](../results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
