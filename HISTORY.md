@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Commensurators of free pro-p groups of different ranks
+
+Claude and Cinna Davis answer [Question 8 of Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel](https://arxiv.org/pdf/2507.04120v3#page=54). For free pro-$`p`$ groups of ranks $`d,e\ge2`$, the commensurators are [isomorphic as abstract groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/README.md) exactly when $`(d-1)/(e-1)`$ is an integer power of $`p`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md) shows that every abstract isomorphism comes from an isomorphism between open subgroups. It follows that every automorphism of the commensurator is inner.
+
 ## 27 December 2026 — Universal graphs for classes with few balls
 
 Claude and Cinna Davis answer [Lehner’s Problem 35.3](https://dimag.ibs.re.kr/home/cook/wp-content/uploads/sites/14/2026/09/Open_Problems_Matrix_IBS_2023-tinyupdate2026.pdf#page=26) from the MATRIX–IBS workshop list. Every class of locally finite graphs with at most exponentially many balls of radius $`r`$ [has a countable universal graph of finite maximum degree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) also shows that no weaker bound on the number of balls is enough, even for graphs of maximum degree 3.
