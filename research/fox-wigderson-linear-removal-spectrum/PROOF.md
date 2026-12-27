@@ -12,6 +12,10 @@ Gishboliner, Jin and Sudakov ([Theorem 1.3](https://arxiv.org/pdf/2301.13789#pag
 
 Each $`H_i`$ has a critical edge, that is, an edge whose deletion lowers the chromatic number.
 
+Gishboliner, Jin and Sudakov also ask ([Section 6](https://arxiv.org/pdf/2301.13789#page=12)) whether $`\delta_{\text{poly-rem}}`$ and $`\delta_{\text{lin-rem}}`$ are monotone, “in the sense that they do not increase when passing to a subgraph”. For $`\delta_{\text{lin-rem}}`$ the answer is no.
+
+**Theorem 9.** For every $`r\ge4`$ there are $`r`$-chromatic graphs $`H'\subset H`$ with $`\delta_{\text{lin-rem}}(H')>\lambda_r\ge\delta_{\text{lin-rem}}(H)`$.
+
 ## Definitions and results used
 
 Graphs are finite and simple. Copies of a graph are labelled and need not be induced. $`A\to B`$ means that there is a homomorphism from $`A`$ to $`B`$. $`A\vee B`$ is the join. $`A[s]`$ is the blow-up in which every vertex becomes an independent set of size $`s`$. In the product $`A\times K_3`$ the vertices are the pairs $`(v,c)`$ with $`v\in V(A)`$ and $`c\in\{1,2,3\}`$, and $`(v,c)\sim(v',c')`$ if $`v\sim v'`$ and $`c\ne c'`$.
@@ -161,9 +165,15 @@ By Proposition 6, $`\delta_{\text{lin-rem}}(H_i)>\lambda_r`$ for every $`i\ge2`$
 
 So $`\delta_{\text{lin-rem}}(H_i)\to\lambda_r`$, and no term is equal to $`\lambda_r`$. Hence infinitely many different values occur. $`\square`$
 
+## 6. Proof of Theorem 9
+
+Let $`H'=H_2`$ be the graph from Section 2 with the critical edge $`pq`$. Form $`H`$ from $`H'`$ by adding $`r-2`$ new vertices that are adjacent to each other, to $`p`$ and to $`q`$, and to nothing else. So the new vertices form a $`K_r`$ together with $`p`$ and $`q`$, and $`\chi(H)\ge r`$. In a proper $`(r-1)`$-colouring of $`H'-pq`$ the vertices $`p,q`$ have the same colour, because $`\chi(H')=r`$. The new vertices can receive the other $`r-2`$ colours. So $`\chi(H-pq)=r-1`$, $`\chi(H)=r`$ and $`pq`$ is a critical edge of $`H`$.
+
+If $`Q`$ is triangle-free, then $`K_{r-3}\vee Q`$ is $`K_r`$-free. As $`H`$ contains $`K_r`$, there is no homomorphism $`H\to K_{r-3}\vee Q`$. So Proposition 8 applies to $`H`$ for every $`\alpha>0`$ and gives $`\delta_{\text{lin-rem}}(H)\le\lambda_r`$. By Proposition 6, $`\delta_{\text{lin-rem}}(H')\ge\rho_2>\lambda_r`$. $`\square`$
+
 ## Scope
 
-- The theorem answers Question 4.10 for $`\delta_{\text{lin-rem}}`$ and every $`r\ge4`$. The case $`r=3`$, where there are three values, is due to Gishboliner, Jin and Sudakov. They also settled the question for $`\delta_{\text{poly-rem}}`$ and $`r=3`$. Nothing is claimed here about the other thresholds.
+- The theorem answers Question 4.10 for $`\delta_{\text{lin-rem}}`$ and every $`r\ge4`$. The case $`r=3`$, where there are three values, is due to Gishboliner, Jin and Sudakov. They also settled the question for $`\delta_{\text{poly-rem}}`$ and $`r=3`$. Nothing is claimed here about the other thresholds. In particular, whether $`\delta_{\text{poly-rem}}`$ is monotone stays open.
 - The exact values $`\delta_{\text{lin-rem}}(H_i)`$ are not determined. Proposition 6 gives $`\delta_{\text{lin-rem}}(H_2)\ge\frac{38}{63}`$ for $`r=4`$, where $`\lambda_4=\frac35`$.
 
 ## Finite checks
