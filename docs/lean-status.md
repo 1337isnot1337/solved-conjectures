@@ -114,9 +114,9 @@ The [relaxed and ordinary lift theorems](../results/erdos-hajnal-lifts/FORMALIZA
 
 ## Steinke–Zakynthinou threshold theorem
 
-[Lean proves the proper real-threshold case of Conjecture 6](../lean/Conjectures/SteinkeZakynthinou.lean). For every positive sample size the same measurable learner works for every iid labeled distribution and every fixed sample. Its outputs are finite closed thresholds. Lean bounds original paired-pool CMI by 3.83 nats or 6 bits and expected empirical excess by $`512/\sqrt n`$, including arbitrary ties and label noise. The source statement in bits with the infimum over all thresholds is `SteinkeZakynthinou.properThresholdTheorem_bits`. The written proof supplies separate efficiency and determinism extensions. The original formalization passed pinned kernel replay and a standalone audit of 806 declarations against the standard axiom whitelist. The sharpened source theorem is `SteinkeZakynthinou.properThresholdTheorem_source_sharp`.
+Lean proves [the proper real-threshold case of Conjecture 6](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#real-thresholds). Efficiency and determinism have written proofs.
 
-Gröchenig’s upper-density result is excluded after a [checked earlier resolution](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/bounty-continuation-2026-11-21/grochenig-prior-resolution/). Its independent proof and verification receipts remain in [immutable Git history](https://github.com/1337isnot1337/solved-conjectures/blob/628270dc5e07d7924de265d2ac1beee4b5634b80/docs/verification/lean-grochenig-20261121/receipt.json). The reused KVZ results remain active.
+Gröchenig’s upper-density result is excluded because of [an earlier resolution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#earlier-resolution). The KVZ results remain active.
 
 The shared package is in [`lean`](../lean/).
 It uses Lean **4.35.0** and Mathlib commit
@@ -152,11 +152,7 @@ proofs are documented separately in the catalogue and result package.
 
 The [Searles counterexample](../results/searles-counterexample/) uses an exact integer certificate. The [two checks](../results/searles-counterexample/PUBLICATION-REVIEW.md) are separate from the contributor's external formal work. The shared package has a [Lean proof](../results/searles-counterexample/FORMALIZATION.md) of both counts.
 
-The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) has a [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) and [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md). A [Python check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) covers the first strict example. It has no Lean formalization.
-
-The [rainbow rectangle classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) has a [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md). The Python checks cover a finite range. No part of the proof has been formalized in Lean.
-
-The [congruence for small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) has a [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md) and direct counts in small orders. Neither the square case nor the extension to higher dimensions has a Lean proof.
+The [Gilboa–Hefetz comparison, rainbow rectangles and Latin square congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#three-written-proofs) have written proofs and finite checks. None has a Lean proof.
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
 
@@ -673,4 +669,4 @@ Lean verifies the [obstruction and signed-lift equality](https://github.com/1337
 
 ## Unranked aside on self-avoiding walks
 
-The [marble problem](https://github.com/1337isnot1337/solved-conjectures/tree/main/docs/xkcd-2529) has a targeted Lean build, declaration audit and kernel replay covering 178 modules and 157 required names. The exact count and the two limiting regimes use the uniform law on completed self-avoiding walks. The [extra quantitative estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/Asides/Xkcd2529Conditional.lean) has two explicit hypotheses.
+The [marble problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#marble-problem) has a Lean proof for uniform completed self-avoiding walks. The extra quantitative estimate has two hypotheses.
