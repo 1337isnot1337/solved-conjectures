@@ -198,3 +198,13 @@ Session 22 independently checked the packing argument and its conditional implic
 The [projection estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/bessel.md) applies the packing argument one intersection earlier than Koch's December proof. It replaces $`(19/20)2^{-1/4}`$ by $`789/1000`$ in the upper bound for $`F_5(n)/n^{7/8}`$ in the limit superior, with a corresponding improvement for all fixed $`r\ge5`$ and integer roots. This estimate is unconditional and leaves the exponent unchanged.
 
 Session 22 independently checked SHA-256 `641e9ed996ac0d22fd0c235ae7be631f9b8c9f52a61f04d8befc351e11257aa5` against Koch's Lemma 4, including the uniform estimates for long shifts, projection, averaging, and numerical comparisons. The review assumed the cited comparisons between thresholds and average sets. It was a mathematical review within this project.
+
+## A logarithmic saving
+
+For each fixed $`k\ge7`$, put $`d=2^{k-7}`$. A [Fourier argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/spectral.md) improves the upper bound for the threshold on $`[1,2n]`$ to
+```math
+ O_k\!\left(n^{1-1/(8d)}(\log n)^{-1/(400d)}\right).
+```
+It works even for positive summands with all sums different. The proof uses the difference bound from packing to control the small and intermediate Fourier coefficients. This avoids assuming a general lower estimate for cubes with a vertex omitted. The growth order remains open.
+
+[Sources](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/spectral-sources.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/spectral-review.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-866-pairwise-sums/verify-spectral.py)
