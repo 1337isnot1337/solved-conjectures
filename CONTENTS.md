@@ -958,6 +958,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | For every infinite abelian group $`G`$ and $`h\ge2`$, the typical order after one deletion is $`S_G(h)=2h-1`$. For every translatable semigroup $`T`$, $`2h-2\le S_T(h)\le2h-1`$ with the upper value attained at two and three. This answers the [asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9) uniformly. For finite deletions we compare typical and maximal orders, determine growth in both parameters separately and disprove universal strict inequality. We characterize regular deletions in monoids finitely generated modulo their units and detect translatability by comparing the growth rates in unbounded exponent. | Partial | [Reduction and lifts](results/grekos-group-orders/uniform.md) · [Prime-field construction](results/grekos-group-orders/sharp.md) · [Symmetric bases](results/grekos-group-orders/proof.md) · [Finite deletions](results/grekos-group-orders/sets.md) · [Bounded exponent](results/grekos-group-orders/bounded.md) · [Faces](results/grekos-group-orders/faces.md) · [Boundary construction](results/grekos-group-orders/boundary.md) · [Review](results/grekos-group-orders/REVIEW.md) · [Lean scope](results/grekos-group-orders/FORMALIZATION.md) |
 
+## Splitting combinatorially rich and PP-rich sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Splitting combinatorially rich and PP-rich sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/README.md) | The maximum number of disjoint combinatorially rich subsets equals the fewest points whose removal destroys richness. [Zhang 3.3](https://arxiv.org/pdf/2501.11334#page=11) fails in general and holds with cancellation in the commutative setting. [Questions 5.8 and 5.9](https://arxiv.org/pdf/2501.11334#page=16) on PP-rich sets have positive answers at all infinite cardinals. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/PROOF.md) · [Polynomial patterns](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/POLYNOMIALS.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/AUDIT.md) |
+
 ## Partitions of polynomial J-sets
 
 | Result | Scope | Lean status | Evidence |
