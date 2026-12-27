@@ -2,7 +2,7 @@
 
 **Partial result.** The first ambient dimension in which a positive fraction of the simplices can have one common volume is $`2k+2`$ for $`k`$-simplices, or $`2k`$ if one extra vertex is prescribed. At these thresholds the orthogonal-circle construction gives the sharp leading term through $`k=11`$ without a prescribed vertex and through $`k=7`$ with one. The general leading constants remain open.
 
-**Verification.** These are written proofs. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/REVIEW.md) distinguishes the original author checks from the later independent model reviews. Two rational calculations certify the scalar inequalities in the extension to $`k=9,10,11`$. There is no Lean proof or external referee report. See [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
+**Lean status:** none. These are written proofs. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/REVIEW.md) distinguishes the original author checks from the later independent model reviews. Two rational calculations certify the scalar inequalities in the extension to $`k=9,10,11`$. There is no external referee report. See [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
 
 ## The question
 
