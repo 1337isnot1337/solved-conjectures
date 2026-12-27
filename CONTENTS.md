@@ -580,6 +580,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | For every digit law the entropy dimension survives bad approximation. A specified approximation constant has a sharp first-order cost. With bounded digit-count errors a Brownian eigenvalue gives a second cost. The proof also treats self-similar sets of full affine span under the open set condition. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) · [Fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) · [Joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) · [Local covers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) |
 
+## Algom’s problem on the rate of equidistribution for self-similar measures
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Algom’s problem on the rate of equidistribution for self-similar measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/README.md) | For a non-atomic self-similar law, one irrational logarithmic ratio to an integer base suffices for almost sure interval discrepancy to decay as a power of the double logarithm. There are joint and power-saving versions. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/PROOF.md) · [Conditional averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/AVERAGES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/SOURCES.md) |
+
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
 | Result | Scope | Lean status | Evidence |

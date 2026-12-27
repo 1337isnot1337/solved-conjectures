@@ -508,6 +508,7 @@ STATUS_LABEL_SLUGS = {
     "Gromov’s question on smooth isosystolic surfaces": "smooth-isosystolic",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
+    "Algom’s problem on the rate of equidistribution for self-similar measures": "effective-self-similar-normality",
     "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
     "Bugeaud’s self-normality question for Cantor parameters": "bugeaud-cantor-self-normal",
     "Queffélec’s question on normal continued fractions and low digit complexity": "queffelec-continued-fraction-normal",
