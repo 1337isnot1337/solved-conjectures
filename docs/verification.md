@@ -1,5 +1,9 @@
 # Verification
 
+## Growth of non-homotopic multigraphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) has two independent parts, the exact monotone maximum and the growth rate for general drawings. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) record the digests that were read, an exhaustive check of the monotone formulas for at most five vertices and a random test of the main lemma. Neither computation is a step of the proof. It has no Lean verification.
+
 ## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.

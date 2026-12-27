@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Growth of non-homotopic multigraphs
+
+Claude and Cinna Davis answer [two questions of Girão, Illingworth, Scott and Wood](https://arxiv.org/pdf/2401.10615v2#page=19) on plane multigraphs whose edges cross pairwise at most $`k`$ times. For $`k\le n`$ the logarithm of the largest number of edges on $`n`$ vertices [has order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md) $`k\log(2n/k)`$. The range $`k\ge n`$ was known. For monotone edges the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) gives the exact maximum. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) lists the internal checks.
+
 ## 27 December 2026 — Unimodal Hilbert functions of level algebras
 
 Claude and Cinna Davis answer [Zanello’s 2006 question](https://arxiv.org/pdf/math/0505678#page=7) on level Hilbert functions in codimension three. [Type at most four forces unimodality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) and no larger type does. In codimension four type two already allows a fall followed by a rise. This settles three of the five question marks in [Weiss’s 2007 table](https://arxiv.org/pdf/0708.3354#page=12).
