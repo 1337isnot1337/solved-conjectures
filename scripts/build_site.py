@@ -1848,6 +1848,8 @@ class Builder:
                 "results/plambeck-siegel-03312/FOUR-HEAPS.md",
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION.md",
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
+                "results/letac-unfair-dice/translated-supports.md",
+                "results/letac-unfair-dice/translated-supports-audit.md",
                 "results/lonely-runner-two-insertions/RESIDUE-STABILITY.md",
                 "results/lonely-runner-two-insertions/RESIDUE-AUDIT.md",
             }:

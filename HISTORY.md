@@ -32,6 +32,10 @@ OpenAI Codex and Cinna Davis prove the [optimal power predicted by Erdős and Gr
 
 A new Lean module proves the [half rank bound and the resulting test](results/abdi-schwarcz-mfmc-test/FORMALIZATION.md).
 
+## 27 December 2026 — The most likely labels in Letac’s dice problem
+
+A [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/letac-unfair-dice/translated-supports.md) shows that when one die has a single lighter label, a uniform sum forces its most likely labels to form a direct sum of arithmetic progressions with strictly separated steps. Their number must be composite. The general problem remains open.
+
 ## 27 December 2026 — Common tiling complements in cyclic groups
 
 The [partial result on Fuglede’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/README.md) extends [Liang’s density range](https://doi.org/10.5281/zenodo.24092725) from above $`1/6`$ to above $`1/30`$. The proof uses [Uyar’s Proposition 7](https://doi.org/10.5281/zenodo.25109611) and handles binary and ternary digits separately. The conjecture on the real line remains open.

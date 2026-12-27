@@ -10,8 +10,7 @@
 Here $`r,k`$ are integers and $`jB`$ is a sum of $`j`$ copies. We obtain
 
 ```math
-d(A+rB)\ \ge\
-\Gamma(1+q)
+d(A+rB)\ \ge\ \Gamma(1+q)
 \left(1+
 \frac{2(7/4)^a-(3/2)^a-2^a}{4(2+(3/2)^a)}
 \right)\alpha^a\beta^q.                                      \tag{1}

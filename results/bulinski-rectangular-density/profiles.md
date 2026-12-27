@@ -110,8 +110,8 @@ Take $`k=2r`$ and an integer $`M\ge18`$. Divide $`\mathbb N`$ into successive bl
 ```math
  \frac{|A\cap([n]\times[m])|}{nm}
  =\frac2M+\frac{1}{M}
- \left(\frac1n\sum_{s<n}\xi(s)\right)
- \left(\frac1m\sum_{t<m}\xi(t)\right)+O(1/n).
+ \left(\frac1n\sum_{s\lt n}\xi(s)\right)
+ \left(\frac1m\sum_{t\lt m}\xi(t)\right)+O(1/n).
 ```
 
 Indeed every change of sign in a row occurs at a multiple of $`M`$, leaving only the final incomplete period to account for. Both sign averages are nonnegative and they vanish at block ends. Thus $`\alpha=2/M`$, whereas along squares ending at the middle of a block the density tends to $`3/M`$. Every weak profile is bounded by $`3/M`$, by containment in the three residue classes. The desired inequality follows for all $`B`$ with $`\beta\ge18/M`$.

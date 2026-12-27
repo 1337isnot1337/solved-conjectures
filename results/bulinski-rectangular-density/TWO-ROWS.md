@@ -54,8 +54,8 @@ Here is the cut calculation for clarity. In a test rectangle $`Q`$ of area $`V`$
  \begin{aligned}
  w |P\setminus X|+|(X+kB)\cap Z|
  &\ge \beta V-|C\cap Q|+
-       w|A\cap D|+|C\cap D|-\beta |D|\\
- &\ge \beta V-|C\cap Q|.
+       w|A\cap D|+|C\cap D|-\beta |D|
+ \\ &\ge \beta V-|C\cap Q|.
  \end{aligned}
 ```
 
@@ -109,8 +109,8 @@ Here is a family with the same obstruction as in [the earlier analysis of endpoi
 
 ```math
  \begin{aligned}
- A_0&=\{2i:0\le i\le8\}, & A_1&=j+A_0,\\
- B_0&=\{2i:0\le i\lt M\}\cup\{2Mi:0\le i\le M\},
+ A_0&=\{2i:0\le i\le8\}, & A_1&=j+A_0,
+ \\ B_0&=\{2i:0\le i\lt M\}\cup\{2Mi:0\le i\le M\},
  &B_1&=\{1+2Mi:0\le i\lt M\}.
  \end{aligned}
 ```

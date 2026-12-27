@@ -102,8 +102,8 @@ For a measurable forbidden set $`F`$, put $`S=(P+rB)\setminus F`$ and $`s_0=\mu(
 
 ```math
  \begin{array}{ll}
- p\ge1: &\Delta\le h,\qquad J\le L^p\Delta,\\
- p\lt1: & J\le L^p\min(\Delta,s_0^{1-p}h^p).
+ p\ge1: &\Delta\le h,\qquad J\le L^p\Delta,
+ \\ p\lt1: & J\le L^p\min(\Delta,s_0^{1-p}h^p).
  \end{array}                                                  \tag{4}
 ```
 

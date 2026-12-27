@@ -128,8 +128,8 @@ For $`0\lt p\lt1`$ set $`\delta=\min(\Delta_i,s_i^{1-p}h_i^p)`$. Now (5) gives $
 ```math
  \begin{aligned}
  s_i^p\delta-\int_{s_i-\delta}^{s_i} t^p\,dt
- &=s_i^p\delta\int_0^1 (1-(1-v\delta/s_i)^p)\,dv\\
- &\le \frac{p}{1+p}s_i^{p-1}\delta^2
+ &=s_i^p\delta\int_0^1 (1-(1-v\delta/s_i)^p)\,dv
+ \\ &\le \frac{p}{1+p}s_i^{p-1}\delta^2
  \le \frac{p}{1+p}h^p\Delta_i.
  \end{aligned}
 ```
