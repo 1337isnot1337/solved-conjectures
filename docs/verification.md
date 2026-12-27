@@ -163,7 +163,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Colinot–Newman on domination and the fractional dichromatic number of tournaments
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md) is written and does not rely on computation. Run `python3 results/tournament-domination-fractional-dichromatic/check.py` to check the two explicit examples with 114 and 670 vertices. This takes about 10 seconds. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md) is written and does not rely on computation. Run `python3 results/tournament-domination-fractional-dichromatic/check.py` to check the two explicit examples with 114 and 670 vertices. This takes about 20 seconds. For 670 vertices it does not search for dominating sets of size 4, which the proof excludes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
 ## Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex
 

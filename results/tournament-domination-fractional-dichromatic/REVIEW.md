@@ -22,17 +22,20 @@ Claude wrote the proof. Two OpenAI Codex sessions that did not take part in deve
 - The directions of the arcs and the role of $`-1`$ in the explicit examples of Section 3.
 - The logic of the program. They read it and did not run it.
 
-The text here differs from that version in five places. The line with authors and date is new, and the address of the program is a full link. Three additions follow remarks of the readers. They are the sentence on $`a\gt0`$ after Theorem 1, the wording on the bounds of Kim and Oum, and the explanation in Section 3 of why testing sets of $`k`$ different residues is enough.
+The text here differs from that version in six places. The line with authors and date is new, the address of the program is a full link, and the titles in the reference list are in quotation marks instead of italics so that GitHub renders the formulas. Three additions follow remarks of the readers. They are the sentence on $`a\gt0`$ after Theorem 1, the wording on the bounds of Kim and Oum, and the explanation in Section 3 of why testing sets of $`k`$ different residues is enough.
+
+The program here also differs from the version the readers saw, blob `10c3e79952712edd1c438c956a817a98789af08c`. The construction and the search are the same. Every check now stops with an error on a wrong value, also under `python3 -O`, and eight controls with wrong data must be rejected. The readers did not see this change.
 
 There is no Lean proof and no external refereeing.
 
 ## Computation
 
-Theorem 1 does not depend on computation. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/check.py) ran in about 10 seconds with these results.
+Theorem 1 does not depend on computation. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/check.py) ran in about 20 seconds with these results, with and without `python3 -O`.
 
 - The property $`(\ast)`$ holds for $`q=19`$, $`k=3`$ and for $`q=67`$, $`k=4`$. The lower bounds for the two explicit examples use this.
 - The tournament on 114 vertices has a cover by transitive sets of weight 3. An exhaustive search found no dominating set of size 3 and one of size 4.
-- The tournament on 670 vertices has a cover by transitive sets of weight $`\frac{23}6`$ and a dominating set of size 5.
+- The tournament on 670 vertices has a cover by transitive sets of weight $`\frac{23}6`$ and a dominating set of size 5. The program does not search for one of size 4. That none exists follows from $`(\ast)`$ and the proof in Section 3.
+- Eight controls were rejected, as they should be. They use a modulus without $`(\ast)`$, a wrong number of vertices, a wrong or too small weight, a set that is not transitive, and three wrong statements on dominating sets.
 
 A separate search with a SAT solver looked at tournaments with a cyclic symmetry and up to about 20 vertices. It found none with $`\vec\chi_f\lt3`$ and $`\gamma^+\ge4`$, and two cases stayed undecided. This is not a proof that none exists.
 

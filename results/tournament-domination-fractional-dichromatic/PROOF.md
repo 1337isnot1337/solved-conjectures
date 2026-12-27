@@ -85,5 +85,5 @@ The program [`check.py`](https://github.com/1337isnot1337/solved-conjectures/blo
 
 ## References
 
-- P. Colinot, A. Newman, *Elections, fractional dichromatic number and domination in tournaments and digraphs*, [arXiv 2609.35186v2](https://arxiv.org/abs/2609.35186v2), 16 November 2026.
-- S. Kim, S. Oum, *Every tournament of dichromatic number $`10k^2`$ has a vertex whose out-neighborhood has dichromatic number more than $`k`$*, [arXiv 2610.29043](https://arxiv.org/abs/2610.29043), 21 October 2026.
+- P. Colinot, A. Newman, “Elections, fractional dichromatic number and domination in tournaments and digraphs”, [arXiv 2609.35186v2](https://arxiv.org/abs/2609.35186v2), 16 November 2026.
+- S. Kim, S. Oum, “Every tournament of dichromatic number $`10k^2`$ has a vertex whose out-neighborhood has dichromatic number more than $`k`$”, [arXiv 2610.29043](https://arxiv.org/abs/2610.29043), 21 October 2026.
