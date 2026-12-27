@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 406 ranked results:** ✅ 259 verified · 🟡🟢 63 partial · ⬜ 84 none
+**Lean proofs of the 406 ranked results:** ✅ 260 verified · 🟡🟢 63 partial · ⬜ 83 none
 
 ## Results
 
@@ -62,7 +62,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **67.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **245.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ✅ |
 | **68.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ | **246.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 |
 | **69.** [Erdős–Révész on centres of covered cubes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/README.md) | ⬜ | **247.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ✅ |
-| **70.** [Erdős on sampling at the vertices of a regular polygon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) | ⬜ | **248.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ |
+| **70.** [Erdős on sampling at the vertices of a regular polygon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) | ✅ | **248.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ |
 | **71.** [Csáki–Erdős–Révész on ranked excursions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md) | ⬜ | **249.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ✅ |
 | **72.** [Erdős’s interpolation length problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) | ⬜ | **250.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | 🟡 |
 | **73.** [Erdős–Ney on one-sided random intervals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md) | ⬜ | **251.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ✅ |

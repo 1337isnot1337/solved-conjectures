@@ -4172,6 +4172,10 @@ The Lean module [`AlladiErdosHoggattPartitions.lean`](../lean/Conjectures/Alladi
 
 The Lean module [`PachRazSolymosiRigidity.lean`](../lean/Conjectures/PachRazSolymosiRigidity.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pach-raz-solymosi-rigidity/FORMALIZATION.md).
 
+## Erdős on sampling at the vertices of a regular polygon
+
+The Lean module [`ErdosPolynomialSampling.lean`](../lean/Conjectures/ErdosPolynomialSampling.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-polynomial-sampling/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the polynomial sampling results
+
+A new Lean module proves the [results on sampling at the vertices of a regular polygon](results/erdos-polynomial-sampling/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the flexible frameworks
 
 A new Lean module proves the [counterexample to the rigidity conjecture](results/pach-raz-solymosi-rigidity/FORMALIZATION.md).

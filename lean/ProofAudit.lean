@@ -18164,7 +18164,15 @@ run_cmd do
     `PachRazSolymosiRigidity.not_conjecture7,
     `PachRazSolymosiRigidity.not_theorem5,
     `PachRazSolymosiRigidity.product_frameworks,
-    `PachRazSolymosiRigidity.product_six]
+    `PachRazSolymosiRigidity.product_six,
+    `ErdosPolynomialSampling.sharp_sampling_bound,
+    `ErdosPolynomialSampling.theorem_two,
+    `ErdosPolynomialSampling.theorem_three,
+    `ErdosPolynomialSampling.concaveOn_log_B,
+    `ErdosPolynomialSampling.theorem_four,
+    `ErdosPolynomialSampling.sharp_l1_all,
+    `ErdosPolynomialSampling.sharp_l2_all,
+    `ErdosPolynomialSampling.minimizers_ncard]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
