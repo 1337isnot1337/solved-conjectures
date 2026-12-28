@@ -260,6 +260,36 @@ python3 -I -B results/one-cross-set-pairs/check_matrices.py
 
 It tests the matrices of the proof on known product systems with up to 625 pairs. It does not test the theorem for all systems.
 
+## Krivelevich–Lew–Michaeli on the rigidity of random graphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/random-graph-rigidity/check_random.py
+```
+
+It tests two identities of the proof and six sample graphs with up to 30 vertices. The theorem is asymptotic, and the check does not prove it.
+
+## Krivelevich–Lew–Michaeli on codegree and rigidity
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/codegree-rigidity/check_codegree.py
+```
+
+It tests 136 sample graphs with codegree at most 4, the extremal examples and the numerical estimate of the proof. It does not prove the theorems.
+
+## Haslegrave–Michaeli–Nixon on the rigidity of complements
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
+```
+
+It compares the dimension counts for all parameters with $`k\le24`$ and proves independence for 300 sample graphs. It does not prove the theorem.
+
 ## Frankl–Pach’s shattered matchings in maximal intersecting families
 
 The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md) and the [proof for sets of size n/2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/SLICE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/REVIEW.md) records who read them. The following check uses only the Python standard library.
