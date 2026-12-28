@@ -674,6 +674,10 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Reid on well-founded locally compact groups
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/PROOF.md) relies on the construction of the group without simple sections. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/AUDIT.md) lists the results it uses, the independent readings and the search for earlier answers.
+
 ## Wesolek and Caprace on simple sections of non-elementary groups
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.

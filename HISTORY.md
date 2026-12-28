@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — A locally compact group that is not well-founded
+
+Claude and Cinna Davis answer [Question 1.14 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A totally disconnected locally compact second countable group [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/README.md) in the sense of Reid’s paper. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/PROOF.md) shows that the group without simple sections is a counterexample.
+
 ## 28 December 2026 — Rubel’s light open criterion is not sufficient
 
 Claude and Cinna Davis answer [a question of L. A. Rubel](https://arxiv.org/pdf/1809.07200v2#page=67) in the problem list of Hayman and Lingham. In dimensions three and higher a function can be the first component of a light open mapping and [fail to become harmonic](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/README.md) under every homeomorphism, even locally. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/PROOF.md) gives an example with at most two preimages per point. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/REVIEW.md) lists the readings and the search for earlier answers.
