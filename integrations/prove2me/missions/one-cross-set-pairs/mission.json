@@ -1,0 +1,28 @@
+{
+  "name": "The exponential rate of one-cross set pairs is below e",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "extremal-set-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeOneCross.uniform_rate",
+  "items": [
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOneCross.uniform_rate",
+      "title": "The exponential rate of one-cross set pairs is below e",
+      "file": "missions/one-cross-set-pairs/goal.lean",
+      "natural_language_statement": "There is an absolute ε > 0 such that m ≤ exp((1 − ε)√(ab)) for every system of m pairs of sets of sizes at most a and b, where a,b ≥ 1. Matching sets are disjoint and each first set meets every other second set in exactly one point.\n\n[Original source](https://arxiv.org/pdf/2609.23891v1#page=5) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/one-cross-set-pairs/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/one-cross-set-pairs/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/one-cross-set-pairs/REVIEW.md)",
+      "source": "King, Van Magnan and Palmer, Problem 6. Uniform rectangular bound in Section 1 of the proof. https://arxiv.org/pdf/2609.23891v1#page=5",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "set-pairs"
+      ],
+      "readback_sha256": "45a08d015d42aefdeba85bdfac2cd0cb9c20fa327fff73b987b611a6e639383c",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
