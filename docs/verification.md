@@ -5620,6 +5620,10 @@ The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`CircuitSystemsUniqueUnion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CircuitSystemsUniqueUnion.lean) proves Conjectures 7.4 and 7.5 on circuit systems of matroids, the description by a graph, and the negative answer to Question 7.6. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md).
 
+## Fremlin’s question on Rothberger’s property and the Sorgenfrey line
+
+The Lean module [`RothbergerPropertySorgenfrey.lean`](../lean/Conjectures/RothbergerPropertySorgenfrey.lean) proves an exact condition for the usual topology and the Sorgenfrey topology of the line to have the same sets with Rothberger’s property. The independence from ZFC is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rothberger-property-sorgenfrey/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -18929,7 +18929,15 @@ run_cmd do
     `CircuitSystemsUniqueUnion.isCographic,
     `CircuitSystemsUniqueUnion.isCographic_delete_coloops,
     `CircuitSystemsUniqueUnion.question_7_6,
-    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example]
+    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example,
+    `RothbergerPropertySorgenfrey.rbg_sorgenfrey_eq_usual_iff,
+    `RothbergerPropertySorgenfrey.rbg_ne_of_mCountable_eq_continuum,
+    `RothbergerPropertySorgenfrey.rbg_ne_of_martinsAxiom,
+    `RothbergerPropertySorgenfrey.rbg_ne_of_continuumHypothesis,
+    `RothbergerPropertySorgenfrey.rbg_eq_of_borelConjecture,
+    `RothbergerPropertySorgenfrey.mem_rbg_usual_iff,
+    `RothbergerPropertySorgenfrey.exists_subset_Icc_of_mCountable_eq_continuum,
+    `RothbergerPropertySorgenfrey.aleph_one_le_mCountable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

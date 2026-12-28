@@ -20,4 +20,4 @@ A set $`A`$ of real numbers has *Rothberger’s property in* a space $`X\supset 
 
 The proof uses no computation.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3507).
+**Lean status:** partial. [The equivalence and every implication in the corollary](FORMALIZATION.md) are proved. The independence from ZFC is not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3507).

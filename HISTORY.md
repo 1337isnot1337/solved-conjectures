@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Rothberger’s property and the Sorgenfrey line
+
+New Lean modules prove the [exact condition and the implications](results/rothberger-property-sorgenfrey/FORMALIZATION.md) behind the answer to Problem 534Z(e) of Fremlin. The independence from ZFC itself is not formalized.
+
 ## 28 December 2026 — Lean proof on circuit systems of matroids
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md) on circuit systems, and the description of these systems by a graph.
