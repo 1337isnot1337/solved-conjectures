@@ -20,7 +20,7 @@ The initial draft incorrectly used a theorem that requires the radius-two ball t
 
 The earlier radius bound is used only in the application to graphs of girth at least four. Through distance two and up to distance two less than the girth, reaching a proper predecessor would close a walk shorter than the girth. See <https://arxiv.org/pdf/math/0603504#page=4>.
 
-Both reviews concern the written mathematics. No enumeration, Lean verification of the proof or external peer review is claimed. The unrestricted Caccetta–Häggkvist problem remains open.
+Both reviews concern the written mathematics. No enumeration or external peer review is claimed. The results were later [proved in Lean](FORMALIZATION.md). The unrestricted Caccetta–Häggkvist problem remains open.
 
 ## Source and priority check on 27 December 2026
 

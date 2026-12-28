@@ -1,0 +1,43 @@
+{
+  "name": "A regular level curve of infinite length in the disc",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "goal": "Prove2MeRegularLevelCurve.regular_level",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRegularLevelCurve",
+      "title": "A regular level curve of infinite length in the disc — definitions",
+      "file": "Definitions/Def_Prove2MeRegularLevelCurve.lean",
+      "natural_language_statement": "The level is taken inside the open unit disc. Length is infinite when finite sums of successive chord lengths along increasing parameters exceed every real bound.",
+      "source": "Barth and Clunie (1982), Hayman–Lingham Problem 5.70. Main theorem of the proof. https://doi.org/10.1090/S0002-9939-1982-0660605-9",
+      "tags": [
+        "analysis",
+        "level-sets",
+        "holomorphic-functions"
+      ],
+      "readback_sha256": "55886510da2c2039a6b046926e3974ff297cab17253621668b5cf8ef58da6550",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRegularLevelCurve.regular_level",
+      "title": "A regular level curve of infinite length in the disc",
+      "file": "missions/unbranched-level-curve/goal.lean",
+      "natural_language_statement": "A bounded holomorphic function on the unit disc has a positive modulus level with nonzero derivative everywhere on that level. One connected component is a simple real analytic curve of infinite length, tending at both ends to the same point of the unit circle.\n\n[Original source](https://doi.org/10.1090/S0002-9939-1982-0660605-9) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unbranched-level-curve/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unbranched-level-curve/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unbranched-level-curve/REVIEW.md) · [Problem 5.70](https://arxiv.org/pdf/1809.07200v2#page=112)",
+      "source": "Barth and Clunie (1982), Hayman–Lingham Problem 5.70. Main theorem of the proof. https://doi.org/10.1090/S0002-9939-1982-0660605-9",
+      "tags": [
+        "analysis",
+        "level-sets",
+        "holomorphic-functions"
+      ],
+      "readback_sha256": "f114c5f69a1dc19d39a45714992b3fe72b573b9fa4cb202860b01a88ce88328a",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
