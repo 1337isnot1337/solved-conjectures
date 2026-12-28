@@ -10295,6 +10295,48 @@ modules=(
   Conjectures.AbdiSchwarczMfmcTest
   Conjectures.AharoniBergerCyclePacking
   Conjectures.Erdos1011Mycielskian
+  Conjectures.TransitiveSpheres
+  Conjectures.HajnalSingularCardinalThreshold
+  Conjectures.BollobasErdosFixedIrrational
+  Conjectures.KaulReinigerGraphPacking.Basic
+  Conjectures.KaulReinigerGraphPacking.Tools
+  Conjectures.KaulReinigerGraphPacking.Forest
+  Conjectures.KaulReinigerGraphPacking.ForestLeaf
+  Conjectures.KaulReinigerGraphPacking.ForestClass
+  Conjectures.KaulReinigerGraphPacking.Degree
+  Conjectures.KaulReinigerGraphPacking.Truncation
+  Conjectures.KaulReinigerGraphPacking.Criterion
+  Conjectures.KaulReinigerGraphPacking.Connected
+  Conjectures.KaulReinigerGraphPacking.LeafPack
+  Conjectures.KaulReinigerGraphPacking.LeafBipartite
+  Conjectures.KaulReinigerGraphPacking.Leaf
+  Conjectures.KaulReinigerGraphPacking.LeafClass
+  Conjectures.KaulReinigerGraphPacking.LeafMain
+  Conjectures.KaulReinigerGraphPacking.Instances
+  Conjectures.KaulReinigerGraphPacking
+  Conjectures.ErdosKleitmanMaximalUnions.Basic
+  Conjectures.ErdosKleitmanMaximalUnions.Upper
+  Conjectures.ErdosKleitmanMaximalUnions.Lower
+  Conjectures.ErdosKleitmanMaximalUnions
+  Conjectures.ErdosMoserBilevelSubgraphs.Basic
+  Conjectures.ErdosMoserBilevelSubgraphs.Descent
+  Conjectures.ErdosMoserBilevelSubgraphs.Numerics
+  Conjectures.ErdosMoserBilevelSubgraphs.Lower
+  Conjectures.ErdosMoserBilevelSubgraphs.Sharp
+  Conjectures.ErdosMoserBilevelSubgraphs.Upper
+  Conjectures.ErdosMoserBilevelSubgraphs.Main
+  Conjectures.ErdosMoserBilevelSubgraphs.Density
+  Conjectures.ErdosMoserBilevelSubgraphs.Structure
+  Conjectures.ErdosMoserBilevelSubgraphs.Algorithm
+  Conjectures.ErdosMoserBilevelSubgraphs.Guarantee
+  Conjectures.ErdosMoserBilevelSubgraphs
+  Conjectures.ErdosFaudreeSubdividedStars
+  Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.FractionalErdosHajnal
+  Conjectures.TournamentTrianglesBothSides
+  Conjectures.GridPowerZeroForcing
+  Conjectures.GilboaHefetzDegree
+  Conjectures.ChoRainbowRectangles
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

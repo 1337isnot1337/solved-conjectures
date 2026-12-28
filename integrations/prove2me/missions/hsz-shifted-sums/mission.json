@@ -1,0 +1,46 @@
+{
+  "name": "Failure of purity for shifted sums in every degree at least five",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "commutative-algebra",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeShiftedPure.counterexamples",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShiftedPure",
+      "title": "Failure of purity for shifted sums in every degree at least five — definitions",
+      "file": "Definitions/Def_Prove2MeShiftedPure.lean",
+      "natural_language_statement": "The input polynomials count divisors of a squarefree degree-e monomial and of two squares times e−5 distinct other variables. Pure counts are the ranks by total degree of a finite nonempty downward-closed family of exponent vectors whose maximal members all have the prescribed degree.",
+      "source": "Hà, Stokes and Zanello, Conjecture 3.1. The two principal inputs in the proof. https://arxiv.org/pdf/1006.0325v2#page=5",
+      "tags": [
+        "commutative-algebra",
+        "combinatorics",
+        "pure-o-sequences",
+        "hilbert-functions"
+      ],
+      "readback_sha256": "ab17bb63bd0d53dc2b4e0740f66ef3332bfdbe04e7e9f34779fbb47559c7a8d7",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShiftedPure.counterexamples",
+      "title": "Failure of purity for shifted sums in every degree at least five",
+      "file": "missions/hsz-shifted-sums/goal.lean",
+      "natural_language_statement": "For each degree e ≥ 5 the polynomials P = (1+t)^e and Q = (1+t+t²)²(1+t)^(e−5) are pure O-sequences of degrees e and e−1. P dominates Q coefficientwise through e−1 and in first differences through ⌈e/2⌉. Nevertheless P+tQ is not a pure O-sequence.\n\n[Original source](https://arxiv.org/pdf/1006.0325v2#page=5) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hsz-shifted-sums/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hsz-shifted-sums/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hsz-shifted-sums/AUDIT.md)",
+      "source": "Hà, Stokes and Zanello, Conjecture 3.1. The two principal inputs in the proof. https://arxiv.org/pdf/1006.0325v2#page=5",
+      "tags": [
+        "commutative-algebra",
+        "combinatorics",
+        "pure-o-sequences",
+        "hilbert-functions"
+      ],
+      "readback_sha256": "8dcce5d7387db566c33ecc423d88198036c507cdc5d91e56d4d833a27ba55c7e",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
