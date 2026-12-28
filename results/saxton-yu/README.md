@@ -2,6 +2,8 @@
 
 **Related work.** Hehui Wu and Ningyuan Yang give [another proof of the weighted and unweighted results](https://arxiv.org/pdf/2612.29378#page=2). They [report](https://arxiv.org/pdf/2612.29378#page=3) that GPT-6.2 Astra supplied a proof on 5 December. The written proof here is dated 14 December. Their [arXiv submission](https://arxiv.org/abs/2612.29378) dates to 17 December. The reported discovery and the public submission are different events.
 
+[Jafari and Moghaddamzadeh, pp. 2–3](https://hexagonmath.org/pdf/2612.05078v1#page=2) credit Wu and Yang for the weighted theorem and Davis for a separate proof. They give another final step and treat positive characteristic under further hypotheses. [Pullagurla’s corrected preprint](https://zenodo.org/records/25597835) identifies special cases of their positive-characteristic results. The theorem on this page assumes characteristic zero.
+
 [Proof](PROOF.md) · [Sources and author audit](AUDIT.md) · [Finite checks](check.py) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935)
 
 **Written proof, 14 December 2026. [Lean proof](../../lean/Conjectures/SaxtonMain.lean), 18 December 2026.** Over a field of characteristic zero, if every set of $k$ rows of a matrix meets at least $2k-1$ columns in nonzero entries, some square submatrix using every row has nonzero permanent. The proof allows arbitrary signs and complex coefficients. It gives the full weighted statement of [Yu, L7.3](https://www.preprints.org/manuscript/202603.0035).

@@ -70,6 +70,8 @@ as discovery targets. Our corollary removes the condition
 $`s/\log\lambda\to\infty`$ from Henriksson's elementary formula (4).
 It uses only $`s\to\infty`$ and $`\lambda\to\infty`$.
 
+[Wijaya’s 14 December paper](https://zenodo.org/records/25177732/files/Erdos538_paper.pdf#page=1) also uses a Poisson average of finite densities for the ordinary prime set. In [Henriksson’s revision of 16 December](https://zenodo.org/records/25267794/files/Erdos538-v2.pdf#page=2), Theorem 2, equation (3) gives the relative equivalent for restricted prime sets. The extra growth assumption belongs to the elementary evaluation (4). The [end of Section 8](https://zenodo.org/records/25267794/files/Erdos538-v2.pdf#page=12) cites [the 13 December commit](https://github.com/1337isnot1337/solved-conjectures/commit/8665717c8f4ea2c19a1f4ca0f8054e251ef8dad4) for the weaker assumption. This citation documents the distinction between the results. It supplies no independent verification of the argument.
+
 ## Bounded search
 
 The initial screen and pre-publication recheck used the titles,

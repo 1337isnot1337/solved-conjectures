@@ -8,6 +8,10 @@
 
 [Erdős (1980), p. 109](https://renyi.hu/~p_erdos/1980-03.pdf#page=21) asks for roots $`a_t\lt Ct`$. That is positive lower density. The theorem leaves open both this question and the finite linear lower bound. [Issue #1374](https://github.com/1337isnot1337/solved-conjectures/issues/1374) tracks the work.
 
+**Later improvement.** [Bennet Luis Koch, version 2 of 27 December, Theorem 1](https://zenodo.org/records/25694385/files/Koch-1206-Cubes.pdf#page=1) obtains $`|A\cap[x,2x)|\asymp x^{8/9}/\log x`$ for one set and all large $x$, still allowing repeated summands. He credits the three fractions and the phase selection used here. The new argument uses even valuations at primes congruent to two modulo three and a rotating phase interval. The strengthened lower bound still falls short of positive density.
+
+**Upper bounds.** For a set of roots in $`\{1,\ldots,N\}`$, [Bitmatico, statement 3](https://zenodo.org/records/25582645/files/paper.md) reports an asymptotic density upper bound of $`0.898372613`$, and [rolottr](https://github.com/rolottr/erdos-1206-cube-sidon-density/blob/119056aab23964645d781eb770cb272b9646d574/README.md) reports $`0.886144971`$. These computer-assisted bounds on the maximum density are compatible with both a positive limiting density and density tending to zero. We compared the statements without rerunning the certificates.
+
 ## How the construction works
 
 The identity $`1^3+12^3=9^3+10^3`$ illustrates the difficulty. A collision can involve one root far smaller than the other three. Choosing roots with probability proportional to a negative power of their size would then give extra weight to exactly these collisions.

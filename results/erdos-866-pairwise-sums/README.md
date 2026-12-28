@@ -29,6 +29,8 @@ Thus $B$ forbids a set with all its pairwise averages in $B$. The dilation in th
 
 [Koch, Theorems 2 and 3](https://doi.org/10.5281/zenodo.24543678) already gives the comparison up to a factor of two for integer summands, the integer upper exponent $7/8$ at seven, and the lower exponent $2/3$. See the [source comparison](sources.md) for precise scope and credit.
 
+[Koch’s 27 December revision](https://zenodo.org/records/25692206/files/Koch-866.pdf#page=1) distinguishes the elementary estimates there from the logarithmic saving here for seven or more summands. Its five-summand result imposes distinct pair sums.
+
 **Reduction.** For either choice of $D$, with $n=\lceil N/2\rceil$,
 
 ```math

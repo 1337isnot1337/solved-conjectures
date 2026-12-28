@@ -6,6 +6,8 @@
 
 The subdivided edge creates a degree-two vertex in the base. A graph obtained by adding edges to one of these covers to bring its minimum degree up to three already contains the cycle from the cover. The result places no restriction on general graphs outside this construction. For the broader problem see [Ducoffe and Dumitru](https://arxiv.org/abs/2609.28594). A [working paper claiming a general solution](https://zenodo.org/records/22019344) also exists. We have not verified that claim.
 
+Two [Erdős 64](https://www.erdosproblems.com/64) drafts by Adam Henriksson on 3 November consider other restrictions. The [diameter argument](https://zenodo.org/records/23922245/files/diameter-three-v1.pdf#page=1) claims a 4- or 8-cycle for minimum degree at least three and diameter at most three. The [finite computation](https://zenodo.org/records/23924146/files/64-order104.pdf#page=1) reports a 4-, 8- or 16-cycle in every simple cubic bipartite graph through 104 vertices. Both drafts request review. The 95-vertex example here has vertices of degree two, so it is outside both statements.
+
 Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The first checks every branch of the lattice certificate. The second builds the sharp example and checks its cycle lengths directly. The authors make no priority claim.
 
 The [stretched-rail corridor result](STRETCHED-RAIL-STRIP-CYCLES.md) is a separate written partial with exact-length witnesses, outside the formalized abelian-cover theorem.

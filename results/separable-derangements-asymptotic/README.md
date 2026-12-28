@@ -4,6 +4,8 @@
 
 **Disproved.** Refutes every proposed fixed power exponent by exact finite two-branch counting and saturation of the occupation loss.
 
+**Later estimates.** [Hrishikesh Huilgolkar’s 3 December draft](https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/derangement-proportions/separable-derangement-constant.md#L3-L14) reports that the proportion is asymptotic to $`C/(\log n)^2`$ for a positive constant $`C`$. It credits the project’s tree and random walk representations and two-sided bounds. [F1Justin’s equation (2)](https://github.com/F1Justin/MathLab/blob/53ef110c72325f7b9aad09b8b042034da73202ca/research/phase-twelve/separable-asymptotics/README.md#L28-L44), [reported on 26 December](https://github.com/1337isnot1337/solved-conjectures/issues/442#issuecomment-8092431325), adds a relative correction of order $`\log\log n/\log n`$. Both manuscripts credit the earlier work. The project’s Lean statements do not include either refinement.
+
 - [Complete proof](PROOF.md)
 - [Independent audit and prior work](AUDIT.md)
 - [Discovery issue #442](https://github.com/1337isnot1337/solved-conjectures/issues/442)

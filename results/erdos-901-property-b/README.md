@@ -14,7 +14,11 @@ A small obstruction to two-coloring must contain a large family in which we can 
 
 [Erdős and Lovász, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2) suggested order $`n2^n`$. The order remains open.
 
+For small uniformities, [Adam Henriksson’s draft](https://zenodo.org/records/24988368/files/Erdos-901-link-matchings.pdf#page=1) reports lower bounds 33, 68, 141, 291 and 601 for $`n=5,\ldots,9`$. [Abraham Ledesma Márquez](https://zenodo.org/records/25370871/files/erdos-901-property-b-2026-12-18.pdf#page=1) reports 37, 70, 145, 300 and 620 for those same values and continues through $`n=12`$. The bound here applies for sufficiently large $n$ and gives no improvement at those specific values.
+
 ## Lower bound on the number of edges
+
+[Harsha Antham’s 27 December release](https://github.com/SoloSquader/property-b-square-root-bound-lean/blob/13e08f0252f7b81f0dcc238bdbc473a329ab3f15/README.md) reports the same order of lower bound by a different argument. The [Lean statement](https://github.com/SoloSquader/property-b-square-root-bound-lean/blob/13e08f0252f7b81f0dcc238bdbc473a329ab3f15/Asymptotic/Flagship.lean#L27-L40) uses a common positive constant for Property B and the bipartite list-coloring problem for all $`k\ge\lceil e^{200}\rceil`$. Antham [reports](https://github.com/1337isnot1337/solved-conjectures/issues/1607#issuecomment-8109560762) completing the work on 19 December. That date is self-reported. The external formalization covers Antham’s argument. Our proof by adaptive rounds remains written.
 
 The [square-root bound](ROUNDS.md) removes the iterated logarithm from the [previous estimate](CAPPED.md). For all sufficiently large uniformities it gives
 

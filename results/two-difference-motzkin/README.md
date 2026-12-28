@@ -6,6 +6,8 @@
 
 The exact character formula for any pair in any compact abelian group, including noncyclic finite subgroups. The cyclic maximum-independent-set problem has a prior 2026 solution.
 
+**Related work.** [Pullagurla, 11 December](https://zenodo.org/records/25078174/files/motzkin-three-differences-compact-abelian.pdf#page=1), credits this result for two differences. His extension to three assumes that the generated subgroup is infinite. The two-difference formula here also applies when that subgroup is finite.
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.

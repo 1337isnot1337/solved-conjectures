@@ -33,7 +33,7 @@ The [transport theorem](transport.md) needs no spacing hypothesis. Take any fini
 
 ## Provenance and verification
 
-This is an unranked supplement. The [earlier proposal by CGandGameEngineLearner](https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/7834) gives a finite-prefix criterion by inclusion–exclusion. We make no claim of a first characterization. The contributions here are the analytic threshold and series test, and the conversion from fractional transport to a single primitive set. The [November construction](../../docs/research-results/erdos-primitive-sequence/) treats explicit sparse families. The general domination question and the gcd-restricted question are separate.
+This is an unranked supplement. The [earlier proposal by CGandGameEngineLearner](https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/7834) gives a finite-prefix criterion by inclusion–exclusion. [Adam Henriksson’s 8 December draft](https://zenodo.org/records/24973807/files/Erdos-892-primitive-scales.pdf#page=1) gives an equivalent test by matching copies of integers. It also passes from fractional weights to one primitive set. See the [comparison of the two tests](REVIEW.md#matching-and-transport). The distinct results here are the series test, its sharp threshold and the bounds on peaks in translated intervals. The [November construction](../../docs/research-results/erdos-primitive-sequence/) treats explicit sparse families. The general domination question and the gcd-restricted question are separate.
 
 [Source and proof audit](REVIEW.md) · [Matching checks](check_transport.py) · [Second moment checks](check_divisors.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/821)
 

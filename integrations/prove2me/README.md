@@ -2,6 +2,8 @@
 
 The [mission inventory](inventory.json) maps stable result IDs to mission slugs, source links, written proofs, and existing Lean work. It prioritizes reviewed written results awaiting formalization. [Statement reviews](SOURCE-REVIEW.md) record the source comparison with independently written Lean read-backs. Open mathematical questions use `OpenProblem`. Completed Lean examples link to their actual proofs.
 
+Inventory statuses describe mission preparation. For current verification and credit, check the [catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and the linked proof scope. A mission may ask only for a supporting lemma. For example, the [triangle degree-sum mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-1033-triangle-degree-sums/mission.json) concerns a cut inequality. The [sharp estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1033-triangle-degree-sums/README.md) has a separate written argument and an external formalization.
+
 This isolated Lake package pins Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474` for Prove2Me. From this directory, with Elan and Python 3.11 or later installed, run:
 
 ```sh

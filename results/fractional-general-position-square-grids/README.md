@@ -4,6 +4,8 @@
 
 **Proved.** The exact fractional general position number of every square grid is given by the conjectured lower bound: corner truncation for even side length and checkerboard truncation for odd side length. The proof gives a minimum-weight fractional geodesic cover. The two orientations are coupled through the rank graph of the grid, using a linear potential whose boundary values satisfy a closed recurrence.
 
+**Another proof.** [Arun Saha’s 27 November manuscript](https://zenodo.org/records/24612793/files/proof_fractional_gp_square_grid.pdf#page=1) gives the same optimum for every square grid of side at least three by constructing a flow from a discrete harmonic potential. Saha’s [priority note](https://github.com/arunsahabytes/fractional-gp-grid/blob/c416bc940e0b629b017f07bfec7065fc1672e52d/README.md#L12) describes the argument as independent and cites [this project’s 26 November proof](https://github.com/1337isnot1337/solved-conjectures/pull/911).
+
 This resolves both assertions of [Conjecture 5.38 of Ullas Chandran, Klavžar and Tuite](https://arxiv.org/html/2501.19385v5#S5.SS4). The lower constructions and the two-flow formulation are from [Fitzpatrick, Janssen and Nowakowski (2006)](https://ajc.maths.uq.edu.au/?page=get_volumes&volume=34).
 
 [Statement and proof](PROOF.md) · [Even orders](EVEN-EXACT.md) · [Odd orders](ODD-EXACT.md) · [Audit and literature search](AUDIT.md) · [Exact checker](verify.py) · [Tracking issue #909](https://github.com/1337isnot1337/solved-conjectures/issues/909)

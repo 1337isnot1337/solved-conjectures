@@ -6,6 +6,8 @@
 
 For every triple of positive integer differences, the extremal density equals the circle rotation bound. One pair sum is a period of an optimal set.
 
+**Extension to groups.** [Aditya Reddy Pullagurla’s 11 December preprint](https://zenodo.org/records/25078174/files/motzkin-three-differences-compact-abelian.pdf#page=1) treats at most three differences in a compact abelian group when the differences generate an infinite subgroup. He [describes how he adapts the integer proof](https://zenodo.org/records/25078174/files/motzkin-three-differences-compact-abelian.pdf#page=3) to $`\mathbb Z\times H`$ with $`H`$ finite. For three differences he gives an example where equality fails in a finite cyclic group.
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.

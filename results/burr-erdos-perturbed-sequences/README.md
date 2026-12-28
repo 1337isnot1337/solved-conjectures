@@ -6,6 +6,8 @@ Take a sequence of positive integers and form all sums over finite sets of disti
 
 Stefan A. Burr and Paul Erdős asked two questions at the end of *Completeness properties of perturbed sequences*, Journal of Number Theory **13** (1981), 446–455, <https://doi.org/10.1016/0022-314X(81)90036-6>. See p. 455 at <https://users.renyi.hu/~p_erdos/1981-02.pdf#page=10>.
 
+[Aimin Guo](https://arxiv.org/abs/2612.09355v2) answers the questions on [page 454](https://users.renyi.hu/~p_erdos/1981-02.pdf#page=9) by constructing sequences that withstand perturbations. The two questions on page 455 ask for examples in which every permitted perturbation fails to give the desired property.
+
 ## Can every perturbation fail to produce a progression?
 
 Put $`\varphi=(1+\sqrt5)/2`$. At each index $`n\ge1`$ we may add any integer from 0 through $`\lfloor\beta^n\rfloor`$. For $`0\lt\beta\lt\varphi`$, Theorem 3.6 gives a sequence with $`s_{n+1}/s_n\to\varphi`$ for which every such perturbation fails to be complete. See <https://users.renyi.hu/~p_erdos/1981-02.pdf#page=8>.

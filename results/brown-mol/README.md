@@ -2,6 +2,8 @@
 
 An infinite family of trees of diameter four disproves the translated-annulus conjecture. Their subtree polynomials have roots strictly inside the conjectured forbidden disk.
 
+**Further work.** [Haobo Ma and Wenlin Zhang](https://zenodo.org/records/25420737/files/note-v2.pdf#page=1) credit the [21 November disproof](https://github.com/1337isnot1337/solved-conjectures/commit/7982d9f30025124dda76e183707ed521d1f372b0). Their 19 December note varies the stars to obtain accumulation throughout the closed disk $`|1+z|\le1`$. They also address Brown and Mol’s separate closure question by exhibiting an open disk in the annulus that contains no subtree roots.
+
 **Sharp threshold in this family.** The [written supplement](THRESHOLD.md)
 shows that a forbidden root occurs exactly for branch counts of 41 or more.
 The first tree has 206 vertices, matching the single certified witness at 41

@@ -16,6 +16,8 @@ They proved many properties of it and asked three questions. **All three have ne
 
 In the plane the disc does have the largest index, by Bezdek and Khan. For $`3\le d\le25`$ the third question stays open.
 
+**The exact cutoff for the cube sections.** For $`0\le t\le1`$ take the section of $`[-1,1]^3`$ by $`x+y+z=t`$. Translating back by $`(t/3,t/3,t/3)`$ gives the body in [Lemma 2](PROOF.md) with $`s=t/3`$. Our seven-copy lower bound uses $`0\lt t\lt1/7`$. [Valentin Strach’s 28 December release](https://zenodo.org/records/25710780) credits that range and reports the exact number of half-size translates. It is seven for $`0\lt t\lt1/3`$ and six otherwise, including at $`t=1/3`$. The [Lean theorem](https://github.com/ValentinStrach/hexagon-half-size-covers/blob/4dc4c3753db257033eb199e5e8aec9523b76297c/SliceCover/Main.lean#L355-L377) concerns one scale for this family. The covering index varies the scale. Strach credits Claude Opus 5.6 for finding the threshold and proof.
+
 ## Idea
 
 1. Cut a cube through its centre, perpendicular to a diagonal. The section is a regular hexagon $`H`$, and six half-size copies cover it, so its index is at most $`12`$. Move the cutting plane slightly. The section $`K`$ now has long and short sides in turn. The copy that covers the centre of $`K`$ can reach only a long side and covers too little of the boundary. So seven half-size copies are needed, and the index of $`K`$ is at least $`49/4`$, however small the move was.

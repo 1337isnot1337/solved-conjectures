@@ -8,7 +8,9 @@
 
 The [Lean proof](../../lean/Conjectures/GrekosGrowthEstimate.lean) establishes both bounds, the limit and the simultaneous prescription of deletion orders below. It also gives a [uniform bound on exceptional deletions](../../lean/Conjectures/GrekosUniformBound.lean) in abelian groups. See the [statements and checks](FORMALIZATION.md).
 
-In particular $`S(h)/h\to 2`$. This answers [Plagne's Problem 6](https://gaceta.rsme.es/abrir.php?id=549#page=9) and the limit question in [Lambert, Lê and Plagne, Section 1.1, p. 2 after (7)](https://home.olemiss.edu/~leth/papers/additive_bases.pdf#page=2) and [Bienvenu, Girard and Lê, Section 1.4](https://ems.press/content/serial-article-files/37164?nt=1#page=9). The exact formula for $`S(h)`$ for all $`h`$ remains open here.
+In particular $`S(h)/h\to 2`$. This answers [Plagne's Problem 6](https://gaceta.rsme.es/abrir.php?id=549#page=9) and the limit question in [Lambert, Lê and Plagne, Section 1.1, p. 2 after (7)](https://home.olemiss.edu/~leth/papers/additive_bases.pdf#page=2) and [Bienvenu, Girard and Lê, Section 1.4](https://ems.press/content/serial-article-files/37164?nt=1#page=9). The project’s two bounds alone leave a gap of one.
+
+**Earlier claim.** [Xiao-Hui Yan, Theorem 1.1](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) states $`S(h)=2h-1`$ for every positive integer $`h`$, which also gives the limit. ResearchGate dates the upload to 8 December 2026, before the [11 December arguments](https://github.com/1337isnot1337/solved-conjectures/issues/1597#issuecomment-7638868154). See Yan’s [13 December notice](https://github.com/1337isnot1337/solved-conjectures/issues/1575#issuecomment-7664348763). This entry is unranked pending review of that proof. Our simultaneous prescription of deletion orders is a separate assertion. Our Lean proof covers the bounds displayed here and that prescription.
 
 ## Definitions and quantitative bounds
 

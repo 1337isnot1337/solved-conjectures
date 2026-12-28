@@ -2,6 +2,8 @@
 
 **Unranked pending a priority check.** The [3 December Lean submission](https://github.com/humanfia/math/tree/5b62a82fd77d6819c0736aaa437f771603e1b040/erdos/erdos_197) by the account humanfia predates our [12 December written argument](https://github.com/1337isnot1337/solved-conjectures/issues/926#issuecomment-7657248736). See the [statement comparison and dates](AUDIT.md#earlier-public-submission).
 
+[Peilin Liu’s paper](https://github.com/peilinliu66-dev/number-theory-notes/blob/0a3d2157e9585f0a004c92f7a3e72e67188fbe49/JSP-000186.pdf#page=1) also gives a negative answer. The [13 December mathematical submission](https://github.com/TheJustinSunPrize/awards/pull/5796) and the [17 December Lean submission](https://github.com/TheJustinSunPrize/awards/pull/5849) are separate records. Neither changes the date of humanfia’s earlier submission.
+
 **Negative answer to [Erdős problem 197](https://www.erdosproblems.com/197).**
 Three lists are necessary and sufficient. This is a written proof
 with an [author audit and finite checks](AUDIT.md). The written argument has had no

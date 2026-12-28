@@ -43,3 +43,5 @@ On 16 December 2026 we checked the archive digests and reran Volkmann’s verifi
 * In the [15 December archive](https://doi.org/10.5281/zenodo.25222814), `verify_all.py` matched both rank-31 lists to the printed coordinates. For each list it checked 298 nonempty selections with zero vector sum and 14,415 orders of the noncentral indices. None gave the identity.
 
 These checks concern Volkmann’s certificates. This project’s own proofs remain self-checked, without independent mathematical review. The disproof and lower bound have since been [proved in Lean](FORMALIZATION.md). The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applied to the original publication.
+
+On 22 December Volkmann published [a further paper](https://zenodo.org/records/25518743/files/Volkmann73.pdf#page=1). Theorem 1.1 also states the propagated formula for $`s\ge2`$ and $`s+r\ge33`$. Its small-rank argument narrows the interval for the first failure for $`s=2`$ to $`9\le r\le31`$. This comparison uses the paper’s statements. The certificate runs above predate this paper and do not check the small-rank argument.

@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Third catalogue review
+
+[Yan’s Theorem 1.1](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) states the exact value of Grekos’s typical order. The upload date precedes both project proofs. We removed the [asymptotic result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grekos-order-growth/README.md) and [the value at three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grekos-typical-order/README.md) from ranks 159 and 331 pending review. The separate deletion bounds and Lean proofs remain available. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) records the other changes, including earlier results for Erdős 892 and 1011, later estimates for 301 and 609 and the source of the Lean arguments for 66 and 1035.
+
 ## 28 December 2026 — Lean proof on Duren’s Tauberian estimate
 
 New Lean modules prove [a power rate for the coefficients of univalent functions](results/duren-tauberian-coefficients/FORMALIZATION.md) under Duren’s condition, and that the exponent is best possible. This answers Problem 6.31 of Hayman and Lingham.

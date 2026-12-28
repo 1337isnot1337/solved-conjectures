@@ -20,6 +20,8 @@ gives the elementary asymptotic for reciprocal mass when the bound on
 representations tends to infinity. It works for arbitrary sets of
 allowed primes whose sum of reciprocals tends to infinity.
 
+[Henriksson’s Theorem 2](https://zenodo.org/records/25267794/files/Erdos538-v2.pdf#page=2) gives a Poisson average for arbitrary allowed primes. For the elementary expression it assumes the cap grows faster than the logarithm of the reciprocal sum. [Section 8](https://zenodo.org/records/25267794/files/Erdos538-v2.pdf#page=12) credits Davis with removing that extra condition. See the [comparison of the formulas](REVIEW.md#arithmetic-scope-and-priority).
+
 **Scope.** The growing case is the whole claim. The fixed-edge-count
 problem, including the augmented triangle, and the fixed-cap leading
 constant in the arithmetic problem remain separate. The proof does

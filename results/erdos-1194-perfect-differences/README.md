@@ -4,6 +4,8 @@ Research for [issue #1422](https://github.com/1337isnot1337/solved-conjectures/i
 
 **Earlier endpoint claim.** [Adam Henriksson, Theorem 1](https://zenodo.org/records/24988481/files/Erdos-1194-power-saving.pdf#page=1) reports $`a_n=O(n^{2.997})`$ for every positive difference in a single set. The [8 December deposit](https://zenodo.org/records/24988481) predates the project’s 11 December work. Its exponent is stronger. The draft requests further review. Here the endpoint proof is formalized, and the separate counting argument describes this particular set at every large height.
 
+**Lower bounds across a range of differences.** [Yi Yu’s 1 December Theorem 1](https://zenodo.org/records/24717379/files/ext_erdosproblems_1194_erdos_1194_sc.pdf#page=1) gives a quantitative obstruction for every perfect difference set. For each sufficiently large $`N`$, some $`t\in[\sqrt N,N]`$ has more than $`10^{-3}t/\log(2t)`$ differences $`n\le t`$ with $`a_n\gt10^{-6}n^2/\log(2n)`$. This counts differences with large endpoints. The construction below controls the endpoint for every difference in one set.
+
 **Partial theorem.** There is a single perfect difference set with
 
 ```math

@@ -13,6 +13,8 @@ For fixed $`k\ge2`$, let $`N(k)`$ count solutions in positive integers of
 
 **Sharp bounds for fixed $`k`$.** The exact largest final index at fixed $`k`$ is $`2^{k+1}-2`$. Only the consecutive representation attains it. With gaps and $`k\ge4`$ the sharp uniform bound is $`(2^{k+2}+6)/5`$, attained for every multiple of four.
 
+The [16 December release by efekamak](https://zenodo.org/records/25265692) credits this project and includes Lean proofs of the [one-omission result](https://github.com/efekamak/solved-conjectures-lean/blob/ad831b02eff473d954447589cddc3f6c0b2ba011/SolvedConjectures/TuzOneOmission.lean#L259-L274), [largest final index](https://github.com/efekamak/solved-conjectures-lean/blob/ad831b02eff473d954447589cddc3f6c0b2ba011/SolvedConjectures/TuzLastIndex.lean#L385-L424) and [nonconsecutive bound](https://github.com/efekamak/solved-conjectures-lean/blob/ad831b02eff473d954447589cddc3f6c0b2ba011/SolvedConjectures/TuzNonconsecutive.lean#L1316-L1397). These are fixed-size results. The assertion in Conjecture 3.3 concerns unbounded multiplicity as the size varies.
+
 [Proof](PROOF.md) · [Source, prior work and checks](REVIEW.md) · [Exact Python checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1124)
 
 The source is [Tengely, Ulas and Zygadło, *On a Diophantine equation of Erdős and Graham* (2020)](https://doi.org/10.1016/j.jnt.2020.05.006). These results leave open both the existence of a finite representation for every prescribed $`n`$ and the rational continuum question in [Erdős 261](https://www.erdosproblems.com/261).

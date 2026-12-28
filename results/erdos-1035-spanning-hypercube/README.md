@@ -8,6 +8,8 @@
 
 **External Lean proof.** [Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/README.md#related-work) cite this project’s strategy and contemporaneous proof. Their [Lean proof](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/Erdos1035.lean#L6018-L6025) uses uniform completions and joint moments to prove the same theorem. The argument here uses a weighted permutation and pair measures. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
+[Open Math Agents](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos1035.erdos_1035.lean#L4-L14) credits Howe, Huffman, Kohlmeyer and Kruer for the mathematical proof and adapts this project’s Lean implementation of it. A [separate supporting file](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos1035.erdos_1035.R1.H2.R1.H2.lean#L16-L23) identifies the probabilistic estimates and list tests taken from the shared modules. The written proof linked below still requires separate review.
+
 [Written proof](proof.md) · [Source and prior work](sources.md) · [Mathematical audit](audit.md) · [Finite checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1151)
 
 A vertex of the cube is a binary word. Each of its $`d`$ neighbors changes one bit. We need to assign the words to the vertices of the given graph so that every one-bit change gives an edge. The graph and the cube have the same number of vertices, so every vertex has to be used exactly once.
