@@ -5510,6 +5510,10 @@ The Lean module [`GemHomThreshold.lean`](https://github.com/1337isnot1337/solved
 
 The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeringerConjectureB.lean) proves that Zeng’s digraph is dangerous although every subdigraph of every subdivision of it has a kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md).
 
+## Colinot–Newman on domination and the fractional dichromatic number of tournaments
+
+The Lean module [`TournamentDominationDichromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentDominationDichromatic.lean) proves that both conjectures are false and that any bound a·χ + b needs a ≥ 3/2. The Lean kernel checks the property of squares modulo 19 and 67 that the two explicit examples need. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

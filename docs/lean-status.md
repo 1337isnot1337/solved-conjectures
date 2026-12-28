@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Colinot–Newman on domination and the fractional dichromatic number of tournaments | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md) |
 | Beringer’s Conjecture B on subdivisions and paradoxical reference graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md) |
 | Gishboliner–Huang–Liu on the homomorphism threshold of the gem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md) |
 | Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md) |

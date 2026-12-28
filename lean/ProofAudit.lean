@@ -18798,7 +18798,24 @@ run_cmd do
     `BeringerConjectureB.zeng_acyclic,
     `BeringerConjectureB.Safe.stronglyKernelPerfect_of_isSubdivision,
     `BeringerConjectureB.IsSubdivision.safe_iff,
-    `BeringerConjectureB.not_safe_of_isSubdivision]
+    `BeringerConjectureB.not_safe_of_isSubdivision,
+    `TournamentDominationDichromatic.lemma_2,
+    `TournamentDominationDichromatic.lemma_3,
+    `TournamentDominationDichromatic.theorem_1_part_1,
+    `TournamentDominationDichromatic.theorem_1_part_2,
+    `TournamentDominationDichromatic.theorem_1_part_3,
+    `TournamentDominationDichromatic.conjecture_4_false,
+    `TournamentDominationDichromatic.conjecture_5_false,
+    `TournamentDominationDichromatic.difference_unbounded,
+    `TournamentDominationDichromatic.no_additive_constant,
+    `TournamentDominationDichromatic.three_halves_le,
+    `TournamentDominationDichromatic.residueJoin_spec,
+    `TournamentDominationDichromatic.propertyStar_19,
+    `TournamentDominationDichromatic.propertyStar_67,
+    `TournamentDominationDichromatic.explicit_114,
+    `TournamentDominationDichromatic.explicit_670,
+    `TournamentDominationDichromatic.exists_cover_eq,
+    `TournamentDominationDichromatic.isMagicSet_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
