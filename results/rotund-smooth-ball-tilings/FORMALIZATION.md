@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3757) with Claude Opus 5.6.
+
 The Lean development proves Theorem 1, Corollary 2, Lemma 3 and Lemma 4 of the [written proof](PROOF.md), and that the constructed spaces are not complete. No unproved statement is assumed. The theorems use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 **The spaces constructed here are not complete.** The formalization answers the question for normed spaces, as the source prints it. It proves nothing about Banach spaces or about the completions of these spaces.

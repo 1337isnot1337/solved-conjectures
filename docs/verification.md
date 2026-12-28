@@ -5770,7 +5770,7 @@ The Lean module [`SplittingRichSets.lean`](https://github.com/1337isnot1337/solv
 
 ## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
 
-The Lean module [`RotundSmoothBallTilings.lean`](../lean/Conjectures/RotundSmoothBallTilings.lean) proves that every normed space embeds isometrically in one tiled by disjoint closed unit balls, with rotundity and smoothness kept. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rotund-smooth-ball-tilings/FORMALIZATION.md).
+The Lean module [`RotundSmoothBallTilings.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RotundSmoothBallTilings.lean) proves that every normed space embeds isometrically in one tiled by disjoint closed unit balls, with rotundity and smoothness kept. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/FORMALIZATION.md).
 
 ## The separable derangement limit
 
